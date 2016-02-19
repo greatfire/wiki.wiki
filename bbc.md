@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_eu_uk" target="bbc-mirror">图斯克：英国与欧盟改革方案获一致支持</a>
+</h2>
+<p>欧洲理事会主席图斯克表示，有关英国与欧盟的改革方案获得了一致支持。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_harper_lee_death" target="bbc-mirror">美国经典小说《梅冈城故事》作者逝世</a>
 </h2>
 <p>美国著名女作家作者哈波李在家乡阿拉巴马州门罗维尔逝世，享寿89岁。她的经典小说《梅冈城故事》1961年获得普立兹奖。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在iPhone手机经过非授权厂商维修出现死机现象发生之后，苹果公司向iPhone用户表示道歉，并提供了一个解决方案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160219_video_taiwan_mental_health" target="bbc-mirror">视频：台湾精神病患者重拾信心</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160219_uber_china_lose" target="bbc-mirror">优步总裁：去年在中国亏损逾10亿美元</a>
 </h2>
 <p>以手机app为主要平台的打车服务公司优步（Uber）进军中国遭遇“凶猛对手”，去年在中国亏损超过10亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_evergreen_group_president" target="bbc-mirror">台湾航运巨头长荣：创办人四子接班集团总裁</a>
-</h2>
-<p>台湾航运海运巨头长荣集团周四宣布，由创办人张荣发与二房所生的第四子张国炜接任集团总裁，大房三子透过集团声明表示对张国炜公开遗嘱之举感到“遗憾”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
