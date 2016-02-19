@@ -51,7 +51,7 @@
 </h2>
 <p>伊拉克法院判处涉嫌杀害1700名政府军新兵的40名罪犯死刑。“伊斯兰国”武装在2014年在一个占领的军营里实施了大屠杀。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_japan_vietnam_defence" target="bbc-mirror">南海局势紧张 日本P-3C在越南演练</a>
 </h2>
