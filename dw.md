@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HyKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布加大制裁朝鲜力度</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%83%85%E6%8A%A5%E6%9C%BA%E6%9E%84%E7%A7%B0%E5%B9%B3%E5%A3%A4%E6%AD%A3%E5%9C%A8%E5%87%86%E5%A4%87%E9%92%88%E5%AF%B9%E9%9F%A9%E5%9B%BD%E7%9A%84%E8%A2%AD%E5%87%BB/a-19055291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">情报机构称平壤正在准备针对韩国的袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>韩国国家情报院称朝鲜正在准备针对韩国的袭击。与此同时，一年一度的美韩联合军演即将以超出以往的规模强势登场。 (18.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8Ef22%E9%9A%90%E5%BD%A2%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E9%9F%A9%E5%9B%BD%E7%A4%BA%E5%A8%81%E6%9C%9D%E9%B2%9C/a-19053335" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美F22隐形战机飞越韩国“示威”朝鲜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在朝鲜最近进行核试验和导弹试验的背景下，4架美国隐形战机周三（2月17日）飞越韩国领空，抵达首尔附近一个空军基地并在那里部署，以展示实力。 (17.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AF%B9%E6%9C%9D%E9%B2%9C%E5%8F%91%E5%87%BA%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3/a-19032821" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国对朝鲜发出强烈谴责</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>联合国安理会对朝鲜发射火箭的行为表示谴责，表示将尽快通过新决议，采取重大措施。英国驻联合国副大使表示，朝鲜在中国农历大年三十进行发射："如果我是中国的一名高层官员，我会对这件事的发生非常恼火。" (08.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%B0%A2%E5%BC%B9%E8%AF%95%E9%AA%8C%E6%88%90%E5%8A%9F-%E5%90%84%E5%9B%BD%E7%82%B8%E5%BC%80%E4%BA%86%E9%94%85/a-18962603" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称氢弹试验成功 各国“炸开了锅”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 朝鲜6日宣布首次成功进行氢弹试验后，中国表示未被提前告知，将传唤朝鲜大使。虽然消息尚未被各方证实，日、韩、德、美、英、法、俄，以及欧盟和北约皆作出回应。 (06.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网)今年1月初，朝鲜试爆了一枚核武器；2月初，又试射了一枚被外界认为是弹道导弹的火箭。西方国家认为，这是对联合国相关决议的侵犯。美国等国担心，此次朝鲜试射的是一枚可以装载核弹头的远程弹道导弹，射程或可达美国本土。</p>
+<p>
+上周，美国参众两院已经通过了加强对朝制裁的法案，法案受到了共和党与民主党议员的高票支持。根据该法案，美国应当切断相关的资金来源，以防被朝鲜政权用于制造可装载于弹道导弹的小型核弹头；并采取措施来应对朝鲜发起的网络攻击以及侵犯人权现象。此外，美国国会还计划在今后5年间拨款5000万美元，用于向朝鲜境内播放广播节目；这笔钱同时还将用于购置通信设备、帮助人道救援机构。</p>
+<p>
+美国众议院外交委员会主席罗伊斯(Ed Royce)表示，此轮制裁是直接针对同金正恩政权做生意的企业以及金融机构，"这将切断朝鲜的资金流"。罗伊斯强调，制裁将导致金正恩不再有钱去镇压民众、扩充军力、开发武器。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19059829/19036708" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19036708_404,00.jpg" alt="Nordkorea startet Atomreaktor neu" title="朝鲜近期还重新启动了核反应堆"></a>
+<p>朝鲜近期还重新启动了核反应堆</p>
+</div> <p>
+<b>扩大美韩军演规模</b></p>
+<p>
+同时，美国与韩国还有意进行一次更大规模的联合军事演习。据韩国方面的消息，届时美军参演的人数将会是原先计划的四倍。韩联社引述韩国国防部长韩民求的消息称，本年度的"关键决断"电脑模拟推演，参演美军人数将会达到1.5万人，远远超过去年的3700人；韩国方面的参演人数也将增加。</p>
+<p>
+周四早些时候，韩国总统朴瑾惠也宣布将加大对朝制裁力度。</p>
+<p>
+多年来，朝鲜的核武器以及弹道导弹开放计划一直是国际社会的焦点议题。而旨在解决这些问题的朝核问题六方会谈自2009年起便宣告中断。尽管中国等国曾多次尝试重开六方会谈，但都以失败告终。据外界估计，目前，平壤政权已经拥有多枚核武器。西方国家猜测，朝鲜投入巨资开发核武器、弹道导弹是为了加大谈判筹码，从而换取更多的经济利益；但是掌权者金正恩也被认为是一个难以预测的人物。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HyF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">设定难民上限 欧盟峰会上奥地利“挨批”</a>
 </h2>
 <p>
@@ -952,63 +1023,6 @@ rechts
 本周三，美国媒体刚引述一家民间卫星机构的卫星图片称，中国在永兴岛（越南称富林岛）部署了两组地对空导弹阵地。除了中国外，越南和台湾也宣称拥有永兴岛主权。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hwjy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《长江图》江涌柏林</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周初《长江图》导演杨超在参加新闻发布会时介绍当初如何构思这部电影时说："故事的创意主要来自于我对河流的迷恋和个人感情生活的体验。2005年之后经过一番长江的游历，萌生了写剧本的想法。"从2008年到2011年，杨超花了4年的时间写剧本。过程虽然漫长，但是今年能携《长江图》走进柏林电影节，杨超认为之前的付出都是值得的。</p>
-<p>
-杨超在接受德国之声采访时回忆当初挑选扮演男女主人公演员的场景时说："辛芷蕾第一次来的时候在我们的茶厅里喝茶。我从旁边看了一眼，我觉得说的简单点儿她有点男孩儿气，说得书面话一点就是她的眉宇间有那种挺拔的、英挺的气质。经过更多了解之后，其实跟她同期也有好几个不错的演员在试镜。我们都试了很多戏。我不能说在那个时候她的技术是最好的，她肯定谈不上，但那个时候我能看到她那种比较真挚的东西吧，她是疯狂的勇敢的那样的人，她的眼睛里有那种无畏的东西。选秦昊是因为，他这种演员越往后越好，他再过五年会更漂亮。秦昊其实不应该太瘦了，他没搞清楚。他越是胖一点，越是糙一点，他本身柔的东西才能可以中和，魅力一下就出来了。秦昊首先是很舒服看着，很养眼。他一直有那种，不能说他本人是不是知识分子，但他有知识分子那样的气质。从脸上能看出来，他这个人是很有想法有主见的人。他对许多事情的看法是非常的有主心骨的，这种笃定的感觉吧，这是我所需要的。"<br></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19053714/19053796" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19053796_401,00.jpg" alt="Deutschland Berlin Regisseur Yang Chao bei PK" title="杨超：能入围，我很开心；如果有收获，我当然更开心"></a>
-<p>杨超：能入围，我很开心；如果有收获，我当然更开心</p>
-</div>
-<p>杨超在接受德国之声采访时表示，入围柏林电影节竞赛单元并不是为了得奖，入围已经是巨大的荣誉。入围本身就是对电影的一个肯定，奖项纯粹是运气的结果。他说："我当然觉得《长江图》足够独特，它在艺术上的创新非常有价值，这是我自己的自信。但是放在这么多比赛的片子当中，再考虑到其他导演的水准和本届电影节的主题以及欧洲此刻的主题，再加上评委会的口味，所有这些综合因素累加在一起都会影响到最终的结果。所以做这样的期待，只会让自己自寻烦恼。能入围，我很开心；如果有收获，我当然更开心。"</p>
-<p>
-杨超还表示，以前拍片子的节奏比较慢、拍得比较少，希望柏林电影节之后能快点拍。现在他已经计划拍另外两部电影，其中一部是有中外演员合作参与的艺术电影，是电影《长江图》的某种延续，是对爱情和信仰的另一次追问。另外一部计划中的是商业片，是杨超自己原创的历史奇幻动作片，讲述在一个架空的魔幻时代，一群年轻人用冷兵器战斗的故事。</p>
-<p>
-<b>辛芷蕾：导演说你一定要放得开</b></p>
-<p>
-《长江图》是年轻女演员辛芷蕾进入影视圈后担纲拍摄的第一部电影作品。她在片中饰演女主角安陆。"导演选中我说是因为我有'英气'，他希望这部片子里的女主角不那么柔美太过女人味。因为这个角色本身挺另类的，导演希望演员能理解他想要通过角色表达的内容。"辛芷蕾在接受德国之声采访时说。她说，在接《长江图》剧本前，父亲和外公不幸刚刚去世，"那时候我每天都在琢磨，人死了之后究竟去哪儿了？剧本里的内容很深刻，包含很多关于宗教、生死在内的内容。我当时和导演探讨得挺多的，可能也是想从中得到一些答案。结果导演可能觉得当时我的状态和女主角安陆会比较贴近。"</p>
-
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19053714/19053809" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,19053809_404,00.jpg" alt="Deutschland Berlin Schauspielerin Xin Zhi Lei im schwarzen Abendkleid" title="辛芷蕾在2016年柏林电影节上"></a>
-<p>辛芷蕾在2016年柏林电影节上</p>
-</div>
-<p>在谈到拍戏过程中的遇到困难时，辛芷蕾说："一个挺大的困难就是床戏，当时差点因为床戏都不想来这个戏了。最开始挺难接受的，毕竟演得片子不多，那时候对这部电影的认识也不深。后来导演给我看了一些法国文艺片，其中不乏大尺度的戏，导演说你一定要放得开。其实我演得也不够好，演得不够投入。可能现在演，心里不会再有那么多包袱吧。另一个比较大的困难是片子中有很多水下的戏。冷也还好啦，但是导演有一些'非正常的'要求，要求你从水里出来不能发抖。拍的时候大冬天的，零下二十几度，从江里出来不发抖那不是正常人。我都急哭了。我跟导演说，你下去给我示范一下，你从江里出来，我看你抖不抖。后来，我发现你刻意去控制它的时候，不把注意力集中在冷上，还真的是可以控制的。"</p>
-<p>
-再被问到《长江图》有没有能成为事业上升的契机这个问题时，辛芷蕾说："今天能来柏林参加柏林电影节已经非常开心了，见识了很多以前没有见识过的内容。以后还是继续正常演戏正常走，能走到哪步算哪步。不抱太多的奢求。"</p>
-<p>
-<b>秦昊：</b> <b>如果有可能，希望和美国导演诺兰合作</b></p>
-<p>
-毕业于中央戏剧学院表演系的演员秦昊曾主演过电影《青红》、《春风沉醉的晚上》、《日照重庆》，3次获得戛纳电影节影帝提名，被中国著名导演王小帅导演称作戛纳的"无冕之王"。2013年，秦昊加入《长江图》剧组，在影片中扮演一位诗人船长，借一条轮船溯江而上，穿越烟波浩渺的长江、经历巴山夜雨……</p>
-<p>
-
-</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19053714/19038210" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19038210_401,00.jpg" alt="Berlinale Film Crosscurrent" title="秦昊：最艰苦的一部戏"></a>
-<p>秦昊：最艰苦的一部戏</p>
-</div> 秦昊回忆《长江图》的拍摄时说，这是他拍过的过程最艰苦的一部戏。"这种苦的程度不是只是环境或者是精神和肉体上的辛苦，完全超越了这些程度，我这辈子也不会再拍这么苦的戏。我相信这样的片子在好莱坞也拍不出来，因为这部片子的预算已经无法用钱来衡量了。剧组中的每个人都在奉献自己，做了很多职责之外的事。"
-<p>
-被问到如果有可能最想和哪位导演合作这个问题时，秦昊笑着说，最想和指导过《星际穿越》的美国导演诺兰（Christopher Jonathan James Nolan）合作拍片。"诺兰曾经拍过很多文艺片，现在转拍商业片。比如星际穿越，它不是传统意义的变形金刚漫天飞，其实有点像我们的长江图，只不过做得更完美，就是很现实的现实主义。他在我心目中现在是商业片里最牛的导演。 "</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
