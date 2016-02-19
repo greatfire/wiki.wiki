@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
+</h2>
+<p>在iPhone手机经过非授权厂商维修出现死机现象发生之后，苹果公司向iPhone用户表示道歉，并提供了一个解决方案。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160219_video_taiwan_mental_health" target="bbc-mirror">视频：台湾精神病患者重拾信心</a>
 </h2>
 <p>精神病在很多地方仍是个禁忌话题。但在台湾，最近几年采取了不少改善精神病患者的措施。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>在日本一名议员表示美国总统奥巴马身上流着“奴隶的血液”引发争议后，日本首相安倍晋三对此发出严厉的谴责。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_china_xi_media" target="bbc-mirror">习近平访问官媒 呼吁增强国际话语权</a>
 </h2>
 <p>中国国家主席习近平周五（2月19日）到访三家官媒，并在中共新闻舆论工作座谈会上呼吁媒体更好地向世界报道中国，加强国际影响力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_quake_question" target="bbc-mirror">台湾立法院举行地震灾后首次总质询</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_eu_uk_summit_no_progress" target="bbc-mirror">欧盟峰会：改革方案谈判“未取得进展”</a>
 </h2>
 <p>英国首相卡梅伦试图说服欧盟国家领导人，希望他们在英国举行是否留在欧盟的全民公决之前同意他提出的改革建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_us_nkorea_obama" target="bbc-mirror">白宫：奥巴马总统签署法案加强制裁朝鲜</a>
-</h2>
-<p>美国总统奥巴马签署获国会参众两院通过的法案，加强制裁朝鲜，以回应朝鲜拒绝停止核武计划。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
