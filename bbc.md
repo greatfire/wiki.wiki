@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_sport_rooney_china" target="bbc-mirror">足球：中超俱乐部欲“天价”收购曼联前锋鲁尼</a>
+</h2>
+<p>BBC证实，中超某俱乐部正式开出“不可置信价钱”，希望收购曼联前锋鲁尼。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_foreigners_china_residency" target="bbc-mirror">中国简化绿卡程序并允许持绿卡者参加社保</a>
 </h2>
 <p>中国计划出台政策，旨在简化外国人在华申请永久居留的程序,并允许持中国绿卡的外国人参加中国社保。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>东京都知事舛添要一接受《产经新闻》专访，声称他已向日本政府提交了在尖阁诸岛（中国称钓鱼岛）建设渔业和环保设施的提案，“希望政府对这一战略性活用方案尽快做出决定”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160219_uber_china_lose" target="bbc-mirror">优步总裁：去年在中国亏损逾10亿美元</a>
 </h2>
 <p>以手机app为主要平台的打车服务公司优步（Uber）进军中国遭遇“凶猛对手”，去年在中国亏损超过10亿美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_evergreen_group_president" target="bbc-mirror">台湾航运巨头长荣：创办人四子接班集团总裁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160218_myanmar_china" target="bbc-mirror">中国公司计划重启缅甸莱比塘铜矿项目</a>
 </h2>
 <p>中国万宝公司计划在今年5月份重启在缅甸一度有争议的莱比塘铜矿合资项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160218_apple_pay_in_china" target="bbc-mirror">Apple Pay登录中国 绑卡火爆致延迟</a>
-</h2>
-<p>美国苹果公司的支付系统Apple Pay周四（2月18日）正式登陆中国大陆。但由于申请信用卡绑定客户的数量激增，使得不少用户抱怨申请遭到延迟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
