@@ -63,7 +63,7 @@
 </h2>
 <p>印北爆发贾特人不满政府照顾底层种姓族群政策的大骚乱，军警奉命可当场击毙暴民。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/02/160220_usa_military" target="bbc-mirror">国际纵横：不愿再当世界警察的美国</a>
 </h2>
