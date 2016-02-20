@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/02/160220_usa_military" target="bbc-mirror">国际纵横：不愿再当世界警察的美国</a>
+</h2>
+<p>恰逢全球各地冲突不断之时，即使美军最新获得近六千亿美元年度预算似乎也难以应付。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_eu_uk_agreements" target="bbc-mirror">卡梅伦：“特殊地位”将促使英国续留欧盟</a>
 </h2>
 <p>英国首相卡梅伦表示，与欧盟领袖的谈判协议让英国享有“特殊的地位”，他将“投入全副心力”促成英国继续留在欧盟。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_trump_china_ceaseanddesist" target="bbc-mirror">特朗普谈中国：若当选将向中国发“禁令”</a>
 </h2>
 <p>美国共和党参选人特朗普在南卡竞选时说，一旦当选将向中国等政府签发“法院禁令”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_sport_rooney_china" target="bbc-mirror">足球：中超俱乐部欲“天价”收购曼联前锋鲁尼</a>
-</h2>
-<p>BBC证实，中超某俱乐部正式开出“不可置信价钱”，希望收购曼联前锋鲁尼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
