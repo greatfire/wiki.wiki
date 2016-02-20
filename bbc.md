@@ -21,13 +21,13 @@
 </h2>
 <p>美国华社在数十个城市发起游行，声援巡逻时因手枪走火误杀非裔青年获罪的纽约华裔警员梁彼得。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_libya_serbia" target="bbc-mirror">美军空袭利比亚打死两名被绑塞尔维亚人</a>
 </h2>
 <p>塞尔维亚政府表示，周五（2月19日）美军对利比亚“伊斯兰国”武装营地空袭的死者中，包括两名去年11月就被劫持的塞尔维亚使馆人员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_fiji_cyclone" target="bbc-mirror">超强飓风冲击下斐济全国实行宵禁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>以偷渡英国为目而在法国加莱一侧长期自然形成的“难民营”即将被强制拆迁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_world_india_curfew_caste" target="bbc-mirror">印度种姓配额引骚乱 军警实弹宵禁</a>
 </h2>
