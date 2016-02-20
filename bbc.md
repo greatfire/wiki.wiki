@@ -51,7 +51,7 @@
 </h2>
 <p>恰逢全球各地冲突不断之时，即使美军最新获得近六千亿美元年度预算似乎也难以应付。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_eu_uk_agreements" target="bbc-mirror">卡梅伦：“特殊地位”将促使英国续留欧盟</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国确认第三例输入性兹卡病毒感染病例，患者在斐济和萨摩亚旅游结束后，经由香港转机返回浙江。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160220_csrc_regulator_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免  刘士余接任</a>
 </h2>
