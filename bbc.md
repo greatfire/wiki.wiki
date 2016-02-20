@@ -45,7 +45,7 @@
 </h2>
 <p>以偷渡英国为目而在法国加莱一侧长期自然形成的“难民营”即将被强制拆迁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_world_india_curfew_caste" target="bbc-mirror">印度种姓配额引骚乱 军警实弹宵禁</a>
 </h2>
