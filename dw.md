@@ -17,6 +17,106 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hz2j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外企将被禁止在华从事网络出版</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)这项新规被外界认为是中国当局欲进一步削弱西方影响力的一项举措。在此之前，北京一直对不少境外网站进行屏蔽，而在中国国内运营的网站更是长期受到严格监管。</p>
+<p>
+此次颁布的新规，明确定义了网络出版物包括具有知识性、思想性的文字、图片、地图、游戏、动漫、音频及视频读物等数字化内容。并且在第9条中，规定了网络出版单位之法人代表必须是在境内长期居住的具有完全行为能力的中国公民。而在第10条中，更是明确规定"中外合资经营、中外合作经营和外资经营的单位不得从事网络出版服务"。而即便是符合规定的网络出版单位，欲与外资或合资单位进行网络出版业务合作，也必须事先申报新闻出版广电总局审批。</p>
+<p>
+同时，该规定还强调相关服务器以及存储设备必须存放在中国境内。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,18949695_4,00.jpg" alt="USA Internet Digital Konzerne Facebook Amazon Google Apple" title="苹果以及亚马逊都以合资的方式在中国经营互联网业务，其服务器也在中国。Facebook至今被屏蔽，入华无门。谷歌重新进入中国市场的传闻已经散布了大半年。"><p>苹果以及亚马逊都以合资的方式在中国经营互联网业务，其服务器也在中国。Facebook至今被屏蔽，入华无门。谷歌重新进入中国市场的传闻已经散布了大半年。</p>
+</div> <p>
+<b>境外网站往往直接遭屏蔽</b></p>
+<p>
+此前，《中华人民共和国电信条例》以及《外商投资电信企业管理规定》都已经明确指出，外商独资企业不能从事网络信息业务；而即便是中外合资企业，外资比例也不得超过50%。</p>
+<p>
+根据中国2001年加入世贸组织时的承诺，中国不会禁止外资在华从事经营性信息服务业务。不过，
+<a href="https://www.zhihu.com/question/20674110/answer/27046459" rel="nofollow" target="external" class="icon external">根据网友的统计</a>，截至2014年第一季度，获得经营性信息服务业务许可的中外合资企业只有寥寥30家。目前尚不清楚，新规生效后，是否会对这些企业的业务产生怎样的影响。</p>
+<p>
+针对由境外企业从事的、服务器亦在境外的网络出版服务，不论是既有法规，还是新规，都没有作出明确规定。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BD%91%E6%B0%91%E6%95%B0%E9%87%8F688%E4%BA%BF/a-19005236" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国网民数量：6.88亿</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国互联网络信息中心日前发布数据显示，截至2015年底，中国网民规模达6.88亿，达全国人口总数的50.3%。在互联网飞速发展的同时，业内人士却指出，中国当局严格的网络管制措施正在对整个产业造成损害。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83%E5%9C%A8%E5%93%AA%E9%87%8C/a-18926603" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国的“网络主权”在哪里？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为期三天的第二届世界互联网大会在浙江乌镇落下帷幕。德国墨卡托中国研究中心的网络问题专家龙纳诚对德国之声解读习近平提出的"网络主权"、"网络治理"等概念。 (18.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%95%BF%E5%9F%8E30%E5%92%8C%E5%98%B4%E4%B8%8A%E7%9A%84%E8%87%AA%E7%94%B1/a-18925308" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：长城3.0和嘴上的自由</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在为期三天的世界互联网大会上，中国领导人习近平强调的“网络主权”理念引起德语媒体关注。另外，知名德国汉学家顾彬向《新苏黎世报》谈及中国的言论自由。 (17.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BC%BA%E8%B0%83%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83-%E6%9C%89%E6%82%96%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91%E7%90%86%E5%BF%B5/a-18921056" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">强调网络主权 有悖于互联网理念？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在媒体与网络受到严格审查和管控的中国，一场官方主持的网络主题盛会展开了。与会的中国一把手习近平强调“网络主权”，推出了一个全球网络治理的“中国方案”。 (16.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E4%BA%92%E8%81%94%E7%BD%91%E5%A4%A7%E4%BC%9A%E8%AF%BA%E4%BF%9D%E6%8A%A4%E5%A4%96%E4%BC%81%E6%9D%83%E7%9B%8A-%E6%B1%82%E5%B0%8A%E9%87%8D%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83/a-18920140" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界互联网大会：诺保护外企权益 求尊重网络主权</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第二届世界互联网大会周三在浙江乌镇开幕，习近平出席并发表演讲，称将保护外国企业合法权利，特别强调中国反对网络监控和黑客行动，要求各国尊重网络主权。 (16.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+目前，许多外国网站、新闻单位都觊觎于人口众多的中国市场，路透社、彭博新闻社、《金融时报》、《华尔街日报》、《纽约时报》等都斥巨资推出中文网站服务，但是这些服务器位于中国境外的网站，往往被中国当局所屏蔽。</p>
+<p>
+广州中山大学传播与设计学院院长张志安对美联社表示，在制定互联网行业政策时，中国当局更关注维持社会稳定以及国家安全，而对商业利益则较少考虑。</p>
+<p>
+<b>将潜规则坐实为法律</b></p>
+<p>
+常年关注中国的科技新闻作者卡斯特(Charles Custer)对法新社表示，新闻出版广电总局此举是为了在网络监管领域发挥更大的作用，而该领域从前是由其他政府部门负责监管的。他认为，新规定其实并没有造成很大的改变，"无非是又给潜在的出版者制造了几道必须翻越的障碍。"</p>
+<p>
+北京大学光华管理学院访问学者鲍大雷教授(Paul Gillis)也认为，新规实际上并无新意，中国当局只不过是将过去的一些习惯做法落实为法律，明确了其早就在执行的审查权利。他在接受美联社采访时指出："中国甚至可以说，此举是在实行法治。"</p>
+<p>
+而德国墨卡托中国研究中心(MERICS)的学者欧尔贝格(Mareike Ohlberg)则认为，中国当局是在消除法律模糊空间，此前有不少企业正是利用了这一模糊空间，从而能够不受干扰地开展相关的业务。她指出，中国对传统媒体的监控一直很严密，而互联网却不断带来了新的传媒形式。"中国政府的此项新规，主要就是为了将这些新型媒体形式纳入到现有的监控体系中。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062565/18920137" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18920137_404,00.jpg" alt="China World Internet Conference Xi Jinping " title="习近平在乌镇：互联网内也有国家主权"></a>
+<p>习近平在乌镇：互联网内也有国家主权</p>
+</div> <p>
+欧尔贝格还认为，网络出版新规也是习近平强化所谓"网络主权"的一部分。她指出，就在不久前于乌镇举行的世界互联网大会上，习近平再次强调了他的观点，即每个国家都有权在本国境内对互联网进行监管，若有必要甚至可以大幅加以限制。欧尔贝格说："现在，习近平开始用实际行动来落实他的理念了。……现在的中国不再是悄悄地进行审查与管控，而是公开地进行，并援引相关的法规、同时强调其网络主权。"</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hyxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会主席肖钢下台 汤换了 药呢？</a>
 </h2>
 <p>
@@ -123,7 +223,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确保特殊地位 英国与欧盟达成一致</a>
 </h2>
@@ -205,7 +305,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hyxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会主席肖钢被免职</a>
 </h2>
@@ -427,7 +527,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hyt2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平“检阅”官媒     央视“姓党”示忠</a>
 </h2>
@@ -1123,32 +1223,6 @@ rechts
 为了避免退盟，英国于2016年年初向欧盟提出几条“特殊要求”。包括拥有更多的国家主权；保护伦敦作为金融中心的地位；提高国家的竞争力；并在社会福利保险系统不堪重负的情况下取消向来自其它欧盟国家的公民发放福利。最后一条要求尤其遭到了东欧国家的反对。</p>
 <p>
 此次欧盟峰会将持续召开至本周五。目前的议题重点集中在避免英国“退盟”的问题上。由于土耳其发生系列爆炸袭击事件，该国领导人无法按原计划出席峰会。德国总理默克尔因此指出，此次峰会在难民问题上不会达成重大成果。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HyF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">设定难民上限 奥地利欧盟峰会上“挨批”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在本周四（2月18日）开幕的欧盟峰会上，奥地利为接收难民设定上限的做法引起欧盟各国领导人抗议。欧盟委员会表态称，奥地利的做法违反了国际法，必须重新考量相关政策。奥地利总理法伊曼（Werner Faymann）反驳称："法律上的事情应该由法律学者来作答。我从政治的角度来说：不会改变之前的决定。"</p>
-<p>
-1月20日，奥地利制定了接收难民的上限，决定2016年只接收37500名申请庇护者。维也纳之前表示，将每天前往德国的难民数量上限定为3200人。此外，奥地利每天计划最多受理80个来自南部边境的难民避难申请。这样才能保证不超过37500名难民的年度上限。</p>
-<p>
-同时，与会的欧盟各国政府领导人希望在难民危机的问题上结束"橡皮图章式的政策"。另外，伦敦政府提出了为避免英国"退盟"而要求欧盟改革的建议。据估计，与会各方有可能就相关建议达成一致。</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5172896_4,00.jpg" alt="Europa-Brücke Innsbruck" title="布伦内罗地区(Brenner)的公路是连接意大利和奥地利的交通要道之一"><p>布伦内罗地区(Brenner)的公路是连接意大利和奥地利的交通要道之一</p>
-</div> <p>
-欧盟的难民事务委员阿夫拉莫普洛斯（Dimitris Avramopoulos）在一封书面表态中写道：奥地利限制难民申请的做法违反了欧盟人权公约、日内瓦公约和欧盟基本权利宪章的第18条。意大利总理伦齐（Matteo Renzi）表示："我们无法想象关闭布伦内罗地区(Brenner)的边境"。该地区的公路是连接意大利和奥地利的交通要道之一。</p>
-<p>
-此次欧盟峰会将持续召开至本周五。由于土耳其发生系列爆炸袭击事件，该国领导人无法按原计划出席峰会。德国总理默克尔因此指出，此次峰会在难民问题上不会达成重大成果。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
