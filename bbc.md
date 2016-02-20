@@ -57,7 +57,7 @@
 </h2>
 <p>在iPhone手机经过非授权厂商维修出现死机现象发生之后，苹果公司向iPhone用户表示道歉，并提供了一个解决方案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160219_video_taiwan_mental_health" target="bbc-mirror">视频：台湾精神病患者重拾信心</a>
 </h2>
