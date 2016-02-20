@@ -17,6 +17,116 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确保特殊地位 英国与欧盟达成一致</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)英国与其他各成员国的谈判，也是本届欧盟峰会的重头戏之一。英国政府此前向欧盟提出了几项特殊的改革要求，并以此作为其避免退出欧盟的前提条件。</p>
+<p>
+周五深夜(2月19日)，欧盟理事会主席图斯克(Donald Tusk)在推特上透露，欧盟各国已经达成共识，一致支持新的法规。而欧盟委员会主席容克(Jean-Claude Juncker)则说，此次达成的共识不论对英国还是其他成员国而言，都是公平的。德国总理默克尔也对共识表示欢迎，但同时也称形成共识的过程是"艰难的"。</p>
+<p>
+英国首相卡梅伦也由此确保了英国在欧盟内的特殊地位。他在推特上表示，周六他就将这份欧盟改革方案转达给英国内阁。卡梅伦在周五深夜的新闻发布会上还说，"大不列颠永远不会成为欧洲超级国家的一部分，英国也永远不会接纳使用欧元。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062256/19062097" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19062097_404,00.jpg" alt="Brüssel EU Gipfel - David Cameron"></a>
+
+</div> <p>
+在与欧盟发面达成此份共识后，卡梅伦将努力促使英国留在欧盟内。他说，他相信现在的改革共识足以说服英国民众留在欧盟，"我将全身心地投入，说服英国民众留在改革后的欧盟内。"本周六，他除了向内阁转达改革方案，还将宣布英国是否退出欧盟的全民公决日期。</p>
+<p>
+三年前，卡梅伦率领的保守党在选战中承诺，一旦胜选，就让民众来决定英国是否留在欧盟内。</p>
+<p>
+<b>英国的特殊条件</b></p>
+<p>
+卡梅伦还透露，根据此份共识，来自其他欧盟国家的劳动者须在四年以后才有权获得全额社会福利，英国政府将能够在今后7年内执行此项规定。这也是英国提出的特殊要求中，最受争议的部分。</p>
+<p>
+还有一些英国的特殊要求也得到了满足，其中包括保留更多的国家主权；保护伦敦作为金融中心的地位；提高国家的竞争力；增加在欧元区内的话语权；并在社会福利保险系统不堪重负的情况下取消向来自其它欧盟国家的公民发放福利。最后一条要求尤其遭到了东欧国家的反对。</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">After an EU breakfast became brunch then lunch, Angela Merkel was seen popping out for chips as EU talks continue<a href="https://t.co/1nbtXh8kv8">https://t.co/1nbtXh8kv8</a></p>— ITV News (@itvnews) <a href="https://twitter.com/itvnews/status/700743363880837120">February 19, 2016</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+(周五晚的会议间歇，德国总理默克尔步行离开会场，前往布鲁塞尔当地一家著名小吃店，购买了一客薯条。这一场面被不少路人抓拍，英国独立电视台播放了其中一段视频。)</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%AE%A1%E5%88%92%E4%B8%89%E6%9C%88%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%8F%AC%E5%BC%80%E7%89%B9%E5%88%AB%E5%B3%B0%E4%BC%9A/a-19059827" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟计划三月与土耳其召开特别峰会</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>鉴于日益加深的难民危机，欧盟决定与土耳其在三月初召开特别峰会。欧盟委员会主席容克强调，同土耳其的合作是欧盟的优先目标。 (19.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AE%BE%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90-%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%8C%A8%E6%89%B9/a-19059482" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">设定难民上限 欧盟峰会上奥地利“挨批”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最新一轮欧盟峰会不会就解决难民危机达成新的协定。而奥地利一意孤行的做法也使它与欧盟的关系陷入紧张。在避免“英国退盟”的问题上，虽然各方立场坚定，但也有谨慎乐观的态度浮出水面。 (18.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8A%9B%E9%98%BB%E8%8B%B1%E5%9B%BD%E9%80%80%E6%AC%A7-%E6%AC%A7%E7%9B%9F%E5%86%8D%E6%AC%A1%E8%AE%A9%E6%AD%A5/a-19020589" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">力阻英国退欧 欧盟再次让步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了阻止英国退出欧盟，布鲁塞尔决定作出更多让步，网开一面允许英国享受特殊待遇，其中包括有权限制来自其他欧盟国家的居民在英国获得某些社会福利。
+(02.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>希腊差点搅局成功</strong></p>
+<p>
+此次欧盟峰会于周四晚间开始，除了与英国方面的谈判，另一项重头戏是难民政策。不过，由于土耳其总理达武特奥卢(Ahmet Davutoglu)因安卡拉恐怖袭击事件而缺席峰会，与会各方决定在两星期后再召开一次特别峰会，讨论难民危机。</p>
+<p>
+而希腊也在此次峰会上提出了要求：在3月份的难民问题特别峰会之前，欧盟内部不应再关闭边境，否则希腊就不同意此次峰会之改革方案。不过最终，各成员国还是就改革方案达成了一致。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hyxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会主席肖钢被免职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据新华社2月20日报道，中共中央日前决定，免去肖钢中国证监会主席和党委书记的职务，任命中国农业银行行长刘士余为中国证监会主席兼党委书记。<br><br>
+肖钢被免职的消息传出后，立即引起新闻媒体界的关注。世界各大媒体纷纷报道了中国证监会主席兼党委书记肖钢被免职的消息。多维新闻网刊登文章并配有多幅图片，显示“肖钢被免，证监会门口同事排队握手道别”。<br><br>
+坐实去职传闻<br><br>
+报道称，自出任证监会主席以来，肖钢多次陷入
+<a href="http://dw.com/zh/%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E8%BE%9E%E8%81%8C%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%9D%A2%E8%BE%9F%E8%B0%A3/a-18987341">“去职谣言”</a>，日前官方消息终于坐实了该传闻。2月20日，官媒通告称，肖钢不再担任证监会主席，由中国农业银行党委书记、董事长刘士余接任。<br><br>
+据多维新闻网报道，肖钢自2013年3月17日出任中国证监会党委书记、主席一职，至今不到3年。期间A股市场经历了大起大落，最高曾在2015年6月12日创下5,178点的最高点，之后
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E8%B7%8C%E5%8A%BF%E9%9A%BE%E5%88%B9/a-18970612">出现暴跌</a>，截止2月19日收盘，上证指数已跌至2,860点附近。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062250/19004659" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19004659_401,00.jpg" alt="China Kursrutsch an den Börsen" title="中国股市暴跌"></a>
+<p>中国股市暴跌</p>
+</div>
+<p><br><br>
+报道称，过去两年，肖钢上任后的“三把火”，伴随经济改革，催生出7年来最大的牛市，但对杠杆资金和
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%86%8D%E6%9A%B4%E8%B7%8C-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E5%81%9C%E7%86%94%E6%96%AD%E6%9C%BA%E5%88%B6/a-18964530">熔断制度</a>的处理，使得他饱受争议。<br><br>
+肖钢1958年8月出生于湖南长沙，法学硕士，1976年参加工作，曾为原中国人民银行行长吕培俭的秘书。于2003年3月至2013年3月任中国银行董事长、党委书记。2013年3月至2016年2月任中国证券监督管理委员会主席、党委书记。<br><br>
+据新华社报道，接替肖钢出任中国证监会主席兼党委书记的刘士余曾担任中国人民银行副行长一职，从2014年10月起担任中国农业银行党委书记，2个月后担任中国农业银行董事长。刘士余同肖钢经历相同，都长期从事于金融领域。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br><br><br><br><br></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HyxT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新国会开议 《总统职务交接条例》朝野角力</a>
 </h2>
 <p>
@@ -87,7 +197,7 @@
 <em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hygb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“慰安妇”纪念馆与“三七节”争论</a>
 </h2>
@@ -300,7 +410,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HytL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火日不停火</a>
 </h2>
@@ -1006,81 +1116,6 @@ rechts
 其他国家也有类似驳斥谣言的网站，如法国的hoaxbuster.com，奥地利的Mimikama。而德国hoaxmap.com的特别之处在于，它专门针对德国难民这一具体话题，并且可以和读者互动，进行添加和补充。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HxQY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瓦文萨曾是共产党间谍？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据华沙国家纪念研究所（IPN）披露的消息，波兰前总统瓦文萨（Lech Walesa）曾经为前共产党情报机构工作。据德新社援引波兰媒体报道，该研究所所长卡明斯基（Lukasz Kaminski）周四表示，在去年11月去世的波兰共产主义时代将领切斯瓦夫·基什恰克（Czeslaw Jan Kiszczak）故居中，发现了瓦文萨的个人档案和与情报机构合作的职责宣誓书。卡敏斯基指出，文件上的签名确系瓦文萨本人笔迹。<br><br>
-“在个人档案中有一个信封，里面有一份手写的宣誓与国家安全部门合作的文书，落款是莱赫·瓦文萨 +Bolek+”，卡明斯基介绍道。据称这个“Bolek”是瓦文萨的代号。这些材料出自1970到1976年之间，也就是瓦文萨组建波兰团结工会之前的时代。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19056354/17899304" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17899304_401,00.jpg" alt="Lech Walesa Streikführer 1980" title="1980年领导工人罢工的瓦文萨（手持话筒者）"></a>
-<p>1980年领导工人罢工的瓦文萨（手持话筒者）</p>
-</div> <p>
-瓦文萨是1989年波兰和东欧国家推倒冷战“铁幕”、推翻共产主义政权的自由运动中的标志性人物。他1980年成立团结工会并担任主席直到1990年。1990到1995年，他是波兰在剧变之后的首任民选总统。在上述档案材料曝光之后，瓦文萨本人否认了这些国安材料的存在。“不会有这样的材料”，正在委内瑞拉旅行的72岁的瓦文萨认为这些材料是伪造的，并表示自己将在法庭上证明这一点。<br><br>
-不过，国家纪念研究所所长卡明斯基在一次新闻发布会上说，这次发现的多达279页的卷宗材料看起来并非伪造，并且表示将会把这些材料在适当的时候公布于众。他还说，历史学家需要一些时间来分析这些文件的内容。另外还有五包最新发现的卷宗材料尚未打开。<br><br>
-波兰的国家纪念研究所相当于德国保存“史塔西”（Stasi，前东德国家安全机构）档案的机构。瓦文萨被视为去年10月上台的波兰保守派政府和执政党法律与正义党（PiS）党首卡钦斯基（Jaroslaw Kaczynski）的批评者。去年12月，面对波兰社会出现的紧张局面，瓦文萨警告该国即将发生一场“内战”。<br><br>
-这些文件是在本周二，基什恰克的遗孀提出向国家纪念研究所出售有关情报人员“Bolek”秘密文件之后被曝光的。这位遗孀为此提出的要价是约2万欧元。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HxPj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其称已确认安卡拉爆炸案嫌疑人身份</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其总理达武特奥卢（Ahmet Davutoglu）在一次电视讲话中宣布，已经确认安卡拉爆炸案的制造者、23岁的叙利亚人是叙利亚库尔德民主联盟党（ YPG）成员。周三（2月17日），该组织成员同被禁止的库尔德工人党武装分子一起在安卡拉对一军方车队进行了自杀式爆炸袭击，
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A6%96%E9%83%BD%E7%82%B8%E5%BC%B9%E8%A2%AD%E5%87%BB%E6%A1%88%E4%BC%A4%E4%BA%A1%E6%83%A8%E9%87%8D/a-18774284">造成28人丧生，60多人受伤</a>。现在，9名爆炸案嫌疑人在安卡拉被逮捕。</p>
-<p>
-<b>严厉打击库尔德民兵</b></p>
-<p>
-土耳其总理达武特奥卢说库尔德民主联盟党武装（YPG-Miliz）是恐怖组织。他期待土耳其盟国对该组织采取联合打击行动。达武特奥卢说，迄今该组织受到美国的支持。在美国看来，该组织是叙利亚最强大的反叛武装，不属于伊斯兰极端分子团伙，也不属于"伊斯兰国"恐怖组织。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19056303/19055451" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19055451_404,00.jpg" alt="Türkei Premier Ahmet Davutoglu" title="土耳其总理达武特奥卢（Ahmet Davutoglu）期待盟国联合打击恐怖组织"></a>
-<p>土耳其总理达武特奥卢（Ahmet Davutoglu）期待盟国联合打击恐怖组织</p>
-</div> <p>
-此前，亲政府的土耳其报纸《Yeni Safak》和《Sabah》就曾报道，已经通过指纹确认了案件嫌疑人的身份。据估计，被媒体公布姓名的犯罪嫌疑人可能是和其他难民一起从土耳其周边国家来到土耳其，在入境登记时留下指纹。</p>
-<p>
-联邦总理默克尔表示支持土耳其的反恐斗争。默克尔总理的发言人说，联邦总理已向土耳其总理和总统承诺，在反恐斗争中德国将对土耳其给予支持。</p>
-<p>
-<b>库尔德民兵否认卷入爆炸案</b></p>
-<p>
-"民主联盟党"（PYD）主席穆斯里姆（Saleh Muslim）严厉驳斥了土耳其政府对其组织的指责。他强调，该党绝对没有卷入
-<a href="http://dw.com/zh/%E5%AE%89%E5%8D%A1%E6%8B%89%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E7%88%86%E7%82%B8%E8%A2%AD%E5%87%BB/a-19054964">安卡拉爆炸案</a>。他称有关叙利亚库尔德民兵开枪射击土耳其目标的报道是错误的。他表示："我们没有将土耳其视为敌人。"</p>
-<p>
-库尔德工人党指挥官巴伊克（Cemil Bayik）也宣称与爆炸案无关。他说："我们不知道这是谁干的。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19056303/19055676" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19055676_404,00.jpg" alt="Türkei Ankara Untersuchung nach Anschlag" title="安卡拉爆炸案发生后警方封锁事发地点。"></a>
-<p>安卡拉爆炸案发生后警方封锁事发地点。</p>
-</div>
-<p>在爆炸袭击案中使用的汽车是2周前就已经在土耳其的伊兹米尔市租好的。当军队的车队在路口等红灯时，案犯引爆了炸弹。目前仍有30名伤者在医院接受治疗。</p>
-<p>
-<b>攻击伊拉克北部库尔德民兵阵地</b></p>
-<p>
-周三晚发生安卡拉爆炸案之后，土耳其战斗机轰炸了伊拉克北部疑似库尔德工人党的阵地。据土耳其军方公布的消息，埃尔多安总统强调，将更加坚决的继续打击恐怖主义。土耳其将行使其"自卫的权利。"</p>
-<p>
-<b>军方再次受到袭击</b></p>
-<p>
-土耳其东南部是库尔德人聚居区，军方对该地区的库尔德工人党一直加以严厉打击。安卡拉爆炸案发生后，军方的一个车队在该地区再次成为袭击的目标。袭击至少导致6人死亡，多人受伤。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
