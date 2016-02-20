@@ -56,7 +56,7 @@
 </h2>
 <p>随着经济增长放缓，大量资金外流，中国政府动用外汇储备以支撑人民币汇率。外储急剧缩水可能对中国的金融体系形成冲击，从而削弱全球投资者的信心。                Wang Zhao/Agence France-Presse — Getty Images                北京的一名工人。中国外汇储备下降削弱了该国对人民币价值的控制力。                                    Dinuka Liyanawatte/Reuters                    斯里兰卡科伦坡海滩的游客，附近是由中国投资建设的主要港口项目。中国外汇储备的流失...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160219/c19zika-mental/" target="nyt-mirror">兹卡病毒或可增加精神疾病风险</a>
 </h2>
