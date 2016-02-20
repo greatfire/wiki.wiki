@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hz95?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">六名工行高管马德里被捕 涉嫌洗钱</a>
 </h2>
@@ -454,7 +454,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确保特殊地位 英国与欧盟达成一致</a>
 </h2>
