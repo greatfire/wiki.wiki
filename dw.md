@@ -17,6 +17,128 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hygb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“慰安妇”纪念馆与“三七节”争论</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）距离"三八妇女节"还有二十天时间，中国社交媒体上已出现争论：到底应该过"三七节"还是"三八节"？此时看到新闻说，关心"慰安妇"议题的人权团体台湾妇女救援基金会宣布，台湾首座"慰安妇"纪念馆--"阿嬷家－和平与女性人权馆"将于3月8日妇女节挂牌。</p>
+<p>
+将沉重的"慰安妇"议题与花哨的"女生节"争吵放在一起讨论，似乎有些贬低前者的历史意义。但是此二者都包含着同样严肃的主题，那就是女性人权。</p>
+<p>
+<b>"慰安妇"制度侵犯的是女性人权</b></p>
+<p>
+“慰安妇”（英语：comfort women）是一个错误的用语。不仅如德国前总理施罗德所说，用它来指称第二次世界大战期间日本军队制度性强迫征召的性奴隶，太过委婉；而且它本身就有猥亵、污名与合理化等含义。希拉里•克林顿在就任美国国务卿期间，曾主张改为“受强迫的性奴隶”（英语：enforced sex slaves）。2015年台湾“反课纲”运动期间，新版课纲中“被迫成为慰安妇”的“被迫”一词产生争论。首先，这个争论发生在“反中国因素”的历史语境之中，也就是很多台湾人认为当下反中国比反日本更急迫，甚至从后者借力来支持前者；其次，反对者也没有意识到，即便有表示自愿的“慰安妇”个例，也不能忽视军国主义剥夺妇女人权的制度性逼迫。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19061193/19061249" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19061249_401,00.jpg" alt="Taiwan Gedenken Opfer Zwangsprostitution Zweiter Weltkrieg" title="台湾妇女救援基金会组织示威活动，抗议日本政府在“慰安妇”问题上的立场（资料图片）"></a>
+<p>台湾妇女救援基金会组织示威活动，抗议日本政府在“慰安妇”问题上的立场（资料图片）</p>
+</div>
+<p>弃用旧词，另创新语，是纠正错误的一个首要选择。不过，无论是"受强迫的性奴隶"，还是"军事性奴隶"，都没有能够简洁而又完整地体现军国主义制度性强迫女人提供性服务的意思。那么保留旧词，加上新的诠释，就成为另一个选择。台湾妇女人权团体仍然使用"慰安妇"一词，我不知道是不是出自这个原因，但是显然她们正在做这样的事情。</p>
+<p>
+"慰安妇"制度的实质，是对妇女人权的严重侵害。军国主义宣传，是以男性沙文主义为依托的。当时日本情报部发给日本陆军部的一份文件写道："用中国女人做慰安妇会抚慰那些因战争而产生沮丧情绪的士兵，他们在战场上被中国军队打败的心理在中国慰安妇的身上得到最有效的校正。占有中国女人，便能滋长占有中国的雄心。"唯有以"女人是男人特殊财产"的观念垫底，这种"精神慰安"才会起作用。假如日本士兵有女性人权观念，他们在性侵时只会觉得自己是在再次犯罪。</p>
+<p>
+一位研究"慰安妇"历史的中国专家曾经对我说，中国政府并不支持这样的研究，只是在某些谈判需要时会突然让他们准备材料。尽管如此，这也是一个在中国民间广受关注的话题。去年12月，中国首座"慰安妇"纪念馆在南京开馆，它建立于南京利济巷"慰安所"旧址。遗憾的是，中国媒体的报道中，鲜有提及妇女人权，而是落脚于"勿忘国耻"。讽刺的是，"国耻"观念，以及"慰安妇"历史受到关注，很大程度上也是基于男性沙文主义，也就是男权视角下"我们的女人"被蹂躏。这种视角无法关注日本本土也有妇女被用来"劳军"的事实，甚至会喊出"奸杀日本女人"这样同样充满罪恶的口号。</p>
+<p>
+<b>"三七节"出走沙地，陷入泥沼</b></p>
+<p>
+"三七女生节"的出现，是因为很多中国年轻女性尤其是高校女生既想保留节日"特权"，又希望与"三八妇女节"切割。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19061193/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="专栏作者长平"></a>
+<p>专栏作者长平</p>
+</div>
+<p>"三八妇女节"源自妇女为自己的权利抗争的历史，但是在中共统治这六十多年来，它的权利抗争含义被掏空。正如去年发生的"女权五姐妹"案，上街争权就是犯罪。"三八节"沦为"展示社会主义妇女建设成就"的虚假政治宣传日，或者带着父权家长意味的女性慰问日。政府评选出来的"三八红旗手"，很多都成为"从来不投反对票"的花瓶式人大代表。因此，并不奇怪的是，"三八"成为一个贬义词，含有"愚蠢而又啰嗦"的意思。</p>
+<p>
+在这种背景下，我能理解一些年轻女性的"弃旧从新"。遗憾的是，她们走出权利的沙化地，却陷入更深的男权文化沼泽中。"三七女生节"按年龄、婚姻状况划分美丑和价值，迎合传统男性审美标准，接受刻板印象化的异性赞美，离权利抗争的历史越来越远。</p>
+<p>
+因此我也更能理解一些女权团体反对"三七"，捍卫"三八"，希望恢复"三八节"的权利抗争本义。在人权状况日益下滑的中国政治环境中，这并非易事，甚至有点悲壮--于是 "轻松快乐"又成了"三七节"的吸引力之一。</p>
+<p>
+台湾妇女救援基金会将首座"慰安妇"纪念馆命名为"和平与女性人权馆"，并在"三八节"挂牌，对于中国大陆妇女权利运动具有双重的示范意义。</p>
+<p>
+<i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1HxXo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">写给昂纳克的那些信</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一位匿名信的作者写道，"如果心里明白，自己给许多人带来痛苦，非人道地对待他们、压迫他们，不让他们接触外界，那么这样的人深夜里能够安然入睡吗？"该信理应在1983年8月25日送到收信人手中。那天恰逢东德党和国家领导人昂纳克71岁生日。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%89%8D%E4%B8%9C%E5%BE%B7%E7%A6%81%E7%89%87%E5%B0%86%E5%9C%A8%E6%9F%8F%E6%9E%97%E7%94%B5%E5%BD%B1%E8%8A%82%E4%B8%8A%E6%94%BE%E6%98%A0/a-19041991" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">前东德禁片将在柏林电影节上放映</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>50年前，前东德国有电影公司德国电影股份公司出品的一部分影片在经过审查后遭禁。这些电影当中的一部分影片在经过数码修复后，今年将在柏林电影节上获得展映。 (12.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%8D%E6%88%98%E5%89%A7%E5%BE%B7%E5%9B%BD83%E5%B9%B4%E7%BE%8E%E5%9B%BD%E8%B5%B0%E7%BA%A2/a-18866322" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谍战剧"德国83年"美国走红</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>能吸引媒体关注的不只是《权力的游戏》和《绝望主妇》这类美剧，一部由德国拍摄的电视剧"德国83年（Deutschland 83）"在美国播映后受到观众喜爱。现在美国已经意识到德剧的潜在市场。 (21.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E5%A2%99%E5%80%92%E5%A1%8C%E5%8A%9F%E8%87%A3%E6%B2%99%E5%8D%9A%E5%A4%AB%E6%96%AF%E5%9F%BA%E9%80%9D%E4%B8%96/a-18819973" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林墙倒塌“功臣”沙博夫斯基逝世</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>前东德社会统一党高层沙博夫斯基周日（11月1日）早晨在柏林一家护理院中去世，享年86岁。当年就是他一场“意外”宣布了东德人民恢复出行自由，柏林墙随之倒塌。 (01.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+东德执政党中央政治局的领导人不会让"国家的敌人"- 比如写这封信的人 - 破坏了自己的良好心情。他们也根本不愿知道，人们在没有自由、经济窘迫的情形下，正在经历着哪些痛苦。而这些人有数百万之众。</p>
+<p>
+他们当中有人给东德政府发去愤怒的信函，但这些信根本无法送达目的地，因为国家安全部门早就及时拦截下这些"反党反政府"的信函，他们每天要检查将近10万封信件。</p>
+<p>
+<b>他们为什么给政府写信？</b></p>
+<p>
+政治学者苏库特（Siegfried Suckut）现将248封这类"愤怒"信函挑选整理出版，并为之取名为《大众的心声》。苏库特希望能够知道人们向东德最高统治者书写信函的原因。写这些信件的动机很多，信件内容从忧虑东德的现状到表达对政府的仇视，应有尽有。</p>
+<p>
+"有些人在窝了一肚子火之后，动笔写信"。窝火的原因？没有得到公寓、民营的企业里缺乏修理机器的零配件、商店里货架上空空如也等等。很多人为没有政治自由而报怨。写信人来自各个阶层，有深怀忧虑的普通家庭、普通职工、信仰共产主义者，也包括新纳粹分子。</p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19056804/19054604" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19054604_404,00.jpg" alt="Buchcover Siegfried Suckut Volkes Stimmen"></a>
+
+</div> <p>
+<b>有的收信人是西方政治家</b></p>
+<p>
+苏库特经过调研后作出结论，这些信函根本没有送到昂纳克手中。而一些写给西方政治家的信函更是石沉大海。这些西方政治家包括勃兰特（西德总理）、冯·魏茨泽克（西德总统）以及巴伐利亚州长施特劳斯。</p>
+<p>
+东德民权活动家埃珀曼（Rainer Eppelmann）曾多次给昂纳克写信。虽然这本《大众的心声》里没有收入他的信件，但这位后来的联邦议会议员说，他由衷地感激这本书。他说，当时的党报《新德国》曾报道昂纳克访问日本的消息，埃珀曼之后给昂纳克写信，向他能够到日本旅行表示祝贺，然后他提问道，"对1700万东德人民来说，什么时候才有可能访问日本呢？"</p>
+<p>
+埃珀曼当然没有得到回答。怎么得到呢？昂纳克根本没有收到这封信。埃珀曼说，他不知道实情，但能猜想到。他还说，对东德状况产生的悲观借助写信"爆发出来"。读这本由书信编成的书籍，可以同时了解了东德当年的状况，因为每封信都有评注和详细的解释。用埃珀曼的话说，这本书是对"整日谎言与非人性的明确无误的抗议"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hyt2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平“检阅”官媒     央视“姓党”示忠</a>
 </h2>
 <p>
@@ -937,115 +1059,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HxGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国留美学生虐待同胞案宣判</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）去年3月，在美国就读高中的十几名中国学生因琐事先后绑架两名中国女同学到当地一个公园，并对她们进行了数小时凌虐，包括殴打、恐吓、扒光受害者衣服、用烟头烫伤乳头，强迫受害人吃沙子、剃掉受害者头发逼她吃掉等等。</p>
-<p>
-2月17日，美国一家法院对涉嫌凌虐绑架同学的其中3名中国留学生-翟云瑶、杨雨涵和章鑫磊分别判处13年、10年和6年徒刑。</p>
-<p>
-据美联社报道，三人在法庭上均对其行为道歉。翟云瑶在律师宣读的道歉书中写道："我希望我的所做所为不会给她们今后的人生带来伤害。"</p>
-<p>
-现年19岁的翟云瑶被控绑架、欺凌一名16岁的受害者。法院判其因绑架罪获刑八年、严重人身伤害罪获刑三年、攻击罪获刑一年，攻击导致的严重人身伤害获刑一年，共计13年。杨雨涵被判犯有绑架罪、攻击罪、使用暴力工具攻击罪，获刑十年。章鑫磊被判犯有绑架罪，获刑五年，攻击罪获刑一年，共计六年。</p>
-<p>
-此前，三名被告表示放弃上诉权利，检方也撤销起诉中的折磨罪。该罪最高可判终身监禁。</p>
-<p>
-<b>"小留学生"现象</b></p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,3037418_4,00.jpg" alt="USA Kriminalität Gewalt Erziehungslager für Jugendliche" title="美国少管所"><p>美国少管所</p>
-</div> 
-<p>
-近年来，中国家长送孩子独自去美国读高中，甚至初中的现象越来越普遍。许多孩子生活在寄宿家庭里。洛杉矶附近的圣盖博谷就生活着很多中国小留学生。翟云瑶在声明中说，远离父母对她的行为也产生了影响。"他们把我送到美国，为了让我有更好的生活，接受更好的教育。同时，我也拥有很多自由，太多自由。"她还写道，"在这里，我感到孤独和失落。我没有告诉我的父母，因为不想让他们担心。"</p>
-<p>
-杨雨涵表示，这起案子给"小留学生现象"敲响了警钟。她在一封由律师宣读的信中写道，中国家长是出于好意，但孩子在万里之遥缺乏管束，有太多自由，以致酿成悲剧。</p>
-<p>
-受害者周三没有出现在法庭上。检察官亚韦斯（Casey Jarvis）表示，受害人已经原谅了被告。"她是一个快乐的人，尽管她多次受伤。但她最终宽恕了他们。"</p>
-<p>
-据报道，除翟、张、杨三人外，警方在接到受害者报案后还将另外3人抓捕归案。其中一名16岁的少女和一名17岁的少年已被判进少管所接受改造。另一名20岁的男子受到绑架、折磨以及人身伤害指控并将受到法庭审判。</p>
-<p>
-调查人员表示，两起案件中其他涉案留学生据信已经离开美国。在法庭审理过程中，6名被告留学生中的一名学生家长还因涉嫌贿赂证人被抓。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HxG5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国工行马德里分行涉嫌洗钱 五人被捕</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E6%AC%A7%E6%B4%B2%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98%E4%B8%83%E6%88%90%E6%98%AF%E5%9B%BD%E4%BC%81/a-19050501" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资欧洲史上最高！七成是国企</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一份有关中国对欧投资的的最新调查报告显示，中国将越来越多的资金投向欧洲市场，并将此作为一个"政治杠杆"。去年中国向欧洲投资的200亿欧元中，70%的投资来自国企。 (15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%AD%A6%E6%96%B9%E9%87%8D%E6%8B%B3%E6%89%93%E5%87%BB%E5%8D%8E%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%9B%A2%E4%BC%99/a-18448380" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲警方重拳打击华人犯罪团伙</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲刑警组织和西班牙警方联手，向西班牙当地的一个华人犯罪团伙发起突然袭击，逮捕了数十名华人，并收缴查没了大量赃款赃物。这已经不是西班牙警方第一次拿华人犯罪团伙“开刀”。
-(13.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AD%A6%E6%96%B9%E9%80%AE%E6%8D%9580%E5%90%8D%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%B4%A9%E5%AD%90/a-18427810" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">西班牙警方逮捕80名中国人贩子</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>西班牙警方周一通报称逮捕了80名人口贩卖嫌疑人。他们被指控将中国难民偷渡至欧洲以及北美。通报中还称，每名中国偷渡者都必须向人贩子交纳2万欧元。 (04.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网)根据欧洲刑警组织的通报，搜查发生在周三(2月17日)中午时分。100多名西班牙警察在反腐特别检察院的支持下，持法庭搜查令对工行马德里分行进行了搜查。随后将总经理、副总经理、部门经理等5名高层负责人逮捕。西班牙税务部门、警方以及欧洲刑警组织的调查显示，工行马德里分行涉嫌卷入了一个犯罪团伙的资金往来。西班牙内政部称，该团伙通过马德里分行进行资金操作，并将钱转往中国；涉嫌汇款的总额高达4000万欧元，但工行并没有对资金的来源进行仔细审查。</p>
-<p>
-欧洲刑警组织还表示，此次搜查行动是去年5月打击西班牙华商涉嫌洗钱、走私、偷漏税、有组织犯罪行为的后续。在去年5月的针对西班牙华商的行动中，有30多人被捕。</p>
-<p>
-<b>工行：坚持依法合规经营</b></p>
-<p>
-中国工商银行一名位于北京的发言人对外表示，马德里分行正在积极配合调查。"严格执行反洗钱规定，严格坚持依法合规经营，是我们一直坚持的基本经营管理原则。"工行还透露，目前马德里分行已经恢复正常营业。</p>
-<p>
-中国驻马德里大使馆也发表声明称，中国政府一贯要求驻外中资企业严格遵守中国和驻在国法律法规，进行合法经营；"据我们掌握的情况，驻西班牙的中资机构都做到了这一点。"大使馆还表示，使馆暂未收到西班牙官方主管部门有关此事的任何情况通报。</p>
-<p>
-中国外交部发言人洪磊周四(2月18日)则表示，中西关系发展势头良好。同时他还希望西班牙方面能"切实依法、公正处理有关问题，切实保障在西中国企业和人员的合法权利，切实维护中西关系良好发展局面"。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19055705/19055758" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19055758_401,00.jpg" alt="Spanien Madrid Logo Chinesische Bank Straße im Hintergrund"></a>
-
-</div> <p>
-<b>中资银行"还不算最坏"</b></p>
-<p>
-近年来，中资银行已经数次卷入洗钱指控。就在去年6月，意大利佛罗伦萨检察院指控一华人犯罪团伙通过中国银行米兰分行走私资金。去年7月，美联储指出中国建设银行在反洗钱工作方面存在缺陷。</p>
-<p>
-一名供职于中国四大银行之一伦敦分支机构的经理人表示，由于中资银行迈入海外市场的时间并不长，因此这些反洗钱指控可能会对银行的声誉造成不良影响。</p>
-<p>
-但是，业内分析人士则认为，和国外同行相比，中资银行并不算是最为恶劣的规则破坏者。安永咨询的合伙人怀特曼(Mark Wightman)说："和其他因涉嫌洗钱而被处罚的金融机构相比，中国的银行在榜单上根本排不上号，尽管它们被要求采取措施加强监管。"怀特曼还指出，随着旨在促成全球税务信息自动交换的《共同申报准则》(CRS)于今年生效，全球各银行在反洗钱领域将会面临更为严格的监管。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
