@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_ana_csrc_chaiman_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免 —— 谁之过?</a>
+</h2>
+<p>中国经济增长陷入瓶颈，政府更担心股灾波及社会的稳定。无论从何角度来看，这两个问题都不是一蹴而就能解决的，撤换证监会主席似乎成为唯一选项。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_zika_china_third" target="bbc-mirror">中国确认第三例兹卡病毒 参团旅游过境香港</a>
 </h2>
 <p>中国确认第三例输入性兹卡病毒感染病例，患者在斐济和萨摩亚旅游结束后，经由香港转机返回浙江。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160220_csrc_regulator_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免  刘士余接任</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>重点讨论英国是否继续留在欧盟以及欧盟接待难民政策的欧盟峰会仍然在继续，各国领导人可能会在周五夜间继续谈判。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160219_fooc_bakers" target="bbc-mirror">记者来鸿：世界最棒面包师在……韩国！</a>
 </h2>
 <p>泡菜有名，法式面包也比法国人做得好？韩国人口味不停地变。人从吃米改吃面，狗从盘中餐改座上客。烹调从为加油改成为休闲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160219_coc_traditions_women" target="bbc-mirror">大家谈中国：城里媳妇掀掉的是陈规陋习</a>
-</h2>
-<p>长久生活在农村地区的人而言，女性不被允许上桌的习惯成为自然；但沉闷的屋子总需要打破，要有阳光照射进来，要有文明的播撒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
