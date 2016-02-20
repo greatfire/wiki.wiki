@@ -27,7 +27,7 @@
 </h2>
 <p>印北爆发贾特人不满政府照顾底层种姓族群政策的大骚乱，军警奉命可当场击毙暴民。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/02/160220_usa_military" target="bbc-mirror">国际纵横：不愿再当世界警察的美国</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国经济增长陷入瓶颈，政府更担心股灾波及社会的稳定。无论从何角度来看，这两个问题都不是一蹴而就能解决的，撤换证监会主席似乎成为唯一选项。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_zika_china_third" target="bbc-mirror">中国确认第三例兹卡病毒 参团旅游过境香港</a>
 </h2>
