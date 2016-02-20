@@ -33,7 +33,7 @@
 </h2>
 <p>英国欧盟公投将在今年6月23日举行，BBC中文网为您答疑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum" target="bbc-mirror">卡梅伦宣布英国6月23日举行欧盟公投</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国经济增长陷入瓶颈，政府更担心股灾波及社会的稳定。无论从何角度来看，这两个问题都不是一蹴而就能解决的，撤换证监会主席似乎成为唯一选项。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_zika_china_third" target="bbc-mirror">中国确认第三例兹卡病毒 参团旅游过境香港</a>
 </h2>
