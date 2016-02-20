@@ -27,7 +27,7 @@
 </h2>
 <p>新华社周六称，肖钢已被免去中国证监会党委书记和主席职务。原中国农业银行董事长刘士余接任中国证监会主席和党委书记。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_eu_uk" target="bbc-mirror">图斯克：英国与欧盟改革方案获一致支持</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国《镜报》称，北京国安队在任命意大利名帅扎切罗尼担任主教练之前曾经为罗杰斯开出丰厚的合同邀请，不过罗杰斯希望暂时告别足坛。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_libya_is_raid" target="bbc-mirror">美军空袭利比亚“伊斯兰国”营地38死</a>
 </h2>
