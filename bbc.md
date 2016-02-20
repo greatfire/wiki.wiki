@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_france_calais_migrants_eviction" target="bbc-mirror">法国将强制拆迁加莱非法“棚户营”</a>
+</h2>
+<p>以偷渡英国为目而在法国加莱一侧长期自然形成的“难民营”即将被强制拆迁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_world_india_curfew_caste" target="bbc-mirror">印度种姓配额引骚乱 军警实弹宵禁</a>
+</h2>
+<p>印北爆发贾特人不满政府照顾底层种姓族群政策的大骚乱，军警奉命可当场击毙暴民。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/02/160220_usa_military" target="bbc-mirror">国际纵横：不愿再当世界警察的美国</a>
 </h2>
 <p>恰逢全球各地冲突不断之时，即使美军最新获得近六千亿美元年度预算似乎也难以应付。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>英国首相卡梅伦表示，与欧盟领袖的谈判协议让英国享有“特殊的地位”，他将“投入全副心力”促成英国继续留在欧盟。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_background_liushiyu_csrc" target="bbc-mirror">新闻人物：中证监新“掌门人”刘士余</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_madrid_icbc_money_laundering" target="bbc-mirror">工行马德里“洗钱”案：第6名高管被逮捕</a>
 </h2>
 <p>西班牙警方说，他们已经逮捕了中国工商银行马德里分行的第6名高管。这是其对该行洗钱和税务诈骗调查的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_vietnam_protest_china" target="bbc-mirror">越南就永兴岛导弹向北京和联合国抗议</a>
-</h2>
-<p>越南说，他们对北京在南中国海的永兴岛上部署地对空导弹表示“深切关注”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_trump_china_ceaseanddesist" target="bbc-mirror">特朗普谈中国：若当选将向中国发“禁令”</a>
-</h2>
-<p>美国共和党参选人特朗普在南卡竞选时说，一旦当选将向中国等政府签发“法院禁令”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
