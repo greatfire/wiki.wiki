@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160220_csrc_regulator_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免  刘士余接任</a>
+</h2>
+<p>新华社周六称，肖钢已被免去中国证监会党委书记和主席职务。原中国农业银行董事长刘士余接任中国证监会主席和党委书记。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_eu_uk" target="bbc-mirror">图斯克：英国与欧盟改革方案获一致支持</a>
 </h2>
 <p>欧洲理事会主席图斯克表示，有关英国与欧盟的改革方案获得了一致支持。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_harper_lee_death" target="bbc-mirror">美国经典小说《梅冈城故事》作者逝世</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>重点讨论英国是否继续留在欧盟以及欧盟接待难民政策的欧盟峰会仍然在继续，各国领导人可能会在周五夜间继续谈判。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160219_press_china_funeral_sce" target="bbc-mirror">英媒：中国老人活出殡 美拉盟友联合制华</a>
 </h2>
 <p>英媒19日有关中国报道包括山东老汉活出殡，美国吁盟友共同对付中国等等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_japan_senkaku_diaoyu_island_china" target="bbc-mirror">东京都建议日本政府建设钓鱼岛</a>
-</h2>
-<p>东京都知事舛添要一接受《产经新闻》专访，声称他已向日本政府提交了在尖阁诸岛（中国称钓鱼岛）建设渔业和环保设施的提案，“希望政府对这一战略性活用方案尽快做出决定”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
