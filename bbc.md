@@ -45,7 +45,7 @@
 </h2>
 <p>美军在利比亚空袭极端组织“伊斯兰国”武装营地，打死至少38名武装分子，相信击毙该组织负责指挥的一名高级成员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_uk_eu_summit" target="bbc-mirror">避免英国脱欧 欧盟峰会谈判再“开夜车”</a>
 </h2>

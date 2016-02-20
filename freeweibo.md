@@ -54,7 +54,7 @@
 </h2>
 <p>//@汉商天民:众人诺诺，一士谔谔？//@可可-cm10: //@谓贤:和平时期的民族英雄！<br><br>RE: 此人红了！他不姓党？<br><img src="http://ww2.sinaimg.cn/large/62c109c2jw1f153tzn85ij20cr0hs76b.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3944511354975829" target="freeweibo-mirror">说实话，我怎么会有感觉现在还没删帖是在钓鱼？？//@章诒和:…</a>
 </h2>
