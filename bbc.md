@@ -57,7 +57,7 @@
 </h2>
 <p>精神病在很多地方仍是个禁忌话题。但在台湾，最近几年采取了不少改善精神病患者的措施。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_abe_rebukes_slave_remark" target="bbc-mirror">日首相安倍批发表奥巴马“奴隶”言论议员</a>
 </h2>
