@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_election2016" target="bbc-mirror">美国2016大选：内华达和南卡州开始初选</a>
+</h2>
+<p>美国民主与共和两党的竞选者为争夺本党总统侯选人提名，开始第3轮关键性初选。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_peterliang_chinese" target="bbc-mirror">美国华社发起声援华裔警察梁彼得大游行</a>
 </h2>
 <p>美国华社在数十个城市发起游行，声援巡逻时因手枪走火误杀非裔青年获罪的纽约华裔警员梁彼得。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_uk_eu_summit" target="bbc-mirror">避免英国脱欧 欧盟峰会谈判再“开夜车”</a>
 </h2>
 <p>重点讨论英国是否继续留在欧盟以及欧盟接待难民政策的欧盟峰会仍然在继续，各国领导人可能会在周五夜间继续谈判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
-</h2>
-<p>在iPhone手机经过非授权厂商维修出现死机现象发生之后，苹果公司向iPhone用户表示道歉，并提供了一个解决方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
