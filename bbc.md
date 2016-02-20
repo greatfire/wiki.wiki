@@ -21,7 +21,7 @@
 </h2>
 <p>首相卡梅伦在宣布欧盟谈判成果后不久宣布6月公投；欧媒点评改革谈判中的得与失。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum_know_how" target="bbc-mirror">英国欧盟公投：究竟怎么回事？</a>
 </h2>
