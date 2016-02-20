@@ -50,7 +50,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保住特殊地位 英国六月公决是否留在欧盟</a>
 </h2>
@@ -232,7 +232,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hyxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会主席肖钢下台 汤换了 药呢？</a>
 </h2>
@@ -286,7 +286,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hyxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会主席肖钢下台 众多网民“喜大普奔”</a>
 </h2>
