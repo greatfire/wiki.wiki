@@ -21,7 +21,7 @@
 </h2>
 <p>中国经济增长陷入瓶颈，政府更担心股灾波及社会的稳定。无论从何角度来看，这两个问题都不是一蹴而就能解决的，撤换证监会主席似乎成为唯一选项。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_zika_china_third" target="bbc-mirror">中国确认第三例兹卡病毒 参团旅游过境香港</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国著名女作家作者哈波李在家乡阿拉巴马州门罗维尔逝世，享寿89岁。她的经典小说《梅冈城故事》1961年获得普立兹奖。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_rogers_china" target="bbc-mirror">英媒：国安曾邀罗杰斯执教丰厚报价遭拒</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美军在利比亚空袭极端组织“伊斯兰国”武装营地，打死至少38名武装分子，相信击毙该组织负责指挥的一名高级成员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_uk_eu_summit" target="bbc-mirror">避免英国脱欧 欧盟峰会谈判再“开夜车”</a>
 </h2>

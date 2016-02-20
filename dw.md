@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HyxT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新国会开议 《总统职务交接条例》朝野角力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）首度掌控国会的民进党在立法院开议第一天提出《总统职务交接条例》草案，未遭国民党阻挡，顺利完成一读，交付司法及法制委员会审查。草案除了明订禁止高阶文官调动、暂停争议性政策、新政策与新预算等四大重点外，也规范"看守期间"不得签订国际条约和两岸协议"。</p>
+<p>
+国民党立院党团书记长林德福表示，国民党团不反对总统交接作法的规范，但问题是交接条例不要去抵触宪法。立法院施政总质询结束已是4月初，法案即使三读通过也是下次政党轮替才适用，国民党支持周延审查，应该好好举行公听会加以研议。</p>
+<p>
+<b>国民党团要求退回党产相关法案</b></p>
+<p>
+民进党立委李俊俋认为，执政党在大选前后异常调动安插人事，且国民党团也曾于2008年提出总统职务交接条例修正草案，现在竟说《总统职务交接条例》违宪，其面对总统职务交接法制化之态度，令人匪夷所思。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%9B%BD%E4%BC%9A%E9%A6%96%E6%AC%A1%E6%94%BF%E5%85%9A%E8%BD%AE%E6%9B%BF/a-19016330" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾国会首次政党轮替</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾新国会本周一（2月1日）开议，民进党在立法院席次第一次单独过半，民进党籍人士也首次当选议长。专家学者解析新国会对台湾民主政治的影响。 (01.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E5%9B%BD%E4%BC%9A%E4%B8%8A%E4%BB%BB-%E6%B0%91%E8%BF%9B%E5%85%9A%E4%BA%BA%E9%A6%96%E4%BB%BB%E7%AB%8B%E6%B3%95%E9%99%A2%E9%95%BF/a-19015114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾新国会上任 民进党人首任立法院长</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾新一届立法委员周一上任，在大选中取得国会过半席位的民进党，首次成为立法院“龙头”。同日，马英九政府的“看守内阁”周一宣誓就职。 (01.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%96%B0%E5%9B%BD%E4%BC%9A%E9%BE%99%E5%A4%B4%E4%B9%8B%E4%BA%89-%E8%94%A1%E8%8B%B1%E6%96%87%E7%9A%84%E6%84%8F%E5%BF%97%E5%B1%95%E7%8E%B0/a-19012952" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">新国会龙头之争 蔡英文的意志展现</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在台湾国会改选首度取得过半席次的民进党，终于敲定推举苏嘉全、蔡其昌争取立法院正副院长，虽然民进党主席蔡英文强调，她没有介入，但外界认为这是蔡英文总统胜选后的强势作为。 (30.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%94%BF%E5%B1%80%E7%A9%BA%E7%AA%97%E6%9C%9F%E9%97%AE%E9%A2%98%E9%9A%BE%E8%A7%A3/a-19000185" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾政局空窗期问题难解</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾执政党国民党在上周的总统和立委选战双输，马英九总统拋出由国会多数党组阁的建议，但胜选的民进党主席蔡英文拒绝接受，台湾政局的空窗期问题难解。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>另外，由民进党立委提出的清理不当党产等相关法案，国民党团都要求退回，绿营也未动用人数优势强渡关山，只有《政党法》成功交付委员会。 林德福说，国民党不反对讨论政党法，若真有不当党产，欢迎民进党提告，要没收充公都可，且若修法应在《政党法》草案设专章一并规画，所有政党适用才行。而提案的民进党立委陈亭妃表示，条例内容非针对特定政党，而是让各政党财产更公开透明，接受正当监督。</p>
+<p>
+<b>时代力量表现积极</b></p>
+<p>
+新国会开议，除了民进党强势主导，被视为泛绿阵营的时代力量同样表现积极，提出该党版本的《总统副总统交接条例》草案，执行党主席黄国昌指出，鉴于目前交接期过长，特别在草案中规范，交接期逾60日者，现任总统与候任总统经过商议，获得全体立委3分之2同意后，得提前其卸任日期。</p>
+<p>
+台湾总统大选投票日是2012年改为与立委选举同日，在1月举行，却造成新总统5月20日才就职，空窗期过长。但如果把立委与总统选举同时移到3月，就必须透过修宪，这又是一桩大工程。学界建议不如修法，将总统选举投票日恢复原先惯例于3月中、下旬改选，如此既能避免政权交接空窗期过长，也避免交接条例可能出现宪政争议。毕竟宪法明定总统任期4年，不该以法律限制总统职权，总统任期未结束，国家不能没领导，但一个国家有两个主导者也是怪象。</p>
+<p>
+<b>政权交接仍如期启动</b></p>
+<p>
+马英九总统则表示，无论是四年前或八年前当选，都是跟民众四年的约定、不能打折扣，要他提前辞职不是正常的宪政状态。马总统并说，既然他提议多数党组阁未获总统当选人蔡英文支持，行政部门就不能松懈，这也是他不建议使用"看守"的原因。因为看守内阁非宪政制度与惯例，未来三个月该做的一定要做，要留下民众怀念的纪录，才有再执政机会。</p>
+<p>
+总统交接条例虽有争议，政权交接仍必须启动。总统府与民进党政权交接小组周五举行首次会商，达成三点共识，包括双分尽快提出联系对口名单，以办理交接；总统府、国安会交接依相关规定、双方协调后办理；行政院所提出《520交接作业实施要项》，请接任小组尽速定案。</p>
+<p>
+<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hygb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“慰安妇”纪念馆与“三七节”争论</a>
 </h2>
 <p>
@@ -339,7 +411,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库尔德武装称对安卡拉袭击负责</a>
 </h2>
@@ -1006,56 +1078,6 @@ rechts
 <b>军方再次受到袭击</b></p>
 <p>
 土耳其东南部是库尔德人聚居区，军方对该地区的库尔德工人党一直加以严厉打击。安卡拉爆炸案发生后，军方的一个车队在该地区再次成为袭击的目标。袭击至少导致6人死亡，多人受伤。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HxOJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔成为联合国秘书长有戏吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）让默克尔成为潘基文的继任者？这样的可能性再次被提起。联合国秘书长潘基文的前通信助理在《纽约时报》上发表观点认为，德国总理默克尔是下任联合国秘书长的完美人选。文章中列举了所有"为何要让默克尔成为继任人选的无可辩驳的逻辑"。</p>
-<p>
-文章是这么解释的："她是女性，受到东欧国家欢迎，了解俄罗斯，可以成为俄美之间的桥梁。在难民危机中，她还展现出人道主义的一面，结合她在欧元区危机等情况中展现出的毋庸置疑的领导技巧，让她成为极具吸引力的人选。"</p>
-<p>
-文章总结称："要领航这个冲突超越国界的多元新世界极具困难度，但若有什么人可以满足要求迎接挑战，也许就是这位德国总理。"</p>
-<p>
-<b>溢美之词</b></p>
-<p>
-这或许是最积极评价默克尔接任联合国秘书长的一篇文章，但肯定不是国际媒体首次在设想潘基文继任人选时提及默克尔。就在上个月，《金融时报》曾指出，默克尔参选联合国秘书长存在"政治变数"。德国《图片报》去年9月则刊登了一篇题为"默克尔会不会成为新一任联合国秘书长？"的文章。虽然默克尔本人并未回应是否参选联合国秘书长的传言，熟悉联合国的国际专家们却同意，默克尔是合适人选。</p>
-<p>
-比利时鲁汶大学全球治理研究中心主席武特斯（Jan Wouters）表示："鉴于她所拥有的资历，她必能成为优秀的联合国秘书长。"</p>
-<p>
-牛津大学国际公法教授萨鲁什（Dan Sarooshi）也认为，结合默克尔的刚强性格以及对和平及安全的承诺，她将是出色的人选。</p>
-<p>
-日内瓦高级国际关系及发展学院（The Graduate Institute）的国际关系及政治学教授比尔斯台克（Thomas J. Biersteker）指出，默克尔或将是个优秀候选人，"拥有久经考验的领导和管理能力，强大的政治能力，还结合（联合国）所寻找的两项特质（这名女领导人来自靠近东欧的前东德，也可以说当地曾经是东欧的一部分）。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19056215/18981480" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18981480_401,00.jpg" alt="Ban Ki-moon " title="联合国秘书长潘基文即将在2016年底卸任"></a>
-<p>联合国秘书长潘基文即将在2016年底卸任</p>
-</div> <p>
-<b>缺乏实权</b></p>
-<p>
-柏林国际公共政策学院院长贝内尔（Thorsten Benner）则对默克尔成为接任人选持保留态度。"媒体和观察家进行这样的讨论是好事，但这却不是非常严肃的讨论。"贝内尔认为，如果仔细思考联合国秘书长一职对默克尔究竟有多少吸引力，人们会发现这个职位并不吸引默克尔。</p>
-<p>
-"联合国秘书长所拥有的只有话语权。默克尔从来不是能高谈阔论或特别喜欢宣布重大消息之人。"不过，虽然比起德国总理的职务，联合国秘书长确实缺少政治实权，但却也不一定会让当事人打退堂鼓。</p>
-<p>
-<b>其它的障碍</b></p>
-<p>
-"与德国总理的职务相比，这是一份截然不同的工作，但或许正是她所寻求的。" 武特斯如是说。"我不认识她，也不知道在德国政界居于高位多年是什么感觉，但我能想象，在某些时候你会渴望不同的挑战。"</p>
-<p>
-不过除了默克尔的个人意愿外，要成为潘基文的接班人还有更多实际的门槛。</p>
-<p>
-比尔斯台克介绍，首先必须经历高度政治化以及漫长的提名过程，接下来还得看五个安理会常任理事国是否做好准备，接受默克尔在担任联合国秘书长时将展现的能力和自主性。贝内尔还指出，联合国秘书长在面对地缘政治冲突引发的大型危机时，难以取得实际的成果。</p>
-<p>
-但武特斯认为，这或是正是默克尔适合进入联合国的原因。他表示："在我看来，联合国面对的最大问题和挑战是它可能变得无关紧要。全球的状况如此不佳，我们或将看到二战后小心建构起的整个全球框架颠覆。在全球层面上还有许多重要的事情待办，某种程度上我们正需要默克尔这样的人。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
