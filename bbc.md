@@ -33,7 +33,7 @@
 </h2>
 <p>英国《镜报》称，北京国安队在任命意大利名帅扎切罗尼担任主教练之前曾经为罗杰斯开出丰厚的合同邀请，不过罗杰斯希望暂时告别足坛。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_libya_is_raid" target="bbc-mirror">美军空袭利比亚“伊斯兰国”营地38死</a>
 </h2>
