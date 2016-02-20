@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦表示，与欧盟领袖的谈判协议让英国享有“特殊的地位”，他将“投入全副心力”促成英国继续留在欧盟。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_background_liushiyu_csrc" target="bbc-mirror">新闻人物：中证监新“掌门人”刘士余</a>
 </h2>
