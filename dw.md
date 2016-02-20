@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hz5G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德成功连任IMF总裁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，拉加德已经正式再次当选为国际货币基金组织（IMF）总裁。不过鉴于全球经济增速放缓，一系列新兴工业国家也深陷危机之中，拉加德的第二个五年任期不会比第一个轻松。</p>
+<p>
+国际货币基金组织的两个最大债务国--希腊和乌克兰目前的经济状况仍然是岌岌可危，而新挑战又不断浮现：中国经济增长的疲软和全球范围内的物价下跌，中东地区战乱频仍，以及对于发达国家可能重新陷入萧条泥潭的恐惧等。</p>
+<p>
+据悉，由这位60岁的法国前财长连任IMF总裁的决定没有受到任何的质疑，该组织执行董事会一致表决通过。</p>
+<p>
+拉加德将继续领导国际货币基金组织的2600名工作人员，管理超过1万亿美元的资金，用来为深陷财政危机的国家提供支援，并且在必要的情况下指导相关国家推动改革。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062722/18986811" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18986811_404,00.jpg" alt="Athener Alltag in der Krise " title="雅典的一家商店写出降价的标语以招徕顾客"></a>
+<p>雅典的一家商店写出降价的标语以招徕顾客</p>
+</div>
+<p>这样的过程往往在政治层面举步维艰。以希腊为例，距离该国获得第一批救助贷款已经六年了，但是与之相关的政治争论仍然在全球政要、银行家和经济学家之间激烈进行。</p>
+<p>
+"董事会作出的这一决定也是对拉加德女士在第一任期中表现出的坚强而智慧的领导能力予以赞许"，执行董事会主席莫真（Aleksei Mozhin）表示，"在全球经济动荡的时期，拉加德女士加强了国际货币基金组织通过政策咨询、能力建设以及财政支援等方式来对成员国提供支持的能力。"</p>
+<p>
+拉加德于2011年接任国际货币基金组织总裁一职，她的前任斯特劳斯-卡恩（Dominique Strauss-Kahn）在此之前因性丑闻而辞职。在欧洲经济危机期间，拉加德凭借拯救希腊、爱尔兰和葡萄牙的大规模救助行动而赢得了声望。</p>
+<p>
+此外，她还成功推进了该组织内部的改革，包括赋予像中国这样的新兴经济体更多的发言权，结束了欧、美、日长期占主导地位的数十年历史。</p>
+<p>
+拉加德本人表示，非常"乐意"接受第二个任期的任务，继续领导拥有188个成员国的国际货币基金组织。但她也提到了在过去五年中所吸取的一大教训，就是一国金融货币政策会对其它国家产生负面"溢出效应"。IMF应该加强在为成员国提供政策咨询方面所发挥的作用。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保住特殊地位 英国六月公决是否留在欧盟</a>
 </h2>
 <p>
@@ -415,7 +450,7 @@
 据新华社报道，接替肖钢出任中国证监会主席兼党委书记的刘士余曾担任中国人民银行副行长一职，从2014年10月起担任中国农业银行党委书记，2个月后担任中国农业银行董事长。刘士余同肖钢经历相同，都长期从事于金融领域。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br><br><br><br><br></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HyxT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新国会开议 《总统职务交接条例》朝野角力</a>
 </h2>
@@ -1206,77 +1241,6 @@ rechts
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
 <p>
 <em>政治学家、汉学家克罗伊策尔（Peter Kreuzer）是德国黑森州和平与冲突基金会莱布尼茨研究所（Leibniz-Institut Hessische Stiftung Friedens- und Konfliktforschung）的董事会成员。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HyKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布加大制裁朝鲜力度</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%83%85%E6%8A%A5%E6%9C%BA%E6%9E%84%E7%A7%B0%E5%B9%B3%E5%A3%A4%E6%AD%A3%E5%9C%A8%E5%87%86%E5%A4%87%E9%92%88%E5%AF%B9%E9%9F%A9%E5%9B%BD%E7%9A%84%E8%A2%AD%E5%87%BB/a-19055291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">情报机构称平壤正在准备针对韩国的袭击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国国家情报院称朝鲜正在准备针对韩国的袭击。与此同时，一年一度的美韩联合军演即将以超出以往的规模强势登场。 (18.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8Ef22%E9%9A%90%E5%BD%A2%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E9%9F%A9%E5%9B%BD%E7%A4%BA%E5%A8%81%E6%9C%9D%E9%B2%9C/a-19053335" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美F22隐形战机飞越韩国“示威”朝鲜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在朝鲜最近进行核试验和导弹试验的背景下，4架美国隐形战机周三（2月17日）飞越韩国领空，抵达首尔附近一个空军基地并在那里部署，以展示实力。 (17.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AF%B9%E6%9C%9D%E9%B2%9C%E5%8F%91%E5%87%BA%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3/a-19032821" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国对朝鲜发出强烈谴责</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联合国安理会对朝鲜发射火箭的行为表示谴责，表示将尽快通过新决议，采取重大措施。英国驻联合国副大使表示，朝鲜在中国农历大年三十进行发射："如果我是中国的一名高层官员，我会对这件事的发生非常恼火。" (08.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%B0%A2%E5%BC%B9%E8%AF%95%E9%AA%8C%E6%88%90%E5%8A%9F-%E5%90%84%E5%9B%BD%E7%82%B8%E5%BC%80%E4%BA%86%E9%94%85/a-18962603" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称氢弹试验成功 各国“炸开了锅”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 朝鲜6日宣布首次成功进行氢弹试验后，中国表示未被提前告知，将传唤朝鲜大使。虽然消息尚未被各方证实，日、韩、德、美、英、法、俄，以及欧盟和北约皆作出回应。 (06.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> (德国之声中文网)今年1月初，朝鲜试爆了一枚核武器；2月初，又试射了一枚被外界认为是弹道导弹的火箭。西方国家认为，这是对联合国相关决议的侵犯。美国等国担心，此次朝鲜试射的是一枚可以装载核弹头的远程弹道导弹，射程或可达美国本土。</p>
-<p>
-上周，美国参众两院已经通过了加强对朝制裁的法案，法案受到了共和党与民主党议员的高票支持。根据该法案，美国应当切断相关的资金来源，以防被朝鲜政权用于制造可装载于弹道导弹的小型核弹头；并采取措施来应对朝鲜发起的网络攻击以及侵犯人权现象。此外，美国国会还计划在今后5年间拨款5000万美元，用于向朝鲜境内播放广播节目；这笔钱同时还将用于购置通信设备、帮助人道救援机构。</p>
-<p>
-美国众议院外交委员会主席罗伊斯(Ed Royce)表示，此轮制裁是直接针对同金正恩政权做生意的企业以及金融机构，"这将切断朝鲜的资金流"。罗伊斯强调，制裁将导致金正恩不再有钱去镇压民众、扩充军力、开发武器。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19059829/19036708" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19036708_404,00.jpg" alt="Nordkorea startet Atomreaktor neu" title="朝鲜近期还重新启动了核反应堆"></a>
-<p>朝鲜近期还重新启动了核反应堆</p>
-</div> <p>
-<b>扩大美韩军演规模</b></p>
-<p>
-同时，美国与韩国还有意进行一次更大规模的联合军事演习。据韩国方面的消息，届时美军参演的人数将会是原先计划的四倍。韩联社引述韩国国防部长韩民求的消息称，本年度的"关键决断"电脑模拟推演，参演美军人数将会达到1.5万人，远远超过去年的3700人；韩国方面的参演人数也将增加。</p>
-<p>
-周四早些时候，韩国总统朴瑾惠也宣布将加大对朝制裁力度。</p>
-<p>
-多年来，朝鲜的核武器以及弹道导弹开放计划一直是国际社会的焦点议题。而旨在解决这些问题的朝核问题六方会谈自2009年起便宣告中断。尽管中国等国曾多次尝试重开六方会谈，但都以失败告终。据外界估计，目前，平壤政权已经拥有多枚核武器。西方国家猜测，朝鲜投入巨资开发核武器、弹道导弹是为了加大谈判筹码，从而换取更多的经济利益；但是掌权者金正恩也被认为是一个难以预测的人物。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
