@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦周六（2月20日）宣布，将在今年6月23日举行是否脱离欧盟的全民公投。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_france_calais_migrants_eviction" target="bbc-mirror">法国将强制拆迁加莱非法“棚户营”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>恰逢全球各地冲突不断之时，即使美军最新获得近六千亿美元年度预算似乎也难以应付。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_eu_uk_agreements" target="bbc-mirror">卡梅伦：“特殊地位”将促使英国续留欧盟</a>
 </h2>
