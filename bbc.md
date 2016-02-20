@@ -27,7 +27,7 @@
 </h2>
 <p>欧洲理事会主席图斯克表示，有关英国与欧盟的改革方案获得了一致支持。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_harper_lee_death" target="bbc-mirror">美国经典小说《梅冈城故事》作者逝世</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>重点讨论英国是否继续留在欧盟以及欧盟接待难民政策的欧盟峰会仍然在继续，各国领导人可能会在周五夜间继续谈判。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
 </h2>
