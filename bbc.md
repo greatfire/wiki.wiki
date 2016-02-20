@@ -69,7 +69,7 @@
 </h2>
 <p>恰逢全球各地冲突不断之时，即使美军最新获得近六千亿美元年度预算似乎也难以应付。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_eu_uk_agreements" target="bbc-mirror">卡梅伦：“特殊地位”将促使英国续留欧盟</a>
 </h2>
