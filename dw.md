@@ -52,7 +52,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hz91?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：世界大国的诱人魅力</a>
 </h2>
@@ -96,7 +96,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hz5G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德成功连任IMF总裁</a>
 </h2>
@@ -656,7 +656,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxXo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">写给昂纳克的那些信</a>
 </h2>
