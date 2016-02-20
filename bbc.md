@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_peterliang_chinese" target="bbc-mirror">美国华社发起声援华裔警察梁彼得大游行</a>
+</h2>
+<p>美国华社在数十个城市发起游行，声援巡逻时因手枪走火误杀非裔青年获罪的纽约华裔警员梁彼得。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_libya_serbia" target="bbc-mirror">美军空袭利比亚打死两名被绑塞尔维亚人</a>
+</h2>
+<p>塞尔维亚政府表示，周五（2月19日）美军对利比亚“伊斯兰国”武装营地空袭的死者中，包括两名去年11月就被劫持的塞尔维亚使馆人员。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_fiji_cyclone" target="bbc-mirror">超强飓风冲击下斐济全国实行宵禁</a>
 </h2>
 <p>有史以来最强的飓风“温斯顿”吹袭斐济，该国宣布处于天灾之中。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>首相卡梅伦在宣布欧盟谈判成果后不久宣布6月公投；欧媒点评改革谈判中的得与失。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum_know_how" target="bbc-mirror">英国欧盟公投：究竟怎么回事？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160219_apple_error53" target="bbc-mirror">苹司为Error 53道歉 推出更新版</a>
 </h2>
 <p>在iPhone手机经过非授权厂商维修出现死机现象发生之后，苹果公司向iPhone用户表示道歉，并提供了一个解决方案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160219_video_taiwan_mental_health" target="bbc-mirror">视频：台湾精神病患者重拾信心</a>
-</h2>
-<p>精神病在很多地方仍是个禁忌话题。但在台湾，最近几年采取了不少改善精神病患者的措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_abe_rebukes_slave_remark" target="bbc-mirror">日首相安倍批发表奥巴马“奴隶”言论议员</a>
-</h2>
-<p>在日本一名议员表示美国总统奥巴马身上流着“奴隶的血液”引发争议后，日本首相安倍晋三对此发出严厉的谴责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
