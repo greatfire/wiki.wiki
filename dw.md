@@ -17,6 +17,88 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保住特殊地位 英国六月公决是否留在欧盟</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)英国与其他各成员国的谈判，也是本届欧盟峰会的重头戏之一。英国政府此前向欧盟提出了几项特殊的改革要求，并以此作为其避免退出欧盟的前提条件。</p>
+<p>
+周五深夜(2月19日)，欧盟理事会主席图斯克(Donald Tusk)在推特上透露，欧盟各国已经达成共识，一致支持新的法规。而欧盟委员会主席容克(Jean-Claude Juncker)则说，此次达成的共识不论对英国还是其他成员国而言，都是公平的。德国总理默克尔也对共识表示欢迎，但同时也称形成共识的过程是"艰难的"。</p>
+<p>
+英国首相卡梅伦也由此确保了英国在欧盟内的特殊地位。他在推特上表示，周六他就将这份欧盟改革方案转达给英国内阁。卡梅伦在周五深夜的新闻发布会上还说，"大不列颠永远不会成为欧洲超级国家的一部分，英国也永远不会接纳使用欧元。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062256/19062097" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19062097_404,00.jpg" alt="Brüssel EU Gipfel - David Cameron" title="卡梅伦在谈判达成共识后召开了新闻发布会"></a>
+<p>卡梅伦在谈判达成共识后召开了新闻发布会</p>
+</div> <p>
+在与欧盟发面达成此份共识后，卡梅伦将努力促使英国留在欧盟内。他说，他相信现在的改革共识足以说服英国民众留在欧盟，"我将全身心地投入，说服英国民众留在改革后的欧盟内。"</p>
+<p>
+三年前，卡梅伦率领的保守党在选战中承诺，一旦胜选，就让民众来决定英国是否留在欧盟内。</p>
+<p>
+<b>英国的特殊条件</b></p>
+<p>
+卡梅伦还透露，根据此份共识，来自其他欧盟国家的劳动者须在四年以后才有权获得全额社会福利，英国政府将能够在今后7年内执行此项规定。这也是英国提出的特殊要求中，最受争议的部分。</p>
+<p>
+还有一些英国的特殊要求也得到了满足，其中包括保留更多的国家主权；保护伦敦作为金融中心的地位；提高国家的竞争力；增加在欧元区内的话语权；并在社会福利保险系统不堪重负的情况下取消向来自其它欧盟国家的公民发放福利。最后一条要求尤其遭到了东欧国家的反对。</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">After an EU breakfast became brunch then lunch, Angela Merkel was seen popping out for chips as EU talks continue<a href="https://t.co/1nbtXh8kv8">https://t.co/1nbtXh8kv8</a></p>— ITV News (@itvnews) <a href="https://twitter.com/itvnews/status/700743363880837120">February 19, 2016</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+(周五晚的会议间歇，德国总理默克尔步行离开会场，前往布鲁塞尔当地一家著名小吃店，购买了一客薯条。这一场面被不少路人抓拍，英国独立电视台播放了其中一段视频。)</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%AE%A1%E5%88%92%E4%B8%89%E6%9C%88%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%8F%AC%E5%BC%80%E7%89%B9%E5%88%AB%E5%B3%B0%E4%BC%9A/a-19059827" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟计划三月与土耳其召开特别峰会</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>鉴于日益加深的难民危机，欧盟决定与土耳其在三月初召开特别峰会。欧盟委员会主席容克强调，同土耳其的合作是欧盟的优先目标。 (19.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AE%BE%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90-%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%8C%A8%E6%89%B9/a-19059482" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">设定难民上限 欧盟峰会上奥地利“挨批”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最新一轮欧盟峰会不会就解决难民危机达成新的协定。而奥地利一意孤行的做法也使它与欧盟的关系陷入紧张。在避免“英国退盟”的问题上，虽然各方立场坚定，但也有谨慎乐观的态度浮出水面。 (18.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8A%9B%E9%98%BB%E8%8B%B1%E5%9B%BD%E9%80%80%E6%AC%A7-%E6%AC%A7%E7%9B%9F%E5%86%8D%E6%AC%A1%E8%AE%A9%E6%AD%A5/a-19020589" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">力阻英国退欧 欧盟再次让步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了阻止英国退出欧盟，布鲁塞尔决定作出更多让步，网开一面允许英国享受特殊待遇，其中包括有权限制来自其他欧盟国家的居民在英国获得某些社会福利。
+(02.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>希腊差点搅局成功</strong></p>
+<p>
+此次欧盟峰会于周四晚间开始，除了与英国方面的谈判，另一项重头戏是难民政策。不过，由于土耳其总理达武特奥卢(Ahmet Davutoglu)因安卡拉恐怖袭击事件而缺席峰会，与会各方决定在两星期后再召开一次特别峰会，讨论难民危机。</p>
+<p>
+而希腊也在此次峰会上提出了要求：在3月份的难民问题特别峰会之前，欧盟内部不应再关闭边境，否则希腊就不同意此次峰会之改革方案。不过最终，各成员国还是就改革方案达成了一致。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hz2j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外企将被禁止在华从事网络出版</a>
 </h2>
 <p>
@@ -458,7 +540,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HxXo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">写给昂纳克的那些信</a>
 </h2>
@@ -1198,36 +1280,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HyF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">设定难民上限 欧盟峰会上奥地利“挨批”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在本周四（2月18日）开幕的欧盟峰会上，奥地利为接收难民设定上限的做法引起欧盟各国领导人抗议。欧盟委员会表态称，奥地利的做法违反了国际法，必须重新考量相关政策。奥地利总理法伊曼（Werner Faymann）反驳称："法律上的事情应该由法律学者来作答。我从政治的角度来说：不会改变之前的决定。"</p>
-<p>
-1月20日，奥地利制定了接收难民的上限，决定2016年只接收37500名申请庇护者。维也纳之前表示，将每天前往德国的难民数量上限定为3200人。此外，奥地利每天计划最多受理80个来自南部边境的难民避难申请。这样才能保证不超过37500名难民的年度上限。</p>
-<p>
-欧盟的难民事务委员阿夫拉莫普洛斯（Dimitris Avramopoulos）在一封书面表态中写道：奥地利限制难民申请的做法违反了欧盟人权公约、日内瓦公约和欧盟基本权利宪章的第18条。意大利总理伦齐（Matteo Renzi）表示："我们无法想象关闭布伦内罗地区(Brenner)的边境"。该地区的公路是连接意大利和奥地利的交通要道之一。</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5172896_4,00.jpg" alt="Europa-Brücke Innsbruck" title="布伦内罗地区(Brenner)的公路是连接意大利和奥地利的交通要道之一"><p>布伦内罗地区(Brenner)的公路是连接意大利和奥地利的交通要道之一</p>
-</div> <p>
-同时，与会的欧盟各国政府领导人希望在难民危机的问题上结束"橡皮图章式的政策"。另外，伦敦政府提出了为避免英国"退盟"而要求欧盟改革的建议。英国首相卡梅伦在峰会上表示：“我会为了英国而奋斗！如果我能够得到一个很好的协议，我会接受它。但我不会接受任何不符合我们利益的协议。”</p>
-<p>
-卡梅伦的谈判对手之一，欧盟理事会主席图斯克（Donald Tusk）表示。“我们正处于艰难、敏感的谈判之中。”他说，目前的情况是“孤注一掷”。立陶宛总统格里包斯凯特（Dalia Grybauskaite）则表示：“每个人都会有自己戏剧性的表现，到最后我们还是会达成协议。”</p>
-<p>
-为了避免退盟，英国于2016年年初向欧盟提出几条“特殊要求”。包括拥有更多的国家主权；保护伦敦作为金融中心的地位；提高国家的竞争力；并在社会福利保险系统不堪重负的情况下取消向来自其它欧盟国家的公民发放福利。最后一条要求尤其遭到了东欧国家的反对。</p>
-<p>
-此次欧盟峰会将持续召开至本周五。目前的议题重点集中在避免英国“退盟”的问题上。由于土耳其发生系列爆炸袭击事件，该国领导人无法按原计划出席峰会。德国总理默克尔因此指出，此次峰会在难民问题上不会达成重大成果。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
