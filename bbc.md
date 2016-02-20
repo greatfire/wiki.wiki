@@ -63,7 +63,7 @@
 </h2>
 <p>证监会主席一职的公众关注度和特殊性让“低调”的前央行官员从任职伊始便迅速成为新闻人物。在资本市场的多事之秋，“刘士余时代”的证监会和中国股市将何去何从？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_ana_csrc_chaiman_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免 —— 谁之过?</a>
 </h2>
