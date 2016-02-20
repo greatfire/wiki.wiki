@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_reactions" target="bbc-mirror">欧媒：英国是欧盟改革谈判“赢家”</a>
+</h2>
+<p>首相卡梅伦在宣布欧盟谈判成果后不久宣布6月公投；欧媒点评改革谈判中的得与失。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum_know_how" target="bbc-mirror">英国欧盟公投：究竟怎么回事？</a>
 </h2>
 <p>英国欧盟公投将在今年6月23日举行，BBC中文网为您答疑。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>印北爆发贾特人不满政府照顾底层种姓族群政策的大骚乱，军警奉命可当场击毙暴民。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/02/160220_usa_military" target="bbc-mirror">国际纵横：不愿再当世界警察的美国</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国经济增长陷入瓶颈，政府更担心股灾波及社会的稳定。无论从何角度来看，这两个问题都不是一蹴而就能解决的，撤换证监会主席似乎成为唯一选项。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_zika_china_third" target="bbc-mirror">中国确认第三例兹卡病毒 参团旅游过境香港</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_china_xi_media" target="bbc-mirror">习近平访问官媒 呼吁增强国际话语权</a>
 </h2>
 <p>中国国家主席习近平周五（2月19日）到访三家官媒，并在中共新闻舆论工作座谈会上呼吁媒体更好地向世界报道中国，加强国际影响力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160219_taiwan_quake_question" target="bbc-mirror">台湾立法院举行地震灾后首次总质询</a>
-</h2>
-<p>台湾立法院于2月19日举行了新立院开议以来的第一次质询。会中聚焦台南地震的灾后重建，以及新科立委“处女秀”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
