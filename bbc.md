@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160221_samsung_s7_s7edge" target="bbc-mirror">三星隆重推出两款旗舰级智能手机</a>
+</h2>
+<p>在巴塞罗那的世界移动通信大会上，三星推出两款规格更高、相机更加优秀的智能手机Galaxy S7和S7 Edge。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击造成数十人死亡</a>
 </h2>
 <p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少30人死亡。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击100多人死亡</a>
 </h2>
 <p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少50人死亡。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_kishida_japan_china" target="bbc-mirror">日媒：中国态度消极 日本外相无望访华</a>
+</h2>
+<p>日本媒体援引消息人士说，因中国方面“态度消极”，日本外相岸田文雄“基本决定”放弃在春季前后访问中国的计划。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_reactions" target="bbc-mirror">欧媒：英国是欧盟改革谈判“赢家”</a>
 </h2>
 <p>首相卡梅伦在宣布欧盟谈判成果后不久宣布6月公投；欧媒点评改革谈判中的得与失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum_know_how" target="bbc-mirror">英国欧盟公投：究竟怎么回事？</a>
-</h2>
-<p>英国欧盟公投将在今年6月23日举行，BBC中文网为您答疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum" target="bbc-mirror">卡梅伦宣布英国6月23日举行欧盟公投</a>
-</h2>
-<p>英国首相卡梅伦周六（2月20日）宣布，将在今年6月23日举行是否脱离欧盟的全民公投。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
