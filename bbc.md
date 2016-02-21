@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_germany_berlin_film_festival" target="bbc-mirror">意大利难民纪录片赢得柏林金熊奖</a>
+</h2>
+<p>一部有关欧洲难民危机的意大利纪录片赢得德国柏林影展最高荣誉——金熊奖。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160220_hongkong_zhengzhonglan" target="bbc-mirror">专访罗冠聪：鱼蛋冲突后中港矛盾恐更多</a>
 </h2>
 <p>香港学联秘书长罗冠聪认为，春节期间香港旺角发生的“鱼蛋冲突”只是引爆点，未来中港间矛盾只会愈来愈多，且不定时会在香港各地再发生。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国民主与共和两党的竞选者为争夺本党总统侯选人提名，开始第3轮关键性初选。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_peterliang_chinese" target="bbc-mirror">美国华社发起声援华裔警察梁彼得大游行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_rogers_china" target="bbc-mirror">英媒：国安曾邀罗杰斯执教丰厚报价遭拒</a>
 </h2>
 <p>英国《镜报》称，北京国安队在任命意大利名帅扎切罗尼担任主教练之前曾经为罗杰斯开出丰厚的合同邀请，不过罗杰斯希望暂时告别足坛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_us_libya_is_raid" target="bbc-mirror">美军空袭利比亚“伊斯兰国”营地38死</a>
-</h2>
-<p>美军在利比亚空袭极端组织“伊斯兰国”武装营地，打死至少38名武装分子，相信击毙该组织负责指挥的一名高级成员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
