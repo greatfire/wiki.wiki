@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 普及政协制度常识[good]//@陈业文新大都: 任总想建立新的参政党？共产新党？[笑cry]</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3944899658750179" target="freeweibo-mirror">SPAM 参政党  cān zhèng dǎng 在中国，指…</a>
 </h2>
@@ -78,7 +78,7 @@
 </h2>
 <p>共产党说为人民服务，无非是为了糊弄傻逼；敢信这种鬼话的，也只有你这样的花痴；[嘻嘻]</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3944774937336167" target="freeweibo-mirror">【 网文 】  新 H 社 春节迎送大大未果</a>
 </h2>
