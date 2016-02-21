@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160221/c21china/" target="nyt-mirror">高调撤换肖钢，习近平的一场赌注？</a>
+</h2>
+<p>习近平似乎希望借此争取时间，挽回其政权因股市危机和经济放缓受损的声誉。但肖钢的继任者并非大胆的改革者，面临严峻考验。习近平对经济的控制欲仍在不断膨胀。                Wang Zhao/Agence France-Presse — Getty Images                2012年，当时担任中国证监会主席的肖钢。                                    China Stringer Network/Reuters                    接替肖钢担任中国证监会主席的刘士余面临很多挑战，其中包括政府领导层自上而下的管理方...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160221/c21britain/" target="nyt-mirror">英国6月23日将就是否留在欧盟举行公投</a>
 </h2>
 <p>卡梅伦强调脱欧将对经济和国家安全产生威胁，但有多名内阁大臣明确表示支持退出。欧盟此前与英国达成协议，在经济、主权和福利问题上对英国做出让步。                Niklas Halle'N/Agence France-Presse — Getty Images                英国首相戴维·卡梅伦周六在伦敦。他表示，自己会建议民众在公投中支持英国继续留在欧盟。                伦敦——英国首相戴维·卡梅伦(David Cameron)周六表示，该国将于6月23日进行全民公投，以决定英国是继续留在欧盟，还是退出。这次公投将对陷入分歧的英国和其他欧洲国家产生...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160218/t18jock/" target="nyt-mirror">铁人三项，富人的运动？</a>
 </h2>
 <p>跑马拉松只需要跑鞋、短裤和水，铁人三项却需要更多装备。在美国，有调查显示，铁人三项参赛选手的年均家庭收入为24.7万美元，个人平均收入为12.6万美元。                 Yana Paskova for The New York Times                保险经纪人马克·布鲁曼克伦兹（中）2013年曾参加夏威夷凯卢阿-科纳的铁人三项世界锦标赛。图为上月他在纽约州布鲁克维尔训练。                                    Yana Paskova for The New York Times                    马克·...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160218/c18db-chips/" target="nyt-mirror">中国收购美芯片企业遭华盛顿抵制</a>
-</h2>
-<p>中国把半导体芯片产业定位为战略核心，加快了海外收购的步伐。此举引起了美国政府的警觉，担心在军事航天领域用途广泛的敏感技术被泄露给中国。                Olivier Douliery/Getty Images                纽约州参议员查克·舒默是对中国买家收购美国一家芯片生产商持警惕态度的民主党人之一。                香港——随着中国公司试图抢购美国科技企业，它们在奥巴马政府和国会内部引发了不安，并遭到强烈反对，导致最新的一次收购尝试以失败告终。最早将硅引入硅谷的公司之一仙童半导体国际公司(Fairchild Semiconductor Int...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

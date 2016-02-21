@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_india_water_crisis" target="bbc-mirror">印度暴力示威后首都新德里面临缺水危机</a>
+</h2>
+<p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_hk_ray_wong_arrested" target="bbc-mirror">香港警方拘捕本土民主前线发言人黄台仰</a>
+</h2>
+<p>香港旺角冲突发生以来，警方已经拘捕70人，其中44人被警方检控参与旺角暴动，另有1人被控非法集结。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_nkorea" target="bbc-mirror">朝鲜媒体证实人民军新总参谋长李明洙</a>
 </h2>
 <p>此前来自韩国的报道称，朝鲜人民军前总参谋长李永吉因搞小圈子、滥用权力、腐败等罪名被处决。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_eu_uk_agreements" target="bbc-mirror">卡梅伦：“特殊地位”将促使英国续留欧盟</a>
 </h2>
 <p>英国首相卡梅伦表示，与欧盟领袖的谈判协议让英国享有“特殊的地位”，他将“投入全副心力”促成英国继续留在欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_background_liushiyu_csrc" target="bbc-mirror">新闻人物：中证监新“掌门人”刘士余</a>
-</h2>
-<p>证监会主席一职的公众关注度和特殊性让“低调”的前央行官员从任职伊始便迅速成为新闻人物。在资本市场的多事之秋，“刘士余时代”的证监会和中国股市将何去何从？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_ana_csrc_chaiman_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免 —— 谁之过?</a>
-</h2>
-<p>中国经济增长陷入瓶颈，政府更担心股灾波及社会的稳定。无论从何角度来看，这两个问题都不是一蹴而就能解决的，撤换证监会主席似乎成为唯一选项。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
