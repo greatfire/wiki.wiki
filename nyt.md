@@ -40,6 +40,24 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21eco/" target="nyt-mirror">《玫瑰之名》作者、畅销学人艾柯去世</a>
+</h2>
+<p>《玫瑰之名》作者、符号学家艾柯19日在意大利逝世，享年84岁。艾柯在学界与文学界有很多捍卫者，但也有不少评论家认为他既缺乏学术的严肃性，也缺乏小说家的才能。                Roberto Serra/Iguana Press, via Getty Images                翁贝托·艾柯去年在意大利博洛尼亚。作为符号学家，艾柯研究符号和象征。                                    Harvest Books                    艾柯的首部小说《玫瑰之名》售出逾1000万册。                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21lovell/" target="nyt-mirror">张爱玲缺失《中国现代文学大红宝书》</a>
+</h2>
+<p>加州大学圣塔芭芭拉分校教授黄运特认为中国现代文学受政治影响深远，其编纂的《中国现代文学大红宝书》中同时收录经典的和罕为人知的作品，但最明显的缺失显然是张爱玲。                Gamma-Keystone, via Getty Images                鲁迅                                    Ed Jones/Agence France-Presse — Getty Images                    莫言                                                     ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21lee/" target="nyt-mirror">《杀死一只知更鸟》作者哈珀·李去世</a>
+</h2>
+<p>《杀死一只知更鸟》讲述阿拉巴马州一座小城里的种族不公，这部作品使哈珀·李一跃成为文学名人，但她从未学会接受这一角色。终其一生，她过着隐居生活，极少公开露面。                The New York Times                1960年《纽约时报》对《杀死一只知更鸟》的书评。                                    Donald Uhbrock/The LIFE Images Collection, via Getty Images                    哈珀·李和父亲亚萨·科尔曼·李，1961年。他是著名律师，也是阿...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160221/c21china/" target="nyt-mirror">高调撤换肖钢，习近平的一场赌注？</a>
 </h2>
 <p>习近平似乎希望借此争取时间，挽回其政权因股市危机和经济放缓受损的声誉。但肖钢的继任者并非大胆的改革者，面临严峻考验。习近平对经济的控制欲仍在不断膨胀。                Wang Zhao/Agence France-Presse — Getty Images                2012年，当时担任中国证监会主席的肖钢。                                    China Stringer Network/Reuters                    接替肖钢担任中国证监会主席的刘士余面临很多挑战，其中包括政府领导层自上而下的管理方...</p>
@@ -129,24 +147,6 @@
 <p>学民思潮组织的领导黄之锋表示，将组建政党，用大约10年的时间推动公投，让选民决定是否在2047年从中国分裂。该组织的几名成员今年秋天将参加当地立法会选举。                Philippe Lopez/Agence France-Presse — Getty Images                黄之锋（左）和罗冠聪（中）去年8月在香港湾仔警署外。                香港——一群希望香港拥有更大自主权的年轻学生正在组建一个政党，希望参加今年的地方选举。对正在境内和多个分离主义运动作斗争的中国领导人来说，此事可能会令他们感到不安。“我们要重夺我们的未来，”学民思潮...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160218/t18gainsbourg/" target="nyt-mirror">柏金和甘斯布，缪斯母女档</a>
-</h2>
-<p>简·柏金和夏洛特·甘斯布这对母女的演技、歌喉和天生的风格都曾备受赞誉，她们是非常大胆的演员，非常懂得怎样使用挑衅的方式，而且她们都知道该怎样成为人们的缪斯。                Gabriel Bouys/Agence France-Presse — Getty Images                简·柏金和她女儿夏洛特·甘斯布的照片，拍摄者是夏洛特同父异母的妹妹凯特·巴里。凯特的摄影作品将在林肯中心电影协推出的“永远的简与夏洛特”中展映。                                    La Cecilia/The Kobal Collection  ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160218/t18kafka-prague/" target="nyt-mirror">在布拉格追寻卡夫卡的足迹</a>
-</h2>
-<p>与卡夫卡有关的景点是这座城市文化历史的核心。但直到天鹅绒革命之后，捷克人才意识到他的重要性。在共产主义时期，因为预言了专制统治，共产主义政权不喜欢他的作品。                Ilvy Njiokiktjien for The New York Times                卡夫卡正是出生在这栋楼里。                                    Sovfoto/UIG, via Getty Images                    青年时期的弗朗茨·卡夫卡。                                       ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160218/t18jock/" target="nyt-mirror">铁人三项，富人的运动？</a>
-</h2>
-<p>跑马拉松只需要跑鞋、短裤和水，铁人三项却需要更多装备。在美国，有调查显示，铁人三项参赛选手的年均家庭收入为24.7万美元，个人平均收入为12.6万美元。                 Yana Paskova for The New York Times                保险经纪人马克·布鲁曼克伦兹（中）2013年曾参加夏威夷凯卢阿-科纳的铁人三项世界锦标赛。图为上月他在纽约州布鲁克维尔训练。                                    Yana Paskova for The New York Times                    马克·...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
