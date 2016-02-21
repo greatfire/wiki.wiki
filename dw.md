@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HzRn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：监禁抗议者带不来和平</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《明报》发表评论《"再见暴动"与"转型正义"》，作者安徒说，自六七之后过了近五十年太平日子的香港，却爆发出一场和半个世纪前大同小异的警民大冲突。如果五十年前那场冲突是可以归咎于 "千疮百孔"的殖民体制， "那今天香港的政治经济困局，青年人的愤怒和不满，社会广泛存在的无力感和躁动感，又岂不明明白白地说明了，五十年来的香港，其实并没有真正脱离那个迟早要把骚动孕育出来的旧体制"。</p>
+<p>
+安徒认为，今年鱼蛋骚乱所给香港的教训正好说明，在新瓶旧酒的新旧殖民并存的体制底下，香港并没有社会和政治基础去维护一个坚实道德权威，去实现反暴力的公民文化。这是因为只要还没有对六七暴动等一系列事与人有一套公允和符合正义和事实的说法，香港去殖历史是是非非的煳涂帐就会回来复仇。"无法抚平的伤口，又再淌血流脓，怨恨又再纠结，被掩埋的记忆又会再被翻开，无论你是否赞同暴力"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19064119/19035020" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035020_404,00.jpg" alt="Hong Kong Krawalle nach Razzia"></a>
+
+</div> <p>
+<b>应该消除滋生仇恨的根源</b></p>
+<p>
+香港《端传媒》发表评论《暴力与非暴力反抗的辩证》，作者莫哲暐反思旺角事件时认为， 不论是主张暴力或非暴力反抗者，都必须问：那个反抗中的"我"究竟是什么？要提倡非暴力反抗，就应指出此种形式有多大的力量，参与者要付出多大代价，展现决心与意志。绝不是随口说"以暴易暴不好"、"暴力无法解决问题"，甚或"谴责所有暴力行为"。在香港，缺乏强大意志及"反抗主体性"的非暴力反抗，很快便会 (或已经) 沦为行礼如仪的政治表态或宣传。提倡"暴力反抗"的人，当然也要展示同样的决心与意志，忠于反抗。而且由于暴力行为难免涉及道德难题，所以主张者必须更加努力，取得道德正当性 (moral justification)。</p>
+<p>
+莫哲暐认为，当下香港，逐步走进绝望政治中。"我们都想要和平，没有人会全心爱暴力；但和平不会因为激进示威者都被监禁而降临。我们都不想被仇恨占据，没有人喜爱生活在仇恨中；但一日不消除滋生仇恨的根源，仇恨一日都不会散去"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19064119/18984178" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18984178_404,00.jpg" alt="Taiwan Wahl Tsai Ing-wen"></a>
+
+</div> <p>
+<b>中共的存在是一个常数</b></p>
+<p>
+台湾《联合报》发表评论《两岸正紧张，蔡英文还先内而后外？》，作者孙扬明说，蔡英文目前的策略思维是先内而后外，先订定下一个台湾内部未来发展策略后，再去考量两岸。"但这作法明显忽略掉对岸与国际因素，结果可能是造成两岸问题的提前爆发"。</p>
+<p>
+孙扬明认为，蔡当下的产业之旅，虽对台湾整体的产业、经贸等进行了解规划，但清楚的是这些需要一个稳定的周边环境。此中关键，即是中国大陆态度。"要记住，中共的存在，是我们所有政策中的常数，不是变数"。</p>
+<p>
+<b>中国南海军事化是美国政府失策</b></p>
+<p>
+台湾《自由时报》发表社论《中国已成麻烦制造者》，指出中国在西沙群岛永兴岛部署先进的地对空导弹系统，开始把有主权争议的南海地区军事化，野心外露，威胁东亚和平，既显现其"说一套、做一套"的一贯作风，也反映美国至今未能阻止中国把南海逐步变成领海的阳谋。</p>
+<p>
+社论认为，"中国在南海肆无忌惮，主因之一是欧巴马（中国大陆译：奥巴马）政府的失策"，它在面对美国军方要求采取必要行动以威吓时，仍寄望透过喊话与对话加以劝阻。"高喊亚洲再平衡的美国，尚未拿出足以支撑口号的有力行动"。</p>
+<p>
+<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HzMu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杰布·布什退出 希拉里、特朗普再下一城</a>
 </h2>
 <p>
@@ -1020,97 +1067,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hyt2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平“检阅”官媒 央视“姓党”示忠</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2月19日，中国国家主席习近平在北京主持召开了"党的新闻舆论工作座谈会"。之前，他分别依次到人民日报、新华社、中央电视台"参观调研"，与中国官媒的工作人员进行互动。</p>
-<p>
-中央电视台为此播出了长达近17分钟的新闻报道。画面中，习近平所到之处掌声雷鸣。各大媒体工作人员起立齐声高喊"总书记好"、"给总书记拜年"。画面上新华社的媒体工作者打出了"我们听党指挥"的大幅字号。在参观中央电视台时，有许多工作人员拥挤在一个工作间的门口，不敢向习近平迈得太近，却争先恐后的高喊着"总书记好"，奋力争取和习近平握手的机会。</p>
-<p>
-习近平向中央电视台北美分部的工作人员提出要求称，要他们客观、真实、全面的"讲好中国故事"。他随后在召开的工作座谈会上表示，"必须把政治方向摆在第一位，牢牢坚持党性原则，牢牢坚持马克思主义新闻观，牢牢坚持正确舆论导向，牢牢坚持正面宣传为主。"</p>
-<p>
-<b>"必须姓党"</b></p>
-<p>
-习近平强调，"党的新闻舆论工作坚持党性原则，最根本的是坚持党对新闻舆论工作的领导。"党和政府主办的媒体是党和政府的宣传阵地，"必须姓党"。</p>
-<p>
-由此，中国媒体必须"姓党"的问题再次被最高领导人习近平作为重点提出。而从网络社交媒体上广为流传的一张照片来看，中央电视台也完全领会了习近平的意思。在一幅巨幕显示屏的红色背景上，打出了"央视姓党、绝对忠诚、请您检阅"的字样。截至发稿，该照片的真实性并未得到证实。</p>
-<p>
-纵览同样受到中国宣传机关审查的网络百科，能够发现与习近平所说媒体必须"姓党"的不同说法。"互动百科"在"新闻媒体"的定义中明确指出："媒体，鉴于其职责, 应该是客观、 真实、中立的，不带有任何政权倾向性的。否则，带有任何政治偏倾的电视、报纸、电台都是不公正的、带有欺骗性的。""百度百科"对"新闻媒体"的定义缺少信息。但其中也没有提出媒体"必须姓党"的概念。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19061964/18886159" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18886159_401,00.jpg" alt="China Smog in Peking" title="习近平要求中央电视台必须“姓党”"></a>
-<p>习近平要求中央电视台必须“姓党”</p>
-</div> <p>
-<b>马克思主义新闻观</b></p>
-<p>
-习近平对党政媒体应该"姓党"的要求还体现在"党的新闻舆论媒体的所有工作，都要体现党的意志、反映党的主张，维护党中央权威、维护党的团结，做到爱党、护党、为党"都要增强"看齐意识，在思想上政治上行动上同党中央保持高度一致"。</p>
-<p>
-同时，习近平在此次调研和召开座谈会的过程中还指出新闻观是"新闻舆论工作的灵魂"。要"深入开展马克思主义新闻观教育"。而根据"百度百科"对"马克思主义新闻观"性质和基础的基本定义，这套理论要求记者"根据事实来描写事实，不能根据希望来描写事实"，并定义报纸是对当权者"孜孜不倦的揭露者"，指出"出版自由是一种基本的自由，是实现其他自由的保证。"</p>
-<p>
-<b>网络舆论的反映</b></p>
-<p>
-在受中国宣传机构屏蔽的推特（Twitter）社交媒体平台上，习近平有关媒体"必须姓党"的表态也引起了一定的反响。署名"波放春风"的推特用户指出："习近平调研，CCTV打出奴性实足的'央视姓党，绝对忠诚，请您检阅'标语，一句大实话道出了央视是党的私器实质，比'党的喉舌'来得更干脆。其实'性党'的原创是习，习在视察解放军报时就强调'军报姓党'"。"用户"波放春风"表示："在中国党领导一切，还有什么不姓党的？独裁者总是如此愚蠢可笑，习就是个逗逼、开心果。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E5%B0%86%E4%B8%AD%E5%9B%BD%E5%B8%A6%E5%90%91%E4%BD%95%E6%96%B9/a-18951749" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：习近平会将中国带向何方？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港学者林和立写了一本关于习近平的新书，《新苏黎世报》周三关注了此事，探讨这位中国一把手以及他所领导下的中国。《世界报》则继续关注中国上周日新通过的反恐法。 (30.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%BA%BA%E7%9A%84%E6%8C%91%E6%88%98/a-17749864" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体人的挑战</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>6月30日至7月2日，德国之声全球媒体论坛（Global Media Forum）在波恩举行，来自100多个国家的2000多名专家与会。凤凰卫视咨询台执行总编、副台长吕宁思是受邀嘉宾之一。德国之声借此机会就香港媒体的发展状况等对他进行了采访。 (06.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A8%81%E8%83%81%E4%B8%96%E7%95%8C%E5%AA%92%E4%BD%93%E7%9A%84%E7%8B%AC%E7%AB%8B%E6%80%A7/a-17429235" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国威胁世界媒体的独立性</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>来自记者无疆界、保护记者委员会及国际记者联会等记者权利组织的报告显示，中共正将媒体审查与自我审查扩大到港澳台及其它外国媒体。
-(13.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%82%AC%E5%B4%96%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/a-17392471" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">悬崖上的中国新闻自由</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际记者联会亚太区发布的2013年中国自由年度报告，称中国新闻自由状况更加恶化，呼吁国际社会尤其是联合国人权理事会履行自己的职责，敦促中国政府开放更多言论空间。 (28.01.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>署名为"小悲"的推特用户写道："央视从来就姓党，这点不用过度解读。真正值得解读的是：央视领导，包括习近平本人都把这次视察看做'检阅'！这才是重点！这帮人从来就没把自己当什么'媒体人'，也从来不把报道的东西看作'新闻'！他们实际上是作为一支专业造假的'军队'而存在的。"</p>
-<p>
-在受中国宣传机构严格审查的社交网络新浪微博上，大部分用户的可见表态都是支持习近平的声音。但同时也有包括"艾露恩之光"在内的用户指出："党和政府主办的媒体必须姓党，那么，中国可以有不是党和政府主办的媒体吗。"新浪微博用户"猎头LeoYang"指出："拿着纳税人的钱兴办的媒体，不为纳税人服务却只为党服务"。用户"靠倒"则对习近平此次媒体放话评论称："恐惧，溢于言表。"</p>
-<p>
-<b>拍马诗？反诗？</b></p>
-<p>
-也就是在习近平到各大官媒"调研"的同时，一篇据称是出自新华通讯社高层领导的"赞美诗"，在中国社交网络广泛流传。未经证实的消息指出，该诗出自新华社参考新闻编辑部副主任蒲立业之手，其中包含"总书记，您的背影我的目光 ……我的手指正让手机滚烫……今天有大片向您问好声，今天有诗撕开我的胸腔。"等让众多网友认为是"阿谀奉承，拍领导马屁"的词句。但也有网友分析称，诗中有关"宣武门如潮的车辆"暗指北京顽疾之交通拥堵，"手指正让手机滚烫"讽刺中国制造业水平。这首诗的"反诗"气质比较严重，其实是一种高级黑。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
