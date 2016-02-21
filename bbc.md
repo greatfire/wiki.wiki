@@ -57,7 +57,7 @@
 </h2>
 <p>塞尔维亚政府表示，周五（2月19日）美军对利比亚“伊斯兰国”武装营地空袭的死者中，包括两名去年11月就被劫持的塞尔维亚使馆人员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_fiji_cyclone" target="bbc-mirror">超强飓风冲击下斐济全国实行宵禁</a>
 </h2>
