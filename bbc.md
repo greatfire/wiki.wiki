@@ -21,7 +21,7 @@
 </h2>
 <p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_hk_ray_wong_arrested" target="bbc-mirror">香港警方拘捕本土民主前线发言人黄台仰</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>富豪特朗普在美国共和党南卡罗来纳州总统初选中获胜，民主党的希拉里·克林顿则攻下内华达州。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_germany_berlin_film_festival" target="bbc-mirror">意大利难民纪录片赢得柏林金熊奖</a>
 </h2>
