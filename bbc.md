@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_air_pollution" target="bbc-mirror">北京拟建“吹霾”廊道　网民质疑不治本</a>
+</h2>
+<p>中国首都北京出台通风廊道规划作为缓解雾霾污染问题对策，消息一出旋即被网民批评治标不治本。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_fiji_cyclone" target="bbc-mirror">超强热带气旋温斯顿吹袭斐济破坏严重</a>
 </h2>
 <p>南太平洋岛国斐济当局正评估超强热带气旋温斯顿所造成之破坏。这是有记录以来吹袭该国最强烈的热带风暴。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160220_csrc_regulator_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免  刘士余接任</a>
 </h2>
 <p>新华社周六称，肖钢已被免去中国证监会党委书记和主席职务。原中国农业银行董事长刘士余接任中国证监会主席和党委书记。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_eu_uk" target="bbc-mirror">图斯克：英国与欧盟改革方案获一致支持</a>
-</h2>
-<p>欧洲理事会主席图斯克表示，有关英国与欧盟的改革方案获得了一致支持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
