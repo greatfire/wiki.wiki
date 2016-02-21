@@ -21,7 +21,7 @@
 </h2>
 <p>在巴塞罗那的世界移动通信大会上，三星推出两款规格更高、相机更加优秀的智能手机Galaxy S7和S7 Edge。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击造成数十人死亡</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>香港旺角冲突发生以来，警方已经拘捕70人，其中44人被警方检控参与旺角暴动，另有1人被控非法集结。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_nkorea" target="bbc-mirror">朝鲜媒体证实人民军新总参谋长李明洙</a>
 </h2>
 <p>此前来自韩国的报道称，朝鲜人民军前总参谋长李永吉因搞小圈子、滥用权力、腐败等罪名被处决。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_corruption_transport" target="bbc-mirror">中国反腐败：原北京交管局长宋建国终审判处无期徒刑</a>
 </h2>
