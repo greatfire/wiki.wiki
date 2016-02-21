@@ -45,7 +45,7 @@
 </h2>
 <p>美国民主与共和两党的竞选者为争夺本党总统侯选人提名，开始第3轮关键性初选。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_peterliang_chinese" target="bbc-mirror">美国华社发起声援华裔警察梁彼得大游行</a>
 </h2>
