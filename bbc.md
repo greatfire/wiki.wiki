@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_germany_migrants" target="bbc-mirror">德国一移民收容所失火 路人“欢呼叫好”</a>
+</h2>
+<p>德国警方透露，东部城镇包岑的一座正在改建成移民收容所的建筑失火，有些路人竟然“欢呼叫好”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_india_water_crisis" target="bbc-mirror">印度暴力示威后首都新德里面临缺水危机</a>
 </h2>
 <p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/02/160220_usa_military" target="bbc-mirror">国际纵横：不愿再当世界警察的美国</a>
 </h2>
 <p>恰逢全球各地冲突不断之时，即使美军最新获得近六千亿美元年度预算似乎也难以应付。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_eu_uk_agreements" target="bbc-mirror">卡梅伦：“特殊地位”将促使英国续留欧盟</a>
-</h2>
-<p>英国首相卡梅伦表示，与欧盟领袖的谈判协议让英国享有“特殊的地位”，他将“投入全副心力”促成英国继续留在欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
