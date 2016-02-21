@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_uk_ianduncansmith" target="bbc-mirror">英大臣与首相唱反调：留欧恐袭风险更大</a>
+</h2>
+<p>英国就业与养老金事务大臣伊恩·邓肯·史密斯对BBC表示，留在欧盟将会让类似巴黎恐怖袭击的事件更有可能在英国发生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_germany_migrants" target="bbc-mirror">德国一移民收容所失火 路人“欢呼叫好”</a>
 </h2>
 <p>德国警方透露，东部城镇包岑的一座正在改建成移民收容所的建筑失火，有些路人竟然“欢呼叫好”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_india_water_crisis" target="bbc-mirror">印度暴力示威后首都新德里面临缺水危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_world_india_curfew_caste" target="bbc-mirror">印度种姓配额引骚乱 军警实弹宵禁</a>
 </h2>
 <p>印北爆发贾特人不满政府照顾底层种姓族群政策的大骚乱，军警奉命可当场击毙暴民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/02/160220_usa_military" target="bbc-mirror">国际纵横：不愿再当世界警察的美国</a>
-</h2>
-<p>恰逢全球各地冲突不断之时，即使美军最新获得近六千亿美元年度预算似乎也难以应付。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
