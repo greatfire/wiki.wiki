@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">希拉里赢得内华达州预选，特朗普连胜</a>
+</h2>
+<p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党预选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(Do...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">美国大选初选：希拉里特朗普再下一城</a>
 </h2>
 <p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党内初选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(D...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160220/cc20xiaogang/" target="nyt-mirror">中国证监会主席肖钢被免职，刘士余接任</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18hongkong/" target="nyt-mirror">香港学生筹建政党，推动2047年分离公投</a>
 </h2>
 <p>学民思潮组织的领导黄之锋表示，将组建政党，用大约10年的时间推动公投，让选民决定是否在2047年从中国分裂。该组织的几名成员今年秋天将参加当地立法会选举。                Philippe Lopez/Agence France-Presse — Getty Images                黄之锋（左）和罗冠聪（中）去年8月在香港湾仔警署外。                香港——一群希望香港拥有更大自主权的年轻学生正在组建一个政党，希望参加今年的地方选举。对正在境内和多个分离主义运动作斗争的中国领导人来说，此事可能会令他们感到不安。“我们想要夺回我们的未来，”学民思...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160218/c18zimmer/" target="nyt-mirror">科学家发现尼安德特人携带人类DNA</a>
-</h2>
-<p>很多现代人类携带有尼安德特人的DNA，最新研究又发现，古代智人与尼安德特人的基因交流是双向的。10万年前，尼人的一支通过混种繁殖，获得了智人的DNA。                Bence Viola                距今至少5万年的一枚男性尼安德特人的趾骨。                1997年，科学家在化石中第一次发现了尼安德特人DNA的碎片。此后，他们从陆续出土的多块尼安德特人的骨头中提取了基因物质，乃至完整的基因组。他们的研究收获了一个惊人的发现：今天，在除了非洲人之外的人类身上，有1%到2%的DNA来自尼安德特人。这份基因遗产，是大约5万年前尼安德特人和欧亚人的...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
