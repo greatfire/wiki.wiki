@@ -32,7 +32,7 @@
 </h2>
 <p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党预选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(Do...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">美国大选初选：希拉里特朗普再下一城</a>
 </h2>
