@@ -21,7 +21,7 @@
 </h2>
 <p>此前来自韩国的报道称，朝鲜人民军前总参谋长李永吉因搞小圈子、滥用权力、腐败等罪名被处决。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_corruption_transport" target="bbc-mirror">中国反腐败：原北京交管局长宋建国终审判处无期徒刑</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国首都北京出台通风廊道规划作为缓解雾霾污染问题对策，消息一出旋即被网民批评治标不治本。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_fiji_cyclone" target="bbc-mirror">超强热带气旋温斯顿吹袭斐济破坏严重</a>
 </h2>
