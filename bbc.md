@@ -69,7 +69,7 @@
 </h2>
 <p>德国警方透露，东部城镇包岑的一座正在改建成移民收容所的建筑失火，有些路人竟然“欢呼叫好”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_india_water_crisis" target="bbc-mirror">印度暴力示威后首都新德里面临缺水危机</a>
 </h2>
