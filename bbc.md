@@ -27,7 +27,7 @@
 </h2>
 <p>中国首都北京出台通风廊道规划作为缓解雾霾污染问题对策，消息一出旋即被网民批评治标不治本。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_fiji_cyclone" target="bbc-mirror">超强热带气旋温斯顿吹袭斐济破坏严重</a>
 </h2>
