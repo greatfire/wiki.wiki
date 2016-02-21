@@ -51,7 +51,7 @@
 </h2>
 <p>日本媒体援引消息人士说，因中国方面“态度消极”，日本外相岸田文雄“基本决定”放弃在春季前后访问中国的计划。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_uk_ianduncansmith" target="bbc-mirror">英大臣与首相唱反调：留欧恐袭风险更大</a>
 </h2>
