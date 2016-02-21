@@ -21,7 +21,7 @@
 </h2>
 <p>北京媒体报道，北京市公安交通管理局原局长宋建国贪污腐败案近日终审，法院判处其无期徒刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_air_pollution" target="bbc-mirror">北京拟建“吹霾”廊道　网民质疑不治本</a>
 </h2>
