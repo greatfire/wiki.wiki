@@ -21,7 +21,7 @@
 </h2>
 <p>南太平洋岛国斐济当局正评估超强热带气旋温斯顿所造成之破坏。这是有记录以来吹袭该国最强烈的热带风暴。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_us_election" target="bbc-mirror">美国2016大选：克林顿特朗普“再下一城”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国华社在数十个城市发起游行，声援巡逻时因手枪走火误杀非裔青年获罪的纽约华裔警员梁彼得。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_libya_serbia" target="bbc-mirror">美军空袭利比亚打死两名被绑塞尔维亚人</a>
 </h2>
