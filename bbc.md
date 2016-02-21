@@ -21,7 +21,7 @@
 </h2>
 <p>一部有关欧洲难民危机的意大利纪录片赢得德国柏林影展最高荣誉——金熊奖。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160220_hongkong_zhengzhonglan" target="bbc-mirror">专访罗冠聪：鱼蛋冲突后中港矛盾恐更多</a>
 </h2>
