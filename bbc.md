@@ -57,7 +57,7 @@
 </h2>
 <p>美国华社在数十个城市发起游行，声援巡逻时因手枪走火误杀非裔青年获罪的纽约华裔警员梁彼得。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_libya_serbia" target="bbc-mirror">美军空袭利比亚打死两名被绑塞尔维亚人</a>
 </h2>
