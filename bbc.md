@@ -69,7 +69,7 @@
 </h2>
 <p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_hk_ray_wong_arrested" target="bbc-mirror">香港警方拘捕本土民主前线发言人黄台仰</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>此前来自韩国的报道称，朝鲜人民军前总参谋长李永吉因搞小圈子、滥用权力、腐败等罪名被处决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_corruption_transport" target="bbc-mirror">中国反腐败：原北京交管局长宋建国终审判处无期徒刑</a>
 </h2>
