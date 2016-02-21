@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击造成数十人死亡</a>
+</h2>
+<p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少30人死亡。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_uk_ianduncansmith" target="bbc-mirror">英大臣与首相唱反调：留欧恐袭风险更大</a>
 </h2>
 <p>英国就业与养老金事务大臣伊恩·邓肯·史密斯对BBC表示，留在欧盟将会让类似巴黎恐怖袭击的事件更有可能在英国发生。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_france_calais_migrants_eviction" target="bbc-mirror">法国将强制拆迁加莱非法“棚户营”</a>
 </h2>
 <p>以偷渡英国为目而在法国加莱一侧长期自然形成的“难民营”即将被强制拆迁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_world_india_curfew_caste" target="bbc-mirror">印度种姓配额引骚乱 军警实弹宵禁</a>
-</h2>
-<p>印北爆发贾特人不满政府照顾底层种姓族群政策的大骚乱，军警奉命可当场击毙暴民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
