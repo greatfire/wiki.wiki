@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hwms?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">女人要"钱"、男人看"脸"？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）男性在择偶时都希望找一个拥有漂亮脸蛋、完美身材的女人，而女性在选择对象时则注重男性在经济方面的能力和一份稳定的工作。对女性来说，另一半的外表不那么重要，对男性而言，另一半是否智慧也无所谓。</p>
+<p>
+传统的生物进化学围绕的是繁衍后代。这一生物本能就像一个植入人体内的芯片，对两性择偶观产生影响。</p>
+<p>
+如今，科学家提出了与传统择偶标准不同的理念。德国因斯布鲁克大学的马塞尔·森特尔（Marcel Zentner）认为，"人们正对择偶观做出调整。"他说，"如果真有这样的芯片，它也要根据环境影响、面临的挑战和变化进行调整。"</p>
+<p>
+<b>男人喜欢聪明女人</b></p>
+<p>
+一个重要的改变是男女平等。心理学家森特尔和美国西北大学（Northwestern University）的爱丽丝·伊格利（Alice Eagly）详细研究和评估了来自世界各国数以百计的调查报告。其中研究对象来自伊朗、沙特阿拉伯、日本、芬兰、瑞典和英国等。</p>
+<p>
+令研究人员感到惊讶的是："在男女平等问题和择偶观上，两者间的确有近乎完美的联系--也就是说，男女平等意识越强，两性在择偶观上存在的差异就越小。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7809/c-19053894/18526552" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18526552_401,00.jpg" alt="Frau unter Männern (Symbolbild)" title="男性希望女人有份好工作，但又不能太好！"></a>
+<p>男性希望女人有份好工作，但又不能太好！</p>
+</div> 
+<p>
+研究员得出的结论是，较为进步的社会中，符合传统生物进化学的择偶观早已过时。社会越进步，男性和女性在选择对象时的理念越相似。会做饭、好生养和只会挣钱养家的择偶标准已经过时。</p>
+<p>
+<b>比高"颜值"要的更多</b></p>
+<p>
+排在"颜值"前的择偶条件是：社交能力、诚信度、智慧、受教育程度和情感是否成熟。心理学家森特尔表示，"从这个角度来看，读过多少书比外貌好坏更为重要"。现在的男性找的是智慧性女性。森特尔说，"实际上，芬兰人的择偶现状已是如此，对男性来说，女性的受教育程度更重要。反过来，对女性来说就更是如此。"</p>
+<p>
+在现代社会中，两性在择偶时更看重"智慧、美貌和富有"。但两性在择偶标准上仍不会完全相同，即生物学的原因所致：在两性的角色分配中，女性承担孕育下一代的角色，因此心理学家森特尔表示，"基于这一原因，我不认为，在不久的将来，两性的择偶标准会完全一致。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HzDV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民纪录片摘取金熊奖</a>
 </h2>
 <p>
@@ -1056,121 +1095,6 @@ rechts
 批评人士认为，造成这一现象的深层原因是香港新一代电影人才的匮乏。另外，香港和大陆的紧张关系也进使两地观众进一步分化。</p>
 <p>
 <i>使用我们的App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HyYQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国穆斯林 怎样看难民？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)每当卡尤米(Fatah Qayumie)谈起新来德国的难民时，总是会想起自己的亲身经历。他当年申请避难，很快就获得了批准，这对他融入德国社会有很大的帮助。一旦获得了难民身份，他便可以参加德语课程，还能够工作就业。卡尤米说："工作真的非常非常地重要。"他认为，国家不应该"供养起那些人"，那会让他们"太舒服"。</p>
-<p>
-卡尤米将近30年前与妻子以及6个月大的女儿从阿富汗逃亡来到德国。抵达德国半年后，卡尤米一家就获得了正式避难权。一开始，卡尤米的工作是清洁工，后来他又开上了出租车，还曾经在德国邮政当过邮件分拣员。最终，卡尤米自己做老板，创办了一间公司。</p>
-<p>
-如今，卡尤米已经51岁了。他总共养育了5个子女，在黑森州的吉森市拥有一栋住房。他的企业从事的是物业管理，雇佣了大约70名员工。可以说，卡尤米已经远远超出了政界以及经济界对外来移民的期望。那么，新来的移民又为什么不能达到卡尤米的成就呢？</p>
-<p>
-卡尤米说，问题的关键就在于，"一下子来了太多人。"他认为，德国总理默克尔需要对这个局面负责。卡尤米指出，默克尔高呼"我们能行"所造成的后果就是："那些不是因为战争而离开故国的人，现在都来到了这里。"而这些人中，就包括来自巴尔干国家、巴基斯坦以及阿富汗的"经济难民"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19060686/18705975" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18705975_404,00.jpg" alt="Angela Merkel in Berlin Besuch Flüchtlingsunterkunft Registrierungszentrum Selfie mit Flüchtlingen Deutschland" title="穆斯林：默克尔是“我们的总理”"></a>
-<p>穆斯林：默克尔是“我们的总理”</p>
-</div> <p>
-<b>穆斯林也属"我们"之列</b></p>
-<p>
-像卡尤米这样在难民议题上批评默克尔的穆斯林，其实是少数。大多数穆斯林都容不得一丁点针对"我们总理"的批评，他们通常都对默克尔大加赞扬。默克尔说"我们能行"，而许多在德国的穆斯林则认为自己也在"我们"之列。</p>
-<p>
-一名土耳其移民二代女性说："我觉得我能够、也必须为自己周边的'小环境'作出自己的贡献。很多年后我就能说，'我也参与应对了这一社会挑战、我也做了一些事'。"</p>
-<p>
-默克尔用了"我们"一词，这一措辞看上去也确实能动员大家伸出援手。在全德国，现在有许多穆斯林团体活跃在帮助难民的第一线。不少清真寺教区都是完全自愿地参与这项工作，不从当局获得任何资助。伊斯兰教会组织在过去几个月中也不断强调这一点--他们曾一度被指责过少参与到帮助难民的工作中。</p>
-<p>
-相比基督教的慈善机构，穆斯林团体在帮助难民方面缺乏资金以及专业人手。这是因为，基督教的机构能够获得国家补贴，而穆斯林团体却没有。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19060686/18756984" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18756984_404,00.jpg" alt="Moscheegemeinden engagieren sich für Flüchtlinge" title="不少清真协会积极参与难民援助工作"></a>
-<p>不少清真协会积极参与难民援助工作</p>
-</div> <p>
-<b>担心穆斯林在德形象受损</b></p>
-<p>
-阿莱奇(Ahmed Araychi)是一间工厂的车间主任，他同时也是一个摩洛哥裔清真寺的主席团成员。他一直在强调协会积极参与帮助难民的工作。阿莱奇说："要是德国不行了，我们穆斯林也会遭殃。所以我们有责任去作出自己的贡献，让我们的国家能够应对这一挑战。"</p>
-<p>
-与此同时，阿莱奇也指出，在德国，许多人都有些身在福中不知福。"每个人都必须做好准备，作出一些小小的牺牲去帮助那些陷入绝境的人们。"阿莱奇说，德国的经济很强健，拥有充足的就业岗位以及很高的福利水准。</p>
-<p>
-很少有穆斯林担心难民会引发经济问题。但是，德国社会日益仇视伊斯兰，却令不少穆斯林感到害怕。最近几个月来，一些佩戴头巾的穆斯林女性已经感到旁人日益狐疑、甚至敌视的目光。许多穆斯林担心，新涌入的难民(其中大约八成是穆斯林)会损害穆斯林在德国的总体形象。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%9D%83%E8%A7%82%E5%AF%9F%E8%B0%B4%E8%B4%A3%E8%A5%BF%E6%96%B9%E5%9B%BD%E5%AE%B6%E9%99%90%E5%88%B6%E5%9F%BA%E6%9C%AC%E6%9D%83%E5%88%A9/a-19008377" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人权观察谴责西方国家限制基本权利</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权观察的年度报告尤其批评了西方政府因担心恐怖袭击以及难民潮的威胁，以“安全”之名，采取了与捍卫人权背道而驰的政策。报告同时也抨击中国人权持续负面发展。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A9%86%E6%96%AF%E6%9E%97%E5%A5%B3%E6%80%A7%E7%A9%BF%E5%B8%83%E5%8D%A1%E5%9C%A8%E5%BE%B7%E9%93%B6%E8%A1%8C%E5%90%83%E9%97%AD%E9%97%A8%E7%BE%B9/a-18994748" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">穆斯林女性穿布卡在德银行吃闭门羹 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一名穿着布卡的穆斯林女性日前在北威州诺伊斯市的一家银行吃了闭门羹。银行人员以禁止蒙面为由，拒绝其入内。这名女性事后声称受到行员推搡，并向警方报案。 (20.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A9%86%E6%96%AF%E6%9E%97%E5%9B%A2%E4%BD%93%E5%BE%B7%E5%9B%BD%E4%BB%87%E8%A7%86%E4%BC%8A%E6%96%AF%E5%85%B0%E6%83%85%E7%BB%AA%E5%8D%87%E6%B8%A9/a-18971530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">穆斯林团体：德国仇视伊斯兰情绪升温</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上周日晚间，科隆发生几起针对外国人的袭击案件。目前袭击者的身份仍未查明。德国穆斯林团体抗议跨年夜后德国仇视伊斯兰的情绪在升温。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%A6%82%E4%BD%95%E9%A2%84%E9%98%B2%E9%9D%92%E5%B0%91%E5%B9%B4%E8%A2%AB%E6%9E%81%E7%AB%AF%E5%8A%BF%E5%8A%9B%E6%B4%97%E8%84%91/a-18866923" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：如何预防青少年被极端势力洗脑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>制造巴黎袭击事件的恐怖分子大多是比利时或法国公民。这就提出了一个问题，如何避免极端主义在自己的国土上滋生蔓延。德国之声记者采访了在德国从事该领域工作的专家穆克。 (21.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-不过，新涌入的难民究竟有多虔诚，并没有确切的数据。专家猜测，有些因极端伊斯兰主义肆虐而逃离家乡的难民，他们对伊斯兰教的认知是分化的，并不是非常虔诚。</p>
-<p>
-<b>老移民担心新移民？荒谬</b></p>
-<p>
-现年28岁的土耳其裔大学生埃尔奥卢(Ayşe Eroğul)就说："这些年来，我们为获得认可付出了很多努力。"而现在，她却担心穆斯林融入德国的进程面临倒退，"这是因为新来的人不了解这个国家的习俗，而且行为教养很不好。"</p>
-<p>
-现年37岁的土耳其二代移民皮纳尔(Selma Öztürk-Pınar)则不认同这样的观点。她说："之前我们也有获取认可的问题。"这名汉诺威出生的、佩戴头巾的律师认为，如果只是因为新来的移民而导致"老移民"担心被社会隔离，那这样的想法实在荒谬。皮纳尔呼吁对难民应当抱以同情；她指出，难民都是受到伤害的人群，经历了失去家乡的苦难，因此在抵达德国后需要帮助。</p>
-<p>
-皮纳尔同时也认为，相比她父母一代，现在新来的移民其实更有优势，能够更快更好地融入社会，而其原因则是"现今社会已经有了一定基础"。皮纳尔指出，所谓"基础"包含了清真寺教区、移民自助互助组织等。</p>
-<p>
-<b>中东乱局 穆斯林也看不懂</b></p>
-<p>
-也有人对德国政界以及援助机构抱持信心。来自波斯尼亚的移民切哈德莱维奇(Mersudin Cehadarevic)就认为，在德国的难民"得到了很好的照顾"。切哈德莱维奇现年42岁，1989年来到德国；如今他是汽车销售，同时也是法兰克福一清真寺协会的主席。</p>
-<p>
-他说，起初，协会里也有许多人讨论难民问题，"我们甚至还捐了钱"。但是现在，清真寺协会里的主要话题不再是难民。切哈德莱维奇说，虽然他没有主动参与到难民援助工作中去，但他非常关心这一议题，那些从战区炮火中死里逃生的人尤其让他感到触动。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19060686/18185661" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18185661_404,00.jpg" alt="Canan Topcu, Journalistin und Autorin" title="本文作者Canan Topçu, 1965年出生于土耳其，1973年移民德国。曾长年供职于《法兰克福评论报》，现为《时代周报》、《明镜周刊》等媒体的专栏作家。"></a>
-<p>本文作者Canan Topçu, 1965年出生于土耳其，1973年移民德国。曾长年供职于《法兰克福评论报》，现为《时代周报》、《明镜周刊》等媒体的专栏作家。</p>
-</div> <p>
-他还说，尽管自己是穆斯林，但也难以搞清穆斯林地区的战局。对他来说， "为什么逊尼派与什叶派、土耳其人与库尔德人相互群殴"、"为什么白痴和脑残为'谁才是真正穆斯林'相互争执、残杀"，这些问题都是未解之谜。这位拥有4个孩子的父亲，难以理解这个世界上正在发生的事情，转而从祷告中寻求慰藉。有一段祷告词如下：亲爱的真主啊，快帮助人们，让大家相互理解、和平共处。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
