@@ -76,7 +76,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HzRn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：监禁抗议者带不来和平</a>
 </h2>
@@ -123,7 +123,7 @@ rechts
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HzMu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杰布·布什退出 希拉里、特朗普再下一城</a>
 </h2>
