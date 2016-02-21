@@ -75,13 +75,13 @@
 </h2>
 <p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_hk_ray_wong_arrested" target="bbc-mirror">香港警方拘捕本土民主前线发言人黄台仰</a>
 </h2>
 <p>香港旺角冲突发生以来，警方已经拘捕70人，其中44人被警方检控参与旺角暴动，另有1人被控非法集结。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_nkorea" target="bbc-mirror">朝鲜媒体证实人民军新总参谋长李明洙</a>
 </h2>
