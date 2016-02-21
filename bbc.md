@@ -21,13 +21,13 @@
 </h2>
 <p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少30人死亡。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_uk_ianduncansmith" target="bbc-mirror">英大臣与首相唱反调：留欧恐袭风险更大</a>
 </h2>
 <p>英国就业与养老金事务大臣伊恩·邓肯·史密斯对BBC表示，留在欧盟将会让类似巴黎恐怖袭击的事件更有可能在英国发生。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_germany_migrants" target="bbc-mirror">德国一移民收容所失火 路人“欢呼叫好”</a>
 </h2>
