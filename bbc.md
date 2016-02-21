@@ -27,7 +27,7 @@
 </h2>
 <p>富豪特朗普在美国共和党南卡罗来纳州总统初选中获胜，民主党的希拉里·克林顿则攻下内华达州。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_germany_berlin_film_festival" target="bbc-mirror">意大利难民纪录片赢得柏林金熊奖</a>
 </h2>
