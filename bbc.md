@@ -27,7 +27,7 @@
 </h2>
 <p>南太平洋岛国斐济当局正评估超强热带气旋温斯顿所造成之破坏。这是有记录以来吹袭该国最强烈的热带风暴。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_us_election" target="bbc-mirror">美国2016大选：克林顿特朗普“再下一城”</a>
 </h2>
