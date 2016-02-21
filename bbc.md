@@ -27,7 +27,7 @@
 </h2>
 <p>在巴塞罗那的世界移动通信大会上，三星推出两款规格更高、相机更加优秀的智能手机Galaxy S7和S7 Edge。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_bishop_china_missiles" target="bbc-mirror">澳外长称商业航班航船应在南海正常航行</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_hk_ray_wong_arrested" target="bbc-mirror">香港警方拘捕本土民主前线发言人黄台仰</a>
 </h2>
