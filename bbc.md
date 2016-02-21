@@ -21,7 +21,7 @@
 </h2>
 <p>北京媒体报道，北京市公安交通管理局原局长宋建国贪污腐败案近日终审，法院判处其无期徒刑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_air_pollution" target="bbc-mirror">北京拟建“吹霾”廊道　网民质疑不治本</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>香港学联秘书长罗冠聪认为，春节期间香港旺角发生的“鱼蛋冲突”只是引爆点，未来中港间矛盾只会愈来愈多，且不定时会在香港各地再发生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_election2016" target="bbc-mirror">美国2016大选：内华达和南卡州开始初选</a>
 </h2>
