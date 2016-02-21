@@ -33,7 +33,7 @@
 </h2>
 <p>澳大利亚外交部长毕晓普在谈到中国在南中国海部署地对空导弹的问题时说，“在一个商业飞机通过的地区部署地对空导弹，这存在误判的危险。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击造成数十人死亡</a>
 </h2>
