@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_corruption_transport" target="bbc-mirror">中国反腐败：原北京交管局长宋建国终审判处无期徒刑</a>
+</h2>
+<p>北京媒体报道，北京市公安交通管理局原局长宋建国贪污腐败案近日终审，法院判处其无期徒刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_air_pollution" target="bbc-mirror">北京拟建“吹霾”廊道　网民质疑不治本</a>
 </h2>
 <p>中国首都北京出台通风廊道规划作为缓解雾霾污染问题对策，消息一出旋即被网民批评治标不治本。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>香港学联秘书长罗冠聪认为，春节期间香港旺角发生的“鱼蛋冲突”只是引爆点，未来中港间矛盾只会愈来愈多，且不定时会在香港各地再发生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_election2016" target="bbc-mirror">美国2016大选：内华达和南卡州开始初选</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160220_zika_china_third" target="bbc-mirror">中国确认第三例兹卡病毒 参团旅游过境香港</a>
 </h2>
 <p>中国确认第三例输入性兹卡病毒感染病例，患者在斐济和萨摩亚旅游结束后，经由香港转机返回浙江。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160220_csrc_regulator_xiaogang_step_down" target="bbc-mirror">中国证监会主席肖钢被免  刘士余接任</a>
-</h2>
-<p>新华社周六称，肖钢已被免去中国证监会党委书记和主席职务。原中国农业银行董事长刘士余接任中国证监会主席和党委书记。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

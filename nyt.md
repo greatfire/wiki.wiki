@@ -86,7 +86,7 @@
 </h2>
 <p>兹卡病毒对新生儿的潜在危害可能不只是小头症。专家担心这种病毒与自闭症、精神分裂症、双相情感障碍等症也有密切关系。孕期感染可能严重影响下一代。                Jorge Cabrera/Reuters                在洪都拉斯的一所妇产科病房里，一名孕妇正等待检查兹卡等通过蚊子传播的病毒。专家称，一些与自闭症、双相情感障碍、精神分裂症相关的致病因子，与兹卡病毒十分相似。                                    Joshua Bright for The New York Times                    哥伦比亚大学感...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160219/c19prexy/" target="nyt-mirror">奥巴马将访古巴，美国总统88年来的第一次</a>
 </h2>
