@@ -21,7 +21,13 @@
 </h2>
 <p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少30人死亡。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击100多人死亡</a>
+</h2>
+<p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少50人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_uk_ianduncansmith" target="bbc-mirror">英大臣与首相唱反调：留欧恐袭风险更大</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>北京媒体报道，北京市公安交通管理局原局长宋建国贪污腐败案近日终审，法院判处其无期徒刑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_air_pollution" target="bbc-mirror">北京拟建“吹霾”廊道　网民质疑不治本</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum" target="bbc-mirror">卡梅伦宣布英国6月23日举行欧盟公投</a>
 </h2>
 <p>英国首相卡梅伦周六（2月20日）宣布，将在今年6月23日举行是否脱离欧盟的全民公投。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_france_calais_migrants_eviction" target="bbc-mirror">法国将强制拆迁加莱非法“棚户营”</a>
-</h2>
-<p>以偷渡英国为目而在法国加莱一侧长期自然形成的“难民营”即将被强制拆迁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
