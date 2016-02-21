@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160222/c22liang/" target="nyt-mirror">纽约华裔游行抗议彼得·梁判决：不做替罪羊</a>
+</h2>
+<p>华裔警察彼得·梁误杀一名黑人男子被判有罪，引发美国华裔群体愤怒，指责判决不公。很多华裔认为彼得·梁也是悲剧的受害者，他成了美国警察与黑人冲突的替罪羊。                Kevin Hagen for The New York Times                周六，支持警员彼得·梁的集会。本周，彼得·梁因2014年在一所公租房楼梯间导致雅佳·格利(Akai Gurley)死亡而被判过失杀人罪。                                    Kevin Hagen for The New York Times                    集...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">希拉里赢得内华达州预选，特朗普连胜</a>
 </h2>
 <p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党预选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(Do...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18chinaembassy/" target="nyt-mirror">奥巴马拟否决“刘晓波广场”提案</a>
 </h2>
 <p>这项将中国驻美大使馆地址更名为“刘晓波广场1号”的提案已在参议院获通过。美国务院称更名无助于改变中国的人权状况，总统将予以否决。中国批评该议案为“政治闹剧”。                    Tyrone Siu/Reuters                    2013年12月25日，亲民主示威者在香港集会。他们摆出了一张放着刘晓波海报的座椅，要求中国释放他。                    香港——中国大使馆的信笺似乎暂时还是安全的。奥巴马总统预计将否决一项提案，阻止将中国驻华盛顿大使馆的地址从“国际广场西北3505号”改为“刘晓波广场1号”(1 Liu Xiaobo Pl...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160218/c18hongkong/" target="nyt-mirror">香港学生筹建政党，推动2047年自决公投</a>
-</h2>
-<p>学民思潮组织的领导黄之锋表示，将组建政党，用大约10年的时间推动公投，让选民决定是否在2047年从中国分离。该组织的几名成员今年秋天将参加当地立法会选举。                Philippe Lopez/Agence France-Presse — Getty Images                黄之锋（左）和罗冠聪（中）去年8月在香港湾仔警署外。                香港——一群希望香港拥有更大自主权的年轻学生正在组建一个政党，希望参加今年的地方选举。对正在境内和多个分离主义运动作斗争的中国领导人来说，此事可能会令他们感到不安。“我们要重夺我们的未来，”学民思潮...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
