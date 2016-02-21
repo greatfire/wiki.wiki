@@ -57,7 +57,7 @@
 </h2>
 <p>有史以来最强的飓风“温斯顿”吹袭斐济，该国宣布处于天灾之中。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_reactions" target="bbc-mirror">欧媒：英国是欧盟改革谈判“赢家”</a>
 </h2>
