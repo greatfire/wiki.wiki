@@ -57,7 +57,7 @@
 </h2>
 <p>英国欧盟公投将在今年6月23日举行，BBC中文网为您答疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_referendum" target="bbc-mirror">卡梅伦宣布英国6月23日举行欧盟公投</a>
 </h2>
