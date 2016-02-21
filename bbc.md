@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_us_election" target="bbc-mirror">美国2016大选：克林顿特朗普“再下一城”</a>
+</h2>
+<p>富豪特朗普在美国共和党南卡罗来纳州总统初选中获胜，民主党的希拉里·克林顿则攻下内华达州。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_germany_berlin_film_festival" target="bbc-mirror">意大利难民纪录片赢得柏林金熊奖</a>
 </h2>
 <p>一部有关欧洲难民危机的意大利纪录片赢得德国柏林影展最高荣誉——金熊奖。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>美国华社在数十个城市发起游行，声援巡逻时因手枪走火误杀非裔青年获罪的纽约华裔警员梁彼得。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_libya_serbia" target="bbc-mirror">美军空袭利比亚打死两名被绑塞尔维亚人</a>
 </h2>
 <p>塞尔维亚政府表示，周五（2月19日）美军对利比亚“伊斯兰国”武装营地空袭的死者中，包括两名去年11月就被劫持的塞尔维亚使馆人员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_fiji_cyclone" target="bbc-mirror">超强飓风冲击下斐济全国实行宵禁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160219_harper_lee_death" target="bbc-mirror">美国经典小说《梅冈城故事》作者逝世</a>
 </h2>
 <p>美国著名女作家作者哈波李在家乡阿拉巴马州门罗维尔逝世，享寿89岁。她的经典小说《梅冈城故事》1961年获得普立兹奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/02/160219_rogers_china" target="bbc-mirror">英媒：国安曾邀罗杰斯执教丰厚报价遭拒</a>
-</h2>
-<p>英国《镜报》称，北京国安队在任命意大利名帅扎切罗尼担任主教练之前曾经为罗杰斯开出丰厚的合同邀请，不过罗杰斯希望暂时告别足坛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
