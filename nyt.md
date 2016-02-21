@@ -134,19 +134,19 @@
 </h2>
 <p>简·柏金和夏洛特·甘斯布这对母女的演技、歌喉和天生的风格都曾备受赞誉，她们是非常大胆的演员，非常懂得怎样使用挑衅的方式，而且她们都知道该怎样成为人们的缪斯。                Gabriel Bouys/Agence France-Presse — Getty Images                简·柏金和她女儿夏洛特·甘斯布的照片，拍摄者是夏洛特同父异母的妹妹凯特·巴里。凯特的摄影作品将在林肯中心电影协推出的“永远的简与夏洛特”中展映。                                    La Cecilia/The Kobal Collection  ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160218/t18kafka-prague/" target="nyt-mirror">在布拉格追寻卡夫卡的足迹</a>
 </h2>
 <p>与卡夫卡有关的景点是这座城市文化历史的核心。但直到天鹅绒革命之后，捷克人才意识到他的重要性。在共产主义时期，因为预言了专制统治，共产主义政权不喜欢他的作品。                Ilvy Njiokiktjien for The New York Times                卡夫卡正是出生在这栋楼里。                                    Sovfoto/UIG, via Getty Images                    青年时期的弗朗茨·卡夫卡。                                       ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160218/t18jock/" target="nyt-mirror">铁人三项，富人的运动？</a>
 </h2>
 <p>跑马拉松只需要跑鞋、短裤和水，铁人三项却需要更多装备。在美国，有调查显示，铁人三项参赛选手的年均家庭收入为24.7万美元，个人平均收入为12.6万美元。                 Yana Paskova for The New York Times                保险经纪人马克·布鲁曼克伦兹（中）2013年曾参加夏威夷凯卢阿-科纳的铁人三项世界锦标赛。图为上月他在纽约州布鲁克维尔训练。                                    Yana Paskova for The New York Times                    马克·...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
