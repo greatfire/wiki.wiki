@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击至少140人死亡</a>
+</h2>
+<p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少83人死亡。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击100多人死亡</a>
 </h2>
 <p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少50人死亡。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>日本媒体援引消息人士说，因中国方面“态度消极”，日本外相岸田文雄“基本决定”放弃在春季前后访问中国的计划。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_uk_ianduncansmith" target="bbc-mirror">英大臣与首相唱反调：留欧恐袭风险更大</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_fiji_cyclone" target="bbc-mirror">超强飓风冲击下斐济全国实行宵禁</a>
 </h2>
 <p>有史以来最强的飓风“温斯顿”吹袭斐济，该国宣布处于天灾之中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_uk_eu_reactions" target="bbc-mirror">欧媒：英国是欧盟改革谈判“赢家”</a>
-</h2>
-<p>首相卡梅伦在宣布欧盟谈判成果后不久宣布6月公投；欧媒点评改革谈判中的得与失。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
