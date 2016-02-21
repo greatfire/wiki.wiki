@@ -21,7 +21,7 @@
 </h2>
 <p>在巴塞罗那的世界移动通信大会上，三星推出两款规格更高、相机更加优秀的智能手机Galaxy S7和S7 Edge。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_bishop_china_missiles" target="bbc-mirror">澳外长称商业航班航船应在南海正常航行</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>香港旺角冲突发生以来，警方已经拘捕70人，其中44人被警方检控参与旺角暴动，另有1人被控非法集结。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_nkorea" target="bbc-mirror">朝鲜媒体证实人民军新总参谋长李明洙</a>
 </h2>
