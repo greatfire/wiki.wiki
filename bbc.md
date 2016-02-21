@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_michigan_shooting" target="bbc-mirror">密歇根枪击案六人丧生 疑犯落网</a>
+</h2>
+<p>美国密歇根州卡拉马祖市发生连环枪击案。枪手随意滥射，至少六人丧生。当地警方逮捕一名有严重作案嫌疑的男子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160221_samsung_s7_s7edge" target="bbc-mirror">三星隆重推出两款旗舰级智能手机</a>
 </h2>
 <p>在巴塞罗那的世界移动通信大会上，三星推出两款规格更高、相机更加优秀的智能手机Galaxy S7和S7 Edge。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国就业与养老金事务大臣伊恩·邓肯·史密斯对BBC表示，留在欧盟将会让类似巴黎恐怖袭击的事件更有可能在英国发生。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_germany_migrants" target="bbc-mirror">德国一移民收容所失火 路人“欢呼叫好”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_us_peterliang_chinese" target="bbc-mirror">美国华社发起声援华裔警察梁彼得大游行</a>
 </h2>
 <p>美国华社在数十个城市发起游行，声援巡逻时因手枪走火误杀非裔青年获罪的纽约华裔警员梁彼得。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_libya_serbia" target="bbc-mirror">美军空袭利比亚打死两名被绑塞尔维亚人</a>
-</h2>
-<p>塞尔维亚政府表示，周五（2月19日）美军对利比亚“伊斯兰国”武装营地空袭的死者中，包括两名去年11月就被劫持的塞尔维亚使馆人员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
