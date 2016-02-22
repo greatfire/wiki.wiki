@@ -51,7 +51,7 @@
 </h2>
 <p>来自全世界的3000对夫妇在韩国统一教总部举行集体婚礼。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_pound_one-day_fall" target="bbc-mirror">英国决定六月欧盟公投 英镑承压应声暴跌</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾民进党立委提出修法，去除向“国父”孙中山致敬等规定，这被蓝营看成是“操弄族群”、“撕裂台湾”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_cr_culture_revolution_sign" target="bbc-mirror">观点：警惕“文革” 我们仍然相信文明和理性</a>
 </h2>
