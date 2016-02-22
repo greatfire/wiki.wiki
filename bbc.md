@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_pound_one-day_fall" target="bbc-mirror">英国决定六月欧盟公投 英镑承压应声暴跌</a>
+</h2>
+<p>就在英国宣布将于今年6月23日就欧盟去留问题举行公投后，英镑兑美元价格周一（2月22日）经历近7年来的最大跌幅。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_north_korea_ri_myong_su_general" target="bbc-mirror">新闻人物：朝鲜人民军总参谋长李明洙是谁？</a>
+</h2>
+<p>李明洙是朝鲜政治的“老手”，是前领导人金正日的助手，长年跟随在领导人身边的“三人帮”成员之一。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_tw_kmt_by-election" target="bbc-mirror">台国民党主席补选登记完成4人将角逐</a>
+</h2>
+<p>台湾的中国国民党主席补选，在22日举行正式登记，总共4人缴交党员联署书参加补选，预计在3月26日正式投票</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_china_uk_eu" target="bbc-mirror">英国公投：中国表示支持英国留在欧盟</a>
 </h2>
 <p>英国将就是否留在欧盟于6月23日举行全民公投的消息传来，各国纷纷做出反应。那么，中国作何看法？</p>
@@ -51,7 +69,7 @@
 </h2>
 <p>星期一（22日）是正月十五元宵节，也是农历新年的最后一天。请听北京的一些百姓对未来一年的期待和愿望。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”遭到美国调查</a>
 </h2>
@@ -111,29 +129,11 @@
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_michigan_shooting" target="bbc-mirror">密歇根枪击案六人丧生 疑犯落网</a>
 </h2>
 <p>美国密歇根州卡拉马祖市发生连环枪击案。枪手随意滥射，至少六人丧生。当地警方逮捕一名有严重作案嫌疑的男子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160221_samsung_s7_s7edge" target="bbc-mirror">三星隆重推出两款旗舰级智能手机</a>
-</h2>
-<p>在巴塞罗那的世界移动通信大会上，三星推出两款规格更高、相机更加优秀的智能手机Galaxy S7和S7 Edge。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_bishop_china_missiles" target="bbc-mirror">澳外长称商业航班航船应在南海正常航行</a>
-</h2>
-<p>澳大利亚外交部长毕晓普在谈到中国在南中国海部署地对空导弹的问题时说，“在一个商业飞机通过的地区部署地对空导弹，这存在误判的危险。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击造成数十人死亡</a>
-</h2>
-<p>“叙利亚人权观察者”组织说，霍姆斯发生两次汽车炸弹攻击，炸死至少57人。叙利亚国家媒体同时报道，大马士革南郊发生至少四次爆炸，造成至少30人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
