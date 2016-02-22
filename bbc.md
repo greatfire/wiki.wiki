@@ -63,7 +63,7 @@
 </h2>
 <p>英国就业与养老金事务大臣伊恩·邓肯·史密斯对BBC表示，留在欧盟将会让类似巴黎恐怖袭击的事件更有可能在英国发生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_germany_migrants" target="bbc-mirror">德国一移民收容所失火 路人“欢呼叫好”</a>
 </h2>
