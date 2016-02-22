@@ -81,7 +81,7 @@
 </h2>
 <p>台湾的中国国民党主席补选，在22日举行正式登记，总共4人缴交党员联署书参加补选，预计在3月26日正式投票</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_china_uk_eu" target="bbc-mirror">英脱欧公投：中国称支持欧洲一体化进程</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊（ Boris Johnson）说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_sun_taiwan" target="bbc-mirror">台湾观察：向“国父”孙中山鞠躬致敬的日子</a>
 </h2>
