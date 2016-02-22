@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_china_uk_eu" target="bbc-mirror">英脱欧公投：中国称支持欧洲一体化进程</a>
+</h2>
+<p>英国是否脱离欧盟成为近日全球关注焦点，中国外交部发言人表示，中国一贯支持欧洲一体化进程，并愿意看到欧洲在世界上发挥更大作用。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_china_uk_eu" target="bbc-mirror">英国公投：中国表示支持英国留在欧盟</a>
 </h2>
 <p>英国将就是否留在欧盟于6月23日举行全民公投的消息传来，各国纷纷做出反应。那么，中国作何看法？</p>
@@ -130,12 +136,6 @@
 <p>中国与日本外长至今未曾通话谈论朝鲜核问题之际，两国外交部正筹谋举行副部长级磋商。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_weapon_export" target="bbc-mirror">军事智库：中国近五年武器出口成长倍增</a>
-</h2>
-<p>斯德哥尔摩国际和平研究所报告称，中国过去五年的武器出口增长超过一倍，先进军工产业资金投入增加。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
