@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”受到美国调查</a>
+</h2>
+<p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇佣“与政府相关的人士”而受到美国证监会的调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇用“太子党”受到美国调查</a>
 </h2>
 <p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇用“与政府相关的人士”而受到美国证监会的调查。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>在中国国务院宣布证监会原主席肖钢“下课”后的首个交易日，上海与深圳股市纷纷上扬。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_eu_referendum_boris_johnson" target="bbc-mirror">伦敦市长挺英国脱欧：“是时候投票改变”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_germany_migrants" target="bbc-mirror">德国一移民收容所失火 路人“欢呼叫好”</a>
 </h2>
 <p>德国警方透露，东部城镇包岑的一座正在改建成移民收容所的建筑失火，有些路人竟然“欢呼叫好”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_india_water_crisis" target="bbc-mirror">印度暴力示威后首都新德里面临缺水危机</a>
-</h2>
-<p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
