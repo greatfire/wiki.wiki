@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/cc22techfix/" target="nyt-mirror">赶走恶俗网络广告的免费插件（英文）</a>
+</h2>
+<p>广告商把追踪器安插在顾客浏览的网页上已不再是新鲜事。应对各种千奇百怪又令人尴尬的恼人广告，时报测评了四款免费的浏览器拦截插件。（中文网欢迎读者试译本文。）                Minh Uong/The New York Times                                摘要：广告商把追踪器安插在顾客浏览的网页上已经不再是新鲜事。追踪器锁定顾客的偏好，使他们在浏览网页或观看视频时，弹出来的广告具有令人尴尬的指向性。一些插件可以对广告进行拦截，比如Ghostery、Disconnect、RedMorph、Privacy Badger。《纽约时报》对它们进行了测评...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160222/c22chinajobs/" target="nyt-mirror">中国国安局校园招聘：通少数民族语言者受欢迎</a>
 </h2>
 <p>华东师大网站上出现了一则上海国家安全局招聘应届毕业生的启事。招聘条件除了会外语和计算机之外，还包括通晓维语、藏语等少数民族语言，以及吴、粤等方言。                Johannes Eisele/Agence France-Presse — Getty Images                今年1月，上海一景。上海市国家安全局招聘具备计算机技能和掌握少数民族语言的大学毕业生。                                                        上海市国家安全局的招聘启事。                    北京——春节假期后，中...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160219/c19db-chinareserves/" target="nyt-mirror">中国外汇储备急剧缩水，人民币面临下行压力</a>
 </h2>
 <p>随着经济增长放缓，大量资金外流，中国政府动用外汇储备以支撑人民币汇率。外储急剧缩水可能对中国的金融体系形成冲击，从而削弱全球投资者的信心。                Wang Zhao/Agence France-Presse — Getty Images                北京的一名工人。中国外汇储备下降削弱了该国对人民币价值的控制力。                                    Dinuka Liyanawatte/Reuters                    斯里兰卡科伦坡海滩的游客，附近是由中国投资建设的主要港口项目。中国外汇储备的流失...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160219/c19zika-mental/" target="nyt-mirror">兹卡病毒或可增加精神疾病风险</a>
-</h2>
-<p>兹卡病毒对新生儿的潜在危害可能不只是小头症。专家担心这种病毒与自闭症、精神分裂症、双相情感障碍等症也有密切关系。孕期感染可能严重影响下一代。                Jorge Cabrera/Reuters                在洪都拉斯的一所妇产科病房里，一名孕妇正等待检查兹卡等通过蚊子传播的病毒。专家称，一些与自闭症、双相情感障碍、精神分裂症相关的致病因子，与兹卡病毒十分相似。                                    Joshua Bright for The New York Times                    哥伦比亚大学感...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
