@@ -39,7 +39,7 @@
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_michigan_shooting" target="bbc-mirror">密歇根枪击案六人丧生 疑犯落网</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在巴塞罗那的世界移动通信大会上，三星推出两款规格更高、相机更加优秀的智能手机Galaxy S7和S7 Edge。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_bishop_china_missiles" target="bbc-mirror">澳外长称商业航班航船应在南海正常航行</a>
 </h2>
