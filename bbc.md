@@ -21,9 +21,15 @@
 </h2>
 <p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：脱离欧盟将威胁英国经济和安全</a>
+</h2>
+<p>英国首相卡梅伦向议会提出欧洲联盟的改革方案，希望为他主张让英国继续留在欧盟的努力争取支持。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：英国脱离欧盟就会“跳入黑暗”</a>
 </h2>
 <p>英国首相卡梅伦向议会提出欧洲联盟的改革方案，希望为他主张让英国继续留在欧盟的努力争取支持。</p>
 <p>
@@ -51,7 +57,7 @@
 </h2>
 <p>就在英国宣布将于今年6月23日就欧盟去留问题举行公投后，英镑兑美元价格周一（2月22日）经历近7年来的最大跌幅。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_north_korea_ri_myong_su_general" target="bbc-mirror">新闻人物：朝鲜人民军总参谋长李明洙是谁？</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>英国是否脱离欧盟成为近日全球关注焦点，中国外交部发言人表示，中国一贯支持欧洲一体化进程，并愿意看到欧洲在世界上发挥更大作用。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_china_uk_eu" target="bbc-mirror">英国公投：中国表示支持英国留在欧盟</a>
 </h2>
 <p>英国将就是否留在欧盟于6月23日举行全民公投的消息传来，各国纷纷做出反应。那么，中国作何看法？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_london_mayor_boris_johnson" target="bbc-mirror">谁是英国政治“怪咖”鲍里斯·约翰逊？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>风格独特的艺术品、特别是巨型青铜塑像成为朝鲜出口创汇的一大主力。俄国、中国都不做了，朝鲜货一枝独秀，非洲人情有独钟。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_gal_taipei_lantern_festival" target="bbc-mirror">图辑：台湾台北元宵节灯会吸引上万人潮参与</a>
-</h2>
-<p>2月22日是农历里的元宵节，台湾台北市圆山举办了一年一度的花灯大会，吸引上万人在凉爽的夜晚前来赏灯。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
