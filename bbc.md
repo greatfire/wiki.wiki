@@ -105,7 +105,7 @@
 </h2>
 <p>今年将迎来“文革”五十周年，历史不断闪回。从几年前的重庆“红歌会”到今年的央视春晚，“文革”式重口味再度袭来。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160222_coc_county_npc" target="bbc-mirror">大家谈中国：我的县级“两会”经历</a>
 </h2>
