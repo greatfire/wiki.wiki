@@ -42,6 +42,31 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1Hzc6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国产能过剩殃及全球经济？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲企业认为中国工业的产能过剩越来越令人感到担忧。周一（2月22日），在华欧盟商会主席武特克（Jörg Wuttke）在一个有关中国工业产能过剩的最新研究报告讨论会上表示，"欧洲企业的境况比过去更糟"。</p>
+<p>
+过去几年，中国工业领域内几乎所有主要行业产能过剩的境况大幅增加。这也意味着：工厂增加更多的设备，聘请更过的工人，超出实际所需<b>。</b></p>
+<p>
+上周布鲁塞尔街头成千上万工人的欧洲钢铁工人举行集会游行，抗议中国廉价的钢铁产品如洪水般倾销到欧洲市场。据武特克介绍，造成这一局面的原因是中国经济的加剧下滑。</p>
+<p>
+尽管中国当局已经采取更多措施应对工业产量过剩，但许多地方政府拒绝执行新措施，不惜一切代价防止大规模裁员和关闭工厂。很多国有企业只能通过新增贷款的方式维持企业运转。武特克说，"这种贸易保护主义必须结束"，"等待的时间越长，问题就越大。"</p>
+<p>
+武特克还表示，"中国政府在这方面的尝试失败导致大量过剩产品的产生，将威胁全球经济的稳定"。</p>
+<p>
+欧盟商会的最新研究报告显示，不仅是中国钢铁工业产能过剩的加剧，水泥行业也是如此。2008年和2014年期间，中国水泥行业产能从4.5亿吨增加至8.5亿吨。炼油产业同期的产能甚至增加了两倍，达2.3亿吨。另外，在化工、玻璃、造纸、铝业领域，其产能过剩的增速也已超出实际所需。</p>
+<p>
+欧盟商会敦促中国，必须立即行动调整经济结构，对生产过剩产品的国有企业进行彻底改革。同时，中国政府必须降低失业和坏账对中国的负面影响，并避免可能波及全球的危机。</p>
+<p>
+此外专家认为，过剩的产能不仅对中国经济是一个最大威胁，而且也使中国政府对空气和环境污染的整治计划面临威胁。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hzc2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">SIPRI：全球军售大涨 中国出口近翻番</a>
 </h2>
 <p>
@@ -929,78 +954,6 @@ rechts
 <a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%86%8D%E6%9A%B4%E8%B7%8C-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E5%81%9C%E7%86%94%E6%96%AD%E6%9C%BA%E5%88%B6/a-18964530">熔断制度</a>的处理，使得他饱受争议。<br><br>
 肖钢1958年8月出生于湖南长沙，法学硕士，1976年参加工作，曾为原中国人民银行行长吕培俭的秘书。于2003年3月至2013年3月任中国银行董事长、党委书记。2013年3月至2016年2月任中国证券监督管理委员会主席、党委书记。<br><br>
 据新华社报道，接替肖钢出任中国证监会主席兼党委书记的刘士余曾担任中国人民银行副行长一职，从2014年10月起担任中国农业银行党委书记，2个月后担任中国农业银行董事长。刘士余同肖钢经历相同，都长期从事于金融领域。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br><br><br><br><br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HyxT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新国会开议 《总统职务交接条例》朝野角力</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）首度掌控国会的民进党在立法院开议第一天提出《总统职务交接条例》草案，未遭国民党阻挡，顺利完成一读，交付司法及法制委员会审查。草案除了明订禁止高阶文官调动、暂停争议性政策、新政策与新预算等四大重点外，也规范"看守期间"不得签订国际条约和两岸协议"。</p>
-<p>
-国民党立院党团书记长林德福表示，国民党团不反对总统交接作法的规范，但问题是交接条例不要去抵触宪法。立法院施政总质询结束已是4月初，法案即使三读通过也是下次政党轮替才适用，国民党支持周延审查，应该好好举行公听会加以研议。</p>
-<p>
-<b>国民党团要求退回党产相关法案</b></p>
-<p>
-民进党立委李俊俋认为，执政党在大选前后异常调动安插人事，且国民党团也曾于2008年提出总统职务交接条例修正草案，现在竟说《总统职务交接条例》违宪，其面对总统职务交接法制化之态度，令人匪夷所思。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%9B%BD%E4%BC%9A%E9%A6%96%E6%AC%A1%E6%94%BF%E5%85%9A%E8%BD%AE%E6%9B%BF/a-19016330" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾国会首次政党轮替</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾新国会本周一（2月1日）开议，民进党在立法院席次第一次单独过半，民进党籍人士也首次当选议长。专家学者解析新国会对台湾民主政治的影响。 (01.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E5%9B%BD%E4%BC%9A%E4%B8%8A%E4%BB%BB-%E6%B0%91%E8%BF%9B%E5%85%9A%E4%BA%BA%E9%A6%96%E4%BB%BB%E7%AB%8B%E6%B3%95%E9%99%A2%E9%95%BF/a-19015114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾新国会上任 民进党人首任立法院长</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾新一届立法委员周一上任，在大选中取得国会过半席位的民进党，首次成为立法院“龙头”。同日，马英九政府的“看守内阁”周一宣誓就职。 (01.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%B0%E5%9B%BD%E4%BC%9A%E9%BE%99%E5%A4%B4%E4%B9%8B%E4%BA%89-%E8%94%A1%E8%8B%B1%E6%96%87%E7%9A%84%E6%84%8F%E5%BF%97%E5%B1%95%E7%8E%B0/a-19012952" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">新国会龙头之争 蔡英文的意志展现</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在台湾国会改选首度取得过半席次的民进党，终于敲定推举苏嘉全、蔡其昌争取立法院正副院长，虽然民进党主席蔡英文强调，她没有介入，但外界认为这是蔡英文总统胜选后的强势作为。 (30.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%94%BF%E5%B1%80%E7%A9%BA%E7%AA%97%E6%9C%9F%E9%97%AE%E9%A2%98%E9%9A%BE%E8%A7%A3/a-19000185" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾政局空窗期问题难解</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾执政党国民党在上周的总统和立委选战双输，马英九总统拋出由国会多数党组阁的建议，但胜选的民进党主席蔡英文拒绝接受，台湾政局的空窗期问题难解。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>另外，由民进党立委提出的清理不当党产等相关法案，国民党团都要求退回，绿营也未动用人数优势强渡关山，只有《政党法》成功交付委员会。 林德福说，国民党不反对讨论政党法，若真有不当党产，欢迎民进党提告，要没收充公都可，且若修法应在《政党法》草案设专章一并规画，所有政党适用才行。而提案的民进党立委陈亭妃表示，条例内容非针对特定政党，而是让各政党财产更公开透明，接受正当监督。</p>
-<p>
-<b>时代力量表现积极</b></p>
-<p>
-新国会开议，除了民进党强势主导，被视为泛绿阵营的时代力量同样表现积极，提出该党版本的《总统副总统交接条例》草案，执行党主席黄国昌指出，鉴于目前交接期过长，特别在草案中规范，交接期逾60日者，现任总统与候任总统经过商议，获得全体立委3分之2同意后，得提前其卸任日期。</p>
-<p>
-台湾总统大选投票日是2012年改为与立委选举同日，在1月举行，却造成新总统5月20日才就职，空窗期过长。但如果把立委与总统选举同时移到3月，就必须透过修宪，这又是一桩大工程。学界建议不如修法，将总统选举投票日恢复原先惯例于3月中、下旬改选，如此既能避免政权交接空窗期过长，也避免交接条例可能出现宪政争议。毕竟宪法明定总统任期4年，不该以法律限制总统职权，总统任期未结束，国家不能没领导，但一个国家有两个主导者也是怪象。</p>
-<p>
-<b>政权交接仍如期启动</b></p>
-<p>
-马英九总统则表示，无论是四年前或八年前当选，都是跟民众四年的约定、不能打折扣，要他提前辞职不是正常的宪政状态。马总统并说，既然他提议多数党组阁未获总统当选人蔡英文支持，行政部门就不能松懈，这也是他不建议使用"看守"的原因。因为看守内阁非宪政制度与惯例，未来三个月该做的一定要做，要留下民众怀念的纪录，才有再执政机会。</p>
-<p>
-总统交接条例虽有争议，政权交接仍必须启动。总统府与民进党政权交接小组周五举行首次会商，达成三点共识，包括双分尽快提出联系对口名单，以办理交接；总统府、国安会交接依相关规定、双方协调后办理；行政院所提出《520交接作业实施要项》，请接任小组尽速定案。</p>
-<p>
-<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

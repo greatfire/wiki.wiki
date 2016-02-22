@@ -33,7 +33,7 @@
 </h2>
 <p>南太平洋岛国斐济遭受超强热带气旋温斯顿吹袭后开始清理，目前已知至少17人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_china_stock" target="bbc-mirror">中国证监会易帅后沪深股市齐涨</a>
 </h2>
