@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160222/c22china/" target="nyt-mirror">“习大大”慰问秀：诗意田园假象与残酷农村现实</a>
+</h2>
+<p>为了配合习近平狂热的意识形态议程，官方对他春节慰问农村的举动进行了各种编排，他被刻画成父亲式的领袖，陷入危机的空巢农村被描绘成诗意田园，没有任何不和谐因素。                Lan Hongguang/Xinhua, via Getty Images                中国国家主席习近平本月初在江西神山村做节日慰问。                中国神山村——在挂着毛泽东画像的供桌前，和面色红润的农家夫妇一同品尝点心。用巨大的木槌把米捶打成黏软的节日美食。在热情的群众簇拥下，和一位老妇人亲切握手。这些是习近平主席在这座小村庄时留下的画面，当时正值春节假日，他来到这里...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/cc22techfix/" target="nyt-mirror">赶走恶俗网络广告的免费插件（英文）</a>
 </h2>
 <p>广告商把追踪器安插在顾客浏览的网页上已不再是新鲜事。应对各种千奇百怪又令人尴尬的恼人广告，时报测评了四款免费的浏览器拦截插件。（中文网欢迎读者试译本文。）                Minh Uong/The New York Times                                摘要：广告商把追踪器安插在顾客浏览的网页上已经不再是新鲜事。追踪器锁定顾客的偏好，使他们在浏览网页或观看视频时，弹出来的广告具有令人尴尬的指向性。一些插件可以对广告进行拦截，比如Ghostery、Disconnect、RedMorph、Privacy Badger。《纽约时报》对它们进行了测评...</p>
@@ -141,12 +147,6 @@
 <p>苹果和其他科技巨头的成功，是建立在隐私安全之上的，这些公司有动机也有能力抵制政府获取用户数据的要求。长远来看，它们是这场对抗的赢家。                Chip Somodevilla/Getty Images                苹果公司首席执行官蒂莫西·D·库克。                                    Lam Yik Fei/Getty Images                    2013年，消费者在香港排队购买iPhone。                                        Andrew Sonde...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160219/c19db-chinareserves/" target="nyt-mirror">中国外汇储备急剧缩水，人民币面临下行压力</a>
-</h2>
-<p>随着经济增长放缓，大量资金外流，中国政府动用外汇储备以支撑人民币汇率。外储急剧缩水可能对中国的金融体系形成冲击，从而削弱全球投资者的信心。                Wang Zhao/Agence France-Presse — Getty Images                北京的一名工人。中国外汇储备下降削弱了该国对人民币价值的控制力。                                    Dinuka Liyanawatte/Reuters                    斯里兰卡科伦坡海滩的游客，附近是由中国投资建设的主要港口项目。中国外汇储备的流失...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
