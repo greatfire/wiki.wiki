@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇用“太子党”受到美国调查</a>
+</h2>
+<p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇用“与政府相关的人士”而受到美国证监会的调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160222_fooc_nkorea_statues" target="bbc-mirror">记者来鸿：奇葩艺术—朝鲜出品独领风骚</a>
 </h2>
 <p>风格独特的艺术品、特别是巨型青铜塑像成为朝鲜出口创汇的一大主力。俄国、中国都不做了，朝鲜货一枝独秀，非洲人情有独钟。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_india_water_crisis" target="bbc-mirror">印度暴力示威后首都新德里面临缺水危机</a>
 </h2>
 <p>印北哈里亚特邦贾特人发动的暴力示威损害了穆纳克运河向新德里输水的设备。新德里现在推出了用水限令。一些地区可能会在周日出现停水状况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_hk_ray_wong_arrested" target="bbc-mirror">香港警方拘捕本土民主前线发言人黄台仰</a>
-</h2>
-<p>香港旺角冲突发生以来，警方已经拘捕70人，其中44人被警方检控参与旺角暴动，另有1人被控非法集结。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
