@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160222/c22zikaclimate/" target="nyt-mirror">兹卡病毒大流行拉响全球变暖的警报</a>
+</h2>
+<p>天气越热，蚊子从孵化到成年的速度越快，病毒繁殖速度也会加快。全球变暖可能造成携带兹卡病毒的蚊子活动范围扩大，生命周期加快，促使疫情向美国等温带国家扩展。                Mario Tama/Getty Images                在巴西亚马孙盆地一块经过砍伐的区域，灌木的燃烧产生大量的烟。正在巴西流行的兹卡病毒主要通过蚊子传播。                                    Felipe Dana/Associated Press                    巴西大坎皮纳，一名神经科医生正在检查一名三个月大的婴儿，这名婴儿出生即...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160223/c23apple/" target="nyt-mirror">苹果死守隐私底线，关键点在中国？</a>
 </h2>
 <p>苹果艰难打开中国市场，并因其数据私密性免受当局控制。与美国政府合作，意味着苹果不得不与所有政府合作，若中国也要求提供“后门”，他们同样无法拒绝。                Jeff Chiu/Associated Press                苹果首席执行官蒂莫西·D·库克于2014年。库克收到了一些邮件，支持他拒绝为一部iPhone解除加密的决定。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一家苹果商店。对中国消...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21lovell/" target="nyt-mirror">张爱玲缺席《中国现代文学大红宝书》</a>
 </h2>
 <p>加州大学圣塔芭芭拉分校教授黄运特认为中国现代文学受政治影响深远，其编纂的《中国现代文学大红宝书》中同时收录经典的和罕为人知的作品，但最明显的缺失显然是张爱玲。                Gamma-Keystone, via Getty Images                鲁迅                                    Ed Jones/Agence France-Presse — Getty Images                    莫言                                                     ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21eco/" target="nyt-mirror">《玫瑰之名》作者、畅销学人艾柯去世</a>
-</h2>
-<p>《玫瑰之名》作者、符号学家艾柯19日在意大利逝世，享年84岁。艾柯在学界与文学界有很多捍卫者，但也有不少评论家认为他既缺乏学术的严肃性，也缺乏小说家的才能。                Roberto Serra/Iguana Press, via Getty Images                翁贝托·艾柯去年在意大利博洛尼亚。作为符号学家，艾柯研究符号和象征。                                    Harvest Books                    艾柯的首部小说《玫瑰之名》售出逾1000万册。                    ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
