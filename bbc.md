@@ -21,13 +21,13 @@
 </h2>
 <p>就在英国宣布将于今年6月23日就欧盟去留问题举行公投后，英镑兑美元价格周一（2月22日）经历近7年来的最大跌幅。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_north_korea_ri_myong_su_general" target="bbc-mirror">新闻人物：朝鲜人民军总参谋长李明洙是谁？</a>
 </h2>
 <p>李明洙是朝鲜政治的“老手”，是前领导人金正日的助手，长年跟随在领导人身边的“三人帮”成员之一。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_tw_kmt_by-election" target="bbc-mirror">台国民党主席补选登记完成4人将角逐</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>风格独特的艺术品、特别是巨型青铜塑像成为朝鲜出口创汇的一大主力。俄国、中国都不做了，朝鲜货一枝独秀，非洲人情有独钟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_gal_taipei_lantern_festival" target="bbc-mirror">图辑：台湾台北元宵节灯会吸引上万人潮参与</a>
 </h2>
