@@ -21,7 +21,7 @@
 </h2>
 <p>今年将迎来“文革”五十周年，历史不断闪回。从几年前的重庆“红歌会”到今年的央视春晚，“文革”式重口味再度袭来。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160222_coc_county_npc" target="bbc-mirror">大家谈中国：我的县级“两会”经历</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_michigan_shooting" target="bbc-mirror">密歇根枪击案六人丧生 疑犯落网</a>
 </h2>
