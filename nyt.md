@@ -134,7 +134,7 @@
 </h2>
 <p>习近平似乎希望借此争取时间，挽回其政权因股市危机和经济放缓受损的声誉。但肖钢的继任者并非大胆的改革者，面临严峻考验。习近平对经济的控制欲仍在不断膨胀。                Wang Zhao/Agence France-Presse — Getty Images                2012年，当时担任中国证监会主席的肖钢。                                    China Stringer Network/Reuters                    接替肖钢担任中国证监会主席的刘士余面临很多挑战，其中包括政府领导层自上而下的管理方...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160221/c21britain/" target="nyt-mirror">英国6月23日将就是否留在欧盟举行公投</a>
 </h2>
