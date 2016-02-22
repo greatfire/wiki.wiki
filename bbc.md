@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_us_russia_syria" target="bbc-mirror">美俄宣布叙利亚停火协议将于27日生效</a>
+</h2>
+<p>美国与俄罗斯发表联合声明，宣布叙利亚内战的停火协议，交战各方将在大马士革时间周六零时起，停止敌对状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_us_china_economy_obama" target="bbc-mirror">奥巴马：中国认同出口带动增长难持久</a>
 </h2>
 <p>美国总统奥巴马表示，中国以国家补贴的产品倾销到美国市场，作为解决短期问题的方法，但美国政府已向中方表明，这种方式不会有效。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾的中国国民党主席补选，在22日举行正式登记，总共4人缴交党员联署书参加补选，预计在3月26日正式投票</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_china_uk_eu" target="bbc-mirror">英脱欧公投：中国称支持欧洲一体化进程</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊（ Boris Johnson）说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_sun_taiwan" target="bbc-mirror">台湾观察：向“国父”孙中山鞠躬致敬的日子</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”受到美国调查</a>
 </h2>
 <p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇佣“与政府相关的人士”而受到美国证监会的调查。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇用“太子党”受到美国调查</a>
-</h2>
-<p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇用“与政府相关的人士”而受到美国证监会的调查。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
