@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HztE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">1分钟了解印度"女神祈愿节"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）印度教传统节日"斯瓦斯塔尼节"（ Swasthani）每年举行一次，尤其向印度教女神斯瓦斯塔尼和毁灭之神湿婆（Shiva）诚心敬拜。这一节日的来历出自印度教同名神话故事集《斯瓦斯塔尼女神》，书中包含31个章节。每年一月第一个月圆日，虔诚的印度教徒便开始长达四个多星期的宗教庆祝仪式。《斯瓦斯塔尼女神》被看作圣书，节日期间，信徒们每天要诵读一章。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19065820/19061118" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19061118_401,00.jpg" alt="Nepal religiöses Fest Swasthani Bratakatha" title="节日中的人们"></a>
+<p>节日中的人们</p>
+</div> <p>
+女神"斯瓦斯塔尼"拥有特殊地位。节日活动期间，善男信女要遵守严格的斋戒仪式，以祈求女神帮助他们实现愿望。对印度教徒来说，已有足够的理由让其加入到沐浴洗礼及诵读圣书的活动中。数字"108"在供奉习俗中扮演一个重要角色：斋戒的祭品如芝麻糖每份都要有108块，甚至连鲜花都要有108朵。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19065820/19061121" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19061121_401,00.jpg" alt="Nepal religiöses Fest Swasthani Bratakatha" title="庆祝从1月初月圆日开始，直到2月下一个满月结束"></a>
+<p>庆祝从1月初月圆日开始，直到2月下一个满月结束</p>
+</div> <p>
+在尼泊尔古镇桑库（Sankhu）河中沐浴圣浴有着特殊含义，就像印度袍子的颜色用来区分不同等级一样。在印度种姓制度中，不同颜色与不同社会等级有关：婆罗门（Brahmanen）可以使用白色，刹帝利（ Kshatriya）使用红色，吠舍（Vaishya）使用黄色，首陀罗（Schudra）则使用黑色。等级制度对印度社会有着重要意义。不仅是在尼泊尔，在印度的邻国，这仍然是公民享有"法律面前人人平等"基本权利的一大障碍。</p>
+<p>
+"斯瓦斯塔尼节"的庆祝从1月初月圆日开始，直到2月下一个满月结束。活动以印度教信徒对印度诸神中拥有再生力量的湿婆（Shiva）的敬拜活动落幕。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hzom?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Ifo：中国取代德国成为顺差世界冠军</a>
 </h2>
 <p>
@@ -127,7 +160,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HzhA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港“本土民主前线”发起人黄台仰被捕</a>
 </h2>
@@ -829,88 +862,6 @@ rechts
 拉加德本人表示，非常"乐意"接受第二个任期的任务，继续领导拥有188个成员国的国际货币基金组织。但她也提到了在过去五年中所吸取的一大教训，就是一国金融货币政策会对其它国家产生负面"溢出效应"。IMF应该加强在为成员国提供政策咨询方面所发挥的作用。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保住特殊地位 英国六月公决是否留在欧盟</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)英国与其他各成员国的谈判，也是本届欧盟峰会的重头戏之一。英国政府此前向欧盟提出了几项特殊的改革要求，并以此作为其避免退出欧盟的前提条件。</p>
-<p>
-周五深夜(2月19日)，欧盟理事会主席图斯克(Donald Tusk)在推特上透露，欧盟各国已经达成共识，一致支持新的法规。而欧盟委员会主席容克(Jean-Claude Juncker)则说，此次达成的共识不论对英国还是其他成员国而言，都是公平的。德国总理默克尔也对共识表示欢迎，但同时也称形成共识的过程是"艰难的"。</p>
-<p>
-英国首相卡梅伦也由此确保了英国在欧盟内的特殊地位。他在推特上表示，周六他就将这份欧盟改革方案转达给英国内阁。卡梅伦在周五深夜的新闻发布会上还说，"大不列颠永远不会成为欧洲超级国家的一部分，英国也永远不会接纳使用欧元。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062256/19062097" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19062097_404,00.jpg" alt="Brüssel EU Gipfel - David Cameron" title="卡梅伦在谈判达成共识后召开了新闻发布会"></a>
-<p>卡梅伦在谈判达成共识后召开了新闻发布会</p>
-</div> <p>
-在与欧盟发面达成此份共识后，卡梅伦将努力促使英国留在欧盟内。他说，他相信现在的改革共识足以说服英国民众留在欧盟，"我将全身心地投入，说服英国民众留在改革后的欧盟内。"</p>
-<p>
-三年前，卡梅伦率领的保守党在选战中承诺，一旦胜选，就让民众来决定英国是否留在欧盟内。</p>
-<p>
-<b>英国的特殊条件</b></p>
-<p>
-卡梅伦还透露，根据此份共识，来自其他欧盟国家的劳动者须在四年以后才有权获得全额社会福利，英国政府将能够在今后7年内执行此项规定。这也是英国提出的特殊要求中，最受争议的部分。</p>
-<p>
-还有一些英国的特殊要求也得到了满足，其中包括保留更多的国家主权；保护伦敦作为金融中心的地位；提高国家的竞争力；增加在欧元区内的话语权；并在社会福利保险系统不堪重负的情况下取消向来自其它欧盟国家的公民发放福利。最后一条要求尤其遭到了东欧国家的反对。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">After an EU breakfast became brunch then lunch, Angela Merkel was seen popping out for chips as EU talks continue<a href="https://t.co/1nbtXh8kv8">https://t.co/1nbtXh8kv8</a></p>— ITV News (@itvnews) <a href="https://twitter.com/itvnews/status/700743363880837120">February 19, 2016</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-(周五晚的会议间歇，德国总理默克尔步行离开会场，前往布鲁塞尔当地一家著名小吃店，购买了一客薯条。这一场面被不少路人抓拍，英国独立电视台播放了其中一段视频。)</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%AE%A1%E5%88%92%E4%B8%89%E6%9C%88%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%8F%AC%E5%BC%80%E7%89%B9%E5%88%AB%E5%B3%B0%E4%BC%9A/a-19059827" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟计划三月与土耳其召开特别峰会</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>鉴于日益加深的难民危机，欧盟决定与土耳其在三月初召开特别峰会。欧盟委员会主席容克强调，同土耳其的合作是欧盟的优先目标。 (19.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AE%BE%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90-%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%8C%A8%E6%89%B9/a-19059482" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">设定难民上限 欧盟峰会上奥地利“挨批”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新一轮欧盟峰会不会就解决难民危机达成新的协定。而奥地利一意孤行的做法也使它与欧盟的关系陷入紧张。在避免“英国退盟”的问题上，虽然各方立场坚定，但也有谨慎乐观的态度浮出水面。 (18.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8A%9B%E9%98%BB%E8%8B%B1%E5%9B%BD%E9%80%80%E6%AC%A7-%E6%AC%A7%E7%9B%9F%E5%86%8D%E6%AC%A1%E8%AE%A9%E6%AD%A5/a-19020589" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">力阻英国退欧 欧盟再次让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了阻止英国退出欧盟，布鲁塞尔决定作出更多让步，网开一面允许英国享受特殊待遇，其中包括有权限制来自其他欧盟国家的居民在英国获得某些社会福利。
-(02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>希腊差点搅局成功</strong></p>
-<p>
-此次欧盟峰会于周四晚间开始，除了与英国方面的谈判，另一项重头戏是难民政策。不过，由于土耳其总理达武特奥卢(Ahmet Davutoglu)因安卡拉恐怖袭击事件而缺席峰会，与会各方决定在两星期后再召开一次特别峰会，讨论难民危机。</p>
-<p>
-而希腊也在此次峰会上提出了要求：在3月份的难民问题特别峰会之前，欧盟内部不应再关闭边境，否则希腊就不同意此次峰会之改革方案。不过最终，各成员国还是就改革方案达成了一致。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

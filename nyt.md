@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone能被破解吗？</a>
+</h2>
+<p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160222/t22mountain/" target="nyt-mirror">《山河故人》：贾樟柯镜头中那个变迁的中国</a>
 </h2>
 <p>很少有人能像贾樟柯这样深入地审视变化中的世界，他开创了自己表达意义的方式。影片中最令人难忘的，是文化、社会和政治力量对个体的影响，进而对中国真实处境的呈现。                Kino Lorber                赵涛（前）在《山河故人》中。                《山河故人》是革命性中国导演贾樟柯的新作，剧中出现了三次人们站在一条如长蛇般蜿蜒而过的河流旁边的情景。在第一幕戏里，三个朋友放起了烟火，不大不小的火花升起来。在第二幕里，只有两个人回到河边，点起了一捆炸药。到了第三次，三人中只剩下一个人了。每个人的生活都经历了和中国一样深刻复杂的变化，河上一连串快...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21lovell/" target="nyt-mirror">张爱玲缺失《中国现代文学大红宝书》</a>
 </h2>
 <p>加州大学圣塔芭芭拉分校教授黄运特认为中国现代文学受政治影响深远，其编纂的《中国现代文学大红宝书》中同时收录经典的和罕为人知的作品，但最明显的缺失显然是张爱玲。                Gamma-Keystone, via Getty Images                鲁迅                                    Ed Jones/Agence France-Presse — Getty Images                    莫言                                                     ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21lee/" target="nyt-mirror">《杀死一只知更鸟》作者哈珀·李去世</a>
-</h2>
-<p>《杀死一只知更鸟》讲述阿拉巴马州一座小城里的种族不公，这部作品使哈珀·李一跃成为文学名人，但她从未学会接受这一角色。终其一生，她过着隐居生活，极少公开露面。                The New York Times                1960年《纽约时报》对《杀死一只知更鸟》的书评。                                    Donald Uhbrock/The LIFE Images Collection, via Getty Images                    哈珀·李和父亲亚萨·科尔曼·李，1961年。他是著名律师，也是阿...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
