@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_us_wangyi" target="bbc-mirror">中国外长王毅访美 “朝鲜与南海是重点”</a>
+</h2>
+<p>中国外长王毅周二（23日）到美国访问。外电报道指出，朝鲜半岛与南海争议将会是王毅此行与美方会谈的重点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_skorea_mass_wedding" target="bbc-mirror">视频：韩国统一教举行大型集体婚礼</a>
 </h2>
 <p>来自全世界的3000对夫妇在韩国统一教总部举行集体婚礼。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>就在英国宣布将于今年6月23日就欧盟去留问题举行公投后，英镑兑美元价格周一（2月22日）经历近7年来的最大跌幅。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_north_korea_ri_myong_su_general" target="bbc-mirror">新闻人物：朝鲜人民军总参谋长李明洙是谁？</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>英国将就是否留在欧盟于6月23日举行全民公投的消息传来，各国纷纷做出反应。那么，中国作何看法？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_london_mayor_boris_johnson" target="bbc-mirror">谁是英国政治“怪咖”鲍里斯·约翰逊？</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国与日本外长至今未曾通话谈论朝鲜核问题之际，两国外交部正筹谋举行副部长级磋商。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_weapon_export" target="bbc-mirror">军事智库：中国近五年武器出口成长倍增</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_china_stock" target="bbc-mirror">中国证监会易帅后沪深股市齐涨</a>
 </h2>
 <p>在中国国务院宣布证监会原主席肖钢“下课”后的首个交易日，上海与深圳股市纷纷上扬。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_eu_referendum_boris_johnson" target="bbc-mirror">伦敦市长挺英国脱欧：“是时候投票改变”</a>
-</h2>
-<p>英国将举行脱离欧盟公投，伦敦市长约翰逊说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
