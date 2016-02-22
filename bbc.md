@@ -21,7 +21,7 @@
 </h2>
 <p>英国将就是否留在欧盟于6月23日举行全民公投的消息传来，各国纷纷做出反应。那么，中国作何看法？</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_london_mayor_boris_johnson" target="bbc-mirror">谁是英国政治“怪咖”鲍里斯·约翰逊？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>若我们对当前中国的政治框架下实现民主与自由有一定程度的期盼的话，那么这两大政治制度则是希望所在。2012年前总理温家宝在两会上就曾提及过中国的民主制度前景。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_beijing_voxpop" target="bbc-mirror">视频：北京市民对猴年的期待和心愿</a>
 </h2>
