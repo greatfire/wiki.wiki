@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_weapon_export" target="bbc-mirror">军事智库：中国近五年武器出口成长倍增</a>
+</h2>
+<p>斯德哥尔摩国际和平研究所报告称，中国过去五年的武器出口增长超过一倍，先进军工产业资金投入增加。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_fiji_cyclone" target="bbc-mirror">斐济温斯顿气旋风灾死亡人数恐将攀升</a>
+</h2>
+<p>南太平洋岛国斐济遭受超强热带气旋温斯顿吹袭后开始清理，目前已知至少17人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_china_stock" target="bbc-mirror">中国证监会易帅后沪深股市齐涨</a>
 </h2>
 <p>在中国国务院宣布证监会原主席肖钢“下课”后的首个交易日，上海与深圳股市纷纷上扬。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>美国密歇根州卡拉马祖市发生连环枪击案。枪手随意滥射，至少六人丧生。当地警方逮捕一名有严重作案嫌疑的男子。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160221_samsung_s7_s7edge" target="bbc-mirror">三星隆重推出两款旗舰级智能手机</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_us_election" target="bbc-mirror">美国2016大选：克林顿特朗普“再下一城”</a>
 </h2>
 <p>富豪特朗普在美国共和党南卡罗来纳州总统初选中获胜，民主党的希拉里·克林顿则攻下内华达州。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160220_germany_berlin_film_festival" target="bbc-mirror">意大利难民纪录片赢得柏林金熊奖</a>
-</h2>
-<p>一部有关欧洲难民危机的意大利纪录片赢得德国柏林影展最高荣誉——金熊奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/02/160220_hongkong_zhengzhonglan" target="bbc-mirror">专访罗冠聪：鱼蛋冲突后中港矛盾恐更多</a>
-</h2>
-<p>香港学联秘书长罗冠聪认为，春节期间香港旺角发生的“鱼蛋冲突”只是引爆点，未来中港间矛盾只会愈来愈多，且不定时会在香港各地再发生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
