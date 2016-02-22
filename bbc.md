@@ -27,7 +27,7 @@
 </h2>
 <p>南太平洋岛国斐济遭受超强热带气旋温斯顿吹袭后开始清理，目前已知至少17人死亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_china_stock" target="bbc-mirror">中国证监会易帅后沪深股市齐涨</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>澳大利亚外交部长毕晓普在谈到中国在南中国海部署地对空导弹的问题时说，“在一个商业飞机通过的地区部署地对空导弹，这存在误判的危险。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_syria_blasts" target="bbc-mirror">叙利亚发生系列炸弹攻击造成数十人死亡</a>
 </h2>
