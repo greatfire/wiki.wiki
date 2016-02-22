@@ -21,7 +21,7 @@
 </h2>
 <p>中国与日本外长至今未曾通话谈论朝鲜核问题之际，两国外交部正筹谋举行副部长级磋商。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_weapon_export" target="bbc-mirror">军事智库：中国近五年武器出口成长倍增</a>
 </h2>
