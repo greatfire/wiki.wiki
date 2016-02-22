@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160222_coc_county_npc" target="bbc-mirror">大家谈中国：我的县级“两会”经历</a>
+</h2>
+<p>若我们对当前中国的政治框架下实现民主与自由有一定程度的期盼的话，那么这两大政治制度则是希望所在。2012年前总理温家宝在两会上就曾提及过中国的民主制度前景。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_beijing_voxpop" target="bbc-mirror">视频：北京市民对猴年的期待和心愿</a>
 </h2>
 <p>星期一（22日）是正月十五元宵节，也是农历新年的最后一天。请听北京的一些百姓对未来一年的期待和愿望。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国与日本外长至今未曾通话谈论朝鲜核问题之际，两国外交部正筹谋举行副部长级磋商。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_weapon_export" target="bbc-mirror">军事智库：中国近五年武器出口成长倍增</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_hk_ray_wong_arrested" target="bbc-mirror">香港警方拘捕本土民主前线发言人黄台仰</a>
 </h2>
 <p>香港旺角冲突发生以来，警方已经拘捕70人，其中44人被警方检控参与旺角暴动，另有1人被控非法集结。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_nkorea" target="bbc-mirror">朝鲜媒体证实人民军新总参谋长李明洙</a>
-</h2>
-<p>此前来自韩国的报道称，朝鲜人民军前总参谋长李永吉因搞小圈子、滥用权力、腐败等罪名被处决。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
