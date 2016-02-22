@@ -21,7 +21,7 @@
 </h2>
 <p>来自全世界的3000对夫妇在韩国统一教总部举行集体婚礼。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_pound_one-day_fall" target="bbc-mirror">英国决定六月欧盟公投 英镑承压应声暴跌</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>今年将迎来“文革”五十周年，历史不断闪回。从几年前的重庆“红歌会”到今年的央视春晚，“文革”式重口味再度袭来。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160222_coc_county_npc" target="bbc-mirror">大家谈中国：我的县级“两会”经历</a>
 </h2>
