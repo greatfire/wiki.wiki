@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hzzd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“熔断”的代价</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一出版的德国《商报》（Handelsblatt）关注了上周末中国证监会主席肖钢被免职的消息。这个人事决定虽然来得突然，但却并不意外。该报驻京记者发表题为《代价巨大的失误》（Teurer Fehler）文章指出，去年夏天中国股市暴跌，就似乎已经为这个结局埋下了伏笔。"57岁的肖钢因为危机管理不力早已倍受批评。股民们指责这位证监会主席，他所领导的机构发出的模糊信号甚至还给市场的混乱局面造成了火上浇油的后果。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E4%B8%8B%E5%8F%B0-%E6%B1%A4%E6%8D%A2%E4%BA%86-%E8%8D%AF%E5%91%A2/a-19062250" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">证监会主席肖钢下台 汤换了 药呢？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中共中央日前决定免去肖钢中国证监会主席和党委书记的职务。消息传出，立即引起世界各大新闻媒体和网络舆论的广泛关注。在众多中国网民“喜大普奔”的同时，也有声音呼吁应理性看待证监会易帅。
+(20.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E8%BE%9E%E8%81%8C%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%9D%A2%E8%BE%9F%E8%B0%A3/a-18987341" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">主席肖钢辞职？证监会出面辟谣</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>作为“熔断机制”的推动者，肖钢已经承认近期股市的异常波动与证监会监管不力有关。但证监会周一发表声明称相关报道“与事实不符”。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BD%B1%E5%AD%90%E9%93%B6%E8%A1%8C%E7%9A%84%E5%8D%B1%E9%99%A9%E5%8A%A0%E5%89%A7/a-16676043" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 中国影子银行的危险加剧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>温州高利贷系统崩盘只是全国民间借贷市场这一金融灰色地带危机的一个缩影 。有专家认为，若无严格监管，有可能酿成中国式信贷危机。
+(14.03.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%86%8D%E6%9A%B4%E8%B7%8C-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E5%81%9C%E7%86%94%E6%96%AD%E6%9C%BA%E5%88%B6/a-18964530" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市再暴跌 证监会暂停熔断机制</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市周四（1月7日）再度大跌7%，二度引发熔断机制。周四晚些时候，三大交易所发布通知，自1月8日起暂停实施指数熔断。证监会在答记者问时表示，该机制目前“弊大于利”。 (07.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>而真正"致命"的失误，是在今年1月份。新年开始实行的"熔断机制"，原本目的是为了防止股市出现剧烈的波动，这是肖钢从西方国家身上借鉴的，但是他设定的波动范围要窄得多，所以该机制实行短短几天内数度导致跌停，随后便被叫停。文章接着分析道：</p>
+<p>
+"其实几个星期以来，中国媒体已经在就肖钢的下台进行各种猜测。一周前，关于中国农行行长刘士余将要接替肖钢的消息不胫而走，而国家的审查机器还迅速地删除了在财经平台上发表的相关文章。然而到周六传言就成了事实。官方证实了肖钢免职和刘士余被任命的消息。"</p>
+<p>
+对于此前已经承认失误的肖钢，《商报》的记者评价道："担任证监会主席期间，他曾有意提高该机构的透明度。证监会每周一次的例行记者会就是在他任内引入执行的，对企业上市规定的调整以及加大对外国资本的开放等措施也是在他指令之下实施。然而，批评者很早就对这些改革措施提出质疑，认为这对于使得原本就以运作混乱著称的中国证监会来说根本就是过分的苛求。"</p>
+<p>
+现在接力棒到了刘士余手里。他面临着艰巨的任务："他必须重建人们对于股市的信任，因为金融市场的繁荣对于中国经济改革来说至关重要。"</p>
+<p>
+<b>真正的风险</b></p>
+<p>
+中国沪深两市从2015年6月至今，市值已经"蒸发"了5万亿美元。这不仅在中国国内引起震动，国际股市也受到牵连。德国《每日镜报》（Der Tagesspiegel）日前采访了慕尼黑再保险公司（Munich Re）的首席经济师门哈特（Michael Menhart），谈到全球股市的动荡和中国经济增长的疲软。随着中国2015年经济增长率跌至25年来的最低谷，很多人最关心的一个问题也许就是：中国目前所遇到的状况，究竟是多年强劲增长之后经济发展速度趋于正常化，还是由于整体经济存在根本性的问题？面对这个问题，门哈特给出的回答是：</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19066217/19064852" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19064852_404,00.jpg" alt="China Baustelle Wirtschaft " title="中国经济能否避免“硬着陆”，关系到世界经济全局"></a>
+<p>中国经济能否避免“硬着陆”，关系到世界经济全局</p>
+</div>
+<p>"中国经济增长的放缓并不是什么可怕的事情，而是其经济转型过程的一部分。最起码在经济增长力度减弱是缓慢而有序地进行的情况下可以这么说。但中国的确是存在风险的。比如房地产的泡沫，影子银行，还有企业的高负债等--问题在于，中国经济的进一步发展也是进一步成熟的过程中，是否能够避免出现更大的危机和断层。市场对于中国政府能否完成这项任务的信任程度在最近一段时间有所下降。"</p>
+<p>
+这位经济学家还指出，在过去北京的领导人一直认为可以凭借政府的调控力量来左右市场发展的方向，但是在过去几个月里，人们越来越怀疑，中国政府是否还能将这种干预主义政策继续这样维持下去。"我认为，中国对世界经济的确是构成一定的风险。但这不是因为它的增长率降低，这个问题会被人们渐渐淡忘。但是如果中国真正遭遇'硬着陆'，那将会给全球经济造成严重的打击。"</p>
+<p>
+<i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1HztE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">1分钟了解印度"女神祈愿节"</a>
 </h2>
 <p>
@@ -78,7 +156,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hzkd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">玻利维亚总统修宪未遂</a>
 </h2>
@@ -414,7 +492,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HzWY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨克森难民收容所疑被纵火 旁观者幸灾乐祸</a>
 </h2>
@@ -827,41 +905,6 @@ rechts
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hz5G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德成功连任IMF总裁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，拉加德已经正式再次当选为国际货币基金组织（IMF）总裁。不过鉴于全球经济增速放缓，一系列新兴工业国家也深陷危机之中，拉加德的第二个五年任期不会比第一个轻松。</p>
-<p>
-国际货币基金组织的两个最大债务国--希腊和乌克兰目前的经济状况仍然是岌岌可危，而新挑战又不断浮现：中国经济增长的疲软和全球范围内的物价下跌，中东地区战乱频仍，以及对于发达国家可能重新陷入萧条泥潭的恐惧等。</p>
-<p>
-据悉，由这位60岁的法国前财长连任IMF总裁的决定没有受到任何的质疑，该组织执行董事会一致表决通过。</p>
-<p>
-拉加德将继续领导国际货币基金组织的2600名工作人员，管理超过1万亿美元的资金，用来为深陷财政危机的国家提供支援，并且在必要的情况下指导相关国家推动改革。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062722/18986811" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18986811_404,00.jpg" alt="Athener Alltag in der Krise " title="雅典的一家商店写出降价的标语以招徕顾客"></a>
-<p>雅典的一家商店写出降价的标语以招徕顾客</p>
-</div>
-<p>这样的过程往往在政治层面举步维艰。以希腊为例，距离该国获得第一批救助贷款已经六年了，但是与之相关的政治争论仍然在全球政要、银行家和经济学家之间激烈进行。</p>
-<p>
-"董事会作出的这一决定也是对拉加德女士在第一任期中表现出的坚强而智慧的领导能力予以赞许"，执行董事会主席莫真（Aleksei Mozhin）表示，"在全球经济动荡的时期，拉加德女士加强了国际货币基金组织通过政策咨询、能力建设以及财政支援等方式来对成员国提供支持的能力。"</p>
-<p>
-拉加德于2011年接任国际货币基金组织总裁一职，她的前任斯特劳斯-卡恩（Dominique Strauss-Kahn）在此之前因性丑闻而辞职。在欧洲经济危机期间，拉加德凭借拯救希腊、爱尔兰和葡萄牙的大规模救助行动而赢得了声望。</p>
-<p>
-此外，她还成功推进了该组织内部的改革，包括赋予像中国这样的新兴经济体更多的发言权，结束了欧、美、日长期占主导地位的数十年历史。</p>
-<p>
-拉加德本人表示，非常"乐意"接受第二个任期的任务，继续领导拥有188个成员国的国际货币基金组织。但她也提到了在过去五年中所吸取的一大教训，就是一国金融货币政策会对其它国家产生负面"溢出效应"。IMF应该加强在为成员国提供政策咨询方面所发挥的作用。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
