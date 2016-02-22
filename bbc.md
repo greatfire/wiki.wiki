@@ -111,7 +111,7 @@
 </h2>
 <p>今年将迎来“文革”五十周年，历史不断闪回。从几年前的重庆“红歌会”到今年的央视春晚，“文革”式重口味再度袭来。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160222_coc_county_npc" target="bbc-mirror">大家谈中国：我的县级“两会”经历</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>星期一（22日）是正月十五元宵节，也是农历新年的最后一天。请听北京的一些百姓对未来一年的期待和愿望。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”遭到美国调查</a>
 </h2>
