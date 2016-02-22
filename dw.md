@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1HzhA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港“本土民主前线”发起人黄台仰被捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港本土派组织"本土民主前线"（本民前）发言人黄台仰于周日（2月21日）被捕。</p>
+<p>
+本土民主前线的facebook专页周日发布"紧急公告"称："发言人黄台仰已确认于今日中午被警方上门拘捕，现身处天水围警署。我们已安排律师跟进，部份成员亦正前往了解情况，有任何更新我们会尽快公布，请各位耐心等候。在此提醒所有抗争者务必多加关照自身及同行战友安全，如需任何支援，请尽快联络我们，我们定必尽力协助。"</p>
+<p>
+据港媒报道，警方在黄台仰藏身的屋内检获包括硝酸铵、聚乙二醇、二氧化硅等化学品，以及53万元现金、电磁炮、伸缩警棍、V煞面具、电池、大麻及伟哥等大批物品。因担心有爆炸危险，警方急召爆炸品处理课及通知消防处派出多辆消防车及救护车到场。</p>
+<p>
+不过，据《明报》报道，香港大学理学院讲师陈志宏博士在facebook贴文称，" 在平常的生活之中，只需要多花一点点心思，家中随时都可听起来像个军火库啊"。陈志宏称，肥料、泻药及"吸湿大笨象"等常见用品，就可以说成"硝酸铵"、"聚乙二醇"和"二氧化硅"。</p>
+<p>
+据南早中文网报道，出生于1993年的黄台仰是"本土民主前线"的发起人。2月11日旺角骚乱后，他曾在网上发布"给香港人最后的录音"，其中称"宁为玉碎，不为瓦全"，那之后他就一直下落不明。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19065072/19034587" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19034587_401,00.jpg" alt="Hongkong Proteste" title="旺角骚乱"></a>
+<p>旺角骚乱</p>
+</div> <p>
+该报道称，黄台仰被拘留问话。警方怀疑他参与旺角骚乱。2月8日晚到9日凌晨，旺角爆发长达10小时的骚乱和暴力警民冲突，示威者在街道上多处纵火，并向警员投掷砖 头、木板等，而警员则使用警棍、胡椒喷雾。9日凌晨，一名交通警一度向天鸣枪两响。骚乱中有大约130人受伤，包括90名警员。</p>
+<p>
+据《明报》报道，大年初一旺角深夜发生冲突前后，黄台仰曾站在小型客货车车顶上，利用扩音器"指挥"示威者。他曾称凌晨的冲突"并无预谋"。</p>
+<p>
+"立场新闻"网2015年3月对黄台仰的专访中，他透露，本民前核心成员约50人，无人有参与政团的经验，组织内有名衔的暂时仅"发言人"一个，就是他。虽然偶尔会被称作"黄同学"，但其实黄台仰已出身两年，任职自由身设计师。因为在伞运期间曾经被捕，在媒体曝光过，因此就站上台前；参与较激烈行动时，没多少个本民前成员不蒙面。专访中还提及该组织发起的"保卫小贩行动"。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E6%9C%AC%E5%9C%9F%E6%B4%BE%E5%8F%91%E8%A8%80%E4%BA%BA%E7%A7%B0%E5%AE%81%E4%B8%BA%E7%8E%89%E7%A2%8E/a-19043650" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旺角骚乱：本土派发言人称“宁为玉碎”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周初发生的旺角骚乱，香港警方至今已经拘捕64人。本周四，被控“暴动罪”的37人在出庭应讯后获准保释。 此外，一名“学民思潮”成员被控参与暴动，而“本土民主前线”则发表一段其发言人录制的音频，称“宁为玉碎，不为瓦全”。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9B%A8%E4%BC%9E%E8%BF%90%E5%8A%A8%E4%B8%80%E5%91%A8%E5%B9%B4-%E9%A6%99%E6%B8%AF%E4%BA%BA%E6%80%8E%E4%B9%88%E7%9C%8B/a-18742426" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雨伞运动一周年 香港人怎么看？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年的雨伞运动给当今的香港社会打上了深深的烙印。乐观的人看到了这个城市新一代民主精神的觉醒；更多人则为运动偃旗息鼓以及社会的断裂分化而落寞、扼腕。 (26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E4%B8%8E%E9%B1%BC%E8%9B%8B%E9%9D%A9%E5%91%BD/a-19038379" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：旺角骚乱与鱼蛋革命</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德语媒体指出，旺角骚乱表面上是警察为取缔无牌摊贩而演变为警民冲突，背后其实隐藏着本土派示威者对北京的不满情绪。 (10.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E7%88%86%E5%8F%91%E5%8D%A0%E4%B8%AD%E4%BB%A5%E6%9D%A5%E6%9C%80%E6%BF%80%E7%83%88%E9%AA%9A%E4%B9%B1%E8%AD%A6%E5%AF%9F%E5%BC%80%E6%9E%AA-%E7%A4%BA%E5%A8%81%E8%80%85%E6%94%BE%E7%81%AB/a-19034657" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港爆发占中以来最激烈骚乱：警察开枪 示威者放火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港周二凌晨爆发2014年占中行动以来，最激烈警民冲突。数百名本土派示威者不满警方打击无牌熟食小贩，由旺角街头示威演变成流血骚乱，期间一名警员对天开枪，示威者在多处纵火和投掷砖头。警方逮捕超过50人，另有90余名警员在冲突中受伤。 (09.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<b>香港"六七暴动"团体批评本土派</b>
+<p>
+据南早中文网报道，黄台仰被捕之际，一群参与过"六七暴动"的老左派公开表示支持香港警方和他们对旺角骚乱的处置。 "67动力研究社"是由部分在"六七暴动"期间被捕的人士组成的。该组织发言人陈仕源表示，当年他们的反抗行动与发生在旺角的事完全不同。他说："我们是反对港英殖民政府。我们爱国。但现在的年轻示威者对抗的是中国政府和香港政府。他们想香港独立。"</p>
+<p>
+该研究社网站刊登的会员何机的文章称："反中乱港的极端分离港独组织发动的'旺角暴乱'的暴徒蒙着面去干暴力伤人行为，被人称为懦夫行为是没有说错的，警察没有残暴对待他们，但他们就用置人于死地的掷砖头手段，用大棍棒来伤害警察，到处纵火，没有顾及社会和市民安全，做暴力犯法的事又要蒙着面，生怕会被认出要负刑责，是扮'英雄'的懦夫。"</p>
+<p>
+这篇文章写道："劝告反中乱港搞'本土自决，港独'的年青人悬崖勒马，认清中国政府对香港有主权责任的，不容许香港从中国分离出去的事实。搞'本土勇武'暴乱，搞'港独'是没有前途，没有好下场的，只会害了自己，损害了香港市民。"</p>
+<p>
+南早中文报道称，"本土民主前线"就此回应称："他们爱中国，但我们爱香港。我们都用了我们认为正确和公义的方式去达成我们的目标。我们不希望使用武力，但我们被迫这样做，因为如果不这样，政府就不会听。"</p>
+<p>
+旺角骚乱后，中央政府驻港联络办主任张晓明2月14日曾表态："强烈谴责那些暴徒蓄意而且是肆意地实施打、砸、烧等暴力犯罪行为；我们强烈谴责那些激进分离势力越来越暴力化甚至带有恐怖倾向的活动；我们强烈谴责那些鼓吹'暴乱有理'、是非不分、黑白混淆甚至意图嫁祸于人的奇谈怪论。绝不会容忍极少数激进分离分子毁掉香港最宝贵的法治环境。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hzfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒：中国多家商业银行冻结朝鲜帐户</a>
 </h2>
 <p>
@@ -920,88 +1007,6 @@ rechts
 <p>
 刘士余接替肖钢出任证监会主席的消息传出后，2016年1月22日爆出的“农行爆发票据窝案 39亿无法兑付”的金融丑闻再次回到公众视野。中国媒体“财新网”当时报道称，中国农业银行北京分行涉嫌非法套取38亿元票据，同时利用非法套取的票据进行回购资金，且未建立台账。回购款其中相当部分资金违规流入股市，而由于股价下跌，出现巨额资金缺口无法兑付。由于涉及金额巨大，公安部和银监会已将该案件上报国务院。署名“金融街侦探”的新浪微博用户就此评论称：“今日最佳段子是：刘董事长自己去追农行进股市的那38亿元了”<br><br><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hyxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确保特殊地位 英国与欧盟达成一致</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)英国与其他各成员国的谈判，也是本届欧盟峰会的重头戏之一。英国政府此前向欧盟提出了几项特殊的改革要求，并以此作为其避免退出欧盟的前提条件。</p>
-<p>
-周五深夜(2月19日)，欧盟理事会主席图斯克(Donald Tusk)在推特上透露，欧盟各国已经达成共识，一致支持新的法规。而欧盟委员会主席容克(Jean-Claude Juncker)则说，此次达成的共识不论对英国还是其他成员国而言，都是公平的。德国总理默克尔也对共识表示欢迎，但同时也称形成共识的过程是"艰难的"。</p>
-<p>
-英国首相卡梅伦也由此确保了英国在欧盟内的特殊地位。他在推特上表示，周六他就将这份欧盟改革方案转达给英国内阁。卡梅伦在周五深夜的新闻发布会上还说，"大不列颠永远不会成为欧洲超级国家的一部分，英国也永远不会接纳使用欧元。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062256/19062097" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19062097_404,00.jpg" alt="Brüssel EU Gipfel - David Cameron"></a>
-
-</div> <p>
-在与欧盟发面达成此份共识后，卡梅伦将努力促使英国留在欧盟内。他说，他相信现在的改革共识足以说服英国民众留在欧盟，"我将全身心地投入，说服英国民众留在改革后的欧盟内。"本周六，他除了向内阁转达改革方案，还将宣布英国是否退出欧盟的全民公决日期。</p>
-<p>
-三年前，卡梅伦率领的保守党在选战中承诺，一旦胜选，就让民众来决定英国是否留在欧盟内。</p>
-<p>
-<b>英国的特殊条件</b></p>
-<p>
-卡梅伦还透露，根据此份共识，来自其他欧盟国家的劳动者须在四年以后才有权获得全额社会福利，英国政府将能够在今后7年内执行此项规定。这也是英国提出的特殊要求中，最受争议的部分。</p>
-<p>
-还有一些英国的特殊要求也得到了满足，其中包括保留更多的国家主权；保护伦敦作为金融中心的地位；提高国家的竞争力；增加在欧元区内的话语权；并在社会福利保险系统不堪重负的情况下取消向来自其它欧盟国家的公民发放福利。最后一条要求尤其遭到了东欧国家的反对。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">After an EU breakfast became brunch then lunch, Angela Merkel was seen popping out for chips as EU talks continue<a href="https://t.co/1nbtXh8kv8">https://t.co/1nbtXh8kv8</a></p>— ITV News (@itvnews) <a href="https://twitter.com/itvnews/status/700743363880837120">February 19, 2016</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-(周五晚的会议间歇，德国总理默克尔步行离开会场，前往布鲁塞尔当地一家著名小吃店，购买了一客薯条。这一场面被不少路人抓拍，英国独立电视台播放了其中一段视频。)</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%AE%A1%E5%88%92%E4%B8%89%E6%9C%88%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%8F%AC%E5%BC%80%E7%89%B9%E5%88%AB%E5%B3%B0%E4%BC%9A/a-19059827" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟计划三月与土耳其召开特别峰会</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>鉴于日益加深的难民危机，欧盟决定与土耳其在三月初召开特别峰会。欧盟委员会主席容克强调，同土耳其的合作是欧盟的优先目标。 (19.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AE%BE%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90-%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%8C%A8%E6%89%B9/a-19059482" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">设定难民上限 欧盟峰会上奥地利“挨批”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新一轮欧盟峰会不会就解决难民危机达成新的协定。而奥地利一意孤行的做法也使它与欧盟的关系陷入紧张。在避免“英国退盟”的问题上，虽然各方立场坚定，但也有谨慎乐观的态度浮出水面。 (18.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8A%9B%E9%98%BB%E8%8B%B1%E5%9B%BD%E9%80%80%E6%AC%A7-%E6%AC%A7%E7%9B%9F%E5%86%8D%E6%AC%A1%E8%AE%A9%E6%AD%A5/a-19020589" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">力阻英国退欧 欧盟再次让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了阻止英国退出欧盟，布鲁塞尔决定作出更多让步，网开一面允许英国享受特殊待遇，其中包括有权限制来自其他欧盟国家的居民在英国获得某些社会福利。
-(02.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>希腊差点搅局成功</strong></p>
-<p>
-此次欧盟峰会于周四晚间开始，除了与英国方面的谈判，另一项重头戏是难民政策。不过，由于土耳其总理达武特奥卢(Ahmet Davutoglu)因安卡拉恐怖袭击事件而缺席峰会，与会各方决定在两星期后再召开一次特别峰会，讨论难民危机。</p>
-<p>
-而希腊也在此次峰会上提出了要求：在3月份的难民问题特别峰会之前，欧盟内部不应再关闭边境，否则希腊就不同意此次峰会之改革方案。不过最终，各成员国还是就改革方案达成了一致。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
