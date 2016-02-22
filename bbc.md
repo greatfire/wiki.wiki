@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_beijing_voxpop" target="bbc-mirror">视频：北京市民对猴年的期待和心愿</a>
+</h2>
+<p>星期一（22日）是正月十五元宵节，也是农历新年的最后一天。请听北京的一些百姓对未来一年的期待和愿望。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160222_fooc_nkorea_statues" target="bbc-mirror">记者来鸿：奇葩艺术—朝鲜出品独领风骚</a>
+</h2>
+<p>风格独特的艺术品、特别是巨型青铜塑像成为朝鲜出口创汇的一大主力。俄国、中国都不做了，朝鲜货一枝独秀，非洲人情有独钟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_gal_taipei_lantern_festival" target="bbc-mirror">图辑：台湾台北元宵节灯会吸引上万人潮参与</a>
+</h2>
+<p>2月22日是农历里的元宵节，台湾台北市圆山举办了一年一度的花灯大会，吸引上万人在凉爽的夜晚前来赏灯。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_japan_north_korea" target="bbc-mirror">中日外长电话不通　外交副官筹备磋商</a>
 </h2>
 <p>中国与日本外长至今未曾通话谈论朝鲜核问题之际，两国外交部正筹谋举行副部长级磋商。</p>
@@ -33,7 +51,7 @@
 </h2>
 <p>南太平洋岛国斐济遭受超强热带气旋温斯顿吹袭后开始清理，目前已知至少17人死亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_china_stock" target="bbc-mirror">中国证监会易帅后沪深股市齐涨</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_nkorea" target="bbc-mirror">朝鲜媒体证实人民军新总参谋长李明洙</a>
 </h2>
 <p>此前来自韩国的报道称，朝鲜人民军前总参谋长李永吉因搞小圈子、滥用权力、腐败等罪名被处决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_corruption_transport" target="bbc-mirror">中国反腐败：原北京交管局长宋建国终审判处无期徒刑</a>
-</h2>
-<p>北京媒体报道，北京市公安交通管理局原局长宋建国贪污腐败案近日终审，法院判处其无期徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160221_china_air_pollution" target="bbc-mirror">北京拟建“吹霾”廊道　网民质疑不治本</a>
-</h2>
-<p>中国首都北京出台通风廊道规划作为缓解雾霾污染问题对策，消息一出旋即被网民批评治标不治本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_fiji_cyclone" target="bbc-mirror">超强热带气旋温斯顿吹袭斐济破坏严重</a>
-</h2>
-<p>南太平洋岛国斐济当局正评估超强热带气旋温斯顿所造成之破坏。这是有记录以来吹袭该国最强烈的热带风暴。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
