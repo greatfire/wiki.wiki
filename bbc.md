@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_japan_north_korea" target="bbc-mirror">中日外长电话不通　外交副官筹备磋商</a>
+</h2>
+<p>中国与日本外长至今未曾通话谈论朝鲜核问题之际，两国外交部正筹谋举行副部长级磋商。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_weapon_export" target="bbc-mirror">军事智库：中国近五年武器出口成长倍增</a>
 </h2>
 <p>斯德哥尔摩国际和平研究所报告称，中国过去五年的武器出口增长超过一倍，先进军工产业资金投入增加。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在中国国务院宣布证监会原主席肖钢“下课”后的首个交易日，上海与深圳股市纷纷上扬。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_eu_referendum_boris_johnson" target="bbc-mirror">伦敦市长挺英国脱欧：“是时候投票改变”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_fiji_cyclone" target="bbc-mirror">超强热带气旋温斯顿吹袭斐济破坏严重</a>
 </h2>
 <p>南太平洋岛国斐济当局正评估超强热带气旋温斯顿所造成之破坏。这是有记录以来吹袭该国最强烈的热带风暴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_us_election" target="bbc-mirror">美国2016大选：克林顿特朗普“再下一城”</a>
-</h2>
-<p>富豪特朗普在美国共和党南卡罗来纳州总统初选中获胜，民主党的希拉里·克林顿则攻下内华达州。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
