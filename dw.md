@@ -69,7 +69,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I070?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅访美：一场针锋相对的访问</a>
 </h2>
@@ -466,7 +466,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hzfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒：中国多家商业银行冻结朝鲜帐户</a>
 </h2>

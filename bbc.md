@@ -33,7 +33,7 @@
 </h2>
 <p>《金融时报》报道台湾国立故宫博物院南院试运营的消息。台湾此举堪称“博物馆外交”，旨在提升自身国际地位，</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_us_wangyi" target="bbc-mirror">中国外长王毅访美 “朝鲜与南海是重点”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>李明洙是朝鲜政治的“老手”，是前领导人金正日的助手，长年跟随在领导人身边的“三人帮”成员之一。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_tw_kmt_by-election" target="bbc-mirror">台国民党主席补选登记完成4人将角逐</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>风格独特的艺术品、特别是巨型青铜塑像成为朝鲜出口创汇的一大主力。俄国、中国都不做了，朝鲜货一枝独秀，非洲人情有独钟。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_gal_taipei_lantern_festival" target="bbc-mirror">图辑：台湾台北元宵节灯会吸引上万人潮参与</a>
 </h2>
