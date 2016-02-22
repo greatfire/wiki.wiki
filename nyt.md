@@ -122,19 +122,19 @@
 </h2>
 <p>《玫瑰之名》作者、符号学家艾柯19日在意大利逝世，享年84岁。艾柯在学界与文学界有很多捍卫者，但也有不少评论家认为他既缺乏学术的严肃性，也缺乏小说家的才能。                Roberto Serra/Iguana Press, via Getty Images                翁贝托·艾柯去年在意大利博洛尼亚。作为符号学家，艾柯研究符号和象征。                                    Harvest Books                    艾柯的首部小说《玫瑰之名》售出逾1000万册。                    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21lovell/" target="nyt-mirror">张爱玲缺失《中国现代文学大红宝书》</a>
 </h2>
 <p>加州大学圣塔芭芭拉分校教授黄运特认为中国现代文学受政治影响深远，其编纂的《中国现代文学大红宝书》中同时收录经典的和罕为人知的作品，但最明显的缺失显然是张爱玲。                Gamma-Keystone, via Getty Images                鲁迅                                    Ed Jones/Agence France-Presse — Getty Images                    莫言                                                     ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21lee/" target="nyt-mirror">《杀死一只知更鸟》作者哈珀·李去世</a>
 </h2>
 <p>《杀死一只知更鸟》讲述阿拉巴马州一座小城里的种族不公，这部作品使哈珀·李一跃成为文学名人，但她从未学会接受这一角色。终其一生，她过着隐居生活，极少公开露面。                The New York Times                1960年《纽约时报》对《杀死一只知更鸟》的书评。                                    Donald Uhbrock/The LIFE Images Collection, via Getty Images                    哈珀·李和父亲亚萨·科尔曼·李，1961年。他是著名律师，也是阿...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160221/c21china/" target="nyt-mirror">高调撤换肖钢，习近平的一场赌注？</a>
 </h2>
