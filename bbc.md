@@ -21,7 +21,7 @@
 </h2>
 <p>来自全世界的3000对夫妇在韩国统一教总部举行集体婚礼。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_pound_one-day_fall" target="bbc-mirror">英国决定六月欧盟公投 英镑承压应声暴跌</a>
 </h2>
