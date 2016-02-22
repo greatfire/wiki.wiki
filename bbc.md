@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_skorea_mass_wedding" target="bbc-mirror">视频：韩国统一教举行大型集体婚礼</a>
+</h2>
+<p>来自全世界的3000对夫妇在韩国统一教总部举行集体婚礼。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_pound_one-day_fall" target="bbc-mirror">英国决定六月欧盟公投 英镑承压应声暴跌</a>
 </h2>
 <p>就在英国宣布将于今年6月23日就欧盟去留问题举行公投后，英镑兑美元价格周一（2月22日）经历近7年来的最大跌幅。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_eu_referendum_boris_johnson" target="bbc-mirror">伦敦市长挺英国脱欧：“是时候投票改变”</a>
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_michigan_shooting" target="bbc-mirror">密歇根枪击案六人丧生 疑犯落网</a>
-</h2>
-<p>美国密歇根州卡拉马祖市发生连环枪击案。枪手随意滥射，至少六人丧生。当地警方逮捕一名有严重作案嫌疑的男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
