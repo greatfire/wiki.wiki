@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：脱离欧盟将威胁英国经济和安全</a>
+</h2>
+<p>英国首相卡梅伦向议会提出欧洲联盟的改革方案，希望为他主张让英国继续留在欧盟的努力争取支持。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160222_press_review" target="bbc-mirror">英媒：故宫南院试运营 台湾开展博物馆外交</a>
 </h2>
 <p>《金融时报》报道台湾国立故宫博物院南院试运营的消息。台湾此举堪称“博物馆外交”，旨在提升自身国际地位，</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>来自全世界的3000对夫妇在韩国统一教总部举行集体婚礼。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_pound_one-day_fall" target="bbc-mirror">英国决定六月欧盟公投 英镑承压应声暴跌</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾民进党立委提出修法，去除向“国父”孙中山致敬等规定，这被蓝营看成是“操弄族群”、“撕裂台湾”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_cr_culture_revolution_sign" target="bbc-mirror">观点：警惕“文革” 我们仍然相信文明和理性</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_weapon_export" target="bbc-mirror">军事智库：中国近五年武器出口成长倍增</a>
 </h2>
 <p>斯德哥尔摩国际和平研究所报告称，中国过去五年的武器出口增长超过一倍，先进军工产业资金投入增加。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_fiji_cyclone" target="bbc-mirror">斐济温斯顿气旋风灾死亡人数恐将攀升</a>
-</h2>
-<p>南太平洋岛国斐济遭受超强热带气旋温斯顿吹袭后开始清理，目前已知至少17人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
