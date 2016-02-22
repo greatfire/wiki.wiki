@@ -32,7 +32,7 @@
 </h2>
 <p>苹果艰难打开中国市场，并因其数据私密性免受当局控制。与美国政府合作，意味着苹果不得不与所有政府合作，若中国也要求提供“后门”，他们同样无法拒绝。                Jeff Chiu/Associated Press                苹果首席执行官蒂莫西·D·库克于2014年。库克收到了一些邮件，支持他拒绝为一部iPhone解除加密的决定。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一家苹果商店。对中国消...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160222/c22chinamedia/" target="nyt-mirror">中国网管新规限制外国公司发布在线内容</a>
 </h2>
