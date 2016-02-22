@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_us_china_economy_obama" target="bbc-mirror">奥巴马：中国认同出口带动增长难持久</a>
+</h2>
+<p>美国总统奥巴马表示，中国以国家补贴的产品倾销到美国市场，作为解决短期问题的方法，但美国政府已向中方表明，这种方式不会有效。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_taiwan_kmt_aboriginal" target="bbc-mirror">特写：台湾原住民会继续支持国民党吗？</a>
 </h2>
 <p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇用“太子党”受到美国调查</a>
 </h2>
 <p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇用“与政府相关的人士”而受到美国证监会的调查。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160222_fooc_nkorea_statues" target="bbc-mirror">记者来鸿：奇葩艺术—朝鲜出品独领风骚</a>
-</h2>
-<p>风格独特的艺术品、特别是巨型青铜塑像成为朝鲜出口创汇的一大主力。俄国、中国都不做了，朝鲜货一枝独秀，非洲人情有独钟。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
