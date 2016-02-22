@@ -21,7 +21,7 @@
 </h2>
 <p>星期一（22日）是正月十五元宵节，也是农历新年的最后一天。请听北京的一些百姓对未来一年的期待和愿望。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160222_fooc_nkorea_statues" target="bbc-mirror">记者来鸿：奇葩艺术—朝鲜出品独领风骚</a>
 </h2>
