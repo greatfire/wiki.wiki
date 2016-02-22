@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_taiwan_kmt_aboriginal" target="bbc-mirror">特写：台湾原住民会继续支持国民党吗？</a>
+</h2>
+<p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：脱离欧盟将威胁英国经济和安全</a>
 </h2>
 <p>英国首相卡梅伦向议会提出欧洲联盟的改革方案，希望为他主张让英国继续留在欧盟的努力争取支持。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160222_press_review" target="bbc-mirror">英媒：故宫南院试运营 台湾开展博物馆外交</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>2月22日是农历里的元宵节，台湾台北市圆山举办了一年一度的花灯大会，吸引上万人在凉爽的夜晚前来赏灯。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_japan_north_korea" target="bbc-mirror">中日外长电话不通　外交副官筹备磋商</a>
-</h2>
-<p>中国与日本外长至今未曾通话谈论朝鲜核问题之际，两国外交部正筹谋举行副部长级磋商。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
