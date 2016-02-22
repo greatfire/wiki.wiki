@@ -27,7 +27,7 @@
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊（ Boris Johnson）说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_sun_taiwan" target="bbc-mirror">台湾观察：向“国父”孙中山鞠躬致敬的日子</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>2月22日是农历里的元宵节，台湾台北市圆山举办了一年一度的花灯大会，吸引上万人在凉爽的夜晚前来赏灯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_japan_north_korea" target="bbc-mirror">中日外长电话不通　外交副官筹备磋商</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>南太平洋岛国斐济遭受超强热带气旋温斯顿吹袭后开始清理，目前已知至少17人死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_china_stock" target="bbc-mirror">中国证监会易帅后沪深股市齐涨</a>
 </h2>
