@@ -38,7 +38,7 @@
 </h2>
 <p>华裔警察彼得·梁误杀一名黑人男子被判有罪，引发美国华裔群体愤怒，指责判决不公。很多华裔认为彼得·梁也是悲剧的受害者，他成了美国警察与黑人冲突的替罪羊。                Kevin Hagen for The New York Times                周六，支持警员彼得·梁的集会。本周，彼得·梁因2014年在一所公租房楼梯间导致雅佳·格利(Akai Gurley)死亡而被判过失杀人罪。                                    Kevin Hagen for The New York Times                    集...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">希拉里赢得内华达州预选，特朗普连胜</a>
 </h2>
