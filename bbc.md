@@ -21,7 +21,7 @@
 </h2>
 <p>美国与俄罗斯发表联合声明，宣布叙利亚内战的停火协议，交战各方将在大马士革时间周六零时起，停止敌对状态。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_us_china_economy_obama" target="bbc-mirror">奥巴马：中国认同出口带动增长难持久</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国外长王毅周二（23日）到美国访问。外电报道指出，朝鲜半岛与南海争议将会是王毅此行与美方会谈的重点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_skorea_mass_wedding" target="bbc-mirror">视频：韩国统一教举行大型集体婚礼</a>
 </h2>
