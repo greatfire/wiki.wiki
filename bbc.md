@@ -21,13 +21,13 @@
 </h2>
 <p>就在英国宣布将于今年6月23日就欧盟去留问题举行公投后，英镑兑美元价格周一（2月22日）经历近7年来的最大跌幅。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_north_korea_ri_myong_su_general" target="bbc-mirror">新闻人物：朝鲜人民军总参谋长李明洙是谁？</a>
 </h2>
 <p>李明洙是朝鲜政治的“老手”，是前领导人金正日的助手，长年跟随在领导人身边的“三人帮”成员之一。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_tw_kmt_by-election" target="bbc-mirror">台国民党主席补选登记完成4人将角逐</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>若我们对当前中国的政治框架下实现民主与自由有一定程度的期盼的话，那么这两大政治制度则是希望所在。2012年前总理温家宝在两会上就曾提及过中国的民主制度前景。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_beijing_voxpop" target="bbc-mirror">视频：北京市民对猴年的期待和心愿</a>
 </h2>
