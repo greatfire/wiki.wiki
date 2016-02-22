@@ -32,7 +32,7 @@
 </h2>
 <p>中国国家新闻出版广电总局和工信部联合发布规定，从3月10日起，外资或中外合资企业发布网上内容须经政府批准。目前尚不清楚规定将适用于哪些对象、如何贯彻执行。                Fred Dufour/Agence France-Presse — Getty Images                北京街景。从3月10日起，在华外资或中外合资企业在网上发布包括文字、地图、游戏、动漫、音频和视频等多种类型的内容将会遭到限制。                中国正在采取又一项举措来限制该国互联网上发布的内容。新的规定将禁止外国公司或其分支机构在未经政府批准的情况下发布网上内容。这些规定...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160222/c22chinacancer/" target="nyt-mirror">河北肺癌死亡率激增，工业污染疑是主因</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>华裔警察彼得·梁误杀一名黑人男子被判有罪，引发美国华裔群体愤怒，指责判决不公。很多华裔认为彼得·梁也是悲剧的受害者，他成了美国警察与黑人冲突的替罪羊。                Kevin Hagen for The New York Times                周六，支持警员彼得·梁的集会。本周，彼得·梁因2014年在一所公租房楼梯间导致雅佳·格利(Akai Gurley)死亡而被判过失杀人罪。                                    Kevin Hagen for The New York Times                    集...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160222/c22reeves-inyt/" target="nyt-mirror">不要忘记达尔富尔大屠杀</a>
 </h2>

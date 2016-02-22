@@ -39,7 +39,7 @@
 </h2>
 <p>在中国国务院宣布证监会原主席肖钢“下课”后的首个交易日，上海与深圳股市纷纷上扬。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_eu_referendum_boris_johnson" target="bbc-mirror">伦敦市长挺英国脱欧：“是时候投票改变”</a>
 </h2>
