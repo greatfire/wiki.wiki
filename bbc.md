@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”遭到美国调查</a>
+</h2>
+<p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇佣“与政府相关的人士”而受到美国证监会的调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”受到美国调查</a>
 </h2>
 <p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇佣“与政府相关的人士”而受到美国证监会的调查。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>斯德哥尔摩国际和平研究所报告称，中国过去五年的武器出口增长超过一倍，先进军工产业资金投入增加。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_fiji_cyclone" target="bbc-mirror">斐济温斯顿气旋风灾死亡人数恐将攀升</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_uk_ianduncansmith" target="bbc-mirror">英大臣与首相唱反调：留欧恐袭风险更大</a>
 </h2>
 <p>英国就业与养老金事务大臣伊恩·邓肯·史密斯对BBC表示，留在欧盟将会让类似巴黎恐怖袭击的事件更有可能在英国发生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160221_germany_migrants" target="bbc-mirror">德国一移民收容所失火 路人“欢呼叫好”</a>
-</h2>
-<p>德国警方透露，东部城镇包岑的一座正在改建成移民收容所的建筑失火，有些路人竟然“欢呼叫好”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
