@@ -122,7 +122,7 @@
 </h2>
 <p>加州大学圣塔芭芭拉分校教授黄运特认为中国现代文学受政治影响深远，其编纂的《中国现代文学大红宝书》中同时收录经典的和罕为人知的作品，但最明显的缺失显然是张爱玲。                Gamma-Keystone, via Getty Images                鲁迅                                    Ed Jones/Agence France-Presse — Getty Images                    莫言                                                     ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160221/t21eco/" target="nyt-mirror">《玫瑰之名》作者、畅销学人艾柯去世</a>
 </h2>
