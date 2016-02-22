@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hzfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒：中国多家商业银行冻结朝鲜帐户</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）韩国《东亚日报》援引一位中国工商银行丹东分行的一位不愿意透露姓名的工作人员报道称，从去年12月开始，该行已经冻结了所有以朝鲜人姓名开户的银行帐号，停止了所有相关的储蓄及外汇流通的业务。</p>
+<p>
+这位工商银行的雇员向《东亚日报》表示："（银行）从来没有告诉我为什么要走这一步，但这好像和中朝关系陷入紧张有关。"</p>
+<p>
+路透社周一（2月22日）曾试图联系中国工商银行的一位官员，但并未成功。</p>
+<p>
+自从朝鲜于今年1月进行核爆试验，并于2月7日发射远程火箭后，华盛顿以及首尔政府就希望北京政府支持对朝鲜实施更加严格的制裁。对于平壤政府来说，北京是它的主要盟友。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19064977/19031779" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031779_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="朝鲜试射远程火箭后，中国也同意加大对朝鲜的制裁力度"></a>
+<p>朝鲜试射远程火箭后，中国也同意加大对朝鲜的制裁力度</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E7%BB%A7%E7%BB%AD%E7%BB%99%E5%B9%B3%E5%A3%A4%E5%BC%80%E5%87%BA%E8%8B%A6%E8%8D%AF%E6%96%B9/a-17109479" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京继续给平壤开出苦药方</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国商务部公布禁止对朝鲜出口可能被用于制造大规模杀伤武器的技术和物资，以显示其执行联合国决议、增加对平壤施压的决心。 (24.09.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AE%A3%E5%B8%83%E5%8A%A0%E5%A4%A7%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E5%8A%9B%E5%BA%A6/a-19059829" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国宣布加大制裁朝鲜力度</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>当地时间周四晚间，美国总统奥巴马签署了此前已经由国会通过的法案，正式加大对朝鲜政权的制裁力度。今年初以来，朝鲜先后进行了核武器爆炸试验以及弹道导弹试验。 (19.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%83%85%E6%8A%A5%E6%9C%BA%E6%9E%84%E7%A7%B0%E5%B9%B3%E5%A3%A4%E6%AD%A3%E5%9C%A8%E5%87%86%E5%A4%87%E9%92%88%E5%AF%B9%E9%9F%A9%E5%9B%BD%E7%9A%84%E8%A2%AD%E5%87%BB/a-19055291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">情报机构称平壤正在准备针对韩国的袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>韩国国家情报院称朝鲜正在准备针对韩国的袭击。与此同时，一年一度的美韩联合军演即将以超出以往的规模强势登场。 (18.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%8E%8B%E6%AF%85%E8%A6%81%E8%AE%A9%E6%9C%9D%E9%B2%9C%E4%BB%98%E5%87%BA%E5%BF%85%E8%A6%81%E4%BB%A3%E4%BB%B7/a-19045912" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">王毅：要让朝鲜“付出必要代价”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在参加慕尼黑安全会议之余，中国外长王毅接受英媒采访表示，中国将支持联合国出台新决议制裁朝鲜，让其回到谈判桌。同时他还对美国在韩部署萨德反导系统的计划表示担忧。 (12.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>《东亚日报》在报道中还指出，朝鲜试射火箭后，中国东北地区的另外一家银行也冻结了朝鲜人的银行帐户。一位投资朝鲜采矿业的中国商人向该报透露了上述消息。</p>
+<p>
+<b>并非首次</b></p>
+<p>
+这不是中国的商业银行首次冻结朝鲜帐户。韩国《朝鲜日报》曾于2013年5月发表报道称，中国最大的外汇银行--中国银行以及中国四大国有银行之一的建设银行曾停止了与朝鲜银行的业务往来。中国官方当时还责令常驻丹东的3至4家朝鲜银行必须停业。此外，中国工商银行和农业银行也关闭了朝鲜银行的可疑帐户。相关报道称，有证据证明这些帐户与朝鲜核计划和导弹开发等行为有牵连。</p>
+<p>
+丹东是许多朝鲜族中国贸易商的聚集地。同时也集中了许多试图在朝鲜展开宗教活动的韩国及西方基督教传教士。</p>
+<p>
+鉴于朝鲜的核试验、人权状况和网络犯罪行为，美国总统奥巴马上周签署了一项加紧制裁朝鲜力度的法案。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hzc6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国产能过剩让欧企境况更糟？</a>
 </h2>
 <p>
@@ -106,7 +182,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HzWY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨克森难民收容所疑被纵火 旁观者幸灾乐祸</a>
 </h2>
@@ -926,34 +1002,6 @@ rechts
 而希腊也在此次峰会上提出了要求：在3月份的难民问题特别峰会之前，欧盟内部不应再关闭边境，否则希腊就不同意此次峰会之改革方案。不过最终，各成员国还是就改革方案达成了一致。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hyxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会主席肖钢被免职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据新华社2月20日报道，中共中央日前决定，免去肖钢中国证监会主席和党委书记的职务，任命中国农业银行行长刘士余为中国证监会主席兼党委书记。<br><br>
-肖钢被免职的消息传出后，立即引起新闻媒体界的关注。世界各大媒体纷纷报道了中国证监会主席兼党委书记肖钢被免职的消息。多维新闻网刊登文章并配有多幅图片，显示“肖钢被免，证监会门口同事排队握手道别”。<br><br>
-坐实去职传闻<br><br>
-报道称，自出任证监会主席以来，肖钢多次陷入
-<a href="http://dw.com/zh/%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E8%BE%9E%E8%81%8C%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%9D%A2%E8%BE%9F%E8%B0%A3/a-18987341">“去职谣言”</a>，日前官方消息终于坐实了该传闻。2月20日，官媒通告称，肖钢不再担任证监会主席，由中国农业银行党委书记、董事长刘士余接任。<br><br>
-据多维新闻网报道，肖钢自2013年3月17日出任中国证监会党委书记、主席一职，至今不到3年。期间A股市场经历了大起大落，最高曾在2015年6月12日创下5,178点的最高点，之后
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E8%B7%8C%E5%8A%BF%E9%9A%BE%E5%88%B9/a-18970612">出现暴跌</a>，截止2月19日收盘，上证指数已跌至2,860点附近。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062250/19004659" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19004659_401,00.jpg" alt="China Kursrutsch an den Börsen" title="中国股市暴跌"></a>
-<p>中国股市暴跌</p>
-</div>
-<p><br><br>
-报道称，过去两年，肖钢上任后的“三把火”，伴随经济改革，催生出7年来最大的牛市，但对杠杆资金和
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%86%8D%E6%9A%B4%E8%B7%8C-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E5%81%9C%E7%86%94%E6%96%AD%E6%9C%BA%E5%88%B6/a-18964530">熔断制度</a>的处理，使得他饱受争议。<br><br>
-肖钢1958年8月出生于湖南长沙，法学硕士，1976年参加工作，曾为原中国人民银行行长吕培俭的秘书。于2003年3月至2013年3月任中国银行董事长、党委书记。2013年3月至2016年2月任中国证券监督管理委员会主席、党委书记。<br><br>
-据新华社报道，接替肖钢出任中国证监会主席兼党委书记的刘士余曾担任中国人民银行副行长一职，从2014年10月起担任中国农业银行党委书记，2个月后担任中国农业银行董事长。刘士余同肖钢经历相同，都长期从事于金融领域。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br><br><br><br><br></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
