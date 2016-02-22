@@ -111,7 +111,7 @@
 </h2>
 <p>若我们对当前中国的政治框架下实现民主与自由有一定程度的期盼的话，那么这两大政治制度则是希望所在。2012年前总理温家宝在两会上就曾提及过中国的民主制度前景。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_beijing_voxpop" target="bbc-mirror">视频：北京市民对猴年的期待和心愿</a>
 </h2>
