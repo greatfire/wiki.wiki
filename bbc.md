@@ -21,7 +21,7 @@
 </h2>
 <p>美国密歇根州卡拉马祖市发生连环枪击案。枪手随意滥射，至少六人丧生。当地警方逮捕一名有严重作案嫌疑的男子。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160221_samsung_s7_s7edge" target="bbc-mirror">三星隆重推出两款旗舰级智能手机</a>
 </h2>
