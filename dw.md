@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hzom?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Ifo：中国取代德国成为顺差世界冠军</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）自2010年以来，德国首次拱手让出外贸顺差世界冠军的头衔。2015年，中国的贸易顺差约合2930亿美元，略高于德国。这是慕尼黑Ifo研究所周一（2月22日）发布的估算数据。亚军德国的顺差额约为2800亿美元。季军是日本。</p>
+<p>
+对贸易的统计囊括商品、服务以及发展援助等。德国的顺差额相当于国民生产总值的约8.3%。Ifo研究所认为，鉴于油价持续走低及欧元走弱，新一年的贸易顺差额可能继续上升，并再度超过8%。欧委会认为，顺差额长期超过国民生产总值的6%，会影响经济稳定。由于德国多年超过这一界限值，2014年3月，德国政府曾受到布鲁塞尔的批评。</p>
+<p>
+2015年德国的贸易顺差主要归功于出口额创新高。欧元走弱使得销售市场上"德国制造"的商品价格下降。此外，重要市场如美国、英国、荷兰、法国和意大利经济形势良好，也有助于德国出口额上升。再加上，原油价格下跌促使德国进口额下降。以欧元计，德国的贸易顺差为2620亿欧元，创历史新高。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19065544/18669352" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18669352_401,00.jpg" alt="Deutschland KSB AG in Halle/Saale"></a>
+
+</div> <p>
+<b>德国机械制造业出口创记录</b></p>
+<p>
+德国机械设备制造业联合会周一（2月22日）宣布，该行业去年创下出口记录，出口额达1550亿欧元，比前一年增长2.6%。机械制造业最重要的出口市场不再是中国，而是美国。去年，德国机械行业对华出口额下降5.9%，为103亿欧元。对美出口则增长11.2%，达到168亿欧元。</p>
+<p>
+德国去年进口的机械制造产品金额为620亿欧元，比2014年增加4.5%。从中国和美国的进口额达到两位数增长，从意大利的进口有所下降。意大利是德国机械行业最重要的进口国。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Hzkd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">玻利维亚总统修宪未遂</a>
 </h2>
 <p>
@@ -49,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hzhk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军呼吁盟国一同巡航南海</a>
 </h2>
@@ -881,106 +911,6 @@ rechts
 而希腊也在此次峰会上提出了要求：在3月份的难民问题特别峰会之前，欧盟内部不应再关闭边境，否则希腊就不同意此次峰会之改革方案。不过最终，各成员国还是就改革方案达成了一致。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hz2j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外企将被禁止在华从事网络出版</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这项新规被外界认为是中国当局欲进一步削弱西方影响力的一项举措。在此之前，北京一直对不少境外网站进行屏蔽，而在中国国内运营的网站更是长期受到严格监管。</p>
-<p>
-此次颁布的新规，明确定义了网络出版物包括具有知识性、思想性的文字、图片、地图、游戏、动漫、音频及视频读物等数字化内容。并且在第9条中，规定了网络出版单位之法人代表必须是在境内长期居住的具有完全行为能力的中国公民。而在第10条中，更是明确规定"中外合资经营、中外合作经营和外资经营的单位不得从事网络出版服务"。而即便是符合规定的网络出版单位，欲与外资或合资单位进行网络出版业务合作，也必须事先申报新闻出版广电总局审批。</p>
-<p>
-同时，该规定还强调相关服务器以及存储设备必须存放在中国境内。</p>
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,18949695_4,00.jpg" alt="USA Internet Digital Konzerne Facebook Amazon Google Apple" title="苹果以及亚马逊都以合资的方式在中国经营互联网业务，其服务器也在中国。Facebook至今被屏蔽，入华无门。谷歌重新进入中国市场的传闻已经散布了大半年。"><p>苹果以及亚马逊都以合资的方式在中国经营互联网业务，其服务器也在中国。Facebook至今被屏蔽，入华无门。谷歌重新进入中国市场的传闻已经散布了大半年。</p>
-</div> <p>
-<b>境外网站往往直接遭屏蔽</b></p>
-<p>
-此前，《中华人民共和国电信条例》以及《外商投资电信企业管理规定》都已经明确指出，外商独资企业不能从事网络信息业务；而即便是中外合资企业，外资比例也不得超过50%。</p>
-<p>
-根据中国2001年加入世贸组织时的承诺，中国不会禁止外资在华从事经营性信息服务业务。不过，
-<a href="https://www.zhihu.com/question/20674110/answer/27046459" rel="nofollow" target="external" class="icon external">根据网友的统计</a>，截至2014年第一季度，获得经营性信息服务业务许可的中外合资企业只有寥寥30家。目前尚不清楚，新规生效后，是否会对这些企业的业务产生怎样的影响。</p>
-<p>
-针对由境外企业从事的、服务器亦在境外的网络出版服务，不论是既有法规，还是新规，都没有作出明确规定。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BD%91%E6%B0%91%E6%95%B0%E9%87%8F688%E4%BA%BF/a-19005236" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国网民数量：6.88亿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国互联网络信息中心日前发布数据显示，截至2015年底，中国网民规模达6.88亿，达全国人口总数的50.3%。在互联网飞速发展的同时，业内人士却指出，中国当局严格的网络管制措施正在对整个产业造成损害。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83%E5%9C%A8%E5%93%AA%E9%87%8C/a-18926603" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国的“网络主权”在哪里？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为期三天的第二届世界互联网大会在浙江乌镇落下帷幕。德国墨卡托中国研究中心的网络问题专家龙纳诚对德国之声解读习近平提出的"网络主权"、"网络治理"等概念。 (18.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%95%BF%E5%9F%8E30%E5%92%8C%E5%98%B4%E4%B8%8A%E7%9A%84%E8%87%AA%E7%94%B1/a-18925308" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：长城3.0和嘴上的自由</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在为期三天的世界互联网大会上，中国领导人习近平强调的“网络主权”理念引起德语媒体关注。另外，知名德国汉学家顾彬向《新苏黎世报》谈及中国的言论自由。 (17.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BC%BA%E8%B0%83%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83-%E6%9C%89%E6%82%96%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91%E7%90%86%E5%BF%B5/a-18921056" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">强调网络主权 有悖于互联网理念？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在媒体与网络受到严格审查和管控的中国，一场官方主持的网络主题盛会展开了。与会的中国一把手习近平强调“网络主权”，推出了一个全球网络治理的“中国方案”。 (16.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E4%BA%92%E8%81%94%E7%BD%91%E5%A4%A7%E4%BC%9A%E8%AF%BA%E4%BF%9D%E6%8A%A4%E5%A4%96%E4%BC%81%E6%9D%83%E7%9B%8A-%E6%B1%82%E5%B0%8A%E9%87%8D%E7%BD%91%E7%BB%9C%E4%B8%BB%E6%9D%83/a-18920140" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界互联网大会：诺保护外企权益 求尊重网络主权</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第二届世界互联网大会周三在浙江乌镇开幕，习近平出席并发表演讲，称将保护外国企业合法权利，特别强调中国反对网络监控和黑客行动，要求各国尊重网络主权。 (16.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-目前，许多外国网站、新闻单位都觊觎于人口众多的中国市场，路透社、彭博新闻社、《金融时报》、《华尔街日报》、《纽约时报》等都斥巨资推出中文网站服务，但是这些服务器位于中国境外的网站，往往被中国当局所屏蔽。</p>
-<p>
-广州中山大学传播与设计学院院长张志安对美联社表示，在制定互联网行业政策时，中国当局更关注维持社会稳定以及国家安全，而对商业利益则较少考虑。</p>
-<p>
-<b>将潜规则坐实为法律</b></p>
-<p>
-常年关注中国的科技新闻作者卡斯特(Charles Custer)对法新社表示，新闻出版广电总局此举是为了在网络监管领域发挥更大的作用，而该领域从前是由其他政府部门负责监管的。他认为，新规定其实并没有造成很大的改变，"无非是又给潜在的出版者制造了几道必须翻越的障碍。"</p>
-<p>
-北京大学光华管理学院访问学者鲍大雷教授(Paul Gillis)也认为，新规实际上并无新意，中国当局只不过是将过去的一些习惯做法落实为法律，明确了其早就在执行的审查权利。他在接受美联社采访时指出："中国甚至可以说，此举是在实行法治。"</p>
-<p>
-而德国墨卡托中国研究中心(MERICS)的学者欧尔贝格(Mareike Ohlberg)则认为，中国当局是在消除法律模糊空间，此前有不少企业正是利用了这一模糊空间，从而能够不受干扰地开展相关的业务。她指出，中国对传统媒体的监控一直很严密，而互联网却不断带来了新的传媒形式。"中国政府的此项新规，主要就是为了将这些新型媒体形式纳入到现有的监控体系中。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19062565/18920137" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18920137_404,00.jpg" alt="China World Internet Conference Xi Jinping " title="习近平在乌镇：互联网内也有国家主权"></a>
-<p>习近平在乌镇：互联网内也有国家主权</p>
-</div> <p>
-欧尔贝格还认为，网络出版新规也是习近平强化所谓"网络主权"的一部分。她指出，就在不久前于乌镇举行的世界互联网大会上，习近平再次强调了他的观点，即每个国家都有权在本国境内对互联网进行监管，若有必要甚至可以大幅加以限制。欧尔贝格说："现在，习近平开始用实际行动来落实他的理念了。……现在的中国不再是悄悄地进行审查与管控，而是公开地进行，并援引相关的法规、同时强调其网络主权。"</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
