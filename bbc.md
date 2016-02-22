@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160222_press_review" target="bbc-mirror">英媒：故宫南院试运营 台湾开展博物馆外交</a>
+</h2>
+<p>《金融时报》报道台湾国立故宫博物院南院试运营的消息。台湾此举堪称“博物馆外交”，旨在提升自身国际地位，</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_us_wangyi" target="bbc-mirror">中国外长王毅访美 “朝鲜与南海是重点”</a>
 </h2>
 <p>中国外长王毅周二（23日）到美国访问。外电报道指出，朝鲜半岛与南海争议将会是王毅此行与美方会谈的重点。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>今年将迎来“文革”五十周年，历史不断闪回。从几年前的重庆“红歌会”到今年的央视春晚，“文革”式重口味再度袭来。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160222_coc_county_npc" target="bbc-mirror">大家谈中国：我的县级“两会”经历</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>南太平洋岛国斐济遭受超强热带气旋温斯顿吹袭后开始清理，目前已知至少17人死亡。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_china_stock" target="bbc-mirror">中国证监会易帅后沪深股市齐涨</a>
-</h2>
-<p>在中国国务院宣布证监会原主席肖钢“下课”后的首个交易日，上海与深圳股市纷纷上扬。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
