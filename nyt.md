@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160222/c22chinajobs/" target="nyt-mirror">中国国安局校园招聘：通少数民族语言者受欢迎</a>
+</h2>
+<p>华东师大网站上出现了一则上海国家安全局招聘应届毕业生的启事。招聘条件除了会外语和计算机之外，还包括通晓维语、藏语等少数民族语言，以及吴、粤等方言。                Johannes Eisele/Agence France-Presse — Getty Images                今年1月，上海一景。上海市国家安全局招聘具备计算机技能和掌握少数民族语言的大学毕业生。                                                        上海市国家安全局的招聘启事。                    北京——春节假期后，中...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">希拉里赢得内华达州预选，特朗普连胜</a>
 </h2>
 <p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党预选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(Do...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160219/c19zika-mental/" target="nyt-mirror">兹卡病毒或可增加精神疾病风险</a>
 </h2>
 <p>兹卡病毒对新生儿的潜在危害可能不只是小头症。专家担心这种病毒与自闭症、精神分裂症、双相情感障碍等症也有密切关系。孕期感染可能严重影响下一代。                Jorge Cabrera/Reuters                在洪都拉斯的一所妇产科病房里，一名孕妇正等待检查兹卡等通过蚊子传播的病毒。专家称，一些与自闭症、双相情感障碍、精神分裂症相关的致病因子，与兹卡病毒十分相似。                                    Joshua Bright for The New York Times                    哥伦比亚大学感...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160219/c19prexy/" target="nyt-mirror">奥巴马将访古巴，美国总统88年来的第一次</a>
-</h2>
-<p>白宫宣布，美国总统奥巴马将于3月访问古巴，这是88年来美国在任总统首次访问古巴。此次访问将努力终结两国疏远状态，实现关系正常化，并讨论扩展两国贸易关系。                Doug Mills/The New York Times                9月，古巴总统劳尔·卡斯特罗（左）与奥巴马总统在纽约联合国总部。                华盛顿——白宫在周四宣布，奥巴马总统将于3月访问古巴，此次历史性访问是终结美国与冷战期间的对手半个多世纪以来的疏远状态，实现关系正常化的努力的一部分。奥巴马政府宣布，奥巴马及第一夫人将于3月21日对古巴进行为期两天的访问——这是继...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
