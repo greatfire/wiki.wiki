@@ -38,7 +38,7 @@
 </h2>
 <p>香港机动车牌照拍卖价创新高，一张包含数字28的车牌1810万港元成交。28在粤语中发音接近“易发”。包含吉利数字的车牌颇有升值空间，而且股市越差，升值越高。                Paul Hilton/European Pressphoto Agency                香港湾仔的来往车辆。对吉利车牌的需求，将此类牌照的价格推上新高。                香港——周日，香港的一张机动车牌照以1810万港元的拍卖价格成交，创下香港车牌价新高。该牌照仅包含数字28，在粤语中的发音接近“易发”。车牌新主人的身份一时还不清楚。据香港媒体《东方日报》(Oriental ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone该被破解吗？</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>中共中央和国务院周日指示，要求防止修建“贪大、媚洋、求怪”的建筑物。受政策偏好改变的影响，各地公共建筑风格将趋保守，估计不会再有“大裤衩”之类的设计出现。                Johannes Eisele/Agence France-Presse — Getty Images                华东城市杭州的一个豪华地产项目中的埃菲尔铁塔复制品。                                    Kevin Frayer/Getty Images                    位于北京的宏大的央视大楼。                    ...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23bernstein/" target="nyt-mirror">方励之回忆录：从著名科学家到中国头号通缉犯</a>
+</h2>
+<p>方励之曾是中国著名的科学家，六四事件后，他被指为“幕后黑手”，前往美国大使馆寻求庇护，随后流亡。他在回忆录中嘲讽了中国威权主义官僚体制，对自己的苦难并未多谈。                Agence France-Presse — Getty Images                中国官方电视台公布1989年发出的针对异议人士方励之（右）及其妻子李淑娴的通缉令。                几年前，在一份题为《关于当前意识形态领域情况的通报》的文件中，中国共产党列出了一些需要封禁的东西，其中包括“历史虚无主义”，显然这里指的是那些详述中共过往许多灾难性错误的著作。我们现在手边有两本...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160222/c22zikaclimate/" target="nyt-mirror">兹卡病毒大流行拉响全球变暖的警报</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>天气越热，蚊子从孵化到成年的速度越快，病毒繁殖的速度也会加快。全球变暖可能造成携带兹卡病毒的蚊子活动范围扩大，生命周期加快，促使疫情向美国等温带国家扩展。                Mario Tama/Getty Images                在巴西亚马孙盆地一块经过砍伐的区域，灌木的燃烧产生大量的烟。正在巴西流行的兹卡病毒主要通过蚊子传播。                                    Felipe Dana/Associated Press                    巴西大坎皮纳，一名神经科医生正在检查一名三个月大的婴儿，这名婴儿出生...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160222/c22hongkong/" target="nyt-mirror">旺角骚乱背后，转向激进的香港本土主义者</a>
-</h2>
-<p>多名抗议者来自本土民主前线，他们倡导香港优先的“本土主义”理念。在政治上他们也有长期野心，希望通过激进行动向政权施压并争取支持，最终追求独立。                An Rong Xu for The New York Times                “要是历史决定我们要对暴力负责，so be it，”本土民主阵线的梁天琦说。                                    Kin Cheung/Associated Press                    2月9日，抗议期间有人向警方扔砖头。                    香港——香...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
