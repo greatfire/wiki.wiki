@@ -51,7 +51,7 @@
 </h2>
 <p>美国与俄罗斯发表联合声明，宣布叙利亚内战的停火协议，交战各方将在大马士革时间周六零时起，停止敌对状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_us_china_economy_obama" target="bbc-mirror">奥巴马：中国认同出口带动增长难持久</a>
 </h2>
