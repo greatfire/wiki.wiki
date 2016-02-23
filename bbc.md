@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160223_press_uk" target="bbc-mirror">英媒：“太子党”的势力到底有多大？</a>
+</h2>
+<p>周二（23日）的《独立报》和《金融时报》分别刊载了两篇有关中国太子党和电信设备巨头华为的文章。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160223_fooc_is_afghanistan" target="bbc-mirror">记者来鸿：阿富汗IS成了“过街之鼠”？</a>
 </h2>
 <p>所谓的“伊斯兰国”原计划在阿富汗低调潜伏招兵买马，赢取民心打造根据地。但是一系列战术失误使它人气大跌，成为众矢之的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：华裔美国维权游行 一个必须的起点</a>
+</h2>
+<p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>美国将在本周G20会议上敦促各国加大财政支出，以提振经济增长。预计全球增长、货币及汇率政策将成为此次会议的主要议题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160223_bhp_billiton_result" target="bbc-mirror">中国低迷拖累　必和必拓大亏56.7亿元</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160222_pound_one-day_fall" target="bbc-mirror">英国决定六月欧盟公投 英镑承压应声暴跌</a>
 </h2>
 <p>就在英国宣布将于今年6月23日就欧盟去留问题举行公投后，英镑兑美元价格周一（2月22日）经历近7年来的最大跌幅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_north_korea_ri_myong_su_general" target="bbc-mirror">新闻人物：朝鲜人民军总参谋长李明洙是谁？</a>
-</h2>
-<p>李明洙是朝鲜政治的“老手”，是前领导人金正日的助手，长年跟随在领导人身边的“三人帮”成员之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_tw_kmt_by-election" target="bbc-mirror">台国民党主席补选登记完成4人将角逐</a>
-</h2>
-<p>台湾的中国国民党主席补选，在22日举行正式登记，总共4人缴交党员联署书参加补选，预计在3月26日正式投票</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
