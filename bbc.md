@@ -21,7 +21,7 @@
 </h2>
 <p>比利时宣布，将在该国与法国之间设立边界控制，以防移民潮流入。比利时内政部长说，当局将在比法边界部署多达290名警察。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">美太平洋司令：中国南海部署改变军事环境</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>叙利亚政府和主要叛军组织说，他们接受美国和俄国所宣布的停火协议，但是停火对象不包括伊斯兰国和努斯拉阵线。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_gates_data_debate" target="bbc-mirror">比尔·盖茨呼吁就&quot;恐怖&quot;数据进行辩论</a>
 </h2>
