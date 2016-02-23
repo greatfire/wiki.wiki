@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_syria_conflit" target="bbc-mirror">叙利亚政府军与主要叛军接受停火协议</a>
+</h2>
+<p>叙利亚政府和主要叛军组织说，他们接受美国和俄国所宣布的停火协议，但是停火对象不包括伊斯兰国和努斯拉阵线。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_gates_data_debate" target="bbc-mirror">比尔·盖茨呼吁就&quot;恐怖&quot;数据进行辩论</a>
+</h2>
+<p>在苹果与联邦调查局就是否解密被打死的恐怖袭击人的苹果手机一事发生争执之后，盖茨说，应该就政府的有关要求进行辩论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_china_gatedcommunities" target="bbc-mirror">聚焦：拆除小区围墙新政引发民众热议</a>
+</h2>
+<p>中国新颁布的城市规划建设规定中“已建成的住宅小区和单位大院要逐步打开”的条文引发热烈辩论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_taiwan_ma_lawsuit" target="bbc-mirror">绿营立委指马英九收非法政治献金败诉</a>
 </h2>
 <p>台湾的台北地方法院裁决知名的民进党立法委员段宜康，应该赔偿台湾总统马英九60万元新台币（近2万美元）。</p>
@@ -75,13 +93,13 @@
 </h2>
 <p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：华裔美国维权游行 一个必须的起点</a>
 </h2>
 <p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_clashes_charge" target="bbc-mirror">香港旺角冲突：黄台仰被起诉暴动罪</a>
 </h2>
@@ -93,13 +111,13 @@
 </h2>
 <p>已取得香港电影金像奖中国转播权的网络公司腾讯上周五（19日）表示放弃转播，据信是因预言香港黑色未来的独立电影《十年》入围最佳电影。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hong_kong_film_awards" target="bbc-mirror">香港电影金像奖中国转播叫停　</a>
 </h2>
 <p>因敏感题材电影《十年》入围最佳影片评选，已取得香港电影金像奖中国转播权的网络公司腾讯表示放弃转播权。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_south_china_sea_radar_us_china" target="bbc-mirror">美国智库：中国或在南沙华阳礁建雷达设施</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>国际矿业巨头必和必拓16年来首次录得半年亏损56.7亿美元，集团解释与中国经济放慢导致商品价格下降有关。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_cyclone_winston_fiji" target="bbc-mirror">斐济气旋风灾：死亡人数上升至29人</a>
-</h2>
-<p>南太平洋英联邦岛国斐济上周末遭受最强热带气旋吹袭，死亡人数现已升至29人，当地官员警告灾后清理工作可能费时数月。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hk_china_patten" target="bbc-mirror">彭定康：北京占中后指示港府在大学挑事端</a>
-</h2>
-<p>前港督彭定康说，香港的占领运动得到大学生的大力支持，相信特区政府显然是收到北京的指示，要在大学挑起事端，迫使大学就范。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_us_russia_syria" target="bbc-mirror">美俄宣布叙利亚停火协议将于27日生效</a>
-</h2>
-<p>美国与俄罗斯发表联合声明，宣布叙利亚内战的停火协议，交战各方将在大马士革时间周六零时起，停止敌对状态。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
