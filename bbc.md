@@ -81,7 +81,7 @@
 </h2>
 <p>台湾的中国国民党主席补选，在22日举行正式登记，总共4人缴交党员联署书参加补选，预计在3月26日正式投票</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_china_uk_eu" target="bbc-mirror">英脱欧公投：中国称支持欧洲一体化进程</a>
 </h2>
