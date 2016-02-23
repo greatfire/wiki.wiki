@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I0no?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国正在谋求对东亚的控制”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在与中国外长王毅会晤前，美国国务卿克里本周二向美国参议院对外关系委员会表示："美国支持和平解决南中国海的海上纠纷，这一目标肯定不能通过该地区的军事化来实现。"</p>
+<p>
+美国太平洋舰队司令哈里·哈里斯海军上将（Harry Harris）本周二在参议院听证会上说，中国在南中国海填海造地，在岛礁上部署空防导弹和大功率雷达，还兴建了长达3公里的可以用于起降大型军用飞机的跑道，这些都正在改变那里的军事行动环境。"中国在南中国海搞军事化"，他说，"除非相信地球是扁的，否则就难以否认这个看法。"</p>
+<p>
+当议员问及中国在该地区军事部署的战略目的时，哈里斯上将说："我相信中国正在谋求对东亚的控制。"</p>
+<p>
+哈里斯上将的表态可能将激怒北京。中国外交部发言人华春莹本周一表示："中方在本国领土上部署有限的防卫设施是行使国际法赋予一个主权国家的自卫权，与军事化无关"，她还指责美国舰机"常年对本地区国家进行频密抵近侦察"，而且次数逐年增长，才是在南海搞'军事化'的最大诱因。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19069328/19046529" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19046529_404,00.jpg" alt="München Sicherheitskonferenz - John Kerry" title="美国国务卿克里"></a>
+<p>美国国务卿克里</p>
+</div> 
+<p>
+<b>在朝鲜问题上可望达成协议？</b></p>
+<p>
+在如何对朝鲜最新核试验以及导弹试射做出反应的问题上，华盛顿和北京也存在分歧。美国要求采取强硬的惩罚措施，北京却强调对话。在该问题上，中美似乎更有相互靠拢的可能性。克里向美国参议院对外关系委员会表示，"我们在达成一项协议的边缘。我们在纽约的谈判取得了进展，希望能达成一项具有实质性的、有改善的安理会决议。"</p>
+<p>
+虽然朝鲜核试验已过去7周，中美仍未就如何做出反应达成一致。中国加入批评朝鲜的行列，但反对按照美国的要求对朝鲜进行严厉的经济制裁，担心这将影响朝鲜的稳定。美国则已经开始采取更为严厉的措施，加大制裁力度，并且宣布将和盟友韩国举行正式会谈，讨论部署萨德导弹防御系统。对于该计划，中国表示严重关切。中国外交部发言人华春莹周一称，"中方坚决反对任何国家企图借半岛核问题损害中国战略安全利益。"</p>
+<p>
+美国太平洋舰队司令哈里·哈里斯海军上将周二说，该导弹防御系统旨在保卫朝鲜半岛上的美国人和韩国人，中国试图在韩美之间作梗是荒谬的。他还说，如果中国真正表示关切，应该规劝朝鲜停止挑衅。</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I0kr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马宣布关闭关塔那摩监狱计划</a>
 </h2>
 <p>
@@ -297,7 +331,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0Gm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冲击英国渡轮  法国法院判决六名难民入狱</a>
 </h2>
@@ -322,7 +356,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0Cb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国智库：中国在南中国海部署雷达设施</a>
 </h2>
@@ -749,39 +783,6 @@ rechts
 这位经济学家还指出，在过去北京的领导人一直认为可以凭借政府的调控力量来左右市场发展的方向，但是在过去几个月里，人们越来越怀疑，中国政府是否还能将这种干预主义政策继续这样维持下去。"我认为，中国对世界经济的确是构成一定的风险。但这不是因为它的增长率降低，这个问题会被人们渐渐淡忘。但是如果中国真正遭遇'硬着陆'，那将会给全球经济造成严重的打击。"</p>
 <p>
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HztE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">1分钟了解印度"女神祈愿节"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）印度教传统节日"斯瓦斯塔尼节"（ Swasthani）每年举行一次，尤其向印度教女神斯瓦斯塔尼和毁灭之神湿婆（Shiva）诚心敬拜。这一节日的来历出自印度教同名神话故事集《斯瓦斯塔尼女神》，书中包含31个章节。每年一月第一个月圆日，虔诚的印度教徒便开始长达四个多星期的宗教庆祝仪式。《斯瓦斯塔尼女神》被看作圣书，节日期间，信徒们每天要诵读一章。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19065820/19061118" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19061118_401,00.jpg" alt="Nepal religiöses Fest Swasthani Bratakatha" title="节日中的人们"></a>
-<p>节日中的人们</p>
-</div> <p>
-女神"斯瓦斯塔尼"拥有特殊地位。节日活动期间，善男信女要遵守严格的斋戒仪式，以祈求女神帮助他们实现愿望。对印度教徒来说，已有足够的理由让其加入到沐浴洗礼及诵读圣书的活动中。数字"108"在供奉习俗中扮演一个重要角色：斋戒的祭品如芝麻糖每份都要有108块，甚至连鲜花都要有108朵。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19065820/19061121" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19061121_401,00.jpg" alt="Nepal religiöses Fest Swasthani Bratakatha" title="庆祝从1月初月圆日开始，直到2月下一个满月结束"></a>
-<p>庆祝从1月初月圆日开始，直到2月下一个满月结束</p>
-</div> <p>
-在尼泊尔古镇桑库（Sankhu）河中沐浴圣浴有着特殊含义，就像印度袍子的颜色用来区分不同等级一样。在印度种姓制度中，不同颜色与不同社会等级有关：婆罗门（Brahmanen）可以使用白色，刹帝利（ Kshatriya）使用红色，吠舍（Vaishya）使用黄色，首陀罗（Schudra）则使用黑色。等级制度对印度社会有着重要意义。不仅是在尼泊尔，在印度的邻国，这仍然是公民享有"法律面前人人平等"基本权利的一大障碍。</p>
-<p>
-"斯瓦斯塔尼节"的庆祝从1月初月圆日开始，直到2月下一个满月结束。活动以印度教信徒对印度诸神中拥有再生力量的湿婆（Shiva）的敬拜活动落幕。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
