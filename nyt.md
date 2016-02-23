@@ -32,7 +32,7 @@
 </h2>
 <p>那天，我第一次乘坐标榜“1美元”车票的廉价长途车Megabus。汽车在高速上突然起火。有惊无险之余，我意识到自己还不是最不幸的人。（中文网欢迎读者试译本文。）                Megabus.com                                                    Lucas Peterson                    Megabus在去往密尔沃基的路上起火。                    摘要：我的第一次Megabus旅行就遭遇意外。在高速上，我们的巴士突然起火，有惊无险之余，我意识到自己并不是最不幸的一个。Megabus...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23chinaurban/" target="nyt-mirror">中国颁布新规叫停“奇奇怪怪的建筑”</a>
 </h2>
