@@ -21,7 +21,7 @@
 </h2>
 <p>已取得香港电影金像奖中国转播权的网络公司腾讯上周五（19日）表示放弃转播，据信是因预言香港黑色未来的独立电影《十年》入围最佳电影。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_south_china_sea_radar_us_china" target="bbc-mirror">美国智库：中国或在南沙华阳礁建雷达设施</a>
 </h2>
