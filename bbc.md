@@ -39,13 +39,13 @@
 </h2>
 <p>在苹果与联邦调查局就是否解密被打死的恐怖袭击人的苹果手机一事发生争执之后，盖茨说，应该就政府的有关要求进行辩论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_china_gatedcommunities" target="bbc-mirror">聚焦：拆除小区围墙新政引发民众热议</a>
 </h2>
 <p>中国新颁布的城市规划建设规定中“已建成的住宅小区和单位大院要逐步打开”的条文引发热烈辩论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_taiwan_ma_lawsuit" target="bbc-mirror">绿营立委指马英九收非法政治献金败诉</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>美国智库专家引述最新卫星照片说，中国可能正在南中国海争议岛礁华阳礁（Cuarteron Reef）建新雷达设施，此举将“极大改变”南沙势态。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
