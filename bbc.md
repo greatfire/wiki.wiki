@@ -111,7 +111,7 @@
 </h2>
 <p>香港教育局的咨询文件提出让学生学习简体字，又有电视台开始播放简体字幕，在香港惹来阵阵的非议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160223_taipei_upsidedownhouse" target="bbc-mirror">与游客一起参观台北颠倒屋</a>
 </h2>
