@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_taiwan_ma_lawsuit" target="bbc-mirror">绿营立委指马英九收非法政治献金败诉</a>
+</h2>
+<p>台湾的台北地方法院裁决知名的民进党立法委员段宜康，应该赔偿台湾总统马英九60万元新台币（近2万美元）。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160223_coc_china_residential" target="bbc-mirror">大家谈中国：围墙、封闭式小区与房价</a>
 </h2>
 <p>“原则上不再建设封闭住宅小区”，当局的有关意见一出台，引来网友们的种种议论。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>柬埔寨东北部的官员说，他们为了迎接泰国诗琳通公主的到来特意花费了4万美元修建了一座厕所。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160223_hkreview_chinese_characters" target="bbc-mirror">香港观察：繁简汉字再起争议</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国健康部门的报告说，由于空气污染每年所造成的早亡人数大约为四万人。这包括来自室内的污染。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160223_fooc_is_afghanistan" target="bbc-mirror">记者来鸿：阿富汗IS成了“过街之鼠”？</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>南太平洋英联邦岛国斐济上周末遭受最强热带气旋吹袭，死亡人数现已升至29人，当地官员警告灾后清理工作可能费时数月。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hk_china_patten" target="bbc-mirror">彭定康：北京占中后指示港府在大学挑事端</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_us_russia_syria" target="bbc-mirror">美俄宣布叙利亚停火协议将于27日生效</a>
 </h2>
 <p>美国与俄罗斯发表联合声明，宣布叙利亚内战的停火协议，交战各方将在大马士革时间周六零时起，停止敌对状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_us_china_economy_obama" target="bbc-mirror">奥巴马：中国认同出口带动增长难持久</a>
-</h2>
-<p>美国总统奥巴马表示，中国以国家补贴的产品倾销到美国市场，作为解决短期问题的方法，但美国政府已向中方表明，这种方式不会有效。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
