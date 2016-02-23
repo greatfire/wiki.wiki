@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
+</h2>
+<p>香港机动车牌照拍卖价创新高，一张包含数字28的车牌1810万港元成交。28在粤语中发音接近“易发”。包含吉利数字的车牌颇有升值空间，而且股市越差，升值越高。                Paul Hilton/European Pressphoto Agency                香港湾仔的来往车辆。对吉利车牌的需求，将此类牌照的价格推上新高。                香港——周日，香港的一张机动车牌照以1810万港元的拍卖价格成交，创下香港车牌价新高。该牌照仅包含数字28，在粤语中的发音接近“易发”。车牌新主人的身份一时还不清楚。据香港媒体《东方日报》(Oriental ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone该被破解吗？</a>
 </h2>
 <p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
@@ -141,12 +147,6 @@
 <p>华东师大网站上出现了一则上海国家安全局招聘应届毕业生的启事。招聘条件除了会外语和计算机之外，还包括通晓维语、藏语等少数民族语言，以及吴、粤等方言。                Johannes Eisele/Agence France-Presse — Getty Images                今年1月，上海一景。上海市国家安全局招聘具备计算机技能和掌握少数民族语言的大学毕业生。                                                        上海市国家安全局的招聘启事。                    北京——春节假期后，中...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">希拉里赢得内华达州预选，特朗普连胜</a>
-</h2>
-<p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党预选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(Do...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
