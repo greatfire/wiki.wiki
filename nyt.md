@@ -32,7 +32,7 @@
 </h2>
 <p>那天，我第一次乘坐标榜“1美元”车票的廉价长途车Megabus。汽车在高速上突然起火。有惊无险之余，我意识到自己还不是最不幸的人。（中文网欢迎读者试译本文。）                Megabus.com                                                    Lucas Peterson                    Megabus在去往密尔沃基的路上起火。                    摘要：我的第一次Megabus旅行就遭遇意外。在高速上，我们的巴士突然起火，有惊无险之余，我意识到自己并不是最不幸的一个。Megabus...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>苹果艰难打开中国市场，并因其数据私密性免受当局控制。与美国政府合作，意味着苹果不得不与所有政府合作，若中国也要求提供“后门”，他们同样无法拒绝。                Jeff Chiu/Associated Press                苹果首席执行官蒂莫西·D·库克于2014年。库克收到了一些邮件，支持他拒绝为一部iPhone解除加密的决定。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一家苹果商店。对中国消...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160222/c22chinamedia/" target="nyt-mirror">中国网管新规限制外国公司发布在线内容</a>
 </h2>
