@@ -99,7 +99,7 @@
 </h2>
 <p>柬埔寨东北部的官员说，他们为了迎接泰国诗琳通公主的到来特意花费了4万美元修建了一座厕所。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160223_hkreview_chinese_characters" target="bbc-mirror">香港观察：繁简汉字再起争议</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>英国健康部门的报告说，由于空气污染每年所造成的早亡人数大约为四万人。这包括来自室内的污染。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160223_fooc_is_afghanistan" target="bbc-mirror">记者来鸿：阿富汗IS成了“过街之鼠”？</a>
 </h2>
