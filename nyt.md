@@ -50,7 +50,7 @@
 </h2>
 <p>中共中央和国务院周日指示，要求防止修建“贪大、媚洋、求怪”的建筑物。受政策偏好改变的影响，各地公共建筑风格将趋保守，估计不会再有“大裤衩”之类的设计出现。                Johannes Eisele/Agence France-Presse — Getty Images                华东城市杭州的一个豪华地产项目中的埃菲尔铁塔复制品。                                    Kevin Frayer/Getty Images                    位于北京的宏大的央视大楼。                    ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23bernstein/" target="nyt-mirror">方励之回忆录：从著名科学家到中国头号通缉犯</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>中国在西沙群岛部署导弹，并且告诉美国不要插手此事。美国希望联合当地盟友，巩固在亚太地区的影响力，但又不想发生军事对抗。                                                不许进入：中国让美国知道，南海导弹不关它的事。相关文章:中国导弹突显南海持续性危机奥巴马该怎么“插足”南海？纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160222/c22zikaclimate/" target="nyt-mirror">科学家警告全球变暖或致兹卡疫情大幅扩散</a>
 </h2>

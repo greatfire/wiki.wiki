@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160223_taipei_upsidedownhouse" target="bbc-mirror">与游客一起参观台北颠倒屋</a>
+</h2>
+<p>台湾一座颠倒别墅吸引了成百上千人前来参观，人们在此感受颠倒翻转的奇异感觉。让我们跟着游客一起来参观一下吧。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160223_press_uk" target="bbc-mirror">英媒：“太子党”的势力到底有多大？</a>
 </h2>
 <p>周二（23日）的《独立报》和《金融时报》分别刊载了两篇有关中国太子党和电信设备巨头华为的文章。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>国际矿业巨头必和必拓16年来首次录得半年亏损56.7亿美元，集团解释与中国经济放慢导致商品价格下降有关。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_cyclone_winston_fiji" target="bbc-mirror">斐济气旋风灾：死亡人数上升至29人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_taiwan_kmt_aboriginal" target="bbc-mirror">特写：台湾原住民会继续支持国民党吗？</a>
 </h2>
 <p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：脱离欧盟将威胁英国经济和安全</a>
-</h2>
-<p>英国首相卡梅伦向议会提出欧洲联盟的改革方案，希望为他主张让英国继续留在欧盟的努力争取支持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
