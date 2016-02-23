@@ -38,13 +38,13 @@
 </h2>
 <p>香港机动车牌照拍卖价创新高，一张包含数字28的车牌1810万港元成交。28在粤语中发音接近“易发”。包含吉利数字的车牌颇有升值空间，而且股市越差，升值越高。                Paul Hilton/European Pressphoto Agency                香港湾仔的来往车辆。对吉利车牌的需求，将此类牌照的价格推上新高。                香港——周日，香港的一张机动车牌照以1810万港元的拍卖价格成交，创下香港车牌价新高。该牌照仅包含数字28，在粤语中的发音接近“易发”。车牌新主人的身份一时还不清楚。据香港媒体《东方日报》(Oriental ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone该被破解吗？</a>
 </h2>
 <p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23chinaurban/" target="nyt-mirror">中国颁布新规叫停“奇奇怪怪的建筑”</a>
 </h2>
