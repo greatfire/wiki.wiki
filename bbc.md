@@ -105,13 +105,13 @@
 </h2>
 <p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：华裔美国维权游行 一个必须的起点</a>
 </h2>
 <p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_clashes_charge" target="bbc-mirror">香港旺角冲突：黄台仰被起诉暴动罪</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>已取得香港电影金像奖中国转播权的网络公司腾讯上周五（19日）表示放弃转播，据信是因预言香港黑色未来的独立电影《十年》入围最佳电影。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hong_kong_film_awards" target="bbc-mirror">香港电影金像奖中国转播叫停　</a>
 </h2>
 <p>因敏感题材电影《十年》入围最佳影片评选，已取得香港电影金像奖中国转播权的网络公司腾讯表示放弃转播权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_south_china_sea_radar_us_china" target="bbc-mirror">美国智库：中国或在南沙华阳礁建雷达设施</a>
 </h2>
