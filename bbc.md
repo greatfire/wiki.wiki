@@ -33,7 +33,7 @@
 </h2>
 <p>叙利亚政府和主要叛军组织说，他们接受美国和俄国所宣布的停火协议，但是停火对象不包括伊斯兰国和努斯拉阵线。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_gates_data_debate" target="bbc-mirror">比尔·盖茨呼吁就&quot;恐怖&quot;数据进行辩论</a>
 </h2>
