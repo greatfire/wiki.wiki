@@ -87,7 +87,7 @@
 </h2>
 <p>台湾的台北地方法院裁决知名的民进党立法委员段宜康，应该赔偿台湾总统马英九60万元新台币（近2万美元）。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160223_coc_china_residential" target="bbc-mirror">大家谈中国：围墙、封闭式小区与房价</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾一座颠倒别墅吸引了成百上千人前来参观，人们在此感受颠倒翻转的奇异感觉。让我们跟着游客一起来参观一下吧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160223_press_uk" target="bbc-mirror">英媒：“太子党”的势力到底有多大？</a>
 </h2>
