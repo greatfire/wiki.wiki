@@ -39,25 +39,25 @@
 </h2>
 <p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">太平洋美军司令：中国南海部署改变军事环境</a>
 </h2>
 <p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">美舰队司令：中国南海部署“改变军事环境”</a>
 </h2>
 <p>在中国外长王毅访美同时，美太平洋舰队司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_guantanamo_obama_closure" target="bbc-mirror">奥巴马再次试图关闭关塔那摩拘留营</a>
 </h2>
 <p>白宫称已再次向国会呈交新计划，希望能在奥巴马政府任期内关闭关塔那摩拘留营。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_tvb_chinese" target="bbc-mirror">再度敏感 香港电视普通话新闻配简体字幕</a>
 </h2>
