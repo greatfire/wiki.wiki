@@ -27,7 +27,13 @@
 </h2>
 <p>越南教育部说，他们将考虑在新的教科书中包括中1979年中越两国边境战争的内容。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑扩充教科书中越之战内容</a>
+</h2>
+<p>越南教育部说，他们将考虑在新的教科书中扩充1979年中越两国边境战争的内容。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_syria_conflit" target="bbc-mirror">叙利亚政府军与主要叛军接受停火协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hong_kong_film_awards" target="bbc-mirror">香港电影金像奖中国转播叫停　</a>
 </h2>
 <p>因敏感题材电影《十年》入围最佳影片评选，已取得香港电影金像奖中国转播权的网络公司腾讯表示放弃转播权。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_south_china_sea_radar_us_china" target="bbc-mirror">美国智库：中国或在南沙华阳礁建雷达设施</a>
-</h2>
-<p>美国智库专家引述最新卫星照片说，中国可能正在南中国海争议岛礁华阳礁（Cuarteron Reef）建新雷达设施，此举将“极大改变”南沙势态。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
