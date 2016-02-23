@@ -27,7 +27,7 @@
 </h2>
 <p>南太平洋英联邦岛国斐济上周末遭受最强热带气旋吹袭，死亡人数现已升至29人，当地官员警告灾后清理工作可能费时数月。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hk_china_patten" target="bbc-mirror">彭定康：北京占中后指示港府在大学挑事端</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：脱离欧盟将威胁英国经济和安全</a>
 </h2>
