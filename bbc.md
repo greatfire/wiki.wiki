@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_south_china_sea_radar_us_china" target="bbc-mirror">美国智库：中国或在南沙华阳礁建雷达设施</a>
+</h2>
+<p>美国智库专家引述最新卫星照片说，中国可能正在南中国海争议岛礁华阳礁（Cuarteron Reef）建新雷达设施，此举将“极大改变”南沙势态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160223_china_g20_shanghai_us" target="bbc-mirror">G20财长本周末聚上海 刺激增长或是主题</a>
 </h2>
 <p>美国将在本周G20会议上敦促各国加大财政支出，以提振经济增长。预计全球增长、货币及汇率政策将成为此次会议的主要议题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_sun_taiwan" target="bbc-mirror">台湾观察：向“国父”孙中山鞠躬致敬的日子</a>
 </h2>
 <p>台湾民进党立委提出修法，去除向“国父”孙中山致敬等规定，这被蓝营看成是“操弄族群”、“撕裂台湾”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_cr_culture_revolution_sign" target="bbc-mirror">观点：警惕“文革” 我们仍然相信文明和理性</a>
-</h2>
-<p>今年将迎来“文革”五十周年，历史不断闪回。从几年前的重庆“红歌会”到今年的央视春晚，“文革”式重口味再度袭来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
