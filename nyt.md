@@ -32,7 +32,7 @@
 </h2>
 <p>那天，我第一次乘坐标榜“1美元”车票的廉价长途车Megabus。汽车在高速上突然起火。有惊无险之余，我意识到自己还不是最不幸的人。（中文网欢迎读者试译本文。）                Megabus.com                                                    Lucas Peterson                    Megabus在去往密尔沃基的路上起火。                    摘要：我的第一次Megabus旅行就遭遇意外。在高速上，我们的巴士突然起火，有惊无险之余，我意识到自己并不是最不幸的一个。Megabus...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>中共中央和国务院周日指示，要求防止修建“贪大、媚洋、求怪”的建筑物。受政策偏好改变的影响，各地公共建筑风格将趋保守，估计不会再有“大裤衩”之类的设计出现。                Johannes Eisele/Agence France-Presse — Getty Images                华东城市杭州的一个豪华地产项目中的埃菲尔铁塔复制品。                                    Kevin Frayer/Getty Images                    位于北京的宏大的央视大楼。                    ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160222/c22zikaclimate/" target="nyt-mirror">兹卡病毒大流行拉响全球变暖的警报</a>
 </h2>
