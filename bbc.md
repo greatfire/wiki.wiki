@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">太平洋美军司令：中国南海部署改变军事环境</a>
+</h2>
+<p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">美舰队司令：中国南海部署“改变军事环境”</a>
 </h2>
 <p>在中国外长王毅访美同时，美太平洋舰队司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>周二（23日）的《独立报》和《金融时报》分别刊载了两篇有关中国太子党和电信设备巨头华为的文章。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160223_uk_air_pollution_death" target="bbc-mirror">英国空气污染每年造成四万人早亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：华裔美国维权游行 一个必须的起点</a>
 </h2>
 <p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_clashes_charge" target="bbc-mirror">香港旺角冲突：黄台仰被起诉暴动罪</a>
-</h2>
-<p>公诉律师周二提讯时提出，“本土民主前线”发言人黄台仰在旺角冲突事件中担任领导角色，“煽动、唆使群众冲击及参与暴动“。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>

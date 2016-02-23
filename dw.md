@@ -148,7 +148,7 @@
 过去数年中，德意志交易所已经尝试合并多个外国证交所，其中包括纽约证交所(NYSE)、以及后来被纽交所收入旗下的泛欧证交所，但都无果而终。而对伦敦证交所(LSE)，德交所十多年前也已经发起过一次并购尝试。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I07o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄就叙停火达成协议 阿萨德定新选举日期</a>
 </h2>
@@ -448,7 +448,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I07o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄就叙停火达成协议 阿萨德宣布新议会选举日期</a>
 </h2>
