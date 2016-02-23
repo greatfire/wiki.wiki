@@ -51,7 +51,7 @@
 </h2>
 <p>香港老牌电视台TVB推出普通话节目为主的频道并配以简体字幕，引来诸多不满与批评。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑把中越之战写进新教科书</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾一座颠倒别墅吸引了成百上千人前来参观，人们在此感受颠倒翻转的奇异感觉。让我们跟着游客一起来参观一下吧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160223_press_uk" target="bbc-mirror">英媒：“太子党”的势力到底有多大？</a>
 </h2>
