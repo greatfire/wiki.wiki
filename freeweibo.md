@@ -80,6 +80,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3945716743898512" target="freeweibo-mirror">所谓小区拆墙,与理不通,与法无据,忤逆民意,肯定是行不通的。…</a>
+</h2>
+<p>所谓小区拆墙,与理不通,与法无据,忤逆民意,肯定是行不通的。老芋头冒昧揣测,其意可能是帮助房地产去库存,因为以后政府不再批准建封闭式小区,你想想,国人会买敞开式街区式的住宅吗？现有封闭式小区，不是奇货可居了吗？唉，房价又要涨了。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3945710912882191" target="freeweibo-mirror">上一届的名言是“不折腾”，这一届叫“胡折腾‘。//@侯虹斌:…</a>
 </h2>
 <p>上一届的名言是“不折腾”，这一届叫“胡折腾‘。//@侯虹斌: 折腾是一种特权，要经常使用，不使用就等于没有特权了//@熊长云: 真的无法理解。瞎搞。<br><br>RE: 这届政府 贯穿这几年的宗旨就是两个字：折腾 先折腾当官的 然后折腾军队 这几天开始折腾中产阶级 …… 折腾好金融 然后折腾股市 真他妈的吓人啊[晕]</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3945491043319369" target="freeweibo-mirror">SPAM 来了！万众期待！日日Rihanna联手公鸭Drak…</a>
 </h2>
 <p>SPAM 来了！万众期待！日日Rihanna联手公鸭Drake新单《Work》官方超清MV首播！！！MV时长7分半钟！MV分为两个部分，尤物日日也一共两套造型！性感火辣~~撩妹高手Drake最后和日日又抱在一块儿了！[酷] http://t.cn/RGogCxP .</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3945458596106120" target="freeweibo-mirror">#立场坚定斗志强#【中共中央网络安全和信息化领导小组办公室：…</a>
-</h2>
-<p>#立场坚定斗志强#【中共中央网络安全和信息化领导小组办公室：网友为何要给任志强上党课？http://t.cn/RGouX8i】@任志强 你是否敢把中央网信办列为被告呢？[阴险][阴险][阴险]<br><img src="http://ww3.sinaimg.cn/large/94f2ee88gw1f18iqu41epj20qo1ben6n.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
