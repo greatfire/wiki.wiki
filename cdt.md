@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,98 @@
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%87%AF%E9%A3%8E%EF%BC%9A%E6%9C%BA%E5%85%B3%E5%A4%A7%E9%99%A2%E7%BA%A2%E5%A2%99%E6%B7%B1%E9%94%81%EF%BC%8C%E5%B0%81%E9%97%AD%E5%B0%8F%E5%8C%BA%E6%83%B3%E6%8B%86%E5%B0%B1%E6%8B%86%EF%BC%9F/" target="cdt-mirror">凯风：机关大院红墙深锁，封闭小区想拆就拆？</a>
+</h2>
+<p><p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/640-1.jpg" rel="attachment wp-att-429960"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/640-1.jpg?resize=500%2C319" alt="640" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/640-1.jpg?resize=300%2C191 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/640-1.jpg?w=640 640w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
+<p><strong>微信公号：鸡蛋与高墙（ID: eggs-walls）<br></strong><br>
+变封闭小区为开放街区，毫无意外，引发轩然大波，有党媒甚至出面声称“拆除小区围墙，不是拍脑袋决定的”。</p>
+<p>以往的政策，争议不少，来自官方媒体的辩护也不少，大多拿出国际惯例、援引专家观点，但直言“不是拍脑袋”的却不多见，这多多少少也算是一种政治风向。</p>
+<p>问题仍然存在，既然不是拍脑袋决定，为何十多年前房地产市场化时，街区模式未能成为主流选择？有官员说是国人文化观念落后。然而，十多年前，除了机关大院之外，封闭小区并不多见，封闭小区恰恰是这十多年房地产开发的产物，是现实在前，观念在后。</p>
+<p>是什么现实影响了观念？首先是政府对于土地财政的迫切需求。相比于细分地块的街区模式，大范围出让土地，既能减少工作强度，还能最大程度攫取土地出让收益。当初为土地收益而鼓励封闭小区，如今为了“集约更多土地”精打细算，转而推广街区模式。前前后后，都是自身利益衡量，至于缓解拥堵只是附属产物。</p>
+<p>其次，封闭小区最令人青睐的莫过于私密、安全和完善的公共配套。业主之所以愿意为这些服务额外支付更多成本，最根本的原因在于小区之外治安保障不力、公共配套失衡。离开小区，既无公园，也无街头休闲空间，高容积率建筑密布导致城市天空大范围消失，至于治安形势更是不如人意。这里的结论是，先有政府推卸治安责任和公共配套责任，然后才有封闭小区的自我保护机制。</p>
+<p>再次，就在政府提出变封闭小区为开放街区的同时，北京广州等地都在四处推广城中村封闭式管理。这足以说明，政府对于自己的治安管理能力缺乏信心，否则何必以封闭式来保障城中村安全？相比于小区道路为业主所有，城中村中不乏市政道路，不顾市政道路公共性而封闭城中村，内内外外，从无半点法治考量。</p>
+<p>所以，封闭小区，既是当初“大盘化”开发的必然结果，也是休闲空间、公共配套资源分布不均衡的必然选择。究其根本，政府追逐短期利益推卸公共责任，小区业主不得不寻求自我防护，并为此支付额外成本。</p>
+<p>有人说，追逐小范围的安宁，是中国典型的精致利己主义的居住模式。这话说得有点含糊，在知乎上有人更加直言不讳，封闭小区是富人掩盖贫富差距的规划产物。且不说封闭小区的房奴，有多少列入富人基层？这两种观点，无不把问题推给小区业主，一如政府把交通拥堵和土地浪费的责任推给封闭小区。</p>
+<p>还有人说，开放街区是国际惯例，独独中国“华南新城”之类的大型封闭小区大行其道。从规划科学性上说，开放街区当然优于封闭小区，原因不仅在于土地集约利用和道路资源优化，更在于社区融合。但规划是否科学，从一开始到现在，都不由规划专家决定，更不由公众决定，只有 政府，才有大笔一挥的权力霸气。显然，”造城运动”的根源不在规划而在权力。</p>
+<p>还有人说，想要开放小区，首先开放机关大院。道理显而易见，小区产权属于私权，归业主所有，而机关大院产权属于单位所有，机关性质又决定其公共属性，开放机关大院，恢复街区功能，自是义务所在。但业主因为私权而反对，机关单位更会因为利益而反对。</p>
+<p>如今开放机关单位公厕都困难重重，更不用说完全开放机关大院。广州3岁女童借用司法局公厕直接被拒，司法局以存在“重大安全隐患”作为回应。市民借用机关厕所，都会存在重大安全隐患，要想从机关内部通过，岂不是翻了天了？</p>
+<p>机关大院红墙深锁，业主矮墙不堪一击。权力与权利的对垒，结果或许是料定的。但鸡蛋与高墙（eggs-walls），永远都在！</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%87%AF%E9%A3%8E.jpg" rel="attachment wp-att-429959"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/%E5%87%AF%E9%A3%8E.jpg?resize=250%2C250" alt="凯风" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/凯风.jpg?resize=150%2C150 150w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/凯风.jpg?resize=300%2C300 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/凯风.jpg?resize=70%2C70 70w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/凯风.jpg?resize=50%2C50 50w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/凯风.jpg?w=430 430w" sizes="(max-width: 250px) 100vw, 250px" data-recalc-dims="1"></a></p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E5%87%AF%E9%A3%8E%EF%BC%9A%E6%9C%BA%E5%85%B3%E5%A4%A7%E9%99%A2%E7%BA%A2%E5%A2%99%E6%B7%B1%E9%94%81%EF%BC%8C%E5%B0%81%E9%97%AD%E5%B0%8F%E5%8C%BA%E6%83%B3%E6%8B%86%E5%B0%B1%E6%8B%86%EF%BC%9F/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%9A%E4%B8%BB/?category=18271" rel="tag">业主</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E4%BA%A7%E9%98%B6%E7%BA%A7/?category=18271" rel="tag">中产阶级</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E5%8C%BA%E5%9B%B4%E5%A2%99/?category=18271" rel="tag">小区围墙</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B1%81%E6%B0%91/?category=18271" rel="tag">屁民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%80%E6%94%BE%E8%A1%97%E5%8C%BA/?category=18271" rel="tag">开放街区</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%89%B9%E6%9D%83%E9%98%B6%E5%B1%82/?category=18271" rel="tag">特权阶层</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A0%96%E5%AE%B6/?category=18271" rel="tag">砖家</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E9%BB%84%E7%90%A6%E8%A2%AB%E6%8B%98%E5%A7%8B%E6%9C%AB%EF%BC%9A%E5%B8%A6%E5%A4%96%E5%AA%92%E8%AE%B0%E8%80%85%E6%8F%AD5-12%E9%87%8D/" target="cdt-mirror">自由亚洲｜黄琦被拘始末：带外媒记者揭“5.12”重建工程丑闻</a>
+</h2>
+<p><p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Clipboard16_142.jpg?resize=303%2C232" alt="黄琦" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Clipboard16_142.jpg?resize=300%2C230 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Clipboard16_142.jpg?w=303 303w" sizes="(max-width: 303px) 100vw, 303px" data-recalc-dims="1"></p>
+<p>民间网站六四天网创始人黄琦（六四天网）</p>
+<p>四川成都“六四天网”始创人黄琦，上周五带领三名日本记者采访“5.12”地震后重建工程丑闻时，被治保大队人员以“非法聚会”为由干预，双方爆发冲突，随后遭当地警方拘押。黄琦告诉本台，当局因害怕将地震中的豆腐渣工程，及重建工程中出现的强征、强拆等丑闻曝光，而对他们进行严厉打压。</p>
+<p>与黄琦同时被抓的三人，包括来自都江堰的维权人严塔凤、严塔兵，以及邀请黄琦前往绵阳的维权人士杨秀琼，四人至周日才陆续获释。黄琦周一接受本台采访时讲述了事情的经过。</p>
+<p>黄琦：“2月18号的时候，我和三个日本记者一起前往都江堰龙池镇采访了“5.12”灾后重建中的一些工程问题。我们大约在第二天早上九点钟共同抵达绵阳杨秀琼家，采访绵阳当地打着抗震救灾旗号，征用杨秀琼家土地，并且把她老公弄进班房的事。我在七点钟的时候到了杨秀琼家，晚上22点的时候，突然间就冲了进来5个治保大队的人，他说你们在这非法集会。我一听就知道他们是来构陷了，因为我们去绵阳之前，就预计了当局会采取手段阻止我们对灾后重建问题进行深度揭露。这五个人都不愿意出示证件，把他们的红袖套亮给我们看，说这个治保大队的徽章就是工作证。我说你在搞笑，公安局执法大队需要有警官证和相关的传唤手续，我就叫杨秀琼马上打电话报警。警察接通电话之后治保队员就往外面冲，杨秀琼就把门堵住不让他跑出去，双方就发生肢体冲突。不到一分钟时间，屋里屋外就冲出了40多位特警、便衣，就把我们双方斗殴这个理由把我们带向防暴警车，拉到了绵阳城郊派出所分开关押。</p>
+<p>晚上9:30的时候，成都的三名国保开车把我往成都送，同时杨秀琼在释放出来以后也被当地的三名国保押往成都大邑县，一直到今天是到了西昌卫星基地被旅游。在回来的途中日本记者告诉我们，他们在当天傍晚在北川县灾区进行采访的时候被二十多个人抓住，送回来成都。”</p>
+<p>记者：“这个事情为什么会有国保介入？”</p>
+<p>黄琦：“中国大陆对于512工程灾后重建是非常注重的。众所周知，在2008年的时候512地震刚刚发生28天，当局就把我判了五年。他们主要担心的是我会把这些豆腐渣工程问题，特别是灾后重建当中的征地、拆迁，还有关押农民判刑等等很多腐败问题揭露出来。此次日本记者他们采访的主题，是日本大地震的重建工作和中国大地震的重建工作对比，我想这个对比的数据和相关的情况出来的话，会让世人对中国大陆灾后重建机制产生重大的质疑，也是当局对我们迅速采取措施进行打压的主要原因。</p>
+<p>记者：“日本记者的采访还能继续下去吗？”</p>
+<p>黄琦：“他们还会把这个工作继续下去，当局也没有资格去驱逐这些日本记者，他们这种做法也是违反国际惯例。我想当局在这个问题上面，也不愿意闹的满城风雨，所以我想，日本媒体还是会就此事继续关注报道。当然我们天网人权事务中心在地震以后，前前后后有十多名义工入狱，我们也不会放弃的。特别是一个重要的问题，灾后重建过程当中产生的一些新的受害者，并且受害者的总人数在中国四川境内是非常庞大的数字。</p>
+<p>据中国民间调查数据显示，汶川发生的地震，造成约30万人死亡，21.6万间房屋倒塌，其中包括6898间校舍。2009年，黄琦因调查灾区学校豆腐渣工程，曾被当局以非法持有国家机密罪判刑3年。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请点击<a href="https://github.com/cdtmirrors/cdt.unblocked">这里</a>下载火狐或者Chome浏览器扩展，穿墙阅读中国数字时代网站。</p>
+<hr><p><small>© 骨哥 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E9%BB%84%E7%90%A6%E8%A2%AB%E6%8B%98%E5%A7%8B%E6%9C%AB%EF%BC%9A%E5%B8%A6%E5%A4%96%E5%AA%92%E8%AE%B0%E8%80%85%E6%8F%AD5-12%E9%87%8D/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%B6%E5%B7%9D%E5%9C%B0%E9%9C%87/?category=18271" rel="tag">汶川地震</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B1%86%E8%85%90%E6%B8%A3%E5%AD%A6%E6%A0%A1/?category=18271" rel="tag">豆腐渣学校</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%BB%84%E7%90%A6/?category=18271" rel="tag">黄琦</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%B0%91%E4%B8%BB%E4%B8%AD%E5%9B%BD%EF%BD%9C%E4%BD%99%E6%9D%B0%EF%BC%9A%E8%B0%81%E6%98%AF%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E7%B2%BE%E7%A5%9E%E5%AF%BC%E5%B8%88%EF%BC%9F-%E8%AF%BB%E5%A4%8F/" target="cdt-mirror">民主中国｜余杰：谁是习近平的精神导师？</a>
+</h2>
+<p><p>如何定义今天的中国，海内外知识分子莫衷一是：是共产主义，还是威权主义？是权贵资本主义，还是裙带资本主义？是极权主义，还是后极权主义？似乎没有哪个概念像一件合体的衣服，可以穿在中国的身体上。夏明以“红太阳帝国”来命名之，虽然这不是一个严格的学术概念，对中国现状的描述却栩栩如生、绘影传神。仍是人治的中国，领导人的性情与心理特征对政权模式影响甚大。中共建政以来，想当“红太阳”的中国领导人，除了毛泽东，就是习近平。毛果然成了炽热的红太阳，烤焦了整个中国；而习正在成为红太阳的路上，他的敌人和朋友都在拭目以待。所以，夏明在《红太阳帝国》一书中对中国现状的分析，首先就从对习近平的分析开始。</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2013/08/%E9%B3%A9%E9%B5%AA%E6%BC%AB%E7%95%AB%EF%BC%9A%E4%B9%A0%E6%80%BB%E6%99%BA%E5%8F%96%E5%A8%81%E8%99%8E%E5%B1%B1.jpg?resize=450%2C337" alt="鳩鵪漫畫：习总智取威虎山" data-recalc-dims="1"></p>
+<p>有人万分崇拜地将习近平看作中国和中共的救星，也有人轻蔑地将其当作小丑和笑话。这两种看法都离真实的习近平甚远。若要透视中共官方尚未出台的“习近平主义”，可将问题转化为“习近平的精神导师是谁？”我曾将“习近平主义”概括成马克思加毛泽东，以及孔子加普京。香港评论人卢斯达敏锐地发现了习近平与汉武帝在创制个人专权体制上的相似性，而更多网友干脆用“习特勒”的绰号表明习近平是“中国版的希特勒”。在《红太阳帝国》的序言中，夏明如此分析说：“习近平作为一个没有理论根基、没有意识形态完整体系的机会主义者，关心的是自己和他所代表的党的权力，因此他会杂糅人类历史上最黑暗和残暴的权力术。对他来说，不仅毛和邓的三十年可以打通，毛主义、邓学说、马克思主义、列宁主义、史达林主义、希特勒的纳粹主义、墨索里尼的法西斯主义、东条英机的军国主义都可以杂交生良种。这是习近平最大的破坏力所在，值得人们警惕。”夏明发掘习近平帝国的特性，集中在习近平的三个精神导师身上：朱元璋、东条英机和施密特。</p>
+<p>习近平与朱元璋</p>
+<p>文革以后至今，中共政权形成了一个新传统，用习近平的说法就是“后三十年”，比如集体领导、最高领导人两届任期限制、军方不再有常委代表、各大山头尤其是元老家族均分肥缺等。江泽民和胡锦涛谨守邓小平的遗训，习近平却不甘心“萧规曹随”，第一届任期还未过半，以上新传统就被其一一推翻，用夏明的话来说，这是一场“宪法政变”。</p>
+<p>夏明指出，这场“宪法政变”包括两个方面。首先，“全面颠覆中共自己制定的八二宪法，十八届三中全会基本废弃人民代表大会制度，总理的权力交给国家主席”。关于“十三五”的经济发展规划，一反此前由总理出面作报告的惯例，改由习近平赤膊上阵，从头讲到尾。据说，就连本应由李克强主持的国务院会议，习近平也常常突然出现，趾高气扬地发表“最高指示”，让李克强在一旁沉默不语。李克强虽然还在位，但总理的传统权力基本被剥夺殆尽。</p>
+<p>习近平从李克强手上夺权，跟朱元璋借助胡惟庸案废除宰相制如出一辙。朱元璋留下的遗诏中明确宣布：“自秦始置丞相，不旋踵而亡。汉、唐、宋虽多贤相，然其中多小人，专权乱政。今罢丞相，设五府、六部、都察院、通政司、大理寺等衙门，分理天下庶务，事皆朝廷总之。以后嗣君，毋得议置丞相，臣下敢以此请者，置之重典。”明朝的制度与汉唐宋相比，最大的不同就是君王亲自独裁。然而，宰相没了，并不意味着政治就清明了。朱元璋废寝忘食处理政务，倒还能勉强维持庞大的帝国的运转；而此后他的后代大都是不肖子孙，把权力委托给太监头子，遂酿成大祸，正如明史学者孟森在《明史讲义》中所说：“太阿倒持，终不可免，权相之外，又有权阉，事固有出于所防之外者矣。”</p>
+<p>其次，习近平以中纪委为铁拳，掀起反贪运动，震慑官僚集团。这跟明朝的皇帝任用宦官主管锦衣卫、东厂和西厂等特务机构，控制文武百官非常相似。明朝的皇帝认为太监没有子孙后代，故而忠心耿耿地为朝廷服务。习近平信任中纪委书记王岐山，也是因为王岐山没有子女，故而可以做到铁面无私。但是，明朝的皇帝重用特务机构，践踏法制，扰乱行政系统和军事指挥，带来更大的弊端，孟森评论说：“明以诏狱属锦衣卫镇抚司，遂夺法司之权，以意生杀，而法律为虚设，盖弊在诏狱，尚不在缉事也。至设东厂以宦官领缉事，是即所谓皇家侦探，其势无可抵抗，诬陷栽赃，莫能与辩，其所谓有罪，即交锦衣卫治之。于是诏书狱超法律之外，东厂缉事又绝裁抑之门。成化中以一东厂为未足，更益以西厂，而缇骑倍之，校尉所至，遍南北边腹各地，又绝非都城地方巡徼之事任。此所以为明代独有之弊政也。”</p>
+<p>今天习近平掀起运动式反腐、选择性反腐，同样无法拯救党国的衰亡。当官僚集团失去理想与方向、深陷于贪腐的泥沼，最高统治者不是启动民主与宪政改革，而是不断设置新的监察和特务机构，于是，公检法、监察部、反贪局之外，还有政法委、中纪委，乃至又设置国家安全委员会。叠床架屋的特务机构之间彼此争斗无休无止，将所有人都当作敌人对待，这就是警察国家的“维稳”特征。最后，法治的根基被破坏无遗，整个政权不可遏止地走向自我毁灭。</p>
+<p>夏明点出了习近平与朱元璋在施政上的相似性，而这种相似性也来自于两人极为类似的早年经历。美国历史学家伊恩•莫里斯在《西方将主宰多久？》一书中论及朱元璋时指出：“朱元璋的所有诏令听起来都好像与他糟糕、贫穷和暴力的幼年生活有关。”习近平何尝不是如此？习近平颠沛流离的少年时代，使他成年后始终沉浸在惊弓之鸟的感觉当中，这种深深的不安全感，让他每每以攻为守、先下手为强。</p>
+<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2012/12/%E9%B3%A9%E9%B5%AA%E6%BC%AB%E7%95%AB%EF%BC%9A%E4%B9%A0%E6%80%BB2013%E6%96%B0%E5%B9%B4%E6%84%BF%E6%9C%9B.jpg?resize=500%2C375" alt="鳩鵪漫畫：习总2013新年愿望" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2012/12/鳩鵪漫畫：习总2013新年愿望.jpg?resize=300%2C225 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2012/12/鳩鵪漫畫：习总2013新年愿望.jpg?w=500 500w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></p>
+<p>习近平与东条英机</p>
+<p>夏明所谓的“红太阳帝国”有两重涵义，一是文革时代的毛泽东帝国，二是军国主义的大日本帝国。习近平打着纪念反法西斯战争胜利七十周年的旗号在北京大阅兵，等于向世界宣布，他是日本军国主义和“大东亚共荣圈”理念的继承者。</p>
+<p>夏明从习近平的重要智囊、已成为政治局委员的王沪宁的文章中发现了这个秘密。毛时代的文胆如陈伯达曾跃升龙门，位居五大常委之列；但在邓小平时代之后，只会摇动笔杆子的御用文人一般很难再成为“党和国家领导人”，王沪宁是惟一的例外。他先后服侍过江泽民、胡锦涛和习近平三个主人，看成不倒翁。他被习近平重用，不仅因为他是新权威主义的鼓吹者，更因为他是“红太阳帝国论”的始作俑者。</p>
+<p>夏明发现，王沪宁在其早年的著作《美国反对美国》的最后一章中，论及八十年代日本对美国的新一轮挑战，并断言美国的个人主义、享乐主义和民主主义必然输给以日本为代表的亚洲的集体主义、忘我主义和权威主义体制。然而，十年之后，日本在经济泡沫中倒下，美国依然是惟一的超级强国，王沪宁的判断成为泡影。不过，王的另一个判断，“在下一个世纪里，必然会有更多的民族也向美国提出挑战”，则由今天习近平执政的中国来实现。王沪宁隐藏在文字背后的心思意念是，中国将替代日本，以红太阳帝国的态势，“试图把美国，或者说美国赖以立国的‘生命、自由和追求幸福的权利’的箴言，推向危机和失败”。这个想法，与习近平不谋而合。</p>
+<p>二零一四年五月，习近平宣布了由中国主导的“亚洲安全观”，其内容包括“四个安全”：“共同安全”、“综合安全”、“合作安全”、“可持续安全”。也就是说，要建构和西方主导的安全观相反的“中国价值观”和“中国模式”，并进一步延伸为“亚洲观念”。习近平以“三个归根”总结：“亚洲的事情，归根结底要靠亚洲人民办；亚洲的问题，归根结底要靠亚洲人民来处理；亚洲的安全，归根结底要靠亚洲人民来维护”。有分析家说，这有点像当年美国的门罗主义，但实际上它更像日本的“皇国史观”和“大东亚主义”。</p>
+<p>日本“皇国史观”之核心思想是：神化大和民族、日本天皇和日本宗教及文化，宣扬“自存自卫”和“解放亚洲”的“圣战”、“正义之战”。它由持国粹思想主义之学者如大国隆正之流打造，进而演变成类似中国民族主义般、自命为高人一等之天朝观念。而东条英机只是一个被这样的思想观念洗脑的无知军人而已。</p>
+<p>近年来，许多日本进步知识分子对大东亚共荣圈背后的极端民族主义和民粹主义作出深切反思。比如，日本学者堀幸雄在《站前日本国家主义运动史》一书中指出：“席卷日本的疯狂，其最大的源泉是从近代延伸下来的日本主义思想。”他认为，日本主义的问题在于不能作出逻辑性解释。这种导致日本破灭的国家主义运动，一方面旨在通过建立国家社会主义来改造国家；一方面，连绵不断地维持着日本精神的日本主义骄横跋扈之时，所有的人都被疯狂的波涛所吞灭。</p>
+<p>又如，日本思想史家子安宣邦致力于破除东亚这个概念的迷思：“东亚绝非不证自明的地域概念。它于一九二零年代的帝国日本作为文化的地域概念被建构起来。从一九三零至一九四零年代，伴随着帝国日本对以中国为中心的亚洲地区展开的政治、经济、军事，还有知识上的经营策划，东亚成了一个具有强烈政治意味和地缘政治学色彩的概念。为了得以重构这个东亚概念，我们必须弄清楚与帝国日本一起诞生的此概念的谱系，必须看清楚它的消亡过程。不如此，我们就无法保证新兴的东亚概念，不会成为由帝国日本主导的亚洲广大区域之幻想的死灰复燃，不会再出现帝国亡灵式的话语。”子安宣邦对“东亚”这一充满帝国主义色彩的概念的批判和解构，不仅是针对日本，亦是针对中国。</p>
+<p>可惜，从王沪宁到习近平，都不愿倾听这些逆耳之言，而宁愿重蹈东条英机之覆辙。习近平以东条英机为师，在处理南海问题时，耗费比新建三峡大坝还要多的军费修建人工岛，罔顾国际公约和国际法庭，使得南海成为第三次世界大战的引爆场，学者杨鲁军置疑说：“我真的不知道耗资巨量南海工程的真实目的和综合价值究竟何在？为什么不将这笔钱用于七千万中国人的脱贫？”</p>
+<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2013/10/%E9%B3%A9%E9%B5%AA%E6%BC%AB%E7%95%AB%EF%BC%9A%E4%B8%AD%E5%9B%BD%E4%B9%A0%E6%80%BB%E5%A5%87%E8%BF%B9%E6%A2%A6.jpg?resize=551%2C413" alt="鳩鵪漫畫：中国习总奇迹梦" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2013/10/鳩鵪漫畫：中国习总奇迹梦.jpg?resize=300%2C225 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2013/10/鳩鵪漫畫：中国习总奇迹梦.jpg?w=600 600w" sizes="(max-width: 551px) 100vw, 551px" data-recalc-dims="1"></p>
+<p>习近平与施密特</p>
+<p>二零一四年十一月，中国社会科学院宣布成立国家意识形态中心，其目的是“打赢新三十年意识形态的斗争”，特别要压制和打击近年来网络新媒体中占上风的自由派言论。此前，中共官方的宣传机构在习近平的默许之下，推出若干御用学者的充满文革遗风的种种谬论。其中，特别突出的是夏明称之为“新四论”的荒诞言说：杨晓青的“宪政属资（资本主义）论”、刘亚洲的“党性神性论”、《解放军报》的“宇宙真理论”、刘小枫的认毛为父的“新国父论”。而复旦大学教授苏长和甚至致力于“将西方民主知识从普世降为地方级别”的学术研究。</p>
+<p>八十年代率先将西方基督教思想引入中国而在学界享有盛誉的刘小枫，突然华丽转身，尤其让人瞩目。当然，这不是刘小枫一个人的问题，同样华丽转身的还有甘阳等人。单单从“被招安”的利益诉求来分析他们的突变是不够的，还需要有更细密的学理层面的分析。刘小枫的转变，从他十多年前钟情于纳粹法学家施密特就开始了。这也是夏明的一个疑问：为什么八十年代中国知识分子热捧倡导“开放社会”的英国思想家波普尔，而最近十多年来，德国的施密特却成为中国思想界的新宠？</p>
+<p>夏明对施密特的思想体系作出四点简明扼要的概括：其一，施密特认为个人主义和国家利益形成内在矛盾，议会民主议而不决，无法打造强大的国家；其二，宪政需要“主权者”行使决断权，“紧急状态权力”则成为一种超宪政权力；其三，“敌友之分”是政治的核心概念，政治的目标就是阻止“敌人”获得政权；第四，主权者或领袖成为满足上述要求的重要条件。所以，施密特会义无反顾地为希特勒服务，甚至在第三帝国灰飞烟灭之后，也从不认罪和忏悔。</p>
+<p>毛时代之后，中共无法生产出富有活力的意识形态，邓小平的“不管白猫黑猫，只要逮到老鼠就是好猫”和“摸着石头过河”的“猫论”和“摸论”，只是实用主义和功利主义的常识，不足以构成激动人心的“精神原子弹”。虚荣浮夸的江泽民提出“三个代表”、谨小慎微的胡锦涛提出“科学发展观”，都只是在邓小平给他们划定的疆界内“守成”而已，他们没有动用巨大的资源营造一套自圆其说、乃至向西方普世价值挑战的“江泽民主义”或“胡锦涛主义”。但习近平跟他们不一样，习有重塑中国官方精神符号和意识形态的雄心壮志。</p>
+<p>为了成为人民的精神导师，习近平首先需要塑造习近平主义或习近平思想。他不仅向中国两千年专制主义传统汲取养料，不仅从马列主义和毛泽东思想中寻求帮助，也不排除向施密特这样在西方被唾弃的思想家取经。于是，作为施密特代言人的刘小枫，从在西方漂泊的边缘人成为在北京享受高等华人待遇的“红人”。刘小枫与王沪宁之间是否建立起了一条“思想热线”，外人不得而知。但王沪宁显然从刘小枫和施密特那里拿来若干思想资源，呈送给习近平，并被习近平转化为中国新法西斯主义的思想原则。当年，蒋介石拼命向希特勒学习，却画虎不成反类犬；如今，习近平从施密特那里拿来纳粹的思想精华，或许能够让枯竭多年的官方意识形态重新生机勃勃。</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2014/03/%E9%B3%A9%E9%B5%AA%E6%BC%AB%E7%95%AB%EF%BC%9A%E5%A2%83%E5%A4%96%E5%8A%BF%E5%8A%9B%E6%81%B6%E6%90%9E%E4%B9%A0%E6%80%BB.jpg?resize=549%2C412" alt="鳩鵪漫畫：境外势力恶搞习总" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2014/03/鳩鵪漫畫：境外势力恶搞习总.jpg?resize=300%2C225 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2014/03/鳩鵪漫畫：境外势力恶搞习总.jpg?w=1024 1024w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"></p>
+<p>至于“红太阳帝国”最终能否在习近平手上打造成形，我和夏明的回答都是否定的——当中共宣传部的内部文件中命令，将“习以为常”这样的成语作为“禁用语”的时候，以习近平为代表的、没有任何道德底线的“不义之徒”，不可能带领中国平安地“出三峡”。夏明通过梳理习近平与朱元璋、东条英机和施密特三个精神导师的传承关系，点中了习近平的死穴。</p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请点击<a href="https://www.evernote.com/pub/cdtchinese/cdt#st=p&n=929d9b6d-42c7-4573-a841-83334e63af45">这里</a>，穿墙阅读数字时代。</p>
+<hr><p><small>© 偏听则明 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%B0%91%E4%B8%BB%E4%B8%AD%E5%9B%BD%EF%BD%9C%E4%BD%99%E6%9D%B0%EF%BC%9A%E8%B0%81%E6%98%AF%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E7%B2%BE%E7%A5%9E%E5%AF%BC%E5%B8%88%EF%BC%9F-%E8%AF%BB%E5%A4%8F/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%99%E6%9D%B0/?category=18271" rel="tag">余杰</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%8F%E6%98%8E/?category=18271" rel="tag">夏明</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%B5%85%E7%BB%BF%E8%9B%99%E5%9C%A8%E7%A5%96%E5%9B%BD%E5%A4%A7%E9%99%86%EF%BC%9A%E6%88%90%E9%95%BF%E7%AF%87/" target="cdt-mirror">浅绿蛙在”祖国大陆”：成长篇</a>
 </h2>
 <p><p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Screen-Shot-2016-02-22-at-%E4%B8%8B%E5%8D%883.53.16.png?resize=555%2C417" alt="Screen Shot 2016-02-22 at 下午3.53.16" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Screen-Shot-2016-02-22-at-下午3.53.16.png?resize=300%2C225 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Screen-Shot-2016-02-22-at-下午3.53.16.png?w=555 555w" sizes="(max-width: 555px) 100vw, 555px" data-recalc-dims="1"></p>
@@ -849,88 +938,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%96%E9%92%A2
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%80%8E%E4%B9%88%E5%8A%9Ecncivitas-%E6%AE%B5%E6%AF%85%EF%BC%9A%E5%8A%B3%E5%B7%A5ngo%E7%9A%84%E5%89%8D%E6%99%AF%E4%B8%8E%E6%8C%91%E6%88%98/" target="cdt-mirror">怎么办CNCivitas | 段毅：劳工NGO的前景与挑战</a>
-</h2>
-<p><p>作者：段毅 著名公益律师 广东劳维律师事务所创始人</p>
-<blockquote><p>编者按：</p>
-<p>2016年2月19日，财政部长楼继伟在“中国经济50人论坛2016年年会”上发言。据媒体报道，他的发言称，现行劳动合同法推行集体谈判制度是对的，对保护弱势劳动者有帮助，但是其中规定的区域和行业谈判幸亏没有推行，否则中国将陷入南欧诸国的困境。</p>
-<p>集体谈判制度的实施，离不开劳工NGO的参与与行动。<strong>在众所周知的局势下，</strong>我们重新推送本文，以便大家进一步总结和反思以往的行动经验，在新环境下扬弃原有的方法和策略，<strong>以期找到继续坚持的道路。</strong></p></blockquote>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Screen-Shot-2016-02-20-at-%E4%B8%8B%E5%8D%8810.30.14.png?resize=550%2C219" alt="Screen Shot 2016-02-20 at 下午10.30.14" data-recalc-dims="1"></p>
-<blockquote><p>劳工NGO的转型</p>
-<p>目前工人诉求有了新的变化：<br>
-增长的要求、体面的要求、组织化的要求，<br>
-劳工NGO要想生存，需要跟随这个诉求来锻造自己。</p></blockquote>
-<p>自上世纪九十年代以来，我国的劳工NGO经历了从无到有以及多次转型的过程，最早一批劳工NGO给工人群体提供文化、健康等服务性工作。到进入21世纪后，《劳动合同法》草案向社会公布，工人发现可以通过维权实现权利，于是就出现了为工人维护受损权益、提供法律服务的维权型NGO，他们为工人代写法律文书、代请律师、或者直接进行公民代理。</p>
-<p>2008年《劳动合同法》的实施提升了工人的权利意识（人们广泛的参与立法讨论并运用法律维护权益），工人们现在已经对提高工资、福利待遇、安全生产等有了普遍的要求，说明工人们不仅仅关心劳动报酬，工人的诉求已经提升到安全（也就是尊严）的层面。工人的诉求的变化致使劳资集体争议的增多，也推动了一批关注集体劳动争议、帮助工人实现集体诉求的工运型NGO开始出现。可以发现，工人的诉求变化决定了NGO的存在，工人诉求的水平决定了劳工NGO介入的程度。</p>
-<p>相比较而言，服务型、维权型劳工NGO从社会需求看本质上是缺乏“生命力”的。维权通常是指“依法维权”，涉及仅仅的是权利诉求，而对法律的学习需要巨大的投入，普通劳工NGO不可能完成系统的学习，真正学精通后，也就不选择做NGO了。目前工人诉求有了新的变化：增长的要求、体面的要求、组织化的要求，劳工NGO要想生存，需要跟随这个诉求来锻造自己。国内几家服务型劳工NGO都发展得很大，工运型NGO是否发展空间很小？</p>
-<p>其实不是，恰恰是工运型才有更大的发展空间。因为1、工人的诉求空间巨大，决定了NGO发展空间同样巨大，是随潮流而动。2、服务型NGO和维权型NGO的工作目标都是自己设定的，是“我要做什么”。现在是“工人要做什么”，工运型NGO已经和工人的行动融为一体了，能够从工人中获得巨大的支持，工人越强大、NGO力量就越强大，打压NGO就是打压工人争取权益的诉求。在面对工人运动时，政府方面无法做到绝对的压制。3、工运型劳工NGO能够获得整个社会的支持。<strong>虽然被打压，虽然暂时得不到资金，但劳工NGO对社会的改造可以得到广泛的认可。</strong></p>
-<blockquote><p>明确的价值观</p>
-<p>劳工NGO的工作应该要有明确的价值观，<br>
-要使企业内的劳资关系做到有序性、可调控、可持续。</p></blockquote>
-<p>困难的是，工人新诉求的出现和现有制度是不相容的，因此劳工NGO的这方面工作也成了被管制的对象。同时，劳工NGO也面临资金来源的阻碍，国内的来源几乎没有，资金更多来源于境外。这又出现一个矛盾，外界都会说是境外在指使搞集体谈判，是境外敌对势力渗透破坏，劳工NGO是被人当枪使。</p>
-<p>真实情况是这样吗？怎么解决？需要特别强调，工运型劳工NGO最大形态特征和品格特征是体现主体性，劳工NGO的主体性来源于工人的主体性，劳工NGO的转型和发展的动因在于工人诉求的变化。关于资金的问题，境外资金拿不拿？我的意见是“有就拿”，但我接受的是钱，不是任务。要注意是钱跟着事走，不是事跟着钱走。我们要解决的是工人们提出的问题，也只有这样我们的工作才有生命力，才能被工人认可。<strong>实际上，如果是我们给工人预设目标，是我要做，而不是工人要做，工人也不会跟着我们走。</strong></p>
-<p>目前大多数集体争议的状况，是资方有组织对劳方无组织，是资方有计划对劳方无计划，这就导致了争议发生后工人行动是无序的，是难以调处的。2011年冠星的谈判成功是前期充分的工人组织，2014年利得厂成功的谈判模式也是工人有长期的组织过程。最近大量出现的企业关停并转引发的集体争议都存在企业突然关闭或临时通知的情况，工人毫无准备进而引发大规模的集体行动。去年年底广州西铁城工厂关闭，在春节前突然通知，恰恰利用了工人急着回家过节的心理。其实工人缺的就是时间。</p>
-<p>我们也可以发现，年底时发起的集体谈判从时机上看对工人是很不利的。从企业的规模来看，如果在规模太小的企业中推进集体谈判，对谈判机制可持续和对制度影响的价值都很低。<strong>劳工NGO的工作应该要有明确的价值观，要使企业内的劳资关系做到有序性、可调控、可持续。</strong>有序意味着劳资关系在企业内部的有序化；可调控指的是可以通过相应的机制加以调处和管控；可持续是这种企业内部的有序和外部的调控能够长期持续地发挥作用。</p>
-<blockquote><p>合作的要求</p>
-<p>集体谈判是涉及多方面的工作，工人的分工也会不同，<br>
-有搞诉求整合的，有搞内部组织的，有搞宣传的，有搞外联的，<br>
-这在技术上就对NGO的合作有要求。</p></blockquote>
-<p>因为工作模式的特点，服务型和维权型劳工NGO是很难合作的。工运型劳工NGO有天生要求合作的内质和动因导致必须合作。服务型劳工NGO可以发展得很大，但工运型劳工NGO在目前的政治压力下，无法做到规模大，有的反而是变得越来越小。因为工作内容的特性，工运型劳工NGO更趋于抱团和相互支持和呼应。在去年发生的多起劳资集体争议中已经有了劳工NGO合作的尝试，而且效果明显，形成了我们说的“以组织对组织”。我们需要进一步讨论几家NGO介入同一个事件时，如何分工合作的问题。</p>
-<p>同时，集体谈判是涉及多方面的工作，工人的分工也会不同，有搞诉求整合的，有搞内部组织的，有搞宣传的，有搞外联的，这在技术上就对NGO的合作有要求。在这个问题上，劳工NGO应该主动要求联合和团结，每个机构需要主动克服狭隘的保守和局限性。应该看到，如果NGO搞联盟肯定“死得更快”，但是NGO工作的对象又要求外部支持者形成规模化的工作能力，所以我们就面临一个NGO如何形成合作的问题。</p>
-<p>劳工NGO要加强和律师的合作，律师都“来者不善”，但我们要善于和他们合作。我们要找的不是死磕律师也不是劳动法律师，而是劳工律师。我们不拒绝社会各派对我们的关注，<strong>但相比其他社会运动，工人运动是结构性的，因此我们要“自主”，在和其他派系对话时，我们应坚持“分配公平”来对应他们的各种“学说”。</strong></p>
-<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Screen-Shot-2016-02-20-at-%E4%B8%8B%E5%8D%8810.32.48.png?resize=550%2C203" alt="Screen Shot 2016-02-20 at 下午10.32.48" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Screen-Shot-2016-02-20-at-下午10.32.48.png?resize=300%2C111 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/Screen-Shot-2016-02-20-at-下午10.32.48.png?w=596 596w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<blockquote><p>与维稳的关系</p>
-<p>劳工NGO需要做的是劳资集体谈判的<br>
-“有序性、可调控、可持续”。</p></blockquote>
-<p>劳工NGO要成长必不可少要和政府打交道，劳工NGO和工人打交道的能力是天然的，但和政府打交道的能力需要后天培养。</p>
-<p>在大量的案件中，我们都发现企业工会往往代表不了工人，上级工会有时也无法摆正立场，劳动监察更可能成为资方的帮凶。深圳有关部门对庆盛厂集体争议事件专门进行过调查，发现广东劳维律师事务所接受工人委托后做的工作都没有问题，问题其实出在企业违法在先，以及当地工会和劳监的调处工作做得太差了。</p>
-<p>东莞裕元鞋厂的大罢工同样可以看出，事件第一责任人是资方，没有给员工买社保，但这是形式责任人，是可以豁免，没有买社保其实责任在政府，因此实质上第一责任人是政府。为什么工人罢工后政府那么紧张，因为是政府的劳动监察部门没有做好。那么发生集体劳动争议后谁最着急？其实是维稳部门。我们的研究表明，在集体劳动争议调处过程中所有政府相关部门工作的根本目标其实是“维稳”。</p>
-<p>我们看似越不可能合作的，可能反倒越有可能合作。在集体劳动争议的处理中，维稳系统找到不到工人头，解决不了问题。相比较而言，劳工NGO多少是有优势的。要想化解集体冲突，除了标准的谈判程序外，首先要找到工人头，要形成工人有序的组织。工人的“维权”和“维稳”其实并不冲突，是事情的两面，目标其实是一致的。</p>
-<p>以后我们是否可以尝试针对集体争议给政府有关方面写简报，我们充分体现自己的主体性，在与政府的关系处理中，劳工NGO首先要摆出自己的主体性品格，品格高尚，对方就会尊重；其次是主动出击，主动体现出主体性。因为我们能做的是政府做不到的。这又引出一个议题，劳工NGO找维稳办以后，工作框架如何设置？我们需要探索和搭建出一个劳工NGO与维稳系统的工作平台。</p>
-<p>需要明确的是，维稳系统的工作出于维稳也止于维稳，其实做的是一锤子买卖，但工运型<strong>劳工NGO需要做的是劳资集体谈判的“有序性、可调控、可持续”。 </strong></p>
-<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%80%8E%E4%B9%88%E5%8A%9Ecncivitas-%E6%AE%B5%E6%AF%85%EF%BC%9A%E5%8A%B3%E5%B7%A5ngo%E7%9A%84%E5%89%8D%E6%99%AF%E4%B8%8E%E6%8C%91%E6%88%98/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ngo/?category=18271" rel="tag">NGO</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%8A%B3%E5%B7%A5/?category=18271" rel="tag">中国劳工</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8A%B3%E5%B7%A5%E7%BB%B4%E6%9D%83/?category=18271" rel="tag">劳工维权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8A%B3%E5%B7%A5%E8%BF%90%E5%8A%A8/?category=18271" rel="tag">劳工运动</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B7%A5%E4%BA%BA%E6%9D%83%E7%9B%8A/?category=18271" rel="tag">工人权益</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%89%93%E5%87%BBngo/?category=18271" rel="tag">打击NGO</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83/?category=18271" rel="tag">维权</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E7%BD%91%E6%98%93%E6%95%B0%E8%AF%BB-%E5%86%A4%E6%A1%88%E9%9A%BE%E5%B9%B3%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B3%95%E9%99%A2%E6%97%A0%E7%BD%AA%E5%88%A4%E5%86%B3%E7%8E%87%E8%B6%8B%E4%BA%8E%E9%9B%B6/" target="cdt-mirror">网易数读 | 冤案难平：中国法院无罪判决率趋于零</a>
-</h2>
-<p><p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/20160217201026da650.jpg?resize=550%2C733" alt="20160217201026da650" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/20160217201026da650.jpg?resize=225%2C300 225w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/20160217201026da650.jpg?w=550 550w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p>近日，经过23年冤狱后的陈满被无罪释放，错案昭雪再次成为公众热议话题。最高法院报告显示，近年来全国刑事案件被告人判决生效的人数逐年增长，但无罪判决率急剧下降，2000年各级法院无罪判决人数曾达6617人，到2014年降至778人，无罪率仅有0.06%，被告人被判有罪的概率几乎为百分之百。但这是否说明，中国的刑事案件质量都在提高？犯罪嫌疑人真的都有罪？</p>
-<p>事实上，就全球趋势而言，进入90年代后，由于DNA技术的普遍应用，极大地提高了错案纠正的概率，如许多早年被定罪的性犯罪案件最终被翻案。根据Forejustice数据库的不完全收录，美国近30年来被纠正的错案数量就达2900余起，美国民间也有大量致力于为冤案平反的组织，这类为无辜蒙冤者提供法律服务的活动受到了美国政界普遍支持。</p>
-<p>错案的客观存在让各国司法对有罪判决更加谨慎，而相比于中国无罪判决率近于零的趋势，英美法系国家或地区的无罪判决率一般在25%左右，香港裁判法院无罪率高达45%，大陆法系国家的无罪判决率大约在5%左右，与中国大陆刑事起诉与审判制度高度相似的台湾地区无罪率为3.7%。</p>
-<p>另外，数据显示中国每年这些有限的无罪判决案件中，八成以上都是自诉案件，公诉案件无罪率从2001年的0.296%降至2010年的0.018%，北京大学法学院陈永生教授在分析了国内20起典型的冤狱昭雪案后发现，几乎所有蒙冤者或其家属都提出了申诉，但没有一起案件是司法机关因为当事人的申诉而主动启动救济程序的，皆是因“亡者归来”或“真凶再现”这种极其偶然的因素而得以纠正的。</p>
-<p>无罪判决本应是司法正常现象，然而中国法院，一方面迫于社会舆论和内部机构的压力，不敢改判错案；另一方面，更是出台规定将低无罪率作为绩效考核的标准。这种过度追求精确定罪很可能反而加大了错案发生的风险，更让冤案平反难上加难。</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/%E7%BD%91%E6%98%93%E6%95%B0%E8%AF%BB-%E5%86%A4%E6%A1%88%E9%9A%BE%E5%B9%B3%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B3%95%E9%99%A2%E6%97%A0%E7%BD%AA%E5%88%A4%E5%86%B3%E7%8E%87%E8%B6%8B%E4%BA%8E%E9%9B%B6/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%A4%E7%8B%B1/?category=18271" rel="tag">冤狱</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B8%E6%B3%95/?category=18271" rel="tag">司法</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%97%A0%E7%BD%AA%E5%88%A4%E5%86%B3/?category=18271" rel="tag">无罪判决</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%97%A0%E7%BD%AA%E9%87%8A%E6%94%BE/?category=18271" rel="tag">无罪释放</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B3%95%E6%B2%BB/?category=18271" rel="tag">法治</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%94%99%E6%A1%88/?category=18271" rel="tag">错案</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB-%E7%BD%91%E7%BB%9C%E9%83%A8%E9%97%A8%EF%BC%9A%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%A9%E5%9B%A0%E4%B8%80%E9%A1%BF%E9%A5%AD%E9%80%83%E7%A6%BB%E6%B1%9F/" target="cdt-mirror">澎湃新闻 | 网络部门：“上海女孩因一顿饭逃离江西”系假消息</a>
-</h2>
-<p><p>中国江西网消息， 春节前后，一条“上海女孩逃离江西农村”帖文成为网络口水的热点，江西无辜“躺着中枪”。2月20日，记者从网络部门获悉，“上海女孩逃离江西农村”事件从头至尾均为虚假内容。自称“上海女孩”的发帖者不是上海人，是某省一位已为人妇的母亲，她春节前压根没来过江西；而其后发帖回应的“江西男友”，只是话题的碰瓷者，与发帖者素不相识。</p>
-<p>春节前夕，有网名为“想说又说不出口”的网友在上海某网站发帖《有点想分手了……》，称自己是上海女孩，春节前去“男朋友”家乡江西过年，被第一顿饭“吓一跳”而逃离江西。网帖春节期间在网上网下成为热点，转发不断、话题不断。但同时，许多清醒的媒体，如界面、澎湃等已从照片、订火车票、返程时间等一系列细节推断出帖文存在虚假和欺骗性。</p>
-<p>根据网络部门的信息梳理，发帖者“想说又说不出口”并非上海人，而是上海周边某省的一位有夫之妇徐某某，春节前夕与丈夫吵架，不愿去丈夫老家过年而独自留守家中，于是发帖宣泄情绪。而之后在网上自称“江西男友”回应的网友“风的世界伊不懂”，和徐某某素不相识。</p>
-<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/02/218.jpeg?resize=550%2C848" alt="218" data-recalc-dims="1"></p>
-<p><strong>相关阅读：</strong></p>
-<blockquote><p><a title="霍真布鲁兹老爷：上海女孩逃离了新农村，农村人自己也逃离了" href="https://chinadigitaltimes.net/chinese/2016/02/%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%A9%E9%80%83%E7%A6%BB%E4%BA%86%E6%96%B0%E5%86%9C%E6%9D%91%EF%BC%8C%E5%86%9C%E6%9D%91%E4%BA%BA%E8%87%AA%E5%B7%B1%E4%B9%9F%E9%80%83%E7%A6%BB%E4%BA%86/">霍真布鲁兹老爷：上海女孩逃离了新农村，农村人自己也逃离了</a></p>
-<p><a title="财经杂志 | 一个病情加重的东北村庄" href="https://chinadigitaltimes.net/chinese/2016/02/%E8%B4%A2%E7%BB%8F%E6%9D%82%E5%BF%97-%E4%B8%80%E4%B8%AA%E7%97%85%E6%83%85%E5%8A%A0%E9%87%8D%E7%9A%84%E4%B8%9C%E5%8C%97%E6%9D%91%E5%BA%84/">财经杂志 | 一个病情加重的东北村庄</a></p>
-<p><a title="君子鬼：​乡村凋零从何时开始？" href="https://chinadigitaltimes.net/chinese/2016/02/%E5%90%9B%E5%AD%90%E9%AC%BC%EF%BC%9A%E2%80%8B%E4%B9%A1%E6%9D%91%E5%87%8B%E9%9B%B6%E4%BB%8E%E4%BD%95%E6%97%B6%E5%BC%80%E5%A7%8B%EF%BC%9F/">君子鬼：​乡村凋零从何时开始？</a></p>
-<p><a title="【麻辣总局】网红 村里需要你" href="https://chinadigitaltimes.net/chinese/2016/02/%E3%80%90%E9%BA%BB%E8%BE%A3%E6%80%BB%E5%B1%80%E3%80%91%E7%BD%91%E7%BA%A2-%E6%9D%91%E9%87%8C%E9%9C%80%E8%A6%81%E4%BD%A0/">【麻辣总局】网红 村里需要你</a></p></blockquote>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/02/%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB-%E7%BD%91%E7%BB%9C%E9%83%A8%E9%97%A8%EF%BC%9A%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%A9%E5%9B%A0%E4%B8%80%E9%A1%BF%E9%A5%AD%E9%80%83%E7%A6%BB%E6%B1%9F/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%A9/?category=18271" rel="tag">上海女孩</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9D%91/?category=18271" rel="tag">中国农村</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9F%8E%E4%B9%A1%E5%B7%AE%E8%B7%9D/?category=18271" rel="tag">城乡差距</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%9F%E8%A5%BF%E5%86%9C%E6%9D%91/?category=18271" rel="tag">江西农村</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%AB%E5%AF%8C%E5%88%86%E5%8C%96/?category=18271" rel="tag">贫富分化</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -942,7 +949,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8A%E6%B5%B7
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://du1ux2871uqvu.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -952,5 +959,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8A%E6%B5%B7
                 <td></td>
                 
         
-        <td><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
