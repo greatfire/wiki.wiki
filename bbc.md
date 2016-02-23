@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hk_china_patten" target="bbc-mirror">彭定康：北京占中后指示港府在大学挑事端</a>
+</h2>
+<p>前港督彭定康说，香港的占领运动得到大学生的大力支持，相信特区政府显然是收到北京的指示，要在大学挑起事端，迫使大学就范。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_us_russia_syria" target="bbc-mirror">美俄宣布叙利亚停火协议将于27日生效</a>
 </h2>
 <p>美国与俄罗斯发表联合声明，宣布叙利亚内战的停火协议，交战各方将在大马士革时间周六零时起，停止敌对状态。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：脱离欧盟将威胁英国经济和安全</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”遭到美国调查</a>
-</h2>
-<p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇佣“与政府相关的人士”而受到美国证监会的调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”受到美国调查</a>
 </h2>
 <p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇佣“与政府相关的人士”而受到美国证监会的调查。</p>
 <p>
