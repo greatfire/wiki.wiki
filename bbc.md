@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_tvb_chinese" target="bbc-mirror">再度敏感 香港电视普通话新闻配简体字幕</a>
+</h2>
+<p>香港老牌电视台TVB推出普通话节目为主的频道并配以简体字幕，引来诸多不满与批评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑把中越之战写进新教科书</a>
+</h2>
+<p>越南教育部说，他们将考虑在新的教科书中包括中1979年中越两国边境战争的内容。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_syria_conflit" target="bbc-mirror">叙利亚政府军与主要叛军接受停火协议</a>
 </h2>
 <p>叙利亚政府和主要叛军组织说，他们接受美国和俄国所宣布的停火协议，但是停火对象不包括伊斯兰国和努斯拉阵线。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>香港教育局的咨询文件提出让学生学习简体字，又有电视台开始播放简体字幕，在香港惹来阵阵的非议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160223_taipei_upsidedownhouse" target="bbc-mirror">与游客一起参观台北颠倒屋</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国智库专家引述最新卫星照片说，中国可能正在南中国海争议岛礁华阳礁（Cuarteron Reef）建新雷达设施，此举将“极大改变”南沙势态。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160223_china_g20_shanghai_us" target="bbc-mirror">G20财长本周末聚上海 刺激增长或是主题</a>
-</h2>
-<p>美国将在本周G20会议上敦促各国加大财政支出，以提振经济增长。预计全球增长、货币及汇率政策将成为此次会议的主要议题。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160223_bhp_billiton_result" target="bbc-mirror">中国低迷拖累　必和必拓大亏56.7亿元</a>
-</h2>
-<p>国际矿业巨头必和必拓16年来首次录得半年亏损56.7亿美元，集团解释与中国经济放慢导致商品价格下降有关。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
