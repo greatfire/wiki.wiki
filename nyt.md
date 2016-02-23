@@ -32,7 +32,7 @@
 </h2>
 <p>那天，我第一次乘坐标榜“1美元”车票的廉价长途车Megabus。汽车在高速上突然起火。有惊无险之余，我意识到自己还不是最不幸的人。（中文网欢迎读者试译本文。）                Megabus.com                                                    Lucas Peterson                    Megabus在去往密尔沃基的路上起火。                    摘要：我的第一次Megabus旅行就遭遇意外。在高速上，我们的巴士突然起火，有惊无险之余，我意识到自己并不是最不幸的一个。Megabus...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23chinaurban/" target="nyt-mirror">中国颁布新规叫停“奇奇怪怪的建筑”</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>苹果艰难打开中国市场，并因其数据私密性免受当局控制。与美国政府合作，意味着苹果不得不与所有政府合作，若中国也要求提供“后门”，他们同样无法拒绝。                Jeff Chiu/Associated Press                苹果首席执行官蒂莫西·D·库克于2014年。库克收到了一些邮件，支持他拒绝为一部iPhone解除加密的决定。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一家苹果商店。对中国消...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160223/c23xp-barakat/" target="nyt-mirror">特朗普“猪血”言论引争议，穆斯林要求当面对质</a>
+</h2>
+<p>特朗普在一场集会中褒扬用浸猪血的子弹击毙信奉伊斯兰教的恐怖分子的做法。他的言论引发穆斯林团体的愤怒和惊惧，一名曾在枪击案中失去亲人的医生要求与其当面对质。                Jim Wilson/The New York Times                唐纳德·J·特朗普周五在南卡罗来纳州北查尔斯顿的一场集会上，褒扬用浸猪血的子弹杀人的做法。                                    Brendan Smialowski/Agence France-Presse — Getty Images                    去年，苏珊·巴...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23chinareport/" target="nyt-mirror">在华商会报告警示产能过剩加剧中国经济放缓</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160222/c22liang/" target="nyt-mirror">纽约华裔游行抗议彼得·梁判决：不做替罪羊</a>
 </h2>
 <p>华裔警察彼得·梁误杀一名黑人男子被判有罪，引发美国华裔群体愤怒，指责判决不公。很多华裔认为彼得·梁也是悲剧的受害者，他成了美国警察与黑人冲突的替罪羊。                Kevin Hagen for The New York Times                周六，支持警员彼得·梁的集会。本周，彼得·梁因2014年在一所公租房楼梯间导致雅佳·格利(Akai Gurley)死亡而被判过失杀人罪。                                    Kevin Hagen for The New York Times                    集...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160222/c22reeves-inyt/" target="nyt-mirror">不要忘记达尔富尔大屠杀</a>
-</h2>
-<p>苏丹在达尔富尔地区针对非阿拉伯族群的迫害不但没有停止，还有加剧之势。国际社会对苏丹政权太宽容，中国与俄罗斯还与苏丹有武器贸易。                Nic Bothma/European Pressphoto Agency                2004年10月，达尔富尔的女性在援助者的指导下，等待取水。                马萨诸塞州北安普敦——达尔富尔可能已经从国际头条中消失了，但这并不意味着这一地区太平无事了。远非如此。苏丹政府针对非阿拉伯族群的暴力活动重新升级，这可能会加剧那里的人道主义危机。据联合国估计，过去13年里，这场危机已造成达尔富尔270多万人流离...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
