@@ -51,7 +51,7 @@
 </h2>
 <p>台湾的台北地方法院裁决知名的民进党立法委员段宜康，应该赔偿台湾总统马英九60万元新台币（近2万美元）。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160223_coc_china_residential" target="bbc-mirror">大家谈中国：围墙、封闭式小区与房价</a>
 </h2>
