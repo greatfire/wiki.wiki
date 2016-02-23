@@ -57,7 +57,7 @@
 </h2>
 <p>中国外长王毅周二（23日）到美国访问。外电报道指出，朝鲜半岛与南海争议将会是王毅此行与美方会谈的重点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_skorea_mass_wedding" target="bbc-mirror">视频：韩国统一教举行大型集体婚礼</a>
 </h2>

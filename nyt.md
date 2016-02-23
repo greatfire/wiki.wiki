@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone该被破解吗？</a>
+</h2>
+<p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23chinaurban/" target="nyt-mirror">中国颁布新规叫停“奇奇怪怪的建筑”</a>
 </h2>
 <p>中共中央和国务院周日指示，要求防止修建“贪大、媚洋、求怪”的建筑物。受政策偏好改变的影响，各地公共建筑风格将趋保守，估计不会再有“大裤衩”之类的设计出现。                Johannes Eisele/Agence France-Presse — Getty Images                华东城市杭州的一个豪华地产项目中的埃菲尔铁塔复制品。                                    Kevin Frayer/Getty Images                    位于北京的宏大的央视大楼。                    ...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160222/c22zikaclimate/" target="nyt-mirror">兹卡病毒大流行拉响全球变暖的警报</a>
 </h2>
 <p>天气越热，蚊子从孵化到成年的速度越快，病毒繁殖速度也会加快。全球变暖可能造成携带兹卡病毒的蚊子活动范围扩大，生命周期加快，促使疫情向美国等温带国家扩展。                Mario Tama/Getty Images                在巴西亚马孙盆地一块经过砍伐的区域，灌木的燃烧产生大量的烟。正在巴西流行的兹卡病毒主要通过蚊子传播。                                    Felipe Dana/Associated Press                    巴西大坎皮纳，一名神经科医生正在检查一名三个月大的婴儿，这名婴儿出生即...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160223/c23apple/" target="nyt-mirror">苹果死守隐私底线，关键点在中国？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">希拉里赢得内华达州预选，特朗普连胜</a>
 </h2>
 <p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党预选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(Do...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160221/cc20primary/" target="nyt-mirror">美国大选初选：希拉里特朗普再下一城</a>
-</h2>
-<p>希拉里在内华达州赢得了非裔美国人和蓝领阶层的支持，险胜伯尼·桑德斯。特朗普以较大优势击败克鲁兹和卢比奥，杰布·布什惨败后宣布退选，                Ruth Fremson/The New York Times                希拉里·克林顿与丈夫比尔·克林顿                希拉里·克林顿(Hillary Clinton)在内华达州获得了非裔美国人和蓝领阶层的热情支持，以52.7%的得票率战胜主要对手伯尼·桑德斯(Bernie Sanders)，赢下民主党内初选。她也向焦虑的民主党证明了自己能够获得足够广泛的选民的支持。共和党方面，唐纳德·特朗普(D...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
