@@ -57,7 +57,7 @@
 </h2>
 <p>南太平洋英联邦岛国斐济上周末遭受最强热带气旋吹袭，死亡人数现已升至29人，当地官员警告灾后清理工作可能费时数月。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hk_china_patten" target="bbc-mirror">彭定康：北京占中后指示港府在大学挑事端</a>
 </h2>
