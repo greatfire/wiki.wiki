@@ -45,13 +45,13 @@
 </h2>
 <p>越南教育部说，他们将考虑在新的教科书中包括中1979年中越两国边境战争的内容。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑扩充教科书中越之战内容</a>
 </h2>
 <p>越南教育部说，他们将考虑在新的教科书中扩充1979年中越两国边境战争的内容。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_syria_conflit" target="bbc-mirror">叙利亚政府军与主要叛军接受停火协议</a>
 </h2>
