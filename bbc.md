@@ -21,7 +21,7 @@
 </h2>
 <p>美国将在本周G20会议上敦促各国加大财政支出，以提振经济增长。预计全球增长、货币及汇率政策将成为此次会议的主要议题。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160223_bhp_billiton_result" target="bbc-mirror">中国低迷拖累　必和必拓大亏56.7亿元</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>前港督彭定康说，香港的占领运动得到大学生的大力支持，相信特区政府显然是收到北京的指示，要在大学挑起事端，迫使大学就范。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_us_russia_syria" target="bbc-mirror">美俄宣布叙利亚停火协议将于27日生效</a>
 </h2>

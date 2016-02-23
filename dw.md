@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I0C9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密再爆猛料 默克尔与潘基文对话被监听</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国情报部门对德国总理默克尔涉嫌监听的规模比迄今所知的更大。"维基解密"于周一至周二（2月23日）的夜间公布多份秘密文件，显示美国国家安全局（NSA）涉嫌监听默克尔与联合国秘书长潘基文等领导人的对话。文件中还描述了默克尔与时任法国总统萨科奇、意大利总统贝卢斯科尼的一次"气氛紧张"的会晤细节。</p>
+<p>
+根据文件中的谈话记录，潘基文于2008年12月称赞默克尔应对气候变化的努力以及对欧盟其它国家的说服工作。潘基文还表示，当时正是良好的时机，可让新当选的美国总统奥巴马政府加入气候保护的阵营。默克尔表示，尽管存在困难，但她对即将举行的欧盟峰会就碳排放交易取得进展持乐观态度。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%90%91%E5%AE%89%E5%80%8D%E8%AF%B4sorry/a-18672590" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马向安倍说Sorry</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马向日本政府表示歉意。此前维基解密公布的文件显示，华盛顿方面曾对日本政府及企业开展过间谍行动。 (26.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E5%9F%BA%E8%A7%A3%E5%AF%86%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%89%E5%B1%80%E5%AF%B9%E8%81%94%E9%82%A6%E6%94%BF%E5%BA%9C%E6%90%9E%E5%88%BA%E6%8E%A2%E6%B4%BB%E5%8A%A8/a-18557129" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维基解密：美国国安局对联邦政府搞刺探活动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维基解密最新爆料显示不仅德国总理的手机被窃听，遭受类似命运的还包括联邦部长以及高层官员。该活动从上世纪90年代就已开始。 (02.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%89%BF%E8%AF%BA%E7%BB%88%E6%AD%A2%E7%9B%91%E5%90%AC%E7%9B%9F%E5%9B%BD/a-18537806" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马承诺终止监听盟国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维基解密揭露多任法国总统遭美国窃听，此事起发法国当局的强烈不满。美国总统奥巴马周三向法国总统奥朗德承诺，美方将终结所有被盟国视为“无法容忍”的做法。 (24.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>维基解密创始人阿桑奇表示："我们今天展示了联合国秘书长潘基文有关气候保护的一次私人会晤受到监听，实施监听的是一个想要保护其最大的石油企业的国家。"</p>
+<p>
+阿桑奇还表示，联合国将作何反应令人关注。"如果联合国秘书长都可以成为监听的目标而不会有任何后果，那所有人都面临危险，无论是国家领导人还是平头老百姓。"</p>
+<p>
+去年，《南德意志报》以及北德和西德电视台均引述维基解密材料报道称，美国国家安全局对德国总理府监听已有数十年。默克尔的前任政府也是监听对象。</p>
+<p>
+周一至周二夜间，这三家共同调查的德国媒体也报道了最新的维基解密消息，之后维基解密将文件公布在互联网上。文件中谈及日本与欧盟贸易代表之间的秘密约定，以色列与美国的外交紧张，以及默克尔与萨科奇、贝卢斯科尼的私人会晤。</p>
+<p>
+文件描述了2011年10月德国总理默克尔与法国总统萨科奇共同对意大利总统贝卢斯科尼作出批评的一次会晤，事关意大利严重的债务负担。文件中似引述贝卢斯科尼外交顾问瓦伦蒂尼（Valentino Valentini）的话，称会谈的语调非常"生硬"。据文件记述，默克尔与萨科奇不愿再忍受借口，要求贝卢斯科尼采取坚决的措施。</p>
+<p>
+维基解密称，世贸组织、联合国难民署高层官员的电话通话也被监听。文件未明确显示美国国家安全局如何获悉上述对话的内容。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I07o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄就叙停火达成协议 阿萨德宣布新议会选举日期</a>
 </h2>
 <p>
@@ -912,29 +970,6 @@ rechts
 对于正面临来自桑德斯严峻挑战的希拉里而言，内华达州的胜利非常关键。在投票前，其选战队伍特别前往拉斯维加斯、与拉美裔的选民见面。对于希拉里而言，拉美裔选民是其重要的群众基础。</p>
 <p>
 与此同时，桑德斯则重申了其选战承诺，继续为在民主党全国代表大会（Democratic National Convention）上获得提名而努力。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HzKp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">密歇根发生枪击案至少6人丧生</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国密歇根州当地时间周六（2月20日）晚间发生严重枪击案。据美国电视台援引密歇根州卡拉马祖市警方称，一名持枪男子驾车在多地进行射杀。据当地电视台WWMT报道称，在经过了短暂警方缉捕后，一名具有严重作案嫌疑的男子被逮捕。</p>
-<p>
-卡拉马祖市位于芝加哥东部。据当地媒体Wood-TV援引警方称，作案者不加选择地肆意开枪，造成至少6人丧生、3人受伤，其中2名伤者情况危急。报道称，有4人在一家餐馆被射杀，2人在一家车行被杀。死者中也包括一名儿童。另有一名女子在某住宅区停车场被射伤，目前情况危急。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19063687/19063661" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19063661_401,00.jpg" alt="USA Kalamazoo Schütze schießt aus dem Auto "></a>
-
-</div> <p>
-在过去数年，美国发生了多起血腥枪击案，引发社会忧虑。总统奥巴马今年年初在白宫进行挥泪演讲，宣布了更严格的控枪措施。然而，他的这些要求至今没有得到国会中共和党人的支持。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
