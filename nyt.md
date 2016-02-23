@@ -32,13 +32,13 @@
 </h2>
 <p>那天，我第一次乘坐标榜“1美元”车票的廉价长途车Megabus。汽车在高速上突然起火。有惊无险之余，我意识到自己还不是最不幸的人。（中文网欢迎读者试译本文。）                Megabus.com                                                    Lucas Peterson                    Megabus在去往密尔沃基的路上起火。                    摘要：我的第一次Megabus旅行就遭遇意外。在高速上，我们的巴士突然起火，有惊无险之余，我意识到自己并不是最不幸的一个。Megabus...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
 </h2>
 <p>香港机动车牌照拍卖价创新高，一张包含数字28的车牌1810万港元成交。28在粤语中发音接近“易发”。包含吉利数字的车牌颇有升值空间，而且股市越差，升值越高。                Paul Hilton/European Pressphoto Agency                香港湾仔的来往车辆。对吉利车牌的需求，将此类牌照的价格推上新高。                香港——周日，香港的一张机动车牌照以1810万港元的拍卖价格成交，创下香港车牌价新高。该牌照仅包含数字28，在粤语中的发音接近“易发”。车牌新主人的身份一时还不清楚。据香港媒体《东方日报》(Oriental ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone该被破解吗？</a>
 </h2>
