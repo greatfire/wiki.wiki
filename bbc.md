@@ -105,7 +105,7 @@
 </h2>
 <p>台湾民进党立委提出修法，去除向“国父”孙中山致敬等规定，这被蓝营看成是“操弄族群”、“撕裂台湾”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_cr_culture_revolution_sign" target="bbc-mirror">观点：警惕“文革” 我们仍然相信文明和理性</a>
 </h2>
