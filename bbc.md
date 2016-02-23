@@ -21,7 +21,7 @@
 </h2>
 <p>国际矿业巨头必和必拓16年来首次录得半年亏损56.7亿美元，集团解释与中国经济放慢导致商品价格下降有关。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_cyclone_winston_fiji" target="bbc-mirror">斐济气旋风灾：死亡人数上升至29人</a>
 </h2>
