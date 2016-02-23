@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160223_bhp_billiton_result" target="bbc-mirror">中国低迷拖累　必和必拓大亏56.7亿元</a>
+</h2>
+<p>国际矿业巨头必和必拓16年来首次录得半年亏损56.7亿美元，集团解释与中国经济放慢导致商品价格下降有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_cyclone_winston_fiji" target="bbc-mirror">斐济气旋风灾：死亡人数上升至29人</a>
+</h2>
+<p>南太平洋英联邦岛国斐济上周末遭受最强热带气旋吹袭，死亡人数现已升至29人，当地官员警告灾后清理工作可能费时数月。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hk_china_patten" target="bbc-mirror">彭定康：北京占中后指示港府在大学挑事端</a>
 </h2>
 <p>前港督彭定康说，香港的占领运动得到大学生的大力支持，相信特区政府显然是收到北京的指示，要在大学挑起事端，迫使大学就范。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国与俄罗斯发表联合声明，宣布叙利亚内战的停火协议，交战各方将在大马士革时间周六零时起，停止敌对状态。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_us_china_economy_obama" target="bbc-mirror">奥巴马：中国认同出口带动增长难持久</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160222_coc_county_npc" target="bbc-mirror">大家谈中国：我的县级“两会”经历</a>
 </h2>
 <p>若我们对当前中国的政治框架下实现民主与自由有一定程度的期盼的话，那么这两大政治制度则是希望所在。2012年前总理温家宝在两会上就曾提及过中国的民主制度前景。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160222_vid_beijing_voxpop" target="bbc-mirror">视频：北京市民对猴年的期待和心愿</a>
-</h2>
-<p>星期一（22日）是正月十五元宵节，也是农历新年的最后一天。请听北京的一些百姓对未来一年的期待和愿望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hsbc_sec_hiring" target="bbc-mirror">汇丰控股：正因雇佣“太子党”遭到美国调查</a>
-</h2>
-<p>汇丰控股在发表的年度财务报告中承认，因为被怀疑在亚洲雇佣“与政府相关的人士”而受到美国证监会的调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
