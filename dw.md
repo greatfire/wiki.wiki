@@ -17,6 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I0Yo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国与英国证交所有意合并 已经开始谈判</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)德意志交易所（Deutsche Börse）与英国证交所周二发布声明称，双方正在检视合并的可能性，相应的谈判已经开始。如果双方能够达成一致，两国证交所的股东会将目前手中持有的股份转换为新交易所的股份。</p>
+<p>
+过去数年中，德意志交易所已经尝试合并多个外国证交所，其中包括纽约证交所(NYSE)、以及后来被纽交所收入旗下的泛欧证交所，但都无果而终。而对伦敦证交所(LSE)，德交所十多年前也已经发起过一次并购尝试。</p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I07o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄就叙停火达成协议 阿萨德定新选举日期</a>
 </h2>
 <p>
@@ -848,82 +859,6 @@ rechts
 旺角骚乱后，中央政府驻港联络办主任张晓明2月14日曾表态："强烈谴责那些暴徒蓄意而且是肆意地实施打、砸、烧等暴力犯罪行为；我们强烈谴责那些激进分离势力越来越暴力化甚至带有恐怖倾向的活动；我们强烈谴责那些鼓吹'暴乱有理'、是非不分、黑白混淆甚至意图嫁祸于人的奇谈怪论。绝不会容忍极少数激进分离分子毁掉香港最宝贵的法治环境。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hzfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒：中国多家商业银行冻结朝鲜帐户</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）韩国《东亚日报》援引一位中国工商银行丹东分行的一位不愿意透露姓名的工作人员报道称，从去年12月开始，该行已经冻结了所有以朝鲜人姓名开户的银行帐号，停止了所有相关的储蓄及外汇流通的业务。</p>
-<p>
-这位工商银行的雇员向《东亚日报》表示："（银行）从来没有告诉我为什么要走这一步，但这好像和中朝关系陷入紧张有关。"</p>
-<p>
-路透社周一（2月22日）曾试图联系中国工商银行的一位官员，但并未成功。</p>
-<p>
-自从朝鲜于今年1月进行核爆试验，并于2月7日发射远程火箭后，华盛顿以及首尔政府就希望北京政府支持对朝鲜实施更加严格的制裁。对于平壤政府来说，北京是它的主要盟友。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19064977/19031779" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031779_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="朝鲜试射远程火箭后，中国也同意加大对朝鲜的制裁力度"></a>
-<p>朝鲜试射远程火箭后，中国也同意加大对朝鲜的制裁力度</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E7%BB%A7%E7%BB%AD%E7%BB%99%E5%B9%B3%E5%A3%A4%E5%BC%80%E5%87%BA%E8%8B%A6%E8%8D%AF%E6%96%B9/a-17109479" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京继续给平壤开出苦药方</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国商务部公布禁止对朝鲜出口可能被用于制造大规模杀伤武器的技术和物资，以显示其执行联合国决议、增加对平壤施压的决心。 (24.09.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AE%A3%E5%B8%83%E5%8A%A0%E5%A4%A7%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E5%8A%9B%E5%BA%A6/a-19059829" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国宣布加大制裁朝鲜力度</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>当地时间周四晚间，美国总统奥巴马签署了此前已经由国会通过的法案，正式加大对朝鲜政权的制裁力度。今年初以来，朝鲜先后进行了核武器爆炸试验以及弹道导弹试验。 (19.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%83%85%E6%8A%A5%E6%9C%BA%E6%9E%84%E7%A7%B0%E5%B9%B3%E5%A3%A4%E6%AD%A3%E5%9C%A8%E5%87%86%E5%A4%87%E9%92%88%E5%AF%B9%E9%9F%A9%E5%9B%BD%E7%9A%84%E8%A2%AD%E5%87%BB/a-19055291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">情报机构称平壤正在准备针对韩国的袭击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国国家情报院称朝鲜正在准备针对韩国的袭击。与此同时，一年一度的美韩联合军演即将以超出以往的规模强势登场。 (18.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%8E%8B%E6%AF%85%E8%A6%81%E8%AE%A9%E6%9C%9D%E9%B2%9C%E4%BB%98%E5%87%BA%E5%BF%85%E8%A6%81%E4%BB%A3%E4%BB%B7/a-19045912" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">王毅：要让朝鲜“付出必要代价”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在参加慕尼黑安全会议之余，中国外长王毅接受英媒采访表示，中国将支持联合国出台新决议制裁朝鲜，让其回到谈判桌。同时他还对美国在韩部署萨德反导系统的计划表示担忧。 (12.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>《东亚日报》在报道中还指出，朝鲜试射火箭后，中国东北地区的另外一家银行也冻结了朝鲜人的银行帐户。一位投资朝鲜采矿业的中国商人向该报透露了上述消息。</p>
-<p>
-<b>并非首次</b></p>
-<p>
-这不是中国的商业银行首次冻结朝鲜帐户。韩国《朝鲜日报》曾于2013年5月发表报道称，中国最大的外汇银行--中国银行以及中国四大国有银行之一的建设银行曾停止了与朝鲜银行的业务往来。中国官方当时还责令常驻丹东的3至4家朝鲜银行必须停业。此外，中国工商银行和农业银行也关闭了朝鲜银行的可疑帐户。相关报道称，有证据证明这些帐户与朝鲜核计划和导弹开发等行为有牵连。</p>
-<p>
-丹东是许多朝鲜族中国贸易商的聚集地。同时也集中了许多试图在朝鲜展开宗教活动的韩国及西方基督教传教士。</p>
-<p>
-鉴于朝鲜的核试验、人权状况和网络犯罪行为，美国总统奥巴马上周签署了一项加紧制裁朝鲜力度的法案。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
