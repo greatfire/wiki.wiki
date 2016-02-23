@@ -39,7 +39,7 @@
 </h2>
 <p>前港督彭定康说，香港的占领运动得到大学生的大力支持，相信特区政府显然是收到北京的指示，要在大学挑起事端，迫使大学就范。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_us_russia_syria" target="bbc-mirror">美俄宣布叙利亚停火协议将于27日生效</a>
 </h2>
