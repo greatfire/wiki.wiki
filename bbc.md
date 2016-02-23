@@ -123,13 +123,13 @@
 </h2>
 <p>周二（23日）的《独立报》和《金融时报》分别刊载了两篇有关中国太子党和电信设备巨头华为的文章。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160223_uk_air_pollution_death" target="bbc-mirror">英国空气污染每年造成四万人早亡</a>
 </h2>
 <p>英国健康部门的报告说，由于空气污染每年所造成的早亡人数大约为四万人。这包括来自室内的污染。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160223_fooc_is_afghanistan" target="bbc-mirror">记者来鸿：阿富汗IS成了“过街之鼠”？</a>
 </h2>
