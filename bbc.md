@@ -123,13 +123,13 @@
 </h2>
 <p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：华裔美国维权游行 一个必须的起点</a>
 </h2>
 <p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_clashes_charge" target="bbc-mirror">香港旺角冲突：黄台仰被起诉暴动罪</a>
 </h2>
