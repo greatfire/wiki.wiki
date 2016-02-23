@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I0GT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">800伊斯兰圣战者系从德国出境作战</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)联邦刑警总局一名发言人对德国《世界报》透露，今年初以来，从德国出境作战的极端伊斯兰主义者又呈小幅上升趋势。而在今年1月，刑警总局局长明希(Holger Münch)还曾说，出国圣战者人数正在逐渐减少；当时，刑警总局记录的数据是780人。</p>
+<p>
+对于德国内政部门而言，尤其危险的是那些在战乱地区积累了战斗经验后，重新又回到德国的极端伊斯兰分子。他们在战区接受了恐怖袭击手法的训练，而意识形态也变得更为极端。周二出版的《世界报》还报道，联邦刑警总局评估了677名极端伊斯兰主义者的履历，他们都曾在2015年6月前赶赴叙利亚以及伊拉克。评估结果显示，这670人中，大多是22岁~25岁的男性，超过六成都拥有德国国籍；大约有1/6的人是改变了信仰，皈依了伊斯兰教。数据还显示，2/3的出国圣战者之前已经有过犯罪记录；1/10的人在出国作战前，还在念中学。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19067261/18195478" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18195478_404,00.jpg" alt="Deutschland Terror Razzia gegen Islamisten in Berlin" title="2015年1月，柏林警方搜查极端伊斯兰主义者的住所"></a>
+<p>2015年1月，柏林警方搜查极端伊斯兰主义者的住所</p>
+</div> <p>
+除了重新回到德国，还有些出国圣战者在伊拉克或叙利亚当地战死。《世界报》援引德国安全机关的数据指出，从德国出境的极端伊斯兰武装分子中，战死者超过130人，其中一些人系因发动自杀式袭击而亡。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I0Gm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冲击英国渡轮  法国法院判决六名难民入狱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）1月23日，一场难民与活动人士举行的示威活动后，约150-300人前往法国加来（Calais）设有围栏的港口。在被警方带走前，约数十人得以登上一艘英国渡轮。六人被逮捕。</p>
+<p>
+受审的除一名叙利亚人、一名苏丹人、四名阿富汗人外，还有两名活动人士，后者各被处以300欧元罚款。由于六名难民已在监狱中被拘押1个月等候审理，宣判后他们立即获释。</p>
+<p>
+<b>清理"丛林"</b></p>
+<p>
+这一宣判于周一（2月23日）作出。周二晚当地时间19点，即是加来南部名为"丛林"的难民营被清理的最后期限。</p>
+<p>
+据加来地方政府信息，目前约有3700人生活在"丛林"难民营中。法国内政部长表示，清理工作将采取劝说方式进行，会尊重人的尊严。</p>
+<p>
+<b>批评</b></p>
+<p>
+清理"丛林"难民营的消息受到慈善组织以及知名人士的批评。许多难民来自内战和冲突国家叙利亚、伊拉克和阿富汗，还有一些难民来自非洲人权状况恶劣的国家。</p>
+<p>
+法国有关部门希望他们转移至附近有取暖设备的集装箱改建房中，或者该国其它地方的欢迎中心，并重新考虑想要抵达英吉利海峡对面英国的梦想。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I0Cb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国智库：中国在南中国海部署雷达设施</a>
 </h2>
 <p>
@@ -844,107 +891,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HzWY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨克森难民收容所疑被纵火 旁观者幸灾乐祸</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）萨克森包岑（Bautzen）的一座前酒店建筑2月20日至21日夜间失火，调查人员已经发现建筑物中有残留的易燃品。警方表示，最初调查显示这是一起故意纵火案。</p>
-<p>
-据警方的消息，有居民和旁观者对火灾表现出幸灾乐祸，一些人甚至阻碍消防人员灭火。警方逮捕了数名旁观者。3名19、20岁的当地青年因阻碍消防人员灭火被警方勒令离开，其中两名醉酒青年因拒绝离开被警方逮捕。</p>
-<p>
-萨克森州长提里希（Stanislaw Tillich)对包岑涉嫌纵火案和周四一辆难民大巴在该州克劳斯尼茨（Clausnitz)遭到袭击的事件予以强烈谴责。</p>
-<p>
-德国内政部长德梅齐埃（Thomas de Maizière）表示，在德国，每个人都可以表达自己的害怕和担心，也可以表达不同的政治见解，但是这些权利有不可越过的界限，萨克森发生的事显然已经越界。德国司法部长马斯也表示，那些对房屋失火，难民遭恐吓叫好的人令人作呕。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19064414/19060501" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19060501_404,00.jpg" alt="Deutschland Thomas de Maiziere im Bundestag" title="德国内政部长德梅齐埃"></a>
-<p>德国内政部长德梅齐埃</p>
-</div> 
-<p>
-<b>指定难民居住地以防出现贫民窟</b></p>
-<p>
-随着许多获得正式身份的难民进入德国大城市，政界担心会出现难民聚居的贫民窟。德国内政部长德梅齐埃希望通过暂时指定难民居住地的方式解决该问题。</p>
-<p>
-他在接受《星期日世界报》采访时表示，"我认为亟需给难民指定居住地，以减轻大城市形成贫民窟的风险。"据该报消息，内政部已就居留法中相应法规提出了建议。难民的地点分配将由德国各联邦州决定。</p>
-<p>
-德国社民党籍建筑部长芭芭拉·亨德里克斯（Barbara Hendricks）也对该报表示，"如果安排得当，在一定时间里指定难民居住地是有意义的补充手段。"</p>
-<p>
-德国政府融合专员艾丹·费茨奥乌茨（Aydan Özoguz）强调，为了避免所有难民都涌入城市，就业市场应该及时给那些被指定居住地的难民提供工作可能性。</p>
-<p>
-对于那些仍在办理难民申请的人，德国已经有指定其居住地的规定。</p>
-<p>
-乐然／王凡（德新社、美联社）</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HzV0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在世界母语日聊聊海外德语媒体</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）语言是一种文化资产，给人以方向，并形成意识形态特征，我们也通过语言来表达想法。目前世界上现存大约6000种语言，然而其中一半只有少数人使用、属于濒危状态。为此，联合国教科文组织在2000年将每年2月21日定为世界母语日，希望借此给予那些小语种、濒危语种更多关注。</p>
-<p>
-德语当然算不上是小语种。全世界有近1亿人讲德语，其中不少是在非德语国家：一些是前德国殖民地--例如纳米比亚；一些是则通过德国移民--例如智利或者美国，或者边境变化等。</p>
-<p>
-那么，作为一名德国人或者德国裔人，如何在远离老家的智利、美国、纳米比亚这些地方，保持自己的文化以及意识形态特征呢？其中一个重要途径就是德语报纸、广播和电视。</p>
-<p>
-下面我们就为您介绍5个有趣的海外德语媒体：</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19064318/19051459" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19051459_404,00.jpg" alt="Screenshot der Website radiogoethe.org"></a>
-
-</div> <p>
-1.旧金山的德国音乐电台：<a href="http://www.de.radiogoethe.org/">Radio Goethe</a></p>
-<p>
-在美国生活了20年的德国记者佩尔特纳（Arndt Peltner）制作了音乐节目Radio Goethe（"哥德广播"），该节目先是在旧金山的大学生电台播出，如今美国40多个电台都播送这档音乐节目。此外，在纳米比亚、东欧也能收听到该节目。</p>
-<p>
-2.智利的老牌德语报：<a href="http://www.condor.cl/ueber-den-condor">Condor</a></p>
-<p>
-Condor是智利第三古老的报纸，而且是德语报。该报建立于1938年，由25家德国移民社区报联合组成。智利曾经是德国殖民地，如今该国生活着50万德裔后代，然而其中只有4万人的母语是德语。Condor报纸将促进德语看作是自己的使命，每周的发行量为7000份。</p>
-<p>
-3.纳米比亚的德语新闻：<a href="http://www.hitradio.com.na/">Hitradio Namibia</a></p>
-<p>
-自2012年秋天起，Hitradio Namibia这个节目开始在纳米比亚播出，这是该国的第一个商业德语电台，包含本地与世界新闻，以及大量音乐--既有过去30多年的经典老歌，也有国际流行乐坛的新歌。该电台的两名创始人希望，能通过该电台促进该国下一代的成长。另外在世界其他地方，也可以在线收听该电台。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19064318/19051433" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19051433_404,00.jpg" alt="Screenshot der Website hiwwewiedriwwe.wordpress.com"></a>
-
-</div> <p>
-4.难懂的北美德语方言报：<a href="https://hiwwewiedriwwe.wordpress.com/">Hiwwe wie Driwwe</a></p>
-<p>
-如果你听不懂这个广播，那么你恐怕不属于这40万宾夕法尼亚的德国后裔。17世纪以来，来到宾州的德国移民一方面保持了很多古德语成分，另一方面对语言进行了改动与发挥。这种德语比较像是德国莱法州方言，为很多生活在美国印第安纳州、伊利诺伊州、宾夕法尼亚州、俄亥俄州以及加拿大的德国后裔所使用。这种"北美方言"也有自己的报纸--Hiwwe wie Driwwe，每年出两期。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19064318/19051447" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19051447_404,00.jpg" alt="Screenshot der Website inselradio.com"></a>
-
-</div> <p>
-5.西班牙海岛的德语广播：<a href="https://www.inselradio.com/">Mallorca 95,8</a></p>
-<p>
-有人将颇受德国人欢迎的西班牙马略卡岛戏称为"德国的新殖民地"，有大约3万德国人居住在这里，另外还有更多的德国人每年来这里度假数日、甚至数月。这个海岛德语广播（Mallorca 95,8）播送德语新闻，交给人们学习西班牙的小窍门，以及住房旅行等实用信息。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
