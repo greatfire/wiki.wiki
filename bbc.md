@@ -111,7 +111,7 @@
 </h2>
 <p>美国将在本周G20会议上敦促各国加大财政支出，以提振经济增长。预计全球增长、货币及汇率政策将成为此次会议的主要议题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160223_bhp_billiton_result" target="bbc-mirror">中国低迷拖累　必和必拓大亏56.7亿元</a>
 </h2>
