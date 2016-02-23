@@ -33,7 +33,7 @@
 </h2>
 <p>前港督彭定康说，香港的占领运动得到大学生的大力支持，相信特区政府显然是收到北京的指示，要在大学挑起事端，迫使大学就范。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160222_us_russia_syria" target="bbc-mirror">美俄宣布叙利亚停火协议将于27日生效</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：脱离欧盟将威胁英国经济和安全</a>
 </h2>
