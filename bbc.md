@@ -45,7 +45,7 @@
 </h2>
 <p>所谓的“伊斯兰国”原计划在阿富汗低调潜伏招兵买马，赢取民心打造根据地。但是一系列战术失误使它人气大跌，成为众矢之的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：美国华裔维权游行 一个必须的起点</a>
 </h2>
