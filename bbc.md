@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马表示，中国以国家补贴的产品倾销到美国市场，作为解决短期问题的方法，但美国政府已向中方表明，这种方式不会有效。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_taiwan_kmt_aboriginal" target="bbc-mirror">特写：台湾原住民会继续支持国民党吗？</a>
 </h2>
