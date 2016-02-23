@@ -99,7 +99,7 @@
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊（ Boris Johnson）说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_sun_taiwan" target="bbc-mirror">台湾观察：向“国父”孙中山鞠躬致敬的日子</a>
 </h2>
