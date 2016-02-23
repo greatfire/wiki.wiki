@@ -57,7 +57,7 @@
 </h2>
 <p>周二（23日）的《独立报》和《金融时报》分别刊载了两篇有关中国太子党和电信设备巨头华为的文章。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160223_uk_air_pollution_death" target="bbc-mirror">英国空气污染每年造成四万人早亡</a>
 </h2>
