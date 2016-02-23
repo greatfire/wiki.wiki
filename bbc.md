@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hong_kong_film_awards" target="bbc-mirror">香港电影金像奖中国转播叫停　台湾金马奖称未受影响</a>
+</h2>
+<p>已取得香港电影金像奖中国转播权的网络公司腾讯上周五（19日）表示放弃转播，据信是因预言香港黑色未来的独立电影《十年》入围最佳电影。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_south_china_sea_radar_us_china" target="bbc-mirror">美国智库：中国或在南沙华阳礁建雷达设施</a>
 </h2>
 <p>美国智库专家引述最新卫星照片说，中国可能正在南中国海争议岛礁华阳礁（Cuarteron Reef）建新雷达设施，此举将“极大改变”南沙势态。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_london_mayor_boris_johnson" target="bbc-mirror">谁是英国政治“怪咖”鲍里斯·约翰逊？</a>
 </h2>
 <p>英国将举行脱离欧盟公投，伦敦市长约翰逊（ Boris Johnson）说公投是“一生一次的机会，投下真能有所改变的一票”，表态支持英国脱离欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_sun_taiwan" target="bbc-mirror">台湾观察：向“国父”孙中山鞠躬致敬的日子</a>
-</h2>
-<p>台湾民进党立委提出修法，去除向“国父”孙中山致敬等规定，这被蓝营看成是“操弄族群”、“撕裂台湾”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
