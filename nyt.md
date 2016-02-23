@@ -56,7 +56,7 @@
 </h2>
 <p>天气越热，蚊子从孵化到成年的速度越快，病毒繁殖速度也会加快。全球变暖可能造成携带兹卡病毒的蚊子活动范围扩大，生命周期加快，促使疫情向美国等温带国家扩展。                Mario Tama/Getty Images                在巴西亚马孙盆地一块经过砍伐的区域，灌木的燃烧产生大量的烟。正在巴西流行的兹卡病毒主要通过蚊子传播。                                    Felipe Dana/Associated Press                    巴西大坎皮纳，一名神经科医生正在检查一名三个月大的婴儿，这名婴儿出生即...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151230/t30mrsix/" target="nyt-mirror">《老炮儿》，137分钟的松弛故事</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>多名抗议者来自本土民主前线，他们倡导香港优先的“本土主义”理念。在政治上他们也有长期野心，希望通过激进行动向政权施压并争取支持，最终追求独立。                An Rong Xu for The New York Times                “要是历史决定我们要对暴力负责，so be it，”本土民主阵线的梁天琦说。                                    Kin Cheung/Associated Press                    2月9日，抗议期间有人向警方扔砖头。                    香港——香...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

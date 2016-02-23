@@ -21,7 +21,7 @@
 </h2>
 <p>所谓的“伊斯兰国”原计划在阿富汗低调潜伏招兵买马，赢取民心打造根据地。但是一系列战术失误使它人气大跌，成为众矢之的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_clashes_charge" target="bbc-mirror">香港旺角冲突：黄台仰被起诉暴动罪</a>
 </h2>
