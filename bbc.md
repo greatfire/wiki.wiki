@@ -21,7 +21,7 @@
 </h2>
 <p>白宫称已再次向国会呈交新计划，希望能在奥巴马政府任期内关闭关塔那摩拘留营。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_tvb_chinese" target="bbc-mirror">再度敏感 香港电视普通话新闻配简体字幕</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>所谓的“伊斯兰国”原计划在阿富汗低调潜伏招兵买马，赢取民心打造根据地。但是一系列战术失误使它人气大跌，成为众矢之的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：美国华裔维权游行 一个必须的起点</a>
 </h2>
