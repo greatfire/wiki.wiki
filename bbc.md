@@ -33,7 +33,7 @@
 </h2>
 <p>香港教育局的咨询文件提出让学生学习简体字，又有电视台开始播放简体字幕，在香港惹来阵阵的非议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160223_press_uk" target="bbc-mirror">英媒：“太子党”的势力到底有多大？</a>
 </h2>
