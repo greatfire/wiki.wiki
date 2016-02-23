@@ -51,7 +51,7 @@
 </h2>
 <p>《金融时报》报道台湾国立故宫博物院南院试运营的消息。台湾此举堪称“博物馆外交”，旨在提升自身国际地位，</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_china_us_wangyi" target="bbc-mirror">中国外长王毅访美 “朝鲜与南海是重点”</a>
 </h2>
