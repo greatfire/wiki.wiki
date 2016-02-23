@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160223/cc23megabus/" target="nyt-mirror">高速路上，我们的长途巴士被火焰吞没（英文）</a>
+</h2>
+<p>那天，我第一次乘坐标榜“1美元”车票的廉价长途车Megabus。汽车在高速上突然起火。有惊无险之余，我意识到自己还不是最不幸的人。（中文网欢迎读者试译本文。）                Megabus.com                                                    Lucas Peterson                    Megabus在去往密尔沃基的路上起火。                    摘要：我的第一次Megabus旅行就遭遇意外。在高速上，我们的巴士突然起火，有惊无险之余，我意识到自己并不是最不幸的一个。Megabus...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
 </h2>
 <p>香港机动车牌照拍卖价创新高，一张包含数字28的车牌1810万港元成交。28在粤语中发音接近“易发”。包含吉利数字的车牌颇有升值空间，而且股市越差，升值越高。                Paul Hilton/European Pressphoto Agency                香港湾仔的来往车辆。对吉利车牌的需求，将此类牌照的价格推上新高。                香港——周日，香港的一张机动车牌照以1810万港元的拍卖价格成交，创下香港车牌价新高。该牌照仅包含数字28，在粤语中的发音接近“易发”。车牌新主人的身份一时还不清楚。据香港媒体《东方日报》(Oriental ...</p>
@@ -50,7 +56,7 @@
 </h2>
 <p>天气越热，蚊子从孵化到成年的速度越快，病毒繁殖速度也会加快。全球变暖可能造成携带兹卡病毒的蚊子活动范围扩大，生命周期加快，促使疫情向美国等温带国家扩展。                Mario Tama/Getty Images                在巴西亚马孙盆地一块经过砍伐的区域，灌木的燃烧产生大量的烟。正在巴西流行的兹卡病毒主要通过蚊子传播。                                    Felipe Dana/Associated Press                    巴西大坎皮纳，一名神经科医生正在检查一名三个月大的婴儿，这名婴儿出生即...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160223/c23apple/" target="nyt-mirror">苹果死守隐私底线，关键点在中国？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/cc22techfix/" target="nyt-mirror">赶走恶俗网络广告的免费插件（英文）</a>
 </h2>
 <p>广告商把追踪器安插在顾客浏览的网页上已不再是新鲜事。应对各种千奇百怪又令人尴尬的恼人广告，时报测评了四款免费的浏览器拦截插件。（中文网欢迎读者试译本文。）                Minh Uong/The New York Times                                摘要：广告商把追踪器安插在顾客浏览的网页上已经不再是新鲜事。追踪器锁定顾客的偏好，使他们在浏览网页或观看视频时，弹出来的广告具有令人尴尬的指向性。一些插件可以对广告进行拦截，比如Ghostery、Disconnect、RedMorph、Privacy Badger。《纽约时报》对它们进行了测评...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160222/c22chinajobs/" target="nyt-mirror">中国国安局校园招聘：通少数民族语言者受欢迎</a>
-</h2>
-<p>华东师大网站上出现了一则上海国家安全局招聘应届毕业生的启事。招聘条件除了会外语和计算机之外，还包括通晓维语、藏语等少数民族语言，以及吴、粤等方言。                Johannes Eisele/Agence France-Presse — Getty Images                今年1月，上海一景。上海市国家安全局招聘具备计算机技能和掌握少数民族语言的大学毕业生。                                                        上海市国家安全局的招聘启事。                    北京——春节假期后，中...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
