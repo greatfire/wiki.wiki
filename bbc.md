@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_guantanamo_obama_closure" target="bbc-mirror">奥巴马再次试图关闭关塔那摩拘留营</a>
+</h2>
+<p>白宫称已再次向国会呈交新计划，希望能在奥巴马政府任期内关闭关塔那摩拘留营。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_tvb_chinese" target="bbc-mirror">再度敏感 香港电视普通话新闻配简体字幕</a>
 </h2>
 <p>香港老牌电视台TVB推出普通话节目为主的频道并配以简体字幕，引来诸多不满与批评。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>柬埔寨东北部的官员说，他们为了迎接泰国诗琳通公主的到来特意花费了4万美元修建了一座厕所。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160223_hkreview_chinese_characters" target="bbc-mirror">香港观察：繁简汉字再起争议</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>英国健康部门的报告说，由于空气污染每年所造成的早亡人数大约为四万人。这包括来自室内的污染。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160223_fooc_is_afghanistan" target="bbc-mirror">记者来鸿：阿富汗IS成了“过街之鼠”？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hong_kong_film_awards" target="bbc-mirror">香港电影金像奖中国转播叫停　台湾金马奖称未受影响</a>
 </h2>
 <p>已取得香港电影金像奖中国转播权的网络公司腾讯上周五（19日）表示放弃转播，据信是因预言香港黑色未来的独立电影《十年》入围最佳电影。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hong_kong_film_awards" target="bbc-mirror">香港电影金像奖中国转播叫停　</a>
-</h2>
-<p>因敏感题材电影《十年》入围最佳影片评选，已取得香港电影金像奖中国转播权的网络公司腾讯表示放弃转播权。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
