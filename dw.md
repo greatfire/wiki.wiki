@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I0Cb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国智库：中国在南中国海部署雷达设施</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）华盛顿战略与国际问题研究中心（CSIS）"亚洲海事透明计划"周一（2月22日）报道称，中国可能在南中国海争议岛礁部署了雷达设施。</p>
+<p>
+这一结论是基于今年1月、2月的卫星图片。图片显示，华阳礁（Cuarteron Reef）上的设施修建几近完成，这个人工岛屿目前的面积达到大约52英亩（21.5万平方米）。</p>
+<p>
+"在岛礁北部，可能安装了两座雷达塔，在岛礁南部，一些65英尺的杆子被矗立起来。"报告表示，这些杆子可能是高频雷达的天线杆，而安装该雷达设施将大大加强中国对南海南部地面和空中的监控能力。</p>
+<p>
+"亚洲海事透明计划"报告同时表示，图片显示，中国似乎已经在岛礁北部修建了一个（地下）掩体、一个灯塔、一个直升机停机坪、通信设备和一个装载着起重机的码头。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19067021/19056565" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19056565_404,00.jpg" alt="Satellitenbild Woody Island " title="永兴岛的卫星图片"></a>
+<p>永兴岛的卫星图片</p>
+</div> <p>
+<b>中美外长周二会面</b></p>
+<p>
+上周，中国间接证实了在位于帕拉塞尔群岛（中称西沙群岛）的永兴岛部署"武器"，表示"有权在本国领土上部署防御设施"。</p>
+<p>
+周二（2月23日），中国外长王毅将前往华盛顿与美国外长克里会面，南海问题预计将是会谈内容之一。</p>
+<p>
+克里上周对媒体表示，每天都有证据显示，中国在南海的军事化正在加强，这非常引人担忧。美国总统奥巴马也在上周呼吁拿出缓解该地区紧张的"具体步骤"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I0C9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密再爆猛料 默克尔与潘基文对话被监听</a>
 </h2>
 <p>
@@ -921,57 +955,6 @@ rechts
 社论认为，"中国在南海肆无忌惮，主因之一是欧巴马（中国大陆译：奥巴马）政府的失策"，它在面对美国军方要求采取必要行动以威吓时，仍寄望透过喊话与对话加以劝阻。"高喊亚洲再平衡的美国，尚未拿出足以支撑口号的有力行动"。</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HzMu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杰布·布什退出 希拉里、特朗普再下一城</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对于2016年美国总统大选而言，这个周六 （2月20日）是关键的一天。</p>
-<p>
-这一天，亿万富豪、电视名人特朗普（Donald Trump）在南卡罗来纳州总统初选中轻松获胜，巩固了他在共和党候选人中的领先地位，增加了他赢得共和党总统候选人提名的可能。</p>
-<p>
-在支持者的一片欢呼声中，特朗普发表胜利演说称赞其家人，同时抨击了美国现行政策、将一切归咎于总统奥巴马，并称奥巴马为"政治黑客"。</p>
-<p>
-与此同时，特朗普也向其竞争对手、同为共和党总统候选人的克鲁兹（Ted Cruz）、鲁比奥（Marco Rubio）等人喊话，称选战是"艰苦的、讨厌的、刻薄的、恶毒的"，但同时"也是美丽的"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19063816/19063426" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19063426_404,00.jpg" alt="USA Vorwahlen Republikaner Ausstieg Jeb Bush"></a>
-
-</div> <p>
-<b>杰布·布什退出</b></p>
-<p>
-不过关注焦点不仅集中在特朗普一人身上。观察人士正仔细观察克鲁兹与鲁比奥，两人在激烈争夺共和党内第二名的位置。</p>
-<p>
-"今晚之后，这将成为一个三人竞赛，而我们将赢得这个提名"，鲁比奥在得知投票结果后说。他在初选第三轮中小胜克鲁兹。</p>
-<p>
-与此同时，前佛罗里达州州长杰布·布什（有"小小布什"之称）宣布退出这次美国大选。他在大选初期曾受到极大关注，然而近来支持率下降，在民调中的表现也远不如特朗普与克鲁兹。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19063816/19063393" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19063393_404,00.jpg" alt="USA Vorwahl Demokraten in Nevada - Sieg Hillary Clinton"></a>
-
-</div> <p>
-<b>希拉里拿下内华达州</b></p>
-<p>
-在内华达州，前美国国务卿希拉里·克林顿以微弱的优势战胜了桑德斯（Bernie Sanders），尽管此前有预测认为这位佛蒙特州参议员有可能在该州取胜。</p>
-<p>
-"一些人可能对我们抱有疑虑，然而我们从未质疑彼此"，她对取胜后对支持者们说。"这个（结果）是给你们的。"</p>
-<p>
-对于正面临来自桑德斯严峻挑战的希拉里而言，内华达州的胜利非常关键。在投票前，其选战队伍特别前往拉斯维加斯、与拉美裔的选民见面。对于希拉里而言，拉美裔选民是其重要的群众基础。</p>
-<p>
-与此同时，桑德斯则重申了其选战承诺，继续为在民主党全国代表大会（Democratic National Convention）上获得提名而努力。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
