@@ -21,7 +21,7 @@
 </h2>
 <p>英国将就是否脱离欧盟举行全民公投。是走是留，英国商界也介入其中，毕竟事关真金白银。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_cambodia_royal_toilet" target="bbc-mirror">柬埔寨为迎接泰国公主访问打造豪华厕所</a>
 </h2>
