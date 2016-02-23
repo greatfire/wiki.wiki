@@ -21,7 +21,7 @@
 </h2>
 <p>柬埔寨东北部的官员说，他们为了迎接泰国诗琳通公主的到来特意花费了4万美元修建了一座厕所。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160223_hkreview_chinese_characters" target="bbc-mirror">香港观察：繁简汉字再起争议</a>
 </h2>
@@ -39,11 +39,17 @@
 </h2>
 <p>英国健康部门的报告说，由于空气污染每年所造成的早亡人数大约为四万人。这包括来自室内的污染。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160223_fooc_is_afghanistan" target="bbc-mirror">记者来鸿：阿富汗IS成了“过街之鼠”？</a>
 </h2>
 <p>所谓的“伊斯兰国”原计划在阿富汗低调潜伏招兵买马，赢取民心打造根据地。但是一系列战术失误使它人气大跌，成为众矢之的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_us_chinese_protest_for_perter-liang" target="bbc-mirror">观点：美国华裔维权游行 一个必须的起点</a>
+</h2>
+<p>美国华裔为声援纽约警员梁彼得发起大规模的游行，虽缺乏政治经验，却或许是改变华裔长期在政治上被动、低活跃度和影响力有限的一个起点。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>南太平洋英联邦岛国斐济上周末遭受最强热带气旋吹袭，死亡人数现已升至29人，当地官员警告灾后清理工作可能费时数月。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_hk_china_patten" target="bbc-mirror">彭定康：北京占中后指示港府在大学挑事端</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160222_uk_eu_cameron_commons" target="bbc-mirror">卡梅伦：英国脱离欧盟就会“跳入黑暗”</a>
 </h2>
 <p>英国首相卡梅伦向议会提出欧洲联盟的改革方案，希望为他主张让英国继续留在欧盟的努力争取支持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160222_press_review" target="bbc-mirror">英媒：故宫南院试运营 台湾开展博物馆外交</a>
-</h2>
-<p>《金融时报》报道台湾国立故宫博物院南院试运营的消息。台湾此举堪称“博物馆外交”，旨在提升自身国际地位，</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
