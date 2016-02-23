@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160223_coc_china_residential" target="bbc-mirror">大家谈中国：围墙、封闭式小区与房价</a>
+</h2>
+<p>“原则上不再建设封闭住宅小区”，当局的有关意见一出台，引来网友们的种种议论。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160223_eu_britain_businesses_open_letter" target="bbc-mirror">脱欧还是留欧？英国商界发声</a>
 </h2>
 <p>英国将就是否脱离欧盟举行全民公投。是走是留，英国商界也介入其中，毕竟事关真金白银。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>香港教育局的咨询文件提出让学生学习简体字，又有电视台开始播放简体字幕，在香港惹来阵阵的非议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160223_taipei_upsidedownhouse" target="bbc-mirror">与游客一起参观台北颠倒屋</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_us_china_economy_obama" target="bbc-mirror">奥巴马：中国认同出口带动增长难持久</a>
 </h2>
 <p>美国总统奥巴马表示，中国以国家补贴的产品倾销到美国市场，作为解决短期问题的方法，但美国政府已向中方表明，这种方式不会有效。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160222_taiwan_kmt_aboriginal" target="bbc-mirror">特写：台湾原住民会继续支持国民党吗？</a>
-</h2>
-<p>台湾原住民向来被视为国民党的铁票仓，今年一月的选举结果也不例外，但他们未来的政党取向及政治参与是否会出现改变呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
