@@ -21,7 +21,13 @@
 </h2>
 <p>针对台湾台北高等法院裁决一名日籍男子二二八事件受难应予赔偿，台湾内政部说，赔偿的法案并不适用于外国人。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生被诉产品致癌判赔受害人7200万美元</a>
+</h2>
+<p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200美元损失</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国驻韩国大使邱国洪有关两国关系会因“萨德”问题而瞬间被破坏的言论引起不满，中国外交部发言人为此打圆场，怀疑媒体引述他讲话的准确性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_bbc_topgear_clarkson" target="bbc-mirror">BBC前汽车主持克拉克森向制作人道歉</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国食品行业使用抗生素的现象非常普遍， 导致80%学童的身体中都被检测中抗生素。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_didcot_power_station" target="bbc-mirror">英国一废弃电厂拆除时坍塌 一死三失踪</a>
 </h2>
@@ -105,13 +111,13 @@
 </h2>
 <p>这架隶属尼泊尔塔拉航空公司的客机上共有23人，包括两个儿童和一名香港女性。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160224_hongkong_budget" target="bbc-mirror">香港预算案提旺角冲突　警告经济环境严峻</a>
 </h2>
 <p>香港财政司司长曾俊华在财政预算案演说中提到春节旺角冲突，称社会矛盾尖锐增加经济不稳定因素。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染寨卡病毒病例</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_china_north_korea_sanctions" target="bbc-mirror">中美外长会晤：加强对朝鲜制裁草案取得进展</a>
 </h2>
 <p>在中国外长王毅访美期间，中美双方在对朝鲜实施更严格制裁的联合国决议草案上取得进展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_south_china_sea_china_warplanes_us" target="bbc-mirror">美国官员：中国在西沙永兴岛部署战机</a>
-</h2>
-<p>美国官员表示，中国已在南中国海西沙群岛永兴岛上部署战斗机。不久前，中国已在永兴岛上部署地对空导弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

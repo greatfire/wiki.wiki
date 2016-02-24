@@ -17,6 +17,182 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I18E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆除夕夜事件：三名涉案者被判缓刑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）科隆地方法院认定一名23岁的摩洛哥男子在新年夜当晚犯下偷盗罪和持有毒品罪，并因此判处其六个月缓刑，并罚款100欧元。</p>
+<p>
+法院对另外一起案件也作出裁决。22岁的被告与一名18岁共犯承认他们在除夕夜偷了一个印度人的手提包，包内装有照相机。</p>
+<p>
+科隆地方法院判处22岁男子三个月缓刑，他是一名来自突尼斯的避难申请者。另外一名18岁男子来自摩洛哥。此人还承认了另外三起偷盗案：去年在多特蒙德和在德国高铁埃森-波鸿段的ICE列车上曾经有过偷窃行为。按照青少年刑法，他被判处两年缓刑。</p>
+<p>
+被判处其六个月缓刑的23岁摩洛哥男子身份也是避难申请者。他在2015年12月31日晚23点后试图偷窃一名20岁女性的手机。此外，他在案发现场被抓获时身上还携带0.1克的毒品安非他命。此人在庭前承认罪行，并表示悔意。</p>
+<p>
+20岁的受害人作为证人出庭。按照她的陈述，事发当时她正与一些朋友在科隆大教堂迎接新年到来。当她拿出手机拍摄科隆大教堂时，作案人从身后抢夺手机，并试图逃逸。受害人紧追不舍，并最终将其抓获。此后，作案人将这部价值350欧元的手机交还给她。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18966016">
+<div class="mediaItem" data-media-id="18966016">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160107_001_koeln_01v_sd"><input type="hidden" name="file_duration" value="156"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="科隆性骚扰事件之后"><input type="hidden" name="media_id" value="18966016"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2016/bchi160107_001_koeln_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:36</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>科隆性骚扰事件之后</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18966016">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HZvU%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E+http%3A%2F%2Fdw.com%2Fp%2F1HZvU%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Tumblr-sharing&name=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Weibo-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Renren-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Kaixin-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Digg-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1HZvU</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>科隆性骚扰事件之后</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>该名女性还表示，她在火车站前广场遭到触摸骚扰。但由于现场人数太多，她无法指认作案者是谁。而被控男子则通过其律师否认曾参与任何性侵行为。</p>
+<p>
+在犯案之前，被告生活在德国西部城市明斯特附近的一处难民临时住宿场所。今年1月1日开始，该男子因为涉案而被遭拘留。判决公布后，其拘禁期也宣告结束。不过本案判决结果对于作案者的避难权益会产生怎样的影响，目前仍是未知之数。</p>
+<p>
+2015年12月31日晚间，大量年轻男子在科隆火车站附近主要针对年轻女子进行偷盗或性侵。据称，作案者主要是来自北非和阿拉伯的移民群体。迄今为止科隆检方已经得到约1100份报案，并对数十名嫌疑人展开了调查。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I1IZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：军火商的"福地"--亚洲</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"中国在有主权争议的南中国海海域部署导弹，美国总统奥巴马誓言与东南亚国家推进共同愿景，在此之际，军火工业迎来了繁荣期。"《法兰克福汇报》本周三（2月24日）发表的文章开篇这样写到。作者写道，在新加坡航展这个实际上更像一个武器军备展会的活动上，负责军购的将士军官们从未像这次一样如此积极地争相掏腰包、下订单："因为气氛紧张，亚洲成了军火工业的福地。"</p>
+<p>
+文章接着列举出数据："本世纪末，亚太地区的国防总开支将达到逾5000亿美元。去年的开支达到4350亿美元，根据简氏防务（IHS Jane's)估计，到2020年军费开支将达到约5330亿美元。如此，亚洲军费支出将占全球军备总支出的三分之一。就在2010年，这个全球军队最多的地区，军备采购开支还仅占全球武器采购总开支的五分之一。"</p>
+<p>
+标题为"中国咄咄逼人推动亚洲各国军备投资"（Chinas Aggressivität treibt Asiens Hochrüstung）的文章指出，南中国海和东中国海的紧张气氛不断加剧。中国依然将是亚洲地区最大的军备买家。
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97%E5%A2%9E%E9%95%BF%E4%BC%B0%E8%AE%A1%E4%BB%8D%E5%B0%86%E8%BE%BE%E4%B8%A4%E4%BD%8D%E6%95%B0/a-19051239">近几年中国军费开支增长惊人</a>，从2010年的1340亿美元上升到去年的1910亿美元。分析人士估计，到2020年中国将出资2550亿美元购买武器。文章说："与这些数字相比，看起来中国的竞争对手日本去年490亿美元的军费规模并不大。东亚地区排在第三名的是韩国，去年韩国的军费开支为350亿美元。相比之下，简氏防务的数据显示，德国去年的军费支出为近440亿美元。"</p>
+<p>
+尤其是在海上的积极行动让中国的邻国继续加大军备投资："在东南亚地区，中国的对手菲律宾、越南和印尼的军费投资增长的最快。"</p>
+<p>
+作者把目光投向南亚，指出，虽然一些国家并不富裕，但是依旧大笔购买军备："自2010至2015年，印度一直保持着世界最大武器进口国这个头衔。其原因在于，印度没有能力建成至少会给印度创造工作岗位得大规模本土军火工业。印度的主要武器供应商来自俄罗斯、法国、美国和以色列。印度的一些邻国，比如巴基斯坦、孟加拉和缅甸，作出了另外一种选择，他们愿意从中国进口。这几个国家都是中国武器的主要买家。而中国自己则与它的竞争伙伴印度相同，愿意从俄罗斯进口武器。中国进口的武器中，59%都来自俄罗斯，这与西方对俄罗斯的制裁不无关系。"</p>
+<p>
+心动不如行动</p>
+<p>
+中国的产能过剩依旧是德语媒体关注的话题。德国《商报》特邀评论员Jörg Wuttke认为，只有采取果断的措施，北京才能缓解这个问题。文章写到，多年以来北京一直推迟缓解效率低下的国企改革产能过剩的改革。但是这个严重的问题现在不能再避而不谈："北京必须有所行动。在习近平和李克强领导下的新政府是否能够政治胆量，这次彻底地解决这个问题呢？"</p>
+<p>
+标题为"旷日持久的危机"（Die verschleppte Krise）写道，早在2009年，中国政府就宣布了计划并且展开了行动。然而收效甚微。欧洲企业提出的建议被锁在抽屉里。产能过剩的情况愈发严重。而今中国政府推出了 "供给侧结构性改革"但是现在依然是纸上谈兵，还是真的会落实到具体行动之上呢？"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19071235/18894926" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18894926_401,00.jpg" alt="China Stahlwerk in Beijing" title="欧盟商会为缓解产能过剩出招"></a>
+<p>欧盟商会为缓解产能过剩出招</p>
+</div>
+<p>文章指出，在欧盟商会眼里，造成严重产能过剩问题的主要原因在于地方保护主义、中央政府监管不力等等。另外还有北京政府的过度干预。作者Jörg Wuttke提到，上个世纪90年代曾经出现过类似的情况："当时的中国总理朱镕基大规模地关闭公司，通过加入WTO打开了封闭的市场 ，为中国未来十年的两位数经济增长铺平了道路。习近平领导下的现政府看起来也相当的有抱负。2013年末的三中全会发布了涵盖广泛的改革方案，不过欧盟商会认为，改革方案却面对特殊利益集团的阻力。"</p>
+<p>
+作者再次提出问题："现在要怎么办呢？欧洲商会的报告提供了包括限制给国有银行和国有企业贷款等30条建议。……现在还为时不晚。减少产能过剩的过程是痛苦的，但是长期来看，会让中国受益。如果北京这次的努力再不成功，经济增长下落会更加严重，而在欧洲地区，贸易保护主义的情绪将会增长。"<br><br><br></p>
+<p>
+[摘编自其它媒体，不代表德国之声观点]</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I1A7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：小区围墙这块遮羞布</a>
 </h2>
 <p>
@@ -88,7 +264,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I18N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美利坚绝望共和国</a>
 </h2>
@@ -715,100 +891,6 @@ rechts
 (德国之声中文网)德意志交易所（Deutsche Börse）与英国证交所周二发布声明称，双方正在检视合并的可能性，相应的谈判已经开始。如果双方能够达成一致，两国证交所的股东会将目前手中持有的股份转换为新交易所的股份。</p>
 <p>
 过去数年中，德意志交易所已经尝试合并多个外国证交所，其中包括纽约证交所(NYSE)、以及后来被纽交所收入旗下的泛欧证交所，但都无果而终。而对伦敦证交所(LSE)，德交所十多年前也已经发起过一次并购尝试。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I07o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄就叙停火达成协议 阿萨德定新选举日期</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上次叙利亚的议会选举是2012年，根据叙利亚宪法，议会每四年举行一次选举。据叙利亚官方的阿拉伯通讯社（Sana）报道，在阿萨德发布的政令中，也包含对不同省份的议会席位分配。</p>
-<p>
-事实上，按照达成的针对叙利亚的国际协议，应该先在美国斡旋下在瑞士日内瓦进行、完成有关政治议程的协商，建立一个过渡政府，着手制订新宪法，然后再开始新议会选举。</p>
-<p>
-<strong>美俄就周六停火达成一致</strong></p>
-<p>
-华盛顿和莫斯科外交部周一分别证实，美、俄两国就叙利亚于周六（2月27日）实现停火的条件达成一致。此停火不适用于针对在叙利亚境内活动的恐怖组织的武装行动，比如"伊斯兰国"（IS）和基地组织的分支机构"努斯拉阵线"（Nusra-Front）等。美国和俄罗斯将继续对这些恐怖主义武装实施军事打击。</p>
-<p>
-据阿拉伯通讯社报道，叙利亚总统阿萨德周二（2月23日）接受了停火协议。此前美国媒体报道称，叙利亚总统阿萨德和反对派力量必须在周五之前接受相关的停火条件。</p>
-<p>
-目前叙利亚反对派力量表示，其接受停火协议是有前提的，需要有国际保证，俄罗斯和伊朗军队尊重停火协议。同时，反对派也要求停止围攻、炮击等人道主义措施的落实。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19066724/19065401" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19065401_404,00.jpg" alt="Syrien Hasaka Demokratische Kräfte Syriens Kämpfer "></a>
-
-</div> <p>
-叙利亚总统阿萨德此前在接受西班牙《国家报》（El Pais）采访时已经表示同意停火。但他提出的条件是，"恐怖分子"不能利用停火的机会趁机坐大，而且反叛武装不能再继续从国外获取支援。叙利亚政府将一切反对自己的武装全部视为"恐怖分子"。</p>
-<p>
-<b>奥巴马和普京通电话</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19066724/19047859" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19047859_404,00.jpg" alt="Türkei Wladimir Putin und Barack Obama in Antalya" title="普京和奥巴马就叙利亚停火达成一致（资料照片）"></a>
-<p>普京和奥巴马就叙利亚停火达成一致（资料照片）</p>
-</div>
-<p>据路透社报道，美俄两国总统周一已经通电话就新的停火建议进行了讨论。奥巴马在通话之后表示，由两国共同推进的新停火倡议是一次必须好好利用的机会。普京则称这一停火计划是"终止流血冲突的真正一步"。</p>
-<p>
-此前，俄罗斯和美国在一份共同声明中表示，计划促成叙利亚冲突各方从本周六起停火。其实按照各国在慕尼黑安全会议期间达成的结果，停火原本在上周五就应该达成的。</p>
-<p>
-<b>潘基文：盼望已久的希望星火</b></p>
-<p>
-联合国秘书长潘基文对停火协议的达成表示欢迎。如果各方都能够遵守承诺，这将是"向前迈出的重要一步"，他在纽约表示。为了重启以和平为目标的政治谈判，停火是必要前提。此外，这也是"叙利亚民众盼望已久的希望星火，也许在冲突战乱持续五年之后，他们的灾难痛苦终于有望终结了"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I0Mq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿边境 希腊警方清场</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)对于想通过爱琴海、希腊、巴尔干前往西欧的难民而言，希腊与马其顿之间的依多美尼(Idomene)边境口岸是一个瓶颈。马其顿当局从上周末起只允许叙利亚以及伊拉克难民过境，而数百名阿富汗难民则试图冲击该口岸。最终，马其顿当局决定彻底关闭该处边境。</p>
-<p>
-依多美尼边境口岸积压了大约5000名难民。周二早间，希腊警方开始进行清场。警方封锁了所有前往边境积压难民的道路，阻止记者以及援助组织人员入内。只有联合国难民署的工作人员获准通行。德国《明镜周刊》记者在前方报道指出，很明显，希腊警方不希望任何人看到清场的景象。</p>
-<p>
-而依多美尼市长索欧普里(Xanthoula Soupli)则简短地通过电视台表示："清场行动已经开始。"</p>
-<p>
-目前，已经有若干巴士从清场地点驶出，前往大约80公里以南的萨洛尼卡市，当地有一家新建的难民营，该处的救助组织已经得到了通知准备迎接难民。</p>
-<div class="picBox	medium
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,19020538_4,00.png" alt="Infografik Flüchtlingsroute und Grenzkontrollen im Schengen-Raum Englisch" title="欧洲的难民迁徙路线"><p>欧洲的难民迁徙路线</p>
-</div> <p>
-<b>斯洛文尼亚调动军队守卫边境</b></p>
-<p>
-而在巴尔干半岛的另一端，斯洛文尼亚则开始调用军队来守备与克罗地亚的边境。斯洛文尼亚议会周二凌晨宣布，议会以高票通过相关提案。军队将协助边防警察共同管制这条670公里长的边境。</p>
-<p>
-在议会表决前，斯洛文尼亚总理采拉尔(Miro Cerar)对媒体透露，军队执行边防任务，暂时为期3个月；军队将和边防警察一起守卫边境、引导难民前往登记站。</p>
-<p>
-根据议会通过的法案，军队还被授权临时拘捕难民；在必要时，甚至还能够动用武力"保护国民的安全"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19067656/19051349" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19051349_404,00.png" alt="Infografik Balkanroute und die Alternative Routen Englisch" title="点击查看大图：巴尔干半岛上的难民迁徙路线"></a>
-<p>点击查看大图：巴尔干半岛上的难民迁徙路线</p>
-</div> <p>
-<b>奥地利限制难民之连锁反应</b></p>
-<p>
-斯洛文尼亚此举也是对其北方邻国
-<a href="http://dw.com/zh/%E8%AE%BE%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90-%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%8C%A8%E6%89%B9/a-19059482">奥地利限制难民入境人数</a>所作出的反应。奥地利自上周五起限制每天入境难民数量为3200人，而每天受理的避难申请数量则限制为80件。</p>
-<p>
-匈牙利在去年10月便关闭了与克罗地亚的边境。自此之后，难民主要是从克罗地亚经斯洛文尼亚前往奥地利，并进一步前往西欧及北欧国家。10月至今，途径斯洛文尼亚的难民已经有47.4万人。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
