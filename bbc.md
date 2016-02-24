@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200美元损失</a>
+</h2>
+<p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_online_gay_drama_china" target="bbc-mirror">中国走红同性恋题材网络剧被迫下架</a>
+</h2>
+<p>中国监管当局再次表现出对同性恋题材的不满，一部春节期间走红的同性恋题材网络剧被迫下线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
 </h2>
 <p>中国驻韩国大使邱国洪有关两国关系会因“萨德”问题而瞬间被破坏的言论引起不满，中国外交部发言人为此打圆场，怀疑媒体引述他讲话的准确性。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_trump_and_uk" target="bbc-mirror">美国大选：特朗普与英国究竟是敌是友？</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>内地来港求学的学生，身分总是尴尬。即使港大校园里一天一天开着罢课大会，他们也只会在上课路上驻足观看片刻。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/02/160224_china_watch_residence_closure_open" target="bbc-mirror">透视中国：比较英国看中国的封闭小区</a>
 </h2>
 <p>中国决定逐步打开封闭的住宅小区和单位大院建设街区打通道路，招致许多人反对。比较英国的情况，更显出单位大院和封闭小区的中国特色。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_gch_6_banned_books" target="bbc-mirror">广角镜：自由世界的六大类“禁书”</a>
-</h2>
-<p>从露骨性描述到杀人凶手自传，BBC中文网带您一览世界六大类经典“禁书”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_belgium_france_migrants" target="bbc-mirror">防移民潮 比利时和法国之间设边界检查</a>
-</h2>
-<p>比利时宣布，将在该国与法国之间设立边界控制，以防移民潮流入。比利时内政部长说，当局将在比法边界部署多达290名警察。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
