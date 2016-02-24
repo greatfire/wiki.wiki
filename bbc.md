@@ -39,7 +39,7 @@
 </h2>
 <p>比利时宣布，将在该国与法国之间设立边界控制，以防移民潮流入。比利时内政部长说，当局将在比法边界部署多达290名警察。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">美太平洋司令：中国南海部署改变军事环境</a>
 </h2>
