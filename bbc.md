@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_bbc_topgear_clarkson" target="bbc-mirror">BBC前汽车主持克拉克森向制作人道歉</a>
+</h2>
+<p>BBC的《疯狂汽车秀》（Top Gear）节目前主持人杰里米•克拉克森在就种族歧视和攻击伤人案赔偿10万英镑后，向该节目制作人道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160224_vd_eu_sausage" target="bbc-mirror">视频：从普通香肠看作为欧盟成员的利弊</a>
+</h2>
+<p>在英国就欧盟公投前的宣传中，选民将被告知欧盟如何影响他们的日常生活。BBC记者以小见大，通过普通的英国香肠探讨了欧盟成员资格带来的利弊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_uk_eu_gove" target="bbc-mirror">英国司法大臣就英欧关系问题挑战首相</a>
 </h2>
 <p>英国司法大臣戈夫质疑卡梅伦首相有关英国和欧盟关系谈判结果的法律约束性。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">太平洋美军司令：中国南海部署改变军事环境</a>
 </h2>
 <p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">美舰队司令：中国南海部署“改变军事环境”</a>
-</h2>
-<p>在中国外长王毅访美同时，美太平洋舰队司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_guantanamo_obama_closure" target="bbc-mirror">奥巴马再次试图关闭关塔那摩拘留营</a>
-</h2>
-<p>白宫称已再次向国会呈交新计划，希望能在奥巴马政府任期内关闭关塔那摩拘留营。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
