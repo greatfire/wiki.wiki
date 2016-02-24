@@ -87,7 +87,7 @@
 </h2>
 <p>BBC的《疯狂汽车秀》（Top Gear）节目前主持人杰里米•克拉克森在就种族歧视和攻击伤人案赔偿10万英镑后，向该节目制作人道歉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160224_vd_eu_sausage" target="bbc-mirror">视频：从普通香肠看作为欧盟成员的利弊</a>
 </h2>
