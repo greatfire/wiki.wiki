@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I196?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">125名阿富汗难民离德返乡</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 国际移民组织（IOM）调派的包机准时抵达阿富汗首都喀布尔。据德国联邦内政部公布的消息，125名申请庇护被拒绝的阿富汗难民决定自愿离开德国。联邦内政部长德迈齐埃（ Thomas de Maizière）表示："在必要的情况下，提供财政支持对促使难民自愿返乡发挥了重要作用。"二月初，德迈齐埃访问兴都库什时，亲自同阿富汗总统加尼（Ashraf Ghani）就相关计划达成共识。</p>
+<p>
+2015年来德的
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD2016%E5%B9%B4%E5%B0%86%E8%BF%8E%E6%8E%A550%E4%B8%87%E9%9A%BE%E6%B0%91/a-19051684">难民主要来自叙利亚和阿富汗</a>。联邦内政部长德迈齐埃强调，难民返乡也是对阿富汗重要建设的一个贡献。他说，德国将帮助阿富汗进行社会重建，其中关键是"成功消除导致难民逃亡的原因。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19070648/18420611" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18420611_401,00.jpg" alt="Russland Flüchtlinge aus Afghanistan und Syrien" title="2015年德国难民主要来自叙利亚和阿富汗"></a>
+<p>2015年德国难民主要来自叙利亚和阿富汗</p>
+</div> <p>
+<b>有足够的安全地区迎接难民返乡</b></p>
+<p>
+联邦内政部长德迈齐埃反复强调，虽然激进伊斯兰组织塔利班的攻击造成局势不安全，但是阿富汗有足够的较安全地区可以接受
+<a href="http://dw.com/zh/%E5%BA%87%E6%8A%A4%E7%94%B3%E8%AF%B7%E6%88%96%E8%BF%87%E7%99%BE%E4%B8%87-%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E5%B1%80%E9%9A%BE%E4%BB%A5%E6%8B%9B%E6%9E%B6/a-19030097">庇护申请被拒</a>的难民返回。</p>
+<p>
+在过去的数周时间里，来自阿富汗的移民数量再次大增。几个巴尔干国家只让来自叙利亚或者伊拉克的难民穿越其境前往德国。因此，连日来，数以百计的阿富汗，尤其是来自希腊的移民被阻止继续前行。其中一些人试图强行越过边界冲入马其顿境内。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I18N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美利坚绝望共和国</a>
 </h2>
 <p>
@@ -50,7 +79,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I18E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆新年案第一判：抢手机者被判六个月缓刑</a>
 </h2>
@@ -148,7 +177,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I16w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“党媒姓党”，强势语调之下透露绝望？</a>
 </h2>
@@ -418,7 +447,7 @@ rechts
 他认为，这场选战的结果，无论如何也会影响今年9月立法会选举，泛民主派版图洗牌。他最近提出一个"雷动计划"，目标要泛民主派在今年9月举行的立法会选举，取得35席，即占议会的一半，较现时多8席，如此理想的计划能否成真，关键是在于泛民主派之间协调。"洗牌是必然的，在比例代表制下，大家有自己票源，只要每张名单配票得好，可以扩大自己的版图。大家应去想做大个饼，侵蚀建制派议席。泛民过去在地区直选得票一直有五成多，因此能够做到杠杆效应。但泛民之间还有很多恩怨，在乎大家能否理性判断，说到底也只是一场数字游戏。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0sd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际公布最新全球人权评估报告</a>
 </h2>
@@ -438,7 +467,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0sV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒报北京在南海部署战机 美国警告“军事化”</a>
 </h2>
@@ -477,7 +506,7 @@ rechts
 美军一艘驱逐舰去年曾进入南沙群岛（Spratly Islands）渚碧礁（Subi Reef）12海里以内。中国和菲律宾均对其声称拥有主权。中国外交部表示："对于任何国家的蓄意挑衅，中方都会坚决予以应对。"</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0no?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国正在谋求对东亚的控制”</a>
 </h2>
@@ -769,28 +798,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I0GT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">800伊斯兰圣战者系从德国出境作战</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)联邦刑警总局一名发言人对德国《世界报》透露，今年初以来，从德国出境作战的极端伊斯兰主义者又呈小幅上升趋势。而在今年1月，刑警总局局长明希(Holger Münch)还曾说，出国圣战者人数正在逐渐减少；当时，刑警总局记录的数据是780人。</p>
-<p>
-对于德国内政部门而言，尤其危险的是那些在战乱地区积累了战斗经验后，重新又回到德国的极端伊斯兰分子。他们在战区接受了恐怖袭击手法的训练，而意识形态也变得更为极端。周二出版的《世界报》还报道，联邦刑警总局评估了677名极端伊斯兰主义者的履历，他们都曾在2015年6月前赶赴叙利亚以及伊拉克。评估结果显示，这670人中，大多是22岁~25岁的男性，超过六成都拥有德国国籍；大约有1/6的人是改变了信仰，皈依了伊斯兰教。数据还显示，2/3的出国圣战者之前已经有过犯罪记录；1/10的人在出国作战前，还在念中学。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19067261/18195478" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18195478_404,00.jpg" alt="Deutschland Terror Razzia gegen Islamisten in Berlin" title="2015年1月，柏林警方搜查极端伊斯兰主义者的住所"></a>
-<p>2015年1月，柏林警方搜查极端伊斯兰主义者的住所</p>
-</div> <p>
-除了重新回到德国，还有些出国圣战者在伊拉克或叙利亚当地战死。《世界报》援引德国安全机关的数据指出，从德国出境的极端伊斯兰武装分子中，战死者超过130人，其中一些人系因发动自杀式袭击而亡。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
