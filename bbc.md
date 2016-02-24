@@ -39,7 +39,7 @@
 </h2>
 <p>美国官员表示，中国已在南中国海西沙群岛永兴岛上部署战斗机。不久前，中国已在永兴岛上部署地对空导弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_china_wangjianlin_uk" target="bbc-mirror">中国首富王健林：英国脱离欧盟“弊大于利”</a>
 </h2>
