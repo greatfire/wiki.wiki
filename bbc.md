@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160224_hongkong_budget" target="bbc-mirror">香港预算案提旺角冲突　警告经济环境严峻</a>
+</h2>
+<p>香港财政司司长曾俊华在财政预算案演说中提到春节旺角冲突，称社会矛盾尖锐增加经济不稳定因素。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染寨卡病毒病例</a>
 </h2>
 <p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染寨卡病毒的报告，有关病例包括了孕妇。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>在中国外长王毅访美期间，中美双方在对朝鲜实施更严格制裁的联合国决议草案上取得进展。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_south_china_sea_china_warplanes_us" target="bbc-mirror">美国官员：中国在西沙永兴岛部署战机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑扩充教科书中越之战内容</a>
 </h2>
 <p>越南教育部说，他们将考虑在新的教科书中扩充1979年中越两国边境战争的内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_syria_conflit" target="bbc-mirror">叙利亚政府军与主要叛军接受停火协议</a>
-</h2>
-<p>叙利亚政府和主要叛军组织说，他们接受美国和俄国所宣布的停火协议，但是停火对象不包括伊斯兰国和努斯拉阵线。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
