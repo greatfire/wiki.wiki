@@ -128,13 +128,13 @@
 </h2>
 <p>本届奥斯卡提名因无黑人而备受争议。纵观奥斯卡历史，仅有10名黑人女性曾获最佳女演员提名，其中9个为贫穷或低收入角色。黑人男性获提名角色也充斥着类似的坎坷故事。                Frank Connor/Columbia Pictures                威尔·史密斯在《拳王阿里》(2001)中饰演穆罕默德·阿里。                                    Lionsgate                    加布丽·西迪贝在《珍爱》(2009)中饰演克莱里丝·琼斯。                                   ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160223/t23tickets/" target="nyt-mirror">礼拜几买机票最便宜？</a>
 </h2>
 <p>通常人们认为周二的机票最划算，但真的有最适合买特价票的日子吗？取决于多种因素的机票价格，要想买到其中性价比最高的，勤于利用搜索服务，了解价格波动才是最佳方式。                Graham Roumieu                                有没有买到最便宜机票的最佳办法？很多旅行者认为周二是购买便宜机票的绝佳日子。长期以来，周二得到了旅行交易网站和各种出版物的赞美（包括本刊）。还有些旅行者可能听到权威人士宣布周三是最理想的日子。去年12月，为航空公司和旅行社处理机票业务的艾派迪(Expedia)和航空报告公司(the Airlines Reportin...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160223/t23well-organic/" target="nyt-mirror">吃有机肉、喝有机奶的人也许真的更健康</a>
 </h2>
