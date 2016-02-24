@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
+</h2>
+<p>这架隶属尼泊尔塔拉航空公司的客机上共有23人，包括两个儿童和一名香港女性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染寨卡病毒病例</a>
 </h2>
 <p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染寨卡病毒的报告，有关病例包括了孕妇。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_taiwan_ma_lawsuit" target="bbc-mirror">绿营立委指马英九收非法政治献金败诉</a>
 </h2>
 <p>台湾的台北地方法院裁决知名的民进党立法委员段宜康，应该赔偿台湾总统马英九60万元新台币（近2万美元）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160223_coc_china_residential" target="bbc-mirror">大家谈中国：围墙、封闭式小区与房价</a>
-</h2>
-<p>“原则上不再建设封闭住宅小区”，当局的有关意见一出台，引来网友们的种种议论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
