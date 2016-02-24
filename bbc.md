@@ -21,7 +21,7 @@
 </h2>
 <p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_leland_yee_sentenced" target="bbc-mirror">华裔前加州参议员因走私枪支判刑五年</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>伊朗2月26日举行议会和专家委员会选举，这是伊朗去年签署核协议后首次举行选举。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国司法大臣戈夫质疑卡梅伦首相有关英国和欧盟关系谈判结果的法律约束性。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160224_press_review" target="bbc-mirror">英媒：中国食品业滥用抗生素导致儿童肥胖</a>
 </h2>
