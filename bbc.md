@@ -27,7 +27,7 @@
 </h2>
 <p>内地来港求学的学生，身分总是尴尬。即使港大校园里一天一天开着罢课大会，他们也只会在上课路上驻足观看片刻。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
 </h2>
