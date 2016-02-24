@@ -27,7 +27,7 @@
 </h2>
 <p>中国监管当局再次表现出对同性恋题材的不满，一部春节期间走红的同性恋题材网络剧被迫下线。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
 </h2>
