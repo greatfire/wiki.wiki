@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_hungary_eu_migrants" target="bbc-mirror">反对分摊难民 匈牙利将就欧盟配额公投</a>
+</h2>
+<p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_leland_yee_sentenced" target="bbc-mirror">华裔前加州参议员因走私枪支判刑五年</a>
 </h2>
 <p>美国地区联邦法院以走私枪支的罪名判处前加州参议员余胤良五年徒刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160224_monitoring_simp_trad" target="bbc-mirror">分析：中国与香港之间的“繁简矛盾”</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>美军太平洋司令部司令哈里斯海军上将在美国众议院军事委员会听证会上表示，由于南海的复杂局势，他将执行更多航行自由行动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_taiwan_japan_228" target="bbc-mirror">台湾政府：二二八赔偿不适用于外国人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
 </h2>
 <p>这架隶属尼泊尔塔拉航空公司的客机上共有23人，包括两个儿童和一名香港女性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160224_hongkong_budget" target="bbc-mirror">香港预算案提旺角冲突　警告经济环境严峻</a>
-</h2>
-<p>香港财政司司长曾俊华在财政预算案演说中提到春节旺角冲突，称社会矛盾尖锐增加经济不稳定因素。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

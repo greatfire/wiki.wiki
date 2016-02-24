@@ -32,19 +32,19 @@
 </h2>
 <p>因为研究狼牙山五壮士的真相，作者遭遇连环官司，被毛派指为污蔑、颠覆英雄。但历史总要回归真实，歪曲真相甚至干预司法，是不明智的。                CFP                河北易县，狼牙山五壮士雕塑。                最近十几年，在言论相对自由的互联网上，中国大陆的老百姓对中共历史上塑造的英雄形象，包括黄继光、邱少云、“狼牙山五壮士”等，普遍表示质疑。这种质疑，反映了尊重常识、了解历史真相的愿望，既是老百姓的觉醒，也反映了民心民意——对中共宣传的不信任，乃至对中共的不满。中共对此的应对是，发动官方宣传机器。据一位军方背景的学者的说法，要“捍卫”英雄形象，意...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">革命30年，菲律宾人怀念独裁者的黄金时代</a>
 </h2>
 <p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人怀念曾经的“黄金年代”。                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·马...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160225/c25korea/" target="nyt-mirror">韩国要求中国不要干涉其导弹部署</a>
 </h2>
 <p>韩国周三表示，与美国就反导防御系统展开的谈判，是根据该国的“自我防卫”需求进行的，告诫中国勿加干涉。此前中国驻韩大使曾对韩国发出强硬警告。                Jung Yeon-Je/Agence France-Presse — Getty Images                周二，韩国首尔，美国士兵经过抗议修建美国导弹防御系统的人群。                                    Saul Loeb/Agence France-Presse — Getty Images                    周二，美国国务卿约翰·克里（右）和中国外...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160224/c24mobile/" target="nyt-mirror">移动网络技术新竞赛：向5G时代进军</a>
 </h2>
