@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160224_monitoring_simp_trad" target="bbc-mirror">分析：中国与香港之间的“繁简矛盾”</a>
+</h2>
+<p>简体中文在香港使用的情况越来越多，引发了北京扩大在当地影响力的担忧。许多港人担心这可能会令香港的特征消失。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_us_china_sea_freedom" target="bbc-mirror">中美博弈：美军称舰机继续南海巡航</a>
 </h2>
 <p>美军太平洋司令部司令哈里斯海军上将在美国众议院军事委员会听证会上表示，由于南海的复杂局势，他将执行更多航行自由行动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染寨卡病毒病例</a>
 </h2>
 <p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染寨卡病毒的报告，有关病例包括了孕妇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染兹卡病毒病例</a>
-</h2>
-<p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染兹卡病毒的报告，有关病例包括了孕妇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
