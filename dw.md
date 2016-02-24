@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I0zu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利外长公开批评德国的难民政策</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）奥地利外长周三（2月24日）再次对德国奉行的难民政策提出批评。该国外长库尔茨（Sebastian Kurz）对德国发行量最大的《图片报》表示，"我们必须从总体上缓解难民潮 "。他说，奥地利在去年人均接收的难民是德国的两倍，"这样的事情不能再有第二次"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E5%85%B6%E9%A1%BF%E8%BE%B9%E5%A2%83-%E5%B8%8C%E8%85%8A%E8%AD%A6%E6%96%B9%E6%B8%85%E5%9C%BA/a-19067656" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马其顿边境 希腊警方清场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二上午，希腊警方开始在靠近马其顿边境的地区清场。连续数周来，数千难民积压在边境地区，等待北上、前往西欧。希腊警方计划将这些难民转移至萨洛尼卡市的一座新建难民营。 (23.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AE%BE%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90-%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%8C%A8%E6%89%B9/a-19059482" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">设定难民上限 欧盟峰会上奥地利“挨批”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最新一轮欧盟峰会不会就解决难民危机达成新的协定。而奥地利一意孤行的做法也使它与欧盟的关系陷入紧张。在避免“英国退盟”的问题上，虽然各方立场坚定，但也有谨慎乐观的态度浮出水面。 (18.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%AF%B9%E9%BB%98%E5%85%8B%E5%B0%94%E7%9A%84%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%AF%B4%E4%B8%8D/a-19047343" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国对默克尔的难民政策说“不”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>默克尔的难民政策愈发成为众矢之的：如今法国政府也对于默克尔的新配额建议提出批评，表示法国拒绝额外接收更多难民。 (13.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+库尔茨告诉媒体，奥地利已邀请西巴尔干一共9个国家的内政部长以及外交部长前来维也纳，就舒缓难民潮展开磋商。</p>
+<p>
+此前，德国联邦内政部长德迈齐埃（Thomas de Maizière）指责奥地利每天允许多达3200名难民进入德国境内。对此，库尔茨说，"本周四欧盟理事会将召集成员国内政部长会议。他们在不断地交流信息。奥地利希望同德国加强伙伴与合作关系，因此我们期待德国明确表态，是否继续接收难民、接收多少，或者不再接收难民。"不过，德国迄今的难民政策是对人数不设上限。</p>
+<p>
+库尔茨还说，就在上周五（2月19日）德国还在对希腊信誓旦旦地说"不会关闭边界"，认为马其顿关闭边界的做法是"错误的"。上周日，马其顿在同希腊的边界上不再对来自阿富汗的难民放行，这样在希腊一侧导致大量难民积压。</p>
+<p>
+<b>奥地利向马其顿派兵护边界</b></p>
+<p>
+奥地利的立场显然支持马其顿的做法。奥地利国防部部长多斯科斯尔（Hans Peter Doskozil）周三表示，该国希望在巴尔干加强边界的守卫，并"向马其顿派兵作为支持"。去年秋季，奥地利议会同意在难民危机的背景下，向本国边境派遣最多2200名士兵。本周该国已将保卫南部边境的士兵增加到1450名。现在奥地利政府已不排除同一背景下派兵到国外保护邻国边境的可能。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19070078/19065462" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19065462_401,00.jpg" alt="Mazedonien Soldat Grenze Griechenland " title="马其顿士兵在新修的边境铁丝网前"></a>
+<p>马其顿士兵在新修的边境铁丝网前</p>
+</div> <p>
+周三维也难邀请的与会国家，不是已经关闭了边界，便是在酝酿此事。与会国包括阿尔巴尼亚、波黑、克罗地亚、马其顿、塞尔维亚、斯洛文尼亚。关闭边界导致在希腊停留的难民越积越多。希腊则没有收到奥地利的邀请并已向维也纳提出抗议，雅典怀疑，该会议将在希腊缺席的情况下就该国边境问题作出决定。不仅希腊，欧盟委员会也批评奥地利召集周三的会议。</p>
+<p>
+德国总理府部长阿尔特迈尔（Peter Altmaier）周三在《法兰克福汇报》也发表评述，批评奥地利的做法于事无补。奥地利从本周起每天只接收80名难民。阿尔特迈尔认为，奥地利的这一做法导致周边国家担心难民涌到他们那里， "如果每个国家都因担心邻国关闭边境而关闭自己的边境，同时又不能减少难民，那么最终就会有越来越多的难民留在希腊那里。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I0y2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里会王毅 谈朝鲜有进展</a>
 </h2>
 <p>
@@ -87,7 +153,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0ww?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普党内初选又占先机</a>
 </h2>
@@ -136,7 +202,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0w6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港立法会补选 泛民主派版图势掀洗牌</a>
 </h2>
@@ -644,64 +710,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I0C9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密再爆猛料 默克尔与潘基文对话被监听</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国情报部门对德国总理默克尔涉嫌监听的规模比迄今所知的更大。"维基解密"于周一至周二（2月23日）的夜间公布多份秘密文件，显示美国国家安全局（NSA）涉嫌监听默克尔与联合国秘书长潘基文等领导人的对话。文件中还描述了默克尔与时任法国总统萨科奇、意大利总统贝卢斯科尼的一次"气氛紧张"的会晤细节。</p>
-<p>
-根据文件中的谈话记录，潘基文于2008年12月称赞默克尔应对气候变化的努力以及对欧盟其它国家的说服工作。潘基文还表示，当时正是良好的时机，可让新当选的美国总统奥巴马政府加入气候保护的阵营。默克尔表示，尽管存在困难，但她对即将举行的欧盟峰会就碳排放交易取得进展持乐观态度。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%90%91%E5%AE%89%E5%80%8D%E8%AF%B4sorry/a-18672590" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马向安倍说Sorry</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马向日本政府表示歉意。此前维基解密公布的文件显示，华盛顿方面曾对日本政府及企业开展过间谍行动。 (26.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E5%9F%BA%E8%A7%A3%E5%AF%86%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%89%E5%B1%80%E5%AF%B9%E8%81%94%E9%82%A6%E6%94%BF%E5%BA%9C%E6%90%9E%E5%88%BA%E6%8E%A2%E6%B4%BB%E5%8A%A8/a-18557129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维基解密：美国国安局对联邦政府搞刺探活动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>维基解密最新爆料显示不仅德国总理的手机被窃听，遭受类似命运的还包括联邦部长以及高层官员。该活动从上世纪90年代就已开始。 (02.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%89%BF%E8%AF%BA%E7%BB%88%E6%AD%A2%E7%9B%91%E5%90%AC%E7%9B%9F%E5%9B%BD/a-18537806" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马承诺终止监听盟国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>维基解密揭露多任法国总统遭美国窃听，此事起发法国当局的强烈不满。美国总统奥巴马周三向法国总统奥朗德承诺，美方将终结所有被盟国视为“无法容忍”的做法。 (24.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>维基解密创始人阿桑奇表示："我们今天展示了联合国秘书长潘基文有关气候保护的一次私人会晤受到监听，实施监听的是一个想要保护其最大的石油企业的国家。"</p>
-<p>
-阿桑奇还表示，联合国将作何反应令人关注。"如果联合国秘书长都可以成为监听的目标而不会有任何后果，那所有人都面临危险，无论是国家领导人还是平头老百姓。"</p>
-<p>
-去年，《南德意志报》以及北德和西德电视台均引述维基解密材料报道称，美国国家安全局对德国总理府监听已有数十年。默克尔的前任政府也是监听对象。</p>
-<p>
-周一至周二夜间，这三家共同调查的德国媒体也报道了最新的维基解密消息，之后维基解密将文件公布在互联网上。文件中谈及日本与欧盟贸易代表之间的秘密约定，以色列与美国的外交紧张，以及默克尔与萨科奇、贝卢斯科尼的私人会晤。</p>
-<p>
-文件描述了2011年10月德国总理默克尔与法国总统萨科奇共同对意大利总统贝卢斯科尼作出批评的一次会晤，事关意大利严重的债务负担。文件中似引述贝卢斯科尼外交顾问瓦伦蒂尼（Valentino Valentini）的话，称会谈的语调非常"生硬"。据文件记述，默克尔与萨科奇不愿再忍受借口，要求贝卢斯科尼采取坚决的措施。</p>
-<p>
-维基解密称，世贸组织、联合国难民署高层官员的电话通话也被监听。文件未明确显示美国国家安全局如何获悉上述对话的内容。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

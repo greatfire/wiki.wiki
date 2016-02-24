@@ -32,7 +32,7 @@
 </h2>
 <p>5G网络究竟会是什么样？这个问题还没有明确答案。但各国和各大运营商已经争先恐后地开展研发。华为、三星、谷歌等公司都想占领未来高速移动上网的先机。                Tom Jamieson for The New York Times                萨里大学无线网络的一个组成部件。这座校园实现的无线网络已跻身英国最快之列。                                    Tom Jamieson for The New York Times                    萨利大学5G项目研究中心主任拉希姆·塔法佐利。          ...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160224/c24edchappatte/" target="nyt-mirror">苹果跟FBI死磕（漫画）</a>
 </h2>
