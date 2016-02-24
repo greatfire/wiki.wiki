@@ -93,7 +93,7 @@
 </h2>
 <p>在英国就欧盟公投前的宣传中，选民将被告知欧盟如何影响他们的日常生活。BBC记者以小见大，通过普通的英国香肠探讨了欧盟成员资格带来的利弊。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_uk_eu_gove" target="bbc-mirror">英国司法大臣就英欧关系问题挑战首相</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国食品行业使用抗生素的现象非常普遍， 导致80%学童的身体中都被检测中抗生素。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_didcot_power_station" target="bbc-mirror">英国一废弃电厂拆除时坍塌 一死三失踪</a>
 </h2>
