@@ -63,7 +63,7 @@
 </h2>
 <p>BBC的《疯狂汽车秀》（Top Gear）节目前主持人杰里米•克拉克森在就种族歧视和攻击伤人案赔偿10万英镑后，向该节目制作人道歉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160224_vd_eu_sausage" target="bbc-mirror">视频：从普通香肠看作为欧盟成员的利弊</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>峰会充满火药味儿。代表中欧四国利益的维谢格拉德集团就移民问题强悍发声，给出单方行动的最后通牒，凸显欧盟裂痕加深。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_cn_hk_students_protest" target="bbc-mirror">港大来稿：校园罢课中的内地学生怎么看？</a>
 </h2>
