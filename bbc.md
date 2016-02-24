@@ -21,7 +21,7 @@
 </h2>
 <p>就在英国政坛激辩是否要脱离欧盟的同时，到访英国的中国首富王健林发表了自己的看法。他说，若英国脱离欧盟，这终将被证明是一个“弊大于利”的决定。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_canada_pm_gay_parade" target="bbc-mirror">加拿大总理特鲁多将参加同性恋大游行</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>越南教育部说，他们将考虑在新的教科书中包括中1979年中越两国边境战争的内容。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑扩充教科书中越之战内容</a>
 </h2>
 <p>越南教育部说，他们将考虑在新的教科书中扩充1979年中越两国边境战争的内容。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_syria_conflit" target="bbc-mirror">叙利亚政府军与主要叛军接受停火协议</a>
 </h2>
