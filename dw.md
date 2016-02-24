@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I0sd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际公布最新全球人权评估报告</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二，人权组织大赦国际公布了2015年国际人权状况报告。大赦国际德国分部秘书长卡利斯坎（Selmin Caliskan）称，全球范围的人权状况严重恶化。在受调查的160个国家中，有122个国家发生存在对人实施酷刑或者进行虐待的情况。全球有6千万人逃亡。鉴于当前的难民危机，
+<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E5%91%BC%E5%90%81%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E7%9B%B4%E9%9D%A2%E4%BA%BA%E6%9D%83/a-18807494">大赦国际要求相关国家</a>重新调整政策。他强调： "只有持久建立在人权基础上的政策才能长期预防冲突，减少导致居民逃亡的起因。"</p>
+<p>
+大赦国际批评德国联邦政府将摩洛哥、突尼斯和阿尔及利亚宣布为较安全国家并迅速遣返来自这些国家的难民。大赦国际德国分部秘书长卡利斯坎说，这3个国家存在着酷刑或者限制言论和集会自由等严重的破坏人权问题。尤其是同性恋者在那里受到迫害。他指出："联邦政府将这3个国家宣布为较安全原籍国，不仅违背任何人寻求庇护的基本权利，也违背本国宪法有关确定较安全原籍国的标准。"</p>
+<p>
+人权组织大赦国际对美国总统奥巴马宣布将
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%AE%A3%E5%B8%83%E5%85%B3%E9%97%AD%E5%85%B3%E5%A1%94%E9%82%A3%E6%91%A9%E7%9B%91%E7%8B%B1%E8%AE%A1%E5%88%92/a-19069145">关闭古巴关塔那摩监狱</a>的决定表示欢迎。卡利斯坎说，关塔那摩成了肆意逮捕和进行迫害的代名词。</p>
+<p>
+奥巴马在华盛顿对关闭备受争议的关塔那摩监狱做出了新的尝试。关键的问题是要将余留的囚犯转移到安全措施严密的美国监狱。但是美国国会2011年便立法对此加以禁止。在11月份举行总统大选之前，美国国会看来不会改变其立场。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I0sV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒报北京在南海部署战机 美国警告“军事化”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国福克斯新闻（Fox News）周二（2月24日）援引两名匿名美国官员称，美情报部门发现，过去数日中国歼-11战斗机和歼轰-7战斗轰炸机出现在西沙永兴岛（Woody Island）上。</p>
+<p>
+台湾和越南也声称对永兴岛拥有主权。岛上自1990年代即设有飞机场，去年整修后可供歼-11战机起降。</p>
+<p>
+美国太平洋舰队发言人詹姆斯（Darryn James）上校证实相关报道，但指出中国战机此前就曾使用过永兴岛。</p>
+<p>
+美国太平洋舰队司令哈里斯（Harry Harris）表示，中国"明确地在南中国海实施军事化"。他补充说："你得相信地球是平的，才会不这样认为。"</p>
+<p>
+<b>导弹与雷达</b></p>
+<p>
+上周，福克斯新闻以卫星图片为依据报道称，中国在永兴岛部署红旗-9空中防御系统。中国外交部回应称，"中国在自己的领土上部署必要的国土防卫设施"无可厚非。红旗-9空中防御系统的拦截范围约为200公里。</p>
+<p>
+时隔数日，位于华盛顿的战略与国际研究中心（CSIS）发布卫星图片，显示中国可能在南沙群岛（Spratly Islands）部署高频雷达系统。若属实，被中国在南中国海的监控能力将大为扩展。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19069619/19068544" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19068544_401,00.jpg" alt="China Spratly-Inseln Luftaufnahmen von chinesischen Radar-Anlagen " title="CSIC公布的卫星图片，显示中国可能在南沙群岛（Spratly Islands）部署高频雷达系统"></a>
+<p>CSIC公布的卫星图片，显示中国可能在南沙群岛（Spratly Islands）部署高频雷达系统</p>
+</div> <p>
+<b>克里：应避免军事化</b></p>
+<p>
+福克斯最新报道正值美国国务卿克里与中国外长王毅周二在华盛顿举行会谈之际。</p>
+<p>
+克里表示，中国、越南及其它争议方应"避免单边行动，包括军事化"。</p>
+<p>
+中国声称对几乎全部南中国海拥有主权。越南、马来西亚、文莱、菲律宾和台湾也是主权声索国。</p>
+<p>
+美军一艘驱逐舰去年曾进入南沙群岛（Spratly Islands）渚碧礁（Subi Reef）12海里以内。中国和菲律宾均对其声称拥有主权。中国外交部表示："对于任何国家的蓄意挑衅，中方都会坚决予以应对。"</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I0no?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国正在谋求对东亚的控制”</a>
 </h2>
 <p>
@@ -664,125 +723,6 @@ rechts
 据报道，美国总统奥巴马本周一在白宫向各州州长谈到中国试图通过向美国市场倾销受国家补贴的商品来解决短期问题，但美国政府已向中方表明这是行不通的。他说，中国已经认识到不能依靠外贸驱动的增长模式，但改变需要时间。奥巴马还谈到，中国对货币的操纵情况类似，以此让中国企业在与美国公司的竞争中获益。美方已向中国表明，中国需要一个以市场为基础的货币体系。</p>
 <p>
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I06V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德法外长敦促乌克兰坚持改革“别怕疼”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）基辅所面临的危机不断升级--因此德法两国外长对乌克兰政府发出的呼吁也是紧急的：必须要坚持遵守现代化的改革路线，不管过程有多么"艰难甚至痛苦"。周一出版的《法兰克福汇报》（FAZ）发表了施泰因迈尔和新任法国外长艾罗（Jean-Marc Ayrault）共同撰写的客座评论。</p>
-<p>
-两位外长在评论中写道，乌克兰在历史上不止一次遭遇悲剧，但是希望"这次能够有一个好的结局"。</p>
-<p>
-不过，目前很多人对此深感怀疑：乌克兰总理亚采纽克（Arseni Jazenjuk）上周刚刚经过了由总统波罗申科（Petro Poroschenko）所支持的不信任投票的考验。他虽然保住了总理的职位，但却失去了在议会中的多数。这个早就因为与亲俄分裂势力之间的战争而饱受摧残的国家，现在可能又要迎来提前大选。</p>
-<p>
-引起基辅政界争吵的主要焦点在于反腐运动和经济改革，这两点都是西方伙伴国家和国际货币基金组织对乌克兰政府提出的要求。</p>
-<p>
-<b>腐败问题和改革阻力</b></p>
-<p>
-国际货币基金组织在2015年许诺乌克兰，将提供总额为175亿美元的财政救助，持续期限为四年。到目前为止，这笔款项中已经支付了67亿美元。但是由于乌克兰改革进度缓慢，IMF已经决定暂时冻结原本计划在10月到期的下一笔17亿美元救助款。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19066643/19063158" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19063158_404,00.jpg" alt="Ukraine Ausschreitungen am Maidan-Gedenktag" title="上周末基辅独立广场发生骚乱"></a>
-<p>上周末基辅独立广场发生骚乱</p>
-</div>
-<p>德法两国外长在上面提到的客座评论中指出，乌克兰经济"经历了一场难以估量的大滑坡"。文章写道，个别人"积聚了巨大的经济力量，并且毫无廉耻地将其用来对政治施加影响"。更糟糕的是：由于腐败蔓延，整个社会的凝聚力已经受到威胁。</p>
-<p>
-施泰因迈尔和艾罗计划在周一到周二两天里，实地了解一下乌克兰的情况。在周一下午启程之前，两位外长在柏林泰格尔机场共同面对记者时敦促乌克兰，坚持推进改革进程。</p>
-<p>
-此外，施泰因迈尔还对基辅提出批评，认为制定新宪法和新选举法的工作"时间拖延太久"，他还要求乌克兰全面履行旨在停止东乌克兰战火的明斯克和平协议。</p>
-<p>
-法国外长艾罗表示，此次乌克兰之行的目的在于寻找解决乌克兰危机的出路。而这也是欧盟在其周边所面临的最严重危机之一。</p>
-<p>
-两位外长在基辅计划会见乌克兰总统波罗申科，总理亚采纽克和前总理季莫申科。</p>
-<p>
-德、法目前正与乌、俄共同合作，以所谓的"诺曼底模式"为明斯克协议的实施作出努力。据艾罗透露，四国外长下一次会谈将于3月3日在巴黎举行。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hzzd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“熔断”的代价</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一出版的德国《商报》（Handelsblatt）关注了上周末中国证监会主席肖钢被免职的消息。这个人事决定虽然来得突然，但却并不意外。该报驻京记者发表题为《代价巨大的失误》（Teurer Fehler）文章指出，去年夏天中国股市暴跌，就似乎已经为这个结局埋下了伏笔。"57岁的肖钢因为危机管理不力早已倍受批评。股民们指责这位证监会主席，他所领导的机构发出的模糊信号甚至还给市场的混乱局面造成了火上浇油的后果。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E4%B8%8B%E5%8F%B0-%E6%B1%A4%E6%8D%A2%E4%BA%86-%E8%8D%AF%E5%91%A2/a-19062250" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">证监会主席肖钢下台 汤换了 药呢？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中共中央日前决定免去肖钢中国证监会主席和党委书记的职务。消息传出，立即引起世界各大新闻媒体和网络舆论的广泛关注。在众多中国网民“喜大普奔”的同时，也有声音呼吁应理性看待证监会易帅。
-(20.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E8%BE%9E%E8%81%8C%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%9D%A2%E8%BE%9F%E8%B0%A3/a-18987341" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">主席肖钢辞职？证监会出面辟谣</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>作为“熔断机制”的推动者，肖钢已经承认近期股市的异常波动与证监会监管不力有关。但证监会周一发表声明称相关报道“与事实不符”。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BD%B1%E5%AD%90%E9%93%B6%E8%A1%8C%E7%9A%84%E5%8D%B1%E9%99%A9%E5%8A%A0%E5%89%A7/a-16676043" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 中国影子银行的危险加剧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>温州高利贷系统崩盘只是全国民间借贷市场这一金融灰色地带危机的一个缩影 。有专家认为，若无严格监管，有可能酿成中国式信贷危机。
-(14.03.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%86%8D%E6%9A%B4%E8%B7%8C-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E5%81%9C%E7%86%94%E6%96%AD%E6%9C%BA%E5%88%B6/a-18964530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市再暴跌 证监会暂停熔断机制</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市周四（1月7日）再度大跌7%，二度引发熔断机制。周四晚些时候，三大交易所发布通知，自1月8日起暂停实施指数熔断。证监会在答记者问时表示，该机制目前“弊大于利”。 (07.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>而真正"致命"的失误，是在今年1月份。新年开始实行的"熔断机制"，原本目的是为了防止股市出现剧烈的波动，这是肖钢从西方国家身上借鉴的，但是他设定的波动范围要窄得多，所以该机制实行短短几天内数度导致跌停，随后便被叫停。文章接着分析道：</p>
-<p>
-"其实几个星期以来，中国媒体已经在就肖钢的下台进行各种猜测。一周前，关于中国农行行长刘士余将要接替肖钢的消息不胫而走，而国家的审查机器还迅速地删除了在财经平台上发表的相关文章。然而到周六传言就成了事实。官方证实了肖钢免职和刘士余被任命的消息。"</p>
-<p>
-对于此前已经承认失误的肖钢，《商报》的记者评价道："担任证监会主席期间，他曾有意提高该机构的透明度。证监会每周一次的例行记者会就是在他任内引入执行的，对企业上市规定的调整以及加大对外国资本的开放等措施也是在他指令之下实施。然而，批评者很早就对这些改革措施提出质疑，认为这对于使得原本就以运作混乱著称的中国证监会来说根本就是过分的苛求。"</p>
-<p>
-现在接力棒到了刘士余手里。他面临着艰巨的任务："他必须重建人们对于股市的信任，因为金融市场的繁荣对于中国经济改革来说至关重要。"</p>
-<p>
-<b>真正的风险</b></p>
-<p>
-中国沪深两市从2015年6月至今，市值已经"蒸发"了5万亿美元。这不仅在中国国内引起震动，国际股市也受到牵连。德国《每日镜报》（Der Tagesspiegel）日前采访了慕尼黑再保险公司（Munich Re）的首席经济师门哈特（Michael Menhart），谈到全球股市的动荡和中国经济增长的疲软。随着中国2015年经济增长率跌至25年来的最低谷，很多人最关心的一个问题也许就是：中国目前所遇到的状况，究竟是多年强劲增长之后经济发展速度趋于正常化，还是由于整体经济存在根本性的问题？面对这个问题，门哈特给出的回答是：</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19066217/19064852" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19064852_404,00.jpg" alt="China Baustelle Wirtschaft " title="中国经济能否避免“硬着陆”，关系到世界经济全局"></a>
-<p>中国经济能否避免“硬着陆”，关系到世界经济全局</p>
-</div>
-<p>"中国经济增长的放缓并不是什么可怕的事情，而是其经济转型过程的一部分。最起码在经济增长力度减弱是缓慢而有序地进行的情况下可以这么说。但中国的确是存在风险的。比如房地产的泡沫，影子银行，还有企业的高负债等--问题在于，中国经济的进一步发展也是进一步成熟的过程中，是否能够避免出现更大的危机和断层。市场对于中国政府能否完成这项任务的信任程度在最近一段时间有所下降。"</p>
-<p>
-这位经济学家还指出，在过去北京的领导人一直认为可以凭借政府的调控力量来左右市场发展的方向，但是在过去几个月里，人们越来越怀疑，中国政府是否还能将这种干预主义政策继续这样维持下去。"我认为，中国对世界经济的确是构成一定的风险。但这不是因为它的增长率降低，这个问题会被人们渐渐淡忘。但是如果中国真正遭遇'硬着陆'，那将会给全球经济造成严重的打击。"</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
