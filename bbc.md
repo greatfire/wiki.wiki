@@ -21,7 +21,7 @@
 </h2>
 <p>就在英国政坛激辩是否要脱离欧盟的同时，到访英国的中国首富王健林发表了自己的看法。他说，若英国脱离欧盟，这终将被证明是一个“弊大于利”的决定。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_canada_pm_gay_parade" target="bbc-mirror">加拿大总理特鲁多将参加同性恋大游行</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>从露骨性描述到杀人凶手自传，BBC中文网带您一览世界六大类经典“禁书”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_belgium_france_migrants" target="bbc-mirror">防移民潮 比利时和法国之间设边界检查</a>
 </h2>
