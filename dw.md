@@ -244,7 +244,7 @@ rechts
 他认为，这场选战的结果，无论如何也会影响今年9月立法会选举，泛民主派版图洗牌。他最近提出一个"雷动计划"，目标要泛民主派在今年9月举行的立法会选举，取得35席，即占议会的一半，较现时多8席，如此理想的计划能否成真，关键是在于泛民主派之间协调。"洗牌是必然的，在比例代表制下，大家有自己票源，只要每张名单配票得好，可以扩大自己的版图。大家应去想做大个饼，侵蚀建制派议席。泛民过去在地区直选得票一直有五成多，因此能够做到杠杆效应。但泛民之间还有很多恩怨，在乎大家能否理性判断，说到底也只是一场数字游戏。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0sd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际公布最新全球人权评估报告</a>
 </h2>
@@ -264,7 +264,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0sV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒报北京在南海部署战机 美国警告“军事化”</a>
 </h2>
@@ -303,7 +303,7 @@ rechts
 美军一艘驱逐舰去年曾进入南沙群岛（Spratly Islands）渚碧礁（Subi Reef）12海里以内。中国和菲律宾均对其声称拥有主权。中国外交部表示："对于任何国家的蓄意挑衅，中方都会坚决予以应对。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0no?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国正在谋求对东亚的控制”</a>
 </h2>
