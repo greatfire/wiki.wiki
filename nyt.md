@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160224/c24chinaseeingeye/" target="nyt-mirror">导盲犬被抢，中国残障公民生活保障引关注</a>
+</h2>
+<p>被抢走的拉布拉多犬乔乔是一只导盲犬，这引发了格外关注。在中国，导盲犬仍然得不到普遍接纳。在人口超过2000万的北京，正式注册的导盲犬只有大约10只。                Imaginechina, via Associated Press                吴文昊和她的导盲犬子龙在北京的地铁上。中国2012年通过了一项法律，允许这类狗出入公共场所。此外，北京去年开始允许视力受损的乘客携狗乘坐地铁。                香港——盗狗对家有宠物的中国人来说，是令人伤心的社会现实，而那些遭窃的狗常以食用目的出售。不过，周一在北京发生的一起7岁的黑色拉布拉多犬被抢案，引...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160224/c24climate/" target="nyt-mirror">海平面上升速度破2800年以来纪录</a>
 </h2>
 <p>根据科学家的估算，本世纪海平面可能上升3到4英尺，而且此后几百年，这种趋势还将持续。潮汐洪水将更频繁，一些沿海城市将不适宜居住。人类活动是元凶。                Juan Herrero/European Pressphoto Agency                本月早些时候，拍打西班牙圣塞巴斯蒂安一条步道的海浪。科学家们本周一警告，气候变化导致的洪水很可能在未来进一步恶化。                科学家本周一表示，海平面目前上升的速度比过去28个世纪中的任何时候都要快，而罪魁祸首就是人类排放的温室气体。他们还表示，洪水正在让很多沿海城镇的生活苦不堪言——比如迈阿...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160223/c23apple/" target="nyt-mirror">苹果死守隐私底线，关键点在中国？</a>
 </h2>
 <p>苹果艰难打开中国市场，并因其数据私密性免受当局控制。与美国政府合作，意味着苹果不得不与所有政府合作，若中国也要求提供“后门”，他们同样无法拒绝。                Jeff Chiu/Associated Press                苹果首席执行官蒂莫西·D·库克于2014年。库克收到了一些邮件，支持他拒绝为一部iPhone解除加密的决定。                                    Greg Baker/Agence France-Presse — Getty Images                    北京的一家苹果商店。对中国消...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160223/c23xp-barakat/" target="nyt-mirror">特朗普“猪血”言论引争议，穆斯林要求当面对质</a>
-</h2>
-<p>特朗普在一场集会中褒扬用浸猪血的子弹击毙信奉伊斯兰教的恐怖分子的做法。他的言论引发穆斯林团体的愤怒和惊惧，一名曾在枪击案中失去亲人的医生要求与其当面对质。                Jim Wilson/The New York Times                唐纳德·J·特朗普周五在南卡罗来纳州北查尔斯顿的一场集会上，褒扬用浸猪血的子弹杀人的做法。                                    Brendan Smialowski/Agence France-Presse — Getty Images                    去年，苏珊·巴...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
