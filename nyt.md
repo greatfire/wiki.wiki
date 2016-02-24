@@ -32,7 +32,13 @@
 </h2>
 <p>5G网络究竟会是什么样？这个问题还没有明确答案。但各国和各大运营商已经争先恐后地开展研发。华为、三星、谷歌等公司都想占领未来高速移动上网的先机。                Tom Jamieson for The New York Times                萨里大学无线网络的一个组成部件。这座校园实现的无线网络已跻身英国最快之列。                                    Tom Jamieson for The New York Times                    萨利大学5G项目研究中心主任拉希姆·塔法佐利。          ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">菲律宾“黄金年代”铁腕政治家族卷土重来</a>
+</h2>
+<p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人开始怀念曾经的“黄金年代”                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160224/c24paul/" target="nyt-mirror">凭什么女孩就该远离危险？勇气并非男生专利</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160223/t23well-organic/" target="nyt-mirror">吃有机肉、喝有机奶的人也许真的更健康</a>
 </h2>
 <p>对于有机食品是否更为健康，科学界一直存在激烈的辩论。欧盟最近资助的一项研究发现，有机产品中有益于降低心脏病风险的ω-3脂肪酸的水平比普通产品高出50%。                Matthew Staver for The New York Times                                周二（2月9日），一项科学研究综述报告，有机肉类和牛奶在某些营养成分上与通过常规方式生产的同类产品间存在明显差异。尤其是，有机产品中有益于降低心脏病风险的ω-3脂肪酸的水平比普通产品高出50%。该综述由一国际科学家小组完成，其负责人，英格兰纽卡斯尔大学(Newcastle Un...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160223/c23fuller/" target="nyt-mirror">杀戮与腐败，时报记者在东南亚的十年生死记录</a>
-</h2>
-<p>强权者的子弹曾从我头上飞过。十年中，我在东南亚见证了苦难、战争、剥削和杀戮。这里的民众亲和友善，让人惊喜；但精英阶层的贪赃枉法、肆意妄为也让我感到绝望和痛苦。                Agnes Dherbeys for The New York Times                2010年4月，曼谷。泰国士兵面对着亲政府和反政府的两群示威者。                曼谷——在曼谷的中心地带，抗议者修建了看起来像是中世纪城墙的防御工事，还在上面插上了削尖的木桩。军方正准备把他们清理走。太阳落山时，我看到了倒戈加入抗议者行列的军方少将卡迪亚·萨瓦滴蓬(Khattiya Sa...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
