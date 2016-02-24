@@ -57,7 +57,7 @@
 </h2>
 <p>中国监管当局再次表现出对同性恋题材的不满，一部春节期间走红的同性恋题材网络剧被迫下线。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_iran_election_5_points" target="bbc-mirror">伊朗选举：你要知道的五件事</a>
 </h2>
