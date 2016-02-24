@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_us_china_sea_freedom" target="bbc-mirror">中美博弈：美军称舰机继续南海巡航</a>
+</h2>
+<p>美军太平洋司令部司令哈里斯海军上将在美国众议院军事委员会听证会上表示，由于南海的复杂局势，他将执行更多航行自由行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_taiwan_japan_228" target="bbc-mirror">台湾政府：二二八赔偿不适用于外国人</a>
 </h2>
 <p>针对台湾台北高等法院裁决一名日籍男子二二八事件受难应予赔偿，台湾内政部说，赔偿的法案并不适用于外国人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生被诉产品致癌判赔受害人7200万美元</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染兹卡病毒病例</a>
 </h2>
 <p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染兹卡病毒的报告，有关病例包括了孕妇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_china_north_korea_sanctions" target="bbc-mirror">中美外长会晤：加强对朝鲜制裁草案取得进展</a>
-</h2>
-<p>在中国外长王毅访美期间，中美双方在对朝鲜实施更严格制裁的联合国决议草案上取得进展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
