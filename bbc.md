@@ -69,7 +69,7 @@
 </h2>
 <p>在英国就欧盟公投前的宣传中，选民将被告知欧盟如何影响他们的日常生活。BBC记者以小见大，通过普通的英国香肠探讨了欧盟成员资格带来的利弊。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_uk_eu_gove" target="bbc-mirror">英国司法大臣就英欧关系问题挑战首相</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港财政司司长曾俊华在财政预算案演说中提到春节旺角冲突，称社会矛盾尖锐增加经济不稳定因素。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染寨卡病毒病例</a>
 </h2>
