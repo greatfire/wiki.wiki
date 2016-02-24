@@ -111,7 +111,7 @@
 </h2>
 <p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_trump_and_uk" target="bbc-mirror">美国大选：特朗普与英国究竟是敌是友？</a>
 </h2>
