@@ -44,7 +44,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0ww?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普党内初选又占先机</a>
 </h2>
@@ -93,7 +93,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0w6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港立法会补选 泛民主派版图势掀洗牌</a>
 </h2>
