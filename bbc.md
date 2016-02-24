@@ -51,7 +51,7 @@
 </h2>
 <p>从露骨性描述到杀人凶手自传，BBC中文网带您一览世界六大类经典“禁书”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_belgium_france_migrants" target="bbc-mirror">防移民潮 比利时和法国之间设边界检查</a>
 </h2>
