@@ -45,7 +45,7 @@
 </h2>
 <p>从露骨性描述到杀人凶手自传，BBC中文网带您一览世界六大类经典“禁书”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_belgium_france_migrants" target="bbc-mirror">防移民潮 比利时和法国之间设边界检查</a>
 </h2>
@@ -57,19 +57,19 @@
 </h2>
 <p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">太平洋美军司令：中国南海部署改变军事环境</a>
 </h2>
 <p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">美舰队司令：中国南海部署“改变军事环境”</a>
 </h2>
 <p>在中国外长王毅访美同时，美太平洋舰队司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_guantanamo_obama_closure" target="bbc-mirror">奥巴马再次试图关闭关塔那摩拘留营</a>
 </h2>
