@@ -21,9 +21,15 @@
 </h2>
 <p>针对台湾台北高等法院裁决一名日籍男子二二八事件受难应予赔偿，台湾内政部说，赔偿的法案并不适用于外国人。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200美元损失</a>
+</h2>
+<p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200万美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
@@ -111,13 +117,13 @@
 </h2>
 <p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染寨卡病毒的报告，有关病例包括了孕妇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染兹卡病毒病例</a>
 </h2>
 <p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染兹卡病毒的报告，有关病例包括了孕妇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_china_north_korea_sanctions" target="bbc-mirror">中美外长会晤：加强对朝鲜制裁草案取得进展</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_south_china_sea_china_warplanes_us" target="bbc-mirror">美国官员：中国在西沙永兴岛部署战机</a>
 </h2>
 <p>美国官员表示，中国已在南中国海西沙群岛永兴岛上部署战斗机。不久前，中国已在永兴岛上部署地对空导弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_china_wangjianlin_uk" target="bbc-mirror">中国首富王健林：英国脱离欧盟“弊大于利”</a>
-</h2>
-<p>就在英国政坛激辩是否要脱离欧盟的同时，到访英国的中国首富王健林发表了自己的看法。他说，若英国脱离欧盟，这终将被证明是一个“弊大于利”的决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
