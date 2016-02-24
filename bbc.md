@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_leland_yee_sentenced" target="bbc-mirror">华裔前加州参议员因走私枪支判刑五年</a>
+</h2>
+<p>美国地区联邦法院以走私枪支的罪名判处前加州参议员余胤良五年徒刑。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160224_monitoring_simp_trad" target="bbc-mirror">分析：中国与香港之间的“繁简矛盾”</a>
 </h2>
 <p>简体中文在香港使用的情况越来越多，引发了北京扩大在当地影响力的担忧。许多港人担心这可能会令香港的特征消失。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160224_hongkong_budget" target="bbc-mirror">香港预算案提旺角冲突　警告经济环境严峻</a>
 </h2>
 <p>香港财政司司长曾俊华在财政预算案演说中提到春节旺角冲突，称社会矛盾尖锐增加经济不稳定因素。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染寨卡病毒病例</a>
-</h2>
-<p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染寨卡病毒的报告，有关病例包括了孕妇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
