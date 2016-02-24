@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160224_press_review" target="bbc-mirror">英媒：中国食品业滥用抗生素导致儿童肥胖</a>
+</h2>
+<p>中国食品行业使用抗生素的现象非常普遍， 导致80%学童的身体中都被检测中抗生素。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_didcot_power_station" target="bbc-mirror">英国一废弃电厂拆除时坍塌 一死三失踪</a>
 </h2>
 <p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_tvb_chinese" target="bbc-mirror">再度敏感 香港电视普通话新闻配简体字幕</a>
 </h2>
 <p>香港老牌电视台TVB推出普通话节目为主的频道并配以简体字幕，引来诸多不满与批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑把中越之战写进新教科书</a>
-</h2>
-<p>越南教育部说，他们将考虑在新的教科书中包括中1979年中越两国边境战争的内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
