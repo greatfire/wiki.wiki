@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">革命30年，菲律宾人怀念独裁者的“黄金时代”</a>
+</h2>
+<p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人怀念曾经的“黄金年代”。                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·马...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160225/cc25hong/" target="nyt-mirror">中共英雄的历史真相，谁说了算？</a>
 </h2>
 <p>因为研究狼牙山五壮士的真相，作者遭遇连环官司，被毛派指为污蔑、颠覆英雄。但历史总要回归真实，歪曲真相甚至干预司法，是不明智的。                CFP                河北易县，狼牙山五壮士雕塑。                最近十几年，在言论相对自由的互联网上，中国大陆的老百姓对中共历史上塑造的英雄形象，包括黄继光、邱少云、“狼牙山五壮士”等，普遍表示质疑。这种质疑，反映了尊重常识、了解历史真相的愿望，既是老百姓的觉醒，也反映了民心民意——对中共宣传的不信任，乃至对中共的不满。中共对此的应对是，发动官方宣传机器。据一位军方背景的学者的说法，要“捍卫”英雄形象，意...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone该被破解吗？</a>
 </h2>
 <p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23chinaurban/" target="nyt-mirror">中国颁布新规叫停“奇奇怪怪的建筑”</a>
-</h2>
-<p>中共中央和国务院周日指示，要求防止修建“贪大、媚洋、求怪”的建筑物。受政策偏好改变的影响，各地公共建筑风格将趋保守，估计不会再有“大裤衩”之类的设计出现。                Johannes Eisele/Agence France-Presse — Getty Images                华东城市杭州的一个豪华地产项目中的埃菲尔铁塔复制品。                                    Kevin Frayer/Getty Images                    位于北京的宏大的央视大楼。                    ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
