@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_didcot_power_station" target="bbc-mirror">英国一废弃电厂拆除时坍塌 一死三失踪</a>
+</h2>
+<p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160224_fooc_visegrad" target="bbc-mirror">记者来鸿：V4要单打 欧盟心散了</a>
 </h2>
 <p>峰会充满火药味儿。代表中欧四国利益的维谢格拉德集团就移民问题强悍发声，给出单方行动的最后通牒，凸显欧盟裂痕加深。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>内地来港求学的学生，身分总是尴尬。即使港大校园里一天一天开着罢课大会，他们也只会在上课路上驻足观看片刻。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑把中越之战写进新教科书</a>
 </h2>
 <p>越南教育部说，他们将考虑在新的教科书中包括中1979年中越两国边境战争的内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑扩充教科书中越之战内容</a>
-</h2>
-<p>越南教育部说，他们将考虑在新的教科书中扩充1979年中越两国边境战争的内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
