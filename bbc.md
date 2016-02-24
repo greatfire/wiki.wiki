@@ -69,7 +69,7 @@
 </h2>
 <p>香港老牌电视台TVB推出普通话节目为主的频道并配以简体字幕，引来诸多不满与批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_vietnam_new_textbook" target="bbc-mirror">越南将考虑把中越之战写进新教科书</a>
 </h2>
