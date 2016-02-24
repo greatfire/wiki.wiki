@@ -28,11 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160225/cc25hong/" target="nyt-mirror">中共英雄的历史真相，谁说了算？</a>
+</h2>
+<p>因为研究狼牙山五壮士的真相，作者遭遇连环官司，被毛派指为污蔑、颠覆英雄。但历史总要回归真实，歪曲真相甚至干预司法，是不明智的。                CFP                河北易县，狼牙山五壮士雕塑。                最近十几年，在言论相对自由的互联网上，中国大陆的老百姓对中共历史上塑造的英雄形象，包括黄继光、邱少云、“狼牙山五壮士”等，普遍表示质疑。这种质疑，反映了尊重常识、了解历史真相的愿望，既是老百姓的觉醒，也反映了民心民意——对中共宣传的不信任，乃至对中共的不满。中共对此的应对是，发动官方宣传机器。据一位军方背景的学者的说法，要“捍卫”英雄形象，意...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">革命30年，菲律宾人怀念独裁者的黄金时代</a>
+</h2>
+<p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人怀念曾经的“黄金年代”。                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·马...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160225/c25korea/" target="nyt-mirror">韩国要求中国不要干涉其导弹部署</a>
 </h2>
 <p>韩国周三表示，与美国就反导防御系统展开的谈判，是根据该国的“自我防卫”需求进行的，告诫中国勿加干涉。此前中国驻韩大使曾对韩国发出强硬警告。                Jung Yeon-Je/Agence France-Presse — Getty Images                周二，韩国首尔，美国士兵经过抗议修建美国导弹防御系统的人群。                                    Saul Loeb/Agence France-Presse — Getty Images                    周二，美国国务卿约翰·克里（右）和中国外...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160224/c24mobile/" target="nyt-mirror">移动网络技术新竞赛：向5G时代进军</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23chinaurban/" target="nyt-mirror">中国颁布新规叫停“奇奇怪怪的建筑”</a>
 </h2>
 <p>中共中央和国务院周日指示，要求防止修建“贪大、媚洋、求怪”的建筑物。受政策偏好改变的影响，各地公共建筑风格将趋保守，估计不会再有“大裤衩”之类的设计出现。                Johannes Eisele/Agence France-Presse — Getty Images                华东城市杭州的一个豪华地产项目中的埃菲尔铁塔复制品。                                    Kevin Frayer/Getty Images                    位于北京的宏大的央视大楼。                    ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160223/t23blackoscarnods/" target="nyt-mirror">黑人演什么才能获得奥斯卡青睐？</a>
-</h2>
-<p>本届奥斯卡提名因无黑人而备受争议。纵观奥斯卡历史，仅有10名黑人女性曾获最佳女演员提名，其中9个为贫穷或低收入角色。黑人男性获提名角色也充斥着类似的坎坷故事。                Frank Connor/Columbia Pictures                威尔·史密斯在《拳王阿里》(2001)中饰演穆罕默德·阿里。                                    Lionsgate                    加布丽·西迪贝在《珍爱》(2009)中饰演克莱里丝·琼斯。                                   ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160223/t23tickets/" target="nyt-mirror">礼拜几买机票最便宜？</a>
-</h2>
-<p>通常人们认为周二的机票最划算，但真的有最适合买特价票的日子吗？取决于多种因素的机票价格，要想买到其中性价比最高的，勤于利用搜索服务，了解价格波动才是最佳方式。                Graham Roumieu                                有没有买到最便宜机票的最佳办法？很多旅行者认为周二是购买便宜机票的绝佳日子。长期以来，周二得到了旅行交易网站和各种出版物的赞美（包括本刊）。还有些旅行者可能听到权威人士宣布周三是最理想的日子。去年12月，为航空公司和旅行社处理机票业务的艾派迪(Expedia)和航空报告公司(the Airlines Reportin...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
