@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0sV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒报北京在南海部署战机 美国警告“军事化”</a>
 </h2>
@@ -74,7 +74,7 @@
 美军一艘驱逐舰去年曾进入南沙群岛（Spratly Islands）渚碧礁（Subi Reef）12海里以内。中国和菲律宾均对其声称拥有主权。中国外交部表示："对于任何国家的蓄意挑衅，中方都会坚决予以应对。"</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0no?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国正在谋求对东亚的控制”</a>
 </h2>
