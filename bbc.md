@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_china_wangjianlin_uk" target="bbc-mirror">中国首富王健林：英国脱离欧盟“弊大于利”</a>
+</h2>
+<p>就在英国政坛激辩是否要脱离欧盟的同时，到访英国的中国首富王健林发表了自己的看法。他说，若英国脱离欧盟，这终将被证明是一个“弊大于利”的决定。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_canada_pm_gay_parade" target="bbc-mirror">加拿大总理特鲁多将参加同性恋大游行</a>
 </h2>
 <p>多伦多同性恋自豪大游行组织者说，新总理杜鲁多将参加这次大游行。他将是首位参加该活动的国家首脑。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>叙利亚政府和主要叛军组织说，他们接受美国和俄国所宣布的停火协议，但是停火对象不包括伊斯兰国和努斯拉阵线。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_gates_data_debate" target="bbc-mirror">比尔·盖茨呼吁就&quot;恐怖&quot;数据进行辩论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160223_taipei_upsidedownhouse" target="bbc-mirror">与游客一起参观台北颠倒屋</a>
 </h2>
 <p>台湾一座颠倒别墅吸引了成百上千人前来参观，人们在此感受颠倒翻转的奇异感觉。让我们跟着游客一起来参观一下吧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160223_press_uk" target="bbc-mirror">英媒：“太子党”的势力到底有多大？</a>
-</h2>
-<p>周二（23日）的《独立报》和《金融时报》分别刊载了两篇有关中国太子党和电信设备巨头华为的文章。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
