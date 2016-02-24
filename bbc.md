@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_china_north_korea_sanctions" target="bbc-mirror">中美外长会晤：加强对朝鲜制裁草案取得进展</a>
+</h2>
+<p>在中国外长王毅访美期间，中美双方在对朝鲜实施更严格制裁的联合国决议草案上取得进展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_south_china_sea_china_warplanes_us" target="bbc-mirror">美国官员：中国在西沙永兴岛部署战机</a>
+</h2>
+<p>美国官员表示，中国已在南中国海西沙群岛永兴岛上部署战斗机。不久前，中国已在永兴岛上部署地对空导弹。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_china_wangjianlin_uk" target="bbc-mirror">中国首富王健林：英国脱离欧盟“弊大于利”</a>
 </h2>
 <p>就在英国政坛激辩是否要脱离欧盟的同时，到访英国的中国首富王健林发表了自己的看法。他说，若英国脱离欧盟，这终将被证明是一个“弊大于利”的决定。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_cambodia_royal_toilet" target="bbc-mirror">柬埔寨为迎接泰国公主访问打造豪华厕所</a>
 </h2>
 <p>柬埔寨东北部的官员说，他们为了迎接泰国诗琳通公主的到来特意花费了4万美元修建了一座厕所。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160223_hkreview_chinese_characters" target="bbc-mirror">香港观察：繁简汉字再起争议</a>
-</h2>
-<p>香港教育局的咨询文件提出让学生学习简体字，又有电视台开始播放简体字幕，在香港惹来阵阵的非议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160223_taipei_upsidedownhouse" target="bbc-mirror">与游客一起参观台北颠倒屋</a>
-</h2>
-<p>台湾一座颠倒别墅吸引了成百上千人前来参观，人们在此感受颠倒翻转的奇异感觉。让我们跟着游客一起来参观一下吧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
