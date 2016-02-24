@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_iran_election_5_points" target="bbc-mirror">伊朗选举：你要知道的五件事</a>
+</h2>
+<p>伊朗2月26日举行议会和专家委员会选举，这是伊朗去年签署核协议后首次举行选举。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
 </h2>
 <p>中国驻韩国大使邱国洪有关两国关系会因“萨德”问题而瞬间被破坏的言论引起不满，中国外交部发言人为此打圆场，怀疑媒体引述他讲话的准确性。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>BBC的《疯狂汽车秀》（Top Gear）节目前主持人杰里米•克拉克森在就种族歧视和攻击伤人案赔偿10万英镑后，向该节目制作人道歉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160224_vd_eu_sausage" target="bbc-mirror">视频：从普通香肠看作为欧盟成员的利弊</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>峰会充满火药味儿。代表中欧四国利益的维谢格拉德集团就移民问题强悍发声，给出单方行动的最后通牒，凸显欧盟裂痕加深。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_cn_hk_students_protest" target="bbc-mirror">港大来稿：校园罢课中的内地学生怎么看？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_canada_pm_gay_parade" target="bbc-mirror">加拿大总理特鲁多将参加同性恋大游行</a>
 </h2>
 <p>多伦多同性恋自豪大游行组织者说，新总理杜鲁多将参加这次大游行。他将是首位参加该活动的国家首脑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/02/160224_china_watch_residence_closure_open" target="bbc-mirror">透视中国：比较英国看中国的封闭小区</a>
-</h2>
-<p>中国决定逐步打开封闭的住宅小区和单位大院建设街区打通道路，招致许多人反对。比较英国的情况，更显出单位大院和封闭小区的中国特色。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
