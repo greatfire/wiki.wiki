@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
+</h2>
+<p>中国驻韩国大使邱国洪有关两国关系会因“萨德”问题而瞬间被破坏的言论引起不满，中国外交部发言人为此打圆场，怀疑媒体引述他讲话的准确性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_bbc_topgear_clarkson" target="bbc-mirror">BBC前汽车主持克拉克森向制作人道歉</a>
 </h2>
 <p>BBC的《疯狂汽车秀》（Top Gear）节目前主持人杰里米•克拉克森在就种族歧视和攻击伤人案赔偿10万英镑后，向该节目制作人道歉。</p>
@@ -46,6 +52,12 @@
 <p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_trump_and_uk" target="bbc-mirror">美国大选：特朗普与英国究竟是敌是友？</a>
+</h2>
+<p>有英国人建议禁止他入境、有议员猛烈批评他、他同时在苏格兰有重大投资，美国共和党总统参选人特朗普与英国有什么关系？</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160224_fooc_visegrad" target="bbc-mirror">记者来鸿：V4要单打 欧盟心散了</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_belgium_france_migrants" target="bbc-mirror">防移民潮 比利时和法国之间设边界检查</a>
 </h2>
 <p>比利时宣布，将在该国与法国之间设立边界控制，以防移民潮流入。比利时内政部长说，当局将在比法边界部署多达290名警察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">美太平洋司令：中国南海部署改变军事环境</a>
-</h2>
-<p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_us_china_scs_harris" target="bbc-mirror">太平洋美军司令：中国南海部署改变军事环境</a>
-</h2>
-<p>在中国外长王毅访美同时，美军太平洋总部司令哈里斯在国会作证，称中国南海军事部署“改变军事行动环境”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
