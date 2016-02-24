@@ -93,13 +93,13 @@
 </h2>
 <p>美国官员表示，中国已在南中国海西沙群岛永兴岛上部署战斗机。不久前，中国已在永兴岛上部署地对空导弹。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_china_wangjianlin_uk" target="bbc-mirror">中国首富王健林：英国脱离欧盟“弊大于利”</a>
 </h2>
 <p>就在英国政坛激辩是否要脱离欧盟的同时，到访英国的中国首富王健林发表了自己的看法。他说，若英国脱离欧盟，这终将被证明是一个“弊大于利”的决定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_canada_pm_gay_parade" target="bbc-mirror">加拿大总理特鲁多将参加同性恋大游行</a>
 </h2>
