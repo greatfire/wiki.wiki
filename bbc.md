@@ -21,7 +21,7 @@
 </h2>
 <p>多伦多同性恋自豪大游行组织者说，新总理杜鲁多将参加这次大游行。他将是首位参加该活动的国家首脑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_gch_6_banned_books" target="bbc-mirror">广角镜：自由世界的六大类“禁书”</a>
 </h2>
