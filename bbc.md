@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_cn_hk_students_protest" target="bbc-mirror">港大来稿：校园罢课中的内地学生怎么看？</a>
+</h2>
+<p>内地来港求学的学生，身分总是尴尬。即使港大校园里一天一天开着罢课大会，他们也只会在上课路上驻足观看片刻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
 </h2>
 <p>这架隶属尼泊尔塔拉航空公司的客机上共有23人，包括两个儿童和一名香港女性。</p>
@@ -56,6 +62,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_canada_pm_gay_parade" target="bbc-mirror">加拿大总理特鲁多将参加同性恋大游行</a>
 </h2>
 <p>多伦多同性恋自豪大游行组织者说，新总理杜鲁多将参加这次大游行。他将是首位参加该活动的国家首脑。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/02/160224_china_watch_residence_closure_open" target="bbc-mirror">透视中国：比较英国看中国的封闭小区</a>
+</h2>
+<p>中国决定逐步打开封闭的住宅小区和单位大院建设街区打通道路，招致许多人反对。比较英国的情况，更显出单位大院和封闭小区的中国特色。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_gates_data_debate" target="bbc-mirror">比尔·盖茨呼吁就&quot;恐怖&quot;数据进行辩论</a>
 </h2>
 <p>在苹果与联邦调查局就是否解密被打死的恐怖袭击人的苹果手机一事发生争执之后，盖茨说，应该就政府的有关要求进行辩论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_china_gatedcommunities" target="bbc-mirror">聚焦：拆除小区围墙新政引发民众热议</a>
-</h2>
-<p>中国新颁布的城市规划建设规定中“已建成的住宅小区和单位大院要逐步打开”的条文引发热烈辩论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_taiwan_ma_lawsuit" target="bbc-mirror">绿营立委指马英九收非法政治献金败诉</a>
-</h2>
-<p>台湾的台北地方法院裁决知名的民进党立法委员段宜康，应该赔偿台湾总统马英九60万元新台币（近2万美元）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
