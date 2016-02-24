@@ -17,6 +17,139 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I18N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美利坚绝望共和国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是三连胜。继在东部的新罕布什尔、南部的南卡罗来纳这两个州之后，特朗普表明，自己也能在西部取胜。他以得票率超20%的明显优势，将剩下的两个重量级竞争对手克鲁兹和卢比奥远远抛在后头。</p>
+<p>
+<b>现在一切都有可能</b></p>
+<p>
+目前，一切都成为可能。最终，不仅是特朗普会成为共和党的总统候选人，而且，他入主白宫也不会是意外。因为，预期会成为民主党总统候选人的希拉里·克林顿在其长期政治生涯中过失太多，前途叵测。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19070603/18846743" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18846743_404,00.jpg" alt="Pohl Ines Kommentarbild App " title="本文作者"></a>
+<p>本文作者</p>
+</div>
+<p>因此之故，对许多温和派共和党人来说，内华达初选不啻是痛苦之夜。他们当中有不少人曾希望，在杰布·布什急流勇退后，他的支持者们会转向卢比奥。但很明显，这是一厢情愿。就内容层面看，这一状况甚至完全可以理解：虽说这位来自佛罗里达的参议员是温和派阵营的硕果仅存的唯一希望所在，但是，无论是涉及女性的角色、同性恋平等权抑或涉及禁止酷刑，他的观点同特朗普一样落伍。这不是杰布·布什所持、并得到支持的观点。</p>
+<p>
+而这样的一位政治家居然被当作温和派力量的希望所在，这一点本身便说明了共和党向右滑出了有多远。</p>
+<p>
+不过，正如人们不能指责特朗普成功一样，它并非卢比奥的过错，其实，它是那个长期来拒绝正视现实的那个党的问题。这个党不愿看到，它潜在的选民们已处在何等绝望的地步、何等容易受到不负责任的拯救许诺和大话的煽惑。</p>
+<p>
+<b>特朗普即将大功告成？</b></p>
+<p>
+时不我待。特朗普及其一班人马正踌躇满怀，他们绝不会错失良机，将连下三城的战绩转化为更多选票。很有可能，特朗普在"超级星期二"会继续其凯旋之旅，并从那里直奔华盛顿。</p>
+<p>
+在自由派知识分子中已出现首批声音，他们公开考虑，登记加入共和党，借此施加影响。这是内华达初选之夜后的美利坚绝望国。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I18E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆新年案第一判：抢手机者被判六个月缓刑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）科隆地方法院认定一名23岁的摩洛哥男子在新年夜当晚犯下偷盗罪和持有毒品罪，并因此判处其六个月缓刑，并罚款100欧元。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%8D%E5%AE%89%E7%9A%84%E5%BE%B7%E5%9B%BD%E4%BA%BA/a-19014598" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：不安的德国人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>难民问题如今是主宰德国的问题。德国之声总编Alexander Kudascheff认为，这让德国社会必须面对前所未有的考验。 (31.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E9%80%9A%E8%BF%87%E6%B3%95%E6%A1%88-%E9%A9%B1%E9%80%90%E5%A4%96%E5%9B%BD%E7%8A%AF%E7%BD%AA%E5%88%86%E5%AD%90%E6%9B%B4%E5%AE%B9%E6%98%93/a-19007171" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林通过法案 驱逐外国犯罪分子更容易</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>未来，德国驱逐外国犯罪分子将变得相对容易，联邦内阁已经通过了相关法案。此外，德国执政党将在周四举行峰会，可能对难民家庭团聚也做出限制。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%B2%E7%8B%BC%E5%8F%88%E4%B8%8D%E6%94%BE%E5%80%92%E8%87%AA%E5%B7%B1/a-19002983" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">防"狼"又不"放倒"自己</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>科隆跨年夜性侵事件过后，越来越多女性随身携带强光手电筒、胡椒喷雾等自卫工具。而在使用时如何才能做到防"狼"但不"放倒"自己？ (25.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%80%A7%E4%BE%B5-%E4%B8%8D%E5%8F%AA%E7%A7%91%E9%9A%86%E6%9C%89/a-19000336" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">跨年夜性侵 不只科隆有</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦刑警总局的一份报告显示，跨年夜的大规模性侵、盗窃案件不仅仅在科隆发生。12个联邦州内的众多城市也都有类似事件。不过，报告同时指出，作案者通常并没有事先串通。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E6%8B%9F%E4%BF%AE%E6%B3%95%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%B0%86%E6%9B%B4%E5%AE%B9%E6%98%93%E8%A2%AB%E9%81%A3%E8%BF%94/a-18974610" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德拟修法：外国人犯罪将更容易被遣返</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在科隆等多个德国城市公共场所新年夜间发生大规模性骚扰事件后，联邦政府计划在立法方面做出反应，对刑事犯罪的外国人降低遣返门槛。 (12.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E7%9C%8B%E7%A7%91%E9%9A%86%E4%BA%8B%E4%BB%B6/a-18971649" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际媒体看科隆事件</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国8200万人口中，20多岁的人口不到1000万。《纽约时报》的观点文章认为，在短时间内涌入100万年轻男性为主的难民，所带来的变化将是空前的。而其他西方媒体也持续关注科隆新年夜骚乱事件所引发的新一轮关于难民潮的讨论。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A9%86%E6%96%AF%E6%9E%97%E5%9B%A2%E4%BD%93%E5%BE%B7%E5%9B%BD%E4%BB%87%E8%A7%86%E4%BC%8A%E6%96%AF%E5%85%B0%E6%83%85%E7%BB%AA%E5%8D%87%E6%B8%A9/a-18971530" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">穆斯林团体：德国仇视伊斯兰情绪升温</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上周日晚间，科隆发生几起针对外国人的袭击案件。目前袭击者的身份仍未查明。德国穆斯林团体抗议跨年夜后德国仇视伊斯兰的情绪在升温。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%98%B2%E8%BA%AB%E6%AD%A6%E5%99%A8%E9%94%80%E9%87%8F%E7%8B%82%E6%B6%A8/a-18967342" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国防身武器销量狂涨</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年以来德国境内购买防卫性武器的人员数量越来越多。很显然和德国人内心安全感减少有关。科隆跨年夜大规模性骚扰案件发生后，更是出现大量女性争抢购买“防狼”胡椒喷雾的现象。 (08.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>2015年12月31日当晚23点刚过时，一名20岁妇女拿出手机拍摄科隆大教堂，身份为避难申请者的作案男子此后试图偷窃手机。他在庭前承认罪行，并表示悔意。此外，他在案发现场被抓获时身上还携带0.1克的毒品安非他命。</p>
+<p>
+20岁的受害人作为证人出庭。按照她的陈述，事发当时她正与一些朋友在科隆大教堂迎接新年到来。当她拿出手机拍摄科隆大教堂时，作案人从身后抢夺手机，并试图逃逸。受害人紧追不舍，并最终将其抓获。此后，作案人将这部价值350欧元的手机交还给她。</p>
+<p>
+该名女性还表示，她在火车站前广场遭到触摸骚扰。但由于现场人数太多，她无法指认作案者是谁。而被控男子则通过其律师否认曾参与任何性侵行为。</p>
+<p>
+在犯案之前，被告生活在德国西部城市明斯特附近的一处难民临时住宿场所。今年1月1日开始，该男子因为涉案而被遭拘留。判决公布后，其拘禁期也宣告结束。不过本案判决结果对于作案者的避难权益会产生怎样的影响，目前仍是未知之数。</p>
+<p>
+周三还将有科隆新年夜事件的涉案者出庭受审。在另一起案件中，两名年轻男子同样因为涉县偷盗而受到起诉。他们被控偷窃一个装有照相机的手袋。</p>
+<p>
+2015年12月31日晚间，大量年轻男子在科隆火车站附近主要针对年轻女子进行逃到或性侵行为。据称，作案者主要来自北非和阿拉伯的移民群体。迄今为止科隆检方已经得到约1100份报案，并对数十名嫌疑人展开调查。</p>
+<p>
+石涛/洪沙（法新社，福音新闻社）</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I16w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“党媒姓党”，强势语调之下透露绝望？</a>
 </h2>
 <p>
@@ -658,65 +791,6 @@ rechts
 除了重新回到德国，还有些出国圣战者在伊拉克或叙利亚当地战死。《世界报》援引德国安全机关的数据指出，从德国出境的极端伊斯兰武装分子中，战死者超过130人，其中一些人系因发动自杀式袭击而亡。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I0Gm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冲击英国渡轮  法国法院判决六名难民入狱</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）1月23日，一场难民与活动人士举行的示威活动后，约150-300人前往法国加来（Calais）设有围栏的港口。在被警方带走前，约数十人得以登上一艘英国渡轮。六人被逮捕。</p>
-<p>
-受审的除一名叙利亚人、一名苏丹人、四名阿富汗人外，还有两名活动人士，后者各被处以300欧元罚款。由于六名难民已在监狱中被拘押1个月等候审理，宣判后他们立即获释。</p>
-<p>
-<b>清理"丛林"</b></p>
-<p>
-这一宣判于周一（2月23日）作出。周二晚当地时间19点，即是加来南部名为"丛林"的难民营被清理的最后期限。</p>
-<p>
-据加来地方政府信息，目前约有3700人生活在"丛林"难民营中。法国内政部长表示，清理工作将采取劝说方式进行，会尊重人的尊严。</p>
-<p>
-<b>批评</b></p>
-<p>
-清理"丛林"难民营的消息受到慈善组织以及知名人士的批评。许多难民来自内战和冲突国家叙利亚、伊拉克和阿富汗，还有一些难民来自非洲人权状况恶劣的国家。</p>
-<p>
-法国有关部门希望他们转移至附近有取暖设备的集装箱改建房中，或者该国其它地方的欢迎中心，并重新考虑想要抵达英吉利海峡对面英国的梦想。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I0Cb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国智库：中国在南中国海部署雷达设施</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）华盛顿战略与国际问题研究中心（CSIS）"亚洲海事透明计划"周一（2月22日）报道称，中国可能在南中国海争议岛礁部署了雷达设施。</p>
-<p>
-这一结论是基于今年1月、2月的卫星图片。图片显示，华阳礁（Cuarteron Reef）上的设施修建几近完成，这个人工岛屿目前的面积达到大约52英亩（21.5万平方米）。</p>
-<p>
-"在岛礁北部，可能安装了两座雷达塔，在岛礁南部，一些65英尺的杆子被矗立起来。"报告表示，这些杆子可能是高频雷达的天线杆，而安装该雷达设施将大大加强中国对南海南部地面和空中的监控能力。</p>
-<p>
-"亚洲海事透明计划"报告同时表示，图片显示，中国似乎已经在岛礁北部修建了一个（地下）掩体、一个灯塔、一个直升机停机坪、通信设备和一个装载着起重机的码头。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19067021/19056565" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19056565_404,00.jpg" alt="Satellitenbild Woody Island " title="永兴岛的卫星图片"></a>
-<p>永兴岛的卫星图片</p>
-</div> <p>
-<b>中美外长周二会面</b></p>
-<p>
-上周，中国间接证实了在位于帕拉塞尔群岛（中称西沙群岛）的永兴岛部署"武器"，表示"有权在本国领土上部署防御设施"。</p>
-<p>
-周二（2月23日），中国外长王毅将前往华盛顿与美国外长克里会面，南海问题预计将是会谈内容之一。</p>
-<p>
-克里上周对媒体表示，每天都有证据显示，中国在南海的军事化正在加强，这非常引人担忧。美国总统奥巴马也在上周呼吁拿出缓解该地区紧张的"具体步骤"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
