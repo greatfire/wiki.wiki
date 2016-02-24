@@ -27,19 +27,19 @@
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200万美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_online_gay_drama_china" target="bbc-mirror">中国走红同性恋题材网络剧被迫下架</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_trump_and_uk" target="bbc-mirror">美国大选：特朗普与英国究竟是敌是友？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>内地来港求学的学生，身分总是尴尬。即使港大校园里一天一天开着罢课大会，他们也只会在上课路上驻足观看片刻。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
 </h2>
