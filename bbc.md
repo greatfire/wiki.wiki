@@ -99,7 +99,7 @@
 </h2>
 <p>在中国外长王毅访美期间，中美双方在对朝鲜实施更严格制裁的联合国决议草案上取得进展。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_south_china_sea_china_warplanes_us" target="bbc-mirror">美国官员：中国在西沙永兴岛部署战机</a>
 </h2>
