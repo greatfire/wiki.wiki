@@ -33,7 +33,7 @@
 </h2>
 <p>从露骨性描述到杀人凶手自传，BBC中文网带您一览世界六大类经典“禁书”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160223_belgium_france_migrants" target="bbc-mirror">防移民潮 比利时和法国之间设边界检查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>白宫称已再次向国会呈交新计划，希望能在奥巴马政府任期内关闭关塔那摩拘留营。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160223_hongkong_tvb_chinese" target="bbc-mirror">再度敏感 香港电视普通话新闻配简体字幕</a>
 </h2>
