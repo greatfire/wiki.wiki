@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染寨卡病毒病例</a>
+</h2>
+<p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染寨卡病毒的报告，有关病例包括了孕妇。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160224_us_zika_sex" target="bbc-mirror">美国调查疑似性接触感染兹卡病毒病例</a>
 </h2>
 <p>美国疾病控制与预防中心表示正调查14例怀疑透过性接触感染兹卡病毒的报告，有关病例包括了孕妇。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160223_coc_china_residential" target="bbc-mirror">大家谈中国：围墙、封闭式小区与房价</a>
 </h2>
 <p>“原则上不再建设封闭住宅小区”，当局的有关意见一出台，引来网友们的种种议论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160223_eu_britain_businesses_open_letter" target="bbc-mirror">脱欧还是留欧？英国商界发声</a>
-</h2>
-<p>英国将就是否脱离欧盟举行全民公投。是走是留，英国商界也介入其中，毕竟事关真金白银。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
