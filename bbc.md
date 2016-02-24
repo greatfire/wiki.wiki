@@ -105,7 +105,7 @@
 </h2>
 <p>有英国人建议禁止他入境、有议员猛烈批评他、他同时在苏格兰有重大投资，美国共和党总统参选人特朗普与英国有什么关系？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160224_fooc_visegrad" target="bbc-mirror">记者来鸿：V4要单打 欧盟心散了</a>
 </h2>
