@@ -63,7 +63,7 @@
 </h2>
 <p>本周公布的《2016胡润全球富豪榜》显示，中国顶尖富豪的财富总和已经达到1.4万亿美元。这一数字基本相当于2014年韩国的国内生产总值（GDP）。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_analysis_foxconn_sharp_takeover" target="bbc-mirror">分析：日本夏普接受台湾鸿海收购的两点启示</a>
 </h2>
