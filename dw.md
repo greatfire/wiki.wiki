@@ -76,7 +76,7 @@ rechts
 8000万的德国人中五分之一都有移民背景，也就是说，他们自身、父母，或者祖父母都有可能是通过移民方式来到德国。去年年底，由民意研究机构YouGov受《周日世界报》（Welt am Sonntag）委托进行的问卷调查显示，40%有移民背景的德国人认为不应该接受这么多数量的难民，没有移民背景的德国人中45%也这么认为；另一项对比差距就更小了：24%有移民背景的德国人认为根本不应该再继续接纳难民，持同样想法的没有移民背景的德国人比例为25%。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1aD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科研检验：德国畅销啤酒均含除草剂</a>
 </h2>
@@ -119,7 +119,7 @@ Warsteiner Pils的生产商WARSTEINER集团向德国之声表示，目前该公�
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1Zs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">胡润排行榜的六宗"最"和引发的争议</a>
 </h2>
