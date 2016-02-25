@@ -21,7 +21,7 @@
 </h2>
 <p>中国外长王毅在华盛顿智库国际战略中心演讲时指责其他国家也在南海岛礁上建设设施，他呼吁西方媒体不要选择性地只看中国的动作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_malaysian_proverbs_art" target="bbc-mirror">小手机大文化——画笔下的马来谚语</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_jimmy_savile_bbc_report" target="bbc-mirror">已故BBC主持人萨维尔性侵报告出炉</a>
 </h2>
 <p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160225_twletter_tw_sun_yat-sen" target="bbc-mirror">台湾来鸿：孙中山的国父法律地位</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在民族尊严和经济现实之间，夏普选择了后者。拥有了夏普的富士康，其苹果电子产品又会出现怎样的变化呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160225_coc_luoyang_pray_bridge" target="bbc-mirror">大家谈中国：求苍天不如求质量</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>挑肥拣瘦？又想马跑又要马不吃草？英国抉择与欧盟分合之际，瑞士人说，多年吵闹其实并不理想。离了确实能活，但肯定不容易。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_forbes_30_under_30_asia" target="bbc-mirror">青年力量：福布斯公布首份亚洲“30岁以下创业者”名单</a>
 </h2>
