@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_mh370_damage_claim" target="bbc-mirror">马航370：一乘客家属索赔760万美元</a>
+</h2>
+<p>2014年3月8日马航370失事，包括K·斯蕊·德维的丈夫在内的239人遇难, 其中绝大多数为中国乘客。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160225_china_us_sea_wangyi" target="bbc-mirror">王毅华盛顿智库演讲为中国南海行动辩护</a>
 </h2>
 <p>中国外长王毅在华盛顿智库国际战略中心演讲时指责其他国家也在南海岛礁上建设设施，他呼吁西方媒体不要选择性地只看中国的动作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">台湾鸿海收到新信息 将延迟入主夏普</a>
 </h2>
 <p>鸿海表示，这一决定是在其团队收到夏普的一份“关键文件”后作出的。该公司表示，需要进一步厘清这份文件内容，从而继续这笔交易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160225_apple_fbi" target="bbc-mirror">加州枪击案解锁争议：苹果总裁库克批评FBI处事手法</a>
-</h2>
-<p>美国苹果公司总裁库克亮相全国媒体，抨击联邦调查局逼令其解锁加州圣贝纳迪诺枪击案嫌犯法鲁克的iPhone手机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
