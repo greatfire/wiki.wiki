@@ -738,7 +738,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1Wm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">无一生还 发现尼泊尔坠机遇难者尸体</a>
 </h2>
@@ -769,7 +769,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1T3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆欲加大反恐宣传：“边唱边学”？</a>
 </h2>
