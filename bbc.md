@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_china_stock_market_fall_sharply_before_g20" target="bbc-mirror">G20财长会前交易日 中国股市大跌逾6%</a>
+</h2>
+<p>20国集团财政及央行行长会议前夕，中国资本市场的颓势似乎在印证国际机构和美国方面对于世界经济和中国经济的担忧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
 </h2>
 <p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160225_apple_fbi" target="bbc-mirror">加州枪击案解锁争议：苹果总裁库克批评FBI处事手法</a>
 </h2>
 <p>美国苹果公司总裁库克亮相全国媒体，抨击联邦调查局逼令其解锁加州圣贝纳迪诺枪击案嫌犯法鲁克的iPhone手机。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_australia_defence_spending_china" target="bbc-mirror">澳大利亚增拨国防预算应对中国军力扩张</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160224_press_review" target="bbc-mirror">英媒：中国食品业滥用抗生素导致儿童肥胖</a>
 </h2>
 <p>中国食品行业使用抗生素的现象非常普遍， 导致80%学童的身体中都被检测中抗生素。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_didcot_power_station" target="bbc-mirror">英国一废弃电厂拆除时坍塌 一死三失踪</a>
-</h2>
-<p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
