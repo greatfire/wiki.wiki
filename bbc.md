@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_analysis_foxconn_sharp_takeover" target="bbc-mirror">分析：日本夏普接受台湾鸿海收购的两点启示</a>
+</h2>
+<p>在民族尊严和经济现实之间，夏普选择了后者。拥有了夏普的富士康，其苹果电子产品又会出现怎样的变化呢？</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160225_coc_luoyang_pray_bridge" target="bbc-mirror">大家谈中国：求苍天不如求质量</a>
 </h2>
 <p>洛河大桥在开工前举行祭祀仪式，目的是为了祈求上天的保佑，以保护大桥工程安全。做事如此迷信荒唐，岂能保证工程质量？</p>
@@ -41,9 +47,21 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_myanmar_poppy_clash" target="bbc-mirror">缅甸克钦邦基督教禁毒 民兵与罂粟农冲突</a>
+</h2>
+<p>与中国云南接壤的缅甸克钦邦有基督教禁毒民兵试图摧毁罂粟作物，与农民打斗，消息称有数人受伤。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
 </h2>
 <p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">台湾鸿海收到新信息 将延迟入主夏普</a>
+</h2>
+<p>鸿海表示，这一决定是在其团队收到夏普的一份“关键文件”后作出的。该公司表示，需要进一步厘清这份文件内容，从而继续这笔交易。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_online_gay_drama_china" target="bbc-mirror">中国走红同性恋题材网络剧被迫下架</a>
 </h2>
 <p>中国监管当局再次表现出对同性恋题材的不满，一部春节期间走红的同性恋题材网络剧被迫下线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_iran_election_5_points" target="bbc-mirror">伊朗选举：你要知道的五件事</a>
-</h2>
-<p>伊朗2月26日举行议会和专家委员会选举，这是伊朗去年签署核协议后首次举行选举。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
-</h2>
-<p>中国驻韩国大使邱国洪有关两国关系会因“萨德”问题而瞬间被破坏的言论引起不满，中国外交部发言人为此打圆场，怀疑媒体引述他讲话的准确性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_bbc_topgear_clarkson" target="bbc-mirror">BBC前汽车主持克拉克森向制作人道歉</a>
-</h2>
-<p>BBC的《疯狂汽车秀》（Top Gear）节目前主持人杰里米•克拉克森在就种族歧视和攻击伤人案赔偿10万英镑后，向该节目制作人道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
