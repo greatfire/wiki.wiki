@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_forbes_30_under_30_asia" target="bbc-mirror">青年力量：福布斯公布首份亚洲“30岁以下创业者”名单</a>
+</h2>
+<p>福布斯周四发布第一份亚洲版“30位30岁以下创业者”榜单，以“改变世界的潜力”为标准，选出10个领域300位杰出青年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_china_stock_market_fall_sharply_before_g20" target="bbc-mirror">G20财长会前交易日 中国股市大跌逾6%</a>
 </h2>
 <p>20国集团财政及央行行长会议前夕，中国资本市场的颓势似乎在印证国际机构和美国方面对于世界经济和中国经济的担忧。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_uk_eu_gove" target="bbc-mirror">英国司法大臣就英欧关系问题挑战首相</a>
 </h2>
 <p>英国司法大臣戈夫质疑卡梅伦首相有关英国和欧盟关系谈判结果的法律约束性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160224_press_review" target="bbc-mirror">英媒：中国食品业滥用抗生素导致儿童肥胖</a>
-</h2>
-<p>中国食品行业使用抗生素的现象非常普遍， 导致80%学童的身体中都被检测中抗生素。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
