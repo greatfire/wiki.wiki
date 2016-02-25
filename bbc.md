@@ -33,7 +33,7 @@
 </h2>
 <p>马来西亚雪兰莪州的艺术家海茹·安努阿从儿时学会的谚语中找到灵感，在他身处逆境时创作出一系列独特的作品。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_djibouti_port_navy" target="bbc-mirror">中国海军立足印度洋 吉布提保障基地动工</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国著名华裔城市规划专家杨威博士对BBC中文网表示，城市规划以人为本，才有助于安居、易行、商业繁荣和社会和谐。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_beijing_overtakes_new_york" target="bbc-mirror">报告显示中国顶尖富豪财富总和可抵韩国GDP</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在民族尊严和经济现实之间，夏普选择了后者。拥有了夏普的富士康，其苹果电子产品又会出现怎样的变化呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160225_coc_luoyang_pray_bridge" target="bbc-mirror">大家谈中国：求苍天不如求质量</a>
 </h2>
