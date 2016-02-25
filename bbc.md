@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_beijing_overtakes_new_york" target="bbc-mirror">报告显示中国顶尖富豪财富总和可抵韩国GDP</a>
+</h2>
+<p>本周公布的《2016胡润全球富豪榜》显示，中国顶尖富豪的财富总和已经达到1.4万亿美元。这一数字基本相当于2014年韩国的国内生产总值（GDP）。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_analysis_foxconn_sharp_takeover" target="bbc-mirror">分析：日本夏普接受台湾鸿海收购的两点启示</a>
 </h2>
 <p>在民族尊严和经济现实之间，夏普选择了后者。拥有了夏普的富士康，其苹果电子产品又会出现怎样的变化呢？</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>福布斯周四发布第一份亚洲版“30位30岁以下创业者”榜单，以“改变世界的潜力”为标准，选出10个领域300位杰出青年。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_china_stock_market_fall_sharply_before_g20" target="bbc-mirror">G20财长会前交易日 中国股市大跌逾6%</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200万美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_online_gay_drama_china" target="bbc-mirror">中国走红同性恋题材网络剧被迫下架</a>
-</h2>
-<p>中国监管当局再次表现出对同性恋题材的不满，一部春节期间走红的同性恋题材网络剧被迫下线。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
