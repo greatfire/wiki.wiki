@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160225/c25db-arbitration/" target="nyt-mirror">美国百岁老人被室友杀害，引发养老院仲裁纠纷</a>
+</h2>
+<p>2009年，美国百岁老人巴洛被勒死在养老院里，凶手是她97岁的室友。此后，巴洛的儿子一直尝试起诉养老院，却屡次因不合理条款和仲裁保密性的原则而遭遇挑战。                Ian Thomas Jansen-Lonnquist for The New York Times                斯科特·巴洛的身影映在母亲伊丽莎白·巴洛的照片上。后者2009年在一家养老院被杀。                                    Ian Thomas Jansen-Lonnquist for The New York Times               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160225/c25chinaguidedog/" target="nyt-mirror">被抢走的北京导盲犬失而复得</a>
 </h2>
 <p>北京一位盲人的导盲犬被抢，引起格外关注。第二天，狗的主人说，这只狗回来了，身上带有一张字条，写着“请原谅我们”。北京警方称希望抢狗人投案自首。                    Courtesy of Tian Fengbo                    乔乔近照。                    香港——北京一位盲人的导盲犬被抢，引发了警方和媒体的格外关注。本周二晚，狗主人说导盲犬已经找到，身上还带着一张请求原谅的字条。这只狗名叫乔乔，是黑色的拉布拉多，为田凤波担任导盲犬已经六年。田凤波本周三表示，就在他和家人准备出门继续寻找的时候，乔乔跑了过来。“她情况不错，”田凤波在接...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160224/t24well-liquor/" target="nyt-mirror">买酒多交税可以有效阻止淋病传染？</a>
 </h2>
 <p>马里兰州提高酒类税带来了一个意想不到的后果：新发淋病感染率急剧下降。近期一项研究显示两者存在密切关联。研究者认为，饮酒的减少降低了各类不安全性行为的发生几率。                Ruth Fremson/The New York Times                                 2011年，马里兰州提高了酒类税，随即新发淋病感染率就急剧下降。研究人员现已确定这两个事件之间存在密切关联。这项研究发表在《美国预防医学杂志》(American Journal of Preventive Medicine)上，它使用了三个对照组来排除感染率下降的其他解释。第一个对...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160224/t24iran/" target="nyt-mirror">伊朗提高追杀英国小说家拉什迪的赏金</a>
-</h2>
-<p>1989年，伊朗前最高精神领袖霍梅尼发布了刺杀英国作家拉什迪的悬赏令。日前，一群立场强硬的伊朗新闻媒体组织称，它们募集了60万美元，用于提高刺杀拉什迪的赏金。                Sara Krulwich/The New York Times                萨尔曼·拉什迪8月在纽约。他因1989年出版的书《撒旦诗篇》，遭到“法特瓦”追杀。                一群立场强硬的伊朗新闻媒体组织称，它们已经募集了60万美元，用于提高刺杀英国小说家萨尔曼·拉什迪(Salman Rushdie)的赏金。1989年，伊朗前最高精神领袖阿亚图拉·鲁霍拉·霍梅尼(Ayat...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
