@@ -99,13 +99,13 @@
 </h2>
 <p>20国集团财政及央行行长会议前夕，中国资本市场的颓势似乎在印证国际机构和美国方面对于世界经济和中国经济的担忧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_myanmar_poppy_clash" target="bbc-mirror">缅甸克钦邦基督教禁毒 民兵与罂粟农冲突</a>
 </h2>
 <p>与中国云南接壤的缅甸克钦邦有基督教禁毒民兵试图摧毁罂粟作物，与农民打斗，消息称有数人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
 </h2>
