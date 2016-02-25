@@ -32,7 +32,7 @@
 </h2>
 <p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人怀念曾经的“黄金年代”。                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·马...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160225/cc25hong/" target="nyt-mirror">中共英雄的历史真相，谁说了算？</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>韩国周三表示，与美国就反导防御系统展开的谈判，是根据该国的“自我防卫”需求进行的，告诫中国勿加干涉。此前中国驻韩大使曾对韩国发出强硬警告。                Jung Yeon-Je/Agence France-Presse — Getty Images                周二，韩国首尔，美国士兵经过抗议修建美国导弹防御系统的人群。                                    Saul Loeb/Agence France-Presse — Getty Images                    周二，美国国务卿约翰·克里（右）和中国外...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160224/c24mobile/" target="nyt-mirror">移动网络技术新竞赛：向5G时代进军</a>
 </h2>
