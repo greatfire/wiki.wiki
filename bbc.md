@@ -51,19 +51,19 @@
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200万美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_online_gay_drama_china" target="bbc-mirror">中国走红同性恋题材网络剧被迫下架</a>
 </h2>
