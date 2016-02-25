@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_malaysian_proverbs_art" target="bbc-mirror">小手机大文化——画笔下的马来谚语</a>
+</h2>
+<p>马来西亚雪兰莪州的艺术家海茹·安努阿从儿时学会的谚语中找到灵感，在他身处逆境时创作出一系列独特的作品。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_djibouti_port_navy" target="bbc-mirror">中国海军立足印度洋 吉布提保障基地动工</a>
 </h2>
 <p>中国国防部表示，中国在吉布提建设保障设施的基础工程建设已经启动。竣工后，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>寨卡病毒已经扩散到了全球多个国家，并被WHO列为全球紧急公共卫生事件。在该病毒蔓延初期，一张男婴照片传遍了互联网。这名男婴是谁？来听她母亲的讲述…</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_uk_urbanplanning_yangwei" target="bbc-mirror">访谈：小区拆墙到城市规划 英国也走过弯路</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_australia_defence_spending_china" target="bbc-mirror">澳大利亚增拨国防预算应对中国军力扩张</a>
 </h2>
 <p>澳大利亚总理特恩布尔在坎陪拉表示，为了应对中国在亚太地区的崛起，澳大利亚将在未来十年增加300亿澳元国防预算。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_imf_report_before_g20" target="bbc-mirror">IMF警告：世界经济正进一步衰退</a>
-</h2>
-<p>发达经济体经济增速仍处于底线以下，与此同时一些国家的需求持续走弱，增长复苏的势头仍不明朗。IMF呼吁20国集团采取新措施保护最为脆弱的经济体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
