@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160225_fooc_eu_uk_switzerland" target="bbc-mirror">记者来鸿：英国“闹离婚”瑞士作榜样？</a>
+</h2>
+<p>挑肥拣瘦？又想马跑又要马不吃草？英国抉择与欧盟分合之际，瑞士人说，多年吵闹其实并不理想。离了确实能活，但肯定不容易。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_forbes_30_under_30_asia" target="bbc-mirror">青年力量：福布斯公布首份亚洲“30岁以下创业者”名单</a>
 </h2>
 <p>福布斯周四发布第一份亚洲版“30位30岁以下创业者”榜单，以“改变世界的潜力”为标准，选出10个领域300位杰出青年。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_leland_yee_sentenced" target="bbc-mirror">华裔前加州参议员因走私枪支判刑五年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160224_vd_eu_sausage" target="bbc-mirror">视频：从普通香肠看作为欧盟成员的利弊</a>
 </h2>
 <p>在英国就欧盟公投前的宣传中，选民将被告知欧盟如何影响他们的日常生活。BBC记者以小见大，通过普通的英国香肠探讨了欧盟成员资格带来的利弊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_uk_eu_gove" target="bbc-mirror">英国司法大臣就英欧关系问题挑战首相</a>
-</h2>
-<p>英国司法大臣戈夫质疑卡梅伦首相有关英国和欧盟关系谈判结果的法律约束性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
