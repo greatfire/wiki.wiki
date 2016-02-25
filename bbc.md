@@ -51,7 +51,7 @@
 </h2>
 <p>针对台湾台北高等法院裁决一名日籍男子二二八事件受难应予赔偿，台湾内政部说，赔偿的法案并不适用于外国人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生被诉产品致癌判赔受害人7200万美元</a>
 </h2>
