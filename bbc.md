@@ -33,7 +33,7 @@
 </h2>
 <p>福布斯周四发布第一份亚洲版“30位30岁以下创业者”榜单，以“改变世界的潜力”为标准，选出10个领域300位杰出青年。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_china_stock_market_fall_sharply_before_g20" target="bbc-mirror">G20财长会前交易日 中国股市大跌逾6%</a>
 </h2>

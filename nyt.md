@@ -56,7 +56,7 @@
 </h2>
 <p>韩国周三表示，与美国就反导防御系统展开的谈判，是根据该国的“自我防卫”需求进行的，告诫中国勿加干涉。此前中国驻韩大使曾对韩国发出强硬警告。                Jung Yeon-Je/Agence France-Presse — Getty Images                周二，韩国首尔，美国士兵经过抗议修建美国导弹防御系统的人群。                                    Saul Loeb/Agence France-Presse — Getty Images                    周二，美国国务卿约翰·克里（右）和中国外...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160225/c25zika/" target="nyt-mirror">美国新增14个疑似性传播兹卡病例</a>
 </h2>
