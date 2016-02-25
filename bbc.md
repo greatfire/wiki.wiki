@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_imf_report_before_g20" target="bbc-mirror">IMF警告：世界经济正进一步衰退</a>
+</h2>
+<p>发达经济体经济增速仍处于底线以下，与此同时一些国家的需求持续走弱，增长复苏的势头仍不明朗。IMF呼吁20国集团采取新措施保护最为脆弱的经济体。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_hungary_eu_migrants" target="bbc-mirror">反对分摊难民 匈牙利将就欧盟配额公投</a>
 </h2>
 <p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
@@ -51,19 +57,19 @@
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200万美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_online_gay_drama_china" target="bbc-mirror">中国走红同性恋题材网络剧被迫下架</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_cn_hk_students_protest" target="bbc-mirror">港大来稿：校园罢课中的内地学生怎么看？</a>
 </h2>
 <p>内地来港求学的学生，身分总是尴尬。即使港大校园里一天一天开着罢课大会，他们也只会在上课路上驻足观看片刻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_nepal_crash" target="bbc-mirror">尼泊尔小型客机坠毁 一名香港乘客遇难</a>
-</h2>
-<p>这架隶属尼泊尔塔拉航空公司的客机上共有23人，包括两个儿童和一名香港女性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
