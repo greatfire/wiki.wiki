@@ -27,7 +27,7 @@
 </h2>
 <p>美国地区联邦法院以走私枪支的罪名判处前加州参议员余胤良五年徒刑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160224_monitoring_simp_trad" target="bbc-mirror">分析：中国与香港之间的“繁简矛盾”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美军太平洋司令部司令哈里斯海军上将在美国众议院军事委员会听证会上表示，由于南海的复杂局势，他将执行更多航行自由行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_taiwan_japan_228" target="bbc-mirror">台湾政府：二二八赔偿不适用于外国人</a>
 </h2>
