@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_hurun_cities_super_rich" target="bbc-mirror">报告：全球亿万富翁人数最多的五大城市</a>
+</h2>
+<p>《2016胡润全球富豪榜》显示，居住在北京的亿万富豪人数首次超过纽约。那么全球亿万富豪最集中的前5座城市是哪几个？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_mh370_damage_claim" target="bbc-mirror">马航370：一乘客家属索赔760万美元</a>
 </h2>
 <p>2014年3月8日马航370失事，包括K·斯蕊·德维的丈夫在内的239人遇难, 其中绝大多数为中国乘客。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
 </h2>
 <p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">台湾鸿海收到新信息 将延迟入主夏普</a>
-</h2>
-<p>鸿海表示，这一决定是在其团队收到夏普的一份“关键文件”后作出的。该公司表示，需要进一步厘清这份文件内容，从而继续这笔交易。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
