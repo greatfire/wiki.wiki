@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160225_china_us_sea_wangyi" target="bbc-mirror">王毅华盛顿智库演讲为中国南海行动辩护</a>
+</h2>
+<p>中国外长王毅在华盛顿智库国际战略中心演讲时指责其他国家也在南海岛礁上建设设施，他呼吁西方媒体不要选择性地只看中国的动作。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_malaysian_proverbs_art" target="bbc-mirror">小手机大文化——画笔下的马来谚语</a>
 </h2>
 <p>马来西亚雪兰莪州的艺术家海茹·安努阿从儿时学会的谚语中找到灵感，在他身处逆境时创作出一系列独特的作品。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160225_apple_fbi" target="bbc-mirror">加州枪击案解锁争议：苹果总裁库克批评FBI处事手法</a>
 </h2>
 <p>美国苹果公司总裁库克亮相全国媒体，抨击联邦调查局逼令其解锁加州圣贝纳迪诺枪击案嫌犯法鲁克的iPhone手机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_australia_defence_spending_china" target="bbc-mirror">澳大利亚增拨国防预算应对中国军力扩张</a>
-</h2>
-<p>澳大利亚总理特恩布尔在坎陪拉表示，为了应对中国在亚太地区的崛起，澳大利亚将在未来十年增加300亿澳元国防预算。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
