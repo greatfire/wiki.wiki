@@ -122,7 +122,7 @@
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2Oz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔4个月 德国再次收紧难民法</a>
 </h2>
@@ -709,7 +709,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1Wm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">无一生还 发现尼泊尔坠机所有遇难者尸体</a>
 </h2>
