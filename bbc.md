@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
+</h2>
+<p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160225_apple_fbi" target="bbc-mirror">加州枪击案解锁争议：苹果总裁库克批评FBI处事手法</a>
+</h2>
+<p>美国苹果公司总裁库克亮相全国媒体，抨击联邦调查局逼令其解锁加州圣贝纳迪诺枪击案嫌犯法鲁克的iPhone手机。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_australia_defence_spending_china" target="bbc-mirror">澳大利亚增拨国防预算应对中国军力扩张</a>
+</h2>
+<p>澳大利亚总理特恩布尔在坎陪拉表示，为了应对中国在亚太地区的崛起，澳大利亚将在未来十年增加300亿澳元国防预算。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_imf_report_before_g20" target="bbc-mirror">IMF警告：世界经济正进一步衰退</a>
 </h2>
 <p>发达经济体经济增速仍处于底线以下，与此同时一些国家的需求持续走弱，增长复苏的势头仍不明朗。IMF呼吁20国集团采取新措施保护最为脆弱的经济体。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_didcot_power_station" target="bbc-mirror">英国一废弃电厂拆除时坍塌 一死三失踪</a>
 </h2>
 <p>英国牛津郡一座废弃电厂拆除过程中发生重大事故，已经导致1人死亡，五人受伤，目前仍有三人失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_trump_and_uk" target="bbc-mirror">美国大选：特朗普与英国究竟是敌是友？</a>
-</h2>
-<p>有英国人建议禁止他入境、有议员猛烈批评他、他同时在苏格兰有重大投资，美国共和党总统参选人特朗普与英国有什么关系？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160224_fooc_visegrad" target="bbc-mirror">记者来鸿：V4要单打 欧盟心散了</a>
-</h2>
-<p>峰会充满火药味儿。代表中欧四国利益的维谢格拉德集团就移民问题强悍发声，给出单方行动的最后通牒，凸显欧盟裂痕加深。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_cn_hk_students_protest" target="bbc-mirror">港大来稿：校园罢课中的内地学生怎么看？</a>
-</h2>
-<p>内地来港求学的学生，身分总是尴尬。即使港大校园里一天一天开着罢课大会，他们也只会在上课路上驻足观看片刻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
