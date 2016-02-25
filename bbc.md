@@ -33,13 +33,13 @@
 </h2>
 <p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_jimmy_savile_bbc_report" target="bbc-mirror">已故BBC主持人萨维尔性侵报告出炉</a>
 </h2>
 <p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160225_twletter_tw_sun_yat-sen" target="bbc-mirror">台湾来鸿：孙中山的国父法律地位</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在民族尊严和经济现实之间，夏普选择了后者。拥有了夏普的富士康，其苹果电子产品又会出现怎样的变化呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160225_coc_luoyang_pray_bridge" target="bbc-mirror">大家谈中国：求苍天不如求质量</a>
 </h2>
