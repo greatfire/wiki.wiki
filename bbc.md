@@ -39,7 +39,7 @@
 </h2>
 <p>台湾立法院近日由席位过半的民进党立委提出了修法，打算取消机关学校等必须悬挂孙中山遗像的强制规定，这同时引起了国民党及北京的不满。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160225_vid_zika_bucket_boy" target="bbc-mirror">寨卡病毒：谁是这名“水桶男孩”？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国苹果公司总裁库克亮相全国媒体，抨击联邦调查局逼令其解锁加州圣贝纳迪诺枪击案嫌犯法鲁克的iPhone手机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_australia_defence_spending_china" target="bbc-mirror">澳大利亚增拨国防预算应对中国军力扩张</a>
 </h2>
