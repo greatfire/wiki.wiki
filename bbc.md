@@ -57,7 +57,7 @@
 </h2>
 <p>简体中文在香港使用的情况越来越多，引发了北京扩大在当地影响力的担忧。许多港人担心这可能会令香港的特征消失。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160224_us_china_sea_freedom" target="bbc-mirror">中美博弈：美军称舰机继续南海巡航</a>
 </h2>
