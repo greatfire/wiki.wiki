@@ -17,6 +17,105 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I1hu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">取消“封闭住宅小区”的利益之争</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2月21日，与推出其它许多政策的方式一样，中国政府突然推出新政，叫停"封闭住宅小区"。包括"新华社"在内的官媒报道称，中共中央国务院已经就此推出《关于进一步加强城市规划建设管理工作的若干意见》，规定新建住宅要推广街区制，原则上不再建设封闭住宅小区。已建成的住宅小区和单位大院要逐步打开，实现内部道路公共化，解决交通路网布局问题，促进土地节约利用。</p>
+<p>
+该规定一推出，立即引起了公众舆论的广泛关注。在中国的网络社交媒体以及相关新闻的讨论区内，疑此新规的声音占据主流。许多民众认为取消"封闭住宅小区"对小偷和拐卖儿童等不法分子来说无疑是"一大利好"。另外，政策层希望看到的解决交通拥堵和停车位紧张，促进土地节约利用等正面效应也受到网民的广泛质疑。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19072806/16306562" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16306562_401,00.jpg" alt="China Jüdisches Shanghai" title="除了封闭式小区，中国还有许多其它的居民区传统"></a>
+<p>除了封闭式小区，中国还有许多其它的居民区传统</p>
+</div> <p>
+<b>有关安全的质疑</b></p>
+<p>
+国务院新出台的规定对于北京的郑先生来说本是一大利好消息。他是北京市政府各种小区改造项目的承建商之一。新规定意味着他又有许多新项目可做。但平心而论他也并不看好有关取消"封闭住宅小区"的政策。因为单独就北京的各大小区来说，安全问题就已经令人十分头疼，如果该政策要在全国范围落实，"就更没谱了"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E7%BB%A7%E7%BB%AD%E7%96%AF%E6%B6%A8%E4%B8%8E%E6%8C%81%E7%BB%AD%E4%B8%8B%E8%A1%8C/a-19067733" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国房价——继续“疯涨”与持续下行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>春节过后，京沪楼市迎来新一轮上涨，与此形成鲜明对比的是很多中小城市楼市的惨淡光景。中国政府为此推出“去库存”政策，这会改善中国楼市严重的区域分化吗？ (23.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%BB%84%E9%87%91%E6%97%B6%E4%BB%A3%E5%B7%B2%E9%80%9D-%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E4%BB%8D%E5%AD%98/a-18997874" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：黄金时代已逝 中国市场仍存</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中国工作20多年的德国经济法律师施图肯（Bernd Uwe Stucken）认为，早在2012年，外商对中国的狂热便开始消退。如今，有的行业外企承受着营业额减半的损失。但也有的行业仍创下增长15%的业绩。 (24.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%A8%E5%BE%B7%E5%9B%BD%E4%B9%B0%E6%88%BF-%E4%BD%A0%E4%BA%86%E8%A7%A3%E5%A4%9A%E5%B0%91/a-18828065" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在德国买房 你了解多少？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国银行贷款利率近来一降再降，让很多人都动了买房的心思。那么在德国究竟怎么买房？作为外国人，又需要注意哪些问题呢？ (08.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%99%92%E6%99%922015%E5%B9%B4%E7%9A%84%E5%BE%B7%E5%9B%BD%E5%AF%8C%E8%B1%AA/a-18763594" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">晒晒2015年的德国富豪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国经理人杂志刚刚公布的德国2015年度富豪排行榜中，列出了最富有的500名德国人，富豪排名有升有降，宝马公司的大股东匡特兄妹以265亿欧元的身家稳居榜首。 (10.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%BC%8F%E4%B9%B0%E6%88%BF%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%BC%8F%E8%81%8C%E8%A3%85/a-18743537" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国式买房与中国式职装</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六的德语媒体把目光转向了中国人的消费。《法兰克福汇报》的一篇文章关注了中国人在德国置房的消费观。《新苏黎世报》则注意到动荡中国股市中一枝精彩的"独秀"--耐克。
+(26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>在郑先生看来，相关新规执行起来的阻力首先在于现有居民对安全的顾虑。因为没有围墙的小区就像古代"坊"的概念，但"古代没有汽车，没有贴广告的，没有这么多快递的送餐的 ，也没有人贩子"，郑先生如是说。其次，还有一些涉及居民利益的实际问题。因为中国房产的面积包括公摊面积，也包含小区内的面积。"封闭住宅小区"取消后，建筑面积应该有所改变，同时开发商交给政府的土地出让金也应有所调整。因为原来属于开发项目的道路变成了公共道路，这就必然会引来各种利益之间的纠纷。</p>
+<p>
+<b>有关物权法的质疑</b></p>
+<p>
+而打开"封闭住宅小区"后原有房主公摊面积变为公共面积的问题也是除了安全隐患以外，民众争议的最大焦点之一。名为"章鱼哥艹你妹"的网民像其他许多网民一样，在相关新闻下对新规定与物权法的冲突提出质疑，指出："凭什么你一个文件就可以决定我的财产？我们小区的街道是你的吗？绿地是你的吗？"</p>
+<p>
+就此，中国最高人民法院民一庭庭长程新文表态称，相关举措的目的是"为了实现物和有关资源效益的最大化"，是一个"非常具有前瞻性的、与时俱进的城市发展理念"。程新文指出，党中央、国务院提出的这一意见属于党和国家的政策。有关业主的权益保障问题，中国还将有一个"通过立法实现法治化的过程"。作为司法机关，人民法院将予以"密切关注"。</p>
+<p>
+<b>北京先当试点?</b></p>
+<p>
+在中国的网络舆论中，也有许多人要求北京应该率先成为打开封闭式小区的试点城市，如果效果良好，可向全国推广。北京市内的许多中央直属机关及政府和军队的家属居住区实际上都属于"封闭式小区"的范畴。相关网络舆论的声音所针对的也是这些政府机关和军队的大院。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19072806/17548251" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17548251_404,00.jpg" alt="Bildergalerie Wohnen - Nachbar wie geht’s" title="在德国，很少能看到中国式的“门禁社区”"></a>
+<p>在德国，很少能看到中国式的“门禁社区”</p>
+</div>
+<p>以郑先生的经验，新规定出台后，开发商也会"变相扭曲"有关规定，寻找与河、山紧邻，或靠近政府机关的地皮继续开发封闭式小区。如果附近没有这样可以利用的条件，开发商还可以通过修建商业圈，实际上依然把小区"围"起来。如果到时其它封闭式小区果真被叫停，这种小区的利润空间就会更高。</p>
+<p>
+"封闭住宅小区"于上世纪90年代末时也曾有大举进入德国的趋势。参考英国、法国和美国的做法，当时也有不少德国大城市中的所谓"高尚住宅区"修起了围墙和只有通过身份验证才能够进入的大门。在当时德国媒体大范围的质疑声中，公众舆论也形成了一股抵制封闭式小区的力量。所以，"封闭住宅小区"终究没能在德国流行开来。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I1iU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗大选，决定未来走向</a>
 </h2>
 <p>
@@ -69,7 +168,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1hs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“电影文化传播是两条腿的事”</a>
 </h2>
@@ -137,6 +236,68 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I1fV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机起争议 希腊召回驻奥地利大使</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）齐普拉斯在希腊议会表示，如果欧盟其它国家不承担应有的责任，该国将抵制欧盟作出的决定。他呼吁落实欧盟此前达成的约定，包括将16万名难民分配到所有的成员国。</p>
+<p>
+齐普拉斯称，有些国家一方面不接收任何难民，另一方面还修建铁丝网，雅典不会接受这样的行为。希腊政府此前批评巴尔干国家收紧难民入境条例。雅典担心，成千上万名难民聚集在边境附近，会导致人道主义危机。齐普拉斯表示，决不允许希腊成为难民滞留的仓库。</p>
+<p>
+<b>批评维也纳"西巴尔干会议"</b></p>
+<p>
+此前，齐普拉斯与德国总理默克尔通电话，批评一些欧盟国家在难民危机中的表现。齐普拉斯办公室发表声明称，上周四在欧盟峰会上就难民危机达成的约定未予落实，齐普拉斯就此表示"深为不满"。他在希腊议会表示，一些国家不尊重峰会作出的"共同"采取行动的决定，令人蒙羞。</p>
+<p>
+希腊总理特别对奥地利感到气愤。周三（2月24日），维也纳与另外9个国家举行西巴尔干会议，约定减少允许过境的难民人数。希腊、欧盟、德国均未受邀请与会。德国外长施泰因迈尔的一名发言人也表示，一个相关国家被排除在外是不行的。希腊政府称这是"单边、毫不友好的行动"。</p>
+<p>
+引发争议的维也纳“巴尔干会议”后，周四，希腊召回该国驻奥地利大使。希腊外交部称，此举旨在与大使进行磋商，目的是维护两国及两国人民之间的友好关系。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072657/19070409" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19070409_401,00.jpg" alt="Österreich Westbalkan Konferenz zur Flüchtlingskrise in Wien " title="维也纳西巴尔干会议"></a>
+<p>维也纳"西巴尔干会议"</p>
+</div> <p>
+<b>巴尔干国家希望阻止移民潮</b></p>
+<p>
+奥地利保守派内政部长米克尔-莱特纳（Johanna Mikl-Leitner）在由她召集举行的巴尔干会议后表示，与会10国一致同意设立"阻止移民潮"的目标。希腊认为，在每天仍有数百人从土耳其经过爱琴海进入该国的情况下，此举令雅典更加孤立无援。</p>
+<p>
+马其顿在与希腊的边境上，已禁止阿富汗难民入境，只允许叙利亚人和伊拉克人通过。马其顿是前南斯拉夫的一个共和国，不属于欧盟或申根区。该国也是维也纳巴尔干会议的与会国。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072657/19070396" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19070396_401,00.jpg" alt="Westbalkan Konferenz Sebastian Kurz Johanna Mikl-Leitner Wien Österreich " title="奥地利内政部长米克尔-莱特纳与外长库尔茨（图右）"></a>
+<p>奥地利内政部长米克尔-莱特纳与外长库尔茨（图右）</p>
+</div> <p>
+<b>库尔茨：无限制接收难民政策失败</b></p>
+<p>
+奥地利外长库尔茨接受德国电视一台（ARD）采访时，为该国的难民政策做出辩护。他表示，鉴于难民人数居高不下，亟需阻止难民前往中欧。他说，奥地利希望与巴尔干国家一道发出信号：从土耳其前往中欧的路线很快就不复存在。</p>
+<p>
+库尔茨认为，中欧无限制接收难民的政策已经宣告失败。目标国面临力不从心的危险。"支持开放边界的人，不是难民危机的始作俑者，但是绝对起到推波助澜的作用。"库尔茨说，他所指的不单是德国政府，也包括奥地利本国。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072657/19051349" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19051349_401,00.png" alt="Infografik Balkanroute und die Alternative Routen Englisch" title="所谓“巴尔干路线”（英语）"></a>
+<p>所谓“巴尔干路线”（英语）</p>
+</div> <p>
+<b>奥地利期待德国设立上限</b></p>
+<p>
+库尔茨再次呼吁德国政府设定难民人数的上限。"我们无法单方面确定这一数字。我们愿意与其它国家共同减少难民潮规模。我100%相信会有一个欧洲的共同解决方案，但不是把难民尽快送往奥地利、德国和瑞典。而是维护欧盟外部边界、在危机地区当地为人们提供援助。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
@@ -261,7 +422,7 @@ rechts
 8000万的德国人中五分之一都有移民背景，也就是说，他们自身、父母，或者祖父母都有可能是通过移民方式来到德国。去年年底，由民意研究机构YouGov受《周日世界报》（Welt am Sonntag）委托进行的问卷调查显示，40%有移民背景的德国人认为不应该接受这么多数量的难民，没有移民背景的德国人中45%也这么认为；另一项对比差距就更小了：24%有移民背景的德国人认为根本不应该再继续接纳难民，持同样想法的没有移民背景的德国人比例为25%。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1aD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科研检验：德国畅销啤酒均含除草剂</a>
 </h2>
@@ -346,7 +507,7 @@ Warsteiner Pils的生产商WARSTEINER集团向德国之声表示，目前该公�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1Wy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府预测数年内收容难民数量可能达到360万</a>
 </h2>
@@ -493,7 +654,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1SH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国外交官：美中就制裁朝鲜新决议草案达成一致</a>
 </h2>
@@ -894,113 +1055,6 @@ $('.share_whatsapp').show();
 石涛/洪沙（法新社，福音新闻社）</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I16w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“党媒姓党”，强势语调之下透露绝望？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"走进导播台"、"视频连线"、"手动点赞"……这些平淡无奇的新闻工作因为主语是"总书记习近平"，一时间成为各大媒体头版头条。</p>
-<p>
-这是猴年以来这位中国一把手的首次公开活动：2月19日，习近平分别前往人民日报社、新华社和中央电视台进行调研。</p>
-<p>
-据新华社报道，习近平在视察期间对这些新闻媒体下达指令，严格遵循党的领导，为党的意志和立场说话，维护党的权威和团结。</p>
-<p>
-<strong>“缺乏安全感的表现”</strong></p>
-<p>
-自习近平2012年底出任中共一把手以来，他全面加强对中国社会的管控，处处展示"强人"形象，在收紧、定标舆论导向方面表现得格外明显。不过，香港大学中国媒体项目研究员班志远（David Bandurski）认为，这种示强其实是"缺乏安全感的表现"。</p>
-<p>
-他对德国之声说："从领导层认为有必要更大力度加强信息与意识形态管控这一点来看，他们不相信他们拥有民众支持，否则何苦要这样严控媒体呢？"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19070514/16692176" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16692176_404,00.jpg" alt="China Präsident Xi Jinping" title="习近平上台以来，全面加强对中国社会的管控"></a>
-<p>习近平上台以来，全面加强对中国社会的管控</p>
-</div> <p>
-这位媒体问题专家表示，目前中国很多政治、社会问题交汇，经济增速放缓，对于共产党的执政合法性而言，是一个非常敏感的时期。媒体控制对于社会、政治管控而言，一直都至关重要，这一点在互联网和新媒体的时代更为紧迫。"在强势语调之下，我们已经能听出中共的一丝无奈与绝望。"</p>
-<p>
-<b>将会带来哪些变化？</b></p>
-<p>
-经过改革开放30多年，如今中国社会在经济生活以及意识形态上都更加多元化。北京外国语大学新闻系教授展江表示，正是由于社会和人们观念上的这种变化，习近平更希望"能够让他的意志变为共产党的意志"，以此应对挑战。</p>
-<p>
-因此，官媒中越来越常出现毛泽东时代的口号性语言，也就不足为怪。展江在这里提到了胡锦涛时代的媒体分类管理--"一种是党媒，一种是都市类、市场化的媒体，还有一种是互联网媒体"。他表示，习近平讲话里也是按照这三个分类讲的，"然而和过去不一样的是，以前讲究分类管理，如今是不管什么形式什么媒体，都强调要听党的话，这是过去没有的"。</p>
-<p>
-至于这个并不新鲜的方法是否有效果，这位新闻学教授认为，还有待时间检验。他说："这种做法短期之内会造成大型媒体在发声上更加统一、表现服从，就像最近报纸上的很多表态一样。然而中国毕竟经过改革开放近40年了……仅仅靠宣誓能否解决问题？"</p>
-<p>
-媒体问题专家班志远则表示，中国人已经与30、40年前不同了。很多人在听到这类文革式语言时，会感到担忧，担心中国正在倒退。"我们是在看一种新事物，一种新力度的管控，这其中有很多互相矛盾的地方，很难说未来会如何发展。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I0zu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利外长公开批评德国的难民政策</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）奥地利外长周三（2月24日）再次对德国奉行的难民政策提出批评。该国外长库尔茨（Sebastian Kurz）对德国发行量最大的《图片报》表示，"我们必须从总体上缓解难民潮 "。他说，奥地利在去年人均接收的难民是德国的两倍，"这样的事情不能再有第二次"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E5%85%B6%E9%A1%BF%E8%BE%B9%E5%A2%83-%E5%B8%8C%E8%85%8A%E8%AD%A6%E6%96%B9%E6%B8%85%E5%9C%BA/a-19067656" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马其顿边境 希腊警方清场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二上午，希腊警方开始在靠近马其顿边境的地区清场。连续数周来，数千难民积压在边境地区，等待北上、前往西欧。希腊警方计划将这些难民转移至萨洛尼卡市的一座新建难民营。 (23.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AE%BE%E5%AE%9A%E9%9A%BE%E6%B0%91%E4%B8%8A%E9%99%90-%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%8A%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%8C%A8%E6%89%B9/a-19059482" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">设定难民上限 欧盟峰会上奥地利“挨批”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新一轮欧盟峰会不会就解决难民危机达成新的协定。而奥地利一意孤行的做法也使它与欧盟的关系陷入紧张。在避免“英国退盟”的问题上，虽然各方立场坚定，但也有谨慎乐观的态度浮出水面。 (18.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%AF%B9%E9%BB%98%E5%85%8B%E5%B0%94%E7%9A%84%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%AF%B4%E4%B8%8D/a-19047343" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国对默克尔的难民政策说“不”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>默克尔的难民政策愈发成为众矢之的：如今法国政府也对于默克尔的新配额建议提出批评，表示法国拒绝额外接收更多难民。 (13.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-库尔茨告诉媒体，奥地利已邀请西巴尔干一共9个国家的内政部长以及外交部长前来维也纳，就舒缓难民潮展开磋商。</p>
-<p>
-此前，德国联邦内政部长德迈齐埃（Thomas de Maizière）指责奥地利每天允许多达3200名难民进入德国境内。对此，库尔茨说，"本周四欧盟理事会将召集成员国内政部长会议。他们在不断地交流信息。奥地利希望同德国加强伙伴与合作关系，因此我们期待德国明确表态，是否继续接收难民、接收多少，或者不再接收难民。"不过，德国迄今的难民政策是对人数不设上限。</p>
-<p>
-库尔茨还说，就在上周五（2月19日）德国还在对希腊信誓旦旦地说"不会关闭边界"，认为马其顿关闭边界的做法是"错误的"。上周日，马其顿在同希腊的边界上不再对来自阿富汗的难民放行，这样在希腊一侧导致大量难民积压。</p>
-<p>
-<b>奥地利向马其顿派兵护边界</b></p>
-<p>
-奥地利的立场显然支持马其顿的做法。奥地利国防部部长多斯科斯尔（Hans Peter Doskozil）周三表示，该国希望在巴尔干加强边界的守卫，并"向马其顿派兵作为支持"。去年秋季，奥地利议会同意在难民危机的背景下，向本国边境派遣最多2200名士兵。本周该国已将保卫南部边境的士兵增加到1450名。现在奥地利政府已不排除同一背景下派兵到国外保护邻国边境的可能。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19070078/19065462" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19065462_401,00.jpg" alt="Mazedonien Soldat Grenze Griechenland " title="马其顿士兵在新修的边境铁丝网前"></a>
-<p>马其顿士兵在新修的边境铁丝网前</p>
-</div> <p>
-周三维也难邀请的与会国家，不是已经关闭了边界，便是在酝酿此事。与会国包括阿尔巴尼亚、波黑、克罗地亚、马其顿、塞尔维亚、斯洛文尼亚。关闭边界导致在希腊停留的难民越积越多。希腊则没有收到奥地利的邀请并已向维也纳提出抗议，雅典怀疑，该会议将在希腊缺席的情况下就该国边境问题作出决定。不仅希腊，欧盟委员会也批评奥地利召集周三的会议。</p>
-<p>
-德国总理府部长阿尔特迈尔（Peter Altmaier）周三在《法兰克福汇报》也发表评述，批评奥地利的做法于事无补。奥地利从本周起每天只接收80名难民。阿尔特迈尔认为，奥地利的这一做法导致周边国家担心难民涌到他们那里， "如果每个国家都因担心邻国关闭边境而关闭自己的边境，同时又不能减少难民，那么最终就会有越来越多的难民留在希腊那里。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
