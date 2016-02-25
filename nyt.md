@@ -34,6 +34,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160225/t25wargames/" target="nyt-mirror">一部影响美国网络安全政策的电影</a>
+</h2>
+<p>电影很少能影响到公共政策，但华府对于网络战争的政策，却直接受到1983年票房大片《战争游戏》的影响。里根总统看到这部电影后，网络安全才第一次进入美国最高决策圈。                MGM                左起：达尼·科尔曼、马修·布罗德里克与艾丽·西蒂在1983年的《战争游戏》中。这部电影导致了关于电脑安全的第一项全国性指令。                电影很少能够影响到公共政策，但是华盛顿对于网络攻击、电脑监控和可能的网络战争的政策，却直接受到1983年票房大片《战争游戏》(WarGames)的影响。该片于当年6月3日在全国公映，片中马修·布罗德里克(Matth...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160225/t25indonesia-cultured/" target="nyt-mirror">在印尼古都日惹，感受爪哇文化的创新与冒险</a>
+</h2>
+<p>在西方罕为人知的印尼古都日惹，是爪哇传统文化的心脏，所有宫廷艺术都发源于这里。随着印尼人民对未来的追寻，日惹也开始跻身世界上最有活力的艺术创新与冒险城市之列。                Justin Mott for The New York Times                舞蹈家兼编舞者马丁尼·密罗陀在自己日惹的工作室练舞。                                    Justin Mott for The New York Times                    甘美兰乐手在日惹苏丹王宫表演。                        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160225/c25xp-beach/" target="nyt-mirror">硅谷大亨买海滩，公众使用需付钱？</a>
 </h2>
 <p>八年前，硅谷风投人科斯拉买下一片优质海滩，并将其关闭。在与加州政府就海滩使用权陷入持久的纠纷后，他酝酿把海滩“还给”公众，但开出3000万美元的高价。                Jim Wilson/The New York Times                加利福尼亚州的马丁斯海滩是一场围绕私人所有权和公共使用权而起的斗争的核心。                                    Jason Henry for The New York Times                    硅谷风险投资人维诺德·科斯拉2008年买下那片海滩，之后不再允许公众入内。...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160224/t24iran/" target="nyt-mirror">伊朗提高追杀英国小说家拉什迪的赏金</a>
 </h2>
 <p>1989年，伊朗前最高精神领袖霍梅尼发布了刺杀英国作家拉什迪的悬赏令。日前，一群立场强硬的伊朗新闻媒体组织称，它们募集了60万美元，用于提高刺杀拉什迪的赏金。                Sara Krulwich/The New York Times                萨尔曼·拉什迪8月在纽约。他因1989年出版的书《撒旦诗篇》，遭到“法特瓦”追杀。                一群立场强硬的伊朗新闻媒体组织称，它们已经募集了60万美元，用于提高刺杀英国小说家萨尔曼·拉什迪(Salman Rushdie)的赏金。1989年，伊朗前最高精神领袖阿亚图拉·鲁霍拉·霍梅尼(Ayat...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160224/t24aldous/" target="nyt-mirror">权力之巅的玛格丽特·撒切尔</a>
-</h2>
-<p>由查尔斯·摩尔执笔的这部英国唯一女首相的正传，叙述清晰而诚恳。新近出版的第二卷，讲述处于权力巅峰时的撒切尔。这部作品很有希望成为载入英国政治史册的杰作之一。                Peter Macdiarmid/Getty Images                “我们可以说得上话”：1990年11月，玛格丽特·撒切尔会见米哈伊尔·戈尔巴乔夫。                1984年2月，也就是多名老迈的苏联领导人接连死去的那段时间，英国首相玛格丽特·撒切尔(Margaret Thatcher)前往莫斯科参加尤里·安德罗波夫(Yuri Andropov)的葬礼。她给东道主留下的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160224/c24edchappatte/" target="nyt-mirror">苹果跟FBI死磕（漫画）</a>
-</h2>
-<p>联邦调查局要求苹果破解一个恐怖主义嫌疑人的iPhone。苹果高调抵抗，坚决不给政府开后门。隐私保护被苹果之类的科技公司视若生命。                                                “联邦调查局！Siri，快开门！”相关文章:苹果死守隐私底线，关键点在中国？苹果拒绝破解加州枪案袭击者手机纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
