@@ -57,7 +57,7 @@
 </h2>
 <p>台湾立法院近日由席位过半的民进党立委提出了修法，打算取消机关学校等必须悬挂孙中山遗像的强制规定，这同时引起了国民党及北京的不满。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160225_vid_zika_bucket_boy" target="bbc-mirror">寨卡病毒：谁是这名“水桶男孩”？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>与中国云南接壤的缅甸克钦邦有基督教禁毒民兵试图摧毁罂粟作物，与农民打斗，消息称有数人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
 </h2>
