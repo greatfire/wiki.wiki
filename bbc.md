@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160225_coc_luoyang_pray_bridge" target="bbc-mirror">大家谈中国：求苍天不如求质量</a>
+</h2>
+<p>洛河大桥在开工前举行祭祀仪式，目的是为了祈求上天的保佑，以保护大桥工程安全。做事如此迷信荒唐，岂能保证工程质量？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160225_fooc_eu_uk_switzerland" target="bbc-mirror">记者来鸿：英国“闹离婚”瑞士作榜样？</a>
 </h2>
 <p>挑肥拣瘦？又想马跑又要马不吃草？英国抉择与欧盟分合之际，瑞士人说，多年吵闹其实并不理想。离了确实能活，但肯定不容易。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>发达经济体经济增速仍处于底线以下，与此同时一些国家的需求持续走弱，增长复苏的势头仍不明朗。IMF呼吁20国集团采取新措施保护最为脆弱的经济体。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_hungary_eu_migrants" target="bbc-mirror">反对分摊难民 匈牙利将就欧盟配额公投</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160224_bbc_topgear_clarkson" target="bbc-mirror">BBC前汽车主持克拉克森向制作人道歉</a>
 </h2>
 <p>BBC的《疯狂汽车秀》（Top Gear）节目前主持人杰里米•克拉克森在就种族歧视和攻击伤人案赔偿10万英镑后，向该节目制作人道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160224_vd_eu_sausage" target="bbc-mirror">视频：从普通香肠看作为欧盟成员的利弊</a>
-</h2>
-<p>在英国就欧盟公投前的宣传中，选民将被告知欧盟如何影响他们的日常生活。BBC记者以小见大，通过普通的英国香肠探讨了欧盟成员资格带来的利弊。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
