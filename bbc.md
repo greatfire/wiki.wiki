@@ -21,7 +21,7 @@
 </h2>
 <p>发达经济体经济增速仍处于底线以下，与此同时一些国家的需求持续走弱，增长复苏的势头仍不明朗。IMF呼吁20国集团采取新措施保护最为脆弱的经济体。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_hungary_eu_migrants" target="bbc-mirror">反对分摊难民 匈牙利将就欧盟配额公投</a>
 </h2>
