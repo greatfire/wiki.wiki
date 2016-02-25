@@ -21,13 +21,13 @@
 </h2>
 <p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160225_apple_fbi" target="bbc-mirror">加州枪击案解锁争议：苹果总裁库克批评FBI处事手法</a>
 </h2>
 <p>美国苹果公司总裁库克亮相全国媒体，抨击联邦调查局逼令其解锁加州圣贝纳迪诺枪击案嫌犯法鲁克的iPhone手机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_australia_defence_spending_china" target="bbc-mirror">澳大利亚增拨国防预算应对中国军力扩张</a>
 </h2>
