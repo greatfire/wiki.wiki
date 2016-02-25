@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160225_vid_zika_bucket_boy" target="bbc-mirror">寨卡病毒：谁是这名“水桶男孩”？</a>
+</h2>
+<p>寨卡病毒已经扩散到了全球多个国家，并被WHO列为全球紧急公共卫生事件。在该病毒蔓延初期，一张男婴照片传遍了互联网。这名男婴是谁？来听她母亲的讲述…</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_uk_urbanplanning_yangwei" target="bbc-mirror">访谈：小区拆墙到城市规划 英国也走过弯路</a>
 </h2>
 <p>英国著名华裔城市规划专家杨威博士对BBC中文网表示，城市规划以人为本，才有助于安居、易行、商业繁荣和社会和谐。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>发达经济体经济增速仍处于底线以下，与此同时一些国家的需求持续走弱，增长复苏的势头仍不明朗。IMF呼吁20国集团采取新措施保护最为脆弱的经济体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_hungary_eu_migrants" target="bbc-mirror">反对分摊难民 匈牙利将就欧盟配额公投</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生被诉产品致癌判赔受害人7200万美元</a>
-</h2>
-<p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_johnson_talc_cancer_damage" target="bbc-mirror">强生产品恐致癌 被裁赔偿7200美元损失</a>
 </h2>
 <p>美国密苏里州州法院裁定强生化妆品公司向声称由于使用该公司生产的婴儿爽身粉而导致一名妇女死亡的家属赔偿7200万美元的损失。</p>
 <p>
