@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160226/c26chinatorture/" target="nyt-mirror">报道称中国前高官受审时喊冤，称遭刑讯逼供</a>
+</h2>
+<p>被控受贿的中国能源局前副局长许永胜本周出庭受审。据中国媒体报道，他在庭上翻供，并称自己在接受调查时受到刑讯逼供。他的此番指控再次引发对习式反腐的质疑。                Pool photo by Kota Endo                2013年，时任英国财政部商务大臣的保罗·戴顿（左二）与当时的中国国家能源局副局长许永盛在北京的一场签约仪式上握手。                香港——据一家中国新闻媒体报道，被指控收受几百万元贿赂的一名原中国高级能源官员本周说，他受了刑讯逼供所以才做了有罪供述。这位前官员叫许永盛，2014年，他被免去了国家能源局副局长的官职，本周，...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160226/c26db-chinamarkets/" target="nyt-mirror">沪指暴跌6.4%，中国股市再现危机</a>
 </h2>
 <p>中国股市周四再次大幅下跌，沪指跌幅达6.4%，深指跌7.3%。此次暴跌发生在证监会前主席肖刚被免职不到一周，反映出投资者对中国经济仍缺乏信心。香港——中国证券行业最高监管者下台刚几天、20国集团会议即将在上海召开之际，中国股市周四暴跌。此次大跌逆转了本月农历新年假期过后股市的一部分涨幅。上海综合指数在经历了整个二月份的小幅度缓慢持续上涨之后，当日以下跌6.4％收盘。深综指下跌了7.3％。小公司的创业板指数也受到重创，以7.6％的跌幅收盘。股市大幅下跌的时间颇为尴尬，不到一周前，一直在努力增强人们对其管理经济能力的信心的中国领导层，换下了证券监督管理委员会主席肖钢。肖钢承担了放大中国股市动荡的大...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160225/c25mag-liang/" target="nyt-mirror">彼得·梁之罪：一场关于种族、特权与公正的对决</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160224/c24mobile/" target="nyt-mirror">移动网络技术新竞赛：向5G时代进军</a>
 </h2>
 <p>5G网络究竟会是什么样？这个问题还没有明确答案。但各国和各大运营商已经争先恐后地开展研发。华为、三星、谷歌等公司都想占领未来高速移动上网的先机。                Tom Jamieson for The New York Times                萨里大学无线网络的一个组成部件。这座校园实现的无线网络已跻身英国最快之列。                                    Tom Jamieson for The New York Times                    萨利大学5G项目研究中心主任拉希姆·塔法佐利。          ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">菲律宾“黄金年代”铁腕政治家族卷土重来</a>
-</h2>
-<p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人开始怀念曾经的“黄金年代”                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
