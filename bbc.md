@@ -21,13 +21,13 @@
 </h2>
 <p>希腊说，奥地利的这一做法是“不友好的行为”。雅典说，召回大使的目的是对他进行“咨询”。来自欧盟和巴尔干国家的部长们正在布鲁塞尔举行会谈，试图寻找解决移民危机的对策。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_australia_southchinasea" target="bbc-mirror">中国批评澳大利亚国防白皮书“消极言论”</a>
 </h2>
 <p>中国批评澳大利亚发表新版《国防白皮书》，称其中有关南海问题和中国军力建设的表述为“消极言论”。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160225_twletter_tw_sun_yat-sen" target="bbc-mirror">台湾来鸿：孙中山的国父法律地位</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>洛河大桥在开工前举行祭祀仪式，目的是为了祈求上天的保佑，以保护大桥工程安全。做事如此迷信荒唐，岂能保证工程质量？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160225_fooc_eu_uk_switzerland" target="bbc-mirror">记者来鸿：英国“闹离婚”瑞士作榜样？</a>
 </h2>
