@@ -21,7 +21,7 @@
 </h2>
 <p>中国国防部表示，中国在吉布提建设保障设施的基础工程建设已经启动。竣工后，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_greece_recall_ambassador_austria" target="bbc-mirror">移民危机成外交危机 希腊召回驻奥地利大使</a>
 </h2>
