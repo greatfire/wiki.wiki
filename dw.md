@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I1fV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：希腊孤立无援 德国设立上限？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）齐普拉斯在希腊议会表示，如果欧盟其它国家不承担应有的责任，该国将抵制欧盟作出的决定。他呼吁落实欧盟此前达成的约定，包括将16万名难民分配到所有的成员国。</p>
+<p>
+齐普拉斯称，有些国家一方面不接收任何难民，另一方面还修建铁丝网，雅典不会接受这样的行为。希腊政府此前批评巴尔干国家收紧难民入境条例。雅典担心，成千上万名难民聚集在边境附近，会导致人道主义危机。齐普拉斯表示，决不允许希腊成为难民滞留的仓库。</p>
+<p>
+<b>批评维也纳"西巴尔干会议"</b></p>
+<p>
+此前，齐普拉斯与德国总理默克尔通电话，批评一些欧盟国家在难民危机中的表现。齐普拉斯办公室发表声明称，上周四在欧盟峰会上就难民危机达成的约定未予落实，齐普拉斯就此表示"深为不满"。他在希腊议会表示，一些国家不尊重峰会作出的"共同"采取行动的决定，令人蒙羞。</p>
+<p>
+希腊总理特别对奥地利感到气愤。周三，维也纳与另外9个国家举行西巴尔干会议，约定减少允许过境的难民人数。希腊、欧盟、德国均未受邀请与会。德国外长施泰因迈尔的一名发言人也表示，一个相关国家被排除在外是不行的。希腊政府称这是"单边、毫不友好的行动"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072657/19070409" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19070409_401,00.jpg" alt="Österreich Westbalkan Konferenz zur Flüchtlingskrise in Wien " title="维也纳西巴尔干会议"></a>
+<p>维也纳"西巴尔干会议"</p>
+</div> <p>
+<b>巴尔干国家希望阻止移民潮</b></p>
+<p>
+奥地利保守派内政部长米克尔-莱特纳（Johanna Mikl-Leitner）在由她召集举行的巴尔干会议后表示，与会10国一致同意设立"阻止移民潮"的目标。希腊认为，在每天仍有数百人从土耳其经过爱琴海进入该国的情况下，此举令雅典更加孤立无援。</p>
+<p>
+马其顿在与希腊的边境上，已禁止阿富汗难民入境，只允许叙利亚人和伊拉克人通过。马其顿是前南斯拉夫的一个共和国，不属于欧盟或申根区。该国也是维也纳巴尔干会议的与会国。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072657/19070396" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19070396_401,00.jpg" alt="Westbalkan Konferenz Sebastian Kurz Johanna Mikl-Leitner Wien Österreich " title="奥地利内政部长米克尔-莱特纳与外长库尔茨（图右）"></a>
+<p>奥地利内政部长米克尔-莱特纳与外长库尔茨（图右）</p>
+</div> <p>
+<b>库尔茨：无限制接收难民政策失败</b></p>
+<p>
+奥地利外长库尔茨接受德国电视一台（ARD）采访时，为该国的难民政策做出辩护。他表示，鉴于难民人数居高不下，亟需阻止难民前往中欧。他说，奥地利希望与巴尔干国家一道发出信号：从土耳其前往中欧的路线很快就不复存在。</p>
+<p>
+库尔茨认为，中欧无限制接收难民的政策已经宣告失败。目标国面临力不从心的危险。"支持开放边界的人，不是难民危机的始作俑者，但是绝对起到推波助澜的作用。"库尔茨说，他所指的不单是德国政府，也包括奥地利本国。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072657/19051349" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19051349_401,00.png" alt="Infografik Balkanroute und die Alternative Routen Englisch" title="所谓“巴尔干路线”（英语）"></a>
+<p>所谓“巴尔干路线”（英语）</p>
+</div> <p>
+<b>奥地利期待德国设立上限</b></p>
+<p>
+库尔茨再次呼吁德国政府设定难民人数的上限。"我们无法单方面确定这一数字。我们愿意与其它国家共同减少难民潮规模。我100%相信会有一个欧洲的共同解决方案，但不是把难民尽快送往奥地利、德国和瑞典。而是维护欧盟外部边界、在危机地区当地为人们提供援助。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I1cX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">本是同根 相煎何急？移民Vs难民</a>
 </h2>
 <p>
@@ -76,7 +136,7 @@ rechts
 8000万的德国人中五分之一都有移民背景，也就是说，他们自身、父母，或者祖父母都有可能是通过移民方式来到德国。去年年底，由民意研究机构YouGov受《周日世界报》（Welt am Sonntag）委托进行的问卷调查显示，40%有移民背景的德国人认为不应该接受这么多数量的难民，没有移民背景的德国人中45%也这么认为；另一项对比差距就更小了：24%有移民背景的德国人认为根本不应该再继续接纳难民，持同样想法的没有移民背景的德国人比例为25%。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1aD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科研检验：德国畅销啤酒均含除草剂</a>
 </h2>
@@ -161,7 +221,7 @@ Warsteiner Pils的生产商WARSTEINER集团向德国之声表示，目前该公�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1Wy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府预测数年内收容难民数量可能达到360万</a>
 </h2>
@@ -308,7 +368,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1SH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国外交官：美中就制裁朝鲜新决议草案达成一致</a>
 </h2>
@@ -886,55 +946,6 @@ $('.share_whatsapp').show();
 <p>
 尼泊尔经济相当依赖旅游业。而近年来屡次发生的空难，以及去年4月发生的大地震，都对这一支柱产业
 <a href="http://dw.com/zh/%E5%8D%B1%E6%9C%BA%E4%B8%8D%E6%96%AD%E7%9A%84%E5%B0%BC%E6%B3%8A%E5%B0%94/a-18412917">构成了打击</a>。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I0ww?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普党内初选又占先机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这位胜者在拉斯维加嘲讽道："若是信了专家，我们本无胜机"。特朗普向欢呼的支持者们高喊："而我赢了，赢了，赢了。很快，这个国家也将重新从胜利走向胜利"。根据初步计票结果，他在内华达州也明显领先于主要竞争对手。此前，这位69岁的共和党人已在新罕布什尔州和南卡罗来纳州取胜。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19069894/19069547" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069547_404,00.jpg" alt="Donald Trump Fans Nevada USA Wahlkampf" title="支持者（2016.2.23）"></a>
-<p>支持者（2016.2.23）</p>
-</div> <p>
-<b>在南部、东北部和西部获胜</b></p>
-<p>
-美国有线电视新闻网（CNN）、微软全国广播公司（MSNBC）和福克斯新闻电视台（Fox News）在这个西部州的共和党内选举会议结束后即争相报道，特朗普是明显胜者，得票率高达47%。这位右翼民粹主义色彩浓厚的房地产大亨的党内最大竞争对手-参议员克鲁兹（Ted Cruz ）和卢比奥（Marco Rubio）得票率分别为20%和25%，远远不敌。</p>
-<p>
-特朗普以讥讽口吻向其竞争者指出，他在福音教徒、年轻人、老年人、受过良好教育的人、教育程度低的人那里都获得了胜利。他称，他爱那些教育程度低下的人。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19069894/19069590" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069590_404,00.jpg" alt="Donald Trump Fans Nevada USA Wahlkampf" title="特朗普踌躇满志"></a>
-<p>特朗普踌躇满志</p>
-</div> <p>
-数星期来，共和党阵营内部竞争对手数量大幅缩减。上周末，在南卡罗来纳州党内初选失利后，前佛罗里达州州长杰布·布什（Jeb Bush）宣布退出竞争。</p>
-<p>
-民主党方面，前国务卿希拉里·克林顿（Hillary Clinton）继续被视为热门候选人。不过，其对手桑德斯（Bernie Sanders）从左翼对她施加不少压力。本周六，民主党将在南卡罗来纳州举行下一轮党内初选。</p>
-<p>
-<b>"超级星期二"定乾坤？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19069894/19069638" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069638_404,00.jpg" alt="US Wahlkampf Ted Cruz verliert in Nevada" title="竞争对手克鲁兹"></a>
-<p>竞争对手克鲁兹</p>
-</div>
-<p>两党总统候选人竞争者都希望在3月1日的"超级星期二"之前强化自己的地位。在俗称的"超级星期二"，将有12个州同时举行党内初选。至全部50个州初选完毕，将已是初夏时分。七月份，两党都将正式确定下届总统选举候选人。</p>
-<p>
-总统选举定于11月8日举行。现任民主党籍总统奥巴马因已蝉联一届，不能再度竞选。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
