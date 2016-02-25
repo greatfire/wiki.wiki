@@ -111,7 +111,7 @@
 </h2>
 <p>20国集团财政及央行行长会议前夕，中国资本市场的颓势似乎在印证国际机构和美国方面对于世界经济和中国经济的担忧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_myanmar_poppy_clash" target="bbc-mirror">缅甸克钦邦基督教禁毒 民兵与罂粟农冲突</a>
 </h2>
