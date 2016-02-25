@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_djibouti_port_navy" target="bbc-mirror">中国海军立足印度洋 吉布提保障基地动工</a>
+</h2>
+<p>中国国防部表示，中国在吉布提建设保障设施的基础工程建设已经启动。竣工后，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_greece_recall_ambassador_austria" target="bbc-mirror">移民危机成外交危机 希腊召回驻奥地利大使</a>
 </h2>
 <p>希腊说，奥地利的这一做法是“不友好的行为”。雅典说，召回大使的目的是对他进行“咨询”。来自欧盟和巴尔干国家的部长们正在布鲁塞尔举行会谈，试图寻找解决移民危机的对策。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>本周公布的《2016胡润全球富豪榜》显示，中国顶尖富豪的财富总和已经达到1.4万亿美元。这一数字基本相当于2014年韩国的国内生产总值（GDP）。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_analysis_foxconn_sharp_takeover" target="bbc-mirror">分析：日本夏普接受台湾鸿海收购的两点启示</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_imf_report_before_g20" target="bbc-mirror">IMF警告：世界经济正进一步衰退</a>
 </h2>
 <p>发达经济体经济增速仍处于底线以下，与此同时一些国家的需求持续走弱，增长复苏的势头仍不明朗。IMF呼吁20国集团采取新措施保护最为脆弱的经济体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_hungary_eu_migrants" target="bbc-mirror">反对分摊难民 匈牙利将就欧盟配额公投</a>
-</h2>
-<p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
