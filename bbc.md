@@ -27,7 +27,7 @@
 </h2>
 <p>马来西亚雪兰莪州的艺术家海茹·安努阿从儿时学会的谚语中找到灵感，在他身处逆境时创作出一系列独特的作品。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_djibouti_port_navy" target="bbc-mirror">中国海军立足印度洋 吉布提保障基地动工</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国著名华裔城市规划专家杨威博士对BBC中文网表示，城市规划以人为本，才有助于安居、易行、商业繁荣和社会和谐。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_beijing_overtakes_new_york" target="bbc-mirror">报告显示中国顶尖富豪财富总和可抵韩国GDP</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>挑肥拣瘦？又想马跑又要马不吃草？英国抉择与欧盟分合之际，瑞士人说，多年吵闹其实并不理想。离了确实能活，但肯定不容易。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_forbes_30_under_30_asia" target="bbc-mirror">青年力量：福布斯公布首份亚洲“30岁以下创业者”名单</a>
 </h2>
