@@ -27,7 +27,7 @@
 </h2>
 <p>洛河大桥在开工前举行祭祀仪式，目的是为了祈求上天的保佑，以保护大桥工程安全。做事如此迷信荒唐，岂能保证工程质量？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160225_fooc_eu_uk_switzerland" target="bbc-mirror">记者来鸿：英国“闹离婚”瑞士作榜样？</a>
 </h2>
