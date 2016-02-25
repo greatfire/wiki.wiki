@@ -99,7 +99,7 @@
 </h2>
 <p>英国司法大臣戈夫质疑卡梅伦首相有关英国和欧盟关系谈判结果的法律约束性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160224_press_review" target="bbc-mirror">英媒：中国食品业滥用抗生素导致儿童肥胖</a>
 </h2>
