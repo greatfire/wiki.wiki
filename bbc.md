@@ -63,7 +63,7 @@
 </h2>
 <p>美国地区联邦法院以走私枪支的罪名判处前加州参议员余胤良五年徒刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/02/160224_monitoring_simp_trad" target="bbc-mirror">分析：中国与香港之间的“繁简矛盾”</a>
 </h2>
