@@ -45,7 +45,7 @@
 </h2>
 <p>澳大利亚总理特恩布尔在坎陪拉表示，为了应对中国在亚太地区的崛起，澳大利亚将在未来十年增加300亿澳元国防预算。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_imf_report_before_g20" target="bbc-mirror">IMF警告：世界经济正进一步衰退</a>
 </h2>
