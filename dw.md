@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1SH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国外交官：美中就制裁朝鲜新决议草案达成一致</a>
 </h2>
