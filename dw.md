@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I2Oz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔4个月 德国再次收紧难民法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦议院在周四（2月25日）通过了颇具争议的最新难民法案。在表决中，429名议员投出赞成票；147人投出反对票，4人弃权。</p>
+<p>
+根据新规，德国上下将建立特别接收中心，以便在3周内对特定群体的避难申请进行处理，以便更快遣返申请被拒者。所谓特定群体，指的是那些被定义为来自安全来源国的人，以及拒绝走避难程序的人。</p>
+<p>
+对于那些没有受个人迫害、得到所谓的"支持性保护"（只有那些既没有得到避难法保护、也没有被承认难民身份的第三国国民或者无国籍者可以申请该保护措施）的人，在未来2年停止予以办理家庭团聚。。</p>
+<p>
+<b>登记是义务</b></p>
+<p>
+此外，新规要求避难申请者每月为所上的语言和融入课程支付10欧元，而不是全部靠国家补助。同时，为了保证这些难民真正前往为其指定的接收机构，新规规定，只有在当地登记，才有资格声索法律赋予的所有福利。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19075477/19072548" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19072548_404,00.jpg" alt="Deutschland Flüchtlinge Passau"></a>
+
+</div> <p>
+鉴于跨年夜科隆发生的大规模性袭事件，联邦议院修改法案，对犯罪的外国人降低遣返门槛。德国联邦参议院将在周五对这两个立法措施进行讨论。</p>
+<p>
+早在去年11月初，德国大联盟政府已经就这部最新难民法案的框架内容形成共识，随后展开了数周针对细节的争吵。1月底，基民盟、基社盟和社民党的党首们终于就细节达成一致。</p>
+<p>
+<b>争议与批评</b></p>
+<p>
+绿党联邦议会党团主席格林-埃卡特（Katrin Göring-Eckardt ）批评中止家庭团聚是"不负责任和刻薄的"，"让家庭离散"。</p>
+<p>
+对于来自反对派的批评，来自社民党的移民融入问题专员厄策谷兹（Aydan Özoguz）回应称，中止家庭团聚只涉及"很少一部分"难民。他表示，去年只有1700名难民在德国得到的是受限制的"支持性保护"。此外如果德国法律状态没有原则性改动，中止家庭团聚的政策将在两年后结束。</p>
+<p>
+左翼党内政问题政治家耶尔普克（Ulla Jelpke）则批评该法案操之过急。她表示，五天之内就急忙推出新法，大联和政府只是想要尽快对一些人进行遣返，而这是"不堪忍受而令人生厌的"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19075477/19072846" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19072846_401,00.jpg" alt="EU Innenministertreffen in Brüssel De Maiziere mit Asselborn und Avramopoulos"></a>
+
+</div> <p>
+<b>欧盟各国"没有统一立场"</b></p>
+<p>
+与此同时，欧盟各国部长再次聚首，探讨如何恰当地解决难民危机。德国政府继续呼吁欧洲统一行动、间接地批评了奥地利等国。</p>
+<p>
+德国内政部长提出，要在3月7日的欧盟土耳其难民峰会上，显著减少从申根国外部抵达希腊的难民人数，同时强调要避免各国单独行动。</p>
+<p>
+维也纳政府则为在巴尔干线路上加强管控辩护，同时对希腊政府提出批评，认为其对欧盟边境保护不力。</p>
+<p>
+希腊方面则指责欧洲其他国家造成了希腊目前的人道主义危机。该国总理齐普拉斯此前威胁称，如果在欧盟无法就分担负担达成一致，那么希腊将拒绝接受欧盟的决定。</p>
+<p>
+面对各国看法不一、互相指责，卢森堡外交与移民部长警告，避免在欧盟出现"无政府主义"的情况。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I1hu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">取消“封闭住宅小区”的利益之争</a>
 </h2>
 <p>
@@ -957,104 +1017,6 @@ $('.share_whatsapp').show();
 在自由派知识分子中已出现首批声音，他们公开考虑，登记加入共和党，借此施加影响。这是内华达初选之夜后的美利坚绝望国。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I18E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆新年案第一判：抢手机者被判六个月缓刑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）科隆地方法院认定一名23岁的摩洛哥男子在新年夜当晚犯下偷盗罪和持有毒品罪，并因此判处其六个月缓刑，并罚款100欧元。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%8D%E5%AE%89%E7%9A%84%E5%BE%B7%E5%9B%BD%E4%BA%BA/a-19014598" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：不安的德国人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>难民问题如今是主宰德国的问题。德国之声总编Alexander Kudascheff认为，这让德国社会必须面对前所未有的考验。 (31.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E9%80%9A%E8%BF%87%E6%B3%95%E6%A1%88-%E9%A9%B1%E9%80%90%E5%A4%96%E5%9B%BD%E7%8A%AF%E7%BD%AA%E5%88%86%E5%AD%90%E6%9B%B4%E5%AE%B9%E6%98%93/a-19007171" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林通过法案 驱逐外国犯罪分子更容易</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>未来，德国驱逐外国犯罪分子将变得相对容易，联邦内阁已经通过了相关法案。此外，德国执政党将在周四举行峰会，可能对难民家庭团聚也做出限制。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%B2%E7%8B%BC%E5%8F%88%E4%B8%8D%E6%94%BE%E5%80%92%E8%87%AA%E5%B7%B1/a-19002983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">防"狼"又不"放倒"自己</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>科隆跨年夜性侵事件过后，越来越多女性随身携带强光手电筒、胡椒喷雾等自卫工具。而在使用时如何才能做到防"狼"但不"放倒"自己？ (25.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%80%A7%E4%BE%B5-%E4%B8%8D%E5%8F%AA%E7%A7%91%E9%9A%86%E6%9C%89/a-19000336" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">跨年夜性侵 不只科隆有</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦刑警总局的一份报告显示，跨年夜的大规模性侵、盗窃案件不仅仅在科隆发生。12个联邦州内的众多城市也都有类似事件。不过，报告同时指出，作案者通常并没有事先串通。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E6%8B%9F%E4%BF%AE%E6%B3%95%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%B0%86%E6%9B%B4%E5%AE%B9%E6%98%93%E8%A2%AB%E9%81%A3%E8%BF%94/a-18974610" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德拟修法：外国人犯罪将更容易被遣返</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在科隆等多个德国城市公共场所新年夜间发生大规模性骚扰事件后，联邦政府计划在立法方面做出反应，对刑事犯罪的外国人降低遣返门槛。 (12.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E7%9C%8B%E7%A7%91%E9%9A%86%E4%BA%8B%E4%BB%B6/a-18971649" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际媒体看科隆事件</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国8200万人口中，20多岁的人口不到1000万。《纽约时报》的观点文章认为，在短时间内涌入100万年轻男性为主的难民，所带来的变化将是空前的。而其他西方媒体也持续关注科隆新年夜骚乱事件所引发的新一轮关于难民潮的讨论。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A9%86%E6%96%AF%E6%9E%97%E5%9B%A2%E4%BD%93%E5%BE%B7%E5%9B%BD%E4%BB%87%E8%A7%86%E4%BC%8A%E6%96%AF%E5%85%B0%E6%83%85%E7%BB%AA%E5%8D%87%E6%B8%A9/a-18971530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">穆斯林团体：德国仇视伊斯兰情绪升温</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上周日晚间，科隆发生几起针对外国人的袭击案件。目前袭击者的身份仍未查明。德国穆斯林团体抗议跨年夜后德国仇视伊斯兰的情绪在升温。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%98%B2%E8%BA%AB%E6%AD%A6%E5%99%A8%E9%94%80%E9%87%8F%E7%8B%82%E6%B6%A8/a-18967342" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国防身武器销量狂涨</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年以来德国境内购买防卫性武器的人员数量越来越多。很显然和德国人内心安全感减少有关。科隆跨年夜大规模性骚扰案件发生后，更是出现大量女性争抢购买“防狼”胡椒喷雾的现象。 (08.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>2015年12月31日当晚23点刚过时，一名20岁妇女拿出手机拍摄科隆大教堂，身份为避难申请者的作案男子此后试图偷窃手机。他在庭前承认罪行，并表示悔意。此外，他在案发现场被抓获时身上还携带0.1克的毒品安非他命。</p>
-<p>
-20岁的受害人作为证人出庭。按照她的陈述，事发当时她正与一些朋友在科隆大教堂迎接新年到来。当她拿出手机拍摄科隆大教堂时，作案人从身后抢夺手机，并试图逃逸。受害人紧追不舍，并最终将其抓获。此后，作案人将这部价值350欧元的手机交还给她。</p>
-<p>
-该名女性还表示，她在火车站前广场遭到触摸骚扰。但由于现场人数太多，她无法指认作案者是谁。而被控男子则通过其律师否认曾参与任何性侵行为。</p>
-<p>
-在犯案之前，被告生活在德国西部城市明斯特附近的一处难民临时住宿场所。今年1月1日开始，该男子因为涉案而被遭拘留。判决公布后，其拘禁期也宣告结束。不过本案判决结果对于作案者的避难权益会产生怎样的影响，目前仍是未知之数。</p>
-<p>
-周三还将有科隆新年夜事件的涉案者出庭受审。在另一起案件中，两名年轻男子同样因为涉县偷盗而受到起诉。他们被控偷窃一个装有照相机的手袋。</p>
-<p>
-2015年12月31日晚间，大量年轻男子在科隆火车站附近主要针对年轻女子进行逃到或性侵行为。据称，作案者主要来自北非和阿拉伯的移民群体。迄今为止科隆检方已经得到约1100份报案，并对数十名嫌疑人展开调查。</p>
-<p>
-石涛/洪沙（法新社，福音新闻社）</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
