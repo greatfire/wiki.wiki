@@ -75,7 +75,7 @@
 </h2>
 <p>伊朗2月26日举行议会和专家委员会选举，这是伊朗去年签署核协议后首次举行选举。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
 </h2>
