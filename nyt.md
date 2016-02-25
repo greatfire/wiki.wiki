@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160225/c25chinaguidedog/" target="nyt-mirror">被抢走的北京导盲犬失而复得</a>
+</h2>
+<p>北京一位盲人的导盲犬被抢，引起格外关注。第二天，狗的主人说，这只狗回来了，身上带有一张字条，写着“请原谅我们”。北京警方称希望抢狗人投案自首。                    Courtesy of Tian Fengbo                    乔乔近照。                    香港——北京一位盲人的导盲犬被抢，引发了警方和媒体的格外关注。本周二晚，狗主人说导盲犬已经找到，身上还带着一张请求原谅的字条。这只狗名叫乔乔，是黑色的拉布拉多，为田凤波担任导盲犬已经六年。田凤波本周三表示，就在他和家人准备出门继续寻找的时候，乔乔跑了过来。“她情况不错，”田凤波在接...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">革命30年，菲律宾人怀念独裁者的“黄金时代”</a>
 </h2>
 <p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人怀念曾经的“黄金年代”。                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·马...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160223/c23hongkong/" target="nyt-mirror">天价的“28”，香港吉利数字车牌千万港元拍出</a>
 </h2>
 <p>香港机动车牌照拍卖价创新高，一张包含数字28的车牌1810万港元成交。28在粤语中发音接近“易发”。包含吉利数字的车牌颇有升值空间，而且股市越差，升值越高。                Paul Hilton/European Pressphoto Agency                香港湾仔的来往车辆。对吉利车牌的需求，将此类牌照的价格推上新高。                香港——周日，香港的一张机动车牌照以1810万港元的拍卖价格成交，创下香港车牌价新高。该牌照仅包含数字28，在粤语中的发音接近“易发”。车牌新主人的身份一时还不清楚。据香港媒体《东方日报》(Oriental ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160222/c22encryption/" target="nyt-mirror">苹果与FBI的对峙：iPhone该被破解吗？</a>
-</h2>
-<p>美国政府认为不应该让恐怖分子买到可以永远保存秘密的手机，苹果却在制造iPhone时特意确保数据的私密性，防范了破解密码的可能。苹果表示，这关系着隐私权的未来。                J Pat Carter/Associated Press                一台iPhone 5c。去年12月，在加州圣贝纳迪诺造成14人遇害的案件中，一名嫌犯拥有一部iPhone 5c，FBI希望苹果公司帮助禁用那部手机上的加密机制。                华盛顿——加利福尼亚州一名联邦治安法官的裁决，在周二触发了奥巴马政府和苹果公司(Apple)之间的一场对峙。就法律问题而言，这场...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
