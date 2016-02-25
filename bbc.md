@@ -21,7 +21,7 @@
 </h2>
 <p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_leland_yee_sentenced" target="bbc-mirror">华裔前加州参议员因走私枪支判刑五年</a>
 </h2>
