@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_jimmy_savile_bbc_report" target="bbc-mirror">已故BBC主持人萨维尔性侵报告出炉</a>
+</h2>
+<p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160225_twletter_tw_sun_yat-sen" target="bbc-mirror">台湾来鸿：孙中山的国父法律地位</a>
 </h2>
 <p>台湾立法院近日由席位过半的民进党立委提出了修法，打算取消机关学校等必须悬挂孙中山遗像的强制规定，这同时引起了国民党及北京的不满。</p>
@@ -87,25 +93,25 @@
 </h2>
 <p>20国集团财政及央行行长会议前夕，中国资本市场的颓势似乎在印证国际机构和美国方面对于世界经济和中国经济的担忧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_myanmar_poppy_clash" target="bbc-mirror">缅甸克钦邦基督教禁毒 民兵与罂粟农冲突</a>
 </h2>
 <p>与中国云南接壤的缅甸克钦邦有基督教禁毒民兵试图摧毁罂粟作物，与农民打斗，消息称有数人受伤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
 </h2>
 <p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">台湾鸿海收到新信息 将延迟入主夏普</a>
 </h2>
 <p>鸿海表示，这一决定是在其团队收到夏普的一份“关键文件”后作出的。该公司表示，需要进一步厘清这份文件内容，从而继续这笔交易。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160225_apple_fbi" target="bbc-mirror">加州枪击案解锁争议：苹果总裁库克批评FBI处事手法</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_hungary_eu_migrants" target="bbc-mirror">反对分摊难民 匈牙利将就欧盟配额公投</a>
 </h2>
 <p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_leland_yee_sentenced" target="bbc-mirror">华裔前加州参议员因走私枪支判刑五年</a>
-</h2>
-<p>美国地区联邦法院以走私枪支的罪名判处前加州参议员余胤良五年徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
