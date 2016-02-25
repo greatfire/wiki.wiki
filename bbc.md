@@ -21,13 +21,13 @@
 </h2>
 <p>希腊说，奥地利的这一做法是“不友好的行为”。雅典说，召回大使的目的是对他进行“咨询”。来自欧盟和巴尔干国家的部长们正在布鲁塞尔举行会谈，试图寻找解决移民危机的对策。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_australia_southchinasea" target="bbc-mirror">中国批评澳大利亚国防白皮书“消极言论”</a>
 </h2>
 <p>中国批评澳大利亚发表新版《国防白皮书》，称其中有关南海问题和中国军力建设的表述为“消极言论”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160225_twletter_tw_sun_yat-sen" target="bbc-mirror">台湾来鸿：孙中山的国父法律地位</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在民族尊严和经济现实之间，夏普选择了后者。拥有了夏普的富士康，其苹果电子产品又会出现怎样的变化呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160225_coc_luoyang_pray_bridge" target="bbc-mirror">大家谈中国：求苍天不如求质量</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>澳大利亚总理特恩布尔在坎陪拉表示，为了应对中国在亚太地区的崛起，澳大利亚将在未来十年增加300亿澳元国防预算。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_imf_report_before_g20" target="bbc-mirror">IMF警告：世界经济正进一步衰退</a>
 </h2>
