@@ -45,7 +45,7 @@
 </h2>
 <p>台湾立法院近日由席位过半的民进党立委提出了修法，打算取消机关学校等必须悬挂孙中山遗像的强制规定，这同时引起了国民党及北京的不满。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160225_vid_zika_bucket_boy" target="bbc-mirror">寨卡病毒：谁是这名“水桶男孩”？</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">台湾鸿海收到新信息 将延迟入主夏普</a>
 </h2>
 <p>鸿海表示，这一决定是在其团队收到夏普的一份“关键文件”后作出的。该公司表示，需要进一步厘清这份文件内容，从而继续这笔交易。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160225_apple_fbi" target="bbc-mirror">加州枪击案解锁争议：苹果总裁库克批评FBI处事手法</a>
 </h2>
