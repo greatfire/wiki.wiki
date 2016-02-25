@@ -21,7 +21,7 @@
 </h2>
 <p>匈牙利总理欧尔班宣布将会举行公投，决定是否接受欧盟强制分摊难民的配额制。但是，欧尔班未有公布公投的日期。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_us_leland_yee_sentenced" target="bbc-mirror">华裔前加州参议员因走私枪支判刑五年</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>伊朗2月26日举行议会和专家委员会选举，这是伊朗去年签署核协议后首次举行选举。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160224_thaad_china_skorea" target="bbc-mirror">韩国召见中国大使抗议萨德破坏关系言论</a>
 </h2>
