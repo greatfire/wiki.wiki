@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I31E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宗教案维权律师电视认罪 愿“彻底与境外决裂”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年温州地区的部分基督徒举行了抗议政府强行拆除教堂建筑上十字架的行为。之后参与抗议的一组信徒被中国司法部门指控经济犯罪。律师张凯承担了为这些教徒开展法律辩护的工作。</p>
+<p>
+在本周四（2月25日）晚间温州电视台的新闻节目中，张凯表示代理相关案件的目的"一方面是想赚点钱，一方面也想积攒点名气。"张凯在节目播出的录像中表示："我知道有些是违章建筑，确实是应该被拆除掉的"。视频在这时被剪切，然后播出了张凯的另一段口述记录。他表示："他们找到了我，我就跟他们说政府这么做是不合法的，不是为了拆除违章建筑，而是要打压教会。我也跟他们说要联合起来，共同维权"。两端表述连在一起，造成了张凯明知诉求违法，却仍煽动群众维权的印象。</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/3Svf88VoVTE?wmode=transparent" frameborder="0" allowfullscreen></iframe></div>
+<p>温州电视台在新闻节目中援引未注明来源的"统计数据"报道称，温州市整改拆除的"基督教违建"在所有违建中占0.05%。拆除违建"依法而行，一视同仁，面向所有违章建筑。张凯对此也心知肚明，但是他却对找上门来的信教民众往政府打压教会上引。拱火误导的背后，张凯有着自己的小算盘。"</p>
+<p>
+随后，张凯在新闻视频中表示，当地教堂付给了他5000到30000块钱不等的顾问费。将近有100个教堂聘请他做法律顾问，这样他收了"200多万"的律师顾问费。</p>
+<p>
+<b>"境外势力为其撑腰"</b></p>
+<p>
+温州官方的新闻报道称，张凯一面收着顾问费，一面组织街头"十字架运动"，并有"境外势力"为其"撑腰"。报道还播出了据称是张凯助手的口供录像。其助手称，"张凯甚至会不顾及当事人的利益，利用当事人去达到自己非法的目的"。这位助手还表示： "张凯经常联合境外媒体，来炒作他代理的教案，扩大影响。"</p>
+<p>
+报道展示了张凯接受"境外组织"资金援助的多种"证据"。其中包括来自美国组织"对华援助协会"和其主席傅希秋牧师的多笔汇款。张凯在中国官方播出的认罪视频中表示："境外组织对华援助协会表面上是推动中国的宗教自由。实际上是将中国的宗教问题政治化。通过宗教问题攻击批评中国政府以及中国的人权。并利用我们炒作教案，发动信徒对抗政府。企图改变中国的政治制度。"</p>
+<p>
+张凯所说的对华援助协会创建于2002年，自称是一家非盈利性的基督教人权机构，总部设在美国的德克萨斯州。创建者和现任会长是傅希秋牧师。该协会在其官方主页上表示，傅希秋牧师早年曾因参加1989年天安门学生运动而遭受逼迫。于1996年因在北京从事大学生家庭教会的带领工作而被捕入狱2个月，后逃亡美国；并于2002年创办"对华援助协会"。据称，该协会的使命是"唤起世界范围内对教会和基督徒在中国遭受逼迫的关注和帮助，推动中国的宗教自由、人权和法治的发展。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%9F%BA%E7%9D%A3%E6%95%99%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%8C%96/a-18943437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：基督教的“中国化”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六（12月26日），德国《法兰克福汇报》聚焦中国基督教，称基督教在中国广泛传播，速度之快令当局担忧。“明镜在线”则报道了前广州市委书记严重贪污受贿一事。
+(26.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%99%E6%B1%9F%E7%BB%A7%E7%BB%AD%E6%8B%86%E5%8D%81%E5%AD%97%E6%9E%B6-%E6%95%99%E5%BE%92%E6%AD%BB%E5%AE%88%E5%B1%8B%E9%A1%B6/a-18632737" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">浙江继续拆十字架 教徒死守屋顶</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年起，浙江省政府开始强拆教堂建筑上的十字架。近日，湖州一群基督教徒死守在教堂屋顶上一个月，力图阻止政府行动。 (06.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B8%A9%E5%B7%9E%E4%B8%BB%E6%95%99%E5%91%BC%E5%90%81%E6%8A%B5%E5%88%B6%E5%BC%BA%E6%8B%86%E5%8D%81%E5%AD%97%E6%9E%B6/a-18617113" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">温州主教呼吁抵制强拆十字架</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对尤其是浙江温州地区政府工作人员强行拆除天主教堂建筑上十字架的做法，该地区的教徒采取多种行动予以抗议。温州地区主教对外呼吁，要求政府尊重信仰自由，查处强拆行为。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%98%E6%96%B9%E6%95%99%E5%A0%82%E8%A7%84%E8%8C%83%E5%8D%81%E5%AD%97%E6%9E%B6%E6%91%86%E8%AE%BE%E4%B8%8D%E5%88%A9%E4%BA%8E%E7%A4%BE%E4%BC%9A%E7%A8%B3%E5%AE%9A/a-18451458" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">官方教堂：规范十字架摆设不利于社会稳定</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一间官方认可的基督教堂罕见地批评了近日公布的《浙江设宗教建筑规范》草案。目前该教堂的官网已无法登陆。与此同时，大规模强拆十字架的行动仍在继续。 (15.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>张凯最后在新闻报道的视频中反悔认错，表示："我非常后悔做了这些事情，感到非常的懊悔。这些事情违反了中国的法律，违反了律师的职业操守，扰乱了社会秩序，危害了国家安全，也对家庭造成了负面影响。我对不起父母及妻子儿女。"张凯表示，愿意 "彻底与境外决裂"，并告诫中国其他"所谓的维权律师，不要与境外勾联，不要拿境外的钱，不要从事损害国家安全和利益的行为。"</p>
+<p>
+<b>"北韩"和"伊斯兰国"式的媒体游街电视认罪</b></p>
+<p>
+对此，对华援助协会主席傅希秋表示："张凯弟兄看起来必定经历了外人难以承受的苦难和压力，才在被迫之下被'北韩'和'伊斯兰国'式的媒体游街电视认罪。"他为张凯"受到的折磨难过和伤感"，并指出"好几处镜头能够明显看出是在剥夺他多日睡眠后录制的 "。</p>
+<p>
+傅希秋透露，虽然张凯"痛苦地念出当局准备好的谴责对华援助协会的稿子，但是丑恶之人并不知道我们弟兄早就为此事先有约定了，只要弟兄能够自由。我为张凯弟兄永远自豪。"对华援助协会将一如既往地关注和推进中国大陆的宗教自由和法治进步。</p>
+<p>
+据温州官方媒体报道，温州公安机关已经表示，鉴于张凯对自己"涉嫌违法犯罪的事实供认不讳，态度较好。将考虑提请对他依法变更强制措施。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I2u5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当金正日保镖11载</a>
 </h2>
 <p>
@@ -927,67 +1004,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I1cX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">本是同根 相煎何急？移民Vs难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）战争爆发、流离失所、迁徙逃亡：达尔科·托尼奇（Darko Tolic）亲身经历了这一切。上世纪九十年代初，塞尔维亚人和克罗地亚人将前南战争推向了高峰，父亲带着当时只有5岁的达尔科和他的妹妹投奔生活在德国巴登符登堡州的祖父母。父亲随后又回到多博伊（Doboj）继续参加战争。母亲原本是护士，很快在医院找到了工作并留在了德国。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19072473/19049727" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049727_404,00.jpg" alt="Kroatien Darko Tolic Politiker" title="达尔科·托尼奇：难民仇视难民"></a>
-<p>达尔科·托尼奇：难民仇视难民</p>
-</div>
-<p>战争结束后许多波斯尼亚难民被遣返，而托尼奇一家能留在德国得益于当时的技术劳力短缺。如今托尼奇已经28岁，在政治上非常活跃 - 致力于反难民和移民，首当其冲就是来自非欧洲的难民。这个来自斯图加特的克罗地亚后裔表示："欧州是欧洲人民的家园，欧洲要保持欧洲的特色，德国要像个德国。"</p>
-<p>
-<b>克罗地亚的十字军骑士</b></p>
-<p>
-托尼奇是原克罗地亚极右翼党派A-HSP德国分支的创始人。过去数年间，他公开支持德国极右分子，比如德国国家民主党（NPD）。他对德国之声表示，因为这个党派与他的价值观最相近。他被称作"克罗地亚的十字军骑士"，声称自己要拯救欧洲，防止非欧洲人口的增多和欧洲本土族群的灭亡。他认为德国人太天真了，完全没有认识到不受控制的移民问题所带来的危险。那些亚非移民被他称为"利用了欧洲的堕落的入侵者"，他认为"这些事情必须要公开说出来" 。</p>
-<p>
-这并不是个例。在德国的右翼分子中，甚至新纳粹中，不少年轻政客自己就是战争难民出身，一些是在前南斯拉夫战乱时期逃往德国。比如莎菲特·巴比奇（Safet Babic）：这位德国国家民主党特里尔党部主席拥有波斯尼亚血统，是一名身形魁梧的新纳粹分子，但爱吃土耳其烤肉卷。他曾公开表示："多元特里尔，跟我没关系！"。</p>
-<p>
-又如杜布拉夫科·曼迪奇（Dubravko Mandic）-德国选项党（AfD）最激烈的青年成员之一。他曾用最具种族歧视的语言辱骂美国总统奥巴马。杜布拉夫科出生于萨拉热窝，其父于上世纪70年代，以社工身份来到德国，负责管理来自前南斯拉夫的劳工人员。如今他大声谩骂在德国的外来人员，并骄傲的宣称"我们和国家民主党最显著的区别不是在内容上，而是在民众的支持度上。"来自弗莱堡学法律出身的他拒绝了德国之声的采访要求。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19072473/19053364" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19053364_404,00.jpg" alt="Deutschland Professor Dr. Friedrich Heckmann" title="德国社会学家黑克曼：这样的移民危机在过去已经出现过”"></a>
-<p>德国社会学家黑克曼："这样的移民危机在过去已经出现过”</p>
-</div>
-<p><b>现象由来已久</b></p>
-<p>
-来自班贝格的社会学家弗里德里希·黑克曼（Friedrich Heckmann）解释说，这种移民反难民的现象由来已久。移民带着自身的偏见来到这里，并将其保留并加以发展-这些偏见不但针对其他的移民团体，甚至还针对社会的多数群体。他还记得90年代来自前苏联的移民，带来非常根深蒂固的偏见，比如反对穆斯林。安定下来的移民往往仇视新来的移民。人们从美国这个典型移民国家就可以看出来，大多数移民往往反对接受更多移民。</p>
-<p>
-比如上世纪90年代德国的土耳其裔移民总是异常激动地反对后来的400万东欧移民，这种群情激愤源于，在他们眼中这些新来的移民不需要像他们刚来时那样艰辛的挣生活，一切伸手即得：社会融入课程、实物救济、语言班、置房安家救助以及-德国公民身份。</p>
-<p>
-<b>对公共资源的竞争恐惧</b> </p>
-<p>
-黑克曼告诉德国之声记者，德国早前发生的移民危机和现在的可以相提并论。1992年来了150万移民，发生了针对难民的暴力事件，包括严重的纵火和谋杀。采取了更严厉的难民政策使移民减少后，情形才慢慢开始平复。危机的根源是一种对竞争的恐惧以及对失去现有所得的恐慌，认为新来的移民可能会对"老移民"的所占所得造成威胁。"老移民和新移民在共同或相似的资源上具有竞争关系。"这种敌对在社交网络上也随处可见。难民通常被贬称为"反社会的寄生虫"、"懒汉"或者"强奸犯"。</p>
-<p>
-而根据自称是"欧洲拯救者"的右翼分子达尔科自己的说法，对他而言，物质并不是问题所在。"我小时候作为一个欧洲人来到一个欧洲的国家，而且我在这里是合法的。我把自己看作是过客，一段时间之后还要回去的，是愿意回去的。"</p>
-<p>
-
-</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19072473/18969354" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18969354_401,00.jpg" alt="Köln Pegida" title="公然仇外 - 科隆的Pegida（爱国欧洲人反对西方伊斯兰化）游行"></a>
-<p>公然仇外 - 科隆的Pegida（爱国欧洲人反对西方伊斯兰化）游行</p>
-</div>
-<p>成功融合？</p>
-<p>
-8000万的德国人中五分之一都有移民背景，也就是说，他们自身、父母，或者祖父母都有可能是通过移民方式来到德国。去年年底，由民意研究机构YouGov受《周日世界报》（Welt am Sonntag）委托进行的问卷调查显示，40%有移民背景的德国人认为不应该接受这么多数量的难民，没有移民背景的德国人中45%也这么认为；另一项对比差距就更小了：24%有移民背景的德国人认为根本不应该再继续接纳难民，持同样想法的没有移民背景的德国人比例为25%。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
