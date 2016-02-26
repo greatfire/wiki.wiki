@@ -57,7 +57,7 @@
 </h2>
 <p>伊朗举行新一届议会和专家委员会选举，新的专家委员会很有可能将选出伊朗下一任最高领袖，引发世界瞩目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_us_election_repulican" target="bbc-mirror">美国大选：热门人选特朗普遭共和党候选人抨击</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国警方表示，堪萨斯州发生连环枪击案，包括枪手在内的四人死亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI促解锁iPhone命令</a>
 </h2>
