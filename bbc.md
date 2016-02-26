@@ -111,7 +111,7 @@
 </h2>
 <p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_xi_mao_party_ana" target="bbc-mirror">观察：习近平从毛泽东的“12条”寻找治党灵感</a>
 </h2>
