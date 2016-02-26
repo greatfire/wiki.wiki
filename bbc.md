@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_tw_dpp_wangyi" target="bbc-mirror">民进党回应王毅“宪法推动两岸和平说”</a>
+</h2>
+<p>针对中国外长王毅在美国演讲时希望台湾依照“自己的宪法”推动两岸关系和展，民进党强调“已经说得很清楚”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_president_election" target="bbc-mirror">FIFA选举：因凡蒂诺当选国际足联主席</a>
+</h2>
+<p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_liuyuan" target="bbc-mirror">刘源宣誓出任中国全国人大财经委副主任</a>
 </h2>
 <p>中共元老刘少奇之子，曾担任中国人民解放军总后勤部政委得刘源出任中国全国人大财经委副主任。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_japan_population" target="bbc-mirror">日本人口1920年来首次五年减少近百万</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_xi_mao_party_ana" target="bbc-mirror">观察：习近平从毛泽东的“12条”寻找治党灵感</a>
 </h2>
@@ -123,19 +135,7 @@
 </h2>
 <p>英媒26日有关中国报道主要有美中协议制裁平壤和中国关注英国脱欧公投等话题。</p>
 <p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160226_coc_bribed_officer" target="bbc-mirror">大家谈中国：干部违纪莫拿“叫嚣”说事</a>
-</h2>
-<p>北京一城管队长受贿被查，叫嚣：你们能拿我怎么样。</p>
-<p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_shanghai_g20_zhouxiaochuan_comments" target="bbc-mirror">上海G20：周小川回应汇率和外储争议</a>
-</h2>
-<p>周小川先后在国际金融协会（IIF）G20会议、中国央行上海总部召开记者会、G20财政及央行行长正式会议上连续亮相，阐述备受关注的中国金融政策。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
