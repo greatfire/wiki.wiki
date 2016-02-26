@@ -21,13 +21,13 @@
 </h2>
 <p>周小川先后在国际金融协会（IIF）G20会议、中国央行上海总部召开记者会、G20财政及央行行长正式会议上连续亮相，阐述备受关注的中国金融政策。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_weired_architectures_beijing" target="bbc-mirror">视频：北京禁建崇洋媚外的大型古怪建筑</a>
 </h2>
 <p>中国政府近日下令“停止修建超大号的、缺乏中国本土精神的、崇洋媚外的建筑”。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联新主席选举周五在苏黎士举行</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>G20财长及央行行长会议在上海开幕。国际货币基金组织总裁拉加德在开幕式上说，中国面临急迫的结构性改革任务。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_us_un_north_korea" target="bbc-mirror">美国向安理会提交制裁朝鲜决议草案</a>
 </h2>
