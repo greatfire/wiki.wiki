@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160226/c26security/" target="nyt-mirror">苹果或研发新的安全手段抵抗政府“侵入”</a>
+</h2>
+<p>苹果与政府的信息争夺战进一步升级。知情人士及安全专家称，苹果公司正在研发新的安全手段，以给执法部门设置技术难题，令政府无法强行进入一部加锁的iPhone。                Jewel Samad/Agence France-Presse — Getty Images                周二，一场示威活动于纽约第五大道的苹果店外举行，警方在现场待命。                                    Drew Angerer for The New York Times                    联邦调查局(FBI)局长小詹姆斯·B·科米...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04taiwan/" target="nyt-mirror">来自台湾白色恐怖时期的百封家书</a>
 </h2>
 <p>白色恐怖时期，上千名被指控为中共从事间谍活动的台湾人被处决。近年来遇害者的临终信件重现人间。这些信件不仅是历史的记录，更是逝者临终前对家人的爱意表达。                                                                    Billy H.C. Kwok for The New York Times                    郭素珍正在台北料理她的花园。她的父亲于1952年在台湾政治迫害行动中被处决。                                        Billy H.C. Kwok for T...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160226/tc26inytm-luxe/" target="nyt-mirror">LUXE旅游指南：亚洲最佳艺廊</a>
 </h2>
 <p>                WALLACE WOON/EPA                新加坡国家美术馆                新落成的新加坡国家美术馆让亚洲又多了一个顶尖艺术博物馆。让LUXE带你数尽新加坡、曼谷和东京的最佳艺廊。新加坡万众瞩目的新加坡国家美术馆(nationalgallery.sg)于2015年底刚刚开放，为艺术爱好者们献上一场建筑与艺术的盛宴。由前最高法院和政府大厦改建而成的美术馆面积宏大，将琳琅满目的当代视觉美学注入了新古典主义的建筑群中。欣赏完了美术馆的外观，一定要步入其内领略高水准馆藏——这里的东南亚现代艺术珍藏规模是全球最大的。既然是新加坡，自然少...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160225/c25mag-liang/" target="nyt-mirror">彼得·梁之罪：一场关于种族、特权与公正的对决</a>
-</h2>
-<p>为警官彼得·梁发起的抗议活动，让亚裔群体短暂地打破了长期以来的政治沉默，也凸显了该族群在美国社会中的身份焦虑。走上街头也许是亚裔创造新的政治语言的开始。                Craig Ruttle/Associated Press                2月20日，抗议者在布鲁克林举行集会，支持前纽约市警察局警察彼得·梁。                每当有公共事件发生在亚裔美国人身上——无论是出身哈佛的篮球明星一夜蹿红，某电视网的一部家庭情景喜剧的首播，还是当差不久的28岁警察在一座公屋的楼梯井里射杀一名未携带武器的黑人——都会兼有一种就族群状况进行公决的性质。听起来不...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
