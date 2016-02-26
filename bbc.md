@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_kansas_shooting_four_death" target="bbc-mirror">美国堪萨斯枪击案：警方证实四人死亡</a>
+</h2>
+<p>美国警方表示，堪萨斯州发生连环枪击案，包括枪手在内的四人死亡。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI促解锁iPhone命令</a>
+</h2>
+<p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI解锁iPhone命令</a>
 </h2>
 <p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160225_coc_luoyang_pray_bridge" target="bbc-mirror">大家谈中国：求苍天不如求质量</a>
 </h2>
 <p>洛河大桥在开工前举行祭祀仪式，目的是为了祈求上天的保佑，以保护大桥工程安全。做事如此迷信荒唐，岂能保证工程质量？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160225_fooc_eu_uk_switzerland" target="bbc-mirror">记者来鸿：英国“闹离婚”瑞士作榜样？</a>
-</h2>
-<p>挑肥拣瘦？又想马跑又要马不吃草？英国抉择与欧盟分合之际，瑞士人说，多年吵闹其实并不理想。离了确实能活，但肯定不容易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_forbes_30_under_30_asia" target="bbc-mirror">青年力量：福布斯公布首份亚洲“30岁以下创业者”名单</a>
-</h2>
-<p>福布斯周四发布第一份亚洲版“30位30岁以下创业者”榜单，以“改变世界的潜力”为标准，选出10个领域300位杰出青年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
