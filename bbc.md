@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
+</h2>
+<p>建设“健康城”要花大钱，但因此提高了居民的整体健康水平，到头来花的是小钱。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_shanghai_g20_zhouxiaochuan_comments" target="bbc-mirror">上海G20：周小川回应汇率和外储争议</a>
 </h2>
 <p>周小川先后在国际金融协会（IIF）G20会议、中国央行上海总部召开记者会、G20财政及央行行长正式会议上连续亮相，阐述备受关注的中国金融政策。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160225_vid_zika_bucket_boy" target="bbc-mirror">寨卡病毒：谁是这名“水桶男孩”？</a>
 </h2>
 <p>寨卡病毒已经扩散到了全球多个国家，并被WHO列为全球紧急公共卫生事件。在该病毒蔓延初期，一张男婴照片传遍了互联网。这名男婴是谁？来听她母亲的讲述…</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_uk_urbanplanning_yangwei" target="bbc-mirror">访谈：小区拆墙到城市规划 英国也走过弯路</a>
-</h2>
-<p>英国著名华裔城市规划专家杨威博士对BBC中文网表示，城市规划以人为本，才有助于安居、易行、商业繁荣和社会和谐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

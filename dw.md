@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I2jH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举新议会</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊朗第十届伊斯兰议会选举周五（2月26日）开始举行。一早起，各投票站均已开门。选民们今天同时选举专家委员会。由什叶派高级神职人员组成的该机构享有宪法赋予的巨大权力，负责遴选国家最高领袖。</p>
+<p>
+此次投票结果被视为是对温和派总统鲁哈尼地位的重要测试。数月前，他的政府与国际社会达成并签署了关于伊朗核武器问题的协议。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076735/19076413" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19076413_404,00.jpg" alt="Iran Wahlen 2016 " title="选民等待投票（20162.26）"></a>
+<p>选民等待投票（20162.26）</p>
+</div>
+<p>伊朗有登记选举选民5500万。今天，选民们投票决定该国议会的290个议席的归属。支持鲁哈尼的候选人组成"希望名单"竞选联盟，致力于打破保守派迄今在立宪机构的统治地位，以实施国内改革。</p>
+<p>
+电视画面显示，现任最高领袖阿亚图拉·哈梅内伊周五早晨投了票。他呼吁所有伊朗人迅速投票，以"行使自己的责任及权利"。哈梅内伊通过国家媒体表示，每一个爱伊朗、爱这个伊斯兰共和国、爱伊朗的伟大和光荣的人都应投票。他称，要通过选举让敌人沮丧。他呼吁选民投出明智和清晰的一票。</p>
+<p>
+<b>大批反对派候选人被取消资格</b></p>
+<p>
+此次大选选战期为一星期，在此期间，鲁哈尼总统曾希望选民的视线能聚焦于他的政府在促进经济增长方面所出的努力。这一希望多少有点落空，由保守主义强硬派人士把持的宪法监护委员会取消了数以千计的改革派阵营候选人，引发激烈争议。改革派人士指控宪监会有意打击反对派；鲁哈尼总统公开要求宪监会至少部分修正原先的决定。</p>
+<p>
+共有4844人竞争新议会议席，其中女性约占10%。159名神职人员竞争第5届专家委员会的88个席位。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076735/19076407" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19076407_404,00.jpg" alt="Iran Wahlen 2016 " title="女性选民投票（2016.2.26）"></a>
+<p>女性选民投票（2016.2.26）</p>
+</div> <p>
+投票站定于当地时间20时关闭，初步计票结果有望在24小时内出炉，至全部计票结束，可能需要3天时间。</p>
+<p>
+根据伊朗选举法，伊斯兰议会通过直接匿名投票选举，得票率25%以上的候选人成为议会议员，其余候选人则需在第二轮中角逐，议员任期4年。选举由内政部组织并宣布正式结果。<br></p>
+<p>
+专家委员会是专设机构，有权在紧急情况下从本机构选出国家最高领袖。现任领袖是哈梅内伊。专家委员会由掌握伊斯兰法律知识的神学家组成，现届委员会有88人，每届任期8年。第5届专家委员会有159名候选人。</p>
+<p>
+<em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I2Y4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：更多对话，而不是争吵</a>
 </h2>
 <p>
@@ -94,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2eA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20会议上海开幕 德财长立挺中国改革</a>
 </h2>
@@ -129,7 +173,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2Zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅谈制裁朝鲜 抨击菲律宾</a>
 </h2>
@@ -886,32 +930,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1T3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆欲加大反恐宣传：“边唱边学”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国官媒周四（2月25日）的报道称，这些文化活动主要以"唱歌跳舞"的形式展开，主要对去年年底通过的中国"反恐法"进行党的宣传。</p>
-<p>
-过去数年来，新疆发生的暴力事件已造成数百人死亡。人权组织和流亡者称，暴力事件的源头是中国当局对维吾尔人的歧视性民族政策和镇压。而中国政府则指责"东突"极端组织对此负责，否认对新疆的镇压。</p>
-<p>
-官媒《新疆日报》报道说，政府将展开新一轮的公众教育活动，以传播中国新近通过的"反恐法"知识，提高该地区的和平与稳定。</p>
-<p>
-去年底，中国全国人大常委会会议通过了中国首部《反恐怖主义法》。新华社英文曾报道，新通过的"反恐法"是中国"应对本国恐怖主义维护世界安全的最新尝试"。</p>
-<p>
-《新疆日报》文章还说，活动将"动员一切人民群众，主动作为，参与全民反恐"。</p>
-<p>
-文章援引政府的指示称，"将组织众多贴近群众、喜闻乐见的文化宣传活动，以群众性文体娱乐活动展开教育。"</p>
-<p>
-文章没有进一步透露细节，但通常这类宣教活动涉及歌舞和小品。</p>
-<p>
-文章最后补充说，政府还将利用群众和社交媒体"加强舆论"，为新疆长期的社会稳定"营造良好氛围"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I1T3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆反恐要靠"唱歌跳舞"？</a>
 </h2>
 <p>
 <p>
