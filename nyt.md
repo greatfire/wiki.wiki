@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151208/c08clayman/" target="nyt-mirror">“泥人张”家族，因政治而分裂</a>
+</h2>
+<p>民间工艺“泥人张”的品牌1949年以来随着政治环境变化几度沉浮。张氏传人在文革中遭受迫害，80年代以来，又被政府架空，如今成了习近平中国梦的宣传工具。                Sim Chi Yin for The New York Times                这些泥人彩塑采用了中国公认的传统民间艺术风格，出现在了共产党对“中国梦”的宣传活动中。                中国天津——近三年来，与习近平密切相关的宣传行动遍布中国各地的道路、建筑工地、公交车站和火车站。其中最流行一张图是一个胖乎乎的农家女童彩塑，穿着红色外套，下巴搁在弯起的手指上，眼睛向上望。海报和广告牌...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04taiwan/" target="nyt-mirror">台湾白色恐怖记忆：迟到的绝笔家书</a>
 </h2>
 <p>白色恐怖时期，上千名被指控为中共从事间谍活动的台湾人被处决。近年来遇害者的临终信件重现人间。这些信件不仅是历史的记录，更是逝者临终前对家人的爱意表达。                                                                    Billy H.C. Kwok for The New York Times                    郭素珍正在台北料理她的花园。她的父亲于1952年在台湾政治迫害行动中被处决。                                        Billy H.C. Kwok for T...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160225/c25mag-liang/" target="nyt-mirror">彼得·梁之罪：一场关于种族，特权与公正的对决</a>
 </h2>
 <p>为警官彼得·梁发起的抗议活动，让亚裔群体短暂地打破了长期以来的政治沉默，也凸显了该族群在美国社会中的身份焦虑。走上街头也许是亚裔创造新的政治语言的开始。                Craig Ruttle/Associated Press                2月20日，抗议者在布鲁克林举行集会，支持前纽约市警察局警察彼得·梁。                每当有公共事件发生在亚裔美国人身上——无论是出身哈佛的篮球明星一夜蹿红，某电视网的一部家庭情景喜剧的首播，还是当差不久的28岁警察在一座公屋的楼梯井里射杀一名未携带武器的黑人——都会兼有一种就族群状况进行公决的性质。听起来不...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">革命30年，菲律宾人怀念独裁者的“黄金时代”</a>
-</h2>
-<p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人怀念曾经的“黄金年代”。                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·马...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
