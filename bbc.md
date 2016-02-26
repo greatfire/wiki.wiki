@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_iran_election" target="bbc-mirror">伊朗议会选举投票开始 结果或影响明年大选</a>
+</h2>
+<p>伊朗2月26日举行议会选举，数百万选民开始投票。这是自从世界强国与该国就核项目与解除制裁达成协议之后的首次选举。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_taiwan_ma_visit" target="bbc-mirror">台湾总统马英九将于卸任前再访中美洲</a>
+</h2>
+<p>台湾总统马英九，将于3月13日起出访南美洲，展开“久安项目”，预计于19日回国，途中将在美国西岸过境。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_china_football" target="bbc-mirror">视频：中国会成为新的足球超级强国吗？</a>
 </h2>
 <p>中国在足球上的投资也是今非昔比，中国有可能成为新兴的足球大国吗？</p>
@@ -45,11 +57,17 @@
 </h2>
 <p>欧洲时间2月26日下午，国际足联（FIFA）将举行这个足球运动管理机构历史上其中一次最重要也最受全球关注的选举，决定谁将会顶替塞普·布拉特（Sepp Blatter），接手这个腐败丑闻缠身的机构。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160226_fooc_mobile_dating_app" target="bbc-mirror">记者来鸿：美国女郎手机寻爱记</a>
 </h2>
 <p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_xi_mao_party_ana" target="bbc-mirror">观察：习近平从毛泽东的“12条”寻找治党灵感</a>
+</h2>
+<p>习近平批示各级党委重新学习毛泽东67年前关于《党委会的工作方法》的讲话，中共组织部要求“认真领会习近平批示精神”。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -118,24 +136,6 @@
 <p>来自国际足联（FIFA）207个成员协会的代表星期五（2月26日）将在瑞士苏黎士召开特别选举大会，选举国际足联新掌门。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联特别选举大会通过新的改革方案</a>
-</h2>
-<p>国际足联新的改革方案将冲淡主席一职的权力，此外将增加透明度、预防腐败。这次会议将选举产生新的掌门人。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_kansas_shooting_four_death" target="bbc-mirror">美国堪萨斯枪击案：警方证实四人死亡</a>
-</h2>
-<p>美国警方表示，堪萨斯州发生连环枪击案，包括枪手在内的四人死亡。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI促解锁iPhone命令</a>
-</h2>
-<p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
