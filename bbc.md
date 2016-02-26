@@ -21,7 +21,7 @@
 </h2>
 <p>伊朗2月26日举行议会选举，数百万选民开始投票。这是自从世界强国与该国就核项目与解除制裁达成协议之后的首次选举。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_taiwan_ma_visit" target="bbc-mirror">台湾总统马英九将于卸任前再访中美洲</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>2016年中超冬季转会窗口2月26日关闭，各俱乐部挥金如土的状态也将落幕暂停。但是这种砸钱引大牌的做法能否帮助振兴中国足球呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_ana_fifa_new_president_election_impact" target="bbc-mirror">新闻点评：FIFA选举为什么值得中国人关注？</a>
 </h2>
