@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_us_election_repulican" target="bbc-mirror">美国大选：热门人选特朗普遭共和党候选人抨击</a>
+</h2>
+<p>美国党内初选超级星期二即将到来，在此之前最后的一场辩论会上，共和党参选人克鲁兹和鲁比奥都对领先的特朗普进行了抨击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_internet_rumors" target="bbc-mirror">中国国信办将打击网络热议的“假新闻”</a>
 </h2>
 <p>中国国家互联网信息办公室表示要“针对虚假信 息、非法网络营销等近期较为突出的问题开展专项整治工作。”</p>
@@ -44,6 +50,18 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
 </h2>
 <p>建设“健康城”要花大钱，但因此提高了居民的整体健康水平，到头来花的是小钱。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160226_press_korea_australia_china" target="bbc-mirror">英媒：美中协议制裁平壤 中国关注脱欧公投</a>
+</h2>
+<p>英媒26日有关中国报道主要有美中协议制裁平壤和中国关注英国脱欧公投等话题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160226_coc_bribed_officer" target="bbc-mirror">大家谈中国：干部违纪莫拿“叫嚣”说事</a>
+</h2>
+<p>北京一城管队长受贿被查，叫嚣：你们能拿我怎么样。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -75,13 +93,13 @@
 </h2>
 <p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI解锁iPhone命令</a>
 </h2>
 <p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_g20_shanghai_opening_address_lagard_loujiwei" target="bbc-mirror">拉加德：中国面临急迫的结构性改革</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_malaysian_proverbs_art" target="bbc-mirror">小手机大文化——画笔下的马来谚语</a>
 </h2>
 <p>马来西亚雪兰莪州的艺术家海茹·安努阿从儿时学会的谚语中找到灵感，在他身处逆境时创作出一系列独特的作品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_djibouti_port_navy" target="bbc-mirror">中国海军立足印度洋 吉布提保障基地动工</a>
-</h2>
-<p>中国国防部表示，中国在吉布提建设保障设施的基础工程建设已经启动。竣工后，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_greece_recall_ambassador_austria" target="bbc-mirror">移民危机成外交危机 希腊召回驻奥地利大使</a>
-</h2>
-<p>希腊说，奥地利的这一做法是“不友好的行为”。雅典说，召回大使的目的是对他进行“咨询”。来自欧盟和巴尔干国家的部长们正在布鲁塞尔举行会谈，试图寻找解决移民危机的对策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_australia_southchinasea" target="bbc-mirror">中国批评澳大利亚国防白皮书“消极言论”</a>
-</h2>
-<p>中国批评澳大利亚发表新版《国防白皮书》，称其中有关南海问题和中国军力建设的表述为“消极言论”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
