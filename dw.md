@@ -178,7 +178,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I34I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">半岛冲突影响在京朝鲜餐馆生意</a>
 </h2>
@@ -233,7 +233,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I33d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纳格尔斯曼：最年轻德甲主帅</a>
 </h2>
