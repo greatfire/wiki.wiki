@@ -21,7 +21,7 @@
 </h2>
 <p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_g20_shanghai_opening_address_lagard_loujiwei" target="bbc-mirror">拉加德：中国面临急迫的结构性改革</a>
 </h2>
