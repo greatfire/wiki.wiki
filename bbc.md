@@ -87,7 +87,7 @@
 </h2>
 <p>欧洲时间2月26日下午，国际足联（FIFA）将举行这个足球运动管理机构历史上其中一次最重要也最受全球关注的选举，决定谁将会顶替塞普·布拉特（Sepp Blatter），接手这个腐败丑闻缠身的机构。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160226_fooc_mobile_dating_app" target="bbc-mirror">记者来鸿：美国女郎手机寻爱记</a>
 </h2>
