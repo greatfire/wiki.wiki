@@ -21,7 +21,7 @@
 </h2>
 <p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_video_iran_election_explainer" target="bbc-mirror">伊朗议会和专家委员会选举是怎么回事？</a>
 </h2>

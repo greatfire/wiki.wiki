@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04taiwan/" target="nyt-mirror">来自台湾白色恐怖时期的百封家书</a>
+</h2>
+<p>白色恐怖时期，上千名被指控为中共从事间谍活动的台湾人被处决。近年来遇害者的临终信件重现人间。这些信件不仅是历史的记录，更是逝者临终前对家人的爱意表达。                                                                    Billy H.C. Kwok for The New York Times                    郭素珍正在台北料理她的花园。她的父亲于1952年在台湾政治迫害行动中被处决。                                        Billy H.C. Kwok for T...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160203/t03iht-reyburn01/" target="nyt-mirror">2016是艺术市场好年份还是坏年份</a>
 </h2>
 <p>随着中国、俄罗斯的经济放缓，2016年的艺术品市场充满了不确定性。佳士得和苏富比在2015年的业绩都比2014年有所下降。艺术品是否还是明智的投资对象？                Facundo Arrizabalaga/European Pressphoto Agency                2016年1月28日，在伦敦苏富比拍卖行的媒体预览活动上，工作人员抬着西班牙艺术家毕加索的画作《Tête de Femme》供摄影师拍照。                                    2016 Estate of Pablo Picasso/Artists Rig...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160225/c25mag-liang/" target="nyt-mirror">彼得·梁之罪：一场关于种族、特权与公正的对决</a>
 </h2>
 <p>为警官彼得·梁发起的抗议活动，让亚裔群体短暂地打破了长期以来的政治沉默，也凸显了该族群在美国社会中的身份焦虑。走上街头也许是亚裔创造新的政治语言的开始。                Craig Ruttle/Associated Press                2月20日，抗议者在布鲁克林举行集会，支持前纽约市警察局警察彼得·梁。                每当有公共事件发生在亚裔美国人身上——无论是出身哈佛的篮球明星一夜蹿红，某电视网的一部家庭情景喜剧的首播，还是当差不久的28岁警察在一座公屋的楼梯井里射杀一名未携带武器的黑人——都会兼有一种就族群状况进行公决的性质。听起来不...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160225/c25db-arbitration/" target="nyt-mirror">美国百岁老人被室友杀害，引发养老院仲裁纠纷</a>
-</h2>
-<p>2009年，美国百岁老人巴洛被勒死在养老院里，凶手是她97岁的室友。此后，巴洛的儿子一直尝试起诉养老院，却屡次因不合理条款和仲裁保密性的原则而遭遇挑战。                Ian Thomas Jansen-Lonnquist for The New York Times                斯科特·巴洛的身影映在母亲伊丽莎白·巴洛的照片上。后者2009年在一家养老院被杀。                                    Ian Thomas Jansen-Lonnquist for The New York Times               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
