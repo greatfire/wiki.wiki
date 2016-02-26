@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_china_football" target="bbc-mirror">视频：中国会成为新的足球超级强国吗？</a>
+</h2>
+<p>中国在足球上的投资也是今非昔比，中国有可能成为新兴的足球大国吗？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_hujun_controversy" target="bbc-mirror">中国演员印度旅行引争议 出面回复“反分裂”</a>
 </h2>
 <p>中国演员胡军表示只是去印度旅行时参加新年祈福法会，并不知道法会中还有西藏流亡政府人物。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>美国党内初选超级星期二即将到来，在此之前最后的一场辩论会上，共和党参选人克鲁兹和鲁比奥都对领先的特朗普进行了抨击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_internet_rumors" target="bbc-mirror">中国国信办将打击网络热议的“假新闻”</a>
 </h2>
 <p>中国国家互联网信息办公室表示要“针对虚假信 息、非法网络营销等近期较为突出的问题开展专项整治工作。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_uk_eu_howard" target="bbc-mirror">卡梅伦“导师”唱反调 公开支持英国离开欧盟</a>
 </h2>
@@ -101,6 +107,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联特别选举大会通过新的改革方案</a>
+</h2>
+<p>国际足联新的改革方案将冲淡主席一职的权力，此外将增加透明度、预防腐败。这次会议将选举产生新的掌门人。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_kansas_shooting_four_death" target="bbc-mirror">美国堪萨斯枪击案：警方证实四人死亡</a>
 </h2>
 <p>美国警方表示，堪萨斯州发生连环枪击案，包括枪手在内的四人死亡。</p>
@@ -124,18 +136,6 @@
 <p>G20财长及央行行长会议在上海开幕。国际货币基金组织总裁拉加德在开幕式上说，中国面临急迫的结构性改革任务。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_us_un_north_korea" target="bbc-mirror">美国向安理会提交制裁朝鲜决议草案</a>
-</h2>
-<p>美国官员向美联社透露，中国同意此草案，预计安理会将在本周末表决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_hurun_cities_super_rich" target="bbc-mirror">报告：全球亿万富翁人数最多的五大城市</a>
-</h2>
-<p>《2016胡润全球富豪榜》显示，居住在北京的亿万富豪人数首次超过纽约。那么全球亿万富豪最集中的前5座城市是哪几个？</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
