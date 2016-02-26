@@ -21,7 +21,7 @@
 </h2>
 <p>中共元老刘少奇之子，曾担任中国人民解放军总后勤部政委得刘源出任中国全国人大财经委副主任。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_japan_population" target="bbc-mirror">日本人口1920年来首次五年减少近百万</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_xi_mao_party_ana" target="bbc-mirror">观察：习近平从毛泽东的“12条”寻找治党灵感</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>英媒26日有关中国报道主要有美中协议制裁平壤和中国关注英国脱欧公投等话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160226_coc_bribed_officer" target="bbc-mirror">大家谈中国：干部违纪莫拿“叫嚣”说事</a>
 </h2>
