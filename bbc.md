@@ -21,7 +21,7 @@
 </h2>
 <p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_tw_dpp_wangyi" target="bbc-mirror">民进党回应王毅“宪法推动两岸和平说”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>金边消息称，在柬埔寨访问的中国海军编队正与东道主商讨中方援助二艘军舰的可能性。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_iran_election" target="bbc-mirror">伊朗议会选举投票开始 结果或影响明年大选</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>越中关系因南海争端变得日益紧张微妙，中资在越南遭遇“地雷”的事件也时有发生。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_chinese_super_league" target="bbc-mirror">分析：中超砸钱是否能够振兴中国足球？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>习近平批示各级党委重新学习毛泽东67年前关于《党委会的工作方法》的讲话，中共组织部要求“认真领会习近平批示精神”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_video_iran_election_explainer" target="bbc-mirror">伊朗议会和专家委员会选举是怎么回事？</a>
 </h2>
