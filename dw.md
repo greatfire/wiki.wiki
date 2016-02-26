@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I2jy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联今日开会  主席有望出自亚洲</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际足联周五在瑞士苏黎世召开特别全体会议，届时选出新一届联合会主席。统治世界足球王国已有18年之久的约瑟夫·布拉特，因腐败丑闻去年宣布2015年辞职。布拉特现年79岁，随着他的离去，国际足联有望进行彻底改革，走出层出不穷的丑闻怪圈。</p>
+<p>
+周五的会议于当地时间13点开始，共有207名代表参加。人们估计，最终胜出的结果可能要经过激烈的多轮投票后才得以产生。竞选布拉特继任、将承担国际足联主席一职的到目前为止共有5名候选人，他们是亚足联的萨尔曼（Scheich Salman）、欧足联的因凡蒂诺（Gianni Infantino）、前国际足联副主席阿里王子（Prince Ali al Hussein）、南非反种族隔离人士塞克斯瓦莱（ Tokyo Sexwale）以及 前国际足联国际关系事务主管尚帕涅（Jerome Champagne）。</p>
+<p>
+德新社的有关报道认为，真正的角逐将在因凡蒂诺和萨尔曼之间展开，即形成欧亚之争。而约旦人Prinz Ali bin al-Hussein、法国人Jérôme Champagne以及南非人Tokyo Sexwale事实上没有胜出的机会。</p>
+<p>
+第一轮的胜者必须获得全体会员的三分之二的多数，即138票。据信本次选举中第一轮投票就能决出胜负的可能性极小。如果还要举行第二轮投票，那么这也算是世界足联40多年来出现的新情况。布拉特曾5次当选国际足联主席，而且都是第一轮表决就产生了结果。第二轮表决的胜出者需要得到绝对多数票，即104张。</p>
+<p>
+布拉特本人不能参加周五的大会。本来他计划在各区数百名代表的欢呼和挽留声中光荣引退，但他却得到了不准进入国际足联大楼的禁令。去年6月2日，布拉特宣布次年辞职可，从而为国际足联翻开新的一页铺平道路。他的引退并非自愿，而是不得已为之，因为美国司法部已开始调查国际足联的腐败以及裙带关系事件。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19076778/19076702" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19076702_401,00.jpg" alt="Schweiz Zürich FIFA Außerordentlicher Kongress Al-Khalifa und Tashima" title="亚足联的萨尔曼（前左）"></a>
+<p>亚足联的萨尔曼（前左）</p>
+</div> <p>
+除来自美国方面的司法调查外，瑞士本国检察机构也在调查国际足联的非法案件，数名高官已为此锒铛入狱。布拉布也被国际足联上诉委员会勒令6年不准参与同足球有关的活动。布拉特被控，2011年向当时的欧洲足联主席普拉提尼提供了200万美元的"不忠实支配"。原本有望接替布拉特成为国际足联主席的普拉提尼也因此被禁止6年从事与足球有关的活动。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I2jH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举新议会</a>
 </h2>
 <p>
@@ -59,7 +87,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2Y4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：更多对话，而不是争吵</a>
 </h2>
@@ -93,7 +121,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2eD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国向安理会递交制裁朝鲜决议</a>
 </h2>
@@ -922,32 +950,6 @@ rechts
 尼泊尔政府表示，已经成立委员会调查这场悲剧，事故目前不详。山脉国家尼泊尔曾发生多起坠机事件，事故常常归咎于经验不足的飞行员、管理不力以及飞机维护不当。</p>
 <p>
 塔拉航空是尼泊尔雪人航空（Yeti Airlines）的下属企业。雪人航空成立于1998年，运营尼泊尔国内多条山区航线。该航空公司的上一起严重事故是在2010年，一架由不丹游客包租下的飞机坠入了尼泊尔东部山腰。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I1T3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新疆欲加大反恐宣传：“边唱边学”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国官媒周四（2月25日）的报道称，这些文化活动主要以"唱歌跳舞"的形式展开，主要对去年年底通过的中国"反恐法"进行党的宣传。</p>
-<p>
-过去数年来，新疆发生的暴力事件已造成数百人死亡。人权组织和流亡者称，暴力事件的源头是中国当局对维吾尔人的歧视性民族政策和镇压。而中国政府则指责"东突"极端组织对此负责，否认对新疆的镇压。</p>
-<p>
-官媒《新疆日报》报道说，政府将展开新一轮的公众教育活动，以传播中国新近通过的"反恐法"知识，提高该地区的和平与稳定。</p>
-<p>
-去年底，中国全国人大常委会会议通过了中国首部《反恐怖主义法》。新华社英文曾报道，新通过的"反恐法"是中国"应对本国恐怖主义维护世界安全的最新尝试"。</p>
-<p>
-《新疆日报》文章还说，活动将"动员一切人民群众，主动作为，参与全民反恐"。</p>
-<p>
-文章援引政府的指示称，"将组织众多贴近群众、喜闻乐见的文化宣传活动，以群众性文体娱乐活动展开教育。"</p>
-<p>
-文章没有进一步透露细节，但通常这类宣教活动涉及歌舞和小品。</p>
-<p>
-文章最后补充说，政府还将利用群众和社交媒体"加强舆论"，为新疆长期的社会稳定"营造良好氛围"。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
