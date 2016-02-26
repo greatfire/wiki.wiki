@@ -87,7 +87,7 @@
 </h2>
 <p>中国演员胡军表示只是去印度旅行时参加新年祈福法会，并不知道法会中还有西藏流亡政府人物。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_vietnam_china_9_dash_restaurant" target="bbc-mirror">中资餐馆越南“躺枪” 18被轰暗喻“九段线”</a>
 </h2>
