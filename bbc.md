@@ -63,7 +63,7 @@
 </h2>
 <p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_xi_mao_party_ana" target="bbc-mirror">观察：习近平从毛泽东的“12条”寻找治党灵感</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>英媒26日有关中国报道主要有美中协议制裁平壤和中国关注英国脱欧公投等话题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160226_coc_bribed_officer" target="bbc-mirror">大家谈中国：干部违纪莫拿“叫嚣”说事</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国政府近日下令“停止修建超大号的、缺乏中国本土精神的、崇洋媚外的建筑”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联通过新改革方案 一人退出角逐</a>
 </h2>
