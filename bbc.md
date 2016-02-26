@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_profile_infantino" target="bbc-mirror">新闻人物：FIFA新主席因凡蒂诺</a>
+</h2>
+<p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_tw_dpp_wangyi" target="bbc-mirror">民进党回应王毅“宪法推动两岸和平说”</a>
 </h2>
 <p>针对中国外长王毅在美国演讲时希望台湾依照“自己的宪法”推动两岸关系和展，民进党强调“已经说得很清楚”。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>伊朗举行新一届议会和专家委员会选举，新的专家委员会很有可能将选出伊朗下一任最高领袖，引发世界瞩目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_us_election_repulican" target="bbc-mirror">美国大选：热门人选特朗普遭共和党候选人抨击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
 </h2>
 <p>建设“健康城”要花大钱，但因此提高了居民的整体健康水平，到头来花的是小钱。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160226_press_korea_australia_china" target="bbc-mirror">英媒：美中协议制裁平壤 中国关注脱欧公投</a>
-</h2>
-<p>英媒26日有关中国报道主要有美中协议制裁平壤和中国关注英国脱欧公投等话题。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
