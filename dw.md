@@ -70,7 +70,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I33d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纳格尔斯曼：最年轻德甲主帅</a>
 </h2>
@@ -95,7 +95,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I31E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宗教案维权律师电视认罪 愿“彻底与境外决裂”</a>
 </h2>
@@ -493,7 +493,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2eD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国向安理会递交制裁朝鲜决议</a>
 </h2>
