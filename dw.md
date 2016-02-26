@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I2jH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗议会选举投票结束</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊朗第十届伊斯兰议会选举周五（2月26日）开始举行。一早起，各投票站均已开门。选民们同时选举专家委员会。由什叶派高级神职人员组成的该机构享有宪法赋予的巨大权力，负责遴选国家最高领袖。</p>
+<p>
+此次投票结果被视为是对温和派总统鲁哈尼地位的重要测试。数月前，他的政府与国际社会达成并签署了关于伊朗核武器问题的协议。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076735/19076413" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19076413_404,00.jpg" alt="Iran Wahlen 2016 " title="选民等待投票（20162.26）"></a>
+<p>选民等待投票（20162.26）</p>
+</div>
+<p>伊朗有登记选举选民5500万。周五，选民们投票决定该国议会的290个议席的归属。支持鲁哈尼的候选人组成"希望名单"竞选联盟，致力于打破保守派迄今在立宪机构的统治地位，以实施国内改革。</p>
+<p>
+电视画面显示，现任最高领袖阿亚图拉·哈梅内伊周五早晨投了票。他呼吁所有伊朗人迅速投票，以"行使自己的责任及权利"。哈梅内伊通过国家媒体表示，每一个爱伊朗、爱这个伊斯兰共和国、爱伊朗的伟大和光荣的人都应投票。他称，要通过选举让敌人沮丧。他呼吁选民投出明智和清晰的一票。</p>
+<p>
+<b>大批反对派候选人被取消资格</b></p>
+<p>
+鲁哈尼总统曾希望选民的视线能聚焦于他的政府在促进经济增长方面所出的努力。这一希望多少有点落空，由保守主义强硬派人士把持的宪法监护委员会取消了数以千计的改革派阵营候选人，引发激烈争议。改革派人士指控宪监会有意打击反对派；鲁哈尼总统公开要求宪监会至少部分修正原先的决定。</p>
+<p>
+共有4844人竞争新议会议席，其中女性约占10%。159名神职人员竞争第5届专家委员会的88个席位。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076735/19076407" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19076407_404,00.jpg" alt="Iran Wahlen 2016 " title="女性选民投票（2016.2.26）"></a>
+<p>女性选民投票（2016.2.26）</p>
+</div> <p>
+据法新社报道，由于选民投票热情高涨，投票站的关闭时间已经连续五次延长。德黑兰地区的投票站于当地时间晚11点45分，其它地区投票站晚10点关闭。初步计票结果有望在24小时内出炉，至全部计票结束，可能需要3天时间。</p>
+<p>
+根据伊朗选举法，伊斯兰议会通过直接匿名投票选举，得票率25%以上的候选人成为议会议员，其余候选人则需在第二轮中角逐，议员任期4年。选举由内政部组织并宣布正式结果。</p>
+<p>
+专家委员会是专设机构，有权在紧急情况下从本机构选出国家最高领袖。现任领袖是哈梅内伊。专家委员会由掌握伊斯兰法律知识的神学家组成，现届委员会有88人，每届任期8年。第5届专家委员会有159名候选人。</p>
+<p>
+<em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I3DF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅喊话蔡英文 强调“两岸同属一中”</a>
 </h2>
 <p>
@@ -362,7 +406,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2sW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧盟的舒服日子到头了</a>
 </h2>
@@ -462,7 +506,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2jy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联今日开会  主席有望出自亚洲</a>
 </h2>
@@ -857,105 +901,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I1hu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">取消“封闭住宅小区”的利益之争</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2月21日，与推出其它许多政策的方式一样，中国政府突然推出新政，叫停"封闭住宅小区"。包括"新华社"在内的官媒报道称，中共中央国务院已经就此推出《关于进一步加强城市规划建设管理工作的若干意见》，规定新建住宅要推广街区制，原则上不再建设封闭住宅小区。已建成的住宅小区和单位大院要逐步打开，实现内部道路公共化，解决交通路网布局问题，促进土地节约利用。</p>
-<p>
-该规定一推出，立即引起了公众舆论的广泛关注。在中国的网络社交媒体以及相关新闻的讨论区内，疑此新规的声音占据主流。许多民众认为取消"封闭住宅小区"对小偷和拐卖儿童等不法分子来说无疑是"一大利好"。另外，政策层希望看到的解决交通拥堵和停车位紧张，促进土地节约利用等正面效应也受到网民的广泛质疑。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19072806/16306562" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16306562_401,00.jpg" alt="China Jüdisches Shanghai" title="除了封闭式小区，中国还有许多其它的居民区传统"></a>
-<p>除了封闭式小区，中国还有许多其它的居民区传统</p>
-</div> <p>
-<b>有关安全的质疑</b></p>
-<p>
-国务院新出台的规定对于北京的郑先生来说本是一大利好消息。他是北京市政府各种小区改造项目的承建商之一。新规定意味着他又有许多新项目可做。但平心而论他也并不看好有关取消"封闭住宅小区"的政策。因为单独就北京的各大小区来说，安全问题就已经令人十分头疼，如果该政策要在全国范围落实，"就更没谱了"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E7%BB%A7%E7%BB%AD%E7%96%AF%E6%B6%A8%E4%B8%8E%E6%8C%81%E7%BB%AD%E4%B8%8B%E8%A1%8C/a-19067733" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国房价——继续“疯涨”与持续下行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>春节过后，京沪楼市迎来新一轮上涨，与此形成鲜明对比的是很多中小城市楼市的惨淡光景。中国政府为此推出“去库存”政策，这会改善中国楼市严重的区域分化吗？ (23.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%BB%84%E9%87%91%E6%97%B6%E4%BB%A3%E5%B7%B2%E9%80%9D-%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E4%BB%8D%E5%AD%98/a-18997874" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：黄金时代已逝 中国市场仍存</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国工作20多年的德国经济法律师施图肯（Bernd Uwe Stucken）认为，早在2012年，外商对中国的狂热便开始消退。如今，有的行业外企承受着营业额减半的损失。但也有的行业仍创下增长15%的业绩。 (24.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A8%E5%BE%B7%E5%9B%BD%E4%B9%B0%E6%88%BF-%E4%BD%A0%E4%BA%86%E8%A7%A3%E5%A4%9A%E5%B0%91/a-18828065" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在德国买房 你了解多少？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国银行贷款利率近来一降再降，让很多人都动了买房的心思。那么在德国究竟怎么买房？作为外国人，又需要注意哪些问题呢？ (08.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%99%92%E6%99%922015%E5%B9%B4%E7%9A%84%E5%BE%B7%E5%9B%BD%E5%AF%8C%E8%B1%AA/a-18763594" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">晒晒2015年的德国富豪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在德国经理人杂志刚刚公布的德国2015年度富豪排行榜中，列出了最富有的500名德国人，富豪排名有升有降，宝马公司的大股东匡特兄妹以265亿欧元的身家稳居榜首。 (10.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%BC%8F%E4%B9%B0%E6%88%BF%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%BC%8F%E8%81%8C%E8%A3%85/a-18743537" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国式买房与中国式职装</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六的德语媒体把目光转向了中国人的消费。《法兰克福汇报》的一篇文章关注了中国人在德国置房的消费观。《新苏黎世报》则注意到动荡中国股市中一枝精彩的"独秀"--耐克。
-(26.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>在郑先生看来，相关新规执行起来的阻力首先在于现有居民对安全的顾虑。因为没有围墙的小区就像古代"坊"的概念，但"古代没有汽车，没有贴广告的，没有这么多快递的送餐的 ，也没有人贩子"，郑先生如是说。其次，还有一些涉及居民利益的实际问题。因为中国房产的面积包括公摊面积，也包含小区内的面积。"封闭住宅小区"取消后，建筑面积应该有所改变，同时开发商交给政府的土地出让金也应有所调整。因为原来属于开发项目的道路变成了公共道路，这就必然会引来各种利益之间的纠纷。</p>
-<p>
-<b>有关物权法的质疑</b></p>
-<p>
-而打开"封闭住宅小区"后原有房主公摊面积变为公共面积的问题也是除了安全隐患以外，民众争议的最大焦点之一。名为"章鱼哥艹你妹"的网民像其他许多网民一样，在相关新闻下对新规定与物权法的冲突提出质疑，指出："凭什么你一个文件就可以决定我的财产？我们小区的街道是你的吗？绿地是你的吗？"</p>
-<p>
-就此，中国最高人民法院民一庭庭长程新文表态称，相关举措的目的是"为了实现物和有关资源效益的最大化"，是一个"非常具有前瞻性的、与时俱进的城市发展理念"。程新文指出，党中央、国务院提出的这一意见属于党和国家的政策。有关业主的权益保障问题，中国还将有一个"通过立法实现法治化的过程"。作为司法机关，人民法院将予以"密切关注"。</p>
-<p>
-<b>北京先当试点?</b></p>
-<p>
-在中国的网络舆论中，也有许多人要求北京应该率先成为打开封闭式小区的试点城市，如果效果良好，可向全国推广。北京市内的许多中央直属机关及政府和军队的家属居住区实际上都属于"封闭式小区"的范畴。相关网络舆论的声音所针对的也是这些政府机关和军队的大院。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19072806/17548251" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17548251_404,00.jpg" alt="Bildergalerie Wohnen - Nachbar wie geht’s" title="在德国，很少能看到中国式的“门禁社区”"></a>
-<p>在德国，很少能看到中国式的“门禁社区”</p>
-</div>
-<p>以郑先生的经验，新规定出台后，开发商也会"变相扭曲"有关规定，寻找与河、山紧邻，或靠近政府机关的地皮继续开发封闭式小区。如果附近没有这样可以利用的条件，开发商还可以通过修建商业圈，实际上依然把小区"围"起来。如果到时其它封闭式小区果真被叫停，这种小区的利润空间就会更高。</p>
-<p>
-"封闭住宅小区"于上世纪90年代末时也曾有大举进入德国的趋势。参考英国、法国和美国的做法，当时也有不少德国大城市中的所谓"高尚住宅区"修起了围墙和只有通过身份验证才能够进入的大门。在当时德国媒体大范围的质疑声中，公众舆论也形成了一股抵制封闭式小区的力量。所以，"封闭住宅小区"终究没能在德国流行开来。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
