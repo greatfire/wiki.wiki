@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_liuyuan" target="bbc-mirror">刘源宣誓出任中国全国人大财经委副主任</a>
+</h2>
+<p>中共元老刘少奇之子，曾担任中国人民解放军总后勤部政委得刘源出任中国全国人大财经委副主任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_japan_population" target="bbc-mirror">日本人口1920年来首次五年减少近百万</a>
+</h2>
+<p>日本最新数据显示，该国的人口在过去五年中减少了将近100万人。 这是自从1920年日本展开该统计以来首次出现人口减少。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_china_cambodia_navy" target="bbc-mirror">中国或援柬埔寨战舰　打造东盟“准盟友”</a>
+</h2>
+<p>金边消息称，在柬埔寨访问的中国海军编队正与东道主商讨中方援助二艘军舰的可能性。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_iran_election" target="bbc-mirror">伊朗议会选举投票开始 结果或影响明年大选</a>
 </h2>
 <p>伊朗2月26日举行议会选举，数百万选民开始投票。这是自从世界强国与该国就核项目与解除制裁达成协议之后的首次选举。</p>
@@ -57,7 +75,7 @@
 </h2>
 <p>欧洲时间2月26日下午，国际足联（FIFA）将举行这个足球运动管理机构历史上其中一次最重要也最受全球关注的选举，决定谁将会顶替塞普·布拉特（Sepp Blatter），接手这个腐败丑闻缠身的机构。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160226_fooc_mobile_dating_app" target="bbc-mirror">记者来鸿：美国女郎手机寻爱记</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>周小川先后在国际金融协会（IIF）G20会议、中国央行上海总部召开记者会、G20财政及央行行长正式会议上连续亮相，阐述备受关注的中国金融政策。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_weired_architectures_beijing" target="bbc-mirror">视频：北京禁建崇洋媚外的大型古怪建筑</a>
-</h2>
-<p>中国政府近日下令“停止修建超大号的、缺乏中国本土精神的、崇洋媚外的建筑”。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联通过新改革方案 一人退出角逐</a>
-</h2>
-<p>国际足联新的改革方案将冲淡主席一职的权力，这次会议将选举产生新的掌门人。来自南非的候选人选择退出。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联新主席选举周五在苏黎士举行</a>
-</h2>
-<p>来自国际足联（FIFA）207个成员协会的代表星期五（2月26日）将在瑞士苏黎士召开特别选举大会，选举国际足联新掌门。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
