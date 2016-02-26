@@ -33,7 +33,7 @@
 </h2>
 <p>越中关系因南海争端变得日益紧张微妙，中资在越南遭遇“地雷”的事件也时有发生。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_chinese_super_league" target="bbc-mirror">分析：中超砸钱是否能够振兴中国足球？</a>
 </h2>
