@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I2eD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国向安理会递交制裁朝鲜决议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）作为对朝鲜第四次核试验和发射远程火箭的回应，美国周四向联合国安理会提交了制裁朝鲜决议草案。根据路透社此前阅读的草案内容，新决议草案将寻求联合国成员国，对所有经其领土往返朝鲜的货物实施检查，察看是否存在非法物品。此前的制裁决议只要求成员国在有合理依据时才进行检查。</p>
+<p>
+该决议还将前所未有地禁止向朝鲜运输任何可能直接提升朝鲜武装能力的物品，例如可以被改装作为军事用途的卡车。其它决议草案内容还包括禁止向朝鲜输送航空燃油，要求成员国驱逐参与非法活动的朝鲜外交人员，并将17名朝鲜人和包括朝鲜国家宇宙开发局（NADA）在内的12个实体机构列入黑名单。</p>
+<p>
+美国常驻联合国代表鲍尔（Samantha Power）表示，决议草案将禁止向朝鲜出售小型武器和其它常规武器，限制并在部分情况下彻底禁止朝鲜出口煤、铁、金、钛和稀土矿。</p>
+<p>
+鲍尔在参加闭门会议前对记者表示，这项决议若获得通过，将是"20年多来安理会实施的最严厉制裁"。路透社报道称，美国在这场闭门会议中将把决议草案交给安理会15个成员国传阅。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076421/18061243" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18061243_404,00.jpg" alt="Samantha Power" title="美国常驻联合国代表鲍尔"></a>
+<p>美国常驻联合国代表鲍尔</p>
+</div> <p>
+多名安理会外交官员预测，安理会周六将在会议中对草案内容进行表决，但俄罗斯常驻联合国副代表Petr Iliichev表示，莫斯科还需要时间研究草案内容，最早可能在下周举行投票。</p>
+<p>
+此前美国刚和中国就制裁朝鲜新决议草案达成一致。美联社指出，此一发展显示出朝鲜的主要盟国中国在对朝政策上出现改变。</p>
+<p>
+中国驻联合国代表刘结一在会后表示，中方反对所有核试验以及弹道导弹技术的测试，并希望通过此次的决议防止此类事件再次发生。刘结一还指出，中国与其他安理会成员国密切合作，他期盼这项决议将促进无核化的目标，并带来"和平与稳定"。</p>
+<p>
+白宫发言人恩内斯特（Josh Earnest）在华盛顿表示，美国和中国能就制裁朝鲜达成一致，显示出外交工作的成效，它象征着当美中的利益一致时，双方能有效地合作，造福两国公民。</p>
+<p>
+韩国统一部发言人郑浚熙表示，草案中的制裁措施将能对朝鲜外汇收入带来巨大冲击。韩国估计，朝鲜的矿物资源占该国总出口额的近40%。</p>
+<p>
+<strong>《环球时报》："朝鲜受这种制裁是应该的"</strong></p>
+<p>
+中国外交部发言人华春莹周四在例行记者会上表示："我们希望并相信新决议有助于有效阻遏朝鲜核、导计划的进一步推进。同时，我愿再次强调，安理会决议本身并不能从根本上解决半岛核问题，希望各方最终回到通过对话谈判解决问题的轨道上来。"</p>
+<p>
+中国官方媒体《环球时报》周五在一篇评论中指出，"平壤将因一意孤行搞核试验蒙受新的代价，我们相信这一次它会比以往被制裁时更感受到痛"，"朝鲜受这种制裁是应该的，平壤不需抱怨中国'同美国站在了一起'，它应当做的是进行自我反思"。</p>
+<p>
+该报认为，朝鲜是中国的朋友，愿意发展对朝友好关系至今是多数中国人的基本态度。"然而朝鲜在核问题上堕入一个严重误区，对中国国家利益造成实质损害，中国必须在维护中朝友好关系的同时，对朝鲜核活动做出就事论事的严厉反应。"</p>
+<p>
+评论还写道："美韩日意欲摧垮整个朝鲜经济，甚至要搞垮朝鲜现政权，中国反对这些目标，而坚持制裁集中于打击朝鲜继续研制核武器能力上。这是中国与美韩日对朝政策的本质区别，也是中国对朝从未动摇的善意。中国社会希望平壤能清楚看懂这一点，珍惜中国为反对制裁扩大化所做的努力。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I2eA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20会议上海开幕 德财长立挺中国改革</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）正在上海出席新一轮G20国财长及央行行长会议的德国财政部长朔伊布勒向所有工业及新兴大国发出呼吁，应该通过推行更多的改革措施来促进全球经济的发展，而不是通过推出新的经济刺激政策。</p>
+<p>
+朔伊布勒在上海G20财长和央行行长会议正式开幕前夕表示："如果继续关注经济刺激政策的话，只能把我们的注意力从实际的任务上转移开来。"这位德国财长表态称，以负债融资为依托的政府支出模式已经走到末路。货币和金融政策也已经达到其极限。</p>
+<p>
+国际货币基金组织总裁拉加德以及此次G20国会议的东道主中国都一致认同应该加速改革进程，以促进长期增长。拉加德表示，世界经济增长前景可能会有所恶化。</p>
+<p>
+<b>意见不一</b></p>
+<p>
+包括朔伊布勒、拉加德以及其他G20集团成员国的政治人物在此次峰会正式召开前都进行了公开表态。在过去很长的一段时间里，该集团内部就如何促进经济实现更多增长而意见不一。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19076418/19076266" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19076266_404,00.jpg" alt="G20-Gipfel in Schanghai " title="G20集团财长和央行行长会议此次关注重点之一是结构性改革"></a>
+<p>G20集团财长和央行行长会议此次关注重点之一是结构性改革</p>
+</div>
+<p>美国和国际货币基金组织从传统上来说被视为新推出政府支出政策的捍卫者，尤其是那些像德国一样，从财政状况来说有一定回旋余地的国家。德国财长朔伊布勒则一直对此表示反对，坚称没有良好的国家财政和结构性改革，就不会实现长期增长。在此次上海G20国财长和央行行长会议上，朔伊布勒更加强调了他的这种态度。</p>
+<p>
+<b>朔伊布勒视中国为改革伙伴</b></p>
+<p>
+作为德国财政部长，朔伊布勒赞赏了东道主中国将结构性改革作为此次G20国会议重点议题之一的做法。他表示，2017年德国作为该会议的轮值主席国，将延续这一路线。他强调："我们并不处于危机模式"。一些有关中国经济即将崩盘的说法在他看来是夸张。朔伊布勒表示："我们一直在说：中国脱离高增长率，更加注重内需，实现可持续性增长的发展态势是好的。"</p>
+<p>
+所以，他认为没有必要具体担心中国经济。朔伊布勒指出，有些国家呼吁在当前的经济增长风险成为现实的情况下，G20国集团应该推出以债务融资为依托的财政支出政策，德国对此并不认同。"眼下体系内的促进政策已经足够"。他提及了各国为了刺激经济增长而推出的低息货币政策，认为这些政策总是蕴含着适得其反的风险，给银行业带来负面影响。朔伊布勒表示，当前最棘手的问题之一就是许多国家在公共财政和私人领域的负债率都很高。加上结构改革政策的缺乏，这些才是经济实现可持续发展的主要阻力。德国已经表现了如何借助稳健的财政政策和改革措施取得进步。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I2Zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅谈制裁朝鲜 抨击菲律宾</a>
 </h2>
 <p>
@@ -843,182 +923,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I18E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆除夕夜事件：三名涉案者被判缓刑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）科隆地方法院认定一名23岁的摩洛哥男子在新年夜当晚犯下偷盗罪和持有毒品罪，并因此判处其六个月缓刑，并罚款100欧元。</p>
-<p>
-法院对另外一起案件也作出裁决。22岁的被告与一名18岁共犯承认他们在除夕夜偷了一个印度人的手提包，包内装有照相机。</p>
-<p>
-科隆地方法院判处22岁男子三个月缓刑，他是一名来自突尼斯的避难申请者。另外一名18岁男子来自摩洛哥。此人还承认了另外三起偷盗案：去年在多特蒙德和在德国高铁埃森-波鸿段的ICE列车上曾经有过偷窃行为。按照青少年刑法，他被判处两年缓刑。</p>
-<p>
-被判处其六个月缓刑的23岁摩洛哥男子身份也是避难申请者。他在2015年12月31日晚23点后试图偷窃一名20岁女性的手机。此外，他在案发现场被抓获时身上还携带0.1克的毒品安非他命。此人在庭前承认罪行，并表示悔意。</p>
-<p>
-20岁的受害人作为证人出庭。按照她的陈述，事发当时她正与一些朋友在科隆大教堂迎接新年到来。当她拿出手机拍摄科隆大教堂时，作案人从身后抢夺手机，并试图逃逸。受害人紧追不舍，并最终将其抓获。此后，作案人将这部价值350欧元的手机交还给她。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18966016">
-<div class="mediaItem" data-media-id="18966016">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160107_001_koeln_01v_sd"><input type="hidden" name="file_duration" value="156"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="科隆性骚扰事件之后"><input type="hidden" name="media_id" value="18966016"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2016/bchi160107_001_koeln_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:36</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>科隆性骚扰事件之后</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18966016">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HZvU%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E+http%3A%2F%2Fdw.com%2Fp%2F1HZvU%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Tumblr-sharing&name=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Weibo-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Renren-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Kaixin-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Digg-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1HZvU</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>科隆性骚扰事件之后</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>该名女性还表示，她在火车站前广场遭到触摸骚扰。但由于现场人数太多，她无法指认作案者是谁。而被控男子则通过其律师否认曾参与任何性侵行为。</p>
-<p>
-在犯案之前，被告生活在德国西部城市明斯特附近的一处难民临时住宿场所。今年1月1日开始，该男子因为涉案而被遭拘留。判决公布后，其拘禁期也宣告结束。不过本案判决结果对于作案者的避难权益会产生怎样的影响，目前仍是未知之数。</p>
-<p>
-2015年12月31日晚间，大量年轻男子在科隆火车站附近主要针对年轻女子进行偷盗或性侵。据称，作案者主要是来自北非和阿拉伯的移民群体。迄今为止科隆检方已经得到约1100份报案，并对数十名嫌疑人展开了调查。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I1IZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：军火商的"福地"--亚洲</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"中国在有主权争议的南中国海海域部署导弹，美国总统奥巴马誓言与东南亚国家推进共同愿景，在此之际，军火工业迎来了繁荣期。"《法兰克福汇报》本周三（2月24日）发表的文章开篇这样写到。作者写道，在新加坡航展这个实际上更像一个武器军备展会的活动上，负责军购的将士军官们从未像这次一样如此积极地争相掏腰包、下订单："因为气氛紧张，亚洲成了军火工业的福地。"</p>
-<p>
-文章接着列举出数据："本世纪末，亚太地区的国防总开支将达到逾5000亿美元。去年的开支达到4350亿美元，根据简氏防务（IHS Jane's)估计，到2020年军费开支将达到约5330亿美元。如此，亚洲军费支出将占全球军备总支出的三分之一。就在2010年，这个全球军队最多的地区，军备采购开支还仅占全球武器采购总开支的五分之一。"</p>
-<p>
-标题为"中国咄咄逼人推动亚洲各国军备投资"（Chinas Aggressivität treibt Asiens Hochrüstung）的文章指出，南中国海和东中国海的紧张气氛不断加剧。中国依然将是亚洲地区最大的军备买家。
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97%E5%A2%9E%E9%95%BF%E4%BC%B0%E8%AE%A1%E4%BB%8D%E5%B0%86%E8%BE%BE%E4%B8%A4%E4%BD%8D%E6%95%B0/a-19051239">近几年中国军费开支增长惊人</a>，从2010年的1340亿美元上升到去年的1910亿美元。分析人士估计，到2020年中国将出资2550亿美元购买武器。文章说："与这些数字相比，看起来中国的竞争对手日本去年490亿美元的军费规模并不大。东亚地区排在第三名的是韩国，去年韩国的军费开支为350亿美元。相比之下，简氏防务的数据显示，德国去年的军费支出为近440亿美元。"</p>
-<p>
-尤其是在海上的积极行动让中国的邻国继续加大军备投资："在东南亚地区，中国的对手菲律宾、越南和印尼的军费投资增长的最快。"</p>
-<p>
-作者把目光投向南亚，指出，虽然一些国家并不富裕，但是依旧大笔购买军备："自2010至2015年，印度一直保持着世界最大武器进口国这个头衔。其原因在于，印度没有能力建成至少会给印度创造工作岗位得大规模本土军火工业。印度的主要武器供应商来自俄罗斯、法国、美国和以色列。印度的一些邻国，比如巴基斯坦、孟加拉和缅甸，作出了另外一种选择，他们愿意从中国进口。这几个国家都是中国武器的主要买家。而中国自己则与它的竞争伙伴印度相同，愿意从俄罗斯进口武器。中国进口的武器中，59%都来自俄罗斯，这与西方对俄罗斯的制裁不无关系。"</p>
-<p>
-心动不如行动</p>
-<p>
-中国的产能过剩依旧是德语媒体关注的话题。德国《商报》特邀评论员Jörg Wuttke认为，只有采取果断的措施，北京才能缓解这个问题。文章写到，多年以来北京一直推迟缓解效率低下的国企改革产能过剩的改革。但是这个严重的问题现在不能再避而不谈："北京必须有所行动。在习近平和李克强领导下的新政府是否能够政治胆量，这次彻底地解决这个问题呢？"</p>
-<p>
-标题为"旷日持久的危机"（Die verschleppte Krise）写道，早在2009年，中国政府就宣布了计划并且展开了行动。然而收效甚微。欧洲企业提出的建议被锁在抽屉里。产能过剩的情况愈发严重。而今中国政府推出了 "供给侧结构性改革"但是现在依然是纸上谈兵，还是真的会落实到具体行动之上呢？"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19071235/18894926" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18894926_401,00.jpg" alt="China Stahlwerk in Beijing" title="欧盟商会为缓解产能过剩出招"></a>
-<p>欧盟商会为缓解产能过剩出招</p>
-</div>
-<p>文章指出，在欧盟商会眼里，造成严重产能过剩问题的主要原因在于地方保护主义、中央政府监管不力等等。另外还有北京政府的过度干预。作者Jörg Wuttke提到，上个世纪90年代曾经出现过类似的情况："当时的中国总理朱镕基大规模地关闭公司，通过加入WTO打开了封闭的市场 ，为中国未来十年的两位数经济增长铺平了道路。习近平领导下的现政府看起来也相当的有抱负。2013年末的三中全会发布了涵盖广泛的改革方案，不过欧盟商会认为，改革方案却面对特殊利益集团的阻力。"</p>
-<p>
-作者再次提出问题："现在要怎么办呢？欧洲商会的报告提供了包括限制给国有银行和国有企业贷款等30条建议。……现在还为时不晚。减少产能过剩的过程是痛苦的，但是长期来看，会让中国受益。如果北京这次的努力再不成功，经济增长下落会更加严重，而在欧洲地区，贸易保护主义的情绪将会增长。"<br><br><br></p>
-<p>
-[摘编自其它媒体，不代表德国之声观点]</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
