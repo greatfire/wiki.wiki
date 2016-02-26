@@ -81,13 +81,13 @@
 </h2>
 <p>美国党内初选超级星期二即将到来，在此之前最后的一场辩论会上，共和党参选人克鲁兹和鲁比奥都对领先的特朗普进行了抨击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_internet_rumors" target="bbc-mirror">中国国信办将打击网络热议的“假新闻”</a>
 </h2>
 <p>中国国家互联网信息办公室表示要“针对虚假信 息、非法网络营销等近期较为突出的问题开展专项整治工作。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_uk_eu_howard" target="bbc-mirror">卡梅伦“导师”唱反调 公开支持英国离开欧盟</a>
 </h2>
