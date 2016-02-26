@@ -85,7 +85,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2PV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国往何处去？</a>
 </h2>
@@ -182,7 +182,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1hu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">取消“封闭住宅小区”的利益之争</a>
 </h2>
