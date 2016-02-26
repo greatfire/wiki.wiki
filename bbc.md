@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_vietnam_china_9_dash_restaurant" target="bbc-mirror">中资餐馆越南“躺枪” 18被轰暗喻“九段线”</a>
+</h2>
+<p>越中关系因南海争端变得日益紧张微妙，中资在越南遭遇“地雷”的事件也时有发生。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_chinese_super_league" target="bbc-mirror">分析：中超砸钱是否能够振兴中国足球？</a>
 </h2>
 <p>2016年中超冬季转会窗口2月26日关闭，各俱乐部挥金如土的状态也将落幕暂停。但是这种砸钱引大牌的做法能否帮助振兴中国足球呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_ana_fifa_new_president_election_impact" target="bbc-mirror">新闻点评：FIFA选举为什么值得中国人关注？</a>
 </h2>
@@ -101,6 +107,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联通过新改革方案 一人退出角逐</a>
+</h2>
+<p>国际足联新的改革方案将冲淡主席一职的权力，这次会议将选举产生新的掌门人。来自南非的候选人选择退出。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联新主席选举周五在苏黎士举行</a>
 </h2>
 <p>来自国际足联（FIFA）207个成员协会的代表星期五（2月26日）将在瑞士苏黎士召开特别选举大会，选举国际足联新掌门。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI促解锁iPhone命令</a>
 </h2>
 <p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI解锁iPhone命令</a>
-</h2>
-<p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_g20_shanghai_opening_address_lagard_loujiwei" target="bbc-mirror">拉加德：中国面临急迫的结构性改革</a>
-</h2>
-<p>G20财长及央行行长会议在上海开幕。国际货币基金组织总裁拉加德在开幕式上说，中国面临急迫的结构性改革任务。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
