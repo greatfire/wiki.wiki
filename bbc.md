@@ -21,7 +21,7 @@
 </h2>
 <p>中国在足球上的投资也是今非昔比，中国有可能成为新兴的足球大国吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_hujun_controversy" target="bbc-mirror">中国演员印度旅行引争议 出面回复“反分裂”</a>
 </h2>
