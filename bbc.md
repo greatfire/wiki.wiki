@@ -45,7 +45,7 @@
 </h2>
 <p>英国保守党前党魁，首相卡梅伦的政治“导师”迈克尔·霍华德（Michael Howard）周五表示，他支持英国离开“过时的、有缺陷的和走向失败的欧盟”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
 </h2>
