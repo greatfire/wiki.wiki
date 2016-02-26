@@ -27,7 +27,7 @@
 </h2>
 <p>2016年中超冬季转会窗口2月26日关闭，各俱乐部挥金如土的状态也将落幕暂停。但是这种砸钱引大牌的做法能否帮助振兴中国足球呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_ana_fifa_new_president_election_impact" target="bbc-mirror">新闻点评：FIFA选举为什么值得中国人关注？</a>
 </h2>
