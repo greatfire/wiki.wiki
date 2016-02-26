@@ -57,7 +57,7 @@
 </h2>
 <p>中国演员胡军表示只是去印度旅行时参加新年祈福法会，并不知道法会中还有西藏流亡政府人物。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_vietnam_china_9_dash_restaurant" target="bbc-mirror">中资餐馆越南“躺枪” 18被轰暗喻“九段线”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国保守党前党魁，首相卡梅伦的政治“导师”迈克尔·霍华德（Michael Howard）周五表示，他支持英国离开“过时的、有缺陷的和走向失败的欧盟”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
 </h2>
