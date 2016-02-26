@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_hujun_controversy" target="bbc-mirror">中国演员印度旅行引争议 出面回复“反分裂”</a>
+</h2>
+<p>中国演员胡军表示只是去印度旅行时参加新年祈福法会，并不知道法会中还有西藏流亡政府人物。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_chinese_super_league" target="bbc-mirror">分析：中超砸钱是否能够振兴中国足球？</a>
 </h2>
 <p>2016年中超冬季转会窗口2月26日关闭，各俱乐部挥金如土的状态也将落幕暂停。但是这种砸钱引大牌的做法能否帮助振兴中国足球呢？</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国保守党前党魁，首相卡梅伦的政治“导师”迈克尔·霍华德（Michael Howard）周五表示，他支持英国离开“过时的、有缺陷的和走向失败的欧盟”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_hurun_cities_super_rich" target="bbc-mirror">报告：全球亿万富翁人数最多的五大城市</a>
 </h2>
 <p>《2016胡润全球富豪榜》显示，居住在北京的亿万富豪人数首次超过纽约。那么全球亿万富豪最集中的前5座城市是哪几个？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_mh370_damage_claim" target="bbc-mirror">马航370：一乘客家属索赔760万美元</a>
-</h2>
-<p>2014年3月8日马航370失事，包括K·斯蕊·德维的丈夫在内的239人遇难, 其中绝大多数为中国乘客。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
