@@ -75,7 +75,7 @@
 </h2>
 <p>建设“健康城”要花大钱，但因此提高了居民的整体健康水平，到头来花的是小钱。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160226_press_korea_australia_china" target="bbc-mirror">英媒：美中协议制裁平壤 中国关注脱欧公投</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>周小川先后在国际金融协会（IIF）G20会议、中国央行上海总部召开记者会、G20财政及央行行长正式会议上连续亮相，阐述备受关注的中国金融政策。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_weired_architectures_beijing" target="bbc-mirror">视频：北京禁建崇洋媚外的大型古怪建筑</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>来自国际足联（FIFA）207个成员协会的代表星期五（2月26日）将在瑞士苏黎士召开特别选举大会，选举国际足联新掌门。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联特别选举大会通过新的改革方案</a>
 </h2>
 <p>国际足联新的改革方案将冲淡主席一职的权力，此外将增加透明度、预防腐败。这次会议将选举产生新的掌门人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_kansas_shooting_four_death" target="bbc-mirror">美国堪萨斯枪击案：警方证实四人死亡</a>
 </h2>
