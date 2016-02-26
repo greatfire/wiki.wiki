@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160226_fooc_mobile_dating_app" target="bbc-mirror">记者来鸿：美国女郎手机寻爱记</a>
+</h2>
+<p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_video_iran_election_explainer" target="bbc-mirror">伊朗议会和专家委员会选举是怎么回事？</a>
+</h2>
+<p>伊朗举行新一届议会和专家委员会选举，新的专家委员会很有可能将选出伊朗下一任最高领袖，引发世界瞩目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_internet_rumors" target="bbc-mirror">中国国信办将打击网络热议的“假新闻”</a>
+</h2>
+<p>中国国家互联网信息办公室表示要“针对虚假信 息、非法网络营销等近期较为突出的问题开展专项整治工作。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_uk_eu_howard" target="bbc-mirror">卡梅伦“导师”唱反调 公开支持英国离开欧盟</a>
+</h2>
+<p>英国保守党前党魁，首相卡梅伦的政治“导师”迈克尔·霍华德（Michael Howard）周五表示，他支持英国离开“过时的、有缺陷的和走向失败的欧盟”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
 </h2>
 <p>建设“健康城”要花大钱，但因此提高了居民的整体健康水平，到头来花的是小钱。</p>
@@ -69,7 +93,7 @@
 </h2>
 <p>美国官员向美联社透露，中国同意此草案，预计安理会将在本周末表决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_hurun_cities_super_rich" target="bbc-mirror">报告：全球亿万富翁人数最多的五大城市</a>
 </h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_australia_southchinasea" target="bbc-mirror">中国批评澳大利亚国防白皮书“消极言论”</a>
 </h2>
 <p>中国批评澳大利亚发表新版《国防白皮书》，称其中有关南海问题和中国军力建设的表述为“消极言论”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_jimmy_savile_bbc_report" target="bbc-mirror">已故BBC出持人萨维尔性侵报告出炉</a>
-</h2>
-<p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_jimmy_savile_bbc_report" target="bbc-mirror">已故BBC主持人萨维尔性侵报告出炉</a>
-</h2>
-<p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160225_twletter_tw_sun_yat-sen" target="bbc-mirror">台湾来鸿：孙中山的国父法律地位</a>
-</h2>
-<p>台湾立法院近日由席位过半的民进党立委提出了修法，打算取消机关学校等必须悬挂孙中山遗像的强制规定，这同时引起了国民党及北京的不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160225_vid_zika_bucket_boy" target="bbc-mirror">寨卡病毒：谁是这名“水桶男孩”？</a>
-</h2>
-<p>寨卡病毒已经扩散到了全球多个国家，并被WHO列为全球紧急公共卫生事件。在该病毒蔓延初期，一张男婴照片传遍了互联网。这名男婴是谁？来听她母亲的讲述…</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
