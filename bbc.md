@@ -27,7 +27,7 @@
 </h2>
 <p>G20财长及央行行长会议在上海开幕。国际货币基金组织总裁拉加德在开幕式上说，中国面临急迫的结构性改革任务。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_us_un_north_korea" target="bbc-mirror">美国向安理会提交制裁朝鲜决议草案</a>
 </h2>
