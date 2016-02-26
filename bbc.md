@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_shanghai_g20_zhouxiaochuan_comments" target="bbc-mirror">上海G20：周小川回应汇率和外储争议</a>
+</h2>
+<p>周小川先后在国际金融协会（IIF）G20会议、中国央行上海总部召开记者会、G20财政及央行行长正式会议上连续亮相，阐述备受关注的中国金融政策。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_weired_architectures_beijing" target="bbc-mirror">视频：北京禁建崇洋媚外的大型古怪建筑</a>
+</h2>
+<p>中国政府近日下令“停止修建超大号的、缺乏中国本土精神的、崇洋媚外的建筑”。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_presidential_election_zurich" target="bbc-mirror">国际足联新主席选举周五在苏黎士举行</a>
 </h2>
 <p>来自国际足联（FIFA）207个成员协会的代表星期五（2月26日）将在瑞士苏黎士召开特别选举大会，选举国际足联新掌门。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_uk_urbanplanning_yangwei" target="bbc-mirror">访谈：小区拆墙到城市规划 英国也走过弯路</a>
 </h2>
 <p>英国著名华裔城市规划专家杨威博士对BBC中文网表示，城市规划以人为本，才有助于安居、易行、商业繁荣和社会和谐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_beijing_overtakes_new_york" target="bbc-mirror">报告显示中国顶尖富豪财富总和可抵韩国GDP</a>
-</h2>
-<p>本周公布的《2016胡润全球富豪榜》显示，中国顶尖富豪的财富总和已经达到1.4万亿美元。这一数字基本相当于2014年韩国的国内生产总值（GDP）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_analysis_foxconn_sharp_takeover" target="bbc-mirror">分析：日本夏普接受台湾鸿海收购的两点启示</a>
-</h2>
-<p>在民族尊严和经济现实之间，夏普选择了后者。拥有了夏普的富士康，其苹果电子产品又会出现怎样的变化呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
