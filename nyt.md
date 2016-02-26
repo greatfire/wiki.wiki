@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160226/c26security/" target="nyt-mirror">苹果或研发新安全手段抵抗政府“侵入”</a>
+</h2>
+<p>苹果与政府的信息争夺战进一步升级。知情人士及安全专家称，苹果公司正在研发新的安全手段，以给执法部门设置技术难题，令政府无法强行进入一部加锁的iPhone。                Jewel Samad/Agence France-Presse — Getty Images                周二，一场示威活动于纽约第五大道的苹果店外举行，警方在现场待命。                                    Drew Angerer for The New York Times                    联邦调查局(FBI)局长小詹姆斯·B·科米...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160226/c26security/" target="nyt-mirror">苹果或研发新的安全手段抵抗政府“侵入”</a>
 </h2>
 <p>苹果与政府的信息争夺战进一步升级。知情人士及安全专家称，苹果公司正在研发新的安全手段，以给执法部门设置技术难题，令政府无法强行进入一部加锁的iPhone。                Jewel Samad/Agence France-Presse — Getty Images                周二，一场示威活动于纽约第五大道的苹果店外举行，警方在现场待命。                                    Drew Angerer for The New York Times                    联邦调查局(FBI)局长小詹姆斯·B·科米...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160205/c05hongkong/" target="nyt-mirror">禁书：香港书商的摇钱树与惹祸根</a>
 </h2>
 <p>因为大陆的查禁，在香港出版的中共高层八卦读物越发有市场，书商获利颇丰。但好景不长，去年以来，多名出版人相继失踪或被抓，寒蝉效应传遍港岛，香港不再安全。                Lam Yik Fei for The New York Times                在铜锣湾书店前跪拜的人。这是香港排名前列的一家主营中国政治书籍的零售商店，被出版公司巨流传媒购入旗下。李波失踪后，书店一直大门紧闭。                                    Lam Yik Fei for The New York Times                    巨流传...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160226/tc26inytm-luxe/" target="nyt-mirror">LUXE旅游指南：亚洲最佳艺廊</a>
-</h2>
-<p>                WALLACE WOON/EPA                新加坡国家美术馆                新落成的新加坡国家美术馆让亚洲又多了一个顶尖艺术博物馆。让LUXE带你数尽新加坡、曼谷和东京的最佳艺廊。新加坡万众瞩目的新加坡国家美术馆(nationalgallery.sg)于2015年底刚刚开放，为艺术爱好者们献上一场建筑与艺术的盛宴。由前最高法院和政府大厦改建而成的美术馆面积宏大，将琳琅满目的当代视觉美学注入了新古典主义的建筑群中。欣赏完了美术馆的外观，一定要步入其内领略高水准馆藏——这里的东南亚现代艺术珍藏规模是全球最大的。既然是新加坡，自然少...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

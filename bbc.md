@@ -21,13 +21,13 @@
 </h2>
 <p>伊朗2月26日举行议会选举，数百万选民开始投票。这是自从世界强国与该国就核项目与解除制裁达成协议之后的首次选举。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_taiwan_ma_visit" target="bbc-mirror">台湾总统马英九将于卸任前再访中美洲</a>
 </h2>
 <p>台湾总统马英九，将于3月13日起出访南美洲，展开“久安项目”，预计于19日回国，途中将在美国西岸过境。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_china_football" target="bbc-mirror">视频：中国会成为新的足球超级强国吗？</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国演员胡军表示只是去印度旅行时参加新年祈福法会，并不知道法会中还有西藏流亡政府人物。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_vietnam_china_9_dash_restaurant" target="bbc-mirror">中资餐馆越南“躺枪” 18被轰暗喻“九段线”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国保守党前党魁，首相卡梅伦的政治“导师”迈克尔·霍华德（Michael Howard）周五表示，他支持英国离开“过时的、有缺陷的和走向失败的欧盟”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160226_britain_focus_health_towns" target="bbc-mirror">漫话英伦：居家理想地 英国“健康城”</a>
 </h2>
