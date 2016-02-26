@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI解锁iPhone命令</a>
+</h2>
+<p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_g20_shanghai_opening_address_lagard_loujiwei" target="bbc-mirror">拉加德：中国面临急迫的结构性改革</a>
 </h2>
 <p>G20财长及央行行长会议在上海开幕。国际货币基金组织总裁拉加德在开幕式上说，中国面临急迫的结构性改革任务。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国国防部表示，中国在吉布提建设保障设施的基础工程建设已经启动。竣工后，这将是中国在非洲大陆最繁忙航道修建的首个军事基地。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_greece_recall_ambassador_austria" target="bbc-mirror">移民危机成外交危机 希腊召回驻奥地利大使</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_forbes_30_under_30_asia" target="bbc-mirror">青年力量：福布斯公布首份亚洲“30岁以下创业者”名单</a>
 </h2>
 <p>福布斯周四发布第一份亚洲版“30位30岁以下创业者”榜单，以“改变世界的潜力”为标准，选出10个领域300位杰出青年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_china_stock_market_fall_sharply_before_g20" target="bbc-mirror">G20财长会前交易日 中国股市大跌逾6%</a>
-</h2>
-<p>20国集团财政及央行行长会议前夕，中国资本市场的颓势似乎在印证国际机构和美国方面对于世界经济和中国经济的担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
