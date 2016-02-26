@@ -40,9 +40,21 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160203/t03iht-reyburn01/" target="nyt-mirror">2016是艺术市场好年份还是坏年份</a>
+</h2>
+<p>随着中国、俄罗斯的经济放缓，2016年的艺术品市场充满了不确定性。佳士得和苏富比在2015年的业绩都比2014年有所下降。艺术品是否还是明智的投资对象？                Facundo Arrizabalaga/European Pressphoto Agency                2016年1月28日，在伦敦苏富比拍卖行的媒体预览活动上，工作人员抬着西班牙艺术家毕加索的画作《Tête de Femme》供摄影师拍照。                                    2016 Estate of Pablo Picasso/Artists Rig...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160226/c26chinatorture/" target="nyt-mirror">报道称中国前高官受审时喊冤，称遭刑讯逼供</a>
 </h2>
 <p>被控受贿的中国能源局前副局长许永胜本周出庭受审。据中国媒体报道，他在庭上翻供，并称自己在接受调查时受到刑讯逼供。他的此番指控再次引发对习式反腐的质疑。                Pool photo by Kota Endo                2013年，时任英国财政部商务大臣的保罗·戴顿（左二）与当时的中国国家能源局副局长许永盛在北京的一场签约仪式上握手。                香港——据一家中国新闻媒体报道，被指控收受几百万元贿赂的一名原中国高级能源官员本周说，他受了刑讯逼供所以才做了有罪供述。这位前官员叫许永盛，2014年，他被免去了国家能源局副局长的官职，本周，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160203/t03bullfight/" target="nyt-mirror">“斗牛之神”何塞：用玩命战胜死亡</a>
+</h2>
+<p>托马斯的斗牛表演就像是野性的芭蕾，融合了优雅、无畏、时机选择和献祭的元素。多年来他被视为斗牛运动的救世主，凭借勇敢和技艺激发观众的热情，但他也会经历低谷。                Adriana Zehbrauskas for The New York Times                2016年1月31日，西班牙的传奇斗牛士何塞                                    Adriana Zehbrauskas for The New York Times                    墨西哥城，一张宣传周日斗牛赛的纪念海报。最近几年，这种演出...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160225/c25db-arbitration/" target="nyt-mirror">美国百岁老人被室友杀害，引发养老院仲裁纠纷</a>
 </h2>
 <p>2009年，美国百岁老人巴洛被勒死在养老院里，凶手是她97岁的室友。此后，巴洛的儿子一直尝试起诉养老院，却屡次因不合理条款和仲裁保密性的原则而遭遇挑战。                Ian Thomas Jansen-Lonnquist for The New York Times                斯科特·巴洛的身影映在母亲伊丽莎白·巴洛的照片上。后者2009年在一家养老院被杀。                                    Ian Thomas Jansen-Lonnquist for The New York Times               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160225/c25chinaguidedog/" target="nyt-mirror">被抢走的北京导盲犬失而复得</a>
-</h2>
-<p>北京一位盲人的导盲犬被抢，引起格外关注。第二天，狗的主人说，这只狗回来了，身上带有一张字条，写着“请原谅我们”。北京警方称希望抢狗人投案自首。                    Courtesy of Tian Fengbo                    乔乔近照。                    香港——北京一位盲人的导盲犬被抢，引发了警方和媒体的格外关注。本周二晚，狗主人说导盲犬已经找到，身上还带着一张请求原谅的字条。这只狗名叫乔乔，是黑色的拉布拉多，为田凤波担任导盲犬已经六年。田凤波本周三表示，就在他和家人准备出门继续寻找的时候，乔乔跑了过来。“她情况不错，”田凤波在接...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160225/t25wargames/" target="nyt-mirror">一部影响美国网络安全政策的电影</a>
-</h2>
-<p>电影很少能影响到公共政策，但华府对于网络战争的政策，却直接受到1983年票房大片《战争游戏》的影响。里根总统看到这部电影后，网络安全才第一次进入美国最高决策圈。                MGM                左起：达尼·科尔曼、马修·布罗德里克与艾丽·西蒂在1983年的《战争游戏》中。这部电影导致了关于电脑安全的第一项全国性指令。                电影很少能够影响到公共政策，但是华盛顿对于网络攻击、电脑监控和可能的网络战争的政策，却直接受到1983年票房大片《战争游戏》(WarGames)的影响。该片于当年6月3日在全国公映，片中马修·布罗德里克(Matth...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
