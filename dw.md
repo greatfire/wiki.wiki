@@ -468,7 +468,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1fV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：希腊孤立无援 德国设立上限？</a>
 </h2>
@@ -528,7 +528,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1cX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">本是同根 相煎何急？移民Vs难民</a>
 </h2>
