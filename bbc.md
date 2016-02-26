@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_g20_shanghai_opening_address_lagard_loujiwei" target="bbc-mirror">拉加德：中国面临急迫的结构性改革</a>
+</h2>
+<p>G20财长及央行行长会议在上海开幕。国际货币基金组织总裁拉加德在开幕式上说，中国面临急迫的结构性改革任务。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_us_un_north_korea" target="bbc-mirror">美国向安理会提交制裁朝鲜决议草案</a>
+</h2>
+<p>美国官员向美联社透露，中国同意此草案，预计安理会将在本周末表决。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_hurun_cities_super_rich" target="bbc-mirror">报告：全球亿万富翁人数最多的五大城市</a>
 </h2>
 <p>《2016胡润全球富豪榜》显示，居住在北京的亿万富豪人数首次超过纽约。那么全球亿万富豪最集中的前5座城市是哪几个？</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>马来西亚雪兰莪州的艺术家海茹·安努阿从儿时学会的谚语中找到灵感，在他身处逆境时创作出一系列独特的作品。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_china_djibouti_port_navy" target="bbc-mirror">中国海军立足印度洋 吉布提保障基地动工</a>
 </h2>
@@ -63,13 +75,13 @@
 </h2>
 <p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160225_jimmy_savile_bbc_report" target="bbc-mirror">已故BBC主持人萨维尔性侵报告出炉</a>
 </h2>
 <p>报告说，BBC员工知晓有关对萨维尔投诉，但BBC高管并没有被告知，这缘于公司的“敬畏文化”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160225_twletter_tw_sun_yat-sen" target="bbc-mirror">台湾来鸿：孙中山的国父法律地位</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_china_stock_market_fall_sharply_before_g20" target="bbc-mirror">G20财长会前交易日 中国股市大跌逾6%</a>
 </h2>
 <p>20国集团财政及央行行长会议前夕，中国资本市场的颓势似乎在印证国际机构和美国方面对于世界经济和中国经济的担忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_myanmar_poppy_clash" target="bbc-mirror">缅甸克钦邦基督教禁毒 民兵与罂粟农冲突</a>
-</h2>
-<p>与中国云南接壤的缅甸克钦邦有基督教禁毒民兵试图摧毁罂粟作物，与农民打斗，消息称有数人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160225_foxconn_sharp" target="bbc-mirror">日本电子行业最大并购 台湾鸿海入主夏普</a>
-</h2>
-<p>夏普据信已在日本产业革新机构的重建方案和鸿海的援助方案中选择了后者。鸿海集团将出资60亿美元左右，帮助夏普“重建”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
