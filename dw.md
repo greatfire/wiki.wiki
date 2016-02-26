@@ -39,7 +39,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2kV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民进党提废除国父遗像 蓝营批搞族群对立</a>
 </h2>
@@ -197,7 +197,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2eD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国向安理会递交制裁朝鲜决议</a>
 </h2>
