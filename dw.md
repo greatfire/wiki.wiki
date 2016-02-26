@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3DF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅喊话蔡英文 强调“两岸同属一中”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，中国外长王毅在华盛顿访问时表示，台湾当选总统蔡英文必须尊重台湾宪法，也就是"大陆与台湾同属一个中国"，维持台海现状，推动两岸关系和平发展。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%91%E8%BF%9B%E5%85%9A%E6%8F%90%E5%BA%9F%E9%99%A4%E5%9B%BD%E7%88%B6%E9%81%97%E5%83%8F-%E8%93%9D%E8%90%A5%E6%89%B9%E6%90%9E%E6%97%8F%E7%BE%A4%E5%AF%B9%E7%AB%8B/a-19076811" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民进党提废除国父遗像 蓝营批搞族群对立</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾民进党立委日前提案废除国父孙中山遗像，引发朝野的激烈辩论。国民党批评民进党此举是搞族群对立及“去中国化”。有台湾网民搞笑表示，不如将“众国母们”的遗像都一并悬挂。 (26.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E5%9B%BD%E4%BC%9A%E5%BC%80%E8%AE%AE-%E6%80%BB%E7%BB%9F%E8%81%8C%E5%8A%A1%E4%BA%A4%E6%8E%A5%E6%9D%A1%E4%BE%8B%E6%9C%9D%E9%87%8E%E8%A7%92%E5%8A%9B/a-19062239" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾新国会开议 《总统职务交接条例》朝野角力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾新国会本周五开议，席次此消彼长的蓝绿政党在法案攻防上首次过招，但民进党团未动用人数优势强渡关山，朝野之间的角力还算和谐收场。 (20.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%96%8A%E8%AF%9D%E8%94%A1%E8%8B%B1%E6%96%87%E7%9C%8B%E4%BD%A0%E6%80%8E%E4%B9%88%E9%80%89/a-18986114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《环球时报》喊话蔡英文：看你怎么选</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人民日报下属《环球时报》周一发表的一篇社评向蔡英文发出警告，如果蔡英文"与大陆分道扬镳，那就钻进了一条死胡同。"文章还称"和平与对立两条路，就看蔡英文作何选择了。" (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%8E%A5%E5%8F%97%E5%A4%9A%E6%95%B0%E5%85%9A%E7%BB%84%E9%98%81/a-18988749" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：蔡英文为何不接受“多数党组阁”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾政治学者张亚中认为，台湾下任总统蔡英文目前的当务之急是在新国会2月上任前向马英九提议新阁揆人选，否则内阁将陷入4个月空窗期，形同“僵尸内阁”。 (19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国始终将台湾视为自己的一个省份，并且从未承诺放弃武力统一。自从今年1月，民进党候选人蔡英文在总统选举中胜出之后，北京方面就已经多次"喊话"，警告蔡英文及其所在的民进党不要搞台独。</p>
+<p>
+蔡英文此前已经表示，将会与中国大陆维持和平关系，而中国国家媒体也已经对她愿意维持台海现状的表态进行了报道。</p>
+<p>
+本人曾经担任过国台办主任的王毅在华盛顿智库"战略与国际研究中心"（CSIS）演讲时指出，北京在意的并不是谁在掌握"中国台湾地区"的政治权力，而是掌握权力的这个人"如何处理两岸关系，能否继续维持两岸关系和平发展，能否继续承诺'两岸同属一个中国'这个重要的两岸关系发展的政治基础，这才是我们关心的核心的事情"。</p>
+<p>
+蔡英文预计将在5月份正式完成政权的交接。王毅表示，"希望、也期待到那时候，台湾新的执政者会以自己的方式，表明愿意继续推动两岸关系和平发展，愿意接受他们自己'宪法'所规定的'大陆、台湾同属一个中国'"。</p>
+<p>
+对于王毅的表态，民进党中央党部发言人阮昭雄表示，蔡英文的立场与之本就相符，那就是维持两岸现状。他还表示，希望与中国大陆以一种更为积极的方式进行交流沟通，以维持海峡两岸和平。</p>
+<p>
+王毅还表示，台湾民众"期待两岸继续和平发展，希望有更多大陆游客，希望有更多商机，希望有更加和平安宁的环境"。</p>
+<p>
+联合早报网进行相关报道时分析认为，这是大陆高级官员公开谈论两岸关系时，首度提及宪法，甚至罕见未提"九二共识"，被台湾媒体解读为"破天荒"的第一次。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19078593/19006469" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19006469_404,00.jpg" alt="China US Außenminister John Kerry mit Wang Yi" title="王毅在访美期间会见了国务卿克里"></a>
+<p>王毅在访美期间会见了国务卿克里</p>
+</div>
+<p>美国总统奥巴马的亚洲顾问科利腾布林克（Dan Kritenbrink）周五对王毅的表态置评时强调，华盛顿始终坚持"一个中国"立场，美国与台湾没有外交关系，但是其《与台湾关系法》（Taiwan Relations Act）要求必须保证台湾政权拥有在武力冲突的情况下实施自我防卫的能力。</p>
+<p>
+科利腾布林克重申了美国对于维持台海局势稳定的坚定决心，也表示希望中国大陆和台湾能够继续往这个方向努力。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I37W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：金钱与权力</a>
 </h2>
 <p>
@@ -878,60 +956,6 @@ rechts
 "封闭住宅小区"于上世纪90年代末时也曾有大举进入德国的趋势。参考英国、法国和美国的做法，当时也有不少德国大城市中的所谓"高尚住宅区"修起了围墙和只有通过身份验证才能够进入的大门。在当时德国媒体大范围的质疑声中，公众舆论也形成了一股抵制封闭式小区的力量。所以，"封闭住宅小区"终究没能在德国流行开来。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I1iU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗大选，决定未来走向</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）保守势力和改革派人士都使出浑身解数，取悦于选民，以吸引他们投票。鲁哈尼总统也在对伊朗手机使用者们发出的短信中强调，"国家的命运取决于你们的选票"，"本周五，我们来共建我国充满希望的未来"。</p>
-<p>
-此次选举至关重要：现届议会中，保守派和强硬派占多数。他们虽支持了鲁哈尼总统在外交领域的缓和路线，但对他在内政方面的诸多承诺满怀狐疑，甚至采取拒绝态度。在达成核问题协议、制裁基本取消后，他们更竭尽全力，防止外交上的缓和过多地体现于内政。例如，放宽对女性衣着规定的限制或放松对社交网站的新闻封锁等议案，在本届议会中便绝对会归于失败。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072842/19071322" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19071322_404,00.jpg" alt="Wahlen im Iran" title="专家委员会竞选广告"></a>
-<p>专家委员会竞选广告</p>
-</div> <p>
-<b>给总统更多支持？</b></p>
-<p>
-周五的选举可以改变这一情况。在接受德国之声的采访中，绿党成员莫格哈达姆（Hossein Kanani Moghadam）就表示，他相信，此次将选出一个与总统同心同德的议会来。他指出，鲁哈尼总统迄今全力应对外交，现在，在外交领域获得成功后，他可以转而关注其它事情了，并将得到新议会的支持。</p>
-<p>
-这就可以理解，鲁哈尼总统何以会在选战期间强烈要求，应允许尽可能多的改革派候选人参选，并因此不惜挑战强势的宪法监护委员会。根据伊朗宪法，宪监会负责审定候选人资格，迄今，宪监会已剔除了1.2万名候选资格竞争者中的一多半，其中很多人属于反对派。鲁哈尼总统为此公开要求这个保守主义监控机构，至少部分修正其迄今的决定。他指出，不能让公民们得到这样的印象：选举的结果事先便已确定。</p>
-<p>
-<b>投不投票？</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072842/19071329" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19071329_404,00.jpg" alt="Wahlen im Iran" title="私人轿车上也被用作选战工具"></a>
-<p>私人轿车上也被用作选战工具</p>
-</div>
-<p>尽管收回了剔除1500名候选人的决定，这些天，反对派的支持者们却仍有着这一印象。一位叫做阿里的伊朗选民就警告说，选民们可能无法投票给他们真正看好的候选人和理念，因此，这不是自由的选举。63岁的他在德黑兰的一个公园里与朋友们一起喝茶。他们争论，在这种情况下，到底是否还应参选。友人哈米德认为，不完美的选举也比完全没有选举好，因此，应该参选，投出自己的一票。</p>
-<p>
-改革派的代表们也这么看。候选人马赫尤布（Alireza Mahjoub）便指出，尽管只有在任何人都可以参与竞选时才有真正的选举可言，但此次选举中有了一份共有30名改革派候选人的官方名单，这已是一大进步。他指出，上一次议会选举中，只有两名改革派候选人被允许参与竞选。他认为，抵制选举于事无补，"只会有利于保守势力"。他表示，对改革派而言，来自其它阵营的人越多参选，情况就会越好。</p>
-<p>
-<b>专家委员会</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072842/19071319" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19071319_404,00.jpg" alt="Wahlen im Iran" title="马赫尤布认为，抵制选举于事无补"></a>
-<p>马赫尤布认为，抵制选举于事无补</p>
-</div>
-<p>鉴于此次不仅是选举议会，而且也要选举专家委员会，这一点便更其如此。德黑兰大学政治和法学系教授穆萨维尼亚（Seyed Reza Mousavinia）指出，专家委员会的选举比议会选举更重要。因为，由高级什叶派神职人员组成的专家委员会负责监督最高领袖，并且，一旦目前的最高领袖哈梅内伊死亡，负责选举其继任。现年76岁的哈梅内伊自己已经表示，他可能不会活过专家委员会的８年任期。这样，随着选出其后继人，专家委员会成员们便为国家的政治未来确定了方向，并有可能将覆盖未来数十年。</p>
-<p>
-在首都德黑兰的大街上，人们可以感受到一线希望。这是对改革的希望，这种改革在人们的日常生活中已有所表现。阿里和哈米德都认为，鲁哈尼当选总统以来，伊朗的许多事情已朝好的方向转变。本周五，伊朗选民们将在投票站决定，这一转变实际上会有多大。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
