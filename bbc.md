@@ -63,7 +63,7 @@
 </h2>
 <p>美国官员向美联社透露，中国同意此草案，预计安理会将在本周末表决。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_hurun_cities_super_rich" target="bbc-mirror">报告：全球亿万富翁人数最多的五大城市</a>
 </h2>
