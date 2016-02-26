@@ -45,7 +45,7 @@
 </h2>
 <p>美国警方表示，堪萨斯州发生连环枪击案，包括枪手在内的四人死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI促解锁iPhone命令</a>
 </h2>
