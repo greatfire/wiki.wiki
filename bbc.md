@@ -57,7 +57,7 @@
 </h2>
 <p>日本最新数据显示，该国的人口在过去五年中减少了将近100万人。 这是自从1920年日本展开该统计以来首次出现人口减少。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_china_cambodia_navy" target="bbc-mirror">中国或援柬埔寨战舰　打造东盟“准盟友”</a>
 </h2>
