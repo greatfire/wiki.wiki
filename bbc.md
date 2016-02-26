@@ -39,7 +39,7 @@
 </h2>
 <p>美国警方表示，堪萨斯州发生连环枪击案，包括枪手在内的四人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI促解锁iPhone命令</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《2016胡润全球富豪榜》显示，居住在北京的亿万富豪人数首次超过纽约。那么全球亿万富豪最集中的前5座城市是哪几个？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_mh370_damage_claim" target="bbc-mirror">马航370：一乘客家属索赔760万美元</a>
 </h2>
