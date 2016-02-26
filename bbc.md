@@ -27,7 +27,7 @@
 </h2>
 <p>2014年3月8日马航370失事，包括K·斯蕊·德维的丈夫在内的239人遇难, 其中绝大多数为中国乘客。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160225_china_us_sea_wangyi" target="bbc-mirror">王毅华盛顿智库演讲为中国南海行动辩护</a>
 </h2>
