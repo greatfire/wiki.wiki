@@ -45,7 +45,7 @@
 </h2>
 <p>越中关系因南海争端变得日益紧张微妙，中资在越南遭遇“地雷”的事件也时有发生。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_chinese_super_league" target="bbc-mirror">分析：中超砸钱是否能够振兴中国足球？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>习近平批示各级党委重新学习毛泽东67年前关于《党委会的工作方法》的讲话，中共组织部要求“认真领会习近平批示精神”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_video_iran_election_explainer" target="bbc-mirror">伊朗议会和专家委员会选举是怎么回事？</a>
 </h2>
