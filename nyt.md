@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04zhang/" target="nyt-mirror">怀旧与超现实，一个艺术家的现代中国</a>
+</h2>
+<p>张小涛成长于文革时代，经历过残酷的高考。他的动画作品追忆了时代的狂热和黯淡，同时探索了中国匆忙的现代化之路，展示追求财富与成功的压力如何冲击着人们的内心。                Sim Chi Yin for The New York Times                “残酷的高考和我父亲那一代的狂热信仰有多相似？”                                    Sim Chi Yin for The New York Times                    中国艺术家张小涛在自己位于北京的工作室里。他原先是个画家，现在专注于数字动画影片制作。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160226/c26globalecon/" target="nyt-mirror">G20上海峰会能给世界经济开出什么药方</a>
 </h2>
 <p>各国财长、央行行长抵达上海，面对全球经济一片惨淡的现实和破局挑战。中国既是本届峰会的主席国，也是关注的焦点，其经济增速和货币走势牵动世界。                Pool photo by Rolex Dela Pena                20国集团财长和央行行长会议即将在上海召开，图为周四为此站岗的警察。中国正在艰难应对企业债务沉重、制造业放缓、出口停滞，以及大批资金外流等问题。                                    How Hwee Young/European Pressphoto Agency                     ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160224/c24philippines/" target="nyt-mirror">革命30年，菲律宾人怀念独裁者的黄金时代</a>
 </h2>
 <p>30年前在革命中被推翻的菲律宾前总统马科斯曾被认为是腐败的独裁者。如今，他的家族在政坛复苏，对经济和现实压力的不满使一些菲律宾人怀念曾经的“黄金年代”。                Bernie Sipin Dela Cruz/European Pressphoto Agency                菲律宾参议员小费迪南德·马科斯近日在北伊洛哥省参加副总统竞选活动。                                    Agence France-Presse — Getty Images                    1986年2月16日，费迪南德·E·马...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160225/c25korea/" target="nyt-mirror">韩国要求中国不要干涉其导弹部署</a>
-</h2>
-<p>韩国周三表示，与美国就反导防御系统展开的谈判，是根据该国的“自我防卫”需求进行的，告诫中国勿加干涉。此前中国驻韩大使曾对韩国发出强硬警告。                Jung Yeon-Je/Agence France-Presse — Getty Images                周二，韩国首尔，美国士兵经过抗议修建美国导弹防御系统的人群。                                    Saul Loeb/Agence France-Presse — Getty Images                    周二，美国国务卿约翰·克里（右）和中国外...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

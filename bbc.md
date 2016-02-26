@@ -45,13 +45,13 @@
 </h2>
 <p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/02/160226_apple_fbi_iphone_court" target="bbc-mirror">苹果公司要求法院撤回FBI解锁iPhone命令</a>
 </h2>
 <p>苹果公司要求美国法院撤消先前的法庭令，不要强制苹果协助美国联邦调查局（FBI）解除去年加州圣贝纳迪诺枪击案嫌犯的iPhone手机密码锁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160226_g20_shanghai_opening_address_lagard_loujiwei" target="bbc-mirror">拉加德：中国面临急迫的结构性改革</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>2014年3月8日马航370失事，包括K·斯蕊·德维的丈夫在内的239人遇难, 其中绝大多数为中国乘客。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160225_china_us_sea_wangyi" target="bbc-mirror">王毅华盛顿智库演讲为中国南海行动辩护</a>
 </h2>
