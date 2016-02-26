@@ -63,7 +63,7 @@
 </h2>
 <p>中国外长王毅在华盛顿智库国际战略中心演讲时指责其他国家也在南海岛礁上建设设施，他呼吁西方媒体不要选择性地只看中国的动作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160225_malaysian_proverbs_art" target="bbc-mirror">小手机大文化——画笔下的马来谚语</a>
 </h2>
