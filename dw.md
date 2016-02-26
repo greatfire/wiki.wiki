@@ -70,7 +70,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I33d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纳格尔斯曼：最年轻德甲主帅</a>
 </h2>
@@ -95,7 +95,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I31E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宗教案维权律师电视认罪 愿“彻底与境外决裂”</a>
 </h2>
@@ -538,7 +538,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2eA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20会议上海开幕 德财长立挺中国改革</a>
 </h2>
@@ -573,7 +573,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2Zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅谈制裁朝鲜 抨击菲律宾</a>
 </h2>
