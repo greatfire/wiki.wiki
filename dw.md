@@ -77,7 +77,7 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <br></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3Lk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20公报:一切为提振经济增长"开道"</a>
 </h2>
