@@ -27,7 +27,7 @@
 </h2>
 <p>中国浙江金华巿城关教会10多名教牧人员，被指涉嫌侵吞信徒奉献款等罪，牧师包国华获刑14年，妻子刑文香牧师被判12年。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_profile_infantino" target="bbc-mirror">新闻人物：FIFA新主席因凡蒂诺</a>
 </h2>
