@@ -69,7 +69,7 @@
 </h2>
 <p>伊朗2月26日举行议会选举，数百万选民开始投票。这是自从世界强国与该国就核项目与解除制裁达成协议之后的首次选举。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_taiwan_ma_visit" target="bbc-mirror">台湾总统马英九将于卸任前再访中美洲</a>
 </h2>
