@@ -39,7 +39,7 @@
 </h2>
 <p>针对中国外长王毅在美国演讲时希望台湾依照“自己的宪法”推动两岸关系和展，民进党强调“已经说得很清楚”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_president_election" target="bbc-mirror">FIFA选举：因凡蒂诺当选国际足联主席</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中共元老刘少奇之子，曾担任中国人民解放军总后勤部政委得刘源出任中国全国人大财经委副主任。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_japan_population" target="bbc-mirror">日本人口1920年来首次五年减少近百万</a>
 </h2>
