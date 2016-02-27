@@ -63,7 +63,7 @@
 </h2>
 <p>金边消息称，在柬埔寨访问的中国海军编队正与东道主商讨中方援助二艘军舰的可能性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_iran_election" target="bbc-mirror">伊朗议会选举投票开始 结果或影响明年大选</a>
 </h2>
