@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3ZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涅姆佐夫周年祭 反对派大游行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在俄罗斯反对派人士涅姆佐夫（Boris Nemzow）被谋杀一年之后，成千上万名俄罗斯反对派的支持者在莫斯科举行了一场纪念游行。</p>
+<p>
+出动大量人力维持现场秩序的警方称，参加游行的人数大约在7500左右。但是俄罗斯媒体和目击者则称示威者有2万人。一些反对派代表甚至估计参加人数有10万。除了首都之外，在俄罗斯国内外的50座城市也举行了纪念这位改革派政治家的活动。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19079959/18286218" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18286218_404,00.jpg" alt="Russland Moskau Opposition Boris Nemzow erschossen" title="涅姆佐夫生前照片"></a>
+<p>涅姆佐夫生前照片</p>
+</div>
+<p>曾经担任俄罗斯副总理的涅姆佐夫2015年2月27日在克里姆林宫附近被枪杀。这位55岁的反对派领袖被谋杀的事件在国际上引起了愤慨。尽管有多名来自车臣的嫌疑人被拘留审讯，但是官方对于他们的作案动机背景始终没有一个明确的说法。</p>
+<p>
+<b>"俄罗斯不需要普京"</b></p>
+<p>
+"我们不会忘记，也不会原谅"，示威者高呼这样的口号。一些人举着带有"我不害怕"字样的标语。还有人高喊着"俄罗斯终将自由"和"俄罗斯不需要普京"。许多参与游行者表达了自己对于俄罗斯政治气氛收紧、经济陷入困境还有公民权利受限制等问题的不满。好多示威者高举挂着黑纱的俄罗斯国旗。</p>
+<p>
+他们希望以此来反驳当局对反对派所谓"国家叛徒"的指责。前总理、反对派在下届议会选举中推举的候选人卡西亚诺夫（Michail Kasjanow）在游行队伍前面带队。</p>
+<p>
+涅姆佐夫是上世纪90年代叶利钦总统治下具有代表性的年轻自由派，他主推改革和私有化，不过这些变革也被指责是导致俄罗斯民众普遍贫穷化的原因。当普京接替叶利钦掌握政之后，注重在政府中扶植自己的亲信，所以涅姆佐夫就成为四分五裂的俄罗斯反对派中的领导人物。</p>
+<p>
+<b>针对普京的指责</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19079959/18515244" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515244_404,00.jpg" alt="Zhanna Nemzowa Tochter des erschossenen russischen Oppositionellen Boris Nemzow" title="女儿涅姆佐娃"></a>
+<p>女儿涅姆佐娃</p>
+</div>
+<p>涅姆佐夫的女儿涅姆佐娃（Zhanna Nemzowa）在父亲一周年忌日之际，对这位俄罗斯总统发出了激烈的抨击："我认为普京要为刺杀事件负政治责任"，现年31岁、目前在德国之声担任编辑工作的涅姆佐娃接受《新奥斯纳布吕克报》采访时说。"第一，这样的刺杀事件能在也许是全世界最安全的广场附近发生"，这本身一定有政治背景；第二普京利用自己的"宣传机器"对她的父亲制造了强大的舆论压力；"第三，总统在谋杀案件的调查上不容许基层插手"。</p>
+<p>
+在涅姆佐夫遇刺一周年到来之前，普京宣布要对谋杀案件进行彻查。五名来自车臣的作案嫌疑人被捕。他们已经收到了谋杀罪名的指控，目前正在等待出庭受审。嫌疑人否认自己谋杀，并声称自己是在受刑之后被迫认罪的。</p>
+<p>
+反对派代表猜测，谋杀涅姆佐夫的行动是最高层在幕后策划的，他们要求指使谋杀者出庭受审。他们认为，终于莫斯科的车臣共和国总统卡德罗夫（Ramsan Kadyrow）和克里姆林宫都脱不了干系。涅姆佐娃在接受《新奥斯纳布吕克报》采访时要求卡德罗夫在法庭上陈词。此外，此案的调查须得到国际监督。她说，卡德罗夫已经多次公开辱骂她父亲和其他反对派人士是"叛国者"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I3Yp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举初步结果 改革派占上风</a>
 </h2>
 <p>
@@ -129,7 +176,7 @@ rechts
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3Lk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20公报:用一切政策措施拼经济</a>
 </h2>
@@ -952,34 +999,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I2jy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联今日开会  主席有望出自亚洲</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国际足联周五在瑞士苏黎世召开特别全体会议，届时选出新一届联合会主席。统治世界足球王国已有18年之久的约瑟夫·布拉特，因腐败丑闻去年宣布2015年辞职。布拉特现年79岁，随着他的离去，国际足联有望进行彻底改革，走出层出不穷的丑闻怪圈。</p>
-<p>
-周五的会议于当地时间13点开始，共有207名代表参加。人们估计，最终胜出的结果可能要经过激烈的多轮投票后才得以产生。竞选布拉特继任、将承担国际足联主席一职的到目前为止共有5名候选人，他们是亚足联的萨尔曼（Scheich Salman）、欧足联的因凡蒂诺（Gianni Infantino）、前国际足联副主席阿里王子（Prince Ali al Hussein）、南非反种族隔离人士塞克斯瓦莱（ Tokyo Sexwale）以及 前国际足联国际关系事务主管尚帕涅（Jerome Champagne）。</p>
-<p>
-德新社的有关报道认为，真正的角逐将在因凡蒂诺和萨尔曼之间展开，即形成欧亚之争。而约旦人Prinz Ali bin al-Hussein、法国人Jérôme Champagne以及南非人Tokyo Sexwale事实上没有胜出的机会。</p>
-<p>
-第一轮的胜者必须获得全体会员的三分之二的多数，即138票。据信本次选举中第一轮投票就能决出胜负的可能性极小。如果还要举行第二轮投票，那么这也算是世界足联40多年来出现的新情况。布拉特曾5次当选国际足联主席，而且都是第一轮表决就产生了结果。第二轮表决的胜出者需要得到绝对多数票，即104张。</p>
-<p>
-布拉特本人不能参加周五的大会。本来他计划在各区数百名代表的欢呼和挽留声中光荣引退，但他却得到了不准进入国际足联大楼的禁令。去年6月2日，布拉特宣布次年辞职可，从而为国际足联翻开新的一页铺平道路。他的引退并非自愿，而是不得已为之，因为美国司法部已开始调查国际足联的腐败以及裙带关系事件。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19076778/19076702" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19076702_401,00.jpg" alt="Schweiz Zürich FIFA Außerordentlicher Kongress Al-Khalifa und Tashima" title="亚足联的萨尔曼（前左）"></a>
-<p>亚足联的萨尔曼（前左）</p>
-</div> <p>
-除来自美国方面的司法调查外，瑞士本国检察机构也在调查国际足联的非法案件，数名高官已为此锒铛入狱。布拉布也被国际足联上诉委员会勒令6年不准参与同足球有关的活动。布拉特被控，2011年向当时的欧洲足联主席普拉提尼提供了200万美元的"不忠实支配"。原本有望接替布拉特成为国际足联主席的普拉提尼也因此被禁止6年从事与足球有关的活动。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

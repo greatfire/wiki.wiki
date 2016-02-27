@@ -45,7 +45,7 @@
 </h2>
 <p>美国政府表示，强迫公民在电视上“认罪”既违反法制原则，也有悖于中国自己的宪法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160227_entertainment_yoko_ono_hospital" target="bbc-mirror">披头士列农遗孀大野洋子纽约住院</a>
 </h2>
