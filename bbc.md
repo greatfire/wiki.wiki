@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_ana_china_suspend_drug_regulation_rule" target="bbc-mirror">特写：中国药监“创新”为何紧急刹车</a>
+</h2>
+<p>连锁药店联名状告国家监管部门，还召开新闻发布会呼吁社会关注，民意鼎沸——这到底是监管创新还是借“互联网+”的大旗谋求监管套利？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_election_2016_christie_trump" target="bbc-mirror">美国大选：克里斯蒂宣布支持特朗普竞选总统</a>
 </h2>
 <p>美国新泽西州州长、前共和党总统参选人克里斯蒂宣布，他将支持共和党总统参选人特朗普竞选美国总统。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_ana_fifa_new_president_election_impact" target="bbc-mirror">新闻点评：FIFA选举为什么值得中国人关注？</a>
 </h2>
 <p>欧洲时间2月26日下午，国际足联（FIFA）将举行这个足球运动管理机构历史上其中一次最重要也最受全球关注的选举，决定谁将会顶替塞普·布拉特（Sepp Blatter），接手这个腐败丑闻缠身的机构。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160226_fooc_mobile_dating_app" target="bbc-mirror">记者来鸿：美国女郎手机寻爱记</a>
-</h2>
-<p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
