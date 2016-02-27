@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3IL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：请揭露更多藏人真相</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"中国爱国网友"真忙，围攻了黄秋生、杜汶泽、何韵诗、卢凯彤等"港独艺人"，林宥嘉、周子瑜等"台独艺人"之后，现在又要忙着与"支持藏独"的艺人作战。这些艺人中，不仅有早已经被揭露与达赖喇嘛合影的李连杰，还有新近发现与"达赖集团两核心头目"坐在一起的王菲、梁朝伟和胡军等人。</p>
+<p>
+正如“中国西藏网”一篇批评这些艺人的文章所披露的，艺人明星去印度参加佛教活动或者支持藏独“并非没有前科”：王菲、刘嘉玲、梁朝伟、赵薇等人已多次前往，莎朗•斯通、比约克、朱莉娅•罗伯 茨、布拉德•皮特、安吉丽娜•朱莉、李察•基尔等等明星更是态度鲜明。让更多中国人知道他们的言行，了解政治与宗教都存在多元选择，而不是像央视宣传的那样，不肯顺从中共就“不得人心”，是一件好事情。</p>
+<p>
+胡军已通过微博发表声明，承认春节期间携家人赴印度参加新年祈福法会，但是不知道"有所谓的分裂集团头目在场"，表示"作为一名中国人，我坚决反对一切分裂国家的言论和行为"。即便不知道"分裂集团头目"在场，一个信奉佛教而且前往印度参加法会的人，不可能不知道达赖喇嘛在佛教信众中的尊崇地位。这种声明显然是在压力之下发出的。"爱国网民"还在期待王菲就范。他们以为这是"人民群众的巨大力量"，实在是一种自欺欺人的误会。这些明星所怕的，是权力部门的打压。他们知道，掌握包括网络在内的媒体批评权力的，并非普通的网民，而是党的宣传部门。</p>
+<p>
+<strong>流亡中的民主政府</strong></p>
+<p>
+遗憾的是，中共宣传部门掌控的媒体，对这些事件及其背景"揭露"得太少了。比如，他们提到的"达赖集团"或者"分裂集团"是什么？与王菲等人坐在一起的"两核心头目"是谁，干过什么事情？</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19078909/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
+<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
+</div>
+<p>这个"集团"就是位于印度达兰萨拉的藏人行政中央，或者称西藏流亡政府，是达赖喇嘛1959年出走印度之后建立的行政中心。中国媒体提到"达赖集团"时，还在说"落后的农奴制"。事实上，西藏流亡政府早已经实行了现代民主制度：1991年，实现了议会直选；2001年，实现了第一次民选行政首领噶伦赤巴；2011年，达赖喇嘛宣布在政治上退休，彻底终结传统的政教合一制度，将行政权力完全交给新当选的噶伦赤巴洛桑森格（次年改称司政）。</p>
+<p>
+眼下，西藏流亡政府正处于新的大选季节。3月20日，世界各地近13万流亡藏人将在630个投票点，选出新一任藏人行政中央司政和西藏人民议会45位议员。作为有着巨大影响力的宗教领袖，达赖喇嘛没有表态支持任何一个候选人，人们甚至猜不出来他的倾向。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%B0%8F%E5%8C%BA%E5%9B%B4%E5%A2%99%E8%BF%99%E5%9D%97%E9%81%AE%E7%BE%9E%E5%B8%83/a-19070711" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：小区围墙这块遮羞布</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府推行“街区制”引发热议。时评人长平认为，消灭小区居民的权利意识，这是场拆墙运动的真正原因。 (24.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E7%BB%9D%E5%AF%B9%E5%BF%A0%E8%AF%9A%E8%80%85%E4%B8%8D%E5%8F%AA%E6%98%AF%E5%A4%AE%E8%A7%86/a-19066670" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“绝对忠诚”者不只是央视</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>地产商任志强遭党媒批判。时评人长平认为，“央视姓党”效忠宣誓背后的愚化教育不可忽视。 (22.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E6%85%B0%E5%AE%89%E5%A6%87%E7%BA%AA%E5%BF%B5%E9%A6%86%E4%B8%8E%E4%B8%89%E4%B8%83%E8%8A%82%E4%BA%89%E8%AE%BA/a-19061193" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“慰安妇”纪念馆与“三七节”争论</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾首座“慰安妇”纪念馆将于3月8日挂牌。时评人长平认为，它对于中国大陆的妇女权利运动有双重的示范意义。 (20.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%88%98%E6%99%93%E6%B3%A2%E5%B9%BF%E5%9C%BA%E4%B8%8D%E6%98%AF%E6%9C%89%E6%95%88%E9%80%94%E5%BE%84/a-19053974" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“刘晓波广场”不是有效途径？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“刘晓波广场”命名再起风波。时评人长平认为，所有对暴政和不义的抗议都是有效的。 (17.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>那两位"核心头目"之一，就是本届大选的候选人之一边巴次仁。他现任西藏人民议会议长，是现任司政洛桑森格的主要竞争对手。中共媒体没有交代清楚，或者说有意误导的是，和洛桑森格一样，边巴次仁赞同达赖喇嘛提出的"中间道路"，也就是放弃独立主张，通过对话谋求中共承诺的藏区真正自治。</p>
+<p>
+<b>真正的藏独主张者</b></p>
+<p>
+不仅如此，洛桑森格和边巴次仁还要"和藏独分子斗争"，说服选民反对独立，支持"中间道路"。因为，本届候选人中，作为他们的竞争对手，有一位真正的藏独主张者李科先。和其他候选人相比，李科先出生于青海，长期生活在中国，被人认为更了解中国。他曾被中国政府以反革命、分裂国家、达赖喇嘛间谍三项罪名判刑18年，保外就医后于1997年逃往印度，现为西藏政治犯运动组织会长。</p>
+<p>
+在达赖喇嘛的崇高声望下，一个反对他的"中间道路"的藏独主张者脱颖而出，不仅体现民主政治的多元和包容，也体现了部分藏人对北京政府的深度失望。这是一个值得重视的信号。</p>
+<p>
+和王菲等明星坐在一起的另外一位"核心头目"，是西藏流亡政府的内政部长嘉日曌柯辍；怪档?"揭露"的是，该政府的六位部长中，有两位女性。另一位是外交与新闻部部长德吉曲央。相较于中共高层领导，其性别比例更趋合理，更符合现代民主政府结构。</p>
+<p>
+<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I3I1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火协议生效 三月重启和谈</a>
 </h2>
 <p>
@@ -51,7 +135,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1HzyD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济的“五座大山”</a>
 </h2>
@@ -871,49 +955,6 @@ rechts
 所以，他认为没有必要具体担心中国经济。朔伊布勒指出，有些国家呼吁在当前的经济增长风险成为现实的情况下，G20国集团应该推出以债务融资为依托的财政支出政策，德国对此并不认同。"眼下体系内的促进政策已经足够"。他提及了各国为了刺激经济增长而推出的低息货币政策，认为这些政策总是蕴含着适得其反的风险，给银行业带来负面影响。朔伊布勒表示，当前最棘手的问题之一就是许多国家在公共财政和私人领域的负债率都很高。加上结构改革政策的缺乏，这些才是经济实现可持续发展的主要阻力。德国已经表现了如何借助稳健的财政政策和改革措施取得进步。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I2Zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅谈制裁朝鲜 抨击菲律宾</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美联社报道，正在华盛顿访问的中国外长王毅表示，针对朝鲜的联合国新决议可能会影响到中国与朝鲜之间的交流。此前外交官透露，美国和中国已经就加强制造朝鲜的新决议草案达成一致。</p>
-<p>
-据法新社报道，美国常驻联合国代表鲍尔（Samantha Power）周四在安理会就新决议内容进行讨论之前透露，新决议与过去的制裁决议相比"有明显的升级"。她说："如果能够通过的话，将会对更多方面施加压力--更严厉、更全面的制裁--涉及更多的领域。"</p>
-<p>
-中国对于邻国朝鲜今年1月6日的地下核试验和2月7日的火箭发射行为已经多次提出批评，但作为朝鲜主要的贸易伙伴和支持者，中国始终不同意联合国安理会通过可能会威胁到平壤政权稳定以及导致该国经济崩溃的制裁措施。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076140/19031779" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19031779_404,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="朝鲜发射远程火箭（2月7日）"></a>
-<p>朝鲜发射远程火箭（2月7日）</p>
-</div>
-<p>王毅在华盛顿智库"战略与国际研究中心"（CSIS）演讲时表示："我们一直对国际社会表示，这一点上我们也得到了安理会其他成员国的理解，那就是正常的交流贸易，尤其是那些关系到朝鲜人民生活的领域，不应该受到严重的影响。"</p>
-<p>
-"但是另一方面，为了维系核不扩散条约，为了实现朝鲜半岛无核化，我们（中朝之间）的交流会受到一定的影响。这对于我们来说并不意外"，他补充道。</p>
-<p>
-美国一直在敦促中国增加对平壤施压，奥巴马上周签署生效的新法令旨在实施针对朝鲜的严厉制裁措施。这些新措施有些可能会对与朝鲜有业务往来的中国银行和公司构成打击。美国及其盟友韩国还在考虑将美国萨德反导防御系统部署在韩境内，但遭到中国的强烈反对。王毅表示，美韩在这一问题上也应该考虑到中国的国家安全利益。</p>
-<p>
-<strong>为南中国海行为辩护</strong></p>
-<p>
-王毅在战略与国际研究中心发表演讲时还谴责菲律宾就南海主权纠纷向海牙国际法庭申请仲裁，并为中国在南海岛礁上建设设施等行动作出辩护。</p>
-<p>
-据美联社报道，王毅在演讲中表示，菲律宾领导人向海牙国际法庭申请仲裁"对菲律宾人民和菲律宾的未来是不负责任的"。他同时谴责菲律宾关闭就争端展开谈判的大门，并称中国愿意"明日"谈判。"我们是一衣带水的邻居，我们愿意为菲律宾的经济发展做出贡献。"</p>
-<p>
-中国早前已表示不参与仲裁程序，也不会接受仲裁结果。外界预计裁决结果会在今年公布。</p>
-<p>
-王毅也为中国在南中国海岛礁上建设军事设施作了辩护。他说，中国这样做是出于自我防卫，因为其他南海国家早已在南海岛礁建了设施。"中国比他们晚了起码20年，甚至晚了30年"，他说，"第二，中国的填海造地，在实现了我们自己的需要之后，我们已经停止了。但是我要告诉各位的是，还有些国家今天继续在填海造岛，仍然没有停止。"</p>
-<p>
-华盛顿战略与国际研究中心几天前发布卫星图片，显示中国可能在南沙群岛（Spratly Islands）部署高频雷达系统。美国太平洋舰队司令哈里斯上将（Harry Harris）本周向国会表示，中国在两年多一点的时间里填海造地3000英亩（1210公顷），其它南中国海国家在45年多的时间里才填海造地115英亩。</p>
-<p>
-王毅还表示，中国计划在南海岛礁修建气象台等民用设施，并建造紧急港口以救助遇险船只，以造福国际社会。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
