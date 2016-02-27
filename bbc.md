@@ -21,7 +21,7 @@
 </h2>
 <p>G20国家财长在上海峰会闭幕前发布联合声明，警告英国不要脱离欧盟。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_china_church_us_condemn" target="bbc-mirror">美国谴责中国强迫张凯电视“认罪”</a>
 </h2>
