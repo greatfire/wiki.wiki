@@ -66,7 +66,7 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <br></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3IL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：请揭露更多藏人真相</a>
 </h2>
