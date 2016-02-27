@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_syria_conflict_temporary_truce" target="bbc-mirror">叙利亚冲突：临时停火协议生效</a>
+</h2>
+<p>叙利亚冲突各方达成的一项具有历史意义的临时停火协议开始生效。如果此次停火能够持续，这将是叙利亚自五年前爆发内战以来由美俄等大国促成的首次临时停火。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_bolivia_china_corruption" target="bbc-mirror">玻利维亚中资企业涉贪 总统前女友被捕</a>
+</h2>
+<p>一家最近取得玻利维亚政府合约的中资企业涉嫌贿赂，公司高层被玻利维亚司法当局逮捕调查。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_mh370_china_malaysia_law" target="bbc-mirror">马航370：乘客家属起诉索赔470万元</a>
 </h2>
 <p>北京铁路运输法院对马航MH370一失事旅客的两位家属诉马航航空运输人身损害责任纠纷一案，依法予以登记立案。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_video_iran_election_explainer" target="bbc-mirror">伊朗议会和专家委员会选举是怎么回事？</a>
 </h2>
 <p>伊朗举行新一届议会和专家委员会选举，新的专家委员会很有可能将选出伊朗下一任最高领袖，引发世界瞩目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_us_election_repulican" target="bbc-mirror">美国大选：热门人选特朗普遭共和党候选人抨击</a>
-</h2>
-<p>美国党内初选超级星期二即将到来，在此之前最后的一场辩论会上，共和党参选人克鲁兹和鲁比奥都对领先的特朗普进行了抨击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_internet_rumors" target="bbc-mirror">中国国信办将打击网络热议的“假新闻”</a>
-</h2>
-<p>中国国家互联网信息办公室表示要“针对虚假信 息、非法网络营销等近期较为突出的问题开展专项整治工作。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
