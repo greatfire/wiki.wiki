@@ -51,7 +51,7 @@
 </h2>
 <p>美国新泽西州州长、前共和党总统参选人克里斯蒂宣布，他将支持共和党总统参选人特朗普竞选美国总统。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_syria_conflict_temporary_truce" target="bbc-mirror">叙利亚冲突：临时停火协议生效</a>
 </h2>
