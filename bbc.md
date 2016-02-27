@@ -21,7 +21,7 @@
 </h2>
 <p>北京铁路运输法院对马航MH370一失事旅客的两位家属诉马航航空运输人身损害责任纠纷一案，依法予以登记立案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_church_trial" target="bbc-mirror">浙江教案：包国华、刑文香牧师夫妻遭重判</a>
 </h2>
