@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160227_uk_g20_brexit_warning" target="bbc-mirror">G20：英国脱欧将震荡全球经济</a>
+</h2>
+<p>G20国家财长在上海峰会闭幕前发布联合声明，警告英国不要脱离欧盟。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_china_church_us_condemn" target="bbc-mirror">美国谴责中国强迫张凯电视“认罪”</a>
 </h2>
 <p>美国政府表示，强迫公民在电视上“认罪”既违反法制原则，也有悖于中国自己的宪法。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国新泽西州州长、前共和党总统参选人克里斯蒂宣布，他将支持共和党总统参选人特朗普竞选美国总统。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_syria_conflict_temporary_truce" target="bbc-mirror">叙利亚冲突：临时停火协议生效</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_china_football" target="bbc-mirror">视频：中国会成为新的足球超级强国吗？</a>
 </h2>
 <p>中国在足球上的投资也是今非昔比，中国有可能成为新兴的足球大国吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_hujun_controversy" target="bbc-mirror">中国演员印度旅行引争议 出面回复“反分裂”</a>
-</h2>
-<p>中国演员胡军表示只是去印度旅行时参加新年祈福法会，并不知道法会中还有西藏流亡政府人物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
