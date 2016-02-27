@@ -57,7 +57,7 @@
 </h2>
 <p>日本最新数据显示，该国的人口在过去五年中减少了将近100万人。 这是自从1920年日本展开该统计以来首次出现人口减少。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_china_cambodia_navy" target="bbc-mirror">中国或援柬埔寨战舰　打造东盟“准盟友”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统马英九，将于3月13日起出访南美洲，展开“久安项目”，预计于19日回国，途中将在美国西岸过境。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_china_football" target="bbc-mirror">视频：中国会成为新的足球超级强国吗？</a>
 </h2>
