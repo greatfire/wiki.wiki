@@ -45,7 +45,7 @@
 </h2>
 <p>连锁药店联名状告国家监管部门，还召开新闻发布会呼吁社会关注，民意鼎沸——这到底是监管创新还是借“互联网+”的大旗谋求监管套利？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_election_2016_christie_trump" target="bbc-mirror">美国大选：克里斯蒂宣布支持特朗普竞选总统</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>叙利亚冲突各方达成的一项具有历史意义的临时停火协议开始生效。如果此次停火能够持续，这将是叙利亚自五年前爆发内战以来由美俄等大国促成的首次临时停火。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_bolivia_china_corruption" target="bbc-mirror">玻利维亚中资企业涉贪 总统前女友被捕</a>
 </h2>
