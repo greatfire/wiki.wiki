@@ -21,7 +21,7 @@
 </h2>
 <p>美国新泽西州州长、前共和党总统参选人克里斯蒂宣布，他将支持共和党总统参选人特朗普竞选美国总统。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_syria_conflict_temporary_truce" target="bbc-mirror">叙利亚冲突：临时停火协议生效</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>北京铁路运输法院对马航MH370一失事旅客的两位家属诉马航航空运输人身损害责任纠纷一案，依法予以登记立案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_church_trial" target="bbc-mirror">浙江教案：包国华、刑文香牧师夫妻遭重判</a>
 </h2>
