@@ -56,7 +56,7 @@
 </h2>
 <p>白色恐怖时期，上千名被指控为中共从事间谍活动的台湾人被处决。近年来遇害者的临终信件重现人间。这些信件不仅是历史的记录，更是逝者临终前对家人的爱意表达。                                                                    Billy H.C. Kwok for The New York Times                    郭素珍正在台北料理她的花园。她的父亲于1952年在台湾政治迫害行动中被处决。                                        Billy H.C. Kwok for T...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160203/t03iht-reyburn01/" target="nyt-mirror">2016是艺术市场好年份还是坏年份</a>
 </h2>
