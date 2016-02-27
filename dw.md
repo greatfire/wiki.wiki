@@ -150,7 +150,7 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3I1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚停火协议生效 三月重启和谈</a>
 </h2>
@@ -287,7 +287,7 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2jH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗议会选举投票结束</a>
 </h2>
