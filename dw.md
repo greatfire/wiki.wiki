@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I1ZJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么仇外暴力多发生在德国东部？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）被纵火点燃的还未启用的难民住宅前，有一群人拍手称快。这令人悲伤的一幕并非个案，在一系列事件中，它标志了一个新的高峰。德国联邦内政部的统计显示，全国种族主义为背景的犯罪活动中，有一半发生在东部，去年更是同比增加了40%。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%AC%E6%98%AF%E5%90%8C%E6%A0%B9-%E7%9B%B8%E7%85%8E%E4%BD%95%E6%80%A5%E7%A7%BB%E6%B0%91vs%E9%9A%BE%E6%B0%91/a-19072473" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">本是同根 相煎何急？移民Vs难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>具有移民背景的德国公民对德国境内因战乱新涌入的难民、移民往往心生怨恨 – 这和主流群体没什么两样，虽然他们中许多原本就是难民出身。 (25.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E9%A2%84%E6%B5%8B%E6%95%B0%E5%B9%B4%E5%86%85%E6%94%B6%E5%AE%B9%E9%9A%BE%E6%B0%91%E6%95%B0%E9%87%8F%E5%8F%AF%E8%83%BD%E8%BE%BE%E5%88%B0360%E4%B8%87/a-19072128" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府预测数年内收容难民数量可能达到360万</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲难民危机有增无减，而对难民人数，谁都无法作出精确预测。联邦德国财政部估计，今后若干年，德国每年将迎来50万新难民。作为应对措施之一，目前，愿意回国的阿富汗人可获700欧元。
+(25.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%A4%96%E9%95%BF%E5%85%AC%E5%BC%80%E6%89%B9%E8%AF%84%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96/a-19070078" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利外长公开批评德国的难民政策</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在难民问题上德国同邻国奥地利发生严重分歧。维也纳目前每天只接收80名难民，并将多达3200名难民输送到德国。 (24.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+1991年，在萨克森州的鲍岑市，发生了袭击外国人集体宿舍的恶性事件。那时以后的25年里，一些社会、政治学者对发生此类暴力的根源以及仇外组织和党派的兴起进行了研究。他们得出的结论是：不是一种根源导致了结果，而是多种原因相互作用所致。</p>
+<p>
+1989年柏林墙倒塌后，原东德人民的生活发生了根本转变，本来封闭的民主德国变成了一个自由开放的社会，但经济的自由化带来的负面效应是产生了大量的失业。对当时的东部人而言，只熟悉计划经济的他们还从未有过失业的经验，尤其残酷的是，他们的职业和经历突然之间变得一钱不值。他们必须从头学起，一切从零开始。</p>
+<p>
+社会学家贝格利希（ David Begrich）认为，现在的东部人再次面临新的变化，难民当前，他们的主观感受是，又要失掉一切，又要从头开始。德累斯顿工业大学政治学教授弗兰德（Hans Vorländer）说，这种感受是失落、恐惧和被抛弃的混合体。</p>
+<p>
+德国统一后，从萨克森州和梅克伦堡-前波莫瑞州出走的人口最多，它给社会和经济都带来严重后果，很多人对前途不再有任何指望。</p>
+<p>
+凯姆尼茨工业大学研究极端主义的学者曼内维茨表示，那些主观上认为自己是社会转变牺牲品的人，会去汇合另外的同道，以平衡失落感。他们将自己的不满，发泄到所有的外国人身上，他们当中包括难民、其他宗教的信仰者比如穆斯林。</p>
+<p>
+二战以后，民主德国的外国人比例在2%到4%之间，除此之外，还有一些从社会主义友好国家招聘的合同工，他们来自越南、波兰、莫桑比克、匈牙利以及古巴等，但这些合同工住在特定的集体宿舍，同民德老百姓几乎没有接触。1988年之前甚至规定他们当中的妇女不准在东德生子。曼内维茨说，"民德奉行的是一种严格的外国人政策，将他们完全隔离起来，结果是，他们同当地人保持隔绝的状态。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072273/18606843" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18606843_401,00.jpg" alt="Krawalle um Flüchtlingslager in Dresden" title="2015年德累斯顿一群人游行抗议修建难民营"></a>
+<p>2015年德累斯顿一群人游行抗议修建难民营</p>
+</div> <p>
+<b>全盘拒绝政治统治者</b></p>
+<p>
+民德国安部曾专门整理过针对纳粹标志的报告。耶拿大学社会学者克文特（Matthias Quent）证实说，那时的极端主义者就特别崇尚暴力。虽然肇事者都会被严厉惩罚，但他们的行动一般都不再提起，德国领导层这样做，老百姓也这样做。这也是指导性的安排。曼内维茨说，这就是说，人们在这里尚缺乏政治竞争的经验，他们从来还没有经历过意见交锋以及利益多元化的问题。这对老百姓造成的结果是：全盘拒绝政治统治者以及诉诸暴力，而不习惯动用讨论的机制。</p>
+<p>
+在萨克森州，极右的德国国家民主党在2004年到2014年通过选举进入州议会，2006年，该党进入梅克伦堡-前波莫瑞州议会。对国家民主党而来，这是选举的胜利，是极大的鼓舞，从而他们的极右思想也得到传播，甚至获得了某种地位。</p>
+<p>
+鉴于"Pegida"运动（"爱国欧洲人反对西方伊斯兰化"）的频繁活动和"德国选项党"的坐大，政治学者曼内维茨指出，这些人很容易找到同道，因此同过去相比，他们今天的恐惧程度要小得多。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I2jH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗议会选举投票结束</a>
 </h2>
 <p>
@@ -841,66 +914,6 @@ rechts
 经过将中国的发展历程与八十年代的日本相比较，欧逸文认为中国的制度之不合理可能会导致混乱无序。因为今天的中国与当年繁荣时期的日本有一个根本区别：在日本经济出现泡沫的时候，它已经全面发展成一个发达国家；而中国尽管经历了多年的高速经济增长，也仍然是一个贫穷的国家，它如今的人均收入也仅仅相当于日本在1970年的水平。中国的未来究竟要往何处去？书评的作者最后总结道："至少有一点欧逸文是正确的，那就是中国会进入一个不稳定的状态。"</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I2Oz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔4个月 德国再次收紧难民法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦议院在周四（2月25日）通过了颇具争议的最新难民法案。在表决中，429名议员投出赞成票；147人投出反对票，4人弃权。</p>
-<p>
-根据新规，德国上下将建立特别接收中心，以便在3周内对特定群体的避难申请进行处理，以便更快遣返申请被拒者。所谓特定群体，指的是那些被定义为来自安全来源国的人，以及拒绝走避难程序的人。</p>
-<p>
-对于那些没有受个人迫害、得到所谓的"支持性保护"（只有那些既没有得到避难法保护、也没有被承认难民身份的第三国国民或者无国籍者可以申请该保护措施）的人，在未来2年停止予以办理家庭团聚。。</p>
-<p>
-<b>登记是义务</b></p>
-<p>
-此外，新规要求避难申请者每月为所上的语言和融入课程支付10欧元，而不是全部靠国家补助。同时，为了保证这些难民真正前往为其指定的接收机构，新规规定，只有在当地登记，才有资格声索法律赋予的所有福利。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19075477/19072548" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19072548_404,00.jpg" alt="Deutschland Flüchtlinge Passau"></a>
-
-</div> <p>
-鉴于跨年夜科隆发生的大规模性袭事件，联邦议院修改法案，对犯罪的外国人降低遣返门槛。德国联邦参议院将在周五对这两个立法措施进行讨论。</p>
-<p>
-早在去年11月初，德国大联盟政府已经就这部最新难民法案的框架内容形成共识，随后展开了数周针对细节的争吵。1月底，基民盟、基社盟和社民党的党首们终于就细节达成一致。</p>
-<p>
-<b>争议与批评</b></p>
-<p>
-绿党联邦议会党团主席格林-埃卡特（Katrin Göring-Eckardt ）批评中止家庭团聚是"不负责任和刻薄的"，"让家庭离散"。</p>
-<p>
-对于来自反对派的批评，来自社民党的移民融入问题专员厄策谷兹（Aydan Özoguz）回应称，中止家庭团聚只涉及"很少一部分"难民。他表示，去年只有1700名难民在德国得到的是受限制的"支持性保护"。此外如果德国法律状态没有原则性改动，中止家庭团聚的政策将在两年后结束。</p>
-<p>
-左翼党内政问题政治家耶尔普克（Ulla Jelpke）则批评该法案操之过急。她表示，五天之内就急忙推出新法，大联和政府只是想要尽快对一些人进行遣返，而这是"不堪忍受而令人生厌的"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19075477/19072846" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19072846_401,00.jpg" alt="EU Innenministertreffen in Brüssel De Maiziere mit Asselborn und Avramopoulos"></a>
-
-</div> <p>
-<b>欧盟各国"没有统一立场"</b></p>
-<p>
-与此同时，欧盟各国部长再次聚首，探讨如何恰当地解决难民危机。德国政府继续呼吁欧洲统一行动、间接地批评了奥地利等国。</p>
-<p>
-德国内政部长提出，要在3月7日的欧盟土耳其难民峰会上，显著减少从申根国外部抵达希腊的难民人数，同时强调要避免各国单独行动。</p>
-<p>
-维也纳政府则为在巴尔干线路上加强管控辩护，同时对希腊政府提出批评，认为其对欧盟边境保护不力。</p>
-<p>
-希腊方面则指责欧洲其他国家造成了希腊目前的人道主义危机。该国总理齐普拉斯此前威胁称，如果在欧盟无法就分担负担达成一致，那么希腊将拒绝接受欧盟的决定。</p>
-<p>
-面对各国看法不一、互相指责，卢森堡外交与移民部长警告，避免在欧盟出现"无政府主义"的情况。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
