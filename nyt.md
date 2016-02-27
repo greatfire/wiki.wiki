@@ -128,7 +128,7 @@
 </h2>
 <p>各国财长、央行行长抵达上海，面对全球经济一片惨淡的现实和破局挑战。中国既是本届峰会的主席国，也是关注的焦点，其经济增速和货币走势牵动世界。                Pool photo by Rolex Dela Pena                20国集团财长和央行行长会议即将在上海召开，图为周四为此站岗的警察。中国正在艰难应对企业债务沉重、制造业放缓、出口停滞，以及大批资金外流等问题。                                    How Hwee Young/European Pressphoto Agency                     ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160225/c25mag-liang/" target="nyt-mirror">彼得·梁之罪和一个族群的文化失语</a>
 </h2>
