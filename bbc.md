@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_election_2016_christie_trump" target="bbc-mirror">美国大选：克里斯蒂宣布支持特朗普竞选总统</a>
+</h2>
+<p>美国新泽西州州长、前共和党总统参选人克里斯蒂宣布，他将支持共和党总统参选人特朗普竞选美国总统。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_syria_conflict_temporary_truce" target="bbc-mirror">叙利亚冲突：临时停火协议生效</a>
 </h2>
 <p>叙利亚冲突各方达成的一项具有历史意义的临时停火协议开始生效。如果此次停火能够持续，这将是叙利亚自五年前爆发内战以来由美俄等大国促成的首次临时停火。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>针对中国外长王毅在美国演讲时希望台湾依照“自己的宪法”推动两岸关系和展，民进党强调“已经说得很清楚”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_president_election" target="bbc-mirror">FIFA选举：因凡蒂诺当选国际足联主席</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_xi_mao_party_ana" target="bbc-mirror">观察：习近平从毛泽东的“12条”寻找治党灵感</a>
 </h2>
 <p>习近平批示各级党委重新学习毛泽东67年前关于《党委会的工作方法》的讲话，中共组织部要求“认真领会习近平批示精神”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_video_iran_election_explainer" target="bbc-mirror">伊朗议会和专家委员会选举是怎么回事？</a>
-</h2>
-<p>伊朗举行新一届议会和专家委员会选举，新的专家委员会很有可能将选出伊朗下一任最高领袖，引发世界瞩目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
