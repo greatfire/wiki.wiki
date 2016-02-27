@@ -233,7 +233,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I33d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纳格尔斯曼：最年轻德甲主帅</a>
 </h2>
