@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160227_shanghai_g20_tools_growth" target="bbc-mirror">G20公报草案：承诺用政策工具应对疲软经济</a>
+</h2>
+<p>正在上海召开的20国集团财长及央行行长会议公报草案说，仅靠货币政策调整并不能带来经济的平衡增长，各方同意运用所有政策工具，提振疲软的经济增长。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_election_2016_christie_trump" target="bbc-mirror">美国大选：克里斯蒂宣布支持特朗普竞选总统</a>
 </h2>
 <p>美国新泽西州州长、前共和党总统参选人克里斯蒂宣布，他将支持共和党总统参选人特朗普竞选美国总统。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160226_fooc_mobile_dating_app" target="bbc-mirror">记者来鸿：美国女郎手机寻爱记</a>
 </h2>
 <p>寂寞？单身？约会软件风行，手机让人与人之间的距离就在指尖。不过，划屏速配越来越像网上购物，让人且爱且恨……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_xi_mao_party_ana" target="bbc-mirror">观察：习近平从毛泽东的“12条”寻找治党灵感</a>
-</h2>
-<p>习近平批示各级党委重新学习毛泽东67年前关于《党委会的工作方法》的讲话，中共组织部要求“认真领会习近平批示精神”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
