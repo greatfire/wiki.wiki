@@ -45,7 +45,7 @@
 </h2>
 <p>叙利亚冲突各方达成的一项具有历史意义的临时停火协议开始生效。如果此次停火能够持续，这将是叙利亚自五年前爆发内战以来由美俄等大国促成的首次临时停火。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_bolivia_china_corruption" target="bbc-mirror">玻利维亚中资企业涉贪 总统前女友被捕</a>
 </h2>
