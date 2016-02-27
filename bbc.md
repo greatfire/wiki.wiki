@@ -45,7 +45,7 @@
 </h2>
 <p>一家最近取得玻利维亚政府合约的中资企业涉嫌贿赂，公司高层被玻利维亚司法当局逮捕调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_mh370_china_malaysia_law" target="bbc-mirror">马航370：乘客家属起诉索赔470万元</a>
 </h2>
