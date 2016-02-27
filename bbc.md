@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160227_entertainment_yoko_ono_hospital" target="bbc-mirror">披头士列农遗孀大野洋子纽约住院</a>
+</h2>
+<p>艺界名人、列农遗孀大野洋子因“类似感冒症状”送入纽约某医院治疗。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160227_shanghai_g20_tools_growth" target="bbc-mirror">G20公报草案：承诺用政策工具应对疲软经济</a>
 </h2>
 <p>正在上海召开的20国集团财长及央行行长会议公报草案说，仅靠货币政策调整并不能带来经济的平衡增长，各方同意运用所有政策工具，提振疲软的经济增长。</p>
@@ -56,6 +62,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_church_trial" target="bbc-mirror">浙江教案：包国华、刑文香牧师夫妻遭重判</a>
 </h2>
 <p>中国浙江金华巿城关教会10多名教牧人员，被指涉嫌侵吞信徒奉献款等罪，牧师包国华获刑14年，妻子刑文香牧师被判12年。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_outlook_us_supertuesday" target="bbc-mirror">国际纵横：美国大选的“超级星期二”</a>
+</h2>
+<p>美国民主共和两党竞争总统候选提名的参选人聚焦3月1日，这一天“超级星期二”或将是决定他们某些人成败的关键。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_vietnam_china_9_dash_restaurant" target="bbc-mirror">中资餐馆越南“躺枪” 18被轰暗喻“九段线”</a>
 </h2>
 <p>越中关系因南海争端变得日益紧张微妙，中资在越南遭遇“地雷”的事件也时有发生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_chinese_super_league" target="bbc-mirror">分析：中超砸钱是否能够振兴中国足球？</a>
-</h2>
-<p>2016年中超冬季转会窗口2月26日关闭，各俱乐部挥金如土的状态也将落幕暂停。但是这种砸钱引大牌的做法能否帮助振兴中国足球呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_ana_fifa_new_president_election_impact" target="bbc-mirror">新闻点评：FIFA选举为什么值得中国人关注？</a>
-</h2>
-<p>欧洲时间2月26日下午，国际足联（FIFA）将举行这个足球运动管理机构历史上其中一次最重要也最受全球关注的选举，决定谁将会顶替塞普·布拉特（Sepp Blatter），接手这个腐败丑闻缠身的机构。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
