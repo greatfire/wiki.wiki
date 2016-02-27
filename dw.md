@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3Yp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举初步结果 改革派占上风</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊朗议会选举部分计票结果显示，改革派占据多数议会席位。德黑兰省44%的选票计票结果显示，30个议会席位中，改革和温和派能拿到29个席位。强硬派拿到一个席位。</p>
+<p>
+伊朗专家委员会选中，两名改革派的支持率也明显高于强硬派。前总统拉夫桑贾尼（Ayatollah Akbar Hashemi Rafsandschani）和现总统鲁哈尼暂时领先。</p>
+<p>
+由什叶派高级神职人员组成的专家委员会享有宪法赋予的巨大权力，负责遴选最高精神领袖。由88名代表组成的该机构虽然不会直接参与政治话题，不过拉夫桑贾尼或者鲁哈尼的胜利意味着，伊朗极端保守派神职人员的影响力会大大减弱。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19079931/19079242" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19079242_404,00.jpg" alt="Iran Parlamentswahlen"></a>
+
+</div>
+<p>对许多观察人士来说，伊朗此次议会选举结果可以看到，温和派鲁哈尼的政策是否得到多数伊朗人的支持。本周六，这名伊朗总统对选民的投票积极性表示高兴："选民们如此积极，投票站延长开放直至深夜。"他还表示，选举是民主的基础，伊朗如果要与外界接近，民主是必不可少的。</p>
+<p>
+根据伊朗内政部发布的数据，全国约5500万登记选举选民中大约3300万投出选票，参选率约为60%。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I3TH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">从难民身上“淘金”？</a>
 </h2>
 <p>
@@ -70,7 +97,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3UH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的新角色</a>
 </h2>
@@ -953,50 +980,6 @@ rechts
 除来自美国方面的司法调查外，瑞士本国检察机构也在调查国际足联的非法案件，数名高官已为此锒铛入狱。布拉布也被国际足联上诉委员会勒令6年不准参与同足球有关的活动。布拉特被控，2011年向当时的欧洲足联主席普拉提尼提供了200万美元的"不忠实支配"。原本有望接替布拉特成为国际足联主席的普拉提尼也因此被禁止6年从事与足球有关的活动。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I2jH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举新议会</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊朗第十届伊斯兰议会选举周五（2月26日）开始举行。一早起，各投票站均已开门。选民们今天同时选举专家委员会。由什叶派高级神职人员组成的该机构享有宪法赋予的巨大权力，负责遴选国家最高领袖。</p>
-<p>
-此次投票结果被视为是对温和派总统鲁哈尼地位的重要测试。数月前，他的政府与国际社会达成并签署了关于伊朗核武器问题的协议。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076735/19076413" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19076413_404,00.jpg" alt="Iran Wahlen 2016 " title="选民等待投票（20162.26）"></a>
-<p>选民等待投票（20162.26）</p>
-</div>
-<p>伊朗有登记选举选民5500万。今天，选民们投票决定该国议会的290个议席的归属。支持鲁哈尼的候选人组成"希望名单"竞选联盟，致力于打破保守派迄今在立宪机构的统治地位，以实施国内改革。</p>
-<p>
-电视画面显示，现任最高领袖阿亚图拉·哈梅内伊周五早晨投了票。他呼吁所有伊朗人迅速投票，以"行使自己的责任及权利"。哈梅内伊通过国家媒体表示，每一个爱伊朗、爱这个伊斯兰共和国、爱伊朗的伟大和光荣的人都应投票。他称，要通过选举让敌人沮丧。他呼吁选民投出明智和清晰的一票。</p>
-<p>
-<b>大批反对派候选人被取消资格</b></p>
-<p>
-此次大选选战期为一星期，在此期间，鲁哈尼总统曾希望选民的视线能聚焦于他的政府在促进经济增长方面所出的努力。这一希望多少有点落空，由保守主义强硬派人士把持的宪法监护委员会取消了数以千计的改革派阵营候选人，引发激烈争议。改革派人士指控宪监会有意打击反对派；鲁哈尼总统公开要求宪监会至少部分修正原先的决定。</p>
-<p>
-共有4844人竞争新议会议席，其中女性约占10%。159名神职人员竞争第5届专家委员会的88个席位。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19076735/19076407" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19076407_404,00.jpg" alt="Iran Wahlen 2016 " title="女性选民投票（2016.2.26）"></a>
-<p>女性选民投票（2016.2.26）</p>
-</div> <p>
-投票站定于当地时间20时关闭，初步计票结果有望在24小时内出炉，至全部计票结束，可能需要3天时间。</p>
-<p>
-根据伊朗选举法，伊斯兰议会通过直接匿名投票选举，得票率25%以上的候选人成为议会议员，其余候选人则需在第二轮中角逐，议员任期4年。选举由内政部组织并宣布正式结果。<br></p>
-<p>
-专家委员会是专设机构，有权在紧急情况下从本机构选出国家最高领袖。现任领袖是哈梅内伊。专家委员会由掌握伊斯兰法律知识的神学家组成，现届委员会有88人，每届任期8年。第5届专家委员会有159名候选人。</p>
-<p>
-<em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
