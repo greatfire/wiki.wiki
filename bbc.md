@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160227_taiwan_228_chiang_statues" target="bbc-mirror">台湾：228前夕依旧尴尬的蒋介石铜像</a>
+</h2>
+<p>2·28前夕，台湾各地的蒋介石塑像再次成为损毁事件的对象。BBC中文网记者前去观察其中几座。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160227_uk_g20_brexit_warning" target="bbc-mirror">G20：英国脱欧将震荡全球经济</a>
 </h2>
 <p>G20国家财长在上海峰会闭幕前发布联合声明，警告英国不要脱离欧盟。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>艺界名人、列农遗孀大野洋子因“类似感冒症状”送入纽约某医院治疗。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160227_shanghai_g20_tools_growth" target="bbc-mirror">G20公报草案：承诺用政策工具应对疲软经济</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_taiwan_ma_visit" target="bbc-mirror">台湾总统马英九将于卸任前再访中美洲</a>
 </h2>
 <p>台湾总统马英九，将于3月13日起出访南美洲，展开“久安项目”，预计于19日回国，途中将在美国西岸过境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_china_football" target="bbc-mirror">视频：中国会成为新的足球超级强国吗？</a>
-</h2>
-<p>中国在足球上的投资也是今非昔比，中国有可能成为新兴的足球大国吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
