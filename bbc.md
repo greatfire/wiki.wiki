@@ -51,7 +51,7 @@
 </h2>
 <p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_tw_dpp_wangyi" target="bbc-mirror">民进党回应王毅“宪法推动两岸和平说”</a>
 </h2>
