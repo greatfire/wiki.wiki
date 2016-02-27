@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_china_church_us_condemn" target="bbc-mirror">美国谴责中国强迫张凯电视“认罪”</a>
+</h2>
+<p>美国政府表示，强迫公民在电视上“认罪”既违反法制原则，也有悖于中国自己的宪法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160227_entertainment_yoko_ono_hospital" target="bbc-mirror">披头士列农遗孀大野洋子纽约住院</a>
 </h2>
 <p>艺界名人、列农遗孀大野洋子因“类似感冒症状”送入纽约某医院治疗。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>正在上海召开的20国集团财长及央行行长会议公报草案说，仅靠货币政策调整并不能带来经济的平衡增长，各方同意运用所有政策工具，提振疲软的经济增长。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_ana_china_suspend_drug_regulation_rule" target="bbc-mirror">特写：中国药监“创新”为何紧急刹车</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_hujun_controversy" target="bbc-mirror">中国演员印度旅行引争议 出面回复“反分裂”</a>
 </h2>
 <p>中国演员胡军表示只是去印度旅行时参加新年祈福法会，并不知道法会中还有西藏流亡政府人物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_vietnam_china_9_dash_restaurant" target="bbc-mirror">中资餐馆越南“躺枪” 18被轰暗喻“九段线”</a>
-</h2>
-<p>越中关系因南海争端变得日益紧张微妙，中资在越南遭遇“地雷”的事件也时有发生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

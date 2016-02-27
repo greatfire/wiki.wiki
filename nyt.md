@@ -62,19 +62,19 @@
 </h2>
 <p>随着中国、俄罗斯的经济放缓，2016年的艺术品市场充满了不确定性。佳士得和苏富比在2015年的业绩都比2014年有所下降。艺术品是否还是明智的投资对象？                Facundo Arrizabalaga/European Pressphoto Agency                2016年1月28日，在伦敦苏富比拍卖行的媒体预览活动上，工作人员抬着西班牙艺术家毕加索的画作《Tête de Femme》供摄影师拍照。                                    2016 Estate of Pablo Picasso/Artists Rig...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160226/c26chinatorture/" target="nyt-mirror">报道称中国前高官受审时喊冤，称遭刑讯逼供</a>
 </h2>
 <p>被控受贿的中国能源局前副局长许永胜本周出庭受审。据中国媒体报道，他在庭上翻供，并称自己在接受调查时受到刑讯逼供。他的此番指控再次引发对习式反腐的质疑。                Pool photo by Kota Endo                2013年，时任英国财政部商务大臣的保罗·戴顿（左二）与当时的中国国家能源局副局长许永盛在北京的一场签约仪式上握手。                香港——据一家中国新闻媒体报道，被指控收受几百万元贿赂的一名原中国高级能源官员本周说，他受了刑讯逼供所以才做了有罪供述。这位前官员叫许永盛，2014年，他被免去了国家能源局副局长的官职，本周，...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160203/t03bullfight/" target="nyt-mirror">“斗牛之神”何塞：用玩命战胜死亡</a>
 </h2>
 <p>托马斯的斗牛表演就像是野性的芭蕾，融合了优雅、无畏、时机选择和献祭的元素。多年来他被视为斗牛运动的救世主，凭借勇敢和技艺激发观众的热情，但他也会经历低谷。                Adriana Zehbrauskas for The New York Times                2016年1月31日，西班牙的传奇斗牛士何塞                                    Adriana Zehbrauskas for The New York Times                    墨西哥城，一张宣传周日斗牛赛的纪念海报。最近几年，这种演出...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04zhang/" target="nyt-mirror">怀旧与超现实，张小涛的现代中国</a>
 </h2>
