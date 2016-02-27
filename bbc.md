@@ -21,7 +21,7 @@
 </h2>
 <p>叙利亚冲突各方达成的一项具有历史意义的临时停火协议开始生效。如果此次停火能够持续，这将是叙利亚自五年前爆发内战以来由美俄等大国促成的首次临时停火。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_bolivia_china_corruption" target="bbc-mirror">玻利维亚中资企业涉贪 总统前女友被捕</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>北京铁路运输法院对马航MH370一失事旅客的两位家属诉马航航空运输人身损害责任纠纷一案，依法予以登记立案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_church_trial" target="bbc-mirror">浙江教案：包国华、刑文香牧师夫妻遭重判</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>日本最新数据显示，该国的人口在过去五年中减少了将近100万人。 这是自从1920年日本展开该统计以来首次出现人口减少。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_china_cambodia_navy" target="bbc-mirror">中国或援柬埔寨战舰　打造东盟“准盟友”</a>
 </h2>
