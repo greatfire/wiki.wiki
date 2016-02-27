@@ -122,7 +122,7 @@
 </h2>
 <p>张小涛成长于文革时代，经历过残酷的高考。他的动画作品追忆了时代的狂热和黯淡，同时探索了中国匆忙的现代化之路，展示追求财富与成功的压力如何冲击着人们的内心。                Sim Chi Yin for The New York Times                “残酷的高考和我父亲那一代的狂热信仰有多相似？”                                    Sim Chi Yin for The New York Times                    中国艺术家张小涛在自己位于北京的工作室里。他原先是个画家，现在专注于数字动画影片制作。...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160226/c26globalecon/" target="nyt-mirror">G20上海峰会能给世界经济开出什么药方</a>
 </h2>
