@@ -39,7 +39,7 @@
 </h2>
 <p>连锁药店联名状告国家监管部门，还召开新闻发布会呼吁社会关注，民意鼎沸——这到底是监管创新还是借“互联网+”的大旗谋求监管套利？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_election_2016_christie_trump" target="bbc-mirror">美国大选：克里斯蒂宣布支持特朗普竞选总统</a>
 </h2>
