@@ -39,7 +39,7 @@
 </h2>
 <p>正在上海召开的20国集团财长及央行行长会议公报草案说，仅靠货币政策调整并不能带来经济的平衡增长，各方同意运用所有政策工具，提振疲软的经济增长。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_ana_china_suspend_drug_regulation_rule" target="bbc-mirror">特写：中国药监“创新”为何紧急刹车</a>
 </h2>
