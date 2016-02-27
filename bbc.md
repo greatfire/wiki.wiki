@@ -51,7 +51,7 @@
 </h2>
 <p>艺界名人、列农遗孀大野洋子因“类似感冒症状”送入纽约某医院治疗。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160227_shanghai_g20_tools_growth" target="bbc-mirror">G20公报草案：承诺用政策工具应对疲软经济</a>
 </h2>
