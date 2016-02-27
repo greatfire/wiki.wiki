@@ -33,7 +33,7 @@
 </h2>
 <p>2·28前夕，台湾各地的蒋介石塑像再次成为损毁事件的对象。BBC中文网记者前去观察其中几座。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160227_uk_g20_brexit_warning" target="bbc-mirror">G20：英国脱欧将震荡全球经济</a>
 </h2>
