@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_south_carolina_primary" target="bbc-mirror">美国大选：民主党在南卡州举行初选</a>
+</h2>
+<p>美国民主党总统竞选人希拉里和桑德斯在南卡罗来纳州的初选中面对面竞争。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_macau_corruption" target="bbc-mirror">澳门检察院前领导遭廉政公署刑事调查</a>
 </h2>
 <p>澳门廉政公署发布消息说，去年接获举报，正就涉及检察院前领导及主管人员的案件展开刑事调查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_japan_population" target="bbc-mirror">日本人口1920年来首次五年减少近百万</a>
 </h2>
 <p>日本最新数据显示，该国的人口在过去五年中减少了将近100万人。 这是自从1920年日本展开该统计以来首次出现人口减少。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_china_cambodia_navy" target="bbc-mirror">中国或援柬埔寨战舰　打造东盟“准盟友”</a>
-</h2>
-<p>金边消息称，在柬埔寨访问的中国海军编队正与东道主商讨中方援助二艘军舰的可能性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
