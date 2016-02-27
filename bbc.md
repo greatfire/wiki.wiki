@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_iran_election_early_results" target="bbc-mirror">伊朗选举：初步结果显示改革派获胜</a>
+</h2>
+<p>伊朗周五（2月26日）选举的初步结果显示，包括总统鲁哈尼在内的改革派得票数领先于保守派。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160227_taiwan_228_chiang_statues" target="bbc-mirror">台湾：228前夕依旧尴尬的蒋介石铜像</a>
 </h2>
 <p>2·28前夕，台湾各地的蒋介石塑像再次成为损毁事件的对象。BBC中文网记者前去观察其中几座。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>正在上海召开的20国集团财长及央行行长会议公报草案说，仅靠货币政策调整并不能带来经济的平衡增长，各方同意运用所有政策工具，提振疲软的经济增长。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_ana_china_suspend_drug_regulation_rule" target="bbc-mirror">特写：中国药监“创新”为何紧急刹车</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_iran_election" target="bbc-mirror">伊朗议会选举投票开始 结果或影响明年大选</a>
 </h2>
 <p>伊朗2月26日举行议会选举，数百万选民开始投票。这是自从世界强国与该国就核项目与解除制裁达成协议之后的首次选举。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_taiwan_ma_visit" target="bbc-mirror">台湾总统马英九将于卸任前再访中美洲</a>
-</h2>
-<p>台湾总统马英九，将于3月13日起出访南美洲，展开“久安项目”，预计于19日回国，途中将在美国西岸过境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
