@@ -21,7 +21,7 @@
 </h2>
 <p>北京铁路运输法院对马航MH370一失事旅客的两位家属诉马航航空运输人身损害责任纠纷一案，依法予以登记立案。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_church_trial" target="bbc-mirror">浙江教案：包国华、刑文香牧师夫妻遭重判</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统马英九，将于3月13日起出访南美洲，展开“久安项目”，预计于19日回国，途中将在美国西岸过境。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160226_vid_china_football" target="bbc-mirror">视频：中国会成为新的足球超级强国吗？</a>
 </h2>
