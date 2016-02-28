@@ -27,11 +27,17 @@
 </h2>
 <p>何超明生于澳门，从中国西南政法大学毕业，曾获得北京大学法律学院经济法博士学位，可谓“根正苗红”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160228_ryanair_stag_party_diversion" target="bbc-mirror">单身派对喝醉　英国男致瑞安航空转降被捕　</a>
 </h2>
 <p>六名参加单身派对的英国男子因酒醉闹事，导致所搭乘的瑞安航空转降德国柏林，随后被警方逮捕。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_china_judge_murder" target="bbc-mirror">中国北京女法官被枪杀“昌平法官”成敏感词</a>
+</h2>
+<p>北京警方证实一名女法官被枪杀，中国最高法院称是当事人谋害主审法官，“昌平法官”一词被微博屏蔽。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_bolivia_china_corruption" target="bbc-mirror">玻利维亚中资企业涉贪 总统前女友被捕</a>
 </h2>
 <p>一家最近取得玻利维亚政府合约的中资企业涉嫌贿赂，公司高层被玻利维亚司法当局逮捕调查。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_mh370_china_malaysia_law" target="bbc-mirror">马航370：乘客家属起诉索赔470万元</a>
-</h2>
-<p>北京铁路运输法院对马航MH370一失事旅客的两位家属诉马航航空运输人身损害责任纠纷一案，依法予以登记立案。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
