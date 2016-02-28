@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_president_ma" target="bbc-mirror">马英九出席任内最后一次228事件纪念仪式</a>
+</h2>
+<p>台湾总统马英九，出席任内最后一次228事件纪念仪式，会中他表示政府长期以来持续表示歉意，并推动真相公开。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_election_south_carolina" target="bbc-mirror">美国2016大选：希拉里南卡州大胜桑德斯</a>
 </h2>
 <p>希拉里·克林顿在南卡罗来纳州的美国民主党总统初选中大胜劲敌桑德斯，为“超级星期二”鼓足士气。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_profile_infantino" target="bbc-mirror">新闻人物：FIFA新主席因凡蒂诺</a>
 </h2>
 <p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_tw_dpp_wangyi" target="bbc-mirror">民进党回应王毅“宪法推动两岸和平说”</a>
-</h2>
-<p>针对中国外长王毅在美国演讲时希望台湾依照“自己的宪法”推动两岸关系和展，民进党强调“已经说得很清楚”。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
