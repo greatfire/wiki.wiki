@@ -332,7 +332,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hzt0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">矮个子能否当飞行员？</a>
 </h2>
@@ -366,7 +366,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3ZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涅姆佐夫周年祭 反对派大游行</a>
 </h2>
@@ -817,7 +817,7 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I1ZJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么仇外暴力多发生在德国东部？</a>
 </h2>
