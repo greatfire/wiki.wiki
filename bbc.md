@@ -33,7 +33,7 @@
 </h2>
 <p>伊朗周五（2月26日）选举的初步结果显示，包括总统鲁哈尼在内的改革派得票数领先于保守派。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160227_taiwan_228_chiang_statues" target="bbc-mirror">台湾：228前夕依旧尴尬的蒋介石铜像</a>
 </h2>
