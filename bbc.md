@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_passport_hongkong" target="bbc-mirror">台湾国护照贴纸发起人：无需去港澳硬碰硬</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统马英九，出席任内最后一次228事件纪念仪式，会中他表示政府长期以来持续表示歉意，并推动真相公开。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_election_south_carolina" target="bbc-mirror">美国2016大选：希拉里南卡州大胜桑德斯</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>位于台湾台北市的国民党中央党部广场在二二八和平纪念日凌晨遭人投掷汽油弹纵火，现场拾获数张文宣。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_hongkong_by_election" target="bbc-mirror">香港补选立法会议席“事涉泛民否决权”</a>
 </h2>
 <p>香港举行立法会新界东地方直选补选，这次选举关乎泛民主派能否在9月全面改选前维持其否决议案能力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_south_carolina_primary" target="bbc-mirror">美国大选：民主党在南卡州举行初选</a>
 </h2>
