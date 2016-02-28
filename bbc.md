@@ -27,13 +27,13 @@
 </h2>
 <p>位于台湾台北市的国民党中央党部广场在二二八和平纪念日凌晨遭人投掷汽油弹纵火，现场拾获数张文宣。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_hongkong_by_election" target="bbc-mirror">香港补选立法会议席“事涉泛民否决权”</a>
 </h2>
 <p>香港举行立法会新界东地方直选补选，这次选举关乎泛民主派能否在9月全面改选前维持其否决议案能力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_south_carolina_primary" target="bbc-mirror">美国大选：民主党在南卡州举行初选</a>
 </h2>
