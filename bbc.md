@@ -39,7 +39,7 @@
 </h2>
 <p>台湾总统马英九，出席任内最后一次228事件纪念仪式，会中他表示政府长期以来持续表示歉意，并推动真相公开。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_election_south_carolina" target="bbc-mirror">美国2016大选：希拉里南卡州大胜桑德斯</a>
 </h2>
