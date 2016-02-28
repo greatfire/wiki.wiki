@@ -51,7 +51,7 @@
 </h2>
 <p>由里昂纳多·迪卡普里奥主演的《神鬼猎人》（The Revenant）入围最佳影片、最佳导演和最佳男主角奖提名。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_passport_hongkong" target="bbc-mirror">台湾国护照贴纸发起人：无需去港澳硬碰硬</a>
 </h2>
