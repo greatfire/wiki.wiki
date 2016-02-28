@@ -69,7 +69,7 @@
 </h2>
 <p>台湾的二二八事件到今年已经69年，从1995年政府开始正式纪念与赔偿也过了20年，但伤口却没有愈合。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_macau_corruption" target="bbc-mirror">澳门前检察长何超明涉贪 被刑事调查</a>
 </h2>
