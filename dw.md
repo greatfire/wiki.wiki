@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3lu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民滞留希腊 继续北上暂无望</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）由于巴尔干地区国家纷纷关闭边境拒绝难民申请者通行，希腊政府预计，即将到来的三月份里因此在希腊所属的岛屿上积压的难民数量可达5万到7万。希腊移民部副部长穆萨拉斯（Ioannis Mouzalas）27日在接受媒体采访时作出上述表述。截至目前，从土耳其到希腊的中东、北非和阿富汗等国的难民中的大部分都只是经由希腊继续前往欧洲西北部国家。</p>
+<p>
+穆萨拉斯还表示，目前有2万2000难民和移民逗留在希腊，有6500人滞留在希腊和邻国马其顿的边境走廊伊多梅尼（Idomeni）。上周，马其顿政府宣布加强边境控制和收紧难民通行政策。周六（2月27日）当天，马其顿只允许300名难民入境通行。阿富汗难民申请人几乎全被禁止入境马其顿，因为来自阿富汗的难民申请者在奥地利、德国等地获得难民身份的可能性比较小。伊拉克、叙利亚难民申请人在希腊马其顿边境经过更严格的护照检查后限制人数入境马其顿。</p>
+<p>
+<b>到今夏有20万难民滞留希腊？</b></p>
+<p>
+希腊移民部副班长穆阿拉斯同时估计，马其顿关闭边境的决定以及北约在爱琴海域派遣打击蛇头的军舰巡逻的消息，可能会缓解从土耳其涌向希腊的难民潮，在人数上可减少7成。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19080742/19079776" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19079776_401,00.jpg" alt="Griechenland pakistanische Migranten Leben in Flüchtlingscamps in Athen" title="雅典难民接收所"></a>
+<p>雅典难民接收所</p>
+</div> <p>
+联合国难民署预计，截止今年夏季，将有20多万难民抵达并滞留在希腊。目前每天从土耳其到达希腊岛屿上的难民人数近3000。抵达希腊的难民也不仅逗留在岛屿上，而是已经转向内陆地区，在彼雷乌斯港口有3000难民逗留，希腊马其顿边境走廊伊多梅尼积压了7000多难民。希腊媒体报道说，对难民的接受和安置工作愈加困难，缺少必要的医药和食品物资。许多难民必须露天过夜，因为难民接收所人满为患。</p>
+<p>
+此间，天主教教宗方济各一世向国际社会发出呼吁，在欧洲难民危机问题上表现出团结精神，帮助难民潮涌向的几个主要国家。教宗周日（2月28日）弥撒后指出，"特别是希腊和其他几个国家做出了巨大贡献，现在关键的是所有国家一起合作。"这位天主教教宗还说，"那些躲避战乱和其他非人般境遇的难民的命运"，一直是他为之祷告的内容。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I3ku?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳门前检察长被调查 涉非法获利4400万</a>
 </h2>
 <p>
@@ -865,84 +894,6 @@ rechts
 专家委员会是专设机构，有权在紧急情况下从本机构选出国家最高领袖。现任领袖是哈梅内伊。专家委员会由掌握伊斯兰法律知识的神学家组成，现届委员会有88人，每届任期8年。第5届专家委员会有159名候选人。</p>
 <p>
 <em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em><i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3DF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅喊话蔡英文 强调“两岸同属一中”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，中国外长王毅在华盛顿访问时表示，台湾当选总统蔡英文必须尊重台湾宪法，也就是"大陆与台湾同属一个中国"，维持台海现状，推动两岸关系和平发展。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%91%E8%BF%9B%E5%85%9A%E6%8F%90%E5%BA%9F%E9%99%A4%E5%9B%BD%E7%88%B6%E9%81%97%E5%83%8F-%E8%93%9D%E8%90%A5%E6%89%B9%E6%90%9E%E6%97%8F%E7%BE%A4%E5%AF%B9%E7%AB%8B/a-19076811" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民进党提废除国父遗像 蓝营批搞族群对立</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾民进党立委日前提案废除国父孙中山遗像，引发朝野的激烈辩论。国民党批评民进党此举是搞族群对立及“去中国化”。有台湾网民搞笑表示，不如将“众国母们”的遗像都一并悬挂。 (26.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E5%9B%BD%E4%BC%9A%E5%BC%80%E8%AE%AE-%E6%80%BB%E7%BB%9F%E8%81%8C%E5%8A%A1%E4%BA%A4%E6%8E%A5%E6%9D%A1%E4%BE%8B%E6%9C%9D%E9%87%8E%E8%A7%92%E5%8A%9B/a-19062239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾新国会开议 《总统职务交接条例》朝野角力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾新国会本周五开议，席次此消彼长的蓝绿政党在法案攻防上首次过招，但民进党团未动用人数优势强渡关山，朝野之间的角力还算和谐收场。 (20.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%96%8A%E8%AF%9D%E8%94%A1%E8%8B%B1%E6%96%87%E7%9C%8B%E4%BD%A0%E6%80%8E%E4%B9%88%E9%80%89/a-18986114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《环球时报》喊话蔡英文：看你怎么选</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人民日报下属《环球时报》周一发表的一篇社评向蔡英文发出警告，如果蔡英文"与大陆分道扬镳，那就钻进了一条死胡同。"文章还称"和平与对立两条路，就看蔡英文作何选择了。" (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%8E%A5%E5%8F%97%E5%A4%9A%E6%95%B0%E5%85%9A%E7%BB%84%E9%98%81/a-18988749" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：蔡英文为何不接受“多数党组阁”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾政治学者张亚中认为，台湾下任总统蔡英文目前的当务之急是在新国会2月上任前向马英九提议新阁揆人选，否则内阁将陷入4个月空窗期，形同“僵尸内阁”。 (19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国始终将台湾视为自己的一个省份，并且从未承诺放弃武力统一。自从今年1月，民进党候选人蔡英文在总统选举中胜出之后，北京方面就已经多次"喊话"，警告蔡英文及其所在的民进党不要搞台独。</p>
-<p>
-蔡英文此前已经表示，将会与中国大陆维持和平关系，而中国国家媒体也已经对她愿意维持台海现状的表态进行了报道。</p>
-<p>
-本人曾经担任过国台办主任的王毅在华盛顿智库"战略与国际研究中心"（CSIS）演讲时指出，北京在意的并不是谁在掌握"中国台湾地区"的政治权力，而是掌握权力的这个人"如何处理两岸关系，能否继续维持两岸关系和平发展，能否继续承诺'两岸同属一个中国'这个重要的两岸关系发展的政治基础，这才是我们关心的核心的事情"。</p>
-<p>
-蔡英文预计将在5月份正式完成政权的交接。王毅表示，"希望、也期待到那时候，台湾新的执政者会以自己的方式，表明愿意继续推动两岸关系和平发展，愿意接受他们自己'宪法'所规定的'大陆、台湾同属一个中国'"。</p>
-<p>
-对于王毅的表态，民进党中央党部发言人阮昭雄表示，蔡英文的立场与之本就相符，那就是维持两岸现状。他还表示，希望与中国大陆以一种更为积极的方式进行交流沟通，以维持海峡两岸和平。</p>
-<p>
-王毅还表示，台湾民众"期待两岸继续和平发展，希望有更多大陆游客，希望有更多商机，希望有更加和平安宁的环境"。</p>
-<p>
-联合早报网进行相关报道时分析认为，这是大陆高级官员公开谈论两岸关系时，首度提及宪法，甚至罕见未提"九二共识"，被台湾媒体解读为"破天荒"的第一次。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19078593/19006469" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19006469_404,00.jpg" alt="China US Außenminister John Kerry mit Wang Yi" title="王毅在访美期间会见了国务卿克里"></a>
-<p>王毅在访美期间会见了国务卿克里</p>
-</div>
-<p>美国总统奥巴马的亚洲顾问科利腾布林克（Dan Kritenbrink）周五对王毅的表态置评时强调，华盛顿始终坚持"一个中国"立场，美国与台湾没有外交关系，但是其《与台湾关系法》（Taiwan Relations Act）要求必须保证台湾政权拥有在武力冲突的情况下实施自我防卫的能力。</p>
-<p>
-科利腾布林克重申了美国对于维持台海局势稳定的坚定决心，也表示希望中国大陆和台湾能够继续往这个方向努力。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
