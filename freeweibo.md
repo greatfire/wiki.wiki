@@ -42,7 +42,7 @@
 </h2>
 <p>SPAM @任志强 已经被销号了，没有了！<br><img src="http://ww2.sinaimg.cn/large/74e335a5gw1f1f3e2xw4aj20fh0m8dia.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947480057669513" target="freeweibo-mirror">关键时候，一大波公知挺胡总了。胡总别删//@北村:嗯。 //…</a>
 </h2>
