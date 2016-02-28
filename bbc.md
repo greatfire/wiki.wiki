@@ -21,7 +21,7 @@
 </h2>
 <p>伊拉克官员说，爆炸发生在巴格达东部一处繁忙市场，至少31人丧命，50人受伤。所谓的“伊斯兰国”表示对攻击事件负责。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_iran_tehran_reformist_win" target="bbc-mirror">伊朗选举：改革派赢取德黑兰全部30席</a>
 </h2>
