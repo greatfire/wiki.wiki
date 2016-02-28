@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_renzhiqiang_weibo" target="bbc-mirror">中国网信办指责任志强微博“影响恶劣”</a>
+</h2>
+<p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_passport_hongkong" target="bbc-mirror">台湾国护照贴纸发起人：无需去港澳硬碰硬</a>
+</h2>
+<p>发起在台湾护照上贴“台湾国”贴纸的“老丹”告诉BBC中文网为何呼吁“战友们暂时不要贴台湾国贴纸前往港澳”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_china_south_korea" target="bbc-mirror">中国特使访问韩国 商讨对朝制裁后局势</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周日与韩国官员会谈，双方就朝核与导弹挑衅以及联合国安理会的对朝制裁之后韩半岛的局势进行了磋商。</p>
@@ -124,18 +136,6 @@
 <p>连锁药店联名状告国家监管部门，还召开新闻发布会呼吁社会关注，民意鼎沸——这到底是监管创新还是借“互联网+”的大旗谋求监管套利？</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_election_2016_christie_trump" target="bbc-mirror">美国大选：克里斯蒂宣布支持特朗普竞选总统</a>
-</h2>
-<p>美国新泽西州州长、前共和党总统参选人克里斯蒂宣布，他将支持共和党总统参选人特朗普竞选美国总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_syria_conflict_temporary_truce" target="bbc-mirror">叙利亚冲突：临时停火协议生效</a>
-</h2>
-<p>叙利亚冲突各方达成的一项具有历史意义的临时停火协议开始生效。如果此次停火能够持续，这将是叙利亚自五年前爆发内战以来由美俄等大国促成的首次临时停火。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
