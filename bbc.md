@@ -33,13 +33,13 @@
 </h2>
 <p>澳门廉政公署发布消息说，去年接获举报，正就涉及检察院前领导及主管人员的案件展开刑事调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_iran_election_early_results" target="bbc-mirror">伊朗选举：初步结果显示改革派获胜</a>
 </h2>
 <p>伊朗周五（2月26日）选举的初步结果显示，包括总统鲁哈尼在内的改革派得票数领先于保守派。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160227_taiwan_228_chiang_statues" target="bbc-mirror">台湾：228前夕依旧尴尬的蒋介石铜像</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_liuyuan" target="bbc-mirror">刘源宣誓出任中国全国人大财经委副主任</a>
 </h2>
