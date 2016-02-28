@@ -117,7 +117,7 @@
 </h2>
 <p>中国浙江金华巿城关教会10多名教牧人员，被指涉嫌侵吞信徒奉献款等罪，牧师包国华获刑14年，妻子刑文香牧师被判12年。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_outlook_us_supertuesday" target="bbc-mirror">国际纵横：美国大选的“超级星期二”</a>
 </h2>
