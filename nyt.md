@@ -62,7 +62,7 @@
 </h2>
 <p>苹果与政府的信息争夺战进一步升级。知情人士及安全专家称，苹果公司正在研发新的安全手段，以给执法部门设置技术难题，令政府无法强行进入一部加锁的iPhone。                Jewel Samad/Agence France-Presse — Getty Images                周二，一场示威活动于纽约第五大道的苹果店外举行，警方在现场待命。                                    Drew Angerer for The New York Times                    联邦调查局(FBI)局长小詹姆斯·B·科米...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04taiwan/" target="nyt-mirror">来自台湾白色恐怖时期的百封家书</a>
 </h2>
