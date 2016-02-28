@@ -111,7 +111,7 @@ rechts
 <em>李莉娜是柏林Adelphi研究院的气候与环境问题分析专家。在过去的8年中，她就职于多家中国和德国的非政府组织。</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0S2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">坐还是蹲，难民眼中的欧洲马桶之谜</a>
 </h2>
