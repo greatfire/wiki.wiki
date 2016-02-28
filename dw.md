@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3e6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里·克林顿赢得南卡州初选</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国前国务卿希拉里·克林顿在南卡州的民主党初选中取得显著胜利。对几乎全部选票的统计结果显示，这位前"第一夫人"赢得73.5%的支持，竞争对手桑德斯（Bernie Sanders）仅获得26%。希拉里·克林顿在南卡州首府哥伦比亚的胜选演说中表示："现在让我们把胜利带到全国各地。"</p>
+<p>
+来自弗蒙特的参议员桑德斯自称为民主社会主义者。他向希拉里·克林顿获胜表示祝贺。在民主党内的竞争中，希拉里·克林顿起初便拥有明显优势。桑德斯在推特上信心满满地表示，角逐才刚刚开始。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">I am very proud of the campaign we ran and grateful for our grassroots supporters. This campaign is just beginning. <a href="https://t.co/bhhL8fXzRq">pic.twitter.com/bhhL8fXzRq</a></p>— Bernie Sanders (@BernieSanders) <a href="https://twitter.com/BernieSanders/status/703736935085428736">2016年2月28日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+位于美国东南部的南卡州许多民主党选民是非洲裔美国人。看来，他们对希拉里给予了明显更大的支持。据初步分析，较年长的非洲裔民主党选民几乎100%投票给了希拉里。</p>
+<p>
+这是继爱荷华、内华达州之后，希拉里取得的第三个初选胜利。迄今为止，桑德斯仅在新罕布什尔州获胜。下周"超级星期二"将有11个联邦州举行民主党初选。11月8日将举行总统大选。现任总统奥巴马在连任后已无法再参选。</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I2xZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：空气污染加速中国认可巴黎气候协议</a>
 </h2>
 <p>
@@ -266,6 +289,35 @@ rechts
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I3Yp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举：改革派大胜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日（2月28日）公布的伊朗议会选举计票结果显示，改革派占据多数议会席位。德黑兰选区选票计票结果显示，改革派和温和派获得全部30个议会席位。</p>
+<p>
+截至目前，伊朗议会290个席位中德黑兰选区的席位属于保守派。此次选举中力挺温和派总统鲁哈尼的“希望名单”改革派阵营得以顽胜，也证明鲁哈尼总统的改革政策获得支持。</p>
+<p>
+伊朗专家委员会选中，两名改革派的支持率也明显高于强硬派。前总统拉夫桑贾尼（Ayatollah Akbar Hashemi Rafsandschani）和现总统鲁哈尼暂时领先。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19079931/19079240" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19079240_401,00.jpg" alt="Hassan Rouhani Iran Parlamentswahlen" title="改革派总统鲁哈尼"></a>
+<p>改革派总统鲁哈尼</p>
+</div> <p>
+由什叶派高级神职人员组成的专家委员会享有宪法赋予的巨大权力，负责遴选最高精神领袖。由88名代表组成的该机构虽然不会直接参与政治话题，不过拉夫桑贾尼或者鲁哈尼的胜利意味着，伊朗极端保守派神职人员的影响力会大大减弱。</p>
+<p>
+对许多观察人士来说，伊朗此次议会选举结果可以看到，温和派鲁哈尼的政策是否得到多数伊朗人的支持。本周六，这名伊朗总统对选民的投票积极性表示高兴："选民们如此积极，投票站延长开放直至深夜。"他还表示，选举是民主的基础，伊朗如果要与外界接近，民主是必不可少的。</p>
+<p>
+根据伊朗内政部发布的数据，全国约5500万登记选举选民中大约3300万投出选票，参选率约为60%。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
@@ -930,154 +982,6 @@ rechts
 作为纳格尔斯曼的伯乐和导师，多特蒙德主帅图赫尔对他的勤奋给于肯定，并认为他可以胜任这一职位。也有媒体认为，能否挽救这支面临降级危险的球队将会是这位新任主帅的巨大挑战。纳格尔斯曼自己则表示："我并没有感到惶恐，我很高兴可以和这支球队合作，并以我的方式来激发它新的活力。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I31E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宗教案维权律师电视认罪 愿“彻底与境外决裂”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）去年温州地区的部分基督徒举行了抗议政府强行拆除教堂建筑上十字架的行为。之后参与抗议的一组信徒被中国司法部门指控经济犯罪。律师张凯承担了为这些教徒开展法律辩护的工作。</p>
-<p>
-在本周四（2月25日）晚间温州电视台的新闻节目中，张凯表示代理相关案件的目的"一方面是想赚点钱，一方面也想积攒点名气。"张凯在节目播出的录像中表示："我知道有些是违章建筑，确实是应该被拆除掉的"。视频在这时被剪切，然后播出了张凯的另一段口述记录。他表示："他们找到了我，我就跟他们说政府这么做是不合法的，不是为了拆除违章建筑，而是要打压教会。我也跟他们说要联合起来，共同维权"。两端表述连在一起，造成了张凯明知诉求违法，却仍煽动群众维权的印象。</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/3Svf88VoVTE?wmode=transparent" frameborder="0" allowfullscreen></iframe></div>
-<p>温州电视台在新闻节目中援引未注明来源的"统计数据"报道称，温州市整改拆除的"基督教违建"在所有违建中占0.05%。拆除违建"依法而行，一视同仁，面向所有违章建筑。张凯对此也心知肚明，但是他却对找上门来的信教民众往政府打压教会上引。拱火误导的背后，张凯有着自己的小算盘。"</p>
-<p>
-随后，张凯在新闻视频中表示，当地教堂付给了他5000到30000块钱不等的顾问费。将近有100个教堂聘请他做法律顾问，这样他收了"200多万"的律师顾问费。</p>
-<p>
-<b>"境外势力为其撑腰"</b></p>
-<p>
-温州官方的新闻报道称，张凯一面收着顾问费，一面组织街头"十字架运动"，并有"境外势力"为其"撑腰"。报道还播出了据称是张凯助手的口供录像。其助手称，"张凯甚至会不顾及当事人的利益，利用当事人去达到自己非法的目的"。这位助手还表示： "张凯经常联合境外媒体，来炒作他代理的教案，扩大影响。"</p>
-<p>
-报道展示了张凯接受"境外组织"资金援助的多种"证据"。其中包括来自美国组织"对华援助协会"和其主席傅希秋牧师的多笔汇款。张凯在中国官方播出的认罪视频中表示："境外组织对华援助协会表面上是推动中国的宗教自由。实际上是将中国的宗教问题政治化。通过宗教问题攻击批评中国政府以及中国的人权。并利用我们炒作教案，发动信徒对抗政府。企图改变中国的政治制度。"</p>
-<p>
-张凯所说的对华援助协会创建于2002年，自称是一家非盈利性的基督教人权机构，总部设在美国的德克萨斯州。创建者和现任会长是傅希秋牧师。该协会在其官方主页上表示，傅希秋牧师早年曾因参加1989年天安门学生运动而遭受逼迫。于1996年因在北京从事大学生家庭教会的带领工作而被捕入狱2个月，后逃亡美国；并于2002年创办"对华援助协会"。据称，该协会的使命是"唤起世界范围内对教会和基督徒在中国遭受逼迫的关注和帮助，推动中国的宗教自由、人权和法治的发展。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%9F%BA%E7%9D%A3%E6%95%99%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%8C%96/a-18943437" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：基督教的“中国化”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六（12月26日），德国《法兰克福汇报》聚焦中国基督教，称基督教在中国广泛传播，速度之快令当局担忧。“明镜在线”则报道了前广州市委书记严重贪污受贿一事。
-(26.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%99%E6%B1%9F%E7%BB%A7%E7%BB%AD%E6%8B%86%E5%8D%81%E5%AD%97%E6%9E%B6-%E6%95%99%E5%BE%92%E6%AD%BB%E5%AE%88%E5%B1%8B%E9%A1%B6/a-18632737" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">浙江继续拆十字架 教徒死守屋顶</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年起，浙江省政府开始强拆教堂建筑上的十字架。近日，湖州一群基督教徒死守在教堂屋顶上一个月，力图阻止政府行动。 (06.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B8%A9%E5%B7%9E%E4%B8%BB%E6%95%99%E5%91%BC%E5%90%81%E6%8A%B5%E5%88%B6%E5%BC%BA%E6%8B%86%E5%8D%81%E5%AD%97%E6%9E%B6/a-18617113" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">温州主教呼吁抵制强拆十字架</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>针对尤其是浙江温州地区政府工作人员强行拆除天主教堂建筑上十字架的做法，该地区的教徒采取多种行动予以抗议。温州地区主教对外呼吁，要求政府尊重信仰自由，查处强拆行为。 (29.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%98%E6%96%B9%E6%95%99%E5%A0%82%E8%A7%84%E8%8C%83%E5%8D%81%E5%AD%97%E6%9E%B6%E6%91%86%E8%AE%BE%E4%B8%8D%E5%88%A9%E4%BA%8E%E7%A4%BE%E4%BC%9A%E7%A8%B3%E5%AE%9A/a-18451458" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">官方教堂：规范十字架摆设不利于社会稳定</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一间官方认可的基督教堂罕见地批评了近日公布的《浙江设宗教建筑规范》草案。目前该教堂的官网已无法登陆。与此同时，大规模强拆十字架的行动仍在继续。 (15.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>张凯最后在新闻报道的视频中反悔认错，表示："我非常后悔做了这些事情，感到非常的懊悔。这些事情违反了中国的法律，违反了律师的职业操守，扰乱了社会秩序，危害了国家安全，也对家庭造成了负面影响。我对不起父母及妻子儿女。"张凯表示，愿意 "彻底与境外决裂"，并告诫中国其他"所谓的维权律师，不要与境外勾联，不要拿境外的钱，不要从事损害国家安全和利益的行为。"</p>
-<p>
-<b>"北韩"和"伊斯兰国"式的媒体游街电视认罪</b></p>
-<p>
-对此，对华援助协会主席傅希秋表示："张凯弟兄看起来必定经历了外人难以承受的苦难和压力，才在被迫之下被'北韩'和'伊斯兰国'式的媒体游街电视认罪。"他为张凯"受到的折磨难过和伤感"，并指出"好几处镜头能够明显看出是在剥夺他多日睡眠后录制的 "。</p>
-<p>
-傅希秋透露，虽然张凯"痛苦地念出当局准备好的谴责对华援助协会的稿子，但是丑恶之人并不知道我们弟兄早就为此事先有约定了，只要弟兄能够自由。我为张凯弟兄永远自豪。"对华援助协会将一如既往地关注和推进中国大陆的宗教自由和法治进步。</p>
-<p>
-据温州官方媒体报道，温州公安机关已经表示，鉴于张凯对自己"涉嫌违法犯罪的事实供认不讳，态度较好。将考虑提请对他依法变更强制措施。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I2u5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当金正日保镖11载</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）从1970年代末至1980年代末，李永国（Lee Young Guk）是后来成为朝鲜领导人的金正日的贴身卫士之一。他的故事是从一个制度的小轮子变成该制度批评者的一名男人的故事。</p>
-<p>
-李永国目前生活在韩国首都首尔。他前往各地，讲述自己的故事，就像本周二（2月23日）在日内瓦这样。现年54岁的李永国参加了本年度国际人权峰会，在会上发言，向峰会发出清晰的呼吁。他的目标是，提醒世界关注朝鲜国内的严重侵犯人权现象、将现在的领导人金正恩送上国际刑事法院。金正恩是他曾以自己的生命保护过的那个人-金正日的儿子。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19077405/16729447" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16729447_404,00.jpg" alt="Nordkorea Konflikt Südkorea Pjöngjang Propagandafoto"></a>
-
-</div>
-<p>被选入金正日贴身保镖圈时，他还是学生。当时，所有学校均实施了一项大规模挑选程序，为国家奠基人金日成之子金正日选出贴身保镖。所有候选人都需通过严格、全面的体检，体能和性格都同样重要。李永国在日内瓦的会议上告诉说，最重要的则是家庭背景，要调查清楚，家庭成员及亲戚中是否有政治犯，或有人出逃韩国。</p>
-<p>
-与金正日寒暄</p>
-<p>
-李永国全部合格。一年后，决定下来了：他已被选中。他陈诉说，此后，他和其他被选中的人一起，都要接受专为这一职业进行的准备训练，以及洗脑程序。他说，他们被告知，金正日是神一样的人；他想象，金正日必然高大魁伟，但，当他第一次见到金正日时，得到的却是完全不同的印象。金正日当时不到40岁，精力充沛，不拘小节。他说，金正日"讲话粗鲁，根本不是我期待中的那样一个人"。</p>
-<p>
-金正日时不时会同他和其他保镖打招呼，寒暄一番。李永国回忆道，金正日同他们交谈，有时会问某人冷不冷；保镖们相互竞争，希望得到这位被保护人的"好感"。他指出，就朝鲜情况而言，作为国家领导人的卫士，他们的生活要好很多，供应有保障，不像民众中的大多数人那样吃不饱饭。</p>
-<p>
-另一副嘴脸</p>
-<p>
-然而，不论保镖们享有何种优惠待遇，他们也始终生活在恐惧中。他们随时担心会不会犯错，从而招致飞来横祸。因为，即使是鸡毛蒜皮的小差错也有可能带来严重后果，并殃及全家。李永国表示，金正日是一个情绪性人物，非常残忍，毫无怜悯之心，如果有人在他身后谈论或讥笑他，他便会让当事人在一夜之间消失，即使是亲信也不例外。当然，李永国的这一陈诉尚无法证实。他在讲话时目光总是向下，不看对方的眼睛。他讲话时，他的手总是一刻不停地动换。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19077405/19044335" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19044335_404,00.jpg" alt="Deutschland Kern Innovations Tourismus Nordkorea" title="金日成、金正日父子画像"></a>
-<p>金日成、金正日父子画像</p>
-</div> <p>
-良心问题</p>
-<p>
-1988年，他的保镖生涯戛然而止。他不得不离队，原因并非是他不称职，而是因为他的表兄弟得到了金正日贴身司机这一职位。当局禁止两名家庭成员同时是金正日的贴身服务人。这样，李永国10多年来首次离开平壤，离开那个权力家族的黑暗圈子，离开他曾在其中度过了10年以上的"金笼"。在此期间，他不允许与家人有任何联系。</p>
-<p>
-李永国说，离开平壤后，他看到了国内实情，对举国穷困状况惊讶无比。他看到，当保镖的这些年里，外边没有任何变化，人们像以前一样穷愁潦倒，甚至饿死。他心里首次出现了对当局的怀疑。他以沉重的语调说，在媒体和官方机构对外一再宣传金正日如何因民众挨饿而流泪，实际上，金正日生活奢靡，挥霍无度。</p>
-<p>
-从保镖到政治犯</p>
-<p>
-离开金正恩的卫队后，李永国在政府机构中得到一个低级职位。他利用此前的经历，设法离境。由于曾当过金日成之子的贴身卫士，他仍享有某些优惠待遇。1994年，他得到去中国的签证，计划从那里逃亡韩国。</p>
-<p>
-但是，计划落了空。他说，他被人告了密，告密人曾许诺帮助他，最后却向当局出卖了他。他被押回朝鲜，送入被称为"第15营"（Camp 15）的耀德（Yodok）劳改营。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19077405/19032018" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19032018_404,00.jpg" alt="Kim Jong Un" title="金正日之子金正恩（2016.2.7）"></a>
-<p>金正日之子金正恩（2016.2.7）</p>
-</div>
-<p>他说，劳改营里，囚犯们被当成动物，甚至还不如动物。他说，他曾不得不吃老鼠和蛇，以不致饿死。每两星期就会有成排的囚犯被拉出去枪决，而所有其他囚犯都必须到场，有时，距离被枪决的人不到10米。</p>
-<p>
-他在劳改营里共呆了4年零7个月。然后，他被释放。他说，他根本没有考虑再一次逃跑，因为，在劳改营里的经历让他不寒而栗。</p>
-<p>
-事情的进展到底还是有所不同。他告诉说，他的住房、他的一举一动都受到监听。有一天，安全人员试图逮捕他。不过，他没有说明是为什么。他说，虽然他被戴上了手铐，但仍成功逃离，越过边界，逃入中国。</p>
-<p>
-生活新篇</p>
-<p>
-自2000年5月起，李永国生活在韩国。将他同家乡分隔开的只是数十公里。直到今天他都害怕朝鲜政府，即使是在日内瓦的人权峰会期间他也担心，自己是否受到跟踪和监视。但他表示，他不会屈服。</p>
-<p>
-因此，他要讲话；或许，也是为了借此清理自己的过去。他只是不愿谈一个话题：他在朝鲜的家人。在这个话题上，他还有着太大的恐惧。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
