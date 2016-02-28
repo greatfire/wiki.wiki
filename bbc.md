@@ -33,7 +33,7 @@
 </h2>
 <p>澳门廉政公署发布消息说，去年接获举报，正就涉及检察院前领导及主管人员的案件展开刑事调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_iran_election_early_results" target="bbc-mirror">伊朗选举：初步结果显示改革派获胜</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_tw_dpp_wangyi" target="bbc-mirror">民进党回应王毅“宪法推动两岸和平说”</a>
 </h2>
