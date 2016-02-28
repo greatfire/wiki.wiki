@@ -21,7 +21,7 @@
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周日与韩国官员会谈，双方就朝核与导弹挑衅以及联合国安理会的对朝制裁之后韩半岛的局势进行了磋商。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ana_228_healing" target="bbc-mirror">二二八：两边都说不能忘记但是距离很远</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>北京警方证实一名女法官被枪杀，中国最高法院称是当事人谋害主审法官，“昌平法官”一词被微博屏蔽。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_president_ma" target="bbc-mirror">马英九出席任内最后一次228事件纪念仪式</a>
 </h2>
