@@ -21,7 +21,7 @@
 </h2>
 <p>改革派总统鲁哈尼及其盟友囊括德黑兰在议会的全部席位。分析人士称此结果非常重要，因为首都议员通常决定议会的政治走向。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_renzhiqiang_weibo" target="bbc-mirror">中国网信办指责任志强微博“影响恶劣”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统马英九，出席任内最后一次228事件纪念仪式，会中他表示政府长期以来持续表示歉意，并推动真相公开。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_election_south_carolina" target="bbc-mirror">美国2016大选：希拉里南卡州大胜桑德斯</a>
 </h2>
