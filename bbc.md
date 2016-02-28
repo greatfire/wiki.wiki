@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ren_zhiqiang_background" target="bbc-mirror">新闻背景：雷人雷语任志强</a>
+</h2>
+<p>商界精英？敢言大炮？近日遭中国当局严厉封杀的任志强到底何许人也？又发表过哪些惊人言论呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228" target="bbc-mirror">专访：自由台湾党喷漆诉求“转型正义”</a>
 </h2>
 <p>台湾228周年之际发生不少激进行为，自由台湾党主席对BBC中文谈及他们的诉求。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_iran_election_early_results" target="bbc-mirror">伊朗选举：初步结果显示改革派获胜</a>
 </h2>
 <p>伊朗周五（2月26日）选举的初步结果显示，包括总统鲁哈尼在内的改革派得票数领先于保守派。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160227_taiwan_228_chiang_statues" target="bbc-mirror">台湾：228前夕依旧尴尬的蒋介石铜像</a>
-</h2>
-<p>2·28前夕，台湾各地的蒋介石塑像再次成为损毁事件的对象。BBC中文网记者前去观察其中几座。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
