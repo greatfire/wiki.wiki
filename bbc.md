@@ -21,7 +21,7 @@
 </h2>
 <p>现年28岁的金敦（Ashley Guindon）女士是在前往佛吉尼亚州伍德里奇处理一起家庭纠纷时遭遇不测的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ren_zhiqiang_background" target="bbc-mirror">新闻背景：雷人雷语任志强</a>
 </h2>
