@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_is_bagdad_bombing" target="bbc-mirror">IS自杀攻击巴格达市场 “至少31人丧生”</a>
+</h2>
+<p>伊拉克官员说，爆炸发生在巴格达东部一处繁忙市场，至少31人丧命，50人受伤。所谓的“伊斯兰国”表示对攻击事件负责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_iran_tehran_reformist_win" target="bbc-mirror">伊朗选举：改革派赢取德黑兰全部30席</a>
 </h2>
 <p>改革派总统鲁哈尼及其盟友囊括德黑兰在议会的全部席位。分析人士称此结果非常重要，因为首都议员通常决定议会的政治走向。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160228_oscar_preview" target="bbc-mirror">奥斯卡金像奖即将揭晓《神鬼猎人》大热</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>何超明生于澳门，从中国西南政法大学毕业，曾获得北京大学法律学院经济法博士学位，可谓“根正苗红”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160228_ryanair_stag_party_diversion" target="bbc-mirror">单身派对喝醉　英国男致瑞安航空转降被捕　</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_china_church_us_condemn" target="bbc-mirror">美国谴责中国强迫张凯电视“认罪”</a>
 </h2>
 <p>美国政府表示，强迫公民在电视上“认罪”既违反法制原则，也有悖于中国自己的宪法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160227_entertainment_yoko_ono_hospital" target="bbc-mirror">披头士列农遗孀大野洋子纽约住院</a>
-</h2>
-<p>艺界名人、列农遗孀大野洋子因“类似感冒症状”送入纽约某医院治疗。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
