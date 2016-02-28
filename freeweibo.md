@@ -24,7 +24,7 @@
 </h2>
 <p>//@红三叶:渭南身手。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947643741117609" target="freeweibo-mirror">SPAM 通缉令清单！</a>
 </h2>
