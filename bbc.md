@@ -21,7 +21,7 @@
 </h2>
 <p>台湾228周年之际发生不少激进行为，自由台湾党主席对BBC中文谈及他们的诉求。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_is_bagdad_bombing" target="bbc-mirror">IS自杀攻击巴格达市场 “至少31人丧生”</a>
 </h2>
