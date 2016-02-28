@@ -39,7 +39,7 @@
 </h2>
 <p>美国民主党总统竞选人希拉里和桑德斯在南卡罗来纳州的初选中面对面竞争。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_macau_corruption" target="bbc-mirror">澳门检察院前领导遭廉政公署刑事调查</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国民主共和两党竞争总统候选提名的参选人聚焦3月1日，这一天“超级星期二”或将是决定他们某些人成败的关键。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_profile_infantino" target="bbc-mirror">新闻人物：FIFA新主席因凡蒂诺</a>
 </h2>
