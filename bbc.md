@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_macau_corruption" target="bbc-mirror">澳门前检察长何超明涉贪 被刑事调查</a>
+</h2>
+<p>何超明生于澳门，从中国西南政法大学毕业，曾获得北京大学法律学院经济法博士学位，可谓“根正苗红”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160228_ryanair_stag_party_diversion" target="bbc-mirror">单身派对喝醉　英国男致瑞安航空转降被捕　</a>
 </h2>
 <p>六名参加单身派对的英国男子因酒醉闹事，导致所搭乘的瑞安航空转降德国柏林，随后被警方逮捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_church_trial" target="bbc-mirror">浙江教案：包国华、刑文香牧师夫妻遭重判</a>
 </h2>
 <p>中国浙江金华巿城关教会10多名教牧人员，被指涉嫌侵吞信徒奉献款等罪，牧师包国华获刑14年，妻子刑文香牧师被判12年。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_outlook_us_supertuesday" target="bbc-mirror">国际纵横：美国大选的“超级星期二”</a>
-</h2>
-<p>美国民主共和两党竞争总统候选提名的参选人聚焦3月1日，这一天“超级星期二”或将是决定他们某些人成败的关键。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
