@@ -1394,7 +1394,7 @@
  <br>
  </span><br></p>
 <p>
-	<small> ============== 76天前</small>
+	<small> ============== 77天前</small>
 </p>
 <table>
     <tr>
