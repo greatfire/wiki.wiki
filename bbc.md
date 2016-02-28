@@ -21,7 +21,7 @@
 </h2>
 <p>美国民主党总统竞选人希拉里和桑德斯在南卡罗来纳州的初选中面对面竞争。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_macau_corruption" target="bbc-mirror">澳门检察院前领导遭廉政公署刑事调查</a>
 </h2>
