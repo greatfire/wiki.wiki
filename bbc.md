@@ -27,7 +27,7 @@
 </h2>
 <p>希拉里·克林顿在南卡罗来纳州的美国民主党总统初选中大胜劲敌桑德斯，为“超级星期二”鼓足士气。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_kmt_arson" target="bbc-mirror">台湾228纪念日：国民党中央党部凌晨遭纵火</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国民主党总统竞选人希拉里和桑德斯在南卡罗来纳州的初选中面对面竞争。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_macau_corruption" target="bbc-mirror">澳门检察院前领导遭廉政公署刑事调查</a>
 </h2>
