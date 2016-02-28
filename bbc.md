@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_passport_hongkong" target="bbc-mirror">台湾国护照贴纸发起人：无需去港澳硬碰硬</a>
 </h2>
