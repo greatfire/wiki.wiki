@@ -39,7 +39,7 @@
 </h2>
 <p>北京警方证实一名女法官被枪杀，中国最高法院称是当事人谋害主审法官，“昌平法官”一词被微博屏蔽。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_president_ma" target="bbc-mirror">马英九出席任内最后一次228事件纪念仪式</a>
 </h2>
