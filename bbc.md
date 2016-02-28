@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_china_south_korea" target="bbc-mirror">中国特使访问韩国 商讨对朝制裁后局势</a>
+</h2>
+<p>中国政府朝鲜半岛事务特别代表武大伟周日与韩国官员会谈，双方就朝核与导弹挑衅以及联合国安理会的对朝制裁之后韩半岛的局势进行了磋商。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ana_228_healing" target="bbc-mirror">二二八：两边都说不能忘记但是距离很远</a>
 </h2>
 <p>台湾的二二八事件到今年已经69年，从1995年政府开始正式纪念与赔偿也过了20年，但伤口却没有愈合。</p>
@@ -130,12 +136,6 @@
 <p>叙利亚冲突各方达成的一项具有历史意义的临时停火协议开始生效。如果此次停火能够持续，这将是叙利亚自五年前爆发内战以来由美俄等大国促成的首次临时停火。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_bolivia_china_corruption" target="bbc-mirror">玻利维亚中资企业涉贪 总统前女友被捕</a>
-</h2>
-<p>一家最近取得玻利维亚政府合约的中资企业涉嫌贿赂，公司高层被玻利维亚司法当局逮捕调查。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
