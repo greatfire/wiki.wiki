@@ -21,7 +21,7 @@
 </h2>
 <p>希拉里·克林顿在南卡罗来纳州的美国民主党总统初选中大胜劲敌桑德斯，为“超级星期二”鼓足士气。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_kmt_arson" target="bbc-mirror">台湾228纪念日：国民党中央党部凌晨遭纵火</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>北京铁路运输法院对马航MH370一失事旅客的两位家属诉马航航空运输人身损害责任纠纷一案，依法予以登记立案。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_church_trial" target="bbc-mirror">浙江教案：包国华、刑文香牧师夫妻遭重判</a>
 </h2>
