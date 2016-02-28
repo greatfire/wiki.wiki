@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228" target="bbc-mirror">专访：自由台湾党喷漆诉求“转型正义”</a>
+</h2>
+<p>台湾228周年之际发生不少激进行为，自由台湾党主席对BBC中文谈及他们的诉求。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_is_bagdad_bombing" target="bbc-mirror">IS自杀攻击巴格达市场 “至少31人丧生”</a>
 </h2>
 <p>伊拉克官员说，爆炸发生在巴格达东部一处繁忙市场，至少31人丧命，50人受伤。所谓的“伊斯兰国”表示对攻击事件负责。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_swiss_vote" target="bbc-mirror">瑞士选民否决驱逐犯轻罪外国人立法建议</a>
+</h2>
+<p>根据右翼瑞士人民党提出的立法建议，任何在10年内犯下两次微小罪行的外国人将被自动驱逐，不得上诉，这些罪行包括驾车超速以及同警察争吵。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_iran_tehran_reformist_win" target="bbc-mirror">伊朗选举：改革派赢取德黑兰全部30席</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/02/160227_taiwan_228_chiang_statues" target="bbc-mirror">台湾：228前夕依旧尴尬的蒋介石铜像</a>
 </h2>
 <p>2·28前夕，台湾各地的蒋介石塑像再次成为损毁事件的对象。BBC中文网记者前去观察其中几座。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160227_uk_g20_brexit_warning" target="bbc-mirror">G20：英国脱欧将震荡全球经济</a>
-</h2>
-<p>G20国家财长在上海峰会闭幕前发布联合声明，警告英国不要脱离欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_china_church_us_condemn" target="bbc-mirror">美国谴责中国强迫张凯电视“认罪”</a>
-</h2>
-<p>美国政府表示，强迫公民在电视上“认罪”既违反法制原则，也有悖于中国自己的宪法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
