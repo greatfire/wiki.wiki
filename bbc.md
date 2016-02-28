@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160228_ryanair_stag_party_diversion" target="bbc-mirror">单身派对喝醉　英国男致瑞安航空转降被捕　</a>
+</h2>
+<p>六名参加单身派对的英国男子因酒醉闹事，导致所搭乘的瑞安航空转降德国柏林，随后被警方逮捕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_president_ma" target="bbc-mirror">马英九出席任内最后一次228事件纪念仪式</a>
 </h2>
 <p>台湾总统马英九，出席任内最后一次228事件纪念仪式，会中他表示政府长期以来持续表示歉意，并推动真相公开。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_outlook_us_supertuesday" target="bbc-mirror">国际纵横：美国大选的“超级星期二”</a>
 </h2>
 <p>美国民主共和两党竞争总统候选提名的参选人聚焦3月1日，这一天“超级星期二”或将是决定他们某些人成败的关键。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_fifa_profile_infantino" target="bbc-mirror">新闻人物：FIFA新主席因凡蒂诺</a>
-</h2>
-<p>国际足联特别大会在苏黎世哈伦体育馆举行。经过两轮投票，来自瑞士的因凡蒂诺压过最被看好的萨尔曼，当选国际足联主席。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
