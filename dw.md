@@ -128,7 +128,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3gK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士公投：一犯罪，就出境？</a>
 </h2>
@@ -164,7 +164,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3e6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里·克林顿赢得南卡州初选</a>
 </h2>
@@ -187,7 +187,7 @@
 这是继爱荷华、内华达州之后，希拉里取得的第三个初选胜利。迄今为止，桑德斯仅在新罕布什尔州获胜。下周"超级星期二"将有11个联邦州举行民主党初选。11月8日将举行总统大选。现任总统奥巴马在连任后已无法再参选。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2xZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：空气污染加速中国认可巴黎气候协议</a>
 </h2>
