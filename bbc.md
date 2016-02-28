@@ -69,13 +69,13 @@
 </h2>
 <p>发起在台湾护照上贴“台湾国”贴纸的“老丹”告诉BBC中文网为何呼吁“战友们暂时不要贴台湾国贴纸前往港澳”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_china_south_korea" target="bbc-mirror">中国特使访问韩国 商讨对朝制裁后局势</a>
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周日与韩国官员会谈，双方就朝核与导弹挑衅以及联合国安理会的对朝制裁之后韩半岛的局势进行了磋商。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ana_228_healing" target="bbc-mirror">二二八：两边都说不能忘记但是距离很远</a>
 </h2>
