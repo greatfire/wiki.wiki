@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_iran_tehran_reformist_win" target="bbc-mirror">伊朗选举：改革派赢取德黑兰全部30席</a>
+</h2>
+<p>改革派总统鲁哈尼及其盟友囊括德黑兰在议会的全部席位。分析人士称此结果非常重要，因为首都议员通常决定议会的政治走向。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_renzhiqiang_weibo" target="bbc-mirror">中国网信办指责任志强微博“影响恶劣”</a>
 </h2>
 <p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160228_oscar_preview" target="bbc-mirror">奥斯卡金像奖即将揭晓《神鬼猎人》大热</a>
+</h2>
+<p>由里昂纳多·迪卡普里奥主演的《神鬼猎人》（The Revenant）入围最佳影片、最佳导演和最佳男主角奖提名。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>希拉里·克林顿在南卡罗来纳州的美国民主党总统初选中大胜劲敌桑德斯，为“超级星期二”鼓足士气。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_kmt_arson" target="bbc-mirror">台湾228纪念日：国民党中央党部凌晨遭纵火</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160227_entertainment_yoko_ono_hospital" target="bbc-mirror">披头士列农遗孀大野洋子纽约住院</a>
 </h2>
 <p>艺界名人、列农遗孀大野洋子因“类似感冒症状”送入纽约某医院治疗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/02/160227_shanghai_g20_tools_growth" target="bbc-mirror">G20公报草案：承诺用政策工具应对疲软经济</a>
-</h2>
-<p>正在上海召开的20国集团财长及央行行长会议公报草案说，仅靠货币政策调整并不能带来经济的平衡增长，各方同意运用所有政策工具，提振疲软的经济增长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_ana_china_suspend_drug_regulation_rule" target="bbc-mirror">特写：中国药监“创新”为何紧急刹车</a>
-</h2>
-<p>连锁药店联名状告国家监管部门，还召开新闻发布会呼吁社会关注，民意鼎沸——这到底是监管创新还是借“互联网+”的大旗谋求监管套利？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
