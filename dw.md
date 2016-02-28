@@ -187,7 +187,7 @@
 这是继爱荷华、内华达州之后，希拉里取得的第三个初选胜利。迄今为止，桑德斯仅在新罕布什尔州获胜。下周"超级星期二"将有11个联邦州举行民主党初选。11月8日将举行总统大选。现任总统奥巴马在连任后已无法再参选。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I2xZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：空气污染加速中国认可巴黎气候协议</a>
 </h2>
@@ -283,7 +283,7 @@ rechts
 <em>李莉娜是柏林Adelphi研究院的气候与环境问题分析专家。在过去的8年中，她就职于多家中国和德国的非政府组织。</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I0S2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">坐还是蹲，难民眼中的欧洲马桶之谜</a>
 </h2>

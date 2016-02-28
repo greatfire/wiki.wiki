@@ -57,13 +57,13 @@
 </h2>
 <p>台湾的二二八事件到今年已经69年，从1995年政府开始正式纪念与赔偿也过了20年，但伤口却没有愈合。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_macau_corruption" target="bbc-mirror">澳门前检察长何超明涉贪 被刑事调查</a>
 </h2>
 <p>何超明生于澳门，从中国西南政法大学毕业，曾获得北京大学法律学院经济法博士学位，可谓“根正苗红”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160228_ryanair_stag_party_diversion" target="bbc-mirror">单身派对喝醉　英国男致瑞安航空转降被捕　</a>
 </h2>
