@@ -36,7 +36,7 @@
 </h2>
 <p>才两年光景那，哈哈哈哈哈，就他妈的成了一个笑话！！ //@何兵:那天，咱们正在喝酒。我宣读习总讲话，贺卫方们鼓掌相庆。右边记得否？ //@陶景洲:恍若隔世？ //@flypig:三年过去，历史重演 //@李开复:能不禁言不封号吗？ //@袁莉wsj: 能不请喝茶吗？ //@任志强:今后能不删微博吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947591172896184" target="freeweibo-mirror">右边好险[哈哈][哈哈]//@光明家具刘志军：//@袁莉ws…</a>
 </h2>
@@ -108,13 +108,13 @@
 </h2>
 <p>SPAM 北欧国家没有死刑，犯罪率反而低。美国监狱全世界最多，犯罪率反而高。 //@王小山:何兵老师也是支持废除死刑的，好。//@何兵:无论如何，都不能杀人。<br><br>RE: 分享图片<br><img src="http://ww4.sinaimg.cn/large/9f5f373djw1f1f4u40rhej20u01dmgt9.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947569803278573" target="freeweibo-mirror">SPAM 我也想问这个问题，貌似了故障了？//@王涉律师: …</a>
 </h2>
 <p>SPAM 我也想问这个问题，貌似了故障了？//@王涉律师: 裁判文书网登录不了了，这又该作何理解？//@糜新元:对，只要把判决贴出来，自有公论！任何人说得再多，都是不面之词！ //@黑衣楼主:很多人不敢把全部事实说出来。他们只会告诉你部分事实。 //@法门渝客:<br><br>RE: 分享图片<br><img src="http://ww4.sinaimg.cn/large/9f5f373djw1f1f4u40rhej20u01dmgt9.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947567085339557" target="freeweibo-mirror">不敢多讲了！我党媒体部门黑啊！</a>
 </h2>
