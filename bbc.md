@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_hongkong_by_election" target="bbc-mirror">香港补选立法会议席“事涉泛民否决权”</a>
+</h2>
+<p>香港举行立法会新界东地方直选补选，这次选举关乎泛民主派能否在9月全面改选前维持其否决议案能力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_south_carolina_primary" target="bbc-mirror">美国大选：民主党在南卡州举行初选</a>
 </h2>
 <p>美国民主党总统竞选人希拉里和桑德斯在南卡罗来纳州的初选中面对面竞争。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160226_china_liuyuan" target="bbc-mirror">刘源宣誓出任中国全国人大财经委副主任</a>
 </h2>
 <p>中共元老刘少奇之子，曾担任中国人民解放军总后勤部政委得刘源出任中国全国人大财经委副主任。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160226_japan_population" target="bbc-mirror">日本人口1920年来首次五年减少近百万</a>
-</h2>
-<p>日本最新数据显示，该国的人口在过去五年中减少了将近100万人。 这是自从1920年日本展开该统计以来首次出现人口减少。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
