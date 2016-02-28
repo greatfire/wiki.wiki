@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_shooting" target="bbc-mirror">美国女警官上岗第一天遭枪击身亡</a>
+</h2>
+<p>现年28岁的金敦（Ashley Guindon）女士是在前往佛吉尼亚州伍德里奇处理一起家庭纠纷时遭遇不测的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ren_zhiqiang_background" target="bbc-mirror">新闻背景：雷人雷语任志强</a>
 </h2>
 <p>商界精英？敢言大炮？近日遭中国当局严厉封杀的任志强到底何许人也？又发表过哪些惊人言论呢？</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾的二二八事件到今年已经69年，从1995年政府开始正式纪念与赔偿也过了20年，但伤口却没有愈合。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_macau_corruption" target="bbc-mirror">澳门前检察长何超明涉贪 被刑事调查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_macau_corruption" target="bbc-mirror">澳门检察院前领导遭廉政公署刑事调查</a>
 </h2>
 <p>澳门廉政公署发布消息说，去年接获举报，正就涉及检察院前领导及主管人员的案件展开刑事调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_iran_election_early_results" target="bbc-mirror">伊朗选举：初步结果显示改革派获胜</a>
-</h2>
-<p>伊朗周五（2月26日）选举的初步结果显示，包括总统鲁哈尼在内的改革派得票数领先于保守派。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
