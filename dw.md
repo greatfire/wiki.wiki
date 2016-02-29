@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I46D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜仁前主席赫内斯重获自由</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）被判偷税的赫内斯（Uli Hoeneß）获假释提前出狱。这位德国拜仁足球俱乐部前主席已离开监狱。其子弗洛里昂（Florian）证实，父亲已在家中。在赫内斯位于巴伐利亚州特格尔恩湖畔的巴德维塞（Bad Wiessee）住所，弗洛里昂向等候的记者们表示，父亲获释回家后第一天不会出门。赫内斯共21个月被监禁，但大部分时间都有行动自由。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B5%AB%E5%86%85%E6%96%AF%E6%BC%8F%E7%A8%8E%E6%A1%88-%E7%A8%8E%E5%8A%A1%E5%92%A8%E8%AF%A2%E4%B8%9A%E6%B8%94%E7%BF%81%E5%BE%97%E5%88%A9/a-17502094" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赫内斯漏税案 – 税务咨询业渔翁得利</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>拜仁慕尼黑足球俱乐部前任主席赫内斯因偷漏税款被判刑后，不少税务咨询师的生意突然好了起来。他们为那些偷逃税款的人士出谋划策，寻求自首，以求从轻发落。 (23.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B5%AB%E5%86%85%E6%96%AF%E4%BE%A0%E5%AE%A2%E7%9A%84%E5%9D%A0%E8%90%BD/a-17495800" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赫内斯："侠客"的坠落</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国拜仁慕尼黑足球俱乐部主席赫内斯因逃税被法院一审判处3年半徒刑。德国之声记者Volker Wagener评论认为，这是一个严厉的，但是适当的刑量。 (13.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8B%9C%E4%BB%81%E4%B8%BB%E5%B8%AD%E8%B5%AB%E5%86%85%E6%96%AF%E5%81%B7%E7%A8%8E2720%E4%B8%87%E5%88%A4%E5%88%91%E4%B8%89%E5%B9%B4%E5%8D%8A/a-17495076" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拜仁主席赫内斯：偷税2720万，判刑三年半！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国拜仁慕尼黑足球俱乐部主席赫内斯（Uli Hoeneß）因偷漏税一审被判处3年半有期徒刑。 (13.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>2014年3月13日，64岁的赫内斯因偷税2850万欧元被判处三年半监禁。2014年7月2日，他开始在监狱服刑。2015年初，赫内斯获准日间假释。此后，他白天在拜仁足球俱乐部的青少年部门工作。因服刑期间有假期，赫内斯大部分周末都在特格尔恩湖畔的家中度过。</p>
+<p>
+通常，刑期服满三分之二后，有望获假释提前出狱。但根据刑法第57条，在个别情况下，刑期过半后亦有可能提前获释。赫内斯的假释考验期限为三年。</p>
+<p>
+3月13日，赫内斯有可能首次公开亮相，为德足元老海因克斯（Jupp Heynckes）致颁奖词。海因克斯曾任拜仁俱乐部主教练。海因克斯在家乡荣获体育贡献奖。他此前表示，希望赫内斯为他致颁奖词。</p>
+<p>
+据信，赫内斯可能今年年中做出是否重新出山的决定。拜仁俱乐部11月将举行主席选举。赫内斯被认为可能与现任主席霍普夫纳（Karl Hopfner）共同执掌俱乐部。赫内斯可能任主席，霍普夫纳任监事会主席。霍普夫纳多次强调，不会与赫内斯竞争主席一职。</p>
+<p>
+对许多拜仁支持者而言，赫内斯2014年5月入狱前的话言犹在耳："等我回来以后，不会休息。还没结束呢！"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I42o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔"不改初衷"</a>
 </h2>
 <p>
@@ -807,57 +861,6 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <p>
 魏德曼还在周六G20会议结束后的记者会上表示，对放松货币政策能战胜结构性问题持怀疑态度。他不认为欧洲央行将在下月对经济预估做重大调整。<br><br>
 此外，魏德曼否认货币政策是治愈全球经济问题的灵药。新浪财经引述魏德曼的话称，“只有当改革提速，前景才会有所改善”。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3Lk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20公报:一切为提振经济增长"开道"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）持续两天的G20国集团财长和央行行长会议在上海举行。彭博社周六（2月27日）披露，G20公报称，20国集团与会各方同意使用一切政策上的措施，推行结构性改革，为提振经济增长，"单独或共同"加强投资并保持金融稳定。公报还称，财政政策应被"灵活"运用。</p>
-<p>
-彭博社引述公报称，"虽然全球经济复苏仍在继续，但发展仍不均衡，未达到强劲、可持续和平衡发展的目标。""全球经济下行风险和脆弱性加大。"</p>
-<p>
-G20会议之际，正值全球市场对主办国中国经济增长减缓的恐惧、9年来美国首次升息、日本经济再度出现负增长。</p>
-<p>
-上周经合组织下调了2016年全球经济增长预估值，从3.3%下修至3.0%。</p>
-<p>
-然而，就如何对症下药"应对全球经济增长预测减慢"的问题，与会各方在讨论中出现了分歧。</p>
-<p>
-周五（2月26日）会议召开首日，德国财长朔伊布勒就表示，试图通过宽松的货币政策提振经济可能会适得其反。这位财长还表示，"以负债融资为依托的政府支出模式已经走到末路。货币和金融政策也已经达到其极限。"他反对推行一致的经济刺激措施。</p>
-<p>
-法国财长萨潘在接受美国CNBC采访时表示，共同提振经济还有很长路要走，"我们在这里不是在探讨一个全球性财政刺激方案。我们根本没到达那一步。在法国，我们还没有办法做到。其他国家有更多的能力，他们可以利用'更有效的方法'来支持全球经济增长。"</p>
-<p>
-《华尔街日报》文章分析称，萨潘所说的"其他国家"中显然包括中国。中国人民银行行长周小川在周五的讲话中传递出有信心的讯息，他表示，如果有需要的话，中国有采取进一步货币政策行动的余地。</p>
-<p>
-美国财长雅各布·卢周六对法新社记者表示，运用所有可行的政策杠杆，这点越来越重要。这意味着推行货币政策和结构性改革。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19079120/19076341" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19076341_401,00.jpg" alt="Shanghai G20 Finanzminister und Notenbankchef Treffen Schäuble" title="德国财长朔伊布勒（中）出席会议"></a>
-<p>德国财长朔伊布勒（中）出席会议</p>
-</div> <p>
-<b>"地缘政治和过度汇率波动"加剧风险</b></p>
-<p>
-此外，公报还指出，地缘政治动荡已成为全球经济风险面临的一大挑战，并承认，英国可能退出欧盟（Brexit）和欧洲的难民危机会也会给欧洲乃至全球经济带来风险。</p>
-<p>
-在谈及汇率市场的波动加剧时，公报称，过度的汇率波动会破坏经济稳定，"我们将密切关注外汇市场，将抑制竞争性货币贬值。"</p>
-<p>
-但公报并未明确指出对中国经济的任何担忧，尽管2015年中国的经济增长率创下25年来最低。</p>
-<p>
-<b>中国不搞竞争性货币贬值</b></p>
-<p>
-有普遍担心认为，中国可能会进一步容许人民币贬值，以解救其苦苦挣扎的出口经济。但中国官员否认，政府有这样的计划。</p>
-<p>
-中国央行行长周小川周五曾表示，"从基本面看人民币不具备持续贬值的基础，中国不会利用竞争性货币贬值提振我们出口竞争力的优势。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
