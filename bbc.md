@@ -51,7 +51,7 @@
 </h2>
 <p>根据右翼瑞士人民党提出的立法建议，任何在10年内犯下两次微小罪行的外国人将被自动驱逐，不得上诉，这些罪行包括驾车超速以及同警察争吵。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_iran_tehran_reformist_win" target="bbc-mirror">伊朗选举：改革派赢取德黑兰全部30席</a>
 </h2>
