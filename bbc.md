@@ -21,7 +21,7 @@
 </h2>
 <p>美国大学生沃姆比尔出现在朝鲜的国家媒体中，承认自己试图从旅店偷盗一份宣传材料。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
 </h2>
