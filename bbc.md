@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_philippines_japan_defense_pact" target="bbc-mirror">日本与菲律宾签署协议向菲提供国防设备</a>
+</h2>
+<p>分析认为，同为美国盟友的这两个亚洲邻国由于担心中国在南中国海有争议领土的强令立场而令他们感到警觉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_video_gated_communities_responses" target="bbc-mirror">跟封闭住宅小区说再见？好像很难！</a>
 </h2>
 <p>中国当局要求“原则上不再建设封闭住宅小区”一石激起千层浪，在小区密集的北京，市民们是怎么看的呢？</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>根据报道，李波还说会在事件解决之后返回香港，也不需要香港特区政府的协助，并请警方不要透露他身处的地方。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">香港铜锣湾书商李波：已经决定放弃居英权</a>
 </h2>
 <p>李波还表示，自己是“偷渡”前往内地的，是“自愿返回内地配合调查的”。“（这）是我个人行为，我从来没有‘被绑架’或者‘被失踪’”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_haikou_primary_assault" target="bbc-mirror">中国海口小学袭击案：10学生受伤 凶手自杀</a>
 </h2>
@@ -62,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_wuwenkang_boxilai" target="bbc-mirror">中国媒体报道称薄熙来秘书受贿被判无期</a>
 </h2>
 <p>中国的媒体报道说，前重庆市委书记薄熙来的秘书吴文康因为接受贿赂，被吉林高级人民法院判处无期徒刑确定。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_ana_renziqiang_political" target="bbc-mirror">分析：“揪出”任志强 警示挑战习权威者</a>
+</h2>
+<p>习近平说：“党媒是党和政府的宣传阵地，必须姓党”。任志强问：“人民政府啥时候改党政府了？” 问出事了。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>香港立法会新界东补选周一清晨完成开票，泛民派杨岳桥击败建制派周浩鼎，本土派梁天琦则获第三高票。BBC中文网采访不同立场选民并分析选举结果。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_japan_dialogue" target="bbc-mirror">中国高官对日本表示有意举行高层次对话</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228" target="bbc-mirror">专访：自由台湾党喷漆诉求“转型正义”</a>
 </h2>
 <p>台湾228周年之际发生不少激进行为，自由台湾党主席对BBC中文谈及他们的诉求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_is_bagdad_bombing" target="bbc-mirror">IS自杀攻击巴格达市场 “至少31人丧生”</a>
-</h2>
-<p>伊拉克官员说，爆炸发生在巴格达东部一处繁忙市场，至少31人丧命，50人受伤。所谓的“伊斯兰国”表示对攻击事件负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_swiss_vote" target="bbc-mirror">瑞士选民否决驱逐犯轻罪外国人立法建议</a>
-</h2>
-<p>根据右翼瑞士人民党提出的立法建议，任何在10年内犯下两次微小罪行的外国人将被自动驱逐，不得上诉，这些罪行包括驾车超速以及同警察争吵。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
