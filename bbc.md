@@ -39,7 +39,7 @@
 </h2>
 <p>最近，由于朝鲜再次进行核试验并发射卫星而使得朝鲜半岛形势骤然紧张，一方面韩美主张严厉制裁朝鲜，另一方面中国一如既往的不愿意过分施压朝鲜。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160229_fooc_north_korea" target="bbc-mirror">记者来鸿：金正恩爱胡萝卜还是服大棒？</a>
 </h2>
