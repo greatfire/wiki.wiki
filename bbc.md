@@ -27,7 +27,7 @@
 </h2>
 <p>美国大学生沃姆比尔出现在朝鲜的国家媒体中，承认自己试图从旅店偷盗一份宣传材料。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_honghai_group" target="bbc-mirror">鸿海宣布与夏普签约期限“无限期延长”</a>
 </h2>
