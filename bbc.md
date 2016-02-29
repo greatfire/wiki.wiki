@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160229_press_review" target="bbc-mirror">英媒：&quot;鼻毛视频&quot;提醒中国人勿忘污染</a>
+</h2>
+<p>文章说，中国的环境团体为了提醒人们不要忘记空气污染特意制作出一部标新立异的鼻毛短视频。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_renzhiqiang_china_state_media" target="bbc-mirror">中国媒体观察:“党媒姓党”搅翻的舆论场</a>
 </h2>
 <p>“任大炮”炮轰“党媒姓党”，招致微博帐号的关停和中国媒体的集体“围剿”，搅翻了中国互联网线上和线下的舆论场。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>根据报道，李波还说会在事件解决之后返回香港，也不需要香港特区政府的协助，并请警方不要透露他身处的地方。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_haikou_primary_assault" target="bbc-mirror">中国海口小学袭击案：10学生受伤 凶手自杀</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>香港立法会新界东补选周一清晨完成开票，泛民派杨岳桥击败建制派周浩鼎，本土派梁天琦则获第三高票。BBC中文网采访不同立场选民并分析选举结果。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_japan_dialogue" target="bbc-mirror">中国高官对日本表示有意举行高层次对话</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_renzhiqiang_weibo" target="bbc-mirror">中国网信办指责任志强微博“影响恶劣”</a>
 </h2>
 <p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160228_oscar_preview" target="bbc-mirror">奥斯卡金像奖即将揭晓《神鬼猎人》大热</a>
-</h2>
-<p>由里昂纳多·迪卡普里奥主演的《神鬼猎人》（The Revenant）入围最佳影片、最佳导演和最佳男主角奖提名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
