@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election_analysis" target="bbc-mirror">香港补选：选民“理性”考量　本土第三势力待观察　</a>
+</h2>
+<p>香港立法会新界东补选周一清晨完成开票，泛民派杨岳桥击败建制派周浩鼎，本土派梁天琦则获第三高票。BBC中文网采访不同立场选民并分析选举结果。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_japan_dialogue" target="bbc-mirror">中国高官对日本表示有意举行高层次对话</a>
 </h2>
 <p>中国外交部部长助理孔铉佑与日本外务省审议官杉山晋辅会面，转达了北京有意举行中日外长对话的意愿。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_bookstore_row_china" target="bbc-mirror">香港铜锣湾书店案：桂民海受访“承认非法经营罪”</a>
+</h2>
+<p>中国媒体播发香港铜锣湾书店股东桂民海承认干犯“非法经营罪”的最新采访，三名被捕店员也首次出镜。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_election_south_carolina" target="bbc-mirror">美国2016大选：希拉里南卡州大胜桑德斯</a>
 </h2>
 <p>希拉里·克林顿在南卡罗来纳州的美国民主党总统初选中大胜劲敌桑德斯，为“超级星期二”鼓足士气。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_kmt_arson" target="bbc-mirror">台湾228纪念日：国民党中央党部凌晨遭纵火</a>
-</h2>
-<p>位于台湾台北市的国民党中央党部广场在二二八和平纪念日凌晨遭人投掷汽油弹纵火，现场拾获数张文宣。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_hongkong_by_election" target="bbc-mirror">香港补选立法会议席“事涉泛民否决权”</a>
-</h2>
-<p>香港举行立法会新界东地方直选补选，这次选举关乎泛民主派能否在9月全面改选前维持其否决议案能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
