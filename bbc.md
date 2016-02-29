@@ -45,7 +45,7 @@
 </h2>
 <p>目前在马其顿希腊边界附近希腊一侧有大约7000名移民，其中许多人来自叙利亚和伊拉克，他们希望进入欧洲北部。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_occupy_huang_trial" target="bbc-mirror">港“冲击广场”案开审 黄之锋等三人不认罪</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在网上发表的业余拍摄视频则是显示一名似乎是嫌疑人的女子，在地铁站外高喊伊斯兰教的口号--“真主至大”。她还说，自己是“恐怖分子”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160229_oscar_results" target="bbc-mirror">六次入围 迪卡普里奥获得奥斯卡金像奖</a>
 </h2>
