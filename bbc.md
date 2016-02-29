@@ -27,7 +27,7 @@
 </h2>
 <p>香港立法会新界东补选由杨岳桥为公民党夺回议席，泛民主派由此保住了9月换届选举前在议会中的否决权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_shooting" target="bbc-mirror">美国女警官上岗第一天遭枪击身亡</a>
 </h2>
