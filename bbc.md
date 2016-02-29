@@ -105,7 +105,7 @@
 </h2>
 <p>习近平说：“党媒是党和政府的宣传阵地，必须姓党”。任志强问：“人民政府啥时候改党政府了？” 问出事了。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_north_korea_defectors" target="bbc-mirror">朴妍美：在美国大学读经济学的“脱北者”</a>
 </h2>
