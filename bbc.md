@@ -57,7 +57,7 @@
 </h2>
 <p>中国当局要求“原则上不再建设封闭住宅小区”一石激起千层浪，在小区密集的北京，市民们是怎么看的呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160229_press_review" target="bbc-mirror">英媒：&quot;鼻毛视频&quot;提醒中国人勿忘污染</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>最近，由于朝鲜再次进行核试验并发射卫星而使得朝鲜半岛形势骤然紧张，一方面韩美主张严厉制裁朝鲜，另一方面中国一如既往的不愿意过分施压朝鲜。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160229_fooc_north_korea" target="bbc-mirror">记者来鸿：金正恩爱胡萝卜还是服大棒？</a>
 </h2>
