@@ -21,7 +21,7 @@
 </h2>
 <p>法国工人和推土机开进了加莱市附近名为“丛林”的简陋难民营地，开始拆除数百座临时搭建的棚屋，期间防暴警察和难民爆发了冲突。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160229_uk_museum_theft_conviction" target="bbc-mirror">英国发生中国文物盗窃大案14人被定罪</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_google_hangout" target="bbc-mirror">视频讨论预告：习近平反腐与中国式腐败调查</a>
 </h2>
 <p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_philippines_japan_defense_pact" target="bbc-mirror">日本与菲律宾签署协议向菲提供国防设备</a>
 </h2>
