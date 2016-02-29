@@ -33,7 +33,7 @@
 </h2>
 <p>商界精英？敢言大炮？近日遭中国当局严厉封杀的任志强到底何许人也？又发表过哪些惊人言论呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228" target="bbc-mirror">专访：自由台湾党喷漆诉求“转型正义”</a>
 </h2>
