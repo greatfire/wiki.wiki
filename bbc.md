@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160228_oscar_preview" target="bbc-mirror">奥斯卡金像奖即将揭晓《神鬼猎人》大热</a>
 </h2>
