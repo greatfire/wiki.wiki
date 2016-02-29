@@ -17,6 +17,100 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I4IE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强：努力缩减过剩产能 正确处理失业问题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）总理李克强周一（2月29日）对雅各布·卢（Jacob Lew）的表态，与周末上海G20财长会议的联合声明基调一致。</p>
+<p>
+G20财长承诺避免用货币贬值来刺激贸易，呼吁各国加速改革推动增长。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/g20%E5%85%AC%E6%8A%A5%E7%94%A8%E4%B8%80%E5%88%87%E6%94%BF%E7%AD%96%E6%8E%AA%E6%96%BD%E6%8B%BC%E7%BB%8F%E6%B5%8E/a-19079120" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20公报:用一切政策措施拼经济</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>持续两天的G20国集团财长和央行行长会议在上海落幕。彭博社周六（2月27日）对G20会议公报的相关报道称，仅靠货币政策不能实现平衡增长，全球20个重要经济体同意，使用一切可能的政策工具，提振疲软的经济增长。 (27.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%91%A8%E5%B0%8F%E5%B7%9D%E5%A4%AE%E8%A1%8C%E4%B8%8D%E4%BC%9A%E6%8A%8A%E7%AD%96%E7%95%A5%E5%91%8A%E8%AF%89%E6%8A%95%E6%9C%BA%E5%95%86/a-19055663" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">周小川：央行不会把策略告诉投机商</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自去年8月人民币出人意料地贬值以来，中国央行就因"同市场沟通不利"而受到炮轰。但路透社指出，并非公关出了问题，而是中国人民银行的权限给投机商提供了可乘之机。 (18.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%83%B5%E5%B0%B8%E4%BC%81%E4%B8%9A%E4%B9%8B%E6%AD%BB/a-19049075" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国“僵尸企业”之死</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管市场需求疲软，中国大型企业“大炼钢铁”的节奏继续。过剩产能导致大量廉价钢铁涌入国际市场。北京方面已经有意改变这种局面，让质量代替数量。
+(15.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>据美联社报道，中国副财长朱光耀说，李克强向雅各布·卢表示，中国正通过长期计划压缩过剩产能，有关部门将首先集中精力在钢铁、煤炭工业。</p>
+<p>
+由于产能过剩，中国钢铁出口价格下跌。2月14日，数千名欧洲钢铁业界人士在布鲁塞尔举行抗议。</p>
+<p>
+朱光耀说，李克强向雅各布·卢表示，在减少过剩产能的过程中，会正确处理失业问题。</p>
+<p>
+中国人社部部长尹蔚民周一表示，钢铁、煤炭行业今年预计减少180万个就业岗位，占煤钢产业就业人员的15%。</p>
+<p>
+朱光耀表示，过去三年，钢铁行业减少约9000万吨产能，并计划未来三到五年再减少1.5亿吨产能。去年，中国的钢铁产量约为9亿吨，占世界总产量的一半。</p>
+<p>
+上周，北京宣布，中央财政将拿出1000个亿的奖补资金，用于去产能过程中的职工安置。</p>
+<p>
+朱光耀表示，相信这笔资金将扮演非常重要的角色。</p>
+<p>
+<strong>中国无意加入贸易战</strong></p>
+<p>
+朱光耀还表示，李克强重申中国不会用人民币贬值来促进出口。</p>
+<p>
+美国财政部声明称，雅各布·卢呼吁北京迈向汇率市场化。</p>
+<p>
+李克强向雅各布·卢表示，将保持人民币基本稳定，参考一揽子货币，实行有管理的浮动汇率机制。</p>
+<p>
+朱光耀说，中国没有意图让人民币贬值，加入一场贸易战。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19082746/17927261" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17927261_401,00.jpg" alt="Chinesische Zentralbank Hauptsitz Peking 2014" title="央行降准0.5%"></a>
+<p>央行降准0.5%</p>
+</div> <p>
+<b>2016</b><b>央行首次降准</b></p>
+<p>
+中国央行周一发布声明，自3月1日起，下调存款准备金率0.5个百分点，以保持金融体系流动性合理充裕，引导货币信贷平稳适度增长。</p>
+<p>
+此次央行降准为去年10月以来首次。</p>
+<p>
+G20财长会议也强调使用一切可行手段推动增长。</p>
+<p>
+本周，中国年度两会将开幕。去年，中国经济增长6.9%，为25年来最低，普遍预计今年增速还将继续放缓。</p>
+<p>
+李克强总理在人大会议上公布的增长率目标预计将比去年有所下调。</p>
+<p>
+上周五G20财长会议期间，央行行长周小川表示，中国仍有货币政策空间和工具来应对潜在下行风险。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I4F5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德迈齐埃要北非国家接回移民</a>
 </h2>
 <p>
@@ -843,33 +937,6 @@ rechts
 反对派代表猜测，谋杀涅姆佐夫的行动是最高层在幕后策划的，他们要求指使谋杀者出庭受审。他们认为，终于莫斯科的车臣共和国总统卡德罗夫（Ramsan Kadyrow）和克里姆林宫都脱不了干系。涅姆佐娃在接受《新奥斯纳布吕克报》采访时要求卡德罗夫在法庭上陈词。此外，此案的调查须得到国际监督。她说，卡德罗夫已经多次公开辱骂她父亲和其他反对派人士是"叛国者"。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3Yp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举初步结果 改革派占上风</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊朗议会选举部分计票结果显示，改革派占据多数议会席位。德黑兰省44%的选票计票结果显示，30个议会席位中，改革和温和派能拿到29个席位。强硬派拿到一个席位。</p>
-<p>
-伊朗专家委员会选中，两名改革派的支持率也明显高于强硬派。前总统拉夫桑贾尼（Ayatollah Akbar Hashemi Rafsandschani）和现总统鲁哈尼暂时领先。</p>
-<p>
-由什叶派高级神职人员组成的专家委员会享有宪法赋予的巨大权力，负责遴选最高精神领袖。由88名代表组成的该机构虽然不会直接参与政治话题，不过拉夫桑贾尼或者鲁哈尼的胜利意味着，伊朗极端保守派神职人员的影响力会大大减弱。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19079931/19079242" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19079242_404,00.jpg" alt="Iran Parlamentswahlen"></a>
-
-</div>
-<p>对许多观察人士来说，伊朗此次议会选举结果可以看到，温和派鲁哈尼的政策是否得到多数伊朗人的支持。本周六，这名伊朗总统对选民的投票积极性表示高兴："选民们如此积极，投票站延长开放直至深夜。"他还表示，选举是民主的基础，伊朗如果要与外界接近，民主是必不可少的。</p>
-<p>
-根据伊朗内政部发布的数据，全国约5500万登记选举选民中大约3300万投出选票，参选率约为60%。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>

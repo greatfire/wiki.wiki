@@ -81,7 +81,7 @@
 </h2>
 <p>美国、韩国选择加强制裁，独立、权威观察人士对此却心存疑虑：“惩罚受虐狂”？过往经验表明，金家人好像是软硬不吃。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election_analysis" target="bbc-mirror">香港补选：选民“理性”考量　本土第三势力待观察　</a>
 </h2>
