@@ -27,7 +27,7 @@
 </h2>
 <p>72岁的青山惠昭参加追悼仪式后向BBC中文网记者表示，这次能够平反他父亲的冤屈，他觉得来台湾参加仪式很值得。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160229_uk_museum_theft_conviction" target="bbc-mirror">英国发生中国文物盗窃大案14人被定罪</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>文章说，中国的环境团体为了提醒人们不要忘记空气污染特意制作出一部标新立异的鼻毛短视频。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_renzhiqiang_china_state_media" target="bbc-mirror">中国媒体观察:“党媒姓党”搅翻的舆论场</a>
 </h2>
 <p>“任大炮”炮轰“党媒姓党”，招致微博帐号的关停和中国媒体的集体“围剿”，搅翻了中国互联网线上和线下的舆论场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">港媒：“香港警方在中国大陆与李波会面”</a>
 </h2>
