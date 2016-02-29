@@ -33,7 +33,7 @@
 </h2>
 <p>商界精英？敢言大炮？近日遭中国当局严厉封杀的任志强到底何许人也？又发表过哪些惊人言论呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228" target="bbc-mirror">专访：自由台湾党喷漆诉求“转型正义”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>发起在台湾护照上贴“台湾国”贴纸的“老丹”告诉BBC中文网为何呼吁“战友们暂时不要贴台湾国贴纸前往港澳”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_china_south_korea" target="bbc-mirror">中国特使访问韩国 商讨对朝制裁后局势</a>
 </h2>
