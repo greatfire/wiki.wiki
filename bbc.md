@@ -21,13 +21,13 @@
 </h2>
 <p>近日由于香港政府在一份咨询文件中，提到“学生在掌握繁体字后，亦应具备认读简化字的能力”，要求中小学生学习认读简体字，而引起媒体舆论的又一次关注和争论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_wuwenkang_boxilai" target="bbc-mirror">中国媒体报道称薄熙来秘书受贿被判无期</a>
 </h2>
 <p>中国的媒体报道说，前重庆市委书记薄熙来的秘书吴文康因为接受贿赂，被吉林高级人民法院判处无期徒刑确定。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_north_korea_defectors" target="bbc-mirror">朴妍美：在美国大学读经济学的“脱北者”</a>
 </h2>
