@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_wuwenkang_boxilai" target="bbc-mirror">中国媒体报道称薄熙来秘书受贿被判无期</a>
+</h2>
+<p>中国的媒体报道说，前重庆市委书记薄熙来的秘书吴文康因为接受贿赂，被吉林高级人民法院判处无期徒刑确定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_north_korea_defectors" target="bbc-mirror">朴妍美：在美国大学读经济学的“脱北者”</a>
 </h2>
 <p>“脱北者”朴妍美（ Yeonmi Park）来自和中国一江之隔的朝鲜惠山市。尽管出生在大饥荒时期的1993年，由于父亲在政府工作并从事走私副业，朴妍美从小生活在一个相对富裕的朝鲜家庭里。然而随着她父亲在2002年因走私金属被捕入狱，朴妍美的家境江河日下。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国媒体播发香港铜锣湾书店股东桂民海承认干犯“非法经营罪”的最新采访，三名被捕店员也首次出镜。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election" target="bbc-mirror">香港立法会补选：泛民杨岳桥当选　本土派高票落败</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ana_228_healing" target="bbc-mirror">二二八：两边都说不能忘记但是距离很远</a>
 </h2>
 <p>台湾的二二八事件到今年已经69年，从1995年政府开始正式纪念与赔偿也过了20年，但伤口却没有愈合。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_macau_corruption" target="bbc-mirror">澳门前检察长何超明涉贪 被刑事调查</a>
-</h2>
-<p>何超明生于澳门，从中国西南政法大学毕业，曾获得北京大学法律学院经济法博士学位，可谓“根正苗红”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
