@@ -51,7 +51,7 @@
 </h2>
 <p>改革派总统鲁哈尼及其盟友囊括德黑兰在议会的全部席位。分析人士称此结果非常重要，因为首都议员通常决定议会的政治走向。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_renzhiqiang_weibo" target="bbc-mirror">中国网信办指责任志强微博“影响恶劣”</a>
 </h2>
