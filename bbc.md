@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election" target="bbc-mirror">香港立法会补选：泛民杨岳桥当选　本土派高票落败</a>
+</h2>
+<p>香港立法会新界东补选由杨岳桥为公民党夺回议席，泛民主派由此保住了9月换届选举前在议会中的否决权。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_shooting" target="bbc-mirror">美国女警官上岗第一天遭枪击身亡</a>
 </h2>
 <p>现年28岁的金敦（Ashley Guindon）女士是在前往佛吉尼亚州伍德里奇处理一起家庭纠纷时遭遇不测的。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>根据右翼瑞士人民党提出的立法建议，任何在10年内犯下两次微小罪行的外国人将被自动驱逐，不得上诉，这些罪行包括驾车超速以及同警察争吵。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_iran_tehran_reformist_win" target="bbc-mirror">伊朗选举：改革派赢取德黑兰全部30席</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160228_oscar_preview" target="bbc-mirror">奥斯卡金像奖即将揭晓《神鬼猎人》大热</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_south_carolina_primary" target="bbc-mirror">美国大选：民主党在南卡州举行初选</a>
 </h2>
 <p>美国民主党总统竞选人希拉里和桑德斯在南卡罗来纳州的初选中面对面竞争。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160227_macau_corruption" target="bbc-mirror">澳门检察院前领导遭廉政公署刑事调查</a>
-</h2>
-<p>澳门廉政公署发布消息说，去年接获举报，正就涉及检察院前领导及主管人员的案件展开刑事调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
