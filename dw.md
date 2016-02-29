@@ -384,7 +384,7 @@ G20财长会议也强调使用一切可行手段推动增长。</p>
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I47k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港立法会补选 泛民当选 本土派票数猛增</a>
 </h2>
@@ -513,7 +513,7 @@ G20财长会议也强调使用一切可行手段推动增长。</p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I42o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔"不改初衷"</a>
 </h2>
@@ -572,7 +572,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I40p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：玩笑到此为止</a>
 </h2>
