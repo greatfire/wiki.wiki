@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I42o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔"不改初衷"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联邦德国总理默克尔昨晚（2月28日）接受德国电视一台专访，直接向国民阐述自己的难民政策。这位基民盟主席承认，"路阻且长"，但强调，如何应对和解决难民危机，事关德国在世界上的形象，"我们正处在我国历史上的一个极重要阶段"。</p>
+<p>
+默克尔在德国电视一台以女主持人安妮·维尔（Anne Will）为名的这次对谈节目中明确表示，她将不改初衷，继续实施关于边界开放的政策。她指出，任何人都不应以为，通过单方面关闭边界就能解决问题。她强调，她的指导思想是，"欧洲不能失败"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19081790/18834147" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18834147_404,00.jpg" alt="Deutschland Flüchtlingspolitik Familien-Nachzug syrische Flüchtlinge" title="默克尔总理强调，如何及决难民问题事关德国在世界上的形象。"></a>
+<p>默克尔总理强调，如何及决难民问题事关德国在世界上的形象。</p>
+</div> <p>
+安妮·维尔所提的一个问题是：鉴于发生部分是暴力的示威抗议行为，以及公然仇视难民现象，是否有可能演变为类似上世纪20年代德国魏玛共和国时期面对的危及民主政体的运动。默克尔问答说，她不认为会有这样的结局。她表示，虽然，人们应重视相关的警告，但，"以我们的价值观为基础，解决问题，这是我的使命"。</p>
+<p>
+<b>没有第二预案</b></p>
+<p>
+因其迄今的难民政策受到巨大压力的默克尔同时强调，作为联邦总理，她当然会致力于减少前往德国的难民数量。在被问及她是否准备有"第二预案"时，她明确作了否认。她解释说，她与荷兰政府和欧委会一起，尤其指望同土耳其方面达成协议，限制前往欧洲的难民潮。她称，她确信自己走在一条正确的道路上，并寄希望于一周后举行的欧盟峰会上同土耳其的相关谈判。默克尔排除了一旦3月7日的峰会失败，她个人会辞职的可能性。她说，她会按照既定原则，继续努力，毕竟，3月17至18日又将举行下一次峰会。</p>
+<p>
+默克尔总理再度拒绝了关于对难民数量设置上限的要求。她表示，相关争议正处于敏感阶段，她个人不愿在这个时候，作出这种或那种很快就会过时的许诺。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19081790/19081795" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19081795_404,00.jpg" alt="Türkei Flüchtlingslager in Izmir" title="土耳其一难民营"></a>
+<p>土耳其一难民营</p>
+</div>
+<p>默克尔此言是有针对性的。同属联盟党阵营的基社盟主席、巴伐利亚州州长泽霍费尔（Horst Seehofer）以及不少基民盟政治家呼吁确定有关本年内允许进入德国的难民数字。默克尔就此表示，如果同意了这样的要求，自己可能得到4个星期的安宁，但之后，她就会不得不修正相关数字，届时，国民中的失望情绪"只会更大"。</p>
+<p>
+<b>不丢弃希腊</b></p>
+<p>
+在长约一小时的此次电视对谈中，默克尔总理也就希腊目前所处的境地表达了看法。她指出，绝不能在现在这个时候置希腊于不顾。她明确表示，人们曾做出巨大努力使希腊留在欧元区内，可不是为了在现在这个时候予以丢弃。</p>
+<p>
+俗称的巴尔干路线沿线国家新近达成协议，只允许部分难民北上，从而导致数以万计的难民目前滞留在希腊这个欧元及申根协议国境内，生计无着。</p>
+<p>
+<b>三州选举在即</b></p>
+<p>
+5个月前，默克尔总理就曾接受在安妮·维尔电视交谈节目中出现过。去年11月中旬，默克尔还曾在德国电视二台的专访节目中露面。在不到半年时间里三次参加这样的重要电视活动，在许多观察家看来，这是身为总理的默克尔在难民政策上受到巨大压力的明显迹象。</p>
+<p>
+显然，默克尔试图利用电视这一传媒手段，向尽可能多的公民解释自己的政策。两周后，巴登-符腾堡、莱茵兰-普法尔茨以及萨克森-安哈尔特三州都将举行州议会选举。民意测验结果显示，默克尔的基民盟支持率呈下降趋势。此次三州选举被视为是目前德国国内普遍民意的一次测试。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19081790/19081670" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19081670_404,00.jpg" alt="Griechenland Flüchtlinge in Piräus" title="希腊继续面对难民潮"></a>
+<p>希腊继续面对难民潮</p>
+</div> <p>
+在昨晚的电视对谈节目中，默克尔总理对副总理、社民党主席加布里尔（Sigmar Gabriel）表示了不快。加布里尔数天来多次公开敦促在向难民提供帮助的同时应制定一项对本国穷困群体的社会救助计划，以平息低收入阶层对现行难民政策的抱怨情绪。默克尔总理批评说，她觉得，社民党及其主席有点"自我贬低"。她指出，医院改革、增加儿童金、63岁退休制、母亲退休金制等等，由联盟党和社民党组成的现届大联合政府为儿童、家长、退休人员和病人们作了很多事情。她强调说，在此背景下，她不认为在相关问题上目前还亟需做出更多努力。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I40p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：玩笑到此为止</a>
 </h2>
 <p>
@@ -803,90 +862,6 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3IL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：请揭露更多藏人真相</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"中国爱国网友"真忙，围攻了黄秋生、杜汶泽、何韵诗、卢凯彤等"港独艺人"，林宥嘉、周子瑜等"台独艺人"之后，现在又要忙着与"支持藏独"的艺人作战。这些艺人中，不仅有早已经被揭露与达赖喇嘛合影的李连杰，还有新近发现与"达赖集团两核心头目"坐在一起的王菲、梁朝伟和胡军等人。</p>
-<p>
-正如“中国西藏网”一篇批评这些艺人的文章所披露的，艺人明星去印度参加佛教活动或者支持藏独“并非没有前科”：王菲、刘嘉玲、梁朝伟、赵薇等人已多次前往，莎朗•斯通、比约克、朱莉娅•罗伯 茨、布拉德•皮特、安吉丽娜•朱莉、李察•基尔等等明星更是态度鲜明。让更多中国人知道他们的言行，了解政治与宗教都存在多元选择，而不是像央视宣传的那样，不肯顺从中共就“不得人心”，是一件好事情。</p>
-<p>
-胡军已通过微博发表声明，承认春节期间携家人赴印度参加新年祈福法会，但是不知道"有所谓的分裂集团头目在场"，表示"作为一名中国人，我坚决反对一切分裂国家的言论和行为"。即便不知道"分裂集团头目"在场，一个信奉佛教而且前往印度参加法会的人，不可能不知道达赖喇嘛在佛教信众中的尊崇地位。这种声明显然是在压力之下发出的。"爱国网民"还在期待王菲就范。他们以为这是"人民群众的巨大力量"，实在是一种自欺欺人的误会。这些明星所怕的，是权力部门的打压。他们知道，掌握包括网络在内的媒体批评权力的，并非普通的网民，而是党的宣传部门。</p>
-<p>
-<strong>流亡中的民主政府</strong></p>
-<p>
-遗憾的是，中共宣传部门掌控的媒体，对这些事件及其背景"揭露"得太少了。比如，他们提到的"达赖集团"或者"分裂集团"是什么？与王菲等人坐在一起的"两核心头目"是谁，干过什么事情？</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19078909/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
-<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
-</div>
-<p>这个"集团"就是位于印度达兰萨拉的藏人行政中央，或者称西藏流亡政府，是达赖喇嘛1959年出走印度之后建立的行政中心。中国媒体提到"达赖集团"时，还在说"落后的农奴制"。事实上，西藏流亡政府早已经实行了现代民主制度：1991年，实现了议会直选；2001年，实现了第一次民选行政首领噶伦赤巴；2011年，达赖喇嘛宣布在政治上退休，彻底终结传统的政教合一制度，将行政权力完全交给新当选的噶伦赤巴洛桑森格（次年改称司政）。</p>
-<p>
-眼下，西藏流亡政府正处于新的大选季节。3月20日，世界各地近13万流亡藏人将在630个投票点，选出新一任藏人行政中央司政和西藏人民议会45位议员。作为有着巨大影响力的宗教领袖，达赖喇嘛没有表态支持任何一个候选人，人们甚至猜不出来他的倾向。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%B0%8F%E5%8C%BA%E5%9B%B4%E5%A2%99%E8%BF%99%E5%9D%97%E9%81%AE%E7%BE%9E%E5%B8%83/a-19070711" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：小区围墙这块遮羞布</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府推行“街区制”引发热议。时评人长平认为，消灭小区居民的权利意识，这是场拆墙运动的真正原因。 (24.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E7%BB%9D%E5%AF%B9%E5%BF%A0%E8%AF%9A%E8%80%85%E4%B8%8D%E5%8F%AA%E6%98%AF%E5%A4%AE%E8%A7%86/a-19066670" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“绝对忠诚”者不只是央视</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>地产商任志强遭党媒批判。时评人长平认为，“央视姓党”效忠宣誓背后的愚化教育不可忽视。 (22.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E6%85%B0%E5%AE%89%E5%A6%87%E7%BA%AA%E5%BF%B5%E9%A6%86%E4%B8%8E%E4%B8%89%E4%B8%83%E8%8A%82%E4%BA%89%E8%AE%BA/a-19061193" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“慰安妇”纪念馆与“三七节”争论</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾首座“慰安妇”纪念馆将于3月8日挂牌。时评人长平认为，它对于中国大陆的妇女权利运动有双重的示范意义。 (20.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%88%98%E6%99%93%E6%B3%A2%E5%B9%BF%E5%9C%BA%E4%B8%8D%E6%98%AF%E6%9C%89%E6%95%88%E9%80%94%E5%BE%84/a-19053974" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“刘晓波广场”不是有效途径？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“刘晓波广场”命名再起风波。时评人长平认为，所有对暴政和不义的抗议都是有效的。 (17.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>那两位"核心头目"之一，就是本届大选的候选人之一边巴次仁。他现任西藏人民议会议长，是现任司政洛桑森格的主要竞争对手。中共媒体没有交代清楚，或者说有意误导的是，和洛桑森格一样，边巴次仁赞同达赖喇嘛提出的"中间道路"，也就是放弃独立主张，通过对话谋求中共承诺的藏区真正自治。</p>
-<p>
-<b>真正的藏独主张者</b></p>
-<p>
-不仅如此，洛桑森格和边巴次仁还要"和藏独分子斗争"，说服选民反对独立，支持"中间道路"。因为，本届候选人中，作为他们的竞争对手，有一位真正的藏独主张者李科先。和其他候选人相比，李科先出生于青海，长期生活在中国，被人认为更了解中国。他曾被中国政府以反革命、分裂国家、达赖喇嘛间谍三项罪名判刑18年，保外就医后于1997年逃往印度，现为西藏政治犯运动组织会长。</p>
-<p>
-在达赖喇嘛的崇高声望下，一个反对他的"中间道路"的藏独主张者脱颖而出，不仅体现民主政治的多元和包容，也体现了部分藏人对北京政府的深度失望。这是一个值得重视的信号。</p>
-<p>
-和王菲等明星坐在一起的另外一位"核心头目"，是西藏流亡政府的内政部长嘉日曌柯辍；怪档?"揭露"的是，该政府的六位部长中，有两位女性。另一位是外交与新闻部部长德吉曲央。相较于中共高层领导，其性别比例更趋合理，更符合现代民主政府结构。</p>
-<p>
-<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

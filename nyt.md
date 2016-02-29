@@ -58,6 +58,18 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160229/t29oscars-review/" target="nyt-mirror">奥斯卡颁奖夜使劲“洗白”</a>
+</h2>
+<p>由于今年的奥斯卡因为最佳表演奖提名全是白人而广受批评，颁奖礼则努力呈现出丰富的多样性——不仅表演者大多是黑人，当晚的主持人也一直就好莱坞的种族问题冷嘲热讽。                Patrick T. Fallon for The New York Times                在奥斯卡颁奖礼上，克里斯·洛克说了一大堆与种族有关的笑话，但也让女童子军到观众中去卖饼干。                                    Patrick T. Fallon for The New York Times                    瑞秋·麦克亚当斯（...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160229/c29korea/" target="nyt-mirror">外界质疑制裁朝鲜新方案，担心缺乏力度</a>
+</h2>
+<p>基于中美协议的对朝制裁新方案提交联合国审议。新制裁包括严格审查朝鲜的进出口清单，削弱朝鲜煤铁等矿产资源出口。但中朝间多项贸易活动不受影响。                Jeon Heon-Kyun/European Pressphoto Agency                周三，韩国军人在首尔参加反恐演习。联合国正在考虑就朝鲜本月发射远程火箭的行为对其实施制裁。                                    Wong Maye-E/Associated Press                    朝鲜平壤，主体思想塔矗立在夜色之中。图片摄于去年。自200...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160229/c29globalecon/" target="nyt-mirror">G20峰会给市场打气：别担心太多</a>
 </h2>
 <p>二十国集团财长在上海达成基本一致，认为全球市场近期虽剧烈动荡，但经济基本面仍持续复苏。各国承诺在货币政策上相互通气，中国表态不进行竞争性贬值。                Pool photo by Rolex Dela Pena                G20会议周六在上海闭幕后，中国财政部长楼继伟出席一场新闻发布会。他说，“近期的市场波动程度并未反映全球经济基本面持续复苏的状况。”                上海——整个冬天，全球金融市场因为一连串的担忧而动荡不安。中国经济似乎正在崩溃。俄罗斯和巴西等大宗商品出口国大幅放缓。此外，随着油价下跌，向能源企业大举放贷的银行可能会遭受...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160226/c26nations/" target="nyt-mirror">中国朝鲜政策转向，同意对平壤加强制裁</a>
 </h2>
 <p>联合国安理会周四证实，在美国国务卿克里和中国外长王毅于华盛顿举行会议后，两国达成对朝鲜加强制裁的协议。制裁决议草案或在未来几天内进行投票。                Saul Loeb/Agence France-Presse — Getty Images                本周二，美国国务卿约翰·克里和中国外长王毅在华盛顿的国务院。                联合国——美国和中国达成协议，同意加强针对朝鲜的国际金融制裁。这是北京做出的重大转变，因为长期以来，它一直不愿进一步孤立这个固执的盟友。联合国安理会的外交官本周四证实了此事，但尚不清楚这个进展是否意味着中国将采取措施...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160226/c26security/" target="nyt-mirror">苹果或研发新安全手段抵抗政府“侵入”</a>
-</h2>
-<p>苹果与政府的信息争夺战进一步升级。知情人士及安全专家称，苹果公司正在研发新的安全手段，以给执法部门设置技术难题，令政府无法强行进入一部加锁的iPhone。                Jewel Samad/Agence France-Presse — Getty Images                周二，一场示威活动于纽约第五大道的苹果店外举行，警方在现场待命。                                    Drew Angerer for The New York Times                    联邦调查局(FBI)局长小詹姆斯·B·科米...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160226/c26security/" target="nyt-mirror">苹果或研发新的安全手段抵抗政府“侵入”</a>
-</h2>
-<p>苹果与政府的信息争夺战进一步升级。知情人士及安全专家称，苹果公司正在研发新的安全手段，以给执法部门设置技术难题，令政府无法强行进入一部加锁的iPhone。                Jewel Samad/Agence France-Presse — Getty Images                周二，一场示威活动于纽约第五大道的苹果店外举行，警方在现场待命。                                    Drew Angerer for The New York Times                    联邦调查局(FBI)局长小詹姆斯·B·科米...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
