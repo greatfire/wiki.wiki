@@ -45,7 +45,7 @@
 </h2>
 <p>伊拉克官员说，爆炸发生在巴格达东部一处繁忙市场，至少31人丧命，50人受伤。所谓的“伊斯兰国”表示对攻击事件负责。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_swiss_vote" target="bbc-mirror">瑞士选民否决驱逐犯轻罪外国人立法建议</a>
 </h2>
