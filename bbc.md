@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部部长助理孔铉佑与日本外务省审议官杉山晋辅会面，转达了北京有意举行中日外长对话的意愿。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election" target="bbc-mirror">香港立法会补选：泛民杨岳桥当选　本土派高票落败</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>伊拉克官员说，爆炸发生在巴格达东部一处繁忙市场，至少31人丧命，50人受伤。所谓的“伊斯兰国”表示对攻击事件负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_swiss_vote" target="bbc-mirror">瑞士选民否决驱逐犯轻罪外国人立法建议</a>
 </h2>
