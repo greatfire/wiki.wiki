@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥斯卡“小金人”各得其主</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）享有全球最重要电影艺术奖声名的奥斯卡奖第88届颁奖典礼洛杉矶当地时间周一凌晨在全场欢声雷动中结束，全部20个奖项名花有主，以人性虐待为题材的《惊爆焦点》（Spotlight）获最佳影片奖；曾5次问鼎未果的好莱坞著名影星莱奥纳多·迪卡普里奥以在充满荒蛮气氛的《神鬼猎人》（The Revenant）中的绝佳演技终于如愿以偿，成为最新影帝，带给人们不少谈资。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19081370/19081260" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19081260_404,00.jpg" alt="88. Oscarverleihung Oscars Bester Schauspieler Leonardo DiCaprio" title="最新影帝迪卡普里奥"></a>
+<p>最新影帝迪卡普里奥</p>
+</div> 
+<p>
+德国影人无一建树。</p>
+<p>
+以下是本届奥斯卡金像奖主要得奖人及作品名单：</p>
+<p>
+最佳影片： 《惊爆焦点Spotlight》</p>
+<p>
+最佳导演：阿列杭德罗·Ｇ·伊纳里图（Alejandro G. Inarritu）（《神鬼猎人The Revenant》）</p>
+<p>
+最佳男主角：列奥纳多·迪卡普里奥（Leonardo DiCaprio）（《神鬼猎人The Revenant》）　　</p>
+<p>
+最佳女主角：布莉·拉森（Brie Larson）（《房间Room》）#b #</p>
+<p>
+最佳男配角：马克·赖伦斯（Mark Rylance）（《间谍桥Bridge of Spies》）</p>
+<p>
+最佳女配角：艾丽西亚·维肯德尔（Alicia Vikander）（《丹麦女孩 The Danish Girl》）</p>
+<p>
+最佳改编剧本：《大卖空 The Big Short》</p>
+<p>
+最佳原创剧本：《惊爆焦点Spotlight》</p>
+<p>
+最佳外语片：《索尔之子 Son of Saul》（匈牙利）<br><br>
+最佳摄影：《惊爆焦点Spotlight》</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19081370/19081262" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19081262_404,00.jpg" alt="88. Oscarverleihung Oscars Bester Film Spotlight" title="《惊爆焦点》获最佳影片奖"></a>
+<p>《惊爆焦点》获最佳影片奖</p>
+</div> 
+<p>
+最佳原创音乐：《八恶人 The Hateful Eight》<br><br>
+最佳剪輯：《疯狂麦斯 Mad Max》</p>
+<p>
+最佳视觉效果：《机械姬 Ex Machina》<br></p>
+
+<p>
+<em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I3vv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港书商桂民海等四人涉非法经营被捕</a>
 </h2>
 <p>
@@ -63,7 +119,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3lu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民滞留希腊 继续北上暂无望</a>
 </h2>
@@ -835,34 +891,6 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1HzyD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济的“五座大山”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）股市大起大落、人民币备受压力、债务急剧攀升。北京所面临的不单是25年来最低的经济增长率，同时还要多处"灭火"。</p>
-<p>
-<b>产能过剩：</b>经济学家认为，这是中国经济目前最严峻的问题。几乎所有重要的工业领域均存在严重的产能过剩。这意味着：生产设备过剩，工人冗余。中国欧盟商会周一（2月22日）发表的一项研究称，中国钢铁产能为11.4亿吨，但实际产量仅为8.13亿吨，这意味着存在3.27亿吨的过剩产能。北京要削减过剩的产能，受到地方政府的巨大阻力。地方担心，如果数百万人失业，可能会危及社会稳定。</p>
-<p>
-<b>股市：</b>自2014年中，上证指数在一年内上升150%，特别是中小股民加入炒股狂潮，甚至借钱炒股。果不其然，泡沫破裂，自去年夏天以来，股市跌了近一半。专家称，中国政府应对股市危机表现不佳。禁售令、熔断机制、"国家队"购股--北京希望救市，却适得其反，市场不安情绪加重。刚刚过去的周末，中国证监会主席肖刚被免职。但这能否重建股民的信任，充满疑问。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19066129/18894926" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18894926_401,00.jpg" alt="China Stahlwerk in Beijing" title="如果数百万人失业，可能会危及社会稳定"></a>
-<p>如果数百万人失业，可能会危及社会稳定</p>
-</div> <p>
-<b>外贸：</b>中国外贸的下滑趋势难以抑止。1月进口同比下降14.6%，出口下降6.6%。出口业面临的最大挑战是世界经济疲软，需求减弱。北京冀求改变经济增长模式，从"世界工厂"转型为创新性企业。此外，加强服务业以促进内需。但改革需要时间。</p>
-<p>
-<b>人民币：</b>一年之内，人民币兑美元贬值约5%。越来越多的投机者认为，下降趋势还将持续。1月底，美国知名对冲基金经理凯尔·巴斯（Kyle Bass）预测，未来三年，人民币将贬值四成。"金融界巨鳄"索罗斯也表示，中国经济硬着陆"在所难免"。中国央行试图抛售巨额外汇储备，以稳定人民币。过去12个月，中国外汇储备急速缩水逾5000亿美元，至目前的3.3万亿美元。</p>
-<p>
-<b>债务：</b>中国的债务上升速度惊人，自2007年以来已经翻了一倍还要多。特别是国企债务和地方债务令人忧心。2008年以来，国企和地方政府仍继续举债，以基建项目保经济增长率。经济学家估测，至2019年，中国整体债务水平将达到国民生产总值的283%。未来数年，中国银行将不得不面对更多的呆账坏账出现。</p>
-<p>
-<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
