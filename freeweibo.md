@@ -54,7 +54,7 @@
 </h2>
 <p>//@埃玛Emma:向后倒，再倒，对，倒，倒，倒～ [霹雳]//@切维农:股市反映了民意，呵呵//@法律及其价值://@崔小平律师:转发微博<br><br>RE: 经济形势越是严峻，越要加强改革开放的力度，安抚并吸引境内外的投资者，可是现在，却重提意识形态的斗争，把任志强打成＂资本翻天派＂，这和救巿的努力不是南辕北辙嘛？<br><img src="http://ww4.sinaimg.cn/large/9154fba0jw1f1g3zzucnoj20hs0vkq7n.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947847387442529" target="freeweibo-mirror">SPAM 发微博会被删，转图呢</a>
 </h2>
