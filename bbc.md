@@ -57,7 +57,7 @@
 </h2>
 <p>台湾鸿海集团并购日本企业夏普一案，鸿海28日表示双方协议已无设定期限。夏普则是在29日也在官网上证实此事。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>周一（2月29日）发生在中国的一起小学袭击案已经造成了10名学生受伤，持刀行凶的男子已经自杀身亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160229_coc_chinese_characters" target="bbc-mirror">大家谈中国：简繁争论何时了 简繁混用又何妨</a>
 </h2>
