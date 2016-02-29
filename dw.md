@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I47k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港立法会补选 泛民当选 本土派票数猛增</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)此次补选获胜的参选人是公民党的杨岳桥，获票37%，即约16万票。排名第二的则是建制派政党民建联的周浩鼎，得票约15万。值得注意的是，排名第三的是本土民主前线的24岁参选人梁天琦，获得了6.65万票，远远多于外界之前的预测。梁天琦参与了几星期前的旺角冲突案，并被起诉暴动罪。</p>
+<p>
+新界东选区内居住有大量中产阶级选民，因此该选区直接议席通常都由泛民派获得。此次公民党参选人守住了汤家骅辞去的席位，也意味着泛民派保住了在立法会中的议案否决权。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19082096/19082141" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19082141_404,00.jpg" alt="Alvin Yeung Hong Kong Wahlen Gruppenbild " title="24岁的本土派参选人梁天琦获得了15%的选票，远远超出之前的预测。"></a>
+<p>24岁的本土派参选人梁天琦获得了15%的选票，远远超出之前的预测。</p>
+</div> <p>
+争取香港更多自治权利、甚至独立的本土派之票数增加，彰显了香港政坛当前的紧张态势。不少支持本土派的民众都担心今后北京会更加频繁地干涉香港事务。而对于香港泛民派政治力量而言，2014年占中运动后，本土派的迅速抬头，也说明部分民众不再满意于泛民派的处事手法。</p>
+<p>
+本土前线力量的梁天琦在补选结果揭晓后对外界表示，过去总是被其他政党、政府以及主流媒体蔑称为暴动者，"现在我们获得了6.6万票。"他还表示，人民不会害怕政府，而是政府应当害怕人民。</p>
+<p>
+而获胜的泛民派参选人杨岳桥则谨慎地与本土派保持距离。他说，泛民派与本土派加起来的票数不少，这反映了非常严重的管治问题。败选的建制派参选人周浩鼎则表示，尊重民众的决定。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E4%BC%9A%E8%A1%A5%E9%80%89-%E6%B3%9B%E6%B0%91%E4%B8%BB%E6%B4%BE%E7%89%88%E5%9B%BE%E5%8A%BF%E6%8E%80%E6%B4%97%E7%89%8C/a-19069842" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港立法会补选 泛民主派版图势掀洗牌 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港立法会补选本周日举行，泛民主派与建制派积极争取关键一席。不过，自旺角骚乱事件发生，传统泛民选情出现暗涌，内哄或使建制派渔人得利。选举结果也影响今年9月立法会选举，泛民在议会的版图势必洗牌。 (24.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E6%9C%AC%E5%9C%9F%E6%B0%91%E4%B8%BB%E5%89%8D%E7%BA%BF%E5%8F%91%E8%B5%B7%E4%BA%BA%E9%BB%84%E5%8F%B0%E4%BB%B0%E8%A2%AB%E6%8D%95/a-19065072" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港“本土民主前线”发起人黄台仰被捕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港本土派组织“本土民主前线”的发起人黄台仰周日被捕。他被指涉嫌煽动暴动。据报道，警方在其藏身处发现可用于制造爆炸物的化学品。 (22.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B0%86%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E5%BD%92%E5%92%8E%E4%BA%8E%E6%BF%80%E8%BF%9B%E5%88%86%E7%A6%BB%E5%88%86%E5%AD%90/a-19047857" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京将旺角骚乱归咎于“激进分离分子”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港中联办主任张晓明周日表示对旺角骚乱事件感到“震惊和痛心”，并对“激进分离分子”予以谴责。港首梁振英也强调，抗议者多为无业游民，不代表香港民意。 (14.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E6%9C%AC%E5%9C%9F%E6%B4%BE%E5%8F%91%E8%A8%80%E4%BA%BA%E7%A7%B0%E5%AE%81%E4%B8%BA%E7%8E%89%E7%A2%8E/a-19043650" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旺角骚乱：本土派发言人称“宁为玉碎”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周初发生的旺角骚乱，香港警方至今已经拘捕64人。本周四，被控“暴动罪”的37人在出庭应讯后获准保释。 此外，一名“学民思潮”成员被控参与暴动，而“本土民主前线”则发表一段其发言人录制的音频，称“宁为玉碎，不为瓦全”。 (11.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>9月换届风向标</strong></p>
+<p>
+香港政治分析人士林和立认为，此次补选结果，一方面让泛民派重拾信心，另一方面也说明，本土派政治势力正在迅速抬头。他说："香港本土民主前线的选票远远超过了此前的预期，这说明'香港优先'的思潮正在年轻人中间迅速扩散。"林和立还认为，此次补选是今年9月即将举行的立法会换届选举的风向标，届时本土派的支持度可能会进一步上升。黄之峰所在的学民思潮也会参加9月的换届选举。</p>
+<p>
+香港《苹果日报》则刊发评论指出， "如今，本土派学运已成势，而'厌中抗中'的伞兵团体及学民思潮对泛民若即若离；在九月选举前，泛民政党必须对本土运动作出回应。"</p>
+<p>
+而亲北京的《大公报》社论，则直接将矛头指向本土派政治力量，认为其上位会导致香港"停摆"："值得警惕的是，此次补选出现一个危险讯号，以煽动对立、以渲染暴力为宗旨的极端本土势力，凭藉旺角暴力事件获得极大传媒关注并成功"上位"，所获的选票亦出乎许多人的意料。这种现象背后所反映出来的问题，同样值得各界深思。而香港市民同样需要严肃思考，如果任由这股极端势力上升到立法会层面、与目前的反对派势力"合流"，则后果将不堪设想。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I46D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜仁前主席赫内斯重获自由</a>
 </h2>
 <p>
@@ -216,7 +291,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3vv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港书商桂民海等四人涉非法经营被捕</a>
 </h2>
@@ -803,68 +878,6 @@ rechts
 标题为《得拆墙》（Die Mauern sollen fallen）的文章写道，最大的反对声音来自那些在高楼大厦购买了私人住房的人们以及在郊区守卫森严的封闭式小区中拥有单户住宅的居民。他们认为当时买房的时候，小区街道的使用权和绿地的使用权都包括在购房资金在内："这可能是些让人棘手的诉讼案件。甚至最高法院都已介入并且做出承诺，将会密切关注计划落实的全过程要依法进行。"<br><br></p>
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3Lk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20公报:用一切政策措施拼经济</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）彭博社周六（2月27日）披露，G20公报称，20国集团与会各方同意使用一切政策上的措施，推行结构性改革，为提振经济增长，"单独或共同"加强投资并保持金融稳定。公报还称，财政政策应被"灵活"运用。</p>
-<p>
-彭博社引述公报称，"虽然全球经济复苏仍在继续，但发展仍不均衡，未达到强劲、可持续和平衡发展的目标。""全球经济下行风险和脆弱性加大。"</p>
-<p>
-G20会议之际，正值全球市场对主办国中国经济增长减缓的恐惧、9年来美国首次升息、日本经济再度出现负增长。</p>
-<p>
-上周经合组织下调了2016年全球经济增长预估值，从3.3%下修至3.0%。</p>
-<p>
-<strong>分歧</strong></p>
-<p>
-然而，就如何对症下药"应对全球经济增长预测减慢"的问题，与会各方在讨论中出现了分歧。</p>
-<p>
-周五（2月26日）会议召开首日，德国财长朔伊布勒就表示，试图通过宽松的货币政策提振经济可能会适得其反。这位财长还表示，"以负债融资为依托的政府支出模式已经走到末路。货币和金融政策也已经达到其极限。"他反对推行一致的经济刺激措施。</p>
-<p>
-欧元集团主席迪塞尔布洛姆表示，货币刺激政策仍然是一个有效工具。</p>
-<p>
-法国财长萨潘在接受美国CNBC采访时表示，共同提振经济还有很长路要走，"我们在这里不是在探讨一个全球性财政刺激方案。我们根本没到达那一步。在法国，我们还没有办法做到。其他国家有更多的能力，他们可以利用'更有效的方法'来支持全球经济增长。"</p>
-<p>
-《华尔街日报》文章分析称，萨潘所说的"其他国家"中显然包括中国。中国人民银行行长周小川在周五的讲话中传递出有信心的讯息，他表示，如果有需要的话，中国有采取进一步货币政策行动的余地。</p>
-<p>
-美国财长雅各布·卢周六对法新社记者表示，运用所有可行的政策杠杆，这点越来越重要。这意味着推行货币政策和结构性改革。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19079120/19076341" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19076341_401,00.jpg" alt="Shanghai G20 Finanzminister und Notenbankchef Treffen Schäuble" title="德国财长朔伊布勒（中）出席会议"></a>
-<p>德国财长朔伊布勒（中）出席会议</p>
-</div> <p>
-<b>"地缘政治和过度汇率波动"加剧全球经济风险</b></p>
-<p>
-此外，公报还指出，地缘政治动荡已成为全球经济风险面临的一大挑战，并承认，英国可能退出欧盟（Brexit）和欧洲的难民危机会也会给欧洲乃至全球经济带来风险。</p>
-<p>
-在谈及汇率市场的波动加剧时，公报称，过度的汇率波动会破坏经济稳定，"我们将密切关注外汇市场，将抑制竞争性货币贬值。"</p>
-<p>
-<b>中国不搞竞争性货币贬值</b></p>
-<p>
-但公报并未明确指出对中国经济的任何担忧，尽管2015年中国的经济增长率创下25年来最低。</p>
-<p>
-有普遍担心认为，中国可能会进一步容许人民币贬值，以解救其苦苦挣扎的出口经济。但中国官员否认，政府有这样的计划。</p>
-<p>
-中国央行行长周小川周五曾表示，"从基本面看人民币不具备持续贬值的基础，中国不会利用竞争性货币贬值提振我们出口竞争力的优势。"</p>
-<p>
-<strong>担忧被夸大？</strong></p>
-<p>
-德国央行行长魏德曼（Jens Weidmann）在周六G20会议上表示，对金融市场和全球经济状况的担忧被夸大。他说，“在我看来，没有理由把经济前景看的太过黯淡。”</p>
-<p>
-魏德曼还在周六G20会议结束后的记者会上表示，对放松货币政策能战胜结构性问题持怀疑态度。他不认为欧洲央行将在下月对经济预估做重大调整。<br><br>
-此外，魏德曼否认货币政策是治愈全球经济问题的灵药。新浪财经引述魏德曼的话称，“只有当改革提速，前景才会有所改善”。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<br></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
