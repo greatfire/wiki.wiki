@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160229/t29oscars/" target="nyt-mirror">直播：第88届奥斯卡颁奖礼</a>
+</h2>
+<p>2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。“小李”能否最终夺下影帝桂冠，最佳影片花落谁家？纽约时报中文网将为您带来即时报道。                Noel West for The New York Times                西尔莎·罗南、埃迪·雷德梅尼、艾丽西亚·维坎德                2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。“小李”能否最终夺下影帝桂冠，最佳影片花落谁家？纽约时报中文网将为您带来最新进展。获奖名单：（更新中）最佳原创剧本：《聚焦》最佳改编剧本：《大空头》最佳女配角：艾丽西亚·维坎德《丹麦女孩》最佳服装设计：《疯狂的麦...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160229/t29oscars/" target="nyt-mirror">直播：第88届奥斯卡获奖名单</a>
 </h2>
 <p>“小李”能否最佳男主角最终夺下影帝桂冠，最佳影片花落谁家？纽约时报中文网将为您即时更新获奖名单。                Noel West for The New York Times                西尔莎·罗南、埃迪·雷德梅尼、艾丽西亚·维坎德                2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。“小李”能否最佳男主角最终夺下影帝桂冠，最佳影片花落谁家？纽约时报中文网将为您带来最新进展。获奖名单：（更新中）最佳原创剧本：《聚焦》最佳改编剧本：《大空头》最佳女配角：艾丽西亚·维坎德《丹麦女孩》相关文章:第88届奥斯卡奖提名纽约时报中文网 国际...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160229/t29oscar-redcarpet/" target="nyt-mirror">现场：2016年奥斯卡颁奖礼红毯</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160203/c03bahamar/" target="nyt-mirror">中企深陷巴哈马烂尾度假村泥潭</a>
 </h2>
 <p>中建公司承建了一座巨型度假村，却与合伙人产生纠纷，项目迟迟未能完工甚至申请破产。这彰显出中国在海外投资遭遇的挑战：语言文化障碍、缺乏监管以及面临贪污指控。                Jennifer Jett/The New York Times                2015年4月，位于巴哈玛群岛拿骚的巴哈-玛度假村正在海滩上布置棕榈树，该项目后来陷入停滞。                巴哈马群岛拿骚——在巴哈马找了一年工作后，特雷·贝塞尔(Trei Bethel)终于时来运转。这个梦寐以求的机会就是巴哈-玛度假村(Baha Mar)的巴哈马年轻员工培训项目。在白沙无垠的凯布尔...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160204/c04taiwan/" target="nyt-mirror">台湾白色恐怖记忆：迟到的家书</a>
-</h2>
-<p>白色恐怖时期，上千名被指控为中共从事间谍活动的台湾人被处决。近年来遇害者的临终信件重现人间。这些信件不仅是历史的记录，更是逝者临终前对家人的爱意表达。                                                                    Billy H.C. Kwok for The New York Times                    郭素珍正在台北料理她的花园。她的父亲于1952年在台湾政治迫害行动中被处决。                                        Billy H.C. Kwok for T...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
