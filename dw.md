@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I4F5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德迈齐埃要北非国家接回移民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联邦内政部长德迈齐埃（ Thomas de Maizière）周日启程前往北非国家进行访问，首站抵达摩洛哥首都拉巴特。由于德国计划将阿尔及利亚、摩洛哥和图尼西亚改列为"安全国家"，联邦政府希望能与上述国家就接收本国公民进行谈判。</p>
+<p>
+德迈齐埃在出访之前已经清楚表明："我们需要摩洛哥迅速采取行动。我也支持将摩洛哥列为安全国家，如突尼斯和阿尔及利亚一样。与此同时，我们需要彻底落实遣返工作，其中包括让这些国家在其公民无法在德取得庇护后，将他们接收回国。"</p>
+<p>
+<b>神秘的移民潮</b></p>
+<p>
+联邦移民局今年年初所公布的数据引发了不少人的担忧。数据显示，长时间以来，每月只有几百名摩洛哥难民在德国登记，但突然间却出现数千摩洛哥难民涌入德国的现象。过去几个月，来自阿尔及利亚的移民也比去年多出三到四倍。但德迈齐埃指出，这些国家并未出现局势突然恶化的迹象。</p>
+<p>
+德迈齐埃在展开北非访问行程前表达了德国的立场称："在我看来，这三国都是安全国家。"他强调，这些近期内大举来到德国的移民"没有机会留在这里"。</p>
+<p>
+据信从北非来的德国的移民实际数字比统计的更多。德迈齐埃推测，许多北非国家的年轻男子是伪装成叙利亚人来到德国，自称在离开家园时未携带任何身份文件。科隆跨年夜性骚扰事件的一些犯案者也声称来自叙利亚，实际上多数是北非人士。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19082551/19005817" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19005817_401,00.jpg" alt="Flüchtlinge aus Nordafrika in Chemnitz" title="北非人士在德国获得避难身份的机会微乎其微"></a>
+<p>北非人士在德国获得避难身份的机会微乎其微</p>
+</div> <p>
+<b>快速有效率的遣返工作</b></p>
+<p>
+突尼斯、阿尔及利亚和摩洛哥公民在德国获得避难身份的机会微乎其微。突尼斯人申请避难被批准的机率只有0.2%，摩洛哥人则为3.7%。总体而言，在德国约有20万人被认定"必须离境"，其中很多人来自北非国家。虽然德国与阿尔及利亚和摩洛哥为接回移民签署了协议，但实际在遣返北非移民时却遭遇阻碍，因为上述北非国家缺乏接回本国公民的意愿。</p>
+<p>
+因此，德国内政部长此次访问北非三国将会谈及此议题。德迈齐埃表示，毕竟"依照国际法，所有国家都有义务接回自己的公民"。他指出，德国已做好提供协助的准备，但北非国家必须更快速、有效率地处理此事。</p>
+<p>
+德国联邦经合部部长穆勒（Gerd Müller）此前也访问了北非国家，并且在出访时谈及移民议题。他在谈话中表现出双方的共同合作存在很大的可能性，同时也对未被善用的机会表示遗憾。</p>
+<p>
+德迈齐埃则表示，德国有意在反恐工作上与北非国家进行合作："北国国家也受到威胁，而我们愿支持你们打击恐怖主义。"因此，德国外长此次出访北非三国将着重于安全及移民议题。在结束对摩洛哥的访问后，德迈齐埃将依序前往阿尔及利亚和突尼斯。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I4EG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前薄熙来心腹吴文康二审维持原判</a>
 </h2>
 <p>
@@ -42,7 +82,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4DT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大学生“认罪”：窃取朝鲜宣传标语</a>
 </h2>
@@ -407,7 +447,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I3lu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民滞留希腊 继续北上暂无望</a>
 </h2>
@@ -830,35 +870,6 @@ rechts
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3Yp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗选举：改革派大胜</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周日（2月28日）公布的伊朗议会选举计票结果显示，改革派占据多数议会席位。德黑兰选区选票计票结果显示，改革派和温和派获得全部30个议会席位。</p>
-<p>
-截至目前，伊朗议会290个席位中德黑兰选区的席位属于保守派。此次选举中力挺温和派总统鲁哈尼的“希望名单”改革派阵营得以顽胜，也证明鲁哈尼总统的改革政策获得支持。</p>
-<p>
-伊朗专家委员会选中，两名改革派的支持率也明显高于强硬派。前总统拉夫桑贾尼（Ayatollah Akbar Hashemi Rafsandschani）和现总统鲁哈尼暂时领先。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19079931/19079240" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19079240_401,00.jpg" alt="Hassan Rouhani Iran Parlamentswahlen" title="改革派总统鲁哈尼"></a>
-<p>改革派总统鲁哈尼</p>
-</div> <p>
-由什叶派高级神职人员组成的专家委员会享有宪法赋予的巨大权力，负责遴选最高精神领袖。由88名代表组成的该机构虽然不会直接参与政治话题，不过拉夫桑贾尼或者鲁哈尼的胜利意味着，伊朗极端保守派神职人员的影响力会大大减弱。</p>
-<p>
-对许多观察人士来说，伊朗此次议会选举结果可以看到，温和派鲁哈尼的政策是否得到多数伊朗人的支持。本周六，这名伊朗总统对选民的投票积极性表示高兴："选民们如此积极，投票站延长开放直至深夜。"他还表示，选举是民主的基础，伊朗如果要与外界接近，民主是必不可少的。</p>
-<p>
-根据伊朗内政部发布的数据，全国约5500万登记选举选民中大约3300万投出选票，参选率约为60%。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

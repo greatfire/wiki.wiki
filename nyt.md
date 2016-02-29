@@ -134,13 +134,13 @@
 </h2>
 <p>尼古拉斯·冈萨雷斯博士因游走在正统肿瘤学和替代医学之间而引人注目。他对癌症、尤其是终末期癌症的治疗既为其赢得了名望，也给他带来争议。他倡导营养疗法，而非化疗。                Stuart Bradford                                 去年7月，尼古拉斯·冈萨雷斯(Nicholas Gonzalez)博士去世，没有引起多少瞩目。《纽约时报》杂志(The New York Times)和其他大多数主流媒体都没有为他发布讣告。然而冈萨雷斯博士在癌症界却因其游走于正统肿瘤学和替代医学(alternative medicine，现在称为补充医学[com...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160228/t28iht-reyburn15/" target="nyt-mirror">给时代精神标一个价签</a>
 </h2>
 <p>对全球经济放缓的担忧使拍卖行拍卖额大幅下降，艺术收藏依然是一种赌博行为。但依然有新上市的当代艺术家作品受到收藏者青睐，艺术市场也在寻求当代艺术交易新模式。                Adrian Ghenie                艾德里安·格尼的《1937年的向日葵》。                                    Phoebe Collings-James and Arcadia Missa, Photo by Lucie McLaughlin                    菲比·柯林斯-詹姆斯的《啊我亲爱的小柑橘》。              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160228/c28yuan/" target="nyt-mirror">周小川回应中国外汇储备及人民币贬值担忧</a>
 </h2>
