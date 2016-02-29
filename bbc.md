@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_japan_dialogue" target="bbc-mirror">中国高官对日本表示有意举行高层次对话</a>
+</h2>
+<p>中国外交部部长助理孔铉佑与日本外务省审议官杉山晋辅会面，转达了北京有意举行中日外长对话的意愿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election" target="bbc-mirror">香港立法会补选：泛民杨岳桥当选　本土派高票落败</a>
 </h2>
 <p>香港立法会新界东补选由杨岳桥为公民党夺回议席，泛民主派由此保住了9月换届选举前在议会中的否决权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_hongkong_by_election" target="bbc-mirror">香港补选立法会议席“事涉泛民否决权”</a>
 </h2>
 <p>香港举行立法会新界东地方直选补选，这次选举关乎泛民主派能否在9月全面改选前维持其否决议案能力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160227_us_south_carolina_primary" target="bbc-mirror">美国大选：民主党在南卡州举行初选</a>
-</h2>
-<p>美国民主党总统竞选人希拉里和桑德斯在南卡罗来纳州的初选中面对面竞争。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
