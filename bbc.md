@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
+</h2>
+<p>北京市西城区人民政府称，任志强“在网上持续公开发布违法信息和错误言论并产生恶劣影响”，将按党纪对任志强作出严肃处 理。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_philippines_japan_defense_pact" target="bbc-mirror">日本与菲律宾签署协议向菲提供国防设备</a>
 </h2>
 <p>分析认为，同为美国盟友的这两个亚洲邻国由于担心中国在南中国海有争议领土的强令立场而令他们感到警觉。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_russia_moscow_murder" target="bbc-mirror">俄女子疑放火烧屋并“斩首”幼童被收押</a>
+</h2>
+<p>在网上发表的业余拍摄视频则是显示一名似乎是嫌疑人的女子，在地铁站外高喊伊斯兰教的口号--“真主至大”。她还说，自己是“恐怖分子”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160229_oscar_results" target="bbc-mirror">六次入围 迪卡普里奥获得奥斯卡金像奖</a>
+</h2>
+<p>里昂纳多·迪卡普里奥在《神鬼猎人》（The Revenant）中的表演终于为他赢得了奥斯卡最佳男主角奖。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_video_gated_communities_responses" target="bbc-mirror">跟封闭住宅小区说再见？好像很难！</a>
 </h2>
@@ -111,29 +129,11 @@
 </h2>
 <p>中国媒体播发香港铜锣湾书店股东桂民海承认干犯“非法经营罪”的最新采访，三名被捕店员也首次出镜。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election" target="bbc-mirror">香港立法会补选：泛民杨岳桥当选　本土派高票落败</a>
 </h2>
 <p>香港立法会新界东补选由杨岳桥为公民党夺回议席，泛民主派由此保住了9月换届选举前在议会中的否决权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_shooting" target="bbc-mirror">美国女警官上岗第一天遭枪击身亡</a>
-</h2>
-<p>现年28岁的金敦（Ashley Guindon）女士是在前往佛吉尼亚州伍德里奇处理一起家庭纠纷时遭遇不测的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ren_zhiqiang_background" target="bbc-mirror">新闻背景：雷人雷语任志强</a>
-</h2>
-<p>商界精英？敢言大炮？近日遭中国当局严厉封杀的任志强到底何许人也？又发表过哪些惊人言论呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228" target="bbc-mirror">专访：自由台湾党喷漆诉求“转型正义”</a>
-</h2>
-<p>台湾228周年之际发生不少激进行为，自由台湾党主席对BBC中文谈及他们的诉求。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
