@@ -27,7 +27,7 @@
 </h2>
 <p>商界精英？敢言大炮？近日遭中国当局严厉封杀的任志强到底何许人也？又发表过哪些惊人言论呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228" target="bbc-mirror">专访：自由台湾党喷漆诉求“转型正义”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国政府朝鲜半岛事务特别代表武大伟周日与韩国官员会谈，双方就朝核与导弹挑衅以及联合国安理会的对朝制裁之后韩半岛的局势进行了磋商。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ana_228_healing" target="bbc-mirror">二二八：两边都说不能忘记但是距离很远</a>
 </h2>
