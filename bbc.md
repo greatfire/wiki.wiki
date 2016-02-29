@@ -27,7 +27,7 @@
 </h2>
 <p>香港立法会新界东补选周一清晨完成开票，泛民派杨岳桥击败建制派周浩鼎，本土派梁天琦则获第三高票。BBC中文网采访不同立场选民并分析选举结果。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_japan_dialogue" target="bbc-mirror">中国高官对日本表示有意举行高层次对话</a>
 </h2>
