@@ -75,7 +75,7 @@
 </h2>
 <p>北京市西城区人民政府称，任志强“在网上持续公开发布违法信息和错误言论并产生恶劣影响”，将按党纪对任志强作出严肃处 理。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_google_hangout" target="bbc-mirror">视频直播：习近平反腐与中国式腐败调查</a>
 </h2>
