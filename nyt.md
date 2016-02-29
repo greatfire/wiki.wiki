@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160229/t29oscars/" target="nyt-mirror">2016奥斯卡：“小李”称帝，《聚焦》获最佳影片</a>
+</h2>
+<p>2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。《聚焦》获最佳影片，莱昂纳多·迪卡普里奥、布丽·拉尔森分获影帝影后，伊纳里图凭借《荒野猎人》获最佳导演。                Patrick T. Fallon for The New York Times                马克·里朗斯凭借《间谍之桥》获得最佳男配角，这是他的第一座小金人。                                    Patrick T. Fallon for The New York Times                    艾丽西亚·维坎德凭借《丹麦女孩》获得奥斯卡最...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160228/t28well-straddling/" target="nyt-mirror">用灌肠治疗癌症的另类疗法</a>
 </h2>
 <p>尼古拉斯·冈萨雷斯博士因游走在正统肿瘤学和替代医学之间而引人注目。他对癌症、尤其是终末期癌症的治疗既为其赢得了名望，也给他带来争议。他倡导营养疗法，而非化疗。                Stuart Bradford                                 去年7月，尼古拉斯·冈萨雷斯(Nicholas Gonzalez)博士去世，没有引起多少瞩目。《纽约时报》杂志(The New York Times)和其他大多数主流媒体都没有为他发布讣告。然而冈萨雷斯博士在癌症界却因其游走于正统肿瘤学和替代医学(alternative medicine，现在称为补充医学[com...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04zhang/" target="nyt-mirror">怀旧与超现实，张小涛的现代中国</a>
 </h2>
 <p>张小涛成长于文革时代，经历过残酷的高考。他的动画作品追忆了时代的狂热和黯淡，同时探索了中国匆忙的现代化之路，展示追求财富与成功的压力如何冲击着人们的内心。                Sim Chi Yin for The New York Times                “残酷的高考和我父亲那一代的狂热信仰有多相似？”                                    Sim Chi Yin for The New York Times                    中国艺术家张小涛在自己位于北京的工作室里。他原先是个画家，现在专注于数字动画影片制作。...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160226/c26db-chinamarkets/" target="nyt-mirror">沪指暴跌6.4%，中国股市再现危机</a>
-</h2>
-<p>中国股市周四再次大幅下跌，沪指跌幅达6.4%，深指跌7.3%。此次暴跌发生在证监会前主席肖刚被免职不到一周，反映出投资者对中国经济仍缺乏信心。香港——中国证券行业最高监管者下台刚几天、20国集团会议即将在上海召开之际，中国股市周四暴跌。此次大跌逆转了本月农历新年假期过后股市的一部分涨幅。上海综合指数在经历了整个二月份的小幅度缓慢持续上涨之后，当日以下跌6.4％收盘。深综指下跌了7.3％。小公司的创业板指数也受到重创，以7.6％的跌幅收盘。股市大幅下跌的时间颇为尴尬，不到一周前，一直在努力增强人们对其管理经济能力的信心的中国领导层，换下了证券监督管理委员会主席肖钢。肖钢承担了放大中国股市动荡的大...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
