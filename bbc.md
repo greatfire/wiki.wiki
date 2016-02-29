@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160229_uk_museum_theft_conviction" target="bbc-mirror">英国发生中国文物盗窃大案14人被定罪</a>
+</h2>
+<p>英国伯明翰刑事法院判定4名男子参与策划从英国的博物馆盗窃中国文物罪名成立，使得这个犯罪团伙的14名成员最终全部被定罪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_uk_china_libo_reaction" target="bbc-mirror">李波称“放弃居英权” 英外交部做出回应</a>
 </h2>
 <p>香港铜锣湾书店股东李波接受媒体采访时表示，有人炒作他的居英权，令事情变得复杂，因此决定放弃居英权，并已通知英方。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>台湾鸿海集团并购日本企业夏普一案，鸿海28日表示双方协议已无设定期限。夏普则是在29日也在官网上证实此事。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
 </h2>
@@ -123,19 +129,13 @@
 </h2>
 <p>周一（2月29日）发生在中国的一起小学袭击案已经造成了10名学生受伤，持刀行凶的男子已经自杀身亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160229_coc_chinese_characters" target="bbc-mirror">大家谈中国：简繁争论何时了 简繁混用又何妨</a>
 </h2>
 <p>近日由于香港政府在一份咨询文件中，提到“学生在掌握繁体字后，亦应具备认读简化字的能力”，要求中小学生学习认读简体字，而引起媒体舆论的又一次关注和争论。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_wuwenkang_boxilai" target="bbc-mirror">中国媒体报道称薄熙来秘书受贿被判无期</a>
-</h2>
-<p>中国的媒体报道说，前重庆市委书记薄熙来的秘书吴文康因为接受贿赂，被吉林高级人民法院判处无期徒刑确定。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
