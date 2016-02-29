@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_video_gated_communities_responses" target="bbc-mirror">跟封闭住宅小区说再见？好像很难！</a>
+</h2>
+<p>中国当局要求“原则上不再建设封闭住宅小区”一石激起千层浪，在小区密集的北京，市民们是怎么看的呢？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160229_press_review" target="bbc-mirror">英媒：&quot;鼻毛视频&quot;提醒中国人勿忘污染</a>
 </h2>
 <p>文章说，中国的环境团体为了提醒人们不要忘记空气污染特意制作出一部标新立异的鼻毛短视频。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">港媒：“香港警方在中国大陆与李波会面”</a>
 </h2>
 <p>根据报道，李波还说会在事件解决之后返回香港，也不需要香港特区政府的协助，并请警方不要透露他身处的地方。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">香港铜锣湾书商李波：已经决定放弃居英权</a>
+</h2>
+<p>李波还表示，自己是“偷渡”前往内地的，是“自愿返回内地配合调查的”。“（这）是我个人行为，我从来没有‘被绑架’或者‘被失踪’”。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>“脱北者”朴妍美（ Yeonmi Park）来自和中国一江之隔的朝鲜惠山市。尽管出生在大饥荒时期的1993年，由于父亲在政府工作并从事走私副业，朴妍美从小生活在一个相对富裕的朝鲜家庭里。然而随着她父亲在2002年因走私金属被捕入狱，朴妍美的家境江河日下。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_cr_china_korea" target="bbc-mirror">点评中国：中国应帮韩国实现朝鲜半岛统一</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_swiss_vote" target="bbc-mirror">瑞士选民否决驱逐犯轻罪外国人立法建议</a>
 </h2>
 <p>根据右翼瑞士人民党提出的立法建议，任何在10年内犯下两次微小罪行的外国人将被自动驱逐，不得上诉，这些罪行包括驾车超速以及同警察争吵。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_iran_tehran_reformist_win" target="bbc-mirror">伊朗选举：改革派赢取德黑兰全部30席</a>
-</h2>
-<p>改革派总统鲁哈尼及其盟友囊括德黑兰在议会的全部席位。分析人士称此结果非常重要，因为首都议员通常决定议会的政治走向。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_renzhiqiang_weibo" target="bbc-mirror">中国网信办指责任志强微博“影响恶劣”</a>
-</h2>
-<p>中国国家信息办公室发言人姜军说，由于知名地产商人任志强持续在微博发表违法信息，下令腾讯、新浪关闭其账号。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
