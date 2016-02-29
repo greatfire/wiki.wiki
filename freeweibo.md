@@ -32,11 +32,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3947981440750844" target="freeweibo-mirror">组织无法知道他的思想状况，要靠群众举报，知道了不能谈心红脸出…</a>
+</h2>
+<p>组织无法知道他的思想状况，要靠群众举报，知道了不能谈心红脸出汗解决，要找新浪帮忙，最后批评他都不说找个有出色的理论家，让团里人冲在前面。最后退休党员组织关系在街道儿，居然要惊动区委。郭子仪怎么说的，“杀个老卒，至于吗？”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3947971818857546" target="freeweibo-mirror">SPAM 粗制滥造啊[偷笑] //@女神读书会:#要嫁就嫁习…</a>
 </h2>
 <p>SPAM 粗制滥造啊[偷笑] //@女神读书会:#要嫁就嫁习大大这样的人#活久见！竟然有这样一首歌：《要嫁就嫁习大大这样的人》   本神已经不知道该说什么了！你们说说[笑cry][笑cry]要唱，尼玛，好歹曲子编好，换个人唱！！</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947961723331987" target="freeweibo-mirror">他们明明说了假话，结果他们在文革后说自己敢于坚持说真话……/…</a>
 </h2>
@@ -84,7 +90,7 @@
 </h2>
 <p>SPAM 谁说女儿不如男。<br><br>RE: 懒得说话，看图。<br><img src="http://ww2.sinaimg.cn/large/006iSYgSgw1f1gcj2u3a1j30hn0qognw.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947924221733873" target="freeweibo-mirror">SPAM [赞][哈哈]//@西城老罗:好胃口啊小芮</a>
 </h2>
@@ -108,13 +114,13 @@
 </h2>
 <p>懒得说话，看图。<br><img src="http://ww2.sinaimg.cn/large/006iSYgSgw1f1gcj2u3a1j30hn0qognw.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947911282822205" target="freeweibo-mirror">回复@指尖上的会计:自觉抵制文革是每个国人的良知和底线。中国…</a>
 </h2>
 <p>回复@指尖上的会计:自觉抵制文革是每个国人的良知和底线。中国承受不起再来一次文革，哪怕仅仅是对文革的恐惧……//@指尖上的会计:难得现在还有人这么说。<br><br>RE: 【批评任志强不能无限“上纲上线”】光明网署名“戚桂锋”文章称，“这与国内外颠覆势力的愿望和利益是根本对立的，作为代言人的任志强跳出来任性反党也就不足为怪了。” 在依法治国的今天，不应乱扣“国外颠覆势力代言人”这样的大帽子，否则岂非文革遗风？2016年是文革爆发50周年，历史殷鉴必须铭记<br><img src="http://ww4.sinaimg.cn/large/709b1d0egw1f1gb6nu69dj2089064glp.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3947910972489889" target="freeweibo-mirror">历史学者炮轰首席大法官！</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3947907964699748" target="freeweibo-mirror">要完，能走快走 //@酱块小脑型:我想逃，没钱//@陈茂来-…</a>
 </h2>
 <p>要完，能走快走 //@酱块小脑型:我想逃，没钱//@陈茂来-:没查到，乱套了！ //@香港报社70:[吃惊] //@章诒和:这是真的吗？震惊//@挺住围脖: 广大人民群众发自内心地高呼习主席万寿无疆<br><br>RE: 坚决拥护！ http://t.cn/R2W6Yvd<br><img src="http://ww1.sinaimg.cn/large/48996f31jw1f1g6xv13ghj20zk0qojx7.jpg"></p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3947902021748029" target="freeweibo-mirror">【批评任志强不能无限“上纲上线”】光明网署名“戚桂锋”文章称…</a>
-</h2>
-<p>【批评任志强不能无限“上纲上线”】光明网署名“戚桂锋”文章称，“这与国内外颠覆势力的愿望和利益是根本对立的，作为代言人的任志强跳出来任性反党也就不足为怪了。” 在依法治国的今天，不应乱扣“国外颠覆势力代言人”这样的大帽子，否则岂非文革遗风？2016年是文革爆发50周年，历史殷鉴必须铭记<br><img src="http://ww4.sinaimg.cn/large/709b1d0egw1f1gb6nu69dj2089064glp.jpg"></p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
