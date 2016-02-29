@@ -33,7 +33,7 @@
 </h2>
 <p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_philippines_japan_defense_pact" target="bbc-mirror">日本与菲律宾签署协议向菲提供国防设备</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国、韩国选择加强制裁，独立、权威观察人士对此却心存疑虑：“惩罚受虐狂”？过往经验表明，金家人好像是软硬不吃。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election_analysis" target="bbc-mirror">香港补选：选民“理性”考量　本土第三势力待观察　</a>
 </h2>
