@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_228_japanese" target="bbc-mirror">专访青山惠昭：首位因228事件获赔的日本人</a>
+</h2>
+<p>72岁的青山惠昭参加追悼仪式后向BBC中文网记者表示，这次能够平反他父亲的冤屈，他觉得来台湾参加仪式很值得。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160229_uk_museum_theft_conviction" target="bbc-mirror">英国发生中国文物盗窃大案14人被定罪</a>
 </h2>
 <p>英国伯明翰刑事法院判定4名男子参与策划从英国的博物馆盗窃中国文物罪名成立，使得这个犯罪团伙的14名成员最终全部被定罪。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>目前在马其顿希腊边界附近希腊一侧有大约7000名移民，其中许多人来自叙利亚和伊拉克，他们希望进入欧洲北部。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_occupy_huang_trial" target="bbc-mirror">港“冲击广场”案开审 黄之锋等三人不认罪</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>在网上发表的业余拍摄视频则是显示一名似乎是嫌疑人的女子，在地铁站外高喊伊斯兰教的口号--“真主至大”。她还说，自己是“恐怖分子”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160229_oscar_results" target="bbc-mirror">六次入围 迪卡普里奥获得奥斯卡金像奖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">香港铜锣湾书商李波：已经决定放弃居英权</a>
 </h2>
 <p>李波还表示，自己是“偷渡”前往内地的，是“自愿返回内地配合调查的”。“（这）是我个人行为，我从来没有‘被绑架’或者‘被失踪’”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_haikou_primary_assault" target="bbc-mirror">中国海口小学袭击案：10学生受伤 凶手自杀</a>
-</h2>
-<p>周一（2月29日）发生在中国的一起小学袭击案已经造成了10名学生受伤，持刀行凶的男子已经自杀身亡。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
