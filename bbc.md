@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_renzhiqiang_china_state_media" target="bbc-mirror">中国媒体观察:“党媒姓党”搅翻的舆论场</a>
+</h2>
+<p>“任大炮”炮轰“党媒姓党”，招致微博帐号的关停和中国媒体的集体“围剿”，搅翻了中国互联网线上和线下的舆论场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_haikou_primary_assault" target="bbc-mirror">中国海口小学袭击案：10学生受伤 凶手自杀</a>
+</h2>
+<p>周一（2月29日）发生在中国的一起小学袭击案已经造成了10名学生受伤，持刀行凶的男子已经自杀身亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160229_coc_chinese_characters" target="bbc-mirror">大家谈中国：简繁争论何时了 简繁混用又何妨</a>
 </h2>
 <p>近日由于香港政府在一份咨询文件中，提到“学生在掌握繁体字后，亦应具备认读简化字的能力”，要求中小学生学习认读简体字，而引起媒体舆论的又一次关注和争论。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>中国外交部部长助理孔铉佑与日本外务省审议官杉山晋辅会面，转达了北京有意举行中日外长对话的意愿。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_bookstore_row_china" target="bbc-mirror">香港铜锣湾书店案：桂民海受访“承认非法经营罪”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_passport_hongkong" target="bbc-mirror">台湾国护照贴纸发起人：无需去港澳硬碰硬</a>
 </h2>
 <p>发起在台湾护照上贴“台湾国”贴纸的“老丹”告诉BBC中文网为何呼吁“战友们暂时不要贴台湾国贴纸前往港澳”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_china_south_korea" target="bbc-mirror">中国特使访问韩国 商讨对朝制裁后局势</a>
-</h2>
-<p>中国政府朝鲜半岛事务特别代表武大伟周日与韩国官员会谈，双方就朝核与导弹挑衅以及联合国安理会的对朝制裁之后韩半岛的局势进行了磋商。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ana_228_healing" target="bbc-mirror">二二八：两边都说不能忘记但是距离很远</a>
-</h2>
-<p>台湾的二二八事件到今年已经69年，从1995年政府开始正式纪念与赔偿也过了20年，但伤口却没有愈合。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
