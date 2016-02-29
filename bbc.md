@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_leonardo_oscar" target="bbc-mirror">童星、银幕情圣通往奥斯卡影帝的坎坷路</a>
+</h2>
+<p>拿下2016年奥斯卡金像奖影帝终于让中国称为“小李”的莱昂纳多·迪卡普里欧在闯关五次之后如愿以偿。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_us_student_korea_confession" target="bbc-mirror">美国学生在朝鲜电视台承认“偷窃标语”</a>
 </h2>
 <p>美国大学生沃姆比尔出现在朝鲜的国家媒体中，承认自己试图从旅店偷盗一份宣传材料。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>台湾鸿海集团并购日本企业夏普一案，鸿海28日表示双方协议已无设定期限。夏普则是在29日也在官网上证实此事。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
 </h2>
@@ -93,19 +99,19 @@
 </h2>
 <p>周一（2月29日）发生在中国的一起小学袭击案已经造成了10名学生受伤，持刀行凶的男子已经自杀身亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160229_coc_chinese_characters" target="bbc-mirror">大家谈中国：简繁争论何时了 简繁混用又何妨</a>
 </h2>
 <p>近日由于香港政府在一份咨询文件中，提到“学生在掌握繁体字后，亦应具备认读简化字的能力”，要求中小学生学习认读简体字，而引起媒体舆论的又一次关注和争论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_wuwenkang_boxilai" target="bbc-mirror">中国媒体报道称薄熙来秘书受贿被判无期</a>
 </h2>
 <p>中国的媒体报道说，前重庆市委书记薄熙来的秘书吴文康因为接受贿赂，被吉林高级人民法院判处无期徒刑确定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_ana_renziqiang_political" target="bbc-mirror">分析：“揪出”任志强 警示挑战习权威者</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国、韩国选择加强制裁，独立、权威观察人士对此却心存疑虑：“惩罚受虐狂”？过往经验表明，金家人好像是软硬不吃。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election_analysis" target="bbc-mirror">香港补选：选民“理性”考量　本土第三势力待观察　</a>
-</h2>
-<p>香港立法会新界东补选周一清晨完成开票，泛民派杨岳桥击败建制派周浩鼎，本土派梁天琦则获第三高票。BBC中文网采访不同立场选民并分析选举结果。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
