@@ -57,7 +57,7 @@
 </h2>
 <p>中国外交部部长助理孔铉佑与日本外务省审议官杉山晋辅会面，转达了北京有意举行中日外长对话的意愿。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_bookstore_row_china" target="bbc-mirror">香港铜锣湾书店案：桂民海受访“承认非法经营罪”</a>
 </h2>
