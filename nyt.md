@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160229/t29oscars/" target="nyt-mirror">“小李”终获奥斯卡影帝，《聚焦》夺最佳影片</a>
+</h2>
+<p>2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。《聚焦》获最佳影片，莱昂纳多·迪卡普里奥、布丽·拉尔森分获影帝影后，伊纳里图凭借《荒野猎人》获最佳导演。                Patrick T. Fallon for The New York Times                莱昂纳多·迪卡普里奥凭《荒野猎人》获得最佳男主角。                                    Patrick T. Fallon for The New York Times                    布丽·拉尔森凭借《房间》获得最佳女主角。          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160229/t29oscars/" target="nyt-mirror">2016奥斯卡：“小李”称帝，《聚焦》获最佳影片</a>
 </h2>
 <p>2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。《聚焦》获最佳影片，莱昂纳多·迪卡普里奥、布丽·拉尔森分获影帝影后，伊纳里图凭借《荒野猎人》获最佳导演。                Patrick T. Fallon for The New York Times                马克·里朗斯凭借《间谍之桥》获得最佳男配角，这是他的第一座小金人。                                    Patrick T. Fallon for The New York Times                    艾丽西亚·维坎德凭借《丹麦女孩》获得奥斯卡最...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160203/t03bullfight/" target="nyt-mirror">“斗牛之神”何塞：用玩命战胜死亡</a>
 </h2>
 <p>托马斯的斗牛表演就像是野性的芭蕾，融合了优雅、无畏、时机选择和献祭的元素。多年来他被视为斗牛运动的救世主，凭借勇敢和技艺激发观众的热情，但他也会经历低谷。                Adriana Zehbrauskas for The New York Times                2016年1月31日，西班牙的传奇斗牛士何塞                                    Adriana Zehbrauskas for The New York Times                    墨西哥城，一张宣传周日斗牛赛的纪念海报。最近几年，这种演出...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160104/c04zhang/" target="nyt-mirror">怀旧与超现实，张小涛的现代中国</a>
-</h2>
-<p>张小涛成长于文革时代，经历过残酷的高考。他的动画作品追忆了时代的狂热和黯淡，同时探索了中国匆忙的现代化之路，展示追求财富与成功的压力如何冲击着人们的内心。                Sim Chi Yin for The New York Times                “残酷的高考和我父亲那一代的狂热信仰有多相似？”                                    Sim Chi Yin for The New York Times                    中国艺术家张小涛在自己位于北京的工作室里。他原先是个画家，现在专注于数字动画影片制作。...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
