@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">港媒：“香港警方在中国大陆与李波会面”</a>
+</h2>
+<p>根据报道，李波还说会在事件解决之后返回香港，也不需要香港特区政府的协助，并请警方不要透露他身处的地方。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_haikou_primary_assault" target="bbc-mirror">中国海口小学袭击案：10学生受伤 凶手自杀</a>
 </h2>
 <p>周一（2月29日）发生在中国的一起小学袭击案已经造成了10名学生受伤，持刀行凶的男子已经自杀身亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160228_oscar_preview" target="bbc-mirror">奥斯卡金像奖即将揭晓《神鬼猎人》大热</a>
 </h2>
 <p>由里昂纳多·迪卡普里奥主演的《神鬼猎人》（The Revenant）入围最佳影片、最佳导演和最佳男主角奖提名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_passport_hongkong" target="bbc-mirror">台湾国护照贴纸发起人：无需去港澳硬碰硬</a>
-</h2>
-<p>发起在台湾护照上贴“台湾国”贴纸的“老丹”告诉BBC中文网为何呼吁“战友们暂时不要贴台湾国贴纸前往港澳”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
