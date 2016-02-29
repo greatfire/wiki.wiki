@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_us_student_korea_confession" target="bbc-mirror">美国学生在朝鲜电视台承认“偷窃标语”</a>
+</h2>
+<p>美国大学生沃姆比尔出现在朝鲜的国家媒体中，承认自己试图从旅店偷盗一份宣传材料。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
 </h2>
 <p>北京市西城区人民政府称，任志强“在网上持续公开发布违法信息和错误言论并产生恶劣影响”，将按党纪对任志强作出严肃处 理。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_japan_dialogue" target="bbc-mirror">中国高官对日本表示有意举行高层次对话</a>
 </h2>
 <p>中国外交部部长助理孔铉佑与日本外务省审议官杉山晋辅会面，转达了北京有意举行中日外长对话的意愿。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_bookstore_row_china" target="bbc-mirror">香港铜锣湾书店案：桂民海受访“承认非法经营罪”</a>
-</h2>
-<p>中国媒体播发香港铜锣湾书店股东桂民海承认干犯“非法经营罪”的最新采访，三名被捕店员也首次出镜。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
