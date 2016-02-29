@@ -45,7 +45,7 @@
 </h2>
 <p>在网上发表的业余拍摄视频则是显示一名似乎是嫌疑人的女子，在地铁站外高喊伊斯兰教的口号--“真主至大”。她还说，自己是“恐怖分子”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160229_oscar_results" target="bbc-mirror">六次入围 迪卡普里奥获得奥斯卡金像奖</a>
 </h2>
