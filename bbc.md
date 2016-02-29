@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/02/160229_coc_chinese_characters" target="bbc-mirror">大家谈中国：简繁争论何时了 简繁混用又何妨</a>
+</h2>
+<p>近日由于香港政府在一份咨询文件中，提到“学生在掌握繁体字后，亦应具备认读简化字的能力”，要求中小学生学习认读简体字，而引起媒体舆论的又一次关注和争论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_north_korea_defectors" target="bbc-mirror">朴妍美：在美国大学读经济学的“脱北者”</a>
+</h2>
+<p>“脱北者”朴妍美（ Yeonmi Park）来自和中国一江之隔的朝鲜惠山市。尽管出生在大饥荒时期的1993年，由于父亲在政府工作并从事走私副业，朴妍美从小生活在一个相对富裕的朝鲜家庭里。然而随着她父亲在2002年因走私金属被捕入狱，朴妍美的家境江河日下。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_cr_china_korea" target="bbc-mirror">点评中国：中国应帮韩国实现朝鲜半岛统一</a>
 </h2>
 <p>最近，由于朝鲜再次进行核试验并发射卫星而使得朝鲜半岛形势骤然紧张，一方面韩美主张严厉制裁朝鲜，另一方面中国一如既往的不愿意过分施压朝鲜。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/02/160229_fooc_north_korea" target="bbc-mirror">记者来鸿：金正恩爱胡萝卜还是服大棒？</a>
+</h2>
+<p>美国、韩国选择加强制裁，独立、权威观察人士对此却心存疑虑：“惩罚受虐狂”？过往经验表明，金家人好像是软硬不吃。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election_analysis" target="bbc-mirror">香港补选：选民“理性”考量　本土第三势力待观察　</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_macau_corruption" target="bbc-mirror">澳门前检察长何超明涉贪 被刑事调查</a>
 </h2>
 <p>何超明生于澳门，从中国西南政法大学毕业，曾获得北京大学法律学院经济法博士学位，可谓“根正苗红”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160228_ryanair_stag_party_diversion" target="bbc-mirror">单身派对喝醉　英国男致瑞安航空转降被捕　</a>
-</h2>
-<p>六名参加单身派对的英国男子因酒醉闹事，导致所搭乘的瑞安航空转降德国柏林，随后被警方逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_china_judge_murder" target="bbc-mirror">中国北京女法官被枪杀“昌平法官”成敏感词</a>
-</h2>
-<p>北京警方证实一名女法官被枪杀，中国最高法院称是当事人谋害主审法官，“昌平法官”一词被微博屏蔽。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_president_ma" target="bbc-mirror">马英九出席任内最后一次228事件纪念仪式</a>
-</h2>
-<p>台湾总统马英九，出席任内最后一次228事件纪念仪式，会中他表示政府长期以来持续表示歉意，并推动真相公开。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
