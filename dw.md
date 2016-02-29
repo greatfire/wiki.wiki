@@ -60,6 +60,49 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1I4LD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民被困希腊 欧洲上演人道主义灾难</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2月29日当地时间中午，数百名被困在希腊-马其顿边境走廊伊多美尼（Idomeni）的难民占据了连接希腊和马其顿的铁路轨道。约300名来自伊拉克和叙利亚的难民冲破警察的封锁线，占据了路轨。据报道，他们试图推倒铁丝网。为阻止这些难民，马其顿警察使用了催泪瓦斯。多家媒体播报的新闻画面上可以看到，难民们躲避催泪雾团，一些妇女儿童绝望哭泣。</p>
+<p>
+此前有消息称马其顿重新开放了边界。希腊电视新闻的画面上可以看到有难民高呼"我们可以过去了！"但希腊边界警察并未证实这一推测，表示边界依然关闭，何时开放不得而知。</p>
+<p>
+一名希腊边境警察向德国新闻杂志《明镜周刊》表示，和自己一样的许多同事体力已经严重透支，他们从去年8月坚守在这里，每天负责数千难民的登记安置和转送工作。这位警员同时批评希腊政府没有对难民安置工作进行足够的协调和关心，他说，“没有一位希腊政府官员到这里来看看这的情况！”</p>
+<p>
+《明镜周刊》记者在伊多美尼边境走廊看到，在“医生无疆界”救援组织的帐篷前排起长队，不少妇女带着生病的子女等待医治。当地急需基本的食品和医药物资。希腊方面显然已没有人力物力解决滞留难民的饮食起居需求。</p>
+<p>
+<b>数千人翘首等待</b></p>
+<p>
+警方估计，在希腊和马其顿边境希腊一侧仍有六千多难民在帐篷中过夜，等待过境。希腊媒体报道，同时有数千人正在前往希腊北部，希望能够继续前往中欧国家。希腊警方称上周六，约300名伊拉克和叙利亚难民获准进入马其顿，而周日这个数字几乎为零。周日夜间又有近300人被放行。凌晨4点后边界再次关闭。</p>
+<p>
+继塞尔维亚、克罗地亚、奥地利和斯洛文尼亚之后，马其顿作为所谓"巴尔干线路"的首站，也开始实施难民入境的每日最高限额。此外该国几乎只允许叙利亚和伊拉克难民过境。多数难民从土耳其进入希腊，希望继续前往中欧和北欧。据希腊方面提供的数字，目前有22000难民被困该国境内，无法继续旅程。雅典政府警告，到今年3月，这一数字可能增加至7万。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19082931/19082125" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19082125_401,00.jpg" alt="Griechenland Flüchtlinge stürmen die Grenze zu Mazedonien" title="难民试图推倒铁丝网"></a>
+<p>难民试图推倒铁丝网</p>
+</div> <p>
+<b>到达难民不断增加</b></p>
+<p>
+希腊境内难民的境况越来越艰难。港口城市比雷埃乌斯（Piräus）政府称，过去几天又有1800名难民从土耳其渡过爱琴海到达该市。该市和首都雅典的多个收容所都已人满为患。雅典市中心出现了混乱场面，据目击者称，数百名难民，包括带着幼童的家庭在市中心的维多利亚广场露宿。</p>
+<p>
+希腊还首次发生了疑似排外背景的纵火案。上周末希腊北部两处计划改建为难民收容所的仓库遭不明身份者纵火。其中位于Giannitsa市的一座原由军队使用的库房几乎完全被毁。希腊政府计划将该市的两座废弃军营改建为容纳4000名难民的收容所。</p>
+<p>
+<b>沿线国家闭关政策</b></p>
+<p>
+雅典政府批评奥地利的闭关政策，要求欧盟整体参与克服难民危机的行动，并得到德国政府的支持。德国总理默克尔周日再次表示支持希腊并拒绝制定接纳难民的上限。德国外长施泰因迈尔（Frank-Walter Steinmeier）对希腊《新闻报》（Ta Nea）表示，只有欧洲国家齐心协力，才能取得持续性的进展。欧盟不能牺牲希腊的利益来解决难民问题，而是必须提供帮助。同时希腊也必须做好份内的工作，包括对难民的登记和管理。</p>
+<p>
+上周，奥地利没有邀请德国和希腊参加一个西巴尔干国家难民问题会议，尽管这两个国家在难民危机中是受到冲击最大的。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I4LD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民被困希腊 占据边境铁路线抗议</a>
 </h2>
 <p>
@@ -97,7 +140,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4Ln?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：奥斯卡礼赞真相</a>
 </h2>
@@ -139,7 +182,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4IE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强：努力缩减过剩产能 正确处理失业问题</a>
 </h2>
@@ -835,102 +878,6 @@ rechts
 位于美国东南部的南卡州许多民主党选民是非洲裔美国人。看来，他们对希拉里给予了明显更大的支持。据初步分析，较年长的非洲裔民主党选民几乎100%投票给了希拉里。</p>
 <p>
 这是继爱荷华、内华达州之后，希拉里取得的第三个初选胜利。迄今为止，桑德斯仅在新罕布什尔州获胜。下周"超级星期二"将有11个联邦州举行民主党初选。11月8日将举行总统大选。现任总统奥巴马在连任后已无法再参选。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I2xZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：空气污染加速中国认可巴黎气候协议</a>
-</h2>
-<p>
-<p>
-<b>德国之声:巴黎气候保护协议被许多人形容为里程碑和拐点。中国对这份协议是怎样看待的呢？</b></p>
-<p>
-<b>李莉娜：</b>我觉得，我们同样认为巴黎协议是历史性的外交成就，尤其是和哥本哈根相比较的话。巴黎协议重新树立了人们对多边环保进程的信心。但我们也相信巴黎只是第一步，最重要的事情是我们如何来落实巴黎协议的内容，如何做的更多。因为我们知道目前各国提出的气候保护目标和巴黎协议的共同保护目标并不一致。所以每个国家必须付出更大的努力，也包括我自己的国家中国。因为它是全球主要经济体和排放国之一。</p>
-<p>
-<b>德国之声:比较中国政府的官方态度和公民社会的态度时，在认知和兴趣点上有什么区别吗？</b></p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19077621/18914399" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18914399_404,00.jpg" alt="Frankreich Cop21 Klimagipfel in Paris Klimaabkommen beschlossen" title="李莉娜表示，巴黎只是万里长征第一步"></a>
-<p>李莉娜表示，巴黎只是万里长征第一步</p>
-</div>
-<p>李莉娜：我看不出有什么区别。从哥本哈格会议召开以来，中国政府对气候问题看法逐渐转变。比如说，如果你去北京或在那里生活，你会知道空气污染给当地人带来了怎样的危害，这是当前中国经济及发展模式的负面结果之一。每个人都可以看到它、呼吸它、批评它。所以，我认为这政府内部也意识到了这种经济模式的影响或代价。所以国际气候保护政策的内容和当前中国的政治经济结构比较吻合。这也是中国政府为什么对气候保护态度更开放，行动更积极的原因。这不仅仅与国际社会的期待有关，它本身也需要为自己的民众打造一个清洁的、可持续发展的社会和经济模式。</p>
-<p>
-<b>德国之声:你认为中国会很快通过巴黎气候协议吗？</b></p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E6%B0%94%E5%80%99%E5%B3%B0%E4%BC%9A%E6%9C%80%E7%BB%88%E9%80%9A%E8%BF%872%E5%BA%A6%E4%BF%9D%E6%8A%A4%E5%8D%8F%E5%AE%9A/a-18914164" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎气候峰会最终通过“2度”保护协定</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经过了极其艰难的冲刺阶段，巴黎气候大会终于做出了能够影响人类未来生存状况的决定。与会的196名国家代表投票通过了雄心勃勃的巴黎气候保护协议。 (12.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4%E6%8C%87%E6%95%B0%E6%8E%92%E5%90%8D%E5%B0%8F%E5%B9%85%E4%B8%8A%E5%8D%87/a-18903012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的气候保护指数排名小幅上升</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周二，环保组织“德国观察”以及“气候变化行动网络”在巴黎气候峰会上发布本年度的气候保护指数。中国、美国以及德国的排名都有所改善。排名最靠前的则依次是丹麦、英国以及瑞典。 (08.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%9B%BE%E9%9C%BE%E8%BF%9E%E7%88%86%E8%A1%A8-%E7%99%BE%E5%A7%93%E6%97%A0%E5%A5%88%E9%BD%90%E7%9B%BC%E9%A3%8E%E6%9D%A5/a-18886038" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京雾霾连爆表 百姓无奈齐盼风来</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京自上周以来罕见严重雾霾天，在周二（12月1日）也不见好转。 (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B0%94%E5%80%99%E4%BF%9D%E6%8A%A4%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E6%8C%91%E6%88%98/a-18881752" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国气候保护面临哪些挑战？ </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国是全球污染环境最严重的国家之一，也是温室气体排放大户。中国政府已经公布了到2030年实现二氧化碳总排放开始降低的目标。然而中国能源转型面临诸多挑战。
-(28.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>李莉娜：我对中国通过该协议持比较乐观的态度。中国对这个多边进程仍然非常关注。这也取决于包括美国、欧盟在内的其它主要参与国会采取什么样的行动。我从美国同事那里听说他们对美国不久后将通过该协议持乐观态度，有可能在联合国4月正式签署仪式召开之前。所以，希望中国的速度能和美国一样。</p>
-<p>
-<b>德国之声:中国是今年</b><b>G</b><b>20国集团的轮值主席国。气候保护登上了议事日程吗？</b></p>
-<p>
-<b>李莉娜：</b>是的，有趣的是目前中国的G20议程上有许多切入点。尤其是气候、能源以及和绿色融资、促进气候融资有关的议题。我认为中国有必要以之前G20集团主席国取得的成果为基础，比如说在基础设施建设以及能源方面所做出的举措。而且在此次会议是巴黎协议达成后第一次G20国峰会的背景下，中国必须保证G20集团的高层政治承诺以及新的措施与巴黎气候保护协议形成一致。</p>
-<p>
-<b>德国之声:一年后，德国将担任</b><b>G</b><b>20国集团主席国。你有没有看到德中两国已经就此开展双边合作？</b></p>
-<p>
-<b>李莉娜：</b>对此我抱有很大的希望。我认为这两个G20集团主席国相互协商的做法是互惠互利的。同样也对全球性合约以及落实2015年达成的可持续发展目标（SDGs）有利，对于在巴黎达成的气候保护承诺来说也同样如此。我认为目前已经有双边对话渠道正在探索如何让这种协商变为现实。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19077621/17687721" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17687721_404,00.jpg" alt="Symbolbild - Kohlekraftwerk China" title="李莉娜：中国必须保证G20集团的高层政治承诺以及新的措施与巴黎气候保护协议形成一致"></a>
-<p>李莉娜：中国必须保证G20集团的高层政治承诺以及新的措施与巴黎气候保护协议形成一致</p>
-</div> <b>德国之声:在中国制定政策方面，你对政府的环境和气候保护意识持乐观态度吗？</b>
-<p>
-<b>李莉娜：</b>我认为在过去几年中，可以看到一个积极的变化。但这种变化的起因是非常令人难过的：这就是空气污染对人身体健康的影响；一些地方煤炭工业的崩溃带来了就业和地方经济的难题。我认为，中国像其它国家一样正在进入改革阶段，必须关注改变现有的经济、工业化和城市化发展模式。我必须说我仍然持谨慎态度，因为这个过程不是一个直线性的进程。没有什么国家的成功经验可以借鉴，尤其是在中国经济、人口和能源消耗如此巨大的情况下。所以我认为中国正走在这条路的开端，会遭遇挫折。比如在各个层面上权衡利弊，也会给各种利益集团带来代价。但是这个国家和它不同的利益集团必须愿意继续这一进程，因为到最后这会让国家和社会迈上一个更好的台阶。</p>
-<p>
-<em>李莉娜是柏林Adelphi研究院的气候与环境问题分析专家。在过去的8年中，她就职于多家中国和德国的非政府组织。</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
