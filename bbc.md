@@ -33,7 +33,7 @@
 </h2>
 <p>分析认为，同为美国盟友的这两个亚洲邻国由于担心中国在南中国海有争议领土的强令立场而令他们感到警觉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_russia_moscow_murder" target="bbc-mirror">俄女子疑放火烧屋并“斩首”幼童被收押</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国外交部部长助理孔铉佑与日本外务省审议官杉山晋辅会面，转达了北京有意举行中日外长对话的意愿。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_bookstore_row_china" target="bbc-mirror">香港铜锣湾书店案：桂民海受访“承认非法经营罪”</a>
 </h2>
