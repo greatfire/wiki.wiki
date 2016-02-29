@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I3vv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港书商桂民海等四人涉非法经营被捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国媒体澎湃新闻社周日（2月28日）深夜发表一篇长篇报道引述办案机关指出，香港失踪书商桂民海（中国媒体称桂敏海）2015年10月前往中国，就11年前的车祸肇事潜逃一案向公安机关投案自首，在收监期间，桂敏海被发现涉非法经营罪的线索，被公安机关解回再审。</p>
+<p>
+自去年10月以来，香港铜锣湾书店总共有5人失踪，分别为桂民海、李波、吕波、林荣基和张志平。中国当局在二月初已证实，他们在大陆接受犯罪调查。该书店曾经发行大量针对大陆的批评性政治类书籍。</p>
+<p>
+中国官方媒体环球网周一清晨也报道称，桂民海为牟取非法利益，指使公司总经理吕波、下属铜锣湾书店店长林荣基等人，在明知书籍未取得新闻出版部门发行许可的情况下，以对书籍封面进行伪装的方式，躲避海关检查，通过邮寄方式大肆向大陆境内销售。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19081363/18989833" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989833_404,00.jpg" alt="China Staatsfernsehen - Gui Minhai " title="1月17日晚间，央视播出桂民海忏悔的短片"></a>
+<p>1月17日晚间，央视播出桂民海"忏悔"的短片</p>
+</div> 
+<p>
+报道还引述警方称，2014年10月以来，铜锣湾书店共向内地380名购书人邮寄书籍4000余册，涉及中国28个省市自治区。</p>
+<p>
+环球网的报道详述了持有瑞典国籍的桂民海11年前酒驾肇事后，"伪造身份复印件骗领中国驾照"并潜逃出境的过程。文章还介绍，吕波供述称是在桂民海指使下在内地银行开户，收取内地顾客的书款；而林荣基和张志平也分别供述了通过网络向内地销售书籍的流程。报道称，瑞典使领馆已派人对桂民海进行了领事探视。</p>
+<p>
+<b>三人有望于近日返港</b></p>
+<p>
+凤凰卫视周日晚间播放了长达近5分钟的最新采访视频。视频中，穿着灰色上衣的桂民海面无表情地表示："这种方式，没有经过中国有关部门的批准是违反中国法律的，所以我们几次商量、研究规避中国官方检查的方式，其中包括更换书籍封面，用深色尼龙袋包装书籍，来逃避安检X光检测。"他还在视频中交待了自己伪造身份证明的经过。</p>
+<p>
+凤凰卫视还播出了书店总经理助理张志平、总经理吕波和书店店长林荣基的自白画面。这是三人失踪后首次现身。张志平承认协助桂民海非法经营，并表示"自愿接受法律对我的处罚，我真正的悔过了" 。吕波在视频中指桂民海经常抄袭他人作品，当原创者发现后，他就百般抵赖。林荣基则表示，桂民海所写书籍都是胡乱编造，从网路下载或从杂志拼凑出来的，对社会造成很多谣言和不良影响，"我已经深刻认识到自己的错误，愿意接受处罚" 。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19081363/18969885" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969885_404,00.jpg" alt="Protest Demonstranten Hongkong " title="香港书商失踪案引发香港民众对“一国两制”的质疑"></a>
+<p>香港书商失踪案引发香港民众对“一国两制”的质疑</p>
+</div> 
+<p>
+澎湃新闻社在其报道中引述办案民警表示，林荣基、吕波、张志平"认罪态度较好，有机会获取保候审，有望在近日返回香港"。而报道只提及李波去年自愿回内地配合桂民海案调查，指证其涉嫌犯罪，并未交待李波处境。</p>
+<p>
+桂民海去年10月在泰国巴达雅的住处失踪，另外三人则是在中国大陆失去下落。1月17日晚间，央视播出桂民海"忏悔"的短片，他表示自己返回中国 "是来承担法律责任的"。而拥有英国籍的65岁李波是12月30日在香港消失无踪，许多人猜测他是遭中国在港的安全特务绑架，并对北京所承诺的"一国两制"提出质疑。</p>
+<p>
+欧洲议会已呼吁中方立即释放五名香港书商。英国、美国和瑞典官员也对此事表示高度关注。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I3lu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民滞留希腊 继续北上暂无望</a>
 </h2>
 <p>
@@ -815,79 +863,6 @@ G20会议之际，正值全球市场对主办国中国经济增长减缓的恐�
 <b>债务：</b>中国的债务上升速度惊人，自2007年以来已经翻了一倍还要多。特别是国企债务和地方债务令人忧心。2008年以来，国企和地方政府仍继续举债，以基建项目保经济增长率。经济学家估测，至2019年，中国整体债务水平将达到国民生产总值的283%。未来数年，中国银行将不得不面对更多的呆账坏账出现。</p>
 <p>
 <em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I1ZJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么仇外暴力多发生在德国东部？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）被纵火点燃的还未启用的难民住宅前，有一群人拍手称快。这令人悲伤的一幕并非个案，在一系列事件中，它标志了一个新的高峰。德国联邦内政部的统计显示，全国种族主义为背景的犯罪活动中，有一半发生在东部，去年更是同比增加了40%。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%AC%E6%98%AF%E5%90%8C%E6%A0%B9-%E7%9B%B8%E7%85%8E%E4%BD%95%E6%80%A5%E7%A7%BB%E6%B0%91vs%E9%9A%BE%E6%B0%91/a-19072473" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">本是同根 相煎何急？移民Vs难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>具有移民背景的德国公民对德国境内因战乱新涌入的难民、移民往往心生怨恨 – 这和主流群体没什么两样，虽然他们中许多原本就是难民出身。 (25.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E9%A2%84%E6%B5%8B%E6%95%B0%E5%B9%B4%E5%86%85%E6%94%B6%E5%AE%B9%E9%9A%BE%E6%B0%91%E6%95%B0%E9%87%8F%E5%8F%AF%E8%83%BD%E8%BE%BE%E5%88%B0360%E4%B8%87/a-19072128" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府预测数年内收容难民数量可能达到360万</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲难民危机有增无减，而对难民人数，谁都无法作出精确预测。联邦德国财政部估计，今后若干年，德国每年将迎来50万新难民。作为应对措施之一，目前，愿意回国的阿富汗人可获700欧元。
-(25.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%A4%96%E9%95%BF%E5%85%AC%E5%BC%80%E6%89%B9%E8%AF%84%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96/a-19070078" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利外长公开批评德国的难民政策</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在难民问题上德国同邻国奥地利发生严重分歧。维也纳目前每天只接收80名难民，并将多达3200名难民输送到德国。 (24.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-1991年，在萨克森州的鲍岑市，发生了袭击外国人集体宿舍的恶性事件。那时以后的25年里，一些社会、政治学者对发生此类暴力的根源以及仇外组织和党派的兴起进行了研究。他们得出的结论是：不是一种根源导致了结果，而是多种原因相互作用所致。</p>
-<p>
-1989年柏林墙倒塌后，原东德人民的生活发生了根本转变，本来封闭的民主德国变成了一个自由开放的社会，但经济的自由化带来的负面效应是产生了大量的失业。对当时的东部人而言，只熟悉计划经济的他们还从未有过失业的经验，尤其残酷的是，他们的职业和经历突然之间变得一钱不值。他们必须从头学起，一切从零开始。</p>
-<p>
-社会学家贝格利希（ David Begrich）认为，现在的东部人再次面临新的变化，难民当前，他们的主观感受是，又要失掉一切，又要从头开始。德累斯顿工业大学政治学教授弗兰德（Hans Vorländer）说，这种感受是失落、恐惧和被抛弃的混合体。</p>
-<p>
-德国统一后，从萨克森州和梅克伦堡-前波莫瑞州出走的人口最多，它给社会和经济都带来严重后果，很多人对前途不再有任何指望。</p>
-<p>
-凯姆尼茨工业大学研究极端主义的学者曼内维茨表示，那些主观上认为自己是社会转变牺牲品的人，会去汇合另外的同道，以平衡失落感。他们将自己的不满，发泄到所有的外国人身上，他们当中包括难民、其他宗教的信仰者比如穆斯林。</p>
-<p>
-二战以后，民主德国的外国人比例在2%到4%之间，除此之外，还有一些从社会主义友好国家招聘的合同工，他们来自越南、波兰、莫桑比克、匈牙利以及古巴等，但这些合同工住在特定的集体宿舍，同民德老百姓几乎没有接触。1988年之前甚至规定他们当中的妇女不准在东德生子。曼内维茨说，"民德奉行的是一种严格的外国人政策，将他们完全隔离起来，结果是，他们同当地人保持隔绝的状态。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19072273/18606843" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18606843_401,00.jpg" alt="Krawalle um Flüchtlingslager in Dresden" title="2015年德累斯顿一群人游行抗议修建难民营"></a>
-<p>2015年德累斯顿一群人游行抗议修建难民营</p>
-</div> <p>
-<b>全盘拒绝政治统治者</b></p>
-<p>
-民德国安部曾专门整理过针对纳粹标志的报告。耶拿大学社会学者克文特（Matthias Quent）证实说，那时的极端主义者就特别崇尚暴力。虽然肇事者都会被严厉惩罚，但他们的行动一般都不再提起，德国领导层这样做，老百姓也这样做。这也是指导性的安排。曼内维茨说，这就是说，人们在这里尚缺乏政治竞争的经验，他们从来还没有经历过意见交锋以及利益多元化的问题。这对老百姓造成的结果是：全盘拒绝政治统治者以及诉诸暴力，而不习惯动用讨论的机制。</p>
-<p>
-在萨克森州，极右的德国国家民主党在2004年到2014年通过选举进入州议会，2006年，该党进入梅克伦堡-前波莫瑞州议会。对国家民主党而来，这是选举的胜利，是极大的鼓舞，从而他们的极右思想也得到传播，甚至获得了某种地位。</p>
-<p>
-鉴于"Pegida"运动（"爱国欧洲人反对西方伊斯兰化"）的频繁活动和"德国选项党"的坐大，政治学者曼内维茨指出，这些人很容易找到同道，因此同过去相比，他们今天的恐惧程度要小得多。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>

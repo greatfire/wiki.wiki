@@ -110,7 +110,7 @@
 </h2>
 <p>美国宇航员斯科特‧凯利将于下周结束340天的太空之旅，返回地球。他也将创下NASA新纪录，成为在太空停留时间最久的美国宇航员。（中文网欢迎读者试译本文。）                NASA                美国宇航员斯科特‧凯利                摘要：下周，美国宇航员斯科特‧凯利就将结束340天的太空之旅，返回地球。他也将创下NASA新纪录，成为在太空时间最久的美国宇航员。研究人员还会对其进行身体检查，以探究宇航员在长时间太空飞行中的可能遇到的健康问题。In less than a week, Scott J. Kelly will once again fe...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160226/c26yuan/" target="nyt-mirror">中国官员透露经济对策，稳定币值增加开支</a>
 </h2>
