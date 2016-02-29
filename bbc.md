@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_cr_china_korea" target="bbc-mirror">点评中国：中国应帮韩国实现朝鲜半岛统一</a>
+</h2>
+<p>最近，由于朝鲜再次进行核试验并发射卫星而使得朝鲜半岛形势骤然紧张，一方面韩美主张严厉制裁朝鲜，另一方面中国一如既往的不愿意过分施压朝鲜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hongkong_by_election_analysis" target="bbc-mirror">香港补选：选民“理性”考量　本土第三势力待观察　</a>
 </h2>
 <p>香港立法会新界东补选周一清晨完成开票，泛民派杨岳桥击败建制派周浩鼎，本土派梁天琦则获第三高票。BBC中文网采访不同立场选民并分析选举结果。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>香港立法会新界东补选由杨岳桥为公民党夺回议席，泛民主派由此保住了9月换届选举前在议会中的否决权。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_shooting" target="bbc-mirror">美国女警官上岗第一天遭枪击身亡</a>
 </h2>
 <p>现年28岁的金敦（Ashley Guindon）女士是在前往佛吉尼亚州伍德里奇处理一起家庭纠纷时遭遇不测的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_ren_zhiqiang_background" target="bbc-mirror">新闻背景：雷人雷语任志强</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160228_taiwan_228_president_ma" target="bbc-mirror">马英九出席任内最后一次228事件纪念仪式</a>
 </h2>
 <p>台湾总统马英九，出席任内最后一次228事件纪念仪式，会中他表示政府长期以来持续表示歉意，并推动真相公开。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160228_us_election_south_carolina" target="bbc-mirror">美国2016大选：希拉里南卡州大胜桑德斯</a>
-</h2>
-<p>希拉里·克林顿在南卡罗来纳州的美国民主党总统初选中大胜劲敌桑德斯，为“超级星期二”鼓足士气。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
