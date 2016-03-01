@@ -56,7 +56,13 @@
 </h2>
 <p>纳塔莉·米勒毅然决然放弃硅谷一家创业公司的高薪，怀着奋斗者的理想，创立了一家志在改变职场性别文化的招聘网站。然而半年后，米勒意外地怀孕了。                Jason Henry for The New York Times                11月，纳塔莉·米勒在旧金山的一处共用工作空间。她当时已经怀有八个月的身孕，正在寻找投资者。                                    Jason Henry for The New York Times                    “对一个棕色皮肤的孕妇来说，在不利的情况下我还能坚持多久？...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160301/t01oscars-asians/" target="nyt-mirror">奥斯卡主持人调侃亚裔儿童惹众怒</a>
+</h2>
+<p>三个孩子被打扮成会计师领上台，直观展现了对亚裔的刻板成见；主持人还影射了亚洲的童工问题，在网络上备受抨击。批评者指出奥斯卡的族裔包容性应超越黑白。                Patrick T. Fallon for The New York Times                周日的奥斯卡颁奖礼上，主持人克里斯·洛克用扮演会计师的孩子开起了玩笑。                克里斯·洛克(Chris Rock)在周日主持奥斯卡颁奖礼时，对好莱坞和“奥斯卡太白了”(#OscarsSoWhite)大加抨击，这让他收获了不少好评。不过，他也因为有关亚裔美国人的言论面临指责。在原本应介绍...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160301/c01malaysia/" target="nyt-mirror">失踪马航乘客家属指责马拉西亚阻挠索赔</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160229/t29up-venture1/" target="nyt-mirror">准妈妈的硅谷创业记（上）</a>
 </h2>
 <p>纳塔莉·米勒毅然决然放弃硅谷一家创业公司的高薪，怀着奋斗者的理想，创立了一家志在改变职场性别文化的招聘网站。然而半年后，米勒意外地怀孕了。                Jason Henry for The New York Times                11月，纳塔莉·米勒在旧金山的一处共用工作空间。她当时已经怀有八个月的身孕，正在寻找投资者。                                    Jason Henry for The New York Times                    “对一个棕色皮肤的孕妇来说，在不利的情况下我还能坚持多久？...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160229/c29chinagraves/" target="nyt-mirror">中国继活人拆墙之后又要死人合葬</a>
-</h2>
-<p>面临人口压力下的土地短缺，中国政府出台新的殡葬指导意见，鼓励家庭成员合葬以及采用环保节约的方式处理遗体。这再次引发舆论不满，民众要求官员以身作则。                Johannes Eisele/Agence France-Presse — Getty Images                上海的一处公墓，一名工作人员在清扫墓碑。当前，中国政府正推广一种能够节约土地资源与保护环境的殡葬方式。                                    Adrian Bradshaw/European Pressphoto Agency               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
