@@ -69,13 +69,13 @@
 </h2>
 <p>台湾鸿海集团并购日本企业夏普一案，鸿海28日表示双方协议已无设定期限。夏普则是在29日也在官网上证实此事。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
 </h2>
 <p>北京市西城区人民政府称，任志强“在网上持续公开发布违法信息和错误言论并产生恶劣影响”，将按党纪对任志强作出严肃处 理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_google_hangout" target="bbc-mirror">视频直播：习近平反腐与中国式腐败调查</a>
 </h2>
