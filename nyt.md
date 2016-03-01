@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160301/t01googlecar/" target="nyt-mirror">谷歌无人车测试中与公交车相撞</a>
+</h2>
+<p>这起小车祸可能是首次由无人车失误引发的意外，但由于双方车速都不快，无人受伤。谷歌称为无人车是为了避免撞上路上的沙袋才发生撞车；此前测试中已发生多起小事故。                Gordon De Los Santos/Google                加州山景城，谷歌的一辆自动驾驶汽车。                加利福尼亚山景城，一辆正进行测试的谷歌无人驾驶汽车在城市车道上与公交车相撞。谷歌无人车自上路测试以来已发生十多起小型交通事故，而这场小车祸则可能是首次由无人车引发的意外。加州车管局周一披露了一份由谷歌撰写的报告，事故发生在2月14日，当时谷歌无人车的车速低于2...</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160301/cc01tb-flower/" target="nyt-mirror">一朵“最小”又“最大”的花（英文）</a>
 </h2>
 <p>科学家在菲律宾发现新的大王花物种Rafflesia consueloae。大王花是世界上最大的花，而新物种是至今发现的最小的大王花。（中文网欢迎读者试译本文。）                Edwino S. Fernando                在菲律宾发现的Rafflesia consueloae是目前发现的最小的大王花。                                    Biodiversity Research Laboratory/University of the Philippines                    两朵“同根生”的Raff...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160229/c29heng/" target="nyt-mirror">印度总理的难题：种姓制度顽疾难消（漫画）</a>
 </h2>
 <p>印度曾因种姓制度引发大规模抗议集会，反对这种社会等级制度所带来的不公平待遇。该如何处理这个敏感又棘手的问题，成为总理莫迪的难题。                                                印度变化中的社会种姓制度，成为总理纳伦德拉·莫迪(Narendra Modi)面前一个“不能触碰”的难题。相关文章:莫迪访华，中方展示中印悠久联系印度总理莫迪访华，彰显中印经济合作重要性奥巴马与莫迪能否借私交推动邦交莫迪访美讲演勾勒新印度愿景执政蜜月期已过，莫迪总理让印度人失望纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160229/c29chinapastor/" target="nyt-mirror">中国牧师因违抗十字架拆除令获刑14年</a>
-</h2>
-<p>据称他及妻子因违抗拆除十字架的命令而遭迫害。另一名基督教律师张凯近来在电视上认罪，称自己与外国团体勾结，煽动事端。近年来中国政府一直对基督教组织进行限制。                Didi Tang/Associated Press                2014年浙江省的一所教堂。基督徒堆积石块，防止机械设备入内拆除十字架。                北京——上周五，中国东南部一个省份的官方报纸报道，该省一家法院判处一位新教牧师有期徒刑14年，他妻子有期徒刑12年，罪名包括职务侵占、经济犯罪和聚众扰乱社会秩序。牧师包国华及其妻子邢文香的判决，是中国近期对神职人员及相关人士做...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
