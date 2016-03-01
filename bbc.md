@@ -39,7 +39,7 @@
 </h2>
 <p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>消息人士透露，美国、日本等四国与欧盟驻华使节最近联名致函中国公安部，表达对多部新法律的不安。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_france_calais_migrants" target="bbc-mirror">法拆除加莱难民营 抗议者与警方冲突</a>
 </h2>
