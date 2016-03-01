@@ -33,7 +33,7 @@
 </h2>
 <p>英国伯明翰刑事法院判定4名男子参与策划从英国的博物馆盗窃中国文物罪名成立，使得这个犯罪团伙的14名成员最终全部被定罪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_uk_china_libo_reaction" target="bbc-mirror">李波称“放弃居英权” 英外交部做出回应</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国大学生沃姆比尔出现在朝鲜的国家媒体中，承认自己试图从旅店偷盗一份宣传材料。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_honghai_group" target="bbc-mirror">鸿海宣布与夏普签约期限“无限期延长”</a>
 </h2>
