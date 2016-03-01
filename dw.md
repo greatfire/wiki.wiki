@@ -52,7 +52,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4ut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">取缔右翼NPD 德宪法法院开审</a>
 </h2>
