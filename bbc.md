@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_financial_scam" target="bbc-mirror">中国“邦家”百亿元集资诈骗案 24人被判刑</a>
+</h2>
+<p>广东“邦家”集资诈骗案涉及金额近百亿、受害人数达23万余人次，主犯被判处无期徒刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160301_people_guy_hibbert_interview" target="bbc-mirror">人物专访：他为什么写BBC剧集《独生子女》？</a>
 </h2>
 <p>BBC二台目前每周三正在播放连续剧One Child（《独生子女》），该片讲述被英国夫妇收养的华裔女孩梅（Mei）回广州营救被陷害而判死刑的亲弟弟的历程。</p>
@@ -87,13 +93,13 @@
 </h2>
 <p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相 电视政界议论纷纷</a>
 </h2>
 <p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_beijing_lianghui_drones_ban" target="bbc-mirror">北京“两会”期间禁飞无人机 商家用技术限飞</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_228_japanese" target="bbc-mirror">专访青山惠昭：首位因228事件获赔的日本人</a>
 </h2>
 <p>72岁的青山惠昭参加追悼仪式后向BBC中文网记者表示，这次能够平反他父亲的冤屈，他觉得来台湾参加仪式很值得。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160229_uk_museum_theft_conviction" target="bbc-mirror">英国发生中国文物盗窃大案14人被定罪</a>
-</h2>
-<p>英国伯明翰刑事法院判定4名男子参与策划从英国的博物馆盗窃中国文物罪名成立，使得这个犯罪团伙的14名成员最终全部被定罪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
