@@ -57,7 +57,7 @@
 </h2>
 <p>美国两党参选人聚焦3月1日，“超级星期二”或将决定他们选情的成败……</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_calais_demolition" target="bbc-mirror">移民危机：法国出动防暴警拆除加莱难民营</a>
 </h2>
