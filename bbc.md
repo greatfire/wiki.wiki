@@ -51,7 +51,13 @@
 </h2>
 <p>从制造业统计数据看，市场需求侧的疲软已传导至供应侧。路透社透露，今后2到3年内，处置“僵尸”国企可能涉及裁员总额达到500万-600万人处置。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相电视 政界议论纷纷</a>
+</h2>
+<p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相 电视政界议论纷纷</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_us_student_korea_confession" target="bbc-mirror">美国学生在朝鲜电视台承认“偷窃标语”</a>
 </h2>
 <p>美国大学生沃姆比尔出现在朝鲜的国家媒体中，承认自己试图从旅店偷盗一份宣传材料。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_honghai_group" target="bbc-mirror">鸿海宣布与夏普签约期限“无限期延长”</a>
-</h2>
-<p>台湾鸿海集团并购日本企业夏普一案，鸿海28日表示双方协议已无设定期限。夏普则是在29日也在官网上证实此事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
