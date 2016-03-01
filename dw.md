@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I4wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国加莱"丛林难民营"清除工作继续</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法国内政部长卡泽纳夫（Bernard Cazeneuve）在一份声明中透露，在周一深夜发生的示威抗议活动中，有11名警察受轻伤。</p>
+<p>
+卡泽纳夫称，政府局将继续实施清除营地的计划，并将为难民和寻求政治庇护者找到更多替代性住宅。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19085235/19084199" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19084199_404,00.jpg" alt="Frankreich Räumung Flüchtlingslager Dschungel von Calais" title="法国当局执意清除加莱“丛林”难民营"></a>
+<p>法国当局执意清除加莱“丛林”难民营</p>
+</div> <p>
+在加莱（Calais）附近的这些营地是试图非法穿越英吉利海底隧道进入英国的难民搭建的。</p>
+<p>
+法国加莱海峡省当局对该营地的北部区域下达了一项清除政令。该住区中有800至1000人居住。</p>
+<p>
+人道组织则称，那里至少有3000人居住，要求暂停实施该项行政命令，并称该行政令违背了里尔市行政法院的一项裁定。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19085235/18889719" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18889719_404,00.jpg" alt="Frankreich Bernard Cazeneuve" title="法国内政部长卡泽纳夫"></a>
+<p>法国内政部长卡泽纳夫</p>
+</div>
+<p>在数天前作出的相关裁定中，里尔市行政法院认为，地方当局和法国国家所作的提供替代性住宅的努力是合法有效的，但应注意不应破坏营内所建的公共设施，其中包括教堂和清真寺、法律咨询中心和医疗站。</p>
+<p>
+加莱人权分子网络和人道组织表示，其成员们正组织在伦敦举行声援长跑活动，声援受到法国国家机器粗暴对待的加莱丛林的居民们。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I4ut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">取缔右翼NPD 德宪法法院开审</a>
 </h2>
 <p>
@@ -171,7 +208,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4e1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北非国家表示愿接收被遣返的难民</a>
 </h2>
@@ -863,62 +900,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥斯卡“小金人”各得其主</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）享有全球最重要电影艺术奖声名的奥斯卡奖第88届颁奖典礼洛杉矶当地时间周一凌晨在全场欢声雷动中结束，全部20个奖项名花有主，以人性虐待为题材的《惊爆焦点》（Spotlight）获最佳影片奖；曾5次问鼎未果的好莱坞著名影星莱奥纳多·迪卡普里奥以在充满荒蛮气氛的《神鬼猎人》（The Revenant）中的绝佳演技终于如愿以偿，成为最新影帝，带给人们不少谈资。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19081370/19081260" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19081260_404,00.jpg" alt="88. Oscarverleihung Oscars Bester Schauspieler Leonardo DiCaprio" title="最新影帝迪卡普里奥"></a>
-<p>最新影帝迪卡普里奥</p>
-</div> 
-<p>
-德国影人无一建树。</p>
-<p>
-以下是本届奥斯卡金像奖主要得奖人及作品名单：</p>
-<p>
-最佳影片： 《惊爆焦点Spotlight》</p>
-<p>
-最佳导演：阿列杭德罗·Ｇ·伊纳里图（Alejandro G. Inarritu）（《神鬼猎人The Revenant》）</p>
-<p>
-最佳男主角：列奥纳多·迪卡普里奥（Leonardo DiCaprio）（《神鬼猎人The Revenant》）　　</p>
-<p>
-最佳女主角：布莉·拉森（Brie Larson）（《房间Room》）#b #</p>
-<p>
-最佳男配角：马克·赖伦斯（Mark Rylance）（《间谍桥Bridge of Spies》）</p>
-<p>
-最佳女配角：艾丽西亚·维肯德尔（Alicia Vikander）（《丹麦女孩 The Danish Girl》）</p>
-<p>
-最佳改编剧本：《大卖空 The Big Short》</p>
-<p>
-最佳原创剧本：《惊爆焦点Spotlight》</p>
-<p>
-最佳外语片：《索尔之子 Son of Saul》（匈牙利）<br><br>
-最佳摄影：《惊爆焦点Spotlight》</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19081370/19081262" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19081262_404,00.jpg" alt="88. Oscarverleihung Oscars Bester Film Spotlight" title="《惊爆焦点》获最佳影片奖"></a>
-<p>《惊爆焦点》获最佳影片奖</p>
-</div> 
-<p>
-最佳原创音乐：《八恶人 The Hateful Eight》<br><br>
-最佳剪輯：《疯狂麦斯 Mad Max》</p>
-<p>
-最佳视觉效果：《机械姬 Ex Machina》<br></p>
-
-<p>
-<em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
