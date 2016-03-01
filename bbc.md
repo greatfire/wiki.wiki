@@ -27,7 +27,7 @@
 </h2>
 <p>72岁的青山惠昭参加追悼仪式后向BBC中文网记者表示，这次能够平反他父亲的冤屈，他觉得来台湾参加仪式很值得。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/02/160229_uk_museum_theft_conviction" target="bbc-mirror">英国发生中国文物盗窃大案14人被定罪</a>
 </h2>
