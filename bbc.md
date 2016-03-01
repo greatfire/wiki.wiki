@@ -51,7 +51,7 @@
 </h2>
 <p>香港铜锣湾书店股东李波接受媒体采访时表示，有人炒作他的居英权，令事情变得复杂，因此决定放弃居英权，并已通知英方。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_migrants_macedonia_greece" target="bbc-mirror">难民冲破马其顿“防线”警方发射催泪弹</a>
 </h2>
