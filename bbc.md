@@ -21,7 +21,7 @@
 </h2>
 <p>目前距离安保法施行还有不到1个月的时间，日本首相安倍晋三在众院预算委员会上提到了修改宪法全面解禁集体自卫权的必要性。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nkorea_un_sanctions_vote" target="bbc-mirror">联合国安理会推迟表决制裁朝鲜新决议</a>
 </h2>
