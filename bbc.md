@@ -33,7 +33,7 @@
 </h2>
 <p>本拉登提到自己的遗产在苏丹，但并不清楚这些遗产是以现金还是以其他资产的形式保存，也不知道是不是有什么继承人得到了任何遗产。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_us_and_russia" target="bbc-mirror">分析：美俄在叙合作建立反恐统一战线</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>曹仁超，原名曹志明，人称为Cho Sir，是香港著名金融评论奇才，于《信报》撰“投资者日记”专栏，文字以广东话轻松谈市况，享负盛名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_apple_fbi" target="bbc-mirror">美国一法官裁定苹果不应为涉毒案手机解锁</a>
 </h2>
