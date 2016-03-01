@@ -51,7 +51,7 @@
 </h2>
 <p>台湾立委提案，想邀请西藏流亡政府领袖达赖喇嘛来台“弘法”，台湾官方对此答复“如有申请就照着流程走”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_nandou_media_sacking" target="bbc-mirror">《南都》因严重“导向事故”开除编辑</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国各大媒体周五对中国的报道集中在经济方面。其中《金融时报》以“僵尸经济”为题对于中国国企的现状进行了整版报道。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_a_year_in_space" target="bbc-mirror">视频：宇航员斯科特在太空站的一年</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>“新加坡有的正是英国想要的”。英国抉择与欧盟分合，有人提议应效仿新加坡与东盟：经济外向受益但不背政治包袱。现实吗？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
