@@ -81,7 +81,7 @@
 </h2>
 <p>BBC记者调查了一下其他的前世界领导人，看看他们除了写回忆录、发表演讲之外还做了点啥？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_macau_corruption" target="bbc-mirror">澳门前检察长人身保护令申请遭到驳回</a>
 </h2>
