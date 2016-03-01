@@ -51,7 +51,7 @@
 </h2>
 <p>香港学民思潮召集人黄之锋、学联秘书长罗冠聪及前秘书长周永康在前年9月26日晚冲入政府总部公民广场，案件在东区裁判法院开审。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_leonardo_oscar" target="bbc-mirror">童星、银幕情圣通往奥斯卡影帝的坎坷路</a>
 </h2>
