@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160301/c01hongkong/" target="nyt-mirror">香港书商电视认罪，自称偷运禁书到内地</a>
+</h2>
+<p>被中国警方拘禁的香港商人桂民海出现在凤凰卫视的节目中，承认自己曾规避海关检查，向大陆偷运禁书。桂民海的巨流传媒曾大量出版中共八卦书籍。                Vincent Yu/Associated Press                1月，抗议者将书商桂民海的照片放置在中央人民政府驻香港特别行政区联络办公室外。                香港——香港出版社的一位股东自在其泰国住处失踪后，不意在中国警方拘禁下现身。他近日在电视上认罪，称他经营的公司为了将政治禁书从香港运至中国大陆，规避了海关的检查程序。这位商人桂民海已入籍瑞典，他与另四名同事遭中国警方拘禁一事引发了抗议，以...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160301/c01chinapei/" target="nyt-mirror">裴敏欣：腐败将迫使中国结束一党专政</a>
 </h2>
 <p>政府学教授裴敏欣指出，由于意识形态衰退和统治精英的腐败，中共的一党专政到2030年时将无法持续。有限的民主化改革和激进的“革命式改革”将改变中国。                Lan Hongguang/Xinhua, via Getty Images                去年10月，中国国家主席、中共中央总书记习近平（中）在北京参加十八届五中全会。                                    Courtesy of Minxin Pei                    裴敏欣                    一些社会学者穷其一生研究小众话题。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160229/c29chinainfo/" target="nyt-mirror">中国经济数据迷雾重重，专家怎么看</a>
 </h2>
 <p>随着中国经济继续疲软，官方加强了对经济数据的审查及控制。六位经济专家对此发表看法，强调信息透明的必要性。有专家分析了官方数据造假的模式和各行业的不同手法。                Fred Dufour/Agence France-Presse — Getty Images                北京的一间证券公司，关注股价动态的投资者。                北京——随着经济增长放缓、中国股市处于动荡之中，中国共产党和中央政府正在开始用限制经济信息和数据的流动来控制如何描述现状。这种做法与全球投资者和经济学家所需要的背道而驰，他们一直在希望，中国在这些信息上会继续变得更...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160229/t29oscars-review/" target="nyt-mirror">奥斯卡颁奖夜使劲“洗白”</a>
-</h2>
-<p>由于今年的奥斯卡因为最佳表演奖提名全是白人而广受批评，颁奖礼则努力呈现出丰富的多样性——不仅表演者大多是黑人，当晚的主持人也一直就好莱坞的种族问题冷嘲热讽。                Patrick T. Fallon for The New York Times                在奥斯卡颁奖礼上，克里斯·洛克说了一大堆与种族有关的笑话，但也让女童子军到观众中去卖饼干。                                    Patrick T. Fallon for The New York Times                    瑞秋·麦克亚当斯（...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
