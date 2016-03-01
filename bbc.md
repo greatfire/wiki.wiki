@@ -33,7 +33,7 @@
 </h2>
 <p>英国伯明翰刑事法院判定4名男子参与策划从英国的博物馆盗窃中国文物罪名成立，使得这个犯罪团伙的14名成员最终全部被定罪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_uk_china_libo_reaction" target="bbc-mirror">李波称“放弃居英权” 英外交部做出回应</a>
 </h2>
