@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160301_hkreview_caorenchao_life" target="bbc-mirror">香港观察：“平民股神”曹仁超的人生智慧</a>
+</h2>
+<p>曹仁超，原名曹志明，人称为Cho Sir，是香港著名金融评论奇才，于《信报》撰“投资者日记”专栏，文字以广东话轻松谈市况，享负盛名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_apple_fbi" target="bbc-mirror">美国一法官裁定苹果不应为涉毒案手机解锁</a>
 </h2>
 <p>BBC北美科技事务记者戴夫·李报道说，虽然这两宗案件并没有关联，在加州圣伯纳迪诺的法庭完全不必在意纽约法官的裁决，但是苹果公司应该会觉得纽约的裁决强化了自身的立场。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_google_hangout" target="bbc-mirror">视频讨论预告：习近平反腐与中国式腐败调查</a>
 </h2>
 <p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_philippines_japan_defense_pact" target="bbc-mirror">日本与菲律宾签署协议向菲提供国防设备</a>
-</h2>
-<p>分析认为，同为美国盟友的这两个亚洲邻国由于担心中国在南中国海有争议领土的强令立场而令他们感到警觉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
