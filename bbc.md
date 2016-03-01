@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_myanmar_president_vote" target="bbc-mirror">缅甸：将提前至下周举行总统选举投票</a>
+</h2>
+<p>缅甸将选出总统的投票表决提前一周至3月10日进行，此举显示修改宪法让昂山素季出任总统的谈判可能结束。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_confess_on_tv" target="bbc-mirror">中国政协委员呼吁减少甚至取消电视认罪</a>
+</h2>
+<p>对于中国最近出现多个犯罪嫌疑人在电视上认罪的情况，全国政协委员、全国律协副会长朱征夫呼吁减少甚至取消让犯罪嫌疑人电视认罪的做法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_exleaders_retirement" target="bbc-mirror">世界前领袖们退休后的那点事</a>
+</h2>
+<p>BBC记者调查了一下其他的前世界领导人，看看他们除了写回忆录、发表演讲之外还做了点啥？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_macau_corruption" target="bbc-mirror">澳门前检察长人身保护令申请遭到驳回</a>
 </h2>
 <p>在有关澳门前检察长何超明涉贪被当局调查之后，澳门终审法院驳回何超明人身保护令申请。</p>
@@ -33,7 +51,7 @@
 </h2>
 <p>BBC二台目前每周三正在播放连续剧One Child（《独生子女》），该片讲述被英国夫妇收养的华裔女孩梅（Mei）回广州营救被陷害而判死刑的亲弟弟的历程。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
 </h2>
@@ -111,31 +129,13 @@
 </h2>
 <p>中国多家媒体周二（3月1日）报道称，北京要求中国两会期间，北京行政区域内禁飞无人机。广州无人机厂商回应称，北京平常六环内就禁飞小型无人机。厂商现用技术手段限飞无人机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_google_driverless_car_accident" target="bbc-mirror">谷歌无人车撞上公车　或影响无人车发展</a>
 </h2>
 <p>谷歌研发的无人车上月于美国加州撞上一辆公车，事件中无人受伤。谷歌将会与加州机动车辆部门商讨事件，研究肇事原因。</p>
 <p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160301_china_pmi_2016_feb_keep_low" target="bbc-mirror">中国制造业指数连续七月低于临界点</a>
-</h2>
-<p>自2015年8月以来，作为制造业风向标的PMI指数已连续7个月低于50的临界点，反映出中国制造业经济目前正处于持续收缩的状态且未见转变。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_legislation_protests" target="bbc-mirror">“美日欧德加大使联合发函关切中国新法律”</a>
-</h2>
-<p>消息人士透露，美国、日本等四国与欧盟驻华使节最近联名致函中国公安部，表达对多部新法律的不安。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_france_calais_migrants" target="bbc-mirror">法拆除加莱难民营 抗议者与警方冲突</a>
-</h2>
-<p>法国工人和推土机开进了加莱市附近名为“丛林”的简陋难民营地，开始拆除数百座临时搭建的棚屋，期间防暴警察和难民爆发了冲突。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
