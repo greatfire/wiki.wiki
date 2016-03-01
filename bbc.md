@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
+</h2>
+<p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
+</h2>
+<p>英国各大媒体周五对中国的报道集中在经济方面。其中《金融时报》以“僵尸经济”为题对于中国国企的现状进行了整版报道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_a_year_in_space" target="bbc-mirror">视频：宇航员斯科特在太空站的一年</a>
+</h2>
+<p>宇航员斯科特在太空站的一年</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_us_supertuesday_curtain" target="bbc-mirror">美国大选：两党参选人全力迎接“超级”大考</a>
+</h2>
+<p>美国两党参选人聚焦3月1日，“超级星期二”或将决定他们选情的成败……</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_calais_demolition" target="bbc-mirror">移民危机：法国出动防暴警拆除加莱难民营</a>
 </h2>
 <p>法国警方已经发出警告，如果难民不愿搬迁到附近由集装箱改装成的临时住处，将会动用强制手段。</p>
@@ -87,7 +111,7 @@
 </h2>
 <p>消息人士透露，美国、日本等四国与欧盟驻华使节最近联名致函中国公安部，表达对多部新法律的不安。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_france_calais_migrants" target="bbc-mirror">法拆除加莱难民营 抗议者与警方冲突</a>
 </h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_uk_china_libo_reaction" target="bbc-mirror">李波称“放弃居英权” 英外交部做出回应</a>
 </h2>
 <p>香港铜锣湾书店股东李波接受媒体采访时表示，有人炒作他的居英权，令事情变得复杂，因此决定放弃居英权，并已通知英方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_migrants_macedonia_greece" target="bbc-mirror">难民冲破马其顿“防线”警方发射催泪弹</a>
-</h2>
-<p>目前在马其顿希腊边界附近希腊一侧有大约7000名移民，其中许多人来自叙利亚和伊拉克，他们希望进入欧洲北部。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_occupy_huang_trial" target="bbc-mirror">港“冲击广场”案开审 黄之锋等三人不认罪</a>
-</h2>
-<p>香港学民思潮召集人黄之锋、学联秘书长罗冠聪及前秘书长周永康在前年9月26日晚冲入政府总部公民广场，案件在东区裁判法院开审。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_leonardo_oscar" target="bbc-mirror">童星、银幕情圣通往奥斯卡影帝的坎坷路</a>
-</h2>
-<p>拿下2016年奥斯卡金像奖影帝终于让中国称为“小李”的莱昂纳多·迪卡普里欧在闯关五次之后如愿以偿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_us_student_korea_confession" target="bbc-mirror">美国学生在朝鲜电视台承认“偷窃标语”</a>
-</h2>
-<p>美国大学生沃姆比尔出现在朝鲜的国家媒体中，承认自己试图从旅店偷盗一份宣传材料。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
