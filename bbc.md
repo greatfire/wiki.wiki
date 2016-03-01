@@ -57,7 +57,7 @@
 </h2>
 <p>拿下2016年奥斯卡金像奖影帝终于让中国称为“小李”的莱昂纳多·迪卡普里欧在闯关五次之后如愿以偿。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_us_student_korea_confession" target="bbc-mirror">美国学生在朝鲜电视台承认“偷窃标语”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>里昂纳多·迪卡普里奥在《神鬼猎人》（The Revenant）中的表演终于为他赢得了奥斯卡最佳男主角奖。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_video_gated_communities_responses" target="bbc-mirror">跟封闭住宅小区说再见？好像很难！</a>
 </h2>
