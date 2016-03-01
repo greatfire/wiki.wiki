@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
+</h2>
+<p>本拉登提到自己的遗产在苏丹，但并不清楚这些遗产是以现金还是以其他资产的形式保存，也不知道是不是有什么继承人得到了任何遗产。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_us_and_russia" target="bbc-mirror">分析：美俄在叙合作建立反恐统一战线</a>
 </h2>
 <p>叙利亚停火取得的进展不大而且不牢固，但是美国和俄罗斯在叙利亚角逐多年后终于走到一起。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_myanmar_president_vote" target="bbc-mirror">缅甸：将提前至下周举行总统选举投票</a>
 </h2>
 <p>缅甸将选出总统的投票表决提前一周至3月10日进行，此举显示修改宪法让昂山素季出任总统的谈判可能结束。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_confess_on_tv" target="bbc-mirror">中国政协委员呼吁减少甚至取消电视认罪</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>BBC二台目前每周三正在播放连续剧One Child（《独生子女》），该片讲述被英国夫妇收养的华裔女孩梅（Mei）回广州营救被陷害而判死刑的亲弟弟的历程。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>从制造业统计数据看，市场需求侧的疲软已传导至供应侧。路透社透露，今后2到3年内，处置“僵尸”国企可能涉及裁员总额达到500万-600万人处置。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相电视 政界议论纷纷</a>
-</h2>
-<p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
