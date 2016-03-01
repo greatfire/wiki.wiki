@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_calais_demolition" target="bbc-mirror">移民危机：法国出动防暴警拆除加莱难民营</a>
+</h2>
+<p>法国警方已经发出警告，如果难民不愿搬迁到附近由集装箱改装成的临时住处，将会动用强制手段。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160301_hkreview_caorenchao_life" target="bbc-mirror">香港观察：“平民股神”曹仁超的人生智慧</a>
 </h2>
 <p>曹仁超，原名曹志明，人称为Cho Sir，是香港著名金融评论奇才，于《信报》撰“投资者日记”专栏，文字以广东话轻松谈市况，享负盛名。</p>
@@ -29,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160301_entertainment_oscars_asian_jokes" target="bbc-mirror">奥斯卡颁奖引“黑白争议” 亚裔反成“笑柄”</a>
+</h2>
+<p>2016奥斯卡奖无黑人提名引发争议。孰知，黑人主持却把华人儿童当调侃噱头……</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160301_fooc_uk_atlantic_singapore" target="bbc-mirror">记者来鸿：英国能成大西洋的新加坡吗？</a>
 </h2>
 <p>“新加坡有的正是英国想要的”。英国抉择与欧盟分合，有人提议应效仿新加坡与东盟：经济外向受益但不背政治包袱。现实吗？</p>
@@ -38,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_zombie_enterprices_layoff" target="bbc-mirror">制造业低迷：中国“僵尸”工厂面临裁员大潮</a>
 </h2>
 <p>从制造业统计数据看，市场需求侧的疲软已传导至供应侧。路透社透露，今后2到3年内，处置“僵尸”国企可能涉及裁员总额达到500万-600万人处置。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相 电视政界议论纷纷</a>
+</h2>
+<p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -63,7 +81,7 @@
 </h2>
 <p>消息人士透露，美国、日本等四国与欧盟驻华使节最近联名致函中国公安部，表达对多部新法律的不安。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_france_calais_migrants" target="bbc-mirror">法拆除加莱难民营 抗议者与警方冲突</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_honghai_group" target="bbc-mirror">鸿海宣布与夏普签约期限“无限期延长”</a>
 </h2>
 <p>台湾鸿海集团并购日本企业夏普一案，鸿海28日表示双方协议已无设定期限。夏普则是在29日也在官网上证实此事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_china_ren_update" target="bbc-mirror">北京西城区委称要对任志强“严肃处理”</a>
-</h2>
-<p>北京市西城区人民政府称，任志强“在网上持续公开发布违法信息和错误言论并产生恶劣影响”，将按党纪对任志强作出严肃处 理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_google_hangout" target="bbc-mirror">视频直播：习近平反腐与中国式腐败调查</a>
-</h2>
-<p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_google_hangout" target="bbc-mirror">视频讨论预告：习近平反腐与中国式腐败调查</a>
-</h2>
-<p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
