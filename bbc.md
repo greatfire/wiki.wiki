@@ -45,7 +45,7 @@
 </h2>
 <p>对于中国最近出现多个犯罪嫌疑人在电视上认罪的情况，全国政协委员、全国律协副会长朱征夫呼吁减少甚至取消让犯罪嫌疑人电视认罪的做法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_taiwan_dalai_lama_tibet" target="bbc-mirror">台湾政界再掀邀请达赖声浪 官方态度保留</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>BBC北美科技事务记者戴夫·李报道说，虽然这两宗案件并没有关联，在加州圣伯纳迪诺的法庭完全不必在意纽约法官的裁决，但是苹果公司应该会觉得纽约的裁决强化了自身的立场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160301_entertainment_oscars_asian_jokes" target="bbc-mirror">奥斯卡颁奖引“黑白争议” 亚裔反成“笑柄”</a>
 </h2>
