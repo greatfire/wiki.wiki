@@ -32,7 +32,7 @@
 </h2>
 <p>科学家在菲律宾发现新的大王花物种Rafflesia consueloae。大王花是世界上最大的花，而新物种是至今发现的最小的大王花。（中文网欢迎读者试译本文。）                Edwino S. Fernando                在菲律宾发现的Rafflesia consueloae是目前发现的最小的大王花。                                    Biodiversity Research Laboratory/University of the Philippines                    两朵“同根生”的Raff...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160301/c01russia/" target="nyt-mirror">莫斯科地铁站骇人一幕：女子挥舞幼童头颅</a>
 </h2>
