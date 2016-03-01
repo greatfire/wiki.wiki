@@ -87,7 +87,7 @@
 </h2>
 <p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>2016奥斯卡奖无黑人提名引发争议。孰知，黑人主持却把华人儿童当调侃噱头……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160301_fooc_uk_atlantic_singapore" target="bbc-mirror">记者来鸿：英国能成大西洋的新加坡吗？</a>
 </h2>
