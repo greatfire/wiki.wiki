@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_macau_corruption" target="bbc-mirror">澳门前检察长人身保护令申请遭到驳回</a>
+</h2>
+<p>在有关澳门前检察长何超明涉贪被当局调查之后，澳门终审法院驳回何超明人身保护令申请。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_financial_scam" target="bbc-mirror">中国“邦家”百亿元集资诈骗案 24人被判刑</a>
 </h2>
 <p>广东“邦家”集资诈骗案涉及金额近百亿、受害人数达23万余人次，主犯被判处无期徒刑。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>BBC北美科技事务记者戴夫·李报道说，虽然这两宗案件并没有关联，在加州圣伯纳迪诺的法庭完全不必在意纽约法官的裁决，但是苹果公司应该会觉得纽约的裁决强化了自身的立场。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160301_entertainment_oscars_asian_jokes" target="bbc-mirror">奥斯卡颁奖引“黑白争议” 亚裔反成“笑柄”</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>自2015年8月以来，作为制造业风向标的PMI指数已连续7个月低于50的临界点，反映出中国制造业经济目前正处于持续收缩的状态且未见转变。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_legislation_protests" target="bbc-mirror">“美日欧德加大使联合发函关切中国新法律”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_france_calais_migrants" target="bbc-mirror">法拆除加莱难民营 抗议者与警方冲突</a>
 </h2>
 <p>法国工人和推土机开进了加莱市附近名为“丛林”的简陋难民营地，开始拆除数百座临时搭建的棚屋，期间防暴警察和难民爆发了冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_228_japanese" target="bbc-mirror">专访青山惠昭：首位因228事件获赔的日本人</a>
-</h2>
-<p>72岁的青山惠昭参加追悼仪式后向BBC中文网记者表示，这次能够平反他父亲的冤屈，他觉得来台湾参加仪式很值得。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
