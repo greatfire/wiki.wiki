@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I4ut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">取缔右翼NPD 德宪法法院开审</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二（3月1日）德国联邦宪法法院开始就禁止极右翼的国家民主党（NPD）一案开始听证。这已是德国议会第二次提出取缔该党的提案。本案的关键问题在于，能否证明被视为新纳粹政党的NPD对德国的宪法和民主秩序构成威胁。</p>
+<p>
+德国司法部长马斯（Heiko Maas）表示此案具有标志性。他发布推文指出，不管判决结果如何，任何一个法庭都无法取代与右翼势力的斗争。必须从人们的头脑中消除种族主义和极端主义。</p>
+<p>
+马斯指出，即使宪法法院裁决禁止国家民主党，右翼极端分子还会继续存在。他还担心在难民危机的背景下，右翼党派之间会走得更近。</p>
+<p>
+就近期多起难民住所遭袭击的事件，马斯表示这是德国的耻辱。"我们要向肇事者发出明确的信号：我们会竭尽全力将所有人绳之以法，我们决心捍卫我们的国家和民主。"</p>
+<p>
+在宪法法院开始听证前夕，国家民主党的律师李希特（Peter Richter）表示，联邦参议院对此的立场并不重要，该党不需要证明自己的合法性。他说，如果因这一审判得到公开发言的平台，国家民主党会利用这一机会。</p>
+<p>
+<b>取缔一个党消除不了右翼思想</b></p>
+<p>
+由德国16个联邦州代表组成的联邦参议院2013年再次向宪法法院提出禁止国家民主党的提案，认为该党的核心理念与纳粹思想接近，是一个宣传暴力、恐惧和种族主义的平台。</p>
+<p>
+联邦参议院将在此案中力图证实以上论据，表明暴力和非法治程序是该党自我形象的重要组成部分。参议院还将突出该党与"国家社会主义地下党"（NSU）恐怖团伙的关联。2000到2006年间，NSU在不同城市谋杀了10名外籍移民，其中大多数为土耳其人。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19085143/18719436" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18719436_401,00.jpg" alt="Deutschland Widerstand der NPD Anhänger gegen die Aufnahme von Flüchtlinge" title="NPD支持者示威抵制难民"></a>
+<p>NPD支持者示威抵制难民</p>
+</div> <p>
+德国政府也支持联邦参议院禁止国家民主党的提案。反对这一提案的人士则指出，国家民主党只是德国右翼势力中的一小部分，禁止这一个党于事无补，反而容易让该党成员成为"英雄"人物。</p>
+<p>
+国家民主党在联邦议院选举中还没有越过得票率5%的门槛得进入议会。在2013年的大选中，该党得票率仅为1.3%。但国家民主党在东部的梅克伦堡-前波莫瑞州（Mecklenburg-Vorpommern）进入了州议会，并由此获得国家的财政资助。此外该党在东部的一些市镇和欧洲议会也拥有议席。</p>
+<p>
+<b>第二次助跑</b></p>
+<p>
+德国联邦议院、参议院和联邦政府曾在2001年试图通过宪法法院禁止国家民主党。但在审理过程中发现，德国对内情报机构宪法保护局的线人渗透了该党，当时提交的材料内容很多都是安插在该党领导层线人的行为。也就是说，通过线人，国家在一定程度上影响了该党的活动，一手炮制了有利于取缔的证据。联邦宪法法院因此驳回了相关申请。</p>
+<p>
+2013年联邦参议院再次提出取缔申请时称，有关线人都已"不再活动"。而这一点可能成为辩护方的把柄。国家民主党方面会强调，这些线人仍在情报部门的编制之内，并可能窃取诉讼辩护的信息。</p>
+<p>
+控辩双方都面临很大的风险。如果宪法法庭作出禁止国家民主党的裁决，该党将不得不公开其组织机构的全部信息，其资产也将被没收。如果法庭再次作出有利于该党的裁决，对政府和联邦参议院来说，则是又一次的门面扫地。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I4qn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国失业率继续下降</a>
 </h2>
 <p>
@@ -233,7 +276,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4S5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">从“我们能成功”到“我能成功”？</a>
 </h2>
@@ -876,54 +919,6 @@ rechts
 
 <p>
 <em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 5.5pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 5.5pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3vv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港书商桂民海等四人涉非法经营被捕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国媒体澎湃新闻社周日（2月28日）深夜发表一篇长篇报道引述办案机关指出，香港失踪书商桂民海（中国媒体称桂敏海）2015年10月前往中国，就11年前的车祸肇事潜逃一案向公安机关投案自首，在收监期间，桂敏海被发现涉非法经营罪的线索，被公安机关解回再审。</p>
-<p>
-自去年10月以来，香港铜锣湾书店总共有5人失踪，分别为桂民海、李波、吕波、林荣基和张志平。中国当局在二月初已证实，他们在大陆接受犯罪调查。该书店曾经发行大量针对大陆的批评性政治类书籍。</p>
-<p>
-中国官方媒体环球网周一清晨也报道称，桂民海为牟取非法利益，指使公司总经理吕波、下属铜锣湾书店店长林荣基等人，在明知书籍未取得新闻出版部门发行许可的情况下，以对书籍封面进行伪装的方式，躲避海关检查，通过邮寄方式大肆向大陆境内销售。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19081363/18989833" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989833_404,00.jpg" alt="China Staatsfernsehen - Gui Minhai " title="1月17日晚间，央视播出桂民海忏悔的短片"></a>
-<p>1月17日晚间，央视播出桂民海"忏悔"的短片</p>
-</div> 
-<p>
-报道还引述警方称，2014年10月以来，铜锣湾书店共向内地380名购书人邮寄书籍4000余册，涉及中国28个省市自治区。</p>
-<p>
-环球网的报道详述了持有瑞典国籍的桂民海11年前酒驾肇事后，"伪造身份复印件骗领中国驾照"并潜逃出境的过程。文章还介绍，吕波供述称是在桂民海指使下在内地银行开户，收取内地顾客的书款；而林荣基和张志平也分别供述了通过网络向内地销售书籍的流程。报道称，瑞典使领馆已派人对桂民海进行了领事探视。</p>
-<p>
-<b>三人有望于近日返港</b></p>
-<p>
-凤凰卫视周日晚间播放了长达近5分钟的最新采访视频。视频中，穿着灰色上衣的桂民海面无表情地表示："这种方式，没有经过中国有关部门的批准是违反中国法律的，所以我们几次商量、研究规避中国官方检查的方式，其中包括更换书籍封面，用深色尼龙袋包装书籍，来逃避安检X光检测。"他还在视频中交待了自己伪造身份证明的经过。</p>
-<p>
-凤凰卫视还播出了书店总经理助理张志平、总经理吕波和书店店长林荣基的自白画面。这是三人失踪后首次现身。张志平承认协助桂民海非法经营，并表示"自愿接受法律对我的处罚，我真正的悔过了" 。吕波在视频中指桂民海经常抄袭他人作品，当原创者发现后，他就百般抵赖。林荣基则表示，桂民海所写书籍都是胡乱编造，从网路下载或从杂志拼凑出来的，对社会造成很多谣言和不良影响，"我已经深刻认识到自己的错误，愿意接受处罚" 。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19081363/18969885" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969885_404,00.jpg" alt="Protest Demonstranten Hongkong " title="香港书商失踪案引发香港民众对“一国两制”的质疑"></a>
-<p>香港书商失踪案引发香港民众对“一国两制”的质疑</p>
-</div> 
-<p>
-澎湃新闻社在其报道中引述办案民警表示，林荣基、吕波、张志平"认罪态度较好，有机会获取保候审，有望在近日返回香港"。而报道只提及李波去年自愿回内地配合桂民海案调查，指证其涉嫌犯罪，并未交待李波处境。</p>
-<p>
-桂民海去年10月在泰国巴达雅的住处失踪，另外三人则是在中国大陆失去下落。1月17日晚间，央视播出桂民海"忏悔"的短片，他表示自己返回中国 "是来承担法律责任的"。而拥有英国籍的65岁李波是12月30日在香港消失无踪，许多人猜测他是遭中国在港的安全特务绑架，并对北京所承诺的"一国两制"提出质疑。</p>
-<p>
-欧洲议会已呼吁中方立即释放五名香港书商。英国、美国和瑞典官员也对此事表示高度关注。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
