@@ -57,7 +57,7 @@
 </h2>
 <p>拿下2016年奥斯卡金像奖影帝终于让中国称为“小李”的莱昂纳多·迪卡普里欧在闯关五次之后如愿以偿。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_us_student_korea_confession" target="bbc-mirror">美国学生在朝鲜电视台承认“偷窃标语”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>分析认为，同为美国盟友的这两个亚洲邻国由于担心中国在南中国海有争议领土的强令立场而令他们感到警觉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_russia_moscow_murder" target="bbc-mirror">俄女子疑放火烧屋并“斩首”幼童被收押</a>
 </h2>
