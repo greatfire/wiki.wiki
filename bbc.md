@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸将选出总统的投票表决提前一周至3月10日进行，此举显示修改宪法让昂山素季出任总统的谈判可能结束。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_confess_on_tv" target="bbc-mirror">中国政协委员呼吁减少甚至取消电视认罪</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>BBC二台目前每周三正在播放连续剧One Child（《独生子女》），该片讲述被英国夫妇收养的华裔女孩梅（Mei）回广州营救被陷害而判死刑的亲弟弟的历程。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国多家媒体周二（3月1日）报道称，北京要求中国两会期间，北京行政区域内禁飞无人机。广州无人机厂商回应称，北京平常六环内就禁飞小型无人机。厂商现用技术手段限飞无人机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_google_driverless_car_accident" target="bbc-mirror">谷歌无人车撞上公车　或影响无人车发展</a>
 </h2>
 <p>谷歌研发的无人车上月于美国加州撞上一辆公车，事件中无人受伤。谷歌将会与加州机动车辆部门商讨事件，研究肇事原因。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
