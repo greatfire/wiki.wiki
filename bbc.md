@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_japan_defence_law" target="bbc-mirror">安倍：日本有必要全面解禁集体自卫权</a>
+</h2>
+<p>目前距离安保法施行还有不到1个月的时间，日本首相安倍晋三在众院预算委员会上提到了修改宪法全面解禁集体自卫权的必要性。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
 </h2>
 <p>本拉登提到自己的遗产在苏丹，但并不清楚这些遗产是以现金还是以其他资产的形式保存，也不知道是不是有什么继承人得到了任何遗产。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_us_and_russia" target="bbc-mirror">分析：美俄在叙合作建立反恐统一战线</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>“新加坡有的正是英国想要的”。英国抉择与欧盟分合，有人提议应效仿新加坡与东盟：经济外向受益但不背政治包袱。现实吗？</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_zombie_enterprices_layoff" target="bbc-mirror">制造业低迷：中国“僵尸”工厂面临裁员大潮</a>
-</h2>
-<p>从制造业统计数据看，市场需求侧的疲软已传导至供应侧。路透社透露，今后2到3年内，处置“僵尸”国企可能涉及裁员总额达到500万-600万人处置。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
