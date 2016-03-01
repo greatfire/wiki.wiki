@@ -21,19 +21,19 @@
 </h2>
 <p>北约欧洲盟军最高统帅部司令布里德洛夫说，俄罗斯当局和阿萨德政权正在故意推动难民潮，以便在欧洲制造麻烦。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_canada_china_arrests" target="bbc-mirror">涉窃取加拿大卫星技术机密 二华人被捕</a>
 </h2>
 <p>加拿大警方表示，4人涉嫌向中国非法出口机密物品和技术，其中2名加籍华人已被逮捕。警方正在通缉另外两名被告。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_japan_defence_law" target="bbc-mirror">安倍：日本有必要全面解禁集体自卫权</a>
 </h2>
 <p>目前距离安保法施行还有不到1个月的时间，日本首相安倍晋三在众院预算委员会上提到了修改宪法全面解禁集体自卫权的必要性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nkorea_un_sanctions_vote" target="bbc-mirror">联合国安理会推迟表决制裁朝鲜新决议</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国两党参选人聚焦3月1日，“超级星期二”或将决定他们选情的成败……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_calais_demolition" target="bbc-mirror">移民危机：法国出动防暴警拆除加莱难民营</a>
 </h2>
