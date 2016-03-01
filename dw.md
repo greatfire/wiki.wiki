@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I4a5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国大使发联名信 关注中国新法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在一份写给中国公安部长郭声琨的联名信中，德美加日几国大使对几项新法案表示担忧，其中包括新出台的《反恐法》以及《网络安全法》草案和《境外非政府组织管理法》草案。路透社本周二（3月1日）查阅了这份日期标注为2月27日的文件，信中表示，反恐法案让外国投资者感到不安。</p>
+<p>
+中国人大去年年末通过了备受争议的反恐法案。批评者指出，这份法案可能会让异议人士被界定为恐怖分子被定罪。另外，审查的规模也将进一步被扩大。知情人士向路透社透露，欧盟驻华大使史伟（Hans Dietmar Schweisgut）也向郭声琨发出了内容相似的信函。</p>
+<p>
+各方大使认为，这些新的法案可能会对贸易往来和创新发展形成阻力，中国根据国际法保护人权的义务也可能因此受到破坏。</p>
+<p>
+路透社没能联系到郭声琨进行置评，到目前为止，中国国务院、公安部和外交部的新闻办公室都没有对该新闻通讯社发出的置评请求作出回应。</p>
+<p>
+大使们在信函中向中国发出呼呼，希望后者就《网络安全法》草案和《境外非政府组织管理法》草案再次征求公众意见。</p>
+<p>
+尽管各国曾对中国的立法做出评论，但几个大国联合做出回应并且与欧盟进行协调实属罕见。</p>
+<p>
+德国使馆发言人巴德（Nikolas Bader）说："（德国）大使馆不会就这份信函做出评论。但是我们十分关注并且曾多次指出过这些问题。"</p>
+<p>
+中国政府曾表示，这些法律草案是确保中国稳定的必要措施。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I4S5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">从“我们能成功”到“我能成功”？</a>
 </h2>
 <p>
@@ -855,29 +881,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I3e6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里·克林顿赢得南卡州初选</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国前国务卿希拉里·克林顿在南卡州的民主党初选中取得显著胜利。对几乎全部选票的统计结果显示，这位前"第一夫人"赢得73.5%的支持，竞争对手桑德斯（Bernie Sanders）仅获得26%。希拉里·克林顿在南卡州首府哥伦比亚的胜选演说中表示："现在让我们把胜利带到全国各地。"</p>
-<p>
-来自弗蒙特的参议员桑德斯自称为民主社会主义者。他向希拉里·克林顿获胜表示祝贺。在民主党内的竞争中，希拉里·克林顿起初便拥有明显优势。桑德斯在推特上信心满满地表示，角逐才刚刚开始。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">I am very proud of the campaign we ran and grateful for our grassroots supporters. This campaign is just beginning. <a href="https://t.co/bhhL8fXzRq">pic.twitter.com/bhhL8fXzRq</a></p>— Bernie Sanders (@BernieSanders) <a href="https://twitter.com/BernieSanders/status/703736935085428736">2016年2月28日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-位于美国东南部的南卡州许多民主党选民是非洲裔美国人。看来，他们对希拉里给予了明显更大的支持。据初步分析，较年长的非洲裔民主党选民几乎100%投票给了希拉里。</p>
-<p>
-这是继爱荷华、内华达州之后，希拉里取得的第三个初选胜利。迄今为止，桑德斯仅在新罕布什尔州获胜。下周"超级星期二"将有11个联邦州举行民主党初选。11月8日将举行总统大选。现任总统奥巴马在连任后已无法再参选。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
