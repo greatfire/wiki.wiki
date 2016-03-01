@@ -38,7 +38,7 @@
 </h2>
 <p>科学家在菲律宾发现新的大王花物种Rafflesia consueloae。大王花是世界上最大的花，而新物种是至今发现的最小的大王花。（中文网欢迎读者试译本文。）                Edwino S. Fernando                在菲律宾发现的Rafflesia consueloae是目前发现的最小的大王花。                                    Biodiversity Research Laboratory/University of the Philippines                    两朵“同根生”的Raff...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160301/c01russia/" target="nyt-mirror">莫斯科地铁站骇人一幕：女子挥舞幼童头颅</a>
 </h2>
@@ -50,7 +50,13 @@
 </h2>
 <p>纳塔莉·米勒毅然决然放弃硅谷一家创业公司的高薪，怀着奋斗者的理想，创立了一家志在改变职场性别文化的招聘网站。然而半年后，米勒意外地怀孕了。                Jason Henry for The New York Times                11月，纳塔莉·米勒在旧金山的一处共用工作空间。她当时已经怀有八个月的身孕，正在寻找投资者。                                    Jason Henry for The New York Times                    “对一个棕色皮肤的孕妇来说，在不利的情况下我还能坚持多久？...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160301/t01up-venture2/" target="nyt-mirror">赌上一切的硅谷梦（下）：“我不是天真”</a>
+</h2>
+<p>怀孕后的米勒四处寻找风投。她学着改变着装，练习简明扼要地讲话。风投界的性别歧视给她带来压力。随着预产期临近，米勒即将靠积蓄生活一年，她产生了一种不同的感觉。                Jason Henry for The New York Times                米勒与导师、商业软件公司FirstRain执行总裁潘妮·赫尔舍。                                    Jason Henry for The New York Times                    米勒与风险投资者布鲁诺·鲍登讨论她的创业计划。           ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160229/t29up-venture1/" target="nyt-mirror">意外怀孕后，她的硅谷梦何去何从？（上）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160229/t29techfix/" target="nyt-mirror">手机总是很快没电？这里是一些省电妙招</a>
 </h2>
 <p>出门在外，智能手机却突然没电，这种烦恼很多人都深有体会。尽管目前手机技术飞跃，但电池续航能力依然是硬伤。通过亲身测试，这里为你推荐几条最佳手机省电小贴士。                Minh Uong/The New York Times                                                                                                                                                                                   ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160229/t29oscar-redcarpet/" target="nyt-mirror">现场：2016年奥斯卡颁奖礼红毯</a>
-</h2>
-<p>好莱坞最盛大的夜晚从红毯拉开序幕。明星们都穿了什么？谁是今天红毯最耀眼的主角？我们将为您带来最新的现场直击。                Noel West for The New York Times                西尔莎·罗南、埃迪·雷德梅尼、艾丽西亚·维坎德                好莱坞最盛大的夜晚从红毯拉开序幕。明星们都穿了什么？谁是今天红毯最耀眼的主角？我们将为您带来最新的现场直击。相关文章:黑人演什么才能获得奥斯卡青睐？《星球大战：原力觉醒》搅局奥斯卡？白人主宰的奥斯卡该怎样提升种族多样性奥斯卡小金人究竟是黑是白？第88届奥斯卡奖提名纽约时报中文网 国际纵...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
