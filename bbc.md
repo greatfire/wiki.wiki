@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nato_russia_syria" target="bbc-mirror">北约将领：俄叙利用难民危机打击西方</a>
+</h2>
+<p>北约欧洲盟军最高统帅部司令布里德洛夫说，俄罗斯当局和阿萨德政权正在故意推动难民潮，以便在欧洲制造麻烦。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_canada_china_arrests" target="bbc-mirror">涉窃取加拿大卫星技术机密 二华人被捕</a>
+</h2>
+<p>加拿大警方表示，4人涉嫌向中国非法出口机密物品和技术，其中2名加籍华人已被逮捕。警方正在通缉另外两名被告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_japan_defence_law" target="bbc-mirror">安倍：日本有必要全面解禁集体自卫权</a>
 </h2>
 <p>目前距离安保法施行还有不到1个月的时间，日本首相安倍晋三在众院预算委员会上提到了修改宪法全面解禁集体自卫权的必要性。</p>
@@ -39,13 +51,13 @@
 </h2>
 <p>叙利亚停火取得的进展不大而且不牢固，但是美国和俄罗斯在叙利亚角逐多年后终于走到一起。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_myanmar_president_vote" target="bbc-mirror">缅甸：将提前至下周举行总统选举投票</a>
 </h2>
 <p>缅甸将选出总统的投票表决提前一周至3月10日进行，此举显示修改宪法让昂山素季出任总统的谈判可能结束。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_confess_on_tv" target="bbc-mirror">中国政协委员呼吁减少甚至取消电视认罪</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>BBC二台目前每周三正在播放连续剧One Child（《独生子女》），该片讲述被英国夫妇收养的华裔女孩梅（Mei）回广州营救被陷害而判死刑的亲弟弟的历程。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
 </h2>
@@ -117,23 +129,11 @@
 </h2>
 <p>法国警方已经发出警告，如果难民不愿搬迁到附近由集装箱改装成的临时住处，将会动用强制手段。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160301_hkreview_caorenchao_life" target="bbc-mirror">香港观察：“平民股神”曹仁超的人生智慧</a>
 </h2>
 <p>曹仁超，原名曹志明，人称为Cho Sir，是香港著名金融评论奇才，于《信报》撰“投资者日记”专栏，文字以广东话轻松谈市况，享负盛名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_apple_fbi" target="bbc-mirror">美国一法官裁定苹果不应为涉毒案手机解锁</a>
-</h2>
-<p>BBC北美科技事务记者戴夫·李报道说，虽然这两宗案件并没有关联，在加州圣伯纳迪诺的法庭完全不必在意纽约法官的裁决，但是苹果公司应该会觉得纽约的裁决强化了自身的立场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160301_entertainment_oscars_asian_jokes" target="bbc-mirror">奥斯卡颁奖引“黑白争议” 亚裔反成“笑柄”</a>
-</h2>
-<p>2016奥斯卡奖无黑人提名引发争议。孰知，黑人主持却把华人儿童当调侃噱头……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
