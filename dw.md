@@ -415,7 +415,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4e1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北非国家表示愿接收被遣返的难民</a>
 </h2>
@@ -520,7 +520,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4S5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">从“我们能成功”到“我能成功”？</a>
 </h2>
