@@ -21,7 +21,7 @@
 </h2>
 <p>本拉登提到自己的遗产在苏丹，但并不清楚这些遗产是以现金还是以其他资产的形式保存，也不知道是不是有什么继承人得到了任何遗产。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_us_and_russia" target="bbc-mirror">分析：美俄在叙合作建立反恐统一战线</a>
 </h2>
