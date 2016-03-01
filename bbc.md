@@ -39,7 +39,7 @@
 </h2>
 <p>2016奥斯卡奖无黑人提名引发争议。孰知，黑人主持却把华人儿童当调侃噱头……</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160301_fooc_uk_atlantic_singapore" target="bbc-mirror">记者来鸿：英国能成大西洋的新加坡吗？</a>
 </h2>
