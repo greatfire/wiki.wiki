@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160301_china_pmi_2016_feb_keep_low" target="bbc-mirror">中国制造业指数连续七月低于临界点</a>
+</h2>
+<p>自2015年8月以来，作为制造业风向标的PMI指数已连续7个月低于50的临界点，反映出中国制造业经济目前正处于持续收缩的状态且未见转变。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_legislation_protests" target="bbc-mirror">“美日欧德加大使联合发函关切中国新法律”</a>
+</h2>
+<p>消息人士透露，美国、日本等四国与欧盟驻华使节最近联名致函中国公安部，表达对多部新法律的不安。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_france_calais_migrants" target="bbc-mirror">法拆除加莱难民营 抗议者与警方冲突</a>
 </h2>
 <p>法国工人和推土机开进了加莱市附近名为“丛林”的简陋难民营地，开始拆除数百座临时搭建的棚屋，期间防暴警察和难民爆发了冲突。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_renzhiqiang_china_state_media" target="bbc-mirror">中国媒体观察:“党媒姓党”搅翻的舆论场</a>
 </h2>
 <p>“任大炮”炮轰“党媒姓党”，招致微博帐号的关停和中国媒体的集体“围剿”，搅翻了中国互联网线上和线下的舆论场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">港媒：“香港警方在中国大陆与李波会面”</a>
-</h2>
-<p>根据报道，李波还说会在事件解决之后返回香港，也不需要香港特区政府的协助，并请警方不要透露他身处的地方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_hk_bookstore_libo" target="bbc-mirror">香港铜锣湾书商李波：已经决定放弃居英权</a>
-</h2>
-<p>李波还表示，自己是“偷渡”前往内地的，是“自愿返回内地配合调查的”。“（这）是我个人行为，我从来没有‘被绑架’或者‘被失踪’”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
