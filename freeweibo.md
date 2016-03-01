@@ -60,7 +60,7 @@
 </h2>
 <p>//@逆风蝴蝶:我看是聚众赌博。 //@樊德安:还可能参与了分裂党中央的罪恶活动。[怒]//@虾拼O2OWIFI: 去少林寺把主持換了吧[哈哈]//@摩娅:偷漏税最靠谱了//@焊武帝vip:吸毒也行//@roc张roc://@圆润女郎521:转发微博<br><br>RE: 我敢打赌，任志强在接下来的一段时间里，肯定会去嫖娼。<br><img src="http://ww1.sinaimg.cn/large/e661612cgw1f1hghs4w37j20fa0a6t9m.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3948369875157797" target="freeweibo-mirror">我看是聚众赌博。 //@樊德安:还可能参与了分裂党中央的罪恶…</a>
 </h2>
@@ -110,6 +110,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3948364934967386" target="freeweibo-mirror">信吗？当然不信！[笑哈哈]</a>
+</h2>
+<p>信吗？当然不信！[笑哈哈]<br><br>RE: #南方系问题# 无论怎瞧，都对这《处理决定》落款“南方报业集团委员会”前的“中共”二字感到别扭,这么明显政治对抗,说成是“缺乏政治敏感”,把责任归罪于读者“网上恶意解读”!谁信这家报系姓党么？谁信这家报系改过自新么？谁信这家报系不是迫于压力以退为进么？反正@健康媒体王炎 不信,叶色也不信。<br><img src="http://ww1.sinaimg.cn/large/79594e60gw1f1hs669p44j20hs2z77wh.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3948364548295259" target="freeweibo-mirror">SPAM 小心！//@子午侠士:[笑cry]//@良知在神州…</a>
 </h2>
 <p>SPAM 小心！//@子午侠士:[笑cry]//@良知在神州01:/[笑cry]/@地瓜熊老六:[笑cry]→_→//@Stupidfrog:@南方人物周刊 我觉得“小心  潘石屹”是亮点。。。</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3948363865524726" target="freeweibo-mirror">在这场意识形态和舆论争夺的斗争中，南方系目的注定是会殊就要死…</a>
 </h2>
 <p>在这场意识形态和舆论争夺的斗争中，南方系目的注定是会殊就要死一搏的，但也注定是会失败的！<br><br>RE: 南方报业装什么糊涂，到底是编辑故意为之，还是读者恶意解读？处分是对的，但把责任推给读者，明显就是强词夺理。纠错要从根子上纠，党报姓党不是玩嘴皮、装样子！@南方都市报 @南方报业网<br><img src="http://ww4.sinaimg.cn/large/005wYsa4jw1f1hlcxboyhj30i20gngn6.jpg"></p>
-<p>
-	<small> ============== 3小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3948363793426295" target="freeweibo-mirror">老雷太坏了！//@一品泥人://@路见不平的家001: //…</a>
-</h2>
-<p>老雷太坏了！//@一品泥人://@路见不平的家001: //@自由水和阳光: //@阿姜-aa: [酷] //@泥牛踩江:外国人都看懂了， //@sy漁夫:[酷][围观]<br><br>RE: 外国人谈任志强事件。。[吃惊]#最抽疯的视频#   http://t.cn/RGWswTg .</p>
 <p>
 	<small> ============== 3小时前</small>
 </p>
