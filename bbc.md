@@ -81,13 +81,13 @@
 </h2>
 <p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_google_hangout" target="bbc-mirror">视频讨论预告：习近平反腐与中国式腐败调查</a>
 </h2>
 <p>如何评价习近平三年反腐取得的成绩，继续反腐潜在的挑战和危险有哪些？来自世界各地的多位中国问题专家学者一起讨论分析。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_philippines_japan_defense_pact" target="bbc-mirror">日本与菲律宾签署协议向菲提供国防设备</a>
 </h2>
