@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 挂错了档？[思考] //@陶景洲: //@炜哥764201:可笑！可悲！可怕！<br><br>RE: 这是倒车过程中发生的事故[哈哈]<br><img src="http://ww2.sinaimg.cn/large/006o34Figw1f1hljdz1dwj30i20gn0uf.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3948353760611471" target="freeweibo-mirror">人怂怂一个，报怂怂一窝，都特么敢做不敢当的孬种！[吐]//@…</a>
 </h2>
