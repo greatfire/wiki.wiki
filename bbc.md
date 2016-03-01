@@ -81,7 +81,7 @@
 </h2>
 <p>宇航员斯科特在太空站的一年</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_us_supertuesday_curtain" target="bbc-mirror">美国大选：两党参选人全力迎接“超级”大考</a>
 </h2>
