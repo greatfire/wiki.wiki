@@ -21,7 +21,7 @@
 </h2>
 <p>法国警方已经发出警告，如果难民不愿搬迁到附近由集装箱改装成的临时住处，将会动用强制手段。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160301_hkreview_caorenchao_life" target="bbc-mirror">香港观察：“平民股神”曹仁超的人生智慧</a>
 </h2>
