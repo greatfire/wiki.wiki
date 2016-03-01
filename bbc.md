@@ -45,7 +45,7 @@
 </h2>
 <p>英国各大媒体周五对中国的报道集中在经济方面。其中《金融时报》以“僵尸经济”为题对于中国国企的现状进行了整版报道。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_a_year_in_space" target="bbc-mirror">视频：宇航员斯科特在太空站的一年</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相 电视政界议论纷纷</a>
 </h2>
 <p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_beijing_lianghui_drones_ban" target="bbc-mirror">北京“两会”期间禁飞无人机 商家用技术限飞</a>
 </h2>
