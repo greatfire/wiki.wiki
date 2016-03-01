@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_zombie_enterprices_layoff" target="bbc-mirror">制造业低迷：中国“僵尸”工厂面临裁员大潮</a>
+</h2>
+<p>从制造业统计数据看，市场需求侧的疲软已传导至供应侧。路透社透露，今后2到3年内，处置“僵尸”国企可能涉及裁员总额达到500万-600万人处置。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_beijing_lianghui_drones_ban" target="bbc-mirror">北京“两会”期间禁飞无人机 商家用技术限飞</a>
 </h2>
 <p>中国多家媒体周二（3月1日）报道称，北京要求中国两会期间，北京行政区域内禁飞无人机。广州无人机厂商回应称，北京平常六环内就禁飞小型无人机。厂商现用技术手段限飞无人机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160229_oscar_results" target="bbc-mirror">六次入围 迪卡普里奥获得奥斯卡金像奖</a>
 </h2>
 <p>里昂纳多·迪卡普里奥在《神鬼猎人》（The Revenant）中的表演终于为他赢得了奥斯卡最佳男主角奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/02/160229_video_gated_communities_responses" target="bbc-mirror">跟封闭住宅小区说再见？好像很难！</a>
-</h2>
-<p>中国当局要求“原则上不再建设封闭住宅小区”一石激起千层浪，在小区密集的北京，市民们是怎么看的呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
