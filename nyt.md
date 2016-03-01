@@ -38,7 +38,7 @@
 </h2>
 <p>科学家在菲律宾发现新的大王花物种Rafflesia consueloae。大王花是世界上最大的花，而新物种是至今发现的最小的大王花。（中文网欢迎读者试译本文。）                Edwino S. Fernando                在菲律宾发现的Rafflesia consueloae是目前发现的最小的大王花。                                    Biodiversity Research Laboratory/University of the Philippines                    两朵“同根生”的Raff...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160301/c01russia/" target="nyt-mirror">莫斯科地铁站骇人一幕：女子挥舞幼童头颅</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。“小李”能否最终夺下影帝桂冠，最佳影片花落谁家？纽约时报中文网将为您带来即时报道。                Noel West for The New York Times                西尔莎·罗南、埃迪·雷德梅尼、艾丽西亚·维坎德                2016年第88届奥斯卡颁奖典礼今日在洛杉矶举行。“小李”能否最终夺下影帝桂冠，最佳影片花落谁家？纽约时报中文网将为您带来最新进展。获奖名单：（更新中）最佳原创剧本：《聚焦》最佳改编剧本：《大空头》最佳女配角：艾丽西亚·维坎德《丹麦女孩》最佳服装设计：《疯狂的麦...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160229/t29oscars/" target="nyt-mirror">直播：第88届奥斯卡获奖名单</a>
 </h2>
