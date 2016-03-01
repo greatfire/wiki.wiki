@@ -27,7 +27,7 @@
 </h2>
 <p>“新加坡有的正是英国想要的”。英国抉择与欧盟分合，有人提议应效仿新加坡与东盟：经济外向受益但不背政治包袱。现实吗？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_zombie_enterprices_layoff" target="bbc-mirror">制造业低迷：中国“僵尸”工厂面临裁员大潮</a>
 </h2>
