@@ -57,7 +57,7 @@
 </h2>
 <p>消息人士透露，美国、日本等四国与欧盟驻华使节最近联名致函中国公安部，表达对多部新法律的不安。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_france_calais_migrants" target="bbc-mirror">法拆除加莱难民营 抗议者与警方冲突</a>
 </h2>
