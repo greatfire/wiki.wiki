@@ -63,7 +63,7 @@
 </h2>
 <p>对于中国最近出现多个犯罪嫌疑人在电视上认罪的情况，全国政协委员、全国律协副会长朱征夫呼吁减少甚至取消让犯罪嫌疑人电视认罪的做法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_taiwan_dalai_lama_tibet" target="bbc-mirror">台湾政界再掀邀请达赖声浪 官方态度保留</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>宇航员斯科特在太空站的一年</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_us_supertuesday_curtain" target="bbc-mirror">美国大选：两党参选人全力迎接“超级”大考</a>
 </h2>
