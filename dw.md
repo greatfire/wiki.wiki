@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I56g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔最新表态：难民不能想去哪去哪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）连续数天，希腊与马其顿的边境走廊伊多美尼滞留了数千名从土耳其进入希腊境内的难民。马其顿关闭了与希腊的边界并日夜派边界警察坚守，使得这些希望继续北上前往西欧北欧国家申请难民身份的人滞留在此。希腊移民部副部长上周末表示，如果情形得不到改善，本月将有5到7万难民从土耳其进入希腊并积压在此。雅典政府此间向欧盟申请约5亿欧元用来应对难民安置挑战。</p>
+<p>
+德国总理默克尔周二（3月1日）在柏林会见来来访的克罗地亚总理奥雷斯科维奇（TihomirOriskovic）。克罗地亚所处的位置正是所谓的"巴尔干难民路线"沿线。默克尔与奥雷斯科维奇会谈的主要话题也是围绕如何寻求欧洲共同的解决难民危机的方案。</p>
+<p>
+默克尔在会谈后的记者会上也谈到了目前希腊马其顿边境地区难民滞留的情况，并指出，这一问题要在当地得到解决，也就是希腊和马其顿要寻求解决办法。默克尔说，只有这样才可能重新恢复"欧洲无国界"的申根体制。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19085874/19085191" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19085191_401,00.jpg" alt="Deutschland Kroatien Oreskovic bei Merkel" title="默克尔会见克罗地亚总理"></a>
+<p>默克尔会见克罗地亚总理</p>
+</div> <p>
+这位德国总理说："希腊有给难民提供逗留和栖身之处的可能。而难民申请人也必须利用这些可能。"默克尔说，这样才能按照之前欧盟各国约定的那样，将从意大利和希腊登记在册的16万难民申请人在欧盟之内进行再分配。默克尔同时强调："难民申请人没有权利说，我只想去某一个欧盟国家获得难民身份。"</p>
+<p>
+自去年9月难民潮涌向欧洲以来，特别是默克尔开始实行"欢迎文化"难民接收政策之后，中东、北非以及巴基斯坦、阿富汗等地的难民最理想的去向是到德国、奥地利以及瑞典等西欧、北欧国家申请难民。而南欧国家希腊、意大利等国扮演的角色更多是临时接收和中转，他们只需对难民申请人进行登记，之后就放行让其北上。默克尔周二的明确表态是想说明，这种"中转送往他国"的难民接收政策必须划上句号，只有这样，欧盟才能共同分担难民接收任务。</p>
+<p>
+默克尔本周五前往巴黎与法国总统奥朗德会面，双方的主要会谈内容也是围绕欧洲的难民危机，同时为下周一欧盟-土耳其峰会做准备。默克尔希望土耳其在控制难民涌向欧洲方面做出更多努力，包括加强对土耳其和希腊海域边境的防守，改善土耳其境内难民营的条件，加大打击蛇头力度等。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I52o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京的"高调处罚"</a>
 </h2>
 <p>
@@ -293,7 +322,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4e1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北非国家表示愿接收被遣返的难民</a>
 </h2>
@@ -805,81 +834,6 @@ G20财长会议也强调使用一切可行手段推动增长。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I47k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港立法会补选 泛民当选 本土派票数猛增</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)此次补选获胜的参选人是公民党的杨岳桥，获票37%，即约16万票。排名第二的则是建制派政党民建联的周浩鼎，得票约15万。值得注意的是，排名第三的是本土民主前线的24岁参选人梁天琦，获得了6.65万票，远远多于外界之前的预测。梁天琦参与了几星期前的旺角冲突案，并被起诉暴动罪。</p>
-<p>
-新界东选区内居住有大量中产阶级选民，因此该选区直接议席通常都由泛民派获得。此次公民党参选人守住了汤家骅辞去的席位，也意味着泛民派保住了在立法会中的议案否决权。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19082096/19082141" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19082141_404,00.jpg" alt="Alvin Yeung Hong Kong Wahlen Gruppenbild " title="24岁的本土派参选人梁天琦获得了15%的选票，远远超出之前的预测。"></a>
-<p>24岁的本土派参选人梁天琦获得了15%的选票，远远超出之前的预测。</p>
-</div> <p>
-争取香港更多自治权利、甚至独立的本土派之票数增加，彰显了香港政坛当前的紧张态势。不少支持本土派的民众都担心今后北京会更加频繁地干涉香港事务。而对于香港泛民派政治力量而言，2014年占中运动后，本土派的迅速抬头，也说明部分民众不再满意于泛民派的处事手法。</p>
-<p>
-本土前线力量的梁天琦在补选结果揭晓后对外界表示，过去总是被其他政党、政府以及主流媒体蔑称为暴动者，"现在我们获得了6.6万票。"他还表示，人民不会害怕政府，而是政府应当害怕人民。</p>
-<p>
-而获胜的泛民派参选人杨岳桥则谨慎地与本土派保持距离。他说，泛民派与本土派加起来的票数不少，这反映了非常严重的管治问题。败选的建制派参选人周浩鼎则表示，尊重民众的决定。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E4%BC%9A%E8%A1%A5%E9%80%89-%E6%B3%9B%E6%B0%91%E4%B8%BB%E6%B4%BE%E7%89%88%E5%9B%BE%E5%8A%BF%E6%8E%80%E6%B4%97%E7%89%8C/a-19069842" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港立法会补选 泛民主派版图势掀洗牌 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港立法会补选本周日举行，泛民主派与建制派积极争取关键一席。不过，自旺角骚乱事件发生，传统泛民选情出现暗涌，内哄或使建制派渔人得利。选举结果也影响今年9月立法会选举，泛民在议会的版图势必洗牌。 (24.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E6%9C%AC%E5%9C%9F%E6%B0%91%E4%B8%BB%E5%89%8D%E7%BA%BF%E5%8F%91%E8%B5%B7%E4%BA%BA%E9%BB%84%E5%8F%B0%E4%BB%B0%E8%A2%AB%E6%8D%95/a-19065072" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港“本土民主前线”发起人黄台仰被捕</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港本土派组织“本土民主前线”的发起人黄台仰周日被捕。他被指涉嫌煽动暴动。据报道，警方在其藏身处发现可用于制造爆炸物的化学品。 (22.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B0%86%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E5%BD%92%E5%92%8E%E4%BA%8E%E6%BF%80%E8%BF%9B%E5%88%86%E7%A6%BB%E5%88%86%E5%AD%90/a-19047857" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京将旺角骚乱归咎于“激进分离分子”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港中联办主任张晓明周日表示对旺角骚乱事件感到“震惊和痛心”，并对“激进分离分子”予以谴责。港首梁振英也强调，抗议者多为无业游民，不代表香港民意。 (14.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%BA%E8%A7%92%E9%AA%9A%E4%B9%B1%E6%9C%AC%E5%9C%9F%E6%B4%BE%E5%8F%91%E8%A8%80%E4%BA%BA%E7%A7%B0%E5%AE%81%E4%B8%BA%E7%8E%89%E7%A2%8E/a-19043650" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旺角骚乱：本土派发言人称“宁为玉碎”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周初发生的旺角骚乱，香港警方至今已经拘捕64人。本周四，被控“暴动罪”的37人在出庭应讯后获准保释。 此外，一名“学民思潮”成员被控参与暴动，而“本土民主前线”则发表一段其发言人录制的音频，称“宁为玉碎，不为瓦全”。 (11.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>9月换届风向标</strong></p>
-<p>
-香港政治分析人士林和立认为，此次补选结果，一方面让泛民派重拾信心，另一方面也说明，本土派政治势力正在迅速抬头。他说："香港本土民主前线的选票远远超过了此前的预期，这说明'香港优先'的思潮正在年轻人中间迅速扩散。"林和立还认为，此次补选是今年9月即将举行的立法会换届选举的风向标，届时本土派的支持度可能会进一步上升。黄之峰所在的学民思潮也会参加9月的换届选举。</p>
-<p>
-香港《苹果日报》则刊发评论指出， "如今，本土派学运已成势，而'厌中抗中'的伞兵团体及学民思潮对泛民若即若离；在九月选举前，泛民政党必须对本土运动作出回应。"</p>
-<p>
-而亲北京的《大公报》社论，则直接将矛头指向本土派政治力量，认为其上位会导致香港"停摆"："值得警惕的是，此次补选出现一个危险讯号，以煽动对立、以渲染暴力为宗旨的极端本土势力，凭藉旺角暴力事件获得极大传媒关注并成功"上位"，所获的选票亦出乎许多人的意料。这种现象背后所反映出来的问题，同样值得各界深思。而香港市民同样需要严肃思考，如果任由这股极端势力上升到立法会层面、与目前的反对派势力"合流"，则后果将不堪设想。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
