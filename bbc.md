@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_apple_fbi" target="bbc-mirror">美国一法官裁定苹果不应为涉毒案手机解锁</a>
+</h2>
+<p>BBC北美科技事务记者戴夫·李报道说，虽然这两宗案件并没有关联，在加州圣伯纳迪诺的法庭完全不必在意纽约法官的裁决，但是苹果公司应该会觉得纽约的裁决强化了自身的立场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160301_fooc_uk_atlantic_singapore" target="bbc-mirror">记者来鸿：英国能成大西洋的新加坡吗？</a>
+</h2>
+<p>“新加坡有的正是英国想要的”。英国抉择与欧盟分合，有人提议应效仿新加坡与东盟：经济外向受益但不背政治包袱。现实吗？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_zombie_enterprices_layoff" target="bbc-mirror">制造业低迷：中国“僵尸”工厂面临裁员大潮</a>
 </h2>
 <p>从制造业统计数据看，市场需求侧的疲软已传导至供应侧。路透社透露，今后2到3年内，处置“僵尸”国企可能涉及裁员总额达到500万-600万人处置。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>自2015年8月以来，作为制造业风向标的PMI指数已连续7个月低于50的临界点，反映出中国制造业经济目前正处于持续收缩的状态且未见转变。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_legislation_protests" target="bbc-mirror">“美日欧德加大使联合发函关切中国新法律”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_philippines_japan_defense_pact" target="bbc-mirror">日本与菲律宾签署协议向菲提供国防设备</a>
 </h2>
 <p>分析认为，同为美国盟友的这两个亚洲邻国由于担心中国在南中国海有争议领土的强令立场而令他们感到警觉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_russia_moscow_murder" target="bbc-mirror">俄女子疑放火烧屋并“斩首”幼童被收押</a>
-</h2>
-<p>在网上发表的业余拍摄视频则是显示一名似乎是嫌疑人的女子，在地铁站外高喊伊斯兰教的口号--“真主至大”。她还说，自己是“恐怖分子”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/02/160229_oscar_results" target="bbc-mirror">六次入围 迪卡普里奥获得奥斯卡金像奖</a>
-</h2>
-<p>里昂纳多·迪卡普里奥在《神鬼猎人》（The Revenant）中的表演终于为他赢得了奥斯卡最佳男主角奖。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
