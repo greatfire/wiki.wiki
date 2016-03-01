@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nkorea_un_sanctions_vote" target="bbc-mirror">联合国安理会推迟表决制裁朝鲜新决议</a>
+</h2>
+<p>俄罗斯驻联合国使团并没有说明要求推迟投票的理由，但是表示投票将在纽约当地时间星期三（3月2日）上午举行。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
 </h2>
 <p>本拉登提到自己的遗产在苏丹，但并不清楚这些遗产是以现金还是以其他资产的形式保存，也不知道是不是有什么继承人得到了任何遗产。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160301_entertainment_oscars_asian_jokes" target="bbc-mirror">奥斯卡颁奖引“黑白争议” 亚裔反成“笑柄”</a>
 </h2>
 <p>2016奥斯卡奖无黑人提名引发争议。孰知，黑人主持却把华人儿童当调侃噱头……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160301_fooc_uk_atlantic_singapore" target="bbc-mirror">记者来鸿：英国能成大西洋的新加坡吗？</a>
-</h2>
-<p>“新加坡有的正是英国想要的”。英国抉择与欧盟分合，有人提议应效仿新加坡与东盟：经济外向受益但不背政治包袱。现实吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
