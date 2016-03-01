@@ -21,7 +21,7 @@
 </h2>
 <p>法国工人和推土机开进了加莱市附近名为“丛林”的简陋难民营地，开始拆除数百座临时搭建的棚屋，期间防暴警察和难民爆发了冲突。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_taiwan_228_japanese" target="bbc-mirror">专访青山惠昭：首位因228事件获赔的日本人</a>
 </h2>
