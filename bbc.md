@@ -21,13 +21,13 @@
 </h2>
 <p>中国多家媒体周二（3月1日）报道称，北京要求中国两会期间，北京行政区域内禁飞无人机。广州无人机厂商回应称，北京平常六环内就禁飞小型无人机。厂商现用技术手段限飞无人机。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_google_driverless_car_accident" target="bbc-mirror">谷歌无人车撞上公车　或影响无人车发展</a>
 </h2>
 <p>谷歌研发的无人车上月于美国加州撞上一辆公车，事件中无人受伤。谷歌将会与加州机动车辆部门商讨事件，研究肇事原因。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160301_china_pmi_2016_feb_keep_low" target="bbc-mirror">中国制造业指数连续七月低于临界点</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国伯明翰刑事法院判定4名男子参与策划从英国的博物馆盗窃中国文物罪名成立，使得这个犯罪团伙的14名成员最终全部被定罪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/02/160229_uk_china_libo_reaction" target="bbc-mirror">李波称“放弃居英权” 英外交部做出回应</a>
 </h2>
