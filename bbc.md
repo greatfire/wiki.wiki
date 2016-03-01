@@ -111,7 +111,7 @@
 </h2>
 <p>中国当局要求“原则上不再建设封闭住宅小区”一石激起千层浪，在小区密集的北京，市民们是怎么看的呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/02/160229_press_review" target="bbc-mirror">英媒：&quot;鼻毛视频&quot;提醒中国人勿忘污染</a>
 </h2>
