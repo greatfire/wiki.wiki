@@ -39,7 +39,7 @@
 </h2>
 <p>香港铜锣湾书店股东李波接受媒体采访时表示，有人炒作他的居英权，令事情变得复杂，因此决定放弃居英权，并已通知英方。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_migrants_macedonia_greece" target="bbc-mirror">难民冲破马其顿“防线”警方发射催泪弹</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>香港学民思潮召集人黄之锋、学联秘书长罗冠聪及前秘书长周永康在前年9月26日晚冲入政府总部公民广场，案件在东区裁判法院开审。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_leonardo_oscar" target="bbc-mirror">童星、银幕情圣通往奥斯卡影帝的坎坷路</a>
 </h2>
