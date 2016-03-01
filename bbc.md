@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_nandou_media_sacking" target="bbc-mirror">《南都》因严重“导向事故”开除编辑</a>
+</h2>
+<p>《南方都市报》深圳版封面因惊现 “媒体姓党，魂归大海”藏头诗，影射习近平的“导向事故”，宣布开除当班编辑，行政处分副总编。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_exleaders_retirement" target="bbc-mirror">世界前领袖们退休后的那点事</a>
 </h2>
 <p>BBC记者调查了一下其他的前世界领导人，看看他们除了写回忆录、发表演讲之外还做了点啥？</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相电视 政界议论纷纷</a>
-</h2>
-<p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookstore_row" target="bbc-mirror">香港书店案：李波亮相 电视政界议论纷纷</a>
 </h2>
 <p>香港铜锣湾书店股东媒体采访中宣称是自己偷渡回中国大陆助查，并说要放弃居英权，在香港政界引起议论。</p>
 <p>

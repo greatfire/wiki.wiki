@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3948377203431305" target="freeweibo-mirror">//@静娅_:老雷最后一个表情很有意味，有点替中国惋惜的味道…</a>
+</h2>
+<p>//@静娅_:老雷最后一个表情很有意味，有点替中国惋惜的味道。//@石讷06: 说得清晰而中肯。推荐！<br><br>RE: 外国人谈任志强事件。。[吃惊]#最抽疯的视频#   http://t.cn/RGWswTg .</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3948375072354190" target="freeweibo-mirror">境外敌对势力。//@黄土路: 人民日报，快来批判他。//@赵…</a>
 </h2>
 <p>境外敌对势力。//@黄土路: 人民日报，快来批判他。//@赵卡的牛肉干:什么意思?//@小众菜园:这家伙什么意思[疑问]//@小小猫咪去钓鱼2: 转发微博<br><br>RE: 外国人谈任志强事件。。[吃惊]#最抽疯的视频#   http://t.cn/RGWswTg .</p>
@@ -102,7 +108,7 @@
 </h2>
 <p>在这场意识形态和舆论争夺的斗争中，南方系目的注定是会殊就要死一搏的，但也注定是会失败的！<br><br>RE: 南方报业装什么糊涂，到底是编辑故意为之，还是读者恶意解读？处分是对的，但把责任推给读者，明显就是强词夺理。纠错要从根子上纠，党报姓党不是玩嘴皮、装样子！@南方都市报 @南方报业网<br><img src="http://ww4.sinaimg.cn/large/005wYsa4jw1f1hlcxboyhj30i20gngn6.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3948362614496514" target="freeweibo-mirror">//@白发萧萧小律师://@当律师的陈刚: //@水兵李铭:…</a>
 </h2>
@@ -133,12 +139,6 @@
 <p>[哈哈]慧眼识良知，__ 眼识 __ 知！</p>
 <p>
 	<small> ============== 4小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3948325079684764" target="freeweibo-mirror">唉～</a>
-</h2>
-<p>唉～<br><img src="http://ww3.sinaimg.cn/large/92c79538jw1f1hnzb6w1ij20cj0m8jtp.jpg"></p>
-<p>
-	<small> ============== 5小时前</small>
 </p>
 <table>
     <tr>
