@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4S5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">从“我们能成功”到“我能成功”？</a>
 </h2>
