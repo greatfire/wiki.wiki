@@ -39,7 +39,7 @@
 </h2>
 <p>香港铜锣湾书店股东李波接受媒体采访时表示，有人炒作他的居英权，令事情变得复杂，因此决定放弃居英权，并已通知英方。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_migrants_macedonia_greece" target="bbc-mirror">难民冲破马其顿“防线”警方发射催泪弹</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>香港学民思潮召集人黄之锋、学联秘书长罗冠聪及前秘书长周永康在前年9月26日晚冲入政府总部公民广场，案件在东区裁判法院开审。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_leonardo_oscar" target="bbc-mirror">童星、银幕情圣通往奥斯卡影帝的坎坷路</a>
 </h2>
 <p>拿下2016年奥斯卡金像奖影帝终于让中国称为“小李”的莱昂纳多·迪卡普里欧在闯关五次之后如愿以偿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/02/160229_us_student_korea_confession" target="bbc-mirror">美国学生在朝鲜电视台承认“偷窃标语”</a>
 </h2>
