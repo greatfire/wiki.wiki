@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I52o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京的"高调处罚"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周末，中国国家网信办责令新浪、腾讯等网站"依法依规"将任志强微博帐号关闭。理由是有网民举报，任志强微博账号持续公开发布违法信息，影响恶劣。</p>
+<p>
+德国《南德意志报（Süddeutsche Zeitung）》周二（3月1日）发表了题为"谁反抗，谁就被清除（Wer widerspricht, wird gelöscht）"的文章，文章一开头便指出："美国媒体喜欢称他（任志强）为中国的'特朗普（Donald Trump）'，但这不够恰当。的确，任志强也是靠房地产投资赚钱，但他们之间一个很大的区别是：任志强的语出惊人通常是表达了他所认为的简单的常识。然而，中国当局仅凭这一点，就利用其审查和宣传机器将任志强抹黑成一个'滑稽可笑'，一个'信口开河'的角色。"</p>
+<p>
+"这名退休的中国商人，其微博大V帐户在中国拥有3700万粉丝。他们将他称为'任大炮'"。</p>
+<p>
+上周，习近平在召开"党的新闻舆论工作会谈会"之际，走访中国几家最重要的官方媒体，同时要求"党和政府主办的媒体是党和政府的宣传阵地，必须姓党"。</p>
+<p>
+文章就此写道，"任志强在微博上发问说，人民政府啥时候改党政府了？花的是党费吗？随后便有数以百万的转发。""任志强又写道，当所有的媒体有了姓，并且不代表人民的利益时，人民就被抛弃到被遗忘的角落了。别用纳税人的钱去办不为纳税人提供服务的事。"</p>
+<p>
+文章分析称，实际上早在2013年，中国大多数批评性博客就遭禁声。"任志强并不是典型的持不同政见者，恰恰相反--任和习近平一样，也是'红二代'。父亲曾任中国商务部副部长，他自己也是名党员，多次受到优秀共产党员的表彰。"</p>
+<p>
+文章还提到，任志强和王岐山的"朋友关系"。"任志强在其自传中将王岐山称为朋友，并提到，两人有时深夜还会打电话。文革期间，父母遭毛泽东迫害，自己也被下放农村。80年代，任志强从军队转业，转战房地产。"</p>
+<p>
+文章总结说，"很长时间以来，中共左派对任志强已表示出不信任。他们指责，任志强是邪恶势力的化身，是'资本家'，批评其'忘恩负义'。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19085634/19061988" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19061988_401,00.jpg" alt="China Präsident Xi Jinping bei Xinhua News Agency" title="2月19日习近平走进新华社"></a>
+<p>2月19日习近平走进新华社</p>
+</div> <p>
+<b>"并不是唯一一个"</b></p>
+<p>
+《法兰克福汇报》也注意到中共长期以来对任志强的"关注"，发表了题为《一个博主的邪恶影响（Der üble Einfluss der Blogger）》。</p>
+<p>
+文章一开始便指出，中国再次加强对媒体审查的力度和互联网的监控。"随着对知名企业家（任志强）互联网微博帐号的关闭，再次显示出当局对言论自由控制。任志强是目前党员中为数不多的，敢公开对党的政策提出批评，对社会、经济和金融问题发表意见。 "</p>
+<p>
+文章接着写道，"北京当局认为，作为一名党员，任志强的行为应该受党纪约束。一些批评者还点名批评称，任志强批评政府的言论是为'西方价值观'站台，对党公开'挑衅'。</p>
+<p>
+文章就此指出，"任志强并不是唯一一个受中国收紧审查制度影响的人。负责中国网络审查的国家网信办宣布，最近已关闭580余个'误导公众、违法违规'的社交媒体公众账号。"</p>
+<p>
+[摘编自其它媒体，不代表德国之声观点]</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I52x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：任志强是最好的靶子</a>
 </h2>
 <p>
@@ -56,7 +100,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I4wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国加莱"丛林难民营"清除工作继续</a>
 </h2>
@@ -836,60 +880,6 @@ G20财长会议也强调使用一切可行手段推动增长。</p>
 而亲北京的《大公报》社论，则直接将矛头指向本土派政治力量，认为其上位会导致香港"停摆"："值得警惕的是，此次补选出现一个危险讯号，以煽动对立、以渲染暴力为宗旨的极端本土势力，凭藉旺角暴力事件获得极大传媒关注并成功"上位"，所获的选票亦出乎许多人的意料。这种现象背后所反映出来的问题，同样值得各界深思。而香港市民同样需要严肃思考，如果任由这股极端势力上升到立法会层面、与目前的反对派势力"合流"，则后果将不堪设想。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I46D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜仁前主席赫内斯重获自由</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）被判偷税的赫内斯（Uli Hoeneß）获假释提前出狱。这位德国拜仁足球俱乐部前主席已离开监狱。其子弗洛里昂（Florian）证实，父亲已在家中。在赫内斯位于巴伐利亚州特格尔恩湖畔的巴德维塞（Bad Wiessee）住所，弗洛里昂向等候的记者们表示，父亲获释回家后第一天不会出门。赫内斯共21个月被监禁，但大部分时间都有行动自由。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B5%AB%E5%86%85%E6%96%AF%E6%BC%8F%E7%A8%8E%E6%A1%88-%E7%A8%8E%E5%8A%A1%E5%92%A8%E8%AF%A2%E4%B8%9A%E6%B8%94%E7%BF%81%E5%BE%97%E5%88%A9/a-17502094" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赫内斯漏税案 – 税务咨询业渔翁得利</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>拜仁慕尼黑足球俱乐部前任主席赫内斯因偷漏税款被判刑后，不少税务咨询师的生意突然好了起来。他们为那些偷逃税款的人士出谋划策，寻求自首，以求从轻发落。 (23.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B5%AB%E5%86%85%E6%96%AF%E4%BE%A0%E5%AE%A2%E7%9A%84%E5%9D%A0%E8%90%BD/a-17495800" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赫内斯："侠客"的坠落</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国拜仁慕尼黑足球俱乐部主席赫内斯因逃税被法院一审判处3年半徒刑。德国之声记者Volker Wagener评论认为，这是一个严厉的，但是适当的刑量。 (13.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%9C%E4%BB%81%E4%B8%BB%E5%B8%AD%E8%B5%AB%E5%86%85%E6%96%AF%E5%81%B7%E7%A8%8E2720%E4%B8%87%E5%88%A4%E5%88%91%E4%B8%89%E5%B9%B4%E5%8D%8A/a-17495076" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">拜仁主席赫内斯：偷税2720万，判刑三年半！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国拜仁慕尼黑足球俱乐部主席赫内斯（Uli Hoeneß）因偷漏税一审被判处3年半有期徒刑。 (13.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>2014年3月13日，64岁的赫内斯因偷税2850万欧元被判处三年半监禁。2014年7月2日，他开始在监狱服刑。2015年初，赫内斯获准日间假释。此后，他白天在拜仁足球俱乐部的青少年部门工作。因服刑期间有假期，赫内斯大部分周末都在特格尔恩湖畔的家中度过。</p>
-<p>
-通常，刑期服满三分之二后，有望获假释提前出狱。但根据刑法第57条，在个别情况下，刑期过半后亦有可能提前获释。赫内斯的假释考验期限为三年。</p>
-<p>
-3月13日，赫内斯有可能首次公开亮相，为德足元老海因克斯（Jupp Heynckes）致颁奖词。海因克斯曾任拜仁俱乐部主教练。海因克斯在家乡荣获体育贡献奖。他此前表示，希望赫内斯为他致颁奖词。</p>
-<p>
-据信，赫内斯可能今年年中做出是否重新出山的决定。拜仁俱乐部11月将举行主席选举。赫内斯被认为可能与现任主席霍普夫纳（Karl Hopfner）共同执掌俱乐部。赫内斯可能任主席，霍普夫纳任监事会主席。霍普夫纳多次强调，不会与赫内斯竞争主席一职。</p>
-<p>
-对许多拜仁支持者而言，赫内斯2014年5月入狱前的话言犹在耳："等我回来以后，不会休息。还没结束呢！"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
