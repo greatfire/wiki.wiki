@@ -33,7 +33,7 @@
 </h2>
 <p>从制造业统计数据看，市场需求侧的疲软已传导至供应侧。路透社透露，今后2到3年内，处置“僵尸”国企可能涉及裁员总额达到500万-600万人处置。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_beijing_lianghui_drones_ban" target="bbc-mirror">北京“两会”期间禁飞无人机 商家用技术限飞</a>
 </h2>
