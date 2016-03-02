@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I5M5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾指责中国船只霸道占位</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）菲律宾卡拉延市（Kalayaan）市长奥农（Bito-onon Jr）表示，中国在季里诺礁（Quirino Atoll，中国称五方礁Jackson Atoll）部署了多艘船舰。该岛礁位于南沙群岛（亦称斯普拉特利群岛Spratly Islands)）派格阿萨岛（Pagasa Island，中国称中业岛） 附近 。派格阿萨岛由卡拉延市管辖。</p>
+<p>
+奥农向路透社表示："这非常值得警惕，季里诺礁是我们从巴拉望省（Palawan）抵达派格阿萨岛的必经之路。它位于两地中间地带，路程过半时，船只通常在这里歇脚。……我感到现在不同了。（中国部署多条船只）形同在这里设置检查站。这显然侵犯了我们的航行权利，阻碍航行自由。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19086829/17147978" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17147978_404,00.jpg" alt="Konflikt um Scarborough Inseln im Südchinesischen Meer" title="中、菲两国因为南海岛礁问题纷争不断"></a>
+<p>中、菲两国因为南海岛礁问题纷争不断</p>
+</div>
+<p>有渔民告诉奥农，一条菲律宾船只在该地区搁浅，这艘船依旧在那里，但是没有受到中国船只的骚扰。</p>
+<p>
+《菲律宾星报》早些时候援引一名不愿透露姓名的渔民表示，上个礼拜他们尝试进入这片水域的时候遭到中国船只驱赶："这些船有白色的和灰色的，它们阻止渔船进入我们的传统渔场。"</p>
+<p>
+菲律宾军方表示正在查证相关消息。2011年，一艘菲律宾渔船曾在季里诺礁附近遭到中国军舰鸣枪警告。</p>
+<p>
+中国当局并没有立即回应路透社的置评请求。</p>
+<p>
+来自巴拉望省军方消息称，有侦查机上个星期看到四或五艘船只在季里诺礁周围海域活动。但是消息来源并不能确定这些船只是路过还是长期停留在那里。该地区邻近美济礁（Mischief Reef），中国正在那里兴建
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%99%BA%E5%BA%93%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%83%A8%E7%BD%B2%E9%9B%B7%E8%BE%BE%E8%AE%BE%E6%96%BD/a-19067021">人工岛</a>。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I5KS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">穆迪下调中国政府债务评级展望</a>
 </h2>
 <p>
@@ -746,100 +778,6 @@ rechts
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I4IE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强：努力缩减过剩产能 正确处理失业问题</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）总理李克强周一（2月29日）对雅各布·卢（Jacob Lew）的表态，与周末上海G20财长会议的联合声明基调一致。</p>
-<p>
-G20财长承诺避免用货币贬值来刺激贸易，呼吁各国加速改革推动增长。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/g20%E5%85%AC%E6%8A%A5%E7%94%A8%E4%B8%80%E5%88%87%E6%94%BF%E7%AD%96%E6%8E%AA%E6%96%BD%E6%8B%BC%E7%BB%8F%E6%B5%8E/a-19079120" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20公报:用一切政策措施拼经济</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>持续两天的G20国集团财长和央行行长会议在上海落幕。彭博社周六（2月27日）对G20会议公报的相关报道称，仅靠货币政策不能实现平衡增长，全球20个重要经济体同意，使用一切可能的政策工具，提振疲软的经济增长。 (27.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%91%A8%E5%B0%8F%E5%B7%9D%E5%A4%AE%E8%A1%8C%E4%B8%8D%E4%BC%9A%E6%8A%8A%E7%AD%96%E7%95%A5%E5%91%8A%E8%AF%89%E6%8A%95%E6%9C%BA%E5%95%86/a-19055663" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">周小川：央行不会把策略告诉投机商</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自去年8月人民币出人意料地贬值以来，中国央行就因"同市场沟通不利"而受到炮轰。但路透社指出，并非公关出了问题，而是中国人民银行的权限给投机商提供了可乘之机。 (18.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%83%B5%E5%B0%B8%E4%BC%81%E4%B8%9A%E4%B9%8B%E6%AD%BB/a-19049075" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国“僵尸企业”之死</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管市场需求疲软，中国大型企业“大炼钢铁”的节奏继续。过剩产能导致大量廉价钢铁涌入国际市场。北京方面已经有意改变这种局面，让质量代替数量。
-(15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>据美联社报道，中国副财长朱光耀说，李克强向雅各布·卢表示，中国正通过长期计划压缩过剩产能，有关部门将首先集中精力在钢铁、煤炭工业。</p>
-<p>
-由于产能过剩，中国钢铁出口价格下跌。2月14日，数千名欧洲钢铁业界人士在布鲁塞尔举行抗议。</p>
-<p>
-朱光耀说，李克强向雅各布·卢表示，在减少过剩产能的过程中，会正确处理失业问题。</p>
-<p>
-中国人社部部长尹蔚民周一表示，钢铁、煤炭行业今年预计减少180万个就业岗位，占煤钢产业就业人员的15%。</p>
-<p>
-朱光耀表示，过去三年，钢铁行业减少约9000万吨产能，并计划未来三到五年再减少1.5亿吨产能。去年，中国的钢铁产量约为9亿吨，占世界总产量的一半。</p>
-<p>
-上周，北京宣布，中央财政将拿出1000个亿的奖补资金，用于去产能过程中的职工安置。</p>
-<p>
-朱光耀表示，相信这笔资金将扮演非常重要的角色。</p>
-<p>
-<strong>中国无意加入贸易战</strong></p>
-<p>
-朱光耀还表示，李克强重申中国不会用人民币贬值来促进出口。</p>
-<p>
-美国财政部声明称，雅各布·卢呼吁北京迈向汇率市场化。</p>
-<p>
-李克强向雅各布·卢表示，将保持人民币基本稳定，参考一揽子货币，实行有管理的浮动汇率机制。</p>
-<p>
-朱光耀说，中国没有意图让人民币贬值，加入一场贸易战。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19082746/17927261" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17927261_401,00.jpg" alt="Chinesische Zentralbank Hauptsitz Peking 2014" title="央行降准0.5%"></a>
-<p>央行降准0.5%</p>
-</div> <p>
-<b>2016</b><b>央行首次降准</b></p>
-<p>
-中国央行周一发布声明，自3月1日起，下调存款准备金率0.5个百分点，以保持金融体系流动性合理充裕，引导货币信贷平稳适度增长。</p>
-<p>
-此次央行降准为去年10月以来首次。</p>
-<p>
-G20财长会议也强调使用一切可行手段推动增长。</p>
-<p>
-本周，中国年度两会将开幕。去年，中国经济增长6.9%，为25年来最低，普遍预计今年增速还将继续放缓。</p>
-<p>
-李克强总理在人大会议上公布的增长率目标预计将比去年有所下调。</p>
-<p>
-上周五G20财长会议期间，央行行长周小川表示，中国仍有货币政策空间和工具来应对潜在下行风险。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
