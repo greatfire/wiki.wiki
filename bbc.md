@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_pentagon_hackers" target="bbc-mirror">美国防部邀请黑客攻击五角大楼网站</a>
+</h2>
+<p>美国国防部卡特说，这种创新行动将强化国防，提升国家安全。官员说，预计将有数千名符合资格的“黑客”参与“入侵五角大楼”的活动。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_hong_kong_police_bookstore" target="bbc-mirror">铜锣湾书店“三名失踪人员即将取保候审”</a>
 </h2>
 <p>香港铜锣湾书店失踪案再出现新进展。香港警方表示，接获广东警方复函指，铜锣湾书店3名失踪人员将于未来数天内取保候审。</p>
@@ -99,13 +105,13 @@
 </h2>
 <p>英国老牌媒体人皮尔斯·摩根向BBC谈他眼中的特朗普，真会那么“惹众怒”、“犯忌讳”、“走极端”吗？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
 </h2>
 <p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">“三分二非洲国家使用中国军事器材”</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>民国时期的《淮安新安小学第六年计划大纲》在网上走红，并不代表今天其先进性走红，应该说是网友猎奇性的走红。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160302_fooc_bbc_journalist_siberia_trip" target="bbc-mirror">记者来鸿：BBC记者在俄国的冷遇和奇遇</a>
 </h2>
 <p>作新闻成新闻。亲莫斯科电视台跟踪报道，质疑“你不美凭什么说我丑”。当地人称“我们批评政府可以，告诉你岂不是不爱国？”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines" target="bbc-mirror">菲律宾市长：中国舰艇包围南沙五方礁</a>
-</h2>
-<p>菲律宾卡拉延市长称，中国海军与海巡舰艇包围南中国海争议水域上的南沙五方礁，阻止菲国渔民进入。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
