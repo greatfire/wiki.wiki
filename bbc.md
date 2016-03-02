@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
+</h2>
+<p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_new_zealand_flag_vote" target="bbc-mirror">新西兰是否换国旗 全国举行最后公投</a>
+</h2>
+<p>新西兰将举行公投，以决定是否用新国旗取代旧国旗。 这项活动引起巨大争议，公众批评这项活动耗资巨大，而且对国旗方案表示不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_pentagon_hackers" target="bbc-mirror">美国防部邀请黑客攻击五角大楼网站</a>
 </h2>
 <p>美国国防部卡特说，这种创新行动将强化国防，提升国家安全。官员说，预计将有数千名符合资格的“黑客”参与“入侵五角大楼”的活动。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">英媒：三分之二非洲国家使用中国军事器材</a>
 </h2>
 <p>英国《独立报》引述最新研究报告说，中国在进入非洲防卫市场方面取得显著进展，反映北京在非洲的影响力和投资同时增加。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160302_coc_minguo_era_sullabus" target="bbc-mirror">大家谈中国：民国教育走红不能当红色看</a>
-</h2>
-<p>民国时期的《淮安新安小学第六年计划大纲》在网上走红，并不代表今天其先进性走红，应该说是网友猎奇性的走红。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160302_fooc_bbc_journalist_siberia_trip" target="bbc-mirror">记者来鸿：BBC记者在俄国的冷遇和奇遇</a>
-</h2>
-<p>作新闻成新闻。亲莫斯科电视台跟踪报道，质疑“你不美凭什么说我丑”。当地人称“我们批评政府可以，告诉你岂不是不爱国？”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
