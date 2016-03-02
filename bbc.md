@@ -69,13 +69,13 @@
 </h2>
 <p>台湾立委提案，想邀请西藏流亡政府领袖达赖喇嘛来台“弘法”，台湾官方对此答复“如有申请就照着流程走”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_nandou_media_sacking" target="bbc-mirror">《南都》因严重“导向事故”开除编辑</a>
 </h2>
 <p>《南方都市报》深圳版封面因惊现 “媒体姓党，魂归大海”藏头诗，影射习近平的“导向事故”，宣布开除当班编辑，行政处分副总编。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_exleaders_retirement" target="bbc-mirror">世界前领袖们退休后的那点事</a>
 </h2>
