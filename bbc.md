@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会周三（3月2日）通过决议，对朝鲜进行一系列的制裁措施，以遏制其核与导弹开发计划。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_korea_longest_filibuster_ends" target="bbc-mirror">世界历时最长的韩国政治“拉布”192小时后结束</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>英国老牌媒体人皮尔斯·摩根向BBC谈他眼中的特朗普，真会那么“惹众怒”、“犯忌讳”、“走极端”吗？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
 </h2>
 <p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">“三分二非洲国家使用中国军事器材”</a>
 </h2>
