@@ -17,6 +17,95 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I5fR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“奥地利不是前往德国的候车室”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 在接受维也纳《信使报》采访时，奥地利总理法伊曼(Werner Faymann)说，德国政府应当设定一个每日配额，将难民直接从希腊、土耳其、约旦运送至德国。他还表示，可以向这些难民发放过境通行证。</p>
+<p>
+法伊曼强调，奥地利不能够成为难民的"转运站"。他说，如果想真正遵守申根条约，就不能让难民从希腊一路通行无阻地到达奥地利。"这让奥地利成为前往德国的中转站。我们强烈反对这种做法。"</p>
+<p>
+奥地利总理认为，每天数千个难民过境，长此以往难以为继；难民应当在欧盟外部边界就得到分配。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19088029/18994691" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994691_404,00.jpg" alt="Österreich beschließt Obergrenze für Flüchtlinge " title="奥地利总理：长此以往难以为继"></a>
+<p>奥地利总理：长此以往难以为继</p>
+</div> <p>
+<b>欧盟调拨资金 应对人道主义危机</b></p>
+<p>
+自从奥地利与巴尔干国家进行协调、控制进入中欧地区的难民人数后，大量难民积压在希腊马其顿边境，等待北上。在依多美尼边境口岸，局势仍在进一步恶化。马其顿当局增加了守备边境的兵力。</p>
+<p>
+就在本周一，马其顿军警在边境使用了催泪瓦斯对付难民。欧盟委员会日前对此表示"非常忧虑"。欧委会一名发言人说："这不符合我们对解决危机方案的构想。马其顿当局应当遵守国际上的法治标准。"</p>
+<p>
+在边境的另一侧，希腊政府则要求欧盟提供一笔4.8亿欧元的紧急资金，用于救济难民。希腊政府发言人说，希腊已经无法承受入境难民的负担；雅典方面估计，短期内，需要救济大约10万难民。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19088029/19088036" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088036_401,00.jpg" alt="Bundeskanzlerin Angela Merkel" title="默克尔：难民没有权利挑选避难国家。"></a>
+<p>默克尔：难民没有权利挑选避难国家。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E6%9C%80%E6%96%B0%E8%A1%A8%E6%80%81%E9%9A%BE%E6%B0%91%E4%B8%8D%E8%83%BD%E6%83%B3%E5%8E%BB%E5%93%AA%E5%8E%BB%E5%93%AA/a-19085874" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔最新表态：难民不能想去哪去哪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数千难民滞留希腊马其顿边境，雅典政府无力独挡一面，向欧盟求助。德国总理默克尔发话。 (01.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BB%8E%E6%88%91%E4%BB%AC%E8%83%BD%E6%88%90%E5%8A%9F%E5%88%B0%E6%88%91%E8%83%BD%E6%88%90%E5%8A%9F/a-19083357" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">从“我们能成功”到“我能成功”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>默克尔在接受德国电视一台专访时重申坚持自己的难民政策。此番表态在德国各界引起不同反响。一项难民问题民调也在同一天出炉。 (29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E9%9D%9E%E5%9B%BD%E5%AE%B6%E8%A1%A8%E7%A4%BA%E6%84%BF%E6%8E%A5%E6%94%B6%E8%A2%AB%E9%81%A3%E8%BF%94%E7%9A%84%E9%9A%BE%E6%B0%91/a-19084097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北非国家表示愿接收被遣返的难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了减少向北非国家遣返难民过程中的障碍，德国联邦内政部长德迈齐埃迅速出访了摩洛哥和阿尔及利亚。这两个国家纷纷表示，今后将重新接收那些自称为叙利亚难民或者在德国无法获得难民身份的本国国民。 (01.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E8%A2%AB%E5%9B%B0%E5%B8%8C%E8%85%8A-%E6%AC%A7%E6%B4%B2%E4%B8%8A%E6%BC%94%E4%BA%BA%E9%81%93%E4%B8%BB%E4%B9%89%E7%81%BE%E9%9A%BE/a-19082931" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民被困希腊 欧洲上演人道主义灾难</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>滞留在希腊马其顿边境的难民境况越来越糟。马其顿警察为制止难民占领铁路线使用了催泪弹。难民接受所人满为患，基本物资成奢侈品。 (29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+本周三，欧盟出台了一项计划，在今年内调拨3亿欧元的紧急资金，用于人道主义救援工作。到2018年底前，累计调拨资金将达7亿欧元。欧盟人道救助专员斯蒂里安尼德斯(Christos Stylianides)表示，时间紧迫，现在必须准备一切必要的资金，从而避免欧洲境内的人道主义糟糕状况。</p>
+<p>
+此外，在明后两年内，欧盟财政预算中还将专门划拨2亿欧元的难民救助款项。这也是欧盟历史上首次为境内的人道主义危机设立专门的紧急救助基金。这一预算变动还有待欧洲议会以及各成员国的批准。</p>
+<p>
+<b>默克尔暗示 德国不会直接将难民接至德国</b></p>
+<p>
+针对希腊马其顿边境的乱象，德国总理默克尔周三也进行了表态。在接受德国《人民之声报》采访时表示，经历过叙利亚狂轰滥炸、IS杀戮的难民，不会被希腊马其顿边境的状况吓跑。她再次呼吁制订"长期的方案"，而不是单方面地订下某些规则、让其他国家承担后果。默克尔强调，她的目标依然是达成"全欧洲的决定"。</p>
+<p>
+同时，默克尔也对难民喊话，指出难民必须进入指定的难民营。"难民没有权利说'我有进入某一个特定的欧盟成员国避难'。"德国总理由此暗示，德国不会再像去年9月那样，将难民直接从巴尔干国家接至德国。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I5eu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：涡轮式的资本主义中的“美人鱼”</a>
 </h2>
 <p>
@@ -119,7 +208,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5b8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政协委员提案呼吁停止“电视认罪”</a>
 </h2>
@@ -159,7 +248,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5bA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">本拉登的遗愿</a>
 </h2>
@@ -374,7 +463,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5M2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国两会召开在即 2016年首起藏人自焚</a>
 </h2>
@@ -930,45 +1019,6 @@ rechts
 朝鲜官方媒体在1919反抗日本统治的朝鲜半岛独立运动纪念日之际发表文章，呼吁战胜反朝"外国势力"。朝鲜劳动党喉舌《劳动新闻报》在一篇社论中称，"美国及其韩国仆从势力伺机对我发动核战争，这是破坏朝鲜半岛和平与稳定的根源"。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I4fy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新数字看中国经济</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国官方数据显示，制造业的悲观气氛加剧，采购经理指数（PMI）降至2012年8月以来最低。</p>
-<p>
-中国国家统计局周二（3月1日）公布，2月PMI为49，相较1月的49.4有所下降。PMI在50以下意味着采购经理人对未来的预测消极。</p>
-<p>
-新华社引述国家统计局高级统计师赵庆河的分析称，制造业PMI回落的因素包括：受春节假日因素影响，部分企业停工减产；随着近两个月生产经营活动的放缓，企业原材料采购量继续下降。</p>
-<p>
-非官方的2月财新PMI为48.0，相较1月的48.4有所下降，为五个月来最低。</p>
-<p>
-财新首席经济师何帆分析认为，包括产出、新订单和就业在内的各项指数均有所下探，中国经济仍处在反复震荡的探底阶段。他建议，政府应在继续推进改革的基础上，适度采取经济刺激政策，加大托底政策力度，避免经济出现断崖式下跌，引发经济动荡。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19084218/19026694" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19026694_401,00.jpg" alt="China Frühlingsfest in Guangzhou Reisewelle" title="受春节影响，交通运输业增长明显"></a>
-<p>受春节影响，交通运输业增长明显</p>
-</div> <p>
-<b>服务业：节日消费相关行业增长明显</b></p>
-<p>
-国家统计局还公布2月非制造业PMI为52.7，虽比上月回落0.8，但继续位于扩张区间。其中服务业商务活动指数为52.2，回落0.5。</p>
-<p>
-数据显示，分行业看，受春节假期等因素的影响，与节日消费密切相关的行业生产活跃，业务总量增长明显，如交通运输、餐饮、零售等。批发、房地产等行业商务活动指数明显低于临界点，业务总量有所回落。建筑业指数为55.2，比上月回落2.6个百分点，业务总量增速继续回落。</p>
-<p>
-<b>房价：一线大涨 二三线稳中有落</b></p>
-<p>
-上周五，官方还公布1月70个大中城市住宅销售价格变动情况。环比来看，一线城市上涨明显；二线城市环比总体略有上涨，仅有个别城市涨幅在1%以上，环比平均涨幅均比上月扩大0.1个百分点；三线城市继续呈稳中略降态势。</p>
-<p>
-从同比看，一线城市上涨尤其明显。无论是新建商品住宅还是二手住宅，一线城市同比平均涨幅都高于20%，远高于二线城市1%左右的同比平均涨幅，与此同时，绝大多数三线城市同比仍在下降。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
