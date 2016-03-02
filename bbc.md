@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_qualcomm_china_princelings" target="bbc-mirror">涉雇中国太子党　高通750万元了结贿赂诉讼</a>
+</h2>
+<p>美国电子芯片制造商高通涉嫌透过雇用中国高干子弟行贿被起诉，高通同意支付750万美元了结官司。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_olympic_bids_investigation" target="bbc-mirror">法国检控方就里约东京奥运主办权展开调查</a>
 </h2>
 <p>正在调查田径运动腐败问题的法国检控方，将调查范围扩大到2016和2020两届奥运会的申办过程当中；国际奥委会则希望参与调查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
 </h2>
 <p>英国各大媒体周五对中国的报道集中在经济方面。其中《金融时报》以“僵尸经济”为题对于中国国企的现状进行了整版报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_a_year_in_space" target="bbc-mirror">视频：宇航员斯科特在太空站的一年</a>
-</h2>
-<p>宇航员斯科特在太空站的一年</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
