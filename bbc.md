@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普胜出“超级星期二”初选</a>
+</h2>
+<p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选取得胜利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nato_russia_syria" target="bbc-mirror">北约将领：俄叙利用难民危机打击西方</a>
 </h2>
 <p>北约欧洲盟军最高统帅部司令布里德洛夫说，俄罗斯当局和阿萨德政权正在故意推动难民潮，以便在欧洲制造麻烦。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_calais_demolition" target="bbc-mirror">移民危机：法国出动防暴警拆除加莱难民营</a>
 </h2>
 <p>法国警方已经发出警告，如果难民不愿搬迁到附近由集装箱改装成的临时住处，将会动用强制手段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160301_hkreview_caorenchao_life" target="bbc-mirror">香港观察：“平民股神”曹仁超的人生智慧</a>
-</h2>
-<p>曹仁超，原名曹志明，人称为Cho Sir，是香港著名金融评论奇才，于《信报》撰“投资者日记”专栏，文字以广东话轻松谈市况，享负盛名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
