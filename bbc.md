@@ -57,7 +57,7 @@
 </h2>
 <p>中国媒体称，军事情报一直是境外间谍情报机关高度关注的领域，并说大量案件说明在军事领域的反情报反窃密斗争异常激烈。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震 海啸预警解除</a>
 </h2>
