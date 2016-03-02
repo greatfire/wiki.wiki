@@ -21,7 +21,7 @@
 </h2>
 <p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160302_fooc_bbc_journalist_siberia_trip" target="bbc-mirror">记者来鸿：BBC记者在俄国的冷遇和奇遇</a>
 </h2>

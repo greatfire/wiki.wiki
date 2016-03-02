@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5M2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国两会召开在即 2016年首起藏人自焚</a>
 </h2>
@@ -156,7 +156,7 @@
 石涛/李鱼（美联社，美国之音，新华社）</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5M5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾指责中国船只霸道占位</a>
 </h2>
