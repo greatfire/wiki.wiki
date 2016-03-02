@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会周三（3月2日）通过决议，对朝鲜进行一系列的制裁措施，以遏制其核与导弹开发计划。</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_korea_longest_filibuster_ends" target="bbc-mirror">世界历时最长的韩国政治“拉布”192小时后结束</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>菲律宾外长表示，包围南中国海争议水域南沙五方礁的中国海军与海巡舰艇已经撤离。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_guangdong_spy" target="bbc-mirror">中国广东称“破获多起间谍案及网络勾结策反”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>朝鲜人权记录屡受国际决议批评，朝鲜外相李洙墉周二说，朝鲜“永不”遵守抨击朝鲜人权的国际决议，并批评美国的枪击案件及难民在欧洲的人权备受侵犯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_defense_budget" target="bbc-mirror">媒体预热“两会”看点：中国国防军费将大幅增加</a>
 </h2>
