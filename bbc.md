@@ -117,7 +117,7 @@
 </h2>
 <p>英国老牌媒体人皮尔斯·摩根向BBC谈他眼中的特朗普，真会那么“惹众怒”、“犯忌讳”、“走极端”吗？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
 </h2>
