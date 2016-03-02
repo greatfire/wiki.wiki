@@ -32,7 +32,7 @@
 </h2>
 <p>周二的投票中，特朗普将有机会巩固他已经十分可观的领先优势；黑人选民的支持将是克林顿取胜的关键；两人的竞争对手是否还有机会，也将在周二见分晓。                Kevin D. Liles for The New York Times                周二，选民在亚特兰大的一所教堂内等待投票。                                    Stephen Crowley/The New York Times                    周一，休斯顿，参议员泰德·克鲁兹的支持者在一项活动上。                       ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160301/t01googlecar/" target="nyt-mirror">谷歌无人车测试中与公交车相撞</a>
 </h2>
