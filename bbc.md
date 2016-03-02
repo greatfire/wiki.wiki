@@ -81,7 +81,7 @@
 </h2>
 <p>这一新的《电视剧内容制作通则》则详细规定了不能在电视剧中出现的具体内容，其中包括涉及同性恋、婚外情、未成年人早恋等。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_election_trump_morgan" target="bbc-mirror">英国“达人”摩根看特朗普：他的言行不会一致</a>
 </h2>
