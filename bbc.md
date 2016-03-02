@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_guangdong_spy" target="bbc-mirror">中国广东称“破获多起间谍案及网络勾结策反”</a>
+</h2>
+<p>中国媒体称，军事情报一直是境外间谍情报机关高度关注的领域，并说大量案件说明在军事领域的反情报反窃密斗争异常激烈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西部海岸7.9级地震</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_south_china_sea_paracels" target="bbc-mirror">美防长：中国南海军事化将带来“具体后果”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nato_russia_syria" target="bbc-mirror">北约将领：俄叙利用难民危机打击西方</a>
 </h2>
 <p>北约欧洲盟军最高统帅部司令布里德洛夫说，俄罗斯当局和阿萨德政权正在故意推动难民潮，以便在欧洲制造麻烦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_canada_china_arrests" target="bbc-mirror">涉窃取加拿大卫星技术机密 二华人被捕</a>
-</h2>
-<p>加拿大警方表示，4人涉嫌向中国非法出口机密物品和技术，其中2名加籍华人已被逮捕。警方正在通缉另外两名被告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
