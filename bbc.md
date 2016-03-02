@@ -45,7 +45,7 @@
 </h2>
 <p>俄罗斯驻联合国使团并没有说明要求推迟投票的理由，但是表示投票将在纽约当地时间星期三（3月2日）上午举行。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
 </h2>
