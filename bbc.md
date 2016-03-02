@@ -27,7 +27,7 @@
 </h2>
 <p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_south_china_sea_paracels" target="bbc-mirror">美防长：中国南海军事化将带来“具体后果”</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>北约欧洲盟军最高统帅部司令布里德洛夫说，俄罗斯当局和阿萨德政权正在故意推动难民潮，以便在欧洲制造麻烦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_canada_china_arrests" target="bbc-mirror">涉窃取加拿大卫星技术机密 二华人被捕</a>
 </h2>
 <p>加拿大警方表示，4人涉嫌向中国非法出口机密物品和技术，其中2名加籍华人已被逮捕。警方正在通缉另外两名被告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_japan_defence_law" target="bbc-mirror">安倍：日本有必要全面解禁集体自卫权</a>
 </h2>
