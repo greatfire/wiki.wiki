@@ -69,7 +69,7 @@
 </h2>
 <p>美国国防部长卡特警告，中国在南海的“军事化”行动可能带来后果，而中国在西沙群岛的反应则似乎显得更为迅速和决断。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_moody_downgrade_china" target="bbc-mirror">信用评级机构穆迪将中国债务评级降至“负面”水平</a>
 </h2>
