@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_tighten_tvdrama" target="bbc-mirror">中国出台电视剧新规 收窄文艺创作内容</a>
+</h2>
+<p>这一新的《电视剧内容制作通则》则详细规定了不能在电视剧中出现的具体内容，其中包括涉及同性恋、婚外情、未成年人早恋等。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_election_trump_morgan" target="bbc-mirror">英国“达人”摩根看特朗普：他的言行不会一致</a>
 </h2>
 <p>英国老牌媒体人皮尔斯·摩根向BBC谈他眼中的特朗普，真会那么“惹众怒”、“犯忌讳”、“走极端”吗？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_japan_defence_law" target="bbc-mirror">安倍：日本有必要全面解禁集体自卫权</a>
 </h2>
 <p>目前距离安保法施行还有不到1个月的时间，日本首相安倍晋三在众院预算委员会上提到了修改宪法全面解禁集体自卫权的必要性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nkorea_un_sanctions_vote" target="bbc-mirror">联合国安理会推迟表决制裁朝鲜新决议</a>
-</h2>
-<p>俄罗斯驻联合国使团并没有说明要求推迟投票的理由，但是表示投票将在纽约当地时间星期三（3月2日）上午举行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
