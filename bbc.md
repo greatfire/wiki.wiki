@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_mh370_mozambique_debris" target="bbc-mirror">非洲东南海岸外发现疑似马航370残骸</a>
+</h2>
+<p>莫桑比克海岸附近发现疑似马航MH370航班残骸，马来西亚、澳大利亚和美国调查人员表示，这片残骸来自于波音777飞机的可能性非常大。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_north_korea_sanctions_un" target="bbc-mirror">联合国安理会通过对朝“最严厉”制裁决议</a>
 </h2>
 <p>联合国安理会周三（3月2日）通过决议，对朝鲜进行一系列的制裁措施，以遏制其核与导弹开发计划。</p>
@@ -95,6 +101,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">英媒：三分之二非洲国家使用中国军事器材</a>
+</h2>
+<p>英国《独立报》引述最新研究报告说，中国在进入非洲防卫市场方面取得显著进展，反映北京在非洲的影响力和投资同时增加。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160302_coc_minguo_era_sullabus" target="bbc-mirror">大家谈中国：民国教育走红不能当红色看</a>
 </h2>
 <p>民国时期的《淮安新安小学第六年计划大纲》在网上走红，并不代表今天其先进性走红，应该说是网友猎奇性的走红。</p>
@@ -124,18 +136,6 @@
 <p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_south_china_sea_paracels" target="bbc-mirror">美防长：中国南海军事化将带来“具体后果”</a>
-</h2>
-<p>美国国防部长卡特警告，中国在南海的“军事化”行动可能带来后果，而中国在西沙群岛的反应则似乎显得更为迅速和决断。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_moody_downgrade_china" target="bbc-mirror">信用评级机构穆迪将中国债务评级降至“负面”水平</a>
-</h2>
-<p>国际信用评级机构周三（2号）将中国政府债券评级展望从“稳定”降级为“负面”。因中国财政状况的弱化，以及资本外流导致的外汇储备的持续下降。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
