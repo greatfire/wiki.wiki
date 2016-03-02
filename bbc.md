@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_defense_budget" target="bbc-mirror">媒体预热“两会”看点：中国国防军费将大幅增加</a>
+</h2>
+<p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_moody_downgrade_china" target="bbc-mirror">信用评级机构穆迪将中国债务评级降至“负面”水平</a>
 </h2>
 <p>国际信用评级机构周三（2号）将中国政府债券评级展望从“稳定”降级为“负面”。因中国财政状况的弱化，以及资本外流导致的外汇储备的持续下降。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160301_people_guy_hibbert_interview" target="bbc-mirror">人物专访：他为什么写BBC剧集《独生子女》？</a>
 </h2>
 <p>BBC二台目前每周三正在播放连续剧One Child（《独生子女》），该片讲述被英国夫妇收养的华裔女孩梅（Mei）回广州营救被陷害而判死刑的亲弟弟的历程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
-</h2>
-<p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
