@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_nkorea_human_rights" target="bbc-mirror">朝鲜外相：联合国人权理事会不公</a>
+</h2>
+<p>朝鲜人权记录屡受国际决议批评，朝鲜外相李洙墉周二说，朝鲜“永不”遵守抨击朝鲜人权的国际决议，并批评美国的枪击案件及难民在欧洲的人权备受侵犯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_defense_budget" target="bbc-mirror">媒体预热“两会”看点：中国国防军费将大幅增加</a>
 </h2>
 <p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_south_china_sea_paracels" target="bbc-mirror">美防长：中国南海军事化将带来“具体后果”</a>
+</h2>
+<p>美国国防部长卡特警告，中国在南海的“军事化”行动可能带来后果，而中国在西沙群岛的反应则似乎显得更为迅速和决断。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_moody_downgrade_china" target="bbc-mirror">信用评级机构穆迪将中国债务评级降至“负面”水平</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160301_vid_exleaders_retirement" target="bbc-mirror">世界前领袖们退休后的那点事</a>
 </h2>
 <p>BBC记者调查了一下其他的前世界领导人，看看他们除了写回忆录、发表演讲之外还做了点啥？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_macau_corruption" target="bbc-mirror">澳门前检察长人身保护令申请遭到驳回</a>
-</h2>
-<p>在有关澳门前检察长何超明涉贪被当局调查之后，澳门终审法院驳回何超明人身保护令申请。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_financial_scam" target="bbc-mirror">中国“邦家”百亿元集资诈骗案 24人被判刑</a>
-</h2>
-<p>广东“邦家”集资诈骗案涉及金额近百亿、受害人数达23万余人次，主犯被判处无期徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
