@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160302/c02fbi/" target="nyt-mirror">FBI闹乌龙，误锁加州枪击案犯的iPhone</a>
+</h2>
+<p>加州枪击案之后不久，FBI探员重置了涉案者法鲁克的iCloud密码，反而导致他们无法进入他的手机。围绕该不该解锁这部iPhone，苹果和政府展开激烈对抗。                Shawn Thew/European Pressphoto Agency                FBI局长小詹姆斯·B·科米                华盛顿——联邦调查局(FBI)负责人本周二承认，在圣贝纳迪诺枪击案发生不久后，FBI下令重置了该案一名枪手在iCloud在线存储服务上的密码，结果贻误了从该枪手的iPhone中提取数据的机会。“在袭击事件发生24小时之内，犯了一个错误，”在政府企图...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160302/c02northkoreaqanda/" target="nyt-mirror">6个问题看懂朝鲜核危机</a>
 </h2>
 <p>朝鲜核问题是如何一步步恶化为一场国际危机的；国际社会的回应是否奏效；中国在朝核问题上为何左右为难。本文简要回答了与此相关的几个问题。                David Guttenfelder for The New York Times                去年，朝鲜和韩国士兵隔着朝鲜板门店的非军事区对峙。                为回应朝鲜最近的核武器试射和弹道导弹发射，联合国安理会计划就一项对朝鲜加强制裁的决议进行表决。表决可能会在周三举行。以下六个问答解释了，半个多世纪以来，朝鲜问题为何恶化成了一场国际危机。问：谁是朝鲜的统治者？答：拥有2500万人口的贫穷国家...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160301/t01oscars-asians/" target="nyt-mirror">奥斯卡主持人调侃亚裔儿童惹众怒</a>
 </h2>
 <p>三个孩子被打扮成会计师领上台，直观展现了对亚裔的刻板成见；主持人还影射了亚洲的童工问题，在网络上备受抨击。批评者指出奥斯卡的族裔包容性应超越黑白。                Patrick T. Fallon for The New York Times                周日的奥斯卡颁奖礼上，主持人克里斯·洛克用扮演会计师的孩子开起了玩笑。                克里斯·洛克(Chris Rock)在周日主持奥斯卡颁奖礼时，对好莱坞和“奥斯卡太白了”(#OscarsSoWhite)大加抨击，这让他收获了不少好评。不过，他也因为有关亚裔美国人的言论面临指责。在原本应介绍...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160301/c01malaysia/" target="nyt-mirror">失踪马航乘客家属指责马拉西亚阻挠索赔</a>
-</h2>
-<p>马来西亚航空MH370航班失踪即将满两周年，乘客家属的索赔诉讼遭遇新障碍。两年来，航空公司已被重组；新法规还对谁可以成为诉讼对象作出了限制。                Kevin Frayer/Getty Images                包兰芳（右）是马航370遇难乘客的亲属。图为她去年在北京马航办公室外等候消息。                                    Ben Curtis/Associated Press                    2015年7月，一块飞机残骸被冲上留尼旺岛。图为工人在发现地附近搜索可能的残骸。           ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
