@@ -32,7 +32,7 @@
 </h2>
 <p>吴文康曾任重庆市委原副秘书长，被认定受贿超两千万。他在上诉中提出，自己曾配合调查薄熙来，请求宽大处理。二审法院驳回上诉，维持无期徒刑判决。                Jinan Intermediate People's Court, via Reuters                2013年，曾是共产党高级领导人的薄熙来，中，在济南听取判决。                北京——中国东北的一家法院裁定，薄熙来手下一名犯受贿罪的高级助手必须服无期徒刑。薄熙来曾是共产党的高级官员，目前正在狱中服刑。法院驳回了名叫吴文康的这名助手的上诉。2014年底，下级法院判处现年57岁的吴文康无期...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160302/c02japanbrief/" target="nyt-mirror">报告称约1/3日本职业女性遭遇性骚扰</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>马来西亚航空MH370航班失踪即将满两周年，乘客家属的索赔诉讼遭遇新障碍。两年来，航空公司已被重组；新法规还对谁可以成为诉讼对象作出了限制。                Kevin Frayer/Getty Images                包兰芳（右）是马航370遇难乘客的亲属。图为她去年在北京马航办公室外等候消息。                                    Ben Curtis/Associated Press                    2015年7月，一块飞机残骸被冲上留尼旺岛。图为工人在发现地附近搜索可能的残骸。           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160301/c01chinabanks/" target="nyt-mirror">中国央行今起下调存款准备金率</a>
 </h2>
