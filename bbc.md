@@ -75,7 +75,7 @@
 </h2>
 <p>这一新的《电视剧内容制作通则》则详细规定了不能在电视剧中出现的具体内容，其中包括涉及同性恋、婚外情、未成年人早恋等。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_election_trump_morgan" target="bbc-mirror">英国“达人”摩根看特朗普：他的言行不会一致</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国国防部长卡特警告，中国在南海的“军事化”行动可能带来后果，而中国在西沙群岛的反应则似乎显得更为迅速和决断。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_moody_downgrade_china" target="bbc-mirror">信用评级机构穆迪将中国债务评级降至“负面”水平</a>
 </h2>
