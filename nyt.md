@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160302/c02chinakuhn/" target="nyt-mirror">孔飞力已逝，当今中国“叫魂”术未断绝</a>
+</h2>
+<p>哈佛大学历史学家孔飞力上个月逝世，其名作《叫魂》再次引发热潮。这本讲述18世纪群体性歇斯底里的著作触及中国文化和社会的基本问题，与当今政局有惊人相似。                Associated Press                1966年8月29日，挥舞着毛泽东语录的红卫兵在苏联驻华大使馆门前示威。在孔飞力作品《叫魂：1768年中国妖术大恐慌》中译本的后记中，历史学家刘昶把18世纪的那场歇斯底里大爆发，与毛泽东的文化大革命进行了类比。                                    Courtesy of Harvard University Press...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160302/c02dems/" target="nyt-mirror">少数族裔助希拉里拿下“超级星期二”</a>
 </h2>
 <p>民主党周二在11个州进行初选和预选会，希拉里赢下7个州，取得了对伯尼·桑德斯的重大胜利。她还证明了自己能够在全国层面打造出由各族裔选民构成的支持联盟。                Doug Mills/The New York Times                                                    By Wilson Andrews, Matthew Bloch, Jeremy Bowers and Tom Giratikanon                    在“超级星期二”中民主党预选会及初选结果。                    ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160301/c01trumpconspiracy/" target="nyt-mirror">发廊八卦和阴谋论爱好者特朗普</a>
 </h2>
 <p>大法官斯卡里亚死于谋杀？接种疫苗的孩子会患自闭症？任何近乎疯狂的流言和假说对特朗普来说都是工具，他利用人们对主流媒体的不信任感吸引注意力，在党内选举中领先。                Cooper Neill for The New York Times                美国共和党总统候选人唐纳德·J·特朗普                多数重量级总统候选人都会第一时间说，这是个荒诞甚或无礼的问题：你如何看待大法官安东宁·斯卡利亚(Justice Antonin Scalia)死于谋杀的说法？对唐纳德·J·特朗普(Donald J. Trump)来说，这却是一则没法回避的猛...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160301/c01japan/" target="nyt-mirror">日本人口五年内减少近百万，加剧政治经济担忧</a>
-</h2>
-<p>1920年代以来，日本全国人口普查首次记录到人口减少的数据。低生育率及不合理的人口结构对日本政治经济都产生了不良影响。安倍政府将提高女性生育率作为目标之一。                Yuya Shino/Reuters                东京的一个商业区，摄于上周。 2015年日本人口为1.271亿，比2010年上次人口普查时减少了将近一百万。                东京——上周五，日本官方人口普查数据证实，在过去五年中，该国人口减少了将近一百万。在一个并未遭到战争或其他重大危机破坏的社会，这样的人口减少是前所未有的。这有助于解释该国持续不断的经济问题。自1920年代...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
