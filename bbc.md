@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_north_korea_sanctions_un" target="bbc-mirror">联合国安理会通过对朝“最严厉”制裁决议</a>
+</h2>
+<p>联合国安理会周三（3月2日）通过决议，对朝鲜进行一系列的制裁措施，以遏制其核与导弹开发计划。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_korea_longest_filibuster_ends" target="bbc-mirror">世界历时最长的韩国政治“拉布”192小时后结束</a>
 </h2>
 <p>韩国反对党议员结束了长达192个小时的议会拉布活动。据信，此次拉布创下一项新的世界纪录。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_south_china_sea_paracels" target="bbc-mirror">美防长：中国南海军事化将带来“具体后果”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_moody_downgrade_china" target="bbc-mirror">信用评级机构穆迪将中国债务评级降至“负面”水平</a>
 </h2>
 <p>国际信用评级机构周三（2号）将中国政府债券评级展望从“稳定”降级为“负面”。因中国财政状况的弱化，以及资本外流导致的外汇储备的持续下降。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普“超级星期二”取得节节胜利</a>
-</h2>
-<p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选大部分州份取得胜利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
