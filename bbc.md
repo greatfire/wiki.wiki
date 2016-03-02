@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震 海啸预警解除</a>
+</h2>
+<p>印度尼西亚西部海岸发生里氏7.8级地震，印尼解除了南苏门答腊、北苏门答腊和亚齐海啸警报。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震发海啸预警</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.8级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选大部分州份取得胜利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普胜出“超级星期二”初选</a>
 </h2>
 <p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选取得胜利。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_qualcomm_china_princelings" target="bbc-mirror">涉雇中国太子党　高通750万元了结贿赂诉讼</a>
-</h2>
-<p>美国电子芯片制造商高通涉嫌透过雇用中国高干子弟行贿被起诉，高通同意支付750万美元了结官司。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
