@@ -45,7 +45,7 @@
 </h2>
 <p>韩国反对党议员结束了长达192个小时的议会拉布活动。据信，此次拉布创下一项新的世界纪录。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines_china" target="bbc-mirror">菲律宾：中国舰艇“已经撤离南沙五方礁”</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>英国《独立报》引述最新研究报告说，中国在进入非洲防卫市场方面取得显著进展，反映北京在非洲的影响力和投资同时增加。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">英媒：三分之二非洲国家使用中国军事器材</a>
 </h2>
 <p>英国《独立报》引述最新研究报告说，中国在进入非洲防卫市场方面取得显著进展，反映北京在非洲的影响力和投资同时增加。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160302_coc_minguo_era_sullabus" target="bbc-mirror">大家谈中国：民国教育走红不能当红色看</a>
 </h2>
