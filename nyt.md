@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160302/c02masks/" target="nyt-mirror">在印度，防雾霾口罩变成时尚配饰</a>
+</h2>
+<p>严重的空气污染使新德里的外国人和注重健康的当地人开始佩戴口罩。一些口罩还印上了漂亮的图案，并使用顶级设计师的面料，推动了接受口罩的文化。                Kuni Takahashi for The New York Times                奥里莉亚·德里弗送孩子们去位于新德里的学校上学。她表示，孩子们更愿意佩戴“有趣够酷”的口罩。                                    Kuni Takahashi for The New York Times                    待售的口罩。                  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160302/c02binladen/" target="nyt-mirror">本·拉登书信再曝光：怀疑妻子牙齿暗藏跟踪器</a>
 </h2>
 <p>美国周二解密了新一批拉登生前文件，包括他的遗嘱、与手下和亲人的书信。在这些信中，拉登多次表达对被美国追杀的忧虑。他还提到自己的数千万美元，这笔钱下落不明。                Warrick Page for The New York Times                巴基斯坦的阿伯塔巴德，奥萨马·本·拉登于2011年5月被击毙时所在的院落。                华盛顿——美国无人机正对基地组织(al-Qaida)的高层造成重创，他的部下在杀死可疑的间谍，而奥萨马·本·拉登(Osama bin Laden)想知道：伊朗牙医是否在他妻子的牙里种植了跟踪装置？“芯片的长...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160301/c01malaysia/" target="nyt-mirror">失踪马航乘客家属指责马来西亚阻挠索赔</a>
 </h2>
 <p>马来西亚航空MH370航班失踪即将满两周年，乘客家属的索赔诉讼遭遇新障碍。两年来，航空公司已被重组；新法规还对谁可以成为诉讼对象作出了限制。                Kevin Frayer/Getty Images                包兰芳（右）是马航370遇难乘客的亲属。图为她去年在北京马航办公室外等候消息。                                    Ben Curtis/Associated Press                    2015年7月，一块飞机残骸被冲上留尼旺岛。图为工人在发现地附近搜索可能的残骸。           ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160301/c01brooks/" target="nyt-mirror">美国的反政治文化毒瘤</a>
-</h2>
-<p>政治的美妙之处在于对话与妥协，独裁正好相反，用暴力排他树立威权。特朗普这种政客的崛起，就是美国30年反政治潮流的结果。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    我们生活在一个多样的大社会里。在这样的社会里，大体上有两种方式可以让我们维持秩序和事务正常运转，一是政治，二是某种形式的独裁。一种方式是进行妥协，另一种是诉诸蛮力。我们的建国先贤选择了政治。在政治活动里，你认识到不同组织、利益和观念的存在。你试着寻找平衡、协调这些利益的办法，寻求妥协，或至...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
