@@ -45,25 +45,25 @@
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.8级地震，印尼解除了南苏门答腊、北苏门答腊和亚齐海啸警报。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震发海啸预警</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.8级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西部海岸7.9级地震</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.9级强震发海啸预警</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_uzbek_nanny" target="bbc-mirror">莫斯科儿童斩首案后续：乌兹别克保姆认罪</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>菲律宾卡拉延市长称，中国海军与海巡舰艇包围南中国海争议水域上的南沙五方礁，阻止菲国渔民进入。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_nkorea_human_rights" target="bbc-mirror">朝鲜外相：联合国人权理事会不公</a>
 </h2>
