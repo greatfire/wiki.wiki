@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震发海啸预警</a>
+</h2>
+<p>印度尼西亚西部海岸发生里氏7.8级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西部海岸7.9级地震</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>国际信用评级机构周三（2号）将中国政府债券评级展望从“稳定”降级为“负面”。因中国财政状况的弱化，以及资本外流导致的外汇储备的持续下降。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普“超级星期二”取得节节胜利</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_qualcomm_china_princelings" target="bbc-mirror">涉雇中国太子党　高通750万元了结贿赂诉讼</a>
 </h2>
 <p>美国电子芯片制造商高通涉嫌透过雇用中国高干子弟行贿被起诉，高通同意支付750万美元了结官司。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_olympic_bids_investigation" target="bbc-mirror">法国检控方就里约东京奥运主办权展开调查</a>
-</h2>
-<p>正在调查田径运动腐败问题的法国检控方，将调查范围扩大到2016和2020两届奥运会的申办过程当中；国际奥委会则希望参与调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
