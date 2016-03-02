@@ -17,6 +17,110 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I5M2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国两会召开在即 2016年首起藏人自焚</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）得到美国政府资金支持的自由亚洲电台报道称，当地时间周一（2月29日）下午，名为格旺森多（Kalsang Wangdu）的藏族僧侣在四川西部甘孜地区的一座寺院内自焚身亡。据称，格旺森多在自焚时高呼口号，要求西藏独立。之后他在被送往成都医院的途中伤重身亡。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%8F%88%E6%9C%89%E4%B8%80%E5%90%8D%E8%97%8F%E6%97%8F%E5%83%A7%E4%BA%BA%E8%87%AA%E7%84%9A/a-18576226" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：又有一名藏族僧人自焚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国自由亚洲电台报道称，为抗议中国政府统治，又有一名藏族僧人自焚。 (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%96%E5%9B%BD%E8%AE%B0%E8%80%85%E6%8A%A5%E9%81%93%E8%A5%BF%E8%97%8F%E6%9C%89%E5%A4%9A%E9%9A%BE/a-18789348" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外国记者报道西藏有多难？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国“雪狮”记者奖近日在柏林颁发，该奖项专门表彰有关西藏的德语新闻报道。该奖项组织者以及评委忧心忡忡地表示，由于中国当局日益严格的管制措施，外国记者要前往西藏、获知真实的信息已经是越来越困难。 (18.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%9380%E5%B2%81%E7%9A%84%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E4%BB%8D%E6%9C%AA%E7%96%B2%E5%80%A6/a-18565140" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：80岁的达赖喇嘛仍未疲倦</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周一，十四世达赖喇嘛迎来了他的80岁生日。德语报刊纷纷对此予以大篇幅报道。 (06.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%86%8C%E5%B0%81%E7%8F%AD%E7%A6%85%E5%91%BC%E5%90%81%E7%88%B1%E5%9B%BD%E7%88%B1%E6%95%99/a-18491678" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京册封班禅呼吁“爱国爱教”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国官方通讯社报道，北京政府册封的第十一世班禅访问云南，呼吁广大藏传佛教界人士 “爱国爱教、护国利民”。 (02.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%80%E8%BE%B9%E6%98%AF%E8%97%8F%E4%BA%BA%E8%87%AA%E7%84%9A-%E4%B8%80%E8%BE%B9%E6%98%AF%E5%8C%97%E4%BA%AC%E7%9A%84%E5%86%B7%E6%B0%B4/a-18389307" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一边是藏人自焚 一边是北京的"冷水"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人权组织及媒体报道称，一名藏族男子在中国藏区自焚身亡。这是两周内第二起以自焚抗议中国当局对藏区高压政策的事件。 (17.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>流亡境外的藏人机构表示，在过去五年内，藏区共有114名僧侣或平民自焚，其中大部分人最终身亡。自由亚洲电台提供的数字则显示，2009年以来已经有144人自焚。</p>
+<p>
+由于北京当局对藏区采取严密封锁，因此外界很难获取当地切实消息。报道称，藏区当地官员得到指示，对境内发生的自焚事件保持沉默。美联社在周三致电甘孜警方讯问，接听电话的李姓警员表示没有接获发生类似事件的报道。</p>
+<p>
+该名警员称："我们正在维稳期间。如果发生类似事情，我们会向公众发布消息。"</p>
+<p>
+自由亚洲电台及其他一些团体同时报道称，一名生活在印度的16岁藏族青年同样在周一采取自焚行动，抗议中国政府的西藏政策。</p>
+<p>
+美国之音引述总部设在伦敦的自由西藏运动组织称，自焚少年名为多杰次仁(Dorjee Tsering)。2月29日，他在印度的北阿坎德邦德拉敦呼喊"自由西藏"的口号自焚。这名少年虽然幸存，但95%的身体烧伤，目前在印度首都德里的一家医院接受治疗。</p>
+<p>
+自由西藏运动表示，多杰次仁来自印度喜马偕尔邦的藏人定居区，是当地一个西藏之家学校的10年级学生。</p>
+<p>
+<b>藏族僧尼受到压制</b></p>
+<p>
+外界认为，部分藏人采取极端手段的抗议行动，目的在于表达对于中共铁腕统治的极度不满。许多抗议者的另一项诉求是，要求藏人精神领袖达赖喇嘛回到藏区。1959年，反抗中共统治的藏民暴动失败，达赖喇嘛随后逃亡印度。</p>
+<p>
+美联社分析称，藏族僧尼是藏区反对中国统治最为活跃的群体，同时也是声张藏族身份认同的积极分子。这也导致当局对这一群体的成员采取最为严厉的压制措施。</p>
+<p>
+去年，中共西藏党委书记陈全国要求藏族寺院悬挂国旗，以宣扬"爱国主义"。</p>
+<p>
+北京指责达赖喇嘛等人煽动自焚，并一再强调政府对藏区进行巨额投资以发展经济，改善民众生活水平。而达赖喇嘛方面曾多次重申，遵循"中间道路"政策，反对暴力。</p>
+<p>
+此前一次中国境内的自焚事件发生在去年11月。同样在甘孜地区，一名藏族女尼呼喊"西藏需要自由"及"让尊者（达赖喇嘛）回藏"并引火自焚。据信该名女尼最终身亡。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19086826/18491704" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18491704_404,00.jpg" alt="China Gyaltsen Norbu" title="北京指定的班禅喇嘛是全国政协常委（资料图片）"></a>
+<p>北京指定的班禅喇嘛是全国政协常委（资料图片）</p>
+</div>
+<p>政协常委班禅接受统战负责人接见</p>
+<p>
+随着达赖喇嘛进入80高龄，北京政府日益将关注重点转移到藏传佛教第二号人物-班禅喇嘛身上。目前中国政府官方承认的班禅喇嘛从小便受到官方的严密看护。而有关其身份认定，海外藏人与中国政府之间存在巨大争议。</p>
+<p>
+中国政府否认达赖喇嘛所挑选的班禅转世灵童，当时年仅6岁的男童更登确吉尼玛此后便消失无踪。而现年26岁的确吉杰布则被中国官方指定为第十一世班禅。这位年轻人大部分时间生活在北京，目前是中国全国政协常委之一。全国政协将在周四（3月3日）开始召开年度会议。</p>
+<p>
+据新华社报道，中共中央政治局委员、中央统战部部长孙春兰3月1日在京会见确吉杰布。报道称，孙春兰希望确吉杰布"牢记习近平总书记的嘱托，继承历代班禅爱国爱教传统，自觉为维护祖国统一和民族团结作贡献；继续刻苦钻研佛教经典，提高宗教学识，在引领藏传佛教与社会主义社会相适应中发挥积极作用；继续保持谦虚谨慎的作风，不断提高品德修养，展现良好形象"。</p>
+<p>
+而确吉杰布则表示"一定牢记党中央、国务院的深切关怀，牢记习近平总书记的谆谆教导，刻苦学习，积极工作，为促进藏传佛教与社会主义社会相适应，为西藏的繁荣发展、和谐稳定作出自己的努力"。</p>
+<p>
+石涛/李鱼（美联社，美国之音，新华社）</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I5M5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾指责中国船只霸道占位</a>
 </h2>
 <p>
@@ -108,7 +212,7 @@
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I58u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德官方"辟谣"向德国"喊话"</a>
 </h2>
@@ -736,48 +840,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I4Ln?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：奥斯卡礼赞真相</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）我在新浪微博搜索栏输入“凛冬烈火”四个字，看到提示：“根据相关法律法规和政策，‘凛冬烈火’搜索结果未予显示。”这是记录2013年底至2014年初乌克兰独立广场革命的电影的名字，入围本届奥斯卡奖。在遗憾的同时，我也多少感到一些欣慰：专制者仍然对世界的真相感到害怕。</p>
-<p>
-大肆抓捕人权律师及绑架香港书商等事件给人一种错觉，仿佛北京当局已经全然肆无忌惮，为所欲为。所幸，他们无法改变这个事实：越是强权专制，越是恐惧真相，因此越需要控制媒体和信息。不仅需要控制政治新闻，隐含政治信息的娱乐新闻也不能放过。继中国广电总局及中宣部下令禁止台湾金马奖、香港金像奖直播、转播之后，奥斯卡奖的颁奖新闻也因《凛冬烈火》等影片受到部分限制。</p>
-<p>
-《凛冬烈火》记录了乌克兰独立广场革命惊心动魄的抗议场面。一次又一次，人们勇敢地走上街头；一次又一次，警察对手无寸铁的抗议者挥舞警棍。鲜血染红了广场的地面，染红了观众的银幕或者屏幕，从而留在历史的记忆中。它让我的记忆活跃起来，在观看的过程中重新经历了“六四”运动。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19082967/18999990" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999990_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="电影《十年》剧照"></a>
-<p>电影《十年》剧照</p>
-</div> <p>
-即便在权力肆虐的今日，中国批评者仍然在为“建设性”还是“批判性”而争吵。我还记得那一年，每当警察奉命镇压，学生们都高喊“人民警察爱人民，人民警察人民爱”之类的口号。让我感到惊讶的是，面对政府的暴力，乌克兰的抗议者也喊着类似的口号。可以看到，和二十六年前的中国一样，这样的策略没有效果。也许真的有警察在心灵上受到触动，但他们不会因此停下手中的武器。乞求权力滥用者的同情心和怜悯心，从来都是缘木求鱼。</p>
-<p>
-<strong>娱乐业对新闻业的礼赞</strong></p>
-<p>
-台湾金马奖、香港金像奖被禁，主要原因是一部短片合集电影《十年》。它以五个独立的故事，描绘了香港令人绝望的未来。中国《环球时报》称，“这部片子是完全荒诞的，它所描绘的场景十年后不可能在香港出现”，“它这个时候冒出来，带给香港社会的害处很可能大过好处”。其实，假如坐时间旅行车回到十年前的香港，告诉当时人们今天的现实，很多人也会觉得荒诞，认为这些事“十年后不可能在香港出现”。只需要这样想一想，就足以让人清醒。《环球时报》有一点说对了——只是用错了对象——那就是香港喜欢“自虐”的人太多，很多人还在静待十年后黑暗的到来。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19082967/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="本文作者长平"></a>
-<p>本文作者长平</p>
-</div> <p>
-以奥斯卡奖在娱乐业的巨大影响力，要想彻底噤声谈何容易。令人感到振奋的是，本届入围影片中，不只《凛冬烈火》在记录历史，呼唤真相。最大的赢家，获得最佳影片和最佳原创剧本奖的《聚焦》，是一曲对新闻调查记者的赞礼，尽管也充满了压抑和苦涩。它深刻地再现了《波士顿环球报》对神父娈童丑闻的突破性调查，是记者对抗强权的又一经典叙述。时任该报主编、现任《华盛顿邮报》执行主编的马蒂·巴伦（Martin Baron）说，这部电影再一次提醒我们，坚守敬业的新闻业，能够做出多么令人震惊的好事。</p>
-<p>
-这部电影还通过对记者琐碎的日常工作的描绘，告诉人们无论追求真相的工作多么重复、枯燥和令人灰心，它总是值得我们全力以赴。在中国，还要加上一个励志的理由：专制者越是禁止，它越有价值。</p>
-<p>
-<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
