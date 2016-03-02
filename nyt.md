@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160302/c02binladen/" target="nyt-mirror">本·拉登书信再曝光：怀疑妻子牙齿暗藏跟踪器</a>
+</h2>
+<p>美国周二解密了新一批拉登生前文件，包括他的遗嘱、与手下和亲人的书信。在这些信中，拉登多次表达对被美国追杀的忧虑。他还提到自己的数千万美元，这笔钱下落不明。                Warrick Page for The New York Times                巴基斯坦的阿伯塔巴德，奥萨马·本·拉登于2011年5月被击毙时所在的院落。                华盛顿——美国无人机正对基地组织(al-Qaida)的高层造成重创，他的部下在杀死可疑的间谍，而奥萨马·本·拉登(Osama bin Laden)想知道：伊朗牙医是否在他妻子的牙里种植了跟踪装置？“芯片的长...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160302/c02fbi/" target="nyt-mirror">FBI闹乌龙，误锁加州枪击案犯的iPhone</a>
 </h2>
 <p>加州枪击案之后不久，FBI探员重置了涉案者法鲁克的iCloud密码，反而导致他们无法进入他的手机。围绕该不该解锁这部iPhone，苹果和政府展开激烈对抗。                Shawn Thew/European Pressphoto Agency                FBI局长小詹姆斯·B·科米                华盛顿——联邦调查局(FBI)负责人本周二承认，在圣贝纳迪诺枪击案发生不久后，FBI下令重置了该案一名枪手在iCloud在线存储服务上的密码，结果贻误了从该枪手的iPhone中提取数据的机会。“在袭击事件发生24小时之内，犯了一个错误，”在政府企图...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160301/c01brooks/" target="nyt-mirror">美国的反政治文化毒瘤</a>
 </h2>
 <p>政治的美妙之处在于对话与妥协，独裁正好相反，用暴力排他树立威权。特朗普这种政客的崛起，就是美国30年反政治潮流的结果。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    我们生活在一个多样的大社会里。在这样的社会里，大体上有两种方式可以让我们维持秩序和事务正常运转，一是政治，二是某种形式的独裁。一种方式是进行妥协，另一种是诉诸蛮力。我们的建国先贤选择了政治。在政治活动里，你认识到不同组织、利益和观念的存在。你试着寻找平衡、协调这些利益的办法，寻求妥协，或至...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160301/t01oscars-asians/" target="nyt-mirror">奥斯卡主持人调侃亚裔儿童惹众怒</a>
-</h2>
-<p>三个孩子被打扮成会计师领上台，直观展现了对亚裔的刻板成见；主持人还影射了亚洲的童工问题，在网络上备受抨击。批评者指出奥斯卡的族裔包容性应超越黑白。                Patrick T. Fallon for The New York Times                周日的奥斯卡颁奖礼上，主持人克里斯·洛克用扮演会计师的孩子开起了玩笑。                克里斯·洛克(Chris Rock)在周日主持奥斯卡颁奖礼时，对好莱坞和“奥斯卡太白了”(#OscarsSoWhite)大加抨击，这让他收获了不少好评。不过，他也因为有关亚裔美国人的言论面临指责。在原本应介绍...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
