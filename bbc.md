@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普“超级星期二”取得节节胜利</a>
+</h2>
+<p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选大部分州份取得胜利。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普胜出“超级星期二”初选</a>
 </h2>
 <p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选取得胜利。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
 </h2>
 <p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
-</h2>
-<p>英国各大媒体周五对中国的报道集中在经济方面。其中《金融时报》以“僵尸经济”为题对于中国国企的现状进行了整版报道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
