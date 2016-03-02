@@ -51,13 +51,13 @@
 </h2>
 <p>叙利亚停火取得的进展不大而且不牢固，但是美国和俄罗斯在叙利亚角逐多年后终于走到一起。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_myanmar_president_vote" target="bbc-mirror">缅甸：将提前至下周举行总统选举投票</a>
 </h2>
 <p>缅甸将选出总统的投票表决提前一周至3月10日进行，此举显示修改宪法让昂山素季出任总统的谈判可能结束。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_confess_on_tv" target="bbc-mirror">中国政协委员呼吁减少甚至取消电视认罪</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在有关澳门前检察长何超明涉贪被当局调查之后，澳门终审法院驳回何超明人身保护令申请。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_financial_scam" target="bbc-mirror">中国“邦家”百亿元集资诈骗案 24人被判刑</a>
 </h2>
