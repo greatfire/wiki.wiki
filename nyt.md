@@ -32,7 +32,7 @@
 </h2>
 <p>吴文康曾任重庆市委原副秘书长，被认定受贿超两千万。他在上诉中提出，自己曾配合调查薄熙来，请求宽大处理。二审法院驳回上诉，维持无期徒刑判决。                Jinan Intermediate People's Court, via Reuters                2013年，曾是共产党高级领导人的薄熙来，中，在济南听取判决。                北京——中国东北的一家法院裁定，薄熙来手下一名犯受贿罪的高级助手必须服无期徒刑。薄熙来曾是共产党的高级官员，目前正在狱中服刑。法院驳回了名叫吴文康的这名助手的上诉。2014年底，下级法院判处现年57岁的吴文康无期...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160302/c02japanbrief/" target="nyt-mirror">报告称约1/3日本职业女性遭遇性骚扰</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>大法官斯卡里亚死于谋杀？接种疫苗的孩子会患自闭症？任何近乎疯狂的流言和假说对特朗普来说都是工具，他利用人们对主流媒体的不信任感吸引注意力，在党内选举中领先。                Cooper Neill for The New York Times                美国共和党总统候选人唐纳德·J·特朗普                多数重量级总统候选人都会第一时间说，这是个荒诞甚或无礼的问题：你如何看待大法官安东宁·斯卡利亚(Justice Antonin Scalia)死于谋杀的说法？对唐纳德·J·特朗普(Donald J. Trump)来说，这却是一则没法回避的猛...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160301/c01japan/" target="nyt-mirror">日本人口五年内减少近百万，加剧政治经济担忧</a>
 </h2>
