@@ -105,7 +105,7 @@
 </h2>
 <p>一名谋杀并斩首一女童的保姆说，她是“在阿拉的命令下”这样做的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_tighten_tvdrama" target="bbc-mirror">中国出台电视剧新规 收窄文艺创作内容</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">“三分二非洲国家使用中国军事器材”</a>
 </h2>
