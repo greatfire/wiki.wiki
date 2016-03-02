@@ -134,7 +134,7 @@
 </h2>
 <p>马来西亚航空MH370航班失踪即将满两周年，乘客家属的索赔诉讼遭遇新障碍。两年来，航空公司已被重组；新法规还对谁可以成为诉讼对象作出了限制。                Kevin Frayer/Getty Images                包兰芳（右）是马航370遇难乘客的亲属。图为她去年在北京马航办公室外等候消息。                                    Ben Curtis/Associated Press                    2015年7月，一块飞机残骸被冲上留尼旺岛。图为工人在发现地附近搜索可能的残骸。           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160301/c01brooks/" target="nyt-mirror">美国的反政治文化毒瘤</a>
 </h2>
