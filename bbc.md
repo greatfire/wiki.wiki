@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西部海岸7.9级地震</a>
+</h2>
+<p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_uzbek_nanny" target="bbc-mirror">莫斯科儿童斩首案后续：乌兹别克保姆认罪</a>
 </h2>
 <p>一名谋杀并斩首一女童的保姆说，她是“在阿拉的命令下”这样做的。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>朝鲜人权记录屡受国际决议批评，朝鲜外相李洙墉周二说，朝鲜“永不”遵守抨击朝鲜人权的国际决议，并批评美国的枪击案件及难民在欧洲的人权备受侵犯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_defense_budget" target="bbc-mirror">媒体预热“两会”看点：中国国防军费将大幅增加</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
 </h2>
 <p>本拉登提到自己的遗产在苏丹，但并不清楚这些遗产是以现金还是以其他资产的形式保存，也不知道是不是有什么继承人得到了任何遗产。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160302_chinawatch_propertymarket" target="bbc-mirror">透视中国：房地产会烧火还是烧伤经济？</a>
-</h2>
-<p>有学者警告说，现在中国楼市过份加杠杆，其结果可能会影响到中国经济去杠杆和泡沫的改革调整。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
