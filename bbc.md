@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯驻联合国使团并没有说明要求推迟投票的理由，但是表示投票将在纽约当地时间星期三（3月2日）上午举行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在有关澳门前检察长何超明涉贪被当局调查之后，澳门终审法院驳回何超明人身保护令申请。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_financial_scam" target="bbc-mirror">中国“邦家”百亿元集资诈骗案 24人被判刑</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>BBC二台目前每周三正在播放连续剧One Child（《独生子女》），该片讲述被英国夫妇收养的华裔女孩梅（Mei）回广州营救被陷害而判死刑的亲弟弟的历程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_hongkong_bookshop" target="bbc-mirror">铜锣湾书店案：“居英权”是怎么来的？</a>
 </h2>
