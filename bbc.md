@@ -105,7 +105,7 @@
 </h2>
 <p>一名谋杀并斩首一女童的保姆说，她是“在阿拉的命令下”这样做的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_tighten_tvdrama" target="bbc-mirror">中国出台电视剧新规 收窄文艺创作内容</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英国老牌媒体人皮尔斯·摩根向BBC谈他眼中的特朗普，真会那么“惹众怒”、“犯忌讳”、“走极端”吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
 </h2>
