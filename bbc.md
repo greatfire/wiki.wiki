@@ -63,7 +63,7 @@
 </h2>
 <p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_south_china_sea_paracels" target="bbc-mirror">美防长：中国南海军事化将带来“具体后果”</a>
 </h2>
