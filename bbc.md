@@ -21,7 +21,7 @@
 </h2>
 <p>一名谋杀并斩首一女童的保姆说，她是“在阿拉的命令下”这样做的。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_election_trump_morgan" target="bbc-mirror">英国“达人”摩根看特朗普：他的言行不会一致</a>
 </h2>
