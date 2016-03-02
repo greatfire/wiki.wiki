@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
+</h2>
+<p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160302_fooc_bbc_journalist_siberia_trip" target="bbc-mirror">记者来鸿：BBC记者在俄国的冷遇和奇遇</a>
 </h2>
 <p>作新闻成新闻。亲莫斯科电视台跟踪报道，质疑“你不美凭什么说我丑”。当地人称“我们批评政府可以，告诉你岂不是不爱国？”</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines" target="bbc-mirror">菲律宾市长：中国舰艇包围南沙五方礁</a>
+</h2>
+<p>菲律宾卡拉延市长称，中国海军与海巡舰艇包围南中国海争议水域上的南沙五方礁，阻止菲国渔民进入。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_nkorea_human_rights" target="bbc-mirror">朝鲜外相：联合国人权理事会不公</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_confess_on_tv" target="bbc-mirror">中国政协委员呼吁减少甚至取消电视认罪</a>
 </h2>
 <p>对于中国最近出现多个犯罪嫌疑人在电视上认罪的情况，全国政协委员、全国律协副会长朱征夫呼吁减少甚至取消让犯罪嫌疑人电视认罪的做法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_taiwan_dalai_lama_tibet" target="bbc-mirror">台湾政界再掀邀请达赖声浪 官方态度保留</a>
-</h2>
-<p>台湾立委提案，想邀请西藏流亡政府领袖达赖喇嘛来台“弘法”，台湾官方对此答复“如有申请就照着流程走”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_nandou_media_sacking" target="bbc-mirror">《南都》因严重“导向事故”开除编辑</a>
-</h2>
-<p>《南方都市报》深圳版封面因惊现 “媒体姓党，魂归大海”藏头诗，影射习近平的“导向事故”，宣布开除当班编辑，行政处分副总编。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
