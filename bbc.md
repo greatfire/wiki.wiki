@@ -27,7 +27,7 @@
 </h2>
 <p>作新闻成新闻。亲莫斯科电视台跟踪报道，质疑“你不美凭什么说我丑”。当地人称“我们批评政府可以，告诉你岂不是不爱国？”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines" target="bbc-mirror">菲律宾市长：中国舰艇包围南沙五方礁</a>
 </h2>
