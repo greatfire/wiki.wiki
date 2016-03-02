@@ -21,7 +21,7 @@
 </h2>
 <p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_new_zealand_flag_vote" target="bbc-mirror">新西兰是否换国旗 全国举行最后公投</a>
 </h2>
