@@ -17,6 +17,110 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I5eu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：涡轮式的资本主义中的“美人鱼”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《世界报》发表了和德国经济研究所所长许特尔(Michael Hüther)进行的专访。许特尔对当前中国经济的困境以及未来发表了他个人的看法。</p>
+<p>
+许特尔向《世界报》表示："我很担心中国的经济情况，但是我的担心完全不仅仅局限于眼下的棘手问题。我们在中国看到的，不是短期的经济发展下滑，不是说在这之后经济发展又会强势复苏。目前来看不会出现这种情况。"</p>
+<p>
+<b>被高增长惯坏了？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19087996/15667264" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15667264_404,00.jpg" alt="Michael Hüther Direktor des Instituts der Deutschen Wirtschaft Köln" title="德国经济研究所所长许特尔(Michael Hüther)"></a>
+<p>德国经济研究所所长许特尔(Michael Hüther)</p>
+</div>
+<p>《世界报》的记者随后问道："无论如何，中国的经济增速还是强于德国。我们是不是被过去的高增长给惯坏了？" 许特尔对此表示："当然，一个经济体肯定不可能长期以10%的速度增长。当然，目前水平基础上的6%比十年前的10%要多。但重要的是未来的方向：我们完全不知道未来的发展会走向何方。中国的政治和经济制度促进了过去30年来的爆炸式发展。但现在这种制度起到了刹车的作用。"</p>
+<p>
+许特尔分析称："中国已经渡过了市场经济开放的阶段，这种开放在过去十年中带来了财富的巨大增长。但政府的宏观调控作用依然很明显。从80年末江泽民领导下的改革开放起步到现在已经过去了35年，但如今有关经济的讨论仍然围绕着国有企业。我们所讲的是国有企业的竞争力低下，以及国有银行的信贷政策在政治压力下向国有企业提供条件优惠的融资。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E7%9A%84%E9%AB%98%E8%B0%83%E5%A4%84%E7%BD%9A/a-19085634" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京的"高调处罚"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>被誉为"任大炮"的中国地产大亨任志强，因常在网上发表争议性言论，其微博帐号不久前遭当局关闭。周二（3月1日），德国多家媒体也关注了这场来自北京的"高调处罚"。 (01.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%90%E8%A7%82%E5%92%8C%E8%B0%90%E7%9A%84g20%E5%8D%B1%E6%9C%BA%E5%B3%B0%E4%BC%9A/a-19082978" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：乐观和谐的G20“危机峰会”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>刚刚在上海落下帷幕的G20国集团财长和央行行长会议是本周伊始德语媒体关注的话题。从传统来说争执不断的这一会议到了中国就和谐一片的现象是各媒体关注的焦点。 (29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E8%A7%92%E8%89%B2/a-19079649" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的新角色</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>刚刚落幕的G20峰会吸引了《商报》的目光。该媒体指出，中国在G20中扮演的角色发生了变化"北京不再是增长动力，而成了一个不稳定因素。" 《法兰克福汇报》则注意到北京取消封闭式小区的计划。 (27.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%87%91%E9%92%B1%E4%B8%8E%E6%9D%83%E5%8A%9B/a-19078238" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：金钱与权力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京成为"富豪之都"的新闻引起了《南德意志报》的关注，大多数亿万富豪钱从何来？而《新苏黎世报》则注意到澳大利亚做出增加国防开支的决定，认为此举是向中国亮出自信。 (26.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%BE%80%E4%BD%95%E5%A4%84%E5%8E%BB/a-19075509" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国往何处去？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>经济改革何去何从，政府究竟愿不愿意放权，这是德语媒体评论中国经济时最关注的话题。然而种种迹象显示，共产党无意选择市场自由化的道路。 (25.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>《世界报》就此发问："您觉得这个涡轮式资本主义的国家仍然不够市场经济吗？" 许特尔回答说："或许中国有一种涡轮式的资本主义，但实际上现在真的到了中国必须做出决定的时候，它必须决定是否想成为市场经济体。到目前为止，政府主导着整个体制，非常强权。没有政治上的自由，没有法治，没有可靠的司法体系，中国就无法建立一个长期有效的市场经济。如果中国无法从政治上做到这点，也就无法一跃成为发达经济体。"</p>
+<p>
+然而《世界报》指出，中国的强权体制并没有阻止德国公司在那里投资。许特尔回忆过去，分析称："当然，那时候大家觉得中国政府作决定的速度很快，让人非常满意，他们也很享受迅速得到服务的感觉。但作为一个企业家，你必须接受在民主的环境下，必须给讨论留下时间。我作为企业家也必须面对公民社会组织的监督。在中国，刚开始的时候我不用这么做。但从长远的角度来说，你支持的是一个没有可持续性的政策。最后你还是要为此付出高昂的代价。仅腐败持续这一点，就会导致这样的结果。"</p>
+<p>
+采访记者最后断言，许特尔要求的改革在接下来的几年内不会发生。作为德国一大经济智囊机构的负责人，许特尔也表示："我不认为中国的领导层真的想推行这些改革。但这不仅仅对于中国人来说是坏消息，对于经济来说也是如此。因为只要不改革，经济发展就会不断遭遇阻碍。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19087996/18726731" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18726731_401,00.jpg" alt="China Film Monster Hunt" title="中国影院的票价时常高出德国一倍"></a>
+<p>中国影院的票价时常高出德国一倍</p>
+</div> <p>
+<b>外国人眼中的中国式幽默</b></p>
+<p>
+在中国的改革和经济面临困境的同时，电影票房市场却继续井喷式增长。《法兰克福汇报》观察到了这种现象，发表了题为"中国首次成为全球最大电影市场"的文章。</p>
+<p>
+文章在引言部分写道："今年二月，中国的电影票房收入首次超过美国。要感谢一个反对资本主义的美人鱼。中国的电影票房飞速发展才刚刚开始。"</p>
+<p>
+作者在文章的开头首先质疑了中国人的幽默感，写道："中国人的幽默感是一个有争议的问题。在那里生活的外国人经常怀疑中国人到底有没有幽默感。因为像"一个打伞的人是什么？他是一只蘑菇。"这样一个笑话就能逗乐几十亿人。"</p>
+<p>
+<b>周星驰是中国版</b><b>Til Schweiger</b><b>？</b></p>
+<p>
+"但事实是，中国自己制作的喜电影'美人鱼'准确的击中了中国人的幽默感……一位名叫'水母丁'（音）的观众在中文版的互联网电影资料库（IMDB）评论说：'周星驰的电影好就好在，刚开始的时候整个影院都在笑。但笑过之后又能感到一丝悲伤。'导演知道如何将幽默和内涵联系在一起。专业影评人士觉得周星驰有点像中国版的提尔·史威格（Til Schweiger 德国大众影星）。但广大中国观众和史威格的德国粉丝可不觉得这有什么不妥。"</p>
+<p>
+随后作者试着分析中国电影市场2月份票房收入首次超过美国，成为全球第一大电影市场的原因写道："电影'美人鱼'上映时间正值中国农历春节，这也是中国电影市场收入最高的一个月。许多从东部海岸城市回老家过年的年轻人为了躲避家长的谆谆教导，逃往电影院。要不然家长们就会打听孩子们什么时候打算结婚，工作单位什么时候批准升职。在中国许多城市，'美人鱼'的电影票在猴年的第一个星期里就被销售一空。"</p>
+<p>
+<i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I5b8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政协委员提案呼吁停止“电视认罪”</a>
 </h2>
 <p>
@@ -94,7 +198,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5ZB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美国共和党面临生存危机</a>
 </h2>
@@ -865,32 +969,6 @@ rechts
 从同比看，一线城市上涨尤其明显。无论是新建商品住宅还是二手住宅，一线城市同比平均涨幅都高于20%，远高于二线城市1%左右的同比平均涨幅，与此同时，绝大多数三线城市同比仍在下降。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I4e1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北非国家表示愿接收被遣返的难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）西德意志广播电台在一篇报道中称，德迈齐埃（Thomas de Maizière）身为内政部长，忙碌出访北非让他看起来像外长一样。本周一（2月29日）德迈齐埃在摩洛哥和阿尔及利亚分别同两国政府首脑以及内长举行了会晤。周二，他还将继续访问突尼斯。访问主题仍然同遣返难民相关。</p>
-<p>
-数月以来前往德国申请难民身份的摩洛哥人和阿尔及利亚人人数激增。德迈齐埃表示，德国已经和这两个国家达成一致，将尽可能多地遣返这两个国家的难民申请者。</p>
-<p>
-摩洛哥方面承诺对于遣返问询，会在45天之内完成相关手续。无法获得难民身份的摩洛哥人和阿尔及利亚人将乘坐包机返回自己的国家。</p>
-<p>
-据德国联邦移民和难民事务管理局公布的数据，去年大约有1万名摩洛哥人抵达德国。摩洛哥难民申请者获得难民身份的比例仅为3.7%。德国有意将包括摩洛哥、阿尔及利亚、突尼斯等国在内的北非国家划为安全国家。来自安全国家的难民申请者一般很难获得难民身份。</p>
-<p>
-德迈齐埃还表示，这类遣返的人数没有上限。首批将会有29名被确认身份的摩洛哥人被遣返回国。摩洛哥方面会向这些人签发时效较长的临时护照。到目前为止摩洛哥官方签发的临时护照有效期只限于几天，给德国遣返难民造成很大的不便。</p>
-<p>
-另外，德国和摩洛哥两国内政部长还就两国间已经商谈已久的一份安全协议达成一致。这份安全协议包含打击恐怖主义、有组织犯罪、非法偷渡等多项内容。德迈齐埃表示，此间还有一些技术性的细节需要再做出修改，这之后双方将签署这份安全协议。</p>
-<p>
-阿尔及利亚政府也表示，愿意接受被遣返的本国难民，但是每架航班上被遣返的阿尔及利亚人人数不能超过30人。</p>
-<p>
-去年大约1.4万阿尔及利亚人到达德国。阿尔及利亚人在德国获得难民身份的比例为1.7%。德迈齐埃强调，过去几年，成千上万的阿尔及利亚人合法地在德国居留，他们很好地融入了德国社会。现在要被遣返的是去年刚刚来德国的阿尔及利亚人。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
