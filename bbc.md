@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_korea_longest_filibuster_ends" target="bbc-mirror">世界历时最长的韩国政治“拉布”192小时后结束</a>
+</h2>
+<p>韩国反对党议员结束了长达192个小时的议会拉布活动。据信，此次拉布创下一项新的世界纪录。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines_china" target="bbc-mirror">菲律宾：中国舰艇“已经撤离南沙五方礁”</a>
 </h2>
 <p>菲律宾外长表示，包围南中国海争议水域南沙五方礁的中国海军与海巡舰艇已经撤离。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>美国国防部长卡特警告，中国在南海的“军事化”行动可能带来后果，而中国在西沙群岛的反应则似乎显得更为迅速和决断。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_moody_downgrade_china" target="bbc-mirror">信用评级机构穆迪将中国债务评级降至“负面”水平</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普“超级星期二”取得节节胜利</a>
 </h2>
 <p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选大部分州份取得胜利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普胜出“超级星期二”初选</a>
-</h2>
-<p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选取得胜利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
