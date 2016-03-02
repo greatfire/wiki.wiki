@@ -21,7 +21,7 @@
 </h2>
 <p>韩国反对党议员结束了长达192个小时的议会拉布活动。据信，此次拉布创下一项新的世界纪录。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines_china" target="bbc-mirror">菲律宾：中国舰艇“已经撤离南沙五方礁”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国《独立报》引述最新研究报告说，中国在进入非洲防卫市场方面取得显著进展，反映北京在非洲的影响力和投资同时增加。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160302_coc_minguo_era_sullabus" target="bbc-mirror">大家谈中国：民国教育走红不能当红色看</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>作新闻成新闻。亲莫斯科电视台跟踪报道，质疑“你不美凭什么说我丑”。当地人称“我们批评政府可以，告诉你岂不是不爱国？”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines" target="bbc-mirror">菲律宾市长：中国舰艇包围南沙五方礁</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>国际信用评级机构周三（2号）将中国政府债券评级展望从“稳定”降级为“负面”。因中国财政状况的弱化，以及资本外流导致的外汇储备的持续下降。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普“超级星期二”取得节节胜利</a>
 </h2>
