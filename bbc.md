@@ -69,7 +69,7 @@
 </h2>
 <p>台湾立委提案，想邀请西藏流亡政府领袖达赖喇嘛来台“弘法”，台湾官方对此答复“如有申请就照着流程走”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_china_nandou_media_sacking" target="bbc-mirror">《南都》因严重“导向事故”开除编辑</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>广东“邦家”集资诈骗案涉及金额近百亿、受害人数达23万余人次，主犯被判处无期徒刑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160301_people_guy_hibbert_interview" target="bbc-mirror">人物专访：他为什么写BBC剧集《独生子女》？</a>
 </h2>
