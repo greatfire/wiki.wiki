@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160302/cc02modern/" target="nyt-mirror">在动物园，我放下了旧爱（英文）</a>
+</h2>
+<p>在与初恋男友分手后，我曾为失去那样安心的爱情而伤心不已。但在动物园工作时，与蟒蛇、蟑螂的接触，让我勇敢走出旧爱，去探索未知的世界。（中文网欢迎读者试译本文。）                Brian Rea                                摘要：那一年，在暑假去动物园工作前，我向初恋男友提出分手。我曾为失去那样安心的爱情而伤心不已，但在与那些看似危险的动物们接触之后，我却发现，我必须走出舒适区，才能收获勇气与信心，去探索未知的爱情与世界。My first serious relationship ended a week before I started my ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160302/c02chinakuhn/" target="nyt-mirror">孔飞力已逝，当今中国“叫魂”术未断绝</a>
 </h2>
 <p>哈佛大学历史学家孔飞力上个月逝世，其名作《叫魂》再次引发热潮。这本讲述18世纪群体性歇斯底里的著作触及中国文化和社会的基本问题，与当今政局有惊人相似。                Associated Press                1966年8月29日，挥舞着毛泽东语录的红卫兵在苏联驻华大使馆门前示威。在孔飞力作品《叫魂：1768年中国妖术大恐慌》中译本的后记中，历史学家刘昶把18世纪的那场歇斯底里大爆发，与毛泽东的文化大革命进行了类比。                                    Courtesy of Harvard University Press...</p>
@@ -141,12 +147,6 @@
 <p>政府学教授裴敏欣指出，由于意识形态衰退和统治精英的腐败，中共的一党专政到2030年时将无法持续。有限的民主化改革和激进的“革命式改革”将改变中国。                Lan Hongguang/Xinhua, via Getty Images                去年10月，中国国家主席、中共中央总书记习近平（中）在北京参加十八届五中全会。                                    Courtesy of Minxin Pei                    裴敏欣                    一些社会学者穷其一生研究小众话题。...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160301/c01trumpconspiracy/" target="nyt-mirror">发廊八卦和阴谋论爱好者特朗普</a>
-</h2>
-<p>大法官斯卡里亚死于谋杀？接种疫苗的孩子会患自闭症？任何近乎疯狂的流言和假说对特朗普来说都是工具，他利用人们对主流媒体的不信任感吸引注意力，在党内选举中领先。                Cooper Neill for The New York Times                美国共和党总统候选人唐纳德·J·特朗普                多数重量级总统候选人都会第一时间说，这是个荒诞甚或无礼的问题：你如何看待大法官安东宁·斯卡利亚(Justice Antonin Scalia)死于谋杀的说法？对唐纳德·J·特朗普(Donald J. Trump)来说，这却是一则没法回避的猛...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
