@@ -75,7 +75,7 @@
 </h2>
 <p>美国电子芯片制造商高通涉嫌透过雇用中国高干子弟行贿被起诉，高通同意支付750万美元了结官司。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_olympic_bids_investigation" target="bbc-mirror">法国检控方就里约东京奥运主办权展开调查</a>
 </h2>
