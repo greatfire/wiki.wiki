@@ -111,7 +111,7 @@
 </h2>
 <p>正在调查田径运动腐败问题的法国检控方，将调查范围扩大到2016和2020两届奥运会的申办过程当中；国际奥委会则希望参与调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nato_russia_syria" target="bbc-mirror">北约将领：俄叙利用难民危机打击西方</a>
 </h2>
