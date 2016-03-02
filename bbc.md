@@ -81,7 +81,7 @@
 </h2>
 <p>BBC记者调查了一下其他的前世界领导人，看看他们除了写回忆录、发表演讲之外还做了点啥？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160301_macau_corruption" target="bbc-mirror">澳门前检察长人身保护令申请遭到驳回</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>香港铜锣湾书店案中最受国际媒体关注的李波周一透过中国媒体表示，他已经通过“有关渠道”，告诉英国方面决定放弃居英权。他还指责一些人利用此事“炒作”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160301_press_zombie_economy" target="bbc-mirror">英媒：僵尸经济·降准·犀牛角</a>
 </h2>
