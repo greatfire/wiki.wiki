@@ -21,7 +21,13 @@
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.9级强震发海啸预警</a>
+</h2>
+<p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_uzbek_nanny" target="bbc-mirror">莫斯科儿童斩首案后续：乌兹别克保姆认罪</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>菲律宾卡拉延市长称，中国海军与海巡舰艇包围南中国海争议水域上的南沙五方礁，阻止菲国渔民进入。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_nkorea_human_rights" target="bbc-mirror">朝鲜外相：联合国人权理事会不公</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nkorea_un_sanctions_vote" target="bbc-mirror">联合国安理会推迟表决制裁朝鲜新决议</a>
 </h2>
 <p>俄罗斯驻联合国使团并没有说明要求推迟投票的理由，但是表示投票将在纽约当地时间星期三（3月2日）上午举行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
-</h2>
-<p>本拉登提到自己的遗产在苏丹，但并不清楚这些遗产是以现金还是以其他资产的形式保存，也不知道是不是有什么继承人得到了任何遗产。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

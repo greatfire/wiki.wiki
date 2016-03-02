@@ -40,6 +40,18 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160302/t02crouching/" target="nyt-mirror">不想当武指的袁和平，没能成为一个好导演</a>
+</h2>
+<p>由著名武术指导袁和平导演、Netflix投拍的《卧虎藏龙2》从情节到选角都与前作都没有太大关系。影片全程令人感到敷衍无趣，完全无法传达出李安前作的魅力和情感。                Rico Torres/Netflix                杨紫琼在《卧虎藏龙：青冥宝剑》中。                《卧虎藏龙》于2000年上映后，为人们带来了许多惊喜——李安，一个以擅长改编高雅文学作品的导演竟然可以拍出这样一部活力十足、兴奋刺激的武侠片，而且一部华语电影居然可以在美国成为票房大片。《卧虎藏龙：青冥宝剑》是《卧虎藏龙》的续集，基本上非常无趣，周五在Netflix上演。此...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160302/t02newrepublic/" target="nyt-mirror">老牌政论杂志《新共和》易主</a>
+</h2>
+<p>2012年，克里斯·休斯买下创刊于1914年的《新共和》后，风波不断，更出现了因为多名编辑辞职而导致杂志无法出版的窘况。投入2000多万美元之后，休斯决定出售。                Chad Batka for The New York Times                Facebook的创始人之一克里斯·休斯卖掉了《新共和》杂志。该杂志归他所有期间充满动荡，多名员工因抗议他更换主编的决定而辞职。                周五，《新共和》(The New Republic)的所有者克里斯·休斯(Chris Hughes)宣布，他已经把这本杂志卖给了温·麦科马克(Win ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160302/c02masks/" target="nyt-mirror">在印度，防雾霾口罩变成时尚配饰</a>
 </h2>
 <p>严重的空气污染使新德里的外国人和注重健康的当地人开始佩戴口罩。一些口罩还印上了漂亮的图案，并使用顶级设计师的面料，推动了接受口罩的文化。                Kuni Takahashi for The New York Times                奥里莉亚·德里弗送孩子们去位于新德里的学校上学。她表示，孩子们更愿意佩戴“有趣够酷”的口罩。                                    Kuni Takahashi for The New York Times                    待售的口罩。                  ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160301/t01up-venture2/" target="nyt-mirror">赌上一切的硅谷梦（下）：“我不是天真”</a>
 </h2>
 <p>怀孕后的米勒四处寻找风投。她学着改变着装，练习简明扼要地讲话。风投界的性别歧视给她带来压力。随着预产期临近，米勒即将靠积蓄生活一年，她产生了一种不同的感觉。                Jason Henry for The New York Times                米勒与导师、商业软件公司FirstRain执行总裁潘妮·赫尔舍。                                    Jason Henry for The New York Times                    米勒与风险投资者布鲁诺·鲍登讨论她的创业计划。           ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160229/t29up-venture1/" target="nyt-mirror">意外怀孕后，她的硅谷梦何去何从？（上）</a>
-</h2>
-<p>纳塔莉·米勒毅然决然放弃硅谷一家创业公司的高薪，怀着奋斗者的理想，创立了一家志在改变职场性别文化的招聘网站。然而半年后，米勒意外地怀孕了。                Jason Henry for The New York Times                11月，纳塔莉·米勒在旧金山的一处共用工作空间。她当时已经怀有八个月的身孕，正在寻找投资者。                                    Jason Henry for The New York Times                    “对一个棕色皮肤的孕妇来说，在不利的情况下我还能坚持多久？...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160301/c01malaysia/" target="nyt-mirror">失踪马航乘客家属指责马来西亚阻挠索赔</a>
-</h2>
-<p>马来西亚航空MH370航班失踪即将满两周年，乘客家属的索赔诉讼遭遇新障碍。两年来，航空公司已被重组；新法规还对谁可以成为诉讼对象作出了限制。                Kevin Frayer/Getty Images                包兰芳（右）是马航370遇难乘客的亲属。图为她去年在北京马航办公室外等候消息。                                    Ben Curtis/Associated Press                    2015年7月，一块飞机残骸被冲上留尼旺岛。图为工人在发现地附近搜索可能的残骸。           ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
