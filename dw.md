@@ -119,7 +119,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5fR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“奥地利不是前往德国的候车室”</a>
 </h2>
@@ -671,7 +671,7 @@
 石涛/李鱼（美联社，美国之音，新华社）</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5M5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾指责中国船只霸道占位</a>
 </h2>
