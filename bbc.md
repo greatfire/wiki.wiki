@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_hong_kong_police_bookstore" target="bbc-mirror">铜锣湾书店“三名失踪人员即将取保候审”</a>
+</h2>
+<p>香港铜锣湾书店失踪案再出现新进展。香港警方表示，接获广东警方复函指，铜锣湾书店3名失踪人员将于未来数天内取保候审。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_taiwan_dpp_caiyingwen" target="bbc-mirror">台湾新总统蔡英文执政后将继续任党主席</a>
 </h2>
 <p>台湾的民进党新任总统当选人蔡英文在会议中确定将会在5月就任总统以后，继续担任党主席，身兼两身份。</p>
@@ -93,13 +99,13 @@
 </h2>
 <p>英国老牌媒体人皮尔斯·摩根向BBC谈他眼中的特朗普，真会那么“惹众怒”、“犯忌讳”、“走极端”吗？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
 </h2>
 <p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">“三分二非洲国家使用中国军事器材”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines" target="bbc-mirror">菲律宾市长：中国舰艇包围南沙五方礁</a>
 </h2>
 <p>菲律宾卡拉延市长称，中国海军与海巡舰艇包围南中国海争议水域上的南沙五方礁，阻止菲国渔民进入。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_nkorea_human_rights" target="bbc-mirror">朝鲜外相：联合国人权理事会不公</a>
-</h2>
-<p>朝鲜人权记录屡受国际决议批评，朝鲜外相李洙墉周二说，朝鲜“永不”遵守抨击朝鲜人权的国际决议，并批评美国的枪击案件及难民在欧洲的人权备受侵犯。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
