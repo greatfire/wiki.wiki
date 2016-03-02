@@ -39,7 +39,7 @@
 </h2>
 <p>美国电子芯片制造商高通涉嫌透过雇用中国高干子弟行贿被起诉，高通同意支付750万美元了结官司。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_olympic_bids_investigation" target="bbc-mirror">法国检控方就里约东京奥运主办权展开调查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>俄罗斯驻联合国使团并没有说明要求推迟投票的理由，但是表示投票将在纽约当地时间星期三（3月2日）上午举行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_bin_laden_inheritance" target="bbc-mirror">本拉登遗嘱为圣战留2900万美元遗产</a>
 </h2>
