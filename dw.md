@@ -208,7 +208,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5eu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：涡轮式的资本主义中的“美人鱼”</a>
 </h2>
@@ -530,7 +530,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5PZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">空客A330交付中心在天津动工</a>
 </h2>
@@ -703,7 +703,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5KS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">穆迪下调中国政府债务评级展望</a>
 </h2>
