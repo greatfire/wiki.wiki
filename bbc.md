@@ -81,13 +81,13 @@
 </h2>
 <p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选大部分州份取得胜利。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_super_tuesday" target="bbc-mirror">美国大选：希拉里与特朗普胜出“超级星期二”初选</a>
 </h2>
 <p>美国总统候选人希拉里及特朗普（台湾称川普）分别在民主党及共和党的“超级星期二”初选取得胜利。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160302_qualcomm_china_princelings" target="bbc-mirror">涉雇中国太子党　高通750万元了结贿赂诉讼</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>正在调查田径运动腐败问题的法国检控方，将调查范围扩大到2016和2020两届奥运会的申办过程当中；国际奥委会则希望参与调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160301_nato_russia_syria" target="bbc-mirror">北约将领：俄叙利用难民危机打击西方</a>
 </h2>
