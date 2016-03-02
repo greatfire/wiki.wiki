@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_taiwan_dpp_caiyingwen" target="bbc-mirror">台湾新总统蔡英文执政后将继续任党主席</a>
+</h2>
+<p>台湾的民进党新任总统当选人蔡英文在会议中确定将会在5月就任总统以后，继续担任党主席，身兼两身份。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_mh370_mozambique_debris" target="bbc-mirror">非洲东南海岸外发现疑似马航370残骸</a>
 </h2>
 <p>莫桑比克海岸附近发现疑似马航MH370航班残骸，马来西亚、澳大利亚和美国调查人员表示，这片残骸来自于波音777飞机的可能性非常大。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_north_korea_sanctions_un" target="bbc-mirror">联合国安理会通过对朝“最严厉”制裁决议</a>
 </h2>
 <p>联合国安理会周三（3月2日）通过决议，对朝鲜进行一系列的制裁措施，以遏制其核与导弹开发计划。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_korea_longest_filibuster_ends" target="bbc-mirror">世界历时最长的韩国政治“拉布”192小时后结束</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_nkorea_human_rights" target="bbc-mirror">朝鲜外相：联合国人权理事会不公</a>
 </h2>
 <p>朝鲜人权记录屡受国际决议批评，朝鲜外相李洙墉周二说，朝鲜“永不”遵守抨击朝鲜人权的国际决议，并批评美国的枪击案件及难民在欧洲的人权备受侵犯。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_defense_budget" target="bbc-mirror">媒体预热“两会”看点：中国国防军费将大幅增加</a>
-</h2>
-<p>香港《南华早报》称中国国防预算或将有20%增加，并将在本届中国全国人大会议上宣布。中共《环球时报》回应称，20%不敢奢望，但两位数要保持。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
