@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I5yl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">几大雷区不能踩！国剧的"枷锁"越勒越紧？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）网络上最近传出的电视剧指导性文件名为《电视剧内容制作通则》，里面对电视剧拍摄题材和拍摄内容进行了详细规定，其中尤其禁止拍摄"婚外恋"、"同性恋"、"轮回转世"及"巫术"等题材的电视剧。</p>
+<p>
+
+<a href="http://www.thepaper.cn/newsDetail_forward_1438400" rel="nofollow" target="external" class="icon external">澎湃新闻刊登的《通知》中规定</a>，电视剧制作机构拍摄的题材中不准含有"脱离国情、缺乏生活依据，宣扬奢华生活"、不准"宣扬灵魂附体、轮回转世、巫术作法等封建迷信思想"、不准含有"暴露侦查手段、侦破细节，可诱导罪犯掌握反侦查手段"等内容。</p>
+<p>
+同时还规定，不准拍摄"宣扬黑恶势力的猖狂"、"表现和展示非正常性关系、性行为"的内容。将同性恋、婚外恋、一夜情、性自由视为严重的导向问题。</p>
+<p>
+<b>引发数十万评论</b></p>
+<p>
+"通知"发布后在社交媒体激起强烈反响。仅在新浪网的相关报道中就引发近30万的评论。有网民评论说，如此看来，一些曾经红极一时和被称为经典佳作的电视剧多少都触及新规定中的雷区：像《西游记》、《新白娘子传奇》、《小时代》，还有描写政府官员婚外情的《蜗居》。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19089227/18170308" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18170308_401,00.jpg" alt="Screenshot YouTube Trailer The Empress of China" title="电视剧《妩媚娘传奇》曾因尺度问题遭修版"></a>
+<p>电视剧《妩媚娘传奇》曾因尺度问题遭修版</p>
+</div> 
+<p>
+还有网民说，"居然又说迷信了，真正迷信沉沦的是总局吧！知道迷信一词本是宗教术语吗？总局也违规了"</p>
+<p>
+"以后真的只能看新闻联播了。""最好违反人类生理的也不要出现比如手撕鬼子这样的内容"。</p>
+<p>
+还有网民为同性恋鸣不平，认为新规定是在歧视同性恋。"同性恋的比例基本固定，比如您，即使再怎么宣传，您依然不会变成同性恋。所以您最后那句话说的是很没有道理的，出现了我们就该正视，而不是掩盖和逃避这个问题。不管您怎么看，他就在那里。您爱吃葱，但不能妨碍别人吃蒜，就这个道理。"</p>
+<p>
+大部分持批评意见者认为，这是行业内最严格、最全面的一次"通知"。</p>
+<p>
+<b>电视剧管理只会更严</b></p>
+<p>
+《电视剧内容制作通则》是在上月底由中广联合会电视制片委员会、中国电视剧制作产业协会给会员单位发布的。</p>
+<p>
+据中国多家媒体透露，上月底举行的"2016年全国电视剧播出工作会议"意在透露广电总局对2016年电视剧行业的播出要求。</p>
+<p>
+有媒体引述圈内人士话称，据广电总局每一次工作会议上的领导讲话来看，中国电视剧管理制度只会越来越严。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I5vf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议者针缝口唇抗议法国“丛林难民营”被拆</a>
 </h2>
 <p>
@@ -1030,43 +1074,6 @@ rechts
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I4wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国加莱"丛林难民营"清除工作继续</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法国内政部长卡泽纳夫（Bernard Cazeneuve）在一份声明中透露，在周一深夜发生的示威抗议活动中，有11名警察受轻伤。</p>
-<p>
-卡泽纳夫称，政府局将继续实施清除营地的计划，并将为难民和寻求政治庇护者找到更多替代性住宅。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19085235/19084199" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19084199_404,00.jpg" alt="Frankreich Räumung Flüchtlingslager Dschungel von Calais" title="法国当局执意清除加莱“丛林”难民营"></a>
-<p>法国当局执意清除加莱“丛林”难民营</p>
-</div> <p>
-在加莱（Calais）附近的这些营地是试图非法穿越英吉利海底隧道进入英国的难民搭建的。</p>
-<p>
-法国加莱海峡省当局对该营地的北部区域下达了一项清除政令。该住区中有800至1000人居住。</p>
-<p>
-人道组织则称，那里至少有3000人居住，要求暂停实施该项行政命令，并称该行政令违背了里尔市行政法院的一项裁定。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19085235/18889719" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18889719_404,00.jpg" alt="Frankreich Bernard Cazeneuve" title="法国内政部长卡泽纳夫"></a>
-<p>法国内政部长卡泽纳夫</p>
-</div>
-<p>在数天前作出的相关裁定中，里尔市行政法院认为，地方当局和法国国家所作的提供替代性住宅的努力是合法有效的，但应注意不应破坏营内所建的公共设施，其中包括教堂和清真寺、法律咨询中心和医疗站。</p>
-<p>
-加莱人权分子网络和人道组织表示，其成员们正组织在伦敦举行声援长跑活动，声援受到法国国家机器粗暴对待的加莱丛林的居民们。</p>
 
 </p>
 <p>
