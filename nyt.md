@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160303/c03campaign/" target="nyt-mirror">“超级星期二”之后，谁来阻止特朗普？</a>
+</h2>
+<p>克鲁兹成了唯一似乎还有希望阻止他的共和党候选人，但对于共和党来说，他并不是一个理想的选项。民主党已经开始公开谈论特朗普获得提名的情形。                Damon Winter/The New York Times                在周二大胜之后，唐纳德·J·特朗普在位于佛罗里达州棕榈滩的马阿拉歌聚乐部举行新闻发布会。                                    Eric Thayer for The New York Times                    参议员马可·卢比奥的支持者参加在迈阿密举行的超级星期二集会。卢比奥只拿下...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160303/c03china/" target="nyt-mirror">数据显示中国煤炭消耗量连续两年下降</a>
 </h2>
 <p>根据中国国家统计局最新数据，中国2015年煤炭用量继续减少，支持了中国煤炭消耗正在接近峰值的估计。经济放缓、产能过剩是促成这种变化的原因之一。                Kevin Frayer/Getty Images                山西，一名男子推着三轮车，身后是附近煤电厂滚滚生起的浓烟。                                    Gilles Sabrie for The New York Times                    山西一处已被关闭的露天煤矿。                     北京——中国发布的新统计数据表明...</p>
@@ -128,7 +134,7 @@
 </h2>
 <p>特朗普打破了传统的意识形态分野，从南方诸州到马萨诸塞，一路领先，在七个州获胜。他的激进言论和明显优势加剧了共和党的担心，担心他的胜利会是该党的历史性错误。                Kirsten Luce for The New York Times                周二，唐纳德·J·特朗普的支持者在他位于亚拉巴马州蒙哥马利的政党总部为他祈祷。左起：马克·詹宁斯、汤米·肖、查克·桑德斯和佩里·奥佩尔。                                    Stephen Crowley/The New York Times                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160302/c02supertuesday/" target="nyt-mirror">美国大选“超级星期二”观战指南</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160302/c02stephens/" target="nyt-mirror">天才儿童和自闭症有什么关系</a>
 </h2>
 <p>研究指出，天才和自闭症患者存在相似之处。他们都有超凡的记忆、敏锐的洞察力和高度的专注。二者可能还存在基因上的联系。                Niv Bavarsky                                许多父母都会记得某个被自己的宝宝惊呆的时刻。或许是孩子在幼儿游戏班里第一个学会唱一首歌，或许是她竟然知道关于外太空的一项冷知识。这些父母可能会悄悄猜想：难道我的孩子是天才？很可能并不是。天才的定义是，一个孩子在步入青春期之前，就在某个要求甚高的领域有了与成人专业人士比肩的表现。真正的天才是极其稀有的。这世上每出现一个点亮格莱美(Grammys)舞台的乔伊·亚历山大...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160302/cc02modern/" target="nyt-mirror">在动物园，我放下了旧爱（英文）</a>
-</h2>
-<p>在与初恋男友分手后，我曾为失去那样安心的爱情而伤心不已。但在动物园工作时，与蟒蛇、蟑螂的接触，让我勇敢走出旧爱，去探索未知的世界。（中文网欢迎读者试译本文。）                Brian Rea                                摘要：那一年，在暑假去动物园工作前，我向初恋男友提出分手。我曾为失去那样安心的爱情而伤心不已，但在与那些看似危险的动物们接触之后，我却发现，我必须走出舒适区，才能收获勇气与信心，去探索未知的爱情与世界。My first serious relationship ended a week before I started my ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

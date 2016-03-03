@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_nkorea_china_bridge" target="bbc-mirror">对朝制裁生效前 BBC记者丹东见闻</a>
+</h2>
+<p>联合国安理会以加强制裁措施回应朝鲜的最新核试。朝鲜主要贸易伙伴中国也投赞成票。此前，BBC记者走访了中朝交界的辽宁丹东，一探究竟。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160303_fooc_romanian" target="bbc-mirror">记者来鸿：“红色怀旧”催生大好商机</a>
 </h2>
 <p>罗马尼亚共产主义垮台20多年了，红色怀旧也许并不是人们留恋当时的政府和社会、而是生活方式？亦或只是重寻儿时记忆？</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_mh370_debris_possibility" target="bbc-mirror">马航MH370：新发现残骸“很可能”来自失联客机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震 海啸预警解除</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.8级地震，印尼解除了南苏门答腊、北苏门答腊和亚齐海啸警报。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震发海啸预警</a>
-</h2>
-<p>印度尼西亚西部海岸发生里氏7.8级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
