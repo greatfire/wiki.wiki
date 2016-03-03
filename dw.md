@@ -83,7 +83,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I60c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“两高”工作报告反对票数成民意晴雨表</a>
 </h2>
@@ -109,7 +109,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5yl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">几大雷区不能踩！国剧的"枷锁"越勒越紧？</a>
 </h2>
