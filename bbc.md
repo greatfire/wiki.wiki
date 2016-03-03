@@ -27,7 +27,7 @@
 </h2>
 <p>柬埔寨国家警察副总监斯纳里斯说，这38名犯罪嫌疑人涉嫌参与了针对中国公民的网络电话诈骗活动，受到中国警方的通缉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160303_twletter_kuomingtang_assets_controversy" target="bbc-mirror">台湾来鸿：没有党产的国民党会怎样？</a>
 </h2>
