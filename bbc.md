@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国国防部卡特说，这种创新行动将强化国防，提升国家安全。官员说，预计将有数千名符合资格的“黑客”参与“入侵五角大楼”的活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_hong_kong_police_bookstore" target="bbc-mirror">铜锣湾书店“三名失踪人员即将取保候审”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>联合国安理会周三（3月2日）通过决议，对朝鲜进行一系列的制裁措施，以遏制其核与导弹开发计划。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_korea_longest_filibuster_ends" target="bbc-mirror">世界历时最长的韩国政治“拉布”192小时后结束</a>
 </h2>
