@@ -57,7 +57,7 @@
 </h2>
 <p>《金融时报》聚焦王健林最近与西方媒体的接触，而《独立报》则关注中国经济下滑造成的劳资纠纷。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_domestic_abuse" target="bbc-mirror">中国反家暴法实施 受害者讲述痛苦经历</a>
 </h2>
