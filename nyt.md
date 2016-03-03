@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160303/cc03up-marriage/" target="nyt-mirror">美国人结婚也讲“门当户对”了（英文）</a>
+</h2>
+<p>研究发现，随着女性受教育程度和经济地位的提高，婚姻的本质正在发生改变，人们更倾向于寻找和自己背景相当、收入相当的志同道合的伴侣。（中文网欢迎读者试译本文。）                Jason Henry for The New York Times                阿莱娜和马特·泰勒在位于加州奥克兰的家中。阿莱娜比丈夫多赚40%，但泰勒说“这并不是问题”。                摘要：从前唐·德雷柏们喜欢娶年轻漂亮的女秘书，而现在他们则会选择女强人，没错，可能赚的比他们还多。美国的新研究发现，随着女性受教育程度和经济地位的提高，婚姻的本质正在发生改变，男人们不再满...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160302/c02china/" target="nyt-mirror">薄熙来旧部吴文康二审维持无期判决</a>
 </h2>
 <p>吴文康曾任重庆市委原副秘书长，被认定受贿超两千万。他在上诉中提出，自己曾配合调查薄熙来，请求宽大处理。二审法院驳回上诉，维持无期徒刑判决。                Jinan Intermediate People's Court, via Reuters                2013年，曾是共产党高级领导人的薄熙来，中，在济南听取判决。                北京——中国东北的一家法院裁定，薄熙来手下一名犯受贿罪的高级助手必须服无期徒刑。薄熙来曾是共产党的高级官员，目前正在狱中服刑。法院驳回了名叫吴文康的这名助手的上诉。2014年底，下级法院判处现年57岁的吴文康无期...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160301/t01googlecar/" target="nyt-mirror">谷歌无人车测试中与公交车相撞</a>
 </h2>
 <p>这起小车祸可能是首次由无人车失误引发的意外，但由于双方车速都不快，无人受伤。谷歌称为无人车是为了避免撞上路上的沙袋才发生撞车；此前测试中已发生多起小事故。                Gordon De Los Santos/Google                加州山景城，谷歌的一辆自动驾驶汽车。                加利福尼亚山景城，一辆正进行测试的谷歌无人驾驶汽车在城市车道上与公交车相撞。谷歌无人车自上路测试以来已发生十多起小型交通事故，而这场小车祸则可能是首次由无人车引发的意外。加州车管局周一披露了一份由谷歌撰写的报告，事故发生在2月14日，当时谷歌无人车的车速低于2...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160301/cc01tb-flower/" target="nyt-mirror">一朵“最小”又“最大”的花（英文）</a>
-</h2>
-<p>科学家在菲律宾发现新的大王花物种Rafflesia consueloae。大王花是世界上最大的花，而新物种是至今发现的最小的大王花。（中文网欢迎读者试译本文。）                Edwino S. Fernando                在菲律宾发现的Rafflesia consueloae是目前发现的最小的大王花。                                    Biodiversity Research Laboratory/University of the Philippines                    两朵“同根生”的Raff...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
