@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160303_fooc_romanian" target="bbc-mirror">记者来鸿：“红色怀旧”催生大好商机</a>
+</h2>
+<p>罗马尼亚共产主义垮台20多年了，红色怀旧也许并不是人们留恋当时的政府和社会、而是生活方式？亦或只是重寻儿时记忆？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_cppcc" target="bbc-mirror">中国两会：年度全国政协会议在北京开幕</a>
+</h2>
+<p>中国人民政治协商会议第十二届全体委员会第四次会议在北京开幕，揭开未来两周中国重要的年度“两会”序幕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_shinzo_abe_un_n-korea_sanctions" target="bbc-mirror">日本高度评价联合国制裁朝鲜决议</a>
 </h2>
 <p>日本首相安倍晋三在周四表示，日本政府高度评价联合国安理会制裁朝鲜的决议，同时希望借机解决绑架问题。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_new_zealand_flag_vote" target="bbc-mirror">新西兰是否换国旗 全国举行最后公投</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震发海啸预警</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.8级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西部海岸7.9级地震</a>
-</h2>
-<p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.9级强震发海啸预警</a>
-</h2>
-<p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
