@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_rio2016_refugee_team" target="bbc-mirror">里约2016：难民代表队将参加奥运会</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部卡特说，这种创新行动将强化国防，提升国家安全。官员说，预计将有数千名符合资格的“黑客”参与“入侵五角大楼”的活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_hong_kong_police_bookstore" target="bbc-mirror">铜锣湾书店“三名失踪人员即将取保候审”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>莫桑比克海岸附近发现疑似马航MH370航班残骸，马来西亚、澳大利亚和美国调查人员表示，这片残骸来自于波音777飞机的可能性非常大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_north_korea_sanctions_un" target="bbc-mirror">联合国安理会通过对朝“最严厉”制裁决议</a>
 </h2>
