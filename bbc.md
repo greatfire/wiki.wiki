@@ -111,7 +111,7 @@
 </h2>
 <p>联合国安理会以加强制裁措施回应朝鲜的最新核试。朝鲜主要贸易伙伴中国也投赞成票。此前，BBC记者走访了中朝交界的辽宁丹东，一探究竟。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160303_fooc_romanian" target="bbc-mirror">记者来鸿：“红色怀旧”催生大好商机</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日本首相安倍晋三在周四表示，日本政府高度评价联合国安理会制裁朝鲜的决议，同时希望借机解决绑架问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_indonesia_earthquake" target="bbc-mirror">印尼巴东余震不断　当局呼吁群众冷静</a>
 </h2>
