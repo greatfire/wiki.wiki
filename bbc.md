@@ -27,7 +27,7 @@
 </h2>
 <p>马来西亚交通部长指，在莫桑比克发现的波音777飞机残骸有“高度可能性”来自失联近两年的马航MH370客机，澳大利亚方面也表示发现地点符合洋流方向。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射短程导弹</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>国际奥委会确认，由43名难民运动员组成的代表队将以奥运会会旗为旗帜参加今夏的里约奥运会。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
 </h2>
