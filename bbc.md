@@ -63,7 +63,7 @@
 </h2>
 <p>香港铜锣湾书店失踪案再出现新进展。香港警方表示，接获广东警方复函指，铜锣湾书店3名失踪人员将于未来数天内取保候审。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_taiwan_dpp_caiyingwen" target="bbc-mirror">台湾新总统蔡英文执政后将继续任党主席</a>
 </h2>
