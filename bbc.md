@@ -69,7 +69,7 @@
 </h2>
 <p>新华社的这篇社评整体基调为批评态度。它还说穆迪的做法只会透支其公信力、影响力，令其有关指标前瞻世界经济的权威性大打折扣。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_us_elections_trump_romney" target="bbc-mirror">特朗普“惹众怒” 罗姆尼呼吁党拒绝他</a>
 </h2>
