@@ -185,7 +185,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I6am?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全国人大召开在即 立法过程悄悄变化</a>
 </h2>
@@ -250,7 +250,7 @@ rechts
 此外，潘宇舟还注意到了全国人大的一项新变化：新补选的人大代表，需要向宪法宣誓。他认为，这一具有象征意义的举措，旨在让人大代表明白他们首先要对宪法负责。理论上，人大代表今后可以忠于宪法为由，对涉嫌违宪的法律草案说不。潘宇舟表示，宪法宣誓能对立法过程起到多大作用，目前还不明朗，但是中共当局显然没有取消这一做法的意愿。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I6Sa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《安妮日记》首次被德国人搬上银幕</a>
 </h2>
