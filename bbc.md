@@ -81,25 +81,25 @@
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.8级地震，印尼解除了南苏门答腊、北苏门答腊和亚齐海啸警报。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震发海啸预警</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.8级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西部海岸7.9级地震</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.9级强震发海啸预警</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_uzbek_nanny" target="bbc-mirror">莫斯科儿童斩首案后续：乌兹别克保姆认罪</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>这一新的《电视剧内容制作通则》则详细规定了不能在电视剧中出现的具体内容，其中包括涉及同性恋、婚外情、未成年人早恋等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_election_trump_morgan" target="bbc-mirror">英国“达人”摩根看特朗普：他的言行不会一致</a>
 </h2>
