@@ -134,7 +134,7 @@
 </h2>
 <p>严重的空气污染使新德里的外国人和注重健康的当地人开始佩戴口罩。一些口罩还印上了漂亮的图案，并使用顶级设计师的面料，推动了接受口罩的文化。                Kuni Takahashi for The New York Times                奥里莉亚·德里弗送孩子们去位于新德里的学校上学。她表示，孩子们更愿意佩戴“有趣够酷”的口罩。                                    Kuni Takahashi for The New York Times                    待售的口罩。                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160302/c02binladen/" target="nyt-mirror">本·拉登书信再曝光：怀疑妻子牙齿暗藏跟踪器</a>
 </h2>
