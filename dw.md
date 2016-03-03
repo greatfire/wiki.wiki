@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I6am?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全国人大召开在即 立法过程悄悄变化</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)潘宇舟(Matthias Stepan)认为，本年度全国人大的最重要议题是"十三五规划"的审议与发布。经济结构转型、环境保护、可持续发展、社会公正、军事改革、司法改革也是此次人大的重点内容。</p>
+<p>
+潘宇舟指出，对于中国的邻国而言，中国的2016年度军费预算尤其引人注目。外界预计，尽管中国经济增长幅度放缓，军费增长率依然会达到两位数。潘宇舟认为，相比单纯的军费数字，习近平力推的全面军队改革才是更为重要的内容。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19091584/17820345" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17820345_404,00.jpg" alt="Matthias Stepan, Co-Leiter Forschungsbereich Politik Merics" title="潘宇舟是德国墨卡托中国研究中心的政治、社会、媒体课题研究部副主任"></a>
+<p>潘宇舟是德国墨卡托中国研究中心的政治、社会、媒体课题研究部副主任</p>
+</div> <p>
+<b>先立法再改革</b> <b>人大重要度提升</b></p>
+<p>
+在法治国家建设方面，潘宇舟也注意到了一个新趋势。他指出，从前中国往往是在长期的政治试验之后，再进行立法；而现在习近平希望立法能够先行一步，及早地让各参与方能够明确了解具体的法律状态。潘宇舟认为，这种做法将提升全国人大的重要性，让相关的讨论能够更多地在法律层面上进行，而不再是单纯地参考地方经验。</p>
+<p>
+潘宇舟还指出，目前，许多议会性质的工作已经是由170人的全国人大常委会进行，而不再是由3000人的人大全会进行，这也有可能提升政治进程的效率。最近的实例就是《反家庭暴力法》的出台：人大常委会去年12月第二次审议后，就迅速颁布了该法律，并于今年3月生效。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E5%A4%A7%E4%BD%BF%E5%8F%91%E8%81%94%E5%90%8D%E4%BF%A1-%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%96%B0%E6%B3%95/a-19083853" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">多国大使发联名信 关注中国新法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社报道，德国、美国、加拿大、日本大使联合向中国公安部长郭声琨致信，对中国的新《反恐法》和另外两项法案草案表达不安。欧盟驻华大使史伟也写信表达了相似的担忧。 (01.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%A4%E9%AB%98%E5%B7%A5%E4%BD%9C%E6%8A%A5%E5%91%8A%E5%8F%8D%E5%AF%B9%E7%A5%A8%E6%95%B0%E6%88%90%E6%B0%91%E6%84%8F%E6%99%B4%E9%9B%A8%E8%A1%A8/a-19089342" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“两高”工作报告反对票数成民意晴雨表</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>即将开幕的人大会议上，对最高法院和最高检察院的工作报告的表决通过率或许是反映中国体制改革和政治气氛的一个指数。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E5%9C%A8%E5%8D%B3-2016%E5%B9%B4%E9%A6%96%E8%B5%B7%E8%97%8F%E4%BA%BA%E8%87%AA%E7%84%9A/a-19086826" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国两会召开在即 2016年首起藏人自焚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据美国媒体报道称，近日又有一名藏族僧侣为抗议中共统治自焚身亡。这是2016年首次发生类似事件。与此同时，中国两会即将召开，身份仍存争议的班禅喇嘛接受中共统战负责人接见。 (02.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>透明度依然不足</b></p>
+<p>
+潘宇舟也注意到了本周，美国、德国、加拿大、日本、欧盟都致信中国政府，对《反恐法》以及《网络安全法》草案和《境外非政府组织管理法》草案表示担忧。潘宇舟认为，中国政府不太会对此作出公开回应，更不会改变主意，相反会觉得受到了挑战，更是加快立法流程。这位政治学者同时也指出，公开信说明外国政府越发地对中国的立法感到担忧。他猜测，从前外国政府能够通过不公开的渠道，在重要法律出台前同中国政府沟通，但现在这些渠道可能已经被关闭。</p>
+<p>
+全国人大工作的透明度也是潘宇舟所关注的领域。他认为，真正公开的只有人大全会的表决结果，更为重要的人大常委会，外界却知之甚少。比如，去年12月出台的《反恐法》，人大常委会内部是否对此有过争议？外界对此无从知晓。</p>
+<p>
+此外，潘宇舟还注意到了全国人大的一项新变化：新补选的人大代表，需要向宪法宣誓。他认为，这一具有象征意义的举措，旨在让人大代表明白他们首先要对宪法负责。理论上，人大代表今后可以忠于宪法为由，对涉嫌违宪的法律草案说不。潘宇舟表示，宪法宣誓能对立法过程起到多大作用，目前还不明朗，但是中共当局显然没有取消这一做法的意愿。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I6Sa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《安妮日记》首次被德国人搬上银幕</a>
 </h2>
 <p>
@@ -1090,33 +1155,6 @@ rechts
 到目前为止，三大信用评级机构都没有对中国的评级做出下调。去年11月，标普对中国长期信用评级为AA-，为第4高评级，前景展望为稳定。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5H0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"超级星期二"大考  希拉里、特朗普双双过关</a>
-</h2>
-<p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19086514/19086446" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19086446_401,00.jpg" alt="USA Vorwahlen Präsidentschaftswahlen Super Tuesday Donald Trump"></a>
-
-</div>
-<p>（德国之声中文网）美国11个州份在"超级星期二"初选中投票，希拉里·克林顿至少在田纳西、弗吉尼亚、阿拉巴马等7个州取得胜利。她的对手桑德斯(Bernie Sanders)则拿下了佛蒙特州、俄克拉何马等4个州。</p>
-<p>
-亿万富翁特朗普也在这场初选中取得胜利，至少在马萨诸塞州，阿拉巴马州等7个州取得胜利，值得注意的是，在重要的得克萨斯州，特朗普输给了竞争对手克鲁兹（Ted Cruz）。</p>
-<p>
-在许多州，克鲁兹和鲁比奥（Marco Rubio）的共同得票数要超过特朗普。克鲁兹表示："我们是唯一曾打败并且以后能够打败特朗普的团队。"</p>
-<p>
-德新社指出，如果共和党5名候选人支持率的差距继续保持下去，特朗普十分有可能最终如愿以偿，成为该党派的总统候选人。</p>
-<p>
-"超级星期二"是两党总统候选人通往白宫之路上的关键时刻。《华尔街日报》指出，虽然总统候选人的正式提名还要等到两党代表大会的召开，不过从历史上看，这一天的选举结果往往成为预选分水岭，之后两党参选人的优势将更加明确。</p>
-<p>
-<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
