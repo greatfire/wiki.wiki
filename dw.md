@@ -147,7 +147,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5fR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“奥地利不是前往德国的候车室”</a>
 </h2>
@@ -340,7 +340,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5b8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政协委员提案呼吁停止“电视认罪”</a>
 </h2>
