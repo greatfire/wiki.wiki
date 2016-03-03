@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160303_ana_china_media_nandu" target="bbc-mirror">透视：《南都》“导向事件”显示监管新动向</a>
+</h2>
+<p>《南方都市报》深圳地方版封面不久前出现排版错误被指“严重导向事故”，体现中国媒体目前所处的变动中的状态。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_xinhua_rex_on_moody" target="bbc-mirror">新华撰文批穆迪下调中国评级：“损自身信誉”</a>
 </h2>
 <p>新华社的这篇社评整体基调为批评态度。它还说穆迪的做法只会透支其公信力、影响力，令其有关指标前瞻世界经济的权威性大打折扣。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_mh370_debris_possibility" target="bbc-mirror">马航MH370：新发现残骸“很可能”来自失联客机</a>
 </h2>
 <p>马来西亚交通部长指，在莫桑比克发现的波音777飞机残骸有“高度可能性”来自失联近两年的马航MH370客机，澳大利亚方面也表示发现地点符合洋流方向。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射短程导弹</a>
-</h2>
-<p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
