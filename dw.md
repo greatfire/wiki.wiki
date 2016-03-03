@@ -147,7 +147,7 @@
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I5fR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“奥地利不是前往德国的候车室”</a>
 </h2>
