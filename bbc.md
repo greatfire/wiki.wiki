@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_rio2016_refugee_team" target="bbc-mirror">里约2016：难民代表队将参加奥运会</a>
+</h2>
+<p>国际奥委会确认，由43名难民运动员组成的代表队将以奥运会会旗为旗帜参加今夏的里约奥运会。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
 </h2>
 <p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
 </h2>
 <p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160302_ukpress_china" target="bbc-mirror">“三分二非洲国家使用中国军事器材”</a>
-</h2>
-<p>英国《独立报》引述最新研究报告说，中国在进入非洲防卫市场方面取得显著进展，反映北京在非洲的影响力和投资同时增加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
