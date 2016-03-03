@@ -21,7 +21,7 @@
 </h2>
 <p>相较于 2000 年第一次政党轮替，这一回，民进党要求处理国民党党产的动作更为积极，一旦国民党没有了党产，会是一个什么样的政党？</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_economy_target" target="bbc-mirror">“中国政府或将降低2016年经济增长目标”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>洪磊说：“我们希望决议得到全面和认真执行。同时，要尽量避免影响朝鲜民生和人道需求，这也是决议规定的重要内容”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_hong_kong_film_ten_years" target="bbc-mirror">香港电影《十年》制作者：“守护本土价值”</a>
 </h2>
