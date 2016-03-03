@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160303/c03swedishgirl/" target="nyt-mirror">追随男友参加圣战，瑞典问题少女脱险归国</a>
+</h2>
+<p>16岁的内瓦莱宁去年怀着身孕与向往圣战的男友前往伊拉克，并在当地产下婴儿。采访中，她称对ISIS一无所知。近年来，欧洲一直为恐怖主义在年轻人中的蔓延而困扰。                Office of The Chancellor Kurdistan Region Security Council, via Reuters                玛丽莲 ·内瓦莱宁的照片，拍摄时间不详。这种瑞典女孩最终加入伊拉克摩苏尔附近的武装分子，同时还要照顾新生儿，而她的男友战死在伊拉克战场。                瑞典马克市——在全球恐怖主义时代，这是一段离家出走的可怕经历。玛丽莲 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160303/c03campaign/" target="nyt-mirror">“超级星期二”之后，谁来阻止特朗普？</a>
 </h2>
 <p>克鲁兹成了唯一似乎还有希望阻止他的共和党候选人，但对于共和党来说，他并不是一个理想的选项。民主党已经开始公开谈论特朗普获得提名的情形。                Damon Winter/The New York Times                在周二大胜之后，唐纳德·J·特朗普在位于佛罗里达州棕榈滩的马阿拉歌聚乐部举行新闻发布会。                                    Eric Thayer for The New York Times                    参议员马可·卢比奥的支持者参加在迈阿密举行的超级星期二集会。卢比奥只拿下...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160302/c02supertuesday/" target="nyt-mirror">美国大选“超级星期二”观战指南</a>
 </h2>
 <p>周二的投票中，特朗普将有机会巩固他已经十分可观的领先优势；黑人选民的支持将是克林顿取胜的关键；两人的竞争对手是否还有机会，也将在周二见分晓。                Kevin D. Liles for The New York Times                周二，选民在亚特兰大的一所教堂内等待投票。                                    Stephen Crowley/The New York Times                    周一，休斯顿，参议员泰德·克鲁兹的支持者在一项活动上。                       ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160302/c02stephens/" target="nyt-mirror">天才儿童和自闭症有什么关系</a>
-</h2>
-<p>研究指出，天才和自闭症患者存在相似之处。他们都有超凡的记忆、敏锐的洞察力和高度的专注。二者可能还存在基因上的联系。                Niv Bavarsky                                许多父母都会记得某个被自己的宝宝惊呆的时刻。或许是孩子在幼儿游戏班里第一个学会唱一首歌，或许是她竟然知道关于外太空的一项冷知识。这些父母可能会悄悄猜想：难道我的孩子是天才？很可能并不是。天才的定义是，一个孩子在步入青春期之前，就在某个要求甚高的领域有了与成人专业人士比肩的表现。真正的天才是极其稀有的。这世上每出现一个点亮格莱美(Grammys)舞台的乔伊·亚历山大...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
