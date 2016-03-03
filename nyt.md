@@ -44,7 +44,13 @@
 </h2>
 <p>安理会15个成员国一致投票通过决议草案，要求检查所有进出朝鲜的货物，禁止一切武器交易，并扩大个人制裁名单。但朝鲜仍能够购买石油，销售煤炭和铁矿石。                Jon Chol Jin/Associated Press                上个月，在平壤举行的一次游行中，朝鲜人举着国旗。                联合国——周三，联合国安理会( United Nations Security Council)一致投票同意对朝鲜施以更严厉的制裁，这反映了美国和中国在一个长期存在争端的问题上开始进行更加密切的合作。由15个成员国组成的安理会批准了一项决议草案，要求检...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160303/t03state/" target="nyt-mirror">机器人乌托邦：不用劳动，坐领工资？</a>
+</h2>
+<p>“全民基本收入”的提倡者认为，机器人取代人类从事各种工作将是科技带给社会的一份礼物。到那时，工作不再是必须，每个人都可以领到一份政府发给的基本收入。                Stuart Goldenberg                                                    Boston Dynamics                    波士顿动力公司的阿特拉斯机器人                                        Martin Klimek                    给创业公司提供种子轮投资的Y Com...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03coffeecup/" target="nyt-mirror">“咖啡谋杀案”让印尼餐馆生意兴隆</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160302/c02northkoreaqanda/" target="nyt-mirror">6个问题看懂朝鲜核危机</a>
 </h2>
 <p>朝鲜核问题是如何一步步恶化为一场国际危机的；国际社会的回应是否奏效；中国在朝核问题上为何左右为难。本文简要回答了与此相关的几个问题。                David Guttenfelder for The New York Times                去年，朝鲜和韩国士兵隔着朝鲜板门店的非军事区对峙。                为回应朝鲜最近的核武器试射和弹道导弹发射，联合国安理会计划就一项对朝鲜加强制裁的决议进行表决。表决可能会在周三举行。以下六个问答解释了，半个多世纪以来，朝鲜问题为何恶化成了一场国际危机。问：谁是朝鲜的统治者？答：拥有2500万人口的贫穷国家...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160302/c02repubs/" target="nyt-mirror">特朗普大胜对手，共和党上层担忧</a>
-</h2>
-<p>特朗普打破了传统的意识形态分野，从南方诸州到马萨诸塞，一路领先，在七个州获胜。他的激进言论和明显优势加剧了共和党的担心，担心他的胜利会是该党的历史性错误。                Kirsten Luce for The New York Times                周二，唐纳德·J·特朗普的支持者在他位于亚拉巴马州蒙哥马利的政党总部为他祈祷。左起：马克·詹宁斯、汤米·肖、查克·桑德斯和佩里·奥佩尔。                                    Stephen Crowley/The New York Times                  ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
