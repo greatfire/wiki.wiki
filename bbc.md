@@ -57,7 +57,7 @@
 </h2>
 <p>中国人民政治协商会议第十二届全体委员会第四次会议在北京开幕，揭开未来两周中国重要的年度“两会”序幕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_shinzo_abe_un_n-korea_sanctions" target="bbc-mirror">日本高度评价联合国制裁朝鲜决议</a>
 </h2>
