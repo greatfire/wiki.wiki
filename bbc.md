@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_shinzo_abe_un_n-korea_sanctions" target="bbc-mirror">日本高度评价联合国制裁朝鲜决议</a>
+</h2>
+<p>日本首相安倍晋三在周四表示，日本政府高度评价联合国安理会制裁朝鲜的决议，同时希望借机解决绑架问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_indonesia_earthquake" target="bbc-mirror">印尼巴东余震不断　当局呼吁群众冷静</a>
 </h2>
 <p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.9级强震发海啸预警</a>
 </h2>
 <p>印度尼西亚西部海岸发生里氏7.9级地震，印尼官员向南苏门答腊、北苏门答腊和亚齐发出海啸警报。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_uzbek_nanny" target="bbc-mirror">莫斯科儿童斩首案后续：乌兹别克保姆认罪</a>
-</h2>
-<p>一名谋杀并斩首一女童的保姆说，她是“在阿拉的命令下”这样做的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
