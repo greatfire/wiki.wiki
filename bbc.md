@@ -27,7 +27,7 @@
 </h2>
 <p>国际奥委会确认，由43名难民运动员组成的代表队将以奥运会会旗为旗帜参加今夏的里约奥运会。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
 </h2>
