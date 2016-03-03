@@ -21,7 +21,7 @@
 </h2>
 <p>相较于 2000 年第一次政党轮替，这一回，民进党要求处理国民党党产的动作更为积极，一旦国民党没有了党产，会是一个什么样的政党？</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_economy_target" target="bbc-mirror">“中国政府或将降低2016年经济增长目标”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>联合国安理会以加强制裁措施回应朝鲜的最新核试。朝鲜主要贸易伙伴中国也投赞成票。此前，BBC记者走访了中朝交界的辽宁丹东，一探究竟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160303_fooc_romanian" target="bbc-mirror">记者来鸿：“红色怀旧”催生大好商机</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>马来西亚交通部长指，在莫桑比克发现的波音777飞机残骸有“高度可能性”来自失联近两年的马航MH370客机，澳大利亚方面也表示发现地点符合洋流方向。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射短程导弹</a>
 </h2>
