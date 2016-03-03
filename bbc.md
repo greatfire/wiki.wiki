@@ -63,13 +63,13 @@
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射疑似短程导弹</a>
 </h2>
 <p>联合国安理会通过“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚“短程飞行物”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_rio2016_refugee_team" target="bbc-mirror">里约2016：难民代表队将参加奥运会</a>
 </h2>
