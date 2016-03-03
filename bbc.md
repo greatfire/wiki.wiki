@@ -21,7 +21,7 @@
 </h2>
 <p>欧洲理事会主席图斯克对他所称的“所有潜在的非法经济移民”说，“不要到欧洲来，不要相信蛇头，不要拿你的生命和金钱冒险，你会一无所获。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_cambodia_china_arrest" target="bbc-mirror">中柬联手破电信诈骗案38名中国人被捕</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>罗马尼亚共产主义垮台20多年了，红色怀旧也许并不是人们留恋当时的政府和社会、而是生活方式？亦或只是重寻儿时记忆？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_cppcc" target="bbc-mirror">中国两会：年度全国政协会议在北京开幕</a>
 </h2>
