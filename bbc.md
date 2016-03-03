@@ -21,7 +21,7 @@
 </h2>
 <p>相较于 2000 年第一次政党轮替，这一回，民进党要求处理国民党党产的动作更为积极，一旦国民党没有了党产，会是一个什么样的政党？</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_economy_target" target="bbc-mirror">“中国政府或将降低2016年经济增长目标”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国人民政治协商会议第十二届全体委员会第四次会议在北京开幕，揭开未来两周中国重要的年度“两会”序幕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_shinzo_abe_un_n-korea_sanctions" target="bbc-mirror">日本高度评价联合国制裁朝鲜决议</a>
 </h2>
