@@ -128,7 +128,7 @@
 </h2>
 <p>加州枪击案之后不久，FBI探员重置了涉案者法鲁克的iCloud密码，反而导致他们无法进入他的手机。围绕该不该解锁这部iPhone，苹果和政府展开激烈对抗。                Shawn Thew/European Pressphoto Agency                FBI局长小詹姆斯·B·科米                华盛顿——联邦调查局(FBI)负责人本周二承认，在圣贝纳迪诺枪击案发生不久后，FBI下令重置了该案一名枪手在iCloud在线存储服务上的密码，结果贻误了从该枪手的iPhone中提取数据的机会。“在袭击事件发生24小时之内，犯了一个错误，”在政府企图...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160302/c02northkoreaqanda/" target="nyt-mirror">6个问题看懂朝鲜核危机</a>
 </h2>
