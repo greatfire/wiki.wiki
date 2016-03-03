@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160303_twletter_kuomingtang_assets_controversy" target="bbc-mirror">台湾来鸿：没有党产的国民党会怎样？</a>
+</h2>
+<p>相较于 2000 年第一次政党轮替，这一回，民进党要求处理国民党党产的动作更为积极，一旦国民党没有了党产，会是一个什么样的政党？</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_economy_target" target="bbc-mirror">“中国政府或将降低2016年经济增长目标”</a>
+</h2>
+<p>预计本周末的中国人大政府工作报告中，总理李克强将把经济增长目标设定在6.5%-7%之间。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_xinhua_rex_on_moody" target="bbc-mirror">新华撰文批穆迪下调中国评级：“损自身信誉”</a>
+</h2>
+<p>新华社的这篇社评整体基调为批评态度。它还说穆迪的做法只会透支其公信力、影响力，令其有关指标前瞻世界经济的权威性大打折扣。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_us_elections_trump_romney" target="bbc-mirror">特朗普“惹众怒” 罗姆尼呼吁党拒绝他</a>
 </h2>
 <p>不过，特朗普也毫不示弱。他在社交媒体推特上说罗姆尼是“失败的候选人”，且他根本没资格给出建议。</p>
@@ -105,7 +123,7 @@
 </h2>
 <p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_mh370_debris_possibility" target="bbc-mirror">马航MH370：新发现残骸“很可能”来自失联客机</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射短程导弹</a>
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射疑似短程导弹</a>
-</h2>
-<p>联合国安理会通过“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚“短程飞行物”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_rio2016_refugee_team" target="bbc-mirror">里约2016：难民代表队将参加奥运会</a>
-</h2>
-<p>国际奥委会确认，由43名难民运动员组成的代表队将以奥运会会旗为旗帜参加今夏的里约奥运会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
-</h2>
-<p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
