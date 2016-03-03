@@ -21,7 +21,7 @@
 </h2>
 <p>日本首相安倍晋三在周四表示，日本政府高度评价联合国安理会制裁朝鲜的决议，同时希望借机解决绑架问题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_indonesia_earthquake" target="bbc-mirror">印尼巴东余震不断　当局呼吁群众冷静</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>新西兰将举行公投，以决定是否用新国旗取代旧国旗。 这项活动引起巨大争议，公众批评这项活动耗资巨大，而且对国旗方案表示不满。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_pentagon_hackers" target="bbc-mirror">美国防部邀请黑客攻击五角大楼网站</a>
 </h2>
