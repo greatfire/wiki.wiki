@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160303/c03chinapaper/" target="nyt-mirror">《南方都市报头版》疑现“藏头诗”引发风波</a>
+</h2>
+<p>2月20日《南方都市报》深圳版头版的两则标题被认为组成了微妙的藏头诗：“媒体姓党，魂归大海”。传言称相关编辑已被处分。藏头诗是中国反抗政治压迫的一项传统。                How Hwee Young/European Pressphoto Agency                《南方都市报》所属的南方报业传媒集团北京办公室外，市民骑自行车经过一家报刊亭。                                                                                                               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160303/cc03up-marriage/" target="nyt-mirror">美国人结婚也讲“门当户对”了（英文）</a>
 </h2>
 <p>研究发现，随着女性受教育程度和经济地位的提高，婚姻的本质正在发生改变，人们更倾向于寻找和自己背景相当、收入相当的志同道合的伴侣。（中文网欢迎读者试译本文。）                Jason Henry for The New York Times                阿莱娜和马特·泰勒在位于加州奥克兰的家中。阿莱娜比丈夫多赚40%，但泰勒说“这并不是问题”。                摘要：从前唐·德雷柏们喜欢娶年轻漂亮的女秘书，而现在他们则会选择女强人，没错，可能赚的比他们还多。美国的新研究发现，随着女性受教育程度和经济地位的提高，婚姻的本质正在发生改变，男人们不再满...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160302/c02dems/" target="nyt-mirror">少数族裔助希拉里拿下“超级星期二”</a>
 </h2>
 <p>民主党周二在11个州进行初选和预选会，希拉里赢下7个州，取得了对伯尼·桑德斯的重大胜利。她还证明了自己能够在全国层面打造出由各族裔选民构成的支持联盟。                Doug Mills/The New York Times                                                    By Wilson Andrews, Matthew Bloch, Jeremy Bowers and Tom Giratikanon                    在“超级星期二”中民主党预选会及初选结果。                    ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160301/t01googlecar/" target="nyt-mirror">谷歌无人车测试中与公交车相撞</a>
-</h2>
-<p>这起小车祸可能是首次由无人车失误引发的意外，但由于双方车速都不快，无人受伤。谷歌称为无人车是为了避免撞上路上的沙袋才发生撞车；此前测试中已发生多起小事故。                Gordon De Los Santos/Google                加州山景城，谷歌的一辆自动驾驶汽车。                加利福尼亚山景城，一辆正进行测试的谷歌无人驾驶汽车在城市车道上与公交车相撞。谷歌无人车自上路测试以来已发生十多起小型交通事故，而这场小车祸则可能是首次由无人车引发的意外。加州车管局周一披露了一份由谷歌撰写的报告，事故发生在2月14日，当时谷歌无人车的车速低于2...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
