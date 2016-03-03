@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_indonesia_earthquake" target="bbc-mirror">印尼巴东余震不断　当局呼吁群众冷静</a>
+</h2>
+<p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_mh370_debris_possibility" target="bbc-mirror">马航MH370：新发现残骸“很可能”来自失联客机</a>
+</h2>
+<p>马来西亚交通部长指，在莫桑比克发现的波音777飞机残骸有“高度可能性”来自失联近两年的马航MH370客机，澳大利亚方面也表示发现地点符合洋流方向。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射短程导弹</a>
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_new_zealand_flag_vote" target="bbc-mirror">新西兰是否换国旗 全国举行最后公投</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_tighten_tvdrama" target="bbc-mirror">中国出台电视剧新规 收窄文艺创作内容</a>
 </h2>
 <p>这一新的《电视剧内容制作通则》则详细规定了不能在电视剧中出现的具体内容，其中包括涉及同性恋、婚外情、未成年人早恋等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_election_trump_morgan" target="bbc-mirror">英国“达人”摩根看特朗普：他的言行不会一致</a>
-</h2>
-<p>英国老牌媒体人皮尔斯·摩根向BBC谈他眼中的特朗普，真会那么“惹众怒”、“犯忌讳”、“走极端”吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160302_eu_rederendum_report" target="bbc-mirror">欧盟公投：英政府警告脱欧将令英国更弱</a>
-</h2>
-<p>英国政府一份分析报告称，如果英国脱离欧盟，英国将会“更弱势、更不安全、处境更糟糕”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
