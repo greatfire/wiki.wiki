@@ -93,7 +93,7 @@
 </h2>
 <p>《金融时报》聚焦王健林最近与西方媒体的接触，而《独立报》则关注中国经济下滑造成的劳资纠纷。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_domestic_abuse" target="bbc-mirror">中国反家暴法实施 受害者讲述痛苦经历</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_mh370_debris_possibility" target="bbc-mirror">马航MH370：新发现残骸“很可能”来自失联客机</a>
 </h2>
