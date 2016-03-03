@@ -45,7 +45,7 @@
 </h2>
 <p>BBC在北京的记者采访了曾忍受丈夫暴力对待十年的一名妇女，讲述寻求公义的困难。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_nkorea_china_bridge" target="bbc-mirror">对朝制裁生效前 BBC记者丹东见闻</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>罗马尼亚共产主义垮台20多年了，红色怀旧也许并不是人们留恋当时的政府和社会、而是生活方式？亦或只是重寻儿时记忆？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_cppcc" target="bbc-mirror">中国两会：年度全国政协会议在北京开幕</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_north_korea_missiles" target="bbc-mirror">联合国制裁案通过后　朝鲜发射疑似短程导弹</a>
 </h2>
 <p>联合国安理会通过“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚“短程飞行物”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_rio2016_refugee_team" target="bbc-mirror">里约2016：难民代表队将参加奥运会</a>
 </h2>
