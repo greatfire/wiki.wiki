@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03coffeecup/" target="nyt-mirror">“咖啡谋杀案”让印尼餐馆生意兴隆</a>
+</h2>
+<p>一名年轻女子在雅加达一家餐厅喝越南冰咖啡之后因氰化物中毒死亡。消息传开，餐厅名声大噪，每天顾客盈门。客人们纷纷要求坐在死者当时的座位，点她当时点的咖啡。                Kemal Jufri for The New York Times                雅加达奥利维亚餐厅顾客盈门。1月，一位名为瓦延·米尔娜·萨利赫因的女子在此处死于氰化物中毒。                                    Kemal Jufri for The New York Times                    雅加达印度尼西亚大商场，2015年，奥利维亚...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160303/c03swedishgirl/" target="nyt-mirror">追随男友参加圣战，瑞典问题少女脱险归国</a>
 </h2>
 <p>16岁的内瓦莱宁去年怀着身孕与向往圣战的男友前往伊拉克，并在当地产下婴儿。采访中，她称对ISIS一无所知。近年来，欧洲一直为恐怖主义在年轻人中的蔓延而困扰。                Office of The Chancellor Kurdistan Region Security Council, via Reuters                玛丽莲 ·内瓦莱宁的照片，拍摄时间不详。这种瑞典女孩最终加入伊拉克摩苏尔附近的武装分子，同时还要照顾新生儿，而她的男友战死在伊拉克战场。                瑞典马克市——在全球恐怖主义时代，这是一段离家出走的可怕经历。玛丽莲 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160302/c02repubs/" target="nyt-mirror">特朗普大胜对手，共和党上层担忧</a>
 </h2>
 <p>特朗普打破了传统的意识形态分野，从南方诸州到马萨诸塞，一路领先，在七个州获胜。他的激进言论和明显优势加剧了共和党的担心，担心他的胜利会是该党的历史性错误。                Kirsten Luce for The New York Times                周二，唐纳德·J·特朗普的支持者在他位于亚拉巴马州蒙哥马利的政党总部为他祈祷。左起：马克·詹宁斯、汤米·肖、查克·桑德斯和佩里·奥佩尔。                                    Stephen Crowley/The New York Times                  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160302/c02supertuesday/" target="nyt-mirror">美国大选“超级星期二”观战指南</a>
-</h2>
-<p>周二的投票中，特朗普将有机会巩固他已经十分可观的领先优势；黑人选民的支持将是克林顿取胜的关键；两人的竞争对手是否还有机会，也将在周二见分晓。                Kevin D. Liles for The New York Times                周二，选民在亚特兰大的一所教堂内等待投票。                                    Stephen Crowley/The New York Times                    周一，休斯顿，参议员泰德·克鲁兹的支持者在一项活动上。                       ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
