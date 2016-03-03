@@ -38,7 +38,7 @@
 </h2>
 <p>根据中国国家统计局最新数据，中国2015年煤炭用量继续减少，支持了中国煤炭消耗正在接近峰值的估计。经济放缓、产能过剩是促成这种变化的原因之一。                Kevin Frayer/Getty Images                山西，一名男子推着三轮车，身后是附近煤电厂滚滚生起的浓烟。                                    Gilles Sabrie for The New York Times                    山西一处已被关闭的露天煤矿。                     北京——中国发布的新统计数据表明...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160302/c02china/" target="nyt-mirror">薄熙来旧部吴文康二审维持无期判决</a>
 </h2>
