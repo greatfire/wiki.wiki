@@ -134,7 +134,7 @@
 </h2>
 <p>美国周二解密了新一批拉登生前文件，包括他的遗嘱、与手下和亲人的书信。在这些信中，拉登多次表达对被美国追杀的忧虑。他还提到自己的数千万美元，这笔钱下落不明。                Warrick Page for The New York Times                巴基斯坦的阿伯塔巴德，奥萨马·本·拉登于2011年5月被击毙时所在的院落。                华盛顿——美国无人机正对基地组织(al-Qaida)的高层造成重创，他的部下在杀死可疑的间谍，而奥萨马·本·拉登(Osama bin Laden)想知道：伊朗牙医是否在他妻子的牙里种植了跟踪装置？“芯片的长...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160302/c02fbi/" target="nyt-mirror">FBI闹乌龙，误锁加州枪击案犯的iPhone</a>
 </h2>
