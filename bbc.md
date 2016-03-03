@@ -27,7 +27,7 @@
 </h2>
 <p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_mh370_debris_possibility" target="bbc-mirror">马航MH370：新发现残骸“很可能”来自失联客机</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_new_zealand_flag_vote" target="bbc-mirror">新西兰是否换国旗 全国举行最后公投</a>
 </h2>
