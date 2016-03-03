@@ -69,7 +69,7 @@
 </h2>
 <p>印尼巴东西面的印度洋海域发生里氏7.8级地震后再出现多次余震，气象部门称余震已见减弱，呼吁民众冷静。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_mh370_debris_possibility" target="bbc-mirror">马航MH370：新发现残骸“很可能”来自失联客机</a>
 </h2>
