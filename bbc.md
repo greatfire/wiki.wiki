@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_domestic_abuse" target="bbc-mirror">中国反家暴法实施 受害者讲述痛苦经历</a>
+</h2>
+<p>BBC在北京的记者采访了曾忍受丈夫暴力对待十年的一名妇女，讲述寻求公义的困难。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_nkorea_china_bridge" target="bbc-mirror">对朝制裁生效前 BBC记者丹东见闻</a>
 </h2>
 <p>联合国安理会以加强制裁措施回应朝鲜的最新核试。朝鲜主要贸易伙伴中国也投赞成票。此前，BBC记者走访了中朝交界的辽宁丹东，一探究竟。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国人民政治协商会议第十二届全体委员会第四次会议在北京开幕，揭开未来两周中国重要的年度“两会”序幕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_shinzo_abe_un_n-korea_sanctions" target="bbc-mirror">日本高度评价联合国制裁朝鲜决议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_guangdong_spy" target="bbc-mirror">中国广东称“破获多起间谍案及网络勾结策反”</a>
 </h2>
 <p>中国媒体称，军事情报一直是境外间谍情报机关高度关注的领域，并说大量案件说明在军事领域的反情报反窃密斗争异常激烈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_indon_quake" target="bbc-mirror">印尼西海岸7.8级强震 海啸预警解除</a>
-</h2>
-<p>印度尼西亚西部海岸发生里氏7.8级地震，印尼解除了南苏门答腊、北苏门答腊和亚齐海啸警报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
