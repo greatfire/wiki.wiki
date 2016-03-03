@@ -33,7 +33,7 @@
 </h2>
 <p>相较于 2000 年第一次政党轮替，这一回，民进党要求处理国民党党产的动作更为积极，一旦国民党没有了党产，会是一个什么样的政党？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_economy_target" target="bbc-mirror">“中国政府或将降低2016年经济增长目标”</a>
 </h2>
