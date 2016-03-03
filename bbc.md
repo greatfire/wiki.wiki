@@ -51,7 +51,7 @@
 </h2>
 <p>新西兰将举行公投，以决定是否用新国旗取代旧国旗。 这项活动引起巨大争议，公众批评这项活动耗资巨大，而且对国旗方案表示不满。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_pentagon_hackers" target="bbc-mirror">美国防部邀请黑客攻击五角大楼网站</a>
 </h2>
