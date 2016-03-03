@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_us_elections_trump_romney" target="bbc-mirror">特朗普“惹众怒” 罗姆尼呼吁党拒绝他</a>
+</h2>
+<p>不过，特朗普也毫不示弱。他在社交媒体推特上说罗姆尼是“失败的候选人”，且他根本没资格给出建议。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_korea_sanction_rex" target="bbc-mirror">中国外交部：希望制裁朝鲜协议得到全面执行</a>
+</h2>
+<p>洪磊说：“我们希望决议得到全面和认真执行。同时，要尽量避免影响朝鲜民生和人道需求，这也是决议规定的重要内容”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_hong_kong_film_ten_years" target="bbc-mirror">香港电影《十年》制作者：“守护本土价值”</a>
 </h2>
 <p>“中共用‘分离主义’这些字眼标签‘本土’，其实每个地方都有本土意识，本土是一个好基本、好中性、好和平的字眼。” 获得比成本多12倍票房的香港电影《十年》其中一名导演伍嘉良说。</p>
@@ -45,13 +57,13 @@
 </h2>
 <p>据中国的钛媒体报道，蚂蚁金服已与财新传媒签订战略入股协议，并说，阿里的媒体版图再下一城。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_ant_financial_to_buy_caixin" target="bbc-mirror">马云蚂蚁金服入股财新传媒 扩大媒体布局</a>
 </h2>
 <p>据中国的钛媒体报道，蚂蚁金服已与财新传媒签订战略入股协议，并说，阿里的媒体版图再下一城。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160303_press_review" target="bbc-mirror">英媒：王健林——逃过聚光灯的中国首富</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>日本首相安倍晋三在周四表示，日本政府高度评价联合国安理会制裁朝鲜的决议，同时希望借机解决绑架问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_indonesia_earthquake" target="bbc-mirror">印尼巴东余震不断　当局呼吁群众冷静</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
 </h2>
 <p>美国军方宣布，印度、美国和日本今年将在菲律宾北部靠近南中国海的水域举行联合海军演习，预料此举将会进一步加剧同中国的紧张关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_new_zealand_flag_vote" target="bbc-mirror">新西兰是否换国旗 全国举行最后公投</a>
-</h2>
-<p>新西兰将举行公投，以决定是否用新国旗取代旧国旗。 这项活动引起巨大争议，公众批评这项活动耗资巨大，而且对国旗方案表示不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_pentagon_hackers" target="bbc-mirror">美国防部邀请黑客攻击五角大楼网站</a>
-</h2>
-<p>美国国防部卡特说，这种创新行动将强化国防，提升国家安全。官员说，预计将有数千名符合资格的“黑客”参与“入侵五角大楼”的活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
