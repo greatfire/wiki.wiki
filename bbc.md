@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>韩国反对党议员结束了长达192个小时的议会拉布活动。据信，此次拉布创下一项新的世界纪录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_south_china_sea_philippines_china" target="bbc-mirror">菲律宾：中国舰艇“已经撤离南沙五方礁”</a>
 </h2>
