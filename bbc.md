@@ -105,7 +105,7 @@
 </h2>
 <p>一名谋杀并斩首一女童的保姆说，她是“在阿拉的命令下”这样做的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160302_china_tighten_tvdrama" target="bbc-mirror">中国出台电视剧新规 收窄文艺创作内容</a>
 </h2>
