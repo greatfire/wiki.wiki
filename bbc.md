@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会通过多年来“最严厉”的制裁案后不久，韩国国防部表示，朝鲜向日本海发射了数枚短程导弹。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160302_us_india_japan_navy" target="bbc-mirror">美印日将在北菲律宾海举行联合海军演习</a>
 </h2>
