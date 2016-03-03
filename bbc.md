@@ -111,7 +111,7 @@
 </h2>
 <p>BBC在北京的记者采访了曾忍受丈夫暴力对待十年的一名妇女，讲述寻求公义的困难。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_nkorea_china_bridge" target="bbc-mirror">对朝制裁生效前 BBC记者丹东见闻</a>
 </h2>
