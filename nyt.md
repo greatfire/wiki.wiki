@@ -40,6 +40,24 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160303/t03fats/" target="nyt-mirror">不要对脂肪敬而远之，碳水化合物才是更可怕</a>
+</h2>
+<p>专家们惋惜，如果美国人和他们的医生早些重视区分碳水化合物是否健康的升糖指数，美国就不会有那么严重的肥胖问题及相关疾病。爱吃白米饭的中国人，从中能吸取怎样的教训？                Paul Rogers                                 哈佛大学公共卫生学院(Harvard T. H. Chan School of Public Health)的营养与流行病学教授胡丙长(Frank B. Hu)博士告诉我，“对饮食建议的过度简化导致了人们对所有脂肪都存在恐惧心理，在很大程度上造成了时下很多美国人面临的营养学困境。从20世纪70年代起，越来越多来自动物和...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160303/t03rest/" target="nyt-mirror">在纽约，遇见令人欲罢不能的小辣椒</a>
+</h2>
+<p>在纽约如果想吃正宗川菜，小辣椒是不二之选。尽管也受到美式中餐影响，但其精细的料理手法，辣味与多种风味的搭配，使它有别于其他以辣著称的川菜馆，令人欲罢不能。                Michael Nagle for The New York Times                猪肉末烧全鱼。                                    Michael Nagle for The New York Times                    小辣椒餐厅的老板吴成英（音译，左）和丈夫黄贵平（音译）。                            ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160303/t03hiddenjapan/" target="nyt-mirror">寻找日本不为人知的创意料理</a>
+</h2>
+<p>当最有创意的料理已不再属于那些高档餐饮会所，日本也正在悄然兴起一股来自本土的美食潮流。从东京到金泽，作者在这个酷爱美食的国度里品尝新生代创意厨师的烹饪魅力 。                Andy Haslam for The New York Times                金泽山下酒家的冷鰤刺身。                                    Andy Haslam for The New York Times                    代代木国立综合体育馆点缀在东京天际线之前。                                ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03india/" target="nyt-mirror">美国重提亚太海军联盟，制衡中国</a>
 </h2>
 <p>美国太平洋司令哈里斯提议重启一个日、澳、印、美四国海军战略联盟。分析认为，印度担心中国报复，可能不会加入。10年前这个联盟因中国反对而瓦解。                Saurabh Das/Associated Press                维沙卡帕特南附近的印度海军舰艇，摄于上个月。迄今为止，印度都没有表现出与美国开展联合巡逻的兴趣，即便是在反海盗这种比较中立的情况下。                新德里——周三，美国太平洋司令部司令、海军上将小哈里·B·哈里斯(Adm. Harry B. Harris Jr.)提议重启一个由日本、澳大利亚、印度和美国海军组成的非正式战略...</p>
@@ -122,29 +140,11 @@
 </h2>
 <p>由著名武术指导袁和平导演、Netflix投拍的《卧虎藏龙2》从情节到选角都与前作都没有太大关系。影片全程令人感到敷衍无趣，完全无法传达出李安前作的魅力和情感。                Rico Torres/Netflix                杨紫琼在《卧虎藏龙：青冥宝剑》中。                《卧虎藏龙》于2000年上映后，为人们带来了许多惊喜——李安，一个以擅长改编高雅文学作品的导演竟然可以拍出这样一部活力十足、兴奋刺激的武侠片，而且一部华语电影居然可以在美国成为票房大片。《卧虎藏龙：青冥宝剑》是《卧虎藏龙》的续集，基本上非常无趣，周五在Netflix上演。此...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160302/t02newrepublic/" target="nyt-mirror">老牌政论杂志《新共和》易主</a>
 </h2>
 <p>2012年，克里斯·休斯买下创刊于1914年的《新共和》后，风波不断，更出现了因为多名编辑辞职而导致杂志无法出版的窘况。投入2000多万美元之后，休斯决定出售。                Chad Batka for The New York Times                Facebook的创始人之一克里斯·休斯卖掉了《新共和》杂志。该杂志归他所有期间充满动荡，多名员工因抗议他更换主编的决定而辞职。                周五，《新共和》(The New Republic)的所有者克里斯·休斯(Chris Hughes)宣布，他已经把这本杂志卖给了温·麦科马克(Win ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160302/c02masks/" target="nyt-mirror">在印度，防雾霾口罩变成时尚配饰</a>
-</h2>
-<p>严重的空气污染使新德里的外国人和注重健康的当地人开始佩戴口罩。一些口罩还印上了漂亮的图案，并使用顶级设计师的面料，推动了接受口罩的文化。                Kuni Takahashi for The New York Times                奥里莉亚·德里弗送孩子们去位于新德里的学校上学。她表示，孩子们更愿意佩戴“有趣够酷”的口罩。                                    Kuni Takahashi for The New York Times                    待售的口罩。                  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160302/c02binladen/" target="nyt-mirror">本·拉登书信再曝光：怀疑妻子牙齿暗藏跟踪器</a>
-</h2>
-<p>美国周二解密了新一批拉登生前文件，包括他的遗嘱、与手下和亲人的书信。在这些信中，拉登多次表达对被美国追杀的忧虑。他还提到自己的数千万美元，这笔钱下落不明。                Warrick Page for The New York Times                巴基斯坦的阿伯塔巴德，奥萨马·本·拉登于2011年5月被击毙时所在的院落。                华盛顿——美国无人机正对基地组织(al-Qaida)的高层造成重创，他的部下在杀死可疑的间谍，而奥萨马·本·拉登(Osama bin Laden)想知道：伊朗牙医是否在他妻子的牙里种植了跟踪装置？“芯片的长...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160302/c02fbi/" target="nyt-mirror">FBI闹乌龙，误锁加州枪击案犯的iPhone</a>
-</h2>
-<p>加州枪击案之后不久，FBI探员重置了涉案者法鲁克的iCloud密码，反而导致他们无法进入他的手机。围绕该不该解锁这部iPhone，苹果和政府展开激烈对抗。                Shawn Thew/European Pressphoto Agency                FBI局长小詹姆斯·B·科米                华盛顿——联邦调查局(FBI)负责人本周二承认，在圣贝纳迪诺枪击案发生不久后，FBI下令重置了该案一名枪手在iCloud在线存储服务上的密码，结果贻误了从该枪手的iPhone中提取数据的机会。“在袭击事件发生24小时之内，犯了一个错误，”在政府企图...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
