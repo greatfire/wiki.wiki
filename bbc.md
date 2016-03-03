@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_uk_france_drone" target="bbc-mirror">英法投资20亿欧元继续研发无人战机</a>
+</h2>
+<p>法国政府发表声明说，法英两国签署一项协议，投资20亿欧元，研发下一代无人驾驶战机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_uk_nuclear_submarine" target="bbc-mirror">英将斥资6.42亿英镑研发新一代核潜艇</a>
+</h2>
+<p>英国国防大臣法伦说，加强核威慑将“为国家安全提供最终保障”。但是反对更新核潜艇的活动人士谴责这一举动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_eu_migrants" target="bbc-mirror">欧盟领导人：非法经济移民不要到欧洲来</a>
 </h2>
 <p>欧洲理事会主席图斯克对他所称的“所有潜在的非法经济移民”说，“不要到欧洲来，不要相信蛇头，不要拿你的生命和金钱冒险，你会一无所获。”</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_hongkong_ten_years_screening" target="bbc-mirror">视频：观众导演齐评香港《十年》</a>
+</h2>
+<p>香港独立电影《十年》谈论香港“不想见到的将来”引发各界热议“本土主义”，观众、导演、制片人各抒己见。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_cambodia_china_arrest" target="bbc-mirror">中柬联手破电信诈骗案38名中国人被捕</a>
 </h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>不过，特朗普也毫不示弱。他在社交媒体推特上说罗姆尼是“失败的候选人”，且他根本没资格给出建议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_korea_sanction_rex" target="bbc-mirror">中国外交部：希望制裁朝鲜协议得到全面执行</a>
 </h2>
@@ -113,27 +131,9 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_nkorea_china_bridge" target="bbc-mirror">对朝制裁生效前 BBC记者丹东见闻</a>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_nkorea_china_bridge" target="bbc-mirror">视频：对朝制裁生效前 BBC记者丹东见闻</a>
 </h2>
 <p>联合国安理会以加强制裁措施回应朝鲜的最新核试。朝鲜主要贸易伙伴中国也投赞成票。此前，BBC记者走访了中朝交界的辽宁丹东，一探究竟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160303_fooc_romanian" target="bbc-mirror">记者来鸿：“红色怀旧”催生大好商机</a>
-</h2>
-<p>罗马尼亚共产主义垮台20多年了，红色怀旧也许并不是人们留恋当时的政府和社会、而是生活方式？亦或只是重寻儿时记忆？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_cppcc" target="bbc-mirror">中国两会：年度全国政协会议在北京开幕</a>
-</h2>
-<p>中国人民政治协商会议第十二届全体委员会第四次会议在北京开幕，揭开未来两周中国重要的年度“两会”序幕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_shinzo_abe_un_n-korea_sanctions" target="bbc-mirror">日本高度评价联合国制裁朝鲜决议</a>
-</h2>
-<p>日本首相安倍晋三在周四表示，日本政府高度评价联合国安理会制裁朝鲜的决议，同时希望借机解决绑架问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
