@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_uk_bbc_simpson_xi_authoritarianism" target="bbc-mirror">BBC北京观察：习近平“左转” 回归毛时代？</a>
+</h2>
+<p>BBC世界事务编辑辛普森分析报道：习近平威权左倾的一系列举动引发各方忧虑……</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击报道两会</a>
 </h2>
 <p>中国人大政协两会开幕，BBC中文网记者江川在北京追踪报道最新消息，万勿错过。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国全国人大四次会议新闻发言人、中国前外交部副部长傅莹表示，中国今年的军费预算将保持增长，但是增长的幅度比前几年要低，在7%-8%之间。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hongkong_atv_closure" target="bbc-mirror">香港亚洲电视员工将被遣散或于今天停播</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_hongkong_ten_years_screening" target="bbc-mirror">视频：观众导演齐评香港《十年》</a>
 </h2>
 <p>香港独立电影《十年》谈论香港“不想见到的将来”引发各界热议“本土主义”，观众、导演、制片人各抒己见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_cambodia_china_arrest" target="bbc-mirror">中柬联手破电信诈骗案38名中国人被捕</a>
-</h2>
-<p>柬埔寨国家警察副总监斯纳里斯说，这38名犯罪嫌疑人涉嫌参与了针对中国公民的网络电话诈骗活动，受到中国警方的通缉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
