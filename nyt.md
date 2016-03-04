@@ -38,7 +38,7 @@
 </h2>
 <p>专家们惋惜，如果美国人和他们的医生早些重视区分碳水化合物是否健康的升糖指数，美国就不会有那么严重的肥胖问题及相关疾病。爱吃白米饭的中国人，从中能吸取怎样的教训？                Paul Rogers                                哈佛大学公共卫生学院(Harvard T. H. Chan School of Public Health)的营养与流行病学教授胡丙长(Frank B. Hu)博士告诉我，“对饮食建议的过度简化导致了人们对所有脂肪都存在恐惧心理，在很大程度上造成了时下很多美国人面临的营养学困境。从20世纪70年代起，越来越多来自动物和人...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160304/c04iht-edcartoon/" target="nyt-mirror">三K党的新面孔（漫画）</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>美国太平洋司令哈里斯提议重启一个日、澳、印、美四国海军战略联盟。分析认为，印度担心中国报复，可能不会加入。10年前这个联盟因中国反对而瓦解。                Saurabh Das/Associated Press                维沙卡帕特南附近的印度海军舰艇，摄于上个月。迄今为止，印度都没有表现出与美国开展联合巡逻的兴趣，即便是在反海盗这种比较中立的情况下。                新德里——周三，美国太平洋司令部司令、海军上将小哈里·B·哈里斯(Adm. Harry B. Harris Jr.)提议重启一个由日本、澳大利亚、印度和美国海军组成的非正式战略...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03nkorea/" target="nyt-mirror">联合国通过迄今为止最严厉的制裁朝鲜决议</a>
 </h2>
