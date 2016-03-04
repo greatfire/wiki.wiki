@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_japan_halts_okinawa_base_expansion" target="bbc-mirror">日本同意停止美军普天间基地搬迁行动</a>
+</h2>
+<p>日本首相安倍晋三同意停止美军在冲绳的普天间基地搬迁建设行动。 但是当地官员和民众想要该基地完全撤走。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
 </h2>
 <p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国全国人大四次会议新闻发言人、中国前外交部副部长傅莹表示，中国今年的军费预算将保持增长，但是增长的幅度比前几年要低，在7%-8%之间。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hongkong_atv_closure" target="bbc-mirror">香港亚洲电视员工将被遣散或于今天停播</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_uk_nuclear_submarine" target="bbc-mirror">英将斥资6.42亿英镑研发新一代核潜艇</a>
 </h2>
 <p>英国国防大臣法伦说，加强核威慑将“为国家安全提供最终保障”。但是反对更新核潜艇的活动人士谴责这一举动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_eu_migrants" target="bbc-mirror">欧盟领导人：非法经济移民不要到欧洲来</a>
-</h2>
-<p>欧洲理事会主席图斯克对他所称的“所有潜在的非法经济移民”说，“不要到欧洲来，不要相信蛇头，不要拿你的生命和金钱冒险，你会一无所获。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
