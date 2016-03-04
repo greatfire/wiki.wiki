@@ -87,7 +87,7 @@
 </h2>
 <p>BBC世界事务编辑辛普森分析报道：习近平威权左倾的一系列举动引发各方忧虑……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击报道两会</a>
 </h2>
