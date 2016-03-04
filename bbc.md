@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_simpson_murder_knife" target="bbc-mirror">辛普森杀妻案新进展 警方检验疑似凶刀</a>
+</h2>
+<p>美国洛杉矶警方表示，他们正在调查并检验1把据称在曾属于前职业美式足球明星辛普森豪宅中找到的刀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_murdoch_hall_marriage" target="bbc-mirror">传媒大亨默多克和名模霍尔在伦敦结婚</a>
 </h2>
 <p>84岁的传媒大亨默多克在伦敦与59岁的演员兼模特儿霍尔小姐在伦敦结婚。默多克在推特上发帖说，他是“世界上最幸运和快乐的男人”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_eu_nkorea_sanctions" target="bbc-mirror">欧盟加大对朝鲜制裁 涉16人及12家公司</a>
+</h2>
+<p>欧盟总部发表声明说，在安理会决议对朝鲜制裁的名单上，欧盟额外增加了16个人和12家公司。但是欧盟没有披露这些个人和实体的名字。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_japan_china_defence" target="bbc-mirror">日本智库发报告分析中国军事最新动向</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>日本首相安倍晋三同意停止美军在冲绳的普天间基地搬迁建设行动。 但是当地官员和民众想要该基地完全撤走。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_simpson_xi_jinping" target="bbc-mirror">视频：BBC资深编辑辛普森分析习近平</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>周五（3月4日）英媒关注中国两会内容主要有：习近平试图全面改写权力布局，中国经改步履维艰，以及中国军费增速放缓等等。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>BBC世界事务编辑辛普森分析报道：习近平威权左倾的一系列举动引发各方忧虑……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击报道两会</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_two_sessions_defence_budget" target="bbc-mirror">“两会”看点：中国军费预算将增长7%-8%</a>
 </h2>
 <p>中国全国人大四次会议新闻发言人、中国前外交部副部长傅莹表示，中国今年的军费预算将保持增长，但是增长的幅度比前几年要低，在7%-8%之间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hongkong_atv_closure" target="bbc-mirror">香港亚洲电视员工将被遣散或于今天停播</a>
-</h2>
-<p>香港亚洲电视的临时清盘人德勤周四宣布即将遣散员工，预计周五将会停播。不过，管理层周五中午召开记者会，指已准备一千万元，广播将会持续到四月一日。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_beijing_lianghui_npc_new_law" target="bbc-mirror">中国两会：人大副秘书长指违法律师要受惩处</a>
-</h2>
-<p>中国全国人大四次会议的副秘书长、前外交官傅莹对“维权律师”的说法表示质疑，并指司法部门会依法处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
