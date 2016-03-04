@@ -245,7 +245,7 @@ rechts
 <i> [</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Ig?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美核动力航母战斗群进入南海</a>
 </h2>
@@ -565,7 +565,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I73O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年中国军费预算增幅降低</a>
 </h2>
