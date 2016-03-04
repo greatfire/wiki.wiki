@@ -44,7 +44,7 @@
 </h2>
 <p>美国大选“超级星期二”之前，特朗普接受了极端白人至上主义组织三K党的支持。就连共和党上层也开始害怕特朗普获得竞选提名。                                                相关文章:“超级星期二”之后，谁来阻止特朗普？特朗普大胜对手，共和党上层担忧纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160304/c04chinamilitary/" target="nyt-mirror">中国军费预算增幅降低，强调对南海态度不软化</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>16岁的内瓦莱宁去年怀着身孕与向往圣战的男友前往伊拉克，并在当地产下婴儿。采访中，她称对ISIS一无所知。近年来，欧洲一直为恐怖主义在年轻人中的蔓延而困扰。                Office of The Chancellor Kurdistan Region Security Council, via Reuters                玛丽莲 ·内瓦莱宁的照片，拍摄时间不详。这种瑞典女孩最终加入伊拉克摩苏尔附近的武装分子，同时还要照顾新生儿，而她的男友战死在伊拉克战场。                瑞典马克市——在全球恐怖主义时代，这是一段离家出走的可怕经历。玛丽莲 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160303/c03campaign/" target="nyt-mirror">“超级星期二”之后，谁来阻止特朗普？</a>
 </h2>
