@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7Ig?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美核动力航母战斗群进入南海</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《华盛顿邮报》援引美国太平洋舰队发言人道斯（Clay Doss）报道，美军第七舰队所属"斯坦尼斯号"航空母舰（USS John C. Stennis）本周二（3月1日）驶入南海海域。跟随该航母巡航的还有巡洋舰"莫比尔湾号"（USS Mobile Bay）、驱逐舰"斯托克代尔号"（USS Stockdale）和"钟云号"（USS Chung-Hoon）。</p>
+<p>
+斯坦尼斯号于1月15日从美国华盛顿州的母港出发，并于2月4日进入西太平洋海域。发言人道斯表示，该航母执行的是例行巡航任务，美国海军舰机在整个西太平洋，包括南海都有例行巡航。2015年，太平洋舰队的舰只在南海海域航行的总天数达到700天。</p>
+<p>
+去年10月以来，美国海军在南海进行了两次宣示"自由航行"的巡航，派遣驱逐舰进入中国修建的人工岛礁外12海里海域，被中国方面指责为挑衅。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19094306/19055289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19055289_404,00.jpg" alt="Paracel-Inseln Woody Island Satellitenbilder Chinesische Boden-Luft-Raketen" title="永兴岛卫星图"></a>
+<p>永兴岛卫星图</p>
+</div> <p>
+今年2月，中国在南海争议岛屿永兴岛上部署了两部红旗-9防空导弹系统。此后美情报部门又发现中国在永兴岛部署战斗机。美国太平洋舰队司令哈里斯（Harry Harris）对此表示，中国"明确地在南中国海实施军事化"。</p>
+<p>
+<b>"进出南海最多的是美国舰机"</b></p>
+<p>
+周五（3月4日）在中国全国人大四次会议新闻发布会上，会议新闻发言人傅莹在答记者问时表示，在南海区域活动最多的是美国军队。</p>
+<p>
+傅莹在回答美国哥伦比亚广播公司（CBS）记者有关中国在南海岛礁进行军事部署的提问时说；"要说军事化的话，如果仔细看一看，在南海进进出出的先进的飞机、军舰，最多的是不是还是美国的？"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19094306/19038086" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19038086_404,00.jpg" alt="Fu Ying Vize Außenministerin China" title="中国人大发言人傅莹"></a>
+<p>中国人大发言人傅莹</p>
+</div> <p>
+傅莹表示美国派军舰接近南沙岛礁的行动是"炫耀武力"，让人对美国称"对南沙争议不持立场"的态度产生怀疑。她还说，美国媒体指责中国威胁地区和平、影响航行自由，"把这么一个大帽子扣在中国人头上，这种做法容易误导形势。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7Ou?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西前总统涉嫌腐败 住所被警方搜查</a>
 </h2>
 <p>
@@ -32,7 +72,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Ly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“娱乐至死”也不行？</a>
 </h2>
@@ -135,6 +175,40 @@
 	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7IQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS前德国籍成员获刑4.5年</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）杜塞尔多夫高等邦法院周五判决一名曾参与恐怖组织"伊斯兰国"（IS）的德国人4年6个月有期徒刑。25岁来自北威州丁斯拉肯市（Dinslaken）的Nils D.被指在2013年10月至2014年11月在叙利亚效力于IS的特殊部队，其任务包括以武力抓捕叛逃者。</p>
+<p>
+联邦检察院表示，Nils D.在庭审期间详细交待了有关IS的细节，并向调查人员提供了许多宝贵线索。但首席法官曾质疑D.是否完全退出IS。据报道，来自新教家庭的Nils D.在2013年加入丁斯拉肯的萨拉菲派组织"洛贝格旅"（Lohberger Brigade）。</p>
+<p>
+2015年1月10日，从叙利亚返回德国的Nils D.在丁斯拉肯被捕。作为IS的"秘密警察"，D.曾参与恐吓、逮捕平民以及看守监狱。媒体报道称，他在叙利亚时曾接受使用武器以及组装爆裂物的训练。</p>
+<p>
+<b>IS</b><b>监狱的狱卒</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19094290/19093828" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093828_404,00.jpg" alt="Deutschland Prozess IS-Terrorist Nils D. in Düsseldorf" title="针对Nils D.的庭审周五在杜塞尔多夫高等邦法院开庭"></a>
+<p>针对Nils D.的庭审周五在杜塞尔多夫高等邦法院开庭</p>
+</div>
+<p>联邦检察院的起诉内容指出，Nils D.在IS组织中曾负责监狱的看守工作。检察官比特尔（Carola Bitter）表示："被告清楚知道，囚犯将遭受酷刑甚至死亡。他知晓酷刑室里的状况。他曾经负责处理一名据信被虐待致死的囚犯，将尸体从冷冻库中取出，并将其埋至垃圾堆的一个洞穴中。"比特尔称，Nils D.在叙利亚期间身上配备了手枪、自动步枪以及炸弹腰带以起到威慑作用。</p>
+<p>
+Nils D.过去多次因为轻度过失而留下前科，曾因入室抢劫及偷窃而入狱6个月。此前他因贩卖毒品被处以6个月缓刑的青少年处罚。综合中学毕业后，他中断了职业培训，并于2011年改信伊斯兰教。2013年夏天出狱后，D.首先为叙利亚的战争受害者募款。接着他在丁斯拉肯的洛贝格区加入一个萨拉菲派组织，同年10月前往叙利亚。</p>
+<p>
+Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他表示在IS的特殊部队中目睹过酷刑以及处决，但自称并未参与其中。然而，调查人员在他的手机中发现一张照片，显示他将武器抵在囚犯的头上。</p>
+<p>
+据联邦刑事调查局（BKA）公布的数据，超过800名德国人在圣战组织的号召下前往叙利亚战区，其中约三分之一返回了德国。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I7IQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS前德国籍成员获刑4年半</a>
 </h2>
 <p>
 <p>
@@ -843,85 +917,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5rQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国通过制裁隔日 朝鲜发射短程导弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）联合国大会周三
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A%E9%80%9A%E8%BF%87%E5%8A%A0%E5%BC%BA%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E5%86%B3%E8%AE%AE/a-19088169">一致通过收紧对朝鲜的制裁措施</a>。韩国表示，在决议通过的数小时后，朝鲜向东海发射了数枚短程导弹。</p>
-<p>
-联合国周三通过的新制裁措施旨在遏止朝鲜继续其弹道导弹及和项目。今年年初，朝鲜先后进行核爆试验以及发射远程火箭。法新社指出，在面对国际社会对其核项目或人权状况的施压时，展现武力已经成为朝鲜的惯用回应方式。</p>
-<p>
-韩国国防部发言人文尚君表示，导弹是在周四清晨由朝鲜东岸的江原道元山市向东</p>
-<p>
-发射。他指出，有关当局正在核实朝鲜所发射的武器弹药种类。一名不愿具名的韩国军方参谋长联席会议官员则透露，朝鲜发射的6枚火箭或导弹在飞行约100至150公里后落入海中。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19088772/19088010" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19088010_404,00.jpg" alt="UN Sicherheitsrat Nordkorea New York USA " title="联合国3月2日通过加强对朝鲜制裁力度的制裁决议"></a>
-<p>联合国3月2日通过加强对朝鲜制裁力度的制裁决议</p>
-</div> 
-<p>
-朝鲜周四发射导弹的行径被视为是对联合国制裁的"轻度"回应。韩国朝鲜研究大学教授杨武仁认为，在五月召开劳动党第七次代表大会前，朝鲜不太可能会做出更大规模的挑衅。</p>
-<p>
-美国国务院表示已经看到朝鲜发射导弹的相关报告，目前正在密切关注情况。</p>
-<p>
-<b>中国：新决议将成"铺路石"</b></p>
-<p>
-平壤今年一月进行了第四次核试验，并声称成功进行"氢弹爆炸"试验。二月初，朝鲜利用运载火箭进行卫星发射。联合国认为，朝鲜的实际目的是测试该国的远程导弹技术。</p>
-<p>
-美国联合国大使鲍威尔指出，新制裁决议是联合国安理会20多年来对朝鲜实施的最严厉制裁。该决议的内容之前得到了中国的认可。中国被国际社会视为朝鲜最重要的盟国。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19088772/18236137" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18236137_404,00.jpg" alt="Liu Jieyi, chinesischer UN-Botschafter" title="中国常驻联合国代表刘结一"></a>
-<p>中国常驻联合国代表刘结一</p>
-</div>
-<p>在联合国安理会周三召开会议通过制裁朝鲜决议后，中国外交部发表了中国常驻联合国代表刘结一的表态指出，中方反对朝鲜违反安理会有关决议，进行核试验和使用弹道导弹技术发射卫星。"中方一贯坚持实现半岛无核化，坚持维护半岛和平稳定，坚持通过对话协商解决问题。安理会通过的第２２７０号决议体现了上述'三个坚持'原则，反映了中方关于朝鲜半岛核问题的立场和主张，中方对决议投了赞成票。"</p>
-<p>
-刘结一表示，制裁不是目的，安理会决议也不能从根本上解决朝鲜半岛核问题，此次决议重申了通过对话协商解决朝核问题、支持恢复六方会谈和9.19共同声明的承诺，应成为政治解决半岛核问题的新起点和"铺路石"</p>
-<p>
-新的制裁措施包括责令各国检查所有来往于朝鲜的货物运输；禁止向朝鲜出售或运输任何小型或轻型武器；禁止朝鲜输出煤、铁、金、钛及稀土；驱逐参与"违法活动"的朝鲜外交人员等。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5m2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">绿党议员因“白粉门”辞去党内职务</a>
-</h2>
-<p>
-<p>
-（德国之声中文网） 据德国柏林警方提供的信息，周二晚间（3月1日）在柏林舍讷贝格区进行随机车辆检查时，对绿党联邦议员福尔克·贝克（Volker Beck）进行了检查并发现0.6克疑似毒品的"白色粉状"物品。德国《图片报》报道说，警察所说的这一"白色粉状"物品是冰毒。</p>
-<p>
-现年55岁的福尔克·贝克周三在其网页上宣布，辞掉截至目前所担任的绿党内政和宗教事务发言人的职务，同时辞去绿党议会党团德国-以色列关系小组主席一职。福尔克在网页同时表示："对于针对我个人的指责，我的律师会在适当时候向监察机关做出声明，我不会公开对此发表意见。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19088438/18741022" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18741022_404,00.jpg" alt="Deutschland Bundesrat Homo-Ehe Kundgebung für eine Ehe für alle" title="贝克参加要求同性婚姻合法化的游行"></a>
-<p>贝克参加要求同性婚姻合法化的游行</p>
-</div> <p>
-柏林警方还提供信息说，在对贝克进行搜查时以及之后在警局进行问讯的过程中，贝克都"非常配合"。</p>
-<p>
-贝克1985年加入德国绿党，1994年成为联邦议员，2013年担任绿党联邦内政事务发言人。贝克是公开宣布自己是同性恋的德国政客之一，并多年来积极为同性恋和少数群体争取权益。他同时在党内担任德国-以色列关系小组负责人，是参与促进德以关系的积极人士。</p>
-<p>
-德国绿党联邦议会党议党团主席哈瑟尔曼周三表示，该党尊重贝克的辞职决定，但不过多对警方的调查发表意见。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
