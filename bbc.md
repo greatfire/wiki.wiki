@@ -21,7 +21,7 @@
 </h2>
 <p>香港亚洲电视的临时清盘人德勤周四宣布即将遣散员工，预计周五将会停播。不过，管理层周五中午召开记者会，指已准备一千万元，广播将会持续到四月一日。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_beijing_lianghui_npc_new_law" target="bbc-mirror">中国两会：人大副秘书长指违法律师要受惩处</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>欧洲理事会主席图斯克对他所称的“所有潜在的非法经济移民”说，“不要到欧洲来，不要相信蛇头，不要拿你的生命和金钱冒险，你会一无所获。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_hongkong_ten_years_screening" target="bbc-mirror">视频：观众导演齐评香港《十年》</a>
 </h2>
