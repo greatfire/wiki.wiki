@@ -27,7 +27,7 @@
 </h2>
 <p>英国国防大臣法伦说，加强核威慑将“为国家安全提供最终保障”。但是反对更新核潜艇的活动人士谴责这一举动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_eu_migrants" target="bbc-mirror">欧盟领导人：非法经济移民不要到欧洲来</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>相较于 2000 年第一次政党轮替，这一回，民进党要求处理国民党党产的动作更为积极，一旦国民党没有了党产，会是一个什么样的政党？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_china_economy_target" target="bbc-mirror">“中国政府或将降低2016年经济增长目标”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>新华社的这篇社评整体基调为批评态度。它还说穆迪的做法只会透支其公信力、影响力，令其有关指标前瞻世界经济的权威性大打折扣。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_us_elections_trump_romney" target="bbc-mirror">特朗普“惹众怒” 罗姆尼呼吁党拒绝他</a>
 </h2>
