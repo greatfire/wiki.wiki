@@ -44,13 +44,19 @@
 </h2>
 <p>美国大选“超级星期二”之前，特朗普接受了极端白人至上主义组织三K党的支持。就连共和党上层也开始害怕特朗普获得竞选提名。                                                相关文章:“超级星期二”之后，谁来阻止特朗普？特朗普大胜对手，共和党上层担忧纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160304/c04chinaecon/" target="nyt-mirror">习近平供给侧改革，一个里根式的口号</a>
 </h2>
 <p>习近平的“供给侧改革”，主要意味着关停产能过剩的矿山和钢铁厂。但中国领导人有没有决心冒数百万工人下岗的风险，推动空谈已久的改革，目前不得而知。                Damir Sagolj/Reuters                北京上月的一场招聘会上，招聘者和求职者交谈。过去十年中，中国经济高速增长，在这种环境下长大的一代人现今步入成年阶段。随着找工作难度的加大，他们面临着物质上的不确定性。                                    Kevin Frayer/Getty Images                    山西，一名女子从煤电厂的窗...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160304/c04cinema/" target="nyt-mirror">万达在美国打造最大连锁电影院线</a>
+</h2>
+<p>万达旗下的AMC娱乐将以7亿多美元的现金收购卡麦克影院。并购之后形成的院线将有超过600家影院，规模超过目前的全美龙头帝王娱乐。                David Goldman/Associated Press                亚特兰大的一家卡米克影院。该公司将被由中国大连万达集团控股的AMC娱乐有限公司(AMC Entertainment Holdings)收购。                AMC娱乐(AMC Entertainment)周四表示，该公司将在一次重大的影院控股公司合并中，以7亿3700万美元现金收购卡麦克影院(Carmike Cinemas)，形成...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03plane/" target="nyt-mirror">莫桑比克海岸发现疑似MH370飞机残骸</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>2月20日《南方都市报》深圳版头版的两则标题被认为组成了微妙的藏头诗：“媒体姓党，魂归大海”。传言称相关编辑已被处分。藏头诗是中国反抗政治压迫的一项传统。                How Hwee Young/European Pressphoto Agency                《南方都市报》所属的南方报业传媒集团北京办公室外，市民骑自行车经过一家报刊亭。                                                                                                               ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160303/cc03up-marriage/" target="nyt-mirror">美国人结婚也讲“门当户对”了（英文）</a>
-</h2>
-<p>研究发现，随着女性受教育程度和经济地位的提高，婚姻的本质正在发生改变，人们更倾向于寻找和自己背景相当、收入相当的志同道合的伴侣。（中文网欢迎读者试译本文。）                Jason Henry for The New York Times                阿莱娜和马特·泰勒在位于加州奥克兰的家中。阿莱娜比丈夫多赚40%，但泰勒说“这并不是问题”。                摘要：从前唐·德雷柏们喜欢娶年轻漂亮的女秘书，而现在他们则会选择女强人，没错，可能赚的比他们还多。美国的新研究发现，随着女性受教育程度和经济地位的提高，婚姻的本质正在发生改变，男人们不再满...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
