@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hongkong_atv_closure" target="bbc-mirror">香港亚洲电视员工将被遣散或于今天停播</a>
+</h2>
+<p>香港亚洲电视的临时清盘人德勤周四宣布即将遣散员工，预计周五将会停播。不过，管理层周五中午召开记者会，指已准备一千万元，广播将会持续到四月一日。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_beijing_lianghui_npc_new_law" target="bbc-mirror">中国两会：人大副秘书长指违法律师要受惩处</a>
 </h2>
 <p>中国全国人大四次会议的副秘书长、前外交官傅莹对“维权律师”的说法表示质疑，并指司法部门会依法处理。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_north_korea_leader_unclear_readiness" target="bbc-mirror">金正恩：朝鲜将随时准备使用核武器</a>
 </h2>
 <p>朝鲜官方媒体说，朝鲜最高领导人金正恩表示，要随时准备好发射已部署的核弹头。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_two_sessions_npc_press_conference" target="bbc-mirror">中国前副外长傅莹：“南海进出最多的是美军”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_eu_referendum" target="bbc-mirror">英国脱欧公投：法国部长英法边境评论惹争议</a>
 </h2>
 <p>法国一位部长因说若英国离开欧盟，法国将取消加莱德英法边界而引发了争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_ant_financial_to_buy_caixin" target="bbc-mirror">马云蚂蚁金服或入股财新传媒 扩大媒体布局</a>
-</h2>
-<p>据中国的钛媒体报道，蚂蚁金服已与财新传媒签订战略入股协议，并说，阿里的媒体版图再下一城。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
