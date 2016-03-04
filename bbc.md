@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hk_bookstore_staff_returns" target="bbc-mirror">香港铜锣湾书店总经理吕波“已从大陆返港”</a>
+</h2>
+<p>香港警务处警察公共关系科周五（3月4日）发布消息说，他们已于当天与从大陆返港的铜锣湾书店创办者之一吕波会面。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_eu_iain_duncan_smith" target="bbc-mirror">英国欧盟公投：内阁大臣攻击留欧“过激”行为</a>
+</h2>
+<p>英国就业与养老金事务大臣伊恩·邓肯·史密斯警告，留在欧盟运动的“激烈”行为或在6月份公投之后对政府损害。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击报道两会</a>
 </h2>
 <p>中国人大政协两会开幕，BBC中文网记者江川在北京追踪报道最新消息，万勿错过。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国大连万达集团集团旗下的AMC娱乐公司以11亿美元收购美国卡麦克连锁影院（Carmike），组成美国最大院线。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_two_sessions_defence_budget" target="bbc-mirror">“两会”看点：中国军费预算将增长7%-8%</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160303_ana_china_media_nandu" target="bbc-mirror">透视：《南都》“导向事件”显示监管新动向</a>
 </h2>
 <p>《南方都市报》深圳地方版封面不久前出现排版错误被指“严重导向事故”，体现中国媒体目前所处的变动中的状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_xinhua_rex_on_moody" target="bbc-mirror">新华撰文批穆迪下调中国评级：“损自身信誉”</a>
-</h2>
-<p>新华社的这篇社评整体基调为批评态度。它还说穆迪的做法只会透支其公信力、影响力，令其有关指标前瞻世界经济的权威性大打折扣。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_us_elections_trump_romney" target="bbc-mirror">特朗普“惹众怒” 罗姆尼呼吁党拒绝他</a>
-</h2>
-<p>不过，特朗普也毫不示弱。他在社交媒体推特上说罗姆尼是“失败的候选人”，且他根本没资格给出建议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
