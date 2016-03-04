@@ -75,7 +75,7 @@
 </h2>
 <p>英国就业与养老金事务大臣伊恩·邓肯·史密斯警告，留在欧盟运动的“激烈”行为或在6月份公投之后对政府损害。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_uk_bbc_simpson_xi_authoritarianism" target="bbc-mirror">BBC北京观察：习近平“左转” 回归毛时代？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在中国，关系就是生产力。在法国，关系也是润滑剂。派驻巴黎20年，记者总算有机会利用工作之便、为孩子走了一次后门！</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_republican_debate_attack" target="bbc-mirror">美国大选：共和党候选人群起“围攻”特朗普</a>
 </h2>
