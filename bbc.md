@@ -93,7 +93,7 @@
 </h2>
 <p>中国前外交部副部长傅莹在中国全国人大四次会议的新闻发布会上向记者表示，美国称中国在南海进行“军事化”活动的说法“有点霸权”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_south_china_sea_us_carrier_group" target="bbc-mirror">美媒：美核动力航母战斗群驶入南海</a>
 </h2>
