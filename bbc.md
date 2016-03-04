@@ -57,7 +57,7 @@
 </h2>
 <p>中国大连万达集团集团旗下的AMC娱乐公司以11亿美元收购美国卡麦克连锁影院（Carmike），组成美国最大院线。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_two_sessions_defence_budget" target="bbc-mirror">“两会”看点：中国军费预算将增长7%-8%</a>
 </h2>
