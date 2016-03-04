@@ -81,7 +81,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Rq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军费预算增幅降低 减少扩张性信号？</a>
 </h2>
@@ -124,7 +124,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Rs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：共产党人与经济危机</a>
 </h2>
