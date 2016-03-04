@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160304/c04chinaxi/" target="nyt-mirror">习近平的眼泪为谁而流</a>
+</h2>
+<p>中国官媒回顾了习近平自60年代以来四次流泪的情景，分别是为亲人、为朋友、为老百姓和为一个模范干部而流泪。党的宣传机器不忘刻画习近平人性的一面。                Pool photo by Hoang Dinh Nam                中国官方新闻媒体试图将刻画人性化的习近平。一些人称习近平为“习大大”。“大大”的意思是爸爸或伯父。                香港——即使你是世界上人口最多的国家的领袖，哭泣流泪也没有关系。这是几家中共媒体和国有媒体本周三在网上发布的一篇报道里传达的消息。该报道讲述了国家主席习近平几次落泪的情形。这篇文章并没有把习近平描述成一个爱哭...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160304/c04cinema/" target="nyt-mirror">万达在美国打造最大连锁电影院线</a>
 </h2>
 <p>万达旗下的AMC娱乐将以7亿多美元的现金收购卡麦克影院。并购之后形成的院线将有超过600家影院，规模超过目前的全美龙头帝王娱乐。                David Goldman/Associated Press                亚特兰大的一家卡米克影院。该公司将被由中国大连万达集团控股的AMC娱乐有限公司(AMC Entertainment Holdings)收购。                AMC娱乐(AMC Entertainment)周四表示，该公司将在一次重大的影院控股公司合并中，以7亿3700万美元现金收购卡麦克影院(Carmike Cinemas)，形成...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160303/c03chinapaper/" target="nyt-mirror">《南方都市报》头版疑现“藏头诗”引发风波</a>
-</h2>
-<p>2月20日《南方都市报》深圳版头版的两则标题被认为组成了微妙的藏头诗：“媒体姓党，魂归大海”。传言称相关编辑已被处分。藏头诗是中国反抗政治压迫的一项传统。                How Hwee Young/European Pressphoto Agency                《南方都市报》所属的南方报业传媒集团北京办公室外，市民骑自行车经过一家报刊亭。                                                                                                               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160303/c03chinapaper/" target="nyt-mirror">《南方都市报头版》疑现“藏头诗”引发风波</a>
 </h2>
 <p>2月20日《南方都市报》深圳版头版的两则标题被认为组成了微妙的藏头诗：“媒体姓党，魂归大海”。传言称相关编辑已被处分。藏头诗是中国反抗政治压迫的一项传统。                How Hwee Young/European Pressphoto Agency                《南方都市报》所属的南方报业传媒集团北京办公室外，市民骑自行车经过一家报刊亭。                                                                                                               ...</p>
 <p>
