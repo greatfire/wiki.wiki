@@ -32,13 +32,13 @@
 </h2>
 <p>西藏流亡团体称，一名18岁的喇嘛周一在四川呼吁西藏独立，自焚而死。同一天，一名藏人学生在印度自焚获救。上月是藏历新年，是容易引起中国当局警觉的时间点。                Ashwini Bhatia/Associated Press                周三，印度达兰萨拉的流亡藏人举行游行，声援两名据称为抗议汉人统治而自焚的藏人。                北京——藏人倡导团体称，一名年轻的藏人僧侣为抗议汉人的统治，本周在四川自焚身亡。这是自去年8月以来，外界所知的中国藏区首起自焚事件。总部设在伦敦的团体自由西藏(Free Tibet)称，18岁的格桑旺堆（Kalsa...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160303/t03fats/" target="nyt-mirror">不要对脂肪敬而远之，碳水化合物才更可怕</a>
 </h2>
 <p>专家们惋惜，如果美国人和他们的医生早些重视区分碳水化合物是否健康的升糖指数，美国就不会有那么严重的肥胖问题及相关疾病。爱吃白米饭的中国人，从中能吸取怎样的教训？                Paul Rogers                                哈佛大学公共卫生学院(Harvard T. H. Chan School of Public Health)的营养与流行病学教授胡丙长(Frank B. Hu)博士告诉我，“对饮食建议的过度简化导致了人们对所有脂肪都存在恐惧心理，在很大程度上造成了时下很多美国人面临的营养学困境。从20世纪70年代起，越来越多来自动物和人...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160304/c04iht-edcartoon/" target="nyt-mirror">三K党的新面孔（漫画）</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>习近平的“供给侧改革”，主要意味着关停产能过剩的矿山和钢铁厂。但中国领导人有没有决心冒数百万工人下岗的风险，推动空谈已久的改革，目前不得而知。                Damir Sagolj/Reuters                北京上月的一场招聘会上，招聘者和求职者交谈。过去十年中，中国经济高速增长，在这种环境下长大的一代人现今步入成年阶段。随着找工作难度的加大，他们面临着物质上的不确定性。                                    Kevin Frayer/Getty Images                    山西，一名女子从煤电厂的窗...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03plane/" target="nyt-mirror">莫桑比克海岸发现疑似MH370飞机残骸</a>
 </h2>
