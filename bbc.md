@@ -105,7 +105,7 @@
 </h2>
 <p>法国一位部长因说若英国离开欧盟，法国将取消加莱德英法边界而引发了争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_ant_financial_to_buy_caixin" target="bbc-mirror">马云蚂蚁金服或入股财新传媒 扩大媒体布局</a>
 </h2>
