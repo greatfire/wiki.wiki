@@ -93,7 +93,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7T9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普声势大涨 共和党内急跳脚</a>
 </h2>
@@ -603,7 +603,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I738?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜称时刻准备发射核武器</a>
 </h2>
@@ -635,7 +635,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I6ak?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">市长代替市场 经济又怎会好</a>
 </h2>
