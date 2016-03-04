@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160304_fooc_france_piston_help" target="bbc-mirror">记者来鸿：人在法国“有后门”一样重要</a>
+</h2>
+<p>在中国，关系就是生产力。在法国，关系也是润滑剂。派驻巴黎20年，记者总算有机会利用工作之便、为孩子走了一次后门！</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_republican_debate_attack" target="bbc-mirror">美国大选：共和党候选人群起“围攻”特朗普</a>
 </h2>
 <p>美国总统大选候选人特朗普在共和党候选人辩论遭围攻。一天前，共和党的大老呼吁选民不要支持特朗普。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_us_elections_trump_romney" target="bbc-mirror">特朗普“惹众怒” 罗姆尼呼吁党拒绝他</a>
 </h2>
 <p>不过，特朗普也毫不示弱。他在社交媒体推特上说罗姆尼是“失败的候选人”，且他根本没资格给出建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_korea_sanction_rex" target="bbc-mirror">中国外交部：希望制裁朝鲜协议得到全面执行</a>
-</h2>
-<p>洪磊说：“我们希望决议得到全面和认真执行。同时，要尽量避免影响朝鲜民生和人道需求，这也是决议规定的重要内容”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
