@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7Ly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“娱乐至死”也不行？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）举凡古今中外，你能想到的所有经典名著，恐怕都不符合中国出台的电视剧新规。习近平在演讲中开列的书单就不能过关：托尔斯泰的《安娜•卡列尼娜》、福楼拜的《包法利夫人》讲的都是婚外情，陀思妥耶夫斯基的《罪与罚》同情杀人犯，雨果的《悲惨世界》夸大社会阴暗面而且赞美小偷，马克吐温的《汤姆索亚历险记》教坏青少年……中国的就更不用说了，《西游记》、《聊斋》专写妖魔鬼怪，《红楼梦》里有早恋与同性恋，《三国演义》、《水浒》充满暴力。</p>
+<p>
+在这个名为《电视剧内容制作通则》的规定中，详细列出了不能在电视剧中出现的具体内容，其中包括同性恋、婚外情、未成年人早恋，"宣扬灵魂附体、轮回转世、巫术作法等封建迷信思想"、"暴露侦查手段、侦破细节，可诱导罪犯掌握反侦查手段"、"表现离奇、怪诞的犯罪案件"等内容。该通则规定，电视剧制作机构应积极制作通则中倡导的内容，不得制作通则中禁止的内容。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19094510/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
+<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
+</div>
+<p>由此可以看出，宣称要"实现中华民族伟大复兴"的中共政权，并不在乎什么民族文化和经典名著。他们在自己制作的浅薄的文艺作品前加上"红色"二字，称之为"红色经典"，似乎这样就可以和古今中外名著比肩而立。即便是这些"红色经典"，也不符合这个电视剧新规，比如"通则"第三条规定"坚持以人民为中心的创作导向，把人民作为表现的主题，反映人民心声、为人民抒情、为人民抒怀，把满足人民精神文化需求作为出发点和落脚点"。</p>
+<p>
+没错，这份文件不仅有媒体关注的具体内容，而且也和同类文件一样，还有很多定性模糊的大话套话。这些话语的解释权都在官方，只要官方不喜欢的作品，都可以被认定违规，比如"违背了社会主义核心价值观"。维护专制统治的作品，无论其中多少谎言，多么荒诞，多么粗制滥造，比如"手撕鬼子"（剧情）、"我爷爷九岁就被鬼子杀了"（台词）、"同志们，八年抗战开始了"（台词）的 "抗日神剧"，都是"反映人民心声"的好作品。</p>
+<p>
+<b>"软性规章"更加可怕</b></p>
+<p>
+受到舆论关注及网友批评之后，中国媒体有评论称，这份以中广联合会电视剧制作委员会、中国电视剧制作产业协会名义发布的文件，只是一个行业自律的软性规章，而非以法律形式出现的硬性约束。这种辩解并不具有说服力，甚至不会被权力部门认可。在中国，软性规章比如"领导讲话"，从来都比法律硬性规定更具约束力。"软性"是专制权力的一个特色，往往越"软性"越可怕，因此比"聆听领导讲话"更重要的是"领悟领导讲话精神"，比领悟精神更重要的是揣摩领导心情。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E9%9D%B6%E5%AD%90/a-19085643" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：任志强是最好的靶子</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体以大字报式文章批判任志强。时评人长平认为，一场以意识形态为名的效忠运动即将来临。 (01.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%A5%A5%E6%96%AF%E5%8D%A1%E7%A4%BC%E8%B5%9E%E7%9C%9F%E7%9B%B8/a-19082967" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：奥斯卡礼赞真相</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>奥斯卡颁奖新闻在中国受到部分限制。时评人长平认为，专制者越是禁止，追求真相越有价值。 (29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E8%AF%B7%E6%8F%AD%E9%9C%B2%E6%9B%B4%E5%A4%9A%E8%97%8F%E4%BA%BA%E7%9C%9F%E7%9B%B8/a-19078909" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：请揭露更多藏人真相</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>王菲、梁朝伟等明星赴印度参加佛教法会受攻击。时评人长平认为，中国民众应该了解更多流亡藏人的真相。 (27.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%B0%8F%E5%8C%BA%E5%9B%B4%E5%A2%99%E8%BF%99%E5%9D%97%E9%81%AE%E7%BE%9E%E5%B8%83/a-19070711" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：小区围墙这块遮羞布</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府推行“街区制”引发热议。时评人长平认为，消灭小区居民的权利意识，这是场拆墙运动的真正原因。 (24.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>就这一"软性规章"而言，不仅中国国家新闻出版广电总局电视剧司司长李京盛在最新谈话中已作为正式规定强调，而且事实上已经有若干部"不符合规定"的电视剧被禁播或者收回发行。</p>
+<p>
+<b>为什么要管制娱乐生活？</b></p>
+<p>
+专制者为什么要管制人们的娱乐生活，甚至干预想象力和心理需求？有很多人认为，我们不谈政治，只看美剧，你搞你的腐败，我看我的A片，不是两全其美吗？让人民"娱乐至死"，难道不是中共推行消费主义的政治目的吗？的确如此。但是，专制者从来都希望人民在单调无聊的娱乐中"死去"。也只有那样的娱乐，才会导致"死亡"。更多的娱乐需要更多的想象力和创造力，需要更多的人性探索和思想理论，这些对于专制统治来说，都是危险的东西。</p>
+<p>
+又有人认为，不看那些电视剧，大家都把心思用到学习和工作上，有什么不好呢？长期以来， "纯娱乐"、"纯文学"、"纯学术"以及"专心致志搞科研"等都成为人们回避政治的借口。事实上如果不想停留在浅薄无聊的层面，任何行业的深入发展，都会很快触及到政治天花板。</p>
+<p>
+不仅如此，一个人、一个民族或者一个国家的想象力、创造力与政治关怀，是不可分割的整体。不敢谈论政治只好埋头科研，与可以谈论政治但对科学更感兴趣，是完全不同的两种状况。这就是为什么，爱因斯坦不仅发明了相对论，预言了引力波，而且还反对德国纳粹军国主义，参与发起国际救援组织。而中国那么多专业人士不问政治"默默奉献"，却只能是一个"山寨大国"。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7LF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗警告欧洲面临“阿拉伯入侵”？</a>
 </h2>
 <p>
@@ -35,7 +115,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7IQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS前德国籍成员获刑4.5年</a>
 </h2>
@@ -164,7 +244,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I73O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年中国军费预算增幅降低</a>
 </h2>
@@ -926,95 +1006,6 @@ rechts
 随后作者试着分析中国电影市场2月份票房收入首次超过美国，成为全球第一大电影市场的原因写道："电影'美人鱼'上映时间正值中国农历春节，这也是中国电影市场收入最高的一个月。许多从东部海岸城市回老家过年的年轻人为了躲避家长的谆谆教导，逃往电影院。要不然家长们就会打听孩子们什么时候打算结婚，工作单位什么时候批准升职。在中国许多城市，'美人鱼'的电影票在猴年的第一个星期里就被销售一空。"</p>
 <p>
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5fR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“奥地利不是前往德国的候车室”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 在接受维也纳《信使报》采访时，奥地利总理法伊曼(Werner Faymann)说，德国政府应当设定一个每日配额，将难民直接从希腊、土耳其、约旦运送至德国。他还表示，可以向这些难民发放过境通行证。</p>
-<p>
-法伊曼强调，奥地利不能够成为难民的"转运站"。他说，如果想真正遵守申根条约，就不能让难民从希腊一路通行无阻地到达奥地利。"这让奥地利成为前往德国的中转站。我们强烈反对这种做法。"</p>
-<p>
-奥地利总理认为，每天数千个难民过境，长此以往难以为继；难民应当在欧盟外部边界就得到分配。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19088029/18994691" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18994691_404,00.jpg" alt="Österreich beschließt Obergrenze für Flüchtlinge " title="奥地利总理：长此以往难以为继"></a>
-<p>奥地利总理：长此以往难以为继</p>
-</div> <p>
-<b>欧盟调拨资金 应对人道主义危机</b></p>
-<p>
-自从奥地利与巴尔干国家进行协调、控制进入中欧地区的难民人数后，大量难民积压在希腊马其顿边境，等待北上。在依多美尼边境口岸，局势仍在进一步恶化。马其顿当局增加了守备边境的兵力。</p>
-<p>
-就在本周一，马其顿军警在边境使用了催泪瓦斯对付难民。欧盟委员会日前对此表示"非常忧虑"。欧委会一名发言人说："这不符合我们对解决危机方案的构想。马其顿当局应当遵守国际上的法治标准。"</p>
-<p>
-在边境的另一侧，希腊政府则要求欧盟提供一笔4.8亿欧元的紧急资金，用于救济难民。希腊政府发言人说，希腊已经无法承受入境难民的负担；雅典方面估计，短期内，需要救济大约10万难民。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19088029/19088036" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088036_401,00.jpg" alt="Bundeskanzlerin Angela Merkel" title="默克尔：难民没有权利挑选避难国家。"></a>
-<p>默克尔：难民没有权利挑选避难国家。</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E6%9C%80%E6%96%B0%E8%A1%A8%E6%80%81%E9%9A%BE%E6%B0%91%E4%B8%8D%E8%83%BD%E6%83%B3%E5%8E%BB%E5%93%AA%E5%8E%BB%E5%93%AA/a-19085874" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔最新表态：难民不能想去哪去哪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数千难民滞留希腊马其顿边境，雅典政府无力独挡一面，向欧盟求助。德国总理默克尔发话。 (01.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BB%8E%E6%88%91%E4%BB%AC%E8%83%BD%E6%88%90%E5%8A%9F%E5%88%B0%E6%88%91%E8%83%BD%E6%88%90%E5%8A%9F/a-19083357" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">从“我们能成功”到“我能成功”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>默克尔在接受德国电视一台专访时重申坚持自己的难民政策。此番表态在德国各界引起不同反响。一项难民问题民调也在同一天出炉。 (29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E9%9D%9E%E5%9B%BD%E5%AE%B6%E8%A1%A8%E7%A4%BA%E6%84%BF%E6%8E%A5%E6%94%B6%E8%A2%AB%E9%81%A3%E8%BF%94%E7%9A%84%E9%9A%BE%E6%B0%91/a-19084097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北非国家表示愿接收被遣返的难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了减少向北非国家遣返难民过程中的障碍，德国联邦内政部长德迈齐埃迅速出访了摩洛哥和阿尔及利亚。这两个国家纷纷表示，今后将重新接收那些自称为叙利亚难民或者在德国无法获得难民身份的本国国民。 (01.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E8%A2%AB%E5%9B%B0%E5%B8%8C%E8%85%8A-%E6%AC%A7%E6%B4%B2%E4%B8%8A%E6%BC%94%E4%BA%BA%E9%81%93%E4%B8%BB%E4%B9%89%E7%81%BE%E9%9A%BE/a-19082931" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民被困希腊 欧洲上演人道主义灾难</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>滞留在希腊马其顿边境的难民境况越来越糟。马其顿警察为制止难民占领铁路线使用了催泪弹。难民接受所人满为患，基本物资成奢侈品。 (29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-本周三，欧盟出台了一项计划，在今年内调拨3亿欧元的紧急资金，用于人道主义救援工作。到2018年底前，累计调拨资金将达7亿欧元。欧盟人道救助专员斯蒂里安尼德斯(Christos Stylianides)表示，时间紧迫，现在必须准备一切必要的资金，从而避免欧洲境内的人道主义糟糕状况。</p>
-<p>
-此外，在明后两年内，欧盟财政预算中还将专门划拨2亿欧元的难民救助款项。这也是欧盟历史上首次为境内的人道主义危机设立专门的紧急救助基金。这一预算变动还有待欧洲议会以及各成员国的批准。</p>
-<p>
-<b>默克尔暗示 德国不会直接将难民接至德国</b></p>
-<p>
-针对希腊马其顿边境的乱象，德国总理默克尔周三也进行了表态。在接受德国《人民之声报》采访时表示，经历过叙利亚狂轰滥炸、IS杀戮的难民，不会被希腊马其顿边境的状况吓跑。她再次呼吁制订"长期的方案"，而不是单方面地订下某些规则、让其他国家承担后果。默克尔强调，她的目标依然是达成"全欧洲的决定"。</p>
-<p>
-同时，默克尔也对难民喊话，指出难民必须进入指定的难民营。"难民没有权利说'我有进入某一个特定的欧盟成员国避难'。"德国总理由此暗示，德国不会再像去年9月那样，将难民直接从巴尔干国家接至德国。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
