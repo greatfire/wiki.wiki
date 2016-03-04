@@ -45,7 +45,7 @@
 </h2>
 <p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160304_press_china_party_conference_economy" target="bbc-mirror">英媒看两会：经改·军费·大换届</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在中国，关系就是生产力。在法国，关系也是润滑剂。派驻巴黎20年，记者总算有机会利用工作之便、为孩子走了一次后门！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_republican_debate_attack" target="bbc-mirror">美国大选：共和党候选人群起“围攻”特朗普</a>
 </h2>
