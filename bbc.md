@@ -39,7 +39,7 @@
 </h2>
 <p>BBC世界事务编辑辛普森（John Simpson）在中国举行两会之际分析习近平的路线。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>马来西亚前领导人马哈蒂尔、马国反对派领袖以及一些执政党成员周五（3月4日）呼吁该国总理纳吉布下台。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_gch_nkorea_inventions_gch" target="bbc-mirror">不只是核武：朝鲜产的“怪异发明与创新”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港警务处警察公共关系科周五（3月4日）发布消息说，他们已于当天与从大陆返港的铜锣湾书店创办者之一吕波会面。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_britain_focus_wedding" target="bbc-mirror">漫话英伦：婚礼上来的都是“贵人”</a>
 </h2>
