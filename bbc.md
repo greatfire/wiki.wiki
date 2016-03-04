@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_japan_china_defence" target="bbc-mirror">日本智库发报告分析中国军事最新动向</a>
+</h2>
+<p>日本防卫省智库发表报告称，中国为确保在海洋权益和领土问题上的优势，正在试图提高海、空军等在更广范围内的行动能力。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_japan_halts_okinawa_base_expansion" target="bbc-mirror">日本同意停止美军普天间基地搬迁行动</a>
 </h2>
 <p>日本首相安倍晋三同意停止美军在冲绳的普天间基地搬迁建设行动。 但是当地官员和民众想要该基地完全撤走。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_simpson_xi_jinping" target="bbc-mirror">视频：BBC资深编辑辛普森分析习近平</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>周五（3月4日）英媒关注中国两会内容主要有：习近平试图全面改写权力布局，中国经改步履维艰，以及中国军费增速放缓等等。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
 </h2>
@@ -83,6 +89,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击中国两会</a>
+</h2>
+<p>中国人大政协两会开幕，BBC中文网记者川江在北京追踪报道最新消息，万勿错过。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160304_fooc_france_piston_help" target="bbc-mirror">记者来鸿：人在法国“有后门”一样重要</a>
 </h2>
 <p>在中国，关系就是生产力。在法国，关系也是润滑剂。派驻巴黎20年，记者总算有机会利用工作之便、为孩子走了一次后门！</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_north_korea_leader_unclear_readiness" target="bbc-mirror">金正恩：朝鲜将随时准备使用核武器</a>
 </h2>
 <p>朝鲜官方媒体说，朝鲜最高领导人金正恩表示，要随时准备好发射已部署的核弹头。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_two_sessions_npc_press_conference" target="bbc-mirror">中国前副外长傅莹：“南海进出最多的是美军”</a>
-</h2>
-<p>中国前外交部副部长傅莹在中国全国人大四次会议的新闻发布会上向记者表示，美国称中国在南海进行“军事化”活动的说法“有点霸权”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_south_china_sea_us_carrier_group" target="bbc-mirror">美媒：美核动力航母战斗群驶入南海</a>
-</h2>
-<p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
