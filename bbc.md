@@ -21,7 +21,7 @@
 </h2>
 <p>美国洛杉矶警方表示，他们正在调查并检验1把据称在曾属于前职业美式足球明星辛普森豪宅中找到的刀。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_murdoch_hall_marriage" target="bbc-mirror">传媒大亨默多克和名模霍尔在伦敦结婚</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>一提到北朝鲜，人们就会想到核武。但是朝鲜的科学家其实也在致力一些鲜为人知的和平科学发明创造。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hk_bookstore_staff_returns" target="bbc-mirror">香港铜锣湾书店总经理吕波“已从大陆返港”</a>
 </h2>
