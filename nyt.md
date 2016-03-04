@@ -134,7 +134,7 @@
 </h2>
 <p>一名年轻女子在雅加达一家餐厅喝越南冰咖啡之后因氰化物中毒死亡。消息传开，餐厅名声大噪，每天顾客盈门。客人们纷纷要求坐在死者当时的座位，点她当时点的咖啡。                Kemal Jufri for The New York Times                雅加达奥利维亚餐厅顾客盈门。1月，一位名为瓦延·米尔娜·萨利赫因的女子在此处死于氰化物中毒。                                    Kemal Jufri for The New York Times                    雅加达印度尼西亚大商场，2015年，奥利维亚...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160303/c03swedishgirl/" target="nyt-mirror">追随男友参加圣战，瑞典问题少女脱险归国</a>
 </h2>
