@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
+</h2>
+<p>马来西亚前领导人马哈蒂尔、马国反对派领袖以及一些执政党成员周五（3月4日）呼吁该国总理纳吉布下台。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_gch_nkorea_inventions_gch" target="bbc-mirror">不只是核武：朝鲜产的“怪异发明与创新”</a>
 </h2>
 <p>一提到北朝鲜，人们就会想到核武。但是朝鲜的科学家其实也在致力一些鲜为人知的和平科学发明创造。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_uk_france_drone" target="bbc-mirror">英法投资20亿欧元继续研发无人战机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_cambodia_china_arrest" target="bbc-mirror">中柬联手破电信诈骗案38名中国人被捕</a>
 </h2>
 <p>柬埔寨国家警察副总监斯纳里斯说，这38名犯罪嫌疑人涉嫌参与了针对中国公民的网络电话诈骗活动，受到中国警方的通缉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160303_twletter_kuomingtang_assets_controversy" target="bbc-mirror">台湾来鸿：没有党产的国民党会怎样？</a>
-</h2>
-<p>相较于 2000 年第一次政党轮替，这一回，民进党要求处理国民党党产的动作更为积极，一旦国民党没有了党产，会是一个什么样的政党？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
