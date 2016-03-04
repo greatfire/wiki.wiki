@@ -51,7 +51,7 @@
 </h2>
 <p>BBC世界事务编辑辛普森分析报道：习近平威权左倾的一系列举动引发各方忧虑……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击报道两会</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_uk_france_drone" target="bbc-mirror">英法投资20亿欧元继续研发无人战机</a>
 </h2>
