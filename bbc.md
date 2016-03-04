@@ -75,13 +75,13 @@
 </h2>
 <p>不过，特朗普也毫不示弱。他在社交媒体推特上说罗姆尼是“失败的候选人”，且他根本没资格给出建议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_korea_sanction_rex" target="bbc-mirror">中国外交部：希望制裁朝鲜协议得到全面执行</a>
 </h2>
 <p>洪磊说：“我们希望决议得到全面和认真执行。同时，要尽量避免影响朝鲜民生和人道需求，这也是决议规定的重要内容”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_hong_kong_film_ten_years" target="bbc-mirror">香港电影《十年》制作者：“守护本土价值”</a>
 </h2>
