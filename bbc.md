@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
+</h2>
+<p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
 </h2>
 <p>马来西亚前领导人马哈蒂尔、马国反对派领袖以及一些执政党成员周五（3月4日）呼吁该国总理纳吉布下台。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_eu_migrants" target="bbc-mirror">欧盟领导人：非法经济移民不要到欧洲来</a>
 </h2>
 <p>欧洲理事会主席图斯克对他所称的“所有潜在的非法经济移民”说，“不要到欧洲来，不要相信蛇头，不要拿你的生命和金钱冒险，你会一无所获。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_hongkong_ten_years_screening" target="bbc-mirror">视频：观众导演齐评香港《十年》</a>
-</h2>
-<p>香港独立电影《十年》谈论香港“不想见到的将来”引发各界热议“本土主义”，观众、导演、制片人各抒己见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
