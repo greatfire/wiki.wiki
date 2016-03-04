@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_murdoch_hall_marriage" target="bbc-mirror">传媒大亨默多克和名模霍尔在伦敦结婚</a>
+</h2>
+<p>84岁的传媒大亨默多克在伦敦与59岁的演员兼模特儿霍尔小姐在伦敦结婚。默多克在推特上发帖说，他是“世界上最幸运和快乐的男人”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_japan_china_defence" target="bbc-mirror">日本智库发报告分析中国军事最新动向</a>
 </h2>
 <p>日本防卫省智库发表报告称，中国为确保在海洋权益和领土问题上的优势，正在试图提高海、空军等在更广范围内的行动能力。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>BBC世界事务编辑辛普森（John Simpson）在中国举行两会之际分析习近平的路线。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>马来西亚前领导人马哈蒂尔、马国反对派领袖以及一些执政党成员周五（3月4日）呼吁该国总理纳吉布下台。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_gch_nkorea_inventions_gch" target="bbc-mirror">不只是核武：朝鲜产的“怪异发明与创新”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>香港警务处警察公共关系科周五（3月4日）发布消息说，他们已于当天与从大陆返港的铜锣湾书店创办者之一吕波会面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_britain_focus_wedding" target="bbc-mirror">漫话英伦：婚礼上来的都是“贵人”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_beijing_lianghui_npc_new_law" target="bbc-mirror">中国两会：人大副秘书长指违法律师要受惩处</a>
 </h2>
 <p>中国全国人大四次会议的副秘书长、前外交官傅莹对“维权律师”的说法表示质疑，并指司法部门会依法处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_north_korea_leader_unclear_readiness" target="bbc-mirror">金正恩：朝鲜将随时准备使用核武器</a>
-</h2>
-<p>朝鲜官方媒体说，朝鲜最高领导人金正恩表示，要随时准备好发射已部署的核弹头。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
