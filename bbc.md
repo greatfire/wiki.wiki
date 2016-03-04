@@ -63,7 +63,7 @@
 </h2>
 <p>《南方都市报》深圳地方版封面不久前出现排版错误被指“严重导向事故”，体现中国媒体目前所处的变动中的状态。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_xinhua_rex_on_moody" target="bbc-mirror">新华撰文批穆迪下调中国评级：“损自身信誉”</a>
 </h2>
