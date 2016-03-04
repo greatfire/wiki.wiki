@@ -140,7 +140,7 @@
 </h2>
 <p>克鲁兹成了唯一似乎还有希望阻止他的共和党候选人，但对于共和党来说，他并不是一个理想的选项。民主党已经开始公开谈论特朗普获得提名的情形。                Damon Winter/The New York Times                在周二大胜之后，唐纳德·J·特朗普在位于佛罗里达州棕榈滩的马阿拉歌聚乐部举行新闻发布会。                                    Eric Thayer for The New York Times                    参议员马可·卢比奥的支持者参加在迈阿密举行的超级星期二集会。卢比奥只拿下...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160303/c03china/" target="nyt-mirror">数据显示中国煤炭消耗量连续两年下降</a>
 </h2>
