@@ -23,11 +23,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_simpson_xi_jinping" target="bbc-mirror">视频：BBC资深编辑辛普森分析习近平</a>
+</h2>
+<p>BBC世界事务编辑辛普森（John Simpson）在中国举行两会之际分析习近平的路线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
 </h2>
 <p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160304_press_china_party_conference_economy" target="bbc-mirror">英媒看两会：经改·军费·大换届</a>
+</h2>
+<p>周五（3月4日）英媒关注中国两会内容主要有：习近平试图全面改写权力布局，中国经改步履维艰，以及中国军费增速放缓等等。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>香港亚洲电视的临时清盘人德勤周四宣布即将遣散员工，预计周五将会停播。不过，管理层周五中午召开记者会，指已准备一千万元，广播将会持续到四月一日。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_beijing_lianghui_npc_new_law" target="bbc-mirror">中国两会：人大副秘书长指违法律师要受惩处</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_south_china_sea_us_carrier_group" target="bbc-mirror">美媒：美核动力航母战斗群驶入南海</a>
 </h2>
 <p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_uk_france_drone" target="bbc-mirror">英法投资20亿欧元继续研发无人战机</a>
-</h2>
-<p>法国政府发表声明说，法英两国签署一项协议，投资20亿欧元，研发下一代无人驾驶战机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_uk_nuclear_submarine" target="bbc-mirror">英将斥资6.42亿英镑研发新一代核潜艇</a>
-</h2>
-<p>英国国防大臣法伦说，加强核威慑将“为国家安全提供最终保障”。但是反对更新核潜艇的活动人士谴责这一举动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
