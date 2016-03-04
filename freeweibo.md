@@ -90,7 +90,7 @@
 </h2>
 <p>【中纪委机关报为何刊文挺“纳谏”？】这篇题为《千人之诺诺，不如一士之谔谔》的文章，说的是历史，但在北京时政分析人士圈子内迅速引起巨大关注，有分析人士对本报形容此文背景“非比寻常”。该文以魏徵谏唐太宗故事为例，颇有为当今的“魏徵”说话、肯定“唐太宗”纳谏之意。http://t.cn/RGYDAq2<br><img src="http://ww4.sinaimg.cn/large/6298156bgw1f1kp0zuq8nj20ir0dkab2.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3949273828248553" target="freeweibo-mirror">?</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>SPAM 我在想，如何批斗老雷。对了，先表个态:打倒老雷！<br><br>RE: 分享视频 http://t.cn/RGj8UU9 .</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3949192596461881" target="freeweibo-mirror">SPAM 我愿意。想瘦找她@美人邦创始人_翾翾 [爱你]</a>
 </h2>
