@@ -27,7 +27,7 @@
 </h2>
 <p>中国全国人大四次会议新闻发言人、中国前外交部副部长傅莹表示，中国今年的军费预算将保持增长，但是增长的幅度比前几年要低，在7%-8%之间。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hongkong_atv_closure" target="bbc-mirror">香港亚洲电视员工将被遣散或于今天停播</a>
 </h2>
