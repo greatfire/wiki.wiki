@@ -63,7 +63,7 @@
 </h2>
 <p>欧洲理事会主席图斯克对他所称的“所有潜在的非法经济移民”说，“不要到欧洲来，不要相信蛇头，不要拿你的生命和金钱冒险，你会一无所获。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_hongkong_ten_years_screening" target="bbc-mirror">视频：观众导演齐评香港《十年》</a>
 </h2>
