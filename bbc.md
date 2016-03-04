@@ -51,7 +51,7 @@
 </h2>
 <p>一提到北朝鲜，人们就会想到核武。但是朝鲜的科学家其实也在致力一些鲜为人知的和平科学发明创造。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hk_bookstore_staff_returns" target="bbc-mirror">香港铜锣湾书店总经理吕波“已从大陆返港”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国人大政协两会开幕，BBC中文网记者江川在北京追踪报道最新消息，万勿错过。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160304_fooc_france_piston_help" target="bbc-mirror">记者来鸿：人在法国“有后门”一样重要</a>
 </h2>
