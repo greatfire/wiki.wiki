@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_north_korea_leader_unclear_readiness" target="bbc-mirror">金正恩：朝鲜将随时准备使用核武器</a>
+</h2>
+<p>朝鲜官方媒体说，朝鲜最高领导人金正恩表示，要随时准备好发射已部署的核弹头。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_two_sessions_npc_press_conference" target="bbc-mirror">中国前副外长傅莹：“南海进出最多的是美军”</a>
+</h2>
+<p>中国前外交部副部长傅莹在中国全国人大四次会议的新闻发布会上向记者表示，美国称中国在南海进行“军事化”活动的说法“有点霸权”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_south_china_sea_us_carrier_group" target="bbc-mirror">美媒：美核动力航母战斗群驶入南海</a>
 </h2>
 <p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>法国政府发表声明说，法英两国签署一项协议，投资20亿欧元，研发下一代无人驾驶战机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_uk_nuclear_submarine" target="bbc-mirror">英将斥资6.42亿英镑研发新一代核潜艇</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>柬埔寨国家警察副总监斯纳里斯说，这38名犯罪嫌疑人涉嫌参与了针对中国公民的网络电话诈骗活动，受到中国警方的通缉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160303_twletter_kuomingtang_assets_controversy" target="bbc-mirror">台湾来鸿：没有党产的国民党会怎样？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_ant_financial_to_buy_caixin" target="bbc-mirror">马云蚂蚁金服入股财新传媒 扩大媒体布局</a>
 </h2>
 <p>据中国的钛媒体报道，蚂蚁金服已与财新传媒签订战略入股协议，并说，阿里的媒体版图再下一城。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160303_press_review" target="bbc-mirror">英媒：王健林——逃过聚光灯的中国首富</a>
-</h2>
-<p>《金融时报》聚焦王健林最近与西方媒体的接触，而《独立报》则关注中国经济下滑造成的劳资纠纷。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_domestic_abuse" target="bbc-mirror">中国反家暴法实施 受害者讲述痛苦经历</a>
-</h2>
-<p>BBC在北京的记者采访了曾忍受丈夫暴力对待十年的一名妇女，讲述寻求公义的困难。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
