@@ -33,7 +33,7 @@
 </h2>
 <p>英国国防大臣法伦说，加强核威慑将“为国家安全提供最终保障”。但是反对更新核潜艇的活动人士谴责这一举动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_eu_migrants" target="bbc-mirror">欧盟领导人：非法经济移民不要到欧洲来</a>
 </h2>
