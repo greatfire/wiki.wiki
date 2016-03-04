@@ -93,7 +93,7 @@
 </h2>
 <p>美国总统大选候选人特朗普在共和党候选人辩论遭围攻。一天前，共和党的大老呼吁选民不要支持特朗普。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160304_china_wanda_amc_merger" target="bbc-mirror">中国万达集团旗下公司11亿收购美连锁影院</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>香港亚洲电视的临时清盘人德勤周四宣布即将遣散员工，预计周五将会停播。不过，管理层周五中午召开记者会，指已准备一千万元，广播将会持续到四月一日。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_beijing_lianghui_npc_new_law" target="bbc-mirror">中国两会：人大副秘书长指违法律师要受惩处</a>
 </h2>
