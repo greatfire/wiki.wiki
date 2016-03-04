@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160304_china_wanda_amc_merger" target="bbc-mirror">中国万达集团旗下公司11亿收购美连锁影院</a>
+</h2>
+<p>中国大连万达集团集团旗下的AMC娱乐公司以11亿美元收购美国卡麦克连锁影院（Carmike），组成美国最大院线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_two_sessions_defence_budget" target="bbc-mirror">“两会”看点：中国军费预算将增长7%-8%</a>
+</h2>
+<p>中国全国人大四次会议新闻发言人、中国前外交部副部长傅莹表示，中国今年的军费预算将保持增长，但是增长的幅度比前几年要低，在7%-8%之间。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hongkong_atv_closure" target="bbc-mirror">香港亚洲电视员工将被遣散或于今天停播</a>
 </h2>
 <p>香港亚洲电视的临时清盘人德勤周四宣布即将遣散员工，预计周五将会停播。不过，管理层周五中午召开记者会，指已准备一千万元，广播将会持续到四月一日。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国前外交部副部长傅莹在中国全国人大四次会议的新闻发布会上向记者表示，美国称中国在南海进行“军事化”活动的说法“有点霸权”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_south_china_sea_us_carrier_group" target="bbc-mirror">美媒：美核动力航母战斗群驶入南海</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_hong_kong_film_ten_years" target="bbc-mirror">港电影《十年》制作者：&quot;不是预测事情发生&quot;</a>
 </h2>
 <p>“中共用‘分离主义’这些字眼标签‘本土’，其实每个地方都有本土意识，本土是一个好基本、好中性、好和平的字眼。” 获得比成本多12倍票房的香港电影《十年》其中一名导演伍嘉良说。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_hong_kong_film_ten_years" target="bbc-mirror">香港电影《十年》制作者：守护本土想象未来</a>
-</h2>
-<p>“中共用‘分离主义’这些字眼标签‘本土’，其实每个地方都有本土意识，本土是一个好基本、好中性、好和平的字眼。” 获得比成本多12倍票房的香港电影《十年》其中一名导演伍嘉良说。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_eu_referendum" target="bbc-mirror">英国脱欧公投：法国部长英法边境评论惹争议</a>
-</h2>
-<p>法国一位部长因说若英国离开欧盟，法国将取消加莱德英法边界而引发了争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
