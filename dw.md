@@ -95,7 +95,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7LF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗警告欧洲面临“阿拉伯入侵”？</a>
 </h2>
@@ -149,7 +149,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7IK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">铜锣湾书店失踪店员吕波周五返港</a>
 </h2>
@@ -282,7 +282,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I738?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜称时刻准备发射核武器</a>
 </h2>
@@ -314,7 +314,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I6ak?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">市长代替市场 经济又怎会好</a>
 </h2>
