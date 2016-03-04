@@ -33,7 +33,7 @@
 </h2>
 <p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_uk_france_drone" target="bbc-mirror">英法投资20亿欧元继续研发无人战机</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>柬埔寨国家警察副总监斯纳里斯说，这38名犯罪嫌疑人涉嫌参与了针对中国公民的网络电话诈骗活动，受到中国警方的通缉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160303_twletter_kuomingtang_assets_controversy" target="bbc-mirror">台湾来鸿：没有党产的国民党会怎样？</a>
 </h2>
