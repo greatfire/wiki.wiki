@@ -111,7 +111,7 @@
 </h2>
 <p>美国总统大选候选人特朗普在共和党候选人辩论遭围攻。一天前，共和党的大老呼吁选民不要支持特朗普。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160304_china_wanda_amc_merger" target="bbc-mirror">中国万达集团旗下公司11亿收购美连锁影院</a>
 </h2>
