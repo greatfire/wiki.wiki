@@ -33,7 +33,7 @@
 </h2>
 <p>朝鲜官方媒体说，朝鲜最高领导人金正恩表示，要随时准备好发射已部署的核弹头。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_two_sessions_npc_press_conference" target="bbc-mirror">中国前副外长傅莹：“南海进出最多的是美军”</a>
 </h2>
