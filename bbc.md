@@ -69,7 +69,7 @@
 </h2>
 <p>办婚礼，花钱的不仅是一对新人。接受请柬的客人都得把银子备足了。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_eu_iain_duncan_smith" target="bbc-mirror">英国欧盟公投：内阁大臣攻击留欧“过激”行为</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国全国人大四次会议新闻发言人、中国前外交部副部长傅莹表示，中国今年的军费预算将保持增长，但是增长的幅度比前几年要低，在7%-8%之间。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hongkong_atv_closure" target="bbc-mirror">香港亚洲电视员工将被遣散或于今天停播</a>
 </h2>
