@@ -55,7 +55,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Ou?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西前总统涉嫌腐败 住所被警方搜查</a>
 </h2>
@@ -72,7 +72,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Ly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“娱乐至死”也不行？</a>
 </h2>
