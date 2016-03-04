@@ -69,7 +69,7 @@
 </h2>
 <p>办婚礼，花钱的不仅是一对新人。接受请柬的客人都得把银子备足了。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_eu_iain_duncan_smith" target="bbc-mirror">英国欧盟公投：内阁大臣攻击留欧“过激”行为</a>
 </h2>
