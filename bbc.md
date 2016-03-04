@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_republican_debate_attack" target="bbc-mirror">美国大选：共和党候选人群起“围攻”特朗普</a>
+</h2>
+<p>美国总统大选候选人特朗普在共和党候选人辩论遭围攻。一天前，共和党的大老呼吁选民不要支持特朗普。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160304_china_wanda_amc_merger" target="bbc-mirror">中国万达集团旗下公司11亿收购美连锁影院</a>
 </h2>
 <p>中国大连万达集团集团旗下的AMC娱乐公司以11亿美元收购美国卡麦克连锁影院（Carmike），组成美国最大院线。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_hong_kong_film_ten_years" target="bbc-mirror">香港电影《十年》制作者：“守护本土价值”</a>
-</h2>
-<p>“中共用‘分离主义’这些字眼标签‘本土’，其实每个地方都有本土意识，本土是一个好基本、好中性、好和平的字眼。” 获得比成本多12倍票房的香港电影《十年》其中一名导演伍嘉良说。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_hong_kong_film_ten_years" target="bbc-mirror">港电影《十年》制作者：&quot;不是预测事情发生&quot;</a>
 </h2>
 <p>“中共用‘分离主义’这些字眼标签‘本土’，其实每个地方都有本土意识，本土是一个好基本、好中性、好和平的字眼。” 获得比成本多12倍票房的香港电影《十年》其中一名导演伍嘉良说。</p>
 <p>
