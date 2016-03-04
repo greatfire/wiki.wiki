@@ -57,7 +57,7 @@
 </h2>
 <p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160304_press_china_party_conference_economy" target="bbc-mirror">英媒看两会：经改·军费·大换届</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国就业与养老金事务大臣伊恩·邓肯·史密斯警告，留在欧盟运动的“激烈”行为或在6月份公投之后对政府损害。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_uk_bbc_simpson_xi_authoritarianism" target="bbc-mirror">BBC北京观察：习近平“左转” 回归毛时代？</a>
 </h2>
