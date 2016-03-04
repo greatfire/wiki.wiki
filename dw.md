@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I738?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜称时刻准备发射核武器</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据朝鲜官方朝中社周五（3月4日）报道称，朝鲜领导人金正恩下令要求军队做好随时使用核武器的准备，为应对敌人日益增强的威胁，朝鲜的军事立场要向"先发制人"的模式转变。</p>
+<p>
+路透社指出，金正恩的这番言论显示朝鲜半岛紧张局势进一步升级。联合国安理会周三通过决议，决定就朝鲜的核计划对该国实施新的严厉制裁。美国联合国大使鲍威尔（Samantha Power）指出，新制裁决议是联合国安理会20多年来对朝鲜实施的最严厉制裁。该决议的内容之前得到了中国的认可。</p>
+<p>
+朝中社写道，金正恩的上述表态是在指导新型大口径火箭炮试射训练时作出的。报道中未提及具体训练时间，但称韩国在这种新型武器的打击范围内。</p>
+<p>
+韩国国防部周四称，朝鲜向东海发射了数枚短程导弹。此举被视为是对联合国制裁决议的抗议。</p>
+<p>
+朝中社周五还指出，金正恩称朝鲜应当"从质量和数量上加强核力量"，他强调："为了国防需要，有必要随时作好发射已部署的核弹头的准备。"</p>
+<p>
+此前，朝鲜曾威胁对包括韩国、日本和美国在内的敌人进行先发制人的攻击。至于朝鲜是否已具备发射运载小型核弹头的远程导弹的能力，军事专家对此表示怀疑。</p>
+<p>
+<b>美韩回应</b></p>
+<p>
+美国国防部发言人厄尔班( Bill Urban)就朝中社的最新报道回应表示："我们敦促朝鲜避免采取加剧紧张局势的挑衅行动，转而致力于履行其国际义务与承诺。</p>
+<p>
+针对金正恩的讲话，韩国总统朴槿惠周五也作出强硬表态："如果朝鲜进行挑衅，我们将实施严厉惩罚，让其付出必要代价，并表明我们捍卫祖国的决心。"</p>
+<p>
+另外，中国全国人大四次会议新闻发言人、前外交部副部长傅莹就安理会对朝鲜的最新制裁指出：　"我认为语言是有魔力的，一说中国该怎么样、中国应该这样、中国应该那样，好像这个事情就全是中国的责任了。""在朝核问题上，过两天你们可以听到王毅外长更准确的对中国外交政策的解释。"</p>
+<p>
+傅莹还表示想阐述朝核问题的实质，她说："应该说还是安全问题。朝鲜战场硝烟散去六十多年，到现在只有一纸停战协议，一直没有签订和平协议。所以，理论上讲，有关国家在朝鲜半岛还处于战争状况，是不是也够奇葩的？所以，朝鲜半岛一直就是一个东亚安全的短板，经常会陷入紧张，这不是第一次，我估计也不是最后一次。对于解决的出路，我们是主张和平谈判。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I6ak?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">市长代替市场 经济又怎会好</a>
 </h2>
 <p>
@@ -1155,110 +1187,6 @@ rechts
 <p>
 空客的竞争对手波音在天津和上海均有合资企业，还在沈阳设有制造创新中心。尽管北京鼓励国企与外资伙伴合作，但同时也投入巨资建设以上海航空工业集团（COMAC）为代表的本国航空工业。空客CEO布雷吉尔承认，来自中国潜在的竞争对手未来有可能构成威胁，因此与中方的合作不会无限制地走下去。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5M2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国两会召开在即 2016年首起藏人自焚</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）得到美国政府资金支持的自由亚洲电台报道称，当地时间周一（2月29日）下午，名为格旺森多（Kalsang Wangdu）的藏族僧侣在四川西部甘孜地区的一座寺院内自焚身亡。据称，格旺森多在自焚时高呼口号，要求西藏独立。之后他在被送往成都医院的途中伤重身亡。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%8F%88%E6%9C%89%E4%B8%80%E5%90%8D%E8%97%8F%E6%97%8F%E5%83%A7%E4%BA%BA%E8%87%AA%E7%84%9A/a-18576226" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：又有一名藏族僧人自焚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国自由亚洲电台报道称，为抗议中国政府统治，又有一名藏族僧人自焚。 (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%96%E5%9B%BD%E8%AE%B0%E8%80%85%E6%8A%A5%E9%81%93%E8%A5%BF%E8%97%8F%E6%9C%89%E5%A4%9A%E9%9A%BE/a-18789348" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外国记者报道西藏有多难？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国“雪狮”记者奖近日在柏林颁发，该奖项专门表彰有关西藏的德语新闻报道。该奖项组织者以及评委忧心忡忡地表示，由于中国当局日益严格的管制措施，外国记者要前往西藏、获知真实的信息已经是越来越困难。 (18.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%9380%E5%B2%81%E7%9A%84%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E4%BB%8D%E6%9C%AA%E7%96%B2%E5%80%A6/a-18565140" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：80岁的达赖喇嘛仍未疲倦</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周一，十四世达赖喇嘛迎来了他的80岁生日。德语报刊纷纷对此予以大篇幅报道。 (06.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%86%8C%E5%B0%81%E7%8F%AD%E7%A6%85%E5%91%BC%E5%90%81%E7%88%B1%E5%9B%BD%E7%88%B1%E6%95%99/a-18491678" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京册封班禅呼吁“爱国爱教”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国官方通讯社报道，北京政府册封的第十一世班禅访问云南，呼吁广大藏传佛教界人士 “爱国爱教、护国利民”。 (02.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E8%BE%B9%E6%98%AF%E8%97%8F%E4%BA%BA%E8%87%AA%E7%84%9A-%E4%B8%80%E8%BE%B9%E6%98%AF%E5%8C%97%E4%BA%AC%E7%9A%84%E5%86%B7%E6%B0%B4/a-18389307" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一边是藏人自焚 一边是北京的"冷水"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织及媒体报道称，一名藏族男子在中国藏区自焚身亡。这是两周内第二起以自焚抗议中国当局对藏区高压政策的事件。 (17.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>流亡境外的藏人机构表示，在过去五年内，藏区共有114名僧侣或平民自焚，其中大部分人最终身亡。自由亚洲电台提供的数字则显示，2009年以来已经有144人自焚。</p>
-<p>
-由于北京当局对藏区采取严密封锁，因此外界很难获取当地切实消息。报道称，藏区当地官员得到指示，对境内发生的自焚事件保持沉默。美联社在周三致电甘孜警方讯问，接听电话的李姓警员表示没有接获发生类似事件的报道。</p>
-<p>
-该名警员称："我们正在维稳期间。如果发生类似事情，我们会向公众发布消息。"</p>
-<p>
-自由亚洲电台及其他一些团体同时报道称，一名生活在印度的16岁藏族青年同样在周一采取自焚行动，抗议中国政府的西藏政策。</p>
-<p>
-美国之音引述总部设在伦敦的自由西藏运动组织称，自焚少年名为多杰次仁(Dorjee Tsering)。2月29日，他在印度的北阿坎德邦德拉敦呼喊"自由西藏"的口号自焚。这名少年虽然幸存，但95%的身体烧伤，目前在印度首都德里的一家医院接受治疗。</p>
-<p>
-自由西藏运动表示，多杰次仁来自印度喜马偕尔邦的藏人定居区，是当地一个西藏之家学校的10年级学生。</p>
-<p>
-<b>藏族僧尼受到压制</b></p>
-<p>
-外界认为，部分藏人采取极端手段的抗议行动，目的在于表达对于中共铁腕统治的极度不满。许多抗议者的另一项诉求是，要求藏人精神领袖达赖喇嘛回到藏区。1959年，反抗中共统治的藏民暴动失败，达赖喇嘛随后逃亡印度。</p>
-<p>
-美联社分析称，藏族僧尼是藏区反对中国统治最为活跃的群体，同时也是声张藏族身份认同的积极分子。这也导致当局对这一群体的成员采取最为严厉的压制措施。</p>
-<p>
-去年，中共西藏党委书记陈全国要求藏族寺院悬挂国旗，以宣扬"爱国主义"。</p>
-<p>
-北京指责达赖喇嘛等人煽动自焚，并一再强调政府对藏区进行巨额投资以发展经济，改善民众生活水平。而达赖喇嘛方面曾多次重申，遵循"中间道路"政策，反对暴力。</p>
-<p>
-此前一次中国境内的自焚事件发生在去年11月。同样在甘孜地区，一名藏族女尼呼喊"西藏需要自由"及"让尊者（达赖喇嘛）回藏"并引火自焚。据信该名女尼最终身亡。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19086826/18491704" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18491704_404,00.jpg" alt="China Gyaltsen Norbu" title="北京指定的班禅喇嘛是全国政协常委（资料图片）"></a>
-<p>北京指定的班禅喇嘛是全国政协常委（资料图片）</p>
-</div>
-<p>政协常委班禅接受统战负责人接见</p>
-<p>
-随着达赖喇嘛进入80高龄，北京政府日益将关注重点转移到藏传佛教第二号人物-班禅喇嘛身上。目前中国政府官方承认的班禅喇嘛从小便受到官方的严密看护。而有关其身份认定，海外藏人与中国政府之间存在巨大争议。</p>
-<p>
-中国政府否认达赖喇嘛所挑选的班禅转世灵童，当时年仅6岁的男童更登确吉尼玛此后便消失无踪。而现年26岁的确吉杰布则被中国官方指定为第十一世班禅。这位年轻人大部分时间生活在北京，目前是中国全国政协常委之一。全国政协将在周四（3月3日）开始召开年度会议。</p>
-<p>
-据新华社报道，中共中央政治局委员、中央统战部部长孙春兰3月1日在京会见确吉杰布。报道称，孙春兰希望确吉杰布"牢记习近平总书记的嘱托，继承历代班禅爱国爱教传统，自觉为维护祖国统一和民族团结作贡献；继续刻苦钻研佛教经典，提高宗教学识，在引领藏传佛教与社会主义社会相适应中发挥积极作用；继续保持谦虚谨慎的作风，不断提高品德修养，展现良好形象"。</p>
-<p>
-而确吉杰布则表示"一定牢记党中央、国务院的深切关怀，牢记习近平总书记的谆谆教导，刻苦学习，积极工作，为促进藏传佛教与社会主义社会相适应，为西藏的繁荣发展、和谐稳定作出自己的努力"。</p>
-<p>
-石涛/李鱼（美联社，美国之音，新华社）</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
