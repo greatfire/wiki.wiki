@@ -63,7 +63,7 @@
 </h2>
 <p>法国政府发表声明说，法英两国签署一项协议，投资20亿欧元，研发下一代无人驾驶战机。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_uk_nuclear_submarine" target="bbc-mirror">英将斥资6.42亿英镑研发新一代核潜艇</a>
 </h2>
