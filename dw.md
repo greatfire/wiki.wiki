@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7dY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军力改革面面观</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美联社的报道指出，中国军队的变化首先体现在焦点的转移上。中国陆军目前仍然占据全体军力总合的73%，但中国正在把资源转移到海军和空军。这两个军种将负责面对中国利益的主要威胁。也就是对南中国海海域的控制以及自治下的台湾向正式独立所迈出的脚步。对于后者，中国威胁称将动用武力。这些是习近平主席去年9月3日宣布裁军30万的主要原因。被裁掉的主要是非作战单位和那些过时的武器系统。</p>
+<p>
+<b>掌握制空权</b></p>
+<p>
+为了获取空战上的优势，中国投下重资从苏联购买了苏-27式战机，并有可能参照相关技术生产了自己的歼-11战斗机。最近几年，中国推出了自主研发的新一代战机歼-10，并革新了轰-6式轰炸机，让它具备远程作战的能力。目前，中国已经试飞了至少两种隐形战斗机，虽然外界还不知道它们有怎样的作战能力，并且何时能够服役。在无人机技术领域，中国在全球范围内的排名也急剧上升。中国已经生产了可以和美国空军的捕食者（Predator）和收割者（Reaper）相媲美的无人驾驶飞行器。它们有能力完成高航速的持续飞行，并发射导弹打击地面目标。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095600/17245154" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17245154_401,00.jpg" alt="China Tarnkappen Kampfdrohne " title="中国的歼-20隐形战斗机已经完成试飞"></a>
+<p>中国的歼-20隐形战斗机已经完成试飞</p>
+</div> <p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E-%E5%87%8F%E5%B0%91%E6%89%A9%E5%BC%A0%E6%80%A7%E4%BF%A1%E5%8F%B7/a-19094874" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军费预算增幅降低 减少扩张性信号？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E6%A0%B8%E5%8A%A8%E5%8A%9B%E8%88%AA%E6%AF%8D%E6%88%98%E6%96%97%E7%BE%A4%E8%BF%9B%E5%85%A5%E5%8D%97%E6%B5%B7/a-19094306" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美核动力航母战斗群进入南海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据美国媒体报道，美国太平洋舰队的“斯坦尼斯”号航空母舰战斗群日前驶入南海争议海域。在人大新闻发布会上，北京称美国在南海的航行才是军事化举动。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2016%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E/a-19093358" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年中国军费预算增幅降低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>新海军</p>
+<p>
+与空军一样，中国海军的转型程度也相当高，已经从一种海防力量转变为具有远海作战能力的部队。 最吸引人们注意力的当然是中国海军的第一艘航空母舰辽宁号。中国十几年前从乌克兰购买了未装配完工的船体，在中国完成了搭载武器和配套设备的工作。虽然辽宁号上的舰载飞机还未被配置完毕，中国却于去年12月宣布已经开始制造第二艘航空母舰，这次采用的完全是自主技术。同时，中国还在继续部署新型护卫舰、驱逐舰及核动力潜艇，有分析人士估计中国每年部署的舰艇数量已经超过了任何其它国家。外界认为，中国海军现代化进程飞速发展的目的是维护中国的海域主张，扩大它在远海地区的实力。这也令中国与日本和美国以及其它东南亚国家的关系陷入紧张。</p>
+<p>
+<b>更多导弹</b></p>
+<p>
+中国导弹部队的正式名称为第二炮兵部队。这支部队的打击能力在全球任何国家的军队中都是数一数二的。除了它的核武器，中国目前已经部署了至少1200枚带有常规弹头的弹道导弹，其中包括多组对地巡航导弹、敌对空导弹以及让美军最担心的有能力击沉航母的反舰巡航导弹和弹道导弹。中国已经不断加强了在距离台湾大约160公里地区部署中短程弹道导弹的力度。中国威胁称，如果台湾宣布独立，中国将不惜动用武力维护两岸统一。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095600/19053102" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19053102_401,00.jpg" alt="China Raktenabwehrsystem HQ-9 Militärparade in Peking" title="红旗-9是中国的第四代地对空导弹系统"></a>
+<p>红旗-9是中国的第四代地对空导弹系统</p>
+</div> <p>
+<b>改变策略</b></p>
+<p>
+中国人民解放军已经逐渐告别准备应对亚洲地面战争的状态，同时正在开发一些体系，防止外界在突发事件发生时进行干预。解放军主要能够凭借导弹、潜艇以及网络战等手段让敌方的高科技作战系统陷入瘫痪。另外，解放军还对自身体制进行了改革，更好的融合了不同军种。它甚至还改变了一些长期以来的政治原则，开始在非洲角建设物流中心。虽然北京一直否认会长期在海外设立任何形式的军事设施，许多人将设在非洲角吉布提的这个物流中心视为中国在海外的第一个军事基地。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7T9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普声势大涨 共和党内急跳脚</a>
 </h2>
 <p>
@@ -892,74 +970,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5zQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全国人大经济议题受瞩目</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）随着中国经济增速持续放缓，经济将成为第十二届全国人民代表大会的主要议题。2015年中国的经济增速为6.9%，与过去两位数的经济增速想必，这是四分之一世纪以来最慢速度。</p>
-<p>
-美联社指出，今年两会代表将专注于共产党的新发展计划，这是将中国转型为中等收入国家，由内需促进持续增长，而非依赖投资、贸易和重工业的关键的一步。</p>
-<p>
-外界普遍预期，中国国务院总理李克强将在开幕致词时宣布将新经济增长目标定于6.5%至7%之间。在各种不确定性剧增之际，这样的弹性范围将使官员在未来得以宣称，中国的经济达到预期目标。</p>
-<p>
-这将是去年中国国家主席习近平所设定的增速底线。去年11月，习近平曾表示，要实现全面建成"小康社会"，今后五年经济年均增速不应低于6.5%。经济学者警告，任何高于此的经济增速都可能拖累改革，造成北京必须向经济做出更多无谓的投资。</p>
-<p>
-中国的经济放缓以及北京将经济重心移出重工业的做法已经使采矿业、造船业和其它行业的雇员被裁减。零售业、电子贸易和其它服务业则不断增长并吸收一些流动的劳动力，但许多人仍无法找到工作。</p>
-<p>
-中国人力资源和社会保障部部长尹蔚民本周曾宣布，为了减少工业产能过剩，煤炭系统和钢铁系统将有共180万职工被分流安置。尽管2015年中国经济放缓至25年来新低，中国的工业改革计划仍将持续至2020年。</p>
-<p>
-全国人大预定还将通过第十三个五年规划。这项计划经济遗留下的产物将为中国规划一系列的目标。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19089268/16085240" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16085240_401,00.jpg" alt="Symbolbild China Handel Containerschiff " title="经济将成为第十二届全国人民代表大会的主要议题"></a>
-<p>经济将成为第十二届全国人民代表大会的主要议题</p>
-</div> 
-<p>
-<strong>学者：国企拖累改革</strong></p>
-<p>
-中国当局不断誓言要改革利益格局庞大的国企，但批评者抱怨，共产党并未采取有效行动。呼吁加速改革的人士认为，中国政府至今未依照承诺，削弱106家国家级及150000家地方级国企的垄断、减少补贴以及其它特权。在中国，从石油至银行业及电信和钢铁业都受到国企的主宰。</p>
-<p>
-位于北京的私人研究组织"天则经济研究所"所长盛洪表示："中国领导人肯定意识到这样的情况，但他们是否能强有力地实行改革却是个问题，因为这些利益团体十分强大。"他认为，从各方面看来，中国国企正拖累中国的经济复苏。</p>
-<p>
-地方领导人则采取各种试验方式，以促进地方层级国企之间的竞争。美联社引述"环球透视"机构（IHS Global Insight）指出，此次的两会可能被用于表扬地方的努力，将其作为全国的借鉴。</p>
-<p>
-但该机构的经济学者杰克森（Brian Jackson）认为，此次会议不太可能推出任何能加速工业改革的"重大新计划"。美联社指出，重大的新改革计划更可能在2017年新领导班子上台时被推出。</p>
-<p>
-伦敦国王学院刘氏中国研究院院长布朗（Kerry Brown）表示："在过去几月经济不稳定后，今年全国人大的主要功能是安抚公众情绪。"</p>
-<p>
-分析人士推测，北京正让人民币贬值以利好出口，但中国官员驳斥了这项说法。去年8月，人民币兑美元汇率暴跌近5%，今年1月人民币再次贬值。而中国政府在2015年年中股市股市下跌后对市场的大规模干涉也引发担忧。布朗表示，中国领导层擅长在其它政治领域进行沟通，但中方此时对经济的表态却令人困惑。</p>
-<p>
-<b>"习核心"呼之欲出？</b></p>
-<p>
-随着经济增长放缓，中国政府明显越来越无法容忍异议，包括来自党内的意见。与前两任中国领导人胡锦涛和江泽民相比，习近平更快速地累积更多的权势。</p>
-<p>
-近月来，数名中国地方官员多次提议将习近平奉为中国"核心"领导人。目前，"核心"一词仅用于评价毛泽东和邓小平。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19089268/18737089" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18737089_404,00.jpg" alt="US China Internet Industrie Forum Seattle Xi Jinping Redmond Microsoft Campus" title="专家认为，习近平将在全国人大期间进一步巩固权力"></a>
-<p>专家认为，习近平将在全国人大期间进一步巩固权力</p>
-</div> 
-<p>
-香港城市大学前政治学教授郑宇硕表示："习近平肯定将在全国人大上进一步巩固其权力。但在习近平将更多权力收归己有的同时，也存在着一些阻力。"</p>
-<p>
-中国对媒体的管控越发严格。上月习近平视察了官方媒体新华社、中央电视台和《人民日报》。据新华社报道，习近平在视察期间对这些新闻媒体下达指令，严格遵循党的领导，为党的意志和立场说话，维护党的权威和团结。</p>
-<p>
-中国研拟了多项可提高政府对社会控制的法规，包括将维持"社会稳定"定为主旨的《网络安全法》。美国官员形容该草案令人"深切担忧"。</p>
-<p>
-自去年7月，中国拘捕了超过250名律师和维权人士。联合国人权事务高级专员警告称，北京正打压无罪的异议人士。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
