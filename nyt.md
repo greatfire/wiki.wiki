@@ -32,13 +32,13 @@
 </h2>
 <p>美国大选“超级星期二”之前，特朗普接受了极端白人至上主义组织三K党的支持。就连共和党上层也开始害怕特朗普获得竞选提名。                                                相关文章:“超级星期二”之后，谁来阻止特朗普？特朗普大胜对手，共和党上层担忧纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160304/c04chinaecon/" target="nyt-mirror">习近平供给侧改革，一个里根式的口号</a>
 </h2>
 <p>习近平的“供给侧改革”，主要意味着关停产能过剩的矿山和钢铁厂。但中国领导人有没有决心冒数百万工人下岗的风险，推动空谈已久的改革，目前不得而知。                Damir Sagolj/Reuters                北京上月的一场招聘会上，招聘者和求职者交谈。过去十年中，中国经济高速增长，在这种环境下长大的一代人现今步入成年阶段。随着找工作难度的加大，他们面临着物质上的不确定性。                                    Kevin Frayer/Getty Images                    山西，一名女子从煤电厂的窗...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03plane/" target="nyt-mirror">莫桑比克海岸发现疑似MH370飞机残骸</a>
 </h2>
