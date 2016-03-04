@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160304/c04chinamilitary/" target="nyt-mirror">中国军费预算增幅降低，强调对南海态度不软化</a>
+</h2>
+<p>中国人大发言人傅莹在发布会上表示，中国今年的军事预算将增长7%到8%，少于多年来一直保持的两位数增长。她同时警告美国不要干涉南海地区事务。                Greg Baker/Agence France-Presse — Getty Images                周五，军队中的代表抵达会场，参加在北京举行的政协会议。                北京——一名高层官员周五表示，中国今年的军事预算将增长7%到8%，少于多年来一直保持的两位数增长。但这名官员的言论并没有显示出，北京在南海争端上的态度会有所软化，而且她再次警告美国，不要干涉这一地区的事务。这名官员是中国...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160304/c04chinaconference/" target="nyt-mirror">中国进入“两会”时间，政协委员们关注什么？</a>
 </h2>
 <p>新一届中国政协会议周四开幕，逾2000名政协委员参会。据中国媒体报道，委员们今年最关切的话题包括影视文化、扶贫脱贫、儿童户籍、房价及广场舞等。                Wang Zhao/Agence France-Presse — Getty Images                周四政协会议开幕后，委员们准备离场。                                    David Maurice Smith for The New York Times                    在成都人民公园跳广场舞的女性。                    北...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160303/c03campaign/" target="nyt-mirror">“超级星期二”之后，谁来阻止特朗普？</a>
 </h2>
 <p>克鲁兹成了唯一似乎还有希望阻止他的共和党候选人，但对于共和党来说，他并不是一个理想的选项。民主党已经开始公开谈论特朗普获得提名的情形。                Damon Winter/The New York Times                在周二大胜之后，唐纳德·J·特朗普在位于佛罗里达州棕榈滩的马阿拉歌聚乐部举行新闻发布会。                                    Eric Thayer for The New York Times                    参议员马可·卢比奥的支持者参加在迈阿密举行的超级星期二集会。卢比奥只拿下...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160303/c03china/" target="nyt-mirror">数据显示中国煤炭消耗量连续两年下降</a>
-</h2>
-<p>根据中国国家统计局最新数据，中国2015年煤炭用量继续减少，支持了中国煤炭消耗正在接近峰值的估计。经济放缓、产能过剩是促成这种变化的原因之一。                Kevin Frayer/Getty Images                山西，一名男子推着三轮车，身后是附近煤电厂滚滚生起的浓烟。                                    Gilles Sabrie for The New York Times                    山西一处已被关闭的露天煤矿。                     北京——中国发布的新统计数据表明...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
