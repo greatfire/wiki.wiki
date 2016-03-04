@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7IC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国人寿命再创新高</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦统计局在对2012年到2014年的死亡率以及相关国民数据进行分析后，于周五发布报告:现在在德国出生的孩子将会面临漫长的人生， 新生男孩的预计寿命为78岁零两个月，女孩甚至会达到83岁零一个月。</p>
+<p>
+根据该报告，在过去的十几年里德国新生儿的预计寿命明显增长，男孩增长了两年零三个月，女孩增长了一年零六个月。一位统计人员表示，目前的数据显示德国人的寿命达到新高。</p>
+<p>
+<b>生活在巴符州的人寿命尤长</b></p>
+<p>
+德国老年人的寿命也在延长，65岁的男性人群的余寿提高到十七年零八个月，女性则更是高达21年左右。与十年前相比，这一年龄段的男性余寿增加了一年零五个月，女性为一年零两个月，前者的增长幅度略高于后者。</p>
+<p>
+在地区对比当中，巴符州的男性以79岁零5个月，女性近84岁的平均寿命居德国各联邦州之首。排在最后的是萨克森-安哈尔特州的男性以及萨尔州的女性，平均寿命分别为76岁零2个月和82岁零2个月。</p>
+<p>
+2014年德国死亡868356人，平均寿命78.1岁。其中40%死于心血管疾病，是死亡的主要原因。之后是癌症，2014年有四分之一死于该病。在男性中最常见的是消化系统和呼吸系统肿瘤，女性则以消化器官和乳腺癌居多。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I6xQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：大扫除时间</a>
 </h2>
 <p>
@@ -1088,73 +1110,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5ZB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美国共和党面临生存危机</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)希拉里·克林顿是"超级星期二"的大赢家，没有什么再能够阻止她。她赢得了太多党内代表以及超级党代表的支持。虽然桑德斯(Bernie Sanders)也在四个州内获得了多数支持，但他已经无法再对希拉里构成真正的挑战。</p>
-<p>
-在这场疯狂的选战中，我们静下心来，仔细观察一下这改写历史的一刻：超级星期二的结果，极有可能使得希拉里成为美国历史上第一位女性总统候选人。</p>
-<p>
-十多年来，希拉里一直在为成为总统而全力奋斗。丈夫的性丑闻、政治上的挫败都无法阻挡她。从她身上，我们能够看到，跌倒并不是什么坏事；跌倒了而不爬起来才是真正糟糕的事情。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E8%B6%85%E7%BA%A7%E6%98%9F%E6%9C%9F%E4%BA%8C/a-19087280" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国超级星期二</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>共和党的主要竞争者特朗普乘坐的飞机降落在俄亥俄州，在竞选活动中他重申了在美国和墨西哥之间建立隔离墙的承诺，这也是他的竞选纲领之一。 (02.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%85%E7%BA%A7%E6%98%9F%E6%9C%9F%E4%BA%8C%E5%A4%A7%E8%80%83-%E5%B8%8C%E6%8B%89%E9%87%8C%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%8C%E5%8F%8C%E8%BF%87%E5%85%B3/a-19086514" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"超级星期二"大考 希拉里、特朗普双双过关</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本次"超级星期二"初选的结果并不出人预料。民主党和共和党原本领先的两名候选人都拉近了与白宫的距离。希拉里·克林顿和唐纳德·特朗普在这场选举中取得胜利。然而失败者也并非没有希望。 (02.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>共和党是最大输家</b></p>
-<p>
-希拉里高度自律、意志坚强。她的这种坚强意志，不能只是被单纯地解读为对权力的渴望。她多年来，一直在为一个她所认为的更美好、更公正的世界而奋斗。如果没有她的贡献，奥巴马后来也无法推出全民医保计划。</p>
-<p>
-当然，人们不必与她的政治理念和总体经济思路保持一致。而"超级星期二"，就是对希拉里所做努力的回报。2016年，美国不只有特朗普。</p>
-<p>
-而星期二晚上的最大输家，不得不说就是共和党。和此前预期的一样，特朗普获得大胜，赢得了七个州的支持。克鲁兹(Ted Cruz)尽管如人所料赢得了德克萨斯州、略有意外地在俄克拉荷马州小胜，但是要想将特朗普拉下马，克鲁兹还需要一个奇迹才行。</p>
-<p>
-卢比奥(Marco Rubio)则依然处于被打败的地位。就算还有不少温和共和党人抱有一丝希望，认为这名来自佛罗里达的参议员通过近期对特朗普的攻击能够赚回一些人气，这场斗争看上去也已经失败了。</p>
-<p>
-对于自称"大老党"(Grand Old Party)的共和党而言，现在的局势已经非常、非常地棘手了。</p>
-<p>
-<b>再提名一个候选人？</b></p>
-<p>
-难道共和党最终真的要在党代会上提名特朗普成为总统候选人么？现在，已经有一些知名政客开始公开讨论拒绝支持特朗普的办法。而这办法就是再另外提名一个候选人。但是，如果各州党代表忽略之前的民意投票，又会让公众怎样看待共和党的民主理念？</p>
-<p>
-我们完全能够理解共和党现在的苦衷，但是：想要把选举真正当回事，就必须接受选举的结果，不论这结果是多么地令人痛楚。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19087641/18846743" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18846743_404,00.jpg" alt="Pohl Ines Kommentarbild App " title="德国之声驻华盛顿记者Ines Pohl"></a>
-<p>德国之声驻华盛顿记者Ines Pohl</p>
-</div> <p>
-而且，特朗普很早就宣布，必要时他会以独立参选人的形式参与总统选举。他会以无党派人士的身份来证明，没有人能够阻挡他，哪怕是他曾经为之奋斗的共和党。而共和党要是最终决定忽略民意、另举他人，就会陷入一场事关存亡的信任危机。这真是叫人进退两难。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

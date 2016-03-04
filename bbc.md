@@ -39,7 +39,7 @@
 </h2>
 <p>中国人大政协两会开幕，BBC中文网记者江川在北京追踪报道最新消息，万勿错过。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160304_fooc_france_piston_help" target="bbc-mirror">记者来鸿：人在法国“有后门”一样重要</a>
 </h2>
