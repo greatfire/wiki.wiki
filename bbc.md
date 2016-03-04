@@ -63,13 +63,13 @@
 </h2>
 <p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_uk_france_drone" target="bbc-mirror">英法投资20亿欧元继续研发无人战机</a>
 </h2>
 <p>法国政府发表声明说，法英两国签署一项协议，投资20亿欧元，研发下一代无人驾驶战机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160303_uk_nuclear_submarine" target="bbc-mirror">英将斥资6.42亿英镑研发新一代核潜艇</a>
 </h2>
