@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_south_china_sea_us_carrier_group" target="bbc-mirror">美媒：美核动力航母战斗群驶入南海</a>
+</h2>
+<p>美国海军官员证实，美军航空母舰“斯坦尼斯号”（USS John C.Stennis）战斗群与数艘驱逐舰和巡洋舰已由西太平洋驶入南海。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160303_uk_france_drone" target="bbc-mirror">英法投资20亿欧元继续研发无人战机</a>
 </h2>
 <p>法国政府发表声明说，法英两国签署一项协议，投资20亿欧元，研发下一代无人驾驶战机。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>香港独立电影《十年》谈论香港“不想见到的将来”引发各界热议“本土主义”，观众、导演、制片人各抒己见。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160303_cambodia_china_arrest" target="bbc-mirror">中柬联手破电信诈骗案38名中国人被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_domestic_abuse" target="bbc-mirror">中国反家暴法实施 受害者讲述痛苦经历</a>
 </h2>
 <p>BBC在北京的记者采访了曾忍受丈夫暴力对待十年的一名妇女，讲述寻求公义的困难。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_nkorea_china_bridge" target="bbc-mirror">视频：对朝制裁生效前 BBC记者丹东见闻</a>
-</h2>
-<p>联合国安理会以加强制裁措施回应朝鲜的最新核试。朝鲜主要贸易伙伴中国也投赞成票。此前，BBC记者走访了中朝交界的辽宁丹东，一探究竟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
