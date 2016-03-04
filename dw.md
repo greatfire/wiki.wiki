@@ -17,6 +17,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7LF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗警告欧洲面临“阿拉伯入侵”？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"我们现在可以说正面临一场阿拉伯人的入侵。这是社会现实。"这段话并非出自某位欧洲极右翼政客的口中，而是来自被视为立场较为"左倾"的天主教教宗方济各。周五，梵蒂冈报纸《罗马观察报》（Osservatore Romano）报道称，方济各在周二接见一个法国社会运动团体时谈到数百万难民涌入欧洲的话题，并作出以上表示。</p>
+<p>
+但是，方济各强调，那些试图以此煽动民众恐惧心理的极右翼力量注定无法得逞。因为，"正如欧洲在其历史上已经见证过多次入侵一样，欧洲始终能够战胜自己，超越自己，并最后通过文化交流而重新壮大。"</p>
+<p>
+据《罗马观察报》报道称，方济各同时提醒欧洲各国，必须抛弃自私自利的想法，齐心协力应对难民危机，"必须坐到谈判桌边，同时意识到，有时候只有作出一些牺牲，才能得到皆大欢喜的结局。"</p>
+<p>
+方济各认为，有鉴于目前面临的社会和政治变迁，欧洲更应珍视自身的文化根基。"如果忘却历史，欧洲就会被削弱。"欧洲民目前缺乏一个类似法国前总理舒曼（Robert Schuman）或德国前总理阿登纳（Konrad Adenauer）那样的领袖人物。在二战之后，他们两人是推动欧洲统一进程的先行者。</p>
+<p>
+教宗方济各原名伯格里奥（Jorge Mario Bergoglio），2013年3月在前任教宗本笃十六世退位后成为天主教最高领袖。去年年底，卡尔奖委员会决定
+<a href="http://dw.com/zh/%E6%95%99%E5%AE%97%E6%96%B9%E6%B5%8E%E5%90%84%E8%8E%B72016%E5%B9%B4%E5%BA%A6%E5%8D%A1%E5%B0%94%E5%A5%96/a-18936906">将2016年的奖项授予教宗方济各</a>。该奖宗旨便是褒奖为欧洲统一做出特殊贡献的人士和组织。今年的颁奖仪式将于今年5月6日在罗马举行。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7IQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS前德国籍成员获刑4.5年</a>
 </h2>
 <p>
@@ -995,110 +1015,6 @@ rechts
 同时，默克尔也对难民喊话，指出难民必须进入指定的难民营。"难民没有权利说'我有进入某一个特定的欧盟成员国避难'。"德国总理由此暗示，德国不会再像去年9月那样，将难民直接从巴尔干国家接至德国。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I5eu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：涡轮式的资本主义中的“美人鱼”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《世界报》发表了和德国经济研究所所长许特尔(Michael Hüther)进行的专访。许特尔对当前中国经济的困境以及未来发表了他个人的看法。</p>
-<p>
-许特尔向《世界报》表示："我很担心中国的经济情况，但是我的担心完全不仅仅局限于眼下的棘手问题。我们在中国看到的，不是短期的经济发展下滑，不是说在这之后经济发展又会强势复苏。目前来看不会出现这种情况。"</p>
-<p>
-<b>被高增长惯坏了？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19087996/15667264" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15667264_404,00.jpg" alt="Michael Hüther Direktor des Instituts der Deutschen Wirtschaft Köln" title="德国经济研究所所长许特尔(Michael Hüther)"></a>
-<p>德国经济研究所所长许特尔(Michael Hüther)</p>
-</div>
-<p>《世界报》的记者随后问道："无论如何，中国的经济增速还是强于德国。我们是不是被过去的高增长给惯坏了？" 许特尔对此表示："当然，一个经济体肯定不可能长期以10%的速度增长。当然，目前水平基础上的6%比十年前的10%要多。但重要的是未来的方向：我们完全不知道未来的发展会走向何方。中国的政治和经济制度促进了过去30年来的爆炸式发展。但现在这种制度起到了刹车的作用。"</p>
-<p>
-许特尔分析称："中国已经渡过了市场经济开放的阶段，这种开放在过去十年中带来了财富的巨大增长。但政府的宏观调控作用依然很明显。从80年末江泽民领导下的改革开放起步到现在已经过去了35年，但如今有关经济的讨论仍然围绕着国有企业。我们所讲的是国有企业的竞争力低下，以及国有银行的信贷政策在政治压力下向国有企业提供条件优惠的融资。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E7%9A%84%E9%AB%98%E8%B0%83%E5%A4%84%E7%BD%9A/a-19085634" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京的"高调处罚"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>被誉为"任大炮"的中国地产大亨任志强，因常在网上发表争议性言论，其微博帐号不久前遭当局关闭。周二（3月1日），德国多家媒体也关注了这场来自北京的"高调处罚"。 (01.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%90%E8%A7%82%E5%92%8C%E8%B0%90%E7%9A%84g20%E5%8D%B1%E6%9C%BA%E5%B3%B0%E4%BC%9A/a-19082978" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：乐观和谐的G20“危机峰会”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>刚刚在上海落下帷幕的G20国集团财长和央行行长会议是本周伊始德语媒体关注的话题。从传统来说争执不断的这一会议到了中国就和谐一片的现象是各媒体关注的焦点。 (29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E8%A7%92%E8%89%B2/a-19079649" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的新角色</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>刚刚落幕的G20峰会吸引了《商报》的目光。该媒体指出，中国在G20中扮演的角色发生了变化"北京不再是增长动力，而成了一个不稳定因素。" 《法兰克福汇报》则注意到北京取消封闭式小区的计划。 (27.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%87%91%E9%92%B1%E4%B8%8E%E6%9D%83%E5%8A%9B/a-19078238" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：金钱与权力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京成为"富豪之都"的新闻引起了《南德意志报》的关注，大多数亿万富豪钱从何来？而《新苏黎世报》则注意到澳大利亚做出增加国防开支的决定，认为此举是向中国亮出自信。 (26.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%BE%80%E4%BD%95%E5%A4%84%E5%8E%BB/a-19075509" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国往何处去？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经济改革何去何从，政府究竟愿不愿意放权，这是德语媒体评论中国经济时最关注的话题。然而种种迹象显示，共产党无意选择市场自由化的道路。 (25.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>《世界报》就此发问："您觉得这个涡轮式资本主义的国家仍然不够市场经济吗？" 许特尔回答说："或许中国有一种涡轮式的资本主义，但实际上现在真的到了中国必须做出决定的时候，它必须决定是否想成为市场经济体。到目前为止，政府主导着整个体制，非常强权。没有政治上的自由，没有法治，没有可靠的司法体系，中国就无法建立一个长期有效的市场经济。如果中国无法从政治上做到这点，也就无法一跃成为发达经济体。"</p>
-<p>
-然而《世界报》指出，中国的强权体制并没有阻止德国公司在那里投资。许特尔回忆过去，分析称："当然，那时候大家觉得中国政府作决定的速度很快，让人非常满意，他们也很享受迅速得到服务的感觉。但作为一个企业家，你必须接受在民主的环境下，必须给讨论留下时间。我作为企业家也必须面对公民社会组织的监督。在中国，刚开始的时候我不用这么做。但从长远的角度来说，你支持的是一个没有可持续性的政策。最后你还是要为此付出高昂的代价。仅腐败持续这一点，就会导致这样的结果。"</p>
-<p>
-采访记者最后断言，许特尔要求的改革在接下来的几年内不会发生。作为德国一大经济智囊机构的负责人，许特尔也表示："我不认为中国的领导层真的想推行这些改革。但这不仅仅对于中国人来说是坏消息，对于经济来说也是如此。因为只要不改革，经济发展就会不断遭遇阻碍。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19087996/18726731" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18726731_401,00.jpg" alt="China Film Monster Hunt" title="中国影院的票价时常高出德国一倍"></a>
-<p>中国影院的票价时常高出德国一倍</p>
-</div> <p>
-<b>外国人眼中的中国式幽默</b></p>
-<p>
-在中国的改革和经济面临困境的同时，电影票房市场却继续井喷式增长。《法兰克福汇报》观察到了这种现象，发表了题为"中国首次成为全球最大电影市场"的文章。</p>
-<p>
-文章在引言部分写道："今年二月，中国的电影票房收入首次超过美国。要感谢一个反对资本主义的美人鱼。中国的电影票房飞速发展才刚刚开始。"</p>
-<p>
-作者在文章的开头首先质疑了中国人的幽默感，写道："中国人的幽默感是一个有争议的问题。在那里生活的外国人经常怀疑中国人到底有没有幽默感。因为像"一个打伞的人是什么？他是一只蘑菇。"这样一个笑话就能逗乐几十亿人。"</p>
-<p>
-<b>周星驰是中国版</b><b>Til Schweiger</b><b>？</b></p>
-<p>
-"但事实是，中国自己制作的喜电影'美人鱼'准确的击中了中国人的幽默感……一位名叫'水母丁'（音）的观众在中文版的互联网电影资料库（IMDB）评论说：'周星驰的电影好就好在，刚开始的时候整个影院都在笑。但笑过之后又能感到一丝悲伤。'导演知道如何将幽默和内涵联系在一起。专业影评人士觉得周星驰有点像中国版的提尔·史威格（Til Schweiger 德国大众影星）。但广大中国观众和史威格的德国粉丝可不觉得这有什么不妥。"</p>
-<p>
-随后作者试着分析中国电影市场2月份票房收入首次超过美国，成为全球第一大电影市场的原因写道："电影'美人鱼'上映时间正值中国农历春节，这也是中国电影市场收入最高的一个月。许多从东部海岸城市回老家过年的年轻人为了躲避家长的谆谆教导，逃往电影院。要不然家长们就会打听孩子们什么时候打算结婚，工作单位什么时候批准升职。在中国许多城市，'美人鱼'的电影票在猴年的第一个星期里就被销售一空。"</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
