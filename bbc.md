@@ -81,7 +81,7 @@
 </h2>
 <p>香港警务处警察公共关系科周五（3月4日）发布消息说，他们已于当天与从大陆返港的铜锣湾书店创办者之一吕波会面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_britain_focus_wedding" target="bbc-mirror">漫话英伦：婚礼上来的都是“贵人”</a>
 </h2>
