@@ -27,7 +27,7 @@
 </h2>
 <p>中国全国人大四次会议的副秘书长、前外交官傅莹对“维权律师”的说法表示质疑，并指司法部门会依法处理。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_north_korea_leader_unclear_readiness" target="bbc-mirror">金正恩：朝鲜将随时准备使用核武器</a>
 </h2>
