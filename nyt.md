@@ -80,7 +80,7 @@
 </h2>
 <p>万达旗下的AMC娱乐将以7亿多美元的现金收购卡麦克影院。并购之后形成的院线将有超过600家影院，规模超过目前的全美龙头帝王娱乐。                David Goldman/Associated Press                亚特兰大的一家卡米克影院。该公司将被由中国大连万达集团控股的AMC娱乐有限公司(AMC Entertainment Holdings)收购。                AMC娱乐(AMC Entertainment)周四表示，该公司将在一次重大的影院控股公司合并中，以7亿3700万美元现金收购卡麦克影院(Carmike Cinemas)，形成...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03plane/" target="nyt-mirror">莫桑比克海岸发现疑似MH370飞机残骸</a>
 </h2>
