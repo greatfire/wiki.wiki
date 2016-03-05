@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_turkey_police_newspaper_raid" target="bbc-mirror">土耳其警方突击搜查反对派报纸引发抗议</a>
+</h2>
+<p>伊斯坦布尔《时代报》（Zaman）被法庭颁令收归政府管控之后几小时，土耳其警方突击进入报社搜查，事件引发抗议，警方施放催泪弹。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_health_zika_research" target="bbc-mirror">实验室研究：寨卡病毒“杀死”脑部细胞</a>
+</h2>
+<p>研究人员发现，寨卡病毒能够杀死发育中的脑部组织，为此病毒与“小头症”的关系提供了一种证据。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160305_china_two_sessions_growth_target" target="bbc-mirror">中国两会：全国人大定下新一年经济增长目标</a>
 </h2>
 <p>中国总理李克强在全国人大年度会议上公布，中国将2016年的国内生产总值（GDP）增长目标定在6.5%-7%。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>欧盟在声明中说，“我们的目标是在12月前解除所有内部边界管制，以便2016年底前回复正常运作的申根区。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_simpson_murder_knife" target="bbc-mirror">辛普森杀妻案新进展 警方检验疑似凶刀</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击中国两会</a>
 </h2>
 <p>中国人大政协两会开幕，BBC中文网记者川江在北京追踪报道最新消息，万勿错过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160304_fooc_france_piston_help" target="bbc-mirror">记者来鸿：人在法国“有后门”一样重要</a>
-</h2>
-<p>在中国，关系就是生产力。在法国，关系也是润滑剂。派驻巴黎20年，记者总算有机会利用工作之便、为孩子走了一次后门！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_republican_debate_attack" target="bbc-mirror">美国大选：共和党候选人群起“围攻”特朗普</a>
-</h2>
-<p>美国总统大选候选人特朗普在共和党候选人辩论遭围攻。一天前，共和党的大老呼吁选民不要支持特朗普。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
