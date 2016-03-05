@@ -27,7 +27,7 @@
 </h2>
 <p>欧盟在声明中说，“我们的目标是在12月前解除所有内部边界管制，以便2016年底前回复正常运作的申根区。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_simpson_murder_knife" target="bbc-mirror">辛普森杀妻案新进展 警方检验疑似凶刀</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>欧盟总部发表声明说，在安理会决议对朝鲜制裁的名单上，欧盟额外增加了16个人和12家公司。但是欧盟没有披露这些个人和实体的名字。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_japan_china_defence" target="bbc-mirror">日本智库发报告分析中国军事最新动向</a>
 </h2>
