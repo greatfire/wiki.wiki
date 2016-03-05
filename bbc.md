@@ -45,7 +45,7 @@
 </h2>
 <p>欧盟总部发表声明说，在安理会决议对朝鲜制裁的名单上，欧盟额外增加了16个人和12家公司。但是欧盟没有披露这些个人和实体的名字。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_japan_china_defence" target="bbc-mirror">日本智库发报告分析中国军事最新动向</a>
 </h2>
