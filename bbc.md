@@ -51,7 +51,7 @@
 </h2>
 <p>近来，印尼先有一位前部长呼吁杀死同性恋，接着又有医学研究机构形容跨性别主义为精神病。BBC印尼语组记者实地采访报道这场突来的社会风波。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_simpson_murder_knife" target="bbc-mirror">辛普森杀妻案新进展 警方检验疑似凶刀</a>
 </h2>
