@@ -140,7 +140,7 @@
 </h2>
 <p>“全民基本收入”的提倡者认为，机器人取代人类从事各种工作将是科技带给社会的一份礼物。到那时，工作不再是必须，每个人都可以领到一份政府发给的基本收入。                Stuart Goldenberg                                                    Boston Dynamics                    波士顿动力公司的阿特拉斯机器人                                        Martin Klimek                    给创业公司提供种子轮投资的Y Com...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03coffeecup/" target="nyt-mirror">“咖啡谋杀案”让印尼餐馆生意兴隆</a>
 </h2>
