@@ -50,7 +50,7 @@
 </h2>
 <p>专家们惋惜，如果美国人和他们的医生早些重视区分碳水化合物是否健康的升糖指数，美国就不会有那么严重的肥胖问题及相关疾病。爱吃白米饭的中国人，从中能吸取怎样的教训？                Paul Rogers                                哈佛大学公共卫生学院(Harvard T. H. Chan School of Public Health)的营养与流行病学教授胡丙长(Frank B. Hu)博士告诉我，“对饮食建议的过度简化导致了人们对所有脂肪都存在恐惧心理，在很大程度上造成了时下很多美国人面临的营养学困境。从20世纪70年代起，越来越多来自动物和人...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160304/c04iht-edcartoon/" target="nyt-mirror">三K党的新面孔（漫画）</a>
 </h2>
