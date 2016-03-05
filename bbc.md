@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_pakistan_police_halt_child_marriage" target="bbc-mirror">巴基斯坦警方阻止一名10岁女童结婚</a>
+</h2>
+<p>巴基斯坦警方称，他们阻止了当地一名10岁女童结婚，她原本要为解决家族纷争而嫁给一名14岁的少年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_turkey_police_newspaper_raid" target="bbc-mirror">土耳其警方突击搜查反对派报纸引发抗议</a>
 </h2>
 <p>伊斯坦布尔《时代报》（Zaman）被法庭颁令收归政府管控之后几小时，土耳其警方突击进入报社搜查，事件引发抗议，警方施放催泪弹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击报道两会</a>
 </h2>
 <p>中国人大政协两会开幕，BBC中文网记者江川在北京追踪报道最新消息，万勿错过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击中国两会</a>
-</h2>
-<p>中国人大政协两会开幕，BBC中文网记者川江在北京追踪报道最新消息，万勿错过。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
