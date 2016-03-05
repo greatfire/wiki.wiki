@@ -39,7 +39,7 @@
 </h2>
 <p>84岁的传媒大亨默多克在伦敦与59岁的演员兼模特儿霍尔小姐在伦敦结婚。默多克在推特上发帖说，他是“世界上最幸运和快乐的男人”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_eu_nkorea_sanctions" target="bbc-mirror">欧盟加大对朝鲜制裁 涉16人及12家公司</a>
 </h2>

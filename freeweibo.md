@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM 1970年3月5日，遇罗克在北京工体的十万人大会上，被宣判死刑并处决，他在1966年写下著名的《出身论》，批判血统论(老子英雄儿好汉，老子反动儿混蛋)。在遇罗克的祭日，重温北岛写给遇罗克的诗歌：我只能选择天空 决不跪在地上 以显出刽子手们的高大。[蜡烛][蜡烛][蜡烛]<br><img src="http://ww2.sinaimg.cn/large/006j4IW2gw1f1lnherk7xj30c71xdwln.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3949523992132056" target="freeweibo-mirror">图七真是做大死！//@老柴-G世界NG更新官网了吗:一颗赛艇…</a>
 </h2>
