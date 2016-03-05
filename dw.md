@@ -215,7 +215,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7ii?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将兼党主席 利弊待检验</a>
 </h2>
