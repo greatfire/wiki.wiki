@@ -27,7 +27,7 @@
 </h2>
 <p>美国科学家在夏威夷附近海域发现可能是新品种的章鱼，这种半透明的章鱼外表酷似卡通动画人物小精灵“卡斯柏”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_murdochhall_weddingupdate" target="bbc-mirror">默多克在伦敦“记者教堂”举行结婚典礼</a>
 </h2>
