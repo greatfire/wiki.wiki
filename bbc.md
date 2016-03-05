@@ -51,7 +51,7 @@
 </h2>
 <p>日本防卫省智库发表报告称，中国为确保在海洋权益和领土问题上的优势，正在试图提高海、空军等在更广范围内的行动能力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_japan_halts_okinawa_base_expansion" target="bbc-mirror">日本同意停止美军普天间基地搬迁行动</a>
 </h2>
