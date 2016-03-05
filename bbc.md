@@ -69,7 +69,7 @@
 </h2>
 <p>马来西亚前领导人马哈蒂尔、马国反对派领袖以及一些执政党成员周五（3月4日）呼吁该国总理纳吉布下台。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_gch_nkorea_inventions_gch" target="bbc-mirror">不只是核武：朝鲜产的“怪异发明与创新”</a>
 </h2>
