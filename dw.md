@@ -103,7 +103,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7rz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：权力欲与大清洗</a>
 </h2>
@@ -306,7 +306,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Aw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民不嫌多！土小城欲申请"诺贝尔和平奖"</a>
 </h2>
