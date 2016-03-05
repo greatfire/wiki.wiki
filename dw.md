@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7OG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德累斯顿“十字合唱团”800岁啦！</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）“十字合唱团”以一个在森柏歌剧院的庆祝仪式开启一系列对这个纪念日的庆祝。联合萨克森州的国家管弦乐团，合唱团会表演包括格奥尔格·弗里德里希·韩德尔（Georg Friedrich Händel）、卡尔·马利亚·冯·韦伯（Carl Maria von Weber）、約翰·塞巴斯蒂安·巴赫（Johann Sebastian Bach）以及早期的合唱团指挥霍米柳斯（Gottfried August Homilius）的作品。联邦议院议长拉默特（Norbert Lammert）和萨克森州州长提里希（Stanislaw Tillich）将会在仪式上致词。</p>
+<p>
+“我们会展示我们是谁，以及我们未来将如何继续发展”，合唱团指挥克莱勒（Roderich Kreile）在谈及本次音乐会的曲目时说。这是周年庆典的前奏，德累斯顿市也会纪念圣十字教堂和圣十字学校成立800周年。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101347/c-19094652/19093138" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19093138_401,00.jpg"></a>
+
+</div> 
+<p>
+圣十字教堂和圣十字学校是今天拥有130名9-19岁成员的十字合唱团的大本营。圣十字学校，也就是今天的圣十字高中，从创立伊始最重要的任务之一就是，为圣十字教堂的礼拜仪式歌曲进行训练。迄今为止，合唱团已多次负责圣十字教堂的晚祷和主日崇拜的音乐环节。</p>
+
+<p>
+<strong>著名的声音</strong><strong>，</strong><strong>多样的曲目</strong></p>
+<p>
+十字合唱团的成员每年多次进行国际巡演，比如前往以色列、加拿大、日本、南非和美国。此外也参加国际音乐节以及电台和电视台的录音。他们蜚声国际不仅是因为他们特别的声音，也是因为他们多样的曲目，从早期巴洛克作品，直到当代音乐。</p>
+<p>
+大多数合唱团成员直到高中毕业，都住在合唱团的寄宿学校里。学校的日常生活包括了声乐课、器乐课和每天的排练时间。此外，合唱团成员还必须应对和其他学校学生一样的学习内容。除了学习和音乐以外的时间，几乎没有。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101347/c-19094652/19093144" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19093144_401,00.jpg"></a>
+
+</div> 
+<p>
+<strong>有争议的周年纪念日</strong></p>
+<p>
+为了这个周年庆祝，合唱团成员必须进行大约100场演出。德累斯顿庆祝的高潮是4月15到24日，圣十字教堂在这天会迎来联邦总统高克（Joachim Gauck）的到访。尽管如此，关于周年纪念并非毫无争议。历史学家批评说，圣十字合唱团第一次被以书面的形式提及是在1371年。事实上，合唱团的年龄在历史上并不能精确地有据可查。这也导致合唱团的“七百大寿”曾五次被庆祝：1916年，1926年，1931年，1937年，以及1947年。</p>
+<p>
+合唱团指挥克莱勒解释现在合唱团庆祝800周年的原因是，“总得确定个日子”。而且，合唱团和德累斯顿市一样古老。不管合唱团到底成立了多少年——他始终是世界上最古老的男童声合唱团，而且他的音乐水准是毋庸置疑的。</p>
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I7Aw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民不嫌多！土小城欲申请"诺贝尔和平奖"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）基利斯市长在城市繁华地段悬挂的横幅标语上写着："基利斯有9万居民和12万叙利亚客人。基利斯应获得诺贝尔和平奖的殊荣。"</p>
+<p>
+是的，基利斯得难民数量比城市本身的人口数量还多，市长为此感到无比骄傲。土耳其执政党"正义与发展党（AKP）"、土耳其议会人权委员会主席于斯廷（ Ayhan Sefer Üstün）现在已正式提出应把"诺贝尔和平奖"授予基利斯，他说："基利斯是的是一个善良之城，一个和平之城，一个友爱之城。我们希望城市能因这些品质获得'诺贝尔和平奖'这顶皇冠的加冕。"</p>
+<p>
+基利斯是土耳其南部的边陲小镇，常常被人嘲笑为是一座昏睡过去的小地儿。现在，基利斯因从邻国叙利亚接受大量难民的欢迎态度，成为了全土耳其的榜样。一位基利斯人这样说道："土耳其许多地方出现了骚乱和冲突，但基利斯没有。我们正试图用一切措施防止问题的发生。"</p>
+<p>
+另一位基利斯民众表示，"我们应该获得诺贝尔奖。5年来，基利斯得居民为难民提供工作和食物，腾出自己的房间，供他们住宿，捐赠地毯和家具。在这里没有激烈的对抗。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19093826/19049753" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19049753_401,00.jpg" alt="Grenze Türkei Syrien Flüchtlinglager bei Kilis" title="基利斯的叙利亚难民营"></a>
+<p>基利斯的叙利亚难民营</p>
+</div> 
+<p>
+<b>租金上涨</b></p>
+<p>
+然而，市民和叙利亚"客人"的相处也并非一帆风顺。基利斯房屋的部分租金已上涨了四倍。当地人到医院看病要等上很久，原因是难民潮的涌入增加了医院的负担。尽管如此，基利斯仍保持着和平的秩序。一位叙利亚人告诉记者，"我们感谢上帝。基利斯人待我们真的很好，我们就像兄弟一样。"</p>
+<p>
+尽管这样的言辞听上去十分悦耳，然而许多逃到基利斯的难民却质疑他们能否真的在基利斯开始新生活，也许他们并不情愿留在当地，而是继续逃往欧洲其他国家。</p>
+<p>
+<b>给默克尔19米长的联名信</b></p>
+<p>
+基利斯市长卡拉（ Kara）呼吁，欧盟必须为基利斯提供帮助，为该市建设新的住宅和学校。卡拉希望向欧盟的政治家介绍他的计划，尤其是他信任的政治家--德国总理默克尔。卡拉说，"在难民问题上，默克尔是一个坚定、人性化和敏感的政治家。我们也想邀请默克尔到基利斯来，让她亲自体验这里的共融文化，感受这里的和谐气氛，从而支持基利斯申请诺贝尔和平奖。"</p>
+<p>
+基利斯给默克尔的邀请信长达19米。原因是，信上不仅有基利斯市长的签名，还有该市数千居民和难民的联署签名。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7df?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">房价飞涨 刚需还是“忽悠剧”？</a>
 </h2>
 <p>
@@ -58,7 +144,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7dY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军力改革面面观</a>
 </h2>
@@ -846,126 +932,6 @@ rechts
 欧洲经济研究中心（ZEW）的负责人弗斯特（Clemens Fuest）认为，类似韦泽上述表述也会误导德国民众，让民众认为政府没有因为解决难民危机增加支出就在其他领域在德国民众身上省钱，因为"可以确定的是，如果在进入德国的难民身上花钱，就意味着，剩下的可支配的钱会变少。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I6am?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全国人大召开在即 立法过程悄悄变化</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)潘宇舟(Matthias Stepan)认为，本年度全国人大的最重要议题是"十三五规划"的审议与发布。经济结构转型、环境保护、可持续发展、社会公正、军事改革、司法改革也是此次人大的重点内容。</p>
-<p>
-潘宇舟指出，对于中国的邻国而言，中国的2016年度军费预算尤其引人注目。外界预计，尽管中国经济增长幅度放缓，军费增长率依然会达到两位数。潘宇舟认为，相比单纯的军费数字，习近平力推的全面军队改革才是更为重要的内容。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19091584/17820345" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17820345_404,00.jpg" alt="Matthias Stepan, Co-Leiter Forschungsbereich Politik Merics" title="潘宇舟是德国墨卡托中国研究中心的政治、社会、媒体课题研究部副主任"></a>
-<p>潘宇舟是德国墨卡托中国研究中心的政治、社会、媒体课题研究部副主任</p>
-</div> <p>
-<b>先立法再改革</b> <b>人大重要度提升</b></p>
-<p>
-在法治国家建设方面，潘宇舟也注意到了一个新趋势。他指出，从前中国往往是在长期的政治试验之后，再进行立法；而现在习近平希望立法能够先行一步，及早地让各参与方能够明确了解具体的法律状态。潘宇舟认为，这种做法将提升全国人大的重要性，让相关的讨论能够更多地在法律层面上进行，而不再是单纯地参考地方经验。</p>
-<p>
-潘宇舟还指出，目前，许多议会性质的工作已经是由170人的全国人大常委会进行，而不再是由3000人的人大全会进行，这也有可能提升政治进程的效率。最近的实例就是《反家庭暴力法》的出台：人大常委会去年12月第二次审议后，就迅速颁布了该法律，并于今年3月生效。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E5%A4%A7%E4%BD%BF%E5%8F%91%E8%81%94%E5%90%8D%E4%BF%A1-%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%96%B0%E6%B3%95/a-19083853" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">多国大使发联名信 关注中国新法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社报道，德国、美国、加拿大、日本大使联合向中国公安部长郭声琨致信，对中国的新《反恐法》和另外两项法案草案表达不安。欧盟驻华大使史伟也写信表达了相似的担忧。 (01.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%A4%E9%AB%98%E5%B7%A5%E4%BD%9C%E6%8A%A5%E5%91%8A%E5%8F%8D%E5%AF%B9%E7%A5%A8%E6%95%B0%E6%88%90%E6%B0%91%E6%84%8F%E6%99%B4%E9%9B%A8%E8%A1%A8/a-19089342" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“两高”工作报告反对票数成民意晴雨表</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>即将开幕的人大会议上，对最高法院和最高检察院的工作报告的表决通过率或许是反映中国体制改革和政治气氛的一个指数。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E5%9C%A8%E5%8D%B3-2016%E5%B9%B4%E9%A6%96%E8%B5%B7%E8%97%8F%E4%BA%BA%E8%87%AA%E7%84%9A/a-19086826" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国两会召开在即 2016年首起藏人自焚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据美国媒体报道称，近日又有一名藏族僧侣为抗议中共统治自焚身亡。这是2016年首次发生类似事件。与此同时，中国两会即将召开，身份仍存争议的班禅喇嘛接受中共统战负责人接见。 (02.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>透明度依然不足</b></p>
-<p>
-潘宇舟也注意到了本周，美国、德国、加拿大、日本、欧盟都致信中国政府，对《反恐法》以及《网络安全法》草案和《境外非政府组织管理法》草案表示担忧。潘宇舟认为，中国政府不太会对此作出公开回应，更不会改变主意，相反会觉得受到了挑战，更是加快立法流程。这位政治学者同时也指出，公开信说明外国政府越发地对中国的立法感到担忧。他猜测，从前外国政府能够通过不公开的渠道，在重要法律出台前同中国政府沟通，但现在这些渠道可能已经被关闭。</p>
-<p>
-全国人大工作的透明度也是潘宇舟所关注的领域。他认为，真正公开的只有人大全会的表决结果，更为重要的人大常委会，外界却知之甚少。比如，去年12月出台的《反恐法》，人大常委会内部是否对此有过争议？外界对此无从知晓。</p>
-<p>
-此外，潘宇舟还注意到了全国人大的一项新变化：新补选的人大代表，需要向宪法宣誓。他认为，这一具有象征意义的举措，旨在让人大代表明白他们首先要对宪法负责。理论上，人大代表今后可以忠于宪法为由，对涉嫌违宪的法律草案说不。潘宇舟表示，宪法宣誓能对立法过程起到多大作用，目前还不明朗，但是中共当局显然没有取消这一做法的意愿。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I6Sa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《安妮日记》首次被德国人搬上银幕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当20世纪福克斯公司出品的《安妮·弗兰克日记》（The Diary of Anne Frank）1959年在德国上映之际，一家德国大报愤愤不平地问道："为什么德国制片人老是把这个素材让给美国人来拍呢？"当年由乔治·史蒂文斯（George Stevens）执导的影片在许多影评人和观众看来过于落入了好莱坞电影的俗套。半个多世纪之后，德国导演施泰因毕希勒（Hans Steinbichler）执导的《安妮日记》终于和观众见面了。</p>
-<p>
-该片不久前在第66届柏林电影节上主要以青少年为对象的"世代"（Generation）单元上举行了首映，3月3日起在德国影院上线。施泰因毕希勒的《安妮日记》以传统的手法讲述了这个尽人皆知的故事，虽不追求艺术上的新高度，却手法朴素，演员演技扎实，流畅易懂又不乏戏剧张力，很适合作为历史教材走入课堂。</p>
-<p>
-"《安妮·弗朗克日记》是德国历史上一部杰出的文献，我们一直不解的是为什么没有德国人把它拍成电影。"制片人纳克什班迪（M. Walid Nakschbandi）和索维涅（Michael Souvignier）在首映前表示："我们觉得，现在到了这样做的时候了。"片中的安妮·弗兰克由年仅15岁的雷雅·凡艾肯（Lea van Acken）饰演，德国大牌影星Ulrich Noethen和Martina Gedeck分别扮演安妮的父母。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19091076/19004014" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19004014_401,00.jpg" alt="Deutschland Film Das Tagebuch der Anne Frank"></a>
-
-</div> <p>
-<b>恐怖时期的花样年华</b></p>
-<p>
-影片基本按时间顺序讲述了犹太人弗兰克一家的故事。弗兰克夫妇和两个女儿1934年从德国法兰克福移居荷兰阿姆斯特丹，在荷兰被纳粹德国占领后，他们一家藏身于市区一所房子的阁楼上，一家四口和另外四名逃避纳粹追捕的犹太人挤在同一套公寓里。安妮13岁生日得到的一件礼物是一本日记本，于是她开始写下自己的经历和想法。</p>
-<p>
-导演施泰因毕希勒和剧本作者布莱纳斯多弗尔（Fred Breinersdorfer）以安妮的日记为基础，参考了弗兰克家的其他原始记录并作了大量的调查，将这些事实融入影片情节。但两位电影人也有自己的侧重点。施泰因毕希勒说："对我来说有关键的两点，一是完全的主观化，二是把日记变成口头讲述。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19091076/19082137" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19082137_404,00.jpg" alt="Auschwitz Prozess Anne Frank" title="真实的安妮·弗兰克"></a>
-<p>真实的安妮·弗兰克</p>
-</div> <p>
-这位导演说，写下这些日记的是一个"聪明但又很普通的女孩"。对他而言重要的是把安妮"从一个半神化的高高在上的宝座上解放出来"。影片细腻地描写了一个成长中少女的内心世界，包括她青春期的躁动不安。阁楼上的夹缝求生于是不再仅仅是纳粹迫害之下那个令人恐惧、压抑的视角。</p>
-<p>
-这样一部展现一个15岁少女内心世界的电影也很容易被青少年观众所认可。制片人表示："安妮不仅是一个纳粹专制的受害者，她首先是一个热爱生活、有感情有希望的女孩子。"而她却被剥夺了过一个普通人生活的权利。</p>
-<p>
-<b>历史与现实之间</b></p>
-<p>
-在阁楼上躲藏两年多后，这个犹太人秘密藏身地被发现。安妮一家被送进了集中营，二战结束时只有她父亲一人得以幸存。</p>
-<p>
-由重大历史事件、文学名著或《安妮·弗兰克日记》这样的历史文献拍成的电影往往过若干年就重拍一次。其好处在于新版总能吸引新一批观众。设想，今天的年轻人会喜欢看好莱坞50年代拍的悲情黑白片版《安妮日记》吗？大概不会。施泰因毕希勒的片子则有可能吸引他们。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19091076/19004016" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19004016_401,00.jpg" alt="Deutschland Film Das Tagebuch der Anne Frank" title="《安妮日记》剧照"></a>
-<p>《安妮日记》剧照</p>
-</div> <p>
-重拍旧著的另一个优势是可以与当今现实有所联系。尽管2016年版的《安妮日记》相当忠实于原著，但仍为观众留出了与现实的联想空间。"我的初衷是把不留痕迹地安妮带入我们生活的时代"，导演施泰因毕希勒说，这一题材当然是历史性的，"但我们不是一定要把它拍成老旧泛黄的故事"，他说："那时发生的事和我们今天的现实之间只有一步之遥。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
