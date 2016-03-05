@@ -110,19 +110,19 @@
 </h2>
 <p>专家们惋惜，如果美国人和他们的医生早些重视区分碳水化合物是否健康的升糖指数，美国就不会有那么严重的肥胖问题及相关疾病。爱吃白米饭的中国人，从中能吸取怎样的教训？                Paul Rogers                                 哈佛大学公共卫生学院(Harvard T. H. Chan School of Public Health)的营养与流行病学教授胡丙长(Frank B. Hu)博士告诉我，“对饮食建议的过度简化导致了人们对所有脂肪都存在恐惧心理，在很大程度上造成了时下很多美国人面临的营养学困境。从20世纪70年代起，越来越多来自动物和...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160303/t03rest/" target="nyt-mirror">在纽约，遇见令人欲罢不能的小辣椒</a>
 </h2>
 <p>在纽约如果想吃正宗川菜，小辣椒是不二之选。尽管也受到美式中餐影响，但其精细的料理手法，辣味与多种风味的搭配，使它有别于其他以辣著称的川菜馆，令人欲罢不能。                Michael Nagle for The New York Times                猪肉末烧全鱼。                                    Michael Nagle for The New York Times                    小辣椒餐厅的老板吴成英（音译，左）和丈夫黄贵平（音译）。                            ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160303/t03hiddenjapan/" target="nyt-mirror">寻找日本不为人知的创意料理</a>
 </h2>
 <p>当最有创意的料理已不再属于那些高档餐饮会所，日本也正在悄然兴起一股来自本土的美食潮流。从东京到金泽，作者在这个酷爱美食的国度里品尝新生代创意厨师的烹饪魅力 。                Andy Haslam for The New York Times                金泽山下酒家的冷鰤刺身。                                    Andy Haslam for The New York Times                    代代木国立综合体育馆点缀在东京天际线之前。                                ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03india/" target="nyt-mirror">美国重提亚太海军联盟，制衡中国</a>
 </h2>
