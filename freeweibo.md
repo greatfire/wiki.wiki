@@ -42,7 +42,7 @@
 </h2>
 <p>SPAM //@zenhalo: 像是聚会 开party<br><br>RE: 你认识这些代表你的人吗？———我觉得图三很有趣儿，到此一游！图二不免有些暧昧，说不清啥关系............<br><img src="http://ww3.sinaimg.cn/large/7fd6e271jw1f1m49if5e6j20r30e4dmh.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3949779983579351" target="freeweibo-mirror">/@Hai-贤: [怒]//@焦点联播: 转发微博</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>呵呵//@章诒和://@王小山: 呵呵。//@杨晓春:呵呵。 //@程立澜:呵呵。<br><br>RE: 全国政协委员蒋洪：上午发言后，我就发现昨天财新网采访我的报道被屏蔽了，屏蔽的理由是“该网页包含违法或违规内容”。我对这种情况感到很不可理解。……任何部门都不能够超越法律，或者以自己的偏好来代替法律，去删公民的文章和帖子。http://t.cn/RGHyBO7</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3949706395034419" target="freeweibo-mirror">谁干的？</a>
 </h2>
