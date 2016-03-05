@@ -134,7 +134,7 @@
 </h2>
 <p>安理会15个成员国一致投票通过决议草案，要求检查所有进出朝鲜的货物，禁止一切武器交易，并扩大个人制裁名单。但朝鲜仍能够购买石油，销售煤炭和铁矿石。                Jon Chol Jin/Associated Press                上个月，在平壤举行的一次游行中，朝鲜人举着国旗。                联合国——周三，联合国安理会( United Nations Security Council)一致投票同意对朝鲜施以更严厉的制裁，这反映了美国和中国在一个长期存在争端的问题上开始进行更加密切的合作。由15个成员国组成的安理会批准了一项决议草案，要求检...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160303/t03state/" target="nyt-mirror">机器人乌托邦：不用劳动，坐领工资？</a>
 </h2>
