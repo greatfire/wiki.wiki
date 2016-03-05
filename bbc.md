@@ -63,7 +63,7 @@
 </h2>
 <p>周五（3月4日）英媒关注中国两会内容主要有：习近平试图全面改写权力布局，中国经改步履维艰，以及中国军费增速放缓等等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
 </h2>
