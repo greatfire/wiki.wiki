@@ -57,7 +57,7 @@
 </h2>
 <p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160304_press_china_party_conference_economy" target="bbc-mirror">英媒看两会：经改·军费·大换届</a>
 </h2>
