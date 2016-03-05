@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7yQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人大能容忍多少“激情提问”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国每年召开的全国人大会议期间，大会发言人回答中外记者提问的环节是公众舆论关注的主要焦点之一。与其它两会上精心设计安排的会议日程相比，在人大会议的记者会上还能期待官方发言人的一些即兴的随机回答。中国前外交部副部长傅莹今年依然是人大会议的"脸面"，以泰然自若，言语间不失些许幽默的风格面对了中外记者的提问。</p>
+<p>
+与以往人大开幕新闻发布会的情况相比较，今年各路记者们提出的部分问题更加大胆，直触"敏感部位"。既包括"中国新闻社"记者提出的有关逮捕维权律师是否与全面依法治国相矛盾的问题，也包括《中国日报》记者对人大执法监督检查工作好似"热热闹闹走过场"的疑问。不久前刚刚宣誓"姓党效忠"的中国中央电视台更是抛出了中国民众眼下关注的一个热点话题，就是在推行取消封闭式小区政策的过程中，有舆论呼吁应该先从机关大院开始。央视记者直问傅莹："如果有一天您早晨拉开窗帘的时候看到你们家小区的围墙没有了，您会怎么想？"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9D%83%E5%8A%9B%E6%AC%B2%E4%B8%8E%E5%A4%A7%E6%B8%85%E6%B4%97/a-19096495" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：权力欲与大清洗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人大会议周六召开，德语媒体纷纷聚焦北京。《明镜周刊》刊文表示，世界需要一个具有远见的中国，而不是一个充满权力欲的偏执政权；《南德意志报》称，当今中国一切上纲上线，开放政策行将就木。 (05.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E5%8F%AC%E5%BC%80%E5%9C%A8%E5%8D%B3-%E7%AB%8B%E6%B3%95%E8%BF%87%E7%A8%8B%E6%82%84%E6%82%84%E5%8F%98%E5%8C%96/a-19091584" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全国人大召开在即 立法过程悄悄变化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，全国人大又将在北京开幕。本次大会将会审议批准一系列更为严厉的法案，而立法效率则有了显著的提升。德国墨卡托中国研究中心(MERICS)的政治学者潘宇舟对本届人大进行了一番解读。
+(03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%BB%8F%E6%B5%8E%E8%AE%AE%E9%A2%98%E5%8F%97%E7%9E%A9%E7%9B%AE/a-19089268" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全国人大经济议题受瞩目</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国周六将在两会上和批准第十三个五年规划，以解决这个全球第二大经济体增速放缓的问题，中国领导层或将调降增长目标。专家认为，此次会议不会公布重大的新改革措施。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%A4%E9%AB%98%E5%B7%A5%E4%BD%9C%E6%8A%A5%E5%91%8A%E5%8F%8D%E5%AF%B9%E7%A5%A8%E6%95%B0%E6%88%90%E6%B0%91%E6%84%8F%E6%99%B4%E9%9B%A8%E8%A1%A8/a-19089342" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“两高”工作报告反对票数成民意晴雨表</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>即将开幕的人大会议上，对最高法院和最高检察院的工作报告的表决通过率或许是反映中国体制改革和政治气氛的一个指数。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> <b>澳洲华文媒体的"激情提问"</b></p>
+<p>
+从中国各路官方媒体的报道看，此次人大会议开幕记者会上的另一大"亮点"，就是澳洲华文媒体《新快报》记者的"激情提问"。这位记者在傅莹召开记者会即将结束时，多次高声直呼傅莹的全名，要求提问。他首先代表澳大利亚人、澳大利亚政府官员及海峡两岸的华人转达了对前中国驻澳大利亚大使傅莹的问候。随后，他声称自己是刘少奇之子刘源将军的"学弟"。他不清楚刘源在"全世界人民心目中是中国反腐很有力量的一个人"的情况下，中国政府为什么不赋予刘源在反腐纪检监察部门更高的任命，反而让他担任人大财经委员会副主任委员。他认为，考虑到刘源将军在反腐领域的作为，让其继续掌管反腐工作"是众望所归的一件事。"据腾讯新闻援引笔名"探针"的报道称，这位记者名叫叶宝生，今年67周岁，曾任职于中国教育电视台。傅莹在记者会上也声称"认识他"，所以给了这位记者"激情提问"的机会。</p>
+<p>
+以上所有的迹象都让人感觉，与中国官方的其他记者会不同，人大会议开幕时中外记者会的提问并不是采用商量好问题，大家一起走过场的模式。问题有一定的针对性和随机性。包括傅莹这样身经百战的发言人也要当场机智反应，面对"来者不善"的难题。曾在中国官方媒体从事记者职业多年的时事评论作家长平指出，与两会中总理的记者会相比，大会发言人回答中外记者提问环节历来都是相对比较宽松的，对问题的审查也不严格，随机性确实更大。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19096894/17494431" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17494431_401,00.jpg" alt="Li Keqiang Pressekonfernz Volkskongress" title="长平：与人大发言人回答中外记者提问相比，总理记者会提问的自由空间就更小"></a>
+<p>长平：与人大发言人回答中外记者提问相比，总理记者会提问的自由空间就更小</p>
+</div> <p>
+<b>"给民众一个交代"</b></p>
+<p>
+长平认为，在当下中国同时面临诸多棘手问题的背景下，官方需要通过记者提出的问题从它的角度"给民众一个交代"。中国官方也知道在这种情况下，没有人会真正的提出让其绝对难堪的问题。另外，在国际化，全球化的推动下，中国记者提问的心态也发生了改变。这位资深的中国媒体人表示，过去的中国记者认为自己确实不应该提出让官方感觉难堪的问题。但如今中国的记者虽然仍需面对压力，"但大部分记者都知道他们应该干什么"，所以一旦有机会，他们还是会提出一些"真正的问题"。</p>
+<p>
+从中国允许出现的网络舆论来看，人大开幕新闻发布会的这种随机性也确实得到了许多网民的认可。今年63岁的傅莹已经成为网民心目中"萌萌哒女神"。许多网民赞扬傅莹面对棘手问题"机敏灵活"的回答技巧。一名来江苏徐州的新浪新闻读者评论称，傅莹提出的"'语言霸权'很精妙，把美国乱扣帽子的行径说的很到位，也显示出美国纸老虎底气不足。"他所指的是美国哥伦比亚广播公司记者提出中国在南海的岛礁上进行军事部署，将对南中国海的和平与稳定造成威胁的有关担忧。傅莹就此表示：把南海军事化，"这么一个大帽子扣在中国人头上，这种做法容易误导形势。"</p>
+<p>
+无论是傅莹的上述表态，还是她评论美国媒体有关中国军费预算增幅问题讲有"抢跑之嫌"，不讲媒体又会"心塞"的说法，以及人大环资委主任委员"压力山大"，或提及中国小说《三体》，比喻朝鲜半岛的安全局势。所有的这些在长平看来，并没有超出中国当局以往话语表达的框架。因为据他所知，记者和中国官方代表一般在举行类似记者会议之前会先举行一种"通气会"，这种"通气会"的目的不光是官方审查，也能促成一种媒体的自我审查。这种"互相形成的默契"能让媒体记者感知到哪些问题是可以问的，哪些问题不可以。像那个"激情提问"的澳洲记者一样，如果所提问题让中国官方感到不满，就可能失去再在两会上提问的机会。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7sk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜制裁决议通过 菲律宾开始“动真格的”</a>
 </h2>
 <p>
@@ -874,28 +952,6 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 外界认为，北京方面扣押这5人正是对法律的破坏以及对包括新闻自由等在内的公民权利的打压。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7IC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国人寿命再创新高</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦统计局在对2012年到2014年的死亡率以及相关国民数据进行分析后，于周五发布报告:现在在德国出生的孩子将会面临漫长的人生， 新生男孩的预计寿命为78岁零两个月，女孩甚至会达到83岁零一个月。</p>
-<p>
-根据该报告，在过去的十几年里德国新生儿的预计寿命明显增长，男孩增长了两年零三个月，女孩增长了一年零六个月。一位统计人员表示，目前的数据显示德国人的寿命达到新高。</p>
-<p>
-<b>生活在巴符州的人寿命尤长</b></p>
-<p>
-德国老年人的寿命也在延长，65岁的男性人群的余寿提高到十七年零八个月，女性则更是高达21年左右。与十年前相比，这一年龄段的男性余寿增加了一年零五个月，女性为一年零两个月，前者的增长幅度略高于后者。</p>
-<p>
-在地区对比当中，巴符州的男性以79岁零5个月，女性近84岁的平均寿命居德国各联邦州之首。排在最后的是萨克森-安哈尔特州的男性以及萨尔州的女性，平均寿命分别为76岁零2个月和82岁零2个月。</p>
-<p>
-2014年德国死亡868356人，平均寿命78.1岁。其中40%死于心血管疾病，是死亡的主要原因。之后是癌症，2014年有四分之一死于该病。在男性中最常见的是消化系统和呼吸系统肿瘤，女性则以消化器官和乳腺癌居多。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
