@@ -51,7 +51,7 @@
 </h2>
 <p>BBC世界事务编辑辛普森（John Simpson）在中国举行两会之际分析习近平的路线。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
 </h2>
