@@ -51,7 +51,7 @@
 </h2>
 <p>巴基斯坦警方称，他们阻止了当地一名10岁女童结婚，她原本要为解决家族纷争而嫁给一名14岁的少年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_turkey_police_newspaper_raid" target="bbc-mirror">土耳其警方突击搜查反对派报纸引发抗议</a>
 </h2>
