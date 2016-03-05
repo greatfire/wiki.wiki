@@ -45,7 +45,7 @@
 </h2>
 <p>欧盟在声明中说，“我们的目标是在12月前解除所有内部边界管制，以便2016年底前回复正常运作的申根区。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_outlook_indonesia_lgbt" target="bbc-mirror">国际纵横：印尼同性恋群体突受攻击</a>
 </h2>
