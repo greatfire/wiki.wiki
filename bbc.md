@@ -27,7 +27,7 @@
 </h2>
 <p>伊斯坦布尔《时代报》（Zaman）被法庭颁令收归政府管控之后几小时，土耳其警方突击进入报社搜查，事件引发抗议，警方施放催泪弹。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_health_zika_research" target="bbc-mirror">实验室研究：寨卡病毒“杀死”脑部细胞</a>
 </h2>
@@ -45,7 +45,13 @@
 </h2>
 <p>欧盟在声明中说，“我们的目标是在12月前解除所有内部边界管制，以便2016年底前回复正常运作的申根区。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_outlook_indonesia_lgbt" target="bbc-mirror">国际纵横：印尼同性恋群体突受攻击</a>
+</h2>
+<p>近来，印尼先有一位前部长呼吁杀死同性恋，接着又有医学研究机构形容跨性别主义为精神病。BBC印尼语组记者实地采访报道这场突来的社会风波。</p>
+<p>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_simpson_murder_knife" target="bbc-mirror">辛普森杀妻案新进展 警方检验疑似凶刀</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_uk_bbc_simpson_xi_authoritarianism" target="bbc-mirror">BBC北京观察：习近平“左转” 回归毛时代？</a>
 </h2>
 <p>BBC世界事务编辑辛普森分析报道：习近平威权左倾的一系列举动引发各方忧虑……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_china_congress_reporter" target="bbc-mirror">BBC中文网记者北京直击报道两会</a>
-</h2>
-<p>中国人大政协两会开幕，BBC中文网记者江川在北京追踪报道最新消息，万勿错过。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
