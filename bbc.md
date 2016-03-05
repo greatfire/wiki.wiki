@@ -45,7 +45,7 @@
 </h2>
 <p>美国洛杉矶警方表示，他们正在调查并检验1把据称在曾属于前职业美式足球明星辛普森豪宅中找到的刀。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_murdoch_hall_marriage" target="bbc-mirror">传媒大亨默多克和名模霍尔在伦敦结婚</a>
 </h2>
