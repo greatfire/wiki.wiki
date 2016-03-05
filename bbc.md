@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_us_elections_sat_trump_clinton" target="bbc-mirror">美国大选：特朗普克林顿望扩大战果</a>
+</h2>
+<p>两党候选人初选周六继续角逐，“超级星期二”大胜的特朗普和克林顿希望扩大战果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160305_vid_lianghui_hotwords" target="bbc-mirror">视频：BBC记者聚焦两会“热词”</a>
+</h2>
+<p>BBC中文网记者发现，GDP增速目标、财政赤字以及刺激经济、培育市场方面的“热词”正在迅速成为各方热议的焦点。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_eu_slovakia_election_no_muslim" target="bbc-mirror">斯洛伐克大选　总理誓言不要穆斯林</a>
 </h2>
 <p>斯洛伐克大选看好三届当选的总理菲乔再度表示，决不接受穆斯林。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
 </h2>
 <p>马来西亚前领导人马哈蒂尔、马国反对派领袖以及一些执政党成员周五（3月4日）呼吁该国总理纳吉布下台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_gch_nkorea_inventions_gch" target="bbc-mirror">不只是核武：朝鲜产的“怪异发明与创新”</a>
-</h2>
-<p>一提到北朝鲜，人们就会想到核武。但是朝鲜的科学家其实也在致力一些鲜为人知的和平科学发明创造。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hk_bookstore_staff_returns" target="bbc-mirror">香港铜锣湾书店总经理吕波“已从大陆返港”</a>
-</h2>
-<p>香港警务处警察公共关系科周五（3月4日）发布消息说，他们已于当天与从大陆返港的铜锣湾书店创办者之一吕波会面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
