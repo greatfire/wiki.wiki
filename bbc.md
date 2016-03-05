@@ -39,7 +39,7 @@
 </h2>
 <p>研究人员发现，寨卡病毒能够杀死发育中的脑部组织，为此病毒与“小头症”的关系提供了一种证据。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160305_china_two_sessions_growth_target" target="bbc-mirror">中国两会：全国人大定下新一年经济增长目标</a>
 </h2>
