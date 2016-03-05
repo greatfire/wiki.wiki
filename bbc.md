@@ -27,7 +27,7 @@
 </h2>
 <p>84岁的传媒大亨默多克在伦敦与59岁的演员兼模特儿霍尔小姐在伦敦结婚。默多克在推特上发帖说，他是“世界上最幸运和快乐的男人”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_eu_nkorea_sanctions" target="bbc-mirror">欧盟加大对朝鲜制裁 涉16人及12家公司</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>日本首相安倍晋三同意停止美军在冲绳的普天间基地搬迁建设行动。 但是当地官员和民众想要该基地完全撤走。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_simpson_xi_jinping" target="bbc-mirror">视频：BBC资深编辑辛普森分析习近平</a>
 </h2>
