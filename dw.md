@@ -52,7 +52,7 @@
 <i>[摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7qI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意大利为比萨饼申遗</a>
 </h2>
@@ -218,7 +218,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Aw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民不嫌多！土小城欲申请"诺贝尔和平奖"</a>
 </h2>
