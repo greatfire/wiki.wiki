@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_northkorea_philippine_ship" target="bbc-mirror">制裁朝鲜：菲律宾扣押朝鲜货轮</a>
+</h2>
+<p>菲律宾表示，根据联合国因为朝核问题加强制裁朝鲜的决议，该国扣押朝鲜的一艘货轮。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_us_elections_sat_trump_clinton" target="bbc-mirror">美国大选：特朗普克林顿望扩大战果</a>
 </h2>
 <p>两党候选人初选周六继续角逐，“超级星期二”大胜的特朗普和克林顿希望扩大战果。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>Paypal创始人马斯克的可回收火箭在去年年底成功试验回收后，成功运载卫星升空。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_pakistan_police_halt_child_marriage" target="bbc-mirror">巴基斯坦警方阻止一名10岁女童结婚</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160304_press_china_party_conference_economy" target="bbc-mirror">英媒看两会：经改·军费·大换届</a>
 </h2>
 <p>周五（3月4日）英媒关注中国两会内容主要有：习近平试图全面改写权力布局，中国经改步履维艰，以及中国军费增速放缓等等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_malaysia_mahathir_najib" target="bbc-mirror">马国前领导人马哈蒂尔呼吁该国总理下台</a>
-</h2>
-<p>马来西亚前领导人马哈蒂尔、马国反对派领袖以及一些执政党成员周五（3月4日）呼吁该国总理纳吉布下台。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
