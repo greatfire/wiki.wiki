@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160305_china_two_sessions_growth_target" target="bbc-mirror">中国两会：全国人大定下新一年经济增长目标</a>
+</h2>
+<p>中国总理李克强在全国人大年度会议上公布，中国将2016年的国内生产总值（GDP）增长目标定在6.5%-7%。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_eu_schengen_zone" target="bbc-mirror">欧盟提出计划 年底前恢复申根自由通行</a>
+</h2>
+<p>欧盟在声明中说，“我们的目标是在12月前解除所有内部边界管制，以便2016年底前回复正常运作的申根区。”</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_simpson_murder_knife" target="bbc-mirror">辛普森杀妻案新进展 警方检验疑似凶刀</a>
 </h2>
 <p>美国洛杉矶警方表示，他们正在调查并检验1把据称在曾属于前职业美式足球明星辛普森豪宅中找到的刀。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_republican_debate_attack" target="bbc-mirror">美国大选：共和党候选人群起“围攻”特朗普</a>
 </h2>
 <p>美国总统大选候选人特朗普在共和党候选人辩论遭围攻。一天前，共和党的大老呼吁选民不要支持特朗普。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160304_china_wanda_amc_merger" target="bbc-mirror">中国万达集团旗下公司11亿收购美连锁影院</a>
-</h2>
-<p>中国大连万达集团集团旗下的AMC娱乐公司以11亿美元收购美国卡麦克连锁影院（Carmike），组成美国最大院线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_china_two_sessions_defence_budget" target="bbc-mirror">“两会”看点：中国军费预算将增长7%-8%</a>
-</h2>
-<p>中国全国人大四次会议新闻发言人、中国前外交部副部长傅莹表示，中国今年的军费预算将保持增长，但是增长的幅度比前几年要低，在7%-8%之间。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
