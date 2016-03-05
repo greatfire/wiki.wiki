@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_eu_uk_bcc" target="bbc-mirror">英国商会总裁因支持脱欧表态被停职</a>
+</h2>
+<p>英国商会总裁因在公开场合表达了“支持”退出欧盟的个人立场而被停职。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_tech_space_x_launch" target="bbc-mirror">马斯克的可回收火箭成功发射升空</a>
 </h2>
 <p>Paypal创始人马斯克的可回收火箭在去年年底成功试验回收后，成功运载卫星升空。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_britain_focus_wedding" target="bbc-mirror">漫话英伦：婚礼上来的都是“贵人”</a>
 </h2>
 <p>办婚礼，花钱的不仅是一对新人。接受请柬的客人都得把银子备足了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_eu_iain_duncan_smith" target="bbc-mirror">英国欧盟公投：内阁大臣攻击留欧“过激”行为</a>
-</h2>
-<p>英国就业与养老金事务大臣伊恩·邓肯·史密斯警告，留在欧盟运动的“激烈”行为或在6月份公投之后对政府损害。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
