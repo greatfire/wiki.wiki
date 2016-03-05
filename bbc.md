@@ -33,7 +33,7 @@
 </h2>
 <p>斯洛伐克大选看好三届当选的总理菲乔再度表示，决不接受穆斯林。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_eu_uk_bcc" target="bbc-mirror">英国商会总裁因支持脱欧表态被停职</a>
 </h2>
