@@ -62,7 +62,7 @@
 </h2>
 <p>新一届中国政协会议周四开幕，逾2000名政协委员参会。据中国媒体报道，委员们今年最关切的话题包括影视文化、扶贫脱贫、儿童户籍、房价及广场舞等。                Wang Zhao/Agence France-Presse — Getty Images                周四政协会议开幕后，委员们准备离场。                                    David Maurice Smith for The New York Times                    在成都人民公园跳广场舞的女性。                    北...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160304/c04chinaecon/" target="nyt-mirror">习近平供给侧改革，一个里根式的口号</a>
 </h2>
