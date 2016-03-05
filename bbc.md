@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_greece_migrant" target="bbc-mirror">移民危机：希腊省长呼吁实施紧急状态</a>
+</h2>
+<p>希腊北部一位省长因为当地移民危机加剧而呼吁当局在靠近马其顿的边境地区实施紧急状态。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_casper_octopod" target="bbc-mirror">科学家发现新品种章鱼酷似小精灵卡斯柏</a>
+</h2>
+<p>美国科学家在夏威夷附近海域发现可能是新品种的章鱼，这种半透明的章鱼外表酷似卡通动画人物小精灵“卡斯柏”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_murdochhall_weddingupdate" target="bbc-mirror">默多克在伦敦“记者教堂”举行结婚典礼</a>
 </h2>
 <p>传媒大亨默多克和霍尔在伦敦舰队街上的“记者教堂”举行结婚典礼，约有100名亲友宾客参加，包括两人各自的孩子。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>斯洛伐克大选看好三届当选的总理菲乔再度表示，决不接受穆斯林。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_eu_uk_bcc" target="bbc-mirror">英国商会总裁因支持脱欧表态被停职</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_japan_halts_okinawa_base_expansion" target="bbc-mirror">日本同意停止美军普天间基地搬迁行动</a>
 </h2>
 <p>日本首相安倍晋三同意停止美军在冲绳的普天间基地搬迁建设行动。 但是当地官员和民众想要该基地完全撤走。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160303_vid_simpson_xi_jinping" target="bbc-mirror">视频：BBC资深编辑辛普森分析习近平</a>
-</h2>
-<p>BBC世界事务编辑辛普森（John Simpson）在中国举行两会之际分析习近平的路线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
-</h2>
-<p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
