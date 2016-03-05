@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I7jz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西前总统涉贪引发游行 反对与支持同在</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在巴西前总统卢拉（Luiz Inácio Lula da Silva）位于圣保罗附近的圣贝尔纳多杜坎普市（Sao Bernardo do Campo）的住宅门前，卢拉的反对者和支持者举行了集会。根据警方的消息，两个阵营之间没有发生冲突。在里约热内卢以及其他城市，卢拉的反对者和支持者也举行了示威游行。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095999/19095697" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095697_404,00.jpg" alt="Demonstration gegen Luiz Inacio Lula da Silva" title="在卢拉住宅前举行示威的反对者"></a>
+<p>在卢拉住宅前举行示威的反对者</p>
+</div> <p>
+据悉，之前约有200名政府官员和数名税务机关的工作人员在里约热内卢、巴伊亚和圣保罗三个州进行了突袭行动，执行了33项搜查令，11人被临时逮捕接受问讯，其中包括卢拉。
+<a href="http://dw.com/zh/%E5%B7%B4%E8%A5%BF%E5%89%8D%E6%80%BB%E7%BB%9F%E6%B6%89%E5%AB%8C%E8%85%90%E8%B4%A5-%E6%8E%A5%E5%8F%97%E8%AD%A6%E6%96%B9%E9%97%AE%E8%AE%AF/a-19095653">这位70岁的巴西前总统接受了警方3小时问讯</a>。他亲属的住宅以及由他创立的"卢拉基金会"也都是突击目标。</p>
+<p>
+隐瞒豪宅？</p>
+<p>
+针对他的具体指责是，他或从半国营的"巴西石油公司"（Petrobras）的行贿、洗钱丑闻中受益，委托一家建筑公司为一间豪华公寓和封闭式庄园装修。他涉嫌向当局隐瞒这些物业的存在。另外，检方也指控卢拉接受大型建筑公司的行贿，收受了许多好处。</p>
+<p>
+巴西前总统涉嫌腐败事件曝出后，巴西现总统罗塞夫（Dilma Rousseff）批评针对卢拉的搜查行动"不恰当"。她在一份声明中表示："一名曾多次表示愿与当局合作的前总统被人用一种并不必要的强迫手段带走问讯，对此我深感不解。"同时她也强调了政府各部门调查违法行为和腐败的自主性。</p>
+<p>
+在"巴西石油公司"腐败案中，罗塞夫越来越受到公众的关注，她曾是卢拉大力推举的总统候选人。因巴西多个政党，包括卢拉和罗塞夫所在的巴西工人党都被卷入涉及数百万的贪腐案件之中，许多批评人士由此认为，罗塞夫与丑闻牵扯之深或许要超过目前现有的指控。罗塞夫始终否认与腐败案有关。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095999/19095685" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095685_404,00.jpg" alt="Luiz Inacio Lula da Silva Präsident von Brasilien" title="巴西前总统卢拉"></a>
+<p>巴西前总统卢拉</p>
+</div>
+<p>观察人士认为，调查的扩大或会给罗塞夫带来真正的危险，可能会导致这名总统下台。正常来讲，她这届任期到2018年结束。</p>
+<p>
+卢拉涉嫌受贿被警方带走之前，巴西已举行过
+<a href="http://dw.com/zh/%E5%B7%B4%E8%A5%BF%E6%B0%91%E4%BC%97%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%8A%97%E8%AE%AE-%E6%80%BB%E7%BB%9F%E6%8B%92%E8%BE%9E%E8%81%8C/a-18654184">反对罗塞夫的游行</a>，示威组织者计划在下周日（3月13日）再次举行要求这名总统下台的大型集会，组织方希望人们能比之前更为积极地参与这次活动。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7ii?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将兼党主席 利弊待检验</a>
 </h2>
 <p>
@@ -58,7 +100,7 @@
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7OG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德累斯顿“十字合唱团”800岁啦！</a>
 </h2>
@@ -808,149 +850,6 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I6ak?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">市长代替市场 经济又怎会好</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%BB%8F%E6%B5%8E%E8%AE%AE%E9%A2%98%E5%8F%97%E7%9E%A9%E7%9B%AE/a-19089268" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全国人大经济议题受瞩目</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国周六将在两会上和批准第十三个五年规划，以解决这个全球第二大经济体增速放缓的问题，中国领导层或将调降增长目标。专家认为，此次会议不会公布重大的新改革措施。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A9%86%E8%BF%AA%E4%B8%8B%E8%B0%83%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%80%BA%E5%8A%A1%E8%AF%84%E7%BA%A7%E5%B1%95%E6%9C%9B/a-19086728" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">穆迪下调中国政府债务评级展望</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三，国际信用评级机构穆迪投资服务公司将中国政府债务评级展望从“稳定”下调至“负面”。下调的理由是政府债务水平上升、外汇储备下降以及北京当局推动经济改革存在不确定性。 (02.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%80%E6%96%B0%E6%95%B0%E5%AD%97%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/a-19084218" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">最新数字看中国经济</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国官方和非官方PMI均显示，制造业萎缩，非制造业虽有回落，但仍在扩张区间。与此同时，一线城市房价上涨同比超过二成。关于“僵尸企业”裁员的消息也备受关注。 (01.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%8A%AA%E5%8A%9B%E7%BC%A9%E5%87%8F%E8%BF%87%E5%89%A9%E4%BA%A7%E8%83%BD-%E6%AD%A3%E7%A1%AE%E5%A4%84%E7%90%86%E5%A4%B1%E4%B8%9A%E9%97%AE%E9%A2%98/a-19082746" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强：努力缩减过剩产能 正确处理失业问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国总理李克强向来访的美国财长雅各布·卢表示，北京正努力推行改革，缩减煤炭、钢铁行业的过剩产能。李克强重申不会让人民币贬值来促进出口。与此同时，中国央行今年首次降准。 (29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E4%BA%94%E5%BA%A7%E5%A4%A7%E5%B1%B1/a-19066129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济的“五座大山” </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济近来坏消息频传。世界第二大经济体面临的最严峻问题是什么？ (27.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9%E6%AE%83%E5%8F%8A%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E/a-19064758" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国产能过剩殃及全球经济？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟驻华商会周一(2月22日)表示，中国的工业产能过剩正给全球经济带来影响"深远"的损害，尤其困扰钢铁、水泥和化工等行业。在华欧盟商会主席武特克（Jörg Wuttke）称，"欧洲企业的境况比过去更糟。" (22.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD1%E6%9C%88%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B7%8C%E5%B9%85%E8%BF%9C%E8%B6%85%E9%A2%84%E6%9C%9F/a-19048709" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国1月进出口跌幅远超预期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据中国海关周一通报，1月份对外贸易表现远远逊于预期值，进出口同比跌幅均超10%。北京面临采取更多经济刺激措施的压力。 (15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网)2015年的中国经济增长率跌至了25年来的最低值，今年1月的对外贸易额同比出人意料地大幅下滑。与此同时，中国的负债率在猛烈上升，钢铁、水泥等行业的产能严重过剩。国家统计局公布的2月份采购经理人指数(PMI)进一步下跌至49.0，低于50的枯荣线；信用评级机构穆迪则将中国债务评级展望从"稳定"下调至"负面"。</p>
-<p>
-而从2014年以来，中国当局已经连续多次降低利息、银行准备金率，出台了各项措施来支撑股市、楼市。华东理工大学的宏观经济学家沈凌在接受德国之声采访时说："这两年以来，中国政府已经把能试的药方都试遍了。不论是财政政策，还是货币政策，或是刺激需求；现在还提出要改革金融市场、推动供给侧改革。可是都还没有取得什么效果。"</p>
-<p>
-<b>中国经济到底得了什么病</b>？</p>
-<p>
-沈凌认为，现在的中国经济正面临短期困难与长期问题的相互叠加，"而且是中长期的问题更甚于短期的问题。"而德国墨卡托中国研究中心的经济学家曾林(Max J. Zenglein)更是直接指出，这意味着中国经济的旧有模式宣告终结："中国经济过去一直依靠生产廉价商品、大量出口廉价产品来拉动增长；但是现在中国劳动力成本低的优势越来越小，旧的模式已经无法持续。"</p>
-<p>
-曾林认为，应对这种情况，中国经济只有一条路可走：真正实现产业升级。</p>
-<p>
-在本周末即将召开的全国人大上，将审议并正式发布"十三五规划"。去年11月，中共十八届五中全会已经通过了"十三五规划"的制订建议，并花了较大篇幅来阐述"构建产业新体系"。可以说，中国政界高层，已经清楚地认识到了产业升级的迫切性。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19091582/17728924" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17728924_404,00.jpg" alt="Symbolbild China Industrie Arcelor Mittal Automotive Steel Co. in Hunan" title="钢铁行业产能严重过剩"></a>
-<p>钢铁行业产能严重过剩</p>
-</div> <p>
-<b>产业升级导致工人失业？</b></p>
-<p>
-曾林在接受德国之声采访时指出，要推动产业升级，一方面要让企业更多地生产高附加值的产品。这也是中国政府推出"中国制造2025"战略、提出供给侧改革的动机。"而另一方面，产业升级也意味着要淘汰过剩的产能，只有这样才能让中国的工业更加稳健、更加现代化。这一过程中，也不可避免地会出现企业裁员。"</p>
-<p>
-本周二，路透社援引两名政府高层内部人士消息称，今后三年内，那些依赖公共财政输血而勉强存活的企业，将大幅裁剪500万～600万员工，从而缓解工业产能过剩、环境污染等问题。而在周一，中国人力资源和社会保障部部长尹蔚民表示，为了减少工业产能过剩，180万职工将被分流安置，钢铁和煤炭两个行业将成为化解产能过剩的切入点。</p>
-<p>
-"就业市场正是中国政府的阿喀琉斯之踵！"长期研究中国经济政策的德国经济学家曾林表示，从短期来看，中国政府甚至愿意接受较慢的增长率，"只要失业率不大幅增长。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19091582/18412224" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18412224_404,00.jpg" alt="China Symbolbild Arbeitsmarkt, Lohnkosten" title="中国经济长期依赖劳动力密集型的低成本生产模式。而产业转型，也可能导致大量工人失业"></a>
-<p>中国经济长期依赖劳动力密集型的低成本生产模式。而产业转型，也可能导致大量工人失业</p>
-</div> <p>
-而早年曾在德国留学的中国经济学家沈凌则认为，此次裁减数百万产业工人，压根就是"中国特色的集体失业"。他说，如果当初主管当局能够坚持市场原则，让私营企业继续主导煤、钢等行业，而不是搞"国进民退"，那有些企业自然会顺应市场潮流，在市场饱和前提前淘汰落后产能或是退出该行业。"但是政府却一再给这些企业输血，让他们苟延残喘，直到问题集中爆发、导致休克性的大规模失业。"沈凌指出，正是由于中国政府在如今产能过剩的行业违背了市场规律，才造成了现在"长期转型措施导致短期经济降温"这一怪诞问题。</p>
-<p>
-对于这一问题，沈凌也开出了药方："长期来看，治本的方法就是收回政府的手，不让他去替代市场的手。"而至于短期内的失业率高企，沈凌认为也不是难事："90年代朱镕基当政、推动国企改革时，下岗的人数高达数千万；而现在的财政收入已经是当年的七、八倍，完全有能力通过低保、救济、再就业培训等方式妥善解决失业工人问题。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19091582/17572992" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17572992_404,00.jpg" alt="Streik in einer Schuhfabrik in Dongguan" title="2014年春，东莞一制鞋厂工人抗议"></a>
-<p>2014年春，东莞一制鞋厂工人抗议</p>
-</div> <p>
-<b>抑制工资增长充其量只是一剂偏方</b></p>
-<p>
-面对中国经济的降温，中国财政部长楼继伟则开出了他的独特"药方"。今年2月19日，他在一个有关供给侧改革的经济论坛上表示，中国的工资增长过快，不利于生产率的提高，削弱了中国的竞争力。楼继伟还认为，2008年开始实施的《劳动合同法》对企业保护严重不足，造成劳动力市场缺乏灵活性。</p>
-<p>
-长期关注并协助中国劳工维权运动的德国劳动法律师格夫肯(Rolf Geffken)强烈反对楼继伟的这一论调。他对德国之声表示，认为抑制工资增长就能够加强竞争力、促进经济增长只是纸上谈兵、一厢情愿。"中国的低工资模式已经无法持续。压制工资，只会让罢工等工人抗议运动风起云涌，到头来只会让经济危机上升到政治层面，造成巨大的危险。"</p>
-<p>
-根据中国国家统计局的数据，2015年，中国的GDP相比上年增长了6.9%，劳动生产率增长了6.6%，而人均可支配收入则上涨了7.4%(已扣除价格上涨因素)。德国经济学家曾林认为，中国的工资上涨幅度在相匹配的适度区间内。他反驳财政部长楼继伟的观点，指出："只要生产率上升了，工资也可以同步上涨。"曾林还认为，提高工资水平，还有助于拉动内需、促进服务业发展、助推产业转型。他警告说，要真正进行供给侧改革，提升生产水平、促进生产率增长才是关键。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19091582/16856524" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16856524_404,00.jpg" alt="Symbolbild Solarnenergie China" title="汽车、房地产、煤钢、光伏、新能源等行业，都曾经由政府来主导产业方向。经济学家认为，这不利于真正的产业转型。"></a>
-<p>汽车、房地产、煤钢、光伏、新能源等行业，都曾经由政府来主导产业方向。经济学家认为，这不利于真正的产业转型。</p>
-</div> <p>
-<b>对症下药 让市场说话</b></p>
-<p>
-中国经济学家沈凌更是指责楼继伟的建议"本末倒置，非常地肤浅、不人道"。他说，经济增长的目的不是GDP本身，而是为了提高生活水平。"当前经济降温是多种因素共同导致的。企业税收过高、国企改革滞后、政府过多干涉产业方向都是重要的原因，怎么可以在没有仔细做核算分析的情况下就指责工资增长呢！"</p>
-<p>
-沈凌还接着指出："政府干涉过多、市长取代市场才是中国经济长期问题的根源。"</p>
-<p>
-沈凌希望，在接下来的产业转型中，应当让市场而非市长来决定产业的导向，真正落实中央文件中提到的"让市场配置起基础性、决定性的作用"。沈凌认为，相比产业转型，健全市场机制才是更为长期的治病药方。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
