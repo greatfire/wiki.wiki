@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_murdochhall_weddingupdate" target="bbc-mirror">默多克在伦敦“记者教堂”举行结婚典礼</a>
+</h2>
+<p>传媒大亨默多克和霍尔在伦敦舰队街上的“记者教堂”举行结婚典礼，约有100名亲友宾客参加，包括两人各自的孩子。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_northkorea_philippine_ship" target="bbc-mirror">制裁朝鲜：菲律宾扣押朝鲜货轮</a>
 </h2>
 <p>菲律宾表示，根据联合国因为朝核问题加强制裁朝鲜的决议，该国扣押朝鲜的一艘货轮。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>两党候选人初选周六继续角逐，“超级星期二”大胜的特朗普和克林顿希望扩大战果。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160305_vid_lianghui_hotwords" target="bbc-mirror">视频：BBC记者聚焦两会“热词”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_brazil_lula_detained" target="bbc-mirror">巴西前总统卢拉因涉嫌腐败被拘捕</a>
 </h2>
 <p>作为针对巴西国家石油公司大型欺诈案调查的一部分，巴西前总统卢拉遭到拘捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160304_press_china_party_conference_economy" target="bbc-mirror">英媒看两会：经改·军费·大换届</a>
-</h2>
-<p>周五（3月4日）英媒关注中国两会内容主要有：习近平试图全面改写权力布局，中国经改步履维艰，以及中国军费增速放缓等等。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
