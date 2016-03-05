@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_eu_slovakia_election_no_muslim" target="bbc-mirror">斯洛伐克大选　总理誓言不要穆斯林</a>
+</h2>
+<p>斯洛伐克大选看好三届当选的总理菲乔再度表示，决不接受穆斯林。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_eu_uk_bcc" target="bbc-mirror">英国商会总裁因支持脱欧表态被停职</a>
 </h2>
 <p>英国商会总裁因在公开场合表达了“支持”退出欧盟的个人立场而被停职。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_hk_bookstore_staff_returns" target="bbc-mirror">香港铜锣湾书店总经理吕波“已从大陆返港”</a>
 </h2>
 <p>香港警务处警察公共关系科周五（3月4日）发布消息说，他们已于当天与从大陆返港的铜锣湾书店创办者之一吕波会面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160304_britain_focus_wedding" target="bbc-mirror">漫话英伦：婚礼上来的都是“贵人”</a>
-</h2>
-<p>办婚礼，花钱的不仅是一对新人。接受请柬的客人都得把银子备足了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
