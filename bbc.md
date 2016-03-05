@@ -27,7 +27,7 @@
 </h2>
 <p>菲律宾表示，根据联合国因为朝核问题加强制裁朝鲜的决议，该国扣押朝鲜的一艘货轮。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_us_elections_sat_trump_clinton" target="bbc-mirror">美国大选：特朗普克林顿望扩大战果</a>
 </h2>
