@@ -57,13 +57,13 @@
 </h2>
 <p>据报道，美国商务部将颁令禁止向中国通讯巨头中兴提供美制零部件，以制裁中兴与伊朗进行贸易。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_us_election" target="bbc-mirror">美国2016大选：共和党克鲁兹民主党桑德斯声势看涨</a>
 </h2>
 <p>在美国总统初选中领先的共和党特朗普与民主党希拉里·克林顿在新一轮共五州的投票中遭逢挫败。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_australia_same_sex_marriage" target="bbc-mirror">澳大利亚政府：如获连任将进行同性婚姻公投</a>
 </h2>
