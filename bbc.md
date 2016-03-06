@@ -33,7 +33,7 @@
 </h2>
 <p>根据中国总理李克强周六所作的《政府工作报告》，中国全年GDP增长目标下调到6.5-7%，这是中国首次用区间形式设定目标。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_nancy_reagan_death" target="bbc-mirror">美国前第一夫人南希·里根逝世</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国科学家在夏威夷发现酷似卡通幽灵人物“卡斯帕”的章鱼，且“几乎肯定”这是个全新品种。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_xian_lift_death" target="bbc-mirror">西安警方调查女业主被困电梯30天身亡</a>
 </h2>
