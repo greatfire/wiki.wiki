@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_mh370_anniversary_remembrance" target="bbc-mirror">马航370失联两周年：不要放弃搜寻</a>
+</h2>
+<p>周日，失联马航370航班乘客的亲友在马来西亚首都吉隆坡举行周年纪念活动，呼吁当局不要放弃搜寻。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160306_vid_octopod_casper" target="bbc-mirror">视频：见鬼——我是章鱼“卡斯帕”</a>
 </h2>
 <p>美国科学家在夏威夷发现酷似卡通幽灵人物“卡斯帕”的章鱼，且“几乎肯定”这是个全新品种。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>据报道，美国商务部将颁令禁止向中国通讯巨头中兴提供美制零部件，以制裁中兴与伊朗进行贸易。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_us_election" target="bbc-mirror">美国2016大选：共和党克鲁兹民主党桑德斯声势看涨</a>
 </h2>
 <p>在美国总统初选中领先的共和党特朗普与民主党希拉里·克林顿在新一轮共五州的投票中遭逢挫败。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_australia_same_sex_marriage" target="bbc-mirror">澳大利亚政府：如获连任将进行同性婚姻公投</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_pakistan_police_halt_child_marriage" target="bbc-mirror">巴基斯坦警方阻止一名10岁女童结婚</a>
 </h2>
 <p>巴基斯坦警方称，他们阻止了当地一名10岁女童结婚，她原本要为解决家族纷争而嫁给一名14岁的少年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_turkey_police_newspaper_raid" target="bbc-mirror">土耳其警方突击搜查反对派报纸引发抗议</a>
-</h2>
-<p>伊斯坦布尔《时代报》（Zaman）被法庭颁令收归政府管控之后几小时，土耳其警方突击进入报社搜查，事件引发抗议，警方施放催泪弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
