@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iran_billionaire_corruption_death" target="bbc-mirror">伊朗亿万富豪“侵吞巨额公款”被判死刑</a>
+</h2>
+<p>伊朗司法官员说，亿万富豪詹雅尼因欺诈、经济犯罪罪名成立被判处死刑。此前，伊朗总统鲁哈尼下令严打“金融腐败”。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_profile_nancy_reagan" target="bbc-mirror">人物介绍：南希·里根</a>
+</h2>
+<p>已故美国总统罗纳德·里根的遗孀南希·里根星期日（3月6日）在美国加利福尼亚州去世，享年94岁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_economy" target="bbc-mirror">分析：中国经济的愿景与信号</a>
 </h2>
 <p>根据中国总理李克强周六所作的《政府工作报告》，中国全年GDP增长目标下调到6.5-7%，这是中国首次用区间形式设定目标。</p>
@@ -27,7 +39,13 @@
 </h2>
 <p>美国第40任总统罗纳德·里根之遗孀南希·里根3月6日辞世，享年94岁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_turkey_greece_migrants_boat" target="bbc-mirror">一艘移民船在前往希腊途中沉没25人丧生</a>
+</h2>
+<p>国际移民组织说，从今年1月1日至3月3日，已经有至少321名移民在前往希腊的途中溺亡。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iraq_hilla_bomb" target="bbc-mirror">伊拉克：卡车自杀式爆炸导致数十人丧生</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_murdochhall_weddingupdate" target="bbc-mirror">默多克在伦敦“记者教堂”举行结婚典礼</a>
 </h2>
 <p>传媒大亨默多克和霍尔在伦敦舰队街上的“记者教堂”举行结婚典礼，约有100名亲友宾客参加，包括两人各自的孩子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_northkorea_philippine_ship" target="bbc-mirror">制裁朝鲜：菲律宾扣押朝鲜货轮</a>
-</h2>
-<p>菲律宾表示，根据联合国因为朝核问题加强制裁朝鲜的决议，该国扣押朝鲜的一艘货轮。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_us_elections_sat_trump_clinton" target="bbc-mirror">美国大选：特朗普克林顿望扩大战果</a>
-</h2>
-<p>两党候选人初选周六继续角逐，“超级星期二”大胜的特朗普和克林顿希望扩大战果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160305_vid_lianghui_hotwords" target="bbc-mirror">视频：BBC记者聚焦两会“热词”</a>
-</h2>
-<p>BBC中文网记者发现，GDP增速目标、财政赤字以及刺激经济、培育市场方面的“热词”正在迅速成为各方热议的焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
