@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160306/cc06primaries/" target="nyt-mirror">“反特朗普”见效？克鲁兹连胜两州</a>
+</h2>
+<p>周六，克鲁兹在堪萨斯州和缅因州预选会大胜特朗普，后者则赢下了路易斯安那州初选。民主党方面，希拉里在路易斯安那州获胜，桑德斯拿下堪萨斯州和内布拉斯加州。                J Pat Carter/Getty Images                周六，堪萨斯州威奇托市，特德·克鲁兹在竞选活动中。                周六，共和党参议员特德·克鲁兹(Ted Cruz)在堪萨斯州和缅因州预选会赢得了决定性的胜利，证明了他对保守派有着持续的吸引力。他正努力追赶在党内选举中领先优势明显的唐纳德·特朗普(Donald Trump)。特朗普则用路易斯安那州初选的胜利回应了克鲁兹...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160305/c05chinacongress/" target="nyt-mirror">中国年度政府工作报告及“十三五”规划解读</a>
 </h2>
 <p>政府工作报告设定了GDP增长目标，承认国内矛盾和经济风险进一步显现；强调调整过剩产业。此外，政府发布了下一个五年计划，减少雾霾、水污染和土地污染成为重点之一。                How Hwee Young/European Pressphoto Agency                在2016年全国两会前，天安门广场上的一幕。                 周六，中国国务院总理李克强在全国人民代表大会(the National People’s Congress)——中国的立法机构——上发表了年度政府工作报告，公布了今年的政府首要任务。这里是来自政府工作报告，以及在人民大...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160303/t03state/" target="nyt-mirror">机器人乌托邦：不用劳动，坐领工资？</a>
 </h2>
 <p>“全民基本收入”的提倡者认为，机器人取代人类从事各种工作将是科技带给社会的一份礼物。到那时，工作不再是必须，每个人都可以领到一份政府发给的基本收入。                Stuart Goldenberg                                                    Boston Dynamics                    波士顿动力公司的阿特拉斯机器人                                        Martin Klimek                    给创业公司提供种子轮投资的Y Com...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03coffeecup/" target="nyt-mirror">“咖啡谋杀案”让印尼餐馆生意兴隆</a>
-</h2>
-<p>一名年轻女子在雅加达一家餐厅喝越南冰咖啡之后因氰化物中毒死亡。消息传开，餐厅名声大噪，每天顾客盈门。客人们纷纷要求坐在死者当时的座位，点她当时点的咖啡。                Kemal Jufri for The New York Times                雅加达奥利维亚餐厅顾客盈门。1月，一位名为瓦延·米尔娜·萨利赫因的女子在此处死于氰化物中毒。                                    Kemal Jufri for The New York Times                    雅加达印度尼西亚大商场，2015年，奥利维亚...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
