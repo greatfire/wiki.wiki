@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
+</h2>
+<p>英国财政大臣奥斯本预计将在本月发表预算案讲话中确认，英国将测试无人驾驶卡车。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_greece_migrant" target="bbc-mirror">移民危机：希腊省长呼吁实施紧急状态</a>
 </h2>
 <p>希腊北部一位省长因为当地移民危机加剧而呼吁当局在靠近马其顿的边境地区实施紧急状态。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>菲律宾表示，根据联合国因为朝核问题加强制裁朝鲜的决议，该国扣押朝鲜的一艘货轮。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_us_elections_sat_trump_clinton" target="bbc-mirror">美国大选：特朗普克林顿望扩大战果</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>日本防卫省智库发表报告称，中国为确保在海洋权益和领土问题上的优势，正在试图提高海、空军等在更广范围内的行动能力。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_japan_halts_okinawa_base_expansion" target="bbc-mirror">日本同意停止美军普天间基地搬迁行动</a>
-</h2>
-<p>日本首相安倍晋三同意停止美军在冲绳的普天间基地搬迁建设行动。 但是当地官员和民众想要该基地完全撤走。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
