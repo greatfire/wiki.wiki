@@ -57,7 +57,7 @@
 </h2>
 <p>希腊北部一位省长因为当地移民危机加剧而呼吁当局在靠近马其顿的边境地区实施紧急状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_casper_octopod" target="bbc-mirror">科学家发现新品种章鱼酷似小精灵卡斯柏</a>
 </h2>
