@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_us_election" target="bbc-mirror">美国2016大选：共和党克鲁兹民主党桑德斯声势看涨</a>
+</h2>
+<p>在美国总统初选中领先的共和党特朗普与民主党希拉里·克林顿在新一轮共五州的投票中遭逢挫败。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
 </h2>
 <p>英国财政大臣奥斯本预计将在本月发表预算案讲话中确认，英国将测试无人驾驶卡车。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>菲律宾表示，根据联合国因为朝核问题加强制裁朝鲜的决议，该国扣押朝鲜的一艘货轮。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_us_elections_sat_trump_clinton" target="bbc-mirror">美国大选：特朗普克林顿望扩大战果</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>欧盟总部发表声明说，在安理会决议对朝鲜制裁的名单上，欧盟额外增加了16个人和12家公司。但是欧盟没有披露这些个人和实体的名字。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160304_japan_china_defence" target="bbc-mirror">日本智库发报告分析中国军事最新动向</a>
-</h2>
-<p>日本防卫省智库发表报告称，中国为确保在海洋权益和领土问题上的优势，正在试图提高海、空军等在更广范围内的行动能力。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
