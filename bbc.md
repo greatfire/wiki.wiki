@@ -27,7 +27,7 @@
 </h2>
 <p>已故美国总统罗纳德·里根的遗孀南希·里根星期日（3月6日）在美国加利福尼亚州去世，享年94岁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_economy" target="bbc-mirror">分析：中国经济的愿景与信号</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>日前陕西西安一个居民区因故障停用了30天的电梯内，发现一名女业主的尸体。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_ndrc_economy" target="bbc-mirror">国家发改委：中国经济不会“硬着陆”</a>
 </h2>
