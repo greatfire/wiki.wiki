@@ -21,7 +21,7 @@
 </h2>
 <p>伊朗司法官员说，亿万富豪詹雅尼因欺诈、经济犯罪罪名成立被判处死刑。此前，伊朗总统鲁哈尼下令严打“金融腐败”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_profile_nancy_reagan" target="bbc-mirror">人物介绍：南希·里根</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>根据中国总理李克强周六所作的《政府工作报告》，中国全年GDP增长目标下调到6.5-7%，这是中国首次用区间形式设定目标。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_nancy_reagan_death" target="bbc-mirror">美国前第一夫人南希·里根逝世</a>
 </h2>
