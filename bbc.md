@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_economy" target="bbc-mirror">分析：中国经济的愿景与信号</a>
+</h2>
+<p>根据中国总理李克强周六所作的《政府工作报告》，中国全年GDP增长目标下调到6.5-7%，这是中国首次用区间形式设定目标。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_nancy_reagan_death" target="bbc-mirror">美国前第一夫人南希·里根逝世</a>
 </h2>
 <p>美国第40任总统罗纳德·里根之遗孀南希·里根3月6日辞世，享年94岁。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iraq_hilla_bomb" target="bbc-mirror">伊拉克：卡车自杀式爆炸导致数十人丧生</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>曾经逼退中国国企的洪都拉斯环保人士卡塞雷斯被枪杀后举殡，上千民众送别。家人认为这是一起政治谋杀。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：店员张志平返港销案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160305_vid_lianghui_hotwords" target="bbc-mirror">视频：BBC记者聚焦两会“热词”</a>
 </h2>
 <p>BBC中文网记者发现，GDP增速目标、财政赤字以及刺激经济、培育市场方面的“热词”正在迅速成为各方热议的焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_eu_slovakia_election_no_muslim" target="bbc-mirror">斯洛伐克大选　总理誓言不要穆斯林</a>
-</h2>
-<p>斯洛伐克大选看好三届当选的总理菲乔再度表示，决不接受穆斯林。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
