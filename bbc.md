@@ -21,7 +21,7 @@
 </h2>
 <p>美国第40任总统罗纳德·里根之遗孀南希·里根3月6日辞世，享年94岁。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iraq_hilla_bomb" target="bbc-mirror">伊拉克：卡车自杀式爆炸导致数十人丧生</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>日前陕西西安一个居民区因故障停用了30天的电梯内，发现一名女业主的尸体。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_ndrc_economy" target="bbc-mirror">国家发改委：中国经济不会“硬着陆”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港警方证实第二名铜锣湾书店店员张志平从中国大陆返回，他要求撤销其失踪人口报案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160306_us_zte_sanction" target="bbc-mirror">中国中兴与伊朗贸易“美国拟实施禁运”</a>
 </h2>
