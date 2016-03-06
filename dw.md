@@ -695,7 +695,7 @@ rechts
 <i> [</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Ig?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美核动力航母战斗群进入南海</a>
 </h2>
