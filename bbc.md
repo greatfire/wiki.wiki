@@ -21,7 +21,7 @@
 </h2>
 <p>在美国总统初选中领先的共和党特朗普与民主党希拉里·克林顿在新一轮共五州的投票中遭逢挫败。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
 </h2>

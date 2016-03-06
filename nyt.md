@@ -32,7 +32,7 @@
 </h2>
 <p>周六，克鲁兹在堪萨斯州和缅因州预选会大胜特朗普，后者则赢下了路易斯安那州初选。民主党方面，希拉里在路易斯安那州获胜，桑德斯拿下堪萨斯州和内布拉斯加州。                J Pat Carter/Getty Images                周六，堪萨斯州威奇托市，特德·克鲁兹在竞选活动中。                周六，共和党参议员特德·克鲁兹(Ted Cruz)在堪萨斯州和缅因州预选会赢得了决定性的胜利，证明了他对保守派有着持续的吸引力。他正努力追赶在党内选举中领先优势明显的唐纳德·特朗普(Donald Trump)。特朗普则用路易斯安那州初选的胜利回应了克鲁兹...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160305/c05chinacongress/" target="nyt-mirror">中国年度政府工作报告及“十三五”规划解读</a>
 </h2>
@@ -98,7 +98,7 @@
 </h2>
 <p>万达旗下的AMC娱乐将以7亿多美元的现金收购卡麦克影院。并购之后形成的院线将有超过600家影院，规模超过目前的全美龙头帝王娱乐。                David Goldman/Associated Press                亚特兰大的一家卡米克影院。该公司将被由中国大连万达集团控股的AMC娱乐有限公司(AMC Entertainment Holdings)收购。                AMC娱乐(AMC Entertainment)周四表示，该公司将在一次重大的影院控股公司合并中，以7亿3700万美元现金收购卡麦克影院(Carmike Cinemas)，形成...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03plane/" target="nyt-mirror">莫桑比克海岸发现疑似MH370飞机残骸</a>
 </h2>
