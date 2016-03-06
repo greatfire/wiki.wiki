@@ -92,7 +92,7 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8AL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：旧秩序与新状况</a>
 </h2>
@@ -621,7 +621,7 @@ rechts
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7OG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德累斯顿“十字合唱团”800岁啦！</a>
 </h2>
