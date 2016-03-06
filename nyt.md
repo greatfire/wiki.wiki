@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160306/c06chinaviews/" target="nyt-mirror">意识形态紧绷，两会代表噤若寒蝉</a>
+</h2>
+<p>中国政府近期高调压制言论自由，任志强微博被删事件更让两会代表陷入迷茫与不安，甚至不敢发言。有代表担忧，意识形态紧绷下的媒体控制可能扼杀政策讨论和思想交流。                Greg Baker/Agence France-Presse — Getty Images                周四，中国国家主席习近平参加中国人民政治协商会议开幕会，出现在人民大会堂的大屏幕上。                北京——对于世界各地的很多人来说，中国政治可能有些捉摸不透，甚至暗藏危险。在中国人看来也没多少不同。随着“两会”——中国人民政治协商会议和全国人民代表大会——在北京召开，金融...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160305/c05chinacongress/" target="nyt-mirror">中国年度政府工作报告及“十三五”规划解读</a>
 </h2>
 <p>政府工作报告设定了GDP增长目标，承认国内矛盾和经济风险进一步显现；强调调整过剩产业。此外，政府发布了下一个五年计划，减少雾霾、水污染和土地污染成为重点之一。                How Hwee Young/European Pressphoto Agency                在2016年全国两会前，天安门广场上的一幕。                 周六，中国国务院总理李克强在全国人民代表大会(the National People’s Congress)——中国的立法机构——上发表了年度政府工作报告，公布了今年的政府首要任务。这里是来自政府工作报告，以及在人民大...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03nkorea/" target="nyt-mirror">联合国通过迄今为止最严厉的制裁朝鲜决议</a>
 </h2>
 <p>安理会15个成员国一致投票通过决议草案，要求检查所有进出朝鲜的货物，禁止一切武器交易，并扩大个人制裁名单。但朝鲜仍能够购买石油，销售煤炭和铁矿石。                Jon Chol Jin/Associated Press                上个月，在平壤举行的一次游行中，朝鲜人举着国旗。                联合国——周三，联合国安理会( United Nations Security Council)一致投票同意对朝鲜施以更严厉的制裁，这反映了美国和中国在一个长期存在争端的问题上开始进行更加密切的合作。由15个成员国组成的安理会批准了一项决议草案，要求检...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160303/t03state/" target="nyt-mirror">机器人乌托邦：不用劳动，坐领工资？</a>
-</h2>
-<p>“全民基本收入”的提倡者认为，机器人取代人类从事各种工作将是科技带给社会的一份礼物。到那时，工作不再是必须，每个人都可以领到一份政府发给的基本收入。                Stuart Goldenberg                                                    Boston Dynamics                    波士顿动力公司的阿特拉斯机器人                                        Martin Klimek                    给创业公司提供种子轮投资的Y Com...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：店员张志平返港销案</a>
+</h2>
+<p>香港警方证实第二名铜锣湾书店店员张志平从中国大陆返回，他要求撤销其失踪人口报案。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160306_us_zte_sanction" target="bbc-mirror">中国中兴与伊朗贸易“美国拟实施禁运”</a>
 </h2>
 <p>据报道，美国商务部将颁令禁止向中国通讯巨头中兴提供美制零部件，以制裁中兴与伊朗进行贸易。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_eu_schengen_zone" target="bbc-mirror">欧盟提出计划 年底前恢复申根自由通行</a>
 </h2>
 <p>欧盟在声明中说，“我们的目标是在12月前解除所有内部边界管制，以便2016年底前回复正常运作的申根区。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_outlook_indonesia_lgbt" target="bbc-mirror">国际纵横：印尼同性恋群体突受攻击</a>
-</h2>
-<p>近来，印尼先有一位前部长呼吁杀死同性恋，接着又有医学研究机构形容跨性别主义为精神病。BBC印尼语组记者实地采访报道这场突来的社会风波。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
