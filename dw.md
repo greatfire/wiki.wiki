@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I8EQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美韩军演在即 首尔将公布对朝制裁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继本周三联合国安理会通过制裁朝鲜决议后，法新社援引韩国官员称，首尔下周也将宣布其制裁计划。 </p>
+<p>
+作为对朝鲜近期违反联合国决议进行核试验及试射导弹的回应，安理会通过了迄今为止最为严厉的制裁措施。消息传出几小时后，朝鲜周四向东海发射了数枚短程导弹。朝鲜媒体随后称，领导人金正恩下令要求军队做好随时使用核武器的准备，为应对日益增强的威胁，朝鲜的军事立场要向"先发制人"的模式转变。</p>
+<p>
+据韩国联合通讯社援引政府圈内人士报道，韩国对朝鲜新制裁包括禁止所有曾在朝鲜停泊的船只进入韩国港口。此外一些被认为与武器开发有关的朝鲜个人和组织也被列入"黑名单"。 </p>
+<p>
+今年2月，韩国宣布关闭南北在朝鲜合作经营的经济特区开城工业园，原因是朝鲜将所得资金用于核武器的开发。 </p>
+<p>
+<b>联合军演规模空前</b></p>
+<p>
+周一（3月7日）韩国和美国将开始举行大规模的年度联合军演。此次名为"关键决断"和"鹞鹰"的军事演习将持续到4月30日，是两国联合军演历史上规模最大的一次。据报道美军将派遣1.5万士兵参加主要为电脑模拟的"关键决断"演习，人数是去年的4倍。 </p>
+<p>
+"鹞鹰"为实地操演，包括一支由航空母舰和核动力潜艇领队的海军舰队在内的美军战略部队将参与演习。预计该军演的规模也将超过以往。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19097886/19095935" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095935_404,00.jpg" alt="Philippinen nordkoreanisches Schiff Jin Teng im Hafen von Subic" title="被菲律宾扣押的朝鲜货船"></a>
+<p>被菲律宾扣押的朝鲜货船</p>
+</div> 
+<p>
+首尔政府称，此次军演是防御性演习。但平壤方面指责这是为战争做准备。2月份，朝鲜曾警告称，如果在军演过程中出现任何武装挑衅行为，朝鲜将对韩国及美国本土的目标实施攻击。</p>
+
+<p>
+周日，朝鲜还强调，一旦爆发战争，美国要为挑起冲突负责。朝鲜官方通讯社援引外交部一名发言人发表声明表示，美国试图将朝鲜半岛变为战争的舞台。"没有人能保证朝鲜和美国之间这场冲突不会演变为一场全球性的核战争。" </p>
+<p>
+联合国新的制裁决议通过后，作为首个落实举动，菲律宾于周六扣留了一艘停靠在马尼拉港口的挂有朝鲜国旗的货船。21名朝鲜船员留在船上等待一个联合国小组的检查。联合国决议要求各国对来自和前往朝鲜的所有船运货物进行检查。 </p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1I8Dx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">MH370两年无音讯 亲属不放弃希望</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日，在马来西亚首都吉隆坡，马航失事客机MH370遇难者家属举行了纪念活动，呼吁有关当局不要放弃搜寻客机下落的努力，直至找到客机失事的原因。</p>
+<p>
+活动现场播放着悲戚的哀乐，家属们将代表失联客机上每一名乘客和机组人员的白色气球升上天空，表达对亲人的思念。马航MH370客机于2014年3月8日在吉隆坡起飞之后失联，至今下落不明。</p>
+<p>
+"他们可以停止搜寻工作，但是我们怎么停止失去亲人的哀思呢？我们希望他们继续搜寻MH370的踪迹，如果可能的话"，杰奎塔·冈萨雷斯（Jacquita Gonzales）说。他的丈夫戈梅斯（Patrick Gomes）是这架失事客机上的乘务长。"我们会继续奋力争取，一定要找到事情的真相。我们不会放弃。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19097857/19097516" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19097516_401,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 " title="两年等不来亲人的一丝音讯"></a>
+<p>两年等不来亲人的一丝音讯</p>
+</div>
+<p>这架MH370客机当时搭载了239名乘客和机组人员。航班的目的地是北京，但客机在吉隆坡机场起飞之后不久就从空管中心的雷达探测显示屏上消失。调查人员相信这架波音777型飞机应该是飞离了原定航线，有可能最终在澳大利亚外海域坠毁。但是对南印度洋的大范围搜索行动目前并没有收获。有关方面可能将会在今年6月终止对失事客机残骸的搜寻工作，如果到那时还没有新进展的话。</p>
+<p>
+<b>还有希望吗？</b></p>
+<p>
+MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为止对于飞机失事原因人们仍然只有猜测。</p>
+<p>
+去年7月，搜寻人员在印度洋的法属留尼汪岛寻获一块飞机襟副翼残骸，后来认定的确来自这架失事客机。但这也是目前为止人们找到的唯一可以确认的物证。数日前，非洲东南莫桑比克海岸外又有新的疑似残骸被发现，但是目前尚无最终定论。但是这两次发现都没有带来任何有关飞机失踪原因的线索。</p>
+<p>
+澳大利亚运输安全局局长、搜救行动指挥多兰（Martin Dolan）对法新社表示，他仍然认为"很有希望"在对目前的12万平方公里搜索区海域的搜寻工作完成前得到一些新的发现。但是周日参加纪念活动的遇难者亲属则表达了对于有关当局目前搜索地点是否正确的疑虑。</p>
+<p>
+印度人纳仁德兰说："如果他们在其中一条线上一无所获，这并不意味着在其它区域不会有所发现。我们要做的就是，等待消息，然后问他们，'好的，接下来怎么办？'"他的妻子当时就在失联客机上。</p>
+<p>
+澳大利亚、马来西亚和中国将在今年6月召开会议，决定是否继续搜寻工作。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I8AL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：旧秩序与新状况</a>
 </h2>
 <p>
@@ -92,7 +169,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8AT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：美商务部将对中兴实施出口限制</a>
 </h2>
@@ -941,103 +1018,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7Ou?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西前总统涉嫌腐败 住所被警方搜查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴西警方对该国最大企业巴西国家石油公司（Petrobras）涉及的贪腐案的调查中发现，前总统卢拉（Luiz Inácio Lula da Silva）可能与该案有所牵连。200名警察参加了调查行动。</p>
-<p>
-巴西发行量最大的报纸《圣保罗页报》（Folha de Sao Paulo）报道称，警方前往卢拉的住所进行搜查时，这位前总统表现得十分平静，而且他还跟随警方前往警局接受问讯。</p>
-<p>
-对于卢拉是否作为指控者受到调查，警方发言人不置可否。</p>
-<p>
-在有关国家石油公司腐败案的调查中，巴西警方总共已经发出44份逮捕令和33份搜查令。除了前总统卢拉本人的住所，警方还搜查了卢拉一个儿子的住宅。巴西建筑公司Odebrecht以及与公司有关的位于圣保罗和里约热内卢等地的办公室、居住处也都被警方搜查。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7Ly?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“娱乐至死”也不行？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）举凡古今中外，你能想到的所有经典名著，恐怕都不符合中国出台的电视剧新规。习近平在演讲中开列的书单就不能过关：托尔斯泰的《安娜•卡列尼娜》、福楼拜的《包法利夫人》讲的都是婚外情，陀思妥耶夫斯基的《罪与罚》同情杀人犯，雨果的《悲惨世界》夸大社会阴暗面而且赞美小偷，马克吐温的《汤姆索亚历险记》教坏青少年……中国的就更不用说了，《西游记》、《聊斋》专写妖魔鬼怪，《红楼梦》里有早恋与同性恋，《三国演义》、《水浒》充满暴力。</p>
-<p>
-在这个名为《电视剧内容制作通则》的规定中，详细列出了不能在电视剧中出现的具体内容，其中包括同性恋、婚外情、未成年人早恋，"宣扬灵魂附体、轮回转世、巫术作法等封建迷信思想"、"暴露侦查手段、侦破细节，可诱导罪犯掌握反侦查手段"、"表现离奇、怪诞的犯罪案件"等内容。该通则规定，电视剧制作机构应积极制作通则中倡导的内容，不得制作通则中禁止的内容。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19094510/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
-<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
-</div>
-<p>由此可以看出，宣称要"实现中华民族伟大复兴"的中共政权，并不在乎什么民族文化和经典名著。他们在自己制作的浅薄的文艺作品前加上"红色"二字，称之为"红色经典"，似乎这样就可以和古今中外名著比肩而立。即便是这些"红色经典"，也不符合这个电视剧新规，比如"通则"第三条规定"坚持以人民为中心的创作导向，把人民作为表现的主题，反映人民心声、为人民抒情、为人民抒怀，把满足人民精神文化需求作为出发点和落脚点"。</p>
-<p>
-没错，这份文件不仅有媒体关注的具体内容，而且也和同类文件一样，还有很多定性模糊的大话套话。这些话语的解释权都在官方，只要官方不喜欢的作品，都可以被认定违规，比如"违背了社会主义核心价值观"。维护专制统治的作品，无论其中多少谎言，多么荒诞，多么粗制滥造，比如"手撕鬼子"（剧情）、"我爷爷九岁就被鬼子杀了"（台词）、"同志们，八年抗战开始了"（台词）的 "抗日神剧"，都是"反映人民心声"的好作品。</p>
-<p>
-<b>"软性规章"更加可怕</b></p>
-<p>
-受到舆论关注及网友批评之后，中国媒体有评论称，这份以中广联合会电视剧制作委员会、中国电视剧制作产业协会名义发布的文件，只是一个行业自律的软性规章，而非以法律形式出现的硬性约束。这种辩解并不具有说服力，甚至不会被权力部门认可。在中国，软性规章比如"领导讲话"，从来都比法律硬性规定更具约束力。"软性"是专制权力的一个特色，往往越"软性"越可怕，因此比"聆听领导讲话"更重要的是"领悟领导讲话精神"，比领悟精神更重要的是揣摩领导心情。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E9%9D%B6%E5%AD%90/a-19085643" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：任志强是最好的靶子</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体以大字报式文章批判任志强。时评人长平认为，一场以意识形态为名的效忠运动即将来临。 (01.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%A5%A5%E6%96%AF%E5%8D%A1%E7%A4%BC%E8%B5%9E%E7%9C%9F%E7%9B%B8/a-19082967" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：奥斯卡礼赞真相</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>奥斯卡颁奖新闻在中国受到部分限制。时评人长平认为，专制者越是禁止，追求真相越有价值。 (29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E8%AF%B7%E6%8F%AD%E9%9C%B2%E6%9B%B4%E5%A4%9A%E8%97%8F%E4%BA%BA%E7%9C%9F%E7%9B%B8/a-19078909" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：请揭露更多藏人真相</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>王菲、梁朝伟等明星赴印度参加佛教法会受攻击。时评人长平认为，中国民众应该了解更多流亡藏人的真相。 (27.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%B0%8F%E5%8C%BA%E5%9B%B4%E5%A2%99%E8%BF%99%E5%9D%97%E9%81%AE%E7%BE%9E%E5%B8%83/a-19070711" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：小区围墙这块遮羞布</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府推行“街区制”引发热议。时评人长平认为，消灭小区居民的权利意识，这是场拆墙运动的真正原因。 (24.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>就这一"软性规章"而言，不仅中国国家新闻出版广电总局电视剧司司长李京盛在最新谈话中已作为正式规定强调，而且事实上已经有若干部"不符合规定"的电视剧被禁播或者收回发行。</p>
-<p>
-<b>为什么要管制娱乐生活？</b></p>
-<p>
-专制者为什么要管制人们的娱乐生活，甚至干预想象力和心理需求？有很多人认为，我们不谈政治，只看美剧，你搞你的腐败，我看我的A片，不是两全其美吗？让人民"娱乐至死"，难道不是中共推行消费主义的政治目的吗？的确如此。但是，专制者从来都希望人民在单调无聊的娱乐中"死去"。也只有那样的娱乐，才会导致"死亡"。更多的娱乐需要更多的想象力和创造力，需要更多的人性探索和思想理论，这些对于专制统治来说，都是危险的东西。</p>
-<p>
-又有人认为，不看那些电视剧，大家都把心思用到学习和工作上，有什么不好呢？长期以来， "纯娱乐"、"纯文学"、"纯学术"以及"专心致志搞科研"等都成为人们回避政治的借口。事实上如果不想停留在浅薄无聊的层面，任何行业的深入发展，都会很快触及到政治天花板。</p>
-<p>
-不仅如此，一个人、一个民族或者一个国家的想象力、创造力与政治关怀，是不可分割的整体。不敢谈论政治只好埋头科研，与可以谈论政治但对科学更感兴趣，是完全不同的两种状况。这就是为什么，爱因斯坦不仅发明了相对论，预言了引力波，而且还反对德国纳粹军国主义，参与发起国际救援组织。而中国那么多专业人士不问政治"默默奉献"，却只能是一个"山寨大国"。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
