@@ -33,7 +33,7 @@
 </h2>
 <p>已故美国总统罗纳德·里根的遗孀南希·里根星期日（3月6日）在美国加利福尼亚州去世，享年94岁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_economy" target="bbc-mirror">分析：中国经济的愿景与信号</a>
 </h2>
