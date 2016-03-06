@@ -45,7 +45,7 @@
 </h2>
 <p>香港警方证实第二名铜锣湾书店店员张志平从中国大陆返回，他要求撤销其失踪人口报案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160306_us_zte_sanction" target="bbc-mirror">中国中兴与伊朗贸易“美国拟实施禁运”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>特恩布尔成为首个参加同志大游行的现任澳大利亚总理；政府承诺如获连任，将在年底前举行同性婚姻公投。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
 </h2>
