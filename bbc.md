@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_honduran_activist_funeral" target="bbc-mirror">曾逼退中国企业　疑遭谋杀洪都拉斯环保人士下葬</a>
+</h2>
+<p>曾经逼退中国国企的洪都拉斯环保人士卡塞雷斯被枪杀后举殡，上千民众送别。家人认为这是一起政治谋杀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160306_us_zte_sanction" target="bbc-mirror">中国中兴与伊朗贸易“美国拟实施禁运”</a>
+</h2>
+<p>据报道，美国商务部将颁令禁止向中国通讯巨头中兴提供美制零部件，以制裁中兴与伊朗进行贸易。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_us_election" target="bbc-mirror">美国2016大选：共和党克鲁兹民主党桑德斯声势看涨</a>
 </h2>
 <p>在美国总统初选中领先的共和党特朗普与民主党希拉里·克林顿在新一轮共五州的投票中遭逢挫败。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_australia_same_sex_marriage" target="bbc-mirror">澳大利亚政府：如获连任将进行同性婚姻公投</a>
+</h2>
+<p>特恩布尔成为首个参加同志大游行的现任澳大利亚总理；政府承诺如获连任，将在年底前举行同性婚姻公投。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
 </h2>
@@ -45,7 +63,7 @@
 </h2>
 <p>传媒大亨默多克和霍尔在伦敦舰队街上的“记者教堂”举行结婚典礼，约有100名亲友宾客参加，包括两人各自的孩子。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_northkorea_philippine_ship" target="bbc-mirror">制裁朝鲜：菲律宾扣押朝鲜货轮</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>近来，印尼先有一位前部长呼吁杀死同性恋，接着又有医学研究机构形容跨性别主义为精神病。BBC印尼语组记者实地采访报道这场突来的社会风波。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_us_simpson_murder_knife" target="bbc-mirror">辛普森杀妻案新进展 警方检验疑似凶刀</a>
-</h2>
-<p>美国洛杉矶警方表示，他们正在调查并检验1把据称在曾属于前职业美式足球明星辛普森豪宅中找到的刀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_murdoch_hall_marriage" target="bbc-mirror">传媒大亨默多克和名模霍尔在伦敦结婚</a>
-</h2>
-<p>84岁的传媒大亨默多克在伦敦与59岁的演员兼模特儿霍尔小姐在伦敦结婚。默多克在推特上发帖说，他是“世界上最幸运和快乐的男人”。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160304_eu_nkorea_sanctions" target="bbc-mirror">欧盟加大对朝鲜制裁 涉16人及12家公司</a>
-</h2>
-<p>欧盟总部发表声明说，在安理会决议对朝鲜制裁的名单上，欧盟额外增加了16个人和12家公司。但是欧盟没有披露这些个人和实体的名字。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
