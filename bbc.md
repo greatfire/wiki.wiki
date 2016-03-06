@@ -45,7 +45,7 @@
 </h2>
 <p>传媒大亨默多克和霍尔在伦敦舰队街上的“记者教堂”举行结婚典礼，约有100名亲友宾客参加，包括两人各自的孩子。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_northkorea_philippine_ship" target="bbc-mirror">制裁朝鲜：菲律宾扣押朝鲜货轮</a>
 </h2>
