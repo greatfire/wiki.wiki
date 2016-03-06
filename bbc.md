@@ -21,7 +21,7 @@
 </h2>
 <p>英国财政大臣奥斯本预计将在本月发表预算案讲话中确认，英国将测试无人驾驶卡车。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_greece_migrant" target="bbc-mirror">移民危机：希腊省长呼吁实施紧急状态</a>
 </h2>
