@@ -21,7 +21,7 @@
 </h2>
 <p>汤姆林森是一位美国程序员，在1971年首次提出以电子方式从一个网络向另一个网络发送信息的设想。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iran_billionaire_corruption_death" target="bbc-mirror">伊朗亿万富豪“侵吞巨额公款”被判死刑</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国第40任总统罗纳德·里根之遗孀南希·里根3月6日辞世，享年94岁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_turkey_greece_migrants_boat" target="bbc-mirror">一艘移民船在前往希腊途中沉没25人丧生</a>
 </h2>
