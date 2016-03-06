@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160306_vid_octopod_casper" target="bbc-mirror">视频：见鬼——我是章鱼“卡斯帕”</a>
+</h2>
+<p>美国科学家在夏威夷发现酷似卡通幽灵人物“卡斯帕”的章鱼，且“几乎肯定”这是个全新品种。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_xian_lift_death" target="bbc-mirror">西安警方调查女业主被困电梯30天身亡</a>
 </h2>
 <p>日前陕西西安一个居民区因故障停用了30天的电梯内，发现一名女业主的尸体。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_turkey_police_newspaper_raid" target="bbc-mirror">土耳其警方突击搜查反对派报纸引发抗议</a>
 </h2>
 <p>伊斯坦布尔《时代报》（Zaman）被法庭颁令收归政府管控之后几小时，土耳其警方突击进入报社搜查，事件引发抗议，警方施放催泪弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_health_zika_research" target="bbc-mirror">实验室研究：寨卡病毒“杀死”脑部细胞</a>
-</h2>
-<p>研究人员发现，寨卡病毒能够杀死发育中的脑部组织，为此病毒与“小头症”的关系提供了一种证据。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
