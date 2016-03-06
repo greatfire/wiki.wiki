@@ -21,7 +21,7 @@
 </h2>
 <p>曾经逼退中国国企的洪都拉斯环保人士卡塞雷斯被枪杀后举殡，上千民众送别。家人认为这是一起政治谋杀。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160306_us_zte_sanction" target="bbc-mirror">中国中兴与伊朗贸易“美国拟实施禁运”</a>
 </h2>
