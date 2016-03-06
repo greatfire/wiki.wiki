@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_nancy_reagan_death" target="bbc-mirror">美国前第一夫人南希·里根逝世</a>
+</h2>
+<p>美国第40任总统罗纳德·里根之遗孀南希·里根3月6日辞世，享年94岁。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iraq_hilla_bomb" target="bbc-mirror">伊拉克：卡车自杀式爆炸导致数十人丧生</a>
+</h2>
+<p>巴格达南部城镇希拉一处检查站附近运油车被引爆，强力爆炸导致至少47人丧生。所谓的“伊斯兰国”称对攻击事件负责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_south_korea_us_drill" target="bbc-mirror">朝鲜核危机中 美韩举行大规模联合军演</a>
 </h2>
 <p>韩国媒体称，此次联合军演的美军战斗力量将在质与量方面都创下自1976年以来的最大规模。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>周日，失联马航370航班乘客的亲友在马来西亚首都吉隆坡举行周年纪念活动，呼吁当局不要放弃搜寻。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160306_vid_octopod_casper" target="bbc-mirror">视频：见鬼——我是章鱼“卡斯帕”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_eu_slovakia_election_no_muslim" target="bbc-mirror">斯洛伐克大选　总理誓言不要穆斯林</a>
 </h2>
 <p>斯洛伐克大选看好三届当选的总理菲乔再度表示，决不接受穆斯林。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_eu_uk_bcc" target="bbc-mirror">英国商会总裁因支持脱欧表态被停职</a>
-</h2>
-<p>英国商会总裁因在公开场合表达了“支持”退出欧盟的个人立场而被停职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_tech_space_x_launch" target="bbc-mirror">马斯克的可回收火箭成功发射升空</a>
-</h2>
-<p>Paypal创始人马斯克的可回收火箭在去年年底成功试验回收后，成功运载卫星升空。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
