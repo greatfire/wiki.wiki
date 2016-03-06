@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_email_tomlinson" target="bbc-mirror">电子邮件发明人汤姆林森去世</a>
+</h2>
+<p>汤姆林森是一位美国程序员，在1971年首次提出以电子方式从一个网络向另一个网络发送信息的设想。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iran_billionaire_corruption_death" target="bbc-mirror">伊朗亿万富豪“侵吞巨额公款”被判死刑</a>
 </h2>
 <p>伊朗司法官员说，亿万富豪詹雅尼因欺诈、经济犯罪罪名成立被判处死刑。此前，伊朗总统鲁哈尼下令严打“金融腐败”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_casper_octopod" target="bbc-mirror">科学家发现新品种章鱼酷似小精灵卡斯柏</a>
 </h2>
 <p>美国科学家在夏威夷附近海域发现可能是新品种的章鱼，这种半透明的章鱼外表酷似卡通动画人物小精灵“卡斯柏”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_murdochhall_weddingupdate" target="bbc-mirror">默多克在伦敦“记者教堂”举行结婚典礼</a>
-</h2>
-<p>传媒大亨默多克和霍尔在伦敦舰队街上的“记者教堂”举行结婚典礼，约有100名亲友宾客参加，包括两人各自的孩子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
