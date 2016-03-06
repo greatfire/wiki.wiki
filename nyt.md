@@ -50,7 +50,7 @@
 </h2>
 <p>政府工作报告设定了GDP增长目标，承认国内矛盾和经济风险进一步显现；强调调整过剩产业。此外，政府发布了下一个五年计划，减少雾霾、水污染和土地污染成为重点之一。                How Hwee Young/European Pressphoto Agency                在2016年全国两会前，天安门广场上的一幕。                 周六，中国国务院总理李克强在全国人民代表大会(the National People’s Congress)——中国的立法机构——上发表了年度政府工作报告，公布了今年的政府首要任务。这里是来自政府工作报告，以及在人民大...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160305/c05chinatarget/" target="nyt-mirror">中国降低年度经济增长目标：6.5%至7%</a>
 </h2>
