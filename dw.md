@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I85l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">徐绍史：“硬着陆的预言必定落空”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国经济不会走向"硬着陆"，而且没有"拖累"全球经济--这是中国国家发改委主任徐绍史周日做出的表态。不过他也指出，国际经济环境中的不稳定因素的确会给中国经济增长构成威胁。</p>
+<p>
+<b>"硬着陆的预言必定落空"</b></p>
+<p>
+"中国经济是绝对不会硬着陆的"，徐绍史在一次记者会上表示，"所谓硬着陆的预言是一定要落空的，请大家放心，不存在这种可能。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%832016%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87/a-19095869" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国公布2016年经济增长目标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大会议在北京召开，总理李克强宣布，2016年中国经济增长目标为6.5%—7%。这是近20年来中国政府首次将经济增长目标设定为一个区间。 (05.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%BC%B9%E6%80%A7%E7%A9%BA%E9%97%B4%E6%9E%81%E5%A4%A7/a-19096166" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国经济的弹性空间极大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京理工大学经济学教授胡星斗向德国之声解读最新的中国政府工作报告，特别分析了中国今年的经济增长目标、就业形势、股市和房价走向。 (05.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E5%8F%AC%E5%BC%80%E5%9C%A8%E5%8D%B3-%E7%AB%8B%E6%B3%95%E8%BF%87%E7%A8%8B%E6%82%84%E6%82%84%E5%8F%98%E5%8C%96/a-19091584" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全国人大召开在即 立法过程悄悄变化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，全国人大又将在北京开幕。本次大会将会审议批准一系列更为严厉的法案，而立法效率则有了显著的提升。德国墨卡托中国研究中心(MERICS)的政治学者潘宇舟对本届人大进行了一番解读。
+(03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%BB%8F%E6%B5%8E%E8%AE%AE%E9%A2%98%E5%8F%97%E7%9E%A9%E7%9B%AE/a-19089268" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全国人大经济议题受瞩目</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国周六将在两会上和批准第十三个五年规划，以解决这个全球第二大经济体增速放缓的问题，中国领导层或将调降增长目标。专家认为，此次会议不会公布重大的新改革措施。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>2015年中国经济增长率为6.9%，尽管这是25年来的最低水平，但是北京强调，这一增长速度与世界经济大国相比仍然是相对较快的。</p>
+<p>
+上个月在上海召开的20国集团财长和央行行长会议上，这个世界第二大经济体的发展现状和北京能否应付目前所面临的困境成为会议讨论焦点。</p>
+<p>
+总理李克强表示，中国有信心应对国内外的复杂形势，继续推进改革。他在周六发布的政府工作报告中表示，为2016年的经济增长设定的目标是6.5%到7%之间。</p>
+<p>
+"总体看，中国经济运行在合理的区间"，国家发改委主任徐绍史说。他还指出，看中国的经济，"不能再用传统的、以往的视角看"。而应该从"新常态"这个视角来看待中国的经济。</p>
+<p>
+而这个所谓新常态所包含的三个核心内容，就是速度变化、结构优化和动力转换。"如果从这个角度看，我觉得中国2015年的经济表现是非常亮丽的"，徐绍史说。</p>
+<p>
+<b>产能过剩和国企改制</b></p>
+<p>
+这位国家发改委主任还表示，中国政府正在从钢铁、煤炭两个产业入手，来化解过剩产能。此外他还保证，中国绝对不会出现第二次下岗潮。经济的增长会创造更多就业岗位，抵消削减过剩产能所造成的影响。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19097349/18989579" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989579_404,00.jpg" alt="Ölfeld in China" title="中国计划对石油天然气产业进行混合所有制改革"></a>
+<p>中国计划对石油天然气产业进行混合所有制改革</p>
+</div>
+<p>中国还计划在石油、天然气和铁路领域进行几个混合所有制改制试点项目。这也是北京对于占据经济主导地位但往往效率低下的国有企业进行的最深入改革之一。</p>
+<p>
+去年9月，中国出台了对国有企业改革的指导方案，其中包括在国企引入所谓的混合所有制。</p>
+<p>
+据官方媒体新华社报道，中国拥有大约15万家国有企业，其总资产超过100万亿元人民币，雇佣工作人员超过3千万。</p>
+<p>
+徐绍史也指出，世界经济缓慢复苏，低俗增长，这一局面估计会持续一段时间，加上金融市场动荡，大宗商品价格下挫，地缘政治的风险也不容忽视。因此他认为，"世界经济环境当中不确定、不稳定的因素依然存在，它会通过各种不同途径影响到中国经济和社会的发展"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I7yQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人大能容忍多少“激情提问”</a>
 </h2>
 <p>
@@ -918,40 +1005,6 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7IK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">铜锣湾书店失踪店员吕波周五返港</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据香港《南华早报》报道，去年10月在中国内地失踪的香港铜锣湾书店店员吕波周五（3月4日）返回香港。据悉，香港警方对外表示，吕波要求香港警方注销与其有关的失踪案，"表示不需要香港特区政府或警方的任何协助，拒绝透露其他详情"。</p>
-<p>
-美联社报道称，周三晚些时间，香港警方曾表示，广东省公安厅警务联络科通知香港警方，与铜锣湾书店有关的吕波、张志平和林荣基三人将于未来数天内取保候审。</p>
-<p>
-去年10月以来，香港铜锣湾书店总共有5人失踪，分别为桂民海、李波、吕波、林荣基和张志平。2月初中国当局证实，这5人在大陆接受犯罪调查。铜锣湾书店曾经发行大量针对大陆的批评性政治类书籍。</p>
-<p>
-今年2月底，凤凰卫视曾在一档晚间节目播放了长达近5分钟的采访视频。视频中，穿着灰色上衣的桂民海面无表情地表示："这种方式，没有经过中国有关部门的批准是违反中国法律的，所以我们几次商量、研究规避中国官方检查的方式，其中包括更换书籍封面，用深色尼龙袋包装书籍，来逃避安检X光检测。"他还在视频中交待了自己伪造身份证明的经过。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19094284/18958731" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18958731_401,00.jpg" alt="China Buchhandlung"></a>
-
-</div> <p>
-凤凰卫视还播出了书店总经理助理张志平、总经理吕波和书店店长林荣基的自白画面。这是三人失踪后首次现身。张志平承认协助桂民海非法经营，并表示"自愿接受法律对我的处罚，我真正的悔过了"。吕波在视频中指桂民海经常抄袭他人作品，当原创者发现后，他就百般抵赖。林荣基则表示，桂民海所写书籍都是胡乱编造，从网路下载或从杂志拼凑出来的，对社会造成很多谣言和不良影响，"我已经深刻认识到自己的错误，愿意接受处罚"。</p>
-<p>
-隔天之后，凤凰卫视又播出了一段对铜锣湾书店的股东之一李波的采访视频。拥有英国护照的李波否认自己是被绑架，称是自愿"偷渡"返回内地，配合调查的。他表示这一行为是"个人的事情"，不希望被利用和炒作。</p>
-<p>
-李波还表示，由于他拥有英国护照被一些人利用渲染，使事情复杂化，因此决定放弃居英权。另外他"从来都认为自己是香港人，是中国人"，实际上也没有在英国居住过。事件引起媒体关注后，他也没有向英国方面寻求过任何帮助。</p>
-<p>
-英国广播公司BBC援引外交部一名发言人表示："李波持有英国护照，因此我们随时准备向他和他的家人提供领事协助。"他说，"尽管英方已向中国政府提出正式请求，希望派领事官员探望李波，但是我们的请求没有获得批准。"这位发言人指出，"由于还没有对李波进行领事探望，我们无法直接与他讨论领事协助问题。"</p>
-<p>
-外界认为，北京方面扣押这5人正是对法律的破坏以及对包括新闻自由等在内的公民权利的打压。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
