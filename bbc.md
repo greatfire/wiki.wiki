@@ -39,7 +39,7 @@
 </h2>
 <p>曾经逼退中国国企的洪都拉斯环保人士卡塞雷斯被枪杀后举殡，上千民众送别。家人认为这是一起政治谋杀。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：店员张志平返港销案</a>
 </h2>
