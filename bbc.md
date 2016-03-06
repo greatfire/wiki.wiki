@@ -27,7 +27,7 @@
 </h2>
 <p>伊朗司法官员说，亿万富豪詹雅尼因欺诈、经济犯罪罪名成立被判处死刑。此前，伊朗总统鲁哈尼下令严打“金融腐败”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_profile_nancy_reagan" target="bbc-mirror">人物介绍：南希·里根</a>
 </h2>
