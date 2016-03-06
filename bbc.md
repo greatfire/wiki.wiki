@@ -21,7 +21,7 @@
 </h2>
 <p>周日，失联马航370航班乘客的亲友在马来西亚首都吉隆坡举行周年纪念活动，呼吁当局不要放弃搜寻。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160306_vid_octopod_casper" target="bbc-mirror">视频：见鬼——我是章鱼“卡斯帕”</a>
 </h2>
