@@ -51,7 +51,7 @@
 </h2>
 <p>希腊北部一位省长因为当地移民危机加剧而呼吁当局在靠近马其顿的边境地区实施紧急状态。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_casper_octopod" target="bbc-mirror">科学家发现新品种章鱼酷似小精灵卡斯柏</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>传媒大亨默多克和霍尔在伦敦舰队街上的“记者教堂”举行结婚典礼，约有100名亲友宾客参加，包括两人各自的孩子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_northkorea_philippine_ship" target="bbc-mirror">制裁朝鲜：菲律宾扣押朝鲜货轮</a>
 </h2>
