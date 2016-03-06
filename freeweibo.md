@@ -138,7 +138,7 @@
 </h2>
 <p>中国人民真幸福，根本不用思考，跟宣传部走就行。<br><img src="http://ww4.sinaimg.cn/large/413da42cjw1f1ncpc29ftj20k00zkdkd.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
