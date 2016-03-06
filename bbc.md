@@ -45,7 +45,7 @@
 </h2>
 <p>两党候选人初选周六继续角逐，“超级星期二”大胜的特朗普和克林顿希望扩大战果。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160305_vid_lianghui_hotwords" target="bbc-mirror">视频：BBC记者聚焦两会“热词”</a>
 </h2>
