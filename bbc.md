@@ -27,7 +27,7 @@
 </h2>
 <p>美国科学家在夏威夷发现酷似卡通幽灵人物“卡斯帕”的章鱼，且“几乎肯定”这是个全新品种。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_xian_lift_death" target="bbc-mirror">西安警方调查女业主被困电梯30天身亡</a>
 </h2>
