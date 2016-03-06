@@ -32,7 +32,7 @@
 </h2>
 <p>当肯尼亚田联打算结束与耐克的赞助合同，转而选择中国品牌李宁时，耐克发起了各种攻势，最终用巨额“承诺奖金”保住了自己的地位。内幕曝光后，耐克成了丑闻的主角。                Simon Maina/Agence France-Presse — Getty Images                今年1月，肯尼亚跑步选手在内罗毕北部的东非大裂谷训练。                                    Simon Maina/Agence France-Presse — Getty Images                    去年11月，肯尼亚运动员在内...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160306/cc06primaries/" target="nyt-mirror">“反特朗普”见效？克鲁兹连胜两州</a>
 </h2>
