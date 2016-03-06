@@ -39,7 +39,7 @@
 </h2>
 <p>美国科学家在夏威夷附近海域发现可能是新品种的章鱼，这种半透明的章鱼外表酷似卡通动画人物小精灵“卡斯柏”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_murdochhall_weddingupdate" target="bbc-mirror">默多克在伦敦“记者教堂”举行结婚典礼</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>菲律宾表示，根据联合国因为朝核问题加强制裁朝鲜的决议，该国扣押朝鲜的一艘货轮。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_us_elections_sat_trump_clinton" target="bbc-mirror">美国大选：特朗普克林顿望扩大战果</a>
 </h2>
