@@ -39,7 +39,7 @@
 </h2>
 <p>日前陕西西安一个居民区因故障停用了30天的电梯内，发现一名女业主的尸体。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_ndrc_economy" target="bbc-mirror">国家发改委：中国经济不会“硬着陆”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>特恩布尔成为首个参加同志大游行的现任澳大利亚总理；政府承诺如获连任，将在年底前举行同性婚姻公投。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
 </h2>
