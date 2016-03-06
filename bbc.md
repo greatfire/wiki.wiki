@@ -27,7 +27,7 @@
 </h2>
 <p>美国第40任总统罗纳德·里根之遗孀南希·里根3月6日辞世，享年94岁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iraq_hilla_bomb" target="bbc-mirror">伊拉克：卡车自杀式爆炸导致数十人丧生</a>
 </h2>
