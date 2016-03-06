@@ -886,7 +886,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7IQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS前德国籍成员获刑4年半</a>
 </h2>
@@ -920,7 +920,7 @@ Nils D.此前曾在其它针对恐怖主义犯罪的庭审中出庭作证。他�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7IK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">铜锣湾书店失踪店员吕波周五返港</a>
 </h2>
