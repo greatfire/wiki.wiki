@@ -33,7 +33,7 @@
 </h2>
 <p>巴格达南部城镇希拉一处检查站附近运油车被引爆，强力爆炸导致至少47人丧生。所谓的“伊斯兰国”称对攻击事件负责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_south_korea_us_drill" target="bbc-mirror">朝鲜核危机中 美韩举行大规模联合军演</a>
 </h2>
