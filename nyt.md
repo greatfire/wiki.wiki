@@ -32,7 +32,19 @@
 </h2>
 <p>周六，克鲁兹在堪萨斯州和缅因州预选会大胜特朗普，后者则赢下了路易斯安那州初选。民主党方面，希拉里在路易斯安那州获胜，桑德斯拿下堪萨斯州和内布拉斯加州。                J Pat Carter/Getty Images                周六，堪萨斯州威奇托市，特德·克鲁兹在竞选活动中。                周六，共和党参议员特德·克鲁兹(Ted Cruz)在堪萨斯州和缅因州预选会赢得了决定性的胜利，证明了他对保守派有着持续的吸引力。他正努力追赶在党内选举中领先优势明显的唐纳德·特朗普(Donald Trump)。特朗普则用路易斯安那州初选的胜利回应了克鲁兹...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160306/t06ludlow/" target="nyt-mirror">纽约的这间人气餐厅，订不到座怎么办？</a>
+</h2>
+<p>下东区中心地带的人气餐厅Dirty French很难订座？那何不住在这家餐厅所在的勒德洛酒店呢？这间具有当代设计感的奢华酒店，凡是住店客人都享有进餐优先权。                Annie Schlechter                这家酒店的Dirty French餐厅很难预订（住店客人有优先预订权）。                房价从295美元起。曼哈顿市中心的时髦酒店一向享有盛誉，比如Mercer酒店、Sixty SoHo酒店和Crosby Street酒店。最新登场的是拥有175间客房的20层高的勒德洛酒店(Ludlow)。酒店老板艾拉·德吕基耶(Ira Druk...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160306/t06metbreuer/" target="nyt-mirror">开幕前，带你看看MET新分馆</a>
+</h2>
+<p>大都会艺术博物馆近期揭开“布劳耶分馆”面纱。该馆设在建筑大师马塞尔·布劳耶设计的大楼中。新馆保留原建筑精髓，使其成为大都会博物馆的野兽派据点，展出现当代艺术。                Todd Heisler/The New York Times                                                    Todd Heisler/The New York Times                    布劳耶大都会曾是惠特尼美国艺术博物馆的原址，将于3月18日开馆，作为大都会博物馆的现当代艺术展馆。                      ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160306/c06china/" target="nyt-mirror">中国的经济赌博：刺激增长和调整结构可两全</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160303/t03fats/" target="nyt-mirror">不要对脂肪敬而远之，碳水化合物才是更可怕</a>
 </h2>
 <p>专家们惋惜，如果美国人和他们的医生早些重视区分碳水化合物是否健康的升糖指数，美国就不会有那么严重的肥胖问题及相关疾病。爱吃白米饭的中国人，从中能吸取怎样的教训？                Paul Rogers                                 哈佛大学公共卫生学院(Harvard T. H. Chan School of Public Health)的营养与流行病学教授胡丙长(Frank B. Hu)博士告诉我，“对饮食建议的过度简化导致了人们对所有脂肪都存在恐惧心理，在很大程度上造成了时下很多美国人面临的营养学困境。从20世纪70年代起，越来越多来自动物和...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160303/t03rest/" target="nyt-mirror">在纽约，遇见令人欲罢不能的小辣椒</a>
-</h2>
-<p>在纽约如果想吃正宗川菜，小辣椒是不二之选。尽管也受到美式中餐影响，但其精细的料理手法，辣味与多种风味的搭配，使它有别于其他以辣著称的川菜馆，令人欲罢不能。                Michael Nagle for The New York Times                猪肉末烧全鱼。                                    Michael Nagle for The New York Times                    小辣椒餐厅的老板吴成英（音译，左）和丈夫黄贵平（音译）。                            ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160303/t03hiddenjapan/" target="nyt-mirror">寻找日本不为人知的创意料理</a>
-</h2>
-<p>当最有创意的料理已不再属于那些高档餐饮会所，日本也正在悄然兴起一股来自本土的美食潮流。从东京到金泽，作者在这个酷爱美食的国度里品尝新生代创意厨师的烹饪魅力 。                Andy Haslam for The New York Times                金泽山下酒家的冷鰤刺身。                                    Andy Haslam for The New York Times                    代代木国立综合体育馆点缀在东京天际线之前。                                ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
