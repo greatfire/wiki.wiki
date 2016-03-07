@@ -21,13 +21,13 @@
 </h2>
 <p>代表起诉家属的律师说，家属们要求索赔的项目很多，但最重要的一点是“想知道事故的原因以及事故责任人”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160307_coc_overseas_policy" target="bbc-mirror">大家谈中国：中国侨务政策的“需求侧”反思</a>
 </h2>
 <p>近期，海内外华人学者和媒体正在热议中国的侨务政策，即便是本着“有则改之，无则加勉”的态度，我们也有必要认真审视相关意见和建议。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_cr_china_cppcc" target="bbc-mirror">点评中国：“闯关之年”的两会有何不同？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾国防部及行政院长周一（7日）分别召开记者会，回应网民质疑宪兵因民众持有“机密文件”而非法搜索民宅案，两宪兵遭检方传讯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_quake_one-month" target="bbc-mirror">特写：台南地震一个月 重建之路漫长</a>
 </h2>
