@@ -117,13 +117,13 @@
 </h2>
 <p>代表起诉家属的律师说，家属们要求索赔的项目很多，但最重要的一点是“想知道事故的原因以及事故责任人”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160307_coc_overseas_policy" target="bbc-mirror">大家谈中国：中国侨务政策的“需求侧”反思</a>
 </h2>
 <p>近期，海内外华人学者和媒体正在热议中国的侨务政策，即便是本着“有则改之，无则加勉”的态度，我们也有必要认真审视相关意见和建议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vid_intv_zong_qinghou_africa" target="bbc-mirror">宗庆后：中国企业应“抱团”进非洲</a>
 </h2>
