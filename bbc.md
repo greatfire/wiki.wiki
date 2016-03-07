@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_quake_one-month" target="bbc-mirror">特写：台南地震一个月 重建之路漫长</a>
+</h2>
+<p>台湾的台南地震过去了一个月，如今造成一百多人死亡的重灾区唯冠大楼已经完全拆除，但是地震在现场留下的疤痕依旧清晰可见。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_us_zte_sanction" target="bbc-mirror">中国中兴通讯：一直配合美国当局调查</a>
+</h2>
+<p>中国通讯巨头中兴答复BBC中文网，注意到有关美国商务部将制裁其伊朗交易的报道，并称一直有配合调查。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_nkorea_skorea_us_military" target="bbc-mirror">朝鲜谴责美韩军演并威胁对其进行核攻击</a>
 </h2>
 <p>朝鲜当局威胁说，如果美国和韩国坚持举行联合军演，“朝鲜军民将采取先发制人的军事应对方式”，“奋起投入总攻”，对韩美进行核攻击。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_us_election" target="bbc-mirror">美国2016大选：共和党克鲁兹民主党桑德斯声势看涨</a>
 </h2>
 <p>在美国总统初选中领先的共和党特朗普与民主党希拉里·克林顿在新一轮共五州的投票中遭逢挫败。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_australia_same_sex_marriage" target="bbc-mirror">澳大利亚政府：如获连任将进行同性婚姻公投</a>
-</h2>
-<p>特恩布尔成为首个参加同志大游行的现任澳大利亚总理；政府承诺如获连任，将在年底前举行同性婚姻公投。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
-</h2>
-<p>英国财政大臣奥斯本预计将在本月发表预算案讲话中确认，英国将测试无人驾驶卡车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
