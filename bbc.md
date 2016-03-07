@@ -27,7 +27,7 @@
 </h2>
 <p>媒体在人大海南团开放日活动上问道中国在西沙群岛七连屿填海活动时，一名当地官员指出码头建筑和针对侵蚀和其它自然灾害的基础设施改善与创新。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_china_reserve" target="bbc-mirror">中国防止资本外流“取得了一定成效”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>参加中国两会的中国民营企业娃哈哈集团董事长宗庆后告诉BBC记者，包括娃哈哈在内，一批浙江制造企业已考察过安哥拉等非洲国家，对进一步的投资很有兴趣。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_cr_china_cppcc" target="bbc-mirror">点评中国：“闯关之年”的两会有何不同？</a>
 </h2>
