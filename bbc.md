@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_edf_finance_chief_quits" target="bbc-mirror">EDF财政主管辞职为中资投资核电站铺路</a>
+</h2>
+<p>皮格马的辞职正值该公司就英国欣克利角核电站最后投资决定会议之前。中广核与EDF合作投资的核电站将是英国首个核电站。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国履行联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
 <p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_south_korea_us_drill" target="bbc-mirror">朝鲜核危机中 美韩举行大规模联合军演</a>
 </h2>
 <p>韩国媒体称，此次联合军演的美军战斗力量将在质与量方面都创下自1976年以来的最大规模。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_mh370_anniversary_remembrance" target="bbc-mirror">马航370失联两周年：不要放弃搜寻</a>
-</h2>
-<p>周日，失联马航370航班乘客的亲友在马来西亚首都吉隆坡举行周年纪念活动，呼吁当局不要放弃搜寻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
