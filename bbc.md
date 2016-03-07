@@ -105,13 +105,13 @@
 </h2>
 <p>曾经大手笔砸钱，现在北京收紧资金外流。澳洲房产商有哀叹的，但也有豁达的，坚信还能吸引对上海股市房市信心蒸发的大陆富豪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_edf_finance_chief_quits" target="bbc-mirror">EDF财政主管辞职为中资投资核电站铺路</a>
 </h2>
 <p>皮格马的辞职正值该公司就英国欣克利角核电站最后投资决定会议之前。中广核与EDF合作投资的核电站将是英国首个核电站。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国履行联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
