@@ -39,7 +39,7 @@
 </h2>
 <p>根据中国总理李克强周六所作的《政府工作报告》，中国全年GDP增长目标下调到6.5-7%，这是中国首次用区间形式设定目标。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_nancy_reagan_death" target="bbc-mirror">美国前第一夫人南希·里根逝世</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>韩国媒体称，此次联合军演的美军战斗力量将在质与量方面都创下自1976年以来的最大规模。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_mh370_anniversary_remembrance" target="bbc-mirror">马航370失联两周年：不要放弃搜寻</a>
 </h2>
