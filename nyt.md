@@ -32,7 +32,7 @@
 </h2>
 <p>南希·里根是美国第40任总统罗纳德·里根的妻子，这位气度不凡的第一夫人，不仅是丈夫的坚强后盾，自己也成了一位卓越的政治人物。她于周日在家中去世，享年94岁。                Teresa Zabala/The New York Times                1976年，里根夫妇在美国共和党全国大会上。                                    Hulton Archive/Getty Images                    1956年，里根夫妇在《白鲸记》的首映派对上。                              ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/cc07xp-berniebaby/" target="nyt-mirror">和美国大选“伯尼宝宝”说再见（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>当肯尼亚田联打算结束与耐克的赞助合同，转而选择中国品牌李宁时，耐克发起了各种攻势，最终用巨额“承诺奖金”保住了自己的地位。内幕曝光后，耐克成了丑闻的主角。                Simon Maina/Agence France-Presse — Getty Images                今年1月，肯尼亚跑步选手在内罗毕北部的东非大裂谷训练。                                    Simon Maina/Agence France-Presse — Getty Images                    去年11月，肯尼亚运动员在内...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/c07encrypt/" target="nyt-mirror">隐私与安全怎样平衡，白宫内部有分歧</a>
 </h2>
