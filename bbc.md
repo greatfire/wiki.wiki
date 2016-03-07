@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_nkorea_skorea_us_military" target="bbc-mirror">朝鲜谴责美韩军演并威胁对其进行核攻击</a>
+</h2>
+<p>朝鲜当局威胁说，如果美国和韩国坚持举行联合军演，“朝鲜军民将采取先发制人的军事应对方式”，“奋起投入总攻”，对韩美进行核攻击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160306_australia_hoon" target="bbc-mirror">澳洲88岁老翁狂飙保时捷被处罚</a>
+</h2>
+<p>澳大利亚一名88岁的老翁开保时捷严重超速，车被扣押，人被控罪“驾车不计后果”。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_email_tomlinson" target="bbc-mirror">电子邮件发明人汤姆林森去世</a>
 </h2>
 <p>汤姆林森是一位美国程序员，在1971年首次提出以电子方式从一个网络向另一个网络发送信息的设想。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160305_uk_driverlesslorries" target="bbc-mirror">英国将测试高速公路无人驾驶卡车</a>
 </h2>
 <p>英国财政大臣奥斯本预计将在本月发表预算案讲话中确认，英国将测试无人驾驶卡车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160305_greece_migrant" target="bbc-mirror">移民危机：希腊省长呼吁实施紧急状态</a>
-</h2>
-<p>希腊北部一位省长因为当地移民危机加剧而呼吁当局在靠近马其顿的边境地区实施紧急状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160305_casper_octopod" target="bbc-mirror">科学家发现新品种章鱼酷似小精灵卡斯柏</a>
-</h2>
-<p>美国科学家在夏威夷附近海域发现可能是新品种的章鱼，这种半透明的章鱼外表酷似卡通动画人物小精灵“卡斯柏”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
