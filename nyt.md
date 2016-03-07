@@ -32,7 +32,7 @@
 </h2>
 <p>南希·里根是美国第40任总统罗纳德·里根的妻子，这位气度不凡的第一夫人，不仅是丈夫的坚强后盾，自己也成了一位卓越的政治人物。她于周日在家中去世，享年94岁。                Teresa Zabala/The New York Times                1976年，里根夫妇在美国共和党全国大会上。                                    Hulton Archive/Getty Images                    1956年，里根夫妇在《白鲸记》的首映派对上。                              ...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/cc07xp-berniebaby/" target="nyt-mirror">和美国大选“伯尼宝宝”说再见（英文）</a>
 </h2>
