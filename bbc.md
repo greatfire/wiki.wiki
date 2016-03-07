@@ -111,7 +111,7 @@
 </h2>
 <p>北京方面将大幅度减少中国游客到台湾旅游人数的消息传出之后，即将接任政权的民进党正在积极研究对策。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_mh370_china_relatives_lawsuit" target="bbc-mirror">马航370两周年前夕 中国遇难家属提出诉讼</a>
 </h2>
