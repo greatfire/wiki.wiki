@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8bG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"死让我快乐"！德国之翼空难新细节曝光</a>
 </h2>
