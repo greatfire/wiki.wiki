@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I8RI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴尔干路线遭封，难民寻找新路径</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）希、马边界线希腊伊多门尼（Idomeni）一侧，难民麇集。他们朝着马其顿方面设置的铁丝网不断高喊："开放边界！"。与此同时，无法继续北上的难民们封锁了塞萨洛尼基至斯科普里（Thessaloniki - Skopje）的铁路，抗议马其顿当局根据新近举行的维也纳西巴尔干会议决议只允许叙利亚和伊拉克难民的做法。根据新规定，被放行人必须持有有效证件，而且，日放行数量以600人为限。这样，阿富汗等国难民便一下子失去了机会。其中一人在接受德国之声记者采访时愤愤不平地表示，他们不明白，有关国家为什么不放行阿富汗人。他指出，警方只是说，"我们不能让你们通行"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098684/19098160" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19098160_404,00.jpg" alt="Grenzgebiet zwischen Albanien und Griechenland Grenzpolizei " title="阿尔巴尼亚加强边境检查"></a>
+<p>阿尔巴尼亚加强边境检查</p>
+</div> <p>
+<b>人口走私生意兴隆</b></p>
+<p>
+导致出现这一混乱局面的最主要原因是巴尔干沿线国家警察机构负责人之间达成的一份协议。在奥地利的敦促下达成的该协议不仅规定了每日平均放行难民的最高上限，而且，对来自叙利亚和伊拉克以外国家的难民来说，巴尔干路线基本封闭。这一协议在欧盟内部引起争议，并受到人道组织的批评。联合国难民署贝尔格莱德负责人朔德尔（Hans-Friedrich Schodder）便抨击说，这一新规定等于成了"人口走私贩就业计划"，因为，"很多人认为，继续北上的合法途径不存在了，便纷纷求助于走私刑事犯罪团伙，并因此遭受盘剥"。他指出，"我们日复一日看到这样的情况"。</p>
+<p>
+作为主要通道的巴尔干路线的封闭越严，"支线"的吸引力便越大。阿尔巴尼亚当局由此担心会面临更多难民，并因此加强了对与希腊接壤地区的边界线巡逻。阿内政部长塔希里（Saimir Tahiri）在飞往意大利访问前强调，任何国家都不可能单独解决难民危机，欧盟各国必须合作，欧洲问题只能通过全欧洲解决。不过，他同时强调，涉及有组织刑事犯罪活人口走私，他可以担保，不存在忧虑的理由，任何人都无须担心，他称，与各伙伴国密切合作的阿尔巴尼亚已做好充分准备。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098684/19098161" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19098161_404,00.jpg" alt="Grenzgebiet zwischen Albanien und Griechenland Grenzpolizei " title="“严阵以待”"></a>
+<p>“严阵以待”</p>
+</div> <p>
+到目前为止，阿尔巴尼亚境内只有数十名巴基斯坦人被查到，但塞尔维亚和匈牙利边界的情形则大相径庭。年初以来，匈牙利警方登记在案的非法越境人次约达3200。布达佩斯政府已计划将现有的175公里长铁丝网再向罗马尼亚方向延伸。匈牙利总理奥尔班的安全顾问巴孔迪（György Bakondi）补充说，当局向南部边界线增派了军队和警察，加强了力量，他们的任务之一是，抓住那些破坏铁丝网、或试图越过铁丝网的人，并将之送上法庭。</p>
+<p>
+<b>捉迷藏</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098684/19098159" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19098159_404,00.jpg" alt="Grenzgebiet zwischen Albanien und Griechenland" title="阿-希边界"></a>
+<p>阿-希边界</p>
+</div>
+<p>其实，不论是经由保加利亚前往塞尔维亚，还是通过乌克兰或借道希腊进入阿尔巴尼亚，然后前往意大利，寻求避难的人们总会找到自己的途径。</p>
+<p>
+欧盟成员国外部边境合作行动管理署（Frontex）副署长科尔纳（Berndt Körner）指出，目前，虽然在"支线"上尚未形成此前在"巴尔干路线"这样的主要通道上那样的"难民高速公路"，但是，随着特定国家的人群在主要干线上受阻，会出现排挤现象，当事人会想方设法寻找新路线。他相信，借道匈牙利的难民潮会重新扩大。他称，根据他的机构在欧洲境内观察到的情况，除巴尔干路线外，目前，在所有其它路线上，难民流动量重又增加。他指出，尽管他还不能肯定这一现象是否相互关联，但事实就是：几乎到处都在增加。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I8QZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人假期不多  爱往"外"跑</a>
 </h2>
 <p>
@@ -76,7 +123,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8Lc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">楼继伟：提高赤字率支持中国经济增速</a>
 </h2>
@@ -887,84 +934,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7dY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军力改革面面观</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美联社的报道指出，中国军队的变化首先体现在焦点的转移上。中国陆军目前仍然占据全体军力总合的73%，但中国正在把资源转移到海军和空军。这两个军种将负责面对中国利益的主要威胁。也就是对南中国海海域的控制以及自治下的台湾向正式独立所迈出的脚步。对于后者，中国威胁称将动用武力。这些是习近平主席去年9月3日宣布裁军30万的主要原因。被裁掉的主要是非作战单位和那些过时的武器系统。</p>
-<p>
-<b>掌握制空权</b></p>
-<p>
-为了获取空战上的优势，中国投下重资从苏联购买了苏-27式战机，并有可能参照相关技术生产了自己的歼-11战斗机。最近几年，中国推出了自主研发的新一代战机歼-10，并革新了轰-6式轰炸机，让它具备远程作战的能力。目前，中国已经试飞了至少两种隐形战斗机，虽然外界还不知道它们有怎样的作战能力，并且何时能够服役。在无人机技术领域，中国在全球范围内的排名也急剧上升。中国已经生产了可以和美国空军的捕食者（Predator）和收割者（Reaper）相媲美的无人驾驶飞行器。它们有能力完成高航速的持续飞行，并发射导弹打击地面目标。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095600/17245154" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17245154_401,00.jpg" alt="China Tarnkappen Kampfdrohne " title="中国的歼-20隐形战斗机已经完成试飞"></a>
-<p>中国的歼-20隐形战斗机已经完成试飞</p>
-</div> <p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E-%E5%87%8F%E5%B0%91%E6%89%A9%E5%BC%A0%E6%80%A7%E4%BF%A1%E5%8F%B7/a-19094874" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军费预算增幅降低 减少扩张性信号？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E6%A0%B8%E5%8A%A8%E5%8A%9B%E8%88%AA%E6%AF%8D%E6%88%98%E6%96%97%E7%BE%A4%E8%BF%9B%E5%85%A5%E5%8D%97%E6%B5%B7/a-19094306" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美核动力航母战斗群进入南海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据美国媒体报道，美国太平洋舰队的“斯坦尼斯”号航空母舰战斗群日前驶入南海争议海域。在人大新闻发布会上，北京称美国在南海的航行才是军事化举动。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2016%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E/a-19093358" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年中国军费预算增幅降低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>新海军</p>
-<p>
-与空军一样，中国海军的转型程度也相当高，已经从一种海防力量转变为具有远海作战能力的部队。 最吸引人们注意力的当然是中国海军的第一艘航空母舰辽宁号。中国十几年前从乌克兰购买了未装配完工的船体，在中国完成了搭载武器和配套设备的工作。虽然辽宁号上的舰载飞机还未被配置完毕，中国却于去年12月宣布已经开始制造第二艘航空母舰，这次采用的完全是自主技术。同时，中国还在继续部署新型护卫舰、驱逐舰及核动力潜艇，有分析人士估计中国每年部署的舰艇数量已经超过了任何其它国家。外界认为，中国海军现代化进程飞速发展的目的是维护中国的海域主张，扩大它在远海地区的实力。这也令中国与日本和美国以及其它东南亚国家的关系陷入紧张。</p>
-<p>
-<b>更多导弹</b></p>
-<p>
-中国导弹部队的正式名称为第二炮兵部队。这支部队的打击能力在全球任何国家的军队中都是数一数二的。除了它的核武器，中国目前已经部署了至少1200枚带有常规弹头的弹道导弹，其中包括多组对地巡航导弹、敌对空导弹以及让美军最担心的有能力击沉航母的反舰巡航导弹和弹道导弹。中国已经不断加强了在距离台湾大约160公里地区部署中短程弹道导弹的力度。中国威胁称，如果台湾宣布独立，中国将不惜动用武力维护两岸统一。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095600/19053102" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19053102_401,00.jpg" alt="China Raktenabwehrsystem HQ-9 Militärparade in Peking" title="红旗-9是中国的第四代地对空导弹系统"></a>
-<p>红旗-9是中国的第四代地对空导弹系统</p>
-</div> <p>
-<b>改变策略</b></p>
-<p>
-中国人民解放军已经逐渐告别准备应对亚洲地面战争的状态，同时正在开发一些体系，防止外界在突发事件发生时进行干预。解放军主要能够凭借导弹、潜艇以及网络战等手段让敌方的高科技作战系统陷入瘫痪。另外，解放军还对自身体制进行了改革，更好的融合了不同军种。它甚至还改变了一些长期以来的政治原则，开始在非洲角建设物流中心。虽然北京一直否认会长期在海外设立任何形式的军事设施，许多人将设在非洲角吉布提的这个物流中心视为中国在海外的第一个军事基地。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>

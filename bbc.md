@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160307_fooc_australian_housing" target="bbc-mirror">记者来鸿：亦喜亦忧看中国人澳洲抢房疯</a>
+</h2>
+<p>曾经大手笔砸钱，现在北京收紧资金外流。澳洲房产商有哀叹的，但也有豁达的，坚信还能吸引对上海股市房市信心蒸发的大陆富豪。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国履行联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
 <p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160306_vid_octopod_casper" target="bbc-mirror">视频：见鬼——我是章鱼“卡斯帕”</a>
 </h2>
 <p>美国科学家在夏威夷发现酷似卡通幽灵人物“卡斯帕”的章鱼，且“几乎肯定”这是个全新品种。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_xian_lift_death" target="bbc-mirror">西安警方调查女业主被困电梯30天身亡</a>
-</h2>
-<p>日前陕西西安一个居民区因故障停用了30天的电梯内，发现一名女业主的尸体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
