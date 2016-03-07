@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I8tj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒再爆俄罗斯田径兴奋剂内幕 奥运资格堪忧</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）西德意志电视台（WDR）当地时间3月6日播出的一部专题纪录片展示了俄罗斯违反国际田联及国际反兴奋剂署（WADA）处罚规定的证据。俄罗斯田径运动员因违规使用兴奋剂已受到国际田联的禁赛处罚，并被警告如不改进将不得参加今年在里约热内卢举行的奥运会。</p>
+<p>
+这部长度为30分钟的纪录片显示，新上任的俄罗斯反兴奋剂署负责人安泽廖维奇（Julia Anzeliowitsch）有严重的失职行为。此外还有被禁教练继续执教，以及贩卖禁药牟利的现象。</p>
+<p>
+本周四和周五，国际田联将在蒙特卡洛就俄罗斯的兴奋剂问题开会磋商。俄罗斯体育部长穆特科（Witali Mutko）于上周六就对塔斯社表示，知道这部纪录片即将播出，他认为这是"人为的、政治化的指责"，并表示这不免让人怀疑媒体试图影响有关组织的重大决定。</p>
+<p>
+纪录片中展示的秘密电话录音表明，安泽廖维奇曾暗示一位运动员兴奋剂抽检的日期。"如果一位官员事先告诉运动员兴奋剂检查的时间，以规避检查，必须受到调查和纪律处分，包括撤职。"国际反兴奋剂组织协会（INADO）的主席德本习尔（Joseph de Pencier）表示："根据目前掌握的情况，俄罗斯运动员不应获得参加奥运会的资格。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19100447/18836879" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18836879_404,00.jpg" alt="WADA zum Russland Ausschluss Symbolbild " title="俄罗斯运动员无法参加国际赛事"></a>
+<p>俄罗斯运动员无法参加国际赛事</p>
+</div> 
+<p>
+WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因兴奋剂丑闻被禁后，转到另一个城市继续担任教练。他的名字出现在俄罗斯参加田径世锦赛官方会议纪录的教练员名单上。</p>
+<p>
+此外，马来西亚国际田联委员会成员易卜拉欣（Karim Ibrahim）也受到指责。据说他指令一支在保加利亚受训的运动队抵制一次兴奋剂检测。提出这一指责的是马来西亚奥委会的官员巴拉格帕尔（Danyal Balagopal）。深陷犯罪丑闻的国际田联前主席迪亚克（Lamine Diack）因涉嫌兴奋剂检测作假、敲诈和洗钱在法国受到起诉，使得国际田联的声誉一落千丈。</p>
+<p>
+西德意志电视台的体育兴奋剂调查小组制作的两期揭露性节目，曝光了俄罗斯田坛的兴奋剂丑闻，促使国际田联2015年11月作出禁止俄罗斯田径运动员参加所有大型国际赛事的处罚。俄罗斯有关组织承诺实施深入改革，限期改进。</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I8jb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成都拉萨修铁路 睡一大觉就能到西藏</a>
 </h2>
 <p>
@@ -857,39 +887,6 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 文章写道，新华社本周对中共内部的党员学习进行了报道，学习教育主要针对的是"对共产主义缺乏信仰，对中国特色社会主义缺乏信心"以及"精神空虚，推崇西方价值观念"的党员。作者写道："看上去这样的党员似乎不少"。</p>
 <p>
 <i>[摘编自其它媒体，不代表德国之声观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7qI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意大利为比萨饼申遗</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）意大利政府表示，该国已向联合国教科文组织递交申请，希望将将比萨饼列入非物质文化遗产。"烘烤比萨饼的艺术是意大利在全球的象征"，意大利农业部长马提纳（Maurizio Martina）说，"这一传统应当受到保护。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19096390/18529485" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18529485_401,00.jpg" alt="Längste Pizza der Welt auf Mailand Expo 2015" title="太爱比萨饼：意大利人在米兰世博会上打造了一个长近1600米的比萨饼，打破吉尼斯纪录"></a>
-<p>太爱比萨饼：意大利人在米兰世博会上打造了一个长近1600米的比萨饼，打破吉尼斯纪录</p>
-</div> 
-<p>
-尽管比萨饼具体的起源已经无从考证，但它已有约1000多年悠久历史。据估计，比萨饼最初的发源地是在那不勒斯（Neapel），传统的做法是在薄饼上抹上西红柿酱，铺上莫扎里拉奶酪、蘑菇、火腿或者其它各种各样的美味，然后进行烘烤。意大利政府在长达11页的申请书中写道，传统的比萨饼"应在温度高达485度的木炭火炉中烘烤，时间不能超过60-90秒"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19096390/16429932" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16429932_404,00.jpg" alt="Bildergalerie Immaterielles Kulturerbe UNESCO Geigenbau Cremona " title="克雷莫纳（Cremona)的小提琴制作工艺声名远扬"></a>
-<p>克雷莫纳（Cremona)的小提琴制作工艺声名远扬</p>
-</div> 
-<p>
-位于巴黎的联合国教科文组织将于2017年底就意大利的这一申请作出决定。意大利迄今已有多项瑰宝被列入非物质文化遗产，其中包括西西里的玩偶戏和克雷莫纳（Cremona)的小提琴制作工艺。著名的小提琴制作者安东尼奥·斯特拉迪瓦利（Antonio Stradivari）就出生于克雷莫纳，并在那里生活、工作。</p>
-<p>
-按照联合国教科文组织的定义，非物质文化遗产涉及所有的文化形态，它们代代相传，以非物质的形式存在。</p>
-
-
 </p>
 <p>
 	<small> ============== 2天前</small>
