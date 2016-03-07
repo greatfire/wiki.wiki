@@ -110,13 +110,13 @@
 </h2>
 <p>下东区中心地带的人气餐厅Dirty French很难订座？那何不住在这家餐厅所在的勒德洛酒店呢？这间具有当代设计感的奢华酒店，凡是住店客人都享有进餐优先权。                Annie Schlechter                这家酒店的Dirty French餐厅很难预订（住店客人有优先预订权）。                房价从295美元起。曼哈顿市中心的时髦酒店一向享有盛誉，比如Mercer酒店、Sixty SoHo酒店和Crosby Street酒店。最新登场的是拥有175间客房的20层高的勒德洛酒店(Ludlow)。酒店老板艾拉·德吕基耶(Ira Druk...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160306/t06metbreuer/" target="nyt-mirror">开幕前，带你看看MET新分馆</a>
 </h2>
 <p>大都会艺术博物馆近期揭开“布劳耶分馆”面纱。该馆设在建筑大师马塞尔·布劳耶设计的大楼中。新馆保留原建筑精髓，使其成为大都会博物馆的野兽派据点，展出现当代艺术。                Todd Heisler/The New York Times                                                    Todd Heisler/The New York Times                    布劳耶大都会曾是惠特尼美国艺术博物馆的原址，将于3月18日开馆，作为大都会博物馆的现当代艺术展馆。                      ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160306/c06china/" target="nyt-mirror">中国的经济赌博：刺激增长和调整结构可两全</a>
 </h2>
