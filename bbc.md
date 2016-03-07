@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_china_railway" target="bbc-mirror">北京高铁直达台北　技术及政治是难题</a>
+</h2>
+<p>中国新公布的“十三五计划”中，预计要建设北京至香港及台北的高速铁路通道，掀起两岸三地热议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_south_china_sea_hainan" target="bbc-mirror">中国海南官员：南海是海南渔民的“祖宗海”</a>
 </h2>
 <p>媒体在人大海南团开放日活动上问道中国在西沙群岛七连屿填海活动时，一名当地官员指出码头建筑和针对侵蚀和其它自然灾害的基础设施改善与创新。</p>
@@ -130,12 +136,6 @@
 <p>“三八”妇女节即将到来，香港公布一项“香港女性幸福指数”，四成多受访者认为“财富”是幸福的首要条件。自评幸福指数仅6分，较去年下跌。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_corruption" target="bbc-mirror">中共中纪委：纪律审查不能成为司法调查</a>
-</h2>
-<p>中共中央纪律检查委员会机关报谈论纪检体制改革，强调纪委不能成为“党内的公检法”。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
