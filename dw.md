@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I8jb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成都拉萨修铁路 睡一大觉就能到西藏</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国官方上周公布了这一消息：将修建第二条进藏铁路，连接拉萨与成都。未来，从成都搭火车去拉萨，预计只需要15个小时，比目前经格尔木近45小时的火车运行时间缩短不少。</p>
+<p>
+该铁路线属于十三五规划一部分，目前没有公布太多细节。不过，西藏自治区主席洛桑江村在北京参加人大提到这条川藏铁路时，表示该项目将提高西藏地区的生活水平。</p>
+<p>
+据中国媒体报道称，洛桑江村在此前作西藏自治区政府工作报告时，"三提川藏铁路"，称要加快建设、全力推动。</p>
+<p>
+据美联社报道，这条新的川藏铁路总长约1800公里。据中国媒体报道，该铁路设计全长1629公里，其中西藏段长979公里，四川段长650公里。预计2030年左右建成。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,1711438_4,00.jpg" alt="Die höchste Zuglinie der Welt">
+</div> 
+<p>
+<b>围绕第一条"天路"的争议</b></p>
+<p>
+2006年7月1日，总长1956公里的青藏铁路开始通车，这是目前为止唯一的一条进藏铁路。由于西藏地区地势高，一些地方海拔超过5千米，该铁路也有"天路"之称。当年青藏铁路的修建与开通曾引发很大争议。</p>
+<p>
+当时北京方面表示，铁路给西藏带来经济发展机会；流亡藏人和一些批评人士则提出，铁路造成了西藏汉化，威胁藏人传统文化，破坏西藏资源环境。</p>
+<p>
+对比当年修建青藏铁路，针对这第二条"天路"的批评声小了不少。不过，
+<a href="http://timesofindia.indiatimes.com/world/china/China-plans-second-railway-link-with-Tibet/articleshow/51265277.cms" rel="nofollow" target="external" class="icon external">《印度时报》3月5日报道</a>称，中国修建这条铁路"增加了向印中边境快速调动军队的战略选择"。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I8kX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：绑架案可以随意撤销吗？</a>
 </h2>
 <p>
@@ -857,48 +889,6 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 <p>
 按照联合国教科文组织的定义，非物质文化遗产涉及所有的文化形态，它们代代相传，以非物质的形式存在。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7jz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西前总统涉贪引发游行 反对与支持同在</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在巴西前总统卢拉（Luiz Inácio Lula da Silva）位于圣保罗附近的圣贝尔纳多杜坎普市（Sao Bernardo do Campo）的住宅门前，卢拉的反对者和支持者举行了集会。根据警方的消息，两个阵营之间没有发生冲突。在里约热内卢以及其他城市，卢拉的反对者和支持者也举行了示威游行。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095999/19095697" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095697_404,00.jpg" alt="Demonstration gegen Luiz Inacio Lula da Silva" title="在卢拉住宅前举行示威的反对者"></a>
-<p>在卢拉住宅前举行示威的反对者</p>
-</div> <p>
-据悉，之前约有200名政府官员和数名税务机关的工作人员在里约热内卢、巴伊亚和圣保罗三个州进行了突袭行动，执行了33项搜查令，11人被临时逮捕接受问讯，其中包括卢拉。
-<a href="http://dw.com/zh/%E5%B7%B4%E8%A5%BF%E5%89%8D%E6%80%BB%E7%BB%9F%E6%B6%89%E5%AB%8C%E8%85%90%E8%B4%A5-%E6%8E%A5%E5%8F%97%E8%AD%A6%E6%96%B9%E9%97%AE%E8%AE%AF/a-19095653">这位70岁的巴西前总统接受了警方3小时问讯</a>。他亲属的住宅以及由他创立的"卢拉基金会"也都是突击目标。</p>
-<p>
-隐瞒豪宅？</p>
-<p>
-针对他的具体指责是，他或从半国营的"巴西石油公司"（Petrobras）的行贿、洗钱丑闻中受益，委托一家建筑公司为一间豪华公寓和封闭式庄园装修。他涉嫌向当局隐瞒这些物业的存在。另外，检方也指控卢拉接受大型建筑公司的行贿，收受了许多好处。</p>
-<p>
-巴西前总统涉嫌腐败事件曝出后，巴西现总统罗塞夫（Dilma Rousseff）批评针对卢拉的搜查行动"不恰当"。她在一份声明中表示："一名曾多次表示愿与当局合作的前总统被人用一种并不必要的强迫手段带走问讯，对此我深感不解。"同时她也强调了政府各部门调查违法行为和腐败的自主性。</p>
-<p>
-在"巴西石油公司"腐败案中，罗塞夫越来越受到公众的关注，她曾是卢拉大力推举的总统候选人。因巴西多个政党，包括卢拉和罗塞夫所在的巴西工人党都被卷入涉及数百万的贪腐案件之中，许多批评人士由此认为，罗塞夫与丑闻牵扯之深或许要超过目前现有的指控。罗塞夫始终否认与腐败案有关。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19095999/19095685" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095685_404,00.jpg" alt="Luiz Inacio Lula da Silva Präsident von Brasilien" title="巴西前总统卢拉"></a>
-<p>巴西前总统卢拉</p>
-</div>
-<p>观察人士认为，调查的扩大或会给罗塞夫带来真正的危险，可能会导致这名总统下台。正常来讲，她这届任期到2018年结束。</p>
-<p>
-卢拉涉嫌受贿被警方带走之前，巴西已举行过
-<a href="http://dw.com/zh/%E5%B7%B4%E8%A5%BF%E6%B0%91%E4%BC%97%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%8A%97%E8%AE%AE-%E6%80%BB%E7%BB%9F%E6%8B%92%E8%BE%9E%E8%81%8C/a-18654184">反对罗塞夫的游行</a>，示威组织者计划在下周日（3月13日）再次举行要求这名总统下台的大型集会，组织方希望人们能比之前更为积极地参与这次活动。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
