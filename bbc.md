@@ -21,7 +21,7 @@
 </h2>
 <p>曾经大手笔砸钱，现在北京收紧资金外流。澳洲房产商有哀叹的，但也有豁达的，坚信还能吸引对上海股市房市信心蒸发的大陆富豪。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国履行联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾的台南地震过去了一个月，如今造成一百多人死亡的重灾区唯冠大楼已经完全拆除，但是地震在现场留下的疤痕依旧清晰可见。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_us_zte_sanction" target="bbc-mirror">中国中兴通讯：一直配合美国当局调查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>朝鲜当局威胁说，如果美国和韩国坚持举行联合军演，“朝鲜军民将采取先发制人的军事应对方式”，“奋起投入总攻”，对韩美进行核攻击。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160306_australia_hoon" target="bbc-mirror">澳洲88岁老翁狂飙保时捷被处罚</a>
 </h2>
