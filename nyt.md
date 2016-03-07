@@ -38,7 +38,7 @@
 </h2>
 <p>曾因扮演美国民主党总统候选人伯尼·桑德斯而在网络走红的"伯尼宝宝"于上月夭折。他的家人在网上公布了死讯，称死因为婴儿猝死综合症。（中文网欢迎读者试译本文。）                Evan Vucci/Associated Press                2月，当时3个月大的“伯尼宝宝”和伯尼·桑德斯在拉斯维加斯的集会上。                摘要：曾因扮演美国民主党总统候选人伯尼·桑德斯(Bernie Sanders)而在社交网络上走红的"伯尼宝宝"(Bernie Baby)于2月25日夭折。他只有4他的家人近日在Facebook上公布了这一消息，称他的死因为婴儿...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160307/c07gray/" target="nyt-mirror">如果老板出钱，你愿意减肥吗？</a>
 </h2>

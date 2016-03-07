@@ -14,6 +14,173 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fazhizhongguo/20160307/15517.html" target="rmjd-mirror">朱瑞峰:行走在悬崖之间 </a>
+</h2>
+<p>
+	  <p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size: 18px;">  人物名片：朱瑞峰，中国著名独立调查记者，人民监督网创始人、主编现，居北京。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69); text-align: center;">
+	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/160307/3-16030G3341J52.jpg" style="width: 840px; height: 634px;"></span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  他在家里安装了七个摄像头，不同角度，不同方位，是为了防范那些曾经被他报道过的当事人，冒充普通人闯到家里进行恐吓。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  他在和当事人交涉的时候，会拿好几部手机，每一部都提前拨好<span style="line-height: normal; font-family: Helvetica;">110</span>。当有危险的时候，就可以随时联系到<span style="line-height: normal; font-family: Helvetica;">110</span>。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  他有一个网站，人民监督网，但却被戏称为<span style="line-height: normal; font-family: Helvetica;">“</span>只有一个人<span style="line-height: normal; font-family: Helvetica;">”</span>的网站。他说，其实他背后有一个技术团队，因为人民监督网被不断地封杀，他也只能不断地请技术人员帮自己维护网站。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  他是朱瑞峰，他创办的人民监督网依据《中华人民共和国宪法》，揭露了各地众多贪腐大案。几十名部级、厅级高官，近百名处级、科级腐败官员被党纪处分、免职、撤职或送进监狱。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;"><span style="line-height: normal; font-family: Helvetica;">  “</span>你是个中国共产党员，党的纪律和法律规定，你可以拒绝一名记者的采访，但你不能拒绝一个公民的监督，而我现在依据宪法进行监督。他经常这样说。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  朱瑞峰很少通过别的媒体来爆料，他一般都经过调查，在人民监督网上进行爆料。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  媒体同行和很多国内外同行都认为，<span style="line-height: normal; font-family: Helvetica;">“</span>雷政富事件<span style="line-height: normal; font-family: Helvetica;">”</span>是一个标志性案件，这个爆料导致<span style="line-height: normal; font-family: Helvetica;">21</span>名厅级以上干部落马。就像《纽约时报》所报道的那样：朱瑞峰因为<span style="line-height: normal; font-family: Helvetica;">“</span>雷政富事件<span style="line-height: normal; font-family: Helvetica;">”</span>而一举成名。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  但朱瑞峰自己认为，关注社情，关注民生的那些爆料才是他最成功的。比如说山西疫苗事件，山西临汾纪委书记沈庆华年龄造假事件。他踏踏实实的调查采访，以自己的努力一步步的推动事件的发展。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  作为一个职业调查记者，调查性报的爆料的时机很重要。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;"><span style="line-height: normal; font-family: Helvetica;">  2012</span>年<span style="line-height: normal; font-family: Helvetica;">11</span>月<span style="line-height: normal; font-family: Helvetica;">20</span>日<span style="line-height: normal; font-family: Helvetica;">16</span>点<span style="line-height: normal; font-family: Helvetica;">41</span>分，朱瑞峰的调查性报道<span style="line-height: normal; font-family: Helvetica;">“</span>重庆市北碚区委书记雷政富接受性贿赂与少女淫乱视频<span style="line-height: normal; font-family: Helvetica;">”</span>发表后，<span style="line-height: normal; font-family: Helvetica;">“</span>雷冠希<span style="line-height: normal; font-family: Helvetica;">”</span>书记一时成为互联网上的焦点。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;"><span style="line-height: normal; font-family: Helvetica;">  66</span>小时后的<span style="line-height: normal; font-family: Helvetica;">11</span>月<span style="line-height: normal; font-family: Helvetica;">23</span>日<span style="line-height: normal; font-family: Helvetica;">11</span>点<span style="line-height: normal; font-family: Helvetica;">08</span>分，重庆市政府新闻办发布消息：经重庆市纪委调查核实，互联网流传有关不雅视频中的男性为北碚区委书记雷政富。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;"><span style="line-height: normal; font-family: Helvetica;">  11</span>月<span style="line-height: normal; font-family: Helvetica;">23</span>日，重庆市委研究决定，免去雷政富北碚区委书记职务，并对其立案调查。<span style="line-height: normal; font-family: Helvetica;"> </span>至此，<span style="line-height: normal; font-family: Helvetica;">“</span>雷冠希<span style="line-height: normal; font-family: Helvetica;">”——</span>重庆市北碚区书记雷政富被双规，创下了舆论监督<span style="line-height: normal; font-family: Helvetica;">66</span>小时撂倒正厅级高官的历史记录。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;"><span style="line-height: normal; font-family: Helvetica;">  “</span>雷政富事件<span style="line-height: normal; font-family: Helvetica;">”</span>在网上经过发酵，很引人注目，但是爆料的时间段<span style="line-height: normal; font-family: Helvetica;">,</span>他们进行了精心研究。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;"><span style="line-height: normal; font-family: Helvetica;">  “</span>如果经过认真调查之后发到网上，可能马上就被封掉，或许另一个重大事件马上把它掩盖。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  那时，中纪委新任书记王岐山上任，朱瑞峰对王岐山进行了分析，认为他比较正直。王岐山当时力挺习近平总书记的反腐，发这个爆料就是适应了当时的大局，对国家的法律进程是有好处的。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;"><span style="line-height: normal; font-family: Helvetica;">  “</span>十八大期间是没有媒体发这种反腐的消息的，十八大一结束，这些反腐的消息顺应了中央的形势，一定会引起轰动。所以这个料当初压了一个多月，只是因为时机不到。<span style="line-height: normal; font-family: Helvetica;">”</span></span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  当时重庆政局形势复杂，涉及不雅视频的官员全都没有得到有效有效处理。重庆公安局中有人对局长王立军不满，将涉及<span style="line-height: normal; font-family: Helvetica;">20</span>余人的不雅视频交给朱瑞峰，要求他在两会之间爆料，但朱瑞峰没有同意。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  他认为报道的时机应该由其自己决定。拿到视频之后，朱瑞峰要求见到当事人来进行核实采访，提供视频的警察推荐涉案老板肖烨。肖烨以女性设局引诱官员上钩，借此拍摄不雅视频，威胁官员以满足自身利益。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  朱瑞峰要求采访肖烨，但肖烨已成惊弓之鸟。于是经警察推荐，他找到另一个涉案的当事人核实此事为真。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  一个月后，雷政富不雅视频在网上流传，引起轩然大波。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  每接到一个爆料，朱瑞峰先看是否符合他们的定位。之后开始审查证据，审查通过后，经过采访调查就会发布到人民监督网上。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  朱瑞峰的调查报道没有接到一张传票。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  在初期，经常会有人打电话要求删掉网上的稿子，但都遭到了朱瑞峰的严词拒绝。他认为他的报道没有错，他们可以随时上法院对质。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  他说：<span style="line-height: normal; font-family: Helvetica;">“</span>我的报道都是经过认真调查的，我奉陪到底！<span style="line-height: normal; font-family: Helvetica;">”</span></span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  他相信自己的报道证据确凿。<span style="line-height: normal; font-family: Helvetica;">“</span>一般我有十个证据，我写七个，剩下的留着跟你打官司。他觉得，做一名爆料人，要把握自己的主动权。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  在朱瑞峰做职业报料人的这段时间里，他经历过很多惊险时刻。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  但他始终认为，自己所遭遇到绑架、恐吓、封杀都是一些贪官污吏的个别行为，国家对他还是很支持的，一旦他被外地贪官污吏所绑架恐吓，北京市公安局会第一时间出警。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  朱瑞峰曾经报道廊坊市的村支书刘广富（人大代表）霸占厂矿，用来建别墅。因为刘广富和廊坊市委秘书长李波关系比较好，曝光以后，李波派廊坊公安局副局长孙维克，带着警察和当事人到北京对他进行恐吓。但刘万永、周泽都以自己的方式对他法律援助。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  但他的电话已被监听，孙维克以个人手机打电话对周泽进行恐吓，逼他放弃支持朱瑞峰，周泽立即到北京市公安局报案，得知恐吓电话为孙维克所打的时候，周泽将整件事情的来龙去脉披露到网上，在网上引起了不小的风波，搜狐微博还对朱瑞峰进行线上采访。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  还有一桩是披露山西一位副市长与煤老板相互勾结。副市长的妹夫是县长助理，他带着七个煤老板对朱瑞峰进行绑架殴打。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  最开始先以利益诱惑朱瑞峰，他以有事情为由想遁走，但被县长和保镖拦下。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  随即一个操着山西口音的彪形大汉奔到他面前，晃了晃手中的证件，以北京市公安局警察自居，但被被朱瑞峰识破。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  随后他们一窝蜂似的涌到了朱瑞峰面前，想挟持他进入他们的车中。朱瑞峰马上开始挣扎，但随即喉咙被锁住，无法喊叫出声。幸好赴宴之前他在口袋中放着拨好<span style="line-height: normal; font-family: Helvetica;">110</span>的手机，得知情况不妙，他果断按下呼叫键。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  几分钟之后，北京警方赶到，县长和其余三个人逃走，还剩下四个。朱瑞峰已经事先记下了他们的车牌号，警察<span style="line-height: normal; font-family: Helvetica;">20</span>分钟之后拦下了逃走的人，带到了派出所。公安局扣押成功。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  在她的爆料生涯中，这样的事情还有很多。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  但他并无丝毫退意，他在过去打过工，经过商，做媒体记者时在基层工作很多年，什么样的人都见过。他无所谓。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<span style="font-size:18px;">  另外北京的环境比较好，他的报道都有确凿的证据，他无所畏惧。</span></p>
+<p style="margin: 0px; line-height: normal; font-family: Helvetica; color: rgb(69, 69, 69); min-height: 14px;">
+	 </p>
+<p style="margin: 0px; line-height: normal; font-family: 'PingFang SC'; color: rgb(69, 69, 69);">
+	<font size="4"> </font></p>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20160223/15516.html" target="rmjd-mirror">“2亿元贪官”开罚单不手软 </a>
 </h2>
 <p>
@@ -1336,65 +1503,6 @@
 <br></p>
 <p>
 	<small> ============== 67天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//tebiebaodao/20151213/15247.html" target="rmjd-mirror">惠东“政法王”郭王生敛财数亿 </a>
-</h2>
-<p>
-	  <span style="font-size:18px;">  【人民监督网讯 记者朱瑞峰】一位政法官员的亲属，在短短数年内，通过权力运作在广东省惠东县成功攫取数亿的钱财，而这一切只因他有一个官员亲属——现任惠东县委副书记、政法委书记郭王生。郭王生怎么这么牛？知情人说，那是因为他把原惠东县委书记、惠州市副市长黄树正和现任惠东县委书记林洪“伺候得很舒服”。<br><br>
-  近日，人民监督网记者接到报料称，惠东县委副书记兼政法委书记郭王生伙同其“白手套”表妹夫杨耀国在惠东县非法敛财数亿。</span><br><div style="text-align: center;">
-	<br><span style="font-size:18px;"><strong>“政法王”郭王生何许人也？</strong></span>
-</div>
-<br><span style="font-size:18px;">  1964年出生的郭王生，1983年起家于惠东县物价局，当时的郭王生只是一名办事员。到了2015年4月后，郭王生成功担任惠东县委副书记、县委政法委员会书记、党校校长兼县社会工作委员会主任。官方资料称郭王生协助县委书记林洪负责县委日常工作，分管党的建设、政法、维护稳定和社会管理、社会治安综合治理、普法、社会建设。</span><br><div style="text-align: center;">
-	<br><span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/151213/3-151213135J1423.jpg" style="width: 449px; height: 354px;"></span>
-</div>
-<br><span style="font-size:18px;">  报料人将郭王生称为惠东县的“政法王”，而在郭王生光鲜的背后却有着许多不为人知的另一面。据报料人介绍，郭王生在惠东县分管教育期间，收拾了多名“不识时务”者，其中一个叫李华和杨佰潮的学校领导就是最典型的事例。<br><br>
-  据调查，郭王生在任县政府党组成员并分管教育期间，李华、杨佰潮分别担任惠东县平山中学副校长兼初中部校长，因“没有送钱”而被郭王生大笔一挥免去了校长、副校长的职务，而在惠东县曾有“花30万就可以当校长”的流传。 <br><br>
-  报料人表示有关部门可随时找李华、杨佰潮核实情况。<br><br>
-  利用职务之便攫取钱财或者土地才符合一个贪官的标准，身居惠东县要职大员的郭王生变本加厉。<br><br>
-  据报料人提供的证据证明，郭王生在惠东县至少拥有一处别墅和一块“价值连城”的宅基地。<br><br>
-  人民监督网记者调查得知，郭王生的宅基地位于惠东县文体街海天花园南侧，是一处近万平米的别墅群，里面入住的分别是——惠州市政协原副主席邓炳球、惠州市国土局原副局长戴继松、惠东县公安副局长赖小明等达官贵人。别墅群与惠东县风景旖旎的南湖公园仅一墙之隔，为了方便到公园散步，该别墅区的官员们安装了通往公园的便门。<br><br>
-  人民监督网记者在惠州市国土局原副局长戴继松别墅内看到，一个20岁左右的男生正在与狗玩耍，记者隔着栅栏问他政协主席邓炳球的宅子位置， 男生头都没抬，用手一指：“前面的这个就是”。记者敲邓炳球别墅的北铁门，里面有人应声“到东边来”。记者来到别墅东门看到一位给邓炳球看门的老汉。记者称，邓炳球主席家的地要出售，来看看。看门的老汉连声说，没有这事啦，没有这事啦。立即关上了别墅的大门。</span><br><div style="text-align: center;">
-	<br><span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/151213/3-15121314200H64.JPG" style="width: 650px; height: 433px;"><br><br><span style="color:#ff0000;"><strong>图：中共惠东县副书记、政法委书记郭王生宅基地</strong></span></span>
-</div>
-<br><span style="font-size:18px;">  郭王生的宅基地与惠州市政协原副主席邓炳球的别墅相邻，而该别墅的主人邓炳球于2014年10月21日，以受贿罪被广东省检察院侦查终结起诉。邓炳球的别墅空调装了近30部，四周装有监控摄像头，别墅前面有花园，种植了各种名贵花草。郭王生、邓炳球二人的宅基地并排而立，记者步量一下大约有500多平方米，正前方朝阳面的是惠东县体育馆，体育馆的地面低于约十几米。从体育馆向北瞭望，郭王生、邓炳球二人的宅基地就在人的头顶上。<br><br>
-  报料人称：“按照市场价估算，郭王生这块宅基地价值超千万，而且不是有钱就可以弄到的，郭王生的这块宅基地是从开发商索要的，害怕泄露风声所以至今没有建设。”<br><br>
-  而在郭王生的老家惠东县安墩镇河背村，人民监督网记者看到，郭王生家的别墅可以用富丽堂皇、奢华甚至“高大上”来形容。郭家的别墅位于一座大山的山脚下，是一栋前有草坪的3层别墅，别墅前面有小溪流水，四周的监控达10多个，别墅与村内其他村民破败的房屋形成了鲜明的对比。</span><br><div style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/151213/3-15121314220A57.JPG" style="width: 650px; height: 433px;"><br><br><span style="color:#ff0000;"><strong>图：中共惠东县副书记、政法委书记郭王生的别墅</strong></span></span>
-</div>
-<br><span style="font-size:18px;">  有村民向人民监督网记者指认，这就是郭王生书记家的别墅，家人平常都在县城居住，节假日才回此小住。记者询问别墅旁边的装载机和挖掘机是谁家的，村民声称，这是郭书记家的，价值数百万，用于承包建筑工程敛财。<br><br>
-  一位附近的村民对记者介绍说，他（指郭王生）从80年代就在惠东县当官，现已官至县委副书记兼政法委书记，还曾担任惠东县县委宣传部部长和其他多个部门的要职，有点钱是很正常的，谁让他有那个命？</span><br><br><div style="text-align: center;">
-	<span style="font-size:18px;"><strong>“白手套”亲戚杨耀国</strong></span>
-</div>
-<br><span style="font-size:18px;">  腐败案背后都有“白手套”， 所谓白手套，通常意指充当黑钱漂白的中间人,或实际从事非法事务的合法外，真正做事的“手”则隐藏在手套之中。<br><br>
-  当然，正如每名腐败高官背后都有情人，他们背后也有一副“白手套”，以助其家人发家致富，并管理这些财富。“政法王”郭王生并不例外，一个叫杨耀国的暴发户是郭王生表妹张群香的丈夫，杨耀国正是本文开头提到的“一个官员的亲属在短短数年内靠着权力运作在广东省惠州市惠东县成功攫取数以亿计的钱财”的主角。<br><br>
-  工商资料显示，杨耀国是多家公司的负责人。爆料人称，郭王生在担任白花镇主要领导职务期间就开始为杨耀国谋取巨大非法利益，成立于2009年位于白花镇的污水处理有限公司法人为杨耀国，在那期间杨耀国的多宗工程都系郭王生帮其招揽，不久之后，郭王生又为杨耀国招揽了惠东县原劳动局和人事局集资兴建的华侨城华景花园项目，而这只是“白手套”运作的开始。</span><br><div style="text-align: center;">
-	<br><span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/151213/3-151213142444J2.JPG" style="width: 650px; height: 433px;"><br><br><span style="color:#ff0000;"><strong>图：惠东县老干部活动中心旧址</strong></span></span>
-</div>
-<br><span style="font-size:18px;">  2009年3月，总投资2600万元的惠东县老干部活动中心的建筑工程在没有经过任何招投标情况下被囊入杨耀国的公司。为了攫取更多“唐僧肉”，其中的1300万元资金在郭王生的权力运作下以抵工程款的名义，将3000平米旧老干部活动中心转入杨耀国的名下。<br><br>
-  旧老干部活动中心位于惠东县新平路与营盘路交叉口是县城的繁华地带，杨耀国转手以3300万元的价格卖给了惠东县检察院副检察长沈伟奇。仅此一项，杨耀国赚了个盆满钵益。<br><br>
-  位于惠东县蕉田大道东侧的将近15000平米土地本属深圳沙头角一房地产公司，因该公司未在三年内开发建设而被惠东县政府无偿收回。现如今，该土地位于大道东侧500米长、30米宽，已经被建起了临时商铺对外出租用于销售建材。</span><br><div style="text-align: center;">
-	<br><span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/151213/3-151213142GI30.JPG" style="width: 650px; height: 433px;"><br><br><span style="color:#ff0000;"><strong>图：蕉田大道东侧的将近15000平米土地被惠东县副书记郭王生霸占</strong></span></span>
-</div>
-<br><span style="font-size:18px;">  而在蕉田大道以东，北环以南还有上百亩原深圳公司被收回的部分土地被当地村民悉数占用建房，一家名为“宏昌城建（惠东）有限公司”也在此处搭建了临时活动板房，该公司雇佣打手，设置铁栏杆挡住了当地村民的路而发生纠纷，最终村民被打因此引发上访。<br><br>
-  关于蕉田大道和蕉田大道以东土地的事项，附近村民将矛头直指郭王生，村民们声称地的现主人正是惠东县“政法王”郭王生。</span><br><br><div style="text-align: center;">
-	<span style="font-size:18px;"><strong>趁火打劫义乌商品城</strong></span><br>
-	 </div>
-<span style="font-size:18px;">  报料人还提供了多个郭王生勾结杨耀国的事例，可以说惠东县“政法王”郭王生将权力运作、敛财达到了极限，这便是新惠东国际义乌小商品城项目。<br><br>
-  2015年2月5日，广东省惠东县义乌小商品城四楼仓库发生火灾,造成17人死亡，这则新闻经媒体报道引起全国一片哗然。据了解，这次火灾中的有关责任人因涉嫌犯罪被抓捕归案。郭王生和他的白手套杨耀国竟然从这次火灾中找到了发财的门路，他们又用什么手段发财的呢？<br><br>
-  据记者调查，原惠东县义乌小商品城在发生火灾后本应重新装修开业，时至今日却被铁围挡圈住并拉起了警戒线，或许这个老的惠东县义乌小商品城再也无法重新装修开业，因为其即将被新的惠东国际义乌小商品城取代。新的惠东县国际小商品城正是惠州市国埠实业有限公司兴建，工商资料显示该公司法人正是惠东县政法委书记的表妹夫杨耀国。<br><br>
-  惠州市国埠实业有限公司成立于2009年02月16日，该公司在惠东县黄排河南路155号搞到一块土地并修建国智大厦。<br><br>
-  记者调查得知，国智大厦预售面积21270.84平方米，共计114套房屋，其中112套住宅，面积14568.12，市场价值每平米4300元。在“政法王”的庇护下，杨耀国将原规划设计为停车场的4000多平方米擅自改为商场。</span><br><div style="text-align: center;">
-	<br><span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/151213/3-15121314301L28.JPG" style="width: 650px; height: 433px;"><br><br><span style="color:#ff0000;"><strong>图：惠东县政法委书记郭王生表妹夫杨耀国违规改建的国际义乌小商品城</strong></span></span>
-</div>
-<br><span style="font-size:18px;">  记者在现场看到，杨耀国擅自更改规划将国智大厦变为“国际大厦”，4层约4000多平方米的停车场摇身一变，变成了“惠东国际义乌小商品城”，商业用房的售价高达1.2万元每平米，现正在对外招商营业。而原规划的停车位售价只有10万元一个，该国智大厦开发项目市场价值超1.5亿元，由此一项郭王生的表妹夫杨耀国赚取了一亿元暴利。<br><br>
-  对此，报料人认为，原义乌小商品城因为发生火灾致多人死亡，即便杨耀国等人兴建新的小商品城也应该经过消防验收才能招商吧，难道他们为了挣钱不择手段吗？<br><br>
-  据记者调查，为了消防验收，惠州市国埠实业有限公司伪造资料欺骗公安消防部门企图蒙混过关，但被消防部门识破并退回了资料，这就意味着杨耀国的“惠东国际义乌小商品城”一无规划，二无消防验收。<br><br>
-  人民监督网记者在惠州市国埠实业有限公司的“惠东国际义乌小商品城”看到一至三层已经对外招商开业，第四层正在装修。记者以买商铺的名义与招商经理毛耀谊聊天，毛耀谊炫耀的说：“我们杨老板是有政府背景的！”义乌商品城的大老板正是“政法王”郭王生的表妹夫杨耀国。<br><br>
-  人民监督网记者以书面的形式向郭王生和杨耀国采访、核实相关情况，2015年11月2日，惠东县政法委书记郭王生签收了采访函，但截至发稿时人民监督网并未获得回应。<br>
- <br>
- </span><br></p>
-<p>
-	<small> ============== 85天前</small>
 </p>
 <table>
     <tr>
