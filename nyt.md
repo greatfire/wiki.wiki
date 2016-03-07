@@ -44,7 +44,7 @@
 </h2>
 <p>当肯尼亚田联打算结束与耐克的赞助合同，转而选择中国品牌李宁时，耐克发起了各种攻势，最终用巨额“承诺奖金”保住了自己的地位。内幕曝光后，耐克成了丑闻的主角。                Simon Maina/Agence France-Presse — Getty Images                今年1月，肯尼亚跑步选手在内罗毕北部的东非大裂谷训练。                                    Simon Maina/Agence France-Presse — Getty Images                    去年11月，肯尼亚运动员在内...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160307/c07db-law/" target="nyt-mirror">法学院毕业生当不上律师，学校该负责吗</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>习近平的“供给侧改革”，主要意味着关停产能过剩的矿山和钢铁厂。但中国领导人有没有决心冒数百万工人下岗的风险，推动空谈已久的改革，目前不得而知。                Damir Sagolj/Reuters                北京上月的一场招聘会上，招聘者和求职者交谈。过去十年中，中国经济高速增长，在这种环境下长大的一代人现今步入成年阶段。随着找工作难度的加大，他们面临着物质上的不确定性。                                    Kevin Frayer/Getty Images                    山西，一名女子从煤电厂的窗...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
