@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/c07encrypt/" target="nyt-mirror">隐私与安全怎样平衡，白宫内部有分歧</a>
+</h2>
+<p>美国政府与苹果关于手机隐私保护的对峙牵涉国家安全、个人隐私和商业利益的诸多问题。关于这些问题，就连白宫内部也日益暴露出了种种不同观点。                Stephen Crowley/The New York Times                国防部长阿仕顿·卡特（右）。在一场计算机安全会议上发言时，他阐述道，自己更感兴趣的是确保数据安全，而不是窥探数据。                                    T.J. Kirkpatrick for The New York Times                    FBI局长小詹姆斯·B·科米。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160306/cc06primaries/" target="nyt-mirror">“反特朗普”见效？克鲁兹连胜两州</a>
 </h2>
 <p>周六，克鲁兹在堪萨斯州和缅因州预选会大胜特朗普，后者则赢下了路易斯安那州初选。民主党方面，希拉里在路易斯安那州获胜，桑德斯拿下堪萨斯州和内布拉斯加州。                J Pat Carter/Getty Images                周六，堪萨斯州威奇托市，特德·克鲁兹在竞选活动中。                周六，共和党参议员特德·克鲁兹(Ted Cruz)在堪萨斯州和缅因州预选会赢得了决定性的胜利，证明了他对保守派有着持续的吸引力。他正努力追赶在党内选举中领先优势明显的唐纳德·特朗普(Donald Trump)。特朗普则用路易斯安那州初选的胜利回应了克鲁兹...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160304/c04chinaxi/" target="nyt-mirror">习近平的眼泪为谁而流</a>
 </h2>
 <p>中国官媒回顾了习近平自60年代以来四次流泪的情景，分别是为亲人、为朋友、为老百姓和为一个模范干部而流泪。党的宣传机器不忘刻画习近平人性的一面。                Pool photo by Hoang Dinh Nam                中国官方新闻媒体试图将刻画人性化的习近平。一些人称习近平为“习大大”。“大大”的意思是爸爸或伯父。                香港——即使你是世界上人口最多的国家的领袖，哭泣流泪也没有关系。这是几家中共媒体和国有媒体本周三在网上发布的一篇报道里传达的消息。该报道讲述了国家主席习近平几次落泪的情形。这篇文章并没有把习近平描述成一个爱哭...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160304/c04cinema/" target="nyt-mirror">万达在美国打造最大连锁电影院线</a>
-</h2>
-<p>万达旗下的AMC娱乐将以7亿多美元的现金收购卡麦克影院。并购之后形成的院线将有超过600家影院，规模超过目前的全美龙头帝王娱乐。                David Goldman/Associated Press                亚特兰大的一家卡米克影院。该公司将被由中国大连万达集团控股的AMC娱乐有限公司(AMC Entertainment Holdings)收购。                AMC娱乐(AMC Entertainment)周四表示，该公司将在一次重大的影院控股公司合并中，以7亿3700万美元现金收购卡麦克影院(Carmike Cinemas)，形成...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
