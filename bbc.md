@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_gch_fixing_world_fasting" target="bbc-mirror">30秒短视频：让世界更美好之禁食篇</a>
+</h2>
+<p>英国牛津大学遗传学家弗朗西斯·阿什克罗夫特教授认为要让世界更美好，我们每个星期应该禁食一次。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_migrant_crisis_uk_to_send_ships" target="bbc-mirror">移民危机：英国将派船帮助打击人口贩卖</a>
 </h2>
 <p>英国将派一艘配备直升机的战舰、再加上2艘汽艇以及1艘民用船只前往爱琴海。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>曾经大手笔砸钱，现在北京收紧资金外流。澳洲房产商有哀叹的，但也有豁达的，坚信还能吸引对上海股市房市信心蒸发的大陆富豪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_edf_finance_chief_quits" target="bbc-mirror">EDF财政主管辞职为中资投资核电站铺路</a>
 </h2>
 <p>皮格马的辞职正值该公司就英国欣克利角核电站最后投资决定会议之前。中广核与EDF合作投资的核电站将是英国首个核电站。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国履行联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>台湾的台南地震过去了一个月，如今造成一百多人死亡的重灾区唯冠大楼已经完全拆除，但是地震在现场留下的疤痕依旧清晰可见。</p>
 <p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_us_zte_sanction" target="bbc-mirror">中国中兴通讯：一直配合美国当局调查</a>
-</h2>
-<p>中国通讯巨头中兴答复BBC中文网，注意到有关美国商务部将制裁其伊朗交易的报道，并称一直有配合调查。</p>
-<p>
-	<small> ============== 12小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
