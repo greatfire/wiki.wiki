@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_skorea_us_military_game" target="bbc-mirror">韩美展开联合军演 规模创历年之最</a>
+</h2>
+<p>韩国和美国展开“关键决断”和“鹞鹰”两场年度联合军事演习。 这是自2010年3月发生“天安舰”炮击事件以来规模最大的一次演习。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_china_railway" target="bbc-mirror">北京高铁直达台北　技术及政治是难题</a>
 </h2>
 <p>中国新公布的“十三五计划”中，预计要建设北京至香港及台北的高速铁路通道，掀起两岸三地热议。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>冯小刚筹备影视技工学校之际，中国影视行业面临什么问题？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_tourist_less" target="bbc-mirror">台湾观察：陆客人数减少 台湾该如何应对？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国财政部长楼继伟表示，现行的《劳动合同法》对企业和员工的保护不平衡，不适用于灵活用工企业。对在职员工保护较大，歧视新入职的劳工。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_hong_kong_women_survey" target="bbc-mirror">调查：“财富”最让香港女性感到幸福</a>
-</h2>
-<p>“三八”妇女节即将到来，香港公布一项“香港女性幸福指数”，四成多受访者认为“财富”是幸福的首要条件。自评幸福指数仅6分，较去年下跌。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
