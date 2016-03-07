@@ -39,7 +39,7 @@
 </h2>
 <p>参加中国两会的中国民营企业娃哈哈集团董事长宗庆后告诉BBC记者，包括娃哈哈在内，一批浙江制造企业已考察过安哥拉等非洲国家，对进一步的投资很有兴趣。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_cr_china_cppcc" target="bbc-mirror">点评中国：“闯关之年”的两会有何不同？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国通讯巨头中兴答复BBC中文网，注意到有关美国商务部将制裁其伊朗交易的报道，并称一直有配合调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_nkorea_skorea_us_military" target="bbc-mirror">朝鲜谴责美韩军演并威胁对其进行核攻击</a>
 </h2>
