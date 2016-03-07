@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜当局威胁说，如果美国和韩国坚持举行联合军演，“朝鲜军民将采取先发制人的军事应对方式”，“奋起投入总攻”，对韩美进行核攻击。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160306_australia_hoon" target="bbc-mirror">澳洲88岁老翁狂飙保时捷被处罚</a>
 </h2>
