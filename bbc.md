@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚一名88岁的老翁开保时捷严重超速，车被扣押，人被控罪“驾车不计后果”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_email_tomlinson" target="bbc-mirror">电子邮件发明人汤姆林森去世</a>
 </h2>
