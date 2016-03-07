@@ -21,13 +21,13 @@
 </h2>
 <p>代表起诉家属的律师说，家属们要求索赔的项目很多，但最重要的一点是“想知道事故的原因以及事故责任人”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160307_coc_overseas_policy" target="bbc-mirror">大家谈中国：中国侨务政策的“需求侧”反思</a>
 </h2>
 <p>近期，海内外华人学者和媒体正在热议中国的侨务政策，即便是本着“有则改之，无则加勉”的态度，我们也有必要认真审视相关意见和建议。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_cr_china_cppcc" target="bbc-mirror">点评中国：“闯关之年”的两会有何不同？</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>曾经大手笔砸钱，现在北京收紧资金外流。澳洲房产商有哀叹的，但也有豁达的，坚信还能吸引对上海股市房市信心蒸发的大陆富豪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_edf_finance_chief_quits" target="bbc-mirror">EDF财政主管辞职为中资投资核电站铺路</a>
 </h2>
 <p>皮格马的辞职正值该公司就英国欣克利角核电站最后投资决定会议之前。中广核与EDF合作投资的核电站将是英国首个核电站。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国履行联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾的台南地震过去了一个月，如今造成一百多人死亡的重灾区唯冠大楼已经完全拆除，但是地震在现场留下的疤痕依旧清晰可见。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_us_zte_sanction" target="bbc-mirror">中国中兴通讯：一直配合美国当局调查</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜当局威胁说，如果美国和韩国坚持举行联合军演，“朝鲜军民将采取先发制人的军事应对方式”，“奋起投入总攻”，对韩美进行核攻击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160306_australia_hoon" target="bbc-mirror">澳洲88岁老翁狂飙保时捷被处罚</a>
 </h2>
