@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_ministry_defense" target="bbc-mirror">台湾国防部回应“宪兵非法搜索民众”质疑</a>
+</h2>
+<p>台湾国防部及行政院长周一（7日）分别召开记者会，回应网民质疑宪兵因民众持有“机密文件”而非法搜索民宅案，两宪兵遭检方传讯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_quake_one-month" target="bbc-mirror">特写：台南地震一个月 重建之路漫长</a>
 </h2>
 <p>台湾的台南地震过去了一个月，如今造成一百多人死亡的重灾区唯冠大楼已经完全拆除，但是地震在现场留下的疤痕依旧清晰可见。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160306_us_zte_sanction" target="bbc-mirror">中国中兴与伊朗贸易“美国拟实施禁运”</a>
 </h2>
 <p>据报道，美国商务部将颁令禁止向中国通讯巨头中兴提供美制零部件，以制裁中兴与伊朗进行贸易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_us_election" target="bbc-mirror">美国2016大选：共和党克鲁兹民主党桑德斯声势看涨</a>
-</h2>
-<p>在美国总统初选中领先的共和党特朗普与民主党希拉里·克林顿在新一轮共五州的投票中遭逢挫败。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
