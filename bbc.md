@@ -45,7 +45,7 @@
 </h2>
 <p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160307_press_review_beijing_hongkong_showdown" target="bbc-mirror">英媒：北京与香港走向“更大的摊牌”</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国早于联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
 <p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_labor_law_regulation" target="bbc-mirror">中国财长：“现行劳动法对企业员工保护失衡”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>“三八”妇女节即将到来，香港公布一项“香港女性幸福指数”，四成多受访者认为“财富”是幸福的首要条件。自评幸福指数仅6分，较去年下跌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_corruption" target="bbc-mirror">中共中纪委：纪律审查不能成为司法调查</a>
 </h2>
