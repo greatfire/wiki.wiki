@@ -33,7 +33,7 @@
 </h2>
 <p>台湾国防部及行政院长周一（7日）分别召开记者会，回应网民质疑宪兵因民众持有“机密文件”而非法搜索民宅案，两宪兵遭检方传讯。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_quake_one-month" target="bbc-mirror">特写：台南地震一个月 重建之路漫长</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>汤姆林森是一位美国程序员，在1971年首次提出以电子方式从一个网络向另一个网络发送信息的设想。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iran_billionaire_corruption_death" target="bbc-mirror">伊朗亿万富豪“侵吞巨额公款”被判死刑</a>
 </h2>
