@@ -57,7 +57,7 @@
 </h2>
 <p>英国将派一艘配备直升机的战舰、再加上2艘汽艇以及1艘民用船只前往爱琴海。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_royal_skiing_holiday" target="bbc-mirror">图辑：威廉凯特带儿女阿尔卑斯山度假</a>
 </h2>
