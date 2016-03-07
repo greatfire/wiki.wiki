@@ -21,7 +21,7 @@
 </h2>
 <p>英国牛津大学遗传学家弗朗西斯·阿什克罗夫特教授认为要让世界更美好，我们每个星期应该禁食一次。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_migrant_crisis_uk_to_send_ships" target="bbc-mirror">移民危机：英国将派船帮助打击人口贩卖</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>代表起诉家属的律师说，家属们要求索赔的项目很多，但最重要的一点是“想知道事故的原因以及事故责任人”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160307_coc_overseas_policy" target="bbc-mirror">大家谈中国：中国侨务政策的“需求侧”反思</a>
 </h2>
 <p>近期，海内外华人学者和媒体正在热议中国的侨务政策，即便是本着“有则改之，无则加勉”的态度，我们也有必要认真审视相关意见和建议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vid_intv_zong_qinghou_africa" target="bbc-mirror">宗庆后：中国企业应“抱团”进非洲</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾国防部及行政院长周一（7日）分别召开记者会，回应网民质疑宪兵因民众持有“机密文件”而非法搜索民宅案，两宪兵遭检方传讯。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_quake_one-month" target="bbc-mirror">特写：台南地震一个月 重建之路漫长</a>
 </h2>
