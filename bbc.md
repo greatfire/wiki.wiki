@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央纪律检查委员会机关报谈论纪检体制改革，强调纪委不能成为“党内的公检法”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_ministry_defense" target="bbc-mirror">台湾国防部回应“宪兵非法搜索民众”质疑</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>汤姆林森是一位美国程序员，在1971年首次提出以电子方式从一个网络向另一个网络发送信息的设想。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iran_billionaire_corruption_death" target="bbc-mirror">伊朗亿万富豪“侵吞巨额公款”被判死刑</a>
 </h2>

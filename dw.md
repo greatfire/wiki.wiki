@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I8L4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜威胁打一场"正义战争"</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）朝鲜当局进一步抬高战争声调。拥有最高决定权的该国国防委员会发表声明，谴责美国悍然进行核战演习，为进攻朝鲜做准备。声明称，朝鲜将对其敌人发动核打击。</p>
+<p>
+<b>"烧成灰烬"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098298/19093181" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093181_404,00.jpg" alt="Nordkorea Diktator Kim Jong-un"></a>
+
+</div>
+<p>声明称，除韩国外，美国本土也将成为朝方的打击目标。朝鲜国防委员会的声明指出，一摁摁钮，"挑衅者的全部基地就都会变成一片火海、烧成灰烬"。声明称，"只要出现敌方哪怕是最小的军事行动迹象，朝鲜军队和人民就不会错过机会，通过一场正义的神圣战争实现朝鲜民族重新统一的最大夙愿"。</p>
+<p>
+<b>"不是挑衅"</b></p>
+<p>
+不顾平壤的威胁，美国和韩国武装力量按原定时间表启动了本年度春季联合军演。其主要部分为为期2个月的取名为"鹞鹰（Foal Eagle）"的实兵演习和为期12天的指挥部推盘演习"关键决心（Key Resolve）"。</p>
+<p>
+据韩国媒体报道，参加本年度联合演习的美军数量约为1.7万；韩军数量约达30万，规模超过历年。</p>
+<p>
+美韩每年举行延续数周的联合军演。朝鲜当局惯常谴责它为挑衅。总部位于韩国的美韩军队联合司令部驳回朝方的谴责，明确表示，美韩联合军演旨在为防御敌方的进攻作准备，无"挑衅性质"。美韩联合司令部在一份声明中同时强调，事先已就演习的启动日期通报了朝方。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098298/19093184" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093184_404,00.jpg" alt="Nordkorea Diktator Kim Jong-un"></a>
+
+</div> 
+<p>
+3年前，朝鲜当局就曾威胁对美国实施核打击。不过，西方军事专家怀疑朝鲜是否拥有核打击能力。五角大楼一名代表新近指出，平壤迄今未能证明，已能将核弹头装载在洲际导弹上；此外，美国武装力量有能力在必要情况下"以反击手段消除攻击"。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I8EQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美韩军演在即 首尔将公布对朝制裁</a>
 </h2>
 <p>
@@ -978,46 +1020,6 @@ rechts
 "（中国的）出口以及重工业运行不良，与整体发展动力脱钩，这并非新闻。然而新的是，服务业的气氛和增长也在转淡。北京在不失去经济发展动力的情况下实现巨大的经济转型，外界认为，这一可能性越来越小。"</p>
 <p>
 <i> [</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7Ig?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美核动力航母战斗群进入南海</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《华盛顿邮报》援引美国太平洋舰队发言人道斯（Clay Doss）报道，美军第七舰队所属"斯坦尼斯号"航空母舰（USS John C. Stennis）本周二（3月1日）驶入南海海域。跟随该航母巡航的还有巡洋舰"莫比尔湾号"（USS Mobile Bay）、驱逐舰"斯托克代尔号"（USS Stockdale）和"钟云号"（USS Chung-Hoon）。</p>
-<p>
-斯坦尼斯号于1月15日从美国华盛顿州的母港出发，并于2月4日进入西太平洋海域。发言人道斯表示，该航母执行的是例行巡航任务，美国海军舰机在整个西太平洋，包括南海都有例行巡航。2015年，太平洋舰队的舰只在南海海域航行的总天数达到700天。</p>
-<p>
-去年10月以来，美国海军在南海进行了两次宣示"自由航行"的巡航，派遣驱逐舰进入中国修建的人工岛礁外12海里海域，被中国方面指责为挑衅。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19094306/19055289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19055289_404,00.jpg" alt="Paracel-Inseln Woody Island Satellitenbilder Chinesische Boden-Luft-Raketen" title="永兴岛卫星图"></a>
-<p>永兴岛卫星图</p>
-</div> <p>
-今年2月，中国在南海争议岛屿永兴岛上部署了两部红旗-9防空导弹系统。此后美情报部门又发现中国在永兴岛部署战斗机。美国太平洋舰队司令哈里斯（Harry Harris）对此表示，中国"明确地在南中国海实施军事化"。</p>
-<p>
-<b>"进出南海最多的是美国舰机"</b></p>
-<p>
-周五（3月4日）在中国全国人大四次会议新闻发布会上，会议新闻发言人傅莹在答记者问时表示，在南海区域活动最多的是美国军队。</p>
-<p>
-傅莹在回答美国哥伦比亚广播公司（CBS）记者有关中国在南海岛礁进行军事部署的提问时说；"要说军事化的话，如果仔细看一看，在南海进进出出的先进的飞机、军舰，最多的是不是还是美国的？"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19094306/19038086" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19038086_404,00.jpg" alt="Fu Ying Vize Außenministerin China" title="中国人大发言人傅莹"></a>
-<p>中国人大发言人傅莹</p>
-</div> <p>
-傅莹表示美国派军舰接近南沙岛礁的行动是"炫耀武力"，让人对美国称"对南沙争议不持立场"的态度产生怀疑。她还说，美国媒体指责中国威胁地区和平、影响航行自由，"把这么一个大帽子扣在中国人头上，这种做法容易误导形势。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 3天前</small>
