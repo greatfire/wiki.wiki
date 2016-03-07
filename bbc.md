@@ -33,7 +33,7 @@
 </h2>
 <p>中国通讯巨头中兴答复BBC中文网，注意到有关美国商务部将制裁其伊朗交易的报道，并称一直有配合调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_nkorea_skorea_us_military" target="bbc-mirror">朝鲜谴责美韩军演并威胁对其进行核攻击</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>已故美国总统罗纳德·里根的遗孀南希·里根星期日（3月6日）在美国加利福尼亚州去世，享年94岁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_china_economy" target="bbc-mirror">分析：中国经济的愿景与信号</a>
 </h2>
