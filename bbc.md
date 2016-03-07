@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
+</h2>
+<p>美国五角大楼发言人戴维斯说，美军在星期六的空袭中击中了一个策划大规模攻击行动的训练营地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_japan_philippines_submarine" target="bbc-mirror">日媒：日本潜艇将15年来首次访问菲律宾</a>
 </h2>
 <p>日本媒体引述防卫省消息来源说，日本海上自卫队潜艇将在今年4月访问菲律宾苏比克湾。这将是日本潜艇15年来将首访菲律宾。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>冯小刚筹备影视技工学校之际，中国影视行业面临什么问题？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_tourist_less" target="bbc-mirror">台湾观察：陆客人数减少 台湾该如何应对？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>皮格马的辞职正值该公司就英国欣克利角核电站最后投资决定会议之前。中广核与EDF合作投资的核电站将是英国首个核电站。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国履行联合国决议禁止朝鲜煤矿入境”</a>
-</h2>
-<p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
