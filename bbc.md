@@ -69,7 +69,7 @@
 </h2>
 <p>冯小刚筹备影视技工学校之际，中国影视行业面临什么问题？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_tourist_less" target="bbc-mirror">台湾观察：陆客人数减少 台湾该如何应对？</a>
 </h2>
