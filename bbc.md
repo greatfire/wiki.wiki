@@ -33,7 +33,7 @@
 </h2>
 <p>汤姆林森是一位美国程序员，在1971年首次提出以电子方式从一个网络向另一个网络发送信息的设想。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iran_billionaire_corruption_death" target="bbc-mirror">伊朗亿万富豪“侵吞巨额公款”被判死刑</a>
 </h2>
@@ -57,19 +57,19 @@
 </h2>
 <p>美国第40任总统罗纳德·里根之遗孀南希·里根3月6日辞世，享年94岁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_turkey_greece_migrants_boat" target="bbc-mirror">一艘移民船在前往希腊途中沉没25人丧生</a>
 </h2>
 <p>国际移民组织说，从今年1月1日至3月3日，已经有至少321名移民在前往希腊的途中溺亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_iraq_hilla_bomb" target="bbc-mirror">伊拉克：卡车自杀式爆炸导致数十人丧生</a>
 </h2>
 <p>巴格达南部城镇希拉一处检查站附近运油车被引爆，强力爆炸导致至少47人丧生。所谓的“伊斯兰国”称对攻击事件负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_south_korea_us_drill" target="bbc-mirror">朝鲜核危机中 美韩举行大规模联合军演</a>
 </h2>
