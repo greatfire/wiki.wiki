@@ -251,7 +251,7 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8RI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴尔干路线遭封，难民寻找新路径</a>
 </h2>
@@ -298,7 +298,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8QZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人假期不多  爱往"外"跑</a>
 </h2>

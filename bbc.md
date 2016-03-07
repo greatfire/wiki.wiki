@@ -81,7 +81,7 @@
 </h2>
 <p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160307_press_review_beijing_hongkong_showdown" target="bbc-mirror">英媒：北京与香港走向“更大的摊牌”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>在经历去年罕见的股灾、天津大爆炸以及南海、朝鲜半岛紧张局势骤然升温之后，中国今年早春召开的一年一度“两会”（全国人大和政协会议）气氛就显得颇不寻常。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160307_fooc_australian_housing" target="bbc-mirror">记者来鸿：亦喜亦忧看中国人澳洲抢房疯</a>
 </h2>
