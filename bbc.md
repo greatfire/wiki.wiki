@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160307_uk_airship_airlander" target="bbc-mirror">英国制造全球最大飞行器即将首次试飞</a>
+</h2>
+<p>全球最大飞行器即将在英国首次试飞。跟一般飞机不同，它不需要跑道，也不局限于在陆地降落，可在水面、冰、沙漠等平面都可以着陆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
 </h2>
 <p>美国五角大楼发言人戴维斯说，美军在星期六的空袭中击中了一个策划大规模攻击行动的训练营地。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160307_fooc_australian_housing" target="bbc-mirror">记者来鸿：亦喜亦忧看中国人澳洲抢房疯</a>
 </h2>
 <p>曾经大手笔砸钱，现在北京收紧资金外流。澳洲房产商有哀叹的，但也有豁达的，坚信还能吸引对上海股市房市信心蒸发的大陆富豪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_edf_finance_chief_quits" target="bbc-mirror">EDF财政主管辞职为中资投资核电站铺路</a>
-</h2>
-<p>皮格马的辞职正值该公司就英国欣克利角核电站最后投资决定会议之前。中广核与EDF合作投资的核电站将是英国首个核电站。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
