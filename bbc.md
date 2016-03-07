@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国早于联合国决议禁止朝鲜煤矿入境”</a>
+</h2>
+<p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_labor_law_regulation" target="bbc-mirror">中国财长：“现行劳动法对企业员工保护失衡”</a>
 </h2>
 <p>中国财政部长楼继伟表示，现行的《劳动合同法》对企业和员工的保护不平衡，不适用于灵活用工企业。对在职员工保护较大，歧视新入职的劳工。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_hong_kong_women_survey" target="bbc-mirror">调查：“财富”最让香港女性感到幸福</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160306_mh370_anniversary_remembrance" target="bbc-mirror">马航370失联两周年：不要放弃搜寻</a>
 </h2>
 <p>周日，失联马航370航班乘客的亲友在马来西亚首都吉隆坡举行周年纪念活动，呼吁当局不要放弃搜寻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160306_vid_octopod_casper" target="bbc-mirror">视频：见鬼——我是章鱼“卡斯帕”</a>
-</h2>
-<p>美国科学家在夏威夷发现酷似卡通幽灵人物“卡斯帕”的章鱼，且“几乎肯定”这是个全新品种。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
