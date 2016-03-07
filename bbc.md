@@ -57,7 +57,7 @@
 </h2>
 <p>中国新公布的“十三五计划”中，预计要建设北京至香港及台北的高速铁路通道，掀起两岸三地热议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_south_china_sea_hainan" target="bbc-mirror">中国海南官员：南海是海南渔民的“祖宗海”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>马来西亚航班MH370客机在2014年3月8日失踪,客机载有239人，其中有154名中国人。在过去两年期间失踪者的亲人仍然在苦苦寻找答案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_film" target="bbc-mirror">观察：冯小刚的“影视蓝翔”和中国影视的挑战</a>
 </h2>
