@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_migrant_crisis_uk_to_send_ships" target="bbc-mirror">移民危机：英国将派船帮助打击人口贩卖</a>
+</h2>
+<p>英国将派一艘配备直升机的战舰、再加上2艘汽艇以及1艘民用船只前往爱琴海。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_royal_skiing_holiday" target="bbc-mirror">图辑：威廉凯特带儿女阿尔卑斯山度假</a>
 </h2>
 <p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>冯小刚筹备影视技工学校之际，中国影视行业面临什么问题？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_tourist_less" target="bbc-mirror">台湾观察：陆客人数减少 台湾该如何应对？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国通讯巨头中兴答复BBC中文网，注意到有关美国商务部将制裁其伊朗交易的报道，并称一直有配合调查。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_nkorea_skorea_us_military" target="bbc-mirror">朝鲜谴责美韩军演并威胁对其进行核攻击</a>
-</h2>
-<p>朝鲜当局威胁说，如果美国和韩国坚持举行联合军演，“朝鲜军民将采取先发制人的军事应对方式”，“奋起投入总攻”，对韩美进行核攻击。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
