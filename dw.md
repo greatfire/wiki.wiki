@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8kX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：绑架案可以随意撤销吗？</a>
 </h2>
@@ -235,7 +235,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8QZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人假期不多  爱往"外"跑</a>
 </h2>
