@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_corruption" target="bbc-mirror">中共中纪委：纪律审查不能成为司法调查</a>
+</h2>
+<p>中共中央纪律检查委员会机关报谈论纪检体制改革，强调纪委不能成为“党内的公检法”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_ministry_defense" target="bbc-mirror">台湾国防部回应“宪兵非法搜索民众”质疑</a>
 </h2>
 <p>台湾国防部及行政院长周一（7日）分别召开记者会，回应网民质疑宪兵因民众持有“机密文件”而非法搜索民宅案，两宪兵遭检方传讯。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>台湾的台南地震过去了一个月，如今造成一百多人死亡的重灾区唯冠大楼已经完全拆除，但是地震在现场留下的疤痕依旧清晰可见。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_us_zte_sanction" target="bbc-mirror">中国中兴通讯：一直配合美国当局调查</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>朝鲜当局威胁说，如果美国和韩国坚持举行联合军演，“朝鲜军民将采取先发制人的军事应对方式”，“奋起投入总攻”，对韩美进行核攻击。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160306_australia_hoon" target="bbc-mirror">澳洲88岁老翁狂飙保时捷被处罚</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160306_hongkong_bookstore_row" target="bbc-mirror">香港铜锣湾书店案：店员张志平返港销案</a>
 </h2>
 <p>香港警方证实第二名铜锣湾书店店员张志平从中国大陆返回，他要求撤销其失踪人口报案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160306_us_zte_sanction" target="bbc-mirror">中国中兴与伊朗贸易“美国拟实施禁运”</a>
-</h2>
-<p>据报道，美国商务部将颁令禁止向中国通讯巨头中兴提供美制零部件，以制裁中兴与伊朗进行贸易。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
