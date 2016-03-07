@@ -80,7 +80,7 @@
 </h2>
 <p>中国政府近期高调压制言论自由，任志强微博被删事件更让两会代表委员陷入迷茫不安，甚至不敢发言。有担忧认为，意识形态紧绷下的媒体控制可能扼杀政策讨论和思想交流。                Greg Baker/Agence France-Presse — Getty Images                周四，中国国家主席习近平参加中国人民政治协商会议开幕会，出现在人民大会堂的大屏幕上。                                    Wang Zhao/Agence France-Presse — Getty Images                    周...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160306/c06chinaviews/" target="nyt-mirror">意识形态紧绷，两会代表噤若寒蝉</a>
 </h2>
