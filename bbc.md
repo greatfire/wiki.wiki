@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_south_china_sea_hainan" target="bbc-mirror">中国海南官员：南海是海南渔民的“祖宗海”</a>
+</h2>
+<p>媒体在人大海南团开放日活动上问道中国在西沙群岛七连屿填海活动时，一名当地官员指出码头建筑和针对侵蚀和其它自然灾害的基础设施改善与创新。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_china_reserve" target="bbc-mirror">中国防止资本外流“取得了一定成效”</a>
+</h2>
+<p>尽管经过两个月的资金外流，中国由美元和其他国际货币组成对外汇储备2月仅略有减少。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_gch_fixing_world_fasting" target="bbc-mirror">30秒短视频：让世界更美好之禁食篇</a>
 </h2>
 <p>英国牛津大学遗传学家弗朗西斯·阿什克罗夫特教授认为要让世界更美好，我们每个星期应该禁食一次。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160307_press_review_beijing_hongkong_showdown" target="bbc-mirror">英媒：北京与香港走向“更大的摊牌”</a>
 </h2>
@@ -99,13 +111,13 @@
 </h2>
 <p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国早于联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
 <p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_labor_law_regulation" target="bbc-mirror">中国财长：“现行劳动法对企业员工保护失衡”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中共中央纪律检查委员会机关报谈论纪检体制改革，强调纪委不能成为“党内的公检法”。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_ministry_defense" target="bbc-mirror">台湾国防部回应“宪兵非法搜索民众”质疑</a>
-</h2>
-<p>台湾国防部及行政院长周一（7日）分别召开记者会，回应网民质疑宪兵因民众持有“机密文件”而非法搜索民宅案，两宪兵遭检方传讯。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_quake_one-month" target="bbc-mirror">特写：台南地震一个月 重建之路漫长</a>
-</h2>
-<p>台湾的台南地震过去了一个月，如今造成一百多人死亡的重灾区唯冠大楼已经完全拆除，但是地震在现场留下的疤痕依旧清晰可见。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
