@@ -503,7 +503,7 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 <i>[摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7qI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意大利为比萨饼申遗</a>
 </h2>
@@ -894,7 +894,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7Rq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军费预算增幅降低 减少扩张性信号？</a>
 </h2>
