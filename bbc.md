@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_uk_terror_threat" target="bbc-mirror">英警方：英国面临恐怖攻击严重威胁</a>
+</h2>
+<p>英国负责反恐事务最高级警官罗利发表谈话说，有证据显示，“伊斯兰国”极端组织正试图在全球发动更大规模恐怖攻击，其目标包括英国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_skorea_us_military_game" target="bbc-mirror">韩美展开联合军演 规模创历年之最</a>
 </h2>
 <p>韩国和美国展开“关键决断”和“鹞鹰”两场年度联合军事演习。 这是自2010年3月发生“天安舰”炮击事件以来规模最大的一次演习。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_north_korea_china_trade" target="bbc-mirror">“中国早于联合国决议禁止朝鲜煤矿入境”</a>
 </h2>
 <p>韩国脱北者媒体引述消息人士称，中国已禁止朝鲜的矿物入境，其实施日期甚至比联合国通过制裁决议还早。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_labor_law_regulation" target="bbc-mirror">中国财长：“现行劳动法对企业员工保护失衡”</a>
-</h2>
-<p>中国财政部长楼继伟表示，现行的《劳动合同法》对企业和员工的保护不平衡，不适用于灵活用工企业。对在职员工保护较大，歧视新入职的劳工。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
