@@ -21,7 +21,7 @@
 </h2>
 <p>英国牛津大学遗传学家弗朗西斯·阿什克罗夫特教授认为要让世界更美好，我们每个星期应该禁食一次。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_migrant_crisis_uk_to_send_ships" target="bbc-mirror">移民危机：英国将派船帮助打击人口贩卖</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>北京方面将大幅度减少中国游客到台湾旅游人数的消息传出之后，即将接任政权的民进党正在积极研究对策。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_mh370_china_relatives_lawsuit" target="bbc-mirror">马航370两周年前夕 中国遇难家属提出诉讼</a>
 </h2>
