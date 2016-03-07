@@ -33,7 +33,7 @@
 </h2>
 <p>台湾国防部及行政院长周一（7日）分别召开记者会，回应网民质疑宪兵因民众持有“机密文件”而非法搜索民宅案，两宪兵遭检方传讯。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_quake_one-month" target="bbc-mirror">特写：台南地震一个月 重建之路漫长</a>
 </h2>
