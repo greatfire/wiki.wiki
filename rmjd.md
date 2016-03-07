@@ -1463,7 +1463,7 @@
       
       </p>
 <p>
-	<small> ============== 65天前</small>
+	<small> ============== 66天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20151231/15253.html" target="rmjd-mirror">云南省委常委曹建方被免职</a>
 </h2>
