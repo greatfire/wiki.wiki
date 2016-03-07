@@ -21,7 +21,7 @@
 </h2>
 <p>参加“两会”的香港代表警告说，除非中央政府与香港能做出艰难的妥协，双方会在“对撞的路上”越走越远。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_mh370_china_relatives_lawsuit" target="bbc-mirror">马航370两周年前夕 中国遇难家属提出诉讼</a>
 </h2>
