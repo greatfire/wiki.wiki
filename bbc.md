@@ -45,7 +45,7 @@
 </h2>
 <p>尽管经过两个月的资金外流，中国由美元和其他国际货币组成对外汇储备2月仅略有减少。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_gch_fixing_world_fasting" target="bbc-mirror">30秒短视频：让世界更美好之禁食篇</a>
 </h2>
