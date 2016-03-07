@@ -45,7 +45,7 @@
 </h2>
 <p>中国通讯巨头中兴答复BBC中文网，注意到有关美国商务部将制裁其伊朗交易的报道，并称一直有配合调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_nkorea_skorea_us_military" target="bbc-mirror">朝鲜谴责美韩军演并威胁对其进行核攻击</a>
 </h2>
