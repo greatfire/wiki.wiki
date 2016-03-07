@@ -27,7 +27,7 @@
 </h2>
 <p>尽管经过两个月的资金外流，中国由美元和其他国际货币组成对外汇储备2月仅略有减少。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_gch_fixing_world_fasting" target="bbc-mirror">30秒短视频：让世界更美好之禁食篇</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>参加“两会”的香港代表警告说，除非中央政府与香港能做出艰难的妥协，双方会在“对撞的路上”越走越远。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vd_mh3702anniversary" target="bbc-mirror">视频：马航MH370失踪两周年 谜团依旧</a>
 </h2>
