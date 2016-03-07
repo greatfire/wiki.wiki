@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160307/t07reagan/" target="nyt-mirror">美国前第一夫人南希·里根逝世，享年94岁</a>
+</h2>
+<p>南希·里根是美国第40任总统罗纳德·里根的妻子，这位气度不凡的第一夫人，不仅是丈夫的坚强后盾，自己也成了一位卓越的政治人物。她于周日在家中去世，享年94岁。                Teresa Zabala/The New York Times                1976年，里根夫妇在美国共和党全国大会上。                                    Hulton Archive/Getty Images                    1956年，里根夫妇在《白鲸记》的首映派对上。                              ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/cc07xp-berniebaby/" target="nyt-mirror">和美国大选“伯尼宝宝”说再见（英文）</a>
 </h2>
 <p>曾因扮演美国民主党总统候选人伯尼·桑德斯而在网络走红的"伯尼宝宝"于上月夭折。他的家人在网上公布了死讯，称死因为婴儿猝死综合症。（中文网欢迎读者试译本文。）                Evan Vucci/Associated Press                2月，当时3个月大的“伯尼宝宝”和伯尼·桑德斯在拉斯维加斯的集会上。                摘要：曾因扮演美国民主党总统候选人伯尼·桑德斯(Bernie Sanders)而在社交网络上走红的"伯尼宝宝"(Bernie Baby)于2月25日夭折。他只有4他的家人近日在Facebook上公布了这一消息，称他的死因为婴儿...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160307/c07kenya/" target="nyt-mirror">为与李宁竞争，耐克涉嫌贿赂肯尼亚田联</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>万达旗下的AMC娱乐将以7亿多美元的现金收购卡麦克影院。并购之后形成的院线将有超过600家影院，规模超过目前的全美龙头帝王娱乐。                David Goldman/Associated Press                亚特兰大的一家卡米克影院。该公司将被由中国大连万达集团控股的AMC娱乐有限公司(AMC Entertainment Holdings)收购。                AMC娱乐(AMC Entertainment)周四表示，该公司将在一次重大的影院控股公司合并中，以7亿3700万美元现金收购卡麦克影院(Carmike Cinemas)，形成...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160303/c03plane/" target="nyt-mirror">莫桑比克海岸发现疑似MH370飞机残骸</a>
-</h2>
-<p>马来西亚官员周三称，在莫桑比克海岸发现疑似马航MH370飞机残骸，但该消息尚未得到证实。一旦确认，将为该飞机飞向印度洋南部的说法提供更多证据。马来西亚官员本周三表示，被冲上莫桑比克海岸的碎片，可能是马来西亚航空公司(Malaysia Airlines)的MH370航班的部分残骸。马航MH370失踪已经几乎整整两年。MH370是一架波音777客机，在从马来西亚吉隆坡飞往北京的途中消失。如果上周末发现的这块碎片真的来自MH370，那么这架飞机飞向了印度洋南部的说法就有了更多的证据，可能会对飞机残骸的长期搜索工作有所帮助。去年7月，印度洋上的法属留尼旺岛上发现了这架飞机的一块碎片。法国研究人员“确信...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
