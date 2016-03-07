@@ -75,7 +75,7 @@
 </h2>
 <p>参加中国两会的中国民营企业娃哈哈集团董事长宗庆后告诉BBC记者，包括娃哈哈在内，一批浙江制造企业已考察过安哥拉等非洲国家，对进一步的投资很有兴趣。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_cr_china_cppcc" target="bbc-mirror">点评中国：“闯关之年”的两会有何不同？</a>
 </h2>
