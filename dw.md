@@ -213,7 +213,7 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I85l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">徐绍史：“硬着陆的预言必定落空”</a>
 </h2>
@@ -536,7 +536,7 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I7jz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西前总统涉贪引发游行 反对与支持同在</a>
 </h2>
