@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160308_press_review" target="bbc-mirror">英媒：中国民营企业加入习近平军队改革</a>
+</h2>
+<p>《金融时报》认为，向民营企业开放军工系统，是中国节省开支和部队现代化改革的一部分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_export" target="bbc-mirror">中国2月出口大跌 创7年来最大降幅</a>
 </h2>
 <p>中国官方数据显示，中国国际贸易额2月与去年同期相比急剧下跌，下跌幅度超过了预期。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国的“十三五计划”中，再度把“京台高速铁路”纳入引发台湾各界讨论。台湾官方再度对此表示“不可能”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_pussy_riot_nadezhda_tolokonnikova" target="bbc-mirror">“暴动小猫”支持桑德斯：希拉里不是女权主义者</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_south_china_sea_hainan" target="bbc-mirror">中国海南官员：南海是海南渔民的“祖宗海”</a>
 </h2>
 <p>媒体在人大海南团开放日活动上问道中国在西沙群岛七连屿填海活动时，一名当地官员指出码头建筑和针对侵蚀和其它自然灾害的基础设施改善与创新。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_china_reserve" target="bbc-mirror">中国防止资本外流“取得了一定成效”</a>
-</h2>
-<p>尽管经过两个月的资金外流，中国由美元和其他国际货币组成对外汇储备2月仅略有减少。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
