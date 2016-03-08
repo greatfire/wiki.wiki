@@ -78,7 +78,7 @@
 </h2>
 <p>//@火旺世家: [哈哈][哈哈][哈哈][哈哈]//@灰色的伞:真它妈会玩儿！[笑cry][笑cry] //@玳簋36://@公民之下的国家: //@撞上一头牛://@腾讯净莲: 转发微博<br><br>RE: 有意思，一个不在台湾出生，也不在台湾生活，甚至没有去过台湾的代表团却代表台湾人民参加全国两会，这肚量真是无法比拟。<br><img src="http://ww3.sinaimg.cn/large/006osaYEgw1f1pari6w6jj30c80lrtb1.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3950775220545433" target="freeweibo-mirror">张宏良：政治往往是由谁来说比说什么更加重要： 今年两会期间安…</a>
 </h2>
