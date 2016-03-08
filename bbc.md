@@ -57,7 +57,7 @@
 </h2>
 <p>中国新公布的“十三五计划”中，预计要建设北京至香港及台北的高速铁路通道，掀起两岸三地热议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_south_china_sea_hainan" target="bbc-mirror">中国海南官员：南海是海南渔民的“祖宗海”</a>
 </h2>
