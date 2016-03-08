@@ -38,7 +38,7 @@
 </h2>
 <p>来日本“爆买”的中国游客给日本经济注入推动力，也给当地人造成困扰。他们往往成群结队，大吵大嚷。日本如何能够协调中国游客跟日本百姓这两个“截然不同”的服务对象？                Chris Mcgrath/Getty Images                日本是中国游客最喜爱的目的地之一。去年2月，一群游客下了旅游大巴，等待进入一家免税商店。                                    Photo by Kato Yoshikazu                    日本著名药店松本清门口的上面用中文写着“热烈欢迎”。              ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160308/c08chinareserves/" target="nyt-mirror">中国2月外汇储备降幅收窄，资本外流放缓</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>当肯尼亚田联打算结束与耐克的赞助合同，转而选择中国品牌李宁时，耐克发起了各种攻势，最终用巨额“承诺奖金”保住了自己的地位。内幕曝光后，耐克成了丑闻的主角。                Simon Maina/Agence France-Presse — Getty Images                今年1月，肯尼亚跑步选手在内罗毕北部的东非大裂谷训练。                                    Simon Maina/Agence France-Presse — Getty Images                    去年11月，肯尼亚运动员在内...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160307/c07db-law/" target="nyt-mirror">法学院毕业生当不上律师，学校该负责吗</a>
 </h2>
