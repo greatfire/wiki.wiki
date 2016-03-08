@@ -27,7 +27,7 @@
 </h2>
 <p>全球最大飞行器即将在英国首次试飞。跟一般飞机不同，它不需要跑道，也不局限于在陆地降落，可在水面、冰、沙漠等平面都可以着陆。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>参加“两会”的香港代表警告说，除非中央政府与香港能做出艰难的妥协，双方会在“对撞的路上”越走越远。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vd_mh3702anniversary" target="bbc-mirror">视频：马航MH370失踪两周年 谜团依旧</a>
 </h2>
