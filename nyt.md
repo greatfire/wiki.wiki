@@ -32,7 +32,7 @@
 </h2>
 <p>周三，西太平洋将迎来日全食天象。日食将于当地时间3月9日发生，随后跨越日界线，在当地时间3月8日结束。中国南部可观测到日偏食。（中文网欢迎读者试译本文。）                NASA                3月9日的日食期间，月球将在太平洋留下部分阴影。                                    Beawiharta/Reuters                    印度尼西亚的一名高中生测试自己制作的保护眼镜，这是为周三观测日食所准备的。                                        NASA        ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160308/t08rugby/" target="nyt-mirror">英国顶尖私立学校尝试“去精英化”</a>
 </h2>
