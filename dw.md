@@ -78,7 +78,7 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8jb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成都拉萨修铁路 睡一大觉就能到西藏</a>
 </h2>
