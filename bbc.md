@@ -33,7 +33,7 @@
 </h2>
 <p>美国五角大楼发言人戴维斯说，美军在星期六的空袭中击中了一个策划大规模攻击行动的训练营地。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_japan_philippines_submarine" target="bbc-mirror">日媒：日本潜艇将15年来首次访问菲律宾</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国负责反恐事务最高级警官罗利发表谈话说，有证据显示，“伊斯兰国”极端组织正试图在全球发动更大规模恐怖攻击，其目标包括英国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_skorea_us_military_game" target="bbc-mirror">韩美展开联合军演 规模创历年之最</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>媒体在人大海南团开放日活动上问道中国在西沙群岛七连屿填海活动时，一名当地官员指出码头建筑和针对侵蚀和其它自然灾害的基础设施改善与创新。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_china_reserve" target="bbc-mirror">中国防止资本外流“取得了一定成效”</a>
 </h2>
