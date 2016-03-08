@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I8tj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）曾经的世界头号种子选手、俄罗斯网球明星莎拉波娃（Maria Scharapowa/莎娃）如今爆出在1月澳网公开赛中未能通过药检、被查出米曲肼（Meldonium）。</p>
+<p>
+莎拉波娃周一在洛杉矶的记者会上表示，米曲肼2016年1月1日刚被列入禁药名单，而她服药时没有注意到这一点。她主动放弃药检B样本检测，希望能“再得到一次机会”，“不想这样结束我的职业生涯”。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19100447/19100566" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19100566_404,00.jpg" alt="Marija Jurjewna Scharapowa positiv getestet" title="莎拉波娃在洛杉矶的记者会上"></a>
+<p>莎拉波娃在洛杉矶的记者会上</p>
+</div> <p>
+根据《世界反兴奋剂条例》规定，A样本检测结果为阳性的运动员有权立即要求对B样本进行检测；如果不提出要求，即视为放弃B样本检测。</p>
+<p>
+28岁的莎娃从3月12日起被国际网球联合会暂时禁赛。国际反兴奋剂组织主席里迪（Craig Reedie）对美联社说，被查出服用了米曲肼的运动员一般会受到一年禁赛处罚。不过，国际反兴奋剂组织会先等待国际网球联合会的调查结果。</p>
+<p>
+如果遭到较长时间禁赛，莎拉波娃将无法代表俄罗斯参加里约热内卢奥运会。这会让目前已经丑闻缠身的俄罗斯体坛雪上加霜。<br><br><strong>俄罗斯田径领域的兴奋剂丑闻</strong></p>
+<p>
+西德意志电视台（WDR）当地时间3月6日播出的一部专题纪录片展示了俄罗斯违反国际田联及国际反兴奋剂署（WADA）处罚规定的证据。俄罗斯田径运动员因违规使用兴奋剂已受到国际田联的禁赛处罚，并被警告如不改进将不得参加今年在里约热内卢举行的奥运会。</p>
+<p>
+这部长度为30分钟的纪录片显示，新上任的俄罗斯反兴奋剂署负责人安泽廖维奇（Julia Anzeliowitsch）有严重的失职行为。此外还有被禁教练继续执教，以及贩卖禁药牟利的现象。</p>
+<p>
+本周四和周五，国际田联将在蒙特卡洛就俄罗斯的兴奋剂问题开会磋商。俄罗斯体育部长穆特科（Witali Mutko）于上周六就对塔斯社表示，知道这部纪录片即将播出，他认为这是"人为的、政治化的指责"，并表示这不免让人怀疑媒体试图影响有关组织的重大决定。</p>
+<p>
+纪录片中展示的秘密电话录音表明，安泽廖维奇曾暗示一位运动员兴奋剂抽检的日期。"如果一位官员事先告诉运动员兴奋剂检查的时间，以规避检查，必须受到调查和纪律处分，包括撤职。"国际反兴奋剂组织协会（INADO）的主席德本习尔（Joseph de Pencier）表示："根据目前掌握的情况，俄罗斯运动员不应获得参加奥运会的资格。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19100447/18836879" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18836879_404,00.jpg" alt="WADA zum Russland Ausschluss Symbolbild " title="俄罗斯运动员无法参加国际赛事"></a>
+<p>俄罗斯运动员无法参加国际赛事</p>
+</div> <p>
+WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因兴奋剂丑闻被禁后，转到另一个城市继续担任教练。他的名字出现在俄罗斯参加田径世锦赛官方会议纪录的教练员名单上。</p>
+<p>
+此外，马来西亚国际田联委员会成员易卜拉欣（Karim Ibrahim）也受到指责。据说他指令一支在保加利亚受训的运动队抵制一次兴奋剂检测。提出这一指责的是马来西亚奥委会的官员巴拉格帕尔（Danyal Balagopal）。深陷犯罪丑闻的国际田联前主席迪亚克（Lamine Diack）因涉嫌兴奋剂检测作假、敲诈和洗钱在法国受到起诉，使得国际田联的声誉一落千丈。</p>
+<p>
+西德意志电视台的体育兴奋剂调查小组制作的两期揭露性节目，曝光了俄罗斯田坛的兴奋剂丑闻，促使国际田联2015年11月作出禁止俄罗斯田径运动员参加所有大型国际赛事的处罚。俄罗斯有关组织承诺实施深入改革，限期改进。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I8th?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国女领导撑不起半边天？</a>
 </h2>
 <p>
@@ -707,93 +755,6 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I85l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">徐绍史：“硬着陆的预言必定落空”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国经济不会走向"硬着陆"，而且没有"拖累"全球经济--这是中国国家发改委主任徐绍史周日做出的表态。不过他也指出，国际经济环境中的不稳定因素的确会给中国经济增长构成威胁。</p>
-<p>
-<b>"硬着陆的预言必定落空"</b></p>
-<p>
-"中国经济是绝对不会硬着陆的"，徐绍史在一次记者会上表示，"所谓硬着陆的预言是一定要落空的，请大家放心，不存在这种可能。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%832016%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87/a-19095869" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国公布2016年经济增长目标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国人大会议在北京召开，总理李克强宣布，2016年中国经济增长目标为6.5%—7%。这是近20年来中国政府首次将经济增长目标设定为一个区间。 (05.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%BC%B9%E6%80%A7%E7%A9%BA%E9%97%B4%E6%9E%81%E5%A4%A7/a-19096166" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国经济的弹性空间极大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京理工大学经济学教授胡星斗向德国之声解读最新的中国政府工作报告，特别分析了中国今年的经济增长目标、就业形势、股市和房价走向。 (05.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E5%8F%AC%E5%BC%80%E5%9C%A8%E5%8D%B3-%E7%AB%8B%E6%B3%95%E8%BF%87%E7%A8%8B%E6%82%84%E6%82%84%E5%8F%98%E5%8C%96/a-19091584" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全国人大召开在即 立法过程悄悄变化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，全国人大又将在北京开幕。本次大会将会审议批准一系列更为严厉的法案，而立法效率则有了显著的提升。德国墨卡托中国研究中心(MERICS)的政治学者潘宇舟对本届人大进行了一番解读。
-(03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%BB%8F%E6%B5%8E%E8%AE%AE%E9%A2%98%E5%8F%97%E7%9E%A9%E7%9B%AE/a-19089268" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全国人大经济议题受瞩目</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国周六将在两会上和批准第十三个五年规划，以解决这个全球第二大经济体增速放缓的问题，中国领导层或将调降增长目标。专家认为，此次会议不会公布重大的新改革措施。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>2015年中国经济增长率为6.9%，尽管这是25年来的最低水平，但是北京强调，这一增长速度与世界经济大国相比仍然是相对较快的。</p>
-<p>
-上个月在上海召开的20国集团财长和央行行长会议上，这个世界第二大经济体的发展现状和北京能否应付目前所面临的困境成为会议讨论焦点。</p>
-<p>
-总理李克强表示，中国有信心应对国内外的复杂形势，继续推进改革。他在周六发布的政府工作报告中表示，为2016年的经济增长设定的目标是6.5%到7%之间。</p>
-<p>
-"总体看，中国经济运行在合理的区间"，国家发改委主任徐绍史说。他还指出，看中国的经济，"不能再用传统的、以往的视角看"。而应该从"新常态"这个视角来看待中国的经济。</p>
-<p>
-而这个所谓新常态所包含的三个核心内容，就是速度变化、结构优化和动力转换。"如果从这个角度看，我觉得中国2015年的经济表现是非常亮丽的"，徐绍史说。</p>
-<p>
-<b>产能过剩和国企改制</b></p>
-<p>
-这位国家发改委主任还表示，中国政府正在从钢铁、煤炭两个产业入手，来化解过剩产能。此外他还保证，中国绝对不会出现第二次下岗潮。经济的增长会创造更多就业岗位，抵消削减过剩产能所造成的影响。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19097349/18989579" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989579_404,00.jpg" alt="Ölfeld in China" title="中国计划对石油天然气产业进行混合所有制改革"></a>
-<p>中国计划对石油天然气产业进行混合所有制改革</p>
-</div>
-<p>中国还计划在石油、天然气和铁路领域进行几个混合所有制改制试点项目。这也是北京对于占据经济主导地位但往往效率低下的国有企业进行的最深入改革之一。</p>
-<p>
-去年9月，中国出台了对国有企业改革的指导方案，其中包括在国企引入所谓的混合所有制。</p>
-<p>
-据官方媒体新华社报道，中国拥有大约15万家国有企业，其总资产超过100万亿元人民币，雇佣工作人员超过3千万。</p>
-<p>
-徐绍史也指出，世界经济缓慢复苏，低俗增长，这一局面估计会持续一段时间，加上金融市场动荡，大宗商品价格下挫，地缘政治的风险也不容忽视。因此他认为，"世界经济环境当中不确定、不稳定的因素依然存在，它会通过各种不同途径影响到中国经济和社会的发展"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

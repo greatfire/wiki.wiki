@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160308_fooc_starbucks_italy" target="bbc-mirror">记者来鸿：星巴克能在咖啡王国走红吗？</a>
+</h2>
+<p>星巴克终于要去米兰开店了。一向自诩最正宗、“势利眼”的意大利人大概吃不下“伪咖啡”，但去试试美国范儿未尝不可吧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_taiwan_high-speed-rail_reax" target="bbc-mirror">中国欲建“京台高铁”：台湾官方称不可能</a>
 </h2>
 <p>中国的“十三五计划”中，再度把“京台高速铁路”纳入引发台湾各界讨论。台湾官方再度对此表示“不可能”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vd_mh3702anniversary" target="bbc-mirror">视频：马航MH370失踪两周年 谜团依旧</a>
 </h2>
 <p>马来西亚航班MH370客机在2014年3月8日失踪,客机载有239人，其中有154名中国人。在过去两年期间失踪者的亲人仍然在苦苦寻找答案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_film" target="bbc-mirror">观察：冯小刚的“影视蓝翔”和中国影视的挑战</a>
-</h2>
-<p>冯小刚筹备影视技工学校之际，中国影视行业面临什么问题？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
