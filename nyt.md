@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160308/c08naturalize/" target="nyt-mirror">为阻止特朗普，墨西哥移民争相入籍美国</a>
+</h2>
+<p>特朗普的竞选言论惹恼了大量在美生活的墨西哥移民，为参加投票以阻止特朗普获胜，许多人选择申请入籍，人数创新高。墨西哥裔是美国最大的移民群体，但多年来入籍率较低。                Theo Stroomer for The New York Times                丹佛的一个入籍工作坊在散发学习材料。这个工作坊帮助合法居民成为美国公民。                                    Theo Stroomer for The New York Times                    霍滕西亚·维勒加斯和丈夫米格尔·加菲罗、她的孩子，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/cc08kato/" target="nyt-mirror">日本百姓如何看待中国游客？</a>
 </h2>
 <p>来日本“爆买”的中国游客给日本经济注入推动力，也给当地人造成困扰。他们往往成群结队，大吵大嚷。日本如何能够协调中国游客跟日本百姓这两个“截然不同”的服务对象？                Chris Mcgrath/Getty Images                日本是中国游客最喜爱的目的地之一。去年2月，一群游客下了旅游大巴，等待进入一家免税商店。                                    Photo by Kato Yoshikazu                    日本著名药店松本清门口的上面用中文写着“热烈欢迎”。              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160306/t06ludlow/" target="nyt-mirror">纽约的这间人气餐厅，订不到座怎么办？</a>
 </h2>
 <p>下东区中心地带的人气餐厅Dirty French很难订座？那何不住在这家餐厅所在的勒德洛酒店呢？这间具有当代设计感的奢华酒店，凡是住店客人都享有进餐优先权。                Annie Schlechter                这家酒店的Dirty French餐厅很难预订（住店客人有优先预订权）。                房价从295美元起。曼哈顿市中心的时髦酒店一向享有盛誉，比如Mercer酒店、Sixty SoHo酒店和Crosby Street酒店。最新登场的是拥有175间客房的20层高的勒德洛酒店(Ludlow)。酒店老板艾拉·德吕基耶(Ira Druk...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160306/t06metbreuer/" target="nyt-mirror">开幕前，带你看看MET新分馆</a>
-</h2>
-<p>大都会艺术博物馆近期揭开“布劳耶分馆”面纱。该馆设在建筑大师马塞尔·布劳耶设计的大楼中。新馆保留原建筑精髓，使其成为大都会博物馆的野兽派据点，展出现当代艺术。                Todd Heisler/The New York Times                                                    Todd Heisler/The New York Times                    布劳耶大都会曾是惠特尼美国艺术博物馆的原址，将于3月18日开馆，作为大都会博物馆的现当代艺术展馆。                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
