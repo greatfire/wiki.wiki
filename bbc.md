@@ -21,7 +21,7 @@
 </h2>
 <p>前世界头号女子网球运动员莎拉波娃在美国洛杉矶举行的一次记者会上宣布，她没能通过澳大利亚网球公开赛的药物检查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160307_uk_airship_airlander" target="bbc-mirror">英国制造全球最大飞行器即将首次试飞</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160307_press_review_beijing_hongkong_showdown" target="bbc-mirror">英媒：北京与香港走向“更大的摊牌”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>马来西亚航班MH370客机在2014年3月8日失踪,客机载有239人，其中有154名中国人。在过去两年期间失踪者的亲人仍然在苦苦寻找答案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_china_film" target="bbc-mirror">观察：冯小刚的“影视蓝翔”和中国影视的挑战</a>
 </h2>
