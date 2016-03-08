@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinasea/" target="nyt-mirror">加速军事部署，中国向实际控制南海更近一步？</a>
+</h2>
+<p>中国的相关军事部署挑战了西太平洋二战以来的军力现状，意在建立远离本土的安全缓冲区。美国担忧若中国实现对南海的实际控制，可能导致地区军备竞赛。                Reuters                1月，中国人民解放军海军部队在永兴岛巡逻。                                    Pool photo by Ritchie B. Tongo                    中国在菲律宾巴拉望西部南海争议水域建立的人工岛屿。                                        Doug Mills/The New ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160308/tc08tb-eclipse/" target="nyt-mirror">在“时光倒流”中领略一场日全食（英文）</a>
 </h2>
 <p>周三，西太平洋将迎来日全食天象。日食将于当地时间3月9日发生，随后跨越日界线，在当地时间3月8日结束。中国南部可观测到日偏食。（中文网欢迎读者试译本文。）                NASA                3月9日的日食期间，月球将在太平洋留下部分阴影。                                    Beawiharta/Reuters                    印度尼西亚的一名高中生测试自己制作的保护眼镜，这是为周三观测日食所准备的。                                        NASA        ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160307/c07plane/" target="nyt-mirror">一个人独自搜寻MH370的旅程</a>
 </h2>
 <p>出于对失踪飞机命运的好奇，并被没有获得答案的家庭所触动，美国律师吉布森踏上了独自搜寻MH370下落的旅程。他在莫桑比克发现的疑似残骸，会带领我们接近真相吗？                Blaine Alan Gibson                布莱恩·艾伦·吉布森在莫桑比克的一处海岸所发现的飞机残骸。调查人员正在核实此残骸是否属于两年前失踪后坠毁的马来西亚航空公司MH370航班。                香港——马来西亚航空公司大约两年前消失的那架飞机的搜寻工作涉及到很多艘船只，它们扫描了印度洋海底数千平方英里的范围。但是几个月来最有希望的进展，来自一个人单枪匹马的搜寻工作。...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160307/t07cardsprimer/" target="nyt-mirror">看第四季《纸牌屋》之前，你需要记住的五件事</a>
-</h2>
-<p>《纸牌屋》第三季戛然而止，安德伍德总统在妻子克莱尔身后呼唤，她走出白宫，似乎也想走出两人的婚姻与政治联盟。在看第四季之前，可参考本文列出的一些关键人物的看点。                David Giesbrecht/Netflix                凯文·斯派西在《纸牌屋》中。                《纸牌屋》第三季仿佛是戛然而止，弗兰克·安德伍德总统(President Frank Underwood)在妻子克莱尔(Claire)身后呼唤，她走出白宫，似乎也想走出两人的婚姻与政治联盟。第四季于周五在Netflix上演，重新拾起了这个紧张的时刻，并且继续讲述安德伍德...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
