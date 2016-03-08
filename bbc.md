@@ -45,7 +45,7 @@
 </h2>
 <p>伊朗“革命卫队”发表声明说，试射显示了伊朗的威慑力，以及伊朗抵抗任何针对伊朗伊斯兰革命和国家主权威胁的能力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_us_china_sea_military" target="bbc-mirror">美空军司令: 将继续在南海争议岛礁巡航</a>
 </h2>
