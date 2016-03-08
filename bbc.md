@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_100w_calculator_vj_2016" target="bbc-mirror">网上互动：妇女节测试你到底有多平等？</a>
+</h2>
+<p>“三八妇女节”，又被称为“联合国妇女权益和国际和平日”，请用BBC的计算器查看你的国家在男女差距方面的情况，以及在大局面下你所处的位置。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160308_coc_taiwan_space" target="bbc-mirror">大家谈中国：台湾还有多少一厢情愿的闪躲空间？</a>
+</h2>
+<p>习近平在3月5日参加十二届全国人大四次会议上海代表团的审议时，特别花了相当时间提到两岸关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_taiwan_cuba" target="bbc-mirror">古巴乐团取消访台演唱台外交部表示遗憾</a>
 </h2>
 <p>古巴乐手欧玛拉与乐团“乐士浮生录”因台湾大选“政权转移”而被古巴官方禁止来台，台湾外交部表示“遗憾”。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国官方数据显示，中国国际贸易额2月与去年同期相比急剧下跌，下跌幅度超过了预期。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_sharapova_positive_ban" target="bbc-mirror">视频：网坛名将莎拉波娃自爆药检呈阳性</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>星巴克终于要去米兰开店了。一向自诩最正宗、“势利眼”的意大利人大概吃不下“伪咖啡”，但去试试美国范儿未尝不可吧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_taiwan_high-speed-rail_reax" target="bbc-mirror">中国欲建“京台高铁”：台湾官方称不可能</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_japan_philippines_submarine" target="bbc-mirror">日媒：日本潜艇将15年来首次访问菲律宾</a>
 </h2>
 <p>日本媒体引述防卫省消息来源说，日本海上自卫队潜艇将在今年4月访问菲律宾苏比克湾。这将是日本潜艇15年来将首访菲律宾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_uk_terror_threat" target="bbc-mirror">英警方：英国面临恐怖攻击严重威胁</a>
-</h2>
-<p>英国负责反恐事务最高级警官罗利发表谈话说，有证据显示，“伊斯兰国”极端组织正试图在全球发动更大规模恐怖攻击，其目标包括英国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_skorea_us_military_game" target="bbc-mirror">韩美展开联合军演 规模创历年之最</a>
-</h2>
-<p>韩国和美国展开“关键决断”和“鹞鹰”两场年度联合军事演习。 这是自2010年3月发生“天安舰”炮击事件以来规模最大的一次演习。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
