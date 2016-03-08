@@ -33,7 +33,7 @@
 </h2>
 <p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国五角大楼发言人戴维斯说，美军在星期六的空袭中击中了一个策划大规模攻击行动的训练营地。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_japan_philippines_submarine" target="bbc-mirror">日媒：日本潜艇将15年来首次访问菲律宾</a>
 </h2>
