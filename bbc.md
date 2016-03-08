@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160308_uk_eu_bank_carney" target="bbc-mirror">英央行行长：英国脱欧将伤及英国经济</a>
+</h2>
+<p>英国央行行长卡尼表示，英国可能退出欧盟将是影响英国金融稳定的最大国内风险，并有可能加大预先存在的金融稳定性风险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_iran_missiles" target="bbc-mirror">伊朗军演试射弹道导弹称展示&quot;威慑力&quot;</a>
 </h2>
 <p>伊朗“革命卫队”发表声明说，试射显示了伊朗的威慑力，以及伊朗抵抗任何针对伊朗伊斯兰革命和国家主权威胁的能力。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国空军驻夏威夷太平洋空军司令罗宾逊表示，中国在南海诸岛建设地对空导弹系统以及部署战机，将不会阻碍美空军在南海上空的飞行任务。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_driverless_car" target="bbc-mirror">视频：乘坐无人驾驶汽车是什么感觉？</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>世界知名网坛女将莎拉波娃在澳大利亚网球公开赛时自爆药检呈阳性。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_gch_fixing_world_lightoff" target="bbc-mirror">30秒短视频： 让世界更美好 ——熄灯篇</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160308_fooc_starbucks_italy" target="bbc-mirror">记者来鸿：星巴克能在咖啡王国走红吗？</a>
 </h2>
 <p>星巴克终于要去米兰开店了。一向自诩最正宗、“势利眼”的意大利人大概吃不下“伪咖啡”，但去试试美国范儿未尝不可吧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_taiwan_high-speed-rail_reax" target="bbc-mirror">中国欲建“京台高铁”：台湾官方称不可能</a>
-</h2>
-<p>中国的“十三五计划”中，再度把“京台高速铁路”纳入引发台湾各界讨论。台湾官方再度对此表示“不可能”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
