@@ -21,7 +21,7 @@
 </h2>
 <p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，就其目前调查发现，香港书商已有自我审查。他也称自行是民间力量。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_bei_ling_gui_min_hai_causewaybay" target="bbc-mirror">铜锣湾书店：桂敏海老友贝岭赴香港“调查真相”</a>
 </h2>
