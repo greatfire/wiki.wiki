@@ -27,7 +27,7 @@
 </h2>
 <p>泰国当局宣布撤销对香港“端传媒”摄影记者关学津的起诉，他因携带防弹背心和头盔去年8月在曼谷国际机场被捕，获准保释离境候审。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160308_press_review" target="bbc-mirror">英媒：中国民营企业加入习近平军队改革</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>作为俄罗斯女权朋克乐队“暴动小猫”的主要成员，26岁的托洛孔尼科娃以反对俄罗斯总统普京出名。然而最近，她嘴上不停念叨的人变成了美国民主党总统候选人伯尼·桑德斯（Bernie Sanders）。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_migrant_crisis_eu_turkey_summit_ends" target="bbc-mirror">欧盟与土耳其峰会结束　移民危机“磋商有进展”</a>
 </h2>
 <p>欧盟和土耳其结束了在布鲁塞尔举行的移民危机特别峰会，双方表示已就如何缓解移民危机的原则性意见达成共识，但推迟就有关方案作出最后决定的时间。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_nkorea_un_wangyi" target="bbc-mirror">中国外长王毅谈制裁朝鲜：局势剑拔弩张</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>我家旁边的比利时最大难民营“珍珠沙滩”已经入住将近700人，马上就要满员。我为此装了警报系统，还买了胡椒喷雾剂，但所有这些准备措施都没有用到。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_tennis_sharapova_drugs" target="bbc-mirror">网球明星莎拉波娃因药检未过关被禁赛</a>
 </h2>
