@@ -63,7 +63,7 @@
 </h2>
 <p>习近平在3月5日参加十二届全国人大四次会议上海代表团的审议时，特别花了相当时间提到两岸关系。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_taiwan_cuba" target="bbc-mirror">古巴乐团取消访台演唱台外交部表示遗憾</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，他接受BBC中文网专访时说：“我不是要去对抗中国政府，而是要呈现事实真相。”　</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160308_fooc_starbucks_italy" target="bbc-mirror">记者来鸿：星巴克能在咖啡王国走红吗？</a>
 </h2>
