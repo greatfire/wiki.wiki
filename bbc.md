@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_us_china_sea_military" target="bbc-mirror">美空军司令: 将继续在南海争议岛礁巡航</a>
+</h2>
+<p>美国空军驻夏威夷太平洋空军司令罗宾逊表示，中国在南海诸岛建设地对空导弹系统以及部署战机，将不会阻碍美空军在南海上空的飞行任务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_driverless_car" target="bbc-mirror">视频：乘坐无人驾驶汽车是什么感觉？</a>
 </h2>
 <p>瑞典汽车制造商沃尔沃明年将要招聘100名普通上班族，让他们体验坐无人驾驶汽车上下班的感受。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>联合国难民署表示，任何集体驱逐外国公民的协议都“不符合欧盟法律”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_caixin_censorship" target="bbc-mirror">“财新”发文揭露当局对新闻审查被删除</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_migrant_crisis_eu_turkey_summit_ends" target="bbc-mirror">欧盟与土耳其峰会结束　移民危机“磋商有进展”</a>
 </h2>
 <p>欧盟和土耳其结束了在布鲁塞尔举行的移民危机特别峰会，双方表示已就如何缓解移民危机的原则性意见达成共识，但推迟就有关方案作出最后决定的时间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_nkorea_un_wangyi" target="bbc-mirror">中国外长王毅谈制裁朝鲜：局势剑拔弩张</a>
-</h2>
-<p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
