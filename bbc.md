@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_driverless_car" target="bbc-mirror">视频：乘坐无人驾驶汽车是什么感觉？</a>
+</h2>
+<p>瑞典汽车制造商沃尔沃明年将要招聘100名普通上班族，让他们体验坐无人驾驶汽车上下班的感受。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_un_turkey_eu_migrants" target="bbc-mirror">联合国质疑欧盟与土耳其移民方案合法性</a>
 </h2>
 <p>联合国难民署表示，任何集体驱逐外国公民的协议都“不符合欧盟法律”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国最著名的记者胡舒立领导的新闻机构对审查制度以及遏制言论自由发出警示，其报道引用的熟悉情况的消息来源就是该媒体自己。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_100w_calculator_vj_2016" target="bbc-mirror">网上互动：妇女节测试你到底有多平等？</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>古巴乐手欧玛拉与乐团“乐士浮生录”因台湾大选“政权转移”而被古巴官方禁止来台，台湾外交部表示“遗憾”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_thailand_hk_reporter" target="bbc-mirror">泰国当局撤销起诉带防弹衣香港记者</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>让世界更美好之不同凡“想”------熄灯, 专家认为，每个星期或者每年应该熄灯一次，让我们有仰望天空的机会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 胜利在望还是危机四伏？</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>欧盟和土耳其结束了在布鲁塞尔举行的移民危机特别峰会，双方表示已就如何缓解移民危机的原则性意见达成共识，但推迟就有关方案作出最后决定的时间。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_nkorea_un_wangyi" target="bbc-mirror">中国外长王毅谈制裁朝鲜：局势剑拔弩张</a>
 </h2>
 <p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
-</h2>
-<p>我家旁边的比利时最大难民营“珍珠沙滩”已经入住将近700人，马上就要满员。我为此装了警报系统，还买了胡椒喷雾剂，但所有这些准备措施都没有用到。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
