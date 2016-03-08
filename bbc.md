@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_caixin_censorship" target="bbc-mirror">“财新”发文揭露当局对新闻审查被删除</a>
+</h2>
+<p>中国最著名的记者胡舒立领导的新闻机构对审查制度以及遏制言论自由发出警示，其报道引用的熟悉情况的消息来源就是该媒体自己。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_100w_calculator_vj_2016" target="bbc-mirror">网上互动：妇女节测试你到底有多平等？</a>
 </h2>
 <p>“三八妇女节”，又被称为“联合国妇女权益和国际和平日”，请用BBC的计算器查看你的国家在男女差距方面的情况，以及在大局面下你所处的位置。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国官方数据显示，中国国际贸易额2月与去年同期相比急剧下跌，下跌幅度超过了预期。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_sharapova_positive_ban" target="bbc-mirror">视频：网坛名将莎拉波娃自爆药检呈阳性</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>星巴克终于要去米兰开店了。一向自诩最正宗、“势利眼”的意大利人大概吃不下“伪咖啡”，但去试试美国范儿未尝不可吧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_taiwan_high-speed-rail_reax" target="bbc-mirror">中国欲建“京台高铁”：台湾官方称不可能</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
 </h2>
 <p>美国五角大楼发言人戴维斯说，美军在星期六的空袭中击中了一个策划大规模攻击行动的训练营地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_japan_philippines_submarine" target="bbc-mirror">日媒：日本潜艇将15年来首次访问菲律宾</a>
-</h2>
-<p>日本媒体引述防卫省消息来源说，日本海上自卫队潜艇将在今年4月访问菲律宾苏比克湾。这将是日本潜艇15年来将首访菲律宾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
