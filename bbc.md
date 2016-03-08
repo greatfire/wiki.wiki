@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_migrant_crisis_eu_turkey_summit_ends" target="bbc-mirror">欧盟与土耳其峰会结束　移民危机“磋商有进展”</a>
+</h2>
+<p>欧盟和土耳其结束了在布鲁塞尔举行的移民危机特别峰会，双方表示已就如何缓解移民危机的原则性意见达成共识，但推迟就有关方案作出最后决定的时间。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_nkorea_un_wangyi" target="bbc-mirror">中国外长王毅谈制裁朝鲜：局势剑拔弩张</a>
+</h2>
+<p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
 </h2>
 <p>我家旁边的比利时最大难民营“珍珠沙滩”已经入住将近700人，马上就要满员。我为此装了警报系统，还买了胡椒喷雾剂，但所有这些准备措施都没有用到。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>日本媒体引述防卫省消息来源说，日本海上自卫队潜艇将在今年4月访问菲律宾苏比克湾。这将是日本潜艇15年来将首访菲律宾。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_uk_terror_threat" target="bbc-mirror">英警方：英国面临恐怖攻击严重威胁</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_mh370_china_relatives_lawsuit" target="bbc-mirror">马航370两周年前夕 中国遇难家属提出诉讼</a>
 </h2>
 <p>代表起诉家属的律师说，家属们要求索赔的项目很多，但最重要的一点是“想知道事故的原因以及事故责任人”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160307_coc_overseas_policy" target="bbc-mirror">大家谈中国：中国侨务政策的“需求侧”反思</a>
-</h2>
-<p>近期，海内外华人学者和媒体正在热议中国的侨务政策，即便是本着“有则改之，无则加勉”的态度，我们也有必要认真审视相关意见和建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vid_intv_zong_qinghou_africa" target="bbc-mirror">宗庆后：中国企业应“抱团”进非洲</a>
-</h2>
-<p>参加中国两会的中国民营企业娃哈哈集团董事长宗庆后告诉BBC记者，包括娃哈哈在内，一批浙江制造企业已考察过安哥拉等非洲国家，对进一步的投资很有兴趣。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
