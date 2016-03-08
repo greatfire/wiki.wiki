@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160308/t08rugby/" target="nyt-mirror">英国顶尖私立学校尝试“去精英化”</a>
+</h2>
+<p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/c08korea/" target="nyt-mirror">要求返朝的脱北者向越南驻韩使馆申请庇护</a>
 </h2>
 <p>金莲姬是唯一一名公开表示想返回朝鲜的脱北者。她前往首尔的越南大使馆，要求对方以难民身份收留她，帮助她返回朝鲜。韩国政府坚称帮助该国公民逃往朝鲜是违法的。                Jean Chung for The New York Times                金莲姬在她工作的韩国永川工厂，摄于去年。为了重返朝鲜，她向越南大使馆提出了政治庇护请求。                                    Jean Chung for The New York Times                    金莲姬在位于韩国永川的宿舍中，因回忆起在朝鲜的家庭而...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160307/t07cardsprimer/" target="nyt-mirror">看第四季《纸牌屋》之前，你需要记住的五件事</a>
 </h2>
 <p>《纸牌屋》第三季戛然而止，安德伍德总统在妻子克莱尔身后呼唤，她走出白宫，似乎也想走出两人的婚姻与政治联盟。在看第四季之前，可参考本文列出的一些关键人物的看点。                David Giesbrecht/Netflix                凯文·斯派西在《纸牌屋》中。                《纸牌屋》第三季仿佛是戛然而止，弗兰克·安德伍德总统(President Frank Underwood)在妻子克莱尔(Claire)身后呼唤，她走出白宫，似乎也想走出两人的婚姻与政治联盟。第四季于周五在Netflix上演，重新拾起了这个紧张的时刻，并且继续讲述安德伍德...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160307/t07seats/" target="nyt-mirror">经济舱太挤？美议员力推飞机座位法案</a>
-</h2>
-<p>如今飞机座椅越变越小，旅客体型却愈来愈大。飞机拥挤度上升不仅降低旅行舒适度，同时增加安全隐患。日前，田纳西州众议员提案立法，要求对座位最小尺寸设限，引发关注。                Graham Roumieu                                                    Alex Brandon/Associated Press                    纽约参议院查克·舒默(Chuck Schumer)支持管制飞机座位尺寸。                    飞机上的椅子还能再小点儿么？2月初，田纳西州众议员史蒂夫·科恩(St...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
