@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_who_zika_warning" target="bbc-mirror">世卫组织建议孕妇不去兹卡病毒疫区旅行</a>
+</h2>
+<p>世卫总干事陈冯富珍说，兹卡病毒同新生儿脑部畸形之间的联系还没有被完全确认，但不需要等到获得确切证据之后才建议孕妇不要到疫区旅行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_tennis_drug_sharapova_sponsors" target="bbc-mirror">莎娃药检未过关 知名品牌纷纷暂停赞助</a>
 </h2>
 <p>在网球明星莎拉波娃承认自己没能通过澳网药物检查之后，作为其赞助商的耐克、豪雅和保时捷等世界知名品牌纷纷迅速和她拉开距离。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国官方数据显示，中国国际贸易额2月与去年同期相比急剧下跌，下跌幅度超过了预期。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_sharapova_positive_ban" target="bbc-mirror">视频：网坛名将莎拉波娃自爆药检呈阳性</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_beiling_hk_bookstore" target="bbc-mirror">视频：香港书商桂敏海老友贝岭赴港调查其“失踪”事件</a>
 </h2>
 <p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，就其目前调查发现，香港书商已有自我审查。他也称自行是民间力量。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_bei_ling_gui_min_hai_causewaybay" target="bbc-mirror">铜锣湾书店：桂敏海老友贝岭赴香港“调查真相”</a>
-</h2>
-<p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，他接受BBC中文网专访时说：“我不是要去对抗中国政府，而是要呈现事实真相。”　</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
