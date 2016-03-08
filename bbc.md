@@ -33,7 +33,7 @@
 </h2>
 <p>星巴克终于要去米兰开店了。一向自诩最正宗、“势利眼”的意大利人大概吃不下“伪咖啡”，但去试试美国范儿未尝不可吧。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_taiwan_high-speed-rail_reax" target="bbc-mirror">中国欲建“京台高铁”：台湾官方称不可能</a>
 </h2>
