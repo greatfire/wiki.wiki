@@ -45,7 +45,7 @@
 </h2>
 <p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，他接受BBC中文网专访时说：“我不是要去对抗中国政府，而是要呈现事实真相。”　</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160308_fooc_starbucks_italy" target="bbc-mirror">记者来鸿：星巴克能在咖啡王国走红吗？</a>
 </h2>
