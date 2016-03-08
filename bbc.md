@@ -57,7 +57,7 @@
 </h2>
 <p>韩国和美国展开“关键决断”和“鹞鹰”两场年度联合军事演习。 这是自2010年3月发生“天安舰”炮击事件以来规模最大的一次演习。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_china_railway" target="bbc-mirror">北京高铁直达台北　技术及政治是难题</a>
 </h2>
