@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I8z4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚：尽全力解开失联飞机谜团</a>
+</h2>
+<p>
+<p>
+（德国之声中文网） 马来西亚国会下议院议长班潘迪卡尔·阿明·穆利亚（Pandikar Amin）对失联客机MH370乘客和机组人员的家属表示慰问。他说："我们希望包括50名马来西亚人在内的239人的家属保持坚强。"</p>
+<p>
+马来西亚总理纳吉布（Najib Razak）表示，马来西亚不会放弃找到MH370遗骸的希望。他说："目前的搜索行动预计今年晚些时候完成，我们仍然相信能够在12万平方公里的调查区域里找到MH370。"</p>
+<p>
+纳吉布说，根据洋流漂移模式，去年在法属留尼汪岛（French Reunion Island)发现的飞机碎片是飞机在南印度洋坠毁的又一证据。他说，如果在现有搜索领域不能发现该机，马拉西亚、澳大利亚和中国将举行三方会谈，决定今后该怎么办。"我们承诺将尽全力为失踪者的亲属们解开这个谜团。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19100778/19097518" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097518_404,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 "></a>
+
+</div> 
+<p>
+从吉隆坡飞往北京的MH370客机上大部分乘客都是中国人。许多家庭迄今无法接受他们的亲人已经死去。一些乘客家属已经诉诸法律。上周，12名该航班乘客的家属周五正式起诉马航和马来西亚政府，其中包括一名俄罗斯和一名中国乘客的家人，其余家庭来自马来西亚。除了起诉马航之外，马来西亚政府以及事发当时马来西亚民用航空和海军的负责人也都成为被告。另一些家属已经接受了马航提出的赔偿方案，还有一些家庭仍在讨论下一步该怎么办。</p>
+<p>
+<strong>客机今后必须装配定位仪</strong></p>
+<p>
+为了避免再次出现MH370这样的客机失踪事件，联合国特别组织--国际民用航空组织ICAO将引入更为严格的规定，其中包括客机及后必须装配定位仪，以便在紧急情况下每分钟都能了解到飞机的位置。驾驶舱中的记录仪将可以录音25小时，以便记录下飞机个阶段的情况。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19100778/19088986" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19088986_404,00.jpg" alt="Mosambik Gefundenes Wrackteil Untersuchung in Australien Flug MH370" title="莫桑比克海边发现的疑似MH370机体碎片"></a>
+<p>莫桑比克海边发现的疑似MH370机体碎片</p>
+</div> 
+<p>
+国际民用航空组织的新规定将立即开始贯彻，最迟至2021年将完全得到贯彻。该组织理事会主席阿留（Olumuyiwa Benard Aliu）在加拿大蒙特利尔表示，执行这样的规定后，可以立刻在方圆6海里的范围内对失事地点定位，调查者可以更快得到飞行记录仪数据，更好地展开搜救行动。</p>
+<p>
+最近，一名美国人称在东南非洲的莫桑比克海边发现一块疑似MH370机体碎片。该物体已经被送往澳大利亚进行检验。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I8v5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其提出解决难民问题新建议：以人换人</a>
 </h2>
 <p>
@@ -795,94 +836,6 @@ MH370事件是有史以来最为离奇的民航客机失踪事故，到目前为
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I7sk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜制裁决议通过 菲律宾开始“动真格的”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）鉴于朝鲜不久前进行核爆试验并发射远程火箭。联合国安理会本周三（3月2日）一致通过了明显加强对朝鲜制裁力度的决议。</p>
-<p>
-制裁决议通过后，各方的第一反应已经显现。朝鲜官方朝中社周五报道称，朝鲜领导人金正恩下令要求军队做好随时使用核武器的准备，为应对敌人日益增强的威胁，朝鲜的军事立场要向"先发制人"的模式转变。</p>
-<p>
-<b>俄罗斯呼吁各方保持冷静</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19096542/19093184" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093184_404,00.jpg" alt="Nordkorea Diktator Kim Jong-un" title="金正恩要求军队要做好随时使用核武器的准备"></a>
-<p>金正恩要求军队要做好随时使用核武器的准备</p>
-</div>
-<p>对此，俄罗斯周五表示了"深切顾虑"，呼吁各方应该保持克制的态度。克里姆林宫的发言人佩斯科夫（Dmitry Peskov）表示："我们正在密切关注局势的发展，希望该地区内所有国家以及第三国在这个困难的形势下能保持克制和冷静的态度。"</p>
-<p>
-美国白宫则于周五当天表示，目前评估国际社会制裁措施会给朝鲜带来怎样的影响还为时尚早。白宫发言人内斯特（Josh Earnest）表示："我们的预期是这个（制裁措施）不会让事情一夜之间就发生变化。但是随着时间的推移，我们看到日益孤立的境地确实会迫使一些国家重新评估它们的策略。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%97%B6%E5%88%BB%E5%87%86%E5%A4%87%E5%8F%91%E5%B0%84%E6%A0%B8%E6%AD%A6%E5%99%A8/a-19093342" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称时刻准备发射核武器</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜官方通讯社称，该国领导人金正恩要求军队做好随时使用核武器的准备，转向“先发制人”，美国和韩国皆对此番言论作出回应。中国全国人大发言人也就联合国的最新制裁表态。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%85%B6%E5%AE%83%E5%9B%BD%E5%AE%B6%E5%8F%AA%E8%83%BD%E6%8E%A5%E5%8F%97%E6%9C%9D%E9%B2%9C%E5%AE%83%E5%B0%B1%E6%98%AF%E8%BF%99%E4%B8%AA%E6%A0%B7%E5%AD%90/a-19091626" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："其它国家只能接受朝鲜它就是这个样子"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于对联合国刚刚做出的最新制裁决议的回应，朝鲜方面发射了数枚短程导弹。维也纳大学朝鲜问题专家弗兰克分析认为，朝鲜认为自己作为主权国家的权利受到了限制。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E9%80%9A%E8%BF%87%E5%88%B6%E8%A3%81%E9%9A%94%E6%97%A5-%E6%9C%9D%E9%B2%9C%E5%8F%91%E5%B0%84%E7%9F%AD%E7%A8%8B%E5%AF%BC%E5%BC%B9/a-19088772" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国通过制裁隔日 朝鲜发射短程导弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在联合国通过加强对朝鲜制裁力度的制裁决议的数小时后，朝鲜周四向东海发射了数枚短程导弹。此举被视为是对联合国制裁决议的抗议。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E9%80%9A%E8%BF%87%E5%8A%A0%E5%BC%BA%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E5%86%B3%E8%AE%AE/a-19088169" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会通过加强制裁朝鲜决议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联合国安理会以一致通过了加强对朝鲜制裁力度的决议。美国和韩国方面对此表示欢迎。中国也承诺“切实恪守决议”。但也有专家对制裁措施的实际效果表示怀疑。 (02.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> <b>菲律宾首当其冲</b></p>
-<p>
-本周六，菲律宾已经成为首个正式执行联合国安理会制裁朝鲜决议的国家。据美联社报道，菲律宾当局当天扣押了一艘停靠在马尼拉西北部港口的一艘货运船只。这艘名为"Jin Teng"的货船上挂有朝鲜国旗，总重大约为7000吨。菲律宾总统府发布消息称，将把船上的21名船员驱逐出境至朝鲜。</p>
-<p>
-菲律宾官方表示，将委派联合国的专家搜查这艘货船。除此以外，没有其它朝鲜船只停靠在菲律宾的港口。菲律宾的外交部助理秘书长多明戈（Gary Domingo）向美联社表示，这艘自重4355吨的货船是朝鲜拥有的31艘货运船只之一，这些船只目前已被列入"冻结财产"的名单。</p>
-<p>
-<b>朝鲜的船？ 山东的船？</b></p>
-<p>
-然而，菲律宾海防部队地区指挥官则声称，Jin Teng号货船的书面手续显示这是一艘挂有塞拉利昂国旗的货船。船东是一家在英属维尔京群岛注册成立的公司，公司的实际控制方来自中国山东省。该指挥部管表示："从书面材料来看，这不是一艘朝鲜的船只。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19096542/19088010" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088010_401,00.jpg" alt="UN Sicherheitsrat Nordkorea New York USA " title="2016年3月2日，联合国安理会一致通过了加强制裁朝鲜力度的最新决议"></a>
-<p>2016年3月2日，联合国安理会一致通过了加强制裁朝鲜力度的最新决议</p>
-</div> <p>
-联合国安理会最新通过的制裁措施包括责令各国检查所有来往于朝鲜的货物运输。禁止任何成员国向朝鲜提供飞行燃料；禁止朝鲜输出煤、铁、金、钛及稀土；禁止向朝鲜出口包括名表在内的奢侈品和运动用品；全面禁止该国常规武器交易以及对朝鲜实施严格的金融制裁。另外，联合国还决定冻结16名朝鲜人以及朝鲜企业的帐号，并禁止相关人员进入他国。另外，欧盟于本周五表示将在联合国安理会制裁朝鲜决议的基础上，扩大对朝鲜的制裁力度。增加对16名个人以及12家公司执行制裁措施。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 3天前</small>

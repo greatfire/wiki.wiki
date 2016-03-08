@@ -63,7 +63,7 @@
 </h2>
 <p>日本媒体引述防卫省消息来源说，日本海上自卫队潜艇将在今年4月访问菲律宾苏比克湾。这将是日本潜艇15年来将首访菲律宾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_uk_terror_threat" target="bbc-mirror">英警方：英国面临恐怖攻击严重威胁</a>
 </h2>
