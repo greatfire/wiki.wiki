@@ -21,7 +21,7 @@
 </h2>
 <p>中国最著名的记者胡舒立领导的新闻机构对审查制度以及遏制言论自由发出警示，其报道引用的熟悉情况的消息来源就是该媒体自己。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_100w_calculator_vj_2016" target="bbc-mirror">网上互动：妇女节测试你到底有多平等？</a>
 </h2>
@@ -71,6 +71,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 宜将剩勇还是危机四伏？</a>
+</h2>
+<p>张炜：习近平反腐是给中国老百姓的最后一线希望，但这个希望最终会破灭，继而对这个制度带来摧毁性打击。 韩德强：中国的国情需要好皇帝，习近平恰巧是明君。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_beiling_hk_bookstore" target="bbc-mirror">视频：香港书商桂敏海老友贝岭赴港调查其“失踪”事件</a>
 </h2>
 <p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，就其目前调查发现，香港书商已有自我审查。他也称自行是民间力量。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国的“十三五计划”中，再度把“京台高速铁路”纳入引发台湾各界讨论。台湾官方再度对此表示“不可能”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_pussy_riot_nadezhda_tolokonnikova" target="bbc-mirror">“暴动小猫”支持桑德斯：希拉里不是女权主义者</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160307_uk_airship_airlander" target="bbc-mirror">英国制造全球最大飞行器即将首次试飞</a>
 </h2>
 <p>全球最大飞行器即将在英国首次试飞。跟一般飞机不同，它不需要跑道，也不局限于在陆地降落，可在水面、冰、沙漠等平面都可以着陆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
-</h2>
-<p>美国五角大楼发言人戴维斯说，美军在星期六的空袭中击中了一个策划大规模攻击行动的训练营地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
