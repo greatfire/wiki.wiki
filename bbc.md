@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_tennis_drug_sharapova_sponsors" target="bbc-mirror">莎娃药检未过关 知名品牌纷纷暂停赞助</a>
+</h2>
+<p>在网球明星莎拉波娃承认自己没能通过澳网药物检查之后，作为其赞助商的耐克、豪雅和保时捷等世界知名品牌纷纷迅速和她拉开距离。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_iran_missiles" target="bbc-mirror">伊朗军演试射弹道导弹称展示&quot;威慑力&quot;</a>
 </h2>
 <p>伊朗“革命卫队”发表声明说，试射显示了伊朗的威慑力，以及伊朗抵抗任何针对伊朗伊斯兰革命和国家主权威胁的能力。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_taiwan_high-speed-rail_reax" target="bbc-mirror">中国欲建“京台高铁”：台湾官方称不可能</a>
 </h2>
 <p>中国的“十三五计划”中，再度把“京台高速铁路”纳入引发台湾各界讨论。台湾官方再度对此表示“不可能”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_pussy_riot_nadezhda_tolokonnikova" target="bbc-mirror">“暴动小猫”支持桑德斯：希拉里不是女权主义者</a>
-</h2>
-<p>作为俄罗斯女权朋克乐队“暴动小猫”的主要成员，26岁的托洛孔尼科娃以反对俄罗斯总统普京出名。然而最近，她嘴上不停念叨的人变成了美国民主党总统候选人伯尼·桑德斯（Bernie Sanders）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
