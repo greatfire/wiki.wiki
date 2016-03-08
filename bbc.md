@@ -63,7 +63,7 @@
 </h2>
 <p>世界知名网坛女将莎拉波娃在澳大利亚网球公开赛时自爆药检呈阳性。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_gch_fixing_world_lightoff" target="bbc-mirror">30秒短视频： 让世界更美好 ——熄灯篇</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
 </h2>
