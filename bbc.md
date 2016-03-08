@@ -39,7 +39,7 @@
 </h2>
 <p>伊朗“革命卫队”发表声明说，试射显示了伊朗的威慑力，以及伊朗抵抗任何针对伊朗伊斯兰革命和国家主权威胁的能力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_us_china_sea_military" target="bbc-mirror">美空军司令: 将继续在南海争议岛礁巡航</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>张炜：习近平反腐是给中国老百姓的最后一线希望，但这个希望最终会破灭，继而对这个制度带来摧毁性打击。  韩德强：中国的国情需要好皇帝，习近平恰巧是明君。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 宜将剩勇还是危机四伏？</a>
 </h2>
 <p>张炜：习近平反腐是给中国老百姓的最后一线希望，但这个希望最终会破灭，继而对这个制度带来摧毁性打击。 韩德强：中国的国情需要好皇帝，习近平恰巧是明君。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_beiling_hk_bookstore" target="bbc-mirror">视频：香港书商桂敏海老友贝岭赴港调查其“失踪”事件</a>
 </h2>
