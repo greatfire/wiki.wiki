@@ -63,7 +63,7 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8th?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国女领导撑不起半边天？</a>
 </h2>
@@ -99,7 +99,7 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8z4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚：尽全力解开失联飞机谜团</a>
 </h2>
