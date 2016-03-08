@@ -45,7 +45,7 @@
 </h2>
 <p>美国空军驻夏威夷太平洋空军司令罗宾逊表示，中国在南海诸岛建设地对空导弹系统以及部署战机，将不会阻碍美空军在南海上空的飞行任务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_driverless_car" target="bbc-mirror">视频：乘坐无人驾驶汽车是什么感觉？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>世界知名网坛女将莎拉波娃在澳大利亚网球公开赛时自爆药检呈阳性。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_gch_fixing_world_lightoff" target="bbc-mirror">30秒短视频： 让世界更美好 ——熄灯篇</a>
 </h2>
