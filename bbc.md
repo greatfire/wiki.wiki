@@ -21,7 +21,7 @@
 </h2>
 <p>作为俄罗斯女权朋克乐队“暴动小猫”的主要成员，26岁的托洛孔尼科娃以反对俄罗斯总统普京出名。然而最近，她嘴上不停念叨的人变成了美国民主党总统候选人伯尼·桑德斯（Bernie Sanders）。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_migrant_crisis_eu_turkey_summit_ends" target="bbc-mirror">欧盟与土耳其峰会结束　移民危机“磋商有进展”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>全球最大飞行器即将在英国首次试飞。跟一般飞机不同，它不需要跑道，也不局限于在陆地降落，可在水面、冰、沙漠等平面都可以着陆。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
 </h2>
