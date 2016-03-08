@@ -81,7 +81,7 @@
 </h2>
 <p>习近平在3月5日参加十二届全国人大四次会议上海代表团的审议时，特别花了相当时间提到两岸关系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_taiwan_cuba" target="bbc-mirror">古巴乐团取消访台演唱台外交部表示遗憾</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>《金融时报》认为，向民营企业开放军工系统，是中国节省开支和部队现代化改革的一部分。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_china_export" target="bbc-mirror">中国2月出口大跌 创7年来最大降幅</a>
 </h2>
