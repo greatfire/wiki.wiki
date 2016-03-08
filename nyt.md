@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160308/t08tomlinson/" target="nyt-mirror">电子邮件之父汤姆林森逝世，他让邮件里有了@</a>
+</h2>
+<p>1971年，雷蒙德·汤姆林森发明了电子邮件，也把很少用到的价格符号@变成了互联网时代的永恒存在，改变了人类的交流方式。@被认为“足以定义计算机时代”。                    Raytheon BBN Technologies, via Associated Press                    “我常被问及当时是否明白自己在做什么？我会回答，是的，我很清楚自己在做什么。但我完全不知道它最终会带来什么影响，”雷蒙德·汤姆林森说到自己的想法。                    周六，雷蒙德·汤姆林森(Raymond Tomlinson)在自己位于马萨诸塞州林肯市的家...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160308/c08zte/" target="nyt-mirror">美商务部拟对中兴实施技术出口限制</a>
 </h2>
 <p>美方称中兴违反美国的出口法规，向伊朗销售管控物品。此举可能是为了向中国施压，促使其配合旨在遏制核武器扩散的贸易禁令，而并非刺激本就紧张的中美技术贸易关系。                Lluis Gene/Agence France-Presse — Getty Images                上月，中国智能手机品牌中兴在西班牙巴塞罗那举行的世界移动大会上进行产品展示。                香港——中兴通讯(ZTE)是中国为数不多的几个真正国际化的电子企业之一。但美国公司现在将需要获得特别的许可，才能向它销售产品。美国商务部在周一发表声明称，该部发现这家生产智能手机的公...</p>
@@ -110,19 +116,19 @@
 </h2>
 <p>《纸牌屋》第三季戛然而止，安德伍德总统在妻子克莱尔身后呼唤，她走出白宫，似乎也想走出两人的婚姻与政治联盟。在看第四季之前，可参考本文列出的一些关键人物的看点。                David Giesbrecht/Netflix                凯文·斯派西在《纸牌屋》中。                《纸牌屋》第三季仿佛是戛然而止，弗兰克·安德伍德总统(President Frank Underwood)在妻子克莱尔(Claire)身后呼唤，她走出白宫，似乎也想走出两人的婚姻与政治联盟。第四季于周五在Netflix上演，重新拾起了这个紧张的时刻，并且继续讲述安德伍德...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160307/t07seats/" target="nyt-mirror">经济舱太挤？美议员力推飞机座位法案</a>
 </h2>
 <p>如今飞机座椅越变越小，旅客体型却愈来愈大。飞机拥挤度上升不仅降低旅行舒适度，同时增加安全隐患。日前，田纳西州众议员提案立法，要求对座位最小尺寸设限，引发关注。                Graham Roumieu                                                    Alex Brandon/Associated Press                    纽约参议院查克·舒默(Chuck Schumer)支持管制飞机座位尺寸。                    飞机上的椅子还能再小点儿么？2月初，田纳西州众议员史蒂夫·科恩(St...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160307/t07flibanserin/" target="nyt-mirror">女用伟哥平均每月增加满意性行为半次？</a>
 </h2>
 <p>在女权主义者的大力敦促下，女用伟哥获得了FDA的批准。但研究人员发现，它的作用微乎其微，不足以抵消嗜睡、头晕、疲劳和恶心等副作用。而且，饮酒还会加大某些副作用。                Allen G. Breed/Associated Press                新型女用助兴药Addyi，有时也被称为“女用伟哥”。                周一（2月29日），研究人员报道：妇女们在服用一种新型女用助兴药（有时也称为“女用伟哥”）后，一个月里满意的性行为次数平均可以增加半次。该药物名叫氟班色林(flibanserin)，去年获得了美国食品和药品监督管理局(Food a...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160307/c07gray/" target="nyt-mirror">如果老板出钱，你愿意减肥吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160307/c07kenya/" target="nyt-mirror">为与李宁竞争，耐克涉嫌贿赂肯尼亚田联</a>
 </h2>
 <p>当肯尼亚田联打算结束与耐克的赞助合同，转而选择中国品牌李宁时，耐克发起了各种攻势，最终用巨额“承诺奖金”保住了自己的地位。内幕曝光后，耐克成了丑闻的主角。                Simon Maina/Agence France-Presse — Getty Images                今年1月，肯尼亚跑步选手在内罗毕北部的东非大裂谷训练。                                    Simon Maina/Agence France-Presse — Getty Images                    去年11月，肯尼亚运动员在内...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160307/c07db-law/" target="nyt-mirror">法学院毕业生当不上律师，学校该负责吗</a>
-</h2>
-<p>一位年轻律师自2008年从托马斯·杰斐逊法学院毕业以来，尚未找到带薪的全职律师工作。她起诉学校夸大就业数据，诱骗学生入学。这是首起获得审理的此类案件。                Coley Brown for The New York Times                安娜·阿拉布尔达起诉托马斯·杰斐逊法学院的案件即将开审，她在大约十年前就读于该学院。                近十年前，加利福尼亚州怀有一腔抱负的年轻律师安娜·阿拉布尔达(Anna Alaburda)以在班上名列前茅的成绩毕业，并通过了州律师资格考试，开始要利用自己花了大约15万美元换来的法律学位。但周一，在圣...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
