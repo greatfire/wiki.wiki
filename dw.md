@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I9DL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">吉利又要出手了</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）中国汽车制造商吉利集团总裁安聪慧本周二（3月8日）在瑞典哥德堡（Göteborg)向瑞典《今日工业》报表示，该集团将在东欧生产并销售。哥德堡可能成为吉利的欧洲中心所在地，但安聪慧表示，决定尚未作出，欧洲中心也可能建在其它国家。这位吉利总裁兼CEO还表示，"在欧洲生产是我们战略的一部分"，但生产何时开始尚未决定。</p>
+<p>
+吉利集团2010年完成对沃尔沃轿车公司的全部股权收购。2012年，吉利还收购了著名的黑色出租车生产商伦敦出租车公司。吉利在中国生产的车型已销往俄罗斯、白俄罗斯、乌克兰、阿塞拜疆和土耳其。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,5054584_4,00.jpg" alt="Logo Geely und Volvo" title="吉利集团2010年完成对沃尔沃轿车公司的收购"><p>吉利集团2010年完成对沃尔沃轿车公司的收购</p>
+</div> <p>
+吉利在中国汽车生产行业中排名第10，占有2.3%的市场份额。去年，该企业在中国销售汽车51万辆，它旗下的沃尔沃在中国销售汽车50.3万辆。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I95T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧-土峰会何善可陈？</a>
 </h2>
 <p>
@@ -52,7 +73,7 @@
 <em>“德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。”</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I94r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">违反美国制裁伊朗禁令  中兴被制裁</a>
 </h2>
@@ -291,7 +312,7 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8th?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国女领导撑不起半边天？</a>
 </h2>
@@ -743,48 +764,6 @@ rechts
 中国财政部副部长朱光耀曾驳斥说，"这是没有远见的，实践会证明它（穆迪的报告）是错误的。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I8L4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜威胁打一场"正义战争"</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）朝鲜当局进一步抬高战争声调。拥有最高决定权的该国国防委员会发表声明，谴责美国悍然进行核战演习，为进攻朝鲜做准备。声明称，朝鲜将对其敌人发动核打击。</p>
-<p>
-<b>"烧成灰烬"</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098298/19093181" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093181_404,00.jpg" alt="Nordkorea Diktator Kim Jong-un"></a>
-
-</div>
-<p>声明称，除韩国外，美国本土也将成为朝方的打击目标。朝鲜国防委员会的声明指出，一摁摁钮，"挑衅者的全部基地就都会变成一片火海、烧成灰烬"。声明称，"只要出现敌方哪怕是最小的军事行动迹象，朝鲜军队和人民就不会错过机会，通过一场正义的神圣战争实现朝鲜民族重新统一的最大夙愿"。</p>
-<p>
-<b>"不是挑衅"</b></p>
-<p>
-不顾平壤的威胁，美国和韩国武装力量按原定时间表启动了本年度春季联合军演。其主要部分为为期2个月的取名为"鹞鹰（Foal Eagle）"的实兵演习和为期12天的指挥部推盘演习"关键决心（Key Resolve）"。</p>
-<p>
-据韩国媒体报道，参加本年度联合演习的美军数量约为1.7万；韩军数量约达30万，规模超过历年。</p>
-<p>
-美韩每年举行延续数周的联合军演。朝鲜当局惯常谴责它为挑衅。总部位于韩国的美韩军队联合司令部驳回朝方的谴责，明确表示，美韩联合军演旨在为防御敌方的进攻作准备，无"挑衅性质"。美韩联合司令部在一份声明中同时强调，事先已就演习的启动日期通报了朝方。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098298/19093184" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093184_404,00.jpg" alt="Nordkorea Diktator Kim Jong-un"></a>
-
-</div> 
-<p>
-3年前，朝鲜当局就曾威胁对美国实施核打击。不过，西方军事专家怀疑朝鲜是否拥有核打击能力。五角大楼一名代表新近指出，平壤迄今未能证明，已能将核弹头装载在洲际导弹上；此外，美国武装力量有能力在必要情况下"以反击手段消除攻击"。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
