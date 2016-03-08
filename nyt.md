@@ -122,7 +122,7 @@
 </h2>
 <p>维权组织称，多吉次仁自焚时高呼“解放西藏”，送医三天后不治身亡。他也是上周第二名为抗议中国统治西藏而自焚的藏人。2009年以来，已有140多名藏人在藏区自焚。                    Free Tibet, via Agence France-Presse — Getty Images                    多吉次仁（Dorjee Tsering，又作多杰次仁）。                    新德里——一所医院的管理者上周五表示，一名在印度生活的16岁藏族学生为抗议中国统治西藏而自焚，三天之后伤重不治。总部设在伦敦的一个维权组织表示，这名学生叫多吉次仁（...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/c07encrypt/" target="nyt-mirror">隐私与安全怎样平衡，白宫内部有分歧</a>
 </h2>
