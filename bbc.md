@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_taiwan_cuba" target="bbc-mirror">古巴乐团取消访台演唱台外交部表示遗憾</a>
+</h2>
+<p>古巴乐手欧玛拉与乐团“乐士浮生录”因台湾大选“政权转移”而被古巴官方禁止来台，台湾外交部表示“遗憾”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160308_press_review" target="bbc-mirror">英媒：中国民营企业加入习近平军队改革</a>
 </h2>
 <p>《金融时报》认为，向民营企业开放军工系统，是中国节省开支和部队现代化改革的一部分。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_china_railway" target="bbc-mirror">北京高铁直达台北　技术及政治是难题</a>
 </h2>
 <p>中国新公布的“十三五计划”中，预计要建设北京至香港及台北的高速铁路通道，掀起两岸三地热议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_south_china_sea_hainan" target="bbc-mirror">中国海南官员：南海是海南渔民的“祖宗海”</a>
-</h2>
-<p>媒体在人大海南团开放日活动上问道中国在西沙群岛七连屿填海活动时，一名当地官员指出码头建筑和针对侵蚀和其它自然灾害的基础设施改善与创新。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
