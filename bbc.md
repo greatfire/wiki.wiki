@@ -87,7 +87,7 @@
 </h2>
 <p>泰国当局宣布撤销对香港“端传媒”摄影记者关学津的起诉，他因携带防弹背心和头盔去年8月在曼谷国际机场被捕，获准保释离境候审。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160308_press_review" target="bbc-mirror">英媒：中国民营企业加入习近平军队改革</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>让世界更美好之不同凡“想”------熄灯, 专家认为，每个星期或者每年应该熄灯一次，让我们有仰望天空的机会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 胜利在望还是危机四伏？</a>
 </h2>
