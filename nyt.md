@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160308/tc08tb-eclipse/" target="nyt-mirror">在“时光倒流”中领略一场日全食（英文）</a>
+</h2>
+<p>周三，西太平洋将迎来日全食天象。日食将于当地时间3月9日发生，随后跨越日界线，在当地时间3月8日结束。中国南部可观测到日偏食。（中文网欢迎读者试译本文。）                NASA                3月9日的日食期间，月球将在太平洋留下部分阴影。                                    Beawiharta/Reuters                    印度尼西亚的一名高中生测试自己制作的保护眼镜，这是为周三观测日食所准备的。                                        NASA        ...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/cc08kato/" target="nyt-mirror">日本百姓如何看待中国游客？</a>
 </h2>
 <p>来日本“爆买”的中国游客给日本经济注入推动力，也给当地人造成困扰。他们往往成群结队，大吵大嚷。日本如何能够协调中国游客跟日本百姓这两个“截然不同”的服务对象？                Chris Mcgrath/Getty Images                日本是中国游客最喜爱的目的地之一。去年2月，一群游客下了旅游大巴，等待进入一家免税商店。                                    Photo by Kato Yoshikazu                    日本著名药店松本清门口的上面用中文写着“热烈欢迎”。              ...</p>
@@ -38,7 +44,7 @@
 </h2>
 <p>中国政府控制资本外流的措施逐渐生效，2月外汇储备下降286亿美元，好于预期。考虑到美元走弱及中国的贸易顺差，2月流出中国的资本约为900亿美元。                Andy Wong/Associated Press                周一，中国财政部长楼继伟（左）和部长助理许宏才出席新闻发布会。                香港——几乎没有几个经济数据像中国外汇储备那样，最近这么快地在国际金融市场上从默默无闻变为关注的核心，中国的外汇储备被广泛视为中国在避免本国货币的可能贬值上能坚持多久的最佳晴雨表。这些日子里，外汇储备的月度变化主要反映了中国公司和家庭由于担心国内...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160307/t07reagan/" target="nyt-mirror">美国前第一夫人南希·里根逝世，享年94岁</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160306/c06chinaviews/" target="nyt-mirror">意识形态紧绷，两会代表委员噤若寒蝉</a>
 </h2>
 <p>中国政府近期高调压制言论自由，任志强微博被删事件更让两会代表委员陷入迷茫不安，甚至不敢发言。有担忧认为，意识形态紧绷下的媒体控制可能扼杀政策讨论和思想交流。                Greg Baker/Agence France-Presse — Getty Images                周四，中国国家主席习近平参加中国人民政治协商会议开幕会，出现在人民大会堂的大屏幕上。                                    Wang Zhao/Agence France-Presse — Getty Images                    周...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160306/c06chinaviews/" target="nyt-mirror">意识形态紧绷，两会代表噤若寒蝉</a>
-</h2>
-<p>中国政府近期高调压制言论自由，任志强微博被删事件更让两会代表陷入迷茫与不安，甚至不敢发言。有代表担忧，意识形态紧绷下的媒体控制可能扼杀政策讨论和思想交流。                Greg Baker/Agence France-Presse — Getty Images                周四，中国国家主席习近平参加中国人民政治协商会议开幕会，出现在人民大会堂的大屏幕上。                北京——对于世界各地的很多人来说，中国政治可能有些捉摸不透，甚至暗藏危险。在中国人看来也没多少不同。随着“两会”——中国人民政治协商会议和全国人民代表大会——在北京召开，金融...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
