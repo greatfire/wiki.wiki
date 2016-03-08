@@ -57,7 +57,7 @@
 </h2>
 <p>中国新公布的“十三五计划”中，预计要建设北京至香港及台北的高速铁路通道，掀起两岸三地热议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_south_china_sea_hainan" target="bbc-mirror">中国海南官员：南海是海南渔民的“祖宗海”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160307_press_review_beijing_hongkong_showdown" target="bbc-mirror">英媒：北京与香港走向“更大的摊牌”</a>
 </h2>
