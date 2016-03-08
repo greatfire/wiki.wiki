@@ -63,7 +63,7 @@
 </h2>
 <p>中国最著名的记者胡舒立领导的新闻机构对审查制度以及遏制言论自由发出警示，其报道引用的熟悉情况的消息来源就是该媒体自己。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_100w_calculator_vj_2016" target="bbc-mirror">网上互动：妇女节测试你到底有多平等？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>古巴乐手欧玛拉与乐团“乐士浮生录”因台湾大选“政权转移”而被古巴官方禁止来台，台湾外交部表示“遗憾”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_thailand_hk_reporter" target="bbc-mirror">泰国当局撤销起诉带防弹衣香港记者</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>让世界更美好之不同凡“想”------熄灯, 专家认为，每个星期或者每年应该熄灯一次，让我们有仰望天空的机会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 胜利在望还是危机四伏？</a>
 </h2>
