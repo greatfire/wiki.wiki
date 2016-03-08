@@ -39,7 +39,7 @@
 </h2>
 <p>中国的“十三五计划”中，再度把“京台高速铁路”纳入引发台湾各界讨论。台湾官方再度对此表示“不可能”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_pussy_riot_nadezhda_tolokonnikova" target="bbc-mirror">“暴动小猫”支持桑德斯：希拉里不是女权主义者</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国外长王毅在“两会”期间于周二（3月8日）召开记者会。王毅将目前的朝鲜半岛局势描述为“剑拔弩张，火药味浓”。他同时称，中国不会坐视半岛局势遭到破坏，不会坐视中国利益受到损害。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
 </h2>
