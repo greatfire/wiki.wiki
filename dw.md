@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I9Ol?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国影响世界和污染吓跑外国人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国海关总署周二（3月8日）发布的中国进出口数据，今年2月份，中国出口8，218亿元，下降20.6%，为7年来最大跌幅。《南德意志报》网络版）当天就此发表署名文章"中国的衰弱对世界意味着什么（Was Chinas Schwäche für die Welt bedeutet）"。</p>
+<p>
+文章在开头写道："中国领导人尤其想展现强势，经济强势。中国经济'绝对不会硬着陆'，中国国家发改委主任如是说。总理李克强也在最新的人大会议上表现淡定：中国经济'潜力巨大、增长空间充足'。</p>
+<p>
+北京政府不仅想展现其经济强势，而且想安抚自己的人民和全世界的观察人士。战略转型已公布于众。（按照最新战略，）中国将不再是世界工厂，而是将通过创新企业和强大的服务行业增长。"</p>
+<p>
+<b>丢饭碗的不止是中国人</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19102371/19028329" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19028329_404,00.jpg" alt="China Schuhfabrik Fabrik Herstellung Schuhe " title="中国将不再是世界工厂"></a>
+<p>中国将不再是世界工厂</p>
+</div>
+<p>《南德意志报》的作者继续分析："许多国家现在都担心，中国经济持续疲软，拖累世界经济。该国的经济增长确实已大幅放缓。中国政府虽然设定了至少增长6.5%的最新目标，但毕竟中国离两位数的增长拉开了距离。</p>
+<p>
+面对新的对手，中国蒙受出口下降的损失。员工工资随着多年来的经济猛增而节节攀升，同时却也削弱了中国的生产成本优势。另外，该国正力图解决钢铁、水泥、煤炭等重要工业领域的债务累累和产能过剩问题。不久前，政府刚宣布裁减180 万名从事钢铁、煤矿业的工人。"</p>
+<p>
+文章在最后指出："中国的衰弱对德国这样的国家也不无后果。多年来，工业企业和中型公司从对德国制造机器的大量需求中获利。15年内，德国对中国的出口增加了四倍。如果中国的进口继续下跌，对于许多德国企业而言日子可能就不好过了。甚至在远离中国的德国施瓦本地区，可能也有员工将面临下岗的危险。"</p>
+<p>
+<b>脏空气令人望而却步</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19102371/19093596" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093596_404,00.jpg" alt="China Peking Journalisten tragen Masken" title="空气污染让外国经理们对中国望而却步"></a>
+<p>空气污染让外国经理们对中国望而却步</p>
+</div>
+<p>中国的经济影响到员工就业问题，中国的环境也是外国人来华任职的重要考虑因素。《法兰克福汇报》网络版周一发表署名文章"调我去中国？不，谢了!（Versetzung nach China? Nein, danke!）"。</p>
+<p>
+文章指出："严重的空气污染对于世界第二大经济体而言早已成为中国城市作为公司所在地的一大劣势。冬天，燃煤发电站'火力全开'，向空气中释放大量肮脏颗粒，污染尤其严重。受污染的这个地区对德国企业而言变得极其重要。中国改革开放后，首先开拓中国新大陆的主要是大型集团，而如今，几乎每一个雄心勃勃的中型企业都在那里拥有至少一个销售处。"</p>
+<p>
+《法兰克福汇报》的作者接着写道："猎头们喜欢做的广告是：一年的中国工作经验对之后晋升十分有利。但是即使是注重成功的年轻经理们也越来越经常地发问：考虑到不断增长的健康风险，（去中国工作）还值得吗？或者去另外一个没有呼吸问题的国家积累国外经验也行吧？虽然没有人公开承认，但是可以听到的消息是，德国企业面临越来越多在华招聘（外国人）的问题。"</p>
+<p>
+<i> [</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I9N9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">家人曝光桂民海失踪细节</a>
 </h2>
 <p>
@@ -758,53 +806,6 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I8RI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴尔干路线遭封，难民寻找新路径</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）希、马边界线希腊伊多门尼（Idomeni）一侧，难民麇集。他们朝着马其顿方面设置的铁丝网不断高喊："开放边界！"。与此同时，无法继续北上的难民们封锁了塞萨洛尼基至斯科普里（Thessaloniki - Skopje）的铁路，抗议马其顿当局根据新近举行的维也纳西巴尔干会议决议只允许叙利亚和伊拉克难民的做法。根据新规定，被放行人必须持有有效证件，而且，日放行数量以600人为限。这样，阿富汗等国难民便一下子失去了机会。其中一人在接受德国之声记者采访时愤愤不平地表示，他们不明白，有关国家为什么不放行阿富汗人。他指出，警方只是说，"我们不能让你们通行"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098684/19098160" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19098160_404,00.jpg" alt="Grenzgebiet zwischen Albanien und Griechenland Grenzpolizei " title="阿尔巴尼亚加强边境检查"></a>
-<p>阿尔巴尼亚加强边境检查</p>
-</div> <p>
-<b>人口走私生意兴隆</b></p>
-<p>
-导致出现这一混乱局面的最主要原因是巴尔干沿线国家警察机构负责人之间达成的一份协议。在奥地利的敦促下达成的该协议不仅规定了每日平均放行难民的最高上限，而且，对来自叙利亚和伊拉克以外国家的难民来说，巴尔干路线基本封闭。这一协议在欧盟内部引起争议，并受到人道组织的批评。联合国难民署贝尔格莱德负责人朔德尔（Hans-Friedrich Schodder）便抨击说，这一新规定等于成了"人口走私贩就业计划"，因为，"很多人认为，继续北上的合法途径不存在了，便纷纷求助于走私刑事犯罪团伙，并因此遭受盘剥"。他指出，"我们日复一日看到这样的情况"。</p>
-<p>
-作为主要通道的巴尔干路线的封闭越严，"支线"的吸引力便越大。阿尔巴尼亚当局由此担心会面临更多难民，并因此加强了对与希腊接壤地区的边界线巡逻。阿内政部长塔希里（Saimir Tahiri）在飞往意大利访问前强调，任何国家都不可能单独解决难民危机，欧盟各国必须合作，欧洲问题只能通过全欧洲解决。不过，他同时强调，涉及有组织刑事犯罪活人口走私，他可以担保，不存在忧虑的理由，任何人都无须担心，他称，与各伙伴国密切合作的阿尔巴尼亚已做好充分准备。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098684/19098161" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19098161_404,00.jpg" alt="Grenzgebiet zwischen Albanien und Griechenland Grenzpolizei " title="“严阵以待”"></a>
-<p>“严阵以待”</p>
-</div> <p>
-到目前为止，阿尔巴尼亚境内只有数十名巴基斯坦人被查到，但塞尔维亚和匈牙利边界的情形则大相径庭。年初以来，匈牙利警方登记在案的非法越境人次约达3200。布达佩斯政府已计划将现有的175公里长铁丝网再向罗马尼亚方向延伸。匈牙利总理奥尔班的安全顾问巴孔迪（György Bakondi）补充说，当局向南部边界线增派了军队和警察，加强了力量，他们的任务之一是，抓住那些破坏铁丝网、或试图越过铁丝网的人，并将之送上法庭。</p>
-<p>
-<b>捉迷藏</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19098684/19098159" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19098159_404,00.jpg" alt="Grenzgebiet zwischen Albanien und Griechenland" title="阿-希边界"></a>
-<p>阿-希边界</p>
-</div>
-<p>其实，不论是经由保加利亚前往塞尔维亚，还是通过乌克兰或借道希腊进入阿尔巴尼亚，然后前往意大利，寻求避难的人们总会找到自己的途径。</p>
-<p>
-欧盟成员国外部边境合作行动管理署（Frontex）副署长科尔纳（Berndt Körner）指出，目前，虽然在"支线"上尚未形成此前在"巴尔干路线"这样的主要通道上那样的"难民高速公路"，但是，随着特定国家的人群在主要干线上受阻，会出现排挤现象，当事人会想方设法寻找新路线。他相信，借道匈牙利的难民潮会重新扩大。他称，根据他的机构在欧洲境内观察到的情况，除巴尔干路线外，目前，在所有其它路线上，难民流动量重又增加。他指出，尽管他还不能肯定这一现象是否相互关联，但事实就是：几乎到处都在增加。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
