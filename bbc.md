@@ -87,7 +87,7 @@
 </h2>
 <p>古巴乐手欧玛拉与乐团“乐士浮生录”因台湾大选“政权转移”而被古巴官方禁止来台，台湾外交部表示“遗憾”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_thailand_hk_reporter" target="bbc-mirror">泰国当局撤销起诉带防弹衣香港记者</a>
 </h2>
