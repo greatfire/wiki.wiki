@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_thailand_hk_reporter" target="bbc-mirror">泰国当局撤销起诉带防弹衣香港记者</a>
+</h2>
+<p>泰国当局宣布撤销对香港“端传媒”摄影记者关学津的起诉，他因携带防弹背心和头盔去年8月在曼谷国际机场被捕，获准保释离境候审。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160308_press_review" target="bbc-mirror">英媒：中国民营企业加入习近平军队改革</a>
 </h2>
 <p>《金融时报》认为，向民营企业开放军工系统，是中国节省开支和部队现代化改革的一部分。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_skorea_us_military_game" target="bbc-mirror">韩美展开联合军演 规模创历年之最</a>
 </h2>
 <p>韩国和美国展开“关键决断”和“鹞鹰”两场年度联合军事演习。 这是自2010年3月发生“天安舰”炮击事件以来规模最大的一次演习。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_taiwan_china_railway" target="bbc-mirror">北京高铁直达台北　技术及政治是难题</a>
-</h2>
-<p>中国新公布的“十三五计划”中，预计要建设北京至香港及台北的高速铁路通道，掀起两岸三地热议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
