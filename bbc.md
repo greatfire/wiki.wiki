@@ -57,7 +57,7 @@
 </h2>
 <p>联合国难民署表示，任何集体驱逐外国公民的协议都“不符合欧盟法律”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_caixin_censorship" target="bbc-mirror">“财新”发文揭露当局对新闻审查被删除</a>
 </h2>
