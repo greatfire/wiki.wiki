@@ -45,7 +45,7 @@
 </h2>
 <p>习近平在3月5日参加十二届全国人大四次会议上海代表团的审议时，特别花了相当时间提到两岸关系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_taiwan_cuba" target="bbc-mirror">古巴乐团取消访台演唱台外交部表示遗憾</a>
 </h2>
