@@ -21,7 +21,7 @@
 </h2>
 <p>伊朗“革命卫队”发表声明说，试射显示了伊朗的威慑力，以及伊朗抵抗任何针对伊朗伊斯兰革命和国家主权威胁的能力。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_us_china_sea_military" target="bbc-mirror">美空军司令: 将继续在南海争议岛礁巡航</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>瑞典汽车制造商沃尔沃明年将要招聘100名普通上班族，让他们体验坐无人驾驶汽车上下班的感受。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_un_turkey_eu_migrants" target="bbc-mirror">联合国质疑欧盟与土耳其移民方案合法性</a>
 </h2>
