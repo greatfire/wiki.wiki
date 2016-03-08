@@ -34,6 +34,24 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160308/t08qna/" target="nyt-mirror">晒太阳获取维生素D的正确方法</a>
+</h2>
+<p>坐在朝阳的窗边并不能吸收维生素D，因为窗玻璃会阻隔有用的特定波长的光，但与皮肤癌相关的长波紫外线却很容易穿过。所以皮肤白皙的室内工作者发生黑色素瘤的风险较高。                Victoria Roberts                                问：在寒冷但阳光明媚的冬日里，室内的人坐在朝阳的窗边能否吸收维生素D？答：在室内晒日光浴无法增加人体中的维生素D，原因如下：首先，其实人体并不能从日光中吸收维生素，而是特定波长的光（中波紫外线，UVB）可以激活皮肤内一种叫做7-脱氢胆固醇的化学物。第二，普通的窗玻璃会阻隔这些有用的UVB。第三，即使敞开朝阳的窗口...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160308/t08trees/" target="nyt-mirror">树木其实也有“朋友圈”</a>
+</h2>
+<p>树木并非生产氧气和木材的“有机机器人”，51岁的德国护林员沃莱本在新书《树的隐秘生活》中展示出，树木也是社会性的存在，像人一样数数、认知、记忆，甚至彼此依存。                Gordon Welters for The New York Times                “当我说，‘树给孩子喂奶，’大家马上就能明白我的意思。”——彼得·沃莱本                                    Gordon Welters for The New York Times                    沃莱本将对森林的热爱追溯到童年，那时他养蜘蛛、...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160308/t08zootop/" target="nyt-mirror">《疯狂动物城》：照进社会现实的动物乌托邦</a>
+</h2>
+<p>《疯狂动物城》讲述一只来自乡村的兔子不顾父母反对，梦想成为大都会里首个兔警官的故事。影片不仅风趣、发人深省，还使人们从颠覆角度重新看待动画电影中的陈词滥调。                Walt Disney Studios Motion Pictures                《疯狂动物城》中的朱迪·霍普斯，由金妮弗·古德温配音。                复活节还有几个星期才会到来，但是在宠物店里，今年对节日兔子的需求来得格外早，都是由于魅力无穷的动画电影《疯狂动物城》(Zootopia)，影片主角是一只勇敢的兔子，名叫朱迪·霍普斯(Judy Hopps)。她的狐狸搭档尼克·...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160308/t08tomlinson/" target="nyt-mirror">电子邮件之父汤姆林森逝世，他让邮件里有了@</a>
 </h2>
 <p>1971年，雷蒙德·汤姆林森发明了电子邮件，也把很少用到的价格符号@变成了互联网时代的永恒存在，改变了人类的交流方式。@被认为“足以定义计算机时代”。                    Raytheon BBN Technologies, via Associated Press                    “我常被问及当时是否明白自己在做什么？我会回答，是的，我很清楚自己在做什么。但我完全不知道它最终会带来什么影响，”雷蒙德·汤姆林森说到自己的想法。                    周六，雷蒙德·汤姆林森(Raymond Tomlinson)在自己位于马萨诸塞州林肯市的家...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160307/t07flibanserin/" target="nyt-mirror">女用伟哥平均每月增加满意性行为半次？</a>
 </h2>
 <p>在女权主义者的大力敦促下，女用伟哥获得了FDA的批准。但研究人员发现，它的作用微乎其微，不足以抵消嗜睡、头晕、疲劳和恶心等副作用。而且，饮酒还会加大某些副作用。                Allen G. Breed/Associated Press                新型女用助兴药Addyi，有时也被称为“女用伟哥”。                周一（2月29日），研究人员报道：妇女们在服用一种新型女用助兴药（有时也称为“女用伟哥”）后，一个月里满意的性行为次数平均可以增加半次。该药物名叫氟班色林(flibanserin)，去年获得了美国食品和药品监督管理局(Food a...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160307/c07gray/" target="nyt-mirror">如果老板出钱，你愿意减肥吗？</a>
-</h2>
-<p>我们的实验发现，适当的金钱刺激会让公司员工更好地坚持体育锻炼。但有效的刺激不仅和奖励金额有关，还必须考虑心理学因素。                    Oscar Bolton Green                                        如果你的雇主愿意出550美元（约合人民币3500元）让你减肥，这笔钱将从你明年的健康险保费中扣除，这样的激励手段可以帮助你最终减轻体重吗？在美国，大约五分之四的大型雇主现在都向员工提供某种形式的财务激励，希望以此改善他们的健康。为了鼓励雇主推出这种方案，《平价医疗费用法案》(Affordable Care Act)以在保费中扣...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160307/c07chinaexplainer/" target="nyt-mirror">四个问题让你迅速了解人民代表大会</a>
-</h2>
-<p>人大并没有很多实权，但会议会展示政府接下来的工作重点，也可能推迟实施或重新考虑一些提案。虽然会议经过精心策划，但仍可以反映政治上的轻重缓急和经济上的预期。                Andy Wong/Associated Press                周五，北京人民大会堂外。这里是全国人民代表大会以及一个顾问机构的代表们本周开会的地方。                香港——中国立法机关的年度会议全国人民代表大会是一场精心策划的盛典，旨在展示一种透明、负责任的政府形象。虽然全国人大通常被视为橡皮图章，但它可以提供有关政府工作重点的重要线索。关于周六在北京开幕的此次会议，以下是...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160307/c07kenya/" target="nyt-mirror">为与李宁竞争，耐克涉嫌贿赂肯尼亚田联</a>
-</h2>
-<p>当肯尼亚田联打算结束与耐克的赞助合同，转而选择中国品牌李宁时，耐克发起了各种攻势，最终用巨额“承诺奖金”保住了自己的地位。内幕曝光后，耐克成了丑闻的主角。                Simon Maina/Agence France-Presse — Getty Images                今年1月，肯尼亚跑步选手在内罗毕北部的东非大裂谷训练。                                    Simon Maina/Agence France-Presse — Getty Images                    去年11月，肯尼亚运动员在内...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
