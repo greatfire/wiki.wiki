@@ -57,7 +57,7 @@
 </h2>
 <p>泰国当局宣布撤销对香港“端传媒”摄影记者关学津的起诉，他因携带防弹背心和头盔去年8月在曼谷国际机场被捕，获准保释离境候审。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160308_press_review" target="bbc-mirror">英媒：中国民营企业加入习近平军队改革</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>作为俄罗斯女权朋克乐队“暴动小猫”的主要成员，26岁的托洛孔尼科娃以反对俄罗斯总统普京出名。然而最近，她嘴上不停念叨的人变成了美国民主党总统候选人伯尼·桑德斯（Bernie Sanders）。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_migrant_crisis_eu_turkey_summit_ends" target="bbc-mirror">欧盟与土耳其峰会结束　移民危机“磋商有进展”</a>
 </h2>
