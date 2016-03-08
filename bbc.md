@@ -57,7 +57,7 @@
 </h2>
 <p>泰国当局宣布撤销对香港“端传媒”摄影记者关学津的起诉，他因携带防弹背心和头盔去年8月在曼谷国际机场被捕，获准保释离境候审。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160308_press_review" target="bbc-mirror">英媒：中国民营企业加入习近平军队改革</a>
 </h2>
