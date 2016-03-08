@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/c08korea/" target="nyt-mirror">要求返朝的脱北者向越南驻韩使馆申请庇护</a>
+</h2>
+<p>金莲姬是唯一一名公开表示想返回朝鲜的脱北者。她前往首尔的越南大使馆，要求对方以难民身份收留她，帮助她返回朝鲜。韩国政府坚称帮助该国公民逃往朝鲜是违法的。                Jean Chung for The New York Times                金莲姬在她工作的韩国永川工厂，摄于去年。为了重返朝鲜，她向越南大使馆提出了政治庇护请求。                                    Jean Chung for The New York Times                    金莲姬在位于韩国永川的宿舍中，因回忆起在朝鲜的家庭而...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160308/t08qna/" target="nyt-mirror">晒太阳获取维生素D的正确方法</a>
 </h2>
 <p>坐在朝阳的窗边并不能吸收维生素D，因为窗玻璃会阻隔有用的特定波长的光，但与皮肤癌相关的长波紫外线却很容易穿过。所以皮肤白皙的室内工作者发生黑色素瘤的风险较高。                Victoria Roberts                                问：在寒冷但阳光明媚的冬日里，室内的人坐在朝阳的窗边能否吸收维生素D？答：在室内晒日光浴无法增加人体中的维生素D，原因如下：首先，其实人体并不能从日光中吸收维生素，而是特定波长的光（中波紫外线，UVB）可以激活皮肤内一种叫做7-脱氢胆固醇的化学物。第二，普通的窗玻璃会阻隔这些有用的UVB。第三，即使敞开朝阳的窗口...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160307/t07seats/" target="nyt-mirror">经济舱太挤？美议员力推飞机座位法案</a>
 </h2>
 <p>如今飞机座椅越变越小，旅客体型却愈来愈大。飞机拥挤度上升不仅降低旅行舒适度，同时增加安全隐患。日前，田纳西州众议员提案立法，要求对座位最小尺寸设限，引发关注。                Graham Roumieu                                                    Alex Brandon/Associated Press                    纽约参议院查克·舒默(Chuck Schumer)支持管制飞机座位尺寸。                    飞机上的椅子还能再小点儿么？2月初，田纳西州众议员史蒂夫·科恩(St...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160307/t07flibanserin/" target="nyt-mirror">女用伟哥平均每月增加满意性行为半次？</a>
-</h2>
-<p>在女权主义者的大力敦促下，女用伟哥获得了FDA的批准。但研究人员发现，它的作用微乎其微，不足以抵消嗜睡、头晕、疲劳和恶心等副作用。而且，饮酒还会加大某些副作用。                Allen G. Breed/Associated Press                新型女用助兴药Addyi，有时也被称为“女用伟哥”。                周一（2月29日），研究人员报道：妇女们在服用一种新型女用助兴药（有时也称为“女用伟哥”）后，一个月里满意的性行为次数平均可以增加半次。该药物名叫氟班色林(flibanserin)，去年获得了美国食品和药品监督管理局(Food a...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
