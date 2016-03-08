@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_ugc_syrian_refugees_camp_belgium" target="bbc-mirror">网友来稿：亲历比利时最大难民营“珍珠沙滩”</a>
+</h2>
+<p>我家旁边的比利时最大难民营“珍珠沙滩”已经入住将近700人，马上就要满员。我为此装了警报系统，还买了胡椒喷雾剂，但所有这些准备措施都没有用到。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_tennis_sharapova_drugs" target="bbc-mirror">网球明星莎拉波娃因药检未过关被禁赛</a>
 </h2>
 <p>前世界头号女子网球运动员莎拉波娃在美国洛杉矶举行的一次记者会上宣布，她没能通过澳大利亚网球公开赛的药物检查。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>尽管经过两个月的资金外流，中国由美元和其他国际货币组成对外汇储备2月仅略有减少。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_gch_fixing_world_fasting" target="bbc-mirror">30秒短视频：让世界更美好之禁食篇</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vid_intv_zong_qinghou_africa" target="bbc-mirror">宗庆后：中国企业应“抱团”进非洲</a>
 </h2>
 <p>参加中国两会的中国民营企业娃哈哈集团董事长宗庆后告诉BBC记者，包括娃哈哈在内，一批浙江制造企业已考察过安哥拉等非洲国家，对进一步的投资很有兴趣。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160307_cr_china_cppcc" target="bbc-mirror">点评中国：“闯关之年”的两会有何不同？</a>
-</h2>
-<p>在经历去年罕见的股灾、天津大爆炸以及南海、朝鲜半岛紧张局势骤然升温之后，中国今年早春召开的一年一度“两会”（全国人大和政协会议）气氛就显得颇不寻常。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
