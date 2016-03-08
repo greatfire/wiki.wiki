@@ -198,7 +198,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9DL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">吉利又要出手了</a>
 </h2>
@@ -447,7 +447,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8tj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免</a>
 </h2>
