@@ -33,7 +33,7 @@
 </h2>
 <p>全球最大飞行器即将在英国首次试飞。跟一般飞机不同，它不需要跑道，也不局限于在陆地降落，可在水面、冰、沙漠等平面都可以着陆。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>媒体在人大海南团开放日活动上问道中国在西沙群岛七连屿填海活动时，一名当地官员指出码头建筑和针对侵蚀和其它自然灾害的基础设施改善与创新。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160307_china_reserve" target="bbc-mirror">中国防止资本外流“取得了一定成效”</a>
 </h2>
