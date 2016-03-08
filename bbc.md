@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_beiling_hk_bookstore" target="bbc-mirror">视频：香港书商桂敏海老友贝岭赴港调查其“失踪”事件</a>
+</h2>
+<p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，就其目前调查发现，香港书商已有自我审查。他也称自行是民间力量。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_bei_ling_gui_min_hai_causewaybay" target="bbc-mirror">铜锣湾书店：桂敏海老友贝岭赴香港“调查真相”</a>
+</h2>
+<p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，他接受BBC中文网专访时说：“我不是要去对抗中国政府，而是要呈现事实真相。”　</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160308_fooc_starbucks_italy" target="bbc-mirror">记者来鸿：星巴克能在咖啡王国走红吗？</a>
 </h2>
 <p>星巴克终于要去米兰开店了。一向自诩最正宗、“势利眼”的意大利人大概吃不下“伪咖啡”，但去试试美国范儿未尝不可吧。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_royal_skiing_holiday" target="bbc-mirror">图辑：威廉凯特带儿女阿尔卑斯山度假</a>
 </h2>
 <p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160307_press_review_beijing_hongkong_showdown" target="bbc-mirror">英媒：北京与香港走向“更大的摊牌”</a>
-</h2>
-<p>参加“两会”的香港代表警告说，除非中央政府与香港能做出艰难的妥协，双方会在“对撞的路上”越走越远。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160307_vd_mh3702anniversary" target="bbc-mirror">视频：马航MH370失踪两周年 谜团依旧</a>
-</h2>
-<p>马来西亚航班MH370客机在2014年3月8日失踪,客机载有239人，其中有154名中国人。在过去两年期间失踪者的亲人仍然在苦苦寻找答案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
