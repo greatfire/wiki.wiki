@@ -75,7 +75,7 @@
 </h2>
 <p>英国牛津大学遗传学家弗朗西斯·阿什克罗夫特教授认为要让世界更美好，我们每个星期应该禁食一次。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_migrant_crisis_uk_to_send_ships" target="bbc-mirror">移民危机：英国将派船帮助打击人口贩卖</a>
 </h2>
