@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I9N9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">家人曝光桂民海失踪细节</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）多家香港媒体报道，铜锣湾书店老板桂民海的女儿Angela向《南华早报》和《明报》提供了电子邮件信件，内容显示，其父失踪或有政治原因。</p>
+<p>
+根据香港《明报》本周二（3月8日）报道， Angela提供了一份铜锣湾书店书店股东之一李波发给她的电邮，发送邮件的时间是去年11月10日，桂民海于10月失踪。李波去年12月也在香港失踪。</p>
+<p>
+根据《南华早报》报道，这份英文电子邮件中，李波怀疑桂民海的失踪"恐怕是因政治原因被中国特工带走（fear that he was taken by special agents from China for political reasons.）"。李波还提到自己不是近亲，在寻找桂民海方面可以帮的忙很少，不过Angela可以做些事，如果她需要，桂的许多朋友也愿意帮忙。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19102271/18989833" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989833_404,00.jpg" alt="China Staatsfernsehen - Gui Minhai " title="1月17日晚间，央视播出桂民海忏悔的短片"></a>
+<p>1月17日晚间，央视播出桂民海"忏悔"的短片</p>
+</div>
+<p>《明报》消息，Angela指出，李波的电邮与李在内地发表的言论前后矛盾，怀疑李波是在受到压力的情况下指控其父亲。她认为，虽然李波曾在据称是出自李波之手的信件中和在媒体播出的采访中指控桂民海，但这些很可能是他"在受监控及恐惧下被迫要说的话"。Angela还补充表示，两人不仅是生意搭档，也是多年好友"他被抓后所说的话都不是真的。"</p>
+<p>
+法新社指出，铜锣湾书店老板、失踪者之一的桂民海今年1月出现在中国官媒里，为12年前的一起酒驾逃逸案件认罪，并表示返回中国"是来承担法律责任的"。拥有瑞典国籍的桂民海于去年10月在泰国失踪。</p>
+<p>
+凤凰卫视播出过一段对铜锣湾书店的股东之一李波的采访视频。拥有英国护照的李波否认自己是被绑架，称是自愿"偷渡"返回内地，配合调查的。他还谈到桂民海案件，指后者"品德上是很有问题的，因为后来我才知道，他曾经因交通肇事导致他人死亡，而且在缓刑期间出逃他国"。他还称桂民海的出版公司出的很多涉及内地的书籍，"都是胡编乱造、东抄西拼的，有些是凭空捏造的"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I9GQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泥泞中的坚持 风雨中的希望</a>
 </h2>
 <p>
@@ -56,7 +85,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9FK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">边境控制：费用争议</a>
 </h2>
@@ -179,7 +208,7 @@ rechts
 <em>“德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。”</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I94r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">违反美国制裁伊朗禁令  中兴被制裁</a>
 </h2>
@@ -418,7 +447,7 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I8th?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国女领导撑不起半边天？</a>
 </h2>
@@ -776,34 +805,6 @@ rechts
 欧盟成员国外部边境合作行动管理署（Frontex）副署长科尔纳（Berndt Körner）指出，目前，虽然在"支线"上尚未形成此前在"巴尔干路线"这样的主要通道上那样的"难民高速公路"，但是，随着特定国家的人群在主要干线上受阻，会出现排挤现象，当事人会想方设法寻找新路线。他相信，借道匈牙利的难民潮会重新扩大。他称，根据他的机构在欧洲境内观察到的情况，除巴尔干路线外，目前，在所有其它路线上，难民流动量重又增加。他指出，尽管他还不能肯定这一现象是否相互关联，但事实就是：几乎到处都在增加。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I8QZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人假期不多  爱往"外"跑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）一家国际旅游预订网站试图找出世界各国游客在选择旅游目的地和预订酒店时关心的最重要几个问题。在涉及中国游客时，德国广联（ARD）驻上海记者撰文透露，"酒店内是否有速度更快的免费WIFI和煮水壶--是影响中国人在外旅游的两大重要因素。"</p>
-<p>
-对于本来假期就不多的中国人而言，每逢两大假期--"国庆"和"春节"人们偏爱到国外旅游。报道称，中国人最喜欢的境外旅游目的地是美国和泰国。此外，就是欧洲游。其中法国和意大利是游客在欧洲的首选，其次是德国。过去两年中，赴德国旅游的中国游客数量增加了20%多。</p>
-<p>
-中国旅游研究院负责人魏小安在接受德新社记者采访时表示，预计到欧洲旅游的中国游客人数将显著上升。他认为，恐怖主义威胁和难民危机对旅游业只是短暂影响，并不会造成根本性扭转趋势。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19098639/15755624" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15755624_401,00.jpg" alt="Chinesische Touristen in München" title="随着经济的高速发展，踏出中国的游客越来越多"></a>
-<p>随着经济的高速发展，踏出中国的游客越来越多</p>
-</div> <p>
-魏小安还表示，欧洲各国发放签证的做法不同，对于中国人来说，法国签证比德国签证更容易获得。对此，魏小安也表现出理解，他说，"要求欧洲所有国家有统一的签证发放政策也是不切实际的。因为各国情况不同。"</p>
-<p>
-不过，据欧盟圈内人士透露，尽管欧洲申根签证的发放有统一规定，但法国等一些欧盟国家并未遵守，为的是吸引更多爱大笔消费的中国游客。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

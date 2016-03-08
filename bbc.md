@@ -21,7 +21,7 @@
 </h2>
 <p>瑞典汽车制造商沃尔沃明年将要招聘100名普通上班族，让他们体验坐无人驾驶汽车上下班的感受。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_un_turkey_eu_migrants" target="bbc-mirror">联合国质疑欧盟与土耳其移民方案合法性</a>
 </h2>
