@@ -38,7 +38,7 @@
 </h2>
 <p>来日本“爆买”的中国游客给日本经济注入推动力，也给当地人造成困扰。他们往往成群结队，大吵大嚷。日本如何能够协调中国游客跟日本百姓这两个“截然不同”的服务对象？                Chris Mcgrath/Getty Images                日本是中国游客最喜爱的目的地之一。去年2月，一群游客下了旅游大巴，等待进入一家免税商店。                                    Photo by Kato Yoshikazu                    日本著名药店松本清门口的上面用中文写着“热烈欢迎”。              ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160308/c08chinareserves/" target="nyt-mirror">中国2月外汇储备降幅收窄，资本外流放缓</a>
 </h2>
