@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_gch_fixing_world_lightoff" target="bbc-mirror">30秒短视频： 让世界更美好 ——熄灯篇</a>
+</h2>
+<p>让世界更美好之不同凡“想”------熄灯, 专家认为，每个星期或者每年应该熄灯一次，让我们有仰望天空的机会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_beiling_hk_bookstore" target="bbc-mirror">视频：香港书商桂敏海老友贝岭赴港调查其“失踪”事件</a>
 </h2>
 <p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，就其目前调查发现，香港书商已有自我审查。他也称自行是民间力量。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_migrant_crisis_uk_to_send_ships" target="bbc-mirror">移民危机：英国将派船帮助打击人口贩卖</a>
 </h2>
 <p>英国将派一艘配备直升机的战舰、再加上2艘汽艇以及1艘民用船只前往爱琴海。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160307_royal_skiing_holiday" target="bbc-mirror">图辑：威廉凯特带儿女阿尔卑斯山度假</a>
-</h2>
-<p>英国王室周一（3月7日）向媒体发布了多张“全家福”，显示威廉王子和凯特王妃带着一双儿女“打雪仗”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

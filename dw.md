@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I94r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">违反伊朗禁令  中兴"玩火烧身"</a>
 </h2>
@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I93Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅：中国人“腰板越来越硬”</a>
 </h2>
