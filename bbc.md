@@ -51,7 +51,7 @@
 </h2>
 <p>全球最大飞行器即将在英国首次试飞。跟一般飞机不同，它不需要跑道，也不局限于在陆地降落，可在水面、冰、沙漠等平面都可以着陆。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_somali_strike" target="bbc-mirror">美军空袭索马里青年党炸死150武装分子</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国负责反恐事务最高级警官罗利发表谈话说，有证据显示，“伊斯兰国”极端组织正试图在全球发动更大规模恐怖攻击，其目标包括英国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160307_skorea_us_military_game" target="bbc-mirror">韩美展开联合军演 规模创历年之最</a>
 </h2>
