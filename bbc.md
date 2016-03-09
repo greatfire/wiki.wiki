@@ -57,7 +57,7 @@
 </h2>
 <p>十多年前就有计划进军西藏市场的美国快餐店肯德基（KFC），在西藏拉萨市开设了该地区首家分店。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_weibo_celebrity_china" target="bbc-mirror">“中国网红排行榜”出炉引发网民热议</a>
 </h2>
