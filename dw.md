@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I9pB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">翻不过“长城” 两会期间VPN失灵</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据英文版《南华早报》周三（3月9日）报道，两会召开期间，中国当局加大了对"虚拟专用网" （Virtual Private Network，简称VPN）以及境外翻墙网络的打压，并收紧网络言论审查。</p>
+<p>
+报道指出，两会期间许多VPN使用者通报了翻墙服务受到干扰或是中断的情况。知名VPN运营商Astrill也在其推特上发表简短声明指出："由于北京召开政治会议，在此期间审查力量加大，访问VPN可能受到限制。请耐心等待我们解决此问题。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19104009/19103699" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19103699_401,00.jpg" alt="Screenshot Twitter Astrill, paid VPN service provider" title="VPN运营商Astrill发表声明称，北京召开两会期间审查力度加大，访问VPN可能受到限制"></a>
+<p>VPN运营商Astrill发表声明称，北京召开两会期间审查力度加大，访问VPN可能受到限制</p>
+</div> 
+<p>
+自三月初开始，Astrill的推特上出现不少用户留言，通报在上海、北京等地都无法使用Astrill的VPN服务。用户Kirsten M.留言称，截至3月8日已经连续5日无法在iOS系统上访问VPN。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr"><a href="https://twitter.com/astrill">@astrill</a> Day 5 of no VPN on iOS devices. Why is it that <a href="https://twitter.com/expressvpn">@expressvpn</a> was never affected by holidays or meetings and you consistently are?!</p>— Kirsten M (@kirstenmunrobot) <a href="https://twitter.com/kirstenmunrobot/status/707074194425511937">March 8, 2016</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+另一名Astrill用户则抱怨，Astrill的VPN服务自3月3日起便无法运作。此一时间点正好是全国政协十二届四次会议开幕当日。</p>
+<p>
+《南华早报》指出，除了Astrill外，其它VPN服务商如Cloud Ark VPN以及ExpressVPN的用户都抱怨系统中断或连网速度缓慢。一些中国的服务商如逍遥VPN也通报了服务中断的情况。</p>
+<p>
+分析人士指出，VPN服务的中断应与具高度政治敏感性的两会正在北京举行有关。</p>
+<p>
+中国对互联网实施严格控管，并设置了所谓的"防火长城"对互联网进行审查及过滤监控，屏蔽用户与外界的自由网络交流。普遍认为，"防火长城"目前是世界上最复杂的网络审查系统。许多用户因此高度依靠VPN服务以绕开"防火长城"。</p>
+<p>
+而自2015年初开始，"防火长城"也开始屏蔽外国的VPN服务。当时中国官方媒体《环球时报》便引述中国工信部发布的规定称，在中国提供VPN服务的公司必须登记注册，否则将"不会受到中国法律的保护"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I9iW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威胁核打击——朝鲜军方“表忠心”？</a>
 </h2>
 <p>
@@ -165,7 +212,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9Wr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">是突破还是根本没过关？</a>
 </h2>
@@ -836,36 +883,6 @@ rechts
 据称德国总理默克尔对土耳其的建议显示出一定的兴趣。她是在周日在土耳其驻布鲁塞尔大使馆与达武特奥卢的一次闭门会谈中才得知这个计划的。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I8tj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒再爆俄罗斯田径兴奋剂内幕 奥运资格堪忧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）西德意志电视台（WDR）当地时间3月6日播出的一部专题纪录片展示了俄罗斯违反国际田联及国际反兴奋剂署（WADA）处罚规定的证据。俄罗斯田径运动员因违规使用兴奋剂已受到国际田联的禁赛处罚，并被警告如不改进将不得参加今年在里约热内卢举行的奥运会。</p>
-<p>
-这部长度为30分钟的纪录片显示，新上任的俄罗斯反兴奋剂署负责人安泽廖维奇（Julia Anzeliowitsch）有严重的失职行为。此外还有被禁教练继续执教，以及贩卖禁药牟利的现象。</p>
-<p>
-本周四和周五，国际田联将在蒙特卡洛就俄罗斯的兴奋剂问题开会磋商。俄罗斯体育部长穆特科（Witali Mutko）于上周六就对塔斯社表示，知道这部纪录片即将播出，他认为这是"人为的、政治化的指责"，并表示这不免让人怀疑媒体试图影响有关组织的重大决定。</p>
-<p>
-纪录片中展示的秘密电话录音表明，安泽廖维奇曾暗示一位运动员兴奋剂抽检的日期。"如果一位官员事先告诉运动员兴奋剂检查的时间，以规避检查，必须受到调查和纪律处分，包括撤职。"国际反兴奋剂组织协会（INADO）的主席德本习尔（Joseph de Pencier）表示："根据目前掌握的情况，俄罗斯运动员不应获得参加奥运会的资格。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19100447/18836879" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18836879_404,00.jpg" alt="WADA zum Russland Ausschluss Symbolbild " title="俄罗斯运动员无法参加国际赛事"></a>
-<p>俄罗斯运动员无法参加国际赛事</p>
-</div> 
-<p>
-WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因兴奋剂丑闻被禁后，转到另一个城市继续担任教练。他的名字出现在俄罗斯参加田径世锦赛官方会议纪录的教练员名单上。</p>
-<p>
-此外，马来西亚国际田联委员会成员易卜拉欣（Karim Ibrahim）也受到指责。据说他指令一支在保加利亚受训的运动队抵制一次兴奋剂检测。提出这一指责的是马来西亚奥委会的官员巴拉格帕尔（Danyal Balagopal）。深陷犯罪丑闻的国际田联前主席迪亚克（Lamine Diack）因涉嫌兴奋剂检测作假、敲诈和洗钱在法国受到起诉，使得国际田联的声誉一落千丈。</p>
-<p>
-西德意志电视台的体育兴奋剂调查小组制作的两期揭露性节目，曝光了俄罗斯田坛的兴奋剂丑闻，促使国际田联2015年11月作出禁止俄罗斯田径运动员参加所有大型国际赛事的处罚。俄罗斯有关组织承诺实施深入改革，限期改进。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
