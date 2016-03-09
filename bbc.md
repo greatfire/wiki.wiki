@@ -51,7 +51,7 @@
 </h2>
 <p>拥有700万居民的唐山市由于有唐钢，是中国雾霾污染最严重的城市之一。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160309_focusonchina_moody_china" target="bbc-mirror">透视中国：穆迪下调中国展望是“历史笑话”？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>面对部分西方国家的批评，张德江称中国拟定的新安全法“从中国国情和实际出发，为走中国特色国家安全道路夯实了法律基础。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
 </h2>
