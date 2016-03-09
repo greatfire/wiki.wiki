@@ -21,7 +21,7 @@
 </h2>
 <p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taipei_comfort_women_museum" target="bbc-mirror">台湾慰安妇：逐渐凋零而且求偿道歉路迢迢</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国空军驻夏威夷太平洋空军司令罗宾逊表示，中国在南海诸岛建设地对空导弹系统以及部署战机，将不会阻碍美空军在南海上空的飞行任务。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_driverless_car" target="bbc-mirror">视频：乘坐无人驾驶汽车是什么感觉？</a>
 </h2>
