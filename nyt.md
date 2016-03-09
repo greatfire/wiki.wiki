@@ -116,25 +116,25 @@
 </h2>
 <p>坐在朝阳的窗边并不能吸收维生素D，因为窗玻璃会阻隔有用的特定波长的光，但与皮肤癌相关的长波紫外线却很容易穿过。所以皮肤白皙的室内工作者发生黑色素瘤的风险较高。                Victoria Roberts                                问：在寒冷但阳光明媚的冬日里，室内的人坐在朝阳的窗边能否吸收维生素D？答：在室内晒日光浴无法增加人体中的维生素D，原因如下：首先，其实人体并不能从日光中吸收维生素，而是特定波长的光（中波紫外线，UVB）可以激活皮肤内一种叫做7-脱氢胆固醇的化学物。第二，普通的窗玻璃会阻隔这些有用的UVB。第三，即使敞开朝阳的窗口...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160308/t08trees/" target="nyt-mirror">树木其实也有“朋友圈”</a>
 </h2>
 <p>树木并非生产氧气和木材的“有机机器人”，51岁的德国护林员沃莱本在新书《树的隐秘生活》中展示出，树木也是社会性的存在，像人一样数数、认知、记忆，甚至彼此依存。                Gordon Welters for The New York Times                “当我说，‘树给孩子喂奶，’大家马上就能明白我的意思。”——彼得·沃莱本                                    Gordon Welters for The New York Times                    沃莱本将对森林的热爱追溯到童年，那时他养蜘蛛、...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160308/t08zootop/" target="nyt-mirror">《疯狂动物城》：照进社会现实的动物乌托邦</a>
 </h2>
 <p>《疯狂动物城》讲述一只来自乡村的兔子不顾父母反对，梦想成为大都会里首个兔警官的故事。影片不仅风趣、发人深省，还使人们从颠覆角度重新看待动画电影中的陈词滥调。                Walt Disney Studios Motion Pictures                《疯狂动物城》中的朱迪·霍普斯，由金妮弗·古德温配音。                复活节还有几个星期才会到来，但是在宠物店里，今年对节日兔子的需求来得格外早，都是由于魅力无穷的动画电影《疯狂动物城》(Zootopia)，影片主角是一只勇敢的兔子，名叫朱迪·霍普斯(Judy Hopps)。她的狐狸搭档尼克·...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160308/t08tomlinson/" target="nyt-mirror">电子邮件之父汤姆林森逝世，他让邮件里有了@</a>
 </h2>
 <p>1971年，雷蒙德·汤姆林森发明了电子邮件，也把很少用到的价格符号@变成了互联网时代的永恒存在，改变了人类的交流方式。@被认为“足以定义计算机时代”。                    Raytheon BBN Technologies, via Associated Press                    “我常被问及当时是否明白自己在做什么？我会回答，是的，我很清楚自己在做什么。但我完全不知道它最终会带来什么影响，”雷蒙德·汤姆林森说到自己的想法。                    周六，雷蒙德·汤姆林森(Raymond Tomlinson)在自己位于马萨诸塞州林肯市的家...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160308/c08zte/" target="nyt-mirror">美商务部拟对中兴实施技术出口限制</a>
 </h2>

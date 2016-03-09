@@ -33,7 +33,7 @@
 </h2>
 <p>香港民主要求的主战场，既在街头，又在立法会。两地近在咫尺，都是硝烟弥漫。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_england_junior_doctors_48_hour_strike" target="bbc-mirror">不满政府决定 英国初级医生第三次大罢工</a>
 </h2>
