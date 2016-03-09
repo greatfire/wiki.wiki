@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
+</h2>
+<p>纳粹前看守受审，德国再次直面历史。反移民暴力时有发生，极右思潮有所抬头，现实也迫使德国反思：是否已经开始忘记过去？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_white_terror" target="bbc-mirror">台湾特写：白色恐怖 哭泣的山丘与静默的墓碑</a>
+</h2>
+<p>台湾的宪兵爆出进入民宅办案，引发了台湾白色恐怖重现的争议，是否记忆已经远去？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_beatles_george_martin_dies" target="bbc-mirror">披头士乐队制作人乔治·马丁爵士逝世</a>
+</h2>
+<p>英国资深音乐制作人，有“披头士第五人”之称的乔治·马丁爵士逝世，享寿90岁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_ai_go_battle" target="bbc-mirror">与人工智能对战　韩国棋王第一局吞败</a>
 </h2>
 <p>人工智能与世界围棋冠军──韩国棋手李世乭的棋王争霸战周三迎来首战，人工智能取得第一胜。</p>
@@ -51,13 +69,13 @@
 </h2>
 <p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为何出现在浙江团</a>
 </h2>
 <p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_nkorea_miniature_nuclear_warhead" target="bbc-mirror">金正恩宣称朝鲜已将核弹头微型化</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_iran_missiles" target="bbc-mirror">伊朗军演试射弹道导弹称展示&quot;威慑力&quot;</a>
 </h2>
 <p>伊朗“革命卫队”发表声明说，试射显示了伊朗的威慑力，以及伊朗抵抗任何针对伊朗伊斯兰革命和国家主权威胁的能力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_us_china_sea_military" target="bbc-mirror">美空军司令: 将继续在南海争议岛礁巡航</a>
-</h2>
-<p>美国空军驻夏威夷太平洋空军司令罗宾逊表示，中国在南海诸岛建设地对空导弹系统以及部署战机，将不会阻碍美空军在南海上空的飞行任务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_driverless_car" target="bbc-mirror">视频：乘坐无人驾驶汽车是什么感觉？</a>
-</h2>
-<p>瑞典汽车制造商沃尔沃明年将要招聘100名普通上班族，让他们体验坐无人驾驶汽车上下班的感受。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_un_turkey_eu_migrants" target="bbc-mirror">联合国质疑欧盟与土耳其移民方案合法性</a>
-</h2>
-<p>联合国难民署表示，任何集体驱逐外国公民的协议都“不符合欧盟法律”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
