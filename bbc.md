@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160309_focusonchina_moody_china" target="bbc-mirror">透视中国：穆迪下调中国展望是“历史笑话”？</a>
+</h2>
+<p>国际评级机构穆迪3月2日将中国的经济展望从稳定下调至负面。此一消息在中国内外引发关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160309_hkreview_democracy_fight" target="bbc-mirror">香港观察：从街头到立法会的抗争</a>
 </h2>
 <p>香港民主要求的主战场，既在街头，又在立法会。两地近在咫尺，都是硝烟弥漫。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>中国通信设备巨头中兴向深圳与香港交易所提交公告，明确美国商务部的制裁措施对其供应链的影响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_tennis_drug_sharapova_sponsors" target="bbc-mirror">莎娃药检未过关 知名品牌纷纷暂停赞助</a>
 </h2>
 <p>在网球明星莎拉波娃承认自己没能通过澳网药物检查之后，作为其赞助商的耐克、豪雅和保时捷等世界知名品牌纷纷迅速和她拉开距离。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160308_uk_eu_bank_carney" target="bbc-mirror">英央行行长：脱离欧盟或加大英经济风险</a>
-</h2>
-<p>英国央行行长卡尼表示，英国可能退出欧盟将是影响英国金融稳定的最大国内风险，并有可能加大预先存在的金融稳定性风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
