@@ -111,7 +111,7 @@
 </h2>
 <p>据朝鲜中央社周三（9号）消息，朝鲜最高领导人金正恩表示朝鲜已经将核弹头微型化，可以更适合安装在弹道导弹上。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_australia_bombers_base" target="bbc-mirror">美国官员：美澳正磋商北领地设轰炸机基地</a>
 </h2>

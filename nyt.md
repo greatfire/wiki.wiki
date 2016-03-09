@@ -44,7 +44,25 @@
 </h2>
 <p>财新网对自身遭遇的新闻审查做了一次罕见的公开报道，称其网站刊登的一篇文章被中国政府删除，理由是“非法内容”。文章引用了政协委员关于公民表达权的观点。                Mike Clarke/Agence France-Presse — Getty Images                中国新闻机构财新传媒主编胡舒立。                                                        财新英文网站上一篇被删除的文章截屏。                    由一位中国知名记者领导的一家新闻机构拉响了审查和言论自由日益受到限制的...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09chanel/" target="nyt-mirror">默多克再婚，邓文迪巴黎赶场看秀</a>
+</h2>
+<p>正值默多克迎娶第四任模特妻子之际，他的第三任妻子邓文迪少有地在巴黎时装周亮相。期间她不断出席香奈儿、纪梵希等各大品牌秀场，与时尚女魔头安娜·温图尔相谈甚欢。                    Valerio Mezzanotti for The New York Times                    法雷尔·威廉姆斯在巴黎2016香奈儿秋冬时装秀场上。                    巴黎——正值鲁伯特·默多克娶了第四任妻子，前模特杰里·霍尔(Jerry Hall)之际，他的第三任妻子邓文迪少有地在巴黎时装周亮相。星期六，邓文迪出现在莲娜丽姿(Nina Ricci)秀场前...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160309/t09tribeca/" target="nyt-mirror">《猫王与尼克松》登陆纽约翠贝卡电影节</a>
+</h2>
+<p>改编自历史真实事件，讲述猫王与美国前总统尼克松会面的电影《猫王与尼克松》将于翠贝卡电影节首映。凯文·斯派西继《纸牌屋》后再次担纲总统角色，在该片中饰演尼克松。                Bleecker Street                迈克尔·珊农与凯文·斯派西在《埃尔维斯与尼克松》中。                今年的翠贝卡电影节上(Tribeca Film Festival)上，将会重现猫王的身影。电影节的组织者与周二宣布，丽莎·约翰逊(Liza Johnson)执导的影片《猫王与尼克松》将在该电影节的主放映环节上做全球首映。片中迈克尔·珊农(Michael Shann...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160309/t09reyburn07/" target="nyt-mirror">艺术品交易不景气，并不影响用藏品来贷款</a>
+</h2>
+<p>在艺术品交易市场走下坡路，价格下跌的今天，艺术贷款成了有利可图的另一途径。这种把油画或雕塑用作贷款抵押品，获取流动资金的融资方式，是否对收藏者具有更大吸引力？                    Stephane Briolant/Artcurial                    埃马纽埃尔·弗雷米耶的镀铜雕塑《贪食的鹈鹕》是法国律师皮埃尔·埃贝的藏品之一。                    长久以来，艺术与金钱密切相连，但是在21世纪，这两者似乎成了同义词。从艺术中榨取金钱的一个方法是艺术贷款，就是把油画或雕塑用作贷款抵押品。而今，因易变和不透明而臭名昭著的艺术品交易市场似乎正...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brooks/" target="nyt-mirror">不要特朗普，但也别将就克鲁兹</a>
 </h2>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160308/t08qna/" target="nyt-mirror">晒太阳获取维生素D的正确方法</a>
 </h2>
 <p>坐在朝阳的窗边并不能吸收维生素D，因为窗玻璃会阻隔有用的特定波长的光，但与皮肤癌相关的长波紫外线却很容易穿过。所以皮肤白皙的室内工作者发生黑色素瘤的风险较高。                Victoria Roberts                                问：在寒冷但阳光明媚的冬日里，室内的人坐在朝阳的窗边能否吸收维生素D？答：在室内晒日光浴无法增加人体中的维生素D，原因如下：首先，其实人体并不能从日光中吸收维生素，而是特定波长的光（中波紫外线，UVB）可以激活皮肤内一种叫做7-脱氢胆固醇的化学物。第二，普通的窗玻璃会阻隔这些有用的UVB。第三，即使敞开朝阳的窗口...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160308/t08trees/" target="nyt-mirror">树木其实也有“朋友圈”</a>
-</h2>
-<p>树木并非生产氧气和木材的“有机机器人”，51岁的德国护林员沃莱本在新书《树的隐秘生活》中展示出，树木也是社会性的存在，像人一样数数、认知、记忆，甚至彼此依存。                Gordon Welters for The New York Times                “当我说，‘树给孩子喂奶，’大家马上就能明白我的意思。”——彼得·沃莱本                                    Gordon Welters for The New York Times                    沃莱本将对森林的热爱追溯到童年，那时他养蜘蛛、...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160308/t08zootop/" target="nyt-mirror">《疯狂动物城》：照进社会现实的动物乌托邦</a>
-</h2>
-<p>《疯狂动物城》讲述一只来自乡村的兔子不顾父母反对，梦想成为大都会里首个兔警官的故事。影片不仅风趣、发人深省，还使人们从颠覆角度重新看待动画电影中的陈词滥调。                Walt Disney Studios Motion Pictures                《疯狂动物城》中的朱迪·霍普斯，由金妮弗·古德温配音。                复活节还有几个星期才会到来，但是在宠物店里，今年对节日兔子的需求来得格外早，都是由于魅力无穷的动画电影《疯狂动物城》(Zootopia)，影片主角是一只勇敢的兔子，名叫朱迪·霍普斯(Judy Hopps)。她的狐狸搭档尼克·...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160308/t08tomlinson/" target="nyt-mirror">电子邮件之父汤姆林森逝世，他让邮件里有了@</a>
-</h2>
-<p>1971年，雷蒙德·汤姆林森发明了电子邮件，也把很少用到的价格符号@变成了互联网时代的永恒存在，改变了人类的交流方式。@被认为“足以定义计算机时代”。                    Raytheon BBN Technologies, via Associated Press                    “我常被问及当时是否明白自己在做什么？我会回答，是的，我很清楚自己在做什么。但我完全不知道它最终会带来什么影响，”雷蒙德·汤姆林森说到自己的想法。                    周六，雷蒙德·汤姆林森(Raymond Tomlinson)在自己位于马萨诸塞州林肯市的家...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
