@@ -21,7 +21,7 @@
 </h2>
 <p>世卫总干事陈冯富珍说，兹卡病毒同新生儿脑部畸形之间的联系还没有被完全确认，但不需要等到获得确切证据之后才建议孕妇不要到疫区旅行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_tennis_drug_sharapova_sponsors" target="bbc-mirror">莎娃药检未过关 知名品牌纷纷暂停赞助</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>联合国难民署表示，任何集体驱逐外国公民的协议都“不符合欧盟法律”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_caixin_censorship" target="bbc-mirror">“财新”发文揭露当局对新闻审查被删除</a>
 </h2>
