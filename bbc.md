@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taipei_comfort_women_museum" target="bbc-mirror">台湾慰安妇：逐渐凋零而且求偿道歉路迢迢</a>
+</h2>
+<p>在国际妇女节的那一天，台湾总统马英九为位于台北老城区迪化街的一座纪念馆揭牌启用，这就是台湾第一座以二战慰安妇为主题的纪念馆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_who_zika_warning" target="bbc-mirror">世卫组织建议孕妇不去兹卡病毒疫区旅行</a>
 </h2>
 <p>世卫总干事陈冯富珍说，兹卡病毒同新生儿脑部畸形之间的联系还没有被完全确认，但不需要等到获得确切证据之后才建议孕妇不要到疫区旅行。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>瑞典汽车制造商沃尔沃明年将要招聘100名普通上班族，让他们体验坐无人驾驶汽车上下班的感受。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_un_turkey_eu_migrants" target="bbc-mirror">联合国质疑欧盟与土耳其移民方案合法性</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 宜将剩勇还是危机四伏？</a>
 </h2>
 <p>张炜：习近平反腐是给中国老百姓的最后一线希望，但这个希望最终会破灭，继而对这个制度带来摧毁性打击。 韩德强：中国的国情需要好皇帝，习近平恰巧是明君。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_beiling_hk_bookstore" target="bbc-mirror">视频：香港书商桂敏海老友贝岭赴港调查其“失踪”事件</a>
-</h2>
-<p>美国籍中国“流亡作家”贝岭赴香港调查老朋友桂敏海“失踪”事件，就其目前调查发现，香港书商已有自我审查。他也称自行是民间力量。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
