@@ -50,13 +50,19 @@
 </h2>
 <p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinasea/" target="nyt-mirror">加速军事部署，中国向实际控制南海更近一步？</a>
 </h2>
 <p>中国的相关军事部署挑战了西太平洋二战以来的军力现状，意在建立远离本土的安全缓冲区。美国担忧若中国实现对南海的实际控制，可能导致地区军备竞赛。                Reuters                1月，中国人民解放军海军部队在永兴岛巡逻。                                    Pool photo by Ritchie B. Tongo                    中国在菲律宾巴拉望西部南海争议水域建立的人工岛屿。                                        Doug Mills/The New ...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09xp-ransom/" target="nyt-mirror">苹果Mac系统遭“勒索软件”病毒侵入</a>
+</h2>
+<p>加州资讯安全公司的分析师称，Mac系统的少部分用户感染了一种名为“勒索软件”的病毒。程序拒绝让用户开启部分文件，除非交纳赎金。苹果已经撤销了相关程序的安装许可。                Justin Lane/European Pressphoto Agency                纽约的一家苹果店。Mac用户面临针对他们操作系统的新安全威胁。                资讯安全专家首次证实，一种称作“勒索软件”(ransomware)的恶意软件，已成功入侵Mac操作系统，让苹果电脑长久以来备受用户青睐的安全形象打了折扣。不过专家也表示，这次攻击虽然引人注目，实际上只影响到...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160309/tc09take/" target="nyt-mirror">“凌波微步”的神奇甲虫（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/cc08kato/" target="nyt-mirror">日本百姓如何看待中国游客？</a>
 </h2>
 <p>来日本“爆买”的中国游客给日本经济注入推动力，也给当地人造成困扰。他们往往成群结队，大吵大嚷。日本如何能够协调中国游客跟日本百姓这两个“截然不同”的服务对象？                Chris Mcgrath/Getty Images                日本是中国游客最喜爱的目的地之一。去年2月，一群游客下了旅游大巴，等待进入一家免税商店。                                    Photo by Kato Yoshikazu                    日本著名药店松本清门口的上面用中文写着“热烈欢迎”。              ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160308/c08chinareserves/" target="nyt-mirror">中国2月外汇储备降幅收窄，资本外流放缓</a>
-</h2>
-<p>中国政府控制资本外流的措施逐渐生效，2月外汇储备下降286亿美元，好于预期。考虑到美元走弱及中国的贸易顺差，2月流出中国的资本约为900亿美元。                Andy Wong/Associated Press                周一，中国财政部长楼继伟（左）和部长助理许宏才出席新闻发布会。                香港——几乎没有几个经济数据像中国外汇储备那样，最近这么快地在国际金融市场上从默默无闻变为关注的核心，中国的外汇储备被广泛视为中国在避免本国货币的可能贬值上能坚持多久的最佳晴雨表。这些日子里，外汇储备的月度变化主要反映了中国公司和家庭由于担心国内...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
