@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_uk_china_animal_protection" target="bbc-mirror">岳雷任英国动物保护联盟首位华人形象大使</a>
+</h2>
+<p>英国野生动物保护联盟举行会议，中国三胞集团高级副总裁岳雷从联盟执行主席布莱基手中接过聘书，正式出任该联盟的形象大使。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_macedonia_migrants" target="bbc-mirror">移民危机：马其顿封锁巴尔干北上通道</a>
 </h2>
 <p>马其顿政府决定不再调允许任何移民越过马其顿和希腊边界进入马其顿，从而在实际上封锁了经过巴尔干地区北上欧洲的通道。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>菲律宾总统阿基诺宣布，将向日本租借5架军机，用于在菲律宾宣称拥有主权的南海海域及岛礁巡逻。此举很可能激怒中国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_scmp_censorship_china_media" target="bbc-mirror">香港《南华早报》微博微信帐号被删除</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国快餐连锁肯德基在西藏设立的分店开张一时成为国际媒体关注的消息。肯德基落户西藏的最初计划因受到达赖喇嘛反对而作罢，这也是此次该消息受到媒体关注的主要原因。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160309_press_review" target="bbc-mirror">英媒：凤凰涅般“雾都”唐山打造绿色城市</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>香港民主要求的主战场，既在街头，又在立法会。两地近在咫尺，都是硝烟弥漫。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_england_junior_doctors_48_hour_strike" target="bbc-mirror">不满政府决定 英国初级医生第三次大罢工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_weibo_celebrity_china" target="bbc-mirror">“中国网红排行榜”出炉引发网民热议</a>
 </h2>
 <p>谁是中国社交媒体平台微博上最有影响力的人？BBC国际媒体观察部研究2015年“中国网红排行榜”，介绍前五名上榜人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为什么出现在浙江团</a>
-</h2>
-<p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
