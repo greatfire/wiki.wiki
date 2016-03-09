@@ -50,11 +50,17 @@
 </h2>
 <p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinasea/" target="nyt-mirror">加速军事部署，中国向实际控制南海更近一步？</a>
 </h2>
 <p>中国的相关军事部署挑战了西太平洋二战以来的军力现状，意在建立远离本土的安全缓冲区。美国担忧若中国实现对南海的实际控制，可能导致地区军备竞赛。                Reuters                1月，中国人民解放军海军部队在永兴岛巡逻。                                    Pool photo by Ritchie B. Tongo                    中国在菲律宾巴拉望西部南海争议水域建立的人工岛屿。                                        Doug Mills/The New ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160309/c09trumpjapan/" target="nyt-mirror">特朗普炮轰日本操纵汇率冲击美国贸易</a>
+</h2>
+<p>特朗普在辩论中谴责日本，称它和中国一样正在冲击美国贸易。实际上日本经济停滞不前，日本威胁论早已不存在。特朗普的言论在日本引发不安，人们担心日美盟友关系受损。                Joe McNally/Getty Images                1987年唐纳德·特朗普在位于康涅狄格州格林威治的家中。                                                        1987年4月13日《时代》周刊的封面。                                        Agence France-Presse  ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160308/c08chinalawyer/" target="nyt-mirror">中国律师陈泰和获当局释放后赴美</a>
 </h2>
 <p>陈泰和在去年夏天中国当局镇压人权律师期间被捕，涉嫌山东颠覆国家政权等罪名，妻儿随后逃亡美国。本月初，当局结束了对他的监控，他得以在加州与家人团聚。                                陈泰和在北京。他在中国南部的桂林市遭到的监控，在结束这种状态后，陈泰和前往美国与家人团聚。                北京——一名中国律师、教授去年夏天在中国镇压人权律师期间遭到羁押。国际人权组织的信息及其本人的声明显示，他已在结束被监控的状态后前往美国。据对话基金会(Dui Hua Foundation)创始人康原(John Kamm)透露，45岁的律师陈泰和于3月1日在加州圣莱安...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160308/c08naturalize/" target="nyt-mirror">为阻止特朗普，墨西哥移民争相入籍美国</a>
-</h2>
-<p>特朗普的竞选言论惹恼了大量在美生活的墨西哥移民，为参加投票以阻止特朗普获胜，许多人选择申请入籍，人数创新高。墨西哥裔是美国最大的移民群体，但多年来入籍率较低。                Theo Stroomer for The New York Times                丹佛的一个入籍工作坊在散发学习材料。这个工作坊帮助合法居民成为美国公民。                                    Theo Stroomer for The New York Times                    霍滕西亚·维勒加斯和丈夫米格尔·加菲罗、她的孩子，...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
