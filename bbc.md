@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_china_cataracts_breakthrough" target="bbc-mirror">研究：干细胞再生治疗白内障获得重大突破</a>
+</h2>
+<p>科学家使用开创性的方法，利用干细胞再生技术，在眼内长出新的晶状体，在中国成功地为儿童进行了白内障治疗。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_taiwan_huangan" target="bbc-mirror">赴陆发展艺人黄安心肌梗塞紧急搭机回台</a>
 </h2>
 <p>长期居住在中国北京的台湾艺人黄安，因为突发心肌梗塞，在10日晚间凌晨回到台湾治疗,随即驱车前往台北市北投区的振兴医院，</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>据熟悉内情的前《南早》人士透露，《南早》中文网亦在中国大陆被屏蔽，让“两年多的努力和辛苦付诸东流”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_myanmar_politics_economy" target="bbc-mirror">缅甸新政府上台后“或重新考虑中缅大坝工程”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>面对部分西方国家的批评，张德江称中国拟定的新安全法“从中国国情和实际出发，为走中国特色国家安全道路夯实了法律基础。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_kfc_tibet" target="bbc-mirror">西藏首家肯德基快餐分店在拉萨开业</a>
 </h2>
 <p>十多年前就有计划进军西藏市场的美国快餐店肯德基（KFC），在西藏拉萨市开设了该地区首家分店。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_weibo_celebrity_china" target="bbc-mirror">“中国网红排行榜”出炉引发网民热议</a>
-</h2>
-<p>谁是中国社交媒体平台微博上最有影响力的人？BBC国际媒体观察部研究2015年“中国网红排行榜”，介绍前五名上榜人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
