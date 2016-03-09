@@ -75,7 +75,7 @@
 </h2>
 <p>国际评级机构穆迪3月2日将中国的经济展望从稳定下调至负面。此一消息在中国内外引发关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160309_hkreview_democracy_fight" target="bbc-mirror">香港观察：从街头到立法会的抗争</a>
 </h2>
