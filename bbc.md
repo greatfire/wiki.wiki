@@ -87,7 +87,7 @@
 </h2>
 <p>之前，初级医生曾在今年的1月和2月份举行过两次罢工，但是这次的罢工则是时间最长的一次。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_secutity_chinese_approach" target="bbc-mirror">张德江：中国新法中国特色 西方毋庸置喙</a>
 </h2>
