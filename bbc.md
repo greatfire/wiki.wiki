@@ -87,7 +87,7 @@
 </h2>
 <p>十多年前就有计划进军西藏市场的美国快餐店肯德基（KFC），在西藏拉萨市开设了该地区首家分店。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_weibo_celebrity_china" target="bbc-mirror">“中国网红排行榜”出炉引发网民热议</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taipei_comfort_women_museum" target="bbc-mirror">台湾慰安妇：逐渐凋零而且求偿道歉路迢迢</a>
 </h2>
