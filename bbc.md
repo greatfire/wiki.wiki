@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
+</h2>
+<p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taipei_comfort_women_museum" target="bbc-mirror">台湾慰安妇：逐渐凋零而且求偿道歉路迢迢</a>
 </h2>
 <p>在国际妇女节的那一天，台湾总统马英九为位于台北老城区迪化街的一座纪念馆揭牌启用，这就是台湾第一座以二战慰安妇为主题的纪念馆。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 胜利在望还是危机四伏？</a>
 </h2>
 <p>张炜：习近平反腐是给中国老百姓的最后一线希望，但这个希望最终会破灭，继而对这个制度带来摧毁性打击。  韩德强：中国的国情需要好皇帝，习近平恰巧是明君。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_ana_xijinping_anti_corruption" target="bbc-mirror">焦点：习近平反腐 宜将剩勇还是危机四伏？</a>
-</h2>
-<p>张炜：习近平反腐是给中国老百姓的最后一线希望，但这个希望最终会破灭，继而对这个制度带来摧毁性打击。 韩德强：中国的国情需要好皇帝，习近平恰巧是明君。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
