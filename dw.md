@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IA2m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：军队改革不会导致军事政变</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《世界报》驻华记者注意到了全国人大最新公布的十三五规划草案，其中提到了川藏铁路。作者指出，修建这条高原铁路将打破多项世界纪录，但是环保组织、流亡藏人以及邻国印度都对此感到忧心。</p>
+<p>
+"藏身在十三五规划草案第53页的四个汉字引起了外界的巨大关注：'川藏铁路'。这一被列入交通重点工程的项目，虽然在草案中只占了短短半句话的篇幅，却足以令前来参加全国人大的20名西藏代表感到欣喜。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19104852/17807174" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17807174_404,00.jpg" alt="Lhasa-Bahn" title="青藏铁路的选线相对平直。"></a>
+<p>青藏铁路的选线相对平直。</p>
+</div> <p>
+"自从青藏铁路2006年通车以来，数以百万计的游客涌向西藏。在翻越一些山口的路段，海拔高度甚至达到5000米。全长1956公里的青藏铁路，不仅仅是全球最长的高原铁路，也是工程史上的奇迹。而新规划的川藏铁路，其修建难度将更大。中铁二院主管川藏铁路勘察设计工作的副总工程师林世金对媒体表示，川藏铁路将是一条'巨型过山车'；线路将在平均高差2000米的山谷之间'八起八伏'。而且，与相对更为平直的青藏铁路不同，川藏铁路必须在山区辗转蛇行。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%88%90%E9%83%BD%E6%8B%89%E8%90%A8%E4%BF%AE%E9%93%81%E8%B7%AF-%E7%9D%A1%E4%B8%80%E5%A4%A7%E8%A7%89%E5%B0%B1%E8%83%BD%E5%88%B0%E8%A5%BF%E8%97%8F/a-19099819" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">成都拉萨修铁路 睡一大觉就能到西藏</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>曾几何时，进藏只能靠公路、飞机或腿。2006年青藏铁路开通，方便了人们进藏但也引发很大争议。如今第二条进藏铁路也要开工了。这会是否会提高藏区人民生活水平，还是给当地环境带来更大威胁？ (07.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%9B%E5%8A%9B%E6%94%B9%E9%9D%A9%E9%9D%A2%E9%9D%A2%E8%A7%82/a-19095600" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国军力改革面面观</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>虽然中国官方宣布，2016年的军费预算增长率将处于相对较低的7%左右。但很明显，这个国家正在从上到下的推行军队的扩张和现代化。美联社发表文章总结了中国军队当前正在发生的变化。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E-%E5%87%8F%E5%B0%91%E6%89%A9%E5%BC%A0%E6%80%A7%E4%BF%A1%E5%8F%B7/a-19094874" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军费预算增幅降低 减少扩张性信号？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+文章同时也指出，印度方面对修建川藏铁路的计划感到忧虑。"印度担心，这条可能将打破世界纪录的铁路，其背后存在着军事方面的考量。铁路从成都直抵拉萨，将来还能进一步延伸到喜马拉雅山区的边境口岸。在紧急情况下，中国军队将可以利用铁路直抵印度。"</p>
+<p>
+<b>《时代周报》网站</b>则刊登了一篇客席评论，关注了中国的军队改革。文章以"像美国人那样做"为题，指出自从毛泽东时代至今，陆军一直是解放军的核心力量，而现在他们将与海军、空军平起平坐，这堪称一次历史性的改革。</p>
+<p>
+"在几十年的历史中，解放军这一全球最大规模的军队曾经多次经历改革，不过之前的改革都局限于裁减兵员规模、打击军内腐败、限制部队经商。但是，此前的中国领导人都回避军队的体制性缺陷，而只是通过不断调高军事预算来确保军队的忠诚。全国人大日前刚刚宣布本年度军费预算增长7%。尽管这是近年来最低的增幅，但是军费预算里并不包括昂贵的退伍、裁减官兵的转业安置费用，这些费用都藏在其他政府部委的预算里。"</p>
+<p>
+作者接着指出，每年提高军事预算，可以让解放军拥有不断更新的武器装备；但对于现代战争而言，多军种的协同指挥才是最重要的。</p>
+<p>
+"解放军的基因里，并没有像美国军队的参谋长联席会议这样的东西。中国军队如果不能跨入这一阶段，就将依旧停留在20世纪。在这一背景下，习近平提出要大幅改革军队，并力争在2020年前完成。他的改革计划里有两大重点：各军种平起平坐、引入联合指挥部。"</p>
+<p>
+作者认为，让空军与海军能够同陆军平起平坐，意味着习近平必须打破现有结构、并削减陆军的重要性。"其他国家花了几十年的时间，才成功地实现了多军种联合指挥，但是习近平却只给解放军5年时间。就像其他领域的深入改革一样，军队改革中也会有获益者与失利者。一些分析人士甚至认为，这会引发军内的不安气氛。这并不仅仅是因为一些位高权重的将军们会成为失利者。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19104852/18870628" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870628_404,00.jpg" alt="China Spannungen im Chinesischen Meer J-15 Kampfjet" title="海军、空军今后将与陆军平起平坐。"></a>
+<p>海军、空军今后将与陆军平起平坐。</p>
+</div> <p>
+"但是，认为这一改革会引发军事政变的人，则完全想错了。习近平正在利用调整人事安排的有利时机，力图巩固军内的无条件忠诚。许多高级将领多年来一直在要求军事现代化改革，因此习近平的这次改革很有可能会成功。此前的中国领导人，一直以优先发展经济为由，挡回军队的现代化诉求；习近平现在改弦更张，使得他获得了军队的有力支持。"</p>
+<p>
+<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I9zs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慈善法呼之欲出 提国家安全、禁个人公募引争议</a>
 </h2>
 <p>
@@ -362,7 +438,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9Wr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">是突破还是根本没过关？</a>
 </h2>
@@ -875,54 +951,6 @@ rechts
 王毅在记者会最后回应有关中国外交的提问称，中国在国际上的地位越来越高，中国人的腰板越来越硬。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I8tj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）曾经的世界头号种子选手、俄罗斯网球明星莎拉波娃（Maria Scharapowa/莎娃）如今爆出在1月澳网公开赛中未能通过药检、被查出米曲肼（Meldonium）。</p>
-<p>
-莎拉波娃周一在洛杉矶的记者会上表示，米曲肼2016年1月1日刚被列入禁药名单，而她服药时没有注意到这一点。她主动放弃药检B样本检测，希望能“再得到一次机会”，“不想这样结束我的职业生涯”。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19100447/19100566" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19100566_404,00.jpg" alt="Marija Jurjewna Scharapowa positiv getestet" title="莎拉波娃在洛杉矶的记者会上"></a>
-<p>莎拉波娃在洛杉矶的记者会上</p>
-</div> <p>
-根据《世界反兴奋剂条例》规定，A样本检测结果为阳性的运动员有权立即要求对B样本进行检测；如果不提出要求，即视为放弃B样本检测。</p>
-<p>
-28岁的莎娃从3月12日起被国际网球联合会暂时禁赛。国际反兴奋剂组织主席里迪（Craig Reedie）对美联社说，被查出服用了米曲肼的运动员一般会受到一年禁赛处罚。不过，国际反兴奋剂组织会先等待国际网球联合会的调查结果。</p>
-<p>
-如果遭到较长时间禁赛，莎拉波娃将无法代表俄罗斯参加里约热内卢奥运会。这会让目前已经丑闻缠身的俄罗斯体坛雪上加霜。<br><br><strong>俄罗斯田径领域的兴奋剂丑闻</strong></p>
-<p>
-西德意志电视台（WDR）当地时间3月6日播出的一部专题纪录片展示了俄罗斯违反国际田联及国际反兴奋剂署（WADA）处罚规定的证据。俄罗斯田径运动员因违规使用兴奋剂已受到国际田联的禁赛处罚，并被警告如不改进将不得参加今年在里约热内卢举行的奥运会。</p>
-<p>
-这部长度为30分钟的纪录片显示，新上任的俄罗斯反兴奋剂署负责人安泽廖维奇（Julia Anzeliowitsch）有严重的失职行为。此外还有被禁教练继续执教，以及贩卖禁药牟利的现象。</p>
-<p>
-本周四和周五，国际田联将在蒙特卡洛就俄罗斯的兴奋剂问题开会磋商。俄罗斯体育部长穆特科（Witali Mutko）于上周六就对塔斯社表示，知道这部纪录片即将播出，他认为这是"人为的、政治化的指责"，并表示这不免让人怀疑媒体试图影响有关组织的重大决定。</p>
-<p>
-纪录片中展示的秘密电话录音表明，安泽廖维奇曾暗示一位运动员兴奋剂抽检的日期。"如果一位官员事先告诉运动员兴奋剂检查的时间，以规避检查，必须受到调查和纪律处分，包括撤职。"国际反兴奋剂组织协会（INADO）的主席德本习尔（Joseph de Pencier）表示："根据目前掌握的情况，俄罗斯运动员不应获得参加奥运会的资格。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19100447/18836879" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18836879_404,00.jpg" alt="WADA zum Russland Ausschluss Symbolbild " title="俄罗斯运动员无法参加国际赛事"></a>
-<p>俄罗斯运动员无法参加国际赛事</p>
-</div> <p>
-WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因兴奋剂丑闻被禁后，转到另一个城市继续担任教练。他的名字出现在俄罗斯参加田径世锦赛官方会议纪录的教练员名单上。</p>
-<p>
-此外，马来西亚国际田联委员会成员易卜拉欣（Karim Ibrahim）也受到指责。据说他指令一支在保加利亚受训的运动队抵制一次兴奋剂检测。提出这一指责的是马来西亚奥委会的官员巴拉格帕尔（Danyal Balagopal）。深陷犯罪丑闻的国际田联前主席迪亚克（Lamine Diack）因涉嫌兴奋剂检测作假、敲诈和洗钱在法国受到起诉，使得国际田联的声誉一落千丈。</p>
-<p>
-西德意志电视台的体育兴奋剂调查小组制作的两期揭露性节目，曝光了俄罗斯田坛的兴奋剂丑闻，促使国际田联2015年11月作出禁止俄罗斯田径运动员参加所有大型国际赛事的处罚。俄罗斯有关组织承诺实施深入改革，限期改进。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
