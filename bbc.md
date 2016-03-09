@@ -21,7 +21,7 @@
 </h2>
 <p>据朝鲜中央社周三（9号）消息，朝鲜最高领导人金正恩表示朝鲜已经将核弹头微型化，可以更适合安装在弹道导弹上。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
 </h2>
