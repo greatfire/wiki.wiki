@@ -27,7 +27,7 @@
 </h2>
 <p>之前，初级医生曾在今年的1月和2月份举行过两次罢工，但是这次的罢工则是时间最长的一次。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国共和党内总统参选人特朗普周三（9号）在密歇根州与密西西比州获得2场胜利，扩大提名战的领先优势。民主党总统参选人希拉里也赢得密西西比州的胜利，击败了佛蒙特州联邦参议员桑德斯。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_tsai_ing-wen_james-soong" target="bbc-mirror">蔡英文拜会前对手宋楚瑜 将务实看待两岸</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>谁是中国社交媒体平台微博上最有影响力的人？BBC国际媒体观察部研究2015年“中国网红排行榜”，介绍前五名上榜人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为什么出现在浙江团</a>
 </h2>
