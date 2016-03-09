@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">启发了苹果字体的书法家帕拉迪诺神父去世</a>
+</h2>
+<p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinacensor/" target="nyt-mirror">中国新闻审查公开化，财新传媒自述被删稿遭遇</a>
 </h2>
 <p>财新网对自身遭遇的新闻审查做了一次罕见的公开报道，称其网站刊登的一篇文章被中国政府删除，理由是“非法内容”。文章引用了政协委员关于公民表达权的观点。                Mike Clarke/Agence France-Presse — Getty Images                中国新闻机构财新传媒主编胡舒立。                                                        财新英文网站上一篇被删除的文章截屏。                    由一位中国知名记者领导的一家新闻机构拉响了审查和言论自由日益受到限制的...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160308/t08rugby/" target="nyt-mirror">当英国精英私立学校不再只属于精英</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>一年前的妇女节前夕，中国政府羁押五名女权活动人士，国际舆论哗然。一年后，针对她们的指控仍未撤销，但反家暴法终于获得通过，显示着中国社会曲折中的进步。                Courtesy of Li Tingting                国际妇女节前夕，李婷婷打扮成“铆钉工人萝西”，纪念她和其他四名女权主义者被羁押一周年。                北京——周一，李婷婷在Facebook上张贴了一张照片，在照片中，她打扮成二战期间美国妇女赋权的标志形象“铆钉工人萝西”(Rosie the Riveter)，举起拳头表示抗命——一年前，当局在国际妇女节的前夕羁押了她和其他...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160307/t07reagan/" target="nyt-mirror">美国前第一夫人南希·里根逝世，享年94岁</a>
-</h2>
-<p>南希·里根是美国第40任总统罗纳德·里根的妻子，这位气度不凡的第一夫人，不仅是丈夫的坚强后盾，自己也成了一位卓越的政治人物。她于周日在家中去世，享年94岁。                Teresa Zabala/The New York Times                1976年，里根夫妇在美国共和党全国大会上。                                    Hulton Archive/Getty Images                    1956年，里根夫妇在《白鲸记》的首映派对上。                              ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
