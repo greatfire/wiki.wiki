@@ -57,7 +57,7 @@
 </h2>
 <p>世卫总干事陈冯富珍说，兹卡病毒同新生儿脑部畸形之间的联系还没有被完全确认，但不需要等到获得确切证据之后才建议孕妇不要到疫区旅行。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_tennis_drug_sharapova_sponsors" target="bbc-mirror">莎娃药检未过关 知名品牌纷纷暂停赞助</a>
 </h2>
