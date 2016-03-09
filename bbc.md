@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160309_hkreview_democracy_fight" target="bbc-mirror">香港观察：从街头到立法会的抗争</a>
+</h2>
+<p>香港民主要求的主战场，既在街头，又在立法会。两地近在咫尺，都是硝烟弥漫。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
 </h2>
 <p>纳粹前看守受审，德国再次直面历史。反移民暴力时有发生，极右思潮有所抬头，现实也迫使德国反思：是否已经开始忘记过去？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国资深音乐制作人，有“披头士第五人”之称的乔治·马丁爵士逝世，享寿90岁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_ai_go_battle" target="bbc-mirror">与人工智能对战　韩国棋王第一局吞败</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160308_uk_eu_bank_carney" target="bbc-mirror">英央行行长：英国脱欧将伤及英国经济</a>
 </h2>
 <p>英国央行行长卡尼表示，英国可能退出欧盟将是影响英国金融稳定的最大国内风险，并有可能加大预先存在的金融稳定性风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_iran_missiles" target="bbc-mirror">伊朗军演试射弹道导弹称展示&quot;威慑力&quot;</a>
-</h2>
-<p>伊朗“革命卫队”发表声明说，试射显示了伊朗的威慑力，以及伊朗抵抗任何针对伊朗伊斯兰革命和国家主权威胁的能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
