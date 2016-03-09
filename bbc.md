@@ -27,7 +27,7 @@
 </h2>
 <p>台湾的宪兵爆出进入民宅办案，引发了台湾白色恐怖重现的争议，是否记忆已经远去？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_beatles_george_martin_dies" target="bbc-mirror">披头士乐队制作人乔治·马丁爵士逝世</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taipei_comfort_women_museum" target="bbc-mirror">台湾慰安妇：逐渐凋零而且求偿道歉路迢迢</a>
 </h2>
