@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_scmp_censorship_china_media" target="bbc-mirror">香港《南华早报》微博微信帐号被删除</a>
+</h2>
+<p>据熟悉内情的前《南早》人士透露，《南早》中文网亦在中国大陆被屏蔽，让“两年多的努力和辛苦付诸东流”。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_myanmar_politics_economy" target="bbc-mirror">缅甸新政府上台后“或重新考虑中缅大坝工程”</a>
 </h2>
 <p>缅甸民主联盟的经济顾问说，新政府上台后有可能会重新考虑一项由中国资助，且极具争议的密松水电站工程。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>国际评级机构穆迪3月2日将中国的经济展望从稳定下调至负面。此一消息在中国内外引发关注。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160309_hkreview_democracy_fight" target="bbc-mirror">香港观察：从街头到立法会的抗争</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>之前，初级医生曾在今年的1月和2月份举行过两次罢工，但是这次的罢工则是时间最长的一次。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_secutity_chinese_approach" target="bbc-mirror">张德江：中国新法中国特色 西方毋庸置喙</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>美国共和党内总统参选人特朗普周三（9号）在密歇根州与密西西比州获得2场胜利，扩大提名战的领先优势。民主党总统参选人希拉里也赢得密西西比州的胜利，击败了佛蒙特州联邦参议员桑德斯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_tsai_ing-wen_james-soong" target="bbc-mirror">蔡英文拜会前对手宋楚瑜 将务实看待两岸</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>谁是中国社交媒体平台微博上最有影响力的人？BBC国际媒体观察部研究2015年“中国网红排行榜”，介绍前五名上榜人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为什么出现在浙江团</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国国防部官员说，美国正与澳大利亚就在澳洲北领地设立远程轰炸机基地举行磋商。该基地的设立将使南海的争议岛礁进入美军的打击范围，此举可能进一步引发美中的紧张关系。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_us_zte_sanction" target="bbc-mirror">中兴通讯发公告明确美国制裁影响范围</a>
-</h2>
-<p>中国通信设备巨头中兴向深圳与香港交易所提交公告，明确美国商务部的制裁措施对其供应链的影响。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
