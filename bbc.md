@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_england_junior_doctors_48_hour_strike" target="bbc-mirror">不满政府决定 英国初级医生第三次大罢工</a>
+</h2>
+<p>之前，初级医生曾在今年的1月和2月份举行过两次罢工，但是这次的罢工则是时间最长的一次。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
 </h2>
 <p>纳粹前看守受审，德国再次直面历史。反移民暴力时有发生，极右思潮有所抬头，现实也迫使德国反思：是否已经开始忘记过去？</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾新任总统蔡英文，9号拜会前总统竞争对手宋楚瑜。双方闭门会谈100分钟后，召开记者会，盼“共创新局”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_kfc_tibet" target="bbc-mirror">西藏首家肯德基快餐分店在拉萨开业</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>美国国防部官员说，美国正与澳大利亚就在澳洲北领地设立远程轰炸机基地举行磋商。该基地的设立将使南海的争议岛礁进入美军的打击范围，此举可能进一步引发美中的紧张关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_us_zte_sanction" target="bbc-mirror">中兴通讯发公告明确美国制裁影响范围</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160308_uk_eu_bank_carney" target="bbc-mirror">英央行行长：脱离欧盟或加大英经济风险</a>
-</h2>
-<p>英国央行行长卡尼表示，英国可能退出欧盟将是影响英国金融稳定的最大国内风险，并有可能加大预先存在的金融稳定性风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160308_uk_eu_bank_carney" target="bbc-mirror">英央行行长：英国脱欧将伤及英国经济</a>
 </h2>
 <p>英国央行行长卡尼表示，英国可能退出欧盟将是影响英国金融稳定的最大国内风险，并有可能加大预先存在的金融稳定性风险。</p>
 <p>
