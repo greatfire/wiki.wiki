@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_macedonia_migrants" target="bbc-mirror">移民危机：马其顿封锁巴尔干北上通道</a>
+</h2>
+<p>马其顿政府决定不再调允许任何移民越过马其顿和希腊边界进入马其顿，从而在实际上封锁了经过巴尔干地区北上欧洲的通道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_philippines_japan_planes" target="bbc-mirror">菲总统：将向日本租借5架军机巡航南海</a>
 </h2>
 <p>菲律宾总统阿基诺宣布，将向日本租借5架军机，用于在菲律宾宣称拥有主权的南海海域及岛礁巡逻。此举很可能激怒中国。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>台湾新任总统蔡英文，9号拜会前总统竞争对手宋楚瑜。双方闭门会谈100分钟后，召开记者会，盼“共创新局”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_kfc_tibet" target="bbc-mirror">西藏首家肯德基快餐分店在拉萨开业</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为何出现在浙江团</a>
 </h2>
 <p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_nkorea_miniature_nuclear_warhead" target="bbc-mirror">金正恩宣称朝鲜已将核弹头微型化</a>
-</h2>
-<p>据朝鲜中央社周三（9号）消息，朝鲜最高领导人金正恩表示朝鲜已经将核弹头微型化，可以更适合安装在弹道导弹上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
