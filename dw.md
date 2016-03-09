@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I9xH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“欧盟对土耳其来说早就吸引力不再”</a>
+</h2>
+<p>
+<p>
+<strong>德国之声：欧盟峰会中，土耳其入盟议题有重新摆到桌面。多年来这一问题一直没有进展。现在，土耳其的入盟进程会获得新的动力吗？</strong></p>
+<p>
+克里斯蒂安·布拉克尔（Kristian Brakel)：和过去几年比肯定会有一点儿新的动力。但是不应对此有过高期望。我想，土耳其和欧盟之所以入盟要求都比较泰然，是因为双方都知道中短期里这是不可能的。</p>
+<p>
+<strong>德国之声：为什么不现实？</strong></p>
+<p>
+克里斯蒂安·布拉克尔：有多个原因。一是欧盟目前根本无法接收新成员国，而是出于暂停接收状态，甚至无法接收它希望加强联系的巴尔干国家。这主要是出于欧盟现在面临的内部原因。申根区受到威胁，之前欧元区也处于危急之中。英国如今还在讨论是否退欧。现在的欧盟和２０年前土耳其希望加入的欧盟已经完全不同。此外，安卡拉也不愿意布鲁塞尔方面对土耳其内政指手划脚。这也包括土耳其总统埃尔多安。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19104511/19102698" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19102698_401,00.jpg" alt="Türkei Istanbul modernes Geschäftszentrum Levent" title="伊斯坦布尔现代化商业区"></a>
+<p>伊斯坦布尔现代化商业区</p>
+</div> 
+<p>
+<strong>德国之声：听起来土耳其不能成为欧盟成员好像完全是因为欧盟。在哪些方面土耳其存在不足呢？</strong></p>
+<p>
+克里斯蒂安·布拉克尔：有很多方面。总体来说，每个入盟候选国都必须调整政策，使之适合欧盟法规。从垃圾处理到司法独立、新闻自由以及共同的人权标准。在所有这些方面，土耳其都有非常多需要改进的地方。目前首先是对土耳其对库尔德人的军事行动，当然还有新闻自由问题。从周末的事件中我们可以看到后者受到多大的威胁。</p>
+<p>
+<strong>德国之声：您指的是什么呢？</strong></p>
+<p>
+克里斯蒂安·布拉克尔：一是国家接管亲葛兰运动的《时代报》（Zaman），二是本周二接管土耳其吉汉通讯社（CIHAN）。这些都不是个别的事件，而是过去数月里土耳其政府试图封杀与葛兰运动和库尔德运动有关的所有媒体的系列事件之一。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19104511/18704157" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18704157_404,00.jpg" alt="Kristian Brakel" title="克里斯蒂安·布拉克尔（Kristian Brakel)："></a>
+<p>克里斯蒂安·布拉克尔（Kristian Brakel)：</p>
+</div> 
+<p>
+<strong>德国之声：有鉴于土耳其政府的这些行为，欧盟现在巴结土耳其是不是具有讽刺意味？</strong></p>
+<p>
+克里斯蒂安·布拉克尔：是有点困难。外交政策也是由利益决定的。控制难民危机当然符合欧盟的利益。如果不这样做，我们将失去欧盟这个政治联盟，一个不仅仅是该区域内互相提供补贴的联盟。从这个角度说，现在和土耳其的往来很有意义。改善在土耳其生活的难民的状况也非常有意义。不能允许出现的是，土耳其利用这些条件敲诈欧盟或者欧盟对土耳其侵犯人权的问题突然视而不见。希望等到大家签字画押后，情况会有所改变。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I9vW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："流亡现在依旧在继续"</a>
 </h2>
 <p>
@@ -259,7 +307,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9Wr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">是突破还是根本没过关？</a>
 </h2>
@@ -856,47 +904,6 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I8z4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚：尽全力解开失联飞机谜团</a>
-</h2>
-<p>
-<p>
-（德国之声中文网） 马来西亚国会下议院议长班潘迪卡尔·阿明·穆利亚（Pandikar Amin）对失联客机MH370乘客和机组人员的家属表示慰问。他说："我们希望包括50名马来西亚人在内的239人的家属保持坚强。"</p>
-<p>
-马来西亚总理纳吉布（Najib Razak）表示，马来西亚不会放弃找到MH370遗骸的希望。他说："目前的搜索行动预计今年晚些时候完成，我们仍然相信能够在12万平方公里的调查区域里找到MH370。"</p>
-<p>
-纳吉布说，根据洋流漂移模式，去年在法属留尼汪岛（French Reunion Island)发现的飞机碎片是飞机在南印度洋坠毁的又一证据。他说，如果在现有搜索领域不能发现该机，马拉西亚、澳大利亚和中国将举行三方会谈，决定今后该怎么办。"我们承诺将尽全力为失踪者的亲属们解开这个谜团。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19100778/19097518" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097518_404,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 "></a>
-
-</div> 
-<p>
-从吉隆坡飞往北京的MH370客机上大部分乘客都是中国人。许多家庭迄今无法接受他们的亲人已经死去。一些乘客家属已经诉诸法律。上周，12名该航班乘客的家属周五正式起诉马航和马来西亚政府，其中包括一名俄罗斯和一名中国乘客的家人，其余家庭来自马来西亚。除了起诉马航之外，马来西亚政府以及事发当时马来西亚民用航空和海军的负责人也都成为被告。另一些家属已经接受了马航提出的赔偿方案，还有一些家庭仍在讨论下一步该怎么办。</p>
-<p>
-<strong>客机今后必须装配定位仪</strong></p>
-<p>
-为了避免再次出现MH370这样的客机失踪事件，联合国特别组织--国际民用航空组织ICAO将引入更为严格的规定，其中包括客机及后必须装配定位仪，以便在紧急情况下每分钟都能了解到飞机的位置。驾驶舱中的记录仪将可以录音25小时，以便记录下飞机个阶段的情况。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19100778/19088986" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19088986_404,00.jpg" alt="Mosambik Gefundenes Wrackteil Untersuchung in Australien Flug MH370" title="莫桑比克海边发现的疑似MH370机体碎片"></a>
-<p>莫桑比克海边发现的疑似MH370机体碎片</p>
-</div> 
-<p>
-国际民用航空组织的新规定将立即开始贯彻，最迟至2021年将完全得到贯彻。该组织理事会主席阿留（Olumuyiwa Benard Aliu）在加拿大蒙特利尔表示，执行这样的规定后，可以立刻在方圆6海里的范围内对失事地点定位，调查者可以更快得到飞行记录仪数据，更好地展开搜救行动。</p>
-<p>
-最近，一名美国人称在东南非洲的莫桑比克海边发现一块疑似MH370机体碎片。该物体已经被送往澳大利亚进行检验。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
