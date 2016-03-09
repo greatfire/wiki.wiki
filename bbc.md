@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_philippines_japan_planes" target="bbc-mirror">菲总统：将向日本租借5架军机巡航南海</a>
+</h2>
+<p>菲律宾总统阿基诺宣布，将向日本租借5架军机，用于在菲律宾宣称拥有主权的南海海域及岛礁巡逻。此举很可能激怒中国。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_scmp_censorship_china_media" target="bbc-mirror">香港《南华早报》微博微信帐号被删除</a>
 </h2>
 <p>据熟悉内情的前《南早》人士透露，《南早》中文网亦在中国大陆被屏蔽，让“两年多的努力和辛苦付诸东流”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>拥有700万居民的唐山市由于有唐钢，是中国雾霾污染最严重的城市之一。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160309_focusonchina_moody_china" target="bbc-mirror">透视中国：穆迪下调中国展望是“历史笑话”？</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>面对部分西方国家的批评，张德江称中国拟定的新安全法“从中国国情和实际出发，为走中国特色国家安全道路夯实了法律基础。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_nkorea_miniature_nuclear_warhead" target="bbc-mirror">金正恩宣称朝鲜已将核弹头微型化</a>
 </h2>
 <p>据朝鲜中央社周三（9号）消息，朝鲜最高领导人金正恩表示朝鲜已经将核弹头微型化，可以更适合安装在弹道导弹上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_australia_bombers_base" target="bbc-mirror">美国官员：美澳正磋商北领地设轰炸机基地</a>
-</h2>
-<p>美国国防部官员说，美国正与澳大利亚就在澳洲北领地设立远程轰炸机基地举行磋商。该基地的设立将使南海的争议岛礁进入美军的打击范围，此举可能进一步引发美中的紧张关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
