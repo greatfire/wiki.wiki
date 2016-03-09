@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09xp-flyingbat/" target="nyt-mirror">迎面飞来的棒球棒与一位父亲的本能</a>
+</h2>
+<p>在一场棒球大联盟的春季训练赛中，佛罗里达州的一位父亲在看台上为儿子挡下了一只突然飞来的球棒，这一瞬间被摄影师神奇地捕捉到。照片在社交网络上迅速走红。                Christopher Horner/Pittsburgh Tribune-Review                周六，佛罗里达，肖恩·坎宁安在棒球春训赛中为儿子挡下了一只飞来的球棒。                “过去24小时失控了。”肖恩·坎宁安(Shaun Cunningham)说，他是一位37岁的父亲，周六，他在棒球看台上为儿子挡住了一只飞来的球棒，随后登上了各大新闻标题，被称为"英雄"。当时，那只球...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">启发了苹果字体的书法家帕拉迪诺神父去世</a>
 </h2>
 <p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160308/t08sharapova/" target="nyt-mirror">网球明星莎拉波娃承认被检出服用违禁药品</a>
 </h2>
 <p>网球明星莎拉波娃发表声明，承认自己在澳网赛事期间被发现服用违规药品。这是一种新近被列为禁药的物质，她称出于医疗原因长期服用该药。莎拉波娃已暂停参加赛事。                Kevork Djansezian/Getty Images                莎拉波娃称，她的一项违禁药物的检测呈阳性。她将暂时停赛，等待处理结果。                                    Mast Irham/European Pressphoto Agency                    莎拉波娃在今年早些时候的澳网公开赛中晋级八强，之后她未能通过药检。 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160308/c08chinawomen/" target="nyt-mirror">中国女权人士庆祝胜利，不忘抗争</a>
-</h2>
-<p>一年前的妇女节前夕，中国政府羁押五名女权活动人士，国际舆论哗然。一年后，针对她们的指控仍未撤销，但反家暴法终于获得通过，显示着中国社会曲折中的进步。                Courtesy of Li Tingting                国际妇女节前夕，李婷婷打扮成“铆钉工人萝西”，纪念她和其他四名女权主义者被羁押一周年。                北京——周一，李婷婷在Facebook上张贴了一张照片，在照片中，她打扮成二战期间美国妇女赋权的标志形象“铆钉工人萝西”(Rosie the Riveter)，举起拳头表示抗命——一年前，当局在国际妇女节的前夕羁押了她和其他...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
