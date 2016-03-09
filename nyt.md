@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/cc10education/" target="nyt-mirror">文革后的留学梦：回忆巫宁坤</a>
+</h2>
+<p>“我归来、我受难、我幸存”，现居美国的国际关系学院教授巫宁坤用这九个字概括他的人生。他的经历也令本文作者对生活、对文学、对知识分子的受难殉道有了新的体悟。                                1993年2月，巫宁坤到芝加哥参加回忆录《一滴泪》的推广活动，作者一家为其举行庆祝派对。                                                        2011年，本文作者与巫宁坤在他居住的老年公寓楼下合影。巫宁坤称这里为“一室一厅藏拙处”。                    1983年我考入国际关系学院英文专业研究生时，导师巫...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160310/c10chinazika/" target="nyt-mirror">病毒学家警告称台湾海南面临兹卡传播风险</a>
+</h2>
+<p>英国知名病毒学家警告称，最易传播兹卡病毒的埃及斑蚊在台湾和海南都有滋生，两地面临病毒传播风险。中国内地城市相对安全，但病毒可能经性行为向北传播。                Felipe Dana/Associated Press                巴西累西腓Fiocruz研究所，透过显微镜观察一只埃及伊蚊。                香港——据一位著名病毒学家的说法，台湾及中国大陆南部的海南岛省出现快速传播的兹卡病毒本土流行病例的风险，比中国内地任何地方都要大。台湾和海南都有埃及伊蚊(Aedes aegypti)，这种蚊子被认为是兹卡病毒的主要载体。最近几个月里，兹卡病毒仅...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09xp-flyingbat/" target="nyt-mirror">迎面飞来的棒球棒与一位父亲的本能</a>
 </h2>
 <p>在一场棒球大联盟的春季训练赛中，佛罗里达州的一位父亲在看台上为儿子挡下了一只突然飞来的球棒，这一瞬间被摄影师神奇地捕捉到。照片在社交网络上迅速走红。                Christopher Horner/Pittsburgh Tribune-Review                周六，佛罗里达，肖恩·坎宁安在棒球春训赛中为儿子挡下了一只飞来的球棒。                “过去24小时失控了。”肖恩·坎宁安(Shaun Cunningham)说，他是一位37岁的父亲，周六，他在棒球看台上为儿子挡住了一只飞来的球棒，随后登上了各大新闻标题，被称为"英雄"。当时，那只球...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160308/tc08tb-eclipse/" target="nyt-mirror">在“时光倒流”中领略一场日全食（英文）</a>
 </h2>
 <p>周三，西太平洋将迎来日全食天象。日食将于当地时间3月9日发生，随后跨越日界线，在当地时间3月8日结束。中国南部可观测到日偏食。（中文网欢迎读者试译本文。）                NASA                3月9日的日食期间，月球将在太平洋留下部分阴影。                                    Beawiharta/Reuters                    印度尼西亚的一名高中生测试自己制作的保护眼镜，这是为周三观测日食所准备的。                                        NASA        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160308/t08rugby/" target="nyt-mirror">英国顶尖私立学校尝试“去精英化”</a>
-</h2>
-<p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/c08korea/" target="nyt-mirror">要求返朝的脱北者向越南驻韩使馆申请庇护</a>
-</h2>
-<p>金莲姬是唯一一名公开表示想返回朝鲜的脱北者。她前往首尔的越南大使馆，要求对方以难民身份收留她，帮助她返回朝鲜。韩国政府坚称帮助该国公民逃往朝鲜是违法的。                Jean Chung for The New York Times                金莲姬在她工作的韩国永川工厂，摄于去年。为了重返朝鲜，她向越南大使馆提出了政治庇护请求。                                    Jean Chung for The New York Times                    金莲姬在位于韩国永川的宿舍中，因回忆起在朝鲜的家庭而...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
