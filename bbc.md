@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_kfc_tibet_media" target="bbc-mirror">焦点：肯德基西藏开分店为何倍受媒体关注？</a>
+</h2>
+<p>美国快餐连锁肯德基在西藏设立的分店开张一时成为国际媒体关注的消息。肯德基落户西藏的最初计划因受到达赖喇嘛反对而作罢，这也是此次该消息受到媒体关注的主要原因。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160309_press_review" target="bbc-mirror">英媒：凤凰涅般“雾都”唐山打造绿色城市</a>
 </h2>
 <p>拥有700万居民的唐山市由于有唐钢，是中国雾霾污染最严重的城市之一。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>人工智能与世界围棋冠军──韩国棋手李世乭的棋王争霸战周三迎来首战，人工智能取得第一胜。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_election_trump_michigan" target="bbc-mirror">2016美国大选：特朗普再赢两州初选</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>中国通信设备巨头中兴向深圳与香港交易所提交公告，明确美国商务部的制裁措施对其供应链的影响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
 </h2>
 <p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taipei_comfort_women_museum" target="bbc-mirror">台湾慰安妇：逐渐凋零而且求偿道歉路迢迢</a>
-</h2>
-<p>在国际妇女节的那一天，台湾总统马英九为位于台北老城区迪化街的一座纪念馆揭牌启用，这就是台湾第一座以二战慰安妇为主题的纪念馆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
