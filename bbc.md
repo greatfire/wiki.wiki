@@ -99,7 +99,7 @@
 </h2>
 <p>人工智能与世界围棋冠军──韩国棋手李世乭的棋王争霸战周三迎来首战，人工智能取得第一胜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_election_trump_michigan" target="bbc-mirror">2016美国大选：特朗普再赢两州初选</a>
 </h2>
