@@ -63,7 +63,7 @@
 </h2>
 <p>国际评级机构穆迪3月2日将中国的经济展望从稳定下调至负面。此一消息在中国内外引发关注。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160309_hkreview_democracy_fight" target="bbc-mirror">香港观察：从街头到立法会的抗争</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>之前，初级医生曾在今年的1月和2月份举行过两次罢工，但是这次的罢工则是时间最长的一次。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_secutity_chinese_approach" target="bbc-mirror">张德江：中国新法中国特色 西方毋庸置喙</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>纳粹前看守受审，德国再次直面历史。反移民暴力时有发生，极右思潮有所抬头，现实也迫使德国反思：是否已经开始忘记过去？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_white_terror" target="bbc-mirror">台湾特写：白色恐怖 哭泣的山丘与静默的墓碑</a>
 </h2>
