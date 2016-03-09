@@ -32,7 +32,7 @@
 </h2>
 <p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinasea/" target="nyt-mirror">加速军事部署，中国向实际控制南海更近一步？</a>
 </h2>
