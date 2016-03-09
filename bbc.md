@@ -51,7 +51,7 @@
 </h2>
 <p>在国际妇女节的那一天，台湾总统马英九为位于台北老城区迪化街的一座纪念馆揭牌启用，这就是台湾第一座以二战慰安妇为主题的纪念馆。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_who_zika_warning" target="bbc-mirror">世卫组织建议孕妇不去兹卡病毒疫区旅行</a>
 </h2>
