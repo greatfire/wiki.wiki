@@ -21,7 +21,7 @@
 </h2>
 <p>长期居住在中国北京的台湾艺人黄安，因为突发心肌梗塞，在10日晚间凌晨回到台湾治疗,随即驱车前往台北市北投区的振兴医院，</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_macedonia_migrants" target="bbc-mirror">移民危机：马其顿封锁巴尔干北上通道</a>
 </h2>
