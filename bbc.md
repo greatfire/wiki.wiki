@@ -99,7 +99,7 @@
 </h2>
 <p>台湾新任总统蔡英文，9号拜会前总统竞争对手宋楚瑜。双方闭门会谈100分钟后，召开记者会，盼“共创新局”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_kfc_tibet" target="bbc-mirror">西藏首家肯德基快餐分店在拉萨开业</a>
 </h2>
