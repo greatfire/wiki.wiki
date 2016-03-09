@@ -21,7 +21,7 @@
 </h2>
 <p>美国共和党内总统参选人特朗普周三（9号）在密歇根州与密西西比州获得2场胜利，扩大提名战的领先优势。民主党总统参选人希拉里也赢得密西西比州的胜利，击败了佛蒙特州联邦参议员桑德斯。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_tsai_ing-wen_james-soong" target="bbc-mirror">蔡英文拜会前对手宋楚瑜 将务实看待两岸</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在国际妇女节的那一天，台湾总统马英九为位于台北老城区迪化街的一座纪念馆揭牌启用，这就是台湾第一座以二战慰安妇为主题的纪念馆。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_who_zika_warning" target="bbc-mirror">世卫组织建议孕妇不去兹卡病毒疫区旅行</a>
 </h2>
