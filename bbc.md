@@ -45,7 +45,7 @@
 </h2>
 <p>英国资深音乐制作人，有“披头士第五人”之称的乔治·马丁爵士逝世，享寿90岁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_ai_go_battle" target="bbc-mirror">与人工智能对战　韩国棋王第一局吞败</a>
 </h2>
