@@ -69,7 +69,7 @@
 </h2>
 <p>拥有700万居民的唐山市由于有唐钢，是中国雾霾污染最严重的城市之一。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160309_focusonchina_moody_china" target="bbc-mirror">透视中国：穆迪下调中国展望是“历史笑话”？</a>
 </h2>
