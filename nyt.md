@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160308/t08rugby/" target="nyt-mirror">当英国精英私立学校不再只属于精英</a>
+</h2>
+<p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinasea/" target="nyt-mirror">加速军事部署，中国向实际控制南海更近一步？</a>
 </h2>
 <p>中国的相关军事部署挑战了西太平洋二战以来的军力现状，意在建立远离本土的安全缓冲区。美国担忧若中国实现对南海的实际控制，可能导致地区军备竞赛。                Reuters                1月，中国人民解放军海军部队在永兴岛巡逻。                                    Pool photo by Ritchie B. Tongo                    中国在菲律宾巴拉望西部南海争议水域建立的人工岛屿。                                        Doug Mills/The New ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/cc07xp-berniebaby/" target="nyt-mirror">和美国大选“伯尼宝宝”说再见（英文）</a>
 </h2>
 <p>曾因扮演美国民主党总统候选人伯尼·桑德斯而在网络走红的"伯尼宝宝"于上月夭折。他的家人在网上公布了死讯，称死因为婴儿猝死综合症。（中文网欢迎读者试译本文。）                Evan Vucci/Associated Press                2月，当时3个月大的“伯尼宝宝”和伯尼·桑德斯在拉斯维加斯的集会上。                摘要：曾因扮演美国民主党总统候选人伯尼·桑德斯(Bernie Sanders)而在社交网络上走红的"伯尼宝宝"(Bernie Baby)于2月25日夭折。他只有4他的家人近日在Facebook上公布了这一消息，称他的死因为婴儿...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160307/c07plane/" target="nyt-mirror">一个人独自搜寻MH370的旅程</a>
-</h2>
-<p>出于对失踪飞机命运的好奇，并被没有获得答案的家庭所触动，美国律师吉布森踏上了独自搜寻MH370下落的旅程。他在莫桑比克发现的疑似残骸，会带领我们接近真相吗？                Blaine Alan Gibson                布莱恩·艾伦·吉布森在莫桑比克的一处海岸所发现的飞机残骸。调查人员正在核实此残骸是否属于两年前失踪后坠毁的马来西亚航空公司MH370航班。                香港——马来西亚航空公司大约两年前消失的那架飞机的搜寻工作涉及到很多艘船只，它们扫描了印度洋海底数千平方英里的范围。但是几个月来最有希望的进展，来自一个人单枪匹马的搜寻工作。...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
