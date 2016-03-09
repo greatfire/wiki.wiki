@@ -122,7 +122,7 @@
 </h2>
 <p>金莲姬是唯一一名公开表示想返回朝鲜的脱北者。她前往首尔的越南大使馆，要求对方以难民身份收留她，帮助她返回朝鲜。韩国政府坚称帮助该国公民逃往朝鲜是违法的。                Jean Chung for The New York Times                金莲姬在她工作的韩国永川工厂，摄于去年。为了重返朝鲜，她向越南大使馆提出了政治庇护请求。                                    Jean Chung for The New York Times                    金莲姬在位于韩国永川的宿舍中，因回忆起在朝鲜的家庭而...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160308/t08qna/" target="nyt-mirror">晒太阳获取维生素D的正确方法</a>
 </h2>
