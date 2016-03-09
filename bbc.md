@@ -27,13 +27,13 @@
 </h2>
 <p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为何出现在浙江团</a>
 </h2>
 <p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_nkorea_miniature_nuclear_warhead" target="bbc-mirror">金正恩宣称朝鲜已将核弹头微型化</a>
 </h2>
