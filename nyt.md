@@ -38,7 +38,7 @@
 </h2>
 <p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinacensor/" target="nyt-mirror">中国新闻审查公开化，财新传媒自述被删稿遭遇</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>中国的相关军事部署挑战了西太平洋二战以来的军力现状，意在建立远离本土的安全缓冲区。美国担忧若中国实现对南海的实际控制，可能导致地区军备竞赛。                Reuters                1月，中国人民解放军海军部队在永兴岛巡逻。                                    Pool photo by Ritchie B. Tongo                    中国在菲律宾巴拉望西部南海争议水域建立的人工岛屿。                                        Doug Mills/The New ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09xp-ransom/" target="nyt-mirror">苹果Mac系统遭“勒索软件”病毒侵入</a>
 </h2>
