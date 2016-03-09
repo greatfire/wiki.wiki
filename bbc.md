@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_election_trump_michigan" target="bbc-mirror">2016美国大选：特朗普再赢两州初选</a>
+</h2>
+<p>美国共和党内总统参选人特朗普周三（9号）在密歇根州与密西西比州获得2场胜利，扩大提名战的领先优势。民主党总统参选人希拉里也赢得密西西比州的胜利，击败了佛蒙特州联邦参议员桑德斯。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_tsai_ing-wen_james-soong" target="bbc-mirror">蔡英文拜会前对手宋楚瑜 将务实看待两岸</a>
 </h2>
 <p>台湾新任总统蔡英文，9号拜会前总统竞争对手宋楚瑜。双方闭门会谈100分钟后，召开记者会，盼“共创新局”。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国通信设备巨头中兴向深圳与香港交易所提交公告，明确美国商务部的制裁措施对其供应链的影响。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_caixin_censorship" target="bbc-mirror">“财新”发文揭露当局对新闻审查被删除</a>
 </h2>
 <p>中国最著名的记者胡舒立领导的新闻机构对审查制度以及遏制言论自由发出警示，其报道引用的熟悉情况的消息来源就是该媒体自己。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_100w_calculator_vj_2016" target="bbc-mirror">网上互动：妇女节测试你到底有多平等？</a>
-</h2>
-<p>“三八妇女节”，又被称为“联合国妇女权益和国际和平日”，请用BBC的计算器查看你的国家在男女差距方面的情况，以及在大局面下你所处的位置。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
