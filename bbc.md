@@ -69,7 +69,7 @@
 </h2>
 <p>纳粹前看守受审，德国再次直面历史。反移民暴力时有发生，极右思潮有所抬头，现实也迫使德国反思：是否已经开始忘记过去？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_white_terror" target="bbc-mirror">台湾特写：白色恐怖 哭泣的山丘与静默的墓碑</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>谁是中国社交媒体平台微博上最有影响力的人？BBC国际媒体观察部研究2015年“中国网红排行榜”，介绍前五名上榜人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为什么出现在浙江团</a>
 </h2>
