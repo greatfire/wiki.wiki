@@ -75,7 +75,7 @@
 </h2>
 <p>“三八妇女节”，又被称为“联合国妇女权益和国际和平日”，请用BBC的计算器查看你的国家在男女差距方面的情况，以及在大局面下你所处的位置。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160308_coc_taiwan_space" target="bbc-mirror">大家谈中国：台湾还有多少一厢情愿的闪躲空间？</a>
 </h2>
