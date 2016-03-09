@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_ai_go_battle" target="bbc-mirror">与人工智能对战　韩国棋王第一局吞败</a>
+</h2>
+<p>人工智能与世界围棋冠军──韩国棋手李世乭的棋王争霸战周三迎来首战，人工智能取得第一胜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_election_trump_michigan" target="bbc-mirror">2016美国大选：特朗普再赢两州初选</a>
 </h2>
 <p>美国共和党内总统参选人特朗普周三（9号）在密歇根州与密西西比州获得2场胜利，扩大提名战的领先优势。民主党总统参选人希拉里也赢得密西西比州的胜利，击败了佛蒙特州联邦参议员桑德斯。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_tsai_ing-wen_james-soong" target="bbc-mirror">蔡英文拜会前对手宋楚瑜 将务实看待两岸</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>谁是中国社交媒体平台微博上最有影响力的人？BBC国际媒体观察部研究2015年“中国网红排行榜”，介绍前五名上榜人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为什么出现在浙江团</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_un_turkey_eu_migrants" target="bbc-mirror">联合国质疑欧盟与土耳其移民方案合法性</a>
 </h2>
 <p>联合国难民署表示，任何集体驱逐外国公民的协议都“不符合欧盟法律”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160308_caixin_censorship" target="bbc-mirror">“财新”发文揭露当局对新闻审查被删除</a>
-</h2>
-<p>中国最著名的记者胡舒立领导的新闻机构对审查制度以及遏制言论自由发出警示，其报道引用的熟悉情况的消息来源就是该媒体自己。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

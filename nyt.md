@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">没有这位神父就没有乔布斯的苹果美学</a>
+</h2>
+<p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09xp-ransom/" target="nyt-mirror">苹果Mac系统遭“勒索软件”病毒侵入</a>
 </h2>
 <p>加州资讯安全公司的分析师称，Mac系统的少部分用户感染了一种名为“勒索软件”的病毒。程序拒绝让用户开启部分文件，除非交纳赎金。苹果已经撤销了相关程序的安装许可。                Justin Lane/European Pressphoto Agency                纽约的一家苹果店。Mac用户面临针对他们操作系统的新安全威胁。                资讯安全专家首次证实，一种称作“勒索软件”(ransomware)的恶意软件，已成功入侵Mac操作系统，让苹果电脑长久以来备受用户青睐的安全形象打了折扣。不过专家也表示，这次攻击虽然引人注目，实际上只影响到...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160308/c08naturalize/" target="nyt-mirror">为阻止特朗普，墨西哥移民争相入籍美国</a>
 </h2>
 <p>特朗普的竞选言论惹恼了大量在美生活的墨西哥移民，为参加投票以阻止特朗普获胜，许多人选择申请入籍，人数创新高。墨西哥裔是美国最大的移民群体，但多年来入籍率较低。                Theo Stroomer for The New York Times                丹佛的一个入籍工作坊在散发学习材料。这个工作坊帮助合法居民成为美国公民。                                    Theo Stroomer for The New York Times                    霍滕西亚·维勒加斯和丈夫米格尔·加菲罗、她的孩子，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/cc08kato/" target="nyt-mirror">日本百姓如何看待中国游客？</a>
-</h2>
-<p>来日本“爆买”的中国游客给日本经济注入推动力，也给当地人造成困扰。他们往往成群结队，大吵大嚷。日本如何能够协调中国游客跟日本百姓这两个“截然不同”的服务对象？                Chris Mcgrath/Getty Images                日本是中国游客最喜爱的目的地之一。去年2月，一群游客下了旅游大巴，等待进入一家免税商店。                                    Photo by Kato Yoshikazu                    日本著名药店松本清门口的上面用中文写着“热烈欢迎”。              ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
