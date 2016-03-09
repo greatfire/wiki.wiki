@@ -32,7 +32,7 @@
 </h2>
 <p>在一场棒球大联盟的春季训练赛中，佛罗里达州的一位父亲在看台上为儿子挡下了一只突然飞来的球棒，这一瞬间被摄影师神奇地捕捉到。照片在社交网络上迅速走红。                Christopher Horner/Pittsburgh Tribune-Review                周六，佛罗里达，肖恩·坎宁安在棒球春训赛中为儿子挡下了一只飞来的球棒。                “过去24小时失控了。”肖恩·坎宁安(Shaun Cunningham)说，他是一位37岁的父亲，周六，他在棒球看台上为儿子挡住了一只飞来的球棒，随后登上了各大新闻标题，被称为"英雄"。当时，那只球...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">启发了苹果字体的书法家帕拉迪诺神父去世</a>
 </h2>

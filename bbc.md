@@ -21,7 +21,7 @@
 </h2>
 <p>据朝鲜中央社周三（9号）消息，朝鲜最高领导人金正恩表示朝鲜已经将核弹头微型化，可以更适合安装在弹道导弹上。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
 </h2>
@@ -45,19 +45,19 @@
 </h2>
 <p>在网球明星莎拉波娃承认自己没能通过澳网药物检查之后，作为其赞助商的耐克、豪雅和保时捷等世界知名品牌纷纷迅速和她拉开距离。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160308_uk_eu_bank_carney" target="bbc-mirror">英央行行长：脱离欧盟或加大英经济风险</a>
 </h2>
 <p>英国央行行长卡尼表示，英国可能退出欧盟将是影响英国金融稳定的最大国内风险，并有可能加大预先存在的金融稳定性风险。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160308_uk_eu_bank_carney" target="bbc-mirror">英央行行长：英国脱欧将伤及英国经济</a>
 </h2>
 <p>英国央行行长卡尼表示，英国可能退出欧盟将是影响英国金融稳定的最大国内风险，并有可能加大预先存在的金融稳定性风险。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_iran_missiles" target="bbc-mirror">伊朗军演试射弹道导弹称展示&quot;威慑力&quot;</a>
 </h2>
