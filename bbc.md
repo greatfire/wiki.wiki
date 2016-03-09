@@ -27,7 +27,7 @@
 </h2>
 <p>纳粹前看守受审，德国再次直面历史。反移民暴力时有发生，极右思潮有所抬头，现实也迫使德国反思：是否已经开始忘记过去？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_white_terror" target="bbc-mirror">台湾特写：白色恐怖 哭泣的山丘与静默的墓碑</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_two_sessions_wangyi" target="bbc-mirror">中国“两会”观察：外长王毅为何出现在浙江团</a>
 </h2>
 <p>中国“两会”团组讨论主要以省为单位进行。每一年“两会”期间，各省级代表团都要举行一次面向所有媒体的“开放日”活动。尽管如此，3月7日上午出现在浙江代表团开放日现场的中国外长王毅还是引起了少许惊诧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_nkorea_miniature_nuclear_warhead" target="bbc-mirror">金正恩宣称朝鲜已将核弹头微型化</a>
 </h2>
