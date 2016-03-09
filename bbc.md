@@ -81,7 +81,7 @@
 </h2>
 <p>台湾新任总统蔡英文，9号拜会前总统竞争对手宋楚瑜。双方闭门会谈100分钟后，召开记者会，盼“共创新局”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_kfc_tibet" target="bbc-mirror">西藏首家肯德基快餐分店在拉萨开业</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>美国国防部官员说，美国正与澳大利亚就在澳洲北领地设立远程轰炸机基地举行磋商。该基地的设立将使南海的争议岛礁进入美军的打击范围，此举可能进一步引发美中的紧张关系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_us_zte_sanction" target="bbc-mirror">中兴通讯发公告明确美国制裁影响范围</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taipei_comfort_women_museum" target="bbc-mirror">台湾慰安妇：逐渐凋零而且求偿道歉路迢迢</a>
 </h2>
