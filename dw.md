@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1I9cU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普继续"挺进"</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）在美国下届总统选举党内初选中，曾一度受挫的房地产大亨特朗普又巩固了自己的地盘。本周二（3月8日），他在密西西比（Mississippi ）和密歇根（Michigan）两州的共和党初选中获胜，从而扩大了自己在今年7月共和党提名大会上的代表人阵容。不过，特朗普在位于西北部的伊达荷州（Idaho）不敌对手克鲁兹（Ted Cruz），那位来自德克萨斯州的极端保守派参议员以明显优势击败这位引起争议的亿万富翁。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19103222/19103057" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19103057_404,00.jpg" alt="USA Vorwahlen Donald Trump in Mississippi " title="特朗普继续“挺进”"></a>
+<p>特朗普继续“挺进”</p>
+</div> 
+<p>
+在民主党方面，大热门希拉里·克林顿在密西西比大幅领先，该州非裔美国人众多。在具有重要意义的密歇根州，其对手桑德斯（Bernie Sanders）获胜，由此给了希拉里·克林顿一次重击。还在计票结果公布前，立场更为左倾的桑德斯即已表示，"在密歇根度过了美妙的一夜"。</p>
+<p>
+希拉里·克林顿在密西西比获胜后对自己的支持者们表示，"我们比共和党人强"。</p>
+<p>
+上周末，在堪萨斯（Kansas,）、缅因（Maine）和波多黎各（ Puerto Rico）举行的共和党内初选中，特朗普明显失利，克鲁兹得以在选举人数方面微幅赶上。昨天，在获得密歇根和密西西比的胜利后，现年69岁的特朗普表示，他希望，共和党人能接受这样的结果。他强调，民调显示，他最终能击败希拉里·克林顿，能够使大量民主党人投入共和党阵营。</p>
+<p>
+事实上，多数民调结果显示，希拉里·克林顿全美选民中的支持率明显高出特朗普。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19103222/19086883" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19086883_404,00.jpg" alt="US Vorwahlen Super Tuesday Hillary Clinton " title="希拉里·克林顿踌躇满志"></a>
+<p>希拉里·克林顿踌躇满志</p>
+</div> 
+<p>
+<b>卢比奥又遇黑暗的一天</b></p>
+<p>
+像上周末一样，共和党建制派看中的鲁比奥（Marco Rubio）又遭遇黑暗的一天。在密歇根和密西西比两州，他的得票率都只有一位数。这样，假如还想继续参与竞争，他就必须在下周二的另一次"超级星期二"选举中，在自己的家乡佛罗里达（Florida）获胜。</p>
+<p>
+到目前为止，特朗普在22个州的初选中，赢得了14州。不过，在争取获得代表大会提名的竞争中，他还未得到决定性的多数。共和党内正出现阻止他成为总统候选人的声势浩大的反对运动。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19103222/19103167" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19103167_404,00.jpg" alt="USA Vorwahlen Ted Cruz " title="克鲁兹未服输"></a>
+<p>克鲁兹未服输</p>
+</div> 
+<p>
+<b>民主党阵营相对平静</b></p>
+<p>
+民主党内尚不存在像共和党阵营中这样的内斗。希拉里·克林顿这位前国务卿和前第一夫人已得到的选举人数量明显领先，并获得本党领导层的支持。竞争对手桑德斯迄今只在若干较小的州获胜。</p>
+<p>
+两党初选将延展至初夏，选举人将在提名大会上正式确定本党下届总统候选人。总统选举定于11月8日举行。现任总统、民主党籍的奥巴马因已蝉联一届，不得再度竞选。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I9Wr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">是突破还是根本没过关？</a>
 </h2>
 <p>
@@ -790,44 +846,6 @@ WDR的纪录片还显示，俄罗斯教练莫赫涅夫（Wladimir Mochnew）因�
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I8bG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"死让我快乐"！德国之翼空难新细节曝光</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）距去年3月24德国之翼（Germanwings）空难一周年前夕，有关副驾驶安德里亚斯·卢比茨（Andreas L.）的调查细节进一步被公开。德国《图片报》 曝光了这位副驾驶日记的部分内容，里面记录了卢比茨的"内心世界"。</p>
-<p>
-分析其日记是调查行动的一部分。报道称，这些有关其精神状态的记录是在当事人私人电脑的硬盘中找到的。</p>
-<p>
-《图片报》的文章写道，自从卢比茨从自己的家乡蒙塔鲍尔（Montabaur）搬到不莱梅之后，他的精神就深深地陷入严重的抑郁中。在那里，卢比茨完成了部分飞行训练。</p>
-<p>
-不莱梅的时光是卢比茨发生"根本改变"的一段时间，文章引述卢比茨的记录写道，"从今天到明天，搬家让我面对新的生活、新的环境"，"不知所措、救助电话，最终我还是退出了不莱梅的训练。"</p>
-<p>
-<b>"我意外发现，自己竟坠入如此痛苦的深渊"</b></p>
-<p>
-2008年11月，也就是卢比茨搬往不莱梅的约一个月后，由于心理问题，他被迫中断飞行训练。《图片报》引述卢比茨在这段时间写下的日记称，"我在接受严重抑郁症的心理治疗，飞行员的梦想职业就这样离我而去"，"唯一能让我感到一丝快乐的是，从悬崖上跳下去。"</p>
-<p>
-2009年4月，卢比茨的心理医生为他的患者申请了45小时的治疗时间，开始时治疗似乎有效。《图片报》引述2009年7月卢比茨写下的段落称，"在接受治疗时我意外发现，自己竟坠入如此痛苦的深渊，也意外的发现，我竟然总是泪流满面。现在一切又好起来了。"2009年8月，卢比茨又继续接受汉莎的飞行员训练。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19099302/18340109" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18340109_401,00.jpg" alt="Frankreich Seyne-les-Alpe Germanwings Absturzstelle Trümmer" title="坠机现场"></a>
-<p>坠机现场</p>
-</div> 
-<p>
-<b>"存在严重问题"</b></p>
-<p>
-然而，卢比茨的病情进一步加剧，并不为人所知。文章引述其日记写道，"我的飞行训练存在很严重的问题，自2009年9月以来，我的生活状态发生了彻头彻尾的变化。" 2014年6月，卢比茨正式成为德国汉莎航空公司的一名副驾驶。 </p>
-<p>
-去年3月24日，卢比茨的心理问题达到又一极限，彻底崩溃。在巴塞罗那飞往杜塞尔多夫的途中，这名27岁的副驾驶操控着飞机撞向阿尔卑斯山区的山谷，导致机上149人全部遇难。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
