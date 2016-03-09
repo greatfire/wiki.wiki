@@ -33,7 +33,7 @@
 </h2>
 <p>英国野生动物保护联盟举行会议，中国三胞集团高级副总裁岳雷从联盟执行主席布莱基手中接过聘书，正式出任该联盟的形象大使。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_macedonia_migrants" target="bbc-mirror">移民危机：马其顿封锁巴尔干北上通道</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港民主要求的主战场，既在街头，又在立法会。两地近在咫尺，都是硝烟弥漫。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_england_junior_doctors_48_hour_strike" target="bbc-mirror">不满政府决定 英国初级医生第三次大罢工</a>
 </h2>
