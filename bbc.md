@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_australia_bombers_base" target="bbc-mirror">美国官员：美澳正磋商北领地设轰炸机基地</a>
+</h2>
+<p>美国国防部官员说，美国正与澳大利亚就在澳洲北领地设立远程轰炸机基地举行磋商。该基地的设立将使南海的争议岛礁进入美军的打击范围，此举可能进一步引发美中的紧张关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
 </h2>
 <p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在国际妇女节的那一天，台湾总统马英九为位于台北老城区迪化街的一座纪念馆揭牌启用，这就是台湾第一座以二战慰安妇为主题的纪念馆。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_who_zika_warning" target="bbc-mirror">世卫组织建议孕妇不去兹卡病毒疫区旅行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_vid_sharapova_positive_ban" target="bbc-mirror">视频：网坛名将莎拉波娃自爆药检呈阳性</a>
 </h2>
 <p>世界知名网坛女将莎拉波娃在澳大利亚网球公开赛时自爆药检呈阳性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160308_gch_fixing_world_lightoff" target="bbc-mirror">30秒短视频： 让世界更美好 ——熄灯篇</a>
-</h2>
-<p>让世界更美好之不同凡“想”------熄灯, 专家认为，每个星期或者每年应该熄灯一次，让我们有仰望天空的机会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
