@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinacensor/" target="nyt-mirror">中国新闻审查公开化，财新传媒自述被删稿遭遇</a>
+</h2>
+<p>财新网对自身遭遇的新闻审查做了一次罕见的公开报道，称其网站刊登的一篇文章被中国政府删除，理由是“非法内容”。文章引用了政协委员关于公民表达权的观点。                Mike Clarke/Agence France-Presse — Getty Images                中国新闻机构财新传媒主编胡舒立。                                                        财新英文网站上一篇被删除的文章截屏。                    由一位中国知名记者领导的一家新闻机构拉响了审查和言论自由日益受到限制的...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160308/t08rugby/" target="nyt-mirror">当英国精英私立学校不再只属于精英</a>
 </h2>
 <p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/people/20160307/t07reagan/" target="nyt-mirror">美国前第一夫人南希·里根逝世，享年94岁</a>
 </h2>
 <p>南希·里根是美国第40任总统罗纳德·里根的妻子，这位气度不凡的第一夫人，不仅是丈夫的坚强后盾，自己也成了一位卓越的政治人物。她于周日在家中去世，享年94岁。                Teresa Zabala/The New York Times                1976年，里根夫妇在美国共和党全国大会上。                                    Hulton Archive/Getty Images                    1956年，里根夫妇在《白鲸记》的首映派对上。                              ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160307/cc07xp-berniebaby/" target="nyt-mirror">和美国大选“伯尼宝宝”说再见（英文）</a>
-</h2>
-<p>曾因扮演美国民主党总统候选人伯尼·桑德斯而在网络走红的"伯尼宝宝"于上月夭折。他的家人在网上公布了死讯，称死因为婴儿猝死综合症。（中文网欢迎读者试译本文。）                Evan Vucci/Associated Press                2月，当时3个月大的“伯尼宝宝”和伯尼·桑德斯在拉斯维加斯的集会上。                摘要：曾因扮演美国民主党总统候选人伯尼·桑德斯(Bernie Sanders)而在社交网络上走红的"伯尼宝宝"(Bernie Baby)于2月25日夭折。他只有4他的家人近日在Facebook上公布了这一消息，称他的死因为婴儿...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
