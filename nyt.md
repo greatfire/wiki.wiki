@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brower/" target="nyt-mirror">南希·里根，最快乐的第一夫人</a>
+</h2>
+<p>许多人在担任第一夫人期间并不开心，南希却从不掩饰自己的自豪。她比所有人都更清楚，如何利用这个位置来控制丈夫的形象和政治遗产。                Susan Biddle/White House, via The LIFE Picture Collection, via Getty Images                                里根一家离开白宫后不久，画家埃弗里特·雷蒙德·金斯特勒(Everett Raymond Kinstler)在其纽约的工作室内给里根画肖像。在两个多小时的时间里，南希·里根(Nancy Reagan)一直坐在他身后。金斯特勒已为杰拉...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09chanel/" target="nyt-mirror">默多克再婚，邓文迪巴黎赶场看秀</a>
 </h2>
 <p>正值默多克迎娶第四任模特妻子之际，他的第三任妻子邓文迪少有地在巴黎时装周亮相。期间她不断出席香奈儿、纪梵希等各大品牌秀场，与时尚女魔头安娜·温图尔相谈甚欢。                    Valerio Mezzanotti for The New York Times                    法雷尔·威廉姆斯在巴黎2016香奈儿秋冬时装秀场上。                    巴黎——正值鲁伯特·默多克娶了第四任妻子，前模特杰里·霍尔(Jerry Hall)之际，他的第三任妻子邓文迪少有地在巴黎时装周亮相。星期六，邓文迪出现在莲娜丽姿(Nina Ricci)秀场前...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160308/c08korea/" target="nyt-mirror">要求返朝的脱北者向越南驻韩使馆申请庇护</a>
 </h2>
 <p>金莲姬是唯一一名公开表示想返回朝鲜的脱北者。她前往首尔的越南大使馆，要求对方以难民身份收留她，帮助她返回朝鲜。韩国政府坚称帮助该国公民逃往朝鲜是违法的。                Jean Chung for The New York Times                金莲姬在她工作的韩国永川工厂，摄于去年。为了重返朝鲜，她向越南大使馆提出了政治庇护请求。                                    Jean Chung for The New York Times                    金莲姬在位于韩国永川的宿舍中，因回忆起在朝鲜的家庭而...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160308/t08qna/" target="nyt-mirror">晒太阳获取维生素D的正确方法</a>
-</h2>
-<p>坐在朝阳的窗边并不能吸收维生素D，因为窗玻璃会阻隔有用的特定波长的光，但与皮肤癌相关的长波紫外线却很容易穿过。所以皮肤白皙的室内工作者发生黑色素瘤的风险较高。                Victoria Roberts                                问：在寒冷但阳光明媚的冬日里，室内的人坐在朝阳的窗边能否吸收维生素D？答：在室内晒日光浴无法增加人体中的维生素D，原因如下：首先，其实人体并不能从日光中吸收维生素，而是特定波长的光（中波紫外线，UVB）可以激活皮肤内一种叫做7-脱氢胆固醇的化学物。第二，普通的窗玻璃会阻隔这些有用的UVB。第三，即使敞开朝阳的窗口...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
