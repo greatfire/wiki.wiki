@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_myanmar_politics_economy" target="bbc-mirror">缅甸新政府上台后“或重新考虑中缅大坝工程”</a>
+</h2>
+<p>缅甸民主联盟的经济顾问说，新政府上台后有可能会重新考虑一项由中国资助，且极具争议的密松水电站工程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_kfc_tibet_media" target="bbc-mirror">焦点：肯德基西藏开分店为何倍受媒体关注？</a>
 </h2>
 <p>美国快餐连锁肯德基在西藏设立的分店开张一时成为国际媒体关注的消息。肯德基落户西藏的最初计划因受到达赖喇嘛反对而作罢，这也是此次该消息受到媒体关注的主要原因。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>据朝鲜中央社周三（9号）消息，朝鲜最高领导人金正恩表示朝鲜已经将核弹头微型化，可以更适合安装在弹道导弹上。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_australia_bombers_base" target="bbc-mirror">美国官员：美澳正磋商北领地设轰炸机基地</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_us_zte_sanction" target="bbc-mirror">中兴通讯发公告明确美国制裁影响范围</a>
 </h2>
 <p>中国通信设备巨头中兴向深圳与香港交易所提交公告，明确美国商务部的制裁措施对其供应链的影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_solar_elipse_asia-pacific" target="bbc-mirror">亚太地区数百万人体验日全食</a>
-</h2>
-<p>印尼及亚太地区的数百万民众在周三（3月9日）体验到了日全食，部分地区更是在日食期间完全漆黑一片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
