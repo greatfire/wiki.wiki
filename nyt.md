@@ -38,13 +38,13 @@
 </h2>
 <p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinacensor/" target="nyt-mirror">中国新闻审查公开化，财新传媒自述被删稿遭遇</a>
 </h2>
 <p>财新网对自身遭遇的新闻审查做了一次罕见的公开报道，称其网站刊登的一篇文章被中国政府删除，理由是“非法内容”。文章引用了政协委员关于公民表达权的观点。                Mike Clarke/Agence France-Presse — Getty Images                中国新闻机构财新传媒主编胡舒立。                                                        财新英文网站上一篇被删除的文章截屏。                    由一位中国知名记者领导的一家新闻机构拉响了审查和言论自由日益受到限制的...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brower/" target="nyt-mirror">南希·里根，最快乐的第一夫人</a>
 </h2>
