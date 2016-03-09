@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160309_press_review" target="bbc-mirror">英媒：凤凰涅般“雾都”唐山打造绿色城市</a>
+</h2>
+<p>拥有700万居民的唐山市由于有唐钢，是中国雾霾污染最严重的城市之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160309_focusonchina_moody_china" target="bbc-mirror">透视中国：穆迪下调中国展望是“历史笑话”？</a>
 </h2>
 <p>国际评级机构穆迪3月2日将中国的经济展望从稳定下调至负面。此一消息在中国内外引发关注。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>台湾的宪兵爆出进入民宅办案，引发了台湾白色恐怖重现的争议，是否记忆已经远去？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_beatles_george_martin_dies" target="bbc-mirror">披头士乐队制作人乔治·马丁爵士逝世</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在国际妇女节的那一天，台湾总统马英九为位于台北老城区迪化街的一座纪念馆揭牌启用，这就是台湾第一座以二战慰安妇为主题的纪念馆。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160308_who_zika_warning" target="bbc-mirror">世卫组织建议孕妇不去兹卡病毒疫区旅行</a>
-</h2>
-<p>世卫总干事陈冯富珍说，兹卡病毒同新生儿脑部畸形之间的联系还没有被完全确认，但不需要等到获得确切证据之后才建议孕妇不要到疫区旅行。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
