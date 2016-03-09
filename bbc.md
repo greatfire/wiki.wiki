@@ -21,7 +21,7 @@
 </h2>
 <p>据熟悉内情的前《南早》人士透露，《南早》中文网亦在中国大陆被屏蔽，让“两年多的努力和辛苦付诸东流”。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_myanmar_politics_economy" target="bbc-mirror">缅甸新政府上台后“或重新考虑中缅大坝工程”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>十多年前就有计划进军西藏市场的美国快餐店肯德基（KFC），在西藏拉萨市开设了该地区首家分店。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_weibo_celebrity_china" target="bbc-mirror">“中国网红排行榜”出炉引发网民热议</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>据朝鲜中央社周三（9号）消息，朝鲜最高领导人金正恩表示朝鲜已经将核弹头微型化，可以更适合安装在弹道导弹上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_australia_bombers_base" target="bbc-mirror">美国官员：美澳正磋商北领地设轰炸机基地</a>
 </h2>
