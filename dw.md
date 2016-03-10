@@ -46,7 +46,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IA4U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">统计：德国堕胎数量持续减少</a>
 </h2>
