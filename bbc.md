@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_eiu_high_cost_country" target="bbc-mirror">这个亚洲国家打败伦敦 蝉联世界最贵城市…</a>
+</h2>
+<p>刚刚公布的经济学人智库（EIU）报告显示，亚洲的新加坡已经连续三年成为世界上生活成本最高的城市。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_is_commander_survived_strikes" target="bbc-mirror">“‘伊斯兰国’红胡子战争部长并没有被炸死”</a>
+</h2>
+<p>总部设在英国的“叙利亚人权观察”组织说，所谓的“伊斯兰国”IS的一个高级指挥官并没有在美军的空袭中被炸死，而是受重伤。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_chicago_crrc" target="bbc-mirror">中国中车在美取得13亿美元轨道客车合同</a>
 </h2>
 <p>中车在电邮声明中表示，这是迄今为止中国铁路设备公司从发达国家取得的最大的地铁客车项目，中国制造的铁路设备将进入美国。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
 </h2>
 <p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_china_boy_death" target="bbc-mirror">愿望在中国成名 美患癌小男孩不幸病逝</a>
-</h2>
-<p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_china_cataracts_breakthrough" target="bbc-mirror">研究：干细胞再生治疗白内障获得重大突破</a>
-</h2>
-<p>科学家使用开创性的方法，利用干细胞再生技术，在眼内长出新的晶状体，在中国成功地为儿童进行了白内障治疗。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
