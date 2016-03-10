@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160310_press_review_nuclear_investments" target="bbc-mirror">英媒：核电项目延迟 中国投资英美创新高</a>
+</h2>
+<p>周四（3月10日），英国《卫报》在财经专页中提到了中国参与投资的英国核电站被延迟一事，《金融时报》报道了中国投资。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_phlippines_japan_trainer_airplanes" target="bbc-mirror">菲律宾借日本教练机巡逻南海引中国警惕</a>
 </h2>
 <p>北京周四对菲律宾向日本租借5架飞机表达了关注。菲律宾将用这些飞机在南海有争议海域巡逻。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国教育部长袁贵仁周四 (3月10日)再次就“西方价值观教材不适合课堂”的说法做出解释，也再次引起中国网民的 各种议论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_taiwan_lvxiulian" target="bbc-mirror">华府观察：吕秀莲赴美发声  民进党敬而远之</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>大草原上，严冬意味着牲畜死亡，也意味着传统游牧生活方式走向终结。大都市中，现代化也吸引着越来越多的年轻人……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_macedonia_migrants" target="bbc-mirror">移民危机：马其顿封锁巴尔干北上通道</a>
 </h2>
 <p>马其顿政府决定不再调允许任何移民越过马其顿和希腊边界进入马其顿，从而在实际上封锁了经过巴尔干地区北上欧洲的通道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_philippines_japan_planes" target="bbc-mirror">菲总统：将向日本租借5架军机巡航南海</a>
-</h2>
-<p>菲律宾总统阿基诺宣布，将向日本租借5架军机，用于在菲律宾宣称拥有主权的南海海域及岛礁巡逻。此举很可能激怒中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
