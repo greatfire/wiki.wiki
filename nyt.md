@@ -32,7 +32,7 @@
 </h2>
 <p>特朗普意味着共和党丑陋的未来，克鲁兹代表不合时宜的过去。共和党人仍有第三条路：为卡森卢比奥们创造机会。时间已不多，但还有希望。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    现在就像是酒吧即将打烊的凌晨2点。共和党人已经喝下了一连串苦涩的烈性特朗普鸡尾酒。突然之间，特德·克鲁兹(Ted Cruz)变得看上去有些诱人了。至少他在一定程度上是可预测的，而且他不会在总统辩论中讨论自己的性器官！唉，共和党的朋友们，你们的标准真的这么快就降到这么低了吗？你们真的...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">有硅谷特色的阶级斗争发生在旧金山</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>英国知名病毒学家警告称，最易传播兹卡病毒的埃及斑蚊在台湾和海南都有滋生，两地面临病毒传播风险。中国内地城市相对安全，但病毒可能经性行为向北传播。                Felipe Dana/Associated Press                巴西累西腓Fiocruz研究所，透过显微镜观察一只埃及伊蚊。                香港——据一位著名病毒学家的说法，台湾及中国大陆南部的海南岛省出现快速传播的兹卡病毒本土流行病例的风险，比中国内地任何地方都要大。台湾和海南都有埃及伊蚊(Aedes aegypti)，这种蚊子被认为是兹卡病毒的主要载体。最近几个月里，兹卡病毒仅...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160310/c10chinalist/" target="nyt-mirror">两会期间哪些新闻不能报道</a>
+</h2>
+<p>一则关于新闻报道的禁令在网上流出，列出的两会期间违禁话题多达21条，媒体不得报道或只能用官方口径。习近平像章、雾霾、号贩子、经济波动，都在禁言之列。                How Hwee Young/European Pressphoto Agency                周二，中国外交部长王毅在全国人大会议期间召开新闻发布会。                                                                            北京——人各有各的口味。有的可能喜欢好色和尚的香艳故事，有的则关心令人毛骨悚然的医患暴力事件。有人...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09xp-flyingbat/" target="nyt-mirror">迎面飞来的棒球棒与一位父亲的本能</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">没有这位神父就没有乔布斯的苹果美学</a>
 </h2>
 <p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09xp-ransom/" target="nyt-mirror">苹果Mac系统遭“勒索软件”病毒侵入</a>
-</h2>
-<p>加州资讯安全公司的分析师称，Mac系统的少部分用户感染了一种名为“勒索软件”的病毒。程序拒绝让用户开启部分文件，除非交纳赎金。苹果已经撤销了相关程序的安装许可。                Justin Lane/European Pressphoto Agency                纽约的一家苹果店。Mac用户面临针对他们操作系统的新安全威胁。                资讯安全专家首次证实，一种称作“勒索软件”(ransomware)的恶意软件，已成功入侵Mac操作系统，让苹果电脑长久以来备受用户青睐的安全形象打了折扣。不过专家也表示，这次攻击虽然引人注目，实际上只影响到...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
