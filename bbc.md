@@ -21,7 +21,7 @@
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素姬提名心腹吴廷觉（Htin Kyaw）担任总统一职。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_hong_kong_students_suicide" target="bbc-mirror">香港学生自杀案频传引发社会关注</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国野生动物保护联盟举行会议，中国三胞集团高级副总裁岳雷从联盟执行主席布莱基手中接过聘书，正式出任该联盟的形象大使。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_macedonia_migrants" target="bbc-mirror">移民危机：马其顿封锁巴尔干北上通道</a>
 </h2>
