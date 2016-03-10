@@ -27,7 +27,7 @@
 </h2>
 <p>长期居住在中国北京的台湾艺人黄安，因为突发心肌梗塞，在10日晚间凌晨回到台湾治疗,随即驱车前往台北市北投区的振兴医院，</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_uk_china_animal_protection" target="bbc-mirror">岳雷任英国动物保护联盟首位华人形象大使</a>
 </h2>
