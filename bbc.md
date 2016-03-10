@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_hong_kong_students_suicide" target="bbc-mirror">香港学生自杀案频传引发社会关注</a>
+</h2>
+<p>香港一名大学男学生周三（3月9日）晚间跳楼自杀身亡。这是五天内香港发生的第四起学生自杀案件，社会各界高度关注，教育局周四将召开紧急会议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
 </h2>
 <p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>马其顿政府决定不再调允许任何移民越过马其顿和希腊边界进入马其顿，从而在实际上封锁了经过巴尔干地区北上欧洲的通道。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_philippines_japan_planes" target="bbc-mirror">菲总统：将向日本租借5架军机巡航南海</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_ai_go_battle" target="bbc-mirror">与人工智能对战　韩国棋王第一局吞败</a>
 </h2>
 <p>人工智能与世界围棋冠军──韩国棋手李世乭的棋王争霸战周三迎来首战，人工智能取得第一胜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_election_trump_michigan" target="bbc-mirror">2016美国大选：特朗普再赢两州初选</a>
-</h2>
-<p>美国共和党内总统参选人特朗普周三（9号）在密歇根州与密西西比州获得2场胜利，扩大提名战的领先优势。民主党总统参选人希拉里也赢得密西西比州的胜利，击败了佛蒙特州联邦参议员桑德斯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
