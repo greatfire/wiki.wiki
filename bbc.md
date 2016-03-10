@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_chicago_crrc" target="bbc-mirror">中国中车在美取得13亿美元轨道客车合同</a>
+</h2>
+<p>中车在电邮声明中表示，这是迄今为止中国铁路设备公司从发达国家取得的最大的地铁客车项目，中国制造的铁路设备将进入美国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_ecb_stimulus_moves" target="bbc-mirror">欧洲央行宣布降息 加大经济刺激力度</a>
 </h2>
 <p>周四（3月10日），欧洲央行（ECB）宣布全线降息，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
@@ -87,13 +93,13 @@
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素姬提名心腹吴廷觉（Htin Kyaw）担任总统一职。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人确定　昂山素季不在其中</a>
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素季心腹吴廷觉（Htin Kyaw）获得提名。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_hong_kong_students_suicide" target="bbc-mirror">香港学生自杀案频传引发社会关注</a>
 </h2>
@@ -111,13 +117,13 @@
 </h2>
 <p>国际组织调查显示，尽管加紧打击，非洲野生犀牛遭猎杀数目连续六年走高。东南亚的“药用需求”仍是主因。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
 </h2>
 <p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_china_boy_death" target="bbc-mirror">愿望在中国成名 美患癌小男孩不幸病逝</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_china_cataracts_breakthrough" target="bbc-mirror">研究：干细胞再生治疗白内障获得重大突破</a>
 </h2>
 <p>科学家使用开创性的方法，利用干细胞再生技术，在眼内长出新的晶状体，在中国成功地为儿童进行了白内障治疗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_taiwan_huangan" target="bbc-mirror">赴陆发展艺人黄安心肌梗塞紧急搭机回台</a>
-</h2>
-<p>长期居住在中国北京的台湾艺人黄安，因为突发心肌梗塞，在10日晚间凌晨回到台湾治疗,随即驱车前往台北市北投区的振兴医院，</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
