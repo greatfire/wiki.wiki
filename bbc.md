@@ -27,7 +27,7 @@
 </h2>
 <p>谷歌人工智能AlphaGo周四（3月10日）再次击败世界围棋冠军、韩国人李世石。两轮战罢，AlphaGo（阿尔法围棋）完胜。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_cn_yuan_guiren" target="bbc-mirror">中国教育部长再谈 “西方价值观教材不适合课堂”</a>
 </h2>
