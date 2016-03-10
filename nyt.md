@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160310/c10florida/" target="nyt-mirror">特朗普的最大考验？佛罗里达成选战焦点</a>
+</h2>
+<p>民主党方面几乎没有悬念。共和党则计划在这里对特朗普进行有可能是最后一次的抵抗。身在主场的卢比奥背水一战，克鲁兹将继续努力蚕食对手的选票。                Hilary Swift for The New York Times                周二，人们前往海豚航空公司位于佛罗里达州萨拉索塔市的一个飞机库里，参加为参议员马克·鲁比奥举行的一场竞选活动。                                    Hilary Swift for The New York Times                    周二，鲁比奥抵达位于萨拉索塔市的一个竞...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160310/c10chinahome/" target="nyt-mirror">中国加快房地产去库存，农民工成“接盘侠”</a>
 </h2>
 <p>房屋存量过剩严重拖累中国经济，为尽快去库存，各地政府采取了降低契税、首付等措施，同时鼓励亿万农民工进城买房。此前针对农民工的限制政策也有所放宽。                Wang Zhao/Agence France-Presse — Getty Images                去年8月，湖北武汉。住房过剩是拖累中国经济最主要的原因之一，也是拖累全球经济增长的主因之一。                                    Zhu Xudong/Xinhua, via Getty Images                    上个月，河北省省会石家庄的待...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160308/t08rugby/" target="nyt-mirror">当英国精英私立学校不再只属于精英</a>
 </h2>
 <p>英国顶尖的私立学校是一直精英和特权的象征，批评认为这种学校固化了阶级分化，阻碍了社会流动。如今，部分学校开始建立项目帮扶弱势学生，扩大学生群体的多样性。                Andrew Testa for The New York Times                拉格比学校的学生。这是英国的一所精英学校，批评人士称，精英学校固化了英国的阶级鸿沟。                                    Andrew Testa for The New York Times                    迈克尔·奥罗润罗格彭，拉格比学校一名领取奖学金的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09artsbeat-chinese-collector/" target="nyt-mirror">中国零售大亨郑志刚加入纽约公共艺术基金</a>
-</h2>
-<p>拥有数十亿美元级零售帝国的郑志刚同时也是一名收藏家。总部位于纽约的公共艺术基金周二宣布，他将加入该机构董事会。郑志刚在中国采取商业与非盈利结合的模式，声名渐起。                Tyrone Siu/Reuters                郑志刚                近几年来，公共艺术基金(Public Art Fund)在寻找艺术家和项目的时候，目光远远超出了其所在地纽约市，本周二该基金宣布，它已经招募中国著名收藏家郑志刚加入其董事会。郑志刚的家族拥有一个数十亿美元级的零售帝国。郑志刚现年36岁，近几年来在国际艺术界中声名渐起，因为他在中国采取了一种不同寻常的做...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
