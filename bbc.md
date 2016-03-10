@@ -39,13 +39,13 @@
 </h2>
 <p>周四（3月10日），欧洲央行（ECB）宣布全线降息，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_german_police_is_files" target="bbc-mirror">德国警方调查透露IS武装人员身份的“大批文件”</a>
 </h2>
 <p>德国警方对据称能显示所谓的“伊斯兰国”武装人员身份的文件展开调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160310_press_review_nuclear_investments" target="bbc-mirror">英媒：核电项目延迟 中国投资英美创新高</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>最近台湾爆出宪兵涉嫌到民宅搜索的事件，而且还像滚雪球一般愈滚愈大，震动了军方高层，连总统马英九都得出面灭火。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160310_fooc_mongolia" target="bbc-mirror">记者来鸿：蒙古—游牧生活渐行渐远</a>
 </h2>
