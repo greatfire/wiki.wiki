@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160311/c11myanmar/" target="nyt-mirror">昂山素季亲信被提名为缅甸总统候选人</a>
+</h2>
+<p>缅甸民盟提名69岁的廷觉为总统候选人，他曾是昂山素季的同学，目前为其慈善基金工作。受宪法限制，昂山素季无法出任总统，但民盟强调新总统将听命于她。                Lauren Decicca/Getty Images                缅甸内比都，周四，缅甸全国民主联盟的议会成员正在等待党内公布总统提名人选。                                    Aung Shine Oo/Associated Press                    69岁的吴廷觉（U Htin Kyaw）是缅甸全国民主联盟于周四公布的两名总统提名人选之一。...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brooks/" target="nyt-mirror">把握机会，救救共和党吧</a>
 </h2>
 <p>特朗普意味着共和党丑陋的未来，克鲁兹代表不合时宜的过去。共和党人仍有第三条路：为卡森卢比奥们创造机会。时间已不多，但还有希望。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    现在就像是酒吧即将打烊的凌晨2点。共和党人已经喝下了一连串苦涩的烈性特朗普鸡尾酒。突然之间，特德·克鲁兹(Ted Cruz)变得看上去有些诱人了。至少他在一定程度上是可预测的，而且他不会在总统辩论中讨论自己的性器官！唉，共和党的朋友们，你们的标准真的这么快就降到这么低了吗？你们真的...</p>
@@ -141,12 +147,6 @@
 <p>一则关于新闻报道的禁令在网上流出，列出的两会期间违禁话题多达21条，媒体不得报道或只能用官方口径。习近平像章、雾霾、号贩子、经济波动，都在禁言之列。                How Hwee Young/European Pressphoto Agency                周二，中国外交部长王毅在全国人大会议期间召开新闻发布会。                                                                            北京——人各有各的口味。有的可能喜欢好色和尚的香艳故事，有的则关心令人毛骨悚然的医患暴力事件。有人...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09xp-flyingbat/" target="nyt-mirror">迎面飞来的棒球棒与一位父亲的本能</a>
-</h2>
-<p>在一场棒球大联盟的春季训练赛中，佛罗里达州的一位父亲在看台上为儿子挡下了一只突然飞来的球棒，这一瞬间被摄影师神奇地捕捉到。照片在社交网络上迅速走红。                Christopher Horner/Pittsburgh Tribune-Review                周六，佛罗里达，肖恩·坎宁安在棒球春训赛中为儿子挡下了一只飞来的球棒。                “过去24小时失控了。”肖恩·坎宁安(Shaun Cunningham)说，他是一位37岁的父亲，周六，他在棒球看台上为儿子挡住了一只飞来的球棒，随后登上了各大新闻标题，被称为"英雄"。当时，那只球...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
