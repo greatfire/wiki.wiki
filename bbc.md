@@ -39,7 +39,7 @@
 </h2>
 <p>大草原上，严冬意味着牲畜死亡，也意味着传统游牧生活方式走向终结。大都市中，现代化也吸引着越来越多的年轻人……</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
 </h2>
