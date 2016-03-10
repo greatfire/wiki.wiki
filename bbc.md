@@ -21,7 +21,7 @@
 </h2>
 <p>刚刚公布的经济学人智库（EIU）报告显示，亚洲的新加坡已经连续三年成为世界上生活成本最高的城市。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_is_commander_survived_strikes" target="bbc-mirror">“‘伊斯兰国’红胡子战争部长并没有被炸死”</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>周四（3月10日），欧洲央行（ECB）宣布全线降息，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_german_police_is_files" target="bbc-mirror">德国警方调查透露IS武装人员身份的“大批文件”</a>
 </h2>
 <p>德国警方对据称能显示所谓的“伊斯兰国”武装人员身份的文件展开调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160310_press_review_nuclear_investments" target="bbc-mirror">英媒：核电项目延迟 中国投资英美创新高</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>最近台湾爆出宪兵涉嫌到民宅搜索的事件，而且还像滚雪球一般愈滚愈大，震动了军方高层，连总统马英九都得出面灭火。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160310_fooc_mongolia" target="bbc-mirror">记者来鸿：蒙古—游牧生活渐行渐远</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港一名大学男学生周三（3月9日）晚间跳楼自杀身亡。这是五天内香港发生的第四起学生自杀案件，社会各界高度关注，教育局周四将召开紧急会议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_south_china_sea_usa_intelligence" target="bbc-mirror">美情报总监：中国快将具备南海军事部署能力</a>
 </h2>
