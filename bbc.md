@@ -45,7 +45,7 @@
 </h2>
 <p>中车在电邮声明中表示，这是迄今为止中国铁路设备公司从发达国家取得的最大的地铁客车项目，中国制造的铁路设备将进入美国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_ecb_stimulus_moves" target="bbc-mirror">欧洲央行震惊市场 下调利率扩大宽松力度</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>谷歌人工智能AlphaGo周四（3月10日）再次击败世界围棋冠军、韩国人李世石。两轮战罢，AlphaGo（阿尔法围棋）完胜。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_cn_yuan_guiren" target="bbc-mirror">中国教育部长再谈 “西方价值观教材不适合课堂”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>大草原上，严冬意味着牲畜死亡，也意味着传统游牧生活方式走向终结。大都市中，现代化也吸引着越来越多的年轻人……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
 </h2>
