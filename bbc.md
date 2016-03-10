@@ -99,7 +99,7 @@
 </h2>
 <p>中国教育部长袁贵仁周四 (3月10日)再次就“西方价值观教材不适合课堂”的说法做出解释，也再次引起中国网民的 各种议论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_taiwan_lvxiulian" target="bbc-mirror">华府观察：吕秀莲赴美发声  民进党敬而远之</a>
 </h2>
