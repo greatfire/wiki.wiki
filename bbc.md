@@ -21,7 +21,7 @@
 </h2>
 <p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_china_boy_death" target="bbc-mirror">愿望在中国成名 美患癌小男孩不幸病逝</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾总统阿基诺宣布，将向日本租借5架军机，用于在菲律宾宣称拥有主权的南海海域及岛礁巡逻。此举很可能激怒中国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_scmp_censorship_china_media" target="bbc-mirror">香港《南华早报》微博微信帐号被删除</a>
 </h2>
