@@ -32,13 +32,31 @@
 </h2>
 <p>特朗普意味着共和党丑陋的未来，克鲁兹代表不合时宜的过去。共和党人仍有第三条路：为卡森卢比奥们创造机会。时间已不多，但还有希望。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    现在就像是酒吧即将打烊的凌晨2点。共和党人已经喝下了一连串苦涩的烈性特朗普鸡尾酒。突然之间，特德·克鲁兹(Ted Cruz)变得看上去有些诱人了。至少他在一定程度上是可预测的，而且他不会在总统辩论中讨论自己的性器官！唉，共和党的朋友们，你们的标准真的这么快就降到这么低了吗？你们真的...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">有硅谷特色的阶级斗争发生在旧金山</a>
 </h2>
 <p>旧金山人对科技公司的不满情绪逐渐蔓延。硅谷公司大批进驻让城市交通日益拥挤，房价猛涨，当地人抱怨不断。有人认为，科技公司正将旧金山变成狭隘的“富人的天堂”。                Jason Henry for The New York Times                一些旧金山居民表示，日益飙升的房价使被迫搬迁成了一个大问题。                                    Jason Henry for The New York Times                    在旧金山－奥克兰海湾大桥入口处乞讨的乞丐。旧金山人口增加，加剧了通勤高峰期...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160310/t10miller/" target="nyt-mirror">《推销员之死》作者的布鲁克林</a>
+</h2>
+<p>今年是阿瑟·米勒百年诞辰。这位著名戏剧家一生大部分时间都在布鲁克林度过。在这里，他与玛丽莲·梦露、W·H·奥登、诺曼·梅勒、杜鲁门·卡波特发生着千丝万缕的联系。                Emon Hassan for The New York Times                                                    Emon Hassan for The New York Times                    亚特兰大大街上，码头工人的娱乐场所。                                        Emon H...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160310/t10martin/" target="nyt-mirror">乔治·马丁是如何打造出披头士的</a>
+</h2>
+<p>英国唱片制作人乔治·马丁去世，享年90岁。他曾在“披头士”遭全英唱片公司拒绝后，签下并带领他们成为最有影响力的乐队，并为流行乐中制作人成为独立职业做出贡献。                Michael Ochs Archives, via Getty Images                                                    Reuters                    马丁在60年代初。他是为数不多的与自己录制的乐手们同样出名的流行音乐制作人之一。                                        Rafael P...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160310/t10rest/" target="nyt-mirror">贵且值：纽约一家高端精致中餐厅</a>
+</h2>
+<p>纽约中餐厅数目众多，但其中不少仅供填腹却不够出彩。La Chine比纽约大多数中餐馆贵得多，但其选用上乘食材搭配创意手法而成的精致，使它尽管贵价却依然值得。                Brent Herrig for The New York Times                                                    Brent Herrig for The New York Times                    在亚洲各地的酒店设立餐厅之前曾从师于备受赞誉的大厨梁子庚。                                   ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160310/c10iran/" target="nyt-mirror">伊朗试射两枚导弹，意在震慑敌对国家</a>
 </h2>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">启发了苹果字体的书法家帕拉迪诺神父去世</a>
 </h2>
 <p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160309/c09chinacensor/" target="nyt-mirror">中国新闻审查公开化，财新传媒自述被删稿遭遇</a>
-</h2>
-<p>财新网对自身遭遇的新闻审查做了一次罕见的公开报道，称其网站刊登的一篇文章被中国政府删除，理由是“非法内容”。文章引用了政协委员关于公民表达权的观点。                Mike Clarke/Agence France-Presse — Getty Images                中国新闻机构财新传媒主编胡舒立。                                                        财新英文网站上一篇被删除的文章截屏。                    由一位中国知名记者领导的一家新闻机构拉响了审查和言论自由日益受到限制的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brower/" target="nyt-mirror">南希·里根，最快乐的第一夫人</a>
-</h2>
-<p>许多人在担任第一夫人期间并不开心，南希却从不掩饰自己的自豪。她比所有人都更清楚，如何利用这个位置来控制丈夫的形象和政治遗产。                Susan Biddle/White House, via The LIFE Picture Collection, via Getty Images                                里根一家离开白宫后不久，画家埃弗里特·雷蒙德·金斯特勒(Everett Raymond Kinstler)在其纽约的工作室内给里根画肖像。在两个多小时的时间里，南希·里根(Nancy Reagan)一直坐在他身后。金斯特勒已为杰拉...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09chanel/" target="nyt-mirror">默多克再婚，邓文迪巴黎赶场看秀</a>
-</h2>
-<p>正值默多克迎娶第四任模特妻子之际，他的第三任妻子邓文迪少有地在巴黎时装周亮相。期间她不断出席香奈儿、纪梵希等各大品牌秀场，与时尚女魔头安娜·温图尔相谈甚欢。                    Valerio Mezzanotti for The New York Times                    法雷尔·威廉姆斯在巴黎2016香奈儿秋冬时装秀场上。                    巴黎——正值鲁伯特·默多克娶了第四任妻子，前模特杰里·霍尔(Jerry Hall)之际，他的第三任妻子邓文迪少有地在巴黎时装周亮相。星期六，邓文迪出现在莲娜丽姿(Nina Ricci)秀场前...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
