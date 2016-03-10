@@ -21,7 +21,7 @@
 </h2>
 <p>北京周四对菲律宾向日本租借5架飞机表达了关注。菲律宾将用这些飞机在南海有争议海域巡逻。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_alphago_battle" target="bbc-mirror">人工智能较量世界围棋冠军  李世石二连败</a>
 </h2>
