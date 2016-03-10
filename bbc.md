@@ -27,13 +27,13 @@
 </h2>
 <p>香港一名大学男学生周三（3月9日）晚间跳楼自杀身亡。这是五天内香港发生的第四起学生自杀案件，社会各界高度关注，教育局周四将召开紧急会议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_south_china_sea_usa_intelligence" target="bbc-mirror">美情报总监：中国快将具备南海军事部署能力</a>
 </h2>
 <p>美国国家情报总监在一封非机密信件中表示，中国在今年底至明年初就将具备在南海快速部署重大军力的能力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
 </h2>
