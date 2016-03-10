@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160310/t10opt/" target="nyt-mirror">美国将延长部分专业留学生OPT</a>
+</h2>
+<p>联邦政府即将公布一项新规，科学、技术、工程和数学领域的留学生OPT延长7个月，他们将有资格在美停留三年。反对者称这将进一步蚕食美国劳动者的工作机会。                    James Estrin/The New York Times                    24岁的什鲁蒂·阿拉曼德拉来自印度，去年5月从纽约大学获得工程硕士学位。她表示，按照新规定，自己将能够在美国多待一段时间。                    什鲁蒂·阿拉曼德拉(Shruthi Aramandla)的教育和工作都是为纽约这座城市准备的。她不想回到家乡印度重新开始。24岁的阿拉曼德拉从纽约大...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160310/c10whitehouse/" target="nyt-mirror">爱达荷州发生枪击案，嫌犯在白宫外被捕</a>
 </h2>
 <p>周六，爱达荷一名牧师在为共和党总统参选人克鲁兹造势时遭枪击，嫌犯周二晚在白宫外被捕。特勤局称他曾往白宫内投掷不明物体。该嫌犯曾在海军陆战队服役，有精神疾病史。                Jim Lo Scalzo/European Pressphoto Agency                周三，美国特勤局人员正在探查白宫草坪。前一晚，特勤局在白宫建筑群南侧逮捕了爱达荷州枪击案的嫌疑人。                华盛顿——美国特勤局(Secret Service)发言人在声明中称，周二晚间，特勤局逮捕了一名涉嫌开枪射击爱达荷州牧师的男子。该男子到达华盛顿后，曾往白宫围栏内投掷不...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">科技公司让旧金山变成“富人的天堂”？</a>
 </h2>
 <p>旧金山人对于科技公司的不满情绪逐渐蔓延。硅谷公司大批进驻让城市交通日益拥挤，房价猛涨，当地人抱怨不断。有人认为，科技公司正将旧金山变成狭隘的“富人的天堂”。                Jason Henry for The New York Times                一些旧金山居民表示，日益飙升的房价使被迫搬迁成了一个大问题。                                    Jason Henry for The New York Times                    在旧金山－奥克兰海湾大桥入口处乞讨的乞丐。旧金山人口增加，加剧了通勤高峰...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160309/c09primary/" target="nyt-mirror">桑德斯爆冷赢下密歇根，特朗普风头不减</a>
-</h2>
-<p>希拉里则继续凭借黑人选民的支持在密西西比州获胜，并在总体上赢得了更多的代表席位。共和党方面，特朗普在压力下风头不减，连赢密歇根、密西西比和夏威夷三州。                Alan Diaz/Associated Press                周二，伯尼·桑德斯在迈阿密的竞选活动中。                在面临来自党内领袖日益加剧的阻挠之际，唐纳德·J·特朗普(Donald J. Trump)周二恢复了强劲势头，在密歇根州和密西西比州初选及夏威夷州的预选会中轻松战胜了对手们。伯尼·桑德斯(Bernie Sanders)在密歇根州民主党初选中爆冷获胜，大有延长民主...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
