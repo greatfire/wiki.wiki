@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAEg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港铜锣湾书店两店员返港后速回大陆</a>
 </h2>
@@ -91,7 +91,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IA9b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰宪法法院：政府改革法案违宪</a>
 </h2>
