@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
+</h2>
+<p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_china_boy_death" target="bbc-mirror">愿望在中国成名 美患癌小男孩不幸病逝</a>
+</h2>
+<p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_china_cataracts_breakthrough" target="bbc-mirror">研究：干细胞再生治疗白内障获得重大突破</a>
 </h2>
 <p>科学家使用开创性的方法，利用干细胞再生技术，在眼内长出新的晶状体，在中国成功地为儿童进行了白内障治疗。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_election_trump_michigan" target="bbc-mirror">2016美国大选：特朗普再赢两州初选</a>
 </h2>
 <p>美国共和党内总统参选人特朗普周三（9号）在密歇根州与密西西比州获得2场胜利，扩大提名战的领先优势。民主党总统参选人希拉里也赢得密西西比州的胜利，击败了佛蒙特州联邦参议员桑德斯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_tsai_ing-wen_james-soong" target="bbc-mirror">蔡英文拜会前对手宋楚瑜 将务实看待两岸</a>
-</h2>
-<p>台湾新任总统蔡英文，9号拜会前总统竞争对手宋楚瑜。双方闭门会谈100分钟后，召开记者会，盼“共创新局”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160309_kfc_tibet" target="bbc-mirror">西藏首家肯德基快餐分店在拉萨开业</a>
-</h2>
-<p>十多年前就有计划进军西藏市场的美国快餐店肯德基（KFC），在西藏拉萨市开设了该地区首家分店。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
