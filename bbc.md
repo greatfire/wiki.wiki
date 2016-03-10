@@ -21,7 +21,7 @@
 </h2>
 <p>科学家使用开创性的方法，利用干细胞再生技术，在眼内长出新的晶状体，在中国成功地为儿童进行了白内障治疗。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_taiwan_huangan" target="bbc-mirror">赴陆发展艺人黄安心肌梗塞紧急搭机回台</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>据熟悉内情的前《南早》人士透露，《南早》中文网亦在中国大陆被屏蔽，让“两年多的努力和辛苦付诸东流”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_myanmar_politics_economy" target="bbc-mirror">缅甸新政府上台后“或重新考虑中缅大坝工程”</a>
 </h2>
