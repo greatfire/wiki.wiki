@@ -17,6 +17,110 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IALd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谁才是未来中国消费的主力军？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）对于许多西方国家来说，中国主流消费者的形象就是在巴黎、纽约、东京、伦敦的打折村里"火拼"购物的中国人。这些人被看作是崛起中的中产阶级，他们在繁忙的工作中能抽出一点时间就奔赴世界各地，从为自己和亲朋购买的奢侈品中寻找着慰籍和满足感。然而，金融公司高盛研究公布的最新数据却能改变人们对中国消费主力军的许多固有看法。</p>
+<p>
+高盛集团在最新推出的题为"新一代中国消费者崛起"的研究报告中指出，亚洲各国收入提高，催生了庞大的新一代消费者。最大的增长来自中国：中国就业人口超过欧洲和美国就业人口的总和。具备购买力的中国消费者与日俱增，其购物需求和喜好将对全球经济产生重大影响。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19106021/18299733" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18299733_404,00.jpg" alt="China Wirtschaft Symbolbild" title="统计数据显示：中国大多数人的收入只能满足生活必需"></a>
+<p>统计数据显示：中国大多数人的收入只能满足生活必需</p>
+</div>
+<p>但如果仔细研究高盛集团公布的统计数字，中国主流消费者的购买力并不像普遍认知中的那样强大。该公司援引中国国家统计局、高盛全球投资研究部、美国劳工统计局、美国国防部等机构的调查数据指出，中国当前的消费市场以一小批中产阶级为主导，仅有2%的就业人口收入达到缴纳个人所得税的水平。目前有大约11%的中国人口可以被定义为"中产阶级"。</p>
+<p>
+<b>"金字塔"的两端</b></p>
+<p>
+报告指出，中国依然拥有3.87亿农村就业人口，这也占中国劳动人口的近一半。他们的人均年收入为2000美元，处于"金字塔"的最底端。最顶端的"高端消费者"仅有140万，人均年收入为50万美元。在"金字塔"中间的是"都市白领"和"都市蓝领"。他们的总数与农村就业人口基本一致，"都市白领"的人均年收入接近12000美元，"都市蓝领"的收入为大约5900美元。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8E%BB%E5%B9%B4%E8%B4%AD%E4%B9%B0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E7%9A%84%E5%A5%A2%E4%BE%88%E5%93%81/a-19051997" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国去年购买全球一半的奢侈品</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一项对2015年消费情况的调查显示，中国人在当年为购买奢侈品耗资约合1000亿欧元，几乎占全球该类消费的一半，而且中国人并非仅仅购买名牌。 (16.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2016%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%89%8D%E6%99%AF%E6%83%B9%E4%BA%BA%E5%BF%A7/a-18968733" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年中国经济前景惹人忧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最新的官方数据显示，中国工业生产者出厂价格指数连续46个月下滑，增加各界对于中国通缩风险升温的担心。 (09.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E8%80%85%E7%A7%BB%E6%83%85%E5%9B%BD%E8%B4%A7/a-18951670" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国消费者移情国货 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国消费者正在发现国产货的好处，无论是服装、汽车还是电脑，中国制造的商品在赢得越来越多中国人的青睐。西方厂商如何才能应对这一情况？ (03.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%8B%82%E6%AC%A2%E4%B8%AD%E5%9B%BD%E5%92%8C%E7%BD%91%E8%B4%AD%E6%88%90%E7%96%AF/a-18843739" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：狂欢中国和网购成“疯”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国举国庆祝双11购物节的狂欢程度引起多家德语媒体的注意。有媒体感叹：“中国人平日里就热爱消费，光棍节这一天更是变得彻底疯狂。” (11.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%91%8A%E5%88%AB%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E8%BF%8E%E6%8E%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9/a-18608219" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">告别“中国制造” 迎接“中国消费”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国消费占GDP的比重尚不及德国的一半。中国经济增速跌至25年最低，但上半年消费对GDP增速贡献最大。有智库认为，如果政府兑现经济转型的承诺，将创造巨大的消费规模。 (26.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>高盛集团分析称，"高端消费者"是中国最富有的一群人，在全球全球高端消费已有重大影响力。随着中国的经济增长，他们的消费模式也将持续影响潮流。"都市白领"是"狭义的中国中产阶级"，主导了娱乐、饮食和旅游等非必需品消费。将近一半人群是政府职员或国企员工。</p>
+<p>
+从消费模式来看，"食"与"衣"占中国消费者个人消费支出的一半左右。中国主流消费群体的购买力不高。他们的日均消费额为7美元。与此相对照的是，美国人的日均消费额为97美元。中国消费者消费者将近半的收入用于"衣"、"食"方面，而美国的这一比例仅为15%左右。</p>
+<p>
+在与旅游、餐饮、体育和游戏博彩有关的娱乐消费方面，中国消费者的相关支出远低于其他国家。2013年，中国消费者的娱乐消费占个人总支出的9.2%，而美国人则愿意为娱乐支出个人消费总额的17.3%。</p>
+<p>
+虽然中国的餐饮业非常发达。但统计数字表明，中国人食品支出的大部分还是用于在家用餐。根据北京大学在2014年进行的调查，中国过半数都市蓝领在一日三餐上的花费低于5美元。为此每日花费超过100元人民币的消费群体仅为2%。</p>
+<p>
+<b>旅游业仍然发展空间巨大</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19106021/18761869" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18761869_404,00.jpg" alt="Bildergalerie Nationalfeiertage in China" title="能在巴黎购物街上“火拼”购物的中国人仍然是少数"></a>
+<p>能在巴黎购物街上“火拼”购物的中国人仍然是少数</p>
+</div>
+<p>高盛公布的另外一组比较惊人的数字是，中国仅有4%左右的公民持有护照，与美国35%的比例相比相差甚远。但高盛认为，10年内中国公民持有护照的比例将上升至12%。2015年，中国出境旅游人数总和大约为1亿2千万，十年后这一数字会增长至2亿2千万人。另外高盛认为，赴境外旅游的中国消费者在购物上的支出也将继续强势增长，从2015年的2500亿美金增长到2025年的4500亿。</p>
+<p>
+高盛全球投资研究部亚洲消费研究团队联席主管卢家骅指出，虽然中国目前60%左右的人群年收入为6000美金，只能够主要消费生活必需品。但随着中国经济进一步增长，比如说按照中国政府到2020年让人均收入与2010年相比翻一番的目标，"都市蓝领"的收入增长幅度会相当可观。也会"释放出非常大的购买力"来购买国际性的消费品。</p>
+<p>
+<b>释放新市场</b></p>
+<p>
+比较中国和发达国家的消费者，卢家骅认为中国消费者的活动范围仍然不是很广。因为目前中国老百姓真正拥有汽车的比重也只有4%，所以使得电子商务的发展非常迅速。另外中国人为文化娱乐的支出从比例上来看仍然与美国有很大差距，所以娱乐市场未来在中国仍然有很大的增长空间。</p>
+<p>
+卢家骅特别强调，虽然在过去的两年中，中国消费的增速出现下滑趋势，也使市场对中国消费的长远增长动力提出了疑问。但高盛认为，中国消费者的能力还是远远没有释放出来。企业需要了解中国的都市白领和都市蓝领。从目前都市蓝领收入增长速度很快的情况就可以看出，这在将来的五年中会释放出非常大的消费市场。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IAKo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡蝉联全球最贵城市 香港紧追在后</a>
 </h2>
 <p>
@@ -79,7 +183,7 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”：大众美国总裁辞职</a>
 </h2>
@@ -110,7 +214,7 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAGP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：记者该懂什么"规矩"？</a>
 </h2>
@@ -869,71 +973,6 @@ rechts
 "我想恐怕我们都会死在这里吧，大家全都病了"，同样来自阿勒颇的20岁的卡利尔（Amina Khalil）说，"我们在这里过的是野生动物一般的生活，但是如果离开，一旦马其顿放行的话，我们又会失去优先进入欧洲的机会。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I9FK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">边境控制：费用争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）组成申根协议圈的26个欧洲国家的总共4亿公民迄今可以自由出入镜，不受边检。但是，在难民危机背景下，众多国家恢复了边境控制。德国也从去年11月起恢复边检，目前暂定实施至今年5月中旬。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19101786/19064790" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19064790_404,00.jpg" alt="Symbolbild EU Schengen-Raum Ende Schengener Abkommen" title="申根协议圈目前由26个欧洲国家组成"></a>
-<p>申根协议圈目前由26个欧洲国家组成</p>
-</div>
-<p>有关边检是否也将导致经济损失，对此存有争议。边界上人员、车流堵塞，导致物流延期、企业不得不承受更大库藏负担、通勤者上下班路上费时更多、游客则因可能无法在一天内抵达另一个国家而意兴蹒跚。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19101786/19079338" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19079338_404,00.jpg" alt="Symbolbild Polizei Grenze Bayern" title="德国巴伐利亚州警察实施路检"></a>
-<p>德国巴伐利亚州警察实施路检</p>
-</div> <p>
-<b>差异巨大</b></p>
-<p>
-至于损失到底会有多大，有关的估算数字大相径庭：从100亿欧元到2350亿欧元，不一而足。</p>
-<p>
-上周五（3月4日），特别峰会召开前，欧委会对巨额经济损失发出警告。欧委会估计，恢复边检后，每年的经济损失可能高达50亿至180亿欧元。欧委会的计算涵盖了货物贸易、通勤交通以及旅游业。</p>
-<p>
-今年年初，由80个德国工商会组成的联合组织-德国工商大会对由于堵塞、等待、手续增加、库存成本加大而导致的经济损失作出的预测则更高。该组织称，仅德国经济界，每年的相关经济损失就可能很快达到100亿欧元。</p>
-<p>
-<b>天文数字</b></p>
-<p>
-根据贝塔斯曼基金会上月底公布的一份研究报告，经济损失还要大得多。该报告称，未来10年，仅德国经济界的经济损失就会达到770亿至2350亿欧元，即年均235亿欧元。而且，这一数字仅涉贸易。</p>
-<p>
-而若以整个欧盟计算（不计卢森堡、马耳他、塞浦路斯和克罗地亚），国内生产总值每年将损失最多1430亿欧元。这一计算的基础设想是，整个申根协议圈内，进口成本因边检而增加最高3%。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19101786/19069998" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069998_404,00.jpg" alt="Belgien kontrolliert Autos an der Grenze zu Frankreich in De Panne" title="比利时警方在比法边界实施检查"></a>
-<p>比利时警方在比法边界实施检查</p>
-</div> <p>
-直属法国总理的法国战略研究所的一项报告也相信，边检会导致进口成本增加3%。该报告称，在远景上，申根协议圈内，各国之间的贸易会缩减10%以上，欧盟的经济总量会萎缩0.8%，相当于1100亿欧元。法国专家们写道，甚至欧盟内的资金流动也会受到影响，只不过，相关影响"碍难估计"。</p>
-<p>
-<b>若设想……</b></p>
-<p>
-在很大程度上，每一个统计学意义上的预估都取决于作为其基础的设想。这使得各调查研究结果难以互比。不妨举贝塔斯曼的研究报告为例说明：虽然目前讨论的只是巴尔干路线沿线各国的边检，统计学者们却假设，所有欧盟内部边境都实施控制；然后，他们将进口成本增加3%这样的预测情景交由电脑软件去计算，以模拟可能产生的经济后果。而在这么做的时候，专家们所依凭的又是那些只在特定的理论先决条件下才无懈可击的经济学模式。</p>
-<p>
-贝塔斯曼基金会研究报告只给出了7种参考文献来源，其中5种是经济研究报告，而最早的一份研究报告来自1988年，另外3份来自90年代。而当时，欧盟要小得多，欧元也尚未问世。</p>
-<p>
-只有一份研究来自2016年，其作者正是前面所说的法国战略研究所。而该研究报告得出的是完全不同的数字。</p>
-<p>
-<b>一种风险</b></p>
-<p>
-结论：人们所知不确。正因此，法国战略研究所的调查报告是以一句泛泛的警告作结的：对欧洲项目的未来而言，边境控制是"一种风险"。</p>
-<p>
-欧委会主席容克说得更直白："谁要是杀死了申根，最终就会把内部市场送入坟墓"。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
