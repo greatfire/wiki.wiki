@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_ecb_stimulus_moves" target="bbc-mirror">欧洲央行震惊市场 下调利率扩大宽松力度</a>
+</h2>
+<p>欧洲央行宣布下调三个主要利率，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_ecb_stimulus_moves" target="bbc-mirror">欧洲央行宣布降息 加大经济刺激力度</a>
 </h2>
 <p>周四（3月10日），欧洲央行（ECB）宣布全线降息，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160310_rhino_poaching" target="bbc-mirror">调查：猎杀野生犀牛数目连续六年飙升</a>
 </h2>
 <p>国际组织调查显示，尽管加紧打击，非洲野生犀牛遭猎杀数目连续六年走高。东南亚的“药用需求”仍是主因。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
-</h2>
-<p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
