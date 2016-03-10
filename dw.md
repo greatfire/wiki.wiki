@@ -369,7 +369,7 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”：大众美国总裁辞职</a>
 </h2>
@@ -400,7 +400,7 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAGP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：记者该懂什么"规矩"？</a>
 </h2>
