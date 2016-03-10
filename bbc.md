@@ -117,7 +117,7 @@
 </h2>
 <p>中国广电总局虽然进一步解释了从周四（10号）开始实施的《网络出版服务管理规定》未将“自媒体”纳入管理规定。但其实目前中国的互联网“自媒体”是一个两层审批状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人选尘埃落定　昂山素季视总统为代理人</a>
 </h2>
