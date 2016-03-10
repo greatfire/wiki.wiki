@@ -39,7 +39,7 @@
 </h2>
 <p>总部设在英国的“叙利亚人权观察”组织说，所谓的“伊斯兰国”IS的一个高级指挥官并没有在美军的空袭中被炸死，而是受重伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_chicago_crrc" target="bbc-mirror">中国中车在美取得13亿美元轨道客车合同</a>
 </h2>
