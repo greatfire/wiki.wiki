@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_taiwan_lvxiulian" target="bbc-mirror">华府观察：吕秀莲赴美发声  民进党敬而远之</a>
+</h2>
+<p>一年内第二次造访华府，吕秀莲带着《台湾需要世界、世界同样需要台湾》的声明，拜会美国国会议员、智库、非政府组织与侨界。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_korea_short_range_missiles" target="bbc-mirror">朝鲜发射“短程导弹”表达对韩美军演不满</a>
+</h2>
+<p>韩国军方透露，朝鲜发射了两枚短程弹道导弹，导弹落入海中。据说这些导弹从朝鲜东海岸发射，飞越了500公里后溅落大海。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
 </h2>
 <p>中国广电总局虽然进一步解释了从周四（10号）开始实施的《网络出版服务管理规定》未将“自媒体”纳入管理规定。但其实目前中国的互联网“自媒体”是一个两层审批状态。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160309_focusonchina_moody_china" target="bbc-mirror">透视中国：穆迪下调中国展望是“历史笑话”？</a>
 </h2>
 <p>国际评级机构穆迪3月2日将中国的经济展望从稳定下调至负面。此一消息在中国内外引发关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160309_hkreview_democracy_fight" target="bbc-mirror">香港观察：从街头到立法会的抗争</a>
-</h2>
-<p>香港民主要求的主战场，既在街头，又在立法会。两地近在咫尺，都是硝烟弥漫。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_england_junior_doctors_48_hour_strike" target="bbc-mirror">不满政府决定 英国初级医生第三次大罢工</a>
-</h2>
-<p>之前，初级医生曾在今年的1月和2月份举行过两次罢工，但是这次的罢工则是时间最长的一次。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
