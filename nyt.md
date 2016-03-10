@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160310/t10tb-eclipse/" target="nyt-mirror">东南亚日全食奇观，“钻石环”若隐若现</a>
+</h2>
+<p>周三，东南亚和西太平洋上演日全食。成千上万的人通过转播领略这一奇观。在全食开始前和结束后的几秒钟里，美轮美奂的“钻石环”出现，太阳光从月亮背后跳动射出。                    Ojo Bala/European Pressphoto Agency                    日食在印尼上空形成的“钻石环”                    周三，东南亚和西太平洋很多人聚在一起观看日全食。全世界还有成千上万的人通过实况转播，看着千里之外白天的天空变暗。在印尼或密克罗尼西亚等地观看此次日全食的人看见月亮完全吞没了太阳——这个时刻叫全食——并罕见地看到了壮丽的日冕。此外...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160310/c10chinalist/" target="nyt-mirror">两会期间哪些新闻不能报道</a>
 </h2>
 <p>一则关于新闻报道的禁令在网上流出，列出的两会期间违禁话题多达21条，媒体不得报道或只能用官方口径。习近平像章、雾霾、号贩子、经济波动，都在禁言之列。                How Hwee Young/European Pressphoto Agency                周二，中国外交部长王毅在全国人大会议期间召开新闻发布会。                                                                            北京——人各有各的口味。有的可能喜欢好色和尚的香艳故事，有的则关心令人毛骨悚然的医患暴力事件。有人...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160309/c09trumpjapan/" target="nyt-mirror">特朗普炮轰日本操纵汇率冲击美国贸易</a>
 </h2>
 <p>特朗普在辩论中谴责日本，称它和中国一样正在冲击美国贸易。实际上日本经济停滞不前，日本威胁论早已不存在。特朗普的言论在日本引发不安，人们担心日美盟友关系受损。                Joe McNally/Getty Images                1987年唐纳德·特朗普在位于康涅狄格州格林威治的家中。                                                        1987年4月13日《时代》周刊的封面。                                        Agence France-Presse  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">没有这位神父就没有乔布斯的苹果美学</a>
-</h2>
-<p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
