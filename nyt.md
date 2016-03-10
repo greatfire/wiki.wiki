@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160310/t10sportscasters/" target="nyt-mirror">美国体育女主播的梦魇：跟踪、骚扰、偷拍</a>
+</h2>
+<p>一名粉丝跟踪女主持人安德鲁斯，并通过酒店房间的窥视孔拍摄她的裸体视频。安德鲁斯案是美国体育界女性主持人遭遇的缩影，她们一直面临类似的骚扰和威胁，生活在不安中。                Pool photo by Mark Humphrey                体育节目主持人埃林·安德鲁斯上个月在法庭上作证。周一，针对她起诉纳什维尔一家酒店和一名跟踪者的案件，法院判决被告赔偿她5500万美元。这名跟踪者2008年在上述酒店偷拍了她的裸体视频。                                    Paul Sancya/Associated Press      ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160310/t10miller/" target="nyt-mirror">《推销员之死》作者的布鲁克林</a>
 </h2>
 <p>今年是阿瑟·米勒百年诞辰。这位著名戏剧家一生大部分时间都在布鲁克林度过。在这里，他与玛丽莲·梦露、W·H·奥登、诺曼·梅勒、杜鲁门·卡波特发生着千丝万缕的联系。                Emon Hassan for The New York Times                                                    Emon Hassan for The New York Times                    亚特兰大大街上，码头工人的娱乐场所。                                        Emon H...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160309/t09xp-flyingbat/" target="nyt-mirror">迎面飞来的棒球棒与一位父亲的本能</a>
 </h2>
 <p>在一场棒球大联盟的春季训练赛中，佛罗里达州的一位父亲在看台上为儿子挡下了一只突然飞来的球棒，这一瞬间被摄影师神奇地捕捉到。照片在社交网络上迅速走红。                Christopher Horner/Pittsburgh Tribune-Review                周六，佛罗里达，肖恩·坎宁安在棒球春训赛中为儿子挡下了一只飞来的球棒。                “过去24小时失控了。”肖恩·坎宁安(Shaun Cunningham)说，他是一位37岁的父亲，周六，他在棒球看台上为儿子挡住了一只飞来的球棒，随后登上了各大新闻标题，被称为"英雄"。当时，那只球...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160309/t09palladino/" target="nyt-mirror">启发了苹果字体的书法家帕拉迪诺神父去世</a>
-</h2>
-<p>如果乔布斯没有遇到过罗伯特·帕拉迪诺，也没有上过他的书法课，如今的电脑可能都不会有美观的版面、精美的字体。而特立独行的帕拉迪诺到生命的最后从未使用过电脑。                Liz Devine                2012年，罗伯特·帕拉迪诺(Robert Palladino)在他位于俄勒冈州桑迪市的家庭工作室里。                                    Apple, via Associated Press                    1977年，史蒂芬·乔布斯在Apple II电脑的发布会上。                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
