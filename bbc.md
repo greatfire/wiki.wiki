@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_south_china_sea_usa_intelligence" target="bbc-mirror">美情报总监：中国快将具备南海军事部署能力</a>
+</h2>
+<p>美国国家情报总监在一封非机密信件中表示，中国在今年底至明年初就将具备在南海快速部署重大军力的能力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
 </h2>
 <p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_taiwan_white_terror" target="bbc-mirror">台湾特写：白色恐怖 哭泣的山丘与静默的墓碑</a>
 </h2>
 <p>台湾的宪兵爆出进入民宅办案，引发了台湾白色恐怖重现的争议，是否记忆已经远去？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160309_beatles_george_martin_dies" target="bbc-mirror">披头士乐队制作人乔治·马丁爵士逝世</a>
-</h2>
-<p>英国资深音乐制作人，有“披头士第五人”之称的乔治·马丁爵士逝世，享寿90岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
