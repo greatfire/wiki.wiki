@@ -45,13 +45,13 @@
 </h2>
 <p>国际组织调查显示，尽管加紧打击，非洲野生犀牛遭猎杀数目连续六年走高。东南亚的“药用需求”仍是主因。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_brazil_lula_charges_filed" target="bbc-mirror">巴西前总统卢拉因涉洗钱调查案遭检方起诉</a>
 </h2>
 <p>巴西官员说，巴西前总统卢拉因涉及一宗洗钱调查案而被巴西检方正式起诉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_us_china_boy_death" target="bbc-mirror">愿望在中国成名 美患癌小男孩不幸病逝</a>
 </h2>
