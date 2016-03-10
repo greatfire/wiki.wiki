@@ -39,7 +39,7 @@
 </h2>
 <p>最近台湾爆出宪兵涉嫌到民宅搜索的事件，而且还像滚雪球一般愈滚愈大，震动了军方高层，连总统马英九都得出面灭火。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160310_fooc_mongolia" target="bbc-mirror">记者来鸿：蒙古—游牧生活渐行渐远</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>香港一名大学男学生周三（3月9日）晚间跳楼自杀身亡。这是五天内香港发生的第四起学生自杀案件，社会各界高度关注，教育局周四将召开紧急会议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_south_china_sea_usa_intelligence" target="bbc-mirror">美情报总监：中国快将具备南海军事部署能力</a>
 </h2>
 <p>美国国家情报总监在一封非机密信件中表示，中国在今年底至明年初就将具备在南海快速部署重大军力的能力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160310_rhino_poaching" target="bbc-mirror">调查：猎杀野生犀牛数目连续六年飙升</a>
 </h2>
