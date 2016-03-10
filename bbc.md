@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_cn_yuan_guiren" target="bbc-mirror">中国教育部长再谈 “西方价值观教材不适合课堂”</a>
+</h2>
+<p>中国教育部长袁贵仁周四 (3月10日)再次就“西方价值观教材不适合课堂”的说法做出解释，也再次引起中国网民的 各种议论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_taiwan_lvxiulian" target="bbc-mirror">华府观察：吕秀莲赴美发声  民进党敬而远之</a>
 </h2>
 <p>一年内第二次造访华府，吕秀莲带着《台湾需要世界、世界同样需要台湾》的声明，拜会美国国会议员、智库、非政府组织与侨界。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_kfc_tibet_media" target="bbc-mirror">焦点：肯德基西藏开分店为何倍受媒体关注？</a>
 </h2>
 <p>美国快餐连锁肯德基在西藏设立的分店开张一时成为国际媒体关注的消息。肯德基落户西藏的最初计划因受到达赖喇嘛反对而作罢，这也是此次该消息受到媒体关注的主要原因。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160309_press_review" target="bbc-mirror">英媒：凤凰涅磐“雾都”唐山打造绿色城市</a>
-</h2>
-<p>拥有700万居民的唐山市由于有唐钢，是中国雾霾污染最严重的城市之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
