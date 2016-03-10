@@ -57,7 +57,7 @@
 </h2>
 <p>缅甸民主联盟的经济顾问说，新政府上台后有可能会重新考虑一项由中国资助，且极具争议的密松水电站工程。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_kfc_tibet_media" target="bbc-mirror">焦点：肯德基西藏开分店为何倍受媒体关注？</a>
 </h2>
