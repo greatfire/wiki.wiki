@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brooks/" target="nyt-mirror">把握机会，救救共和党吧</a>
+</h2>
+<p>特朗普意味着共和党丑陋的未来，克鲁兹代表不合时宜的过去。共和党人仍有第三条路：为卡森卢比奥们创造机会。时间已不多，但还有希望。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    现在就像是酒吧即将打烊的凌晨2点。共和党人已经喝下了一连串苦涩的烈性特朗普鸡尾酒。突然之间，特德·克鲁兹(Ted Cruz)变得看上去有些诱人了。至少他在一定程度上是可预测的，而且他不会在总统辩论中讨论自己的性器官！唉，共和党的朋友们，你们的标准真的这么快就降到这么低了吗？你们真的...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">有硅谷特色的阶级斗争发生在旧金山</a>
 </h2>
 <p>旧金山人对科技公司的不满情绪逐渐蔓延。硅谷公司大批进驻让城市交通日益拥挤，房价猛涨，当地人抱怨不断。有人认为，科技公司正将旧金山变成狭隘的“富人的天堂”。                Jason Henry for The New York Times                一些旧金山居民表示，日益飙升的房价使被迫搬迁成了一个大问题。                                    Jason Henry for The New York Times                    在旧金山－奥克兰海湾大桥入口处乞讨的乞丐。旧金山人口增加，加剧了通勤高峰期...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09xp-ransom/" target="nyt-mirror">苹果Mac系统遭“勒索软件”病毒侵入</a>
 </h2>
 <p>加州资讯安全公司的分析师称，Mac系统的少部分用户感染了一种名为“勒索软件”的病毒。程序拒绝让用户开启部分文件，除非交纳赎金。苹果已经撤销了相关程序的安装许可。                Justin Lane/European Pressphoto Agency                纽约的一家苹果店。Mac用户面临针对他们操作系统的新安全威胁。                资讯安全专家首次证实，一种称作“勒索软件”(ransomware)的恶意软件，已成功入侵Mac操作系统，让苹果电脑长久以来备受用户青睐的安全形象打了折扣。不过专家也表示，这次攻击虽然引人注目，实际上只影响到...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160309/tc09take/" target="nyt-mirror">“凌波微步”的神奇甲虫（英文）</a>
-</h2>
-<p>在空气与水的交界面，睡莲甲虫优雅地滑行，惊心动魄的自然力，偏偏成全了从容不迫的轻舞。它们是怎么做到的？一群好奇心盛的科学家看破玄机。（欢迎读者试译本文。）                By SAMANTHA STARK and JAMES GORMAN                睡莲甲虫在一种像是自己提供动力的帆板冲浪中，移动在水的表面。                摘要：在空气与水的交界面，睡莲甲虫优雅地滑行，惊心动魄的自然力，偏偏成全了从容不迫的轻舞。它们是怎么做到的？一群好奇心盛的科学家看破玄机。Many people long to live near water for th...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
