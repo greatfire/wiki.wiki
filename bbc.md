@@ -45,7 +45,7 @@
 </h2>
 <p>一名患有癌症的美国小男孩告诉父亲希望在中国成名后，成千上万的中国网民把声援照片上传到网路上，令小男孩梦想成真。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160309_china_cataracts_breakthrough" target="bbc-mirror">研究：干细胞再生治疗白内障获得重大突破</a>
 </h2>
