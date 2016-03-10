@@ -63,7 +63,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IARq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布拉特的80大寿不太平</a>
 </h2>
@@ -316,7 +316,7 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”：大众美国总裁辞职</a>
 </h2>
@@ -347,7 +347,7 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAGP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：记者该懂什么"规矩"？</a>
 </h2>
