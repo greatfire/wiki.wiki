@@ -45,7 +45,7 @@
 </h2>
 <p>刚刚公布的经济学人智库（EIU）报告显示，亚洲的新加坡已经连续三年成为世界上生活成本最高的城市。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_is_commander_survived_strikes" target="bbc-mirror">“‘伊斯兰国’红胡子战争部长并没有被炸死”</a>
 </h2>
