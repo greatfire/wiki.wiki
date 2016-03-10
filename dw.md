@@ -305,7 +305,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAKo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡蝉联全球最贵城市 香港紧追在后</a>
 </h2>
@@ -441,7 +441,7 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IAEg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港铜锣湾书店两店员返港后速回大陆</a>
 </h2>
