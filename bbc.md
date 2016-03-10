@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人确定　昂山素季不在其中</a>
+</h2>
+<p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素季心腹吴廷觉（Htin Kyaw）获得提名。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_hong_kong_students_suicide" target="bbc-mirror">香港学生自杀案频传引发社会关注</a>
 </h2>
 <p>香港一名大学男学生周三（3月9日）晚间跳楼自杀身亡。这是五天内香港发生的第四起学生自杀案件，社会各界高度关注，教育局周四将召开紧急会议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_myanmar_politics_economy" target="bbc-mirror">缅甸新政府上台后“或重新考虑中缅大坝工程”</a>
 </h2>
 <p>缅甸民主联盟的经济顾问说，新政府上台后有可能会重新考虑一项由中国资助，且极具争议的密松水电站工程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_kfc_tibet_media" target="bbc-mirror">焦点：肯德基西藏开分店为何倍受媒体关注？</a>
-</h2>
-<p>美国快餐连锁肯德基在西藏设立的分店开张一时成为国际媒体关注的消息。肯德基落户西藏的最初计划因受到达赖喇嘛反对而作罢，这也是此次该消息受到媒体关注的主要原因。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
