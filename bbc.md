@@ -57,7 +57,7 @@
 </h2>
 <p>中国教育部长袁贵仁周四 (3月10日)再次就“西方价值观教材不适合课堂”的说法做出解释，也再次引起中国网民的 各种议论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_taiwan_lvxiulian" target="bbc-mirror">华府观察：吕秀莲赴美发声  民进党敬而远之</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>大草原上，严冬意味着牲畜死亡，也意味着传统游牧生活方式走向终结。大都市中，现代化也吸引着越来越多的年轻人……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
 </h2>
