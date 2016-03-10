@@ -93,13 +93,13 @@
 </h2>
 <p>一年内第二次造访华府，吕秀莲带着《台湾需要世界、世界同样需要台湾》的声明，拜会美国国会议员、智库、非政府组织与侨界。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_korea_short_range_missiles" target="bbc-mirror">朝鲜发射“短程导弹”表达对韩美军演不满</a>
 </h2>
 <p>韩国军方透露，朝鲜发射了两枚短程弹道导弹，导弹落入海中。据说这些导弹从朝鲜东海岸发射，飞越了500公里后溅落大海。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160310_twletter_military_police" target="bbc-mirror">台湾来鸿：当宪兵被政战指挥办案的时候</a>
 </h2>
