@@ -105,7 +105,7 @@
 </h2>
 <p>最近台湾爆出宪兵涉嫌到民宅搜索的事件，而且还像滚雪球一般愈滚愈大，震动了军方高层，连总统马英九都得出面灭火。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160310_fooc_mongolia" target="bbc-mirror">记者来鸿：蒙古—游牧生活渐行渐远</a>
 </h2>
