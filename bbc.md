@@ -21,13 +21,13 @@
 </h2>
 <p>刚刚公布的经济学人智库（EIU）报告显示，亚洲的新加坡已经连续三年成为世界上生活成本最高的城市。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_is_commander_survived_strikes" target="bbc-mirror">“‘伊斯兰国’红胡子战争部长并没有被炸死”</a>
 </h2>
 <p>总部设在英国的“叙利亚人权观察”组织说，所谓的“伊斯兰国”IS的一个高级指挥官并没有在美军的空袭中被炸死，而是受重伤。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_chicago_crrc" target="bbc-mirror">中国中车在美取得13亿美元轨道客车合同</a>
 </h2>
