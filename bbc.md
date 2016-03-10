@@ -111,7 +111,7 @@
 </h2>
 <p>美国国家情报总监在一封非机密信件中表示，中国在今年底至明年初就将具备在南海快速部署重大军力的能力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160310_rhino_poaching" target="bbc-mirror">调查：猎杀野生犀牛数目连续六年飙升</a>
 </h2>
