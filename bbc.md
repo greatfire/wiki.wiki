@@ -27,7 +27,7 @@
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素姬提名心腹吴廷觉（Htin Kyaw）担任总统一职。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_hong_kong_students_suicide" target="bbc-mirror">香港学生自杀案频传引发社会关注</a>
 </h2>
