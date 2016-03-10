@@ -27,7 +27,7 @@
 </h2>
 <p>总部设在英国的“叙利亚人权观察”组织说，所谓的“伊斯兰国”IS的一个高级指挥官并没有在美军的空袭中被炸死，而是受重伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_chicago_crrc" target="bbc-mirror">中国中车在美取得13亿美元轨道客车合同</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素姬提名心腹吴廷觉（Htin Kyaw）担任总统一职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人确定　昂山素季不在其中</a>
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素季心腹吴廷觉（Htin Kyaw）获得提名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_hong_kong_students_suicide" target="bbc-mirror">香港学生自杀案频传引发社会关注</a>
 </h2>
