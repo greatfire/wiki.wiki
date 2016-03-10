@@ -39,7 +39,7 @@
 </h2>
 <p>马其顿政府决定不再调允许任何移民越过马其顿和希腊边界进入马其顿，从而在实际上封锁了经过巴尔干地区北上欧洲的通道。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_philippines_japan_planes" target="bbc-mirror">菲总统：将向日本租借5架军机巡航南海</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>缅甸民主联盟的经济顾问说，新政府上台后有可能会重新考虑一项由中国资助，且极具争议的密松水电站工程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_kfc_tibet_media" target="bbc-mirror">焦点：肯德基西藏开分店为何倍受媒体关注？</a>
 </h2>
