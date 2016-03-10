@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
+</h2>
+<p>中国广电总局虽然进一步解释了从周四（10号）开始实施的《网络出版服务管理规定》未将“自媒体”纳入管理规定。但其实目前中国的互联网“自媒体”是一个两层审批状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人选尘埃落定　昂山素季视总统为代理人</a>
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素姬提名心腹吴廷觉（Htin Kyaw）担任总统一职。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>科学家使用开创性的方法，利用干细胞再生技术，在眼内长出新的晶状体，在中国成功地为儿童进行了白内障治疗。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_china_taiwan_huangan" target="bbc-mirror">赴陆发展艺人黄安心肌梗塞紧急搭机回台</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160309_secutity_chinese_approach" target="bbc-mirror">张德江：中国新法中国特色 西方毋庸置喙</a>
 </h2>
 <p>面对部分西方国家的批评，张德江称中国拟定的新安全法“从中国国情和实际出发，为走中国特色国家安全道路夯实了法律基础。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160309_fooc_germany_neo-nazis" target="bbc-mirror">记者来鸿：德国—历史难忘却现实很严峻</a>
-</h2>
-<p>纳粹前看守受审，德国再次直面历史。反移民暴力时有发生，极右思潮有所抬头，现实也迫使德国反思：是否已经开始忘记过去？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
