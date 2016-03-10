@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_europe_migrants_germany" target="bbc-mirror">默克尔谴责一些国家单方面封锁移民通道</a>
+</h2>
+<p>德国总理默克尔谴责一些欧洲国家采取单方面行动关闭巴尔干地区移民通道，强调解决欧洲移民危机需要欧洲统一行动。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_us_capture_is_chemical" target="bbc-mirror">五角大楼：美军抓获“伊斯兰国”化武专家</a>
+</h2>
+<p>美国五角大楼证实，美军抓获“伊斯兰国”（IS）极端组织的化学武器专家。达乌德被抓获为“伊拉克战场上铲除了一个关键的领导人。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_human_rights" target="bbc-mirror">十二国谴责中国人权恶化 中国强烈反驳</a>
 </h2>
 <p>美国和其他11国在联合国人权理事会发表联合声明，谴责了中国的人权纪录，要求中国释放所有遭到囚禁的人权活动人士和律师。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>中国教育部长袁贵仁周四 (3月10日)再次就“西方价值观教材不适合课堂”的说法做出解释，也再次引起中国网民的 各种议论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_taiwan_lvxiulian" target="bbc-mirror">华府观察：吕秀莲赴美发声  民进党敬而远之</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人选尘埃落定　昂山素季视总统为代理人</a>
 </h2>
 <p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素姬提名心腹吴廷觉（Htin Kyaw）担任总统一职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人确定　昂山素季不在其中</a>
-</h2>
-<p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素季心腹吴廷觉（Htin Kyaw）获得提名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_hong_kong_students_suicide" target="bbc-mirror">香港学生自杀案频传引发社会关注</a>
-</h2>
-<p>香港一名大学男学生周三（3月9日）晚间跳楼自杀身亡。这是五天内香港发生的第四起学生自杀案件，社会各界高度关注，教育局周四将召开紧急会议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
