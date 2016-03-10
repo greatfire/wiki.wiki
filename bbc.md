@@ -33,7 +33,7 @@
 </h2>
 <p>英国野生动物保护联盟举行会议，中国三胞集团高级副总裁岳雷从联盟执行主席布莱基手中接过聘书，正式出任该联盟的形象大使。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_macedonia_migrants" target="bbc-mirror">移民危机：马其顿封锁巴尔干北上通道</a>
 </h2>
