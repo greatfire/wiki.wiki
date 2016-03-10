@@ -27,13 +27,13 @@
 </h2>
 <p>香港一名大学男学生周三（3月9日）晚间跳楼自杀身亡。这是五天内香港发生的第四起学生自杀案件，社会各界高度关注，教育局周四将召开紧急会议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_south_china_sea_usa_intelligence" target="bbc-mirror">美情报总监：中国快将具备南海军事部署能力</a>
 </h2>
 <p>美国国家情报总监在一封非机密信件中表示，中国在今年底至明年初就将具备在南海快速部署重大军力的能力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160310_rhino_poaching" target="bbc-mirror">调查：猎杀野生犀牛数目连续六年飙升</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>马其顿政府决定不再调允许任何移民越过马其顿和希腊边界进入马其顿，从而在实际上封锁了经过巴尔干地区北上欧洲的通道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160309_philippines_japan_planes" target="bbc-mirror">菲总统：将向日本租借5架军机巡航南海</a>
 </h2>
