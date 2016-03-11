@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBzS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：我们这一代希望不大</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）西藏精神领袖达赖喇嘛周五（3月11日）在日内瓦发表讲话指出："恕我直言，我们这一代希望不大。"在他看来，21世纪似乎和20世纪一样血腥和无情，这让他感到痛惜。但是，他强调："如果我们现在开始进行培养健康心灵的教育，那我们的希望就是下一代。"</p>
+<p>
+达赖喇嘛此次受美国和加拿大代表的邀请参加的讨论会是联合国人权理事会第三十一届会议的一次周边会议，讨论会上有多名诺贝尔获奖者出席。达赖喇嘛说，他和其他人正在起草一份有关更加"全面"课程的"初稿"，预计今年年底将会完成。</p>
+<p>
+"我是一个佛教僧侣。我每天的修行包括祈祷，" 达赖喇嘛补充说，但是"我对祈祷是否能带来世界和平深表怀疑……和平必须通过行动才能获得。"</p>
+<p>
+这名1989年的诺贝尔和平奖获得者被北京称作分裂分子，周五，他又重申他一贯的主张：西藏应该继续留在中国。他说："我们不是在寻求分裂，"他敦促所有国家和人民追求"和平文化"。</p>
+<p>
+路透社报道称，中国驻日内瓦代表
+<a href="http://dw.com/zh/%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E6%97%A5%E5%86%85%E7%93%A6%E4%BA%AE%E7%9B%B8-%E4%B8%AD%E6%96%B9%E5%96%8A%E8%AF%9D%E5%90%84%E5%9B%BD%E4%B8%8D%E8%A6%81%E5%8E%BB/a-19110258">3月8日</a>致函外交官及联合国官员，反对达赖喇嘛在各种场合从事的"分裂主义活动"。目的是"敦促联合国各成员国的常驻代表、联合国机构和相关的国际组织不要出席上述活动，也不要会见十四世达赖喇嘛及其集团"。</p>
+<p>
+现在看来，会议还是如期举行，据法新社记者现场发回的报道，达赖喇嘛讲话时，会议现场座无虚席。</p>
+<p>
+<b>反达赖喇嘛组织宣布解散</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112334/19112342" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19112342_404,00.jpg" alt="Pro-Tibet Aktivisten erwarten Dalai Lama in Genf" title="日内瓦会议外支持达赖喇嘛的活动人士"></a>
+<p>日内瓦会议外支持达赖喇嘛的活动人士</p>
+</div>
+<p>另外，藏传佛教群体"国际雄登社区(International Shugden Community)"宣布3月10日起解散，登陆其网站，也仅可见这条特别声明。该群体曾一度在全球范围内领导组织反对达赖喇嘛的抗议活动。</p>
+<p>
+去年12月，路透社发表了一篇揭露中共支持该群体在达赖喇嘛所到之处进行抗议的调查文章。路透社发现，该组织成为中国败坏西藏精神领袖名声的关键工具。</p>
+<p>
+路透社3月10日报道称，正在日内瓦出席会议的达赖喇嘛已获悉"国际雄登社区"解散的消息，当被问及是否了解发布解散声明的原因时，他表示不知道。就路透社的调查文章，他指出："你们的文章是一种完整和详细的呈现，很有用。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBpu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兴奋剂丑闻不断 都是米屈肼惹的祸</a>
 </h2>
 <p>
@@ -94,7 +133,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBoJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：谁是中国慈善业的老鼠屎？</a>
 </h2>
@@ -320,7 +359,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBbv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">主导利率归零对消费者有何影响？</a>
 </h2>
@@ -972,70 +1011,6 @@ rechts
 卢家骅特别强调，虽然在过去的两年中，中国消费的增速出现下滑趋势，也使市场对中国消费的长远增长动力提出了疑问。但高盛认为，中国消费者的能力还是远远没有释放出来。企业需要了解中国的都市白领和都市蓝领。从目前都市蓝领收入增长速度很快的情况就可以看出，这在将来的五年中会释放出非常大的消费市场。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IAKo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡蝉联全球最贵城市 香港紧追在后</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据英国经济学人智库（EIU）公布的"2016年全球生活成本报告"（Worldwide Cost of Living Report 2016），新加坡连续三年蝉联全球最贵城市，苏黎世和香港则紧追在后，并列第二。进榜的第四至第七名城市分别为日内瓦、巴黎、伦敦、纽约，哥本哈根、首尔和洛杉矶并列第八。</p>
-<p>
-EIU的报告调查了全球133个国家的消费者物价，包括面包、葡萄酒、汽油、租金、教育、运输和娱乐等160余种消费价格，并将美国纽约作为基准城市进行比较。</p>
-<p>
-该排行榜将纽约的生活成本指数(WCOL index)设定为100，新加坡的生活成本为116，苏黎世和香港则为114，仅比新加坡低2%。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19105970/19027053" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19027053_401,00.jpg" alt="Stadtansicht von Hongkong bei Nacht" title="香港的生活成本不断上升"></a>
-<p>香港的生活成本不断上升</p>
-</div> <p>
-新加坡地方媒体《今日报》（Today）引述EIU报告指出，新加坡蝉联最贵城市主要是因为购车及拥车的价格居高不下，当地的交通费用比纽约高出2.7倍。此外，新加坡的衣物和水电开销费用都相当高。</p>
-<p>
-虽然新加坡再次成为全球最贵城市，但当地的日常基本用品价格与纽约相当，甚至低于排名第八的首尔。</p>
-<p>
-英国经济学人智库指出，在美元上涨、货币贬值、石油及日用品价格下跌等情况下，全球的消费成本价格高度不稳。该调查报告的编辑科派斯塔克（Jon Copestake）表示："在参与制作这份报告近17年间，我从未遇上像2015年如此波动的一年。"他指出，日用品价格下跌使部分国家面临通缩压力，但在其他国家中，货币疲软又造成螺旋式通胀。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19105970/18806465" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18806465_401,00.jpg" alt="Zürich" title="瑞士苏黎世的生活成本为全球第二高"></a>
-<p>瑞士苏黎世的生活成本为全球第二高</p>
-</div> <p>
-香港在此次的排名中上升了7位，与苏黎世并肩跻身全球前三大最贵城市。英国《每日电讯报》（The Daily Telegraph）引述EIU报告指出，香港的生活成本比纽约高出14%，当地一条面包要价4.36美元，餐厅中一瓶葡萄酒价格则为16.47美元。</p>
-<p>
-经济学人智库首席经济学家巴普斯特（Simon Baptist）指出，今年美元及港币走高是影响排名的主要原因，并造成香港的生活成本增加12%。虽然多数地区的食品价格下跌，但香港的平均食品价格却更昂贵。</p>
-<p>
-而中国其他城市的生活成本则继续提高。上海市如今的生活成本已与过去最昂贵城市东京比肩。香港和大陆城市皆出现食物价格上升的情况。香港《南华早报》引述巴普斯特指出，香港的食品多来自中国大陆，当地食物价格上升的趋势更为显著。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19105970/16968360" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16968360_401,00.jpg" alt="Frankreich Eifelturm in Paris" title="尽管欧元持续走低，巴黎仍在全球最贵城市排行中名列第五"></a>
-<p>尽管欧元持续走低，巴黎仍在全球最贵城市排行中名列第五</p>
-</div> <p>
-值得注意的是，排名第五的巴黎是今年榜上唯一进入前十的欧元区城市，与去年相比排名下滑了三位，而德国城市则未挤入前十。EIU报告指出，美元的强势以及欧元走低使得欧元区国家继续在榜单中下滑，人们对欧元的信心降低也是多数欧元区城市未跻身前十的原因。尽管如此，巴黎仍是生活成本高昂的城市，与欧洲其他城市相比，当地只有酒类和烟草价格较为平易近人。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19105970/18196947" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18196947_401,00.jpg" alt="Sambia Alltag Symbolbild" title="赞比亚首都卢萨卡是EIU评比的133个国家中，生活成本最低的城市"></a>
-<p>赞比亚首都卢萨卡是EIU评比的133个国家中，生活成本最低的城市</p>
-</div> <p>
-在133个评比城市中，赞比亚首都卢萨卡是全球"最便宜城市"，排名第132和131的则分别为印度巴加罗尔以及孟买。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
