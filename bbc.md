@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_shugden_tibet_dalai_lama" target="bbc-mirror">抗议达赖喇嘛的佛教组织“雄登”解散</a>
+</h2>
+<p>根据全球各地抗议骚扰达赖喇嘛的佛教组织网站声明说，将取消了他们的抗议活动并且宣布解散。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_australia_submarine" target="bbc-mirror">日本将派潜艇参加澳洲军演争取军备合同</a>
+</h2>
+<p>日本将派出最先进的攻击潜艇参加下个月的日澳联合军事演习，观察家认为日本想利用军演机会争取澳大利亚巨额潜艇合同。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_geneva_dalai_lama" target="bbc-mirror">达赖喇嘛参加人权会 中国提“严正交涉”</a>
 </h2>
 <p>中国致函各国外交官呼吁抵制日内瓦的一个人权研讨会，但是达赖喇嘛仍然在会议上露面。北京说已向有关方面提出严正交涉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_eu_cuba_realtions" target="bbc-mirror">欧盟和古巴签署关系正常化协议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tusnami_fukushima_5th_anniversary" target="bbc-mirror">东日本地震五周年：内心创伤难以愈合</a>
 </h2>
 <p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hong_kong_forum_xi_foreign_policy" target="bbc-mirror">香港讨论会：习近平对权力的理解与奥巴马“没有不同”</a>
-</h2>
-<p>香港两间大学的研究机构周四（3月10日）以“成为世界强国：习近平领导下的中国对外政策”为主题共同举办英文研讨会。与会学者认为，习近平对权力的理解与奥巴马“没有不同”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_environment_chen_jining" target="bbc-mirror">中国环保部长：雾霾治理处在“第二阶段”</a>
-</h2>
-<p>中国环保部部长陈吉宁表示，中国的大气雾霾治理目前正处在第二阶段，而土壤环境治理的计划则仍在报批。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
