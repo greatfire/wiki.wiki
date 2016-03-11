@@ -45,7 +45,7 @@
 </h2>
 <p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_yang_jisheng_speech" target="bbc-mirror">中国作家杨继绳：“良知与正义份量很重”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国环保部部长陈吉宁表示，中国的大气雾霾治理目前正处在第二阶段，而土壤环境治理的计划则仍在报批。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_ex-putin_aide_lesin" target="bbc-mirror">俄罗斯前媒体部长列辛死于”钝器挫伤”</a>
 </h2>
