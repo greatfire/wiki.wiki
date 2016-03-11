@@ -39,7 +39,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛受邀将出席在日内瓦举行的一个诺贝尔奖获得者小组讨论会。中国致信各外交使团抵制会议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_eiu_high_cost_country" target="bbc-mirror">这个亚洲国家打败伦敦 蝉联世界最贵城市…</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周四（3月10日），英国《卫报》在财经专页中提到了中国参与投资的英国核电站被延迟一事，《金融时报》报道了中国投资。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_phlippines_japan_trainer_airplanes" target="bbc-mirror">菲律宾借日本教练机巡逻南海引中国警惕</a>
 </h2>
