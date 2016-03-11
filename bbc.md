@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：“伊斯兰国”文件“很可能是真的”</a>
+</h2>
+<p>德国内政部长指，被盗取的“伊斯兰国”的文件很大机会是真的。这些文件详细列明“伊期兰国”的成员身份及其他资料。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_brazil_lula_prosecution" target="bbc-mirror">巴西检察官申请拘捕前总统卢拉</a>
 </h2>
 <p>正在调查洗钱案的巴西检察官提出申请，要求拘捕前总统路易斯·伊纳西奥·卢拉·达席尔瓦。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_taiwan_lvxiulian" target="bbc-mirror">华府观察：吕秀莲赴美发声  民进党敬而远之</a>
 </h2>
 <p>一年内第二次造访华府，吕秀莲带着《台湾需要世界、世界同样需要台湾》的声明，拜会美国国会议员、智库、非政府组织与侨界。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_korea_short_range_missiles" target="bbc-mirror">朝鲜发射“短程导弹”表达对韩美军演不满</a>
-</h2>
-<p>韩国军方透露，朝鲜发射了两枚短程弹道导弹，导弹落入海中。据说这些导弹从朝鲜东海岸发射，飞越了500公里后溅落大海。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
