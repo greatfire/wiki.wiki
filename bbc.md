@@ -99,7 +99,7 @@
 </h2>
 <p>香港两间大学的研究机构周四（3月10日）以“成为世界强国：习近平领导下的中国对外政策”为主题共同举办英文研讨会。与会学者认为，习近平对权力的理解与奥巴马“没有不同”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_environment_chen_jining" target="bbc-mirror">中国环保部长：雾霾治理处在“第二阶段”</a>
 </h2>
