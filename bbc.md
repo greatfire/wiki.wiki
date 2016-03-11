@@ -99,7 +99,7 @@
 </h2>
 <p>赴大陆已久的台湾艺人黄安，因许多争议言论成为焦点人物。近日悄然回台湾做手术，再次引发争议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_japan_drone_wall" target="bbc-mirror">日本地震五周年 俯瞰新海啸防波堤</a>
 </h2>
