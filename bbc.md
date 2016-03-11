@@ -63,7 +63,7 @@
 </h2>
 <p>获得美国哈佛大学尼曼学会授予的“莱昂斯新闻良知与正义奖”的中国作家杨继绳未被允许赴美领奖，他的演讲词呼唤记者的正义与良知。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_press_review" target="bbc-mirror">英媒：“进一步肃清周永康余毒”·去产能“下有对策”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>震惊日本内外的2011年东日本大地震周五（3月11日）五周年，日本内阁当天上午决定了未来5年7万亿日元（约442亿美元）的“复兴·创新”基本方针。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tusnami_fukushima_5th_anniversary" target="bbc-mirror">东日本地震五周年：内心创伤难以愈合</a>
 </h2>
