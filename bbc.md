@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_video_china_economy_explainer" target="bbc-mirror">视频：中国经济增长进入瓶颈期了吗？</a>
+</h2>
+<p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_yang_jisheng_speech" target="bbc-mirror">中国作家杨继绳：“良知与正义份量很重”</a>
 </h2>
 <p>获得美国哈佛大学尼曼学会授予的“莱昂斯新闻良知与正义奖”的中国作家杨继绳未被允许赴美领奖，他的演讲词呼唤记者的正义与良知。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_human_rights" target="bbc-mirror">十二国谴责中国人权恶化 中国强烈反驳</a>
 </h2>
 <p>美国和其他11国在联合国人权理事会发表联合声明，谴责了中国的人权纪录，要求中国释放所有遭到囚禁的人权活动人士和律师。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_dalai" target="bbc-mirror">达赖喇嘛赴日内瓦会议 中国致信促各国抵制</a>
-</h2>
-<p>西藏流亡精神领袖达赖喇嘛受邀将出席在日内瓦举行的一个诺贝尔奖获得者小组讨论会。中国致信各外交使团抵制会议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
