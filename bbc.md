@@ -33,7 +33,7 @@
 </h2>
 <p>中国致函各国外交官呼吁抵制日内瓦的一个人权研讨会，但是达赖喇嘛仍然在会议上露面。北京说已向有关方面提出严正交涉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_eu_cuba_realtions" target="bbc-mirror">欧盟和古巴签署关系正常化协议</a>
 </h2>
