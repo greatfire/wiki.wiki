@@ -21,7 +21,7 @@
 </h2>
 <p>五年前的东日本大地震让1.8万人死亡或失踪。五年后，一个新的海啸防波堤在陆前高田市的滨水区域建起，保护该地区的居民。BBC记者傅东飞用无人机向你展示这一防波堤的样貌。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tsunami_5th_anniversary" target="bbc-mirror">东日本大地震五周年：步入“复兴·创新”里程</a>
 </h2>
