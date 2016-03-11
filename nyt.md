@@ -116,19 +116,19 @@
 </h2>
 <p>今年是阿瑟·米勒百年诞辰。这位著名戏剧家一生大部分时间都在布鲁克林度过。在这里，他与玛丽莲·梦露、W·H·奥登、诺曼·梅勒、杜鲁门·卡波特发生着千丝万缕的联系。                Emon Hassan for The New York Times                                                    Emon Hassan for The New York Times                    亚特兰大大街上，码头工人的娱乐场所。                                        Emon H...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160310/t10martin/" target="nyt-mirror">乔治·马丁是如何打造出披头士的</a>
 </h2>
 <p>英国唱片制作人乔治·马丁去世，享年90岁。他曾在“披头士”遭全英唱片公司拒绝后，签下并带领他们成为最有影响力的乐队，并为流行乐中制作人成为独立职业做出贡献。                Michael Ochs Archives, via Getty Images                                                    Reuters                    马丁在60年代初。他是为数不多的与自己录制的乐手们同样出名的流行音乐制作人之一。                                        Rafael P...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160310/t10rest/" target="nyt-mirror">贵且值：纽约一家高端精致中餐厅</a>
 </h2>
 <p>纽约中餐厅数目众多，但其中不少仅供填腹却不够出彩。La Chine比纽约大多数中餐馆贵得多，但其选用上乘食材搭配创意手法而成的精致，使它尽管贵价却依然值得。                Brent Herrig for The New York Times                                                    Brent Herrig for The New York Times                    在亚洲各地的酒店设立餐厅之前曾从师于备受赞誉的大厨梁子庚。                                   ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160310/c10iran/" target="nyt-mirror">伊朗试射两枚导弹，意在震慑敌对国家</a>
 </h2>
