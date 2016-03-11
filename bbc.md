@@ -111,13 +111,13 @@
 </h2>
 <p>俄罗斯总统普京的前媒体部长米哈伊尔·列辛（Mikhail Lesin）的尸体去年在华盛顿一家高档酒店被发现。美国官员说，列辛是死于头部“钝器挫伤”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_ex-putin_aide_lesin" target="bbc-mirror">俄罗斯前媒体部长列辛死于“钝器挫伤”</a>
 </h2>
 <p>俄罗斯总统普京的前媒体部长米哈伊尔·列辛（Mikhail Lesin）的尸体去年在华盛顿一家高档酒店被发现。美国官员说，列辛是死于头部“钝器挫伤”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：“伊斯兰国”文件“很可能是真的”</a>
 </h2>

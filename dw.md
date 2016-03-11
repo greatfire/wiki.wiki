@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBpu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兴奋剂丑闻不断 都是米屈肼惹的祸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际冬季两项联盟（IBU）遇到的兴奋剂嫌疑案例越来越多。俄罗斯选手拉特波夫（Eduard Latypow）已经是今年冬季第三位兴奋剂检测结果呈阳性的运动员。周四，俄罗斯冬季两项联盟（RBU）在莫斯科公布了这位违禁选手的名字。据该机构称，这位2015年的青年世界杯冠军被检测出使用了目前已经被禁止的米屈肼（Meldonium）。不久之前，同样来自俄罗斯的世界级网球明星莎拉波娃也是栽在这种违禁药物上。而今年1月，国际冬季两项联盟已经查处两个类似的案例：乌克兰选手迪申科（Artem Tyschtschenko）和他的队友阿布拉莫娃（Olga Abramowa）也被查出使用了这种促进心脏供血功能的药品成分。这几位运动员都受到了暂时禁赛的惩罚。</p>
+<p>
+<b>通过测谎检查</b></p>
+<p>
+此前曝光的消息称，俄罗斯速度滑冰协会多年来大量购买了米屈肼。但该协会主席克拉夫特索夫（Aleksej Krawtsow）则怀疑最近一系列兴奋剂丑闻是一场阴谋。本周初被查出使用米屈肼的世界冠军库利什尼科夫（Pawel Kulischnikow）和其他运动员也已经通过了测谎仪的检查，证明他们没有说谎。</p>
+<p>
+"去年10月，所有的运动员、医生、教练员都已经得到通知，这种药物从1月份开始被列入违禁药品的名单，不能再使用了。从那时起，我们就没有再订购过这一药物。当时所有剩余下来的药物，都已经收集销毁了"，克拉夫特索夫在接受荷兰NOS电视台采访时解释道。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19111742/19105876" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19105876_404,00.jpg" alt="Eisschnellläufer Pawel Alexandrowitsch Kulischnikow" title="俄罗斯速滑运动员库利什尼科夫"></a>
+<p>俄罗斯速滑运动员库利什尼科夫</p>
+</div>
+<p>"我们目前正在对两种可能性进行调查。第一种不太可能成立，那就是实验室结果错误。第二种就是，身边的人有意给他们使用了这种药物，以拖他们下水。我们已经掌握的相应的线索，更多内容我现在还不能透露"，克拉夫特索夫说。500米速滑世界纪录保持者库利什尼科夫和埃利斯特拉多夫（Semen Elistratow）都已经通过了测谎仪的测验。结果显示，他们没有有意地使用这一药物。</p>
+<p>
+<b>阿雷加维已"定罪"</b></p>
+<p>
+早在周三，来自埃塞俄比亚、曾代表瑞典取得女子1500米金牌的阿雷加维（Abeba Aregawi）使用米屈肼的违禁行为已经被认定。这位运动员的经理人赫尔蒙斯（Jos Hermens）对瑞典SVT电视台表示，在A瓶尿检呈阳性之后，对B瓶的检查结果也与之相符。阿雷加维是在1月份的兴奋剂检测中被发现使用米屈肼的。这位25岁的运动员在服用该药品时，认为它只是一种维生素药片。"她对所有为她而感到失望的人表示道歉"，赫尔蒙斯说。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBnK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国：俄前媒体部长死于“钝器挫伤”</a>
 </h2>
 <p>
@@ -63,7 +94,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBoJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：谁是中国慈善业的老鼠屎？</a>
 </h2>
@@ -1002,37 +1033,6 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 <p>赞比亚首都卢萨卡是EIU评比的133个国家中，生活成本最低的城市</p>
 </div> <p>
 在133个评比城市中，赞比亚首都卢萨卡是全球"最便宜城市"，排名第132和131的则分别为印度巴加罗尔以及孟买。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IAKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”：大众美国总裁辞职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大众美国总裁霍恩是近六个月前大众操纵尾气排放值的丑闻曝光后。该公司对此表态的第一人。如今，霍恩与大众总公司达成了离职协议。大众在美国的子公司发表声明称，近期担任大众北美高管的辛里奇·沃布肯（Hinrich Woebcken)将暂时接替霍恩的职务。</p>
-<p>
-<b>重大危机</b></p>
-<p>
-霍恩2014年1月就任大众美国公司总裁。该公司表示，54岁的霍恩今后将担任其它工作。大众"尾气门"去年9月被美国环境保护局曝光，数天后，大众前总裁文德恩（Martin Winterkorn)即宣布辞职。</p>
-<p>
-大众向美国当局承认，从2009年开始就在美国通过特殊软件对大量柴油车的排放数据造假。该企业如今面临许多指控，可能被处以数以十亿计的罚款。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19105968/19088545" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19088545_404,00.jpg" alt="Volkswagen Abgasskandal - Martin Winterkorn, Vorstandsvorsitzender" title="大众前总裁文德恩"></a>
-<p>大众前总裁文德恩</p>
-</div> <p>
-<b>波及1100万辆车</b></p>
-<p>
-大众"尾气门"波及到全球范围内1100万辆车。在美国，大众正与美国当局商谈修理或者更换汽车事宜，在欧洲，大众已经开始召回部分车辆。</p>
-<p>
-霍恩辞职之前，消息人士称，美国司法部已扩大对大众的调查并且开始调查有关欺骗银行的指控。《华盛顿邮报》援引内部人士报道说，这涉及是否触犯美国税法的问题。《南德意志报》本周初报道，大众高层很长时期里试图与美国当局达成协议，以期保住尾气丑闻的秘密，不被公之于众。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
