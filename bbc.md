@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_ex-putin_aide_lesin" target="bbc-mirror">俄罗斯前媒体部长列辛死于”钝器挫伤”</a>
+</h2>
+<p>俄罗斯总统普京的前媒体部长米哈伊尔·列辛（Mikhail Lesin）的尸体去年在华盛顿一家高档酒店被发现。美国官员说，列辛是死于头部“钝器挫伤”。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_brazil_lula_prosecution" target="bbc-mirror">巴西检察官申请拘捕前总统卢拉</a>
 </h2>
 <p>正在调查洗钱案的巴西检察官提出申请，要求拘捕前总统路易斯·伊纳西奥·卢拉·达席尔瓦。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>德国总理默克尔谴责一些欧洲国家采取单方面行动关闭巴尔干地区移民通道，强调解决欧洲移民危机需要欧洲统一行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_us_capture_is_chemical" target="bbc-mirror">五角大楼：美军抓获“伊斯兰国”化武专家</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160310_twletter_military_police" target="bbc-mirror">台湾来鸿：当宪兵被政战指挥办案的时候</a>
 </h2>
 <p>最近台湾爆出宪兵涉嫌到民宅搜索的事件，而且还像滚雪球一般愈滚愈大，震动了军方高层，连总统马英九都得出面灭火。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160310_fooc_mongolia" target="bbc-mirror">记者来鸿：蒙古—游牧生活渐行渐远</a>
-</h2>
-<p>大草原上，严冬意味着牲畜死亡，也意味着传统游牧生活方式走向终结。大都市中，现代化也吸引着越来越多的年轻人……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
