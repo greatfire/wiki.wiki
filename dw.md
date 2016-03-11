@@ -17,6 +17,132 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国批中国人权 中国予以激烈反驳</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)美国驻联合国人权委员会代表哈珀（Keith Harper）周四（3月10日）在日内瓦联合国人权委员会发言称："我们对中国人权状况的进一步恶化感到担忧，尤其是逮捕和关押人权活动人士、公民社会领袖和律师的做法。" </p>
+<p>
+哈珀是代表美国、澳大利亚、英国、丹麦、芬兰、德国、冰岛、爱尔兰、日本、挪威、荷兰和瑞典共11个国家发表讲话的。他说，在很多情况下，被捕者没有被允许获得法律援助，也不准家人探望。这种做法违背中国本国的法律和国际准则。 </p>
+<p>
+上个月，联合国人权专员赛义德·侯赛因（Zeid Ra'ad Al Hussein）曾对中国去年7月以来有约250名律师和维权人被逮捕或羁押表达了担忧，并呼吁中国"立即和无条件地释放"上述人士。哈珀在日内瓦再次呼吁中国释放所有这些因和平行使其言论自由权利的人权人士及合法从事自己职业的律师。</p>
+<p>
+<strong>失踪和认罪</strong></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19109952/18924347" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18924347_404,00.jpg" alt="Schweiz UN-Menschenrechtsrat Said Raad al-Hussein" title="联合国人权专员赛义德·侯赛因（Zeid Ra'ad Al Hussein）"></a>
+<p>联合国人权专员赛义德·侯赛因（Zeid Ra'ad Al Hussein）</p>
+</div>
+<p></p>
+<p>
+哈珀还对一些"中国和外籍公民无法解释地失踪以及显然是被迫返回住地"的事件表示担忧。"此类跨越国界的行动是不能接受的，它不符合国际社会的期待，是挑战国际法的做法。" </p>
+<p>
+这里所指的是香港铜锣湾书店5名书商自去年10月以来先后失踪的事件。中国方面后来证实5人均在大陆接受司法调查或协助调查。今年二三月间，其中两人上周分别返回香港，要求当地警方销案，但数小时后又再次前往大陆。 </p>
+<p>
+哈珀还表示，公民在没有任何司法程序的情况下在官方媒体上公开"认罪"现象的增多表示不安。这"违背中国法律规定的保障公平诉讼的原则，以及国际人权公约中有关自由和权利的约定。 </p>
+<p>
+<b>列数美国人权劣迹</b></p>
+<p>
+中国驻日内瓦联合国机构副代表傅聪对此进行了严辞反驳。他称美国的态度是虚伪的。他指出，美国在关塔那摩的监狱践踏人权，此外美国枪支暴力泛滥，种族主义根深蒂固。此外"美国在境外进行大规模窃听行动，使用无人机伤害其他国家的无辜平民。美国军队在他国犯下强奸和屠杀当地人民的罪行。美国还采取海外绑架行动，并设立黑监狱。"</p>
+<p>
+傅聪还批评了参与此次联合声明的日本，指责日本拒绝为二战期间强征10万名慰安妇的行为承担责任。他同时要求联合国人权事务高级专员赛义德·侯赛因"不要发表没有事实依据的主观评论"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IBcF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国三州选举迎来“超级星期日”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这个周日（3月13日）对于德国政界来说是一个"超级星期日"。因为有3个州将同时举行议会选举。这3个州分别是西南部的莱茵兰-普法尔茨州（Rheinland-Pfalz）、巴登-符腾堡州（Baden-Württemberg）和东部的萨克森-安哈尔特州（Sachsen-Anhalt）。</p>
+<p>
+此次这三个州举行选举吸引眼球的地方就是，在难民危机愈演愈烈，默克尔的难民政策愈发受到质疑的背景下，选民们很有可能打乱这三个州议会现有的权力格局。</p>
+<p>
+德国RTL电视台组织的最新民调结果显示，莱茵兰-普法尔茨州和萨克森-安哈尔特州目前的情况最具悬念。尤其是后者的民调结果让人大跌眼镜。最新的民调显示，组成德国大联合政府的基民盟（CDU）和社民党（SPD）有可能失去在萨克森-安哈尔特州的主导地位。原因是左翼党和德国选项党（AfD）目前分别拥有20%和18%的支持率。不过，就算社民党愿意和左翼党及绿党组成"红红绿联盟"，但这个联盟目前也无法获得议会中的多数席位。</p>
+<p>
+<b>莱茵兰-普法尔茨州的激烈角逐</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19110895/19105298" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19105298_404,00.jpg" alt="Angela Merkel Julia Klöckner Wahlkampfauftritt in Bad Neuenahr " title="基民盟候选人尤莉娅·克罗克内（Julia Klöckner右一）有关难民的表态已经与默克尔拉开距离"></a>
+<p>基民盟候选人尤莉娅·克罗克内（Julia Klöckner右一）有关难民的表态已经与默克尔拉开距离</p>
+</div>
+<p>而莱茵兰-普法尔茨州目前正在上演一场社民党候选人德莱尔（Malu Dreyer）和基民盟候选人尤莉娅·克罗克内（Julia Klöckner）之间齐头并进的激烈角逐。德莱尔从2013年1月开始担任莱茵兰-普法尔茨州州长一职。她曾公开表态德国对难民的承受能力已经到达极限，并质疑总理默克尔的难民政策。克罗克内则是该州基民盟的党主席。她的有关推出强制性的难民融入法，并要求设置接受难民上限的主张也给人留下了她想与默克尔的难民政策保持距离的印象。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%89%E5%B7%9E%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE%E5%9C%A8%E5%8D%B3%E5%8F%B3%E5%80%BE%E6%94%BF%E5%85%9A%E6%94%AF%E6%8C%81%E7%8E%87%E9%99%A1%E5%A2%9E/a-19099627" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">三州议会选举在即，右倾政党支持率陡增</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国三州议会选举前一周，历史尚短的德国选项党（AfD）在黑森州举行的地方选举中一举获得超过13％的选票；现有议会政党高度紧张，民粹主义色彩浓厚的选项党兴高采烈。
+(07.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BF%9B%E5%85%A5%E9%80%89%E6%88%98%E6%97%B6%E6%9C%9F/a-19048719" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国难民政策进入选战时期</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>不到一个月以后，德国的3个州将迎来新一届州议会大选。这也为难民政策赋予了更加特殊的意义。默克尔的基民盟有关让难民就业不受法定最低工资限制的提议遭到了执政联盟党的强烈反对。 (15.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8D%E6%94%B9%E5%88%9D%E8%A1%B7/a-19081790" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔"不改初衷"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲深处难民危机、国内不安情绪弥漫之际，联邦德国总理默克尔再度声明，无意改变不对政治避难申请者数量设定上限的立场，并呼吁欧盟表现出团结精神，恳请国民拿出“耐心”。
+(29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>根据RTL电视台的最新民调结果，这两个候选人所代表的党派目前均有35%左右的支持率。而现在执政莱茵兰-普法尔茨州的红绿联盟（社民党和绿党）目前无法获得议会中的多数。黑黄联盟（基民盟和自民党）的处境也是如此。有民粹主义倾向的德国选项党目前在该州的支持率为9%，将成为州首府美因茨（Mainz）议会中的第三大党派。</p>
+<p>
+<b>巴登-符腾堡州继续走"绿"？</b></p>
+<p>
+而在德国经济重镇之一的巴登-符腾堡州，绿党有望成为最具实力的党派。当前民调结果的支持率为32%。如果周日的选举结果与此一致，对于绿党的现任州长克雷奇曼（Winfried Kretschmann）来说，就证明了该党在日本福岛核难之后上台主政不是昙花一现。</p>
+<p>
+根据当前的民调结果，克雷奇曼可以和继续和社民党组成联合政府，而社民党和基民盟则无法联合在议会中拥有多数席位。与其它两州的情况一样。德国选项党（AfD）预计也能够凭借11%左右的支持率进入州议会。</p>
+<p>
+所以说，此次三州选举的结果虽然还未出炉，但最大的赢家--德国选项党（AfD）已经浮出水面。德国电视二台展开的最新民调结果更显示，德国选项党在这3州的支持率分别为9%（莱茵兰-普法尔茨州）、12.5%(巴登-符腾堡州)以及19%（萨克森-安哈尔特州）。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19110895/19098181" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19098181_401,00.jpg" alt="Deutschland Mitglied der Partei AfD in Mainz " title="德国政府的难民政策让许多选民支持AfD"></a>
+<p>德国政府的难民政策让许多选民支持AfD</p>
+</div> <p>
+<b>最大赢家AfD</b></p>
+<p>
+在欧元危机中诞生的德国选项党明确支持解散欧元区，取消欧元。反对欧盟扩大政治影响力。在难民融入政策方面，该党明确要求依照加拿大的例子修改现有的移民法规，吸引素质优良，愿意融入德国社会的移民进入。</p>
+<p>
+德国INSA市场调查研究所所长宾克尔特（Hermann Binkert）向德国《图片报》表示，统计结果表明。难民问题是让德国选项党步步为"赢"的主要原因。对于该党85%至95%的选民来说，德国现任政府的难民政策是促使他们把选票投给德国选项党的主要原因。宾克尔特表示，AfD的支持率不断攀升的现象不仅仅发生在即将迎来选举的这三个州，在全德国的范围内也是如此。</p>
+<p>
+所以，难民问题已经成为主宰此次三州大选的话题。每一个州的选举结果对于2017年即将举行的联邦政府换届大选来说，都有一定的方向性的暗示。从目前的民调情况来看，组成现任大联合政府的基民盟和基社盟在萨克森-安哈尔特州和巴登-符腾堡州都无法获得多数。除了柏林、汉堡和不来梅这三个州级市以外，德国总共有13个联邦州。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBbv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">主导利率归零对消费者有何影响？</a>
 </h2>
 <p>
@@ -63,7 +189,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBYb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两会热点何处寻 花边新闻无踪影</a>
 </h2>
@@ -899,137 +1025,6 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 <p>
 德国法律规定，考虑堕胎的女性必须事先到国家承认的专门咨询机构进行咨询，并由后者出具证明，方可到医院作手术。例外情况是因健康原因不宜怀孕以及受性侵害后怀孕的女性。这样的堕胎目前在总数中占4%。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IA2m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：军队改革不会导致军事政变</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《世界报》驻华记者注意到了全国人大最新公布的十三五规划草案，其中提到了川藏铁路。作者指出，修建这条高原铁路将打破多项世界纪录，但是环保组织、流亡藏人以及邻国印度都对此感到忧心。</p>
-<p>
-"藏身在十三五规划草案第53页的四个汉字引起了外界的巨大关注：'川藏铁路'。这一被列入交通重点工程的项目，虽然在草案中只占了短短半句话的篇幅，却足以令前来参加全国人大的20名西藏代表感到欣喜。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19104852/17807174" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17807174_404,00.jpg" alt="Lhasa-Bahn" title="青藏铁路的选线相对平直。"></a>
-<p>青藏铁路的选线相对平直。</p>
-</div> <p>
-"自从青藏铁路2006年通车以来，数以百万计的游客涌向西藏。在翻越一些山口的路段，海拔高度甚至达到5000米。全长1956公里的青藏铁路，不仅仅是全球最长的高原铁路，也是工程史上的奇迹。而新规划的川藏铁路，其修建难度将更大。中铁二院主管川藏铁路勘察设计工作的副总工程师林世金对媒体表示，川藏铁路将是一条'巨型过山车'；线路将在平均高差2000米的山谷之间'八起八伏'。而且，与相对更为平直的青藏铁路不同，川藏铁路必须在山区辗转蛇行。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%88%90%E9%83%BD%E6%8B%89%E8%90%A8%E4%BF%AE%E9%93%81%E8%B7%AF-%E7%9D%A1%E4%B8%80%E5%A4%A7%E8%A7%89%E5%B0%B1%E8%83%BD%E5%88%B0%E8%A5%BF%E8%97%8F/a-19099819" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">成都拉萨修铁路 睡一大觉就能到西藏</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>曾几何时，进藏只能靠公路、飞机或腿。2006年青藏铁路开通，方便了人们进藏但也引发很大争议。如今第二条进藏铁路也要开工了。这会是否会提高藏区人民生活水平，还是给当地环境带来更大威胁？ (07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%9B%E5%8A%9B%E6%94%B9%E9%9D%A9%E9%9D%A2%E9%9D%A2%E8%A7%82/a-19095600" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国军力改革面面观</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>虽然中国官方宣布，2016年的军费预算增长率将处于相对较低的7%左右。但很明显，这个国家正在从上到下的推行军队的扩张和现代化。美联社发表文章总结了中国军队当前正在发生的变化。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E-%E5%87%8F%E5%B0%91%E6%89%A9%E5%BC%A0%E6%80%A7%E4%BF%A1%E5%8F%B7/a-19094874" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军费预算增幅降低 减少扩张性信号？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-文章同时也指出，印度方面对修建川藏铁路的计划感到忧虑。"印度担心，这条可能将打破世界纪录的铁路，其背后存在着军事方面的考量。铁路从成都直抵拉萨，将来还能进一步延伸到喜马拉雅山区的边境口岸。在紧急情况下，中国军队将可以利用铁路直抵印度。"</p>
-<p>
-<b>《时代周报》网站</b>则刊登了一篇客席评论，关注了中国的军队改革。文章以"像美国人那样做"为题，指出自从毛泽东时代至今，陆军一直是解放军的核心力量，而现在他们将与海军、空军平起平坐，这堪称一次历史性的改革。</p>
-<p>
-"在几十年的历史中，解放军这一全球最大规模的军队曾经多次经历改革，不过之前的改革都局限于裁减兵员规模、打击军内腐败、限制部队经商。但是，此前的中国领导人都回避军队的体制性缺陷，而只是通过不断调高军事预算来确保军队的忠诚。全国人大日前刚刚宣布本年度军费预算增长7%。尽管这是近年来最低的增幅，但是军费预算里并不包括昂贵的退伍、裁减官兵的转业安置费用，这些费用都藏在其他政府部委的预算里。"</p>
-<p>
-作者接着指出，每年提高军事预算，可以让解放军拥有不断更新的武器装备；但对于现代战争而言，多军种的协同指挥才是最重要的。</p>
-<p>
-"解放军的基因里，并没有像美国军队的参谋长联席会议这样的东西。中国军队如果不能跨入这一阶段，就将依旧停留在20世纪。在这一背景下，习近平提出要大幅改革军队，并力争在2020年前完成。他的改革计划里有两大重点：各军种平起平坐、引入联合指挥部。"</p>
-<p>
-作者认为，让空军与海军能够同陆军平起平坐，意味着习近平必须打破现有结构、并削减陆军的重要性。"其他国家花了几十年的时间，才成功地实现了多军种联合指挥，但是习近平却只给解放军5年时间。就像其他领域的深入改革一样，军队改革中也会有获益者与失利者。一些分析人士甚至认为，这会引发军内的不安气氛。这并不仅仅是因为一些位高权重的将军们会成为失利者。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19104852/18870628" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870628_404,00.jpg" alt="China Spannungen im Chinesischen Meer J-15 Kampfjet" title="海军、空军今后将与陆军平起平坐。"></a>
-<p>海军、空军今后将与陆军平起平坐。</p>
-</div> <p>
-"但是，认为这一改革会引发军事政变的人，则完全想错了。习近平正在利用调整人事安排的有利时机，力图巩固军内的无条件忠诚。许多高级将领多年来一直在要求军事现代化改革，因此习近平的这次改革很有可能会成功。此前的中国领导人，一直以优先发展经济为由，挡回军队的现代化诉求；习近平现在改弦更张，使得他获得了军队的有力支持。"</p>
-<p>
-<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I9zs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慈善法呼之欲出 提国家安全、禁个人公募引争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）今年人大会议的一大看点是《慈善法》草案的审议，这是中国在该领域首次立法。该草案于去年10月经过初次审议后在中国人大网公布，在12月经过二审，如今在人大会上三审。</p>
-<p>
-中国官媒报道，该法"鼓励扶贫济困的慈善活动"，"强化慈善组织的信息公开义务"，"规范了慈善组织的财产运用和管理"，同时明文规定，"个人以及慈善组织公开募捐需要取得公开募集资格"，禁止"慈善组织从事、资助危害国家安全或者社会公共利益活动"。</p>
-<p>
-事实上，资助危害国家安全、社会公共利益的活动在多项现行法律下都是违法的。路透社在其报道中表示，新慈善法特别提及这一点，可能会让中国执法机构的行动空间更大。</p>
-<p>
-<b>再提"国家安全"</b></p>
-<p>
-"慈善组织不应该从事或者资助任何危害国家安全、社会公共利益的活动"，全国人大常委会副委员长李建国在解释该法时说。根据草案，发现慈善组织有上述活动时，将由有关机关依法查处，"情节严重的，由民政部门依法吊销登记证书并予以公告"。</p>
-<p>
-不过，李建国没有对什么构成危害国家安全进行具体的解释和论述。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19104672/18595561" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18595561_404,00.jpg" alt="China Polizei Symbolbild"></a>
-
-</div> 
-<p>
-根据现行草案，该法放宽了筹款限制，加大对慈善机构提高透明度、打击欺诈方面的要求，海外和中国本土的非政府组织对此大体上持赞许态度。不过批评人士称，作为中国首部对慈善组织进行规范的法律，该法草案中的一些措辞给在法律落实时的滥用，留下了空间。</p>
-<p>
-自2012年底习近平上台以来，中国以维护国家安全稳定为由，逮捕多名维权律师，加强了对公民社会各个领域的管控。</p>
-<p>
-除《慈善法》外，新的《境外非政府组织管理法》目前也处在制订中，这部法律给予警方对非政府组织的活动和资金来源进行全面管控的权力。西方政府和非政府组织则要求中国对其进行修订。</p>
-<p>
-<b>个人募捐资格</b></p>
-<p>
-《慈善法》草案中另一个引起讨论的地方是公开募捐。草案规定，不具有公开募捐资格的组织或个人开展公开募捐，将由民政部门予以警告、责令停止募捐活动，并处以最高达10万元的罚款。全国人大常委会副委员长李建国对草案作说明时表示，"慈善募捐涉及慈善财产的筹集和运用，需要加以规范"。</p>
-
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,3733545_4,00.jpg" alt="China Alltag Land und Leute in Kanton Spende">
-</div> 
-<p>
-一些网民认为，禁止个人公募（例如患重症在网上求援）剥夺了个人自救的权利。然而也有观点认为，此类求援不属于慈善领域的公开募捐，因此不受慈善法管辖。</p>
-<p>
-凤凰网特约评论员张天潘也在文章中指出，个人救济和私益行为的问题没有在草案中明确，"带来很大的不确定性，留下灰色地带"。</p>
-<p>
-有网络分析文章（"2016《慈善法》忽略的几个方面"）称，问题主要在于"慈善募捐的法律界定"。文章先以英国为例，称英国慈善法"明确要求登记的慈善组织必须经过公共利益测试，监管机关确认其是绝对的公益而没有互益或私益成分"，因此慈善募捐"是为了不特定人利益开展的募捐"，属于特定人募捐的个人自救，显然不属于慈善法管辖范围。作者随后联系中国现实，认为将特定人募捐"排除在慈善募捐之外，与公众对慈善的认知相悖，也不利于对这些行为的规范"。</p>
-<p>
-在德国，募集也对公益募捐（wohltätige/gemeinnützige Spenden）和私益募捐（Fremdnützige / eigennützige Spenden）进行区分，分开管理。其中公益募捐涉及的是信托法，而私益涉及的是赠与法。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
