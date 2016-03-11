@@ -93,7 +93,7 @@
 </h2>
 <p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_obama_cameron" target="bbc-mirror">分析：奥巴马批卡梅伦 英美“特殊关系”变味？</a>
 </h2>
