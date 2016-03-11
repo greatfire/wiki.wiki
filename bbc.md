@@ -27,7 +27,7 @@
 </h2>
 <p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hong_kong_forum_xi_foreign_policy" target="bbc-mirror">香港讨论会：习近平对权力的理解与奥巴马“没有不同”</a>
 </h2>
