@@ -39,7 +39,7 @@
 </h2>
 <p>中国环保部部长陈吉宁表示，中国的大气雾霾治理目前正处在第二阶段，而土壤环境治理的计划则仍在报批。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_ex-putin_aide_lesin" target="bbc-mirror">俄罗斯前媒体部长列辛死于”钝器挫伤”</a>
 </h2>
