@@ -27,7 +27,7 @@
 </h2>
 <p>日本将派出最先进的攻击潜艇参加下个月的日澳联合军事演习，观察家认为日本想利用军演机会争取澳大利亚巨额潜艇合同。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_geneva_dalai_lama" target="bbc-mirror">达赖喇嘛参加人权会 中国提“严正交涉”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>伦敦市长约翰逊说，欧盟是“历史的错误”。前首相布莱尔则敦促支持留在欧盟的人“拿出热情来”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_scmp" target="bbc-mirror">中国网信办回应《南华早报》中文帐号被删</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>33岁的著名钢琴家郎朗弹琴生涯已有30年。外表新潮的他，一直强调弹琴更多的是体会和诠释，是用心去弹。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_video_china_economy_explainer" target="bbc-mirror">视频：中国经济增长进入瓶颈期了吗？</a>
 </h2>
