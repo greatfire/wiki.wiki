@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBYb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两会热点何处寻 花边新闻无踪影</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）全国人大、政协会议日程已经进行过半，代表们的提案自然是涉及国计民生的方方面面，从提振经济创新，稳定金融市场，到环保治霾，再到国企改革，保证就业等，不一而足。然而仅仅关注中国官方媒体的报道，却很难找到真正的"焦点"，尤其是争议点。</p>
+<p>
+以新华网的"两会专题"页面为例，占据最显要位置的永远是习近平、李克强参加了某代表团审议，提出了哪些重要指导精神等。专题中登载的文章标题，也多使用振奋人心的词汇，负面新闻几乎不见踪影。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BF%BB%E4%B8%8D%E8%BF%87%E9%95%BF%E5%9F%8E-%E4%B8%A4%E4%BC%9A%E6%9C%9F%E9%97%B4vpn%E5%A4%B1%E7%81%B5/a-19104009" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">翻不过“长城” 两会期间VPN失灵</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两会举行期间，多家VPN的传送服务被封，一些网民抱怨自3月初起便无法顺利通过VPN翻墙。 (09.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%94%BF%E5%8D%8F%E5%A7%94%E5%91%98%E8%A1%A8%E8%A7%82%E7%82%B9-%E8%B4%A2%E6%96%B0%E9%81%AD%E9%81%87%E4%B8%89%E8%BF%9E%E5%88%A0/a-19102819" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政协委员表观点 财新遭遇“三连删”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政协委员蒋洪近日接受“财新网”采访时强调要保障公民表达权利，相关报道随即被删。之后该媒体围绕删除一事发表的两篇中英文报道也遭遇相同厄运。连连被删的财新网报道引起外界关注。 (08.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BC%A9%E7%9F%AD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%AD%A6%E5%88%B6%E8%83%BD%E8%BF%98%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E4%B9%8B%E9%AD%82/a-19104043" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缩短中小学学制能还中国教育之魂？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中小学教育应改成10年？取消小升初和中考？近日，诺贝尔文学奖得主、全国政协委员莫言在两会上的一项建议引起各媒体广泛关注，网民也对此议论纷纷。 (09.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%A4%E4%BC%9A%E6%9C%9F%E9%97%B4%E6%89%93%E8%99%8E%E6%9C%89%E6%88%8F%E7%9C%8B/a-19098852" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两会期间“打虎”有戏看</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>原辽宁省委书记王珉在参加全国人大会议期间被纪委带走调查，中纪委官方报纸周一发文强调“纪严于法”，舆论猜测中共在利用两会期间“打虎”增加震慑力。 (07.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>日前多家海外媒体报道了中宣部出台两会期间媒体报道的21条"重要通知"。这份由"中国数字时代"（China Digital Times）网站曝光的文件指示中，包括个别需要强调报道的内容，比如习近平参加会议的反响，以及稳增长栏要"做好典型报道"；但其它大多数是禁止报道的话题，其中包括医患纠纷、两会安保、公民权利和政治权利公约、国防预算、殡葬改革、涉宗教敏感问题、不愿意学雷锋问题等等。</p>
+<p>
+除此之外，还有一些话题不是不能报，但是必须要避免负面角度的报道，或者必须采用新华社通稿。比如涉台、涉朝问题，楼市、股市、号贩子问题，还有涉及腐败问题等。与往年不少媒体以及社交网络关注哪些代表委员穿戴了什么名牌、谁又是什么国籍的话题相比，今年这类讨论少之又少。从上述曝光文件中就可以找到原因：这份"21条"通知禁止各媒体报道委员个人财富问题、国籍问题，甚至连一些新闻发布会上的"花边新闻"，比如美女翻译之类，都不能报道。</p>
+<p>
+这份"禁令清单"中提到的还有一个话题，就是不久前在社交网络上引起热议的"西藏代表佩戴习近平胸章"事件。这份通知上写道，关于这一话题的报道也须依据新华社报道。上周，在全国人大会议会议开幕的当天，香港记者注意到西藏代表团各代表和工作人员胸前都别有两枚像章。一枚是印有毛泽东、邓小平、江泽民、胡锦涛、习近平五人像章，另一枚是习主席个人的像章。从照片来看，胸章均为一元硬币大小，并排别在红色代表证的上方。据悉只有西藏代表团的成员佩戴。</p>
+<p>
+<b>西藏代表是怎么想的？</b></p>
+<p>
+新加坡联合早报网报道称，西藏不少党员干部家里都挂有中共领导人画像，但是戴像章还是很少见。时评人陈杰人在接受该报采访时指出，西藏人大代表团之所以同时戴着两个像章，可能是一种试探性，本意是戴习近平的像章，但担心引来过度关注或质疑，因此就戴了两个，来冲淡个人崇拜的色彩。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19110669/19110748" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19110748_401,00.jpg" alt="China National People's Kongress in Peking" title="全国人大西藏代表团会场"></a>
+<p>全国人大西藏代表团会场</p>
+</div> <p>
+官方媒体"人民网"的相关报道则称，这是"西藏人民表达感激的方式"，而且是自发的。但独立时评人陈杰人则认为，西藏代表的这种做法如果没有被制止，可能其他代表团在明年、甚至在本次"两会"就会跟进。也许中宣部就是担心过渡渲染这一行为，会引发关于个人崇拜的争议，所以才下令要求各媒体统一口径。</p>
+<p>
+香港"中国媒体研究计划"学者班志远（David Bandurski）对"纽约时报中文网"表示，他认为这份清单似乎是真实的，因为这与他之前看到过的中共下发的宣传指令很相像。但他也指出，有一个特点看起来不同， "这些指示不停地用'不要'这个词，简直就像'十诫'"。</p>
+<p>
+"中国数字时代"创办人萧强也对"美国之音"表示，这份中宣部通知比往年两会期间对媒体报道的指令"规定更多、覆盖面更广、指令也更粗暴"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBS1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本大地震5周年未从事故中吸取教训？</a>
 </h2>
 <p>
@@ -951,53 +1029,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I9vW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："流亡现在依旧在继续"</a>
-</h2>
-<p>
-<p>
-<strong>德国之声：舒赫教授，您最后一次去西藏是在什么时候？</strong></p>
-<p>
-舒赫：2007年我和ZDF（德国电视二台）的摄制组去了一次西藏。最近几年，我每年都会去青藏高原地区，但是我已经不去有汉人生活的地方了。我去了巴尔蒂斯坦（Baltistan），浦里（Puri）等等。去年我去了斯必提（Spiti）。</p>
-<p>
-<strong>德国之声：做出这个决定的原因是什么？</strong></p>
-<p>
-舒赫：2007年西藏之行后几个月，我去了巴尔蒂斯坦，那里生活着藏人穆斯林，我一个汉人都没有看到。我做出决定，再也不会去有汉人生活的藏区了。那些人虽然生活在并不独立的国家，但他们是自由的。这是有区别的，没有压迫，他们那里拥有信仰自由，可以在相对宽松的环境下生活。</p>
-<p>
-<strong>德国之声：有观点认为习近平上台后收紧了对言论自由的管制，您觉得，在他上台后，藏人的处境发生了什么样的变化？</strong></p>
-<p>
-舒赫：很简单，我觉得如果汉人的自由更加受到限制的话，藏人也不会有更多自由，他们的境地和原来一样糟。我觉得，在中国，人们受到的压迫更严重，包括西藏。（压迫藏人）的螺丝紧的几乎不能再紧了。情况没有更为严重，但是我们也不再抱有丝毫希望。</p>
-<p>
-<strong>德国之声：2006年青藏铁路开通引发了很大争议，当时北京政府表示，铁路给西藏带来经济机遇；流亡藏人和一些批评人士则提出，铁路造成了西藏汉化，破坏西藏资源环境。近日，中国政府公布了计划修建第二条进藏铁路的消息。您对此有何看法？</strong></p>
-<p>
-舒赫：一些接受现状的藏人，他们会因为这些项目受到益处，经济方面。总会有这样的情况的，在世界其他地方也是一样的。从这个角度来说，建立第二条铁路会促进经济发展，也会给自然环境带来破坏。中国会获益，某种程度上藏人也会获益，前提是他们要接受西藏是中国一部分的说法。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19104402/19103657" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19103657_404,00.jpg" alt="Deutschland Dieter Schuh Tibetologe mit einem Fabrikanten aus Lhasa" title="资料图片：迪特•舒赫与一家位于拉萨的工厂厂主"></a>
-<p>资料图片：迪特•舒赫与一家位于拉萨的工厂厂主</p>
-</div> <p>
-<strong>德国之声：您听说了肯德基在拉萨开设分店的消息吗？法新社相关报道指出，佛教团体去年对此提出抗议。而西藏流亡精神领袖达赖喇嘛也对这家连锁店发出指责，认为肯德基对动物有虐待行为。您怎么看待此事？</strong></p>
-<p>
-舒赫：这无所谓吧，完全无关，达赖喇嘛是素食者。但是藏民有吃肉的传统，也饮酒。将一家卖鸡肉的快餐店和藏人文化联系在一起是不恰当的。</p>
-<p>
-<strong>德国之声：许多藏人选择印度作为栖身之地，您曾在印度生活过一段时间，您亲眼见过逃亡到印度的藏民吗？</strong></p>
-<p>
-舒赫：从1959年一直到六十年代末，许多藏人选择逃亡。我1967年一月第一次去印度，去了三年，我亲眼看到他们（流亡藏人）怎么挖土造房，在这里重新开始生活，国际社会和有钱的印度人都提供了援助。他们真的很可怜。流亡现在依旧在继续，他们流亡的原因和原来一样，都与政治有关。</p>
-<p>
-<strong>德国之声：印度是流亡藏人的首选地点吗？</strong></p>
-<p>
-舒赫：基本上，印度和尼泊尔依然是他们的首选，那里有大型藏人社区。达赖喇嘛也是吸引藏人来到这里的主要因素之一。印度拥有宗教设施，您别忘了，印度是一个自由的国度。</p>
-<p>
-研究西藏历史的迪特·舒赫（Dieter Schuh）曾担任波恩大学藏学教授近30年，他现居瑞士。舒赫曾去过西藏数次，出版了二十多部关于西藏的著作。他也是"藏学和佛学国际研究所 "的创始人(International Institute for Tibetan and Buddhist Studies GmbH)。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
 </p>
 <p>
