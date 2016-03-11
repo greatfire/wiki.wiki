@@ -21,7 +21,7 @@
 </h2>
 <p>德国总理默克尔谴责一些欧洲国家采取单方面行动关闭巴尔干地区移民通道，强调解决欧洲移民危机需要欧洲统一行动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_us_capture_is_chemical" target="bbc-mirror">五角大楼：美军抓获“伊斯兰国”化武专家</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周四（3月10日），英国《卫报》在财经专页中提到了中国参与投资的英国核电站被延迟一事，《金融时报》报道了中国投资。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_phlippines_japan_trainer_airplanes" target="bbc-mirror">菲律宾借日本教练机巡逻南海引中国警惕</a>
 </h2>
