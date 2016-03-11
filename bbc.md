@@ -21,7 +21,7 @@
 </h2>
 <p>33岁的著名钢琴家郎朗弹琴生涯已有30年。外表新潮的他，一直强调弹琴更多的是体会和诠释，是用心去弹。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_video_china_economy_explainer" target="bbc-mirror">视频：中国经济增长进入瓶颈期了吗？</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>俄罗斯总统普京的前媒体部长米哈伊尔·列辛（Mikhail Lesin）的尸体去年在华盛顿一家高档酒店被发现。美国官员说，列辛是死于头部“钝器挫伤”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_ex-putin_aide_lesin" target="bbc-mirror">俄罗斯前媒体部长列辛死于“钝器挫伤”</a>
 </h2>
 <p>俄罗斯总统普京的前媒体部长米哈伊尔·列辛（Mikhail Lesin）的尸体去年在华盛顿一家高档酒店被发现。美国官员说，列辛是死于头部“钝器挫伤”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：“伊斯兰国”文件“很可能是真的”</a>
 </h2>
