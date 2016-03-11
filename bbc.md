@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_brazil_lula_prosecution" target="bbc-mirror">巴西检察官申请拘捕前总统卢拉</a>
+</h2>
+<p>正在调查洗钱案的巴西检察官提出申请，要求拘捕前总统路易斯·伊纳西奥·卢拉·达席尔瓦。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_finland_euro" target="bbc-mirror">芬兰议会将就是否退出欧元区举行辩论</a>
 </h2>
 <p>在大约53000名芬兰公民请愿要求就芬兰是否退出欧元区举行全民公决之后，芬兰议会将在未来几个星期举行辩论，讨论这个问题。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>总部设在英国的“叙利亚人权观察”组织说，所谓的“伊斯兰国”IS的一个高级指挥官并没有在美军的空袭中被炸死，而是受重伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_chicago_crrc" target="bbc-mirror">中国中车在美取得13亿美元轨道客车合同</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160310_fooc_mongolia" target="bbc-mirror">记者来鸿：蒙古—游牧生活渐行渐远</a>
 </h2>
 <p>大草原上，严冬意味着牲畜死亡，也意味着传统游牧生活方式走向终结。大都市中，现代化也吸引着越来越多的年轻人……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
-</h2>
-<p>中国广电总局虽然进一步解释了从周四（10号）开始实施的《网络出版服务管理规定》未将“自媒体”纳入管理规定。但其实目前中国的互联网“自媒体”是一个两层审批状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
