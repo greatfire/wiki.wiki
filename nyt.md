@@ -38,7 +38,13 @@
 </h2>
 <p>缅甸民盟提名69岁的廷觉为总统候选人，他曾是昂山素季的同学，目前为其慈善基金工作。受宪法限制，昂山素季无法出任总统，但民盟强调新总统将听命于她。                Lauren Decicca/Getty Images                缅甸内比都，周四，缅甸全国民主联盟的议会成员正在等待党内公布总统提名人选。                                    Aung Shine Oo/Associated Press                    69岁的吴廷觉（U Htin Kyaw）是缅甸全国民主联盟于周四公布的两名总统提名人选之一。...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20121211/c11mirsky/" target="nyt-mirror">3600万中国人的墓碑</a>
+</h2>
+<p>杨继绳是一名经验丰富的记者，也是一名共产党员。他的《墓碑》一书对1958年至1962年间中国历史上最严重的大饥荒进行了研究。他认为，大饥荒是极权制度的产物。                Sim Chi Yin for The New York Times                2013年时的杨继绳。他被哈佛大学尼曼学会授予“莱昂斯新闻良知与正直奖”。                1962年夏，时任中国国家主席的刘少奇曾警告毛泽东，“饿死这么多人，历史要写上你我的，人相食，要上书的！”刘少奇视察了他和毛泽东的家乡湖南，这里有近100万人死于饥荒。有些人靠吃死尸，或者杀人、吃人肉活了下...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160311/c11china/" target="nyt-mirror">联合国12成员国谴责中国镇压活动人士</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160310/c10florida/" target="nyt-mirror">特朗普的最大考验？佛罗里达成选战焦点</a>
 </h2>
 <p>民主党方面几乎没有悬念。共和党则计划在这里对特朗普进行有可能是最后一次的抵抗。身在主场的卢比奥背水一战，克鲁兹将继续努力蚕食对手的选票。                Hilary Swift for The New York Times                周二，人们前往海豚航空公司位于佛罗里达州萨拉索塔市的一个飞机库里，参加为参议员马克·鲁比奥举行的一场竞选活动。                                    Hilary Swift for The New York Times                    周二，鲁比奥抵达位于萨拉索塔市的一个竞...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160310/c10chinahome/" target="nyt-mirror">中国加快房地产去库存，农民工成“接盘侠”</a>
-</h2>
-<p>房屋存量过剩严重拖累中国经济，为尽快去库存，各地政府采取了降低契税、首付等措施，同时鼓励亿万农民工进城买房。此前针对农民工的限制政策也有所放宽。                Wang Zhao/Agence France-Presse — Getty Images                去年8月，湖北武汉。住房过剩是拖累中国经济最主要的原因之一，也是拖累全球经济增长的主因之一。                                    Zhu Xudong/Xinhua, via Getty Images                    上个月，河北省省会石家庄的待...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
