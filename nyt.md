@@ -146,7 +146,7 @@
 </h2>
 <p>据这名专家供述，伊斯兰国将芥子气制作成粉末并装载到导弹弹壳里。美官员称这种气体能使人致残。这名专家曾为萨达姆当局效力。                Kurdistan Regional Security Council, via Associated Press                去年，美国与伊拉克特种部队突袭了伊斯兰国在伊拉克北部的一所监狱。生化武器专家苏莱曼·达吾德·阿法里就是在一次类似的突袭行动中被捕的。                                    Bryan Denton for The New York Times               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
