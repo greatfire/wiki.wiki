@@ -39,7 +39,7 @@
 </h2>
 <p>欧盟和古巴签署关系正常化协议，其中包括敏感的人权议题，这是在美国总统奥巴马抵古巴展开历史性访问前的一项突破。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hk_high-speed-rail_funds" target="bbc-mirror">香港立法会临时通过高铁额外拨款</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_yang_jisheng_speech" target="bbc-mirror">中国作家杨继绳：“良知与正义份量很重”</a>
 </h2>
