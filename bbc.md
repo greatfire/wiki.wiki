@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_press_review" target="bbc-mirror">英媒：“进一步肃清周永康余毒”·去产能“下有对策”</a>
+</h2>
+<p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_obama_cameron" target="bbc-mirror">分析：奥巴马批卡梅伦 英美“特殊关系”变味？</a>
+</h2>
+<p>在美国总统奥巴马做出批评英国首相卡梅伦的言论之后，白宫方面表示，卡梅伦一直都是“非常亲近的合作伙伴”。BBC记者分析说，这段微妙关系似乎还与中国有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_apple_hits_back_doj" target="bbc-mirror">苹果公司称美国司法部“毫无根据”地“抹黑”</a>
 </h2>
 <p>苹果公司与美国政府之间就解锁苹果手机一事继续争吵。苹果指责美国司法部试图以“毫无根据”的说法来“抹黑”他们。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_eiu_high_cost_country" target="bbc-mirror">这个亚洲国家打败伦敦 蝉联世界最贵城市…</a>
 </h2>
 <p>刚刚公布的经济学人智库（EIU）报告显示，亚洲的新加坡已经连续三年成为世界上生活成本最高的城市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_is_commander_survived_strikes" target="bbc-mirror">“‘伊斯兰国’红胡子战争部长并没有被炸死”</a>
-</h2>
-<p>总部设在英国的“叙利亚人权观察”组织说，所谓的“伊斯兰国”IS的一个高级指挥官并没有在美军的空袭中被炸死，而是受重伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_chicago_crrc" target="bbc-mirror">中国中车在美取得13亿美元轨道客车合同</a>
-</h2>
-<p>中车在电邮声明中表示，这是迄今为止中国铁路设备公司从发达国家取得的最大的地铁客车项目，中国制造的铁路设备将进入美国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
