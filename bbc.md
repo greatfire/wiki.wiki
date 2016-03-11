@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_japan_drone_wall" target="bbc-mirror">日本地震五周年 俯瞰新海啸防波堤</a>
+</h2>
+<p>五年前的东日本大地震让1.8万人死亡或失踪。五年后，一个新的海啸防波堤在陆前高田市的滨水区域建起，保护该地区的居民。BBC记者傅东飞用无人机向你展示这一防波堤的样貌。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tsunami_5th_anniversary" target="bbc-mirror">东日本大地震五周年：步入“复兴·创新”里程</a>
 </h2>
 <p>震惊日本内外的2011年东日本大地震周五（3月11日）五周年，日本内阁当天上午决定了未来5年7万亿日元（约442亿美元）的“复兴·创新”基本方针。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_ecb_stimulus_moves" target="bbc-mirror">欧洲央行宣布降息 加大经济刺激力度</a>
 </h2>
 <p>周四（3月10日），欧洲央行（ECB）宣布全线降息，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_german_police_is_files" target="bbc-mirror">德国警方调查透露IS武装人员身份的“大批文件”</a>
-</h2>
-<p>德国警方对据称能显示所谓的“伊斯兰国”武装人员身份的文件展开调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
