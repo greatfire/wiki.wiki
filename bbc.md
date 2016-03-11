@@ -93,7 +93,7 @@
 </h2>
 <p>苹果公司与美国政府之间就解锁苹果手机一事继续争吵。苹果指责美国司法部试图以“毫无根据”的说法来“抹黑”他们。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_tw_health_insurance" target="bbc-mirror">黄安回台手术引发“滥用健保”争议</a>
 </h2>
