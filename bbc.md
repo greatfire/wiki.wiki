@@ -57,13 +57,13 @@
 </h2>
 <p>德国内政部长指，被盗取的“伊斯兰国”的文件很大机会是真的。这些文件详细列明“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：所谓“伊斯兰国”文件“很可能是真的”</a>
 </h2>
 <p>德国内政部长指，被盗取的所谓“伊斯兰国”的文件很大机会是真的。这些文件详细列明所谓的“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_brazil_lula_prosecution" target="bbc-mirror">巴西检察官申请拘捕前总统卢拉</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在大约53000名芬兰公民请愿要求就芬兰是否退出欧元区举行全民公决之后，芬兰议会将在未来几个星期举行辩论，讨论这个问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_europe_migrants_germany" target="bbc-mirror">默克尔谴责一些国家单方面封锁移民通道</a>
 </h2>
