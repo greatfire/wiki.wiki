@@ -57,7 +57,7 @@
 </h2>
 <p>中车在电邮声明中表示，这是迄今为止中国铁路设备公司从发达国家取得的最大的地铁客车项目，中国制造的铁路设备将进入美国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_ecb_stimulus_moves" target="bbc-mirror">欧洲央行震惊市场 下调利率扩大宽松力度</a>
 </h2>
