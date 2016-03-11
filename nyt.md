@@ -32,7 +32,7 @@
 </h2>
 <p>缅甸民盟提名69岁的廷觉为总统候选人，他曾是昂山素季的同学，目前为其慈善基金工作。受宪法限制，昂山素季无法出任总统，但民盟强调新总统将听命于她。                Lauren Decicca/Getty Images                缅甸内比都，周四，缅甸全国民主联盟的议会成员正在等待党内公布总统提名人选。                                    Aung Shine Oo/Associated Press                    69岁的吴廷觉（U Htin Kyaw）是缅甸全国民主联盟于周四公布的两名总统提名人选之一。...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brooks/" target="nyt-mirror">把握机会，救救共和党吧</a>
 </h2>
