@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_yang_jisheng_speech" target="bbc-mirror">中国作家杨继绳：“良知与正义份量很重”</a>
+</h2>
+<p>获得美国哈佛大学尼曼学会授予的“莱昂斯新闻良知与正义奖”的中国作家杨继绳未被允许赴美领奖，他的演讲词呼唤记者的正义与良知。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_press_review" target="bbc-mirror">英媒：“进一步肃清周永康余毒”·去产能“下有对策”</a>
 </h2>
 <p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>五年前的东日本大地震让1.8万人死亡或失踪。五年后，一个新的海啸防波堤在陆前高田市的滨水区域建起，保护该地区的居民。BBC记者傅东飞用无人机向你展示这一防波堤的样貌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160311_fooc_running_with_hyenas" target="bbc-mirror">记者来鸿：“与狼共舞”之联想</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hong_kong_forum_xi_foreign_policy" target="bbc-mirror">香港讨论会：习近平对权力的理解与奥巴马“没有不同”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_dalai" target="bbc-mirror">达赖喇嘛赴日内瓦会议 中国致信促各国抵制</a>
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛受邀将出席在日内瓦举行的一个诺贝尔奖获得者小组讨论会。中国致信各外交使团抵制会议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_eiu_high_cost_country" target="bbc-mirror">这个亚洲国家打败伦敦 蝉联世界最贵城市…</a>
-</h2>
-<p>刚刚公布的经济学人智库（EIU）报告显示，亚洲的新加坡已经连续三年成为世界上生活成本最高的城市。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
