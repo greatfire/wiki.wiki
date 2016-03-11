@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBci?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中俄外长会晤： 反朝核 反萨德</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，中俄两国外长在莫斯科举行会谈时，呼吁朝鲜回到核谈判上来，恢复朝鲜核项目国际谈判以及遵守联合国安理会有关禁止朝鲜试射弹道导弹的相关决议，不要再继续以核威胁的姿态进行挑衅。俄罗斯外长拉夫罗夫表示说：“平壤政府应该清楚的是，这样的冒险行动不能使任何人受到保护。”<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19110924/18288920" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18288920_404,00.jpg" alt="US Raketenabwehr" title="俄罗斯外长拉夫罗夫谴责朝鲜进行核威胁"></a>
+<p>俄罗斯外长拉夫罗夫谴责朝鲜进行核威胁</p>
+</div>
+<p>俄罗斯外长拉夫罗夫和中国外长王毅在莫斯科会谈后发出上述联合呼吁。他们表示，两国都不认可朝鲜的核项目。<br><br><strong>坚决反对美国在韩国部署反导系统</strong><br><br>
+据德新社报道，中俄两国外长批评了美国在韩国部署
+<a href="http://dw.com/zh/%E7%BE%8E%E9%9F%A9%E6%8E%A8%E8%BF%9F%E8%90%A8%E5%BE%B7%E5%8F%8D%E5%AF%BC%E7%B3%BB%E7%BB%9F%E8%B0%88%E5%88%A4/a-19067393">萨德反导系统</a>的计划。俄外长拉夫罗夫周五在与王毅外长会晤后的新闻发布会上表示，美国的这一计划远远超出遏制来自朝鲜的威胁的范畴。<br><br>
+俄罗斯新闻传真社报道说，中国外长王毅表示，在朝鲜半岛部署美国导弹防御系统破坏地区战略平衡，导致新一轮军备竞赛。<br><br>
+中俄都坚决反对美国借朝鲜核问题在韩国部署萨德反导系统。王毅指出，中方认为此举直接损害了中俄战略安全。</p>
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,1782772_4,00.jpg" alt="Schweiz UN Menschenrechtsrat Rede Lawrow" title="中俄批评美国在韩国部署导弹防御系统"><p>中俄批评美国在韩国部署导弹防御系统</p>
+</div>
+<p><br><br>
+王毅指出，中国将继续为实现半岛无核化和东北亚的和平稳定作出努力。<br><br>
+萨德反导系统（THAAD）用于在大气层外的高空拦截导弹，据证实射程为中小范围。美韩就在朝鲜半岛南部部署该系统的谈判在上周启动。<br><br>
+俄罗斯卫星网的报道称，俄罗斯外长拉夫罗夫与中国外长王毅会谈后举行的记者招待会上表示，他与中国外长讨论了筹备俄罗斯总统
+<a href="http://dw.com/zh/%E9%87%87%E8%AE%BF%E5%8C%97%E4%BA%AC%E8%BF%8E%E6%99%AE%E4%BA%AC-%E4%B8%80%E4%B8%AA%E5%BC%BA%E5%A4%A7%E7%9A%84%E5%8F%8D%E6%96%B9%E8%81%94%E7%9B%9F/a-18690148">普京访华</a>事宜。他说，“双方讨论了政治联系日程，包括筹备普京总统今年即将访问中国的事宜。”两国元首还可能在G20峰会期间讨论双边问题以及在国际事务中的相互协作，G20峰会将于9月在中国杭州召开。<br><br>
+拉夫罗夫补充说，中国国务院总理李克强计划在年底访问俄罗斯，以参加第21次
+<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%AD%E4%BF%84%E5%90%88%E5%8A%9B%E5%8F%AF%E5%85%8B%E6%9C%8D%E4%B8%87%E9%9A%BE/a-18570638">俄中政府首脑定期会晤</a>。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核野心不减 金正恩下令继续核试验</a>
 </h2>
 <p>
@@ -35,7 +70,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国批中国人权 中国予以激烈反驳</a>
 </h2>
@@ -73,7 +108,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBcF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国三州选举迎来“超级星期日”</a>
 </h2>
@@ -987,37 +1022,6 @@ EIU的报告调查了全球133个国家的消费者物价，包括面包、葡�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IA9b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰宪法法院：政府改革法案违宪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）波兰新的民族主义保守派政府在宪法法院作出裁决之前就公开宣称，对法官在这一问题上作出的判决不感兴趣。违宪裁定对政府无疑是一记响亮的耳光，同时也是对其试图控制司法系统之政策的拒绝。法官认为，这部重新规范宪法法院工作的法律有悖波兰宪法。</p>
-<p>
-宪法法院在华沙进行了听证后指出，该法律的多处条款均与波兰宪法相抵触。这部改革法案要求，判决必须获得三分之二多数同意才能生效、宪法法庭至少要由13名法官组成、以及法庭必须按时间顺序依次审理案件。宪法法院首席法官泽普林斯基（Andrzej Rzeplinski）表示，上述改革将阻碍法庭可靠和顺畅地完成工作。</p>
-<p>
-<b>政府</b><b>vs.</b><b>最高法官</b></p>
-<p>
-改革法案于去年12月颁布后，波兰多个反对党和法律专家对其提出了违宪申诉。总理希德沃（Beata Szydlo）已于周二(3月8日)宣布，由于宪法法院的审理程序违反新的法律规定，因此政府不会承认这一裁决。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19105275/19102370" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19102370_401,00.jpg" alt="Polen Verfassungsgerichtshof Protest " title="波兰民众抗议宪法法院改革（2016年3月8日）"></a>
-<p>波兰民众抗议宪法法院改革（2016年3月8日）</p>
-</div> 
-<p>
-该国右翼民族主义政党阵营有声音称，宪法法院只不过是试图阻止"人民的意志"得到贯彻。同以往一样，右翼党派称宪法法院是"后共产主义的最后一座堡垒"。</p>
-<p>
-本周五和周六，所谓的"威尼斯委员会"，即欧洲委员会的一个法律专家委员会将讨论波兰宪法法院改革的争议。</p>
-<p>
-今年一月，欧盟委员会已对波兰的改革法案展开法治国家调查程序。除司法改革，新的媒体法也受到批评。如果调查结果是认为该国法治受到威胁，最高惩罚措施可以是剥夺波兰在欧盟决议机构的表决权。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
