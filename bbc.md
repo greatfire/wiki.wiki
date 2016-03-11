@@ -57,7 +57,7 @@
 </h2>
 <p>美国和其他11国在联合国人权理事会发表联合声明，谴责了中国的人权纪录，要求中国释放所有遭到囚禁的人权活动人士和律师。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_dalai" target="bbc-mirror">达赖喇嘛赴日内瓦会议 中国致信促各国抵制</a>
 </h2>
