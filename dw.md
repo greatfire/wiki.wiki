@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBS1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本大地震5周年未从事故中吸取教训？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2011年3月11日，日本发生9级大地震。这次有史以来最严重地震引发海浪高达30米的大海啸，摧毁了260多个海岸城市。</p>
+<p>
+海啸导致近19000人丧生或者失踪，超过100万栋房屋建筑被摧毁，损失超过2000亿美元。地震引发的海啸，也造成
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%96%B0%E6%94%BF%E5%BA%9C%E9%87%8D%E8%BF%94%E6%A0%B8%E8%83%BD%E5%8F%91%E7%94%B5/a-16480709">福岛核电站</a>冷却系统发生故障，多个核反应堆内部的燃料棒溶化。由于核泄漏造成辐射污染，福岛核电站灾区的
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%B5%B7%E5%95%B8%E6%BB%A1%E5%91%A8%E5%B9%B4-%E5%8F%97%E7%81%BE%E6%B0%91%E4%BC%97%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E/a-15778349">超过10万居民被迫离开家园</a>。据经营福岛核电站的日本Tepco公司估计，要彻底恢复核电站的安全，至少需要30至40年的时间。Tepco公司的1200名员工以及协约公司的大约7000名工人每天都在清理着福岛核电站的废墟。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19110261/15642441" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15642441_401,00.jpg" alt="Japan Erdbeben und Tsunami Fukushima Der beschädigte Reaktor 4 Kernkraftwerk Daiichi " title="被地震、海啸损坏的福岛核反应堆"></a>
+<p>被地震、海啸损坏的福岛核反应堆</p>
+</div> <p>
+截至目前，在核事故地区，已经有75万吨受到核辐射污染的水被储存在储水罐内。</p>
+<p>
+<b>没有吸取福岛核事故的教训？ </b></p>
+<p>
+5年前发生的核灾难过后，日本仍坚持发展核电，可再生能源发展缓慢。福岛核事故发生之后，人们对政府的能源政策产生极大质疑，大多数日本人反对发展核电。</p>
+<p>
+迄今，日本的能源政策只出现小小的转折，可再生能源的发展有所加强。截至2014年年底，日本可再生能源的比例从2012年的不到3%上升到12.7%。日本的目标是到2030年，将绿色电力的比例从目前的22%提高到24%。相比之下，德国决心在2025年之前，让其可再生能源的比例达到40%至45%，到2035年达到55%至60%。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IBRy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛日内瓦亮相 中方喊话各国"不要去"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国在信中重申，反对达赖喇嘛在各种场合从事的"分裂主义活动"。</p>
+<p>
+作为联合国人权理事会第三十一届会议的一次周边会议，达赖喇嘛受美国和加拿大代表的邀请，计划于3月11日参加在日内瓦举办的一个诺贝尔奖获得者谈人权的讨论会，并将在会上发表有关"西藏人权问题"的演讲。</p>
+<p>
+中国在信中称，"邀请十四世达赖喇嘛出席活动是践踏中国的主权和领土完整，违反联合国宪章的目的和原则。""坚决反对十四世达赖喇嘛以任何身份、任何名义、在任何国家、任何组织或活动中从事分裂主义活动。"</p>
+<p>
+路透社的报道称，这封信函是3月8日由中国驻日内瓦代表递交的。目的是"敦促联合国各成员国的常驻代表、联合国机构和相关的国际组织不要出席上述活动，也不要会见十四世达赖喇嘛及其集团"。</p>
+<p>
+联合国日内瓦办事处代表法奇(Ahmad Fawzi)证实收到了来自中国的信函，但表示，"我们重视来函，并不受限于成员国的意见。"</p>
+<p>
+日内瓦国际关系与发展研究院布林(Philippe Burrin)则表示上，活动承受着来自各方的压力，但会议不会取消。</p>
+<p>
+他告诉路透社记者，"这是一个涉及言论和学术自由的问题。"布林还说，"会议并不是有关西藏或领土完整的敏感问题，而是关于公民社会在推动人权活动中的角色。"</p>
+<p>
+联合国人权副高级专员（Kate Gilmore）将主持小组会议。相信她会是第一个与达赖喇嘛见面的联合国高级官员。</p>
+<p>
+周五的会议，伊朗和也门诺贝尔获奖者也将出席。</p>
+<p>
+<span lang="ZH"><em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></span></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国联合声明批评中国人权状况</a>
 </h2>
 <p>
@@ -940,90 +999,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I9pB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">翻不过“长城” 两会期间VPN失灵</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据英文版《南华早报》周三（3月9日）报道，两会召开期间，中国当局加大了对"虚拟专用网" （Virtual Private Network，简称VPN）以及境外翻墙网络的打压，并收紧网络言论审查。</p>
-<p>
-报道指出，两会期间许多VPN使用者通报了翻墙服务受到干扰或是中断的情况。知名VPN运营商Astrill也在其推特上发表简短声明指出："由于北京召开政治会议，在此期间审查力量加大，访问VPN可能受到限制。请耐心等待我们解决此问题。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19104009/19103699" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19103699_401,00.jpg" alt="Screenshot Twitter Astrill, paid VPN service provider" title="VPN运营商Astrill发表声明称，北京召开两会期间审查力度加大，访问VPN可能受到限制"></a>
-<p>VPN运营商Astrill发表声明称，北京召开两会期间审查力度加大，访问VPN可能受到限制</p>
-</div> 
-<p>
-自三月初开始，Astrill的推特上出现不少用户留言，通报在上海、北京等地都无法使用Astrill的VPN服务。用户Kirsten M.留言称，截至3月8日已经连续5日无法在iOS系统上访问VPN。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr"><a href="https://twitter.com/astrill">@astrill</a> Day 5 of no VPN on iOS devices. Why is it that <a href="https://twitter.com/expressvpn">@expressvpn</a> was never affected by holidays or meetings and you consistently are?!</p>— Kirsten M (@kirstenmunrobot) <a href="https://twitter.com/kirstenmunrobot/status/707074194425511937">March 8, 2016</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-另一名Astrill用户则抱怨，Astrill的VPN服务自3月3日起便无法运作。此一时间点正好是全国政协十二届四次会议开幕当日。</p>
-<p>
-《南华早报》指出，除了Astrill外，其它VPN服务商如Cloud Ark VPN以及ExpressVPN的用户都抱怨系统中断或连网速度缓慢。一些中国的服务商如逍遥VPN也通报了服务中断的情况。</p>
-<p>
-分析人士指出，VPN服务的中断应与具高度政治敏感性的两会正在北京举行有关。</p>
-<p>
-中国对互联网实施严格控管，并设置了所谓的"防火长城"对互联网进行审查及过滤监控，屏蔽用户与外界的自由网络交流。普遍认为，"防火长城"目前是世界上最复杂的网络审查系统。许多用户因此高度依靠VPN服务以绕开"防火长城"。</p>
-<p>
-而自2015年初开始，"防火长城"也开始屏蔽外国的VPN服务。当时中国官方媒体《环球时报》便引述中国工信部发布的规定称，在中国提供VPN服务的公司必须登记注册，否则将"不会受到中国法律的保护"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1I9iW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威胁核打击——朝鲜军方“表忠心”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）朝鲜中央通讯社报道，金正恩称，该国已实现核弹头小型化，可装载在弹道导弹上。金正恩3月9日视察一座核设施时作出上述表态。</p>
-<p>
-3月7日，朝鲜人民军最高司令部宣布，已作好准备实施"正义预防性核打击"，将包括对韩国、美国本土及美国在亚太地区军事设施目标的"无差别"核攻击。今年初的核试验以及之后的火箭发射显然令金正恩政权更为强硬。分析人士认为朝鲜2月发射的是远程弹道导弹。</p>
-<p>
-3月2日，联合国安理会一致同意对朝鲜实施更严格的制裁。3月7日，韩国派出30余万士兵参加史上规模最大的韩美联合军事演习。演习内容包括部署潜艇、航母舰队、战斗机和加油机、特种部队登陆训练。朝鲜称，此种演习等同于入侵的前奏。</p>
-<p>
-但分析人士认为，不必太担心平壤的言辞威胁。首尔"国际危机组织"（International Crisis Group）的品克斯顿（Daniel Pinkston）表示："许多都是针对国内民众的。朝鲜刚刚发起为期70天的运动，社会各界都要向金正恩表忠心，也是为朝鲜劳动党大会前期造势。"</p>
-<p>
-"军方也要表忠心，这是为什么我们现在看到这些威胁的原因之一，"品克斯顿分析说。"此外，这些宣传也是针对国内民众，让他们准备好作出更大的牺牲，因为联合国实施了不公平的制裁。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19103596/18962507" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18962507_401,00.jpg" alt="Symbolbild Nordkorea Gijungdong" title="一位首尔居民说，韩国人最大的感受是不确定性"></a>
-<p>一位首尔居民说，韩国人最大的感受是不确定性</p>
-</div> <p>
-日本天普大学现代亚洲研究所所长杜贾里克（Robert Dujarric）也认为言辞是空洞的，国际社会已经在某种程度上习惯了平壤的夸大言辞。</p>
-<p>
-"或许他们认为作出攻击性的姿态，会让韩美重新考虑两国的强硬立场，但我觉得这种可能性非常小。"</p>
-<p>
-品克斯顿认为，朝鲜若果真实施核打击，无异于"自杀"。但他担心，平壤可能实施较小规模的攻击行动，比如网络攻击、炮击非军事区、在朝鲜半岛西岸采取挑衅行动，甚至退出联合国。这可能引发韩美的灾难性回应。</p>
-<p>
-3月7日，韩国情报部门报告称，朝鲜黑客入侵多名政府高官的智能手机，此外，还有韩国基础设施目标受到攻击，包括国家铁路公司。</p>
-<p>
-首尔一名居民瑞贝卡·朴（Rebecca Park）认为，面对朝鲜的威胁，韩国人最大的感受是不确定性，不知道如何解读和回应，甚至不知道该作何感受。她也指出，年轻人和较年长者之间似乎存在不同的看法。二、三十岁的年轻人感到不以为然，而经历过朝鲜战争或者"过去一些比较严重的直接挑衅"的人则认为威胁是真实的。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
