@@ -63,19 +63,19 @@
 </h2>
 <p>欧洲央行宣布下调三个主要利率，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_ecb_stimulus_moves" target="bbc-mirror">欧洲央行宣布降息 加大经济刺激力度</a>
 </h2>
 <p>周四（3月10日），欧洲央行（ECB）宣布全线降息，并决定从下月起将每月资产购买规模扩大至800亿欧元，以刺激依然不振的欧元区经济。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_german_police_is_files" target="bbc-mirror">德国警方调查透露IS武装人员身份的“大批文件”</a>
 </h2>
 <p>德国警方对据称能显示所谓的“伊斯兰国”武装人员身份的文件展开调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160310_press_review_nuclear_investments" target="bbc-mirror">英媒：核电项目延迟 中国投资英美创新高</a>
 </h2>
