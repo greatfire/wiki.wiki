@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_langlangbook_r" target="bbc-mirror">著名钢琴家郎朗：我差点也放弃弹琴</a>
+</h2>
+<p>33岁的著名钢琴家郎朗弹琴生涯已有30年。外表新潮的他，一直强调弹琴更多的是体会和诠释，是用心去弹。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_video_china_economy_explainer" target="bbc-mirror">视频：中国经济增长进入瓶颈期了吗？</a>
 </h2>
 <p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_obama_cameron" target="bbc-mirror">分析：奥巴马批卡梅伦 英美“特殊关系”变味？</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>苹果公司与美国政府之间就解锁苹果手机一事继续争吵。苹果指责美国司法部试图以“毫无根据”的说法来“抹黑”他们。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_japan_drone_wall" target="bbc-mirror">日本地震五周年 俯瞰新海啸防波堤</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>德国内政部长指，被盗取的“伊斯兰国”的文件很大机会是真的。这些文件详细列明“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：所谓“伊斯兰国”文件“很可能是真的”</a>
 </h2>
 <p>德国内政部长指，被盗取的所谓“伊斯兰国”的文件很大机会是真的。这些文件详细列明所谓的“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_brazil_lula_prosecution" target="bbc-mirror">巴西检察官申请拘捕前总统卢拉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_us_capture_is_chemical" target="bbc-mirror">五角大楼：美军抓获“伊斯兰国”化武专家</a>
 </h2>
 <p>美国五角大楼证实，美军抓获“伊斯兰国”（IS）极端组织的化学武器专家。达乌德被抓获为“伊拉克战场上铲除了一个关键的领导人。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_human_rights" target="bbc-mirror">十二国谴责中国人权恶化 中国强烈反驳</a>
-</h2>
-<p>美国和其他11国在联合国人权理事会发表联合声明，谴责了中国的人权纪录，要求中国释放所有遭到囚禁的人权活动人士和律师。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
