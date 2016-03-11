@@ -70,7 +70,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国批中国人权 中国予以激烈反驳</a>
 </h2>
@@ -353,7 +353,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBRy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛日内瓦亮相 中方喊话各国"不要去"</a>
 </h2>
