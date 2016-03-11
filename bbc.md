@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_scmp" target="bbc-mirror">中国网信办回应《南华早报》中文帐号被删</a>
+</h2>
+<p>网信办在发送给路透社的一份传真中说，依照法律，网信办有根据法律进行网络信息管理和监督的执法责任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_langlangbook_r" target="bbc-mirror">著名钢琴家郎朗：我差点也放弃弹琴</a>
 </h2>
 <p>33岁的著名钢琴家郎朗弹琴生涯已有30年。外表新潮的他，一直强调弹琴更多的是体会和诠释，是用心去弹。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_yang_jisheng_speech" target="bbc-mirror">中国作家杨继绳：“良知与正义份量很重”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_finland_euro" target="bbc-mirror">芬兰议会将就是否退出欧元区举行辩论</a>
 </h2>
 <p>在大约53000名芬兰公民请愿要求就芬兰是否退出欧元区举行全民公决之后，芬兰议会将在未来几个星期举行辩论，讨论这个问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_europe_migrants_germany" target="bbc-mirror">默克尔谴责一些国家单方面封锁移民通道</a>
-</h2>
-<p>德国总理默克尔谴责一些欧洲国家采取单方面行动关闭巴尔干地区移民通道，强调解决欧洲移民危机需要欧洲统一行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
