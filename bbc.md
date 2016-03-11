@@ -45,7 +45,7 @@
 </h2>
 <p>德国总理默克尔谴责一些欧洲国家采取单方面行动关闭巴尔干地区移民通道，强调解决欧洲移民危机需要欧洲统一行动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_us_capture_is_chemical" target="bbc-mirror">五角大楼：美军抓获“伊斯兰国”化武专家</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛受邀将出席在日内瓦举行的一个诺贝尔奖获得者小组讨论会。中国致信各外交使团抵制会议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_eiu_high_cost_country" target="bbc-mirror">这个亚洲国家打败伦敦 蝉联世界最贵城市…</a>
 </h2>
