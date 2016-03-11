@@ -27,7 +27,7 @@
 </h2>
 <p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_yang_jisheng_speech" target="bbc-mirror">中国作家杨继绳：“良知与正义份量很重”</a>
 </h2>
