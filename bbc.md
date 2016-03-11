@@ -81,7 +81,7 @@
 </h2>
 <p>五年前的东日本大地震让1.8万人死亡或失踪。五年后，一个新的海啸防波堤在陆前高田市的滨水区域建起，保护该地区的居民。BBC记者傅东飞用无人机向你展示这一防波堤的样貌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160311_fooc_running_with_hyenas" target="bbc-mirror">记者来鸿：“与狼共舞”之联想</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hong_kong_forum_xi_foreign_policy" target="bbc-mirror">香港讨论会：习近平对权力的理解与奥巴马“没有不同”</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>德国内政部长指，被盗取的“伊斯兰国”的文件很大机会是真的。这些文件详细列明“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：所谓“伊斯兰国”文件“很可能是真的”</a>
 </h2>
 <p>德国内政部长指，被盗取的所谓“伊斯兰国”的文件很大机会是真的。这些文件详细列明所谓的“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
