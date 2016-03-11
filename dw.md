@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBzy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海有争议岛屿民航有望年内开通</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国官媒新华社10日报道称，全国人大代表、三沙市委书记肖杰介绍，三沙市设立三年半，海上通信、交通、岛礁绿化、民生事业实现大发展，三沙开行空中民航指日可待，永兴机场民用航班有望年内开通。他还指出，面向"十三五"，南海诸岛礁上的经济社会将迈向快速发展新阶段，</p>
+<p>
+路透社报道称，三沙市位于帕拉塞尔群岛（Paracel archipelago，中国称西沙群岛）地区的伍迪岛（Woody Island，中国称永兴岛），是中国政府管理南中国海地区岛礁的行政基地。</p>
+<p>
+今年１月６日，中国媒体称，两架民航客机降落永暑礁（Fiery Cross Reef）新建机场并取得试飞成功。 该试飞行动引起美国关切，以及越南和菲律宾的多次抗议和警告。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112366/18969101" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969101_404,00.jpg" alt="Screenshot Weibo.com" title="今年１月,两架民航客机降落永暑礁新建机场并取得试飞成功"></a>
+<p>今年１月,两架民航客机降落永暑礁新建机场并取得试飞成功</p>
+</div>
+<p>肖杰10日表示，永兴机场和永暑礁机场可提升南海地区空中交通服务能力，提供更加全面的航空气象、航行情报、通信导航监视等空中交通信息服务，使飞行更为安全可靠。</p>
+<p>
+美国国务院发言人安娜·里奇-艾伦（Anna Richey<i>-</i>Allen）表示，开通航班将"违背地区承诺，即不采取可能会使争端复杂化或升级声索地区军事化的承诺" 。"中国应该重视其之前的公开承诺，结束在南中国海声索领土和在声索区军事化，重视就在有争议的领域采取可接受的行为达成协议。"</p>
+<p>
+今年2月，美国和台湾方面证实，中国在帕拉塞尔群岛的伍迪岛上部署了两组地对空导弹阵地，其中包括8辆运输发射车以及相应雷达。五角大楼发言人厄本（Bill Urban）要求各方停止进一步填海造岛、建设新设施以及军事化的行为。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBzS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：我们这一代希望不大</a>
 </h2>
 <p>
@@ -54,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBpu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兴奋剂丑闻不断 都是米屈肼惹的祸</a>
 </h2>
@@ -213,7 +243,7 @@ rechts
 <a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%AD%E4%BF%84%E5%90%88%E5%8A%9B%E5%8F%AF%E5%85%8B%E6%9C%8D%E4%B8%87%E9%9A%BE/a-18570638">俄中政府首脑定期会晤</a>。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核野心不减 金正恩下令继续核试验</a>
 </h2>
@@ -907,110 +937,6 @@ rechts
 <em>德国之声专栏作者泽林（Frank Sieren）在北京生活了20多年。 </em></p>
 <p>
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IALd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谁才是未来中国消费的主力军？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对于许多西方国家来说，中国主流消费者的形象就是在巴黎、纽约、东京、伦敦的打折村里"火拼"购物的中国人。这些人被看作是崛起中的中产阶级，他们在繁忙的工作中能抽出一点时间就奔赴世界各地，从为自己和亲朋购买的奢侈品中寻找着慰籍和满足感。然而，金融公司高盛研究公布的最新数据却能改变人们对中国消费主力军的许多固有看法。</p>
-<p>
-高盛集团在最新推出的题为"新一代中国消费者崛起"的研究报告中指出，亚洲各国收入提高，催生了庞大的新一代消费者。最大的增长来自中国：中国就业人口超过欧洲和美国就业人口的总和。具备购买力的中国消费者与日俱增，其购物需求和喜好将对全球经济产生重大影响。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19106021/18299733" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18299733_404,00.jpg" alt="China Wirtschaft Symbolbild" title="统计数据显示：中国大多数人的收入只能满足生活必需"></a>
-<p>统计数据显示：中国大多数人的收入只能满足生活必需</p>
-</div>
-<p>但如果仔细研究高盛集团公布的统计数字，中国主流消费者的购买力并不像普遍认知中的那样强大。该公司援引中国国家统计局、高盛全球投资研究部、美国劳工统计局、美国国防部等机构的调查数据指出，中国当前的消费市场以一小批中产阶级为主导，仅有2%的就业人口收入达到缴纳个人所得税的水平。目前有大约11%的中国人口可以被定义为"中产阶级"。</p>
-<p>
-<b>"金字塔"的两端</b></p>
-<p>
-报告指出，中国依然拥有3.87亿农村就业人口，这也占中国劳动人口的近一半。他们的人均年收入为2000美元，处于"金字塔"的最底端。最顶端的"高端消费者"仅有140万，人均年收入为50万美元。在"金字塔"中间的是"都市白领"和"都市蓝领"。他们的总数与农村就业人口基本一致，"都市白领"的人均年收入接近12000美元，"都市蓝领"的收入为大约5900美元。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8E%BB%E5%B9%B4%E8%B4%AD%E4%B9%B0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E7%9A%84%E5%A5%A2%E4%BE%88%E5%93%81/a-19051997" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国去年购买全球一半的奢侈品</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一项对2015年消费情况的调查显示，中国人在当年为购买奢侈品耗资约合1000亿欧元，几乎占全球该类消费的一半，而且中国人并非仅仅购买名牌。 (16.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2016%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%89%8D%E6%99%AF%E6%83%B9%E4%BA%BA%E5%BF%A7/a-18968733" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年中国经济前景惹人忧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新的官方数据显示，中国工业生产者出厂价格指数连续46个月下滑，增加各界对于中国通缩风险升温的担心。 (09.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E8%80%85%E7%A7%BB%E6%83%85%E5%9B%BD%E8%B4%A7/a-18951670" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国消费者移情国货 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国消费者正在发现国产货的好处，无论是服装、汽车还是电脑，中国制造的商品在赢得越来越多中国人的青睐。西方厂商如何才能应对这一情况？ (03.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%8B%82%E6%AC%A2%E4%B8%AD%E5%9B%BD%E5%92%8C%E7%BD%91%E8%B4%AD%E6%88%90%E7%96%AF/a-18843739" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：狂欢中国和网购成“疯”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国举国庆祝双11购物节的狂欢程度引起多家德语媒体的注意。有媒体感叹：“中国人平日里就热爱消费，光棍节这一天更是变得彻底疯狂。” (11.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%91%8A%E5%88%AB%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E8%BF%8E%E6%8E%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9/a-18608219" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">告别“中国制造” 迎接“中国消费”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国消费占GDP的比重尚不及德国的一半。中国经济增速跌至25年最低，但上半年消费对GDP增速贡献最大。有智库认为，如果政府兑现经济转型的承诺，将创造巨大的消费规模。 (26.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>高盛集团分析称，"高端消费者"是中国最富有的一群人，在全球全球高端消费已有重大影响力。随着中国的经济增长，他们的消费模式也将持续影响潮流。"都市白领"是"狭义的中国中产阶级"，主导了娱乐、饮食和旅游等非必需品消费。将近一半人群是政府职员或国企员工。</p>
-<p>
-从消费模式来看，"食"与"衣"占中国消费者个人消费支出的一半左右。中国主流消费群体的购买力不高。他们的日均消费额为7美元。与此相对照的是，美国人的日均消费额为97美元。中国消费者消费者将近半的收入用于"衣"、"食"方面，而美国的这一比例仅为15%左右。</p>
-<p>
-在与旅游、餐饮、体育和游戏博彩有关的娱乐消费方面，中国消费者的相关支出远低于其他国家。2013年，中国消费者的娱乐消费占个人总支出的9.2%，而美国人则愿意为娱乐支出个人消费总额的17.3%。</p>
-<p>
-虽然中国的餐饮业非常发达。但统计数字表明，中国人食品支出的大部分还是用于在家用餐。根据北京大学在2014年进行的调查，中国过半数都市蓝领在一日三餐上的花费低于5美元。为此每日花费超过100元人民币的消费群体仅为2%。</p>
-<p>
-<b>旅游业仍然发展空间巨大</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19106021/18761869" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18761869_404,00.jpg" alt="Bildergalerie Nationalfeiertage in China" title="能在巴黎购物街上“火拼”购物的中国人仍然是少数"></a>
-<p>能在巴黎购物街上“火拼”购物的中国人仍然是少数</p>
-</div>
-<p>高盛公布的另外一组比较惊人的数字是，中国仅有4%左右的公民持有护照，与美国35%的比例相比相差甚远。但高盛认为，10年内中国公民持有护照的比例将上升至12%。2015年，中国出境旅游人数总和大约为1亿2千万，十年后这一数字会增长至2亿2千万人。另外高盛认为，赴境外旅游的中国消费者在购物上的支出也将继续强势增长，从2015年的2500亿美金增长到2025年的4500亿。</p>
-<p>
-高盛全球投资研究部亚洲消费研究团队联席主管卢家骅指出，虽然中国目前60%左右的人群年收入为6000美金，只能够主要消费生活必需品。但随着中国经济进一步增长，比如说按照中国政府到2020年让人均收入与2010年相比翻一番的目标，"都市蓝领"的收入增长幅度会相当可观。也会"释放出非常大的购买力"来购买国际性的消费品。</p>
-<p>
-<b>释放新市场</b></p>
-<p>
-比较中国和发达国家的消费者，卢家骅认为中国消费者的活动范围仍然不是很广。因为目前中国老百姓真正拥有汽车的比重也只有4%，所以使得电子商务的发展非常迅速。另外中国人为文化娱乐的支出从比例上来看仍然与美国有很大差距，所以娱乐市场未来在中国仍然有很大的增长空间。</p>
-<p>
-卢家骅特别强调，虽然在过去的两年中，中国消费的增速出现下滑趋势，也使市场对中国消费的长远增长动力提出了疑问。但高盛认为，中国消费者的能力还是远远没有释放出来。企业需要了解中国的都市白领和都市蓝领。从目前都市蓝领收入增长速度很快的情况就可以看出，这在将来的五年中会释放出非常大的消费市场。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
