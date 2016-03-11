@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tusnami_fukushima_5th_anniversary" target="bbc-mirror">东日本地震五周年：内心创伤难以愈合</a>
+</h2>
+<p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hong_kong_forum_xi_foreign_policy" target="bbc-mirror">香港讨论会：习近平对权力的理解与奥巴马“没有不同”</a>
 </h2>
 <p>香港两间大学的研究机构周四（3月10日）以“成为世界强国：习近平领导下的中国对外政策”为主题共同举办英文研讨会。与会学者认为，习近平对权力的理解与奥巴马“没有不同”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160310_press_review_nuclear_investments" target="bbc-mirror">英媒：核电项目延迟 中国投资英美创新高</a>
 </h2>
 <p>周四（3月10日），英国《卫报》在财经专页中提到了中国参与投资的英国核电站被延迟一事，《金融时报》报道了中国投资。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_phlippines_japan_trainer_airplanes" target="bbc-mirror">菲律宾借日本教练机巡逻南海引中国警惕</a>
-</h2>
-<p>北京周四对菲律宾向日本租借5架飞机表达了关注。菲律宾将用这些飞机在南海有争议海域巡逻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
