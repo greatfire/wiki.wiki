@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_finland_euro" target="bbc-mirror">芬兰议会将就是否退出欧元区举行辩论</a>
+</h2>
+<p>在大约53000名芬兰公民请愿要求就芬兰是否退出欧元区举行全民公决之后，芬兰议会将在未来几个星期举行辩论，讨论这个问题。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_europe_migrants_germany" target="bbc-mirror">默克尔谴责一些国家单方面封锁移民通道</a>
 </h2>
 <p>德国总理默克尔谴责一些欧洲国家采取单方面行动关闭巴尔干地区移民通道，强调解决欧洲移民危机需要欧洲统一行动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_china_online_publishing_rules" target="bbc-mirror">中国广电总局：“自媒体”无需获许可</a>
 </h2>
 <p>中国广电总局虽然进一步解释了从周四（10号）开始实施的《网络出版服务管理规定》未将“自媒体”纳入管理规定。但其实目前中国的互联网“自媒体”是一个两层审批状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_myanmar_president_nominations" target="bbc-mirror">缅甸总统提名人选尘埃落定　昂山素季视总统为代理人</a>
-</h2>
-<p>昂山素季领导的缅甸全国民主联盟（民盟）周四公布总统提名人选，一如早前预计，昂山素姬提名心腹吴廷觉（Htin Kyaw）担任总统一职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
