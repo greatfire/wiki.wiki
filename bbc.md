@@ -21,7 +21,13 @@
 </h2>
 <p>太多的好胆固醇并非总是好事。一项研究发现，一些人的“好”胆固醇水平高，可能患心脏病的风险更高。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_us_election_trump" target="bbc-mirror">特朗普指穆斯林仇视美国遭对手猛批</a>
+</h2>
+<p>美国总统大选共和党候选人参选者马可·鲁比奥在迈阿密举行的电视辩论会上猛攻对手特朗普有关伊斯兰仇视美国的言论。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160311_boris_johnson_brexit_winwin" target="bbc-mirror">伦敦市长约翰逊：退出欧盟“是双赢”</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_obama_cameron" target="bbc-mirror">分析：奥巴马批卡梅伦 英美“特殊关系”变味？</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>苹果公司与美国政府之间就解锁苹果手机一事继续争吵。苹果指责美国司法部试图以“毫无根据”的说法来“抹黑”他们。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_tw_health_insurance" target="bbc-mirror">黄安回台手术引发“滥用健保”争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：“伊斯兰国”文件“很可能是真的”</a>
 </h2>
 <p>德国内政部长指，被盗取的“伊斯兰国”的文件很大机会是真的。这些文件详细列明“伊期兰国”的成员身份及其他资料。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：所谓“伊斯兰国”文件“很可能是真的”</a>
-</h2>
-<p>德国内政部长指，被盗取的所谓“伊斯兰国”的文件很大机会是真的。这些文件详细列明所谓的“伊期兰国”的成员身份及其他资料。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
