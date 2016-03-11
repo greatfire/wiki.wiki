@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tsunami_5th_anniversary" target="bbc-mirror">东日本大地震五周年：步入“复兴·创新”里程</a>
+</h2>
+<p>震惊日本内外的2011年东日本大地震周五（3月11日）五周年，日本内阁当天上午决定了未来5年7万亿日元（约442亿美元）的“复兴·创新”基本方针。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tusnami_fukushima_5th_anniversary" target="bbc-mirror">东日本地震五周年：内心创伤难以愈合</a>
 </h2>
 <p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>德国内政部长指，被盗取的“伊斯兰国”的文件很大机会是真的。这些文件详细列明“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：所谓“伊斯兰国”文件“很可能是真的”</a>
 </h2>
 <p>德国内政部长指，被盗取的所谓“伊斯兰国”的文件很大机会是真的。这些文件详细列明所谓的“伊期兰国”的成员身份及其他资料。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_brazil_lula_prosecution" target="bbc-mirror">巴西检察官申请拘捕前总统卢拉</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>在大约53000名芬兰公民请愿要求就芬兰是否退出欧元区举行全民公决之后，芬兰议会将在未来几个星期举行辩论，讨论这个问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_europe_migrants_germany" target="bbc-mirror">默克尔谴责一些国家单方面封锁移民通道</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_german_police_is_files" target="bbc-mirror">德国警方调查透露IS武装人员身份的“大批文件”</a>
 </h2>
 <p>德国警方对据称能显示所谓的“伊斯兰国”武装人员身份的文件展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160310_press_review_nuclear_investments" target="bbc-mirror">英媒：核电项目延迟 中国投资英美创新高</a>
-</h2>
-<p>周四（3月10日），英国《卫报》在财经专页中提到了中国参与投资的英国核电站被延迟一事，《金融时报》报道了中国投资。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
