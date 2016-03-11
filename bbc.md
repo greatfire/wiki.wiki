@@ -45,7 +45,7 @@
 </h2>
 <p>正在调查洗钱案的巴西检察官提出申请，要求拘捕前总统路易斯·伊纳西奥·卢拉·达席尔瓦。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_finland_euro" target="bbc-mirror">芬兰议会将就是否退出欧元区举行辩论</a>
 </h2>
