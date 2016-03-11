@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hong_kong_forum_xi_foreign_policy" target="bbc-mirror">香港讨论会：习近平对权力的理解与奥巴马“没有不同”</a>
+</h2>
+<p>香港两间大学的研究机构周四（3月10日）以“成为世界强国：习近平领导下的中国对外政策”为主题共同举办英文研讨会。与会学者认为，习近平对权力的理解与奥巴马“没有不同”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_environment_chen_jining" target="bbc-mirror">中国环保部长：雾霾治理处在“第二阶段”</a>
+</h2>
+<p>中国环保部部长陈吉宁表示，中国的大气雾霾治理目前正处在第二阶段，而土壤环境治理的计划则仍在报批。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_ex-putin_aide_lesin" target="bbc-mirror">俄罗斯前媒体部长列辛死于”钝器挫伤”</a>
 </h2>
 <p>俄罗斯总统普京的前媒体部长米哈伊尔·列辛（Mikhail Lesin）的尸体去年在华盛顿一家高档酒店被发现。美国官员说，列辛是死于头部“钝器挫伤”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_phlippines_japan_trainer_airplanes" target="bbc-mirror">菲律宾借日本教练机巡逻南海引中国警惕</a>
 </h2>
 <p>北京周四对菲律宾向日本租借5架飞机表达了关注。菲律宾将用这些飞机在南海有争议海域巡逻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_alphago_battle" target="bbc-mirror">人工智能较量世界围棋冠军  李世石二连败</a>
-</h2>
-<p>谷歌人工智能AlphaGo周四（3月10日）再次击败世界围棋冠军、韩国人李世石。两轮战罢，AlphaGo（阿尔法围棋）完胜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_cn_yuan_guiren" target="bbc-mirror">中国教育部长再谈 “西方价值观教材不适合课堂”</a>
-</h2>
-<p>中国教育部长袁贵仁周四 (3月10日)再次就“西方价值观教材不适合课堂”的说法做出解释，也再次引起中国网民的 各种议论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
