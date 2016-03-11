@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160311_boris_johnson_brexit_winwin" target="bbc-mirror">伦敦市长约翰逊：退出欧盟“是双赢”</a>
+</h2>
+<p>伦敦市长约翰逊说，欧盟是“历史的错误”。前首相布莱尔则敦促支持留在欧盟的人“拿出热情来”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_scmp" target="bbc-mirror">中国网信办回应《南华早报》中文帐号被删</a>
 </h2>
 <p>网信办在发送给路透社的一份传真中说，依照法律，网信办有根据法律进行网络信息管理和监督的执法责任。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_brazil_lula_prosecution" target="bbc-mirror">巴西检察官申请拘捕前总统卢拉</a>
 </h2>
 <p>正在调查洗钱案的巴西检察官提出申请，要求拘捕前总统路易斯·伊纳西奥·卢拉·达席尔瓦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_finland_euro" target="bbc-mirror">芬兰议会将就是否退出欧元区举行辩论</a>
-</h2>
-<p>在大约53000名芬兰公民请愿要求就芬兰是否退出欧元区举行全民公决之后，芬兰议会将在未来几个星期举行辩论，讨论这个问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
