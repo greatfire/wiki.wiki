@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBzS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：我们这一代希望不大</a>
 </h2>
@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBpu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兴奋剂丑闻不断 都是米屈肼惹的祸</a>
 </h2>

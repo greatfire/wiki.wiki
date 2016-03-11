@@ -45,7 +45,7 @@
 </h2>
 <p>网信办在发送给路透社的一份传真中说，依照法律，网信办有根据法律进行网络信息管理和监督的执法责任。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_langlangbook_r" target="bbc-mirror">著名钢琴家郎朗：我差点也放弃弹琴</a>
 </h2>
