@@ -27,7 +27,7 @@
 </h2>
 <p>在大约53000名芬兰公民请愿要求就芬兰是否退出欧元区举行全民公决之后，芬兰议会将在未来几个星期举行辩论，讨论这个问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_europe_migrants_germany" target="bbc-mirror">默克尔谴责一些国家单方面封锁移民通道</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国和其他11国在联合国人权理事会发表联合声明，谴责了中国的人权纪录，要求中国释放所有遭到囚禁的人权活动人士和律师。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_dalai" target="bbc-mirror">达赖喇嘛赴日内瓦会议 中国致信促各国抵制</a>
 </h2>
