@@ -45,7 +45,7 @@
 </h2>
 <p>在美国总统奥巴马做出批评英国首相卡梅伦的言论之后，白宫方面表示，卡梅伦一直都是“非常亲近的合作伙伴”。BBC记者分析说，这段微妙关系似乎还与中国有关。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_apple_hits_back_doj" target="bbc-mirror">苹果公司称美国司法部“毫无根据”地“抹黑”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>正在调查洗钱案的巴西检察官提出申请，要求拘捕前总统路易斯·伊纳西奥·卢拉·达席尔瓦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_finland_euro" target="bbc-mirror">芬兰议会将就是否退出欧元区举行辩论</a>
 </h2>
