@@ -33,7 +33,7 @@
 </h2>
 <p>德国总理默克尔谴责一些欧洲国家采取单方面行动关闭巴尔干地区移民通道，强调解决欧洲移民危机需要欧洲统一行动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160310_us_capture_is_chemical" target="bbc-mirror">五角大楼：美军抓获“伊斯兰国”化武专家</a>
 </h2>
