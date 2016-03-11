@@ -63,7 +63,7 @@
 </h2>
 <p>在美国总统奥巴马做出批评英国首相卡梅伦的言论之后，白宫方面表示，卡梅伦一直都是“非常亲近的合作伙伴”。BBC记者分析说，这段微妙关系似乎还与中国有关。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_apple_hits_back_doj" target="bbc-mirror">苹果公司称美国司法部“毫无根据”地“抹黑”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>香港两间大学的研究机构周四（3月10日）以“成为世界强国：习近平领导下的中国对外政策”为主题共同举办英文研讨会。与会学者认为，习近平对权力的理解与奥巴马“没有不同”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_environment_chen_jining" target="bbc-mirror">中国环保部长：雾霾治理处在“第二阶段”</a>
 </h2>
