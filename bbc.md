@@ -75,7 +75,7 @@
 </h2>
 <p>美国五角大楼证实，美军抓获“伊斯兰国”（IS）极端组织的化学武器专家。达乌德被抓获为“伊拉克战场上铲除了一个关键的领导人。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160310_un_china_human_rights" target="bbc-mirror">十二国谴责中国人权恶化 中国强烈反驳</a>
 </h2>
