@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hk_high-speed-rail_funds" target="bbc-mirror">香港立法会临时通过高铁额外拨款</a>
+</h2>
+<p>香港立法会突然表决高铁额外196亿元的拨款，泛民议员尝试以“拉布”方式拖延表决但不果。最后表决在一片争议声中通过。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160311_good_cholesterol_not_always_good" target="bbc-mirror">研究发现：“好”胆固醇不总是都好</a>
 </h2>
 <p>太多的好胆固醇并非总是好事。一项研究发现，一些人的“好”胆固醇水平高，可能患心脏病的风险更高。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国总统大选共和党候选人参选者马可·鲁比奥在迈阿密举行的电视辩论会上猛攻对手特朗普有关伊斯兰仇视美国的言论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160311_boris_johnson_brexit_winwin" target="bbc-mirror">伦敦市长约翰逊：退出欧盟“是双赢”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_ex-putin_aide_lesin" target="bbc-mirror">俄罗斯前媒体部长列辛死于“钝器挫伤”</a>
 </h2>
 <p>俄罗斯总统普京的前媒体部长米哈伊尔·列辛（Mikhail Lesin）的尸体去年在华盛顿一家高档酒店被发现。美国官员说，列辛是死于头部“钝器挫伤”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_germany_isis_documents" target="bbc-mirror">德国：“伊斯兰国”文件“很可能是真的”</a>
-</h2>
-<p>德国内政部长指，被盗取的“伊斯兰国”的文件很大机会是真的。这些文件详细列明“伊期兰国”的成员身份及其他资料。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
