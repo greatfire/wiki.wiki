@@ -27,7 +27,7 @@
 </h2>
 <p>太多的好胆固醇并非总是好事。一项研究发现，一些人的“好”胆固醇水平高，可能患心脏病的风险更高。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_us_election_trump" target="bbc-mirror">特朗普指穆斯林仇视美国遭对手猛批</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_obama_cameron" target="bbc-mirror">分析：奥巴马批卡梅伦 英美“特殊关系”变味？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>苹果公司与美国政府之间就解锁苹果手机一事继续争吵。苹果指责美国司法部试图以“毫无根据”的说法来“抹黑”他们。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_tw_health_insurance" target="bbc-mirror">黄安回台手术引发“滥用健保”争议</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hong_kong_forum_xi_foreign_policy" target="bbc-mirror">香港讨论会：习近平对权力的理解与奥巴马“没有不同”</a>
 </h2>
