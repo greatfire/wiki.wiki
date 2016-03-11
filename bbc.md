@@ -75,7 +75,7 @@
 </h2>
 <p>获得美国哈佛大学尼曼学会授予的“莱昂斯新闻良知与正义奖”的中国作家杨继绳未被允许赴美领奖，他的演讲词呼唤记者的正义与良知。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_press_review" target="bbc-mirror">英媒：“进一步肃清周永康余毒”·去产能“下有对策”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>赴大陆已久的台湾艺人黄安，因许多争议言论成为焦点人物。近日悄然回台湾做手术，再次引发争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_japan_drone_wall" target="bbc-mirror">日本地震五周年 俯瞰新海啸防波堤</a>
 </h2>
