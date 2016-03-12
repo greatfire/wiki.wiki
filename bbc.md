@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_edf_nuclear_uk_china" target="bbc-mirror">法电主席称欣克利角核电站将按计划开工</a>
+</h2>
+<p>法国电力公司EDF主席兼首席执行官莱维写信给公司员工时还强调，中国广核集团将投资80亿欧元，拥有项目33.5%的份额。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
 </h2>
 <p>中国人民银行行长周小川在周六（3月12日）一场记者会上表示，中国将可以达到6.5%－7%的经济增长预期目标，经济改革也将鼓励消费需求。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_apple_hits_back_doj" target="bbc-mirror">苹果公司称美国司法部“毫无根据”地“抹黑”</a>
 </h2>
 <p>苹果公司与美国政府之间就解锁苹果手机一事继续争吵。苹果指责美国司法部试图以“毫无根据”的说法来“抹黑”他们。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_tw_health_insurance" target="bbc-mirror">黄安回台手术引发“滥用健保”争议</a>
-</h2>
-<p>赴大陆已久的台湾艺人黄安，因许多争议言论成为焦点人物。近日悄然回台湾做手术，再次引发争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
