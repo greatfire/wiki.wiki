@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_alphago_win" target="bbc-mirror">人工智能AlphaGo三局完胜围棋冠军李世石</a>
+</h2>
+<p>谷歌人工智能系统AlphaGo周六（3月12日）在韩国首都首尔第三次击败世界围棋冠军李世石。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
 </h2>
 <p>中国人民银行行长周小川在周六（3月12日）一场记者会上表示，中国将可以达到6.5%－7%的经济增长预期目标，经济改革也将鼓励消费需求。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_press_review" target="bbc-mirror">英媒：“进一步肃清周永康余毒”·去产能“下有对策”</a>
 </h2>
 <p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_obama_cameron" target="bbc-mirror">分析：奥巴马批卡梅伦 英美“特殊关系”变味？</a>
-</h2>
-<p>在美国总统奥巴马做出批评英国首相卡梅伦的言论之后，白宫方面表示，卡梅伦一直都是“非常亲近的合作伙伴”。BBC记者分析说，这段微妙关系似乎还与中国有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
