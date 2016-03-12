@@ -21,7 +21,7 @@
 </h2>
 <p>法国电力公司EDF主席兼首席执行官莱维写信给公司员工时还强调，中国广核集团将投资80亿欧元，拥有项目33.5%的份额。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
 </h2>
