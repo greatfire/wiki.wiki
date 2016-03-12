@@ -51,7 +51,7 @@
 </h2>
 <p>日本将派出最先进的攻击潜艇参加下个月的日澳联合军事演习，观察家认为日本想利用军演机会争取澳大利亚巨额潜艇合同。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_geneva_dalai_lama" target="bbc-mirror">达赖喇嘛参加人权会 中国提“严正交涉”</a>
 </h2>
