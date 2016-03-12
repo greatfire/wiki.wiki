@@ -103,7 +103,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IC40?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党要捐党产 绿营批扯谎</a>
 </h2>
@@ -141,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9l1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数字时代，我们都如何旅游</a>
 </h2>
