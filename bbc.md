@@ -33,7 +33,7 @@
 </h2>
 <p>德国媒体报导，近日泄漏的“伊斯兰国”文件中包括了去年11月巴黎暴力袭击中三名凶徒的名字。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>根据全球各地抗议骚扰达赖喇嘛的佛教组织网站声明说，将取消了他们的抗议活动并且宣布解散。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_australia_submarine" target="bbc-mirror">日本将派潜艇参加澳洲军演争取军备合同</a>
 </h2>
