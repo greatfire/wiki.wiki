@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9l1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数字时代，我们都如何旅游</a>
 </h2>
@@ -225,7 +225,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBzy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海有争议岛屿民航有望年内开通</a>
 </h2>
@@ -255,7 +255,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBzS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛：我们这一代希望不大</a>
 </h2>
