@@ -27,7 +27,7 @@
 </h2>
 <p>根据全球各地抗议骚扰达赖喇嘛的佛教组织网站声明说，将取消了他们的抗议活动并且宣布解散。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_australia_submarine" target="bbc-mirror">日本将派潜艇参加澳洲军演争取军备合同</a>
 </h2>
