@@ -17,6 +17,116 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IBpp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯图加特：德国的北京</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）斯图加特也经常被称作是："德国空气污染的首都"。一些媒体报道把它和受严重雾霾侵袭的北京相提并论。确实，斯图加特是全德国空气微颗粒物质超欧盟标准天数最多的城市。2014年的超标天数为64天。</p>
+<p>
+这座城市当前的空气质量如此之差，以至于当地政府本周三（3月9日）再次拉响微颗粒污染的警报。这已经是德国第三次拉响空气污染警报。第一次是2016年的1月，第二次是2016年2月底。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19111737/18986340" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18986340_404,00.jpg" alt="Deutschland Feinstaub-Alarm in Stuttgart" title="斯图加特政府已经拉响了空气污染警报"></a>
+<p>斯图加特政府已经拉响了空气污染警报</p>
+</div>
+<p>斯图加特政府当时就劝告市民不要驾驶私人机动车出行，应该改乘公共交通。但这种呼吁到目前为止几乎没有产生任何效应。第一次微颗粒污染警报过后，测量结果表明城市中的机动车流量减少了大约5%，这不足以长期有效的减少空气污染。</p>
+<p>
+目前，斯图加特市空气中的微颗粒物浓度为每立方米89微克。与最高标准每立方米40微克相比，超出了一倍多。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A9%BA%E6%B0%94%E6%B1%A1%E6%9F%93%E6%AF%8F%E5%B9%B4%E8%87%B4550%E4%B8%87%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-19046380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">空气污染每年致550万人死亡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>空气污染造成的死亡数字惊人：在部分地区，居民过早死亡的原因与极端的空气污染有关。中国和印度因空气污染致死的人数之高令人担忧。 (13.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B0%86%E6%8F%90%E9%AB%98%E9%9B%BE%E9%9C%BE%E7%BA%A2%E8%89%B2%E9%A2%84%E8%AD%A6%E9%97%A8%E6%A7%9B/a-19067714" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京将提高雾霾红色预警门槛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国环保部就空气污染预警推出新的统一标准并率先在京津冀实施。对北京而言，红色预警启动门槛提高。绿色和平认为，统一标准将有助于联合减排。 (23.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6-%E5%87%8F%E5%B0%91%E9%9B%BE%E9%9C%BE%E7%9A%84%E6%88%98%E6%96%97%E6%9C%BA/a-19007753" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">电动汽车 减少雾霾的战斗机？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了推广电动车，中国政府推出了一系列的优惠政策，汽车制造商预计近几年中国绿色汽车的销量会大幅增长。不过清华大学的研究结果表明，电动车不见得比传统汽车更为环保。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BD%97%E9%A9%AC%E7%B1%B3%E5%85%B0%E9%87%87%E5%8F%96%E6%8E%AA%E6%96%BD%E6%8A%97%E9%9C%BE/a-18945988" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">罗马、米兰采取措施抗霾</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了应对空气污染，意大利最大的城市罗马和米兰采取了车辆限行措施。数周来，这两个大城市空气污染非常严重，细微颗粒物含量已危及人们的健康。 (28.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> <b>先等一等</b></p>
+<p>
+世界上的其它城市在空气质量差到一定程度的时候，会禁止部分机动车出行。比如说北京早在2008年奥运会期间就推出了单双号限行的措施。巴黎2014年也学习了北京的方法，禁止城市中一半儿的机动车出行。伦敦曾推出过"污染费"，征收对象是所有在工作日白天进入市中心的车辆。印度大都市德里已经禁止柴油驱动的出租车进入市内。</p>
+<p>
+德国政府看中的是民众的自觉性。斯图加特所在州州长克雷奇曼（Winfried Kretschmann）表示，市民们应该有权自己决定少开车出行，改善空气质量。"如果这样不行，我们才会想其它的办法。"他表示，在推出禁令和强制令的时候必须小心谨慎。斯图加特市市长库恩表示"说服市民自觉行动，为减少机动车流量作出贡献的做法不应该被贬低，而是应该获得支持 "。他补充说，如果到了2018年情况还无法好转的话，就有可能推出限行令。</p>
+<p>
+<b>"一种安慰剂"</b></p>
+<p>
+环保人士已经向斯图加特市的微颗粒污染警告说不，尤其是限制机动车流量全凭自觉的做法。德国环境保护组织DUH（Deutsche Umwelthilfe）的负责人雷施（Jürgen Resch）向德国之声表示："这只是一种安慰剂……斯图加特的污染程度从10年前开始就是最高的"。2015年的微颗粒物浓度与去年相比甚至又有所提升。"现在，11年过去后，市政府开始指望市民在接下来的两年里能够自觉。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19111737/18994094" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18994094_401,00.png" alt="Infografik Sieben Städte mit großem Feinstaubaufkommen DEUTSCH" title="世界上空气微颗粒污染最严重的7个城市"></a>
+<p>世界上空气微颗粒污染最严重的7个城市</p>
+</div> <p>
+许多开车上班族之所以要开车，是因为他们没有其它的选择，摩泽尔（Daniel Moser）如是说。他是绿色和平组织的交通问题专家。"住在斯图加特附近的人们需要依赖汽车。他们经常别无选择。"摩泽尔指出，提供另一种出行可能是政策层的任务，比如说改善地方的公共交通系统。</p>
+<p>
+雷施则指出，目前的有关措施甚至恶化了斯图加特市的污染情况。政府在城市周边为驱车上班族修建了一个巨大的停车场，他们可以把车停在这里然后乘公交前往市中心。但是，几乎没有人对此加以利用。"这就导致斯图加特周一的交通更加拥堵，因为空无一人的公共汽车也加入了车河的行列。"</p>
+<p>
+摩泽尔强调："必须有所行动"，包括雷施在内的环境保护者要求必须彻底禁止柴油车驶入市内。"只有少数车辆可以例外"，比如说只允许符合欧6排放标准的公共汽车进入市内，保护居民的身体健康。</p>
+<p>
+<b>汽车城--斯图加特</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19111737/17822383" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17822383_404,00.jpg" alt="Mercedes-Benz-Museum Stuttgart " title="斯图加特是奔驰的老家"></a>
+<p>斯图加特是奔驰的老家</p>
+</div>
+<p>德国在国际社会被视为环保领域的先锋，怎么会无法控制自身的空气污染呢？摩泽尔和雷施认为 ，政界人物之所以不敢将限行令落实为法律，是因为他们害怕汽车工业。雷施表示"戴姆勒绝对不想在自己老家的门口看到柴油车的禁行令。"</p>
+<p>
+<b>全世界范围内的比较</b></p>
+<p>
+摩泽尔强调："德国之所以有绿色环保的形象，是因为其它国家的情况更糟糕"。斯图加特一年中的空气质量虽然有超过60天能够威胁到人体健康。但如果看一下全球各大城市的平均微颗粒污染水平，斯图加特市的情况还算不错的，尤其是和包括北京、德里，甚至米兰、罗马这样的城市相比较的话。</p>
+<p>
+斯图加特的地理位置处于盆地。根据天气状况的不同，这种地形下的换气条件导致城市里的废气不断聚集，造成现在的微颗粒污染。</p>
+<p>
+而且情况还没有改善的迹象：本周末，斯图加特地区有可能下雨。雨水能够带走空气中的污染物，把它们冲入排水管道。那时候，斯图加特的空气又会变的清爽--至少能坚持到下次雾霾来袭之前。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IBzy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海有争议岛屿民航有望年内开通</a>
 </h2>
 <p>
@@ -902,41 +1012,6 @@ rechts
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IARp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：地方对中央</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国经济增长速度在放慢。与去年6.9%的经济增长率相比，今年中国GDP将仅能实现6.5%到7%的增长。2月份出口暴跌25%的数据也指向这一趋势。因此李克强在人民大会党向约3千名全国人大代表所提交的"十三五"规划目前已经成为现实。如果要避免13亿中国人之间的社会贫富差距进一步扩大，按照原计划去消除贫困和创造就业的难度已经越来越高。</p>
-<p>
-然而，目前的问题还没有严重到只有再拿出一个大规模刺激景气方案来才能解决的地步。政府更希望的是推进实质性的改革。这些改革虽然是痛苦而长期的，但却是比单纯打开印钞机更具有可持续性的解决方法。国有企业必须辞退数以百万计的雇员。煤炭开采业、钢铁工业，包括水泥工厂都在这个改革的名单上。中国在过去一年里的水泥产量占到世界总产量的大约六成。在2008年的时候，建筑业还是一片繁荣景象，因为该行业是政府5850亿美元刺激计划的受益者。但是到了2015年，水泥加工企业中四成都处于亏损状态。</p>
-<p>
-<b>减少对老旧落后企业的补贴</b></p>
-<p>
-这些入不敷出的企业当中很多都无法再得到政府的扶持。政府希望经济增长更多地依靠创新和消费来推动。目前消费已经占到中国经济增长的三分之二。反过来说就是：如果出口下跌，这也仅仅影响到中国经济增长的不到三分之一。因为中国的农业也在发展。在全国人大会议期间，总理李克强会见的几位地方代表，也指明了这条道路的方向。比如，上周日他和来自山东的律师代表进行了谈话。</p>
-<p>
-山东省2015年GDP增长率是8%左右，从全国来看它是仅次于广东和江苏的经济大省。周一，李克强还会见了福建的人大代表。这个东南沿海省份的工业虽然相对年轻，但由于那里的企业注重依靠高科技发展，福建已经成为工业实力最强的省份之一。2015年该省的经济增长率为9%，比全国平均增长率还高出两个百分点。</p>
-<p>
-<b>省份之间的利益对立</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19106405/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="本文作者泽林"></a>
-<p>本文作者泽林</p>
-</div>
-<p>在1980年的时候，福建还是中国最贫穷的省份之一。然而该省还不仅仅在创新领域走在全国的前列，而且环保政策也与北京对未来几年全国的发展路线不谋而合。拥有3800万人口的福建在全国各省份中是森林覆盖率最高的。北京计划到2020年将全国森林覆盖率从原来的18%提高到23%。中国的环境政策目标还包括，继续降低能耗，提高饮用水质量，改善空气质量等。未来数年内，北京计划实现全国各城市"无雾霾日"所占比例达到80%以上。</p>
-<p>
-然而，并没有什么理由去羡慕共产党。尽管个别省份目前距离"十三五"的目标已经很近了。因为政府内的保守派仍然倾向于继续养着亏损严重的国企，以维护社会稳定。这也是相关地区的人大代表的观点。只要涉及到自己省份的企业，他们都会强烈反对大规模裁员。尽管这些人大代表并非人民直接选举产生，但他们每年还是会尽力为自己地区的人民争取一些好处，而不仅仅是简单地举手表决通过北京提出的一切议案。而经济发达省份的代表，则对此持反对立场，因为这些地区上缴的利润都被用来给那些濒临崩溃的国企填补漏洞。这是一个不容低估的"制约平衡体系"。</p>
-<p>
-<em>德国之声专栏作者泽林（Frank Sieren）在北京生活了20多年。 </em></p>
-<p>
-德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

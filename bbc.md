@@ -21,7 +21,7 @@
 </h2>
 <p>国际信贷评级机构穆迪周六（3月12日）将香港展望评级由“稳定”调整至“负面”，香港财政司司长曾俊华则指穆迪的评估“完全错误”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_islamic_state_file_paris_attackers" target="bbc-mirror">巴黎袭击者出现在“伊斯兰国招募文件”中</a>
 </h2>
