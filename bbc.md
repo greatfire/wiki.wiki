@@ -51,7 +51,7 @@
 </h2>
 <p>针对中国三沙市长有关永兴岛机场年内有望通航的谈话，美国国务院发言人形容开通这样的航线不符合保持克制不加剧纠纷的地区承诺。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_fukushima_weike" target="bbc-mirror">东日本地震五周年：居民自力更生的重建</a>
 </h2>
