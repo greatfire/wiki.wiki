@@ -57,7 +57,7 @@
 </h2>
 <p>中国人民银行行长周小川在周六（3月12日）一场记者会上表示，中国将可以达到6.5%－7%的经济增长预期目标，经济改革也将鼓励消费需求。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_hongkong_moodys_outlook" target="bbc-mirror">穆迪将香港展望评级调整至“负面”</a>
 </h2>
