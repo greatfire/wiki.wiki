@@ -104,7 +104,7 @@
 </h2>
 <p>旧金山人对科技公司的不满情绪逐渐蔓延。硅谷公司大批进驻让城市交通日益拥挤，房价猛涨，当地人抱怨不断。有人认为，科技公司正将旧金山变成狭隘的“富人的天堂”。                Jason Henry for The New York Times                一些旧金山居民表示，日益飙升的房价使被迫搬迁成了一个大问题。                                    Jason Henry for The New York Times                    在旧金山－奥克兰海湾大桥入口处乞讨的乞丐。旧金山人口增加，加剧了通勤高峰期...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160310/t10sportscasters/" target="nyt-mirror">美国体育女主播的梦魇：跟踪、骚扰、偷拍</a>
 </h2>
