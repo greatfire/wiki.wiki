@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_india_china_border" target="bbc-mirror">印媒：中印军队在西段争议边界一度对峙</a>
+</h2>
+<p>印度报纸报道说，解放军部队越境以后撤退。消息人士说本周中国军队进入班公湖附近的印度领土约6公里，一度导致对峙。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_turkey_migrants_beating" target="bbc-mirror">橡皮艇移民遭土耳其“棍棒伺候”</a>
 </h2>
 <p>BBC获得一段视频显示，土耳其海岸防卫队用棍棒殴打橡皮艇上的移民。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160311_boris_johnson_brexit_winwin" target="bbc-mirror">伦敦市长约翰逊：退出欧盟“是双赢”</a>
 </h2>
 <p>伦敦市长约翰逊说，欧盟是“历史的错误”。前首相布莱尔则敦促支持留在欧盟的人“拿出热情来”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_scmp" target="bbc-mirror">中国网信办回应《南华早报》中文帐号被删</a>
-</h2>
-<p>网信办在发送给路透社的一份传真中说，依照法律，网信办有根据法律进行网络信息管理和监督的执法责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
