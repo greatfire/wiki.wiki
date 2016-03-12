@@ -48,7 +48,7 @@
 </h2>
 <p>//@宏鑫88: //@徐昕://@焌熙: //@昕静自然好://@任克旧://@崔小平律师://@陈光武律师://@亦品仙: //@苏州郎心铁:冷不丁还以为是二战的片子呢！//@五哥放羊42: //@河南马氏庄园: //@新元及士119://@封神祭二十叔: 转发<br><br>RE: 从外地调武警镇压老百姓，这些狗官。<br><img src="http://ww2.sinaimg.cn/large/88a42de7jw1f1u23jhcb2j20f00qomz8.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3952294795665180" target="freeweibo-mirror">//@天蝎黄世旭:不仅征税，还无度印钞，远胜于单纯征税。//…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>#吐槽曝料# 欠债还钱，天经地义！干万不能光打雷不下雨！#双鸭山市工人讨薪# http://t.cn/RGmn8K5 .</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3952225011597422" target="freeweibo-mirror">SPAM 今天推送的东西出现失误，把 “清世宗” 写成了 “…</a>
 </h2>
