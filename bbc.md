@@ -27,7 +27,7 @@
 </h2>
 <p>BBC获得一段视频显示，土耳其海岸防卫队用棍棒殴打橡皮艇上的移民。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_clinton_reagan" target="bbc-mirror">希拉里为误赞里根夫人对抗艾滋病而道歉</a>
 </h2>
