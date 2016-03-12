@@ -27,7 +27,7 @@
 </h2>
 <p>德国媒体报导，近日泄漏的“伊斯兰国”文件中包括了去年11月巴黎暴力袭击中三名凶徒的名字。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
 </h2>
