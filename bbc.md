@@ -39,7 +39,7 @@
 </h2>
 <p>欧盟和古巴签署关系正常化协议，其中包括敏感的人权议题，这是在美国总统奥巴马抵古巴展开历史性访问前的一项突破。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hk_high-speed-rail_funds" target="bbc-mirror">香港立法会临时通过高铁额外拨款</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>伦敦市长约翰逊说，欧盟是“历史的错误”。前首相布莱尔则敦促支持留在欧盟的人“拿出热情来”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_china_scmp" target="bbc-mirror">中国网信办回应《南华早报》中文帐号被删</a>
 </h2>
