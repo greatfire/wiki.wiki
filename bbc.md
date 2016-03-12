@@ -51,7 +51,7 @@
 </h2>
 <p>太多的好胆固醇并非总是好事。一项研究发现，一些人的“好”胆固醇水平高，可能患心脏病的风险更高。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_us_election_trump" target="bbc-mirror">特朗普指穆斯林仇视美国遭对手猛批</a>
 </h2>
