@@ -51,13 +51,13 @@
 </h2>
 <p>福岛、宫城、岩手等日本东北地区的县份，在五年前的地震海啸还有核电灾难之后，经济受到重创，尤其是核电灾难更是成为经济复兴的最大障碍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_edf_nuclear_uk_china" target="bbc-mirror">法电主席称欣克利角核电站将按计划开工</a>
 </h2>
 <p>法国电力公司EDF主席兼首席执行官莱维写信给公司员工时还强调，中国广核集团将投资80亿欧元，拥有项目33.5%的份额。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_alphago_win" target="bbc-mirror">人工智能AlphaGo三局完胜围棋冠军李世石</a>
 </h2>
