@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IC3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒在“伊斯兰国”泄密文件中发现巴黎恐袭者</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北德意志电视台（NDR）、西德意志电视台(WDR)和《南德意志报》对最新获得的"伊斯兰国"（IS）文件进行调查研究后发现，能够在当中看到2015年11月巴黎系列恐袭案犯的名字。这三家德国媒体声称，已经在相关文件中找到了3名参与巴黎系列恐袭事件恐怖分子的名字。这三人分别是阿米穆尔（Samy Amimour）、穆罕默德－阿加德（Foued Mohamed-Aggad）以及穆斯塔法伊（Omar Ismail Mostefai）。</p>
+<p>
+<strong>入境登记</strong></p>
+<p>
+"伊斯兰国"的文件记录显示，一个至少由14名男性和其家属组成的团体于2013年12月18日通过土耳其和叙利亚的边境进入"伊斯兰国"的管辖范围。当时所有人在填写个人信息的时候都表示想成为IS的武装分子。</p>
+<p>
+穆罕默德－阿加德两年后成为了血洗巴黎巴塔克兰音乐厅（Bataclan）的袭击者之一。这次袭击共造成90人丧生。"伊斯兰国"极端分子当天在巴黎发起的系列恐怖袭击总共夺走了130人的生命。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/18862759" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862759_404,00.jpg" alt="Abdelhamid Abaaoud Mastermind der Anschlagsserie von Paris" title="巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）"></a>
+<p>巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）</p>
+</div>
+<p>IS文件中的其他内容显示，巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）也在其中。德国媒体联合组成的研究小组声称，看上去阿巴伍德曾经为另外一个进入IS控制地区的法国籍伊斯兰分子做担保人。初步分析发现，阿巴伍德自己的入境登记信息并没有出现在媒体最新掌握的"伊斯兰国"文件里。这位比利时籍的伊斯兰分子于恐袭事件过后，在警方发起的突击行动中被击毙。</p>
+<p>
+<b>"入境管理局"的文件</b></p>
+<p>
+本周，德国、英国媒体以及叙利亚反对派获得的"伊斯兰国"文件泄露了该组织的大量信息，包括22000名"圣战分子"的个人信息。据称，这些文件大多来自2013年至2014年期间，由IS的"出入境管理局"创建。在个人信息表中有23栏可填写的内容。进入IS地区的极端分子除了必须填写自己的个人信息以外，还必须提供血型及其家属和担保人的信息。另外，他们还必须说明自己有什么特殊技能，准备在"圣战武装"里从事什么样的活动，选择成为武装分子、自杀袭击分子、情报人员或行政部门的工作人员。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/19105978" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19105978_401,00.jpg" alt="Syrien IS Kämpfer Symbolbild" title="“伊斯兰国”已经为“圣战分子”建立了档案系统"></a>
+<p>“伊斯兰国”已经为“圣战分子”建立了档案系统</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/22000%E4%BD%99%E5%90%8D%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%88%90%E5%91%98%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-19106397" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">22000余名“伊斯兰国”成员身份曝光</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国天空新闻台获得22000余名“伊斯兰国”成员的个人信息。据称，报料者是一名对“伊斯兰国”感到失望的前圣战分子。 (10.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%B4%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%89%8B%E4%B8%AD%E7%9A%84%E6%88%98%E4%BA%89%E7%AD%B9%E7%A0%81/a-19094097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">水：“伊斯兰国”手中的战争筹码</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚和伊拉克最重要的八座水库中，“伊斯兰国”控制了六座，而且是有系统地控制。而“伊斯兰国”的败落，恰恰是爆发最大危险的前提。 (06.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E5%AF%B9%E5%87%86%E6%AC%A7%E6%B4%B2/a-19003233" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织：恐袭目标对准欧洲</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲刑警组织(Europol)发出警告，圣战组织“伊斯兰国”正将恐怖袭击的矛头对准欧洲。专家指出，德国正面临15年来最大危险。 (25.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%8D%E6%98%AFis%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E4%B9%8B%E4%B8%80/a-18981463" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国仍是IS恐袭目标之一</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国内政部认为，德国发生类似巴黎恐怖袭击的可能性依然存在。宪法保护部门则主张建立一种新的反恐“风险管理”机制。 (14.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>北德意志电视台、西德意志电视台和《南德意志报》声称，此次掌握的"伊斯兰国圣战分子"名单虽然包括22000条信息，但其中有许多人名重复出现，所以真正涉及的"圣战分子"数目远远不足22000人。初步分析结果显示，名单上出现了大约几千人的名字，其中至少100人拥有德国国籍。</p>
+<p>
+<b>更加严格的反恐法</b></p>
+<p>
+与此同时，欧盟各国司法部长启动了收紧反恐法的进程。他们在布鲁塞尔达成一致，将进入冲突地区、参加作战训练的恐袭准备活动视为非法。有关法规草案也将组织恐袭准备活动或为其融资，提供便利条件的做法视为非法。</p>
+<p>
+据欧洲刑警组织估计，目前欧盟境内有超过5000名伊斯兰分子以武装力量的身份进入叙利亚或伊拉克。这些人返回欧洲后有可能从事恐怖袭击。德国安全机构估计有800名德国人已经成为"圣战分子"。他们中的大约三分之一已经返回德国。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IC40?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党要捐党产 绿营批扯谎</a>
 </h2>
 <p>
@@ -53,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1I9l1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数字时代，我们都如何旅游</a>
 </h2>
@@ -115,7 +203,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBpp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯图加特：德国的北京</a>
 </h2>
@@ -961,59 +1049,6 @@ rechts
 <p>
 克莱默认为，许多企业已经预料到今后的框架条件只会变得更糟，因此投资很谨慎。这也是为什么金融危机2009年进入尾声以来欧元区的企业投资额没有明显增加，而是仍比危机前的水平低13%。"欧洲央行不能只听自己、各国财政部长和市场的，而是应该同经济界沟通。"就是说，结束危机模式，释放出乐观进取的信号，"推出出如何逐步重返正常、恰当利率的方案。"</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IAcG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其在“敲诈”欧盟吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）仅仅会面的地点，就具有非同一般的象征性。希腊总理齐普拉斯和土耳其总理达武特奥卢在伊兹密尔（Izmir）见面，而就在这座小亚细亚重镇，希腊人和土耳其人曾经在第一次世界大战之后进行过殊死争斗。然而在当前的难民危机之下，两个国家又走到了一起。</p>
-<p>
-这其中的主要原因是，土耳其总理达武特奥卢在本周一的欧盟土耳其峰会上提出了一个出人意料的建议：土耳其愿意接回进入欧盟境内的难民，但前提是欧盟必须从土耳其接收同样人数的难民以合法渠道进入欧洲，这样这些合法难民就无需依靠蛇头组织了。</p>
-<p>
-爱琴海不能再成为"悲痛和绝望的海洋"，达武特奥卢提到了在这片海域溺水身亡的众多难民。齐普拉斯还补充道，难民乘坐几乎不具备海上航行能力的船只冒险横渡，这"对于我们的文明来说简直是一种耻辱"。然而齐普拉斯所指的还不仅仅是人道主义角度。对于希腊来说，土耳其提出的这个建议可以大大减轻其压力。因为随着巴尔干路线的封锁，有越来越多的难民滞留在希腊，而这些人原本计划是要继续北上的。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19107052/19104222" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19104222_401,00.jpg" alt="Griechenland Mazedonien Flüchtlinge bei Idomeni" title="希腊靠近马其顿边境的伊多美尼难民营"></a>
-<p>希腊靠近马其顿边境的伊多美尼难民营</p>
-</div> <p>
-<b>真的需要土耳其吗？</b></p>
-<p>
-另一方面，其它的欧盟国家必须要心甘情愿地从土耳其那里接纳叙利亚难民，安置在自己的国家才行。可是到目前为止，仅仅是重新分配现有难民的尝试都无不遭遇失败。捷克总理索博特卡（Bohuslav Sobotka）和匈牙利总理奥尔班（Viktor Orban）都已经明确表示，他们绝对不会接收这一计划的。</p>
-<p>
-此外，巴尔干国家正在试图以自己的实际行动证明，即使没有土耳其的帮助，欧盟也可以把难民挡在门外，当然是以牺牲希腊作为代价。自从斯洛文尼亚、塞尔维亚、克罗地亚和马其顿纷纷宣布只有持有效签证者方可入境之后，巴尔干路线已经形同封锁。</p>
-<p>
-尽管如此，布鲁塞尔智库欧洲政策中心的伊玛努利迪斯（Janis Emmanouilidis）认为，与土耳其合作之下的欧洲共同解决方案还是可行的：如果一份整体方案能够令人相信，难民人数将会得到有效的控制，"那么很多成员国将会不仅愿意赞成这一方案，而且还会参加对直接从土耳其接收难民的分配行动"。</p>
-<p>
-<b>与埃尔多安合作是"道德标准崩溃"？</b></p>
-<p>
-不过，对于和土耳其展开合作，仍然存在根本的政治阻力，并且这种反对的力量存在于欧盟议会中的各个党派阵营。比如保守派的跨国政党"欧洲人民党"（EVP）欧盟议会党团主席韦伯（Manfred Weber）就警告道，欧盟不能被安卡拉置于压力之下，必须有能力自己保卫自己的外部边界。欧洲绿党党团成员兰伯茨（Philippe Lamberts）则称，鉴于土耳其的人权状况，于这样一个政府合作对于欧盟来说简直是"道德标准的崩溃"。法国极右翼政党国民阵线主席勒庞（Marine Le Pen）也在欧洲议会上直言道："埃尔多安正在敲诈你们"。</p>
-<p>
-很多人对于土耳其提出加快入盟谈判的要求也抱有顾虑。来自社民党的欧盟议会主席舒尔茨（Martin Schulz）表示，在入盟标准方面，欧盟是绝对不能给土耳其"打折"的。从总体上讲，必须把在难民问题上的合作与入盟谈判分离开来。</p>
-<p>
-欧盟成员国塞浦路斯已经威胁要对相关决议投否决票。该国政府发言人周三表示，只要土耳其还不承认塞浦路斯的地位，就不可能在入盟谈判方面有所进展。不过学者伊玛努利迪斯认为："这并不等于立刻就要吸收土耳其成为欧盟成员。只不过是开启更多的谈判篇章。对于埃尔多安来说，这具有重要的内政意义。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19107052/18789174" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18789174_401,00.jpg" alt="AfD Demonstration in Freilassing " title="右翼“德国选项党”反对默克尔政策的示威活动"></a>
-<p>右翼“德国选项党”反对默克尔政策的示威活动</p>
-</div> <p>
-<b>如果下一次峰会失败……</b></p>
-<p>
-在短短的几周之内，已经召开过两次以难民为主题的欧盟峰会，而且两次默克尔都是空手而归。面对即将拉开帷幕的德国三个联邦州州议会选举，这位德国总理也无法拿出一个全欧洲的解决方案来作为自己的奋斗目标，或者至少减轻自己所承受的政治压力。"有时候，事情的进展的确是不够快。但是我相信，总体上我们还是在朝着正确的方向迈进"，默克尔周三在接收西南德意志电台（SWR）采访时说。</p>
-<p>
-学者伊玛努利迪斯也对前景表示充满信心。即使下一次峰会失败，"也还会有再下一次的峰会。因为最大的挑战就是，要制定一个全面复杂的方案，让所有的成员国都感到满意，把它们绑在一起。"这是一项艰难的任务，但也不是不可能完成。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
