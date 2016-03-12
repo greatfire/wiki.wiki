@@ -26,6 +26,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3952306980068057" target="freeweibo-mirror">//@仁者乐兽:转发微博。</a>
+</h2>
+<p>//@仁者乐兽:转发微博。<br><br>RE: 从外地调武警镇压老百姓，这些狗官。<br><img src="http://ww2.sinaimg.cn/large/88a42de7jw1f1u23jhcb2j20f00qomz8.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3952294795665180" target="freeweibo-mirror">//@天蝎黄世旭:不仅征税，还无度印钞，远胜于单纯征税。//…</a>
 </h2>
 <p>//@天蝎黄世旭:不仅征税，还无度印钞，远胜于单纯征税。//@吴学谦的微博://@雁塔小木屋4: //@的灵魂已走远: //@石讷06:转发微博<br><br>RE: 《大宪章》宣布了一个人类文明史上最重要的原则：未经允许，国王不得擅自征税。http://t.cn/RGm7Vym</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3952138516189620" target="freeweibo-mirror">凤凰首页有条新闻说：十二国发声明妄议中国人权。连这都敢妄议，…</a>
 </h2>
 <p>凤凰首页有条新闻说：十二国发声明妄议中国人权。连这都敢妄议，纪委呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3952135760191480" target="freeweibo-mirror">SPAM 选票在哪？//@于建嵘:等待。 //@杨清林先生:…</a>
-</h2>
-<p>SPAM 选票在哪？//@于建嵘:等待。 //@杨清林先生:中国参加选举的人远超这个数字，但被选举人啥时候能不指定、有差额呢？这才是大家真正需要的！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

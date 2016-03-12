@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_clinton_reagan" target="bbc-mirror">希拉里为误赞里根夫人对抗艾滋病而道歉</a>
+</h2>
+<p>2016美国总统大选民主党候选人参选者希拉里·克林顿因赞扬几天前过世的前第一夫人南希·里根与抗击艾滋病所做的努力而道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china-woody_island" target="bbc-mirror">美国要求中国不在南海争议地区开通航线</a>
 </h2>
 <p>针对中国三沙市长有关永兴岛机场年内有望通航的谈话，美国国务院发言人形容开通这样的航线不符合保持克制不加剧纠纷的地区承诺。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_langlangbook_r" target="bbc-mirror">著名钢琴家郎朗：我差点也放弃弹琴</a>
 </h2>
 <p>33岁的著名钢琴家郎朗弹琴生涯已有30年。外表新潮的他，一直强调弹琴更多的是体会和诠释，是用心去弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_video_china_economy_explainer" target="bbc-mirror">视频：中国经济增长进入瓶颈期了吗？</a>
-</h2>
-<p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
