@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_islamic_state_file_paris_attackers" target="bbc-mirror">巴黎袭击者出现在“伊斯兰国招募文件”中</a>
+</h2>
+<p>德国媒体报导，近日泄漏的“伊斯兰国”文件中包括了去年11月巴黎暴力袭击中三名凶徒的名字。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
 </h2>
 <p>在反对者和支持者发生暴力冲突后，美国共和党总统候选人特朗普基于安全理由宣布取消在原定在芝加哥举行的公众集会。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>欧盟和古巴签署关系正常化协议，其中包括敏感的人权议题，这是在美国总统奥巴马抵古巴展开历史性访问前的一项突破。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hk_high-speed-rail_funds" target="bbc-mirror">香港立法会临时通过高铁额外拨款</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160311_fooc_running_with_hyenas" target="bbc-mirror">记者来鸿：“与狼共舞”之联想</a>
 </h2>
 <p>埃塞俄比亚清晨跑步登山赏日出，却与鬣狗狭路相逢！亲密接触感受颇多。比如，让记者比遇见土狼更不安的其实是遇见人……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tsunami_5th_anniversary" target="bbc-mirror">东日本大地震五周年：步入“复兴·创新”里程</a>
-</h2>
-<p>震惊日本内外的2011年东日本大地震周五（3月11日）五周年，日本内阁当天上午决定了未来5年7万亿日元（约442亿美元）的“复兴·创新”基本方针。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
