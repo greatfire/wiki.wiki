@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_hongkong_moodys_outlook" target="bbc-mirror">穆迪将香港展望评级调整至“负面”</a>
+</h2>
+<p>国际信贷评级机构穆迪周六（3月12日）将香港展望评级由“稳定”调整至“负面”，香港财政司司长曾俊华则指穆迪的评估“完全错误”。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_islamic_state_file_paris_attackers" target="bbc-mirror">巴黎袭击者出现在“伊斯兰国招募文件”中</a>
 </h2>
 <p>德国媒体报导，近日泄漏的“伊斯兰国”文件中包括了去年11月巴黎暴力袭击中三名凶徒的名字。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_japan_drone_wall" target="bbc-mirror">日本地震五周年 俯瞰新海啸防波堤</a>
 </h2>
 <p>五年前的东日本大地震让1.8万人死亡或失踪。五年后，一个新的海啸防波堤在陆前高田市的滨水区域建起，保护该地区的居民。BBC记者傅东飞用无人机向你展示这一防波堤的样貌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160311_fooc_running_with_hyenas" target="bbc-mirror">记者来鸿：“与狼共舞”之联想</a>
-</h2>
-<p>埃塞俄比亚清晨跑步登山赏日出，却与鬣狗狭路相逢！亲密接触感受颇多。比如，让记者比遇见土狼更不安的其实是遇见人……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
