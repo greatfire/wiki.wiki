@@ -39,7 +39,7 @@
 </h2>
 <p>欧盟和古巴签署关系正常化协议，其中包括敏感的人权议题，这是在美国总统奥巴马抵古巴展开历史性访问前的一项突破。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_hk_high-speed-rail_funds" target="bbc-mirror">香港立法会临时通过高铁额外拨款</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>33岁的著名钢琴家郎朗弹琴生涯已有30年。外表新潮的他，一直强调弹琴更多的是体会和诠释，是用心去弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_video_china_economy_explainer" target="bbc-mirror">视频：中国经济增长进入瓶颈期了吗？</a>
 </h2>
