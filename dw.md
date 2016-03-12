@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IC6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济坏消息不断 政府官员努力保局</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国信用评级机构穆迪（Moody's）本周六将香港未来经济展望的评级调整为"负面"。理由是中国对香港这个金融中心的政治影响力越来越大，香港与下行中的中国经济联系也越来越紧密。穆迪担心，香港的各大机构可能会丧失一部分独立自主的权力。今年3月，穆迪已经把中国的信用评级展望由"稳定"调整为"负面"。这预示着穆迪有可能要下调中国的信用评级。</p>
+<p>
+穆迪公布了有关消息后，香港官方立即以反驳回应。据《南华早报》报道，香港财政司司长曾俊华认为穆迪的评估结果"完全错误"，政府并不认同。他强调，香港"一直努力落实'一国两制'……这已经体现在香港健康的经济和财政状况上"，所以他并不认同穆迪的评估。相反，曾俊华认为未来5年香港经济将"温和"增长，实际上"是时候考虑给香港升级了"。</p>
+<p>
+<b>工业生产增速跌回金融危机水平</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19112801/17516376" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17516376_404,00.jpg" alt="Symbolbild China Industrie Produktion" title="中国工业生产增速已经跌至全球金融危机爆发以来的最低水平"></a>
+<p>中国工业生产增速已经跌至全球金融危机爆发以来的最低水平</p>
+</div>
+<p>从中国官方公布的最新经济数据来看，穆迪的担心并不是没有道理。本周六，中国国家统计局公布的数字显示，中国工业生产增速已经跌至全球金融危机爆发以来的最低水平。相关统计数据显示，2016年1-2月份，规模以上工业增加值同比实际增长5.4 %，这是2008年11月以来的最低增长水平。</p>
+<p>
+国家统计局工业司高级统计师江源解释说，造成工业生产规模增速下降的原因一是外需低迷，出口降幅扩大；二是部分高耗能行业和传统行业生产增速回落；三是烟草行业生产大幅下降。1-2月份烟草行业增加值同比下降15.6%，影响全国工业增速回落0.7个百分点。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%85%B1%E6%97%A0%E6%B3%95%E6%88%98%E8%83%9C%E7%BB%8F%E6%B5%8E%E5%AD%A6%E8%A7%84%E5%BE%8B/a-19112151" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中共无法战胜经济学规律</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五的德语报刊，剖析了中国当前的货币政策困境，还关注了一名会说中文的德国滑雪新星。 (11.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%A6%81%E5%B4%A9%E7%9B%98%E4%B8%8D%E8%A6%81%E6%80%95/a-19107249" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国经济要崩盘？不要怕！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四的德语报刊，分别关注了危机四伏的中国经济以及雄心勃勃的扶贫计划。 (10.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%81%E6%89%8D%E6%98%AF%E6%9C%AA%E6%9D%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E7%9A%84%E4%B8%BB%E5%8A%9B%E5%86%9B/a-19106021" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁才是未来中国消费的主力军？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国到底有多少人手里有护照？到底有多少人是真正的“中产阶级”？他们手中的钱又花在什么地方？这些都是金融机构高盛集团最新研究报告关注的内容。其中有很多数据远远超乎人们的想象。 (10.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%8C%E6%9C%88%E5%87%BA%E5%8F%A3%E8%B7%8C%E5%B9%857%E5%B9%B4%E6%9C%80%E9%AB%98/a-19101472" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国二月出口跌幅7年最高</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国试图为经济奠定新的基石。外贸数据显示，这一转型必须更快实现才行。随着全球对“中国制造”的需求量减少，中国今年二月的外贸额又一次大幅下跌。 (08.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+江源分析称，1-2月份工业生产增速出现回落，有产业结构处于调整期、工业经济企稳的基础还不牢固的原因，也有季节性波动的因素。但包括航空、航天器、设备制造业以及运动型多用途乘用车（SUV）、智能手机和工业机器人在内的高技术产业和符合消费升级方向的新兴产品仍保持了较快的增长速度。</p>
+<p>
+与此同时，中国政府促进内需消费的政策看上去已经初有成效。中国国家统计局周六也同时公布了2016年年初社会消费品零售总额数据。相关数据显示，1-2月份社会消费品零售总额同比增长10.2%，仍然保持了两位数的增长率。国家统计局贸易外经司高级统计师蔺涛在解读相关数据时表示，推进消费品零售总额增长的主要原因包括网上零售继续快速增长；餐饮收入增速稳中有升；体育与娱乐用品类、文化消费类商品销售情况较好。另外，与住房相关的部分商品增速加快。增速大幅回落的商品为汽车、家用电器和音像器材类商品。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19112801/18832022" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18832022_401,00.jpg" alt="China Börse in Fuyang" title="周小川：所有的突发事件过后都会有一个逐渐回归的过程"></a>
+<p>周小川：所有的突发事件过后都会有一个逐渐回归的过程</p>
+</div> <p>
+<b>周小川牌"定心丸"</b></p>
+<p>
+面对与中国经济相关的各种担忧，中国银行行长周小川及其团队在两会期间举行题为"金融改革与发展"的记者会。 周小川表示，中国未来还是会采用比较稳健的货币政策。在国际国内没有重大经济金融风波的情况下，中国会会保持稳健的货币政策，没有必要采用过度的货币政策刺激的办法来实现经济的增长目标。</p>
+<p>
+这位中国最高金融机构的领导人物表示，在实施稳健的货币政策，让其他宏观调控政策予以配合的情况下，"不必采取额外的措施"。针对目前中国一线城市房价飞涨的现状，周小川表示，房价的价格目前已经出现"很大的分化"，毕竟中国是个非常大的国家，各个地方各个城市"非常不一样"，所以出现了很大的分化。但从全国总的平均来看，房地产仍旧面临着比较大的去库存压力。</p>
+<p>
+谈及金融领域面对的挑战和人民币所的贬值压力，周小川表示，"没有必要急着去买美元"。因为无论是中国金融市场，股票市场的波动，还是欧洲和日本的量化宽松政策，所有的突发事件过后都会有一个逐渐回归的过程。市场会更加注重更基本的经济分析。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IC4i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普台上演讲取消 台下乱成一团</a>
 </h2>
 <p>
@@ -59,6 +147,94 @@ rechts
 	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IC3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒在“伊斯兰国”泄密文件中发现巴黎恐袭者</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北德意志电视台（NDR）、西德意志电视台(WDR)和《南德意志报》对最新获得的"伊斯兰国"（IS）文件进行调查研究后发现，能够在当中看到2015年11月巴黎系列恐袭案犯的名字。这三家德国媒体声称，已经在相关文件中找到了3名参与巴黎系列恐袭事件恐怖分子的名字。这三人分别是阿米穆尔（Samy Amimour）、穆罕默德－阿加德（Foued Mohamed-Aggad）以及穆斯塔法伊（Omar Ismail Mostefai）。</p>
+<p>
+<strong>入境登记</strong></p>
+<p>
+"伊斯兰国"的文件记录显示，一个至少由14名男性和其家属组成的团体于2013年12月18日通过土耳其和叙利亚的边境进入"伊斯兰国"的管辖范围。当时所有人在填写个人信息的时候都表示想成为IS的武装分子。</p>
+<p>
+穆罕默德－阿加德两年后成为了血洗巴黎巴塔克兰音乐厅（Bataclan）的袭击者之一。这次袭击共造成90人丧生。"伊斯兰国"极端分子当天在巴黎发起的系列恐怖袭击总共夺走了130人的生命。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/18862759" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862759_404,00.jpg" alt="Abdelhamid Abaaoud Mastermind der Anschlagsserie von Paris" title="巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）"></a>
+<p>巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）</p>
+</div>
+<p>IS文件中的其他内容显示，巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）也在其中。德国媒体联合组成的研究小组声称，看上去阿巴伍德曾经为另外一个进入IS控制地区的法国籍伊斯兰分子做担保人。初步分析发现，阿巴伍德自己的入境登记信息并没有出现在媒体最新掌握的"伊斯兰国"文件里。这位比利时籍的伊斯兰分子于恐袭事件过后，在警方发起的突击行动中被击毙。</p>
+<p>
+<b>"入境管理局"的文件</b></p>
+<p>
+本周，德国、英国媒体以及叙利亚反对派获得的"伊斯兰国"文件泄露了该组织的大量信息，包括22000名"圣战分子"的个人信息。据称，这些文件大多来自2013年至2014年期间，由IS的"出入境管理局"创建。在个人信息表中有23栏可填写的内容。进入IS地区的极端分子除了必须填写自己的个人信息以外，还必须提供血型及其家属和担保人的信息。另外，他们还必须说明自己有什么特殊技能，准备在"圣战武装"里从事什么样的活动，选择成为武装分子、自杀袭击分子、情报人员或行政部门的工作人员。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/19105978" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19105978_401,00.jpg" alt="Syrien IS Kämpfer Symbolbild" title="“伊斯兰国”已经为“圣战分子”建立了档案系统"></a>
+<p>“伊斯兰国”已经为“圣战分子”建立了档案系统</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/22000%E4%BD%99%E5%90%8D%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%88%90%E5%91%98%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-19106397" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">22000余名“伊斯兰国”成员身份曝光</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国天空新闻台获得22000余名“伊斯兰国”成员的个人信息。据称，报料者是一名对“伊斯兰国”感到失望的前圣战分子。 (10.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%B4%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%89%8B%E4%B8%AD%E7%9A%84%E6%88%98%E4%BA%89%E7%AD%B9%E7%A0%81/a-19094097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">水：“伊斯兰国”手中的战争筹码</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚和伊拉克最重要的八座水库中，“伊斯兰国”控制了六座，而且是有系统地控制。而“伊斯兰国”的败落，恰恰是爆发最大危险的前提。 (06.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E5%AF%B9%E5%87%86%E6%AC%A7%E6%B4%B2/a-19003233" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织：恐袭目标对准欧洲</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲刑警组织(Europol)发出警告，圣战组织“伊斯兰国”正将恐怖袭击的矛头对准欧洲。专家指出，德国正面临15年来最大危险。 (25.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%8D%E6%98%AFis%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E4%B9%8B%E4%B8%80/a-18981463" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国仍是IS恐袭目标之一</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国内政部认为，德国发生类似巴黎恐怖袭击的可能性依然存在。宪法保护部门则主张建立一种新的反恐“风险管理”机制。 (14.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>北德意志电视台、西德意志电视台和《南德意志报》声称，此次掌握的"伊斯兰国圣战分子"名单虽然包括22000条信息，但其中有许多人名重复出现，所以真正涉及的"圣战分子"数目远远不足22000人。初步分析结果显示，名单上出现了大约几千人的名字，其中至少100人拥有德国国籍。</p>
+<p>
+<b>更加严格的反恐法</b></p>
+<p>
+与此同时，欧盟各国司法部长启动了收紧反恐法的进程。他们在布鲁塞尔达成一致，将进入冲突地区、参加作战训练的恐袭准备活动视为非法。有关法规草案也将组织恐袭准备活动或为其融资，提供便利条件的做法视为非法。</p>
+<p>
+据欧洲刑警组织估计，目前欧盟境内有超过5000名伊斯兰分子以武装力量的身份进入叙利亚或伊拉克。这些人返回欧洲后有可能从事恐怖袭击。德国安全机构估计有800名德国人已经成为"圣战分子"。他们中的大约三分之一已经返回德国。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IC3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒在“IS”泄密文件中发现巴黎恐袭者</a>
 </h2>
 <p>
 <p>
@@ -354,7 +530,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IBzy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海有争议岛屿民航有望年内开通</a>
 </h2>
@@ -914,145 +1090,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IBN2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多国联合声明批评中国人权状况</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)美国驻联合国人权委员会代表哈珀（Keith Harper）周四（3月10日）在日内瓦联合国人权委员会发言称："我们对中国人权状况的进一步恶化感到担忧，尤其是逮捕和关押人权活动人士、公民社会领袖和律师的做法。" </p>
-<p>
-哈珀是代表美国、澳大利亚、英国、丹麦、芬兰、德国、冰岛、爱尔兰、日本、挪威、荷兰和瑞典共11个国家发表讲话的。他说，在很多情况下，被捕者没有被允许获得法律援助，也不准家人探望。这种做法违背中国本国的法律和国际准则。 </p>
-<p>
-上个月，联合国人权专员赛义德·侯赛因（Zeid Ra'ad Al Hussein）曾对中国去年7月以来有约250名律师和维权人被逮捕或羁押表达了担忧，并呼吁中国"立即和无条件地释放"上述人士。哈珀在日内瓦再次呼吁中国释放所有这些因和平行使其言论自由权利的人权人士及合法从事自己职业的律师。</p>
-<p>
-<strong>失踪和认罪</strong></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19109952/18924347" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18924347_404,00.jpg" alt="Schweiz UN-Menschenrechtsrat Said Raad al-Hussein" title="联合国人权专员赛义德·侯赛因（Zeid Ra'ad Al Hussein）"></a>
-<p>联合国人权专员赛义德·侯赛因（Zeid Ra'ad Al Hussein）</p>
-</div>
-<p></p>
-<p>
-哈珀还对一些"中国和外籍公民无法解释地失踪以及显然是被迫返回住地"的事件表示担忧。"此类跨越国界的行动是不能接受的，它不符合国际社会的期待，是挑战国际法的做法。" </p>
-<p>
-这里所指的是香港铜锣湾书店5名书商自去年10月以来先后失踪的事件。中国方面后来证实5人均在大陆接受司法调查或协助调查。今年二三月间，其中两人上周分别返回香港，要求当地警方销案，但数小时后又再次前往大陆。 </p>
-<p>
-哈珀还表示，公民在没有任何司法程序的情况下在官方媒体上公开"认罪"现象的增多表示不安。这"违背中国法律规定的保障公平诉讼的原则，以及国际人权公约中有关自由和权利的约定。 </p>
-<p>
-<b>列数美国人权劣迹</b></p>
-<p>
-中国驻日内瓦联合国机构副代表傅聪对此进行了严辞反驳。他称美国的态度是虚伪的。他指出，美国在关塔那摩的监狱践踏人权，此外美国枪支暴力泛滥，种族主义根深蒂固。此外"美国在境外进行大规模窃听行动，使用无人机伤害其他国家的无辜平民。美国军队在他国犯下强奸和屠杀当地人民的罪行。美国还采取海外绑架行动，并设立黑监狱。"</p>
-<p>
-傅聪还批评了参与此次联合声明的日本，指责日本拒绝为二战期间强征10万名慰安妇的行为承担责任。他同时要求联合国人权事务高级专员赛义德·侯赛因"不要发表没有事实依据的主观评论"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IBMq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲拟彻底堵死难民逃亡路线</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)正在布鲁塞尔参加内政部长会议的意大利内政部长阿尔法诺(Angelino Alfano)周四宣布，他有意与阿尔巴尼亚进行磋商，从而堵死一切可能的非法移民通道。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19109940/19107207" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19107207_404,00.png" alt="Infografik geschlossene Balkanroute Englisch" title="从阿尔巴尼亚可以渡海前往意大利。图中的蓝线即为“巴尔干路线”"></a>
-<p>从阿尔巴尼亚可以渡海前往意大利。图中的蓝线即为“巴尔干路线”</p>
-</div> <p>
-阿尔巴尼亚与希腊的西北部接壤，因此也被认为是
-<a href="http://dw.com/zh/%E5%B7%B4%E5%B0%94%E5%B9%B2%E8%B7%AF%E7%BA%BF%E5%87%A0%E8%BF%91%E5%85%B3%E9%97%AD/a-19103250">巴尔干通道被切断</a>后，难民们可能会采用的另一通道。从阿尔巴尼亚可以坐船渡过亚德里亚海抵达意大利，也可以向北进入接壤的黑山或者科索沃。</p>
-<p>
-而德国内政部长德迈齐埃(Thomas de Maizière)则指出，难民还有可能像早些年一样，从利比亚渡过地中海前往意大利。德迈齐埃表示，正是出于这种担心，欧盟各国已经开始同意大利展开相关磋商，以防止事态发展到巴尔干路线的严重地步。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19109940/19106773" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19106773_401,00.png" alt="Infografik Flüchtlinge Mittelmeer 2016 Englisch" title="难民前往欧洲的几条可能路线。"></a>
-<p>难民前往欧洲的几条可能路线。</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B3%E9%97%AD%E5%B7%B4%E5%B0%94%E5%B9%B2%E8%B7%AF%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E6%84%8F%E8%A7%81%E5%88%86%E6%AD%A7/a-19105829" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关闭巴尔干路线 欧洲意见分歧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国批评巴尔干路线上的多个国家关闭边界大门，使大量难民不得其门而入。奥地利则反驳称，德国的做法是给难民错误希望。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E5%B0%94%E5%B9%B2%E8%B7%AF%E7%BA%BF%E5%87%A0%E8%BF%91%E5%85%B3%E9%97%AD/a-19103250" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴尔干路线几近关闭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>从土耳其到西欧、北欧的所谓巴尔干路线几乎已经完全关闭。斯洛文尼亚不愿再让难民过境。其它邻国也想效仿。 (09.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8F%90%E5%87%BA%E8%A7%A3%E5%86%B3%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E6%96%B0%E5%BB%BA%E8%AE%AE%E4%BB%A5%E4%BA%BA%E6%8D%A2%E4%BA%BA/a-19100531" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其提出解决难民问题新建议：以人换人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在布鲁塞尔的欧盟峰会期间，土耳其出人意料地提出欧盟可以将难民从希腊遣送回土耳其，但其中的叙利亚难民应通过合法途径前往欧盟。此外土耳其还要欧盟提供更多资金。 (07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%9C%A8%E6%95%B2%E8%AF%88%E6%AC%A7%E7%9B%9F%E5%90%97/a-19107052" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其在“敲诈”欧盟吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于在难民问题上从土耳其那里寻求帮助，欧盟内部存在很多的疑虑。但至少有两个人是坚决支持的：默克尔和齐普拉斯。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-卢森堡外长阿塞尔伯恩(Jean Asselborn)则要求尽快为滞留在希腊的难民提供援助。他说，希腊马其顿边境的画面令人感到震惊，亟需采取措施予以改变。</p>
-<p>
-德迈齐埃也表示，希腊当局已经为难民提供了更好的住处，"让他们前往比现在更好的住处，这不算对难民提出过分的要求。"德国内政部长同时也指出，就难民与本国人口比例而言，希腊的难民数量依旧没有德国高。</p>
-<p>
-他还透露，目前，难民涌入德国的速度不及去年秋天的1/10，"周一峰会的成果为此作出了巨大贡献。"奥地利内政部长米克尔-莱特纳（Johanna Mikl-Leitner）也对局势的最新进展表示欢迎。她说："最坦诚的做法是，我们告诉难民：'巴尔干路线已经关闭了。'这样也就不会燃起难民们无谓的希望。"</p>
-<p>
-<b>土耳其建议遭痛批</b></p>
-<p>
-在周四的欧盟内政部长会议上，与会者还讨论了
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8F%90%E5%87%BA%E8%A7%A3%E5%86%B3%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E6%96%B0%E5%BB%BA%E8%AE%AE%E4%BB%A5%E4%BA%BA%E6%8D%A2%E4%BA%BA/a-19100531">土耳其方面提出的建议</a>。本周早些时候，土耳其在与欧盟的难民会议上提出，所有新抵达希腊的难民都将由土耳其收回；而欧盟每遣返一名叙利亚难民，就必须相应地从土耳其的难民营里再接收一名叙利亚难民。</p>
-<p>
-土耳其的这一提议引起了多名欧洲内政部长的质疑。负责该国移民事务的卢森堡外长阿塞尔伯恩说，他担心那些从阿勒坡等战乱地区逃出的难民也会遭到遣返。阿塞尔伯恩认为，有必要从司法、政治以及人道的角度去仔细思考土耳其的提议。</p>
-<p>
-土耳其还要求欧盟从6月起给予该国公民以免签证待遇，并要求在五个新的领域展开加入欧盟的谈判。奥地利内政部长米克尔-莱特纳说，安卡拉当局最近强行接管了持批判政府立场的报社，在这种情况下给予土耳其免签证待遇的做法"非常值得商榷"。她认为，此事事关"我们是否要抛弃我们的价值观"。</p>
-<p>
-比利时内政部长让邦(Jan Jambon)则建议，应当在土耳其入盟谈判中，加入媒体自由的内容。</p>
-<p>
-德国内政部长德迈齐埃却认为，单纯的批评并不能取得进展，现在需要的是具体的成果。他希望在下星期的欧盟峰会之前，各方对土耳其提议的批评能够得到妥善解决。德迈齐埃还表示，如果土耳其的提议能够落实，他希望能够实现某种"小规模的合法移民"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19109940/19109835" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19109835_404,00.jpg" alt="Jean Asselborn Thomas de Maiziere EU Innenminister Treffen Brüssel " title="在欧盟内政部长会议上，阿塞尔伯恩正在与德迈奇埃交谈。"></a>
-<p>在欧盟内政部长会议上，阿塞尔伯恩正在与德迈奇埃交谈。</p>
-</div> <p>
-
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%9C%A8%E6%95%B2%E8%AF%88%E6%AC%A7%E7%9B%9F%E5%90%97/a-19107052">欧盟与土耳其开展合作</a>的一个主要目标，就是以釜底抽薪的方式打击蛇头贸易。就在周三晚间，又有5名难民在从土耳其偷渡前往希腊莱斯沃斯岛时遇难。土耳其媒体报道，遇难者中有一名婴儿；另有9名难民获救。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
