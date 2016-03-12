@@ -62,7 +62,7 @@
 </h2>
 <p>2016年的美国选举已经充斥着各种粗俗刻薄的言行，但最让美国父母头痛的，还要数特朗普。当他公然谈论自己性器官的时候，一些家长不得不让小孩从电视机前走开。                Bryan Anselm for The New York Times                米肖夫妇和两个儿子住在新泽西州梅普尔伍德。托马斯（左）8岁，马库斯13岁。米肖说托马斯告诉他，他担心如果唐纳德·特朗普当选总统，就会“把种族主义带回来”。                                    Andrew Renneisen for The New York Times     ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160311/c11prexy/" target="nyt-mirror">加拿大总理“破冰”访美，与奥巴马谈减排合作</a>
 </h2>
