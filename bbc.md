@@ -21,7 +21,7 @@
 </h2>
 <p>针对中国三沙市长有关永兴岛机场年内有望通航的谈话，美国国务院发言人形容开通这样的航线不符合保持克制不加剧纠纷的地区承诺。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_fukushima_weike" target="bbc-mirror">东日本地震五周年：居民自力更生的重建</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>谷歌人工智能系统AlphaGo周六（3月12日）在韩国首都首尔第三次击败世界围棋冠军李世石。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
 </h2>
