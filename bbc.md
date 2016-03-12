@@ -33,7 +33,7 @@
 </h2>
 <p>中国致函各国外交官呼吁抵制日内瓦的一个人权研讨会，但是达赖喇嘛仍然在会议上露面。北京说已向有关方面提出严正交涉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_eu_cuba_realtions" target="bbc-mirror">欧盟和古巴签署关系正常化协议</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统大选共和党候选人参选者马可·鲁比奥在迈阿密举行的电视辩论会上猛攻对手特朗普有关伊斯兰仇视美国的言论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160311_boris_johnson_brexit_winwin" target="bbc-mirror">伦敦市长约翰逊：退出欧盟“是双赢”</a>
 </h2>
