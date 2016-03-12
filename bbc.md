@@ -21,7 +21,7 @@
 </h2>
 <p>针对中国三沙市长有关永兴岛机场年内有望通航的谈话，美国国务院发言人形容开通这样的航线不符合保持克制不加剧纠纷的地区承诺。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_fukushima_weike" target="bbc-mirror">东日本地震五周年：居民自力更生的重建</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在反对者和支持者发生暴力冲突后，美国共和党总统候选人特朗普基于安全理由宣布取消在原定在芝加哥举行的公众集会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_shugden_tibet_dalai_lama" target="bbc-mirror">抗议达赖喇嘛的佛教组织“雄登”解散</a>
 </h2>
