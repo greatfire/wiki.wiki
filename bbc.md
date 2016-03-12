@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
+</h2>
+<p>在反对者和支持者发生暴力冲突后，美国共和党总统候选人特朗普基于安全理由宣布取消在原定在芝加哥举行的公众集会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_shugden_tibet_dalai_lama" target="bbc-mirror">抗议达赖喇嘛的佛教组织“雄登”解散</a>
 </h2>
 <p>根据全球各地抗议骚扰达赖喇嘛的佛教组织网站声明说，将取消了他们的抗议活动并且宣布解散。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>香港立法会突然表决高铁额外196亿元的拨款，泛民议员尝试以“拉布”方式拖延表决但不果。最后表决在一片争议声中通过。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160311_good_cholesterol_not_always_good" target="bbc-mirror">研究发现：“好”胆固醇不总是都好</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tsunami_5th_anniversary" target="bbc-mirror">东日本大地震五周年：步入“复兴·创新”里程</a>
 </h2>
 <p>震惊日本内外的2011年东日本大地震周五（3月11日）五周年，日本内阁当天上午决定了未来5年7万亿日元（约442亿美元）的“复兴·创新”基本方针。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_tusnami_fukushima_5th_anniversary" target="bbc-mirror">东日本地震五周年：内心创伤难以愈合</a>
-</h2>
-<p>日本的福岛市周五下午二时四十六分响起了警报声，标志着东日本地震海啸灾害过去了五年，不过看来灾区居民的创伤还是没有完全愈合。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
