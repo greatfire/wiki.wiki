@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ICGg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：三家中国公司竞购德国WMF</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《法兰克福汇报》12日报道称，德国厨具品牌WMF（福腾宝）可能要被中国买家收购，有消息称，目前WMF的最大股东美国私募股权公司KKR正在和中国商家进行洽谈。</p>
+<p>
+《德国商报》11日援引知情人士报道称，目前中国海尔收购WMF的胜算最大。对WMF的报价截止到3月21日。</p>
+<p>
+《法兰克福汇报》旗下的电子杂志"Finance"上个月初就透露，两家来自中国的大型集团接手WMF的希望最大。文章指出，海尔和美的都有兴趣收购WMF。据悉，投资公司KKR对整体出售WMF感兴趣。</p>
+<p>
+这份电子杂志透露，该公司目前价值15亿欧元，中国投资公司复星也参与了收购WMF的竞争。复星已在德国休闲服品牌Tom Tailor持股超过23%，并计划增持至30%。</p>
+<p>
+<b>中国新兴中产阶级很给力</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19113402/18981811" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18981811_404,00.jpg" alt="Unternehmen Haier" title="据称，海尔是竞购企业之一"></a>
+<p>据称，海尔是竞购企业之一</p>
+</div>
+<p>"Finance"称，中国投资者对WMF颇感兴趣。这一1853年创立于德国南部盖斯林根（Geislingen an der Steige）的品牌在中国受到不少新兴中产阶级的追捧。去年，《焦点报》援引WMF的数据报道，WMF从中国市场的良好发展势头中获益。2014年，在厨具、桌具和电子小电器领域，WMF在中国的销售额增加40%。</p>
+<p>
+"中国是WMF最重要的目标市场之一"，WMF执行委员会主席菲德（Peter Feld）2014年在接受《华尔街日报》德文版采访时说："我们将更加重视中国市场，以此拓展我们此前所没有挖掘到的潜力。""新兴的中国中产阶级保证了巨大的潜力。"他同时承认，相比竞争者，WMF迈出这一步的时间已相对较晚。</p>
+<p>
+关于WMF将易主的消息早已传出。去年年底，KKR一名发言人就拒绝对类似传言表态。WMF发言人胡默尔（Kai Hummel）2月又对德国《盖斯林根报》（Geislinger Zeitung）的置评请求表示："我们作为企业一般都不会对这样的市场猜测发表评论，主要是因为就这种事宜，我们不能代替股东发言。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ICEs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：搞个人崇拜其实是出于恐惧</a>
 </h2>
 <p>
@@ -1052,84 +1086,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IBYb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两会热点何处寻 花边新闻无踪影</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）全国人大、政协会议日程已经进行过半，代表们的提案自然是涉及国计民生的方方面面，从提振经济创新，稳定金融市场，到环保治霾，再到国企改革，保证就业等，不一而足。然而仅仅关注中国官方媒体的报道，却很难找到真正的"焦点"，尤其是争议点。</p>
-<p>
-以新华网的"两会专题"页面为例，占据最显要位置的永远是习近平、李克强参加了某代表团审议，提出了哪些重要指导精神等。专题中登载的文章标题，也多使用振奋人心的词汇，负面新闻几乎不见踪影。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BF%BB%E4%B8%8D%E8%BF%87%E9%95%BF%E5%9F%8E-%E4%B8%A4%E4%BC%9A%E6%9C%9F%E9%97%B4vpn%E5%A4%B1%E7%81%B5/a-19104009" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">翻不过“长城” 两会期间VPN失灵</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两会举行期间，多家VPN的传送服务被封，一些网民抱怨自3月初起便无法顺利通过VPN翻墙。 (09.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%BF%E5%8D%8F%E5%A7%94%E5%91%98%E8%A1%A8%E8%A7%82%E7%82%B9-%E8%B4%A2%E6%96%B0%E9%81%AD%E9%81%87%E4%B8%89%E8%BF%9E%E5%88%A0/a-19102819" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政协委员表观点 财新遭遇“三连删”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政协委员蒋洪近日接受“财新网”采访时强调要保障公民表达权利，相关报道随即被删。之后该媒体围绕删除一事发表的两篇中英文报道也遭遇相同厄运。连连被删的财新网报道引起外界关注。 (08.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BC%A9%E7%9F%AD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%AD%A6%E5%88%B6%E8%83%BD%E8%BF%98%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E4%B9%8B%E9%AD%82/a-19104043" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缩短中小学学制能还中国教育之魂？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中小学教育应改成10年？取消小升初和中考？近日，诺贝尔文学奖得主、全国政协委员莫言在两会上的一项建议引起各媒体广泛关注，网民也对此议论纷纷。 (09.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%A4%E4%BC%9A%E6%9C%9F%E9%97%B4%E6%89%93%E8%99%8E%E6%9C%89%E6%88%8F%E7%9C%8B/a-19098852" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两会期间“打虎”有戏看</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>原辽宁省委书记王珉在参加全国人大会议期间被纪委带走调查，中纪委官方报纸周一发文强调“纪严于法”，舆论猜测中共在利用两会期间“打虎”增加震慑力。 (07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>日前多家海外媒体报道了中宣部出台两会期间媒体报道的21条"重要通知"。这份由"中国数字时代"（China Digital Times）网站曝光的文件指示中，包括个别需要强调报道的内容，比如习近平参加会议的反响，以及稳增长栏要"做好典型报道"；但其它大多数是禁止报道的话题，其中包括医患纠纷、两会安保、公民权利和政治权利公约、国防预算、殡葬改革、涉宗教敏感问题、不愿意学雷锋问题等等。</p>
-<p>
-除此之外，还有一些话题不是不能报，但是必须要避免负面角度的报道，或者必须采用新华社通稿。比如涉台、涉朝问题，楼市、股市、号贩子问题，还有涉及腐败问题等。与往年不少媒体以及社交网络关注哪些代表委员穿戴了什么名牌、谁又是什么国籍的话题相比，今年这类讨论少之又少。从上述曝光文件中就可以找到原因：这份"21条"通知禁止各媒体报道委员个人财富问题、国籍问题，甚至连一些新闻发布会上的"花边新闻"，比如美女翻译之类，都不能报道。</p>
-<p>
-这份"禁令清单"中提到的还有一个话题，就是不久前在社交网络上引起热议的"西藏代表佩戴习近平胸章"事件。这份通知上写道，关于这一话题的报道也须依据新华社报道。上周，在全国人大会议会议开幕的当天，香港记者注意到西藏代表团各代表和工作人员胸前都别有两枚像章。一枚是印有毛泽东、邓小平、江泽民、胡锦涛、习近平五人像章，另一枚是习主席个人的像章。从照片来看，胸章均为一元硬币大小，并排别在红色代表证的上方。据悉只有西藏代表团的成员佩戴。</p>
-<p>
-<b>西藏代表是怎么想的？</b></p>
-<p>
-新加坡联合早报网报道称，西藏不少党员干部家里都挂有中共领导人画像，但是戴像章还是很少见。时评人陈杰人在接受该报采访时指出，西藏人大代表团之所以同时戴着两个像章，可能是一种试探性，本意是戴习近平的像章，但担心引来过度关注或质疑，因此就戴了两个，来冲淡个人崇拜的色彩。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19110669/19110748" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19110748_401,00.jpg" alt="China National People's Kongress in Peking" title="全国人大西藏代表团会场"></a>
-<p>全国人大西藏代表团会场</p>
-</div> <p>
-官方媒体"人民网"的相关报道则称，这是"西藏人民表达感激的方式"，而且是自发的。但独立时评人陈杰人则认为，西藏代表的这种做法如果没有被制止，可能其他代表团在明年、甚至在本次"两会"就会跟进。也许中宣部就是担心过渡渲染这一行为，会引发关于个人崇拜的争议，所以才下令要求各媒体统一口径。</p>
-<p>
-香港"中国媒体研究计划"学者班志远（David Bandurski）对"纽约时报中文网"表示，他认为这份清单似乎是真实的，因为这与他之前看到过的中共下发的宣传指令很相像。但他也指出，有一个特点看起来不同， "这些指示不停地用'不要'这个词，简直就像'十诫'"。</p>
-<p>
-"中国数字时代"创办人萧强也对"美国之音"表示，这份中宣部通知比往年两会期间对媒体报道的指令"规定更多、覆盖面更广、指令也更粗暴"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
