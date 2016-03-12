@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_iran_israel_missile_punish" target="bbc-mirror">以色列呼吁国际社会惩罚伊朗试射导弹</a>
+</h2>
+<p>以色列总理内坦尼亚胡周六呼吁国际大国针对伊朗采取惩罚措施，因为上周伊朗试射了弹道导弹。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_nkorea_submarine" target="bbc-mirror">美韩军演期间 朝鲜潜艇“失踪”</a>
 </h2>
 <p>据美国媒体报道，朝鲜一艘潜艇失踪，推测可能已经沉没。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_india_china_border" target="bbc-mirror">印媒：中印军队在西段争议边界一度对峙</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160311_good_cholesterol_not_always_good" target="bbc-mirror">研究发现：“好”胆固醇不总是都好</a>
 </h2>
 <p>太多的好胆固醇并非总是好事。一项研究发现，一些人的“好”胆固醇水平高，可能患心脏病的风险更高。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_us_election_trump" target="bbc-mirror">特朗普指穆斯林仇视美国遭对手猛批</a>
-</h2>
-<p>美国总统大选共和党候选人参选者马可·鲁比奥在迈阿密举行的电视辩论会上猛攻对手特朗普有关伊斯兰仇视美国的言论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
