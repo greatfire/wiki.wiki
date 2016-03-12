@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统大选共和党候选人参选者马可·鲁比奥在迈阿密举行的电视辩论会上猛攻对手特朗普有关伊斯兰仇视美国的言论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160311_boris_johnson_brexit_winwin" target="bbc-mirror">伦敦市长约翰逊：退出欧盟“是双赢”</a>
 </h2>
