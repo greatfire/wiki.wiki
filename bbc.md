@@ -39,7 +39,7 @@
 </h2>
 <p>2016美国总统大选民主党候选人参选者希拉里·克林顿因赞扬几天前过世的前第一夫人南希·里根与抗击艾滋病所做的努力而道歉。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china-woody_island" target="bbc-mirror">美国要求中国不在南海争议地区开通航线</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>谷歌人工智能系统AlphaGo周六（3月12日）在韩国首都首尔第三次击败世界围棋冠军李世石。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
 </h2>
