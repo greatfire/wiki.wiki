@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china-woody_island" target="bbc-mirror">美国要求中国不在南海争议地区开通航线</a>
+</h2>
+<p>针对中国三沙市长有关永兴岛机场年内有望通航的谈话，美国国务院发言人形容开通这样的航线不符合保持克制不加剧纠纷的地区承诺。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_fukushima_weike" target="bbc-mirror">东日本地震五周年：居民自力更生的重建</a>
+</h2>
+<p>福岛、宫城、岩手等日本东北地区的县份，在五年前的地震海啸还有核电灾难之后，经济受到重创，尤其是核电灾难更是成为经济复兴的最大障碍。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_edf_nuclear_uk_china" target="bbc-mirror">法电主席称欣克利角核电站将按计划开工</a>
 </h2>
 <p>法国电力公司EDF主席兼首席执行官莱维写信给公司员工时还强调，中国广核集团将投资80亿欧元，拥有项目33.5%的份额。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_video_china_economy_explainer" target="bbc-mirror">视频：中国经济增长进入瓶颈期了吗？</a>
 </h2>
 <p>中国总理李克强调低中国经济增长率目标。二月份，中国出口大幅下滑，中国经济前景如何？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_yang_jisheng_speech" target="bbc-mirror">中国作家杨继绳：“良知与正义份量很重”</a>
-</h2>
-<p>获得美国哈佛大学尼曼学会授予的“莱昂斯新闻良知与正义奖”的中国作家杨继绳未被允许赴美领奖，他的演讲词呼唤记者的正义与良知。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_press_review" target="bbc-mirror">英媒：“进一步肃清周永康余毒”·去产能“下有对策”</a>
-</h2>
-<p>《金融时报》周五（3月11日）刊登记者露茜·霍恩比发自北京的报道，中国去产能计划面临来自地方政府的阻力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
