@@ -39,7 +39,7 @@
 </h2>
 <p>德国媒体报导，近日泄漏的“伊斯兰国”文件中包括了去年11月巴黎暴力袭击中三名凶徒的名字。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
 </h2>
@@ -68,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_eu_cuba_realtions" target="bbc-mirror">欧盟和古巴签署关系正常化协议</a>
 </h2>
 <p>欧盟和古巴签署关系正常化协议，其中包括敏感的人权议题，这是在美国总统奥巴马抵古巴展开历史性访问前的一项突破。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_world_outlook_burma_aung_san_suu_kyi" target="bbc-mirror">国际纵横：昂山素季——掌实权但不能任总统</a>
+</h2>
+<p>数月来昂山素季成为缅甸下届总统的可能性一直在减少。那些希望缅甸政治出现曼德拉式结局的人将会失望。但是对于昂山素季的支持者来说，他们并没有损失多少。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_obama_cameron" target="bbc-mirror">分析：奥巴马批卡梅伦 英美“特殊关系”变味？</a>
 </h2>
 <p>在美国总统奥巴马做出批评英国首相卡梅伦的言论之后，白宫方面表示，卡梅伦一直都是“非常亲近的合作伙伴”。BBC记者分析说，这段微妙关系似乎还与中国有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_apple_hits_back_doj" target="bbc-mirror">苹果公司称美国司法部“毫无根据”地“抹黑”</a>
-</h2>
-<p>苹果公司与美国政府之间就解锁苹果手机一事继续争吵。苹果指责美国司法部试图以“毫无根据”的说法来“抹黑”他们。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
