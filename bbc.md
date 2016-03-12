@@ -21,7 +21,7 @@
 </h2>
 <p>法国电力公司EDF主席兼首席执行官莱维写信给公司员工时还强调，中国广核集团将投资80亿欧元，拥有项目33.5%的份额。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在反对者和支持者发生暴力冲突后，美国共和党总统候选人特朗普基于安全理由宣布取消在原定在芝加哥举行的公众集会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_shugden_tibet_dalai_lama" target="bbc-mirror">抗议达赖喇嘛的佛教组织“雄登”解散</a>
 </h2>
