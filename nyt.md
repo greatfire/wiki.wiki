@@ -110,7 +110,7 @@
 </h2>
 <p>一名粉丝跟踪女主持人安德鲁斯，并通过酒店房间的窥视孔拍摄她的裸体视频。安德鲁斯案是美国体育界女性主持人遭遇的缩影，她们一直面临类似的骚扰和威胁，生活在不安中。                Pool photo by Mark Humphrey                体育节目主持人埃林·安德鲁斯上个月在法庭上作证。周一，针对她起诉纳什维尔一家酒店和一名跟踪者的案件，法院判决被告赔偿她5500万美元。这名跟踪者2008年在上述酒店偷拍了她的裸体视频。                                    Paul Sancya/Associated Press      ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160310/t10miller/" target="nyt-mirror">《推销员之死》作者的布鲁克林</a>
 </h2>
