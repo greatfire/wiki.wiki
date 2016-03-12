@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
+</h2>
+<p>中国人民银行行长周小川在周六（3月12日）一场记者会上表示，中国将可以达到6.5%－7%的经济增长预期目标，经济改革也将鼓励消费需求。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_hongkong_moodys_outlook" target="bbc-mirror">穆迪将香港展望评级调整至“负面”</a>
 </h2>
 <p>国际信贷评级机构穆迪周六（3月12日）将香港展望评级由“稳定”调整至“负面”，香港财政司司长曾俊华则指穆迪的评估“完全错误”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>德国媒体报导，近日泄漏的“伊斯兰国”文件中包括了去年11月巴黎暴力袭击中三名凶徒的名字。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_tw_health_insurance" target="bbc-mirror">黄安回台手术引发“滥用健保”争议</a>
 </h2>
 <p>赴大陆已久的台湾艺人黄安，因许多争议言论成为焦点人物。近日悄然回台湾做手术，再次引发争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160311_vid_japan_drone_wall" target="bbc-mirror">日本地震五周年 俯瞰新海啸防波堤</a>
-</h2>
-<p>五年前的东日本大地震让1.8万人死亡或失踪。五年后，一个新的海啸防波堤在陆前高田市的滨水区域建起，保护该地区的居民。BBC记者傅东飞用无人机向你展示这一防波堤的样貌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
