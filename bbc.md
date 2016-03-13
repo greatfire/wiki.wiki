@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_miner_protest" target="bbc-mirror">黑龙江煤矿工人讨薪 省长陆昊出面“灭火”</a>
+</h2>
+<p>正在北京参加中国全国“两会”的黑龙江省长陆昊周六（3月12日）召开紧急会议，承认该省最大国企龙煤集团目前仍拖欠职工工资，这与他一周前否认当地矿工上街讨薪的说法出现180度的转弯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_scottish_independence_relaunch" target="bbc-mirror">苏格兰首席部长斯特金：将重启独立倡议</a>
 </h2>
 <p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>消息人士称，美国私募基金巨头黑石将向中国安邦保险出售一家酒店房产信托，作价65亿美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_congress_supreme_court" target="bbc-mirror">中国两会：最高法院拟设国际海事司法中心</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_islamic_state_file_paris_attackers" target="bbc-mirror">巴黎袭击者出现在“伊斯兰国招募文件”中</a>
 </h2>
 <p>德国媒体报导，近日泄漏的“伊斯兰国”文件中包括了去年11月巴黎暴力袭击中三名凶徒的名字。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
-</h2>
-<p>在反对者和支持者发生暴力冲突后，美国共和党总统候选人特朗普基于安全理由宣布取消在原定在芝加哥举行的公众集会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
