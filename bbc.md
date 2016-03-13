@@ -39,7 +39,7 @@
 </h2>
 <p>尽管中日外交接触恢复，日本内阁府最新调查称，民间对中国感情继续恶化，引起日本内外纷纷关注和议论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_us_trump_rally_obama" target="bbc-mirror">美国大选：奥巴马警告参选人勿在竞选中激起愤怒</a>
 </h2>
