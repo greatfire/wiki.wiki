@@ -32,7 +32,7 @@
 </h2>
 <p>两会期间，黑龙江省省长陆昊称国有煤矿未出现欠薪现象，引发双鸭山千余矿工游行抗议。陆昊随后改口，称报告信息不准确，承认龙煤拖欠工资，职工生活困难。                Li Qiang for The New York Times                一位为中国黑龙江省龙煤集团工作的矿工。煤矿企业正经历着工人和产能均过剩的困境。                                    Vitaliy Ankov/Ria Novosti, via Agence France-Presse                    黑龙江省省长陆昊曾经承诺煤矿工人会按时...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160313/t13lynn/" target="nyt-mirror">怪异老太成新一季时尚缪斯</a>
 </h2>
