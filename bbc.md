@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_scottish_independence_relaunch" target="bbc-mirror">苏格兰首席部长斯特金：将重启独立倡议</a>
+</h2>
+<p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_japan_china_impression" target="bbc-mirror">观察：中日恢复政治交流无助日本民间改善对华感情</a>
+</h2>
+<p>尽管中日外交接触恢复，日本内阁府最新调查称，民间对中国感情继续恶化，引起日本内外纷纷关注和议论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_us_trump_rally_obama" target="bbc-mirror">美国大选：奥巴马警告参选人勿在竞选中激起愤怒</a>
 </h2>
 <p>美国总统奥巴马在特朗普竞选活动因冲突而取消的隔天，警告角逐总统大位的参选人勿挑起紧张对立。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国阿拉斯加州的主办单位称，一人驾驶雪上摩托蓄意撞向狗拉雪橇车队群，造成一只狗死亡，数只狗受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_taiwan_ma_latam_visits" target="bbc-mirror">台湾总统马英九启程赴中美洲邦交国访问</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_us_election_trump_chicago" target="bbc-mirror">美国大选：暴力冲突致特朗普芝加哥集会取消</a>
 </h2>
 <p>在反对者和支持者发生暴力冲突后，美国共和党总统候选人特朗普基于安全理由宣布取消在原定在芝加哥举行的公众集会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_shugden_tibet_dalai_lama" target="bbc-mirror">抗议达赖喇嘛的佛教组织“雄登”解散</a>
-</h2>
-<p>根据全球各地抗议骚扰达赖喇嘛的佛教组织网站声明说，将取消了他们的抗议活动并且宣布解散。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_australia_submarine" target="bbc-mirror">日本将派潜艇参加澳洲军演争取军备合同</a>
-</h2>
-<p>日本将派出最先进的攻击潜艇参加下个月的日澳联合军事演习，观察家认为日本想利用军演机会争取澳大利亚巨额潜艇合同。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
