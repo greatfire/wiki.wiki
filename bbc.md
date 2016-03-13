@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160313_us_anbang_blackstone_deal" target="bbc-mirror">“黑石向中国安邦出售豪华酒店信托”</a>
+</h2>
+<p>消息人士称，美国私募基金巨头黑石将向中国安邦保险出售一家酒店房产信托，作价65亿美元。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_congress_supreme_court" target="bbc-mirror">中国两会：最高法院拟设国际海事司法中心</a>
 </h2>
 <p>中国最高法院院长周强在全国人大会议作报告时称，各级法院将配合国家战略，将中国建成“海洋强国”。</p>
@@ -130,12 +136,6 @@
 <p>欧盟和古巴签署关系正常化协议，其中包括敏感的人权议题，这是在美国总统奥巴马抵古巴展开历史性访问前的一项突破。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_world_outlook_burma_aung_san_suu_kyi" target="bbc-mirror">国际纵横：昂山素季——掌实权但不能任总统</a>
-</h2>
-<p>数月来昂山素季成为缅甸下届总统的可能性一直在减少。那些希望缅甸政治出现曼德拉式结局的人将会失望。但是对于昂山素季的支持者来说，他们并没有损失多少。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
