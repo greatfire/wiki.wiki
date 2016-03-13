@@ -33,7 +33,7 @@
 </h2>
 <p>本次黑龙江省省长陆昊就国企煤矿工人欠薪问题言论的大转变，算是中国两会报道中出现的意外内容。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_miner_protest" target="bbc-mirror">黑龙江煤矿工人讨薪 省长陆昊出面“灭火”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马在特朗普竞选活动因冲突而取消的隔天，警告角逐总统大位的参选人勿挑起紧张对立。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_snowmobile_hits_dog_alaska" target="bbc-mirror">阿拉斯加狗拉雪橇比赛发生雪上摩托撞狗事件</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>即将卸任的台湾总统马英九率团赴中美洲邦交国进行名为“久安”的七天访问，并将过境美国西部。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160313_us_anbang_blackstone_deal" target="bbc-mirror">“黑石向中国安邦出售豪华酒店信托”</a>
 </h2>
