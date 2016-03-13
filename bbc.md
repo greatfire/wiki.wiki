@@ -45,7 +45,7 @@
 </h2>
 <p>本次黑龙江省省长陆昊就国企煤矿工人欠薪问题言论的大转变，算是中国两会报道中出现的意外内容。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_miner_protest" target="bbc-mirror">黑龙江煤矿工人讨薪 省长陆昊出面“灭火”</a>
 </h2>
