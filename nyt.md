@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160313/tc13alphago/" target="nyt-mirror">围棋人机大战：AlphaGo首负</a>
+</h2>
+<p>连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。                Ahn Young-Joon/Associated Press                屏幕上呈现着韩国围棋大师李世石和谷歌人工智能程序AlphaGo对弈的场景。                连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。相关文章:人工智能再显身手，谷歌AlphaGo战胜李世石人类又输给了AI，这次是围棋（英文）纽约时报中文网 国际...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160313/cc13xp-oldest/" target="nyt-mirror">112岁纳粹集中营幸存者破长寿纪录（英文）</a>
 </h2>
 <p>112岁零178天的克里斯托尔打破吉尼斯纪录，成为世界上最长寿的男人。经历了两次世界大战的他也是目前最长寿的纳粹大屠杀幸存者。（中文网欢迎读者试译本文。）                Dvir Rosen/Guinness World Records, via Associated Press                克里斯托尔（中）与世界吉尼斯纪录认证官马可·弗里加蒂（右）在位于以色列的家中。                摘要：周五，吉尼斯世界纪录宣布，112岁零178天的伊斯雷尔·克里斯托尔(Israel Kristal)被认证为世界上最长寿的男人。1903年出生在波兰的克里斯托...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160310/t10rest/" target="nyt-mirror">贵且值：纽约一家高端精致中餐厅</a>
 </h2>
 <p>纽约中餐厅数目众多，但其中不少仅供填腹却不够出彩。La Chine比纽约大多数中餐馆贵得多，但其选用上乘食材搭配创意手法而成的精致，使它尽管贵价却依然值得。                Brent Herrig for The New York Times                                                    Brent Herrig for The New York Times                    在亚洲各地的酒店设立餐厅之前曾从师于备受赞誉的大厨梁子庚。                                   ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160310/c10iran/" target="nyt-mirror">伊朗试射两枚导弹，意在震慑敌对国家</a>
-</h2>
-<p>伊朗连续两天进行导弹试射，射程超过850英里。军方似乎有意激怒西方政府并威慑沙特等国。美国官员表示将向安理会提及该议题，国会共和党人则表示将对伊朗提出新制裁。伊朗德黑兰——周三，伊朗伊斯兰革命卫队连续第二天进行导弹试射，射出两枚导弹，击中了超过850英里（约合1370公里）之外的目标。半官方通讯社Tasnim报道称，导弹是从位于伊朗北部环绕里海的厄尔布尔士山脉东部射出的。尽管伊朗一系列导弹试射的举动，惹恼了去年夏天核协议的保守派批评者，但并不清楚最新的举动是不是违反了任何禁令。在与美国和其他世界大国签署协议之前，伊朗受到联合国安理会1929号决议的约束，不得研发任何可以携带核弹头的弹道导弹。在...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
