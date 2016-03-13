@@ -33,7 +33,7 @@
 </h2>
 <p>印度报纸报道说，解放军部队越境以后撤退。消息人士说本周中国军队进入班公湖附近的印度领土约6公里，一度导致对峙。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_turkey_migrants_beating" target="bbc-mirror">橡皮艇移民遭土耳其“棍棒伺候”</a>
 </h2>
