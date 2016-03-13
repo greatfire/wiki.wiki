@@ -33,7 +33,7 @@
 </h2>
 <p>即将卸任的台湾总统马英九率团赴中美洲邦交国进行名为“久安”的七天访问，并将过境美国西部。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160313_us_anbang_blackstone_deal" target="bbc-mirror">“黑石向中国安邦出售豪华酒店信托”</a>
 </h2>
