@@ -63,7 +63,7 @@
 </h2>
 <p>以色列总理内坦尼亚胡周六呼吁国际大国针对伊朗采取惩罚措施，因为上周伊朗试射了弹道导弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_nkorea_submarine" target="bbc-mirror">美韩军演期间 朝鲜潜艇“失踪”</a>
 </h2>
