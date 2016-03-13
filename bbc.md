@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_ninjas" target="bbc-mirror">日本招募“忍者”观光大使 宣传传统文化</a>
+</h2>
+<p>日本爱知县表示，理想的应聘者应该既是神秘的忍者，又享受在镁光灯中。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_germanwing_crash" target="bbc-mirror">德国之翼坠机调查：飞行员病情“应该透露”</a>
+</h2>
+<p>2015年3月德国之翼坠机事故调查人员呼吁，涉及公众安全时，医生应该透露飞行员的健康问题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_china_miners_protest" target="bbc-mirror">观察：黑龙江国企煤矿欠薪省长为何不知情？</a>
 </h2>
 <p>本次黑龙江省省长陆昊就国企煤矿工人欠薪问题言论的大转变，算是中国两会报道中出现的意外内容。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_alphago_win" target="bbc-mirror">人工智能AlphaGo三局完胜围棋冠军李世石</a>
 </h2>
 <p>谷歌人工智能系统AlphaGo周六（3月12日）在韩国首都首尔第三次击败世界围棋冠军李世石。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china_economy_ccb_zhou" target="bbc-mirror">周小川：中国不需额外货币政策实现经济增长</a>
-</h2>
-<p>中国人民银行行长周小川在周六（3月12日）一场记者会上表示，中国将可以达到6.5%－7%的经济增长预期目标，经济改革也将鼓励消费需求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_hongkong_moodys_outlook" target="bbc-mirror">穆迪将香港展望评级调整至“负面”</a>
-</h2>
-<p>国际信贷评级机构穆迪周六（3月12日）将香港展望评级由“稳定”调整至“负面”，香港财政司司长曾俊华则指穆迪的评估“完全错误”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
