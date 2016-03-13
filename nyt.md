@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14china/" target="nyt-mirror">千余矿工游行抗议，黑龙江省长改口承认欠薪</a>
+</h2>
+<p>两会期间，黑龙江省省长陆昊称国有煤矿未出现欠薪现象，引发双鸭山千余矿工游行抗议。陆昊随后改口，称报告信息不准确，承认龙煤拖欠工资，职工生活困难。                Li Qiang for The New York Times                一位为中国黑龙江省龙煤集团工作的矿工。煤矿企业正经历着工人和产能均过剩的困境。                                    Vitaliy Ankov/Ria Novosti, via Agence France-Presse                    黑龙江省省长陆昊曾经承诺煤矿工人会按时...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160313/t13lynn/" target="nyt-mirror">怪异老太成新一季时尚缪斯</a>
 </h2>
 <p>时尚的灵感来源多种多样。这一季，顶着奇怪波波头、脸上画着奇怪腮红的时尚作者琳恩·耶格尔出人意料成为灵感缪斯。在刚结束的时尚月，她一次次看见自己的化身走在秀台上。                    Monica Schipper/Getty Images                    今年2月，琳恩·耶格尔在纽约Chromat的2016年秋装时装秀上。                                        Firstivew                    模特凯蒂·摩尔在纽约时装周期间为亚历山大·王的时装秀揭幕。                    ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160309/c09brooks/" target="nyt-mirror">把握机会，救救共和党吧</a>
 </h2>
 <p>特朗普意味着共和党丑陋的未来，克鲁兹代表不合时宜的过去。共和党人仍有第三条路：为卡森卢比奥们创造机会。时间已不多，但还有希望。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    现在就像是酒吧即将打烊的凌晨2点。共和党人已经喝下了一连串苦涩的烈性特朗普鸡尾酒。突然之间，特德·克鲁兹(Ted Cruz)变得看上去有些诱人了。至少他在一定程度上是可预测的，而且他不会在总统辩论中讨论自己的性器官！唉，共和党的朋友们，你们的标准真的这么快就降到这么低了吗？你们真的...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">有硅谷特色的阶级斗争发生在旧金山</a>
-</h2>
-<p>旧金山人对科技公司的不满情绪逐渐蔓延。硅谷公司大批进驻让城市交通日益拥挤，房价猛涨，当地人抱怨不断。有人认为，科技公司正将旧金山变成狭隘的“富人的天堂”。                Jason Henry for The New York Times                一些旧金山居民表示，日益飙升的房价使被迫搬迁成了一个大问题。                                    Jason Henry for The New York Times                    在旧金山－奥克兰海湾大桥入口处乞讨的乞丐。旧金山人口增加，加剧了通勤高峰期...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
