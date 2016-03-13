@@ -21,7 +21,7 @@
 </h2>
 <p>日本爱知县表示，理想的应聘者应该既是神秘的忍者，又享受在镁光灯中。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_germanwing_crash" target="bbc-mirror">德国之翼坠机调查：飞行员病情“应该透露”</a>
 </h2>
