@@ -21,7 +21,7 @@
 </h2>
 <p>在13日举行的比赛中，世界围棋冠军李世石在连输三盘之后首次击败谷歌人工智能系统AlphaGo。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_quake_five_years" target="bbc-mirror">东日本地震五周年：现场直击海啸留下的遗迹</a>
 </h2>
