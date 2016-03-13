@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_quake_five_years" target="bbc-mirror">东日本地震五周年：现场直击海啸留下的遗迹</a>
+</h2>
+<p>位于福岛县名取市的仙台机场是当地的重灾区，海啸淹没了机场，经过一个月的紧急抢修，才恢复了部分的国内航班。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_ninjas" target="bbc-mirror">日本招募“忍者”观光大使 宣传传统文化</a>
 </h2>
 <p>日本爱知县表示，理想的应聘者应该既是神秘的忍者，又享受在镁光灯中。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>2015年3月德国之翼坠机事故调查人员呼吁，涉及公众安全时，医生应该透露飞行员的健康问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_china_miners_protest" target="bbc-mirror">观察：黑龙江国企煤矿欠薪省长为何不知情？</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_japan_china_impression" target="bbc-mirror">观察：中日恢复政治交流无助日本民间改善对华感情</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_edf_nuclear_uk_china" target="bbc-mirror">法电主席称欣克利角核电站将按计划开工</a>
 </h2>
 <p>法国电力公司EDF主席兼首席执行官莱维写信给公司员工时还强调，中国广核集团将投资80亿欧元，拥有项目33.5%的份额。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_alphago_win" target="bbc-mirror">人工智能AlphaGo三局完胜围棋冠军李世石</a>
-</h2>
-<p>谷歌人工智能系统AlphaGo周六（3月12日）在韩国首都首尔第三次击败世界围棋冠军李世石。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
