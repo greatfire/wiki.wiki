@@ -39,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马在特朗普竞选活动因冲突而取消的隔天，警告角逐总统大位的参选人勿挑起紧张对立。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_snowmobile_hits_dog_alaska" target="bbc-mirror">阿拉斯加狗拉雪橇比赛发生雪上摩托撞狗事件</a>
 </h2>
