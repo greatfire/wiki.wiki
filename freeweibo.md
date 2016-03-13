@@ -44,6 +44,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3952698246008332" target="freeweibo-mirror">//@夙生律师事务所://@品雨听风: 双鸭山事件被微博曝光…</a>
+</h2>
+<p>//@夙生律师事务所://@品雨听风: 双鸭山事件被微博曝光，由此可以看出，黑龙江省的官场，应该是腐败透顶了吧！公然说谎的官员还好意思继续做人民的公仆？引咎辞职吧！<br><br>RE: 封疆大吏，公然撒谎，事败推诿责任，且将处分留给“再次”，这是一种什么样的权力？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3952693783725207" target="freeweibo-mirror">SPAM //@婚恋哲学: 果然是个靠谱的逗B～</a>
 </h2>
 <p>SPAM //@婚恋哲学: 果然是个靠谱的逗B～</p>
@@ -55,6 +61,12 @@
 <p>冤有头 债有主//@中华文化传人:还有这条幅?第一次！//@广州湾在线://@文理科2112://@刘二狗蛋://@曾家山-居士03://@老饕加佑://@放眼_://@反动派20://@九钻女王:转发微博<br><br>RE: 对头了。<br><img src="http://ww1.sinaimg.cn/large/7f22381cjw1f1vh8lqnaoj20gj09awfw.jpg"></p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3952684535243532" target="freeweibo-mirror">红喇叭报道：请大家欣赏红歌《东方升起了红太阳》 http:/…</a>
+</h2>
+<p>红喇叭报道：请大家欣赏红歌《东方升起了红太阳》 http://t.cn/R2W6Ldo http://t.cn/RG3zKcT .</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3952677652487659" target="freeweibo-mirror">SPAM //@鹰隼N1A晏欢: [good][给力]//@…</a>
 </h2>
@@ -73,6 +85,18 @@
 <p>//@陶然万柳世界: //@山高路远N://@雾瓜的世界://@一根芦苇20160117</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3952662683082945" target="freeweibo-mirror">同样是严谨，德国用在制造业上，中国用在开会上。</a>
+</h2>
+<p>同样是严谨，德国用在制造业上，中国用在开会上。<br><img src="http://ww4.sinaimg.cn/large/bc36346bgw1f1vi2bk2ffj20c80vumzk.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3952654881549441" target="freeweibo-mirror">对头了。</a>
+</h2>
+<p>对头了。<br><img src="http://ww1.sinaimg.cn/large/7f22381cjw1f1vh8lqnaoj20gj09awfw.jpg"></p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3952646357965308" target="freeweibo-mirror">//@宏鑫88: //@苏州常熟徐文石://@Laughin…</a>
 </h2>
@@ -115,30 +139,6 @@
 <p>//@大漠狼烟5291: //@一只博://@听风者201602: 信口开河的，"何不食肉糜"的省长呢？泥马的。//@用户8975606883在新乡://@拯救中医保护国粹: //@一只博://@晒太阳过日子: //@黑暗里的烛光-智勇双全: 祖国的悲哀，百姓的悲剧//@用户欧阳素晓:转发微博<br><br>RE: 我们矿工都快活不起了，合理合理讨薪有错吗？ http://t.cn/RGuJA9j .</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3952620052009226" target="freeweibo-mirror">腊耄獸起身去双鸭山了！</a>
-</h2>
-<p>腊耄獸起身去双鸭山了！<br><img src="http://ww2.sinaimg.cn/large/006neGA6gw1f1vd952aa0j30c80hjq3w.jpg"></p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3952611537857171" target="freeweibo-mirror">SPAM [圍觀]</a>
-</h2>
-<p>SPAM [圍觀]<br><img src="http://ww1.sinaimg.cn/large/70c17140gw1f1vc9sxa85j20k00wfn5n.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3952596895248253" target="freeweibo-mirror">呵呵呵</a>
-</h2>
-<p>呵呵呵<br><br>RE: 最高法院工作报告指奚晓明“影响恶劣，教训深刻”。奚晓明案目前处于侦查阶段，对他要不要实行无罪推定，是检验中国法治成色的重要观察指标。如此报告算不算未审先判？如果奚晓明不服一审判决结果而上诉，二审怎么独立判断？<br><img src="http://ww2.sinaimg.cn/large/3f79a379jw1f1v7s0aabkj20dc08wq3e.jpg"></p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3952591807377603" target="freeweibo-mirror">工人如果堵高速公路、堵铁路，造成严重后果也是违法行为，警察不…</a>
-</h2>
-<p>工人如果堵高速公路、堵铁路，造成严重后果也是违法行为，警察不可能不干预。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
