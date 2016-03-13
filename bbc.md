@@ -21,7 +21,7 @@
 </h2>
 <p>在13日举行的比赛中，世界围棋冠军李世石在连输三盘之后首次击败谷歌人工智能系统AlphaGo。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_quake_five_years" target="bbc-mirror">东日本地震五周年：现场直击海啸留下的遗迹</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国阿拉斯加州的主办单位称，一人驾驶雪上摩托蓄意撞向狗拉雪橇车队群，造成一只狗死亡，数只狗受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_taiwan_ma_latam_visits" target="bbc-mirror">台湾总统马英九启程赴中美洲邦交国访问</a>
 </h2>
