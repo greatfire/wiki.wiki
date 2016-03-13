@@ -39,7 +39,7 @@
 </h2>
 <p>据美国媒体报道，朝鲜一艘潜艇失踪，推测可能已经沉没。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_india_china_border" target="bbc-mirror">印媒：中印军队在西段争议边界一度对峙</a>
 </h2>
