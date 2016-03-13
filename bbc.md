@@ -21,7 +21,7 @@
 </h2>
 <p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_german_election_exit" target="bbc-mirror">德国地方选举初步结果：默克尔严重受挫</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>本次黑龙江省省长陆昊就国企煤矿工人欠薪问题言论的大转变，算是中国两会报道中出现的意外内容。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_miner_protest" target="bbc-mirror">黑龙江煤矿工人讨薪 省长陆昊出面“灭火”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_japan_china_impression" target="bbc-mirror">观察：中日恢复政治交流无助日本民间改善对华感情</a>
 </h2>
