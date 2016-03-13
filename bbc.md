@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_refugee_teacher_award" target="bbc-mirror">前难民赢得百万美金“全球教师奖”</a>
+</h2>
+<p>一名在难民营中长大的巴勒斯坦女教师赢得一百万美金的全球教师奖。罗马天主教宗方济各通过视频连线宣布获奖人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡</a>
 </h2>
 <p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>位于福岛县名取市的仙台机场是当地的重灾区，海啸淹没了机场，经过一个月的紧急抢修，才恢复了部分的国内航班。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_ninjas" target="bbc-mirror">日本招募“忍者”观光大使 宣传传统文化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_congress_supreme_court" target="bbc-mirror">中国两会：最高法院拟设国际海事司法中心</a>
 </h2>
 <p>中国最高法院院长周强在全国人大会议作报告时称，各级法院将配合国家战略，将中国建成“海洋强国”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_iran_israel_missile_punish" target="bbc-mirror">以色列呼吁国际社会惩罚伊朗试射导弹</a>
-</h2>
-<p>以色列总理内坦尼亚胡周六呼吁国际大国针对伊朗采取惩罚措施，因为上周伊朗试射了弹道导弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
