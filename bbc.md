@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少34人死亡</a>
+</h2>
+<p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡。</a>
 </h2>
 <p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_iran_israel_missile_punish" target="bbc-mirror">以色列呼吁国际社会惩罚伊朗试射导弹</a>
 </h2>
 <p>以色列总理内坦尼亚胡周六呼吁国际大国针对伊朗采取惩罚措施，因为上周伊朗试射了弹道导弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_nkorea_submarine" target="bbc-mirror">美韩军演期间 朝鲜潜艇“失踪”</a>
-</h2>
-<p>据美国媒体报道，朝鲜一艘潜艇失踪，推测可能已经沉没。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
