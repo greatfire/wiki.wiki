@@ -45,7 +45,7 @@
 </h2>
 <p>美国阿拉斯加州的主办单位称，一人驾驶雪上摩托蓄意撞向狗拉雪橇车队群，造成一只狗死亡，数只狗受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_taiwan_ma_latam_visits" target="bbc-mirror">台湾总统马英九启程赴中美洲邦交国访问</a>
 </h2>
