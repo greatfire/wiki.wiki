@@ -27,7 +27,7 @@
 </h2>
 <p>据美国媒体报道，朝鲜一艘潜艇失踪，推测可能已经沉没。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_india_china_border" target="bbc-mirror">印媒：中印军队在西段争议边界一度对峙</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>香港立法会突然表决高铁额外196亿元的拨款，泛民议员尝试以“拉布”方式拖延表决但不果。最后表决在一片争议声中通过。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160311_good_cholesterol_not_always_good" target="bbc-mirror">研究发现：“好”胆固醇不总是都好</a>
 </h2>
