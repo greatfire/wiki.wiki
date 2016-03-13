@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160313/c13china/" target="nyt-mirror">公开信抨击中国网络审查，作者自称新华社员工</a>
+</h2>
+<p>这封公开信署名为周方，作者自称系新华社员工。信中批评网管部门压制网络舆论，侵犯民众言论自由；谴责官媒围攻任志强，称这令人们担忧“文革重来”。北京——周五，中国那令人畏惧的宣传机构又一次遭到抨击，一封以中国主要官方通讯社新华社一名员工的名义发布的谴责信，在网上流传开来。信中指责审查部门采用让人联想起毛泽东时代的手段压制和污蔑批评人士。这封信反映出，对于更加严格的审查和国家主席习近平在官方媒体中呈现出的自我陶醉，记者、学者乃至中共内部人士中日益滋生出一种不满情绪。“在网管部门的粗暴统治下，网络舆论受到了极大的压制，人民群众的言论自由受到了极其严重的侵犯，”文中写道。这封公开信在中国的网络上迅速传播...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160313/tc13alphago/" target="nyt-mirror">围棋人机大战：AlphaGo首负</a>
 </h2>
 <p>连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。                Ahn Young-Joon/Associated Press                屏幕上呈现着韩国围棋大师李世石和谷歌人工智能程序AlphaGo对弈的场景。                连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。相关文章:人工智能再显身手，谷歌AlphaGo战胜李世石人类又输给了AI，这次是围棋（英文）纽约时报中文网 国际...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160310/t10martin/" target="nyt-mirror">乔治·马丁是如何打造出披头士的</a>
 </h2>
 <p>英国唱片制作人乔治·马丁去世，享年90岁。他曾在“披头士”遭全英唱片公司拒绝后，签下并带领他们成为最有影响力的乐队，并为流行乐中制作人成为独立职业做出贡献。                Michael Ochs Archives, via Getty Images                                                    Reuters                    马丁在60年代初。他是为数不多的与自己录制的乐手们同样出名的流行音乐制作人之一。                                        Rafael P...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160310/t10rest/" target="nyt-mirror">贵且值：纽约一家高端精致中餐厅</a>
-</h2>
-<p>纽约中餐厅数目众多，但其中不少仅供填腹却不够出彩。La Chine比纽约大多数中餐馆贵得多，但其选用上乘食材搭配创意手法而成的精致，使它尽管贵价却依然值得。                Brent Herrig for The New York Times                                                    Brent Herrig for The New York Times                    在亚洲各地的酒店设立餐厅之前曾从师于备受赞誉的大厨梁子庚。                                   ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
