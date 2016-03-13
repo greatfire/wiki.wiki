@@ -36,7 +36,7 @@
 </h2>
 <p>//@宏鑫88: //@苏州常熟徐文石://@Laughing1924: //@明觉其事:<br><br>RE: 分享视频：双鸭山矿工讨薪场面 http://t.cn/Rh07wfh 黑龙江省长对记者说没有拖欠工人一分钱，工人吃不上饭了！消息被封锁出不去，现在已经有人被抓被打，求扩散！ http://t.cn/RGmFRgA</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3952632248510818" target="freeweibo-mirror">//@谢靖波律师: //@张红兵律师_gdj: //@萧萧梧…</a>
 </h2>
