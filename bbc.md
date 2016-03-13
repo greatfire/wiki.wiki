@@ -33,7 +33,7 @@
 </h2>
 <p>以色列总理内坦尼亚胡周六呼吁国际大国针对伊朗采取惩罚措施，因为上周伊朗试射了弹道导弹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_nkorea_submarine" target="bbc-mirror">美韩军演期间 朝鲜潜艇“失踪”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>印度报纸报道说，解放军部队越境以后撤退。消息人士说本周中国军队进入班公湖附近的印度领土约6公里，一度导致对峙。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_turkey_migrants_beating" target="bbc-mirror">橡皮艇移民遭土耳其“棍棒伺候”</a>
 </h2>
