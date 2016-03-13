@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_german_election_exit" target="bbc-mirror">德国地方选举初步结果：默克尔严重受挫</a>
+</h2>
+<p>德国13日三个州举行议会选举。票站出口民意调查显示，总理默克尔领导的基民盟（CDU）严重受挫。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_ivory_coast_attack" target="bbc-mirror">科特迪瓦海滨酒店发生枪击至少5人死亡</a>
+</h2>
+<p>据目击者说，戴着面罩的全副武装的枪手向一家名叫L'Etoile du Sud的海滨酒店的客人开枪射击。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_alphago_lee_fourth" target="bbc-mirror">人机围棋对阵：李世石三连败后首胜AlphaGo</a>
 </h2>
 <p>在13日举行的比赛中，世界围棋冠军李世石在连输三盘之后首次击败谷歌人工智能系统AlphaGo。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>2015年3月德国之翼坠机事故调查人员呼吁，涉及公众安全时，医生应该透露飞行员的健康问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_china_miners_protest" target="bbc-mirror">观察：黑龙江国企煤矿欠薪省长为何不知情？</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_japan_china_impression" target="bbc-mirror">观察：中日恢复政治交流无助日本民间改善对华感情</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_clinton_reagan" target="bbc-mirror">希拉里为误赞里根夫人对抗艾滋病而道歉</a>
 </h2>
 <p>2016美国总统大选民主党候选人参选者希拉里·克林顿因赞扬几天前过世的前第一夫人南希·里根与抗击艾滋病所做的努力而道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_china-woody_island" target="bbc-mirror">美国要求中国不在南海争议地区开通航线</a>
-</h2>
-<p>针对中国三沙市长有关永兴岛机场年内有望通航的谈话，美国国务院发言人形容开通这样的航线不符合保持克制不加剧纠纷的地区承诺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_fukushima_weike" target="bbc-mirror">东日本地震五周年：居民自力更生的重建</a>
-</h2>
-<p>福岛、宫城、岩手等日本东北地区的县份，在五年前的地震海啸还有核电灾难之后，经济受到重创，尤其是核电灾难更是成为经济复兴的最大障碍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
