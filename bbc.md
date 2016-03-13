@@ -39,7 +39,7 @@
 </h2>
 <p>2015年3月德国之翼坠机事故调查人员呼吁，涉及公众安全时，医生应该透露飞行员的健康问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_china_miners_protest" target="bbc-mirror">观察：黑龙江国企煤矿欠薪省长为何不知情？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_japan_china_impression" target="bbc-mirror">观察：中日恢复政治交流无助日本民间改善对华感情</a>
 </h2>
