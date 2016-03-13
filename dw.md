@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ICMj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国最高法院计划设置国际海事司法中心</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周日（3月13日）中国十二届全国人大四次会议第三次全体会议听取周强关于最高人民法院工作的报告。他在报告中指出，人民法院今年"将服务和保障'一带一路'、海洋强国等战略实施，坚决维护国家主权、海洋权益和其他核心利益。加强海事审判工作，建设国际海事司法中心"。</p>
+<p>
+周强没有在报告中谈及有关建设国际海事司法中心的具体细节。</p>
+<p>
+据报道，1984年中国最高人民法院向全国人民代表大会常务委员会建议，在中国沿海主要港口城市设立海事法院，专门审理海域中发生的海事海商案件。2012年以来，中国受理一审海事案件年均两万多件，已经成为世界上受理海事案件数量最多的国家。</p>
+<p>
+中国同日本之间在东海地区存在岛屿主权争端，在南中国海地区与台湾、马来西亚、越南、菲律宾和文莱都宣称对这片海域拥有主权。</p>
+<p>
+就南中国海的主权纠纷，菲律宾向海牙国际仲裁法院提起诉讼。去年10月底，海牙国际仲裁法院表示，该案反映出"两国对联合国海洋法公约的解读、实施方面的纠纷"， 属于该法庭的管辖范围。</p>
+<p>
+今年2月底，中国外长王毅访美时曾表示，菲律宾领导人向海牙国际法庭申请仲裁"对菲律宾人民和菲律宾的未来是不负责任的"。他同时谴责菲律宾关闭就争端展开谈判的大门。</p>
+<p>
+中国早前已表示不参与仲裁程序，也不会接受仲裁结果。外界预计裁决结果会在今年公布。</p>
+<p>
+中国加快对现代化海军的建设引起周边邻国的不安。南中国海海域也成为中美两国竞相争夺势力范围的区域。</p>
+<p>
+中国最高人民法院院长周强在最高人民法院工作的报告中提到，去年，"人民法院审结海事海商案件1.6万件，中国已成为海事审判机构最多、海事案件数量最多的国家"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1I9xD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中外影星聚《长城》 中国电影进军全球</a>
 </h2>
 <p>
@@ -1018,94 +1045,6 @@ rechts
 傅聪还批评了参与此次联合声明的日本，指责日本拒绝为二战期间强征10万名慰安妇的行为承担责任。他同时要求联合国人权事务高级专员赛义德·侯赛因"不要发表没有事实依据的主观评论"。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IBcF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国三州选举迎来“超级星期日”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这个周日（3月13日）对于德国政界来说是一个"超级星期日"。因为有3个州将同时举行议会选举。这3个州分别是西南部的莱茵兰-普法尔茨州（Rheinland-Pfalz）、巴登-符腾堡州（Baden-Württemberg）和东部的萨克森-安哈尔特州（Sachsen-Anhalt）。</p>
-<p>
-此次这三个州举行选举吸引眼球的地方就是，在难民危机愈演愈烈，默克尔的难民政策愈发受到质疑的背景下，选民们很有可能打乱这三个州议会现有的权力格局。</p>
-<p>
-德国RTL电视台组织的最新民调结果显示，莱茵兰-普法尔茨州和萨克森-安哈尔特州目前的情况最具悬念。尤其是后者的民调结果让人大跌眼镜。最新的民调显示，组成德国大联合政府的基民盟（CDU）和社民党（SPD）有可能失去在萨克森-安哈尔特州的主导地位。原因是左翼党和德国选项党（AfD）目前分别拥有20%和18%的支持率。不过，就算社民党愿意和左翼党及绿党组成"红红绿联盟"，但这个联盟目前也无法获得议会中的多数席位。</p>
-<p>
-<b>莱茵兰-普法尔茨州的激烈角逐</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19110895/19105298" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19105298_404,00.jpg" alt="Angela Merkel Julia Klöckner Wahlkampfauftritt in Bad Neuenahr " title="基民盟候选人尤莉娅·克罗克内（Julia Klöckner右一）有关难民的表态已经与默克尔拉开距离"></a>
-<p>基民盟候选人尤莉娅·克罗克内（Julia Klöckner右一）有关难民的表态已经与默克尔拉开距离</p>
-</div>
-<p>而莱茵兰-普法尔茨州目前正在上演一场社民党候选人德莱尔（Malu Dreyer）和基民盟候选人尤莉娅·克罗克内（Julia Klöckner）之间齐头并进的激烈角逐。德莱尔从2013年1月开始担任莱茵兰-普法尔茨州州长一职。她曾公开表态德国对难民的承受能力已经到达极限，并质疑总理默克尔的难民政策。克罗克内则是该州基民盟的党主席。她的有关推出强制性的难民融入法，并要求设置接受难民上限的主张也给人留下了她想与默克尔的难民政策保持距离的印象。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%89%E5%B7%9E%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE%E5%9C%A8%E5%8D%B3%E5%8F%B3%E5%80%BE%E6%94%BF%E5%85%9A%E6%94%AF%E6%8C%81%E7%8E%87%E9%99%A1%E5%A2%9E/a-19099627" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">三州议会选举在即，右倾政党支持率陡增</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国三州议会选举前一周，历史尚短的德国选项党（AfD）在黑森州举行的地方选举中一举获得超过13％的选票；现有议会政党高度紧张，民粹主义色彩浓厚的选项党兴高采烈。
-(07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E8%BF%9B%E5%85%A5%E9%80%89%E6%88%98%E6%97%B6%E6%9C%9F/a-19048719" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国难民政策进入选战时期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>不到一个月以后，德国的3个州将迎来新一届州议会大选。这也为难民政策赋予了更加特殊的意义。默克尔的基民盟有关让难民就业不受法定最低工资限制的提议遭到了执政联盟党的强烈反对。 (15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8D%E6%94%B9%E5%88%9D%E8%A1%B7/a-19081790" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔"不改初衷"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲深处难民危机、国内不安情绪弥漫之际，联邦德国总理默克尔再度声明，无意改变不对政治避难申请者数量设定上限的立场，并呼吁欧盟表现出团结精神，恳请国民拿出“耐心”。
-(29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>根据RTL电视台的最新民调结果，这两个候选人所代表的党派目前均有35%左右的支持率。而现在执政莱茵兰-普法尔茨州的红绿联盟（社民党和绿党）目前无法获得议会中的多数。黑黄联盟（基民盟和自民党）的处境也是如此。有民粹主义倾向的德国选项党目前在该州的支持率为9%，将成为州首府美因茨（Mainz）议会中的第三大党派。</p>
-<p>
-<b>巴登-符腾堡州继续走"绿"？</b></p>
-<p>
-而在德国经济重镇之一的巴登-符腾堡州，绿党有望成为最具实力的党派。当前民调结果的支持率为32%。如果周日的选举结果与此一致，对于绿党的现任州长克雷奇曼（Winfried Kretschmann）来说，就证明了该党在日本福岛核难之后上台主政不是昙花一现。</p>
-<p>
-根据当前的民调结果，克雷奇曼可以和继续和社民党组成联合政府，而社民党和基民盟则无法联合在议会中拥有多数席位。与其它两州的情况一样。德国选项党（AfD）预计也能够凭借11%左右的支持率进入州议会。</p>
-<p>
-所以说，此次三州选举的结果虽然还未出炉，但最大的赢家--德国选项党（AfD）已经浮出水面。德国电视二台展开的最新民调结果更显示，德国选项党在这3州的支持率分别为9%（莱茵兰-普法尔茨州）、12.5%(巴登-符腾堡州)以及19%（萨克森-安哈尔特州）。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19110895/19098181" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19098181_401,00.jpg" alt="Deutschland Mitglied der Partei AfD in Mainz " title="德国政府的难民政策让许多选民支持AfD"></a>
-<p>德国政府的难民政策让许多选民支持AfD</p>
-</div> <p>
-<b>最大赢家AfD</b></p>
-<p>
-在欧元危机中诞生的德国选项党明确支持解散欧元区，取消欧元。反对欧盟扩大政治影响力。在难民融入政策方面，该党明确要求依照加拿大的例子修改现有的移民法规，吸引素质优良，愿意融入德国社会的移民进入。</p>
-<p>
-德国INSA市场调查研究所所长宾克尔特（Hermann Binkert）向德国《图片报》表示，统计结果表明。难民问题是让德国选项党步步为"赢"的主要原因。对于该党85%至95%的选民来说，德国现任政府的难民政策是促使他们把选票投给德国选项党的主要原因。宾克尔特表示，AfD的支持率不断攀升的现象不仅仅发生在即将迎来选举的这三个州，在全德国的范围内也是如此。</p>
-<p>
-所以，难民问题已经成为主宰此次三州大选的话题。每一个州的选举结果对于2017年即将举行的联邦政府换届大选来说，都有一定的方向性的暗示。从目前的民调情况来看，组成现任大联合政府的基民盟和基社盟在萨克森-安哈尔特州和巴登-符腾堡州都无法获得多数。除了柏林、汉堡和不来梅这三个州级市以外，德国总共有13个联邦州。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
