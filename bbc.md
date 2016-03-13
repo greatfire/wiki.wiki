@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_ivory_coast_attack" target="bbc-mirror">科特迪瓦海滨酒店发生枪击 16人死亡</a>
+</h2>
+<p>据目击者说，戴着面罩的全副武装的枪手向一家名叫L'Etoile du Sud的海滨酒店的客人开枪射击。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_alphago_lee_fourth" target="bbc-mirror">人机围棋对阵：李世石三连败后首胜AlphaGo</a>
 </h2>
 <p>在13日举行的比赛中，世界围棋冠军李世石在连输三盘之后首次击败谷歌人工智能系统AlphaGo。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>2015年3月德国之翼坠机事故调查人员呼吁，涉及公众安全时，医生应该透露飞行员的健康问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_china_miners_protest" target="bbc-mirror">观察：黑龙江国企煤矿欠薪省长为何不知情？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_nkorea_submarine" target="bbc-mirror">美韩军演期间 朝鲜潜艇“失踪”</a>
 </h2>
 <p>据美国媒体报道，朝鲜一艘潜艇失踪，推测可能已经沉没。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_india_china_border" target="bbc-mirror">印媒：中印军队在西段争议边界一度对峙</a>
-</h2>
-<p>印度报纸报道说，解放军部队越境以后撤退。消息人士说本周中国军队进入班公湖附近的印度领土约6公里，一度导致对峙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
