@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICSD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：你姓你的党，我有我的名</a>
 </h2>
@@ -94,7 +94,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICSG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国航空事故调查处公布德国之翼客机坠毁报告</a>
 </h2>
@@ -144,7 +144,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICMj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国最高法院计划设置国际海事司法中心</a>
 </h2>
