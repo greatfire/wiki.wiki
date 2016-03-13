@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡</a>
+</h2>
+<p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡。</a>
 </h2>
 <p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>日本爱知县表示，理想的应聘者应该既是神秘的忍者，又享受在镁光灯中。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_germanwing_crash" target="bbc-mirror">德国之翼坠机调查：飞行员病情“应该透露”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160312_india_china_border" target="bbc-mirror">印媒：中印军队在西段争议边界一度对峙</a>
 </h2>
 <p>印度报纸报道说，解放军部队越境以后撤退。消息人士说本周中国军队进入班公湖附近的印度领土约6公里，一度导致对峙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_turkey_migrants_beating" target="bbc-mirror">橡皮艇移民遭土耳其“棍棒伺候”</a>
-</h2>
-<p>BBC获得一段视频显示，土耳其海岸防卫队用棍棒殴打橡皮艇上的移民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
