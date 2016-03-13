@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160313/t13lynn/" target="nyt-mirror">怪异老太成新一季时尚缪斯</a>
+</h2>
+<p>时尚的灵感来源多种多样。这一季，顶着奇怪波波头、脸上画着奇怪腮红的时尚作者琳恩·耶格尔出人意料成为灵感缪斯。在刚结束的时尚月，她一次次看见自己的化身走在秀台上。                    Monica Schipper/Getty Images                    今年2月，琳恩·耶格尔在纽约Chromat的2016年秋装时装秀上。                                        Firstivew                    模特凯蒂·摩尔在纽约时装周期间为亚历山大·王的时装秀揭幕。                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160313/t13developments/" target="nyt-mirror">解开迪伦谜团？鲍勃·迪伦秘密档案公诸于世</a>
+</h2>
+<p>多年来，谣传迪伦存有一份秘密档案，记录其创作生涯。如今证明确有其事，并于近期由美国一个组织以千万美元获得。该档案将为研究这位唱作人的作品提供难以估量的资料。                Shane Brown for The New York Times                来自鲍勃·迪伦档案。                                                        （左）1964年纽约，鲍勃·迪伦在工作。（右）档案中的材料。                                        via the Bob Dylan Ar...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160313/c13results/" target="nyt-mirror">克鲁兹卢比奥各胜一州，下周二迎真正考验</a>
 </h2>
 <p>克鲁兹赢下怀俄明州预选会，卢比奥则在华盛顿特区险胜卡西奇。克鲁兹继续努力缩小与特朗普的差距。下周二，佛罗里达等五个大州将展开初选，候选人将迎来真正考验。                Seth Perlman/Associated Press                周六，特德·克鲁兹参议员在密苏里州鲍尔温举行的一场竞选集会。                在周六举行的怀俄明州共和党大会上，特德·克鲁兹(Ted Cruz)参议员赢得该州大多数代表的支持，马尔科·卢比奥(Marco Rubio)参议员则在华盛顿特区险胜俄亥俄州州长约翰·卡西奇(John Kasich)。周二将有五个大州举行...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">有硅谷特色的阶级斗争发生在旧金山</a>
 </h2>
 <p>旧金山人对科技公司的不满情绪逐渐蔓延。硅谷公司大批进驻让城市交通日益拥挤，房价猛涨，当地人抱怨不断。有人认为，科技公司正将旧金山变成狭隘的“富人的天堂”。                Jason Henry for The New York Times                一些旧金山居民表示，日益飙升的房价使被迫搬迁成了一个大问题。                                    Jason Henry for The New York Times                    在旧金山－奥克兰海湾大桥入口处乞讨的乞丐。旧金山人口增加，加剧了通勤高峰期...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160310/t10sportscasters/" target="nyt-mirror">美国体育女主播的梦魇：跟踪、骚扰、偷拍</a>
-</h2>
-<p>一名粉丝跟踪女主持人安德鲁斯，并通过酒店房间的窥视孔拍摄她的裸体视频。安德鲁斯案是美国体育界女性主持人遭遇的缩影，她们一直面临类似的骚扰和威胁，生活在不安中。                Pool photo by Mark Humphrey                体育节目主持人埃林·安德鲁斯上个月在法庭上作证。周一，针对她起诉纳什维尔一家酒店和一名跟踪者的案件，法院判决被告赔偿她5500万美元。这名跟踪者2008年在上述酒店偷拍了她的裸体视频。                                    Paul Sancya/Associated Press      ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160310/t10miller/" target="nyt-mirror">《推销员之死》作者的布鲁克林</a>
-</h2>
-<p>今年是阿瑟·米勒百年诞辰。这位著名戏剧家一生大部分时间都在布鲁克林度过。在这里，他与玛丽莲·梦露、W·H·奥登、诺曼·梅勒、杜鲁门·卡波特发生着千丝万缕的联系。                Emon Hassan for The New York Times                                                    Emon Hassan for The New York Times                    亚特兰大大街上，码头工人的娱乐场所。                                        Emon H...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
