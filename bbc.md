@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_alphago_lee_fourth" target="bbc-mirror">人机围棋对阵：李世石三连败后首胜AlphaGo</a>
+</h2>
+<p>在13日举行的比赛中，世界围棋冠军李世石在连输三盘之后首次击败谷歌人工智能系统AlphaGo。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_quake_five_years" target="bbc-mirror">东日本地震五周年：现场直击海啸留下的遗迹</a>
 </h2>
 <p>位于福岛县名取市的仙台机场是当地的重灾区，海啸淹没了机场，经过一个月的紧急抢修，才恢复了部分的国内航班。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>本次黑龙江省省长陆昊就国企煤矿工人欠薪问题言论的大转变，算是中国两会报道中出现的意外内容。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_miner_protest" target="bbc-mirror">黑龙江煤矿工人讨薪 省长陆昊出面“灭火”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国总统奥巴马在特朗普竞选活动因冲突而取消的隔天，警告角逐总统大位的参选人勿挑起紧张对立。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_snowmobile_hits_dog_alaska" target="bbc-mirror">阿拉斯加狗拉雪橇比赛发生雪上摩托撞狗事件</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_fukushima_weike" target="bbc-mirror">东日本地震五周年：居民自力更生的重建</a>
 </h2>
 <p>福岛、宫城、岩手等日本东北地区的县份，在五年前的地震海啸还有核电灾难之后，经济受到重创，尤其是核电灾难更是成为经济复兴的最大障碍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_edf_nuclear_uk_china" target="bbc-mirror">法电主席称欣克利角核电站将按计划开工</a>
-</h2>
-<p>法国电力公司EDF主席兼首席执行官莱维写信给公司员工时还强调，中国广核集团将投资80亿欧元，拥有项目33.5%的份额。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
