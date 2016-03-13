@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_us_trump_rally_obama" target="bbc-mirror">美国大选：奥巴马警告参选人勿在竞选中激起愤怒</a>
+</h2>
+<p>美国总统奥巴马在特朗普竞选活动因冲突而取消的隔天，警告角逐总统大位的参选人勿挑起紧张对立。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_snowmobile_hits_dog_alaska" target="bbc-mirror">阿拉斯加狗拉雪橇比赛发生雪上摩托撞狗事件</a>
+</h2>
+<p>美国阿拉斯加州的主办单位称，一人驾驶雪上摩托蓄意撞向狗拉雪橇车队群，造成一只狗死亡，数只狗受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_taiwan_ma_latam_visits" target="bbc-mirror">台湾总统马英九启程赴中美洲邦交国访问</a>
 </h2>
 <p>即将卸任的台湾总统马英九率团赴中美洲邦交国进行名为“久安”的七天访问，并将过境美国西部。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_japan_australia_submarine" target="bbc-mirror">日本将派潜艇参加澳洲军演争取军备合同</a>
 </h2>
 <p>日本将派出最先进的攻击潜艇参加下个月的日澳联合军事演习，观察家认为日本想利用军演机会争取澳大利亚巨额潜艇合同。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160311_geneva_dalai_lama" target="bbc-mirror">达赖喇嘛参加人权会 中国提“严正交涉”</a>
-</h2>
-<p>中国致函各国外交官呼吁抵制日内瓦的一个人权研讨会，但是达赖喇嘛仍然在会议上露面。北京说已向有关方面提出严正交涉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160311_eu_cuba_realtions" target="bbc-mirror">欧盟和古巴签署关系正常化协议</a>
-</h2>
-<p>欧盟和古巴签署关系正常化协议，其中包括敏感的人权议题，这是在美国总统奥巴马抵古巴展开历史性访问前的一项突破。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
