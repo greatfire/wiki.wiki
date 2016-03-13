@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡。</a>
+</h2>
+<p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_german_election_exit" target="bbc-mirror">德国地方选举初步结果：默克尔严重受挫</a>
 </h2>
 <p>德国13日三个州举行议会选举。票站出口民意调查显示，总理默克尔领导的基民盟（CDU）严重受挫。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_turkey_migrants_beating" target="bbc-mirror">橡皮艇移民遭土耳其“棍棒伺候”</a>
 </h2>
 <p>BBC获得一段视频显示，土耳其海岸防卫队用棍棒殴打橡皮艇上的移民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160312_clinton_reagan" target="bbc-mirror">希拉里为误赞里根夫人对抗艾滋病而道歉</a>
-</h2>
-<p>2016美国总统大选民主党候选人参选者希拉里·克林顿因赞扬几天前过世的前第一夫人南希·里根与抗击艾滋病所做的努力而道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
