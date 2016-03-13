@@ -75,7 +75,7 @@
 </h2>
 <p>消息人士称，美国私募基金巨头黑石将向中国安邦保险出售一家酒店房产信托，作价65亿美元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_congress_supreme_court" target="bbc-mirror">中国两会：最高法院拟设国际海事司法中心</a>
 </h2>
