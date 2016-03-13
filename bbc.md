@@ -39,7 +39,7 @@
 </h2>
 <p>正在北京参加中国全国“两会”的黑龙江省长陆昊周六（3月12日）召开紧急会议，承认该省最大国企龙煤集团目前仍拖欠职工工资，这与他一周前否认当地矿工上街讨薪的说法出现180度的转弯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_scottish_independence_relaunch" target="bbc-mirror">苏格兰首席部长斯特金：将重启独立倡议</a>
 </h2>
