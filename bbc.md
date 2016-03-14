@@ -63,7 +63,7 @@
 </h2>
 <p>刚刚在德国地方选举中失利的德国总理默克尔坦言，她所在的党派经历了“困难的一天”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_ana_china_miner_protest" target="bbc-mirror">观察：双鸭山矿工讨薪示威的背后是什么？</a>
 </h2>
