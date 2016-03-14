@@ -110,7 +110,7 @@
 </h2>
 <p>1990年特朗普在采访中称中国政府派军队镇压天安门示威“显示出强大的力量”。本周他为自己辩护，否认为专制背书，但他将事件称为“骚乱”，引发新一轮批评。                Peter Charlesworth/LightRocket, via Getty Images                要求民主和消除腐败的抗议者占据北京的天安门广场六周，直到军队在6月3日深夜到4日凌晨开进北京，进行镇压，有成百上千人在这个过程中死亡。                香港——在上周四举行的共和党总统候选人辩论中，唐纳德·J·特朗普(Donald J. Trump)被迫就他早年对中国政府19...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160311/c11chinayang/" target="nyt-mirror">杨继绳的原定赴美演讲：记者是真相的保卫者</a>
 </h2>
