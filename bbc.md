@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_malaysia_australian_reporters_detained" target="bbc-mirror">马来西亚短暂拘捕质问纳吉布总理的澳洲记者</a>
+</h2>
+<p>一名澳大利亚记者和他的摄影师因试图就贪腐问题向马来西亚总理纳吉布提问，被马来西亚当局短暂拘捕。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_ankara_bombing_erdogan" target="bbc-mirror">土耳其总统：自杀炸弹攻击只会强化打击恐怖主义决心</a>
 </h2>
 <p>土耳其首都安卡拉周日发生汽车炸弹爆炸事件，造成至少34人死亡。土耳其总统埃尔多安发誓要让恐怖主义“臣服”。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>据目击者说，戴着面罩的全副武装的枪手向一家名叫L'Etoile du Sud的海滨酒店的客人开枪射击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_ivory_coast_attack" target="bbc-mirror">科特迪瓦海滨酒店发生枪击 16人死亡</a>
 </h2>
 <p>据目击者说，戴着面罩的全副武装的枪手向一家名叫L'Etoile du Sud的海滨酒店的客人开枪射击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_alphago_lee_fourth" target="bbc-mirror">人机围棋对阵：李世石三连败后首胜AlphaGo</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_taiwan_ma_latam_visits" target="bbc-mirror">台湾总统马英九启程赴中美洲邦交国访问</a>
 </h2>
 <p>即将卸任的台湾总统马英九率团赴中美洲邦交国进行名为“久安”的七天访问，并将过境美国西部。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160313_us_anbang_blackstone_deal" target="bbc-mirror">“黑石向中国安邦出售豪华酒店信托”</a>
-</h2>
-<p>消息人士称，美国私募基金巨头黑石将向中国安邦保险出售一家酒店房产信托，作价65亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
