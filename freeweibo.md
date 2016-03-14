@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3952796426484198" target="freeweibo-mirror">//@娃她爹-:必须严查，从@千钧客 开始查起！</a>
+</h2>
+<p>//@娃她爹-:必须严查，从@千钧客 开始查起！<br><br>RE: 这个要力挺，特别提到要查办围攻任志强的操控者！[给力][给力][给力]//@喷嚏网铂程://@鹰隼N1A晏欢: [good][给力]//@老夫乃布衣: [给力]支持!!<br><img src="http://ww1.sinaimg.cn/large/006k3Fnogw1f1vkcd25hxj30k00wfthd.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3952749042778295" target="freeweibo-mirror">SPAM //@浴过天情://@镜中自我B: [吃惊]//@…</a>
 </h2>
 <p>SPAM //@浴过天情://@镜中自我B: [吃惊]//@麻辣锅的Dad: //@吳記炭烤:國際記者聯盟ICIJ今年也曝光包含李小琳在內全球66個名人的瑞士銀行帳戶，舉世矚目。<br><br>RE: 中国离岸金融解密,披露中国精英的海外资产 By Marina Walker Guevara, Gerard Ryle, Alexa Olesen, Mar Cabra, Michael Hudson and Christoph Giesen January 21, 2014, 4:00 pm 调查中的重要发现有 资料显... http://t.cn/RGuPiJz</p>
@@ -36,7 +42,7 @@
 </h2>
 <p>http://t.cn/RG3b9Vi<br><br>RE: 黑龙江省双鸭山市把要工资的老百姓当成犯罪，难道讨要工资有错吗？公道自在人心，转发出去，让更多人知道，怎么这样欺压老百姓！@微博电视 @东方早报 @BTV李向显 @北京日报 @北京晨报 @思想聚焦 @北京朝阳 @大嘴韩乔生 @何炅 @新浪新闻客户端 @杨澜 @中国青年报陈小川<br><img src="http://ww4.sinaimg.cn/large/9ef7956bjw1f1vikskai6j20ci0m80v6.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3952724929874240" target="freeweibo-mirror">//@高先生0703://@忠殃政府://@王大鹏66://…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3952671675181448" target="freeweibo-mirror">SPAM //@南人梦: 用错地方了，不就是倒个水嘛，自己去…</a>
 </h2>
 <p>SPAM //@南人梦: 用错地方了，不就是倒个水嘛，自己去倒不行吗？ //@沙河de渔夫:必须滴<br><br>RE: 同样是严谨，德国用在制造业上，中国用在开会上。<br><img src="http://ww4.sinaimg.cn/large/bc36346bgw1f1vi2bk2ffj20c80vumzk.jpg"></p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3952670677380753" target="freeweibo-mirror">这几天看两会，习近平多次讲话，开口就是邓小平理论，三个代表，…</a>
-</h2>
-<p>这几天看两会，习近平多次讲话，开口就是邓小平理论，三个代表，科学发展观，中国梦。就是不谈毛泽东思想。似乎他们都比毛泽东伟大。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
