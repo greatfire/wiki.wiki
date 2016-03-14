@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司通过阿里巴巴并购案</a>
+</h2>
+<p>香港南华早报集团召开特别股东大会，超过99%股数赞成向阿里巴巴出售《南早》等媒体业务。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
 <p>香港南华早报集团召开特别股东大会，与会小股东称会上一致赞成向阿里巴巴出售《南早》等媒体业务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_ninjas" target="bbc-mirror">日本招募“忍者”观光大使 宣传传统文化</a>
 </h2>
 <p>日本爱知县表示，理想的应聘者应该既是神秘的忍者，又享受在镁光灯中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_germanwing_crash" target="bbc-mirror">德国之翼坠机调查：飞行员病情“应该透露”</a>
-</h2>
-<p>2015年3月德国之翼坠机事故调查人员呼吁，涉及公众安全时，医生应该透露飞行员的健康问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
