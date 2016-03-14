@@ -344,7 +344,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICgb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被欠薪？矿工不愿意！</a>
 </h2>
@@ -376,7 +376,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICSF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊多梅尼难民营的“白色钢琴”</a>
 </h2>
