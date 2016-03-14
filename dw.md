@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ID5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数百名难民渡河前往马其顿</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周一（3月14日），数百名滞留在希腊伊多梅尼难民营的难民向希腊与马其顿的边境处进发。两国边境处有一段河流的河宽约为500米。据在现场的一些记者描述，这段边境线上没有隔离障碍物。法新社报道说，从伊多梅尼难民营出发的难民人数近千人。</p>
+<p>
+据报道，这些难民大多来自叙利亚、伊拉克和阿富汗。他们希望在抵达马其顿后，继续沿着巴尔干线路前往德国。过河的时候，年轻人帮助体质较弱的难民，防止他们被河水冲走。稍晚些时间，希腊警察告诉这些难民，即便过了河抵达马其顿一侧，也会被马其顿方面送回来。希腊警察试图劝说这些难民留在希腊一侧，但也没有强行阻拦那些心意已决的人。</p>
+<p>
+<b>马其顿派出军队</b></p>
+<p>
+据在现场的记者讲述，越过河界的难民在马其顿警方的安排下上了大卡车。马其顿警方一名发言人表示，他们将把这些难民送回希腊一侧。在现场的记者也受到警方的严密监视。</p>
+<p>
+希腊伊多梅尼难民营目前的情况很糟。很多难民，特别是儿童患上了呼吸道疾病。希腊官方多次呼吁这些难民离开当地的难民营，前往其它难民营。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ID47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新消息：俄总统下令从叙利亚撤兵</a>
 </h2>
 <p>
@@ -796,94 +815,6 @@ rechts
 <p>
 李京慧/谢菲 (法新社、路透社)</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IC6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济坏消息不断 政府官员努力保局</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国信用评级机构穆迪（Moody's）本周六将香港未来经济展望的评级调整为"负面"。理由是中国对香港这个金融中心的政治影响力越来越大，香港与下行中的中国经济联系也越来越紧密。穆迪担心，香港的各大机构可能会丧失一部分独立自主的权力。今年3月，穆迪已经把中国的信用评级展望由"稳定"调整为"负面"。这预示着穆迪有可能要下调中国的信用评级。</p>
-<p>
-穆迪公布了有关消息后，香港官方立即以反驳回应。据《南华早报》报道，香港财政司司长曾俊华认为穆迪的评估结果"完全错误"，政府并不认同。他强调，香港"一直努力落实'一国两制'……这已经体现在香港健康的经济和财政状况上"，所以他并不认同穆迪的评估。相反，曾俊华认为未来5年香港经济将"温和"增长，实际上"是时候考虑给香港升级了"。</p>
-<p>
-<b>工业生产增速跌回金融危机水平</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19112801/17516376" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17516376_404,00.jpg" alt="Symbolbild China Industrie Produktion" title="中国工业生产增速已经跌至全球金融危机爆发以来的最低水平"></a>
-<p>中国工业生产增速已经跌至全球金融危机爆发以来的最低水平</p>
-</div>
-<p>从中国官方公布的最新经济数据来看，穆迪的担心并不是没有道理。本周六，中国国家统计局公布的数字显示，中国工业生产增速已经跌至全球金融危机爆发以来的最低水平。相关统计数据显示，2016年1-2月份，规模以上工业增加值同比实际增长5.4 %，这是2008年11月以来的最低增长水平。</p>
-<p>
-国家统计局工业司高级统计师江源解释说，造成工业生产规模增速下降的原因一是外需低迷，出口降幅扩大；二是部分高耗能行业和传统行业生产增速回落；三是烟草行业生产大幅下降。1-2月份烟草行业增加值同比下降15.6%，影响全国工业增速回落0.7个百分点。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%85%B1%E6%97%A0%E6%B3%95%E6%88%98%E8%83%9C%E7%BB%8F%E6%B5%8E%E5%AD%A6%E8%A7%84%E5%BE%8B/a-19112151" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中共无法战胜经济学规律</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五的德语报刊，剖析了中国当前的货币政策困境，还关注了一名会说中文的德国滑雪新星。 (11.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%A6%81%E5%B4%A9%E7%9B%98%E4%B8%8D%E8%A6%81%E6%80%95/a-19107249" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国经济要崩盘？不要怕！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四的德语报刊，分别关注了危机四伏的中国经济以及雄心勃勃的扶贫计划。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%81%E6%89%8D%E6%98%AF%E6%9C%AA%E6%9D%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E7%9A%84%E4%B8%BB%E5%8A%9B%E5%86%9B/a-19106021" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁才是未来中国消费的主力军？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国到底有多少人手里有护照？到底有多少人是真正的“中产阶级”？他们手中的钱又花在什么地方？这些都是金融机构高盛集团最新研究报告关注的内容。其中有很多数据远远超乎人们的想象。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%8C%E6%9C%88%E5%87%BA%E5%8F%A3%E8%B7%8C%E5%B9%857%E5%B9%B4%E6%9C%80%E9%AB%98/a-19101472" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国二月出口跌幅7年最高</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国试图为经济奠定新的基石。外贸数据显示，这一转型必须更快实现才行。随着全球对“中国制造”的需求量减少，中国今年二月的外贸额又一次大幅下跌。 (08.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-江源分析称，1-2月份工业生产增速出现回落，有产业结构处于调整期、工业经济企稳的基础还不牢固的原因，也有季节性波动的因素。但包括航空、航天器、设备制造业以及运动型多用途乘用车（SUV）、智能手机和工业机器人在内的高技术产业和符合消费升级方向的新兴产品仍保持了较快的增长速度。</p>
-<p>
-与此同时，中国政府促进内需消费的政策看上去已经初有成效。中国国家统计局周六也同时公布了2016年年初社会消费品零售总额数据。相关数据显示，1-2月份社会消费品零售总额同比增长10.2%，仍然保持了两位数的增长率。国家统计局贸易外经司高级统计师蔺涛在解读相关数据时表示，推进消费品零售总额增长的主要原因包括网上零售继续快速增长；餐饮收入增速稳中有升；体育与娱乐用品类、文化消费类商品销售情况较好。另外，与住房相关的部分商品增速加快。增速大幅回落的商品为汽车、家用电器和音像器材类商品。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19112801/18832022" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18832022_401,00.jpg" alt="China Börse in Fuyang" title="周小川：所有的突发事件过后都会有一个逐渐回归的过程"></a>
-<p>周小川：所有的突发事件过后都会有一个逐渐回归的过程</p>
-</div> <p>
-<b>周小川牌"定心丸"</b></p>
-<p>
-面对与中国经济相关的各种担忧，中国银行行长周小川及其团队在两会期间举行题为"金融改革与发展"的记者会。 周小川表示，中国未来还是会采用比较稳健的货币政策。在国际国内没有重大经济金融风波的情况下，中国会会保持稳健的货币政策，没有必要采用过度的货币政策刺激的办法来实现经济的增长目标。</p>
-<p>
-这位中国最高金融机构的领导人物表示，在实施稳健的货币政策，让其他宏观调控政策予以配合的情况下，"不必采取额外的措施"。针对目前中国一线城市房价飞涨的现状，周小川表示，房价的价格目前已经出现"很大的分化"，毕竟中国是个非常大的国家，各个地方各个城市"非常不一样"，所以出现了很大的分化。但从全国总的平均来看，房地产仍旧面临着比较大的去库存压力。</p>
-<p>
-谈及金融领域面对的挑战和人民币所的贬值压力，周小川表示，"没有必要急着去买美元"。因为无论是中国金融市场，股票市场的波动，还是欧洲和日本的量化宽松政策，所有的突发事件过后都会有一个逐渐回归的过程。市场会更加注重更基本的经济分析。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
