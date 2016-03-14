@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_vietnam_denounce_china" target="bbc-mirror">越南抗议人士纪念中越“南沙海战”28周年</a>
+</h2>
+<p>越南示威者周一（14号）在首都河内发起游行纪念1988年的“中越南沙海战”，并谴责中国在南海问题上的主张。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160314_coc_china_two_session" target="bbc-mirror">大家谈中国：放过申纪兰大妈和毛新宇老弟</a>
+</h2>
+<p>放过申纪兰大妈、毛新宇老弟吧！年年的两会大家都有笑话看。可是谁又真正参政议政了呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160314_vid_tangshan_pollution_flower_expo" target="bbc-mirror">视频：唐山市民谈园博会与治理污染</a>
 </h2>
 <p>2016年世界园艺博览会将于四月底在唐山举行。 而作为工业重镇，唐山的空气质量长期在相关官方数据中处于下游甚至倒数位置。 园BBC中文网也走进唐山市曹妃甸区，访问街头市民，探索这座转型中的工业城市。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>台湾总统当选人蔡英文所属的民主进步党现在为国会第一大党，蔡英文日前也提到“有真相才有和解”，对于完整还原69年前的二二八事件，及随后长达数十年的“白色恐怖”时期的历史真相呼声在台湾再次掀起。BBC记者萧霭君报道：</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备启用新驻华大使横井裕</a>
 </h2>
@@ -45,13 +57,13 @@
 </h2>
 <p>香港南华早报集团召开特别股东大会，与会小股东称会上一致赞成向阿里巴巴出售《南早》等媒体业务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_malaysia_australian_reporters_detained" target="bbc-mirror">马来西亚短暂拘捕质问纳吉布总理的澳洲记者</a>
 </h2>
 <p>一名澳大利亚记者和他的摄影师因试图就贪腐问题向马来西亚总理纳吉布提问，被马来西亚当局短暂拘捕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_ankara_bombing_erdogan" target="bbc-mirror">土耳其总统：自杀炸弹攻击只会强化打击恐怖主义决心</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_germanwing_crash" target="bbc-mirror">德国之翼坠机调查：飞行员病情“应该透露”</a>
 </h2>
 <p>2015年3月德国之翼坠机事故调查人员呼吁，涉及公众安全时，医生应该透露飞行员的健康问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_china_miners_protest" target="bbc-mirror">观察：黑龙江国企煤矿欠薪省长为何不知情？</a>
-</h2>
-<p>本次黑龙江省省长陆昊就国企煤矿工人欠薪问题言论的大转变，算是中国两会报道中出现的意外内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_miner_protest" target="bbc-mirror">黑龙江煤矿工人讨薪 省长陆昊出面“灭火”</a>
-</h2>
-<p>正在北京参加中国全国“两会”的黑龙江省长陆昊周六（3月12日）召开紧急会议，承认该省最大国企龙煤集团目前仍拖欠职工工资，这与他一周前否认当地矿工上街讨薪的说法出现180度的转弯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
