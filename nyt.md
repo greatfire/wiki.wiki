@@ -116,13 +116,13 @@
 </h2>
 <p>时尚的灵感来源多种多样。这一季，顶着奇怪波波头、脸上画着奇怪腮红的时尚作者琳恩·耶格尔出人意料成为灵感缪斯。在刚结束的时尚月，她一次次看见自己的化身走在秀台上。                    Monica Schipper/Getty Images                    今年2月，琳恩·耶格尔在纽约Chromat的2016年秋装时装秀上。                                        Firstivew                    模特凯蒂·摩尔在纽约时装周期间为亚历山大·王的时装秀揭幕。                    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160313/t13developments/" target="nyt-mirror">解开迪伦谜团？鲍勃·迪伦秘密档案公诸于世</a>
 </h2>
 <p>多年来，谣传迪伦存有一份秘密档案，记录其创作生涯。如今证明确有其事，并于近期由美国一个组织以千万美元获得。该档案将为研究这位唱作人的作品提供难以估量的资料。                Shane Brown for The New York Times                来自鲍勃·迪伦档案。                                                        （左）1964年纽约，鲍勃·迪伦在工作。（右）档案中的材料。                                        via the Bob Dylan Ar...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160313/c13results/" target="nyt-mirror">克鲁兹卢比奥各胜一州，下周二迎真正考验</a>
 </h2>
