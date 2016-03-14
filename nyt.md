@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160314/c14chinadebt/" target="nyt-mirror">应对坏账问题，中国考虑银行债务打包出售</a>
+</h2>
+<p>中国央行行长周小川将提议允许银行把不良贷款出售给投资者，促进资金周转速度。但他同时表示这项提议尚处在试点阶段，并将吸取2008年金融危机的教训。                Mark Schiefelbein/Associated Press                中国人民银行行长周小川周六表示，证券化项目将会适度进行，并且受到严密监督。                北京——中国正在探索新办法，以应对不断增长的企业坏账。不过，中国央行负责人在周六试图消除人们的担忧，即这项计划只会把负担转移到中国巨大的经济体中的其他部分。中国人民银行行长周小川表示，在这项初步的提议之下，中国官员将允...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/cc14post/" target="nyt-mirror">“晒娃”前先问问孩子怎么想（英文）</a>
 </h2>
 <p>研究显示，青少年对父母如何在网络上分享关于自己的信息感到“特别担忧”。什么能发什么不能发，他们希望父母能先征询自己的意见。（中文网欢迎读者试译本文。）                Getty Images                                摘要：最新研究显示，10-17岁的孩子“特别担忧”父母如何在网络上分享关于自己的信息。另外大部分孩子也认为关于在社交媒体上发布什么样的内容，应该同父母间有一份“君子协定”。Recently, university researchers asked children and parents to describe the rul...</p>
@@ -110,7 +116,7 @@
 </h2>
 <p>112岁零178天的克里斯托尔打破吉尼斯纪录，成为世界上最长寿的男人。经历了两次世界大战的他也是目前最长寿的纳粹大屠杀幸存者。（中文网欢迎读者试译本文。）                Dvir Rosen/Guinness World Records, via Associated Press                克里斯托尔（中）与世界吉尼斯纪录认证官马可·弗里加蒂（右）在位于以色列的家中。                摘要：周五，吉尼斯世界纪录宣布，112岁零178天的伊斯雷尔·克里斯托尔(Israel Kristal)被认证为世界上最长寿的男人。1903年出生在波兰的克里斯托...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160313/c13chinatrump/" target="nyt-mirror">特朗普称天安门事件为“骚乱”再遭批评</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160311/c11debate/" target="nyt-mirror">共和党佛州辩论会，特朗普“毫发未损”</a>
 </h2>
 <p>本场辩论会是克鲁兹、卢比奥等挑战特朗普的为数不多的机会。但他们放弃了猛攻策略，转而展示庄重严肃的形象。下周二，佛罗里达州、俄亥俄州五州将举办关键性的初选。迈阿密——在举行过11场对抗性极强的辩论后，唐纳德·特朗普(Donald Trump)的两个主要对手，在周四晚间基本上放弃了猛烈攻击他的策略，而是选择在共和党下周举行一轮重要的初选之前，利用这场最后的对决展示自己庄重严肃的形象，并在贸易、就业和以色列等问题上宣扬保守派立场。德克萨斯州参议员泰特·克鲁兹(Ted Cruz)和佛罗里达州参议员马尔科·卢比奥(Marco Rubio)放弃了就贸易和移民问题对特朗普发起挑战的好机会，大体上保持克制，没...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160311/c11myanmar/" target="nyt-mirror">昂山素季亲信被提名为缅甸总统候选人</a>
-</h2>
-<p>缅甸民盟提名69岁的廷觉为总统候选人，他曾是昂山素季的同学，目前为其慈善基金工作。受宪法限制，昂山素季无法出任总统，但民盟强调新总统将听命于她。                Lauren Decicca/Getty Images                缅甸内比都，周四，缅甸全国民主联盟的议会成员正在等待党内公布总统提名人选。                                    Aung Shine Oo/Associated Press                    69岁的吴廷觉（U Htin Kyaw）是缅甸全国民主联盟于周四公布的两名总统提名人选之一。...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
