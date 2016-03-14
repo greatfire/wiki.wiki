@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160314_vid_tangshan_pollution_flower_expo" target="bbc-mirror">视频：唐山市民谈园博会与治理污染</a>
+</h2>
+<p>2016年世界园艺博览会将于四月底在唐山举行。 而作为工业重镇，唐山的空气质量长期在相关官方数据中处于下游甚至倒数位置。 园BBC中文网也走进唐山市曹妃甸区，访问街头市民，探索这座转型中的工业城市。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_white_terror_years" target="bbc-mirror">受难者遗稿解密：重新检视台湾白色恐怖时期</a>
 </h2>
 <p>台湾总统当选人蔡英文所属的民主进步党现在为国会第一大党，蔡英文日前也提到“有真相才有和解”，对于完整还原69年前的二二八事件，及随后长达数十年的“白色恐怖”时期的历史真相呼声在台湾再次掀起。BBC记者萧霭君报道：</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_china_miner_protest" target="bbc-mirror">黑龙江煤矿工人讨薪 省长陆昊出面“灭火”</a>
 </h2>
 <p>正在北京参加中国全国“两会”的黑龙江省长陆昊周六（3月12日）召开紧急会议，承认该省最大国企龙煤集团目前仍拖欠职工工资，这与他一周前否认当地矿工上街讨薪的说法出现180度的转弯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_scottish_independence_relaunch" target="bbc-mirror">苏格兰首席部长斯特金：将重启独立倡议</a>
-</h2>
-<p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
