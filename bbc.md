@@ -45,7 +45,7 @@
 </h2>
 <p>中国官方新华社出现严重错误，一篇报道出现“中国最后领导人习近平”的字样，随后对外发出通知，更正为“中国最高领导人习近平”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_japan_parties_merge_taiwan" target="bbc-mirror">日二政党合组 ” 民进党 ” 台民进党表祝福</a>
 </h2>
