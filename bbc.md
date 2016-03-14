@@ -21,7 +21,7 @@
 </h2>
 <p>这样与碰巧“撞名”的巧合，其实不只发生在台湾，中国大陆与香港也都有名为“民进党”的政党。 但是不同于世界性的政党“绿党”，这四个“民进党”完全不相干。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_turkey_air_strike" target="bbc-mirror">安卡拉爆炸：土耳其空袭库尔德反叛力量</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>福岛人依然有家不能归。有科学家说，辐射危害被夸大了。难道，地震海啸核灾难的悲剧也被人为、毫无必要地搞得更严重了？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_thailand_gas_leak" target="bbc-mirror">泰国曼谷银行气体泄漏导致八人死亡</a>
 </h2>
