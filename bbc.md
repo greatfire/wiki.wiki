@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备任用新驻华大使横井裕</a>
+</h2>
+<p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
 <p>香港南华早报集团召开特别股东大会，与会小股东称会上一致赞成向阿里巴巴出售《南早》等媒体业务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_scottish_independence_relaunch" target="bbc-mirror">苏格兰首席部长斯特金：将重启独立倡议</a>
 </h2>
 <p>苏格兰国家党（SNP）党魁斯特金在春季党代表大会中表示，将启动新一波苏格兰独立运动，但不会“恫吓”选民支持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_japan_china_impression" target="bbc-mirror">观察：中日恢复政治交流无助日本民间改善对华感情</a>
-</h2>
-<p>尽管中日外交接触恢复，日本内阁府最新调查称，民间对中国感情继续恶化，引起日本内外纷纷关注和议论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
