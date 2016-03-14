@@ -110,7 +110,7 @@
 </h2>
 <p>连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。                Ahn Young-Joon/Associated Press                屏幕上呈现着韩国围棋大师李世石和谷歌人工智能程序AlphaGo对弈的场景。                连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。相关文章:人工智能再显身手，谷歌AlphaGo战胜李世石人类又输给了AI，这次是围棋（英文）纽约时报中文网 国际...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160313/cc13xp-oldest/" target="nyt-mirror">112岁纳粹集中营幸存者破长寿纪录（英文）</a>
 </h2>
