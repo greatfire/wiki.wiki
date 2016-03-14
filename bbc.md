@@ -21,7 +21,7 @@
 </h2>
 <p>中国经济增速下行，突出表现在工业产能大量过剩、对外出口显著下降、“僵尸企业”不断增加、中小企业倒闭、资本外逃有增无减、失业人数快速增加等。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160314_fooc_jp_fukshima" target="bbc-mirror">记者来鸿：福岛禁区—杯弓蛇影吓唬人？</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>地方官员证实，泰国曼谷一家银行在检修消防系统时发生气体泄漏，造成至少八人死亡、七人不适送医。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_vietnam_denounce_china" target="bbc-mirror">越南抗议人士纪念中越“南沙海战”28周年</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>土耳其首都安卡拉周日发生汽车炸弹爆炸事件，造成至少34人死亡。土耳其总统埃尔多安发誓要让恐怖主义“臣服”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_refugee_teacher_award" target="bbc-mirror">前难民赢得百万美金“全球教师奖”</a>
 </h2>
