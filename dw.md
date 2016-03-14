@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ICgL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国回击美国：你的人权状况也不怎么样</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周，美国牵头并与其他11个国家在联合国人权理事会批评了中国关押律师及活动人士等压制人权的行为。周一（3月14日），中国国务院举行的一次多由国内记者参加的新闻会上，四名政府背景的学者指出，美国对中国人权状况的批评不无"虚伪"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%AE%E8%A7%86%E8%AE%A4%E7%BD%AA%E7%91%9E%E5%85%B8%E4%BA%BA%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%A2%AB%E9%A9%B1%E9%80%90/a-19003985" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">央视“认罪”瑞典人权人士被驱逐</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>"中国维权紧急援助组"的发言人表示，近日在央视“认罪”的彼得·达林于周一被中国当局驱逐出境，前往瑞典。这一消息得到瑞典大使馆的证实。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8A%9D%E5%8A%A0%E5%93%A5%E7%9A%84%E6%9A%B4%E5%8A%9B%E8%AD%A6%E5%AF%9F/a-19066122" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">芝加哥的暴力警察</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>芝加哥城的南部多为黑人居住，社会问题很多，其中包括警察暴力。而暴力加剧黑人群体同白人警察之间的矛盾。 (22.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%82%BC%E5%BF%B5%E6%BC%94%E5%8F%98%E4%B8%BA%E6%9A%B4%E5%8A%9B-%E5%BC%97%E6%A0%BC%E6%A3%AE%E5%B0%8F%E9%95%87%E8%BF%9B%E5%85%A5%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81/a-18637740" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">悼念演变为暴力 弗格森小镇进入紧急状态</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国小镇弗格森举行默哀和悼念仪式，纪念一年前黑人少年布朗被一名警察开枪打死。活动结束后，警察和示威者间发生枪击事件。晚些时候，弗格森小镇宣布进入紧急状态。 (10.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E9%AB%98%E5%AE%98%E6%9C%9B%E4%B8%AD%E5%9B%BD%E6%94%B9%E5%96%84%E4%BA%BA%E6%9D%83-%E7%A1%AE%E4%BF%9D%E4%B9%A0%E5%A5%A5%E4%BC%9A%E9%9D%A2%E6%88%90%E5%8A%9F/a-18649104" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美高官望中国改善人权 确保习奥会面成功</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平及美国总统奥巴马将于下月在美国举行会晤。美国国务院助理国务卿表示，中国必须改善人权记录才能确保奥习会面成功。 (14.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+中国社会科学院人权研究中心主任刘海年表示，欧洲的难民潮源于美国在中东地区的军事行动，这一背景下，很多人被迫离开自己的"美丽家园"。他指出，"那些包括'伊斯兰国'在内的恐怖组织，难道不是美国促使其坐大吗？"</p>
+<p>
+刘海年还说，再看美国本土正面临严重的种族主义问题，仅在2015年警察就射杀了大约1000人，"其中大多数为有色人种"。</p>
+<p>
+天津南开大学人权研究中心副主任常建也在会上表示，美国的选举制度越来越多地受到政治行动委员会的控制，而这些组织是受到大企业赞助的，这一背景下，"普通百姓参与竞选的可能性越来越小。" 不过，常建没有提及中国国内受到严格控制的政治制度，中共自1949年建立统治制度以来就一直是执政党。</p>
+<p>
+在问到中国自己的人权状况时，常建说，他本次谈论的话题不是中国、而是美国，但他表示，中国不会惧怕承认自己的问题。</p>
+<p>
+常建和刘海年都回避答复央视播放嫌疑人承认"罪行"这一问题。在央视"认罪"的嫌疑人经常涉及敏感的人权案件。</p>
+<p>
+刘海年承认有些网站在国内"可能"被封锁或被删除，但他表示，这一做法是为了保护年轻人不受色情、赌博以及贩毒的侵害。他说，"我真的非常担心我的孙子们，我希望他们能在一个健康的环境中长大成人。以上不良信息必须删除。"</p>
+<p>
+在问到中国媒体为什么不能像美国媒体那样严厉批评国内的人权状况，刘海年对此避而不答，而是批评美国记者对中国只具备单一的批评视角："他们对中国的报道不多，但非常负面。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ICgb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被欠薪？矿工不愿意！</a>
 </h2>
 <p>
@@ -47,7 +114,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICSF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊多梅尼难民营的“白色钢琴”</a>
 </h2>
@@ -989,37 +1056,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IBpu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兴奋剂丑闻不断 都是米屈肼惹的祸</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国际冬季两项联盟（IBU）遇到的兴奋剂嫌疑案例越来越多。俄罗斯选手拉特波夫（Eduard Latypow）已经是今年冬季第三位兴奋剂检测结果呈阳性的运动员。周四，俄罗斯冬季两项联盟（RBU）在莫斯科公布了这位违禁选手的名字。据该机构称，这位2015年的青年世界杯冠军被检测出使用了目前已经被禁止的米屈肼（Meldonium）。不久之前，同样来自俄罗斯的世界级网球明星莎拉波娃也是栽在这种违禁药物上。而今年1月，国际冬季两项联盟已经查处两个类似的案例：乌克兰选手迪申科（Artem Tyschtschenko）和他的队友阿布拉莫娃（Olga Abramowa）也被查出使用了这种促进心脏供血功能的药品成分。这几位运动员都受到了暂时禁赛的惩罚。</p>
-<p>
-<b>通过测谎检查</b></p>
-<p>
-此前曝光的消息称，俄罗斯速度滑冰协会多年来大量购买了米屈肼。但该协会主席克拉夫特索夫（Aleksej Krawtsow）则怀疑最近一系列兴奋剂丑闻是一场阴谋。本周初被查出使用米屈肼的世界冠军库利什尼科夫（Pawel Kulischnikow）和其他运动员也已经通过了测谎仪的检查，证明他们没有说谎。</p>
-<p>
-"去年10月，所有的运动员、医生、教练员都已经得到通知，这种药物从1月份开始被列入违禁药品的名单，不能再使用了。从那时起，我们就没有再订购过这一药物。当时所有剩余下来的药物，都已经收集销毁了"，克拉夫特索夫在接受荷兰NOS电视台采访时解释道。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19111742/19105876" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19105876_404,00.jpg" alt="Eisschnellläufer Pawel Alexandrowitsch Kulischnikow" title="俄罗斯速滑运动员库利什尼科夫"></a>
-<p>俄罗斯速滑运动员库利什尼科夫</p>
-</div>
-<p>"我们目前正在对两种可能性进行调查。第一种不太可能成立，那就是实验室结果错误。第二种就是，身边的人有意给他们使用了这种药物，以拖他们下水。我们已经掌握的相应的线索，更多内容我现在还不能透露"，克拉夫特索夫说。500米速滑世界纪录保持者库利什尼科夫和埃利斯特拉多夫（Semen Elistratow）都已经通过了测谎仪的测验。结果显示，他们没有有意地使用这一药物。</p>
-<p>
-<b>阿雷加维已"定罪"</b></p>
-<p>
-早在周三，来自埃塞俄比亚、曾代表瑞典取得女子1500米金牌的阿雷加维（Abeba Aregawi）使用米屈肼的违禁行为已经被认定。这位运动员的经理人赫尔蒙斯（Jos Hermens）对瑞典SVT电视台表示，在A瓶尿检呈阳性之后，对B瓶的检查结果也与之相符。阿雷加维是在1月份的兴奋剂检测中被发现使用米屈肼的。这位25岁的运动员在服用该药品时，认为它只是一种维生素药片。"她对所有为她而感到失望的人表示道歉"，赫尔蒙斯说。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
