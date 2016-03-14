@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 普京表示，俄军可望在周二开始撤离。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_china_relations_tsai" target="bbc-mirror">观察：台湾认同变化与520后的两岸关系</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>福岛人依然有家不能归。有科学家说，辐射危害被夸大了。难道，地震海啸核灾难的悲剧也被人为、毫无必要地搞得更严重了？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_thailand_gas_leak" target="bbc-mirror">泰国曼谷银行气体泄漏导致八人死亡</a>
 </h2>
