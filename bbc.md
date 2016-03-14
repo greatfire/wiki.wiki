@@ -63,7 +63,7 @@
 </h2>
 <p>刚刚在德国地方选举中失利的德国总理默克尔坦言，她所在的党派经历了“困难的一天”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_ana_china_miner_protest" target="bbc-mirror">观察：双鸭山矿工讨薪示威的背后是什么？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>福岛人依然有家不能归。有科学家说，辐射危害被夸大了。难道，地震海啸核灾难的悲剧也被人为、毫无必要地搞得更严重了？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_thailand_gas_leak" target="bbc-mirror">泰国曼谷银行气体泄漏导致八人死亡</a>
 </h2>
