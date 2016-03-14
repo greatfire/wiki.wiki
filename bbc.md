@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_myanmar_president_election" target="bbc-mirror">缅甸国会投票选总统 吴廷觉可望当选</a>
+</h2>
+<p>缅甸官员表示，国会将由3位候选人中选出下任总统，与诺贝尔和平奖得主昂山素姬关系密切的吴廷觉获看好将当选。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_greece_macedonia_migrants" target="bbc-mirror">滞留希腊近千难民渡河“闯关”进入马其顿</a>
+</h2>
+<p>滞留在希腊边界的数以百计的难民离开自己的临时营地，绕过边界铁丝隔离墙进入马其顿。马其顿警方将这些难民拘留，准备遣返希腊。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">普京下令俄军撤离叙利亚 称“目的已达到”</a>
 </h2>
 <p>俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 普京表示，俄军可望在周二开始撤离。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>地方官员证实，泰国曼谷一家银行在检修消防系统时发生气体泄漏，造成至少八人死亡、七人不适送医。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_vietnam_denounce_china" target="bbc-mirror">越南抗议人士纪念中越“南沙海战”28周年</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备任用新驻华大使横井裕</a>
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日媒：东京准备任命横井裕为新驻华大使</a>
-</h2>
-<p>周一（3月14日），日本多家主流传媒报道了日本政府将任命驻土耳其大使横井裕出任新驻华大使的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司通过阿里巴巴并购案</a>
-</h2>
-<p>香港南华早报集团召开特别股东大会，超过99%股数赞成向阿里巴巴出售《南早》等媒体业务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
