@@ -39,7 +39,7 @@
 </h2>
 <p>未来的民进党政府将如何处理两岸关系、又会如何在“维持现状”的基础上作出符合新民意趋势的调整？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_china_xinhua_xi" target="bbc-mirror">新华社报道出错 称习近平“中国最后领导人”</a>
 </h2>
