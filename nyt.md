@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160314/t14kidney/" target="nyt-mirror">肾脏移植出现重大突破，配型不合不再是问题</a>
+</h2>
+<p>等待匹配肾源的患者当中，有约一半带有会攻击移植器官的抗体。在一项“具有革命性意义的”研究中，研究人员找到了克服配型不合的办法，而且它可能也适用于肝脏和肺移植。                William Widmer for The New York Times                新奥尔良的克林特·史密斯接受了一项程序，改变了他的免疫系统，使其身体接受了配型不合的供体肾。他说，这“改变了我的生活”。                移植排队名单上成千上万的患者痛苦地等待着匹配的肾源，但他们很可能永远等不到那一天——因为他们的免疫系统会排斥几乎所有移植器官。而今，在一项被专家们誉为“...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160314/t14pingpong/" target="nyt-mirror">“喜剧乒乓”，一位北京女孩与美国大叔的奇缘</a>
 </h2>
 <p>吴玥八年前来到纽约，为实现她的“乒乓美国梦”。在她的学生、粉丝、喜剧演员弗雷德兰德的帮助下，她成了美国公民，还将出征今年的巴西奥运会。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    吴玥手握球拍。                       ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160313/tc13alphago/" target="nyt-mirror">围棋人机大战：AlphaGo首负</a>
 </h2>
 <p>连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。                Ahn Young-Joon/Associated Press                屏幕上呈现着韩国围棋大师李世石和谷歌人工智能程序AlphaGo对弈的场景。                连输三场后，韩国棋手李世石在举世瞩目的围棋人机大战第四场中盘下出妙招，最终战胜谷歌人工智能AlphaGo，目前总比分1:3落后。相关文章:人工智能再显身手，谷歌AlphaGo战胜李世石人类又输给了AI，这次是围棋（英文）纽约时报中文网 国际...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160313/cc13xp-oldest/" target="nyt-mirror">112岁纳粹集中营幸存者破长寿纪录（英文）</a>
-</h2>
-<p>112岁零178天的克里斯托尔打破吉尼斯纪录，成为世界上最长寿的男人。经历了两次世界大战的他也是目前最长寿的纳粹大屠杀幸存者。（中文网欢迎读者试译本文。）                Dvir Rosen/Guinness World Records, via Associated Press                克里斯托尔（中）与世界吉尼斯纪录认证官马可·弗里加蒂（右）在位于以色列的家中。                摘要：周五，吉尼斯世界纪录宣布，112岁零178天的伊斯雷尔·克里斯托尔(Israel Kristal)被认证为世界上最长寿的男人。1903年出生在波兰的克里斯托...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
