@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其首都安卡拉周日发生汽车炸弹爆炸事件，造成至少34人死亡。土耳其总统埃尔多安发誓要让恐怖主义“臣服”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_refugee_teacher_award" target="bbc-mirror">前难民赢得百万美金“全球教师奖”</a>
 </h2>
