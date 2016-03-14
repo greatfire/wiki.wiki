@@ -75,7 +75,7 @@
 </h2>
 <p>英国《金融时报》的一篇独家报道将令完成事件重新带入人们的视线。令完成是前中国高官令计划的弟弟。此前，中国政府承认令完成已经逃往美国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_cr_china_economy_3results" target="bbc-mirror">点评中国：中国经济下行将导致的三种政治后果</a>
 </h2>
