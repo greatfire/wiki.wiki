@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_china_relations_tsai" target="bbc-mirror">观察：台湾认同变化与520后的两岸关系</a>
+</h2>
+<p>未来的民进党政府将如何处理两岸关系、又会如何在“维持现状”的基础上作出符合新民意趋势的调整？</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_china_xinhua_xi" target="bbc-mirror">新华社报道出错 称习近平“中国最后领导人”</a>
+</h2>
+<p>中国官方新华社出现严重错误，一篇报道出现“中国最后领导人习近平”的字样，随后对外发出通知，更正为“中国最高领导人习近平”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_japan_parties_merge_taiwan" target="bbc-mirror">日二政党合组 ” 民进党 ” 台民进党表祝福</a>
 </h2>
 <p>这样与碰巧“撞名”的巧合，其实不只发生在台湾，中国大陆与香港也都有名为“民进党”的政党。 但是不同于世界性的政党“绿党”，这四个“民进党”完全不相干。</p>
@@ -39,13 +51,13 @@
 </h2>
 <p>工资发放延期、拖欠社保等问题时有发生，而双鸭山矿工讨薪，可能仅仅是这些问题的冰山一角。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160314_press_ling_wancheng_wealth_gap" target="bbc-mirror">英媒：令完成威胁中美关系·“假分手”凸显贫富差距</a>
 </h2>
 <p>英国《金融时报》的一篇独家报道将令完成事件重新带入人们的视线。令完成是前中国高官令计划的弟弟。此前，中国政府承认令完成已经逃往美国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_cr_china_economy_3results" target="bbc-mirror">点评中国：中国经济下行将导致的三种政治后果</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>放过申纪兰大妈、毛新宇老弟吧！年年的两会大家都有笑话看。可是谁又真正参政议政了呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160314_vid_tangshan_pollution_flower_expo" target="bbc-mirror">视频：唐山市民谈园博会与治理污染</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
 <p>香港南华早报集团召开特别股东大会，与会小股东称会上一致赞成向阿里巴巴出售《南早》等媒体业务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_malaysia_australian_reporters_detained" target="bbc-mirror">马来西亚短暂拘捕质问纳吉布总理的澳洲记者</a>
-</h2>
-<p>一名澳大利亚记者和他的摄影师因试图就贪腐问题向马来西亚总理纳吉布提问，被马来西亚当局短暂拘捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_ankara_bombing_erdogan" target="bbc-mirror">土耳其总统：自杀炸弹攻击只会强化打击恐怖主义决心</a>
-</h2>
-<p>土耳其首都安卡拉周日发生汽车炸弹爆炸事件，造成至少34人死亡。土耳其总统埃尔多安发誓要让恐怖主义“臣服”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
