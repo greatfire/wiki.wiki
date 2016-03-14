@@ -17,6 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ID47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新消息：俄总统下令从叙利亚撤兵</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据国际文传电讯社报道，普京表示俄军在叙利亚的绝大部分任务已经完成。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ID3d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三州选举过后几家欢喜几家愁</a>
 </h2>
 <p>
@@ -873,47 +884,6 @@ rechts
 谈及金融领域面对的挑战和人民币所的贬值压力，周小川表示，"没有必要急着去买美元"。因为无论是中国金融市场，股票市场的波动，还是欧洲和日本的量化宽松政策，所有的突发事件过后都会有一个逐渐回归的过程。市场会更加注重更基本的经济分析。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IC4i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普台上演讲取消 台下乱成一团</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国共和党总统候选人唐纳德·特朗普（Donald Trump）11日取消了在芝加哥伊利诺伊大学的竞选活动。在此之前，他的支持者和反对派在此发生激烈冲突，双方互殴推搡。众多示威者闯入特朗普计划举行竞选活动的大厅，一些人撕毁了
-<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E5%8A%BF%E5%A4%A7%E6%B6%A8-%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E6%80%A5%E8%B7%B3%E8%84%9A/a-19094955">特朗普的竞选</a>宣传广告。电视画面显示，携带防暴装备的警察从大厅内带走示威者。据美国电视新闻网CNN报道，大厅内聚集了大约8500至1万人，大厅外也有一些反对种族主义人士举行反对特朗普的抗议活动。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112660/19112536" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19112536_404,00.jpg" alt="USA Protest gegen Donald Trump in Chicago" title="特朗普的反对者在芝加哥举行抗议"></a>
-<p>特朗普的反对者在芝加哥举行抗议</p>
-</div>
-<p>特朗普的竞选团队称，活动场所内外均出现抗议活动时，特朗普尚未出现在大厅。在安全部门的劝阻下，他决定放弃此次竞选活动。这位地产大亨周五（3月11日）早些时候在圣路易斯发表演讲时就曾多次被抗议者的呼声打断。<br></p>
-<p>
-<b>民粹主义的演说</b></p>
-<p>
-在过去几周的党内初选竞选活动中，没有人像特朗普这样一再发表如此偏激的反穆斯林，反移民和歧视妇女的言论。如今的特朗普已经从最初的冷门人物，成为共和党总统竞选人中的热门人选。</p>
-<p>
-下周二（3月15日）伊利诺伊州、俄亥俄州和佛罗里达州将举行初选。这些地方的投票结果可能具有举足轻重的作用。因为获胜者将获得这三个州夏季提名党代会上的所有党代表票。目前，特朗普以大约100张党代表票领先于其他候选人如参议员特德·克鲁兹（Ted Cruz）、马可·鲁比奥（Marco Rubio）和州长约翰·卡西奇（John Kasich）。如果特朗普在俄亥俄州和佛罗里达州选举获胜，他的共和党总统候选人地位可以说将是
-<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E5%8A%BF%E5%A4%A7%E6%B6%A8-%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E6%80%A5%E8%B7%B3%E8%84%9A/a-19094955">几乎无悬念</a>。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112660/19112475" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19112475_404,00.jpg" alt="USA Republikaner Vorwahlen Donald Trump Geste" title="特朗普已经成为共和党总统竞选人中的热门人选"></a>
-<p>特朗普已经成为共和党总统竞选人中的热门人选</p>
-</div> <p>
-<b>鲁比奥-卡西奇联盟</b></p>
-<p>
-据鲁比奥的一位密友说，为了打败69岁的特朗普，鲁比奥和卡西奇共同商定：在俄亥俄州鼓动鲁比奥的追随者投州长卡西奇的赞成票，为他创造战胜特朗普的机会。而在鲁比奥的家乡佛罗里达州，则动员卡西奇的支持者将票投给参议员鲁比奥。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
