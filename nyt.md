@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160314/t14pingpong/" target="nyt-mirror">“喜剧乒乓”，一位北京女孩与美国大叔的奇缘</a>
+</h2>
+<p>吴玥八年前来到纽约，为实现她的“乒乓美国梦”。在她的学生、粉丝、喜剧演员弗雷德兰德的帮助下，她成了美国公民，还将出征今年的巴西奥运会。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    吴玥手握球拍。                       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/c14andaman/" target="nyt-mirror">反制中国海上活动，印度日本在印度洋联手</a>
 </h2>
 <p>印度和日本计划在印度洋安达曼和尼克巴群岛合作建设电厂，这是印度首次接受外国对该群岛的投资。该群岛扼守马六甲海峡西北端，战略意义非同一般。                Gautam Singh/Associated Press                安达曼和尼科巴群岛，该群岛被视作对抗中国在该地区日益增加的影响力的重要优势。日本提议在其中一座岛屿建造发电厂。                                    Deshakalyan Chowdhury/Agence France-Presse — Getty Images                    位于南...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160313/cc13xp-oldest/" target="nyt-mirror">112岁纳粹集中营幸存者破长寿纪录（英文）</a>
 </h2>
 <p>112岁零178天的克里斯托尔打破吉尼斯纪录，成为世界上最长寿的男人。经历了两次世界大战的他也是目前最长寿的纳粹大屠杀幸存者。（中文网欢迎读者试译本文。）                Dvir Rosen/Guinness World Records, via Associated Press                克里斯托尔（中）与世界吉尼斯纪录认证官马可·弗里加蒂（右）在位于以色列的家中。                摘要：周五，吉尼斯世界纪录宣布，112岁零178天的伊斯雷尔·克里斯托尔(Israel Kristal)被认证为世界上最长寿的男人。1903年出生在波兰的克里斯托...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160313/c13chinatrump/" target="nyt-mirror">特朗普称天安门事件为“骚乱”再遭批评</a>
-</h2>
-<p>1990年特朗普在采访中称中国政府派军队镇压天安门示威“显示出强大的力量”。本周他为自己辩护，否认为专制背书，但他将事件称为“骚乱”，引发新一轮批评。                Peter Charlesworth/LightRocket, via Getty Images                要求民主和消除腐败的抗议者占据北京的天安门广场六周，直到军队在6月3日深夜到4日凌晨开进北京，进行镇压，有成百上千人在这个过程中死亡。                香港——在上周四举行的共和党总统候选人辩论中，唐纳德·J·特朗普(Donald J. Trump)被迫就他早年对中国政府19...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
