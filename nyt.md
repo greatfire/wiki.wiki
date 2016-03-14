@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14chinango/" target="nyt-mirror">在华境外NGO命运或迎转机？</a>
+</h2>
+<p>中国政府曾发布管理法案草案，强化对在华境外NGO的控制，但该法案至今仍在审议。相关人士猜测，政府可能正重新考量立法对教育、环境等国际合作带来消极影响。                How Hwee Young/European Pressphoto Agency                2011年，参与珍·古道尔研究所青年计划“根与芽”的志愿者在内蒙古一座农场种植树苗，帮助防治荒漠化。                                    Ng Han Guan/Associated Press                    在3月4日的新闻发布会上，全国人大发...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160314/c14db-hotels/" target="nyt-mirror">安邦保险拟65亿美元收购黑石豪华酒店资产</a>
 </h2>
 <p>收购纽约华尔道夫酒店后，中国安邦保险集团继续押注美国高端住宿服务，消息称它将以65亿美元接手黑石旗下的豪华酒店资产。除房地产外，安邦还在积极投资美国其他行业。                Suzanne DeChillo/The New York Times                曼哈顿中央公园附近的JW万豪埃塞克斯之家酒店。                香港——华尔道夫(Waldorf Astoria)的中国老板正在增加对美国高端住宿服务的押注幅度。据一名无权发表评论的消息人士透露，黑石集团(Blackstone Group)同意以65亿美元的价格出售几个月前刚买下的战略酒店及度...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160311/c11trumpkids/" target="nyt-mirror">特朗普越来越“少儿不宜”，美国父母很难堪</a>
 </h2>
 <p>2016年的美国选举已经充斥着各种粗俗刻薄的言行，但最让美国父母头痛的，还要数特朗普。当他公然谈论自己性器官的时候，一些家长不得不让小孩从电视机前走开。                Bryan Anselm for The New York Times                米肖夫妇和两个儿子住在新泽西州梅普尔伍德。托马斯（左）8岁，马库斯13岁。米肖说托马斯告诉他，他担心如果唐纳德·特朗普当选总统，就会“把种族主义带回来”。                                    Andrew Renneisen for The New York Times     ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160311/c11prexy/" target="nyt-mirror">加拿大总理“破冰”访美，与奥巴马谈减排合作</a>
-</h2>
-<p>加拿大总理特鲁多与美国总统奥巴马在白宫会面，共同宣布了减少甲烷排放的承诺。他们还将讨论军事合作、恐怖主义等议题。美加曾因环境政策矛盾而疏远。华盛顿——加拿大总理贾斯汀·特鲁多(Justin Trudeau)周四与奥巴马总统举行会晤，这是加拿大领导人19年来首次正式访问美国。这一外交荣誉之所以成为可能，还要部分归因于为对抗气候变化而加强合作的新承诺。奥巴马和特鲁多周四早晨宣布了减少甲烷排放的新承诺。甲烷会造成地球变暖，天然气中含有这种化学物质，其变暖效应约为二氧化碳的25倍，它可能从油气井和管道中泄漏出来。两位领导人在联合声明中承诺，两国将“在未来几十年中，在低碳全球经济领域发挥国际领导作用”。...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

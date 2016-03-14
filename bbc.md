@@ -27,7 +27,7 @@
 </h2>
 <p>一名澳大利亚记者和他的摄影师因试图就贪腐问题向马来西亚总理纳吉布提问，被马来西亚当局短暂拘捕。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_ankara_bombing_erdogan" target="bbc-mirror">土耳其总统：自杀炸弹攻击只会强化打击恐怖主义决心</a>
 </h2>
