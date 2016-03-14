@@ -21,13 +21,13 @@
 </h2>
 <p>土耳其首都安卡拉周日发生汽车炸弹爆炸事件，造成至少34人死亡。土耳其总统埃尔多安发誓要让恐怖主义“臣服”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_refugee_teacher_award" target="bbc-mirror">前难民赢得百万美金“全球教师奖”</a>
 </h2>
 <p>一名在难民营中长大的巴勒斯坦女教师赢得一百万美金的全球教师奖。罗马天主教宗方济各通过视频连线宣布获奖人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在13日举行的比赛中，世界围棋冠军李世石在连输三盘之后首次击败谷歌人工智能系统AlphaGo。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_quake_five_years" target="bbc-mirror">东日本地震五周年：现场直击海啸留下的遗迹</a>
 </h2>
