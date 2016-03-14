@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其首都安卡拉周日发生汽车炸弹袭击，造成至少36人死亡后，土耳其军方空袭了在境内以及伊拉克北部地区的库尔德激进武装。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_merkel_elections_difficult_day" target="bbc-mirror">地方选举失利 默克尔坦言基民盟经历困难</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国经济增速下行，突出表现在工业产能大量过剩、对外出口显著下降、“僵尸企业”不断增加、中小企业倒闭、资本外逃有增无减、失业人数快速增加等。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160314_fooc_jp_fukshima" target="bbc-mirror">记者来鸿：福岛禁区—杯弓蛇影吓唬人？</a>
 </h2>
