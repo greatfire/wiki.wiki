@@ -39,7 +39,7 @@
 </h2>
 <p>这样与碰巧“撞名”的巧合，其实不只发生在台湾，中国大陆与香港也都有名为“民进党”的政党。 但是不同于世界性的政党“绿党”，这四个“民进党”完全不相干。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_turkey_air_strike" target="bbc-mirror">安卡拉爆炸：土耳其空袭库尔德反叛力量</a>
 </h2>
