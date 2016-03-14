@@ -21,7 +21,7 @@
 </h2>
 <p>这样与碰巧“撞名”的巧合，其实不只发生在台湾，中国大陆与香港也都有名为“民进党”的政党。 但是不同于世界性的政党“绿党”，这四个“民进党”完全不相干。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_turkey_air_strike" target="bbc-mirror">安卡拉爆炸：土耳其空袭库尔德反叛力量</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>香港南华早报集团召开特别股东大会，超过99%股数赞成向阿里巴巴出售《南早》等媒体业务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
 <p>香港南华早报集团召开特别股东大会，与会小股东称会上一致赞成向阿里巴巴出售《南早》等媒体业务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_malaysia_australian_reporters_detained" target="bbc-mirror">马来西亚短暂拘捕质问纳吉布总理的澳洲记者</a>
 </h2>
 <p>一名澳大利亚记者和他的摄影师因试图就贪腐问题向马来西亚总理纳吉布提问，被马来西亚当局短暂拘捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_ankara_bombing_erdogan" target="bbc-mirror">土耳其总统：自杀炸弹攻击只会强化打击恐怖主义决心</a>
 </h2>
