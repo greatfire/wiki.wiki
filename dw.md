@@ -94,7 +94,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICSG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国航空事故调查处公布德国之翼客机坠毁报告</a>
 </h2>
