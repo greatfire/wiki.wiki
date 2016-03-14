@@ -21,7 +21,7 @@
 </h2>
 <p>未来的民进党政府将如何处理两岸关系、又会如何在“维持现状”的基础上作出符合新民意趋势的调整？</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_china_xinhua_xi" target="bbc-mirror">新华社报道出错 称习近平“中国最后领导人”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>越南示威者周一（14号）在首都河内发起游行纪念1988年的“中越南沙海战”，并谴责中国在南海问题上的主张。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160314_coc_china_two_session" target="bbc-mirror">大家谈中国：放过申纪兰大妈和毛新宇老弟</a>
 </h2>
