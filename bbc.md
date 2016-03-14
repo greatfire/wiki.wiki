@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备启用新驻华大使横井裕</a>
+</h2>
+<p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_malaysia_australian_reporters_detained" target="bbc-mirror">马来西亚短暂拘捕质问纳吉布总理的澳洲记者</a>
 </h2>
 <p>一名澳大利亚记者和他的摄影师因试图就贪腐问题向马来西亚总理纳吉布提问，被马来西亚当局短暂拘捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_snowmobile_hits_dog_alaska" target="bbc-mirror">阿拉斯加狗拉雪橇比赛发生雪上摩托撞狗事件</a>
 </h2>
 <p>美国阿拉斯加州的主办单位称，一人驾驶雪上摩托蓄意撞向狗拉雪橇车队群，造成一只狗死亡，数只狗受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_taiwan_ma_latam_visits" target="bbc-mirror">台湾总统马英九启程赴中美洲邦交国访问</a>
-</h2>
-<p>即将卸任的台湾总统马英九率团赴中美洲邦交国进行名为“久安”的七天访问，并将过境美国西部。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
