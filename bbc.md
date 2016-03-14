@@ -21,7 +21,7 @@
 </h2>
 <p>2016年世界园艺博览会将于四月底在唐山举行。 而作为工业重镇，唐山的空气质量长期在相关官方数据中处于下游甚至倒数位置。 园BBC中文网也走进唐山市曹妃甸区，访问街头市民，探索这座转型中的工业城市。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_white_terror_years" target="bbc-mirror">受难者遗稿解密：重新检视台湾白色恐怖时期</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备任用新驻华大使横井裕</a>
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
