@@ -39,19 +39,19 @@
 </h2>
 <p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少34人死亡</a>
 </h2>
 <p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡。</a>
 </h2>
 <p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_german_election_exit" target="bbc-mirror">德国地方选举初步结果：默克尔严重受挫</a>
 </h2>
