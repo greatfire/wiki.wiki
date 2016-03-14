@@ -63,7 +63,7 @@
 </h2>
 <p>德国13日三个州举行议会选举。票站出口民意调查显示，总理默克尔领导的基民盟（CDU）严重受挫。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_ivory_coast_attack" target="bbc-mirror">科特迪瓦海滨酒店发生枪击至少5人死亡</a>
 </h2>
