@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/cc14post/" target="nyt-mirror">“晒娃”前先问问孩子怎么想（英文）</a>
+</h2>
+<p>研究显示，青少年对父母如何在网络上分享关于自己的信息感到“特别担忧”。什么能发什么不能发，他们希望父母能先征询自己的意见。（中文网欢迎读者试译本文。）                Getty Images                                摘要：最新研究显示，10-17岁的孩子“特别担忧”父母如何在网络上分享关于自己的信息。另外大部分孩子也认为关于在社交媒体上发布什么样的内容，应该同父母间有一份“君子协定”。Recently, university researchers asked children and parents to describe the rul...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14chinango/" target="nyt-mirror">在华境外NGO命运或迎转机？</a>
 </h2>
 <p>中国政府曾发布管理法案草案，强化对在华境外NGO的控制，但该法案至今仍在审议。相关人士猜测，政府可能正重新考量立法对教育、环境等国际合作带来消极影响。                How Hwee Young/European Pressphoto Agency                2011年，参与珍·古道尔研究所青年计划“根与芽”的志愿者在内蒙古一座农场种植树苗，帮助防治荒漠化。                                    Ng Han Guan/Associated Press                    在3月4日的新闻发布会上，全国人大发...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160311/c11myanmar/" target="nyt-mirror">昂山素季亲信被提名为缅甸总统候选人</a>
 </h2>
 <p>缅甸民盟提名69岁的廷觉为总统候选人，他曾是昂山素季的同学，目前为其慈善基金工作。受宪法限制，昂山素季无法出任总统，但民盟强调新总统将听命于她。                Lauren Decicca/Getty Images                缅甸内比都，周四，缅甸全国民主联盟的议会成员正在等待党内公布总统提名人选。                                    Aung Shine Oo/Associated Press                    69岁的吴廷觉（U Htin Kyaw）是缅甸全国民主联盟于周四公布的两名总统提名人选之一。...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160311/c11trumpkids/" target="nyt-mirror">特朗普越来越“少儿不宜”，美国父母很难堪</a>
-</h2>
-<p>2016年的美国选举已经充斥着各种粗俗刻薄的言行，但最让美国父母头痛的，还要数特朗普。当他公然谈论自己性器官的时候，一些家长不得不让小孩从电视机前走开。                Bryan Anselm for The New York Times                米肖夫妇和两个儿子住在新泽西州梅普尔伍德。托马斯（左）8岁，马库斯13岁。米肖说托马斯告诉他，他担心如果唐纳德·特朗普当选总统，就会“把种族主义带回来”。                                    Andrew Renneisen for The New York Times     ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
