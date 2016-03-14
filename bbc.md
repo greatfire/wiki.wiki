@@ -57,13 +57,13 @@
 </h2>
 <p>据目击者说，戴着面罩的全副武装的枪手向一家名叫L'Etoile du Sud的海滨酒店的客人开枪射击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_ivory_coast_attack" target="bbc-mirror">科特迪瓦海滨酒店发生枪击 16人死亡</a>
 </h2>
 <p>据目击者说，戴着面罩的全副武装的枪手向一家名叫L'Etoile du Sud的海滨酒店的客人开枪射击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_alphago_lee_fourth" target="bbc-mirror">人机围棋对阵：李世石三连败后首胜AlphaGo</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>位于福岛县名取市的仙台机场是当地的重灾区，海啸淹没了机场，经过一个月的紧急抢修，才恢复了部分的国内航班。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_ninjas" target="bbc-mirror">日本招募“忍者”观光大使 宣传传统文化</a>
 </h2>
