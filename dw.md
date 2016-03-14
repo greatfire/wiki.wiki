@@ -78,7 +78,7 @@ rechts
 但是，这也许也不能全怪这些地方官员，瑞信集团驻香港经济学家陶冬对此表示。"没有人对其做出定义。如果我们不知道'供给经济学'究竟指什么，那你又怎么能说地方年政府的定义是错的呢？"</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICma?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南民众聚集河内  纪念越中海战死亡战士</a>
 </h2>
@@ -157,7 +157,7 @@ rechts
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICgL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国回击美国：你的人权状况也不怎么样</a>
 </h2>
