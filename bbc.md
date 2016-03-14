@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其首都安卡拉周日发生汽车炸弹袭击，造成至少36人死亡后，土耳其军方空袭了在境内以及伊拉克北部地区的库尔德激进武装。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_merkel_elections_difficult_day" target="bbc-mirror">地方选举失利 默克尔坦言基民盟经历困难</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国经济增速下行，突出表现在工业产能大量过剩、对外出口显著下降、“僵尸企业”不断增加、中小企业倒闭、资本外逃有增无减、失业人数快速增加等。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160314_fooc_jp_fukshima" target="bbc-mirror">记者来鸿：福岛禁区—杯弓蛇影吓唬人？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>地方官员证实，泰国曼谷一家银行在检修消防系统时发生气体泄漏，造成至少八人死亡、七人不适送医。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_vietnam_denounce_china" target="bbc-mirror">越南抗议人士纪念中越“南沙海战”28周年</a>
 </h2>
@@ -93,25 +93,25 @@
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日媒称东京准备任命横井裕为新驻华大使</a>
 </h2>
 <p>周一（3月14日），日本多家主流传媒报道了日本政府将任命驻土耳其大使横井裕出任新驻华大使的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备任用新驻华大使横井裕</a>
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日媒：东京准备任命横井裕为新驻华大使</a>
 </h2>
 <p>周一（3月14日），日本多家主流传媒报道了日本政府将任命驻土耳其大使横井裕出任新驻华大使的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司通过阿里巴巴并购案</a>
 </h2>
