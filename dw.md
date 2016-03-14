@@ -17,6 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ICuR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"Pegida"领导人涉嫌煽动民众被起诉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"Pegida"运动领导人巴赫曼（Lutz Bachmann）涉嫌煽动民众一案将于4月19日开始审理。德累斯顿法院宣布，按照计划，5月初之前，共安排了三次庭审。巴赫曼是反伊斯兰主义、仇外的Pegida运动创始人之一，他被指在脸书上辱骂战争难民和申请庇难者为"废物"、"畜牲"、"混蛋"。</p>
+<p>
+检方指责巴赫曼的言论侵犯了难民的人权，由此扰乱了社会的和平。另外，这名43岁的男子的辱骂和恶意中伤煽动了仇恨情绪。2014年9月，巴赫曼在脸书上发表了这番评论。一旦煽动民众罪名成立，被告可能会面临最高5年的监禁。</p>
+<p>
+
+<a href="http://dw.com/zh/pegida%E8%A1%8C%E5%8A%A8%E6%97%A5-%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%8F%82%E4%B8%8E%E4%BA%BA%E6%95%B0%E4%B8%8D%E5%A6%82%E9%A2%84%E6%9C%9F/a-19030793">德累斯顿是"Pegida"运动的诞生地和大本营</a>。2014年10月该运动首次举行游行。"Pegida"是"爱国欧洲人反对西方伊斯兰化"运动的简称。2015年年初集会的参与者一度超过2万人。"Pegida"运动也蔓延到了德国的其他城市。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ICla?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国2015年暴恐、危害国家安全案件增一倍</a>
 </h2>
 <p>
@@ -851,94 +868,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IC3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒在“伊斯兰国”泄密文件中发现巴黎恐袭者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北德意志电视台（NDR）、西德意志电视台(WDR)和《南德意志报》对最新获得的"伊斯兰国"（IS）文件进行调查研究后发现，能够在当中看到2015年11月巴黎系列恐袭案犯的名字。这三家德国媒体声称，已经在相关文件中找到了3名参与巴黎系列恐袭事件恐怖分子的名字。这三人分别是阿米穆尔（Samy Amimour）、穆罕默德－阿加德（Foued Mohamed-Aggad）以及穆斯塔法伊（Omar Ismail Mostefai）。</p>
-<p>
-<strong>入境登记</strong></p>
-<p>
-"伊斯兰国"的文件记录显示，一个至少由14名男性和其家属组成的团体于2013年12月18日通过土耳其和叙利亚的边境进入"伊斯兰国"的管辖范围。当时所有人在填写个人信息的时候都表示想成为IS的武装分子。</p>
-<p>
-穆罕默德－阿加德两年后成为了血洗巴黎巴塔克兰音乐厅（Bataclan）的袭击者之一。这次袭击共造成90人丧生。"伊斯兰国"极端分子当天在巴黎发起的系列恐怖袭击总共夺走了130人的生命。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/18862759" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862759_404,00.jpg" alt="Abdelhamid Abaaoud Mastermind der Anschlagsserie von Paris" title="巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）"></a>
-<p>巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）</p>
-</div>
-<p>IS文件中的其他内容显示，巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）也在其中。德国媒体联合组成的研究小组声称，看上去阿巴伍德曾经为另外一个进入IS控制地区的法国籍伊斯兰分子做担保人。初步分析发现，阿巴伍德自己的入境登记信息并没有出现在媒体最新掌握的"伊斯兰国"文件里。这位比利时籍的伊斯兰分子于恐袭事件过后，在警方发起的突击行动中被击毙。</p>
-<p>
-<b>"入境管理局"的文件</b></p>
-<p>
-本周，德国、英国媒体以及叙利亚反对派获得的"伊斯兰国"文件泄露了该组织的大量信息，包括22000名"圣战分子"的个人信息。据称，这些文件大多来自2013年至2014年期间，由IS的"出入境管理局"创建。在个人信息表中有23栏可填写的内容。进入IS地区的极端分子除了必须填写自己的个人信息以外，还必须提供血型及其家属和担保人的信息。另外，他们还必须说明自己有什么特殊技能，准备在"圣战武装"里从事什么样的活动，选择成为武装分子、自杀袭击分子、情报人员或行政部门的工作人员。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/19105978" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19105978_401,00.jpg" alt="Syrien IS Kämpfer Symbolbild" title="“伊斯兰国”已经为“圣战分子”建立了档案系统"></a>
-<p>“伊斯兰国”已经为“圣战分子”建立了档案系统</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/22000%E4%BD%99%E5%90%8D%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%88%90%E5%91%98%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-19106397" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">22000余名“伊斯兰国”成员身份曝光</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国天空新闻台获得22000余名“伊斯兰国”成员的个人信息。据称，报料者是一名对“伊斯兰国”感到失望的前圣战分子。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%B4%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%89%8B%E4%B8%AD%E7%9A%84%E6%88%98%E4%BA%89%E7%AD%B9%E7%A0%81/a-19094097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">水：“伊斯兰国”手中的战争筹码</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚和伊拉克最重要的八座水库中，“伊斯兰国”控制了六座，而且是有系统地控制。而“伊斯兰国”的败落，恰恰是爆发最大危险的前提。 (06.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E5%AF%B9%E5%87%86%E6%AC%A7%E6%B4%B2/a-19003233" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织：恐袭目标对准欧洲</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲刑警组织(Europol)发出警告，圣战组织“伊斯兰国”正将恐怖袭击的矛头对准欧洲。专家指出，德国正面临15年来最大危险。 (25.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%8D%E6%98%AFis%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E4%B9%8B%E4%B8%80/a-18981463" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国仍是IS恐袭目标之一</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国内政部认为，德国发生类似巴黎恐怖袭击的可能性依然存在。宪法保护部门则主张建立一种新的反恐“风险管理”机制。 (14.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>北德意志电视台、西德意志电视台和《南德意志报》声称，此次掌握的"伊斯兰国圣战分子"名单虽然包括22000条信息，但其中有许多人名重复出现，所以真正涉及的"圣战分子"数目远远不足22000人。初步分析结果显示，名单上出现了大约几千人的名字，其中至少100人拥有德国国籍。</p>
-<p>
-<b>更加严格的反恐法</b></p>
-<p>
-与此同时，欧盟各国司法部长启动了收紧反恐法的进程。他们在布鲁塞尔达成一致，将进入冲突地区、参加作战训练的恐袭准备活动视为非法。有关法规草案也将组织恐袭准备活动或为其融资，提供便利条件的做法视为非法。</p>
-<p>
-据欧洲刑警组织估计，目前欧盟境内有超过5000名伊斯兰分子以武装力量的身份进入叙利亚或伊拉克。这些人返回欧洲后有可能从事恐怖袭击。德国安全机构估计有800名德国人已经成为"圣战分子"。他们中的大约三分之一已经返回德国。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IC3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒在“IS”泄密文件中发现巴黎恐袭者</a>
 </h2>
 <p>
 <p>
