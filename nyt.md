@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14grannies/" target="nyt-mirror">扰民纠纷不断，“广场舞大妈”遭枪击</a>
+</h2>
+<p>据报道，广西一名男子被广场舞的噪音激怒，开气枪击中一名跳舞女子。因广场舞扰民引发的纠纷屡见不鲜，但即使被扔石头、被泼粪、被放狗咬，“大妈”们仍没有停下舞步。                Sim Chi Yin for The New York Times                在天津的一座广场上，进行着大规模的集体舞蹈活动。                                    Greg Baker/Agence France-Presse — Getty Images                    深夜在北京一个居民小区附近跳舞的妇女。           ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160313/t13lynn/" target="nyt-mirror">怪异老太成新一季时尚缪斯</a>
 </h2>
 <p>时尚的灵感来源多种多样。这一季，顶着奇怪波波头、脸上画着奇怪腮红的时尚作者琳恩·耶格尔出人意料成为灵感缪斯。在刚结束的时尚月，她一次次看见自己的化身走在秀台上。                    Monica Schipper/Getty Images                    今年2月，琳恩·耶格尔在纽约Chromat的2016年秋装时装秀上。                                        Firstivew                    模特凯蒂·摩尔在纽约时装周期间为亚历山大·王的时装秀揭幕。                    ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160311/c11tibet/" target="nyt-mirror">倡导藏语传承的藏族商人被中国当局关押</a>
 </h2>
 <p>扎西文色的家人说，他在1月27日遭到中国当局的扣留。当地警方没有解释原因，也没有允许家人探视。扎西文色曾在网上发表言论，表达对藏族文化衰落的担心。                Gilles Sabrie for The New York Times                去年，藏族企业家扎西文色在青海玉树藏区的一个赛马节上。据称他已经被警方非法羁押了一个多月。                北京——一名藏族企业家的家人称他已经被警方非法羁押了一个半月，这位企业家曾以坦率但温和的方式，在中国统治的藏区学校倡导双语教育。他的名字叫扎西文色(Tashi Wangchuk)，现年30岁，与父...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20121211/c11mirsky/" target="nyt-mirror">3600万中国人的墓碑</a>
-</h2>
-<p>杨继绳是一名经验丰富的记者，也是一名共产党员。他的《墓碑》一书对1958年至1962年间中国历史上最严重的大饥荒进行了研究。他认为，大饥荒是极权制度的产物。                Sim Chi Yin for The New York Times                2013年时的杨继绳。他被哈佛大学尼曼学会授予“莱昂斯新闻良知与正直奖”。                1962年夏，时任中国国家主席的刘少奇曾警告毛泽东，“饿死这么多人，历史要写上你我的，人相食，要上书的！”刘少奇视察了他和毛泽东的家乡湖南，这里有近100万人死于饥荒。有些人靠吃死尸，或者杀人、吃人肉活了下...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
