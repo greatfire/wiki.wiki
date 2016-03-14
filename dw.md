@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ID3d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三州选举过后几家欢喜几家愁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）相当时间以来一直对默克尔难民政策持批评态度的德国基社盟主席泽霍费尔（Horst Seehofer）在巴登-符腾堡、莱茵兰-普法尔茨及萨克森-安哈特三州举行地方选举后，再次将姐妹党基民盟欠佳的表现归结于默克尔应对难民危机的策略。</p>
+<p>
+他在慕尼黑举行的基社盟高层会议上表示："主要的原因就是难民政策。"泽霍费尔要求联邦政府修正目前执行的难民政策路线。他指出，目前德国"政治版图正在发生偏移"。</p>
+<p>
+<b>默克尔：基民盟和基社盟之间的争执让选民厌烦</b></p>
+<p>
+面对选项党（AfD）在三州选举中取得的成绩，德国联邦总理默克尔表示，必须有理有据地就右翼民粹党派（此处指选项党）涉及的问题讨论清楚。难民的问题也直接引出移民融入的问题，一些民众对伊斯兰教心怀忧虑，德国社会安全问题被重新提起。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19116437/19116366" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19116366_401,00.jpg" alt="Deutschland Landtagswahlen Angela Merkel"></a>
+
+</div> <p>
+默克尔表示："不管从哪个角度看，昨天对于基民盟而言都是沉重的一天。"她承认，在很多德国人的眼中，难民问题并没有令人满意地得到解决。而这些忧虑正是对地方选举起到了很大的影响。她还承认，基民盟和基社盟在解决难民问题上的分歧让传统意义上的基民盟选民感到厌烦。但与此同时，默克尔仍然坚持表示需要通过欧盟国家共同解决难民危机。</p>
+<p>
+<b>社民党主席加布里尔祝贺德赖尔</b></p>
+<p>
+社民党在莱茵兰-普法尔茨州保住了最多的选票。现任州长德赖尔（Malu Dreyer）可以得到连任。社民党主席加布里尔表示："2005年以来我们没有输过任何一场地方选举。"面对选项党大幅得票的实事，加布里尔表示，他所在的党派将尽全力稳固德国的民主核心。</p>
+<p>
+<b>左翼党要求全国上下一致应对选项党带来的挑战</b></p>
+<p>
+左翼党在三州选举中同样失票惨重。左翼党主席基平（Katja Kipping）提出，德国全社会应该建成广泛联盟抗击政治上的右倾风。她说："把票投给选项党，不是找到解决问题的答案，而是选举了一个信仰法西斯主义的政党。"</p>
+<p>
+<b>自由派的回归</b></p>
+<p>
+在三州选举中，自由民主党（FDP）也算得上是赢家。该党在巴登-符腾堡的得票率达到8.3%，在莱茵兰-普法尔茨州得票率达到6.2%，重新返回州议会。在萨克森-安哈特的得票率虽然没有跨过州议会的门槛，但是也从上一次的3.8%涨到4.9%。</p>
+<p>
+自民党主席林德内（Christian Lindner）同样对目前的难民政策提出批评。他说，只具备象征性的讨论以及党派间的相互指责对民众无益。执政党之间现在应该团结一致。自民党副主席库比基（Wolfgang Kubicki）也表示："选项党在全部三个州都吸票无数的事实说明，很多人都觉得联邦总理提出的'我们办得到'缺少进一步的说明，这句话到底是什么意思。如果联邦总理理解了昨天到底发生了什么，那么她将会修改现有的政策。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19116437/19114638" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19114638_401,00.jpg" alt="Deutschland Landtagswahl AfD Frauke Petry " title="选项党自视根基已稳"></a>
+<p>选项党自视根基已稳</p>
+</div> <p>
+<b>选项党自视根基已稳</b></p>
+<p>
+选项党的主要党代表现如今也有机会出席联邦新闻发布会。该党副主席穆藤（Jörg Meuthen）说，选项党已经成为一股坚实的政治力量，已经在德国社会站稳脚跟。他说："我们的选民来自社会各界。"他还说，现在其它党派需要逐步适应，"一个新的保守的，向往自由的，代表市民利益的，开放且爱国的政治力量在德国稳固了基础"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ICuR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"Pegida"领导人涉嫌煽动民众被起诉</a>
 </h2>
 <p>
@@ -135,7 +186,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICli?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平的“供给侧改革”究竟是啥？</a>
 </h2>
@@ -863,94 +914,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IC3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒在“伊斯兰国”泄密文件中发现巴黎恐袭者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北德意志电视台（NDR）、西德意志电视台(WDR)和《南德意志报》对最新获得的"伊斯兰国"（IS）文件进行调查研究后发现，能够在当中看到2015年11月巴黎系列恐袭案犯的名字。这三家德国媒体声称，已经在相关文件中找到了3名参与巴黎系列恐袭事件恐怖分子的名字。这三人分别是阿米穆尔（Samy Amimour）、穆罕默德－阿加德（Foued Mohamed-Aggad）以及穆斯塔法伊（Omar Ismail Mostefai）。</p>
-<p>
-<strong>入境登记</strong></p>
-<p>
-"伊斯兰国"的文件记录显示，一个至少由14名男性和其家属组成的团体于2013年12月18日通过土耳其和叙利亚的边境进入"伊斯兰国"的管辖范围。当时所有人在填写个人信息的时候都表示想成为IS的武装分子。</p>
-<p>
-穆罕默德－阿加德两年后成为了血洗巴黎巴塔克兰音乐厅（Bataclan）的袭击者之一。这次袭击共造成90人丧生。"伊斯兰国"极端分子当天在巴黎发起的系列恐怖袭击总共夺走了130人的生命。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/18862759" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862759_404,00.jpg" alt="Abdelhamid Abaaoud Mastermind der Anschlagsserie von Paris" title="巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）"></a>
-<p>巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）</p>
-</div>
-<p>IS文件中的其他内容显示，巴黎恐袭事件主谋阿巴伍德（Abdelhamid Abaaoud）也在其中。德国媒体联合组成的研究小组声称，看上去阿巴伍德曾经为另外一个进入IS控制地区的法国籍伊斯兰分子做担保人。初步分析发现，阿巴伍德自己的入境登记信息并没有出现在媒体最新掌握的"伊斯兰国"文件里。这位比利时籍的伊斯兰分子于恐袭事件过后，在警方发起的突击行动中被击毙。</p>
-<p>
-<b>"入境管理局"的文件</b></p>
-<p>
-本周，德国、英国媒体以及叙利亚反对派获得的"伊斯兰国"文件泄露了该组织的大量信息，包括22000名"圣战分子"的个人信息。据称，这些文件大多来自2013年至2014年期间，由IS的"出入境管理局"创建。在个人信息表中有23栏可填写的内容。进入IS地区的极端分子除了必须填写自己的个人信息以外，还必须提供血型及其家属和担保人的信息。另外，他们还必须说明自己有什么特殊技能，准备在"圣战武装"里从事什么样的活动，选择成为武装分子、自杀袭击分子、情报人员或行政部门的工作人员。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19112613/19105978" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19105978_401,00.jpg" alt="Syrien IS Kämpfer Symbolbild" title="“伊斯兰国”已经为“圣战分子”建立了档案系统"></a>
-<p>“伊斯兰国”已经为“圣战分子”建立了档案系统</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/22000%E4%BD%99%E5%90%8D%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%88%90%E5%91%98%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-19106397" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">22000余名“伊斯兰国”成员身份曝光</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国天空新闻台获得22000余名“伊斯兰国”成员的个人信息。据称，报料者是一名对“伊斯兰国”感到失望的前圣战分子。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%B4%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%89%8B%E4%B8%AD%E7%9A%84%E6%88%98%E4%BA%89%E7%AD%B9%E7%A0%81/a-19094097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">水：“伊斯兰国”手中的战争筹码</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚和伊拉克最重要的八座水库中，“伊斯兰国”控制了六座，而且是有系统地控制。而“伊斯兰国”的败落，恰恰是爆发最大危险的前提。 (06.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E5%AF%B9%E5%87%86%E6%AC%A7%E6%B4%B2/a-19003233" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲刑警组织：恐袭目标对准欧洲</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲刑警组织(Europol)发出警告，圣战组织“伊斯兰国”正将恐怖袭击的矛头对准欧洲。专家指出，德国正面临15年来最大危险。 (25.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BB%8D%E6%98%AFis%E6%81%90%E8%A2%AD%E7%9B%AE%E6%A0%87%E4%B9%8B%E4%B8%80/a-18981463" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国仍是IS恐袭目标之一</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国内政部认为，德国发生类似巴黎恐怖袭击的可能性依然存在。宪法保护部门则主张建立一种新的反恐“风险管理”机制。 (14.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>北德意志电视台、西德意志电视台和《南德意志报》声称，此次掌握的"伊斯兰国圣战分子"名单虽然包括22000条信息，但其中有许多人名重复出现，所以真正涉及的"圣战分子"数目远远不足22000人。初步分析结果显示，名单上出现了大约几千人的名字，其中至少100人拥有德国国籍。</p>
-<p>
-<b>更加严格的反恐法</b></p>
-<p>
-与此同时，欧盟各国司法部长启动了收紧反恐法的进程。他们在布鲁塞尔达成一致，将进入冲突地区、参加作战训练的恐袭准备活动视为非法。有关法规草案也将组织恐袭准备活动或为其融资，提供便利条件的做法视为非法。</p>
-<p>
-据欧洲刑警组织估计，目前欧盟境内有超过5000名伊斯兰分子以武装力量的身份进入叙利亚或伊拉克。这些人返回欧洲后有可能从事恐怖袭击。德国安全机构估计有800名德国人已经成为"圣战分子"。他们中的大约三分之一已经返回德国。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
