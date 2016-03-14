@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_turkey_air_strike" target="bbc-mirror">安卡拉爆炸：土耳其空袭库尔德反叛力量</a>
+</h2>
+<p>土耳其首都安卡拉周日发生汽车炸弹袭击，造成至少36人死亡后，土耳其军方空袭了在境内以及伊拉克北部地区的库尔德激进武装。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_merkel_elections_difficult_day" target="bbc-mirror">地方选举失利 默克尔坦言基民盟经历困难</a>
 </h2>
 <p>刚刚在德国地方选举中失利的德国总理默克尔坦言，她所在的党派经历了“困难的一天”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国经济增速下行，突出表现在工业产能大量过剩、对外出口显著下降、“僵尸企业”不断增加、中小企业倒闭、资本外逃有增无减、失业人数快速增加等。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160314_fooc_jp_fukshima" target="bbc-mirror">记者来鸿：福岛禁区—杯弓蛇影吓唬人？</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>地方官员证实，泰国曼谷一家银行在检修消防系统时发生气体泄漏，造成至少八人死亡、七人不适送医。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_vietnam_denounce_china" target="bbc-mirror">越南抗议人士纪念中越“南沙海战”28周年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_refugee_teacher_award" target="bbc-mirror">前难民赢得百万美金“全球教师奖”</a>
 </h2>
 <p>一名在难民营中长大的巴勒斯坦女教师赢得一百万美金的全球教师奖。罗马天主教宗方济各通过视频连线宣布获奖人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_turkey_bombing" target="bbc-mirror">土耳其首都炸弹攻击 至少27人死亡</a>
-</h2>
-<p>目前还没有人出面声称为爆炸事件负责，但是安全官员声称初步证据显示这次爆炸是由库尔德工人党或其所属组织所为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
