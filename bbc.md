@@ -33,13 +33,13 @@
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备任用新驻华大使横井裕</a>
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
