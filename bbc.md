@@ -87,7 +87,7 @@
 </h2>
 <p>台湾总统当选人蔡英文所属的民主进步党现在为国会第一大党，蔡英文日前也提到“有真相才有和解”，对于完整还原69年前的二二八事件，及随后长达数十年的“白色恐怖”时期的历史真相呼声在台湾再次掀起。BBC记者萧霭君报道：</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备启用新驻华大使横井裕</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>香港南华早报集团召开特别股东大会，超过99%股数赞成向阿里巴巴出售《南早》等媒体业务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
 <p>香港南华早报集团召开特别股东大会，与会小股东称会上一致赞成向阿里巴巴出售《南早》等媒体业务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_malaysia_australian_reporters_detained" target="bbc-mirror">马来西亚短暂拘捕质问纳吉布总理的澳洲记者</a>
 </h2>
 <p>一名澳大利亚记者和他的摄影师因试图就贪腐问题向马来西亚总理纳吉布提问，被马来西亚当局短暂拘捕。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_ankara_bombing_erdogan" target="bbc-mirror">土耳其总统：自杀炸弹攻击只会强化打击恐怖主义决心</a>
 </h2>
