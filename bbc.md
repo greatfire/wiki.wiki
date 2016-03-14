@@ -27,7 +27,7 @@
 </h2>
 <p>放过申纪兰大妈、毛新宇老弟吧！年年的两会大家都有笑话看。可是谁又真正参政议政了呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160314_vid_tangshan_pollution_flower_expo" target="bbc-mirror">视频：唐山市民谈园博会与治理污染</a>
 </h2>
@@ -44,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备启用新驻华大使横井裕</a>
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日媒称东京准备任命横井裕为新驻华大使</a>
+</h2>
+<p>周一（3月14日），日本多家主流传媒报道了日本政府将任命驻土耳其大使横井裕出任新驻华大使的消息。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_quake_five_years" target="bbc-mirror">东日本地震五周年：现场直击海啸留下的遗迹</a>
 </h2>
 <p>位于福岛县名取市的仙台机场是当地的重灾区，海啸淹没了机场，经过一个月的紧急抢修，才恢复了部分的国内航班。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_japan_ninjas" target="bbc-mirror">日本招募“忍者”观光大使 宣传传统文化</a>
-</h2>
-<p>日本爱知县表示，理想的应聘者应该既是神秘的忍者，又享受在镁光灯中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
