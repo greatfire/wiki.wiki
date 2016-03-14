@@ -87,7 +87,7 @@
 </h2>
 <p>越南示威者周一（14号）在首都河内发起游行纪念1988年的“中越南沙海战”，并谴责中国在南海问题上的主张。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160314_coc_china_two_session" target="bbc-mirror">大家谈中国：放过申纪兰大妈和毛新宇老弟</a>
 </h2>
