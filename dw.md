@@ -45,7 +45,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ID3d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三州选举过后几家欢喜几家愁</a>
 </h2>
@@ -279,7 +279,7 @@ rechts
 但是，这也许也不能全怪这些地方官员，瑞信集团驻香港经济学家陶冬对此表示。"没有人对其做出定义。如果我们不知道'供给经济学'究竟指什么，那你又怎么能说地方年政府的定义是错的呢？"</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ICma?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南民众聚集河内  纪念越中海战死亡战士</a>
 </h2>
