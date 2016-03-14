@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_white_terror_years" target="bbc-mirror">受难者遗稿解密：重新检视台湾白色恐怖时期</a>
+</h2>
+<p>台湾总统当选人蔡英文所属的民主进步党现在为国会第一大党，蔡英文日前也提到“有真相才有和解”，对于完整还原69年前的二二八事件，及随后长达数十年的“白色恐怖”时期的历史真相呼声在台湾再次掀起。BBC记者萧霭君报道：</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备启用新驻华大使横井裕</a>
 </h2>
 <p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160314_hongkong_scmp_alibaba" target="bbc-mirror">《南华早报》母公司“通过阿里巴巴并购案”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160313_ana_japan_china_impression" target="bbc-mirror">观察：中日恢复政治交流无助日本民间改善对华感情</a>
 </h2>
 <p>尽管中日外交接触恢复，日本内阁府最新调查称，民间对中国感情继续恶化，引起日本内外纷纷关注和议论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160313_us_trump_rally_obama" target="bbc-mirror">美国大选：奥巴马警告参选人勿在竞选中激起愤怒</a>
-</h2>
-<p>美国总统奥巴马在特朗普竞选活动因冲突而取消的隔天，警告角逐总统大位的参选人勿挑起紧张对立。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
