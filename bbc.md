@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_tennis_match_fixing_accusation" target="bbc-mirror">意大利检控官：有更多球员应因假球受到调查</a>
+</h2>
+<p>意大利检控官表示，在从涉嫌假球的非法赌博者那里找到的证据中发现了不少网坛球员的名字。其中还包括世界排名前20的两名球员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_alphago_lee_final_contest" target="bbc-mirror">AlphaGo再战李世石 世界棋王又被打败</a>
 </h2>
 <p>人工智能计算机程序AlphaGo与世界棋王李世石的最后一轮对决落幕，李世石再次以4：1投子认输。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>数年前在挪威发动连环袭击的极右翼枪手布雷维克控告政府对他单独拘禁是剥夺人权，在法庭上，布雷维克行了纳粹礼。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160315_press_anbang_pa_south_china_sea_malaysia" target="bbc-mirror">英媒：安邦全球酒店收购战·徐京华资产被冻</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前财政部长林全担任民进党首任阁揆</a>
-</h2>
-<p>台湾新任总统蔡英文于15号记者会上，宣布由前财政部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
