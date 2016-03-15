@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸民盟总统候选人吴廷觉周二（15日）击败另两位对手，成为50年军政府统治后的首位平民总统。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_fbi_cooperation" target="bbc-mirror">中国呼吁就网络安全和反恐与美国FBI合作</a>
 </h2>
