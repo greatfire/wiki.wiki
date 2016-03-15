@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_nkorea_kim_warns_impending_nuclear_tests" target="bbc-mirror">金正恩警告再次实施导弹试射和核弹试爆</a>
+</h2>
+<p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前财政部长林全担任民进党首任阁揆</a>
 </h2>
 <p>台湾新任总统蔡英文于15号记者会上，宣布由前财政部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_white_terror_years" target="bbc-mirror">受难者遗稿解密：重新检视台湾白色恐怖时期</a>
 </h2>
 <p>台湾总统当选人蔡英文所属的民主进步党现在为国会第一大党，蔡英文日前也提到“有真相才有和解”，对于完整还原69年前的二二八事件，及随后长达数十年的“白色恐怖”时期的历史真相呼声在台湾再次掀起。BBC记者萧霭君报道：</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_japan_china_ambassador" target="bbc-mirror">日本政府准备启用新驻华大使横井裕</a>
-</h2>
-<p>日本多个主流传媒连日相继报道，日本政府内定了启用驻土耳其大使横井裕出任新驻华大使的方针。各大传媒都聚焦这是过去6年来日本外务省内精通中国事务的“中国班”成员终于夺回了驻华大使职位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
