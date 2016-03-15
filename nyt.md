@@ -140,7 +140,7 @@
 </h2>
 <p>研究显示，青少年对父母如何在网络上分享关于自己的信息感到“特别担忧”。什么能发什么不能发，他们希望父母能先征询自己的意见。（中文网欢迎读者试译本文。）                Getty Images                                摘要：最新研究显示，10-17岁的孩子“特别担忧”父母如何在网络上分享关于自己的信息。另外大部分孩子也认为关于在社交媒体上发布什么样的内容，应该同父母间有一份“君子协定”。Recently, university researchers asked children and parents to describe the rul...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14chinango/" target="nyt-mirror">在华境外NGO命运或迎转机？</a>
 </h2>
