@@ -21,7 +21,7 @@
 </h2>
 <p>据英国媒体报道说，香港的法官拒绝解冻嫌疑涉及“严重金融犯罪”的指控的中国大亨徐京华的巨额存款。这让徐京华再度受到关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_mustafa_syria" target="bbc-mirror">视频：5岁孩子穆斯塔法眼中的叙利亚战争</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>说到郑成功，大概多部分的人脑海都会浮现一个名词就是所谓的民族英雄，但是这个民族英雄却不只是台湾或者中国历史的专利。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_norway_breivik_court" target="bbc-mirror">挪威杀人犯反告政府剥夺人权上庭行纳粹礼</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在政府围墙森严的今天，长沙市突然掀起政府自拆围墙行动确实有点另类，难怪诸多干部、民众说是“作秀”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_myanmar_new_president" target="bbc-mirror">民盟吴廷觉当选缅甸新总统</a>
 </h2>
