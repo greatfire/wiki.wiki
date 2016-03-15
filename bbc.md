@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160315_fooc_russian_plaques" target="bbc-mirror">记者来鸿：莫忘斯大林“大清洗”受害者</a>
+</h2>
+<p>把斯大林看作英明领袖、战争英雄而不是暴君的俄国人越来越多。莫斯科活动人士立志挑战这股新思潮，提醒国人不忘历史真相。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160315_coc_local_goverment_walls" target="bbc-mirror">大家谈中国：长沙自拆围墙为啥“秀”中有美？</a>
+</h2>
+<p>在政府围墙森严的今天，长沙市突然掀起政府自拆围墙行动确实有点另类，难怪诸多干部、民众说是“作秀”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_myanmar_new_president" target="bbc-mirror">民盟吴廷觉当选缅甸新总统</a>
 </h2>
 <p>缅甸民盟总统候选人吴廷觉周二（15日）击败另两位对手，成为50年军政府统治后的首位平民总统。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160314_press_ling_wancheng_wealth_gap" target="bbc-mirror">英媒：令完成威胁中美关系·“假分手”凸显贫富差距</a>
 </h2>
 <p>英国《金融时报》的一篇独家报道将令完成事件重新带入人们的视线。令完成是前中国高官令计划的弟弟。此前，中国政府承认令完成已经逃往美国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_cr_china_economy_3results" target="bbc-mirror">点评中国：中国经济下行将导致的三种政治后果</a>
-</h2>
-<p>中国经济增速下行，突出表现在工业产能大量过剩、对外出口显著下降、“僵尸企业”不断增加、中小企业倒闭、资本外逃有增无减、失业人数快速增加等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160314_fooc_jp_fukshima" target="bbc-mirror">记者来鸿：福岛禁区—杯弓蛇影吓唬人？</a>
-</h2>
-<p>福岛人依然有家不能归。有科学家说，辐射危害被夸大了。难道，地震海啸核灾难的悲剧也被人为、毫无必要地搞得更严重了？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
