@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IDAc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩称将进行核弹头爆炸试验</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)朝鲜如果再次进行核试验以及导弹试验，将是对联合国制裁决议的粗暴侵犯。3月2日，联合国安理会以全部15票赞成一致通过了扩大对朝制裁的决议，中国也罕见地投了赞成票。</p>
+<p>
+朝鲜中央通讯社周二报道称，金正恩观看了弹道导弹弹头再入大气层过程中耐热稳定性的模拟试验。报道并没有提及金正恩视察模拟试验的具体日期。稿件中还称，朝鲜很快还将试爆一枚核弹头，并试射多种型号的能够搭载核弹头的弹道导弹，这将进一步增强朝鲜核打击能力的可靠性。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19116870/19031778" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19031778_404,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="今年2月7日，朝鲜试射一枚弹道导弹。"></a>
+<p>今年2月7日，朝鲜试射一枚弹道导弹。</p>
+</div> <p>
+朝鲜《劳动新闻报》周二还刊登了一张火箭发动机耐热试验的照片。而在另一张照片中，金正恩则在察看一枚被朝中社称为核弹头的物体。</p>
+<p>
+今年1月初，朝鲜进行了一次核试验，其自称为氢弹试验。而在2月初，该国还进行了一次弹道导弹试验。而在3月初联合国通过扩大制裁协议后，朝鲜更是几乎每天都发表措辞激烈的声明。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E9%87%8E%E5%BF%83%E4%B8%8D%E5%87%8F-%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%8B%E4%BB%A4%E7%BB%A7%E7%BB%AD%E6%A0%B8%E8%AF%95%E9%AA%8C/a-19110934" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核野心不减 金正恩下令继续核试验</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜领导人金正恩对核武器的狂热仍然不减。金正恩下令继续进行核试验，目的是让朝鲜具备核打击能力。 (11.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%A8%81%E8%83%81%E6%89%93%E4%B8%80%E5%9C%BA%E6%AD%A3%E4%B9%89%E6%88%98%E4%BA%89/a-19098298" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜威胁打一场"正义战争"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美韩启动迄今最大联合军演，平壤视为“挑衅”，并再度威胁实施首次核打击。美国不为所动。
+(07.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%97%B6%E5%88%BB%E5%87%86%E5%A4%87%E5%8F%91%E5%B0%84%E6%A0%B8%E6%AD%A6%E5%99%A8/a-19093342" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称时刻准备发射核武器</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜官方通讯社称，该国领导人金正恩要求军队做好随时使用核武器的准备，转向“先发制人”，美国和韩国皆对此番言论作出回应。中国全国人大发言人也就联合国的最新制裁表态。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E9%80%9A%E8%BF%87%E5%8A%A0%E5%BC%BA%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E5%86%B3%E8%AE%AE/a-19088169" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会通过加强制裁朝鲜决议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>联合国安理会以一致通过了加强对朝鲜制裁力度的决议。美国和韩国方面对此表示欢迎。中国也承诺“切实恪守决议”。但也有专家对制裁措施的实际效果表示怀疑。 (02.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>外界质疑朝鲜核能力</b></p>
+<p>
+韩国总统朴槿慧表示，如果朝鲜不转变态度、继续同国际社会对抗，将导致自我毁灭。</p>
+<p>
+韩国国防部则称，近期朝鲜核试验基地以及远程导弹基地并没有显著动向，但是朝鲜依然时刻准备着进行新的核试验。国防部还认为，朝鲜尚未真正取得导弹再入大气层的相关技术。</p>
+<p>
+多名美国以及韩国专家都一致认为，朝鲜还没有掌握核武器小型化技术，这意味着无法将核武器装载在弹道导弹上。而且，朝鲜也没有进行过真正的导弹再入大气层试验。</p>
+<p>
+而朝鲜宣称今年1月成功进行氢弹试爆后，不少境外专家根据测量数据指出，对于一枚氢弹而言，爆炸当量未免太小。</p>
+<p>
+中国外交部周二则透露，中国外长王毅与日本外相岸田文雄周一晚间通了电话，两国都再次强调应全面、完整落实联合国的制裁朝鲜决议，并探讨恢复通过谈判解决半岛核问题的途径。日本共同社则报道称，两国外长就紧密合作以严格履行联合国安理会通过的对朝制裁决议达成了一致。</p>
+<p>
+而在同一天晚上，王毅与韩国外长尹炳世通电话时，也就全面完整落实对朝制裁决议达成了共识。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ID47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄总统下令从叙利亚撤兵</a>
 </h2>
 <p>
@@ -732,76 +811,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ICEs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：搞个人崇拜其实是出于恐惧</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)瑞士《新苏黎世报》载文以"歌唱习近平"为题，指出，尽管毛泽东的政策是失败的，但他却在中国拥有神一样的地位。继任者邓小平对这种个人崇拜深恶痛绝，但是现在的习近平似乎并不这么想。</p>
-<p>
-"朝鲜的夜空中闪耀着金正恩星，俄罗斯的普京正在为其国民指引方向，中国人则有舵手习近平，他甚至是理想中的婚嫁对象。歌曲《要嫁就嫁习大大这样的人》，正体现了对习近平的个人崇拜。在这支歌中，歌颂了习近平的反腐运动，还歌颂他'铁骨铮铮'、'管它风云变幻 险阻艰难，也坚持到底一路向前'。"</p>
-<p>
-作者认为，眼下对习近平的个人崇拜能令人回想起文革期间对毛泽东的个人崇拜。"就在今年全国人大的开幕式上，西藏代表团不仅仅身着传统民族服装，还别着两枚像章。其中一枚是微笑着的习近平同一名藏族女性握手的照片，还有一枚则是国旗背景下的毛泽东、邓小平、江泽民、胡锦涛的头像。"</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/wwNPj8u3XHg?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
-"网络上也很快出现了对此事的犀利评论。有人想起了文革期间人人必须佩戴的毛主席像章，还有人指出绝对不能再搞个人崇拜。网络上的批评声音很明显起到了效果，现在西藏代表团已经不再佩戴领袖像章，而呼吁'嫁给习大大这样的人'的歌曲，现在也在网络上难觅踪迹。对于这种转向，不知道应该怎样解读。也许，这种对习近平的个人崇拜让共产党感到难堪？在网络上，甚至还有人猜测这是对习近平的'高级黑'。就在几天前，还有匿名人士以'忠诚的公产党员' 身份发表网络
-<a href="http://news.memehk.com/posts/14610" rel="nofollow" target="external" class="icon external">公开信</a>，认为习近平不再有能力领导党和国家，应当辞去领导职务。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A2%86%E5%AF%BC%E6%A0%B8%E5%BF%83%E7%9A%84%E5%BC%BA%E5%A4%A7%E4%B8%8E%E8%99%9A%E5%BC%B1/a-19087568" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“领导核心”的强大与虚弱</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最近，将习近平称为“核心”领导人的说法在中国官方新闻媒体上变得越来越多见。习近平作为中共第四代领导核心地位有可能在今年中国的两会上得到确立。有学者认为，“领导核心”的头衔同时表现了习近平的强大和虚弱。 (02.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%A4%E4%BC%9A%E7%83%AD%E7%82%B9%E4%BD%95%E5%A4%84%E5%AF%BB-%E8%8A%B1%E8%BE%B9%E6%96%B0%E9%97%BB%E6%97%A0%E8%B8%AA%E5%BD%B1/a-19110669" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两会热点何处寻 花边新闻无踪影</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年两会期间，不论是中国媒体报道，还是社交平台上，似乎少了很多关于热点甚至是花边新闻的讨论，取而代之的是主流议题和主流观点。那么问题来了，“劲爆”话题都哪去了呢？ (11.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%96%E9%83%BD%E6%9C%BA%E5%9C%BA%E4%B8%8D%E5%A0%AA%E9%87%8D%E8%B4%9F-%E5%8C%97%E4%BA%AC%E8%B5%B7%E5%BB%BA%E5%A4%A7%E5%9E%8B%E6%96%B0%E6%9C%BA%E5%9C%BA/a-18152604" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">首都机场不堪重负 北京起建大型新机场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京大型新国际机场破土动工。现有的首都机场运营能力已逐渐达到极限。 (26.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"公开信的作者也难以接受对习近平的个人崇拜。信中写道，'纵容个人崇拜，不许妄议中央，搞一言堂的做法，让我们这些经历过文革的人不禁暗自揪心--我们的党、国家和民族再也经不起新的十年浩劫。'公开信的作者究竟是谁，并不明朗。……这起事件的特别之处在于，刊登公开信的网站，阿里巴巴集团也参与了投资，其服务器设在北京；调查此案的相关当局已经排除了境外反共势力进行黑客攻击的可能。"</p>
-<p>
-文章的最后则指出，习近平是否能够通过现在的个人崇拜、镇压以及媒体一言堂策略来巩固共产党的权力，还是一个问号。"习近平和共产党固然可以认为，大多数中国人都会盲目信任这种宣传，即便他们不再像毛泽东时代那样教育程度低下。但是，网络上对现状不满的声音、成千上万受过良好教育的民众要求言论多元化的声音也日渐响亮。在这一背景下，高压对待批评言论的做法，可以作另一种解读：北京的权力中枢正越发感到恐惧；而那些歌颂习近平的欢乐曲调，也不过是自己给自己壮胆而已。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19113290/18167742" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18167742_401,00.jpg" alt="Flughafen Berlin Brandenburg Willy Brandt (BER) " title="原定2012年竣工的柏林新机场，现在面临多项返工，竣工遥遥无期。"></a>
-<p>原定2012年竣工的柏林新机场，现在面临多项返工，竣工遥遥无期。</p>
-</div> <p>
-<b>德国《世界报》</b>则将目光投向了北京南郊正在建设中的新机场。文章以"北京正向德国展示：如何建造一个大型机场"为题，指出这一全球最大的机场正在飞速建造，开工后40个月就将竣工。</p>
-<p>
-"工地大约有28公顷土地，相当于40个足球场。而留给今后航站楼扩建的土地面积还没有计算在内。这一切当然也有其代价：去年夏天，21座村庄在短短1个半月时间里被推平，1.6万名农民必须离开他们的土地。早在2013年，他们就接到了拆迁的通知，并得到了相应的补偿。有些人用补偿款买了汽车，做起了出租车生意--当然是黑车。"</p>
-<p>
-"一个农民说，尽管他也获得了补偿款，但是'却不再拥有土地了'。像其他村民一样，他暂时居住在由政府补贴的出租房中；而在几公里外，政府正在建造一个大型居住区。完工后，他就能获得一套商品房，'但那要等到三年以后。'"</p>
-<p>
-"北京的新机场建设可不容拖延。工程的第二阶段已经开始。如果将北京的新机场与友好城市柏林的一团乱麻地在建新机场做一个比较，就会发现这是全方位的不平衡。工地负责人赵海川对柏林新机场的灾难性工程规划大为不解。在他的工地上，他能够将竣工时间精确至天；而柏林人至今不知道机场究竟何时能完工。按照计划，海星形状的北京新机场将在2019年6月15日竣工，赵海川说：'我们计划用1218个工作日。'在中国，我们可以确信，他们将会尽全力确保这一计划得以实现。"</p>
-<p>
-<em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
