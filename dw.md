@@ -56,7 +56,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDOj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林发生汽车爆炸，一人丧生</a>
 </h2>
@@ -81,7 +81,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDNl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众销毁证据？前雇员称拒绝参与遭解雇</a>
 </h2>
@@ -155,7 +155,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDFH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊多美尼出逃事件是有组织的？</a>
 </h2>
