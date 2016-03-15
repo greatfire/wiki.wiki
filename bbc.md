@@ -27,7 +27,7 @@
 </h2>
 <p>中国公安部长郭声琨星期一（3月14日）在会见到访的美国联邦调查局（FBI）局长科米时说，中国希望深化与美国在网络安全和反恐等领域的执法安全合作。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸新总统吴廷觉</a>
 </h2>
