@@ -32,7 +32,7 @@
 </h2>
 <p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinalabor/" target="nyt-mirror">中国罢工潮涌动，政府面临经济难题</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>刚在台湾完成住宅项目的理查德·迈耶，上世纪八九十年代通过各种出版物，影响了中国大陆的一批年轻设计师。这些如今担纲二三线城市设计院的设计师，是否画虎不成反类犬？                Vize.com courtesy Richard Meier & Partners Architects                台湾CDC 55 Timeless信义住宅大厦                                                        理查德·迈耶                                        Vize.com co...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14grannies/" target="nyt-mirror">“广场舞大妈”遭枪击，扰民几时休？</a>
 </h2>
