@@ -57,7 +57,7 @@
 </h2>
 <p>把斯大林看作英明领袖、战争英雄而不是暴君的俄国人越来越多。莫斯科活动人士立志挑战这股新思潮，提醒国人不忘历史真相。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160315_coc_local_goverment_walls" target="bbc-mirror">大家谈中国：长沙自拆围墙为啥“秀”中有美？</a>
 </h2>
