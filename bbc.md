@@ -45,13 +45,13 @@
 </h2>
 <p>中国官方新华社出现严重错误，一篇报道出现“中国最后领导人习近平”的字样，随后对外发出通知，更正为“中国最高领导人习近平”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_japan_parties_merge_taiwan" target="bbc-mirror">日二政党合组 ” 民进党 ” 台民进党表祝福</a>
 </h2>
 <p>这样与碰巧“撞名”的巧合，其实不只发生在台湾，中国大陆与香港也都有名为“民进党”的政党。 但是不同于世界性的政党“绿党”，这四个“民进党”完全不相干。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_turkey_air_strike" target="bbc-mirror">安卡拉爆炸：土耳其空袭库尔德反叛力量</a>
 </h2>
