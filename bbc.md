@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_berlin_car_bom" target="bbc-mirror">柏林“车辆爆炸”已致司机死亡 警方调查原因</a>
+</h2>
+<p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160315_hk_review_elderly_care" target="bbc-mirror">香港观察：幼有所依，老有所养，难矣！</a>
+</h2>
+<p>香港接二连三出现学生自杀事年，而老人自杀更是频繁，整个社会的希望在哪？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_bangladesh_bank_boss_resign" target="bbc-mirror">外汇储备账户被盗巨款 孟加拉央行行长辞职</a>
 </h2>
 <p>在孟加拉国央行的外汇储备银行账户遭到黑客攻击，被窃一亿美元之后，该国央行行长拉赫曼辞职。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>把斯大林看作英明领袖、战争英雄而不是暴君的俄国人越来越多。莫斯科活动人士立志挑战这股新思潮，提醒国人不忘历史真相。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160315_coc_local_goverment_walls" target="bbc-mirror">大家谈中国：长沙自拆围墙为啥“秀”中有美？</a>
 </h2>
@@ -38,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_myanmar_new_president" target="bbc-mirror">民盟吴廷觉当选缅甸新总统</a>
 </h2>
 <p>缅甸民盟总统候选人吴廷觉周二（15日）击败另两位对手，成为50年军政府统治后的首位平民总统。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_myanmar_new_president" target="bbc-mirror">民盟吴廷觉当选缅甸新总统 中国道贺</a>
+</h2>
+<p>缅甸民盟总统候选人吴廷觉周二（15日）击败另两位对手，成为50年军政府统治后的首位平民总统。中国表示祝贺。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_china_xinhua_xi" target="bbc-mirror">新华社报道出错 称习近平“中国最后领导人”</a>
 </h2>
 <p>中国官方新华社出现严重错误，一篇报道出现“中国最后领导人习近平”的字样，随后对外发出通知，更正为“中国最高领导人习近平”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_japan_parties_merge_taiwan" target="bbc-mirror">日二政党合组 ” 民进党 ” 台民进党表祝福</a>
-</h2>
-<p>这样与碰巧“撞名”的巧合，其实不只发生在台湾，中国大陆与香港也都有名为“民进党”的政党。 但是不同于世界性的政党“绿党”，这四个“民进党”完全不相干。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_turkey_air_strike" target="bbc-mirror">安卡拉爆炸：土耳其空袭库尔德反叛力量</a>
-</h2>
-<p>土耳其首都安卡拉周日发生汽车炸弹袭击，造成至少36人死亡后，土耳其军方空袭了在境内以及伊拉克北部地区的库尔德激进武装。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_merkel_elections_difficult_day" target="bbc-mirror">地方选举失利 默克尔坦言基民盟经历困难</a>
-</h2>
-<p>刚刚在德国地方选举中失利的德国总理默克尔坦言，她所在的党派经历了“困难的一天”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
