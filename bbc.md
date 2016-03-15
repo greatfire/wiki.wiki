@@ -33,7 +33,7 @@
 </h2>
 <p>比利时安全部队在布鲁塞尔发动反恐行动时遭到枪击，据信至少有两名嫌疑人从现场房屋的屋顶逃跑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160315_profile_xujinghua" target="bbc-mirror">新闻人物：背景和下落神秘的富商徐京华</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>把斯大林看作英明领袖、战争英雄而不是暴君的俄国人越来越多。莫斯科活动人士立志挑战这股新思潮，提醒国人不忘历史真相。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160315_coc_local_goverment_walls" target="bbc-mirror">大家谈中国：长沙自拆围墙为啥“秀”中有美？</a>
 </h2>
