@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_myanmar_new_president" target="bbc-mirror">民盟吴廷觉当选缅甸新总统</a>
+</h2>
+<p>缅甸民盟总统候选人吴廷觉周二（15日）击败另两位对手，成为50年军政府统治后的首位平民总统。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_fbi_cooperation" target="bbc-mirror">中国呼吁就网络安全和反恐与美国FBI合作</a>
 </h2>
 <p>中国公安部长郭声琨星期一（3月14日）在会见到访的美国联邦调查局（FBI）局长科米时说，中国希望深化与美国在网络安全和反恐等领域的执法安全合作。</p>
@@ -39,37 +45,37 @@
 </h2>
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_nkorea_kim_warns_impending_nuclear_tests" target="bbc-mirror">金正恩警告再次实施“导弹试射和核弹试爆”</a>
 </h2>
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前财政部长林全担任民进党首任阁揆</a>
 </h2>
 <p>台湾新任总统蔡英文于15号记者会上，宣布由前财政部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前经济部长林全担任民进党首任阁揆</a>
 </h2>
 <p>台湾新任总统蔡英文于15号记者会上，宣布由前经济部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_myanmar_president_election" target="bbc-mirror">缅甸国会投票选总统 吴廷觉可望当选</a>
 </h2>
 <p>缅甸官员表示，国会将由3位候选人中选出下任总统，与诺贝尔和平奖得主昂山素姬关系密切的吴廷觉获看好将当选。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_greece_macedonia_migrants" target="bbc-mirror">滞留希腊近千难民渡河“闯关”进入马其顿</a>
 </h2>
 <p>滞留在希腊边界的数以百计的难民离开自己的临时营地，绕过边界铁丝隔离墙进入马其顿。马其顿警方将这些难民拘留，准备遣返希腊。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">普京下令俄军撤离叙利亚 称“目的已达到”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160314_fooc_jp_fukshima" target="bbc-mirror">记者来鸿：福岛禁区—杯弓蛇影吓唬人？</a>
 </h2>
 <p>福岛人依然有家不能归。有科学家说，辐射危害被夸大了。难道，地震海啸核灾难的悲剧也被人为、毫无必要地搞得更严重了？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_thailand_gas_leak" target="bbc-mirror">泰国曼谷银行气体泄漏导致八人死亡</a>
-</h2>
-<p>地方官员证实，泰国曼谷一家银行在检修消防系统时发生气体泄漏，造成至少八人死亡、七人不适送医。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
