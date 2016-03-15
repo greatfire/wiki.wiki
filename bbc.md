@@ -21,7 +21,7 @@
 </h2>
 <p>5岁孩子穆斯塔法眼中的叙利亚战争</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_china_etiqutte_school" target="bbc-mirror">怎样成为举止优雅的现代淑女？</a>
 </h2>
