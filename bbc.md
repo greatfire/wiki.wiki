@@ -69,7 +69,7 @@
 </h2>
 <p>工资发放延期、拖欠社保等问题时有发生，而双鸭山矿工讨薪，可能仅仅是这些问题的冰山一角。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160314_press_ling_wancheng_wealth_gap" target="bbc-mirror">英媒：令完成威胁中美关系·“假分手”凸显贫富差距</a>
 </h2>
