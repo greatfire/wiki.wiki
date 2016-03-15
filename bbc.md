@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_norway_breivik_court" target="bbc-mirror">挪威杀人犯反告政府剥夺人权上庭行纳粹礼</a>
+</h2>
+<p>数年前在挪威发动连环袭击的极右翼枪手布雷维克控告政府对他单独拘禁是剥夺人权，在法庭上，布雷维克行了纳粹礼。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_berlin_car_bom" target="bbc-mirror">柏林“车辆爆炸”已致司机死亡 警方调查原因</a>
 </h2>
 <p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">普京下令俄军撤离叙利亚 称“目的已达到”</a>
 </h2>
 <p>俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 普京表示，俄军可望在周二开始撤离。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_china_relations_tsai" target="bbc-mirror">观察：台湾认同变化与520后的两岸关系</a>
-</h2>
-<p>未来的民进党政府将如何处理两岸关系、又会如何在“维持现状”的基础上作出符合新民意趋势的调整？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
