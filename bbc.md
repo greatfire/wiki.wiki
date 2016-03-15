@@ -21,7 +21,7 @@
 </h2>
 <p>比利时安全部队在布鲁塞尔发动反恐行动时遭到枪击，据信至少有两名嫌疑人从现场房屋的屋顶逃跑。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160315_profile_xujinghua" target="bbc-mirror">新闻人物：背景和下落神秘的富商徐京华</a>
 </h2>
