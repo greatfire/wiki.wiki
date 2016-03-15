@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160316/c16porter/" target="nyt-mirror">对华贸易让美国人赔了多少？</a>
+</h2>
+<p>两份研究量化呈现了中美贸易给美国产业工人造成的损失：工资降低、就业减少的负面效应持续。自由贸易在大选中成为重要议题，蓝领的愤怒也许不无道理。                Lang Lang/Reuters                中国浙江省一家鞋厂的工人。一项新的研究发现，贸易带来的对美国经济的利好程度，可能无法弥补其在就业机会上造成的损失。                随着伊利诺伊州和俄亥俄州的初选选民前往投票站，这两个丢失了大量就业机会的传统工业州的美国工人阶级周二晚将再次有机会展示他们的政治影响力。上周，密歇根州的造反选民把民主党初选的胜利送给了伯尼·桑德斯(Bernie Sa...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15russia/" target="nyt-mirror">普京命令俄罗斯军队从叙利亚撤军</a>
 </h2>
 <p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160315/tc15microrobots/" target="nyt-mirror">力能扛鼎的“蚂蚁”机器人（英文）</a>
 </h2>
 <p>斯坦福大学的研究人员从“蚂蚁搬家”得到灵感，研发了6个微型机器人。它们总重仅为3.5盎司，却可以合力拉起一辆近2吨的车子。（中文网欢迎读者试译本文。）                Karen Ladenheim/BDML Stanford                                摘要：来自斯坦福大学的研究人员从“蚂蚁搬家”得到灵感，研发了一组微型机器人。这6个机器人总重仅为3.5盎司（约合0.1公斤），却可以合力拉起一辆重达3900磅（约合1769公斤）的车子，并能像壁虎一样在垂直的平面上爬行。Archimedes pointed out that with a lev...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15russia/" target="nyt-mirror">普京下令从叙利亚撤军</a>
-</h2>
-<p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
