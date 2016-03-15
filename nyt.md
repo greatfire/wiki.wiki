@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15tribes/" target="nyt-mirror">一起杀婴案与印度海岛上的“石器文明”</a>
+</h2>
+<p>加洛瓦人在南安达曼岛上过着与世隔绝的生活。印度政府刻意防止他们与外界接触，视他们为石器时代活标本。但是，一起杀婴案把印度当局引入了他们不愿涉足的丛林。                Thierry Falise/LightRocket, via Getty Images                2002年，一名加洛瓦男子正在打磨一块捡来的金属以制成箭头。贾拉瓦族是印度最后几个原样保留下来的旧石器时代部落之一。                印度奥格拉布拉杰——如果与世隔绝的加洛瓦(Jarawa)部落成员冒险进入围在他们四周的村庄，希望抢到大米及他们珍爱的其他物品，如饼干、香蕉或者——令人...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/t15lasers/" target="nyt-mirror">制止观众用手机，剧场动用“激光武器”</a>
 </h2>
 <p>使用手机拍照、打电话的观众令世界各地演出场所苦恼。在中国，工作人员采用了特别的方法：站在观众席高处，当有人打开手机时，用激光笔照射他们的屏幕。                Gilles Sabrie for The New York Times                在北京的国家大剧院，工作人员利用激光笔照射正在使用手机的观众。                                    Gilles Sabrie for The New York Times                    在北京的国家大剧院，工作人员使用激光笔。                  ...</p>
@@ -141,12 +147,6 @@
 <p>等待匹配肾源的患者当中，有约一半带有会攻击移植器官的抗体。在一项“具有革命性意义的”研究中，研究人员找到了克服配型不合的办法，而且它可能也适用于肝脏和肺移植。                William Widmer for The New York Times                新奥尔良的克林特·史密斯接受了一项程序，改变了他的免疫系统，使其身体接受了配型不合的供体肾。他说，这“改变了我的生活”。                移植排队名单上成千上万的患者痛苦地等待着匹配的肾源，但他们很可能永远等不到那一天——因为他们的免疫系统会排斥几乎所有移植器官。而今，在一项被专家们誉为“...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160314/t14pingpong/" target="nyt-mirror">“喜剧乒乓”，一位北京女孩与美国大叔的奇缘</a>
-</h2>
-<p>吴玥八年前来到纽约，为实现她的“乒乓美国梦”。在她的学生、粉丝、喜剧演员弗雷德兰德的帮助下，她成了美国公民，还将出征今年的巴西奥运会。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    吴玥手握球拍。                       ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
