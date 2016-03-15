@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ID5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数百名难民渡河前往马其顿</a>
 </h2>
@@ -801,7 +801,7 @@ rechts
 <em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
