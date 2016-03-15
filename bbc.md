@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其首都安卡拉周日发生汽车炸弹袭击，造成至少36人死亡后，土耳其军方空袭了在境内以及伊拉克北部地区的库尔德激进武装。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_merkel_elections_difficult_day" target="bbc-mirror">地方选举失利 默克尔坦言基民盟经历困难</a>
 </h2>
