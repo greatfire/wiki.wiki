@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_china_etiqutte_school" target="bbc-mirror">怎样成为举止优雅的现代淑女？</a>
+</h2>
+<p>随着中国人生活水平的提高，学习西方上流社会的举止礼仪也开始流行， 特别是如何培养举止优雅的淑女。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_alphago_lee_final_contest" target="bbc-mirror">AlphaGo再战李世石 世界棋王又被打败</a>
 </h2>
 <p>人工智能计算机程序AlphaGo与世界棋王李世石的最后一轮对决落幕，李世石再次以4：1投子认输。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_npc_trailer" target="bbc-mirror">Facebook直播视频讨论：“两会”之后的中国走向</a>
+</h2>
+<p>BBC中文将于周四（3月17日）格林尼治标准时间14:00在BBC简体中文的Facebook上举行视频讨论。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_history_heros" target="bbc-mirror">台湾讲古：多个政权眼中的“ 民族英雄 ”</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>把斯大林看作英明领袖、战争英雄而不是暴君的俄国人越来越多。莫斯科活动人士立志挑战这股新思潮，提醒国人不忘历史真相。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160315_coc_local_goverment_walls" target="bbc-mirror">大家谈中国：长沙自拆围墙为啥“秀”中有美？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前财政部长林全担任民进党首任阁揆</a>
 </h2>
 <p>台湾新任总统蔡英文于15号记者会上，宣布由前财政部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前经济部长林全担任民进党首任阁揆</a>
-</h2>
-<p>台湾新任总统蔡英文于15号记者会上，宣布由前经济部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_myanmar_president_election" target="bbc-mirror">缅甸国会投票选总统 吴廷觉可望当选</a>
-</h2>
-<p>缅甸官员表示，国会将由3位候选人中选出下任总统，与诺贝尔和平奖得主昂山素姬关系密切的吴廷觉获看好将当选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
