@@ -21,7 +21,7 @@
 </h2>
 <p>数年前在挪威发动连环袭击的极右翼枪手布雷维克控告政府对他单独拘禁是剥夺人权，在法庭上，布雷维克行了纳粹礼。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_berlin_car_bom" target="bbc-mirror">柏林“车辆爆炸”已致司机死亡 警方调查原因</a>
 </h2>
