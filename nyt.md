@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160315/c15gray/" target="nyt-mirror">多语环境下的孩子更善解人意</a>
+</h2>
+<p>人在解读话语时不仅要留意内容，还要分析语境。研究发现，从小接触多种语言的孩子，由于同理心得到了例行练习，社交能力往往更强。                Gérard DuBois                                双语能力能带来一些显而易见的优势。多学一门语言，让你有机会开展新的对话，得到新的感受。然而心理学研究者近年来证明，双语还能带来一些不那么明显的优势。比如，双语儿童能享受到某些认知上的益处，包括更好的执行机能——这对问题解决和其他脑力要求高的活动是至关重要的。现在又有两项新研究证明，接触多语不只能增进儿童的认知技能，还能改善他们的社交能力。其中一项研究来自...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/t15iht-rartchina/" target="nyt-mirror">数字时代，科技为艺术家开启“美丽新世界”</a>
 </h2>
 <p>数字科技的应用改变了中国艺术的创作、营销、传播和销售的方式。手机应用、数字平台使欣赏和拍卖变得简单。但艺术的垄断性与分享性的免费数字科技间的融合仍需探索。                Cao Fei and Vitamin Creative Space                艺术家曹斐的灯光装置艺术《乐旧·图新》灵感来自电子游戏。该作品显示在了香港最高楼环球贸易广场外墙的LED屏幕上。科技正在改变中国艺术创作、营销、传播和销售的方式。                香港——在香港举办的巴塞尔艺术展(Art Basel)突出展示了去年在亚洲表现最出众的艺术家。但他们当中任何人的可见度，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/c14andaman/" target="nyt-mirror">反制中国海上活动，印度日本在印度洋联手</a>
 </h2>
 <p>印度和日本计划在印度洋安达曼和尼克巴群岛合作建设电厂，这是印度首次接受外国对该群岛的投资。该群岛扼守马六甲海峡西北端，战略意义非同一般。                Gautam Singh/Associated Press                安达曼和尼科巴群岛，该群岛被视作对抗中国在该地区日益增加的影响力的重要优势。日本提议在其中一座岛屿建造发电厂。                                    Deshakalyan Chowdhury/Agence France-Presse — Getty Images                    位于南...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160314/c14uncle/" target="nyt-mirror">朝鲜二号人物张成泽：死在高射机枪下的改革派</a>
-</h2>
-<p>朝鲜现任领导人金正恩的姑父张成泽在2013年被判叛国罪，遭到处决。韩国前情报官员的新书记述了张成泽的覆亡，作者认为，朝鲜从此失去了唯一的一个改革派。                Kyodo, via Reuters                在2012年2月的阅兵仪式上，朝鲜领导人金正恩（右）和他姑父张成泽。第二年，普遍被视为朝鲜二号人物的张成泽被判犯有叛国罪，并遭到处决。                                    Yonhap News Agency, via Agence France-Presse — Getty Images              ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
