@@ -44,7 +44,13 @@
 </h2>
 <p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/t15iht-rartchina/" target="nyt-mirror">数字时代，科技为艺术家开启“美丽新世界”</a>
+</h2>
+<p>数字科技的应用改变了中国艺术的创作、营销、传播和销售的方式。手机应用、数字平台使欣赏和拍卖变得简单。但艺术的垄断性与分享性的免费数字科技间的融合仍需探索。                Cao Fei and Vitamin Creative Space                艺术家曹斐的灯光装置艺术《乐旧·图新》灵感来自电子游戏。该作品显示在了香港最高楼环球贸易广场外墙的LED屏幕上。科技正在改变中国艺术创作、营销、传播和销售的方式。                香港——在香港举办的巴塞尔艺术展(Art Basel)突出展示了去年在亚洲表现最出众的艺术家。但他们当中任何人的可见度，...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160315/c15korea/" target="nyt-mirror">朝鲜扬言再次进行核试验，无视联合国制裁</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160314/c14uncle/" target="nyt-mirror">朝鲜二号人物张成泽：死在高射机枪下的改革派</a>
 </h2>
 <p>朝鲜现任领导人金正恩的姑父张成泽在2013年被判叛国罪，遭到处决。韩国前情报官员的新书记述了张成泽的覆亡，作者认为，朝鲜从此失去了唯一的一个改革派。                Kyodo, via Reuters                在2012年2月的阅兵仪式上，朝鲜领导人金正恩（右）和他姑父张成泽。第二年，普遍被视为朝鲜二号人物的张成泽被判犯有叛国罪，并遭到处决。                                    Yonhap News Agency, via Agence France-Presse — Getty Images              ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14china/" target="nyt-mirror">千余矿工游行抗议，黑龙江省长改口承认欠薪</a>
-</h2>
-<p>两会期间，黑龙江省省长陆昊称国有煤矿未出现欠薪现象，引发双鸭山千余矿工游行抗议。陆昊随后改口，称报告信息不准确，承认龙煤拖欠工资，职工生活困难。                Li Qiang for The New York Times                一位为中国黑龙江省龙煤集团工作的矿工。煤矿企业正经历着工人和产能均过剩的困境。                                    Vitaliy Ankov/Ria Novosti, via Agence France-Presse                    黑龙江省省长陆昊曾经承诺煤矿工人会按时...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
