@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IDhJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：新官上任三把火</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《商报》日前发表的文章说,刚刚上任22天的"中国证监会新任主席刘士余在上任后举行的首次新闻发布会上宣布了一项改革计划。他承诺，将对期待已久的交易系统进行改革。不过这位昔日的银行负责人也明确表示，进行改革需要时间。</p>
+<p>
+"去年夏季，股市暴跌，市值下跌近5万亿美元，中国证监会因此受到尖锐指责。在证监会领导下，当局对股市进行大规模干预，禁止大股东抛售股票，让国企
+<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%93%E5%AE%B6%E9%A2%84%E6%B5%8B%E7%8C%B4%E5%B9%B4%E8%82%A1%E5%B8%82%E8%B5%B0%E5%90%91/a-19036401">为股市注资救市</a>。即使在中国，政府的干预也受到指责，因为从长远来看，这会让市场力量的作用失效。"</p>
+<p>
+<b>选择迎刃而上</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19118897/19004659" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19004659_404,00.jpg" alt="China Kursrutsch an den Börsen" title="去年夏季中国股市暴跌"></a>
+<p>去年夏季中国股市暴跌</p>
+</div>
+<p>《商报》的文章指出，"刘士余面临的压力是巨大的。其
+<a href="http://dw.com/zh/%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BB%E5%B8%AD%E8%82%96%E9%92%A2%E4%B8%8B%E5%8F%B0-%E6%B1%A4%E6%8D%A2%E4%BA%86-%E8%8D%AF%E5%91%A2/a-19062250">前任肖钢</a>就是因中国股市出现动荡被迫引咎辞职。而刘士余选择的是迎刃而上。"</p>
+<p>
+文章称，在担任中国农业银行行长时，刘士余曾经饱含忧虑地关注股市动荡。他认为，必须进行强有力的干预，并称，"问题的根源是中国的股市发展不够成熟"。</p>
+<p>
+"刘士余表示，如果今后股市出现问题，必须坚决采取行动。而现在的首要任务是对股市进行全面改革。"</p>
+<p>
+<b>不仅仅是世界工厂</b></p>
+<p>
+《新苏黎世报》对中国在
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%8C%9620%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%AD%E5%9B%BD/a-18366190">全球化中日益加强的地位</a>和竞争进行了关注。文章援引北京语言文化大学一名教授的话称，教授全球70种语言的该高校是"中国外交官的摇篮"，也是中国对外开放的一个窗口。<br><br>
+文章说，"如今全世界都看到，中国越来越多和越来越高档的产品在销往世界各地。中国不仅仅是一个世界工厂，而且也要在世界舞台上发挥作用"。</p>
+<p>
+"70种语言数量很多，然而还不够多。该校的目标是到2020年将所教授语言增加到100种，而最终目标是教授所有与中国建交国家的官方语言--这几乎是世界上所有的国家。"</p>
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,2455910_4,00.jpg" alt="Chinesisch als Abiturfach" title="德国很多学校开设中文课"><p>德国很多学校开设中文课</p>
+</div> <p>
+<b>中文日益重要</b></p>
+<p>
+"与此同时，学习中文的人也越来越多。如今，学习中文已不再只是那些偏爱冷门的专家，而且还有那些希望以此改善自己就业机会的年轻人。<br><br>
+文章写道，目前中国在世界各地开设了600多所教授中文和
+<a href="http://dw.com/zh/%E5%AD%94%E5%AD%90%E5%AD%A6%E9%99%A2%E6%AD%A3%E6%94%B9%E5%8F%98%E5%85%B6%E6%88%98%E7%95%A5/a-16429876">传播中国文化的孔子学院</a>，仅在德语地区就有17所。除此之外还有超过800所中小学、大学开设了中文课。"</p>
+<p>
+文章的作者说，英语、法语、西班牙和葡萄牙语似乎是不可超越的世界4大语言。由于教学计划只能逐渐修改，因此这4大语言的地位暂时不变。"然而，如果我们想一想中国对专利的竞申，就不难发现现实情况已经发生变化。2000年，中国申报专利2.6万项，但是去年申报专利83.8万项。在短短的15年时间里，中国一跃成为名列世界前茅的专利大国。而在所有领域，中国都构成了竞争。"</p>
+<p>
+"中文虽然不是世界通用语言，但是中国正在致力于重新夺回自己的世界席位。……许多中国知识分子也持这种看法。中国不仅要加入我们习惯所说的全球化潮流，而且他们要引领潮流的走向。"<br><br><i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IDTv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网络安全、反恐：北京希望与FBI合作</a>
 </h2>
 <p>
@@ -707,73 +760,6 @@ rechts
 选项党目前已进入8个州议会，亦大有可能于2017年进军联邦议院。根据政党研究专家的看法，导致产生这一现象的原因也在于，默克尔所领导的基民盟更靠近中间，从而在右翼为一个新政党留下了空间。</p>
 <p>
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ICgL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国回击美国：你的人权状况也不怎么样</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周，美国牵头并与其他11个国家在联合国人权理事会批评了中国关押律师及活动人士等压制人权的行为。周一（3月14日），中国国务院举行的一次多由国内记者参加的新闻会上，四名政府背景的学者指出，美国对中国人权状况的批评不无"虚伪"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%AE%E8%A7%86%E8%AE%A4%E7%BD%AA%E7%91%9E%E5%85%B8%E4%BA%BA%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%A2%AB%E9%A9%B1%E9%80%90/a-19003985" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">央视“认罪”瑞典人权人士被驱逐</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"中国维权紧急援助组"的发言人表示，近日在央视“认罪”的彼得·达林于周一被中国当局驱逐出境，前往瑞典。这一消息得到瑞典大使馆的证实。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8A%9D%E5%8A%A0%E5%93%A5%E7%9A%84%E6%9A%B4%E5%8A%9B%E8%AD%A6%E5%AF%9F/a-19066122" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">芝加哥的暴力警察</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>芝加哥城的南部多为黑人居住，社会问题很多，其中包括警察暴力。而暴力加剧黑人群体同白人警察之间的矛盾。 (22.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%82%BC%E5%BF%B5%E6%BC%94%E5%8F%98%E4%B8%BA%E6%9A%B4%E5%8A%9B-%E5%BC%97%E6%A0%BC%E6%A3%AE%E5%B0%8F%E9%95%87%E8%BF%9B%E5%85%A5%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81/a-18637740" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">悼念演变为暴力 弗格森小镇进入紧急状态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国小镇弗格森举行默哀和悼念仪式，纪念一年前黑人少年布朗被一名警察开枪打死。活动结束后，警察和示威者间发生枪击事件。晚些时候，弗格森小镇宣布进入紧急状态。 (10.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E9%AB%98%E5%AE%98%E6%9C%9B%E4%B8%AD%E5%9B%BD%E6%94%B9%E5%96%84%E4%BA%BA%E6%9D%83-%E7%A1%AE%E4%BF%9D%E4%B9%A0%E5%A5%A5%E4%BC%9A%E9%9D%A2%E6%88%90%E5%8A%9F/a-18649104" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美高官望中国改善人权 确保习奥会面成功</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平及美国总统奥巴马将于下月在美国举行会晤。美国国务院助理国务卿表示，中国必须改善人权记录才能确保奥习会面成功。 (14.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-中国社会科学院人权研究中心主任刘海年表示，欧洲的难民潮源于美国在中东地区的军事行动，这一背景下，很多人被迫离开自己的"美丽家园"。他指出，"那些包括'伊斯兰国'在内的恐怖组织，难道不是美国促使其坐大吗？"</p>
-<p>
-刘海年还说，再看美国本土正面临严重的种族主义问题，仅在2015年警察就射杀了大约1000人，"其中大多数为有色人种"。</p>
-<p>
-天津南开大学人权研究中心副主任常建也在会上表示，美国的选举制度越来越多地受到政治行动委员会的控制，而这些组织是受到大企业赞助的，这一背景下，"普通百姓参与竞选的可能性越来越小。" 不过，常建没有提及中国国内受到严格控制的政治制度，中共自1949年建立统治制度以来就一直是执政党。</p>
-<p>
-在问到中国自己的人权状况时，常建说，他本次谈论的话题不是中国、而是美国，但他表示，中国不会惧怕承认自己的问题。</p>
-<p>
-常建和刘海年都回避答复央视播放嫌疑人承认"罪行"这一问题。在央视"认罪"的嫌疑人经常涉及敏感的人权案件。</p>
-<p>
-刘海年承认有些网站在国内"可能"被封锁或被删除，但他表示，这一做法是为了保护年轻人不受色情、赌博以及贩毒的侵害。他说，"我真的非常担心我的孙子们，我希望他们能在一个健康的环境中长大成人。以上不良信息必须删除。"</p>
-<p>
-在问到中国媒体为什么不能像美国媒体那样严厉批评国内的人权状况，刘海年对此避而不答，而是批评美国记者对中国只具备单一的批评视角："他们对中国的报道不多，但非常负面。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
