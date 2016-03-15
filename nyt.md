@@ -32,7 +32,7 @@
 </h2>
 <p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">新华社报道出错，称习近平为“中国最后领导人”</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>刚在台湾完成住宅项目的理查德·迈耶，上世纪八九十年代通过各种出版物，影响了中国大陆的一批年轻设计师。这些如今担纲二三线城市设计院的设计师，是否画虎不成反类犬？                Vize.com courtesy Richard Meier & Partners Architects                台湾CDC 55 Timeless信义住宅大厦                                                        理查德·迈耶                                        Vize.com co...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160315/cc15myanmar/" target="nyt-mirror">缅甸选出新总统，昂山素季亲信顺利当选</a>
+</h2>
+<p>68岁的廷觉赢得了652个议席中的360票，全民盟提名的另一位候选人当选第二副总统，来自军方的候选人将担任第一副总统。新政府将于4月1日履职。                Soe Zeya Tun/Reuters                廷觉                缅甸联邦议会周二进行总统选举投票，昂山素季领导的缅甸全国民主联盟(National League for Democracy)资深成员廷觉(Htin Kyaw)，成功当选为新一届总统。缅甸军政府长达数十年的统治将彻底告终。68岁的廷觉赢得了652个议席中的360票，全民盟提名的另一位候选人是58岁的亨利·范·迪欧(H...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15germany/" target="nyt-mirror">极右政党崛起，难民问题影响德国政局</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160314/c14luhn/" target="nyt-mirror">斯大林，“回魂”的俄罗斯英雄</a>
 </h2>
 <p>大清洗已成遥远记忆，对斯大林的崇拜在政府推动下回潮。或许只有当斯大林真的死去，俄罗斯才有未来。但普京却很像让他一直活下去。                Alexander Aksakov/Getty Images                                俄罗斯奔萨——在莫斯科东南方向距离八个半小时车程的地区首府奔萨，第58中学(School No. 58)的学生对如何约瑟夫·斯大林(Joseph Stalin)还没有定论。“他是个伟人，在历史上卓尔不群，”11年级的岑亚·维克托罗夫(Zhenya Viktorov)在我近日的一次拜访期间对我说。他的同学阿米娜·库拉耶夫(...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160314/c14chinadebt/" target="nyt-mirror">应对坏账问题，中国考虑银行债务打包出售</a>
-</h2>
-<p>中国央行行长周小川将提议允许银行把不良贷款出售给投资者，促进资金周转速度。但他同时表示这项提议尚处在试点阶段，并将吸取2008年金融危机的教训。                Mark Schiefelbein/Associated Press                中国人民银行行长周小川周六表示，证券化项目将会适度进行，并且受到严密监督。                北京——中国正在探索新办法，以应对不断增长的企业坏账。不过，中国央行负责人在周六试图消除人们的担忧，即这项计划只会把负担转移到中国巨大的经济体中的其他部分。中国人民银行行长周小川表示，在这项初步的提议之下，中国官员将允...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
