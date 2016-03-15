@@ -75,7 +75,7 @@
 </h2>
 <p>滞留在希腊边界的数以百计的难民离开自己的临时营地，绕过边界铁丝隔离墙进入马其顿。马其顿警方将这些难民拘留，准备遣返希腊。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">普京下令俄军撤离叙利亚 称“目的已达到”</a>
 </h2>
