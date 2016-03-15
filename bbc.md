@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160315_william_wildlife_protection" target="bbc-mirror">威廉王子主持签署保护动物《白金汉宫宣言》</a>
+</h2>
+<p>在这项《白金汉宫宣言》上签字的有世界40家公司的负责人，其中包括海运和航空公司以及港口和海关管理公司。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_profile_taiwan_lin_chuan" target="bbc-mirror">台湾候任阁揆林全：“男版蔡英文”？</a>
 </h2>
 <p>无党、外省籍，64岁的林全，成为台湾新总统蔡英文的阁揆。外界对此不意外，因为两人有些许共通点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_myanmar_new_president" target="bbc-mirror">民盟吴廷觉当选缅甸新总统 中国道贺</a>
 </h2>
 <p>缅甸民盟总统候选人吴廷觉周二（15日）击败另两位对手，成为50年军政府统治后的首位平民总统。中国表示祝贺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_fbi_cooperation" target="bbc-mirror">中国呼吁就网络安全和反恐与美国FBI合作</a>
-</h2>
-<p>中国公安部长郭声琨星期一（3月14日）在会见到访的美国联邦调查局（FBI）局长科米时说，中国希望深化与美国在网络安全和反恐等领域的执法安全合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
