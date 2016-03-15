@@ -111,7 +111,7 @@
 </h2>
 <p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160315_hk_review_elderly_care" target="bbc-mirror">香港观察：幼有所依，老有所养，难矣！</a>
 </h2>
