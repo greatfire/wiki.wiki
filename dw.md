@@ -68,7 +68,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDTv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网络安全、反恐：北京希望与FBI合作</a>
 </h2>
@@ -403,7 +403,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ID47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄总统下令从叙利亚撤兵</a>
 </h2>
