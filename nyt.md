@@ -38,7 +38,7 @@
 </h2>
 <p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快被改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinahalal/" target="nyt-mirror">中国考虑制定清真食品国家标准</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>中国结束了持续二十多年的高增长，新一轮大裁员正在酝酿。生计受到威胁的工厂工人冒着巨大政治风险再次走上街头。中国政府面临着调整结构与维稳的两难。                Lam Yik Fei for The New York Times                因经济低迷，中国工人示威与罢工兴起。一名男子正尽力帮助那些在中国经济放缓过程中最易受伤害的群体。                                    Lam Yik Fei for The New York Times                    中国广州，二月，工人们在鞍钢联众厂区附近的饭馆吃午...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/tc15meier/" target="nyt-mirror">迈耶，在中国被广为抄袭的美国建筑师</a>
 </h2>
