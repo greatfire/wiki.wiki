@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160315_press_anbang_pa_south_china_sea_malaysia" target="bbc-mirror">英媒：安邦全球酒店收购战·徐京华资产被冻</a>
+</h2>
+<p>英国媒体关注了中国安邦领衔的财团挥金约130亿美元挑战万豪国际（Marriott International）竞购喜达屋酒店及度假村集团的消息。同时，媒体也报道了神秘商人徐京华资产被冻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_berlin_car_bom" target="bbc-mirror">柏林“车辆爆炸”已致司机死亡 警方调查原因</a>
 </h2>
 <p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">首批俄国战机离开叙利亚 西方表示审慎欢迎</a>
 </h2>
 <p>此前，俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 西方对俄国战机离开叙利亚表示审慎欢迎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">普京下令俄军撤离叙利亚 称“目的已达到”</a>
-</h2>
-<p>俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 普京表示，俄军可望在周二开始撤离。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
