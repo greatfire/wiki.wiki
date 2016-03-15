@@ -21,7 +21,7 @@
 </h2>
 <p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160315_hk_review_elderly_care" target="bbc-mirror">香港观察：幼有所依，老有所养，难矣！</a>
 </h2>
@@ -81,25 +81,25 @@
 </h2>
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_nkorea_kim_warns_impending_nuclear_tests" target="bbc-mirror">金正恩警告再次实施“导弹试射和核弹试爆”</a>
 </h2>
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前财政部长林全担任民进党首任阁揆</a>
 </h2>
 <p>台湾新任总统蔡英文于15号记者会上，宣布由前财政部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前经济部长林全担任民进党首任阁揆</a>
 </h2>
 <p>台湾新任总统蔡英文于15号记者会上，宣布由前经济部长林全担任民进党执政后首任阁揆，并即日开始征询成员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_myanmar_president_election" target="bbc-mirror">缅甸国会投票选总统 吴廷觉可望当选</a>
 </h2>
@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">首批俄国战机离开叙利亚 西方表示审慎欢迎</a>
+</h2>
+<p>此前，俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 西方对俄国战机离开叙利亚表示审慎欢迎。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">普京下令俄军撤离叙利亚 称“目的已达到”</a>
 </h2>
 <p>俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 普京表示，俄军可望在周二开始撤离。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_china_relations_tsai" target="bbc-mirror">观察：台湾认同变化与520后的两岸关系</a>
 </h2>
 <p>未来的民进党政府将如何处理两岸关系、又会如何在“维持现状”的基础上作出符合新民意趋势的调整？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_china_xinhua_xi" target="bbc-mirror">新华社报道出错 称习近平“中国最后领导人”</a>
-</h2>
-<p>中国官方新华社出现严重错误，一篇报道出现“中国最后领导人习近平”的字样，随后对外发出通知，更正为“中国最高领导人习近平”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

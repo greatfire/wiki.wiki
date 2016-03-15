@@ -140,7 +140,7 @@
 </h2>
 <p>印度和日本计划在印度洋安达曼和尼克巴群岛合作建设电厂，这是印度首次接受外国对该群岛的投资。该群岛扼守马六甲海峡西北端，战略意义非同一般。                Gautam Singh/Associated Press                安达曼和尼科巴群岛，该群岛被视作对抗中国在该地区日益增加的影响力的重要优势。日本提议在其中一座岛屿建造发电厂。                                    Deshakalyan Chowdhury/Agence France-Presse — Getty Images                    位于南...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160314/c14uncle/" target="nyt-mirror">朝鲜二号人物张成泽：死在高射机枪下的改革派</a>
 </h2>
