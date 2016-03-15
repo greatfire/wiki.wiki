@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15russia/" target="nyt-mirror">普京命令俄罗斯军队从叙利亚撤军</a>
+</h2>
+<p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">新华社报道出错，称习近平为“中国最后领导人”</a>
 </h2>
 <p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快被改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinahalal/" target="nyt-mirror">中国考虑制定清真食品国家标准</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160314/c14db-hotels/" target="nyt-mirror">安邦保险拟65亿美元收购黑石豪华酒店资产</a>
 </h2>
 <p>收购纽约华尔道夫酒店后，中国安邦保险集团继续押注美国高端住宿服务，消息称它将以65亿美元接手黑石旗下的豪华酒店资产。除房地产外，安邦还在积极投资美国其他行业。                Suzanne DeChillo/The New York Times                曼哈顿中央公园附近的JW万豪埃塞克斯之家酒店。                香港——华尔道夫(Waldorf Astoria)的中国老板正在增加对美国高端住宿服务的押注幅度。据一名无权发表评论的消息人士透露，黑石集团(Blackstone Group)同意以65亿美元的价格出售几个月前刚买下的战略酒店及度...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14grannies/" target="nyt-mirror">扰民纠纷不断，“广场舞大妈”遭枪击</a>
-</h2>
-<p>据报道，广西一名男子被广场舞的噪音激怒，开气枪击中一名跳舞女子。因广场舞扰民引发的纠纷屡见不鲜，但即使被扔石头、被泼粪、被放狗咬，“大妈”们仍没有停下舞步。                Sim Chi Yin for The New York Times                在天津的一座广场上，进行着大规模的集体舞蹈活动。                                    Greg Baker/Agence France-Presse — Getty Images                    深夜在北京一个居民小区附近跳舞的妇女。           ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
