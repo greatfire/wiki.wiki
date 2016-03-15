@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinahalal/" target="nyt-mirror">中国考虑制定清真食品国家标准</a>
+</h2>
+<p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinalabor/" target="nyt-mirror">中国罢工潮涌动，政府面临经济难题</a>
 </h2>
 <p>中国结束了持续二十多年的高增长，新一轮大裁员正在酝酿。生计受到威胁的工厂工人冒着巨大政治风险再次走上街头。中国政府面临着调整结构与维稳的两难。                Lam Yik Fei for The New York Times                因经济低迷，中国工人示威与罢工兴起。一名男子正尽力帮助那些在中国经济放缓过程中最易受伤害的群体。                                    Lam Yik Fei for The New York Times                    中国广州，二月，工人们在鞍钢联众厂区附近的饭馆吃午...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160313/t13lynn/" target="nyt-mirror">怪异老太成新一季时尚缪斯</a>
 </h2>
 <p>时尚的灵感来源多种多样。这一季，顶着奇怪波波头、脸上画着奇怪腮红的时尚作者琳恩·耶格尔出人意料成为灵感缪斯。在刚结束的时尚月，她一次次看见自己的化身走在秀台上。                    Monica Schipper/Getty Images                    今年2月，琳恩·耶格尔在纽约Chromat的2016年秋装时装秀上。                                        Firstivew                    模特凯蒂·摩尔在纽约时装周期间为亚历山大·王的时装秀揭幕。                    ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160313/t13developments/" target="nyt-mirror">解开迪伦谜团？鲍勃·迪伦秘密档案公诸于世</a>
-</h2>
-<p>多年来，谣传迪伦存有一份秘密档案，记录其创作生涯。如今证明确有其事，并于近期由美国一个组织以千万美元获得。该档案将为研究这位唱作人的作品提供难以估量的资料。                Shane Brown for The New York Times                来自鲍勃·迪伦档案。                                                        （左）1964年纽约，鲍勃·迪伦在工作。（右）档案中的材料。                                        via the Bob Dylan Ar...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
