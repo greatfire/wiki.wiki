@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">一字之差，习近平成“中国最后领导人”</a>
+</h2>
+<p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性质...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160315/cc15myanmar/" target="nyt-mirror">缅甸选出新总统，昂山素季亲信顺利当选</a>
 </h2>
 <p>68岁的廷觉赢得了652个议席中的360票，全民盟提名的另一位候选人当选第二副总统，来自军方的候选人将担任第一副总统。新政府将于4月1日履职。                Soe Zeya Tun/Reuters                廷觉                缅甸联邦议会周二进行总统选举投票，昂山素季领导的缅甸全国民主联盟(National League for Democracy)资深成员廷觉(Htin Kyaw)，成功当选为新一届总统。缅甸军政府长达数十年的统治将彻底告终。68岁的廷觉赢得了652个议席中的360票，全民盟提名的另一位候选人是58岁的亨利·范·迪欧(H...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/c14isispregnancy/" target="nyt-mirror">野蛮强奸行为的现代手段：ISIS对性奴强制避孕</a>
 </h2>
 <p>为确保受害者不致怀孕，从而可以继续遭受迫害，ISIS武装分子在强奸他们的性奴之前，会强迫她们口服或注射避孕药物。一些性奴还是未成年人。                Lynsey Addario for The New York Times                M被拐卖成为性奴，遭到了伊斯兰国武装人员的多次强奸。根据一项安置计划，她于今年1月前往德国，准备出发之前她在哭泣。当时她在伊拉克杜胡克附近的一个营地里，那里安置着无家可归的雅兹迪人。                                    Lynsey Addario for The New York Times...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160314/c14luhn/" target="nyt-mirror">斯大林，“回魂”的俄罗斯英雄</a>
-</h2>
-<p>大清洗已成遥远记忆，对斯大林的崇拜在政府推动下回潮。或许只有当斯大林真的死去，俄罗斯才有未来。但普京却很像让他一直活下去。                Alexander Aksakov/Getty Images                                俄罗斯奔萨——在莫斯科东南方向距离八个半小时车程的地区首府奔萨，第58中学(School No. 58)的学生对如何约瑟夫·斯大林(Joseph Stalin)还没有定论。“他是个伟人，在历史上卓尔不群，”11年级的岑亚·维克托罗夫(Zhenya Viktorov)在我近日的一次拜访期间对我说。他的同学阿米娜·库拉耶夫(...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
