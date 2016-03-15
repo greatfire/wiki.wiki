@@ -21,7 +21,7 @@
 </h2>
 <p>在这项《白金汉宫宣言》上签字的有世界40家公司的负责人，其中包括海运和航空公司以及港口和海关管理公司。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_profile_taiwan_lin_chuan" target="bbc-mirror">台湾候任阁揆林全：“男版蔡英文”？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>5岁孩子穆斯塔法眼中的叙利亚战争</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_china_etiqutte_school" target="bbc-mirror">怎样成为举止优雅的现代淑女？</a>
 </h2>
