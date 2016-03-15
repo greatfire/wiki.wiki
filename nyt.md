@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160315/tc15microrobots/" target="nyt-mirror">力能扛鼎的“蚂蚁”机器人（英文）</a>
+</h2>
+<p>斯坦福大学的研究人员从“蚂蚁搬家”得到灵感，研发了6个微型机器人。它们总重仅为3.5盎司，却可以合力拉起一辆近2吨的车子。（中文网欢迎读者试译本文。）                Karen Ladenheim/BDML Stanford                                摘要：来自斯坦福大学的研究人员从“蚂蚁搬家”得到灵感，研发了一组微型机器人。这6个机器人总重仅为3.5盎司（约合0.1公斤），却可以合力拉起一辆重达3900磅（约合1769公斤）的车子，并能像壁虎一样在垂直的平面上爬行。Archimedes pointed out that with a lev...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15russia/" target="nyt-mirror">普京下令从叙利亚撤军</a>
 </h2>
 <p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/cc14post/" target="nyt-mirror">“晒娃”前先问问孩子怎么想（英文）</a>
 </h2>
 <p>研究显示，青少年对父母如何在网络上分享关于自己的信息感到“特别担忧”。什么能发什么不能发，他们希望父母能先征询自己的意见。（中文网欢迎读者试译本文。）                Getty Images                                摘要：最新研究显示，10-17岁的孩子“特别担忧”父母如何在网络上分享关于自己的信息。另外大部分孩子也认为关于在社交媒体上发布什么样的内容，应该同父母间有一份“君子协定”。Recently, university researchers asked children and parents to describe the rul...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14chinango/" target="nyt-mirror">在华境外NGO命运或迎转机？</a>
-</h2>
-<p>中国政府曾发布管理法案草案，强化对在华境外NGO的控制，但该法案至今仍在审议。相关人士猜测，政府可能正重新考量立法对教育、环境等国际合作带来消极影响。                How Hwee Young/European Pressphoto Agency                2011年，参与珍·古道尔研究所青年计划“根与芽”的志愿者在内蒙古一座农场种植树苗，帮助防治荒漠化。                                    Ng Han Guan/Associated Press                    在3月4日的新闻发布会上，全国人大发...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
