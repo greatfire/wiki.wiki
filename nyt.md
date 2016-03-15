@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160315/t15bookstore/" target="nyt-mirror">亚马逊为什么要开实体书店？</a>
+</h2>
+<p>亚马逊本周透露继西雅图店后，第二个实体书店即将在圣地亚哥开业。亚马逊到底为什么要开实体书店呢？日前，《纽约时报》记者前往在西雅图第一家实体店进行探访。                Photographs by Michael Hanson for The New York Times                在亚马逊西雅图实体店的书架之间浏览。所有书都是封面向外展示，而不是书脊向外。因为书店相信这样可以更方便浏览。                                    Michael Hanson for The New York Times              ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160315/t15phones/" target="nyt-mirror">人生危急时刻，Siri能为我们做些什么</a>
 </h2>
 <p>苹果、谷歌、三星等智能手机上的语音助手还不太善于回应用户在经历危机时的倾诉。被告知“我被强暴了”时，Siri的答复是“我不知道你的意思”。                Getty Images                                                    Image Courtesy of The JAMA Network                                                            Image Courtesy of The JAMA Network                    Sir...</p>
@@ -141,12 +147,6 @@
 <p>有报道称，中国官方宣传机构发布了两会期间媒体不能报道的21个话题，包括雾霾、号贩子、释永信等。习近平对新闻审查的管控日益收紧。                                                据称，在两会期间，中国官方宣传机构发布了新闻媒体不能报道或需正面报道的21个话题。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/c14turkey/" target="nyt-mirror">土耳其首都发生大爆炸，至少34人遇难</a>
-</h2>
-<p>爆炸发生在安卡拉心脏地带，官员称至少34人遇难，125人受伤。事发后当局颁布禁令，禁止发布袭击的信息和图像。半年来安卡拉已遭遇三次大型袭击，逾150人丧生。                Reuters                土耳其安卡拉周日发生爆炸，人们在现场附近帮助倒地的伤者。                伊斯坦布尔——周日，土耳其首都安卡拉的心脏地带发生大爆炸。政府官员称，至少有34人在爆炸中遇难，125人受伤。爆炸发生在克孜拉伊广场(Kizilay Square)，靠近一个中央公共汽车站、一座公园和多个政府部门。电视画面显示，有几辆车起火燃烧。安卡拉市长办公室称，这起爆炸据信...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
