@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ID5I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机之中 中国对外投资额创历史纪录</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）最新调查结果显示，去年，中国对欧洲的投资总额创下历史纪录。贝克•麦坚时（Baker & McKenzie）国际律师事务所在最新公布的一份调查报告中指出，2015年，中国的私人投资方或国有企业在欧洲的投资总额为230亿美金（约合210亿欧元）。</p>
+<p>
+调查结果还显示，中国对欧投资额最高的国家为意大利，随后是法国、英国、荷兰以及德国。对于投资者来说最重要的行业为汽车制造业和房地产业。</p>
+<p>
+2015年，中国投资者的对欧投资额已经超过美国。贝克•麦坚时律师事务所的数据显示，中国对美国的投资额为150亿美金。但如果计算过去15年来的总投资额，美国和加拿大还是可以凭着1080亿美元的总投资规模领先于欧洲（970亿美元）。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19116540/19113405" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19113405_401,00.jpg" alt="Hamburg Fachmesse Internorga Aufbau" title="最新的传言声称海尔有可能收购的国老牌高档厨具企业WMF"></a>
+<p>最新的传言声称海尔有可能收购的国老牌高档厨具企业WMF</p>
+</div> <p>
+贝克•麦坚时律师事务所全球并购业务部主管迪弗朗科(Michael DeFranco)表示："现在是经济动荡的时代，但是我们仍然能够看到中国公司有信心的行动，继续大举进军欧洲和北美市场……中国企业是很有经验的收购者，能够利用不同的架构获得进入新市场或新行业。"</p>
+<p>
+在当前中国经济面临巨大下行压力的情况下，中国企业大举进军海外的脚步并没有减慢。贝克•麦坚时律师事务所表示，2016年的前6个星期是中国企业在欧洲和北美并购最繁忙的时期，目前大约有700亿美元的交易正在酝酿之中。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IDAc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩称将进行核弹头爆炸试验</a>
 </h2>
 <p>
@@ -110,7 +137,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ID5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数百名难民渡河前往马其顿</a>
 </h2>
@@ -773,40 +800,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ICGg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：三家中国公司竞购德国WMF</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《法兰克福汇报》12日报道称，德国厨具品牌WMF（福腾宝）可能要被中国买家收购，有消息称，目前WMF的最大股东美国私募股权公司KKR正在和中国商家进行洽谈。</p>
-<p>
-《德国商报》11日援引知情人士报道称，目前中国海尔收购WMF的胜算最大。对WMF的报价截止到3月21日。</p>
-<p>
-《法兰克福汇报》旗下的电子杂志"Finance"上个月初就透露，两家来自中国的大型集团接手WMF的希望最大。文章指出，海尔和美的都有兴趣收购WMF。据悉，投资公司KKR对整体出售WMF感兴趣。</p>
-<p>
-这份电子杂志透露，该公司目前价值15亿欧元，中国投资公司复星也参与了收购WMF的竞争。复星已在德国休闲服品牌Tom Tailor持股超过23%，并计划增持至30%。</p>
-<p>
-<b>中国新兴中产阶级很给力</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19113402/18981811" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18981811_404,00.jpg" alt="Unternehmen Haier" title="据称，海尔是竞购企业之一"></a>
-<p>据称，海尔是竞购企业之一</p>
-</div>
-<p>"Finance"称，中国投资者对WMF颇感兴趣。这一1853年创立于德国南部盖斯林根（Geislingen an der Steige）的品牌在中国受到不少新兴中产阶级的追捧。去年，《焦点报》援引WMF的数据报道，WMF从中国市场的良好发展势头中获益。2014年，在厨具、桌具和电子小电器领域，WMF在中国的销售额增加40%。</p>
-<p>
-"中国是WMF最重要的目标市场之一"，WMF执行委员会主席菲德（Peter Feld）2014年在接受《华尔街日报》德文版采访时说："我们将更加重视中国市场，以此拓展我们此前所没有挖掘到的潜力。""新兴的中国中产阶级保证了巨大的潜力。"他同时承认，相比竞争者，WMF迈出这一步的时间已相对较晚。</p>
-<p>
-关于WMF将易主的消息早已传出。去年年底，KKR一名发言人就拒绝对类似传言表态。WMF发言人胡默尔（Kai Hummel）2月又对德国《盖斯林根报》（Geislinger Zeitung）的置评请求表示："我们作为企业一般都不会对这样的市场猜测发表评论，主要是因为就这种事宜，我们不能代替股东发言。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
