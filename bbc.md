@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_fbi_cooperation" target="bbc-mirror">中国呼吁就网络安全和反恐与美国FBI合作</a>
+</h2>
+<p>中国公安部长郭声琨星期一（3月14日）在会见到访的美国联邦调查局（FBI）局长科米时说，中国希望深化与美国在网络安全和反恐等领域的执法安全合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸新总统吴廷觉</a>
+</h2>
+<p>除开大众所知的昂山素季的私人司机身份，缅甸新当选总统的吴廷觉又是个怎样的人，有着怎样的经历？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸总统候选人吴廷觉</a>
 </h2>
 <p>除开大众所知的昂山素季的私人司机身份，呼声较高的总统候选人吴廷觉又是个怎样的人，有着怎样的经历？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_thailand_gas_leak" target="bbc-mirror">泰国曼谷银行气体泄漏导致八人死亡</a>
 </h2>
 <p>地方官员证实，泰国曼谷一家银行在检修消防系统时发生气体泄漏，造成至少八人死亡、七人不适送医。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_vietnam_denounce_china" target="bbc-mirror">越南抗议人士纪念中越“南沙海战”28周年</a>
-</h2>
-<p>越南示威者周一（14号）在首都河内发起游行纪念1988年的“中越南沙海战”，并谴责中国在南海问题上的主张。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160314_coc_china_two_session" target="bbc-mirror">大家谈中国：放过申纪兰大妈和毛新宇老弟</a>
-</h2>
-<p>放过申纪兰大妈、毛新宇老弟吧！年年的两会大家都有笑话看。可是谁又真正参政议政了呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
