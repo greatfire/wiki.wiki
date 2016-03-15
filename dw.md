@@ -94,7 +94,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ID47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄总统下令从叙利亚撤兵</a>
 </h2>
@@ -110,7 +110,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ID5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数百名难民渡河前往马其顿</a>
 </h2>
