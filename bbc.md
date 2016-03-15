@@ -99,7 +99,7 @@
 </h2>
 <p>数年前在挪威发动连环袭击的极右翼枪手布雷维克控告政府对他单独拘禁是剥夺人权，在法庭上，布雷维克行了纳粹礼。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160315_press_anbang_pa_south_china_sea_malaysia" target="bbc-mirror">英媒：安邦全球酒店收购战·徐京华资产被冻</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港接二连三出现学生自杀事年，而老人自杀更是频繁，整个社会的希望在哪？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_ana_china_charity_law" target="bbc-mirror">新闻焦点：在中国捐点善款咋就这么难？</a>
 </h2>
