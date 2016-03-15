@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_profile_taiwan_lin_chuan" target="bbc-mirror">台湾候任阁揆林全：“男版蔡英文”？</a>
+</h2>
+<p>无党、外省籍，64岁的林全，成为台湾新总统蔡英文的阁揆。外界对此不意外，因为两人有些许共通点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_brussels_manhunt" target="bbc-mirror">比利时警方搜捕巴黎恐怖攻击嫌犯遭枪击</a>
 </h2>
 <p>比利时安全部队在布鲁塞尔发动反恐行动时遭到枪击，据信至少有两名嫌疑人从现场房屋的屋顶逃跑。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>数年前在挪威发动连环袭击的极右翼枪手布雷维克控告政府对他单独拘禁是剥夺人权，在法庭上，布雷维克行了纳粹礼。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160315_press_anbang_pa_south_china_sea_malaysia" target="bbc-mirror">英媒：安邦全球酒店收购战·徐京华资产被冻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_fbi_cooperation" target="bbc-mirror">中国呼吁就网络安全和反恐与美国FBI合作</a>
 </h2>
 <p>中国公安部长郭声琨星期一（3月14日）在会见到访的美国联邦调查局（FBI）局长科米时说，中国希望深化与美国在网络安全和反恐等领域的执法安全合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸新总统吴廷觉</a>
-</h2>
-<p>除开大众所知的昂山素季的私人司机身份，缅甸新当选总统的吴廷觉又是个怎样的人，有着怎样的经历？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
