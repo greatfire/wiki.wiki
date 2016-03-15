@@ -44,7 +44,13 @@
 </h2>
 <p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160315/c15korea/" target="nyt-mirror">朝鲜扬言再次进行核试验，无视联合国制裁</a>
+</h2>
+<p>朝鲜官方媒体报道，金正恩宣称朝鲜将很快进行第五次核试验。若属实，这意味着朝鲜将无视联合国本月达成的制裁决议。但分析人士质疑朝鲜是否真正掌握了远程导弹技术。                Korean Central News Agency, via Reuters                在一张3月11日发布的照片中，朝鲜最高领导人金正恩正在视察一次火箭发射的演习。                韩国首尔——据朝鲜官方新闻媒体周二报道，该国领导人金正恩(Kim Jong-un)声称朝鲜将很快再次进行核试验，也会试飞可运载核弹头的弹道导弹。如果金正恩落实这些威胁，就意味着朝鲜将会无视联合国...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinalabor/" target="nyt-mirror">中国罢工潮涌动，政府面临经济难题</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14china/" target="nyt-mirror">千余矿工游行抗议，黑龙江省长改口承认欠薪</a>
 </h2>
 <p>两会期间，黑龙江省省长陆昊称国有煤矿未出现欠薪现象，引发双鸭山千余矿工游行抗议。陆昊随后改口，称报告信息不准确，承认龙煤拖欠工资，职工生活困难。                Li Qiang for The New York Times                一位为中国黑龙江省龙煤集团工作的矿工。煤矿企业正经历着工人和产能均过剩的困境。                                    Vitaliy Ankov/Ria Novosti, via Agence France-Presse                    黑龙江省省长陆昊曾经承诺煤矿工人会按时...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/c14isispregnancy/" target="nyt-mirror">野蛮强奸行为的现代手段：ISIS对性奴强制避孕</a>
-</h2>
-<p>为确保受害者不致怀孕，从而可以继续遭受迫害，ISIS武装分子在强奸他们的性奴之前，会强迫她们口服或注射避孕药物。一些性奴还是未成年人。                Lynsey Addario for The New York Times                M被拐卖成为性奴，遭到了伊斯兰国武装人员的多次强奸。根据一项安置计划，她于今年1月前往德国，准备出发之前她在哭泣。当时她在伊拉克杜胡克附近的一个营地里，那里安置着无家可归的雅兹迪人。                                    Lynsey Addario for The New York Times...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

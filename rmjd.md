@@ -14,6 +14,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fanfuqianshao/20160315/15518.html" target="rmjd-mirror">王保安案继续发酵 两弟弟先后被带走 </a>
+</h2>
+<p>
+	  <div class="content" style="padding-top: 3px; zoom: 1; font-family: 宋体;">
+	<div class="textbox" style="font-size: 16px; line-height: 30.399999618530273px; text-align: justify; padding-top: 3px;">
+		<div class="text" id="Main_Content_Val" style="line-height: 30.399999618530273px;">
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">  闪电般落马的国家统计局原党组书记、局长<a href="http://search.caixin.com/search/%E7%8E%8B%E4%BF%9D%E5%AE%89.html" style="color: rgb(51, 102, 153); outline-style: none; text-decoration: none;" target="_blank">王保安</a>案继续发酵，除其妻霍肖宇协助司法调查，多名消息人士向财新记者证实，王保安在家乡河南担任副厅和正处级官职的两个弟弟王宏景和王宏希，也已在今年春节前被有关部门带走。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　1月26日晚，中央纪委监察部网站发布消息，王保安涉嫌严重违纪，目前正接受组织调查。消息公布前数小时，他还出席了国家统计局就经济形势有关情况的吹风会（参见财新网报道《<a href="http://economy.caixin.com/2016-01-26/100904093.html" style="color: rgb(51, 102, 153); outline-style: none; text-decoration: none;" target="_blank">国家统计局长王保安被查 长期在财税部门任职</a>》）。五天后，中国银河证券股份有限公司（06881，HK）发布公告称，公司副总裁霍肖宇因个人原因正在配合内地司法机关工作，霍肖宇是王保安的妻子。（参见财新网报道《<a href="http://finance.caixin.com/2016-02-01/100905723.html" style="color: rgb(51, 102, 153); outline-style: none; text-decoration: none;" target="_blank">国家统计局长王保安之妻配合司法工作</a>》）</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　王保安现年53岁，河南平顶山市鲁山县人。财新记者获悉，几乎在霍肖宇被协助调查的同时，王保安在家乡河南的两个弟弟，河南省焦作市市委常委、副市长王宏景和河南省平顶山市湛河区区委书记王宏希，也都失去自由。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　现年49岁的王宏景，是王保安的大弟弟。1989年7月从郑州大学中文系毕业后，分配至平顶山市技术监督局工作。五年后的1994年7月，已是该局技术服务中心主任的王宏景调入平顶山市委办公室，任综合科正科级秘书。踏入权力圈后，王宏景以两三年一个台阶的速度升迁，历任平顶山市政府研究室副主任，宝丰县委副书记、县长、县委书记，平顶山市政府副市长、市委常委及常务副市长。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　2016年1月下旬，王宏景调任焦作市委常委。22日，焦作市十二届人大常委会第二十四次会议任命王宏景为副市长。会上，王宏景左手抚按《宪法》，右手握拳宣誓。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　但仅仅四天后，1月26日，中纪委宣布王保安接受调查。1月30日前后，王宏景被中纪委带走。履新宣誓，犹在耳边，短短一周，沧海桑田。消息传开后，焦作坊间戏称其为任职“最短命的副市长”。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　3月1日，在王宏景宣誓履职的焦作市会议中心，焦作市十二届人大常委会举行第二十五次会议，正式将王宏景免职。接替王宏景的是原河南省委办公厅副主任杨青玖。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　另一名被带走的是王保安的二弟王宏希，系平顶山市湛河区区委书记。即将年满44岁的王宏希，1993年平顶山市行政干部学校毕业后进入平顶山市财政局工作。五年后，王宏希以市财政局副主任科员身份，被下派至平顶山代管县级市舞钢市锻炼，任舞钢市财政局副局长。自2000年10月起，王宏希先后任舞钢市财政局局长、副市长、市委常委、市委办公室主任，郏县县委常委、常务副县长、县长。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　2013年10月，王宏希结束了13年的基层领导干部生活，调回平顶山市财政局任局长、党组书记。一年半后又出任平顶山市湛河区委书记。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　在平顶山，几乎人人知道王保安与王宏景、王宏希的关系。兄弟俩长期在当地担任领导职务，职务有高低，官声亦有差别。有当地干部评价，王宏景工作能力还可以，为人较谨慎，没听到什么不好的传闻；王宏希则不同，尤其是当上平顶山市财政局一把手后，变得比较狂，不把分管上司放在眼里，在财政局办公楼及家属楼拆迁上，王宏希的强硬也让下属颇有微词。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　公开资料显示，王宏景、王宏希均在任地方领导干部期间分别拿到了硕士研究生和博士研究生的文凭。王宏景2000年6月在大哥王保安的母校中南财经政法大学获得经济学硕士学位，王宏希于2007年6月获得中国地质大学经济学博士学位。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　王保安是继邱晓华之后，近十年来第二位因严重违纪被调查的国家统计局局长。目前尚无法确认王保安被查的具体原因。由于其在国家统计局任职时间较短，消息人士多判断问题与其在财政部任职期间有关。王保安长期在财税部门工作，曾是财政部原部长项怀诚的秘书，先后担任过国家税务总局办公厅副主任，财政部办公厅副主任、政策规划司司长、综合司司长、经济建设司司长等职务，期间曾挂职黑龙江省省长助理，兼任国务院农村税费改革工作小组办公室主任。2009年12月任财政部部长助理、党组成员，2012年2月任财政部副部长、党组成员，分管综合司、社会保障司、金融司、财政科学研究所、中国清洁发展机制基金管理中心（PPP中心）、中国财经出版传媒集团，是财政部PPP领导小组组长。2014年以来财政部力推的PPP，前期文件多在王保安主持下制定。2015年5月，王保安调任国家统计局党组书记、局长。</span></p>
+			<p style="margin: 0px; padding: 0px 0px 28px; border: 0px; color: rgb(51, 51, 51);">
+				<span style="font-size:18px;">　　目前，王保安已被免职。国家发改委副主任宁吉喆兼任国家统计局局长。■</span></p>
+		</div>
+	</div>
+</div>
+<br></p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20160307/15517.html" target="rmjd-mirror">朱瑞峰:行走在悬崖之间 </a>
 </h2>
 <p>
@@ -1464,45 +1503,6 @@
       </p>
 <p>
 	<small> ============== 73天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fanfuqianshao/20151231/15253.html" target="rmjd-mirror">云南省委常委曹建方被免职</a>
-</h2>
-<p>
-	  <div class="media ">
-	<dl class="media_pic">
-<dt>
-			 </dt>
-		<dt style="text-align: center;">
-			<span style="font-size:18px;"><img src="http://www.rmjdw.com/uploads/allimg/151231/1604103026-0.jpg"></span>
-</dt>
-	</dl>
-</div>
-<div class="content">
-	<span style="font-size:18px;"><!--bankuai end--></span>
-	<div class="textbox">
-		<div class="text">
-			<p>
-				<span style="font-size:18px;">　　12月31日，多位消息人士对财新记者透露，中共云南省委日前下发文件，免去曹建方云南省委秘书长兼省委省直机关工作委员会书记、委员职务。此文件也意味着，曹建方已被免去中共云南省委常委之职。</span></p>
-		</div>
-	</div>
-	<div class="textbox">
-		<div class="text" id="Main_Content_Val">
-			<p>
-				<span style="font-size:18px;">　　据财新记者了解，曹建方将被降级使用，处理方式类似于原云南省委常委、昆明市委书记张田欣。2014年07月，张田欣因违纪从副省级直接降为副处级。</span></p>
-			<p>
-				<span style="font-size:18px;">　　曹建方今年58岁，1980年开始在长期在云南省财政厅工作，历任财政厅办公室秘书、主任、财政厅副厅长、厅长等职。</span></p>
-			<p>
-				<span style="font-size:18px;">　　2006年11月至2007年12月，曹建方晋升为云南省委常委，并任楚雄州委书记；2008年，曹建方担任云南副省长后不再担任常委。2011年11月，云南省委换届，曹建方又重新当选常委。2012年5月，曹建方辞去副省长职务，专任省委常委、省委秘书长。</span></p>
-			<p>
-				<span style="font-size:18px;">　　2014年以来，云南省委常委班子成员变动剧烈。张田欣、仇和先后在反腐风暴中被查；秦光荣提前卸任省委书记，转任全国人大内务司法委员会副主任委员。曹建方去职后，标配13人的云南省委常委仅余10人，分别是：省委书记李纪恒，省委副书记、省长陈豪，省委副书记钟勉，常务副省长李江，统战部长黄毅，省政法委书记孟苏铁，宣传部长赵金，省委高校工委书记李培，省纪委书记张硕辅和省军区司令员杨光跃。</span></p>
-			<p>
-				<span style="font-size:18px;">　　目前，云南省委组织部长李小三、昆明市委书记程连元仍未按照惯例担任省委常委。■</span></p>
-		</div>
-	</div>
-</div>
-<br></p>
-<p>
-	<small> ============== 75天前</small>
 </p>
 <table>
     <tr>
