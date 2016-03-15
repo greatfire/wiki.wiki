@@ -33,7 +33,7 @@
 </h2>
 <p>在政府围墙森严的今天，长沙市突然掀起政府自拆围墙行动确实有点另类，难怪诸多干部、民众说是“作秀”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_myanmar_new_president" target="bbc-mirror">民盟吴廷觉当选缅甸新总统</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>除开大众所知的昂山素季的私人司机身份，缅甸新当选总统的吴廷觉又是个怎样的人，有着怎样的经历？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸总统候选人吴廷觉</a>
 </h2>
 <p>除开大众所知的昂山素季的私人司机身份，呼声较高的总统候选人吴廷觉又是个怎样的人，有着怎样的经历？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_nkorea_kim_warns_impending_nuclear_tests" target="bbc-mirror">金正恩警告再次实施导弹试射和核弹试爆</a>
 </h2>

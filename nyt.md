@@ -140,7 +140,7 @@
 </h2>
 <p>朝鲜现任领导人金正恩的姑父张成泽在2013年被判叛国罪，遭到处决。韩国前情报官员的新书记述了张成泽的覆亡，作者认为，朝鲜从此失去了唯一的一个改革派。                Kyodo, via Reuters                在2012年2月的阅兵仪式上，朝鲜领导人金正恩（右）和他姑父张成泽。第二年，普遍被视为朝鲜二号人物的张成泽被判犯有叛国罪，并遭到处决。                                    Yonhap News Agency, via Agence France-Presse — Getty Images              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14china/" target="nyt-mirror">千余矿工游行抗议，黑龙江省长改口承认欠薪</a>
 </h2>
