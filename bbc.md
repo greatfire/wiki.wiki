@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_brussels_manhunt" target="bbc-mirror">比利时警方搜捕巴黎恐怖攻击嫌犯遭枪击</a>
+</h2>
+<p>比利时安全部队在布鲁塞尔发动反恐行动时遭到枪击，据信至少有两名嫌疑人从现场房屋的屋顶逃跑。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160315_profile_xujinghua" target="bbc-mirror">新闻人物：背景和下落神秘的富商徐京华</a>
 </h2>
 <p>据英国媒体报道说，香港的法官拒绝解冻嫌疑涉及“严重金融犯罪”的指控的中国大亨徐京华的巨额存款。这让徐京华再度受到关注。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>人工智能计算机程序AlphaGo与世界棋王李世石的最后一轮对决落幕，李世石再次以4：1投子认输。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_npc_trailer" target="bbc-mirror">Facebook直播视频讨论：“两会”之后的中国走向</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>香港接二连三出现学生自杀事年，而老人自杀更是频繁，整个社会的希望在哪？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_ana_china_charity_law" target="bbc-mirror">新闻焦点：在中国捐点善款咋就这么难？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸新总统吴廷觉</a>
 </h2>
 <p>除开大众所知的昂山素季的私人司机身份，缅甸新当选总统的吴廷觉又是个怎样的人，有着怎样的经历？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸总统候选人吴廷觉</a>
-</h2>
-<p>除开大众所知的昂山素季的私人司机身份，呼声较高的总统候选人吴廷觉又是个怎样的人，有着怎样的经历？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
