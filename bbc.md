@@ -27,7 +27,7 @@
 </h2>
 <p>数家美国网络安全公司分别表示，一些中国黑客最近使用敲诈软件，劫持一些公司的计算机系统，索要赎金。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_china_vietnam_river" target="bbc-mirror">应越南请求 中国拉闸放水缓解湄公河旱情</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>意大利检控官表示，在从涉嫌假球的非法赌博者那里找到的证据中发现了不少网坛球员的名字。其中还包括世界排名前20的两名球员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_alphago_lee_final_contest" target="bbc-mirror">AlphaGo再战李世石 世界棋王又被打败</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160315_hk_review_elderly_care" target="bbc-mirror">香港观察：幼有所依，老有所养，难矣！</a>
 </h2>
