@@ -44,7 +44,13 @@
 </h2>
 <p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/t15lasers/" target="nyt-mirror">制止观众用手机，剧场动用“激光武器”</a>
+</h2>
+<p>使用手机拍照、打电话的观众令世界各地演出场所苦恼。在中国，工作人员采用了特别的方法：站在观众席高处，当有人打开手机时，用激光笔照射他们的屏幕。                Gilles Sabrie for The New York Times                在北京的国家大剧院，工作人员利用激光笔照射正在使用手机的观众。                                    Gilles Sabrie for The New York Times                    在北京的国家大剧院，工作人员使用激光笔。                  ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160315/c15gray/" target="nyt-mirror">多语环境下的孩子更善解人意</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160314/t14pingpong/" target="nyt-mirror">“喜剧乒乓”，一位北京女孩与美国大叔的奇缘</a>
 </h2>
 <p>吴玥八年前来到纽约，为实现她的“乒乓美国梦”。在她的学生、粉丝、喜剧演员弗雷德兰德的帮助下，她成了美国公民，还将出征今年的巴西奥运会。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    吴玥手握球拍。                       ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160314/c14andaman/" target="nyt-mirror">反制中国海上活动，印度日本在印度洋联手</a>
-</h2>
-<p>印度和日本计划在印度洋安达曼和尼克巴群岛合作建设电厂，这是印度首次接受外国对该群岛的投资。该群岛扼守马六甲海峡西北端，战略意义非同一般。                Gautam Singh/Associated Press                安达曼和尼科巴群岛，该群岛被视作对抗中国在该地区日益增加的影响力的重要优势。日本提议在其中一座岛屿建造发电厂。                                    Deshakalyan Chowdhury/Agence France-Presse — Getty Images                    位于南...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
