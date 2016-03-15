@@ -56,7 +56,7 @@
 </h2>
 <p>刚在台湾完成住宅项目的理查德·迈耶，上世纪八九十年代通过各种出版物，影响了中国大陆的一批年轻设计师。这些如今担纲二三线城市设计院的设计师，是否画虎不成反类犬？                Vize.com courtesy Richard Meier & Partners Architects                台湾CDC 55 Timeless信义住宅大厦                                                        理查德·迈耶                                        Vize.com co...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15germany/" target="nyt-mirror">极右政党崛起，难民问题影响德国政局</a>
 </h2>

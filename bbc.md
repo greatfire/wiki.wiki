@@ -69,7 +69,7 @@
 </h2>
 <p>缅甸官员表示，国会将由3位候选人中选出下任总统，与诺贝尔和平奖得主昂山素姬关系密切的吴廷觉获看好将当选。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_greece_macedonia_migrants" target="bbc-mirror">滞留希腊近千难民渡河“闯关”进入马其顿</a>
 </h2>
