@@ -21,7 +21,7 @@
 </h2>
 <p>在这项《白金汉宫宣言》上签字的有世界40家公司的负责人，其中包括海运和航空公司以及港口和海关管理公司。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_profile_taiwan_lin_chuan" target="bbc-mirror">台湾候任阁揆林全：“男版蔡英文”？</a>
 </h2>
