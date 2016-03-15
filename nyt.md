@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">新华社报道出错，称习近平为“中国最后领导人”</a>
+</h2>
+<p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快被改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinahalal/" target="nyt-mirror">中国考虑制定清真食品国家标准</a>
 </h2>
 <p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinalabor/" target="nyt-mirror">中国罢工潮涌动，政府面临经济难题</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>据报道，广西一名男子被广场舞的噪音激怒，开气枪击中一名跳舞女子。因广场舞扰民引发的纠纷屡见不鲜，但即使被扔石头、被泼粪、被放狗咬，“大妈”们仍没有停下舞步。                Sim Chi Yin for The New York Times                在天津的一座广场上，进行着大规模的集体舞蹈活动。                                    Greg Baker/Agence France-Presse — Getty Images                    深夜在北京一个居民小区附近跳舞的妇女。           ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160313/t13lynn/" target="nyt-mirror">怪异老太成新一季时尚缪斯</a>
-</h2>
-<p>时尚的灵感来源多种多样。这一季，顶着奇怪波波头、脸上画着奇怪腮红的时尚作者琳恩·耶格尔出人意料成为灵感缪斯。在刚结束的时尚月，她一次次看见自己的化身走在秀台上。                    Monica Schipper/Getty Images                    今年2月，琳恩·耶格尔在纽约Chromat的2016年秋装时装秀上。                                        Firstivew                    模特凯蒂·摩尔在纽约时装周期间为亚历山大·王的时装秀揭幕。                    ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
