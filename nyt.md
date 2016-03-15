@@ -32,7 +32,7 @@
 </h2>
 <p>中国结束了持续二十多年的高增长，新一轮大裁员正在酝酿。生计受到威胁的工厂工人冒着巨大政治风险再次走上街头。中国政府面临着调整结构与维稳的两难。                Lam Yik Fei for The New York Times                因经济低迷，中国工人示威与罢工兴起。一名男子正尽力帮助那些在中国经济放缓过程中最易受伤害的群体。                                    Lam Yik Fei for The New York Times                    中国广州，二月，工人们在鞍钢联众厂区附近的饭馆吃午...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/tc15meier/" target="nyt-mirror">迈耶，在中国被广为抄袭的美国建筑师</a>
 </h2>
