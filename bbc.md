@@ -21,7 +21,7 @@
 </h2>
 <p>比利时安全部队在布鲁塞尔发动反恐行动时遭到枪击，据信至少有两名嫌疑人从现场房屋的屋顶逃跑。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160315_profile_xujinghua" target="bbc-mirror">新闻人物：背景和下落神秘的富商徐京华</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在孟加拉国央行的外汇储备银行账户遭到黑客攻击，被窃一亿美元之后，该国央行行长拉赫曼辞职。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160315_fooc_russian_plaques" target="bbc-mirror">记者来鸿：莫忘斯大林“大清洗”受害者</a>
 </h2>
