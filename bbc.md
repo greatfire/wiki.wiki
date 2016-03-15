@@ -95,6 +95,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">首架俄国战机离开叙利亚 西方表示审慎欢迎</a>
+</h2>
+<p>此前，俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 西方对俄国战机离开叙利亚表示审慎欢迎。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">普京下令俄军撤离叙利亚 称“目的已达到”</a>
 </h2>
 <p>俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 普京表示，俄军可望在周二开始撤离。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_merkel_elections_difficult_day" target="bbc-mirror">地方选举失利 默克尔坦言基民盟经历困难</a>
 </h2>
 <p>刚刚在德国地方选举中失利的德国总理默克尔坦言，她所在的党派经历了“困难的一天”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_ana_china_miner_protest" target="bbc-mirror">观察：双鸭山矿工讨薪示威的背后是什么？</a>
-</h2>
-<p>工资发放延期、拖欠社保等问题时有发生，而双鸭山矿工讨薪，可能仅仅是这些问题的冰山一角。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
