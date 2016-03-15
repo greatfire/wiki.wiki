@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_bangladesh_bank_boss_resign" target="bbc-mirror">外汇储备账户被盗巨款 孟加拉央行行长辞职</a>
+</h2>
+<p>在孟加拉国央行的外汇储备银行账户遭到黑客攻击，被窃一亿美元之后，该国央行行长拉赫曼辞职。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160315_fooc_russian_plaques" target="bbc-mirror">记者来鸿：莫忘斯大林“大清洗”受害者</a>
 </h2>
 <p>把斯大林看作英明领袖、战争英雄而不是暴君的俄国人越来越多。莫斯科活动人士立志挑战这股新思潮，提醒国人不忘历史真相。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_ana_china_miner_protest" target="bbc-mirror">观察：双鸭山矿工讨薪示威的背后是什么？</a>
 </h2>
 <p>工资发放延期、拖欠社保等问题时有发生，而双鸭山矿工讨薪，可能仅仅是这些问题的冰山一角。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160314_press_ling_wancheng_wealth_gap" target="bbc-mirror">英媒：令完成威胁中美关系·“假分手”凸显贫富差距</a>
-</h2>
-<p>英国《金融时报》的一篇独家报道将令完成事件重新带入人们的视线。令完成是前中国高官令计划的弟弟。此前，中国政府承认令完成已经逃往美国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
