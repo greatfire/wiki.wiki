@@ -45,7 +45,7 @@
 </h2>
 <p>香港接二连三出现学生自杀事年，而老人自杀更是频繁，整个社会的希望在哪？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_bangladesh_bank_boss_resign" target="bbc-mirror">外汇储备账户被盗巨款 孟加拉央行行长辞职</a>
 </h2>
