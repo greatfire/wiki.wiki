@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_profile_htin_kyaw" target="bbc-mirror">新闻人物：缅甸总统候选人吴廷觉</a>
+</h2>
+<p>除开大众所知的昂山素季的私人司机身份，呼声较高的总统候选人吴廷觉又是个怎样的人，有着怎样的经历？</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_nkorea_kim_warns_impending_nuclear_tests" target="bbc-mirror">金正恩警告再次实施导弹试射和核弹试爆</a>
+</h2>
+<p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_nkorea_kim_warns_impending_nuclear_tests" target="bbc-mirror">金正恩警告再次实施“导弹试射和核弹试爆”</a>
 </h2>
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160314_coc_china_two_session" target="bbc-mirror">大家谈中国：放过申纪兰大妈和毛新宇老弟</a>
 </h2>
 <p>放过申纪兰大妈、毛新宇老弟吧！年年的两会大家都有笑话看。可是谁又真正参政议政了呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160314_vid_tangshan_pollution_flower_expo" target="bbc-mirror">视频：唐山市民谈园博会与治理污染</a>
-</h2>
-<p>2016年世界园艺博览会将于四月底在唐山举行。 而作为工业重镇，唐山的空气质量长期在相关官方数据中处于下游甚至倒数位置。 园BBC中文网也走进唐山市曹妃甸区，访问街头市民，探索这座转型中的工业城市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_white_terror_years" target="bbc-mirror">受难者遗稿解密：重新检视台湾白色恐怖时期</a>
-</h2>
-<p>台湾总统当选人蔡英文所属的民主进步党现在为国会第一大党，蔡英文日前也提到“有真相才有和解”，对于完整还原69年前的二二八事件，及随后长达数十年的“白色恐怖”时期的历史真相呼声在台湾再次掀起。BBC记者萧霭君报道：</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
