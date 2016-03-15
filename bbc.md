@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 普京表示，俄军可望在周二开始撤离。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_taiwan_china_relations_tsai" target="bbc-mirror">观察：台湾认同变化与520后的两岸关系</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>刚刚在德国地方选举中失利的德国总理默克尔坦言，她所在的党派经历了“困难的一天”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160314_ana_china_miner_protest" target="bbc-mirror">观察：双鸭山矿工讨薪示威的背后是什么？</a>
 </h2>
