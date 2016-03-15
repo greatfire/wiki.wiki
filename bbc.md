@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_alphago_lee_final_contest" target="bbc-mirror">AlphaGo再战李世石 世界棋王又被打败</a>
+</h2>
+<p>人工智能计算机程序AlphaGo与世界棋王李世石的最后一轮对决落幕，李世石再次以4：1投子认输。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_history_heros" target="bbc-mirror">台湾讲古：多个政权眼中的“ 民族英雄 ”</a>
 </h2>
 <p>说到郑成功，大概多部分的人脑海都会浮现一个名词就是所谓的民族英雄，但是这个民族英雄却不只是台湾或者中国历史的专利。</p>
@@ -47,11 +53,17 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_ana_china_charity_law" target="bbc-mirror">新闻焦点：在中国捐点善款咋就这么难？</a>
+</h2>
+<p>胡润富豪榜：中国亿万富翁赶超美国。NGO慈善援助基金：中国人行善排144位，世界倒数第二仅好于布隆迪。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_bangladesh_bank_boss_resign" target="bbc-mirror">外汇储备账户被盗巨款 孟加拉央行行长辞职</a>
 </h2>
 <p>在孟加拉国央行的外汇储备银行账户遭到黑客攻击，被窃一亿美元之后，该国央行行长拉赫曼辞职。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160315_fooc_russian_plaques" target="bbc-mirror">记者来鸿：莫忘斯大林“大清洗”受害者</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_myanmar_president_election" target="bbc-mirror">缅甸国会投票选总统 吴廷觉可望当选</a>
 </h2>
 <p>缅甸官员表示，国会将由3位候选人中选出下任总统，与诺贝尔和平奖得主昂山素姬关系密切的吴廷觉获看好将当选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_greece_macedonia_migrants" target="bbc-mirror">滞留希腊近千难民渡河“闯关”进入马其顿</a>
-</h2>
-<p>滞留在希腊边界的数以百计的难民离开自己的临时营地，绕过边界铁丝隔离墙进入马其顿。马其顿警方将这些难民拘留，准备遣返希腊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160314_russia_syria_withdra" target="bbc-mirror">首架俄国战机离开叙利亚 西方表示审慎欢迎</a>
-</h2>
-<p>此前，俄罗斯总统普京下令从叙利亚撤军，指出俄军的行动已经基本达到目标。 西方对俄国战机离开叙利亚表示审慎欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
