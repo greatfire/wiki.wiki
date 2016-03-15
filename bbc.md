@@ -21,7 +21,7 @@
 </h2>
 <p>随着中国人生活水平的提高，学习西方上流社会的举止礼仪也开始流行， 特别是如何培养举止优雅的淑女。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_alphago_lee_final_contest" target="bbc-mirror">AlphaGo再战李世石 世界棋王又被打败</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160315_hk_review_elderly_care" target="bbc-mirror">香港观察：幼有所依，老有所养，难矣！</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>胡润富豪榜：中国亿万富翁赶超美国。NGO慈善援助基金：中国人行善排144位，世界倒数第二仅好于布隆迪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_bangladesh_bank_boss_resign" target="bbc-mirror">外汇储备账户被盗巨款 孟加拉央行行长辞职</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_nkorea_kim_warns_impending_nuclear_tests" target="bbc-mirror">金正恩警告再次实施“导弹试射和核弹试爆”</a>
 </h2>
 <p>据朝鲜中央社周二（3月15日）报道，朝鲜最高领导人金正恩警告说，将“尽早实施核弹头爆炸试验和试射可搭载核弹头的弹道导弹”，以提升朝鲜核攻击能力的可靠性。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_dpp_tsai_ing-wen" target="bbc-mirror">蔡英文宣布前财政部长林全担任民进党首任阁揆</a>
 </h2>
