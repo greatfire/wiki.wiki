@@ -33,7 +33,7 @@
 </h2>
 <p>英国媒体关注了中国安邦领衔的财团挥金约130亿美元挑战万豪国际（Marriott International）竞购喜达屋酒店及度假村集团的消息。同时，媒体也报道了神秘商人徐京华资产被冻。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_berlin_car_bom" target="bbc-mirror">柏林“车辆爆炸”已致司机死亡 警方调查原因</a>
 </h2>

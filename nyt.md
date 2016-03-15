@@ -38,13 +38,25 @@
 </h2>
 <p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快被改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinahalal/" target="nyt-mirror">中国考虑制定清真食品国家标准</a>
 </h2>
 <p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160315/t15headsup-singapore/" target="nyt-mirror">隐匿在新加坡“死人街”的啤酒秘境</a>
+</h2>
+<p>在牛车水大厦，不仅可以吃到东南亚各国美食，还有新加坡的第一个精酿啤酒专卖摊和第一个卖生啤的酒摊。有些啤酒，恐怕一辈子也难得喝到一次，甚至到原产地也未必能找到。                    Lauryn Ishak for The New York Times                    “好酒坊”里待售的瓶装啤酒。                                        Lauryn Ishak for The New York Times                    新加坡唐人街街区的“好酒坊”街景。                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160315/t15warholavedon/" target="nyt-mirror">大师相轻？来自安迪·沃霍尔的敌意</a>
+</h2>
+<p>沃霍尔和摄影大师埃夫登有很多相似之处：属于相同的纽约艺术圈，经常描绘同一群人，但二人所属领域依然差别巨大。而来自沃霍尔的日记可能表明，他不喜欢理查德·埃夫登。                    Richard Avedon. The Richard Avedon Foundation                    埃夫登1969年拍摄的沃霍尔展示刺杀留下的伤疤的照片。                                        Richard Avedon. The Richard Avedon Foundation                    理查德·...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160315/t15bookstore/" target="nyt-mirror">亚马逊为什么要开实体书店？</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15russia/" target="nyt-mirror">普京下令从叙利亚撤军</a>
 </h2>
 <p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160314/c14grannies/" target="nyt-mirror">“广场舞大妈”遭枪击，扰民几时休？</a>
-</h2>
-<p>据报道，广西一名男子被广场舞的噪音激怒，开气枪击中一名跳舞女子。因广场舞扰民引发的纠纷屡见不鲜，但即使被扔石头、被泼粪、被放狗咬，“大妈”们仍没有停下舞步。                Greg Baker/Agence France-Presse — Getty Images                深夜在北京一个居民小区附近跳舞的妇女。                北京——因为制造了太大的噪音，她们经常被嘲笑、斥责或遭到更恶劣地对待。曾经有人向她们放狗，扔石头和泼水。但“广场舞大妈”的舞步依然旋转着。这些热衷于户外舞蹈的中老年人大片聚集在中国各地的人行道、公园和广场上。极其愤怒的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160314/c14heng/" target="nyt-mirror">闭嘴“唱”赞歌的中国媒体（漫画）</a>
-</h2>
-<p>有报道称，中国官方宣传机构发布了两会期间媒体不能报道的21个话题，包括雾霾、号贩子、释永信等。习近平对新闻审查的管控日益收紧。                                                据称，在两会期间，中国官方宣传机构发布了新闻媒体不能报道或需正面报道的21个话题。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
