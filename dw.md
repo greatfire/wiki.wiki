@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IEBg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“审查涅磐”与收购潮</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）近日，
+<a href="http://dw.com/zh/%E4%B8%A4%E4%BC%9A%E7%83%AD%E7%82%B9%E4%BD%95%E5%A4%84%E5%AF%BB-%E8%8A%B1%E8%BE%B9%E6%96%B0%E9%97%BB%E6%97%A0%E8%B8%AA%E5%BD%B1/a-19110669">一份疑似由中宣部发出的《关于今年（2016）两会报道的通知》</a>被"中国数字时代"网站曝光，其中提出21条规定，例如"稳增长栏做好典型报道"、"不报代表委员个人财富问题"、"不报雾霾问题"。《南德意志报》周三（3月16日）关注并分析下达该通知可能的原因，称"以习近平为首的中共领导层有理由，对各种各样的阻力感到担忧"。</p>
+<p>
+"观察者猜测，习近平当政下愈发强硬打击各种异议声音的背后正是这种担忧。"文章提到这样一种观点："习近平也要武装自己，来面对来自党内反对派的攻击。……即便是对于中共内部的一些人，打压和审查似乎走得太远了。"</p>
+<p>
+"站在最前面的是经济杂志《财新》，其主编胡舒立与党内改革派关系非常好。而"财新网"也成为了级别不断攀升的审查角斗场。"作者在这里提到财新网两次采访政协委员蒋洪、批评媒体审查严重一事，称"这是（财新网）对审查机关令人惊讶的宣战，其结果可想而知：（文章）再次被迅速删除"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19120780/19085669" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19085669_404,00.jpg" alt="China Hubei Ren Zhiqiang ehemaliger Vorsitzender von Huayuan Property "></a>
+
+</div> <p>
+"尽管如此，这仍然发出了一个信号。"文章随后提到了
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E9%9D%B6%E5%AD%90/a-19085643">两会前任志强批评"党媒姓党"</a>，以及新华社记者周方公开信抨击中国媒体审查的事件，"任志强的所有微博帐号被删除，……周方的信也消失在审查涅磐中"。</p>
+<p>
+<b>来自东方的购买欲</b></p>
+<p>
+德国《商报》则关注了中国企业近年来热衷于收购世界著名品牌的现象。文章说："沃尔沃、普茨迈斯特、克劳斯-玛菲，现在可能还要再加上高端厨具品牌WMF，被转到中国名下的企业名单很长。一股真正的购买欲席卷了来自中国的投资者，而其中的焦点是来自欧洲的著名品牌，而德国传统企业尤为受欢迎。"</p>
+<p>
+"一般而言，在这里钱几乎不是问题。……资本有的是，在（中国）经过多年高速发展后，收购商人们财大气粗，而且必要时北京政府还会出手。在2015年，有200亿欧元用于部分或者全部收购，而在今年，中方的购买欲应该也会持续下去。"</p>
+<p>
+"应该为此担忧吗？"文章这样问道。"不，因为很多被收购者也从中获利，这些企业需要一个强大的伙伴以实现扩张，它们或者精疲力尽或者面临后继无人。"</p>
+<p>
+作者随后概括总结了中国的三大战略目标，分别是"强大的品牌"、"核心技术的转移"，以及"开拓新市场"，并在文章最后写道："中国的收购政策不是问题，目前还不是。但如果扩张继续以这个速度进行，西方企业将对平等的竞争规则提出更多要求。这方面是有一些问题的。目前中国可以毫不受限制地在海外进行收购，而外方投资者在中国则不享受这个待遇……因此，出于自身利益考虑，中国企业应注重让政府清除这些（外方投资）障碍，以便欧洲和美国方面不会突然对所谓的工业甩卖叫停。"</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IE8s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靠创业公司拉动经济增长？</a>
 </h2>
 <p>
@@ -259,7 +296,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDsT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国气氛转高压 德总统访华将关注</a>
 </h2>
@@ -982,47 +1019,6 @@ rechts
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDOb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莫斯科开始从叙利亚撤军</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）俄罗斯国家电视台播放的画面显示，俄军士兵在叙利亚拉塔基亚省的Hmejmim空军基地装载运输机。俄国防部称，技术人员们已开始为战机返回俄罗斯做准备工作。</p>
-<p>
-俄军对叙利亚境内目标首次空袭5个月后，普京总统本周一（3月14日）下令从叙利亚撤出大部分武装力量，原因是，俄军已基本实现了原定目标。普京称，俄军有效的工作为启动和平进程创造了条件。不过，俄罗斯部队仍将继续驻扎在塔尔图斯港（Tartus）和Hmejmim空军基地。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19117737/19069197" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069197_404,00.jpg" alt="Syrien Russische Militärbasis in Latakia" title="俄军在叙利亚拉塔基亚拥有空军基地"></a>
-<p>俄军在叙利亚拉塔基亚拥有空军基地</p>
-</div> <p>
-<b>谨慎乐观</b></p>
-<p>
-叙利亚反对派谈判代表团一名发言人在日内瓦表示，俄罗斯撤军有可能给和平谈判以积极推动。俄罗斯是大马士革现政权的最重要盟友。中止数星期后，本周一起，由联合国斡旋的叙利亚和平谈判在日内瓦恢复举行。</p>
-<p>
-联合国安理会对俄罗斯撤军表示欢迎。联邦德国外长施泰因迈尔也发表声明称，此举增加了对阿萨德政权严肃参与谈判实现和平政治过渡的压力。</p>
-<p>
-根据克里姆林宫的说法，撤军行动是同叙利亚当局协调的结果，两国总统普京和阿萨德达成一致，同意俄罗斯在叙利亚继续拥有一个空军基地，以监视当前停火协议的实施。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19117737/18915044" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18915044_404,00.jpg" alt="Russischer Cruiser Moskva vor syrischer Küste" title="俄罗斯巡洋舰“莫斯科号”在叙利亚沿海游弋"></a>
-<p>俄罗斯巡洋舰“莫斯科号”在叙利亚沿海游弋</p>
-</div> <p>
-叙利亚政府称，莫斯科政府许诺，将在反恐斗争中继续支持叙利亚。叙政府同时驳斥了媒体有关大马士革与莫斯科争吵而导致撤军的报道。</p>
-<p>
-<b>普京、奥巴马通电话</b></p>
-<p>
-周一晚间，普京和美国总统奥巴马通了电话。美国政府通报说，两位总统讨论了俄罗斯武装力量从叙利亚部分撤离以及结束战斗行动的后续措施等议题。奥巴马总统在电话交谈中提醒普京总统注意，叙利亚政府军持续的攻势有可能葬送停火协议和联合国主导的政治进程。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
