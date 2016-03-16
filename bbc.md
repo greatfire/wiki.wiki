@@ -21,7 +21,7 @@
 </h2>
 <p>中国全国人大年度会议于周三（3月16日）闭幕，慈善法表决高票通过。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_argentina_china_boat" target="bbc-mirror">中国渔船非法作业 遭阿根廷海警击沉</a>
 </h2>
