@@ -21,7 +21,7 @@
 </h2>
 <p>中国总理李克强3月16日首次谈及美国大选。他将此次大选描述成“很热闹，吸引眼球”。不过他说，不管谁最终赢得大选，中美关系的大势不会变。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_zte_us_restriction" target="bbc-mirror">“中兴通讯拟就制裁上诉美国商务部”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>伦敦证券交易所和法兰克福证券交易所同意“对等合并”的条款。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>来自上海的中国全国政协委员蒋洪接受BBC简短专访。此前有中国媒体因刊登其批评政府打压言论自由的报道而被删稿。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160316_humanbing_robot_li-shishi" target="bbc-mirror">AlphaGo战胜李世石：人类向右 机器向左</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>BBC驻北京记者沙磊（John Sudworth）通过中国年度全国人大会议中的两个事件，一探表象背后到底是怎么一回事？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_election_primaries" target="bbc-mirror">美国大选：卡西奇赢得俄亥俄州续战特朗普</a>
 </h2>
