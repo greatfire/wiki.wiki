@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IEJv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国企业有意收购波罗的海交易所</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）分别有两个消息来源周三（3月16日）向路透社透露，中国招商局集团通过其旗下的招商证券加入波罗的海交易所的竞购,提交了非正式的投标。</p>
+<p>
+中国希望能够利用当前低廉的价格在欧洲站稳脚跟。上个月，新加坡交易所曾经宣布有意收购波罗的海交易所。</p>
+<p>
+该机构位于伦敦，是船舶经纪人和船舶所有者的交易平台。波罗的海交易所证实的确有多家公司有意收购。</p>
+<p>
+《联合早报》相关报道指出，新加坡交易所已提出了非约束性的买入报价。波罗的海贸易海运交易所提供海运市场实物和衍生合同交易和结算的信息，约有600个成员，包括世界上主要的航运公司。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IEJY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔不畏"炮轰" 坚守难民政策</a>
 </h2>
 <p>
@@ -78,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEIs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：更多开放</a>
 </h2>
@@ -964,72 +982,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDOb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莫斯科开始撤军 叙利亚人百感交集</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）俄罗斯国家电视台播放的画面显示，俄军士兵在叙利亚拉塔基亚省的Hmejmim空军基地装载运输机。俄国防部称，技术人员们已开始为战机返回俄罗斯做准备工作。</p>
-<p>
-俄军对叙利亚境内目标首次空袭5个月后，普京总统本周一（3月14日）下令从叙利亚撤出大部分武装力量，原因是，俄军已基本实现了原定目标。普京称，俄军有效的工作为启动和平进程创造了条件。不过，俄罗斯部队仍将继续驻扎在塔尔图斯港（Tartus）和Hmejmim空军基地。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19117737/19069197" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069197_404,00.jpg" alt="Syrien Russische Militärbasis in Latakia" title="俄军在叙利亚拉塔基亚拥有空军基地"></a>
-<p>俄军在叙利亚拉塔基亚拥有空军基地</p>
-</div> <p>
-<b>谨慎乐观</b></p>
-<p>
-叙利亚反对派谈判代表团一名发言人在日内瓦表示，俄罗斯撤军有可能给和平谈判以积极推动。俄罗斯是大马士革现政权的最重要盟友。中止数星期后，本周一起，由联合国斡旋的叙利亚和平谈判在日内瓦恢复举行。</p>
-<p>
-联合国安理会对俄罗斯撤军表示欢迎。联邦德国外长施泰因迈尔也发表声明称，此举增加了对阿萨德政权严肃参与谈判实现和平政治过渡的压力。</p>
-<p>
-周一晚间，普京和美国总统奥巴马通了电话。美国政府通报说，两位总统讨论了俄罗斯武装力量从叙利亚部分撤离以及结束战斗行动的后续措施等议题。奥巴马总统在电话交谈中提醒普京总统注意，叙利亚政府军持续的攻势有可能葬送停火协议和联合国主导的政治进程。</p>
-<p>
-<strong>叙利亚民众的反应</strong></p>
-<p>
-“我们打败了所有与阿萨德并肩作战的力量”，在叙利亚阿扎兹参加示威活动的默罕默德对德国之声说。“最后一个是俄罗斯，阿萨德，你什么都不剩了，你的末日到了。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19117737/19118284" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19118284_401,00.jpg" alt="Syrien Reaktionen in Syrien zu Putins Entscheidung"></a>
-
-</div> <p>
-不过，更多人则对莫斯科撤军是否会给阿萨德政权带来任何实际影响，持怀疑态度。33岁的阿勒颇居民艾哈迈德表示，人们大多为撤军感到高兴。阿勒颇地区受叙利亚反对派控制。在过去的6个月里，超过500人在俄罗斯空袭中丧生。“但是，现在我们担心叙利亚政府的空军是否会卷土重来。而阿萨德的桶装炸弹同样致命。”</p>
-<p>
-艾哈迈德继续说：“我确定俄罗斯将会继续帮助这个（阿萨德）政权。没人知道，他们为什么要撤军。”</p>
-<p>
-<strong>普京为什么撤军？</strong></p>
-<p>
-根据克里姆林宫的说法，撤军行动是同叙利亚当局协调的结果，普京和阿萨德达成一致，同意俄罗斯在叙利亚继续拥有一个空军基地，以监视当前停火协议的实施。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19117737/18915044" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18915044_404,00.jpg" alt="Russischer Cruiser Moskva vor syrischer Küste" title="俄罗斯巡洋舰“莫斯科号”在叙利亚沿海游弋"></a>
-<p>俄罗斯巡洋舰“莫斯科号”在叙利亚沿海游弋</p>
-</div> <p>
-叙利亚政府称，莫斯科政府许诺，将在反恐斗争中继续支持叙利亚。叙政府同时驳斥了媒体有关大马士革与莫斯科争吵而导致撤军的报道。</p>
-<p>
-加拿大中东研究所的负责人阿里贾（Hadi Abdalhadi Alijla）对德国之声说，“普京想传递这样一个信息，他对和谈是认真的”。“但他同样也在告诉阿萨德与德黑兰，是他说了算。普京在说，是我而不是你，在主导这场与西方的游戏。”</p>
-<p>
-截至目前，脆弱的停火在反对派控制的地盘已经持续了两周有余，虽然政府与反对派都有违规行为。在数次失败与推迟后，和谈也在日内瓦再次启动。</p>
-<p>
-在阿勒颇的医生萨法第（Salah Safadi）看来，问题仍没有解决。他对德国之声说：“这或许能让我们有一点喘息机会……但是只要没有政治解决方案，战争还会继续。反对派会利用这个机会攻击政府以及库尔德民兵组织，我们会有更多伤亡，更多人会进医院。”</p>
-<p>
-这位负责儿童营养项目的医生预计，其救援工作还远没有结束。“这将继续是一个噩梦。”</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
