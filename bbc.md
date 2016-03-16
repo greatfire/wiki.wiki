@@ -87,7 +87,7 @@
 </h2>
 <p>苹果公司被指对中国政府的监听视而不见；人民币贬值风险下家庭换汇坚挺；以及李克强称无论谁当选下届美国总统无碍中美关系是今日英国媒体的中国报道焦点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国“两会”刚落下帷幕，中共中纪委宣布浙江宁波市市长卢子跃被查。有报道称他可能牵涉令计划案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_two_sessions_dissent" target="bbc-mirror">特写：中国“两会”中罕见的异议声音</a>
 </h2>
