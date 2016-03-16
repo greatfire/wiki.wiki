@@ -81,7 +81,7 @@
 </h2>
 <p>韩国媒体报道称，朝鲜平壤东南方向34公里处当地时间周三（3月16日）中午发生里氏2.2级“人工地震”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_likeqiang_us_election_comments" target="bbc-mirror">李克强：美国大选“很热闹” 中美关系不会变</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>路透社引述消息人士称，中兴认为美方制裁比预期严重得多，因此希望上诉。但中兴一位发言人星期三（3月16日）对BBC中文网称“不是很清楚”公司是否要启动上诉程序。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160316_fooc_chinese_officials_corruption" target="bbc-mirror">记者来鸿：习近平反腐 官员奢华转入地下</a>
 </h2>
