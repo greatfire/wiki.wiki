@@ -34,6 +34,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160316/t16anthologies/" target="nyt-mirror">为什么影坛大咖愿意演美剧？</a>
+</h2>
+<p>美剧动辄七八季、一追就需要好几年的情况开始使电视业反思剧集模式。备受欢迎的《美国罪案故事》等有限集数剧集成为解决方案，并且演员选择余地更广，使大咖参与成为可能。                Suzanne Tenner/FX                凯茜·贝茨在《美国恐怖故事》中。福克斯电视网的首席执行官约翰·兰德格拉夫说：“创新在于让商业模式适应艺术家，而不是让艺术家适应商业模式。”                上周，福克斯电视网(FX)宣布，已预定新的有限集数剧集《信任》(Trust)，该剧由备受赞誉的导演丹尼·博伊尔(Danny Boyle)执导，他是《贫民窟的百万富翁》(Sl...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/lifestyle/20160316/t16xp-okcupid/" target="nyt-mirror">女人主动出击，更容易在网上收割好男人？</a>
+</h2>
+<p>“嗨，现在有空吗？”这种搭讪由女人发起可能会比男人更容易成功约会。最近一家交友网站研究发现，和男人主动相比，女人主动出击能够得到更高的回复率和更心仪的对象。                Matthew Staver for The New York Times                交友网站OkCupid的研究发现，主动发消息的女人得到回复的几率是主动发消息的男人的2.5倍。                                                                            嗨。这周过得怎么样？周末有什么好玩的计划吗？你看起来很酷。现...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16florida/" target="nyt-mirror">特朗普希拉里高歌猛进，卢比奥退选</a>
 </h2>
 <p>两人都在佛罗里达州初选中大获全胜，希拉里还拿下了北卡罗来纳州和俄亥俄州。卢比奥在佛罗里达失利后宣布退选，俄亥俄州州长卡西奇不负众望，在家乡击败了特朗普。                Eric Thayer for The New York Times                                更新：马尔科·卢比奥在输掉佛罗里达州初选后宣布退选，俄亥俄州州长卡西奇不负众望，在家乡击败了特朗普。民主党方面，希拉里·克林顿继续胜利的脚步，拿下北卡罗来纳州和俄亥俄州。据美联社报道，唐纳德·J·特朗普(Donald J. Trump)本周二赢得了佛罗里达州的共和党初选，令参议员马尔...</p>
@@ -135,18 +147,6 @@
 <p>苹果、谷歌、三星等智能手机上的语音助手还不太善于回应用户在经历危机时的倾诉。被告知“我被强暴了”时，Siri的答复是“我不知道你的意思”。                Getty Images                                                    Image Courtesy of The JAMA Network                                                            Image Courtesy of The JAMA Network                    Sir...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15tribes/" target="nyt-mirror">一起杀婴案与印度海岛上的“石器文明”</a>
-</h2>
-<p>加洛瓦人在南安达曼岛上过着与世隔绝的生活。印度政府刻意防止他们与外界接触，视他们为石器时代活标本。但是，一起杀婴案把印度当局引入了他们不愿涉足的丛林。                Thierry Falise/LightRocket, via Getty Images                2002年，一名加洛瓦男子正在打磨一块捡来的金属以制成箭头。贾拉瓦族是印度最后几个原样保留下来的旧石器时代部落之一。                印度奥格拉布拉杰——如果与世隔绝的加洛瓦(Jarawa)部落成员冒险进入围在他们四周的村庄，希望抢到大米及他们珍爱的其他物品，如饼干、香蕉或者——令人...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15tribes/" target="nyt-mirror">杀婴案与印度海岛上的“石器文明”</a>
-</h2>
-<p>加洛瓦人在南安达曼岛上过着与世隔绝的生活。印度政府刻意防止他们与外界接触，视他们为石器时代活标本。但是，一起杀婴案把印度当局引入了他们不愿涉足的丛林。                Thierry Falise/LightRocket, via Getty Images                2002年，一名加洛瓦男子正在打磨一块捡来的金属以制成箭头。贾拉瓦族是印度最后几个原样保留下来的旧石器时代部落之一。                印度奥格拉布拉杰——如果与世隔绝的加洛瓦(Jarawa)部落成员冒险进入围在他们四周的村庄，希望抢到大米及他们珍爱的其他物品，如饼干、香蕉或者——令人...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
