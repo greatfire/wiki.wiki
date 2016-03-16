@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IDo4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选大局初定？</a>
+</h2>
+<p>
+
+
+
+<p>
+（德国之声中文网）亿万富翁特朗普（Donald Trump）在争取成为共和党下届总统候选人的竞争中又向前跨出一大步。据多家美国电视台提供的初步计算结果，在昨天的党内初选中，特朗普在佛罗里达、伊利诺斯和北卡罗来纳３州获胜；被视为其最主要竞争对手之一的参议员卢比奥（Marco Rubio）在家乡佛罗里达州也处下风。该州实行"或者全票或者零票原则"：得票率高的竞选人获得该州所有代表人票-"赢者通吃"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119316/19119164" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119164_404,00.jpg" alt="USA Vorwahlen in Florida Donald Trump in West Palm Beach" title="特朗普"></a>
+<p>特朗普</p>
+</div> 
+<p>
+因难以挽回颓势，卢比奥在迈阿密宣布退出竞争。迄今，在所有30个州的初选，这位古巴移民后代仅在3个州领先。卢比奥曾是共和党既有利益集团的希望所在。</p>
+<p>
+卡西奇和克林顿赢得俄亥俄州</p>
+<p>
+共和党在俄亥俄州也实行"赢者通吃"原则。因言论出格而尤其让党内高层犯难的特朗普在该州不敌另一位竞选人--该州州长卡西奇（John Kasich）。总体上不被看好的卡西奇在该州获得全部66张位代表人票，到底还是给了来自纽约的、在国内外引起广泛争议的特朗普一记重击。</p>
+<p>
+民主党方面，一路领先的前国务卿希拉里·克林顿的地盘再度扩大，分别赢得佛罗里达、北卡罗来纳、伊利诺斯和俄亥俄州，从而再度明显扩大了与其党内最大竞争对手桑德斯（Bernie Sanders）的领先距离。踌躇满志的希拉里·克林顿对其支持者表示，自己一定将被提名为本党下届总统候选人。至截稿止，密苏里两党初选结果尚未确定。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119316/19119206" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119206_404,00.jpg" alt="USA Vorwahlen in Florida Hillary Clinton in West Palm Beach" title="希拉里·克林顿"></a>
+<p>希拉里·克林顿</p>
+</div> 
+<p>
+第二个"超级星期二"</p>
+<p>
+随着美国媒体称之为"超级星期二之二"的初选结束，美国两党参加今夏本党提名大会的代表人票中的一半以上均已有归属。此前，特朗普已获得党内提名所需的最低限度1237张代表人票中的三分之一强，领先于排名第二的克鲁兹（Ted Cruz）约100票。希拉里·克林顿则在第二个超级星期二之前已获得1231张代表人票，获得该党提名的最低限度票数是2382票。共和党和民主党都将在７月份举行提名大会，确定最终由何人出马竞选下届总统。</p>
+<p>
+<b>北京高层首次直接表态</b></p>
+<p>
+中国政府总理李克强今天在两会闭幕记者会上表示，不管谁任下届美国总统，中美关系的发展都不会受影响。李克强在回答美国记者提问时强调，中美之间有广泛的共同利益，但毋庸讳言，也有分歧，有的还比较尖锐，但需注意到中美之间去年发生的一个重要事情，即：中国成为美国最大的贸易伙伴，双边贸易额接近5600亿美元，这本身就表明中美的共同利益是在不断扩大，而且远远大于分歧。 他指出，现在美国正在举行大选，很热闹，吸引眼球，但是不管花落谁家，最后谁当总统，他都相信中美关系向前发展的大势不会改变。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119316/19119129" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119129_404,00.jpg" alt="USA Vorwahlen Rede von Marco Rubio" title="卢比奥"></a>
+<p>卢比奥</p>
+</div> 
+<p>
+观察家注意到，这是中国领导层首次直接谈及美国总统选举话题。上月24日，中国外交部一名发言人在记者会上表示，总统选举是美国内政，中方不对美国总统候选人的具体言论作出评论。</p>
+<p>
+特朗普在迄今的选战中，多次发表涉华言论，例如他曾表示，若当选总统，他将对进口的中国商品征税，作为对中方操作汇率的回应。</p>
+
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IDif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方反恐搜捕行动遭枪击</a>
 </h2>
 <p>
@@ -713,52 +772,6 @@ rechts
 周强在最高法工作报告中还指出，2015年各级法院审结贪污贿赂等犯罪案件3.4万件4.9万人，加大对行贿犯罪打击力度，判处罪犯2495人。他还提到周永康案以及蒋洁敏案。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ICqq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：为民作主？还我们钱！</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"不欠工人一分钱"，黑龙江省长陆昊这句谎言，是今年中国"两会"的"金句"，代表了这个会议的荒诞本质。言论激起民愤，数以千计的黑龙江双鸭山矿业集团员工及家属走上街头抗议，陆昊自食苦果，被逼公开承认仍拖欠职工工资，不少职工生活遇到困难。这场抗议活动更是今年"两会"期间最重要的事件，可惜中国媒体视而不见，仍然津津乐道于"美女记者"之类的花边新闻。</p>
-<p>
-以往的此类游行抗议，出于对当局镇压、栽赃和报复的恐惧，以及对高层领导的幻想，大多会以"相信共产党"、"请中央为我们作主"为主要诉求。这场抗议不一样的地方在于，工人们打出的标语中，喊出了"我们要活着，我们要吃饭"这样基本的人权要求，以及"陆昊睁眼说瞎话"这样对谎言政治针锋相对的还击。尤其值得注意的是，他们还发出了触及本质问题的声音："共产党还我们钱！"</p>
-<p>
-和对待所有抗议活动一样，当局的第一反应是镇压。以往要求中共"为民作主"的抗议者们，在军警的棍棒、催泪弹和枪炮中被驱散、抓捕和关押。这一次，官方也派出数千名警察前往镇压，并列出组织者名单，称之为"违法犯罪分子"予以追踪。但是，并没有证据表明，工人们因为这些更真实的心声而遭到更多的打击。过去的事实说明，无论如何低三下气，只要是抗议活动，当局都会倾力镇压。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19115644/19114774" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19114774_401,00.jpg" alt="China Verwaltungsgebäude der Longmay Mining Holding Group in der Stadt Harbin"></a>
-
-</div> <p>
-不仅如此，更多的抗议换来更大的空间。身为省委副书记、省长以及传言中的中共政治新星，陆昊不得不主持召开双鸭山矿业集团所属的龙煤集团"脱困发展工作专题会议"，收回谎言，承认龙煤严重亏损导致现金流消耗，目前仍拖欠工资、税收和企业应上缴的各类保险，不少职工生活遇到困难。省政府以公告形式，对省长的谎言予以更正。这是同类抗议活动难得的一次胜利。</p>
-<p>
-媒体和专家合谋撒谎</p>
-<p>
-遗憾的是，这种更正是间接的，说谎者陆昊更没有道歉，也不会受到惩罚，而且以新的谎言来掩盖前一个谎言，归咎为有关部门报告信息不准确，甚至声称要惩罚谎报者。有媒体和专家也假装天真地说，基层应该如实汇报情况，让领导获得真实信息，才能作出合理的决策。我不得不说，这是合谋撒谎。一个大型国企是否亏损，有没有拖欠职工工资，工人们会不会闹事，这是国企大省领导人最基本的信息，也是他们最关心的事情。</p>
-<p>
-党媒另一种愚弄民众的说法是，黑龙江省老国企多，改革的任务很重。改革需要付出代价，目前正在阵痛期。要理解领导人面临的困难，大家一起共渡难关。十多年前，我多次去东北和西北采访国企改革和下岗职工困境，几乎所有人都在重复这类话语。十多年过去了，我们可以看到，权贵们从来没有想要和底层工人共渡难关，经济结构没有任何改变，民间社会变得更加死气沉沉。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19115644/19114806" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19114806_401,00.jpg" alt="China Lu Hao Gouverneur von Heilongjiang zur Protesten der Kohlearbeiter"></a>
-
-</div> <p>
-第一代下岗工人被灌输说，他们被"文革"耽误，自己没有本事，遭时代抛弃理所当然。年轻时"一心听党的话"成了咎由自取的上当受骗。事实上，不公正并未成为历史，而且还在他们的下一代身上延续。</p>
-<p>
-老企业遇困，产业要转型，工人大量失业，这是全球性的问题，经济下滑时更加严重。中国问题的不同之处，不仅在于官僚体系贪污腐败，延误社会保障体系，更因专制政权为了加强控制，尽量降低民间社会活跃度。如今，NGO提供小额贷款、促进多元就业的空间，比十多年前变得更小了。</p>
-<p>
-"两会"期间这起重要的事件说明，对于被欠薪和被下岗的工人来说，比理解领导人的困难更重要的是，坚持自己的基本权利，发出抗议的声音。</p>
-<p>
-<b>长平是中国资深媒体人、时事评论作家，现居德国。</b></p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
 </p>
 <p>
