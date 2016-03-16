@@ -45,7 +45,7 @@
 </h2>
 <p>无党、外省籍，64岁的林全，成为台湾新总统蔡英文的阁揆。外界对此不意外，因为两人有些许共通点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_brussels_manhunt" target="bbc-mirror">比利时警方搜捕巴黎恐怖攻击嫌犯遭枪击</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>随着中国人生活水平的提高，学习西方上流社会的举止礼仪也开始流行， 特别是如何培养举止优雅的淑女。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_tennis_match_fixing_accusation" target="bbc-mirror">意大利检控官：有更多球员应因假球受到调查</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>BBC中文将于周四（3月17日）格林尼治标准时间14:00在BBC简体中文的Facebook上举行视频讨论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_taiwan_history_heros" target="bbc-mirror">台湾讲古：多个政权眼中的“ 民族英雄 ”</a>
 </h2>
 <p>说到郑成功，大概多部分的人脑海都会浮现一个名词就是所谓的民族英雄，但是这个民族英雄却不只是台湾或者中国历史的专利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_norway_breivik_court" target="bbc-mirror">挪威杀人犯反告政府剥夺人权上庭行纳粹礼</a>
 </h2>
