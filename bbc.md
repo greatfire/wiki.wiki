@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_breivik_norway_torture_accusation" target="bbc-mirror">挪威杀人犯称国家试图通过“折磨”杀害他</a>
+</h2>
+<p>极右翼的布雷维克对法庭说，五年前若将他枪杀也要比现在像动物一样对待他来得更加人道。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_nkorea_artificial_earthquake" target="bbc-mirror">朝鲜平壤附近发生里氏2.2级“人工地震”</a>
 </h2>
 <p>韩国媒体报道称，朝鲜平壤东南方向34公里处当地时间周三（3月16日）中午发生里氏2.2级“人工地震”。</p>
@@ -46,6 +52,12 @@
 <p>伦敦证券交易所和法兰克福证券交易所同意“对等合并”的条款。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160316_press" target="bbc-mirror">英媒：苹果公司在中国设立数据库备受质疑</a>
+</h2>
+<p>苹果公司被指对中国政府的监听视而不见；人民币贬值风险下家庭换汇坚挺；以及李克强称无论谁当选下届美国总统无碍中美关系是今日英国媒体的中国报道焦点。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国全国人大年度会议于周三（3月16日）闭幕，慈善法表决高票通过。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_argentina_china_boat" target="bbc-mirror">中国渔船非法作业 遭阿根廷海警击沉</a>
-</h2>
-<p>阿根廷海岸警备队周二（15日）表示一艘中国籍拖网渔船14日在其海域非法作业，警备队在阻挡时遭反击，随后击沉这艘渔船。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_ransomware" target="bbc-mirror">中国黑客被指涉网络勒索 北京称无稽之谈</a>
-</h2>
-<p>数家美国网络安全公司分别表示，一些中国黑客最近使用敲诈软件，劫持一些公司的计算机系统，索要赎金。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
