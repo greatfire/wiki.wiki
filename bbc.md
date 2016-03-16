@@ -51,7 +51,7 @@
 </h2>
 <p>印尼中苏拉威西省警方向BBC证实，这两名维吾尔人2015年加入了印尼“恐怖分子”桑托索领导的圣战组织。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_breivik_norway_torture_accusation" target="bbc-mirror">挪威杀人犯称国家试图通过“折磨”杀害他</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>来自上海的中国全国政协委员蒋洪接受BBC简短专访。此前有中国媒体因刊登其批评政府打压言论自由的报道而被删稿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160316_humanbing_robot_li-shishi" target="bbc-mirror">AlphaGo战胜李世石：人类向右 机器向左</a>
 </h2>
