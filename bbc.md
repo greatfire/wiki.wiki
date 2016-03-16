@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_nkorea_student" target="bbc-mirror">朝判美学生劳教15年 白宫要求立刻放人</a>
+</h2>
+<p>朝鲜判处美国大学生瓦姆比尔15年劳动教养，美国白宫指责判决出于政治原因，要求朝鲜给予特赦，立即释放瓦姆比尔。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_china_sea" target="bbc-mirror">美批评中国以“强权即公理”应对南海争议</a>
+</h2>
+<p>美军太平洋舰队司令斯威夫特表示，美军舰机进入南海有主权争议区域，并非军事行动，而是确保区内能实现海空自由航行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_china_baltic_exchange" target="bbc-mirror">英媒:中国招商局竞购波罗的海交易所</a>
 </h2>
 <p>中国招商局集团拟竞购总部设在伦敦的波罗的海交易所。招商局愿意比其他竞购方出价更高。此前，新加坡交易所透露竞购意愿。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>韩国媒体报道称，朝鲜平壤东南方向34公里处当地时间周三（3月16日）中午发生里氏2.2级“人工地震”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_likeqiang_us_election_comments" target="bbc-mirror">李克强：美国大选“很热闹” 中美关系不会变</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_corruption_zhejiang" target="bbc-mirror">中国两会刚落幕  浙江宁波市长卢子跃被查</a>
 </h2>
 <p>中国“两会”刚落下帷幕，中共中纪委宣布浙江宁波市市长卢子跃被查。有报道称他可能牵涉令计划案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_two_sessions_dissent" target="bbc-mirror">特写：中国“两会”中罕见的异议声音</a>
-</h2>
-<p>BBC驻北京记者沙磊（John Sudworth）通过中国年度全国人大会议中的两个事件，一探表象背后到底是怎么一回事？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_election_primaries" target="bbc-mirror">美国大选：卡西奇赢得俄亥俄州续战特朗普</a>
-</h2>
-<p>美国总统提名战持续进行，共和党呼声最高的特朗普赢得关键的佛罗里达州，但在俄亥俄州输给卡西奇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
