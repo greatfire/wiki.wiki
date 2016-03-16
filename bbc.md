@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_charity_law" target="bbc-mirror">中国“两会”：人大通过慈善法草案</a>
+</h2>
+<p>中国第十二届全国人民代表大会第四次会议表决通过了中国慈善法草案，但部分规定受社会和业内质疑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_china_argentina_fishing_defense" target="bbc-mirror">中国外交部：“严重关切”阿根廷击沉中国远洋渔船</a>
+</h2>
+<p>中国外交部周三回应中国渔船在阿根廷渔场作业被海岸警备队击沉事件，表示严重关切，正与阿根廷交涉。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_two_sessions_closing" target="bbc-mirror">中国两会：李克强称中国“不可能”完不成经济目标</a>
 </h2>
 <p>中国全国人大年度会议闭幕，总理李克强承认中国经济下行压力持续加大，但强调对经济前景充满信心。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_two_sessions_closing" target="bbc-mirror">中国两会：全国人大会议在北京闭幕</a>
 </h2>
 <p>中国全国人大年度会议于周三（3月16日）闭幕，慈善法表决高票通过。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_argentina_china_boat" target="bbc-mirror">中国渔船非法作业 遭阿根廷海警击沉</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_berlin_car_bom" target="bbc-mirror">柏林“车辆爆炸”已致司机死亡 警方调查原因</a>
 </h2>
 <p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160315_hk_review_elderly_care" target="bbc-mirror">香港观察：幼有所依，老有所养，难矣！</a>
-</h2>
-<p>香港接二连三出现学生自杀事年，而老人自杀更是频繁，整个社会的希望在哪？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_ana_china_charity_law" target="bbc-mirror">新闻焦点：在中国捐点善款咋就这么难？</a>
-</h2>
-<p>胡润富豪榜：中国亿万富翁赶超美国。NGO慈善援助基金：中国人行善排144位，世界倒数第二仅好于布隆迪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
