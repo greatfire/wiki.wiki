@@ -111,7 +111,7 @@
 </h2>
 <p>中国“两会”刚落下帷幕，中共中纪委宣布浙江宁波市市长卢子跃被查。有报道称他可能牵涉令计划案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_two_sessions_dissent" target="bbc-mirror">特写：中国“两会”中罕见的异议声音</a>
 </h2>
