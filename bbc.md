@@ -81,7 +81,7 @@
 </h2>
 <p>不赌、不戴贵重手表首饰，并不意味着官员不再花大钱买享受，只不过要作得更隐秘—高档内衣？反腐要持续到什么时候呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_uk_lse_frankfurtexchange" target="bbc-mirror">伦敦证交所和法兰克福证交所同意合并</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>牛津大学王宁：其实面对人工智能，人类大可不必惊慌。人工智能系统还很大程度上依赖于特征提取和训练方式，还远未达到通用系统的程度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_north_korea_us_student" target="bbc-mirror">朝鲜以“阴谋颠覆罪”判处美国学生瓦姆比尔劳教15年</a>
 </h2>
