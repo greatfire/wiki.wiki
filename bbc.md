@@ -63,13 +63,13 @@
 </h2>
 <p>在这项《白金汉宫宣言》上签字的有世界40家公司的负责人，其中包括海运和航空公司以及港口和海关管理公司。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_profile_taiwan_lin_chuan" target="bbc-mirror">台湾候任阁揆林全：“男版蔡英文”？</a>
 </h2>
 <p>无党、外省籍，64岁的林全，成为台湾新总统蔡英文的阁揆。外界对此不意外，因为两人有些许共通点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_brussels_manhunt" target="bbc-mirror">比利时警方搜捕巴黎恐怖攻击嫌犯遭枪击</a>
 </h2>
