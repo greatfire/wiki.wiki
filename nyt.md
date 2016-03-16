@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16butler/" target="nyt-mirror">棕榈滩的国王：30年贴身管家谈特朗普的私生活</a>
+</h2>
+<p>在特朗普的庄园，管家塞内卡尔为主人服务了近30年。他了解特朗普的各种怪癖，知道他吃几分熟的牛排，也知道何时该毕恭毕敬，何时可以不屑地翻翻白眼。                Eric Thayer for The New York Times                佛罗里达州棕榈滩马阿拉歌庄园内的一幅唐纳德·J·特朗普的肖像。这座别墅由玛乔丽·梅里维瑟·波斯特修建，并于1985年出售给特朗普。                                    Eric Thayer for The New York Times                    本月，长期为唐纳...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160316/t16anthologies/" target="nyt-mirror">为什么影坛大咖愿意演美剧？</a>
 </h2>
 <p>美剧动辄七八季、一追就需要好几年的情况开始使电视业反思剧集模式。备受欢迎的《美国罪案故事》等有限集数剧集成为解决方案，并且演员选择余地更广，使大咖参与成为可能。                Suzanne Tenner/FX                凯茜·贝茨在《美国恐怖故事》中。福克斯电视网的首席执行官约翰·兰德格拉夫说：“创新在于让商业模式适应艺术家，而不是让艺术家适应商业模式。”                上周，福克斯电视网(FX)宣布，已预定新的有限集数剧集《信任》(Trust)，该剧由备受赞誉的导演丹尼·博伊尔(Danny Boyle)执导，他是《贫民窟的百万富翁》(Sl...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160315/t15bookstore/" target="nyt-mirror">亚马逊为什么要开实体书店？</a>
 </h2>
 <p>亚马逊本周透露继西雅图店后，第二个实体书店即将在圣地亚哥开业。亚马逊到底为什么要开实体书店呢？日前，《纽约时报》记者前往在西雅图第一家实体店进行探访。                Photographs by Michael Hanson for The New York Times                在亚马逊西雅图实体店的书架之间浏览。所有书都是封面向外展示，而不是书脊向外。因为书店相信这样可以更方便浏览。                                    Michael Hanson for The New York Times              ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160315/t15phones/" target="nyt-mirror">人生危急时刻，Siri能为我们做些什么</a>
-</h2>
-<p>苹果、谷歌、三星等智能手机上的语音助手还不太善于回应用户在经历危机时的倾诉。被告知“我被强暴了”时，Siri的答复是“我不知道你的意思”。                Getty Images                                                    Image Courtesy of The JAMA Network                                                            Image Courtesy of The JAMA Network                    Sir...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
