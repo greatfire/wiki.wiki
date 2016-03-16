@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_obama_nominee_merrick_garland" target="bbc-mirror">奥巴马提名贾兰德为美国最高法院大法官</a>
+</h2>
+<p>现年63岁的贾兰德将取代刚刚去世的安东宁·斯卡利亚（Antonin Scalia）。上月，这名备受争议的保守派大法官突然病逝。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_algo_future" target="bbc-mirror">视频：人机大战以及人工智能的未来</a>
 </h2>
 <p>谷歌人工智能机器棋手（中国俗称阿法狗）在最后一场比赛中再次击败韩国围棋大师李世石。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>印尼中苏拉威西省警方向BBC证实，这两名维吾尔人2015年加入了印尼“恐怖分子”桑托索领导的圣战组织。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_breivik_norway_torture_accusation" target="bbc-mirror">挪威杀人犯称国家试图通过“折磨”杀害他</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国第十二届全国人民代表大会第四次会议表决通过了中国慈善法草案，但部分规定受社会和业内质疑。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_china_argentina_fishing_defense" target="bbc-mirror">中国外交部：“严重关切”阿根廷击沉中国远洋渔船</a>
-</h2>
-<p>中国外交部周三回应中国渔船在阿根廷渔场作业被海岸警备队击沉事件，表示严重关切，正与阿根廷交涉。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
