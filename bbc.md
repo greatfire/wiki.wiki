@@ -57,13 +57,13 @@
 </h2>
 <p>中国全国人大年度会议闭幕，总理李克强承认中国经济下行压力持续加大，但强调对经济前景充满信心。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_two_sessions_closing" target="bbc-mirror">中国两会：全国人大会议在北京闭幕</a>
 </h2>
 <p>中国全国人大年度会议于周三（3月16日）闭幕，慈善法表决高票通过。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_argentina_china_boat" target="bbc-mirror">中国渔船非法作业 遭阿根廷海警击沉</a>
 </h2>
