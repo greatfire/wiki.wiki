@@ -17,6 +17,97 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IDo5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人大闭幕 李克强表示“希望大于困难”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)最新通过的十三五规划中，将今后五年的经济增长目标定为6.5%左右。而为了实现这一雄心勃勃的目标，中国将推动改革与创新。</p>
+<p>
+在人大闭幕后的总理新闻发布会上，李克强充满信心地表示，"说中国经济完不成已经确定的主要经济目标，那是不可能的。"不过，他也承认，"一些长期积累的矛盾在凸显，所以说下行的压力确实在持续加大。"李克强表示，中国经济"是困难和希望并存，如果从底盘和大势来看，希望大于困难。"他还强调，新型城镇化是最大的内需；"我们正处在工业化、城镇化的推进过程当中，产业升级有空间。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E4%BE%9B%E7%BB%99%E4%BE%A7%E6%94%B9%E9%9D%A9%E7%A9%B6%E7%AB%9F%E6%98%AF%E5%95%A5/a-19115326" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平的“供给侧改革”究竟是啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从习近平去年年底正式提出“供给侧改革”之后，这一经济学术语便成为中国社会的“热词”。但究竟什么是“供给侧改革”？对于这一问题，却似乎有着诸多不同的回答。 (14.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A5%BC%E7%BB%A7%E4%BC%9F%E6%89%A9%E5%A4%A7%E6%94%BF%E5%BA%9C%E8%B4%9F%E5%80%BA%E7%8E%87%E7%A9%BA%E9%97%B4%E4%BB%8D%E5%AD%98/a-19098332" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">楼继伟：扩大政府负债率空间仍存</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国财长楼继伟试图浇灭外界对中国经济的担忧，他在周一（3月7日）答记者问时表示，北京当局还有空间扩大政府负债率，通过逐步提高赤字率以支持经济实现中高速增长。 (07.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%832016%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87/a-19095869" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国公布2016年经济增长目标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大会议在北京召开，总理李克强宣布，2016年中国经济增长目标为6.5%—7%。这是近20年来中国政府首次将经济增长目标设定为一个区间。 (05.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E-%E5%87%8F%E5%B0%91%E6%89%A9%E5%BC%A0%E6%80%A7%E4%BF%A1%E5%8F%B7/a-19094874" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军费预算增幅降低 减少扩张性信号？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%8A%AA%E5%8A%9B%E7%BC%A9%E5%87%8F%E8%BF%87%E5%89%A9%E4%BA%A7%E8%83%BD-%E6%AD%A3%E7%A1%AE%E5%A4%84%E7%90%86%E5%A4%B1%E4%B8%9A%E9%97%AE%E9%A2%98/a-19082746" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强：努力缩减过剩产能 正确处理失业问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国总理李克强向来访的美国财长雅各布·卢表示，北京正努力推行改革，缩减煤炭、钢铁行业的过剩产能。李克强重申不会让人民币贬值来促进出口。与此同时，中国央行今年首次降准。 (29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%82%E9%95%BF%E4%BB%A3%E6%9B%BF%E5%B8%82%E5%9C%BA-%E7%BB%8F%E6%B5%8E%E5%8F%88%E6%80%8E%E4%BC%9A%E5%A5%BD/a-19091582" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市长代替市场 经济又怎会好</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济降温已经持续两年有余。中国经济到底得了哪些“病”？治病又能有哪些“药方”？其中又有哪些是“良方”、哪些是偏方？各路专家有话要说。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+李克强认为，中国经济不会"硬着陆"。他还说："中国经济在发展过程当中，还会有小幅的、短期的波动，但是如果经济运行滑出合理区间，我们有创新宏观调控的手段，可以稳定中国经济的运行。"针对外界担心的中国公共及企业债务上升的问题，李克强则表示"我们有抵御风险的能力"。</p>
+<p>
+<b>财政赤字将创历史新高</b></p>
+<p>
+周三闭幕的全国人大，最重要的内容就是通过了十三五规划纲要。将近2900名人大代表中，有2778人投了赞成票，53票反对，25票弃权。这一份五年规划主要强调了在2010年的基础上，居民人均收入翻番，经济总量翻番，并力争让升级旧产业与研发新产业成为新的经济增长动力。与此同时，工业过剩产能将被削减，而服务业则将进一步扩大。</p>
+<p>
+在新闻发布会上，总理李克强表示，他希望在削减过剩产能时，能避免大规模的下岗潮："我们必须做到产能要去，但大量职工的饭碗不能丢，而且争取让他们拿上新饭碗。"</p>
+<p>
+此外，中国政府还承诺继续对基础设施建设领域大量投资，并加大对环境保护的投入。不过，具有讽刺意味的是，在人大闭幕当天，北京再次出现严重雾霾。北京、天津以及其他华北五省纷纷挂出了雾霾黄色预警，预计将持续到周五。</p>
+<p>
+在周三闭幕的全国人大上，还通过了本年度的政府工作报告。值得注意的是，表决中的反对票(27)以及弃权票(16)数量较之去年略有增长。中国政府为过去一年设定了6.5%~7.0%的经济增长区间，而去年的经济增长率最终为6.9%。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19119317/19095958" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095958_404,00.jpg" alt="China Nationaler Volkskongress - Premierminister Li Keqiang" title="全国人大通过了本年度预算案，财政赤字达到创纪录的3%!"></a>
+<p>全国人大通过了本年度预算案，财政赤字达到创纪录的3%!</p>
+</div> <p>
+此外，全国人大代表还通过了本年度的政府预算案，其中军费增长率为7.6%。受制于经济降温，这也是六年来的最低军费增长率。不过，这依然高于今年的总体财政支出增长率(7%)。本年度的财政预算，赤字规模也进一步扩大，占经济总量的3%，创下历年新高；而去年的财政预算案中，赤字规模仅为2.3%。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IDo4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选大局初定？</a>
 </h2>
 <p>
@@ -74,7 +165,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方反恐搜捕行动遭枪击</a>
 </h2>
@@ -715,63 +806,6 @@ rechts
 <a href="http://dw.com/zh/pegida%E8%A1%8C%E5%8A%A8%E6%97%A5-%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%8F%82%E4%B8%8E%E4%BA%BA%E6%95%B0%E4%B8%8D%E5%A6%82%E9%A2%84%E6%9C%9F/a-19030793">德累斯顿是"Pegida"运动的诞生地和大本营</a>。2014年10月该运动首次举行游行。"Pegida"是"爱国欧洲人反对西方伊斯兰化"运动的简称。2015年年初集会的参与者一度超过2万人。"Pegida"运动也蔓延到了德国的其他城市。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ICla?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国2015年暴恐、危害国家安全案件增一倍</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）中国最高人民法院院长周强3月13日在人大会议上公布的数字显示，2015年，中国各级法院审结包括"暴恐"在内的危害国家安全案件1084件，判处1419人。2014年，中国各级法院审结的煽动分裂国家、暴力恐怖袭击等犯罪案件为558件，判处712人。</p>
-<p>
-周强在最高法工作报告中称，2015年最高法积极参与反恐怖反分裂反邪教斗争，加大对煽动分裂国家、组织领导参加恐怖组织、传播暴力恐怖音视频等犯罪的打击力度。</p>
-<p>
-<b>加大打压公民社会力度</b></p>
-<p>
-据法新社报道，最高法工作报告显示，在上述1419名被判刑的人中，1084人与"暴力恐怖行为"有关，335人被控"危害国家安全罪"。</p>
-<p>
-最高法的报告中沒有明确指出这些人犯了在被统称为"危害国家安全罪"中的哪些罪。中国司法问题专家苏珊·范德（Susan Finder)表示，"如果看一看危害国家安全罪的名单，会发现其中一些人是人权人士。"</p>
-<p>
-去年，中国大大加强了对公民社会的打压，逮捕拘留了大批公民权益律师以及活动家。2015年，中国通过了
-<a href="http://dw.com/zh/%E6%96%B0%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E6%B3%95%E9%80%9A%E8%BF%87%E5%B9%B6%E7%94%9F%E6%95%88/a-18555394">新国家安全法</a>。专家们担心，政府将以此作为加大力度，打压政治异议人士的手段。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19115318/18619027" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18619027_404,00.jpg" alt="China startet Anti-Terror-Kampagne in Xinjiang" title="中国政府将继续在新疆展开“严打”运动"></a>
-<p>中国政府将继续在新疆展开“严打”运动</p>
-</div> <p>
-<b>新疆"严打"</b></p>
-<p>
-上述1084件起案件大多数与北京去年在新疆进行"严打"有关，该运动旨在制止新疆骚乱。</p>
-<p>
-过去几年中，新疆的暴力事件增加，造成数百人死亡。北京方面指责伊斯兰极端分子和外国势力应对此负责，但活动人士认为，这是该地区的宗教和文化生活受到严厉限制引起的反弹。</p>
-<p>
-2014年展开严打以来，政府关押了数百人，在警方行动中可能还打死数百人。新疆党委书记张春贤近日表示，将坚决对恐怖活动保持严打"高压"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19115318/18870378" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18870378_404,00.jpg" alt="Gao Yu China Peking Gerichtsgebäude Außenansicht " title="北京一家法院门前"></a>
-<p>北京一家法院门前</p>
-</div> <p>
-<b>加强司法公正</b></p>
-<p>
-最高法院长周强在工作报告中还表示，各级法院对667名公诉案件被告人和372名自诉案件被告人，共计1039人依法宣告无罪，确保无罪的人不受刑事追究。在总共审结的132.2万起案件中，宣告有罪的比例占99.92%，和2014年相仿。</p>
-<p>
-人权组织指出，在中国，刑讯逼供仍然普遍，刑事犯罪嫌疑人往往得不到有效的辩护，导致司法不公。</p>
-<p>
-今年2月底，最高人民法院发布《中国法院的司法改革》白皮书，公布了2013年至2015年，各级法院纠正包括浙江"张氏叔侄案"、内蒙古"呼格吉勒图案"等冤假错案23起；2015年，各级法院共依法宣告1039名被告人无罪。2014年以来受理申请国家赔偿案金额共1.13亿元。</p>
-<p>
-最高法3月13日公布的报告还称，中国各级法院2015年改判刑事案件1357件。"其中，依法纠正陈夏影绑架案、陈满故意杀人、放火案等一批重大冤错案件，从中深刻汲取教训，健全冤错案件有效防范、及时纠正机制。"</p>
-<p>
-周强在最高法工作报告中还指出，2015年各级法院审结贪污贿赂等犯罪案件3.4万件4.9万人，加大对行贿犯罪打击力度，判处罪犯2495人。他还提到周永康案以及蒋洁敏案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 </p>
 <p>
