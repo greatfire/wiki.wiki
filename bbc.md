@@ -81,7 +81,7 @@
 </h2>
 <p>极右翼的布雷维克对法庭说，五年前若将他枪杀也要比现在像动物一样对待他来得更加人道。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_nkorea_artificial_earthquake" target="bbc-mirror">朝鲜平壤附近发生里氏2.2级“人工地震”</a>
 </h2>
