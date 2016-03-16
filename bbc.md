@@ -51,7 +51,7 @@
 </h2>
 <p>无党、外省籍，64岁的林全，成为台湾新总统蔡英文的阁揆。外界对此不意外，因为两人有些许共通点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_brussels_manhunt" target="bbc-mirror">比利时警方搜捕巴黎恐怖攻击嫌犯遭枪击</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>据英国媒体报道说，香港的法官拒绝解冻嫌疑涉及“严重金融犯罪”的指控的中国大亨徐京华的巨额存款。这让徐京华再度受到关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_mustafa_syria" target="bbc-mirror">视频：5岁孩子穆斯塔法眼中的叙利亚战争</a>
 </h2>
