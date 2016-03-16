@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人費解的中美洲“久安”之旅</a>
+</h2>
+<p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_charity_law" target="bbc-mirror">中国“两会”：人大通过慈善法草案</a>
 </h2>
 <p>中国第十二届全国人民代表大会第四次会议表决通过了中国慈善法草案，但部分规定受社会和业内质疑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160315_press_anbang_pa_south_china_sea_malaysia" target="bbc-mirror">英媒：安邦全球酒店收购战·徐京华资产被冻</a>
 </h2>
 <p>英国媒体关注了中国安邦领衔的财团挥金约130亿美元挑战万豪国际（Marriott International）竞购喜达屋酒店及度假村集团的消息。同时，媒体也报道了神秘商人徐京华资产被冻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_berlin_car_bom" target="bbc-mirror">柏林“车辆爆炸”已致司机死亡 警方调查原因</a>
-</h2>
-<p>德国警方表示，柏林一车内的“爆炸装置”引爆已致司机死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
