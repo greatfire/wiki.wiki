@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_two_uighurs_killed_indonesia" target="bbc-mirror">两名维吾尔人在印尼反恐行动中被打死</a>
+</h2>
+<p>印尼中苏拉威西省警方向BBC证实，这两名维吾尔人2015年加入了印尼“恐怖分子”桑托索领导的圣战组织。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_breivik_norway_torture_accusation" target="bbc-mirror">挪威杀人犯称国家试图通过“折磨”杀害他</a>
 </h2>
 <p>极右翼的布雷维克对法庭说，五年前若将他枪杀也要比现在像动物一样对待他来得更加人道。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>中国全国人大年度会议闭幕，总理李克强承认中国经济下行压力持续加大，但强调对经济前景充满信心。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_two_sessions_closing" target="bbc-mirror">中国两会：全国人大会议在北京闭幕</a>
-</h2>
-<p>中国全国人大年度会议于周三（3月16日）闭幕，慈善法表决高票通过。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
