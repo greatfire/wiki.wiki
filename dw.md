@@ -17,6 +17,159 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IDtC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本自民党寻求国际仲裁解决与中国的东海争端</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 本周三（3月16日），日本自民党通过的决议中，呼吁安倍晋三内阁"坚决要求中方尽快重启在东海油气钻探问题的谈判"。决议还要求政府考虑通过国际仲裁法庭来解决争端。</p>
+<p>
+自民党东海资源开发小组负责人原田义昭（Yoshiaki Harada）对路透社表示："如果中国不理会这一请求，则必须采取某种行动。大家一致认为我们不应该回避将该问题提交国际仲裁法庭，而且应该考虑开始为此做准备，"原田义昭还透露，尽管日本一直在呼吁重启有关东海资源开发的谈判，但近几年一直没有就此举行过双边对话。</p>
+<p>
+在南海领土争端中，菲律宾已经在2013年向海牙国际法院提请仲裁。目前，该案已经结束听证，预计将在2016年作出裁决。而中国方面则拒绝接受仲裁。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119634/17779102" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17779102_404,00.jpg" alt="Japan China Spannungen im Chinesischen Meer Militärflugzeuge 12.06.2014" title="2014年6月，一架中国空军图-154与日本自卫队F-15战斗机在东海上空对峙。"></a>
+<p>2014年6月，一架中国空军图-154与日本自卫队F-15战斗机在东海上空对峙。</p>
+</div> <p>
+<b>日本担心天然气流向中国一侧</b></p>
+<p>
+中日关系长期以来受到东海争端等问题的困扰。就在2015年，日本要求中国
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E7%BB%A7%E7%BB%AD%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E6%B2%B9%E6%B0%94%E7%94%B0/a-18717415">停止在东海争议水域修建钻井平台</a>、勘探海底油气资源。</p>
+<p>
+日本还指责中国无视两国在2008年签署的共同开发协议、采取了各种单边行动。目前，两国对于东海专属经济区的划分存在争议。日本认为应当按照中间线原则划分，而中国则认为应当按照大陆架来划分。日中两国2008年曾就共同开发达成一致并开始了相关谈判，但2010年发生日中撞船事件后磋商中断。</p>
+<p>
+而北京则一直表示，目前中国在东海的油气钻探是在
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E4%B8%AD%E9%97%B4%E7%BA%BF%E9%99%84%E8%BF%91%E6%B2%B9%E6%B0%94%E8%B5%84%E6%BA%90%E6%AD%A3%E5%BD%93%E5%90%88%E6%B3%95/a-18606619">中间线靠近中方一侧</a>进行的；中国外交部去年夏天曾表示，中间线中方一侧系无争议的中国管辖海域，油气开发活动"完全是中国主权权利和管辖权范围内的事情。"而在去年9月，日本方面对外界表示，日方已经确认中国在东海中间线附近建造了16处钻井平台，其中已经有7处出现了开采油气时产生的火焰。德新社援引日本官员消息称，这些钻井平台开始运行后，可能会导致日本一侧的天然气田资源向中方流动。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发<em>送一封空白电子邮件就能得到软件和相关信息</em>！</span></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IDsS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国渔船在阿根廷经济专属区被击沉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）阿根廷海岸边防署周二（3月15日）在布宜诺斯艾利斯发表声明称，名为"鲁烟远渔010"的船只未有许可，在马德林港（Puerto Madryn）附近水域捕鱼，该地离首都1300公里，在阿根廷200海里专属经济区范围内。阿根廷方面称，事发地点位于大西洋南部海域，安全力量射击前，这艘非法在该地作业的中方船只企图冲撞阿根廷海岸边防警卫舰艇。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E5%BC%80%E7%81%AB%E7%A4%BA%E8%AD%A6%E4%B8%AD%E5%9B%BD%E6%B8%94%E6%94%BF%E8%88%B9-%E4%B8%AD%E6%96%B9%E8%A6%81%E6%B1%82%E6%BE%84%E6%B8%85/a-18903615" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国开火示警中国渔政船 中方要求澄清</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中国渔政船遭韩国海军示警射击的一日后，中国外交部表示正要求韩方澄清此事，并确保中方人员和船只安全。 (09.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B8%94%E6%B0%91%E5%90%81%E8%AF%B7%E8%81%94%E5%90%88%E5%9B%BD%E5%B8%AE%E5%BF%99/a-18539991" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾渔民吁请联合国帮忙</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲中南海争议又添新内容。数十名菲律宾渔民提出申诉，要求联合国阻止中国方面在主权有争议海域侵犯菲律宾渔民捕鱼权。马尼拉政府2年前曾将南海争议提交国际仲裁。
+(25.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A2%AB%E6%8C%87%E5%9C%A8%E8%A5%BF%E9%9D%9E%E6%B5%B7%E5%9F%9F%E5%A4%A7%E8%A7%84%E6%A8%A1%E9%9D%9E%E6%B3%95%E6%8D%95%E9%B1%BC/a-18462554" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国被指在西非海域大规模非法捕鱼</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际环境保护组织—绿色和平周三（5月20日）公布一份研究报告，指责中国渔业公司在西非海岸的非法捕鱼规模越来越大。
+(20.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+阿方的声明还表示，该船没有听从以西班牙语和英语发出的上船检查的指令，关闭船上照明，并企图驶向国际水域。"为维护我们的渔业资源，并在中方拒绝上船检查之后，我方鸣枪警示。""但该船只开始冲撞巡逻船的行动。这一情况下才下令向对方船只的多个目标开火并将其重创。"</p>
+<p>
+"鲁烟远渔010"号的船长已交付警方并将送上法庭。中国外交部发言人陆慷周三在例行记者会上回答问题时说："北京时间3月14日上午9时许，中国渔船"鲁烟远渔010号"在阿根廷渔场作业时，被阿海警船追赶数小时，后阿方开枪射击，导致船体进水并逐渐沉没。船上4名中国船员被阿海警船救起，其他28名船员被附近中国渔船救起，未发生人员伤亡。 "</p>
+<p>
+他还表示："外交部和中国驻阿根廷大使馆已紧急向阿方提出交涉，对事件发生表示严重关切，要求阿方立即彻查并向中方通报详情，切实保障中国船员安全和合法权益，杜绝类似事件继续发生。" </p>
+<p>
+中国是阿根廷农产品出口的主要市场。2014年中国国家主席习近平访问该国时曾强调，两国关系正在开启前所未有的前景。</p>
+<p>
+大西洋南部海域是非法捕鱼发生频繁的地方，据信经常有中国或俄罗斯渔船介入。而中国是全球最大的海产品市场，拥有规模最大的远洋捕鱼船队。新加坡南洋理工大学的研究显示，近数十年里，中国的远洋捕鱼舰只已超过2460艘，但它们一般到非洲西海岸进行捕鱼活动。</p>
+<p>
+去年，绿色和平组织称，至少有74艘船主为中国人或由中国人运营的远洋捕鱼船在西非海岸从事非法捕鱼。</p>
+<p>
+中国的邻国韩国和越南也经常谴责中国船只非法进入它们的领海进行捕鱼。</p>
+<p>
+2012年，在阿根廷海域曾发生过类似事件，在鸣枪示警后，扣留了两艘在该国专属经济区非法捕鱼的中国渔船。那时，阿根廷当地媒体曾报道，中国非法渔船常常与该国腐败政府官员以及海岸警署相互勾结，从而达到非法捕鱼的目的。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IDtN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京：不管下届美国总统是谁，无碍双边关系</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国下届总统选举两党初选战展开以来，中国政府始终采取不予置评的态度。尽管尤其是共和党候选人、亿万富翁特朗普一再发表攻击中国言论，中国官方的立场一直强调，美国选举是美国人民的事情，因此，不作评论。</p>
+<p>
+特朗普在选战中曾频繁发表对华"不友好"言论，例如，指责中国采取不正当商业行为偷走了美国就业岗位，并称自己是更强硬的谈判人，若当选，将对北京采取"以其人之道还其人之身"的做法，比如，对中国商品征税，作为对中方"操控汇率"的回应。</p>
+<p>
+民主党热门候选人希拉里·克林顿也在选战中频频对华强硬表态。本月初，她就在一次选战集会上警告说，在经济增速放缓的背景下，中国会在全球贸易中采取更多损人利己的做法。</p>
+<p>
+李克强总理周三（3月16日）在中国两会闭幕记者会上回答美国记者提问时指出，时下美国正举行大选，"很热闹，吸引眼球"，但是不管花落谁家，最后谁当总统，他都相信中美关系"向前发展的大势不会改变"。李克强称，数十年来，中美双边关系呈现的是向前发展这一趋势。他承认，有广泛共同利益的中美之间，也有分歧，有的还比较尖锐，但双方共同利益是在不断扩大，而且远大于分歧。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119645/19119353" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119353_404,00.jpg" alt="China Regierungs-PK Li Keqiang" title="李克强总理在记者会上（2016.3.16）"></a>
+<p>李克强总理在记者会上（2016.3.16）</p>
+</div> <p>
+<strong>“充满信心”</strong></p>
+<p>
+在被问及奥巴马总统采取引起中国决策者狐疑的"重返"亚洲政策时，李克强总理称，他对中美未来合作仍充满信心。他说，像美国这样的国家，可以说从未离开过亚太地区，该地区各国完全可以与之合作，管控好既有分歧。</p>
+<p>
+观察家注意到，这是中国领导层首次直接谈及美国总统选举话题。上月24日，中国外交部一名发言人在记者会上表示， 总统选举是美国内政，中方不对美国总统候选人的具体言论作出评论。</p>
+<p>
+2月24日，在回答关于"中方是否对特朗普可能成为共和党总统候选人，并在当选总统后将有关言论付诸实施感到担忧"的问题时，中国外交部一名发言人表示，中方饶有兴趣地关注着美国国内正在进行的总统选举活动，但这是美国内政，中方不想对有关候选人的具体言论作出评论。</p>
+<p>
+美中这两个世界最大经济体在从人权、货币政策到南中国海的几乎所有议题上都常常发生摩擦，但双边经贸关系不断加深，并正谈判签署双边投资协定（BIT）。</p>
+<p>
+不过，相关谈判进展缓慢、黑客攻击以及中国新近出台的有可能损害外国高科技企业的新安全法，都对双边商贸关系带来不利影响。</p>
+<p>
+中国对外来投资的限制远多于美国。美国投资人希望，双边投资协定有助于增进他们在从金融服务到电信的国企占统治地位的中国工业市场的成功机会。</p>
+<p>
+李克强总理在记者会上表示，他希望，两国在双边投资协定谈判中能遵循平等相待、互利共赢的原则。他称，中方将会放开或逐步放开美方对中国投资的准入门槛，但是这应该是相向的，双方开放应该是对等的，希望美方在投资协定谈判过程中，也能本着平等共赢的原则来推进。</p>
+<p>
+<b>海外民运人士曾痛批特朗普</b></p>
+<p>
+共和党候选人特朗普在迄今的选战中，多次发表涉华言论， 招致多方批评，其中，中国海外民运组织和人士对特朗普有关"六四"的言论尤其表示了愤慨。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119645/19119139" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119139_404,00.jpg" alt="USA Vorwahlen Präsidentschaftskandidat Donald Trump in Kansas City Missouri" title="美国共和党下届总统候选人竞争者特朗普（2016.3.12）"></a>
+<p>美国共和党下届总统候选人竞争者特朗普（2016.3.12）</p>
+</div> <p>
+在3月10日举行的电视辩论会上，特朗普把发生在1989年的"六四"民主运动称为"暴乱"，并赞扬中国政府镇压这场运动的"力量"，从而激怒旅美中国民运和维权人士，30多个民运和人权团体联署公开信，予以谴责，并要求他道歉，并收回相关言论。</p>
+<p>
+据报道，由美国民间的"公民力量"、"人道中国"、"中国民主教育基金会"等组织联署的这封公开信表示："特朗普的意见不仅迷失了道德取向，同时也无视1989年6月3日到4日间成百上千手无寸铁却被中共政府残酷屠杀的学生和市民的无辜生命"。</p>
+<p>
+"全美中国学生学者自治联合会"也在一份声明中指出："中国政府用坦克和正规军镇压手无寸铁的北京市民和学生是与全北京人和全中国人民为敌，乃是恶政之极端, 绝对灭绝良知、灭绝廉耻的行为。特朗普对其力量表示赞扬，说明特朗普此人只认强权无视公义，而且他在1990年就有类似立场，说明此人历来如此。"<br><br>
+著名旅美中国民运和维权人士魏京生、杨建利、封从德等也发表声明或者讲话，表达对特朗普言论的愤怒。魏京生在声明中称，特朗普对中国89民运和六四屠杀的态度是大多数中国人民所不能接受的，也是世界各国有良心的人们所不能接受的，"它是对反抗中国共产党暴政的人们的侮辱" 。</p>
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IDrj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德英股市合并计划有了新进展</a>
 </h2>
 <p>
@@ -760,120 +913,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDAc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩称将进行核弹头爆炸试验</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)朝鲜如果再次进行核试验以及导弹试验，将是对联合国制裁决议的粗暴侵犯。3月2日，联合国安理会以全部15票赞成一致通过了扩大对朝制裁的决议，中国也罕见地投了赞成票。</p>
-<p>
-朝鲜中央通讯社周二报道称，金正恩观看了弹道导弹弹头再入大气层过程中耐热稳定性的模拟试验。报道并没有提及金正恩视察模拟试验的具体日期。稿件中还称，朝鲜很快还将试爆一枚核弹头，并试射多种型号的能够搭载核弹头的弹道导弹，这将进一步增强朝鲜核打击能力的可靠性。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19116870/19031778" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19031778_404,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="今年2月7日，朝鲜试射一枚弹道导弹。"></a>
-<p>今年2月7日，朝鲜试射一枚弹道导弹。</p>
-</div> <p>
-朝鲜《劳动新闻报》周二还刊登了一张火箭发动机耐热试验的照片。而在另一张照片中，金正恩则在察看一枚被朝中社称为核弹头的物体。</p>
-<p>
-今年1月初，朝鲜进行了一次核试验，其自称为氢弹试验。而在2月初，该国还进行了一次弹道导弹试验。而在3月初联合国通过扩大制裁协议后，朝鲜更是几乎每天都发表措辞激烈的声明。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E9%87%8E%E5%BF%83%E4%B8%8D%E5%87%8F-%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%8B%E4%BB%A4%E7%BB%A7%E7%BB%AD%E6%A0%B8%E8%AF%95%E9%AA%8C/a-19110934" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核野心不减 金正恩下令继续核试验</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜领导人金正恩对核武器的狂热仍然不减。金正恩下令继续进行核试验，目的是让朝鲜具备核打击能力。 (11.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%A8%81%E8%83%81%E6%89%93%E4%B8%80%E5%9C%BA%E6%AD%A3%E4%B9%89%E6%88%98%E4%BA%89/a-19098298" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜威胁打一场"正义战争"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美韩启动迄今最大联合军演，平壤视为“挑衅”，并再度威胁实施首次核打击。美国不为所动。
-(07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%97%B6%E5%88%BB%E5%87%86%E5%A4%87%E5%8F%91%E5%B0%84%E6%A0%B8%E6%AD%A6%E5%99%A8/a-19093342" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称时刻准备发射核武器</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜官方通讯社称，该国领导人金正恩要求军队做好随时使用核武器的准备，转向“先发制人”，美国和韩国皆对此番言论作出回应。中国全国人大发言人也就联合国的最新制裁表态。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E9%80%9A%E8%BF%87%E5%8A%A0%E5%BC%BA%E5%88%B6%E8%A3%81%E6%9C%9D%E9%B2%9C%E5%86%B3%E8%AE%AE/a-19088169" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会通过加强制裁朝鲜决议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联合国安理会以一致通过了加强对朝鲜制裁力度的决议。美国和韩国方面对此表示欢迎。中国也承诺“切实恪守决议”。但也有专家对制裁措施的实际效果表示怀疑。 (02.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>外界质疑朝鲜核能力</b></p>
-<p>
-韩国总统朴槿慧表示，如果朝鲜不转变态度、继续同国际社会对抗，将导致自我毁灭。</p>
-<p>
-韩国国防部则称，近期朝鲜核试验基地以及远程导弹基地并没有显著动向，但是朝鲜依然时刻准备着进行新的核试验。国防部还认为，朝鲜尚未真正取得导弹再入大气层的相关技术。</p>
-<p>
-多名美国以及韩国专家都一致认为，朝鲜还没有掌握核武器小型化技术，这意味着无法将核武器装载在弹道导弹上。而且，朝鲜也没有进行过真正的导弹再入大气层试验。</p>
-<p>
-而朝鲜宣称今年1月成功进行氢弹试爆后，不少境外专家根据测量数据指出，对于一枚氢弹而言，爆炸当量未免太小。</p>
-<p>
-中国外交部周二则透露，中国外长王毅与日本外相岸田文雄周一晚间通了电话，两国都再次强调应全面、完整落实联合国的制裁朝鲜决议，并探讨恢复通过谈判解决半岛核问题的途径。日本共同社则报道称，两国外长就紧密合作以严格履行联合国安理会通过的对朝制裁决议达成了一致。</p>
-<p>
-而在同一天晚上，王毅与韩国外长尹炳世通电话时，也就全面完整落实对朝制裁决议达成了共识。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ID47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄总统下令从叙利亚撤兵</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据国际文传电讯社报道，普京表示俄军在叙利亚的绝大部分任务已经完成。本周一（3月14日），这位俄罗斯总统出人预料的下达了这一命令。他希望，这一决定对于各方来说都是一种信号，能够提高各方对和平解决叙利亚冲突的信心。普京是在和俄罗斯外交部长拉夫罗夫（Sergej Lawrow）以及国防部长绍伊古（Sergej Schoigu）会面时作出上述表态的。</p>
-<p>
-普京认为，通过在叙利亚展开军事行动，俄罗斯在打击恐怖主义方面已经取得了突破。“俄罗斯设在拉塔基亚（Latakia）地区的军事基地和机场将继续运作。它们应该得到可靠的保护。”据称，普京已经将最新决定告知叙利亚阿萨德政府。俄罗斯如今希望在和平进程中扮演更大的角色，终止冲突。</p>
-<p>
-俄罗斯是叙利亚阿萨德政权重要的盟友之一。路透社援引俄罗斯官方的消息报道称，阿萨德本周一表示希望日内瓦的和平谈判能够带来具体结果。在与普京的通话中，阿萨德表示叙利亚有必要经历一种政治上的转变。叙利亚反对派对普京做出的表示持谨慎观望态度。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em>yingyong@dingyue.info</em>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ID5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数百名难民渡河前往马其顿</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周一（3月14日），数百名滞留在希腊伊多梅尼难民营的难民向希腊与马其顿的边境处进发。两国边境处有一段河流的河宽约为500米。据在现场的一些记者描述，这段边境线上没有隔离障碍物。法新社报道说，从伊多梅尼难民营出发的难民人数近千人。</p>
-<p>
-据报道，这些难民大多来自叙利亚、伊拉克和阿富汗。他们希望在抵达马其顿后，继续沿着巴尔干线路前往德国。过河的时候，年轻人帮助体质较弱的难民，防止他们被河水冲走。稍晚些时间，希腊警察告诉这些难民，即便过了河抵达马其顿一侧，也会被马其顿方面送回来。希腊警察试图劝说这些难民留在希腊一侧，但也没有强行阻拦那些心意已决的人。</p>
-<p>
-<b>马其顿派出军队</b></p>
-<p>
-据在现场的记者讲述，越过河界的难民在马其顿警方的安排下上了大卡车。马其顿警方一名发言人表示，他们将把这些难民送回希腊一侧。在现场的记者也受到警方的严密监视。</p>
-<p>
-希腊伊多梅尼难民营目前的情况很糟。很多难民，特别是儿童患上了呼吸道疾病。希腊官方多次呼吁这些难民离开当地的难民营，前往其它难民营。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
