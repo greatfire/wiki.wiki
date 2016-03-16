@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IE1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：风险试验，结果未知</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）每年一度的全国人大会议闭幕前，中国国家总理李克强再次作出乐观的表述。虽然他并不否认中国经济发展存在着问题，但他认为，希望大于困难。他说，中国决不会完不成既定的目标，而硬着陆不可能发生。</p>
+<p>
+之前人大代表通过了新的充满愿景的五年计划。至2020年中国的经济增长目标锁定在6.5%左右，而那时中国的经济产能以及老百姓的收入同2010年相比将翻一倍，贫困程度也大幅降低。未来数年里，中国经济必须实现全新的定位：从世界工厂，转变成更多技术创新、国内消费以及更多服务的经济体。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19120166/18376324" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376324_404,00.jpg" alt="Bilsky Philipp Kommentarbild App" title="Bilsky Philipp"></a>
+<p>Bilsky Philipp</p>
+</div> <p>
+<b>一枚巨型社会与政治炸弹</b></p>
+<p>
+毫无疑问，既定经济改革的方向是正确的，但过去数月来却屡屡显示出，实施改革计划的过程并非一帆风顺。中国进行的这场试验能否成功，目前还无人知道答案。它所面临的严峻挑战，可以从几天前东北煤矿矿工的抗议中窥见一斑。这些讨薪的工人已有数月之久没有领到薪酬。中国的煤炭领域产能严重过剩，未来仅在煤钢产业裁员人数将高达180万人。</p>
+<p>
+这将是一枚巨型社会炸弹，从根基上动摇共产党执政的合法性。数十年来，中共不断向人民许诺经济发展，今天比昨天好，明天会比今天更好。但如果经济改革失败，由此产生的社会和政治后果将难以估量。中国领导层对此心知肚明。人大期间，新闻审查的新规定也浮出水面，其中包括不准对股市进行负面报道，而媒体应当多多报道稳定经济增长的实例。</p>
+<p>
+<em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IDtC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本自民党寻求国际仲裁解决与中国的东海争端</a>
 </h2>
 <p>
@@ -168,7 +194,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDrj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德英股市合并计划有了新进展</a>
 </h2>
@@ -311,7 +337,7 @@ rechts
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDo5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赤字创新高 李克强表示“希望大于困难”</a>
 </h2>
@@ -402,7 +428,7 @@ rechts
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDo4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选大局初定？</a>
 </h2>
@@ -461,7 +487,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IDif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方反恐搜捕行动遭枪击</a>
 </h2>
@@ -883,33 +909,6 @@ rechts
 蔡英文胜选后曾表示，民进党在两岸关系上会尽最大努力保持现状。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ID5I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机之中 中国对外投资额创历史纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）最新调查结果显示，去年，中国对欧洲的投资总额创下历史纪录。贝克•麦坚时（Baker & McKenzie）国际律师事务所在最新公布的一份调查报告中指出，2015年，中国的私人投资方或国有企业在欧洲的投资总额为230亿美金（约合210亿欧元）。</p>
-<p>
-调查结果还显示，中国对欧投资额最高的国家为意大利，随后是法国、英国、荷兰以及德国。对于投资者来说最重要的行业为汽车制造业和房地产业。</p>
-<p>
-2015年，中国投资者的对欧投资额已经超过美国。贝克•麦坚时律师事务所的数据显示，中国对美国的投资额为150亿美金。但如果计算过去15年来的总投资额，美国和加拿大还是可以凭着1080亿美元的总投资规模领先于欧洲（970亿美元）。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19116540/19113405" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19113405_401,00.jpg" alt="Hamburg Fachmesse Internorga Aufbau" title="最新的传言声称海尔有可能收购的国老牌高档厨具企业WMF"></a>
-<p>最新的传言声称海尔有可能收购的国老牌高档厨具企业WMF</p>
-</div> <p>
-贝克•麦坚时律师事务所全球并购业务部主管迪弗朗科(Michael DeFranco)表示："现在是经济动荡的时代，但是我们仍然能够看到中国公司有信心的行动，继续大举进军欧洲和北美市场……中国企业是很有经验的收购者，能够利用不同的架构获得进入新市场或新行业。"</p>
-<p>
-在当前中国经济面临巨大下行压力的情况下，中国企业大举进军海外的脚步并没有减慢。贝克•麦坚时律师事务所表示，2016年的前6个星期是中国企业在欧洲和北美并购最繁忙的时期，目前大约有700亿美元的交易正在酝酿之中。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
