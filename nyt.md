@@ -116,7 +116,7 @@
 </h2>
 <p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">新华社报道出错，称习近平为“中国最后领导人”</a>
 </h2>
