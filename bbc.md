@@ -75,7 +75,7 @@
 </h2>
 <p>意大利检控官表示，在从涉嫌假球的非法赌博者那里找到的证据中发现了不少网坛球员的名字。其中还包括世界排名前20的两名球员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_alphago_lee_final_contest" target="bbc-mirror">AlphaGo再战李世石 世界棋王又被打败</a>
 </h2>
