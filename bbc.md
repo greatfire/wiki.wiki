@@ -39,7 +39,7 @@
 </h2>
 <p>在这项《白金汉宫宣言》上签字的有世界40家公司的负责人，其中包括海运和航空公司以及港口和海关管理公司。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_profile_taiwan_lin_chuan" target="bbc-mirror">台湾候任阁揆林全：“男版蔡英文”？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>据英国媒体报道说，香港的法官拒绝解冻嫌疑涉及“严重金融犯罪”的指控的中国大亨徐京华的巨额存款。这让徐京华再度受到关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_mustafa_syria" target="bbc-mirror">视频：5岁孩子穆斯塔法眼中的叙利亚战争</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>随着中国人生活水平的提高，学习西方上流社会的举止礼仪也开始流行， 特别是如何培养举止优雅的淑女。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_tennis_match_fixing_accusation" target="bbc-mirror">意大利检控官：有更多球员应因假球受到调查</a>
 </h2>
