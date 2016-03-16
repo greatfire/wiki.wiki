@@ -69,7 +69,7 @@
 </h2>
 <p>不赌、不戴贵重手表首饰，并不意味着官员不再花大钱买享受，只不过要作得更隐秘—高档内衣？反腐要持续到什么时候呢？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_uk_lse_frankfurtexchange" target="bbc-mirror">伦敦证交所和法兰克福证交所同意合并</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国总统提名战持续进行，共和党呼声最高的特朗普赢得关键的佛罗里达州，但在俄亥俄州输给卡西奇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人費解的中美洲“久安”之旅</a>
 </h2>
