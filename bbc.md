@@ -63,7 +63,7 @@
 </h2>
 <p>印尼中苏拉威西省警方向BBC证实，这两名维吾尔人2015年加入了印尼“恐怖分子”桑托索领导的圣战组织。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_breivik_norway_torture_accusation" target="bbc-mirror">挪威杀人犯称国家试图通过“折磨”杀害他</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>伦敦证券交易所和法兰克福证券交易所同意“对等合并”的条款。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160316_press" target="bbc-mirror">英媒：苹果公司在中国设立数据库备受质疑</a>
 </h2>
