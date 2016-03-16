@@ -69,7 +69,7 @@
 </h2>
 <p>中国外交部发言人陆慷表示，为帮助流域国家应对旱情，决定通过中方境内景洪水电站对下游实施应急补水。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160315_william_wildlife_protection" target="bbc-mirror">威廉王子主持签署保护动物《白金汉宫宣言》</a>
 </h2>
