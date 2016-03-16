@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_feature_japanmanga" target="bbc-mirror">特稿：日本色情漫画鼻祖回应批评</a>
+</h2>
+<p>被认为是打开日本色情漫画闸门的日本著名女性漫画家竹宫惠子BBC记者采访，讲述了她对联合国批评日本儿童色情漫画的看法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_algo_future" target="bbc-mirror">视频：人机大战以及人工智能的未来</a>
 </h2>
 <p>谷歌人工智能机器棋手（中国俗称阿法狗）在最后一场比赛中再次击败韩国围棋大师李世石。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>印尼中苏拉威西省警方向BBC证实，这两名维吾尔人2015年加入了印尼“恐怖分子”桑托索领导的圣战组织。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_breivik_norway_torture_accusation" target="bbc-mirror">挪威杀人犯称国家试图通过“折磨”杀害他</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_charity_law" target="bbc-mirror">中国“两会”：人大通过慈善法草案</a>
-</h2>
-<p>中国第十二届全国人民代表大会第四次会议表决通过了中国慈善法草案，但部分规定受社会和业内质疑。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
