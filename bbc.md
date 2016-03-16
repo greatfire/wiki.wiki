@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_china_congress_dissent" target="bbc-mirror">视频：中国政协蒋洪谈言论自由</a>
+</h2>
+<p>来自上海的中国全国政协委员蒋洪接受BBC简短专访。此前有中国媒体因刊登其批评政府打压言论自由的报道而被删稿。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_north_korea_us_student" target="bbc-mirror">朝鲜以“阴谋颠覆罪”判处美国学生瓦姆比尔劳教15年</a>
 </h2>
 <p>中国与美国媒体报道，朝鲜最高法院以阴谋颠覆国家罪判处美国大学生瓦姆比尔15年劳动教养。</p>
@@ -29,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_two_sessions_dissent" target="bbc-mirror">特写：中国“两会”中罕见的异议声音</a>
+</h2>
+<p>BBC驻北京记者沙磊（John Sudworth）通过中国年度全国人大会议中的两个事件，一探表象背后到底是怎么一回事？</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_election_primaries" target="bbc-mirror">美国大选：卡西奇赢得俄亥俄州续战特朗普</a>
 </h2>
 <p>美国总统提名战持续进行，共和党呼声最高的特朗普赢得关键的佛罗里达州，但在俄亥俄州输给卡西奇。</p>
@@ -36,6 +48,12 @@
 	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人費解的中美洲“久安”之旅</a>
+</h2>
+<p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人费解的中美洲“久安”之旅</a>
 </h2>
 <p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
 <p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_china_etiqutte_school" target="bbc-mirror">怎样成为举止优雅的现代淑女？</a>
 </h2>
 <p>随着中国人生活水平的提高，学习西方上流社会的举止礼仪也开始流行， 特别是如何培养举止优雅的淑女。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_tennis_match_fixing_accusation" target="bbc-mirror">意大利检控官：有更多球员应因假球受到调查</a>
-</h2>
-<p>意大利检控官表示，在从涉嫌假球的非法赌博者那里找到的证据中发现了不少网坛球员的名字。其中还包括世界排名前20的两名球员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_alphago_lee_final_contest" target="bbc-mirror">AlphaGo再战李世石 世界棋王又被打败</a>
-</h2>
-<p>人工智能计算机程序AlphaGo与世界棋王李世石的最后一轮对决落幕，李世石再次以4：1投子认输。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_npc_trailer" target="bbc-mirror">Facebook直播视频讨论：“两会”之后的中国走向</a>
-</h2>
-<p>BBC中文将于周四（3月17日）格林尼治标准时间14:00在BBC简体中文的Facebook上举行视频讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
