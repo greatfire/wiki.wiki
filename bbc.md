@@ -39,7 +39,7 @@
 </h2>
 <p>不赌、不戴贵重手表首饰，并不意味着官员不再花大钱买享受，只不过要作得更隐秘—高档内衣？反腐要持续到什么时候呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_uk_lse_frankfurtexchange" target="bbc-mirror">伦敦证交所和法兰克福证交所同意合并</a>
 </h2>
