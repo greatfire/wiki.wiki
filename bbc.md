@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_algo_future" target="bbc-mirror">视频：人机大战以及人工智能的未来</a>
+</h2>
+<p>谷歌人工智能机器棋手（中国俗称阿法狗）在最后一场比赛中再次击败韩国围棋大师李世石。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_two_uighurs_killed_indonesia" target="bbc-mirror">两名维吾尔人在印尼反恐行动中被打死</a>
 </h2>
 <p>印尼中苏拉威西省警方向BBC证实，这两名维吾尔人2015年加入了印尼“恐怖分子”桑托索领导的圣战组织。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国“两会”刚落下帷幕，中共中纪委宣布浙江宁波市市长卢子跃被查。有报道称他可能牵涉令计划案。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_two_sessions_dissent" target="bbc-mirror">特写：中国“两会”中罕见的异议声音</a>
 </h2>
@@ -111,29 +117,23 @@
 </h2>
 <p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人费解的中美洲“久安”之旅</a>
 </h2>
 <p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_charity_law" target="bbc-mirror">中国“两会”：人大通过慈善法草案</a>
 </h2>
 <p>中国第十二届全国人民代表大会第四次会议表决通过了中国慈善法草案，但部分规定受社会和业内质疑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_china_argentina_fishing_defense" target="bbc-mirror">中国外交部：“严重关切”阿根廷击沉中国远洋渔船</a>
 </h2>
 <p>中国外交部周三回应中国渔船在阿根廷渔场作业被海岸警备队击沉事件，表示严重关切，正与阿根廷交涉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_two_sessions_closing" target="bbc-mirror">中国两会：李克强称中国“不可能”完不成经济目标</a>
-</h2>
-<p>中国全国人大年度会议闭幕，总理李克强承认中国经济下行压力持续加大，但强调对经济前景充满信心。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
