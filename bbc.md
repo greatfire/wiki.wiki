@@ -57,7 +57,7 @@
 </h2>
 <p>现年63岁的贾兰德将取代刚刚去世的安东宁·斯卡利亚（Antonin Scalia）。上月，这名备受争议的保守派大法官突然病逝。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_feature_japanmanga" target="bbc-mirror">特稿：日本色情漫画鼻祖回应批评</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国总理李克强3月16日首次谈及美国大选。他将此次大选描述成“很热闹，吸引眼球”。不过他说，不管谁最终赢得大选，中美关系的大势不会变。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_zte_us_restriction" target="bbc-mirror">“中兴通讯拟就制裁上诉美国商务部”</a>
 </h2>

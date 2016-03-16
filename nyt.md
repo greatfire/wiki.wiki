@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160317/c17court/" target="nyt-mirror">奥巴马提名加兰徳担任最高法院大法官</a>
+</h2>
+<p>奥巴马决定了美国第113位最高法院大法官的人选，将向国会推荐上诉法院法官加兰徳。当年长时间阻止加兰徳进入上诉法院的共和党参议员这次依然反对奥巴马的提名。                Diego M. Radzinschi/The National Law Journal                2013年，法官麦瑞克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                华盛顿——美国总统奥巴马周三表示，他将提名梅里克·B·加兰德(Merrick B. Garland)为国家的第113位最高法院大法...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16sanctions/" target="nyt-mirror">美国解除古巴个人旅行禁令，取消美元交易限制</a>
 </h2>
 <p>美国宣布将解除对古巴的个人旅行禁令，并取消与古巴交易中使用美元的限制。新规定也将允许古巴公民前往美国工作。奥巴马将于下周对古巴进行历史性访问。                Daniel Berehulak for The New York Times                哈瓦那的一个搭乘巴士出游的观光团。尽管之前美国人可以通过旅行团前往古巴进行教育旅行，但贸易禁运规定的旅行禁令一直不允许个人自行前往古巴。按照周二宣布的法规修订，这条限制将被解除。                华盛顿——在奥巴马总统将于下周访问哈瓦那之际，他领导的政府于周二宣布，将允许美国公民个人前往古巴进行“民间...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160315/t15warholavedon/" target="nyt-mirror">大师相轻？来自安迪·沃霍尔的敌意</a>
 </h2>
 <p>沃霍尔和摄影大师埃夫登有很多相似之处：属于相同的纽约艺术圈，经常描绘同一群人，但二人所属领域依然差别巨大。而来自沃霍尔的日记可能表明，他不喜欢理查德·埃夫登。                    Richard Avedon. The Richard Avedon Foundation                    埃夫登1969年拍摄的沃霍尔展示刺杀留下的伤疤的照片。                                        Richard Avedon. The Richard Avedon Foundation                    理查德·...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160315/t15bookstore/" target="nyt-mirror">亚马逊为什么要开实体书店？</a>
-</h2>
-<p>亚马逊本周透露继西雅图店后，第二个实体书店即将在圣地亚哥开业。亚马逊到底为什么要开实体书店呢？日前，《纽约时报》记者前往在西雅图第一家实体店进行探访。                Photographs by Michael Hanson for The New York Times                在亚马逊西雅图实体店的书架之间浏览。所有书都是封面向外展示，而不是书脊向外。因为书店相信这样可以更方便浏览。                                    Michael Hanson for The New York Times              ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
