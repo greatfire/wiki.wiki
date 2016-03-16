@@ -81,7 +81,7 @@
 </h2>
 <p>苹果公司被指对中国政府的监听视而不见；人民币贬值风险下家庭换汇坚挺；以及李克强称无论谁当选下届美国总统无碍中美关系是今日英国媒体的中国报道焦点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人费解的中美洲“久安”之旅</a>
 </h2>
 <p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
