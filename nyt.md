@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160316/c16chappatte/" target="nyt-mirror">普京把叙利亚“烂摊子”丢给美国（漫画）</a>
+</h2>
+<p>普京下令从叙利亚撤军，并称俄方军事任务“在整体上完成了”。然而叙利亚乱局远未终结，面对阿萨德和ISIS，美国要如何收拾残局？                                                任务完成了？相关文章:纽约时报中文网 国际纵览</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160316/t16korea/" target="nyt-mirror">AlphaGo的胜利：人工智能的历史性跨越</a>
 </h2>
 <p>举世瞩目的围棋人机对决尘埃落定，AlphaGo4:1战胜韩国棋手李世石九段，完成了历史性的跨越。李世石说，“它让我质疑人类的创造性”，但也重新唤起了他对围棋的热情。                Kim Hong-Ji/Reuters                韩国首尔，李世石和他的女儿李慧琳前去和谷歌的人工智能程序AlphaGo 进行最后一盘围棋赛。                韩国首尔——在周二进行的最后一盘棋中，谷歌(Google)的一个计算机程序打败一名韩国围棋大师，结束了这场被称为世纪之战的对决。围棋是一种以复杂著称的古老棋类游戏。对于试图创造在棋类游戏上胜过人类的软件的计算机...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/tc15meier/" target="nyt-mirror">迈耶，在中国被广为抄袭的美国建筑师</a>
 </h2>
 <p>刚在台湾完成住宅项目的理查德·迈耶，上世纪八九十年代通过各种出版物，影响了中国大陆的一批年轻设计师。这些如今担纲二三线城市设计院的设计师，是否画虎不成反类犬？                Vize.com courtesy Richard Meier & Partners Architects                台湾CDC 55 Timeless信义住宅大厦                                                        理查德·迈耶                                        Vize.com co...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">一字之差，习近平成“中国最后领导人”</a>
-</h2>
-<p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性质...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
