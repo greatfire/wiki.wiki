@@ -81,7 +81,7 @@
 </h2>
 <p>人工智能计算机程序AlphaGo与世界棋王李世石的最后一轮对决落幕，李世石再次以4：1投子认输。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_npc_trailer" target="bbc-mirror">Facebook直播视频讨论：“两会”之后的中国走向</a>
 </h2>
