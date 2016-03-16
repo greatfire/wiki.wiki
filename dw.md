@@ -17,6 +17,128 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IE8s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靠创业公司拉动经济增长？</a>
+</h2>
+<p>
+
+
+<div class="col3">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserL video" data-media-id="19120588">
+<div class="mediaItem" data-media-id="19120588">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160316_001_startup_01v_sd"><input type="hidden" name="file_duration" value="167"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="靠创业公司拉动经济增长？"><input type="hidden" name="media_id" value="19120588"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160316_001_startup_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:47</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>靠创业公司拉动经济增长？</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/19120588">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IE8a%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F+http%3A%2F%2Fdw.com%2Fp%2F1IE8a%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Tumblr-sharing&name=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Weibo-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Renren-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Kaixin-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Digg-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1IE8a</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>靠创业公司拉动经济增长？</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IE7t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：经济下行与政治集权的双重压力</a>
 </h2>
 <p>
@@ -901,31 +1023,6 @@ rechts
 周一晚间，普京和美国总统奥巴马通了电话。美国政府通报说，两位总统讨论了俄罗斯武装力量从叙利亚部分撤离以及结束战斗行动的后续措施等议题。奥巴马总统在电话交谈中提醒普京总统注意，叙利亚政府军持续的攻势有可能葬送停火协议和联合国主导的政治进程。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDOj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林发生汽车爆炸，一人丧生</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这起汽车爆炸事件造成驾车人一人死亡。有关背景尚不清楚。警方未提供更多细节。没有其他人在爆炸中受伤。</p>
-<p>
-据《图片报》消息，这起爆炸并非一起恐袭，而是一桩有组织犯罪。观察者称，柏林负责老客帮案子的主要检察官参加了现场调查。但这起爆炸是否与老客帮犯罪团伙有关尚不清楚。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19117745/19117659" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19117659_404,00.jpg" alt="Deutschland Auto explodiert in Berlin"></a>
-
-</div> <p>
-刑事调查人员、拆弹人员以及一个谋杀委员会赶到爆炸现场。警方封锁了大片地区。拆弹人员对发生爆炸的车辆进行了检查，没有发现更多炸弹。</p>
-<p>
-警方发言人表示，爆炸发生时，这辆车正驶往市中心。目击者听见一声巨响。爆炸后该车在还撞向一辆停靠在路边的汽车。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
