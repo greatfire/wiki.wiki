@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统提名战持续进行，共和党呼声最高的特朗普赢得关键的佛罗里达州，但在俄亥俄州输给卡西奇。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人費解的中美洲“久安”之旅</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国外交部发言人陆慷表示，为帮助流域国家应对旱情，决定通过中方境内景洪水电站对下游实施应急补水。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160315_william_wildlife_protection" target="bbc-mirror">威廉王子主持签署保护动物《白金汉宫宣言》</a>
 </h2>
