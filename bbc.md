@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_italy_china_money_laundering" target="bbc-mirror">中国银行米兰分行涉洗钱案或寻求庭外和解</a>
+</h2>
+<p>中国银行意大利米兰分行，被控协助当地华人洗黑钱，将45亿欧元非法收益汇到中国，面临意大利当局起诉。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_nkorea_student" target="bbc-mirror">朝判美学生劳教15年 白宫要求立刻放人</a>
 </h2>
 <p>朝鲜判处美国大学生瓦姆比尔15年劳动教养，美国白宫指责判决出于政治原因，要求朝鲜给予特赦，立即释放瓦姆比尔。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>现年63岁的贾兰德将取代刚刚去世的安东宁·斯卡利亚（Antonin Scalia）。上月，这名备受争议的保守派大法官突然病逝。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_feature_japanmanga" target="bbc-mirror">特稿：日本色情漫画鼻祖回应批评</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_north_korea_us_student" target="bbc-mirror">朝鲜以“阴谋颠覆罪”判处美国学生瓦姆比尔劳教15年</a>
 </h2>
 <p>中国与美国媒体报道，朝鲜最高法院以阴谋颠覆国家罪判处美国大学生瓦姆比尔15年劳动教养。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_corruption_zhejiang" target="bbc-mirror">中国两会刚落幕  浙江宁波市长卢子跃被查</a>
-</h2>
-<p>中国“两会”刚落下帷幕，中共中纪委宣布浙江宁波市市长卢子跃被查。有报道称他可能牵涉令计划案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
