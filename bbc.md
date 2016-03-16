@@ -27,7 +27,7 @@
 </h2>
 <p>美军太平洋舰队司令斯威夫特表示，美军舰机进入南海有主权争议区域，并非军事行动，而是确保区内能实现海空自由航行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_china_baltic_exchange" target="bbc-mirror">英媒:中国招商局竞购波罗的海交易所</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国总理李克强3月16日首次谈及美国大选。他将此次大选描述成“很热闹，吸引眼球”。不过他说，不管谁最终赢得大选，中美关系的大势不会变。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_zte_us_restriction" target="bbc-mirror">“中兴通讯拟就制裁上诉美国商务部”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>今年两会又出现清真食品管理立法提案，令清真食品立法继续成为中文网络的热门话题，但因涉及宗教和民族的敏感话题，因此讨论也经常成为被审查内容。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_china_congress_dissent" target="bbc-mirror">视频：中国政协蒋洪谈言论自由</a>
 </h2>
