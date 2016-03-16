@@ -51,7 +51,7 @@
 </h2>
 <p>今年两会又出现清真食品管理立法提案，令清真食品立法继续成为中文网络的热门话题，但因涉及宗教和民族的敏感话题，因此讨论也经常成为被审查内容。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_china_congress_dissent" target="bbc-mirror">视频：中国政协蒋洪谈言论自由</a>
 </h2>
