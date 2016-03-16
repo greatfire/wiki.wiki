@@ -108,6 +108,97 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IDo5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赤字创新高 李克强表示“希望大于困难”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)最新通过的十三五规划中，将今后五年的经济增长目标定为6.5%左右。而为了实现这一雄心勃勃的目标，中国将推动改革与创新。</p>
+<p>
+在人大闭幕后的总理新闻发布会上，李克强充满信心地表示，"说中国经济完不成已经确定的主要经济目标，那是不可能的。"不过，他也承认，"一些长期积累的矛盾在凸显，所以说下行的压力确实在持续加大。"李克强表示，中国经济"是困难和希望并存，如果从底盘和大势来看，希望大于困难。"他还强调，新型城镇化是最大的内需；"我们正处在工业化、城镇化的推进过程当中，产业升级有空间。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E4%BE%9B%E7%BB%99%E4%BE%A7%E6%94%B9%E9%9D%A9%E7%A9%B6%E7%AB%9F%E6%98%AF%E5%95%A5/a-19115326" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平的“供给侧改革”究竟是啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从习近平去年年底正式提出“供给侧改革”之后，这一经济学术语便成为中国社会的“热词”。但究竟什么是“供给侧改革”？对于这一问题，却似乎有着诸多不同的回答。 (14.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A5%BC%E7%BB%A7%E4%BC%9F%E6%89%A9%E5%A4%A7%E6%94%BF%E5%BA%9C%E8%B4%9F%E5%80%BA%E7%8E%87%E7%A9%BA%E9%97%B4%E4%BB%8D%E5%AD%98/a-19098332" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">楼继伟：扩大政府负债率空间仍存</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国财长楼继伟试图浇灭外界对中国经济的担忧，他在周一（3月7日）答记者问时表示，北京当局还有空间扩大政府负债率，通过逐步提高赤字率以支持经济实现中高速增长。 (07.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%832016%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87/a-19095869" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国公布2016年经济增长目标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大会议在北京召开，总理李克强宣布，2016年中国经济增长目标为6.5%—7%。这是近20年来中国政府首次将经济增长目标设定为一个区间。 (05.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E-%E5%87%8F%E5%B0%91%E6%89%A9%E5%BC%A0%E6%80%A7%E4%BF%A1%E5%8F%B7/a-19094874" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军费预算增幅降低 减少扩张性信号？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%8A%AA%E5%8A%9B%E7%BC%A9%E5%87%8F%E8%BF%87%E5%89%A9%E4%BA%A7%E8%83%BD-%E6%AD%A3%E7%A1%AE%E5%A4%84%E7%90%86%E5%A4%B1%E4%B8%9A%E9%97%AE%E9%A2%98/a-19082746" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强：努力缩减过剩产能 正确处理失业问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国总理李克强向来访的美国财长雅各布·卢表示，北京正努力推行改革，缩减煤炭、钢铁行业的过剩产能。李克强重申不会让人民币贬值来促进出口。与此同时，中国央行今年首次降准。 (29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%82%E9%95%BF%E4%BB%A3%E6%9B%BF%E5%B8%82%E5%9C%BA-%E7%BB%8F%E6%B5%8E%E5%8F%88%E6%80%8E%E4%BC%9A%E5%A5%BD/a-19091582" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市长代替市场 经济又怎会好</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济降温已经持续两年有余。中国经济到底得了哪些“病”？治病又能有哪些“药方”？其中又有哪些是“良方”、哪些是偏方？各路专家有话要说。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+李克强认为，中国经济不会"硬着陆"。他还说："中国经济在发展过程当中，还会有小幅的、短期的波动，但是如果经济运行滑出合理区间，我们有创新宏观调控的手段，可以稳定中国经济的运行。"针对外界担心的中国公共及企业债务上升的问题，李克强则表示"我们有抵御风险的能力"。</p>
+<p>
+<b>财政赤字将创历史新高</b></p>
+<p>
+周三闭幕的全国人大，最重要的内容就是通过了十三五规划纲要。将近2900名人大代表中，有2778人投了赞成票，53票反对，25票弃权。这一份五年规划主要强调了在2010年的基础上，居民人均收入翻番，经济总量翻番，并力争让升级旧产业与研发新产业成为新的经济增长动力。与此同时，工业过剩产能将被削减，而服务业则将进一步扩大。</p>
+<p>
+在新闻发布会上，总理李克强表示，他希望在削减过剩产能时，能避免大规模的下岗潮："我们必须做到产能要去，但大量职工的饭碗不能丢，而且争取让他们拿上新饭碗。"</p>
+<p>
+此外，中国政府还承诺继续对基础设施建设领域大量投资，并加大对环境保护的投入。不过，具有讽刺意味的是，在人大闭幕当天，北京再次出现严重雾霾。北京、天津以及其他华北五省纷纷挂出了雾霾黄色预警，预计将持续到周五。</p>
+<p>
+在周三闭幕的全国人大上，还通过了本年度的政府工作报告。值得注意的是，表决中的反对票(27)以及弃权票(16)数量较之去年略有增长。中国政府为过去一年设定了6.5%~7.0%的经济增长区间，而去年的经济增长率最终为6.9%。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19119317/19095958" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095958_404,00.jpg" alt="China Nationaler Volkskongress - Premierminister Li Keqiang" title="全国人大通过了本年度预算案，财政赤字达到创纪录的3%!"></a>
+<p>全国人大通过了本年度预算案，财政赤字达到创纪录的3%!</p>
+</div> <p>
+此外，全国人大代表还通过了本年度的政府预算案，其中军费增长率为7.6%。受制于经济降温，这也是六年来的最低军费增长率。不过，这依然高于今年的总体财政支出增长率(7%)。本年度的财政预算，赤字规模也进一步扩大，占经济总量的3%，创下历年新高；而去年的财政预算案中，赤字规模仅为2.3%。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IDo4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选大局初定？</a>
 </h2>
 <p>
@@ -790,23 +881,6 @@ rechts
 选项党的主要党代表现如今也有机会出席联邦新闻发布会。该党副主席穆藤（Jörg Meuthen）说，选项党已经成为一股坚实的政治力量，已经在德国社会站稳脚跟。他说："我们的选民来自社会各界。"他还说，现在其它党派需要逐步适应，"一个新的保守的，向往自由的，代表市民利益的，开放且爱国的政治力量在德国稳固了基础"。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ICuR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"Pegida"领导人涉嫌煽动民众被起诉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"Pegida"运动领导人巴赫曼（Lutz Bachmann）涉嫌煽动民众一案将于4月19日开始审理。德累斯顿法院宣布，按照计划，5月初之前，共安排了三次庭审。巴赫曼是反伊斯兰主义、仇外的Pegida运动创始人之一，他被指在脸书上辱骂战争难民和申请庇难者为"废物"、"畜牲"、"混蛋"。</p>
-<p>
-检方指责巴赫曼的言论侵犯了难民的人权，由此扰乱了社会的和平。另外，这名43岁的男子的辱骂和恶意中伤煽动了仇恨情绪。2014年9月，巴赫曼在脸书上发表了这番评论。一旦煽动民众罪名成立，被告可能会面临最高5年的监禁。</p>
-<p>
-
-<a href="http://dw.com/zh/pegida%E8%A1%8C%E5%8A%A8%E6%97%A5-%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%8F%82%E4%B8%8E%E4%BA%BA%E6%95%B0%E4%B8%8D%E5%A6%82%E9%A2%84%E6%9C%9F/a-19030793">德累斯顿是"Pegida"运动的诞生地和大本营</a>。2014年10月该运动首次举行游行。"Pegida"是"爱国欧洲人反对西方伊斯兰化"运动的简称。2015年年初集会的参与者一度超过2万人。"Pegida"运动也蔓延到了德国的其他城市。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
