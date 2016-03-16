@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160316/c16honglau/" target="nyt-mirror">影响香港政治变革要靠选票而不是骚乱</a>
+</h2>
+<p>香港青年事务委员会主席刘鸣炜在访谈中分析了香港年轻一代频频走上街头，发起政治抗议的社会与心理原因。他认为，真正引发政治地震的是选票而不是骚乱。                Kin Cheung/Associated Press                2月9日，抗议者与警方在香港旺角爆发冲突，最终演变成半个世纪以来香港最严重的街头暴力活动。事情的起因是出售鱼丸等当地小吃的街头商贩遭到驱逐。                                    Alan Wong/The New York Times                    香港政府青年事务委员会主席刘鸣炜...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16assess/" target="nyt-mirror">希拉里与特朗普赢了选票但赢不了民心</a>
 </h2>
 <p>特朗普和希拉里在各自党内节节取胜，但美国人却并不喜欢他们。历史上的污点已被人牢记，民众心中的负面看法也难改变。他们是两个不受欢迎的胜利者。                Jim Wilson/The New York Times                                                    Jim Wilson/The New York Times                    周二，希拉里·克林顿在佛罗里达州棕榈滩县会议中心的一次活动上。盖洛普的数据显示，53%的美国人对她持负面评价。                              ...</p>
@@ -141,12 +147,6 @@
 <p>加洛瓦人在南安达曼岛上过着与世隔绝的生活。印度政府刻意防止他们与外界接触，视他们为石器时代活标本。但是，一起杀婴案把印度当局引入了他们不愿涉足的丛林。                Thierry Falise/LightRocket, via Getty Images                2002年，一名加洛瓦男子正在打磨一块捡来的金属以制成箭头。贾拉瓦族是印度最后几个原样保留下来的旧石器时代部落之一。                印度奥格拉布拉杰——如果与世隔绝的加洛瓦(Jarawa)部落成员冒险进入围在他们四周的村庄，希望抢到大米及他们珍爱的其他物品，如饼干、香蕉或者——令人...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160315/t15lasers/" target="nyt-mirror">制止观众用手机，剧场动用“激光武器”</a>
-</h2>
-<p>使用手机拍照、打电话的观众令世界各地演出场所苦恼。在中国，工作人员采用了特别的方法：站在观众席高处，当有人打开手机时，用激光笔照射他们的屏幕。                Gilles Sabrie for The New York Times                在北京的国家大剧院，工作人员利用激光笔照射正在使用手机的观众。                                    Gilles Sabrie for The New York Times                    在北京的国家大剧院，工作人员使用激光笔。                  ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
