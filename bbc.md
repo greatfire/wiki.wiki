@@ -21,7 +21,7 @@
 </h2>
 <p>中国银行意大利米兰分行，被控协助当地华人洗黑钱，将45亿欧元非法收益汇到中国，面临意大利当局起诉。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_nkorea_student" target="bbc-mirror">朝判美学生劳教15年 白宫要求立刻放人</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国招商局集团拟竞购总部设在伦敦的波罗的海交易所。招商局愿意比其他竞购方出价更高。此前，新加坡交易所透露竞购意愿。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_japan_submarine_philippines" target="bbc-mirror">日潜艇本周访菲 系自卫队15年来首次</a>
 </h2>
