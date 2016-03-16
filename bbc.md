@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_china_baltic_exchange" target="bbc-mirror">英媒:中国招商局竞购波罗的海交易所</a>
+</h2>
+<p>中国招商局集团拟竞购总部设在伦敦的波罗的海交易所。招商局愿意比其他竞购方出价更高。此前，新加坡交易所透露竞购意愿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_japan_submarine_philippines" target="bbc-mirror">日潜艇本周访菲 系自卫队15年来首次</a>
 </h2>
 <p>日本海上自卫队说，一艘日本潜艇将在本周末访问菲律宾苏比克湾，这将是15年来日本潜艇首次访问菲律宾。随后，该潜艇还将停靠越南金兰湾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_obama_nominee_merrick_garland" target="bbc-mirror">奥巴马提名贾兰德为美国最高法院大法官</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>谷歌人工智能机器棋手（中国俗称阿法狗）在最后一场比赛中再次击败韩国围棋大师李世石。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_two_uighurs_killed_indonesia" target="bbc-mirror">两名维吾尔人在印尼反恐行动中被打死</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_election_primaries" target="bbc-mirror">美国大选：卡西奇赢得俄亥俄州续战特朗普</a>
 </h2>
 <p>美国总统提名战持续进行，共和党呼声最高的特朗普赢得关键的佛罗里达州，但在俄亥俄州输给卡西奇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人費解的中美洲“久安”之旅</a>
-</h2>
-<p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
