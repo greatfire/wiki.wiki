@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_uk_lse_frankfurtexchange" target="bbc-mirror">伦敦证交所和法兰克福证交所同意合并</a>
+</h2>
+<p>伦敦证券交易所和法兰克福证券交易所同意“对等合并”的条款。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
+</h2>
+<p>今年两会又出现清真食品管理立法提案，令清真食品立法继续成为中文网络的热门话题，但因涉及宗教和民族的敏感话题，因此讨论也经常成为被审查内容。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_china_congress_dissent" target="bbc-mirror">视频：中国政协蒋洪谈言论自由</a>
 </h2>
 <p>来自上海的中国全国政协委员蒋洪接受BBC简短专访。此前有中国媒体因刊登其批评政府打压言论自由的报道而被删稿。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160316_humanbing_robot_li-shishi" target="bbc-mirror">AlphaGo战胜李世石：人类向右 机器向左</a>
+</h2>
+<p>牛津大学王宁：其实面对人工智能，人类大可不必惊慌。人工智能系统还很大程度上依赖于特征提取和训练方式，还远未达到通用系统的程度。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_brussels_manhunt" target="bbc-mirror">比利时警方搜捕巴黎恐怖攻击嫌犯遭枪击</a>
 </h2>
 <p>比利时安全部队在布鲁塞尔发动反恐行动时遭到枪击，据信至少有两名嫌疑人从现场房屋的屋顶逃跑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160315_profile_xujinghua" target="bbc-mirror">新闻人物：背景和下落神秘的富商徐京华</a>
-</h2>
-<p>据英国媒体报道说，香港的法官拒绝解冻嫌疑涉及“严重金融犯罪”的指控的中国大亨徐京华的巨额存款。这让徐京华再度受到关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_mustafa_syria" target="bbc-mirror">视频：5岁孩子穆斯塔法眼中的叙利亚战争</a>
-</h2>
-<p>5岁孩子穆斯塔法眼中的叙利亚战争</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_china_etiqutte_school" target="bbc-mirror">怎样成为举止优雅的现代淑女？</a>
-</h2>
-<p>随着中国人生活水平的提高，学习西方上流社会的举止礼仪也开始流行， 特别是如何培养举止优雅的淑女。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
