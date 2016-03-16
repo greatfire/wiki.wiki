@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16assess/" target="nyt-mirror">希拉里与特朗普赢了选票但赢不了民心</a>
+</h2>
+<p>特朗普和希拉里在各自党内节节取胜，但美国人却并不喜欢他们。历史上的污点已被人牢记，民众心中的负面看法也难改变。他们是两个不受欢迎的胜利者。                Jim Wilson/The New York Times                                                    Jim Wilson/The New York Times                    周二，希拉里·克林顿在佛罗里达州棕榈滩县会议中心的一次活动上。盖洛普的数据显示，53%的美国人对她持负面评价。                              ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160316/c16sorkin/" target="nyt-mirror">喜达屋收购案再次考验美国对华投资监管</a>
 </h2>
 <p>安邦对喜达屋酒店的出价将中国海外酒店收购潮推至新的高点。80年代末，日本曾对美国顶级地产狂热收购，引起不安。如今轮到中国上场，美国监管机构和政客将作何反应？                Ryan Collerd for The New York Times and Cliff Owen/Associated Press                费城雅乐轩酒店（左）和华盛顿的W酒店。                上世纪80年代末期，日本人开始收购像洛克斐勒中心(Rockefeller Center)这种顶级地产，这在当时引发了激烈反应。有天晚上，大卫‧莱特曼(David Letterm...</p>
@@ -141,12 +147,6 @@
 <p>使用手机拍照、打电话的观众令世界各地演出场所苦恼。在中国，工作人员采用了特别的方法：站在观众席高处，当有人打开手机时，用激光笔照射他们的屏幕。                Gilles Sabrie for The New York Times                在北京的国家大剧院，工作人员利用激光笔照射正在使用手机的观众。                                    Gilles Sabrie for The New York Times                    在北京的国家大剧院，工作人员使用激光笔。                  ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160315/c15gray/" target="nyt-mirror">多语环境下的孩子更善解人意</a>
-</h2>
-<p>人在解读话语时不仅要留意内容，还要分析语境。研究发现，从小接触多种语言的孩子，由于同理心得到了例行练习，社交能力往往更强。                Gérard DuBois                                双语能力能带来一些显而易见的优势。多学一门语言，让你有机会开展新的对话，得到新的感受。然而心理学研究者近年来证明，双语还能带来一些不那么明显的优势。比如，双语儿童能享受到某些认知上的益处，包括更好的执行机能——这对问题解决和其他脑力要求高的活动是至关重要的。现在又有两项新研究证明，接触多语不只能增进儿童的认知技能，还能改善他们的社交能力。其中一项研究来自...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
