@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_world_happiness_ranking" target="bbc-mirror">世界幸福国家排名 丹麦第1中国第83</a>
+</h2>
+<p>根据最新调查报告，丹麦是世界上最幸福的国家，而布隆迪是世界上最不幸福的国家。中国排名第83位。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_italy_china_money_laundering" target="bbc-mirror">中国银行米兰分行涉洗钱案或寻求庭外和解</a>
 </h2>
 <p>中国银行意大利米兰分行，被控协助当地华人洗黑钱，将45亿欧元非法收益汇到中国，面临意大利当局起诉。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>极右翼的布雷维克对法庭说，五年前若将他枪杀也要比现在像动物一样对待他来得更加人道。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_nkorea_artificial_earthquake" target="bbc-mirror">朝鲜平壤附近发生里氏2.2级“人工地震”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160316_humanbing_robot_li-shishi" target="bbc-mirror">AlphaGo战胜李世石：人类向右 机器向左</a>
 </h2>
 <p>牛津大学王宁：其实面对人工智能，人类大可不必惊慌。人工智能系统还很大程度上依赖于特征提取和训练方式，还远未达到通用系统的程度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_north_korea_us_student" target="bbc-mirror">朝鲜以“阴谋颠覆罪”判处美国学生瓦姆比尔劳教15年</a>
-</h2>
-<p>中国与美国媒体报道，朝鲜最高法院以阴谋颠覆国家罪判处美国大学生瓦姆比尔15年劳动教养。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
