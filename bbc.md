@@ -45,7 +45,7 @@
 </h2>
 <p>无党、外省籍，64岁的林全，成为台湾新总统蔡英文的阁揆。外界对此不意外，因为两人有些许共通点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_brussels_manhunt" target="bbc-mirror">比利时警方搜捕巴黎恐怖攻击嫌犯遭枪击</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>随着中国人生活水平的提高，学习西方上流社会的举止礼仪也开始流行， 特别是如何培养举止优雅的淑女。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_tennis_match_fixing_accusation" target="bbc-mirror">意大利检控官：有更多球员应因假球受到调查</a>
 </h2>
