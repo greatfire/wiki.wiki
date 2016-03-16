@@ -39,7 +39,7 @@
 </h2>
 <p>数家美国网络安全公司分别表示，一些中国黑客最近使用敲诈软件，劫持一些公司的计算机系统，索要赎金。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_china_vietnam_river" target="bbc-mirror">应越南请求 中国拉闸放水缓解湄公河旱情</a>
 </h2>
