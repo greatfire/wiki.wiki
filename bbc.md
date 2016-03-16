@@ -21,7 +21,7 @@
 </h2>
 <p>中国第十二届全国人民代表大会第四次会议表决通过了中国慈善法草案，但部分规定受社会和业内质疑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_china_argentina_fishing_defense" target="bbc-mirror">中国外交部：“严重关切”阿根廷击沉中国远洋渔船</a>
 </h2>
