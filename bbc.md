@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_nkorea_artificial_earthquake" target="bbc-mirror">朝鲜平壤附近发生里氏2.2级“人工地震”</a>
+</h2>
+<p>韩国媒体报道称，朝鲜平壤东南方向34公里处当地时间周三（3月16日）中午发生里氏2.2级“人工地震”。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_likeqiang_us_election_comments" target="bbc-mirror">李克强：美国大选“很热闹” 中美关系不会变</a>
 </h2>
 <p>中国总理李克强3月16日首次谈及美国大选。他将此次大选描述成“很热闹，吸引眼球”。不过他说，不管谁最终赢得大选，中美关系的大势不会变。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_ransomware" target="bbc-mirror">中国黑客被指涉网络勒索 北京称无稽之谈</a>
 </h2>
 <p>数家美国网络安全公司分别表示，一些中国黑客最近使用敲诈软件，劫持一些公司的计算机系统，索要赎金。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_china_vietnam_river" target="bbc-mirror">应越南请求 中国拉闸放水缓解湄公河旱情</a>
-</h2>
-<p>中国外交部发言人陆慷表示，为帮助流域国家应对旱情，决定通过中方境内景洪水电站对下游实施应急补水。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
