@@ -21,7 +21,7 @@
 </h2>
 <p>中国招商局集团拟竞购总部设在伦敦的波罗的海交易所。招商局愿意比其他竞购方出价更高。此前，新加坡交易所透露竞购意愿。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_japan_submarine_philippines" target="bbc-mirror">日潜艇本周访菲 系自卫队15年来首次</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>苹果公司被指对中国政府的监听视而不见；人民币贬值风险下家庭换汇坚挺；以及李克强称无论谁当选下届美国总统无碍中美关系是今日英国媒体的中国报道焦点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
 </h2>
