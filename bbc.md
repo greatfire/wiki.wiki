@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_two_sessions_closing" target="bbc-mirror">中国两会：全国人大会议在北京闭幕</a>
+</h2>
+<p>中国全国人大年度会议于周三（3月16日）闭幕，慈善法表决高票通过。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_argentina_china_boat" target="bbc-mirror">中国渔船非法作业 遭阿根廷海警击沉</a>
 </h2>
 <p>阿根廷海岸警备队周二（15日）表示一艘中国籍拖网渔船14日在其海域非法作业，警备队在阻挡时遭反击，随后击沉这艘渔船。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160315_china_us_ransomware" target="bbc-mirror">中国黑客被指涉网络勒索 北京称无稽之谈</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>比利时安全部队在布鲁塞尔发动反恐行动时遭到枪击，据信至少有两名嫌疑人从现场房屋的屋顶逃跑。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160315_profile_xujinghua" target="bbc-mirror">新闻人物：背景和下落神秘的富商徐京华</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>5岁孩子穆斯塔法眼中的叙利亚战争</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160315_vid_china_etiqutte_school" target="bbc-mirror">怎样成为举止优雅的现代淑女？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_bangladesh_bank_boss_resign" target="bbc-mirror">外汇储备账户被盗巨款 孟加拉央行行长辞职</a>
 </h2>
 <p>在孟加拉国央行的外汇储备银行账户遭到黑客攻击，被窃一亿美元之后，该国央行行长拉赫曼辞职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160315_fooc_russian_plaques" target="bbc-mirror">记者来鸿：莫忘斯大林“大清洗”受害者</a>
-</h2>
-<p>把斯大林看作英明领袖、战争英雄而不是暴君的俄国人越来越多。莫斯科活动人士立志挑战这股新思潮，提醒国人不忘历史真相。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
