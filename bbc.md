@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_election_primaries" target="bbc-mirror">美国大选：卡西奇赢得俄亥俄州续战特朗普</a>
+</h2>
+<p>美国总统提名战持续进行，共和党呼声最高的特朗普赢得关键的佛罗里达州，但在俄亥俄州输给卡西奇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_ana_taiwan_ma_latin_america" target="bbc-mirror">观察：台湾总统马英九令人費解的中美洲“久安”之旅</a>
 </h2>
 <p>台湾总统马英九最后一次外访“久安之旅”完成首站危地马拉，其造访中美洲议会等行程安排不乏争议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160315_norway_breivik_court" target="bbc-mirror">挪威杀人犯反告政府剥夺人权上庭行纳粹礼</a>
 </h2>
 <p>数年前在挪威发动连环袭击的极右翼枪手布雷维克控告政府对他单独拘禁是剥夺人权，在法庭上，布雷维克行了纳粹礼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160315_press_anbang_pa_south_china_sea_malaysia" target="bbc-mirror">英媒：安邦全球酒店收购战·徐京华资产被冻</a>
-</h2>
-<p>英国媒体关注了中国安邦领衔的财团挥金约130亿美元挑战万豪国际（Marriott International）竞购喜达屋酒店及度假村集团的消息。同时，媒体也报道了神秘商人徐京华资产被冻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
