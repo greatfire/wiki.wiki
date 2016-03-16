@@ -69,7 +69,7 @@
 </h2>
 <p>中国总理李克强3月16日首次谈及美国大选。他将此次大选描述成“很热闹，吸引眼球”。不过他说，不管谁最终赢得大选，中美关系的大势不会变。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_zte_us_restriction" target="bbc-mirror">“中兴通讯拟就制裁上诉美国商务部”</a>
 </h2>
