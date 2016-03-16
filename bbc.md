@@ -33,7 +33,7 @@
 </h2>
 <p>现年63岁的贾兰德将取代刚刚去世的安东宁·斯卡利亚（Antonin Scalia）。上月，这名备受争议的保守派大法官突然病逝。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_feature_japanmanga" target="bbc-mirror">特稿：日本色情漫画鼻祖回应批评</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>今年两会又出现清真食品管理立法提案，令清真食品立法继续成为中文网络的热门话题，但因涉及宗教和民族的敏感话题，因此讨论也经常成为被审查内容。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_china_congress_dissent" target="bbc-mirror">视频：中国政协蒋洪谈言论自由</a>
 </h2>
