@@ -57,7 +57,7 @@
 </h2>
 <p>路透社引述消息人士称，中兴认为美方制裁比预期严重得多，因此希望上诉。但中兴一位发言人星期三（3月16日）对BBC中文网称“不是很清楚”公司是否要启动上诉程序。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160316_fooc_chinese_officials_corruption" target="bbc-mirror">记者来鸿：习近平反腐 官员奢华转入地下</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国与美国媒体报道，朝鲜最高法院以阴谋颠覆国家罪判处美国大学生瓦姆比尔15年劳动教养。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_china_corruption_zhejiang" target="bbc-mirror">中国两会刚落幕  浙江宁波市长卢子跃被查</a>
 </h2>
