@@ -51,7 +51,7 @@
 </h2>
 <p>韩国媒体报道称，朝鲜平壤东南方向34公里处当地时间周三（3月16日）中午发生里氏2.2级“人工地震”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_likeqiang_us_election_comments" target="bbc-mirror">李克强：美国大选“很热闹” 中美关系不会变</a>
 </h2>
