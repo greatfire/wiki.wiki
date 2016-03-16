@@ -134,13 +134,13 @@
 </h2>
 <p>在牛车水大厦，不仅可以吃到东南亚各国美食，还有新加坡的第一个精酿啤酒专卖摊和第一个卖生啤的酒摊。有些啤酒，恐怕一辈子也难得喝到一次，甚至到原产地也未必能找到。                    Lauryn Ishak for The New York Times                    “好酒坊”里待售的瓶装啤酒。                                        Lauryn Ishak for The New York Times                    新加坡唐人街街区的“好酒坊”街景。                    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160315/t15warholavedon/" target="nyt-mirror">大师相轻？来自安迪·沃霍尔的敌意</a>
 </h2>
 <p>沃霍尔和摄影大师埃夫登有很多相似之处：属于相同的纽约艺术圈，经常描绘同一群人，但二人所属领域依然差别巨大。而来自沃霍尔的日记可能表明，他不喜欢理查德·埃夫登。                    Richard Avedon. The Richard Avedon Foundation                    埃夫登1969年拍摄的沃霍尔展示刺杀留下的伤疤的照片。                                        Richard Avedon. The Richard Avedon Foundation                    理查德·...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160315/t15bookstore/" target="nyt-mirror">亚马逊为什么要开实体书店？</a>
 </h2>
