@@ -99,13 +99,13 @@
 </h2>
 <p>新加坡国立大学舛友雄大：若横井裕确实上任，他将试图借助于这些安排进一步改善亚洲两大经济强国之间的双边关系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_jp_reporter_missing_syria" target="bbc-mirror">在叙利亚失踪日本记者安田纯平视频求助</a>
 </h2>
 <p>日本政府表示，其相信通过社交媒体脸书视频求助的日本人为在叙利亚失踪记者安田纯平。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_china_labour_pay_rights" target="bbc-mirror">新闻观察：阆中民工讨薪 谁该站在审判台上</a>
 </h2>
