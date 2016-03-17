@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IEee?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">窃听电话曝光 巴西总统压力倍增</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在巴西，数千人自发聚集在总统府门前或者走上圣保罗街头，抗议罗塞夫任命前总统卢拉出任办公厅主任的决定。在窃听电话曝光前，抗议者就猜测罗塞夫总统作出这项任命是为了保护卢拉在已经开始的腐败调查中不受刑事追究，并且转移人们对现总统弹劾案的注意。</p>
+<p>
+<b>电话曝光</b></p>
+<p>
+一段被窃听到的罗塞夫与卢拉的通话内容证实了人们的怀疑。罗塞夫在电话中向卢拉表示，已任命他担任总统办公厅主任，"如有需要"可拥有特殊的全权。这段录音是由本周一接手卢拉腐败案调查的联邦法官莫罗（Sergio Moro）曝光的。检察院指控卢拉卷入巴西国营石油公司（Petrobras)的
+<a href="http://dw.com/zh/%E5%B7%B4%E8%A5%BF%E5%89%8D%E6%80%BB%E7%BB%9F%E6%B6%89%E5%AB%8C%E8%85%90%E8%B4%A5-%E6%8E%A5%E5%8F%97%E8%AD%A6%E6%96%B9%E9%97%AE%E8%AE%AF/a-19095653">腐败案</a>。而作为总统办公厅主任，只有最高法院有权针对卢拉进行审理。</p>
+<p>
+巴西总统府在一项声明中表示，将因其"毫无顾忌地触犯法律和宪法"对莫罗法官采取措施。</p>
+<p>
+<b>罗塞夫受到更大压力</b></p>
+<p>
+罗塞夫也卷入了巴西石油公司的腐败丑闻。她被指阻挠对卢拉创建的政党进行调查。对此，罗塞夫予以驳斥。腐败调查涉及在项目分配中收受大量贿金以及在2014年总统选战的资金筹集中有违法行为。</p>
+<p>
+罗塞夫数月来受到很大压力，在议会中几乎无法推行必要的改革。民众对她的支持率也越来越低。上周末，超过300万人走上街头，要求罗塞夫辞职。罗塞夫的任期本应到2018年底。</p>
+<p>
+而前总统卢拉仍然受到贫穷阶层的欢迎。现年70岁的卢拉2003年至2011年担任总统期间，启动了大量社会福利项目，明显减少了贫穷。总统罗塞夫在宣布任命卢拉出任总统办公厅主任时说："卢拉的加入将使我的政府更强大，而有些人并不希望这个政府变得强大。"她还说，卢拉是经验丰富的领导人，将会帮助开启经济复苏。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IEZX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟：向土耳其遣返难民合法</a>
 </h2>
 <p>
@@ -934,25 +961,6 @@ rechts
 著名旅美中国民运和维权人士魏京生、杨建利、封从德等也发表声明或者讲话，表达对特朗普言论的愤怒。魏京生在声明中称，特朗普对中国89民运和六四屠杀的态度是大多数中国人民所不能接受的，也是世界各国有良心的人们所不能接受的，"它是对反抗中国共产党暴政的人们的侮辱" 。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDrj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德英股市合并计划有了新进展</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国股票交易所同伦敦股票交易所的合并计划又有了具体的进展。德国股票交易所宣称，双方已就平等合并达成了一项协议。</p>
-<p>
-接下来将由股东和监事会做出进一步的决定。德国股票所表示，双方坚信合并将使双方实力都得到增强，并有机会成为欧洲面向全球市场的最重要服务商。</p>
-<p>
-德英双方股票交易所均认为，合并将每年节约成本四亿五千万欧元，因为双方可共享技术，避免双重劳动。合并后产生的欧洲超级股票交易所将以伦敦为法人注册地点，并分别在伦敦和法兰克福设立总部。</p>
-<p>
-<b>节约开支的潜力很大</b></p>
-<p>
-德国股票交易所总裁卡尔斯通·肯克特（Carsten Kengeter) 将执掌合并的交易所。目前的计划是，通过股权交换使德国股票交易所在合并后持有54.4%的多数股份。路透社上周曾报道说，德国股票交易所此次同伦敦交易所合并产生的节约效益要远远超过2011年同纽约股市合并的计划。当时，双方曾计划通过合并能够节省三亿欧元的成本。二月中旬，德国股票交易所和伦敦股票交易所宣布，将合二为一成为欧洲最大的股票交易所。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
