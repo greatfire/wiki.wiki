@@ -21,7 +21,7 @@
 </h2>
 <p>据英国经济学人智库（The EIU）报告说，美国共和党总统参选人特朗普（Donald Trump）赢得美国总统大选被视为全球面临的十大风险之一。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_usa_obama_n-korea_sanction" target="bbc-mirror">美国总统奥巴马下令对朝鲜实施新一轮制裁</a>
 </h2>
