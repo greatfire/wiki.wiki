@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEkP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：五年计划与不自由的创新环境</a>
 </h2>
@@ -320,7 +320,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国针对朝鲜最严厉制裁出炉</a>
 </h2>

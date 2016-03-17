@@ -45,7 +45,7 @@
 </h2>
 <p>BBC中文网在两会期间来到这座著名的工业重镇-唐山，京籍工人李先生与我们面对面，讲述了他每周往返的路途奔波，和他对大背景下失业危机的感受与打算。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160317_twletter_new_government_tsai" target="bbc-mirror">台湾来鸿：逐渐成形的蔡英文政府</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>据英国经济学人智库（The EIU）报告说，美国共和党总统参选人特朗普（Donald Trump）赢得美国总统大选被视为全球面临的十大风险之一。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_usa_obama_n-korea_sanction" target="bbc-mirror">美国总统奥巴马下令对朝鲜实施新一轮制裁</a>
 </h2>
