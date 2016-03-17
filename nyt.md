@@ -122,7 +122,7 @@
 </h2>
 <p>在特朗普的庄园，管家塞内卡尔为主人服务了近30年。他了解特朗普的各种怪癖，知道他吃几分熟的牛排，也知道何时该毕恭毕敬，何时可以不屑地翻翻白眼。                Eric Thayer for The New York Times                佛罗里达州棕榈滩马阿拉歌庄园内的一幅唐纳德·J·特朗普的肖像。这座别墅由玛乔丽·梅里维瑟·波斯特修建，并于1985年出售给特朗普。                                    Eric Thayer for The New York Times                    本月，长期为唐纳...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160316/t16anthologies/" target="nyt-mirror">为什么影坛大咖愿意演美剧？</a>
 </h2>

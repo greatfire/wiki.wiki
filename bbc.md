@@ -39,7 +39,7 @@
 </h2>
 <p>军人执政半个多世纪，能轻易放权、放弃赚大钱的机会？记者搭车前往曼德勒，发现旅途险象环生、旅友对前景仍然心神不定。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_eiu_report_trump_presidency_global_risks" target="bbc-mirror">报告：特朗普当选美总统列“全球十大风险”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>正在接受洗钱案调查的巴西前总统卢拉已经同意担任现任领导人罗塞夫的新幕僚长，多个城市有民众聚集抗议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_world_happiness_ranking" target="bbc-mirror">世界幸福国家排名 丹麦第1中国第83</a>
 </h2>
