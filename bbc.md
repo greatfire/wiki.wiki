@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_japan_ambassador_china_relations" target="bbc-mirror">分析：“知华派”驻华大使会如何改变中日关系？</a>
+</h2>
+<p>新加坡国立大学舛友雄大：若横井裕确实上任，他将试图借助于这些安排进一步改善亚洲两大经济强国之间的双边关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_jp_reporter_missing_syria" target="bbc-mirror">在叙利亚失踪日本记者安田纯平视频求助</a>
+</h2>
+<p>日本政府表示，其相信通过社交媒体脸书视频求助的日本人为在叙利亚失踪记者安田纯平。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160317_fooc_burma_military_aung-san-suu-kyi" target="bbc-mirror">记者来鸿：缅甸—惊魂路遇惊魂人</a>
 </h2>
 <p>军人执政半个多世纪，能轻易放权、放弃赚大钱的机会？记者搭车前往曼德勒，发现旅途险象环生、旅友对前景仍然心神不定。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_likeqiang_us_election_comments" target="bbc-mirror">李克强：美国大选“很热闹” 中美关系不会变</a>
 </h2>
 <p>中国总理李克强3月16日首次谈及美国大选。他将此次大选描述成“很热闹，吸引眼球”。不过他说，不管谁最终赢得大选，中美关系的大势不会变。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_zte_us_restriction" target="bbc-mirror">“中兴通讯拟就制裁上诉美国商务部”</a>
-</h2>
-<p>路透社引述消息人士称，中兴认为美方制裁比预期严重得多，因此希望上诉。但中兴一位发言人星期三（3月16日）对BBC中文网称“不是很清楚”公司是否要启动上诉程序。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160316_fooc_chinese_officials_corruption" target="bbc-mirror">记者来鸿：习近平反腐 官员奢华转入地下</a>
-</h2>
-<p>不赌、不戴贵重手表首饰，并不意味着官员不再花大钱买享受，只不过要作得更隐秘—高档内衣？反腐要持续到什么时候呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
