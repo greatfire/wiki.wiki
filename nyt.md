@@ -38,7 +38,13 @@
 </h2>
 <p>奥巴马决定了美国第113位最高法院大法官的人选，将向国会推荐上诉法院法官加兰徳。当年长时间阻止加兰徳进入上诉法院的共和党参议员这次依然反对奥巴马的提名。                Diego M. Radzinschi/The National Law Journal                2013年，法官麦瑞克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                华盛顿——美国总统奥巴马周三表示，他将提名梅里克·B·加兰德(Merrick B. Garland)为国家的第113位最高法院大法...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinanpc/" target="nyt-mirror">人大报告法案“高票通过”背后</a>
+</h2>
+<p>包括“十三五”规划在内，多项政府报告、法案在人大均获得高票通过。有分析称，五年计划受到强力支持，显示出代表对经济的信心。但也有代表表示今年会议缺乏言论自由。                Damir Sagolj/Reuters                北京，代表们抵达人民大会堂，参加全国人民代表大会最后一次会议。                                    Didi Kirsten Tatlow/The New York Times                    来自黑龙江省的全国人大代表刘蕾                    周三早上8点刚过不久...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinanpc/" target="nyt-mirror">人大报告法案“高票通过“背后</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160315/c15russia/" target="nyt-mirror">普京命令俄罗斯军队从叙利亚撤军</a>
 </h2>
 <p>普京称俄罗斯在叙利亚的军事任务在整体上已完成，但撤军并不意味着关闭俄军在叙利亚的空军基地，他也没有给出具体的撤军完成日期。联合国正尝试重启叙利亚和谈。                Vladimir Isachenkov/Associated Press                去年10月，叙利亚哈迈尼姆空军基地(Hemeimeem)，俄罗斯飞行员爬进战斗机。                莫斯科——俄罗斯总统弗拉基米尔·普京(Vladimir Putin)本周一下令，从饱经战火的叙利亚撤出俄罗斯的“主力”军队。这一举动出人意料，而普京给出的理由是，莫斯科在叙利亚的军事任务已经“在整体上...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">新华社报道出错，称习近平为“中国最后领导人”</a>
-</h2>
-<p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快被改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
