@@ -39,7 +39,7 @@
 </h2>
 <p>正在接受洗钱案调查的巴西前总统卢拉已经同意担任现任领导人罗塞夫的新幕僚长，多个城市有民众聚集抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_world_happiness_ranking" target="bbc-mirror">世界幸福国家排名 丹麦第1中国第83</a>
 </h2>
