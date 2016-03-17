@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinaproposals/" target="nyt-mirror">今年的两会提案，中国百姓支持啥？</a>
+</h2>
+<p>在非官方的网络投票中，网民选出了最支持的提案议案，包括禁食猫狗肉、高考全国统考等。受欢迎的多为“安全”的社会问题，不涉政治。慎重对待电视认罪的议案仅获千余票。                European Pressphoto Agency                中国南方城市玉林每年举办狗肉节，图为当地集市上的一个摊贩等待顾客购买狗肉。禁止猫狗肉制品进入餐饮市场的议案在一个网上投票中获得了最高票数。                禁止猫狗肉制品进入餐饮市场。提高教龄津贴。全国高考实现统考。这是在中国立法机构全国人民代表大会以及咨询机构中国人民政治协商会议刚刚结束的年度会议上，代表们呈...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160317/c17court/" target="nyt-mirror">奥巴马提名加兰徳担任最高法院大法官</a>
 </h2>
 <p>奥巴马决定了美国第113位最高法院大法官的人选，将向国会推荐上诉法院法官加兰徳。当年长时间阻止加兰徳进入上诉法院的共和党参议员这次依然反对奥巴马的提名。                Diego M. Radzinschi/The National Law Journal                2013年，法官麦瑞克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                华盛顿——美国总统奥巴马周三表示，他将提名梅里克·B·加兰德(Merrick B. Garland)为国家的第113位最高法院大法...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160315/t15headsup-singapore/" target="nyt-mirror">隐匿在新加坡“死人街”的啤酒秘境</a>
 </h2>
 <p>在牛车水大厦，不仅可以吃到东南亚各国美食，还有新加坡的第一个精酿啤酒专卖摊和第一个卖生啤的酒摊。有些啤酒，恐怕一辈子也难得喝到一次，甚至到原产地也未必能找到。                    Lauryn Ishak for The New York Times                    “好酒坊”里待售的瓶装啤酒。                                        Lauryn Ishak for The New York Times                    新加坡唐人街街区的“好酒坊”街景。                    ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160315/t15warholavedon/" target="nyt-mirror">大师相轻？来自安迪·沃霍尔的敌意</a>
-</h2>
-<p>沃霍尔和摄影大师埃夫登有很多相似之处：属于相同的纽约艺术圈，经常描绘同一群人，但二人所属领域依然差别巨大。而来自沃霍尔的日记可能表明，他不喜欢理查德·埃夫登。                    Richard Avedon. The Richard Avedon Foundation                    埃夫登1969年拍摄的沃霍尔展示刺杀留下的伤疤的照片。                                        Richard Avedon. The Richard Avedon Foundation                    理查德·...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
