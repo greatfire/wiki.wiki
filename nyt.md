@@ -38,7 +38,7 @@
 </h2>
 <p>奥巴马决定了美国第113位最高法院大法官的人选，将向国会推荐上诉法院法官加兰徳。当年长时间阻止加兰徳进入上诉法院的共和党参议员这次依然反对奥巴马的提名。                Diego M. Radzinschi/The National Law Journal                2013年，法官麦瑞克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                华盛顿——美国总统奥巴马周三表示，他将提名梅里克·B·加兰德(Merrick B. Garland)为国家的第113位最高法院大法...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinanpc/" target="nyt-mirror">人大报告法案“高票通过“背后</a>
 </h2>
