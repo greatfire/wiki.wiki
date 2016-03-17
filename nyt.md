@@ -34,6 +34,24 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160317/t17polifilm/" target="nyt-mirror">政治入侵好莱坞：政治电影扎堆大选年</a>
+</h2>
+<p>正值美国大选年，就连好莱坞也处处投射着政治文化。已公布的放映计划显示，直到总统大选尘埃落定前，未来你所看到的电影不少都带有党派斗争色彩，有的明显，有的隐晦。                Claudette Barius                《独立日2：卷土重来》中的一幕，影片中有个女总统。                                    Universal                    《人类清洗计划：选举之年》展现美国新的创始人们如何批准非法行为，来让这个国家保持伟大。                                        T...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17anderson/" target="nyt-mirror">拉起衣领，花花公子女郎成为艺术灵感谬斯</a>
+</h2>
+<p>不久前，现年48岁的性感女星帕梅拉·安德森为《花花公子》最后一期拍摄了全裸封面。但长久以来，她一直逐步走向人生“第二章”：剪短银发，藏起乳沟，成为了艺术谬斯。                Emily Berl for The New York Times                帕梅拉·安德森在摄影师卢克·吉尔福德位于好莱坞山的家中摆姿势拍照。                                    Emily Berl for The New York Times                    今年2月，安德森和儿子布兰登·李（左）、迪伦·李（右）在洛杉矶的圣罗...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160317/t17indiana/" target="nyt-mirror">冒险还未结束，“印第安纳·琼斯”卷土重来</a>
+</h2>
+<p>他还活着。周二，迪士尼宣布将重启“印第安纳·琼斯”系列电影，并在2019年推出该系列第5部影片。曾在全球狂卷20亿美元的“影史上最伟大的英雄之一”将回归影院。                David James/Paramount Pictures                哈里森·福特（右）在2008年的《夺宝奇兵4》中饰演印第安纳·琼斯，影片由史蒂芬·斯皮尔伯格导演。                “印第”还活着。沃尔特·迪士尼公司周二宣布，它将重启“印第安纳·琼斯”(Indiana Jones)系列电影，由史蒂芬·斯皮尔伯格(Steven Spielberg)再度担任导演，哈里森·...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160317/t17florence/" target="nyt-mirror">游客乱写“到此一游”，意大利发明电子涂鸦墙</a>
 </h2>
 <p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160316/c16honglau/" target="nyt-mirror">影响香港政治变革要靠选票而不是骚乱</a>
 </h2>
 <p>香港青年事务委员会主席刘鸣炜在访谈中分析了香港年轻一代频频走上街头，发起政治抗议的社会与心理原因。他认为，真正引发政治地震的是选票而不是骚乱。                Kin Cheung/Associated Press                2月9日，抗议者与警方在香港旺角爆发冲突，最终演变成半个世纪以来香港最严重的街头暴力活动。事情的起因是出售鱼丸等当地小吃的街头商贩遭到驱逐。                                    Alan Wong/The New York Times                    香港政府青年事务委员会主席刘鸣炜...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16assess/" target="nyt-mirror">希拉里与特朗普赢了选票但赢不了民心</a>
-</h2>
-<p>特朗普和希拉里在各自党内节节取胜，但美国人却并不喜欢他们。历史上的污点已被人牢记，民众心中的负面看法也难改变。他们是两个不受欢迎的胜利者。                Jim Wilson/The New York Times                                                    Jim Wilson/The New York Times                    周二，希拉里·克林顿在佛罗里达州棕榈滩县会议中心的一次活动上。盖洛普的数据显示，53%的美国人对她持负面评价。                              ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160316/c16sorkin/" target="nyt-mirror">喜达屋收购案再次考验美国对华投资监管</a>
-</h2>
-<p>安邦对喜达屋酒店的出价将中国海外酒店收购潮推至新的高点。80年代末，日本曾对美国顶级地产狂热收购，引起不安。如今轮到中国上场，美国监管机构和政客将作何反应？                Ryan Collerd for The New York Times and Cliff Owen/Associated Press                费城雅乐轩酒店（左）和华盛顿的W酒店。                上世纪80年代末期，日本人开始收购像洛克斐勒中心(Rockefeller Center)这种顶级地产，这在当时引发了激烈反应。有天晚上，大卫‧莱特曼(David Letterm...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160316/c16db-starwood/" target="nyt-mirror">安邦开价128亿美元欲收购海外酒店集团</a>
-</h2>
-<p>中国安邦保险提出以现金128亿美元收购酒店集团喜达屋。喜达屋正与万豪国际商谈并购事宜。随着中国经济放缓，投资者通过海外交易将资金转移，以避免人民币贬值。                Andrea Bruce for The New York Times                2013年，叙利亚大马士革喜来登酒店的儿童游泳课。喜来登是喜达屋酒店及度假村国际集团旗下的品牌。                大约两年前，安邦保险集团宣布将斥资19.5亿美元，收购传奇性的华尔道夫-阿斯托里亚酒店(Waldorf Astoria)，那时，这家保险公司在中国境外还鲜为人知。现在，这家中国保险集团希...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
