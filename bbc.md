@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160317_vid_china_tangshan_economy" target="bbc-mirror">“去产能”中的唐山钢铁工人李先生</a>
+</h2>
+<p>BBC中文网在两会期间来到这座著名的工业重镇-唐山，京籍工人李先生与我们面对面，讲述了他每周往返的路途奔波，和他对大背景下失业危机的感受与打算。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160317_twletter_new_government_tsai" target="bbc-mirror">台湾来鸿：逐渐成形的蔡英文政府</a>
+</h2>
+<p>台湾即将在五月正式上任的蔡英文政府，随着本周正式宣布将由林全出任行政院长，正在逐渐成形之中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_history_tw_japan_trace" target="bbc-mirror">台湾讲古：从老屋寻找日本过去留下的痕迹</a>
 </h2>
 <p>日本从1895年到1945年统治台湾五十年，在台湾的日常生活中留下了许多的痕迹，成为台湾在文化和日常生活中的一部份。</p>
@@ -41,6 +53,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_china_labour_pay_rights" target="bbc-mirror">新闻观察：阆中民工讨薪 谁该站在审判台上</a>
+</h2>
+<p>“按劳取酬天经地义，原本堂堂正正的事，却横空飞出一个“讨”字，非得让人低三下四没有尊严”--《中国共产党新闻网》。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160317_fooc_burma_military_aung-san-suu-kyi" target="bbc-mirror">记者来鸿：缅甸—惊魂路遇惊魂人</a>
 </h2>
 <p>军人执政半个多世纪，能轻易放权、放弃赚大钱的机会？记者搭车前往曼德勒，发现旅途险象环生、旅友对前景仍然心神不定。</p>
@@ -57,7 +75,7 @@
 </h2>
 <p>美国总统奥巴马颁布行政命令，针对朝鲜近期进行的核试验和卫星发射举动，对其进行新一轮制裁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_military_concerns_forces_readiness" target="bbc-mirror">美军将领国会听证：美军部队备战状况“令人关注”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_feature_japanmanga" target="bbc-mirror">特稿：日本色情漫画鼻祖回应批评</a>
 </h2>
 <p>被认为是打开日本色情漫画闸门的日本著名女性漫画家竹宫惠子BBC记者采访，讲述了她对联合国批评日本儿童色情漫画的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_algo_future" target="bbc-mirror">视频：人机大战以及人工智能的未来</a>
-</h2>
-<p>谷歌人工智能机器棋手（中国俗称阿法狗）在最后一场比赛中再次击败韩国围棋大师李世石。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_two_uighurs_killed_indonesia" target="bbc-mirror">两名维吾尔人在印尼反恐行动中被打死</a>
-</h2>
-<p>印尼中苏拉威西省警方向BBC证实，这两名维吾尔人2015年加入了印尼“恐怖分子”桑托索领导的圣战组织。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_breivik_norway_torture_accusation" target="bbc-mirror">挪威杀人犯称国家试图通过“折磨”杀害他</a>
-</h2>
-<p>极右翼的布雷维克对法庭说，五年前若将他枪杀也要比现在像动物一样对待他来得更加人道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
