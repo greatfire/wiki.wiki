@@ -21,7 +21,7 @@
 </h2>
 <p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160317_uk_murder" target="bbc-mirror">杀害华裔妻子 英国男子被无限期拘押</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>库尔德激进组织“库尔德自由之鹰”（TAK）说，周日（13日）发生在安卡拉的爆炸是他们所为。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160317_coc_china_charity_law" target="bbc-mirror">大家谈中国：《慈善法》让义行善举“阳光化”</a>
 </h2>
 <p>社会慈善需要有正规渠道、组织进行。零散的慈善难以达到应有的效果，愿《慈善法》能早日重塑民众信心，让慈善组织为中国公益事业尽力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160317_vid_china_tangshan_economy" target="bbc-mirror">“去产能”中的唐山钢铁工人李先生</a>
 </h2>
