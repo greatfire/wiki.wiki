@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IFUv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纵火点燃难民营的凶犯被判入狱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）他们先是一边听着右翼歌曲一边骂着外国人，之后向一所住着难民的房屋投掷了燃烧瓶。这是在德国下萨克森州一个小镇发生的一幕。汉诺威州法院现在对此作出判决。</p>
+<p>
+31岁的主犯Dennis L.以凶杀、纵火未遂两项罪名被判处8年监禁。他向位于下萨克森州沙尔茨海门村（Salzhemmendorf）的一座房屋扔了燃烧瓶。另一名25岁的同犯被判处7年监禁。另一名24岁的女性因为驾车送这两名男性罪犯前往犯罪现场而被判两年半监禁。三人在汉诺威州法院庭审现场都表示认罪。</p>
+<p>
+<b>无人受伤</b></p>
+<p>
+去年8月28日夜里，一个燃烧瓶突然被人从敞开的窗户扔了进去。燃烧瓶落在来自津巴布韦一家人的婴儿室里。幸好当天夜里孩子没有在自己的房间过夜，而是睡在母亲的房间，才能躲过一劫。邻居率先察觉了火情并报了警。消防人员及时地消除了险情。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19125817/18680603" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18680603_401,00.jpg" alt="Flüchtlingsunterkunft in Salzhemmendorf" title="被投掷了燃烧瓶的难民营"></a>
+<p>被投掷了燃烧瓶的难民营</p>
+</div> <p>
+<b>"右翼极端主义、仇视外国人的世界观"</b></p>
+<p>
+被告右翼极端主义、仇视外国人的世界观承认他们作案的动机。法官罗森布什（Wolfgang Rosenbusch）宣判时说："三名被告头脑中都存在着与国家社会主义相关的种族仇恨思想。他们非常清楚，他们的所作所为可以造成人员死亡的后果。但是他们却有意识地让这一切发生。"</p>
+<p>
+两名男性被告在法庭上否认他们因仇视外国人而作案，他们均表示，自己因为"喝醉酒"而做了错事。事发当时，在出事的难民营居住着大约40人。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IEoB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局前工作人员因间谍罪被判刑</a>
 </h2>
 <p>
@@ -891,36 +921,6 @@ rechts
 <p>
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDsT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国气氛转高压 德总统访华将关注</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）应中国国家主席习近平的邀请，德国总统高克20日起将首度访问中国，造访北京、上海和西安。柏林墨卡托中国研究中心（MERICS）的专家指出，高克在东德垮台前是人权律师，毕生都在追求言论自由和民主的他，势必会利用这次访华的机会，表达对中国当前政治与社会局势的关切。</p>
-<p>
-古思亭（Kristin Shi-Kupfer）表示，不论是西藏和新疆日益严厉的监控，维权律师接连被逮捕和监禁，浙江温州教堂的十字架被大量拆除，和香港铜锣湾书店员工的突然消失，种种迹象都显示习近平统治下的中国，正用强硬的手段在打压公民社会。不久前，房产大亨任志强批评习近平的"媒体姓党"说，遭到党媒的集体围攻，可见收紧言论同样也针对党员，不光只是不受党控制的个人和团体。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119589/17948261" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17948261_404,00.jpg" alt="Kristin Shi-Kupfer Mercator Institute for China Studies Berlin" title="德国墨卡托中国研究所专家古思亭"></a>
-<p>德国墨卡托中国研究所专家古思亭</p>
-</div>
-<p>高克此行除了为今年"中德青少年交流年"的活动揭开序幕，也计划会见中国领导人和公民社会的代表，并在上海同济大学进行专题演讲。孔弼永（Björn Conrad）认为，过去德国总理访华时，一定有企业代表随行，总理的任务就是牵线；但对高克来说，经济只是次要，中国的社会问题和公民社会才是他关心的重点，因此这次出访的性质有点特别。</p>
-<p>
-虽然中国向来以"干涉内政"为由，拒绝外国政要关切中国的人权问题，孔弼永认为，像这样的领导人会谈还是有必要，毕竟对话管道保持畅通对双方都很重要。事实上，中国近来高压的政治情势，受到欧美各国的关注，欧盟、美国和日本都曾对铜锣湾书店事件表示忧心。</p>
-<p>
-古思亭也指出，从维族学者伊力哈木在监狱的生活条件得到改善、律师浦志强"只被判缓刑三年"、和记者高瑜获得释放来看，外国政府私下对个别案件表示关心，比公开指责有效，因此她相信，高克与中国领导人的会谈，还是能达到一定的效果。</p>
-<p>
-两年前习近平访问柏林时，曾与高克会谈，潘宇舟（Matthias Stepan）指出，从中方的角度来看，这次邀请高克访华，目的是向他展示"中国特色社会主义"的成就。</p>
-<p>
-潘宇舟表示，在教育、医疗和退休制度等方面，中国近年来的进步相当可观。德国各城市和基金会，目前正与中方进行各种交流计划，高克此行将会重申德中两国合作的重要性。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发<em>送一封空白电子邮件就能得到软件和相关信息</em>！</span></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
