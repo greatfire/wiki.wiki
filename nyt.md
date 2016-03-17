@@ -122,7 +122,7 @@
 </h2>
 <p>安邦对喜达屋酒店的出价将中国海外酒店收购潮推至新的高点。80年代末，日本曾对美国顶级地产狂热收购，引起不安。如今轮到中国上场，美国监管机构和政客将作何反应？                Ryan Collerd for The New York Times and Cliff Owen/Associated Press                费城雅乐轩酒店（左）和华盛顿的W酒店。                上世纪80年代末期，日本人开始收购像洛克斐勒中心(Rockefeller Center)这种顶级地产，这在当时引发了激烈反应。有天晚上，大卫‧莱特曼(David Letterm...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160316/c16db-starwood/" target="nyt-mirror">安邦开价128亿美元欲收购海外酒店集团</a>
 </h2>
