@@ -33,7 +33,7 @@
 </h2>
 <p>美国国务卿克里说，“达伊沙”（IS的另一个名称）要对在他们的控制区针对雅兹迪人、基督徒和什叶派穆斯林等群体所犯下的种族灭绝罪行负责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_gambia_break_up_reax" target="bbc-mirror">冈比亚与中国建交 台湾官方表达强烈不满</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>新加坡国立大学舛友雄大：若横井裕确实上任，他将试图借助于这些安排进一步改善亚洲两大经济强国之间的双边关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_jp_reporter_missing_syria" target="bbc-mirror">在叙利亚失踪日本记者安田纯平视频求助</a>
 </h2>
 <p>日本政府表示，其相信通过社交媒体脸书视频求助的日本人为在叙利亚失踪记者安田纯平。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_china_labour_pay_rights" target="bbc-mirror">新闻观察：阆中民工讨薪 谁该站在审判台上</a>
 </h2>
