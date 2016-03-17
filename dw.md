@@ -298,7 +298,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IET1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">担心恐袭 德国暂时关闭在土耳其使馆</a>
 </h2>
@@ -532,7 +532,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEJv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国企业有意收购波罗的海交易所</a>
 </h2>
