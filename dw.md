@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IEPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国针对朝鲜最严厉制裁出炉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国总统奥巴马周三签署政令，推动针对朝鲜新制裁措施的实施。据路透社报道，新增加的制裁措施旨在进一步孤立平壤政权，作为对其近来挑衅行为的回应。</p>
+<p>
+这一新签发的行政令要求冻结朝鲜政府在美国的所有财产，并禁止从美国出口产品到朝鲜。此外该政令还允许美国政府将任何个人列入黑名单--不管是否为美国公民--只要他与朝鲜经济主要产业进行贸易往来。专家认为，这些措施都明显扩大了美国针对平壤的封锁政策。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%A0%B8%E5%BC%B9%E5%A4%B4%E7%88%86%E7%82%B8%E8%AF%95%E9%AA%8C/a-19116870" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩称将进行核弹头爆炸试验</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据朝中社周二消息，金正恩日前表示，朝鲜将很快试爆核弹头，并试射能够搭载核弹头的弹道导弹。自两周前联合国宣布扩大对朝鲜制裁后，该国已经连续多次作出激烈反应。 (15.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E9%87%8E%E5%BF%83%E4%B8%8D%E5%87%8F-%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%8B%E4%BB%A4%E7%BB%A7%E7%BB%AD%E6%A0%B8%E8%AF%95%E9%AA%8C/a-19110934" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核野心不减 金正恩下令继续核试验</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜领导人金正恩对核武器的狂热仍然不减。金正恩下令继续进行核试验，目的是让朝鲜具备核打击能力。 (11.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A8%81%E8%83%81%E6%A0%B8%E6%89%93%E5%87%BB%E6%9C%9D%E9%B2%9C%E5%86%9B%E6%96%B9%E8%A1%A8%E5%BF%A0%E5%BF%83/a-19103596" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">威胁核打击——朝鲜军方“表忠心”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜当权者金正恩称，该国已实现核弹头小型化，可装载于弹道导弹上。朝鲜军方日前威胁已准备好实施核打击。有专家认为不必太担心，这是军方在向金正恩“表忠心”。 (09.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%88%B6%E8%A3%81%E5%86%B3%E8%AE%AE%E9%80%9A%E8%BF%87-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%BC%80%E5%A7%8B%E5%8A%A8%E7%9C%9F%E6%A0%BC%E7%9A%84/a-19096542" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜制裁决议通过 菲律宾开始“动真格的”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>联合国安理会一致通过最新制裁朝鲜的决议后，已经有国家开始将决议内容付诸行动。虽然朝鲜的态度依然强硬，但美国认为日益孤立的朝鲜总有一天会悔过。 (05.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>朝鲜1月6日和2月7日分别进行了核试验和火箭发射行动，美国及其盟友认为后者实际上是为弹道导弹技术进行的试射，但平壤坚持称那是以和平为目的的卫星发射。</p>
+<p>
+"美国和国际社会不会容忍朝鲜进行非法的核试验和弹道导弹试射行动，我们会继续采取措施，让朝鲜为其行为付出代价，直到它愿意遵从国际规则为止"，白宫发言人恩内斯特（Josh Earnest）表示。</p>
+<p>
+尽管与平壤政权之间的对峙已经持续了数十年，但是美国始终没有对朝鲜实施真正的全面贸易禁令，就像曾经对缅甸和伊朗实施的那样。美国人至今仍然被允许向朝鲜出售限量的商品，尽管在实际经济活动中很少有人这么去做。</p>
+<p>
+美国官员认为，地毯式的全面贸易禁令如果没有中国更强大的参与是不能有效实施的。中国是朝鲜最大的贸易伙伴。专家指出，随着中国本月初已经在联合国新的制裁朝鲜决议文件上签字，这一主要障碍已经消除。</p>
+<p>
+"针对朝鲜的制裁现在终于变得严苛起来"，曾参与制裁文件制定工作的美国前国务院高级官员哈勒尔（Peter Harrell）说。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19121624/19088010" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19088010_404,00.jpg" alt="UN Sicherheitsrat Nordkorea New York USA " title="3月初，联合国安理会通过了制裁朝鲜的新决议"></a>
+<p>3月初，联合国安理会通过了制裁朝鲜的新决议</p>
+</div>
+<p>在新制裁措施之下，任何人，包括欧洲人和亚洲人，只要与朝鲜经济的主要领域进行商贸往来，包括金融、矿业和运输业等，就会面临被排除在全球金融系统之外的威胁。</p>
+<p>
+此外银行还有权冻结任何违反禁令者的帐户，这样朝鲜与中国和缅甸之间的贸易也会受到遏制。</p>
+<p>
+"未来朝鲜政权要想将金钱转移到世界上任何国家都会很难"，目前在"新美国安全中心"（CNAS）任高级研究员的哈勒尔指出。</p>
+<p>
+美国财政部估计，仅采矿业每年就能给平壤创造折合1亿美元以上的财政收入。朝鲜领导人金正恩已经下令准备进行核弹头爆炸试验和多项弹道导弹发射试验，作为对联合国制裁以及美韩联合军演的回应。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IEPA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟“有求”在先 土耳其猛提条件</a>
 </h2>
 <p>
@@ -59,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEJv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国企业有意收购波罗的海交易所</a>
 </h2>
@@ -77,7 +157,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEJY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔不畏"炮轰" 坚守难民政策</a>
 </h2>
@@ -950,44 +1030,6 @@ rechts
 
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDif?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方反恐搜捕行动遭枪击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据比利时检查院公布的消息，在比利时和法国警方在布鲁塞尔联合开展的一次反恐搜捕行动中，至少2名武装恐怖嫌疑犯将4名警察打伤后逃逸。这次搜捕与去年11月13日的巴黎恐袭相关联。</p>
-<p>
-据媒体周二晚上报道，一名
-<a href="http://dw.com/zh/%E4%B8%A4%E5%90%8D%E6%B6%89%E5%AB%8C%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E5%9C%A8%E6%AF%94%E5%88%A9%E6%97%B6%E8%A2%AB%E5%87%BB%E6%AF%99/a-18195124">嫌疑犯被警方击毙</a>。报道称，不明身份者对进行搜捕行动的警察开枪射击。</p>
-<p>
-法国内政部长卡兹纳夫（Bernard Cazeneuve ）在阿比让举行的一次新闻发布会上说，行动期间警方人员受到重型武器的攻击。据法国24小时新闻台报道，嫌犯使用的武器是AK-47型冲锋枪，也就是所谓的卡拉什尼科夫冲锋枪。</p>
-<p>
-据比利时安全机构公布的消息，警方在布鲁塞尔南部的Forest 城区的嫌疑犯住宅进行搜查时遭到枪击。路透社的一名摄影师说，在警方采取搜捕行动的地区上空，有直升机盘旋。所搜查的地区位于巴黎至阿姆斯特丹的铁路旁，邻近一家奥迪汽车制造厂。</p>
-<p>
-特种部队的成员抵达该地区后封锁了街道。两条有轨电车线路停止运行。出于安全考虑警方封锁了附近的一所小学校。警方要求附近居民留在室内。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19118981/19118264" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19118264_401,00.jpg" alt="Belgien Schießerei bei Anti-Terror-Razzia bei Brüssel" title="4名警察在布鲁塞尔搜捕行动中受伤"></a>
-<p>4名警察在布鲁塞尔搜捕行动中受伤</p>
-</div> <p>
-<b>莫伦贝克城区-极端伊斯兰分子的据点</b></p>
-<p>
-逃亡的嫌犯以何种方式方法卷入巴黎恐怖袭击案目前尚不清楚。据警方透露，现年26岁德法国人阿卜德斯拉姆（Salah Abdeslam）是此次搜捕行动的目标。他
-<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%88%96%E7%AD%96%E5%88%92%E7%B1%BB%E4%BC%BC%E5%9C%A8%E5%B7%B4%E9%BB%8E%E7%9A%84%E8%A2%AD%E5%87%BB/a-18866011">涉嫌参加了巴黎恐怖袭击</a>，因此是在欧洲受到通缉的主要恐怖嫌疑犯之一。同时，阿卜德斯拉姆是在巴黎引爆腰带炸弹进行自杀式袭击的2名嫌犯中其中一人的兄弟。和其他声名狼藉的极端伊斯兰分子一样，阿卜德斯拉姆也是从小在布鲁塞尔的莫伦贝克（Molenbeek）区长大。该城区被视为是
-<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E6%80%8E%E4%B9%88%E5%B0%B1%E6%88%90%E4%BA%86%E8%B4%BC%E7%AA%9D/a-18853426">比利时极端伊斯兰分子的据点</a>。</p>
-<p>
-去年11月13日巴黎发生恐怖袭击之后，布鲁塞尔警方加强了安全措施。迄今，警方已经逮捕了11名涉嫌参与巴黎恐怖袭击案的嫌疑犯，其中8人目前在押接受调查。</p>
-<p>
-2015年11月13日，极端伊斯兰分子在巴黎和巴黎周边地区制造了一系列爆炸袭击事件，共导致130人丧生。控制着叙利亚和伊拉克广大地区的恐怖武装组织"伊斯兰国"宣称，对这次法国有史以来最严重连环爆炸袭击案负责。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
