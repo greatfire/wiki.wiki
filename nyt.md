@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160317/c17mcafee/" target="nyt-mirror">AlphaGo是怎么学会下围棋的</a>
+</h2>
+<p>谷歌人工智能打败围棋国手李世石的案例代表着人工智能的新阶段：电脑不再依赖人类输入的程序策略运行，而是具备了自我学习的能力。                    Angie Wang                                        由Google的子公司DeepMind创建的人工智能系统AlphaGo，刚刚在一场围棋比赛中以四比一的成绩战胜了人类冠军李世石(Lee Se-dol)。此事有何重大意义？毕竟在1997年IBM深蓝(Deep Blue)击败加里·卡斯帕罗夫(Garry Kasparov)后，电脑已经在国际象棋上超越了人类。为什么要对AlphaGo的胜利大...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160317/tc17tb-tully/" target="nyt-mirror">揭开“海底吸血鬼”之谜（英文）</a>
 </h2>
 <p>这个叫做“Tully monster”的生物的种类问题一直困扰古生物学家。而最新的研究发现，这是一种在海底的吸血脊椎动物。（中文网欢迎读者试译本文。）                Sean McMahon                Tully Monster的原型重现。                                    Nicole Karpus                    一块有3亿年历史的Tully Monster化石。                    摘要：曾经，这个出现在3亿年前，被称作“Tully monster”的怪物，因为其奇怪的长相和众...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160317/c17northkorea/" target="nyt-mirror">朝鲜判处美国大学生15年劳教</a>
 </h2>
 <p>媒体报道称，21岁的弗吉尼亚大学学生瓦姆比尔承认试图从平壤的酒店偷走政治宣传标语，被朝鲜最高法院判处15年劳动教养。                Kyodo, via Reuters                奥托·弗雷德里克·瓦姆比尔在上个月的新闻发布会上，承认试图从酒店拿走政治标语。                 韩国首尔——一名美国学生含泪道歉，承认自己试图从在平壤住宿的酒店内偷走政治宣传标语。周三，多家新闻通讯社报道称，该学生被判处15年劳动教养。美联社报道称，朝鲜最高法院周三上午进行了一小时的庭审，随后判决21岁的弗吉尼亚大学学生奥托·弗雷德里克·瓦姆比尔(Otto F. W...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160316/c16chappatte/" target="nyt-mirror">普京把叙利亚“烂摊子”丢给美国（漫画）</a>
-</h2>
-<p>普京下令从叙利亚撤军，并称俄方军事任务“在整体上完成了”。然而叙利亚乱局远未终结，面对阿萨德和ISIS，美国要如何收拾残局？                                                任务完成了？相关文章:纽约时报中文网 国际纵览</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
