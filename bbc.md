@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160317_press_review_trump_argentina_property" target="bbc-mirror">英媒看中国：中国称西方民主是笑话</a>
+</h2>
+<p>英国《卫报》周四（17日）电子版的一篇文章报道说，中国说看看美国的特朗普就知道西方的民主是笑话。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_japan_ambassador_china_relations" target="bbc-mirror">分析：“知华派”驻华大使会如何改变中日关系？</a>
 </h2>
 <p>新加坡国立大学舛友雄大：若横井裕确实上任，他将试图借助于这些安排进一步改善亚洲两大经济强国之间的双边关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_nkorea_artificial_earthquake" target="bbc-mirror">朝鲜平壤附近发生里氏2.2级“人工地震”</a>
 </h2>
 <p>韩国媒体报道称，朝鲜平壤东南方向34公里处当地时间周三（3月16日）中午发生里氏2.2级“人工地震”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_likeqiang_us_election_comments" target="bbc-mirror">李克强：美国大选“很热闹” 中美关系不会变</a>
-</h2>
-<p>中国总理李克强3月16日首次谈及美国大选。他将此次大选描述成“很热闹，吸引眼球”。不过他说，不管谁最终赢得大选，中美关系的大势不会变。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
