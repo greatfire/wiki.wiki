@@ -87,7 +87,7 @@
 </h2>
 <p>军人执政半个多世纪，能轻易放权、放弃赚大钱的机会？记者搭车前往曼德勒，发现旅途险象环生、旅友对前景仍然心神不定。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_eiu_report_trump_presidency_global_risks" target="bbc-mirror">报告：特朗普当选美总统列“全球十大风险”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国军方将领在美国国会作证时警告说，美军部队的备战状态令人关注，并担忧在军方预算开支削减、全球威胁升高以及在阿富汗和伊拉克冲突不断的情况下，美军无法打赢另外一场战争。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_brazil_lula_to_be_chief-of-staff" target="bbc-mirror">巴西前总统卢拉受罗塞夫任命为幕僚长</a>
 </h2>
