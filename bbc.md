@@ -51,7 +51,7 @@
 </h2>
 <p>日本海上自卫队说，一艘日本潜艇将在本周末访问菲律宾苏比克湾，这将是15年来日本潜艇首次访问菲律宾。随后，该潜艇还将停靠越南金兰湾。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_obama_nominee_merrick_garland" target="bbc-mirror">奥巴马提名贾兰德为美国最高法院大法官</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>被认为是打开日本色情漫画闸门的日本著名女性漫画家竹宫惠子BBC记者采访，讲述了她对联合国批评日本儿童色情漫画的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_algo_future" target="bbc-mirror">视频：人机大战以及人工智能的未来</a>
 </h2>
