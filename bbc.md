@@ -63,13 +63,13 @@
 </h2>
 <p>被认为是打开日本色情漫画闸门的日本著名女性漫画家竹宫惠子BBC记者采访，讲述了她对联合国批评日本儿童色情漫画的看法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_algo_future" target="bbc-mirror">视频：人机大战以及人工智能的未来</a>
 </h2>
 <p>谷歌人工智能机器棋手（中国俗称阿法狗）在最后一场比赛中再次击败韩国围棋大师李世石。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_two_uighurs_killed_indonesia" target="bbc-mirror">两名维吾尔人在印尼反恐行动中被打死</a>
 </h2>
