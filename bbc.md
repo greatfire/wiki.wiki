@@ -21,7 +21,7 @@
 </h2>
 <p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160317_uk_murder" target="bbc-mirror">杀害华裔妻子 英国男子被无限期拘押</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>一名德国情报机构前雇员被以叛国罪及泄漏国家机密罪判处8年监禁。他说传递情报不仅是为了冒险，也是为了得到别人的认可。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160317_hubble_giant_stars" target="bbc-mirror">哈勃望远镜在银河系边缘发现超大恒星群</a>
 </h2>
