@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17garlandnomination/" target="nyt-mirror">为什么奥巴马选择了加兰德？</a>
+</h2>
+<p>面对共和党的抵制，奥巴马需要一位过去受共和党支持，但仍能将法院推向更加自由和进步方向的人选。加兰德的资历无可非议，也会为最高法院带来一些新的视角。                Diego M. Radzinschi/The National Law Journal                2013年，法官梅里克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                                    The New York Times|Sources: Lee Epstein, Washing...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16sanctions/" target="nyt-mirror">美国解除古巴个人旅行禁令，取消美元交易限制</a>
 </h2>
 <p>美国宣布将解除对古巴的个人旅行禁令，并取消与古巴交易中使用美元的限制。新规定也将允许古巴公民前往美国工作。奥巴马将于下周对古巴进行历史性访问。                Daniel Berehulak for The New York Times                哈瓦那的一个搭乘巴士出游的观光团。尽管之前美国人可以通过旅行团前往古巴进行教育旅行，但贸易禁运规定的旅行禁令一直不允许个人自行前往古巴。按照周二宣布的法规修订，这条限制将被解除。                华盛顿——在奥巴马总统将于下周访问哈瓦那之际，他领导的政府于周二宣布，将允许美国公民个人前往古巴进行“民间...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinahalal/" target="nyt-mirror">中国考虑制定清真食品国家标准</a>
 </h2>
 <p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/food-wine/20160315/t15headsup-singapore/" target="nyt-mirror">隐匿在新加坡“死人街”的啤酒秘境</a>
-</h2>
-<p>在牛车水大厦，不仅可以吃到东南亚各国美食，还有新加坡的第一个精酿啤酒专卖摊和第一个卖生啤的酒摊。有些啤酒，恐怕一辈子也难得喝到一次，甚至到原产地也未必能找到。                    Lauryn Ishak for The New York Times                    “好酒坊”里待售的瓶装啤酒。                                        Lauryn Ishak for The New York Times                    新加坡唐人街街区的“好酒坊”街景。                    ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
