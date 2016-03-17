@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_eiu_report_trump_presidency_global_risks" target="bbc-mirror">报告：特朗普当选美总统列“全球十大风险”</a>
+</h2>
+<p>据英国经济学人智库（The EIU）报告说，美国共和党总统参选人特朗普（Donald Trump）赢得美国总统大选被视为全球面临的十大风险之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_military_concerns_forces_readiness" target="bbc-mirror">美军将领国会听证：美军部队备战状况“令人关注”</a>
 </h2>
 <p>美国军方将领在美国国会作证时警告说，美军部队的备战状态令人关注，并担忧在军方预算开支削减、全球威胁升高以及在阿富汗和伊拉克冲突不断的情况下，美军无法打赢另外一场战争。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国银行意大利米兰分行，被控协助当地华人洗黑钱，将45亿欧元非法收益汇到中国，面临意大利当局起诉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_nkorea_student" target="bbc-mirror">朝判美学生劳教15年 白宫要求立刻放人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160316_press" target="bbc-mirror">英媒：苹果公司在中国设立数据库备受质疑</a>
 </h2>
 <p>苹果公司被指对中国政府的监听视而不见；人民币贬值风险下家庭换汇坚挺；以及李克强称无论谁当选下届美国总统无碍中美关系是今日英国媒体的中国报道焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
-</h2>
-<p>今年两会又出现清真食品管理立法提案，令清真食品立法继续成为中文网络的热门话题，但因涉及宗教和民族的敏感话题，因此讨论也经常成为被审查内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
