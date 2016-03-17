@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160317_europe_china_clc" target="bbc-mirror">特稿：追思百年前一次大战中国劳工抵欧</a>
+</h2>
+<p>今年是第一次大战中的中国劳工军团首批人员抵达法国100周年。法国的一战劳工历史专家马骊对BBC中文网记者讲述这段历史研究对今天的重大意义。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_is_kerry_genocide" target="bbc-mirror">美国谴责“伊斯兰国”犯下种族灭绝罪行</a>
 </h2>
 <p>美国国务卿克里说，“达伊沙”（IS的另一个名称）要对在他们的控制区针对雅兹迪人、基督徒和什叶派穆斯林等群体所犯下的种族灭绝罪行负责。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_nkorea_student" target="bbc-mirror">朝判美学生劳教15年 白宫要求立刻放人</a>
 </h2>
 <p>朝鲜判处美国大学生瓦姆比尔15年劳动教养，美国白宫指责判决出于政治原因，要求朝鲜给予特赦，立即释放瓦姆比尔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_china_sea" target="bbc-mirror">美批评中国以“强权即公理”应对南海争议</a>
-</h2>
-<p>美军太平洋舰队司令斯威夫特表示，美军舰机进入南海有主权争议区域，并非军事行动，而是确保区内能实现海空自由航行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
