@@ -21,7 +21,7 @@
 </h2>
 <p>美国军方将领在美国国会作证时警告说，美军部队的备战状态令人关注，并担忧在军方预算开支削减、全球威胁升高以及在阿富汗和伊拉克冲突不断的情况下，美军无法打赢另外一场战争。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_world_happiness_ranking" target="bbc-mirror">世界幸福国家排名 丹麦第1中国第83</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美军太平洋舰队司令斯威夫特表示，美军舰机进入南海有主权争议区域，并非军事行动，而是确保区内能实现海空自由航行。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_china_baltic_exchange" target="bbc-mirror">英媒:中国招商局竞购波罗的海交易所</a>
 </h2>
