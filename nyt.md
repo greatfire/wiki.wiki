@@ -122,7 +122,7 @@
 </h2>
 <p>普京下令从叙利亚撤军，并称俄方军事任务“在整体上完成了”。然而叙利亚乱局远未终结，面对阿萨德和ISIS，美国要如何收拾残局？                                                任务完成了？相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160316/t16korea/" target="nyt-mirror">AlphaGo的胜利：人工智能的历史性跨越</a>
 </h2>
