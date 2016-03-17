@@ -39,7 +39,7 @@
 </h2>
 <p>美军太平洋舰队司令斯威夫特表示，美军舰机进入南海有主权争议区域，并非军事行动，而是确保区内能实现海空自由航行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_china_baltic_exchange" target="bbc-mirror">英媒:中国招商局竞购波罗的海交易所</a>
 </h2>
