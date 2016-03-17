@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_usa_obama_n-korea_sanction" target="bbc-mirror">美国总统奥巴马下令对朝鲜实施新一轮制裁</a>
+</h2>
+<p>美国总统奥巴马颁布行政命令，针对朝鲜近期进行的核试验和卫星发射举动，对其进行新一轮制裁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_military_concerns_forces_readiness" target="bbc-mirror">美军将领国会听证：美军部队备战状况“令人关注”</a>
 </h2>
 <p>美国军方将领在美国国会作证时警告说，美军部队的备战状态令人关注，并担忧在军方预算开支削减、全球威胁升高以及在阿富汗和伊拉克冲突不断的情况下，美军无法打赢另外一场战争。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160316_uk_lse_frankfurtexchange" target="bbc-mirror">伦敦证交所和法兰克福证交所同意合并</a>
 </h2>
 <p>伦敦证券交易所和法兰克福证券交易所同意“对等合并”的条款。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160316_press" target="bbc-mirror">英媒：苹果公司在中国设立数据库备受质疑</a>
-</h2>
-<p>苹果公司被指对中国政府的监听视而不见；人民币贬值风险下家庭换汇坚挺；以及李克强称无论谁当选下届美国总统无碍中美关系是今日英国媒体的中国报道焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
