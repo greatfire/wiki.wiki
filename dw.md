@@ -17,6 +17,116 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IET1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">担心恐袭 德国暂时关闭在土耳其使馆</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在德国大使馆关闭前，位于伊斯坦布尔的德国总领事馆也收到了可能最近将发生恐怖袭击的警告。为防止发生不测，总领事馆以及德国学校做出暂时关闭的决定。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E6%AD%A6%E8%A3%85%E7%A7%B0%E5%AF%B9%E5%AE%89%E5%8D%A1%E6%8B%89%E8%A2%AD%E5%87%BB%E8%B4%9F%E8%B4%A3/a-19061802" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德武装称对安卡拉袭击负责</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其被禁的库尔德工人党（PKK）分裂出来的激进组织"库尔德自由猎鹰"（TAK）宣称对安卡拉爆炸事件负责。此前土耳其政府曾表示，制造爆炸的嫌犯是库尔德人民保卫队（ YPG）成员。 (19.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E6%81%90%E8%A2%AD%E5%A4%9A%E4%BA%BA%E8%A2%AB%E6%8D%95-is%E6%92%87%E6%B8%85%E8%B4%A3%E4%BB%BB/a-18975423" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔恐袭：多人被捕 “IS”撇清责任</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在周二造成十余人丧生的伊斯坦布尔恐袭后，土耳其反恐小组周三进行了突袭行动，在全国上下逮捕了68人。土耳其怀疑，“伊斯兰国”对此次袭击负责，而该恐怖组织称袭击并非自己所为。 (13.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+总领事馆发布的一份通知写道，尽量避免前往位于伊斯坦布尔市中心的德国总领事馆的附近区域。但这只是一个提醒人们提高警觉的做法，该市受到威胁的危险程度同几天前相比没有发生变化。</p>
+<p>
+德国驻土耳其使馆于本周二（2016.3.15）已向生活在那里的德国公民发出安卡拉可能再次发生恐袭的警告。</p>
+<p>
+上周日土耳其首都安卡拉发生自杀性袭击事件，37人丧生，其中很多是大学生和中学生。今年1月伊斯坦布尔也发生了类似恐袭，12名来自德国的旅游者死亡。伊斯坦布尔袭击案是所谓的"伊斯兰国"策划并实施，而"库尔德自由之鹰"（TAK）则声称为安卡拉袭击负责，此举"是对土耳其军队轰炸该国东南部库尔德阵地的报复手段"。该组织被认为与被禁止的"库尔德工人党"（PKK）有关联。本周一，土耳其政府已宣布库尔德反叛力量是该次袭击案的元凶。</p>
+<p>
+下周一库尔德人将迎来新的一年，而新年之际，人们估计库尔德人的极端组织会发动新一轮暴力袭击。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IETX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">失踪书店人员保释后再现身香港</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）围绕香港铜锣湾书店人员失踪一事，国际媒体一直颇为关注。《星岛日报》3月17日发表了一篇独家报道称，此前获得保释的书店员工张志平目前已经可以自由往返于香港与内地之间。</p>
+<p>
+在铜锣湾书店母公司"巨流传媒"担任总经理助理的张志平日前接受了《星岛日报》记者的独家专访透露，其妻子有孕在身，目前正在内地待产，他在获释返回香港销案之后，随即采购了一些婴儿用品又返回东莞。等到下个月孩子诞生之后，他才会考虑未来的工作和去向。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E4%B8%A4%E5%BA%97%E5%91%98%E8%BF%94%E6%B8%AF%E5%90%8E%E9%80%9F%E5%9B%9E%E5%A4%A7%E9%99%86/a-19105590" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港铜锣湾书店两店员返港后速回大陆</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据香港《南华早报》报道，两名上周返港的香港铜锣湾书店店员在去香港警署要求注销其失踪案后数小时又悄声离港前往大陆。 (10.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%B6%E4%BA%BA%E6%9B%9D%E5%85%89%E6%A1%82%E6%B0%91%E6%B5%B7%E5%A4%B1%E8%B8%AA%E7%BB%86%E8%8A%82/a-19102271" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家人曝光桂民海失踪细节</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>多家香港媒体报道，铜锣湾书店老板桂民海女儿向媒体公开了该书店股东之一李波发给她的电邮，李波在信中表示，桂的失踪恐怕有着政治原因。 (08.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E5%A4%B1%E8%B8%AA%E5%BA%97%E5%91%98%E5%90%95%E6%B3%A2%E5%91%A8%E4%BA%94%E8%BF%94%E6%B8%AF/a-19094284" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">铜锣湾书店失踪店员吕波返港</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港铜锣湾书店失踪的一名店员周五返回香港。这位名叫吕波的店员前往警署要求注销有关他的失踪案。去年10月，吕波在中国内地失踪。 (04.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B9%A6%E5%95%86%E6%9D%8E%E6%B3%A2%E7%A7%B0%E5%86%B3%E5%AE%9A%E6%94%BE%E5%BC%83%E5%B1%85%E8%8B%B1%E6%9D%83/a-19084247" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港书商李波称决定放弃居英权</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港铜锣湾书店书商失踪事件中，书店股东之一李波对媒体再次强调，自己并非被绑架，而是自愿返回大陆，并表示将放弃英国居留权。
+(01.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>3月初香港警方曾表示，广东省公安厅警务联络科已通知香港警方，铜锣湾书店的吕波、张志平和林荣基三人将取保候审。但在返回香港之后数天之内，吕波和张志平两人在分别返回香港的当天又离境前往大陆。在罗湖口岸与警方的短暂会面中，张志平告诉出入境事务官员他时间很紧，并拒绝接受正式采访或者发表正式声明。</p>
+<p>
+据《星岛日报》报道，该报记者日前在香港沙田区"偶遇"撑着伞在街上"溜达"的张志平，随即说服他接受采访。张透露，自己在获准保释的当天立即返回香港到警署为其失踪销案，但由于妻子产期临近，所以他在香港采购一些婴儿用品之后又返回东莞陪伴妻子。至于这次又回香港，也是为了购买婴儿用品。他表示对"香港货较有信心"。</p>
+<p>
+今年2月底和3月初，凤凰卫视分别播出了铜锣湾书店股东桂民海、书店总经理助理张志平、总经理吕波和书店店长林荣基的自白视频以及对该书店另一股东李波的采访。桂民海称自己有违法行为，张志平承认协助桂民海非法经营，并表示悔过。李波否认自己到大陆是被绑架，并称其自愿返回内地，配合调查。外界不少声音质疑这些"认罪"和"澄清"的表态是否出于自愿。</p>
+<p>
+对于此前承认自己协助将"禁书"销往内地的说法，张志平对星岛日报记者表示，相关内容属实，称自己是"帮凶"。他还透露去年10月14日，执法人员实在东莞的寓所将他拘捕。不过他坚持表示，自己在接受调查期间没有受到任何刑讯逼供或者是威逼利诱，也没有被迫作出任何事情，还说调查人员对他"很照顾"，他感觉"很安全"。张志平还表示，外界认为他和书店其他人员遭受执法人员操控的传闻"毫无根据"，强调自己"在内地受访时所说的均是真心话"。</p>
+<p>
+此外还有传闻称，张志平此前为其失踪销案之后又返回内地是因为保释条件不允许他在香港居留，还有传闻称他在东莞也受"监视"。张志平则对星岛日报记者强调，自己获得保释之后可以自由往返于香港和内地之间，不受任何限制，这两次返港也都没有内地部门作出安排。至于未来的职业生涯，是否继续从事书籍销售，还是改行谋生，张表示一切等待下个月孩子诞生之后才会慢慢打算。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IEPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国针对朝鲜最严厉制裁出炉</a>
 </h2>
 <p>
@@ -880,156 +990,6 @@ rechts
 此外，全国人大代表还通过了本年度的政府预算案，其中军费增长率为7.6%。受制于经济降温，这也是六年来的最低军费增长率。不过，这依然高于今年的总体财政支出增长率(7%)。本年度的财政预算，赤字规模也进一步扩大，占经济总量的3%，创下历年新高；而去年的财政预算案中，赤字规模仅为2.3%。</p>
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDo5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赤字创新高 李克强表示“希望大于困难”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)最新通过的十三五规划中，将今后五年的经济增长目标定为6.5%左右。而为了实现这一雄心勃勃的目标，中国将推动改革与创新。</p>
-<p>
-在人大闭幕后的总理新闻发布会上，李克强充满信心地表示，"说中国经济完不成已经确定的主要经济目标，那是不可能的。"不过，他也承认，"一些长期积累的矛盾在凸显，所以说下行的压力确实在持续加大。"李克强表示，中国经济"是困难和希望并存，如果从底盘和大势来看，希望大于困难。"他还强调，新型城镇化是最大的内需；"我们正处在工业化、城镇化的推进过程当中，产业升级有空间。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E4%BE%9B%E7%BB%99%E4%BE%A7%E6%94%B9%E9%9D%A9%E7%A9%B6%E7%AB%9F%E6%98%AF%E5%95%A5/a-19115326" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平的“供给侧改革”究竟是啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从习近平去年年底正式提出“供给侧改革”之后，这一经济学术语便成为中国社会的“热词”。但究竟什么是“供给侧改革”？对于这一问题，却似乎有着诸多不同的回答。 (14.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A5%BC%E7%BB%A7%E4%BC%9F%E6%89%A9%E5%A4%A7%E6%94%BF%E5%BA%9C%E8%B4%9F%E5%80%BA%E7%8E%87%E7%A9%BA%E9%97%B4%E4%BB%8D%E5%AD%98/a-19098332" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">楼继伟：扩大政府负债率空间仍存</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国财长楼继伟试图浇灭外界对中国经济的担忧，他在周一（3月7日）答记者问时表示，北京当局还有空间扩大政府负债率，通过逐步提高赤字率以支持经济实现中高速增长。 (07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%832016%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E7%9B%AE%E6%A0%87/a-19095869" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国公布2016年经济增长目标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国人大会议在北京召开，总理李克强宣布，2016年中国经济增长目标为6.5%—7%。这是近20年来中国政府首次将经济增长目标设定为一个区间。 (05.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97%E5%A2%9E%E5%B9%85%E9%99%8D%E4%BD%8E-%E5%87%8F%E5%B0%91%E6%89%A9%E5%BC%A0%E6%80%A7%E4%BF%A1%E5%8F%B7/a-19094874" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军费预算增幅降低 减少扩张性信号？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年中国不想像往年那样大幅增加军费开支。周五（3月4日），全国人大发言人傅莹表示，2016年中国的军费预算增长将在7%-8%，幅度比2015年低。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%8A%AA%E5%8A%9B%E7%BC%A9%E5%87%8F%E8%BF%87%E5%89%A9%E4%BA%A7%E8%83%BD-%E6%AD%A3%E7%A1%AE%E5%A4%84%E7%90%86%E5%A4%B1%E4%B8%9A%E9%97%AE%E9%A2%98/a-19082746" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强：努力缩减过剩产能 正确处理失业问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国总理李克强向来访的美国财长雅各布·卢表示，北京正努力推行改革，缩减煤炭、钢铁行业的过剩产能。李克强重申不会让人民币贬值来促进出口。与此同时，中国央行今年首次降准。 (29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%82%E9%95%BF%E4%BB%A3%E6%9B%BF%E5%B8%82%E5%9C%BA-%E7%BB%8F%E6%B5%8E%E5%8F%88%E6%80%8E%E4%BC%9A%E5%A5%BD/a-19091582" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市长代替市场 经济又怎会好</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济降温已经持续两年有余。中国经济到底得了哪些“病”？治病又能有哪些“药方”？其中又有哪些是“良方”、哪些是偏方？各路专家有话要说。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-李克强认为，中国经济不会"硬着陆"。他还说："中国经济在发展过程当中，还会有小幅的、短期的波动，但是如果经济运行滑出合理区间，我们有创新宏观调控的手段，可以稳定中国经济的运行。"针对外界担心的中国公共及企业债务上升的问题，李克强则表示"我们有抵御风险的能力"。</p>
-<p>
-<b>财政赤字将创历史新高</b></p>
-<p>
-周三闭幕的全国人大，最重要的内容就是通过了十三五规划纲要。将近2900名人大代表中，有2778人投了赞成票，53票反对，25票弃权。这一份五年规划主要强调了在2010年的基础上，居民人均收入翻番，经济总量翻番，并力争让升级旧产业与研发新产业成为新的经济增长动力。与此同时，工业过剩产能将被削减，而服务业则将进一步扩大。</p>
-<p>
-在新闻发布会上，总理李克强表示，他希望在削减过剩产能时，能避免大规模的下岗潮："我们必须做到产能要去，但大量职工的饭碗不能丢，而且争取让他们拿上新饭碗。"</p>
-<p>
-此外，中国政府还承诺继续对基础设施建设领域大量投资，并加大对环境保护的投入。不过，具有讽刺意味的是，在人大闭幕当天，北京再次出现严重雾霾。北京、天津以及其他华北五省纷纷挂出了雾霾黄色预警，预计将持续到周五。</p>
-<p>
-在周三闭幕的全国人大上，还通过了本年度的政府工作报告。值得注意的是，表决中的反对票(27)以及弃权票(16)数量较之去年略有增长。中国政府为过去一年设定了6.5%~7.0%的经济增长区间，而去年的经济增长率最终为6.9%。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19119317/19095958" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19095958_404,00.jpg" alt="China Nationaler Volkskongress - Premierminister Li Keqiang" title="全国人大通过了本年度预算案，财政赤字达到创纪录的3%!"></a>
-<p>全国人大通过了本年度预算案，财政赤字达到创纪录的3%!</p>
-</div> <p>
-此外，全国人大代表还通过了本年度的政府预算案，其中军费增长率为7.6%。受制于经济降温，这也是六年来的最低军费增长率。不过，这依然高于今年的总体财政支出增长率(7%)。本年度的财政预算，赤字规模也进一步扩大，占经济总量的3%，创下历年新高；而去年的财政预算案中，赤字规模仅为2.3%。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</span></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDo4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选大局初定？</a>
-</h2>
-<p>
-
-
-
-<p>
-（德国之声中文网）亿万富翁特朗普（Donald Trump）在争取成为共和党下届总统候选人的竞争中又向前跨出一大步。据多家美国电视台提供的初步计算结果，在昨天的党内初选中，特朗普在佛罗里达、伊利诺斯和北卡罗来纳３州获胜；被视为其最主要竞争对手之一的参议员卢比奥（Marco Rubio）在家乡佛罗里达州也处下风。该州实行"或者全票或者零票原则"：得票率高的竞选人获得该州所有代表人票-"赢者通吃"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119316/19119164" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119164_404,00.jpg" alt="USA Vorwahlen in Florida Donald Trump in West Palm Beach" title="特朗普"></a>
-<p>特朗普</p>
-</div> 
-<p>
-因难以挽回颓势，卢比奥在迈阿密宣布退出竞争。迄今，在所有30个州的初选，这位古巴移民后代仅在3个州领先。卢比奥曾是共和党既有利益集团的希望所在。</p>
-<p>
-卡西奇和克林顿赢得俄亥俄州</p>
-<p>
-共和党在俄亥俄州也实行"赢者通吃"原则。因言论出格而尤其让党内高层犯难的特朗普在该州不敌另一位竞选人--该州州长卡西奇（John Kasich）。总体上不被看好的卡西奇在该州获得全部66张位代表人票，到底还是给了来自纽约的、在国内外引起广泛争议的特朗普一记重击。</p>
-<p>
-民主党方面，一路领先的前国务卿希拉里·克林顿的地盘再度扩大，分别赢得佛罗里达、北卡罗来纳、伊利诺斯和俄亥俄州，从而再度明显扩大了与其党内最大竞争对手桑德斯（Bernie Sanders）的领先距离。踌躇满志的希拉里·克林顿对其支持者表示，自己一定将被提名为本党下届总统候选人。至截稿止，密苏里两党初选结果尚未确定。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119316/19119206" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119206_404,00.jpg" alt="USA Vorwahlen in Florida Hillary Clinton in West Palm Beach" title="希拉里·克林顿"></a>
-<p>希拉里·克林顿</p>
-</div> 
-<p>
-第二个"超级星期二"</p>
-<p>
-随着美国媒体称之为"超级星期二之二"的初选结束，美国两党参加今夏本党提名大会的代表人票中的一半以上均已有归属。此前，特朗普已获得党内提名所需的最低限度1237张代表人票中的三分之一强，领先于排名第二的克鲁兹（Ted Cruz）约100票。希拉里·克林顿则在第二个超级星期二之前已获得1231张代表人票，获得该党提名的最低限度票数是2382票。共和党和民主党都将在７月份举行提名大会，确定最终由何人出马竞选下届总统。</p>
-<p>
-<b>北京高层首次直接表态</b></p>
-<p>
-中国政府总理李克强今天在两会闭幕记者会上表示，不管谁任下届美国总统，中美关系的发展都不会受影响。李克强在回答美国记者提问时强调，中美之间有广泛的共同利益，但毋庸讳言，也有分歧，有的还比较尖锐，但需注意到中美之间去年发生的一个重要事情，即：中国成为美国最大的贸易伙伴，双边贸易额接近5600亿美元，这本身就表明中美的共同利益是在不断扩大，而且远远大于分歧。 他指出，现在美国正在举行大选，很热闹，吸引眼球，但是不管花落谁家，最后谁当总统，他都相信中美关系向前发展的大势不会改变。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19119316/19119129" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119129_404,00.jpg" alt="USA Vorwahlen Rede von Marco Rubio" title="卢比奥"></a>
-<p>卢比奥</p>
-</div> 
-<p>
-观察家注意到，这是中国领导层首次直接谈及美国总统选举话题。上月24日，中国外交部一名发言人在记者会上表示，总统选举是美国内政，中方不对美国总统候选人的具体言论作出评论。</p>
-<p>
-特朗普在迄今的选战中，多次发表涉华言论，例如他曾表示，若当选总统，他将对进口的中国商品征税，作为对中方操作汇率的回应。</p>
-
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
