@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160317_hubble_giant_stars" target="bbc-mirror">哈勃望远镜在银河系边缘发现超大恒星群</a>
+</h2>
+<p>哈勃望远镜发现的这一连串超大恒星，数量超过20个，每个的密度都是太阳的100倍以上。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_taiwan_kmt_assets" target="bbc-mirror">来源一波三折 归属争论不清的国民党党产</a>
 </h2>
 <p>国民党来台湾超过70年，当年长期独裁统治时拥有的“党产”正确数目，至今仍是争议不断，要求归还声浪渐高。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>台湾即将在五月正式上任的蔡英文政府，随着本周正式宣布将由林全出任行政院长，正在逐渐成形之中。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_history_tw_japan_trace" target="bbc-mirror">台湾讲古：从老屋寻找日本过去留下的痕迹</a>
 </h2>
 <p>日本从1895年到1945年统治台湾五十年，在台湾的日常生活中留下了许多的痕迹，成为台湾在文化和日常生活中的一部份。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160317_press_review_trump_argentina_property" target="bbc-mirror">英媒看中国：中国称西方民主是笑话</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_brazil_lula_to_be_chief-of-staff" target="bbc-mirror">巴西前总统卢拉受罗塞夫任命为幕僚长</a>
 </h2>
 <p>正在接受洗钱案调查的巴西前总统卢拉已经同意担任现任领导人罗塞夫的新幕僚长，多个城市有民众聚集抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_world_happiness_ranking" target="bbc-mirror">世界幸福国家排名 丹麦第1中国第83</a>
-</h2>
-<p>根据最新调查报告，丹麦是世界上最幸福的国家，而布隆迪是世界上最不幸福的国家。中国排名第83位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
