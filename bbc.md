@@ -39,7 +39,7 @@
 </h2>
 <p>哈勃望远镜发现的这一连串超大恒星，数量超过20个，每个的密度都是太阳的100倍以上。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_taiwan_kmt_assets" target="bbc-mirror">来源一波三折 归属争论不清的国民党党产</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日本从1895年到1945年统治台湾五十年，在台湾的日常生活中留下了许多的痕迹，成为台湾在文化和日常生活中的一部份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160317_press_review_trump_argentina_property" target="bbc-mirror">英媒看中国：中国称西方民主是笑话</a>
 </h2>
