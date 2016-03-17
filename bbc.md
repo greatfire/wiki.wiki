@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马颁布行政命令，针对朝鲜近期进行的核试验和卫星发射举动，对其进行新一轮制裁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_military_concerns_forces_readiness" target="bbc-mirror">美军将领国会听证：美军部队备战状况“令人关注”</a>
 </h2>
