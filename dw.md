@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IEka?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中缅密松水电站工程有望重启</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）即将卸任的缅甸总统吴登盛于2011年叫停造价36亿美元的中缅两国密松（Myitsone）水电站合作项目，惹怒中国。该水电站一直受到争议，因为按规定，约90<i>%</i>的发电电力要输往中国。</p>
+<p>
+其它中国在缅甸的项目也受到了争议，包括遭到当地民众抗议的礼勃坦（Letpadaung）铜矿，以及连接中国西南地区和缅甸的油汽管道。</p>
+<p>
+澜湄合作首次领导人会议下周将在海南三亚举行。澜湄合作是"澜沧江-湄公河合作"机制的简称，机制成员包括中国、缅甸、老挝、泰国、柬埔寨、越南。</p>
+<p>
+会议举行前夕，中国外交部副部长刘正民强调，密松水电站是两国的一项"重要合作项目"，很遗憾该项目于2011年被缅甸政府叫停，但是合同依旧有效。如何推进这项合作对两国而言是很重要的事情。</p>
+<p>
+刘正民表示："我想，现任的政府已没时间重启这个项目。但我相信新政府一旦上台，中国政府将继续和他们讨论重启项目的事宜。"</p>
+<p>
+他说，他还不知道谁会代表缅甸政府出席下周的澜湄合作首次领导人会议。</p>
+<p>
+缅甸议会周二选出诺贝尔获得折昂山素季的亲信吴廷觉（Htin Kyaw）为新总统，他由此成为该国自60年代以来首位没有军方背景的领导人。</p>
+<p>
+<b>悄悄交涉</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19122944/19116937" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19116937_404,00.jpg" alt="Myanmar Htin Kyaw Staatspräsident mit Aung San Suu Kyi Parteivorsitzende" title="新当选的缅甸总统吴廷觉是昂山素季的亲信"></a>
+<p>新当选的缅甸总统吴廷觉是昂山素季的亲信</p>
+</div>
+<p>昂山素季的全国民主联盟（NLD）的消息人士告诉路透社，中国外交官悄悄地联系过该联盟的高级官员，商讨大坝事宜。</p>
+<p>
+北京和缅甸军方关系密切，但也试图加强和昂山素季的关系：去年，中国国家主席习近平在北京会见了昂山素季。</p>
+<p>
+中国外交部周三发表的一份声明称，习近平致电吴廷觉，祝贺其当选缅甸联邦共和国总统。习近平在文中指出，中缅两国山水相连，"胞波"友谊源远流长。不断深化中缅睦邻友好和互利合作，符合两国和两国人民的根本利益。"中方愿同缅方共同努力，推动中缅全面战略合作伙伴关系持续稳定发展，更好地造福两国人民。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IEkP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：五年计划与不自由的创新环境</a>
 </h2>
 <p>
@@ -56,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEee?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">窃听电话曝光 巴西总统压力倍增</a>
 </h2>
@@ -145,7 +185,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEZS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国制定新法严惩性侵犯罪</a>
 </h2>
@@ -881,69 +921,6 @@ rechts
 <a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E4%B8%AD%E9%97%B4%E7%BA%BF%E9%99%84%E8%BF%91%E6%B2%B9%E6%B0%94%E8%B5%84%E6%BA%90%E6%AD%A3%E5%BD%93%E5%90%88%E6%B3%95/a-18606619">中间线靠近中方一侧</a>进行的；中国外交部去年夏天曾表示，中间线中方一侧系无争议的中国管辖海域，油气开发活动"完全是中国主权权利和管辖权范围内的事情。"而在去年9月，日本方面对外界表示，日方已经确认中国在东海中间线附近建造了16处钻井平台，其中已经有7处出现了开采油气时产生的火焰。德新社援引日本官员消息称，这些钻井平台开始运行后，可能会导致日本一侧的天然气田资源向中方流动。</p>
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发<em>送一封空白电子邮件就能得到软件和相关信息</em>！</span></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDsS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国渔船在阿根廷经济专属区被击沉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）阿根廷海岸边防署周二（3月15日）在布宜诺斯艾利斯发表声明称，名为"鲁烟远渔010"的船只未有许可，在马德林港（Puerto Madryn）附近水域捕鱼，该地离首都1300公里，在阿根廷200海里专属经济区范围内。阿根廷方面称，事发地点位于大西洋南部海域，安全力量射击前，这艘非法在该地作业的中方船只企图冲撞阿根廷海岸边防警卫舰艇。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E5%BC%80%E7%81%AB%E7%A4%BA%E8%AD%A6%E4%B8%AD%E5%9B%BD%E6%B8%94%E6%94%BF%E8%88%B9-%E4%B8%AD%E6%96%B9%E8%A6%81%E6%B1%82%E6%BE%84%E6%B8%85/a-18903615" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国开火示警中国渔政船 中方要求澄清</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国渔政船遭韩国海军示警射击的一日后，中国外交部表示正要求韩方澄清此事，并确保中方人员和船只安全。 (09.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B8%94%E6%B0%91%E5%90%81%E8%AF%B7%E8%81%94%E5%90%88%E5%9B%BD%E5%B8%AE%E5%BF%99/a-18539991" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾渔民吁请联合国帮忙</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲中南海争议又添新内容。数十名菲律宾渔民提出申诉，要求联合国阻止中国方面在主权有争议海域侵犯菲律宾渔民捕鱼权。马尼拉政府2年前曾将南海争议提交国际仲裁。
-(25.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A2%AB%E6%8C%87%E5%9C%A8%E8%A5%BF%E9%9D%9E%E6%B5%B7%E5%9F%9F%E5%A4%A7%E8%A7%84%E6%A8%A1%E9%9D%9E%E6%B3%95%E6%8D%95%E9%B1%BC/a-18462554" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国被指在西非海域大规模非法捕鱼</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际环境保护组织—绿色和平周三（5月20日）公布一份研究报告，指责中国渔业公司在西非海岸的非法捕鱼规模越来越大。
-(20.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-阿方的声明还表示，该船没有听从以西班牙语和英语发出的上船检查的指令，关闭船上照明，并企图驶向国际水域。"为维护我们的渔业资源，并在中方拒绝上船检查之后，我方鸣枪警示。""但该船只开始冲撞巡逻船的行动。这一情况下才下令向对方船只的多个目标开火并将其重创。"</p>
-<p>
-"鲁烟远渔010"号的船长已交付警方并将送上法庭。中国外交部发言人陆慷周三在例行记者会上回答问题时说："北京时间3月14日上午9时许，中国渔船"鲁烟远渔010号"在阿根廷渔场作业时，被阿海警船追赶数小时，后阿方开枪射击，导致船体进水并逐渐沉没。船上4名中国船员被阿海警船救起，其他28名船员被附近中国渔船救起，未发生人员伤亡。 "</p>
-<p>
-他还表示："外交部和中国驻阿根廷大使馆已紧急向阿方提出交涉，对事件发生表示严重关切，要求阿方立即彻查并向中方通报详情，切实保障中国船员安全和合法权益，杜绝类似事件继续发生。" </p>
-<p>
-中国是阿根廷农产品出口的主要市场。2014年中国国家主席习近平访问该国时曾强调，两国关系正在开启前所未有的前景。</p>
-<p>
-大西洋南部海域是非法捕鱼发生频繁的地方，据信经常有中国或俄罗斯渔船介入。而中国是全球最大的海产品市场，拥有规模最大的远洋捕鱼船队。新加坡南洋理工大学的研究显示，近数十年里，中国的远洋捕鱼舰只已超过2460艘，但它们一般到非洲西海岸进行捕鱼活动。</p>
-<p>
-去年，绿色和平组织称，至少有74艘船主为中国人或由中国人运营的远洋捕鱼船在西非海岸从事非法捕鱼。</p>
-<p>
-中国的邻国韩国和越南也经常谴责中国船只非法进入它们的领海进行捕鱼。</p>
-<p>
-2012年，在阿根廷海域曾发生过类似事件，在鸣枪示警后，扣留了两艘在该国专属经济区非法捕鱼的中国渔船。那时，阿根廷当地媒体曾报道，中国非法渔船常常与该国腐败政府官员以及海岸警署相互勾结，从而达到非法捕鱼的目的。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
