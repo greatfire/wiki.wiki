@@ -63,7 +63,7 @@
 </h2>
 <p>日本海上自卫队说，一艘日本潜艇将在本周末访问菲律宾苏比克湾，这将是15年来日本潜艇首次访问菲律宾。随后，该潜艇还将停靠越南金兰湾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_obama_nominee_merrick_garland" target="bbc-mirror">奥巴马提名贾兰德为美国最高法院大法官</a>
 </h2>
