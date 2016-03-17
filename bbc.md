@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_china_gambia_tsai" target="bbc-mirror">中国与冈比亚复交 北京否认针对蔡英文</a>
+</h2>
+<p>中国宣布与冈比亚恢复外交关系，中国外交部发言人陆慷表示，中与冈建交的时间是由双方协商敲定，并未刻意针对任何人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160317_europe_china_clc" target="bbc-mirror">特稿：追思百年前一次大战中国劳工抵欧</a>
 </h2>
 <p>今年是第一次大战中的中国劳工军团首批人员抵达法国100周年。法国的一战劳工历史专家马骊对BBC中文网记者讲述这段历史研究对今天的重大意义。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>库尔德激进组织“库尔德自由之鹰”（TAK）说，周日（13日）发生在安卡拉的爆炸是他们所为。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160317_coc_china_charity_law" target="bbc-mirror">大家谈中国：《慈善法》让义行善举“阳光化”</a>
 </h2>
 <p>社会慈善需要有正规渠道、组织进行。零散的慈善难以达到应有的效果，愿《慈善法》能早日重塑民众信心，让慈善组织为中国公益事业尽力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160317_vid_china_tangshan_economy" target="bbc-mirror">“去产能”中的唐山钢铁工人李先生</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>“按劳取酬天经地义，原本堂堂正正的事，却横空飞出一个“讨”字，非得让人低三下四没有尊严”--《中国共产党新闻网》。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160317_fooc_burma_military_aung-san-suu-kyi" target="bbc-mirror">记者来鸿：缅甸—惊魂路遇惊魂人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_italy_china_money_laundering" target="bbc-mirror">中国银行米兰分行涉洗钱案或寻求庭外和解</a>
 </h2>
 <p>中国银行意大利米兰分行，被控协助当地华人洗黑钱，将45亿欧元非法收益汇到中国，面临意大利当局起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_nkorea_student" target="bbc-mirror">朝判美学生劳教15年 白宫要求立刻放人</a>
-</h2>
-<p>朝鲜判处美国大学生瓦姆比尔15年劳动教养，美国白宫指责判决出于政治原因，要求朝鲜给予特赦，立即释放瓦姆比尔。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
