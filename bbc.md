@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_dog_luna" target="bbc-mirror">德国狼犬加州海岸落水 一月后获救</a>
+</h2>
+<p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160317_uk_murder" target="bbc-mirror">杀害华裔妻子 英国男子被无限期拘押</a>
+</h2>
+<p>英国男子提姆西·艾伦，因精神失常将妻子斩首，法庭根据精神健康法案决定将其无限期拘押。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_germany_spy_trial" target="bbc-mirror">美俄通吃 德国三面间谍被判8年监禁</a>
 </h2>
 <p>一名德国情报机构前雇员被以叛国罪及泄漏国家机密罪判处8年监禁。他说传递情报不仅是为了冒险，也是为了得到别人的认可。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>哈勃望远镜发现的这一连串超大恒星，数量超过20个，每个的密度都是太阳的100倍以上。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_taiwan_kmt_assets" target="bbc-mirror">来源一波三折 归属争论不清的国民党党产</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>英国《卫报》周四（17日）电子版的一篇文章报道说，中国说看看美国的特朗普就知道西方的民主是笑话。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_japan_ambassador_china_relations" target="bbc-mirror">分析：“知华派”驻华大使会如何改变中日关系？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_eiu_report_trump_presidency_global_risks" target="bbc-mirror">报告：特朗普当选美总统列“全球十大风险”</a>
 </h2>
 <p>据英国经济学人智库（The EIU）报告说，美国共和党总统参选人特朗普（Donald Trump）赢得美国总统大选被视为全球面临的十大风险之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_usa_obama_n-korea_sanction" target="bbc-mirror">美国总统奥巴马下令对朝鲜实施新一轮制裁</a>
-</h2>
-<p>美国总统奥巴马颁布行政命令，针对朝鲜近期进行的核试验和卫星发射举动，对其进行新一轮制裁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_military_concerns_forces_readiness" target="bbc-mirror">美军将领国会听证：美军部队备战状况“令人关注”</a>
-</h2>
-<p>美国军方将领在美国国会作证时警告说，美军部队的备战状态令人关注，并担忧在军方预算开支削减、全球威胁升高以及在阿富汗和伊拉克冲突不断的情况下，美军无法打赢另外一场战争。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
