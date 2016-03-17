@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinanpc/" target="nyt-mirror">人大报告法案“高票通过“背后</a>
+</h2>
+<p>包括“十三五”规划在内，多项政府报告、法案在人大均获得高票通过。有分析称，五年计划受到强力支持，显示出代表对经济的信心。但也有代表表示今年会议缺乏言论自由。                Damir Sagolj/Reuters                北京，代表们抵达人民大会堂，参加全国人民代表大会最后一次会议。                                    Didi Kirsten Tatlow/The New York Times                    来自黑龙江省的全国人大代表刘蕾                    周三早上8点刚过不久...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17garlandnomination/" target="nyt-mirror">为什么奥巴马选择了加兰德？</a>
 </h2>
 <p>面对共和党的抵制，奥巴马需要一位过去受共和党支持，但仍能将法院推向更加自由和进步方向的人选。加兰德的资历无可非议，也会为最高法院带来一些新的视角。                Diego M. Radzinschi/The National Law Journal                2013年，法官梅里克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                                    The New York Times|Sources: Lee Epstein, Washing...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinatypo/" target="nyt-mirror">新华社报道出错，称习近平为“中国最后领导人”</a>
 </h2>
 <p>新华社的一篇报道误将“中国最高领导人”写作“中国最后领导人”，虽然很快被改正，但这个错误还是被广泛传播。习近平正进一步收紧媒体控制，类似错误可能招致惩罚。                Johannes Eisele/Agence France-Presse — Getty Images                中国国家主席习近平在北京的政协会议开幕大会上。                香港——在中国官方通讯社新华社的一篇报道中，作者原本打算称国家主席习近平为“中国最高领导人”，但因一字之差，使之变成了“中国最后领导人”。在周日下午发布之后，这篇文章很快被纠正，但这个表面看似带有煽动性...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160315/c15chinahalal/" target="nyt-mirror">中国考虑制定清真食品国家标准</a>
-</h2>
-<p>全球清真食品的市场规模几年内或达1.6万亿美元，中国商人正寻找清真食品的出口机会，食品安全及是否遵循伊斯兰律法等问题亟待解决。宗教领袖称建立国标利于提升形象。                Ed Jones/Agence France-Presse — Getty Images                在中国西北部的甘肃嘉峪关，一名服务员正走出一家清真饭馆的厨房。                北京─在中文里，人们用“清真”一词来形容符合伊斯兰教规的食品。这个词高挂在中国各地许多餐厅的招牌上，标志着从业者依据伊斯兰律法制作食物的承诺，包括禁用猪肉与酒精。不过在中国逾2300万的穆斯林人口...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
