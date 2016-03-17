@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_brazil_lula_to_be_chief-of-staff" target="bbc-mirror">巴西前总统卢拉受罗塞夫任命为幕僚长</a>
+</h2>
+<p>正在接受洗钱案调查的巴西前总统卢拉已经同意担任现任领导人罗塞夫的新幕僚长，多个城市有民众聚集抗议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_world_happiness_ranking" target="bbc-mirror">世界幸福国家排名 丹麦第1中国第83</a>
 </h2>
 <p>根据最新调查报告，丹麦是世界上最幸福的国家，而布隆迪是世界上最不幸福的国家。中国排名第83位。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_italy_china_money_laundering" target="bbc-mirror">中国银行米兰分行涉洗钱案或寻求庭外和解</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160316_focusonchina_halal_food" target="bbc-mirror">透视中国：国家要立法管理清真食品吗？</a>
 </h2>
 <p>今年两会又出现清真食品管理立法提案，令清真食品立法继续成为中文网络的热门话题，但因涉及宗教和民族的敏感话题，因此讨论也经常成为被审查内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160316_vid_china_congress_dissent" target="bbc-mirror">视频：中国政协蒋洪谈言论自由</a>
-</h2>
-<p>来自上海的中国全国政协委员蒋洪接受BBC简短专访。此前有中国媒体因刊登其批评政府打压言论自由的报道而被删稿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
