@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_ankara_blast_kurdish_tak_claim" target="bbc-mirror">安卡拉爆炸：库尔德组织TAK称对爆炸负责</a>
+</h2>
+<p>库尔德激进组织“库尔德自由之鹰”（TAK）说，周日（13日）发生在安卡拉的爆炸是他们所为。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160317_coc_china_charity_law" target="bbc-mirror">大家谈中国：《慈善法》让义行善举“阳光化”</a>
+</h2>
+<p>社会慈善需要有正规渠道、组织进行。零散的慈善难以达到应有的效果，愿《慈善法》能早日重塑民众信心，让慈善组织为中国公益事业尽力。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160317_vid_china_tangshan_economy" target="bbc-mirror">“去产能”中的唐山钢铁工人李先生</a>
 </h2>
 <p>BBC中文网在两会期间来到这座著名的工业重镇-唐山，京籍工人李先生与我们面对面，讲述了他每周往返的路途奔波，和他对大背景下失业危机的感受与打算。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>英国《卫报》周四（17日）电子版的一篇文章报道说，中国说看看美国的特朗普就知道西方的民主是笑话。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_japan_ambassador_china_relations" target="bbc-mirror">分析：“知华派”驻华大使会如何改变中日关系？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_japan_submarine_philippines" target="bbc-mirror">日潜艇本周访菲 系自卫队15年来首次</a>
 </h2>
 <p>日本海上自卫队说，一艘日本潜艇将在本周末访问菲律宾苏比克湾，这将是15年来日本潜艇首次访问菲律宾。随后，该潜艇还将停靠越南金兰湾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_obama_nominee_merrick_garland" target="bbc-mirror">奥巴马提名贾兰德为美国最高法院大法官</a>
-</h2>
-<p>现年63岁的贾兰德将取代刚刚去世的安东宁·斯卡利亚（Antonin Scalia）。上月，这名备受争议的保守派大法官突然病逝。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_feature_japanmanga" target="bbc-mirror">特稿：日本色情漫画鼻祖回应批评</a>
-</h2>
-<p>被认为是打开日本色情漫画闸门的日本著名女性漫画家竹宫惠子BBC记者采访，讲述了她对联合国批评日本儿童色情漫画的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
