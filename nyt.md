@@ -128,7 +128,7 @@
 </h2>
 <p>特朗普和希拉里在各自党内节节取胜，但美国人却并不喜欢他们。历史上的污点已被人牢记，民众心中的负面看法也难改变。他们是两个不受欢迎的胜利者。                Jim Wilson/The New York Times                                                    Jim Wilson/The New York Times                    周二，希拉里·克林顿在佛罗里达州棕榈滩县会议中心的一次活动上。盖洛普的数据显示，53%的美国人对她持负面评价。                              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160316/c16sorkin/" target="nyt-mirror">喜达屋收购案再次考验美国对华投资监管</a>
 </h2>
