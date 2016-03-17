@@ -33,7 +33,7 @@
 </h2>
 <p>根据最新调查报告，丹麦是世界上最幸福的国家，而布隆迪是世界上最不幸福的国家。中国排名第83位。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160316_italy_china_money_laundering" target="bbc-mirror">中国银行米兰分行涉洗钱案或寻求庭外和解</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国招商局集团拟竞购总部设在伦敦的波罗的海交易所。招商局愿意比其他竞购方出价更高。此前，新加坡交易所透露竞购意愿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_japan_submarine_philippines" target="bbc-mirror">日潜艇本周访菲 系自卫队15年来首次</a>
 </h2>
