@@ -57,7 +57,7 @@
 </h2>
 <p>现年63岁的贾兰德将取代刚刚去世的安东宁·斯卡利亚（Antonin Scalia）。上月，这名备受争议的保守派大法官突然病逝。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_feature_japanmanga" target="bbc-mirror">特稿：日本色情漫画鼻祖回应批评</a>
 </h2>
