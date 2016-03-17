@@ -46,7 +46,7 @@
 <br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十大风险排行榜：中国经济硬着陆居首</a>
 </h2>
@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEka?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中缅密松水电站工程有望重启</a>
 </h2>
