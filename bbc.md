@@ -39,7 +39,7 @@
 </h2>
 <p>今年是第一次大战中的中国劳工军团首批人员抵达法国100周年。法国的一战劳工历史专家马骊对BBC中文网记者讲述这段历史研究对今天的重大意义。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_is_kerry_genocide" target="bbc-mirror">美国谴责“伊斯兰国”犯下种族灭绝罪行</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>军人执政半个多世纪，能轻易放权、放弃赚大钱的机会？记者搭车前往曼德勒，发现旅途险象环生、旅友对前景仍然心神不定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_eiu_report_trump_presidency_global_risks" target="bbc-mirror">报告：特朗普当选美总统列“全球十大风险”</a>
 </h2>
