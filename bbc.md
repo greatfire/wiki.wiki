@@ -57,7 +57,7 @@
 </h2>
 <p>朝鲜判处美国大学生瓦姆比尔15年劳动教养，美国白宫指责判决出于政治原因，要求朝鲜给予特赦，立即释放瓦姆比尔。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160316_us_china_sea" target="bbc-mirror">美批评中国以“强权即公理”应对南海争议</a>
 </h2>
