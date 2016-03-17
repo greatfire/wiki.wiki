@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IEoB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局前工作人员因间谍罪被判刑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这名德国联邦情报局工作人员的特工生涯，看上去有些幼稚和外行：他通过未加密的电子邮件为美国中央情报局、后又为
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%B0%8B%E6%B1%82%E5%90%8C%E5%BE%B7%E5%9B%BD%E4%BA%A4%E6%8D%A2%E8%A2%AB%E5%88%A4%E5%88%91%E6%83%85%E6%8A%A5%E4%BA%BA%E5%91%98/a-16950810">俄罗斯秘密情报机构</a>传递文件。然而就是以这种方式，他为美国中情局工作了6年之久。现在，德国慕尼黑最高法院宣判32岁的马库斯·R（Markus R）犯有叛国罪和泄密罪，因此判处8年监禁，剥夺其选举权。</p>
+<p>
+慕尼黑最高法院做出了轻于联邦检察院量刑建议的判决。此前，联邦检察院控告马库斯·R犯有叛国罪，且情节严重，要求法院对其判处10年有期徒刑。而马库斯·R的辩护律师则主张对其当事人做出更轻的判决，但是没有提出具体的量刑。马库斯·R的辩护律师施罗特（ Klaus Schroth）说，他不是专业间谍，而只是出于个人动机。这位年轻人并不完全清楚他的所作所为造成的影响，而是视为一场"警匪之间的精彩游戏"。其辩护律师认为马库斯·R的行为算不上是叛国罪，而仅仅是涉及秘密情报的间谍行为。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19123167/18925592" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18925592_401,00.jpg" alt="Berlin Zentrale Bundesnachrichtendienst BND " title="位于柏林的德国联邦情报局总部"></a>
+<p>位于柏林的德国联邦情报局总部</p>
+</div> <p>
+<strong>出卖情报获8万酬金</strong></p>
+<p>
+办公室文秘专业毕业的马库斯·R在2008年至2014年期间，总共向美国中情局提供了200多份
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E6%83%85%E6%8A%A5%E5%B1%80%E7%88%86%E7%9B%91%E8%A7%86%E8%AE%B0%E8%80%85%E4%B8%91%E9%97%BB/a-2018597">德国联邦情报局</a>的高度机密或者绝密文件，为此至少获得超过8万欧元的酬金。在法庭上他对此供认不讳。谈到其作案动机，他的解释是出于无聊、失望和工作任务要求过低。</p>
+<p>
+尤其重要的是他所提供的文件中包括一个
+<a href="http://dw.com/zh/%E5%90%8D%E5%8D%95%E9%81%AD%E6%B3%84%E9%9C%B2-%E5%BE%B7%E5%9B%BD%E9%97%B4%E8%B0%8D%E5%8D%B1%E9%99%A9%E4%BA%86/a-18189358">记录在国外的实名和匿名德国特工的数据库</a>。据称，他还使德国联邦情报局一名国外线人的生命受到威胁。</p>
+<p>
+2014年，马库斯·R还通过电子邮件为俄罗斯情报机构效力。起诉书称，他为俄罗斯秘密情报机构提供的三份文件中包括一份"非常有价值"的资料。但是在同俄罗斯人开始合作之前，他自己又中断了所有的联络。马库斯·R从2014年7月起被拘留审查。他在递交法院的最后一份陈述中请求法院对他从宽处理。他说："我诚挚地请求所有相关人士原谅我的行为。"</p>
+<p>
+<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IEnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十大风险排行榜：中国经济硬着陆居首</a>
 </h2>
 <p>
@@ -42,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEka?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中缅密松水电站工程有望重启</a>
 </h2>
@@ -237,7 +268,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IET1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">担心恐袭 德国暂时关闭在土耳其使馆</a>
 </h2>
@@ -890,32 +921,6 @@ rechts
 潘宇舟表示，在教育、医疗和退休制度等方面，中国近年来的进步相当可观。德国各城市和基金会，目前正与中方进行各种交流计划，高克此行将会重申德中两国合作的重要性。</p>
 <p>
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发<em>送一封空白电子邮件就能得到软件和相关信息</em>！</span></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IE1m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：风险试验，结果未知</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）每年一度的全国人大会议闭幕前，中国国家总理李克强再次作出乐观的表述。虽然他并不否认中国经济发展存在着问题，但他认为，希望大于困难。他说，中国决不会完不成既定的目标，而硬着陆不可能发生。</p>
-<p>
-之前人大代表通过了新的充满愿景的五年计划。至2020年中国的经济增长目标锁定在6.5%左右，而那时中国的经济产能以及老百姓的收入同2010年相比将翻一倍，贫困程度也大幅降低。未来数年里，中国经济必须实现全新的定位：从世界工厂，转变成更多技术创新、国内消费以及更多服务的经济体。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19120166/18376324" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376324_404,00.jpg" alt="Bilsky Philipp Kommentarbild App" title="Bilsky Philipp"></a>
-<p>Bilsky Philipp</p>
-</div> <p>
-<b>一枚巨型社会与政治炸弹</b></p>
-<p>
-毫无疑问，既定经济改革的方向是正确的，但过去数月来却屡屡显示出，实施改革计划的过程并非一帆风顺。中国进行的这场试验能否成功，目前还无人知道答案。它所面临的严峻挑战，可以从几天前东北煤矿矿工的抗议中窥见一斑。这些讨薪的工人已有数月之久没有领到薪酬。中国的煤炭领域产能严重过剩，未来仅在煤钢产业裁员人数将高达180万人。</p>
-<p>
-这将是一枚巨型社会炸弹，从根基上动摇共产党执政的合法性。数十年来，中共不断向人民许诺经济发展，今天比昨天好，明天会比今天更好。但如果经济改革失败，由此产生的社会和政治后果将难以估量。中国领导层对此心知肚明。人大期间，新闻审查的新规定也浮出水面，其中包括不准对股市进行负面报道，而媒体应当多多报道稳定经济增长的实例。</p>
-<p>
-<em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
