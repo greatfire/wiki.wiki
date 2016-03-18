@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IFgx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西启动对总统罗塞夫的弹劾程序</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴西国会以绝对多数赞成票通过一项有关成立特别委员会的决议。由65名议员组成的特别委员会将负责监督对
+<a href="http://dw.com/zh/%E7%BD%97%E5%A1%9E%E5%A4%AB%E8%AA%93%E8%A8%80%E5%BD%93%E4%B8%80%E5%90%8D%E6%9B%B4%E5%A5%BD%E7%9A%84%E6%80%BB%E7%BB%9F/a-18022667">国家总统罗塞夫</a>（Dilma Rousseff）的弹劾程序并提交相关报告。去年12月，罗塞夫的死敌之一、巴西众议院议长库尼亚（Eduardo Cunha）对总统罗塞夫启动了弹劾程序。现在他宣布将加速推动弹劾程序。弹劾总统首先要在众议院获得三分之二议员的同意之后，才能提交参议院继续讨论。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19126563/19126069" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19126069_404,00.jpg" alt="Brasilien Proteste gegen Dilma Rousseff Luiz Inacio Lula da Silva " title="巴西民众示威要求罗塞夫下台"></a>
+<p>巴西民众示威要求罗塞夫下台</p>
+</div> <p>
+巴西总统罗塞夫被控对巴西最近十几年来最严重的经济衰退负有责任。除此之外，她被控在担任总统期间发生一系列贪污受贿案，其中大部分指控与巴西石油公司（Petrobras）的生意有关。巴西石油公司被控操纵投标，帮助一些建筑公司虚开工程报价，牟利约合20亿美元，并用部分不当所得贿赂政治家和政党。</p>
+<p>
+<b>催泪弹对付示威者</b></p>
+<p>
+周四，无论是在巴西利亚还是在圣保罗，要求总统罗塞夫下台的呼声再次高涨。警方使用催泪弹对付试图冲入总统府和国会大楼的成千上万的愤怒民众。罗塞夫为
+<a href="http://dw.com/zh/%E5%B7%B4%E8%A5%BF%E5%89%8D%E6%80%BB%E7%BB%9F%E6%B6%89%E8%B4%AA%E5%BC%95%E5%8F%91%E6%B8%B8%E8%A1%8C-%E5%8F%8D%E5%AF%B9%E4%B8%8E%E6%94%AF%E6%8C%81%E5%90%8C%E5%9C%A8/a-19095999">前总统卢拉</a>（ Luiz Inacio Lula da Silva）进行辩护并任命他为内阁幕僚长的决定引起众怒。民众指责卢拉通过这一新的任务获得极高的豁免权。卷入巴西石油公司的行贿丑闻的卢拉因涉嫌洗钱和诈骗受到调查。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19126563/19122946" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19122946_404,00.jpg" alt="Brasilien Luiz Inacio Lula da Silva und Dilma Rousseff in Brasilia" title="罗塞夫任命前总统卢拉为内阁幕僚长"></a>
+<p>罗塞夫任命前总统卢拉为内阁幕僚长</p>
+</div>
+<p>卢拉宣誓就任总统幕僚长不久，随即遭一位联邦法院法官下令停职。但是政府继而提出上诉。现年70岁的卢拉是否最终能够上任，现在还不清楚。</p>
+<p>
+数周来，巴西女总统罗塞夫受到民众的大规模抗议。仅在上周末，就有300万人走上街头示威。目前这位左翼女总统的支持率不到10%。大约60%的巴西人支持弹劾这位女总统。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IFes?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：科隆除夕夜事件现场警员不足百人</a>
 </h2>
 <p>
@@ -794,69 +832,6 @@ rechts
 《联合早报》相关报道指出，新加坡交易所已提出了非约束性的买入报价。波罗的海贸易海运交易所提供海运市场实物和衍生合同交易和结算的信息，约有600个成员，包括世界上主要的航运公司。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IEJY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔不畏"炮轰" 坚守难民政策</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔在联邦议会上做政府工作报告时发出呼吁："我们应该展示出一个富裕之洲能够共同克服挑战的精神。在此过程中我们应该铭记：只有欧洲好，德国才能长期的好下去。因此各国、欧盟和国际社会应继续寻找长期的解决方案，难民的数量才会减少。"</p>
-<p>
-她因此向土耳其发出呼吁，希望后者能协助北约在爱琴海的行动，让他们能够检查难民的每个逃难通道。默克尔遗憾地表示，人们发现，蛇头察觉有人在岛上巡逻后选择绕道而行："因此我们需要土耳其所有海域的进入权。"上周一，德国主导下的北约爱琴海行动开始打击偷渡。到目前为止，他们只能在莱斯博斯岛（Lesbos）周围进行巡视。</p>
-<p>
-这名德国总理也肯定了土耳其的难民政策，她同时对一些欧洲国家提出批评："土耳其这些年接受了两百多万难民，准确地说是大约270万难民，这个成绩再怎么表扬都不为过。作为一个有着28个成员国、5亿居民的联盟，到目前为止，在分担负担时如此艰难，这对欧洲来说并不光彩。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19121268/19067720" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19067720_404,00.jpg" alt="Griechenland Mazedonien Flüchtlinge aus Afghanistan Idomeni" title="希腊马其顿边境滞留的难民"></a>
-<p>希腊马其顿边境滞留的难民</p>
-</div>
-<p>因为巴尔干路线上的多个国家关闭边界大门，大量难民不得其门而入，目前的难民数量有所下降。默克尔发出警告，人们不应看表面现象："德国和其他一些欧盟国家情况的暂时缓和是一个样子，希腊的状况则是另外一个样子。"那里的情况不应长期持续下去。否则整个欧盟都将会受到牵连。关键并不在于减少本国的难民数量，而是减少所有成员国家的难民数量。欧盟和土耳其将会在本周四和周五在布鲁塞尔举行峰会。德国左翼党议会党团负责人巴尔迟（Dietmar Bartsch）对默克尔和欧盟居然将埃尔多安领导的土耳其作为解决危机的关键角色表示极其不满。他指出，土耳其总统埃尔多安是一个将记者送入监狱、限制新闻自由的人。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E5%B0%94%E5%B9%B2%E8%B7%AF%E7%BA%BF%E9%81%AD%E5%B0%81%E9%9A%BE%E6%B0%91%E5%AF%BB%E6%89%BE%E6%96%B0%E8%B7%AF%E5%BE%84/a-19098684" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴尔干路线遭封，难民寻找新路径</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>作为维也纳西巴尔干会议的结果，难民迄今最广泛使用的巴尔干路线基本被封；奥地利实施的日均接受难民上限制也将继续向南推广。对难民和人口走私贩而言，替代性路线行情看涨。
-(07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8A%A5%E7%A4%BE%E9%81%AD%E8%AD%A6%E6%96%B9%E7%AA%81%E8%A2%AD/a-19095870" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其报社遭警方突袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其法院判定一家对政府持批评态度的报社归国家接管后，警方强行闯进这家媒体的编辑部，并动用催泪瓦斯及水柱驱离在外聚集的示威民众。 (05.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E4%B8%8D%E5%AB%8C%E5%A4%9A%E5%9C%9F%E5%B0%8F%E5%9F%8E%E6%AC%B2%E7%94%B3%E8%AF%B7%E8%AF%BA%E8%B4%9D%E5%B0%94%E5%92%8C%E5%B9%B3%E5%A5%96/a-19093826" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民不嫌多！土小城欲申请"诺贝尔和平奖"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>基利斯(Kilis)是紧邻叙利亚边境的一座土耳其城市。该市接待的难民数量比城市总人口还多。现在，土耳其执政党“正义与发展党（AKP）”的一位国会议员已正式提出，应授予基利斯“诺贝尔和平奖”。 (05.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-土耳其和欧盟之间的协定是否能够快速地对难民危机产生影响，德国执政党之一基社盟（CSU)在默克尔发表讲话之前再次对此表示了严重的怀疑。基社盟秘书长朔伊尔（Andreas Scheuer）提出，另外，欧盟各国之间分配难民计划如何执行也是一个未知数。</p>
-<p>
-默克尔在周三晚间（3月16日）与德国基社盟主席泽霍费尔（Horst Seehofer）再次就具有争议的难民政策进行讨论。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
