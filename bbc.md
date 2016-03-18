@@ -51,7 +51,7 @@
 </h2>
 <p>发生的都是注定的？一次难以理喻的邂逅，让心血来潮去看时装的BBC记者重温昔日风华，慨叹缘之奇妙。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_china_columnist_out-of-contact" target="bbc-mirror">中国媒体专栏作者贾葭赴港途中“失踪”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。中国方面敦促朝鲜方面执行安理会相关决议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜向半岛东部海域发射弹道导弹</a>
 </h2>
 <p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_dog_luna" target="bbc-mirror">德国狼犬加州海岸落水 一月后获救</a>
 </h2>
