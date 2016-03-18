@@ -33,7 +33,7 @@
 </h2>
 <p>一名德国情报机构前雇员被以叛国罪及泄漏国家机密罪判处8年监禁。他说传递情报不仅是为了冒险，也是为了得到别人的认可。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160317_hubble_giant_stars" target="bbc-mirror">哈勃望远镜在银河系边缘发现超大恒星群</a>
 </h2>
