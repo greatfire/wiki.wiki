@@ -39,7 +39,7 @@
 </h2>
 <p>英国男子提姆西·艾伦，因精神失常将妻子斩首，法庭根据精神健康法案决定将其无限期拘押。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_germany_spy_trial" target="bbc-mirror">美俄通吃 德国三面间谍被判8年监禁</a>
 </h2>
