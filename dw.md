@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IFdd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军：中国可能在南海继续填海造岛</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，美国海军作战部部长理查森（John Richardson）周四表示，美方已经注意到中国正在四年前从菲律宾手中夺取的岛礁附近进行一些活动，可能是在为更多填海造岛项目做准备。</p>
+<p>
+理查森上将表示担心，未来几周内海牙国际法庭预计将会对菲律宾就南中国海主权争议针对中国提起的诉讼做出裁决，这可能会进一步促使北京在相关岛礁附近提出专属经济区（EEZ）的权利。</p>
+<p>
+理查森对路透社记者表示，美国正在考虑如何对这一举动作出反应。他说，美国军方已经观察到中方在斯普拉特利群岛（Spratly，中国称南沙群岛）北端距离菲律宾苏比克湾约125海里的斯卡布罗浅滩（Scarborough Shoal，中国称黄岩岛）进行的活动。</p>
+<p>
+"我认为我们看到了一些海面上的船只活动，应该是在进行类似勘测的工作。这是令人担忧的区域……可能会是中国下一个填海造岛工程"，理查森还表示，目前尚不清楚中方在黄岩岛附近的活动是否与菲律宾提起的诉讼案有关联。2012年，中国与菲律宾在黄岩岛发生对峙之后，实际上控制了该岛礁。</p>
+<p>
+这位美军上将认为，中国在南中国海的主权诉求，包括大面积的填海造岛工程，都对这一数十年来全球重要通商航道的自由航行构成了威胁。全球大约三成的贸易货物都通过这一航线进行运输。</p>
+<p>
+<b>中国计划设立南海防空识别区？</b></p>
+<p>
+在记者问到，如果海牙国际仲裁法庭作出不利北京的裁决，中国是否会效仿其2013年在东海的做法，在南中国海海域设置防空识别区（ADIZ）。理查森就此回答道："这肯定是我们关切的一个问题。……我们将会拭目以待。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19126357/18953155" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18953155_404,00.jpg" alt="China Inseln Süd China Meer " title="中国在南沙另一岛礁“华阳礁”（Cuarteron Reef）进行的填海造岛工程"></a>
+<p>中国在南沙另一岛礁“华阳礁”（Cuarteron Reef）进行的填海造岛工程</p>
+</div>
+<p>理查森表示，美国计划继续在南中国海争议岛礁附近12海里区域内进行宣誓航行自由权的行动。</p>
+<p>
+在2013年中国划定东海防空识别区之后，美国就派出了B-52轰炸机飞进了该区域。</p>
+<p>
+理查森表示，中国在南中国海日益增强的军事化行动引起地区其它国家的合作意识让他留下深刻印象，而这种合作不仅仅是双边的，也包括多边合作。</p>
+<p>
+<b>"美国应是首选伙伴"</b></p>
+<p>
+2014年以来，印度和日本都参加了美军代号"马拉巴尔"（Malabar）的军事演习，预计两国今年还会继续参加，演习科目也会变得更加复杂广泛。军事演习的地点距离东海和南中国海海域都不远。</p>
+<p>
+韩国、日本和美国也在更紧密地展开合作，理查森说，美国还欢迎地区其它国家参加美国在南中国海域的联合巡逻行动，但是决定权在于相关国家自身。</p>
+<p>
+美国军方认为现在是与越南、菲律宾和印度等国重新建立更紧密合作关系的好机会，因为这些国家都意识到捍卫海上航行自由的重要性。</p>
+<p>
+不过理查森也指出，鉴于中国经济在地区的影响力和重要性，华盛顿必须审慎行事，不能强迫任何伙伴陷入为难的境地。"我们希望能够促使美国成为相关国家的首选合作伙伴，但是对方不一定要拒绝地区其它伙伴"，他说。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IFch?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">CCTV纪录片抨击美国人权引争议</a>
 </h2>
 <p>
@@ -810,128 +857,6 @@ rechts
 作者随后概括总结了中国的三大战略目标，分别是"强大的品牌"、"核心技术的转移"，以及"开拓新市场"，并在文章最后写道："中国的收购政策不是问题，目前还不是。但如果扩张继续以这个速度进行，西方企业将对平等的竞争规则提出更多要求。这方面是有一些问题的。目前中国可以毫不受限制地在海外进行收购，而外方投资者在中国则不享受这个待遇……因此，出于自身利益考虑，中国企业应注重让政府清除这些（外方投资）障碍，以便欧洲和美国方面不会突然对所谓的工业甩卖叫停。"</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IE8s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">靠创业公司拉动经济增长？</a>
-</h2>
-<p>
-
-
-<div class="col3">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserL video" data-media-id="19120588">
-<div class="mediaItem" data-media-id="19120588">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160316_001_startup_01v_sd"><input type="hidden" name="file_duration" value="167"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="靠创业公司拉动经济增长？"><input type="hidden" name="media_id" value="19120588"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160316_001_startup_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:47</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>靠创业公司拉动经济增长？</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/19120588">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IE8a%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F+http%3A%2F%2Fdw.com%2Fp%2F1IE8a%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Tumblr-sharing&name=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Weibo-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Renren-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Kaixin-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Digg-sharing&title=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%2Fav-19120588%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%EF%BC%9F', '19120588', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1IE8a</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>靠创业公司拉动经济增长？</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> 
 </p>
 <p>
 	<small> ============== 2天前</small>
