@@ -116,7 +116,7 @@
 </h2>
 <p>第四份《世界幸福度报告》显示，在150个国家中，丹麦再次成为世界上最幸福的国家，布隆迪排名垫底，中国排第83位。健康寿命、政府腐败和社会公平等是主要因素。                Nils Meilvang/European Pressphoto Agency                自2012年以来，丹麦在《世界幸福度报告》中四次登顶。                                    Tyler Hicks/The New York Times                    布隆迪首都布琼布拉的一个市场。在《世界幸福度报告》中，这个贫穷的非洲国家垫底...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160317/c17mcafee/" target="nyt-mirror">AlphaGo是怎么学会下围棋的</a>
 </h2>
