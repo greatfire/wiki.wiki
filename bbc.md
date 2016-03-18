@@ -27,7 +27,7 @@
 </h2>
 <p>英国男子提姆西·艾伦，因精神失常将妻子斩首，法庭根据精神健康法案决定将其无限期拘押。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_germany_spy_trial" target="bbc-mirror">美俄通吃 德国三面间谍被判8年监禁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>今年是第一次大战中的中国劳工军团首批人员抵达法国100周年。法国的一战劳工历史专家马骊对BBC中文网记者讲述这段历史研究对今天的重大意义。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_is_kerry_genocide" target="bbc-mirror">美国谴责“伊斯兰国”犯下种族灭绝罪行</a>
 </h2>
