@@ -45,13 +45,13 @@
 </h2>
 <p>国民党来台湾超过70年，当年长期独裁统治时拥有的“党产”正确数目，至今仍是争议不断，要求归还声浪渐高。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_china_gambia_tsai" target="bbc-mirror">中国与冈比亚复交 北京否认针对蔡英文</a>
 </h2>
 <p>中国宣布与冈比亚恢复外交关系，中国外交部发言人陆慷表示，中与冈建交的时间是由双方协商敲定，并未刻意针对任何人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160317_europe_china_clc" target="bbc-mirror">特稿：追思百年前一次大战中国劳工抵欧</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网在两会期间来到这座著名的工业重镇-唐山，京籍工人李先生与我们面对面，讲述了他每周往返的路途奔波，和他对大背景下失业危机的感受与打算。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160317_twletter_new_government_tsai" target="bbc-mirror">台湾来鸿：逐渐成形的蔡英文政府</a>
 </h2>
