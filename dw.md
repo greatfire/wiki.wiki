@@ -28,7 +28,7 @@
 不过，2015年11月底，他因骨髓移植的排异反应再次住院，并最终病逝。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFiJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国媒体人贾葭失踪  疑涉“公开信事件”</a>
 </h2>
@@ -248,7 +248,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFch?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">CCTV纪录片抨击美国人权引争议</a>
 </h2>
