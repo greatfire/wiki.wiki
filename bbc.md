@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜向半岛东部海域发射弹道导弹</a>
+</h2>
+<p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_dog_luna" target="bbc-mirror">德国狼犬加州海岸落水 一月后获救</a>
 </h2>
 <p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160317_fooc_burma_military_aung-san-suu-kyi" target="bbc-mirror">记者来鸿：缅甸—惊魂路遇惊魂人</a>
 </h2>
 <p>军人执政半个多世纪，能轻易放权、放弃赚大钱的机会？记者搭车前往曼德勒，发现旅途险象环生、旅友对前景仍然心神不定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_eiu_report_trump_presidency_global_risks" target="bbc-mirror">报告：特朗普当选美总统列“全球十大风险”</a>
-</h2>
-<p>据英国经济学人智库（The EIU）报告说，美国共和党总统参选人特朗普（Donald Trump）赢得美国总统大选被视为全球面临的十大风险之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
