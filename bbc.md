@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_china_columnist_out-of-contact" target="bbc-mirror">中国媒体专栏作者贾葭赴港途中“失踪”</a>
+</h2>
+<p>据其律师说，这名在北京工作的媒体专栏作者提醒一家媒体不要刊载一封要求习近平辞职的公开信，之后失联。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_brazil_lula_appointment_blocked" target="bbc-mirror">巴西法院下令暂缓卢拉出任政府内阁成员</a>
+</h2>
+<p>在巴西前总统卢拉宣誓就任总统罗塞夫的幕僚长之后不久，一名法官叫停了这一任命。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_migrant_crisis_eu_turkey" target="bbc-mirror">移民危机：欧盟争取与土耳其达成难民问题协议</a>
 </h2>
 <p>卢森堡首相说，欧盟领导人已就如何缓解移民危机方案达成共识，并将联合向土耳其表明欧盟的立场。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_japan_ambassador_china_relations" target="bbc-mirror">分析：“知华派”驻华大使会如何改变中日关系？</a>
 </h2>
 <p>新加坡国立大学舛友雄大：若横井裕确实上任，他将试图借助于这些安排进一步改善亚洲两大经济强国之间的双边关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_jp_reporter_missing_syria" target="bbc-mirror">在叙利亚失踪日本记者安田纯平视频求助</a>
-</h2>
-<p>日本政府表示，其相信通过社交媒体脸书视频求助的日本人为在叙利亚失踪记者安田纯平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_china_labour_pay_rights" target="bbc-mirror">新闻观察：阆中民工讨薪 谁该站在审判台上</a>
-</h2>
-<p>“按劳取酬天经地义，原本堂堂正正的事，却横空飞出一个“讨”字，非得让人低三下四没有尊严”--《中国共产党新闻网》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
