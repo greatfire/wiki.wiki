@@ -73,7 +73,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFUv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纵火点燃难民营的凶犯被判入狱</a>
 </h2>
@@ -103,7 +103,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEoB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局前工作人员因间谍罪被判刑</a>
 </h2>
@@ -201,7 +201,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEkP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：五年计划与不自由的创新环境</a>
 </h2>
