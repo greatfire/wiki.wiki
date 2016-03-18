@@ -63,7 +63,7 @@
 </h2>
 <p>中国宣布与冈比亚恢复外交关系，中国外交部发言人陆慷表示，中与冈建交的时间是由双方协商敲定，并未刻意针对任何人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160317_europe_china_clc" target="bbc-mirror">特稿：追思百年前一次大战中国劳工抵欧</a>
 </h2>
