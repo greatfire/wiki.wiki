@@ -21,7 +21,7 @@
 </h2>
 <p>据其律师说，这名在北京工作的媒体专栏作者提醒一家媒体不要刊载一封要求习近平辞职的公开信，之后失联。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_brazil_lula_appointment_blocked" target="bbc-mirror">巴西法院下令暂缓卢拉出任政府内阁成员</a>
 </h2>
@@ -101,6 +101,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160318_britain_focus_rewilding" target="bbc-mirror">漫话英伦：何日再闻野狼嚎</a>
+</h2>
+<p>英伦岛上“重归荒野”如火如荼。重现野猪林是一回事，再闻野狼嚎则是另一回事了。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160317_coc_china_charity_law" target="bbc-mirror">大家谈中国：《慈善法》让义行善举“阳光化”</a>
 </h2>
 <p>社会慈善需要有正规渠道、组织进行。零散的慈善难以达到应有的效果，愿《慈善法》能早日重塑民众信心，让慈善组织为中国公益事业尽力。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160317_press_review_trump_argentina_property" target="bbc-mirror">英媒看中国：中国称西方民主是笑话</a>
 </h2>
 <p>英国《卫报》周四（17日）电子版的一篇文章报道说，中国说看看美国的特朗普就知道西方的民主是笑话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_ana_japan_ambassador_china_relations" target="bbc-mirror">分析：“知华派”驻华大使会如何改变中日关系？</a>
-</h2>
-<p>新加坡国立大学舛友雄大：若横井裕确实上任，他将试图借助于这些安排进一步改善亚洲两大经济强国之间的双边关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
