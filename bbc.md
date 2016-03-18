@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜发射导弹 中国敦促平壤执行安理会决议</a>
+</h2>
+<p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。中国方面敦促朝鲜方面执行安理会相关决议。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜向半岛东部海域发射弹道导弹</a>
 </h2>
 <p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160317_twletter_new_government_tsai" target="bbc-mirror">台湾来鸿：逐渐成形的蔡英文政府</a>
 </h2>
 <p>台湾即将在五月正式上任的蔡英文政府，随着本周正式宣布将由林全出任行政院长，正在逐渐成形之中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_history_tw_japan_trace" target="bbc-mirror">台湾讲古：从老屋寻找日本过去留下的痕迹</a>
-</h2>
-<p>日本从1895年到1945年统治台湾五十年，在台湾的日常生活中留下了许多的痕迹，成为台湾在文化和日常生活中的一部份。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
