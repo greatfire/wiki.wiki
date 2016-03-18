@@ -134,7 +134,7 @@
 </h2>
 <p>面对共和党的抵制，奥巴马需要一位过去受共和党支持，但仍能将法院推向更加自由和进步方向的人选。加兰德的资历无可非议，也会为最高法院带来一些新的视角。                Diego M. Radzinschi/The National Law Journal                2013年，法官梅里克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                                    The New York Times|Sources: Lee Epstein, Washing...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16sanctions/" target="nyt-mirror">美国解除古巴个人旅行禁令，取消美元交易限制</a>
 </h2>
