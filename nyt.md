@@ -32,13 +32,13 @@
 </h2>
 <p>不久前，现年48岁的性感女星帕梅拉·安德森为《花花公子》最后一期全裸封面当模特。但长久以来，她一直逐步走向人生“第二章”：剪短银发，藏起乳沟，成为了艺术缪斯。                Emily Berl for The New York Times                帕梅拉·安德森在摄影师卢克·吉尔福德位于好莱坞山的家中摆姿势拍照。                                    Emily Berl for The New York Times                    今年2月，安德森和儿子布兰登·李（左）、迪伦·李（右）在洛杉矶的圣罗...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17academy/" target="nyt-mirror">李安等人抗议，换来奥斯卡拙劣的道歉</a>
 </h2>
 <p>包括李安在内的二十多位亚裔会员要求美国电影艺术与科学学院为奥斯卡颁奖礼上的诋毁言论道歉，然而学院笨拙的官方回应再次被大众指责为语气傲慢而乏味。                Chris Pizzello/Invision, via Associated Press                奥斯卡颁奖礼主持人克里斯·洛克开玩笑称，三名亚裔儿童是普华永道的会计师。美国电影艺术与科学学院约二十多名亚洲成员表示，他们觉得这个玩笑是一种诋毁。                洛杉矶——对于外界指其缺乏种族敏感的抗议，好莱坞的这个学院再度做出笨拙的回应。周二，美国电影艺术与科学学院(Academy o...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160318/c18visa/" target="nyt-mirror">投资移民暴露美国安全漏洞，中国人被重点盯防</a>
 </h2>
