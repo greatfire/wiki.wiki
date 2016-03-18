@@ -33,7 +33,7 @@
 </h2>
 <p>BBC电纪录片透露一段奥巴马在2009年哥本哈根气候变化大会上“逼”中国签署气候变化协议的内幕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯萨拉赫与警方交火受伤落网</a>
 </h2>
