@@ -38,13 +38,19 @@
 </h2>
 <p>包括李安在内的二十多位亚裔会员要求美国电影艺术与科学学院为奥斯卡颁奖礼上的诋毁言论道歉，然而学院笨拙的官方回应再次被大众指责为语气傲慢而乏味。                Chris Pizzello/Invision, via Associated Press                奥斯卡颁奖礼主持人克里斯·洛克开玩笑称，三名亚裔儿童是普华永道的会计师。美国电影艺术与科学学院约二十多名亚洲成员表示，他们觉得这个玩笑是一种诋毁。                洛杉矶——对于外界指其缺乏种族敏感的抗议，好莱坞的这个学院再度做出笨拙的回应。周二，美国电影艺术与科学学院(Academy o...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160318/c18up-chinatrade/" target="nyt-mirror">是真是假？盘点特朗普的涉中国言论</a>
 </h2>
 <p>特朗普扬言对中国征收高关税，指责中国不开放市场，操纵货币，坑害美国。他关于中国的竞选言论有几分是符合事实的？又有哪些纯属胡说？本文逐条分析。                Agence France-Presse — Getty Images                中国东部浙江省义乌市一家工厂，一名工人正在核查一台生产出口毛毯的机器。                如果有一件事在唐纳德·特朗普(Donald Trump)看来似乎确定无疑的话，那就是美国从中国得到了不公平的待遇。对那些花时间来研究美国与中国的经济关系的人来说，特朗普对关系失调的描述，既包括合理、准确的怨言，也有对世界上最...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160316/c16honglau/" target="nyt-mirror">访谈：影响香港政治变革要靠选票而不是骚乱</a>
+</h2>
+<p>香港青年事务委员会主席刘鸣炜在访谈中分析了香港年轻一代频频走上街头，发起政治抗议的社会与心理原因。他认为，真正引发政治地震的是选票而不是骚乱。                Kin Cheung/Associated Press                2月9日，抗议者与警方在香港旺角爆发冲突，最终演变成半个世纪以来香港最严重的街头暴力活动。抗议者称当局驱逐出售鱼丸等当地小吃的商贩。                                    Alan Wong/The New York Times                    香港政府青年事务委员会主席刘鸣炜。   ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160318/c18hongkong/" target="nyt-mirror">彻底决裂，香港学生喊出独立口号</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17garlandnomination/" target="nyt-mirror">为什么奥巴马选择了加兰德？</a>
 </h2>
 <p>面对共和党的抵制，奥巴马需要一位过去受共和党支持，但仍能将法院推向更加自由和进步方向的人选。加兰德的资历无可非议，也会为最高法院带来一些新的视角。                Diego M. Radzinschi/The National Law Journal                2013年，法官梅里克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                                    The New York Times|Sources: Lee Epstein, Washing...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16sanctions/" target="nyt-mirror">美国解除古巴个人旅行禁令，取消美元交易限制</a>
-</h2>
-<p>美国宣布将解除对古巴的个人旅行禁令，并取消与古巴交易中使用美元的限制。新规定也将允许古巴公民前往美国工作。奥巴马将于下周对古巴进行历史性访问。                Daniel Berehulak for The New York Times                哈瓦那的一个搭乘巴士出游的观光团。尽管之前美国人可以通过旅行团前往古巴进行教育旅行，但贸易禁运规定的旅行禁令一直不允许个人自行前往古巴。按照周二宣布的法规修订，这条限制将被解除。                华盛顿——在奥巴马总统将于下周访问哈瓦那之际，他领导的政府于周二宣布，将允许美国公民个人前往古巴进行“民间...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
