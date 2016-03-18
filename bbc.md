@@ -39,7 +39,7 @@
 </h2>
 <p>一名德国情报机构前雇员被以叛国罪及泄漏国家机密罪判处8年监禁。他说传递情报不仅是为了冒险，也是为了得到别人的认可。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160317_hubble_giant_stars" target="bbc-mirror">哈勃望远镜在银河系边缘发现超大恒星群</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>今年是第一次大战中的中国劳工军团首批人员抵达法国100周年。法国的一战劳工历史专家马骊对BBC中文网记者讲述这段历史研究对今天的重大意义。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_is_kerry_genocide" target="bbc-mirror">美国谴责“伊斯兰国”犯下种族灭绝罪行</a>
 </h2>
