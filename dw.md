@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFxC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"双鸭山集体讨薪"多名矿工被抓</a>
 </h2>
@@ -84,7 +84,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFus?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府取消禁令 穆沙拉夫出国就医</a>
 </h2>
