@@ -17,6 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IFrw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前外长韦斯特韦勒去世</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)韦斯特韦勒(Guido Westerwelle)的个人基金会周五向外界确认，这位前德国外长、自民党前主席已于当天在科隆去世。</p>
+<p>
+韦斯特韦勒是在2014年6月准备进行一次膝盖小手术时被突然查出患有白血病的。此后，他淡出公众舞台，接受化疗，并进行了骨髓移植。2015年秋天，完成了骨髓移植的他，一度重新出现在公众视野中。他以《两次生命之间》为题出版了一本书，讲述白血病治疗的经历与感受；还接受了多个媒体的长篇专访。</p>
+<p>
+不过，2015年11月底，他因骨髓移植的排异反应再次住院，并最终病逝。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IFiJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国媒体人贾葭失踪  疑涉“公开信事件”</a>
 </h2>
 <p>
@@ -757,86 +770,6 @@ rechts
 对于此前承认自己协助将"禁书"销往内地的说法，张志平对星岛日报记者表示，相关内容属实，称自己是"帮凶"。他还透露去年10月14日，执法人员实在东莞的寓所将他拘捕。不过他坚持表示，自己在接受调查期间没有受到任何刑讯逼供或者是威逼利诱，也没有被迫作出任何事情，还说调查人员对他"很照顾"，他感觉"很安全"。张志平还表示，外界认为他和书店其他人员遭受执法人员操控的传闻"毫无根据"，强调自己"在内地受访时所说的均是真心话"。</p>
 <p>
 此外还有传闻称，张志平此前为其失踪销案之后又返回内地是因为保释条件不允许他在香港居留，还有传闻称他在东莞也受"监视"。张志平则对星岛日报记者强调，自己获得保释之后可以自由往返于香港和内地之间，不受任何限制，这两次返港也都没有内地部门作出安排。至于未来的职业生涯，是否继续从事书籍销售，还是改行谋生，张表示一切等待下个月孩子诞生之后才会慢慢打算。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IEPI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国针对朝鲜最严厉制裁出炉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国总统奥巴马周三签署政令，推动针对朝鲜新制裁措施的实施。据路透社报道，新增加的制裁措施旨在进一步孤立平壤政权，作为对其近来挑衅行为的回应。</p>
-<p>
-这一新签发的行政令要求冻结朝鲜政府在美国的所有财产，并禁止从美国出口产品到朝鲜。此外该政令还允许美国政府将任何个人列入黑名单--不管是否为美国公民--只要他与朝鲜经济主要产业进行贸易往来。专家认为，这些措施都明显扩大了美国针对平壤的封锁政策。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%A0%B8%E5%BC%B9%E5%A4%B4%E7%88%86%E7%82%B8%E8%AF%95%E9%AA%8C/a-19116870" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩称将进行核弹头爆炸试验</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据朝中社周二消息，金正恩日前表示，朝鲜将很快试爆核弹头，并试射能够搭载核弹头的弹道导弹。自两周前联合国宣布扩大对朝鲜制裁后，该国已经连续多次作出激烈反应。 (15.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E9%87%8E%E5%BF%83%E4%B8%8D%E5%87%8F-%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%8B%E4%BB%A4%E7%BB%A7%E7%BB%AD%E6%A0%B8%E8%AF%95%E9%AA%8C/a-19110934" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核野心不减 金正恩下令继续核试验</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜领导人金正恩对核武器的狂热仍然不减。金正恩下令继续进行核试验，目的是让朝鲜具备核打击能力。 (11.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A8%81%E8%83%81%E6%A0%B8%E6%89%93%E5%87%BB%E6%9C%9D%E9%B2%9C%E5%86%9B%E6%96%B9%E8%A1%A8%E5%BF%A0%E5%BF%83/a-19103596" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">威胁核打击——朝鲜军方“表忠心”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜当权者金正恩称，该国已实现核弹头小型化，可装载于弹道导弹上。朝鲜军方日前威胁已准备好实施核打击。有专家认为不必太担心，这是军方在向金正恩“表忠心”。 (09.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%88%B6%E8%A3%81%E5%86%B3%E8%AE%AE%E9%80%9A%E8%BF%87-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%BC%80%E5%A7%8B%E5%8A%A8%E7%9C%9F%E6%A0%BC%E7%9A%84/a-19096542" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜制裁决议通过 菲律宾开始“动真格的”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联合国安理会一致通过最新制裁朝鲜的决议后，已经有国家开始将决议内容付诸行动。虽然朝鲜的态度依然强硬，但美国认为日益孤立的朝鲜总有一天会悔过。 (05.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>朝鲜1月6日和2月7日分别进行了核试验和火箭发射行动，美国及其盟友认为后者实际上是为弹道导弹技术进行的试射，但平壤坚持称那是以和平为目的的卫星发射。</p>
-<p>
-"美国和国际社会不会容忍朝鲜进行非法的核试验和弹道导弹试射行动，我们会继续采取措施，让朝鲜为其行为付出代价，直到它愿意遵从国际规则为止"，白宫发言人恩内斯特（Josh Earnest）表示。</p>
-<p>
-尽管与平壤政权之间的对峙已经持续了数十年，但是美国始终没有对朝鲜实施真正的全面贸易禁令，就像曾经对缅甸和伊朗实施的那样。美国人至今仍然被允许向朝鲜出售限量的商品，尽管在实际经济活动中很少有人这么去做。</p>
-<p>
-美国官员认为，地毯式的全面贸易禁令如果没有中国更强大的参与是不能有效实施的。中国是朝鲜最大的贸易伙伴。专家指出，随着中国本月初已经在联合国新的制裁朝鲜决议文件上签字，这一主要障碍已经消除。</p>
-<p>
-"针对朝鲜的制裁现在终于变得严苛起来"，曾参与制裁文件制定工作的美国前国务院高级官员哈勒尔（Peter Harrell）说。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19121624/19088010" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19088010_404,00.jpg" alt="UN Sicherheitsrat Nordkorea New York USA " title="3月初，联合国安理会通过了制裁朝鲜的新决议"></a>
-<p>3月初，联合国安理会通过了制裁朝鲜的新决议</p>
-</div>
-<p>在新制裁措施之下，任何人，包括欧洲人和亚洲人，只要与朝鲜经济的主要领域进行商贸往来，包括金融、矿业和运输业等，就会面临被排除在全球金融系统之外的威胁。</p>
-<p>
-此外银行还有权冻结任何违反禁令者的帐户，这样朝鲜与中国和缅甸之间的贸易也会受到遏制。</p>
-<p>
-"未来朝鲜政权要想将金钱转移到世界上任何国家都会很难"，目前在"新美国安全中心"（CNAS）任高级研究员的哈勒尔指出。</p>
-<p>
-美国财政部估计，仅采矿业每年就能给平壤创造折合1亿美元以上的财政收入。朝鲜领导人金正恩已经下令准备进行核弹头爆炸试验和多项弹道导弹发射试验，作为对联合国制裁以及美韩联合军演的回应。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
