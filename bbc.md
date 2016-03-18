@@ -21,7 +21,7 @@
 </h2>
 <p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160317_uk_murder" target="bbc-mirror">杀害华裔妻子 英国男子被无限期拘押</a>
 </h2>
