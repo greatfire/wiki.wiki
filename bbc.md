@@ -81,7 +81,7 @@
 </h2>
 <p>现年70岁的穆沙拉夫此前否认了当局对他所有的指控，并说这些指控是“有政治动机的”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160318_fooc_france_fashion" target="bbc-mirror">记者来鸿：在巴黎体验离奇穿越</a>
 </h2>
