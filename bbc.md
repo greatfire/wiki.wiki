@@ -21,7 +21,7 @@
 </h2>
 <p>发生的都是注定的？一次难以理喻的邂逅，让心血来潮去看时装的BBC记者重温昔日风华，慨叹缘之奇妙。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_china_columnist_out-of-contact" target="bbc-mirror">中国媒体专栏作者贾葭赴港途中“失踪”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160317_uk_murder" target="bbc-mirror">杀害华裔妻子 英国男子被无限期拘押</a>
 </h2>
