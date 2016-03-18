@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“黔驴技穷”？</a>
+</h2>
+<p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国为何显得“黔驴技穷”？</a>
 </h2>
 <p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_gambia_break_up_reax" target="bbc-mirror">冈比亚与中国建交 台湾官方表达强烈不满</a>
 </h2>
 <p>中国外交部长王毅，与非洲国家冈比亚宣布在北京签属正式建交协议，台湾官方表示遗憾，马英九“强烈不满”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_ankara_blast_kurdish_tak_claim" target="bbc-mirror">安卡拉爆炸：库尔德组织TAK称对爆炸负责</a>
-</h2>
-<p>库尔德激进组织“库尔德自由之鹰”（TAK）说，周日（13日）发生在安卡拉的爆炸是他们所为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
