@@ -63,7 +63,7 @@
 </h2>
 <p>美国国务卿克里说，“达伊沙”（IS的另一个名称）要对在他们的控制区针对雅兹迪人、基督徒和什叶派穆斯林等群体所犯下的种族灭绝罪行负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_gambia_break_up_reax" target="bbc-mirror">冈比亚与中国建交 台湾官方表达强烈不满</a>
 </h2>
