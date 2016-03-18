@@ -69,7 +69,7 @@
 </h2>
 <p>现年63岁的洪森自称自己是数字时代的“恐龙式人物”，他经常在脸书上更新自己的日常生活。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_australia_drugs_chinese_investigation" target="bbc-mirror">澳大利亚逮捕多名涉嫌进口毒品中国公民</a>
 </h2>
