@@ -39,13 +39,13 @@
 </h2>
 <p>卢森堡首相说，欧盟领导人已就如何缓解移民危机方案达成共识，并将联合向土耳其表明欧盟的立场。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_migrant_crisis_eu_turkey" target="bbc-mirror">移民危机：欧盟领导人就难民问题与土耳其谈判</a>
 </h2>
 <p>根据欧盟的这项计划，所有从土耳其抵达希腊的移民将被遣返。作为交换，欧盟将向土耳其提供援助，并协助加快欧盟对土耳其公民提供免签证待遇，以及土耳其加入欧盟的谈判进程。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜发射导弹 中国敦促平壤执行安理会决议</a>
 </h2>
