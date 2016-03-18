@@ -21,7 +21,7 @@
 </h2>
 <p>比利时传媒指，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。消息指，警方突击搜查莫伦贝克区，记者目睹一名男子受伤倒地。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_paris_suspect_fingerprints_found" target="bbc-mirror">布鲁塞尔突袭：警方发现巴黎袭击嫌犯手印</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>就在这个消息传出的几个星期前，路透社的调查指出，在澳大利亚洗钱和地下钱庄转帐的风险越来越大。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_fifa_wanda_sponsorship" target="bbc-mirror">中国万达巨额赞助国际足联或达“历史之最”</a>
 </h2>
