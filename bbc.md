@@ -45,7 +45,7 @@
 </h2>
 <p>比利时检方说，他们在布鲁塞尔一家公寓里发现了去年巴黎袭击事件在逃嫌疑人萨拉赫·阿布达斯兰的指纹痕迹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160318_coc_china_zhengzhou_hospital" target="bbc-mirror">大家谈中国：医院边治疗边加价不是医生“一个人战斗”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>现年70岁的穆沙拉夫此前否认了当局对他所有的指控，并说这些指控是“有政治动机的”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160318_fooc_france_fashion" target="bbc-mirror">记者来鸿：在巴黎体验离奇穿越</a>
 </h2>
