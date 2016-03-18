@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_paris_suspect_fingerprints_found" target="bbc-mirror">布鲁塞尔突袭：警方发现巴黎袭击嫌犯手印</a>
+</h2>
+<p>比利时检方说，他们在布鲁塞尔一家公寓里发现了去年巴黎袭击事件在逃嫌疑人萨拉赫·阿布达斯兰的指纹痕迹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160318_coc_china_zhengzhou_hospital" target="bbc-mirror">大家谈中国：医院边治疗边加价不是医生“一个人战斗”</a>
 </h2>
 <p>医院“抖包袱宰人”，400元的治疗费，宰出边治疗边涨价“魔法”，一路宰到6000元还嫌不够狠，最终患者还要打1750元欠条。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>周五（3月18日），英国媒体有关中国的报道集中在房地产、人权和南海问题上。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_pakistan_musharraf" target="bbc-mirror">巴基斯坦前领导人穆沙拉夫抵达迪拜接受治疗</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>在巴西前总统卢拉宣誓就任总统罗塞夫的幕僚长之后不久，一名法官叫停了这一任命。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_migrant_crisis_eu_turkey" target="bbc-mirror">移民危机：欧盟争取与土耳其达成难民问题协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_dog_luna" target="bbc-mirror">德国狼犬加州海岸落水 一月后获救</a>
 </h2>
 <p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160317_uk_murder" target="bbc-mirror">杀害华裔妻子 英国男子被无限期拘押</a>
-</h2>
-<p>英国男子提姆西·艾伦，因精神失常将妻子斩首，法庭根据精神健康法案决定将其无限期拘押。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
