@@ -40,7 +40,7 @@
 据法新社报道，在最后达成的协议中，土耳其成功回避了欧盟此前对其提出的对遣返者提供保护的要求。之前的草案提到，安卡拉"有义务遵循国际标准"，而周五通过的最后文件则称，"所有难民"都应该根据"相关的"国际标准得到保护，不应被遣返回危险的国家。然而究竟是那些标准"相关"，没有进一步的解读。在该文件中没有特别提到土耳其。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFxP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：大门紧闭的开诚布公</a>
 </h2>
@@ -510,7 +510,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFVH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国与冈比亚复交 两岸结束外交休兵?</a>
 </h2>
