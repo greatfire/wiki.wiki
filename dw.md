@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IG5O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟与土耳其一致通过难民协议</a>
 </h2>
@@ -167,7 +167,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFus?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府取消禁令 穆沙拉夫出国就医</a>
 </h2>
@@ -317,7 +317,7 @@ http://dajia.qq.com/author_personal.htm#!/91</p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFmU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兼并大众案：保时捷前总裁被判无罪</a>
 </h2>
