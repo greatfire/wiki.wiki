@@ -69,7 +69,7 @@
 </h2>
 <p>中国外交部长王毅，与非洲国家冈比亚宣布在北京签属正式建交协议，台湾官方表示遗憾，马英九“强烈不满”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_ankara_blast_kurdish_tak_claim" target="bbc-mirror">安卡拉爆炸：库尔德组织TAK称对爆炸负责</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网在两会期间来到这座著名的工业重镇-唐山，京籍工人李先生与我们面对面，讲述了他每周往返的路途奔波，和他对大背景下失业危机的感受与打算。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160317_twletter_new_government_tsai" target="bbc-mirror">台湾来鸿：逐渐成形的蔡英文政府</a>
 </h2>
