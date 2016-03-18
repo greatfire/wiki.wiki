@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯与警方交火“受伤落网”</a>
+</h2>
+<p>比利时传媒指，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。但是这一消息还没有得到官方证实。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯与警方交火受伤落网</a>
 </h2>
 <p>比利时传媒指，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。消息指，警方突击搜查莫伦贝克区，记者目睹一名男子受伤倒地。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>现年63岁的洪森自称自己是数字时代的“恐龙式人物”，他经常在脸书上更新自己的日常生活。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_australia_drugs_chinese_investigation" target="bbc-mirror">澳大利亚逮捕多名涉嫌进口毒品中国公民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_migrant_crisis_eu_turkey" target="bbc-mirror">移民危机：欧盟领导人就难民问题与土耳其谈判</a>
 </h2>
 <p>根据欧盟的这项计划，所有从土耳其抵达希腊的移民将被遣返。作为交换，欧盟将向土耳其提供援助，并协助加快欧盟对土耳其公民提供免签证待遇，以及土耳其加入欧盟的谈判进程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜发射导弹 中国敦促平壤执行安理会决议</a>
-</h2>
-<p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。中国方面敦促朝鲜方面执行安理会相关决议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
