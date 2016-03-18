@@ -122,7 +122,7 @@
 </h2>
 <p>这个叫做“Tully monster”的生物的种类问题一直困扰古生物学家。而最新的研究发现，这是一种在海底的吸血脊椎动物。（中文网欢迎读者试译本文。）                Sean McMahon                Tully Monster的原型重现。                                    Nicole Karpus                    一块有3亿年历史的Tully Monster化石。                    摘要：曾经，这个出现在3亿年前，被称作“Tully monster”的怪物，因为其奇怪的长相和众...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17china/" target="nyt-mirror">中国想要两全其美：去产能同时避免下岗潮</a>
 </h2>
