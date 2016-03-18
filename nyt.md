@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160318/c18visa/" target="nyt-mirror">投资移民暴露美国安全漏洞，中国人被重点盯防</a>
+</h2>
+<p>美国调查人员指出，随着通过投资获得美国身份的人越来越多，这个签证项目开始被很多造假和洗钱的人滥用，尤其是中国人。有官员担心外国政府机构会借此渗入并窃取信息。                Stephen Crowley/The New York Times                艾奥瓦州共和党参议员查尔斯·E·格拉斯利经常批评EB-5签证项目。                华盛顿——获得美国身份最容易的办法，不是在深夜偷偷越过边境，而是写一张支票。为创造工作机会，也为了给美国经济注入数以亿计的资金，美国国会在1990年批准了一个签证项目。如今一些联邦调查人员和知名律师指出，这个项目已...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160318/c18chinazuckerberg/" target="nyt-mirror">扎克伯格在北京雾霾中晨跑，网友“炸开锅”</a>
 </h2>
 <p>北京的空气重污染没有影响扎克伯格的好心情。周五早晨，他在雾霾中跑步经过天安门，并将照片发到Facebook，这一举动引发网友对中国空气污染和网络管制的大讨论。                Facebook/Agence France-Presse — Getty Images                周五早晨，Facebook创始人及首席执行官马克·扎克伯格在雾霾中跑步经过天安门广场。                香港——晨跑是个倒时差的好方法，但通常不是在汽车尾气和工业废气造成的令人窒息的雾霾里跑。周五早晨，Facebook创始人及首席执行官马克·扎克伯格(Mark Zuckerb...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160317/c17court/" target="nyt-mirror">奥巴马提名加兰徳担任最高法院大法官</a>
 </h2>
 <p>奥巴马决定了美国第113位最高法院大法官的人选，将向国会推荐上诉法院法官加兰徳。当年长时间阻止加兰徳进入上诉法院的共和党参议员这次依然反对奥巴马的提名。                Diego M. Radzinschi/The National Law Journal                2013年，法官麦瑞克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                华盛顿——美国总统奥巴马周三表示，他将提名梅里克·B·加兰德(Merrick B. Garland)为国家的第113位最高法院大法...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinanpc/" target="nyt-mirror">人大报告法案“高票通过”背后</a>
-</h2>
-<p>包括“十三五”规划在内，多项政府报告、法案在人大均获得高票通过。有分析称，五年计划受到强力支持，显示出代表对经济的信心。但也有代表表示今年会议缺乏言论自由。                Damir Sagolj/Reuters                北京，代表们抵达人民大会堂，参加全国人民代表大会最后一次会议。                                    Didi Kirsten Tatlow/The New York Times                    来自黑龙江省的全国人大代表刘蕾                    周三早上8点刚过不久...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
