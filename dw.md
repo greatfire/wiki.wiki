@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IFmU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兼并大众案：保时捷前总裁被判无罪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）保时捷案周五（3月18日）进行庭审，保时捷前总裁魏德金（Wendelin Wiedeking) 及其金融总管霍尔格·海特（Holger Härter）被法官宣判无罪。斯图加特州立法庭法官弗兰克·摩尔（Frank Maurer）作出判决称，"斯特加特检察院作出的指控从头到尾完全没有根据。"就此检方惨败。此前，检方要求判处魏德金两年半监禁，判处海特两年零三个月监禁。而被告一方则自始至终坚持无罪。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19126906/19126430" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19126430_401,00.jpg" alt="Deutschland Urteil im Prozess gegen ehemalige Porsche-Vorstände Wendelin Wiedeking" title="保时捷前总裁魏德金（Wendelin Wiedeking) "></a>
+<p>保时捷前总裁魏德金（Wendelin Wiedeking) </p>
+</div> <p>
+<b>一场"蛇吞象"的对决</b></p>
+<p>
+本次刑事审理的焦点是2008年保时捷同大众之间一场兼并与反兼并的对决。当时，保时捷希望兼并比自己规模大得多的大众汽车集团。被告一方曾长期否认存在这样的兼并计划，直到2008年才正式承认确实有意接管大众。消息传出，大众的股票两天之内暴涨了五倍，而那些投注大众股值下跌的股民则血本无归。检方认为，魏德金和海特试图操控股市，使大众股票向对自己有利的方向发展。但斯特加特州立法庭显然不认同这一指控。法庭还裁定，保时捷控股方"保时捷SE"无需支付罚金。</p>
+<p>
+在耗时总共五个月，审理了22天的这场诉讼中，众多银行家和法律顾问出庭作证，其中还包括一名评估师。其中没有任何一个人能提出有利检方的佐证。检察官海克·瓦岗菲尔（Heiko Wagenpfeil) 也不得不承认这一点。不过，他仍然坚持，有大量间接证据显示魏德金和海特有罪。辩护律师则指责检察官"胡思乱想"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IFgx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西启动对总统罗塞夫的弹劾程序</a>
 </h2>
 <p>
@@ -818,24 +842,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IEJv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国企业有意收购波罗的海交易所</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）分别有两个消息来源周三（3月16日）向路透社透露，中国招商局集团通过其旗下的招商证券加入波罗的海交易所的竞购,提交了非正式的投标。</p>
-<p>
-中国希望能够利用当前低廉的价格在欧洲站稳脚跟。上个月，新加坡交易所曾经宣布有意收购波罗的海交易所。</p>
-<p>
-该机构位于伦敦，是船舶经纪人和船舶所有者的交易平台。波罗的海交易所证实的确有多家公司有意收购。</p>
-<p>
-《联合早报》相关报道指出，新加坡交易所已提出了非约束性的买入报价。波罗的海贸易海运交易所提供海运市场实物和衍生合同交易和结算的信息，约有600个成员，包括世界上主要的航运公司。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
