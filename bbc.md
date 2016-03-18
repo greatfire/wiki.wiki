@@ -33,7 +33,7 @@
 </h2>
 <p>卢森堡首相说，欧盟领导人已就如何缓解移民危机方案达成共识，并将联合向土耳其表明欧盟的立场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜向半岛东部海域发射弹道导弹</a>
 </h2>
