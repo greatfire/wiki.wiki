@@ -57,7 +57,7 @@
 </h2>
 <p>比利时检方说，他们在布鲁塞尔一家公寓里发现了去年巴黎袭击事件在逃嫌疑人萨拉赫·阿布达斯兰的指纹痕迹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160318_coc_china_zhengzhou_hospital" target="bbc-mirror">大家谈中国：医院边治疗边加价不是医生“一个人战斗”</a>
 </h2>
@@ -99,19 +99,19 @@
 </h2>
 <p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“无计可施”？</a>
 </h2>
 <p>上海的朝鲜问题专家刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国为何显得“黔驴技穷”？</a>
 </h2>
 <p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160318_press_chinaproperty_humanrights_southchinasea" target="bbc-mirror">英媒：房地产差价·南海新动作·人权公约版本</a>
 </h2>
