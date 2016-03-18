@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯与警方交火受伤落网</a>
+</h2>
+<p>比利时传媒指，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。消息指，警方突击搜查莫伦贝克区，记者目睹一名男子受伤倒地。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_paris_suspect_fingerprints_found" target="bbc-mirror">布鲁塞尔突袭：警方发现巴黎袭击嫌犯手印</a>
 </h2>
 <p>比利时检方说，他们在布鲁塞尔一家公寓里发现了去年巴黎袭击事件在逃嫌疑人萨拉赫·阿布达斯兰的指纹痕迹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜发射导弹 中国敦促平壤执行安理会决议</a>
 </h2>
 <p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。中国方面敦促朝鲜方面执行安理会相关决议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜向半岛东部海域发射弹道导弹</a>
-</h2>
-<p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
