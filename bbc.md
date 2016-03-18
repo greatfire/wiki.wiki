@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160318_fooc_france_fashion" target="bbc-mirror">记者来鸿：在巴黎体验离奇穿越</a>
+</h2>
+<p>发生的都是注定的？一次难以理喻的邂逅，让心血来潮去看时装的BBC记者重温昔日风华，慨叹缘之奇妙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_china_columnist_out-of-contact" target="bbc-mirror">中国媒体专栏作者贾葭赴港途中“失踪”</a>
 </h2>
 <p>据其律师说，这名在北京工作的媒体专栏作者提醒一家媒体不要刊载一封要求习近平辞职的公开信，之后失联。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在巴西前总统卢拉宣誓就任总统罗塞夫的幕僚长之后不久，一名法官叫停了这一任命。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_migrant_crisis_eu_turkey" target="bbc-mirror">移民危机：欧盟争取与土耳其达成难民问题协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_history_tw_japan_trace" target="bbc-mirror">台湾讲古：从老屋寻找日本过去留下的痕迹</a>
 </h2>
 <p>日本从1895年到1945年统治台湾五十年，在台湾的日常生活中留下了许多的痕迹，成为台湾在文化和日常生活中的一部份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160317_press_review_trump_argentina_property" target="bbc-mirror">英媒看中国：中国称西方民主是笑话</a>
-</h2>
-<p>英国《卫报》周四（17日）电子版的一篇文章报道说，中国说看看美国的特朗普就知道西方的民主是笑话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
