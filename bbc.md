@@ -51,7 +51,7 @@
 </h2>
 <p>发生的都是注定的？一次难以理喻的邂逅，让心血来潮去看时装的BBC记者重温昔日风华，慨叹缘之奇妙。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_china_columnist_out-of-contact" target="bbc-mirror">中国媒体专栏作者贾葭赴港途中“失踪”</a>
 </h2>
