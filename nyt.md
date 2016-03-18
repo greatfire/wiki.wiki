@@ -38,7 +38,7 @@
 </h2>
 <p>包括李安在内的二十多位亚裔会员要求美国电影艺术与科学学院为奥斯卡颁奖礼上的诋毁言论道歉，然而学院笨拙的官方回应再次被大众指责为语气傲慢而乏味。                Chris Pizzello/Invision, via Associated Press                奥斯卡颁奖礼主持人克里斯·洛克开玩笑称，三名亚裔儿童是普华永道的会计师。美国电影艺术与科学学院约二十多名亚洲成员表示，他们觉得这个玩笑是一种诋毁。                洛杉矶——对于外界指其缺乏种族敏感的抗议，好莱坞的这个学院再度做出笨拙的回应。周二，美国电影艺术与科学学院(Academy o...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160318/c18chinazuckerberg/" target="nyt-mirror">扎克伯格在北京雾霾中晨跑，网友“炸开锅”</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>谷歌人工智能打败围棋国手李世石的案例代表着人工智能的新阶段：电脑不再依赖人类输入的程序策略运行，而是具备了自我学习的能力。                    Angie Wang                                        由Google的子公司DeepMind创建的人工智能系统AlphaGo，刚刚在一场围棋比赛中以四比一的成绩战胜了人类冠军李世石(Lee Se-dol)。此事有何重大意义？毕竟在1997年IBM深蓝(Deep Blue)击败加里·卡斯帕罗夫(Garry Kasparov)后，电脑已经在国际象棋上超越了人类。为什么要对AlphaGo的胜利大...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160317/tc17tb-tully/" target="nyt-mirror">揭开“海底吸血鬼”之谜（英文）</a>
 </h2>
