@@ -21,7 +21,7 @@
 </h2>
 <p>医院“抖包袱宰人”，400元的治疗费，宰出边治疗边涨价“魔法”，一路宰到6000元还嫌不够狠，最终患者还要打1750元欠条。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_cambodian_pm_fb_facebook_denial" target="bbc-mirror">柬埔寨总理洪森否认花钱买脸书“赞”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在巴西前总统卢拉宣誓就任总统罗塞夫的幕僚长之后不久，一名法官叫停了这一任命。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_migrant_crisis_eu_turkey" target="bbc-mirror">移民危机：欧盟争取与土耳其达成难民问题协议</a>
 </h2>
