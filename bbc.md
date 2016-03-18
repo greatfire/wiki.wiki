@@ -17,23 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160318_coc_china_zhengzhou_hospital" target="bbc-mirror">大家谈中国：医院边治疗边加价不是医生“一个人战斗”</a>
+</h2>
+<p>医院“抖包袱宰人”，400元的治疗费，宰出边治疗边涨价“魔法”，一路宰到6000元还嫌不够狠，最终患者还要打1750元欠条。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_cambodian_pm_fb_facebook_denial" target="bbc-mirror">柬埔寨总理洪森否认花钱买脸书“赞”</a>
+</h2>
+<p>现年63岁的洪森自称自己是数字时代的“恐龙式人物”，他经常在脸书上更新自己的日常生活。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_australia_drugs_chinese_investigation" target="bbc-mirror">澳大利亚逮捕多名涉嫌进口毒品中国公民</a>
+</h2>
+<p>就在这个消息传出的几个星期前，路透社的调查指出，在澳大利亚洗钱和地下钱庄转帐的风险越来越大。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_fifa_wanda_sponsorship" target="bbc-mirror">中国万达巨额赞助国际足联或达“历史之最”</a>
+</h2>
+<p>国际足联宣布，中国万达集团将会成为该组织的赞助商。这项协议被视为中国在足球领域加速发展的另一迹象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_zuckerbera_run_in-beijing" target="bbc-mirror">脸书CEO扎克伯格北京跑步 跑出一场“小旋风”</a>
+</h2>
+<p>脸书创始人和CEO马克·扎克伯格3月18日在其个人脸书上贴出跑步穿过天安门广场照片。看似平常，不料这一跑引发一场争议“旋风”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“黔驴技穷”？</a>
 </h2>
 <p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“无计可施”？</a>
 </h2>
 <p>上海的朝鲜问题专家刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国为何显得“黔驴技穷”？</a>
 </h2>
 <p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160318_press_chinaproperty_humanrights_southchinasea" target="bbc-mirror">英媒：房地产差价·南海新动作·人权公约版本</a>
 </h2>
@@ -69,13 +99,13 @@
 </h2>
 <p>卢森堡首相说，欧盟领导人已就如何缓解移民危机方案达成共识，并将联合向土耳其表明欧盟的立场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_migrant_crisis_eu_turkey" target="bbc-mirror">移民危机：欧盟领导人就难民问题与土耳其谈判</a>
 </h2>
 <p>根据欧盟的这项计划，所有从土耳其抵达希腊的移民将被遣返。作为交换，欧盟将向土耳其提供援助，并协助加快欧盟对土耳其公民提供免签证待遇，以及土耳其加入欧盟的谈判进程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜发射导弹 中国敦促平壤执行安理会决议</a>
 </h2>
@@ -104,36 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_germany_spy_trial" target="bbc-mirror">美俄通吃 德国三面间谍被判8年监禁</a>
 </h2>
 <p>一名德国情报机构前雇员被以叛国罪及泄漏国家机密罪判处8年监禁。他说传递情报不仅是为了冒险，也是为了得到别人的认可。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/03/160317_hubble_giant_stars" target="bbc-mirror">哈勃望远镜在银河系边缘发现超大恒星群</a>
-</h2>
-<p>哈勃望远镜发现的这一连串超大恒星，数量超过20个，每个的密度都是太阳的100倍以上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_taiwan_kmt_assets" target="bbc-mirror">来源一波三折 归属争论不清的国民党党产</a>
-</h2>
-<p>国民党来台湾超过70年，当年长期独裁统治时拥有的“党产”正确数目，至今仍是争议不断，要求归还声浪渐高。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_china_gambia_tsai" target="bbc-mirror">中国与冈比亚复交 北京否认针对蔡英文</a>
-</h2>
-<p>中国宣布与冈比亚恢复外交关系，中国外交部发言人陆慷表示，中与冈建交的时间是由双方协商敲定，并未刻意针对任何人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160317_europe_china_clc" target="bbc-mirror">特稿：追思百年前一次大战中国劳工抵欧</a>
-</h2>
-<p>今年是第一次大战中的中国劳工军团首批人员抵达法国100周年。法国的一战劳工历史专家马骊对BBC中文网记者讲述这段历史研究对今天的重大意义。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_is_kerry_genocide" target="bbc-mirror">美国谴责“伊斯兰国”犯下种族灭绝罪行</a>
-</h2>
-<p>美国国务卿克里说，“达伊沙”（IS的另一个名称）要对在他们的控制区针对雅兹迪人、基督徒和什叶派穆斯林等群体所犯下的种族灭绝罪行负责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

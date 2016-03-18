@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IFus?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府取消禁令穆沙拉夫出国就医</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在最高法院取消了历时三年的针对穆沙拉夫的出行禁令后，这位巴基斯坦前军事统治者离开该国。受到叛国罪指控的穆沙拉夫在周五早上登上从卡拉奇飞往迪拜的飞机，他所属政党“巴基斯坦穆斯林联盟”（APLM ）的一位代表证实了这一消息。穆沙拉夫将在迪拜停留数周，以便随后前往美国进行他亟需的颈椎治疗。</p>
+<p>
+穆沙拉夫承诺在治疗结束后返回巴基斯坦，并面对所有针对他的指控。巴基斯坦发行量最大的英文报纸“黎明”（The Dawn）引述了72岁的穆沙拉夫的说法：“我爱我的祖国，我会在几周，或者几个月以后回来”。</p>
+<p>
+在巴基斯坦，还有数起针对穆沙拉夫的诉讼程序尚未了结，其中包括对他涉嫌参与刺杀前总理贝·布托（Benazir Bhutto）的调查。此外，他还必须面临叛国罪的审判，因为他在2007年担任总统时暂停实施宪法，宣布国家进入紧急状态。</p>
+<p>
+穆沙拉夫在1999年10月发起一场不流血的军事政变，从时任总理谢里夫（Nawaz Sharif）手中夺取政权，自行担任总理，并在两年后宣誓就任总统。但是在执政期间，穆沙拉夫与司法机关和反对派之间的矛盾加剧。在危机中，穆沙拉夫于2007年11月废止宪法，解散议会，撤销大法官。</p>
+<p>
+这些措施最终引发抗议浪潮，迫使他在2008年8月辞职。在流亡数年后，穆沙拉夫在2013年3月自愿回到巴基斯坦，并计划参加当年5月举行的议会选举。可是他被软禁家中，终身禁止参选。最终赢得大选的是他多年的老对手谢里夫。</p>
+<p>
+因为巴基斯坦的法律体系效率极差，针对穆沙拉夫的审判进展缓慢，其间他一直被软禁于卡拉奇家中。分析人士认为，巴基斯坦政府不愿意因审判穆沙拉夫而得罪强大的巴基斯坦军方。</p>
+<p>
+巴基斯坦独立迄今已69年，其中将近一半的时间是在军政府的统治下。即使民选政府掌权，军政府也掌控外交及安全政策。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em><br><br><br></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IFvL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中冈复交  两岸外交战风云再起?</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）非洲国家冈比亚 (Gambia)及中国大陆17日同步宣布恢复外交关系，台湾政府发表声明表示遗憾。冈比亚曾两度与台湾断交，最近的一次断交是在2013年11月14日，迄今已经2年4个月。当时冈比亚急于和北京建交，但北京可能基于两岸"外交休兵"的默契，不愿挖台湾墙脚，没有立即答应。冈比亚也曾在1974年至1995年间承认中国，如今又与中国大陆成功复交。中、冈为何选在这个时机复交？为何北京选择的是冈比亚，而不是其他国家？此举传递了什么样的讯息？台湾各界有不同的解读。</p>
+<p>
+<b>警告蔡英文？</b></p>
+<p>
+由于台湾总统当选人蔡英文即将在5月20日就职，她的就职演说内容对未来两岸关系的发展，具深远的影响力。蓝营的许多人一听到中、冈复交的消息，立刻联想到，是不是北京想藉此给即将全面执政的民进党政府一个警告。</p>
+<p>
+台湾中国文化大学教授庞建国就持这种看法，他认为北京想藉此告诉蔡英文：虽然过去许多中、南美国家想要和台北断交，再和北京建交，但北京的"善意"阻止这样的事发生，所以两岸在过去7年多外交上可以相安无事。庞建国称："但是如果蔡英文当选后不能在两岸关系上，接受'92共识'或对'两岸同属一中'作出让北京可以接受的陈述，大陆便会以各种动作来警告蔡英文"，包括类似的外交手段。</p>
+<p>
+<b>打脸马英九？</b></p>
+<p>
+民进党主席、总统当选人蔡英文以三点声明回应，表明两岸间在国际上的针对性的竞争，无益于两岸关系的正常发展。民进党立委苏震请则抨击马英九总统过去的"外交休兵"政策错误，让台湾优秀的外交团队荒废8年。民进党立委陈其迈认为，中、冈宣布复交的时间点，刻意挑选马英九总统人在友邦访问期间，摆明是要给马总统难看。对于冈比亚和北京建交，正在出访友邦进行"久安专案"的马英九总统表示强烈不满。</p>
+<p>
+曾任民进党中国事务部副主任的张国城教授称，两国建交有一定的程序，冈比亚和北京建交，双方应该已经酝酿了一阵子，而非"即兴之作"；但是此举还是带给台北许多压力。张国城称，此举对马英九施压的意味比给蔡英文施压的意味还浓。"北京很可能希望马英九在未来的两个月内，对'两岸统一'作出更多的贡献。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19127455/19125857" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19125857_401,00.jpg" alt="Taiwan Taipei Ma Ying-jeou und Yahya Jammeh" title="冈比亚总统贾梅2012年6月访问台湾，受到总统马英九迎接"></a>
+<p>冈比亚总统贾梅2012年6月访问台湾，受到总统马英九迎接</p>
+</div>
+<p>张国城认为，马英九多年来只坚持"不统、不独、不武"，却没有对"两岸统一"提出具体的做法和时间表。北京有可能在最后的时间，对马英九施压，期待马英九作出进一步让北京满意的表态。</p>
+<p>
+<b>选择冈比亚 谋定而后动？</b></p>
+<p>
+对于北京选择冈比亚作为"起手式"，而不是选择其他络绎于途想和北京建交的国家，庞建国认为，北京选择冈比亚应该是经过考量的。冈比亚不是台湾的邦交国，中、冈复交没有直接损害到台湾22个邦交国的数字，所以此举"对台湾的实际伤害並不大，但绝对可以让台湾有感觉"。庞称，北京"有手段，有方法，对台湾情势理解，何时该出手，出手的轻重都经过精心算计"。蔡英文5月20日的就职演讲是关键，北京如果不满意蔡的演说，只怕日后会继续出手，而且出手越来越重。</p>
+<p>
+庞建国还认为，北京此举主要是针对蔡英文，北京有自己既定的步骤，只是巧合马英九不在台湾。而且，此举对马英九没有伤害，因为甘比亚早已经和台湾断交。</p>
+<p>
+<b>施压三手段</b></p>
+<p>
+台湾国安局长杨国强日前表示，如果北京不满意蔡英文的就职演说，有可能使用3种方式对台湾施压，包括：撤消两岸协商管道，中止陆客来台以及运用所谓的外交手段。</p>
+<p>
+张国城对此分析称，如果双方本来就没想要协商，那么撤不撤协商管道就意义不大。张认为，民进党从打选战开始就没有打算和北京协商什么。而且，投票给蔡英文的选民大概也没有期望蔡英文政府去和对岸协商任何事情，或达成什么协议，从选举结果来看，台湾的民意已经很明白。</p>
+<p>
+张国城还称，台湾的抗压力很高。台湾从1970年代就逐渐失去全世界主要国家的邦交，在国际上一直处于孤立，台湾人基本上也已经习惯了孤独。因此张国城认为，如果"雪崩式的断交"潮果真出现，当然会引起讨论，但不至于造成极大的压力，迫使蔡英文政府改变他的执政方向。</p>
+<p>
+但张国城同时承认，如果陆客不来，自然会影响台湾的观光产业，但是主要的旅行业者和航空业者，从他们的股价来看，获利也不是一直很高；而且一般民众并没有因为陆客来台得到实质的利益。所以陆客不来，短期内虽然对台湾有所冲击，但长期来看，对台湾影响不大。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IFrw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前外长韦斯特韦勒去世</a>
 </h2>
 <p>
@@ -662,116 +732,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IET1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">担心恐袭 德国暂时关闭在土耳其使馆</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在德国大使馆关闭前，位于伊斯坦布尔的德国总领事馆也收到了可能最近将发生恐怖袭击的警告。为防止发生不测，总领事馆以及德国学校做出暂时关闭的决定。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E6%AD%A6%E8%A3%85%E7%A7%B0%E5%AF%B9%E5%AE%89%E5%8D%A1%E6%8B%89%E8%A2%AD%E5%87%BB%E8%B4%9F%E8%B4%A3/a-19061802" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德武装称对安卡拉袭击负责</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其被禁的库尔德工人党（PKK）分裂出来的激进组织"库尔德自由猎鹰"（TAK）宣称对安卡拉爆炸事件负责。此前土耳其政府曾表示，制造爆炸的嫌犯是库尔德人民保卫队（ YPG）成员。 (19.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E6%81%90%E8%A2%AD%E5%A4%9A%E4%BA%BA%E8%A2%AB%E6%8D%95-is%E6%92%87%E6%B8%85%E8%B4%A3%E4%BB%BB/a-18975423" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔恐袭：多人被捕 “IS”撇清责任</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在周二造成十余人丧生的伊斯坦布尔恐袭后，土耳其反恐小组周三进行了突袭行动，在全国上下逮捕了68人。土耳其怀疑，“伊斯兰国”对此次袭击负责，而该恐怖组织称袭击并非自己所为。 (13.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-总领事馆发布的一份通知写道，尽量避免前往位于伊斯坦布尔市中心的德国总领事馆的附近区域。但这只是一个提醒人们提高警觉的做法，该市受到威胁的危险程度同几天前相比没有发生变化。</p>
-<p>
-德国驻土耳其使馆于本周二（2016.3.15）已向生活在那里的德国公民发出安卡拉可能再次发生恐袭的警告。</p>
-<p>
-上周日土耳其首都安卡拉发生自杀性袭击事件，37人丧生，其中很多是大学生和中学生。今年1月伊斯坦布尔也发生了类似恐袭，12名来自德国的旅游者死亡。伊斯坦布尔袭击案是所谓的"伊斯兰国"策划并实施，而"库尔德自由之鹰"（TAK）则声称为安卡拉袭击负责，此举"是对土耳其军队轰炸该国东南部库尔德阵地的报复手段"。该组织被认为与被禁止的"库尔德工人党"（PKK）有关联。本周一，土耳其政府已宣布库尔德反叛力量是该次袭击案的元凶。</p>
-<p>
-下周一库尔德人将迎来新的一年，而新年之际，人们估计库尔德人的极端组织会发动新一轮暴力袭击。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IETX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">失踪书店人员保释后再现身香港</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）围绕香港铜锣湾书店人员失踪一事，国际媒体一直颇为关注。《星岛日报》3月17日发表了一篇独家报道称，此前获得保释的书店员工张志平目前已经可以自由往返于香港与内地之间。</p>
-<p>
-在铜锣湾书店母公司"巨流传媒"担任总经理助理的张志平日前接受了《星岛日报》记者的独家专访透露，其妻子有孕在身，目前正在内地待产，他在获释返回香港销案之后，随即采购了一些婴儿用品又返回东莞。等到下个月孩子诞生之后，他才会考虑未来的工作和去向。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E4%B8%A4%E5%BA%97%E5%91%98%E8%BF%94%E6%B8%AF%E5%90%8E%E9%80%9F%E5%9B%9E%E5%A4%A7%E9%99%86/a-19105590" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港铜锣湾书店两店员返港后速回大陆</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据香港《南华早报》报道，两名上周返港的香港铜锣湾书店店员在去香港警署要求注销其失踪案后数小时又悄声离港前往大陆。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%B6%E4%BA%BA%E6%9B%9D%E5%85%89%E6%A1%82%E6%B0%91%E6%B5%B7%E5%A4%B1%E8%B8%AA%E7%BB%86%E8%8A%82/a-19102271" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家人曝光桂民海失踪细节</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多家香港媒体报道，铜锣湾书店老板桂民海女儿向媒体公开了该书店股东之一李波发给她的电邮，李波在信中表示，桂的失踪恐怕有着政治原因。 (08.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E5%A4%B1%E8%B8%AA%E5%BA%97%E5%91%98%E5%90%95%E6%B3%A2%E5%91%A8%E4%BA%94%E8%BF%94%E6%B8%AF/a-19094284" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">铜锣湾书店失踪店员吕波返港</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港铜锣湾书店失踪的一名店员周五返回香港。这位名叫吕波的店员前往警署要求注销有关他的失踪案。去年10月，吕波在中国内地失踪。 (04.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B9%A6%E5%95%86%E6%9D%8E%E6%B3%A2%E7%A7%B0%E5%86%B3%E5%AE%9A%E6%94%BE%E5%BC%83%E5%B1%85%E8%8B%B1%E6%9D%83/a-19084247" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港书商李波称决定放弃居英权</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港铜锣湾书店书商失踪事件中，书店股东之一李波对媒体再次强调，自己并非被绑架，而是自愿返回大陆，并表示将放弃英国居留权。
-(01.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>3月初香港警方曾表示，广东省公安厅警务联络科已通知香港警方，铜锣湾书店的吕波、张志平和林荣基三人将取保候审。但在返回香港之后数天之内，吕波和张志平两人在分别返回香港的当天又离境前往大陆。在罗湖口岸与警方的短暂会面中，张志平告诉出入境事务官员他时间很紧，并拒绝接受正式采访或者发表正式声明。</p>
-<p>
-据《星岛日报》报道，该报记者日前在香港沙田区"偶遇"撑着伞在街上"溜达"的张志平，随即说服他接受采访。张透露，自己在获准保释的当天立即返回香港到警署为其失踪销案，但由于妻子产期临近，所以他在香港采购一些婴儿用品之后又返回东莞陪伴妻子。至于这次又回香港，也是为了购买婴儿用品。他表示对"香港货较有信心"。</p>
-<p>
-今年2月底和3月初，凤凰卫视分别播出了铜锣湾书店股东桂民海、书店总经理助理张志平、总经理吕波和书店店长林荣基的自白视频以及对该书店另一股东李波的采访。桂民海称自己有违法行为，张志平承认协助桂民海非法经营，并表示悔过。李波否认自己到大陆是被绑架，并称其自愿返回内地，配合调查。外界不少声音质疑这些"认罪"和"澄清"的表态是否出于自愿。</p>
-<p>
-对于此前承认自己协助将"禁书"销往内地的说法，张志平对星岛日报记者表示，相关内容属实，称自己是"帮凶"。他还透露去年10月14日，执法人员实在东莞的寓所将他拘捕。不过他坚持表示，自己在接受调查期间没有受到任何刑讯逼供或者是威逼利诱，也没有被迫作出任何事情，还说调查人员对他"很照顾"，他感觉"很安全"。张志平还表示，外界认为他和书店其他人员遭受执法人员操控的传闻"毫无根据"，强调自己"在内地受访时所说的均是真心话"。</p>
-<p>
-此外还有传闻称，张志平此前为其失踪销案之后又返回内地是因为保释条件不允许他在香港居留，还有传闻称他在东莞也受"监视"。张志平则对星岛日报记者强调，自己获得保释之后可以自由往返于香港和内地之间，不受任何限制，这两次返港也都没有内地部门作出安排。至于未来的职业生涯，是否继续从事书籍销售，还是改行谋生，张表示一切等待下个月孩子诞生之后才会慢慢打算。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
