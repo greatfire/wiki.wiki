@@ -27,7 +27,7 @@
 </h2>
 <p>周五（3月18日），英国媒体有关中国的报道集中在房地产、人权和南海问题上。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_pakistan_musharraf" target="bbc-mirror">巴基斯坦前领导人穆沙拉夫抵达迪拜接受治疗</a>
 </h2>
