@@ -39,7 +39,7 @@
 </h2>
 <p>哈勃望远镜发现的这一连串超大恒星，数量超过20个，每个的密度都是太阳的100倍以上。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_taiwan_kmt_assets" target="bbc-mirror">来源一波三折 归属争论不清的国民党党产</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾即将在五月正式上任的蔡英文政府，随着本周正式宣布将由林全出任行政院长，正在逐渐成形之中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_history_tw_japan_trace" target="bbc-mirror">台湾讲古：从老屋寻找日本过去留下的痕迹</a>
 </h2>
