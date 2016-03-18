@@ -27,13 +27,13 @@
 </h2>
 <p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_dog_luna" target="bbc-mirror">德国狼犬加州海岸落水 一月后获救</a>
 </h2>
 <p>在美国加州海岸落水的一只德国狼犬，一个月后终于被人发现在一英里外的小岛上。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160317_uk_murder" target="bbc-mirror">杀害华裔妻子 英国男子被无限期拘押</a>
 </h2>
