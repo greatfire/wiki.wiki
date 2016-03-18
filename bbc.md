@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“无计可施”？</a>
+</h2>
+<p>上海的朝鲜问题专家刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国为何显得“黔驴技穷”？</a>
 </h2>
 <p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。中国方面敦促朝鲜方面执行安理会相关决议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_n-korea_ballistic_missile" target="bbc-mirror">朝鲜向半岛东部海域发射弹道导弹</a>
 </h2>
 <p>韩国和美国的官员均表示，朝鲜在其东海岸向海发射了一枚弹道导弹。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_dog_luna" target="bbc-mirror">德国狼犬加州海岸落水 一月后获救</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160317_us_is_kerry_genocide" target="bbc-mirror">美国谴责“伊斯兰国”犯下种族灭绝罪行</a>
 </h2>
 <p>美国国务卿克里说，“达伊沙”（IS的另一个名称）要对在他们的控制区针对雅兹迪人、基督徒和什叶派穆斯林等群体所犯下的种族灭绝罪行负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_tw_gambia_break_up_reax" target="bbc-mirror">冈比亚与中国建交 台湾官方表达强烈不满</a>
-</h2>
-<p>中国外交部长王毅，与非洲国家冈比亚宣布在北京签属正式建交协议，台湾官方表示遗憾，马英九“强烈不满”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
