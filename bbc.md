@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_pakistan_musharraf" target="bbc-mirror">巴基斯坦前领导人穆沙拉夫抵达迪拜接受治疗</a>
+</h2>
+<p>现年70岁的穆沙拉夫此前否认了当局对他所有的指控，并说这些指控是“有政治动机的”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160318_fooc_france_fashion" target="bbc-mirror">记者来鸿：在巴黎体验离奇穿越</a>
 </h2>
 <p>发生的都是注定的？一次难以理喻的邂逅，让心血来潮去看时装的BBC记者重温昔日风华，慨叹缘之奇妙。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160317_coc_china_charity_law" target="bbc-mirror">大家谈中国：《慈善法》让义行善举“阳光化”</a>
 </h2>
 <p>社会慈善需要有正规渠道、组织进行。零散的慈善难以达到应有的效果，愿《慈善法》能早日重塑民众信心，让慈善组织为中国公益事业尽力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160317_vid_china_tangshan_economy" target="bbc-mirror">“去产能”中的唐山钢铁工人李先生</a>
-</h2>
-<p>BBC中文网在两会期间来到这座著名的工业重镇-唐山，京籍工人李先生与我们面对面，讲述了他每周往返的路途奔波，和他对大背景下失业危机的感受与打算。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
