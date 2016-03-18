@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17anderson/" target="nyt-mirror">拉起衣领，花花公子女郎成为艺术灵感缪斯</a>
+</h2>
+<p>不久前，现年48岁的性感女星帕梅拉·安德森为《花花公子》最后一期全裸封面当模特。但长久以来，她一直逐步走向人生“第二章”：剪短银发，藏起乳沟，成为了艺术缪斯。                Emily Berl for The New York Times                帕梅拉·安德森在摄影师卢克·吉尔福德位于好莱坞山的家中摆姿势拍照。                                    Emily Berl for The New York Times                    今年2月，安德森和儿子布兰登·李（左）、迪伦·李（右）在洛杉矶的圣罗...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17academy/" target="nyt-mirror">李安等人抗议，换来奥斯卡拙劣的道歉</a>
 </h2>
 <p>包括李安在内的二十多位亚裔会员要求美国电影艺术与科学学院为奥斯卡颁奖礼上的诋毁言论道歉，然而学院笨拙的官方回应再次被大众指责为语气傲慢而乏味。                Chris Pizzello/Invision, via Associated Press                奥斯卡颁奖礼主持人克里斯·洛克开玩笑称，三名亚裔儿童是普华永道的会计师。美国电影艺术与科学学院约二十多名亚洲成员表示，他们觉得这个玩笑是一种诋毁。                洛杉矶——对于外界指其缺乏种族敏感的抗议，好莱坞的这个学院再度做出笨拙的回应。周二，美国电影艺术与科学学院(Academy o...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160316/c16butler/" target="nyt-mirror">棕榈滩的国王：30年贴身管家谈特朗普的私生活</a>
 </h2>
 <p>在特朗普的庄园，管家塞内卡尔为主人服务了近30年。他了解特朗普的各种怪癖，知道他吃几分熟的牛排，也知道何时该毕恭毕敬，何时可以不屑地翻翻白眼。                Eric Thayer for The New York Times                佛罗里达州棕榈滩马阿拉歌庄园内的一幅唐纳德·J·特朗普的肖像。这座别墅由玛乔丽·梅里维瑟·波斯特修建，并于1985年出售给特朗普。                                    Eric Thayer for The New York Times                    本月，长期为唐纳...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160316/t16anthologies/" target="nyt-mirror">为什么影坛大咖愿意演美剧？</a>
-</h2>
-<p>美剧动辄七八季、一追就需要好几年的情况开始使电视业反思剧集模式。备受欢迎的《美国罪案故事》等有限集数剧集成为解决方案，并且演员选择余地更广，使大咖参与成为可能。                Suzanne Tenner/FX                凯茜·贝茨在《美国恐怖故事》中。福克斯电视网的首席执行官约翰·兰德格拉夫说：“创新在于让商业模式适应艺术家，而不是让艺术家适应商业模式。”                上周，福克斯电视网(FX)宣布，已预定新的有限集数剧集《信任》(Trust)，该剧由备受赞誉的导演丹尼·博伊尔(Danny Boyle)执导，他是《贫民窟的百万富翁》(Sl...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
