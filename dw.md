@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IFcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">关注难民议题 艾未未再次发布作品</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国艺术家艾未未在Instagram帐号上发表了多张新作品的照片和多部视频。从画面上可以看到有人给闭目坐在椅子上的艾未未剃头，有多人围观了这个过程。法新社报道指出，为艾未未理发的是一位难民。艾未未周四（3月17日）表示，他需要理发，同时，在这个地方理发显然有着象征性的意义。我们做的所有事情都有着象征性的意义。他说："现在我把自己的一些头发永远地留在这里 - 它们将不再会回到我的身上。"数天以来，
+<a href="http://dw.com/zh/%E5%85%B3%E9%97%AD%E5%B7%B4%E5%B0%94%E5%B9%B2%E8%B7%AF%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E6%84%8F%E8%A7%81%E5%88%86%E6%AD%A7/a-19105829">欧洲东南部地区难民的命运</a>是艾未未关注的主题之一。就在上周六（3月12日），他给伊多梅尼临时难民营泥泞的土地上架起一架白色的三角钢琴，让叙利亚难民、钢琴家阿拉萨姆（Nour Alkhzam）在雨中进行演奏，在阿拉萨姆演奏期间，艾未未和助手为她撑起雨布遮挡风雨。</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">A migrant barber shaves the Chinese artist <a href="https://twitter.com/aiww">@aiww</a>'s head at a makeshift camp at the Greek-Macedonian border <a href="https://twitter.com/AFPphoto">@AFPphoto</a> <a href="https://t.co/2kDdTwb89e">pic.twitter.com/2kDdTwb89e</a></p>— Tom Hancock (@hancocktom) <a href="https://twitter.com/hancocktom/status/710655468255846400">2016年3月18日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+今年一月，艾未未撤出了在丹麦麦奥胡斯博物馆（Aros Museum）和哥本哈根林冠艺术基金会（Faurschou Foundation）艺廊中的展品，以此行动抗议丹麦政府收紧难民政策。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19126310/19113474" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19113474_404,00.jpg" alt="Griechenland Künstler Ai Weiwei mit weißem Flügel in Idomeni" title="艾未未为钢琴家阿拉萨姆遮挡风雨"></a>
+<p>艾未未为钢琴家阿拉萨姆遮挡风雨</p>
+</div>
+<p>艾未未是中国最知名的当代艺术家之一，作品在全球各地得到展出。他曾经参与2008年北京奥运会主场"鸟巢" 的设计。2011年，他曾被拘禁长达81天。外界普遍认为，中国当局此举是为惩罚艾未未积极倡导民主和人权，及在其他议题方面对北京政府的持续批评。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IFdd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军：中国可能在南海继续填海造岛</a>
 </h2>
 <p>
@@ -62,7 +93,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFch?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">CCTV纪录片抨击美国人权引争议</a>
 </h2>
@@ -820,43 +851,6 @@ rechts
 <i>德国之声专栏作者泽林(Frank Sieren)已经在北京生活了20多年。</i></p>
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IEBg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“审查涅磐”与收购潮</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）近日，
-<a href="http://dw.com/zh/%E4%B8%A4%E4%BC%9A%E7%83%AD%E7%82%B9%E4%BD%95%E5%A4%84%E5%AF%BB-%E8%8A%B1%E8%BE%B9%E6%96%B0%E9%97%BB%E6%97%A0%E8%B8%AA%E5%BD%B1/a-19110669">一份疑似由中宣部发出的《关于今年（2016）两会报道的通知》</a>被"中国数字时代"网站曝光，其中提出21条规定，例如"稳增长栏做好典型报道"、"不报代表委员个人财富问题"、"不报雾霾问题"。《南德意志报》周三（3月16日）关注并分析下达该通知可能的原因，称"以习近平为首的中共领导层有理由，对各种各样的阻力感到担忧"。</p>
-<p>
-"观察者猜测，习近平当政下愈发强硬打击各种异议声音的背后正是这种担忧。"文章提到这样一种观点："习近平也要武装自己，来面对来自党内反对派的攻击。……即便是对于中共内部的一些人，打压和审查似乎走得太远了。"</p>
-<p>
-"站在最前面的是经济杂志《财新》，其主编胡舒立与党内改革派关系非常好。而"财新网"也成为了级别不断攀升的审查角斗场。"作者在这里提到财新网两次采访政协委员蒋洪、批评媒体审查严重一事，称"这是（财新网）对审查机关令人惊讶的宣战，其结果可想而知：（文章）再次被迅速删除"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19120780/19085669" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19085669_404,00.jpg" alt="China Hubei Ren Zhiqiang ehemaliger Vorsitzender von Huayuan Property "></a>
-
-</div> <p>
-"尽管如此，这仍然发出了一个信号。"文章随后提到了
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E9%9D%B6%E5%AD%90/a-19085643">两会前任志强批评"党媒姓党"</a>，以及新华社记者周方公开信抨击中国媒体审查的事件，"任志强的所有微博帐号被删除，……周方的信也消失在审查涅磐中"。</p>
-<p>
-<b>来自东方的购买欲</b></p>
-<p>
-德国《商报》则关注了中国企业近年来热衷于收购世界著名品牌的现象。文章说："沃尔沃、普茨迈斯特、克劳斯-玛菲，现在可能还要再加上高端厨具品牌WMF，被转到中国名下的企业名单很长。一股真正的购买欲席卷了来自中国的投资者，而其中的焦点是来自欧洲的著名品牌，而德国传统企业尤为受欢迎。"</p>
-<p>
-"一般而言，在这里钱几乎不是问题。……资本有的是，在（中国）经过多年高速发展后，收购商人们财大气粗，而且必要时北京政府还会出手。在2015年，有200亿欧元用于部分或者全部收购，而在今年，中方的购买欲应该也会持续下去。"</p>
-<p>
-"应该为此担忧吗？"文章这样问道。"不，因为很多被收购者也从中获利，这些企业需要一个强大的伙伴以实现扩张，它们或者精疲力尽或者面临后继无人。"</p>
-<p>
-作者随后概括总结了中国的三大战略目标，分别是"强大的品牌"、"核心技术的转移"，以及"开拓新市场"，并在文章最后写道："中国的收购政策不是问题，目前还不是。但如果扩张继续以这个速度进行，西方企业将对平等的竞争规则提出更多要求。这方面是有一些问题的。目前中国可以毫不受限制地在海外进行收购，而外方投资者在中国则不享受这个待遇……因此，出于自身利益考虑，中国企业应注重让政府清除这些（外方投资）障碍，以便欧洲和美国方面不会突然对所谓的工业甩卖叫停。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
