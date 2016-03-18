@@ -69,7 +69,7 @@
 </h2>
 <p>脸书创始人和CEO马克·扎克伯格3月18日在其个人脸书上贴出跑步穿过天安门广场照片。看似平常，不料这一跑引发一场争议“旋风”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“黔驴技穷”？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>据其律师说，这名在北京工作的媒体专栏作者提醒一家媒体不要刊载一封要求习近平辞职的公开信，之后失联。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_brazil_lula_appointment_blocked" target="bbc-mirror">巴西法院下令暂缓卢拉出任政府内阁成员</a>
 </h2>
