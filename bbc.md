@@ -57,7 +57,7 @@
 </h2>
 <p>国民党来台湾超过70年，当年长期独裁统治时拥有的“党产”正确数目，至今仍是争议不断，要求归还声浪渐高。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160317_china_gambia_tsai" target="bbc-mirror">中国与冈比亚复交 北京否认针对蔡英文</a>
 </h2>
