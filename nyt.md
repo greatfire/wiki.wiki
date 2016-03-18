@@ -38,7 +38,7 @@
 </h2>
 <p>包括李安在内的二十多位亚裔会员要求美国电影艺术与科学学院为奥斯卡颁奖礼上的诋毁言论道歉，然而学院笨拙的官方回应再次被大众指责为语气傲慢而乏味。                Chris Pizzello/Invision, via Associated Press                奥斯卡颁奖礼主持人克里斯·洛克开玩笑称，三名亚裔儿童是普华永道的会计师。美国电影艺术与科学学院约二十多名亚洲成员表示，他们觉得这个玩笑是一种诋毁。                洛杉矶——对于外界指其缺乏种族敏感的抗议，好莱坞的这个学院再度做出笨拙的回应。周二，美国电影艺术与科学学院(Academy o...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160318/c18up-chinatrade/" target="nyt-mirror">是真是假？盘点特朗普的涉中国言论</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>奥巴马决定了美国第113位最高法院大法官的人选，将向国会推荐上诉法院法官加兰徳。当年长时间阻止加兰徳进入上诉法院的共和党参议员这次依然反对奥巴马的提名。                Diego M. Radzinschi/The National Law Journal                2013年，法官麦瑞克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                华盛顿——美国总统奥巴马周三表示，他将提名梅里克·B·加兰德(Merrick B. Garland)为国家的第113位最高法院大法...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinanpc/" target="nyt-mirror">人大报告法案“高票通过”背后</a>
 </h2>
