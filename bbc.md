@@ -21,19 +21,19 @@
 </h2>
 <p>国民党19日再次举行党主席政见发表会。其中洪秀柱特别引述近期民调，表示三成六台湾民众支持台独“她很痛心”</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“疯狂铲虾”报道引发网民热议</a>
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“铲虾”报道引发网民热议</a>
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_is_propaganda_video_cantlie_iraq" target="bbc-mirror">“伊斯兰国”再发宣传录像 英国记者出现其中</a>
 </h2>
