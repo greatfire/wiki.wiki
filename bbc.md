@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_us_philippines_five_bases" target="bbc-mirror">菲律宾向美军开放五个军事基地</a>
+</h2>
+<p>在菲律宾与中国关系近来因南海岛礁主权争议陷入紧张之际，美国官员表示，美菲宣布根据两国签署的安全协议，美军获准使用菲律宾的五个军事基地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_history_food" target="bbc-mirror">台湾讲古：吃食搭配与家乡记忆</a>
 </h2>
 <p>台湾向来以美食自诩，但是从小吃来看，中间的演变有的是让人啼笑皆非、也有让人黯然泪下的故事。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>BBC电纪录片透露一段奥巴马在2009年哥本哈根气候变化大会上“逼”中国签署气候变化协议的内幕。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯萨拉赫与警方交火受伤落网</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>医院“抖包袱宰人”，400元的治疗费，宰出边治疗边涨价“魔法”，一路宰到6000元还嫌不够狠，最终患者还要打1750元欠条。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_cambodian_pm_fb_facebook_denial" target="bbc-mirror">柬埔寨总理洪森否认花钱买脸书“赞”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160318_fooc_france_fashion" target="bbc-mirror">记者来鸿：在巴黎体验离奇穿越</a>
 </h2>
 <p>发生的都是注定的？一次难以理喻的邂逅，让心血来潮去看时装的BBC记者重温昔日风华，慨叹缘之奇妙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_china_columnist_out-of-contact" target="bbc-mirror">中国媒体专栏作者贾葭赴港途中“失踪”</a>
-</h2>
-<p>据其律师说，这名在北京工作的媒体专栏作者提醒一家媒体不要刊载一封要求习近平辞职的公开信，之后失联。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
