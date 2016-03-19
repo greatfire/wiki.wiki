@@ -69,7 +69,7 @@
 </h2>
 <p>挪威的连环杀人犯布雷维克控告政府对他单独拘禁是剥夺了他的人权。而外国人认为挪威监狱条件太舒服了。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_history_food" target="bbc-mirror">台湾讲古：吃食搭配与家乡记忆</a>
 </h2>
