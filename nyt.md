@@ -50,7 +50,7 @@
 </h2>
 <p>北京的空气重污染没有影响扎克伯格的好心情。周五早晨，他在雾霾中跑步经过天安门，并将照片发到Facebook，这一举动引发网友对中国空气污染和网络管制的大讨论。                Facebook/Agence France-Presse — Getty Images                周五早晨，Facebook创始人及首席执行官马克·扎克伯格在雾霾中跑步经过天安门广场。                香港——晨跑是个倒时差的好方法，但通常不是在汽车尾气和工业废气造成的令人窒息的雾霾里跑。周五早晨，Facebook创始人及首席执行官马克·扎克伯格(Mark Zuckerb...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160318/c18up-chinatrade/" target="nyt-mirror">是真是假？盘点特朗普的涉中国言论</a>
 </h2>
