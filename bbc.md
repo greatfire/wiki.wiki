@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_facebook_zuckerberg_beijing_liu_yunshan" target="bbc-mirror">Facebook创始人扎克伯格北京拜访刘云山</a>
+</h2>
+<p>来自中国官方新华社的消息，刘云山与扎克伯格主要谈论了中国的互联网。新华社说，扎克伯格“扎克伯格赞赏中国互联网发展取得的成就”。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_istanbul_bombing_tourists_toll" target="bbc-mirror">土耳其游客购物区域爆炸已致至少四人死亡</a>
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>被媒体称为三一八“学运五虎将”之一的刘李俊达参与社会运动十多年，却在担任国会助理后，发现许多事情得从零开始……</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_argentina_china_fishing_boat" target="bbc-mirror">阿根廷击沉中国渔船事件持续降温</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_paris_suspect_fingerprints_found" target="bbc-mirror">布鲁塞尔突袭：警方发现巴黎袭击嫌犯手印</a>
 </h2>
 <p>比利时检方说，他们在布鲁塞尔一家公寓里发现了去年巴黎袭击事件在逃嫌疑人萨拉赫·阿布达斯兰的指纹痕迹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160318_coc_china_zhengzhou_hospital" target="bbc-mirror">大家谈中国：医院边治疗边加价不是医生“一个人战斗”</a>
-</h2>
-<p>医院“抖包袱宰人”，400元的治疗费，宰出边治疗边涨价“魔法”，一路宰到6000元还嫌不够狠，最终患者还要打1750元欠条。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
