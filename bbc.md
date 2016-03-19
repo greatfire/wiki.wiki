@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_un_condrmns_nkorea_missile_launches" target="bbc-mirror">联合国谴责朝鲜试射导弹违反安理会决议</a>
+</h2>
+<p>联合国安理会成员国“强烈谴责”朝鲜试射弹道导弹的举动并对此表达“严重关切”，称其试射行为“无法令人接受”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上61人死亡</a>
+</h2>
+<p>俄罗斯官员说，一架客机在俄国南部城市顿河畔罗斯托夫坠毁，造成机上所有55名乘客和6名机组人员死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上所有人员死亡</a>
 </h2>
 <p>俄罗斯官员说，一架客机在俄国南部城市顿河畔罗斯托夫坠毁，造成机上所有55名乘客和6名机组人员死亡。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>BBC电纪录片透露一段奥巴马在2009年哥本哈根气候变化大会上“逼”中国签署气候变化协议的内幕。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯萨拉赫与警方交火受伤落网</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国为何显得“黔驴技穷”？</a>
 </h2>
 <p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160318_press_chinaproperty_humanrights_southchinasea" target="bbc-mirror">英媒：房地产差价·南海新动作·人权公约版本</a>
-</h2>
-<p>周五（3月18日），英国媒体有关中国的报道集中在房地产、人权和南海问题上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_pakistan_musharraf" target="bbc-mirror">巴基斯坦前领导人穆沙拉夫抵达迪拜接受治疗</a>
-</h2>
-<p>现年70岁的穆沙拉夫此前否认了当局对他所有的指控，并说这些指控是“有政治动机的”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
