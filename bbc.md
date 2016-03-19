@@ -21,13 +21,13 @@
 </h2>
 <p>被媒体称为三一八“学运五虎将”之一的刘李俊达参与社会运动十多年，却在担任国会助理后，发现许多事情得从零开始……</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_argentina_china_fishing_boat" target="bbc-mirror">阿根廷击沉中国渔船事件持续降温</a>
 </h2>
 <p>阿根廷罗森州联邦法庭宣布，由于缺乏国家认证资格的中文传译，法庭对被控侵入阿根廷专属经济海域非法捕捞而被击沉的中国“鲁烟远渔10号”船长的初步审讯已被迫延期。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_us_un_bribery" target="bbc-mirror">联合国贪污案：另一名华裔人士被控行贿及洗黑钱</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾向来以美食自诩，但是从小吃来看，中间的演变有的是让人啼笑皆非、也有让人黯然泪下的故事。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_taiwan_students_protest" target="bbc-mirror">太阳花学运两周年：迈向新公民崛起社会</a>
 </h2>
