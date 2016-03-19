@@ -21,7 +21,7 @@
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
 </h2>
@@ -52,6 +52,12 @@
 <p>联合国安理会成员国“强烈谴责”朝鲜试射弹道导弹的举动并对此表达“严重关切”，称其试射行为“无法令人接受”。</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上62人死亡</a>
+</h2>
+<p>俄罗斯官员说，一架客机在俄国南部城市顿河畔罗斯托夫坠毁，造成机上所有55名乘客和7名机组人员死亡。</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上61人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_cambodian_pm_fb_facebook_denial" target="bbc-mirror">柬埔寨总理洪森否认花钱买脸书“赞”</a>
 </h2>
 <p>现年63岁的洪森自称自己是数字时代的“恐龙式人物”，他经常在脸书上更新自己的日常生活。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_australia_drugs_chinese_investigation" target="bbc-mirror">澳大利亚逮捕多名涉嫌进口毒品中国公民</a>
-</h2>
-<p>就在这个消息传出的几个星期前，路透社的调查指出，在澳大利亚洗钱和地下钱庄转帐的风险越来越大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
