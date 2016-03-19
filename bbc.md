@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160319_world_outlook_norwayprison" target="bbc-mirror">国际纵横：挪威的监狱到底有多舒服？</a>
+</h2>
+<p>挪威的连环杀人犯布雷维克控告政府对他单独拘禁是剥夺了他的人权。而外国人认为挪威监狱条件太舒服了。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_history_food" target="bbc-mirror">台湾讲古：吃食搭配与家乡记忆</a>
 </h2>
 <p>台湾向来以美食自诩，但是从小吃来看，中间的演变有的是让人啼笑皆非、也有让人黯然泪下的故事。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_zuckerbera_run_in-beijing" target="bbc-mirror">脸书CEO扎克伯格北京跑步 跑出一场“小旋风”</a>
 </h2>
 <p>脸书创始人和CEO马克·扎克伯格3月18日在其个人脸书上贴出跑步穿过天安门广场照片。看似平常，不料这一跑引发一场争议“旋风”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“黔驴技穷”？</a>
-</h2>
-<p>上海社会科学院国际关系研究所所长刘鸣说，其实中国对朝鲜已经没有什么影响，除了经济手段以外，已经无计可施，除非推翻金正恩政权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
