@@ -51,7 +51,7 @@
 </h2>
 <p>来自中国官方新华社的消息，刘云山与扎克伯格主要谈论了中国的互联网。新华社说，扎克伯格“扎克伯格赞赏中国互联网发展取得的成就”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_istanbul_bombing_tourists_toll" target="bbc-mirror">土耳其游客购物区域爆炸已致至少四人死亡</a>
 </h2>
