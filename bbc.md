@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_istanbul_bombing_tourists_toll" target="bbc-mirror">土耳其游客购物区域爆炸已致至少四人死亡</a>
+</h2>
+<p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
 </h2>
 <p>维珍航空创办人理查德·布兰森（Richard Branson）在社交媒体及网站回应中国乘客“被歧视”事件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_australia_drugs_chinese_investigation" target="bbc-mirror">澳大利亚逮捕多名涉嫌进口毒品中国公民</a>
 </h2>
 <p>就在这个消息传出的几个星期前，路透社的调查指出，在澳大利亚洗钱和地下钱庄转帐的风险越来越大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_fifa_wanda_sponsorship" target="bbc-mirror">中国万达巨额赞助国际足联或达“历史之最”</a>
-</h2>
-<p>国际足联宣布，中国万达集团将会成为该组织的赞助商。这项协议被视为中国在足球领域加速发展的另一迹象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
