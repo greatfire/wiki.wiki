@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
+</h2>
+<p>维珍航空创办人理查德·布兰森（Richard Branson）在社交媒体及网站回应中国乘客“被歧视”事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_intv_taiwan_sunflower_movement_leader_liulijunda" target="bbc-mirror">人物专访：台湾“三一八”后的社运人刘李俊达</a>
 </h2>
 <p>被媒体称为三一八“学运五虎将”之一的刘李俊达参与社会运动十多年，却在担任国会助理后，发现许多事情得从零开始……</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_fifa_wanda_sponsorship" target="bbc-mirror">中国万达巨额赞助国际足联或达“历史之最”</a>
 </h2>
 <p>国际足联宣布，中国万达集团将会成为该组织的赞助商。这项协议被视为中国在足球领域加速发展的另一迹象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_tsai_response_china_gambia" target="bbc-mirror">台湾候任总统蔡英文回应中国与冈比亚建交</a>
-</h2>
-<p>中国宣布与台湾前邦交国冈比亚复交，引起台政界哗然，甚至认为是给蔡英文上任前“警告”，蔡18日对此响应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
