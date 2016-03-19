@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_nepal_prince_harry" target="bbc-mirror">英国哈里王子访问尼泊尔向地震灾民致敬</a>
+</h2>
+<p>英国哈里王子开始在尼泊尔的五天访问，他向去年尼泊尔地震的罹难者致敬。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_france_salah_suspect" target="bbc-mirror">巴黎袭击嫌疑人萨拉赫改变自杀炸弹计划</a>
 </h2>
 <p>法国检察官表示，被捕的巴黎攻击嫌疑人萨拉赫承认，他本来要引爆炸弹炸死自己，但后来又改变主意。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160319_world_outlook_norwayprison" target="bbc-mirror">国际纵横：挪威的监狱到底有多舒服？</a>
 </h2>
 <p>挪威的连环杀人犯布雷维克控告政府对他单独拘禁是剥夺了他的人权。而外国人认为挪威监狱条件太舒服了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_history_food" target="bbc-mirror">台湾讲古：吃食搭配与家乡记忆</a>
-</h2>
-<p>台湾向来以美食自诩，但是从小吃来看，中间的演变有的是让人啼笑皆非、也有让人黯然泪下的故事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
