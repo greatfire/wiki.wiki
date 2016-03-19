@@ -21,7 +21,7 @@
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>联合国贪污案有新进展，另一名华裔人士涉嫌向联合国人员行贿及洗黑钱，案件周五于纽约的一间法院开审。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_un_condrmns_nkorea_missile_launches" target="bbc-mirror">联合国谴责朝鲜试射导弹违反安理会决议</a>
 </h2>
