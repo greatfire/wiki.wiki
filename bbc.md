@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“铲虾”报道引发网民热议</a>
+</h2>
+<p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_is_propaganda_video_cantlie_iraq" target="bbc-mirror">“伊斯兰国”再发宣传录像 英国记者出现其中</a>
 </h2>
 <p>在录像中，康德黎嘲讽了美国试图摧毁“伊斯兰国”的努力。英国外交部表示，其“正在研究（“伊斯兰国”）最新的宣传录像。”</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>联合国安理会成员国“强烈谴责”朝鲜试射弹道导弹的举动并对此表达“严重关切”，称其试射行为“无法令人接受”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上62人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯与警方交火受伤落网</a>
 </h2>
 <p>比利时传媒指，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。消息指，警方突击搜查莫伦贝克区，记者目睹一名男子受伤倒地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">法国总统：望比利时“尽快”引渡巴黎袭击嫌犯</a>
-</h2>
-<p>不过奥朗德表示，虽然这名嫌犯已被抓获，但“我们的斗争还没有结束”。周六（3月19日），比利时和法国的安全官员正在进行会谈，评估局势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
