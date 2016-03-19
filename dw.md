@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IG5O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟与土耳其一致通过难民协议</a>
 </h2>
@@ -167,7 +167,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFus?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府取消禁令 穆沙拉夫出国就医</a>
 </h2>
@@ -273,7 +273,7 @@
 不过，2015年11月底，他因骨髓移植的排异反应再次住院，并最终病逝。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFiJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国媒体人贾葭失踪  疑涉“公开信事件”</a>
 </h2>
