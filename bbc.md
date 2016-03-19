@@ -21,7 +21,7 @@
 </h2>
 <p>国民党19日再次举行党主席政见发表会。其中洪秀柱特别引述近期民调，表示三成六台湾民众支持台独“她很痛心”</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“疯狂铲虾”报道引发网民热议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
 </h2>
