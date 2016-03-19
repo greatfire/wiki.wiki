@@ -57,7 +57,7 @@
 </h2>
 <p>在菲律宾与中国关系近来因南海岛礁主权争议陷入紧张之际，美国官员表示，美菲宣布根据两国签署的安全协议，美军获准使用菲律宾的五个军事基地。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160319_world_outlook_norwayprison" target="bbc-mirror">国际纵横：挪威的监狱到底有多舒服？</a>
 </h2>
