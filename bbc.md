@@ -21,7 +21,7 @@
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
 </h2>
