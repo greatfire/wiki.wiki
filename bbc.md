@@ -21,19 +21,19 @@
 </h2>
 <p>联合国安理会成员国“强烈谴责”朝鲜试射弹道导弹的举动并对此表达“严重关切”，称其试射行为“无法令人接受”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上61人死亡</a>
 </h2>
 <p>俄罗斯官员说，一架客机在俄国南部城市顿河畔罗斯托夫坠毁，造成机上所有55名乘客和6名机组人员死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上所有人员死亡</a>
 </h2>
 <p>俄罗斯官员说，一架客机在俄国南部城市顿河畔罗斯托夫坠毁，造成机上所有55名乘客和6名机组人员死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_us_philippines_five_bases" target="bbc-mirror">菲律宾向美军开放五个军事基地</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>两年前3月18日，一群学生闯进台立法院抗议服贸协议强硬被国民党通过，掀起“太阳花学运”，就此改变政局。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_obama_wenjiabao_climate_change_documentary" target="bbc-mirror">BBC纪录片：奥巴马“闯会”促中国签署气候协议</a>
 </h2>
