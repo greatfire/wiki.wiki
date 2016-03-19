@@ -75,7 +75,7 @@
 </h2>
 <p>就在这个消息传出的几个星期前，路透社的调查指出，在澳大利亚洗钱和地下钱庄转帐的风险越来越大。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_fifa_wanda_sponsorship" target="bbc-mirror">中国万达巨额赞助国际足联或达“历史之最”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>脸书创始人和CEO马克·扎克伯格3月18日在其个人脸书上贴出跑步穿过天安门广场照片。看似平常，不料这一跑引发一场争议“旋风”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_ana_china_north_korea_nuclear" target="bbc-mirror">分析：朝鲜局势升级 中国显得“黔驴技穷”？</a>
 </h2>
