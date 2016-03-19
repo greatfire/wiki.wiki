@@ -258,7 +258,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGGD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克访华：艰难的平衡</a>
 </h2>
@@ -417,7 +417,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主嫌落网 警报尚未解除</a>
 </h2>
