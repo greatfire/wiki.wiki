@@ -63,7 +63,7 @@
 </h2>
 <p>联合国贪污案有新进展，另一名华裔人士涉嫌向联合国人员行贿及洗黑钱，案件周五于纽约的一间法院开审。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_un_condrmns_nkorea_missile_launches" target="bbc-mirror">联合国谴责朝鲜试射导弹违反安理会决议</a>
 </h2>
