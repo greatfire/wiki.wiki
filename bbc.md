@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_taiwan_kmt" target="bbc-mirror">洪秀柱：对三成六台民众赞独立深感痛心</a>
+</h2>
+<p>国民党19日再次举行党主席政见发表会。其中洪秀柱特别引述近期民调，表示三成六台湾民众支持台独“她很痛心”</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“疯狂铲虾”报道引发网民热议</a>
+</h2>
+<p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“铲虾”报道引发网民热议</a>
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯萨拉赫与警方交火受伤落网</a>
 </h2>
 <p>比利时联邦检察长证实，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯与警方交火“受伤落网”</a>
-</h2>
-<p>比利时传媒指，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。但是这一消息还没有得到官方证实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">巴黎恐袭案逃犯与警方交火受伤落网</a>
-</h2>
-<p>比利时传媒指，去年底巴黎连环恐怖袭击案唯一通缉犯萨拉赫，在布鲁塞尔与警员交火受伤被生擒。消息指，警方突击搜查莫伦贝克区，记者目睹一名男子受伤倒地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
