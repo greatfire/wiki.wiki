@@ -21,7 +21,7 @@
 </h2>
 <p>在录像中，康德黎嘲讽了美国试图摧毁“伊斯兰国”的努力。英国外交部表示，其“正在研究（“伊斯兰国”）最新的宣传录像。”</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_facebook_zuckerberg_beijing_liu_yunshan" target="bbc-mirror">Facebook创始人扎克伯格北京拜访刘云山</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>阿根廷罗森州联邦法庭宣布，由于缺乏国家认证资格的中文传译，法庭对被控侵入阿根廷专属经济海域非法捕捞而被击沉的中国“鲁烟远渔10号”船长的初步审讯已被迫延期。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_us_un_bribery" target="bbc-mirror">联合国贪污案：另一名华裔人士被控行贿及洗黑钱</a>
 </h2>
