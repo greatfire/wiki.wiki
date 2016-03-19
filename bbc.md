@@ -39,7 +39,7 @@
 </h2>
 <p>在菲律宾与中国关系近来因南海岛礁主权争议陷入紧张之际，美国官员表示，美菲宣布根据两国签署的安全协议，美军获准使用菲律宾的五个军事基地。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_history_food" target="bbc-mirror">台湾讲古：吃食搭配与家乡记忆</a>
 </h2>
