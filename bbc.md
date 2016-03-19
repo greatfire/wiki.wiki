@@ -21,7 +21,7 @@
 </h2>
 <p>在录像中，康德黎嘲讽了美国试图摧毁“伊斯兰国”的努力。英国外交部表示，其“正在研究（“伊斯兰国”）最新的宣传录像。”</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_facebook_zuckerberg_beijing_liu_yunshan" target="bbc-mirror">Facebook创始人扎克伯格北京拜访刘云山</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>被媒体称为三一八“学运五虎将”之一的刘李俊达参与社会运动十多年，却在担任国会助理后，发现许多事情得从零开始……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_argentina_china_fishing_boat" target="bbc-mirror">阿根廷击沉中国渔船事件持续降温</a>
 </h2>
