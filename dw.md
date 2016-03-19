@@ -28,7 +28,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGDl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">太阳花学运两周年 台湾政治已翻转</a>
 </h2>
@@ -110,7 +110,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGD4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国安理会谴责朝鲜试射导弹</a>
 </h2>
