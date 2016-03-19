@@ -63,7 +63,7 @@
 </h2>
 <p>被媒体称为三一八“学运五虎将”之一的刘李俊达参与社会运动十多年，却在担任国会助理后，发现许多事情得从零开始……</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_argentina_china_fishing_boat" target="bbc-mirror">阿根廷击沉中国渔船事件持续降温</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>联合国贪污案有新进展，另一名华裔人士涉嫌向联合国人员行贿及洗黑钱，案件周五于纽约的一间法院开审。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_un_condrmns_nkorea_missile_launches" target="bbc-mirror">联合国谴责朝鲜试射导弹违反安理会决议</a>
 </h2>

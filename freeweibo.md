@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 欠妥<br><br>RE: 把讨薪的8名农民工押上大广场，用游斗示众的手法审判讨薪者，这种赤裸裸的权力炫耀真的好吗？<br><img src="http://ww1.sinaimg.cn/large/bdc1323cgw1f22cpc90pgj20k00diwfv.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3954866261006588" target="freeweibo-mirror">[心][拳头]//@看你们在干啥: 转发微博</a>
 </h2>
