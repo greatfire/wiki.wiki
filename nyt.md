@@ -128,7 +128,7 @@
 </h2>
 <p>谷歌人工智能打败围棋国手李世石的案例代表着人工智能的新阶段：电脑不再依赖人类输入的程序策略运行，而是具备了自我学习的能力。                    Angie Wang                                        由Google的子公司DeepMind创建的人工智能系统AlphaGo，刚刚在一场围棋比赛中以四比一的成绩战胜了人类冠军李世石(Lee Se-dol)。此事有何重大意义？毕竟在1997年IBM深蓝(Deep Blue)击败加里·卡斯帕罗夫(Garry Kasparov)后，电脑已经在国际象棋上超越了人类。为什么要对AlphaGo的胜利大...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160317/tc17tb-tully/" target="nyt-mirror">揭开“海底吸血鬼”之谜（英文）</a>
 </h2>
