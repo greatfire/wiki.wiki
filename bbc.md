@@ -81,13 +81,13 @@
 </h2>
 <p>国际足联宣布，中国万达集团将会成为该组织的赞助商。这项协议被视为中国在足球领域加速发展的另一迹象。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_tsai_response_china_gambia" target="bbc-mirror">台湾候任总统蔡英文回应中国与冈比亚建交</a>
 </h2>
 <p>中国宣布与台湾前邦交国冈比亚复交，引起台政界哗然，甚至认为是给蔡英文上任前“警告”，蔡18日对此响应。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_zuckerbera_run_in-beijing" target="bbc-mirror">脸书CEO扎克伯格北京跑步 跑出一场“小旋风”</a>
 </h2>
