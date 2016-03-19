@@ -73,7 +73,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGFq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美拟尽快向菲五个军事基地派兵</a>
 </h2>
@@ -146,7 +146,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGDl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">太阳花学运两周年 台湾政治已翻转</a>
 </h2>

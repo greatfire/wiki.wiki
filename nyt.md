@@ -92,19 +92,19 @@
 </h2>
 <p>正值美国大选年，就连好莱坞也处处投射着政治文化。已公布的放映计划显示，直到总统大选尘埃落定前，未来你所看到的电影不少都带有党派斗争色彩，有的明显，有的隐晦。                Claudette Barius                《独立日2：卷土重来》中的一幕，影片中有个女总统。                                    Universal                    《人类清洗计划：选举之年》展现美国新的创始人们如何批准非法行为，来让这个国家保持伟大。                                        T...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17anderson/" target="nyt-mirror">拉起衣领，花花公子女郎成为艺术灵感谬斯</a>
 </h2>
 <p>不久前，现年48岁的性感女星帕梅拉·安德森为《花花公子》最后一期拍摄了全裸封面。但长久以来，她一直逐步走向人生“第二章”：剪短银发，藏起乳沟，成为了艺术谬斯。                Emily Berl for The New York Times                帕梅拉·安德森在摄影师卢克·吉尔福德位于好莱坞山的家中摆姿势拍照。                                    Emily Berl for The New York Times                    今年2月，安德森和儿子布兰登·李（左）、迪伦·李（右）在洛杉矶的圣罗...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160317/t17indiana/" target="nyt-mirror">冒险还未结束，“印第安纳·琼斯”卷土重来</a>
 </h2>
 <p>他还活着。周二，迪士尼宣布将重启“印第安纳·琼斯”系列电影，并在2019年推出该系列第5部影片。曾在全球狂卷20亿美元的“影史上最伟大的英雄之一”将回归影院。                David James/Paramount Pictures                哈里森·福特（右）在2008年的《夺宝奇兵4》中饰演印第安纳·琼斯，影片由史蒂芬·斯皮尔伯格导演。                “印第”还活着。沃尔特·迪士尼公司周二宣布，它将重启“印第安纳·琼斯”(Indiana Jones)系列电影，由史蒂芬·斯皮尔伯格(Steven Spielberg)再度担任导演，哈里森·...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160317/t17florence/" target="nyt-mirror">游客乱写“到此一游”，意大利发明电子涂鸦墙</a>
 </h2>
