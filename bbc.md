@@ -21,7 +21,7 @@
 </h2>
 <p>被媒体称为三一八“学运五虎将”之一的刘李俊达参与社会运动十多年，却在担任国会助理后，发现许多事情得从零开始……</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_argentina_china_fishing_boat" target="bbc-mirror">阿根廷击沉中国渔船事件持续降温</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>挪威的连环杀人犯布雷维克控告政府对他单独拘禁是剥夺了他的人权。而外国人认为挪威监狱条件太舒服了。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_history_food" target="bbc-mirror">台湾讲古：吃食搭配与家乡记忆</a>
 </h2>
