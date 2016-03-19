@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_is_propaganda_video_cantlie_iraq" target="bbc-mirror">“伊斯兰国”再发宣传录像 英国记者出现其中</a>
+</h2>
+<p>在录像中，康德黎嘲讽了美国试图摧毁“伊斯兰国”的努力。英国外交部表示，其“正在研究（“伊斯兰国”）最新的宣传录像。”</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_facebook_zuckerberg_beijing_liu_yunshan" target="bbc-mirror">Facebook创始人扎克伯格北京拜访刘云山</a>
 </h2>
 <p>来自中国官方新华社的消息，刘云山与扎克伯格主要谈论了中国的互联网。新华社说，扎克伯格“扎克伯格赞赏中国互联网发展取得的成就”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">法国总统：望比利时“尽快”引渡巴黎袭击嫌犯</a>
 </h2>
 <p>不过奥朗德表示，虽然这名嫌犯已被抓获，但“我们的斗争还没有结束”。周六（3月19日），比利时和法国的安全官员正在进行会谈，评估局势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_paris_suspect_fingerprints_found" target="bbc-mirror">布鲁塞尔突袭：警方发现巴黎袭击嫌犯手印</a>
-</h2>
-<p>比利时检方说，他们在布鲁塞尔一家公寓里发现了去年巴黎袭击事件在逃嫌疑人萨拉赫·阿布达斯兰的指纹痕迹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
