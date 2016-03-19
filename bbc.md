@@ -75,7 +75,7 @@
 </h2>
 <p>在菲律宾与中国关系近来因南海岛礁主权争议陷入紧张之际，美国官员表示，美菲宣布根据两国签署的安全协议，美军获准使用菲律宾的五个军事基地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160319_world_outlook_norwayprison" target="bbc-mirror">国际纵横：挪威的监狱到底有多舒服？</a>
 </h2>
@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_belgium_paris_suspect_arrest" target="bbc-mirror">法国总统：望比利时“尽快”引渡巴黎袭击嫌犯</a>
+</h2>
+<p>不过奥朗德表示，虽然这名嫌犯已被抓获，但“我们的斗争还没有结束”。周六（3月19日），比利时和法国的安全官员正在进行会谈，评估局势。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_paris_suspect_fingerprints_found" target="bbc-mirror">布鲁塞尔突袭：警方发现巴黎袭击嫌犯手印</a>
 </h2>
 <p>比利时检方说，他们在布鲁塞尔一家公寓里发现了去年巴黎袭击事件在逃嫌疑人萨拉赫·阿布达斯兰的指纹痕迹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160318_coc_china_zhengzhou_hospital" target="bbc-mirror">大家谈中国：医院边治疗边加价不是医生“一个人战斗”</a>
 </h2>
 <p>医院“抖包袱宰人”，400元的治疗费，宰出边治疗边涨价“魔法”，一路宰到6000元还嫌不够狠，最终患者还要打1750元欠条。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_cambodian_pm_fb_facebook_denial" target="bbc-mirror">柬埔寨总理洪森否认花钱买脸书“赞”</a>
-</h2>
-<p>现年63岁的洪森自称自己是数字时代的“恐龙式人物”，他经常在脸书上更新自己的日常生活。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
