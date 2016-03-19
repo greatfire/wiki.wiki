@@ -21,13 +21,13 @@
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
 </h2>
 <p>维珍航空创办人理查德·布兰森（Richard Branson）在社交媒体及网站回应中国乘客“被歧视”事件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_intv_taiwan_sunflower_movement_leader_liulijunda" target="bbc-mirror">人物专访：台湾“三一八”后的社运人刘李俊达</a>
 </h2>
