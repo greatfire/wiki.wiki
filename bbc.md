@@ -27,7 +27,7 @@
 </h2>
 <p>国民党19日再次举行党主席政见发表会。其中洪秀柱特别引述近期民调，表示三成六台湾民众支持台独“她很痛心”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“疯狂铲虾”报道引发网民热议</a>
 </h2>
