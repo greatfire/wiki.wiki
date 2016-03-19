@@ -68,7 +68,7 @@
 </h2>
 <p>香港青年事务委员会主席刘鸣炜在访谈中分析了香港年轻一代频频走上街头，发起政治抗议的社会与心理原因。他认为，真正引发政治地震的是选票而不是骚乱。                Kin Cheung/Associated Press                2月9日，抗议者与警方在香港旺角爆发冲突，最终演变成半个世纪以来香港最严重的街头暴力活动。抗议者称当局驱逐出售鱼丸等当地小吃的商贩。                                    Alan Wong/The New York Times                    香港政府青年事务委员会主席刘鸣炜。   ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160318/c18hongkong/" target="nyt-mirror">彻底决裂，香港学生喊出独立口号</a>
 </h2>
