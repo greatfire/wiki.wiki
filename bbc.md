@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上所有人员死亡</a>
+</h2>
+<p>俄罗斯官员说，一架客机在俄国南部城市顿河畔罗斯托夫坠毁，造成机上所有55名乘客和6名机组人员死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_us_philippines_five_bases" target="bbc-mirror">菲律宾向美军开放五个军事基地</a>
 </h2>
 <p>在菲律宾与中国关系近来因南海岛礁主权争议陷入紧张之际，美国官员表示，美菲宣布根据两国签署的安全协议，美军获准使用菲律宾的五个军事基地。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160318_tw_history_food" target="bbc-mirror">台湾讲古：吃食搭配与家乡记忆</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160318_pakistan_musharraf" target="bbc-mirror">巴基斯坦前领导人穆沙拉夫抵达迪拜接受治疗</a>
 </h2>
 <p>现年70岁的穆沙拉夫此前否认了当局对他所有的指控，并说这些指控是“有政治动机的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160318_fooc_france_fashion" target="bbc-mirror">记者来鸿：在巴黎体验离奇穿越</a>
-</h2>
-<p>发生的都是注定的？一次难以理喻的邂逅，让心血来潮去看时装的BBC记者重温昔日风华，慨叹缘之奇妙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
