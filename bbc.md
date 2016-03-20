@@ -21,7 +21,13 @@
 </h2>
 <p>西班牙官员说，车上乘客是在加泰罗尼亚和巴塞罗那学习的外国学生，他们在巴伦西亚参加一个焰火节后返回巴塞罗那。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_obama_cuba" target="bbc-mirror">奥巴马将对古巴展开历史性访问</a>
+</h2>
+<p>奥巴马将于20日飞抵哈瓦那，对古巴展开为期两天的历史性访问。记者说，这标志着美古关系揭开崭新篇章。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_attack" target="bbc-mirror">土耳其指伊斯坦布尔爆炸为IS成员所为</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>犯罪嫌疑人离职后因非法经营人用二类疫苗，曾于2009年被判处三年有期徒刑，缓期五年执行，然而却能在缓刑期间，继续大规模从事疫苗药品非法经营活动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_colunmist_detained" target="bbc-mirror">中国媒体专栏作者贾葭&quot;涉案“被公安带走</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_facebook_zuckerberg_beijing_liu_yunshan" target="bbc-mirror">Facebook创始人扎克伯格北京拜访刘云山</a>
 </h2>
 <p>来自中国官方新华社的消息，刘云山与扎克伯格主要谈论了中国的互联网。新华社说，扎克伯格“扎克伯格赞赏中国互联网发展取得的成就”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_istanbul_bombing_tourists_toll" target="bbc-mirror">土耳其游客购物区域爆炸已致至少四人死亡</a>
-</h2>
-<p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
