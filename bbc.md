@@ -33,7 +33,7 @@
 </h2>
 <p>西藏流亡政府投票选举总理，在中国拒绝承认的背景下，8.8万名合资格流亡藏人将决定洛桑桑盖能否连任。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_hunan_highway_blast" target="bbc-mirror">湖南京港澳高速卡车爆炸造成严重伤亡</a>
 </h2>
