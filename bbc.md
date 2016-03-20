@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_cuba_us_obama_visit" target="bbc-mirror">美国总统奥巴马抵达哈瓦那开始访问古巴</a>
+</h2>
+<p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_bombing_football" target="bbc-mirror">安全风险迫使土耳其仓促取消重要足球赛</a>
+</h2>
+<p>土耳其当局在“对可信情报作出评估”之后临时决定，伊斯坦布尔两家顶尖俱乐部的一场足球比赛将推迟举行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_kosowo_pm_brother" target="bbc-mirror">科索沃总理证实其兄弟随难民潮前往德国</a>
 </h2>
 <p>科索沃总理穆斯塔法说，除了他的兄弟之外，他还有其他亲戚加入前往德国的难民潮，和国家的其他穷公民同命运。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160319_uk_big_issue_vendor_wedding" target="bbc-mirror">英国街头乞讨者患难之情终成眷属</a>
 </h2>
 <p>英国一名街头露宿者向一名女子乞讨，没想到该女子当时也山穷水尽，他反而向她施舍，多年后两人终成眷属。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_taiwan_kmt" target="bbc-mirror">洪秀柱：对三成六台民众赞独立深感痛心</a>
-</h2>
-<p>国民党19日再次举行党主席政见发表会。其中洪秀柱特别引述近期民调，表示三成六台湾民众支持台独“她很痛心”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“疯狂铲虾”报道引发网民热议</a>
-</h2>
-<p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
