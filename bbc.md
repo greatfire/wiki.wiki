@@ -51,7 +51,7 @@
 </h2>
 <p>由于引发众怒，拥有英国著名的温特沃思高尔夫球俱乐部的中国华彬集团搁置了大幅提高该俱乐部会费、减少会员人数的计划。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160319_uk_big_issue_vendor_wedding" target="bbc-mirror">英国街头乞讨者患难之情终成眷属</a>
 </h2>
