@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其当局在“对可信情报作出评估”之后临时决定，伊斯坦布尔两家顶尖俱乐部的一场足球比赛将推迟举行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_kosowo_pm_brother" target="bbc-mirror">科索沃总理证实其兄弟随难民潮前往德国</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>西班牙官员说，车上乘客是在加泰罗尼亚和巴塞罗那学习的外国学生，他们在巴伦西亚参加一个焰火节后返回巴塞罗那。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_obama_cuba" target="bbc-mirror">奥巴马将对古巴展开历史性访问</a>
 </h2>
 <p>奥巴马将于20日飞抵哈瓦那，对古巴展开为期两天的历史性访问。记者说，这标志着美古关系揭开崭新篇章。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160320_vid_hongkong_scholarism_joshua_wong" target="bbc-mirror">视频：黄之锋谈学民思潮与香港学运</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>犯罪嫌疑人离职后因非法经营人用二类疫苗，曾于2009年被判处三年有期徒刑，缓期五年执行，然而却能在缓刑期间，继续大规模从事疫苗药品非法经营活动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_colunmist_detained" target="bbc-mirror">中国媒体专栏作者贾葭&quot;涉案“被公安带走</a>
 </h2>
 <p>贾葭律师向BBC表示，因涉及一起案件，北京市公安局3月15日从机场航站楼将贾葭（实名贾佳）带走，此前他曾就一封呼吁国家主席习近平辞职的匿名信件被刊载上网而发出过提醒。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_colunmist_detained" target="bbc-mirror">中国媒体专栏作者贾葭“涉案”被公安带走</a>
 </h2>
 <p>贾葭律师向BBC表示，因涉及一起案件，北京市公安局3月15日从机场航站楼将贾葭（实名贾佳）带走，此前他曾就一封呼吁国家主席习近平辞职的匿名信件被刊载上网而发出过提醒。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_economy" target="bbc-mirror">中国经济持续放缓 高层再派定心丸</a>
 </h2>
