@@ -21,7 +21,7 @@
 </h2>
 <p>刚果（布）内政部长姆布卢命令通讯电话公司在选举期间切断电话、短信和互联网等所有通讯联系，以防“非法发表总统选举结果”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_cuba_us_obama_visit" target="bbc-mirror">美国总统奥巴马抵达哈瓦那开始访问古巴</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>科索沃总理穆斯塔法说，除了他的兄弟之外，他还有其他亲戚加入前往德国的难民潮，和国家的其他穷公民同命运。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_china_indonesia_fishing" target="bbc-mirror">印尼将就“渔船越境”事件召见中国大使</a>
 </h2>
