@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_bombing_football" target="bbc-mirror">安全风险迫使土耳其仓促取消重要足球赛</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>土耳其内政部长表示，周六发生在伊斯坦布尔一个购物区的自杀炸弹攻击是伊斯兰国组织（IS）发动的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_vaccine_ring" target="bbc-mirror">山东问题疫苗案 波及中国24省市</a>
 </h2>
