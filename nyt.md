@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160320/c20chinaslogan/" target="nyt-mirror">文革遗迹：新疆戈壁上的巨型毛时代标语</a>
+</h2>
+<p>中国独立导演雎安奇在新片《大字》中，用无人机拍摄了新疆戈壁上用碎石堆积成的巨型“毛主席万岁”等标语。这些碎石曾是航标，雎安奇却从中看到了“乌托邦的幻灭”。                Courtesy of Ju Anqi                1968年在中国东部新疆地区一所军事航空学院附近，人们清理泥土和碎石，形成作为航标的毛式口号字样，“为人民服务”是五个口号航标之一。                                    Courtesy of Ju Anqi                    《大字》导演雎安奇。                    一...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17anderson/" target="nyt-mirror">拉起衣领，花花公子女郎成为艺术灵感缪斯</a>
 </h2>
 <p>不久前，现年48岁的性感女星帕梅拉·安德森为《花花公子》最后一期全裸封面当模特。但长久以来，她一直逐步走向人生“第二章”：剪短银发，藏起乳沟，成为了艺术缪斯。                Emily Berl for The New York Times                帕梅拉·安德森在摄影师卢克·吉尔福德位于好莱坞山的家中摆姿势拍照。                                    Emily Berl for The New York Times                    今年2月，安德森和儿子布兰登·李（左）、迪伦·李（右）在洛杉矶的圣罗...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17china/" target="nyt-mirror">中国想要两全其美：去产能同时避免下岗潮</a>
 </h2>
 <p>李克强在政府工作报告中说，中国要在煤炭钢铁等行业去产能的同时，确保不出现下岗潮，实现“双赢”。中国政府能否做到两全其美，有学者持怀疑态度。                Mark Schiefelbein/Associated Press                2016年3月16日，国务院总理李克强在两会闭幕后的新闻发布会上回答记者提问。                北京——李克强总理本周三表示，即使中国会削减供过于求的煤炭和钢铁的庞大产量，也必须避免深陷困境的矿山和工厂爆发大规模的下岗潮。在以振兴中国经济为主题的一次立法机构大会结束之后，李克强进行了这番讲话，反映出他和中国最高领导...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160317/c17court/" target="nyt-mirror">奥巴马提名加兰徳担任最高法院大法官</a>
-</h2>
-<p>奥巴马决定了美国第113位最高法院大法官的人选，将向国会推荐上诉法院法官加兰徳。当年长时间阻止加兰徳进入上诉法院的共和党参议员这次依然反对奥巴马的提名。                Diego M. Radzinschi/The National Law Journal                2013年，法官麦瑞克·加兰徳。将他提名至最高法院，意味着总统奥巴马选择了一名中间派的上诉法院法官，即便是共和党人也对加兰徳广为尊敬。                华盛顿——美国总统奥巴马周三表示，他将提名梅里克·B·加兰德(Merrick B. Garland)为国家的第113位最高法院大法...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
