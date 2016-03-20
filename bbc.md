@@ -51,13 +51,13 @@
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“铲虾”报道引发网民热议</a>
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_is_propaganda_video_cantlie_iraq" target="bbc-mirror">“伊斯兰国”再发宣传录像 英国记者出现其中</a>
 </h2>
