@@ -51,13 +51,13 @@
 </h2>
 <p>香港“占领中环”抗议领导团体学民思潮宣布“停止运作”，召集人黄之锋另组政党计划几近确立。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_india_tibet_election" target="bbc-mirror">西藏流亡政府大选　洛桑桑盖寻求连任</a>
 </h2>
 <p>西藏流亡政府投票选举总理，在中国拒绝承认的背景下，8.8万名合资格流亡藏人将决定洛桑桑盖能否连任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_hunan_highway_blast" target="bbc-mirror">湖南京港澳高速卡车爆炸造成严重伤亡</a>
 </h2>
