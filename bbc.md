@@ -51,7 +51,7 @@
 </h2>
 <p>香港“占领中环”抗议领导团体学民思潮宣布“停止运作”，召集人黄之锋另组政党计划几近确立。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_india_tibet_election" target="bbc-mirror">西藏流亡政府大选　洛桑桑盖寻求连任</a>
 </h2>
