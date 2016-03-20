@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGXi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总统到北京 维权人士诉期望</a>
 </h2>
@@ -286,7 +286,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGMc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：贾葭失踪，睁眼之罪</a>
 </h2>
