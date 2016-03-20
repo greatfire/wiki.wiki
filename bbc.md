@@ -21,7 +21,7 @@
 </h2>
 <p>科索沃总理穆斯塔法说，除了他的兄弟之外，他还有其他亲戚加入前往德国的难民潮，和国家的其他穷公民同命运。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_china_indonesia_fishing" target="bbc-mirror">印尼将就“渔船越境”事件召见中国大使</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>香港“占中”抗议领导团体学民思潮宣布“停止运作”，召集人黄之锋向BBC中文网讲述“雨伞运动”后所遇到的困难。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_attack" target="bbc-mirror">土耳其指伊斯坦布尔爆炸为IS成员所为</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中共中央政治局常委、国务院副总理张高丽表示，一季度中国经济将实现开门红，可能明年就海阔天空。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160320_us_cuba_starwood" target="bbc-mirror">中国安邦保险洽购之际　美国喜达屋签约运营古巴酒店</a>
 </h2>
