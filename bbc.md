@@ -21,7 +21,7 @@
 </h2>
 <p>英国哈里王子开始在尼泊尔的五天访问，他向去年尼泊尔地震的罹难者致敬。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_france_salah_suspect" target="bbc-mirror">巴黎袭击嫌疑人萨拉赫改变自杀炸弹计划</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在录像中，康德黎嘲讽了美国试图摧毁“伊斯兰国”的努力。英国外交部表示，其“正在研究（“伊斯兰国”）最新的宣传录像。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_facebook_zuckerberg_beijing_liu_yunshan" target="bbc-mirror">Facebook创始人扎克伯格北京拜访刘云山</a>
 </h2>
