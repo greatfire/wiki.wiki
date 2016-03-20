@@ -33,7 +33,7 @@
 </h2>
 <p>土耳其内政部长表示，周六发生在伊斯坦布尔一个购物区的自杀炸弹攻击是伊斯兰国组织（IS）发动的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_vaccine_ring" target="bbc-mirror">山东问题疫苗案 波及中国24省市</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港“占领中环”抗议领导团体学民思潮宣布“停止运作”，召集人黄之锋另组政党计划几近确立。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_india_tibet_election" target="bbc-mirror">西藏流亡政府大选　洛桑桑盖寻求连任</a>
 </h2>
