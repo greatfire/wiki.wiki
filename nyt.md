@@ -32,7 +32,7 @@
 </h2>
 <p>运营商系廉价航空迪拜航空，55名乘客及七名机组成员遇难。初步调查称，机组人员失误、技术故障、不利天气条件等都可能造成坠机。航空安全专家称风切变可能是原因之一。                Agence France-Presse — Getty Images                周六，迪拜航空公司的一架客机在顿河畔罗斯托夫坠毁，机上62人全部遇难。图为应急人员和法证调查人员在检查飞机残骸。                                    Associated Press                    俄罗斯南部的顿河畔罗斯托夫市，遇难者亲属在机场。  ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160320/c20chinaslogan/" target="nyt-mirror">文革遗迹：新疆戈壁上的巨型毛时代标语</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17academy/" target="nyt-mirror">奥斯卡为歧视亚裔言论道歉，被指没诚意</a>
 </h2>
