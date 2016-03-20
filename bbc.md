@@ -21,7 +21,7 @@
 </h2>
 <p>英国哈里王子开始在尼泊尔的五天访问，他向去年尼泊尔地震的罹难者致敬。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_france_salah_suspect" target="bbc-mirror">巴黎袭击嫌疑人萨拉赫改变自杀炸弹计划</a>
 </h2>
