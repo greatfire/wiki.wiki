@@ -51,7 +51,7 @@
 </h2>
 <p>英国一名街头露宿者向一名女子乞讨，没想到该女子当时也山穷水尽，他反而向她施舍，多年后两人终成眷属。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_taiwan_kmt" target="bbc-mirror">洪秀柱：对三成六台民众赞独立深感痛心</a>
 </h2>
