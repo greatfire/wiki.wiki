@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_bombing_football" target="bbc-mirror">安全风险迫使土耳其仓促取消重要足球赛</a>
 </h2>
