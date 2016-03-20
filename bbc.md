@@ -21,7 +21,7 @@
 </h2>
 <p>西班牙官员说，车上乘客是在加泰罗尼亚和巴塞罗那学习的外国学生，他们在巴伦西亚参加一个焰火节后返回巴塞罗那。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_attack" target="bbc-mirror">土耳其指伊斯坦布尔爆炸为IS成员所为</a>
 </h2>
