@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_china_indonesia_fishing" target="bbc-mirror">印尼将就“渔船越境”事件召见中国大使</a>
+</h2>
+<p>印尼将在星期一（3月21日）召见中国驻雅加达大使，要求中方对中国海警妨碍印尼扣留在纳土纳海非法捕鱼的中国渔船一事作出说明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_spain_coach_crash" target="bbc-mirror">外国学生西班牙遭遇车祸 至少13人死亡</a>
 </h2>
 <p>西班牙官员说，车上乘客是在加泰罗尼亚和巴塞罗那学习的外国学生，他们在巴伦西亚参加一个焰火节后返回巴塞罗那。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_obama_cuba" target="bbc-mirror">奥巴马将对古巴展开历史性访问</a>
 </h2>
 <p>奥巴马将于20日飞抵哈瓦那，对古巴展开为期两天的历史性访问。记者说，这标志着美古关系揭开崭新篇章。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160320_vid_hongkong_scholarism_joshua_wong" target="bbc-mirror">视频：黄之锋谈学民思潮与香港学运</a>
+</h2>
+<p>香港“占中”抗议领导团体学民思潮宣布“停止运作”，召集人黄之锋向BBC中文网讲述“雨伞运动”后所遇到的困难。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“铲虾”报道引发网民热议</a>
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_is_propaganda_video_cantlie_iraq" target="bbc-mirror">“伊斯兰国”再发宣传录像 英国记者出现其中</a>
-</h2>
-<p>在录像中，康德黎嘲讽了美国试图摧毁“伊斯兰国”的努力。英国外交部表示，其“正在研究（“伊斯兰国”）最新的宣传录像。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_facebook_zuckerberg_beijing_liu_yunshan" target="bbc-mirror">Facebook创始人扎克伯格北京拜访刘云山</a>
-</h2>
-<p>来自中国官方新华社的消息，刘云山与扎克伯格主要谈论了中国的互联网。新华社说，扎克伯格“扎克伯格赞赏中国互联网发展取得的成就”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
