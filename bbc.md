@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央政治局常委、国务院副总理张高丽表示，一季度中国经济将实现开门红，可能明年就海阔天空。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160320_us_cuba_starwood" target="bbc-mirror">中国安邦保险洽购之际　美国喜达屋签约运营古巴酒店</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>西藏流亡政府投票选举总理，在中国拒绝承认的背景下，8.8万名合资格流亡藏人将决定洛桑桑盖能否连任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_hunan_highway_blast" target="bbc-mirror">湖南京港澳高速卡车爆炸造成严重伤亡</a>
 </h2>
