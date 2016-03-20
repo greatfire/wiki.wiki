@@ -63,7 +63,7 @@
 </h2>
 <p>刚表示有意接受中国安邦保险收购的美国酒店运营商喜达屋宣布签订了历史性合同，接办古巴哈瓦那三家酒店。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_hongkong_activists_scholarism" target="bbc-mirror">香港“雨伞运动”骨干学民思潮“停运”</a>
 </h2>
