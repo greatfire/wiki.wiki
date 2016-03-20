@@ -39,7 +39,7 @@
 </h2>
 <p>英国一名街头露宿者向一名女子乞讨，没想到该女子当时也山穷水尽，他反而向她施舍，多年后两人终成眷属。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_taiwan_kmt" target="bbc-mirror">洪秀柱：对三成六台民众赞独立深感痛心</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_social_thailand_chinese_tourists_shrimp_controversy" target="bbc-mirror">中国游客泰国“铲虾”报道引发网民热议</a>
 </h2>
 <p>周六（3月19日），一段仅30秒的“抢虾”视频流传于互联网。在经过中国人民网、凤凰网和财经网等微博报道后，也在社交媒体上引发热议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_is_propaganda_video_cantlie_iraq" target="bbc-mirror">“伊斯兰国”再发宣传录像 英国记者出现其中</a>
 </h2>
