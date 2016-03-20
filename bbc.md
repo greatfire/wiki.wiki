@@ -27,7 +27,7 @@
 </h2>
 <p>中国湖南警方表示，京港澳高速公路岳阳泊罗段发生的卡车爆炸已造成五死20伤，卡车怀疑载有易燃易爆物品。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_nepal_prince_harry" target="bbc-mirror">英国哈里王子访问尼泊尔向地震灾民致敬</a>
 </h2>
