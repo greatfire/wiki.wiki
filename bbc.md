@@ -27,7 +27,7 @@
 </h2>
 <p>刚表示有意接受中国安邦保险收购的美国酒店运营商喜达屋宣布签订了历史性合同，接办古巴哈瓦那三家酒店。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_india_tibet_election" target="bbc-mirror">西藏流亡政府大选　洛桑桑盖寻求连任</a>
 </h2>
