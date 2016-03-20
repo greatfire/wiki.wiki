@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_india_tibet_election" target="bbc-mirror">西藏流亡政府大选　洛桑桑盖寻求连任</a>
+</h2>
+<p>西藏流亡政府投票选举总理，在中国拒绝承认的背景下，8.8万名合资格流亡藏人将决定洛桑桑盖能否连任。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_hunan_highway_blast" target="bbc-mirror">湖南京港澳高速卡车爆炸造成严重伤亡</a>
+</h2>
+<p>中国湖南警方表示，京港澳高速公路岳阳泊罗段发生的卡车爆炸已造成五死20伤，卡车怀疑载有易燃易爆物品。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_nepal_prince_harry" target="bbc-mirror">英国哈里王子访问尼泊尔向地震灾民致敬</a>
 </h2>
 <p>英国哈里王子开始在尼泊尔的五天访问，他向去年尼泊尔地震的罹难者致敬。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>英国一名街头露宿者向一名女子乞讨，没想到该女子当时也山穷水尽，他反而向她施舍，多年后两人终成眷属。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_taiwan_kmt" target="bbc-mirror">洪秀柱：对三成六台民众赞独立深感痛心</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_russia_plane_crash" target="bbc-mirror">一架客机在俄国南部坠毁：机上所有人员死亡</a>
 </h2>
 <p>俄罗斯官员说，一架客机在俄国南部城市顿河畔罗斯托夫坠毁，造成机上所有55名乘客和6名机组人员死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_us_philippines_five_bases" target="bbc-mirror">菲律宾向美军开放五个军事基地</a>
-</h2>
-<p>在菲律宾与中国关系近来因南海岛礁主权争议陷入紧张之际，美国官员表示，美菲宣布根据两国签署的安全协议，美军获准使用菲律宾的五个军事基地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160319_world_outlook_norwayprison" target="bbc-mirror">国际纵横：挪威的监狱到底有多舒服？</a>
-</h2>
-<p>挪威的连环杀人犯布雷维克控告政府对他单独拘禁是剥夺了他的人权。而外国人认为挪威监狱条件太舒服了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
