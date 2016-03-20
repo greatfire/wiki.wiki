@@ -21,7 +21,7 @@
 </h2>
 <p>刚果（布）内政部长姆布卢命令通讯电话公司在选举期间切断电话、短信和互联网等所有通讯联系，以防“非法发表总统选举结果”。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_cuba_us_obama_visit" target="bbc-mirror">美国总统奥巴马抵达哈瓦那开始访问古巴</a>
 </h2>
