@@ -45,7 +45,7 @@
 </h2>
 <p>法国检察官表示，被捕的巴黎攻击嫌疑人萨拉赫承认，他本来要引爆炸弹炸死自己，但后来又改变主意。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160319_uk_wentworthclub" target="bbc-mirror">引发众怒 中企搁置英国高球俱乐部涨价</a>
 </h2>

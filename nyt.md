@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160320/c20chappatte/" target="nyt-mirror">共和党不买加兰德的账（漫画）</a>
+</h2>
+<p>奥巴马提名了一位得体、谦逊、中立的大法官继任者，这原本是意在消弭两党政治斗争的一次妥协。但国会的共和党人对加兰德似乎并不买账。                                                总统奥巴马提名中间派上诉法院法官梅里克·B·加兰德(Merrick B. Garland)为最高法院大法官。加兰德在两党内均获得过支持。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17anderson/" target="nyt-mirror">拉起衣领，花花公子女郎成为艺术灵感缪斯</a>
 </h2>
 <p>不久前，现年48岁的性感女星帕梅拉·安德森为《花花公子》最后一期全裸封面当模特。但长久以来，她一直逐步走向人生“第二章”：剪短银发，藏起乳沟，成为了艺术缪斯。                Emily Berl for The New York Times                帕梅拉·安德森在摄影师卢克·吉尔福德位于好莱坞山的家中摆姿势拍照。                                    Emily Berl for The New York Times                    今年2月，安德森和儿子布兰登·李（左）、迪伦·李（右）在洛杉矶的圣罗...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160317/c17mcafee/" target="nyt-mirror">AlphaGo是怎么学会下围棋的</a>
 </h2>
 <p>谷歌人工智能打败围棋国手李世石的案例代表着人工智能的新阶段：电脑不再依赖人类输入的程序策略运行，而是具备了自我学习的能力。                    Angie Wang                                        由Google的子公司DeepMind创建的人工智能系统AlphaGo，刚刚在一场围棋比赛中以四比一的成绩战胜了人类冠军李世石(Lee Se-dol)。此事有何重大意义？毕竟在1997年IBM深蓝(Deep Blue)击败加里·卡斯帕罗夫(Garry Kasparov)后，电脑已经在国际象棋上超越了人类。为什么要对AlphaGo的胜利大...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160317/tc17tb-tully/" target="nyt-mirror">揭开“海底吸血鬼”之谜（英文）</a>
-</h2>
-<p>这个叫做“Tully monster”的生物的种类问题一直困扰古生物学家。而最新的研究发现，这是一种在海底的吸血脊椎动物。（中文网欢迎读者试译本文。）                Sean McMahon                Tully Monster的原型重现。                                    Nicole Karpus                    一块有3亿年历史的Tully Monster化石。                    摘要：曾经，这个出现在3亿年前，被称作“Tully monster”的怪物，因为其奇怪的长相和众...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
