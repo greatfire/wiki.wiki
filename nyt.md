@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160320/c20chinagambia/" target="nyt-mirror">中国与冈比亚恢复外交关系，向台湾施压</a>
+</h2>
+<p>冈比亚近20年来一直与台湾保持外交关系，但由于台湾拒绝增加对其援助，2013年双方断交。分析称蔡英文当选下一任总统后，大陆将重新展开与台湾争夺外交盟友的竞赛。                Li Tao/Xinhua, via Associated Press                本周，冈比亚外长内纳·麦克道尔·盖伊与中国副主席李源潮在北京会面。                香港——中国周四宣布与非洲国家冈比亚恢复外交关系。在这之前的近二十年里，冈比亚一直与台湾保持着外交关系。目前，加深了两岸联系的台湾现任总统即将卸任，台湾即将迎来一位对两岸关系更加谨慎的总统。中国此举表明，大陆和...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160320/c20china/" target="nyt-mirror">媒体人贾葭失踪，疑涉“要求习近平辞职”公开信</a>
 </h2>
 <p>撰稿人贾葭周二在从北京前往香港时失踪。律师和家人怀疑他已遭羁押，因为当局怀疑他涉嫌参与起草了一封要求习近平辞职的公开信。贾葭曾澄清与此事无关。                Greg Baker/Agence France-Presse — Getty Images                在习近平的领导下，中国政府对异见人士的态度愈发强硬，目前已关押数十名活动人士、律师和记者。                                    Shen Liang                    律师称，贾葭在准备搭乘飞机去香港时被羁押。贾葭是一名曾撰文批评政府的新闻工作者。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17academy/" target="nyt-mirror">奥斯卡为歧视亚裔言论道歉，被指没诚意</a>
 </h2>
 <p>包括李安在内的二十多位亚裔会员要求美国电影艺术与科学学院为奥斯卡颁奖礼上的诋毁言论道歉，然而学院笨拙的官方回应再次被大众指责为语气傲慢而乏味。                Chris Pizzello/Invision, via Associated Press                奥斯卡颁奖礼主持人克里斯·洛克开玩笑称，三名亚裔儿童是普华永道的会计师。美国电影艺术与科学学院约二十多名亚洲成员表示，他们觉得这个玩笑是一种诋毁。                洛杉矶——对于外界指其缺乏种族敏感的抗议，好莱坞的这个学院再度做出笨拙的回应。周二，美国电影艺术与科学学院(Academy o...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160317/c17happiness/" target="nyt-mirror">全球幸福感丹麦排第一，中国名列83</a>
-</h2>
-<p>第四份《世界幸福度报告》显示，在150个国家中，丹麦再次成为世界上最幸福的国家，布隆迪排名垫底，中国排第83位。健康寿命、政府腐败和社会公平等是主要因素。                Nils Meilvang/European Pressphoto Agency                自2012年以来，丹麦在《世界幸福度报告》中四次登顶。                                    Tyler Hicks/The New York Times                    布隆迪首都布琼布拉的一个市场。在《世界幸福度报告》中，这个贫穷的非洲国家垫底...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
