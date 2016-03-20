@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_africa_voting" target="bbc-mirror">非洲六国同时投票 举行大选或全民公决</a>
+</h2>
+<p>刚果（布）内政部长姆布卢命令通讯电话公司在选举期间切断电话、短信和互联网等所有通讯联系，以防“非法发表总统选举结果”。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_cuba_us_obama_visit" target="bbc-mirror">美国总统奥巴马抵达哈瓦那开始访问古巴</a>
 </h2>
 <p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160319_uk_wentworthclub" target="bbc-mirror">引发众怒 中企搁置英国高球俱乐部涨价</a>
 </h2>
 <p>由于引发众怒，拥有英国著名的温特沃思高尔夫球俱乐部的中国华彬集团搁置了大幅提高该俱乐部会费、减少会员人数的计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160319_uk_big_issue_vendor_wedding" target="bbc-mirror">英国街头乞讨者患难之情终成眷属</a>
-</h2>
-<p>英国一名街头露宿者向一名女子乞讨，没想到该女子当时也山穷水尽，他反而向她施舍，多年后两人终成眷属。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
