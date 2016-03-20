@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_spain_coach_crash" target="bbc-mirror">外国学生西班牙遭遇车祸 至少13人死亡</a>
+</h2>
+<p>西班牙官员说，车上乘客是在加泰罗尼亚和巴塞罗那学习的外国学生，他们在巴伦西亚参加一个焰火节后返回巴塞罗那。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_attack" target="bbc-mirror">土耳其指伊斯坦布尔爆炸为IS成员所为</a>
 </h2>
 <p>土耳其内政部长表示，周六发生在伊斯坦布尔一个购物区的自杀炸弹攻击是伊斯兰国组织（IS）发动的。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_istanbul_bombing_tourists_toll" target="bbc-mirror">土耳其游客购物区域爆炸已致至少四人死亡</a>
 </h2>
 <p>当地媒体说，这是一起自杀式爆炸事件，还有可能多达20人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160319_china_virgin_airlines_investigation_branson_response" target="bbc-mirror">维珍航空布兰森回应中国乘客“被歧视”事件</a>
-</h2>
-<p>维珍航空创办人理查德·布兰森（Richard Branson）在社交媒体及网站回应中国乘客“被歧视”事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
