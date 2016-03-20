@@ -32,7 +32,7 @@
 </h2>
 <p>运营商系廉价航空迪拜航空，55名乘客及七名机组成员遇难。初步调查称，机组人员失误、技术故障、不利天气条件等都可能造成坠机。航空安全专家称风切变可能是原因之一。                Agence France-Presse — Getty Images                周六，迪拜航空公司的一架客机在顿河畔罗斯托夫坠毁，机上62人全部遇难。图为应急人员和法证调查人员在检查飞机残骸。                                    Associated Press                    俄罗斯南部的顿河畔罗斯托夫市，遇难者亲属在机场。  ...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160320/c20chinaslogan/" target="nyt-mirror">文革遗迹：新疆戈壁上的巨型毛时代标语</a>
 </h2>
