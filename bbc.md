@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央政治局常委、国务院副总理张高丽表示，一季度中国经济将实现开门红，可能明年就海阔天空。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160320_us_cuba_starwood" target="bbc-mirror">中国安邦保险洽购之际　美国喜达屋签约运营古巴酒店</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国湖南警方表示，京港澳高速公路岳阳泊罗段发生的卡车爆炸已造成五死20伤，卡车怀疑载有易燃易爆物品。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_nepal_prince_harry" target="bbc-mirror">英国哈里王子访问尼泊尔向地震灾民致敬</a>
 </h2>
