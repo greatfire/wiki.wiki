@@ -33,7 +33,7 @@
 </h2>
 <p>中国湖南警方表示，京港澳高速公路岳阳泊罗段发生的卡车爆炸已造成五死20伤，卡车怀疑载有易燃易爆物品。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160319_nepal_prince_harry" target="bbc-mirror">英国哈里王子访问尼泊尔向地震灾民致敬</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>由于引发众怒，拥有英国著名的温特沃思高尔夫球俱乐部的中国华彬集团搁置了大幅提高该俱乐部会费、减少会员人数的计划。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160319_uk_big_issue_vendor_wedding" target="bbc-mirror">英国街头乞讨者患难之情终成眷属</a>
 </h2>
