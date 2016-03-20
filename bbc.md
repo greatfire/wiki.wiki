@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_bombing_football" target="bbc-mirror">安全风险迫使土耳其仓促取消重要足球赛</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>印尼将在星期一（3月21日）召见中国驻雅加达大使，要求中方对中国海警妨碍印尼扣留在纳土纳海非法捕鱼的中国渔船一事作出说明。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_spain_coach_crash" target="bbc-mirror">外国学生西班牙遭遇车祸 至少13人死亡</a>
 </h2>
