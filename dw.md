@@ -87,7 +87,7 @@ BITKOM协会主席迪尔克斯的看法也相似："尽管数字化会取代许�
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IEC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：历史学家称汉莎曾用强制劳工赚钱</a>
 </h2>
@@ -170,7 +170,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGKL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩边境紧张 边民生活依旧</a>
 </h2>
@@ -220,7 +220,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGMc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：贾葭失踪，睁眼之罪</a>
 </h2>
