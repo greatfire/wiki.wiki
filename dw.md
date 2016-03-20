@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGev?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：绝望中希望之光</a>
 </h2>
@@ -87,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西藏流亡政府选举新领导人</a>
 </h2>
