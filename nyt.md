@@ -80,7 +80,7 @@
 </h2>
 <p>不久前，现年48岁的性感女星帕梅拉·安德森为《花花公子》最后一期全裸封面当模特。但长久以来，她一直逐步走向人生“第二章”：剪短银发，藏起乳沟，成为了艺术缪斯。                Emily Berl for The New York Times                帕梅拉·安德森在摄影师卢克·吉尔福德位于好莱坞山的家中摆姿势拍照。                                    Emily Berl for The New York Times                    今年2月，安德森和儿子布兰登·李（左）、迪伦·李（右）在洛杉矶的圣罗...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160317/t17academy/" target="nyt-mirror">李安等人抗议，换来奥斯卡拙劣的道歉</a>
 </h2>
