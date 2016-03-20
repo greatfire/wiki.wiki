@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGML?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">商界领袖掷重金听中国领导人讲话</a>
 </h2>
@@ -178,7 +178,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGLN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民协议：交易成了，疑虑还在</a>
 </h2>
@@ -702,7 +702,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em><br><br><br></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFus?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府取消禁令穆沙拉夫出国就医</a>
 </h2>
@@ -725,7 +725,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em><br><br><br></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IFvL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中冈复交  两岸外交战风云再起?</a>
 </h2>
@@ -772,7 +772,7 @@ rechts
 但张国城同时承认，如果陆客不来，自然会影响台湾的观光产业，但是主要的旅行业者和航空业者，从他们的股价来看，获利也不是一直很高；而且一般民众并没有因为陆客来台得到实质的利益。所以陆客不来，短期内虽然对台湾有所冲击，但长期来看，对台湾影响不大。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
