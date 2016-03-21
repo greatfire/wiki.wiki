@@ -38,7 +38,7 @@
 </h2>
 <p>奥巴马今日抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                奥巴马抵达哈瓦那国际机场。                                    The New York Times                                        哈瓦那——奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21chinaren/" target="nyt-mirror">中共因任志强事件遭遇党内外激烈反弹</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>香港青年事务委员会主席刘鸣炜在访谈中分析了香港年轻一代频频走上街头，发起政治抗议的社会与心理原因。他认为，真正引发政治地震的是选票而不是骚乱。                Kin Cheung/Associated Press                2月9日，抗议者与警方在香港旺角爆发冲突，最终演变成半个世纪以来香港最严重的街头暴力活动。抗议者称当局驱逐出售鱼丸等当地小吃的商贩。                                    Alan Wong/The New York Times                    香港政府青年事务委员会主席刘鸣炜。   ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160318/c18hongkong/" target="nyt-mirror">彻底决裂，香港学生喊出独立口号</a>
 </h2>
