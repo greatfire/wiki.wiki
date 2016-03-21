@@ -27,7 +27,7 @@
 </h2>
 <p>世界职业网球头号选手德约科维奇公开质疑男女奖金均等制度，他认为男士吸引更多观众，酬劳应当更高。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_africa_voting" target="bbc-mirror">非洲六国同时投票 举行大选或全民公决</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>印尼将在星期一（3月21日）召见中国驻雅加达大使，要求中方对中国海警妨碍印尼扣留在纳土纳海非法捕鱼的中国渔船一事作出说明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_spain_coach_crash" target="bbc-mirror">外国学生西班牙遭遇车祸 至少13人死亡</a>
 </h2>
