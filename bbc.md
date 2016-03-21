@@ -51,7 +51,7 @@
 </h2>
 <p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_bombing_football" target="bbc-mirror">安全风险迫使土耳其仓促取消重要足球赛</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>科索沃总理穆斯塔法说，除了他的兄弟之外，他还有其他亲戚加入前往德国的难民潮，和国家的其他穷公民同命运。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_china_indonesia_fishing" target="bbc-mirror">印尼将就“渔船越境”事件召见中国大使</a>
 </h2>
