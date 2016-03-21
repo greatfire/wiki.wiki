@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_press_conferemce" target="bbc-mirror">奥巴马：美古虽有分歧 双方仍向前迈进</a>
+</h2>
+<p>美国总统奥巴马和古巴总统劳尔·卡斯特罗都表示，两国关系现在具有向前发展的动力，但双方仍然存在许多分歧。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_nepal_trade" target="bbc-mirror">尼泊尔总理首次访华 中方采纳中尼铁路提案</a>
+</h2>
+<p>尼泊尔与中国签署10项协议，其中包括在两国间建设铁路的计划，这样可以使尼泊尔与第三国开展进出口业务完全摆脱对印度港口的依赖。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_japan_us_nuclear" target="bbc-mirror">英船抵日运331公斤钚至美 可造50枚核弹</a>
 </h2>
 <p>这批钚共有331公斤，冷战时期由美英法提供给日本，用于高速反应堆实验。这是日方首次依据协议实施归还。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>在跨国酒店管理公司万豪国际提升并购喜达屋的报价后，喜达屋表示已同意接受万豪的方案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_cuba_us_obama_visit" target="bbc-mirror">美国总统奥巴马抵达哈瓦那开始访问古巴</a>
 </h2>
 <p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_bombing_football" target="bbc-mirror">安全风险迫使土耳其仓促取消重要足球赛</a>
-</h2>
-<p>土耳其当局在“对可信情报作出评估”之后临时决定，伊斯坦布尔两家顶尖俱乐部的一场足球比赛将推迟举行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_kosowo_pm_brother" target="bbc-mirror">科索沃总理证实其兄弟随难民潮前往德国</a>
-</h2>
-<p>科索沃总理穆斯塔法说，除了他的兄弟之外，他还有其他亲戚加入前往德国的难民潮，和国家的其他穷公民同命运。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
