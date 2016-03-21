@@ -39,7 +39,7 @@
 </h2>
 <p>世界职业网球头号选手德约科维奇公开质疑男女奖金均等制度，他认为男士吸引更多观众，酬劳应当更高。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_africa_voting" target="bbc-mirror">非洲六国同时投票 举行大选或全民公决</a>
 </h2>

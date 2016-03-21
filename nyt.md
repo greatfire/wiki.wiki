@@ -134,7 +134,7 @@
 </h2>
 <p>作为野生动物制品的消费大国，中国近来高调承诺打击走私和盗猎。非洲野生动物基金会CEO伯金在访谈中讨论了中国可以为非洲的野生动物保护做些什么。                Carl De Souza/Agence France-Presse — Getty Images                肯尼亚去年销毁一批查获的违禁象牙，一名安全人员在现场守卫。                                    Courtesy of Patrick Bergin                    非洲野生动物基金会首席执行官帕特里克·伯金。                ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160316/c16honglau/" target="nyt-mirror">访谈：影响香港政治变革要靠选票而不是骚乱</a>
 </h2>
