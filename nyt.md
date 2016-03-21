@@ -104,7 +104,7 @@
 </h2>
 <p>撰稿人贾葭周二在从北京前往香港时失踪。律师和家人怀疑他已遭羁押，因为当局怀疑他涉嫌参与起草了一封要求习近平辞职的公开信。贾葭曾澄清与此事无关。                Greg Baker/Agence France-Presse — Getty Images                在习近平的领导下，中国政府对异见人士的态度愈发强硬，目前已关押数十名活动人士、律师和记者。                                    Shen Liang                    律师称，贾葭在准备搭乘飞机去香港时被羁押。贾葭是一名曾撰文批评政府的新闻工作者。...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160320/c20chappatte/" target="nyt-mirror">共和党不买加兰德的账（漫画）</a>
 </h2>
