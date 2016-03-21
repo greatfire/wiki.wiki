@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IGm6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马开始对古巴历史性访问</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）在如注的大雨中，奥巴马当地时间3月20日以一丝笑意开始了在古巴的国事访问。观察家称，这一微笑使冷战时代成为往事。奥巴马对美国外交官们说，“这是一个直接与古巴人民接触的历史性机会”。奥巴马总统同时也用古巴官方语言—西班牙语通过微博向古巴问候“Que bolá Cuba?（你好，古巴！）”。不过，互联网并未遍布全境，所以，能收到奥巴马微博问候的古巴民众人数恐怕不多。</p>
+<p>
+克里国务卿陪同奥巴马访问。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130726/19130551" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130551_404,00.jpg" alt="Kuba Havana Staatsbesuch US Präsident Obama"></a>
+
+</div> 
+<p>
+这是88年来首次有一位美国总统来访。奥巴马总统希望利用此次访问的机会与古巴领导人劳尔·卡斯特罗磋商推动这两个长期敌对国家相互接近的进程。不过，同2015年法国总统奥朗德来访时不同，劳尔总统昨天并未亲自前往机场迎接，而是让外长作代表。当然，奥朗德去年也未放弃会晤古巴反对派人士的打算。</p>
+<p>
+劳尔·卡斯特罗预定今天同奥巴马长谈，并以国宴招待。根据访问日程，奥巴马总统首先观光了哈瓦那老城。</p>
+<p>
+奥巴马此次古巴之行将于本周二结束。上一次访古的美国总统是科立芝（Calvin Coolidge），时在1928年。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130726/19130532" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130532_404,00.jpg" alt="Kuba Havana Staatsbesuch US Präsident Obama"></a>
+
+</div>
+<p>2014年，奥巴马和劳尔·卡斯特罗达成协议，结束双边冰冻关系。美国放宽对古贸易禁运。哈瓦那要求全面解除禁运，并归还从1903年起处于美国控制之下的关塔那摩基地。华盛顿方面则要求古巴实现逐步开放、实施政治改革。两国间新近恢复了直接通邮。</p>
+<p>
+<strong>多名异议人士被逮捕</strong></p>
+<p>
+奥巴马总统也计划在此次访问中谈及古巴国内依然存在的恶劣人权状况。在他抵达前不久，多名异议人士在哈瓦那被捕。去年9月，天主教罗马教宗来访时，也发生过反对派人士被拘捕事件。根据惯例，这是当局采取的恫吓措施，当事人通常在数小时后重获自由。不过，这一次，异议人士有可能要被拘押至奥巴马总统访问结束。</p>
+<p>
+<strong>不会晤菲德尔</strong><strong>·</strong><strong>卡斯特罗</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130726/19130499" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130499_404,00.jpg" alt="Kuba Havana Staatsbesuch US Präsident Obama" title="奥巴马夫妇走下飞机舷梯（2016.3.20）"></a>
+<p>奥巴马夫妇走下飞机舷梯（2016.3.20）</p>
+</div>
+<p>奥巴马总统此行中将不会会晤古巴革命领袖、前国家领导人菲德尔·卡斯特罗。在其当政的数十年中，菲德尔·卡斯特罗走与美国对抗路线，视前苏联为最重要盟友。1962年，前苏联在古巴部署核导弹几乎导致发生核大战。在奥巴马来访当天，古巴官方媒体刊登了现年89岁的菲德尔·卡斯特罗与新近来访的委内瑞拉总统马杜罗会晤的照片，传达了一个清晰的信息。马杜罗与其前任查韦斯一样，坚定反美。古巴和委内瑞拉自称是“社会主义兄弟”，关系密切。</p>
+<p>
+菲德尔对胞弟劳尔与美国缓和关系持狐疑态度。</p>
+
+</div>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IGkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总统高克访问北京中央党校</a>
 </h2>
 <p>
@@ -860,48 +916,6 @@ rechts
 3月10日，朝鲜已经发射了两枚短程导弹。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IGCl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迪拜航空客机在俄坠毁 无人生还</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）俄罗斯当地媒体周六（3月19日）援引该国紧急情况部称，迪拜航空(FlyDubai)的一架波音737在俄罗斯西南部的顿河畔罗斯托夫市(Rostov-on-Don)坠毁。该市距离莫斯科约950公里。</p>
-<p>
-俄罗斯官方通讯社塔斯社（TASS）援引紧急情况部的发言人报道称："一架波音737在降落时坠毁，机上62人全部罹难。"</p>
-<p>
-这架航班号为FZ981的客机从迪拜国际机场起飞。当地媒体称，机上载有55名乘客和7名机组人员。乘客中有四名儿童。</p>
-<p>
-俄罗斯紧急情况部介绍，飞机于周六零点50分（世界标准时间）坠毁，紧急救援人员用了一个多小时才控制住失事现场的火焰。</p>
-<p>
-<strong>能见度受影响</strong></p>
-<p>
-根据航班网站"AirLive"的信息，航班在尝试第二次降落后坠毁。一名消息人士向俄罗斯新闻社（RIA Novosti）称，飞机因为能见度低而偏离跑道近100米，大雨影响了降落时的能见度。</p>
-<p>
-顿河畔罗斯托夫市市长告诉俄罗斯电视台，大多数乘客是来自南部的俄罗斯人。俄罗斯官员称，初步信息显示，机上有三名外国乘客。</p>
-<p>
-中国新华社报道称，经中国驻俄罗斯大使馆19日向俄政府部门核实，初步确认当天在俄境内失事客机乘客中没有中国公民。</p>
-<p>
-目前顿河畔罗斯托夫机场已关闭。</p>
-<p>
-<strong>“服役5年”</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19128535/19128435" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19128435_404,00.jpg" alt="Symbolbild Passagiermaschine in Russland abgestürzt" title="迪拜航空成立于2008年"></a>
-<p>迪拜航空成立于2008年</p>
-</div>
-<p>迪拜航空在其脸书官方页面上发文表示："迪拜航空遗憾地证实FZ981在降落时坠毁，机上人员全部罹难作为这场悲惨事故的结果已被证实……我们将竭尽所能地帮助受到影响的人……此时此刻，我们心系飞机上的乘客和机组人员，我们为他们祈祷。"</p>
-<p>
-迪拜航空成立于2008年，被普遍视作阿联酋航空旗下的廉价航空公司，但其实它并不直接为阿联酋航空所有。迪拜航空公司每周起降超过1400架次航班，飞往欧洲、中东和亚洲。</p>
-<p>
-另一个提供实时航班飞行状况的线上服务Flightradar24 称，坠毁的飞机才服役了五年。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
