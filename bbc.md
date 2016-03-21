@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_shenzhen_airport_red_alert" target="bbc-mirror">中国颁布红色预警处理深圳机场航班延迟</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>习近平与毛泽东不同，习是政治实用主义。所谓实用，就是建立个人威权，成为党中央绝对核心，沿用毛泽东的方式，让百姓成为毛时代那样的顺民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_cuba_6_sticking_points" target="bbc-mirror">分析：美国与古巴关系的六大难点</a>
 </h2>
