@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_xi_xiaoxing_latest" target="bbc-mirror">美国不再以新指控起诉华裔教授郗小星</a>
+</h2>
+<p>美国天普大学华裔教授郗小星的律师周三（21日）表示，美国联邦检控人员将不再对郗小星提出新的指控和搜集新的证据。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_cuba_6_sticking_points" target="bbc-mirror">分析：美国与古巴关系的六大难点</a>
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_vaccine_ring" target="bbc-mirror">山东问题疫苗案 波及中国24省市</a>
 </h2>
 <p>犯罪嫌疑人离职后因非法经营人用二类疫苗，曾于2009年被判处三年有期徒刑，缓期五年执行，然而却能在缓刑期间，继续大规模从事疫苗药品非法经营活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_colunmist_detained" target="bbc-mirror">中国媒体专栏作者贾葭&quot;涉案“被公安带走</a>
-</h2>
-<p>贾葭律师向BBC表示，因涉及一起案件，北京市公安局3月15日从机场航站楼将贾葭（实名贾佳）带走，此前他曾就一封呼吁国家主席习近平辞职的匿名信件被刊载上网而发出过提醒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
