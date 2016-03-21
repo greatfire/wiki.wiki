@@ -44,7 +44,7 @@
 </h2>
 <p>任志强在微博被删事件后意外获得中共内外众多支持，中央党校教授发文反对对其进行“政治审判”。任志强与王岐山的关系也引发了中共高层分化或暗斗的猜测。                Color China Photo, via Associated Press                在嘲笑习近平领导下的中国政治向独裁主义转向后，任志强被称为一名信仰资本主义的叛徒。但记者、学者和党内人士为其辩护。                                    Lintao Zhang/Getty Images                    3月，中国国家主席习近平（中）与中共反...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160321/t21cubaphoto/" target="nyt-mirror">时间胶囊里的古巴等待破茧而出的时刻</a>
 </h2>
