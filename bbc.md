@@ -33,7 +33,7 @@
 </h2>
 <p>这批钚共有331公斤，冷战时期由美英法提供给日本，用于高速反应堆实验。这是日方首次依据协议实施归还。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_obama" target="bbc-mirror">美国总统奥巴马同古巴总统卡斯特罗会谈</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>习近平与毛泽东不同，习是政治实用主义。所谓实用，就是建立个人威权，成为党中央绝对核心，沿用毛泽东的方式，让百姓成为毛时代那样的顺民。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_cuba_6_sticking_points" target="bbc-mirror">分析：美国与古巴关系的六大难点</a>
 </h2>
