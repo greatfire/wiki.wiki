@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160321_china_scotland_investment" target="bbc-mirror">中企投资100亿英镑在苏格兰建基础设施</a>
+</h2>
+<p>苏格兰首席部长斯特金与中国中铁三局集团有限公司和中富（英国）集团签订谅解备忘录，宣布中企将总共投资100亿英镑开发综合型基础设施项目建设。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_press_conferemce" target="bbc-mirror">奥巴马：美古虽有分歧 双方仍向前迈进</a>
 </h2>
 <p>美国总统奥巴马和古巴总统劳尔·卡斯特罗都表示，两国关系现在具有向前发展的动力，但双方仍然存在许多分歧。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_africa_voting" target="bbc-mirror">非洲六国同时投票 举行大选或全民公决</a>
 </h2>
 <p>刚果（布）内政部长姆布卢命令通讯电话公司在选举期间切断电话、短信和互联网等所有通讯联系，以防“非法发表总统选举结果”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_cuba_us_obama_visit" target="bbc-mirror">美国总统奥巴马抵达哈瓦那开始访问古巴</a>
-</h2>
-<p>美国总统奥巴马星期日（3月20日）抵达古巴首都哈瓦那，成为88年来首位访问这个共产党国家的美国在任总统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
