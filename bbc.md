@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_shenzhen_airport_red_alert" target="bbc-mirror">中国颁布红色预警处理深圳机场航班延迟</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>本月早些时候，中兴因涉嫌违反美国对伊朗的出口管制政策，遭到美方限制出口零部件的制裁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_indonesia_fishing_protest" target="bbc-mirror">印尼就越界捕捞召中国外交官提出抗议</a>
 </h2>
