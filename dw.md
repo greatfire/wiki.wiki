@@ -181,7 +181,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中冈复交：蔡英文“上马前的下马威”？</a>
 </h2>
@@ -427,7 +427,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGpC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼召中国大使 抗议中国海警船侵犯领海</a>
 </h2>
