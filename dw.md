@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IHEl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年近200万外国人进入德国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）如同人们所预期的那样，德国移民结构发生了变化。与过去几年不同，2015年来到德国的外来移民中，来自欧洲以外地区的避难申请者占据了主导地位。据位于威斯巴登的联邦统局表示，已经登记在案的难民被纳入了移民数据的统计。</p>
+<p>
+但是该机构猜测，难民的人数可能还是被低估了。因为在短时间内完成所有避难申请者的登记工作对于相关行政机构来说是不可能完成的任务，此外还有一些登记错误或者是重复登记的问题也不容忽视。</p>
+<p>
+<b>净增人数也创纪录</b></p>
+<p>
+在近200万人进入德国的同时，2015年还有大约86万外国人又离开了德国。两个数字相减之后，得出的所谓净移民人数为114万--这是联邦德国进行这一统计以来的最高水平。与2014年相比，新进移民人数增幅接近49%，而离开德国的人数仅增加12%。2014年进入德国的外国移民人数为134万，离开德国的人数为76.6万，净移民人数为57.7万。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19132503/19072538" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19072538_401,00.jpg" alt="Deutschland Flüchtlinge Tempelhof Berlin" title="难民大批涌入，要想短时间完成全部登记工作对德国行政机构来说难于登天"></a>
+<p>难民大批涌入，要想短时间完成全部登记工作对德国行政机构来说难于登天</p>
+</div> <p>
+根据联邦统计局的数据，直到2014年，进入德国的外国移民还是以欧盟内国家公民为主，而在这些移民中短暂居留者占很高比例。</p>
+<p>
+截止2015年底，在德国外国人信息数据库中登记在案的外国移民总人数为911万，2014年为815万。</p>
+<p>
+<b>荷兰：新增移民超过婴儿出生人数</b></p>
+<p>
+另据美联社报道，荷兰中央统计局日前表示，该国人口即将达到1700万。而这第1700万名居民"可能是一名新生儿，一名来自叙利亚的难民，也有可能是一名来自波兰的工人，或者是来自中国的留学生，亦或是从国外归来的荷兰人"。不过，该机构指出，突破1700万大关的这个人更有可能是外来移民，而不是新生儿。因为目前进入荷兰的外来移民人数超过该国婴儿出生人数。</p>
+<p>
+不过，在国土狭小、人口密集的荷兰，究竟这第1700万名居民是谁，估计没有人或者机构能够真正查清。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IH9w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：批评的艺术</a>
 </h2>
 <p>
@@ -477,7 +513,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGuX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平会见德国总统高克</a>
 </h2>
@@ -594,7 +630,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGo6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学民思潮停止运作 新政团尚存政治能量？</a>
 </h2>
@@ -894,78 +930,6 @@ rechts
 维权人士呼吁高克在中国明确地提出对被迫害的异议人士和律师的关切。中国知名维权律师莫少平对德新社说："国际社会不能沉默。沉默就是纵容。"律师尚宝军也称，希望高克能提到相关迫害，他说"这对那些坐牢的人很重要。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IDTM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国企业能否赶上数字化潮流？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 作为老牌的国际性IT展会，汉诺威电子展(CeBIT)的会场里终于有WiFi了！免费，而且速度还挺快。不过，真要使用这一今年才有的新"福利"，用户必须输入门票上的14位注册码，并且每4个小时还必须要重新登录一次。要享用"免费午餐"还真不容易。</p>
-<p>
-相比之下，在德国的广阔农村地区，网速则慢得惊人。然而，在农村地区也坐落有许多企业，不少企业生产的机械，销往全球市场。德国工程师协会主席恩格豪尔(Udo Ungeheuer)说，这些企业当然也想推行数字化，但却往往受制于可怜的网速："这样下去可不行！高速的宽带网络应当在所有地区都铺开。我们现在必须加快速度，赶上竞争者的步伐。"</p>
-<p>
-在今年的汉诺威电子展上，恩格豪尔向大家展示了该协会向1000名专业人士征询的问卷结果。其中近一半受访者认为，就IT方面而言，德国的竞争力只是处于中游水平；与4年前相比，持这一观点的人数显著上升。认为德国企业在新型的、基于互联网及在线平台的商业模式方面具备优势的，则只有区区15%的受访者。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19118032/19115717" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19115717_404,00.jpg" alt="Deutschland Hannover CeBIT aufblasbarer Stand Amazon" title="上半场的赢家是亚马逊等美国企业"></a>
-<p>上半场的赢家是亚马逊等美国企业</p>
-</div> <p>
-<b>已经错过上半场</b></p>
-<p>
-德国企业界完全错过了面向个人用户的大型互联网平台之发展浪潮。在这个领域，真正有话语权的是亚马逊、阿里巴巴、Airbnb、Uber等外国企业。德国信息产业、电信和新媒体协会(BITKOM)主席迪尔克斯(Thorsten Dirks)说："大型的互联网平台企业，没有一家是来自欧洲的。美国企业占了大多数，还有一些则来自中国。"他认为，德国企业错过了上半场的比赛之后，绝不能再错过下半场，"上半场的比赛，主要是面向普通消费者，而下半场比赛，则是企业客户的数字化，也就是德国优势工业的数字化。如果我们在下半场比赛中再落后，其后果将是无法承受的。我们必须快马加鞭，赢得下半场。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%91%E8%AE%A1%E7%AE%97%E4%B8%8E%E4%BC%A0%E7%9C%9F%E6%9C%BA-cebit%E4%BB%8A%E5%B9%B430%E5%B2%81%E4%BA%86/a-19115643" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">云计算与传真机 Cebit今年30岁了!</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一年一度又到了Cebit亮相的时候。虽然世界最大电脑博览会的头衔已不复存在，但汉诺威今年的这个独具特色的展会将是一场展现经济领域数字化的集中体现。 (14.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%AD%E5%85%B1%E5%90%8C%E7%9E%84%E5%87%86%E5%B7%A5%E4%B8%9A40/a-19003190" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德中共同瞄准“工业4.0”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在当前德中两国经济合作里，“工业4.0”是一大热词。由于德国工业制造水平在中国享有良好声誉，所以中国企业对德国在工业4.0方面的成就与经验也抱着很大的期望。两国政府也已经认识到这一点，准备加强合作力度。 (31.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%A5%E4%B8%9A40%E5%B0%86%E6%88%90%E4%B8%BA%E5%B0%B1%E4%B8%9A%E6%9D%80%E6%89%8B/a-18991118" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">工业4.0将成为就业杀手？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>就业市场正面临一场巨大的变革。机器、设备相互交流、联网，成为智能工厂。人们会因此失业吗？达沃斯经济论坛丝毫不感到乐观。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-BITKOM协会也在展会上介绍了其最新的调研结果。2/3的受访企业表示，他们已经在数字化进程中落后、或是完全错过了这一波浪潮。认为数字化浪潮改变了其商业模式的，也有2/3受访者。90%的受访企业表示，他们将数字化浪潮更视为机遇，而非风险。</p>
-<p>
-BITKOM协会主席迪尔克斯以空客公司为例：这一飞机制造业巨头从前在仓储领域面临着巨大的问题："空客公司必须在全球的每一座机场都备有相应的零件，从而能够随时替换空客飞机上的损坏部件。"现在，在空中飞行的飞机如果发生了任何故障，都能够立即将相关信息传到地面；维修基地立刻就用3D打印机制造一个新的零件。这一工作流程提升了效率、增强了灵活性、也降低了成本。</p>
-<p>
-<b>数字化进程导致工作岗位流失？</b></p>
-<p>
-今年初，世界经济论坛发布了一项研究成果，指出在今后5年间，工业大国将流失约500个工作岗位。但在德国工程师协会主席恩格豪尔看来，情况并没有那么糟糕："在未来的挑战中，还会产生新的工作岗位。不会发生大规模
-<a href="http://dw.com/zh/%E5%B7%A5%E4%B8%9A40%E5%B0%86%E6%88%90%E4%B8%BA%E5%B0%B1%E4%B8%9A%E6%9D%80%E6%89%8B/a-18991118">工作岗位流失</a>之情况。"该协会的调研也支撑这一观点：4/5的受访者认为数字化不会导致大规模失业。</p>
-<p>
-BITKOM协会主席迪尔克斯的看法也相似："尽管数字化会取代许多工作，但是最终，我相信我们会有更多的工作岗位。"</p>
-<p>
-而许多德国企业现在则面临另一个问题：IT专业人士供不应求。迪尔克斯认为，只有依靠移民、以及消除欧洲内部壁垒，才能解决这一问题。他说："我们需要移民融入，我们需要开放的边界，我们需要一个一体化的欧洲。"迪尔克斯强调，只有依托于一个开放的欧洲，德国企业才有机会与美国、中国的企业相竞争，这最终也事关工作岗位。他还批评了右翼民粹政党"德国选项党"的关闭国门之要求；他认为，该党的主张十分危险，"我们最不需要的，就是排外思想。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
