@@ -39,7 +39,7 @@
 </h2>
 <p>习近平与毛泽东不同，习是政治实用主义。所谓实用，就是建立个人威权，成为党中央绝对核心，沿用毛泽东的方式，让百姓成为毛时代那样的顺民。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_cuba_6_sticking_points" target="bbc-mirror">分析：美国与古巴关系的六大难点</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>本月早些时候，中兴因涉嫌违反美国对伊朗的出口管制政策，遭到美方限制出口零部件的制裁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_indonesia_fishing_protest" target="bbc-mirror">印尼就越界捕捞召中国外交官提出抗议</a>
 </h2>
