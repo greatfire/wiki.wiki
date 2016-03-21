@@ -51,7 +51,7 @@
 </h2>
 <p>美国天普大学华裔教授郗小星的律师周三（21日）表示，美国联邦检控人员将不再对郗小星提出新的指控和搜集新的证据。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160321_cr_xi_jinping_new_culture_revolution" target="bbc-mirror">点评中国：歌颂习近平　但发动不了“新文革”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>印度尼西亚周一召见了中国的外交代办提出强烈抗议，此前发生了中国渔船在属于印尼专属经济区的海域捕捞引发对峙的事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160321_fooc_russia_withdraw_syria" target="bbc-mirror">记者来鸿：普京突然撤军打的什么算盘？</a>
 </h2>
