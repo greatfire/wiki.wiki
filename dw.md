@@ -410,7 +410,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGML?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">商界领袖掷重金听中国领导人讲话</a>
 </h2>
