@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160321_cr_xi_jinping_new_culture_revolution" target="bbc-mirror">点评中国：歌颂习近平　但发动不了“新文革”</a>
+</h2>
+<p>习近平与毛泽东不同，习是政治实用主义。所谓实用，就是建立个人威权，成为党中央绝对核心，沿用毛泽东的方式，让百姓成为毛时代那样的顺民。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_cuba_6_sticking_points" target="bbc-mirror">分析：美国与古巴关系的六大难点</a>
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国近期出现的疫苗案波及24省市，周一（21号）山东公布问题疫苗种类，实有疫苗12种、免疫球蛋白2种、治疗性生物制品1种。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/03/160321_tennis_sexism" target="bbc-mirror">德约科维奇质疑职业网球奖金男女平等</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_attack" target="bbc-mirror">土耳其指伊斯坦布尔爆炸为IS成员所为</a>
 </h2>
 <p>土耳其内政部长表示，周六发生在伊斯坦布尔一个购物区的自杀炸弹攻击是伊斯兰国组织（IS）发动的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_vaccine_ring" target="bbc-mirror">山东问题疫苗案 波及中国24省市</a>
-</h2>
-<p>犯罪嫌疑人离职后因非法经营人用二类疫苗，曾于2009年被判处三年有期徒刑，缓期五年执行，然而却能在缓刑期间，继续大规模从事疫苗药品非法经营活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
