@@ -90,7 +90,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古巴开放有几何？</a>
 </h2>
@@ -261,7 +261,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGpC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼召中国大使 抗议中国海警船侵犯领海</a>
 </h2>
