@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_shenzhen_airport_red_alert" target="bbc-mirror">中国颁布红色预警处理深圳机场航班延迟</a>
+</h2>
+<p>星期一（21日），深圳机场一度曾颁布红色警报，以对付由于班机延迟或取消而情绪愤怒的乘客。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_xi_xiaoxing_latest" target="bbc-mirror">美国不再以新指控起诉华裔教授郗小星</a>
 </h2>
 <p>美国天普大学华裔教授郗小星的律师周三（21日）表示，美国联邦检控人员将不再对郗小星提出新的指控和搜集新的证据。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国近期出现的疫苗案波及24省市，周一（21号）山东公布问题疫苗种类，实有疫苗12种、免疫球蛋白2种、治疗性生物制品1种。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/03/160321_tennis_sexism" target="bbc-mirror">德约科维奇质疑职业网球奖金男女平等</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160320_vid_hongkong_scholarism_joshua_wong" target="bbc-mirror">视频：黄之锋谈学民思潮与香港学运</a>
 </h2>
 <p>香港“占中”抗议领导团体学民思潮宣布“停止运作”，召集人黄之锋向BBC中文网讲述“雨伞运动”后所遇到的困难。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_turkey_attack" target="bbc-mirror">土耳其指伊斯坦布尔爆炸为IS成员所为</a>
-</h2>
-<p>土耳其内政部长表示，周六发生在伊斯坦布尔一个购物区的自杀炸弹攻击是伊斯兰国组织（IS）发动的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
