@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
+</h2>
+<p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_shenzhen_airport_red_alert" target="bbc-mirror">中国颁布红色预警处理深圳机场航班延迟</a>
 </h2>
 <p>星期一（21日），深圳机场一度曾颁布红色警报，以对付由于班机延迟或取消而情绪愤怒的乘客。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_xi_xiaoxing_latest" target="bbc-mirror">美国不再以新指控起诉华裔教授郗小星</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>《卫报》报道引述国际问题专家分析认为，这一事件可能改变印尼的外交政策。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_temporarily_lift_zte_sanction" target="bbc-mirror">美国商业部拟暂缓制裁中兴通讯</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>韩国军方表示，朝鲜再次向朝鲜半岛东面海域发射数枚疑似短程导弹，并落入日本海。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_china_housing_overcapacity" target="bbc-mirror">特写：中国去库存化“主力军”农民的声音</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_obama_cuba" target="bbc-mirror">奥巴马将对古巴展开历史性访问</a>
 </h2>
 <p>奥巴马将于20日飞抵哈瓦那，对古巴展开为期两天的历史性访问。记者说，这标志着美古关系揭开崭新篇章。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160320_vid_hongkong_scholarism_joshua_wong" target="bbc-mirror">视频：黄之锋谈学民思潮与香港学运</a>
-</h2>
-<p>香港“占中”抗议领导团体学民思潮宣布“停止运作”，召集人黄之锋向BBC中文网讲述“雨伞运动”后所遇到的困难。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
