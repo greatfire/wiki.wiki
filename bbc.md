@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_shenzhen_airport_red_alert" target="bbc-mirror">中国颁布红色预警处理深圳机场航班延迟</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>世界职业网球头号选手德约科维奇公开质疑男女奖金均等制度，他认为男士吸引更多观众，酬劳应当更高。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_africa_voting" target="bbc-mirror">非洲六国同时投票 举行大选或全民公决</a>
 </h2>
