@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马和古巴总统劳尔·卡斯特罗都表示，两国关系现在具有向前发展的动力，但双方仍然存在许多分歧。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_nepal_trade" target="bbc-mirror">尼泊尔总理首次访华 中方采纳中尼铁路提案</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>星期一（21日），深圳机场一度曾颁布红色警报，以对付由于班机延迟或取消而情绪愤怒的乘客。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_xi_xiaoxing_latest" target="bbc-mirror">美国不再以新指控起诉华裔教授郗小星</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160321_press_review" target="bbc-mirror">英媒：南海捕鱼争端扩大印尼召见中国大使</a>
 </h2>
