@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160321_press_review" target="bbc-mirror">英媒：南海捕鱼争端扩大印尼召见中国大使</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国近期出现的疫苗案波及24省市，周一（21号）山东公布问题疫苗种类，实有疫苗12种、免疫球蛋白2种、治疗性生物制品1种。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/03/160321_tennis_sexism" target="bbc-mirror">德约科维奇质疑职业网球奖金男女平等</a>
 </h2>
