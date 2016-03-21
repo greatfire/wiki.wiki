@@ -33,7 +33,7 @@
 </h2>
 <p>本月早些时候，中兴因涉嫌违反美国对伊朗的出口管制政策，遭到美方限制出口零部件的制裁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_indonesia_fishing_protest" target="bbc-mirror">印尼就越界捕捞召中国外交官提出抗议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>世界职业网球头号选手德约科维奇公开质疑男女奖金均等制度，他认为男士吸引更多观众，酬劳应当更高。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_africa_voting" target="bbc-mirror">非洲六国同时投票 举行大选或全民公决</a>
 </h2>
