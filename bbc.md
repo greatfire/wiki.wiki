@@ -33,7 +33,7 @@
 </h2>
 <p>尼泊尔与中国签署10项协议，其中包括在两国间建设铁路的计划，这样可以使尼泊尔与第三国开展进出口业务完全摆脱对印度港口的依赖。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_japan_us_nuclear" target="bbc-mirror">英船抵日运331公斤钚至美 可造50枚核弹</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在跨国酒店管理公司万豪国际提升并购喜达屋的报价后，喜达屋表示已同意接受万豪的方案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160321_press_review" target="bbc-mirror">英媒：南海捕鱼争端扩大印尼召见中国大使</a>
 </h2>
