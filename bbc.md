@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_temporarily_lift_zte_sanction" target="bbc-mirror">美国商业部拟暂缓制裁中兴通讯</a>
+</h2>
+<p>本月早些时候，中兴因涉嫌违反美国对伊朗的出口管制政策，遭到美方限制出口零部件的制裁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_indonesia_fishing_protest" target="bbc-mirror">印尼就越界捕捞召中国外交官提出抗议</a>
 </h2>
 <p>印度尼西亚周一召见了中国的外交代办提出强烈抗议，此前发生了中国渔船在属于印尼专属经济区的海域捕捞引发对峙的事件。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>刚果（布）内政部长姆布卢命令通讯电话公司在选举期间切断电话、短信和互联网等所有通讯联系，以防“非法发表总统选举结果”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_cuba_us_obama_visit" target="bbc-mirror">美国总统奥巴马抵达哈瓦那开始访问古巴</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160320_china_economy" target="bbc-mirror">中国经济持续放缓 高层再派定心丸</a>
 </h2>
 <p>中共中央政治局常委、国务院副总理张高丽表示，一季度中国经济将实现开门红，可能明年就海阔天空。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160320_us_cuba_starwood" target="bbc-mirror">中国安邦保险洽购之际　美国喜达屋签约运营古巴酒店</a>
-</h2>
-<p>刚表示有意接受中国安邦保险收购的美国酒店运营商喜达屋宣布签订了历史性合同，接办古巴哈瓦那三家酒店。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
