@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马历史性访问古巴，破冰之旅不平坦</a>
+</h2>
+<p>奥巴马抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                                                    The New York Times                                        奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊人的政策逆转的结果。两国的隔阂是冷战的最...</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马抵达古巴，破冰之旅不平坦</a>
 </h2>
 <p>奥巴马今日抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                奥巴马抵达哈瓦那国际机场。                                    The New York Times                                        哈瓦那——奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160317/c17chinaproposals/" target="nyt-mirror">今年的两会提案，中国百姓支持啥？</a>
 </h2>
 <p>在非官方的网络投票中，网民选出了最支持的提案议案，包括禁食猫狗肉、高考全国统考等。受欢迎的多为“安全”的社会问题，不涉政治。慎重对待电视认罪的议案仅获千余票。                European Pressphoto Agency                中国南方城市玉林每年举办狗肉节，图为当地集市上的一个摊贩等待顾客购买狗肉。禁止猫狗肉制品进入餐饮市场的议案在一个网上投票中获得了最高票数。                禁止猫狗肉制品进入餐饮市场。提高教龄津贴。全国高考实现统考。这是在中国立法机构全国人民代表大会以及咨询机构中国人民政治协商会议刚刚结束的年度会议上，代表们呈...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160317/c17db-bounty/" target="nyt-mirror">赏金猎人帮美国投资者向中国公司讨债</a>
-</h2>
-<p>即使进入中国，塞登也会用一次性手机，行踪神出鬼没。他是美国人雇佣的赏金猎人，向卷入商业欺诈诉讼的中国公司追债。他说，只要中国政府抓不到他，他就要完成任务。                Bryan Anselm for The New York Times                罗伯特·W·塞登（中）秘密全球调查公司总裁和他的员工在位于曼哈顿的办公室。                                    Bryan Anselm for The New York Times                    法官指定罗伯特·W·塞登担任资产管理人，监管九家曾在美国...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
