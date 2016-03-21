@@ -51,7 +51,7 @@
 </h2>
 <p>《卫报》报道引述国际问题专家分析认为，这一事件可能改变印尼的外交政策。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_temporarily_lift_zte_sanction" target="bbc-mirror">美国商业部拟暂缓制裁中兴通讯</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>韩国军方表示，朝鲜再次向朝鲜半岛东面海域发射数枚疑似短程导弹，并落入日本海。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_china_housing_overcapacity" target="bbc-mirror">特写：中国去库存化“主力军”农民的声音</a>
 </h2>
