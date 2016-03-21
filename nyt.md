@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160321/tc21discount/" target="nyt-mirror">网购折扣价到底便宜了谁（英文）</a>
+</h2>
+<p>建议售价或指导价让买家觉得自己享受了折扣，但这可能只是电商的促销花招，在美国已经引发了法律纠纷，被指欺诈消费者。（中文网欢迎读者试译本文。）                    Gretchen Ertl for The New York Times                    一款Le Creuset的平底煎锅实际销售价格为200美元，但在不同的网站上，它的原价有所不同。                                                            亚马逊近日称，将令260美元的Le Creuset煎锅降价60美元销售。而在Le Creus...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160321/t21cubaphoto/" target="nyt-mirror">时间胶囊里的古巴等待破茧而出的时刻</a>
 </h2>
 <p>半个世纪的隔绝，让一层颓败的气息笼罩着这个共产主义国家。然而，世界上却很少有哪个地方像古巴这样活力洋溢，与其褪色的光华形成了鲜明对比。                The New York Times                                                    The New York Times                    古巴圣地亚哥一所住宅的室内。                    有时候，古巴感觉如同一个被遗弃的国家。城市年久失修，农村野草遍地，海岸线孤独无依——半个世纪的隔绝，让一层颓败的气息笼罩着这个国家。然而，世界上很少有...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160316/c16honglau/" target="nyt-mirror">访谈：影响香港政治变革要靠选票而不是骚乱</a>
 </h2>
 <p>香港青年事务委员会主席刘鸣炜在访谈中分析了香港年轻一代频频走上街头，发起政治抗议的社会与心理原因。他认为，真正引发政治地震的是选票而不是骚乱。                Kin Cheung/Associated Press                2月9日，抗议者与警方在香港旺角爆发冲突，最终演变成半个世纪以来香港最严重的街头暴力活动。抗议者称当局驱逐出售鱼丸等当地小吃的商贩。                                    Alan Wong/The New York Times                    香港政府青年事务委员会主席刘鸣炜。   ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160318/c18hongkong/" target="nyt-mirror">彻底决裂，香港学生喊出独立口号</a>
-</h2>
-<p>一些香港青年在刊物上公开提出香港独立的要求。他们缺乏中国认同，对“雨伞运动”的无果而终极度失望，认为只有彻底的决绝才能维护香港的民主制度。                Vincent Yu/Associated Press                香港上个月发生的一次抗议活动，反对政府扫荡被认为代表本土文化的无照小吃摊。香港官方后来表示，那些食品卫生人员只是在巡逻，并没有进行执法。                香港——刘以正(Marcus Lau)出生于1996年，但他提出的让香港从中国独立的主张，却要追溯至1984年。当时，英国与中国达成将这块殖民地归还给中国的协议，而没有把香港列...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
