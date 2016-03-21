@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IGkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总统高克访问北京中央党校</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）首次对华进行访问的德国
+<a href="http://dw.com/zh/%E9%AB%98%E5%85%8B%E8%AE%BF%E5%8D%8E%E8%89%B0%E9%9A%BE%E7%9A%84%E5%B9%B3%E8%A1%A1/a-19128749">联邦总统高克</a>周一上午访问北京中央党校，参加了以"意识形态及其发展"为主题的讨论会，之后同主管宣传和意识形态领域的中央政治局委员，中央党校校长刘云山举行了会谈。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130653/19130579" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130579_404,00.jpg" alt="Peking Ehrenspalier für Joachim Gauck Staatsbesuch" title="中国国家主席习近平为高克总统举行隆重欢迎仪式"></a>
+<p>中国国家主席习近平为高克总统举行隆重欢迎仪式</p>
+</div> <p>
+按照访问日程，高克总统周一结束在中央党校的活动之后参观颐和园，下午同中国国务院总理李克强会晤后，中国国家主席习近平为其举行隆重的欢迎仪式并一起参加"2016年中国青少年交流年"启动仪式。22日上午，高克将参观故宫和798艺术中心，并在歌德学院与作家和学者交流。周二下午高克总统将前往上海继续访问。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130653/19130651" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19130651_401,00.jpg" alt="China Peking Staatsbesuch Gauck Sommerpalast" title="高克总统和夫人游览颐和园"></a>
+<p>高克总统和夫人游览颐和园</p>
+</div> <p>
+<b>流亡维吾尔人要求高克关注人权</b></p>
+<p>
+在德国总统首次访华之际，流亡维吾尔人希望高克总统也谈及中国的穆斯林少数民族问题。总部位于慕尼黑的世界维吾尔代表大会发言人迪里夏提（Dilxat Rexit）希望高克关注中国政府
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%88%B0%E5%8C%97%E4%BA%AC-%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%AF%89%E6%9C%9F%E6%9C%9B/a-19129834">对新疆维吾尔人的镇压政策</a>。他强调，中国西北部新疆地区的突厥人必须获得平等的发展机会。在发生一系列恐怖袭击事件之后，中国以更加严厉的手段对付动荡地区的维吾尔族分裂分子。而维吾尔人指责中国政府在政治、文化和宗教领域压制少数民族。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IGez?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧土协议生效 难民“回收”开始</a>
 </h2>
 <p>
@@ -871,32 +905,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IG6S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭案逃犯在布鲁塞尔落网</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）警方周五（3月18日）抓住了巴黎恐袭案的主要嫌犯、现年26岁的法国人阿卜杜勒萨拉姆（Salah Abdeslam），比利时外长雷恩德斯（Didier Reynders）以及主管避难和移民事务的国务秘书佛兰肯（Theo Francken）在推特上写道。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19128144/18925197" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18925197_404,00.jpg" alt="Salah Abdeslam Fahndungsfoto " title="巴黎恐袭案的主要嫌犯阿卜杜勒萨拉姆"></a>
-<p>巴黎恐袭案的主要嫌犯阿卜杜勒萨拉姆</p>
-</div> <p>
-在警方周五于莫伦贝克的突击行动中，阿卜杜勒萨拉姆被逮捕，另外还有两名嫌犯被捕。据德新社援引RTBF电台报道，阿卜杜勒萨拉姆腿部受伤。</p>
-<p>
-三天前，
-<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E8%AD%A6%E6%96%B9%E5%8F%8D%E6%81%90%E6%90%9C%E6%8D%95%E8%A1%8C%E5%8A%A8%E9%81%AD%E9%81%87%E6%9E%AA%E5%87%BB/a-19118981">警方在布鲁塞尔进行与巴黎恐袭案相关的反恐搜捕行动时遭遇枪击</a>，一名嫌犯被警方击毙。而警方正是在周二发生枪击的公寓发现了阿卜杜勒萨拉姆的指纹。</p>
-<p>
-去年11月13日的巴黎连环恐怖袭击案造成了130人丧生。其中一名自杀式袭击者是阿卜杜勒萨拉姆的哥哥。阿卜杜勒萨拉姆也被认为参与了连环恐袭，并在袭击发生数小时后就返回了布鲁塞尔。他在巴黎恐袭案前生活在布鲁塞尔的莫伦贝克。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
