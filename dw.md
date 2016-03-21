@@ -143,7 +143,7 @@
 <em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IH6Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：2015年股灾 中国央行曾求助美联储</a>
 </h2>
@@ -473,7 +473,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古巴开放有几何？</a>
 </h2>
@@ -569,7 +569,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGuX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平会见德国总统高克</a>
 </h2>
