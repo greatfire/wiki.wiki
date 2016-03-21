@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGuX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平会见德国总统高克</a>
 </h2>
@@ -180,7 +180,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGo6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学民思潮停止运作 新政团尚存政治能量？</a>
 </h2>
