@@ -45,7 +45,7 @@
 </h2>
 <p>印尼将在星期一（3月21日）召见中国驻雅加达大使，要求中方对中国海警妨碍印尼扣留在纳土纳海非法捕鱼的中国渔船一事作出说明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_spain_coach_crash" target="bbc-mirror">外国学生西班牙遭遇车祸 至少13人死亡</a>
 </h2>
