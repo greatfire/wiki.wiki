@@ -27,7 +27,7 @@
 </h2>
 <p>正在古巴访问的美国总统奥巴马同古巴总统劳尔·卡斯特罗举行了会谈。会谈后，两位领导人将举行联合记者会。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160321_marriott_starwood_anbang" target="bbc-mirror">万豪加价竞购喜达屋　安邦面临出局</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《卫报》报道引述国际问题专家分析认为，这一事件可能改变印尼的外交政策。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_temporarily_lift_zte_sanction" target="bbc-mirror">美国商业部拟暂缓制裁中兴通讯</a>
 </h2>
