@@ -81,13 +81,13 @@
 </h2>
 <p>印度尼西亚周一召见了中国的外交代办提出强烈抗议，此前发生了中国渔船在属于印尼专属经济区的海域捕捞引发对峙的事件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160321_fooc_russia_withdraw_syria" target="bbc-mirror">记者来鸿：普京突然撤军打的什么算盘？</a>
 </h2>
 <p>普京让世界大吃一惊。俄军达到目的荣耀而归？缺钱无奈撤退？对阿萨德失去耐心了？其实，今后莫斯科再要增兵也还是易如反掌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_north_korea_missile" target="bbc-mirror">朝鲜再次向日本海发射疑似短程导弹</a>
 </h2>
