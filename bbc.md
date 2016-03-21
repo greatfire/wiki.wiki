@@ -45,7 +45,7 @@
 </h2>
 <p>星期一（21日），深圳机场一度曾颁布红色警报，以对付由于班机延迟或取消而情绪愤怒的乘客。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_xi_xiaoxing_latest" target="bbc-mirror">美国不再以新指控起诉华裔教授郗小星</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160321_press_review" target="bbc-mirror">英媒：南海捕鱼争端扩大印尼召见中国大使</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国将房地产去库存化列为2016年的经济工作重点之一。而要解决库存，按照中国官方的说法，关键则是农民工市民化。但少有声音在农民工进城买房的购买力何来和农民工是否愿意进城等问题后面打上几个问号。BBC中文网因此专访了一位中国农民购房者，听听他的声音和对未来的担忧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_china_shandong_vaccine" target="bbc-mirror">中国山东公布问题疫苗种类 波及24省市</a>
 </h2>
