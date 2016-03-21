@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马抵达古巴，破冰之旅不平坦</a>
+</h2>
+<p>奥巴马今日抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                奥巴马抵达哈瓦那国际机场。                                    The New York Times                                        哈瓦那——奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊...</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21chinaren/" target="nyt-mirror">中共因任志强事件遭遇党内外激烈反弹</a>
 </h2>
 <p>任志强在微博被删事件后意外获得中共内外众多支持，中央党校教授发文反对对其进行“政治审判”。任志强与王岐山的关系也引发了中共高层分化或暗斗的猜测。                Color China Photo, via Associated Press                在嘲笑习近平领导下的中国政治向独裁主义转向后，任志强被称为一名信仰资本主义的叛徒。但记者、学者和党内人士为其辩护。                                    Lintao Zhang/Getty Images                    3月，中国国家主席习近平（中）与中共反...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160317/c17db-bounty/" target="nyt-mirror">赏金猎人帮美国投资者向中国公司讨债</a>
 </h2>
 <p>即使进入中国，塞登也会用一次性手机，行踪神出鬼没。他是美国人雇佣的赏金猎人，向卷入商业欺诈诉讼的中国公司追债。他说，只要中国政府抓不到他，他就要完成任务。                Bryan Anselm for The New York Times                罗伯特·W·塞登（中）秘密全球调查公司总裁和他的员工在位于曼哈顿的办公室。                                    Bryan Anselm for The New York Times                    法官指定罗伯特·W·塞登担任资产管理人，监管九家曾在美国...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160317/t17polifilm/" target="nyt-mirror">政治入侵好莱坞：政治电影扎堆大选年</a>
-</h2>
-<p>正值美国大选年，就连好莱坞也处处投射着政治文化。已公布的放映计划显示，直到总统大选尘埃落定前，未来你所看到的电影不少都带有党派斗争色彩，有的明显，有的隐晦。                Claudette Barius                《独立日2：卷土重来》中的一幕，影片中有个女总统。                                    Universal                    《人类清洗计划：选举之年》展现美国新的创始人们如何批准非法行为，来让这个国家保持伟大。                                        T...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
