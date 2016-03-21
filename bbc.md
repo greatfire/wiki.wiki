@@ -21,13 +21,13 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160321_press_review" target="bbc-mirror">英媒：南海捕鱼争端扩大印尼召见中国大使</a>
 </h2>
 <p>《卫报》报道引述国际问题专家分析认为，这一事件可能改变印尼的外交政策。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_temporarily_lift_zte_sanction" target="bbc-mirror">美国商业部拟暂缓制裁中兴通讯</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>韩国军方表示，朝鲜再次向朝鲜半岛东面海域发射数枚疑似短程导弹，并落入日本海。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_china_housing_overcapacity" target="bbc-mirror">特写：中国去库存化“主力军”农民的声音</a>
 </h2>
