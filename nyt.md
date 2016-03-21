@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21chinawaist/" target="nyt-mirror">“A4腰”爆红中国网络，炫瘦狂潮惹争议</a>
+</h2>
+<p>在中国社交媒体上，一些人贴出用一张竖立的A4纸遮挡自己腰部的照片，以吹嘘自己的腰身窈窕，“A4腰”瞬间席卷网络。但女权主义者批评这是一种不健康的女性魅力观。                Courtesy of Ms. Liu                一位不愿具名的24岁中国学生举着一张纸，以显示自己的纤腰。                                    Zheng Churan                    女权主义者郑楚然贴出一张照片，照片中她将一张纸横放腰部，纸上写着：“身体不需要凝视。我爱我肥腰。”                    北京——最...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21chinaren/" target="nyt-mirror">中共因任志强事件遭遇党内外激烈反弹</a>
 </h2>
 <p>任志强在微博被删事件后意外获得中共内外众多支持，中央党校教授发文反对对其进行“政治审判”。任志强与王岐山的关系也引发了中共高层分化或暗斗的猜测。                Color China Photo, via Associated Press                在嘲笑习近平领导下的中国政治向独裁主义转向后，任志强被称为一名信仰资本主义的叛徒。但记者、学者和党内人士为其辩护。                                    Lintao Zhang/Getty Images                    3月，中国国家主席习近平（中）与中共反...</p>
@@ -141,12 +147,6 @@
 <p>北京的空气重污染没有影响扎克伯格的好心情。周五早晨，他在雾霾中跑步经过天安门，并将照片发到Facebook，这一举动引发网友对中国空气污染和网络管制的大讨论。                Facebook/Agence France-Presse — Getty Images                周五早晨，Facebook创始人及首席执行官马克·扎克伯格在雾霾中跑步经过天安门广场。                香港——晨跑是个倒时差的好方法，但通常不是在汽车尾气和工业废气造成的令人窒息的雾霾里跑。周五早晨，Facebook创始人及首席执行官马克·扎克伯格(Mark Zuckerb...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160318/c18up-chinatrade/" target="nyt-mirror">是真是假？盘点特朗普的涉中国言论</a>
-</h2>
-<p>特朗普扬言对中国征收高关税，指责中国不开放市场，操纵货币，坑害美国。他关于中国的竞选言论有几分是符合事实的？又有哪些纯属胡说？本文逐条分析。                Agence France-Presse — Getty Images                中国东部浙江省义乌市一家工厂，一名工人正在核查一台生产出口毛毯的机器。                如果有一件事在唐纳德·特朗普(Donald Trump)看来似乎确定无疑的话，那就是美国从中国得到了不公平的待遇。对那些花时间来研究美国与中国的经济关系的人来说，特朗普对关系失调的描述，既包括合理、准确的怨言，也有对世界上最...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
