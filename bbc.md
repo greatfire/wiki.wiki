@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160321_press_review" target="bbc-mirror">英媒：南海捕鱼争端扩大印尼召见中国大使</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>普京让世界大吃一惊。俄军达到目的荣耀而归？缺钱无奈撤退？对阿萨德失去耐心了？其实，今后莫斯科再要增兵也还是易如反掌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_north_korea_missile" target="bbc-mirror">朝鲜再次向日本海发射疑似短程导弹</a>
 </h2>
