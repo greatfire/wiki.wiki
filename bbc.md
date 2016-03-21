@@ -21,7 +21,7 @@
 </h2>
 <p>在跨国酒店管理公司万豪国际提升并购喜达屋的报价后，喜达屋表示已同意接受万豪的方案。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国将房地产去库存化列为2016年的经济工作重点之一。而要解决库存，按照中国官方的说法，关键则是农民工市民化。但少有声音在农民工进城买房的购买力何来和农民工是否愿意进城等问题后面打上几个问号。BBC中文网因此专访了一位中国农民购房者，听听他的声音和对未来的担忧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_china_shandong_vaccine" target="bbc-mirror">中国山东公布问题疫苗种类 波及24省市</a>
 </h2>
