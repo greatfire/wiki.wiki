@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IGuX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平会见德国总统高克</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平与来访的
+<a href="http://dw.com/zh/%E9%AB%98%E5%85%8B%E8%AE%BF%E5%8D%8E%E8%89%B0%E9%9A%BE%E7%9A%84%E5%B9%B3%E8%A1%A1/a-19128749">德国总统高克</a>举行会晤，共同就双边关系和一些国际问题进行了磋商。<br><br>
+此前，高克总统已经同中国总理李克强会晤。扩大两国间经济关系和中国经济发展局势以及上周中国全国人大会议刚刚通过的新的5年计划成为双方会谈的主要议题。<br><br>
+讨论双方共同点和分歧<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19131249/19129563" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19129563_404,00.jpg" alt="Deutschland Gauck und Xi Jinping" title="中国国家主席习近平与德国总统高克"></a>
+<p>中国国家主席习近平与德国总统高克</p>
+</div>
+<p>高克总统表示愿同中国领导人就双方间的共同点和意见分歧进行磋商。他向中国《财新周刊》表示：“我们双方都知道，在一些政治问题上我们并没有真正地相互达成共识。但是我们愿意就此进行讨论。”高克总统谈到
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%88%B0%E5%8C%97%E4%BA%AC-%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%AF%89%E6%9C%9F%E6%9C%9B/a-19129834">人权与法治问题</a>。<br><br>
+周一上午，联邦总统
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B0%94%E6%B0%9B%E8%BD%AC%E9%AB%98%E5%8E%8B-%E5%BE%B7%E6%80%BB%E7%BB%9F%E8%AE%BF%E5%8D%8E%E5%B0%86%E5%85%B3%E6%B3%A8/a-19119589">高克访问北京</a>中央党校，参加了以"意识形态及其发展"为主题的讨论会。之后高克总统同主管宣传和意识形态领域的中央政治局常委、中央党校校长刘云山举行了双方称之为“坦率”的会谈。社会主义体制下的司法作用是双方讨论的主要内容。</p>
+<p>
+在为期5天的对华访问期间，除北京之外，高克总统还将访问上海还有古都西安。德新社指出，此次访问被视作高克上任四年以来最重要的国事访问之一。高克必须要在两难之间找到平衡：既不影响德中关系，也要符合他作为反共产主义者和曾经的民主德国民权人士的身份。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19131249/19131043" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19131043_404,00.jpg" alt="China Peking BPr Joachim Gauck und Premier Li Keqiang (R)" title="中国总理李克强与德国总统高克会晤"></a>
+<p>中国总理李克强与德国总统高克会晤</p>
+</div> <p>
+流亡维吾尔人要求高克关注人权</p>
+<p>
+流亡维吾尔人希望高克总统也谈及中国的穆斯林少数民族问题。总部位于慕尼黑的世界维吾尔代表大会发言人迪里夏提（Dilxat Rexit）希望高克关注中国政府对新疆维吾尔人的镇压政策。他强调，新疆地区的维族人必须获得平等的发展机会。在发生一系列恐怖袭击事件之后，中国以更加严厉的手段对付动荡地区的维吾尔族分裂分子。而维吾尔人指责中国政府在政治、文化和宗教领域压制少数民族。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IGqW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜发射五枚疑似短程导弹</a>
 </h2>
 <p>
@@ -225,7 +262,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IGkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总统高克访问北京中央党校</a>
 </h2>
@@ -878,66 +915,6 @@ rechts
 有一点可以肯定的是，高克此行受到各界的广泛关注。而且不可避免的，人们也把他在此次访问之后的个人政治前途问题与之联系在一起：因为到2017年2月他的五年总统任期就要结束，届时已经77岁高龄的他还会争取连任吗？最起码当年推选他登上这个国家元首职位的联盟党、社民党和绿党是支持的。但是高克本人还在犹豫。不过，在访华期间，这一问题的答案应该还不会揭晓。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IGFq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美拟尽快向菲五个军事基地派兵</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国和菲律宾周五（3月18日）在华盛顿举行战略对话后宣布了这一消息。两国重申反对正在进行的南中国海前哨军事化。</p>
-<p>
-中国一直声称对整个南海水域拥有主权，并在有争议海域建造拥有飞机跑道和军用设施的人工岛。</p>
-<p>
-菲律宾现在对美国开放的五个军事基地中有一个在菲律宾南部的棉兰老岛（Mindanao）上，美国担心那里伊斯兰主义极端组织势力的增长。</p>
-<p>
-美菲两国于2014年签署了一份为期10年的防务协议，但是直到今年1月菲律宾最高法院才宣布该协议契合宪法，协议才得以生效。这一协议是奥巴马政府重返亚太战略的关键部分。</p>
-<p>
-美国驻菲律宾大使古德伯格（Philip Goldberg）介绍，协议将允许美国以轮流的方式在各个军事基地增加驻军和军事设施，包括对基地设施进行改建或扩建，以及实施人道主义援助和海上安全行动。</p>
-<p>
-古德伯格说，美国不是在建立或重启属于美方的军事基地。在菲律宾民众的抗议下，美国于1992年关闭了在菲的两个军事基地。</p>
-<p>
-<b>讨论协议细节</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19128726/18393595" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18393595_404,00.jpg" alt="USA Philippinen Militärmanöver Balikatan 2015" title="根据协议，美国可帮助训练菲律宾军队"></a>
-<p>根据协议，美国可帮助训练菲律宾军队</p>
-</div>
-<p>美国国防部的高级官员希尔莱特（Amy Searight）表示，国防部长卡特（Ashton Carter）将于4月前往菲律宾磋商实施该协议的具体事宜。</p>
-<p>
-古德伯格还称，目前尚不知道美国具体何时派兵，但是部署驻军和供给的行动将"很快"开始。</p>
-<p>
-菲律宾国防部副部长巴提诺（Pio Lorenzo Batino）说，菲律宾是一个"可靠的合作伙伴"，期待和美国一起发展协议中的军事基地。</p>
-<p>
-美菲讨论执行防务协议正值南中国海局势不断紧张之际。中国认为美国的重返亚洲政策旨在遏制中国。</p>
-<p>
-这五座军事基地分别为靠近斯普拉特利群岛（Spratly，中国称南沙群岛）的包蒂斯卡（Antonio Bautista）空军基地、棉兰老岛的伦比亚（Lumbia）空军基地、邦板牙省（Pampanga）的巴萨（Basa）空军基地、马尼拉北部的麦格塞塞堡（Fort Magsaysay）和宿雾（Cebu）的艾布恩（Mactan-Benito Ebuen）空军基地。</p>
-<p>
-美国官员指出，按照协议的规定，美国也可以帮助训练菲律宾的军队，但是其目的并不是针对中国。古德伯格表示："协议不是针对任何一个国家，而是旨在增进美菲双边关系和加强美国的亚洲再平衡战略。"</p>
-<p>
-<b>等待国际仲裁</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19128726/19052937" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19052937_404,00.jpg" alt="Südchinesisches Meer Woody Island" title="中国在有争议海域建造拥有飞机跑道和军用设施的人工岛"></a>
-<p>中国在有争议海域建造拥有飞机跑道和军用设施的人工岛</p>
-</div>
-<p>希尔莱特说，美国政府希望国会拨款五千万美元，协助东南亚多国提升海上安保能力，其中大部分资金将拨给菲律宾。</p>
-<p>
-菲律宾的实力远落后于中国，该国一度寻求法律手段解决领土争端问题，同时加强了其安保能力。海牙国际仲裁法庭今年将对菲律宾提起的南中国海争端诉讼做出裁决。</p>
-<p>
-美国国务院亚太事务助理国务卿拉塞尔（Daniel Russel）说，裁决对于该地区的未来规则基准尤为关键。本月早些时候，中国外长王毅就南海问题答记者问时则强调，至于所谓的南海诉讼，"走了调""变了味"的仲裁，中方"恕不奉陪"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
