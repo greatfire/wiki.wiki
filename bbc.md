@@ -57,13 +57,13 @@
 </h2>
 <p>西班牙官员说，车上乘客是在加泰罗尼亚和巴塞罗那学习的外国学生，他们在巴伦西亚参加一个焰火节后返回巴塞罗那。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_obama_cuba" target="bbc-mirror">奥巴马将对古巴展开历史性访问</a>
 </h2>
 <p>奥巴马将于20日飞抵哈瓦那，对古巴展开为期两天的历史性访问。记者说，这标志着美古关系揭开崭新篇章。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160320_vid_hongkong_scholarism_joshua_wong" target="bbc-mirror">视频：黄之锋谈学民思潮与香港学运</a>
 </h2>
