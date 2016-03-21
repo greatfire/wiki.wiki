@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160321_marriott_starwood_anbang" target="bbc-mirror">万豪加价竞购喜达屋　安邦面临出局</a>
+</h2>
+<p>在跨国酒店管理公司万豪国际提升并购喜达屋的报价后，喜达屋表示已同意接受万豪的方案。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
 </h2>
 <p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>印度尼西亚周一召见了中国的外交代办提出强烈抗议，此前发生了中国渔船在属于印尼专属经济区的海域捕捞引发对峙的事件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160321_fooc_russia_withdraw_syria" target="bbc-mirror">记者来鸿：普京突然撤军打的什么算盘？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_spain_coach_crash" target="bbc-mirror">外国学生西班牙遭遇车祸 至少13人死亡</a>
 </h2>
 <p>西班牙官员说，车上乘客是在加泰罗尼亚和巴塞罗那学习的外国学生，他们在巴伦西亚参加一个焰火节后返回巴塞罗那。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_obama_cuba" target="bbc-mirror">奥巴马将对古巴展开历史性访问</a>
-</h2>
-<p>奥巴马将于20日飞抵哈瓦那，对古巴展开为期两天的历史性访问。记者说，这标志着美古关系揭开崭新篇章。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
