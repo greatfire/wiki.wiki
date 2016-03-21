@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其当局在“对可信情报作出评估”之后临时决定，伊斯坦布尔两家顶尖俱乐部的一场足球比赛将推迟举行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160320_kosowo_pm_brother" target="bbc-mirror">科索沃总理证实其兄弟随难民潮前往德国</a>
 </h2>
