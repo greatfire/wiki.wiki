@@ -38,7 +38,7 @@
 </h2>
 <p>奥巴马今日抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                奥巴马抵达哈瓦那国际机场。                                    The New York Times                                        哈瓦那——奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160321/c21orenstein/" target="nyt-mirror">别让色情片成为女孩的性教育老师</a>
 </h2>
