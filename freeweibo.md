@@ -96,7 +96,7 @@
 </h2>
 <p>马//@少先队员屌丝队长:结局精彩，建议先马后看[微笑]</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3955531234927395" target="freeweibo-mirror">SPAM 分享一组头</a>
 </h2>
