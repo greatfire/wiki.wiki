@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IH7W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丑闻即机遇？ 万达成FIFA顶级赞助商</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）王健林的大连万达集团是中国最大的商业地产开发商，同时旗下还拥有业务遍布全球的娱乐、体育等领域公司。上周，大连万达集团成为了国际足联的顶级赞助商，也是首家跻身FIFA顶级赞助商之列的中国企业。</p>
+<p>
+本周一，在北京的新闻发布会上，这名61岁的亿万富翁说，他期待和更多的企业合作，让中国实现足球强国的梦想。</p>
+<p>
+"两三年前，中国或亚洲的企业可能还没有机会成为国际足联的赞助商，即使我们非常渴望。而现在，由于一些西方企业的退出，我们才能得到这个机会"，他说。</p>
+<p>
+"据我了解，另外一家中国企业也即将成为国际足联的顶级赞助商。如果不出意外的话，今年内会有三家中国企业跻身其顶级赞助商。"</p>
+<p>
+"如果有更多的中国企业可以像万达一样，成为国际足联的赞助商，那么我们可以齐心协力共同推进中国足球的发展"，他补充到。</p>
+<p>
+中国国家主席习近平也是个狂热的足球迷。在他的领导下，中国足球的目标是摆脱几十年来贪腐成风、水平低下的局面，成为世界足坛的主力军。他还希望中国能够举办世界杯比赛，并期待中国足球最终夺冠。</p>
+<p>
+到2025年，中国将为体育市场投资五万亿元人民币，规模将扩大至目前的五倍。其中，足球将占有相当大的份额。</p>
+<p>
+这一雄心勃勃目标的具体表现之一是一项大手笔投资。去年十二月，得到国家支持的中国华人文化产业投资基金（China Media Capital）联手中信资本控股有限公司，购买了英国曼彻斯特城市俱乐部四亿美元的股份，一时轰动体育界。</p>
+<p>
+<b>赞助商之路</b></p>
+<p>
+上周五，FIFA的新任主席因凡蒂诺（Gianni Infantino）在苏黎世首次宣布，大连万达集团成为其顶级赞助商，协议期长达15年。据知情人士透露，万达的赞助额高达数十亿美元。</p>
+<p>
+"我们是在他们最困难的时候伸出了援手"，周一的新闻发布会结束后，王健林告诉路透社记者。</p>
+<p>
+去年，自从美国和瑞士警方指控并调查了几十名FIFA前任官员，FIFA一度陷入混乱。</p>
+<p>
+危机爆发后，FIFA很难再找到新的赞助商。原先的顶级赞助商索尼公司和阿联酋航空，在2014年底合同到期，都不愿再续约。</p>
+<p>
+1994年到1999年间，王健林赞助的大连万达俱乐部曾四次夺得中国顶级联赛冠军，他表示自己从不畏惧丑闻。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19132054/18752708" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18752708_404,00.jpg" alt="Philippe Blatter " title="万达体育控股公司董事长菲利普·布拉特的叔叔正是前任FIFA主席塞普·布拉特（资料图片）"></a>
+<p>万达体育控股公司董事长菲利普·布拉特的叔叔正是前任FIFA主席塞普·布拉特（资料图片）</p>
+</div>
+<p>"这次投资是绝对值得的。因为我相信，中国和亚洲足球产业将会发展得和欧洲一样好"，他说。"无论FIFA发生什么事，无论谁担任FIFA主席，无论将会发生怎样的变革。"</p>
+<p>
+万达曾在去年购买了西班牙马德里竞技俱乐部20%的股份，并投资了瑞士盈方体育传媒集团（Infront Sports & Media）。</p>
+<p>
+出任万达体育控股公司（Wanda Sports Holding）董事长的是菲利普·布拉特（Philippe Blatter）。 他曾担任瑞士盈方集团的董事长，而他的叔叔正是丑闻缠身的前任FIFA主席塞普·布拉特。</p>
+<p>
+除了足球界，王健林的集团还将触角延伸到了体坛的其他领域。去年八月，万达集团斥资6.5亿美元，收购了世界铁人三项公司（World Triathlon Corp）。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IHJa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场发生爆炸 多人受伤</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）比利时布鲁塞尔机场周二早晨8时发生爆炸。据比利时媒体报道，机场内传出两次爆炸声，目前仅知有多人受伤。机场在爆炸发生后已暂时被封锁。伦敦天空新闻台（Sky News)报道，爆炸发生在机场入境大厅，靠近美国航空柜台。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IHJB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季或在缅甸新内阁中任职</a>
 </h2>
 <p>
@@ -57,7 +123,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHFv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻马里军事培训人员遭袭击</a>
 </h2>
@@ -859,72 +925,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IGkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总统高克访问北京中央党校</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）首次对华进行访问的德国
-<a href="http://dw.com/zh/%E9%AB%98%E5%85%8B%E8%AE%BF%E5%8D%8E%E8%89%B0%E9%9A%BE%E7%9A%84%E5%B9%B3%E8%A1%A1/a-19128749">联邦总统高克</a>周一上午访问北京中央党校，参加了以"意识形态及其发展"为主题的讨论会，之后同主管宣传和意识形态领域的中央政治局委员，中央党校校长刘云山举行了会谈。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130653/19130579" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130579_404,00.jpg" alt="Peking Ehrenspalier für Joachim Gauck Staatsbesuch" title="中国国家主席习近平为高克总统举行隆重欢迎仪式"></a>
-<p>中国国家主席习近平为高克总统举行隆重欢迎仪式</p>
-</div> <p>
-按照访问日程，高克总统周一结束在中央党校的活动之后参观颐和园，下午同中国国务院总理李克强会晤后，中国国家主席习近平为其举行隆重的欢迎仪式并一起参加"2016年中国青少年交流年"启动仪式。22日上午，高克将参观故宫和798艺术中心，并在歌德学院与作家和学者交流。周二下午高克总统将前往上海继续访问。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130653/19130651" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19130651_401,00.jpg" alt="China Peking Staatsbesuch Gauck Sommerpalast" title="高克总统和夫人游览颐和园"></a>
-<p>高克总统和夫人游览颐和园</p>
-</div> <p>
-<b>流亡维吾尔人要求高克关注人权</b></p>
-<p>
-在德国总统首次访华之际，流亡维吾尔人希望高克总统也谈及中国的穆斯林少数民族问题。总部位于慕尼黑的世界维吾尔代表大会发言人迪里夏提（Dilxat Rexit）希望高克关注中国政府
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%88%B0%E5%8C%97%E4%BA%AC-%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%AF%89%E6%9C%9F%E6%9C%9B/a-19129834">对新疆维吾尔人的镇压政策</a>。他强调，中国西北部新疆地区的突厥人必须获得平等的发展机会。在发生一系列恐怖袭击事件之后，中国以更加严厉的手段对付动荡地区的维吾尔族分裂分子。而维吾尔人指责中国政府在政治、文化和宗教领域压制少数民族。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IGez?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧土协议生效 难民“回收”开始</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五（3月18日），欧盟与土耳其通过了难民协议，旨在阻止从爱琴海涌向欧洲的难民潮。按照该计划，从周日（3月20日）起，即可从希腊向土耳其遣返经济难民等不符合规定的难民申请人。土耳其方面则从欧盟获得财长援助、免签待遇和入盟谈判的开启。</p>
-<p>
-绝大多数从土耳其经爱琴海进入欧盟境内的难民先抵达的欧盟国家是希腊。由于数周来所谓的"巴尔干路线"关闭，难民北上无路，上万人滞留在希腊。随着欧盟土耳其难民协议的生效，希腊可以开始向土耳其遣返难民。而要完成这项遣返工作，希腊急需欧盟的人力和财力支持。希腊总理齐普拉斯在欧盟土耳其峰会上表示，在未来几天内，将有2300名来自欧盟的人员前往希腊支援难民遣返工作，包括受理难民申请、提供翻译支持、安全保障等工作。</p>
-<p>
-<b>希腊急需欧盟帮助</b></p>
-<p>
-欧盟方面则估计，总共需要4000名"外援"，对希腊提供难民遣返工作的支持。德国和法国此间已经表示，愿意各派300人前往希腊参与将难民送回土耳其的工作。德新社援引德国内政部的一份书面文件称，德法两国内政部长都致函欧盟委员会，强调此刻对希腊提供人力支持的紧迫性。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130285/19129664" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19129664_401,00.jpg" alt="Griechenland Lesbos Ankommendes Flüchtlingsboot "></a>
-
-</div> <p>
-德国之声前往希腊进行实地报道的记者卡里姆（Jafaar Abdul Karim）说，希腊方面正对爱琴海域岛屿上的难民营进行拆除工作。莱斯沃斯岛（Lesbos）和希俄斯岛（Chios）岛上已经有数百名滞留的难民被送回彼雷乌斯港（Piraeus），另有2000名在希腊岛上的难民将在周日被送回希腊陆地。正在莱斯沃斯岛上进行报道的卡里姆说，岛上许多难民对希腊政府开始的"清场"和遣返工作并不知情，也感到消息很不明朗。</p>
-<p>
-<b>仍有难民进入希腊</b></p>
-<p>
-与此同时，仍有更多难民试图从土耳其进入希腊岛屿。路透社20日报道说，当天凌晨，50名难民乘坐橡皮船从土耳其抵达莱斯沃斯岛。希腊难民危机事务工作小组提供的数字显示，3月10日深夜至20日凌晨，共有875人从土耳其海岸来到希腊岛屿。一天前，这一数字为1498。周五（3月18日）有670人从土耳其进入希腊，周四有239人选择了这条避难之路。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
