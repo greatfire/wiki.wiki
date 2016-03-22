@@ -33,7 +33,7 @@
 </h2>
 <p>美国负责军控和全球安全事务的副国务卿高特莫勒说，在韩国部署这个导弹防御系统完全是为了针对朝鲜，而不是针对中国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_obama_cuba_speech" target="bbc-mirror">奥巴马：访问古巴是为埋葬最后的冷战</a>
 </h2>
@@ -60,6 +60,12 @@
 	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生百人受伤</a>
+</h2>
+<p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生250人受伤</a>
 </h2>
 <p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160322_hkreview_environment_bussiness" target="bbc-mirror">香港观察：气候变化——绿色的责任与商机</a>
 </h2>
 <p>谈起中国环保，港人似乎都没有信心，一是想到北京、上海的雾霾，也会想起珠三角黑烟冒起，污染了这个香江。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少13人死亡</a>
-</h2>
-<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
