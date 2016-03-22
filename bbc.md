@@ -33,19 +33,19 @@
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少21人死亡</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_suu_kyi_foreign_minister" target="bbc-mirror">昂山素季将入阁负责缅甸外交</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>路透社援引一位美国官员的消息称，联合国当地时间周一决定将4艘货轮从制裁朝鲜的黑名单中除名。早前中国方面对此提出申请，并保证这4艘货轮将不再雇佣朝鲜船员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_imposter_fake_id" target="bbc-mirror">“王娜娜”事件惹关注：调查未能平息疑问</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普公布他的国际事务团队人选。具有争议的退伍军官及中东专家成为焦点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_uss_zumwalt_builder_trials" target="bbc-mirror">美国最大隐形驱逐舰进行最后建造海试</a>
 </h2>
