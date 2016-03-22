@@ -57,7 +57,7 @@
 </h2>
 <p>正在古巴访问的美国总统奥巴马同古巴总统劳尔·卡斯特罗举行了会谈。会谈后，两位领导人将举行联合记者会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160321_marriott_starwood_anbang" target="bbc-mirror">万豪加价竞购喜达屋　安邦面临出局</a>
 </h2>
