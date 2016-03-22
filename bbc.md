@@ -51,25 +51,25 @@
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少21人死亡</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全线警戒</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_suu_kyi_foreign_minister" target="bbc-mirror">昂山素季将入阁负责缅甸外交</a>
 </h2>
