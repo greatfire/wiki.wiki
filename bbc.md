@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_brussels_airport" target="bbc-mirror">视频：布鲁塞尔机场连环爆炸人们逃离瞬间</a>
+</h2>
+<p>布鲁塞尔机场连环爆炸人们逃离瞬间</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_suu_kyi_foreign_minister" target="bbc-mirror">昂山素季将入阁负责缅甸外交</a>
+</h2>
+<p>领导她的政党取得缅甸大选历史性胜利的昂山素季将加入新内阁，掌管外交。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160322_fooc_drc_protect_elephant" target="bbc-mirror">记者来鸿：这是保育还是战争？</a>
+</h2>
+<p>刚果（金），保护大象俨如你死我活的游击战。偷猎者有冲锋枪、机枪、火箭筒甚至直升机。护林员的对手居然还有邻国军队！</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_obama" target="bbc-mirror">美国总统奥巴马同古巴总统卡斯特罗会谈</a>
 </h2>
 <p>正在古巴访问的美国总统奥巴马同古巴总统劳尔·卡斯特罗举行了会谈。会谈后，两位领导人将举行联合记者会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160321_marriott_starwood_anbang" target="bbc-mirror">万豪加价竞购喜达屋　安邦面临出局</a>
-</h2>
-<p>在跨国酒店管理公司万豪国际提升并购喜达屋的报价后，喜达屋表示已同意接受万豪的方案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
-</h2>
-<p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_shenzhen_airport_red_alert" target="bbc-mirror">中国颁布红色预警处理深圳机场航班延迟</a>
-</h2>
-<p>星期一（21日），深圳机场一度曾颁布红色警报，以对付由于班机延迟或取消而情绪愤怒的乘客。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

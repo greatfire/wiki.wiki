@@ -32,7 +32,7 @@
 </h2>
 <p>维拉马丁当地居民原本料想，对马德雷拉城堡的修复会让这座侧卧在山脊上的古迹恢复中世纪的荣光。但结果带来的却是困惑、嘲笑和不满。（中文网欢迎读者试译本文。）                Museum of Villamartín                修复后的马德雷拉城堡                                    Museum of Villamartín                    修复前的马德雷拉城堡                    摘要：居住在西班牙南部维拉马丁的居民原本料想，对当地马德雷拉城堡(Matrera Castle)的修复会让这...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160322/c22poll/" target="nyt-mirror">共和党选民厌恶粗俗选战，但支持特朗普</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>扎克伯格跑过雾霾中的天安门，见了刘云山，和马云聊了天，被央视封为“中国女婿”，再次引发热潮。如此公开地讨好中国，能否帮助他实现解禁facebook的终极目标？                Mark Schiefelbein/Associated Press                Facebook首席执行官马克·扎克伯格（右）周日在北京的中国发展论坛上。                香港——从媒体曝光的角度来说，马克·扎克伯格(Mark Zuckerberg)在中国度过了一个愉快的周末。Facebook创始人扎克伯格再度到访北京成了当地的大新闻，并在中国网络上引起了热议。他发的在天安...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
