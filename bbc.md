@@ -21,7 +21,7 @@
 </h2>
 <p>布鲁塞尔机场连环爆炸人们逃离瞬间</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少13人死亡</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国联邦调查局（FBI）或许已找到方法破解去年12月加州枪击案疑犯的iPhone，并不需要苹果的支援。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_donald_trump" target="bbc-mirror">美国大选：谁会相信共和党初选参选人特朗普？</a>
 </h2>
