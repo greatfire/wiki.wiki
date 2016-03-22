@@ -21,7 +21,7 @@
 </h2>
 <p>美国联邦调查局（FBI）或许已找到方法破解去年12月加州枪击案疑犯的iPhone，并不需要苹果的支援。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_donald_trump" target="bbc-mirror">美国大选：谁会相信共和党初选参选人特朗普？</a>
 </h2>
