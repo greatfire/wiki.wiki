@@ -99,7 +99,7 @@
 </h2>
 <p>就这样，港大内地生群体对学生会选举沟通机制、必然会员制与政治方向积攒的不满，因新会长的一句言论小小地喷发，又归于沈寂。但这股不满的暗流，也许何时又会喷涌而出？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_apple_new_versions" target="bbc-mirror">苹果公司推出新款小型iPhone和iPad Pro</a>
 </h2>
