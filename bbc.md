@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_us_china_thaad" target="bbc-mirror">美国称愿与中国讨论在韩部署THAAD计划</a>
+</h2>
+<p>美国负责军控和全球安全事务的副国务卿高特莫勒说，在韩国部署这个导弹防御系统完全是为了针对朝鲜，而不是针对中国。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_obama_cuba_speech" target="bbc-mirror">奥巴马：访问古巴是为埋葬最后的冷战</a>
 </h2>
 <p>当奥巴马讲到“选民们应当能够通过民主选举自由选择政府”的时候，古巴总统劳尔·卡斯特罗和其他政府高官坐在现场，表情严肃。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>比利时首都布鲁塞尔的机场和市中心地铁周二（22日）发生三起爆炸袭击，地图显示了爆炸攻击的具体时间和方位。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生几十人受伤</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全线警戒</a>
-</h2>
-<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全面警戒</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
 <p>
