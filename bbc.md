@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_suspe" target="bbc-mirror">布鲁塞尔连环爆炸 媒体公布3名凶嫌照片</a>
+</h2>
+<p>比利时媒体公布照片，显示3名男子，据认为他们是布鲁塞尔机场爆炸的肇事者。 据报，两名穿黑衣的人据信引爆身上炸弹，另一人逃逸。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生几十人受伤</a>
+</h2>
+<p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生百人受伤</a>
 </h2>
 <p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
 <p>
@@ -87,31 +99,31 @@
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少21人死亡</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全线警戒</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全面警戒</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_suu_kyi_foreign_minister" target="bbc-mirror">昂山素季将入阁负责缅甸外交</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>刚果（金），保护大象俨如你死我活的游击战。偷猎者有冲锋枪、机枪、火箭筒甚至直升机。护林员的对手居然还有邻国军队！</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_apple_court" target="bbc-mirror">加州枪击案： FBI或毋须苹果协助就能解开疑犯iPhone</a>
-</h2>
-<p>美国联邦调查局（FBI）或许已找到方法破解去年12月加州枪击案疑犯的iPhone，并不需要苹果的支援。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_donald_trump" target="bbc-mirror">美国大选：谁会相信共和党初选参选人特朗普？</a>
-</h2>
-<p>“相信我。”特朗普（Donald Trump）把脑袋歪向一边，嘴巴抿成一条线，尴尬地笑着。“喔，相信我吧。”</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
