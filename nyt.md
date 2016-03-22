@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160322/t22lens-tsunami/" target="nyt-mirror">震后五年，一个分崩离析的日本家庭</a>
+</h2>
+<p>五年前的福岛地震导致成千上万人流离失所，78岁的佐都尚志失去了儿子。佐都一家曾努力重建家园，但灾难留给这个家庭的伤口没能复原，他们最终走向了分崩离析。                Hiroko Masuike/The New York Times                在日本大地震与海啸五周年的前一天，78岁的佐都尚志（音）来到气仙郡龙泉寺为亲人扫墓，当年的灾害导致成千上万人死亡或流离失所。                地震往往在瞬间爆发，它对人的长期影响更加难以测量，也更少地作为记录作品的题材。摄影师益池广子(Hiroko Masuike)长期跟拍一个普通的日本家庭——佐都家族。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160322/t22cubaus/" target="nyt-mirror">风雨55年，回顾美古关系变迁</a>
 </h2>
 <p>1959年卡斯特罗领导古巴革命成功后，美国与古巴陷入了长达半世纪的敌对。奥巴马访古破冰之际，时报图集回顾了猪湾事件、古巴导弹危机等重要历史时刻。                United Press International                这张1957年的照片被认为是现存的唯一一张菲德尔·卡斯特罗在秘密丛林基地的图像。                                    Miguel Vinas/Prensa Latina, via Agence France-Presse                    约1500位古巴流亡人士被美国中央情报局训练...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21chinawaist/" target="nyt-mirror">“A4腰”爆红中国网络，炫瘦狂潮惹争议</a>
 </h2>
 <p>在中国社交媒体上，一些人贴出用一张竖立的A4纸遮挡自己腰部的照片，以吹嘘自己的腰身窈窕，“A4腰”瞬间席卷网络。但女权主义者批评这是一种不健康的女性魅力观。                Courtesy of Ms. Liu                一位不愿具名的24岁中国学生举着一张纸，以显示自己的纤腰。                                    Zheng Churan                    女权主义者郑楚然贴出一张照片，照片中她将一张纸横放腰部，纸上写着：“身体不需要凝视。我爱我肥腰。”                    北京——最...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21chinaren/" target="nyt-mirror">中共因任志强事件遭遇党内外激烈反弹</a>
-</h2>
-<p>任志强在微博被删事件后意外获得中共内外众多支持，中央党校教授发文反对对其进行“政治审判”。任志强与王岐山的关系也引发了中共高层分化或暗斗的猜测。                Color China Photo, via Associated Press                在嘲笑习近平领导下的中国政治向独裁主义转向后，任志强被称为一名信仰资本主义的叛徒。但记者、学者和党内人士为其辩护。                                    Lintao Zhang/Getty Images                    3月，中国国家主席习近平（中）与中共反...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
