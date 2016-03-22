@@ -28,7 +28,7 @@
 比利时联邦检察官在一份声明中表示，三起爆炸事件都是恐怖袭击，其中至少一起发生在机场的爆炸是由自杀炸弹客所为。支持极端组织"伊斯兰国"（IS）的阿玛克通讯社（AMAQ）报道称，"IS战士周二以炸弹腰带和器材，在比利时首都布鲁塞尔的机场及市中心地铁制造爆炸"。</p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHim?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：批评的任务非你莫属</a>
 </h2>
@@ -61,7 +61,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHdE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李光耀逝世一周年 新加坡人缅怀之情未减</a>
 </h2>
@@ -175,7 +175,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHNq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016博鳌年会—数亮点、表信心</a>
 </h2>
@@ -477,7 +477,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHFv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻马里军事培训人员遭袭击</a>
 </h2>
