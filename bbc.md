@@ -27,7 +27,7 @@
 </h2>
 <p>美国最大和造价最高的驱逐舰——“朱姆沃尔特号”星期一（3月21日）出海进行最后的建造海试，然后将交给美国海军验收。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160322_china_boao_forum_hainan_economics" target="bbc-mirror">博鳌亚洲论坛开幕 “新增长点”主导议程</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>这批钚共有331公斤，冷战时期由美英法提供给日本，用于高速反应堆实验。这是日方首次依据协议实施归还。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_obama" target="bbc-mirror">美国总统奥巴马同古巴总统卡斯特罗会谈</a>
 </h2>
