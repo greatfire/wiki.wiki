@@ -38,13 +38,19 @@
 </h2>
 <p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22prexy/" target="nyt-mirror">奥巴马：制裁古巴不符合我们的利益</a>
 </h2>
 <p>奥巴马在哈瓦那讲话，称相信对古巴的经济制裁会结束，但承认两国在民主和人权领域还有分歧。古巴领导人卡斯特罗接受记者提问时否认该国有政治犯。                Stephen Crowley/The New York Times                奥巴马和古巴总统劳尔·卡斯特罗本周一举行了联合新闻发布会。                                    Stephen Crowley/The New York Times                    周日，古巴民众聚集在哈瓦那街头，试图一睹奥巴马总统及其家人的风采。              ...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160318/tc18zimmer/" target="nyt-mirror">人类原来是个混血物种（英文）</a>
+</h2>
+<p>研究显示，现代人类的祖先曾与古人类的另两个分支尼安德特人和丹尼索瓦人有过繁衍行为，这种基因混合增强了我们的免疫力。（中文网欢迎读者试译本文。）                European Pressphoto Agency                尼安德特人的头骨。                摘要：根据《科学》杂志发表的一篇关于全球基因组的分析报告，现代人类的祖先曾与古人类的另两个分支尼安德特人和丹尼索瓦人有过繁衍行为，这种基因混合增强了我们的免疫力。The ancestors of modern humans interbred with Neanderthals and an...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22belgium/" target="nyt-mirror">比利时布鲁塞尔遭遇恐怖袭击多人死伤</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160321/c21orenstein/" target="nyt-mirror">别让色情片成为女孩的性教育老师</a>
 </h2>
 <p>我们认识到要在教育和职业上支持女孩“向前一步”，但在性这个最为个人化的领域，我们任由她们跌落，她们甚至只能从色情片中获得性知识。                    Malika Favre                                        有一天，我收到了一封来自21岁大四学生的邮件，说的是性方面的事情，或者倒不如说是，谈论性让她如何地难以启齿。她在初中和高中只接受过禁欲教育，除了“不要搞”之外，几乎什么都没教。她告诉我，自己的父母其实是自由派，什么问题都愿意回答，就是除了这方面。很显然，谈到性的话题的时候，他们比她本人还要坐立不安。于是她求助于色情作品。“色情...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160321/t21iht-uaesoccer/" target="nyt-mirror">阿联酋风光不再，中国卡塔尔成足坛淘金新乐园</a>
-</h2>
-<p>阿联酋曾被看做欧州和南美大牌球星在生涯末期淘金的理想去处，但现在一线老球员更多投奔美国大联盟，年轻球星则转向中国。上座率不佳，球队安于现状也让联赛渐失活力。                Ali Haider/European Pressphoto Agency                在迪拜举行的亚足联冠军杯赛期间，2015年亚洲足球先生、迪拜阿尔阿赫利俱乐部球员艾哈迈德·哈利勒（右），中国国家队球员、广州恒大足球俱乐部后卫冯潇霆争顶空中球。                阿拉伯联合酋长国阿布扎比——在国际足球赛事上，阿拉伯联合酋长国的表现看上去不错。其国家队集中了该国黄金一代球员，在...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
