@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生几十人受伤</a>
+</h2>
+<p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_ana_intelligence_gap" target="bbc-mirror">比利时连环爆炸 欧洲情报出现漏洞？</a>
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在布鲁塞尔国际机场和一个地铁站发生了爆炸，造成许多伤亡。还没有任何组织声称对比利时发生的攻击负责。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_taiwan_fishing_indonesia" target="bbc-mirror">印度尼西亚开枪驱赶台湾渔船 台官方盼厘清真相</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_donald_trump" target="bbc-mirror">美国大选：谁会相信共和党初选参选人特朗普？</a>
 </h2>
 <p>“相信我。”特朗普（Donald Trump）把脑袋歪向一边，嘴巴抿成一条线，尴尬地笑着。“喔，相信我吧。”</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">比利时首都机场发生两宗爆炸案</a>
-</h2>
-<p>比利时首都布鲁塞尔的机场发生两宗爆炸案。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
