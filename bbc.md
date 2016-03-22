@@ -99,7 +99,7 @@
 </h2>
 <p>在布鲁塞尔国际机场和一个地铁站发生了爆炸，造成许多伤亡。还没有任何组织声称对比利时发生的攻击负责。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_taiwan_fishing_indonesia" target="bbc-mirror">印度尼西亚开枪驱赶台湾渔船 台官方盼厘清真相</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
 </h2>
