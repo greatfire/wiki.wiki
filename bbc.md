@@ -57,7 +57,7 @@
 </h2>
 <p>中国河南省假冒、掉包学历的“王娜娜事件”调查日前结束，不过舆论未有平息，要求当局彻查根本原因，及补救被冒名者的伤害。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_trump_advisers" target="bbc-mirror">美国大选：特朗普公布竞选团队国际事务顾问名单</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>iPhone SE不像5c那样，没有采用廉价的鲜艳色彩系列，这让新产品看上去仍然是高端产品，只不过小一点罢了。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160321_china_scotland_investment" target="bbc-mirror">中企投资100亿英镑在苏格兰建基础设施</a>
 </h2>
