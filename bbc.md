@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_maelbeek_metro_blast" target="bbc-mirror">视频：布鲁塞尔马尔比克地铁爆炸后现场</a>
+</h2>
+<p>布鲁塞尔马尔比克地铁爆炸后现场</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_brussels_bombs_europe" target="bbc-mirror">比利时连环爆炸 欧洲进入警戒</a>
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
 </h2>
@@ -50,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少21人死亡</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全线警戒</a>
+</h2>
+<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -117,25 +129,13 @@
 </h2>
 <p>美国最大和造价最高的驱逐舰——“朱姆沃尔特号”星期一（3月21日）出海进行最后的建造海试，然后将交给美国海军验收。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160322_china_boao_forum_hainan_economics" target="bbc-mirror">博鳌亚洲论坛开幕 “新增长点”主导议程</a>
 </h2>
 <p>亚洲各国如何引导经济产业的结构性调整、强化区域经济互通与合作、提升基础设施投入和创新科技能力，将成为2016年博鳌亚洲论坛年会的焦点。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_cn_hku_ugc_hkusu" target="bbc-mirror">港大来稿：港大内地生拒交学生会会费事件小记</a>
-</h2>
-<p>就这样，港大内地生群体对学生会选举沟通机制、必然会员制与政治方向积攒的不满，因新会长的一句言论小小地喷发，又归于沈寂。但这股不满的暗流，也许何时又会喷涌而出？</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_apple_new_versions" target="bbc-mirror">苹果公司推出新款小型iPhone和iPad Pro</a>
-</h2>
-<p>iPhone SE不像5c那样，没有采用廉价的鲜艳色彩系列，这让新产品看上去仍然是高端产品，只不过小一点罢了。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
