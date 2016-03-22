@@ -33,7 +33,7 @@
 </h2>
 <p>尼泊尔与中国签署10项协议，其中包括在两国间建设铁路的计划，这样可以使尼泊尔与第三国开展进出口业务完全摆脱对印度港口的依赖。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_japan_us_nuclear" target="bbc-mirror">英船抵日运331公斤钚至美 可造50枚核弹</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在跨国酒店管理公司万豪国际提升并购喜达屋的报价后，喜达屋表示已同意接受万豪的方案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
 </h2>
