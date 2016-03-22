@@ -21,13 +21,13 @@
 </h2>
 <p>布鲁塞尔马尔比克地铁爆炸后现场</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_brussels_bombs_europe" target="bbc-mirror">比利时连环爆炸 欧洲进入警戒</a>
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
 </h2>
