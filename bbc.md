@@ -21,7 +21,7 @@
 </h2>
 <p>英国在港口、边界和机场加强了安全措施，尽管警方和政府负责人坚持声称目前没有得到英国会成为攻击目标的具体情报。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_hongkong_media_freedom" target="bbc-mirror">港新闻自由指数连年下跌 媒体自我审查严重</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussel_explosions_general" target="bbc-mirror">布鲁塞尔连环爆炸：我们知道的是什么？</a>
 </h2>
