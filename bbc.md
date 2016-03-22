@@ -27,7 +27,7 @@
 </h2>
 <p>“相信我。”特朗普（Donald Trump）把脑袋歪向一边，嘴巴抿成一条线，尴尬地笑着。“喔，相信我吧。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">比利时首都机场发生两宗爆炸案</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>亚洲各国如何引导经济产业的结构性调整、强化区域经济互通与合作、提升基础设施投入和创新科技能力，将成为2016年博鳌亚洲论坛年会的焦点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_cn_hku_ugc_hkusu" target="bbc-mirror">港大来稿：港大内地生拒交学生会会费事件小记</a>
 </h2>
