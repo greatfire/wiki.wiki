@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160322/t22applehearing/" target="nyt-mirror">破解iPhone，美国政府可能不再需要苹果帮忙</a>
+</h2>
+<p>围绕苹果产品隐私保护的争议出现新转机：美国司法部说，可能有办法通过第三方手段进入恐怖分子嫌犯的iPhone，因此可能不再需要苹果的配合了。                Marcio Jose Sanchez/Associated Press                苹果CEO蒂姆·D·库克称，公司不想在解锁iPhone问题上与政府形成对峙，但也不会退缩。                加利福尼亚州里弗赛德——美国司法部(Justice Department)取消了原定于周二的一场听证会。该听证会的主题是，是否应该强迫苹果(Apple)协助调查人员进入一部iPhone。那部iPhone的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马历史性访问古巴，破冰之旅不平坦</a>
 </h2>
 <p>奥巴马抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                                                    The New York Times                                        奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊人的政策逆转的结果。两国的隔阂是冷战的最...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160320/c20crash/" target="nyt-mirror">阿联酋客机在俄坠毁无人生还，或因强风失事</a>
 </h2>
 <p>运营商系廉价航空迪拜航空，55名乘客及七名机组成员遇难。初步调查称，机组人员失误、技术故障、不利天气条件等都可能造成坠机。航空安全专家称风切变可能是原因之一。                Agence France-Presse — Getty Images                周六，迪拜航空公司的一架客机在顿河畔罗斯托夫坠毁，机上62人全部遇难。图为应急人员和法证调查人员在检查飞机残骸。                                    Associated Press                    俄罗斯南部的顿河畔罗斯托夫市，遇难者亲属在机场。  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160320/c20chinaslogan/" target="nyt-mirror">文革遗迹：新疆戈壁上的巨型毛时代标语</a>
-</h2>
-<p>中国独立导演雎安奇在新片《大字》中，用无人机拍摄了新疆戈壁上用碎石堆积成的巨型“毛主席万岁”等标语。这些碎石曾是航标，雎安奇却从中看到了“乌托邦的幻灭”。                Courtesy of Ju Anqi                1968年在中国东部新疆地区一所军事航空学院附近，人们清理泥土和碎石，形成作为航标的毛式口号字样，“为人民服务”是五个口号航标之一。                                    Courtesy of Ju Anqi                    《大字》导演雎安奇。                    一...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
