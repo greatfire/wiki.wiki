@@ -21,7 +21,7 @@
 </h2>
 <p>路透社援引一位美国官员的消息称，联合国当地时间周一决定将4艘货轮从制裁朝鲜的黑名单中除名。早前中国方面对此提出申请，并保证这4艘货轮将不再雇佣朝鲜船员。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_imposter_fake_id" target="bbc-mirror">“王娜娜”事件惹关注：调查未能平息疑问</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普公布他的国际事务团队人选。具有争议的退伍军官及中东专家成为焦点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_uss_zumwalt_builder_trials" target="bbc-mirror">美国最大隐形驱逐舰进行最后建造海试</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>苏格兰首席部长斯特金与中国中铁三局集团有限公司和中富（英国）集团签订谅解备忘录，宣布中企将总共投资100亿英镑开发综合型基础设施项目建设。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_press_conferemce" target="bbc-mirror">奥巴马：美古虽有分歧 双方仍向前迈进</a>
 </h2>
