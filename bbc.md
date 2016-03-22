@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_brussels_bombs_europe" target="bbc-mirror">比利时连环爆炸 欧洲进入警戒</a>
+</h2>
+<p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
+</h2>
+<p>涉及中国多个省市的9家药品批发企业因涉嫌山东“问题疫苗”案被通报。调查结果将于3月25日前上报国家药品监管总局。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_brussels_airport" target="bbc-mirror">视频：布鲁塞尔机场连环爆炸人们逃离瞬间</a>
 </h2>
 <p>布鲁塞尔机场连环爆炸人们逃离瞬间</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_apple_new_versions" target="bbc-mirror">苹果公司推出新款小型iPhone和iPad Pro</a>
 </h2>
 <p>iPhone SE不像5c那样，没有采用廉价的鲜艳色彩系列，这让新产品看上去仍然是高端产品，只不过小一点罢了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160321_china_scotland_investment" target="bbc-mirror">中企投资100亿英镑在苏格兰建基础设施</a>
-</h2>
-<p>苏格兰首席部长斯特金与中国中铁三局集团有限公司和中富（英国）集团签订谅解备忘录，宣布中企将总共投资100亿英镑开发综合型基础设施项目建设。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_press_conferemce" target="bbc-mirror">奥巴马：美古虽有分歧 双方仍向前迈进</a>
-</h2>
-<p>美国总统奥巴马和古巴总统劳尔·卡斯特罗都表示，两国关系现在具有向前发展的动力，但双方仍然存在许多分歧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
