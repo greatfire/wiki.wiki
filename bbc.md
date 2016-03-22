@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussel_explosions_general" target="bbc-mirror">布鲁塞尔连环爆炸：我们知道的是什么？</a>
+</h2>
+<p>在布鲁塞尔国际机场和一个地铁站发生了爆炸，造成许多伤亡。还没有任何组织声称对比利时发生的攻击负责。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_maelbeek_metro_blast" target="bbc-mirror">视频：布鲁塞尔马尔比克地铁爆炸后现场</a>
 </h2>
 <p>布鲁塞尔马尔比克地铁爆炸后现场</p>
@@ -60,6 +66,12 @@
 	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全线警戒</a>
+</h2>
+<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全面警戒</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
 <p>
@@ -124,18 +136,6 @@
 <p>美国共和党总统参选人特朗普公布他的国际事务团队人选。具有争议的退伍军官及中东专家成为焦点。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_uss_zumwalt_builder_trials" target="bbc-mirror">美国最大隐形驱逐舰进行最后建造海试</a>
-</h2>
-<p>美国最大和造价最高的驱逐舰——“朱姆沃尔特号”星期一（3月21日）出海进行最后的建造海试，然后将交给美国海军验收。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160322_china_boao_forum_hainan_economics" target="bbc-mirror">博鳌亚洲论坛开幕 “新增长点”主导议程</a>
-</h2>
-<p>亚洲各国如何引导经济产业的结构性调整、强化区域经济互通与合作、提升基础设施投入和创新科技能力，将成为2016年博鳌亚洲论坛年会的焦点。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
