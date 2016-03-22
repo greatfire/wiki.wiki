@@ -111,13 +111,13 @@
 </h2>
 <p>布鲁塞尔机场连环爆炸人们逃离瞬间</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160322_hkreview_environment_bussiness" target="bbc-mirror">香港观察：气候变化——绿色的责任与商机</a>
 </h2>
 <p>谈起中国环保，港人似乎都没有信心，一是想到北京、上海的雾霾，也会想起珠三角黑烟冒起，污染了这个香江。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少13人死亡</a>
 </h2>
