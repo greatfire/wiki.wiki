@@ -21,7 +21,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普公布他的国际事务团队人选。具有争议的退伍军官及中东专家成为焦点。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_uss_zumwalt_builder_trials" target="bbc-mirror">美国最大隐形驱逐舰进行最后建造海试</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马和古巴总统劳尔·卡斯特罗都表示，两国关系现在具有向前发展的动力，但双方仍然存在许多分歧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_nepal_trade" target="bbc-mirror">尼泊尔总理首次访华 中方采纳中尼铁路提案</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在跨国酒店管理公司万豪国际提升并购喜达屋的报价后，喜达屋表示已同意接受万豪的方案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_savchenko_trial" target="bbc-mirror">俄审判乌克兰飞行员 即将作出最后判决</a>
 </h2>
