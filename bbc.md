@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少13人死亡</a>
+</h2>
+<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少21人死亡</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>“相信我。”特朗普（Donald Trump）把脑袋歪向一边，嘴巴抿成一条线，尴尬地笑着。“喔，相信我吧。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">比利时首都机场发生两宗爆炸案</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>亚洲各国如何引导经济产业的结构性调整、强化区域经济互通与合作、提升基础设施投入和创新科技能力，将成为2016年博鳌亚洲论坛年会的焦点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_cn_hku_ugc_hkusu" target="bbc-mirror">港大来稿：港大内地生拒交学生会会费事件小记</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_nepal_trade" target="bbc-mirror">尼泊尔总理首次访华 中方采纳中尼铁路提案</a>
 </h2>
 <p>尼泊尔与中国签署10项协议，其中包括在两国间建设铁路的计划，这样可以使尼泊尔与第三国开展进出口业务完全摆脱对印度港口的依赖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_japan_us_nuclear" target="bbc-mirror">英船抵日运331公斤钚至美 可造50枚核弹</a>
-</h2>
-<p>这批钚共有331公斤，冷战时期由美英法提供给日本，用于高速反应堆实验。这是日方首次依据协议实施归还。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
