@@ -38,13 +38,19 @@
 </h2>
 <p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22prexy/" target="nyt-mirror">奥巴马：制裁古巴不符合我们的利益</a>
 </h2>
 <p>奥巴马在哈瓦那讲话，称相信对古巴的经济制裁会结束，但承认两国在民主和人权领域还有分歧。古巴领导人卡斯特罗接受记者提问时否认该国有政治犯。                Stephen Crowley/The New York Times                奥巴马和古巴总统劳尔·卡斯特罗本周一举行了联合新闻发布会。                                    Stephen Crowley/The New York Times                    周日，古巴民众聚集在哈瓦那街头，试图一睹奥巴马总统及其家人的风采。              ...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160322/t22jackson/" target="nyt-mirror">迈克尔·杰克逊的财产再回高峰</a>
+</h2>
+<p>几十年前，披头士乐队的保罗·麦卡特尼建议迈克尔·杰克逊投资音乐版权。现在，这笔投资仍为他带来意外之财。根据其遗产委员会的数据，杰克逊的个人财富再度超过十亿美元。                Bettmann/Corbis                保罗·麦卡特尼与迈克尔·杰克逊，摄于1983年。杰克逊听了这位朋友的建议，投资歌曲版权。                这又是音乐界的一个老故事了：几十年前，迈克尔·杰克逊(Michael Jackson)从保罗·麦卡特尼(Paul McCartney)口中得到一个极为明智的投资建议。那是80年代初的事，麦卡特尼给杰克逊看了一个笔记本，上面都是...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health-research/20160322/t22well-pay/" target="nyt-mirror">研究证实男矮、女胖收入往往更低</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160321/t21readingdata/" target="nyt-mirror">你的阅读行为，出版商都看在眼里</a>
 </h2>
 <p>多少人会把一本书一口气读完？是否50岁以上的女读者比年轻的男士更有可能读完这本书？一家英国公司开始帮助出版商搜集这样的数据，或许这将从根本上改变书籍的创作。                Melinda Sue Gordon                2011年比利·比恩的传记电影《点球成金》剧照。布拉德·皮特饰演主角。                安德鲁·隆伯格（Andrew Rhomberg）想要成为图书界的比利·比恩（Billy Beane，曾任美国职棒大联盟奥克兰运动家球队的总经理，利用棒球统计学的数据作为决策依据，带领运动家队以少许经费立足于美国职棒大联盟——译注）。迈克尔·路...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160321/t21xp-banksy/" target="nyt-mirror">罪犯追踪技术锁定涂鸦艺术家班克西身份</a>
-</h2>
-<p>街头艺术家班克西的身份一直是个谜。而每日邮报称科学家用一种本是追踪罪犯的法医学技术，锁定了一名可能是班克西的“嫌疑人”。尽管此人矢口否认，但邮报仍不改口。                Peter Macdiarmid/Getty Images                伦敦一家折扣店“一磅店”的墙上，一张被认为是班克西所创作的模板印刷图案，上面画着一个穷孩子用缝纫机做英国国旗。                                    Steven Le Comber                    研究者们把班克西在伦敦的艺术作品地点（红点）以及和甘宁汉有关的地点（蓝...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
