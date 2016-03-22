@@ -21,7 +21,7 @@
 </h2>
 <p>美国负责军控和全球安全事务的副国务卿高特莫勒说，在韩国部署这个导弹防御系统完全是为了针对朝鲜，而不是针对中国。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_obama_cuba_speech" target="bbc-mirror">奥巴马：访问古巴是为埋葬最后的冷战</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>涉及中国多个省市的9家药品批发企业因涉嫌山东“问题疫苗”案被通报。调查结果将于3月25日前上报国家药品监管总局。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_brussels_airport" target="bbc-mirror">视频：布鲁塞尔机场连环爆炸人们逃离瞬间</a>
 </h2>
