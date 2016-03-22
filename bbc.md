@@ -21,7 +21,7 @@
 </h2>
 <p>布鲁塞尔马尔比克地铁爆炸后现场</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_brussels_bombs_europe" target="bbc-mirror">比利时连环爆炸 欧洲进入警戒</a>
 </h2>
