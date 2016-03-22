@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_trump_advisers" target="bbc-mirror">美国大选：特朗普公布竞选团队国际事务顾问名单</a>
+</h2>
+<p>美国共和党总统参选人特朗普公布他的国际事务团队人选。具有争议的退伍军官及中东专家成为焦点。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_uss_zumwalt_builder_trials" target="bbc-mirror">美国最大隐形驱逐舰进行最后建造海试</a>
 </h2>
 <p>美国最大和造价最高的驱逐舰——“朱姆沃尔特号”星期一（3月21日）出海进行最后的建造海试，然后将交给美国海军验收。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>正在古巴访问的美国总统奥巴马同古巴总统劳尔·卡斯特罗举行了会谈。会谈后，两位领导人将举行联合记者会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160321_marriott_starwood_anbang" target="bbc-mirror">万豪加价竞购喜达屋　安邦面临出局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160321_fooc_russia_withdraw_syria" target="bbc-mirror">记者来鸿：普京突然撤军打的什么算盘？</a>
 </h2>
 <p>普京让世界大吃一惊。俄军达到目的荣耀而归？缺钱无奈撤退？对阿萨德失去耐心了？其实，今后莫斯科再要增兵也还是易如反掌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_north_korea_missile" target="bbc-mirror">朝鲜再次向日本海发射疑似短程导弹</a>
-</h2>
-<p>韩国军方表示，朝鲜再次向朝鲜半岛东面海域发射数枚疑似短程导弹，并落入日本海。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
