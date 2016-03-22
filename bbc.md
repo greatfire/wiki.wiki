@@ -27,7 +27,7 @@
 </h2>
 <p>剑桥的房价自2010年以来上涨了50%，房价飙升的推手之一是中国买主。剑桥人又如何看待中国人的一往情深？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_savchenko_verdict_guilty" target="bbc-mirror">俄法庭对乌克兰飞行员 作出有罪判决</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>布鲁塞尔机场连环爆炸人们逃离瞬间</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160322_hkreview_environment_bussiness" target="bbc-mirror">香港观察：气候变化——绿色的责任与商机</a>
 </h2>
 <p>谈起中国环保，港人似乎都没有信心，一是想到北京、上海的雾霾，也会想起珠三角黑烟冒起，污染了这个香江。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少13人死亡</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国联邦调查局（FBI）或许已找到方法破解去年12月加州枪击案疑犯的iPhone，并不需要苹果的支援。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_donald_trump" target="bbc-mirror">美国大选：谁会相信共和党初选参选人特朗普？</a>
 </h2>
