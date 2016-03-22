@@ -28,7 +28,7 @@
 比利时联邦检察官在一份声明中表示，三起爆炸事件都是恐怖袭击，其中至少一起发生在机场的爆炸是由自杀炸弹客所为。支持极端组织"伊斯兰国"（IS）的阿玛克通讯社（AMAQ）报道称，"IS战士周二以炸弹腰带和器材，在比利时首都布鲁塞尔的机场及市中心地铁制造爆炸"。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHim?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：批评的任务非你莫属</a>
 </h2>
@@ -61,7 +61,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHdE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李光耀逝世一周年 新加坡人缅怀之情未减</a>
 </h2>
@@ -299,7 +299,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHLF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场发生爆炸 造成多人死亡</a>
 </h2>
@@ -435,7 +435,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHJB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季或在缅甸新内阁中任职</a>
 </h2>
