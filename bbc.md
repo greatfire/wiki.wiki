@@ -21,7 +21,7 @@
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_apple_court" target="bbc-mirror">加州枪击案： FBI或毋须苹果协助就能解开疑犯iPhone</a>
 </h2>
