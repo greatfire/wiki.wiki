@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸</a>
+</h2>
+<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_apple_court" target="bbc-mirror">加州枪击案： FBI或毋须苹果协助就能解开疑犯iPhone</a>
 </h2>
 <p>美国联邦调查局（FBI）或许已找到方法破解去年12月加州枪击案疑犯的iPhone，并不需要苹果的支援。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>路透社援引一位美国官员的消息称，联合国当地时间周一决定将4艘货轮从制裁朝鲜的黑名单中除名。早前中国方面对此提出申请，并保证这4艘货轮将不再雇佣朝鲜船员。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_imposter_fake_id" target="bbc-mirror">“王娜娜”事件惹关注：调查未能平息疑问</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普公布他的国际事务团队人选。具有争议的退伍军官及中东专家成为焦点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_uss_zumwalt_builder_trials" target="bbc-mirror">美国最大隐形驱逐舰进行最后建造海试</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_shenzhen_airport_red_alert" target="bbc-mirror">中国颁布红色预警处理深圳机场航班延迟</a>
 </h2>
 <p>星期一（21日），深圳机场一度曾颁布红色警报，以对付由于班机延迟或取消而情绪愤怒的乘客。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_xi_xiaoxing_latest" target="bbc-mirror">美国不再以新指控起诉华裔教授郗小星</a>
-</h2>
-<p>美国天普大学华裔教授郗小星的律师周三（21日）表示，美国联邦检控人员将不再对郗小星提出新的指控和搜集新的证据。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
