@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health-research/20160322/t22well-pay/" target="nyt-mirror">研究证实男矮、女胖收入往往更低</a>
+</h2>
+<p>英国的研究人员在对近12万名男性和女性进行研究之后发现，男性个子高与高收入相关，而女性超重则与低收入相关。换而言之，身高和体重可能与薪酬有直接的因果关系。                iStock                                男性高收入与个子高相关，而女性低收入则与超重相关。一项新研究显示，身高和体重可能与薪酬有直接的因果关系。该研究采用了孟德尔随机化方法(Mendelian randomization)来证明基因遗传决定的身高和体重可直接影响物质上的成功。孟德尔随机化方法是一种遗传学技术，可以帮助人们明确人类性状之间的因果关系。英国的研究人员研究了共计11...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160322/t22bitmoji/" target="nyt-mirror">你买不起的品牌时装，你的Bitmoji可以</a>
+</h2>
+<p>MK、CK、Rodarte…一些现实中你可能买不起的T台款，Bitmoji的虚拟小人却可以免费穿上。设计师除了给真人设计服装，Bitmoji小人的新款也不能落下。                Left, Michael Kovac/Getty Images for ELLE; right, Nowfashion                Calvin Klein2015年秋季时装秀上的一个造型（右）。去年10月，女演员阿什莉·曼德薇（左）身穿这身造型亮相。Bitmoji也推出了这个造型的虚拟版（中）。                你是否很想知道时装设计师们是如何保持自己的节奏的：秋装、...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22stay/" target="nyt-mirror">开放私营经济能留住向往美国的古巴人吗？</a>
 </h2>
 <p>为了挽救垂死的经济，古巴允许民众开办私营企业，但仍有成千上万人选择北上移居美国，这令人怀疑民众对经济改革的信心。不过，一个日益扩大的创业者群体却选择了留守。                Mauricio Lima for The New York Times                图片背景中的安东尼奥尼和桑德拉·卡马乔·罗德里格斯夫妇，给他们位于哈瓦那的烘焙店起名“炉灶兄弟”，意指他们在这家店成功开业之前为磨练手艺而烤焦的所有饼干。                                    Mauricio Lima for The New York Times     ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160321/t21xp-banksy/" target="nyt-mirror">罪犯追踪技术锁定涂鸦艺术家班克西身份</a>
 </h2>
 <p>街头艺术家班克西的身份一直是个谜。而每日邮报称科学家用一种本是追踪罪犯的法医学技术，锁定了一名可能是班克西的“嫌疑人”。尽管此人矢口否认，但邮报仍不改口。                Peter Macdiarmid/Getty Images                伦敦一家折扣店“一磅店”的墙上，一张被认为是班克西所创作的模板印刷图案，上面画着一个穷孩子用缝纫机做英国国旗。                                    Steven Le Comber                    研究者们把班克西在伦敦的艺术作品地点（红点）以及和甘宁汉有关的地点（蓝...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160321/t21well-greenery/" target="nyt-mirror">研究发现绿色植物的照片也能为人减压</a>
-</h2>
-<p>享受绿意盎然的自然环境可以减轻焦虑——大家都明白。但是，如果你没有机会每天待在户外，也没关系。研究者发现，观看绿色植物的照片也能起到缓解压力的效果。                Illustration by Sarah Illenberger                                越来越多的研究表明，在阳光灿烂、绿意盎然的自然环境中度过更多时光的人比其他人更快乐、更健康。例如，斯坦福大学(Stanford)去年的一项研究发现，与在繁忙的街道散步相比，年轻人在校园草地散步一小时后，焦虑水平更低，在工作记忆测试中的表现也更好。不过，我们对人在绿色环境中活动时身体里的确切...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马抵达古巴，破冰之旅不平坦</a>
-</h2>
-<p>奥巴马今日抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                奥巴马抵达哈瓦那国际机场。                                    The New York Times                                        哈瓦那——奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
