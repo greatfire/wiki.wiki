@@ -32,7 +32,7 @@
 </h2>
 <p>维拉马丁当地居民原本料想，对马德雷拉城堡的修复会让这座侧卧在山脊上的古迹恢复中世纪的荣光。但结果带来的却是困惑、嘲笑和不满。（中文网欢迎读者试译本文。）                Museum of Villamartín                修复后的马德雷拉城堡                                    Museum of Villamartín                    修复前的马德雷拉城堡                    摘要：居住在西班牙南部维拉马丁的居民原本料想，对当地马德雷拉城堡(Matrera Castle)的修复会让这...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160322/c22poll/" target="nyt-mirror">共和党选民厌恶粗俗选战，但支持特朗普</a>
 </h2>
