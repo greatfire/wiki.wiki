@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_apple_court" target="bbc-mirror">加州枪击案： FBI或毋须苹果协助就能解开疑犯iPhone</a>
+</h2>
+<p>美国联邦调查局（FBI）或许已找到方法破解去年12月加州枪击案疑犯的iPhone，并不需要苹果的支援。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_donald_trump" target="bbc-mirror">美国大选：谁会相信共和党初选参选人特朗普？</a>
 </h2>
 <p>“相信我。”特朗普（Donald Trump）把脑袋歪向一边，嘴巴抿成一条线，尴尬地笑着。“喔，相信我吧。”</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">比利时首都机场发生两宗爆炸案</a>
 </h2>
 <p>比利时首都布鲁塞尔的机场发生两宗爆炸案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">布鲁塞尔连环爆炸 机场疏散地铁关闭</a>
+</h2>
+<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中两起在机场，第三宗在市中心的地铁站。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_xi_xiaoxing_latest" target="bbc-mirror">美国不再以新指控起诉华裔教授郗小星</a>
 </h2>
 <p>美国天普大学华裔教授郗小星的律师周三（21日）表示，美国联邦检控人员将不再对郗小星提出新的指控和搜集新的证据。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160321_cr_xi_jinping_new_culture_revolution" target="bbc-mirror">点评中国：歌颂习近平　但发动不了“新文革”</a>
-</h2>
-<p>习近平与毛泽东不同，习是政治实用主义。所谓实用，就是建立个人威权，成为党中央绝对核心，沿用毛泽东的方式，让百姓成为毛时代那样的顺民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_cuba_6_sticking_points" target="bbc-mirror">分析：美国与古巴关系的六大难点</a>
-</h2>
-<p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
