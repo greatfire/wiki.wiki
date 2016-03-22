@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_imposter_fake_id" target="bbc-mirror">“王娜娜”事件惹关注：调查未能平息疑问</a>
+</h2>
+<p>中国河南省假冒、掉包学历的“王娜娜事件”调查日前结束，不过舆论未有平息，要求当局彻查根本原因，及补救被冒名者的伤害。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_trump_advisers" target="bbc-mirror">美国大选：特朗普公布竞选团队国际事务顾问名单</a>
 </h2>
 <p>美国共和党总统参选人特朗普公布他的国际事务团队人选。具有争议的退伍军官及中东专家成为焦点。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马和古巴总统劳尔·卡斯特罗都表示，两国关系现在具有向前发展的动力，但双方仍然存在许多分歧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_nepal_trade" target="bbc-mirror">尼泊尔总理首次访华 中方采纳中尼铁路提案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_indonesia_fishing_protest" target="bbc-mirror">印尼就越界捕捞召中国外交官提出抗议</a>
 </h2>
 <p>印度尼西亚周一召见了中国的外交代办提出强烈抗议，此前发生了中国渔船在属于印尼专属经济区的海域捕捞引发对峙的事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160321_fooc_russia_withdraw_syria" target="bbc-mirror">记者来鸿：普京突然撤军打的什么算盘？</a>
-</h2>
-<p>普京让世界大吃一惊。俄军达到目的荣耀而归？缺钱无奈撤退？对阿萨德失去耐心了？其实，今后莫斯科再要增兵也还是易如反掌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
