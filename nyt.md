@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160322/t22funereal/" target="nyt-mirror">葬礼上的乌龙：躺在棺木中的不是妈妈</a>
+</h2>
+<p>麦克唐纳女士去世了，她的8个儿子在葬礼上却没有发现，棺木中的并不是自己的母亲。她10岁大的孙子曾说“那不是奶奶”，大人们却说，人死之后样子看起来会有些不同。                Edwin J. Torres for The New York Times                勒鲁瓦·麦克唐纳在其位于哈莱姆的家附近。一家殡仪馆错将另一名女士的遗体当成了他母亲。                                    Richard McDonald                    去年12月，摆放在联合浸礼会教堂内、被家庭成员当做瓦尔-让·麦克唐纳夫人的遗...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22prexy/" target="nyt-mirror">奥巴马：制裁古巴不符合我们的利益</a>
 </h2>
 <p>奥巴马在哈瓦那讲话，称相信对古巴的经济制裁会结束，但承认两国在民主和人权领域还有分歧。古巴领导人卡斯特罗接受记者提问时否认该国有政治犯。                Stephen Crowley/The New York Times                奥巴马和古巴总统劳尔·卡斯特罗本周一举行了联合新闻发布会。                                    Stephen Crowley/The New York Times                    周日，古巴民众聚集在哈瓦那街头，试图一睹奥巴马总统及其家人的风采。              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22belgium/" target="nyt-mirror">比利时发生爆炸，布鲁塞尔机场关停</a>
 </h2>
 <p>比利时布鲁塞尔机场发生两起爆炸，进出港都已暂停。爆炸原因和伤亡情况暂时不明。自从11月巴黎恐怖袭击之后，比利时已经成为反恐调查的焦点。当地时间早上8点，比利时布鲁塞尔机场发生两起爆炸，机场被迫采取了疏散措施。目前进出港都已暂停。爆炸来源暂时不明，也没有确切的伤亡情况报告。社交媒体上传播的图片上，可以看到机场出发大厅上空升起浓烟，窗户被炸碎。机场管理人员在Twitter上警告人们远离现场。自从11月巴黎恐怖袭击之后，比利时已经成为反恐调查的焦点。当时的袭击造成130人死亡。根据《纽约时报》记者ALISSA J. RUBIN报道编译。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160322/t22applehearing/" target="nyt-mirror">破解iPhone，美国政府可能不再需要苹果帮忙</a>
-</h2>
-<p>围绕苹果产品隐私保护的争议出现新转机：美国司法部说，可能有办法通过第三方手段进入恐怖分子嫌犯的iPhone，因此可能不再需要苹果的配合了。                Marcio Jose Sanchez/Associated Press                苹果CEO蒂姆·D·库克称，公司不想在解锁iPhone问题上与政府形成对峙，但也不会退缩。                加利福尼亚州里弗赛德——美国司法部(Justice Department)取消了原定于周二的一场听证会。该听证会的主题是，是否应该强迫苹果(Apple)协助调查人员进入一部iPhone。那部iPhone的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
