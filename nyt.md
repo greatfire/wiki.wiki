@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22belgium/" target="nyt-mirror">比利时布鲁塞尔遭遇恐怖袭击多人死伤</a>
+</h2>
+<p>布鲁塞尔机场及市区地铁发生连环爆炸，至少已造成28人死亡，30人受伤。官员称机场爆炸中至少有一起由自杀式炸弹引发。比利时已将安全级别提升到最高。                Ketevan Kardava, via Associated Press                周二早间，消息称布鲁塞尔机场发生两起爆炸，机场实行疏散。                                    Daniela Schwarzer, via Associated Press                    周二，爆炸后布鲁塞尔机场冒出烟雾。                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160322/c22beijing/" target="nyt-mirror">生活在地下的北京“鼠族”</a>
 </h2>
 <p>为经受核打击而设计建造的防空洞如今成北京数十万地下居民的家。被称为“鼠族”的居民多为外来务工者。政府曾宣布取缔地下室，但这些穷困的“鼠族”如何能找到容身地？                Gilles Sabrie for The New York Times                在北京的一个老防空洞里，地瓜社区中心在准备一个艺术展。                                    Gilles Sabrie for The New York Times                    郭成宝（音）是一名保安，住在地瓜社区中心上面的一个地下房间里。    ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160321/t21iht-uaesoccer/" target="nyt-mirror">阿联酋风光不再，中国卡塔尔成足坛淘金新乐园</a>
 </h2>
 <p>阿联酋曾被看做欧州和南美大牌球星在生涯末期淘金的理想去处，但现在一线老球员更多投奔美国大联盟，年轻球星则转向中国。上座率不佳，球队安于现状也让联赛渐失活力。                Ali Haider/European Pressphoto Agency                在迪拜举行的亚足联冠军杯赛期间，2015年亚洲足球先生、迪拜阿尔阿赫利俱乐部球员艾哈迈德·哈利勒（右），中国国家队球员、广州恒大足球俱乐部后卫冯潇霆争顶空中球。                阿拉伯联合酋长国阿布扎比——在国际足球赛事上，阿拉伯联合酋长国的表现看上去不错。其国家队集中了该国黄金一代球员，在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21darwin/" target="nyt-mirror">中企租借澳大利亚港口，美国担忧情报安全</a>
-</h2>
-<p>澳大利亚去年以3.61亿美元将达尔文港口租赁给一家中国公司，引发中美澳之间的地缘政治斗争。美国担心取得港口使用权便于中国刺探、搜集美国和澳大利亚的军事情报。                The New York Times                澳大利亚北领地达尔文港的经理特里·奥康纳。该港口去年10月出租给一家中国公司，租金为3.61亿美元。                                    The New York Times                    “北领地没有发展所需的资金，”当地大亨鲁宾逊表示。“澳大利亚也没有。我们需要中国这样的大玩家。”...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
