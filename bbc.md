@@ -51,7 +51,7 @@
 </h2>
 <p>布鲁塞尔马尔比克地铁爆炸后现场</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_brussels_bombs_europe" target="bbc-mirror">比利时连环爆炸 欧洲进入警戒</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>涉及中国多个省市的9家药品批发企业因涉嫌山东“问题疫苗”案被通报。调查结果将于3月25日前上报国家药品监管总局。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_brussels_airport" target="bbc-mirror">视频：布鲁塞尔机场连环爆炸人们逃离瞬间</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>领导她的政党取得缅甸大选历史性胜利的昂山素季将加入新内阁，掌管外交。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160322_fooc_drc_protect_elephant" target="bbc-mirror">记者来鸿：这是保育还是战争？</a>
 </h2>
 <p>刚果（金），保护大象俨如你死我活的游击战。偷猎者有冲锋枪、机枪、火箭筒甚至直升机。护林员的对手居然还有邻国军队！</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_apple_court" target="bbc-mirror">加州枪击案： FBI或毋须苹果协助就能解开疑犯iPhone</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>比利时首都布鲁塞尔的机场发生两宗爆炸案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
