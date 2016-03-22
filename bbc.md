@@ -45,13 +45,13 @@
 </h2>
 <p>领导她的政党取得缅甸大选历史性胜利的昂山素季将加入新内阁，掌管外交。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160322_fooc_drc_protect_elephant" target="bbc-mirror">记者来鸿：这是保育还是战争？</a>
 </h2>
 <p>刚果（金），保护大象俨如你死我活的游击战。偷猎者有冲锋枪、机枪、火箭筒甚至直升机。护林员的对手居然还有邻国军队！</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_apple_court" target="bbc-mirror">加州枪击案： FBI或毋须苹果协助就能解开疑犯iPhone</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>比利时首都布鲁塞尔的机场发生两宗爆炸案。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">布鲁塞尔连环爆炸 机场疏散地铁关闭</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中两起在机场，第三宗在市中心的地铁站。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_nkorea_sanctions_4_ships" target="bbc-mirror">制裁朝鲜：美官员称联合国解禁4艘货轮</a>
 </h2>
