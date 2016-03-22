@@ -111,7 +111,7 @@
 </h2>
 <p>iPhone SE不像5c那样，没有采用廉价的鲜艳色彩系列，这让新产品看上去仍然是高端产品，只不过小一点罢了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160321_china_scotland_investment" target="bbc-mirror">中企投资100亿英镑在苏格兰建基础设施</a>
 </h2>
