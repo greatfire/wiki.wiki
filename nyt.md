@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160322/tc22castle/" target="nyt-mirror">西班牙中世纪城堡遭遇“现代化”修复（英文）</a>
+</h2>
+<p>维拉马丁当地居民原本料想，对马德雷拉城堡的修复会让这座侧卧在山脊上的古迹恢复中世纪的荣光。但结果带来的却是困惑、嘲笑和不满。（中文网欢迎读者试译本文。）                Museum of Villamartín                修复后的马德雷拉城堡                                    Museum of Villamartín                    修复前的马德雷拉城堡                    摘要：居住在西班牙南部维拉马丁的居民原本料想，对当地马德雷拉城堡(Matrera Castle)的修复会让这...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160322/c22poll/" target="nyt-mirror">共和党选民厌恶粗俗选战，但支持特朗普</a>
 </h2>
 <p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160320/c20chinaslogan/" target="nyt-mirror">文革遗迹：新疆戈壁上的巨型毛时代标语</a>
 </h2>
 <p>中国独立导演雎安奇在新片《大字》中，用无人机拍摄了新疆戈壁上用碎石堆积成的巨型“毛主席万岁”等标语。这些碎石曾是航标，雎安奇却从中看到了“乌托邦的幻灭”。                Courtesy of Ju Anqi                1968年在中国东部新疆地区一所军事航空学院附近，人们清理泥土和碎石，形成作为航标的毛式口号字样，“为人民服务”是五个口号航标之一。                                    Courtesy of Ju Anqi                    《大字》导演雎安奇。                    一...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160320/t20ihh/" target="nyt-mirror">如何在法国普罗旺斯置业</a>
-</h2>
-<p>法国房地产因其有利汇率、低利率和价格下跌，正在成为外国人眼中颇具吸引力的投资地。2015年起普罗旺斯的住宅要价开始下降。此外没有法律限制外国人在法国购买房产。                Rebecca Marshall for The New York Times                                普罗旺斯住宅，带两座泳池390万美元（3.45亿欧元，约合人民币2544万元）这座六卧住宅建于2006年，有着普罗旺斯传统农舍的外观和布局。它在设计上采用了来自当地的建材，包括构筑门面所用的石材。此住宅坐落在卢河畔拉科尔(La Colle-sur-Loup)和圣-保罗...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
