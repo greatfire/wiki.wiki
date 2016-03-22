@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160322/c22db-starwood/" target="nyt-mirror">万豪提高报价，与安邦竞购喜达屋</a>
+</h2>
+<p>万豪国际将收购喜达屋的报价提高至136亿美元，其中增加了现金支付额及提高了违约金。喜达屋认为新方案优于安邦的收购要约，但分析人士称，安邦可能再次提价。                Marilynn K. Yee/The New York Times                万豪国际与喜达屋的合并会创立全球最大的酒店集团。                万豪国际(Marriott International)提高对喜达屋酒店及度假村国际集团(Starwood Hotels& Resorts Worldwide)的报价，增加了现金支付额、提出了更深入的协同计划并调高了违约金。但这可能还是不...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160322/c22vietnam/" target="nyt-mirror">越南独立人士竞逐国会，挑战一党专政</a>
 </h2>
 <p>包括歌手、笑星在内，今年越南有20多名独立人士参与国会选举。年轻化、多样化的独立参选人给一党专政的越南政坛带来新变化，他们希望政治公开，号召民众参与政治议程。                Quinn Ryan Mattingly for The New York Times                32岁的越南歌手玫瑰。在钢琴之上，悬挂着一幅她的竞选海报。                                    Quinn Ryan Mattingly for The New York Times                    34岁的阮庄茸将自己参选视作对政府的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160322/t22applehearing/" target="nyt-mirror">破解iPhone，美国政府可能不再需要苹果帮忙</a>
 </h2>
 <p>围绕苹果产品隐私保护的争议出现新转机：美国司法部说，可能有办法通过第三方手段进入恐怖分子嫌犯的iPhone，因此可能不再需要苹果的配合了。                Marcio Jose Sanchez/Associated Press                苹果CEO蒂姆·D·库克称，公司不想在解锁iPhone问题上与政府形成对峙，但也不会退缩。                加利福尼亚州里弗赛德——美国司法部(Justice Department)取消了原定于周二的一场听证会。该听证会的主题是，是否应该强迫苹果(Apple)协助调查人员进入一部iPhone。那部iPhone的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马历史性访问古巴，破冰之旅不平坦</a>
-</h2>
-<p>奥巴马抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                                                    The New York Times                                        奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊人的政策逆转的结果。两国的隔阂是冷战的最...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
