@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160322/c22poll/" target="nyt-mirror">共和党选民厌恶粗俗选战，但支持特朗普</a>
+</h2>
+<p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22prexy/" target="nyt-mirror">奥巴马：制裁古巴不符合我们的利益</a>
 </h2>
 <p>奥巴马在哈瓦那讲话，称相信对古巴的经济制裁会结束，但承认两国在民主和人权领域还有分歧。古巴领导人卡斯特罗接受记者提问时否认该国有政治犯。                Stephen Crowley/The New York Times                奥巴马和古巴总统劳尔·卡斯特罗本周一举行了联合新闻发布会。                                    Stephen Crowley/The New York Times                    周日，古巴民众聚集在哈瓦那街头，试图一睹奥巴马总统及其家人的风采。              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/real-estate/20160320/t20ihh/" target="nyt-mirror">如何在法国普罗旺斯置业</a>
 </h2>
 <p>法国房地产因其有利汇率、低利率和价格下跌，正在成为外国人眼中颇具吸引力的投资地。2015年起普罗旺斯的住宅要价开始下降。此外没有法律限制外国人在法国购买房产。                Rebecca Marshall for The New York Times                                普罗旺斯住宅，带两座泳池390万美元（3.45亿欧元，约合人民币2544万元）这座六卧住宅建于2006年，有着普罗旺斯传统农舍的外观和布局。它在设计上采用了来自当地的建材，包括构筑门面所用的石材。此住宅坐落在卢河畔拉科尔(La Colle-sur-Loup)和圣-保罗...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160320/t20google-getaway/" target="nyt-mirror">制定旅行计划太麻烦？试试谷歌新搜索功能</a>
-</h2>
-<p>“谷歌目的地”几乎涉及度假方方面面，从攻略到航班选择、酒店预订和旅程计划。帮助不常旅行的用户更简便、高效地在手机上计划旅行。不适用于寻求小众旅行路线的用户。                                谷歌目的地是为偶尔旅行的人设计的，它几乎涉及度假的各个方面，从研究到航班选择、酒店预订和旅程计划。                                                        谷歌为手机设计的新功能谷歌目的地是为了帮助更轻松地制订度假计划。                    谷歌希望帮旅行者更轻松地决定何时、去哪儿度假，能从手机上一眼看到一...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
