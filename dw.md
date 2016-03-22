@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IHLF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场爆炸 造成多人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）比利时布鲁塞尔机场周二早晨8时左右发生爆炸，机场内传出两次爆炸声。比利时通讯社引述医院消息人士指出，至少10人死亡，30人受伤。伦敦天空新闻台（Sky News)则指出，爆炸发生在机场出境大厅，靠近美国航空柜台。</p>
+<p>
+在机场爆炸发生不久后，布鲁塞尔市中心的马尔比克地铁站（Maelbeek）也传出爆炸。该地铁站靠近欧盟机构建筑物。布鲁塞尔地铁公司已经关闭所有车站。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19132905/19132907" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19132907_401,00.jpg" alt="Belgien Brüssel Flughafen Zaventem Außenansicht Gebäude Feuerwehr" title="布鲁塞尔机场周二上午发生爆炸"></a>
+<p>布鲁塞尔机场周二上午发生爆炸</p>
+</div> 
+<p>
+布鲁塞尔机场已被关闭，机场运营方中止了飞机起降并取消所有航班，警方疏散了机场内的人员。所有通往机场的火车都暂时停运。比利时内政部长随后宣布，全国恐怖威胁警戒级别升至最高。</p>
+<p>
+比利时RTBF电视台的网站上发布的照片显示，大批旅客慌忙逃出机场建筑物，机场内冒出浓烟，多扇窗户碎裂。目前并不清楚该起爆炸事件是否为恐怖袭击。目击者对比利时通讯社表示，他们在爆炸前听见枪声，有人以阿拉伯语高声喊叫。</p>
+<p>
+自比利时上周逮捕巴黎恐袭案主要嫌犯阿布德萨拉姆（Salah Abdeslam）后，该国便进入高度警戒。比利时机场每年接纳旅客人次超过2300万人。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IHJa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场发生爆炸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）比利时布鲁塞尔机场周二早晨8时发生爆炸。据比利时媒体报道，机场内传出两次爆炸声，目前仅知有多人受伤。机场在爆炸发生后已暂时被封锁。伦敦天空新闻台（Sky News)报道，爆炸发生在机场出境大厅，靠近美国航空柜台。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IH7W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丑闻即机遇？ 万达成FIFA顶级赞助商</a>
 </h2>
 <p>
@@ -123,7 +164,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHFv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻马里军事培训人员遭袭击</a>
 </h2>
@@ -136,7 +177,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHFH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美古领导人会晤：新篇章 旧分歧</a>
 </h2>
@@ -829,99 +870,6 @@ rechts
 香港科技大学社会科学部副教授成名分析，学民思潮核心成员筹组新政团，相信有一定认受性。他向德国之声表示，纵使雨伞运动没有成功，但不构成他们的负资产，几名核心成员黄之锋、周庭及黎汶洛等，在过去予人有胆色形象，加上学民思潮走非暴力抗争路线，仍较香港人所认同，根本不可与本土派相提并论。"若他们真的派员参选立法会，绝对有机会取得议席。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IGmx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">麦家：我想透过写作跟过去告别</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"作为一个孤独而疲倦的人，容金珍白天常常沈溺於思想或者说幻想"，麦家的中文清晰和坚定，回荡在柏林孔子学院宽广的教室。对特地来参加座谈会的近五十位德国读者来说，《解密》是他们读到的第一本中国谍战小说，因此大家对他的创作动机特别感到好奇。</p>
-<p>
-<br>
-"谍战文学在世界上是大家族，但在中国没人写，我在情报部门工作的特殊经历，让我对写这本书有使命感"，麦家表示，"那段工作经验改变了我，成了我血液的一部份，虽然我离开了，但记忆一直纠缠着我，我想透过写作跟过去告别。"</p>
-<p>
-<br>
-麦家的《暗算》和《风声》被改编成电影和电视剧，受到中国观众的热爱，但直到《解密》的英文、西班牙文和德文版最近两年出版后，西方才注意到这位以间谍小说著称的中国作家。"你们过去读的不是贫穷落后的乡村，就是被政治压迫的人，但中国在过去三十年发生了巨大的变化，文学的丰富性和世界性相当可观"，麦家不忘为中国当代文学的成就辩护。</p>
-<p>
-<br>
-有人问到，德国媒体一谈起中国文学，常常只注意到异议作家，你要如何受到重视？麦家认为，他早已破解中国作家让西方关注的密码："只要我不停扇我父母和亲人的耳光，把自己最丑陋和肮脏的一面亮出来，就可以得到西方的关注"，他说，"但这样的宠儿我不要做，我读了这么多年书，应该是用理性和客观看世界，不能为了目的而丧失理性。"</p>
-<p>
-<br>
-谈起自己的文学师承，麦家自认有八成受到西方的影响，其中德国就占了二到三成，"从歌德到施林克，我读过至少五十位德语作家，比方格拉斯，我前后读了三年"，麦家说。</p>
-<p>
-<br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19130779/19130692" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130692_404,00.jpg" alt="Berlin Bestsellerautor Mai Jia " title="麦家为德国读者签书"></a>
-<p>麦家为德国读者签书</p>
-</div>
-<p>在座的德国知名文学评论家亚涅斯基（Ulrich Janetzki），对《解密》的原创性、实验性和高潮迭起的故事赞不绝口。他说，《解密》的主人翁性情很怪，很自闭，让他想起格拉斯的《铁皮鼓》，"在我的眼中，《解密》不是谍报小说，而是一本年轻中国作家写的丶具有现代性的西方小说。"</p>
-<p>
-<br>
-麦家据称是中国收入最高的作家，但在欧洲的读者还不多，配合《解密》德文版的上市，此刻他在正汉堡、莱比锡、维也纳、慕尼黑及苏黎世等地进行"阅读和交流之旅"。"好莱坞已决定拍《解密》，这部电影如果成功，我一定会受到关注"，他对自己将来在西方成名似乎自信满满。<br></p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IGm6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马开始对古巴历史性访问</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）在如注的大雨中，奥巴马当地时间3月20日以一丝笑意开始了在古巴的国事访问。观察家称，这一微笑使冷战时代成为往事。奥巴马对美国外交官们说，“这是一个直接与古巴人民接触的历史性机会”。奥巴马总统同时也用古巴官方语言—西班牙语通过微博向古巴问候“Que bolá Cuba?（你好，古巴！）”。不过，互联网并未遍布全境，所以，能收到奥巴马微博问候的古巴民众人数恐怕不多。</p>
-<p>
-克里国务卿陪同奥巴马访问。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130726/19130551" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130551_404,00.jpg" alt="Kuba Havana Staatsbesuch US Präsident Obama"></a>
-
-</div> 
-<p>
-这是88年来首次有一位美国总统来访。奥巴马总统希望利用此次访问的机会与古巴领导人劳尔·卡斯特罗磋商推动这两个长期敌对国家相互接近的进程。不过，同2015年法国总统奥朗德来访时不同，劳尔总统昨天并未亲自前往机场迎接，而是让外长作代表。当然，奥朗德去年也未放弃会晤古巴反对派人士的打算。</p>
-<p>
-劳尔·卡斯特罗预定今天同奥巴马长谈，并以国宴招待。根据访问日程，奥巴马总统首先观光了哈瓦那老城。</p>
-<p>
-奥巴马此次古巴之行将于本周二结束。上一次访古的美国总统是科立芝（Calvin Coolidge），时在1928年。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130726/19130532" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130532_404,00.jpg" alt="Kuba Havana Staatsbesuch US Präsident Obama"></a>
-
-</div>
-<p>2014年，奥巴马和劳尔·卡斯特罗达成协议，结束双边冰冻关系。美国放宽对古贸易禁运。哈瓦那要求全面解除禁运，并归还从1903年起处于美国控制之下的关塔那摩基地。华盛顿方面则要求古巴实现逐步开放、实施政治改革。两国间新近恢复了直接通邮。</p>
-<p>
-<strong>多名异议人士被逮捕</strong></p>
-<p>
-奥巴马总统也计划在此次访问中谈及古巴国内依然存在的恶劣人权状况。在他抵达前不久，多名异议人士在哈瓦那被捕。去年9月，天主教罗马教宗来访时，也发生过反对派人士被拘捕事件。根据惯例，这是当局采取的恫吓措施，当事人通常在数小时后重获自由。不过，这一次，异议人士有可能要被拘押至奥巴马总统访问结束。</p>
-<p>
-<strong>不会晤菲德尔</strong><strong>·</strong><strong>卡斯特罗</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19130726/19130499" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130499_404,00.jpg" alt="Kuba Havana Staatsbesuch US Präsident Obama" title="奥巴马夫妇走下飞机舷梯（2016.3.20）"></a>
-<p>奥巴马夫妇走下飞机舷梯（2016.3.20）</p>
-</div>
-<p>奥巴马总统此行中将不会会晤古巴革命领袖、前国家领导人菲德尔·卡斯特罗。在其当政的数十年中，菲德尔·卡斯特罗走与美国对抗路线，视前苏联为最重要盟友。1962年，前苏联在古巴部署核导弹几乎导致发生核大战。在奥巴马来访当天，古巴官方媒体刊登了现年89岁的菲德尔·卡斯特罗与新近来访的委内瑞拉总统马杜罗会晤的照片，传达了一个清晰的信息。马杜罗与其前任查韦斯一样，坚定反美。古巴和委内瑞拉自称是“社会主义兄弟”，关系密切。</p>
-<p>
-菲德尔对胞弟劳尔与美国缓和关系持狐疑态度。</p>
-
-</div>
 </p>
 <p>
 	<small> ============== 1天前</small>
