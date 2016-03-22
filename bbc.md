@@ -33,13 +33,13 @@
 </h2>
 <p>比利时首都布鲁塞尔的机场发生两宗爆炸案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">布鲁塞尔连环爆炸 机场疏散地铁关闭</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中两起在机场，第三宗在市中心的地铁站。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_nkorea_sanctions_4_ships" target="bbc-mirror">制裁朝鲜：美官员称联合国解禁4艘货轮</a>
 </h2>
