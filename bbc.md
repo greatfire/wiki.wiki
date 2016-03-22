@@ -27,7 +27,7 @@
 </h2>
 <p>香港新闻团体调查显示，新闻自由指数连续两年下降，其中自我审查的评分最差。公众及新闻从业员均认为，传媒现时批评中央政府时有所顾忌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_us_china_thaad" target="bbc-mirror">美国称愿与中国讨论在韩部署THAAD计划</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
 </h2>
