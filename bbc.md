@@ -69,7 +69,7 @@
 </h2>
 <p>美国最大和造价最高的驱逐舰——“朱姆沃尔特号”星期一（3月21日）出海进行最后的建造海试，然后将交给美国海军验收。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160322_china_boao_forum_hainan_economics" target="bbc-mirror">博鳌亚洲论坛开幕 “新增长点”主导议程</a>
 </h2>
