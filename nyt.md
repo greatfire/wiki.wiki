@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22stay/" target="nyt-mirror">开放私营经济能留住向往美国的古巴人吗？</a>
+</h2>
+<p>为了挽救垂死的经济，古巴允许民众开办私营企业，但仍有成千上万人选择北上移居美国，这令人怀疑民众对经济改革的信心。不过，一个日益扩大的创业者群体却选择了留守。                Mauricio Lima for The New York Times                图片背景中的安东尼奥尼和桑德拉·卡马乔·罗德里格斯夫妇，给他们位于哈瓦那的烘焙店起名“炉灶兄弟”，意指他们在这家店成功开业之前为磨练手艺而烤焦的所有饼干。                                    Mauricio Lima for The New York Times     ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160318/tc18zimmer/" target="nyt-mirror">人类原来是个混血物种（英文）</a>
 </h2>
 <p>研究显示，现代人类的祖先曾与古人类的另两个分支尼安德特人和丹尼索瓦人有过繁衍行为，这种基因混合增强了我们的免疫力。（中文网欢迎读者试译本文。）                European Pressphoto Agency                尼安德特人的头骨。                摘要：根据《科学》杂志发表的一篇关于全球基因组的分析报告，现代人类的祖先曾与古人类的另两个分支尼安德特人和丹尼索瓦人有过繁衍行为，这种基因混合增强了我们的免疫力。The ancestors of modern humans interbred with Neanderthals and an...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马抵达古巴，破冰之旅不平坦</a>
 </h2>
 <p>奥巴马今日抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                奥巴马抵达哈瓦那国际机场。                                    The New York Times                                        哈瓦那——奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160321/c21orenstein/" target="nyt-mirror">别让色情片成为女孩的性教育老师</a>
-</h2>
-<p>我们认识到要在教育和职业上支持女孩“向前一步”，但在性这个最为个人化的领域，我们任由她们跌落，她们甚至只能从色情片中获得性知识。                    Malika Favre                                        有一天，我收到了一封来自21岁大四学生的邮件，说的是性方面的事情，或者倒不如说是，谈论性让她如何地难以启齿。她在初中和高中只接受过禁欲教育，除了“不要搞”之外，几乎什么都没教。她告诉我，自己的父母其实是自由派，什么问题都愿意回答，就是除了这方面。很显然，谈到性的话题的时候，他们比她本人还要坐立不安。于是她求助于色情作品。“色情...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
