@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_donald_trump" target="bbc-mirror">美国大选：谁会相信共和党初选参选人特朗普？</a>
+</h2>
+<p>“相信我。”特朗普（Donald Trump）把脑袋歪向一边，嘴巴抿成一条线，尴尬地笑着。“喔，相信我吧。”</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">比利时首都机场发生两宗爆炸案</a>
+</h2>
+<p>比利时首都布鲁塞尔的机场发生两宗爆炸案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_nkorea_sanctions_4_ships" target="bbc-mirror">制裁朝鲜：美官员称联合国解禁4艘货轮</a>
 </h2>
 <p>路透社援引一位美国官员的消息称，联合国当地时间周一决定将4艘货轮从制裁朝鲜的黑名单中除名。早前中国方面对此提出申请，并保证这4艘货轮将不再雇佣朝鲜船员。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_cuba_6_sticking_points" target="bbc-mirror">分析：美国与古巴关系的六大难点</a>
 </h2>
 <p>美国总统奥巴马对古巴进行历史性的访问，这是两国在数十年敌意关系之后全面邦交正常化的重要一步。但两国之间还存在六大障碍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160321_press_review" target="bbc-mirror">英媒：南海捕鱼争端扩大印尼召见中国大使</a>
-</h2>
-<p>《卫报》报道引述国际问题专家分析认为，这一事件可能改变印尼的外交政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_us_temporarily_lift_zte_sanction" target="bbc-mirror">美国商业部拟暂缓制裁中兴通讯</a>
-</h2>
-<p>本月早些时候，中兴因涉嫌违反美国对伊朗的出口管制政策，遭到美方限制出口零部件的制裁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
