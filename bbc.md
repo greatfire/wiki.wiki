@@ -21,7 +21,7 @@
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160322_press" target="bbc-mirror">英媒：中国人为什么对剑桥情有独钟？</a>
 </h2>

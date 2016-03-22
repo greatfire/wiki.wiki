@@ -61,7 +61,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHdE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李光耀逝世一周年 新加坡人缅怀之情未减</a>
 </h2>
@@ -299,7 +299,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHLF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场发生爆炸 造成多人死亡</a>
 </h2>
@@ -435,7 +435,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHJB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季或在缅甸新内阁中任职</a>
 </h2>
