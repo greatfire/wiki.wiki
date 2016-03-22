@@ -21,7 +21,7 @@
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国河南省假冒、掉包学历的“王娜娜事件”调查日前结束，不过舆论未有平息，要求当局彻查根本原因，及补救被冒名者的伤害。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_us_election_trump_advisers" target="bbc-mirror">美国大选：特朗普公布竞选团队国际事务顾问名单</a>
 </h2>
