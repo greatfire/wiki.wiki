@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马和古巴总统劳尔·卡斯特罗都表示，两国关系现在具有向前发展的动力，但双方仍然存在许多分歧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_china_nepal_trade" target="bbc-mirror">尼泊尔总理首次访华 中方采纳中尼铁路提案</a>
 </h2>
