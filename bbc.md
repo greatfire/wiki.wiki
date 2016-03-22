@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少21人死亡</a>
+</h2>
+<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_japan_us_nuclear" target="bbc-mirror">英船抵日运331公斤钚至美 可造50枚核弹</a>
 </h2>
 <p>这批钚共有331公斤，冷战时期由美英法提供给日本，用于高速反应堆实验。这是日方首次依据协议实施归还。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_obama" target="bbc-mirror">美国总统奥巴马同古巴总统卡斯特罗会谈</a>
-</h2>
-<p>正在古巴访问的美国总统奥巴马同古巴总统劳尔·卡斯特罗举行了会谈。会谈后，两位领导人将举行联合记者会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

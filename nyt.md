@@ -38,13 +38,19 @@
 </h2>
 <p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22prexy/" target="nyt-mirror">奥巴马：制裁古巴不符合我们的利益</a>
 </h2>
 <p>奥巴马在哈瓦那讲话，称相信对古巴的经济制裁会结束，但承认两国在民主和人权领域还有分歧。古巴领导人卡斯特罗接受记者提问时否认该国有政治犯。                Stephen Crowley/The New York Times                奥巴马和古巴总统劳尔·卡斯特罗本周一举行了联合新闻发布会。                                    Stephen Crowley/The New York Times                    周日，古巴民众聚集在哈瓦那街头，试图一睹奥巴马总统及其家人的风采。              ...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160322/t22cubaus/" target="nyt-mirror">风雨55年，回顾美古关系变迁</a>
+</h2>
+<p>1959年卡斯特罗领导古巴革命成功后，美国与古巴陷入了长达半世纪的敌对。奥巴马访古破冰之际，时报图集回顾了猪湾事件、古巴导弹危机等重要历史时刻。                United Press International                这张1957年的照片被认为是现存的唯一一张菲德尔·卡斯特罗在秘密丛林基地的图像。                                    Miguel Vinas/Prensa Latina, via Agence France-Presse                    约1500位古巴流亡人士被美国中央情报局训练...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160322/c22indonesia/" target="nyt-mirror">中国海警阻印尼扣押中方渔船，印尼召见中国大使</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160321/c21chinaren/" target="nyt-mirror">中共因任志强事件遭遇党内外激烈反弹</a>
 </h2>
 <p>任志强在微博被删事件后意外获得中共内外众多支持，中央党校教授发文反对对其进行“政治审判”。任志强与王岐山的关系也引发了中共高层分化或暗斗的猜测。                Color China Photo, via Associated Press                在嘲笑习近平领导下的中国政治向独裁主义转向后，任志强被称为一名信仰资本主义的叛徒。但记者、学者和党内人士为其辩护。                                    Lintao Zhang/Getty Images                    3月，中国国家主席习近平（中）与中共反...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160321/c21cfacebook/" target="nyt-mirror">“中国女婿”扎克伯格的野心和冒险</a>
-</h2>
-<p>扎克伯格跑过雾霾中的天安门，见了刘云山，和马云聊了天，被央视封为“中国女婿”，再次引发热潮。如此公开地讨好中国，能否帮助他实现解禁facebook的终极目标？                Mark Schiefelbein/Associated Press                Facebook首席执行官马克·扎克伯格（右）周日在北京的中国发展论坛上。                香港——从媒体曝光的角度来说，马克·扎克伯格(Mark Zuckerberg)在中国度过了一个愉快的周末。Facebook创始人扎克伯格再度到访北京成了当地的大新闻，并在中国网络上引起了热议。他发的在天安...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
