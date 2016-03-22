@@ -21,7 +21,7 @@
 </h2>
 <p>苏格兰首席部长斯特金与中国中铁三局集团有限公司和中富（英国）集团签订谅解备忘录，宣布中企将总共投资100亿英镑开发综合型基础设施项目建设。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_press_conferemce" target="bbc-mirror">奥巴马：美古虽有分歧 双方仍向前迈进</a>
 </h2>
