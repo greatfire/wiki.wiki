@@ -32,7 +32,7 @@
 </h2>
 <p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22prexy/" target="nyt-mirror">奥巴马：制裁古巴不符合我们的利益</a>
 </h2>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_uss_zumwalt_builder_trials" target="bbc-mirror">美国最大隐形驱逐舰进行最后建造海试</a>
+</h2>
+<p>美国最大和造价最高的驱逐舰——“朱姆沃尔特号”星期一（3月21日）出海进行最后的建造海试，然后将交给美国海军验收。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/03/160322_china_boao_forum_hainan_economics" target="bbc-mirror">博鳌亚洲论坛开幕 “新增长点”主导议程</a>
 </h2>
 <p>亚洲各国如何引导经济产业的结构性调整、强化区域经济互通与合作、提升基础设施投入和创新科技能力，将成为2016年博鳌亚洲论坛年会的焦点。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>这批钚共有331公斤，冷战时期由美英法提供给日本，用于高速反应堆实验。这是日方首次依据协议实施归还。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_cuba_us_obama" target="bbc-mirror">美国总统奥巴马同古巴总统卡斯特罗会谈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160321_north_korea_missile" target="bbc-mirror">朝鲜再次向日本海发射疑似短程导弹</a>
 </h2>
 <p>韩国军方表示，朝鲜再次向朝鲜半岛东面海域发射数枚疑似短程导弹，并落入日本海。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160321_china_housing_overcapacity" target="bbc-mirror">特写：中国去库存化“主力军”农民的声音</a>
-</h2>
-<p>中国将房地产去库存化列为2016年的经济工作重点之一。而要解决库存，按照中国官方的说法，关键则是农民工市民化。但少有声音在农民工进城买房的购买力何来和农民工是否愿意进城等问题后面打上几个问号。BBC中文网因此专访了一位中国农民购房者，听听他的声音和对未来的担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
