@@ -21,7 +21,7 @@
 </h2>
 <p>美国负责军控和全球安全事务的副国务卿高特莫勒说，在韩国部署这个导弹防御系统完全是为了针对朝鲜，而不是针对中国。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_obama_cuba_speech" target="bbc-mirror">奥巴马：访问古巴是为埋葬最后的冷战</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>布鲁塞尔爆炸袭击后，网络成为人们表达哀悼和团结的场所。比利时的卡通人物和黑、黄和红的三种颜色颇为显眼。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_ana_intelligence_gap" target="bbc-mirror">比利时连环爆炸 欧洲情报出现漏洞？</a>
 </h2>
@@ -123,19 +123,19 @@
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 至少21人死亡</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。至少21人死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_live_brussels_blasts" target="bbc-mirror">滚动报道：比利时布鲁塞尔连环爆炸 欧洲全线警戒</a>
 </h2>
 <p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中国际机场共两起，在市中心的地铁站发生第三起。欧洲全面进入警戒。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
