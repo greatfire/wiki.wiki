@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_ana_intelligence_gap" target="bbc-mirror">比利时连环爆炸 欧洲情报出现漏洞？</a>
+</h2>
+<p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160322_press" target="bbc-mirror">英媒：中国人为什么对剑桥情有独钟？</a>
+</h2>
+<p>剑桥的房价自2010年以来上涨了50%，房价飙升的推手之一是中国买主。剑桥人又如何看待中国人的一往情深？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_savchenko_verdict_guilty" target="bbc-mirror">俄法庭对乌克兰飞行员 作出有罪判决</a>
 </h2>
 <p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
@@ -124,18 +136,6 @@
 <p>比利时首都布鲁塞尔的机场发生两宗爆炸案。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_explosions" target="bbc-mirror">布鲁塞尔连环爆炸 机场疏散地铁关闭</a>
-</h2>
-<p>比利时首都布鲁塞尔周二（3月22日）发生连串爆炸，其中两起在机场，第三宗在市中心的地铁站。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_nkorea_sanctions_4_ships" target="bbc-mirror">制裁朝鲜：美官员称联合国解禁4艘货轮</a>
-</h2>
-<p>路透社援引一位美国官员的消息称，联合国当地时间周一决定将4艘货轮从制裁朝鲜的黑名单中除名。早前中国方面对此提出申请，并保证这4艘货轮将不再雇佣朝鲜船员。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
