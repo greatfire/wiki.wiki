@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160322/c22vietnam/" target="nyt-mirror">越南独立人士竞逐国会，挑战一党专政</a>
+</h2>
+<p>包括歌手、笑星在内，今年越南有20多名独立人士参与国会选举。年轻化、多样化的独立参选人给一党专政的越南政坛带来新变化，他们希望政治公开，号召民众参与政治议程。                Quinn Ryan Mattingly for The New York Times                32岁的越南歌手玫瑰。在钢琴之上，悬挂着一幅她的竞选海报。                                    Quinn Ryan Mattingly for The New York Times                    34岁的阮庄茸将自己参选视作对政府的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160322/t22jackson/" target="nyt-mirror">迈克尔·杰克逊的财产再回高峰</a>
 </h2>
 <p>几十年前，披头士乐队的保罗·麦卡特尼建议迈克尔·杰克逊投资音乐版权。现在，这笔投资仍为他带来意外之财。根据其遗产委员会的数据，杰克逊的个人财富再度超过十亿美元。                Bettmann/Corbis                保罗·麦卡特尼与迈克尔·杰克逊，摄于1983年。杰克逊听了这位朋友的建议，投资歌曲版权。                这又是音乐界的一个老故事了：几十年前，迈克尔·杰克逊(Michael Jackson)从保罗·麦卡特尼(Paul McCartney)口中得到一个极为明智的投资建议。那是80年代初的事，麦卡特尼给杰克逊看了一个笔记本，上面都是...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160321/c21prexy/" target="nyt-mirror">奥巴马历史性访问古巴，破冰之旅不平坦</a>
 </h2>
 <p>奥巴马抵达古巴，开启了两国近一个世纪以来第一次互访。他将与卡斯特罗会面，也将会见被共产党政府迫害的异见人士团体。随行的还有美国政商界代表。                Stephen Crowley/The New York Times                                                    The New York Times                                        奥巴马总统周日抵达古巴，成为将近90年来第一位访问该国的美国领导人。他此次得以成行，是15个月前一项惊人的政策逆转的结果。两国的隔阂是冷战的最...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160321/t21readingdata/" target="nyt-mirror">你的阅读行为，出版商都看在眼里</a>
-</h2>
-<p>多少人会把一本书一口气读完？是否50岁以上的女读者比年轻的男士更有可能读完这本书？一家英国公司开始帮助出版商搜集这样的数据，或许这将从根本上改变书籍的创作。                Melinda Sue Gordon                2011年比利·比恩的传记电影《点球成金》剧照。布拉德·皮特饰演主角。                安德鲁·隆伯格（Andrew Rhomberg）想要成为图书界的比利·比恩（Billy Beane，曾任美国职棒大联盟奥克兰运动家球队的总经理，利用棒球统计学的数据作为决策依据，带领运动家队以少许经费立足于美国职棒大联盟——译注）。迈克尔·路...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
