@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM 完美的女人怎么能允许自己有赘肉 连自己的体重都掌控不了怎么掌控自己的人生 想瘦找她[心] @瘦身女王范_琪琪</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3955582907960140" target="freeweibo-mirror">SPAM 如果你在考虑给自己和家人购买保健品，一定要关注这位…</a>
 </h2>
