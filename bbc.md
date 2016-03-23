@@ -45,7 +45,7 @@
 </h2>
 <p>香港新闻团体调查显示，新闻自由指数连续两年下降，其中自我审查的评分最差。公众及新闻从业员均认为，传媒现时批评中央政府时有所顾忌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_us_china_thaad" target="bbc-mirror">美国称愿与中国讨论在韩部署THAAD计划</a>
 </h2>
