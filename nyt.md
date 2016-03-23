@@ -32,7 +32,7 @@
 </h2>
 <p>欧洲心脏遭遇袭击，各国震惊。法国总理宣称欧洲进入战争状态。点击这里了解比利时布鲁塞尔爆炸案发生十余小时后，一些已知的事实和未解之谜。                Ketevan Kardava, via Associated Press                                • 发生了什么？当地时间周二上午接近8点，布鲁塞尔机场候机大厅发生两起爆炸，造成大约10人死亡。至少其中一起是自杀式炸弹袭击。大约一小时后，布鲁塞尔市中心距离欧盟核心机构不远的马尔比克(Maelbeek)地铁站发生爆炸，造成约20人死亡。另有230多人受伤。• 幕后主使是伊斯兰国吗？爆炸事件发生八...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160323/c23chinacuba/" target="nyt-mirror">美国古巴关系解冻，中国谨慎评论</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>为经受核打击而设计建造的防空洞成为北京数十万地下居民的家。被称为“鼠族”的居民多为外来务工者。政府曾宣布取缔地下室，但这些穷困的“鼠族”如何能找到容身地？                Gilles Sabrie for The New York Times                在北京的一个老防空洞里，地瓜社区中心在准备一个艺术展。                                    Gilles Sabrie for The New York Times                    郭成宝（音）是一名保安，住在地瓜社区中心上面的一个地下房间里。     ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160323/cc23zhoulian/" target="nyt-mirror">周濂：中国没有“民主的牙齿”可言</a>
 </h2>

@@ -66,7 +66,7 @@
 </h2>
 <p>回复@程绍武:看来是的//@程绍武:古巴要走上邪路？<br><br>RE: 古巴终于“沦陷”了，竟然宣布解除对Google和Facebook的封锁！好在全世界还有贵国和鲜国坚持到底，跟美帝继续斗争到底！<br><img src="http://ww3.sinaimg.cn/large/625c226dgw1f25zzsohrij209q05dt8v.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3955974170000358" target="freeweibo-mirror">SPAM 翻翻她的微博 你会发现瘦下来也不是很难  找她@h…</a>
 </h2>
@@ -78,7 +78,7 @@
 </h2>
 <p>《南街村是用事实说话，把邓小平批得得体无完肤了》 查看全文：http://t.cn/RGFrk3p 分享自@新浪博客<br><img src="http://ww1.sinaimg.cn/large/80b4291djw1f261o7f0pnj20g4092jry.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3955957606289294" target="freeweibo-mirror">SPAM 只是胖着玩玩  想瘦找她 @婉悦的瘦身日记</a>
 </h2>
