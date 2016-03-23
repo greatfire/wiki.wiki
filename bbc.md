@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160323_china_vaccine_scandal" target="bbc-mirror">中国问题疫苗案：数十人涉案“被控制”</a>
+</h2>
+<p>最早发现并公布案情的山东省已经“控制”了37名涉案人员。世卫组织通报称，储存不当或者过期的疫苗引发毒性反应的可能性极小。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_why_brussels_attacked" target="bbc-mirror">布鲁塞尔连环爆炸：比利时首都为何成为目标</a>
 </h2>
 <p>成百上千的比利时市民被引诱进入所谓的“伊斯兰国”（IS）组织，在叙利亚和伊拉克作战。数个城市成为伊斯兰教主义者的聚居地，包括其东南部郊外的莫伦贝克区。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_gal_brussels_blasts" target="bbc-mirror">图辑：布鲁塞尔连环爆炸事件</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_maelbeek_metro_blast" target="bbc-mirror">视频：布鲁塞尔马尔比克地铁爆炸后现场</a>
 </h2>
 <p>布鲁塞尔马尔比克地铁爆炸后现场</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_brussels_bombs_europe" target="bbc-mirror">比利时连环爆炸 欧洲进入警戒</a>
-</h2>
-<p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
