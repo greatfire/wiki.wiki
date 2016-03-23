@@ -75,7 +75,7 @@
 </h2>
 <p>布鲁塞尔爆炸袭击后，网络成为人们表达哀悼和团结的场所。比利时的卡通人物和黑、黄和红的三种颜色颇为显眼。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_ana_intelligence_gap" target="bbc-mirror">比利时连环爆炸 欧洲情报出现漏洞？</a>
 </h2>
