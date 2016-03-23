@@ -33,7 +33,7 @@
 </h2>
 <p>英国在港口、边界和机场加强了安全措施，尽管警方和政府负责人坚持声称目前没有得到英国会成为攻击目标的具体情报。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_hongkong_media_freedom" target="bbc-mirror">港新闻自由指数连年下跌 媒体自我审查严重</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>比利时首都布鲁塞尔的机场和市中心地铁周二（22日）发生三起爆炸袭击，地图显示了爆炸攻击的具体时间和方位。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生几十人受伤</a>
 </h2>
