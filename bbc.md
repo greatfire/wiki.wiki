@@ -21,19 +21,19 @@
 </h2>
 <p>巴塞尔艺术展亚洲总监黄雅君周二（3月22日）于香港展会记者会上，回答BBC中文网记者关于巴塞尔选择在香港举办的原因，并回应中国经济放缓对艺术市场可能造成的冲击。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_new_zealand_baby_powder_blackmail" target="bbc-mirror">新西兰商人威胁向出口中国奶粉投毒被判刑</a>
 </h2>
 <p>一名60岁的新西兰商人声称要向出口至中国的新西兰奶粉投毒，被联邦法院判处监禁八年半。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_two_brothers" target="bbc-mirror">比利时连环爆炸：“两兄弟”策划了布鲁塞尔机场爆炸案</a>
 </h2>
 <p>比利时媒体披露了袭击布鲁塞尔国际机场的两名自杀炸弹攻击者的名字——分别为哈立德和卜拉欣·埃尔－巴克拉伊（Khalid & Brahim el-Bakraoui）。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160323_china_vaccine_scandal" target="bbc-mirror">中国问题疫苗案：数十人涉案“被控制”</a>
 </h2>
