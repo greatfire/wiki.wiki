@@ -21,7 +21,7 @@
 </h2>
 <p>成百上千的比利时市民被引诱进入所谓的“伊斯兰国”（IS）组织，在叙利亚和伊拉克作战。数个城市成为伊斯兰教主义者的聚居地，包括其东南部郊外的莫伦贝克区。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_police_hunt_suspect" target="bbc-mirror">比利时连环爆炸：警方缉拿爆炸案疑凶</a>
 </h2>
