@@ -21,7 +21,7 @@
 </h2>
 <p>巴塞尔艺术展亚洲总监黄雅君周二（3月22日）于香港展会记者会上，回答BBC中文网记者关于巴塞尔选择在香港举办的原因，并回应中国经济放缓对艺术市场可能造成的冲击。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_new_zealand_baby_powder_blackmail" target="bbc-mirror">新西兰商人威胁向出口中国奶粉投毒被判刑</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国在港口、边界和机场加强了安全措施，尽管警方和政府负责人坚持声称目前没有得到英国会成为攻击目标的具体情报。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_hongkong_media_freedom" target="bbc-mirror">港新闻自由指数连年下跌 媒体自我审查严重</a>
 </h2>
