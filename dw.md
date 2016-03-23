@@ -110,7 +110,102 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1II3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流泪的丁丁与愤怒的“尿童”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继去年11月13日的巴黎恐袭事件后，3月22日布鲁塞尔连环爆炸再次震惊世界，目前袭击已经造成30余人丧生、200多人受伤。</p>
+<p>
+人们在世界各地纷纷向这个比利时首都表团结。周二晚，德国柏林勃兰登堡门、巴黎埃菲尔铁塔、意大利特莱维喷泉纷纷打上了比利时国旗黑黄红三色的灯。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19135645/19134886" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134886_401,00.jpg" alt="Berlin Brandenburger Tor Farben Licht Belgische Flagge Anteilnahme "></a>
+
+</div> <p>
+在社交媒体上，很多人也纷纷发文，为布鲁塞尔祈祷，祝福这座"巧克力之都"、"蓝精灵的故乡"。</p>
+<p>
+在推特#JeSuisBruxelles（我是布鲁塞尔）的标签下，很多人贴出了漫画，控诉恐怖主义，同时为比利时打气。</p>
+<p>
+<b>流泪的丁丁</b></p>
+<p>
+《丁丁历险记》是比利时著名系列漫画作品。在推特上，很多网友贴出了丁丁流泪的图画；也有人安慰道"丁丁不哭"。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Crying <a href="https://twitter.com/hashtag/Tintin?src=hash">#Tintin</a> becomes a symbol of solidarity against <a href="https://twitter.com/hashtag/Brussels?src=hash">#Brussels</a> bombings. <a href="https://twitter.com/hashtag/JeSuisBrussels?src=hash">#JeSuisBrussels</a> <a href="https://twitter.com/hashtag/JeSuisBruxelles?src=hash">#JeSuisBruxelles</a> <a href="https://t.co/rqelQpYnlW">pic.twitter.com/rqelQpYnlW</a></p>— Global Times (@globaltimesnews) <a href="https://twitter.com/globaltimesnews/status/712541942912049154">2016年3月23日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>"撒尿小童"</b></p>
+<p>
+在布鲁塞尔中心广场附近，矗立着著名的"撒尿小童"雕像，这也是这个比利时首都的地标。很多漫画家以尿童作为切入点，创作漫画控诉这次恐袭。</p>
+<p>
+例如，这张图上写着"PIS & LOVE"，其中PIS既谐音尿（piss)也谐音和平（peace）。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr">Solidarität und Liberalität in einem geeinten Europa, das unverrückbare Werte darstellt! ♡♥ <a href="https://twitter.com/hashtag/JeSuisBruxelles?src=hash">#JeSuisBruxelles</a> <a href="https://t.co/HtrYXZNbUF">pic.twitter.com/HtrYXZNbUF</a></p>— Tobias M. Seifart (@tseifart) <a href="https://twitter.com/tseifart/status/712254283677364224">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+在这张图片上，"撒尿小童"正愤怒地往恐怖分子身上尿尿。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="fr" dir="ltr">Attentats : la Belgique frappée <a href="https://t.co/uCVVcomZIf">https://t.co/uCVVcomZIf</a> <a href="https://t.co/U0OrlqN9FL">pic.twitter.com/U0OrlqN9FL</a></p>— Nawak (@NawakNawak) <a href="https://twitter.com/NawakNawak/status/712281278955986944">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>联系其他恐袭事件</b></p>
+<p>
+很多漫画将这次布鲁塞尔恐袭与去年巴黎恐袭联系起来，图片上，披着法国国旗的小人正在安慰披着比利时国旗的小人。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="fr" dir="ltr">LES ATTENTATS CE MARDI 22 MARS À BRUXELLES.<br>(Le dessin du Monde) <a href="https://t.co/9OCYMhOCpf">pic.twitter.com/9OCYMhOCpf</a></p>— PLANTU (@plantu) <a href="https://twitter.com/plantu/status/712229072512884736">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+在这张法国漫画家的作品上，则可以看到很多举着不同"Je Suis..."（我是……）牌子的人，一个举着"Je suis Bruxelles"（我是布鲁塞尔）牌子、想要加入进来的人问：能给我腾一点地方吗？</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">This cartoon was drawn by a French cartoonist after attacks in <a href="https://twitter.com/hashtag/Brussels?src=hash">#Brussels</a>. The man says: Can you make room for me? <a href="https://t.co/UfHnuNJcVu">pic.twitter.com/UfHnuNJcVu</a></p>— Mic (@micnews) <a href="https://twitter.com/micnews/status/712247278543749120">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>愤怒的薯条</b></p>
+<p>
+除了悲伤之外，还有愤怒。在这张图片上，这位网友直接用比利时传统小吃薯条竖起中指，让恐怖主义"去见鬼"。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="fr" dir="ltr">Je suis moules-frites. Je suis BD. Je suis Atomium. Je suis chocolat. Et pour les terroristes... <a href="https://twitter.com/hashtag/Bruxelles?src=hash">#Bruxelles</a> <a href="https://t.co/wKH5RXStF7">pic.twitter.com/wKH5RXStF7</a></p>— Jean-Manuel Tétris (@Canalha034) <a href="https://twitter.com/Canalha034/status/712202686335062016">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II4C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军轰炸基地组织训练营，数十人死亡</a>
 </h2>
@@ -724,60 +819,6 @@ rechts
 （德国之声中文网）比利时布鲁塞尔机场周二早晨8时发生爆炸。据比利时媒体报道，机场内传出两次爆炸声，目前仅知有多人受伤。机场在爆炸发生后已暂时被封锁。伦敦天空新闻台（Sky News)报道，爆炸发生在机场出境大厅，靠近美国航空柜台。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IH7W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丑闻即机遇？ 万达成FIFA顶级赞助商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）王健林的大连万达集团是中国最大的商业地产开发商，同时旗下还拥有业务遍布全球的娱乐、体育等领域公司。上周，大连万达集团成为了国际足联的顶级赞助商，也是首家跻身FIFA顶级赞助商之列的中国企业。</p>
-<p>
-本周一，在北京的新闻发布会上，这名61岁的亿万富翁说，他期待和更多的企业合作，让中国实现足球强国的梦想。</p>
-<p>
-"两三年前，中国或亚洲的企业可能还没有机会成为国际足联的赞助商，即使我们非常渴望。而现在，由于一些西方企业的退出，我们才能得到这个机会"，他说。</p>
-<p>
-"据我了解，另外一家中国企业也即将成为国际足联的顶级赞助商。如果不出意外的话，今年内会有三家中国企业跻身其顶级赞助商。"</p>
-<p>
-"如果有更多的中国企业可以像万达一样，成为国际足联的赞助商，那么我们可以齐心协力共同推进中国足球的发展"，他补充到。</p>
-<p>
-中国国家主席习近平也是个狂热的足球迷。在他的领导下，中国足球的目标是摆脱几十年来贪腐成风、水平低下的局面，成为世界足坛的主力军。他还希望中国能够举办世界杯比赛，并期待中国足球最终夺冠。</p>
-<p>
-到2025年，中国将为体育市场投资五万亿元人民币，规模将扩大至目前的五倍。其中，足球将占有相当大的份额。</p>
-<p>
-这一雄心勃勃目标的具体表现之一是一项大手笔投资。去年十二月，得到国家支持的中国华人文化产业投资基金（China Media Capital）联手中信资本控股有限公司，购买了英国曼彻斯特城市俱乐部四亿美元的股份，一时轰动体育界。</p>
-<p>
-<b>赞助商之路</b></p>
-<p>
-上周五，FIFA的新任主席因凡蒂诺（Gianni Infantino）在苏黎世首次宣布，大连万达集团成为其顶级赞助商，协议期长达15年。据知情人士透露，万达的赞助额高达数十亿美元。</p>
-<p>
-"我们是在他们最困难的时候伸出了援手"，周一的新闻发布会结束后，王健林告诉路透社记者。</p>
-<p>
-去年，自从美国和瑞士警方指控并调查了几十名FIFA前任官员，FIFA一度陷入混乱。</p>
-<p>
-危机爆发后，FIFA很难再找到新的赞助商。原先的顶级赞助商索尼公司和阿联酋航空，在2014年底合同到期，都不愿再续约。</p>
-<p>
-1994年到1999年间，王健林赞助的大连万达俱乐部曾四次夺得中国顶级联赛冠军，他表示自己从不畏惧丑闻。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19132054/18752708" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18752708_404,00.jpg" alt="Philippe Blatter " title="万达体育控股公司董事长菲利普·布拉特的叔叔正是前任FIFA主席塞普·布拉特（资料图片）"></a>
-<p>万达体育控股公司董事长菲利普·布拉特的叔叔正是前任FIFA主席塞普·布拉特（资料图片）</p>
-</div>
-<p>"这次投资是绝对值得的。因为我相信，中国和亚洲足球产业将会发展得和欧洲一样好"，他说。"无论FIFA发生什么事，无论谁担任FIFA主席，无论将会发生怎样的变革。"</p>
-<p>
-万达曾在去年购买了西班牙马德里竞技俱乐部20%的股份，并投资了瑞士盈方体育传媒集团（Infront Sports & Media）。</p>
-<p>
-出任万达体育控股公司（Wanda Sports Holding）董事长的是菲利普·布拉特（Philippe Blatter）。 他曾担任瑞士盈方集团的董事长，而他的叔叔正是丑闻缠身的前任FIFA主席塞普·布拉特。</p>
-<p>
-除了足球界，王健林的集团还将触角延伸到了体坛的其他领域。去年八月，万达集团斥资6.5亿美元，收购了世界铁人三项公司（World Triathlon Corp）。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
