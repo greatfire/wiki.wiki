@@ -27,7 +27,7 @@
 </h2>
 <p>香港新闻团体调查显示，新闻自由指数连续两年下降，其中自我审查的评分最差。公众及新闻从业员均认为，传媒现时批评中央政府时有所顾忌。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_us_china_thaad" target="bbc-mirror">美国称愿与中国讨论在韩部署THAAD计划</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在布鲁塞尔国际机场和一个地铁站发生了爆炸，造成许多伤亡。还没有任何组织声称对比利时发生的攻击负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_taiwan_fishing_indonesia" target="bbc-mirror">印度尼西亚开枪驱赶台湾渔船 台官方盼厘清真相</a>
 </h2>
