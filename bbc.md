@@ -21,7 +21,7 @@
 </h2>
 <p>成百上千的比利时市民被引诱进入所谓的“伊斯兰国”（IS）组织，在叙利亚和伊拉克作战。数个城市成为伊斯兰教主义者的聚居地，包括其东南部郊外的莫伦贝克区。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_police_hunt_suspect" target="bbc-mirror">比利时连环爆炸：警方缉拿爆炸案疑凶</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生百人受伤</a>
 </h2>
 <p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生250人受伤</a>
 </h2>
 <p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_explosions_trending" target="bbc-mirror">布鲁塞尔爆炸后 网络上又出现了哪些变化？</a>
 </h2>
