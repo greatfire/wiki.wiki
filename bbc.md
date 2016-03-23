@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_us_election_trump_hillary" target="bbc-mirror">美国大选：特朗普和希拉里亚利桑那大获全胜</a>
+</h2>
+<p>美国共和与民主两党总统参选人特朗普与希拉里相继以大幅优势赢得亚利桑那州的初选。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160323_fooc_disco_anthem_popular_damascus" target="bbc-mirror">记者来鸿：在大马士革听“红歌”观政局</a>
 </h2>
 <p>在大马士革出生、长大的记者重返故乡，直面战乱后的物是人非。迪厅里，现在为什么人们爱听总统赞歌、70年代金曲？</p>
@@ -38,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_two_brothers" target="bbc-mirror">比利时连环爆炸：“两兄弟”策划了布鲁塞尔机场爆炸案</a>
 </h2>
 <p>比利时媒体披露了袭击布鲁塞尔国际机场的两名自杀炸弹攻击者的名字——分别为哈立德和卜拉欣·埃尔－巴克拉伊（Khalid & Brahim el-Bakraoui）。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_two_brothers" target="bbc-mirror">比利时连环爆炸：一名关键嫌疑人“已经被抓获”</a>
+</h2>
+<p>此前，比利时媒体披露了袭击布鲁塞尔国际机场的两名自杀炸弹攻击者的名字——分别为哈立德和卜拉欣·埃尔－巴克拉伊（Khalid & Brahim el-Bakraoui）。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -89,6 +101,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/03/160323_chinainsight_consumptiondemand" target="bbc-mirror">透视中国：海外购物反映消费者需求和信心</a>
+</h2>
+<p>2016年，中国内地奢侈品市场继续随着国内的商业变化和政治形势萎缩，但中国人的海外购物保持持续增长趋势。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_suspe" target="bbc-mirror">布鲁塞尔连环爆炸 媒体公布3名凶嫌照片</a>
 </h2>
 <p>比利时媒体公布照片，显示3名男子，据认为他们是布鲁塞尔机场爆炸的肇事者。 据报，两名穿黑衣的人据信引爆身上炸弹，另一人逃逸。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生250人受伤</a>
 </h2>
 <p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_explosions_trending" target="bbc-mirror">布鲁塞尔爆炸后 网络上又出现了哪些变化？</a>
-</h2>
-<p>布鲁塞尔爆炸袭击后，网络成为人们表达哀悼和团结的场所。比利时的卡通人物和黑、黄和红的三种颜色颇为显眼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_ana_intelligence_gap" target="bbc-mirror">比利时连环爆炸 欧洲情报出现漏洞？</a>
-</h2>
-<p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160322_press" target="bbc-mirror">英媒：中国人为什么对剑桥情有独钟？</a>
-</h2>
-<p>剑桥的房价自2010年以来上涨了50%，房价飙升的推手之一是中国买主。剑桥人又如何看待中国人的一往情深？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
