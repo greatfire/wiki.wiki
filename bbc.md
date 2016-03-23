@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160323_fooc_disco_anthem_popular_damascus" target="bbc-mirror">记者来鸿：在大马士革听“红歌”观政局</a>
+</h2>
+<p>在大马士革出生、长大的记者重返故乡，直面战乱后的物是人非。迪厅里，现在为什么人们爱听总统赞歌、70年代金曲？</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160323_vid_hk_art_basel_adeline_ooi" target="bbc-mirror">视频：巴塞尔艺术展为何选择在香港举办</a>
 </h2>
 <p>巴塞尔艺术展亚洲总监黄雅君周二（3月22日）于香港展会记者会上，回答BBC中文网记者关于巴塞尔选择在香港举办的原因，并回应中国经济放缓对艺术市场可能造成的冲击。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160322_press" target="bbc-mirror">英媒：中国人为什么对剑桥情有独钟？</a>
 </h2>
 <p>剑桥的房价自2010年以来上涨了50%，房价飙升的推手之一是中国买主。剑桥人又如何看待中国人的一往情深？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_savchenko_verdict_guilty" target="bbc-mirror">俄法庭对乌克兰飞行员 作出有罪判决</a>
-</h2>
-<p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
