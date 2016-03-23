@@ -21,7 +21,7 @@
 </h2>
 <p>巴塞尔艺术展亚洲总监黄雅君周二（3月22日）于香港展会记者会上，回答BBC中文网记者关于巴塞尔选择在香港举办的原因，并回应中国经济放缓对艺术市场可能造成的冲击。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_new_zealand_baby_powder_blackmail" target="bbc-mirror">新西兰商人威胁向出口中国奶粉投毒被判刑</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>布鲁塞尔国际机场和城铁车站在繁忙时间发生炸弹袭击，造成数十人死伤，这些画面看似很远，又近在眼前。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_police_hunt_suspect" target="bbc-mirror">比利时连环爆炸：警方缉拿爆炸案疑凶</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港新闻团体调查显示，新闻自由指数连续两年下降，其中自我审查的评分最差。公众及新闻从业员均认为，传媒现时批评中央政府时有所顾忌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_us_china_thaad" target="bbc-mirror">美国称愿与中国讨论在韩部署THAAD计划</a>
 </h2>
