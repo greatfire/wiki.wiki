@@ -87,7 +87,7 @@
 </h2>
 <p>剑桥的房价自2010年以来上涨了50%，房价飙升的推手之一是中国买主。剑桥人又如何看待中国人的一往情深？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_savchenko_verdict_guilty" target="bbc-mirror">俄法庭对乌克兰飞行员 作出有罪判决</a>
 </h2>
