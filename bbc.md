@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_two_brothers" target="bbc-mirror">比利时连环爆炸：“两兄弟”策划了布鲁塞尔机场爆炸案</a>
+</h2>
+<p>比利时媒体披露了袭击布鲁塞尔国际机场的两名自杀炸弹攻击者的名字——分别为哈立德和卜拉欣·埃尔－巴克拉伊（Khalid & Brahim el-Bakraoui）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160323_china_vaccine_scandal" target="bbc-mirror">中国问题疫苗案：数十人涉案“被控制”</a>
 </h2>
 <p>最早发现并公布案情的山东省已经“控制”了37名涉案人员。世卫组织通报称，储存不当或者过期的疫苗引发毒性反应的可能性极小。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>比利时首都布鲁塞尔机场和地铁站发生造成逾30人死亡的连环恐怖袭击后，比利时警方发出通缉，缉拿一名在事件后逃亡的嫌疑人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160322_uk_security" target="bbc-mirror">布鲁塞尔恐怖攻击 英国加强安全戒备</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国负责军控和全球安全事务的副国务卿高特莫勒说，在韩国部署这个导弹防御系统完全是为了针对朝鲜，而不是针对中国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_obama_cuba_speech" target="bbc-mirror">奥巴马：访问古巴是为埋葬最后的冷战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_taiwan_fishing_indonesia" target="bbc-mirror">印度尼西亚开枪驱赶台湾渔船 台官方盼厘清真相</a>
 </h2>
 <p>针对台湾两艘渔船在马六甲海峡遭到印度尼西亚政府开枪驱赶一事，台湾渔业署副署长黄鸿燕向BBC表示，全力厘清真相。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_maelbeek_metro_blast" target="bbc-mirror">视频：布鲁塞尔马尔比克地铁爆炸后现场</a>
-</h2>
-<p>布鲁塞尔马尔比克地铁爆炸后现场</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
