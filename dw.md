@@ -17,6 +17,101 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1II3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流泪的丁丁与愤怒的“撒尿小人”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继去年11月13日的巴黎恐袭事件后，3月22日布鲁塞尔连环爆炸再次震惊世界，目前袭击已经造成30余人丧生、200多人受伤。</p>
+<p>
+人们在世界各地纷纷向这个比利时首都表团结。周二晚，德国柏林勃兰登堡门、巴黎埃菲尔铁塔、意大利特莱维喷泉纷纷打上了比利时国旗黑黄红三色的灯。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19135645/19134886" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134886_401,00.jpg" alt="Berlin Brandenburger Tor Farben Licht Belgische Flagge Anteilnahme "></a>
+
+</div> <p>
+在社交媒体上，很多人也纷纷发文，为布鲁塞尔祈祷，祝福这座"巧克力之都"、"蓝精灵的故乡"。</p>
+<p>
+在推特#JeSuisBruxelles（我是布鲁塞尔）的标签下，很多人贴出了漫画，控诉恐怖主义，同时为比利时打气。</p>
+<p>
+<b>流泪的丁丁</b></p>
+<p>
+《丁丁历险记》是比利时著名系列漫画作品。在推特上，很多网友贴出了丁丁流泪的图画；也有人安慰道"丁丁不哭"。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Crying <a href="https://twitter.com/hashtag/Tintin?src=hash">#Tintin</a> becomes a symbol of solidarity against <a href="https://twitter.com/hashtag/Brussels?src=hash">#Brussels</a> bombings. <a href="https://twitter.com/hashtag/JeSuisBrussels?src=hash">#JeSuisBrussels</a> <a href="https://twitter.com/hashtag/JeSuisBruxelles?src=hash">#JeSuisBruxelles</a> <a href="https://t.co/rqelQpYnlW">pic.twitter.com/rqelQpYnlW</a></p>— Global Times (@globaltimesnews) <a href="https://twitter.com/globaltimesnews/status/712541942912049154">2016年3月23日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>"撒尿小童"</b></p>
+<p>
+在布鲁塞尔中心广场附近，矗立着著名的"撒尿小童"雕像，这也是这个比利时首都的地标。很多漫画家以尿童作为切入点，创作漫画控诉这次恐袭。</p>
+<p>
+例如，这张图上写着"PIS & LOVE"，其中PIS既谐音尿（piss)也谐音和平（peace）。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr">Solidarität und Liberalität in einem geeinten Europa, das unverrückbare Werte darstellt! ♡♥ <a href="https://twitter.com/hashtag/JeSuisBruxelles?src=hash">#JeSuisBruxelles</a> <a href="https://t.co/HtrYXZNbUF">pic.twitter.com/HtrYXZNbUF</a></p>— Tobias M. Seifart (@tseifart) <a href="https://twitter.com/tseifart/status/712254283677364224">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+在这张图片上，"撒尿小童"正愤怒地往恐怖分子身上尿尿。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="fr" dir="ltr">Attentats : la Belgique frappée <a href="https://t.co/uCVVcomZIf">https://t.co/uCVVcomZIf</a> <a href="https://t.co/U0OrlqN9FL">pic.twitter.com/U0OrlqN9FL</a></p>— Nawak (@NawakNawak) <a href="https://twitter.com/NawakNawak/status/712281278955986944">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>联系其他恐袭事件</b></p>
+<p>
+很多漫画将这次布鲁塞尔恐袭与去年巴黎恐袭联系起来，图片上，披着法国国旗的小人正在安慰披着比利时国旗的小人。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="fr" dir="ltr">LES ATTENTATS CE MARDI 22 MARS À BRUXELLES.<br>(Le dessin du Monde) <a href="https://t.co/9OCYMhOCpf">pic.twitter.com/9OCYMhOCpf</a></p>— PLANTU (@plantu) <a href="https://twitter.com/plantu/status/712229072512884736">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+在这张法国漫画家的作品上，则可以看到很多举着不同"Je Suis..."（我是……）牌子的人，一个举着"Je suis Bruxelles"（我是布鲁塞尔）牌子、想要加入进来的人问：能给我腾一点地方吗？</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">This cartoon was drawn by a French cartoonist after attacks in <a href="https://twitter.com/hashtag/Brussels?src=hash">#Brussels</a>. The man says: Can you make room for me? <a href="https://t.co/UfHnuNJcVu">pic.twitter.com/UfHnuNJcVu</a></p>— Mic (@micnews) <a href="https://twitter.com/micnews/status/712247278543749120">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>愤怒的薯条</b></p>
+<p>
+除了悲伤之外，还有愤怒。在这张图片上，这位网友直接用比利时传统小吃薯条竖起中指，让恐怖主义"去见鬼"。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="fr" dir="ltr">Je suis moules-frites. Je suis BD. Je suis Atomium. Je suis chocolat. Et pour les terroristes... <a href="https://twitter.com/hashtag/Bruxelles?src=hash">#Bruxelles</a> <a href="https://t.co/wKH5RXStF7">pic.twitter.com/wKH5RXStF7</a></p>— Jean-Manuel Tétris (@Canalha034) <a href="https://twitter.com/Canalha034/status/712202686335062016">2016年3月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1II4C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军轰炸基地组织训练营，数十人死亡</a>
 </h2>
 <p>
@@ -37,7 +132,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时媒体：确认自杀式袭击者身份 逮捕第三人</a>
 </h2>
@@ -68,7 +163,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时媒体：确认机场袭击者身份</a>
 </h2>
@@ -130,7 +225,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHrA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时通缉嫌犯 世界各地表团结</a>
 </h2>
@@ -683,18 +778,6 @@ rechts
 除了足球界，王健林的集团还将触角延伸到了体坛的其他领域。去年八月，万达集团斥资6.5亿美元，收购了世界铁人三项公司（World Triathlon Corp）。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHJa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场发生爆炸 多人受伤</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时布鲁塞尔机场周二早晨8时发生爆炸。据比利时媒体报道，机场内传出两次爆炸声，目前仅知有多人受伤。机场在爆炸发生后已暂时被封锁。伦敦天空新闻台（Sky News)报道，爆炸发生在机场入境大厅，靠近美国航空柜台。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
