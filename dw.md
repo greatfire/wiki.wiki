@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1II4C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军轰炸基地组织训练营，数十人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据位于华盛顿的美国国防部消息，数十名成员在美军对极端组织“基地组织”也门训练营的空袭中丧生。一位政府发言人说，周二的攻击展示了美军击败极端分子的决心。该训练营中有超过70名基地组织战士。具体死亡人数未被公布。</p>
+<p>
+据称，空袭击中的训练营位于哈季尔（Hajr）的山上。哈季尔位于也门东南省份哈德拉毛（Hadramaut）省会、海港城市穆卡拉（Al-Mukalla）以西，基地组织自2015年4月开始控制此地区。</p>
+<p>
+<br>
+也门官员早些时候曾表示，一场由沙特领导的空袭打死、打伤数十名在哈季尔的基地组织成员。目击者声称，受伤的武装分子被送往穆卡拉的一家医院，也有其他基地组织成员前往医院献血。</p>
+<p>
+伤亡人员中是否有平民尚不清楚。</p>
+<p>
+世界卫生组织曾表示，自2015年3月以来，共有6300人在沙特阿拉伯及其盟国对伊朗支持的什叶派反政府武装发动的轰炸中丧生。联合国最近一份人权声明说，其中有一半的死者为平民。</p>
+<p>
+基地组织阿拉伯半岛分支（AKAP）成立于2009年，由本·拉登属下的也门分支和沙特分支合并而成。该组织出名的恐袭行为包括去年对法国讽刺杂志“查理周刊”的致命攻击。也门是基地组织阿拉伯半岛分支的传统大本营，被西方专家评定为最危险的基地组织分支。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时媒体：确认自杀式袭击者身份 逮捕第三人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）图上的三人被警方确认为连环爆炸袭击的嫌犯。据比利时公共广播RTBF报道称，其中照片上穿深色上衣的二人分别为机场自杀式爆炸袭击者，分别名为Khalid El Bakraoui（哈利德·巴克劳伊）、Brahim El Brahim（布拉希·巴克劳伊），是两兄弟。报道称，两兄弟此前有犯罪记录，但未被怀疑与恐怖主义案件有关联。</p>
+<p>
+另一家比利时报纸称，第三名身着浅色上衣的嫌犯是现年２５岁的拉克哈维（Najim Laachraoui）。</p>
+<p>
+据路透社援引比利时报纸DH在网页发布的消息，拉克哈维周三在布鲁塞尔安德莱赫特区（Anderlecht）被捕。德新社援引比利时公共广播RTBF报道则称，警方在安德莱赫特区逮捕了一名与布鲁塞尔或巴黎恐袭案相关的人，但没有提被捕者姓名。</p>
+<p>
+<strong>与之前突击行动相关</strong></p>
+<p>
+比利时公共广播RTBF报道称，哈利德·巴克劳伊之前用假名在布鲁塞尔出租了一处公寓--正是上周警方在突击行动中击毙一名枪手的那处公寓。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19135574/19135051" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19135051_404,00.jpg" alt="Belgien Brüssel Sicherheitskräfte Militär Polizei "></a>
+
+</div> <p>
+调查人员在该公寓里发现了一面"伊斯兰国"的黑色旗帜、一支冲锋枪以及带有上周被逮捕的巴黎恐袭案主嫌指纹的引爆装置。</p>
+<p>
+目前，"伊斯兰国"已宣布对周二造成３０余人丧生、２００多人受伤的恐怖袭击负责。去年１１月１３日巴黎恐袭案的幕后同样也是该恐怖组织。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时媒体：确认机场袭击者身份</a>
 </h2>
 <p>
@@ -646,61 +699,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHJB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季或在缅甸新内阁中任职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）曾长期担任反对派领袖的缅甸全国民主联盟（NLD）主席、诺贝尔和平奖得主昂山素季被列入新内阁成员名单首位。共有18人的该名单昨天（3月21日）提交给了议会。本周内，议会将做出正式任命。昂山素季在新内阁中会担任何职，暂不清楚。</p>
-<p>
-观察家猜测，现年70岁的昂山素季会担任外长。该职务将保障她进入目前仍由军方控制的大权在握的国家安全委员会。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19132777/19116937" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19116937_404,00.jpg" alt="Myanmar Htin Kyaw Staatspräsident mit Aung San Suu Kyi Parteivorsitzende" title="昂山素季与新当选总统吴廷觉（2016.3.15）"></a>
-<p>昂山素季与新当选总统吴廷觉（2016.3.15）</p>
-</div> 
-<p>
-<strong>政治考量</strong></p>
-<p>
-根据这个东南亚国家的复杂的政治规定，若在内阁中任职，昂山素季很可能必须辞去全国民主联盟主席一职，并放弃议员资格。</p>
-<p>
-全国民主联盟由昂山素季在28年前组建。在她的领导下，全国民主联盟在去年11月举行的历史性选举中大获全胜。但根据缅甸现行宪法，昂山素季本人不能任国家总统。一周前，议会选举她的长年忠实盟友吴廷觉（Htin Kyaw）为下届总统。不过，昂山素季此前已明确表示，未来，她将从"高于"新总统的地位出发，在幕后间接参与国家决策。</p>
-<p>
-新</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19132777/19116847" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19116847_404,00.jpg" alt="Myanmar Parlament wählt neuen Präsidenten" title="根据缅甸现行宪法，昂山素季不能竞选国家总统"></a>
-<p>根据缅甸现行宪法，昂山素季不能竞选国家总统</p>
-</div>
-<p>总统吴廷觉被认为绝对忠诚于昂山素季，他领导的新政府面临一系列挑战，其中包括处理与军方的关系、经济发展、边境地区的民族纠纷和冲突、固有利益集团、尽快改善国家基本设施、振兴长期遭忽视的教育、改善医疗服务。</p>
-<p>
-数十年里掌控国家大权的军方曾长期监禁昂山素季和全国民主联盟的其他成员。根据现行宪法，军方至少拥有议会中的四分之一议席，并确保军队领导人直接掌控内政、边防以及国防等3个关键部。</p>
-<p>
-观察家指出，昂山素季以外长身份进入国家安全委员会对军方是一种制约，有助于吴廷觉总统执政。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHFv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻马里军事培训人员遭袭击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，身份不明的持枪袭击者试图冲击欧盟驻马里军事培训人员在首都巴马科下榻的酒店。目击者称，其中一名袭击者被当场击毙，交火持续了数分钟的时间。马里国防部一名发言人证实酒店门口发生了枪击事件。</p>
-<p>
-在马里，来自欧盟的军事专家帮助该国军队培训士兵，以应对反恐斗争。德国联邦国防军的成员也参与了这一使命。不过目前尚不清楚在遭袭击人员中是否有德国军人，但是据欧盟驻马里使命团在推特（Twitter）上透露，使命团成员中没有伤亡。目前该区域已经恢复安全。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
