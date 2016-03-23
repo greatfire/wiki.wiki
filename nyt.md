@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160323/c23chinacuba/" target="nyt-mirror">美国古巴关系解冻，中国谨慎评论</a>
+</h2>
+<p>关于奥巴马访问自己的共产主义伙伴，中国的评论谨慎中含着批评。民族主义报纸警告美国不要推行霸权主义，官媒呼吁美国放下傲慢。                Stephen Crowley/The New York Times                本周一，奥巴马与古巴总统劳尔·卡斯特罗会晤。                北京——如果在哈瓦那与古巴总统劳尔·卡斯特罗(Raúl Castro)会晤之后，奥巴马总统想寻求一些鼓励，那在中国新闻媒体上是找不到的。“要与古巴和解，美国需要放弃傲慢，”官方通讯社新华社的一则标题高呼道。“奥巴马出访后，古美关系还有漫漫长路要走，”官方英文报纸《中国日报...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160322/c22beijing/" target="nyt-mirror">给北京“鼠族”的地下生活加点创意</a>
 </h2>
 <p>为经受核打击而设计建造的防空洞成为北京数十万地下居民的家。被称为“鼠族”的居民多为外来务工者。政府曾宣布取缔地下室，但这些穷困的“鼠族”如何能找到容身地？                Gilles Sabrie for The New York Times                在北京的一个老防空洞里，地瓜社区中心在准备一个艺术展。                                    Gilles Sabrie for The New York Times                    郭成宝（音）是一名保安，住在地瓜社区中心上面的一个地下房间里。     ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160322/t22cubaus/" target="nyt-mirror">风雨55年，回顾美古关系变迁</a>
 </h2>
 <p>1959年卡斯特罗领导古巴革命成功后，美国与古巴陷入了长达半世纪的敌对。奥巴马访古破冰之际，时报图集回顾了猪湾事件、古巴导弹危机等重要历史时刻。                United Press International                这张1957年的照片被认为是现存的唯一一张菲德尔·卡斯特罗在秘密丛林基地的图像。                                    Miguel Vinas/Prensa Latina, via Agence France-Presse                    约1500位古巴流亡人士被美国中央情报局训练...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160322/c22indonesia/" target="nyt-mirror">中国海警阻印尼扣押中方渔船，印尼召见中国大使</a>
-</h2>
-<p>印尼指一艘中国渔船在其水域非法捕鱼，扣押渔船时遭遇中国海警阻挠，中方夺回船只。印尼做出愤怒回应，召见中国大使。中国与东盟国家在南海地区再起冲突，关系日益紧张。                Darren Whiteside/Reuters                周一，印度尼西亚外交部长列特诺‧马尔苏迪会见了中国驻雅加达大使馆的代表。                印度尼西亚雅加达——印度尼西亚周一气愤地召见了中国驻印尼大使，这之前中国海岸警卫队强行追回一艘被印尼当局没收的渔船，事件标志着两国在南中国海的紧张关系进一步升级。这一海上冲突也表明，印尼可能要强化其在该地区对中国采取的立场。据...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
