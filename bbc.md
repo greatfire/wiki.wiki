@@ -39,7 +39,7 @@
 </h2>
 <p>最早发现并公布案情的山东省已经“控制”了37名涉案人员。世卫组织通报称，储存不当或者过期的疫苗引发毒性反应的可能性极小。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_why_brussels_attacked" target="bbc-mirror">布鲁塞尔连环爆炸：比利时首都为何成为目标</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国在港口、边界和机场加强了安全措施，尽管警方和政府负责人坚持声称目前没有得到英国会成为攻击目标的具体情报。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_hongkong_media_freedom" target="bbc-mirror">港新闻自由指数连年下跌 媒体自我审查严重</a>
 </h2>
