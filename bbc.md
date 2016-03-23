@@ -21,7 +21,7 @@
 </h2>
 <p>巴塞尔艺术展亚洲总监黄雅君周二（3月22日）于香港展会记者会上，回答BBC中文网记者关于巴塞尔选择在香港举办的原因，并回应中国经济放缓对艺术市场可能造成的冲击。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_new_zealand_baby_powder_blackmail" target="bbc-mirror">新西兰商人威胁向出口中国奶粉投毒被判刑</a>
 </h2>
