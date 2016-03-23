@@ -33,7 +33,7 @@
 </h2>
 <p>比利时首都布鲁塞尔机场和地铁站发生造成逾30人死亡的连环恐怖袭击后，比利时警方发出通缉，缉拿一名在事件后逃亡的嫌疑人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160322_uk_security" target="bbc-mirror">布鲁塞尔恐怖攻击 英国加强安全戒备</a>
 </h2>
