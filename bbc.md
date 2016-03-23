@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_gal_brussels_blasts" target="bbc-mirror">图辑：布鲁塞尔连环爆炸事件</a>
+</h2>
+<p>布鲁塞尔国际机场和城铁车站在繁忙时间发生炸弹袭击，造成数十人死伤，这些画面看似很远，又近在眼前。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_police_hunt_suspect" target="bbc-mirror">比利时连环爆炸：警方缉拿爆炸案疑凶</a>
 </h2>
 <p>比利时首都布鲁塞尔机场和地铁站发生造成逾30人死亡的连环恐怖袭击后，比利时警方发出通缉，缉拿一名在事件后逃亡的嫌疑人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160322_uk_security" target="bbc-mirror">布鲁塞尔恐怖攻击 英国加强安全戒备</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_belgium_brussels_bombs_europe" target="bbc-mirror">比利时连环爆炸 欧洲进入警戒</a>
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_china_vaccine_9" target="bbc-mirror">中国问题疫苗继续发酵 九家企业被通报遭查</a>
-</h2>
-<p>涉及中国多个省市的9家药品批发企业因涉嫌山东“问题疫苗”案被通报。调查结果将于3月25日前上报国家药品监管总局。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
