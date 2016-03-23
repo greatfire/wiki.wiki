@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_new_zealand_baby_powder_blackmail" target="bbc-mirror">新西兰商人威胁向出口中国奶粉投毒被判刑</a>
+</h2>
+<p>一名60岁的新西兰商人声称要向出口至中国的新西兰奶粉投毒，被联邦法院判处监禁八年半。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_two_brothers" target="bbc-mirror">比利时连环爆炸：“两兄弟”策划了布鲁塞尔机场爆炸案</a>
 </h2>
 <p>比利时媒体披露了袭击布鲁塞尔国际机场的两名自杀炸弹攻击者的名字——分别为哈立德和卜拉欣·埃尔－巴克拉伊（Khalid & Brahim el-Bakraoui）。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>香港新闻团体调查显示，新闻自由指数连续两年下降，其中自我审查的评分最差。公众及新闻从业员均认为，传媒现时批评中央政府时有所顾忌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160322_us_china_thaad" target="bbc-mirror">美国称愿与中国讨论在韩部署THAAD计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussel_explosions_general" target="bbc-mirror">布鲁塞尔连环爆炸：我们知道的是什么？</a>
 </h2>
 <p>在布鲁塞尔国际机场和一个地铁站发生了爆炸，造成许多伤亡。还没有任何组织声称对比利时发生的攻击负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_taiwan_fishing_indonesia" target="bbc-mirror">印度尼西亚开枪驱赶台湾渔船 台官方盼厘清真相</a>
-</h2>
-<p>针对台湾两艘渔船在马六甲海峡遭到印度尼西亚政府开枪驱赶一事，台湾渔业署副署长黄鸿燕向BBC表示，全力厘清真相。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
