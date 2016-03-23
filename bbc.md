@@ -57,7 +57,7 @@
 </h2>
 <p>布鲁塞尔国际机场和城铁车站在繁忙时间发生炸弹袭击，造成数十人死伤，这些画面看似很远，又近在眼前。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_police_hunt_suspect" target="bbc-mirror">比利时连环爆炸：警方缉拿爆炸案疑凶</a>
 </h2>
