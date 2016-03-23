@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160323/c23chappatte-inyt/" target="nyt-mirror">古巴张开双手欢迎“美帝”（漫画）</a>
+</h2>
+<p>共产主义的古巴收起了“美帝国主义滚回去”的口号，热情欢迎奥巴马的访问。经历了90年的敌对之后，美古关系出现改善的希望。                                                美古关系新时代。相关文章:风雨55年，回顾美古关系变迁奥巴马：制裁古巴不符合我们的利益纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160323/c23whatweknow/" target="nyt-mirror">快速了解布鲁塞尔爆炸案</a>
 </h2>
 <p>欧洲心脏遭遇袭击，各国震惊。法国总理宣称欧洲进入战争状态。点击这里了解比利时布鲁塞尔爆炸案发生十余小时后，一些已知的事实和未解之谜。                Ketevan Kardava, via Associated Press                                • 发生了什么？当地时间周二上午接近8点，布鲁塞尔机场候机大厅发生两起爆炸，造成大约10人死亡。至少其中一起是自杀式炸弹袭击。大约一小时后，布鲁塞尔市中心距离欧盟核心机构不远的马尔比克(Maelbeek)地铁站发生爆炸，造成约20人死亡。另有230多人受伤。• 幕后主使是伊斯兰国吗？爆炸事件发生八...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160322/c22beijing/" target="nyt-mirror">生活在地下的北京“鼠族”</a>
 </h2>
 <p>为经受核打击而设计建造的防空洞如今成北京数十万地下居民的家。被称为“鼠族”的居民多为外来务工者。政府曾宣布取缔地下室，但这些穷困的“鼠族”如何能找到容身地？                Gilles Sabrie for The New York Times                在北京的一个老防空洞里，地瓜社区中心在准备一个艺术展。                                    Gilles Sabrie for The New York Times                    郭成宝（音）是一名保安，住在地瓜社区中心上面的一个地下房间里。    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160322/t22lens-tsunami/" target="nyt-mirror">震后五年，一个分崩离析的日本家庭</a>
-</h2>
-<p>五年前的福岛地震导致成千上万人流离失所，78岁的佐都尚志失去了儿子。佐都一家曾努力重建家园，但灾难留给这个家庭的伤口没能复原，他们最终走向了分崩离析。                Hiroko Masuike/The New York Times                在日本大地震与海啸五周年的前一天，78岁的佐都尚志（音）来到气仙郡龙泉寺为亲人扫墓，当年的灾害导致成千上万人死亡或流离失所。                地震往往在瞬间爆发，它对人的长期影响更加难以测量，也更少地作为记录作品的题材。摄影师益池广子(Hiroko Masuike)长期跟拍一个普通的日本家庭——佐都家族。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
