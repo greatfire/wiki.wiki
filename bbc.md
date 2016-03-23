@@ -81,7 +81,7 @@
 </h2>
 <p>比利时首都发生三起连环爆炸，目标针对交通枢纽。英国、法国、荷兰等国已强化保安措施。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160322_press" target="bbc-mirror">英媒：中国人为什么对剑桥情有独钟？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>针对台湾两艘渔船在马六甲海峡遭到印度尼西亚政府开枪驱赶一事，台湾渔业署副署长黄鸿燕向BBC表示，全力厘清真相。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vid_maelbeek_metro_blast" target="bbc-mirror">视频：布鲁塞尔马尔比克地铁爆炸后现场</a>
 </h2>
