@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160323/c23brooks/" target="nyt-mirror">“中年危机”是个伪命题</a>
+</h2>
+<p>中年是一个潜在的转折点，但这种转变可以是振奋人心的，而不是骇人听闻。人们可以更勇敢地抓住人生剩下的可能性，更深入地投入其中。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    “中年……危机”，只要说出前两个字，你大概就会补充出后两个字。这是一个走到旅途中间，发觉青春不再、前景堪忧、死期将至的阶段。于是，他们觉得一切都完了。买辆花里胡哨的跑车。开始做些愚蠢的事。这个老生常谈的说法只有一个问题，那就是它根本就不是真的。“实际上，几乎根本就没有中年危机存在的确...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160323/c23indonesia/" target="nyt-mirror">印尼雅加达出租车司机暴力抗议叫车应用</a>
 </h2>
 <p>约一万名出租车及其他公共交通工具司机进行抗议游行，要求封杀Uber等叫车软件。但抗议失控演变为暴力冲突，市中心交通瘫痪，有些抗议者还袭击了自家公司的出租车。                Darren Whiteside/Reuters                周二，印尼雅加达的传统出行方式驾驶员进行了针对叫车应用的抗议活动，期间出租车堵塞了路面。                印度尼西亚雅加达——周二上午，印度尼西亚首都雅加达的城中心陷入瘫痪。出租车和其他一些公共交通工具的司机进行了反对打车应用的大型暴力抗议活动，示威者阻塞交通要道，还攻击了没有参与抗议的其他出租车。印度尼西亚地面交通...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20160322/t22bitmoji/" target="nyt-mirror">你买不起的品牌时装，你的Bitmoji可以</a>
 </h2>
 <p>MK、CK、Rodarte…一些现实中你可能买不起的T台款，Bitmoji的虚拟小人却可以免费穿上。设计师除了给真人设计服装，Bitmoji小人的新款也不能落下。                Left, Michael Kovac/Getty Images for ELLE; right, Nowfashion                Calvin Klein2015年秋季时装秀上的一个造型（右）。去年10月，女演员阿什莉·曼德薇（左）身穿这身造型亮相。Bitmoji也推出了这个造型的虚拟版（中）。                你是否很想知道时装设计师们是如何保持自己的节奏的：秋装、...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22stay/" target="nyt-mirror">开放私营经济能留住向往美国的古巴人吗？</a>
-</h2>
-<p>为了挽救垂死的经济，古巴允许民众开办私营企业，但仍有成千上万人选择北上移居美国，这令人怀疑民众对经济改革的信心。不过，一个日益扩大的创业者群体却选择了留守。                Mauricio Lima for The New York Times                图片背景中的安东尼奥尼和桑德拉·卡马乔·罗德里格斯夫妇，给他们位于哈瓦那的烘焙店起名“炉灶兄弟”，意指他们在这家店成功开业之前为磨练手艺而烤焦的所有饼干。                                    Mauricio Lima for The New York Times     ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
