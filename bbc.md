@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_gch_five_things_keep_safe" target="bbc-mirror">生活小常识：恐怖袭击发生时 你该怎么办？</a>
+</h2>
+<p>当恐怖袭击发生的那一刻，如果身在现场，能做些什么尽可能使自己安全呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_us_election_trump_hillary" target="bbc-mirror">美国大选：特朗普和希拉里亚利桑那大获全胜</a>
 </h2>
 <p>美国共和与民主两党总统参选人特朗普与希拉里相继以大幅优势赢得亚利桑那州的初选。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160323_coc_school_classes_divided_scores" target="bbc-mirror">大家谈中国：小学按成绩分班不能在法外放羊</a>
+</h2>
+<p>放过申纪兰大妈、毛新宇老弟吧！年年的两会大家都有笑话看。可是谁又真正参政议政了呢？</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160323_fooc_disco_anthem_popular_damascus" target="bbc-mirror">记者来鸿：在大马士革听“红歌”观政局</a>
 </h2>
@@ -50,6 +62,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_two_brothers" target="bbc-mirror">比利时连环爆炸：一名关键嫌疑人“已经被抓获”</a>
 </h2>
 <p>此前，比利时媒体披露了袭击布鲁塞尔国际机场的两名自杀炸弹攻击者的名字——分别为哈立德和卜拉欣·埃尔－巴克拉伊（Khalid & Brahim el-Bakraoui）。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_brussels_attacks_two_brothers" target="bbc-mirror">布鲁塞尔连环袭击：比利时警方继续追捕在逃嫌犯</a>
+</h2>
+<p>比利时首都布鲁塞尔机场和地铁站的爆炸已经造成至少34人死亡、250人受伤。所谓的“伊斯兰国”宣称对此次事件负责。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160322_vd_brussels_timeline_map" target="bbc-mirror">视频：布鲁塞尔炸弹攻击事件和位置</a>
 </h2>
 <p>比利时首都布鲁塞尔的机场和市中心地铁周二（22日）发生三起爆炸袭击，地图显示了爆炸攻击的具体时间和方位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生几十人受伤</a>
-</h2>
-<p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生百人受伤</a>
-</h2>
-<p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生250人受伤</a>
-</h2>
-<p>比利时首都布鲁塞尔发生连环恐怖袭击，机场离境大楼发生自杀式炸弹袭击后，市中心欧盟总部附近的地铁站也发生爆炸，当局宣布最高戒备状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

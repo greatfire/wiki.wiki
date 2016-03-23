@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方表示尚无嫌犯被捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）图上的三人被警方确认为连环爆炸袭击的嫌犯。据比利时公共广播RTBF报道称，其中照片上穿深色上衣的二人分别为机场自杀式爆炸袭击者，分别名为Khalid El Bakraoui（哈利德·巴克劳伊）、Brahim El Brahim（布拉希·巴克劳伊），是两兄弟。报道称，两兄弟此前有犯罪记录，但未被怀疑与恐怖主义案件有关联。</p>
+<p>
+另一家比利时报纸称，第三名身着浅色上衣的嫌犯是现年２５岁的拉克哈维（Najim Laachraoui）。</p>
+<p>
+据路透社援引比利时报纸DH在网页发布的消息，拉克哈维周三在布鲁塞尔安德莱赫特区（Anderlecht）被捕。而德新社援引比利时公共广播RTBF报道则称，警方在安德莱赫特区逮捕了一名与布鲁塞尔或巴黎恐袭案相关的人，但没有提被捕者姓名。</p>
+<p>
+<strong>与之前突击行动相关</strong></p>
+<p>
+比利时公共广播RTBF报道称，哈利德·巴克劳伊之前用假名在布鲁塞尔出租了一处公寓--正是上周警方在突击行动中击毙一名枪手的那处公寓。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19135574/19135051" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19135051_404,00.jpg" alt="Belgien Brüssel Sicherheitskräfte Militär Polizei "></a>
+
+</div> <p>
+调查人员在该公寓里发现了一面"伊斯兰国"的黑色旗帜、一支冲锋枪以及带有上周被逮捕的巴黎恐袭案主嫌指纹的引爆装置。</p>
+<p>
+目前，"伊斯兰国"已宣布对周二造成３０余人丧生、２００多人受伤的恐怖袭击负责。去年１１月１３日巴黎恐袭案的幕后同样也是该恐怖组织。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1II88?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国问题疫苗事件 数十人被捕</a>
 </h2>
 <p>
@@ -51,7 +82,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流泪的丁丁与愤怒的“撒尿小人”</a>
 </h2>
@@ -146,7 +177,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流泪的丁丁与愤怒的“尿童”</a>
 </h2>
@@ -241,7 +272,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II4C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军轰炸基地组织训练营，数十人死亡</a>
 </h2>
@@ -325,7 +356,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II1p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外媒受邀登岛 台湾宣示太平岛并非“岩礁”</a>
 </h2>
@@ -423,7 +454,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHtP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马放弃孤立政策转向“棒球外交”</a>
 </h2>
@@ -791,35 +822,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHLF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场发生爆炸 造成多人死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时布鲁塞尔机场周二早晨8时左右发生爆炸，机场内传出两次爆炸声。比利时通讯社引述医院消息人士指出，至少10人死亡，30人受伤。伦敦天空新闻台（Sky News)则指出，爆炸发生在机场出境大厅，靠近美国航空柜台。</p>
-<p>
-在机场爆炸发生不久后，布鲁塞尔市中心的马尔比克地铁站（Maelbeek）也传出爆炸。该地铁站靠近欧盟机构建筑物。布鲁塞尔地铁公司已经关闭所有车站。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19132905/19132907" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19132907_401,00.jpg" alt="Belgien Brüssel Flughafen Zaventem Außenansicht Gebäude Feuerwehr" title="布鲁塞尔机场周二上午发生爆炸"></a>
-<p>布鲁塞尔机场周二上午发生爆炸</p>
-</div> 
-<p>
-布鲁塞尔机场已被关闭，机场运营方中止了飞机起降并取消所有航班，警方疏散了机场内的人员。所有通往机场的火车都暂时停运。比利时内政部长随后宣布，全国恐怖威胁警戒级别升至最高。</p>
-<p>
-比利时RTBF电视台的网站上发布的照片显示，大批旅客慌忙逃出机场建筑物，机场内冒出浓烟，多扇窗户碎裂。目前并不清楚该起爆炸事件是否为恐怖袭击。目击者对比利时通讯社表示，他们在爆炸前听见枪声，有人以阿拉伯语高声喊叫。</p>
-<p>
-自比利时上周逮捕巴黎恐袭案主要嫌犯阿布德萨拉姆（Salah Abdeslam）后，该国便进入高度警戒。比利时机场每年接纳旅客人次超过2300万人。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHLF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场爆炸 造成多人死亡</a>
 </h2>
 <p>
 <p>
