@@ -51,7 +51,7 @@
 </h2>
 <p>比利时首都布鲁塞尔的机场和市中心地铁周二（22日）发生三起爆炸袭击，地图显示了爆炸攻击的具体时间和方位。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussels_blasts_latest" target="bbc-mirror">比利时首都连环爆炸逾30人丧生几十人受伤</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>俄罗斯法官已经开始对乌克兰政府军飞行员娜迪娅·萨弗琴科宣判，这名女飞行员被指协助杀害了两名俄罗斯记者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160322_brussel_explosions_general" target="bbc-mirror">布鲁塞尔连环爆炸：我们知道的是什么？</a>
 </h2>
