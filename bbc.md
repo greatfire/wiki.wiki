@@ -27,7 +27,7 @@
 </h2>
 <p>在大马士革出生、长大的记者重返故乡，直面战乱后的物是人非。迪厅里，现在为什么人们爱听总统赞歌、70年代金曲？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160323_vid_hk_art_basel_adeline_ooi" target="bbc-mirror">视频：巴塞尔艺术展为何选择在香港举办</a>
 </h2>
