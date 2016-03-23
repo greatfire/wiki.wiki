@@ -51,7 +51,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流泪的丁丁与愤怒的“撒尿小人”</a>
 </h2>
