@@ -3,8 +3,6 @@
 <img src="https://raw.githubusercontent.com/greatfire/images/master/paopao-banner_0.png" alt="泡泡"/>
 <table>
     <tr>
-                <td>泡泡免
-        翻墙安卓应用</td>
                 
         
                 <td><a href="https://raw.githubusercontent.com/greatfire/feeds/master/paopao.rss"
@@ -14,12 +12,7 @@
                 <!-- <td><a href=""
         target="paopao-mirror">免翻墙网页版</a></td> -->
     </tr>
-        <tr>
-                <td><a href="https://raw.githubusercontent.com/greatfire/z/master/PaoPaoAndroid.apk"><img
-        src="https://raw.githubusercontent.com/greatfire/images/master/paopao.qr.png" /></a></td>
-                
-                <td></td>
-                
+    
         
             </tr>
 </table>
@@ -648,8 +641,6 @@
 </p>
 <table>
     <tr>
-                <td>泡泡免
-        翻墙安卓应用</td>
                 
         
                 <td><a href="https://raw.githubusercontent.com/greatfire/feeds/master/paopao.rss"
@@ -659,12 +650,7 @@
                 <!-- <td><a href=""
         target="paopao-mirror">免翻墙网页版</a></td> -->
     </tr>
-        <tr>
-                <td><a href="https://raw.githubusercontent.com/greatfire/z/master/PaoPaoAndroid.apk"><img
-        src="https://raw.githubusercontent.com/greatfire/images/master/paopao.qr.png" /></a></td>
-                
-                <td></td>
-                
+    
         
             </tr>
 </table>
