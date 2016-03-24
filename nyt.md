@@ -32,7 +32,7 @@
 </h2>
 <p>美国总统候选人特朗普在中国收获了两极化的评价。尽管对中国的抨击引起了很多反感，但粉丝认为他的当选未必对中国不利，其对穆斯林的强硬和强势做派也引发了共鸣。                Courtesy of Knowledge Bennett                洛杉矶艺术家Knowledge Bennett今年一月创作了以“自我、权力、财富、政治”为主题的混合媒质绘画系列，毛特朗普(Mao Trump)肖像画为其中之一。艺术家说他从两者身上找到某种相似。                3月中，美国总统候选人唐纳德·J·特朗普(Donald J. Trump)赢下密歇根州的初选，在共...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160324/c24belgium/" target="nyt-mirror">警方锁定布鲁塞尔恐袭嫌犯，1人仍在逃</a>
 </h2>
