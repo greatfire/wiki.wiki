@@ -17,6 +17,380 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IIVG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：真正的价值</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）什么叫精彩的演讲？一次精彩的演讲能够反映演讲者的精神状态，令人信服地阐述自己认为什么重要，什么不重要。从这个角度来看，德国联邦总统高克周三在同济大学的演讲的确是精彩的。这次讲话被认为是其首次访华期间具有指向性的重要演讲。高克坚信，中国社会已经变得更为多元了，而"这种多元化是思想活力的重要源泉，从而也是中国取得成功的重要源泉"。他认为，社会的学习能力非常重要，法治国家原则也同样重要。权力不应该凌驾于法律之上--共产党的权力也不例外。</p>
+<p>
+即使是社会福利市场经济也"离不开运转良好的法律制度"。除了法治精神以外，高克认为"不可剥夺的人权、三权分立、代议制民主和主权在民"都是启蒙思想的基本原则。如果没有"社会创新"的话，科技创新的价值也要大打折扣。高克还指出，德国人的经验是："福利制度如果跟民主秩序相结合，就会产生社会推动力"。上述都是高克认为重要的思想，大多数德国人也都会表示赞同。这么来看，他的演讲很成功。</p>
+<p>
+<b>难点：揭示弱点的同时避免奚落</b></p>
+<p>
+但是评判演讲的优劣还需要顾及听众。如何既指出对方的缺点，鼓励其改进，但同时又不能让对方有受到羞辱的感觉，与如何表达自己观点相比是一个更为艰难的任务。从这个角度看，国与国之间的关系和人与人之间的关系很相似。提出建设性的批评，对于家长面对孩子，老板面对职员来说已经很难。而最难的就是在面对朋友或者伴侣的时候，如何保持平等的对话。高克强调，中德之间的友谊桥梁需要以"真诚和坦率"来拓宽，说自己的访问旨在继续巩固长期信任。但是，真诚有时候也是会带来伤害的。在建设性的批评和破坏性的指责之间，往往只有一线之隔。</p>
+<p>
+然而，如果演讲稿里没有几个急剧的转折点，那就不是高克了。在第三段中就有一句话，在同济大学校方听起来可能会是一种傲慢的批评。"大学必须是一个能够自由地从事研究、自由开放地进行辩论的地方，一个思想能够不受阻碍地成长并为发展做出贡献的地方"。这自然是对的。但言下之意，这在中国的某些地方并不是理所当然，否则也就不值得一提了。所以这样的话语即使是同济大学的某些改革者，也有可能会理解为是针对他们过去几十年艰难赢得的学术空间的一种攻击。</p>
+<p>
+<b>鱼饵必须符合鱼的胃口</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19137370/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="本文作者"></a>
+<p>本文作者</p>
+</div>
+<p>而高克演讲中还有一句话也有类似的问题："只要社会和政府证明自己是有学习能力的系统，就能取得进步，包括在国家间关系这个领域。"从过去的三十年历史来看，中国政府可以说是最具有学习能力的政府之一了。是否所有的社会领域都能够取得同样程度的进步，这一点是值得讨论也应该讨论的。接下来的一番话虽然也是对的，但却有可能被理解为一种指责："物质财富或社会地位无法持久替代个体的自由权利"。大多数中国人的自由权利当然得到了显著的提升，虽然与此同时一些人权组织的权力受到了更强的限制。</p>
+<p>
+高克令人尊敬的一点就是，他敢于坦率地谈及批评性话题。这在总理默克尔身上也是司空见惯。从英国和法国人那里已经几乎听不到这样的声音了。高克希望自己的受众能够倾听，而且还希望启发他们思考。即使是中国人，也是在感觉自己受到理解的前提下，才更愿意倾听。鱼饵必须符合鱼的胃口，而不是钓鱼者。因此从一方面来看，强调自己也不是一下子就取得成功的做法是高克明智的选择。高克详细地叙述了德国的艰难学习过程。然而另一方面，首先肯定你的朋友已经取得了哪些成绩，然后再告诉他有哪些地方值得改进，这也是相当重要的。</p>
+<p>
+<b>没有获得足够的听众</b></p>
+<p>
+所以，如果要挑剔起来，高克在上海的演讲中最大的败笔就在于此。他虽然对中国丰富的历史文化遗产大加赞赏，但却紧接着就提出了批评。这其中的逻辑是：继承遗产就意味着担负责任。他的高度赞扬仅仅局限于经济上的成就和抗击贫困。然而，即使是在法治、政治参与、雇员权利，尤其是社会福利方面，中国都取得了很大的进步而且未来也很可能会有更多进步，这一点却在他的演讲稿中一笔带过。太遗憾了。因为这使得他所真正获得的中国听众，比人们原先所期望的要少得多。</p>
+<p>
+<i>德国之声专栏作者泽林(Frank Sieren)已经在北京生活了20多年。</i></p>
+<p>
+德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
+</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IIFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方：布鲁塞尔恐袭嫌犯曾参与巴黎恐袭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）到目前为止可以确认的是， 本周二（3月22日）在布鲁塞尔机场离港候机大厅引爆炸弹，造成数十人死亡的自杀式袭击者名为伊布拉希·巴克劳伊（Ibrahim El Bakaroui）。这位30岁的比利时人是上方图片中间的那位。而他的弟弟哈利德·巴克劳伊（Khalid El Bakraoui）则是在布鲁塞尔马尔比克地铁站（Maelbeek）引爆炸弹的自杀袭击者。</p>
+<p>
+据布鲁塞尔警方周三晚间的最新消息，上面照片里走在伊布拉希·巴克劳伊左边的嫌犯就是曾经于去年11月参与巴黎系列恐怖袭击案的拉克哈维（Najim Laachraoui）。他也引爆了手推车中的炸弹。照片右边戴帽子的嫌犯没有引爆炸弹，据布鲁塞尔警方消息，该嫌犯目前仍然在逃。之前，位于布鲁塞尔的各路媒体曾猜测警方已经抓获了这名在逃嫌犯，随后比利时最高检察官范利夫（Frederic Van Leeuw）否认了相关消息。</p>
+<div>
+<strong>默哀一分钟</strong>
+</div>
+<p>
+中欧时间周三（3月23日）中午12点，比利时为恐袭中的遇难者默哀一分钟。此外，比利时政府也在周二的袭击事件后宣布，截至周四降半旗、进行全国哀悼。</p>
+<p>
+在周三中午的新闻发布会上，比利时检方除
+<a href="http://dw.com/zh/%E7%A1%AE%E8%AE%A4%E4%B8%A4%E5%90%8D%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB%E8%80%85%E8%BA%AB%E4%BB%BD-%E6%95%B0%E4%BA%BA%E4%BB%8D%E7%84%B6%E5%9C%A8%E9%80%83/a-19135574">公布在机场和地铁进行自杀式袭击的二人身份</a>外，同时表示，警方在袭击后发现了15公斤的爆炸物。</p>
+<p>
+土耳其总统埃尔多安周三最新声称，该国曾于2015年7月将布鲁塞尔恐袭案中的一名嫌犯驱逐出境。但比利时当局在没有理会土耳其方面发出的警告同时，允许该嫌犯自由行动。</p>
+<p>
+<b>危险仍然存在</b></p>
+<p>
+同样在周三，比利时足协宣布，取消原定于下周二（3月29日）在布鲁塞尔博杜安国王体育场举行的比利时与葡萄牙的欧锦赛热身赛。随后传出消息，比赛改在葡萄牙莱里亚举行。</p>
+<p>
+据德国《世界报》报道，鉴于袭击，欧委会考虑引入新机场安检措施，在进入机场大楼前就进行安检。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19136387/19135747" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19135747_401,00.jpg" alt="Belgien Sicherheitskontrolle am Hauptbahnhof in Brüssel" title="周三的布鲁塞尔火车站戒备森严"></a>
+<p>周三的布鲁塞尔火车站戒备森严</p>
+</div> <p>
+美国外交部则提醒在欧洲的美国公民注意安全，表示在体育赛事场馆、旅游景点、餐厅以及公共交通存在风险，特别要是在复活节假日期间注意安全。</p>
+<p>
+德国科学与政治基金会专家施泰因贝格（Guido Steinberg）在接受德国之声采访时表示，薄弱的安保机构以及大量"圣战分子"的存在让布鲁塞尔成为了恐怖主义的目标，他同时也表示，危险仍然存在，"而且不仅仅是在布鲁塞尔"。</p>
+<p>
+<b>欧盟急寻对策</b></p>
+<p>
+欧盟可能周四就布鲁塞尔恐袭举行特别部长会议。荷兰司法部长在Twitter上写道，比利时方面提出了这一请求，目前欧盟轮值主席国荷兰已经开始做相关准备。</p>
+<p>
+鉴于布鲁塞尔机场的爆炸事件，包括法国、德国、荷兰等国的机场均加强了警戒。德国联邦警察局发言人表示，德国当局已经提高了机场、火车站的安全措施，同时收紧边境安检。</p>
+<p>
+与此同时，比利时全面加强安全防护，加强对该国核电站的安保，出入车辆都受到警察和军方盘查。布鲁塞尔铁路集团SNCB-NMBS周三宣布，该市大部分铁路交通重新开放，同时加强安保措施，机场站和一些小站继续处于关闭中。布鲁塞尔机场周三继续保持关闭状态。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IIFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其：曾将布鲁塞尔恐袭嫌犯驱逐出境</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中欧时间周三（3月23日）中午12点，比利时为恐袭中的遇难者默哀一分钟。此外，比利时政府也在周二的袭击事件后宣布，截至周四降半旗、进行全国哀悼。</p>
+<p>
+在周三中午的新闻发布会上，比利时检方除
+<a href="http://dw.com/zh/%E7%A1%AE%E8%AE%A4%E4%B8%A4%E5%90%8D%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB%E8%80%85%E8%BA%AB%E4%BB%BD-%E6%95%B0%E4%BA%BA%E4%BB%8D%E7%84%B6%E5%9C%A8%E9%80%83/a-19135574">公布在机场和地铁进行自杀式袭击的二人身份</a>外，同时表示，警方在袭击后发现了15公斤的爆炸物。</p>
+<p>
+比利时警方到目前为止的调查结果显示，3·22布鲁塞尔恐袭案中四名自杀式袭击者中的三人已经身亡。其中两人是兄弟。一人仍然在逃。之前，位于布鲁塞尔的各路媒体曾猜测警方已经抓获了这名在逃嫌犯，随后比利时最高检察官范利夫（Frederic Van Leeuw）否认了相关消息。</p>
+<p>
+土耳其总统埃尔多安周三最新声称，该国曾于2015年7月将布鲁塞尔恐袭案中的一名嫌犯驱逐出境。但比利时当局在没有理会土耳其方面发出的警告同时，允许该嫌犯自由行动。</p>
+<p>
+<b>危险仍然存在</b></p>
+<p>
+同样在周三，比利时足协宣布，取消原定于下周二（3月29日）在布鲁塞尔博杜安国王体育场举行的比利时与葡萄牙的欧锦赛热身赛。随后传出消息，比赛改在葡萄牙莱里亚举行。</p>
+<p>
+据德国《世界报》报道，鉴于袭击，欧委会考虑引入新机场安检措施，在进入机场大楼前就进行安检。</p>
+<p>
+美国外交部则提醒在欧洲的美国公民注意安全，表示在体育赛事场馆、旅游景点、餐厅以及公共交通存在风险，特别要是在复活节假日期间注意安全。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19136387/19135747" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19135747_401,00.jpg" alt="Belgien Sicherheitskontrolle am Hauptbahnhof in Brüssel" title="周三的布鲁塞尔火车站"></a>
+<p>周三的布鲁塞尔火车站</p>
+</div> <p>
+德国科学与政治基金会专家施泰因贝格（Guido Steinberg）在接受德国之声采访时表示，薄弱的安保机构以及大量"圣战分子"的存在让布鲁塞尔成为了恐怖主义的目标，他同时也表示，危险仍然存在，"而且不仅仅是在布鲁塞尔"。</p>
+<p>
+<b>欧盟急寻对策</b></p>
+<p>
+欧盟可能周四就布鲁塞尔恐袭举行特别部长会议。荷兰司法部长在Twitter上写道，比利时方面提出了这一请求，目前欧盟轮值主席国荷兰已经开始做相关准备。</p>
+<p>
+鉴于布鲁塞尔机场的爆炸事件，包括法国、德国、荷兰等国的机场均加强了警戒。德国联邦警察局发言人表示，德国当局已经提高了机场、火车站的安全措施，同时收紧边境安检。</p>
+<p>
+与此同时，比利时全面加强安全防护，加强对该国核电站的安保，出入车辆都受到警察和军方盘查。布鲁塞尔铁路集团SNCB-NMBS周三宣布，该市大部分铁路交通重新开放，同时加强安保措施，机场站和一些小站继续处于关闭中。布鲁塞尔机场周三继续保持关闭状态。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19136387/19134649" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134649_401,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtige"></a>
+
+</div> <p>
+到目前为止可以确认的是， 本周二（3月22日）在布鲁塞尔机场离港候机大厅引爆炸弹，造成数十人死亡的自杀式袭击者名为伊布拉希·巴克劳伊（Ibrahim El Bakaroui）。这位30岁的比利时人是上方图片中间的那位。他左边的嫌犯手中也推着一辆带有炸药的行李车，但目前其身份不明。这两人在机场引爆了炸弹。照片右边戴帽子的嫌犯没有引爆携带的炸弹。而他也就是目前仍然在逃的嫌犯。之前有人猜测他就是曾于2015年11月参与巴黎系列恐袭事件的案犯拉克哈维（Najim Laachraoui），但随后比利时官方否认了这种说法。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IIOg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">经济放缓  消费支撑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国宏观经济发展评估专家咨询委员会（俗称经济贤人委员会）认为，受中国和其它出口市场经济趋冷的影响，德国经济增长速度放缓。由5人组成的这个机构在周三（3月23日）提交的一份评估报告中向下微调了对本年度经济增速的预测值。经济专家们预期，2016年，德国国内生产总值增长率为1.5%，此前的预估值是1.6%。专家们尚未将周二在布鲁塞尔发生的恐袭事件可能带来的后果计算在内。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19136962/19136040" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19136040_404,00.jpg" alt="Deutschland Wirtschaftsweisen Konjunkturprognose 2016/2017" title="德国宏观经济发展评估专家咨询委员会成员"></a>
+<p>德国宏观经济发展评估专家咨询委员会成员</p>
+</div> <p>
+专家们仍相信，今明两年仍可以不借新贷拿出用于难民的费用。专家们估计，在此期间，包括行政开支在内的追加费用将分别是137亿欧元和129亿欧元。</p>
+<p>
+根据德国经济研究所（DIW)）的计算，德国经济今年年初比上一季度增长了0.5%。不过，该研究所指出，这一增速难以“保持全年”。评估委员会成员们相信，使德国经济保持增势的主要原因是消费者高涨的消费热情，由于通胀率低、薪水增加，以及预期今年也将获得超过物价上涨指数的薪资增长，消费者们的钱包更鼓。</p>
+<p>
+根据专家们的计算，由于油价跌落，今年，物价平均上涨率将只有0.3%，2017年，通胀率升为1.4%，继续低于欧洲央行希望达到的2%左右的通胀率指标。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19136962/19100833" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19100833_404,00.jpg" alt="China Qingdao Hafen Schiff mit Containern davor LKW" title="德国经济感受到中国经济趋冷"></a>
+<p>德国经济感受到中国经济趋冷</p>
+</div> <p>
+为扭转欧元区低通胀现象，欧洲央行新近大幅扩大了货币量化宽松政策，将欧元区的基准利率降到了零。</p>
+<p>
+经济贤人们对此不无忧虑。评估委员会成员之一的施纳贝尔（Isabel Schnabel）就表示，宽松货币政策可能带来严重副作用，使银行难以盈利，并大大降低欧洲境内的改革压力。与欧洲央行不同，经济贤人们并不认为，欧元区出现滞涨风险。滞涨意味着价格呈螺旋下跌，从而阻碍经济发展。</p>
+<p>
+专家们预期，与去年秋季相比，以出口为导向的德国经济从海外得到的推动力要小一些。中国以及其它新兴国家的经济趋冷程度将超过上一次预估值。此外，日本和英国等若干重要工业国的经济发展也弱于预期。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19136962/19133602" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19133602_404,00.jpg" alt="Symbolbild Einkaufszentrum" title="国内消费支撑德国经济景气"></a>
+<p>国内消费支撑德国经济景气</p>
+</div> <p>
+德国宏观经济发展评估专家咨询委员会认为，在难民潮背景下恢复实施边检会对经济发展构成一大风险。专家们警告说，如果在申根协议区的人员出入境检查长期实施，欧洲境内的物流就会受阻。另一名成员施密特（Schmidt）强调，关键在于实施边检的时限，时间越长，损失便越大，正如一旦发生“Brexit（英国退出欧盟）”那样，它们将导致的国民经济损失无法计算。</p>
+
+</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IIMT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：没有丢脸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是德国总统高克此次访华的高潮：周三（3月23日）
+<a href="http://www.bundespraesident.de/SharedDocs/Downloads/DE/Reden/2016/03/160323-China-Universitaet-chinesisch.pdf?__blob=publicationFile" rel="nofollow" target="external" class="icon external">在上海同济大学的学生面前发表演讲。</a>对于跟随他一起来到中国的记者们来说，没有什么问题比他本人会如何就中国当前的形势表态更加重要的了。高克以开诚布公的表态出名，对社会主义国家政府持批评态度。</p>
+<p>
+现在演讲结束了。高克在其中提及了很多问题：这位德国总统表达了对中国文化的敬仰，称中国文化在中欧人民生活简陋时就已经达到了一定的高峰。他表示完全了解泱泱中华在19世纪时期要怎样忍受西方殖民国家的侮辱。他对中国自从奉行改革开放政策以来在经济上取得的成就表示赞赏。</p>
+<p>
+<b>德国的历史教训</b></p>
+<p>
+同时，他也表达了担忧。称德国人在媒体上看到中国人口稠密地区遭雾霾侵袭时都会颇为触动。他在演讲词里写道：有些德国人在想，怎样才能更加平均的分配财富，"那些完全走自己的路、似乎与官方路线相抵触的人有什么遭遇"？高克在访华期间会见了这些人，他们给高克留下了深刻的印象。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19136825/18376324" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376324_404,00.jpg" alt="Bilsky Philipp Kommentarbild App" title="Philipp Bilsky"></a>
+<p>Philipp Bilsky</p>
+</div>
+<p>总统高克特别提及了德国：表示前东德的政治体系没有合法性，因为它不是在自由、平等和秘密的民众选举中产生的。他指出，德国从纳粹时期总结出的教训是，绝对不能再允许权力凌驾于法律之上。他在提及环境问题时表示:公民社会组织在解决德国的环保问题时扮演了决定性的角色。</p>
+<p>
+<b>高克不忘初心</b></p>
+<p>
+据说，高克在与北京方面展开会晤前曾表示，不仅仅是中国政府，就连他自己也不想在访华的过程中丢脸。上海的这番演讲过后我们可以说：高克没有忘记自己的初心，同样也没有丢脸。</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">“</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">”</em></p>
+</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IIFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯与芬兰收紧边控阻难民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据芬兰电视台YLE报道，俄罗斯总统普京和芬兰总统尼尼斯特(Sauli Niinistö)在本周二（3月21日）举行会晤时达成共识，在两国边境的萨拉（Salla）和拉贾约瑟皮（Lotta-Raja-Jooseppi）口岸，只允许芬兰人、俄罗斯人和白俄罗斯公民通行。这项措施暂时有效期为180天。两国之间其他的边境口岸并不受限制。</p>
+<p>
+芬兰总统府在一份声明中表示："这项限制措施旨在阻止非法移民入境。"作为欧盟成员国，芬兰须履行义务、采取措施避免出现一条新的非法难民通道。</p>
+<p>
+德国《明镜在线》指出，前往欧洲中部并非只有
+<a href="http://dw.com/zh/%E8%8E%B1%E6%96%AF%E6%B2%83%E6%96%AF%E5%B2%9B%E4%B8%8A%E4%B9%B1%E8%B1%A1%E4%B8%80%E7%89%87/a-19131771">地中海</a>这一条通道。一些难民也会选择斯堪的纳维亚国家，这条路线也被称为冰河之路。</p>
+<p>
+德新社指出，芬兰与俄罗斯的边境长达1340公里，是申根区的外部边界。</p>
+<p>
+今年头两个月，约有千名难民取道俄罗斯抵达芬兰。去年通过这条路线到达芬兰的约有5500难民，他们主要来自叙利亚、阿富汗、伊拉克和伊朗。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IIBV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚抨击中国军事化南海</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在南海争端中，澳大利亚一直支持美国之捍卫南海航行自由的立场。此前，美国方面指责中国在西沙永兴岛布署防空导弹系统会加剧地区的紧张局势。越南对西沙群岛(又称帕拉塞尔群岛)也提有主权诉求。中国方面至今对西沙防空导弹布署一事既未确认，也未否认。</p>
+<p>
+澳大利亚总理特恩布尔(Malcolm Turnbull)周三(3月23日)同时也表示，澳大利亚对南海没有诉求，对这场国际法争端不持立场。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19136145/19056565" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19056565_401,00.jpg" alt="Satellitenbild Woody Island " title="今年2月的卫星照片显示，中国正在永兴岛上布署防空导弹系统。"></a>
+<p>今年2月的卫星照片显示，中国正在永兴岛上布署防空导弹系统。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E6%8B%9F%E5%B0%BD%E5%BF%AB%E5%90%91%E8%8F%B2%E4%BA%94%E4%B8%AA%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0%E6%B4%BE%E5%85%B5/a-19128726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美拟尽快向菲五个军事基地派兵</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国宣布，根据一份最新生效的防务协议，美军将可以使用菲律宾的五个军事基地，其中一个毗邻南中国海争议岛礁。 (19.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E7%BB%A7%E7%BB%AD%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%B2%9B/a-19126357" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军：中国可能在南海继续填海造岛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美海军上将理查森日前透露，美方观察到中国在与菲律宾存在争议的岛屿附近疑似为填海造岛做准备的活动。他还表示美方将会根据事态发展采取措施回应。 (18.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%81%E5%A4%A7%E9%A3%8E%E9%99%A9%E6%8E%92%E8%A1%8C%E6%A6%9C%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%A1%AC%E7%9D%80%E9%99%86%E5%B1%85%E9%A6%96/a-19123132" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">十大风险排行榜：中国经济硬着陆居首</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国杂志《经济学人》旗下智囊机构“经济学人智库”评选出全球十大风险，其中中国经济硬着陆名列榜首，中国扩张主义引发南海武装冲突排名第8。 (17.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+按照计划，特恩布尔4月份将访问中国。而中国政府在今年2月曾对澳大利亚的新国防开支计划表达了不满。</p>
+<p>
+中国方面已经多次指责美军在南海捍卫航行自由的巡航行为正在导致南中国海问题军事化。不久前，中国外长王毅表示，中国在南海地区的军事布署和美军在夏威夷布署军队的性质相同。</p>
+<p>
+中国同多个邻国存在着南海领土争端。南海同时也是重要的国际贸易航运路线，每年有约5万亿贸易额通过该水道完成。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确认两名自杀式袭击者身份 数人仍然在逃</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）照片上穿深色上衣的二人分别为周二布鲁塞尔地铁和机场自杀式爆炸的袭击者，分别名为哈利德·巴克劳伊（Khalid El Bakraoui）、布拉希·巴克劳伊（Brahim El Bakraoui），是两兄弟。据通讯社报道称，两兄弟此前有犯罪记录，但未被怀疑与恐怖主义案件有关联。</p>
+<p>
+另一家比利时报纸称，第三名身着浅色上衣的嫌犯是现年２５岁的拉克哈维（Najim Laachraoui）。目前，该人尚未被捉拿归案。</p>
+<p>
+在中欧时间13点的新闻发布会上，比利时检方确认了两名自杀式袭击者的身份，同时称，发动机场袭击的这两人也是布鲁塞尔地铁爆炸的作案者。</p>
+<p>
+德新社援引比利时检方称，在机场进行自杀式袭击的是布拉希·巴克劳伊（Ibrahim El Bakraoui），而在地铁进行自杀式袭击的是哈利德·巴克劳伊（Khalid El Bakraoui）。</p>
+<p>
+据美联社援引比利时检方称，数名可能与袭击相关联的人员目前仍然在逃。</p>
+<p>
+检方同时公布，周二的袭击案目前造成３１人丧生、２７０人受伤。</p>
+<p>
+<strong>与之前突击行动相关</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19135574/19135051" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19135051_404,00.jpg" alt="Belgien Brüssel Sicherheitskräfte Militär Polizei "></a>
+
+</div> <p>
+比利时公共广播RTBF报道称，哈利德·巴克劳伊之前用假名在布鲁塞尔出租了一处公寓--正是上周警方在突击行动中击毙一名枪手的那处公寓。</p>
+<p>
+调查人员在该公寓里发现了一面"伊斯兰国"的黑色旗帜、一支冲锋枪以及带有上周被逮捕的巴黎恐袭案主嫌指纹的引爆装置。</p>
+<p>
+目前，"伊斯兰国"已宣布对周二造成３０余人丧生、２００多人受伤的恐怖袭击负责。去年１１月１３日巴黎恐袭案的幕后同样也是该恐怖组织。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确认两名自杀式袭击者身份 第三人仍在逃</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）图上的三人被警方确认为连环爆炸袭击的嫌犯。其中照片上穿深色上衣的二人分别为地铁和机场自杀式爆炸的袭击者，分别名为哈利德·巴克劳伊（Khalid El Bakraoui）、布拉希·巴克劳伊（Brahim El Bakraoui），是两兄弟。据通讯社报道称，两兄弟此前有犯罪记录，但未被怀疑与恐怖主义案件有关联。</p>
+<p>
+另一家比利时报纸称，第三名身着浅色上衣的嫌犯是现年２５岁的拉克哈维（Najim Laachraoui）。</p>
+<p>
+在中欧时间13点的新闻发布会上，比利时检方确认了两名自杀式袭击者的身份，同时称，发动机场袭击的这两人也是布鲁塞尔地铁爆炸的作案者。</p>
+<p>
+德新社援引比利时检方称，在机场进行自杀式袭击的是布拉希·巴克劳伊（Ibrahim El Bakraoui），而在地铁进行自杀式袭击的是哈利德·巴克劳伊（Khalid El Bakraoui）。而该案的第三名嫌犯目前仍然在逃。</p>
+<p>
+检方同时公布，周二的袭击案目前造成３１人丧生、２７０人受伤。</p>
+<p>
+<strong>与之前突击行动相关</strong></p>
+<p>
+比利时公共广播RTBF报道称，哈利德·巴克劳伊之前用假名在布鲁塞尔出租了一处公寓--正是上周警方在突击行动中击毙一名枪手的那处公寓。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19135574/19135051" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19135051_404,00.jpg" alt="Belgien Brüssel Sicherheitskräfte Militär Polizei "></a>
+
+</div> <p>
+调查人员在该公寓里发现了一面"伊斯兰国"的黑色旗帜、一支冲锋枪以及带有上周被逮捕的巴黎恐袭案主嫌指纹的引爆装置。</p>
+<p>
+目前，"伊斯兰国"已宣布对周二造成３０余人丧生、２００多人受伤的恐怖袭击负责。去年１１月１３日巴黎恐袭案的幕后同样也是该恐怖组织。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方表示尚无嫌犯被捕</a>
 </h2>
 <p>
@@ -46,7 +420,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II88?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国问题疫苗事件 数十人被捕</a>
 </h2>
@@ -82,7 +456,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流泪的丁丁与愤怒的“撒尿小人”</a>
 </h2>
@@ -177,7 +551,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II3R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流泪的丁丁与愤怒的“尿童”</a>
 </h2>
@@ -272,7 +646,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II4C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军轰炸基地组织训练营，数十人死亡</a>
 </h2>
@@ -294,7 +668,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时媒体：确认自杀式袭击者身份 逮捕第三人</a>
 </h2>
@@ -325,7 +699,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II2I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时媒体：确认机场袭击者身份</a>
 </h2>
@@ -356,7 +730,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1II1p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外媒受邀登岛 台湾宣示太平岛并非“岩礁”</a>
 </h2>
@@ -387,7 +761,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHrA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时通缉嫌犯 世界各地表团结</a>
 </h2>
@@ -454,7 +828,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IHtP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马放弃孤立政策转向“棒球外交”</a>
 </h2>
@@ -533,319 +907,6 @@ rechts
 美国情报官员指出，他们认为布鲁塞尔的袭击事件很可能和去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）被捕有关。比利时检查官则认为，说两件事有联系，现在还为时过早。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHjD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔恐袭伤亡惨重 IS宣称犯案</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时首都布鲁塞尔周二遭遇连环恐怖袭击。上午八时左右，布鲁塞尔机场连续发生两次爆炸，造成14人死亡，81人受伤。事发约1小时后，布鲁塞尔市中心的马尔比克地铁站（Maelbeek）也传出爆炸声，导致20人死亡，106人受伤。截至周二午后，三起爆炸事件共造成至少34人丧生，近200人受伤。比利时当局随即将全国恐怖威胁警戒级别提升至最高等级第四级，封锁首都布鲁塞尔并关闭机场，暂停火车、地铁、公车等所有大众运输服务。欧盟机构及北约也将反恐警戒提高。</p>
-<p>
-比利时首相米歇尔因此取消了本周的访华行程。比利时内政部长让邦(Jan Jambon)宣布全国哀悼三日。</p>
-<p>
-比利时联邦检察官在一份声明中表示，三起爆炸事件都是恐怖袭击，其中至少一起发生在机场的爆炸是由自杀炸弹客所为。支持极端组织"伊斯兰国"（IS）的阿玛克通讯社（AMAQ）报道称，"IS战士周二以炸弹腰带和器材，在比利时首都布鲁塞尔的机场及市中心地铁制造爆炸"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHim?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：批评的任务非你莫属</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二的德语媒体继续关注总统高克的访华行程，《南德意志报》（Süddeutsche Zeitung）刊登的文章《雷鸣般的礼炮和轻柔的语调》（Kanonendonner und leise Töne）开篇写道："这不是一次享受的旅行，况且它的篇章还恰好在北京天安门广场上开启。周一，在1989年民主运动被镇压的地方，响起了欢迎高克总统的礼炮。轰鸣的礼炮声和德国国歌交织在一起，让人仿佛听到了战场上的硝烟弥漫，这种声音在广场上回荡，包围了站在中国国家主席习近平旁边略显矮小的高克。飘扬的红旗、仪仗队、火炮，这不是一个令人感到舒适的场合。"</p>
-<p>
-在高克访华期间，外界最为关注的就是他与中方领导人谈些什么，又会提出哪些批评性的意见。不过到目前为止，从媒体的报道来看，人们并未从这位德国总统的表态中听到什么格外清晰的声音。文章一针见血地指出其中问题所在："如果在这次访问期间，一开始并不能听到多少批评语调，那也是因为这次陪同总统访华的记者团队不被允许参加那些较为敏感的会见--这是主人一方的意愿。"</p>
-<p>
-尽管如此，作者认为，一向在民权领域不会压低语调的高克，这次在访华的一开始还是选择了谨慎。"在天安门广场上的礼炮欢迎仪式之后，他（高克）和习近平一起坐在一间像是给巨人居住的庞大会议厅里会谈。'亚洲大国和联邦德国能够有这样平衡而融洽的关系，令我感到十分满意'，高克说，'我们完全是抱着积极心态和好感看待中国崛起的。'尽管两国'体制不同'，但是却能'互相理解'。"</p>
-<p>
-<b>最合适的人选</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19134364/19134143" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19134143_404,00.jpg" alt="China Deutschland Joachim Gauck spricht mit Menschenrechtsanwälten in der Botschaft in Peking" title="高克会见维权律师莫少平"></a>
-<p>高克会见维权律师莫少平</p>
-</div>
-<p>而《日报》（taz）则对高克总统在北京会见维权律师和人权人士的行动予以高度赞赏。该报周二发表的署名评论文章写道："完全出人意料的是，他成功地于周一晚间在德国驻北京大使馆会见了中国的维权律师和人权人士代表。原本中国国家安全机构已经出动，想要制止这次见面。两年前，副总理加布里尔的这一计划就遭遇了失败。"</p>
-<p>
-作者继续指出，高克作为联邦总统，与政府首脑访华所面临的局面也不尽相同："在访华之前高克就已经明确表示，他的中国之行于其他欧洲政府首脑和国家元首将会有所不同。比如英国首相，早就不提那些有关人权侵害的事情了。而德国总理默克尔则是关起门来跟北京方面提一些个别异议人士的案例。但对于她来说，促进两国的经济合作还是主要任务。"</p>
-<p>
-"自然，与总理不同，高克因为没有行政权力，所以不会在中国签署什么贸易合作协议。所以人们也怀疑，中共领导人会不会把高克的警示之言放在心上。"--然而作者笔锋一转指出，尽管如此，在中国内部政治气氛持续紧张的今天，高克的批评才显得格外要紧。 "因为这种内政的强硬趋势早已经影响到德中关系。因为两国关系中一个重点，就是社会层面的交流。然而现在驻华的外国基金会、研究所和非政府组织目前都面临巨大的压力。即使是有着数十年传统的科学界合作也受到了不利影响。"</p>
-<p>
-在这一背景之下，作者最后总结道："出于其个人履历的原因，高克正是对中国领导人提出一些不愉快话题的最合适人选。他也深知该如何最好地利用这一机会。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHdE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李光耀逝世一周年 新加坡人缅怀之情未减</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周日（3月20日），约110名新加坡青年用4800余个橡皮擦拼成的一幅李光耀像揭幕。李光耀四弟李祥耀将最后一块橡皮擦粘上，表示李光耀"希望我们继续往前走"。</p>
-<p>
-李祥耀对媒体表示，在一周的时间内，在雨中排队与李光耀遗体告别的41.5万人中，有那么多年轻人，令他印象深刻。</p>
-<p>
-周日，不同族群的9个团体举行了缅怀活动。20岁的夏内斯（Shanice Vanessa Hedger）回忆说，母亲在电视上看李光耀追悼会时曾潸然落泪。"有很多人为这样一位公众人物落泪。我自己从未见过他。他献出一生建设新加坡。没有他，我们该怎么办？"</p>
-<p>
-在李光耀此前的选区丹戎巴葛集（Tanjong Pagar），周六展出以李光耀及其已故妻子柯玉芝命名的兰花。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19134020/18347776" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18347776_401,00.jpg" alt="Staatsbegräbnis für Singapurs Gründervater Lee Kuan Yew" title="李光耀去世后的国葬"></a>
-<p>李光耀去世后的国葬</p>
-</div> <p>
-民间活动还包括静默烛光集会，对李光耀生前喜欢去的地方的导览介绍，还有一本李光耀油画画册的出版。</p>
-<p>
-这本画册的创意来自72岁的艺术收藏家Vincent Chua。自2007年起，他四处收集李光耀的照片，委托中国的画家绘成油画。</p>
-<p>
-他对媒体说，画册是为了"显示我们的历史，在一个人的领导下，新加坡如何从第三世界国家变成第一世界" 。</p>
-<p>
-一座公共纪念馆的选址正在讨论中。文化部说，纪念馆从设计到建设都将参考公众意见。</p>
-<p>
-在李光耀62年前创建的人民行动党举行的缅怀仪式上，32岁的尼科尔（Nicole Peta Leong）说："我们必须继续努力，确保新加坡在世界舞台上保持竞争力，以此来感谢他为我们所做的一切--让我们成为统一的人民，无论他生前身后。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHQA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI有望破解苹果手机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国政府同苹果公司就解密手机问题发生激烈争执后，事态有望出现转机。周一晚些时候，政府方面在加州相关法庭宣布，联邦调查局获得一项建议，可以不需要苹果公司的协助也能够获取涉案手机的数据。这部手机的主人是一名已经死亡的恐怖袭击者。因此政府已经申请取消了原定周二举行的法庭聆讯。政府方面表示，还需要一段时间方可确定这一解密技术能够奏效。而一旦成功，警方就不再需要苹果公司的帮助。政府必须在四月五日前向法庭通报有关进展。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19133210/19054086" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19054086_401,00.jpg" alt="Apple logo "></a>
-
-</div> <p>
-二月中旬，法官裁定苹果公司必须为破解一部iPhone 5C手机提供帮助。圣贝纳迪奥发生的一起袭击案造成了14人死亡，袭击者为一对据信支持恐怖组织"伊斯兰国"的夫妇，他们在同警方交火中被击毙。涉案手机就是其中男性袭击者使用过的。有关当局希望苹果公司提供协助，取消输入十次错误密码后自动删除手机存储内容的设置。苹果拒绝了警方的这一要求，理由是编写这样的软件将对所有手机用户的安全性造成威胁。</p>
-<p>
-信息产业安全问题专家此前曾表示，美国国家安全局（NSA）可能有能力破解苹果手机。美国政府向法庭提交的申请中，并没有说明谁会向政府提供破解手机的技术手段。</p>
-<p>
-即使有关破解涉案手机的争执有所缓解，但电子产品加密问题的争论却会继续下去。在纽约一次类似的法庭审理中，法官支持苹果公司拒绝提供解码技术。一些高科技企业的加密技术已经非常先进，以至于厂家自身也无法获取用户的资料，更谈不上向司法机构提供相关信息，这一发展令检方极为不满。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHPw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：联合国解除对四艘涉朝船只制裁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社获得的外交电文，3月16日，中国请求联合国帮助，将这四艘船只从联合国对朝鲜制裁黑名单中删除。</p>
-<p>
-该电文是美国驻联合国代表处向多个美国大使馆发送的。其内容显示出美中在对朝新制裁上存在的角力。</p>
-<p>
-路透社报道称，据联合国外交圈内人士消息，安理会将发声明证实这四艘船只被解除制裁。</p>
-<p>
-中国与朝鲜的贸易占后者的九成。落实对朝制裁，中国扮演核心角色。</p>
-<p>
-<b>朝鲜海运集团</b><b>OMM</b></p>
-<p>
-在3月2日联合国安理会对朝决议中，有31艘船只因与朝鲜海运集团（OMM）有关受到制裁。该公司被认为为朝鲜运输武器等非法物资。</p>
-<p>
-中国驻联合国代表刘结一周一（3月21日）向路透社表示："我们发现这四艘船只不属于OMM。将这些船只列入黑名单的基础，就是属于OMM，所以如果错了，就要改正。"</p>
-<p>
-美国等西方国家官员曾表示，所有列入黑名单上的船只都经过仔细的审查。</p>
-<p>
-一名拒绝透露姓名的美国官员表示，中国提供了书面承诺，这四艘船只将不再使用朝鲜籍船员。之后，安理会对朝制裁委员会同意解除制裁。</p>
-<p>
-这四艘船只中也包括制裁生效数天后在菲律宾被扣押的货船"金腾号"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19133196/19088010" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088010_401,00.jpg" alt="UN Sicherheitsrat Nordkorea New York USA " title="3月2日联合国安理会通过对朝决议"></a>
-<p>3月2日联合国安理会通过对朝决议</p>
-</div> <p>
-<b>华盛顿的不满</b></p>
-<p>
-据路透社获得的电文，刘结一上周在与美国驻联合国代表鲍尔（Samantha Power）的一次会晤中提及这四艘船只的事宜。</p>
-<p>
-鲍尔批准向美国驻马尼拉、东京和首尔大使馆发送这条未列入保密级的电文。其中显示，美国官员认为，中国试图阻碍联合国对朝制裁专家组的定期延续，以此要求取消对四艘船只的制裁。</p>
-<p>
-对朝制裁专家组由国际专家组成，负责监督、研究可能存在的违反决议的行为，并就应制裁的对象提出建议。</p>
-<p>
-电文中称，刘结一请鲍尔帮助，以"简单、顺利、迅速的方式"将四艘船只从黑名单中删除，以便专家组可以继续工作。</p>
-<p>
-电文称，鲍尔告诉刘结一，中国的相关举动、包括试图阻碍专家组的延续，"在华盛顿引发不太好的回响"。</p>
-<p>
-电文称，鲍尔在与刘结一对话中说："你们不必胁迫我们，因为我们诚心希望制裁得到良好的落实"。</p>
-<p>
-刘结一周一向路透社表示，他预计专家组"将按照安理会正常程序予以延续"。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHNq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016博鳌年会—数亮点、表信心</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"亚洲新未来：新活力与新愿景"--这是今年博鳌亚洲论坛（3月22日-3月25日）的年会主题。其中"亚洲新未来"是延续过去两年的主题，而"新活力与新愿景"则是今年的关键词，也是各媒体报道的重点。然而，该主题要传递出的是哪些信息？</p>
-<p>
-亚洲是目前全球经济增长最快的地区，然而其近来的发展有所放缓。中国经济增速下滑给亚洲市场带来了严重冲击。在这一背景下，论坛主题显然是围绕着自我打气与提振经济。</p>
-<p>
-中国《国际金融报》报道说，"3个'新'强调的是经济新增长点"。官媒新华社则在报道中强调了亚洲经济具有活力，"将在全球经济和金融治理中发挥重要的引领作用"。"新华财金社"在其有关年会的英语报道中援引澳大利亚经济学家称，"中国将继续是亚洲发展的巨大驱动"。</p>
-<p>
-<b>媒体总结亮点 民众兴趣有限</b></p>
-<p>
-据中国官媒报道，12国领导人、2000多名嘉宾出席这次论坛年会。中国总理李克强将于3月24日发表主旨演讲，显然是各方关注的焦点。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19133066/19119356" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119356_404,00.jpg" alt="China Regierungs-PK Li Keqiang" title="两会记者会上的李克强"></a>
-<p>两会记者会上的李克强</p>
-</div> <p>
-李克强在不久前的两会上，表达了对中国经济的信心。人们期待这位总理道出"妙方"：如何在目前众所周知的出口下降、内需有限等棘手问题之下，顺利实现中国经济转型？</p>
-<p>
-因此，其主旨演讲也被博鳌亚洲论坛官网总结为这次年会"七大亮点"的第一项。其他"亮点"则分别是"供给侧改革成多场讨论主题"；"多方纵论亚洲经济新活力"；"直击全球经济痛点"；"全球治理的新挑战，呼吁政策沟通"；"互联网议题'井喷'，同行对话亮点多"；"亚洲文化新诗篇：传统与未来的交融"。</p>
-<p>
-对于这个经济论坛，中国网上民众的反响有限。微博上，除了各大媒体的报道外，普通用户有关博鳌的帖子寥寥。"亚洲政商学界领袖的思想碰撞"（中国官媒语）似乎还未激起民众心中的火花。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHP4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普高调挺以色列</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）特朗普当地时间周一（3月22日）在华盛顿对美国犹太人代表表示，如果当选下届总统，他将把废除国际社会与伊朗的核问题协议列为自己的最优先外交项目。这位自己出资竞选的亿万富翁在美以公共事务委员会（Aipac）年度政治大会上发言时称，取消这一"灾难性协议"将是他作为总统的首要使命。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19133142/18633421" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18633421_404,00.jpg" alt="Barack Obama Washington USA Atom Iran " title="与伊朗核问题协议被认为属于奥巴马总统的最重要政治遗产"></a>
-<p>与伊朗核问题协议被认为属于奥巴马总统的最重要政治遗产</p>
-</div>
-<p>据报道，在党内初选中明显领先的特朗普强调说，他长期从事商务，深谙生意之道，对美国、对以色列、对整个中东地区，伊朗核问题协议都是"一个灾难"。</p>
-<p>
-经长期艰巨谈判，去年7月，在美国主导下，国际六方（联合国５个常任理事国加德国）与伊朗达成核问题协议。今年1月中旬，该协议生效，国际社会对伊朗的大部分贸易和金融制裁取消；作为交换，德黑兰承诺接受国际社会对其核计划的全面监控。</p>
-<p>
-多年来，国际社会一直指控伊朗在民用幌子下，秘密开发核武器。伊朗政府始终否认。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19133142/19132635" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19132635_401,00.jpg" alt="USA Republikaner Donald Trump AIPAC Rede in Washington" title="大会会场"></a>
-<p>大会会场</p>
-</div>
-<p>该协议被白宫称为美国多年来最重大外交成就之一，被视为属于奥巴马总统的最重要政治遗产。不过，该协议受到以色列的坚决反对。内塔尼亚胡总理多次声明，随着该协议的签署，以色列的国家安全受到空前威胁，以色列不会让自己受该协议的制约，将采取包括军事打击在内的一切手段，阻止伊朗获得核武器。奥巴马总统任职以来，美以关系持续降温。本月上旬，美国白宫宣布，内塔尼亚胡总理取消了中旬访美、与奥巴马总统会晤的计划，成为两人关系远未愈合的最新迹象。</p>
-<p>
-特朗普昨天在有1.8万人出席的美以公共事务委员会本年度政治会议上表示，奥巴马总统可能是以色列的"最大梦魇"。这位共和党下届总统的最热门人选宣布，倘若胜选，他将承认耶路撒冷是以色列的首都，并把美国大使馆从特拉维夫迁至这一"犹太人民的永远首都"。</p>
-<p>
-<b>希拉里·克林顿警告</b></p>
-<p>
-此前，民主党下届总统候选人资格竞争者希拉里·克林顿在会上发言，警告不能让特朗普成为总统。这位前国务卿强调指出，对以色列和世界安全而言，美国必须继续是一个受人尊敬的全球领导力量。</p>
-<p>
-希拉里·克林顿目前在民主党下届总统候选人资格竞争中处于领先地位。她在发言中未直接点名特朗普，但毫不掩饰对这名民粹主义色彩浓厚的商人的批评。她指出，一段时间以来，在美国的选战中，煽动暴力、鼓吹种族主义的言论不绝于耳。</p>
-<p>
-希拉里·克林顿也抨击了特朗普所提出的应对外国人的建议。特朗普在迄今的选战中多次建议，大规模驱逐非法移民、全面禁止穆斯林入境。</p>
-<p>
-美以公共事务委员会被视为是接近共和党的一个利益游说集团组织。</p>
-<p>
-希拉里·克林顿在大会上强调自己是以色列的坚定盟友。她称，作为犹太国家，以色列的安全"不容谈判"。在论及特朗普关于愿在以巴和平进程中充当中立斡旋人的表态时，希拉里·克林顿说，美国需要的是"一只镇静的手"，而不是一位立场变换莫测的总统， "这位总统周一说自己中立，周二则说支持以色列，到了周三，人们便不知道会发生什么了，因为，一切都可商量"。</p>
-<p>
-特朗普在随后的发言中则强调，自己是"以色列的终身支持者和真正的挚友"。他拒绝在联合国框架内的和平谈判。他称，找出解决办法不是联合国的任务，"冲突方自己应谈判达成解决方案" 。他强调，美国可以扮演斡旋人角色，但任何人都不能强迫以色列做什么、不做什么。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHLF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场、地铁爆炸 反恐警戒升至最高</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时布鲁塞尔机场周二早晨8时左右发生爆炸，机场出境大厅内传出两次爆炸声。当地媒体引述检察官表示，爆炸至少造成13人死亡，35人受伤。布鲁塞尔机场已被关闭，机场运营方中止了飞机起降并取消所有航班，警方疏散了机场内的人员。所有通往机场的火车都暂时停运。比利时内政部长随后宣布，全国恐怖威胁警戒级别升至最高级别4级。</p>
-<p>
-比利时RTBF电视台网站及社交媒体上发布的照片显示，大批旅客慌忙逃出布鲁塞尔机场建筑物，机场内冒出浓烟，多扇窗户碎裂，机场屋顶倾塌。目击者对比利时通讯社表示，他们在爆炸前听见枪声，有人以阿拉伯语高声喊叫。</p>
-
-<p>
-比利时官方尚未公布爆炸原因。VRT报道则指出，机场爆炸是由至少一名自杀炸弹客所发起，但消息未获得警方证实。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19132905/19133029" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19133029_401,00.jpg" alt="Belgien Brüssel Flughafen Zaventem Explosion Evakuierung" title="布鲁塞尔机场窗户在爆炸中破碎"></a>
-<p>布鲁塞尔机场窗户在爆炸中破碎</p>
-</div> 
-<p>
-布鲁塞尔市中心的马尔比克地铁站（Maelbeek）不久后也传出爆炸，发生时间是早晨八点过后的上班高峰时刻。该地铁站靠近多家欧盟机构建筑物，距离欧盟委员会约百米。布鲁塞尔地铁公司已关闭所有车站。法新社报道称，欧盟委员会要求员工待在室内或家中。通讯社报道称，该地铁站出口冒出黑烟和大量尘埃，十多人倒在地铁站外路面上，脸上带着血迹，至少15人在爆炸中受伤。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19132905/19133003" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19133003_401,00.jpg" alt="Belgien Brüssel Metro Station Maalbeek Explosion " title="布鲁塞尔市中心的马尔比克地铁站周二也发生爆炸"></a>
-<p>布鲁塞尔市中心的马尔比克地铁站周二也发生爆炸</p>
-</div> 
-<p>
-布鲁塞尔机场爆炸案发生后，包括法国、德国、荷兰等国的机场均加强警戒。布鲁塞尔交通当局周二上午宣布暂停所有大众交通服务，当地的几个主要火车站被关闭。比利时危机中心发布警讯，要求民众“留在原地”。</p>
-<p>
-自比利时上周逮捕巴黎恐袭案主要嫌犯阿布德萨拉姆（Salah Abdeslam）后，该国便进入高度警戒。比利时机场每年接纳旅客人次超过2300万人。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IHLF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔机场发生爆炸 造成多人死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时布鲁塞尔机场周二早晨8时左右发生爆炸，机场内传出两次爆炸声。比利时通讯社引述医院消息人士指出，至少10人死亡，30人受伤。伦敦天空新闻台（Sky News)则指出，爆炸发生在机场出境大厅，靠近美国航空柜台。</p>
-<p>
-在机场爆炸发生不久后，布鲁塞尔市中心的马尔比克地铁站（Maelbeek）也传出爆炸。该地铁站靠近欧盟机构建筑物。布鲁塞尔地铁公司已经关闭所有车站。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19132905/19132907" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19132907_401,00.jpg" alt="Belgien Brüssel Flughafen Zaventem Außenansicht Gebäude Feuerwehr" title="布鲁塞尔机场周二上午发生爆炸"></a>
-<p>布鲁塞尔机场周二上午发生爆炸</p>
-</div> 
-<p>
-布鲁塞尔机场已被关闭，机场运营方中止了飞机起降并取消所有航班，警方疏散了机场内的人员。所有通往机场的火车都暂时停运。比利时内政部长随后宣布，全国恐怖威胁警戒级别升至最高。</p>
-<p>
-比利时RTBF电视台的网站上发布的照片显示，大批旅客慌忙逃出机场建筑物，机场内冒出浓烟，多扇窗户碎裂。目前并不清楚该起爆炸事件是否为恐怖袭击。目击者对比利时通讯社表示，他们在爆炸前听见枪声，有人以阿拉伯语高声喊叫。</p>
-<p>
-自比利时上周逮捕巴黎恐袭案主要嫌犯阿布德萨拉姆（Salah Abdeslam）后，该国便进入高度警戒。比利时机场每年接纳旅客人次超过2300万人。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

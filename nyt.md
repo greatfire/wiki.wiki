@@ -28,23 +28,65 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160324/c24belgium/" target="nyt-mirror">警方锁定布鲁塞尔恐袭嫌犯，1人仍在逃</a>
+</h2>
+<p>当局确认，一对有犯罪记录的兄弟分别在机场和地铁站引爆了自杀式炸弹。在此前针对巴黎袭击主谋展开的突袭中，两兄弟均为目标人物。此外仍有一名嫌犯在逃。                Pool photo by Emmanuel Dunand                周三，比利时首相查尔斯·米歇尔（中）、法国总理曼纽尔·瓦尔斯（中左）与欧盟委员会主席让 - 克洛德·容克（中右）在布鲁塞尔马尔贝克地铁站。                布鲁塞尔——比利时官员周三表示，两名周二在布鲁塞尔制造致命袭击的自杀式炸弹携带者已被确认为兄弟，他们此前有犯罪记录。这次在布鲁塞尔的主要机场和市中心地铁站发生的袭击...</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160323/c23chappatte-inyt/" target="nyt-mirror">古巴张开双手欢迎“美帝”（漫画）</a>
 </h2>
 <p>共产主义的古巴收起了“美帝国主义滚回去”的口号，热情欢迎奥巴马的访问。经历了90年的敌对之后，美古关系出现改善的希望。                                                美古关系新时代。相关文章:风雨55年，回顾美古关系变迁奥巴马：制裁古巴不符合我们的利益纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160323/c23whatweknow/" target="nyt-mirror">快速了解布鲁塞尔爆炸案</a>
 </h2>
 <p>欧洲心脏遭遇袭击，各国震惊。法国总理宣称欧洲进入战争状态。点击这里了解比利时布鲁塞尔爆炸案发生十余小时后，一些已知的事实和未解之谜。                Ketevan Kardava, via Associated Press                                • 发生了什么？当地时间周二上午接近8点，布鲁塞尔机场候机大厅发生两起爆炸，造成大约10人死亡。至少其中一起是自杀式炸弹袭击。大约一小时后，布鲁塞尔市中心距离欧盟核心机构不远的马尔比克(Maelbeek)地铁站发生爆炸，造成约20人死亡。另有230多人受伤。• 幕后主使是伊斯兰国吗？爆炸事件发生八...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160323/t23mag-das/" target="nyt-mirror">一个印度间谍的两次西藏之旅</a>
+</h2>
+<p>因为一场病，达斯成为了一名印度间谍。因为一座寺庙，他开始了秘密前往西藏的旅程。他为此编著的书籍为西藏研究提供了珍贵的资料，但资助他旅行的人却逐一遭受迫害。                Portrait by Martine Johanna                                如果不是因为患了疟疾，萨拉特·钱德拉·达斯(Sarat Chandra Das)或许永远不会成为间谍。他可能会作为土木工程师在加尔各答一直工作下去。但是1874年他养病期间，有人给了他一份工作，在大吉岭的布提亚寄宿学校担任校长。他觉得山里的空气对他身体有好处，于是欣然接受。25岁的达斯就这样经营...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160323/c23chinacuba/" target="nyt-mirror">美国古巴关系解冻，中国谨慎评论</a>
 </h2>
 <p>关于奥巴马访问自己的共产主义伙伴，中国的评论谨慎中含着批评。民族主义报纸警告美国不要推行霸权主义，官媒呼吁美国放下傲慢。                Stephen Crowley/The New York Times                本周一，奥巴马与古巴总统劳尔·卡斯特罗会晤。                北京——如果在哈瓦那与古巴总统劳尔·卡斯特罗(Raúl Castro)会晤之后，奥巴马总统想寻求一些鼓励，那在中国新闻媒体上是找不到的。“要与古巴和解，美国需要放弃傲慢，”官方通讯社新华社的一则标题高呼道。“奥巴马出访后，古美关系还有漫漫长路要走，”官方英文报纸《中国日报...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160323/c23candidates/" target="nyt-mirror">布鲁塞尔恐袭牵动美国大选，反恐考验候选人</a>
+</h2>
+<p>美国是否应使用外交、孤立手段，或者动用军事力量展开全面反恐，成为每个候选人都必须应对的问题。共和党候选人态度激进，希拉里则表态加持加强现有措施。                Doug Mills/The New York Times                周一，唐纳德·J·特朗普在华盛顿。周二，在看到比利时惨剧图片的几小时后，特朗普再度呼吁禁止穆斯林进入美国。                                    Zach Gibson/The New York Times                    参议员特德·克鲁兹周二在华盛顿举行新闻发布会，就布鲁塞尔...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160323/t23smokeratings/" target="nyt-mirror">含有吸烟镜头的电影可能会被定为R级片</a>
+</h2>
+<p>几个月之后，美国联邦法院将就是否含有吸烟场景的电影定为R级片做出裁决。有人担心司法干预可能会导致分级制度口子大开。电影分级制度的设立，本意正是为了减少法院干预。来自好莱坞的法庭判决摘要：关于电影分级制度以及它对吸烟镜头的处理这一斗争正在拉开战线，且注定会激烈而持久。这场争论的中心是一场集体诉讼，目的是阻止含有吸烟场景的电影获得美国电影协会(Motion Picture Association of America)的G、PG或PG-13评级。这一诉讼是上个月提出的，针对的是大电影公司、院线所有者，以及他们的电影分级制度。周一，这场诉讼交由奥巴马总统2009年任命的法官理查德·泽伯格(Richa...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160323/c23cubadissident/" target="nyt-mirror">奥巴马访问期间古巴严防异见人士</a>
+</h2>
+<p>奥巴马抵达前数小时，异见团体“白衣女士”几十名成员被捕；他访问期间，很多异见人士受严密监控。美古关系正逐渐正常化，但古巴政府仍将异见者视为叛国者和美国间谍。                Lisette Poole for The New York Times                扎奎尔·贝兹在“古巴爱国联盟”位于哈瓦那的办公室。他说在奥巴马总统访问古巴期间，警方不允许他离开办公室。                                    Stephen Crowley/The New York Times                    奥巴马和古巴总统劳尔·卡...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160323/t23up-educate/" target="nyt-mirror">以“大学”之名：像特朗普一样自我抬升</a>
+</h2>
+<p>特朗普曾以“特朗普大学”的名义开办房地产研讨班。而在美国，利用“大学”的名头大加敛财或自我抬升至今都行之有效。很多名为“大学”的教育机构并不具备真正的素质。                Mark Pernice                                11年前，唐纳德·J·特朗普(Donald J. Trump)将自己的名字与一个有着较长历史的快速致富项目联系到一起：房地产研讨班。学生们希望进入当时火热的房地产市场迅速致富，在这种诱惑下，他们聚集在酒店的会议室，参加免费的入门课程，讲师教授专业知识，提供资金，但前提是学生们要报名参加其他越来越昂贵的课程。可以预料到，随之...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160323/c23terror/" target="nyt-mirror">恐怖主义横行，开放的欧洲暴露致命软肋</a>
+</h2>
+<p>布鲁塞尔恐怖袭击暴露了比利时安保机构的短板，更令人担忧的是，富有同情心的、开放的欧洲正在为恐怖分子团伙形成、躲藏和行动提供土壤。在恐怖主义面前，欧洲是孱弱的。                Pierre Terdjman for The New York Times                                                    Michael Villa/Agence France-Presse — Getty Images                    周二在布鲁塞尔马尔贝克地铁站外，一名保安正在帮助一名受伤的女性。              ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160322/c22beijing/" target="nyt-mirror">给北京“鼠族”的地下生活加点创意</a>
 </h2>
@@ -98,55 +140,13 @@
 </h2>
 <p>维拉马丁当地居民原本料想，对马德雷拉城堡的修复会让这座侧卧在山脊上的古迹恢复中世纪的荣光。但结果带来的却是困惑、嘲笑和不满。（中文网欢迎读者试译本文。）                Museum of Villamartín                修复后的马德雷拉城堡                                    Museum of Villamartín                    修复前的马德雷拉城堡                    摘要：居住在西班牙南部维拉马丁的居民原本料想，对当地马德雷拉城堡(Matrera Castle)的修复会让这...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160322/c22poll/" target="nyt-mirror">共和党选民厌恶粗俗选战，但支持特朗普</a>
 </h2>
 <p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
 <p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22belgium/" target="nyt-mirror">比利时布鲁塞尔遭遇恐怖袭击，多人死伤</a>
-</h2>
-<p>布鲁塞尔机场及地铁发生连环爆炸，至少造成34人死亡，近两百人受伤。官员称机场爆炸中至少有一起由自杀式炸弹引发。比利时已将安全级别提升到最高。                Ketevan Kardava, via Associated Press                                                    Daniela Schwarzer, via Associated Press                    周二，爆炸后布鲁塞尔机场冒出烟雾。                    当地时间早上8点，比利时布鲁塞尔机场发生两起爆炸，机场被迫...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160322/t22funereal/" target="nyt-mirror">葬礼上的乌龙：躺在棺木中的不是妈妈</a>
-</h2>
-<p>麦克唐纳女士去世了，她的8个儿子在葬礼上却没有发现，棺木中的并不是自己的母亲。她10岁大的孙子曾说“那不是奶奶”，大人们却说，人死之后样子看起来会有些不同。                Edwin J. Torres for The New York Times                勒鲁瓦·麦克唐纳在其位于哈莱姆的家附近。一家殡仪馆错将另一名女士的遗体当成了他母亲。                                    Richard McDonald                    去年12月，摆放在联合浸礼会教堂内、被家庭成员当做瓦尔-让·麦克唐纳夫人的遗...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160322/c22prexy/" target="nyt-mirror">奥巴马：制裁古巴不符合我们的利益</a>
-</h2>
-<p>奥巴马在哈瓦那讲话，称相信对古巴的经济制裁会结束，但承认两国在民主和人权领域还有分歧。古巴领导人卡斯特罗接受记者提问时否认该国有政治犯。                Stephen Crowley/The New York Times                奥巴马和古巴总统劳尔·卡斯特罗本周一举行了联合新闻发布会。                                    Stephen Crowley/The New York Times                    周日，古巴民众聚集在哈瓦那街头，试图一睹奥巴马总统及其家人的风采。              ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160322/c22db-starwood/" target="nyt-mirror">万豪提高报价，与安邦竞购喜达屋</a>
-</h2>
-<p>万豪国际将收购喜达屋的报价提高至136亿美元，其中增加了现金支付额及提高了违约金。喜达屋认为新方案优于安邦的收购要约，但分析人士称，安邦可能再次提价。                Marilynn K. Yee/The New York Times                万豪国际与喜达屋的合并会创立全球最大的酒店集团。                万豪国际(Marriott International)提高对喜达屋酒店及度假村国际集团(Starwood Hotels& Resorts Worldwide)的报价，增加了现金支付额、提出了更深入的协同计划并调高了违约金。但这可能还是不...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160322/c22vietnam/" target="nyt-mirror">越南独立人士竞逐国会，挑战一党专政</a>
-</h2>
-<p>包括歌手、笑星在内，今年越南有20多名独立人士参与国会选举。年轻化、多样化的独立参选人给一党专政的越南政坛带来新变化，他们希望政治公开，号召民众参与政治议程。                Quinn Ryan Mattingly for The New York Times                32岁的越南歌手玫瑰。在钢琴之上，悬挂着一幅她的竞选海报。                                    Quinn Ryan Mattingly for The New York Times                    34岁的阮庄茸将自己参选视作对政府的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/art/20160322/t22jackson/" target="nyt-mirror">迈克尔·杰克逊的财产再回高峰</a>
-</h2>
-<p>几十年前，披头士乐队的保罗·麦卡特尼建议迈克尔·杰克逊投资音乐版权。现在，这笔投资仍为他带来意外之财。根据其遗产委员会的数据，杰克逊的个人财富再度超过十亿美元。                Bettmann/Corbis                保罗·麦卡特尼与迈克尔·杰克逊，摄于1983年。杰克逊听了这位朋友的建议，投资歌曲版权。                这又是音乐界的一个老故事了：几十年前，迈克尔·杰克逊(Michael Jackson)从保罗·麦卡特尼(Paul McCartney)口中得到一个极为明智的投资建议。那是80年代初的事，麦卡特尼给杰克逊看了一个笔记本，上面都是...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health-research/20160322/t22well-pay/" target="nyt-mirror">研究证实男矮、女胖收入往往更低</a>
-</h2>
-<p>英国的研究人员在对近12万名男性和女性进行研究之后发现，男性个子高与高收入相关，而女性超重则与低收入相关。换而言之，身高和体重可能与薪酬有直接的因果关系。                iStock                                男性高收入与个子高相关，而女性低收入则与超重相关。一项新研究显示，身高和体重可能与薪酬有直接的因果关系。该研究采用了孟德尔随机化方法(Mendelian randomization)来证明基因遗传决定的身高和体重可直接影响物质上的成功。孟德尔随机化方法是一种遗传学技术，可以帮助人们明确人类性状之间的因果关系。英国的研究人员研究了共计11...</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

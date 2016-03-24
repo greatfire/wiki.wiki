@@ -14,6 +14,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fanfuqianshao/20160323/15521.html" target="rmjd-mirror">广东省委常委、珠海市委书记李嘉被调查 </a>
+</h2>
+<p>
+	  <p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">广东省委常委、珠海市委书记李嘉涉嫌严重违纪，目前正接受组织调查。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><strong>李嘉简历</strong></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif; text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="364" src="http://www.rmjdw.com/uploads/allimg/160323/2300235442-0.png" style="border: 0px; vertical-align: bottom; display: block; margin: 0px auto;" width="550"></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">李嘉，男，1964年9月生，籍贯湖南湘阴，研究生学历，博士学位，1987年7月参加工作，1985年5月加入中国共产党，现任广东省委常委，珠海市委书记，珠海警备区党委第一书记。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1983年9月-1987年7月在中山大学电子系电子学专业学习；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1987年7月-1991年9月任中山大学团委干事；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1991年9月-1994年12月任中山大学团委副书记（1993年3月正科，1994年5月副处）；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1994年12月-1996年1月任团省委宣传部副部长；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1996年1月-1996年11月任团省委宣传部部长；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1996年11月-1998年12月任团省委常委、宣传部部长（其间：1994年9月-1997年12月在中山大学世界经济专业在职研究生班学习；1996年9月-1997年1月在省委党校中青班学习）；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1998年12月-2001年7月任团省委副书记、党组成员；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2001年7月-2003年5月任团省委副书记、党组副书记；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2003年5月-2005年12月任梅州市委副书记、组织部部长；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2005年12月-2006年1月任梅州市委副书记、组织部部长，副市长；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2006年1月-2007年1月任梅州市委副书记、副市长；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2007年1月-2010年7月任梅州市委副书记、市长（其间：1999年9月-2007年7月在中山大学中国哲学专业学习，获哲学博士学位）；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2010年7月-2011年1月任梅州市委书记、市人大常委会主任候选人；2011年1月-2012年2月任梅州市委书记、市人大常委会主任；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2012年2月-2012年5月任珠海市委书记、市人大常委会主任候选人，珠海警备区党委第一书记；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2012年5月-2012年11月任广东省委常委，珠海市委书记、市人大常委会主任候选人，珠海警备区党委第一书记；</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2012年11月起，广东省委常委，珠海市委书记，珠海警备区党委第一书记。（简历摘自中国共产党珠海市委员会网站）</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20160315/15518.html" target="rmjd-mirror">王保安案继续发酵 两弟弟先后被带走 </a>
 </h2>
 <p>
@@ -51,7 +100,7 @@
 </div>
 <br></p>
 <p>
-	<small> ============== 8天前</small>
+	<small> ============== 9天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20160307/15517.html" target="rmjd-mirror">朱瑞峰:行走在悬崖之间 </a>
 </h2>
@@ -311,7 +360,7 @@
       
       </p>
 <p>
-	<small> ============== 29天前</small>
+	<small> ============== 30天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20160218/15515.html" target="rmjd-mirror">6“老虎”落马均与房产商赵晋有关 </a>
 </h2>
@@ -454,7 +503,7 @@
       
       </p>
 <p>
-	<small> ============== 34天前</small>
+	<small> ============== 35天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20160206/15396.html" target="rmjd-mirror">中化总经理蔡希有被调查 </a>
 </h2>
@@ -545,7 +594,7 @@
       
       </p>
 <p>
-	<small> ============== 47天前</small>
+	<small> ============== 48天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20160203/15336.html" target="rmjd-mirror">甘肃武威民政局副局长在市政府跳楼身亡 </a>
 </h2>
@@ -854,7 +903,7 @@
       
       </p>
 <p>
-	<small> ============== 52天前</small>
+	<small> ============== 53天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20160126/15265.html" target="rmjd-mirror">国家统计局局长王保安被查 </a>
 </h2>
@@ -934,7 +983,7 @@
       
       </p>
 <p>
-	<small> ============== 58天前</small>
+	<small> ============== 59天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fayanguancha/20160121/15263.html" target="rmjd-mirror">绵阳中院两法官“通奸”被停职</a>
 </h2>
@@ -979,7 +1028,7 @@
       
       </p>
 <p>
-	<small> ============== 62天前</small>
+	<small> ============== 63天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20160120/15262.html" target="rmjd-mirror">龚清概落马，那个水手掌不住舵了</a>
 </h2>
@@ -1062,7 +1111,7 @@
       
       </p>
 <p>
-	<small> ============== 63天前</small>
+	<small> ============== 64天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fayanguancha/20160116/15260.html" target="rmjd-mirror">四川省长魏宏违纪或涉提拔“资阳系”</a>
 </h2>
@@ -1103,7 +1152,7 @@
       
       </p>
 <p>
-	<small> ============== 67天前</small>
+	<small> ============== 68天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20160114/15259.html" target="rmjd-mirror">莆田系医疗大佬的别墅建筑风格</a>
 </h2>
@@ -1170,7 +1219,7 @@
       
       </p>
 <p>
-	<small> ============== 69天前</small>
+	<small> ============== 70天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//minzhongzhiyin/20160113/15258.html" target="rmjd-mirror">北京本草方源中医门诊环评合格 </a>
 </h2>
@@ -1336,7 +1385,7 @@
       
       </p>
 <p>
-	<small> ============== 72天前</small>
+	<small> ============== 73天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20160104/15256.html" target="rmjd-mirror">中纪委设举报微信 反腐利器？</a>
 </h2>
@@ -1406,7 +1455,7 @@
       
       </p>
 <p>
-	<small> ============== 79天前</small>
+	<small> ============== 80天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20160104/15255.html" target="rmjd-mirror">张千帆:宪政是强国之本</a>
 </h2>
@@ -1433,76 +1482,7 @@
       
       </p>
 <p>
-	<small> ============== 79天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//shehuijilu/20160102/15254.html" target="rmjd-mirror">看守所副所长带卖淫女与在押犯性交易</a>
-</h2>
-<p>
-	  <p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="375" src="http://www.rmjdw.com/uploads/allimg/160102/1020111453-0.jpg" width="500"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">看守所内部。澎湃新闻记者谢寅宗图</span></p>
-<p>
-	<span style="font-size: 18px;">  32岁的何玉玲（男），在江西省抚州市东乡县看守所内服刑期间，接受了一次性服务。</span></p>
-<p>
-	<span style="font-size:18px;">  2015年5月2日晚，他在“在押人员伙房”内，将大米袋排放在地上，与一名被看守所副所长私带进来的卖淫女，在米袋上发生了性关系，“约20分钟”。</span></p>
-<p>
-	<span style="font-size:18px;">  这一高墙电网内的丑闻，因“群众举报”案发。</span></p>
-<p>
-	<span style="font-size:18px;">  澎湃新闻经调查核实，2015年5月2日（周六）晚值班期间，东乡县看守所副所长雷荣辉安排一名“失足女青年”与在押犯人何玉玲会面，在看守所的食堂内进行卖淫嫖娼活动；案发后，雷荣辉于2015年8月被免去东乡县看守所副所长职务，并被处以党内严重警告。</span></p>
-<p>
-	<span style="font-size:18px;">  雷荣辉告诉澎湃新闻，他当晚是遭对方打“感情牌”蒙骗才做出此事的，因为自己违规，他接受组织处理；据他了解，案发后，卖淫女子被处以行政拘留，何良贵（带卖淫女进看守所的社会人员）仅被处以罚款。</span></p>
-<p>
-	<span style="font-size:18px;">  因不满官方对外隐瞒高墙内的丑闻，涉嫌轻罚违纪违法的公职人员，知情人于是捅破此事。</span></p>
-<p>
-	<span style="font-size:18px;">  重庆市律师协会刑委会主任、重庆智豪律师事务所主任张智勇说，从官方调查情况来看，此事性质恶劣，雷荣辉的行为不仅仅是行政违法这么简单，他在法定时间外违规安排人员与在押犯人会面，涉嫌滥用职权罪或玩忽职守罪，且还有涉嫌容留他人卖淫嫖娼的违法行为。</span></p>
-<p>
-	<span style="font-size:18px;">  “穿过铁窗去嫖娼”的何玉玲有着怎样的神通？看守所的层层监管为何失效？澎湃新闻对此进行实地调查，试图揭开疑团。</span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="667" src="http://www.rmjdw.com/uploads/allimg/160102/1020114331-1.jpg" width="500"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">何玉玲老家村头。 以下图均来自澎湃新闻记者蒋格伟</span></p>
-<p>
-	<span style="font-size:18px;"><strong>  看守所里的性交易</strong></span></p>
-<p>
-	<span style="font-size:18px;">  知情人向澎湃新闻发来了一份记录事发经过的“内部材料”，称该材料是自己从东乡县公安系统一位朋友那里拿到的。</span></p>
-<p>
-	<span style="font-size:18px;">  该材料看不到抬头与落款，也未见盖公章，知情人称不便提供完整版的材料。澎湃新闻注意到，这份材料行文专业，拍照时被有意隐去了抬头与落款。</span></p>
-<p>
-	<span style="font-size:18px;">  不过，东乡县看守所工作人员没有否认材料反映的内容属实。澎湃新闻记者拿此材料给看守所一负责人核查时，对方说“你们都知道了，还问我这些做什么？”</span></p>
-<p>
-	<span style="font-size:18px;">  材料写明，2015年5月2日晚，在东乡县看守所值班的副所长雷荣辉、民警艾清水，在分别接受了社会人员何良贵一条软中华香烟后，由雷荣辉将何良贵、女子“露露”带进了看守所。</span></p>
-<p>
-	<span style="font-size:18px;">  雷荣辉安排何良贵带“露露”到在押人员伙房去等，其进监区将何玉玲带出，何玉玲一个人单独前往伙房与“露露”约会。</span></p>
-<p>
-	<span style="font-size:18px;">  到伙房后，何玉玲将大米袋排放在地上，而后他与“露露”在米袋上发生性行为。材料显示性行为时间约20分钟。</span></p>
-<p>
-	<span style="font-size:18px;">  在此期间，雷荣辉怕时间长有些担心，于是叫值班民警艾清水去催促何玉玲“动作快些”，后来，何良贵也到伙房外催促快一些，大约10分钟后，何玉玲和“露露”从伙房回到收押室。</span></p>
-<p>
-	<span style="font-size:18px;">  何良贵将“露露”带出看守所后，又将一名曾在看守所羁押过的人员徐某带进看守所收押室，与何玉玲会面。</span></p>
-<p>
-	<span style="font-size:18px;">  其间，徐某将一条硬中华香烟分送给在座和经过的人员，剩余几包烟给何玉玲带回了监区。</span></p>
-<p>
-	<span style="font-size:18px;">  过了一阵后，雷荣辉才将何玉玲送回监区，何良贵等人此时才离开看守所。</span></p>
-<p>
-	<span style="font-size:18px;">  材料中，只有何良贵、雷荣辉、艾清水三人的对话与沟通内容，无“露露”说话的内容描写。<br><br><strong>  知情人称，何良贵带卖淫女到看守所与何玉玲发生性关系的过程，被人拍下现场画面，后来进行举报，此事案发。</strong></span><br><br><strong style="font-size: 18px;">  知情人没有向澎湃新闻提供“现场画面”的证据。该证据到底是性爱图片、性爱视频还是其他证据，尚需当地官方揭晓。</strong></p>
-<p>
-	<span style="font-size:18px;">  东乡县公安局纪委书记何海清告诉澎湃新闻，2015年5月12日他们接到了关于雷荣辉的举报。</span></p>
-<p>
-	<span style="font-size:18px;">  雷荣辉说，经调查核实，警方确定当晚与何玉玲见面的女子“露露”是一名“失足女青年”。</span></p>
-<p>
-	<span style="font-size:18px;">  他称，自己在东乡县看守所工作了13年，对此事很愧疚，他不清楚举报人是谁，听说是有人从何良贵处得知此事后进行了举报。</span></p>
-<p>
-	<span style="font-size:18px;">  雷荣辉告诉澎湃新闻，“露露”很年轻，20多岁。</span></p>
-<p>
-	<span style="font-size:18px;">  知情人说，“露露”不是东乡县人，身材、长相他不知。</span></p>
-<p>
-	<span style="font-size:18px;">  何玉玲在看守所内接受卖淫女的性服务，嫖资多少？由谁支付？这些详细信息还有待官方公开。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 81天前</small>
+	<small> ============== 80天前</small>
 </p>
 <table>
     <tr>
