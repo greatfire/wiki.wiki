@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160324/cc24trump/" target="nyt-mirror">为特朗普加油的中国人到底怎么想？</a>
+</h2>
+<p>美国总统候选人特朗普在中国收获了两极化的评价。尽管对中国的抨击引起了很多反感，但粉丝认为他的当选未必对中国不利，其对穆斯林的强硬和强势做派也引发了共鸣。                Courtesy of Knowledge Bennett                洛杉矶艺术家Knowledge Bennett今年一月创作了以“自我、权力、财富、政治”为主题的混合媒质绘画系列，毛特朗普(Mao Trump)肖像画为其中之一。艺术家说他从两者身上找到某种相似。                3月中，美国总统候选人唐纳德·J·特朗普(Donald J. Trump)赢下密歇根州的初选，在共...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160324/c24belgium/" target="nyt-mirror">警方锁定布鲁塞尔恐袭嫌犯，1人仍在逃</a>
 </h2>
 <p>当局确认，一对有犯罪记录的兄弟分别在机场和地铁站引爆了自杀式炸弹。在此前针对巴黎袭击主谋展开的突袭中，两兄弟均为目标人物。此外仍有一名嫌犯在逃。                Pool photo by Emmanuel Dunand                周三，比利时首相查尔斯·米歇尔（中）、法国总理曼纽尔·瓦尔斯（中左）与欧盟委员会主席让 - 克洛德·容克（中右）在布鲁塞尔马尔贝克地铁站。                布鲁塞尔——比利时官员周三表示，两名周二在布鲁塞尔制造致命袭击的自杀式炸弹携带者已被确认为兄弟，他们此前有犯罪记录。这次在布鲁塞尔的主要机场和市中心地铁站发生的袭击...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160322/tc22castle/" target="nyt-mirror">西班牙中世纪城堡遭遇“现代化”修复（英文）</a>
 </h2>
 <p>维拉马丁当地居民原本料想，对马德雷拉城堡的修复会让这座侧卧在山脊上的古迹恢复中世纪的荣光。但结果带来的却是困惑、嘲笑和不满。（中文网欢迎读者试译本文。）                Museum of Villamartín                修复后的马德雷拉城堡                                    Museum of Villamartín                    修复前的马德雷拉城堡                    摘要：居住在西班牙南部维拉马丁的居民原本料想，对当地马德雷拉城堡(Matrera Castle)的修复会让这...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160322/c22poll/" target="nyt-mirror">共和党选民厌恶粗俗选战，但支持特朗普</a>
-</h2>
-<p>最新民调显示，共和党初选选民为选战中的粗野暴力感到难堪，但46%的选民希望特朗普被提名。民主党选民对本党表现较满意，但对候选人的看法分歧更大。                Doug Mills/The New York Times                唐纳德·特朗普周一在华盛顿特朗普国际酒店施工现场的新闻发布会上。                                    Zach Gibson/The New York Times                    希拉里·克林顿周一在华盛顿。                    《纽约时报》和CBS新闻频道(C...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
