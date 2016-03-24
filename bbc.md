@@ -57,7 +57,7 @@
 </h2>
 <p>台湾政府邀请国际媒体记者乘飞机去在南海最大的岛屿太平岛，借此加强宣示主权。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160323_malaysia_1mdb_investigation" target="bbc-mirror">马来西亚中央银行将追究投资基金1MDB责任</a>
 </h2>
