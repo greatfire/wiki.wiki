@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_angler_cod_record" target="bbc-mirror">英国男子钓得42公斤重鳕鱼 创下纪录</a>
+</h2>
+<p>尽管威廉姆斯创下了英国钓鱼者钓得最重鳕鱼的纪录，但是世界纪录的保持者是一位瑞典钓鱼者，鳕鱼重47公斤。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_tata_steel" target="bbc-mirror">工会：钢铁巨头Tata将出售英国工厂</a>
+</h2>
+<p>工会消息来源说，钢铁巨头Tata预计将宣布出售处于亏损状态的英国工厂。这项决定将使数以千计的英国工人面临失业的危险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_us_turkey_departure" target="bbc-mirror">美国从土耳其南部撤出军事外交人员家属</a>
 </h2>
 <p>美国欧洲司令部说，这不是一项永久性决定，其目的是减小国防部人员及其家属所面临的威胁。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_us_china_nkorea" target="bbc-mirror">美高官：应对朝威胁 美将被迫部署萨德导弹</a>
+</h2>
+<p>美国副国务卿布林肯表示，面对朝鲜的威胁，美国将不得不采取在韩国部署萨德反导弹系统来保护自己和盟友，即使中国对这些措施感到不悦。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_china_vietnam_visit_changwanquan" target="bbc-mirror">南海争执继续 中越呼吁加强防务联系</a>
 </h2>
 <p>在中国和越南在南海的主权争端持续之际，中国国防部长常万全在访问河内时表示，中国和越南应该加强交流、沟通和友谊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_ana_china_media_free_speach" target="bbc-mirror">观察：习近平“媒体姓党”下新闻人的选择</a>
-</h2>
-<p>习近平说“媒体姓党”。《南方都市报》主笔余少镭说“无法跟着你们姓”，“跪这么长时间膝盖实在受不了”。不伺候了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/03/160329_hkreview_hk_victoria_harbour" target="bbc-mirror">香港观察：还海景于民的德政</a>
-</h2>
-<p>维多利亚海港两岸有着世界上最绚丽的海景。还海景于香港广大市民是特区政府早就应该做的德政。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160329_fooc_cuba_usa" target="bbc-mirror">记者来鸿：美古真能“一笑泯恩仇”？</a>
-</h2>
-<p>美国总统奥巴马对古巴进行历史性访问，两国敌对半个多世纪以来首次“化干戈为玉帛”，美古化敌为友，能让古巴民众的生活变好吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
