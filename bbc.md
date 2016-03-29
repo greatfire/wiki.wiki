@@ -21,7 +21,7 @@
 </h2>
 <p>美国欧洲司令部说，这不是一项永久性决定，其目的是减小国防部人员及其家属所面临的威胁。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_un_falkland_ruling" target="bbc-mirror">阿根廷大陆架新裁决引起福克兰群岛担忧</a>
 </h2>
@@ -87,31 +87,31 @@
 </h2>
 <p>埃及航空客机被劫持事件结束，所有乘客获释，劫机者自首。塞浦路斯警方逮捕劫机犯后表示，在疑犯身上和飞机上都未发现爆裂装置。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束，劫机者自首。</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束 劫机者自首</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。据说劫机者声称携带的自杀炸弹装置是假的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束，劫机者自首</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。据说劫机者声称携带的自杀炸弹装置是假的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航空劫机事件“并非恐怖主义行动”</a>
 </h2>
 <p>被劫持的埃及航空MS181航班客机上大多数的乘客已经获释，但是劫机者要求与分居的妻子通话。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_china_vietnam_visit_changwanquan" target="bbc-mirror">南海争执继续 中越呼吁加强防务联系</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性访问，两国敌对半个多世纪以来首次“化干戈为玉帛”，美古化敌为友，能让古巴民众的生活变好吗？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
