@@ -131,7 +131,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ILXn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“依法治国”被践踏</a>
 </h2>
@@ -725,7 +725,7 @@ rechts
 中国驻埃及使馆向埃及民航部了解，被劫持的客机上没有中国公民。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IL5L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI称成功解锁苹果手机</a>
 </h2>
