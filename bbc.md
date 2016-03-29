@@ -33,19 +33,19 @@
 </h2>
 <p>2018年世界杯亚洲区预选赛第二阶段最后一轮小组赛，中国男足国家队主场以2-0战胜卡塔尔队，晋身12强赛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足两球胜卡塔尔保留出线希望</a>
 </h2>
 <p>2018年世界杯亚洲区预选赛第二阶段最后一轮小组赛，中国男足国家队主场以2-0战胜卡塔尔队，保留进军俄罗斯的希望。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160329_vid_how_to_dodge_air_pollution" target="bbc-mirror">视频：如何尽量减少吸入城市污染废气</a>
 </h2>
 <p>BBC记者潘贾前往香港，看看每天在城市中穿行上班有什么好的方式尽量少吸入污染物。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_taiwan_story_yijiangshan_" target="bbc-mirror">台湾讲古：两岸“各自表述”的一江山战役</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>旅德时事评论员长平怀疑其在四川的家人被警察带走与无界新闻刊出呼吁习近平辞职的公开信有关。但中国公安部门说，长平家人涉嫌引起山林火灾而被拘留。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及客机被劫事件结束 劫机者被逮捕</a>
 </h2>
