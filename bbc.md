@@ -21,7 +21,7 @@
 </h2>
 <p>决定扩大阿根廷领海的联合国大陆架界限委员会（CLCS）仅仅是联合国顾问机构，其裁决并不具有法律约束力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足胜卡塔尔晋身12强赛</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>BBC调查发现，英国在过去六年间共流失了约8000个图书馆管理员职位，损失近四分之一专业人员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_maserati_china_recall" target="bbc-mirror">玛莎拉蒂在中国召回2万余进口车</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>旅德时事评论员长平怀疑其在四川的家人被警察带走与无界新闻刊出呼吁习近平辞职的公开信有关。但中国公安部门说，长平家人涉嫌引起山林火灾而被拘留。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及客机被劫事件结束 劫机者被逮捕</a>
 </h2>
