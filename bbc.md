@@ -21,7 +21,7 @@
 </h2>
 <p>尽管威廉姆斯创下了英国钓鱼者钓得最重鳕鱼的纪录，但是世界纪录的保持者是一位瑞典钓鱼者，鳕鱼重47公斤。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_tata_steel" target="bbc-mirror">工会：钢铁巨头Tata将出售英国工厂</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>周一（28日）台湾台北市内湖发生了女童被随机杀害之后，政治人物纷纷表态，誓言不再让这种事发生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_libraries" target="bbc-mirror">今日英国——图书馆管理员流失严重</a>
 </h2>
