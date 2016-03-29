@@ -21,7 +21,7 @@
 </h2>
 <p>美国欧洲司令部说，这不是一项永久性决定，其目的是减小国防部人员及其家属所面临的威胁。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_un_falkland_ruling" target="bbc-mirror">阿根廷大陆架新裁决引起福克兰群岛担忧</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在中国和越南在南海的主权争端持续之际，中国国防部长常万全在访问河内时表示，中国和越南应该加强交流、沟通和友谊。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_ana_china_media_free_speach" target="bbc-mirror">观察：习近平“媒体姓党”下新闻人的选择</a>
 </h2>
