@@ -69,31 +69,31 @@
 </h2>
 <p>埃及航空客机被劫持事件结束，所有乘客获释，劫机者自首。塞浦路斯警方逮捕劫机犯后表示，在疑犯身上和飞机上都未发现爆裂装置。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束，劫机者自首。</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束 劫机者自首</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。据说劫机者声称携带的自杀炸弹装置是假的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束，劫机者自首</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。据说劫机者声称携带的自杀炸弹装置是假的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航空劫机事件“并非恐怖主义行动”</a>
 </h2>
 <p>被劫持的埃及航空MS181航班客机上大多数的乘客已经获释，但是劫机者要求与分居的妻子通话。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_china_vietnam_visit_changwanquan" target="bbc-mirror">南海争执继续 中越呼吁加强防务联系</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>美国总统奥巴马对古巴进行历史性访问，两国敌对半个多世纪以来首次“化干戈为玉帛”，美古化敌为友，能让古巴民众的生活变好吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160329_fooc_cuba_usa" target="bbc-mirror">美古真能“一笑泯恩仇”？</a>
 </h2>
 <p>美国总统奥巴马对古巴进行历史性访问，两国敌对半个多世纪以来首次“化干戈为玉帛”，美古化敌为友，能让古巴民众的生活变好吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160329_press_review" target="bbc-mirror">英媒：中国海军纪念鲜为人知的一江山岛战役</a>
 </h2>
 <p>一江山岛位于浙东沿海，1949年后国民党军队曾驻扎此处。1955年1月18日，解放军发起攻击在此与国民党军作战后获胜。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijacked_airline" target="bbc-mirror">一架埃及客机被劫往塞浦路斯 已降落</a>
 </h2>
