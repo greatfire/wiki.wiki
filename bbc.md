@@ -21,7 +21,7 @@
 </h2>
 <p>美国欧洲司令部说，这不是一项永久性决定，其目的是减小国防部人员及其家属所面临的威胁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_un_falkland_ruling" target="bbc-mirror">阿根廷大陆架新裁决引起福克兰群岛担忧</a>
 </h2>
