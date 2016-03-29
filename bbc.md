@@ -129,7 +129,7 @@
 </h2>
 <p>维多利亚海港两岸有着世界上最绚丽的海景。还海景于香港广大市民是特区政府早就应该做的德政。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160329_fooc_cuba_usa" target="bbc-mirror">记者来鸿：美古真能“一笑泯恩仇”？</a>
 </h2>
