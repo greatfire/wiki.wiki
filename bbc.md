@@ -75,7 +75,7 @@
 </h2>
 <p>拒绝“腐败亚文化”不仅是针对当权者和党员干部，更多地要依靠每个普通的人，要像拒绝生活陋习一样去拒绝“腐败亚文化”，要勇敢向它说“不”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_china_changping_family" target="bbc-mirror">旅德时事评论员家人被带走　回应官方说法</a>
 </h2>
