@@ -51,7 +51,7 @@
 </h2>
 <p>中国军方最近举行了仪式，纪念1955年1月18日发生的一江山战役，台湾则是去年由总统马英九主持了战役六十周年纪念。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_ana_taiwan_toddler_asistance" target="bbc-mirror">分析：台湾女童命案之后的“补破网”</a>
 </h2>
