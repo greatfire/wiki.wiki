@@ -17,6 +17,122 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ILbP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">错综复杂的恐怖分子关系网</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)根据目前的调查结果，上周二(3月22日)发生在布鲁塞尔机场以及地铁里的连环恐怖袭击，是由4个人执行的。其中3个是比利时公民，还有一个人身份目前仍然没有查明。根据警方公布的监控录像画面，这名身份未明的男子事发当天身着白色上衣，戴着深色帽子以及墨镜。</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19149283/19135107" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19135107_404,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtiger" title="白衣男子的身份目前仍不清楚"></a>
+<p>白衣男子的身份目前仍不清楚</p>
+</div>
+<p>另外两名在机场发动袭击的，是拉克哈维(Najim Laachraoui)以及布拉希·巴克劳伊(Ibrahim El Bakraoui)。这两名自杀式袭击者都在爆炸中身亡。而在欧盟总部附近马尔比克(Maelbeek)地铁站发动自杀式袭击的，则是哈利德·巴克劳伊(Kalid El Bakraoui)，即布拉希·巴克劳伊的弟弟。</p>
+<p>
+和巴克劳伊兄弟进行联系的，则是阿布德萨拉姆(Salah Abdeslam)。后者是去年11月巴黎恐怖袭击案中，唯一没有身亡的袭击者。阿布德萨拉姆在布鲁塞尔袭击案前四天(3月18日)被警方在其布鲁塞尔的住处逮捕。</p>
+<p>
+而在之前的3月15日，在布鲁塞尔警方的另一次搜查行动中，警方击毙了贝尔凯德(Mohammed Belkaid)。阿布德萨拉姆逃过了这次抓捕，但是被警方提取到了现场的指纹。而被击毙的贝尔凯德，则被认为是袭击的组织者、恐怖团伙的幕后指挥。</p>
+<p>
+上周三，一名目击者在马尔贝克地铁站告诉德国之声记者，爆炸发生前，他在哈利德·巴克劳伊的边上还看到另一个可疑男子携带箱子出现在站台上。比利时媒体猜测，地铁站的炸弹袭击，并不只是由哈利德·巴克劳伊一人执行。</p>
+<div class="picBox	
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19149283/19138318" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19138318_404,00.jpg" alt="Brüssel Terroranschläge Fahndung Verdächtige Najim Laachraoui " title="拉克哈维负责制造炸弹"></a>
+<p>拉克哈维负责制造炸弹</p>
+</div> <p>
+<b>炸弹制造者拉克哈维</b></p>
+<p>
+在布鲁塞尔机场自杀爆炸身亡的拉克哈维，在去年11月13日的巴黎恐怖袭击中也起到了关键作用。调查显示，拉克哈维为巴黎的袭击者制造了炸弹背心，并为布鲁塞尔的袭击准备了填有铁钉的炸弹。而拉克哈维和阿布德萨拉姆，则与阿巴伍德(Abdelhamid Abaaoud)联系。后者被认为是巴黎袭击案的策划人。阿巴伍德和阿布德萨拉姆都来自布鲁塞尔的"问题街区"莫伦贝克区(Molenbeek)。阿巴伍德已经在去年11月18日被巴黎警方在一次抓捕行动中击毙。</p>
+<p>
+此外，根据目前的调查结果，阿巴伍德还同2014年至2015年间的多起袭击案有关联，其中包括2015年8月发生在大力士高铁列车上的未遂袭击案。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19149283/18862759" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18862759_404,00.jpg" alt="Abdelhamid Abaaoud Mastermind der Anschlagsserie von Paris" title="阿巴伍德看来是整个团伙的核心人物"></a>
+<p>阿巴伍德看来是整个团伙的核心人物</p>
+</div> <p>
+<b>阿巴伍德"社交"广泛</b></p>
+<p>
+2015年1月，比利时警方在该国东部韦尔维耶(Verviers)破获了一个恐怖团伙，他们同阿巴伍德也有关联。</p>
+<p>
+而在刚刚过去的周末，一度被认为是布鲁塞尔袭击案嫌疑人的谢福欧(Faycal Cheffou)则被释放。比利时媒体曾报道称，他就是监控录像中的白衣男子，但是比利时检方并没能证实这一消息。不过，尽管他被释放，针对他的调查仍在继续。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E8%A2%AD35%E4%BA%BA%E9%81%87%E9%9A%BE-%E6%AF%94%E8%AD%A6%E6%96%B9%E9%87%8A%E6%94%BE1%E5%AB%8C%E7%8A%AF/a-19146511" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布鲁塞尔恐袭35人遇难 比警方释放1嫌犯</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>布鲁塞尔恐袭爆炸发生六天后，最新的伤亡情况显示，遇难者人数已升至35人。比利时检方称，已对被逮捕的三人提出起诉，此外，之前被拘捕的1名嫌犯在接受审问后被释放。 (28.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%A4%A7%E9%99%86%E8%BF%BD%E5%87%BB%E6%81%90%E6%80%96%E5%88%86%E5%AD%90/a-19144891" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲大陆追击恐怖分子 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>面对欧洲大陆接二连三遭到恐怖袭击，各国加强了反恐行动。据媒体报道，目前正在通缉8名嫌犯。意大利警方也逮捕了一名巴黎、布鲁塞尔恐袭嫌疑人。 (27.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E4%B8%80%E5%AB%8C%E7%8A%AF%E8%A2%AB%E6%8D%95/a-19143581" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布鲁塞尔恐怖袭击一嫌犯被捕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>比利时当局周六透露，警方抓获了一名参与布鲁塞尔恐怖袭击的嫌犯。同一天，法国方面则表示，布鲁塞尔警方最近的追捕行动与在巴黎附近落网的一名嫌犯有关。 (26.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E8%AD%A6%E6%96%B9%E5%8F%91%E8%B5%B7%E7%AA%81%E5%87%BB%E8%A1%8C%E5%8A%A8-%E6%9C%89%E7%88%86%E7%82%B8%E5%A3%B0%E4%BC%A0%E5%87%BA/a-19142218" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比利时警方发起突击行动 有爆炸声传出</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>比利时警方对布鲁塞尔的一处民宅发起突击，行动中有两次爆炸的声音。另据多家媒体消息，有一名中国男子在布鲁塞尔的恐怖袭击中丧生。 事到如今越来越清晰的是：恐怖袭击分子原本计划发动规模更大的血腥屠杀。 (25.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AD%A6%E6%96%B9%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E8%A2%AD%E5%AB%8C%E7%8A%AF%E6%9B%BE%E5%8F%82%E4%B8%8E%E5%B7%B4%E9%BB%8E%E6%81%90%E8%A2%AD/a-19136387" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">警方：布鲁塞尔恐袭嫌犯曾参与巴黎恐袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>到目前为止，比利时警方已经公布了三名布鲁塞尔3·22恐袭案嫌犯的身份，其中一人还曾参与了去年11月的巴黎系列恐袭。土耳其则表示，早就针对布鲁塞尔恐袭案的一名嫌犯发出过警告。 (23.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A1%AE%E8%AE%A4%E4%B8%A4%E5%90%8D%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB%E8%80%85%E8%BA%AB%E4%BB%BD-%E6%95%B0%E4%BA%BA%E4%BB%8D%E7%84%B6%E5%9C%A8%E9%80%83/a-19135574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">确认两名自杀式袭击者身份 数人仍然在逃</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在经历了血腥恐袭后，比利时检方确认了两名自杀式袭击者身份，表示发动机场袭击的这两人也是布鲁塞尔地铁爆炸案的作案者。
+(23.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+上周四，法国警方还挫败了又一起针对巴黎的恐怖袭击。警方在巴黎近郊抓获了克里凯特(Reda Kriket)，他被认为同阿巴伍德有联系。而荷兰警方还在鹿特丹抓获了一名克里凯特的同伙。比利时警方上周四在布鲁塞尔抓获的一名嫌疑人，也被认为属于该团伙。</p>
+<p>
+<b>都是北非移民家庭的后代</b></p>
+<p>
+阿巴伍德和阿布德萨拉姆都是在布鲁塞尔的"问题街区"莫伦贝克区长大，他们在少年时期就是好友，也都有前往叙利亚参加"圣战"的经历。本文中提到的其他人，许多也曾到过叙利亚。巴黎恐怖袭击案的9名袭击者中，至少有两人是以难民身份为掩护，通过巴尔干路线进入西欧，回到法国或比利时。这些恐怖分子大多拥有比利时或法国国籍，在欧洲长大，拥有北非血统。</p>
+<p>
+根据目前所了解的情况，这一遍布法国、比利时的恐怖分子团伙大约有四五十人。其中大约有一半人已经身亡，10~15人被捕，还有至少2人在逃。但是，还有多少伊斯兰极端分子正在组建新的团伙、招纳新的圣战者，就不得而知了。仅在比利时，就已经有数百名年轻男子先后前往叙利亚参加"伊斯兰国"的圣战。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ILXn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“依法治国”被践踏</a>
 </h2>
 <p>
@@ -188,7 +304,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ILRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">域名须在华注册！中国再度收紧网管</a>
 </h2>
@@ -240,7 +356,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ILR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南都资深编辑请辞  七字道出原因</a>
 </h2>
@@ -814,27 +930,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IKvR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长批评部分欧盟国家关闭巴尔干路线</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国外长施泰因迈尔周一（3月28日）表示，"巴尔干路线"的关闭导致希腊出现"人道主义危机"。"为解决自己的问题，让欧盟伙伴国家陷于压力之中，这不是我们应该彼此对待的方式。"</p>
-<p>
-施泰因迈尔还表示，倘若没有欧盟新近与土耳其达成的难民协议，"在希腊与马其顿边界将会有10万人在泥潭中挣扎求生。"目前约11000人滞留在边界村庄伊多美尼。据估计，共有约5万人滞留在希腊。</p>
-<p>
-施泰因迈尔表示，将解决难民危机的重点放在欧盟外部边界、与土耳其达成协议、希腊的支持是正确的途径。他强调，土耳其是减少涌入欧盟难民人数的关键地缘伙伴，不过相关协议的效果还须观望。</p>
-<p>
-这位德国外长同时表示，尽管对土耳其的内政发展存在合理的批评，但该国数年来接收数百万难民的努力不应被忽视。</p>
-<p>
-谈及欧盟承诺为土耳其提供资金支持，施泰因迈尔表示，资金应投入在十分具体的难民援助项目中，而非流入土耳其国家预算。</p>
-<p>
-欧盟与土耳其达成的协议是，试图经由希腊非法进入欧盟的人员如果不能证明曾在土耳其受到迫害，将被遣返回土耳其。对应每一名遣返的叙利亚难民，欧盟会通过合法渠道接收一名在土耳其的叙利亚难民，上限是72000人。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
