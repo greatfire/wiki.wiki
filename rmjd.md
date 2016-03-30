@@ -1028,7 +1028,7 @@
       
       </p>
 <p>
-	<small> ============== 69天前</small>
+	<small> ============== 70天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20160120/15262.html" target="rmjd-mirror">龚清概落马，那个水手掌不住舵了</a>
 </h2>
