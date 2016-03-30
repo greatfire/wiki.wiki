@@ -27,7 +27,7 @@
 </h2>
 <p>代表法国CFE-CGC工会组织的董事会成员塔克西勒（Christian Taxil）说，实施这项耗资180亿英镑计划的条件并不成熟。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bbcchinese_email_news" target="bbc-mirror">广而告之：BBC中文网“电邮新闻”停止发送</a>
 </h2>
