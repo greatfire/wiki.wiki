@@ -32,7 +32,7 @@
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">对话：马云的商业帝国想和政府做朋友</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">北京女孩的奥运梦想在纽约成真</a>
 </h2>
@@ -56,7 +56,13 @@
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160330/c30zakaria/" target="nyt-mirror">在巴基斯坦，被恐怖主义摧毁的童年</a>
+</h2>
+<p>孩提时代，我的父母不让我去游乐场，是因为害怕秋千不牢固。今天，巴基斯坦的儿童不能去游乐场，因为他们的国家无力战胜恐怖主义。                B.K. Bangash/Associated Press                周一，人们在安慰一位母亲。她的孩子在巴基斯坦拉合尔的爆炸袭击中受伤。                我小时候生活在巴基斯坦卡拉奇，家的房子附近有座儿童乐园。它位于一座小山的山顶，里面的滑梯和秋千，总是能把孩子们从山下的房子里吸引过去。在悠长的暑假里，我和哥哥能听见其他孩子兴奋的尖叫声，我们央求妈妈带我们去玩。但这不是件容易的事。“那些秋千一点都不结实，”...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30db-sharp/" target="nyt-mirror">富士康35亿美元收购夏普，为了赢回苹果的心</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160329/cc29egypt/" target="nyt-mirror">埃及航空客机劫持者被捕</a>
 </h2>
 <p>塞浦路斯官方称劫持埃航客机的嫌疑人已经被捕，机上人质获救。据报道，该嫌疑人曾要求释放一名关押在埃及的女囚，其前妻来到机场与其见面，帮助说服他投降。                Yiannis Kourtoglou/Reuters                周二，埃及航空公司一架客机遭劫持，迫降塞浦路斯。                塞浦路斯政府宣布，劫持埃及航空公司客机的男子已经被逮捕，机上人质脱离了险境。塞浦路斯和埃及官方称，该男子名叫赛义夫·埃尔丁·穆斯塔法，是埃及公民。塞浦路斯国家广播公司报道，此人劫机后发出一封阿拉伯语的信函，要求释放一名关押的埃及的女囚，还要求与现居塞浦路斯的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160329/t29leive/" target="nyt-mirror">为什么女孩在性爱中很少获得真正的快乐？</a>
-</h2>
-<p>作家奥伦斯坦发现，女孩在性爱中的行为，大多是为了取悦男孩，而不是为了自己的享受，因此很少获得真正的快感。她在新书《女孩与性》中试图找到女孩们这么做的原因。                Sophia Foster-Dimino                                                    Michael Todd                                        《女孩与性: 探索复杂的新领域》(Girls And Sex: Navigating the Complicated New Landscape)。佩吉·奥伦斯坦(P...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
