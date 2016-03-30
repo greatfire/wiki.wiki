@@ -39,7 +39,7 @@
 </h2>
 <p>缅甸50多年来首位平民总统吴廷觉宣誓就任。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_asia_adb_economy_forecast" target="bbc-mirror">亚行展望报告：下调亚洲国家经济预期</a>
 </h2>
