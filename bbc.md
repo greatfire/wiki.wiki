@@ -27,7 +27,7 @@
 </h2>
 <p>台湾鸿海集团宣布，此前陷入收购困境的日本电子巨头夏普公司的计划最终敲定细节。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_australia_indigenous_invasion" target="bbc-mirror">澳洲大学历史用词争议：英国“入侵”澳洲</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>亚洲开发银行（亚行）指，全球及中国经济前景不稳，所以下调亚洲发展中国家的经济增长预测。预计今明两年中国经济增速将放缓至6.5%和6.3%</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_angler_cod_record" target="bbc-mirror">英国男子钓得42公斤重鳕鱼 创下纪录</a>
 </h2>
