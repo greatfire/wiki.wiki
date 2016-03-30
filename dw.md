@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IM1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海南前副省长冀文林被判刑12年</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）冀文林被认为是周永康的心腹之一，后者曾统管中国国内安全事务，在国家主席习近平的反腐运动中被扳倒。</p>
+<p>
+习近平警告说，严重的腐败问题已经威胁到共产党的生死存亡。在过去三年中，习在党政军以及国有企业内针对奢靡成风的高级官员发起了反腐运动。</p>
+<p>
+据新华社公布的消息，针对冀文林的调查早在2014年就已经开始。他利用职务之便为个人以及多家公司谋取利益，非法所得和收受的贿赂总计2040万元人民币。</p>
+<p>
+根据冀文林的官方履历，周永康在担任四川省委书记以及公安部长等职务时，冀曾在其手下任职。去年六月，周永康被判处无期徒刑。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19150893/18512158" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18512158_404,00.jpg" alt="China Zhou Yongkang ehemaliger Polizeichef " title="2015年6月周永康在审判席上"></a>
+<p>2015年6月周永康在审判席上</p>
+</div> <p>
+周永康多个主要心腹在反贪运动中被抓捕。2015年10月12日中石油原董事长蒋洁敏、四川原省委副书记李春诚分别被判处16年和13年徒刑。今年1月12日周的另一名昔日下属公安部副部长李东生被判处有期徒刑15年。此外，曾在周永康手下任职的河北省委书记周本顺也于2015年7月被中纪委带走调查，当年10月最高人民检察院宣布对周本顺涉嫌受贿问题依法立案调查。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IM0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“双英会”姗姗来迟 未谈到“九二共识”</a>
 </h2>
 <p>
@@ -856,70 +883,6 @@ rechts
 美国国会因为复活节周一休会，但是对旅游行业来说，这周的业务异常繁忙。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IL1H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访捷克 示威者集会相迎</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E6%8D%B7%E8%AE%BF%E9%97%AE-%E6%B3%BD%E6%9B%BC%E6%8C%A8%E6%89%B9/a-19146119" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平抵捷访问 泽曼挨批</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国主席习近平周一抵达布拉格，开始他对捷克共国的首次国事访问。曾以反共产主义言论著称的捷克现总统泽曼致力于同北京建立密切关系。 人权组织指责布拉格政府以牺牲人权为代价换取北京投资。 (28.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E6%8D%B7%E5%85%8B-%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%A2%AB%E9%BB%91/a-19144776" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访捷克 五星红旗被“黑”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平将于周一（3月28日）开始对捷克进行国事访问。然而，在这位中国一把手临行前，捷克首都布拉格的多面中国国旗遭破坏。 (27.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）法新社报道，本周一（3月28日），有示威民众手持西藏流亡精神领袖达赖喇嘛与捷克前总统哈维尔的巨幅合照在机场开往市中心路上一个公园中举行集会。</p>
-<p>
-作为前苏联时代异议人士和后共产主义时代的捷克首任民选总统，哈维尔是受到北京严厉谴责的达赖喇嘛的好友。</p>
-<p>
-美联社指出，习近平此行旨在与捷克促进经济和政治关系。这是他访问美国之前在欧洲停留的唯一一站。捷克现总统泽曼（Milos Zeman）曾经在接受央视采访时表示，美国和欧盟对捷克的外交政策过度施压，这给两国之间过去的关系带来影响。</p>
-<p>
-保守的反对党TOP 09领导人卡洛赛克（Miroslav Kalousek）对泽曼提出批评，称他的言论"让人反感"，是对专政政权曲意奉承："他说的话与捷克共和国的外交和安全基本政策相悖。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147043/19146647" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19146647_404,00.jpg" alt="Tschechien Xi Jinping, Präsident China, Ankunft in Prag" title="百余人在市中心欢迎习近平"></a>
-<p>百余人在市中心欢迎习近平</p>
-</div> <p>
-美联社报道，捷克警方称已经逮捕了多名活跃人士，因为他们将从机场到布拉格市中心的主要道路上的中国国旗换为藏旗。</p>
-<p>
-在市中心，约有150人--其中大部分是中国人在希尔顿饭店门前等待迎接习近平，他们手中挥舞着中国国旗，也拉出了横幅。</p>
-<p>
-法新社援引捷克新闻通讯社CTK报道，支持西藏的多名活跃分子与欢迎习近平的支持者发生摩擦。警方逮捕了多人。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147043/19145896" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19145896_404,00.jpg" alt="Tschechien Flaggen mit Farbe besprüht vor Besuch Xi Jinping" title="在习近平到访前，布拉格街头的中国国旗遭到泼漆。"></a>
-<p>在习近平到访前，布拉格街头的中国国旗遭到泼漆。</p>
-</div> <p>
-泽曼形容这次访问是布拉格与北京关系的一个"新开始"，并称，中国可能会在捷克投资近20亿欧元。按照日程计划，习近平此行将签署一份两国战略合作协定以及一系列经贸合同。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
