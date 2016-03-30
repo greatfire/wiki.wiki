@@ -63,7 +63,7 @@
 </h2>
 <p>亚洲开发银行（亚行）指，全球及中国经济前景不稳，所以下调亚洲发展中国家的经济增长预测。预计今明两年中国经济增速将放缓至6.5%和6.3%</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_angler_cod_record" target="bbc-mirror">英国男子钓得42公斤重鳕鱼 创下纪录</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>工会消息来源说，钢铁巨头Tata预计将宣布出售处于亏损状态的英国工厂。这项决定将使数以千计的英国工人面临失业的危险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_us_turkey_departure" target="bbc-mirror">美国从土耳其南部撤出军事外交人员家属</a>
 </h2>
