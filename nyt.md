@@ -32,7 +32,7 @@
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">对话：马云的商业帝国想和政府做朋友</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">北京女孩的奥运梦想在纽约成真</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">访谈：北京女孩的奥运梦想在纽约成真</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>工信部公开新的网管规定草案，新规要求在中国境内的网站一律在本地注册域名。新规仍待官方解读，但一种可能性是全球网络的一大部分将无法从中国访问。                Sim Chi Yin for The New York Times                在北京的一家网吧。尚不清楚该草案是针对所有网站，还是仅适用于服务器在中国的网站。                香港——中国政府周一表示，将在境内网站的管理上采取更严格的措施，这是政府对更广泛的互联网设定界限的最新做法。由中国技术监管机构发布的一份法律草案表示，境内的网站必须向本地服务商和地方当局登记域名。目前尚不清楚此规则是...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160330/c30china-xi/" target="nyt-mirror">“习奥会”聚焦南海，中美走向克制？</a>
+</h2>
+<p>习近平即将访美会见奥巴马，陷入15年来最低点的中美关系可能有所缓和。在争议最大的南海议题上，分析称保持克制会给双方都带来好处。朝核问题也将考验美日韩三边会谈。                Doug Mills/The New York Times                9月，习近平与奥巴马在白宫。中国在南海的军事扩张可能是中美争议最大的问题。                北京——周四，当数十名世界领导人齐聚华盛顿，参加一场峰会时，奥巴马总统私下只会与其中一位会面：中国国家主席习近平。一对一的会面标志着两国关系的重要性。当前，中国日渐崛起，似乎决心在亚洲发挥主导作用，而美国也誓言要保...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30db-anbang/" target="nyt-mirror">安邦的隐秘财富帝国：权贵云集，股权盘根错节</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160329/t29vietnam/" target="nyt-mirror">结核病的死亡威胁笼罩越南</a>
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">访谈：马云的商业帝国想和政府做朋友</a>
-</h2>
-<p>克拉克对中国科技产业素具洞见，他介绍阿里巴巴的新书即将出版。访谈中，他探讨了阿里巴巴和中国政府之间既合作又摩擦的关系，也评论了马云与扎克伯格的不同。                Mark Schiefelbein/Associated Press                阿里巴巴集团创始人兼董事局主席马云在本月于北京举行的中国发展高层论坛的大会讨论间歇。                                                                                                Fang Lei              ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
