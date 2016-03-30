@@ -69,7 +69,7 @@
 </h2>
 <p>马来西亚的政界人士颜炳寿（Gan Ping Sieu）首次听到总理纳吉布让亿万美元转入自己银行的私人账户的时候，他觉得这个新闻令人难以置信。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_philippines_submarines_china_row" target="bbc-mirror">同中国南海争端持续 菲律宾考虑购买潜艇</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在马尼拉举行的听证调查认定，孟加拉国央行被盗的8100万美元流入了菲律宾赌场洗钱是两个中国人所为。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160330_fooc_mexico_bribe_culture" target="bbc-mirror">记者来鸿：墨西哥的“腐败文化”迷宫</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>菲律宾政府在网上虚拟展出前第一夫人伊梅尔达·马科斯曾经拥有的珠宝，称借此辅助该国打击贪污腐败的运动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160330_focusonchina_xijinping_obama" target="bbc-mirror">透视中国：今年首次“习奥会”会有多少成果？</a>
 </h2>
