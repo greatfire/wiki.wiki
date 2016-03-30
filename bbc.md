@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_china_hainan_corruption" target="bbc-mirror">中国海南省两高官因贪腐受惩处</a>
+</h2>
+<p>海南省的原副省长冀文林及人大常委会原副主任张力夫周三分别因受贿被判有期徒刑12年，及被中共中央纪律检查委员会（中纪委）开除党籍；其中一人是周永康前秘书。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_tsai_ma_meeting_taiwan" target="bbc-mirror">马英九与蔡英文正式会面未触及两岸议题</a>
 </h2>
 <p>马总统首先赞许蔡英文高票当选，并成为台湾首个女性元首；蔡英文则提出三点事项来形容会面的意义。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及客机被劫事件结束 劫机者被逮捕</a>
 </h2>
 <p>埃及航空客机被劫持事件结束，所有乘客获释，劫机者自首。塞浦路斯警方逮捕劫机犯后表示，在疑犯身上和飞机上都未发现爆裂装置。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束，劫机者自首。</a>
-</h2>
-<p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
