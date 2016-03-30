@@ -33,7 +33,7 @@
 </h2>
 <p>各位BBC中文网的网友们：从2016年3月31日起，BBC中文将不再发送“电邮新闻”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_taiwan_kmt_hung" target="bbc-mirror">分析：国民党女主席洪秀柱面临重重挑战</a>
 </h2>
