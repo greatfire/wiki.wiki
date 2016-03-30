@@ -50,7 +50,7 @@
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                                      ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinaletter/" target="nyt-mirror">匿名信事件和中共党内的权力焦虑</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>美国司法部称当局已提取加州枪击案嫌犯手机中的数据，交由FBI检查。他们也将撤销对苹果的诉讼。苹果希望政府提供破解方法的信息，但政府可能对此保密。                Andrew Burton for The New York Times                苹果公司CEO蒂姆·库克在上周的一个活动中为该公司与政府之间的对峙辩护。                 旧金山——美国司法部(Justice Department)周一表示，它已经找到解锁iPhone的办法，无需苹果公司的帮助，因此该机构就可以撤销对苹果公司的诉讼，不再用法律方式迫使公司协助它调查一桩大规模枪击案。 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/living/20160229/t29up-venture1/" target="nyt-mirror">赌上一切的硅谷梦</a>
 </h2>
