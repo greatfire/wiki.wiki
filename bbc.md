@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_myanmar_new_president" target="bbc-mirror">缅甸首位平民总统吴廷觉宣誓就任</a>
+</h2>
+<p>缅甸50多年来首位平民总统吴廷觉宣誓就任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_angler_cod_record" target="bbc-mirror">英国男子钓得42公斤重鳕鱼 创下纪录</a>
 </h2>
 <p>尽管威廉姆斯创下了英国钓鱼者钓得最重鳕鱼的纪录，但是世界纪录的保持者是一位瑞典钓鱼者，鳕鱼重47公斤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航空劫机事件“并非恐怖主义行动”</a>
 </h2>
 <p>被劫持的埃及航空MS181航班客机上大多数的乘客已经获释，但是劫机者要求与分居的妻子通话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_china_vietnam_visit_changwanquan" target="bbc-mirror">南海争执继续 中越呼吁加强防务联系</a>
-</h2>
-<p>在中国和越南在南海的主权争端持续之际，中国国防部长常万全在访问河内时表示，中国和越南应该加强交流、沟通和友谊。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
