@@ -903,7 +903,7 @@
       
       </p>
 <p>
-	<small> ============== 59天前</small>
+	<small> ============== 60天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20160126/15265.html" target="rmjd-mirror">国家统计局局长王保安被查 </a>
 </h2>
@@ -1111,7 +1111,7 @@
       
       </p>
 <p>
-	<small> ============== 70天前</small>
+	<small> ============== 71天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fayanguancha/20160116/15260.html" target="rmjd-mirror">四川省长魏宏违纪或涉提拔“资阳系”</a>
 </h2>
