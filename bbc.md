@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_philippines_macos_jewery" target="bbc-mirror">菲律宾反腐：网展前第一夫人珠宝“打击腐败”</a>
+</h2>
+<p>菲律宾政府在网上虚拟展出前第一夫人伊梅尔达·马科斯曾经拥有的珠宝，称借此辅助该国打击贪污腐败的运动。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_foxconn_sharp_finalises" target="bbc-mirror">台湾鸿海收购日本夏普终于成交</a>
+</h2>
+<p>台湾鸿海集团宣布，此前陷入收购困境的日本电子巨头夏普公司的计划最终敲定细节。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_australia_indigenous_invasion" target="bbc-mirror">澳洲大学历史用词争议：英国“入侵”澳洲</a>
 </h2>
 <p>一间顶尖的澳洲大学在关于原住民历史的用词上引发争议，但否认改变澳洲殖民地历史。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>海南省的原副省长冀文林及人大常委会原副主任张力夫周三分别因受贿被判有期徒刑12年，及被中共中央纪律检查委员会（中纪委）开除党籍；其中一人是周永康前秘书。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_tsai_ma_meeting_taiwan" target="bbc-mirror">马英九与蔡英文正式会面未触及两岸议题</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>尽管威廉姆斯创下了英国钓鱼者钓得最重鳕鱼的纪录，但是世界纪录的保持者是一位瑞典钓鱼者，鳕鱼重47公斤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_tata_steel" target="bbc-mirror">工会：钢铁巨头Tata将出售英国工厂</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_taiwan_story_yijiangshan_" target="bbc-mirror">台湾讲古：两岸“各自表述”的一江山战役</a>
 </h2>
 <p>中国军方最近举行了仪式，纪念1955年1月18日发生的一江山战役，台湾则是去年由总统马英九主持了战役六十周年纪念。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_ana_taiwan_toddler_asistance" target="bbc-mirror">分析：台湾女童命案之后的“补破网”</a>
-</h2>
-<p>周一（28日）台湾台北市内湖发生了女童被随机杀害之后，政治人物纷纷表态，誓言不再让这种事发生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_libraries" target="bbc-mirror">今日英国——图书馆管理员流失严重</a>
-</h2>
-<p>BBC调查发现，英国在过去六年间共流失了约8000个图书馆管理员职位，损失近四分之一专业人员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
