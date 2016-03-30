@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_asia_adb_economy_forecast" target="bbc-mirror">亚行展望报告：下调亚洲国家经济预期</a>
+</h2>
+<p>亚洲开发银行（亚行）指，全球及中国经济前景不稳，所以下调亚洲发展中国家的经济增长预测。预计今明两年中国经济增速将放缓至6.5%和6.3%</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_angler_cod_record" target="bbc-mirror">英国男子钓得42公斤重鳕鱼 创下纪录</a>
 </h2>
 <p>尽管威廉姆斯创下了英国钓鱼者钓得最重鳕鱼的纪录，但是世界纪录的保持者是一位瑞典钓鱼者，鳕鱼重47公斤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束，劫机者自首</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。据说劫机者声称携带的自杀炸弹装置是假的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航空劫机事件“并非恐怖主义行动”</a>
-</h2>
-<p>被劫持的埃及航空MS181航班客机上大多数的乘客已经获释，但是劫机者要求与分居的妻子通话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
