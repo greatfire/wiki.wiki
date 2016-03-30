@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_canada_private_plane_crash" target="bbc-mirror">加拿大一架私人飞机坠毁致七人遇难</a>
+</h2>
+<p>一架私人飞机在加拿大魁北克省附近一个小岛坠毁，遇难者当中包括前交通部长让·拉皮埃尔。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_myanmar_new_president" target="bbc-mirror">缅甸首位平民总统吴廷觉宣誓就任</a>
 </h2>
 <p>缅甸50多年来首位平民总统吴廷觉宣誓就任。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束 劫机者自首</a>
-</h2>
-<p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。据说劫机者声称携带的自杀炸弹装置是假的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及航班客机被劫事件结束，劫机者自首</a>
 </h2>
 <p>埃及航空MS181国内航班客机被劫持事件结束，所有乘客获释，劫机者自首。据说劫机者声称携带的自杀炸弹装置是假的。</p>
 <p>
