@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海防空识别区</a>
+</h2>
+<p>美国官员担心，国际法庭可能在未来几个星期就南中国海主权纠纷做出裁决，这有可能促使中国像在东海一样在南海设立防空识别区。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海设防空识别区</a>
 </h2>
 <p>美国官员担心，国际法庭可能在未来几个星期就南中国海主权纠纷做出裁决，这有可能促使中国像在东海一样在南海设立防空识别区。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160330_egypt_plane_hijacker" target="bbc-mirror">埃航劫机案：埃及要求引渡嫌疑人</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>在墨西哥，腐败存在于从达官贵人到贩夫走卒的社会各层。行贿更容易办事。腐败文化无所不在，防不胜防。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_philippines_macos_jewery" target="bbc-mirror">菲律宾反腐：网展前第一夫人珠宝“打击腐败”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>台湾鸿海集团宣布，此前陷入收购困境的日本电子巨头夏普公司的计划最终敲定细节。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_australia_indigenous_invasion" target="bbc-mirror">澳洲大学历史用词争议：英国“入侵”澳洲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_china_hainan_corruption" target="bbc-mirror">中国海南省两高官因贪腐受惩处</a>
 </h2>
 <p>海南省的原副省长冀文林及人大常委会原副主任张力夫周三分别因受贿被判有期徒刑12年，及被中共中央纪律检查委员会（中纪委）开除党籍；其中一人是周永康前秘书。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_china_hainan_corruption" target="bbc-mirror">中国反腐：周永康前秘书冀文林被判12年</a>
-</h2>
-<p>海南省的原副省长冀文林及人大常委会原副主任张力夫周三分别因受贿被判有期徒刑12年，及被中共中央纪律检查委员会（中纪委）开除党籍。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
