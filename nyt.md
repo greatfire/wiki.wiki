@@ -32,7 +32,7 @@
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">对话：马云的商业帝国想和政府做朋友</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">北京女孩的奥运梦想在纽约成真</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">访谈：北京女孩的奥运梦想在纽约成真</a>
 </h2>
