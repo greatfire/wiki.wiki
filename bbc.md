@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">BBC缅甸政局观察：登盛和缅甸改革</a>
+</h2>
+<p>五年前，缅甸还是一个国际弃儿，国家受到制裁，超过2000名政治犯被关押。如今，随着登盛将领导权移交给昂山素季和她的政党，缅甸变成了一个百废待兴的国家。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">缅甸政局观察：登盛和缅甸改革</a>
 </h2>
 <p>五年前，缅甸还是一个国际弃儿，国家受到制裁，超过2000名政治犯被关押。如今，随着登盛将领导权移交给昂山素季和她的政党，缅甸变成了一个百废待兴的国家。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160330_press_review_music_mao_xi" target="bbc-mirror">英媒：中国音乐家歌颂“习大大”让人想起毛泽东</a>
 </h2>
@@ -59,6 +65,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_china_hainan_corruption" target="bbc-mirror">中国反腐：周永康前秘书冀文林被判12年</a>
+</h2>
+<p>海南省的原副省长冀文林及人大常委会原副主任张力夫周三分别因受贿被判有期徒刑12年，及被中共中央纪律检查委员会（中纪委）开除党籍。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_tsai_ma_meeting_taiwan" target="bbc-mirror">马英九与蔡英文正式会面未触及两岸议题</a>
 </h2>
 <p>马总统首先赞许蔡英文高票当选，并成为台湾首个女性元首；蔡英文则提出三点事项来形容会面的意义。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>缅甸50多年来首位平民总统吴廷觉宣誓就任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_asia_adb_economy_forecast" target="bbc-mirror">亚行展望报告：下调亚洲国家经济预期</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足两球胜卡塔尔保留出线希望</a>
 </h2>
 <p>2018年世界杯亚洲区预选赛第二阶段最后一轮小组赛，中国男足国家队主场以2-0战胜卡塔尔队，保留进军俄罗斯的希望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160329_vid_how_to_dodge_air_pollution" target="bbc-mirror">视频：如何尽量减少吸入城市污染废气</a>
-</h2>
-<p>BBC记者潘贾前往香港，看看每天在城市中穿行上班有什么好的方式尽量少吸入污染物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_taiwan_story_yijiangshan_" target="bbc-mirror">台湾讲古：两岸“各自表述”的一江山战役</a>
-</h2>
-<p>中国军方最近举行了仪式，纪念1955年1月18日发生的一江山战役，台湾则是去年由总统马英九主持了战役六十周年纪念。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
