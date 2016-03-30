@@ -93,7 +93,7 @@
 </h2>
 <p>在马尼拉举行的听证调查认定，孟加拉国央行被盗的8100万美元流入了菲律宾赌场洗钱是两个中国人所为。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160330_fooc_mexico_bribe_culture" target="bbc-mirror">记者来鸿：墨西哥的“腐败文化”迷宫</a>
 </h2>
