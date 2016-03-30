@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160330/tc30well-sitting/" target="nyt-mirror">久坐易早逝，赶紧站起来（英文）</a>
+</h2>
+<p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">对话：马云的商业帝国想和政府做朋友</a>
 </h2>
 <p>克拉克对中国科技产业素具洞见，他介绍阿里巴巴的新书即将出版。访谈中，他探讨了阿里巴巴和中国政府之间的纠葛与合作，也评论了马云与扎克伯格的不同。                Mark Schiefelbein/Associated Press                阿里巴巴集团创始人兼董事局主席马云在本月于北京举行的中国发展高层论坛的大会讨论间歇。                                                                                                Fang Lei                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">访谈：马云商业帝国为何能成为政府的盟友</a>
 </h2>
 <p>克拉克对中国科技产业素具洞见，他介绍阿里巴巴的新书即将出版。访谈中，他探讨了阿里巴巴和中国政府之间既合作又摩擦的关系，也评论了马云与扎克伯格的不同。                Mark Schiefelbein/Associated Press                阿里巴巴集团创始人兼董事局主席马云在本月于北京举行的中国发展高层论坛的大会讨论间歇。                                                                                                Fang Lei              ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160329/cc29fanglizhi/" target="nyt-mirror">林培瑞：中共难以抹去“方励之”三个字</a>
-</h2>
-<p>六四后，天文物理学家方励之夫妇被视为学运的组织者和策划者，成了政府头号通缉对象。在方自传英文版出版之际，该书翻译林培瑞谈到方励之其人，以及中共的遗忘术。                Agence France-Presse — Getty Images                中国官方电视台公布1989年发出的针对异议人士方励之（右）及其妻子李淑娴的通缉令。                                    林培瑞供图                    2010年12月，林培瑞与方励之在刘晓波获得诺贝尔和平奖颁奖仪式上的合影。                  ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
