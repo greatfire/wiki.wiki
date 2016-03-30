@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/t30reyburn/" target="nyt-mirror">中国买家顽强地在世界各地追寻中国文物</a>
+</h2>
+<p>据估算，2015年中国古董艺术品拍卖额里有82%都是在中国成交的，且近年来，无数中国买家在世界各地追寻着本国精品古董。交易商认为，中国古董市场的未来在中国。                Bardot Studio                3月12日在法国，三个明代铜鎏金佛像坐像以含交易费630万欧元（约合700万美元）的价格在波尔多拍卖行拍出，买家是20位亚洲竞拍者中的一位。                                    Eleanor Porter                    苏小白2015年的作品，“宽厚的平静”，以25万美元卖出。        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/t30artsbeat-dealers/" target="nyt-mirror">香港巴塞尔艺术展成交活跃</a>
+</h2>
+<p>虽然人们担心最近中国经济放缓会对国际艺术市场造成影响，但是第四届香港巴塞尔艺术展的销售情况相当强健。多家画廊称，所有展出作品销售一空。此外，还出现了许多新藏家。                    Lam Yik Fei for The New York Times                    豪泽&沃思画廊在香港巴塞尔艺术展上。                    尽管人们担心最近中国经济放缓会对国际艺术市场造成影响，但是第四届香港巴塞尔艺术展(Art Basel Hong Kong)的销售情况显得相当乐观。该艺术展共持续5天，于周六结束。直到最后一天，艺术品还在不断售出，反映...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">北京女孩的奥运梦想在纽约成真</a>
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                                      ...</p>
@@ -135,18 +147,6 @@
 <p>长平称警方“绑架”了他的三名亲属，以此警告他不要再发表批评中共的文章。此前他曾撰文谴责贾葭遭羁押一事。中国安全官员扩大对公开信事件的调查，已有11人被羁押。                Lintao Zhang/Getty Images                中国国家主席习近平。有人在网站公布信件谴责习近平的铁腕统治，中国安全官员扩大了对信件源头的调查，到目前为止拘押了11人。                 北京——一名现居德国的中国自由派作家表示，中国的安全官员因为网上神秘信件一事扣押了他的三名家人，该信件谴责了中国国家主席习近平的铁腕统治。 作家长平周日在亲民主网站China ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160329/c29shaxi/" target="nyt-mirror">沙溪，一个被瑞士人唤醒的古镇记忆</a>
-</h2>
-<p>瑞士人雅克·费纳牵头的国际建筑师团队希望忠实地复原沙溪古镇历史上的样子，他的后继者也在致力于当地社区的培育，希望沙溪能避免走上中国古镇商业化的老路。                Adam Dean for The New York Times                1月，位于中国云南省沙溪古镇中心的寺登广场。                                    Adam Dean for The New York Times                    位于寺登村广场上的戏台。                                        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160329/c29apple/" target="nyt-mirror">美国司法部称已破解iPhone，对苹果撤诉</a>
-</h2>
-<p>美国司法部称当局已提取加州枪击案嫌犯手机中的数据，交由FBI检查。他们也将撤销对苹果的诉讼。苹果希望政府提供破解方法的信息，但政府可能对此保密。                Andrew Burton for The New York Times                苹果公司CEO蒂姆·库克在上周的一个活动中为该公司与政府之间的对峙辩护。                 旧金山——美国司法部(Justice Department)周一表示，它已经找到解锁iPhone的办法，无需苹果公司的帮助，因此该机构就可以撤销对苹果公司的诉讼，不再用法律方式迫使公司协助它调查一桩大规模枪击案。 ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
