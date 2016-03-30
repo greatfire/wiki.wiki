@@ -252,7 +252,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ILRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">域名须在华注册！中国拟再度收紧网管</a>
 </h2>
