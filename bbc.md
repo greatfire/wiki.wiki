@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">缅甸政局观察：登盛和缅甸改革</a>
+</h2>
+<p>五年前，缅甸还是一个国际弃儿，国家受到制裁，超过2000名政治犯被关押。如今，随着登盛将领导权移交给昂山素季和她的政党，缅甸变成了一个百废待兴的国家。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160330_press_review_music_mao_xi" target="bbc-mirror">英媒：中国音乐家歌颂“习大大”让人想起毛泽东</a>
 </h2>
 <p>英国《卫报》引述美国纽约福坦莫大学的中国问题学者卡尔·明兹纳评论认为，习近平上台后，中国媒体甚至某些艺术领域，对这位总书记的谄媚越来越多，越来越重。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>工会消息来源说，钢铁巨头Tata预计将宣布出售处于亏损状态的英国工厂。这项决定将使数以千计的英国工人面临失业的危险。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_us_turkey_departure" target="bbc-mirror">美国从土耳其南部撤出军事外交人员家属</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_maserati_china_recall" target="bbc-mirror">玛莎拉蒂在中国召回2万余进口车</a>
 </h2>
 <p>意大利豪华汽车制造商玛莎拉蒂因设计缺陷问题，将在中国召回2万余辆进口汽车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160329_coc_anti-corruption_subculture" target="bbc-mirror">大家谈中国：拒绝“腐败亚文化”从我做起</a>
-</h2>
-<p>拒绝“腐败亚文化”不仅是针对当权者和党员干部，更多地要依靠每个普通的人，要像拒绝生活陋习一样去拒绝“腐败亚文化”，要勇敢向它说“不”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
