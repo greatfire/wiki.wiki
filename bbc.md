@@ -21,7 +21,7 @@
 </h2>
 <p>罗马尼亚共产党统治时期的一名监狱指挥官以反人类罪被判处20年监禁，他被控对103名政治犯死亡负责。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_hinkley_point_plant_against" target="bbc-mirror">英国欣克利角核电项目遭遇新的反对声音</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>即将卸任的台湾总统马英九和即将接任总统的民进党主席蔡英文在台北宾馆会面，不过这场会面也许就只是会面而已。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160330_china_chenman_hearing" target="bbc-mirror">“服刑最长蒙冤者”陈满申请国家赔偿966万元</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>菲律宾总统阿基诺说，菲律宾可能投资建造该国历史上第一个潜艇舰队来帮助保卫其在有主权争议南海的领海。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bangladesh_philippines_chinese_charge" target="bbc-mirror">孟加拉央行被盗巨款流入菲律宾华人赌场</a>
 </h2>
