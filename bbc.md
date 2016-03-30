@@ -45,19 +45,19 @@
 </h2>
 <p>决定扩大阿根廷领海的联合国大陆架界限委员会（CLCS）仅仅是联合国顾问机构，其裁决并不具有法律约束力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足胜卡塔尔晋身12强赛</a>
 </h2>
 <p>2018年世界杯亚洲区预选赛第二阶段最后一轮小组赛，中国男足国家队主场以2-0战胜卡塔尔队，晋身12强赛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足两球胜卡塔尔保留出线希望</a>
 </h2>
 <p>2018年世界杯亚洲区预选赛第二阶段最后一轮小组赛，中国男足国家队主场以2-0战胜卡塔尔队，保留进军俄罗斯的希望。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160329_vid_how_to_dodge_air_pollution" target="bbc-mirror">视频：如何尽量减少吸入城市污染废气</a>
 </h2>
