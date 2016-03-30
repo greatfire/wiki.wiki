@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160330_focusonchina_xijinping_obama" target="bbc-mirror">透视中国：今年首次“习奥会”会有多少成果？</a>
+</h2>
+<p>去年被官媒称赞“周游世界”的中国国家主席习近平在猴年继续展开外交攻势。在本周访问完捷克后，习近平将再赴华盛顿出席世界核安全峰会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_foxconn_sharp_finalises" target="bbc-mirror">台湾鸿海收购日本夏普终于成交</a>
 </h2>
 <p>台湾鸿海集团宣布，此前陷入收购困境的日本电子巨头夏普公司的计划最终敲定细节。</p>
@@ -38,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">BBC缅甸政局观察：登盛和缅甸改革</a>
 </h2>
 <p>五年前，缅甸还是一个国际弃儿，国家受到制裁，超过2000名政治犯被关押。如今，随着登盛将领导权移交给昂山素季和她的政党，缅甸变成了一个百废待兴的国家。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_egypt_hijacker_selfie_british" target="bbc-mirror">与埃及劫机者自拍　英国乘客解释动机</a>
+</h2>
+<p>英国一名乘客表示，与埃及劫机者合影的目的在于看清楚他腰上绑的炸药是真是假。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_un_falkland_ruling" target="bbc-mirror">阿根廷大陆架新裁决引起福克兰群岛担忧</a>
 </h2>
 <p>决定扩大阿根廷领海的联合国大陆架界限委员会（CLCS）仅仅是联合国顾问机构，其裁决并不具有法律约束力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足胜卡塔尔晋身12强赛</a>
-</h2>
-<p>2018年世界杯亚洲区预选赛第二阶段最后一轮小组赛，中国男足国家队主场以2-0战胜卡塔尔队，晋身12强赛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足两球胜卡塔尔保留出线希望</a>
-</h2>
-<p>2018年世界杯亚洲区预选赛第二阶段最后一轮小组赛，中国男足国家队主场以2-0战胜卡塔尔队，保留进军俄罗斯的希望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
