@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30db-sharp/" target="nyt-mirror">富士康35亿美元收购夏普，为了赢回苹果的心</a>
+</h2>
+<p>收购夏普是富士康巩固与苹果关系的最重大举措。富士康曾是苹果最重要的供应商，但那个时代正在过去。买下夏普，不仅意味着抓牢苹果，也抓住了全球电子产业的供应链。                Bobby Yip/Reuters                在深圳富士康工厂工作的工人们。富士康在这里雇佣了10万名工人。                                    Gilles Sabrie for The New York Times                    在郑州，值晚班的工人们正离开富士康工厂。正如同中国本身一样，在台湾的富士康正尝试从基础制造上升到更高端...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">访谈：北京女孩的奥运梦想在纽约成真</a>
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    26岁的吴玥今年将会披上美国队球衣，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160329/t29leive/" target="nyt-mirror">为什么女孩在性爱中很少获得真正的快乐？</a>
 </h2>
 <p>作家奥伦斯坦发现，女孩在性爱中的行为，大多是为了取悦男孩，而不是为了自己的享受，因此很少获得真正的快感。她在新书《女孩与性》中试图找到女孩们这么做的原因。                Sophia Foster-Dimino                                                    Michael Todd                                        《女孩与性: 探索复杂的新领域》(Girls And Sex: Navigating the Complicated New Landscape)。佩吉·奥伦斯坦(P...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160329/t29well-brain/" target="nyt-mirror">为海马的健康着想，也许你该去跑步或者骑车</a>
-</h2>
-<p>科学家们首次将不同类型的运动——跑步、力量训练和高强度间歇训练对神经系统的影响进行比较。结果令人惊讶：想要促进大脑的长期健康，剧烈运动可能并非最佳选择。                    Getty Images                                        一项在老鼠身上进行的引人注目的新研究表明，某些形式的运动可能比其他的更能有效健脑。这是科学家们首次将不同类型的运动——跑步、力量训练和高强度间歇训练——对神经系统的影响进行头对头(head-to-head)比较。结果令人惊讶：想要促进大脑的长期健康，剧烈运动可能并非最佳选择。正如我经常指出的，运动可以改...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
