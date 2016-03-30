@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IMQ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚发行：产能过剩拖累中国经济</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巨大的产能过剩将会中国今年的经济增长产生负面影响。亚洲发展银行（ADB）周三下调了对这一世界第二大经济体的预测值。</p>
+<p>
+亚洲发展银行在其发布的亚洲经济展望报告中将中国经济增长率下调为6.5%。去年12月的亚洲发展银行的预期值还曾为6.7%, 而去年更早时候的预估则为6.9%。</p>
+<p>
+亚洲发展银行这一报告出台之际，正值全球范围普遍对北京主导经济转型的能力表示怀疑的时候。北京急需削减钢铁，煤炭及水泥行业的产能，并建立一个以更多以消费为导向的经济模式。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19152426/18678699" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18678699_401,00.jpg" alt="Shang-Jin Wei Experte der Asian Development Bank" title="亚洲发展银行首席经济师魏尚进"></a>
+<p>亚洲发展银行首席经济师魏尚进</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E4%BE%9B%E7%BB%99%E4%BE%A7%E6%94%B9%E9%9D%A9%E7%A9%B6%E7%AB%9F%E6%98%AF%E5%95%A5/a-19115326" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平的“供给侧改革”究竟是啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从习近平去年年底正式提出“供给侧改革”之后，这一经济学术语便成为中国社会的“热词”。但究竟什么是“供给侧改革”？对于这一问题，却似乎有着诸多不同的回答。 (14.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B5%A4%E5%AD%97%E5%88%9B%E6%96%B0%E9%AB%98-%E6%9D%8E%E5%85%8B%E5%BC%BA%E8%A1%A8%E7%A4%BA%E5%B8%8C%E6%9C%9B%E5%A4%A7%E4%BA%8E%E5%9B%B0%E9%9A%BE/a-19119317" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赤字创新高 李克强表示“希望大于困难”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管中国经济面临着许多困难，但是在周三闭幕的全国人大上，所通过的十三五规划依然力争实现经济高增长、促进投资增长、提升民众收入水平。这些目标究竟能否实现？李克强总理对此表示充满信心。 (16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%82%E9%95%BF%E4%BB%A3%E6%9B%BF%E5%B8%82%E5%9C%BA-%E7%BB%8F%E6%B5%8E%E5%8F%88%E6%80%8E%E4%BC%9A%E5%A5%BD/a-19091582" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市长代替市场 经济又怎会好</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济降温已经持续两年有余。中国经济到底得了哪些“病”？治病又能有哪些“药方”？其中又有哪些是“良方”、哪些是偏方？各路专家有话要说。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+亚洲发展银行首席经济师魏尚进表示，"外部需求疲软，一些行业产能严重过剩，加之劳动力减少和工资上涨等因素，都会继续导致中国经济增长的逐步减缓。"</p>
+<p>
+亚发行还补充到，房地产投资的"急剧减缓"也将拖累中国整体经济。不过，对消费品和绿色产品的投资将部分抵消这一损失。</p>
+<p>
+北京制定的2016年度经济发展目标为增长6.5%至7%。亚洲发展银行的预测值已同政府最低目标持平。</p>
+<p>
+亚洲发展银行中国经济负责人尤尔根·康拉德(Jurgen Conrad)在北京对记者表示，中国政府急需制止房地产和制造业过热的势头，而另外一个挑战则是企业的巨额债务。他说，供给侧改革是中国所需，也是亚洲所需。他同时强调，中国不会采用"休克疗法"来推进改革。</p>
+<p>
+拥有大量国有企业的重工业领域解决了数千万人的就业问题，但许多企业的效益越来越差，亏损严重，债台高筑。</p>
+<p>
+亚发行中国部主任哈米德·谢里夫（Hamid Sharif）表示："中国目前尝试的经济转型在人类历史上绝对是空前绝后的。""通过其他国家的经验我们可以看到，改革更多是一门艺术，而不是科学。""在每一个国家，决策都应当是在权衡了什么是可能做到的，什么又是可以实现的等等诸多因素后而作出的，而不是经济理论家们坐在办公室里作出的决策。</p>
+<p>
+关闭低效企业可能会引发进一步的问题，比如失业，地方政府税收减少等。有鉴于此，亚洲发展银行建议采取"渐进的方式"进行改革，以避免出现北京最不愿看到的社会动荡。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IMLy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方被批工作拖沓</a>
 </h2>
 <p>
@@ -449,7 +519,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IM0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“双英会”姗姗来迟 未谈到“九二共识”</a>
 </h2>
@@ -1015,58 +1085,6 @@ rechts
 施泰因迈尔还对奥地利等国封锁巴尔干线路的做法提出批评。他说："来到中欧的难民减少，是因为他们都滞留在希腊。那里出现了人道主义危机。"这位联邦外长强调："甩掉自己的包袱，将麻烦留给其他欧洲伙伴，我们不能这样相互打交道。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ILBg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一江山岛战役海祭别有意义？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国防部周一在其官网发文指出，在清明节即将来临之际，3月28日，正在进行海上训练的海军大别山舰，途经一江山岛附近海域时，举行隆重的海祭仪式，祭奠一江山岛战役中光荣献身的英烈。</p>
-<p>
-路透社就此指出，台湾下任总统蔡英文五月即将上任，中国军方举行海祭，纪念这场关键但鲜为人知的胜利。此外，中国军方不时提醒台湾：他们依旧将台湾视作其战略重心之一，并于去年9月在台湾海峡举行了为期三天的实弹演习。</p>
-<p>
-路透社继续写道，北京对台湾新当选的总统蔡英文深表怀疑。蔡英文领导的民进党公开支持台湾独立。但即将上任的蔡英文也宣布要与大陆和平共处。</p>
-<p>
-<b>关键性胜利</b></p>
-<p>
-北京从未宣布放弃动用武力收复台湾，尤其是上世纪50年代，中国军队进攻台湾的威胁也确实存在。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147688/18984178" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18984178_404,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="台湾下任总统蔡英文五月即将上任"></a>
-<p>台湾下任总统蔡英文五月即将上任</p>
-</div>
-<p>1949年之后，国民党仍然控制了中国东部的一些小群岛，他们对大陆发动游击战，并不断袭击大陆船只。因为距离台湾遥远，国民党后来放弃了大多数群岛，其中一些被共产党控制，包括一江山岛。1955年的一江山岛战役中，中国人民解放军取得关键性胜利。</p>
-<p>
-台湾至今依旧控制着福建省附近的三个群岛，但如今这些岛屿除了起到军事前哨的作用之外，还是大陆游客的观光胜地。</p>
-<p>
-<b>"</b><b>一江山战役</b><b>"</b><b>60</b><b>周年</b></p>
-<p>
-迄今为止，中国和台湾对"一江山战役"战役的记录和解读各有不同。去年适逢"一江山战役"60周年，两岸分别举行纪念活动。在台北举行的纪念大会上，总统马英九表示："'一江山战役'国军虽然牺牲惨重，但影响非常深远，引起国际社会重视，使美国国会通过台海决议案（也称福尔摩沙决议案），授权美国总统可在台海用兵，以协助中华民国保卫领土。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147688/18516232" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18516232_404,00.jpg" alt="Flagge China und Taiwan" title="蔡英文也表示要与大陆和平共处"></a>
-<p>蔡英文也表示要与大陆和平共处</p>
-</div>
-<p>中国媒体则报道称，将该战役中解放军首次也是迄今为止唯一一次陆海空三军联合渡海登陆作战，有"中国的诺曼底登陆"之称。人民网去年在报道纪念活动时指出："战役胜利后，浙江沿海岛屿全部解放，确保了浙江和上海地区海上交通、渔业生产的安全。"</p>
-<p>
-<b>并非首次</b></p>
-<p>
-如今的海祭活动并不是第一次。2014年4月，《中国解放军报》报道称，3月22日，正在海训的东海舰队某登陆舰支队舰艇编队在雁荡山舰举行隆重的海祭仪式，祭奠一江山岛战役中光荣献身的英烈。</p>
-<p>
-2011年3月28日《浙江日报》称，海警33011艇、33012艇官兵和海义海洋渔业公司干部、老党员渔民一行30多人在一江山岛海域洒泼纸花以海祭方式祭奠和缅怀解放一江山岛牺牲的革命先烈。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
