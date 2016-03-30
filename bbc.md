@@ -27,7 +27,7 @@
 </h2>
 <p>陈满申请国家赔偿案30日在海南省高级人民法院进行听证会。陈满要求海南高院赔966万元并道歉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_malaysia_scandal_political_funding_problems" target="bbc-mirror">特写：马来西亚丑闻反映出政治献金问题</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>缅甸50多年来首位平民总统吴廷觉宣誓就任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
