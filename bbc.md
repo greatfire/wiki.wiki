@@ -111,7 +111,7 @@
 </h2>
 <p>马总统首先赞许蔡英文高票当选，并成为台湾首个女性元首；蔡英文则提出三点事项来形容会面的意义。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_canada_private_plane_crash" target="bbc-mirror">加拿大一架私人飞机坠毁致七人遇难</a>
 </h2>
