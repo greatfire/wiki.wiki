@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160330_vid_japan_mia" target="bbc-mirror">视频：忍者和女潜水员能否振兴日本经济？</a>
+</h2>
+<p>忍者和女性潜水员能否振兴日本旅游业和经济？</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_ana_taiwan_ma_tsai" target="bbc-mirror">观察：马英九与蔡英文会面有礼貌没实质</a>
 </h2>
 <p>即将卸任的台湾总统马英九和即将接任总统的民进党主席蔡英文在台北宾馆会面，不过这场会面也许就只是会面而已。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>一间顶尖的澳洲大学在关于原住民历史的用词上引发争议，但否认改变澳洲殖民地历史。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">BBC缅甸政局观察：登盛和缅甸改革</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>一架私人飞机在加拿大魁北克省附近一个小岛坠毁，遇难者当中包括前交通部长让·拉皮埃尔。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_myanmar_new_president" target="bbc-mirror">缅甸首位平民总统吴廷觉宣誓就任</a>
-</h2>
-<p>缅甸50多年来首位平民总统吴廷觉宣誓就任。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
