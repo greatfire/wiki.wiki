@@ -27,7 +27,7 @@
 </h2>
 <p>一架私人飞机在加拿大魁北克省附近一个小岛坠毁，遇难者当中包括前交通部长让·拉皮埃尔。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_myanmar_new_president" target="bbc-mirror">缅甸首位平民总统吴廷觉宣誓就任</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>美国欧洲司令部说，这不是一项永久性决定，其目的是减小国防部人员及其家属所面临的威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_us_china_nkorea" target="bbc-mirror">美高官：应对朝威胁 美将被迫部署萨德导弹</a>
 </h2>
 <p>美国副国务卿布林肯表示，面对朝鲜的威胁，美国将不得不采取在韩国部署萨德反导弹系统来保护自己和盟友，即使中国对这些措施感到不悦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_un_falkland_ruling" target="bbc-mirror">阿根廷大陆架新裁决引起福克兰群岛担忧</a>
 </h2>
