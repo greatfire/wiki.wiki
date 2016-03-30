@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinaletter/" target="nyt-mirror">匿名信事件和中共党内的权力焦虑</a>
+</h2>
+<p>一封匿名信公开要求习近平辞职，中共反应强烈，令一些观察家感到意外。他们认为，中共领导人虽然对外表现出无比自信，但难以掩盖权力可能遭到挑战的担忧。                Johannes Eisele/Agence France-Presse — Getty Images                上海，一处似乎即将拆除的房屋外面，警察取下印有习近平画像的海报。本月，网上出现了一封呼吁习近平辞职的匿名信。                北京——当一封呼吁国家主席习近平下台的匿名信本月出现在网络上时，这似乎只是网上的流言。文中要求习近平为中国的利益，也为他自身安全考虑，辞去职务。这封信...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160329/t29vietnam/" target="nyt-mirror">越南如何阻击比艾滋病更致命的疾病</a>
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
@@ -140,13 +146,7 @@
 </h2>
 <p>纳塔莉·米勒毅然决然放弃硅谷一家创业公司的高薪，怀着奋斗者的理想，创立了一家志在改变职场性别文化的招聘网站。然而半年后，米勒意外地怀孕了。                Jason Henry for The New York Times                11月，纳塔莉·米勒在旧金山的一处共用工作空间。她当时已经怀有八个月的身孕，正在寻找投资者。                                    Jason Henry for The New York Times                    米勒与导师、商业软件公司FirstRain执行总裁潘妮·赫...</p>
 <p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">硅谷吞食旧金山，福兮？祸兮？</a>
-</h2>
-<p>旧金山一直是一座逐“新”的城市。上世纪60年代，它是嬉皮文化的代名词；90年代，它是网络爆炸的发源地；如今，它是Airbnb、Uber、Twitter 等新兴数字经济的大本营。不过，随着硅谷日益扎根于这座城市，当地民众的经济压力变得越来越大，他们担心，这里不过是富人天堂?                Joe Fletcher for The New York Times                                                    Jason Henry for The New York Times                    一些旧金山居民...</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

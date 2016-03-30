@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IMDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文呼吁为难民开辟合法入境通道</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在联合国难民署在日内瓦举行的叙利亚问题会议上，联合国秘书长潘基文（Ban Ki Moon）强调，叙利亚战争造成这个时代最大的难民危机。为了减轻叙利亚邻国的负担，必须有更多的国家大规模
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%BA%E6%8E%A5%E6%94%B6%E9%9A%BE%E6%B0%91%E4%BA%BA%E6%95%B0%E8%AE%BE%E4%B8%8A%E9%99%90/a-19125870">接收更多的难民</a>。</p>
+<p>
+<b>为难民开辟合法入境通道</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19151663/19035583" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035583_404,00.jpg" alt="Syrische Flüchtlinge an der türkisch-syrischen Grenze" title="叙利亚5年内战导致500万人逃亡"></a>
+<p>叙利亚5年内战导致500万人逃亡</p>
+</div>
+<p>迄今总共有480万叙利亚人逃亡到土耳其、黎巴嫩、约旦、埃及和伊拉克，潘基文要求较富裕的国家至少接纳其中的10%。他说，与那些多年来承受着难民负担的叙利亚邻国相比，接纳480万难民的10%"相对来说是个小数字"。</p>
+<p>
+潘基文还要求为难民增辟
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E6%8B%9F%E5%BD%BB%E5%BA%95%E5%A0%B5%E6%AD%BB%E9%9A%BE%E6%B0%91%E9%80%83%E4%BA%A1%E8%B7%AF%E7%BA%BF/a-19109940">合法入境通道</a>。他认为有组织的安排难民可以阻止难民通过危险和非法途径前往欧洲。</p>
+<p>
+<b>叙利亚和谈步履维艰</b></p>
+<p>
+联合国难民署希望通过此次会议，促使更多的国家、特别是较富裕国家主动做出接收更多难民的承诺。更多的国家应该做出决定，为难民提供诸如人道主义过境签证、高等院校奖学金、家庭团聚或者私人赞助等各种不同的入境和逗留可能性。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19151663/19150916" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19150916_404,00.jpg" alt="Schweiz UN Ban Ki-moon in Genf" title="联合国举行叙利亚问题会议"></a>
+<p>联合国举行叙利亚问题会议</p>
+</div> <p>
+自从5年前爆发叙利亚内战以来，大约25万人被杀害，500万人逃亡。联合国秘书长潘基文说，虽然战火有所减弱，但是还需要实现停火，通过政治途径解决冲突。在联合国的监督下，叙利亚冲突各方正在日内瓦进行和平谈判。不过谈判进程十分艰难。</p>
+<p>
+<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IMBZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尸位素餐式”腐败怎么治？</a>
 </h2>
 <p>
@@ -880,56 +920,6 @@ rechts
 塞浦路斯一名官员表示，“看起来参与劫机的不止一人”。但是劫匪释放了机上全部埃及乘客。目前被扣押在飞机上的仍有4名外国人和全部机组人员。有报道称，劫机者劫持客机可能是出于个人原因。劫机者的前妻住在塞浦路斯。</p>
 <p>
 中国驻埃及使馆向埃及民航部了解，被劫持的客机上没有中国公民。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IL5L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI称成功解锁苹果手机</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）相关诉讼涉及苹果公司拒绝法院的一项指令。根据该指令，苹果公司应在FBI试图解锁恐怖分子所使用的苹果手机上提供帮助。这名叫做法鲁克（Sayed Farook）的极端伊斯兰恐怖分子于去年12月初同妻子一起在加州圣贝纳迪诺郡（San Bernardino）枪杀14人，之后，在与警方交火中被击身亡。美国联邦调查局FBI的调查重点是，这对恐怖份子夫妻是否同极端民兵组织-伊斯兰国有关联。为此，需要了解作案人所使用的手机上的内容。FBI为此经由法律程序，希望苹果公司提供协助，以能解锁相关手机，但遭拒绝，理由是，保护个人隐私权高于相关调查。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147295/19142377" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19142377_404,00.jpg" alt="Screenshot FBI Website" title="FBI在网上发布嫌犯照"></a>
-<p>FBI在网上发布嫌犯照</p>
-</div> 
-<p>
-FBI日前（3月28日）宣布，已单独成功解锁。美国司法部律师此前简短通报说，FBI从第三方得到指点，可以在没有生产商协助的情况下解锁苹果手机。相关手段显然取得了成功。根据法新社得到的官方材料，FBI将不再继续与苹果公司争讼，放弃相关司法程序。</p>
-<p>
-<b>开先例？</b></p>
-<p>
-苹果公司称，拒绝向FBI提供协助的原因是，该公司担心，一旦许诺提供协助，会成为一个先例，为安全机构将来随意解锁苹果手机打开方便之门，并有可能被刑事犯罪分子滥用。公司总裁库克（Tim Cook）声明，他的公司有责任保护客户信息不受当局侵犯。苹果的这一立场得到了脸书、谷歌、雅虎等软件和因特网巨头以及公民维权人士的支持。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147295/19054086" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19054086_404,00.jpg" alt="Apple logo " title="苹果公司标志"></a>
-<p>苹果公司标志</p>
-</div> 
-<p>
-美国司法部则强调，解锁法鲁克的苹果手机有可能获得重要证据。圣贝纳迪诺郡遇难者的多名家属也支持当局的这一立场。</p>
-<p>
-<b>生命安全与个人隐私</b></p>
-<p>
-苹果公司的抵抗受到了政界人士的指责。当局指控苹果公司将一名已故恐怖分子的个人隐私权置于美国人民的生命安全之上。奥巴马总统提出一个折中解决办法，以避免在"更糟的情况"发生之前，匆忙通过有欠成熟的法律。但是，即使在这样的压力下，苹果公司亦不为所动。库克总裁态度始终强硬，并试图将相关讨论引入更广泛的政治领域。他的口号是：政府对公民的数据和个人隐私到底该有多大知情权，必须由美国全体人民决定。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147295/19071692" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19071692_404,00.jpg" alt="Apple Vorstandsvorsitzender Tim Cook im Interview mit ABC News" title="库克接受采访（2016.2.24）"></a>
-<p>库克接受采访（2016.2.24）</p>
-</div> 
-<p>
-最让苹果公司头疼的是，当局将1789年通过的"全令状法案"（All Writs Act）作为其相关要求的法律基础。根据该法，法官在原则上获有全权，采取必要措施。苹果公司警告说，法鲁克手机解锁事件 有可能构成一个先例，使对电子设备的全面监控成为可能。司法部则反驳说，相关争议所涉及的只同"这一个手机"有关。</p>
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
