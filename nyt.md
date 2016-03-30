@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160329/t29vietnam/" target="nyt-mirror">越南如何阻击比艾滋病更致命的疾病</a>
+</h2>
+<p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">访谈：北京女孩的奥运梦想在纽约成真</a>
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    26岁的吴玥今年将会披上美国队球衣，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinacars/" target="nyt-mirror">外资车企在华大举扩张，面临产能过剩风险</a>
 </h2>
 <p>虽然中国经济增长放缓，通用、大众等跨国车企仍积极在华扩张。但在保持对中国市场信心的同时，部分车企放缓了新增产能的脚步，并尝试出口更多由中国工厂生产的汽车。                Zhong Zhi/Getty Images                中国广州，在水中与金鱼一起展示的凯迪拉克。汽车制造商把希望寄托在中国市场上，但中国经济正在降温。                                    General Motors                    通用汽车公司上海凯迪拉克工厂的机器人在工作。                    上海——这座位于上...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160329/tc29dinosaurs/" target="nyt-mirror">恐龙并未灭绝，只是进化成了鸟类?（英文）</a>
-</h2>
-<p>生物学家托马斯·赫胥黎在始祖鸟化石被发现后，提出爬行动物与鸟类的进化关联，认为如今生活在我们中的鸟类是由恐龙进化而来。（中文网欢迎读者试译本文。）                Zhao Chuang/Peking Natural Science Organization, via American Museum of Natural History                1860年代时，托马斯·亨利·赫胥黎根据始祖鸟的化石标本认为，尽管其身上带有羽毛，但却具有不少爬行动物的特征。                                    M. Ellison/Americ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
