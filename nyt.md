@@ -32,13 +32,13 @@
 </h2>
 <p>克拉克对中国科技产业素具洞见，他介绍阿里巴巴的新书即将出版。访谈中，他探讨了阿里巴巴和中国政府之间的纠葛与合作，也评论了马云与扎克伯格的不同。                Mark Schiefelbein/Associated Press                阿里巴巴集团创始人兼董事局主席马云在本月于北京举行的中国发展高层论坛的大会讨论间歇。                                                                                                Fang Lei                 ...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinaresign/" target="nyt-mirror">《南方都市报》编辑辞职：“无法跟你们姓”</a>
 </h2>
 <p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">北京女孩的奥运梦想在纽约成真</a>
 </h2>
