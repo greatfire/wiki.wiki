@@ -134,7 +134,7 @@
 </h2>
 <p>瑞士人雅克·费纳牵头的国际建筑师团队希望忠实地复原沙溪古镇历史上的样子，他的后继者也在致力于当地社区的培育，希望沙溪能避免走上中国古镇商业化的老路。                Adam Dean for The New York Times                1月，位于中国云南省沙溪古镇中心的寺登广场。                                    Adam Dean for The New York Times                    位于寺登村广场上的戏台。                                        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160329/c29apple/" target="nyt-mirror">美国司法部称已破解iPhone，对苹果撤诉</a>
 </h2>

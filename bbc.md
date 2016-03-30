@@ -63,7 +63,7 @@
 </h2>
 <p>一间顶尖的澳洲大学在关于原住民历史的用词上引发争议，但否认改变澳洲殖民地历史。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">BBC缅甸政局观察：登盛和缅甸改革</a>
 </h2>
