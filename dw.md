@@ -304,7 +304,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ILRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">域名须在华注册！中国再度收紧网管</a>
 </h2>
@@ -356,7 +356,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ILR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南都资深编辑请辞  七字道出原因</a>
 </h2>
