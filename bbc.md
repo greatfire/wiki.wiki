@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160330_press_review_music_mao_xi" target="bbc-mirror">英媒：中国音乐家歌颂“习大大”让人想起毛泽东</a>
+</h2>
+<p>英国《卫报》引述美国纽约福坦莫大学的中国问题学者卡尔·明兹纳评论认为，习近平上台后，中国媒体甚至某些艺术领域，对这位总书记的谄媚越来越多，越来越重。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160330_eu_referendum_odonnell" target="bbc-mirror">欧盟公投：奥唐奈勋爵质疑两年脱欧的可行性</a>
+</h2>
+<p>英国前内政大臣奥唐奈勋爵（Lord O'Donnell）认为，英国不可能根据欧盟规定在两年内完成脱欧谈判。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_china_hainan_corruption" target="bbc-mirror">中国海南省两高官因贪腐受惩处</a>
 </h2>
 <p>海南省的原副省长冀文林及人大常委会原副主任张力夫周三分别因受贿被判有期徒刑12年，及被中共中央纪律检查委员会（中纪委）开除党籍；其中一人是周永康前秘书。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160329_coc_anti-corruption_subculture" target="bbc-mirror">大家谈中国：拒绝“腐败亚文化”从我做起</a>
 </h2>
 <p>拒绝“腐败亚文化”不仅是针对当权者和党员干部，更多地要依靠每个普通的人，要像拒绝生活陋习一样去拒绝“腐败亚文化”，要勇敢向它说“不”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_china_changping_family" target="bbc-mirror">旅德时事评论员家人被带走　回应官方说法</a>
-</h2>
-<p>旅德时事评论员长平怀疑其在四川的家人被警察带走与无界新闻刊出呼吁习近平辞职的公开信有关。但中国公安部门说，长平家人涉嫌引起山林火灾而被拘留。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_egypt_hijack_cyprus" target="bbc-mirror">埃及客机被劫事件结束 劫机者被逮捕</a>
-</h2>
-<p>埃及航空客机被劫持事件结束，所有乘客获释，劫机者自首。塞浦路斯警方逮捕劫机犯后表示，在疑犯身上和飞机上都未发现爆裂装置。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
