@@ -17,6 +17,129 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IMHd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中资大采购 究竟图个啥？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)瑞士《新苏黎世报》周三以"低调的安邦想干什么？"为题，注意到了安邦集团正在竞购喜达屋酒店集团(Starwood Hotels)。文章写道：</p>
+<p>
+"中国企业想要收购美国企业，这是一个引人关注的事件。这些天，中国的安邦保险集团正在竞购喜达屋酒店集团，这牵动了华尔街的神经。2015年底，万豪国际(Marriott)已经对喜达屋集团提出了报价，随后中国安邦提出了更高的收购价。然后，万豪再一次提高报价，但又被安邦的新报价压过。在中国，安邦集团在吸纳客户资金时表现地非常强势。比如，安邦的人寿保险回报率很高，从而能够吸引客户。但是，高回报率的产品，其所需的资金也总是要从某个渠道赚得的，只有这样才能保证高回报率产品得以持续。此前，安邦已经收购了纽约的华尔道夫酒店(Waldorf Astoria)，现在还想通过收购喜达屋来进一步拓展其在美国的投资组合。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19151901/17980738" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17980738_404,00.jpg" alt="New York Fassade Hotel Waldorf Astoria" title="安邦保险集团收购了纽约的华尔道夫酒店"></a>
+<p>安邦保险集团收购了纽约的华尔道夫酒店</p>
+</div> <p>
+"不少分析人士都由此回想起80年代，那时，日本企业大举收购了纽约的洛克菲勒中心、好莱坞的工作室等资产。而在现今的竞购喜达屋一案中，引人关注的不仅仅是中国收购方可疑的动机，还有喜达屋集团出售的原因。该集团属下拥有喜来登(Sheraton)、威斯汀(Westin)、艾美(Le Méridien)、瑞吉(St. Regis)、W饭店(W-Konzept)等多个连锁酒店品牌。分析人士认为，喜达屋集团正成为自己成功战略的牺牲品。其他更大的竞争对手也复制了喜达屋的战略，让喜达屋现在步履维艰。此外，Airbnb之类的新型住宿平台经营模式，也在蚕食喜达屋的客户群。因此，对于喜达屋集团而言，出售可能是最好的战略选择。至于安邦集团究竟是不是最佳买主，目前还不明朗。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19151901/18458071" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18458071_401,00.jpg" alt="Griechenland Piräus Hafen" title="希腊雅典的比雷埃夫斯港的多条岸线已经被中远集团收购"></a>
+<p>希腊雅典的比雷埃夫斯港的多条岸线已经被中远集团收购</p>
+</div> <p>
+<b>德国《时代周报》</b>退休主编Theo Sommer则在该报网站上撰写专栏评论。文章以"
+<a href="http://www.zeit.de/wirtschaft/2016-03/china-wirtschaft-deutschland-japan" rel="nofollow" target="external" class="icon external">大采购之旅</a>"为题，指出中国资本正在全球大肆收购。作者问道，如果这一收购潮不受阻碍地继续下去，会发生什么？</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E6%9C%89%E6%84%8F%E6%94%B6%E8%B4%AD%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E4%BA%A4%E6%98%93%E6%89%80/a-19121291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：中国企业有意收购波罗的海交易所</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社报道，有知情人透露，中国招商局集团加入伦敦的波罗的海交易所的竞购行列。之前曾有多家媒体报道，新加坡交易所也向这所海运交易所抛出了"橄榄枝"。 (16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B1%E6%9C%BA%E4%B9%8B%E4%B8%AD-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E5%A4%96%E6%8A%95%E8%B5%84%E9%A2%9D%E5%88%9B%E5%8E%86%E5%8F%B2%E7%BA%AA%E5%BD%95/a-19116540" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">危机之中 中国对外投资额创历史纪录</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在当前中国经济面临巨大下行压力的情况下，中国企业大举进军海外的脚步并没有减慢。最新统计结果显示，2015年中国对欧美的直接投资已经创下历史纪录，而且2016年这一趋势仍在延续。 (15.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E6%AC%A7%E6%B4%B2%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98%E4%B8%83%E6%88%90%E6%98%AF%E5%9B%BD%E4%BC%81/a-19050501" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资欧洲史上最高！七成是国企</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一份有关中国对欧投资的的最新调查报告显示，中国将越来越多的资金投向欧洲市场，并将此作为一个"政治杠杆"。去年中国向欧洲投资的200亿欧元中，70%的投资来自国企。 (15.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E8%80%85%E7%BB%A7%E7%BB%AD%E9%9D%92%E7%9D%90%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-19017469" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">研究：中国投资者继续青睐德国企业</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>安永的一项研究显示，中国投资方对于德国中型企业很感兴趣，投资热情不减。如今，中国已上升为德国企业的第五大外国投资方。 (07.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B6%88%E6%81%AF%E7%A7%B0%E4%B8%AD%E8%BF%9C%E9%9B%86%E5%9B%A2%E8%AE%A1%E5%88%92%E6%94%B6%E8%B4%AD%E5%B8%8C%E8%85%8A%E9%93%81%E8%B7%AF%E5%85%AC%E5%8F%B8/a-19029767" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">消息称中远集团计划收购希腊铁路公司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据路透社报道，消息人士称，中远集团计划出价收购希腊铁路公司。目前，中国国有的中远集团已经是希腊最大港口——比雷埃夫斯港唯一的竞标方，并在不久前将投标资金提高至近3.6亿欧元。 (05.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+文章首先回顾了中国经济改革开放的历史，注意到当年主要是吸纳西方资金的中国，如今在政府"走出去"战略的指引下，国企、私企纷纷前往海外投资。作者盘点了中国企业在境外的收购目标，指出中资正在收购德国以及欧洲的企业、投资非洲的基础设施项目，还在全球范围内收购土地。随后，作者写道：</p>
+<p>
+"欧洲太过专注于自我，而没有去思考中国的商业扩张战略。中国经济降温可能会降低中国的收购欲。大多数的收购都是由国家补贴的。要知道，中国政府的负债率为GDP的250%，高于希腊。现在，北京的外汇储备已经从4.5万亿美元下滑到了3.5万亿，这有可能降低中国的撒钱欲望。"</p>
+<p>
+"但是，如果中国的大举收购依然这般继续下去呢？我们就会看到，中国的投资又会成为一个问题。中国投资不太容易受到欢迎，有着多种原因：中国没有给外国以完全对等的中国市场准入权；而并购后技术流入中国、削弱(西方的)长期竞争力，这一危险也没能排除；经济合作可能会为商业间谍提供便利。况且，中国的经济扩张战略可以是中国全球战略的一部分，它首先追求的是帝国主义式的扩张，绝非只是无害的商业目的。"</p>
+<p>
+作者最后写道："中国的领导人一次次地强调，中国将和平崛起。但是，中国的全球野心却让人不禁对这种说辞产生怀疑。其中最明显的就是'一带一路'规划、大举提升军力、在南海上蛮横的岛礁扩建行为。中国的新丝绸之路将会非常坎坷。而中国在我们这里的投资行为是否能够被接纳，也将会受到上述中国战略行为的影响。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
+
+
+<div class="col3">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserL video" data-media-id="19148816">
+<div class="mediaItem" data-media-id="19148816">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160329_002_eew02_01f_sd"><input type="hidden" name="file_duration" value="167"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="中国国企豪购德国垃圾处理公司"><input type="hidden" name="media_id" value="19148816"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160329_002_eew02_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:47</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>中国国企豪购德国垃圾处理公司</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IMDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文呼吁为难民开辟合法入境通道</a>
 </h2>
 <p>
@@ -55,7 +178,7 @@ rechts
 <br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMBZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尸位素餐式”腐败怎么治？</a>
 </h2>
@@ -871,55 +994,6 @@ rechts
 在2月9日发生的霍尔茨基尔辛（Holzkirchen）至罗森海姆（Rosenheim）区段两辆地方客车相撞事故中，有11人丧生，85人受伤，其中多人重伤。此次事故被认为是联邦德国历史上最严重的铁路事故之一。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IL6V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及一客机遭劫持</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据塞浦路斯国家广播机构报道，遭劫持的这架客机上搭载了55名乘客和7名机组人员。飞机上一名男性乘客显然携带武器登了机。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Our flight MS181 is officially hijacked. we'll publish an official statement now. <a href="https://twitter.com/hashtag/Egyptair?src=hash">#Egyptair</a></p>— EGYPTAIR (@EGYPTAIR) <a href="https://twitter.com/EGYPTAIR/status/714703361245884417">2016年3月29日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-有报道称，劫机者同拉纳卡机场空管人员取得了联系并获得降落许可。路透社报道说，劫机者身上绑有爆炸物。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147367/19147466" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19147466_401,00.jpg" alt="Entführtes Flugzeug von der Fluggesellschaft EgyptAir landet auf Zypern " title="被劫持的客机降落在塞浦路斯拉纳卡机场"></a>
-<p>被劫持的客机降落在塞浦路斯拉纳卡机场</p>
-</div> <p>
-埃及媒体报道称，劫机者是一名埃及人，名叫易卜拉欣·萨马哈（Ibrahim Samaha）。</p>
-<p>
-埃及民航局证实了塞浦路斯媒体报道的这一消息。埃及民航局方面表示，遭劫持的客机属于埃及航空公司。当时这架飞机正从亚历山大港飞往开罗。埃及民航局公布的消息还称，这架编号为MS181的空客A-320客机被劫持时 ，飞机上搭载了81名乘客。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Hijackers asked all police forces to leave the area in order to release women and children passengers.....</p>— Androulla Vassiliou (@VassiliouEU) <a href="https://twitter.com/VassiliouEU/status/714701039711219714">2016年3月29日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-德新社报道称，大约50人获准离开被劫持的客机。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147367/19147468" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19147468_401,00.png" alt="Karte Zypern Ägypten Larnaka Kairo Alexandria Englisch"></a>
-
-</div> <p>
-塞浦路斯一名官员表示，“看起来参与劫机的不止一人”。但是劫匪释放了机上全部埃及乘客。目前被扣押在飞机上的仍有4名外国人和全部机组人员。有报道称，劫机者劫持客机可能是出于个人原因。劫机者的前妻住在塞浦路斯。</p>
-<p>
-中国驻埃及使馆向埃及民航部了解，被劫持的客机上没有中国公民。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
