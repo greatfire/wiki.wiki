@@ -21,7 +21,7 @@
 </h2>
 <p>各位BBC中文网的网友们：从2016年3月31日起，BBC中文将不再发送“电邮新闻”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_taiwan_kmt_hung" target="bbc-mirror">分析：国民党女主席洪秀柱面临重重挑战</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在墨西哥，腐败存在于从达官贵人到贩夫走卒的社会各层。行贿更容易办事。腐败文化无所不在，防不胜防。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_philippines_macos_jewery" target="bbc-mirror">菲律宾反腐：网展前第一夫人珠宝“打击腐败”</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>台湾鸿海集团宣布，此前陷入收购困境的日本电子巨头夏普公司的计划最终敲定细节。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_australia_indigenous_invasion" target="bbc-mirror">澳洲大学历史用词争议：英国“入侵”澳洲</a>
 </h2>
 <p>一间顶尖的澳洲大学在关于原住民历史的用词上引发争议，但否认改变澳洲殖民地历史。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">BBC缅甸政局观察：登盛和缅甸改革</a>
 </h2>
