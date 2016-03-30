@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinaresign/" target="nyt-mirror">《南方都市报》编辑辞职：“无法跟你们姓”</a>
+</h2>
+<p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">北京女孩的奥运梦想在纽约成真</a>
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                                      ...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160329/t29vietnam/" target="nyt-mirror">越南如何阻击比艾滋病更致命的疾病</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160329/c29trumpasia/" target="nyt-mirror">特朗普撤军言论让日韩鹰派看到增强武备理由</a>
 </h2>
 <p>特朗普在采访中说，如当选，他愿意考虑撤走驻日韩的美军。媒体评论认为，此语动摇了三国同盟，违背核不扩散原则。日韩鹰派则看到了增强武备的理由。                Lim Byung-Shick/Yonhap, via Associated Press                本月，美军在朝韩边境附近的抱川市参加了与韩国的联合军演。                                    Doug Mills/The New York Times                    唐纳德·J·特朗普号召美国在亚洲的盟友承担更多军费。                ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160329/c29belgium/" target="nyt-mirror">比利时反恐行动好像抓错了人</a>
-</h2>
-<p>因缺乏足够证据，公民记者谢佛于周一获释。此前因目击者误指他为袭击者，比利时警方指控他犯有恐怖主义罪行。比利时当局因恐袭前后的各种失误备受指责。                Daniel Berehulak for The New York Times                周日在布鲁塞尔巡逻的士兵。                布鲁塞尔——费萨尔·谢弗(Fayçal Cheffou)是一个吵吵闹闹的公民记者，热衷于在公共场所开展口头和肢体战斗，似乎和鬼鬼祟祟的伊斯兰国(Islamic State)秘密活动分子的形象天差地远。然而在上周二，当比利时当局指控他犯有恐怖主义罪行，比利时新...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
