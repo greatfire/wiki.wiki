@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IMIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎来90大寿的宜家家居创始人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）如果让他谈谈他的成功秘诀，宜家创始人坎普拉德（ Ingvar Kamprad）几乎只有一个答案：节俭。在他90岁生日来临之际，瑞典电视台TV4播放了一部有关这位
+<a href="http://dw.com/zh/%E5%AE%B6%E5%85%B7%E5%B8%82%E5%9C%BA%E7%9A%84%E5%AE%9C%E5%AE%B6%E7%8E%B0%E8%B1%A1/a-2313197">宜家家居</a>的创始人的纪录片。他说： "斯莫兰人有点天生的抠门。"<br><br>
+斯莫兰地区位于瑞典南部，是坎普拉德的家乡。确切的说，他的家座落在小镇阿姆霍特附近的一个院落。在瑞士生活了40年，妻子逝世之后，这位亿万富翁重新返回到这里居住。坎普拉德在缴税方面也很抠。</p>
+<p>
+<b>外人难以看透的公司结构</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/17625981" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17625981_404,00.jpg" alt=" IKEA-Möbelhaus in Älmhult - Schweden" title="宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店"></a>
+<p>宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店</p>
+</div>
+<p>由于坎普拉德想方设法少缴税，他和他的公司也受到尖锐指责。1982年，坎普拉德将公司改成了一个基金，地址设在荷兰。包括宜家家居在内的整个公司经营结构令人几乎难以弄清楚。不过公司的心脏仍在阿姆霍特小镇的家中跳动。</p>
+<p>
+这位企业家在接受电视台采访时说："我很高兴回到老家，与那些和我一起长大的老朋友相聚。"其中几位目睹坎普拉德年轻时靠卖火柴起家、1943年只有17岁时就创建了宜家的老朋友已经逝世。</p>
+<p>
+乍看上去，阿姆霍特是个没有什么与众不同的普通小镇。但是如果细看，就会看到在这里的黄、蓝色
+<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%AE%9C%E5%AE%B6ikea%E5%AE%B6%E5%85%B7%E5%8C%97%E4%BA%AC%E5%BC%80%E4%BA%9A%E6%B4%B2%E6%9C%80%E5%A4%A7%E5%88%86%E5%BA%97/a-1965086">宜家商店</a>，聚集了来自几十个国家的创新产品。坎普拉德的3个儿子全部接手公司的生意。虽然他已经退出了公司监事会，但是把公司完全交给儿子管理他还不放心。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/18315467" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18315467_404,00.jpg" alt="IKEA-Filiale in Moskau" title="莫斯科的宜家家居店"></a>
+<p>莫斯科的宜家家居店</p>
+</div> <p>
+<b>到旧货市场购物</b></p>
+<p>
+在坎普拉德迎来90岁生日之际，他在瑞典南部的家中接受了电视台的采访。他谈了他成功的历程，同时也再次谈到他最喜欢谈的话题：节俭。他说："如果我看看我所穿的衣服，几乎没有哪件不是从旧货市场买来的。"这是一位常在跳蚤市场购物的亿万富翁。</p>
+<p>
+据宜家的一位发言人说，"宜家家族"为坎普拉德的90岁生日举行"内部庆祝活动"。但是她没有透露，这位
+<a href="http://dw.com/zh/%E5%AE%9C%E5%AE%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%8B%B1%E6%A0%BC%E7%93%A6%E5%9D%8E%E6%99%AE%E6%8B%89%E5%BE%B7/a-620460">公司创始人</a>是否参加庆典。</p>
+<p>
+对于许多人来说，无法想象宜家没有了坎普拉德。但是坎普拉德自己却对此毫不担忧。他说："我很幸运有3个儿子。他们都对经营宜家抱有极大的兴趣。我们学会了合作，团结一致，在不放弃基本思想的原则下，推动公司的发展。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IMHd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中资大采购 究竟图个啥？</a>
 </h2>
 <p>
@@ -959,41 +1006,6 @@ rechts
 中国驻埃及使馆向埃及民航部了解，被劫持的客机上没有中国公民。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IL9b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人为错误导致巴伐利亚州列车相撞事故</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据周二（3月29日）刊登的一篇报纸采访，巴伐利亚州内政部长海尔曼（Joachim Hermann）确信，调度员的连续两个失误导致了这一"悲剧式环扣"。最新调查结果显示，这个调度员先是发出了一个错误信号，然后又摁了错误的紧急呼救摁钮。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19147559/19038166" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19038166_404,00.jpg" alt="Deutschland Zugunglück bei Bad Aibling - Rettungskräfte" title="施救现场（2016.2.10）"></a>
-<p>施救现场（2016.2.10）</p>
-</div> <p>
-巴伐利亚州政府相信，这两个错误是今年2月9日巴特艾布灵（Bad Aibling）两列火车迎面相撞事故的原因。</p>
-<p>
-调查结果表明，这个当值调查员先是给在单行线上两辆相对而驶的列车同时发出许可信号，而在发现了这一错误后，他又犯下一个致命错误：他试图向两名司机发出报警信号，却可能因紧张过度而摁错摁钮，-警报信号送达的是邻近地区的调度员，而非列车司机。接到信号后，邻近地区的调度员作出回应，这时，该调度员方才转而向司机报警，-为时已晚。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19147559/19035723" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035723_404,00.jpg" alt="Deutschland Zugunglück bei Bad Aibling Dobrindt und Herrmann" title="联邦交通部长多布林德和巴伐利亚州内政部长海尔曼察抵事故发生地（2016.2.9）"></a>
-<p>联邦交通部长多布林德和巴伐利亚州内政部长海尔曼察抵事故发生地（2016.2.9）</p>
-</div> <p>
-<b>悲剧性连环过失</b></p>
-<p>
-海尔曼部长指出，要是第一次报警电信信号抵达是司机，此次事故很可能不致发生，因此，此次事故实属"特别悲哀"。现在，将对这位调度员提出疏忽杀人罪起诉。海尔曼部长排除了技术故障导致此次事故的可能性。他强调，包括刹车系统在内，两辆列车在技术上均无懈可击，电讯系统和所有扳道装置也完全正常。</p>
-<p>
-在2月9日发生的霍尔茨基尔辛（Holzkirchen）至罗森海姆（Rosenheim）区段两辆地方客车相撞事故中，有11人丧生，85人受伤，其中多人重伤。此次事故被认为是联邦德国历史上最严重的铁路事故之一。</p>
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
