@@ -45,7 +45,7 @@
 </h2>
 <p>决定扩大阿根廷领海的联合国大陆架界限委员会（CLCS）仅仅是联合国顾问机构，其裁决并不具有法律约束力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_world_cup_asia_group" target="bbc-mirror">世预赛：中国男足胜卡塔尔晋身12强赛</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC记者潘贾前往香港，看看每天在城市中穿行上班有什么好的方式尽量少吸入污染物。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160329_taiwan_story_yijiangshan_" target="bbc-mirror">台湾讲古：两岸“各自表述”的一江山战役</a>
 </h2>
