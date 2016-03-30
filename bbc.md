@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_malaysia_scandal_political_funding_problems" target="bbc-mirror">特写：马来西亚丑闻反映出政治献金问题</a>
+</h2>
+<p>马来西亚的政界人士颜炳寿（Gan Ping Sieu）首次听到总理纳吉布让亿万美元转入自己银行的私人账户的时候，他觉得这个新闻令人难以置信。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_philippines_submarines_china_row" target="bbc-mirror">同中国南海争端持续 菲律宾考虑购买潜艇</a>
 </h2>
 <p>菲律宾总统阿基诺说，菲律宾可能投资建造该国历史上第一个潜艇舰队来帮助保卫其在有主权争议南海的领海。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bangladesh_philippines_chinese_charge" target="bbc-mirror">孟加拉央行被盗巨款流入菲律宾华人赌场</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>去年被官媒称赞“周游世界”的中国国家主席习近平在猴年继续展开外交攻势。在本周访问完捷克后，习近平将再赴华盛顿出席世界核安全峰会。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_foxconn_sharp_finalises" target="bbc-mirror">台湾鸿海收购日本夏普终于成交</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_angler_cod_record" target="bbc-mirror">英国男子钓得42公斤重鳕鱼 创下纪录</a>
 </h2>
 <p>尽管威廉姆斯创下了英国钓鱼者钓得最重鳕鱼的纪录，但是世界纪录的保持者是一位瑞典钓鱼者，鳕鱼重47公斤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_tata_steel" target="bbc-mirror">工会：钢铁巨头Tata将出售英国工厂</a>
-</h2>
-<p>工会消息来源说，钢铁巨头Tata预计将宣布出售处于亏损状态的英国工厂。这项决定将使数以千计的英国工人面临失业的危险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
