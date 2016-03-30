@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IMLy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方被批工作拖沓</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%94%99%E7%BB%BC%E5%A4%8D%E6%9D%82%E7%9A%84%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E5%85%B3%E7%B3%BB%E7%BD%91/a-19149283" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">错综复杂的恐怖分子关系网</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着调查的进行，布鲁塞尔以及巴黎袭击案的恐怖分子团伙内部的关系网正逐渐变得清晰。谁是指挥？谁制造炸弹？谁执行任务？ (29.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AE%89%E5%85%A8%E4%B8%93%E5%AE%B6%E6%AC%A7%E6%B4%B2%E4%BA%BA%E7%9A%84%E6%97%A0%E8%83%BD%E4%BB%A4%E4%BA%BA%E9%9C%87%E6%83%8A/a-19137680" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国安全专家：欧洲人的无能“令人震惊”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国安全问题专家认为，布鲁塞尔袭击事件暴露了欧洲安全政策的严重不足。布鲁塞尔袭击事件发生之后，美国媒体也公开对欧洲人在安全防卫方面的无能展开讨论。
+(24.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E6%80%8E%E4%B9%88%E5%B0%B1%E6%88%90%E4%BA%86%E8%B4%BC%E7%AA%9D/a-18853426" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比利时怎么就成了“贼窝”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴黎恐怖袭击过后，小国比利时突然成为了公众关注的焦点，多名嫌疑人在该国被捕。近年来的多起恐怖主义事件，作案的圣战主义者都来自比利时。专家认为，比利时部分地区经济不景气，正是滋生极端势力的土壤。 (16.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网)在打击恐怖主义的斗争中，比利时面临诸多方面的问题，这其中既有文化层面，也有经济层面，同时还包括政治方面的问题。目前媒体罗列了恐怖袭击发生后，司法调查过程出现的十几次严重失误，其中部分失误足以显示政府在反恐问题上有些手足无措力不从心。</p>
+<p>
+<b>艾尔多安的警告</b></p>
+<p>
+恐怖袭击发生当日，袭击者易卜拉欣·艾尔·巴克劳伊（Ibrahim El Bakraoui）的相片即被公开。机场监控录像上可以清晰地看到这名自杀式袭击者推着装满炸药的行李车在出港大厅行走的样子。而土耳其总理艾尔多安则指责比利时当局称，这名袭击者当天不应出现在机场，而是应当在监狱里。因为，这名29岁持有比利时护照的男子早在去年六月就曾被土耳其安全部门在土叙边境逮捕，并在确定他是圣战分子后送上飞往阿姆斯特丹的飞机。当时土耳其安全部门允许此人自由选择遣返国家。</p>
+<p>
+无论是逮捕巴克劳伊还是将其遣返欧洲，土耳其方面都曾向比利时驻土耳其大使馆的警方联络人进行了通报。比利时司法大臣让邦（Jan Jambon）称，这名驻安卡拉的警方联络官拖延了数天之后，才将上述信息通报比利时国内相关部门。正因为如此，巴克劳伊得以在阿姆斯特丹大摇大摆的走下飞机，并从那里返回布鲁塞尔。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19152170/19135594" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19135594_404,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtige Brüder El Bakraoui" title="布鲁塞尔机场监控录像"></a>
+<p>布鲁塞尔机场监控录像</p>
+</div> <p>
+如果说驻安卡拉的警方联络人在传递信息方面耽误了几天的时间，那么他在布鲁塞尔的上司则花费了几个月的时间才将巴克劳伊确定为恐怖主义嫌疑人。直到1月12日，巴克劳伊的名字才出现在"危险分子"名单上。3月16日，美国情报部门也致函荷兰当局，要求他们注意巴克劳伊兄弟可以带来的危害。</p>
+<p>
+如果信息畅通，阿姆斯特丹机场警方当年不仅可以确定巴克劳伊涉嫌恐怖主义的身份，而且还可以发现他是负案在逃的刑事犯。2010年，巴克劳伊因参与抢劫并在潜逃过程中用冲锋枪打伤一名警察，而被法庭判处十年监禁。2014年秋季，尽管监狱方面提出异议，巴克劳伊仍被假释。2015年春季，巴克劳伊多次违反假释规定后逃逸。但直到同年八月底，比利时司法机构才收回了对巴克劳伊的假释决定。</p>
+<p>
+"比利时式警方内斗"</p>
+<p>
+萨拉赫·阿布德萨拉姆（Salah Abdeslam）原籍摩洛哥，他被认为是11月13日巴黎恐怖袭击案中唯一生存的袭击者。有鉴于此，此后的几个月时间里，欧盟各国安全部门都在积极缉拿这名现年26岁的布鲁塞尔人。然而，如果调查人员去年12月就向距离布鲁塞尔仅30公里的梅赫伦警方提出问询，本来能够获取重大线索。当时，梅赫伦警方获得了阿布德萨拉姆藏身处的准确信息。三月18日，比利时特警在布鲁塞尔穆伦贝克区逮捕了阿布德萨拉姆，而事实上，警方早在2015年12月就掌握了他的住址信息。</p>
+<p>
+梅赫伦警长在试图解释这一严重失误时表示，这是在信息处理过程中出现的一次"内部错误"。目前，一个独立调查官已经开始就这种种"内部错误"展开调查。比利时议会反对党领袖洛勒特·昂科林（Laurette Onkelinx)则认为，信息不畅通的背后是比利时警方内部不同部门间的勾心斗角。她说，以上种种失误都是"警察内斗"引发的。 </p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19152170/19143428" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19143428_401,00.jpg" alt="Belgien Brüssel Terroranschläge - Attentäter Ibrahim El Bakraoui" title="巴克劳伊因涉嫌恐怖主义被土耳其驱逐"></a>
+<p>巴克劳伊因涉嫌恐怖主义被土耳其驱逐</p>
+</div> <p>
+<b>布鲁塞尔市中心的炸弹作坊</b></p>
+<p>
+在外国媒体中，布鲁塞尔城区俨然成了恐怖主义的温床。而布鲁塞尔遭遇恐怖袭击后，另一个城区也引起了媒体的关注-斯哈尔贝克(Schaerbeek)。巴黎恐怖袭击案发生后，主嫌阿布德萨拉姆就曾在这里的亨利贝格街藏身数周之久。</p>
+<p>
+在布鲁塞尔恐怖袭击的筹划过程中，斯哈尔贝格区同样也扮演了重要的角色。在马科斯·洛斯大街四号的一个民居内，袭击者曾经配制炸药。调查人员在这里发现了15公斤成品炸药和大量引信。此外，150升丙酮和30升双氧水有理由让人相信，袭击者还曾策划发起更多的袭击行动。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19152170/19128276" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19128276_401,00.jpg" alt="Belgien Moolenbeek Verdächtiger Pariser Attentäter wird bei Polzeieinsatz festgenommen" title="特警抓捕阿布德色拉姆"></a>
+<p>特警抓捕阿布德色拉姆</p>
+</div> <p>
+配制TATP炸药的过程，不但危险，同时还会散发出强烈的气味。这一民居何以长期没有引起安全部门的注意，直到今天仍是不解之谜。据称，曾有附近居民向警方举报这一民居内有可疑活动。民居业主表示，警方也确实对这一线索展开过调查，但显然他们并没有来民居内实地调查。</p>
+<p>
+在比利时打击恐怖主义的斗争中确实存在诸多体制性问题，其中有一条法律规定最具代表性：迄今为止，比利时警方不得在晚上21点至凌晨5点期间对民居展开搜查。比利时议会周二废除了这一规定。面对恐怖威胁，比利时当局显得有些手足无措，缺乏应对能力。据路透社报道，比利时警方已经将袭击者使用过的手提电脑寄往美国，希望联邦调查局能够获取电脑上的敏感信息。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IMIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎来90大寿的宜家家居创始人</a>
 </h2>
 <p>
@@ -976,36 +1068,6 @@ rechts
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ILBj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塞浦路斯总统称，劫机者与恐怖主义没有关联</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据塞浦路斯国家广播机构报道，遭劫持的这架客机上搭载了55名乘客和7名机组人员。埃及民航局公布的消息则称，这架编号为MS181的空客A-320客机被劫持时，飞机上搭载了81名乘客。</p>
-<p>
-有报道称，劫机者同拉纳卡机场空管人员取得了联系并获得降落许可。</p>
-<p>
-埃及媒体报道称，劫机者是一名埃及人，名叫易卜拉欣·萨马哈（Ibrahim Samaha）。有消息报道称，他是亚历山大大学兽医学院的教授。他向警方提出要求在塞浦路斯获得避难身份。塞浦路斯一名不具名的政府官员说，从调查的情况来看，劫机者“似乎被爱冲昏了头。”此前有消息称，劫机者劫持客机可能是出于个人原因。劫机者的前妻住在塞浦路斯。 </p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147691/19147566" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19147566_401,00.jpg" alt="Entführtes Flugzeug von der Fluggesellschaft EgyptAir landet auf Zypern "></a>
-
-</div> <p>
-埃及民航局证实了塞浦路斯媒体报道的这一消息。埃及民航局方面表示，遭劫持的客机属于埃及航空公司。当时这架飞机正从亚历山大港飞往开罗。</p>
-<p>
-美联社报道称，亚历山大港机场负责人哈桑（Hossni Hassan）说，被劫持的客机上总共乘坐了26名外国人，其中包括8名美国人、4名英国人、4名荷兰人、两名比利时人、两名希腊人、一名法国人、一名意大利人和一名叙利亚人。另外还有3名外国人没有确认身份。</p>
-<p>
-劫匪释放了机上全部埃及乘客。目前被扣押在飞机上的仍有4名外国人和全部机组人员。</p>
-<p>
-中国驻埃及使馆向埃及民航部了解，被劫持的客机上没有中国公民。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

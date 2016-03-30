@@ -129,7 +129,7 @@
 </h2>
 <p>一架私人飞机在加拿大魁北克省附近一个小岛坠毁，遇难者当中包括前交通部长让·拉皮埃尔。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_myanmar_new_president" target="bbc-mirror">缅甸首位平民总统吴廷觉宣誓就任</a>
 </h2>
