@@ -69,7 +69,7 @@
 </h2>
 <p>马来西亚的政界人士颜炳寿（Gan Ping Sieu）首次听到总理纳吉布让亿万美元转入自己银行的私人账户的时候，他觉得这个新闻令人难以置信。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_philippines_submarines_china_row" target="bbc-mirror">同中国南海争端持续 菲律宾考虑购买潜艇</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在马尼拉举行的听证调查认定，孟加拉国央行被盗的8100万美元流入了菲律宾赌场洗钱是两个中国人所为。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160330_fooc_mexico_bribe_culture" target="bbc-mirror">记者来鸿：墨西哥的“腐败文化”迷宫</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>英国《卫报》引述美国纽约福坦莫大学的中国问题学者卡尔·明兹纳评论认为，习近平上台后，中国媒体甚至某些艺术领域，对这位总书记的谄媚越来越多，越来越重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
