@@ -44,7 +44,13 @@
 </h2>
 <p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">对冲基金之王的覆灭（一）：徐翔其人</a>
+</h2>
+<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个充满了隐秘的传奇。在经历无数次市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn             ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/t30reyburn/" target="nyt-mirror">中国买家顽强地在世界各地追寻中国文物</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30db-anbang/" target="nyt-mirror">安邦的隐秘财富帝国：权贵云集，股权盘根错节</a>
 </h2>
 <p>安邦声称拥有近3千亿美元资产，但股权分散于37家公司，难以追踪资金来源。陈小鲁等红色权贵与该集团关系密切；董事长吴小晖行事低调，为邓小平孙女婿。                Ben Asen/International Insurance Society                去年6月，安邦保险集团董事长吴小晖在曼哈顿华尔道夫-阿斯特里亚酒店参加论坛。                                    Andy Wong/Associated Press                    安邦保险集团在北京的大楼。                     媒体...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160329/c29china/" target="nyt-mirror">旅德作家长平称家人因公开信事件被扣押</a>
-</h2>
-<p>长平称警方“绑架”了他的三名亲属，以此警告他不要再发表批评中共的文章。此前他曾撰文谴责贾葭遭羁押一事。中国安全官员扩大对公开信事件的调查，已有11人被羁押。                Lintao Zhang/Getty Images                中国国家主席习近平。有人在网站公布信件谴责习近平的铁腕统治，中国安全官员扩大了对信件源头的调查，到目前为止拘押了11人。                 北京——一名现居德国的中国自由派作家表示，中国的安全官员因为网上神秘信件一事扣押了他的三名家人，该信件谴责了中国国家主席习近平的铁腕统治。 作家长平周日在亲民主网站China ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
