@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bangladesh_philippines_chinese_charge" target="bbc-mirror">孟加拉央行被盗巨款流入菲律宾华人赌场</a>
+</h2>
+<p>在马尼拉举行的听证调查认定，孟加拉国央行被盗的8100万美元流入了菲律宾赌场洗钱是两个中国人所为。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160330_fooc_mexico_bribe_culture" target="bbc-mirror">记者来鸿：墨西哥的“腐败文化”迷宫</a>
 </h2>
 <p>在墨西哥，腐败存在于从达官贵人到贩夫走卒的社会各层。行贿更容易办事。腐败文化无所不在，防不胜防。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_tata_steel" target="bbc-mirror">工会：钢铁巨头Tata将出售英国工厂</a>
 </h2>
 <p>工会消息来源说，钢铁巨头Tata预计将宣布出售处于亏损状态的英国工厂。这项决定将使数以千计的英国工人面临失业的危险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160329_us_turkey_departure" target="bbc-mirror">美国从土耳其南部撤出军事外交人员家属</a>
-</h2>
-<p>美国欧洲司令部说，这不是一项永久性决定，其目的是减小国防部人员及其家属所面临的威胁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
