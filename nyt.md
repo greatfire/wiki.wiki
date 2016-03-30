@@ -32,7 +32,7 @@
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">对话：马云的商业帝国想和政府做朋友</a>
 </h2>
@@ -62,13 +62,13 @@
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    26岁的吴玥今年将会披上美国队球衣，...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinanet/" target="nyt-mirror">域名注册新规恐将致中国脱离全球互联网</a>
 </h2>
 <p>工信部公开新的网管规定草案，新规要求在中国境内的网站一律在本地注册域名。新规仍待官方解读，但一种可能性是全球网络的一大部分将无法从中国访问。                Sim Chi Yin for The New York Times                在北京的一家网吧。尚不清楚该草案是针对所有网站，还是仅适用于服务器在中国的网站。                香港——中国政府周一表示，将在境内网站的管理上采取更严格的措施，这是政府对更广泛的互联网设定界限的最新做法。由中国技术监管机构发布的一份法律草案表示，境内的网站必须向本地服务商和地方当局登记域名。目前尚不清楚此规则是...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160329/c29china/" target="nyt-mirror">旅德作家长平称家人因公开信事件被扣押</a>
 </h2>
