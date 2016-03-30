@@ -138,7 +138,7 @@
 </div> 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文呼吁为难民开辟合法入境通道</a>
 </h2>

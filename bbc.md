@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160330_china_chenman_hearing" target="bbc-mirror">“服刑最长蒙冤者”陈满申请国家赔偿966万元</a>
+</h2>
+<p>陈满申请国家赔偿案30日在海南省高级人民法院进行听证会。陈满要求海南高院赔966万元并道歉。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_malaysia_scandal_political_funding_problems" target="bbc-mirror">特写：马来西亚丑闻反映出政治献金问题</a>
 </h2>
 <p>马来西亚的政界人士颜炳寿（Gan Ping Sieu）首次听到总理纳吉布让亿万美元转入自己银行的私人账户的时候，他觉得这个新闻令人难以置信。</p>
@@ -130,12 +136,6 @@
 <p>亚洲开发银行（亚行）指，全球及中国经济前景不稳，所以下调亚洲发展中国家的经济增长预测。预计今明两年中国经济增速将放缓至6.5%和6.3%</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_angler_cod_record" target="bbc-mirror">英国男子钓得42公斤重鳕鱼 创下纪录</a>
-</h2>
-<p>尽管威廉姆斯创下了英国钓鱼者钓得最重鳕鱼的纪录，但是世界纪录的保持者是一位瑞典钓鱼者，鳕鱼重47公斤。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
