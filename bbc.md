@@ -21,7 +21,7 @@
 </h2>
 <p>五年前，缅甸还是一个国际弃儿，国家受到制裁，超过2000名政治犯被关押。如今，随着登盛将领导权移交给昂山素季和她的政党，缅甸变成了一个百废待兴的国家。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160330_press_review_music_mao_xi" target="bbc-mirror">英媒：中国音乐家歌颂“习大大”让人想起毛泽东</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>缅甸50多年来首位平民总统吴廷觉宣誓就任。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_asia_adb_economy_forecast" target="bbc-mirror">亚行展望报告：下调亚洲国家经济预期</a>
 </h2>
