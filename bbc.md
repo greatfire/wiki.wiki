@@ -21,7 +21,7 @@
 </h2>
 <p>各位BBC中文网的网友们：从2016年3月31日起，BBC中文将不再发送“电邮新闻”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_taiwan_kmt_hung" target="bbc-mirror">分析：国民党女主席洪秀柱面临重重挑战</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在墨西哥，腐败存在于从达官贵人到贩夫走卒的社会各层。行贿更容易办事。腐败文化无所不在，防不胜防。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_philippines_macos_jewery" target="bbc-mirror">菲律宾反腐：网展前第一夫人珠宝“打击腐败”</a>
 </h2>
