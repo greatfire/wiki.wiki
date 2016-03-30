@@ -21,13 +21,13 @@
 </h2>
 <p>美国官员担心，国际法庭可能在未来几个星期就南中国海主权纠纷做出裁决，这有可能促使中国像在东海一样在南海设立防空识别区。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海设防空识别区</a>
 </h2>
 <p>美国官员担心，国际法庭可能在未来几个星期就南中国海主权纠纷做出裁决，这有可能促使中国像在东海一样在南海设立防空识别区。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160330_egypt_plane_hijacker" target="bbc-mirror">埃航劫机案：埃及要求引渡嫌疑人</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>忍者和女性潜水员能否振兴日本旅游业和经济？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_ana_taiwan_ma_tsai" target="bbc-mirror">观察：马英九与蔡英文会面有礼貌没实质</a>
 </h2>
