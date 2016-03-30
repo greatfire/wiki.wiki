@@ -75,7 +75,7 @@
 </h2>
 <p>周一（28日）台湾台北市内湖发生了女童被随机杀害之后，政治人物纷纷表态，誓言不再让这种事发生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160329_uk_libraries" target="bbc-mirror">今日英国——图书馆管理员流失严重</a>
 </h2>
