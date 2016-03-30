@@ -32,7 +32,7 @@
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">对话：马云的商业帝国想和政府做朋友</a>
 </h2>
