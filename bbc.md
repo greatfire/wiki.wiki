@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_romania_communist_trial" target="bbc-mirror">罗马尼亚前共党官员反人类罪获刑20年</a>
+</h2>
+<p>罗马尼亚共产党统治时期的一名监狱指挥官以反人类罪被判处20年监禁，他被控对103名政治犯死亡负责。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_hinkley_point_plant_against" target="bbc-mirror">英国欣克利角核电项目遭遇新的反对声音</a>
+</h2>
+<p>代表法国CFE-CGC工会组织的董事会成员塔克西勒（Christian Taxil）说，实施这项耗资180亿英镑计划的条件并不成熟。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bbcchinese_email_news" target="bbc-mirror">广而告之：BBC中文网“电邮新闻”停止发送</a>
 </h2>
 <p>各位BBC中文网的网友们：从2016年3月31日起，BBC中文将不再发送“电邮新闻”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_egypt_hijacker_selfie_british" target="bbc-mirror">与埃及劫机者自拍　英国乘客解释动机</a>
 </h2>
 <p>英国一名乘客表示，与埃及劫机者合影的目的在于看清楚他腰上绑的炸药是真是假。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">缅甸政局观察：登盛和缅甸改革</a>
-</h2>
-<p>五年前，缅甸还是一个国际弃儿，国家受到制裁，超过2000名政治犯被关押。如今，随着登盛将领导权移交给昂山素季和她的政党，缅甸变成了一个百废待兴的国家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160330_press_review_music_mao_xi" target="bbc-mirror">英媒：中国音乐家歌颂“习大大”让人想起毛泽东</a>
-</h2>
-<p>英国《卫报》引述美国纽约福坦莫大学的中国问题学者卡尔·明兹纳评论认为，习近平上台后，中国媒体甚至某些艺术领域，对这位总书记的谄媚越来越多，越来越重。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
