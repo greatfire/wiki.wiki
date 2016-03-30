@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_taiwan_kmt_hung" target="bbc-mirror">分析：国民党女主席洪秀柱面临重重挑战</a>
+</h2>
+<p>洪秀柱正式成为国民党首位女主席，她提出很多改革期盼让党重生。但另一方面，她面对的重担更多。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海防空识别区</a>
 </h2>
 <p>美国官员担心，国际法庭可能在未来几个星期就南中国海主权纠纷做出裁决，这有可能促使中国像在东海一样在南海设立防空识别区。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>陈满申请国家赔偿案30日在海南省高级人民法院进行听证会。陈满要求海南高院赔966万元并道歉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_malaysia_scandal_political_funding_problems" target="bbc-mirror">特写：马来西亚丑闻反映出政治献金问题</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>英国前内政大臣奥唐奈勋爵（Lord O'Donnell）认为，英国不可能根据欧盟规定在两年内完成脱欧谈判。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_china_hainan_corruption" target="bbc-mirror">中国海南省两高官因贪腐受惩处</a>
-</h2>
-<p>海南省的原副省长冀文林及人大常委会原副主任张力夫周三分别因受贿被判有期徒刑12年，及被中共中央纪律检查委员会（中纪委）开除党籍；其中一人是周永康前秘书。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
