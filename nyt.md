@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160331/c31chinaseas/" target="nyt-mirror">危险的寒暄：当中美战舰在南海遭遇</a>
+</h2>
+<p>美国海军巡洋舰切斯劳维尔号驶入南海争议水域后，发现自己被中国军舰尾随。警报声大作，船员就位。中英文的反复呼叫终于换来对方的一声应答......                Bryan Denton for The New York Times                美国海军巡洋舰切斯劳维尔号在南海上航行时，船员们在飞行甲板上清洗一架MH-60。                                    Bryan Denton for The New York Times                    在切斯劳维尔号遇到一艘中国军舰时，25岁的英塞恩·安东尼·吉安...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160330/tc30well-sitting/" target="nyt-mirror">久坐易早逝，赶紧站起来（英文）</a>
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160330/c30china-xi/" target="nyt-mirror">“习奥会”聚焦南海，中美走向克制？</a>
 </h2>
 <p>习近平即将访美会见奥巴马，陷入15年来最低点的中美关系可能有所缓和。在争议最大的南海议题上，分析称保持克制会给双方都带来好处。朝核问题也将考验美日韩三边会谈。                Doug Mills/The New York Times                9月，习近平与奥巴马在白宫。中国在南海的军事扩张可能是中美争议最大的问题。                北京——周四，当数十名世界领导人齐聚华盛顿，参加一场峰会时，奥巴马总统私下只会与其中一位会面：中国国家主席习近平。一对一的会面标志着两国关系的重要性。当前，中国日渐崛起，似乎决心在亚洲发挥主导作用，而美国也誓言要保...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30db-anbang/" target="nyt-mirror">安邦的隐秘财富帝国：权贵云集，股权盘根错节</a>
-</h2>
-<p>安邦声称拥有近3千亿美元资产，但股权分散于37家公司，难以追踪资金来源。陈小鲁等红色权贵与该集团关系密切；董事长吴小晖行事低调，为邓小平孙女婿。                Ben Asen/International Insurance Society                去年6月，安邦保险集团董事长吴小晖在曼哈顿华尔道夫-阿斯特里亚酒店参加论坛。                                    Andy Wong/Associated Press                    安邦保险集团在北京的大楼。                     媒体...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -87,7 +87,7 @@
 </h2>
 <p>菲律宾总统阿基诺说，菲律宾可能投资建造该国历史上第一个潜艇舰队来帮助保卫其在有主权争议南海的领海。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bangladesh_philippines_chinese_charge" target="bbc-mirror">孟加拉央行被盗巨款流入菲律宾华人赌场</a>
 </h2>
