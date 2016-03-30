@@ -33,7 +33,7 @@
 </h2>
 <p>去年被官媒称赞“周游世界”的中国国家主席习近平在猴年继续展开外交攻势。在本周访问完捷克后，习近平将再赴华盛顿出席世界核安全峰会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_foxconn_sharp_finalises" target="bbc-mirror">台湾鸿海收购日本夏普终于成交</a>
 </h2>
