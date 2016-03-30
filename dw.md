@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IMA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访问捷克 礼遇抗议双收</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）捷克总统泽曼在布拉格总统府为到访的中国国家主席习近平举行了隆重的欢迎仪式。总统府前飘扬着中国国旗，铺着红地毯，军队仪仗队演奏两国国歌。泽曼总统在欢迎仪式上发表讲话说：“遗憾的是，我不能像不久前英国女王那样，与您一起乘坐金色马车，对此表示歉意。但是布拉格有金色城市的美誉，其意义胜于金色马车。”</p>
+<p>
+对于最近两年来捷克与中国的
+<a href="http://dw.com/zh/%E4%B8%AD%E6%8D%B7%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB%E5%8F%8D%E5%AF%B9%E6%B4%BE%E4%BE%A7%E7%9B%AE%E6%80%BB%E7%BB%9F%E6%AC%A2%E8%BF%8E/a-19147043">不断接近</a>，现年71岁的捷克总统泽曼起了很大的推动作用。他主张为了本国的利益以及减少欧盟和美国的影响，捷克必须采取新的务实主义外交政策。泽曼总统也因此自豪地宣布，今年中国准备在捷克进行35亿欧元的投资。他表示：“我希望，捷克能够成为中国进入欧盟的大门，成为在公海上经历了各种风浪的中国船只能够受到友好接待的一个安静的港湾。”</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19151433/19148475" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19148475_404,00.jpg" alt="Tschechien Xi Jinping & Milos Zeman in Prag" title="双方签署合作协议"></a>
+<p>双方签署合作协议</p>
+</div> <p>
+前捷克高级外交官岑托夫斯基（Michael Zantovsky）说，人口只有一千万的小国捷克能够成为庞大的中国的伙伴，原因很简单。他表示：“我认为中国人的目标很现实，如果一个国家向它示好而不提任何要求，他们会作出反应。他们需要的是一个通往欧盟的桥梁。现在中国人显然认为，捷克具备最佳条件。”</p>
+<p>
+岑托夫斯基不仅曾是一名外交官，而且也是捷克变革后首位总统哈维尔的亲密战友。他说，“哈维尔在所有国家，也包括那些在某些政策领域与我们意见不同的国家面前都坚持实行坦率的外交政策。与此同时，他也认为，在进行这样的访问时
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E6%8D%B7%E5%85%8B-%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%A2%AB%E9%BB%91/a-19144776">谈及人权</a>和受迫害者的命运问题是合法的。”</p>
+<p>
+哈维尔希望在结束了共产党几十年的压制之后，在捷克实行以道德为基准的政策。批评人士认为，随着中国领导人的国事访问，哈维尔的这一思想面临被撇弃的威胁。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19151433/19145896" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19145896_404,00.jpg" alt="Tschechien Flaggen mit Farbe besprüht vor Besuch Xi Jinping" title="习近平访问捷克受到欢迎也遭部分人抗议"></a>
+<p>习近平访问捷克受到欢迎也遭部分人抗议</p>
+</div>
+<p>批评人士认为，无论中方短期承诺的投资有多高，都将在中期内损害捷克的新务实主义政策。布拉格电视台一位主持人在采访捷克文化部长赫尔曼（Daniel Herrmann）时问到政府是否会出于对经济利益的考虑而忽略人权问题时，赫尔曼坦率的表示：“我担心情况会是这样，对此我表示</p>
+<p>
+许多捷克人也对国家外交政策的新路线表示反对。中国国家主席习近平的此次访问伴随着示威者的抗议，一些布拉格市民在窗户上挂起西藏旗帜。这一情形可以追溯到哈维尔总统执政的时期：哈维尔担任总统期间，曾多次接见达赖喇嘛。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IM1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海南前副省长冀文林被判刑12年</a>
 </h2>
 <p>
@@ -871,21 +911,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IL1L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：白宫与美国国会大厦暂被封锁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国参议院的消息人士表示，国会大厦的工作人员被告知"到安全地方暂避"。国会大厦警方发言人没有立即发表评论，但表示将很快发表声明。</p>
-<p>
-根据法新社报道，有目击者表示，基于安全原因，白宫和国会大厦周一已被封锁。有多家媒体报道，国会大厦的游客中心传出枪声。有警员受了轻伤。</p>
-<p>
-美国国会因为复活节周一休会，但是对旅游行业来说，这周的业务异常繁忙。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
