@@ -56,7 +56,13 @@
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinachildren/" target="nyt-mirror">中国将启动首次留守儿童普查</a>
+</h2>
+<p>少年犯罪率高，学习成绩偏低，情绪焦虑与忧郁症均为中国留守儿童所面临的困境，关爱保护留守儿童的工作也因相关资料的匮乏而效果甚微，中国政府希望改变这种状况。                Kevin Frayer/Getty Images                在北京的一所非官方学校里，农民工的孩子们正排队就餐。                北京——据《中国青年报》报道，中国政府计划首次全面排查因父母进城找工作而被留在乡村的儿童。在此之前，出现了一连串的报道，介绍“留守儿童”的困境。这些孩子通常由年迈的亲戚照看，有时会被抛弃。研究人员表示他们中很多人情绪焦虑、心情忧郁，并称他们表现出了较...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160330/c30zakaria/" target="nyt-mirror">在巴基斯坦，被恐怖主义摧毁的童年</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160309/t09fallout/" target="nyt-mirror">硅谷吞食旧金山，福兮？祸兮？</a>
 </h2>
 <p>旧金山一直是一座逐“新”的城市。上世纪60年代，它是嬉皮文化的代名词；90年代，它是网络爆炸的发源地；如今，它是Airbnb、Uber、Twitter 等新兴数字经济的大本营。不过，随着硅谷日益扎根于这座城市，当地民众的经济压力变得越来越大，他们担心，这里不过是富人天堂?                Joe Fletcher for The New York Times                                                    Jason Henry for The New York Times                    一些旧金山居民...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160329/cc29egypt/" target="nyt-mirror">埃及航空客机劫持者被捕</a>
-</h2>
-<p>塞浦路斯官方称劫持埃航客机的嫌疑人已经被捕，机上人质获救。据报道，该嫌疑人曾要求释放一名关押在埃及的女囚，其前妻来到机场与其见面，帮助说服他投降。                Yiannis Kourtoglou/Reuters                周二，埃及航空公司一架客机遭劫持，迫降塞浦路斯。                塞浦路斯政府宣布，劫持埃及航空公司客机的男子已经被逮捕，机上人质脱离了险境。塞浦路斯和埃及官方称，该男子名叫赛义夫·埃尔丁·穆斯塔法，是埃及公民。塞浦路斯国家广播公司报道，此人劫机后发出一封阿拉伯语的信函，要求释放一名关押的埃及的女囚，还要求与现居塞浦路斯的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
