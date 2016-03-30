@@ -105,7 +105,7 @@
 </h2>
 <p>台湾鸿海集团宣布，此前陷入收购困境的日本电子巨头夏普公司的计划最终敲定细节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_australia_indigenous_invasion" target="bbc-mirror">澳洲大学历史用词争议：英国“入侵”澳洲</a>
 </h2>
