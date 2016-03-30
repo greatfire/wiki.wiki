@@ -21,7 +21,7 @@
 </h2>
 <p>罗马尼亚共产党统治时期的一名监狱指挥官以反人类罪被判处20年监禁，他被控对103名政治犯死亡负责。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_hinkley_point_plant_against" target="bbc-mirror">英国欣克利角核电项目遭遇新的反对声音</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在墨西哥，腐败存在于从达官贵人到贩夫走卒的社会各层。行贿更容易办事。腐败文化无所不在，防不胜防。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_philippines_macos_jewery" target="bbc-mirror">菲律宾反腐：网展前第一夫人珠宝“打击腐败”</a>
 </h2>
