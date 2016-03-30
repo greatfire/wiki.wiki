@@ -179,6 +179,53 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IMIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宜家创始人90岁大寿 "抠"出一片新天地</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）如果让他谈谈他的成功秘诀，宜家创始人坎普拉德（ Ingvar Kamprad）几乎只有一个答案：节俭。在他90岁生日来临之际，瑞典电视台TV4播放了一部有关这位
+<a href="http://dw.com/zh/%E5%AE%B6%E5%85%B7%E5%B8%82%E5%9C%BA%E7%9A%84%E5%AE%9C%E5%AE%B6%E7%8E%B0%E8%B1%A1/a-2313197">宜家家居</a>的创始人的纪录片。他说： "斯莫兰人有点天生的抠门。"<br><br>
+斯莫兰地区位于瑞典南部，是坎普拉德的家乡。确切的说，他的家座落在小镇阿姆霍特附近的一个院落。在瑞士生活了40年，妻子逝世之后，这位亿万富翁重新返回到这里居住。坎普拉德在缴税方面也很抠。</p>
+<p>
+<b>外人难以看透的公司结构</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/17625981" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17625981_404,00.jpg" alt=" IKEA-Möbelhaus in Älmhult - Schweden" title="宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店"></a>
+<p>宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店</p>
+</div>
+<p>由于坎普拉德想方设法少缴税，他和他的公司也受到尖锐指责。1982年，坎普拉德将公司改成了一个基金，地址设在荷兰。包括宜家家居在内的整个公司经营结构令人几乎难以弄清楚。不过公司的心脏仍在阿姆霍特小镇的家中跳动。</p>
+<p>
+这位企业家在接受电视台采访时说："我很高兴回到老家，与那些和我一起长大的老朋友相聚。"其中几位目睹坎普拉德年轻时靠卖火柴起家、1943年只有17岁时就创建了宜家的老朋友已经逝世。</p>
+<p>
+乍看上去，阿姆霍特是个没有什么与众不同的普通小镇。但是如果细看，就会看到在这里的黄、蓝色
+<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%AE%9C%E5%AE%B6ikea%E5%AE%B6%E5%85%B7%E5%8C%97%E4%BA%AC%E5%BC%80%E4%BA%9A%E6%B4%B2%E6%9C%80%E5%A4%A7%E5%88%86%E5%BA%97/a-1965086">宜家商店</a>，聚集了来自几十个国家的创新产品。坎普拉德的3个儿子全部接手公司的生意。虽然他已经退出了公司监事会，但是把公司完全交给儿子管理他还不放心。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/18315467" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18315467_404,00.jpg" alt="IKEA-Filiale in Moskau" title="莫斯科的宜家家居店"></a>
+<p>莫斯科的宜家家居店</p>
+</div> <p>
+<b>到旧货市场购物</b></p>
+<p>
+在坎普拉德迎来90岁生日之际，他在瑞典南部的家中接受了电视台的采访。他谈了他成功的历程，同时也再次谈到他最喜欢谈的话题：节俭。他说："如果我看看我所穿的衣服，几乎没有哪件不是从旧货市场买来的。"这是一位常在跳蚤市场购物的亿万富翁。</p>
+<p>
+据宜家的一位发言人说，"宜家家族"为坎普拉德的90岁生日举行"内部庆祝活动"。但是她没有透露，这位
+<a href="http://dw.com/zh/%E5%AE%9C%E5%AE%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%8B%B1%E6%A0%BC%E7%93%A6%E5%9D%8E%E6%99%AE%E6%8B%89%E5%BE%B7/a-620460">公司创始人</a>是否参加庆典。</p>
+<p>
+对于许多人来说，无法想象宜家没有了坎普拉德。但是坎普拉德自己却对此毫不担忧。他说："我很幸运有3个儿子。他们都对经营宜家抱有极大的兴趣。我们学会了合作，团结一致，在不放弃基本思想的原则下，推动公司的发展。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IMIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎来90大寿的宜家家居创始人</a>
 </h2>
 <p>
@@ -492,7 +539,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IM1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海南前副省长冀文林被判刑12年</a>
 </h2>
@@ -1036,56 +1083,6 @@ rechts
 中国驻埃及使馆向埃及民航部了解，被劫持的客机上没有中国公民。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ILDx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿继续封闭边境</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）马其顿议会延长了2015年8月实施的紧急状态，继续派兵严守边境。据希腊媒体报道，马其顿议会的决定主要指的是该国与希腊和塞尔维亚接壤的边境地区。从今年2月份开始，马其顿南部与希腊之间的边境地带已经被严密封锁，禁止难民和移民通过所谓的巴尔干路线向北欧进发。</p>
-<p>
-目前大约有12000人聚集在希腊边境地区
-<a href="http://dw.com/zh/%E8%BE%B9%E5%A2%83%E7%BA%BF%E4%B8%8A%E7%9A%84%E6%8C%A3%E6%89%8E%E4%BC%8A%E5%A4%9A%E7%BE%8E%E5%B0%BC%E7%BA%AA%E5%AE%9E/a-19147604">伊多美尼</a>等待边界开放。因有传言边境将会开放，希腊政府试图将这些人安置在内陆临时难民营的努力迄今未能成功，难民坚持在原地等待。不过在3月25日和26日，还是有大约600难民登上了前来接送的大巴车前往难民营。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147829/19147105" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19147105_404,00.jpg" alt="Mazedonien Grenze zu Griechenland ist geschlossen" title="马其顿封锁与希腊的边境"></a>
-<p>马其顿封锁与希腊的边境</p>
-</div> <p>
-<b>高音喇叭辟谣</b></p>
-<p>
-希腊当局决定，今后使用高音喇叭告诫伊多美尼边境
-<a href="http://dw.com/zh/%E6%B3%A5%E6%B3%9E%E4%B8%AD%E7%9A%84%E5%9D%9A%E6%8C%81-%E9%A3%8E%E9%9B%A8%E4%B8%AD%E7%9A%84%E5%B8%8C%E6%9C%9B/a-19101854">帐篷营地</a>的难民，不要轻信将开放通往马其顿边境的谣传。希腊政府移民政策协调员克里特斯（Giorgos Kyritsis）说："我们将争取避开中间人，使用难民和移民的本国语言对他们直接讲话。"</p>
-<p>
-3月28日，数百难民因轻信可以过关的谣传赶到与马其顿接壤的边境地区。难民们说，他们听说国际记者和红十字会的工作人员将能够帮助他们越过边境。</p>
-<p>
-2周前，大约数百名难民离开难民营地越过一条界河前往马其顿，但是遭到军队阻截被迫重返伊多美尼。</p>
-<p>
-<b>联邦外长为欧土难民协定辩护</b></p>
-<p>
-德国联邦外长施泰因迈尔（Frank-Walter Steinmeier）为欧盟与土耳其签署的难民协定进行了辩护。他说，没有该协议和希腊的支持，"今天就可能会有十万人聚集在希腊-马其顿边境地带，试图在泥泞和肮脏的环境中求得生存。"</p>
-<p>
-<b>难民滞留希腊</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19147829/19146609" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19146609_404,00.jpg" alt="Griechenland Idomeni Flüchtlingscamp" title="希腊边境的临时难民营"></a>
-<p>希腊边境的临时难民营</p>
-</div>
-<p>施泰因迈尔外长说，"加强欧洲
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%95%A6%E4%BF%83%E5%B8%8C%E8%85%8A%E5%8A%A0%E5%BC%BA%E8%BE%B9%E5%A2%83%E7%AE%A1%E6%8E%A7/a-19004927">外部边界的管理</a>，与土耳其签署难民协议和获得希腊的支持"是"正确的道路"。根据与土耳其签署的难民协议，土耳其负责接纳所有从土耳其非法抵达希腊后被遣返的难民。欧盟则承诺，土耳其每接收一位被遣返的叙利亚人，欧盟就通过合法途径从土耳其接纳一名叙利亚难民，直至达到72000人的上限。</p>
-<p>
-施泰因迈尔还对奥地利等国封锁巴尔干线路的做法提出批评。他说："来到中欧的难民减少，是因为他们都滞留在希腊。那里出现了人道主义危机。"这位联邦外长强调："甩掉自己的包袱，将麻烦留给其他欧洲伙伴，我们不能这样相互打交道。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
