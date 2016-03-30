@@ -32,19 +32,19 @@
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">访谈：北京女孩的奥运梦想在纽约成真</a>
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    26岁的吴玥今年将会披上美国队球衣，...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinanet/" target="nyt-mirror">域名注册新规恐将致中国脱离全球互联网</a>
 </h2>
 <p>工信部公开新的网管规定草案，新规要求在中国境内的网站一律在本地注册域名。新规仍待官方解读，但一种可能性是全球网络的一大部分将无法从中国访问。                Sim Chi Yin for The New York Times                在北京的一家网吧。尚不清楚该草案是针对所有网站，还是仅适用于服务器在中国的网站。                香港——中国政府周一表示，将在境内网站的管理上采取更严格的措施，这是政府对更广泛的互联网设定界限的最新做法。由中国技术监管机构发布的一份法律草案表示，境内的网站必须向本地服务商和地方当局登记域名。目前尚不清楚此规则是...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160329/c29china/" target="nyt-mirror">旅德作家长平称家人因公开信事件被扣押</a>
 </h2>
