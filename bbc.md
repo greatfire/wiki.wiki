@@ -75,7 +75,7 @@
 </h2>
 <p>英国前内政大臣奥唐奈勋爵（Lord O'Donnell）认为，英国不可能根据欧盟规定在两年内完成脱欧谈判。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_china_hainan_corruption" target="bbc-mirror">中国海南省两高官因贪腐受惩处</a>
 </h2>
