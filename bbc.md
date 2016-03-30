@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160330_egypt_plane_hijacker" target="bbc-mirror">埃航劫机案：埃及要求引渡嫌疑人</a>
+</h2>
+<p>埃及检察官说，埃及要求引渡被指周二劫持一架客机的男子。埃及检察官说，应该依照1996年的双边引渡条约把穆斯塔法交给埃及。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160330_vid_japan_mia" target="bbc-mirror">视频：忍者和女潜水员能否振兴日本经济？</a>
 </h2>
 <p>忍者和女性潜水员能否振兴日本旅游业和经济？</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>菲律宾政府在网上虚拟展出前第一夫人伊梅尔达·马科斯曾经拥有的珠宝，称借此辅助该国打击贪污腐败的运动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160330_focusonchina_xijinping_obama" target="bbc-mirror">透视中国：今年首次“习奥会”会有多少成果？</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>英国《卫报》引述美国纽约福坦莫大学的中国问题学者卡尔·明兹纳评论认为，习近平上台后，中国媒体甚至某些艺术领域，对这位总书记的谄媚越来越多，越来越重。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160330_eu_referendum_odonnell" target="bbc-mirror">欧盟公投：奥唐奈勋爵质疑两年脱欧的可行性</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>马总统首先赞许蔡英文高票当选，并成为台湾首个女性元首；蔡英文则提出三点事项来形容会面的意义。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_canada_private_plane_crash" target="bbc-mirror">加拿大一架私人飞机坠毁致七人遇难</a>
-</h2>
-<p>一架私人飞机在加拿大魁北克省附近一个小岛坠毁，遇难者当中包括前交通部长让·拉皮埃尔。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>

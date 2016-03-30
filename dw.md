@@ -107,7 +107,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎来90大寿的宜家家居创始人</a>
 </h2>
