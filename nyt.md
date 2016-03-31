@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/lifestyle/20160330/t30questions-callout/" target="nyt-mirror">美国人结婚前关心对方性取向，你呢？</a>
+</h2>
+<p>结婚前确定双方性情相投、人生方向一致，才能保证婚后不出现问题。你一定要在婚前问清楚对方什么？欢迎告诉我们。这里还收集了一些来自其他读者的“必谈话题”。                Julia Rothman                                 结婚是一个持续终生（希望如此）的重大承诺。Field Notes专栏最新列出了一些应该在结婚之前提出的关键问题。在评论栏以及Facebook上，读者又提供了另外一些可以询问结婚对象的问题。下面就是其中一些。为了让问题更加清晰，我们做过一些编辑。“你有幽默感吗？”对方可以在不愉快的情景中发现幽默之处吗？他们能够嘲笑自己的弱点吗...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31mag-hedgefund2/" target="nyt-mirror">“私募一哥”的覆灭（二）：天才还是权贵傀儡？</a>
 </h2>
 <p>徐翔19岁名声鹊起，“总是玩大的”。从“宁波敢死队”到泽熙投资，盛名在外的他始终流言缠身，很多业内人士相信，相比金融天才，他更像是权贵的傀儡。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">访谈：北京女孩的奥运梦想在纽约成真</a>
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    26岁的吴玥今年将会披上美国队球衣，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinanet/" target="nyt-mirror">域名注册新规恐将致中国脱离全球互联网</a>
-</h2>
-<p>工信部公开新的网管规定草案，新规要求在中国境内的网站一律在本地注册域名。新规仍待官方解读，但一种可能性是全球网络的一大部分将无法从中国访问。                Sim Chi Yin for The New York Times                在北京的一家网吧。尚不清楚该草案是针对所有网站，还是仅适用于服务器在中国的网站。                香港——中国政府周一表示，将在境内网站的管理上采取更严格的措施，这是政府对更广泛的互联网设定界限的最新做法。由中国技术监管机构发布的一份法律草案表示，境内的网站必须向本地服务商和地方当局登记域名。目前尚不清楚此规则是...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

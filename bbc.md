@@ -21,7 +21,7 @@
 </h2>
 <p>叙利亚危机爆发以来，许多人不得不忍痛割爱，卖掉赛鸽换食物养活家人。但是辛迪却斥资几十万美元挽救这些著名的赛鸽。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_korea_china_war_remains" target="bbc-mirror">朝鲜战争阵亡中国志愿军遗骸运返回国</a>
 </h2>
