@@ -18,7 +18,7 @@
 </h2>
 <p>SPAM //@铁帅涅槃4:用时4小时零2分钟，超过千转[耶]</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959224390280642" target="freeweibo-mirror">//@行者老陈: //@李不白的店://@LifeTime:…</a>
 </h2>
@@ -38,11 +38,23 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3959198570165517" target="freeweibo-mirror">当举报成为职业，举报成为表彰对象时，文革的一幕幕开始接近……</a>
+</h2>
+<p>当举报成为职业，举报成为表彰对象时，文革的一幕幕开始接近……<br><img src="http://ww3.sinaimg.cn/large/9154fba0jw1f2gcrzqvzej20iv0d5acg.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3959198042126984" target="freeweibo-mirror">SPAM 好啊，学台湾，先来个38年的戒严再说。</a>
 </h2>
 <p>SPAM 好啊，学台湾，先来个38年的戒严再说。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3959196519387613" target="freeweibo-mirror">公交车配司机和售票员是正常的，去年开始途径中南海的14路公交…</a>
+</h2>
+<p>公交车配司机和售票员是正常的，去年开始途径中南海的14路公交车配了安全员，监视可疑乘客和包裹，有一次赶上安全员检查外地乘客包裹，搞得人家哭哭啼啼，为了中南海安全可以理解，最近发现300路也配备安全员了，这太平盛世不断增加安全员反而觉得不安全。乘客一举一动被监视正常吗？靠监视维稳不是病...全文： http://m.weibo.cn/3198720857/3959196519387613<br><img src="http://ww3.sinaimg.cn/large/bea89b59jw1f2gc3owlszj20qo1be7a5.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959176415340167" target="freeweibo-mirror">//@博文评论:中国的媒体不是都姓党么[挖鼻]</a>
 </h2>
@@ -54,7 +66,7 @@
 </h2>
 <p>SPAM [话筒][话筒][话筒]紧急呼吁：全网关注，莫忘截图，接力转发！！！[霹雳][霹雳][霹雳]<br><img src="http://ww2.sinaimg.cn/large/006ndwUegw1f2g8weyt1aj30c80lqwfz.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959156929048080" target="freeweibo-mirror">自媒体比媒体好，因为自媒体讲良心，媒体没有良心....</a>
 </h2>
@@ -96,7 +108,7 @@
 </h2>
 <p>SPAM 凑合过吧，还能咋</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959073420356665" target="freeweibo-mirror">SPAM  //@大学生开讲://@我爱葡萄皮儿: [哈哈]…</a>
 </h2>
@@ -108,7 +120,7 @@
 </h2>
 <p>SPAM @小小斌哥：[赞][赞][赞][赞][赞][赞]<br><br>RE: 我大学时就发誓，一定要搞清楚，一个国家，一个政权，为什么要将无辜的孩子变成黑人？如何才能防止这种事情再不发生？我认为，我们个人可以原谅曾经遭受的巨大伤害，但执政者应该有勇气反省将人变黑的罪恶。http://t.cn/RqwYxiJ</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959064452804142" target="freeweibo-mirror">SPAM //@我爱葡萄皮儿: [哈哈] //@白头翁001…</a>
 </h2>
@@ -119,18 +131,6 @@
 	<a href="https://freeweibo.com/weibo/3959025063882613" target="freeweibo-mirror">SPAM [嘘]闷声发大财//@囧纳森:如今不用懂英语•也•…</a>
 </h2>
 <p>SPAM [嘘]闷声发大财//@囧纳森:如今不用懂英语•也•能看懂中国了[拜拜] //@娘歆://@多吉犬兵卫://@LeMcDull:轉發微博<br><br>RE: NYT 安邦<br><img src="http://ww1.sinaimg.cn/large/005VoXoMgw1f2f10u34tyj30c3261aq6.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3959023675386901" target="freeweibo-mirror">我大学时就发誓，一定要搞清楚，一个国家，一个政权，为什么要将…</a>
-</h2>
-<p>我大学时就发誓，一定要搞清楚，一个国家，一个政权，为什么要将无辜的孩子变成黑人？如何才能防止这种事情再不发生？我认为，我们个人可以原谅曾经遭受的巨大伤害，但执政者应该有勇气反省将人变黑的罪恶。http://t.cn/RqwYxiJ</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3959020647993023" target="freeweibo-mirror">SPAM NYT算是破罐破摔了</a>
-</h2>
-<p>SPAM NYT算是破罐破摔了<br><br>RE: NYT 安邦<br><img src="http://ww1.sinaimg.cn/large/005VoXoMgw1f2f10u34tyj30c3261aq6.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
