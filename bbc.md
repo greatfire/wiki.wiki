@@ -27,7 +27,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦将在华盛顿的核安全峰会宣布，英国计划将大批核废料运往美国，换取可帮助诊断癌症的浓缩铀。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_us_eastern_europe_military" target="bbc-mirror">美国拟在东欧增加军事力量以应对俄罗斯</a>
 </h2>
