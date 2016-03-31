@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国称“勿指手划脚”</a>
+</h2>
+<p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国警告“勿指手划脚”</a>
 </h2>
 <p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160330_china_chenman_hearing" target="bbc-mirror">“服刑最长蒙冤者”陈满申请国家赔偿966万元</a>
 </h2>
 <p>陈满申请国家赔偿案30日在海南省高级人民法院进行听证会。陈满要求海南高院赔966万元并道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_malaysia_scandal_political_funding_problems" target="bbc-mirror">特写：马来西亚丑闻反映出政治献金问题</a>
-</h2>
-<p>马来西亚的政界人士颜炳寿（Gan Ping Sieu）首次听到总理纳吉布让亿万美元转入自己银行的私人账户的时候，他觉得这个新闻令人难以置信。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
