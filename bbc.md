@@ -21,7 +21,7 @@
 </h2>
 <p>在本周成功解锁一部iPhone手机后，美国联邦调查局（FBI）称将为警方解开另一部手机。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160331_tw_letter_xiaodengpao_comforting_whom" target="bbc-mirror">台湾来鸿：为“小灯泡”讨公道抚慰了谁？</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>救援人员目前仍在徒手挖掘据信被埋在垮塌高架桥下的数十人，目前确认14人死亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_analysis_uk_china_steel_controversy" target="bbc-mirror">英中钢铁业困境：国有化、去产能、保就业？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国国务院于本周颁发2016年国际妇女勇气奖。得奖者之一、北京维权律师倪玉兰原本计划前往华盛顿领奖，但她表示被中国政府拒绝发放护照。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_nuclear_summit_washington" target="bbc-mirror">核安全峰会：英美核废料协议“帮助对抗癌症”</a>
 </h2>
