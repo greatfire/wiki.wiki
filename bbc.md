@@ -57,7 +57,7 @@
 </h2>
 <p>洪秀柱正式成为国民党首位女主席，她提出很多改革期盼让党重生。但另一方面，她面对的重担更多。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海防空识别区</a>
 </h2>
