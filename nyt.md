@@ -134,7 +134,7 @@
 </h2>
 <p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinachildren/" target="nyt-mirror">中国将启动首次留守儿童普查</a>
 </h2>
