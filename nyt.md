@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31db-wanda/" target="nyt-mirror">万达商业地产将退市，母公司高价回购</a>
+</h2>
+<p>万达集团宣布出高价对子公司万达商业启动私有化，消息传出，万达商业股价大涨。万达商业地产公司2014年在香港上市。集团没有解释退市决定的原因。                Ng Han Guan/Associated Press                北京，由万达经营的一家影院。2月，万达商业地产曾遭惠誉下调评级。                香港——周四，中国大连万达集团表示拟对旗下的万达商业地产公司启动私有化，估值约40亿美元。2014年，万达商业地产在香港的公开募股(IPO)为当时亚洲最大规模，筹集到了37亿美元。短短15个月后便可能退市。为何在上市后如此短时间内考虑私有化，万...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31smallcruise/" target="nyt-mirror">邮轮旅行，也可以小而美</a>
 </h2>
 <p>一艘船上数千人，食物管够管饱毫无特色，各种娱乐没完没了——如果大型邮轮让你感到厌烦不安，或许你该试试只能搭载数十人的小型邮轮，前往大型邮轮并不会去的地方。                Matthew Ryan Williams for The New York Times                搭载22名游客的“巡游探索号”停泊在不列颠哥伦比亚的路易莎公主湾。                                    Matthew Ryan Williams for The New York Times                    “巡游探索号”停泊在杰迪戴亚...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/t30bat-tape/" target="nyt-mirror">关于蝙蝠侠和超人的一些有趣数字</a>
 </h2>
 <p>蝙蝠侠和超人首次在同一部片子里较量，所以让我们回顾一下，在《蝙蝠侠大战超人》之前，有过多少蝙蝠侠和超人电影，有多少人扮演过蝙蝠侠和超人，历史票房又是如何。                Warner Bros./Photofest; Associated Press                迈克尔·基顿（左）饰演的蝙蝠侠和克里斯托弗·里夫饰演的超人。                蝙蝠侠(Batman)和超人(Superman)正首次在一部长片里较量，所以让我们回顾一下，在《蝙蝠侠大战超人》(Batman v Superman)之前，这两位在实景真人电影中有过怎样的状况。《蝙蝠侠》电影的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinaletter/" target="nyt-mirror">匿名信事件和中共党内的权力焦虑</a>
-</h2>
-<p>一封匿名信公开要求习近平辞职，中共反应强烈，令一些观察家感到意外。他们认为，中共领导人虽然对外表现出无比自信，但难以掩盖权力可能遭到挑战的担忧。                Johannes Eisele/Agence France-Presse — Getty Images                上海，一处似乎即将拆除的房屋外面，警察取下印有习近平画像的海报。本月，网上出现了一封呼吁习近平辞职的匿名信。                北京——当一封呼吁国家主席习近平下台的匿名信本月出现在网络上时，这似乎只是网上的流言。文中要求习近平为中国的利益，也为他自身安全考虑，辞去职务。这封信...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
