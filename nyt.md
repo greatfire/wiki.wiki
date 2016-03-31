@@ -34,6 +34,24 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31smallcruise/" target="nyt-mirror">邮轮旅行，也可以小而美</a>
+</h2>
+<p>一艘船上数千人，食物管够管饱毫无特色，各种娱乐没完没了——如果大型邮轮让你感到厌烦不安，或许你该试试只能搭载数十人的小型邮轮，前往大型邮轮并不会去的地方。                Matthew Ryan Williams for The New York Times                搭载22名游客的“巡游探索号”停泊在不列颠哥伦比亚的路易莎公主湾。                                    Matthew Ryan Williams for The New York Times                    “巡游探索号”停泊在杰迪戴亚...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31houston-hours/" target="nyt-mirror">36小时玩转休斯顿</a>
+</h2>
+<p>这座城市所拥有的，不只是一堆写字楼和图书馆而已。这里种族最为繁杂，文化最为多样，而美食种类也丰富得目不暇接，无论是墨西哥小吃，还是希腊越南料理，都一应俱全。                Michael Stravato for The New York Times                图左为布法罗河口公园(Buffalo Bayou Park)，不久前才整修完毕，新建了跑道、自行车道和操场。                                    Michael Stravato for The New York Times                    詹姆...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160331/t31shortlist-row/" target="nyt-mirror">北京故事、废都、半生缘英文版登陆美国</a>
+</h2>
+<p>《北京故事》是同志电影《蓝宇》的原著；贾平凹的《废都》描绘了中国上世纪末的社会面貌，却曾因露骨的性爱描写被回收；而《半生缘》是张爱玲第一部完整的长篇小说。                                                                    John Gall                                        《废都》作者：贾平凹。翻译：霍华德·葛浩文。共520页。奥克拉荷马大学出版社，纸质书，$24.95。这本包容万千、规格宏大的中文小说名叫“废都”，意思是“废弃的都城”。它所指的不是北京，而是作者贾平凹的故乡西安。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160331/c31chinaair/" target="nyt-mirror">中国五大城市空气质量评估，广州最宜居</a>
 </h2>
 <p>最新空气质量报告显示，广州、上海的空气污染指数较低。此外，控制排放和经济放缓使PM2.5浓度下降，但仍高于国际标准。政府搜集数据和信息发布方式还需改进。                Johannes Eisele/Agence France-Presse — Getty Images                上海外滩。在五座被调查的城市中，上海和广州空气质量最佳，部分原因是它们靠近大海，降雨也多。                                    Zhang Jianshe                    北京大学光华管理学院统计学者陈松蹊。         ...</p>
@@ -129,24 +147,6 @@
 <p>一封匿名信公开要求习近平辞职，中共反应强烈，令一些观察家感到意外。他们认为，中共领导人虽然对外表现出无比自信，但难以掩盖权力可能遭到挑战的担忧。                Johannes Eisele/Agence France-Presse — Getty Images                上海，一处似乎即将拆除的房屋外面，警察取下印有习近平画像的海报。本月，网上出现了一封呼吁习近平辞职的匿名信。                北京——当一封呼吁国家主席习近平下台的匿名信本月出现在网络上时，这似乎只是网上的流言。文中要求习近平为中国的利益，也为他自身安全考虑，辞去职务。这封信...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160329/t29vietnam/" target="nyt-mirror">越南如何阻击比艾滋病更致命的疾病</a>
-</h2>
-<p>一度有效遏制了结核病的越南如今面临公共卫生资金枯竭的挑战。此外，医疗服务也难以覆盖偏远地区的易感人群。越南大幅降低患者人数的宏伟计划前景堪忧。                Justin Mott for The New York Times                在河内的国家肺病医院，53岁的阮光绍在等着呼吸结核病科主任黄氏芳看他的肺部X光片。                                    Justin Mott for The New York Times                    国家肺病医院呼吸结核病科主任黄氏芳在为两名年轻的肺结核病人做检查...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinachildren/" target="nyt-mirror">中国将启动首次留守儿童普查</a>
-</h2>
-<p>少年犯罪率高，学习成绩偏低，情绪焦虑与忧郁症均为中国留守儿童所面临的困境，关爱保护留守儿童的工作也因相关资料的匮乏而效果甚微，中国政府希望改变这种状况。                Kevin Frayer/Getty Images                在北京的一所非官方学校里，农民工的孩子们正排队就餐。                北京——据《中国青年报》报道，中国政府计划首次全面排查因父母进城找工作而被留在乡村的儿童。在此之前，出现了一连串的报道，介绍“留守儿童”的困境。这些孩子通常由年迈的亲戚照看，有时会被抛弃。研究人员表示他们中很多人情绪焦虑、心情忧郁，并称他们表现出了较...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160330/c30zakaria/" target="nyt-mirror">在巴基斯坦，被恐怖主义摧毁的童年</a>
-</h2>
-<p>孩提时代，我的父母不让我去游乐场，是因为害怕秋千不牢固。今天，巴基斯坦的儿童不能去游乐场，因为他们的国家无力战胜恐怖主义。                B.K. Bangash/Associated Press                周一，人们在安慰一位母亲。她的孩子在巴基斯坦拉合尔的爆炸袭击中受伤。                我小时候生活在巴基斯坦卡拉奇，家的房子附近有座儿童乐园。它位于一座小山的山顶，里面的滑梯和秋千，总是能把孩子们从山下的房子里吸引过去。在悠长的暑假里，我和哥哥能听见其他孩子兴奋的尖叫声，我们央求妈妈带我们去玩。但这不是件容易的事。“那些秋千一点都不结实，”...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
