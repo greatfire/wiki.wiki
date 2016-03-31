@@ -21,7 +21,7 @@
 </h2>
 <p>美军将从明年开始在东欧部署三个满员配置的战斗旅部队，BBC外交事务记者形容这是自俄罗斯兼并克里米亚以来美军对北约做出的最重要增援。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_romania_communist_trial" target="bbc-mirror">罗马尼亚前共党官员反人类罪获刑20年</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>埃及检察官说，埃及要求引渡被指周二劫持一架客机的男子。埃及检察官说，应该依照1996年的双边引渡条约把穆斯塔法交给埃及。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160330_vid_japan_mia" target="bbc-mirror">视频：忍者和女潜水员能否振兴日本经济？</a>
 </h2>
