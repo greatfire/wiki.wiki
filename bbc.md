@@ -21,7 +21,7 @@
 </h2>
 <p>在本周成功解锁一部iPhone手机后，美国联邦调查局（FBI）称将为警方解开另一部手机。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_south_africa_zuma_constitution" target="bbc-mirror">南非法庭裁定总统祖马公帑私用“违宪”</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国警告“勿指手划脚”</a>
 </h2>
 <p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160331_press_review_steel_controversy" target="bbc-mirror">英媒：与中国抗争是拯救钢铁行业的唯一之道</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦将在华盛顿的核安全峰会宣布，英国计划将大批核废料运往美国，换取可帮助诊断癌症的浓缩铀。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_us_eastern_europe_military" target="bbc-mirror">美国拟在东欧增加军事力量以应对俄罗斯</a>
 </h2>
