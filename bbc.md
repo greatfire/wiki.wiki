@@ -39,7 +39,7 @@
 </h2>
 <p>美国白宫副国家安全顾问罗兹在华盛顿核安全峰会期间表示，南海纷争各国都应该一视同仁接受非军事化原则，无论各国的领土主张是什么。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_climate_accord_china_us" target="bbc-mirror">美中称两国将在下个月签署巴黎气候协议</a>
 </h2>
