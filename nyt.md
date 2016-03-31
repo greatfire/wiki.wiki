@@ -38,7 +38,7 @@
 </h2>
 <p>美国海军巡洋舰切斯劳维尔号驶入南海争议水域后，发现自己被中国军舰尾随。警报声大作，船员就位。中英文的反复呼叫终于换来对方的一声应答......                Bryan Denton for The New York Times                美国海军巡洋舰切斯劳维尔号在南海上航行时，船员们在飞行甲板上清洗一架MH-60。                                    Bryan Denton for The New York Times                    在切斯劳维尔号遇到一艘中国军舰时，25岁的英塞恩·安东尼·吉安...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160330/tc30well-sitting/" target="nyt-mirror">久坐易早逝，赶紧站起来（英文）</a>
 </h2>
