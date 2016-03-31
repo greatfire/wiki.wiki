@@ -57,13 +57,13 @@
 </h2>
 <p>埃及检察官说，埃及要求引渡被指周二劫持一架客机的男子。埃及检察官说，应该依照1996年的双边引渡条约把穆斯塔法交给埃及。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160330_vid_japan_mia" target="bbc-mirror">视频：忍者和女潜水员能否振兴日本经济？</a>
 </h2>
 <p>忍者和女性潜水员能否振兴日本旅游业和经济？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_ana_taiwan_ma_tsai" target="bbc-mirror">观察：马英九与蔡英文会面有礼貌没实质</a>
 </h2>
