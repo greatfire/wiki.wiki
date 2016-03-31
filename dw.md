@@ -58,7 +58,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMea?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年德国之声Bobs新媒体大赛投票开始！</a>
 </h2>
@@ -258,7 +258,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMUb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚会议：联合国失望但不灰心</a>
 </h2>

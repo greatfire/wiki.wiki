@@ -21,7 +21,13 @@
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔将中国评级展望下调至“负面”</a>
+</h2>
+<p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
+<p>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国国务院于本周颁发2016年国际妇女勇气奖。得奖者之一、北京维权律师倪玉兰原本计划前往华盛顿领奖，但她表示被中国政府拒绝发放护照。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_nuclear_summit_washington" target="bbc-mirror">核安全峰会：英美核废料协议“帮助对抗癌症”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160330_egypt_plane_hijacker" target="bbc-mirror">埃航劫机案：埃及要求引渡嫌疑人</a>
 </h2>
 <p>埃及检察官说，埃及要求引渡被指周二劫持一架客机的男子。埃及检察官说，应该依照1996年的双边引渡条约把穆斯塔法交给埃及。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160330_vid_japan_mia" target="bbc-mirror">视频：忍者和女潜水员能否振兴日本经济？</a>
-</h2>
-<p>忍者和女性潜水员能否振兴日本旅游业和经济？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
