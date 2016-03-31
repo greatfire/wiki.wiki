@@ -21,7 +21,7 @@
 </h2>
 <p>美国国务院于本周颁发2016年国际妇女勇气奖。得奖者之一、北京维权律师倪玉兰原本计划前往华盛顿领奖，但她表示被中国政府拒绝发放护照。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_nuclear_summit_washington" target="bbc-mirror">核安全峰会：英美核废料协议“帮助对抗癌症”</a>
 </h2>
