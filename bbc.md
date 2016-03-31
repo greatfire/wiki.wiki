@@ -21,13 +21,13 @@
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔将中国评级展望下调至“负面”</a>
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
 </h2>
