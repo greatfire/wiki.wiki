@@ -39,7 +39,7 @@
 </h2>
 <p>罗马尼亚共产党统治时期的一名监狱指挥官以反人类罪被判处20年监禁，他被控对103名政治犯死亡负责。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_hinkley_point_plant_against" target="bbc-mirror">英国欣克利角核电项目遭遇新的反对声音</a>
 </h2>
