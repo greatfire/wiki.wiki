@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_sea_military" target="bbc-mirror">南海争议：白宫称各国都应接受非军事化原则</a>
+</h2>
+<p>美国白宫副国家安全顾问罗兹在华盛顿核安全峰会期间表示，南海纷争各国都应该一视同仁接受非军事化原则，无论各国的领土主张是什么。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_climate_accord_china_us" target="bbc-mirror">美中称两国将在下个月签署巴黎气候协议</a>
 </h2>
 <p>这两个世界上最大的温室效应气体排放国家发表联合声明，呼吁其他国家也在下个月签署这项协议，以便让协议尽早生效。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_malaysia_china_fishing_boats" target="bbc-mirror">中国大批渔船惊现南海 马来西亚表示关切</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>南非最高法庭要求财政部在两个月内统计出总统祖马必须偿还的公款金额。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_chen_guangbiao_controversy" target="bbc-mirror">网传被抓 “中国首善”陈光标辟谣称“不实”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>《十三五规划》全篇有213个“创新”或与“创新”结合的用词，“创新”似乎成为《十三五规划》之驱动发展战略的火车头，却明显指向科技，过于狭隘。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_india_flyover_collapsed" target="bbc-mirror">印度加尔各答在建高架桥垮塌 死伤严重</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔将中国评级展望下调至“负面”</a>
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_qatar_2022_forced_labour" target="bbc-mirror">2022年卡塔尔世界杯球场建设涉“强迫劳动”</a>
 </h2>
 <p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_vid_ni_yulan_american_award" target="bbc-mirror">视频：中国维权人士倪玉兰“被阻止”出境领奖</a>
-</h2>
-<p>美国国务院3月29日颁发2016年国际妇女勇气奖。得奖者之一的倪玉兰因当局拒发护照未能到场领奖。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
