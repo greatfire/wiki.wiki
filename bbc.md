@@ -117,13 +117,13 @@
 </h2>
 <p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_vid_ni_yulan_american_award" target="bbc-mirror">视频：中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
 <p>美国国务院3月29日颁发2016年国际妇女勇气奖。得奖者之一的倪玉兰因当局拒发护照未能到场领奖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_ni_yulan_american_award" target="bbc-mirror">中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
