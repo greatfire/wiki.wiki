@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dgyqr055mfays.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,90 @@
                 <td></td>
                 
         
-        <td><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/03/431624/" target="cdt-mirror">【河蟹档案】高级黑？“基层党员”建议延长习近平任期二十年</a>
+</h2>
+<p><p><em><a href="https://freeweibo.com/"><img src="http://i1.wp.com/freeweibo.com/img/freeweibo.png?w=160" alt="自由微博" width="160" height="41"></a>以下被新浪审查删除的微博来自<a href="https://freeweibo.com/">自由微博网站</a>以及其他来源，数字时代编辑整理：</em></p>
+<p>*<a href="https://freeweibo.com/weibo/%40LifeTime">LifeTime</a>：短暂的放风。周日晚11:30很多人发现可以上谷歌了，这个喜讯一下子传遍网络。有人起先以为放开了，但是Facebook等照样上不去。两个小时后，周一凌晨1:15，上谷歌玩耍的网民又都被叫回来了。事情起因是谷歌新增加了面向日本、印度和东南亚的服务器，官方事先不知道，随后立即完美的封堵了。<em><em><em><em><em>相关阅读｜《<a href="http://www.donews.com/net/201603/2921846.shtm">谷歌搜索回归？想太多，只因亚太地区新增服务器</a>》</em></em></em></em></em><br><a href="https://freeweibo.com/weibo/3958186543823631" target="/weibo/395">2016年03月29日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E9%99%88%E6%9C%89%E8%A5%BF">陈有西</a>：贺卫方提出团中央不应由国家财政供养，应取消行政级别，触动了延续68年的一大体制敏感点。不单团组织，工青妇都属于社会团体，本来就应该社团自收自支，无任何理由由纳税人供养。但新中国一直由财政供养。改革开放后，全国性民政合法登记的社团组织很多，应该一视同仁，无任何组织可以特殊化。<em><em><em><em><em>相关阅读｜《<a href="http://china.dwnews.com/news/2016-03-30/59728872.html">多维<em><em><em><em><em>｜接棒任志强 北大贺卫方开炮共青团</em></em></em></em></em></a>》；《<a href="http://chinadigitaltimes.net/chinese/2016/03/433229/">贺卫方：答王银川</a>》</em></em></em></em></em><br><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-9.jpg?resize=509%2C338" alt="贺卫方" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-9.jpg?resize=300%2C199 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-9.jpg?w=650 650w" sizes="(max-width: 509px) 100vw, 509px" data-recalc-dims="1"><br><a href="https://freeweibo.com/weibo/3958275039275527" target="/weibo/395">2016年03月29日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E5%BC%A0%E6%99%BA%E5%8B%87%E5%BE%8B%E5%B8%88">张智勇律师</a>：【关于延长习近平总书记的任职期限的建议】<em><em><em><em><em>相关阅读｜《<a href="http://china.dwnews.com/news/2016-03-30/59729070.html">传基层党员建议延长习近平任期</a>》</em></em></em></em></em><br><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-10.jpg?resize=431%2C1167" alt="333" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-10.jpg?resize=768%2C2078 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-10.jpg?resize=378%2C1024 378w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-10.jpg?w=960 960w" sizes="(max-width: 431px) 100vw, 431px" data-recalc-dims="1"><br><a href="https://freeweibo.com/weibo/3958770361202072" target="/weibo/395">2016年03月30日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E9%99%86%E4%BC%9F%E6%B0%91%E5%BE%8B%E5%B8%88">陆伟民律师</a>：澳大利亚为了让国民吃得放心，在奶粉包装上特别注明：“该产品没有任何来自中国的原料”，还特别用了粗体字。食药监总局：你们看了有何想法？<br><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-6.jpg?resize=458%2C814" alt="奶粉" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-6.jpg?resize=576%2C1024 576w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-6.jpg?w=690 690w" sizes="(max-width: 458px) 100vw, 458px" data-recalc-dims="1"><br><a href="https://freeweibo.com/weibo/3958481780750416" target="/weibo/395">2016年03月29日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E6%9B%B9%E5%B1%B1%E7%9F%B3">曹山石</a>：杭州市相当重视G20峰会，市委书记赵一德今天特地批评，史量才旧居秋水山庄刷墙事件。<em><em><em><em><em>相关阅读｜《<a href="http://chinadigitaltimes.net/chinese/2016/03/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E7%A7%8B%E6%B0%B4%E5%B1%B1%E5%BA%84/">【图说天朝】秋水山庄</a>》</em></em></em></em></em><br><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-5.jpg?resize=518%2C389" alt="333" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-5.jpg?resize=300%2C225 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-5.jpg?resize=768%2C576 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-5.jpg?w=800 800w" sizes="(max-width: 518px) 100vw, 518px" data-recalc-dims="1"><br><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/ZMo1M.jpg?resize=450%2C800" alt="ZMo1M" data-recalc-dims="1"><br><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/p5dfG.jpg?resize=450%2C800" alt="p5dfG" data-recalc-dims="1"><br><a href="https://freeweibo.com/weibo/3958844801532023" target="/weibo/395">2016年03月30日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E5%90%B4%E9%A3%9E%E5%BE%AE%E8%AE%AE">吴飞微议</a>：转自朋友圈。<br><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-7.jpg?resize=408%2C727" alt="333" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-7.jpg?resize=575%2C1024 575w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-7.jpg?w=719 719w" sizes="(max-width: 408px) 100vw, 408px" data-recalc-dims="1"></p>
+<p><strong>相关阅读：</strong></p>
+<ul><li><a href="http://chinadigitaltimes.net/chinese/2016/03/%E9%95%BF%E5%B9%B3-%E6%88%91%E7%9A%84%E5%A3%B0%E6%98%8E%EF%BC%9A%E8%87%AA%E7%94%B1%E6%B2%A1%E6%9C%89%E4%BA%A4%E6%98%93/">长平｜我的声明：自由没有交易</a></li>
+<li><a title="【图说天朝】“我们全家人对他非常失望”" href="https://chinadigitaltimes.net/chinese/2016/03/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E6%88%91%E4%BB%AC%E5%85%A8%E5%AE%B6%E4%BA%BA%E5%AF%B9%E4%BB%96%E9%9D%9E%E5%B8%B8%E5%A4%B1%E6%9C%9B/">【图说天朝】“我们全家人对他非常失望”</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2016/03/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0-dw%E4%B8%93%E6%A0%8F%E4%BD%9C%E8%80%85%E9%95%BF%E5%B9%B3%E5%AE%B6%E4%BA%BA%E5%9B%A0%E5%85%B6%E8%AF%84%E8%AE%BA%E8%A2%AB%E5%A4%B1%E8%B8%AA/" target="_blank">德国之声 | DW专栏作者长平家人因其评论“被失踪”</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2016/03/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0-%E9%95%BF%E5%B9%B3%EF%BC%9A%E8%B4%BE%E8%91%AD%E5%A4%B1%E8%B8%AA%EF%BC%8C%E7%9D%81%E7%9C%BC%E4%B9%8B%E7%BD%AA/" target="_blank">德国之声 | 长平：贾葭失踪，睁眼之罪</a></li>
+<li><a href="https://chinadigitaltimes.net/chinese/2016/03/%E8%87%AA%E5%B7%B1%E9%83%BD%E4%B8%8D%E4%BF%A1%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%94%E6%AF%9B%E5%8F%AC%E5%94%A4%E6%9C%AF%E4%B9%8B%E9%95%BF%E5%B9%B3%E7%AF%87/" target="_blank">【立此存照】自己都不信：机器五毛召唤术之长平篇</a></li>
+</ul><p><a href="https://freeweibo.com/weibo/3958650860877333" target="/weibo/395">2016年03月30日</a></p>
+<p>*<a href="https://freeweibo.com/weibo/%40%E6%85%95%E5%AE%B9%E6%B8%85%E6%89%AC">慕容清扬</a>：不敢相信，这是真的！<em><em><em><em><em>相关阅读｜《<a href="http://baike.baidu.com/view/5417861.htm">百度百科<em><em><em><em><em>｜</em></em></em></em></em>常林锋</a>》；《<a href="http://news.ifeng.com/a/20141210/42683339_0.shtml">凤凰<em><em><em><em><em>｜北京常林锋涉嫌杀妻焚尸案 如何从有罪变无罪</em></em></em></em></em></a>》</em></em></em></em></em><br><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-8.jpg?resize=460%2C817" alt="常林锋" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-8.jpg?resize=169%2C300 169w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/333-8.jpg?w=460 460w" sizes="(max-width: 460px) 100vw, 460px" data-recalc-dims="1"><br><a href="https://freeweibo.com/weibo/3958520879580015" target="/weibo/395">2016年03月30日</a></p>
+<hr><p><small>© Tony Nima for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/03/431624/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/g20%E5%B3%B0%E4%BC%9A/?category=18271" rel="tag">G20峰会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/google/?category=18271" rel="tag">Google</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BB%BB%E6%9C%9F/?category=18271" rel="tag">习近平任期</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92%E5%9B%A2/?category=18271" rel="tag">共青团</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%B6%E7%B2%89/?category=18271" rel="tag">奶粉</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B8%B8%E6%9E%97%E9%94%8B/?category=18271" rel="tag">常林锋</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%8E%E4%BF%A1/?category=18271" rel="tag">李信</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88/?category=18271" rel="tag">河蟹档案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A7%8B%E6%B0%B4%E5%B1%B1%E5%BA%84/?category=18271" rel="tag">秋水山庄</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A2%AB%E5%88%A0%E5%BE%AE%E5%8D%9A/?category=18271" rel="tag">被删微博</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B0%B7%E6%AD%8C/?category=18271" rel="tag">谷歌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%BA%E5%8D%AB%E6%96%B9/?category=18271" rel="tag">贺卫方</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E4%B8%80%E5%BE%B7/?category=18271" rel="tag">赵一德</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%95%BF%E5%B9%B3/?category=18271" rel="tag">长平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%99%88%E6%9C%89%E8%A5%BF/?category=18271" rel="tag">陈有西</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A3%9F%E5%93%81%E5%AE%89%E5%85%A8/?category=18271" rel="tag">食品安全</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/03/%E9%9A%BE%E9%81%93%E5%A7%93%E5%85%9A%E4%B8%A2%E4%BA%BA%EF%BC%9F%E7%8E%AF%E7%90%83%E6%82%A8%E6%83%B9%E9%BA%BB%E7%83%A6%E4%BA%86/" target="cdt-mirror">【网络民议】难道姓党丢人？环球您惹麻烦了</a>
+</h2>
+<p><p>《环时》今日发表<a href="http://chinadigitaltimes.net/chinese/2016/03/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E5%89%8D%E5%8D%97%E9%83%BD%E7%BC%96%E8%BE%91%E8%BE%9E%E8%81%8C%E4%BF%A1%E9%A3%8E%E6%B3%A2%E6%98%AF%E5%AF%B9%E7%9D%80%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%BB%9C/" target="_blank">社评</a>，指前南都编辑余少镭去年即已离职，近日疯传的“<a href="http://chinadigitaltimes.net/chinese/2016/03/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%84%8A%E6%A2%81/" target="_blank">无法跟你们姓</a>”辞职信风波有“故意混淆事实的明显倾向”，是他其根据“社交网络胃口编出来的”，是“自导自演的炒作”：</p>
+<blockquote><p>然而30日的一篇揭秘让人傻眼了：余去年八九月间就已经离开南都，前往北京谋职。报道援引余在南都同事的分析说，余大概是在北京“待得不怎么样，想借机炒作一下自己，引起关注，抬高一下身价”。[…]</p>
+<p>总之，余的离职信有故意混淆事实的明显倾向，这与离职信想突出、渲染的其人品和操守是严重矛盾的。余是早已离开南都的人，他通过自拍所谓“离职信”带给人们他刚刚因为政治原因断然辞职的印象是虚假的，这才是离职信风波的真正轮廓。</p></blockquote>
+<p><strong>然而照《环时》所说，余少镭拒绝接受“媒体姓党”的话题不仅能被迅速炒热，且事件主人公还可用这点来“突出、渲染其人品和操守”——这里无意中释放出的信息是很耐人寻味的。</strong></p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/%E4%BD%A0%E5%A7%8B%E7%BB%88%E9%83%BD%E4%B8%8D%E6%98%AF%E5%A7%93%E8%B5%B5.jpg" rel="attachment wp-att-433564"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/%E4%BD%A0%E5%A7%8B%E7%BB%88%E9%83%BD%E4%B8%8D%E6%98%AF%E5%A7%93%E8%B5%B5.jpg?resize=413%2C231" alt="你始终都不是姓赵" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/你始终都不是姓赵.jpg?resize=300%2C168 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/你始终都不是姓赵.jpg?w=413 413w" sizes="(max-width: 413px) 100vw, 413px" data-recalc-dims="1"></a></p>
+<blockquote><p><strong>相关阅读</strong>：</p>
+<ul><li><a href="http://chinadigitaltimes.net/chinese/2016/02/430070/" target="_blank">杨继绳：读《环球时报》文章有感</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2015/11/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E4%B9%A0%E9%A9%AC%E4%BC%9A%E6%8A%A5%E9%81%93%E4%B8%AD%E7%9A%84%E4%B9%9F%E5%AD%97%EF%BC%9A%E8%AE%BA%E3%80%8A/" target="_blank">【立此存照】“习马会”报道中的“也”：论《环时》的高级黑属性</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2015/06/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E7%8E%AF%E6%97%B6%E5%AE%89%E5%80%8D%E6%B6%89%E5%8D%8E%E8%A8%80%E8%AE%BA%E6%B6%88%E6%81%AF%E6%9D%A5%E6%BA%90%E3%80%8A%E5%91%A8/" target="_blank">【立此存照】环时“安倍涉华言论”来源《周刊现代》内容鉴赏</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2015/05/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E7%8E%AF%E7%90%83%E6%9D%A5%E7%BB%99%E9%9B%B7%E9%94%8B%E4%BD%9C%E7%BB%B4%E6%8A%A4%EF%BC%8C%E7%9C%9F%E8%AE%A9%E4%BA%BA%E6%8D%8F%E4%B8%80%E6%8A%8A/" target="_blank">【网络民议】环球来给雷锋作维护，真让人捏一把把冷汗</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2013/06/%E6%B3%95%E5%B9%BF-%E3%80%8A%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E3%80%8B%E7%82%AE%E8%BD%B0%E8%8B%8D%E4%BA%95%E7%A9%BA%E4%B8%BA%E4%BD%95%E8%87%AA%E5%B7%B2%E5%8F%8D%E6%88%90%E7%AC%91%E6%9F%84/" target="_blank">法广 |《环球时报》炮轰苍井空为何自已反成笑柄</a></li>
+</ul></blockquote>
+<p><strong>以下评论由数字时代编辑收集自新浪微博：</strong></p>
+<p>@慢慢骑士：其实，媒体热衷炒这事，表面看是站在党立场鸣不平，实际是借机嘲讽共党对媒体的高压控制。媒体报什么内容不主要，主要是看这内容在民心里怎么发酵</p>
+<p><strong>@2010梦想照进现实：环球时报:编辑离职信“无法跟你们姓”骗了大家 （分享自 @新浪新闻）为了迎合社交网络？小编详细说明一下迎合什么样的社交网络？迎合了社交网络的什么情绪？</strong></p>
+<p><strong>@Charley橙橙橙：且不谈坏球时报说得是不是真的，就算是，为什么他这样说就能被炒作起来呢？这才是关键吧。</strong></p>
+<p>@坠入尘世的星辰：余也许是在炒作，但余的炒作点本身来自“党媒姓党”的荒谬性。</p>
+<p>@醉寻江岸：一位了解内情的可靠人士。。。。嗯，无其原单位说法，也无其本人的说法，环球时报就是特么这么做评论、做报道的，尼玛看门狗见人就想咬</p>
+<p>@油粘米朱金华：报道援引余在南都同事的分析说，余大概是在北京“待得不怎么样，想借机炒作一下自己，引起关注，抬高一下身价”。余的一些同事认为，以余的性格和年龄（1968年出生），估计他在北京很难混下去。大概，如果，认为，揭秘，引述。球报，呵呵。</p>
+<p>@吉兆溱溱：关键是：谁会信你们坏球的话呢？</p>
+<p>@满心是海春暖花开：环球时报也能信？一个满嘴跑火车，以撒谎捧臭脚为生的党姓媒体。</p>
+<p>@霍尔果斯的小木匠：请问评论员姓什么</p>
+<p><a href="http://weibo.com/2116589965" target="_blank">@冰川海岸线</a>：三姓家奴说的话 信不信由你<img title="[偷笑]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]" data-recalc-dims="1"><img title="[偷笑]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]" data-recalc-dims="1"><img title="[偷笑]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]" data-recalc-dims="1"><img title="[偷笑]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]" data-recalc-dims="1"><img title="[偷笑]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]" data-recalc-dims="1"><img title="[偷笑]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]" data-recalc-dims="1"><img title="[偷笑]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]" data-recalc-dims="1"></p>
+<p><strong><a href="http://weibo.com/3257781842" target="_blank">@溜月红鱼</a>：这么大费周章批驳一个屁都不是的小角色，环球的意识形态阵线守的真紧<img title="[good]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/d8/good_org.gif" alt="[good]" data-recalc-dims="1"></strong></p>
+<p>@婷婷看世界V：不管他是去年辞职还是今年辞职，我都不同意媒体姓党，媒体很大一部分作用就是监督政府，若媒体都姓党了，谁来监督政府，政府如何进步</p>
+<p>@水属性妖怪：媒体人就算不姓党 也不会姓人民 姓权 姓钱 谁也别抹黑谁 官媒的对立面未必是向着人民</p>
+<p>@BartS1mpson：我们看到的是辞职信的内容，跟时间有什么关系</p>
+<p>@肖遥其实不逍遥：然而别人这句话没什么错啊，不像环球屎报，就是一条狗</p>
+<p>@MasterKoo：环球屎报 不也是借机炒作自己吗？ 给上面的人看，挣点狗粮。</p>
+<p>@大大死了没：确实无法姓档，太无耻了，环球时报这种太监报纸没资格评论，因为你姓裆</p>
+<p><strong>@一声叹息199704：难道姓党丢人？环球您惹麻烦了</strong></p>
+<p>@多多君的猫咪：至少人家是条汉子，现在还敢说出自已的想法，不做某组织的应声虫。</p>
+<p>@梦回秦汉吧：拿出来表明自己的态度，很正常，只不过他的话捅到党国的G点了。</p>
+<p>@开通会员-：环球时报不说还没人知道有人能干这么爷们的事</p>
+<p>@三老爺的那杆大槍：还是像你们这样跪着好？没看出哪里骗了大家啊</p>
+<p>@幸运的诺然：个中细节内情你我都无从知晓，不可仅凭这么一篇小小微博就对一个人定了优劣。</p>
+<p>@廖丽芬psyche：你都说了他不满你给他调换岗位，况且对于一个1968年的老同志，抗议是能理解的，毕竟这个年纪换岗位有一定难度。这不叫无故。所以整篇攻击性意味很强，尤其那句1968年在北京很难。一个人怎样不是另一个人能评判的。再怎么样在南都能做到这个年纪，其丰富的经验也是具备。既然不满换岗，不如彻底从头开始</p>
+<p>@Madtum：辟谣不给出准确真实的消息来源，我们一般都称之为造谣</p>
+<p><strong>@折腾的skyracer：我靠，胡编都亲自出马了，看来你们真的有点害怕。</strong></p>
+<p>@阿尓伯蒂：先打个疫苗向中央表下忠心</p>
+<p>@麦田-花开：看到那封公开信，打电话建议朋友删帖也能被拘留，眼不瞎有罪？跟着环球，阉割了鸡巴跪着写、捧着着主子菊花使劲舔的媒体，乞求一碗饭吃的才是明智之举？</p>
+<p>@一格一如：认真看了这篇所谓的报导。不管余少镭是几时所谓的自动离职，从文章中可以获悉，他的辞职信应该是发生在这个春天里。这里不存在骗的问题。至于辞职背后的原因到底有多少，每个人都有其表达的权利，何谈欺骗？环球时报这样的文章报导，才是欺骗！</p>
+<p>@金水灶：坏球喜欢叼飞盘，然而它一旦跳起来就会暴露屁眼。这文章隐含的意思是：短短一句“无法跟着你们姓”就能引起关注，就对了社交网络的胃口，说明这才是真正的人心所向。</p>
+<p><strong>@自由你怎麼了：有人不满小区物业的服务，私下骂了一句“物业经理我C你M”，保安马上冲过来——“你TM炒作，你根本没办到”</strong></p>
+<p><a href="http://weibo.com/1864987110" target="_blank">@绿袍鲁道夫</a>：<img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1">想起那年那名环球时报的记者在老家向当地报社打电话说自己家里人被车撞了，“受了欺负”，希望报道，对面问“你是哪家报社的？”结果环球记者支支吾吾，对方记者一再追问下，才回答“环球时报”，“不管！” 这条微博 <a title="遥远的2049" href="http://t.cn/Ry6tHAn" target="_blank"><em>遥远的2049</em></a> 就是世人对环球的回答</p>
+<p><em>附图（由编者所加）：</em><br><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/%E6%97%B6%E6%8A%A5%E8%AE%B0%E8%80%85%E5%9C%B0%E4%BD%8D.png" rel="attachment wp-att-433559"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/%E6%97%B6%E6%8A%A5%E8%AE%B0%E8%80%85%E5%9C%B0%E4%BD%8D.png?resize=535%2C186" alt="时报记者地位" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/时报记者地位.png?resize=300%2C104 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/时报记者地位.png?resize=768%2C267 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/时报记者地位.png?resize=1024%2C356 1024w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/时报记者地位.png?w=2022 2022w" sizes="(max-width: 535px) 100vw, 535px" data-recalc-dims="1"></a></p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/03/%E9%9A%BE%E9%81%93%E5%A7%93%E5%85%9A%E4%B8%A2%E4%BA%BA%EF%BC%9F%E7%8E%AF%E7%90%83%E6%82%A8%E6%83%B9%E9%BA%BB%E7%83%A6%E4%BA%86/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%99%E5%B0%91%E9%95%AD/?category=18271" rel="tag">余少镭</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%BC%E9%A3%9E%E7%9B%98/?category=18271" rel="tag">叼飞盘</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%AF%E7%90%83%E5%B1%8E%E6%8A%A5/?category=18271" rel="tag">环球屎报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5/?category=18271" rel="tag">环球时报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%B2%BE%E8%B5%B5/?category=18271" rel="tag">精赵</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%AB%98%E7%BA%A7%E9%BB%91/?category=18271" rel="tag">高级黑</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/03/%E5%8D%9A%E5%AE%A2%E5%A4%A9%E4%B8%8B-%E5%85%AD%E7%A5%9E%E7%A3%8A%E7%A3%8A%EF%BC%9A%E7%A6%BB%E5%BC%80%E6%96%B0%E5%8D%8E%E7%A4%BE-%E9%9A%90%E8%BA%AB%E6%97%A7%E6%B1%9F%E6%B9%96/" target="cdt-mirror">博客天下 | 六神磊磊：离开新华社 隐身旧江湖</a>
 </h2>
 <p><div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/%E5%85%AD%E7%A5%9E%E7%A3%8A%E7%A3%8A.jpg?resize=600%2C400" alt="六神磊磊" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/六神磊磊.jpg?resize=300%2C200 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/六神磊磊.jpg?w=640 640w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>磊磊说他是金庸小说里胆子最小的寿南山，被官二代格格恐吓过一次，就乖乖地度过了平凡一生。</p></div>
@@ -571,63 +652,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%9D%8E
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/03/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%87%BA%E5%8F%B0%E7%9B%91%E6%8E%A7%E4%BA%92%E8%81%94%E7%BD%91%E7%9A%84%E6%96%B0%E8%A7%84%E5%AE%9A/" target="cdt-mirror">自由亚洲 | 中国考虑出台监控互联网的新规定</a>
-</h2>
-<p><p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/Screen-Shot-2016-03-29-at-%E4%B8%8A%E5%8D%8811.20.11.png?resize=548%2C352" alt="Screen Shot 2016-03-29 at 上午11.20.11" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/Screen-Shot-2016-03-29-at-上午11.20.11.png?resize=300%2C193 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/Screen-Shot-2016-03-29-at-上午11.20.11.png?w=548 548w" sizes="(max-width: 548px) 100vw, 548px" data-recalc-dims="1"><br>
-图片： 互联网管理部门的警察巡视检查北京一家网吧。 （法新社图片）</p>
-<p>中国大陆当局计划出台新的互联网管理规定，强制中国国内互联网服务商停止为海外网站提供接入服务，这将为中国政府加强对互联网监控提供更多的法律依据。有分析指出，这些规定不仅不利于中国民众自由获得网络信息，也不利于中国的科技创新和经济发展。</p>
-<p>中国官方新华社3月29号报道，这项拟定中的新规定将禁止中国互联网接入在海外注册域名的服务提供商提供的服务，违规者将面临最高3万元人民币罚款。中国工信部近日就《互联网域名管理办法（修订征求意见稿）》向社会公开口求意见。该草案对中国现有《互联网域名管理办法》进行了一系列修正。</p>
-<p>中国大陆如果要全面实这些规定，将使中国这个世界人口第一大国隔绝在很多互联网信息之外。</p>
-<p>总部在美国纽约的美中科技文化交流协会负责人谢家叶博士在接受本台记者电话采访时表示，北京加强互联网的控制并不让他感到意外，</p>
-<p>“这和北京政府最近加强对媒体的控制是一致的。现在新闻媒体都姓党，那么互联网同样也必须和党保持一致。互联网和传统的平面媒体不一样，控制比较难，因此中国政府会不断出台新的规定，试图加强对互联网的控制。”</p>
-<p>报道说，中国政法大学互联网专家朱巍指出，尽管中国实施的审查已经在网上屏蔽外国内容或整个网站，但上述新规是制定一部更完整的互联网内容管理法律的必要中间步骤。朱巍认为，这一举措背后的推动因素是对中国国家和意识形态安全所面临威胁的担忧不断升温，特别是对恐怖主义和非社会主义意识形态所带来影响的担忧。</p>
-<p>谢家叶指出，北京对互联网的控制已经非常严格，很多敏感信息被屏蔽，</p>
-<p>“加强对互联网的控制，导致人民无法自由获得很多有用的信息，这可能使很多在中国工作的外国人以及海龟感到不适应，以前在海外自由获得的信息无法得到，对吸引海外人才造成负面影响。”</p>
-<p>中国经济正处于转型期，互联网的信息自由流通对青年人创业以及服务行业的发展至关重要，谢博士说，</p>
-<p>“中国政府以为，只要不封锁科技信息就不会影响科技创新。其实很多网站你一旦封闭，很多科技信息就不能自由流通，这不仅影响科学研究，而且会对企业的经济转型和产品开发有不利影响。”</p>
-<p>报道说，中国政法大学互联网专家朱巍指出，中国政府拟定的新规定理论上可能使百度(Baidu Inc.)等本土搜索公司面临难题，因为即便是受到高度控制的搜索结果也可能含有海外网站的隐蔽链接。百度发言人郭怡广(Kaiser Kuo)表示，他们将研究新规。若有必要，将向政府提供他们的意见和建议。</p>
-<p>（记者：高山；责编：嘉华）</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/892dicon-listen.png" alt="" data-recalc-dims="1"></p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://github.com/yinghuocho/download/blob/master/firefly-proxy-win-latest.zip?raw=true">这里</a>下载最新翻墙利器萤火虫代理。</p>
-<hr><p><small>© 敏感瓷 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/03/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%87%BA%E5%8F%B0%E7%9B%91%E6%8E%A7%E4%BA%92%E8%81%94%E7%BD%91%E7%9A%84%E6%96%B0%E8%A7%84%E5%AE%9A/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E3%80%8A%E4%BA%92%E8%81%94%E7%BD%91%E5%9F%9F%E5%90%8D%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E4%BF%AE%E8%AE%A2%E5%BE%81%E6%B1%82%E6%84%8F%E8%A7%81%E7%A8%BF%EF%BC%89%E3%80%8B/?category=18271" rel="tag">《互联网域名管理办法（修订征求意见稿）》</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%92%E8%81%94%E7%BD%91%E6%96%B0%E8%A7%84/?category=18271" rel="tag">互联网新规</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%92%E8%81%94%E7%BD%91%E6%B2%BB%E7%90%86/?category=18271" rel="tag">互联网治理</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B7%A5%E4%BF%A1%E9%83%A8/?category=18271" rel="tag">工信部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E5%B0%81%E9%94%81/?category=18271" rel="tag">网络封锁</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/03/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E6%88%91%E4%BB%AC%E5%85%A8%E5%AE%B6%E4%BA%BA%E5%AF%B9%E4%BB%96%E9%9D%9E%E5%B8%B8%E5%A4%B1%E6%9C%9B/" target="cdt-mirror">【图说天朝】“我们全家人对他非常失望”</a>
-</h2>
-<p><p>3月27日，知名媒体人长平在推特发布消息称，习近平公开信事件以来，自己撰文评论了贾葭失踪一事，之后国内亲属因此受到警方骚扰，而自己的一个弟弟更是疑遭扣押，警方对此给予的拘人理由是“祭祖失火”…..29日，长平再度在推特发出其弟张伟与他的一张电子邮件内容截图，以及一封张伟手写的“公开信”，长平认为这应该是其弟遭到警方控制后被迫所作。</p>
-<p><strong>相关阅读：</strong></p>
-<ul><li><a href="http://chinadigitaltimes.net/chinese/2016/03/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0-dw%E4%B8%93%E6%A0%8F%E4%BD%9C%E8%80%85%E9%95%BF%E5%B9%B3%E5%AE%B6%E4%BA%BA%E5%9B%A0%E5%85%B6%E8%AF%84%E8%AE%BA%E8%A2%AB%E5%A4%B1%E8%B8%AA/" target="_blank">德国之声 | DW专栏作者长平家人因其评论“被失踪”</a></li>
-<li><a href="http://chinadigitaltimes.net/chinese/2016/03/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0-%E9%95%BF%E5%B9%B3%EF%BC%9A%E8%B4%BE%E8%91%AD%E5%A4%B1%E8%B8%AA%EF%BC%8C%E7%9D%81%E7%9C%BC%E4%B9%8B%E7%BD%AA/" target="_blank">德国之声 | 长平：贾葭失踪，睁眼之罪</a></li>
-<li><a href="https://chinadigitaltimes.net/chinese/2016/03/%E8%87%AA%E5%B7%B1%E9%83%BD%E4%B8%8D%E4%BF%A1%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%94%E6%AF%9B%E5%8F%AC%E5%94%A4%E6%9C%AF%E4%B9%8B%E9%95%BF%E5%B9%B3%E7%AF%87/" target="_blank">【立此存照】自己都不信：机器五毛召唤术之长平篇</a></li>
-</ul><p><strong>以下为数字时代编辑摘自长平27-29日部分推特内容：</strong></p>
-<p>‏@chang_ping：令人发指！自发表评论公开信事件文章《贾葭失踪，睁眼之罪》后，我在国内的家人和亲属遭到警方广泛的调查、骚扰和威胁。今天下午，我的两个弟弟和一个妹妹在父亲寿宴上被四川省西充县警方绑架，被要求让我停止发表批评中共文章，尤其是DW专栏，否则治罪。家人并没有我的联系方式，我的工作与他们无关。</p>
-<blockquote>
-<p dir="ltr" lang="zh">DW专栏作者长平家人因其评论“被失踪“: 德国之声专栏作者长平称其家人因他批评中国当局的言论而遭到警方非法拘押。长平表示，他谴责中共当局对西方媒体新闻自由的干预，并强调对国家领导人的政治作为进行任何形式的批评，都是公民的言论自由。  <a href="https://t.co/CvCbd7KhTt">https://t.co/CvCbd7KhTt</a></p>
-<p>— DW (中文) (@dw_chinese) <a href="https://twitter.com/dw_chinese/status/714166532746518528">March 27, 2016</a></p></blockquote>
-<p>@chang_ping：四川警方宣称我的家人因为祭祖失火被拘押。既然这样，你们就调查失火好了，为什么逼他们跟我联系？为什么要求我删除文章？失火前一周就开始的调查骚扰又是干什么？国保是管失火案的吗？真有失火，你们就专心调查吧，别神游欧洲了；公正处理吧，我这里没有什么好交换的！</p>
-<p>@chang_ping：看图说话：父亲的寿宴  把这两天一些事情记下来。不知道用失火来解释抓人的警方如何说？</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRns6W4AEDHXt-1.jpg?resize=600%2C776" alt="CerRns6W4AEDHXt" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRns6W4AEDHXt-1.jpg?resize=232%2C300 232w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRns6W4AEDHXt-1.jpg?w=600 600w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRoFcWsAAYo1X-1.jpg?resize=600%2C776" alt="CerRoFcWsAAYo1X" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRoFcWsAAYo1X-1.jpg?resize=232%2C300 232w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRoFcWsAAYo1X-1.jpg?w=600 600w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRoQrW4AA5xWw-1.jpg?resize=600%2C776" alt="CerRoQrW4AA5xWw" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRoQrW4AA5xWw-1.jpg?resize=232%2C300 232w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRoQrW4AA5xWw-1.jpg?w=600 600w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRn3VXEAEW8UF-1.jpg?resize=600%2C776" alt="CerRn3VXEAEW8UF" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRn3VXEAEW8UF-1.jpg?resize=232%2C300 232w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CerRn3VXEAEW8UF-1.jpg?w=600 600w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"></p>
-<p>@chang_ping：我的弟弟聪明，能干，幽默，责任心强，但他和我一样，优点之一是谦虚自知。我为他的事业成功感到骄傲，他也为我的工作而自豪。进了派出所，他就突然觉得可以指点我的文章、评判我的人生了？派出所的警察们，你们觉得这样做合适吗？</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CetLRCrWEAAMbKK.jpg?resize=600%2C1065" alt="CetLRCrWEAAMbKK" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CetLRCrWEAAMbKK.jpg?resize=169%2C300 169w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CetLRCrWEAAMbKK.jpg?resize=577%2C1024 577w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CetLRCrWEAAMbKK.jpg?w=600 600w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"></p>
-<p>@chang_ping：有媒体问我关于“失火”的事，我只能说，在当局控制一切（包括我的家人）的情况下，我无力独立调查。可怕的不是不知道真相，而是无法知道真相。警察一再把我弟弟作为人质来和我谈判，我只能说他们不是合格的警察。</p>
-<blockquote><p>中国四川地方派出所用作者亲人作人质，要挟”德国之声”删除<a href="https://twitter.com/chang_ping">@chang_ping</a> 长平的文章《贾葭失踪 睁眼之罪》 <a href="https://t.co/rFUokUWzqo">pic.twitter.com/rFUokUWzqo</a></p>
-<p>— 张淼zhangmiao (@blumengirl1) <a href="https://twitter.com/blumengirl1/status/714459014906712064">March 28, 2016</a></p></blockquote>
-<p>@chang_ping：我来帮你们发布吧，写得太好了，值得我弟弟学习。你们把人控制起来，想他干什么就干什么，然后还以为世人都会相信这套表演？可是，你们这不是自我暴露吗？</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CeurAmqWIAEVsOc.jpg?resize=585%2C438" alt="CeurAmqWIAEVsOc" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CeurAmqWIAEVsOc.jpg?resize=300%2C225 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/03/CeurAmqWIAEVsOc.jpg?w=585 585w" sizes="(max-width: 585px) 100vw, 585px" data-recalc-dims="1"></p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/03/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E6%88%91%E4%BB%AC%E5%85%A8%E5%AE%B6%E4%BA%BA%E5%AF%B9%E4%BB%96%E9%9D%9E%E5%B8%B8%E5%A4%B1%E6%9C%9B/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%89%E4%B8%AA%E8%87%AA%E4%BF%A1/?category=18271" rel="tag">三个自信</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%89%B9%E5%8B%92/?category=18271" rel="tag">习特勒</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E4%BF%9D%E8%AD%A6%E5%AF%9F/?category=18271" rel="tag">国保警察</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94%E5%80%8D/?category=18271" rel="tag">好五倍</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%97%A0%E7%95%8C%E6%96%B0%E9%97%BB%E8%BD%AC%E5%8F%91%E5%80%92%E4%B9%A0%E5%85%AC%E5%BC%80%E4%BF%A1/?category=18271" rel="tag">无界新闻转发倒习公开信</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%BA%E5%99%A8%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">机器五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%BF%9E%E5%9D%90/?category=18271" rel="tag">连坐</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%95%BF%E5%B9%B3/?category=18271" rel="tag">长平</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -639,7 +663,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%89%E4%B8%AA
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2tnzki5qovk8o.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dgyqr055mfays.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -649,5 +673,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%89%E4%B8%AA
                 <td></td>
                 
         
-        <td><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>

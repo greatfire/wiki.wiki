@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">“私募一哥”的覆灭（一）：徐翔其人</a>
+</h2>
+<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">私募一哥的覆灭（一）：徐翔其人</a>
 </h2>
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30db-sharp/" target="nyt-mirror">富士康35亿美元收购夏普多数股份</a>
-</h2>
-<p>富士康科技集团与夏普达成协议，将收购这家负债的日本公司的多数股份。根据协议，富士康将出资3890亿日元，约合35亿美元，购入夏普66%的股份。                Yuya Shino/Reuters                夏普债务缠身，但一支日本政府支持的基金想要收购夏普，使其加入一个液晶面板生产商的集团公司。                富士康科技集团终于与夏普达成协议，将收购这家负债的日本公司的多数股份。两家公司周三公布了这个决定。收购协议经历了几个月漫长而有戏剧性的谈判，而且富士康董事长郭台铭对夏普这个日本品牌感兴趣已有很多年。2013年，郭台铭提出购买夏普股份，未...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30db-sharp/" target="nyt-mirror">富士康35亿美元收购夏普终于成交</a>
 </h2>
 <p>富士康科技集团与夏普达成协议，将收购这家负债的日本公司的多数股份。根据协议，富士康将出资3890亿日元，约合35亿美元，购入夏普66%的股份。                Yuya Shino/Reuters                夏普债务缠身，但一支日本政府支持的基金想要收购夏普，使其加入一个液晶面板生产商的集团公司。                富士康科技集团终于与夏普达成协议，将收购这家负债的日本公司的多数股份。两家公司周三公布了这个决定。收购协议经历了几个月漫长而有戏剧性的谈判，而且富士康董事长郭台铭对夏普这个日本品牌感兴趣已有很多年。2013年，郭台铭提出购买夏普股份，未...</p>
 <p>
