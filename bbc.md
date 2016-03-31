@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_qatar_2022_forced_labour" target="bbc-mirror">2022年卡塔尔世界杯球场建设涉“强迫劳动”</a>
+</h2>
+<p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_ni_yulan_american_award" target="bbc-mirror">中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
 <p>美国国务院于本周颁发2016年国际妇女勇气奖。得奖者之一、北京维权律师倪玉兰原本计划前往华盛顿领奖，但她表示被中国政府拒绝发放护照。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160330_focusonchina_xijinping_obama" target="bbc-mirror">透视中国：今年首次“习奥会”会有多少成果？</a>
 </h2>
 <p>去年被官媒称赞“周游世界”的中国国家主席习近平在猴年继续展开外交攻势。在本周访问完捷克后，习近平将再赴华盛顿出席世界核安全峰会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_foxconn_sharp_finalises" target="bbc-mirror">台湾鸿海收购日本夏普终于成交</a>
-</h2>
-<p>台湾鸿海集团宣布，此前陷入收购困境的日本电子巨头夏普公司的计划最终敲定细节。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
