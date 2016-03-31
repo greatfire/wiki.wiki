@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_technology_fbi_apple_iphone_crime" target="bbc-mirror">美国FBI将为警方解开另一部iPhone手机</a>
+</h2>
+<p>在本周成功解锁一部iPhone手机后，美国联邦调查局（FBI）称将为警方解开另一部手机。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160331_tw_letter_xiaodengpao_comforting_whom" target="bbc-mirror">台湾来鸿：为“小灯泡”讨公道抚慰了谁？</a>
 </h2>
 <p>台湾的台北市内湖区一个昵称“小灯泡”的4岁小女孩被人随机杀害，社会的反应是抚慰了谁的心？带给了谁安慰？</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>演员柳岩作为伴娘被包括伴郎在内的男士差点扔到水中，引发中国网民对“闹伴娘”习俗的讨论。柳岩的经纪人接受BBC中文网的专访。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国称“勿指手划脚”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_hinkley_point_plant_against" target="bbc-mirror">英国欣克利角核电项目遭遇新的反对声音</a>
 </h2>
 <p>代表法国CFE-CGC工会组织的董事会成员塔克西勒（Christian Taxil）说，实施这项耗资180亿英镑计划的条件并不成熟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bbcchinese_email_news" target="bbc-mirror">广而告之：BBC中文网“电邮新闻”停止发送</a>
-</h2>
-<p>各位BBC中文网的网友们：从2016年3月31日起，BBC中文将不再发送“电邮新闻”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
