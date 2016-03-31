@@ -63,7 +63,7 @@
 </h2>
 <p>英国钢铁业面对倒闭压力，批评者认为英国同中国发展特殊贸易关系造成了钢铁业的困境。英国政府受到失业压力造成的压力，中国政府去产能的同时还担心社会稳定问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔下调中国评级展望下调至“负面”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国国务院于本周颁发2016年国际妇女勇气奖。得奖者之一、北京维权律师倪玉兰原本计划前往华盛顿领奖，但她表示被中国政府拒绝发放护照。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_nuclear_summit_washington" target="bbc-mirror">核安全峰会：英美核废料协议“帮助对抗癌症”</a>
 </h2>
