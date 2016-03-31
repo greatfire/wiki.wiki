@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_nuclear_summit" target="bbc-mirror">核安全峰会：美中讨论朝鲜南海等议题</a>
+</h2>
+<p>美国总统奥巴马表示，他和中国国家主席习近平都承诺，致力推动朝鲜半岛的无核化，他计划与习近平讨论人权、网络安全与南海议题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_italy_nurse_murder" target="bbc-mirror">意大利女护士涉嫌谋杀13名患者被捕</a>
+</h2>
+<p>这名55岁的女性嫌疑人的工作地点是意大利西海岸小城皮奥恩比诺一家医院的重症监护病房，负责麻醉工作。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_sea_military" target="bbc-mirror">南海争议：白宫称各国都应接受非军事化原则</a>
 </h2>
 <p>美国白宫副国家安全顾问罗兹在华盛顿核安全峰会期间表示，南海纷争各国都应该一视同仁接受非军事化原则，无论各国的领土主张是什么。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>在网传涉嫌诈骗被抓后，备受争议的“中国首善”陈光标对BBC中文网表示，这个传言“不实”，并称自己被访时正在上海前往南京的高铁上。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160331_tw_letter_xiaodengpao_comforting_whom" target="bbc-mirror">台湾来鸿：为“小灯泡”讨公道抚慰了谁？</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>救援人员目前仍在徒手挖掘据信被埋在垮塌高架桥下的数十人，目前确认14人死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_analysis_uk_china_steel_controversy" target="bbc-mirror">英中钢铁业困境：国有化、去产能、保就业？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160331_fooc_syria_pigeons" target="bbc-mirror">记者来鸿：叙利亚赛鸽成“难民”一路惊险</a>
 </h2>
 <p>叙利亚危机爆发以来，许多人不得不忍痛割爱，卖掉赛鸽换食物养活家人。但是辛迪却斥资几十万美元挽救这些著名的赛鸽。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_korea_china_war_remains" target="bbc-mirror">朝鲜战争阵亡中国志愿军遗骸运返回国</a>
-</h2>
-<p>朝鲜战争结束逾六十年后，36名在韩国阵亡中国志愿军的遗骸将被运返归国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_qatar_2022_forced_labour" target="bbc-mirror">2022年卡塔尔世界杯球场建设涉“强迫劳动”</a>
-</h2>
-<p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
