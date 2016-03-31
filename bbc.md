@@ -39,13 +39,13 @@
 </h2>
 <p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国警告“勿指手划脚”</a>
 </h2>
 <p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160331_press_review_steel_controversy" target="bbc-mirror">英媒：与中国抗争是拯救钢铁行业的唯一之道</a>
 </h2>
