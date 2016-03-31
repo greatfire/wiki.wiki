@@ -17,6 +17,155 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1INbl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">记者高瑜假释后首次接受媒体采访</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）因"泄露国家机密"被判刑的记者高瑜本周四首次接受媒体采访。高瑜案曾引起国际社会广泛关注，这是她因健康原因被监外执行后，首次面向媒体。</p>
+<p>
+现年72岁的资深记者高瑜去年被控对外泄露了一份中共警告多党制民主"危害性"的文件。为此她被关押了18个月。年逾古稀的高瑜患有包括心脏病在内的多种疾病。今年早些时候，她的刑期被从七年减至五年，并以健康原因获准监外执行。当时，中国官方的新华社报道称，高瑜是因为有"悔罪表现"而被减刑的。</p>
+<p>
+但周四高瑜在家中对法新社表示，任何有关她认罪、悔罪的说法都是"笑话"。她还说，当局禁止她前往德国接受治疗。</p>
+<p>
+高瑜说，这一切都是"中国式的讨价还价"，中国当局禁止她公开讨论她的案情，并以此作为她获得假释的条件。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19156993/19134128" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134128_401,00.jpg" alt="China Deutschland Joachim Gauck spricht mit Menschenrechtsanwälten in der Botschaft in Peking" title="德国总统高克同高瑜律师会谈"></a>
+<p>德国总统高克同高瑜律师会谈</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E8%B5%B4%E5%BE%B7%E5%B0%B1%E5%8C%BB%E5%8F%97%E9%98%BB/a-19028010" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜赴德就医受阻</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德新社报道，中国记者高瑜已办好赴德国看病的签证，但中国当局一直都没有对高瑜递交要求赴德看病的申请给予答复。律师透露，依照法规，正处于保外就医、监外执刑状态的高瑜，就算离开居住地也需要监管部门批准，遑论出国。 (05.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E6%94%B9%E5%88%A45%E5%B9%B4%E6%9A%82%E4%BA%88%E7%9B%91%E5%A4%96%E6%89%A7%E8%A1%8C/a-18877419" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案二审改判5年，暂予监外执行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据新华社消息，在北京高级人民法院本周四（11月26日）对高瑜的刑期从一审的7年改判为5年后，北京市第三中级人民法院宣布因确认高瑜患有严重疾病，决定对她暂予监外执行。律师尚宝军表示，高瑜目前已经离开看守所。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E7%A7%8D%E5%AE%BD%E6%81%95%E5%B9%B6%E9%9D%9E%E5%B9%B3%E5%8F%8D/a-18878810" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：一种“宽恕”，并非平反</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>先是再次强调其罪名，然后又允许她监外执行：对于中国记者高瑜而言，这是一个好消息。而德国之声记者冯海音认为，回味这一“好消息”，却令人感到苦涩。 (26.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+高瑜说她之所以决定接触媒体是因为城管人员周四试图拆除她住宅的一部份，并殴打了她的儿子。目前，法新社尚无法证实该事件的细节，但网上公布的照片上可以看到大批警员包围了高瑜在北京的住宅。</p>
+<p>
+高瑜同时说，获得假释后她没有任何经济来源，已无法支付医疗费用。高瑜被捕前曾为德国之声撰稿。德国方面曾就高瑜的问题同中国官方有过交涉。高瑜说："德国给了我签证，并为我买了机票。但当局说我在保外就医期间不得离境。"法新社目前尚未获得北京警方就此的回应。</p>
+<p>
+作为联合国教科文组织世界新闻自由奖的获得者，高瑜长期坚持对中国共产党的专制统治提出批评。1989年，天安门学生运动遭镇压后，高瑜首次被捕入狱。90年代，高瑜再次以所谓"泄露国家机密罪"被判处六年监禁。</p>
+<p>
+去年四月，北京一家法庭指控高瑜泄露了中共的"九号文件"。这份据称发布于2013年并在网络上广泛流传的文件，禁止人们讨论普世价值以及对中共历史事件提出批评。国际人权组织对高瑜被判刑提出强烈谴责，华盛顿呼吁北京立即释放高瑜，而欧盟则要求北京重新审理高瑜一案。</p>
+<p>
+2012年，中国国家主席习近平上台以来，对反对派人士展开了大规模的打压行动。数百名律师，维权人士以及学者被逮捕，数十人被判刑。总部设在法国的记者无疆界组织在其2015年度新闻自由全球排行榜上，中国排在总共180个国家的第176位。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1INcI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会 奥巴马会晤习近平</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 奥巴马表示，尽管在南海局势依然紧张，美国方面欢迎一个和平而强大的中国。他说，他与习近平都将努力促成朝鲜半岛无核化；此外，他还与习近平讨论人权、网络安全、海洋领土争端等议题。而习近平则表示，尽管中美两国在某些领域存在分歧，但在朝鲜问题上正在有效地开展合作。</p>
+<p>
+稍早前，奥巴马还与日韩首脑举行了会晤。奥巴马表示，"我们在应对朝鲜挑衅问题上的立场是一致的；我们认识到我们的安全紧密关联。"</p>
+<p>
+韩国总统朴槿惠则警告称，如果朝鲜继续其挑衅行为，将面临进一步的孤立、更为严厉的制裁。她还指出，韩、美、日三国首脑就朝鲜问题进行会晤，这一行为已经具有"重大意义"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157026/19157007" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157007_404,00.jpg" alt="Nuklear-Gipfel in Washington" title="奥巴马先与日韩首脑举行了会晤"></a>
+<p>奥巴马先与日韩首脑举行了会晤</p>
+</div> <p>
+<b>朝核问题依然是焦点</b></p>
+<p>
+本周四、周五，核安全峰会在美国首都华盛顿召开。约50个国家和政府首脑及国际组织代表将参与讨论如何减少核物资和保证其安全。对核材料、核设施加强监管的措施，旨在降低恐怖分子获取核材料的可能性。</p>
+<p>
+不过，尽管本年度的峰会将重点讨论恐怖主义、"伊斯兰国"等议题，朝鲜半岛核问题依然是各方关注的焦点。尤其是今年1月以来，朝鲜连续进行核武器试验、导弹试验，更是加剧了外界的担忧。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%A8%E9%87%8E%E5%85%9A%E8%A6%81%E6%B1%82%E5%BE%B7%E5%9B%BD%E6%97%A0%E6%A0%B8%E5%8C%96/a-19153239" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在野党要求德国无核化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>华盛顿第四届国际核安全峰会召开之际，德国在野党-左翼党和绿党要求联邦政府做出努力，使德国境内没有核武器。
+(31.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E7%9C%8B%E7%82%B9%E9%80%90%E4%B8%AA%E6%95%B0/a-19153114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 看点逐个数</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四的核安全峰会上，朝鲜核问题、如何避免核材料落入恐怖分子手中等成为重点话题。另外，峰会期间的奥习会和俄罗斯缺席也受到关注。 (31.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E4%B8%8D%E4%BB%85%E8%B0%88%E6%A0%B8%E4%B9%9F%E8%B0%88%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7/a-19147282" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会不仅谈核也谈南中国海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周，第四届核安全峰会将在美国华盛顿举行。届时美国总统奥巴马将同包括中国、日本、韩国等国在内的亚洲一系列国家领导人举行会晤。 (29.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2016%E5%B9%B4%E9%A6%96%E6%AC%A1%E5%A5%A5%E4%B9%A0%E4%BC%9A%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98/a-19138185" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年首次“奥习会”聚焦朝核问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平即将赴美参加核安全峰会。届时朝鲜半岛的核安全问题将是2016年第一次“奥习会”所关注的话题。 (24.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+中国对朝鲜的影响力，则是奥巴马与习近平在峰会上会晤的核心议题。会前，白宫方面就表示，奥巴马总统还将利用此次会谈，向习近平表达美方对中国人权状况以及南海争端的担忧。</p>
+<p>
+尽管美中之间摩擦分歧不断，但是美国方面依然为中国此前对制裁朝鲜投了赞成票而感到鼓舞。现在，美国正在向中国施压，切实履行其对朝制裁义务。</p>
+<p>
+<b>美中关系</b></p>
+<p>
+不过，白宫方面也表示，美中两国首脑会晤中，并不会过多涉及拟在韩国部署的萨德反导系统。美韩两国强调，萨德反导系统是用来应对朝鲜的导弹威胁，但是中国则对此表示担心，指出其雷达覆盖范围包括中国领土。俄罗斯也反对在韩国部署该系统。</p>
+<p>
+朝鲜方面近期则依然高调谴责美国与韩国，警告称朝鲜会在任何时候对韩国、甚至美国本土进行先发制人的打击。</p>
+<p>
+数年前，美国总统奥巴马曾公布战略，意图在亚洲进一步拓展美国的影响力，即"重返亚洲"战略。但是，近年来发生在中东地区的战乱、以及朝鲜半岛持续紧张的局势打乱了奥巴马的布署。而在美中关系方面，尽管两国已经就气候保护达成了协议，但是在经贸方面，两国依然面临不少分歧。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INXN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔将中国评级展望下调至负面</a>
 </h2>
 <p>
@@ -927,58 +1076,6 @@ rechts
 <p>批评人士认为，无论中方短期承诺的投资有多高，都将在中期内损害捷克的新务实主义政策。布拉格电视台一位主持人在采访捷克文化部长赫尔曼（Daniel Herrmann）时问到政府是否会出于对经济利益的考虑而忽略人权问题时，赫尔曼坦率的表示：“我担心情况会是这样，对此我表示</p>
 <p>
 许多捷克人也对国家外交政策的新路线表示反对。中国国家主席习近平的此次访问伴随着示威者的抗议，一些布拉格市民在窗户上挂起西藏旗帜。这一情形可以追溯到哈维尔总统执政的时期：哈维尔担任总统期间，曾多次接见达赖喇嘛。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IM1N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海南前副省长冀文林被判刑12年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）冀文林被认为是周永康的心腹之一，后者曾统管中国国内安全事务，在国家主席习近平的反腐运动中被扳倒。</p>
-<p>
-习近平警告说，严重的腐败问题已经威胁到共产党的生死存亡。在过去三年中，习在党政军以及国有企业内针对奢靡成风的高级官员发起了反腐运动。</p>
-<p>
-据新华社公布的消息，针对冀文林的调查早在2014年就已经开始。他利用职务之便为个人以及多家公司谋取利益，非法所得和收受的贿赂总计2040万元人民币。</p>
-<p>
-根据冀文林的官方履历，周永康在担任四川省委书记以及公安部长等职务时，冀曾在其手下任职。去年六月，周永康被判处无期徒刑。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19150893/18512158" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18512158_404,00.jpg" alt="China Zhou Yongkang ehemaliger Polizeichef " title="2015年6月周永康在审判席上"></a>
-<p>2015年6月周永康在审判席上</p>
-</div> <p>
-周永康多个主要心腹在反贪运动中被抓捕。2015年10月12日中石油原董事长蒋洁敏、四川原省委副书记李春诚分别被判处16年和13年徒刑。今年1月12日周的另一名昔日下属公安部副部长李东生被判处有期徒刑15年。此外，曾在周永康手下任职的河北省委书记周本顺也于2015年7月被中纪委带走调查，当年10月最高人民检察院宣布对周本顺涉嫌受贿问题依法立案调查。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IM0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“双英会”姗姗来迟 未谈到“九二共识”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据香港端传媒报道，马英九与蔡英文在会晤中就外交、能源、教育、年金以及南海等议题交换了意见。据悉，今年1月16日台湾大选结束后，马英九多次向蔡英文提出会面邀请，但直到3月下旬双方才达成共识。台湾媒体评价此次"双英会""姗姗来迟"。</p>
-<p>
-此次"双英会"采取闭门会谈的形式进行。总统府方面的陪同人员包括总统府秘书长曾永权、总统府副秘书长萧旭岑、总统府发言人陈以信。蔡英文方面的陪同人员包括政权交接小组共同召集人吴钊燮、民进党副秘书长刘建忻、民进党新闻与舆情部主任黄重谚。</p>
-<p>
-台湾风传媒报道说，总统府发言人陈以信在会后召开的媒体会上表示，马英九谈及南海议题时向蔡英文表示，希望民进党在此议题上不要缺席。蔡英文回应称，虽然部分民进党立委和学者有不同看法，但民进党对南海议题的立场以党中央为准，希望马英九不要误判。</p>
-<p>
-据《苹果日报》报道，民进党秘书长吴钊燮在"双英会"结束后举行新闻发布会说，蔡英文同马英九的对话持续一个小时。"马总统本来还要提两岸，但时间已到了，这方面就没再多做讨论"。</p>
-<p>
-总统府秘书长曾永权也在会后向媒体表示，马英九在会谈快结束时表示，对于两岸关系，"马政府的立场和原则，大家都很清楚"，蔡英文也未做出任何回应。曾永权表示，"双英会"上并未出现"九二共识"等字眼。</p>
-<p>
-蔡英文赢得总统大选后，中国大陆方面多次要求蔡英文承认"九二共识"。蔡英文接受《中国时报》专访时公开呼吁中国大陆在她就任总统前"再展现一些善意"。中国国台办主任张志军旋即在博鳌论坛上回应说，表达对"九二共识"的坚持就是大陆的善意。他还说，希望听到蔡英文对"两岸关系的性质是什么"的答案。</p>
-<p>
-昨天（3月29日）张志军在参加海协会召开的第3届理事会第3次会议上再次表示，"蔡英文只要确认两岸关系的性质是'同属一个国家'，其他的都可以坐下来谈，'球在台湾手上'"。</p>
-<p>
-"双英会"举行前一天，台湾陆委会还公布了有关两岸关系的最新民调。民调结果显示，台湾81.9%的民众支持政府持续坚持在中华民国宪法构架下，维持台海两岸"不统、不独、不武"的现状。78.6%的受访者认为，如果大陆正视两岸分治现实及尊重台湾民意，将有助于两岸关系良性发展。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
