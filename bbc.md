@@ -117,7 +117,7 @@
 </h2>
 <p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_vid_ni_yulan_american_award" target="bbc-mirror">视频：中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
