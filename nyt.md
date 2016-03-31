@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160331/c31prexy/" target="nyt-mirror">大选年反华言论如潮，阴云笼罩中美峰会</a>
+</h2>
+<p>习近平再次访美之际，正值美国总统选举鏖战正酣，两党候选人争着向中国放出狠话。相比之下，奥巴马可能是中国人所能遇到的最友善的美国总统了。                Jonathan Ernst/Reuters                习近平将出席核安全峰会。图为本周三他抵达华盛顿附近的安德鲁斯空军基地时，安全人员在他的车旁走动。                 华盛顿——在2008年竞选总统的时候，奥巴马拒绝抨击中国，这令他在众候选人中显得不同。但奥巴马的潜在继任者全都没有表现出类似的克制态度。有些竞选者，比如唐纳德·J·特朗普(Donald J. Trump)，正在对北京发起无所顾忌...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160331/c31chinaseas/" target="nyt-mirror">危险的寒暄：当中美战舰在南海遭遇</a>
 </h2>
 <p>美国海军巡洋舰切斯劳维尔号驶入南海争议水域后，发现自己被中国军舰尾随。警报声大作，船员就位。中英文的反复呼叫终于换来对方的一声应答......                Bryan Denton for The New York Times                美国海军巡洋舰切斯劳维尔号在南海上航行时，船员们在飞行甲板上清洗一架MH-60。                                    Bryan Denton for The New York Times                    在切斯劳维尔号遇到一艘中国军舰时，25岁的英塞恩·安东尼·吉安...</p>
@@ -141,12 +147,6 @@
 <p>收购夏普是富士康巩固与苹果关系的最重大举措。富士康曾是苹果最重要的供应商，但那个时代正在过去。买下夏普，不仅意味着抓牢苹果，也抓住了全球电子产业的供应链。                Bobby Yip/Reuters                在深圳富士康工厂工作的工人们。富士康在这里雇佣了10万名工人。                                    Gilles Sabrie for The New York Times                    在郑州，值晚班的工人们正离开富士康工厂。正如同中国本身一样，在台湾的富士康正尝试从基础制造上升到更高端...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">访谈：北京女孩的奥运梦想在纽约成真</a>
-</h2>
-<p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                    26岁的吴玥今年将会披上美国队球衣，...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
