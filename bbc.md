@@ -57,25 +57,25 @@
 </h2>
 <p>洪秀柱正式成为国民党首位女主席，她提出很多改革期盼让党重生。但另一方面，她面对的重担更多。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海防空识别区</a>
 </h2>
 <p>美国官员担心，国际法庭可能在未来几个星期就南中国海主权纠纷做出裁决，这有可能促使中国像在东海一样在南海设立防空识别区。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海设防空识别区</a>
 </h2>
 <p>美国官员担心，国际法庭可能在未来几个星期就南中国海主权纠纷做出裁决，这有可能促使中国像在东海一样在南海设立防空识别区。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160330_egypt_plane_hijacker" target="bbc-mirror">埃航劫机案：埃及要求引渡嫌疑人</a>
 </h2>
 <p>埃及检察官说，埃及要求引渡被指周二劫持一架客机的男子。埃及检察官说，应该依照1996年的双边引渡条约把穆斯塔法交给埃及。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/03/160330_vid_japan_mia" target="bbc-mirror">视频：忍者和女潜水员能否振兴日本经济？</a>
 </h2>
