@@ -180,7 +180,7 @@ Bobs国际评委会英语组成员，<a href="https://globalvoices.org/">"全球
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMYh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权组织重申须加大对卡塔尔施压</a>
 </h2>
