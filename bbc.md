@@ -81,7 +81,7 @@
 </h2>
 <p>演员柳岩作为伴娘被包括伴郎在内的男士差点扔到水中，引发中国网民对“闹伴娘”习俗的讨论。柳岩的经纪人接受BBC中文网的专访。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国称“勿指手划脚”</a>
 </h2>
