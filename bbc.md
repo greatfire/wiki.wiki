@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜战争结束逾六十年后，36名在韩国阵亡中国志愿军的遗骸将被运返归国。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_qatar_2022_forced_labour" target="bbc-mirror">2022年卡塔尔世界杯球场建设涉“强迫劳动”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>罗马尼亚共产党统治时期的一名监狱指挥官以反人类罪被判处20年监禁，他被控对103名政治犯死亡负责。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_hinkley_point_plant_against" target="bbc-mirror">英国欣克利角核电项目遭遇新的反对声音</a>
 </h2>
