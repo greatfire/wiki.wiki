@@ -75,7 +75,7 @@
 </h2>
 <p>在网传涉嫌诈骗被抓后，备受争议的“中国首善”陈光标对BBC中文网表示，这个传言“不实”，并称自己被访时正在上海前往南京的高铁上。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160331_tw_letter_xiaodengpao_comforting_whom" target="bbc-mirror">台湾来鸿：为“小灯泡”讨公道抚慰了谁？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>救援人员目前仍在徒手挖掘据信被埋在垮塌高架桥下的数十人，目前确认14人死亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_analysis_uk_china_steel_controversy" target="bbc-mirror">英中钢铁业困境：国有化、去产能、保就业？</a>
 </h2>
