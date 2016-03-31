@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_france_labour_reform_protests" target="bbc-mirror">法国数十万人示威游行抗议劳工改革计划</a>
+</h2>
+<p>法国政府说，改革计划会使得解雇工人更为容易，将促使企业雇佣更多的员工，从而促进经济的发展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_nuclear_summit" target="bbc-mirror">核安全峰会：美中讨论朝鲜南海等议题</a>
 </h2>
 <p>美国总统奥巴马表示，他和中国国家主席习近平都承诺，致力推动朝鲜半岛的无核化，他计划与习近平讨论人权、网络安全与南海议题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_italy_nurse_murder" target="bbc-mirror">意大利女护士涉嫌谋杀13名患者被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160331_press_review_steel_controversy" target="bbc-mirror">英媒：与中国抗争是拯救钢铁行业的唯一之道</a>
 </h2>
 <p>英国《每日电讯报》刊登该报国际商业事务编辑评论文章认为，中英之间的特殊关系危及英国钢铁行业的存亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160331_fooc_syria_pigeons" target="bbc-mirror">记者来鸿：叙利亚赛鸽成“难民”一路惊险</a>
-</h2>
-<p>叙利亚危机爆发以来，许多人不得不忍痛割爱，卖掉赛鸽换食物养活家人。但是辛迪却斥资几十万美元挽救这些著名的赛鸽。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
