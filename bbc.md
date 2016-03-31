@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160331_fooc_syria_pigeons" target="bbc-mirror">记者来鸿：叙利亚赛鸽成“难民”一路惊险</a>
+</h2>
+<p>叙利亚危机爆发以来，许多人不得不忍痛割爱，卖掉赛鸽换食物养活家人。但是辛迪却斥资几十万美元挽救这些著名的赛鸽。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_korea_china_war_remains" target="bbc-mirror">朝鲜战争阵亡中国志愿军遗骸运返回国</a>
 </h2>
 <p>朝鲜战争结束逾六十年后，36名在韩国阵亡中国志愿军的遗骸将被运返归国。</p>
@@ -28,6 +34,12 @@
 <p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_vid_ni_yulan_american_award" target="bbc-mirror">视频：中国维权人士倪玉兰“被阻止”出境领奖</a>
+</h2>
+<p>美国国务院3月29日颁发2016年国际妇女勇气奖。得奖者之一的倪玉兰因当局拒发护照未能到场领奖。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_ni_yulan_american_award" target="bbc-mirror">中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bangladesh_philippines_chinese_charge" target="bbc-mirror">孟加拉央行被盗巨款流入菲律宾华人赌场</a>
 </h2>
 <p>在马尼拉举行的听证调查认定，孟加拉国央行被盗的8100万美元流入了菲律宾赌场洗钱是两个中国人所为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160330_fooc_mexico_bribe_culture" target="bbc-mirror">记者来鸿：墨西哥的“腐败文化”迷宫</a>
-</h2>
-<p>在墨西哥，腐败存在于从达官贵人到贩夫走卒的社会各层。行贿更容易办事。腐败文化无所不在，防不胜防。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_philippines_macos_jewery" target="bbc-mirror">菲律宾反腐：网展前第一夫人珠宝“打击腐败”</a>
-</h2>
-<p>菲律宾政府在网上虚拟展出前第一夫人伊梅尔达·马科斯曾经拥有的珠宝，称借此辅助该国打击贪污腐败的运动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
