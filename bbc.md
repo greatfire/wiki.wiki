@@ -21,7 +21,13 @@
 </h2>
 <p>在本周成功解锁一部iPhone手机后，美国联邦调查局（FBI）称将为警方解开另一部手机。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_south_africa_zuma_constitution" target="bbc-mirror">南非法庭裁定总统祖马公帑私用“违宪”</a>
+</h2>
+<p>南非最高法庭要求财政部在两个月内统计出总统祖马必须偿还的公款金额。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160331_tw_letter_xiaodengpao_comforting_whom" target="bbc-mirror">台湾来鸿：为“小灯泡”讨公道抚慰了谁？</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔将中国评级展望下调至“负面”</a>
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>朝鲜战争结束逾六十年后，36名在韩国阵亡中国志愿军的遗骸将被运返归国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_qatar_2022_forced_labour" target="bbc-mirror">2022年卡塔尔世界杯球场建设涉“强迫劳动”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_romania_communist_trial" target="bbc-mirror">罗马尼亚前共党官员反人类罪获刑20年</a>
 </h2>
 <p>罗马尼亚共产党统治时期的一名监狱指挥官以反人类罪被判处20年监禁，他被控对103名政治犯死亡负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_hinkley_point_plant_against" target="bbc-mirror">英国欣克利角核电项目遭遇新的反对声音</a>
-</h2>
-<p>代表法国CFE-CGC工会组织的董事会成员塔克西勒（Christian Taxil）说，实施这项耗资180亿英镑计划的条件并不成熟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
