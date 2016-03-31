@@ -81,7 +81,7 @@
 </h2>
 <p>马来西亚的政界人士颜炳寿（Gan Ping Sieu）首次听到总理纳吉布让亿万美元转入自己银行的私人账户的时候，他觉得这个新闻令人难以置信。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_philippines_submarines_china_row" target="bbc-mirror">同中国南海争端持续 菲律宾考虑购买潜艇</a>
 </h2>
