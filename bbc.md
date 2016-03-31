@@ -21,7 +21,7 @@
 </h2>
 <p>在本周成功解锁一部iPhone手机后，美国联邦调查局（FBI）称将为警方解开另一部手机。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_south_africa_zuma_constitution" target="bbc-mirror">南非法庭裁定总统祖马公帑私用“违宪”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国国务院3月29日颁发2016年国际妇女勇气奖。得奖者之一的倪玉兰因当局拒发护照未能到场领奖。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_ni_yulan_american_award" target="bbc-mirror">中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
