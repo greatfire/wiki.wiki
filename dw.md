@@ -46,7 +46,7 @@ Bobs国际评委会英语组成员，<a href="https://globalvoices.org/">"全球
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMcI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">无缘颁奖典礼  倪玉兰被阻赴美领奖</a>
 </h2>
@@ -215,7 +215,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMUb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚会议：联合国失望但不灰心</a>
 </h2>
