@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_korea_china_war_remains" target="bbc-mirror">朝鲜战争阵亡中国志愿军遗骸运返回国</a>
+</h2>
+<p>朝鲜战争结束逾六十年后，36名在韩国阵亡中国志愿军的遗骸将被运返归国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_qatar_2022_forced_labour" target="bbc-mirror">2022年卡塔尔世界杯球场建设涉“强迫劳动”</a>
 </h2>
 <p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_philippines_macos_jewery" target="bbc-mirror">菲律宾反腐：网展前第一夫人珠宝“打击腐败”</a>
 </h2>
 <p>菲律宾政府在网上虚拟展出前第一夫人伊梅尔达·马科斯曾经拥有的珠宝，称借此辅助该国打击贪污腐败的运动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/03/160330_focusonchina_xijinping_obama" target="bbc-mirror">透视中国：今年首次“习奥会”会有多少成果？</a>
-</h2>
-<p>去年被官媒称赞“周游世界”的中国国家主席习近平在猴年继续展开外交攻势。在本周访问完捷克后，习近平将再赴华盛顿出席世界核安全峰会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

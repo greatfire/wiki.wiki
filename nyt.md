@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">私募一哥的覆灭（一）：徐翔其人</a>
+</h2>
+<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160330/tc30well-sitting/" target="nyt-mirror">久坐易早逝，赶紧站起来（英文）</a>
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30db-sharp/" target="nyt-mirror">富士康35亿美元收购夏普终于成交</a>
 </h2>
 <p>富士康科技集团与夏普达成协议，将收购这家负债的日本公司的多数股份。根据协议，富士康将出资3890亿日元，约合35亿美元，购入夏普66%的股份。                Yuya Shino/Reuters                夏普债务缠身，但一支日本政府支持的基金想要收购夏普，使其加入一个液晶面板生产商的集团公司。                富士康科技集团终于与夏普达成协议，将收购这家负债的日本公司的多数股份。两家公司周三公布了这个决定。收购协议经历了几个月漫长而有戏剧性的谈判，而且富士康董事长郭台铭对夏普这个日本品牌感兴趣已有很多年。2013年，郭台铭提出购买夏普股份，未...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lifestyle/20160330/t30questions-callout/" target="nyt-mirror">13个问题不够，结婚前你还需要了解对方什么？</a>
-</h2>
-<p>结婚前确定双方性情相投、人生方向一致，才能保证婚后不出现问题。你一定要在婚前问清楚对方什么？欢迎告诉我们。这里还收集了一些来自其他读者的“必谈话题”。                Julia Rothman                                 结婚是一个持续终生（希望如此）的重大承诺。Field Notes专栏最新列出了一些应该在结婚之前提出的关键问题。在评论栏以及Facebook上，读者又提供了另外一些可以询问结婚对象的问题。下面就是其中一些。为了让问题更加清晰，我们做过一些编辑。“你有幽默感吗？”对方可以在不愉快的情景中发现幽默之处吗？他们能够嘲笑自己的弱点吗...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
