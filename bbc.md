@@ -117,7 +117,7 @@
 </h2>
 <p>英国《每日电讯报》刊登该报国际商业事务编辑评论文章认为，中英之间的特殊关系危及英国钢铁行业的存亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160331_fooc_syria_pigeons" target="bbc-mirror">记者来鸿：叙利亚赛鸽成“难民”一路惊险</a>
 </h2>
