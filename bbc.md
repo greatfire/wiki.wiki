@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜战争结束逾六十年后，36名在韩国阵亡中国志愿军的遗骸将被运返归国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_qatar_2022_forced_labour" target="bbc-mirror">2022年卡塔尔世界杯球场建设涉“强迫劳动”</a>
 </h2>
