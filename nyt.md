@@ -128,13 +128,13 @@
 </h2>
 <p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">对冲基金之王的覆灭（一）：徐翔其人</a>
 </h2>
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个充满了隐秘的传奇。在经历无数次市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn             ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/t30reyburn/" target="nyt-mirror">中国买家顽强地在世界各地追寻中国文物</a>
 </h2>
