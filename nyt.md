@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31mag-hedgefund2/" target="nyt-mirror">“私募一哥”的覆灭（二）：天才还是权贵傀儡？</a>
+</h2>
+<p>徐翔19岁名声鹊起，“总是玩大的”。从“宁波敢死队”到泽熙投资，盛名在外的他始终流言缠身，很多业内人士相信，相比金融天才，他更像是权贵的傀儡。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">“私募一哥”的覆灭（一）：徐翔其人</a>
 </h2>
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinanet/" target="nyt-mirror">域名注册新规恐将致中国脱离全球互联网</a>
 </h2>
 <p>工信部公开新的网管规定草案，新规要求在中国境内的网站一律在本地注册域名。新规仍待官方解读，但一种可能性是全球网络的一大部分将无法从中国访问。                Sim Chi Yin for The New York Times                在北京的一家网吧。尚不清楚该草案是针对所有网站，还是仅适用于服务器在中国的网站。                香港——中国政府周一表示，将在境内网站的管理上采取更严格的措施，这是政府对更广泛的互联网设定界限的最新做法。由中国技术监管机构发布的一份法律草案表示，境内的网站必须向本地服务商和地方当局登记域名。目前尚不清楚此规则是...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30db-sharp/" target="nyt-mirror">富士康35亿美元收购夏普多数股份</a>
-</h2>
-<p>富士康科技集团与夏普达成协议，将收购这家负债的日本公司的多数股份。根据协议，富士康将出资3890亿日元，约合35亿美元，购入夏普66%的股份。                Yuya Shino/Reuters                夏普债务缠身，但一支日本政府支持的基金想要收购夏普，使其加入一个液晶面板生产商的集团公司。                富士康科技集团终于与夏普达成协议，将收购这家负债的日本公司的多数股份。两家公司周三公布了这个决定。收购协议经历了几个月漫长而有戏剧性的谈判，而且富士康董事长郭台铭对夏普这个日本品牌感兴趣已有很多年。2013年，郭台铭提出购买夏普股份，未...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
