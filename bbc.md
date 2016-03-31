@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
+</h2>
+<p>演员柳岩作为伴娘被包括伴郎在内的男士差点扔到水中，引发中国网民对“闹伴娘”习俗的讨论。柳岩的经纪人接受BBC中文网的专访。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国称“勿指手划脚”</a>
 </h2>
 <p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦将在华盛顿的核安全峰会宣布，英国计划将大批核废料运往美国，换取可帮助诊断癌症的浓缩铀。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_us_eastern_europe_military" target="bbc-mirror">美国拟在东欧增加军事力量以应对俄罗斯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_ana_taiwan_ma_tsai" target="bbc-mirror">观察：马英九与蔡英文会面有礼貌没实质</a>
 </h2>
 <p>即将卸任的台湾总统马英九和即将接任总统的民进党主席蔡英文在台北宾馆会面，不过这场会面也许就只是会面而已。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160330_china_chenman_hearing" target="bbc-mirror">“服刑最长蒙冤者”陈满申请国家赔偿966万元</a>
-</h2>
-<p>陈满申请国家赔偿案30日在海南省高级人民法院进行听证会。陈满要求海南高院赔966万元并道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
