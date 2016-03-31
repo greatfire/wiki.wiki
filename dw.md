@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INcI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会 奥巴马会晤习近平</a>
 </h2>
@@ -164,7 +164,7 @@
 数年前，美国总统奥巴马曾公布战略，意图在亚洲进一步拓展美国的影响力，即"重返亚洲"战略。但是，近年来发生在中东地区的战乱、以及朝鲜半岛持续紧张的局势打乱了奥巴马的布署。而在美中关系方面，尽管两国已经就气候保护达成了协议，但是在经贸方面，两国依然面临不少分歧。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INXN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔将中国评级展望下调至负面</a>
 </h2>
@@ -280,7 +280,7 @@
 在周四(3月30日)的声明中，马来西亚外交部则确认，上周，确有大量悬挂中国旗帜的渔船在马来西亚水域被发现，并且由中国海监船只相伴。外交部还称，马方召见中国驻吉隆坡大使是为了"澄清事实，并且表达马来西亚对此事的关切"。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMdD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在野党要求德国无核化</a>
 </h2>
@@ -488,7 +488,7 @@ Bobs国际评委会英语组成员，<a href="https://globalvoices.org/">"全球
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IMYh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权组织重申须加大对卡塔尔施压</a>
 </h2>
