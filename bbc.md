@@ -21,7 +21,7 @@
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国首相大卫·卡梅伦将在华盛顿的核安全峰会宣布，英国计划将大批核废料运往美国，换取可帮助诊断癌症的浓缩铀。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_us_eastern_europe_military" target="bbc-mirror">美国拟在东欧增加军事力量以应对俄罗斯</a>
 </h2>
