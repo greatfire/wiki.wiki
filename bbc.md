@@ -21,7 +21,7 @@
 </h2>
 <p>台湾的台北市内湖区一个昵称“小灯泡”的4岁小女孩被人随机杀害，社会的反应是抚慰了谁的心？带给了谁安慰？</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160331_coc_china_thirteen-five-plan" target="bbc-mirror">大家谈中国：对《十三五规划》的一点看法</a>
 </h2>
