@@ -33,7 +33,7 @@
 </h2>
 <p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_vid_ni_yulan_american_award" target="bbc-mirror">视频：中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美军将从明年开始在东欧部署三个满员配置的战斗旅部队，BBC外交事务记者形容这是自俄罗斯兼并克里米亚以来美军对北约做出的最重要增援。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_romania_communist_trial" target="bbc-mirror">罗马尼亚前共党官员反人类罪获刑20年</a>
 </h2>
