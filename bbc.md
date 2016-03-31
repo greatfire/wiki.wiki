@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_malaysia_china_fishing_boats" target="bbc-mirror">中国大批渔船惊现南海 马来西亚表示关切</a>
+</h2>
+<p>马来西亚表示，已召见中国驻马来西亚大使，对大批悬挂中国国旗船只“侵入”南海的行为表示关切。据报，中国海警船队护送这些渔船。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_donald_trump_abortion_controversy" target="bbc-mirror">美国特朗普在反堕胎言论招致批评后退缩</a>
 </h2>
 <p>美国总统参选人特朗普（Donald Trump）说堕胎妇女应受惩罚，但数小时后就表示收回上述言论。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>国际特赦组织指卡塔尔在建设2022年世界杯一个主要场馆时有“强迫劳动”的行为。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_vid_ni_yulan_american_award" target="bbc-mirror">视频：中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_ni_yulan_american_award" target="bbc-mirror">中国维权人士倪玉兰“被阻止”出境领奖</a>
 </h2>
 <p>美国国务院于本周颁发2016年国际妇女勇气奖。得奖者之一、北京维权律师倪玉兰原本计划前往华盛顿领奖，但她表示被中国政府拒绝发放护照。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_nuclear_summit_washington" target="bbc-mirror">核安全峰会：英美核废料协议“帮助对抗癌症”</a>
-</h2>
-<p>英国首相大卫·卡梅伦将在华盛顿的核安全峰会宣布，英国计划将大批核废料运往美国，换取可帮助诊断癌症的浓缩铀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
