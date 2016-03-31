@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31db-anbang/" target="nyt-mirror">和安邦集团做生意，美国公司要警惕哪些风险</a>
+</h2>
+<p>连锁酒店公司喜达屋在权衡：卖给万豪还是卖给中国的安邦保险集团。和中国公司做生意的第一个风险是对方违约索赔难，另外，这种跨国交易在中美两国都可能被政府叫停。在与神秘的中国保险业巨头安邦保险集团进行交易谈判时，喜达屋酒店及度假村(Starwood Hotels & Resorts)面临很多问题。其中一个严峻的问题是，喜达屋谈成的任何协议可能都是一纸空文。因为安邦是一家中国公司，协议的执行可能会出问题。如果以安邦为首的财团在竞价大战中打败万豪国际集团(Marriott International)，达成收购喜达屋的协议，这项协议将成为喜达屋在安邦出现资金或其他任何问题时，强迫对方完成交易的主要途径。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31db-wanda/" target="nyt-mirror">万达商业地产将退市，母公司高价回购</a>
 </h2>
 <p>万达集团宣布出高价对子公司万达商业启动私有化，消息传出，万达商业股价大涨。万达商业地产公司2014年在香港上市。集团没有解释退市决定的原因。                Ng Han Guan/Associated Press                北京，由万达经营的一家影院。2月，万达商业地产曾遭惠誉下调评级。                香港——周四，中国大连万达集团表示拟对旗下的万达商业地产公司启动私有化，估值约40亿美元。2014年，万达商业地产在香港的公开募股(IPO)为当时亚洲最大规模，筹集到了37亿美元。短短15个月后便可能退市。为何在上市后如此短时间内考虑私有化，万...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/tc30pingpong/" target="nyt-mirror">北京女孩的奥运梦想在纽约成真</a>
 </h2>
 <p>吴玥18岁离开中国乒乓球队，怀揣奥运梦想去了纽约。八年后，作为美国公民的她将代表美国参加里约奥运会。她谈及了中美看待乒乓球的不同之处和作为“海外兵团”的感想。                Caitlin Ochs for The New York Times                喜剧演员贾达·弗雷德兰德和吴玥在曼哈顿的Spin乒乓球俱乐部。吴玥将参加今年夏天的奥运会。                                    Caitlin Ochs for The New York Times                                      ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/t30bat-tape/" target="nyt-mirror">关于蝙蝠侠和超人的一些有趣数字</a>
-</h2>
-<p>蝙蝠侠和超人首次在同一部片子里较量，所以让我们回顾一下，在《蝙蝠侠大战超人》之前，有过多少蝙蝠侠和超人电影，有多少人扮演过蝙蝠侠和超人，历史票房又是如何。                Warner Bros./Photofest; Associated Press                迈克尔·基顿（左）饰演的蝙蝠侠和克里斯托弗·里夫饰演的超人。                蝙蝠侠(Batman)和超人(Superman)正首次在一部长片里较量，所以让我们回顾一下，在《蝙蝠侠大战超人》(Batman v Superman)之前，这两位在实景真人电影中有过怎样的状况。《蝙蝠侠》电影的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
