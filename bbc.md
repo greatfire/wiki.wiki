@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_us_eastern_europe_military" target="bbc-mirror">美国拟在东欧增加军事力量以应对俄罗斯</a>
+</h2>
+<p>美军将从明年开始在东欧部署三个满员配置的战斗旅部队，BBC外交事务记者形容这是自俄罗斯兼并克里米亚以来美军对北约做出的最重要增援。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_romania_communist_trial" target="bbc-mirror">罗马尼亚前共党官员反人类罪获刑20年</a>
 </h2>
 <p>罗马尼亚共产党统治时期的一名监狱指挥官以反人类罪被判处20年监禁，他被控对103名政治犯死亡负责。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_ana_thein_sein_reform_legacy" target="bbc-mirror">BBC缅甸政局观察：登盛和缅甸改革</a>
 </h2>
 <p>五年前，缅甸还是一个国际弃儿，国家受到制裁，超过2000名政治犯被关押。如今，随着登盛将领导权移交给昂山素季和她的政党，缅甸变成了一个百废待兴的国家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_egypt_hijacker_selfie_british" target="bbc-mirror">与埃及劫机者自拍　英国乘客解释动机</a>
-</h2>
-<p>英国一名乘客表示，与埃及劫机者合影的目的在于看清楚他腰上绑的炸药是真是假。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
