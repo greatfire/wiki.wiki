@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1INVA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：反对布鲁塞尔的“新开始”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）捷克总统泽曼表态直截了当：过去，同中国的关系"非常糟糕"，一大原因在于，捷克"过度屈服于来自美国和欧盟的压力"，而现在，时过境迁，这样的状况该结束了。他称，今后，捷克再也不会干预别国内政，捷克是"独立的国家"，将恢复"基于自身利益"的外交政策。这是说给布鲁塞尔听的。因为，尽管布拉格要比奥德河畔法兰克福(德国)或维也纳(奥地利)的地理位置更偏西，但泽曼感到捷克被布鲁塞尔定位成了东欧国家、受到了忽视。</p>
+<p>
+泽曼的这一信息意在讨好习近平主席及其随行经济代表团。中国国家元首亲访布拉格，这是50多年来的第一次。有习近平这样的重要国家贵宾在布拉格作中途停留，在泽曼的任期内也还是破天荒的事情。而且，布拉格还是习近平此次在欧洲的唯一一站。本周三，他便继续前往美国，出席核峰会去了。习近平的中途停留满足了泽曼的愿望，给两国关系以"新开始"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E9%97%AE%E6%8D%B7%E5%85%8B-%E7%A4%BC%E9%81%87%E6%8A%97%E8%AE%AE%E5%8F%8C%E6%94%B6/a-19151433" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访问捷克 礼遇抗议双收</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平访问捷克，受到捷克总统泽曼的热烈欢迎，同时也受到捷克人权人士的抗议。批评人士指责政府只注重经济利益，忽略人权。
+(30.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%8D%B7%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB%E5%8F%8D%E5%AF%B9%E6%B4%BE%E4%BE%A7%E7%9B%AE%E6%80%BB%E7%BB%9F%E6%AC%A2%E8%BF%8E/a-19147043" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中捷战略伙伴关系：反对派侧目、总统欢迎</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平在布拉格受到了捷克总统泽曼隆重的欢迎。双方在周二签署了中捷战略伙伴关系戏协议。捷克反对派指责政府和总统对北京曲意奉承。 (28.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E6%8D%B7%E8%AE%BF%E9%97%AE-%E6%B3%BD%E6%9B%BC%E6%8C%A8%E6%89%B9/a-19146119" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平抵捷访问 泽曼挨批</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国主席习近平周一抵达布拉格，开始他对捷克共国的首次国事访问。曾以反共产主义言论著称的捷克现总统泽曼致力于同北京建立密切关系。 人权组织指责布拉格政府以牺牲人权为代价换取北京投资。 (28.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E6%8D%B7%E5%85%8B-%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%A2%AB%E9%BB%91/a-19144776" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访捷克 五星红旗被“黑”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平将于周一（3月28日）开始对捷克进行国事访问。然而，在这位中国一把手临行前，捷克首都布拉格的多面中国国旗遭破坏。 (27.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>望北京洒金</b></p>
+<p>
+为使其基本设施现代化，捷克也亟需投资。鉴于来自欧盟的资助款已告罄、或肯定不够，难使国家进入先进行列，泽曼便着力于从北京搞钱。两年前，双方就已签署了一系列协议。此后，中国投资款不仅流入了捷克的金融领域和传媒业，而且也流入了一个布拉格足球俱乐部、一个捷克大型啤酒商及航空工业。光是山西的机械制造商西安陕鼓动力有限公司就出资3.18亿元人民币（4350万欧元），购得捷克涡轮机生产商Brno Ekol公司70%的股份。</p>
+<p>
+过去两年，中国在捷克的投资从大约1.8亿欧元跃升至14亿欧元；到去年年底，捷克在华投资额更达到16亿欧元以上。很多捷克企业家认识到，在中国所倡导的"一带一路"战略上，位处中、东欧的捷克将获重要角色。拜地理位置之赐，捷克具有作为转运及物流枢纽的中心意义。从去年秋天以来，北京和布拉格之间有了直线通航。中国游客数量也相应增加，前往布拉格的中国游客比例猛增30%以上。捷克之所以为中国人所知，首先是因为汽车品牌斯柯达出自捷克，去年，斯柯达在中国销售量达到27万辆。</p>
+<p>
+<b>只是部分捷克人欢迎习近平</b></p>
+<p>
+过去几年里，习和泽曼会面总共有4次。捷克是同中华人民共和国建立外交关系的首批国家之一，迄今已有67年了。根据莫斯科的旨意，捷克的工程师们曾在上世纪的五、六十年代出力协助中国的重建事业。中国对泽曼的重要性有多大，布鲁塞尔可以从去年9月中国人民抗日战争胜利70周年庆祝活动上观察到。尽管布鲁塞尔建议，不要这么做，泽曼仍作为唯一的欧盟成员国国家元首去了北京。在布鲁塞尔，人们对此当然愤怒，但还是吞下了这口恶气。</p>
+<p>
+对于很多捷克公民、以及泽曼的前任--已故总统哈维尔来说，受欢迎的访客应该是达赖喇嘛。因此，泽曼路线的支持者和反对者在布拉格的大街上发生对立。当局不得不采取高度安全措施，布拉格的空域被部分关闭。习主席此行中一定感觉到了，他只受到了部分民众的友好接待。习近平也只能忍了。对他来说，民众对中国的批评，远不如捷克政府也赞同的对布鲁塞尔的批评更重要。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19156584/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title=" 德国之声专栏作者泽林(Frank Sieren)已经在北京生活了20多年。"></a>
+<p> 德国之声专栏作者泽林(Frank Sieren)已经在北京生活了20多年。</p>
+</div> <p>
+<b>东欧对中国意义重大</b></p>
+<p>
+对布鲁塞尔的愤怒，不论是否有道理，都有助于习近平使中国在东欧进一步深入扎根，当然，这无须询问布鲁塞尔是否同意。因为，在中国的扩张战略中，多年来，东欧已经是一个中心区域。2010年，16个中、东欧国家对华贸易量为439亿美元，2014年已增为602亿。至2019年，对华贸易额要达到1200亿。虽然声称不干涉内政，习近平由此当然会影响欧洲内部的力量关系。现在要看布鲁塞尔如何应付欧盟大家庭内的这个刺儿头成员了。泽曼正看着呢。在这一点上，也适用那句俗谚：鹬蚌相争，渔翁得利。至少在捷克人没有更明显地反对中国之前是这样的。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INLt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚就南海问题召见中国大使</a>
 </h2>
 <p>
@@ -995,64 +1073,6 @@ rechts
 <p>
 根据目前所了解的情况，这一遍布法国、比利时的恐怖分子团伙大约有四五十人。其中大约有一半人已经身亡，10~15人被捕，还有至少2人在逃。但是，还有多少伊斯兰极端分子正在组建新的团伙、招纳新的圣战者，就不得而知了。仅在比利时，就已经有数百名年轻男子先后前往叙利亚参加"伊斯兰国"的圣战。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ILXn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“依法治国”被践踏</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《南德意志报》驻华记者Kai Strittmatter以"党的刀把子"为题撰写评论，指出北京当局正在不知疲倦地追剿其批评者；这虽然不是什么新事，但大家却必须不断予以关注。</p>
-<p>
-"中共领导层总是在谈依法治国，在习近平治下更是如此。不过，中共对法治国家的理解，和西方完全不同。清华大学法学院院长王振民曾经说，'党的政策与法律本身不应该有矛盾'，'法律是由立法机关通过立法程序加以明确的执政党的政策，党的政策是法律的灵魂和基础。'而习近平自己则更为直白，他将司法队伍称为党的'刀把子。'"</p>
-<p>
-作者接着写道："不，这一点也不新鲜。在这个时代，蛮横与混乱会被精心包装上漂亮、现代的外衣呈现给世界，那些轻信者、那些敏锐地嗅探商机的人则被告知：'我们之间其实也没那么不同。'而现在，两名流亡海外的中国人，他们在国内的家属被安全机关绑架。
-<a href="http://dw.com/zh/dw%E4%BD%9C%E8%80%85%E9%95%BF%E5%B9%B3%E5%AE%B6%E4%BA%BA%E4%BE%9D%E7%84%B6%E8%A2%AB%E6%8A%BC-%E8%BD%AC%E9%80%81%E5%9B%BD%E5%AE%89/a-19147051">其中包括在德国生活的德国之声专栏作者长平的两个弟弟与一个妹妹</a>。这是公然的连坐。就在不久前，几名香港书商、书店员工被中国特工分别在泰国、香港绑架。中国当局现在又一次对哪怕是一丁点的批评思潮展开追剿。而法治国家的原则，则被他们踩在脚下。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19149059/19149079" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19149079_401,00.jpg" alt="Schweiz 1999 Chinesischer Präsident Jiang Zemin & Präsidentin Ruth Dreifuss" title="江泽民与德莱福斯在联邦宫内"></a>
-<p>江泽民与德莱福斯在联邦宫内</p>
-</div> <p>
-本周一，
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E6%8D%B7%E8%AE%BF%E9%97%AE-%E6%B3%BD%E6%9B%BC%E6%8C%A8%E6%89%B9/a-19146119">中国国家主席习近平开始对捷克进行国事访问</a>；在到访前，布拉格街头的中国国旗遭人泼漆，而到访当天，也有不少人在市内举行各种抗议活动。瑞士《新苏黎世报》结合这一事件，将目光转回到1999年，回顾了时任中国领导江泽民访问瑞士期间，面对抗议示威活动几乎在正式外交场合撕破脸皮的轶事。</p>
-<p>
-这篇题为"愤怒的中国龙"的文章回顾道："闹剧是悄悄地开始的。就在首都伯尔尼的联邦宫边上，人权人士展开了一面巨大的西藏旗。1999年3月24日晚上，那里大约有1000人参与了一场火炬游行，其中半数是藏族人，他们要求中国当局与藏人展开建设性的会谈。由于第二天，江泽民就要到访伯尔尼，因此这场抗议活动非常敏感。……100多人的中国代表团感兴趣的是同瑞士的经济合作，而不是针对中国人权的批评声音。"</p>
-<p>
-"瑞士当局当然知道这一点。江泽民在伯尔尼期间，这面巨大的西藏旗必须被遮盖起来。……3月25日，时任联邦委员会主席德莱福斯(Ruth Dreifuss)以及其他6名联邦委员在联邦宫大门口的红地毯上等待迎接江泽民。他应该在下午3点到达。不过中国客人并没有出现。"</p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19149059/19149084" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,19149084_404,00.jpg" alt="Schweiz Proteste von Tibetern - Besuch Präsident Jiang Zemin" title="示威者突然出现在楼顶"></a>
-<p>示威者突然出现在楼顶</p>
-</div> <p>
-"就在附近，示威者正在吸引人们的目光。西藏旗在挥舞、标语横幅已经展开，还有人在喊口号'自由西藏'。突然，在周边房屋的屋顶，又出现了一批示威者的身影。他们放飞了彩色的气球，上面分别写着'Dialog'(对话)、'Tibet'(西藏)。到处都是口哨声。而在警戒线另一侧，则是伯尔尼警察，他们允许示威者(在警戒线外)继续活动。"</p>
-<p>
-"15点30分，中国领导人的车队姗姗来迟。江泽民下车后，直接忽略了仪仗队以及6名联邦委员，只是和联邦委员会主席德莱福斯短暂地握手，随后就消失在联邦宫里。"</p>
-<p>
-"在会谈中，江泽民激动地比划着。这场对话显然不符合外交礼仪。德莱福斯向江泽民介绍瑞士司法部长时，江泽民用英语揶揄道：'这种场面我从没见过，在任何国家都没有'。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19149059/19149086" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19149086_404,00.jpg" alt="Schweiz Proteste von Tibetern - Besuch Präsident Jiang Zemin" title="示威者在警戒线外打出标语"></a>
-<p>示威者在警戒线外打出标语</p>
-</div> <p>
-"随后，德莱福斯表情严肃地开始致事先准备好的欢迎辞。按照计划，她的演讲辞给予了人权议题以足够的篇幅：'两国之间的互相尊重，也包括在双边会谈中开诚布公地提及批评性的议题。'"</p>
-<p>
-"但江泽民不这么认为。他对充满波折的外事接待依然怒气未消。中国领导人撇开事先准备的讲稿，抱怨起发生在伯尔尼的不正常情况。他措辞严厉地问道：'您到底有没有能力治理这个国家？'随后又说，瑞士政府也许在内政上赢了几分，但是却失去了一个好朋友。江泽民最后依次用英语和法语说：'我很抱歉这么说。谢谢。'"</p>
-<p>
-文章随后又提到了在伯尔尼市政厅举行的国宴。"德莱福斯在晚宴致辞时，再次提到了人权议题。此时，江泽民的耐心绝对是处于崩溃边缘。时任联邦委员会副主席奥吉(Adolf Ogi)当时就坐在中国龙的旁边，据他后来回忆，当时江泽民用英语嘟囔道：'我要走了。'(I am going.)但是这时，奥吉用双手抓住了怒火中烧的江泽民的手臂说'你可别走！'(You are not leaving!)为了让他的这一要求更有说服力，奥吉从裤子口袋里掏出了一块水晶石。这位来自坎德施泰格的政治家一直随身带着水晶石，他对江泽民说，只有真正的朋友才会得到一块'奥吉水晶石'。"</p>
-<p>
-文章最后写道，不管怎样，这一动作起到了作用。"江泽民坚持完成了三天的瑞士行程。在机场的告别仪式上，他和德莱福斯一同检阅了仪仗队，军乐队奏响了两国国歌。事后，明显松了一口气的德莱福斯将江泽民第一天的怒火称为'暂时的干扰'。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
