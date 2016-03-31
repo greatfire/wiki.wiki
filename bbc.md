@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国警告“勿指手划脚”</a>
+</h2>
+<p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160331_press_review_steel_controversy" target="bbc-mirror">英媒：与中国抗争是拯救钢铁行业的唯一之道</a>
+</h2>
+<p>英国《每日电讯报》刊登该报国际商业事务编辑评论文章认为，中英之间的特殊关系危及英国钢铁行业的存亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/03/160331_fooc_syria_pigeons" target="bbc-mirror">记者来鸿：叙利亚赛鸽成“难民”一路惊险</a>
 </h2>
 <p>叙利亚危机爆发以来，许多人不得不忍痛割爱，卖掉赛鸽换食物养活家人。但是辛迪却斥资几十万美元挽救这些著名的赛鸽。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_korea_china_war_remains" target="bbc-mirror">朝鲜战争阵亡中国志愿军遗骸运返回国</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_malaysia_scandal_political_funding_problems" target="bbc-mirror">特写：马来西亚丑闻反映出政治献金问题</a>
 </h2>
 <p>马来西亚的政界人士颜炳寿（Gan Ping Sieu）首次听到总理纳吉布让亿万美元转入自己银行的私人账户的时候，他觉得这个新闻令人难以置信。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_philippines_submarines_china_row" target="bbc-mirror">同中国南海争端持续 菲律宾考虑购买潜艇</a>
-</h2>
-<p>菲律宾总统阿基诺说，菲律宾可能投资建造该国历史上第一个潜艇舰队来帮助保卫其在有主权争议南海的领海。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_bangladesh_philippines_chinese_charge" target="bbc-mirror">孟加拉央行被盗巨款流入菲律宾华人赌场</a>
-</h2>
-<p>在马尼拉举行的听证调查认定，孟加拉国央行被盗的8100万美元流入了菲律宾赌场洗钱是两个中国人所为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
