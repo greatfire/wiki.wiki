@@ -33,7 +33,7 @@
 </h2>
 <p>美军将从明年开始在东欧部署三个满员配置的战斗旅部队，BBC外交事务记者形容这是自俄罗斯兼并克里米亚以来美军对北约做出的最重要增援。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160330_romania_communist_trial" target="bbc-mirror">罗马尼亚前共党官员反人类罪获刑20年</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>洪秀柱正式成为国民党首位女主席，她提出很多改革期盼让党重生。但另一方面，她面对的重担更多。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160330_south_sea_china_us" target="bbc-mirror">美国：不会承认中国所划南海防空识别区</a>
 </h2>
