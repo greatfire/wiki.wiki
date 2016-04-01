@@ -21,7 +21,7 @@
 </h2>
 <p>官员说，一名华人赌场经营者周四交还给孟加拉央行在美联储的帐户463万美元，孟加拉央行在美联储的帐户共被黑客盗走了8100万美元，黑客盗窃者在马尼拉赌场洗钱。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_brussells_airport_strike" target="bbc-mirror">布鲁塞尔爆炸：警察罢工 机场继续关闭</a>
 </h2>
