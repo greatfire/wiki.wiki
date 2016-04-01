@@ -66,7 +66,7 @@
 </h2>
 <p>有点不敢发《经济学人》最新的封面哎……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959429018016337" target="freeweibo-mirror">时代官网拷屏</a>
 </h2>
