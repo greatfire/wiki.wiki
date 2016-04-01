@@ -39,7 +39,7 @@
 </h2>
 <p>香港亚洲电视周六零时零分正式停播，为近六十年的历史划上句号。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160401_coc_students_expelled_mobiles" target="bbc-mirror">大家谈中国：“高中生带手机被劝退”背后有何真问题？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_china_pmi_march" target="bbc-mirror">中国3月制造业PMI升至50.2%  重回临界点以上</a>
 </h2>
