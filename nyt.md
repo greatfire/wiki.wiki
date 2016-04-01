@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160401/c01climate/" target="nyt-mirror">中美联合声明，带头承诺签署巴黎气候协议</a>
+</h2>
+<p>习近平和奥巴马宣布将于4月22日签署联合国气候协议。奥巴马敦促其他国家也尽快签字。美国在环境问题上面临国内阻力，但中国出于自身利益会力推减排。                Evan Vucci/Associated Press                去年11月联合国气候变化大会期间，奥巴马总统与习近平主席在巴黎郊外的布尔歇。                 华盛顿——奥巴马总统和习近平主席周四表示，他们将于4月22日签署有关气候变化的《巴黎协议》(Paris Agreement)。当天是该联合国协议开放给各国政府签署的第一天。官员们表示，这个声明展示了世界上最大的两个温室气体排放国的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160401/c01db-starwood/" target="nyt-mirror">安邦放弃收购喜达屋，竞购大战结束</a>
 </h2>
 <p>安邦周四正式撤回了对喜达屋140亿美元的收购方案，与万豪国际的竞购战戛然而止。安邦未明确解释为何放弃收购。尽管出价更高，但投资人和分析人士对安邦一直有顾虑。                Damian Dovarganes/Associated Press                洛杉矶，喜达屋酒店及度假村国际集团旗下的W酒店。                喜达屋酒店及度假村国际集团(Starwood Hotels and Resorts)并购战突然莫名其妙地终结了。目前，此家连锁酒店的最高出价者，由中国安邦保险领衔的财团在周四正式撤回了价值140亿美元的收购方案。 财团在周四的一份声...</p>
@@ -141,12 +147,6 @@
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160330/tc30well-sitting/" target="nyt-mirror">久坐易早逝，赶紧站起来（英文）</a>
-</h2>
-<p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

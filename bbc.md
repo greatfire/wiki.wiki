@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
+</h2>
+<p>世界最大博彩业城市的博彩收益连续第22个月下跌，分析指跌幅大致在预期当中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_" target="bbc-mirror">美中韩领袖核峰会相见　朝鲜发射飞弹反制</a>
 </h2>
 <p>星期四（3月31日）在美国华盛顿举行的核安全高峰会上，美中韩领袖先后展开会晤。这是朝鲜遭安理会制裁后，三国领袖首度齐聚，如何进一步应对朝鲜，成为本次峰会受关注的议题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_south_africa_zuma_constitution" target="bbc-mirror">南非法庭裁定总统祖马公帑私用“违宪”</a>
 </h2>
 <p>南非最高法庭要求财政部在两个月内统计出总统祖马必须偿还的公款金额。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_chen_guangbiao_controversy" target="bbc-mirror">网传被抓 “中国首善”陈光标辟谣称“不实”</a>
-</h2>
-<p>在网传涉嫌诈骗被抓后，备受争议的“中国首善”陈光标对BBC中文网表示，这个传言“不实”，并称自己被访时正在上海前往南京的高铁上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
