@@ -87,13 +87,13 @@
 </h2>
 <p>世界最大博彩业城市的博彩收益连续第22个月下跌，分析指跌幅大致在预期当中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_" target="bbc-mirror">美中韩领袖核峰会相见　朝鲜发射飞弹反制</a>
 </h2>
 <p>星期四（3月31日）在美国华盛顿举行的核安全高峰会上，美中韩领袖先后展开会晤。这是朝鲜遭安理会制裁后，三国领袖首度齐聚，如何进一步应对朝鲜，成为本次峰会受关注的议题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_taiwan_kao_ching-yuan" target="bbc-mirror">横跨两岸商界：台湾统一集团创办人过世</a>
 </h2>
