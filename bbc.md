@@ -27,7 +27,7 @@
 </h2>
 <p>这桩突如其来的攻击事件，在台湾社会引起轩然大波，也获得媒体高度关注，相关新闻不断在各新闻媒介上大量播放及刊登。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_us_xi_thaad" target="bbc-mirror">习近平指美在韩部署萨德系统“损人不利己”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>这两个世界上最大的温室效应气体排放国家发表联合声明，呼吁其他国家也在下个月签署这项协议，以便让协议尽早生效。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_malaysia_china_fishing_boats" target="bbc-mirror">中国大批渔船惊现南海 马来西亚表示关切</a>
 </h2>
