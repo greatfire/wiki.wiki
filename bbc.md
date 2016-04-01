@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_china_pmi_march" target="bbc-mirror">中国3月制造业PMI升至50.2%  重回临界点以上</a>
 </h2>
