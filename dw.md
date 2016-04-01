@@ -17,6 +17,99 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国仍应注重内需</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)瑞士《经济金融报》刊载了哈佛大学经济学家罗奇教授(Stephen S. Roach)的客席评论。文章以"中国经济的身份认同危机"为题，探讨了中国经济究竟应该是侧重于生产还是侧重于消费。罗奇教授忧心忡忡地指出，近年来，促进内需一直是中国经济政策的重心，但从今年的情况来看，促进内需似乎已经不再是高优先级的目标。作者认为，这一做法很危险。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%8F%E6%B5%8E%E6%94%BE%E7%BC%93-%E6%B6%88%E8%B4%B9%E6%94%AF%E6%92%91/a-19136962" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">经济放缓 消费支撑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以出口为导向的德国经济已感受到中国经济趋冷；德国消费者购买热情高涨则成为经济发展的驱动力。
+(23.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%95%86%E7%95%8C%E9%A2%86%E8%A2%96%E6%8E%B7%E9%87%8D%E9%87%91%E5%90%AC%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E8%AE%B2%E8%AF%9D/a-19129129" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">商界领袖掷重金听中国领导人讲话</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周末举行的中国发展高层论坛可能是一场很多人没听说过、但却非常重要的经济论坛。法新社报道，与会者被邀请向这一活动捐款，想要坐在重要领导人身边，还需额外掏钱。 (19.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF/a-19120606" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">靠创业公司拉动经济增长？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济逐步放缓。为应对低迷经济增长，北京开始鼓励、资助创业公司。但是这招真的有效吗？ (16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%81%E6%89%8D%E6%98%AF%E6%9C%AA%E6%9D%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E7%9A%84%E4%B8%BB%E5%8A%9B%E5%86%9B/a-19106021" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁才是未来中国消费的主力军？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国到底有多少人手里有护照？到底有多少人是真正的“中产阶级”？他们手中的钱又花在什么地方？这些都是金融机构高盛集团最新研究报告关注的内容。其中有很多数据远远超乎人们的想象。 (10.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E4%BE%9B%E7%BB%99%E4%BE%A7%E6%94%B9%E9%9D%A9%E7%A9%B6%E7%AB%9F%E6%98%AF%E5%95%A5/a-19115326" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平的“供给侧改革”究竟是啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从习近平去年年底正式提出“供给侧改革”之后，这一经济学术语便成为中国社会的“热词”。但究竟什么是“供给侧改革”？对于这一问题，却似乎有着诸多不同的回答。 (14.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"1980年至2010年间，中国经济的年均实际增长率达到10%。在这三十年的经济奇迹期间，其到主要作用的是生产。尤其是制造业以及建筑业，其动力异常强劲。1980年，出口与投资在中国经济中占比41%；而到了2010年，这一比重上升到75%。增长最快的是出口，从1980年的6%上升到2007年的35%。不断扩充的产能、日新月异的基础设施、廉价的劳动力、加入世贸组织使得中国成为了日益加快的全球化进程中最大的受益者，其贸易额飞速增长。"</p>
+<p>
+随后，罗奇教授指出，仅靠这种以生产为主的经济模式，是难以真正把中国带入小康社会的。收入不均、环境污染、自然资源短缺都会让中国陷入所谓的"中等收入陷阱"。因此中国亟需新的经济模式。</p>
+<p>
+作者回顾了中国近年来大力促进内需增长的举措，并指出了其三条支柱是大力发展服务业、促进城市化、扩大社会保障。"十二五期间的成果是显著的，尤其是在应对产业结构转型这一方面。……然而，这一任务还远远没有大功告成。在发展服务业、促进城市化方面，中国可以说是超额完成了任务，但是从广义上来说，全面建成社保网络这一目标还未达成。因此，私人消费在GDP中所占比重，只是从2010年的35%缓慢上升到了2015年的37%。"</p>
+<p>
+罗奇教授还注意到，在今年全国人大会议上，李克强的《政府工作报告》中，促进内需不再排名第二，而是下滑到第三。原先的第二位置被"供给侧改革"所占据。作者结合近期多个官方信号，忧心忡忡地指出，中国可能正脱离促进内需的战略，而回到它早已习惯的舒适区：侧重生产的经济模式。罗奇认为，这一转变不合时宜。</p>
+<p>
+"从战略层面制定经济政策本是中国的最强项，这也让外界对北京的产业结构转型有了信心。但是，要真正提振中国的私人消费，则还有许多工作要做。这将会是巨大的挑战。"作者认为，中国当局不再强调促进内需这一战略重点，将会影响中国经济的关键转变，而这种转变，对中国经济的身份认同是至关重要的。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19159373/16414609" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16414609_404,00.jpg" alt="Ausländische Studenten" title="中国人对待外国人的态度，往往取决于他来自哪个国家"></a>
+<p>中国人对待外国人的态度，往往取决于他来自哪个国家</p>
+</div> <p>
+<b>森严的等级社会</b></p>
+<p>
+德国《世界报》记者Sophie Mühlmann最近结束了十多年的旅居东亚的生活，重新回到了德国。这名汉学专业背景、累计已经在外国生活了25年的记者，撰文讲述了她在新加坡、中国等国的经历。尤其令她印象深刻的是过去几十年间，中国社会中的种族主义的变化。</p>
+<p>
+作者首先讲述了她在新加坡的两个小故事。她在开车通过一个路口时，被路边一名行人截停，那人像老师教训小学生一样指责她没有依法减速--尽管是绿灯。而后来，她领着两个孩子小心翼翼地过马路时，一辆法拉利在她们面前先是猛烈加速，最后时刻才急刹车；作者向法拉利司机大喊"停车"，但是司机却大叫："你个外国人不要告诉我该怎么做！"</p>
+<p>
+作者随后写道："在新加坡这样的中华文明的社会里，钱和权依然构建了森严的等级。那个开法拉利的男人，他对我的眼光体现出了一种高高在上的姿态：他更有钱，他还是这里的主人；所以他面对一个带着孩子赶公交车的外国女人，大可以撞过去--她们甚至都不开车。"</p>
+<p>
+"我90年代在中国上大学，后来还在那里工作。在中国，外国人处于等级制度的哪个位置，是按照他们所属国家在国际上所处地位来区分的，这些外国人也会得到相应的对待。如果一个外国人来自一个具有影响力的富有国家，他会得到中国人的礼遇；而如果中国人对某个外国人感到具有优越感，那打交道时就会遇到贬低。"</p>
+<p>
+"当年的沈阳并没有多少外国人。那时的俄罗斯被认为是乞丐国家，美国则是不可一世的富有超级大国。而我(德国人)究竟被路人如何相待，则取决于他们把我当成哪国人。我已经记不清我的红头发被他们触摸了多少次--出于好奇或者是由于缺乏尊重。最惨的是非洲人--中国人也可以是非常种族主义的。他们一脸厌恶地嗅着气味，甚至还有手指尖去蹭黑人的皮肤，只是为了看看能否把'污垢'蹭掉。"</p>
+<p>
+"如今，这一切都已经改变。如今的中国开放而更加自信。这在中国人与我们外国人打交道中，也能看出来。他们眼中不再有媚态，恰恰相反，当今大多中国人正对一个神仙造人的传说深信不疑，有一个中国教授曾经半开玩笑地对我说起过这个传说：'神仙当初造人，就像捏面团，捏完后送进炉子烘烤。可是第一批面团烤的时间太短了，成品苍白、半生不熟。这是白种人。而再第二次尝试时，烤过了，烤焦的就是非洲人。最终，神仙在第三次尝试时，烤出了完美的人：金黄色的中国人，刚刚好。'"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IO4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国安邦与美国万豪竞购 突然“出手又收手”</a>
 </h2>
 <p>
@@ -146,7 +239,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智能手机市场疲软 华为仍创七年最大升幅</a>
 </h2>
@@ -991,49 +1084,6 @@ rechts
 而在周一(3月28日)，马来西亚国防部长希山慕丁(Datuk Seri Panglima Hishammuddin bin Tun Hussein)却援引该国海军消息表示，海军在调查后，没有发现任何中国船只擅入马来西亚海域。</p>
 <p>
 在周四(3月30日)的声明中，马来西亚外交部则确认，上周，确有大量悬挂中国旗帜的渔船在马来西亚水域被发现，并且由中国海监船只相伴。外交部还称，马方召见中国驻吉隆坡大使是为了"澄清事实，并且表达马来西亚对此事的关切"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMdD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在野党要求德国无核化</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国最大在野党-左翼党联邦议院党团主席瓦根克奈希特（Sahra Wagenknecht）周四（3月31日）对德新社表示，德国应该是一个无核国家。她提醒说，还在2010年，联邦议院就通过一份关于从德国境内撤出所有核武器的议案，当时，执政的联盟党和在野的社民党都投了赞成票。她指出，在这个具生死存亡意义的问题上，面对美国行政当局，联邦政府却不敢坚持立场，贯彻联邦议院的相关决定，这只能反映出当局的无所作为，同一个主权政府该有的表现背道而驰。</p>
-<p>
-绿党联邦议院党团主席霍弗赖特（Anton Hofreiter）也强调建立无核武器区的必要性。他对德新社表示，"人们不愿在自己的家门口有原子弹"，因此，联邦政府必须同美国谈判撤出依然储存在德国境内的核弹头。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19153239/15816905" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15816905_404,00.jpg" alt="Nuklear Gipfel Konferenz Atom Obama" title="奥巴马总统主持首届国际核安全峰会（2010.4.13）"></a>
-<p>奥巴马总统主持首届国际核安全峰会（2010.4.13）</p>
-</div> <p>
-<b>艾费尔山区</b></p>
-<p>
-专家们估计，在艾费尔山区（Eifel）莱茵兰-普法尔州境内的比谢尔（Büchel）还储存有冷战时期留下的10枚至20枚核弹头。联邦国防军的"旋风式"战机拥有投掷这些核弹头的能力。联邦议院虽于2010年凭籍来自联盟党、社民党、自民党和绿党议员的票数通过要求撤出核弹头议案，但时任黑黄政府同时声明，德国绝不能有不经与北约伙伴国磋商的单独行动，理由是，核武器是北大西洋军事联盟威慑战略的中坚部分。</p>
-<p>
-<b>防止核材料落入恐怖分子之手</b></p>
-<p>
-应奥巴马总统的邀请，来自50多个国家的国家元首或政府首脑以及国际组织的众多代表今明两天在美国首都华盛顿召开第四届国际核安全峰会。国防部长冯·德莱恩（Ursula von der Leyen）代表德国出席。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19153239/18945034" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18945034_404,00.jpg" alt="Sahra Wagenknecht DIE LINKE " title="德国左翼党联邦议院党团主席瓦根克奈希特（2015.3.19）"></a>
-<p>德国左翼党联邦议院党团主席瓦根克奈希特（2015.3.19）</p>
-</div> <p>
-如何防止恐怖分子获得并滥用核材料属于峰会的中心议题。会议的一大目标是，减少全球范围核辐射材料库存，并尽一切可能保障其安全。峰会将首次讨论对城市遭受核恐袭做出反应的手段问题。不过，此次峰会不会做出有约束力的决定。</p>
-<p>
-此次会议预期是类似峰会的最后一届。前三次峰会分别于2010年（华盛顿）、2012年（首尔）和2014年（海牙）举行。将核安全视为其核心诉求的奥巴马总统是这一峰会机制的倡议者。2009年，奥巴马在布拉格首倡建立这一机制，将无核世界定为人类长远目标。</p>
-<p>
-<b>忧虑比利时</b></p>
-<p>
-根据《纽约时报》的一篇报道，美国政府对比利时国内现状至为忧虑。有关方面指出，比利时政令不通、机构组织涣散，不能不令人对该国的核设施安全忧心忡忡。有关方面担心，有可能发生比新近的布鲁塞尔恐袭严重得多的恐袭事件。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
