@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160401/c01mag-hedgefund3/" target="nyt-mirror">“私募一哥”的覆灭（三）：魔法消失，王国崩盘</a>
+</h2>
+<p>随着去年夏天中国股市的崩塌，徐翔卷入腐败和内幕交易的流言，并最终被捕。在充斥着不法行为的市场中，徐翔成为了无处不在的金融腐败的象征。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                      ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160401/c01sanctions/" target="nyt-mirror">中朝边境有漏洞，违禁物资继续跨过鸭绿江</a>
 </h2>
 <p>联合国对朝鲜实施的新制裁很大程度上依赖中国的配合，才能见效。但在丹东中朝边境，海关的监管仍存疏漏，煤铁和稀土走私猖獗。中国还给朝鲜石油进口开了口子。                Johannes Eisele/Agence France-Presse — Getty Images                朝鲜新义州，与中国边境城市丹东的对面，中间隔着一条鸭绿江。3月通过的对朝鲜的制裁协议，似乎对中朝贸易影响不大。                                    Yonhap/Agence France-Presse — Getty Images          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lifestyle/20160330/t30questions-callout/" target="nyt-mirror">美国人结婚前关心对方性取向，你呢？</a>
 </h2>
 <p>结婚前确定双方性情相投、人生方向一致，才能保证婚后不出现问题。你一定要在婚前问清楚对方什么？欢迎告诉我们。这里还收集了一些来自其他读者的“必谈话题”。                Julia Rothman                                 结婚是一个持续终生（希望如此）的重大承诺。Field Notes专栏最新列出了一些应该在结婚之前提出的关键问题。在评论栏以及Facebook上，读者又提供了另外一些可以询问结婚对象的问题。下面就是其中一些。为了让问题更加清晰，我们做过一些编辑。“你有幽默感吗？”对方可以在不愉快的情景中发现幽默之处吗？他们能够嘲笑自己的弱点吗...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31mag-hedgefund2/" target="nyt-mirror">“私募一哥”的覆灭（二）：天才还是权贵傀儡？</a>
-</h2>
-<p>徐翔19岁名声鹊起，“总是玩大的”。从“宁波敢死队”到泽熙投资，盛名在外的他始终流言缠身，很多业内人士相信，相比金融天才，他更像是权贵的傀儡。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
