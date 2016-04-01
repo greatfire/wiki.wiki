@@ -45,7 +45,7 @@
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国官方公布的制造业PMI指数高于市场预期。即使在扣除了往年春节后的季节性上涨因素后，涨幅仍然较大。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_issue_liaison_office" target="bbc-mirror">中联办主任张晓明称“港独”触及底线</a>
 </h2>
