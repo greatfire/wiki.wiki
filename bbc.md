@@ -39,7 +39,7 @@
 </h2>
 <p>豪华电动汽车制造商特斯拉发布了Model 3， 这是该公司目前售价最底的电能汽车。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_us_election_witness_hillary" target="bbc-mirror">美国大选直击：希拉里重返纽约“哈林”</a>
 </h2>
