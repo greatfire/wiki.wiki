@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_brussells_airport_strike" target="bbc-mirror">布鲁塞尔爆炸：警察罢工 机场继续关闭</a>
+</h2>
+<p>比利时布鲁塞尔机场周五（4月1日）部分开放的计划由于警方因安全担忧罢工而不得不中止。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_tesla_new_model" target="bbc-mirror">特斯拉发布“买得起”的电能汽车 - Model 3</a>
 </h2>
 <p>豪华电动汽车制造商特斯拉发布了Model 3， 这是该公司目前售价最底的电能汽车。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160401_taiwan_random_knife_attack" target="bbc-mirror">观察：一名女童走了以后　不平静的台湾</a>
 </h2>
 <p>这桩突如其来的攻击事件，在台湾社会引起轩然大波，也获得媒体高度关注，相关新闻不断在各新闻媒介上大量播放及刊登。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_us_xi_thaad" target="bbc-mirror">习近平指美在韩部署萨德系统“损人不利己”</a>
-</h2>
-<p>中国外交部副部长郑泽光说，中国国家主席习近平在华盛顿与美国总统奥巴马的双边会谈时称，美国在韩国部署萨德反导弹系统“损人不利己”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
