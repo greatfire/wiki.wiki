@@ -45,7 +45,7 @@
 </h2>
 <p>这两个世界上最大的温室效应气体排放国家发表联合声明，呼吁其他国家也在下个月签署这项协议，以便让协议尽早生效。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_malaysia_china_fishing_boats" target="bbc-mirror">中国大批渔船惊现南海 马来西亚表示关切</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统参选人特朗普（Donald Trump）说堕胎妇女应受惩罚，但数小时后就表示收回上述言论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_technology_fbi_apple_iphone_crime" target="bbc-mirror">美国FBI将为警方解开另一部iPhone手机</a>
 </h2>
