@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160401/tc01lens-walter/" target="nyt-mirror">你的家具吞噬了你的个性？</a>
+</h2>
+<p>在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。                Margeaux Walter                                在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160401/c01climate/" target="nyt-mirror">中美联合声明，带头承诺签署巴黎气候协议</a>
 </h2>
 <p>习近平和奥巴马宣布将于4月22日签署联合国气候协议。奥巴马敦促其他国家也尽快签字。美国在环境问题上面临国内阻力，但中国出于自身利益会力推减排。                Evan Vucci/Associated Press                去年11月联合国气候变化大会期间，奥巴马总统与习近平主席在巴黎郊外的布尔歇。                 华盛顿——奥巴马总统和习近平主席周四表示，他们将于4月22日签署有关气候变化的《巴黎协议》(Paris Agreement)。当天是该联合国协议开放给各国政府签署的第一天。官员们表示，这个声明展示了世界上最大的两个温室气体排放国的...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">“私募一哥”的覆灭（一）：徐翔其人</a>
-</h2>
-<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">私募一哥的覆灭（一）：徐翔其人</a>
 </h2>
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
 <p>
