@@ -38,7 +38,7 @@
 </h2>
 <p>联合国对朝鲜实施的新制裁很大程度上依赖中国的配合，才能见效。但在丹东中朝边境，海关的监管仍存疏漏，煤铁和稀土走私猖獗。中国还给朝鲜石油进口开了口子。                Johannes Eisele/Agence France-Presse — Getty Images                朝鲜新义州，与中国边境城市丹东的对面，中间隔着一条鸭绿江。3月通过的对朝鲜的制裁协议，似乎对中朝贸易影响不大。                                    Yonhap/Agence France-Presse — Getty Images          ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160331/c31tibet/" target="nyt-mirror">藏语教育倡导者被控煽动分裂国家</a>
 </h2>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_china_pmi_march" target="bbc-mirror">中国3月制造业PMI升至50.2%  重回临界点以上</a>
+</h2>
+<p>中国官方公布的制造业PMI指数高于市场预期。即使在扣除了往年春节后的季节性上涨因素后，涨幅仍然较大。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160401_taiwan_random_knife_attack" target="bbc-mirror">观察：一名女童走了以后　不平静的台湾</a>
 </h2>
 <p>这桩突如其来的攻击事件，在台湾社会引起轩然大波，也获得媒体高度关注，相关新闻不断在各新闻媒介上大量播放及刊登。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>中国外交部副部长郑泽光说，中国国家主席习近平在华盛顿与美国总统奥巴马的双边会谈时称，美国在韩国部署萨德反导弹系统“损人不利己”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_france_labour_reform_protests" target="bbc-mirror">法国数十万人示威游行抗议劳工改革计划</a>
 </h2>
 <p>法国政府说，改革计划会使得解雇工人更为容易，将促使企业雇佣更多的员工，从而促进经济的发展。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_nuclear_summit" target="bbc-mirror">核安全峰会：美中讨论朝鲜南海等议题</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>马来西亚表示，已召见中国驻马来西亚大使，对大批悬挂中国国旗船只“侵入”南海的行为表示关切。据报，中国海警船队护送这些渔船。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_donald_trump_abortion_controversy" target="bbc-mirror">美国特朗普在反堕胎言论招致批评后退缩</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
 </h2>
 <p>演员柳岩作为伴娘被包括伴郎在内的男士差点扔到水中，引发中国网民对“闹伴娘”习俗的讨论。柳岩的经纪人接受BBC中文网的专访。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国称“勿指手划脚”</a>
-</h2>
-<p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

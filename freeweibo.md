@@ -38,6 +38,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3959355692564896" target="freeweibo-mirror">【某报最新一期封面】唉，你们就。。。</a>
+</h2>
+<p>【某报最新一期封面】唉，你们就。。。<br><img src="http://ww2.sinaimg.cn/large/62b31d36gw1f2guttsrpmj20b40emabj.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3959351523790226" target="freeweibo-mirror">SPAM #985早新闻即将播出#（三）◆疯狂司机酒后驾车、…</a>
 </h2>
 <p>SPAM #985早新闻即将播出#（三）◆疯狂司机酒后驾车、无证驾驶，从扬州主城区到江都共造成5起交通事故； ◆行风追踪：听众投诉，邗江区兴扬花园小区乱收费服务不达标？物价部门作何答复？  欢迎您收听《985早新闻》节目！[爱你]<br><img src="http://ww2.sinaimg.cn/large/67fe74afjw1f2gu48mai7j20b606oweu.jpg"></p>
@@ -84,13 +90,13 @@
 </h2>
 <p>SPAM //@铁帅涅槃4:用时4小时零2分钟，超过千转[耶]</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959226638234806" target="freeweibo-mirror">SPAM 在愚人节到来之前，再玩一次真心话[哈哈]@理肤泉l…</a>
 </h2>
 <p>SPAM 在愚人节到来之前，再玩一次真心话[哈哈]@理肤泉larocheposay http://t.cn/RqAflB9 .<br><img src="http://ww4.sinaimg.cn/large/7fad39afjw1f2gfvzr9cgj21dn0y07wh.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959224487163936" target="freeweibo-mirror">如果没做亏心事有什么可怕的呢。</a>
 </h2>
@@ -125,12 +131,6 @@
 	<a href="https://freeweibo.com/weibo/3959198570165517" target="freeweibo-mirror">当举报成为职业，举报成为表彰对象时，文革的一幕幕开始接近……</a>
 </h2>
 <p>当举报成为职业，举报成为表彰对象时，文革的一幕幕开始接近……<br><img src="http://ww3.sinaimg.cn/large/9154fba0jw1f2gcrzqvzej20iv0d5acg.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3959198042126984" target="freeweibo-mirror">SPAM 好啊，学台湾，先来个38年的戒严再说。</a>
-</h2>
-<p>SPAM 好啊，学台湾，先来个38年的戒严再说。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
