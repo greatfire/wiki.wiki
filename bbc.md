@@ -45,7 +45,7 @@
 </h2>
 <p>英国《经济学人》期刊在最新发表的文章中分析了中国出现的对习近平的个人崇拜，认为他推行的高压政策以及强化自己权力的做法并不能给他带来安全，也不能帮助稳定中国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">健康调查：全球成年肥胖者人数激增</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>台湾统一集团创办人高清愿日前过世，享寿88岁。一生创立台湾的超商王国外，速食面及食品业版图更横跨两岸。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_china_us_climate_change" target="bbc-mirror">中美发布两年内第三份气候变化联合声明</a>
 </h2>
