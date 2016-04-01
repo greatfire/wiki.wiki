@@ -51,7 +51,7 @@
 </h2>
 <p>切尔诺贝利核事故是历史上最严重的核电站反应堆事故。事故波及范围极大，以至于普里皮亚季小镇被遗弃。记者前往探访小镇，感受“鬼城”的生活。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_hongkong_atv" target="bbc-mirror">香港亚洲电视将停止广播</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>一批香港青年声称要成立政党争取香港独立，中联办主任张晓明在一个电视节目上回应指，虽然“港独”不可能实现，但不能因此“姑息”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160401_taiwan_random_knife_attack" target="bbc-mirror">观察：一名女童走了以后　不平静的台湾</a>
 </h2>
