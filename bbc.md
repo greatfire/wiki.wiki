@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160401_taiwan_random_knife_attack" target="bbc-mirror">观察：一名女童走了以后　不平静的台湾</a>
+</h2>
+<p>这桩突如其来的攻击事件，在台湾社会引起轩然大波，也获得媒体高度关注，相关新闻不断在各新闻媒介上大量播放及刊登。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_us_xi_thaad" target="bbc-mirror">习近平指美在韩部署萨德系统“损人不利己”</a>
+</h2>
+<p>中国外交部副部长郑泽光说，中国国家主席习近平在华盛顿与美国总统奥巴马的双边会谈时称，美国在韩国部署萨德反导弹系统“损人不利己”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_france_labour_reform_protests" target="bbc-mirror">法国数十万人示威游行抗议劳工改革计划</a>
 </h2>
 <p>法国政府说，改革计划会使得解雇工人更为容易，将促使企业雇佣更多的员工，从而促进经济的发展。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>这名55岁的女性嫌疑人的工作地点是意大利西海岸小城皮奥恩比诺一家医院的重症监护病房，负责麻醉工作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_sea_military" target="bbc-mirror">南海争议：白宫称各国都应接受非军事化原则</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国称“勿指手划脚”</a>
 </h2>
 <p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_south_sea_china_air_defense_zone_us" target="bbc-mirror">中美辩南海防空识别区 中国警告“勿指手划脚”</a>
-</h2>
-<p>针对美国官员表示中国可能在南海设立防空识别区，中国国防部发言人回应是否划设是国家主权，不需要其他国家指手划脚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/03/160331_press_review_steel_controversy" target="bbc-mirror">英媒：与中国抗争是拯救钢铁行业的唯一之道</a>
-</h2>
-<p>英国《每日电讯报》刊登该报国际商业事务编辑评论文章认为，中英之间的特殊关系危及英国钢铁行业的存亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
