@@ -28,7 +28,7 @@
 本网稍后将有更为详尽的报道，敬请留意。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"IS"下一目标是德国？德国官方有话说</a>
 </h2>
