@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOIX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会 关注朝鲜半岛与恐怖主义</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 周五，在华盛顿举行的核安全峰会上，美国总统奥巴马呼吁各方警惕"核恐怖主义"。他说："毫无疑问，如果那些疯子能够得到核材料，他们肯定会尽可能多地杀人。"奥巴马此番表态，暗指恐怖组织"伊斯兰国"对核材料抱有浓厚兴趣。</p>
+<p>
+奥巴马呼吁全球各国应共同行动，保护核材料的安全。他对与会的50多个国家首脑及政府高官表示，没有任何一个国家能够单独完成这一任务。</p>
+<p>
+上周，布鲁塞尔恐怖袭击之后，调查人员一度发现恐怖分子曾经试图染指比利时境内的核电站。也因此，如何防范恐怖分子获得危险的核材料，成为了本次核安全峰会的中心议题。</p>
+<p>
+周五下午，核安全峰会专门抽出时间来讨论了"伊斯兰国"问题。美国总统奥巴马说，在布鲁塞尔的悲剧发生之后，国际社会利用此次核安全峰会契机，讨论应当如何采取进一步的措施打击"伊斯兰国"。</p>
+<p>
+在峰会上，中国方面则宣布，将和美国联手，加强在边境地区对核材料的搜查工作。中国海关总署监管司副司长李伟在峰会上透露，中美两国近年来一直在紧密合作，打击核材料走私、防范"核恐怖主义"。李伟还表示，中国海关将加强与国际原子能机构、世界海关组织以及美国、俄罗斯及亚太地区等国家的合作与交流。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159645/19157294" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157294_404,00.jpg" alt="Nordkorea Raketentest " title="朝鲜4月1日中午又试射了一枚短程导弹"></a>
+<p>朝鲜4月1日中午又试射了一枚短程导弹</p>
+</div> <p>
+<b>峰会期间</b> <b>朝鲜继续挑衅</b></p>
+<p>
+本次峰会的另一个重点则是
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380">朝鲜半岛核问题</a>。奥巴马与习近平周四下午就此进行了会晤后，美国总统表示，美中双方都"致力于实现半岛无核化、全面落实联合国的对朝制裁"；习近平也赞扬了两国在朝核问题上的"有效合作与交流"。两国官方随后发布了一份共同声明，承诺推进在核安全领域的技术措施，致力于"通过减少核恐怖主义威胁，营造和平稳定国际环境，并使全球核安全体系更为包容、协调、可持续、强有力，以实现共赢和共同安全"。在与习近平会晤前，奥巴马还和韩国总统朴槿惠以及日本首相安倍晋三会谈，强调必须落实联合国制裁，阻止朝鲜继续挑衅。</p>
+<p>
+就在周五白天，朝鲜又向半岛东部海域发射了一枚导弹。韩国国防部注意到了这枚导弹的发射，但是暂时还无法确认该导弹的确切射程以及精确的弹道。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会首日聚焦朝核问题 美中互有让步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第四届国际核安全峰会首天，朝鲜核问题尤其成为东亚各国领导人与东道主奥巴马总统会谈的主题。美中两国元首达成协议，深化核安全合作；中国专家称，在朝鲜半岛问题上，美中分歧依旧，但两国领导人此次明显互有让步。 (01.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BC%9A%E6%99%A4%E4%B9%A0%E8%BF%91%E5%B9%B3/a-19157026" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 奥巴马会晤习近平</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四在美国首都华盛顿召开的核安全峰会上，美国总统先与日本、韩国的首脑进行了会晤，协调对朝鲜的立场。紧接着，奥巴马还和与会的中国国家主席习近平进行了会谈。 (31.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+过去一段时间里，朝鲜曾多次发射导弹，其中包括二月份发射的一枚远程导弹。而在今年1月，朝鲜进行了该国第四次核试验，导致联合国安理会在3月初通过对朝鲜新制裁决议。</p>
+<p>
+韩国方面周五还称，朝鲜近日向GPS卫星导航系统发射干扰信号，致使至少70艘韩国船只被迫返回港口。</p>
+<p>
+<b>朝鲜驻日内瓦特使霸气接受采访</b></p>
+<p>
+本周五，朝鲜常驻联合国日内瓦办事处代表徐世平在接受路透社专访时表示，尽管面临美国及其盟友的阻挠，朝鲜仍将坚持开展其核武器及弹道导弹研发计划。</p>
+<p>
+徐世平在采访中谴责了美韩举行的大规模联合军演，认为其目的在于"对朝鲜最高领导人进行斩首行动、征服平壤"。他认为，如果美国继续这一策略，"那我们也必须采取反制措施，因此我们必须发展、制造更多的核威慑。"</p>
+<p>
+徐世平还表示，经济建设与核力量发展同步"既是我国、也是我党的方针"。针对韩国方面指责平壤干扰GPS信号，徐世平则说，首尔方面"制造了太多的假消息"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159645/19159655" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19159655_404,00.jpg" alt="So Se Pyong nordkoreanischen Botschafter in Genf" title="朝鲜常驻联合国日内瓦办事处代表徐世平"></a>
+<p>朝鲜常驻联合国日内瓦办事处代表徐世平</p>
+</div> <p>
+徐世平同时还指责了联合国安理会的对朝制裁决议，认为该决议"不公正"，并称朝鲜现在正忙于应付半岛当前的"半战争状态"。而针对中美两国不断强调的半岛无核化，徐世平更是直接了当地说："半岛无核化已经一去不复返。"徐世平还说，朝鲜"不在乎中国等国想要做什么，我们要走我们自己的道路。"他还将正在召开的核安全峰会称为"某种宣传措施"。</p>
+<div>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
+</div>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会亮绿灯 遣返计划准备就绪</a>
 </h2>
 <p>
@@ -1031,84 +1111,6 @@ rechts
 今年3月初，另一评级机构穆迪也曾经将中国评级展望下调至"负面"。穆迪指出，如果没有令人信服的有效改革措施，中国经济将大幅降温；其原因则是企业背负的高额债务会导致投资锐减，而人口老龄化也会进一步加剧局势。中国财政部长楼继伟不久后则反驳称，中国"不特别介意他们的评级，不必一个个去拜评级机构的码头"。他还说，"希腊出这么大问题的时候，它的评级当时高于中国。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INVA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：反对布鲁塞尔的“新开始”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）捷克总统泽曼表态直截了当：过去，同中国的关系"非常糟糕"，一大原因在于，捷克"过度屈服于来自美国和欧盟的压力"，而现在，时过境迁，这样的状况该结束了。他称，今后，捷克再也不会干预别国内政，捷克是"独立的国家"，将恢复"基于自身利益"的外交政策。这是说给布鲁塞尔听的。因为，尽管布拉格要比奥德河畔法兰克福(德国)或维也纳(奥地利)的地理位置更偏西，但泽曼感到捷克被布鲁塞尔定位成了东欧国家、受到了忽视。</p>
-<p>
-泽曼的这一信息意在讨好习近平主席及其随行经济代表团。中国国家元首亲访布拉格，这是50多年来的第一次。有习近平这样的重要国家贵宾在布拉格作中途停留，在泽曼的任期内也还是破天荒的事情。而且，布拉格还是习近平此次在欧洲的唯一一站。本周三，他便继续前往美国，出席核峰会去了。习近平的中途停留满足了泽曼的愿望，给两国关系以"新开始"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E9%97%AE%E6%8D%B7%E5%85%8B-%E7%A4%BC%E9%81%87%E6%8A%97%E8%AE%AE%E5%8F%8C%E6%94%B6/a-19151433" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访问捷克 礼遇抗议双收</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平访问捷克，受到捷克总统泽曼的热烈欢迎，同时也受到捷克人权人士的抗议。批评人士指责政府只注重经济利益，忽略人权。
-(30.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%8D%B7%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB%E5%8F%8D%E5%AF%B9%E6%B4%BE%E4%BE%A7%E7%9B%AE%E6%80%BB%E7%BB%9F%E6%AC%A2%E8%BF%8E/a-19147043" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中捷战略伙伴关系：反对派侧目、总统欢迎</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平在布拉格受到了捷克总统泽曼隆重的欢迎。双方在周二签署了中捷战略伙伴关系戏协议。捷克反对派指责政府和总统对北京曲意奉承。 (28.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E6%8D%B7%E8%AE%BF%E9%97%AE-%E6%B3%BD%E6%9B%BC%E6%8C%A8%E6%89%B9/a-19146119" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平抵捷访问 泽曼挨批</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国主席习近平周一抵达布拉格，开始他对捷克共国的首次国事访问。曾以反共产主义言论著称的捷克现总统泽曼致力于同北京建立密切关系。 人权组织指责布拉格政府以牺牲人权为代价换取北京投资。 (28.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E6%8D%B7%E5%85%8B-%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%A2%AB%E9%BB%91/a-19144776" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访捷克 五星红旗被“黑”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平将于周一（3月28日）开始对捷克进行国事访问。然而，在这位中国一把手临行前，捷克首都布拉格的多面中国国旗遭破坏。 (27.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>望北京洒金</b></p>
-<p>
-为使其基本设施现代化，捷克也亟需投资。鉴于来自欧盟的资助款已告罄、或肯定不够，难使国家进入先进行列，泽曼便着力于从北京搞钱。两年前，双方就已签署了一系列协议。此后，中国投资款不仅流入了捷克的金融领域和传媒业，而且也流入了一个布拉格足球俱乐部、一个捷克大型啤酒商及航空工业。光是山西的机械制造商西安陕鼓动力有限公司就出资3.18亿元人民币（4350万欧元），购得捷克涡轮机生产商Brno Ekol公司70%的股份。</p>
-<p>
-过去两年，中国在捷克的投资从大约1.8亿欧元跃升至14亿欧元；到去年年底，捷克在华投资额更达到16亿欧元以上。很多捷克企业家认识到，在中国所倡导的"一带一路"战略上，位处中、东欧的捷克将获重要角色。拜地理位置之赐，捷克具有作为转运及物流枢纽的中心意义。从去年秋天以来，北京和布拉格之间有了直线通航。中国游客数量也相应增加，前往布拉格的中国游客比例猛增30%以上。捷克之所以为中国人所知，首先是因为汽车品牌斯柯达出自捷克，去年，斯柯达在中国销售量达到27万辆。</p>
-<p>
-<b>只是部分捷克人欢迎习近平</b></p>
-<p>
-过去几年里，习和泽曼会面总共有4次。捷克是同中华人民共和国建立外交关系的首批国家之一，迄今已有67年了。根据莫斯科的旨意，捷克的工程师们曾在上世纪的五、六十年代出力协助中国的重建事业。中国对泽曼的重要性有多大，布鲁塞尔可以从去年9月中国人民抗日战争胜利70周年庆祝活动上观察到。尽管布鲁塞尔建议，不要这么做，泽曼仍作为唯一的欧盟成员国国家元首去了北京。在布鲁塞尔，人们对此当然愤怒，但还是吞下了这口恶气。</p>
-<p>
-对于很多捷克公民、以及泽曼的前任--已故总统哈维尔来说，受欢迎的访客应该是达赖喇嘛。因此，泽曼路线的支持者和反对者在布拉格的大街上发生对立。当局不得不采取高度安全措施，布拉格的空域被部分关闭。习主席此行中一定感觉到了，他只受到了部分民众的友好接待。习近平也只能忍了。对他来说，民众对中国的批评，远不如捷克政府也赞同的对布鲁塞尔的批评更重要。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19156584/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title=" 德国之声专栏作者泽林(Frank Sieren)已经在北京生活了20多年。"></a>
-<p> 德国之声专栏作者泽林(Frank Sieren)已经在北京生活了20多年。</p>
-</div> <p>
-<b>东欧对中国意义重大</b></p>
-<p>
-对布鲁塞尔的愤怒，不论是否有道理，都有助于习近平使中国在东欧进一步深入扎根，当然，这无须询问布鲁塞尔是否同意。因为，在中国的扩张战略中，多年来，东欧已经是一个中心区域。2010年，16个中、东欧国家对华贸易量为439亿美元，2014年已增为602亿。至2019年，对华贸易额要达到1200亿。虽然声称不干涉内政，习近平由此当然会影响欧洲内部的力量关系。现在要看布鲁塞尔如何应付欧盟大家庭内的这个刺儿头成员了。泽曼正看着呢。在这一点上，也适用那句俗谚：鹬蚌相争，渔翁得利。至少在捷克人没有更明显地反对中国之前是这样的。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

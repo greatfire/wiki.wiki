@@ -27,7 +27,7 @@
 </h2>
 <p>比利时布鲁塞尔机场周五（4月1日）部分开放的计划由于警方因安全担忧罢工而不得不中止。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_tesla_new_model" target="bbc-mirror">特斯拉发布“买得起”的电能汽车 - Model 3</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
