@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_retail_sales_slump" target="bbc-mirror">香港零售销货价值下跌逾两成  单月跌幅17年来最高</a>
+</h2>
+<p>香港零售行业二月份销售总销货价值较去年同月下跌逾20%，为17年内的最大跌幅。零售业界形容情况 “严峻”，零售业前景未见乐观。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_nuclear_tests_obama_xi" target="bbc-mirror">奥巴马：美中将合作应对朝鲜核威胁</a>
 </h2>
 <p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一批香港青年声称要成立政党争取香港独立，中联办主任张晓明在一个电视节目上回应指，虽然“港独”不可能实现，但不能因此“姑息”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160401_taiwan_random_knife_attack" target="bbc-mirror">观察：一名女童走了以后　不平静的台湾</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_india_flyover_collapsed" target="bbc-mirror">印度加尔各答在建高架桥垮塌 死伤严重</a>
 </h2>
 <p>救援人员目前仍在徒手挖掘据信被埋在垮塌高架桥下的数十人，目前确认14人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_analysis_uk_china_steel_controversy" target="bbc-mirror">英中钢铁业困境：国有化、去产能、保就业？</a>
-</h2>
-<p>英国钢铁业面对倒闭压力，批评者认为英国同中国发展特殊贸易关系造成了钢铁业的困境。英国政府受到失业压力造成的压力，中国政府去产能的同时还担心社会稳定问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
