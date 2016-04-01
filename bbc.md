@@ -93,7 +93,7 @@
 </h2>
 <p>救援人员目前仍在徒手挖掘据信被埋在垮塌高架桥下的数十人，目前确认14人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_analysis_uk_china_steel_controversy" target="bbc-mirror">英中钢铁业困境：国有化、去产能、保就业？</a>
 </h2>
