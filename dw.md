@@ -17,6 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1INqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智能手机市场疲软 华为仍创七年最大升幅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一份研究显示，全球范围智能手机市场今年将首次出现个位数增长。高德纳市场咨询公司（Gartner）周四预计，销量将仅增加7%，达到15亿部。原因可能是重要销售市场中国和北美的需求停滞。“智能手机市场世界范围两位数增长的时代已经结束了”，高德纳公司的专家阿特瓦尔（Ranjit Atwal）说。<br><br>
+专家甚至预计2016年电脑市场出货量会有1.5%的下滑，但在2017年会有所反弹，重新出现增长。<br><br>
+与此同时，全球最大的电信设备制造商之一、中国华为技术有限公司在周五公布了2015年年报，得益于全球智能手机销售强劲和升级为4G无线网络，公司净利润增长达到32%，为369亿元。2015年全球营收增长37%，达到 3950亿元。此外，消费者业务部的收入增长73%，达1291亿元，为2008年以来最高。<br><br>
+华为拥有中国最大的企业研究开发部门。在2015年投入了596亿元用于研发方面，同比增长46%。<br><br>
+华为公司成立于1987年，2009年开始生产智能手机。据市场研究机构IDC信息，华为在去年超越竞争对手联想，成为全球第三大手机制造商，仅次于三星和苹果。2015年，华为的智能手机出货量达1.08亿部，是首个年度出货量过亿的中国手机厂商。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家警告：愚人节影响德国经济</a>
 </h2>
 <p>
@@ -482,7 +495,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INgJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主嫌或在10天内被引渡至法国</a>
 </h2>
@@ -983,41 +996,6 @@ Bobs国际评委会英语组成员，<a href="https://globalvoices.org/">"全球
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMYh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权组织重申须加大对卡塔尔施压</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大赦国际周四（3月31日）在柏林公布一份有关2022年世界杯足球赛主办国卡塔尔外来劳工状况的最新调查报告，再度呼吁国际足联对卡塔尔施压，改善建筑工地劳动条件。大赦国际德国分部卡塔尔问题专家施波特尔（Regina Spöttl）表示，国际足联必须立即加大对卡塔尔的压力。她批评说，自2010年将主办权授予卡塔尔以来，国际足联没有做出足够的努力，改善卡塔尔世界杯工地的有损人类尊严的工作条件。她强调，如果国际足联现在还不行动，那么，2022世界杯赛将以成千上万外籍劳工移民受尽盘剥为代价，该组织要对此共同承担责任。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19152959/19093106" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19093106_404,00.jpg" alt="Al Khalifa Stadion Katar " title="哈利法世界杯主体育场工地"></a>
-<p>哈利法世界杯主体育场工地</p>
-</div> <p>
-<b>强制劳工</b></p>
-<p>
-为撰写在柏林公布的这一报告，国际大赦组织询问了200多名客籍劳工。他们分别在多哈的哈利法体育场和体育训练中心工地打工。调查结果显示，外来劳工移民在卡塔尔遭遇一系列非人道待遇，人权频繁受侵犯，强制劳工事件也不时发生。报告指出，外来劳工在抵达卡塔尔后便被拿走护照，从而无法在工作合同到期前离开。</p>
-<p>
-大赦国际指控说，很多劳工被拖欠数月后才拿到还常常低于合同所约定的薪水。大赦国际预期，未来两年内，在世界杯建筑工地的客籍劳工人数还会增至3.6万，为现在的10倍。90%的客籍劳工来自孟加拉、印度和尼泊尔等东南亚国家。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19152959/19100193" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19100193_404,00.jpg" alt="Katar WM-Baustelle Khalifa International Stadium" title="客籍劳工大都来自东南亚"></a>
-<p>客籍劳工大都来自东南亚</p>
-</div> <p>
-卡塔尔政府曾许诺，至2015年底前，落实国际社会所要求的改革措施，改善外来劳工的工作条件。</p>
-<p>
-与大赦国际一样，其它人权组织也一再对卡塔尔的世界杯建筑工地的工作条件提出批评。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
