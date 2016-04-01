@@ -76,7 +76,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机笼罩日本经济</a>
 </h2>
@@ -160,7 +160,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INrL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">技巧高超的外交家—德国前外长根舍病逝</a>
 </h2>

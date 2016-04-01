@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_us_election_witness_hillary" target="bbc-mirror">美国大选直击：希拉里重返纽约“哈林”</a>
+</h2>
+<p>在拥有超过六成非裔人口的哈林区，希拉里得到返乡般的温暖。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_angsang_suukyi_new_role" target="bbc-mirror">缅甸为昂山素季设立“国务顾问”新角色</a>
 </h2>
 <p>缅甸上议院通过一项法令，为缅甸民主派领导人昂山素季设立了一个新角色 -- “国务顾问”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_nuclear_summit" target="bbc-mirror">核安全峰会：美中讨论朝鲜南海等议题</a>
 </h2>
 <p>美国总统奥巴马表示，他和中国国家主席习近平都承诺，致力推动朝鲜半岛的无核化，他计划与习近平讨论人权、网络安全与南海议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_italy_nurse_murder" target="bbc-mirror">意大利女护士涉嫌谋杀13名患者被捕</a>
-</h2>
-<p>这名55岁的女性嫌疑人的工作地点是意大利西海岸小城皮奥恩比诺一家医院的重症监护病房，负责麻醉工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
