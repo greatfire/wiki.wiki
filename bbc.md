@@ -39,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马表示，他和中国国家主席习近平都承诺，致力推动朝鲜半岛的无核化，他计划与习近平讨论人权、网络安全与南海议题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_italy_nurse_murder" target="bbc-mirror">意大利女护士涉嫌谋杀13名患者被捕</a>
 </h2>
