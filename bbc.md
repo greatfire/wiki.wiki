@@ -57,7 +57,7 @@
 </h2>
 <p>缅甸上议院通过一项法令，为缅甸民主派领导人昂山素季设立了一个新角色 -- “国务顾问”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_economist_xijinping" target="bbc-mirror">《经济学人》：警惕对习近平的个人崇拜</a>
 </h2>
