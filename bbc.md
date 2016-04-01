@@ -93,7 +93,7 @@
 </h2>
 <p>中国外交部副部长郑泽光说，中国国家主席习近平在华盛顿与美国总统奥巴马的双边会谈时称，美国在韩国部署萨德反导弹系统“损人不利己”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_france_labour_reform_protests" target="bbc-mirror">法国数十万人示威游行抗议劳工改革计划</a>
 </h2>
