@@ -32,13 +32,19 @@
 </h2>
 <p>维权人士倪玉兰被美国政府授予“国际妇女勇气奖”，但因中国政府阻挠，不能领奖。她在采访中说，当局认为她与维权律师有联系，拒绝发给她护照。                Andy Wong/Associated Press                2010年时的倪玉兰。她因维权问题与政府发生过冲突，好几次身陷囹圄。                北京——一位著名的人权倡导者周四表示，中国当局禁止她前往美国，从国务卿约翰·克里(John Kerry)手中接过一个表彰其勇气的奖项。这名维权者名叫倪玉兰，现年56岁，因帮助住户反抗政府的驱逐而闻名。她是今年荣获“国际妇女勇气奖”的14人之一，原定于...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160401/c01sanctions/" target="nyt-mirror">中朝边境有漏洞，违禁物资继续跨过鸭绿江</a>
 </h2>
 <p>联合国对朝鲜实施的新制裁很大程度上依赖中国的配合，才能见效。但在丹东中朝边境，海关的监管仍存疏漏，煤铁和稀土走私猖獗。中国还给朝鲜石油进口开了口子。                Johannes Eisele/Agence France-Presse — Getty Images                朝鲜新义州，与中国边境城市丹东的对面，中间隔着一条鸭绿江。3月通过的对朝鲜的制裁协议，似乎对中朝贸易影响不大。                                    Yonhap/Agence France-Presse — Getty Images          ...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160401/c01chinasingapore/" target="nyt-mirror">新加坡外交官抱怨中国外交“蛮不讲理”</a>
+</h2>
+<p>中国外交官难打交道是出了名的，但你很少听到人讲述到底有多难。新加坡一位资深外交官近日在演讲中，谈到了中国在谈判、国家领导人接待、南海秩序等方面的强硬做法。                Armed Forces of The Philippines, via European Pressphoto Agency                在有争议的南沙群岛，中国在赤瓜礁上修造了建筑物。照片由菲律宾军方提供。菲律宾和其他几个东南亚国家在南海与中国存在尚未解决的领土争端。                北京——中国外交官难打交道是出了名的，但你很少听到人讲述到底有多难。新加坡一位资深外交官揭开...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160331/c31tibet/" target="nyt-mirror">藏语教育倡导者被控煽动分裂国家</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160330/c30chinaresign/" target="nyt-mirror">《南方都市报》编辑辞职：“无法跟你们姓”</a>
 </h2>
 <p>在南都工作超过15年的余少镭在微博上贴出辞呈，上面写着“无法跟着你们姓”；并表示“这么长时间膝盖受不了”。习近平近期指示官媒必须“姓党”，收紧媒体控制。                Ma Zhancheng/Xinhua, via Associated Press                习近平上个月参观了中国中央电视台，他对员工讲话，强调跟党走的重要性。                香港——网上流传的一份辞呈显示，中国一家著名报社的编辑称自己再也无法承受国内严控媒体的压力，于是提出辞职。 这则声明出现在中国领导人越来越强调对媒体的控制之际。上个月，习近平参观了国家和党主办的顶级新闻...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">对冲基金之王的覆灭（一）：徐翔其人</a>
-</h2>
-<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个充满了隐秘的传奇。在经历无数次市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn             ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
