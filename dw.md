@@ -17,6 +17,199 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1INn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"IS"下一目标是德国？德国官方有话说</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦刑事调查局(BKA）对"伊斯兰国"（IS）发出的新的袭击威胁进行了评估。路透社引述德国联邦刑事调查局(BKA）一位发言人周四（3月31日）的话称，警方知道"伊斯兰国"发布的这些图片，专家正在进行调查。</p>
+<p>
+这位发言人还说，"清楚地是，德国是国际恐怖组织袭击的目标之一，且袭击可能发生。但目前没有对我们的风险评估做出改变。"</p>
+<p>
+报道中称，周三（3月30日），一段据称是"伊斯兰国"发布的图片视频在社交网站Twitter流出。视频中一张以德国科隆波恩机场（Köln-Bonner Flughafen）为背景的图片下方用德语写道："比利时兄弟能做到的，你也能做到！（Was deine Brüder in Belgien schaffen, schaffst du auch!）"图片左侧，一名全副武装者面对着不远处的科隆波恩机场大楼站立着。</p>
+<p>
+另一张图片上则写着"德国是战场（Deutschland ist ein Schlachtfeld）"。图片是德国总理府在烈火中。视频中的所有图片都带有煽动性字眼，且都带有"伊斯兰国"宣传机构Furat Media的标识。</p>
+<p>
+监视国际恐怖组织网上活动的美国赛德情报集团（SITE Intelligence Group）的报道称，"伊斯兰国"先是在一个叫"德国穆斯林"的网站上贴出的上述照片。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157693/19135594" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19135594_404,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtige Brüder El Bakraoui" title="布鲁塞尔两名人弹已在爆炸中身亡"></a>
+<p>布鲁塞尔两名人弹已在爆炸中身亡</p>
+</div> <p>
+<b>"'伊斯兰国'可能随时发动袭击"</b></p>
+<p>
+3月22日布鲁塞尔机场和地铁站发生的爆炸袭击造成35人丧生，300多人受伤，是比利时迄今伤亡最惨重的恐袭。比利时检方现已对被逮捕的三人提出起诉。</p>
+<p>
+袭击发生后，德意志广播电台安全专家罗尔夫·克莱门特（Rolf Clement）在一次采访中表示，类似布鲁塞尔的袭击在其他国家也可能发生。"人们必须做好准备，能对'伊斯兰国'在欧洲各地可能发动的袭击迅速做出反应。"德国遭受恐怖袭击的危险并不比之前高，但其威胁程度已经很高了。</p>
+<p>
+专家估计，目前已有2万外国圣战者加入在叙利亚和伊拉克的"伊斯兰国"战斗中。约4000人来自西欧国家，其中来自德国的有500到600人。伦敦大学国王学院极端化与政治暴力国际研究中心（ICSR）1月底发布的研究报告显示，英国、法国和比利时加入"伊斯兰国"的人数相当高。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1INmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业PMI高于预期   专家：勿过度解读</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国制造业PMI今年三月上升到50.2，高于二月的49，仅略超过50的荣枯分界线。数字好于之前专家的预期。</p>
+<p>
+德国"焦点在线"（Fokus Online）指出，这个中国国家统计局公布的制造业超出分析人士的预测，之前，专家预测的数字大约是49.3。</p>
+<p>
+有经济学家表示，刺激政策实施一年后可能会显现出一些成效，特别是重振疲弱的房地产市场的措施。然而一些观察人士认为，中国仍然需要政府和央行的更多扶持。</p>
+<p>
+与此同时，财新和Marki联合对小型公司进行的非官方调查结果显示，三月制造业活动再次收缩。</p>
+<p>
+财新首席分析师何帆指出："产出和新订单分项升至50荣枯线以上，这表明政府采取刺激政策开始发生作用。……然而，鉴于当前情况仍然不太确定，政府需要继续通过适度温和的刺激措施加强市场信心。"</p>
+<p>
+《华尔街日报》本周五（4月1日）一篇相关文章指出，尽管中国央行自2014年末多次降息、下调银行存款准备金率并增加了基础设施支出，但中国经济表现一直不佳。去年中国经济较上年增长6.9%，为25年来最慢增速。今年第一季度经济数据将会在4月公布，预计增速将低于6.9%。</p>
+<p>
+该媒体还指出，一些经济学家依旧态度谨慎，华侨银行（OCBC Bank）经济学家谢栋铭说，这是相当大的反弹，但并不意味着可以重拾乐观，挑战依然存在，像产能过剩和高负债，都不是一两天能解决的。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19117768">
+<div class="mediaItem" data-media-id="19117768">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160315_001_china_01v_sd"><input type="hidden" name="file_duration" value="184"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="经济转型中的农民工"><input type="hidden" name="media_id" value="19117768"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160315_001_china_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">03:04</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>经济转型中的农民工</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/19117768">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IDP6%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5+http%3A%2F%2Fdw.com%2Fp%2F1IDP6%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Tumblr-sharing&name=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Weibo-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Renren-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Kaixin-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Digg-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1IDP6</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>经济转型中的农民工</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>裁员依旧</p>
+<p>
+国家和私营工厂上个月依旧在继续裁员。但人们并不能确定这波下岗潮是否已经趋于缓和。自去年6月起，中国失业率一直走高，官方数字表明，失业率可能慢慢趋于缓和，但财新的调查显示，制造业连续第29个月进行裁员，规模与二月份相当。</p>
+<p>
+《中国黄皮书》(China Beige Book)季度数据显示，企业大幅度裁员、压缩员工工资涨幅，这可能会打击国内消费，经济恢复也会因此受到影响。</p>
+<p>
+曾有政府高层内部人士向路透社透露，今后两三年内，国企将大幅裁减500万到600万员工，从而缓解工业产能过剩、环境污染等问题。</p>
+<p>
+全球能源与大宗商品价格在最近几周内也出现了有限的复苏迹象，这可能提振萎靡的石油业和矿业。</p>
+<p>
+非制造业回暖</p>
+<p>
+国家统计局官网发布的数据还可以看到，3月份，中国非制造业商务活动指数为53.8，高出二月份的52.7，略高于去年同期水平。</p>
+<p>
+路透社指出，这对中国领导人来说是一个好消息，因为他们尝试转型，试图减少对出口的依赖转而扩大国内消费。随着制造业陷入低迷，在过去几年，服务业已经成为促进就业和经济增长的主要支柱之一。</p>
+<p>
+评级机构
+<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E5%B0%86%E4%B8%AD%E5%9B%BD%E8%AF%84%E7%BA%A7%E5%B1%95%E6%9C%9B%E4%B8%8B%E8%B0%83%E8%87%B3%E8%B4%9F%E9%9D%A2/a-19156721">标准普尔</a>本周四（3月31日）表示，中国的改革步伐慢于预期，因此将中国的主权信用评级展望从"稳定"下调至"负面"。</p>
+<p>
+路透社指出，经济有改善的迹象，尽管幅度不大，但可以给北京更多的喘息空间，维持这些改革的进展。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点 美中互有让步</a>
 </h2>
 <p>
@@ -93,7 +286,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧锦赛若夺冠 德国国脚奖金有多少？</a>
 </h2>
@@ -121,7 +314,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点</a>
 </h2>
@@ -911,100 +1104,6 @@ rechts
 配制TATP炸药的过程，不但危险，同时还会散发出强烈的气味。这一民居何以长期没有引起安全部门的注意，直到今天仍是不解之谜。据称，曾有附近居民向警方举报这一民居内有可疑活动。民居业主表示，警方也确实对这一线索展开过调查，但显然他们并没有来民居内实地调查。</p>
 <p>
 在比利时打击恐怖主义的斗争中确实存在诸多体制性问题，其中有一条法律规定最具代表性：迄今为止，比利时警方不得在晚上21点至凌晨5点期间对民居展开搜查。比利时议会周二废除了这一规定。面对恐怖威胁，比利时当局显得有些手足无措，缺乏应对能力。据路透社报道，比利时警方已经将袭击者使用过的手提电脑寄往美国，希望联邦调查局能够获取电脑上的敏感信息。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宜家创始人90岁大寿 "抠"出一片新天地</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）如果让他谈谈他的成功秘诀，宜家创始人坎普拉德（ Ingvar Kamprad）几乎只有一个答案：节俭。在他90岁生日来临之际，瑞典电视台TV4播放了一部有关这位
-<a href="http://dw.com/zh/%E5%AE%B6%E5%85%B7%E5%B8%82%E5%9C%BA%E7%9A%84%E5%AE%9C%E5%AE%B6%E7%8E%B0%E8%B1%A1/a-2313197">宜家家居</a>的创始人的纪录片。他说： "斯莫兰人有点天生的抠门。"<br><br>
-斯莫兰地区位于瑞典南部，是坎普拉德的家乡。确切的说，他的家座落在小镇阿姆霍特附近的一个院落。在瑞士生活了40年，妻子逝世之后，这位亿万富翁重新返回到这里居住。坎普拉德在缴税方面也很抠。</p>
-<p>
-<b>外人难以看透的公司结构</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/17625981" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17625981_404,00.jpg" alt=" IKEA-Möbelhaus in Älmhult - Schweden" title="宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店"></a>
-<p>宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店</p>
-</div>
-<p>由于坎普拉德想方设法少缴税，他和他的公司也受到尖锐指责。1982年，坎普拉德将公司改成了一个基金，地址设在荷兰。包括宜家家居在内的整个公司经营结构令人几乎难以弄清楚。不过公司的心脏仍在阿姆霍特小镇的家中跳动。</p>
-<p>
-这位企业家在接受电视台采访时说："我很高兴回到老家，与那些和我一起长大的老朋友相聚。"其中几位目睹坎普拉德年轻时靠卖火柴起家、1943年只有17岁时就创建了宜家的老朋友已经逝世。</p>
-<p>
-乍看上去，阿姆霍特是个没有什么与众不同的普通小镇。但是如果细看，就会看到在这里的黄、蓝色
-<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%AE%9C%E5%AE%B6ikea%E5%AE%B6%E5%85%B7%E5%8C%97%E4%BA%AC%E5%BC%80%E4%BA%9A%E6%B4%B2%E6%9C%80%E5%A4%A7%E5%88%86%E5%BA%97/a-1965086">宜家商店</a>，聚集了来自几十个国家的创新产品。坎普拉德的3个儿子全部接手公司的生意。虽然他已经退出了公司监事会，但是把公司完全交给儿子管理他还不放心。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/18315467" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18315467_404,00.jpg" alt="IKEA-Filiale in Moskau" title="莫斯科的宜家家居店"></a>
-<p>莫斯科的宜家家居店</p>
-</div> <p>
-<b>到旧货市场购物</b></p>
-<p>
-在坎普拉德迎来90岁生日之际，他在瑞典南部的家中接受了电视台的采访。他谈了他成功的历程，同时也再次谈到他最喜欢谈的话题：节俭。他说："如果我看看我所穿的衣服，几乎没有哪件不是从旧货市场买来的。"这是一位常在跳蚤市场购物的亿万富翁。</p>
-<p>
-据宜家的一位发言人说，"宜家家族"为坎普拉德的90岁生日举行"内部庆祝活动"。但是她没有透露，这位
-<a href="http://dw.com/zh/%E5%AE%9C%E5%AE%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%8B%B1%E6%A0%BC%E7%93%A6%E5%9D%8E%E6%99%AE%E6%8B%89%E5%BE%B7/a-620460">公司创始人</a>是否参加庆典。</p>
-<p>
-对于许多人来说，无法想象宜家没有了坎普拉德。但是坎普拉德自己却对此毫不担忧。他说："我很幸运有3个儿子。他们都对经营宜家抱有极大的兴趣。我们学会了合作，团结一致，在不放弃基本思想的原则下，推动公司的发展。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎来90大寿的宜家家居创始人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）如果让他谈谈他的成功秘诀，宜家创始人坎普拉德（ Ingvar Kamprad）几乎只有一个答案：节俭。在他90岁生日来临之际，瑞典电视台TV4播放了一部有关这位
-<a href="http://dw.com/zh/%E5%AE%B6%E5%85%B7%E5%B8%82%E5%9C%BA%E7%9A%84%E5%AE%9C%E5%AE%B6%E7%8E%B0%E8%B1%A1/a-2313197">宜家家居</a>的创始人的纪录片。他说： "斯莫兰人有点天生的抠门。"<br><br>
-斯莫兰地区位于瑞典南部，是坎普拉德的家乡。确切的说，他的家座落在小镇阿姆霍特附近的一个院落。在瑞士生活了40年，妻子逝世之后，这位亿万富翁重新返回到这里居住。坎普拉德在缴税方面也很抠。</p>
-<p>
-<b>外人难以看透的公司结构</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/17625981" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17625981_404,00.jpg" alt=" IKEA-Möbelhaus in Älmhult - Schweden" title="宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店"></a>
-<p>宜家创始人坎普拉德家乡小镇阿姆霍特的宜家家居店</p>
-</div>
-<p>由于坎普拉德想方设法少缴税，他和他的公司也受到尖锐指责。1982年，坎普拉德将公司改成了一个基金，地址设在荷兰。包括宜家家居在内的整个公司经营结构令人几乎难以弄清楚。不过公司的心脏仍在阿姆霍特小镇的家中跳动。</p>
-<p>
-这位企业家在接受电视台采访时说："我很高兴回到老家，与那些和我一起长大的老朋友相聚。"其中几位目睹坎普拉德年轻时靠卖火柴起家、1943年只有17岁时就创建了宜家的老朋友已经逝世。</p>
-<p>
-乍看上去，阿姆霍特是个没有什么与众不同的普通小镇。但是如果细看，就会看到在这里的黄、蓝色
-<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E5%AE%9C%E5%AE%B6ikea%E5%AE%B6%E5%85%B7%E5%8C%97%E4%BA%AC%E5%BC%80%E4%BA%9A%E6%B4%B2%E6%9C%80%E5%A4%A7%E5%88%86%E5%BA%97/a-1965086">宜家商店</a>，聚集了来自几十个国家的创新产品。坎普拉德的3个儿子全部接手公司的生意。虽然他已经退出了公司监事会，但是把公司完全交给儿子管理他还不放心。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19151953/18315467" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18315467_404,00.jpg" alt="IKEA-Filiale in Moskau" title="莫斯科的宜家家居店"></a>
-<p>莫斯科的宜家家居店</p>
-</div> <p>
-<b>到旧货市场购物</b></p>
-<p>
-在坎普拉德迎来90岁生日之际，他在瑞典南部的家中接受了电视台的采访。他谈了他成功的历程，同时也再次谈到他最喜欢谈的话题：节俭。他说："如果我看看我所穿的衣服，几乎没有哪件不是从旧货市场买来的。"这是一位常在跳蚤市场购物的亿万富翁。</p>
-<p>
-据宜家的一位发言人说，"宜家家族"为坎普拉德的90岁生日举行"内部庆祝活动"。但是她没有透露，这位
-<a href="http://dw.com/zh/%E5%AE%9C%E5%AE%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%8B%B1%E6%A0%BC%E7%93%A6%E5%9D%8E%E6%99%AE%E6%8B%89%E5%BE%B7/a-620460">公司创始人</a>是否参加庆典。</p>
-<p>
-对于许多人来说，无法想象宜家没有了坎普拉德。但是坎普拉德自己却对此毫不担忧。他说："我很幸运有3个儿子。他们都对经营宜家抱有极大的兴趣。我们学会了合作，团结一致，在不放弃基本思想的原则下，推动公司的发展。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>

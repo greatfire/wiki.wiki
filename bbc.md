@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_hongkong_atv" target="bbc-mirror">香港亚洲电视将停止广播</a>
+</h2>
+<p>香港亚洲电视周六零时零分正式停播，为近六十年的历史划上句号。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
 <p>世界最大博彩业城市的博彩收益连续第22个月下跌，分析指跌幅大致在预期当中。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_china_pmi_march" target="bbc-mirror">中国3月制造业PMI升至50.2%  重回临界点以上</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>法国政府说，改革计划会使得解雇工人更为容易，将促使企业雇佣更多的员工，从而促进经济的发展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_nuclear_summit" target="bbc-mirror">核安全峰会：美中讨论朝鲜南海等议题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_technology_fbi_apple_iphone_crime" target="bbc-mirror">美国FBI将为警方解开另一部iPhone手机</a>
 </h2>
 <p>在本周成功解锁一部iPhone手机后，美国联邦调查局（FBI）称将为警方解开另一部手机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_south_africa_zuma_constitution" target="bbc-mirror">南非法庭裁定总统祖马公帑私用“违宪”</a>
-</h2>
-<p>南非最高法庭要求财政部在两个月内统计出总统祖马必须偿还的公款金额。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
