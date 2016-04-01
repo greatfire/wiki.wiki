@@ -95,7 +95,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会亮绿灯 遣返计划准备就绪</a>
 </h2>
@@ -371,7 +371,7 @@ rechts
 华为公司成立于1987年，2009年开始生产智能手机。据市场研究机构IDC信息，华为在去年超越竞争对手联想，成为全球第三大手机制造商，仅次于三星和苹果。2015年，华为的智能手机出货量达1.08亿部，是首个年度出货量过亿的中国手机厂商。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家警告：愚人节影响德国经济</a>
 </h2>
@@ -744,7 +744,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点 美中互有让步</a>
 </h2>
@@ -822,7 +822,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧锦赛若夺冠 德国国脚奖金有多少？</a>
 </h2>
@@ -850,7 +850,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点</a>
 </h2>
