@@ -51,7 +51,7 @@
 </h2>
 <p>台湾统一集团创办人高清愿日前过世，享寿88岁。一生创立台湾的超商王国外，速食面及食品业版图更横跨两岸。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_china_us_climate_change" target="bbc-mirror">中美发布两年内第三份气候变化联合声明</a>
 </h2>
