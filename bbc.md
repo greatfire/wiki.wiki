@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">研究表明：中国的肥胖人数超过了美国</a>
+</h2>
+<p>研究显示，世界上的肥胖的成人数量超过了体重不足者的数量，中国的肥胖人数超过了美国。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_airchina_cockpit_livestream" target="bbc-mirror">中国国航副驾驶起飞前玩视频直播遭处分</a>
 </h2>
 <p>中国国际航空公司宣布，已经对一名副驾驶员起飞前在驾驶舱内用直播软件进行视频直播做出了“严肃处理”，并称决不姑息这种影响飞行安全的行为。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_us_xi_thaad" target="bbc-mirror">习近平指美在韩部署萨德系统“损人不利己”</a>
 </h2>
 <p>中国外交部副部长郑泽光说，中国国家主席习近平在华盛顿与美国总统奥巴马的双边会谈时称，美国在韩国部署萨德反导弹系统“损人不利己”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_france_labour_reform_protests" target="bbc-mirror">法国数十万人示威游行抗议劳工改革计划</a>
-</h2>
-<p>法国政府说，改革计划会使得解雇工人更为容易，将促使企业雇佣更多的员工，从而促进经济的发展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
