@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160401/c01db-starwood/" target="nyt-mirror">安邦放弃收购喜达屋，竞购大战结束</a>
+</h2>
+<p>安邦周四正式撤回了对喜达屋140亿美元的收购方案，与万豪国际的竞购战戛然而止。安邦未明确解释为何放弃收购。尽管出价更高，但投资人和分析人士对安邦一直有顾虑。                Damian Dovarganes/Associated Press                洛杉矶，喜达屋酒店及度假村国际集团旗下的W酒店。                喜达屋酒店及度假村国际集团(Starwood Hotels and Resorts)并购战突然莫名其妙地终结了。目前，此家连锁酒店的最高出价者，由中国安邦保险领衔的财团在周四正式撤回了价值140亿美元的收购方案。 财团在周四的一份声...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160401/tc01zaha/" target="nyt-mirror">改变当代都市天际线的建筑大师逝世</a>
 </h2>
 <p>从北京到罗马，从伦敦到东京，扎哈·哈迪德的杰作遍布世界。北京的银河SOHO、望京SOHO和广州歌剧院是她留在中国的作品。这位建筑大师周四辞世，享年65岁。                Virgile Simon                                她是一位凭借非凡想象力驾驭几何美学、重新定义了当代建筑艺术的大师。她的作品为世界各地的著名城市留下了令人瞠目赞叹的地标——建筑大师扎哈·哈迪德周四在美国迈阿密因心脏病辞世，享年65岁。哈迪德生于伊拉克巴格达，曾在伦敦研习建筑设计，后加入英国籍。在中国，哈迪德留下了包括银河SOHO、望京SOHO和广州歌剧院在内的作品。她的作...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160330/tc30well-sitting/" target="nyt-mirror">久坐易早逝，赶紧站起来（英文）</a>
 </h2>
 <p>美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，日常生活中每个人都该尽量“站起来”，或多做简单的运动。（中文网欢迎读者试译本文。）                    iStock                                        摘要：美国预防医学杂志的一项研究表明，久坐将提高过早死亡的风险。研究人员建议，站起来或适当的体力运动将能够抵消久坐的负面影响。Sitting too much may increase the risk of dying prematurely, while replacing sitting time with...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160329/c29chinaclark/" target="nyt-mirror">对话：马云的商业帝国想和政府做朋友</a>
-</h2>
-<p>克拉克对中国科技产业素具洞见，他介绍阿里巴巴的新书即将出版。访谈中，他探讨了阿里巴巴和中国政府之间的纠葛与合作，也评论了马云与扎克伯格的不同。                Mark Schiefelbein/Associated Press                阿里巴巴集团创始人兼董事局主席马云在本月于北京举行的中国发展高层论坛的大会讨论间歇。                                                                                                Fang Lei                 ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

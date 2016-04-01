@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_" target="bbc-mirror">美中韩领袖核峰会相见　朝鲜发射飞弹反制</a>
+</h2>
+<p>星期四（3月31日）在美国华盛顿举行的核安全高峰会上，美中韩领袖先后展开会晤。这是朝鲜遭安理会制裁后，三国领袖首度齐聚，如何进一步应对朝鲜，成为本次峰会受关注的议题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_taiwan_kao_ching-yuan" target="bbc-mirror">横跨两岸商界：台湾统一集团创办人过世</a>
 </h2>
 <p>台湾统一集团创办人高清愿日前过世，享寿88岁。一生创立台湾的超商王国外，速食面及食品业版图更横跨两岸。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>《巴黎协定》需要代表至少55%全球碳排放的至少55个国家参加才能生效。中美两国排放总量占全球40%，中美签署协议意味着工作变得更加简单。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_retail_sales_slump" target="bbc-mirror">香港零售销货价值下跌逾两成  单月跌幅17年来最高</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>以全球首家华语电视台姿态开幕的香港亚洲电视的广播执照届满，结束59年历史。BBC中文网简要回顾这家电视台的往昔。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_sea_military" target="bbc-mirror">南海争议：白宫称各国都应接受非军事化原则</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_chen_guangbiao_controversy" target="bbc-mirror">网传被抓 “中国首善”陈光标辟谣称“不实”</a>
 </h2>
 <p>在网传涉嫌诈骗被抓后，备受争议的“中国首善”陈光标对BBC中文网表示，这个传言“不实”，并称自己被访时正在上海前往南京的高铁上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/03/160331_tw_letter_xiaodengpao_comforting_whom" target="bbc-mirror">台湾来鸿：为“小灯泡”讨公道抚慰了谁？</a>
-</h2>
-<p>台湾的台北市内湖区一个昵称“小灯泡”的4岁小女孩被人随机杀害，社会的反应是抚慰了谁的心？带给了谁安慰？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
