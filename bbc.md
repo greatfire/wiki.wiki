@@ -69,7 +69,7 @@
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
