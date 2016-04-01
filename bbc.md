@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_huawei_profit" target="bbc-mirror">中国电讯巨头华为全年利润增加了33%</a>
+</h2>
+<p>中国电讯巨头华为说到12月为止的全年利润比一年前增加了33%，原因是消费者大量需求其智能手机和其他装置。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_obama_nuclear_warning" target="bbc-mirror">美总统奥巴马警告核恐怖攻击将改变世界</a>
 </h2>
 <p>美国总统奥巴马在华盛顿举行的核安全峰会上说，恐怖主义者发动核攻击的威胁“改变世界”，真有此可能。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>缅甸上议院通过一项法令，为缅甸民主派领导人昂山素季设立了一个新角色 -- “国务顾问”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_economist_xijinping" target="bbc-mirror">《经济学人》：警惕对习近平的个人崇拜</a>
 </h2>
 <p>英国《经济学人》期刊在最新发表的文章中分析了中国出现的对习近平的个人崇拜，认为他推行的高压政策以及强化自己权力的做法并不能给他带来安全，也不能帮助稳定中国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">健康调查：全球成年肥胖者人数激增</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_nuclear_tests_obama_xi" target="bbc-mirror">奥巴马：美中将合作应对朝鲜核威胁</a>
 </h2>
 <p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_china_pmi_march" target="bbc-mirror">中国3月制造业PMI升至50.2%  重回临界点以上</a>
-</h2>
-<p>中国官方公布的制造业PMI指数高于市场预期。即使在扣除了往年春节后的季节性上涨因素后，涨幅仍然较大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
