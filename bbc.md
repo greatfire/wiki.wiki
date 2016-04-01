@@ -27,7 +27,7 @@
 </h2>
 <p>在拥有超过六成非裔人口的哈林区，希拉里得到返乡般的温暖。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_angsang_suukyi_new_role" target="bbc-mirror">缅甸为昂山素季设立“国务顾问”新角色</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港亚洲电视周六零时零分正式停播，为近六十年的历史划上句号。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160401_coc_students_expelled_mobiles" target="bbc-mirror">大家谈中国：“高中生带手机被劝退”背后有何真问题？</a>
 </h2>
