@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_china_pmi_march" target="bbc-mirror">中国3月制造业PMI升至50.2%  重回临界点以上</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>马来西亚表示，已召见中国驻马来西亚大使，对大批悬挂中国国旗船只“侵入”南海的行为表示关切。据报，中国海警船队护送这些渔船。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_donald_trump_abortion_controversy" target="bbc-mirror">美国特朗普在反堕胎言论招致批评后退缩</a>
 </h2>
