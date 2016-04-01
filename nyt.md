@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160401/c01chinalee/" target="nyt-mirror">访谈：在中国躲藏十年的脱北女孩</a>
+</h2>
+<p>1997年，17岁的朝鲜女孩李炫秀穿过鸭绿江，在中国隐姓埋名躲藏了十年，最终抵达韩国。她最近在北京公开讲述了自己的故事，同时谈到脱北者的困境和中朝关系。                Helene Franchineau/Associated Press                中国与朝鲜之间的边界很大一部分在鸭绿江上。图为鸭绿江上的一艘朝鲜船只。                                    Fred Dufour/Agence France-Presse — Getty Images                    李炫秀                ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160401/tc01lens-walter/" target="nyt-mirror">你的家具吞噬了你的个性？</a>
 </h2>
 <p>在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。                Margeaux Walter                                在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31mag-hedgefund2/" target="nyt-mirror">“私募一哥”的覆灭（二）：天才还是权贵傀儡？</a>
 </h2>
 <p>徐翔19岁名声鹊起，“总是玩大的”。从“宁波敢死队”到泽熙投资，盛名在外的他始终流言缠身，很多业内人士相信，相比金融天才，他更像是权贵的傀儡。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">“私募一哥”的覆灭（一）：徐翔其人</a>
-</h2>
-<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
