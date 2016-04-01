@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160401/c01china/" target="nyt-mirror">人权倡导者倪玉兰被中国禁止赴美国领奖</a>
+</h2>
+<p>维权人士倪玉兰被美国政府授予“国际妇女勇气奖”，但因中国政府阻挠，不能领奖。她在采访中说，当局认为她与维权律师有联系，拒绝发给她护照。                Andy Wong/Associated Press                2010年时的倪玉兰。她因维权问题与政府发生过冲突，好几次身陷囹圄。                北京——一位著名的人权倡导者周四表示，中国当局禁止她前往美国，从国务卿约翰·克里(John Kerry)手中接过一个表彰其勇气的奖项。这名维权者名叫倪玉兰，现年56岁，因帮助住户反抗政府的驱逐而闻名。她是今年荣获“国际妇女勇气奖”的14人之一，原定于...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160401/c01sanctions/" target="nyt-mirror">中朝边境有漏洞，违禁物资继续跨过鸭绿江</a>
 </h2>
 <p>联合国对朝鲜实施的新制裁很大程度上依赖中国的配合，才能见效。但在丹东中朝边境，海关的监管仍存疏漏，煤铁和稀土走私猖獗。中国还给朝鲜石油进口开了口子。                Johannes Eisele/Agence France-Presse — Getty Images                朝鲜新义州，与中国边境城市丹东的对面，中间隔着一条鸭绿江。3月通过的对朝鲜的制裁协议，似乎对中朝贸易影响不大。                                    Yonhap/Agence France-Presse — Getty Images          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">对冲基金之王的覆灭（一）：徐翔其人</a>
 </h2>
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个充满了隐秘的传奇。在经历无数次市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn             ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160330/t30reyburn/" target="nyt-mirror">中国买家顽强地在世界各地追寻中国文物</a>
-</h2>
-<p>据估算，2015年中国古董艺术品拍卖额里有82%都是在中国成交的，且近年来，无数中国买家在世界各地追寻着本国精品古董。交易商认为，中国古董市场的未来在中国。                Bardot Studio                3月12日在法国，三个明代铜鎏金佛像坐像以含交易费630万欧元（约合700万美元）的价格在波尔多拍卖行拍出，买家是20位亚洲竞拍者中的一位。                                    Eleanor Porter                    苏小白2015年的作品，“宽厚的平静”，以25万美元卖出。        ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
