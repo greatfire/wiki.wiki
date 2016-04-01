@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_bangladesh_hackheist_chinese" target="bbc-mirror">华商交还来自孟加拉银行的部分黑客盗窃款</a>
+</h2>
+<p>官员说，一名华人赌场经营者周四交还给孟加拉央行在美联储的帐户463万美元，孟加拉央行在美联储的帐户共被黑客盗走了8100万美元，黑客盗窃者在马尼拉赌场洗钱。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_brussells_airport_strike" target="bbc-mirror">布鲁塞尔爆炸：警察罢工 机场继续关闭</a>
 </h2>
 <p>比利时布鲁塞尔机场周五（4月1日）部分开放的计划由于警方因安全担忧罢工而不得不中止。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>发表在医学杂志《柳叶刀》上的一项调查发现，全球成人肥胖者人数超过体重过轻的人数，而中国的男性肥胖人数为4320万人，女性4640万人，占全球第一。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">研究表明：中国的肥胖人数超过了美国</a>
 </h2>
 <p>研究显示，世界上的肥胖的成人数量超过了体重不足者的数量，中国的肥胖人数超过了美国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_airchina_cockpit_livestream" target="bbc-mirror">中国国航副驾驶起飞前玩视频直播遭处分</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_issue_liaison_office" target="bbc-mirror">中联办主任张晓明称“港独”触及底线</a>
 </h2>
 <p>一批香港青年声称要成立政党争取香港独立，中联办主任张晓明在一个电视节目上回应指，虽然“港独”不可能实现，但不能因此“姑息”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160401_taiwan_random_knife_attack" target="bbc-mirror">观察：一名女童走了以后　不平静的台湾</a>
-</h2>
-<p>这桩突如其来的攻击事件，在台湾社会引起轩然大波，也获得媒体高度关注，相关新闻不断在各新闻媒介上大量播放及刊登。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
