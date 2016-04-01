@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_economist_xijinping" target="bbc-mirror">《经济学人》：警惕对习近平的个人崇拜</a>
+</h2>
+<p>英国《经济学人》期刊在最新发表的文章中分析了中国出现的对习近平的个人崇拜，认为他推行的高压政策以及强化自己权力的做法并不能给他带来安全，也不能帮助稳定中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">健康调查：全球成年肥胖者人数激增</a>
+</h2>
+<p>发表在医学杂志《柳叶刀》上的一项调查发现，全球成人肥胖者人数超过体重过轻的人数，而中国的男性肥胖人数为4320万人，女性4640万人，占全球第一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160401_fooc_chernoby_exclusion_zone" target="bbc-mirror">记者来鸿：切尔诺贝利核灾阴影挥之不去</a>
 </h2>
 <p>切尔诺贝利核事故是历史上最严重的核电站反应堆事故。事故波及范围极大，以至于普里皮亚季小镇被遗弃。记者前往探访小镇，感受“鬼城”的生活。</p>
@@ -39,13 +51,13 @@
 </h2>
 <p>世界最大博彩业城市的博彩收益连续第22个月下跌，分析指跌幅大致在预期当中。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_" target="bbc-mirror">美中韩领袖核峰会相见　朝鲜发射飞弹反制</a>
 </h2>
 <p>星期四（3月31日）在美国华盛顿举行的核安全高峰会上，美中韩领袖先后展开会晤。这是朝鲜遭安理会制裁后，三国领袖首度齐聚，如何进一步应对朝鲜，成为本次峰会受关注的议题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_taiwan_kao_ching-yuan" target="bbc-mirror">横跨两岸商界：台湾统一集团创办人过世</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>《巴黎协定》需要代表至少55%全球碳排放的至少55个国家参加才能生效。中美两国排放总量占全球40%，中美签署协议意味着工作变得更加简单。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_retail_sales_slump" target="bbc-mirror">香港零售销货价值下跌逾两成  单月跌幅17年来最高</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_sea_military" target="bbc-mirror">南海争议：白宫称各国都应接受非军事化原则</a>
 </h2>
 <p>美国白宫副国家安全顾问罗兹在华盛顿核安全峰会期间表示，南海纷争各国都应该一视同仁接受非军事化原则，无论各国的领土主张是什么。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_climate_accord_china_us" target="bbc-mirror">美中称两国将在下个月签署巴黎气候协议</a>
-</h2>
-<p>这两个世界上最大的温室效应气体排放国家发表联合声明，呼吁其他国家也在下个月签署这项协议，以便让协议尽早生效。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_malaysia_china_fishing_boats" target="bbc-mirror">中国大批渔船惊现南海 马来西亚表示关切</a>
-</h2>
-<p>马来西亚表示，已召见中国驻马来西亚大使，对大批悬挂中国国旗船只“侵入”南海的行为表示关切。据报，中国海警船队护送这些渔船。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
