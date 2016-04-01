@@ -17,6 +17,112 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点 美中互有让步</a>
+</h2>
+<p>
+
+
+
+<p>
+（德国之声中文网）对朝鲜核计划的忧虑确定了昨天在华盛顿开幕的第四届国际核安全峰会首天的气氛。还在峰会于晚间正式开始前，东道主、美国总统奥巴马便会晤了韩国总统朴槿惠和日本首相安倍晋三，就朝鲜核问题举行磋商。此后，奥巴马总统会晤中国主席习近平，朝鲜核问题亦为中心议题之一。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19156746" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19156746_404,00.jpg" alt="Washington Nukleargipfel Obama（2016.3.31）" title="奥巴马与韩、日领导人举行会谈"></a>
+<p>奥巴马与韩、日领导人举行会谈</p>
+</div>
+<p>奥巴马在同朴槿惠和安倍晋三会晤后表示，国际社会切实实施联合国颁布的对朝鲜的严厉禁运措施非常重要，必须阻止朝鲜继续挑衅。采取闭关锁国政策的朝鲜一再威胁发动核打击。</p>
+<p>
+在与习近平会晤后，奥巴马称，美中双方决心实现"朝鲜半岛无核化"、全面落实联合国制裁措施。习近平在赞扬了中美之间在"朝鲜核问题"上的"有效合作和交流"。不过，他没有发出关于北京愿意采取超过联合国安理会三月初对朝制裁决议案措施的信号。</p>
+<p>
+中国被认为是朝鲜的最重要盟友。</p>
+<p>
+根据美中两国领导人会谈的结果，美中两国未来将在核安全领域强化合作。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19157097" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157097_404,00.jpg" alt="Washington Nukleargipfel Obama Treffen Xi Jinping" title="奥、习会谈场面（2016.3.31）"></a>
+<p>奥、习会谈场面（2016.3.31）</p>
+</div>
+<p>中国外交部副部长郑泽光称，中美两国的目标是，确保核不扩散协议的实施，并在网络安全领域做出更多努力。他同时透露，奥巴马和习近平未能就有关南中国海的领土争议问题上取得进展。他称，习近平在会谈中强调，中国不希望第三方干涉主权问题。</p>
+<p>
+中国提出的主权要求几乎涵盖南海全部。文莱、马来西亚、菲律宾、越南以及台湾等南海周边国家和地区也提出部分主权要求。</p>
+<p>
+在两国领导人会晤后，白宫和中国官方媒体均发表了一份共同声明。两国在声明中承诺，推进在核安全领域的技术措施，其中包括阻止核材料走私、确保"放射源"安全。</p>
+<p>
+根据这一声明，两国决心"致力于通过减少和恐怖主义威胁，营造和平稳定国际环境，并使全球核安全体系更为包容、协调、可持续、强有力，以实现共赢和共同安全"。</p>
+<p>
+来自50多个国家的领导人和国际组织代表参加了此次核安全峰会。昨晚，峰会举行工作晚餐。峰会定于周五结束。本届会议的重点是，如何更好地保护核材料不落入极端分子之手。在极端圣战者武装"伊斯兰国"构成的威胁背景下，此次峰会获得特殊的意义。安全专家们担心，极端组织有可能得到走私核材料钚和高浓缩铀，从而制造出"脏弹"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19157294" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157294_404,00.jpg" alt="Nordkorea Raketentest " title="朝鲜又发射导弹（2016.4.1）"></a>
+<p>朝鲜又发射导弹（2016.4.1）</p>
+</div> 
+<p>
+<strong>中国专家：分歧重大但互有让步</strong></p>
+<p>
+在接受德国之声采访时，中国人民大学美国研究中心主任时殷弘教授指出，从此次美中领导人会谈结果看，双方均有让步，也继续存在重大分歧。</p>
+<p>
+时殷弘教授的看法是，有关朝鲜核问题，中美两国已完成最重大的合作。但是，在中国至为关心的美国在韩国境内部署萨德导弹问题上，奥巴马总统未做出任何表示，没有任何承诺，撤出萨德导弹。</p>
+<p>
+时殷弘强调，另一方面，即使根据新华社的报道，习近平在同奥巴马的会谈中，也没有重提中国外长王毅曾提出的中方关于同时进行和平协议谈判与核问题谈判的主张。时殷弘教授解释说，他相信，这可能是因为，美韩先前曾一再表示反对。他指出，美韩两国均强调，朝鲜必须首先在可核查的弃核方面有进展，然后才能谈是否要谈判和平条约问题。时殷弘教授表示，习近平此次只是强调，朝鲜核问题要通过谈判解决，所以这也可视为中方在现实情况下做出的某种退让。</p>
+<p>
+时殷弘教授指出，在萨德导弹问题上，中美双方之间的重大分歧依旧。他称，中国目前不会因为萨德问题不去履行或不认真履行安理会制裁决议，但如果美韩不最终在萨德问题上做出让步，就很难要求中国在长期的意义上始终一心一意与它们合作，保障安理会决议得到本质意义上的完满履行。</p>
+<p>
+谈到关于朝鲜实际上已经拥有核武器，所以谈“半岛无核化”是否渐成假命题时，时殷弘教授强调了中美之间的异同：奥巴马从未说过半岛无核化，而只是说“朝鲜非核化”，意指，朝鲜已拥有核武器，必须予以“铲除”、要“取消”、要“放弃”。他认为，就中国而言，“无核化”在很大程度上是一种传统“术语”，但很清楚，中国实际上希望并争取的是达到“非核化”，为此，甚至不惜冒着与朝关系进一步恶化的风险。</p>
+<p>
+<b>朝鲜又射导弹</b></p>
+<p>
+韩国军方通报说，朝鲜于当地时间周五12时45分左右又向本国东部海域发射了一枚导弹。观察家指出，数小时前，美、韩、日三国领导人刚在第四届国际核安全峰会期间举行磋商，表达对朝鲜核威胁的严重关切，并确认，三国间将在国防上相互支持，并声明，将对来自平壤的武力威胁采取进一步措施。</p>
+<p>
+过去一段时间里，朝鲜曾多次发射导弹，其中包括二月份发射的一枚远程导弹，该导弹据称击中了一个空间物体。今年1月6日，朝鲜进行了该国第四次核试验，导致联合国安理会在3月初通过对朝鲜新制裁决议。</p>
+<p>
+韩国方面周五早晨称，朝鲜近日向国际卫星导航系统（GPS）发射干扰信号，致使韩方至少70艘船只被迫返回港口。</p>
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1INmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧锦赛若夺冠 德国国脚奖金有多少？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）要是能在法国举行的2016年欧锦赛上最终夺魁，德国国家队成员将每人得到30万欧元的奖金，这与2014年世界杯的水准持平。德国足协司库、即将接任主席一职的格林德尔（Reinhard Grindel）在周四（3月31日）发表的一份声明中表示："我们能够如此之快地就一份合情合理的（奖金）协议达成一致，这本身就体现出了这个团队的素质。"</p>
+<p>
+只要德国队能打入决赛，每人就能拿到15万欧元奖金，进入半决赛的奖金是10万欧元，四分之一决赛5万欧元。但是，作为现役世界冠军，德国队要是连小组赛都无法出线，或者栽倒在八分之一决赛上，所有人都将分文不得。2016年欧锦赛将在6月10日揭幕，最终决赛日是7月10日。德国队曾在1972年、1980年和1996年三次夺冠。</p>
+<p>
+<b>当年的夺冠奖励：小摩托和大皮箱</b></p>
+<p>
+德国队领队比尔霍夫（Oliver Bierhoff）表示，对于球队能够早早地搞定奖金问题，接下来可以安心备战感到高兴。据称，这份与成绩严密挂钩的奖金协议是德国足协与球员之间谈判的结果。谈判的一方是格林德尔和德国足协秘书长库尔蒂乌斯（Friedrich Curtius），而另一方则是队长、"小猪" 施魏因斯泰格（Bastian Schweinsteiger）为首的球员理事会。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr">Der <a href="https://twitter.com/DFB">@DFB</a> und <a href="https://twitter.com/hashtag/DieMannschaft?src=hash">#DieMannschaft</a> haben sich auf eine leistungsbezogene Prämienregelung für die <a href="https://twitter.com/EURO2016">@EURO2016</a> verständigt ➡️<a href="https://t.co/aetLplABeO">https://t.co/aetLplABeO</a></p>— Die Mannschaft (@DFB_Team) <a href="https://twitter.com/DFB_Team/status/715508045929799680">2016年3月31日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+尽管由于本次欧锦赛参赛队伍增加到24支，导致球员出赛场次也相应增加，但奖金数额还是与四年前的波兰-乌克兰欧锦赛相当。</p>
+<p>
+近十年来，德国国家队的奖金数额迅速上升。与此相比，从前的国脚们就要不胜唏嘘了。1954年，实现"伯尔尼奇迹"拿下世界杯冠军的德国队中，大部分球员只拿到2500马克、一个电视机、一个皮制旅行箱和一个一辆小摩托。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点</a>
 </h2>
 <p>
@@ -900,169 +1006,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMHd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中资大采购 究竟图个啥？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)瑞士《新苏黎世报》周三以"低调的安邦想干什么？"为题，注意到了安邦集团正在竞购喜达屋酒店集团(Starwood Hotels)。文章写道：</p>
-<p>
-"中国企业想要收购美国企业，这是一个引人关注的事件。这些天，中国的安邦保险集团正在竞购喜达屋酒店集团，这牵动了华尔街的神经。2015年底，万豪国际(Marriott)已经对喜达屋集团提出了报价，随后中国安邦提出了更高的收购价。然后，万豪再一次提高报价，但又被安邦的新报价压过。在中国，安邦集团在吸纳客户资金时表现地非常强势。比如，安邦的人寿保险回报率很高，从而能够吸引客户。但是，高回报率的产品，其所需的资金也总是要从某个渠道赚得的，只有这样才能保证高回报率产品得以持续。此前，安邦已经收购了纽约的华尔道夫酒店(Waldorf Astoria)，现在还想通过收购喜达屋来进一步拓展其在美国的投资组合。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19151901/17980738" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17980738_404,00.jpg" alt="New York Fassade Hotel Waldorf Astoria" title="安邦保险集团收购了纽约的华尔道夫酒店"></a>
-<p>安邦保险集团收购了纽约的华尔道夫酒店</p>
-</div> <p>
-"不少分析人士都由此回想起80年代，那时，日本企业大举收购了纽约的洛克菲勒中心、好莱坞的工作室等资产。而在现今的竞购喜达屋一案中，引人关注的不仅仅是中国收购方可疑的动机，还有喜达屋集团出售的原因。该集团属下拥有喜来登(Sheraton)、威斯汀(Westin)、艾美(Le Méridien)、瑞吉(St. Regis)、W饭店(W-Konzept)等多个连锁酒店品牌。分析人士认为，喜达屋集团正成为自己成功战略的牺牲品。其他更大的竞争对手也复制了喜达屋的战略，让喜达屋现在步履维艰。此外，Airbnb之类的新型住宿平台经营模式，也在蚕食喜达屋的客户群。因此，对于喜达屋集团而言，出售可能是最好的战略选择。至于安邦集团究竟是不是最佳买主，目前还不明朗。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19151901/18458071" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18458071_401,00.jpg" alt="Griechenland Piräus Hafen" title="希腊雅典的比雷埃夫斯港的多条岸线已经被中远集团收购"></a>
-<p>希腊雅典的比雷埃夫斯港的多条岸线已经被中远集团收购</p>
-</div> <p>
-<b>德国《时代周报》</b>退休主编Theo Sommer则在该报网站上撰写专栏评论。文章以"
-<a href="http://www.zeit.de/wirtschaft/2016-03/china-wirtschaft-deutschland-japan" rel="nofollow" target="external" class="icon external">大采购之旅</a>"为题，指出中国资本正在全球大肆收购。作者问道，如果这一收购潮不受阻碍地继续下去，会发生什么？</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E6%9C%89%E6%84%8F%E6%94%B6%E8%B4%AD%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E4%BA%A4%E6%98%93%E6%89%80/a-19121291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：中国企业有意收购波罗的海交易所</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社报道，有知情人透露，中国招商局集团加入伦敦的波罗的海交易所的竞购行列。之前曾有多家媒体报道，新加坡交易所也向这所海运交易所抛出了"橄榄枝"。 (16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B1%E6%9C%BA%E4%B9%8B%E4%B8%AD-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E5%A4%96%E6%8A%95%E8%B5%84%E9%A2%9D%E5%88%9B%E5%8E%86%E5%8F%B2%E7%BA%AA%E5%BD%95/a-19116540" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">危机之中 中国对外投资额创历史纪录</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在当前中国经济面临巨大下行压力的情况下，中国企业大举进军海外的脚步并没有减慢。最新统计结果显示，2015年中国对欧美的直接投资已经创下历史纪录，而且2016年这一趋势仍在延续。 (15.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E6%AC%A7%E6%B4%B2%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98%E4%B8%83%E6%88%90%E6%98%AF%E5%9B%BD%E4%BC%81/a-19050501" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资欧洲史上最高！七成是国企</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一份有关中国对欧投资的的最新调查报告显示，中国将越来越多的资金投向欧洲市场，并将此作为一个"政治杠杆"。去年中国向欧洲投资的200亿欧元中，70%的投资来自国企。 (15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E8%80%85%E7%BB%A7%E7%BB%AD%E9%9D%92%E7%9D%90%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-19017469" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">研究：中国投资者继续青睐德国企业</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>安永的一项研究显示，中国投资方对于德国中型企业很感兴趣，投资热情不减。如今，中国已上升为德国企业的第五大外国投资方。 (07.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B6%88%E6%81%AF%E7%A7%B0%E4%B8%AD%E8%BF%9C%E9%9B%86%E5%9B%A2%E8%AE%A1%E5%88%92%E6%94%B6%E8%B4%AD%E5%B8%8C%E8%85%8A%E9%93%81%E8%B7%AF%E5%85%AC%E5%8F%B8/a-19029767" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">消息称中远集团计划收购希腊铁路公司</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据路透社报道，消息人士称，中远集团计划出价收购希腊铁路公司。目前，中国国有的中远集团已经是希腊最大港口——比雷埃夫斯港唯一的竞标方，并在不久前将投标资金提高至近3.6亿欧元。 (05.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-文章首先回顾了中国经济改革开放的历史，注意到当年主要是吸纳西方资金的中国，如今在政府"走出去"战略的指引下，国企、私企纷纷前往海外投资。作者盘点了中国企业在境外的收购目标，指出中资正在收购德国以及欧洲的企业、投资非洲的基础设施项目，还在全球范围内收购土地。随后，作者写道：</p>
-<p>
-"欧洲太过专注于自我，而没有去思考中国的商业扩张战略。中国经济降温可能会降低中国的收购欲。大多数的收购都是由国家补贴的。要知道，中国政府的负债率为GDP的250%，高于希腊。现在，北京的外汇储备已经从4.5万亿美元下滑到了3.5万亿，这有可能降低中国的撒钱欲望。"</p>
-<p>
-"但是，如果中国的大举收购依然这般继续下去呢？我们就会看到，中国的投资又会成为一个问题。中国投资不太容易受到欢迎，有着多种原因：中国没有给外国以完全对等的中国市场准入权；而并购后技术流入中国、削弱(西方的)长期竞争力，这一危险也没能排除；经济合作可能会为商业间谍提供便利。况且，中国的经济扩张战略可以是中国全球战略的一部分，它首先追求的是帝国主义式的扩张，绝非只是无害的商业目的。"</p>
-<p>
-作者最后写道："中国的领导人一次次地强调，中国将和平崛起。但是，中国的全球野心却让人不禁对这种说辞产生怀疑。其中最明显的就是'一带一路'规划、大举提升军力、在南海上蛮横的岛礁扩建行为。中国的新丝绸之路将会非常坎坷。而中国在我们这里的投资行为是否能够被接纳，也将会受到上述中国战略行为的影响。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-
-
-<div class="col3">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserL video" data-media-id="19148816">
-<div class="mediaItem" data-media-id="19148816">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160329_002_eew02_01f_sd"><input type="hidden" name="file_duration" value="167"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="中国国企豪购德国垃圾处理公司"><input type="hidden" name="media_id" value="19148816"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160329_002_eew02_01f.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:47</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>中国国企豪购德国垃圾处理公司</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文呼吁为难民开辟合法入境通道</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在联合国难民署在日内瓦举行的叙利亚问题会议上，联合国秘书长潘基文（Ban Ki Moon）强调，叙利亚战争造成这个时代最大的难民危机。为了减轻叙利亚邻国的负担，必须有更多的国家大规模
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E4%B8%BA%E6%8E%A5%E6%94%B6%E9%9A%BE%E6%B0%91%E4%BA%BA%E6%95%B0%E8%AE%BE%E4%B8%8A%E9%99%90/a-19125870">接收更多的难民</a>。</p>
-<p>
-<b>为难民开辟合法入境通道</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19151663/19035583" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035583_404,00.jpg" alt="Syrische Flüchtlinge an der türkisch-syrischen Grenze" title="叙利亚5年内战导致500万人逃亡"></a>
-<p>叙利亚5年内战导致500万人逃亡</p>
-</div>
-<p>迄今总共有480万叙利亚人逃亡到土耳其、黎巴嫩、约旦、埃及和伊拉克，潘基文要求较富裕的国家至少接纳其中的10%。他说，与那些多年来承受着难民负担的叙利亚邻国相比，接纳480万难民的10%"相对来说是个小数字"。</p>
-<p>
-潘基文还要求为难民增辟
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E6%8B%9F%E5%BD%BB%E5%BA%95%E5%A0%B5%E6%AD%BB%E9%9A%BE%E6%B0%91%E9%80%83%E4%BA%A1%E8%B7%AF%E7%BA%BF/a-19109940">合法入境通道</a>。他认为有组织的安排难民可以阻止难民通过危险和非法途径前往欧洲。</p>
-<p>
-<b>叙利亚和谈步履维艰</b></p>
-<p>
-联合国难民署希望通过此次会议，促使更多的国家、特别是较富裕国家主动做出接收更多难民的承诺。更多的国家应该做出决定，为难民提供诸如人道主义过境签证、高等院校奖学金、家庭团聚或者私人赞助等各种不同的入境和逗留可能性。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19151663/19150916" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19150916_404,00.jpg" alt="Schweiz UN Ban Ki-moon in Genf" title="联合国举行叙利亚问题会议"></a>
-<p>联合国举行叙利亚问题会议</p>
-</div> <p>
-自从5年前爆发叙利亚内战以来，大约25万人被杀害，500万人逃亡。联合国秘书长潘基文说，虽然战火有所减弱，但是还需要实现停火，通过政治途径解决冲突。在联合国的监督下，叙利亚冲突各方正在日内瓦进行和平谈判。不过谈判进程十分艰难。</p>
-<p>
-<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
