@@ -21,13 +21,13 @@
 </h2>
 <p>《巴黎协定》需要代表至少55%全球碳排放的至少55个国家参加才能生效。中美两国排放总量占全球40%，中美签署协议意味着工作变得更加简单。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_retail_sales_slump" target="bbc-mirror">香港零售销货价值下跌逾两成  单月跌幅17年来最高</a>
 </h2>
 <p>香港零售行业二月份销售总销货价值较去年同月下跌逾20%，为17年内的最大跌幅。零售业界形容情况 “严峻”，零售业前景未见乐观。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_nuclear_tests_obama_xi" target="bbc-mirror">奥巴马：美中将合作应对朝鲜核威胁</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>这桩突如其来的攻击事件，在台湾社会引起轩然大波，也获得媒体高度关注，相关新闻不断在各新闻媒介上大量播放及刊登。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_us_xi_thaad" target="bbc-mirror">习近平指美在韩部署萨德系统“损人不利己”</a>
 </h2>
