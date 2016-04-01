@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160401_fooc_chernoby_exclusion_zone" target="bbc-mirror">记者来鸿：切尔诺贝利核灾阴影挥之不去</a>
+</h2>
+<p>切尔诺贝利核事故是历史上最严重的核电站反应堆事故。事故波及范围极大，以至于普里皮亚季小镇被遗弃。记者前往探访小镇，感受“鬼城”的生活。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_hongkong_atv" target="bbc-mirror">香港亚洲电视将停止广播</a>
 </h2>
 <p>香港亚洲电视周六零时零分正式停播，为近六十年的历史划上句号。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160401_coc_students_expelled_mobiles" target="bbc-mirror">大家谈中国：“高中生带手机被劝退”背后有何真问题？</a>
+</h2>
+<p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_malaysia_china_fishing_boats" target="bbc-mirror">中国大批渔船惊现南海 马来西亚表示关切</a>
 </h2>
 <p>马来西亚表示，已召见中国驻马来西亚大使，对大批悬挂中国国旗船只“侵入”南海的行为表示关切。据报，中国海警船队护送这些渔船。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_donald_trump_abortion_controversy" target="bbc-mirror">美国特朗普在反堕胎言论招致批评后退缩</a>
-</h2>
-<p>美国总统参选人特朗普（Donald Trump）说堕胎妇女应受惩罚，但数小时后就表示收回上述言论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_technology_fbi_apple_iphone_crime" target="bbc-mirror">美国FBI将为警方解开另一部iPhone手机</a>
-</h2>
-<p>在本周成功解锁一部iPhone手机后，美国联邦调查局（FBI）称将为警方解开另一部手机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
