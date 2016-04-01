@@ -33,7 +33,7 @@
 </h2>
 <p>缅甸上议院通过一项法令，为缅甸民主派领导人昂山素季设立了一个新角色 -- “国务顾问”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_economist_xijinping" target="bbc-mirror">《经济学人》：警惕对习近平的个人崇拜</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国国际航空公司宣布，已经对一名副驾驶员起飞前在驾驶舱内用直播软件进行视频直播做出了“严肃处理”，并称决不姑息这种影响飞行安全的行为。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160401_fooc_chernoby_exclusion_zone" target="bbc-mirror">记者来鸿：切尔诺贝利核灾阴影挥之不去</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾统一集团创办人高清愿日前过世，享寿88岁。一生创立台湾的超商王国外，速食面及食品业版图更横跨两岸。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_china_us_climate_change" target="bbc-mirror">中美发布两年内第三份气候变化联合声明</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>香港零售行业二月份销售总销货价值较去年同月下跌逾20%，为17年内的最大跌幅。零售业界形容情况 “严峻”，零售业前景未见乐观。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_nuclear_tests_obama_xi" target="bbc-mirror">奥巴马：美中将合作应对朝鲜核威胁</a>
 </h2>
