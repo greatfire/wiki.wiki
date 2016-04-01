@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_nuclear_tests_obama_xi" target="bbc-mirror">奥巴马：美中将合作应对朝鲜核威胁</a>
+</h2>
+<p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_china_pmi_march" target="bbc-mirror">中国3月制造业PMI升至50.2%  重回临界点以上</a>
 </h2>
 <p>中国官方公布的制造业PMI指数高于市场预期。即使在扣除了往年春节后的季节性上涨因素后，涨幅仍然较大。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_issue_liaison_office" target="bbc-mirror">中联办主任张晓明称“港独”触及底线</a>
+</h2>
+<p>一批香港青年声称要成立政党争取香港独立，中联办主任张晓明在一个电视节目上回应指，虽然“港独”不可能实现，但不能因此“姑息”。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔下调中国评级展望下调至“负面”</a>
 </h2>
 <p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔将中国评级展望下调至“负面”</a>
-</h2>
-<p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/03/160331_bridemaid_liu_yan_reax" target="bbc-mirror">“闹伴娘”演员柳岩险被扔水里 经纪人回应</a>
-</h2>
-<p>演员柳岩作为伴娘被包括伴郎在内的男士差点扔到水中，引发中国网民对“闹伴娘”习俗的讨论。柳岩的经纪人接受BBC中文网的专访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
