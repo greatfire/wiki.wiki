@@ -39,7 +39,7 @@
 </h2>
 <p>发表在医学杂志《柳叶刀》上的一项调查发现，全球成人肥胖者人数超过体重过轻的人数，而中国的男性肥胖人数为4320万人，女性4640万人，占全球第一。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_airchina_cockpit_livestream" target="bbc-mirror">中国国航副驾驶起飞前玩视频直播遭处分</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>一批香港青年声称要成立政党争取香港独立，中联办主任张晓明在一个电视节目上回应指，虽然“港独”不可能实现，但不能因此“姑息”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160401_taiwan_random_knife_attack" target="bbc-mirror">观察：一名女童走了以后　不平静的台湾</a>
 </h2>
