@@ -146,7 +146,7 @@
 </h2>
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
