@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1INrL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">技巧高超的外交家—德国前外长根舍病逝</a>
+</h2>
+<p>
+<div>
+（德国之声中文网）“我们来到这里，是为了告诉你们，今年你们被允许出境。”在根舍的诸多发言中，这是人们记得最牢的一句。时间：1989年9月30日。地点：联邦德国驻布拉格大使馆的阳台上。根舍话音未落，下面的数千名东德民众便爆发出欢呼之声。他们从当时的民主德国逃亡到那里，并已经滞留数日。根舍日后曾在一次访谈中表示，那是他政治生涯中最为感动的一刻：“这是喜欢的欢呼，难以言表。”</div>
+<div>
+地道纯粹的外交官</div>
+<div>
+凭借着百折不挠的对话意愿和谈判手段，根舍致力于结束冷战：“我们的目标是，在欧洲达成和平状态，从而使得德国人民能够在自由选择的情况下重新实现统一”。1975年，他在纽约联大发言时作出以上表示。</div>
+<div>
+沟通大师</div>
+<div>
+根舍的信条是“彼此接近”：倾听、交流、对话。在这一策略之下，他既可以大张旗鼓，比如在1979年前苏联入侵阿富汗时发出最严厉的谴责；同时却又能够凭借高超的外交技巧而继续作为对话伙伴受到认可。</div>
+<div>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157959/18527830" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18527830_401,00.jpg" alt="Vertragsunterzeichnung zur Deutschen Einheit in Moskau 1990" title="1990年，根舍与时任联邦德国总理科尔在莫斯科签署德国统一协议"></a>
+<p>1990年，根舍与时任联邦德国总理科尔在莫斯科签署德国统一协议</p>
+</div>莫斯科的政策开始出现转变之后，作为德国外长的根舍迎来了政治生涯的巅峰年代。当时苏联开始实施经济和社会改革，同时允许包括民主德国在内的华约成员国进行内部改革。</div>
+<div>
+<strong>两德统一</strong>
+</div>
+<div>
+德国统一使得根舍梦想成真：尤其是因为，他自己就是来自德国东部。1927年，漫画家们笔下的这位“大耳朵胖子”在德国东部的哈勒附近出生，而在两德统一后，根舍时常回老家看看。作为德国自民党成员，根舍曾经历过东德共产政权统治的初期阶段。1952年，根舍前往不来梅，并在那里成为一名律师。</div>
+<div>
+<strong>政治生涯中的艰难时刻</strong>
+</div>
+<div>
+1969年至1974年间，作为自民党代表之一，根舍在威利·勃兰特领导的社民党和自民党联合政府中担任内政部长。在他任内，发生了1972年慕尼黑奥运会巴勒斯坦恐怖分子袭击以色列代表团的事件。在解救过程中，以色列代表团成员、一名德国出版家和五名恐怖分子丧生：“在我担任联邦内阁成员的许多年里，这是最糟糕的一天。我希望所有人都不要再有这样的经历，”根舍事后如此表示。他当年曾努力试图通过和平方式使人质得到释放。</div>
+<div>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157959/18114918" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18114918_401,00.jpg" alt="Hans-Dietrich Genscher Buchvorstellung 12.11.2014 " title="根舍在2014年"></a>
+<p>根舍在2014年</p>
+</div>
+<strong>改换阵营</strong>
+</div>
+<div>
+1974年至1992年，根舍担任联邦德国外交部长，同时兼任副总理。起先是在社民党总理赫尔穆特·施密特（Helmut Schmidt）领导的内阁中。1982年，他背弃这一执政联盟，选择与保守派基民盟/基社盟合作：这一步令许多自民党内部人士都对他颇为不满，而他事后也承认，作出这一决定并不容易。尤其是，他始终珍视赫尔穆特·施密特的伟大人格。</div>
+<div>
+根舍1992年之后便从政坛引退。许多漫画家对此都颇为伤感： 作为政治人物的根舍一直是他们最喜爱的创作对象之一。政治讽刺杂志《泰坦尼克》（Titanic）创造出“根舍侠”（Genschman）的形象，将他比喻成“蝙蝠侠”（Batman）那样能够从容应对危机的救世主。</div>
+<div>
+汉斯-迪特里希·根舍在89岁因心脏衰竭而病逝。作为享誉全球的德国最重要政治人物之一，他的名字将长存于人们的记忆之中。</div>
+<div>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
+</div>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INrL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前外长根舍病逝</a>
 </h2>
 <p>
@@ -959,76 +1017,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMQ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚发行：产能过剩拖累中国经济</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巨大的产能过剩将会中国今年的经济增长产生负面影响。亚洲发展银行（ADB）周三下调了对这一世界第二大经济体的预测值。</p>
-<p>
-亚洲发展银行在其发布的亚洲经济展望报告中将中国经济增长率下调为6.5%。去年12月的亚洲发展银行的预期值还曾为6.7%, 而去年更早时候的预估则为6.9%。</p>
-<p>
-亚洲发展银行这一报告出台之际，正值全球范围普遍对北京主导经济转型的能力表示怀疑的时候。北京急需削减钢铁，煤炭及水泥行业的产能，并建立一个以更多以消费为导向的经济模式。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19152426/18678699" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18678699_401,00.jpg" alt="Shang-Jin Wei Experte der Asian Development Bank" title="亚洲发展银行首席经济师魏尚进"></a>
-<p>亚洲发展银行首席经济师魏尚进</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E4%BE%9B%E7%BB%99%E4%BE%A7%E6%94%B9%E9%9D%A9%E7%A9%B6%E7%AB%9F%E6%98%AF%E5%95%A5/a-19115326" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平的“供给侧改革”究竟是啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从习近平去年年底正式提出“供给侧改革”之后，这一经济学术语便成为中国社会的“热词”。但究竟什么是“供给侧改革”？对于这一问题，却似乎有着诸多不同的回答。 (14.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B5%A4%E5%AD%97%E5%88%9B%E6%96%B0%E9%AB%98-%E6%9D%8E%E5%85%8B%E5%BC%BA%E8%A1%A8%E7%A4%BA%E5%B8%8C%E6%9C%9B%E5%A4%A7%E4%BA%8E%E5%9B%B0%E9%9A%BE/a-19119317" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赤字创新高 李克强表示“希望大于困难”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管中国经济面临着许多困难，但是在周三闭幕的全国人大上，所通过的十三五规划依然力争实现经济高增长、促进投资增长、提升民众收入水平。这些目标究竟能否实现？李克强总理对此表示充满信心。 (16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%82%E9%95%BF%E4%BB%A3%E6%9B%BF%E5%B8%82%E5%9C%BA-%E7%BB%8F%E6%B5%8E%E5%8F%88%E6%80%8E%E4%BC%9A%E5%A5%BD/a-19091582" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市长代替市场 经济又怎会好</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济降温已经持续两年有余。中国经济到底得了哪些“病”？治病又能有哪些“药方”？其中又有哪些是“良方”、哪些是偏方？各路专家有话要说。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-亚洲发展银行首席经济师魏尚进表示，"外部需求疲软，一些行业产能严重过剩，加之劳动力减少和工资上涨等因素，都会继续导致中国经济增长的逐步减缓。"</p>
-<p>
-亚发行还补充到，房地产投资的"急剧减缓"也将拖累中国整体经济。不过，对消费品和绿色产品的投资将部分抵消这一损失。</p>
-<p>
-北京制定的2016年度经济发展目标为增长6.5%至7%。亚洲发展银行的预测值已同政府最低目标持平。</p>
-<p>
-亚洲发展银行中国经济负责人尤尔根·康拉德(Jurgen Conrad)在北京对记者表示，中国政府急需制止房地产和制造业过热的势头，而另外一个挑战则是企业的巨额债务。他说，供给侧改革是中国所需，也是亚洲所需。他同时强调，中国不会采用"休克疗法"来推进改革。</p>
-<p>
-拥有大量国有企业的重工业领域解决了数千万人的就业问题，但许多企业的效益越来越差，亏损严重，债台高筑。</p>
-<p>
-亚发行中国部主任哈米德·谢里夫（Hamid Sharif）表示："中国目前尝试的经济转型在人类历史上绝对是空前绝后的。""通过其他国家的经验我们可以看到，改革更多是一门艺术，而不是科学。""在每一个国家，决策都应当是在权衡了什么是可能做到的，什么又是可以实现的等等诸多因素后而作出的，而不是经济理论家们坐在办公室里作出的决策。</p>
-<p>
-关闭低效企业可能会引发进一步的问题，比如失业，地方政府税收减少等。有鉴于此，亚洲发展银行建议采取"渐进的方式"进行改革，以避免出现北京最不愿看到的社会动荡。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
