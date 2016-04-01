@@ -18,7 +18,7 @@
 </h2>
 <p>SPAM 怎么学的？<br><img src="http://ww1.sinaimg.cn/large/9ddb72ebjw1f2hk4o1twhj20ku112teg.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959560169166239" target="freeweibo-mirror">依法治国，为人民服务，政府为民做主，政府的解释是唯一依据，公…</a>
 </h2>
@@ -30,7 +30,7 @@
 </h2>
 <p>中非合作论坛[哈哈] //@智谷的吴扬文:人家也是家天下！有气派[哈哈]//@谢文:</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959535960516509" target="freeweibo-mirror">SPAM 约会？</a>
 </h2>
@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 故事很精彩，点大图</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959474093923868" target="freeweibo-mirror">@何惜流年: @西子丹67:回复@黑山塞玉:私改贼最无耻的是…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>有点不敢发《经济学人》最新的封面哎……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959429018016337" target="freeweibo-mirror">时代官网拷屏</a>
 </h2>
