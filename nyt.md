@@ -122,7 +122,7 @@
 </h2>
 <p>最新空气质量报告显示，广州、上海的空气污染指数较低。此外，控制排放和经济放缓使PM2.5浓度下降，但仍高于国际标准。政府搜集数据和信息发布方式还需改进。                Johannes Eisele/Agence France-Presse — Getty Images                上海外滩。在五座被调查的城市中，上海和广州空气质量最佳，部分原因是它们靠近大海，降雨也多。                                    Zhang Jianshe                    北京大学光华管理学院统计学者陈松蹊。         ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160331/c31prexy/" target="nyt-mirror">大选年反华言论如潮，阴云笼罩中美峰会</a>
 </h2>
