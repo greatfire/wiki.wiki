@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IO4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国安邦与美国万豪竞购 突然“出手又收手”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周，竞购美国喜达屋连锁酒店的中国安邦保险集团刚刚抬价，愿意出价140亿美元购下喜来登和威斯汀酒店的经营权。对于现在突然退出竞标的决定，中方的解释仅仅是出于“对市场的各种考虑”。<br><br>
+有媒体报道称，中国保险监督管理委员会对并购表示反对。据《金融时报》报道，投资商无法证明有
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E8%B5%84%E5%A4%A7%E9%87%87%E8%B4%AD-%E7%A9%B6%E7%AB%9F%E5%9B%BE%E4%B8%AA%E5%95%A5/a-19151901">足够的资金</a>。<br><br>
+竞购项目喜达屋<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19158798/18227990" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18227990_404,00.jpg" alt="Kuba Starwood Hotels & Resorts " title="中国安邦保险集团退出竞购喜达屋"></a>
+<p>中国安邦保险集团退出竞购喜达屋</p>
+</div>
+<p>在安邦做出最后一次报价之前，喜达屋集团已经接受了万豪集团大约130亿美元的出价。现在，双方的股东将在一周内就合并做出决定。美国万豪酒店集团将以其5700家酒店和110万个房间成为全球最大的酒店集团。目前万豪集团旗下已经包括丽思卡尔顿酒店集团、文艺复兴和庭院连锁酒店。<br><br>
+收购幻想受阻<br><br>
+观察员认为，安邦保险集团退出竞购，是对中国企业购买美国上市公司的一大打击。如果安邦保险收购了喜达屋，将是中国竞购的最大一笔生意。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19158798/19129565" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19129565_404,00.jpg" alt="China Anbang Insurance Group" title="喜达屋酒店集团在全球拥有近1300家酒店"></a>
+<p>喜达屋酒店集团在全球拥有近1300家酒店</p>
+</div>
+<p><br><br>
+中国政府鼓励中国公司进行这样的竞购尝试。2014年，安邦保险就已经出资金20亿美元购下了纽约著名的
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E5%9B%A2%E6%94%B6%E8%B4%AD%E7%BA%BD%E7%BA%A6%E9%85%92%E5%BA%97-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%8D%A2%E4%B8%8B%E6%A6%BB%E5%9C%B0%E7%82%B9/a-18710639">瓦尔道夫酒店</a>。今年3月，安邦保险又投资65亿美元全部买下黑石集团（Blackstone）旗下的十几家豪华连锁酒店。<br><br>
+喜达屋酒店集团在全球100个国家拥有近1300家酒店。万豪国际迄今拥有4400栋不动产，收购后盈利每年可达2.5亿美元。<br><br>
+万豪国际和喜达屋集团早在2015年11月就就并购达成一致，今年年中就可完成交接。但是3月中，安邦保险集团突然以更高的出价参加竞标。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INzy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖"搭车中心"-萨拉赫·阿布德萨拉姆</a>
 </h2>
 <p>
@@ -998,37 +1034,6 @@ rechts
 根据《纽约时报》的一篇报道，美国政府对比利时国内现状至为忧虑。有关方面指出，比利时政令不通、机构组织涣散，不能不令人对该国的核设施安全忧心忡忡。有关方面担心，有可能发生比新近的布鲁塞尔恐袭严重得多的恐袭事件。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMea?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年德国之声Bobs新媒体大赛投票开始！</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2016年的Bobs在总共收到了超过2300个提名作品推荐之后。大赛的<a href="https://thebobs.com/chinese/category/2016/jury-2016/">国际评委会</a> 已经将提名的范围缩小至126个。14个参赛语种中，每个语种已经选定了5个公众奖的提名作品，以及4个跨语种大奖的提名，这4个大奖分别是：社会变革奖、科技为善奖、艺术和文化奖以及公民新闻奖。</p>
-<p>
-从本周四（3月31日）开始，网友们可以选出他们最喜欢的网页手机应用、人物或项目。获得投票数最高的作品将是2016Bobs新媒体大赛公众奖的最后赢家。另外，我们的国际评委会也会于五月初齐聚柏林，选出4个跨语种大奖的胜者。</p>
-<p>
-德国之声节目创新部副主任Julia Bernstorf表示："我们祝贺所有那些被2016年Bobs新媒体大赛提名的作品和个人。能够发现这么多在促进社会变革，维护言论自由方面无私奉献，积极努力的人们，对于我们来说，是一种莫大的荣誉。"</p>
-<p>
-<b>Bobs12</b><b>年</b></p>
-<p>
-在过去的12年里，德国之声的Bobs大奖一直致力于奖励那些促进言论自由的个人和项目。德国之声将此视为德国第一大国际媒体的己任。在过去的几年中，Bobs新媒体大赛的获奖者包括中国知名作家李承鹏，以及Yoani Sánchez (古巴)、 Lina Ben Mhenni (突尼斯)、Ushahidi (肯尼亚)、 Sunlight Foundation (美国)和来自埃及的 Alaa Abd El-Fattah。</p>
-<p>
-今年，入围Bobs新媒体大奖的中文候选者包括具有"任大炮"之称的中国时评人士任志强；身残志坚、大胆说出女性心声的女诗人余秀华以及中国知名维权律师浦志强。</p>
-<p>
-Bobs国际评委会英语组成员，<a href="https://globalvoices.org/">"全球之声"</a> 的记者Georgia Popplewell表示："这个世界上，有许多奖励言论自由、人权活动、新闻报道和科技进步的奖项。但据我所知，没有一个奖项像Bobs一样有如此的广度和深度。"</p>
-<p>
-大赛中文语组评委胡泳表示，与其它奖项对比来说，Bobs新媒体大奖的独到之处在于它的全球型。"能够广泛覆盖所有数字化表达的新形式，面向现实生活中的真实变化。"胡泳是新闻和传播学教授。同时也是数字化和社交媒体领域的创新者。</p>
-<p>
-<b>如何投票</b></p>
-<p>
-如果想要参加投票，首先网友们必须使用https://thebobs.com/chinese/ 网站上方所提供的任意一种方法登录，然后才能进行投票。Bobs新媒体大赛组委会将不断在其<a href="https://twitter.com/dw_thebobs">推特</a>和<a href="https://www.facebook.com/dw.thebobs/">脸书</a>账号上更新大赛的最新信息。</p>
-<p>
-国际评委会选出的跨语种大奖获奖者和言论自由奖的获得者将于6月14日受邀参加在<a href="http://www.dw.com/en/global-media-forum/global-media-forum/s-101219">德国之声全球媒体论坛</a>上举行的Bobs新媒体大赛颁奖仪式。所有获奖者的名单将于5月2日公布。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
