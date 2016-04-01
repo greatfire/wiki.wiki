@@ -140,7 +140,7 @@
 </h2>
 <p>徐翔19岁名声鹊起，“总是玩大的”。从“宁波敢死队”到泽熙投资，盛名在外的他始终流言缠身，很多业内人士相信，相比金融天才，他更像是权贵的傀儡。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">“私募一哥”的覆灭（一）：徐翔其人</a>
 </h2>
