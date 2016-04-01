@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INcI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会 奥巴马会晤习近平</a>
 </h2>
@@ -164,7 +164,7 @@
 数年前，美国总统奥巴马曾公布战略，意图在亚洲进一步拓展美国的影响力，即"重返亚洲"战略。但是，近年来发生在中东地区的战乱、以及朝鲜半岛持续紧张的局势打乱了奥巴马的布署。而在美中关系方面，尽管两国已经就气候保护达成了协议，但是在经贸方面，两国依然面临不少分歧。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INXN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔将中国评级展望下调至负面</a>
 </h2>
