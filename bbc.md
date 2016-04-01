@@ -21,7 +21,7 @@
 </h2>
 <p>《巴黎协定》需要代表至少55%全球碳排放的至少55个国家参加才能生效。中美两国排放总量占全球40%，中美签署协议意味着工作变得更加简单。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_retail_sales_slump" target="bbc-mirror">香港零售销货价值下跌逾两成  单月跌幅17年来最高</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国官方公布的制造业PMI指数高于市场预期。即使在扣除了往年春节后的季节性上涨因素后，涨幅仍然较大。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_issue_liaison_office" target="bbc-mirror">中联办主任张晓明称“港独”触及底线</a>
 </h2>
