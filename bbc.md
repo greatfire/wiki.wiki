@@ -33,7 +33,7 @@
 </h2>
 <p>英国《经济学人》期刊在最新发表的文章中分析了中国出现的对习近平的个人崇拜，认为他推行的高压政策以及强化自己权力的做法并不能给他带来安全，也不能帮助稳定中国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">健康调查：全球成年肥胖者人数激增</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
 <p>世界最大博彩业城市的博彩收益连续第22个月下跌，分析指跌幅大致在预期当中。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_" target="bbc-mirror">美中韩领袖核峰会相见　朝鲜发射飞弹反制</a>
 </h2>
 <p>星期四（3月31日）在美国华盛顿举行的核安全高峰会上，美中韩领袖先后展开会晤。这是朝鲜遭安理会制裁后，三国领袖首度齐聚，如何进一步应对朝鲜，成为本次峰会受关注的议题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_taiwan_kao_ching-yuan" target="bbc-mirror">横跨两岸商界：台湾统一集团创办人过世</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>《巴黎协定》需要代表至少55%全球碳排放的至少55个国家参加才能生效。中美两国排放总量占全球40%，中美签署协议意味着工作变得更加简单。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_retail_sales_slump" target="bbc-mirror">香港零售销货价值下跌逾两成  单月跌幅17年来最高</a>
 </h2>
 <p>香港零售行业二月份销售总销货价值较去年同月下跌逾20%，为17年内的最大跌幅。零售业界形容情况 “严峻”，零售业前景未见乐观。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_nuclear_tests_obama_xi" target="bbc-mirror">奥巴马：美中将合作应对朝鲜核威胁</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国官方公布的制造业PMI指数高于市场预期。即使在扣除了往年春节后的季节性上涨因素后，涨幅仍然较大。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_issue_liaison_office" target="bbc-mirror">中联办主任张晓明称“港独”触及底线</a>
 </h2>
