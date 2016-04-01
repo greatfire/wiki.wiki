@@ -28,7 +28,7 @@
 本网稍后将有更为详尽的报道，敬请留意。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"IS"下一目标是德国？德国官方有话说</a>
 </h2>
@@ -299,7 +299,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧锦赛若夺冠 德国国脚奖金有多少？</a>
 </h2>
@@ -327,7 +327,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点</a>
 </h2>
