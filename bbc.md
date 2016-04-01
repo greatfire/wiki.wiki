@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_profile_hongkong_atv" target="bbc-mirror">新闻背景：过不了60大寿的香港亚洲电视</a>
+</h2>
+<p>以全球首家华语电视台姿态开幕的香港亚洲电视的广播执照届满，结束59年历史。BBC中文网简要回顾这家电视台的往昔。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_sea_military" target="bbc-mirror">南海争议：白宫称各国都应接受非军事化原则</a>
 </h2>
 <p>美国白宫副国家安全顾问罗兹在华盛顿核安全峰会期间表示，南海纷争各国都应该一视同仁接受非军事化原则，无论各国的领土主张是什么。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/03/160331_analysis_uk_china_steel_controversy" target="bbc-mirror">英中钢铁业困境：国有化、去产能、保就业？</a>
 </h2>
 <p>英国钢铁业面对倒闭压力，批评者认为英国同中国发展特殊贸易关系造成了钢铁业的困境。英国政府受到失业压力造成的压力，中国政府去产能的同时还担心社会稳定问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_standard_poors_china_economy_outlook" target="bbc-mirror">标准普尔下调中国评级展望下调至“负面”</a>
-</h2>
-<p>这已经是本月以来第二个国际评级机构下调中国的评级展望。3月2日，穆迪将中国的政府信用评级展望从“稳定”下调至“负面”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
