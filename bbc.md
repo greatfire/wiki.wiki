@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统参选人特朗普（Donald Trump）说堕胎妇女应受惩罚，但数小时后就表示收回上述言论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_technology_fbi_apple_iphone_crime" target="bbc-mirror">美国FBI将为警方解开另一部iPhone手机</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>台湾的台北市内湖区一个昵称“小灯泡”的4岁小女孩被人随机杀害，社会的反应是抚慰了谁的心？带给了谁安慰？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/03/160331_coc_china_thirteen-five-plan" target="bbc-mirror">大家谈中国：对《十三五规划》的一点看法</a>
 </h2>
 <p>《十三五规划》全篇有213个“创新”或与“创新”结合的用词，“创新”似乎成为《十三五规划》之驱动发展战略的火车头，却明显指向科技，过于狭隘。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_india_flyover_collapsed" target="bbc-mirror">印度加尔各答在建高架桥垮塌 死伤严重</a>
 </h2>
