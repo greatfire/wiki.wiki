@@ -75,7 +75,7 @@
 </h2>
 <p>以全球首家华语电视台姿态开幕的香港亚洲电视的广播执照届满，结束59年历史。BBC中文网简要回顾这家电视台的往昔。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_sea_military" target="bbc-mirror">南海争议：白宫称各国都应接受非军事化原则</a>
 </h2>
