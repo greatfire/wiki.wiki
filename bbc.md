@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马在华盛顿举行的核安全峰会上说，恐怖主义者发动核攻击的威胁“改变世界”，真有此可能。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_bangladesh_hackheist_chinese" target="bbc-mirror">华商交还来自孟加拉银行的部分黑客盗窃款</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>缅甸上议院通过一项法令，为缅甸民主派领导人昂山素季设立了一个新角色 -- “国务顾问”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_economist_xijinping" target="bbc-mirror">《经济学人》：警惕对习近平的个人崇拜</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国国际航空公司宣布，已经对一名副驾驶员起飞前在驾驶舱内用直播软件进行视频直播做出了“严肃处理”，并称决不姑息这种影响飞行安全的行为。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160401_fooc_chernoby_exclusion_zone" target="bbc-mirror">记者来鸿：切尔诺贝利核灾阴影挥之不去</a>
 </h2>
