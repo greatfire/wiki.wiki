@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160401/c01chinafools/" target="nyt-mirror">新华社的愚人节评论逗笑了中国人</a>
+</h2>
+<p>新华社周五发微博，告诫中国人抵制西方愚人节，不要造谣传谣。有人揶揄，戏称新华也是在过愚人节。有人说，官方媒体带头愚弄人民，在中国，“天天都是愚人节”。                Damir Sagolj/Reuters                官方的新华社告诫中国人，不要借“愚人节”造谣传谣。                香港——那条声明的本意不是想开玩笑。但在愚人节这一天，也很难说。中国的官方媒体新华社一向不以幽默感闻名。周五，它发了一条微博，告诉国人应该怎么看待“西方所谓的‘愚人节’”。“‘愚人节’不符合我国的文化传统，不符合社会主义核心价值观，”新华社在其官方微博上说。“希望...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160401/c01mag-hedgefund3/" target="nyt-mirror">“私募一哥”的覆灭（三）：魔法消失，王国崩盘</a>
 </h2>
 <p>随着去年夏天中国股市的崩塌，徐翔卷入腐败和内幕交易的流言，并最终被捕。在充斥着不法行为的市场中，徐翔成为了无处不在的金融腐败的象征。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                      ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160331/c31chinaseas/" target="nyt-mirror">危险的寒暄：当中美战舰在南海遭遇</a>
 </h2>
 <p>美国海军巡洋舰切斯劳维尔号驶入南海争议水域后，发现自己被中国军舰尾随。警报声大作，船员就位。中英文的反复呼叫终于换来对方的一声应答......                Bryan Denton for The New York Times                美国海军巡洋舰切斯劳维尔号在南海上航行时，船员们在飞行甲板上清洗一架MH-60。                                    Bryan Denton for The New York Times                    在切斯劳维尔号遇到一艘中国军舰时，25岁的英塞恩·安东尼·吉安...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lifestyle/20160330/t30questions-callout/" target="nyt-mirror">美国人结婚前关心对方性取向，你呢？</a>
-</h2>
-<p>结婚前确定双方性情相投、人生方向一致，才能保证婚后不出现问题。你一定要在婚前问清楚对方什么？欢迎告诉我们。这里还收集了一些来自其他读者的“必谈话题”。                Julia Rothman                                 结婚是一个持续终生（希望如此）的重大承诺。Field Notes专栏最新列出了一些应该在结婚之前提出的关键问题。在评论栏以及Facebook上，读者又提供了另外一些可以询问结婚对象的问题。下面就是其中一些。为了让问题更加清晰，我们做过一些编辑。“你有幽默感吗？”对方可以在不愉快的情景中发现幽默之处吗？他们能够嘲笑自己的弱点吗...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

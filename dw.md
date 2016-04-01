@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1INyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机笼罩日本经济</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本央行每个季度都公布一份企业状况调查报告。周五（4月1日），日本央行的这一名为"短观调查"的报告显示，日本企业信心恶化，降至几乎三年来最低。央行的短观调查数据导致股市再次大跌。专家们估计下个季度的短观调查结果也不会出现好转。</p>
+<p>
+<b>日元升值带来问题</b></p>
+<p>
+
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%AE%E8%A1%8C%E6%84%8F%E5%A4%96%E5%87%BA%E5%A4%A7%E6%8B%9B-%E6%8E%A8%E5%87%BA%E8%B4%9F%E5%88%A9%E7%8E%87/a-19011629">日本央行</a>的短观调查是经济分析和企业气氛调查的综合性报告。为此央行对超过上万家企业进行了调查。结果显示，日本经济面临的最大问题是日元升值。</p>
+<p>
+这一问题尤其使依赖出口的企业受到影响。与美元相比，日元从今年年初开始增值大约7%。 因此出口产品的收入下降。</p>
+<p>
+此外，员工工资增长幅度极小，拖了消费的后腿，因此使依赖国内需求的企业度日艰难。在日本，内需占国民经济产值的60%。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19158397/18723849" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18723849_401,00.jpg" alt="Japan Tokio Änderung Sicherheitspolitik Shinzo Abe" title="经济面临危机日本首相安倍压力增加"></a>
+<p>经济面临危机日本首相安倍压力增加</p>
+</div> <p>
+<b>首相</b><b>安倍</b><b>面临的压力</b></p>
+<p>
+央行的调查报告还显示，许多大型企业在投资方面决策谨慎。央行试图动员企业勇于投资的努力显然基本落空。</p>
+<p>
+央行的调查将增加对
+<a href="http://dw.com/zh/%E6%96%B0%E6%95%B0%E6%8D%AE%E9%87%8D%E5%87%BB%E5%AE%89%E5%80%8D%E7%BB%8F%E6%B5%8E%E5%AD%A6/a-18679674">安倍首相</a>的压力，敦促他为重振衰落的经济继续增加注资。此外，调查数据也可能促使日本央行在4月底继续放宽货币政策。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1INqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智能手机市场疲软 华为仍创七年最大升幅</a>
 </h2>
 <p>
@@ -123,7 +157,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INrL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前外长根舍病逝</a>
 </h2>
@@ -136,7 +170,7 @@
 本网稍后将有更为详尽的报道，敬请留意。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"IS"下一目标是德国？德国官方有话说</a>
 </h2>
@@ -407,7 +441,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧锦赛若夺冠 德国国脚奖金有多少？</a>
 </h2>
@@ -435,7 +469,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点</a>
 </h2>
@@ -965,36 +999,6 @@ Bobs国际评委会英语组成员，<a href="https://globalvoices.org/">"全球
 在伊朗核协议中扮演重要角色的俄罗斯决定不参加华盛顿的核安全会议。罗兹说，对莫斯科而言，这是一次失去的机会，"他们的所作所为就是在自我孤立"。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IMZB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国加强在东欧的军事存在</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国政府计划于明年派遣一个完整建制的坦克旅常驻东欧地区，具体驻扎地点尚不清楚。据来自五角大楼的消息，有可能是波罗的海国家和波兰。</p>
-<p>
-美国这一决定的背后有两个目的：驻欧美军最高指挥官菲利普·布雷德拉沃(Philip Breedlove)将军说，这是对"俄罗斯在东欧以及其它地区挑衅行为"的回应。另外，据观察人士猜测是为了向欧洲盟友释放一个信号。因为，近来盟国对美国撤出欧洲的忧虑加大，担心失去美国的军事支持。</p>
-<p>
-<b>重装备与数千名士兵</b></p>
-<p>
-准备新派往北约东部防区的坦克旅将是美国第三支常驻重装部队，拥有250辆坦克以及自行火炮、装甲战车等1700余作战车辆。而一个旅的满员士兵通常为4200人。</p>
-<p>
-另外，美国还计划向欧洲运送新的通信设施，以便司令部与各部队之间的联系畅通无阻。</p>
-<p>
-<b>为北约伙伴国提供支持</b></p>
-<p>
-五角大楼发言人劳拉·斯尔（Laura Seal）表示："我们的部队装备的将是最现代化的武器装备。"除此之外还将进行相关训练，以便能够快速向欧洲派遣部队。目前驻扎欧洲的美国军队规模为62000人，其中作战人员25000人。</p>
-<p>
-今年2月美国五角大楼宣布，2017年需要34亿美元军费用于驻欧部队的轮换和演习。</p>
-<p>
-根据发言人劳拉·斯尔的说法，坦克旅的进驻将有助于提高东欧北约伙伴国的军事训练和作战演习水平。</p>
-<p>
-自乌克兰危机爆发以来，北约加强了在东欧成员国的军事存在，向波罗的海国家派遣了数百辆坦克、战车以及战机，同时北约的战舰也开始在波罗的海和黑海游弋。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 </p>
 <p>
