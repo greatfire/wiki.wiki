@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_tesla_new_model" target="bbc-mirror">特斯拉发布“买得起”的电能汽车 - Model 3</a>
+</h2>
+<p>豪华电动汽车制造商特斯拉发布了Model 3， 这是该公司目前售价最底的电能汽车。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_us_election_witness_hillary" target="bbc-mirror">美国大选直击：希拉里重返纽约“哈林”</a>
 </h2>
 <p>在拥有超过六成非裔人口的哈林区，希拉里得到返乡般的温暖。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_france_labour_reform_protests" target="bbc-mirror">法国数十万人示威游行抗议劳工改革计划</a>
 </h2>
 <p>法国政府说，改革计划会使得解雇工人更为容易，将促使企业雇佣更多的员工，从而促进经济的发展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_us_china_nuclear_summit" target="bbc-mirror">核安全峰会：美中讨论朝鲜南海等议题</a>
-</h2>
-<p>美国总统奥巴马表示，他和中国国家主席习近平都承诺，致力推动朝鲜半岛的无核化，他计划与习近平讨论人权、网络安全与南海议题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
