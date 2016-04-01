@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马在华盛顿举行的核安全峰会上说，恐怖主义者发动核攻击的威胁“改变世界”，真有此可能。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_bangladesh_hackheist_chinese" target="bbc-mirror">华商交还来自孟加拉银行的部分黑客盗窃款</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>发表在医学杂志《柳叶刀》上的一项调查发现，全球成人肥胖者人数超过体重过轻的人数，而中国的男性肥胖人数为4320万人，女性4640万人，占全球第一。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">研究表明：中国的肥胖人数超过了美国</a>
 </h2>
 <p>研究显示，世界上的肥胖的成人数量超过了体重不足者的数量，中国的肥胖人数超过了美国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_airchina_cockpit_livestream" target="bbc-mirror">中国国航副驾驶起飞前玩视频直播遭处分</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港亚洲电视周六零时零分正式停播，为近六十年的历史划上句号。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160401_coc_students_expelled_mobiles" target="bbc-mirror">大家谈中国：“高中生带手机被劝退”背后有何真问题？</a>
 </h2>
