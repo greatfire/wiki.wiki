@@ -108,7 +108,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IO4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国安邦与美国万豪竞购 突然“出手又收手”</a>
 </h2>
@@ -252,7 +252,7 @@ rechts
 华为公司成立于1987年，2009年开始生产智能手机。据市场研究机构IDC信息，华为在去年超越竞争对手联想，成为全球第三大手机制造商，仅次于三星和苹果。2015年，华为的智能手机出货量达1.08亿部，是首个年度出货量过亿的中国手机厂商。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1INrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家警告：愚人节影响德国经济</a>
 </h2>
