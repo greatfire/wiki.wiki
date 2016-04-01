@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马在华盛顿举行的核安全峰会上说，恐怖主义者发动核攻击的威胁“改变世界”，真有此可能。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_bangladesh_hackheist_chinese" target="bbc-mirror">华商交还来自孟加拉银行的部分黑客盗窃款</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
