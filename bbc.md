@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统参选人特朗普（Donald Trump）说堕胎妇女应受惩罚，但数小时后就表示收回上述言论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/03/160331_technology_fbi_apple_iphone_crime" target="bbc-mirror">美国FBI将为警方解开另一部iPhone手机</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>南非最高法庭要求财政部在两个月内统计出总统祖马必须偿还的公款金额。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/03/160331_china_chen_guangbiao_controversy" target="bbc-mirror">网传被抓 “中国首善”陈光标辟谣称“不实”</a>
 </h2>
