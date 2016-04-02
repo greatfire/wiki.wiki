@@ -27,7 +27,7 @@
 </h2>
 <p>中国宣布针对来自欧盟的晶粒取向钢征收最多46%的关税。 英国政府和塔塔钢铁表示这一举措不受欢迎，但也称这不会对英国出口带来多大影响。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海争议水域第三次巡航”</a>
 </h2>
