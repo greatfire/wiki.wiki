@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海进行第三次巡航”</a>
+</h2>
+<p>目前尚不清楚此次巡航的具体时间，以及是否进入南海岛礁12海里范围内作业。但观察人士称，这一举动将进一步激怒中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的三个关键词</a>
 </h2>
 <p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>印度向联合国安理会申请将“穆罕默德大军”的头目列入黑名单，中国暂时阻止了这一申请。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160402_world_outlook_leicester_city_football" target="bbc-mirror">国际纵横：泰国是如何爱上英超莱斯特城队的</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">健康调查：全球成年肥胖者人数激增</a>
 </h2>
 <p>发表在医学杂志《柳叶刀》上的一项调查发现，全球成人肥胖者人数超过体重过轻的人数，而中国的男性肥胖人数为4320万人，女性4640万人，占全球第一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">研究表明：中国的肥胖人数超过了美国</a>
-</h2>
-<p>研究显示，世界上的肥胖的成人数量超过了体重不足者的数量，中国的肥胖人数超过了美国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
