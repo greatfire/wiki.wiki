@@ -51,13 +51,13 @@
 </h2>
 <p>巴黎暴力袭击疑凶萨拉赫·阿布德斯兰的哥哥表示，萨拉赫是为了少一些受害而选择不引爆自杀式炸弹。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_cameron_uk_china_steel" target="bbc-mirror">卡梅伦和习近平会面“讨论了钢铁业危机”</a>
 </h2>
 <p>周四的白宫晚宴期间，卡梅伦对习近平说，两国要合作解决钢铁产能过剩的问题。 在数家钢铁公司宣布裁员后，英国政府承担着来自工会和反对党的巨大压力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_pakistan_india_un_china" target="bbc-mirror">中国拒将“穆罕默德大军”头目列入联合国黑名单</a>
 </h2>
