@@ -17,6 +17,146 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOTP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">琥珀价格暴涨：都是中国人惹的祸？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中文和波兰语对外国人来说是充满挑战的难关，波兰和中国可不仅仅有着这一个共同点，这两个国家的民众都有着对琥珀的偏爱。最近格旦斯克举行的国际琥珀展会"Amberif"上可以清楚地感受到这一点。该展会自称是全球最大型的国际琥珀展，来自14国的480家参展商展出了珠宝、琥珀原石和加工器具。展馆中随处可见中国买家的身影，他们拿出放大镜对琥珀进行鉴定，拖着越来越重的行李箱穿梭在各个展位之间。</p>
+<p>
+尽管有着时差，一些商人还是直接在展会上为
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8E%BB%E5%B9%B4%E8%B4%AD%E4%B9%B0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E7%9A%84%E5%A5%A2%E4%BE%88%E5%93%81/a-19051997">中国的客户下单</a>，微信平台得到了充分的利用，人们把照片和价格传到中国，那一头的买家决定是否出手。</p>
+<p>
+格旦斯克珠宝公司NAC 的Marta Siemionko表示："中国人喜欢琥珀--这对我们来说既是好事，又是坏事。"一方面，琥珀首饰能在中国这个巨大的市场热销："但是，随着时间的推移，现在中国人自己已与供应商和原料市场建立了联系。价格都涨到天上去了。这样一来，我们这些珠宝生产商推出波兰市场能够接受价格的琥珀珠宝越来越不容易。"</p>
+<p>
+另外一个他感到遗憾的是，越来越多的珠宝生产商迎合中国的审美去设计首饰：尤其是个头大、闪闪发光的珠宝受到中国客户的钟爱。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="16647848">
+<div class="mediaItem" data-media-id="16647848">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2013/bchi130305_002_bernstein_01v_sd"><input type="hidden" name="file_duration" value="251"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="波罗的海寻宝之旅"><input type="hidden" name="media_id" value="16647848"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2013/bchi130305_002_bernstein_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">04:11</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>波罗的海寻宝之旅</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/16647848">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F17qrg%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85+http%3A%2F%2Fdw.com%2Fp%2F17qrg%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Weibo-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Renren-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Digg-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/17qrg</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>波罗的海寻宝之旅</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>格旦斯克展会的拉鸿（Ewa Racho）补充表示："琥珀的价格5年涨了至多8倍。"一颗普通的琥珀现在每一克售价达到18欧元。品质好的或者是罕见的色彩身价更是暴涨。一名珠宝商人杨林（音）介绍说："白色的琥珀每克2000欧元起价。"他和波兰伙伴Sebastian Tajl在云南开了两家珠宝店："琥珀不仅仅是波罗的海的黄金，它现在要比黄金还贵。"</p>
+<p>
+崔亮欣（Nancy Chui）六年前创办了琥珀思雅Amberozia公司，她介绍说："几年前，琥珀在中国又火了起来。"她与商业伙伴凯丽（Alicia Kelly）销售琥珀首饰，每年还会举办一届琥珀展："我们希望能够帮助波兰设计师打入我们的市场。香港的客户着重品质和优秀的设计。他们与大陆人不同。"她的声音听起来有些傲慢："对他们来说，重要的是琥珀足够大，不重视设计。"</p>
+<p>
+琥珀到底有着什么样的魔力呢？崔亮欣道出了其中一个原因："琥珀是佛教七宝之一。仅排在翡翠之后。因为翡翠矿床面临枯竭，琥珀是人们最好的选择。另外有人说琥珀有着治愈功效，它有着历史气息，又蕴藏着生机。"</p>
+<p>
+格旦斯克展会发言人拉鸿指出，中国的经济增长也放缓之后，中国买家在格旦斯克出手也谨慎了起来："不过人们现在对琥珀的兴趣并未减少。" 杨林介绍说，许多波兰产商现在都适应了中国人的品味："对中国人来说琥珀本身十分重要，和波兰人喜欢镶银的喜好不同。"虽然现在购买的热情有所减退，但是他认为这波琥珀热还并没有冷却："也许人们得花点时间省钱买一款特别的珠宝。这样，琥珀对他们来说价值更高。物稀则贵，越贵、越稀有的琥珀越受到客户的欢迎。中国人爱显财富。"</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOO7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利派兵守边界</a>
 </h2>
 <p>
@@ -963,66 +1103,6 @@ rechts
 <p>
 近十年来，德国国家队的奖金数额迅速上升。与此相比，从前的国脚们就要不胜唏嘘了。1954年，实现"伯尔尼奇迹"拿下世界杯冠军的德国队中，大部分球员只拿到2500马克、一个电视机、一个皮制旅行箱和一个一辆小摩托。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝核问题成国际核安全峰会首日关注焦点</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对朝鲜核计划的忧虑确定了昨天在华盛顿开幕的第四届国际核安全峰会首天的气氛。还在峰会于晚间正式开始前，东道主、美国总统奥巴马便会晤了韩国总统朴槿惠和日本首相安倍晋三，就朝鲜核问题举行磋商。此后，奥巴马总统会晤中国主席习近平，朝鲜核问题亦为中心议题之一。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19156746" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19156746_404,00.jpg" alt="Washington Nukleargipfel Obama（2016.3.31）" title="奥巴马与韩、日领导人举行会谈"></a>
-<p>奥巴马与韩、日领导人举行会谈</p>
-</div>
-<p>奥巴马在同朴槿惠和安倍晋三会晤后表示，国际社会切实实施联合国颁布的对朝鲜的严厉禁运措施非常重要，必须阻止朝鲜继续挑衅。采取闭关锁国政策的朝鲜一再威胁发动核打击。</p>
-<p>
-在与习近平会晤后，奥巴马称，美中双方决心实现"朝鲜半岛无核化"、全面落实联合国制裁措施。习近平在赞扬了中美之间在"朝鲜核问题"上的"有效合作和交流"。不过，他没有发出关于北京愿意采取超过联合国安理会三月初对朝制裁决议案措施的信号。</p>
-<p>
-中国被认为是朝鲜的最重要盟友。</p>
-<p>
-根据美中两国领导人会谈的结果，美中两国未来将在核安全领域强化合作。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19157097" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157097_404,00.jpg" alt="Washington Nukleargipfel Obama Treffen Xi Jinping" title="奥、习会谈场面（2016.3.31）"></a>
-<p>奥、习会谈场面（2016.3.31）</p>
-</div>
-<p>中国外交部副部长郑泽光称，中美两国的目标是，确保核不扩散协议的实施，并在网络安全领域做出更多努力。他同时透露，奥巴马和习近平未能就有关南中国海的领土争议问题上取得进展。他称，习近平在会谈中强调，中国不希望第三方干涉主权问题。</p>
-<p>
-中国提出的主权要求几乎涵盖南海全部。文莱、马来西亚、菲律宾、越南以及台湾等南海周边国家和地区也提出部分主权要求。</p>
-<p>
-在两国领导人会晤后，白宫和中国官方媒体均发表了一份共同声明。两国在声明中承诺，推进在核安全领域的技术措施，其中包括阻止核材料走私、确保"放射源"安全。</p>
-<p>
-根据这一声明，两国决心"致力于通过减少和恐怖主义威胁，营造和平稳定国际环境，并使全球核安全体系更为包容、协调、可持续、强有力，以实现共赢和共同安全"。</p>
-<p>
-来自50多个国家的领导人和国际组织代表参加了此次核安全峰会。昨晚，峰会举行工作晚餐。峰会定于周五结束。本届会议的重点是，如何更好地保护核材料不落入极端分子之手。在极端圣战者武装"伊斯兰国"构成的威胁背景下，此次峰会获得特殊的意义。安全专家们担心，极端组织有可能得到走私核材料钚和高浓缩铀，从而制造出"脏弹"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19157294" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157294_404,00.jpg" alt="Nordkorea Raketentest " title="朝鲜又发射导弹（2016.4.1）"></a>
-<p>朝鲜又发射导弹（2016.4.1）</p>
-</div> <p>
-<b>朝鲜又射导弹</b></p>
-<p>
-韩国军方通报说，朝鲜于当地时间周五12时45分左右又向本国东部海域发射了一枚导弹。观察家指出，数小时前，美、韩、日三国领导人刚在第四届国际核安全峰会期间举行磋商，表达对朝鲜核威胁的严重关切，并确认，三国间将在国防上相互支持，并声明，将对来自平壤的武力威胁采取进一步措施。</p>
-<p>
-过去一段时间里，朝鲜曾多次发射导弹，其中包括二月份发射的一枚远程导弹，该导弹据称击中了一个空间物体。今年1月6日，朝鲜进行了该国第四次核试验，导致联合国安理会在3月初通过对朝鲜新制裁决议。</p>
-<p>
-韩国方面周五早晨称，朝鲜近日向国际卫星导航系统（GPS）发射干扰信号，致使韩方至少70艘船只被迫返回港口。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
