@@ -27,7 +27,7 @@
 </h2>
 <p>印度向联合国安理会申请将“穆罕默德大军”的头目列入黑名单，中国暂时阻止了这一申请。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_huawei_profit" target="bbc-mirror">中国电讯巨头华为全年利润增加了33%</a>
 </h2>
