@@ -21,7 +21,13 @@
 </h2>
 <p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的四个关键词</a>
+</h2>
+<p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
+<p>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_henan_school" target="bbc-mirror">“河南中牟一高中女教师要二孩须排号”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_airchina_cockpit_livestream" target="bbc-mirror">中国国航副驾驶起飞前玩视频直播遭处分</a>
 </h2>
 <p>中国国际航空公司宣布，已经对一名副驾驶员起飞前在驾驶舱内用直播软件进行视频直播做出了“严肃处理”，并称决不姑息这种影响飞行安全的行为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160401_fooc_chernoby_exclusion_zone" target="bbc-mirror">记者来鸿：切尔诺贝利核灾阴影挥之不去</a>
-</h2>
-<p>切尔诺贝利核事故是历史上最严重的核电站反应堆事故。事故波及范围极大，以至于普里皮亚季小镇被遗弃。记者前往探访小镇，感受“鬼城”的生活。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
