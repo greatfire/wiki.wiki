@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中研院长滞美不归 民进党保持距离</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）中研院长翁启惠把研究专利技术移转给浩鼎生技公司，女儿翁郁琇却持有大量浩鼎股票，还在可疑时间点买卖，违反自己在2012年订的中研院内规，甚至引发炒股争议。本来预定周四(31日)要到立法院报告的翁启惠，在美国打电话向总统马英九请辞，不过马英九没答应，并要求翁启惠回国说清楚。但翁启惠以健康理由滞美不归，请假至4月14日。<br><br><b>蓝营质疑蔡英文家族可能涉案</b><br><br>
+半个月前，翁启惠远赴以色列出席爱因斯坦讲座领奖，演说时还揶揄台湾立法院缺乏效率，如今却称病不回。国民党籍立法院教育委员会召委陈学圣表示，已经要求翁启惠在１周内提出书面说明，回国后１周内提出口头报告，只要他一天是中研院院长，就有义务向全民交代。<br><br>
+蓝营立委要翁启惠别再回避立法院监督，国民党团更召开记者会痛批翁启惠毁掉中研院最高学术研究机构的崇高声誉。国民党团副书记长李彦秀更质疑，包括翁启惠、蔡英文家族在生技新药产业发展的过程当中，扮演的角色是不是计划已久的生技炒股集团。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159903/19131649" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19131649_404,00.jpg" alt="Taiwan Taipei Tsai Ing-wen" title="蓝营质疑蔡英文家族可能涉案"></a>
+<p>蓝营质疑蔡英文家族可能涉案</p>
+</div>
+<p><br><br><b>翁启惠与民进党关系良好</b><br><br>
+翁启惠与民进党颇有渊源，前总统陈水扁特别同意他成为台湾第一个拥有双重国籍的中研院院长。翁启惠在2006年上任后，与当时的行政院副院长蔡英文互动良好，去年大选期间，甚至传出是蔡英文的副总统候选人口袋名单。<br><br>
+另外，蔡英文近来产业之旅的第一站，正是两人共同努力过的医药生技产业，而翁启惠原本于今年10月将卸任中研院长，据媒体报导，蔡英文可能协请负责生技发展园区。事实上，蔡英文的胞兄蔡瀛阳主导的投资公司，正是浩鼎的前10大股东。而生技又是准总统蔡英文钦点的5大国家级产业。<br><br><b>民进党郑重澄清</b><br><br>
+蓝营将炮火转到蔡英文身上，但绿营认为扯得太远。民进党立委黄伟哲表示，不能因为翁启惠还没清楚交代，就牵连蔡英文，蔡英文又没包庇翁启惠，而目前看到证据，蔡英文家族既没有参与浩鼎研究，也没在参与股市炒作，应该可受社会公评。<br><br>
+不过，浩鼎事件越演越烈，蔡英文面对媒体询问回避不语。民进党发言人阮昭雄代为回应，指出翁启惠有责任出面说明，厘清各项疑点，不该回避。这不仅是个人的名誉问题，更是整个社会对于中研院信任的重大挑战。<br></p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOMF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会：当心恐怖分子有核材料</a>
 </h2>
 <p>
@@ -1012,75 +1039,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INbl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">记者高瑜假释后首次接受媒体采访</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）因"泄露国家机密"被判刑的记者高瑜本周四首次接受媒体采访。高瑜案曾引起国际社会广泛关注，这是她因健康原因被监外执行后，首次面向媒体。</p>
-<p>
-现年72岁的资深记者高瑜去年被控对外泄露了一份中共警告多党制民主"危害性"的文件。为此她被关押了18个月。年逾古稀的高瑜患有包括心脏病在内的多种疾病。今年早些时候，她的刑期被从七年减至五年，并以健康原因获准监外执行。当时，中国官方的新华社报道称，高瑜是因为有"悔罪表现"而被减刑的。</p>
-<p>
-但周四高瑜在家中对法新社表示，任何有关她认罪、悔罪的说法都是"笑话"。她还说，当局禁止她前往德国接受治疗。</p>
-<p>
-高瑜说，这一切都是"中国式的讨价还价"，中国当局禁止她公开讨论她的案情，并以此作为她获得假释的条件。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19156993/19134128" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134128_401,00.jpg" alt="China Deutschland Joachim Gauck spricht mit Menschenrechtsanwälten in der Botschaft in Peking" title="德国总统高克同高瑜律师会谈"></a>
-<p>德国总统高克同高瑜律师会谈</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E8%B5%B4%E5%BE%B7%E5%B0%B1%E5%8C%BB%E5%8F%97%E9%98%BB/a-19028010" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜赴德就医受阻</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德新社报道，中国记者高瑜已办好赴德国看病的签证，但中国当局一直都没有对高瑜递交要求赴德看病的申请给予答复。律师透露，依照法规，正处于保外就医、监外执刑状态的高瑜，就算离开居住地也需要监管部门批准，遑论出国。 (05.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E7%91%9C%E6%A1%88%E4%BA%8C%E5%AE%A1%E6%94%B9%E5%88%A45%E5%B9%B4%E6%9A%82%E4%BA%88%E7%9B%91%E5%A4%96%E6%89%A7%E8%A1%8C/a-18877419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高瑜案二审改判5年，暂予监外执行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据新华社消息，在北京高级人民法院本周四（11月26日）对高瑜的刑期从一审的7年改判为5年后，北京市第三中级人民法院宣布因确认高瑜患有严重疾病，决定对她暂予监外执行。律师尚宝军表示，高瑜目前已经离开看守所。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%80%E7%A7%8D%E5%AE%BD%E6%81%95%E5%B9%B6%E9%9D%9E%E5%B9%B3%E5%8F%8D/a-18878810" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：一种“宽恕”，并非平反</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>先是再次强调其罪名，然后又允许她监外执行：对于中国记者高瑜而言，这是一个好消息。而德国之声记者冯海音认为，回味这一“好消息”，却令人感到苦涩。 (26.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-高瑜说她之所以决定接触媒体是因为城管人员周四试图拆除她住宅的一部份，并殴打了她的儿子。目前，法新社尚无法证实该事件的细节，但网上公布的照片上可以看到大批警员包围了高瑜在北京的住宅。</p>
-<p>
-高瑜同时说，获得假释后她没有任何经济来源，已无法支付医疗费用。高瑜被捕前曾为德国之声撰稿。德国方面曾就高瑜的问题同中国官方有过交涉。高瑜说："德国给了我签证，并为我买了机票。但当局说我在保外就医期间不得离境。"法新社目前尚未获得北京警方就此的回应。</p>
-<p>
-作为联合国教科文组织世界新闻自由奖的获得者，高瑜长期坚持对中国共产党的专制统治提出批评。1989年，天安门学生运动遭镇压后，高瑜首次被捕入狱。90年代，高瑜再次以所谓"泄露国家机密罪"被判处六年监禁。</p>
-<p>
-去年四月，北京一家法庭指控高瑜泄露了中共的"九号文件"。这份据称发布于2013年并在网络上广泛流传的文件，禁止人们讨论普世价值以及对中共历史事件提出批评。国际人权组织对高瑜被判刑提出强烈谴责，华盛顿呼吁北京立即释放高瑜，而欧盟则要求北京重新审理高瑜一案。</p>
-<p>
-2012年，中国国家主席习近平上台以来，对反对派人士展开了大规模的打压行动。数百名律师，维权人士以及学者被逮捕，数十人被判刑。总部设在法国的记者无疆界组织在其2015年度新闻自由全球排行榜上，中国排在总共180个国家的第176位。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
