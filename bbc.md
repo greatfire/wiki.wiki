@@ -21,7 +21,7 @@
 </h2>
 <p>中国电讯巨头华为说到12月为止的全年利润比一年前增加了33%，原因是消费者大量需求其智能手机和其他装置。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_obama_nuclear_warning" target="bbc-mirror">美总统奥巴马警告核恐怖攻击将改变世界</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>豪华电动汽车制造商特斯拉发布了Model 3， 这是该公司目前售价最底的电能汽车。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_us_election_witness_hillary" target="bbc-mirror">美国大选直击：希拉里重返纽约“哈林”</a>
 </h2>
