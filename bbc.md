@@ -21,7 +21,7 @@
 </h2>
 <p>台湾鸿海与日本夏普，4月2日签订投资合作双方策略联盟，是台湾也是华人世界首个全盘入主日本企业的案例。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_vietnam_politics_new_president" target="bbc-mirror">越南政治：公安部部长陈大光当选国家主席</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>泰国各大财团竞相购买英超球队以提升自身地位，几年前买下莱斯特城队的王权免税店最受瞩目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_huawei_profit" target="bbc-mirror">中国电讯巨头华为全年利润增加了33%</a>
 </h2>
