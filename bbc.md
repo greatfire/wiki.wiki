@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_china_eu_steel" target="bbc-mirror">中国对欧盟钢材征收高关税 英国称“影响不大”</a>
+</h2>
+<p>中国宣布针对来自欧盟的晶粒取向钢征收最多46%的关税。 英国政府和塔塔钢铁表示这一举措不受欢迎，但也称这不会对英国出口带来多大影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海争议水域第三次巡航”</a>
 </h2>
 <p>目前尚不清楚此次巡航的具体时间，以及是否进入南海岛礁12海里范围内作业。但观察人士称，这一举动将进一步激怒中国。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>巴黎暴力袭击疑凶萨拉赫·阿布德斯兰的哥哥表示，萨拉赫是为了少一些受害而选择不引爆自杀式炸弹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_cameron_uk_china_steel" target="bbc-mirror">卡梅伦和习近平会面“讨论了钢铁业危机”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_economist_xijinping" target="bbc-mirror">《经济学人》：警惕对习近平的个人崇拜</a>
 </h2>
 <p>英国《经济学人》期刊在最新发表的文章中分析了中国出现的对习近平的个人崇拜，认为他推行的高压政策以及强化自己权力的做法并不能给他带来安全，也不能帮助稳定中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">健康调查：全球成年肥胖者人数激增</a>
-</h2>
-<p>发表在医学杂志《柳叶刀》上的一项调查发现，全球成人肥胖者人数超过体重过轻的人数，而中国的男性肥胖人数为4320万人，女性4640万人，占全球第一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
