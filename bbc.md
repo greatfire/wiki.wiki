@@ -39,7 +39,7 @@
 </h2>
 <p>印度向联合国安理会申请将“穆罕默德大军”的头目列入黑名单，中国暂时阻止了这一申请。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160402_world_outlook_leicester_city_football" target="bbc-mirror">国际纵横：泰国是如何爱上英超莱斯特城队的</a>
 </h2>
