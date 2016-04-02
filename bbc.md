@@ -51,7 +51,7 @@
 </h2>
 <p>在拥有超过六成非裔人口的哈林区，希拉里得到返乡般的温暖。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_angsang_suukyi_new_role" target="bbc-mirror">缅甸为昂山素季设立“国务顾问”新角色</a>
 </h2>
