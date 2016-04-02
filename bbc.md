@@ -27,7 +27,7 @@
 </h2>
 <p>阿塞拜疆和亚美尼亚在有争议的高加索地区的納戈爾諾-卡拉巴赫地区发生武装冲突，造成数十人死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_uk_migration_dover" target="bbc-mirror">为防反移民示威引发暴力 英警逮捕12人</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾鸿海与日本夏普，4月2日签订投资合作双方策略联盟，是台湾也是华人世界首个全盘入主日本企业的案例。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_vietnam_politics_new_president" target="bbc-mirror">越南政治：公安部部长陈大光当选国家主席</a>
 </h2>
