@@ -45,7 +45,7 @@
 </h2>
 <p>中国电讯巨头华为说到12月为止的全年利润比一年前增加了33%，原因是消费者大量需求其智能手机和其他装置。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_obama_nuclear_warning" target="bbc-mirror">美总统奥巴马警告核恐怖攻击将改变世界</a>
 </h2>
