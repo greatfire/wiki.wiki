@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_vietnam_politics_new_president" target="bbc-mirror">越南政治：公安部部长陈大光当选国家主席</a>
+</h2>
+<p>现年59岁的陈大光多年任公安部部长一职。期间，西方国家多次批评越南的人权状况。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_salah_abdeslam_brother" target="bbc-mirror">巴黎袭击：疑凶萨拉赫“拒绝引爆自己”</a>
 </h2>
 <p>巴黎暴力袭击疑凶萨拉赫·阿布德斯兰的哥哥表示，萨拉赫是为了少一些受害而选择不引爆自杀式炸弹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
 </h2>
 <p>世界最大博彩业城市的博彩收益连续第22个月下跌，分析指跌幅大致在预期当中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_" target="bbc-mirror">美中韩领袖核峰会相见　朝鲜发射飞弹反制</a>
-</h2>
-<p>星期四（3月31日）在美国华盛顿举行的核安全高峰会上，美中韩领袖先后展开会晤。这是朝鲜遭安理会制裁后，三国领袖首度齐聚，如何进一步应对朝鲜，成为本次峰会受关注的议题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
