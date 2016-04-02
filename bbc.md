@@ -21,7 +21,7 @@
 </h2>
 <p>据悉，这个“乱葬坑”有男性、女性以及小孩的遗体。叙利亚军方对法新社说，一些遗体被发现时已经被砍头，另一些是被射死的。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_china_eu_steel" target="bbc-mirror">中国对欧盟钢材征收高关税 英国称“影响不大”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国媒体报道，河南省郑州市中牟县一所高中校长规定该校想要二孩的女教师必须排号，违者会受到调岗甚至开除处分。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
 </h2>
