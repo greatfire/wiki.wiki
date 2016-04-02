@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_palmyra_mass_grave" target="bbc-mirror">叙利亚政府军在古城帕尔米拉发现“乱葬坑”</a>
+</h2>
+<p>据悉，这个“乱葬坑”有男性、女性以及小孩的遗体。叙利亚军方对法新社说，一些遗体被发现时已经被砍头，另一些是被射死的。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_china_eu_steel" target="bbc-mirror">中国对欧盟钢材征收高关税 英国称“影响不大”</a>
 </h2>
 <p>中国宣布针对来自欧盟的晶粒取向钢征收最多46%的关税。 英国政府和塔塔钢铁表示这一举措不受欢迎，但也称这不会对英国出口带来多大影响。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_angsang_suukyi_new_role" target="bbc-mirror">缅甸为昂山素季设立“国务顾问”新角色</a>
 </h2>
 <p>缅甸上议院通过一项法令，为缅甸民主派领导人昂山素季设立了一个新角色 -- “国务顾问”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_economist_xijinping" target="bbc-mirror">《经济学人》：警惕对习近平的个人崇拜</a>
-</h2>
-<p>英国《经济学人》期刊在最新发表的文章中分析了中国出现的对习近平的个人崇拜，认为他推行的高压政策以及强化自己权力的做法并不能给他带来安全，也不能帮助稳定中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
