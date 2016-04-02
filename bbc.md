@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的三个关键词</a>
+</h2>
+<p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_henan_school" target="bbc-mirror">“河南中牟一高中女教师要二孩须排号”</a>
+</h2>
+<p>中国媒体报道，河南省郑州市中牟县一所高中校长规定该校想要二孩的女教师必须排号，违者会受到调岗甚至开除处分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
 </h2>
 <p>台湾鸿海与日本夏普，4月2日签订投资合作双方策略联盟，是台湾也是华人世界首个全盘入主日本企业的案例。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160401_fooc_chernoby_exclusion_zone" target="bbc-mirror">记者来鸿：切尔诺贝利核灾阴影挥之不去</a>
 </h2>
 <p>切尔诺贝利核事故是历史上最严重的核电站反应堆事故。事故波及范围极大，以至于普里皮亚季小镇被遗弃。记者前往探访小镇，感受“鬼城”的生活。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160401_hongkong_atv" target="bbc-mirror">香港亚洲电视将停止广播</a>
-</h2>
-<p>香港亚洲电视周六零时零分正式停播，为近六十年的历史划上句号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160401_coc_students_expelled_mobiles" target="bbc-mirror">大家谈中国：“高中生带手机被劝退”背后有何真问题？</a>
-</h2>
-<p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
