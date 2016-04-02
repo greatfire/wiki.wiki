@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOW3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">钻石恒久远 骨灰永流传？</a>
 </h2>
@@ -246,7 +246,7 @@ $('.share_whatsapp').show();
 <p>
 与此同时，在欧盟和土耳其关于难民政策协定的框架下，德国计划先接收来自土耳其的1600名难民。如有需要，德国还可以接纳超过1.3万人。《周日世界报》（Welt am Sonntag）援引德国内政部公布了这个消息。第一批难民可能下周一即将抵达德国。</p></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOMh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中研院长滞美不归 民进党保持距离</a>
 </h2>
