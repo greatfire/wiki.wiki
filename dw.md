@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOW3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">钻石恒久远 骨灰永流传？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当挚爱亲友逝去，人们会选择不同的方式来缅怀和纪念。如今的丧葬方式已经摆脱了传统的模式，除了将遗体火化后的骨灰葬入墓穴之外，很多新的墓葬形式也在悄然流行：
+<a href="http://dw.com/zh/%E6%AD%BB%E5%90%8E%E5%8F%98%E6%88%90%E4%B8%80%E6%A3%B5%E6%A0%91/a-18365287">树葬</a>、画葬、撒葬、海葬等等。而近年来一种更具创意的形式开始进入人们的视野："钻石葬"。</p>
+<p>
+所谓"钻石葬"，顾名思义就是将遗体火化之后的骨灰经过二次高温燃烧，通过高压致密缩减三分之二的体积，自然凝结为一块宝石，也叫生命晶石。其实用从骨灰里提炼出来的碳元素制造钻石的工艺，来源于已经存在半个多世纪的人造钻石技术。而这种生命晶石根据加工工艺的差异，也可以有不同的成色，比如橙黄色、黄绿色、深红色、蓝色和白色等。其中以头名的白色骨灰钻石制作时间最长、工艺要求最高，造价自然也要高于其他成色。</p>
+<p>
+这种加工骨灰钻石的技术最早产生于近10年前的美国，后来传入了亚洲一些人口密集的国家与地区。</p>
+<p>
+据新华社报道，这种可以将挚爱制作成饰品携带在身边的新型葬法被引入上海，"生命晶石工作室"近日正式在上海益善殡仪馆挂牌服务。该报道还称，生命晶石的新式葬法"与中国倡导的文明殡葬新风尚相呼应"。民政部等九部委联合下发的《推进节地生态葬的指导意见》，明确倡导不保留骨灰的安葬方式。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19160483/18719483" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18719483_404,00.jpg" alt="Bild des Tages Deutschland FriedWald" title="相对于钻石葬，树葬的形式更为生态，也符合德国“入土为安”的规定"></a>
+<p>相对于钻石葬，树葬的形式更为生态，也符合德国“入土为安”的规定</p>
+</div>
+<p>那么在德国，这种"钻石葬"是否成为人们纪念已故至亲的一个新选项呢？事实上，这种丧葬方式在德国是不被允许的。因为法律规定死者必须要进行埋葬：遗体必须要归于尘土，骨灰也不例外。如果死者在生前曾经明确提出意愿，政府可以容忍亲属将其骨灰带出境，但也最多只能带到瑞士或者荷兰。也就是说，可以将一部分骨灰送出去制作"钻石"，然后把余下的骨灰按照传统方式埋葬。据悉，在欧洲制作一枚骨灰钻石的造价在5000欧元以上。</p>
+<p>
+而且在以基督教文化为主流的德国，教会对于将骨灰做成的宝石摆在家里或是作为首饰随身佩戴持怀疑态度，认为这种闪亮浮华的宝石反而会干扰到逝者的安息。</p>
+<p>
+国际火葬联合会（ICF）的道德原则中就包含相关的要求："死者的骨灰是不可分割的。"因此，作为该机构的会员组织，德国联邦殡葬企业联合会（BDB）也原则上反对将骨灰以及任何火葬衍生物加以商业性质的利用。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOTP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">琥珀价格暴涨：都是中国人惹的祸？</a>
 </h2>
 <p>
@@ -1075,34 +1107,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧锦赛若夺冠 德国国脚奖金有多少？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）要是能在法国举行的2016年欧锦赛上最终夺魁，德国国家队成员将每人得到30万欧元的奖金，这与2014年世界杯的水准持平。德国足协司库、即将接任主席一职的格林德尔（Reinhard Grindel）在周四（3月31日）发表的一份声明中表示："我们能够如此之快地就一份合情合理的（奖金）协议达成一致，这本身就体现出了这个团队的素质。"</p>
-<p>
-只要德国队能打入决赛，每人就能拿到15万欧元奖金，进入半决赛的奖金是10万欧元，四分之一决赛5万欧元。但是，作为现役世界冠军，德国队要是连小组赛都无法出线，或者栽倒在八分之一决赛上，所有人都将分文不得。2016年欧锦赛将在6月10日揭幕，最终决赛日是7月10日。德国队曾在1972年、1980年和1996年三次夺冠。</p>
-<p>
-<b>当年的夺冠奖励：小摩托和大皮箱</b></p>
-<p>
-德国队领队比尔霍夫（Oliver Bierhoff）表示，对于球队能够早早地搞定奖金问题，接下来可以安心备战感到高兴。据称，这份与成绩严密挂钩的奖金协议是德国足协与球员之间谈判的结果。谈判的一方是格林德尔和德国足协秘书长库尔蒂乌斯（Friedrich Curtius），而另一方则是队长、"小猪" 施魏因斯泰格（Bastian Schweinsteiger）为首的球员理事会。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="de" dir="ltr">Der <a href="https://twitter.com/DFB">@DFB</a> und <a href="https://twitter.com/hashtag/DieMannschaft?src=hash">#DieMannschaft</a> haben sich auf eine leistungsbezogene Prämienregelung für die <a href="https://twitter.com/EURO2016">@EURO2016</a> verständigt ➡️<a href="https://t.co/aetLplABeO">https://t.co/aetLplABeO</a></p>— Die Mannschaft (@DFB_Team) <a href="https://twitter.com/DFB_Team/status/715508045929799680">2016年3月31日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-尽管由于本次欧锦赛参赛队伍增加到24支，导致球员出赛场次也相应增加，但奖金数额还是与四年前的波兰-乌克兰欧锦赛相当。</p>
-<p>
-近十年来，德国国家队的奖金数额迅速上升。与此相比，从前的国脚们就要不胜唏嘘了。1954年，实现"伯尔尼奇迹"拿下世界杯冠军的德国队中，大部分球员只拿到2500马克、一个电视机、一个皮制旅行箱和一个一辆小摩托。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
