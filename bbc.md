@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
+</h2>
+<p>台湾鸿海与日本夏普，4月2日签订投资合作双方策略联盟，是台湾也是华人世界首个全盘入主日本企业的案例。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_vietnam_politics_new_president" target="bbc-mirror">越南政治：公安部部长陈大光当选国家主席</a>
 </h2>
 <p>现年59岁的陈大光多年任公安部部长一职。期间，西方国家多次批评越南的人权状况。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160401_coc_students_expelled_mobiles" target="bbc-mirror">大家谈中国：“高中生带手机被劝退”背后有何真问题？</a>
 </h2>
 <p>高中生上学带手机已经成为一个具有普遍性的社会问题，如何应对高中生带手机问题，已经成为困扰大多数高中学校的一大“难题”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_macau_gambling_revenue" target="bbc-mirror">澳门博彩业收益年度同比再下跌16.3%</a>
-</h2>
-<p>世界最大博彩业城市的博彩收益连续第22个月下跌，分析指跌幅大致在预期当中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
