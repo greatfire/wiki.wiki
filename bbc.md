@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_brussels_airport_reopen" target="bbc-mirror">布鲁塞尔机场将在恐怖袭击后重新开放</a>
+</h2>
+<p>自从“伊斯兰国”（IS）武装在3月22日对扎芬特姆国际机场出发大厅发动自杀式炸弹攻击以来，这个机场还没有恢复客运飞行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_azerbaijan_armenia" target="bbc-mirror">俄罗斯呼吁阿塞拜疆亚美尼亚停火</a>
+</h2>
+<p>阿塞拜疆和亚美尼亚在有争议的高加索地区的納戈爾諾-卡拉巴赫地区发生武装冲突，造成数十人死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_uk_migration_dover" target="bbc-mirror">为防反移民示威引发暴力 英警逮捕12人</a>
 </h2>
 <p>为防止此前发生的暴力冲突重演，英国肯特郡警方在多佛尔市街头明显增加了警力。当反移民示威者沿着预定路线游行时，警察排列在了道路两旁。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_obama_nuclear_warning" target="bbc-mirror">美总统奥巴马警告核恐怖攻击将改变世界</a>
 </h2>
 <p>美国总统奥巴马在华盛顿举行的核安全峰会上说，恐怖主义者发动核攻击的威胁“改变世界”，真有此可能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_bangladesh_hackheist_chinese" target="bbc-mirror">华商交还来自孟加拉银行的部分黑客盗窃款</a>
-</h2>
-<p>官员说，一名华人赌场经营者周四交还给孟加拉央行在美联储的帐户463万美元，孟加拉央行在美联储的帐户共被黑客盗走了8100万美元，黑客盗窃者在马尼拉赌场洗钱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_brussells_airport_strike" target="bbc-mirror">布鲁塞尔爆炸：警察罢工 机场继续关闭</a>
-</h2>
-<p>比利时布鲁塞尔机场周五（4月1日）部分开放的计划由于警方因安全担忧罢工而不得不中止。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
