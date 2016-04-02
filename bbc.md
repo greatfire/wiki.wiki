@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_salah_abdeslam_brother" target="bbc-mirror">巴黎袭击：疑凶萨拉赫“拒绝引爆自己”</a>
+</h2>
+<p>巴黎暴力袭击疑凶萨拉赫·阿布德斯兰的哥哥表示，萨拉赫是为了少一些受害而选择不引爆自杀式炸弹。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_cameron_uk_china_steel" target="bbc-mirror">卡梅伦和习近平会面“讨论了钢铁业危机”</a>
 </h2>
 <p>周四的白宫晚宴期间，卡梅伦对习近平说，两国要合作解决钢铁产能过剩的问题。 在数家钢铁公司宣布裁员后，英国政府承担着来自工会和反对党的巨大压力。</p>
@@ -28,6 +34,12 @@
 <p>印度向联合国安理会申请将“穆罕默德大军”的头目列入黑名单，中国暂时阻止了这一申请。</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160402_world_outlook_leicester_city_football" target="bbc-mirror">国际纵横：泰国是如何爱上英超莱斯特城队的</a>
+</h2>
+<p>泰国各大财团竞相购买英超球队以提升自身地位，几年前买下莱斯特城队的王权免税店最受瞩目。</p>
+<p>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_huawei_profit" target="bbc-mirror">中国电讯巨头华为全年利润增加了33%</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_" target="bbc-mirror">美中韩领袖核峰会相见　朝鲜发射飞弹反制</a>
 </h2>
 <p>星期四（3月31日）在美国华盛顿举行的核安全高峰会上，美中韩领袖先后展开会晤。这是朝鲜遭安理会制裁后，三国领袖首度齐聚，如何进一步应对朝鲜，成为本次峰会受关注的议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_taiwan_kao_ching-yuan" target="bbc-mirror">横跨两岸商界：台湾统一集团创办人过世</a>
-</h2>
-<p>台湾统一集团创办人高清愿日前过世，享寿88岁。一生创立台湾的超商王国外，速食面及食品业版图更横跨两岸。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_china_us_climate_change" target="bbc-mirror">中美发布两年内第三份气候变化联合声明</a>
-</h2>
-<p>《巴黎协定》需要代表至少55%全球碳排放的至少55个国家参加才能生效。中美两国排放总量占全球40%，中美签署协议意味着工作变得更加简单。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
