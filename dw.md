@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOXq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：美军计划第三次巡航南中国海</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国海军计划在4月初再次驶过南中国海争议岛屿附近海域。一名知情人士周五向路透社透露了这一消息，这将是美国第三次执行此类行动，此前美军宣示"航行自由"的两次行动都引起了中国的强烈批评。</p>
+<p>
+目前尚不清楚这一计划具体会在什么时间执行。从过去的经验来看，美国应该会派出舰船驶入某一座争议岛礁12海里内的水域。美海军官员也曾表示，未来还计划在相关区域部署更多且更复杂的行动。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会首日聚焦朝核问题 美中互有让步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第四届国际核安全峰会首天，朝鲜核问题尤其成为东亚各国领导人与东道主奥巴马总统会谈的主题。美中两国元首达成协议，深化核安全合作；中国专家称，在朝鲜半岛问题上，美中分歧依旧，但两国领导人此次明显互有让步。 (01.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%8C%96%E5%8D%97%E6%B5%B7/a-19136145" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚抨击中国军事化南海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚总理特恩布尔周三表示，中国在南海争议海域的军事布署对解决南海争端只会起到“适得其反”的效果。值得注意的是，中国目前是澳大利亚最大的贸易伙伴；总理的此番强硬表态相当不寻常。 (23.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E6%8B%9F%E5%B0%BD%E5%BF%AB%E5%90%91%E8%8F%B2%E4%BA%94%E4%B8%AA%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0%E6%B4%BE%E5%85%B5/a-19128726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美拟尽快向菲五个军事基地派兵</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国宣布，根据一份最新生效的防务协议，美军将可以使用菲律宾的五个军事基地，其中一个毗邻南中国海争议岛礁。 (19.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E7%BB%A7%E7%BB%AD%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%B2%9B/a-19126357" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军：中国可能在南海继续填海造岛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美海军上将理查森日前透露，美方观察到中国在与菲律宾存在争议的岛屿附近疑似为填海造岛做准备的活动。他还表示美方将会根据事态发展采取措施回应。 (18.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>美军的"斯坦尼斯号"（U.S.S. Stennis）航空母舰及其战斗编队目前正在南中国海域航行。不过，知情人士表示，此次宣示航行自由的行动应该不会由这种规模级别的航母来之行，而是较小的舰船。</p>
+<p>
+专家预测，美国下一次挑战南中国海主权争议的行动可能会在美济礁（Mischief Reef）附近进行。菲律宾对这座礁岩提出主权要求，但目前中国实际控制着该岛礁，将其划入海南省三沙市的行政管辖。从2014年起，中国在那里开始了填海造陆工程，并且建起了一条可以起降军用飞机的跑道。这也是中国在南沙群岛（Spratly，国际上称斯普特拉利群岛）修建的人造岛屿上三条军用飞机跑道中的一条。</p>
+<p>
+美国海军舰艇定期地对南中国海域进行巡航。而关于最新巡航任务的消息曝光前一天，美国总统奥巴马和中国国家主席习近平还刚刚在华盛顿的核安全峰会上见过面。</p>
+<p>
+在会谈中，习近平对奥巴马表示，同时不会接受任何以航行自由为借口损害中国国家主权和安全利益的行为，这是对白宫的明确警告。</p>
+<p>
+中国外交部发言人洪磊周六对路透社记者表示，中国反对任何的类似宣示航行自由行动。</p>
+<p>
+与此同时，美国和菲律宾年度联合军事演习将于周一拉开帷幕，这一为期11天代号"肩并肩"（shoulder-to-shoulder）的军事演习将是在南中国海主权争议中向对手中国大秀肌肉的机会。不过美菲双方均强调这一演习并非针对中国。</p>
+<p>
+而且今年菲律宾还计划为美国开放
+<a href="http://dw.com/zh/%E7%BE%8E%E6%8B%9F%E5%B0%BD%E5%BF%AB%E5%90%91%E8%8F%B2%E4%BA%94%E4%B8%AA%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0%E6%B4%BE%E5%85%B5/a-19128726">五个军事基地</a>，其位置均靠近南中国海域。这也是奥巴马政府主推的美国重返亚太战略的内容之一。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOWs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：愚人节中国"最大的笑话"</a>
 </h2>
 <p>
@@ -999,78 +1068,6 @@ $('.share_whatsapp').show();
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会首日聚焦朝核问题 美中互有让步</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对朝鲜核计划的忧虑确定了昨天在华盛顿开幕的第四届国际核安全峰会首天的气氛。还在峰会于晚间正式开始前，东道主、美国总统奥巴马便会晤了韩国总统朴槿惠和日本首相安倍晋三，就朝鲜核问题举行磋商。此后，奥巴马总统会晤中国主席习近平，朝鲜核问题亦为中心议题之一。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19156746" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19156746_404,00.jpg" alt="Washington Nukleargipfel Obama（2016.3.31）" title="奥巴马与韩、日领导人举行会谈"></a>
-<p>奥巴马与韩、日领导人举行会谈</p>
-</div>
-<p>奥巴马在同朴槿惠和安倍晋三会晤后表示，国际社会切实实施联合国颁布的对朝鲜的严厉禁运措施非常重要，必须阻止朝鲜继续挑衅。采取闭关锁国政策的朝鲜一再威胁发动核打击。</p>
-<p>
-在与习近平会晤后，奥巴马称，美中双方决心实现"朝鲜半岛无核化"、全面落实联合国制裁措施。习近平在赞扬了中美之间在"朝鲜核问题"上的"有效合作和交流"。不过，他没有发出关于北京愿意采取超过联合国安理会三月初对朝制裁决议案措施的信号。</p>
-<p>
-中国被认为是朝鲜的最重要盟友。</p>
-<p>
-根据美中两国领导人会谈的结果，美中两国未来将在核安全领域强化合作。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19157097" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157097_404,00.jpg" alt="Washington Nukleargipfel Obama Treffen Xi Jinping" title="奥、习会谈场面（2016.3.31）"></a>
-<p>奥、习会谈场面（2016.3.31）</p>
-</div>
-<p>中国外交部副部长郑泽光称，中美两国的目标是，确保核不扩散协议的实施，并在网络安全领域做出更多努力。他同时透露，奥巴马和习近平未能就有关南中国海的领土争议问题上取得进展。他称，习近平在会谈中强调，中国不希望第三方干涉主权问题。</p>
-<p>
-中国提出的主权要求几乎涵盖南海全部。文莱、马来西亚、菲律宾、越南以及台湾等南海周边国家和地区也提出部分主权要求。</p>
-<p>
-在两国领导人会晤后，白宫和中国官方媒体均发表了一份共同声明。两国在声明中承诺，推进在核安全领域的技术措施，其中包括阻止核材料走私、确保"放射源"安全。</p>
-<p>
-根据这一声明，两国决心"致力于通过减少和恐怖主义威胁，营造和平稳定国际环境，并使全球核安全体系更为包容、协调、可持续、强有力，以实现共赢和共同安全"。</p>
-<p>
-来自50多个国家的领导人和国际组织代表参加了此次核安全峰会。昨晚，峰会举行工作晚餐。峰会定于周五结束。本届会议的重点是，如何更好地保护核材料不落入极端分子之手。在极端圣战者武装"伊斯兰国"构成的威胁背景下，此次峰会获得特殊的意义。安全专家们担心，极端组织有可能得到走私核材料钚和高浓缩铀，从而制造出"脏弹"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157380/19157294" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157294_404,00.jpg" alt="Nordkorea Raketentest " title="朝鲜又发射导弹（2016.4.1）"></a>
-<p>朝鲜又发射导弹（2016.4.1）</p>
-</div> <p>
-<strong>中国专家：分歧重大但互有让步</strong></p>
-<p>
-在接受德国之声采访时，中国人民大学美国研究中心主任时殷弘教授指出，从此次美中领导人会谈结果看，双方均有让步，也继续存在重大分歧。</p>
-<p>
-时殷弘教授的看法是，有关朝鲜核问题，中美两国已完成最重大的合作。但是，在中国至为关心的美国在韩国境内部署萨德导弹问题上，奥巴马总统未做出任何表示，没有任何承诺，撤出萨德导弹。</p>
-<p>
-时殷弘强调，另一方面，即使根据新华社的报道，习近平在同奥巴马的会谈中，也没有重提中国外长王毅曾提出的中方关于同时进行和平协议谈判与核问题谈判的主张。时殷弘教授解释说，他相信，这可能是因为，美韩先前曾一再表示反对。他指出，美韩两国均强调，朝鲜必须首先在可核查的弃核方面有进展，然后才能谈是否要谈判和平条约问题。时殷弘教授表示，习近平此次只是强调，朝鲜核问题要通过谈判解决，所以这也可视为中方在现实情况下做出的某种退让。</p>
-<p>
-时殷弘教授指出，在萨德导弹问题上，中美双方之间的重大分歧依旧。他称，中国目前不会因为萨德问题不去履行或不认真履行安理会制裁决议，但如果美韩不最终在萨德问题上做出让步，就很难要求中国在长期的意义上始终一心一意与它们合作，保障安理会决议得到本质意义上的完满履行。</p>
-<p>
-谈到关于朝鲜实际上已经拥有核武器，所以谈“半岛无核化”是否渐成假命题时，时殷弘教授强调了中美之间的异同：奥巴马从未说过半岛无核化，而只是说“朝鲜非核化”，意指，朝鲜已拥有核武器，必须予以“铲除”、要“取消”、要“放弃”。他认为，就中国而言，“无核化”在很大程度上是一种传统“术语”，但很清楚，中国实际上希望并争取的是达到“非核化”，为此，甚至不惜冒着与朝关系进一步恶化的风险。</p>
-<p>
-<b>朝鲜又射导弹</b></p>
-<p>
-韩国军方通报说，朝鲜于当地时间周五12时45分左右又向本国东部海域发射了一枚导弹。观察家指出，数小时前，美、韩、日三国领导人刚在第四届国际核安全峰会期间举行磋商，表达对朝鲜核威胁的严重关切，并确认，三国间将在国防上相互支持，并声明，将对来自平壤的武力威胁采取进一步措施。</p>
-<p>
-过去一段时间里，朝鲜曾多次发射导弹，其中包括二月份发射的一枚远程导弹，该导弹据称击中了一个空间物体。今年1月6日，朝鲜进行了该国第四次核试验，导致联合国安理会在3月初通过对朝鲜新制裁决议。</p>
-<p>
-韩国方面周五早晨称，朝鲜近日向国际卫星导航系统（GPS）发射干扰信号，致使韩方至少70艘船只被迫返回港口。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
