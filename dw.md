@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOW3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">钻石恒久远 骨灰永流传？</a>
 </h2>
