@@ -69,7 +69,7 @@
 </h2>
 <p>中国媒体报道，河南省郑州市中牟县一所高中校长规定该校想要二孩的女教师必须排号，违者会受到调岗甚至开除处分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
 </h2>
