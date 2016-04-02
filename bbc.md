@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_safrica_zuma_kathrada" target="bbc-mirror">南非资深政治人物卡特拉达呼吁祖马辞职</a>
+</h2>
+<p>这位曾经和曼德拉一起遭种族隔离政权监禁的政治人物说，祖马辞职可以结束对政府的“信任危机”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_india_temple_ruling" target="bbc-mirror">印度抗议者阻挡妇女进入寺庙</a>
+</h2>
+<p>在印度，抗议者不顾法庭命令，阻挡一群女性活动者不让她们进入位于印度西边的马哈拉施特拉邦一所印度教寺庙。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_brussels_airport_reopen" target="bbc-mirror">布鲁塞尔机场将在恐怖袭击后重新开放</a>
 </h2>
 <p>自从“伊斯兰国”（IS）武装在3月22日对扎芬特姆国际机场出发大厅发动自杀式炸弹攻击以来，这个机场还没有恢复客运飞行。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>中国媒体报道，河南省郑州市中牟县一所高中校长规定该校想要二孩的女教师必须排号，违者会受到调岗甚至开除处分。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160402_world_outlook_leicester_city_football" target="bbc-mirror">国际纵横：泰国是如何爱上英超莱斯特城队的</a>
 </h2>
 <p>泰国各大财团竞相购买英超球队以提升自身地位，几年前买下莱斯特城队的王权免税店最受瞩目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_huawei_profit" target="bbc-mirror">中国电讯巨头华为全年利润增加了33%</a>
-</h2>
-<p>中国电讯巨头华为说到12月为止的全年利润比一年前增加了33%，原因是消费者大量需求其智能手机和其他装置。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_obama_nuclear_warning" target="bbc-mirror">美总统奥巴马警告核恐怖攻击将改变世界</a>
-</h2>
-<p>美国总统奥巴马在华盛顿举行的核安全峰会上说，恐怖主义者发动核攻击的威胁“改变世界”，真有此可能。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
