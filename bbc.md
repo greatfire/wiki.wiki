@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海争议水域第三次巡航”</a>
+</h2>
+<p>目前尚不清楚此次巡航的具体时间，以及是否进入南海岛礁12海里范围内作业。但观察人士称，这一举动将进一步激怒中国。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的三个关键词</a>
 </h2>
 <p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_glboal_obese_crisis" target="bbc-mirror">研究表明：中国的肥胖人数超过了美国</a>
 </h2>
 <p>研究显示，世界上的肥胖的成人数量超过了体重不足者的数量，中国的肥胖人数超过了美国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_airchina_cockpit_livestream" target="bbc-mirror">中国国航副驾驶起飞前玩视频直播遭处分</a>
-</h2>
-<p>中国国际航空公司宣布，已经对一名副驾驶员起飞前在驾驶舱内用直播软件进行视频直播做出了“严肃处理”，并称决不姑息这种影响飞行安全的行为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
