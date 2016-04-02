@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_cameron_uk_china_steel" target="bbc-mirror">卡梅伦和习近平会面“讨论了钢铁业危机”</a>
+</h2>
+<p>周四的白宫晚宴期间，卡梅伦对习近平说，两国要合作解决钢铁产能过剩的问题。 在数家钢铁公司宣布裁员后，英国政府承担着来自工会和反对党的巨大压力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_pakistan_india_un_china" target="bbc-mirror">中国拒将“穆罕默德大军”头目列入联合国黑名单</a>
+</h2>
+<p>印度向联合国安理会申请将“穆罕默德大军”的头目列入黑名单，中国暂时阻止了这一申请。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_huawei_profit" target="bbc-mirror">中国电讯巨头华为全年利润增加了33%</a>
 </h2>
 <p>中国电讯巨头华为说到12月为止的全年利润比一年前增加了33%，原因是消费者大量需求其智能手机和其他装置。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>官员说，一名华人赌场经营者周四交还给孟加拉央行在美联储的帐户463万美元，孟加拉央行在美联储的帐户共被黑客盗走了8100万美元，黑客盗窃者在马尼拉赌场洗钱。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_brussells_airport_strike" target="bbc-mirror">布鲁塞尔爆炸：警察罢工 机场继续关闭</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160401_china_us_climate_change" target="bbc-mirror">中美发布两年内第三份气候变化联合声明</a>
 </h2>
 <p>《巴黎协定》需要代表至少55%全球碳排放的至少55个国家参加才能生效。中美两国排放总量占全球40%，中美签署协议意味着工作变得更加简单。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160401_hongkong_retail_sales_slump" target="bbc-mirror">香港零售销货价值下跌逾两成  单月跌幅17年来最高</a>
-</h2>
-<p>香港零售行业二月份销售总销货价值较去年同月下跌逾20%，为17年内的最大跌幅。零售业界形容情况 “严峻”，零售业前景未见乐观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160401_nkorea_nuclear_tests_obama_xi" target="bbc-mirror">奥巴马：美中将合作应对朝鲜核威胁</a>
-</h2>
-<p>美国总统奥巴马表示，美中两国将加强合作应对朝鲜的核威胁，并遏制朝鲜再进行导弹试射。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
