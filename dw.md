@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOMF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会：当心恐怖分子有核材料</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%85%B3%E6%B3%A8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E4%B8%8E%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-19159645">国际核安全峰会</a>在华盛顿闭幕，会议在本周五（4月1日）发表了一份联合声明，声明警告称核材料落入极端分子手中的危险增高。约50多个国家首脑及政府高官表示，这种风险"继续存在"。美国总统奥巴马称，恐怖组织"伊斯兰国"疯狂的圣战者不会在动用核材料进行袭击的问题上犹豫不决。</p>
+<p>
+联合声明表示："在防止非国家行为者获得核或其他放射性材料，可能恶意使用这些材料方面，人们还有更多的工作要做。"减少核恐怖主义的威胁，各级得时刻保持警惕。确保核安全长期不能放松。这份联合声明还附有五项行动计划，按照这些计划，与会国将与国际原子能机构（ IAEA）和国际刑警组织等机构加强协调。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159875/19157097" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157097_404,00.jpg" alt="Washington Nukleargipfel Obama Treffen Xi Jinping" title="国际核安全峰会在联合声明中警告，核材料落入极端分子手中的危险增高。"></a>
+<p>国际核安全峰会在联合声明中警告，核材料落入极端分子手中的危险增高。</p>
+</div>
+<p>3月22日IS在布鲁塞尔进行恐袭后，有多家比利时媒体报道，实施袭击的极端伊斯兰分支曾计划制造一个带有放射性材料的脏弹。会议的东道主奥巴马表示："由于我们相互协调的努力，到现在为止，还没有核武器或者是脏弹落入恐怖组织手中。然而，大约2000吨核材料分散在数百个军事和民间机构，"并不是所有地点都有足够的安保措施。"他发出警告，坏人有一丁点钚都可能造成数十万人死伤。他再次强调，人们必须更好地保存裂变材料，并且停止民用铀和钚材料。</p>
+<p>
+俄罗斯总统普京抵制峰会。在会后的新闻发布会上，奥巴马表示，他愿意与俄罗斯就进一步裁减两国核武器库进行讨论。不过奥巴马任期到明年一月份即将结束。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159875/19157294" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157294_404,00.jpg" alt="Nordkorea Raketentest " title="平壤周五又发射了一枚导弹"></a>
+<p>平壤周五又发射了一枚导弹</p>
+</div>
+<p>朝鲜再发导弹</p>
+<p>
+朝鲜核问题也是这场峰会的议题之一。就在本周五（4月1日），朝鲜向国际社会发出挑衅，又发射了一枚导弹。根据韩国国防部消息，当天平壤从朝鲜东海岸的善德（Sondok）发射了一枚短程导弹，导弹飞行约百公里后落入大海。朝鲜官方媒体朝鲜中央通讯社（KCNA）本周六（4月2日）报道，朝鲜最高领导人金正恩亲自监督火箭测试，他对成功的测试感到十分满意。</p>
+<p>
+核安全峰会开幕之前奥巴马已经与多个国家就朝鲜核问题举行了单独的会谈。在分别与
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380">习近平</a>、朴槿惠和安倍会晤后，各方均表示，将落实联合国上月初对朝鲜的新制裁。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IO7E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国成为全球黑帮青睐的“洗钱天堂”</a>
 </h2>
 <p>
@@ -1040,87 +1080,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INcI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会 奥巴马会晤习近平</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 奥巴马表示，尽管在南海局势依然紧张，美国方面欢迎一个和平而强大的中国。他说，他与习近平都将努力促成朝鲜半岛无核化；此外，他还与习近平讨论人权、网络安全、海洋领土争端等议题。而习近平则表示，尽管中美两国在某些领域存在分歧，但在朝鲜问题上正在有效地开展合作。</p>
-<p>
-稍早前，奥巴马还与日韩首脑举行了会晤。奥巴马表示，"我们在应对朝鲜挑衅问题上的立场是一致的；我们认识到我们的安全紧密关联。"</p>
-<p>
-韩国总统朴槿惠则警告称，如果朝鲜继续其挑衅行为，将面临进一步的孤立、更为严厉的制裁。她还指出，韩、美、日三国首脑就朝鲜问题进行会晤，这一行为已经具有"重大意义"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157026/19157007" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157007_404,00.jpg" alt="Nuklear-Gipfel in Washington" title="奥巴马先与日韩首脑举行了会晤"></a>
-<p>奥巴马先与日韩首脑举行了会晤</p>
-</div> <p>
-<b>朝核问题依然是焦点</b></p>
-<p>
-本周四、周五，核安全峰会在美国首都华盛顿召开。约50个国家和政府首脑及国际组织代表将参与讨论如何减少核物资和保证其安全。对核材料、核设施加强监管的措施，旨在降低恐怖分子获取核材料的可能性。</p>
-<p>
-不过，尽管本年度的峰会将重点讨论恐怖主义、"伊斯兰国"等议题，朝鲜半岛核问题依然是各方关注的焦点。尤其是今年1月以来，朝鲜连续进行核武器试验、导弹试验，更是加剧了外界的担忧。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A8%E9%87%8E%E5%85%9A%E8%A6%81%E6%B1%82%E5%BE%B7%E5%9B%BD%E6%97%A0%E6%A0%B8%E5%8C%96/a-19153239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在野党要求德国无核化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>华盛顿第四届国际核安全峰会召开之际，德国在野党-左翼党和绿党要求联邦政府做出努力，使德国境内没有核武器。
-(31.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E7%9C%8B%E7%82%B9%E9%80%90%E4%B8%AA%E6%95%B0/a-19153114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 看点逐个数</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四的核安全峰会上，朝鲜核问题、如何避免核材料落入恐怖分子手中等成为重点话题。另外，峰会期间的奥习会和俄罗斯缺席也受到关注。 (31.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E4%B8%8D%E4%BB%85%E8%B0%88%E6%A0%B8%E4%B9%9F%E8%B0%88%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7/a-19147282" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会不仅谈核也谈南中国海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周，第四届核安全峰会将在美国华盛顿举行。届时美国总统奥巴马将同包括中国、日本、韩国等国在内的亚洲一系列国家领导人举行会晤。 (29.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2016%E5%B9%B4%E9%A6%96%E6%AC%A1%E5%A5%A5%E4%B9%A0%E4%BC%9A%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98/a-19138185" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年首次“奥习会”聚焦朝核问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平即将赴美参加核安全峰会。届时朝鲜半岛的核安全问题将是2016年第一次“奥习会”所关注的话题。 (24.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-中国对朝鲜的影响力，则是奥巴马与习近平在峰会上会晤的核心议题。会前，白宫方面就表示，奥巴马总统还将利用此次会谈，向习近平表达美方对中国人权状况以及南海争端的担忧。</p>
-<p>
-尽管美中之间摩擦分歧不断，但是美国方面依然为中国此前对制裁朝鲜投了赞成票而感到鼓舞。现在，美国正在向中国施压，切实履行其对朝制裁义务。</p>
-<p>
-<b>美中关系</b></p>
-<p>
-不过，白宫方面也表示，美中两国首脑会晤中，并不会过多涉及拟在韩国部署的萨德反导系统。美韩两国强调，萨德反导系统是用来应对朝鲜的导弹威胁，但是中国则对此表示担心，指出其雷达覆盖范围包括中国领土。俄罗斯也反对在韩国部署该系统。</p>
-<p>
-朝鲜方面近期则依然高调谴责美国与韩国，警告称朝鲜会在任何时候对韩国、甚至美国本土进行先发制人的打击。</p>
-<p>
-数年前，美国总统奥巴马曾公布战略，意图在亚洲进一步拓展美国的影响力，即"重返亚洲"战略。但是，近年来发生在中东地区的战乱、以及朝鲜半岛持续紧张的局势打乱了奥巴马的布署。而在美中关系方面，尽管两国已经就气候保护达成了协议，但是在经贸方面，两国依然面临不少分歧。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
