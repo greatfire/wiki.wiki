@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_paris_marathon" target="bbc-mirror">巴黎举行马拉松赛 160个国家选手参加</a>
+</h2>
+<p>由于法国巴黎11月遭到恐怖袭击、比利时布鲁塞尔上月发生连环爆炸，警方高度戒备，动用金属探测器检查人们携带的背包。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_mh370_mauritius_debris" target="bbc-mirror">马航370：毛里求斯新发现碎片将送检</a>
+</h2>
+<p>澳大利亚表示，将检验在毛里求斯一个岛上发现的新碎片是否属于失踪了两年的马航370航班。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_sport_ukad_doping_inquiry" target="bbc-mirror">英政府下令调查医生为运动员提供禁药指控</a>
 </h2>
 <p>一名英国医生被指向包括英超球员在内的顶尖运动员提供禁药，英国政府下令对英国反兴奋剂组织（UKAD）的处理方式展开调查。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
 </h2>
 <p>台湾鸿海与日本夏普，4月2日签订投资合作双方策略联盟，是台湾也是华人世界首个全盘入主日本企业的案例。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_vietnam_politics_new_president" target="bbc-mirror">越南政治：公安部部长陈大光当选国家主席</a>
-</h2>
-<p>现年59岁的陈大光多年任公安部部长一职。期间，西方国家多次批评越南的人权状况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_salah_abdeslam_brother" target="bbc-mirror">巴黎袭击：疑凶萨拉赫“拒绝引爆自己”</a>
-</h2>
-<p>巴黎暴力袭击疑凶萨拉赫·阿布德斯兰的哥哥表示，萨拉赫是为了少一些受害而选择不引爆自杀式炸弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
