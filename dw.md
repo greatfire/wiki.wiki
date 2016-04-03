@@ -625,7 +625,7 @@ rechts
 <i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IO4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国安邦与美国万豪竞购 突然“出手又收手”</a>
 </h2>
