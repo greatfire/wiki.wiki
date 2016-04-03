@@ -51,7 +51,7 @@
 </h2>
 <p>C罗在比赛临近结束前的进球帮助皇家马德里在被称为“国家德比”的比赛中击败巴塞罗那，令后者连续39场不败的纪录作古。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_safrica_zuma_kathrada" target="bbc-mirror">南非资深政治人物卡特拉达呼吁祖马辞职</a>
 </h2>
