@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOei?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时极端右翼团体不顾禁令举行集会引发骚乱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）莫伦贝克区(Molenbeek)区长夏普曼斯（Françoise Schepmans）于周三表示，禁止极端右翼团体Génération Identitaire在莫伦贝克区举行"反伊斯兰"游行，因为此类抗议活动有可能导致暴力冲突发生。</p>
+<p>
+上周日，大约300名足球流氓在布鲁塞尔市中心的证券交易所广场上闹事，他们手拿标语，高喊"阿拉伯人去死"等反伊斯兰和反移民的口号。</p>
+<p>
+但昨天（4月2日），尽管官方下达了禁令，却仍有数百人前往莫伦贝克区参加"反伊斯兰"集会。警方在驱散集会人群时发生骚乱。一些抗议者向警方投掷垃圾桶和石块。警方临时逮捕了约100人，后来除了两人其余90多人全部获释。到了周六晚间事态已经平息。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19161020/19156851" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19156851_401,00.jpg" alt="Belgien Brüssel Molenbeek Festnahme Terrorist Salah Abdeslam" title="3月中旬，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）在莫伦贝克区落网。"></a>
+<p>3月中旬，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）在莫伦贝克区落网。</p>
+</div> <p>
+过去几个月，莫伦贝克区由于同带有伊斯兰背景的恐怖袭击相关而一再成为媒体关注的焦点。3月中旬，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）在莫伦贝克区落网。</p>
+<p>
+3月22日，布鲁塞尔机场和一处地铁站发生恐怖袭击。32人在爆炸中遇难，340人受伤。极端恐怖组织"伊斯兰国"宣布对这两起恐怖袭击案负责。 </p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔国际机场部分恢复使用</a>
 </h2>
 <p>
@@ -934,19 +960,6 @@ rechts
 <div>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
 </div>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INrL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国前外长根舍病逝</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）汉斯-迪特里希·根舍（Hans-Dietrich Genscher）生于1927年3月21日。在1974年至1991年期间，长期担任联邦德国外长及副总理，是德国战后极为重要的一位政治人物。</p>
-<p>
-据根舍办公室透露，根舍因心脏衰竭于4月1日在波恩逝世。</p>
-<p>
-本网稍后将有更为详尽的报道，敬请留意。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
