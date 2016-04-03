@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Hikz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《十年》获香港金像奖最佳电影</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在《十年》的世界里，未来的香港似乎更悲切。有人认为，《十年》的出现是因为经历占中。不过，《十年》策划人兼导演伍嘉良接受德国之声访问时表示，电影构思早于2013年底已酝酿，是为了表达对香港前路的无力感，籍此令香港人反思。</p>
+<p>
+伍嘉良在香港土生土长，跟不少香港人一样也爱这片土地，但近几年连番社会争议，反高铁丶国民教育丶政制改革丶免费电视发牌等风波，社会处于困局，前路走到瓶颈。他说，曾与不少街坊倾谈，对于香港现状，大家都无法释怀。"但很有趣，当大家谈到将来又会变得释放，其实要想得远些，探讨将来是否可以铺路。《十年》就是要拍给现在的香港人看，无论过去现在将来，很多历史都在重演，以写实手法接连历史，让人推敲。"</p>
+<p>
+<b>题材涉港独恐袭</b> <b>港核心价值受冲击</b></p>
+<p>
+伍嘉良与另外四名年轻导演，在没有创作限制下，构想出五个短篇故事，探讨香港核心价值之馀，剧情也来得坦荡荡。《浮瓜》讲述中国政府为求在香港推行《国家安全法》，联同建制阵营自编自导一场恐怖袭击；《自焚者》提及港独主义者自焚抗争；《方言》中有对广东话被淘汰的恐惧，《冬蝉》对保育意识作了探讨。由伍嘉良执导的《本地蛋》，则承接另外四个故事的背景，设想十年後民众盲从盲撑，下一代成为文革红卫兵的可能。"触及政治背景只是其中一个层面，事实上故事中也有很多人性选择问题，我们没有也抽离现实，以写实去反映一个时代。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999989" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999989_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《方言》剧照"></a>
+<p>《方言》剧照</p>
+</div> <p>
+《十年》去年在香港亚洲电影节首映，再到正式公映，虽然只曾在八间戏院上画，但上映六周连场满座，录得超过300多万港元票房，更一度击败同期上映的《星球大战》。"观众有共鸣，自然有讨论，大家过去几年过度抑压，只是我们愿意将大家想法，坦白地在电影中描述，而原来这种坦白已很久没有出现，其实很可悲。"</p>
+<p>
+<b>环时：《十年》是宣扬绝望</b> <b>如思想病毒</b> </p>
+<p>
+电影赢得掌声与肯定，就连香港立法会的建制派议员也要入场"观摩"，亦引起中国内地关注。中国官媒《环球时报》1月22日的社评，以"《十年》吓唬香港社会，内地管不了"为题，直斥电影完全荒诞，所描绘的场景十年后不可能在香港出现。而导演们是宣扬绝望，是他们的任性，这个时候冒出来，带给香港社会的害处很可能大过好处。更谓"希望300多万票房表明它影响的只是香港小众，而且那些港人尚存应有的分辨力和对'思想病毒'的抵抗力"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999993" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999993_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《本地蛋》剧照"></a>
+<p>《本地蛋》剧照</p>
+</div> <p>
+对于批评，伍嘉良一笑置之，反而引用内文反讽批评，"希望香港人真的对这些思想病毒有抵抗力，凭良知作出判断。"他慨叹，在梁振英上任特首後，过去几年一直采取排他对抗，冲击港人核心价值，标签反对声音，"如果一个社会连坦白有勇气都受胁逼，标签也就是另类挑衅。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999991" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999991_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《冬蝉》剧照"></a>
+<p>《冬蝉》剧照</p>
+</div> <p>
+香港大学校委会风波，以至铜锣湾书局失踪事件，更令港人忧虑会失去免于恐惧的自由。伍嘉良认为，香港权贵旨在靠拢中国，未有了解香港核心价值，更以不合逻辑处理问题。如此下去，十年後的香港，各方面均只会逐步收窄。他坦言，创作《十年》就是不愿见到电影中所描绘的情节，终有一日发生，用来提醒香港人抱有希望，"时势愈恶，愈要觉醒。"他表示，会继续把握尚存的创作自由，跟随信念行事，不会噤声。</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOkH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本潜艇15年来首次停靠菲律宾港口</a>
 </h2>
 <p>
@@ -258,7 +308,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOXq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：美军计划第三次巡航南中国海</a>
 </h2>
@@ -963,40 +1013,6 @@ rechts
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机笼罩日本经济</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本央行每个季度都公布一份企业状况调查报告。周五（4月1日），日本央行的这一名为"短观调查"的报告显示，日本企业信心恶化，降至几乎三年来最低。央行的短观调查数据导致股市再次大跌。专家们估计下个季度的短观调查结果也不会出现好转。</p>
-<p>
-<b>日元升值带来问题</b></p>
-<p>
-
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%AE%E8%A1%8C%E6%84%8F%E5%A4%96%E5%87%BA%E5%A4%A7%E6%8B%9B-%E6%8E%A8%E5%87%BA%E8%B4%9F%E5%88%A9%E7%8E%87/a-19011629">日本央行</a>的短观调查是经济分析和企业气氛调查的综合性报告。为此央行对超过上万家企业进行了调查。结果显示，日本经济面临的最大问题是日元升值。</p>
-<p>
-这一问题尤其使依赖出口的企业受到影响。与美元相比，日元从今年年初开始增值大约7%。 因此出口产品的收入下降。</p>
-<p>
-此外，员工工资增长幅度极小，拖了消费的后腿，因此使依赖国内需求的企业度日艰难。在日本，内需占国民经济产值的60%。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19158397/18723849" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18723849_401,00.jpg" alt="Japan Tokio Änderung Sicherheitspolitik Shinzo Abe" title="经济面临危机日本首相安倍压力增加"></a>
-<p>经济面临危机日本首相安倍压力增加</p>
-</div> <p>
-<b>首相</b><b>安倍</b><b>面临的压力</b></p>
-<p>
-央行的调查报告还显示，许多大型企业在投资方面决策谨慎。央行试图动员企业勇于投资的努力显然基本落空。</p>
-<p>
-央行的调查将增加对
-<a href="http://dw.com/zh/%E6%96%B0%E6%95%B0%E6%8D%AE%E9%87%8D%E5%87%BB%E5%AE%89%E5%80%8D%E7%BB%8F%E6%B5%8E%E5%AD%A6/a-18679674">安倍首相</a>的压力，敦促他为重振衰落的经济继续增加注资。此外，调查数据也可能促使日本央行在4月底继续放宽货币政策。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
