@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_sports_la_liga_clasico" target="bbc-mirror">西甲德比：十人皇马结束巴萨39场不败纪录</a>
+</h2>
+<p>C罗在比赛临近结束前的进球帮助皇家马德里在被称为“国家德比”的比赛中击败巴塞罗那，令后者连续39场不败的纪录作古。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_safrica_zuma_kathrada" target="bbc-mirror">南非资深政治人物卡特拉达呼吁祖马辞职</a>
 </h2>
 <p>这位曾经和曼德拉一起遭种族隔离政权监禁的政治人物说，祖马辞职可以结束对政府的“信任危机”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_pakistan_india_un_china" target="bbc-mirror">中国拒将“穆罕默德大军”头目列入联合国黑名单</a>
 </h2>
 <p>印度向联合国安理会申请将“穆罕默德大军”的头目列入黑名单，中国暂时阻止了这一申请。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160402_world_outlook_leicester_city_football" target="bbc-mirror">国际纵横：泰国是如何爱上英超莱斯特城队的</a>
-</h2>
-<p>泰国各大财团竞相购买英超球队以提升自身地位，几年前买下莱斯特城队的王权免税店最受瞩目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
