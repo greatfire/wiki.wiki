@@ -21,13 +21,13 @@
 </h2>
 <p>由于法国巴黎11月遭到恐怖袭击、比利时布鲁塞尔上月发生连环爆炸，警方高度戒备，动用金属探测器检查人们携带的背包。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_mh370_mauritius_debris" target="bbc-mirror">马航370：毛里求斯新发现碎片将送检</a>
 </h2>
 <p>澳大利亚表示，将检验在毛里求斯一个岛上发现的新碎片是否属于失踪了两年的马航370航班。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_sport_ukad_doping_inquiry" target="bbc-mirror">英政府下令调查医生为运动员提供禁药指控</a>
 </h2>
