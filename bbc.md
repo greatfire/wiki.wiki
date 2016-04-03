@@ -33,7 +33,7 @@
 </h2>
 <p>自从“伊斯兰国”（IS）武装在3月22日对扎芬特姆国际机场出发大厅发动自杀式炸弹攻击以来，这个机场还没有恢复客运飞行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_azerbaijan_armenia" target="bbc-mirror">俄罗斯呼吁阿塞拜疆亚美尼亚停火</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国驻朝鲜大使玄鹤峰（Hyon Hak-Bong）在接受BBC专访时说，该国是被迫研发核武器的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn" target="bbc-mirror">观察：让中国企业跃跃欲试的日本市场</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的四个关键词</a>
 </h2>
 <p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_henan_school" target="bbc-mirror">“河南中牟一高中女教师要二孩须排号”</a>
 </h2>
