@@ -45,13 +45,13 @@
 </h2>
 <p>自从“伊斯兰国”（IS）武装在3月22日对扎芬特姆国际机场出发大厅发动自杀式炸弹攻击以来，这个机场还没有恢复客运飞行。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_azerbaijan_armenia" target="bbc-mirror">俄罗斯呼吁阿塞拜疆亚美尼亚停火</a>
 </h2>
 <p>阿塞拜疆和亚美尼亚在有争议的高加索地区的納戈爾諾-卡拉巴赫地区发生武装冲突，造成数十人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_uk_migration_dover" target="bbc-mirror">为防反移民示威引发暴力 英警逮捕12人</a>
 </h2>
