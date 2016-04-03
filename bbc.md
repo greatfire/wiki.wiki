@@ -21,7 +21,7 @@
 </h2>
 <p>在严密的保安措施下，布鲁塞尔航空公司的3个航班星期日（3月4日）从这个机场出发，其中第一个航班在格林尼治时间11点40分起飞，飞往葡萄牙的法鲁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_azerbaijiang_armernia_truce" target="bbc-mirror">阿塞拜疆宣布与亚美尼亚“单方面”停火</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>澳大利亚表示，将检验在毛里求斯一个岛上发现的新碎片是否属于失踪了两年的马航370航班。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_sport_ukad_doping_inquiry" target="bbc-mirror">英政府下令调查医生为运动员提供禁药指控</a>
 </h2>
