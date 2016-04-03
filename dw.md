@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOfr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国核能“走出去”　官媒称赞核安全</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在第四届核安全峰会上，中国《中美核安全合作联合声明》中承诺，将不断致力于防止恐怖分子、犯罪分子以及其他非授权行为体获取核及放射性材料。</p>
+<p>
+"核恐怖主义是全人类的公敌，核安全事件的影响超越国界，"中国国家习近平说道。"没有哪个国家能够独自应对，也没有哪个国家可以置身事外。"他呼吁各国"努力打造核安全命运共同体"。</p>
+<p>
+中国官方新华网报道说，习近平出席华盛顿核安全峰会，带去的是中国在核安全领域内出色的成绩单：中国重要核材料"一克不少、一件不丢"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E5%BD%93%E5%BF%83%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%9C%89%E6%A0%B8%E6%9D%90%E6%96%99/a-19159875" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会：当心恐怖分子有核材料</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>核安全峰会在联合声明中发出警告，指出，核材料落入恐怖分子的危险增高。奥巴马表示，各方须继续努力，防止核恐怖主义。 (02.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%85%B3%E6%B3%A8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E4%B8%8E%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-19159645" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 关注朝鲜半岛与恐怖主义</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在周五的核安全峰会上，与会各国讨论了如何防范恐怖分子获得危险的核材料。峰会的另一个重点则是朝鲜核问题。而在峰会进行期间，朝鲜方面则继续挑衅。 (01.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会首日聚焦朝核问题 美中互有让步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第四届国际核安全峰会首天，朝鲜核问题尤其成为东亚各国领导人与东道主奥巴马总统会谈的主题。美中两国元首达成协议，深化核安全合作；中国专家称，在朝鲜半岛问题上，美中分歧依旧，但两国领导人此次明显互有让步。 (01.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BC%9A%E6%99%A4%E4%B9%A0%E8%BF%91%E5%B9%B3/a-19157026" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 奥巴马会晤习近平</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四在美国首都华盛顿召开的核安全峰会上，美国总统先与日本、韩国的首脑进行了会晤，协调对朝鲜的立场。紧接着，奥巴马还和与会的中国国家主席习近平进行了会谈。 (31.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E7%9C%8B%E7%82%B9%E9%80%90%E4%B8%AA%E6%95%B0/a-19153114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 看点逐个数</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四的核安全峰会上，朝鲜核问题、如何避免核材料落入恐怖分子手中等成为重点话题。另外，峰会期间的奥习会和俄罗斯缺席也受到关注。 (31.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>新华网报道称，中国致力于开发利用核能，弥补能源需求缺口，应对气候变化挑战。中国是核电发展最快的国家，同时保持着良好核安全纪录。</p>
+<p>
+目前，中国大陆在运核电机组30台，位于美、法、俄之后居世界第四；在建机组24台，居世界第一位。</p>
+<p>
+1月，中国核能行业协会公布，去年共有6台核电机组正式投入商业运行。去年核电占全国累计发电量的3.01%。28台商业运行核电机组继续保持安全稳定运行。</p>
+<p>
+去年中国庆祝核工业60周年的官方网站上称，中国在引进国际先进技术的同时，积极推动核出口。"向美国、日本、韩国等供应核燃料，为巴基斯坦和阿尔及利亚建造核电站及实验堆，向加纳等多个发展中国家出口微型反应堆。"</p>
+<p>
+中国官媒报道称，去年10月，中法在伦敦签订协议，一起投资兴建英国欣克利角C核电项目。"这是中国核能企业首次进入核电强国林立的欧美高端市场。"在此之前，中国广核集团宣布，与捷克能源集团就核能和其他清洁能源产业深度合作。</p>
+<p>
+中国核能行业协会还列举了2015年与其它国家的核合作项目。去年11月，中广核与罗马尼亚国家核电公司签署"切尔纳沃德核电厂3/4号机组项目"开发谅解备忘录。中国还与阿根廷核电公司正式签署阿根廷重水堆核电厂商务合同、压水堆核电厂框架合同。中国-中东欧领导人第四次会晤期间，中国核工业集团公司与斯洛伐克VUJE公司签署了"核燃料循环产业链"的合作谅解备忘录。去年12月，习近平在访问南非期间，国家电力投资集团与南非核能集团签署项目管理合作协议。</p>
+<p>
+中国社科院研究员陶文钊向《南华早报》表示，中国在海外监管的核项目更容易成为恐怖主义的目标，原因是当地缺乏处理和材料的相关知识与经验。</p>
+<p>
+《中美核安全合作联合声明》还指出，位于北京的核安全示范中心于3月18日投入使用。该示范中心"不仅可满足中国国内的核安全培训需求"，还可"为地区伙伴及其他国际人士举办培训课程"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOei?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时极端右翼团体不顾禁令举行集会引发骚乱</a>
 </h2>
 <p>
@@ -902,64 +982,6 @@ rechts
 <p>
 无论是德国经济研究学会还是海因茨 - 维尔纳·迈耶研究所都表示，将继续对愚人节的调查。调查结果将在2017年4月1日公布。<br><br><br><br><i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INrL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">技巧高超的外交家—德国前外长根舍病逝</a>
-</h2>
-<p>
-<div>
-（德国之声中文网）“我们来到这里，是为了告诉你们，今年你们被允许出境。”在根舍的诸多发言中，这是人们记得最牢的一句。时间：1989年9月30日。地点：联邦德国驻布拉格大使馆的阳台上。根舍话音未落，下面的数千名东德民众便爆发出欢呼之声。他们从当时的民主德国逃亡到那里，并已经滞留数日。根舍日后曾在一次访谈中表示，那是他政治生涯中最为感动的一刻：“这是喜欢的欢呼，难以言表。”</div>
-<div>
-地道纯粹的外交官</div>
-<div>
-凭借着百折不挠的对话意愿和谈判手段，根舍致力于结束冷战：“我们的目标是，在欧洲达成和平状态，从而使得德国人民能够在自由选择的情况下重新实现统一”。1975年，他在纽约联大发言时作出以上表示。</div>
-<div>
-沟通大师</div>
-<div>
-根舍的信条是“彼此接近”：倾听、交流、对话。在这一策略之下，他既可以大张旗鼓，比如在1979年前苏联入侵阿富汗时发出最严厉的谴责；同时却又能够凭借高超的外交技巧而继续作为对话伙伴受到认可。</div>
-<div>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157959/18527830" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18527830_401,00.jpg" alt="Vertragsunterzeichnung zur Deutschen Einheit in Moskau 1990" title="1990年，根舍与时任联邦德国总理科尔在莫斯科签署德国统一协议"></a>
-<p>1990年，根舍与时任联邦德国总理科尔在莫斯科签署德国统一协议</p>
-</div>莫斯科的政策开始出现转变之后，作为德国外长的根舍迎来了政治生涯的巅峰年代。当时苏联开始实施经济和社会改革，同时允许包括民主德国在内的华约成员国进行内部改革。</div>
-<div>
-<strong>两德统一</strong>
-</div>
-<div>
-德国统一使得根舍梦想成真：尤其是因为，他自己就是来自德国东部。1927年，漫画家们笔下的这位“大耳朵胖子”在德国东部的哈勒附近出生，而在两德统一后，根舍时常回老家看看。作为德国自民党成员，根舍曾经历过东德共产政权统治的初期阶段。1952年，根舍前往不来梅，并在那里成为一名律师。</div>
-<div>
-<strong>政治生涯中的艰难时刻</strong>
-</div>
-<div>
-1969年至1974年间，作为自民党代表之一，根舍在威利·勃兰特领导的社民党和自民党联合政府中担任内政部长。在他任内，发生了1972年慕尼黑奥运会巴勒斯坦恐怖分子袭击以色列代表团的事件。在解救过程中，以色列代表团成员、一名德国出版家和五名恐怖分子丧生：“在我担任联邦内阁成员的许多年里，这是最糟糕的一天。我希望所有人都不要再有这样的经历，”根舍事后如此表示。他当年曾努力试图通过和平方式使人质得到释放。</div>
-<div>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157959/18114918" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18114918_401,00.jpg" alt="Hans-Dietrich Genscher Buchvorstellung 12.11.2014 " title="根舍在2014年"></a>
-<p>根舍在2014年</p>
-</div>
-<strong>改换阵营</strong>
-</div>
-<div>
-1974年至1992年，根舍担任联邦德国外交部长，同时兼任副总理。起先是在社民党总理赫尔穆特·施密特（Helmut Schmidt）领导的内阁中。1982年，他背弃这一执政联盟，选择与保守派基民盟/基社盟合作：这一步令许多自民党内部人士都对他颇为不满，而他事后也承认，作出这一决定并不容易。尤其是，他始终珍视赫尔穆特·施密特的伟大人格。</div>
-<div>
-根舍1992年之后便从政坛引退。许多漫画家对此都颇为伤感： 作为政治人物的根舍一直是他们最喜爱的创作对象之一。政治讽刺杂志《泰坦尼克》（Titanic）创造出“根舍侠”（Genschman）的形象，将他比喻成“蝙蝠侠”（Batman）那样能够从容应对危机的救世主。</div>
-<div>
-汉斯-迪特里希·根舍在89岁因心脏衰竭而病逝。作为享誉全球的德国最重要政治人物之一，他的名字将长存于人们的记忆之中。</div>
-<div>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
-</div>
 </p>
 <p>
 	<small> ============== 2天前</small>
