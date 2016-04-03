@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_azerbaijiang_armernia_truce" target="bbc-mirror">阿塞拜疆宣布与亚美尼亚“单方面”停火</a>
+</h2>
+<p>阿塞拜疆宣布，单方面停止与亚美尼亚在有争议的高加索地区的纳戈尔诺-卡拉巴赫发生的武装冲突，不过亚美尼亚称继续受到炮弹袭击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_japan_philippines_submarine" target="bbc-mirror">日本海上自卫队军舰潜艇停靠菲律宾港口</a>
+</h2>
+<p>南海主权争议引发局势日趋紧张之际，日本海上自卫队的护卫舰“有明”、“濑户雾”以及潜艇“亲潮”号停靠位于南海的菲律宾吕宋岛苏比克港。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_clubs_deny_doping_claims" target="bbc-mirror">英超俱乐部否认顶级球员服用违禁药指称</a>
 </h2>
 <p>英超阿森纳、切尔西和莱斯特三大俱乐部否认英国《星期日泰晤士报》指称说有医生向顶级英超足球运动员提供违禁兴奋剂。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的三个关键词</a>
 </h2>
 <p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的四个关键词</a>
-</h2>
-<p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_henan_school" target="bbc-mirror">“河南中牟一高中女教师要二孩须排号”</a>
-</h2>
-<p>中国媒体报道，河南省郑州市中牟县一所高中校长规定该校想要二孩的女教师必须排号，违者会受到调岗甚至开除处分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
