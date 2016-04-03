@@ -21,7 +21,7 @@
 </h2>
 <p>C罗在比赛临近结束前的进球帮助皇家马德里在被称为“国家德比”的比赛中击败巴塞罗那，令后者连续39场不败的纪录作古。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_safrica_zuma_kathrada" target="bbc-mirror">南非资深政治人物卡特拉达呼吁祖马辞职</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在印度，抗议者不顾法庭命令，阻挡一群女性活动者不让她们进入位于印度西边的马哈拉施特拉邦一所印度教寺庙。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_brussels_airport_reopen" target="bbc-mirror">布鲁塞尔机场将在恐怖袭击后重新开放</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>为防止此前发生的暴力冲突重演，英国肯特郡警方在多佛尔市街头明显增加了警力。当反移民示威者沿着预定路线游行时，警察排列在了道路两旁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_north_korea_ambassador" target="bbc-mirror">朝鲜驻英大使：美国迫使朝方发展核武</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>鸿海企业以3888亿日币（45亿美金）入主日本知名企业夏普，或许可以成为中国企业在日本商场施展拳脚的试金石。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_palmyra_mass_grave" target="bbc-mirror">叙利亚政府军在古城帕尔米拉发现“乱葬坑”</a>
 </h2>
