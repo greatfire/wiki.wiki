@@ -21,7 +21,7 @@
 </h2>
 <p>一份被维基解密泄漏的文件显示，有高级官员在讨论希腊债务危机需要“有事发生”才能完成谈判，希腊正寻求国际货币基金组织（IMF）作出解释。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_sports_la_liga_clasico" target="bbc-mirror">西甲德比：十人皇马结束巴萨39场不败纪录</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>为防止此前发生的暴力冲突重演，英国肯特郡警方在多佛尔市街头明显增加了警力。当反移民示威者沿着预定路线游行时，警察排列在了道路两旁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_north_korea_ambassador" target="bbc-mirror">朝鲜驻英大使：美国迫使朝方发展核武</a>
 </h2>
