@@ -27,7 +27,7 @@
 </h2>
 <p>一份被维基解密泄漏的文件显示，有高级官员在讨论希腊债务危机需要“有事发生”才能完成谈判，希腊正寻求国际货币基金组织（IMF）作出解释。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_sports_la_liga_clasico" target="bbc-mirror">西甲德比：十人皇马结束巴萨39场不败纪录</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在印度，抗议者不顾法庭命令，阻挡一群女性活动者不让她们进入位于印度西边的马哈拉施特拉邦一所印度教寺庙。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_brussels_airport_reopen" target="bbc-mirror">布鲁塞尔机场将在恐怖袭击后重新开放</a>
 </h2>
