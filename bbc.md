@@ -21,7 +21,7 @@
 </h2>
 <p>这位曾经和曼德拉一起遭种族隔离政权监禁的政治人物说，祖马辞职可以结束对政府的“信任危机”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_india_temple_ruling" target="bbc-mirror">印度抗议者阻挡妇女进入寺庙</a>
 </h2>
