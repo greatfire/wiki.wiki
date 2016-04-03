@@ -27,7 +27,7 @@
 </h2>
 <p>在印度，抗议者不顾法庭命令，阻挡一群女性活动者不让她们进入位于印度西边的马哈拉施特拉邦一所印度教寺庙。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_brussels_airport_reopen" target="bbc-mirror">布鲁塞尔机场将在恐怖袭击后重新开放</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>为防止此前发生的暴力冲突重演，英国肯特郡警方在多佛尔市街头明显增加了警力。当反移民示威者沿着预定路线游行时，警察排列在了道路两旁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_north_korea_ambassador" target="bbc-mirror">朝鲜驻英大使：美国迫使朝方发展核武</a>
 </h2>
