@@ -27,7 +27,7 @@
 </h2>
 <p>阿塞拜疆宣布，单方面停止与亚美尼亚在有争议的高加索地区的纳戈尔诺-卡拉巴赫发生的武装冲突，不过亚美尼亚称继续受到炮弹袭击。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_japan_philippines_submarine" target="bbc-mirror">日本海上自卫队军舰潜艇停靠菲律宾港口</a>
 </h2>
