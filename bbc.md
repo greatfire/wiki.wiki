@@ -75,13 +75,13 @@
 </h2>
 <p>目前尚不清楚此次巡航的具体时间，以及是否进入南海岛礁12海里范围内作业。但观察人士称，这一举动将进一步激怒中国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海进行第三次巡航”</a>
 </h2>
 <p>目前尚不清楚此次巡航的具体时间，以及是否进入南海岛礁12海里范围内作业。但观察人士称，这一举动将进一步激怒中国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的三个关键词</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国媒体报道，河南省郑州市中牟县一所高中校长规定该校想要二孩的女教师必须排号，违者会受到调岗甚至开除处分。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
 </h2>
