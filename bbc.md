@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_brussels_airport_reopened" target="bbc-mirror">布鲁塞尔机场遭恐怖袭击12天后重新开放</a>
+</h2>
+<p>在严密的保安措施下，布鲁塞尔航空公司的3个航班星期日（3月4日）从这个机场出发，其中第一个航班在格林尼治时间11点40分起飞，飞往葡萄牙的法鲁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_azerbaijiang_armernia_truce" target="bbc-mirror">阿塞拜疆宣布与亚美尼亚“单方面”停火</a>
 </h2>
 <p>阿塞拜疆宣布，单方面停止与亚美尼亚在有争议的高加索地区的纳戈尔诺-卡拉巴赫发生的武装冲突，不过亚美尼亚称继续受到炮弹袭击。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海进行第三次巡航”</a>
 </h2>
 <p>目前尚不清楚此次巡航的具体时间，以及是否进入南海岛礁12海里范围内作业。但观察人士称，这一举动将进一步激怒中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_ana_china_steel_overcapacity" target="bbc-mirror">分析：中国钢铁业“产能过剩”的三个关键词</a>
-</h2>
-<p>中国钢铁业的现状和未来走势究竟如何？BBC记者通过在2016年中国“两会”期间的实地采访梳理出关键词。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
