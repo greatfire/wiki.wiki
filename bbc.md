@@ -57,7 +57,7 @@
 </h2>
 <p>鸿海企业以3888亿日币（45亿美金）入主日本知名企业夏普，或许可以成为中国企业在日本商场施展拳脚的试金石。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_palmyra_mass_grave" target="bbc-mirror">叙利亚政府军在古城帕尔米拉发现“乱葬坑”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国宣布针对来自欧盟的晶粒取向钢征收最多46%的关税。 英国政府和塔塔钢铁表示这一举措不受欢迎，但也称这不会对英国出口带来多大影响。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海争议水域第三次巡航”</a>
 </h2>
