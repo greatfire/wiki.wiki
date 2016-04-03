@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_sport_ukad_doping_inquiry" target="bbc-mirror">英政府下令调查医生为运动员提供禁药指控</a>
+</h2>
+<p>一名英国医生被指向包括英超球员在内的顶尖运动员提供禁药，英国政府下令对英国反兴奋剂组织（UKAD）的处理方式展开调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_greece_imf_debt_transcript" target="bbc-mirror">希腊就“债务对话泄漏”要求IMF解释</a>
 </h2>
 <p>一份被维基解密泄漏的文件显示，有高级官员在讨论希腊债务危机需要“有事发生”才能完成谈判，希腊正寻求国际货币基金组织（IMF）作出解释。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_salah_abdeslam_brother" target="bbc-mirror">巴黎袭击：疑凶萨拉赫“拒绝引爆自己”</a>
 </h2>
 <p>巴黎暴力袭击疑凶萨拉赫·阿布德斯兰的哥哥表示，萨拉赫是为了少一些受害而选择不引爆自杀式炸弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_cameron_uk_china_steel" target="bbc-mirror">卡梅伦和习近平会面“讨论了钢铁业危机”</a>
-</h2>
-<p>周四的白宫晚宴期间，卡梅伦对习近平说，两国要合作解决钢铁产能过剩的问题。 在数家钢铁公司宣布裁员后，英国政府承担着来自工会和反对党的巨大压力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
