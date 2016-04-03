@@ -48,7 +48,7 @@
 </h2>
 <p>//@沧海蓝狐VB: 俺们就爱养猪，咋地？！[doge]</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3959940391688427" target="freeweibo-mirror">这是杭州市政府为了G20演的戏，完全是虚情假意。一个不断纵容…</a>
 </h2>
