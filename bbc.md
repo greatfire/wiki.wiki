@@ -33,7 +33,7 @@
 </h2>
 <p>自从“伊斯兰国”（IS）武装在3月22日对扎芬特姆国际机场出发大厅发动自杀式炸弹攻击以来，这个机场还没有恢复客运飞行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_azerbaijan_armenia" target="bbc-mirror">俄罗斯呼吁阿塞拜疆亚美尼亚停火</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国驻朝鲜大使玄鹤峰（Hyon Hak-Bong）在接受BBC专访时说，该国是被迫研发核武器的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn" target="bbc-mirror">观察：让中国企业跃跃欲试的日本市场</a>
 </h2>
