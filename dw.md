@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ILNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两代生态农民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）陈欣荣（译音）绕到自己住家的后面，打开一扇栅栏门，闪身进入，即刻又关上，以防那些鸡、鹅跑掉。一条窄窄小道，绵延数百米，通往前方，左右两边都是蔬菜地，种着芦笋和豌豆等植物。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19148417/19148427" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19148427_404,00.jpg" alt="China Shanghai Straßenmarkt" title="上海一菜市"></a>
+<p>上海一菜市</p>
+</div> <p>
+陈欣荣是生态农民。他解释说，因为今年特别冷，豌豆苗看上去情况不妙。</p>
+<p>
+陈欣荣和妻子一起经营着这个小小的生态农场。两人都60岁出头。他们都是崇明人。崇明原来是个县，是长江上的一个岛，行车距上海一个半小时。</p>
+<p>
+陈欣荣告诉说，由于不使用农药，所以，一些作物病了，害虫完全毁坏了某些草莓株。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19148417/19148450" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19148450_404,00.jpg" alt="Gemüsemarkt in China"></a>
+
+</div> <p>
+几年前，陈欣荣原想退休的。岂料，儿子陈水均（译音）想到可以种植生态蔬菜、饲养家禽，岛上生产，上海销售，一说出来，举家同意。</p>
+<p>
+接受采访时，陈水均正坐在上海一个商务区的一个餐馆里，他一边挠着头，一边告诉说，生态种植对他来说非常重要。他说，他从小在农村长大，觉得生态农业才是出路，他认为，自己该向社会提供有价值的东西。</p>
+<p>
+陈水均在一家银行工作，生态农业不过是他的副业，是一种他所说的-业余爱好。他每几个月才去一次农庄，见父母一面。主顾们都是网购或通过多功能手机给他发信息，订购水果、蔬菜、蛋、禽。他则将订购信息转发给父亲。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19148417/19148442" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19148442_404,00.jpg" alt="Markt in China"></a>
+
+</div>
+<p>他告诉说，有时，他和妻子也去周末集市，寻求主顾，与他们结上关系。很多主顾后来也来岛上看农庄，了解自己所订的蔬菜、家禽的产地情况。</p>
+<p>
+拥有14亿人口的中国是世界上最大的食品市场。多年里，中国经常发生重大食品丑闻。与此有关，对健康食品和可信生产商的需求也相应增大。陈水均和他的父母正好符合这种需求。当然，两代人现在还无法由此挣上大钱。</p>
+<p>
+陈欣荣去年通过生态产品所挣的钱约值7000欧元。</p>
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOXq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：美军计划第三次巡航南中国海</a>
 </h2>
 <p>
@@ -910,164 +961,6 @@ rechts
 专家估计，目前已有2万外国圣战者加入在叙利亚和伊拉克的"伊斯兰国"战斗中。约4000人来自西欧国家，其中来自德国的有500到600人。伦敦大学国王学院极端化与政治暴力国际研究中心（ICSR）1月底发布的研究报告显示，英国、法国和比利时加入"伊斯兰国"的人数相当高。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业PMI高于预期   专家：勿过度解读</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国制造业PMI今年三月上升到50.2，高于二月的49，仅略超过50的荣枯分界线。数字好于之前专家的预期。</p>
-<p>
-德国"焦点在线"（Fokus Online）指出，这个中国国家统计局公布的制造业超出分析人士的预测，之前，专家预测的数字大约是49.3。</p>
-<p>
-有经济学家表示，刺激政策实施一年后可能会显现出一些成效，特别是重振疲弱的房地产市场的措施。然而一些观察人士认为，中国仍然需要政府和央行的更多扶持。</p>
-<p>
-与此同时，财新和Marki联合对小型公司进行的非官方调查结果显示，三月制造业活动再次收缩。</p>
-<p>
-财新首席分析师何帆指出："产出和新订单分项升至50荣枯线以上，这表明政府采取刺激政策开始发生作用。……然而，鉴于当前情况仍然不太确定，政府需要继续通过适度温和的刺激措施加强市场信心。"</p>
-<p>
-《华尔街日报》本周五（4月1日）一篇相关文章指出，尽管中国央行自2014年末多次降息、下调银行存款准备金率并增加了基础设施支出，但中国经济表现一直不佳。去年中国经济较上年增长6.9%，为25年来最慢增速。今年第一季度经济数据将会在4月公布，预计增速将低于6.9%。</p>
-<p>
-该媒体还指出，一些经济学家依旧态度谨慎，华侨银行（OCBC Bank）经济学家谢栋铭说，这是相当大的反弹，但并不意味着可以重拾乐观，挑战依然存在，像产能过剩和高负债，都不是一两天能解决的。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19117768">
-<div class="mediaItem" data-media-id="19117768">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160315_001_china_01v_sd"><input type="hidden" name="file_duration" value="184"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="经济转型中的农民工"><input type="hidden" name="media_id" value="19117768"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160315_001_china_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">03:04</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>经济转型中的农民工</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/19117768">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IDP6%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5+http%3A%2F%2Fdw.com%2Fp%2F1IDP6%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Tumblr-sharing&name=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Weibo-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Renren-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Kaixin-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Digg-sharing&title=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5%2Fav-19117768%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%BB%8F%E6%B5%8E%E8%BD%AC%E5%9E%8B%E4%B8%AD%E7%9A%84%E5%86%9C%E6%B0%91%E5%B7%A5', '19117768', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1IDP6</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>经济转型中的农民工</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>裁员依旧</p>
-<p>
-国家和私营工厂上个月依旧在继续裁员。但人们并不能确定这波下岗潮是否已经趋于缓和。自去年6月起，中国失业率一直走高，官方数字表明，失业率可能慢慢趋于缓和，但财新的调查显示，制造业连续第29个月进行裁员，规模与二月份相当。</p>
-<p>
-《中国黄皮书》(China Beige Book)季度数据显示，企业大幅度裁员、压缩员工工资涨幅，这可能会打击国内消费，经济恢复也会因此受到影响。</p>
-<p>
-曾有政府高层内部人士向路透社透露，今后两三年内，国企将大幅裁减500万到600万员工，从而缓解工业产能过剩、环境污染等问题。</p>
-<p>
-全球能源与大宗商品价格在最近几周内也出现了有限的复苏迹象，这可能提振萎靡的石油业和矿业。</p>
-<p>
-非制造业回暖</p>
-<p>
-国家统计局官网发布的数据还可以看到，3月份，中国非制造业商务活动指数为53.8，高出二月份的52.7，略高于去年同期水平。</p>
-<p>
-路透社指出，这对中国领导人来说是一个好消息，因为他们尝试转型，试图减少对出口的依赖转而扩大国内消费。随着制造业陷入低迷，在过去几年，服务业已经成为促进就业和经济增长的主要支柱之一。</p>
-<p>
-评级机构
-<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E5%B0%86%E4%B8%AD%E5%9B%BD%E8%AF%84%E7%BA%A7%E5%B1%95%E6%9C%9B%E4%B8%8B%E8%B0%83%E8%87%B3%E8%B4%9F%E9%9D%A2/a-19156721">标准普尔</a>本周四（3月31日）表示，中国的改革步伐慢于预期，因此将中国的主权信用评级展望从"稳定"下调至"负面"。</p>
-<p>
-路透社指出，经济有改善的迹象，尽管幅度不大，但可以给北京更多的喘息空间，维持这些改革的进展。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
