@@ -45,7 +45,7 @@
 </h2>
 <p>阿塞拜疆和亚美尼亚在有争议的高加索地区的納戈爾諾-卡拉巴赫地区发生武装冲突，造成数十人死亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_uk_migration_dover" target="bbc-mirror">为防反移民示威引发暴力 英警逮捕12人</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国驻朝鲜大使玄鹤峰（Hyon Hak-Bong）在接受BBC专访时说，该国是被迫研发核武器的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn" target="bbc-mirror">观察：让中国企业跃跃欲试的日本市场</a>
 </h2>
