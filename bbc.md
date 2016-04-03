@@ -39,7 +39,7 @@
 </h2>
 <p>阿塞拜疆和亚美尼亚在有争议的高加索地区的納戈爾諾-卡拉巴赫地区发生武装冲突，造成数十人死亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_uk_migration_dover" target="bbc-mirror">为防反移民示威引发暴力 英警逮捕12人</a>
 </h2>
