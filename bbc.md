@@ -21,7 +21,7 @@
 </h2>
 <p>英超阿森纳、切尔西和莱斯特三大俱乐部否认英国《星期日泰晤士报》指称说有医生向顶级英超足球运动员提供违禁兴奋剂。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_paris_marathon" target="bbc-mirror">巴黎举行马拉松赛 160个国家选手参加</a>
 </h2>
