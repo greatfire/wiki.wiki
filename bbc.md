@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_clubs_deny_doping_claims" target="bbc-mirror">英超俱乐部否认顶级球员服用违禁药指称</a>
+</h2>
+<p>英超阿森纳、切尔西和莱斯特三大俱乐部否认英国《星期日泰晤士报》指称说有医生向顶级英超足球运动员提供违禁兴奋剂。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_paris_marathon" target="bbc-mirror">巴黎举行马拉松赛 160个国家选手参加</a>
 </h2>
 <p>由于法国巴黎11月遭到恐怖袭击、比利时布鲁塞尔上月发生连环爆炸，警方高度戒备，动用金属探测器检查人们携带的背包。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一名英国医生被指向包括英超球员在内的顶尖运动员提供禁药，英国政府下令对英国反兴奋剂组织（UKAD）的处理方式展开调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_greece_imf_debt_transcript" target="bbc-mirror">希腊就“债务对话泄漏”要求IMF解释</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_henan_school" target="bbc-mirror">“河南中牟一高中女教师要二孩须排号”</a>
 </h2>
 <p>中国媒体报道，河南省郑州市中牟县一所高中校长规定该校想要二孩的女教师必须排号，违者会受到调岗甚至开除处分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn_deal_case" target="bbc-mirror">鸿海夏普终签约 台企“全入主”日本企业</a>
-</h2>
-<p>台湾鸿海与日本夏普，4月2日签订投资合作双方策略联盟，是台湾也是华人世界首个全盘入主日本企业的案例。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
