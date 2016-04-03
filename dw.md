@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔国际机场部分恢复使用</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社报道，布鲁塞尔机场方面设置了一项"预先安检"，也就是说，在旅客进入机场大厅前，包括旅客和行李在内先要接收一次安全检查。而且机场也只是部分重新开放。</p>
+<p>
+布鲁塞尔机场负责人菲斯特（Arnaud Feist）表示，目前重新恢复的三条航线分别飞往葡萄牙南部城市法鲁、意大利都灵和希腊雅典。未来几天逐渐会有更多的航线复航。</p>
+<p>
+3月22日，布鲁塞尔恐怖袭击案发生后，布鲁塞尔扎文腾国际机场一直处于关闭状态。在机场和地铁站发生的恐怖袭击总共造成32人死亡。</p>
+<p>
+机场负责人菲斯特说，机场重新启用是"希望的标志"，"我们经历了比利时航空史上最黑暗的一段时间，现在重新完整恢复开放机场还需要正式的批准"。</p>
+<p>
+布鲁塞尔警方一名发言人提醒机场旅客至少要提早两个小时抵达机场接受安检。目前机场范围内的车辆行驶也受到限制。</p>
+<p>
+德国机场联合会（ADV）发表声明称，布鲁塞尔机场新设置"预先安检"的决定过于匆忙，并不合适被德国的机场采纳。联合会主席白塞尔（Ralph Beisel）说，安全风险只是被转移到机场大厅以外。在机场大厅门口排队等待接受安检的旅客受保护的条件更差。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ILNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两代生态农民</a>
 </h2>
 <p>
@@ -66,7 +87,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOXq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：美军计划第三次巡航南中国海</a>
 </h2>
@@ -926,41 +947,6 @@ rechts
 据根舍办公室透露，根舍因心脏衰竭于4月1日在波恩逝世。</p>
 <p>
 本网稍后将有更为详尽的报道，敬请留意。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1INn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"IS"下一目标是德国？德国官方有话说</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦刑事调查局(BKA）对"伊斯兰国"（IS）发出的新的袭击威胁进行了评估。路透社引述德国联邦刑事调查局(BKA）一位发言人周四（3月31日）的话称，警方知道"伊斯兰国"发布的这些图片，专家正在进行调查。</p>
-<p>
-这位发言人还说，"清楚地是，德国是国际恐怖组织袭击的目标之一，且袭击可能发生。但目前没有对我们的风险评估做出改变。"</p>
-<p>
-报道中称，周三（3月30日），一段据称是"伊斯兰国"发布的图片视频在社交网站Twitter流出。视频中一张以德国科隆波恩机场（Köln-Bonner Flughafen）为背景的图片下方用德语写道："比利时兄弟能做到的，你也能做到！（Was deine Brüder in Belgien schaffen, schaffst du auch!）"图片左侧，一名全副武装者面对着不远处的科隆波恩机场大楼站立着。</p>
-<p>
-另一张图片上则写着"德国是战场（Deutschland ist ein Schlachtfeld）"。图片是德国总理府在烈火中。视频中的所有图片都带有煽动性字眼，且都带有"伊斯兰国"宣传机构Furat Media的标识。</p>
-<p>
-监视国际恐怖组织网上活动的美国赛德情报集团（SITE Intelligence Group）的报道称，"伊斯兰国"先是在一个叫"德国穆斯林"的网站上贴出的上述照片。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19157693/19135594" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19135594_404,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtige Brüder El Bakraoui" title="布鲁塞尔两名人弹已在爆炸中身亡"></a>
-<p>布鲁塞尔两名人弹已在爆炸中身亡</p>
-</div> <p>
-<b>"'伊斯兰国'可能随时发动袭击"</b></p>
-<p>
-3月22日布鲁塞尔机场和地铁站发生的爆炸袭击造成35人丧生，300多人受伤，是比利时迄今伤亡最惨重的恐袭。比利时检方现已对被逮捕的三人提出起诉。</p>
-<p>
-袭击发生后，德意志广播电台安全专家罗尔夫·克莱门特（Rolf Clement）在一次采访中表示，类似布鲁塞尔的袭击在其他国家也可能发生。"人们必须做好准备，能对'伊斯兰国'在欧洲各地可能发动的袭击迅速做出反应。"德国遭受恐怖袭击的危险并不比之前高，但其威胁程度已经很高了。</p>
-<p>
-专家估计，目前已有2万外国圣战者加入在叙利亚和伊拉克的"伊斯兰国"战斗中。约4000人来自西欧国家，其中来自德国的有500到600人。伦敦大学国王学院极端化与政治暴力国际研究中心（ICSR）1月底发布的研究报告显示，英国、法国和比利时加入"伊斯兰国"的人数相当高。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
