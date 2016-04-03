@@ -27,7 +27,7 @@
 </h2>
 <p>南海主权争议引发局势日趋紧张之际，日本海上自卫队的护卫舰“有明”、“濑户雾”以及潜艇“亲潮”号停靠位于南海的菲律宾吕宋岛苏比克港。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_clubs_deny_doping_claims" target="bbc-mirror">英超俱乐部否认顶级球员服用违禁药指称</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>一份被维基解密泄漏的文件显示，有高级官员在讨论希腊债务危机需要“有事发生”才能完成谈判，希腊正寻求国际货币基金组织（IMF）作出解释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_sports_la_liga_clasico" target="bbc-mirror">西甲德比：十人皇马结束巴萨39场不败纪录</a>
 </h2>
