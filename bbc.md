@@ -45,7 +45,7 @@
 </h2>
 <p>由于法国巴黎11月遭到恐怖袭击、比利时布鲁塞尔上月发生连环爆炸，警方高度戒备，动用金属探测器检查人们携带的背包。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_mh370_mauritius_debris" target="bbc-mirror">马航370：毛里求斯新发现碎片将送检</a>
 </h2>
