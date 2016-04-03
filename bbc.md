@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panorama_mossack_fonseca" target="bbc-mirror">机密文件暴露世界各国权贵如何隐藏财富</a>
+</h2>
+<p>一大批泄露出来的文件，披露了权贵们如何利用避税天堂来隐藏自己的财富。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_thai_thaksin_bowls" target="bbc-mirror">泰国军政府收缴小红碗打击他信支持者</a>
+</h2>
+<p>泰国军政府收缴的这个小红塑料碗上写着，“局势可能火热，但这点水能让你凉爽。”后面有泰国前总理他信的签名。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160403_hk_movie_award_tenyears" target="bbc-mirror">争议性电影《十年》拿下香港电影金像奖</a>
 </h2>
 <p>争议性电影--《十年》，赢得了本年度香港电影金像奖“最佳影片”，据称因为这部电影，致使本次的典礼无法在中国转播。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_palmyra_mass_grave" target="bbc-mirror">叙利亚政府军在古城帕尔米拉发现“乱葬坑”</a>
 </h2>
 <p>据悉，这个“乱葬坑”有男性、女性以及小孩的遗体。叙利亚军方对法新社说，一些遗体被发现时已经被砍头，另一些是被射死的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_china_eu_steel" target="bbc-mirror">中国对欧盟钢材征收高关税 英国称“影响不大”</a>
-</h2>
-<p>中国宣布针对来自欧盟的晶粒取向钢征收最多46%的关税。 英国政府和塔塔钢铁表示这一举措不受欢迎，但也称这不会对英国出口带来多大影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_us_patrol_south_china_sea" target="bbc-mirror">“美国计划四月初在南海争议水域第三次巡航”</a>
-</h2>
-<p>目前尚不清楚此次巡航的具体时间，以及是否进入南海岛礁12海里范围内作业。但观察人士称，这一举动将进一步激怒中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
