@@ -21,7 +21,7 @@
 </h2>
 <p>英超阿森纳、切尔西和莱斯特三大俱乐部否认英国《星期日泰晤士报》指称说有医生向顶级英超足球运动员提供违禁兴奋剂。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_paris_marathon" target="bbc-mirror">巴黎举行马拉松赛 160个国家选手参加</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>C罗在比赛临近结束前的进球帮助皇家马德里在被称为“国家德比”的比赛中击败巴塞罗那，令后者连续39场不败的纪录作古。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_safrica_zuma_kathrada" target="bbc-mirror">南非资深政治人物卡特拉达呼吁祖马辞职</a>
 </h2>
