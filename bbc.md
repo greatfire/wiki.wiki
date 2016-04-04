@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_papers_china_leaders" target="bbc-mirror">巴拿马文件：中国领导人家族利用“避税天堂”</a>
+</h2>
+<p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_china_social_media" target="bbc-mirror">巴拿马文件涉中共高层 微博讨论似被禁</a>
 </h2>
 <p>中国似乎禁止在社交媒体上讨论被泄露出来的“巴拿马文件”，文件点名包括习近平姐夫在内的数名中国权贵在海外隐藏财富。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_thai_thaksin_bowls" target="bbc-mirror">泰国军政府收缴小红碗打击他信支持者</a>
 </h2>
 <p>泰国军政府收缴的这个小红塑料碗上写着，“局势可能火热，但这点水能让你凉爽。”后面有泰国前总理他信的签名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160403_hk_movie_award_tenyears" target="bbc-mirror">争议性电影《十年》拿下香港电影金像奖</a>
-</h2>
-<p>争议性电影--《十年》，赢得了本年度香港电影金像奖“最佳影片”，据称因为这部电影，致使本次的典礼无法在中国转播。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
