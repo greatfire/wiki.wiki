@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_us_philippines_exercise" target="bbc-mirror">美国菲律宾在南海举行年度军事演习</a>
+</h2>
+<p>美国和菲律宾开始在南海举行年度军事演习，双方大约有8000多士兵参与。菲律宾官员强调，这次演习并不是针对中国。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
 <p>第一艘运载被希腊驱逐的移民的船只抵达土耳其，这是欧盟为缓解欧洲难民危机采取的一个步骤。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>魂断异国埋骨他乡，沉睡60多年。韩国将在朝鲜战争中阵亡的中国军人遗骸送还中国。此举对东北亚局势意味着什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_papers_british_man_us_milionaire" target="bbc-mirror">巴拿马文件：九旬英国老翁如何替美国富翁保驾</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_sport_ukad_doping_inquiry" target="bbc-mirror">英政府下令调查医生为运动员提供禁药指控</a>
 </h2>
 <p>一名英国医生被指向包括英超球员在内的顶尖运动员提供禁药，英国政府下令对英国反兴奋剂组织（UKAD）的处理方式展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_greece_imf_debt_transcript" target="bbc-mirror">希腊就“债务对话泄漏”要求IMF解释</a>
-</h2>
-<p>一份被维基解密泄漏的文件显示，有高级官员在讨论希腊债务危机需要“有事发生”才能完成谈判，希腊正寻求国际货币基金组织（IMF）作出解释。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
