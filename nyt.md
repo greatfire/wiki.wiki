@@ -128,19 +128,19 @@
 </h2>
 <p>一艘船上数千人，食物管够管饱毫无特色，各种娱乐没完没了——如果大型邮轮让你感到厌烦不安，或许你该试试只能搭载数十人的小型邮轮，前往大型邮轮并不会去的地方。                Matthew Ryan Williams for The New York Times                搭载22名游客的“巡游探索号”停泊在不列颠哥伦比亚的路易莎公主湾。                                    Matthew Ryan Williams for The New York Times                    “巡游探索号”停泊在杰迪戴亚...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31houston-hours/" target="nyt-mirror">36小时玩转休斯顿</a>
 </h2>
 <p>这座城市所拥有的，不只是一堆写字楼和图书馆而已。这里种族最为繁杂，文化最为多样，而美食种类也丰富得目不暇接，无论是墨西哥小吃，还是希腊越南料理，都一应俱全。                Michael Stravato for The New York Times                图左为布法罗河口公园(Buffalo Bayou Park)，不久前才整修完毕，新建了跑道、自行车道和操场。                                    Michael Stravato for The New York Times                    詹姆...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160331/t31shortlist-row/" target="nyt-mirror">北京故事、废都、半生缘英文版登陆美国</a>
 </h2>
 <p>《北京故事》是同志电影《蓝宇》的原著；贾平凹的《废都》描绘了中国上世纪末的社会面貌，却曾因露骨的性爱描写被回收；而《半生缘》是张爱玲第一部完整的长篇小说。                                                                    John Gall                                        《废都》作者：贾平凹。翻译：霍华德·葛浩文。共520页。奥克拉荷马大学出版社，纸质书，$24.95。这本包容万千、规格宏大的中文小说名叫“废都”，意思是“废弃的都城”。它所指的不是北京，而是作者贾平凹的故乡西安。...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160331/c31chinaair/" target="nyt-mirror">中国五大城市空气质量评估，广州最宜居</a>
 </h2>
