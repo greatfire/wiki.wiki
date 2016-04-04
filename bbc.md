@@ -21,7 +21,13 @@
 </h2>
 <p>美国和菲律宾开始在南海举行年度军事演习，双方大约有8000多士兵参与。菲律宾官员强调，这次演习并不是针对中国。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_cr_shendawei_china_politics_wrong_estimate" target="bbc-mirror">点评中国：沈大伟对中国政治制度的错误估计</a>
+</h2>
+<p>沈大伟先生于2016年3月发表了新书《中国的未来》，除了再次重申“我没有在预测中国或是中国共产党会崩溃”外，他对中国制度有了一些新的提法。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>澳大利亚税务局（ATO）正对800多名个人纳税人展开调查，这些纳税人都是澳大利亚居民。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_iceland_pm" target="bbc-mirror">巴拿马文件：冰岛总理离岸投资遭质疑</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>这个数十亿美元的运作是由俄罗斯银行（Bank Rossiya）操作的，该银行在俄罗斯吞并克里米亚后遭到美国和欧盟的制裁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_migrants_brenner_pass" target="bbc-mirror">欧洲移民危机：示威者同奥地利警察冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_mh370_mauritius_debris" target="bbc-mirror">马航370：毛里求斯新发现碎片将送检</a>
 </h2>
 <p>澳大利亚表示，将检验在毛里求斯一个岛上发现的新碎片是否属于失踪了两年的马航370航班。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_sport_ukad_doping_inquiry" target="bbc-mirror">英政府下令调查医生为运动员提供禁药指控</a>
-</h2>
-<p>一名英国医生被指向包括英超球员在内的顶尖运动员提供禁药，英国政府下令对英国反兴奋剂组织（UKAD）的处理方式展开调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
