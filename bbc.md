@@ -45,7 +45,7 @@
 </h2>
 <p>从一家巴拿马公司泄露出来的机密档 显示，如何协助其客户洗钱、避开制裁以及逃避税赋。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_kim_philby" target="bbc-mirror">旧视频爆英国“剑桥5谍”菲尔比的往事</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《金融时报》周一（4月4日）刊登报道说，中国正在全国推行“网格化管理”，以恢复近年来随着社会开放而在社区中渐趋减少的国家存在。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_us_philippines_exercise" target="bbc-mirror">美国菲律宾在南海举行年度军事演习</a>
 </h2>
