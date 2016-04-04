@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_qa" target="bbc-mirror">巴拿马文件：我们知道的是什么？</a>
+</h2>
+<p>国际媒体日前披露了多达1100余万份全球政要利用“避税天堂”的机密文件，震惊世界舆论。文件涉及中国多名现任及前任领导人家族成员。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_papers_china_leaders" target="bbc-mirror">巴拿马文件：中国领导人家族利用“避税天堂”</a>
 </h2>
 <p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>从一家巴拿马公司泄露出来的机密档 显示，如何协助其客户洗钱、避开制裁以及逃避税赋。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_kim_philby" target="bbc-mirror">旧视频爆英国“剑桥5谍”菲尔比的往事</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>《金融时报》周一（4月4日）刊登报道说，中国正在全国推行“网格化管理”，以恢复近年来随着社会开放而在社区中渐趋减少的国家存在。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_us_philippines_exercise" target="bbc-mirror">美国菲律宾在南海举行年度军事演习</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panorama_mossack_fonseca" target="bbc-mirror">机密文件暴露世界各国权贵如何隐藏财富</a>
 </h2>
 <p>一大批泄露出来的文件，披露了权贵们如何利用避税天堂来隐藏自己的财富。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_thai_thaksin_bowls" target="bbc-mirror">泰国军政府收缴小红碗打击他信支持者</a>
-</h2>
-<p>泰国军政府收缴的这个小红塑料碗上写着，“局势可能火热，但这点水能让你凉爽。”后面有泰国前总理他信的签名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
