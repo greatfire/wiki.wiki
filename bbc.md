@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_video_panama_papers_leak" target="bbc-mirror">视频：机密文件暴露权贵如何隐藏财富</a>
+</h2>
+<p>从一家巴拿马公司泄露出来的机密档 显示，如何协助其客户洗钱、避开制裁以及逃避税赋。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
 </h2>
 <p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_azerbaijiang_armernia_truce" target="bbc-mirror">阿塞拜疆宣布与亚美尼亚“单方面”停火</a>
 </h2>
 <p>阿塞拜疆宣布，单方面停止与亚美尼亚在有争议的高加索地区的纳戈尔诺-卡拉巴赫发生的武装冲突，不过亚美尼亚称继续受到炮弹袭击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_japan_philippines_submarine" target="bbc-mirror">日本海上自卫队军舰潜艇停靠菲律宾港口</a>
-</h2>
-<p>南海主权争议引发局势日趋紧张之际，日本海上自卫队的护卫舰“有明”、“濑户雾”以及潜艇“亲潮”号停靠位于南海的菲律宾吕宋岛苏比克港。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
