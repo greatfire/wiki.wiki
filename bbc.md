@@ -21,7 +21,7 @@
 </h2>
 <p>美国和菲律宾开始在南海举行年度军事演习，双方大约有8000多士兵参与。菲律宾官员强调，这次演习并不是针对中国。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
