@@ -57,7 +57,7 @@
 </h2>
 <p>数百名示威者星期日（4月3日）聚集在连接奥地利和意大利的一个重要通道，抗议欧洲各国关闭边界的措施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panorama_mossack_fonseca" target="bbc-mirror">机密文件暴露世界各国权贵如何隐藏财富</a>
 </h2>
