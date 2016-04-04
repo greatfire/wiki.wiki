@@ -39,7 +39,7 @@
 </h2>
 <p>BBC找到了一段关于著名的双面间谍菲尔比(Kim Philby)的从未被曝光的视频，菲尔比在其中讲述自己的间谍经历。他在克格勃的前同事说，菲尔比一生无悔。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>越南官方媒体称一艘中国船只“越界”在北部湾被越方扣留，船上查出供“非法捕捞”渔船使用的柴油。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_australia_investigates_tax_evasion" target="bbc-mirror">巴拿马文件：澳大利亚调查有关逃税指称</a>
 </h2>
