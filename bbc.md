@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_china_social_media" target="bbc-mirror">巴拿马文件涉中共高层 微博讨论似被禁</a>
+</h2>
+<p>中国似乎禁止在社交媒体上讨论被泄露出来的“巴拿马文件”，文件点名包括习近平姐夫在内的数名中国权贵在海外隐藏财富。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_video_panama_papers_leak" target="bbc-mirror">视频：机密文件暴露权贵如何隐藏财富</a>
 </h2>
 <p>从一家巴拿马公司泄露出来的机密档 显示，如何协助其客户洗钱、避开制裁以及逃避税赋。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_kim_philby" target="bbc-mirror">旧视频爆英国“剑桥5谍”菲尔比的往事</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>《金融时报》周一（4月4日）刊登报道说，中国正在全国推行“网格化管理”，以恢复近年来随着社会开放而在社区中渐趋减少的国家存在。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_us_philippines_exercise" target="bbc-mirror">美国菲律宾在南海举行年度军事演习</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>巴拿马的法律服务公司“莫萨克·丰塞卡” 表示，该公司已尽一切可能确保它帮助设立的离岸公司不会被用于非法用途。然而，英国广播公司（BBC）见到的外泄文件显示，情况并非总是如此。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_vietnam_china_ship_detention" target="bbc-mirror">越南扣留中国一艘“越界”船只检获大量柴油</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160403_hk_movie_award_tenyears" target="bbc-mirror">争议性电影《十年》拿下香港电影金像奖</a>
 </h2>
 <p>争议性电影--《十年》，赢得了本年度香港电影金像奖“最佳影片”，据称因为这部电影，致使本次的典礼无法在中国转播。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_brussels_airport_reopened" target="bbc-mirror">布鲁塞尔机场遭恐怖袭击12天后重新开放</a>
-</h2>
-<p>在严密的保安措施下，布鲁塞尔航空公司的3个航班星期日（3月4日）从这个机场出发，其中第一个航班在格林尼治时间11点40分起飞，飞往葡萄牙的法鲁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
