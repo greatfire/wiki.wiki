@@ -51,7 +51,7 @@
 </h2>
 <p>争议性电影--《十年》，赢得了本年度香港电影金像奖“最佳影片”，据称因为这部电影，致使本次的典礼无法在中国转播。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_brussels_airport_reopened" target="bbc-mirror">布鲁塞尔机场遭恐怖袭击12天后重新开放</a>
 </h2>
