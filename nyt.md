@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160404/t04well-happy-life/" target="nyt-mirror">哈佛持续75年的研究找到幸福生活的秘密</a>
+</h2>
+<p>这项研究表明，最重要的就是不要吸烟。另外，上了年龄的自由派比保守派的性生活更长更活跃；饮酒是导致男性离婚的首要原因，而且酗酒往往发生于抑郁症之前，而非相反。                                                怎样才能过上美好的生活？调查显示，大多数年轻人认为，获取财富和名望是幸福生活的关键。但哈佛大学的一项长期研究表明，你能否老当益壮健康长寿，最重要的预测因子不是你聚敛的财富或者得到的恶名。你与家人、朋友和配偶间的亲密程度才是长期健康幸福更重要的晴雨表。以上是《哈佛成人发展研究》(Harvard Study of Adult Development)...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160404/t04well-diets/" target="nyt-mirror">间歇性禁食成瘦身界新宠？</a>
 </h2>
 <p>近年来，间歇性禁食却越来越受热捧，“金刚狼”和“卷福”都是推崇者，他们相信这会使人更加的苗条和健康。但也有人认为，对于管不住嘴的多数人，这根本就没有可行性。                Gary Taxali                                                    Gary Taxali                                                            Gary Taxali                                        马克·马特森(Mark Mattson)是...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31houston-hours/" target="nyt-mirror">36小时玩转休斯顿</a>
 </h2>
 <p>这座城市所拥有的，不只是一堆写字楼和图书馆而已。这里种族最为繁杂，文化最为多样，而美食种类也丰富得目不暇接，无论是墨西哥小吃，还是希腊越南料理，都一应俱全。                Michael Stravato for The New York Times                图左为布法罗河口公园(Buffalo Bayou Park)，不久前才整修完毕，新建了跑道、自行车道和操场。                                    Michael Stravato for The New York Times                    詹姆...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160331/t31shortlist-row/" target="nyt-mirror">北京故事、废都、半生缘英文版登陆美国</a>
-</h2>
-<p>《北京故事》是同志电影《蓝宇》的原著；贾平凹的《废都》描绘了中国上世纪末的社会面貌，却曾因露骨的性爱描写被回收；而《半生缘》是张爱玲第一部完整的长篇小说。                                                                    John Gall                                        《废都》作者：贾平凹。翻译：霍华德·葛浩文。共520页。奥克拉荷马大学出版社，纸质书，$24.95。这本包容万千、规格宏大的中文小说名叫“废都”，意思是“废弃的都城”。它所指的不是北京，而是作者贾平凹的故乡西安。...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>

@@ -75,7 +75,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IP7m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">齐普拉斯和他的反腐“十字军东征”</a>
 </h2>
@@ -104,7 +104,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IP1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">这边"遣返"、那边"上岛"</a>
 </h2>
