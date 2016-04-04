@@ -17,6 +17,109 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IP9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国没有“公平竞赛”？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）里约热内卢奥运会还有五个月就要开始，距离欧洲足球锦标赛更是不到70天。正在人们翘首企盼本年度两大体育赛事之时，英国却曝出严重的兴奋剂丑闻。根据德国西德意志电视台（WDR）和英国报纸《星期日泰晤士报》（Sunday Times）的调查，伦敦妇科医生马克·博纳尔（Mark Bonar）在过去六年中为大约150名顶尖运动员提供兴奋剂，据称其中包括英超球队阿森纳、切尔西和莱切斯特城的球员，还有环法自行车大赛参赛者、拳击运动员以及网球选手。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E5%AE%98%E5%91%98%E5%8F%8D%E9%A9%B3%E6%8E%A9%E7%9B%96%E6%8C%87%E6%8E%A7/a-19141443" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国反兴奋剂官员反驳"掩盖"指控</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B4%E5%A5%8B%E5%89%82%E4%B8%91%E9%97%BB%E4%B8%8D%E6%96%AD-%E9%83%BD%E6%98%AF%E7%B1%B3%E5%B1%88%E8%82%BC%E6%83%B9%E7%9A%84%E7%A5%B8/a-19111742" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兴奋剂丑闻不断 都是米屈肼惹的祸</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际冬季两项联盟今冬已经查出三例使用兴奋剂案例。俄罗斯速滑协会也被指责曾大量购买米屈肼——从今年1月1日起被禁的药物。 (11.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%93%E5%9D%9B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB-%E8%8E%8E%E6%8B%89%E6%B3%A2%E5%A8%83%E4%B9%9F%E6%9C%AA%E8%83%BD%E5%B9%B8%E5%85%8D/a-19100447" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国电视台再次爆料俄罗斯田径领域的兴奋剂丑闻，其运动员参加巴西奥运会的前景堪忧。与此同时，前世界头号种子选手、俄罗斯网球美女莎拉波娃也因未能通过药检而可能面临1年禁赛。 (08.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%9C%BA%E6%9E%84%E5%86%BB%E7%BB%93%E4%BF%84%E7%BD%97%E6%96%AF%E4%BC%9A%E5%91%98%E8%B5%84%E6%A0%BC/a-18862227" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界反兴奋剂机构冻结俄罗斯会员资格</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国电视一台的一部电视纪录片揭露震惊世界的兴奋剂丑闻，现在世界反兴奋剂机构对俄罗斯做出严厉处罚。而另一个受到指责的国家肯尼亚暂时“躲过一劫”。其它一些国家的反兴奋剂机构也受到指责。
+(19.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E9%81%AD%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E4%B8%A5%E5%8E%89%E5%88%B6%E8%A3%81%E5%85%A8%E9%9D%A2%E7%A6%81%E8%B5%9B/a-18849925" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯遭国际田联严厉制裁全面禁赛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因涉嫌“系统性”使用兴奋剂的俄罗斯田协被国际田联暂时取消会员资格并禁止其运动员参加国际赛事，包括2016年里约热内卢奥运会。
+(14.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%B3%95/a-18848574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国联邦议院通过反兴奋剂法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>经过多年的讨论与争议，德国终于通过了反兴奋剂法。在联邦议院对该法进行辩论表决之日，虽然议会大厅内参加辩论者人数不多，但是辩论非常热烈。执政联盟对该法表示满意，反对党则认为存在缺陷。
+(13.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><b>多年老手</b></p>
+<p>
+在西德意志电视台播放的<a href="http://www1.wdr.de/mediathek/video/sendungen/sport-inside/video-sport-inside---sendung-vom--108.html">记录片</a>中，一名佯装"顾客"的调查记者暗携摄像机前往伦敦拜会这名医生。面对"未来的主顾"，博纳尔颇为详尽地介绍了自己大量的秘密兴奋剂生意。"我所做的一些治疗在职业体育领域当然是被禁止的，"西德意志电视台发布的消息中引述了博纳尔当时的说法，"但是，很多年来已经有许多运动员接受了我的治疗，几乎涉及所有体育项目。"</p>
+<p>
+报道中涉及的三家英超俱乐部均驳斥相关指控。"这些指责是错误的，毫无根据的，"切尔西俱乐部如此回应。该俱乐部从未要求博纳尔提供服务，也不知道有切尔西俱乐部球员曾接受过他的诊治。拥有厄齐尔和默特萨克这两名德国国脚的阿森纳俱乐部则表示，他们完全遵守反兴奋剂规定。</p>
+<p>
+<b>运动员：压力与年龄同比增长</b></p>
+<p>
+但是，按照博纳尔的说法，他曾与英国和国外的球员做过兴奋剂交易。"其中还包括一个很有名的球员，我给他开了促红细胞生成素（EPO）、睾丸激素和生长激素，"这名医生在暗访中这样说道。"反正足球运动员也很少接受（兴奋剂）测试。超过30岁的球员必须做些什么，否则他们根本无法与18岁的小伙子们竞争。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19162933/19161145" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19161145_401,00.jpg" alt="Symbolbild Erstliga Fußball FC Arsenal" title="据称博纳尔医生的“客户”中也包括一些英超球员"></a>
+<p>据称博纳尔医生的“客户”中也包括一些英超球员</p>
+</div>
+<p>即将担任世界反兴奋剂组织（WADA）主席的奥利维尔·尼格利(Olivier Niggli)在观看了相关记录片后大表震惊："看到一名医师被揭发曾做出这样的事情，这让非常令人恐慌。"而更要命的是，在前不久俄罗斯体育界
+<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%9C%BA%E6%9E%84%E5%86%BB%E7%BB%93%E4%BF%84%E7%BD%97%E6%96%AF%E4%BC%9A%E5%91%98%E8%B5%84%E6%A0%BC/a-18862227">大规模使用兴奋剂</a>的消息传出后，正是英国反兴奋剂机构（UKAD）受到国际反兴奋剂组织的委托，负责制定对俄罗斯运动员进行检测的计划。而现在博纳尔丑闻曝光后，英国反兴奋剂机构自己也成为了众矢之的。</p>
+<p>
+<b>"如同兰斯·阿姆斯特朗的医生"</b></p>
+<p>
+根据西德意志电视台透露的消息，很久以前就有一名自己也成为兴奋剂受害者的运动员向英国反兴奋剂机构举报了博纳尔，甚至还提供了相关证据。但该机构却在2015年年初向这名举报者表示，没有足够理由对博纳尔展开调查。这名目前已经遭到禁赛的运动员表示："我认为，博纳尔医生就像是兰斯·阿姆斯特朗的兴奋剂医师费拉里……是博纳尔让我使用了睾丸激素和其他禁药。他曾问我：你有没有试过促红细胞生成素？或者生长激素？"</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Deeply concerned by allegations of doping revealed by <a href="https://twitter.com/hashtag/SundayTimes?src=hash">#SundayTimes</a> Have asked for urgent<br>investigation and will meet <a href="https://twitter.com/hashtag/UKAD?src=hash">#UKAD</a> tomorrow.</p>— John Whittingdale (@JWhittingdale) <a href="https://twitter.com/JWhittingdale/status/716706410650865664">2016年4月3日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+面对发生在本国的这起兴奋剂丑闻事件，英国文化、媒体、体育部大臣维廷戴尔（John Whittingdale）表示深感震惊，并极度忧虑。他已经下令，对针对英国反兴奋剂机构的相关指控展开调查。英国的七项全能奥运冠军得主恩尼斯-希尔（Jennifer Ennis-Hill）对这起丑闻感到气愤不已："这起事件显示出，英国体育界的兴奋剂问题比我们许多人所想象的要严重得多。"</p>
+<p>
+英国反兴奋剂组织发表声明称，那名提出举报的运动员所提供的证据并不足以取缔博纳尔的行医资格。"2014年10月，英国反兴奋剂机构从这名运动员那里得到一些手写处方。他宣称，这些是博纳尔医生开具的。"但是在经过中立鉴定人员的核查后，该机构当时决定不再对此案展开进一步调查。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IP7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">藏富密件曝光 各国反应不一</a>
 </h2>
 <p>
@@ -856,146 +959,6 @@ rechts
 国际火葬联合会（ICF）的道德原则中就包含相关的要求："死者的骨灰是不可分割的。"因此，作为该机构的会员组织，德国联邦殡葬企业联合会（BDB）也原则上反对将骨灰以及任何火葬衍生物加以商业性质的利用。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOTP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">琥珀价格暴涨：都是中国人惹的祸？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中文和波兰语对外国人来说是充满挑战的难关，波兰和中国可不仅仅有着这一个共同点，这两个国家的民众都有着对琥珀的偏爱。最近格旦斯克举行的国际琥珀展会"Amberif"上可以清楚地感受到这一点。该展会自称是全球最大型的国际琥珀展，来自14国的480家参展商展出了珠宝、琥珀原石和加工器具。展馆中随处可见中国买家的身影，他们拿出放大镜对琥珀进行鉴定，拖着越来越重的行李箱穿梭在各个展位之间。</p>
-<p>
-尽管有着时差，一些商人还是直接在展会上为
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8E%BB%E5%B9%B4%E8%B4%AD%E4%B9%B0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E7%9A%84%E5%A5%A2%E4%BE%88%E5%93%81/a-19051997">中国的客户下单</a>，微信平台得到了充分的利用，人们把照片和价格传到中国，那一头的买家决定是否出手。</p>
-<p>
-格旦斯克珠宝公司NAC 的Marta Siemionko表示："中国人喜欢琥珀--这对我们来说既是好事，又是坏事。"一方面，琥珀首饰能在中国这个巨大的市场热销："但是，随着时间的推移，现在中国人自己已与供应商和原料市场建立了联系。价格都涨到天上去了。这样一来，我们这些珠宝生产商推出波兰市场能够接受价格的琥珀珠宝越来越不容易。"</p>
-<p>
-另外一个他感到遗憾的是，越来越多的珠宝生产商迎合中国的审美去设计首饰：尤其是个头大、闪闪发光的珠宝受到中国客户的钟爱。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="16647848">
-<div class="mediaItem" data-media-id="16647848">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2013/bchi130305_002_bernstein_01v_sd"><input type="hidden" name="file_duration" value="251"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="波罗的海寻宝之旅"><input type="hidden" name="media_id" value="16647848"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2013/bchi130305_002_bernstein_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">04:11</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>波罗的海寻宝之旅</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/16647848">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F17qrg%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85+http%3A%2F%2Fdw.com%2Fp%2F17qrg%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Weibo-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Renren-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Digg-sharing&title=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85%2Fav-16647848%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B3%A2%E7%BD%97%E7%9A%84%E6%B5%B7%E5%AF%BB%E5%AE%9D%E4%B9%8B%E6%97%85', '16647848', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/17qrg</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>波罗的海寻宝之旅</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>格旦斯克展会的拉鸿（Ewa Racho）补充表示："琥珀的价格5年涨了至多8倍。"一颗普通的琥珀现在每一克售价达到18欧元。品质好的或者是罕见的色彩身价更是暴涨。一名珠宝商人杨林（音）介绍说："白色的琥珀每克2000欧元起价。"他和波兰伙伴Sebastian Tajl在云南开了两家珠宝店："琥珀不仅仅是波罗的海的黄金，它现在要比黄金还贵。"</p>
-<p>
-崔亮欣（Nancy Chui）六年前创办了琥珀思雅Amberozia公司，她介绍说："几年前，琥珀在中国又火了起来。"她与商业伙伴凯丽（Alicia Kelly）销售琥珀首饰，每年还会举办一届琥珀展："我们希望能够帮助波兰设计师打入我们的市场。香港的客户着重品质和优秀的设计。他们与大陆人不同。"她的声音听起来有些傲慢："对他们来说，重要的是琥珀足够大，不重视设计。"</p>
-<p>
-琥珀到底有着什么样的魔力呢？崔亮欣道出了其中一个原因："琥珀是佛教七宝之一。仅排在翡翠之后。因为翡翠矿床面临枯竭，琥珀是人们最好的选择。另外有人说琥珀有着治愈功效，它有着历史气息，又蕴藏着生机。"</p>
-<p>
-格旦斯克展会发言人拉鸿指出，中国的经济增长也放缓之后，中国买家在格旦斯克出手也谨慎了起来："不过人们现在对琥珀的兴趣并未减少。" 杨林介绍说，许多波兰产商现在都适应了中国人的品味："对中国人来说琥珀本身十分重要，和波兰人喜欢镶银的喜好不同。"虽然现在购买的热情有所减退，但是他认为这波琥珀热还并没有冷却："也许人们得花点时间省钱买一款特别的珠宝。这样，琥珀对他们来说价值更高。物稀则贵，越贵、越稀有的琥珀越受到客户的欢迎。中国人爱显财富。"</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
