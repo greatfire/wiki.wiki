@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IP1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">这边"遣返"、那边"上岛"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）4月4日清早，希腊莱斯沃斯和希俄斯岛有136名和66名不同国籍的难民在欧盟边境保护局（Frontex）的护送下，登上前往土耳其的船只。遣返难民行动是在欧盟边境保护局工作人员的"一对一"的陪同下和平进行的。</p>
+<p>
+另据北爱琴海警察总部的消息称，登上土耳其代号为"Nazli Jale"和"Lesvos"两艘船只的难民来自不同国家：其中有125名巴基斯坦难人、4名斯里兰卡人，还有3名孟加拉和2名印度人。另有两名叙利亚难民在没有强制的情况下，出于家庭原因希望返回土耳其。在希俄斯岛遣返的难民队伍中，主要是42名阿富汗人、10名伊朗人、6名巴基斯坦人及5名刚果人。此外，还有5名印度难民。索马里、象牙海岸、印度各1人。据欧盟边境保护局发言人埃娃·蒙库勒（Ewa Moncure）的消息称，被遣返者中没有人向希腊当局递交避难申请。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162449/19161800" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19161800_404,00.jpg" alt="Griechenland Lesbos Erster Rückführungstransport von Migranten in die Türkei" title="欧盟边境保护局发言人埃娃·蒙库勒"></a>
+<p>欧盟边境保护局发言人埃娃·蒙库勒</p>
+</div> <p>
+无论是北爱琴海警察总部，还是欧盟边界保护局Frontex都未Panagiotis Kouparanis 进一步透露，是否周一（4月4日）或今后几天还会有遣送至土耳其的难民船只。护送难民至土耳其的保护局工作人员来自法国、丹麦及爱沙尼亚，拉脱维亚和立陶宛三个波罗的海国家。据欧盟边界管理局发言人蒙库勒的消息称，欧盟已派出300名工作人员协助进行难民遣返行动。不过，欧盟边境管理局仍请求亟需1500名警卫人员，以便当成员国出现困难时可以将他们派去。</p>
+<p>
+<b>又有数十难民冒险上岛</b></p>
+<p>
+周一（4月4日）早上6点20分，4辆载有难民和欧盟边境管理局工作人员的大巴抵达希腊莱斯沃斯首府米蒂利尼（Mytilini ）的港口。为了防止可能发生的抗议活动，遣返行动比此前计划的提早进行。大巴从距港口8公里的莫瑞亚（Moria）难民营出发的。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162449/19161976" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19161976_401,00.jpg" alt="Griechenland Lesbos Erster Rückführungstransport von Migranten in die Türkei" title="护送难民回“土耳其”"></a>
+<p>护送难民回“土耳其”</p>
+</div> <p>
+难民抵达莱斯沃斯岛港口，遣返行动于6点30分正式开始。他们从大巴上下车，在欧盟边境管理局工作人员一对一的陪伴下登上遣返船只。难民既没有被强行带上船只，也没有带着手铐。整个过程在和平情况下完成的。大约7点25分左右，登船行动结束。之后不久，当地电台报道，周一早上又有数十名新难民乘船到达莱斯沃斯，预计当天还会有新难民冒生命危险越海上岛。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOyG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国州政府将首次出现所谓“肯尼亚联盟”？</a>
 </h2>
 <p>
@@ -912,46 +950,6 @@ $('.share_whatsapp').show();
 不过，浩鼎事件越演越烈，蔡英文面对媒体询问回避不语。民进党发言人阮昭雄代为回应，指出翁启惠有责任出面说明，厘清各项疑点，不该回避。这不仅是个人的名誉问题，更是整个社会对于中研院信任的重大挑战。<br></p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOMF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会：当心恐怖分子有核材料</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%85%B3%E6%B3%A8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E4%B8%8E%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-19159645">国际核安全峰会</a>在华盛顿闭幕，会议在本周五（4月1日）发表了一份联合声明，声明警告称核材料落入极端分子手中的危险增高。约50多个国家首脑及政府高官表示，这种风险"继续存在"。美国总统奥巴马称，恐怖组织"伊斯兰国"疯狂的圣战者不会在动用核材料进行袭击的问题上犹豫不决。</p>
-<p>
-联合声明表示："在防止非国家行为者获得核或其他放射性材料，可能恶意使用这些材料方面，人们还有更多的工作要做。"减少核恐怖主义的威胁，各级得时刻保持警惕。确保核安全长期不能放松。这份联合声明还附有五项行动计划，按照这些计划，与会国将与国际原子能机构（ IAEA）和国际刑警组织等机构加强协调。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159875/19157097" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157097_404,00.jpg" alt="Washington Nukleargipfel Obama Treffen Xi Jinping" title="国际核安全峰会在联合声明中警告，核材料落入极端分子手中的危险增高。"></a>
-<p>国际核安全峰会在联合声明中警告，核材料落入极端分子手中的危险增高。</p>
-</div>
-<p>3月22日IS在布鲁塞尔进行恐袭后，有多家比利时媒体报道，实施袭击的极端伊斯兰分支曾计划制造一个带有放射性材料的脏弹。会议的东道主奥巴马表示："由于我们相互协调的努力，到现在为止，还没有核武器或者是脏弹落入恐怖组织手中。然而，大约2000吨核材料分散在数百个军事和民间机构，"并不是所有地点都有足够的安保措施。"他发出警告，坏人有一丁点钚都可能造成数十万人死伤。他再次强调，人们必须更好地保存裂变材料，并且停止民用铀和钚材料。</p>
-<p>
-俄罗斯总统普京抵制峰会。在会后的新闻发布会上，奥巴马表示，他愿意与俄罗斯就进一步裁减两国核武器库进行讨论。不过奥巴马任期到明年一月份即将结束。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159875/19157294" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157294_404,00.jpg" alt="Nordkorea Raketentest " title="平壤周五又发射了一枚导弹"></a>
-<p>平壤周五又发射了一枚导弹</p>
-</div>
-<p>朝鲜再发导弹</p>
-<p>
-朝鲜核问题也是这场峰会的议题之一。就在本周五（4月1日），朝鲜向国际社会发出挑衅，又发射了一枚导弹。根据韩国国防部消息，当天平壤从朝鲜东海岸的善德（Sondok）发射了一枚短程导弹，导弹飞行约百公里后落入大海。朝鲜官方媒体朝鲜中央通讯社（KCNA）本周六（4月2日）报道，朝鲜最高领导人金正恩亲自监督火箭测试，他对成功的测试感到十分满意。</p>
-<p>
-核安全峰会开幕之前奥巴马已经与多个国家就朝鲜核问题举行了单独的会谈。在分别与
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380">习近平</a>、朴槿惠和安倍会晤后，各方均表示，将落实联合国上月初对朝鲜的新制裁。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
