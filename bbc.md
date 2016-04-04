@@ -57,13 +57,13 @@
 </h2>
 <p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_aung_san_post" target="bbc-mirror">昂山将减少在缅甸新政府中负责的职位</a>
 </h2>
 <p>缅甸“全国民主联盟”领导人昂山素季将不会担任该国教育部还有电力与能源部部长的职务。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160404_press_review" target="bbc-mirror">英媒：中国倒退至“网格化管理”监控公民生活</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>沈大伟先生于2016年3月发表了新书《中国的未来》，除了再次重申“我没有在预测中国或是中国共产党会崩溃”外，他对中国制度有了一些新的提法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
