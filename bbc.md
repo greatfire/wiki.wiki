@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
+</h2>
+<p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_aung_san_post" target="bbc-mirror">昂山将减少在缅甸新政府中负责的职位</a>
 </h2>
 <p>缅甸“全国民主联盟”领导人昂山素季将不会担任该国教育部还有电力与能源部部长的职务。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>沈大伟先生于2016年3月发表了新书《中国的未来》，除了再次重申“我没有在预测中国或是中国共产党会崩溃”外，他对中国制度有了一些新的提法。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>香港电影金像奖将最佳电影奖颁予争议性独立电影《十年》，亲北京阵营批评是“政治绑架”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panama_papers_putin" target="bbc-mirror">巴拿马文件：普京的亲信涉及“洗钱”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_japan_philippines_submarine" target="bbc-mirror">日本海上自卫队军舰潜艇停靠菲律宾港口</a>
 </h2>
 <p>南海主权争议引发局势日趋紧张之际，日本海上自卫队的护卫舰“有明”、“濑户雾”以及潜艇“亲潮”号停靠位于南海的菲律宾吕宋岛苏比克港。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_clubs_deny_doping_claims" target="bbc-mirror">英超俱乐部否认顶级球员服用违禁药指称</a>
-</h2>
-<p>英超阿森纳、切尔西和莱斯特三大俱乐部否认英国《星期日泰晤士报》指称说有医生向顶级英超足球运动员提供违禁兴奋剂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
