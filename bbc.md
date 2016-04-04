@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
+</h2>
+<p>第一艘运载被希腊驱逐的移民的船只抵达土耳其，这是欧盟为缓解欧洲难民危机采取的一个步骤。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_papers_british_man_us_milionaire" target="bbc-mirror">巴拿马文件：九旬英国老翁如何替美国富翁保驾</a>
 </h2>
 <p>巴拿马的法律服务公司“莫萨克·丰塞卡” 表示，该公司已尽一切可能确保它帮助设立的离岸公司不会被用于非法用途。然而，英国广播公司（BBC）见到的外泄文件显示，情况并非总是如此。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>越南官方媒体称一艘中国船只“越界”在北部湾被越方扣留，船上查出供“非法捕捞”渔船使用的柴油。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_australia_investigates_tax_evasion" target="bbc-mirror">巴拿马文件：澳大利亚调查有关逃税指称</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>冰岛总理西格蒙杜尔·贡劳格松被指以一家秘密离岸公司的名义，将数百万美元的投资隐藏在该国的银行中。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_hongkong_film_ten_years" target="bbc-mirror">香港亲北京阵营批评《十年》成金像奖最佳电影</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_sports_la_liga_clasico" target="bbc-mirror">西甲德比：十人皇马结束巴萨39场不败纪录</a>
 </h2>
 <p>C罗在比赛临近结束前的进球帮助皇家马德里在被称为“国家德比”的比赛中击败巴塞罗那，令后者连续39场不败的纪录作古。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_safrica_zuma_kathrada" target="bbc-mirror">南非资深政治人物卡特拉达呼吁祖马辞职</a>
-</h2>
-<p>这位曾经和曼德拉一起遭种族隔离政权监禁的政治人物说，祖马辞职可以结束对政府的“信任危机”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
