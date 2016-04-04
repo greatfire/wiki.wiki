@@ -27,7 +27,7 @@
 </h2>
 <p>冰岛总理西格蒙杜尔·贡劳格松被指以一家秘密离岸公司的名义，将数百万美元的投资隐藏在该国的银行中。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panama_papers_putin" target="bbc-mirror">巴拿马文件：普京的亲信涉及“洗钱”</a>
 </h2>
