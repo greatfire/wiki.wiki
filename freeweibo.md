@@ -54,7 +54,7 @@
 </h2>
 <p>//@WK张建兴:一群有钱有权有势之人始终不放手乌坎村的土地，而恶劣的是他们不想花钱就想掠夺走不属于他们的东西！</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3960442672031274" target="freeweibo-mirror">SPAM //@周难的微博://@南京金鸣: //@佛光成觉…</a>
 </h2>
@@ -78,7 +78,7 @@
 </h2>
 <p>SPAM 想多了，一定是被盗号了～<br><br>RE: 卧槽这是怎么了？[围观][围观][围观]<br><img src="http://ww2.sinaimg.cn/large/006e75Sujw1f2k2ajantij30dc09l0t2.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3960426439420289" target="freeweibo-mirror">SPAM 封杀即恶 //@红拂夜奔不复还:为什么刚才转的自动…</a>
 </h2>
