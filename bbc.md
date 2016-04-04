@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_cameron_father_client" target="bbc-mirror">巴拿马文件：英首相卡梅伦家族用“避税天堂”</a>
+</h2>
+<p>莫萨克冯赛卡泄露的文件显示，卡梅伦过世的父亲就曾利用过一种离岸贸易中最隐秘的手段。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_qa" target="bbc-mirror">巴拿马文件：我们知道的是什么？</a>
 </h2>
 <p>国际媒体日前披露了多达1100余万份全球政要利用“避税天堂”的机密文件，震惊世界舆论。文件涉及中国多名现任及前任领导人家族成员。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>第一艘运载被希腊驱逐的移民的船只抵达土耳其，这是欧盟为缓解欧洲难民危机采取的一个步骤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160404_fooc_chinese_bodies_south_korea" target="bbc-mirror">记者来鸿：中国军人遗骸漫漫回乡路</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_migrants_brenner_pass" target="bbc-mirror">欧洲移民危机：示威者同奥地利警察冲突</a>
 </h2>
 <p>数百名示威者星期日（4月3日）聚集在连接奥地利和意大利的一个重要通道，抗议欧洲各国关闭边界的措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panorama_mossack_fonseca" target="bbc-mirror">机密文件暴露世界各国权贵如何隐藏财富</a>
-</h2>
-<p>一大批泄露出来的文件，披露了权贵们如何利用避税天堂来隐藏自己的财富。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
