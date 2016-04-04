@@ -57,7 +57,7 @@
 </h2>
 <p>美国和菲律宾开始在南海举行年度军事演习，双方大约有8000多士兵参与。菲律宾官员强调，这次演习并不是针对中国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_cr_shendawei_china_politics_wrong_estimate" target="bbc-mirror">点评中国：沈大伟对中国政治制度的错误估计</a>
 </h2>
