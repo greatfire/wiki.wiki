@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_australia_investigates_tax_evasion" target="bbc-mirror">巴拿马文件：澳大利亚调查有关逃税指称</a>
+</h2>
+<p>澳大利亚税务局（ATO）正对800多名个人纳税人展开调查，这些纳税人都是澳大利亚居民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_iceland_pm" target="bbc-mirror">巴拿马文件：冰岛总理离岸投资遭质疑</a>
 </h2>
 <p>冰岛总理西格蒙杜尔·贡劳格松被指以一家秘密离岸公司的名义，将数百万美元的投资隐藏在该国的银行中。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>数百名示威者星期日（4月3日）聚集在连接奥地利和意大利的一个重要通道，抗议欧洲各国关闭边界的措施。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panorama_mossack_fonseca" target="bbc-mirror">机密文件暴露世界各国权贵如何隐藏财富</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_azerbaijan_armenia" target="bbc-mirror">俄罗斯呼吁阿塞拜疆亚美尼亚停火</a>
 </h2>
 <p>阿塞拜疆和亚美尼亚在有争议的高加索地区的納戈爾諾-卡拉巴赫地区发生武装冲突，造成数十人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_uk_migration_dover" target="bbc-mirror">为防反移民示威引发暴力 英警逮捕12人</a>
-</h2>
-<p>为防止此前发生的暴力冲突重演，英国肯特郡警方在多佛尔市街头明显增加了警力。当反移民示威者沿着预定路线游行时，警察排列在了道路两旁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
