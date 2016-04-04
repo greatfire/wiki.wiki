@@ -69,7 +69,7 @@
 </h2>
 <p>越南官方媒体称一艘中国船只“越界”在北部湾被越方扣留，船上查出供“非法捕捞”渔船使用的柴油。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_australia_investigates_tax_evasion" target="bbc-mirror">巴拿马文件：澳大利亚调查有关逃税指称</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>冰岛总理西格蒙杜尔·贡劳格松被指以一家秘密离岸公司的名义，将数百万美元的投资隐藏在该国的银行中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_hongkong_film_ten_years" target="bbc-mirror">香港亲北京阵营批评《十年》成金像奖最佳电影</a>
 </h2>
