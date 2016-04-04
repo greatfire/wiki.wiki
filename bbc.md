@@ -87,7 +87,7 @@
 </h2>
 <p>巴拿马的法律服务公司“莫萨克·丰塞卡” 表示，该公司已尽一切可能确保它帮助设立的离岸公司不会被用于非法用途。然而，英国广播公司（BBC）见到的外泄文件显示，情况并非总是如此。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_vietnam_china_ship_detention" target="bbc-mirror">越南扣留中国一艘“越界”船只检获大量柴油</a>
 </h2>
