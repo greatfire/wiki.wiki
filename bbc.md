@@ -21,7 +21,7 @@
 </h2>
 <p>莫萨克冯赛卡泄露的文件显示，卡梅伦过世的父亲就曾利用过一种离岸贸易中最隐秘的手段。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_story_taiwan_chiang" target="bbc-mirror">台湾讲古：“总统蒋公”去世的那一天</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国似乎禁止在社交媒体上讨论被泄露出来的“巴拿马文件”，文件点名包括习近平姐夫在内的数名中国权贵在海外隐藏财富。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_video_panama_papers_leak" target="bbc-mirror">视频：机密文件暴露权贵如何隐藏财富</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>缅甸“全国民主联盟”领导人昂山素季将不会担任该国教育部还有电力与能源部部长的职务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160404_press_review" target="bbc-mirror">英媒：中国倒退至“网格化管理”监控公民生活</a>
 </h2>
