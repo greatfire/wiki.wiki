@@ -17,17 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_iceland_pm" target="bbc-mirror">巴拿马文件：冰岛总理离岸投资遭质疑</a>
+</h2>
+<p>冰岛总理西格蒙杜尔·贡劳格松被指以一家秘密离岸公司的名义，将数百万美元的投资隐藏在该国的银行中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panama_papers_putin" target="bbc-mirror">巴拿马文件：普京的亲信涉及“洗钱”</a>
+</h2>
+<p>这个数十亿美元的运作是由俄罗斯银行（Bank Rossiya）操作的，该银行在俄罗斯吞并克里米亚后遭到美国和欧盟的制裁。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_migrants_brenner_pass" target="bbc-mirror">欧洲移民危机：示威者同奥地利警察冲突</a>
+</h2>
+<p>数百名示威者星期日（4月3日）聚集在连接奥地利和意大利的一个重要通道，抗议欧洲各国关闭边界的措施。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panorama_mossack_fonseca" target="bbc-mirror">机密文件暴露世界各国权贵如何隐藏财富</a>
 </h2>
 <p>一大批泄露出来的文件，披露了权贵们如何利用避税天堂来隐藏自己的财富。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_thai_thaksin_bowls" target="bbc-mirror">泰国军政府收缴小红碗打击他信支持者</a>
 </h2>
 <p>泰国军政府收缴的这个小红塑料碗上写着，“局势可能火热，但这点水能让你凉爽。”后面有泰国前总理他信的签名。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160403_hk_movie_award_tenyears" target="bbc-mirror">争议性电影《十年》拿下香港电影金像奖</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160402_uk_migration_dover" target="bbc-mirror">为防反移民示威引发暴力 英警逮捕12人</a>
 </h2>
 <p>为防止此前发生的暴力冲突重演，英国肯特郡警方在多佛尔市街头明显增加了警力。当反移民示威者沿着预定路线游行时，警察排列在了道路两旁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_north_korea_ambassador" target="bbc-mirror">朝鲜驻英大使：美国迫使朝方发展核武</a>
-</h2>
-<p>英国驻朝鲜大使玄鹤峰（Hyon Hak-Bong）在接受BBC专访时说，该国是被迫研发核武器的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160402_sharp_foxconn" target="bbc-mirror">观察：让中国企业跃跃欲试的日本市场</a>
-</h2>
-<p>鸿海企业以3888亿日币（45亿美金）入主日本知名企业夏普，或许可以成为中国企业在日本商场施展拳脚的试金石。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_palmyra_mass_grave" target="bbc-mirror">叙利亚政府军在古城帕尔米拉发现“乱葬坑”</a>
-</h2>
-<p>据悉，这个“乱葬坑”有男性、女性以及小孩的遗体。叙利亚军方对法新社说，一些遗体被发现时已经被砍头，另一些是被射死的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
