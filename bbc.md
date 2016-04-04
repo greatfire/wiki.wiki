@@ -33,13 +33,13 @@
 </h2>
 <p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_aung_san_post" target="bbc-mirror">昂山将减少在缅甸新政府中负责的职位</a>
 </h2>
 <p>缅甸“全国民主联盟”领导人昂山素季将不会担任该国教育部还有电力与能源部部长的职务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160404_press_review" target="bbc-mirror">英媒：中国倒退至“网格化管理”监控公民生活</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>澳大利亚税务局（ATO）正对800多名个人纳税人展开调查，这些纳税人都是澳大利亚居民。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_iceland_pm" target="bbc-mirror">巴拿马文件：冰岛总理离岸投资遭质疑</a>
 </h2>
