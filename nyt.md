@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160405/c05leak/" target="nyt-mirror">“巴拿马文件”泄密，多国政要隐秘资产曝光</a>
+</h2>
+<p>一家巴拿马律所大批机密文件泄露，140名各国政要、体育及商业明星的离岸账户曝光。其中包括十几位现任和前任大国领导人，普京的两位密友也名列其中。                Maxim Shemetov/Agence France-Presse — Getty Images                这些文件披露了140名政界人士和官员的离岸银行账户，其中包括与俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)关系密切的数人。                                    J. Scott Applewhite/Associated Press  ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160404/t04well-happy-life/" target="nyt-mirror">哈佛持续75年的研究找到幸福生活的秘密</a>
 </h2>
 <p>这项研究表明，最重要的就是不要吸烟。另外，上了年龄的自由派比保守派的性生活更长更活跃；饮酒是导致男性离婚的首要原因，而且酗酒往往发生于抑郁症之前，而非相反。                                                怎样才能过上美好的生活？调查显示，大多数年轻人认为，获取财富和名望是幸福生活的关键。但哈佛大学的一项长期研究表明，你能否老当益壮健康长寿，最重要的预测因子不是你聚敛的财富或者得到的恶名。你与家人、朋友和配偶间的亲密程度才是长期健康幸福更重要的晴雨表。以上是《哈佛成人发展研究》(Harvard Study of Adult Development)...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31smallcruise/" target="nyt-mirror">邮轮旅行，也可以小而美</a>
 </h2>
 <p>一艘船上数千人，食物管够管饱毫无特色，各种娱乐没完没了——如果大型邮轮让你感到厌烦不安，或许你该试试只能搭载数十人的小型邮轮，前往大型邮轮并不会去的地方。                Matthew Ryan Williams for The New York Times                搭载22名游客的“巡游探索号”停泊在不列颠哥伦比亚的路易莎公主湾。                                    Matthew Ryan Williams for The New York Times                    “巡游探索号”停泊在杰迪戴亚...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31houston-hours/" target="nyt-mirror">36小时玩转休斯顿</a>
-</h2>
-<p>这座城市所拥有的，不只是一堆写字楼和图书馆而已。这里种族最为繁杂，文化最为多样，而美食种类也丰富得目不暇接，无论是墨西哥小吃，还是希腊越南料理，都一应俱全。                Michael Stravato for The New York Times                图左为布法罗河口公园(Buffalo Bayou Park)，不久前才整修完毕，新建了跑道、自行车道和操场。                                    Michael Stravato for The New York Times                    詹姆...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
