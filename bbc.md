@@ -75,13 +75,13 @@
 </h2>
 <p>第一艘运载被希腊驱逐的移民的船只抵达土耳其，这是欧盟为缓解欧洲难民危机采取的一个步骤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160404_fooc_chinese_bodies_south_korea" target="bbc-mirror">记者来鸿：中国军人遗骸漫漫回乡路</a>
 </h2>
 <p>魂断异国埋骨他乡，沉睡60多年。韩国将在朝鲜战争中阵亡的中国军人遗骸送还中国。此举对东北亚局势意味着什么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_papers_british_man_us_milionaire" target="bbc-mirror">巴拿马文件：九旬英国老翁如何替美国富翁保驾</a>
 </h2>
