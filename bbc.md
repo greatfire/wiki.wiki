@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_papers_british_man_us_milionaire" target="bbc-mirror">巴拿马文件：九旬英国老翁如何替美国富翁保驾</a>
+</h2>
+<p>巴拿马的法律服务公司“莫萨克·丰塞卡” 表示，该公司已尽一切可能确保它帮助设立的离岸公司不会被用于非法用途。然而，英国广播公司（BBC）见到的外泄文件显示，情况并非总是如此。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_australia_investigates_tax_evasion" target="bbc-mirror">巴拿马文件：澳大利亚调查有关逃税指称</a>
 </h2>
 <p>澳大利亚税务局（ATO）正对800多名个人纳税人展开调查，这些纳税人都是澳大利亚居民。</p>
@@ -130,12 +136,6 @@
 <p>在印度，抗议者不顾法庭命令，阻挡一群女性活动者不让她们进入位于印度西边的马哈拉施特拉邦一所印度教寺庙。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_brussels_airport_reopen" target="bbc-mirror">布鲁塞尔机场将在恐怖袭击后重新开放</a>
-</h2>
-<p>自从“伊斯兰国”（IS）武装在3月22日对扎芬特姆国际机场出发大厅发动自杀式炸弹攻击以来，这个机场还没有恢复客运飞行。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
