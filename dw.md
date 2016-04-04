@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IP9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国没有“公平竞赛”？</a>
 </h2>
@@ -326,7 +326,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOyG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国州政府将首次出现所谓“肯尼亚联盟”？</a>
 </h2>
