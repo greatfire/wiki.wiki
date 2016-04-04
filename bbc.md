@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_aung_san_post" target="bbc-mirror">昂山将减少在缅甸新政府中负责的职位</a>
+</h2>
+<p>缅甸“全国民主联盟”领导人昂山素季将不会担任该国教育部还有电力与能源部部长的职务。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160404_press_review" target="bbc-mirror">英媒：中国倒退至“网格化管理”监控公民生活</a>
 </h2>
 <p>《金融时报》周一（4月4日）刊登报道说，中国正在全国推行“网格化管理”，以恢复近年来随着社会开放而在社区中渐趋减少的国家存在。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160403_clubs_deny_doping_claims" target="bbc-mirror">英超俱乐部否认顶级球员服用违禁药指称</a>
 </h2>
 <p>英超阿森纳、切尔西和莱斯特三大俱乐部否认英国《星期日泰晤士报》指称说有医生向顶级英超足球运动员提供违禁兴奋剂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_paris_marathon" target="bbc-mirror">巴黎举行马拉松赛 160个国家选手参加</a>
-</h2>
-<p>由于法国巴黎11月遭到恐怖袭击、比利时布鲁塞尔上月发生连环爆炸，警方高度戒备，动用金属探测器检查人们携带的背包。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
