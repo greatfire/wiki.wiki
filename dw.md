@@ -199,7 +199,7 @@
 英国反兴奋剂组织发表声明称，那名提出举报的运动员所提供的证据并不足以取缔博纳尔的行医资格。"2014年10月，英国反兴奋剂机构从这名运动员那里得到一些手写处方。他宣称，这些是博纳尔医生开具的。"但是在经过中立鉴定人员的核查后，该机构当时决定不再对此案展开进一步调查。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IP7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">藏富密件曝光 各国反应不一</a>
 </h2>
@@ -405,7 +405,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOrb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大批密件曝光逃税  政要明星皆上榜</a>
 </h2>
@@ -827,7 +827,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔国际机场部分恢复使用</a>
 </h2>
