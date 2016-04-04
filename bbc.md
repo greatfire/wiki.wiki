@@ -27,7 +27,7 @@
 </h2>
 <p>中国似乎禁止在社交媒体上讨论被泄露出来的“巴拿马文件”，文件点名包括习近平姐夫在内的数名中国权贵在海外隐藏财富。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_video_panama_papers_leak" target="bbc-mirror">视频：机密文件暴露权贵如何隐藏财富</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>沈大伟先生于2016年3月发表了新书《中国的未来》，除了再次重申“我没有在预测中国或是中国共产党会崩溃”外，他对中国制度有了一些新的提法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
