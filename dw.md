@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOwv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：说出自己难以启齿的话</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）阿尔及利亚作家桑萨尔（Boualem Sansal ）可称得上是个成功的作家。他的小说从语言和心理上反映了阿尔及利亚社会的日常生活，拥有广泛的读者。他半年前出版的小说《2084》已成为销售量最大的法语小说之一。仅书的题目"2084"就以其对世界末日的暗喻吸引了众多购买者。人们马上会想起乔治·奥威尔（George Orwells ）的经典作品《1984》，这本写于1948年的小说描绘了世界在"未来"的1984年的黑暗前景。</p>
+<p>
+现实自然与虚构有所不同，与奥威尔笔下令人悚然的未来相比，1984年的世界显然要宽松平和得多。或许人们可以因此希望《2084》的预言也不会成为现实。作者桑萨尔描绘了一个伊斯兰主义信仰独裁统治下的世界：世俗、多元及秩序的相对性不复存在，取而代之的是对唯一的、充满妒意的神的膜拜。</p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19162149/18860931" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18860931_404,00.jpg" alt="Buchcover Boualem Sansal 2084 La fin du monde "></a>
+
+</div> <p>
+<b>伊斯兰恐惧？</b></p>
+<p>
+《2084》为什么会成为畅销书？人们的兴趣是来自对末日的莫名兴奋、还是法国人隐藏的种族主义或是对伊斯兰教的恐惧？抑或是查理周刊事件和巴黎恐怖袭击所引起的神经质紧张？还是媒体的人为炒作？答案没有人知道。联想到此前威勒贝克（Michel Houellebecq）的小说《臣服》（Soumission，同样虚构地描述对伊斯兰统治的恐惧）获得的成功，或许可以说，在多元文化混杂共处这一点上，法国人比德国人要悲观许多。</p>
+<p>
+作为德国人只有感到庆幸的份儿。谁会想到德国居然是一个乐观主义者的国度？直到今天大多数人仍坚信，让几十万穆斯林融入德国社会是能够做到的。多元文化主义的信徒会大声说：来的并不是什么"穆斯林"，而是"人"。不错，但只说对了一半，这些人同时也是穆斯林。他们心里想的是什么？他们如何看我们这个开放的社会，如何看德国人对文化多样性的态度？说实话，我们并不知道。我们自恃对世界的开放态度，对文化差异和族群融合的礼赞，这是对现实的客观反映吗？还是仅仅是一厢情愿的幻像？我们还没有答案。</p>
+<p>
+<b>噩梦重来？</b></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19162149/18428375" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18428375_404,00.jpg" alt="Knipp Kersten Kommentarbild App" title="评论作者Kersten Knipp"></a>
+<p>评论作者Kersten Knipp</p>
+</div> 
+<p>
+作家桑萨尔知道--至少他认为自己知道答案。曾获得德国书业和平奖的桑萨尔生于1949年，生活在阿尔及利亚。他不仅在小说里提出警告，在新一期的德国《时代》周报，萨纳尔也明确地发出了警示。他表示，如果自己不是穆斯林的话，在西方就无法倡言自己的观点。在这一期《时代》周报上，正是桑萨尔和女律师阿特斯（Syran Ateş）以及生活在奥地利的土耳其裔伊斯兰学者阿斯兰（Ednan Aslan）这三位穆斯林发出了同样的警告：警惕欧洲的伊斯兰化。</p>
+<p>
+德国人依然充满乐观：让（少数）穆斯林们自己悲观去吧。这是不愿重温噩梦，还是一种巧妙的分工--以便在复杂的政治环境下说出难以启齿的话？或许这证明了多元文化的尝试总体上还是成功的，而穆斯林也是其最尖锐的自我批评者？然而如果大家得不出这样的印象，即在一些问题上的批评立场不是以民族界限划分的，这个多元文化社会岂不更加成功？</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOrb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大批密件曝光逃税  政要明星皆上榜</a>
 </h2>
 <p>
@@ -908,86 +948,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOIX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">核安全峰会 关注朝鲜半岛与恐怖主义</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 周五，在华盛顿举行的核安全峰会上，美国总统奥巴马呼吁各方警惕"核恐怖主义"。他说："毫无疑问，如果那些疯子能够得到核材料，他们肯定会尽可能多地杀人。"奥巴马此番表态，暗指恐怖组织"伊斯兰国"对核材料抱有浓厚兴趣。</p>
-<p>
-奥巴马呼吁全球各国应共同行动，保护核材料的安全。他对与会的50多个国家首脑及政府高官表示，没有任何一个国家能够单独完成这一任务。</p>
-<p>
-上周，布鲁塞尔恐怖袭击之后，调查人员一度发现恐怖分子曾经试图染指比利时境内的核电站。也因此，如何防范恐怖分子获得危险的核材料，成为了本次核安全峰会的中心议题。</p>
-<p>
-周五下午，核安全峰会专门抽出时间来讨论了"伊斯兰国"问题。美国总统奥巴马说，在布鲁塞尔的悲剧发生之后，国际社会利用此次核安全峰会契机，讨论应当如何采取进一步的措施打击"伊斯兰国"。</p>
-<p>
-在峰会上，中国方面则宣布，将和美国联手，加强在边境地区对核材料的搜查工作。中国海关总署监管司副司长李伟在峰会上透露，中美两国近年来一直在紧密合作，打击核材料走私、防范"核恐怖主义"。李伟还表示，中国海关将加强与国际原子能机构、世界海关组织以及美国、俄罗斯及亚太地区等国家的合作与交流。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159645/19157294" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157294_404,00.jpg" alt="Nordkorea Raketentest " title="朝鲜4月1日中午又试射了一枚短程导弹"></a>
-<p>朝鲜4月1日中午又试射了一枚短程导弹</p>
-</div> <p>
-<b>峰会期间</b> <b>朝鲜继续挑衅</b></p>
-<p>
-本次峰会的另一个重点则是
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380">朝鲜半岛核问题</a>。奥巴马与习近平周四下午就此进行了会晤后，美国总统表示，美中双方都"致力于实现半岛无核化、全面落实联合国的对朝制裁"；习近平也赞扬了两国在朝核问题上的"有效合作与交流"。两国官方随后发布了一份共同声明，承诺推进在核安全领域的技术措施，致力于"通过减少核恐怖主义威胁，营造和平稳定国际环境，并使全球核安全体系更为包容、协调、可持续、强有力，以实现共赢和共同安全"。在与习近平会晤前，奥巴马还和韩国总统朴槿惠以及日本首相安倍晋三会谈，强调必须落实联合国制裁，阻止朝鲜继续挑衅。</p>
-<p>
-就在周五白天，朝鲜又向半岛东部海域发射了一枚导弹。韩国国防部注意到了这枚导弹的发射，但是暂时还无法确认该导弹的确切射程以及精确的弹道。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会首日聚焦朝核问题 美中互有让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第四届国际核安全峰会首天，朝鲜核问题尤其成为东亚各国领导人与东道主奥巴马总统会谈的主题。美中两国元首达成协议，深化核安全合作；中国专家称，在朝鲜半岛问题上，美中分歧依旧，但两国领导人此次明显互有让步。 (01.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BC%9A%E6%99%A4%E4%B9%A0%E8%BF%91%E5%B9%B3/a-19157026" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 奥巴马会晤习近平</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四在美国首都华盛顿召开的核安全峰会上，美国总统先与日本、韩国的首脑进行了会晤，协调对朝鲜的立场。紧接着，奥巴马还和与会的中国国家主席习近平进行了会谈。 (31.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-过去一段时间里，朝鲜曾多次发射导弹，其中包括二月份发射的一枚远程导弹。而在今年1月，朝鲜进行了该国第四次核试验，导致联合国安理会在3月初通过对朝鲜新制裁决议。</p>
-<p>
-韩国方面周五还称，朝鲜近日向GPS卫星导航系统发射干扰信号，致使至少70艘韩国船只被迫返回港口。</p>
-<p>
-<b>朝鲜驻日内瓦特使霸气接受采访</b></p>
-<p>
-本周五，朝鲜常驻联合国日内瓦办事处代表徐世平在接受路透社专访时表示，尽管面临美国及其盟友的阻挠，朝鲜仍将坚持开展其核武器及弹道导弹研发计划。</p>
-<p>
-徐世平在采访中谴责了美韩举行的大规模联合军演，认为其目的在于"对朝鲜最高领导人进行斩首行动、征服平壤"。他认为，如果美国继续这一策略，"那我们也必须采取反制措施，因此我们必须发展、制造更多的核威慑。"</p>
-<p>
-徐世平还表示，经济建设与核力量发展同步"既是我国、也是我党的方针"。针对韩国方面指责平壤干扰GPS信号，徐世平则说，首尔方面"制造了太多的假消息"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159645/19159655" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19159655_404,00.jpg" alt="So Se Pyong nordkoreanischen Botschafter in Genf" title="朝鲜常驻联合国日内瓦办事处代表徐世平"></a>
-<p>朝鲜常驻联合国日内瓦办事处代表徐世平</p>
-</div> <p>
-徐世平同时还指责了联合国安理会的对朝制裁决议，认为该决议"不公正"，并称朝鲜现在正忙于应付半岛当前的"半战争状态"。而针对中美两国不断强调的半岛无核化，徐世平更是直接了当地说："半岛无核化已经一去不复返。"徐世平还说，朝鲜"不在乎中国等国想要做什么，我们要走我们自己的道路。"他还将正在召开的核安全峰会称为"某种宣传措施"。</p>
-<div>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
-</div>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
