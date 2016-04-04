@@ -21,7 +21,7 @@
 </h2>
 <p>从一家巴拿马公司泄露出来的机密档 显示，如何协助其客户洗钱、避开制裁以及逃避税赋。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>冰岛总理西格蒙杜尔·贡劳格松被指以一家秘密离岸公司的名义，将数百万美元的投资隐藏在该国的银行中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_hongkong_film_ten_years" target="bbc-mirror">香港亲北京阵营批评《十年》成金像奖最佳电影</a>
 </h2>
