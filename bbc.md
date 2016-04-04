@@ -39,7 +39,7 @@
 </h2>
 <p>第一艘运载被希腊驱逐的移民的船只抵达土耳其，这是欧盟为缓解欧洲难民危机采取的一个步骤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160404_fooc_chinese_bodies_south_korea" target="bbc-mirror">记者来鸿：中国军人遗骸漫漫回乡路</a>
 </h2>
