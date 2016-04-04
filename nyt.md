@@ -74,7 +74,7 @@
 </h2>
 <p>安邦周四正式撤回了对喜达屋140亿美元的收购方案，与万豪国际的竞购战戛然而止。安邦未明确解释为何放弃收购。尽管出价更高，但投资人和分析人士对安邦一直有顾虑。                Damian Dovarganes/Associated Press                洛杉矶，喜达屋酒店及度假村国际集团旗下的W酒店。                喜达屋酒店及度假村国际集团(Starwood Hotels and Resorts)并购战突然莫名其妙地终结了。目前，此家连锁酒店的最高出价者，由中国安邦保险领衔的财团在周四正式撤回了价值140亿美元的收购方案。 财团在周四的一份声...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160401/tc01zaha/" target="nyt-mirror">改变当代都市天际线的建筑大师逝世</a>
 </h2>
