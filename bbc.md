@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160404_press_review" target="bbc-mirror">英媒：中国倒退至“网格化管理”监控公民生活</a>
+</h2>
+<p>《金融时报》周一（4月4日）刊登报道说，中国正在全国推行“网格化管理”，以恢复近年来随着社会开放而在社区中渐趋减少的国家存在。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_us_philippines_exercise" target="bbc-mirror">美国菲律宾在南海举行年度军事演习</a>
 </h2>
 <p>美国和菲律宾开始在南海举行年度军事演习，双方大约有8000多士兵参与。菲律宾官员强调，这次演习并不是针对中国。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>魂断异国埋骨他乡，沉睡60多年。韩国将在朝鲜战争中阵亡的中国军人遗骸送还中国。此举对东北亚局势意味着什么？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_papers_british_man_us_milionaire" target="bbc-mirror">巴拿马文件：九旬英国老翁如何替美国富翁保驾</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_paris_marathon" target="bbc-mirror">巴黎举行马拉松赛 160个国家选手参加</a>
 </h2>
 <p>由于法国巴黎11月遭到恐怖袭击、比利时布鲁塞尔上月发生连环爆炸，警方高度戒备，动用金属探测器检查人们携带的背包。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_mh370_mauritius_debris" target="bbc-mirror">马航370：毛里求斯新发现碎片将送检</a>
-</h2>
-<p>澳大利亚表示，将检验在毛里求斯一个岛上发现的新碎片是否属于失踪了两年的马航370航班。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
