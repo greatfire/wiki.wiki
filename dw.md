@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOrb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大批密件曝光逃税  政要明星皆上榜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）100多家媒体对1150万份文件进行了调查分析，揭露了全世界约140名政治家在逃税天堂的秘密存款。</p>
+<p>
+德国《南德意志报》的一个匿名消息人士首先获得这份资料，之后通过"国际调查报道记者联盟（ICIJ）"与全球媒体分享。</p>
+<p>
+此批文件涉及214000家离岸公司过去40年的纪录，都来自位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）。这些文件由此被称作"巴拿马文件（Panama Papers）" 。该公司在全球超过35个国家设有分公司。</p>
+<p>
+<b>政要、明星皆上榜</b></p>
+<p>
+其中一份文件显示，普京的一些亲信透过银行和影子公司秘密转移总额多达20亿美元的资金，但是文件中没有直接提及普京本人的名字。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19161819/19161723" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19161723_404,00.jpg" alt="Panama Gebäude Mossack Fonseca" title="位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）"></a>
+<p>位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）</p>
+</div>
+<p>文件调查中提及12名现任和前任国家元首，包括冰岛总理、巴基斯坦总理、乌克兰总统、沙特阿拉伯国王。另外影星成龙和球星梅西等名人也被点名。</p>
+<p>
+文件还揭露中国国家主席习近平的家人以及英国首相的父亲均和离岸帐户有关联，冰岛总理在金融危机期间秘密持有数百万美元的银行债券。</p>
+<p>
+<b>中文服务</b></p>
+<p>
+莫萨克•冯赛卡的
+<a href="http://www.mossfon.com" rel="nofollow" target="external" class="icon external">公司网站</a>上提供英文、西班牙语和中文三种语言服务。公司简介中介绍， 莫萨克•冯赛卡集团的团队，能快速有效地帮助您找到最适合您的需要的服务。如果您需要最合适的信息关于注册离岸公司，我们的专业技能和知识将成为你最好的商业盟友。他们还提到其优势之一是机构保密、技术不断升级。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19161819/19157024" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157024_404,00.jpg" alt="Nuklear-Gipfel in Washington" title="习近平的家人也与离岸帐户有关联？"></a>
+<p>习近平的家人也与离岸帐户有关联？</p>
+</div>
+<p>"国际调查记者联盟"曾于两年前发表一份调查报告，披露中国高层官员家属在海外拥有秘密资产。当时的报告指出，除了习近平的姐夫邓家贵和前总理温家宝的儿子温云松和女婿刘春航在海外注册有离岸公司外，前总理李鹏的女儿李小琳、前任国家主席胡锦涛的堂侄胡翼时和已故领导人邓小平的女婿吴建常等人也榜上有名。</p>
+<p>
+习近平上台以来掀起高调反腐运动，将目标对准中共高官的巨额资产。 </p>
+<p>
+<b>史上最大离岸揭秘</b></p>
+<p>
+国际调查记者联盟主席莱尔（Gerard Ryle）说："我认为，鉴于文件的规模，此次揭秘将成为离岸世界遭遇的有史以来的最大打击。"</p>
+<p>
+莫萨克•冯赛卡公司的创始人之一Ramon Fonseca向法新社表示，这些文件外泄是一种罪行，是对巴拿马的一次攻击。"部分国家不喜欢我们在吸引公司方面如此具有竞争力。"</p>
+<p>
+巴拿马政府称，该国对任何不正当交易都采取零容忍的态度，并表示将会积极配合所有合法调查。国际调查记者联盟还指出，虽然文件中提及的大多数交易都是合法的，但是这一披露将对其中不少名字带来严重的政治影响。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IOrd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊“行动”了！ 欧土协议难民遣返正式实施</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社和法新社报道，根据欧盟与土耳其就解决难民危机达成的协议，希腊运送难民的工作已于4月4日早上6点开始。法新社和德国之声记者从当地发回的消息称，第一艘载有难民的运送船只已驶离莱斯沃斯港。</p>
+<p>
+<strong>具体人数尚不清楚</strong></p>
+<p>
+截至目前，当地是否发生骚乱或破坏行动还尚不清楚。按计划，将有750名在三天内抵达土耳其迪基利港（ Dikili ）。据德国之声获得的消息称，周一的船上可能还不到250人，原因是起航前许多被遣送者还在申请难民庇护。</p>
+<p>
+依据"一对一"原则，欧盟将把最多72000名叙利亚难民护送回土耳其，以防止人口走私和难民涌入问题。4月4日，欧盟与土耳其达成一对一难民协议中关于遣返的部分将正式实施。但协议能否这真正付诸实施尚是疑问。上周末仍有许多冒生命危险搭船抵达希腊的新难民。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19161821/19067435" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19067435_401,00.jpg" alt="Griechenland Frontex Mitarbeiter helfen Flüchtlinge auf Lesbos" title="难民陆续上船"></a>
+<p>难民陆续上船</p>
+</div> <p>
+<strong>该协议对德国的意义？</strong></p>
+<p>
+与此同时，联邦政府已同意在欧盟和土耳其关于难民政策协定的框架下，德国计划先接收来自土耳其的1600名叙利亚难民。据德国内政部的消息称，根据需要德国可再接收13500名叙难民，总共15000名叙难民。预计，周一（4月4日）首批35名叙利亚难民将抵达德国汉诺威，他们中主要是有孩子的家庭。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《十年》夺香港金像奖最佳电影 陆媒噤声</a>
 </h2>
 <p>
@@ -124,6 +211,56 @@
 <p>《冬蝉》剧照</p>
 </div> <p>
 香港大学校委会风波，以至铜锣湾书局失踪事件，更令港人忧虑会失去免于恐惧的自由。伍嘉良认为，香港权贵旨在靠拢中国，未有了解香港核心价值，更以不合逻辑处理问题。如此下去，十年後的香港，各方面均只会逐步收窄。他坦言，创作《十年》就是不愿见到电影中所描绘的情节，终有一日发生，用来提醒香港人抱有希望，"时势愈恶，愈要觉醒。"他表示，会继续把握尚存的创作自由，跟随信念行事，不会噤声。</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Hikz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《十年》预视香港未来黑暗面 导演望港人觉醒</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在《十年》的世界里，未来的香港似乎更悲切。有人认为，《十年》的出现是因为经历占中。不过，《十年》策划人兼导演伍嘉良接受德国之声访问时表示，电影构思早于2013年底已酝酿，是为了表达对香港前路的无力感，籍此令香港人反思。</p>
+<p>
+伍嘉良在香港土生土长，跟不少香港人一样也爱这片土地，但近几年连番社会争议，反高铁丶国民教育丶政制改革丶免费电视发牌等风波，社会处于困局，前路走到瓶颈。他说，曾与不少街坊倾谈，对于香港现状，大家都无法释怀。"但很有趣，当大家谈到将来又会变得释放，其实要想得远些，探讨将来是否可以铺路。《十年》就是要拍给现在的香港人看，无论过去现在将来，很多历史都在重演，以写实手法接连历史，让人推敲。"</p>
+<p>
+<b>题材涉港独恐袭</b> <b>港核心价值受冲击</b></p>
+<p>
+伍嘉良与另外四名年轻导演，在没有创作限制下，构想出五个短篇故事，探讨香港核心价值之馀，剧情也来得坦荡荡。《浮瓜》讲述中国政府为求在香港推行《国家安全法》，联同建制阵营自编自导一场恐怖袭击；《自焚者》提及港独主义者自焚抗争；《方言》中有对广东话被淘汰的恐惧，《冬蝉》对保育意识作了探讨。由伍嘉良执导的《本地蛋》，则承接另外四个故事的背景，设想十年后民众盲从盲撑，下一代成为文革红卫兵的可能。"触及政治背景只是其中一个层面，事实上故事中也有很多人性选择问题，我们没有也抽离现实，以写实去反映一个时代。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999989" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999989_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《方言》剧照"></a>
+<p>《方言》剧照</p>
+</div> <p>
+《十年》去年在香港亚洲电影节首映，再到正式公映，虽然只曾在八间戏院上画，但上映六周连场满座，录得超过300多万港元票房，更一度击败同期上映的《星球大战》。"观众有共鸣，自然有讨论，大家过去几年过度抑压，只是我们愿意将大家想法，坦白地在电影中描述，而原来这种坦白已很久没有出现，其实很可悲。"</p>
+<p>
+<b>环时：《十年》是宣扬绝望</b> <b>如思想病毒</b> </p>
+<p>
+电影赢得掌声与肯定，就连香港立法会的建制派议员也要入场"观摩"，亦引起中国内地关注。中国官媒《环球时报》1月22日的社评，以"《十年》吓唬香港社会，内地管不了"为题，直斥电影完全荒诞，所描绘的场景十年后不可能在香港出现。而导演们是宣扬绝望，是他们的任性，这个时候冒出来，带给香港社会的害处很可能大过好处。更谓"希望300多万票房表明它影响的只是香港小众，而且那些港人尚存应有的分辨力和对'思想病毒'的抵抗力"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999993" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999993_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《本地蛋》剧照"></a>
+<p>《本地蛋》剧照</p>
+</div> <p>
+对于批评，伍嘉良一笑置之，反而引用内文反讽批评，"希望香港人真的对这些思想病毒有抵抗力，凭良知作出判断。"他慨叹，在梁振英上任特首後，过去几年一直采取排他对抗，冲击港人核心价值，标签反对声音，"如果一个社会连坦白有勇气都受胁逼，标签也就是另类挑衅。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999991" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999991_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《冬蝉》剧照"></a>
+<p>《冬蝉》剧照</p>
+</div> <p>
+香港大学校委会风波，以至铜锣湾书局失踪事件，更令港人忧虑会失去免于恐惧的自由。伍嘉良认为，香港权贵旨在靠拢中国，未有了解香港核心价值，更以不合逻辑处理问题。如此下去，十年后的香港，各方面均只会逐步收窄。他坦言，创作《十年》就是不愿见到电影中所描绘的情节，终有一日发生，用来提醒香港人抱有希望，"时势愈恶，愈要觉醒。"他表示，会继续把握尚存的创作自由，跟随信念行事，不会噤声。</p>
 <p>
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
@@ -851,174 +988,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会亮绿灯 遣返计划准备就绪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，希腊议会周五晚间以显著多数紧急通过一部法案，为从希腊遣送难民返回土尔其的计划扫平了道路。这部法案内容包括实施欧盟与土耳其之间的难民计划所需的必要规定。据议会主席团通报，169名议员投了赞成票，107名议员反对。</p>
-<p>
-该法案从内容上基本沿袭了欧盟有关避难法的主要原则和希腊有关安全第三国的规定。只有在这部法律通过之后，将难民从希腊遣返土耳其的行动才可以开始执行。</p>
-<p>
-根据欧盟与土耳其之间的
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%8D%8F%E8%AE%AE%E4%BA%A4%E6%98%93%E6%88%90%E4%BA%86%E7%96%91%E8%99%91%E8%BF%98%E5%9C%A8/a-19129069">协议</a>，遣返工作将于下周一开始。希腊移民部长穆扎拉斯（Ioannis Mouzalas）在表决之前的议会辩论中表示，虽然这部法律"并非最终解决方案"，但却是可能会为难民危机的解除做出贡献的"一个途径"。</p>
-<p>
-欧盟与土耳其已经达成协议，在3月20日之后非法从土耳其进入希腊的难民都将被强制遣返。此前，凡抵达希腊的难民仍然有接受个案评估的权利。作为交换，欧盟每遣返一名非法叙利亚难民，就要从土耳其接纳一名通过合法渠道寻求避难的叙利亚人。根据目前的估算，这一人数应该最多达7万2千人，其中分派到德国的应该不超过1万6千人。</p>
-<p>
-据德国联邦内政部一名发言人向德新社透露，预计将于周一抵达德国的首批叙利亚难民主要是携带儿童的家庭。人数应该在"几十个"，他们将会被安置在下萨克森州的小镇弗里德兰（Friedland）。</p>
-<p>
-<b>希腊各岛难民营局势紧张</b></p>
-<p>
-然而，飘洋过海历经磨难抵达希腊的难民中，有很多并不愿意回去。安全机构担心，在强制遣返的过程中有可能会发生骚乱。据希腊《新闻报》（Ta Nea）报道，在遣返计划即将于周一启动之前，希腊已经发生了数百名难民从收容所"越狱"外逃的事件。在希俄斯岛（Chios），难民们剪断了难民营外的铁丝篱笆，向着港口的方向冲出去。在周四夜间该难民营还发生了流血骚乱事件，在叙利亚难民和阿富汗难民之间的冲突中，有两名男子受伤被送往医院救治。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19159643/18972167" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18972167_404,00.jpg" alt="Griechenland Chios Souda Flüchtlingscamp" title="希俄斯岛上，前途未卜"></a>
-<p>希俄斯岛上，前途未卜</p>
-</div> <p>
-据悉，希俄斯岛警方已经向雅典发出了增援请求，因为那里几乎每天都会发生骚乱。目前媒体记者连难民登记中心都不被允许进入，更不用说那些自从3月20日欧盟-土耳其协议生效之后、事实上等于将难民"囚禁"起来的希腊岛屿。</p>
-<p>
-在希腊北部与马其顿接壤的边境小镇伊多美尼（Idomeni），目前的局势也是"一触即发"。希腊媒体报道称，警方表现得极为克制，哪怕是在受到攻击的时候。</p>
-<p>
-欧盟委员会表示，旨在启动难民遣返计划的准备工作进展顺利。目前已经有40名来自荷兰的专家抵达了希腊。不过目前尚不清楚周一当天将有多少名难民被遣送回土耳其，也不清楚其中有多少叙利亚人要通过合法渠道从土耳其送到欧盟各国。</p>
-<p>
-这一遣返计划的目的在于，缓解希腊在难民问题上所承受的直接压力。相关非法难民将被直接从希腊各岛送回土耳其。而欧盟各国从土耳其接受的叙利亚人，将会通过飞机送往目的地国。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国仍应注重内需</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)瑞士《经济金融报》刊载了哈佛大学经济学家罗奇教授(Stephen S. Roach)的客席评论。文章以"中国经济的身份认同危机"为题，探讨了中国经济究竟应该是侧重于生产还是侧重于消费。罗奇教授忧心忡忡地指出，近年来，促进内需一直是中国经济政策的重心，但从今年的情况来看，促进内需似乎已经不再是高优先级的目标。作者认为，这一做法很危险。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%8F%E6%B5%8E%E6%94%BE%E7%BC%93-%E6%B6%88%E8%B4%B9%E6%94%AF%E6%92%91/a-19136962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">经济放缓 消费支撑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以出口为导向的德国经济已感受到中国经济趋冷；德国消费者购买热情高涨则成为经济发展的驱动力。
-(23.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%95%86%E7%95%8C%E9%A2%86%E8%A2%96%E6%8E%B7%E9%87%8D%E9%87%91%E5%90%AC%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E8%AE%B2%E8%AF%9D/a-19129129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">商界领袖掷重金听中国领导人讲话</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周末举行的中国发展高层论坛可能是一场很多人没听说过、但却非常重要的经济论坛。法新社报道，与会者被邀请向这一活动捐款，想要坐在重要领导人身边，还需额外掏钱。 (19.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9D%A0%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%8B%89%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF/a-19120606" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">靠创业公司拉动经济增长？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济逐步放缓。为应对低迷经济增长，北京开始鼓励、资助创业公司。但是这招真的有效吗？ (16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%81%E6%89%8D%E6%98%AF%E6%9C%AA%E6%9D%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E7%9A%84%E4%B8%BB%E5%8A%9B%E5%86%9B/a-19106021" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁才是未来中国消费的主力军？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国到底有多少人手里有护照？到底有多少人是真正的“中产阶级”？他们手中的钱又花在什么地方？这些都是金融机构高盛集团最新研究报告关注的内容。其中有很多数据远远超乎人们的想象。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E4%BE%9B%E7%BB%99%E4%BE%A7%E6%94%B9%E9%9D%A9%E7%A9%B6%E7%AB%9F%E6%98%AF%E5%95%A5/a-19115326" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平的“供给侧改革”究竟是啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从习近平去年年底正式提出“供给侧改革”之后，这一经济学术语便成为中国社会的“热词”。但究竟什么是“供给侧改革”？对于这一问题，却似乎有着诸多不同的回答。 (14.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"1980年至2010年间，中国经济的年均实际增长率达到10%。在这三十年的经济奇迹期间，其到主要作用的是生产。尤其是制造业以及建筑业，其动力异常强劲。1980年，出口与投资在中国经济中占比41%；而到了2010年，这一比重上升到75%。增长最快的是出口，从1980年的6%上升到2007年的35%。不断扩充的产能、日新月异的基础设施、廉价的劳动力、加入世贸组织使得中国成为了日益加快的全球化进程中最大的受益者，其贸易额飞速增长。"</p>
-<p>
-随后，罗奇教授指出，仅靠这种以生产为主的经济模式，是难以真正把中国带入小康社会的。收入不均、环境污染、自然资源短缺都会让中国陷入所谓的"中等收入陷阱"。因此中国亟需新的经济模式。</p>
-<p>
-作者回顾了中国近年来大力促进内需增长的举措，并指出了其三条支柱是大力发展服务业、促进城市化、扩大社会保障。"十二五期间的成果是显著的，尤其是在应对产业结构转型这一方面。……然而，这一任务还远远没有大功告成。在发展服务业、促进城市化方面，中国可以说是超额完成了任务，但是从广义上来说，全面建成社保网络这一目标还未达成。因此，私人消费在GDP中所占比重，只是从2010年的35%缓慢上升到了2015年的37%。"</p>
-<p>
-罗奇教授还注意到，在今年全国人大会议上，李克强的《政府工作报告》中，促进内需不再排名第二，而是下滑到第三。原先的第二位置被"供给侧改革"所占据。作者结合近期多个官方信号，忧心忡忡地指出，中国可能正脱离促进内需的战略，而回到它早已习惯的舒适区：侧重生产的经济模式。罗奇认为，这一转变不合时宜。</p>
-<p>
-"从战略层面制定经济政策本是中国的最强项，这也让外界对北京的产业结构转型有了信心。但是，要真正提振中国的私人消费，则还有许多工作要做。这将会是巨大的挑战。"作者认为，中国当局不再强调促进内需这一战略重点，将会影响中国经济的关键转变，而这种转变，对中国经济的身份认同是至关重要的。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19159373/16414609" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16414609_404,00.jpg" alt="Ausländische Studenten" title="中国人对待外国人的态度，往往取决于他来自哪个国家"></a>
-<p>中国人对待外国人的态度，往往取决于他来自哪个国家</p>
-</div> <p>
-<b>森严的等级社会</b></p>
-<p>
-德国《世界报》记者Sophie Mühlmann最近结束了十多年的旅居东亚的生活，重新回到了德国。这名汉学专业背景、累计已经在外国生活了25年的记者，撰文讲述了她在新加坡、中国等国的经历。尤其令她印象深刻的是过去几十年间，中国社会中的种族主义的变化。</p>
-<p>
-作者首先讲述了她在新加坡的两个小故事。她在开车通过一个路口时，被路边一名行人截停，那人像老师教训小学生一样指责她没有依法减速--尽管是绿灯。而后来，她领着两个孩子小心翼翼地过马路时，一辆法拉利在她们面前先是猛烈加速，最后时刻才急刹车；作者向法拉利司机大喊"停车"，但是司机却大叫："你个外国人不要告诉我该怎么做！"</p>
-<p>
-作者随后写道："在新加坡这样的中华文明的社会里，钱和权依然构建了森严的等级。那个开法拉利的男人，他对我的眼光体现出了一种高高在上的姿态：他更有钱，他还是这里的主人；所以他面对一个带着孩子赶公交车的外国女人，大可以撞过去--她们甚至都不开车。"</p>
-<p>
-"我90年代在中国上大学，后来还在那里工作。在中国，外国人处于等级制度的哪个位置，是按照他们所属国家在国际上所处地位来区分的，这些外国人也会得到相应的对待。如果一个外国人来自一个具有影响力的富有国家，他会得到中国人的礼遇；而如果中国人对某个外国人感到具有优越感，那打交道时就会遇到贬低。"</p>
-<p>
-"当年的沈阳并没有多少外国人。那时的俄罗斯被认为是乞丐国家，美国则是不可一世的富有超级大国。而我(德国人)究竟被路人如何相待，则取决于他们把我当成哪国人。我已经记不清我的红头发被他们触摸了多少次--出于好奇或者是由于缺乏尊重。最惨的是非洲人--中国人也可以是非常种族主义的。他们一脸厌恶地嗅着气味，甚至还有手指尖去蹭黑人的皮肤，只是为了看看能否把'污垢'蹭掉。"</p>
-<p>
-"如今，这一切都已经改变。如今的中国开放而更加自信。这在中国人与我们外国人打交道中，也能看出来。他们眼中不再有媚态，恰恰相反，当今大多中国人正对一个神仙造人的传说深信不疑，有一个中国教授曾经半开玩笑地对我说起过这个传说：'神仙当初造人，就像捏面团，捏完后送进炉子烘烤。可是第一批面团烤的时间太短了，成品苍白、半生不熟。这是白种人。而再第二次尝试时，烤过了，烤焦的就是非洲人。最终，神仙在第三次尝试时，烤出了完美的人：金黄色的中国人，刚刚好。'"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IO4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国安邦与美国万豪竞购 突然“出手又收手”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周，竞购美国喜达屋连锁酒店的中国安邦保险集团刚刚抬价，愿意出价140亿美元购下喜来登和威斯汀酒店的经营权。对于现在突然退出竞标的决定，中方的解释仅仅是出于“对市场的各种考虑”。<br><br>
-有媒体报道称，中国保险监督管理委员会对并购表示反对。据《金融时报》报道，投资商无法证明有
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E8%B5%84%E5%A4%A7%E9%87%87%E8%B4%AD-%E7%A9%B6%E7%AB%9F%E5%9B%BE%E4%B8%AA%E5%95%A5/a-19151901">足够的资金</a>。<br><br>
-竞购项目喜达屋<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19158798/18227990" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18227990_404,00.jpg" alt="Kuba Starwood Hotels & Resorts " title="中国安邦保险集团退出竞购喜达屋"></a>
-<p>中国安邦保险集团退出竞购喜达屋</p>
-</div>
-<p>在安邦做出最后一次报价之前，喜达屋集团已经接受了万豪集团大约130亿美元的出价。现在，双方的股东将在一周内就合并做出决定。美国万豪酒店集团将以其5700家酒店和110万个房间成为全球最大的酒店集团。目前万豪集团旗下已经包括丽思卡尔顿酒店集团、文艺复兴和庭院连锁酒店。<br><br>
-收购幻想受阻<br><br>
-观察员认为，安邦保险集团退出竞购，是对中国企业购买美国上市公司的一大打击。如果安邦保险收购了喜达屋，将是中国竞购的最大一笔生意。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19158798/19129565" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19129565_404,00.jpg" alt="China Anbang Insurance Group" title="喜达屋酒店集团在全球拥有近1300家酒店"></a>
-<p>喜达屋酒店集团在全球拥有近1300家酒店</p>
-</div>
-<p><br><br>
-中国政府鼓励中国公司进行这样的竞购尝试。2014年，安邦保险就已经出资金20亿美元购下了纽约著名的
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E5%9B%A2%E6%94%B6%E8%B4%AD%E7%BA%BD%E7%BA%A6%E9%85%92%E5%BA%97-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%8D%A2%E4%B8%8B%E6%A6%BB%E5%9C%B0%E7%82%B9/a-18710639">瓦尔道夫酒店</a>。今年3月，安邦保险又投资65亿美元全部买下黑石集团（Blackstone）旗下的十几家豪华连锁酒店。<br><br>
-喜达屋酒店集团在全球100个国家拥有近1300家酒店。万豪国际迄今拥有4400栋不动产，收购后盈利每年可达2.5亿美元。<br><br>
-万豪国际和喜达屋集团早在2015年11月就就并购达成一致，今年年中就可完成交接。但是3月中，安邦保险集团突然以更高的出价参加竞标。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
