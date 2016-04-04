@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_story_taiwan_chiang" target="bbc-mirror">台湾讲古：“总统蒋公”去世的那一天</a>
+</h2>
+<p>1975年4月5日，许久已经没有出现在人们面前的蒋介石去世，当时他据称是87岁，接着台湾“举国悼唁”</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_qa" target="bbc-mirror">巴拿马文件：我们知道的是什么？</a>
 </h2>
 <p>国际媒体日前披露了多达1100余万份全球政要利用“避税天堂”的机密文件，震惊世界舆论。文件涉及中国多名现任及前任领导人家族成员。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_china_social_media" target="bbc-mirror">巴拿马文件涉中共高层 微博讨论似被禁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panama_papers_putin" target="bbc-mirror">巴拿马文件：普京的亲信涉及“洗钱”</a>
 </h2>
 <p>这个数十亿美元的运作是由俄罗斯银行（Bank Rossiya）操作的，该银行在俄罗斯吞并克里米亚后遭到美国和欧盟的制裁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_migrants_brenner_pass" target="bbc-mirror">欧洲移民危机：示威者同奥地利警察冲突</a>
-</h2>
-<p>数百名示威者星期日（4月3日）聚集在连接奥地利和意大利的一个重要通道，抗议欧洲各国关闭边界的措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
