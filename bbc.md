@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_vietnam_china_ship_detention" target="bbc-mirror">越南扣留中国一艘“越界”船只检获大量柴油</a>
+</h2>
+<p>越南官方媒体称一艘中国船只“越界”在北部湾被越方扣留，船上查出供“非法捕捞”渔船使用的柴油。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_australia_investigates_tax_evasion" target="bbc-mirror">巴拿马文件：澳大利亚调查有关逃税指称</a>
 </h2>
 <p>澳大利亚税务局（ATO）正对800多名个人纳税人展开调查，这些纳税人都是澳大利亚居民。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>一大批泄露出来的文件，披露了权贵们如何利用避税天堂来隐藏自己的财富。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_thai_thaksin_bowls" target="bbc-mirror">泰国军政府收缴小红碗打击他信支持者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_safrica_zuma_kathrada" target="bbc-mirror">南非资深政治人物卡特拉达呼吁祖马辞职</a>
 </h2>
 <p>这位曾经和曼德拉一起遭种族隔离政权监禁的政治人物说，祖马辞职可以结束对政府的“信任危机”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160402_india_temple_ruling" target="bbc-mirror">印度抗议者阻挡妇女进入寺庙</a>
-</h2>
-<p>在印度，抗议者不顾法庭命令，阻挡一群女性活动者不让她们进入位于印度西边的马哈拉施特拉邦一所印度教寺庙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
