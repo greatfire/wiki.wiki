@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_kim_philby" target="bbc-mirror">旧视频爆英国“剑桥5谍”菲尔比的往事</a>
+</h2>
+<p>BBC找到了一段关于著名的双面间谍菲尔比(Kim Philby)的从未被曝光的视频，菲尔比在其中讲述自己的间谍经历。他在克格勃的前同事说，菲尔比一生无悔。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
 </h2>
 <p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>沈大伟先生于2016年3月发表了新书《中国的未来》，除了再次重申“我没有在预测中国或是中国共产党会崩溃”外，他对中国制度有了一些新的提法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_brussels_airport_reopened" target="bbc-mirror">布鲁塞尔机场遭恐怖袭击12天后重新开放</a>
 </h2>
 <p>在严密的保安措施下，布鲁塞尔航空公司的3个航班星期日（3月4日）从这个机场出发，其中第一个航班在格林尼治时间11点40分起飞，飞往葡萄牙的法鲁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_azerbaijiang_armernia_truce" target="bbc-mirror">阿塞拜疆宣布与亚美尼亚“单方面”停火</a>
-</h2>
-<p>阿塞拜疆宣布，单方面停止与亚美尼亚在有争议的高加索地区的纳戈尔诺-卡拉巴赫发生的武装冲突，不过亚美尼亚称继续受到炮弹袭击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
