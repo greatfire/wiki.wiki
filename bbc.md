@@ -39,7 +39,7 @@
 </h2>
 <p>一项研究显示，维他命D补充剂可以帮助心脏病人改善病情。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_china_nkorea_sanctions" target="bbc-mirror">中国宣布禁止从朝鲜进口煤炭和矿产</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160405_fooc_migrants_new_routes" target="bbc-mirror">记者来鸿：难民潮巴尔干受阻寻路北上</a>
 </h2>
