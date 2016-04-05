@@ -111,7 +111,7 @@
 </h2>
 <p>郭伯雄是解放军中被调查的职务最高、资历最深的一位军官。他被控直接和通过家人收受贿赂，数额特别巨大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_chian_north_south_korea_tour" target="bbc-mirror">韩媒称52家“南北通吃”中国旅行社被停签</a>
 </h2>
