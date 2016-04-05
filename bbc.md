@@ -45,11 +45,17 @@
 </h2>
 <p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_uk_mp_china_rights" target="bbc-mirror">英国议员批评政府在与中国交往中忽视人权</a>
 </h2>
 <p>英国国会议员对政府在外交中的人权工作提出批评，指责官员们在与中国，沙特和埃及的关系中重视贸易和安全放，却忽视人权问题。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160405_press_imf_china_school_panama" target="bbc-mirror">英媒：IMF警中国风险 家长忧男生女性化</a>
+</h2>
+<p>英媒4月5日中国相关报道除继续聚焦“巴拿马文件”内容外，也谈到IMF对中国风险的警告，以及中国担心师资队伍阴盛阳衰导致男生女性化的现状。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_china_social_media" target="bbc-mirror">巴拿马文件涉中共高层 微博讨论似被禁</a>
 </h2>
 <p>中国似乎禁止在社交媒体上讨论被泄露出来的“巴拿马文件”，文件点名包括习近平姐夫在内的数名中国权贵在海外隐藏财富。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_video_panama_papers_leak" target="bbc-mirror">视频：机密文件暴露权贵如何隐藏财富</a>
-</h2>
-<p>从一家巴拿马公司泄露出来的机密档 显示，如何协助其客户洗钱、避开制裁以及逃避税赋。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
