@@ -606,7 +606,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Hikz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《十年》预视香港未来黑暗面 导演望港人觉醒</a>
 </h2>
@@ -656,7 +656,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOkH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本潜艇15年来首次停靠菲律宾港口</a>
 </h2>
