@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_bangladesh_power_plant_clash" target="bbc-mirror">中资孟加拉电厂遭遇村民抗议 多人伤亡</a>
+</h2>
+<p>在抗议升级为骚乱后，警察周一向示威村民开枪并导致4人死亡。最新报道称，孟加拉警方已于周二以破坏和攻击罪名起诉了数千名示威村民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_pakistan_pm" target="bbc-mirror">巴拿马文件：巴基斯坦总理谢里夫之子为离岸公司辩护</a>
 </h2>
 <p>巴基斯坦当地媒体引用巴拿马文件中泄漏的内容称，谢里夫的三个孩子与离岸公司有关联。反对党已要求对谢里夫家族“隐藏在海外的财产”进行调查。</p>
@@ -62,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_papers_china_leaders" target="bbc-mirror">巴拿马文件：中国领导人家族利用“避税天堂”</a>
 </h2>
 <p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_vid_new_kim_philby" target="bbc-mirror">视频：英国著名的双面间谍菲尔比的旧视频曝光</a>
+</h2>
+<p>英国最著名的双面间谍菲尔比的从未被曝光的视频面世，菲尔比在视频中讲述自己双面间谍的生涯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_greek_eu_migrants" target="bbc-mirror">希腊开始向土耳其遣送非法移民</a>
 </h2>
 <p>第一艘运载被希腊驱逐的移民的船只抵达土耳其，这是欧盟为缓解欧洲难民危机采取的一个步骤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160404_fooc_chinese_bodies_south_korea" target="bbc-mirror">记者来鸿：中国军人遗骸漫漫回乡路</a>
-</h2>
-<p>魂断异国埋骨他乡，沉睡60多年。韩国将在朝鲜战争中阵亡的中国军人遗骸送还中国。此举对东北亚局势意味着什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_papers_british_man_us_milionaire" target="bbc-mirror">巴拿马文件：九旬英国老翁如何替美国富翁保驾</a>
-</h2>
-<p>巴拿马的法律服务公司“莫萨克·丰塞卡” 表示，该公司已尽一切可能确保它帮助设立的离岸公司不会被用于非法用途。然而，英国广播公司（BBC）见到的外泄文件显示，情况并非总是如此。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
