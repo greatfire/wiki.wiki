@@ -92,7 +92,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPcP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿塞拜疆与叛军达成停火</a>
 </h2>

@@ -21,7 +21,7 @@
 </h2>
 <p>从名为莫萨克·冯赛卡的巴拿马法律服务公司泄露出来的文件显示，中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_usa_election_republican_candidates" target="bbc-mirror">美国大选观察：共和党能否“弄掉”特朗普？</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国外交部长王毅星期二（4月5日）抵达缅甸，与昂山素季举行了会谈，成为她上台以后首位与她见面的外交部长。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_papers_china_reax" target="bbc-mirror">视频：中国怎样评论“巴拿马文件”？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160405_fooc_migrants_new_routes" target="bbc-mirror">记者来鸿：难民潮巴尔干受阻寻路北上</a>
 </h2>
