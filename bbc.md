@@ -51,7 +51,7 @@
 </h2>
 <p>大批示威民众聚集在冰岛首都雷克雅未克的国会大楼前，要求被指在一家离岸公司隐藏投资财富的冰岛总理下台。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_cameron_father_client" target="bbc-mirror">巴拿马文件：英首相卡梅伦家族用“避税天堂”</a>
 </h2>
