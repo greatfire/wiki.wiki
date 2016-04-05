@@ -99,7 +99,7 @@
 </h2>
 <p>据韩国媒体报道，东北三省代办赴韩签证的123家旅行社中，有52家接到韩国政府通知，从4月16日起暂停代办签证。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_panama_papers_china_reax" target="bbc-mirror">中国：“巴拿马文件”捕风捉影 不作评论</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>欧洲“巴尔干通道”被切断，仍有大量难民进入塞尔维亚。滞留的难民仍在等待机会，寻路进入西欧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_bangladesh_power_plant_clash" target="bbc-mirror">中资孟加拉电厂遭遇村民抗议 多人伤亡</a>
 </h2>
