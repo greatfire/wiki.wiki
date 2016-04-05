@@ -27,7 +27,7 @@
 </h2>
 <p>中国外交部长王毅星期二（4月5日）抵达缅甸，与昂山素季举行了会谈，成为她上台以后首位与她见面的外交部长。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_papers_china_reax" target="bbc-mirror">视频：中国怎样评论“巴拿马文件”？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160405_fooc_migrants_new_routes" target="bbc-mirror">记者来鸿：难民潮巴尔干受阻寻路北上</a>
 </h2>
