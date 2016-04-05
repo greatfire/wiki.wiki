@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜可能已具备核武器小型化能力</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E8%AF%95%E5%B0%84%E8%87%B3%E5%B0%91%E4%B8%80%E6%9E%9A%E4%B8%AD%E7%A8%8B%E5%AF%BC%E5%BC%B9/a-19126154" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜试射至少一枚中程导弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>韩国军方称，朝鲜周五早晨从其国土西部试射中程弹道导弹，后落入日本海。相关海域位于日本防空识别区内，东京对此试射行动表示谴责。 (18.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%A0%B8%E5%BC%B9%E5%A4%B4%E7%88%86%E7%82%B8%E8%AF%95%E9%AA%8C/a-19116870" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩称将进行核弹头爆炸试验</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据朝中社周二消息，金正恩日前表示，朝鲜将很快试爆核弹头，并试射能够搭载核弹头的弹道导弹。自两周前联合国宣布扩大对朝鲜制裁后，该国已经连续多次作出激烈反应。 (15.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E9%80%9A%E8%BF%87%E5%88%B6%E8%A3%81%E9%9A%94%E6%97%A5-%E6%9C%9D%E9%B2%9C%E5%8F%91%E5%B0%84%E7%9F%AD%E7%A8%8B%E5%AF%BC%E5%BC%B9/a-19088772" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国通过制裁隔日 朝鲜发射短程导弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在联合国通过加强对朝鲜制裁力度的制裁决议的数小时后，朝鲜周四向东海发射了数枚短程导弹。此举被视为是对联合国制裁决议的抗议。 (03.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%B0%A2%E5%BC%B9%E8%AF%95%E9%AA%8C%E6%88%90%E5%8A%9F-%E5%90%84%E5%9B%BD%E7%82%B8%E5%BC%80%E4%BA%86%E9%94%85/a-18962603" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称氢弹试验成功 各国“炸开了锅”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 朝鲜6日宣布首次成功进行氢弹试验后，中国表示未被提前告知，将传唤朝鲜大使。虽然消息尚未被各方证实，日、韩、德、美、英、法、俄，以及欧盟和北约皆作出回应。 (06.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网)这名不愿透露姓名的韩国官员称，朝鲜今年初进行了第四次核试验之后，韩国方面对其核能力进行了重新评估；"我们认为，朝鲜已经具有将核弹头小型化的能力，可以将其装载在'劳动'(Rodong又译'芦洞')中程弹道导弹上。"这名熟悉韩国评估过程的官员还表示，朝鲜方面是否会发射载有核弹头的导弹，则完全是政治决定。</p>
+<p>
+该官员还指出，"劳动"导弹可以携带1吨重的载荷飞行2000公里。这一射程已经能够覆盖韩国全境、日本大部，以及俄罗斯、中国的一部分国土。</p>
+<p>
+朝鲜领导人金正恩今年3月曾经对外界称，
+<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%A0%B8%E5%BC%B9%E5%A4%B4%E7%88%86%E7%82%B8%E8%AF%95%E9%AA%8C/a-19116870">朝鲜已经具备了核武器小型化能力</a>，可以将核弹头装载在弹道导弹之上。不过，当时外界尚无法证实金正恩说法的可靠性。</p>
+<p>
+而此次透露消息的韩国官员也说，目前并没有直接证据表明朝鲜已经成功地将核弹头装载在弹道导弹之上。该官员拒绝透露韩国方面此轮评估究竟进行了哪些变更。</p>
+<p>
+美国国防部发言人戴维斯(Jeff Davis)在周二的新闻通气会上表示，美国已经注意到朝鲜声称具有此项能力，"我们也必须先采信这一说法；但是我们还没有看到朝鲜展示这样的导弹，所以我们没有必要赞同韩国方面的评估结果。不过我们也确实将他们所说的认定为一个威胁，需要认真对待。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19165801/19031779" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19031779_404,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="今年2月，朝鲜试射了一枚弹道导弹/火箭"></a>
+<p>今年2月，朝鲜试射了一枚弹道导弹/火箭</p>
+</div> <p>
+就在今年1月初，朝鲜进行了该国第四次核试验。此后，该国又陆续试射了多种型号的导弹。联合国安理会今年3月初全票通过了新一轮对朝制裁协议。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPtg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国：中国不能老拿“不干涉内政”说事儿</a>
 </h2>
 <p>
@@ -30,7 +101,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPk6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">百年相机老字号莱卡“咸鱼翻身”</a>
 </h2>
@@ -939,46 +1010,6 @@ rechts
 萨克森-昂哈特的社民党在上周六的党代会上还完成了领导层的新旧更迭。迄今的党主席和议会党团主席卡特琳·布德（Katrin Budde)因选举失利宣布辞职。51岁的利什卡（Burkhard Lischka)以96%的选票高票当选新的党主席。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOwv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：说出自己难以启齿的话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）阿尔及利亚作家桑萨尔（Boualem Sansal ）可称得上是个成功的作家。他的小说从语言和心理上反映了阿尔及利亚社会的日常生活，拥有广泛的读者。他半年前出版的小说《2084》已成为销售量最大的法语小说之一。仅书的题目"2084"就以其对世界末日的暗喻吸引了众多购买者。人们马上会想起乔治·奥威尔（George Orwells ）的经典作品《1984》，这本写于1948年的小说描绘了世界在"未来"的1984年的黑暗前景。</p>
-<p>
-现实自然与虚构有所不同，与奥威尔笔下令人悚然的未来相比，1984年的世界显然要宽松平和得多。或许人们可以因此希望《2084》的预言也不会成为现实。作者桑萨尔描绘了一个伊斯兰主义信仰独裁统治下的世界：世俗、多元及秩序的相对性不复存在，取而代之的是对唯一的、充满妒意的神的膜拜。</p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19162149/18860931" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18860931_404,00.jpg" alt="Buchcover Boualem Sansal 2084 La fin du monde "></a>
-
-</div> <p>
-<b>伊斯兰恐惧？</b></p>
-<p>
-《2084》为什么会成为畅销书？人们的兴趣是来自对末日的莫名兴奋、还是法国人隐藏的种族主义或是对伊斯兰教的恐惧？抑或是查理周刊事件和巴黎恐怖袭击所引起的神经质紧张？还是媒体的人为炒作？答案没有人知道。联想到此前威勒贝克（Michel Houellebecq）的小说《臣服》（Soumission，同样虚构地描述对伊斯兰统治的恐惧）获得的成功，或许可以说，在多元文化混杂共处这一点上，法国人比德国人要悲观许多。</p>
-<p>
-作为德国人只有感到庆幸的份儿。谁会想到德国居然是一个乐观主义者的国度？直到今天大多数人仍坚信，让几十万穆斯林融入德国社会是能够做到的。多元文化主义的信徒会大声说：来的并不是什么"穆斯林"，而是"人"。不错，但只说对了一半，这些人同时也是穆斯林。他们心里想的是什么？他们如何看我们这个开放的社会，如何看德国人对文化多样性的态度？说实话，我们并不知道。我们自恃对世界的开放态度，对文化差异和族群融合的礼赞，这是对现实的客观反映吗？还是仅仅是一厢情愿的幻像？我们还没有答案。</p>
-<p>
-<b>噩梦重来？</b></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19162149/18428375" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18428375_404,00.jpg" alt="Knipp Kersten Kommentarbild App" title="评论作者Kersten Knipp"></a>
-<p>评论作者Kersten Knipp</p>
-</div> 
-<p>
-作家桑萨尔知道--至少他认为自己知道答案。曾获得德国书业和平奖的桑萨尔生于1949年，生活在阿尔及利亚。他不仅在小说里提出警告，在新一期的德国《时代》周报，萨纳尔也明确地发出了警示。他表示，如果自己不是穆斯林的话，在西方就无法倡言自己的观点。在这一期《时代》周报上，正是桑萨尔和女律师阿特斯（Syran Ateş）以及生活在奥地利的土耳其裔伊斯兰学者阿斯兰（Ednan Aslan）这三位穆斯林发出了同样的警告：警惕欧洲的伊斯兰化。</p>
-<p>
-德国人依然充满乐观：让（少数）穆斯林们自己悲观去吧。这是不愿重温噩梦，还是一种巧妙的分工--以便在复杂的政治环境下说出难以启齿的话？或许这证明了多元文化的尝试总体上还是成功的，而穆斯林也是其最尖锐的自我批评者？然而如果大家得不出这样的印象，即在一些问题上的批评立场不是以民族界限划分的，这个多元文化社会岂不更加成功？</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

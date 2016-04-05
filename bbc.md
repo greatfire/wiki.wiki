@@ -21,7 +21,7 @@
 </h2>
 <p>泄露各国名人政要亲属财富状况的"巴拿马文件"不断发酵，冰岛总理贡劳格松宣布辞职，成为此次风波中首位下台的政府首脑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160405_vitamin_d_heals_heart" target="bbc-mirror">健康：维他命D可以帮助“修补破损的心脏”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>郭伯雄是解放军中被调查的职务最高、资历最深的一位军官。他被控直接和通过家人收受贿赂，数额特别巨大。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_chian_north_south_korea_tour" target="bbc-mirror">韩媒称52家“南北通吃”中国旅行社被停签</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在抗议升级为骚乱后，警察周一向示威村民开枪并导致4人死亡。最新报道称，孟加拉警方已于周二以破坏和攻击罪名起诉了数千名示威村民。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_pakistan_pm" target="bbc-mirror">巴拿马文件：巴基斯坦总理谢里夫之子为离岸公司辩护</a>
 </h2>
