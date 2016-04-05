@@ -116,7 +116,7 @@
 </h2>
 <p>近年来，间歇性禁食却越来越受热捧，“金刚狼”和“卷福”都是推崇者，他们相信这会使人更加的苗条和健康。但也有人认为，对于管不住嘴的多数人，这根本就没有可行性。                Gary Taxali                                                    Gary Taxali                                                            Gary Taxali                                        马克·马特森(Mark Mattson)是...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160404/c04china/" target="nyt-mirror">中国碳排放已提前达到峰值？疑问尤存</a>
 </h2>
