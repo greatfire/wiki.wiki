@@ -33,7 +33,7 @@
 </h2>
 <p>在抗议升级为骚乱后，警察周一向示威村民开枪并导致4人死亡。最新报道称，孟加拉警方已于周二以破坏和攻击罪名起诉了数千名示威村民。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_pakistan_pm" target="bbc-mirror">巴拿马文件：巴基斯坦总理谢里夫之子为离岸公司辩护</a>
 </h2>
