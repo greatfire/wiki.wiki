@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160405_fooc_migrants_new_routes" target="bbc-mirror">记者来鸿：难民潮巴尔干受阻寻路北上</a>
+</h2>
+<p>欧洲“巴尔干通道”被切断，仍有大量难民进入塞尔维亚。滞留的难民仍在等待机会，寻路进入西欧。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_bangladesh_power_plant_clash" target="bbc-mirror">中资孟加拉电厂遭遇村民抗议 多人伤亡</a>
 </h2>
 <p>在抗议升级为骚乱后，警察周一向示威村民开枪并导致4人死亡。最新报道称，孟加拉警方已于周二以破坏和攻击罪名起诉了数千名示威村民。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_us_philippines_exercise" target="bbc-mirror">美国菲律宾在南海举行年度军事演习</a>
 </h2>
 <p>美国和菲律宾开始在南海举行年度军事演习，双方大约有8000多士兵参与。菲律宾官员强调，这次演习并不是针对中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_cr_shendawei_china_politics_wrong_estimate" target="bbc-mirror">点评中国：沈大伟对中国政治制度的错误估计</a>
-</h2>
-<p>沈大伟先生于2016年3月发表了新书《中国的未来》，除了再次重申“我没有在预测中国或是中国共产党会崩溃”外，他对中国制度有了一些新的提法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
