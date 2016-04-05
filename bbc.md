@@ -51,7 +51,7 @@
 </h2>
 <p>英国国会议员对政府在外交中的人权工作提出批评，指责官员们在与中国，沙特和埃及的关系中重视贸易和安全放，却忽视人权问题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_indonesia_plane_crash" target="bbc-mirror">印尼雅加达机场跑道上两架飞机擦撞</a>
 </h2>
