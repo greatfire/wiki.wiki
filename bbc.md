@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_china_link" target="bbc-mirror">视频：巴拿马文件涉及中国高层领导人亲属</a>
+</h2>
+<p>从名为莫萨克·冯赛卡的巴拿马法律服务公司泄露出来的文件显示，中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_usa_election_republican_candidates" target="bbc-mirror">美国大选观察：共和党能否“弄掉”特朗普？</a>
 </h2>
 <p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
@@ -87,19 +93,19 @@
 </h2>
 <p>巴基斯坦当地媒体引用巴拿马文件中泄漏的内容称，谢里夫的三个孩子与离岸公司有关联。反对党已要求对谢里夫家族“隐藏在海外的财产”进行调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_ex-new_zealand_premier_clark_un" target="bbc-mirror">新西兰前总理克拉克将参选联合国秘书长</a>
 </h2>
 <p>新西兰前总理海伦·克拉克（Helen Clark）宣布竞选联合国秘书长，从而结束了此前长达几个月的猜测。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160405_panama_papers_sanctioned_clients" target="bbc-mirror">巴拿马文件：莫萨克·冯赛卡律所“协助被制裁企业”</a>
 </h2>
 <p>多份文件显示，在当前这次大规模资料外泄事件中心的巴拿马法律服务公司曾协助遭受国际制裁的客户。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_protesters_iceland_pm" target="bbc-mirror">巴拿马文件：示威者呼吁冰岛总理辞职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_papers_china_leaders" target="bbc-mirror">巴拿马文件：中国领导人家族利用“避税天堂”</a>
 </h2>
 <p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_vid_new_kim_philby" target="bbc-mirror">视频：英国著名的双面间谍菲尔比的旧视频曝光</a>
-</h2>
-<p>英国最著名的双面间谍菲尔比的从未被曝光的视频面世，菲尔比在视频中讲述自己双面间谍的生涯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
