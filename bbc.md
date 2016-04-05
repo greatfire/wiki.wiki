@@ -27,13 +27,13 @@
 </h2>
 <p>中国商务部宣布，为执行联合国有关朝鲜的决议，禁止从朝鲜进口黄金和稀土，也不准许向其出口飞机燃油和用于制造火箭燃料的其他石油产品。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_china_users_criticize_panama" target="bbc-mirror">“巴拿马文件”遭审查 中国网友说了啥？</a>
 </h2>
 <p>自从有关中国现任和前任领导人家属涉及“巴拿马文件”的报道发表以来，中国的社交媒体审查者很快就开始屏蔽相关的内容。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_qingming_shanghai_ash_house" target="bbc-mirror">中国上海墓价贵 郊区商品房变“私人墓园”</a>
 </h2>
