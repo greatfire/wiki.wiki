@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPTb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">记者的欢笑 富人的冷汗</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《南德意志报》的编辑们回想起获得有关注册离岸公司文件的那一天，他们觉得可以称得上是职业生涯中最幸运的一天。当然了，哪个记者不想在从业过程中"搞个大新闻"呢？特别是像"巴拿马文件"这种明显会产生长期深远影响的事件。对于所有参与这一新闻调查的记者而言，都是一次不同寻常的经历。</p>
+<p>
+<b>确保安全</b></p>
+<p>
+《南德意志报》的记者和其它几家媒体的同仁一起，花费了一年的时间悄悄地对这些文件进行分析调查。《南德意志报》新闻调查部的奥尔伯迈尔（Frederik Obermaier）在接受sueddeutsche.de采访时说，不让谈工作，这对记者来说挺难的。为了防止遭到黑客袭击，这些调查记者们使用的电脑都不联入互联网。他们使用的服务器和电脑都安放在一个封闭的房间，只有参与调查项目的人员才有权进入。</p>
+<p>
+奥尔伯迈尔说："总编和清洁工也不能进来。这个房间是整整一年后才重新获得打扫。"调查记者们定期举行碰头会，交换信息，有时候在华盛顿，有时候在伦敦，但都只限于小范围的碰面。另外记者们还利用网上一个不公开的论坛交流信息。</p>
+<p>
+<b>海量信息</b></p>
+<p>
+这项调查工作最开始最大的困难就是如何处理如此之大的信息。2013年离岸解密涉及的信息内容总量高达260GB，而这一次"巴拿马文件"的信息甚至是其10倍，达到2.7TB，包含1150万个文件。</p>
+<p>
+由于信息量巨大，《南德意志报》的编辑们决定联系国际调查新闻联合会（ICiJ）一起参与这个项目。最终来自80个国家的近400名记者共同投入参与到这个项目中来。这些文件按照不同的地理区域分配给不同国家和地区的记者们进行分析。信息分析的方式其实比较简单，记者们列出一个人名列表，然后相对应地在数据中查找相关信息。</p>
+<p>
+<b>金钱灰区</b></p>
+<p>
+《南德意志报》方面称，这些海量数据来自一位匿名人士。但也有消息称，位于巴拿马的法律服务公司莫萨克暦肴ǎ∕ossack Fonseca）遭到黑客袭击，超过215000家离岸公司涉及的包括电子邮件、文书、账户结单、护照复印件等等在内的大量信息被盗。</p>
+<p>
+莫萨克暦肴ǚ煞窆就澜?4000家银行、服务公司合作，其中1200家地处瑞士。而瑞士因为为富人提供财富信息保护形成避税的可能而一再成为媒体关注的焦点。</p>
+<p>
+现在媒体公布的调查结果正是要唤起各国相关机构采取行动。澳大利亚、新西兰和以色列纷纷开始着手调查是否本国公民或者相关公司是莫萨克暦肴ǚ煞窆镜目突АＥ餐ひ挡砍ぢ矶骼嫉拢?Monica Maeland）要求挪威DNB银行在整桩事件中扮演的角色做出书面解释。DNB银行承认，为大约40名客户在塞舌尔群岛成立注册离岸公司过程中提供了帮助。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPSg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“纳粹名画”将在德国、瑞士展出</a>
 </h2>
 <p>
@@ -53,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPPR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">SIPRI：全球军费开支4年来首次再升</a>
 </h2>
@@ -942,86 +973,6 @@ rechts
 余若薇说，《基本法》廿三条未本地立法，但特区政府手上有《公安条例》，加上行政手段，包括拒绝政治团体的公司注册申请，拒绝代邮有"自治"、"勇武抗争"等字眼的候选人宣传单张，随时删减例如"国立"等名称，又有鸟笼选举制度的优势，"执政者仍感到威胁，只能说是一个害怕人民的虚弱政权。简单一句，要人心回归，从来不是靠法律"。</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOfr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国核能“走出去”　官媒称赞核安全</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在第四届核安全峰会上，中国《中美核安全合作联合声明》中承诺，将不断致力于防止恐怖分子、犯罪分子以及其他非授权行为体获取核及放射性材料。</p>
-<p>
-"核恐怖主义是全人类的公敌，核安全事件的影响超越国界，"中国国家习近平说道。"没有哪个国家能够独自应对，也没有哪个国家可以置身事外。"他呼吁各国"努力打造核安全命运共同体"。</p>
-<p>
-中国官方新华网报道说，习近平出席华盛顿核安全峰会，带去的是中国在核安全领域内出色的成绩单：中国重要核材料"一克不少、一件不丢"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E5%BD%93%E5%BF%83%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E6%9C%89%E6%A0%B8%E6%9D%90%E6%96%99/a-19159875" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会：当心恐怖分子有核材料</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>核安全峰会在联合声明中发出警告，指出，核材料落入恐怖分子的危险增高。奥巴马表示，各方须继续努力，防止核恐怖主义。 (02.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%85%B3%E6%B3%A8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E4%B8%8E%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-19159645" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 关注朝鲜半岛与恐怖主义</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在周五的核安全峰会上，与会各国讨论了如何防范恐怖分子获得危险的核材料。峰会的另一个重点则是朝鲜核问题。而在峰会进行期间，朝鲜方面则继续挑衅。 (01.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会首日聚焦朝核问题 美中互有让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第四届国际核安全峰会首天，朝鲜核问题尤其成为东亚各国领导人与东道主奥巴马总统会谈的主题。美中两国元首达成协议，深化核安全合作；中国专家称，在朝鲜半岛问题上，美中分歧依旧，但两国领导人此次明显互有让步。 (01.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BC%9A%E6%99%A4%E4%B9%A0%E8%BF%91%E5%B9%B3/a-19157026" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 奥巴马会晤习近平</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四在美国首都华盛顿召开的核安全峰会上，美国总统先与日本、韩国的首脑进行了会晤，协调对朝鲜的立场。紧接着，奥巴马还和与会的中国国家主席习近平进行了会谈。 (31.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A-%E7%9C%8B%E7%82%B9%E9%80%90%E4%B8%AA%E6%95%B0/a-19153114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会 看点逐个数</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四的核安全峰会上，朝鲜核问题、如何避免核材料落入恐怖分子手中等成为重点话题。另外，峰会期间的奥习会和俄罗斯缺席也受到关注。 (31.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>新华网报道称，中国致力于开发利用核能，弥补能源需求缺口，应对气候变化挑战。中国是核电发展最快的国家，同时保持着良好核安全纪录。</p>
-<p>
-目前，中国大陆在运核电机组30台，位于美、法、俄之后居世界第四；在建机组24台，居世界第一位。</p>
-<p>
-1月，中国核能行业协会公布，去年共有6台核电机组正式投入商业运行。去年核电占全国累计发电量的3.01%。28台商业运行核电机组继续保持安全稳定运行。</p>
-<p>
-去年中国庆祝核工业60周年的官方网站上称，中国在引进国际先进技术的同时，积极推动核出口。"向美国、日本、韩国等供应核燃料，为巴基斯坦和阿尔及利亚建造核电站及实验堆，向加纳等多个发展中国家出口微型反应堆。"</p>
-<p>
-中国官媒报道称，去年10月，中法在伦敦签订协议，一起投资兴建英国欣克利角C核电项目。"这是中国核能企业首次进入核电强国林立的欧美高端市场。"在此之前，中国广核集团宣布，与捷克能源集团就核能和其他清洁能源产业深度合作。</p>
-<p>
-中国核能行业协会还列举了2015年与其它国家的核合作项目。去年11月，中广核与罗马尼亚国家核电公司签署"切尔纳沃德核电厂3/4号机组项目"开发谅解备忘录。中国还与阿根廷核电公司正式签署阿根廷重水堆核电厂商务合同、压水堆核电厂框架合同。中国-中东欧领导人第四次会晤期间，中国核工业集团公司与斯洛伐克VUJE公司签署了"核燃料循环产业链"的合作谅解备忘录。去年12月，习近平在访问南非期间，国家电力投资集团与南非核能集团签署项目管理合作协议。</p>
-<p>
-中国社科院研究员陶文钊向《南华早报》表示，中国在海外监管的核项目更容易成为恐怖主义的目标，原因是当地缺乏处理和材料的相关知识与经验。</p>
-<p>
-《中美核安全合作联合声明》还指出，位于北京的核安全示范中心于3月18日投入使用。该示范中心"不仅可满足中国国内的核安全培训需求"，还可"为地区伙伴及其他国际人士举办培训课程"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
