@@ -17,6 +17,127 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPVH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">离岸公司不违法，但涉嫌违法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）最近曝光的巴拿马离岸公司丑闻让世人有机会了解总共21万4千家这样的"离岸公司"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BB%BB%E5%87%AD%E5%AF%86%E4%BB%B6%E9%97%B9%E7%BF%BB%E5%A4%A9-%E4%B8%AD%E5%9B%BD%E5%B0%B1%E5%BD%93%E6%B2%A1%E7%9C%8B%E8%A7%81/a-19164144" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">任凭密件闹翻天 中国就当没看见</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>轰动全球、被称作史上最大离岸揭秘的“巴拿马文件”中，有关中国的内容受到关注，中国当局的大举审查和官媒的反应更是引起围观。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E7%9A%84%E6%AC%A2%E7%AC%91-%E5%AF%8C%E4%BA%BA%E7%9A%84%E5%86%B7%E6%B1%97/a-19164175" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">记者的欢笑 富人的冷汗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于《南德意志报》而言，调查“巴拿马文件”恐怕是该报有史以来开展的最大规模的调查项目。对于所有参与这项调查的记者而言都是职业生涯中的一个大事件。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E6%89%B9%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89%E9%80%83%E7%A8%8E-%E6%94%BF%E8%A6%81%E6%98%8E%E6%98%9F%E7%9A%86%E4%B8%8A%E6%A6%9C/a-19161819" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大批密件曝光逃税 政要明星皆上榜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>被称为“史上最大离岸揭秘”的“巴拿马文件”披露大批政治家和名人在逃税天堂的秘密财富，其中包括中国国家主席习近平的家人、俄罗斯总统普京的亲信和影星成龙。
+(04.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+这类公司也经常被称为"信箱公司"，类似汉语语境里的"皮包公司"。之所以有信箱公司的名称，因为它们经常真的除信箱之外什么都没有，但信箱的作用却非同寻常。一家公司有了信箱才能申请公司所在地，而该公司则依据当地法律在当地纳税。</p>
+<p>
+这样做的好处在于，如果公司来源国的税率高于离岸公司所在的国家，就可以少交税节省资金。另一个好处，离岸公司可委托其他人代管，而财产的主人则可不必露面。此外还有隐蔽资金流动的好处，而这一点为洗钱提供便利。</p>
+<p>
+<b>有离岸公司的人便是罪人？</b></p>
+<p>
+不是。在海外有离岸公司，即便这样的公司是一个"信箱公司"，也并非等同于违法。但专家会问，设立这样一个公司的意图何在？绿党欧洲议会议员基戈尔特（Sven Giegold）认为，"之所以这样做，是因为在本国有事要隐瞒。"</p>
+<p>
+当一家公司在本国赚取了盈利却不缴税时，便出现了违法现象，即偷税漏税。根据全球普遍实施的所得税原则，必须在公司所在国缴纳税赋。</p>
+<p>
+<b>离岸公司的主人都是富人？</b></p>
+<p>
+未必。理论上每个人都可以开一个离岸公司，但用处不大，因为职员拿到的工资都是扣除了税务的，只有在他们有了额外的资本盈利时，而且盈利的规模很大，才有必要开一家离岸公司，因此低收入阶层很少有人开设这样的公司。</p>
+<p>
+基戈尔特认为，只有对本国银行以及法制体系完全失掉信心的人，才会动开设离岸公司的念头。</p>
+<p>
+其实，通过巴拿马泄密文件我们首先知道的内容仅限于，一些顶尖运动员以及政治家同信箱公司有关。税务局现在增添了新任务，即查看那些在巴拿马暴露有信箱公司的人是否在本国报税时做了交待，他们的盈利是否已经纳税。基戈尔特认为，就他所了解的在巴拿马文件里提及的欧洲名人，大多没有这样做。</p>
+<p>
+巴拿马泄露文件曝光后，西班牙和奥地利的税务人员已开始调查。</p>
+<p>
+美国在打击偷税漏税领域的经验是，同美国公司有业务联系的瑞士银行必须向美方提供商务伙伴的信息。这事实上远远不够，因为可以将资金挪到比如巴拿马。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19164279/18845152" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18845152_401,00.jpg" alt="China Internethandel Alibaba Taobao Tmal" title="阿里巴巴的成就中也有离岸公司的一份功劳"></a>
+<p>阿里巴巴的成就中也有离岸公司的一份功劳</p>
+</div> <p>
+<b>中国法律承认离岸公司吗？</b></p>
+<p>
+中国法律没有严格界定离岸公司的地位。但中国很多企业由离岸公司控股，很多商人利用离岸公司返程投资，很多企业被离岸公司并购。</p>
+<p>
+许多国有企业其中包括中国银行、国家电网、中国移动、中国联通、中国电信、中石油、中海油等都有离岸公司。不仅如此，百度百科有关的词条甚至写道，它们中"几乎无一不是通过在离岸法域设立离岸控股公司的方式而实现其巨大的成功和跨越的"。众多的民营企业如新浪、网易、搜狐、盛大、百度以及阿里巴巴都是利用离岸公司的渠道和其金融工具在进行商业操作。</p>
+<p>
+在外汇管制的中国，离岸公司充当的角色更多是转口贸易及其银行账户收款，它可在银行开设离岸帐户，汇款自由，从而规避了外汇管制。因此，离岸公司对中国企业和个人带来的最直接好处就是极为方便的资金运作和超低的税赋成本。</p>
+<p>
+中国有哪些个人利用这一工具呢？百度百科告诉人们，"从离岸注册的实际看，设立人主要为高收入阶层，主要有企业家、商人、高级管理人员、演员、作家、发明家、工程师、知识产权所有人、财富继承者以及律师和医生等专业人士。个人注册离岸公司多是为了进行投资、税收以及移民的筹划，而离岸公司正满足了办理这些事务隐私以及安全保密的要求。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IPW8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民就地申请庇护 遣返受阻</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周一（4月4日）首批202名非法移民从希腊被遣送回土耳其。然而仅一天之后，遣返行动就陷入停滞。据希腊国家电视台ERT和德广联报道，周二没有难民从希腊的莱斯沃斯岛（Lesbos）和齐欧斯岛（Chios）被送往土耳其。</p>
+<p>
+希腊当地政府官员表示，这与难民们改变了"策略"有关：几乎所有滞留在岛上的难民都突然提交了庇护申请。此前大多数人都希望能继续前往欧洲中部，而没有在希腊申请庇护。</p>
+<p>
+希腊官员表示，即便启动快速处理程序，也需要数天时间。之后，那些申请被拒的难民才能被遣返土耳其。目前当地处理避难申请的办案人员不足，也造成了拖延。 </p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19164332/19163552" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163552_404,00.jpg" alt="Griechenland Lebos Migranten aus Pakistan Rückführung Türkei" title="莱斯沃斯岛上的难民宿营地"></a>
+<p>莱斯沃斯岛上的难民宿营地</p>
+</div>
+<p>与此同时，仍有难民继续从土耳其偷渡至希腊。希腊难民危机指挥部称，周一至周二上午，又有225名难民从海上到达希腊岛屿，前一天到达的人数为339人。</p>
+<p>
+另据希腊Skai电视台报道，齐欧斯岛上约有100多名申请庇护无望的难民"失踪"，报道称这些大多来自阿富汗的难民于上周五逃出收容营，希望逃避被遣送回土耳其的命运。但当地警方否认了这一说法。周一，希腊海岸警卫队和欧盟边境人员将66名无法获得庇护的难民从该岛遣送回土耳其。</p>
+<p>
+在希腊与马其顿交界的伊多美尼（Idomeni）和港口城市比雷埃乌斯（Piräus），难民聚集的临时营地的情况依然没有好转。两地分别有5000和12000名仍希望继续前往中欧的难民，尽管当地政府再次呼吁难民自愿前往正规的难民收容所，但相应者寥寥。据希腊官方的估计，自巴尔干路线被关闭后，有52000名难民滞留希腊境内。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPTb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">记者的欢笑 富人的冷汗</a>
 </h2>
 <p>
@@ -84,7 +205,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPPR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">SIPRI：全球军费开支4年来首次再升</a>
 </h2>
@@ -908,71 +1029,6 @@ rechts
 <p>
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOkH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本潜艇15年来首次停靠菲律宾港口</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）共同社报道称，周日（4月3日），这艘训练用潜艇"亲潮"号与护卫舰"有明"、"濑户雾"进入菲律宾吕宋岛苏比克港。此次行动是反潜直升机及侦察机飞行员自卫官航海练习的一环。</p>
-<p>
-路透社报道称，这艘日本海军最新、最大的潜艇之一在两艘护卫舰陪同下，驶入苏比克海湾的前美国海军基地。</p>
-<p>
-日本海上自卫队第1练习潜水队司令吉野宏昭（Hiraoki Yoshino）向媒体记者表示："这只是演练，主要目标是培训军官。我们没有任何信息要传递给任何国家。"他补充说，此次停靠访问旨在加强日本与菲律宾之间的信任。</p>
-<p>
-吉野宏昭表示："周边国家的潜艇活动日渐活跃，必须进一步提高反潜作战能力。"他说，军官接受了以潜艇为对象的更接近于实战的训练。</p>
-<p>
-共同社报道称，除潜艇外的两艘护卫舰将于6日离港，穿过南海驶向越南的金兰湾。日本方面试图通过在菲律宾和越南两国靠港，显示出与在南海问题上和中国陷入对立的这两国加强关系，以此牵制中国。</p>
-<p>
-中国对几乎整个南中国海声称拥有主权。每年经由南中国海的商船贸易额达5万亿美元。文莱、马来西亚、菲律宾、越南和台湾也提出主权要求。</p>
-<p>
-菲律宾和美国周一（4月4日）将开始军事演习，包括从假想敌手中模拟收复南中国海岛屿。分析认为，该演习可能令中国不满。</p>
-<p>
-共同社报道称，日本政府正在强化与菲律宾的防卫合作关系，4月下旬防卫相中谷元将出访该国。预计将签署向菲军提供海自TC-90练习机的租赁协议，用于该国在南中国海的警戒监视活动。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOid?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：“自愿”失踪可以，自愿港独违法？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾前立法委员、民进党中常委陈昭南在台湾《风传媒》发表文章《两岸关系拼比的是民主自由不是经济！》，认为类似促习近平辞职公开信事件若发生在台湾，顶多可能会在网上流传几天，但是在中国却是天大地大的忤逆叛乱罪，致20余人"失踪"。今天，台湾转型正义正在风起云涌，千万种国家暴力机器侵犯人权的类似案例真相终会被一一挖掘出来。可是中国却还正在继续发生中。陈昭南说，"因为是中国的不民主，更因为是中国的反人权，是因为中国无限制的国家暴力，所以我不愿意被中国统治，所以我不支持统一"。</p>
-<p>
-陈昭南认为，族概念的形成是基于命运与希望共同彼此紧系的一种自然感情。"为了追求中国统一而要求人民必须牺牲'民主'与'人权'，这是反人性的；为了复兴中华，人民就无可选择的要去接受至高无上的威权领导与暴力统治，这更是法西斯的妖魅魔咒！"他还认为，中共力行"中国化"更甚于台湾千百万倍，共产党的恐怖统治还是比国民党强了20倍。</p>
-<p>
-<b>失去自愿说话的权利</b></p>
-<p>
-香港《信报》发表评论《李波启示录》，作者王岸然指出，中共的运作有着类似黑社会的伦理关系，铜锣湾书店事件主角之一李波回到自由地区也不敢行使自由权利，并不奇怪。李波与桂民海事件的最大问题是，强国公安居然跑到境外拉人绑架，即是侵犯泰国的主权；绑架英国和瑞典的公民，自然也侵犯了"一国两制"之下的香港主权，这才是港人最介怀的地方，也是中共最难处理的地方。</p>
-<p>
-王岸然认为，说李波是"被迫的自愿"，人人皆明白。极权政体扭曲人性，中国自己就有"文革"的经验，人人都失去自愿说话的权利。斯大林在清洗政敌之时，哪怕有战功的将领、国家英雄，都要自愿公开认错，要求苏共像杀狗一样把自己杀掉，而斯大林也真的这样做，背后的运作不外乎是有亲人的性命在苏共手上。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19161263/19028597" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19028597_401,00.jpg" alt="China Hongkong vermisste Verlagsmitarbeiter" title="侵犯了一国两制之下的香港主权，这才是港人最介怀的地方"></a>
-<p>侵犯了"一国两制"之下的香港主权，这才是港人最介怀的地方</p>
-</div> <p>
-<b>"自古以来"如何自圆其说？</b></p>
-<p>
-中共官方称香港"自秦朝以来就一直是中国的领土"，香港《热血时报》发表文章《因曾是罗马帝国一部份，所以英国该回归意大利》，作者LadyKylie称其论点荒谬，质问道：香港在秦朝时是在"中国"版图，那为什么由秦朝计，不由夏商周计？如果要由秦计起，那么那时西藏东突（新彊）等都不是在所谓"中国"的境内，那是否代表这些被中国入侵的小国可独立？台湾也不是在秦国版国，为什么"自古以来"台湾是"中华人民共和国的神圣领土"。而且，英治那百多年香港都不是中国的领土，何来的"一直"？</p>
-<p>
-作者说，然而即使不纠缠该在何时划分边界的问题，秦朝其实是"秦国"，根本用地理来把不同年代国家当成同一个拥有相同主权和领土的国家是历史无知；又如大宋是亡国后，取代之的所谓"元朝"其实是"蒙古帝国"。罗马帝国曾经是古代领土最广的国家之一，行省由欧洲跨越非洲大陆到中东，大英帝国尚未成形时国土南方大部分亦在罗马控制之下，那么英国是否要"回归"意大利？苏联在1991年解体之前控制东欧多国，那是否代表那些国家都不该／不可独立，要以后做俄罗斯的领土？</p>
-<p>
-<b>港独主张何罪之有？</b></p>
-<p>
-香港民族党宣布成立，目标是"建立独立自主香港共和国"，中国官方称其"严重违反国家宪法、香港《基本法》和现行有关法律"，敦促香港特区政府"依法处理"。公民党创始人余若薇在《明报》发表文章《究竟违反哪条香港法例》认为，香港法例保障言论和结社自由，尚未沦落到思想或言论入罪，港独或任何政治主张本身无违反香港法例；若为推动港独而诉诸武力，行为本身可能违法；推动合法事宜亦如是。</p>
-<p>
-余若薇说，《基本法》廿三条未本地立法，但特区政府手上有《公安条例》，加上行政手段，包括拒绝政治团体的公司注册申请，拒绝代邮有"自治"、"勇武抗争"等字眼的候选人宣传单张，随时删减例如"国立"等名称，又有鸟笼选举制度的优势，"执政者仍感到威胁，只能说是一个害怕人民的虚弱政权。简单一句，要人心回归，从来不是靠法律"。</p>
-<p>
-<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
