@@ -21,7 +21,7 @@
 </h2>
 <p>泄露各国名人政要亲属财富状况的"巴拿马文件"不断发酵，冰岛总理贡劳格松宣布辞职，成为此次风波中首位下台的政府首脑。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160405_vitamin_d_heals_heart" target="bbc-mirror">健康：维他命D可以帮助“修补破损的心脏”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
 </h2>
