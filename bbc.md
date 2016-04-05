@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_guo_boxiong_prosecution_military" target="bbc-mirror">郭伯雄涉嫌受贿案侦查终结 移送审查起诉</a>
+</h2>
+<p>郭伯雄是解放军中被调查的职务最高、资历最深的一位军官。他被控直接和通过家人收受贿赂，数额特别巨大。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_panama_papers_china_reax" target="bbc-mirror">中国：“巴拿马文件”捕风捉影 不作评论</a>
+</h2>
+<p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_uk_mp_china_rights" target="bbc-mirror">英国议员批评政府在与中国交往中忽视人权</a>
+</h2>
+<p>英国国会议员对政府在外交中的人权工作提出批评，指责官员们在与中国，沙特和埃及的关系中重视贸易和安全放，却忽视人权问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_indonesia_plane_crash" target="bbc-mirror">印尼雅加达机场跑道上两架飞机擦撞</a>
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
@@ -39,13 +57,13 @@
 </h2>
 <p>巴基斯坦当地媒体引用巴拿马文件中泄漏的内容称，谢里夫的三个孩子与离岸公司有关联。反对党已要求对谢里夫家族“隐藏在海外的财产”进行调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_ex-new_zealand_premier_clark_un" target="bbc-mirror">新西兰前总理克拉克将参选联合国秘书长</a>
 </h2>
 <p>新西兰前总理海伦·克拉克（Helen Clark）宣布竞选联合国秘书长，从而结束了此前长达几个月的猜测。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160405_panama_papers_sanctioned_clients" target="bbc-mirror">巴拿马文件：莫萨克·冯赛卡律所“协助被制裁企业”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
 </h2>
 <p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_aung_san_post" target="bbc-mirror">昂山将减少在缅甸新政府中负责的职位</a>
-</h2>
-<p>缅甸“全国民主联盟”领导人昂山素季将不会担任该国教育部还有电力与能源部部长的职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160404_press_review" target="bbc-mirror">英媒：中国倒退至“网格化管理”监控公民生活</a>
-</h2>
-<p>《金融时报》周一（4月4日）刊登报道说，中国正在全国推行“网格化管理”，以恢复近年来随着社会开放而在社区中渐趋减少的国家存在。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_us_philippines_exercise" target="bbc-mirror">美国菲律宾在南海举行年度军事演习</a>
-</h2>
-<p>美国和菲律宾开始在南海举行年度军事演习，双方大约有8000多士兵参与。菲律宾官员强调，这次演习并不是针对中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
