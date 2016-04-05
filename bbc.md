@@ -99,7 +99,7 @@
 </h2>
 <p>据韩国媒体报道，东北三省代办赴韩签证的123家旅行社中，有52家接到韩国政府通知，从4月16日起暂停代办签证。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_panama_papers_china_reax" target="bbc-mirror">中国：“巴拿马文件”捕风捉影 不作评论</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英媒4月5日中国相关报道除继续聚焦“巴拿马文件”内容外，也谈到IMF对中国风险的警告，以及中国担心师资队伍阴盛阳衰导致男生女性化的现状。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_indonesia_plane_crash" target="bbc-mirror">印尼雅加达机场跑道上两架飞机擦撞</a>
 </h2>
