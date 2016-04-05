@@ -21,7 +21,7 @@
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_bangladesh_power_plant_clash" target="bbc-mirror">中资孟加拉电厂遭遇村民抗议 多人伤亡</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>多份文件显示，在当前这次大规模资料外泄事件中心的巴拿马法律服务公司曾协助遭受国际制裁的客户。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_protesters_iceland_pm" target="bbc-mirror">巴拿马文件：示威者呼吁冰岛总理辞职</a>
 </h2>
