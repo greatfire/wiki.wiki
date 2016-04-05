@@ -57,7 +57,7 @@
 </h2>
 <p>又到清明。上海崇明等地郊区的一些平日空闲的商品房忽然有了人气。不过，房主不是来小住，而是为了“扫墓”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_world_reax" target="bbc-mirror">藏富密件曝光：西方急调查 东方称阴谋论</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_uk_mp_china_rights" target="bbc-mirror">英国议员批评政府在与中国交往中忽视人权</a>
 </h2>
