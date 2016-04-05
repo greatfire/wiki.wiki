@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPSg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“纳粹名画”将在德国、瑞士展出</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）古利特私人收藏的发现曾轰动一时。2012至2014年间，德国警方在艺术收藏家科内利乌斯·古利特（Cornelius Gurlitt）位于慕尼黑和萨尔茨堡（Salzburg）的住宅内发现了1500多件艺术品。其中有许多被怀疑是在纳粹统治期间通过非正当手段获取的所谓"被掠夺艺术品"，包括著名画家夏加尔（Marc Chagall）、利伯曼（Max Liebermann）、马蒂斯（Henri Matisse）和毕加索（Pablo Picasso）的作品。</p>
+<p>
+不少画作是古利特的父亲希尔德布兰特（Hildebrand Gurlitt）留下的遗产，身为艺术商的他曾在二战期间作为中间人为纳粹政权买卖艺术品。2014年5月科内利乌斯·古利特去世，他在遗嘱中将全部收藏赠与瑞士伯尔尼博物馆。</p>
+<p>
+今年冬季，从古利特家族藏品中精选出的一部分将在两个展览上与公众见面。波恩的联邦艺术展览馆（Bundeskunsthalle）和瑞士伯尔尼艺术博物馆（Kunstmuseum Bern）将合作推出两个同时举办的、内容上有不同侧重的特展。目的是展现专业人士对古利特收藏的最新研究进展，通过提供更多信息增加这一神秘"宝藏"的透明度。两家博物馆在一份共同声明中表示："广大公众应有机会一睹这些数量庞大的艺术品，并获得尊重历史事实和科学性的诠释。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19164118/18108538" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18108538_401,00.jpg" alt="Screenshot Camarote.21 Gurlitts Sammlung" title="收藏被曝光后轰动一时"></a>
+<p>收藏被曝光后轰动一时</p>
+</div> <p>
+此外策展方还希望人们不要忘记那些在纳粹时期受到迫害的艺术收藏家的命运。在波恩举办展览的一个目的就是为那些尚未确定其归属的艺术品进一步寻找线索。</p>
+<p>
+主持策划展览的专家分别是在伯尔尼的马蒂亚斯·弗雷纳（Matthias Frehner）和瓦伦蒂娜·罗卡特利（Valentina Locatelli）以及在波恩的莱恩·沃尔夫斯（Rein Wolfs）和阿尼斯卡·卢林斯卡（Agnieszka Lulinska）。人们还考虑在更多的城市举办这一展览，比如2017年在柏林的马丁·葛罗彼乌斯博物馆（Martin-Gropius-Bau）。</p>
+<p>
+"古利特案"于2013年被媒体曝光而引起轰动。为了澄清大批艺术品的来历，德国政府当年就成立了一个特别工作组，专门调查某些艺术品是否属于纳粹时期的"被掠夺艺术品"，并将它们归还合法拥有者或继承人。在所调查的500件艺术品中，迄今只有5件被确认为"被掠夺艺术品"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19164118/18889513" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18889513_404,00.jpg" alt="Symbolbild Provenienzforschung" title="物归原主谈何容易"></a>
+<p>物归原主谈何容易</p>
+</div> <p>
+今年3月中旬有关部门宣布，设在德国马格德堡（Magdeburg）的由文化遗产协调中心（Koordinierungsstelle für Kulturgutverluste）管理的"失落艺术资料库"（Lost Art Internet Database）将184件疑似被掠夺艺术品的信息收入该资料库，以期日后能解开这些珍宝的身世之谜。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPPR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">SIPRI：全球军费开支4年来首次再升</a>
 </h2>
 <p>
@@ -984,32 +1022,6 @@ rechts
 《中美核安全合作联合声明》还指出，位于北京的核安全示范中心于3月18日投入使用。该示范中心"不仅可满足中国国内的核安全培训需求"，还可"为地区伙伴及其他国际人士举办培训课程"。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOei?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时极端右翼团体不顾禁令举行集会引发骚乱</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）莫伦贝克区(Molenbeek)区长夏普曼斯（Françoise Schepmans）于周三表示，禁止极端右翼团体Génération Identitaire在莫伦贝克区举行"反伊斯兰"游行，因为此类抗议活动有可能导致暴力冲突发生。</p>
-<p>
-上周日，大约300名足球流氓在布鲁塞尔市中心的证券交易所广场上闹事，他们手拿标语，高喊"阿拉伯人去死"等反伊斯兰和反移民的口号。</p>
-<p>
-但昨天（4月2日），尽管官方下达了禁令，却仍有数百人前往莫伦贝克区参加"反伊斯兰"集会。警方在驱散集会人群时发生骚乱。一些抗议者向警方投掷垃圾桶和石块。警方临时逮捕了约100人，后来除了两人其余90多人全部获释。到了周六晚间事态已经平息。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19161020/19156851" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19156851_401,00.jpg" alt="Belgien Brüssel Molenbeek Festnahme Terrorist Salah Abdeslam" title="3月中旬，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）在莫伦贝克区落网。"></a>
-<p>3月中旬，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）在莫伦贝克区落网。</p>
-</div> <p>
-过去几个月，莫伦贝克区由于同带有伊斯兰背景的恐怖袭击相关而一再成为媒体关注的焦点。3月中旬，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）在莫伦贝克区落网。</p>
-<p>
-3月22日，布鲁塞尔机场和一处地铁站发生恐怖袭击。32人在爆炸中遇难，340人受伤。极端恐怖组织"伊斯兰国"宣布对这两起恐怖袭击案负责。 </p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
