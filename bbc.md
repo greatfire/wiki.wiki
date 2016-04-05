@@ -45,7 +45,7 @@
 </h2>
 <p>据韩国媒体报道，东北三省代办赴韩签证的123家旅行社中，有52家接到韩国政府通知，从4月16日起暂停代办签证。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_panama_papers_china_reax" target="bbc-mirror">中国：“巴拿马文件”捕风捉影 不作评论</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>大批示威民众聚集在冰岛首都雷克雅未克的国会大楼前，要求被指在一家离岸公司隐藏投资财富的冰岛总理下台。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_cameron_father_client" target="bbc-mirror">巴拿马文件：英首相卡梅伦家族用“避税天堂”</a>
 </h2>
