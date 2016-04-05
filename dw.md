@@ -17,6 +17,138 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPPR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">SIPRI：全球军费开支4年来首次再升</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）瑞典斯德哥尔摩和平研究所（SIPRI）最新发布的报告显示，去年一年全球用于军事目的的财政支出高达1.676万亿美元，同比增加了1%，占同期世界国民生产总值的 2.3%。过去4年间，也就是从2011年至2014年，全球军费开支呈下降趋势，但此前从1998年至2011年连续13年，各国购买军火的资金总和一直在上升。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/sipri%E5%85%A8%E7%90%83%E5%86%9B%E5%94%AE%E5%A4%A7%E6%B6%A8-%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E8%BF%91%E7%BF%BB%E7%95%AA/a-19064754" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">SIPRI：全球军售大涨 中国出口近翻番</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>瑞典斯德哥尔摩国际和平研究所（SIPRI）公布了国际武器交易的新数字。美、俄仍然主导着军售市场，分别占全球武器销售量的三分之一与四分之一。作为世界第三大军火输出国中国则大幅增加武器出口，同时侧重自主研发。 (22.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A0%94%E7%A9%B6%E5%85%A8%E7%90%83%E5%86%9B%E7%81%AB%E9%94%80%E5%94%AE%E5%B0%8F%E5%B9%85%E5%9B%9E%E8%90%BD/a-18915863" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">研究：全球军火销售小幅回落 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据斯德哥尔摩和平研究所（SIPRI）本周一公布的报告，全球100个最大的军工企业去年出售的军火价值4010亿美元，比前年减少1.5%。欧美军工企业仍占有约80%的全球市场份额，但俄罗斯军火销售增长强劲。 (14.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/sipri%E5%86%9B%E8%B4%B9%E6%8A%A5%E5%91%8A%E7%BE%8E%E5%9B%BD%E9%98%B2%E5%BC%80%E6%94%AF%E6%9C%80%E9%AB%98%E6%B2%99%E7%89%B9%E5%A2%9E%E9%95%BF%E6%9C%80%E5%BF%AB/a-18377744" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">SIPRI军费报告：美国防开支最高，沙特增长最快</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因为中国、俄罗斯加强军力以及在乌克兰冲突中东欧国家强化国防，2014年的全球军费有增无减。这是瑞典斯德哥尔摩国际和平研究所（SIPRI）周一发表的报告。 (13.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+该研究所在这份年度评估报告中也明确指出了地区性差别：军费上升幅度最大的国家位于东欧以及中东地区。叙利亚内战、也门的军事冲突以及乌克兰东部的危机为武器需求的增加奠定了基础。</p>
+<p>
+<b>美国军费开支仍遥遥领先</b></p>
+<p>
+虽然北美和西欧的军费去年继续回落，但美国仍然是全球军事开支最多的国家，并且遥遥领先。根据斯德哥尔摩和平研究所的报告，美国去年的军费开支约为5960亿美元（5230亿欧元），同比减少了2.4%，占全球军费开支总额的36%。</p>
+<p>
+排列在第二位的是中国，去年中国的军费支出为1890亿欧元；接下来是沙特阿拉伯，765亿欧元，以及俄罗斯583亿欧元。沙特的排名位于俄罗斯之前的原因是俄罗斯货币卢比贬值的幅度很大。</p>
+<p>
+德国2015年的军费开支为346亿欧元，从第8位降至第9位，被日本取代。</p>
+<p>
+在军火强国里，俄罗斯军费开支以7.5%的幅度上升比例最大，接下来是中国（7.4%）以及沙特（5.7%）。</p>
+<p>
+斯德哥尔摩和平研究所军费开支研究小组组长弗里曼（ Sam Perlo-Freeman）总结道，鉴于不可预见的政治与经济因素很难估测来年的发展趋势。在他看来，"一方面全球许多地区冲突的加剧为购买军火推波助澜，但另一方面，数据也明确显示了同过去多年军费开支迅猛增加进行决裂的趋势。"他认为，过去4年间军费开支回落也有石油价格低廉造成资金不足的因素。</p>
+<p>
+军事专家们的评估还包括，鉴于德国、法国以及英国的军费自2009年以来连续下降、而现在均先后宣布增加本国军费的事实，全球军费下降的总趋势可能会告一段落。英法德提升军费的背景是与极端伊斯兰暴力武装做斗争以及与俄罗斯的关系持续紧张。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IP1U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”之家属藏富的中国领导人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）1150万份文件涉及214000家离岸公司过去40年的纪录，而这些文件都来自位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）。</p>
+<p>
+莫萨克•冯赛卡的公司网站上提供英文、西班牙语和中文三种语言服务。公司简介中介绍： "如果您需要最合适的信息关于注册离岸公司，我们的专业技能和知识将成为你最好的商业盟友"。该公司还提到其优势之一是机构保密、技术不断升级。该公司在中国大连、杭州、宁波、青岛、上海、深圳、济南和香港设立办公室。</p>
+<p>
+《南德意志报》最先获得、"国际调查报道记者联盟（ICIJ）分享的"
+<a href="http://dw.com/zh/%E5%A4%A7%E6%89%B9%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89%E9%80%83%E7%A8%8E-%E6%94%BF%E8%A6%81%E6%98%8E%E6%98%9F%E7%9A%86%E4%B8%8A%E6%A6%9C/a-19161819">巴拿马文件</a>（Panama Papers）" 涉及全球约140名政要，其中12名是现任和前任
+<a href="http://dw.com/zh/%E8%97%8F%E5%AF%8C%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89-%E5%90%84%E5%9B%BD%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19162818">国家元首</a>。文件指出以下现任和前任中国领导人的家人或朋友在海外拥有秘密资产：中国国家主席习近平姐夫邓家贵、前总理李鹏之女李小琳、中国政协前主席贾庆林外孙女李紫丹以及原中共重庆市委书记薄熙来妻子谷开的法国生意伙伴多维尔（Patrick Henri Devillers）。</p>
+<p>
+法新社5日援引“巴拿马文件”报道称，文件涉及至少8名现任和前任中国政治局常委的家人。莫萨克•冯赛卡公司在中国设立的办公室比其他任何国家都多。</p>
+<p>
+英国《卫报》指出，莫萨克•冯赛卡的一项内部调查显示，中国人在其离岸公司所有者中占比最大，其次是香港。</p>
+<p>
+<b>陆媒未提中国领导人</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162432/19161656" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19161656_404,00.jpg" alt="Panama Papers" title="引起全球关注的“巴拿马文件”"></a>
+<p>引起全球关注的“巴拿马文件”</p>
+</div>
+<p>文件显示：2009年9月，邓家贵成为两家英属维尔京群岛空壳公司的独立董事和股东。这两家公司分别叫作"Best Effect Enterprises Ltd" 和"Wealth Ming International Limited"。莫萨克•冯赛卡帮助邓家贵取得前者的公司印章。目前未知两家公司的用途。当时，习近平是九名政治局常委之一。当习近平分别与2012年和2013年被任命为中共总书记以及国家主席时，邓家贵的这两家公司便被搁置。</p>
+<p>
+截至发稿，中国大陆媒体对"巴拿马文件"鲜有报道，并且主要将焦点集中在俄罗斯总统和冰岛总理的身上，没有提及有关中国领导人的文件内容。</p>
+<p>
+中国大陆媒体对"巴拿马文件"鲜有报道，仅有的报道也主要将焦点集中在俄罗斯总统、冰岛总理和球星梅西的身上，只字未提有关中国领导人的文件内容。在新浪微博上查询“巴拿马文件”，得到的结果也寥寥无几。<br><br>
+中国官媒《环球时报》5日发表社评《偷或编“巴拿马文件”者绝非等闲之辈》，文章写道：“非西方国家领导（包括已下台的）成为最受关注的被打击对象，而其中俄罗斯总统普京一“密友”洗钱10亿美元的爆料尤为突出，西方媒体或明或暗将此称为‘普京洗钱’，并同时挖出涉及普京的其他‘丑闻’。” “对普京这样的非西方领导人，只要‘有爆料’，假的也会被当成‘疑似真的’。”<br><br>
+《环球时报》还称，“互联网时代来自基层的这种‘大泄密’，对欧美有顶级影响力的机构和精英来说大体是安全的，对‘西方’更伤害不了什么。从长远看，它会成为西方意识形态联盟‘顺势而为’，打击非西方世界政治精英和关键组织的一种新手段。</p>
+<p>
+不少港台媒体报道了此事，并提及习近平的家人。香港《苹果日报》指出，邓家贵两家公司的登记地址为香港谢斐道。该报记者根据登记地址上门，发现该单位门口与一般住宅无异，并无张贴任何公司名称等资料，记者按门铃但无人回应，也听不到屋内有声响。邻居表示该单位是一般住宅，"平时好少见到，不过是有人住的。"</p>
+<p>
+台湾三立新闻报道称，在两岸三地的境外金融调查中，"国际调查记者联盟"与香港《明报》、台湾《天下杂志》及德国《南德意志报》合作，其中台湾部分有超过1.6万名客户，在海外注册境外公司。</p>
+<p>
+<b>李鹏的女儿和贾庆林</b><b>的外孙女</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162432/18503990" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18503990_404,00.jpg" alt="China Li Xiaolin" title="李鹏的女儿李小琳榜上有名"></a>
+<p>李鹏的女儿李小琳榜上有名</p>
+</div>
+<p>""国际调查报道记者联盟在其网站公布的“巴拿马文件”介绍，李小琳与丈夫刘智源是“Fondation Silo”基金的受益权所有人，这一位于列支敦士登的基金是一家于英属维尔京群岛开立的“Cofic Investments Ltd”公司的唯一股东，该公司成立之时，李鹏仍为中国总理。这对夫妇的瑞士律师告诉莫萨克•冯赛卡，“Cofic Investments Ltd”的资金来源是协助客户从欧洲出口向中国出口重型机械的利润。莫萨克•冯赛卡似乎不知道李小琳是中国前总理的女儿。这名瑞士律师特别提供了李的香港护照以进行相关背景审查，相关文件也以“刘李小琳”称呼她，由此可能使莫萨克•冯赛卡更难将李小琳和李鹏联系在一起。</p>
+<p>
+文件另外指出，贾庆林外孙女李紫丹在美国斯坦福大学读书时，已是"Harvest Sun Trading"有限公司的单一股东，该公司于2009年在英属维京群岛注册。文件显示，2010年12月，中国名表零售连锁集团亨得利创始人张瑜平将该公司以1美元的价钱转让给李紫丹。李紫丹同时也是另一家英属维京群岛注册公司"Xin Sheng Investments"的单一股东。这两家公司是两家在北京注册的咨询公司的母公司。由于李紫丹以英属维京群岛公司的名义持有这两家公司，其名字无需刊登在公开的注册文件上，由此使她的这些公司资产得以保密。</p>
+<p>
+<b>并非首次被提名</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162432/19162367" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19162367_404,00.jpg" alt="Deutschland Titelseite Süddeutsche Zeitung Panama Papers" title="《南德意志报》最先获得“巴拿马文件”"></a>
+<p>《南德意志报》最先获得“巴拿马文件”</p>
+</div>
+<p>"国际调查记者联盟"曾于两年前发表过一份调查报告，披露中国高层官员家属在海外拥有秘密资产。当时的报告指出，除了邓家贵和李小琳在海外注册有离岸公司外，前总理温家宝的儿子温云松和女婿刘春航、前任国家主席胡锦涛的堂侄胡翼时和已故领导人邓小平的女婿吴建常等人也榜上有名。据2014年的这份报告估计，2000年以来，中国流失到境外的资金至少有1万亿，甚至可能高达4万亿美元。具体路线难以追踪。</p>
+<p>
+追溯到更早的2012年，彭博新闻社（Bloomberg）也发表过一篇英文报道，题为"习近平富豪亲属揭示精英阶层财富"。报道称，时任中国国家副主席习近平的亲属拥有企业资产3.76亿美元，间接持有一家价值17.3亿美元的稀土企业18%的股份，以及一家技术企业2000万美元的资产。其中，彭博社追溯到的大部分资产归习近平的姐姐齐桥桥、其丈夫邓家贵和女儿张燕南所有。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IOwi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：什么是美国精神？</a>
 </h2>
 <p>
@@ -68,7 +200,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPKy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉民众抗议中国出资兴建电厂</a>
 </h2>
@@ -878,78 +1010,6 @@ rechts
 3月22日，布鲁塞尔机场和一处地铁站发生恐怖袭击。32人在爆炸中遇难，340人受伤。极端恐怖组织"伊斯兰国"宣布对这两起恐怖袭击案负责。 </p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔国际机场部分恢复使用</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，布鲁塞尔机场方面设置了一项"预先安检"，也就是说，在旅客进入机场大厅前，包括旅客和行李在内先要接收一次安全检查。而且机场也只是部分重新开放。</p>
-<p>
-布鲁塞尔机场负责人菲斯特（Arnaud Feist）表示，目前重新恢复的三条航线分别飞往葡萄牙南部城市法鲁、意大利都灵和希腊雅典。未来几天逐渐会有更多的航线复航。</p>
-<p>
-3月22日，布鲁塞尔恐怖袭击案发生后，布鲁塞尔扎文腾国际机场一直处于关闭状态。在机场和地铁站发生的恐怖袭击总共造成32人死亡。</p>
-<p>
-机场负责人菲斯特说，机场重新启用是"希望的标志"，"我们经历了比利时航空史上最黑暗的一段时间，现在重新完整恢复开放机场还需要正式的批准"。</p>
-<p>
-布鲁塞尔警方一名发言人提醒机场旅客至少要提早两个小时抵达机场接受安检。目前机场范围内的车辆行驶也受到限制。</p>
-<p>
-德国机场联合会（ADV）发表声明称，布鲁塞尔机场新设置"预先安检"的决定过于匆忙，并不合适被德国的机场采纳。联合会主席白塞尔（Ralph Beisel）说，安全风险只是被转移到机场大厅以外。在机场大厅门口排队等待接受安检的旅客受保护的条件更差。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ILNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两代生态农民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）陈欣荣（译音）绕到自己住家的后面，打开一扇栅栏门，闪身进入，即刻又关上，以防那些鸡、鹅跑掉。一条窄窄小道，绵延数百米，通往前方，左右两边都是蔬菜地，种着芦笋和豌豆等植物。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19148417/19148427" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19148427_404,00.jpg" alt="China Shanghai Straßenmarkt" title="上海一菜市"></a>
-<p>上海一菜市</p>
-</div> <p>
-陈欣荣是生态农民。他解释说，因为今年特别冷，豌豆苗看上去情况不妙。</p>
-<p>
-陈欣荣和妻子一起经营着这个小小的生态农场。两人都60岁出头。他们都是崇明人。崇明原来是个县，是长江上的一个岛，行车距上海一个半小时。</p>
-<p>
-陈欣荣告诉说，由于不使用农药，所以，一些作物病了，害虫完全毁坏了某些草莓株。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19148417/19148450" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19148450_404,00.jpg" alt="Gemüsemarkt in China"></a>
-
-</div> <p>
-几年前，陈欣荣原想退休的。岂料，儿子陈水均（译音）想到可以种植生态蔬菜、饲养家禽，岛上生产，上海销售，一说出来，举家同意。</p>
-<p>
-接受采访时，陈水均正坐在上海一个商务区的一个餐馆里，他一边挠着头，一边告诉说，生态种植对他来说非常重要。他说，他从小在农村长大，觉得生态农业才是出路，他认为，自己该向社会提供有价值的东西。</p>
-<p>
-陈水均在一家银行工作，生态农业不过是他的副业，是一种他所说的-业余爱好。他每几个月才去一次农庄，见父母一面。主顾们都是网购或通过多功能手机给他发信息，订购水果、蔬菜、蛋、禽。他则将订购信息转发给父亲。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19148417/19148442" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19148442_404,00.jpg" alt="Markt in China"></a>
-
-</div>
-<p>他告诉说，有时，他和妻子也去周末集市，寻求主顾，与他们结上关系。很多主顾后来也来岛上看农庄，了解自己所订的蔬菜、家禽的产地情况。</p>
-<p>
-拥有14亿人口的中国是世界上最大的食品市场。多年里，中国经常发生重大食品丑闻。与此有关，对健康食品和可信生产商的需求也相应增大。陈水均和他的父母正好符合这种需求。当然，两代人现在还无法由此挣上大钱。</p>
-<p>
-陈欣荣去年通过生态产品所挣的钱约值7000欧元。</p>
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
