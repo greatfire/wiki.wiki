@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160405_vitamin_d_heals_heart" target="bbc-mirror">健康：维他命D可以帮助“修补破损的心脏”</a>
+</h2>
+<p>一项研究显示，维他命D补充剂可以帮助心脏病人改善病情。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_china_nkorea_sanctions" target="bbc-mirror">中国宣布禁止从朝鲜进口煤炭和矿产</a>
 </h2>
 <p>中国商务部宣布，为执行联合国有关朝鲜的决议，禁止从朝鲜进口黄金和稀土，也不准许向其出口飞机燃油和用于制造火箭燃料的其他石油产品。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_china_users_criticize_panama" target="bbc-mirror">“巴拿马文件”遭审查 中国网友说了啥？</a>
+</h2>
+<p>自从有关中国现任和前任领导人家属涉及“巴拿马文件”的报道发表以来，中国的社交媒体审查者很快就开始屏蔽相关的内容。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>英媒4月5日中国相关报道除继续聚焦“巴拿马文件”内容外，也谈到IMF对中国风险的警告，以及中国担心师资队伍阴盛阳衰导致男生女性化的现状。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_indonesia_plane_crash" target="bbc-mirror">印尼雅加达机场跑道上两架飞机擦撞</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>欧洲“巴尔干通道”被切断，仍有大量难民进入塞尔维亚。滞留的难民仍在等待机会，寻路进入西欧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_bangladesh_power_plant_clash" target="bbc-mirror">中资孟加拉电厂遭遇村民抗议 多人伤亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_protesters_iceland_pm" target="bbc-mirror">巴拿马文件：示威者呼吁冰岛总理辞职</a>
 </h2>
 <p>大批示威民众聚集在冰岛首都雷克雅未克的国会大楼前，要求被指在一家离岸公司隐藏投资财富的冰岛总理下台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_cameron_father_client" target="bbc-mirror">巴拿马文件：英首相卡梅伦家族用“避税天堂”</a>
-</h2>
-<p>莫萨克冯赛卡泄露的文件显示，卡梅伦过世的父亲就曾利用过一种离岸贸易中最隐秘的手段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_story_taiwan_chiang" target="bbc-mirror">台湾讲古：“总统蒋公”去世的那一天</a>
-</h2>
-<p>1975年4月5日，许久已经没有出现在人们面前的蒋介石去世，当时他据称是87岁，接着台湾“举国悼唁”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
