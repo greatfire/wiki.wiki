@@ -39,13 +39,13 @@
 </h2>
 <p>海上自卫队正在就最大级别的直升机护卫舰“伊势”号首次停靠菲律宾吕宋岛苏比克湾并与美菲两国海军进行联合演习一事进行协调。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_paper_iceland_quits" target="bbc-mirror">巴拿马密件发酵 冰岛总理被迫辞职</a>
 </h2>
 <p>泄露各国名人政要亲属财富状况的"巴拿马文件"不断发酵，冰岛总理贡劳格松宣布辞职，成为此次风波中首位下台的政府首脑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160405_vitamin_d_heals_heart" target="bbc-mirror">健康：维他命D可以帮助“修补破损的心脏”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>郭伯雄是解放军中被调查的职务最高、资历最深的一位军官。他被控直接和通过家人收受贿赂，数额特别巨大。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_chian_north_south_korea_tour" target="bbc-mirror">韩媒称52家“南北通吃”中国旅行社被停签</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>英国国会议员对政府在外交中的人权工作提出批评，指责官员们在与中国，沙特和埃及的关系中重视贸易和安全放，却忽视人权问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160405_press_imf_china_school_panama" target="bbc-mirror">英媒：IMF警中国风险 家长忧男生女性化</a>
 </h2>
