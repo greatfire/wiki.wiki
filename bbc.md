@@ -111,7 +111,7 @@
 </h2>
 <p>英国国会议员对政府在外交中的人权工作提出批评，指责官员们在与中国，沙特和埃及的关系中重视贸易和安全放，却忽视人权问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160405_press_imf_china_school_panama" target="bbc-mirror">英媒：IMF警中国风险 家长忧男生女性化</a>
 </h2>
