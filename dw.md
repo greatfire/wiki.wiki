@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPZa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历数被曝拥有秘密财富的中国政坛大佬们</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）被称为史上最大离岸揭秘的
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432">"巴拿马文件"</a>涉及1150万份文件、214000家离岸公司过去40年的纪录。这些文件都来自位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）。英国《卫报》指出，莫萨克•冯赛卡的一项内部调查显示，中国人在其离岸公司所有者中占比最大。</p>
+<p>
+文件指出，中国国家主席习近平姐夫邓家贵、前总理李鹏之女李小琳、中国政协前主席贾庆林外孙女李紫丹以及原中共重庆市委书记薄熙来妻子谷开的法国生意伙伴多维尔（Patrick Henri Devillers）在海外拥有秘密资产。事情曝光后，中国大陆媒体对"巴拿马文件"鲜有报道，相关关键词比如"巴拿马"或是"巴拿马文件"都成为遭到屏蔽的敏感词。</p>
+<p>
+习近平家族财富</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19164546/18055517" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18055517_404,00.jpg" alt="APEC Gipfel Xi Jinping 11.11.2014 Peking " title="习近平姐夫邓家贵被曝在海外拥有秘密资产"></a>
+<p>习近平姐夫邓家贵被曝在海外拥有秘密资产</p>
+</div>
+<p>这并不是习近平亲属首次被披露在海外拥有巨额财富。2012年，美国彭博新闻社（Bloomberg）发表了一篇文章，讲述了习近平的亲属所积累的财富。这篇题为"习近平富豪亲属揭示精英阶层财富"的英文报道称，习近平的亲属拥有企业资产3.76亿美元，间接持有一家价值17.3亿美元的稀土企业18%的股份，以及一家技术企业2000万美元的资产。该报道发表之后，该新闻社的网站在大陆遭到屏蔽，"习近平"在新浪微博上也一度成为搜索结果被屏蔽的敏感词。</p>
+<p>
+温氏家族财富</p>
+<p>
+同一年年底，《纽约时报》也发表了关于
+<a href="http://dw.com/zh/%E7%BA%BD%E6%97%B6%E9%A9%BB%E5%8D%8E%E8%AE%B0%E8%80%85%E8%BF%9D%E5%8F%8D%E4%B8%AD%E5%9B%BD%E8%A7%84%E5%AE%9A%E9%99%90%E6%9C%9F%E7%A6%BB%E5%A2%83/a-17391870">温家宝家族</a>积累财富的爆料文章，指出，1998年温家宝出任副总理职位后，温家财产便迅速膨胀，总额高达27亿美元。系列报道发表后引发舆论强烈关注，报道的作者之一、《纽约时报》驻上海分社社长张大卫也因此获得普利策国际新闻奖。</p>
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,3449884_4,00.jpg" alt="Olympiade Beijing 2008, Vogelnest, Birds nest" title="《纽约时报》报道曾指出，温氏家族公司参与鸟巢工程"><p>《纽约时报》报道曾指出，温氏家族公司参与鸟巢工程</p>
+</div>
+<p>这篇报道刊登之后，《纽约时报》称其网页遭到中国黑客攻击，"纽约时报中文网"也在大陆地区一度遭到全面封锁。据路透社报道，中国政府对于《纽约时报》的报道表示愤怒。外交部发言人洪磊在记者会被问到有关这一事件的问题时说："一些报道污蔑中国，有着不可告人的动机。"另有据称代表温家的律师向媒体发表声明，指责相关报道不符事实，温家不存在秘密财产，并声称保留追究法律责任的权利，但并未有后续动作见诸报端。</p>
+<p>
+参与到"巴拿马事件"调查的国际调查记者同盟（The International Consortium of Investigative Journalists）2014年曾发布文章披露了多名中国领导人的亲属在加勒比海地区开设离岸公司，不但涉及到了习近平和温家宝的家族，还提到了李鹏、胡锦涛及邓小平的家族。这份报告估计，2000年以来，中国流失到境外的资金至少有1万亿，甚至可能高达4万亿美元。具体路线难以追踪。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPVH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">离岸公司不违法，但涉嫌违法</a>
 </h2>
 <p>
@@ -265,7 +305,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IP1U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”之家属藏富的中国领导人</a>
 </h2>
@@ -337,7 +377,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IOwi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：什么是美国精神？</a>
 </h2>
@@ -976,56 +1016,6 @@ rechts
 <p>《冬蝉》剧照</p>
 </div> <p>
 香港大学校委会风波，以至铜锣湾书局失踪事件，更令港人忧虑会失去免于恐惧的自由。伍嘉良认为，香港权贵旨在靠拢中国，未有了解香港核心价值，更以不合逻辑处理问题。如此下去，十年後的香港，各方面均只会逐步收窄。他坦言，创作《十年》就是不愿见到电影中所描绘的情节，终有一日发生，用来提醒香港人抱有希望，"时势愈恶，愈要觉醒。"他表示，会继续把握尚存的创作自由，跟随信念行事，不会噤声。</p>
-<p>
-<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Hikz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《十年》预视香港未来黑暗面 导演望港人觉醒</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在《十年》的世界里，未来的香港似乎更悲切。有人认为，《十年》的出现是因为经历占中。不过，《十年》策划人兼导演伍嘉良接受德国之声访问时表示，电影构思早于2013年底已酝酿，是为了表达对香港前路的无力感，籍此令香港人反思。</p>
-<p>
-伍嘉良在香港土生土长，跟不少香港人一样也爱这片土地，但近几年连番社会争议，反高铁丶国民教育丶政制改革丶免费电视发牌等风波，社会处于困局，前路走到瓶颈。他说，曾与不少街坊倾谈，对于香港现状，大家都无法释怀。"但很有趣，当大家谈到将来又会变得释放，其实要想得远些，探讨将来是否可以铺路。《十年》就是要拍给现在的香港人看，无论过去现在将来，很多历史都在重演，以写实手法接连历史，让人推敲。"</p>
-<p>
-<b>题材涉港独恐袭</b> <b>港核心价值受冲击</b></p>
-<p>
-伍嘉良与另外四名年轻导演，在没有创作限制下，构想出五个短篇故事，探讨香港核心价值之馀，剧情也来得坦荡荡。《浮瓜》讲述中国政府为求在香港推行《国家安全法》，联同建制阵营自编自导一场恐怖袭击；《自焚者》提及港独主义者自焚抗争；《方言》中有对广东话被淘汰的恐惧，《冬蝉》对保育意识作了探讨。由伍嘉良执导的《本地蛋》，则承接另外四个故事的背景，设想十年后民众盲从盲撑，下一代成为文革红卫兵的可能。"触及政治背景只是其中一个层面，事实上故事中也有很多人性选择问题，我们没有也抽离现实，以写实去反映一个时代。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999989" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999989_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《方言》剧照"></a>
-<p>《方言》剧照</p>
-</div> <p>
-《十年》去年在香港亚洲电影节首映，再到正式公映，虽然只曾在八间戏院上画，但上映六周连场满座，录得超过300多万港元票房，更一度击败同期上映的《星球大战》。"观众有共鸣，自然有讨论，大家过去几年过度抑压，只是我们愿意将大家想法，坦白地在电影中描述，而原来这种坦白已很久没有出现，其实很可悲。"</p>
-<p>
-<b>环时：《十年》是宣扬绝望</b> <b>如思想病毒</b> </p>
-<p>
-电影赢得掌声与肯定，就连香港立法会的建制派议员也要入场"观摩"，亦引起中国内地关注。中国官媒《环球时报》1月22日的社评，以"《十年》吓唬香港社会，内地管不了"为题，直斥电影完全荒诞，所描绘的场景十年后不可能在香港出现。而导演们是宣扬绝望，是他们的任性，这个时候冒出来，带给香港社会的害处很可能大过好处。更谓"希望300多万票房表明它影响的只是香港小众，而且那些港人尚存应有的分辨力和对'思想病毒'的抵抗力"。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999993" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999993_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《本地蛋》剧照"></a>
-<p>《本地蛋》剧照</p>
-</div> <p>
-对于批评，伍嘉良一笑置之，反而引用内文反讽批评，"希望香港人真的对这些思想病毒有抵抗力，凭良知作出判断。"他慨叹，在梁振英上任特首後，过去几年一直采取排他对抗，冲击港人核心价值，标签反对声音，"如果一个社会连坦白有勇气都受胁逼，标签也就是另类挑衅。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18999961/18999991" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999991_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《冬蝉》剧照"></a>
-<p>《冬蝉》剧照</p>
-</div> <p>
-香港大学校委会风波，以至铜锣湾书局失踪事件，更令港人忧虑会失去免于恐惧的自由。伍嘉良认为，香港权贵旨在靠拢中国，未有了解香港核心价值，更以不合逻辑处理问题。如此下去，十年后的香港，各方面均只会逐步收窄。他坦言，创作《十年》就是不愿见到电影中所描绘的情节，终有一日发生，用来提醒香港人抱有希望，"时势愈恶，愈要觉醒。"他表示，会继续把握尚存的创作自由，跟随信念行事，不会噤声。</p>
 <p>
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 

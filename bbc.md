@@ -39,7 +39,7 @@
 </h2>
 <p>据韩国媒体报道，东北三省代办赴韩签证的123家旅行社中，有52家接到韩国政府通知，从4月16日起暂停代办签证。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_panama_papers_china_reax" target="bbc-mirror">中国：“巴拿马文件”捕风捉影 不作评论</a>
 </h2>
