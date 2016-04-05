@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_pakistan_pm" target="bbc-mirror">巴拿马文件：巴基斯坦总理谢里夫之子为离岸公司辩护</a>
+</h2>
+<p>巴基斯坦当地媒体引用巴拿马文件中泄漏的内容称，谢里夫的三个孩子与离岸公司有关联。反对党已要求对谢里夫家族“隐藏在海外的财产”进行调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_ex-new_zealand_premier_clark_un" target="bbc-mirror">新西兰前总理克拉克将参选联合国秘书长</a>
 </h2>
 <p>新西兰前总理海伦·克拉克（Helen Clark）宣布竞选联合国秘书长，从而结束了此前长达几个月的猜测。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_vietnam_china_ship_detention" target="bbc-mirror">越南扣留中国一艘“越界”船只检获大量柴油</a>
 </h2>
 <p>越南官方媒体称一艘中国船只“越界”在北部湾被越方扣留，船上查出供“非法捕捞”渔船使用的柴油。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_australia_investigates_tax_evasion" target="bbc-mirror">巴拿马文件：澳大利亚调查有关逃税指称</a>
-</h2>
-<p>澳大利亚税务局（ATO）正对800多名个人纳税人展开调查，这些纳税人都是澳大利亚居民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
