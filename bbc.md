@@ -93,7 +93,7 @@
 </h2>
 <p>英媒4月5日中国相关报道除继续聚焦“巴拿马文件”内容外，也谈到IMF对中国风险的警告，以及中国担心师资队伍阴盛阳衰导致男生女性化的现状。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_indonesia_plane_crash" target="bbc-mirror">印尼雅加达机场跑道上两架飞机擦撞</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>欧洲“巴尔干通道”被切断，仍有大量难民进入塞尔维亚。滞留的难民仍在等待机会，寻路进入西欧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_bangladesh_power_plant_clash" target="bbc-mirror">中资孟加拉电厂遭遇村民抗议 多人伤亡</a>
 </h2>
