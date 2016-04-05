@@ -39,7 +39,7 @@
 </h2>
 <p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_china_social_media" target="bbc-mirror">巴拿马文件涉中共高层 微博讨论似被禁</a>
 </h2>
