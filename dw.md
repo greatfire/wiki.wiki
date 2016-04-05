@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPjH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一荣俱荣，一损俱损</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<b>《南德意志报》</b>的文章指出，中国经济降温，全世界都能感受到其影响。而国际货币基金组织的最新报告显示，新兴工业国与发达国家之间的金融依存度非常高。</p>
+<p>
+"1997年东南亚金融危机时，新兴国家的市场波动对西方而言就好比遥远天边的雷雨云，发达国家所能听见的不过是几声闷雷而已。……如今，时代变了。去年8月底、今年1月，中国股市暴跌时，冲击波传遍整个世界，以至于强势的美联储都觉得有必要调整策略。美联储主席耶伦(Janet Yellen)解释说，这是因为'外国的'经济形势不稳定。她指的就是中国。"</p>
+<p>
+国际货币基金组织在一项针对新兴国家与发达工业国之间经济依存度的调研中发现，过去20年间，新兴国家金融市场的发展，对发达工业国的影响力迅猛增长；发达工业国股市及汇率市场的波动，大约有1/3都能归因于新兴国家的市场动向。</p>
+<p>
+文章接着指出，造成这一趋势的，主要有两方面原因："2000年之后，中国、印度、俄罗斯、印尼、巴西、南非等新兴大国的经济政治意义显著增长。过去15年间，全球经济增长的一半都来自于这些国家。全球商品及服务总产值中，现在有38%来源于这些经济体。发达国家与新兴国家之间的贸易规模，现在已经超过了发达国家之间的规模。新兴国家早已不仅是重要的原材料供应方以及销售市场，而是全球供应链的一部分。"</p>
+<p>
+"另一个重要原因则是：除了贸易，全球金融联系也变得愈发紧密。就在2005年与2013年之间，西方国家银行在新兴国家开展的业务量增长了一倍。现在，信贷、直接投资、资本项投资等跨境业务额已经达到了300万亿美元。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19165147/18884887" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18884887_401,00.jpg" alt="IMF Scheine chinesisches Yuan" title="从左至右：美元、欧元、人民币、日元"></a>
+<p>从左至右：美元、欧元、人民币、日元</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9Apmi%E9%AB%98%E4%BA%8E%E9%A2%84%E6%9C%9F-%E4%B8%93%E5%AE%B6%E5%8B%BF%E8%BF%87%E5%BA%A6%E8%A7%A3%E8%AF%BB/a-19157663" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业PMI高于预期 专家：勿过度解读</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年3月份中国制造业采购经理指数（PMI）出人预料地上升到高于50的荣枯分界线。有分析人士认为，刺激政策实施逾一年，可能终于显现出一些成效，但预测复苏言之过早，中国的经济仍需要政府和央行的更多扶持。 (01.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E5%B0%86%E4%B8%AD%E5%9B%BD%E8%AF%84%E7%BA%A7%E5%B1%95%E6%9C%9B%E4%B8%8B%E8%B0%83%E8%87%B3%E8%B4%9F%E9%9D%A2/a-19156721" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔将中国评级展望下调至负面</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>评级机构标准普尔周四表示，由于中国的改革步伐慢于预期，因此将中国的主权信用评级展望从“稳定”下调至“负面”。目前，标普将中国的长期主权信用评定为AA-。降低评级展望这一举动被认为是下调评级的预警信号。 (31.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E5%8F%91%E8%A1%8C%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9%E6%8B%96%E7%B4%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/a-19152426" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚发行：产能过剩拖累中国经济</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三，亚洲发展银行下调了对中国经济增长的预估。这已是这家银行第三次下调对2016年中国经济的预估值。 (30.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E8%82%A1%E7%81%BE-%E4%B8%AD%E5%9B%BD%E6%B1%82%E5%8A%A9%E7%BE%8E%E8%81%94%E5%82%A8/a-19131994" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：如何应对股灾？ 中国求助美联储</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据路透社报道，去年中国股市暴跌之际，中国央行向美联储求助，希望美联储分享其应对1987年华尔街“黑色星期一”的良策妙计。 (21.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>《法兰克福汇报》</b>的文章，则尤其关注了国际货币基金组织的调研中有关中国的部分。该报驻上海记者指出，中国经济对全球的影响剧增，不仅仅是因为日益增大的经济体量，还和人民币的国际化进程有关。</p>
+<p>
+"国际货币基金组织的报告中指出，中国经济对全球经济的影响是巨大的，将来还会更大；全球经济受中国不景气的拖累的可能性，在今后几年还可能会显著增加。"</p>
+<p>
+"除了巨大的经济规模、国际化的人民币，国际货币基金组织还指出，海外上市的中国企业越来越多，也是中国经济影响力上升的原因。以在纽约证交所上市的电商巨头阿里巴巴为例：该公司的4/5的业务都在中国进行。如果中国的失业率上升、工资收入下降，阿里巴巴的客户在网上购物的订单数就可能减少；这就会导致阿里巴巴的股价下跌，进而可能影响在纽约交易所的市值。"</p>
+<p>
+"国际货币基金组织因此要求中国经济战略更加透明。恰恰在这一方面，威权的共产党政权在过去一年间展露了其缺陷。政治分析人士认为，即便是在经济政策领域，更高的透明度也是与中国政府追求全面掌控之逻辑不相容的。如果这些分析人士的观点正确，那对全球经济可不是什么好消息。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPcP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿塞拜疆与叛军达成停火</a>
 </h2>
 <p>
@@ -926,70 +1003,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《十年》夺香港金像奖最佳电影 陆媒噤声</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港电影金像奖颁奖礼于当地时间周日（4月3日）晚上举行，但中国内地多家媒体，包括央视、腾讯都没有转播颁奖礼。此前曾有消息称，北京当局因为触及港陆矛盾的《十年》获得提名，因而下达禁播令。亦有港媒在周日颁奖礼前夕报道，指网络流传一份中国广电总局的宣传指示，明令禁止"炒作涉及港独议题的《十年》"，所有的电视、网站、广播要避免出现相关视频镜头。</p>
-<p>
-在颁奖礼上，负责颁发最佳电影的香港电影金像奖主席尔冬升表示，筹备颁奖礼期间，发生一些复杂事情，希望明年不再发生，似是暗示禁播风波。他又直言，过程中一名年轻编剧向他查询，是否在典礼的稿件中不可提及《十年》，尔冬升以美国总统罗斯福一句名言回应，"我们最需要恐惧的，是恐惧本身。" 随即他宣布《十年》获得最佳电影，台下掌声如雷。</p>
-<p>
-
-</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19161662/19161668" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19161668_401,00.jpg" alt="Hong Kong Film Awards in Hong Kong Regisseur Ng Ka Leung" title="《十年》监制兼导演之一伍嘉良：我们很简单只是为了为香港说一些话，做一些事情"></a>
-<p>《十年》监制兼导演之一伍嘉良：我们很简单只是为了为香港说一些话，做一些事情</p>
-</div>
-<p>监制：感谢港人 <b>香港为时未晚</b><br>
-《十年》监制蔡廉明接受奖项时坦言，"多谢金像奖够胆把这个奖项颁给我们，也多谢投票给我们的评审。"他指出，《十年》已经超越了一部电影，在制作上有很多不足，仍要继续学习，但得奖令他感到香港电影还有很多可能性，只要用心、用真诚拍摄电影，原来可以很有力量。"所以要多谢香港人，是你们告诉我们，香港为时未晚。"</p>
-<p>
-另一名监制兼导演伍嘉良表示，从电影技艺角度而言，《十年》而夺得最佳电影，实在有愧，但感谢金像奖评审对电影的肯定。"最初我们没有想过票房和奖项，我们很简单只是为了为香港说一些话，做一些事情，在我们的岗位上走出一步。《十年》曾经有一个阶段有机会出现不到，但有不少人支持我们，好想为香港为公义、为不公发声的人，我们会继续学习，谦卑地创作。"</p>
-<p>
-一众导演在颁奖礼后接受访问时，被问到得奖会否担心北京政府的态度，他们表示香港是自由城市，也有电影自由，自己没有犯法、没有做错事，只是用电影的天马行空开放性平台，去创作出所想的故事。</p>
-<p>
-
-</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19161662/18999990" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999990_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《十年》之《自焚者》剧照"></a>
-<p>《十年》之《自焚者》剧照</p>
-</div>
-<p>内地媒体报道 <b>均不提《十年》得奖</b></p>
-<p>
-《十年》以黑马姿态夺奖，其新闻度不输横扫最佳男、女主角和男、女配角等七个奖项的《踏血寻梅》。不过，电影《十年》在中国内地已成为敏感字，多个内地媒体包括新华社、新浪及搜狐和腾讯等网站，报道金像奖消息都未见"完整"得奖名单，对《十年》获得最佳电影的消息绝口不提。</p>
-<p>
-资深影评人、香港演艺学院电视电影学院院长舒琪表示，《十年》是香港宣言，值得获奖。他接受德国之声访问时又指，《十年》获奖显示金像奖甄选机制公平，未受干预，带出了一个重要的讯息。"内地若企图用任何方式影响机制，也不会成功。"那么《十年》夺奖，会否影响香港电影进军内地呢？他称不作揣测，只谓内地对电影一向有审查机制。然而，本土电影在香港仍有市场，是否能够成功，除了影片本身能否令观众有共鸣之余，也取决于投资者。</p>
-<p>
-而据香港《苹果日报》报道，电影投资人林建岳认为，《十年》获奖是香港电影界的不幸，原因是《十年》没有得到其他奖项提名，亦非最卖座，证明不具备最佳电影的质素，成为最佳电影是政治绑架了专业，将电影评奖活动政治化。</p>
-<p>
-<b>官媒批如思想病毒</b> <b>在港公映座无虚席</b></p>
-<p>
-《十年》以十年后香港为蓝本，预视香港未来的黑暗面，五个导演制作出五个不同风格、围绕社会议题的故事，当中不乏被视为在中央政府眼中的敏感题材，港独主义、《国家安全法》、广东话被淘汰的恐惧、保育及文革红卫兵重现的可能。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19161662/18999989" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18999989_401,00.jpg" alt="Filmszene Shi Nian Ten Years" title="《十年》之《方言》剧照"></a>
-<p>《十年》之《方言》剧照</p>
-</div>
-<p>题材来得"敏感"，惹来内地关注。中国官媒《环球时报》曾发表社评批评，电影完全荒诞、宣扬绝望、带给香港社会的害处很可能大过好处，犹如思想病毒。</p>
-<p>
-然而，被《环球时报》贬为"思想病毒"的这部电影却触动香港人的心灵。纵使该电影在高峰期只在全港六间戏院上映，但连场爆满，上映近两个月，录得逾600万港元票房。电影先后在香港十二间大专院校巡回演出，在4月1日，即颁奖礼前两天，《十年》于全港三十多处地方公映，数千人观赏该片，几乎所有地方均座无虚席。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
