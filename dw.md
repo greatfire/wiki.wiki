@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IOwi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：什么是美国精神？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这个国家了经历了一种改变，而它也改变了我。在美国担任驻站记者的3年是我人生中重要的3年。例如在内政方面。</p>
+<p>
+<b>空前的变革</b></p>
+<p>
+我不是要谈特朗普，我说的是那些真正影响到普通美国人生活的现实政治。比如奥巴马推行的健康医疗制度改革。去年6月，美国最高法院以6票对3票做出支持奥巴马医疗保健法案的裁决。成千上万的美国人再也无需担心在患重病的情况下求助无门了。这一法案对美国人的生活而言无异于一场变革。</p>
+<p>
+同样也是在去年6月，美国最高法院裁定同性婚姻在美国各州都是一项合法权益。这在一个受到保守派和宗教深刻影响的国家又是一场空前的变革。成千上万的同性恋将美国最高法院做出的这一裁决看作是一种解放，他们走上街头热情庆祝。</p>
+<p>
+<b>美国式行为vs.德国式思维</b></p>
+<p>
+而相比之下，德国政界在改变对同性婚姻规定方面的态度和做法却显得犹豫不决。直到现在没有哪个政界人士全力以赴地坚决推动德国同性婚姻合法化。联邦总理默克尔本人对同性婚姻持保留意见的态度显然让宪法附录变得不可改变。</p>
+<p>
+而在美国，人们理解到同性婚姻合法化涉及到的"不只是"少数族群的权益，而是作为整体的这个国家，涉及到的是崇尚自由的美国宪法的基本精神。与自己相爱的人结为婚姻伴侣也正是一种自由。</p>
+<p>
+<b>美国式教条</b></p>
+<p>
+对，美国人有时候也会变得十分死板教条。例如，有时候在一家餐厅里虽然明明有空位，但是客人却要等待招待为其安排一张桌子坐下。再或者美国人为约会也定了很多规则，虽然可能在现实中也有很多人不遵守执行，但是头脑中大家都清楚地知道这些条条框框。</p>
+<p>
+不过这些做法自然也有其道理。这些规则保证了美国人可以和睦地一起在这个历史较短的国家生活。因为几乎所有的美国人，无论向上追溯几代，都是外来移民。</p>
+<p>
+<b>从美国社会融入学到什么？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19162136/17632323" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17632323_404,00.jpg" alt="Deutsche Welle Gero Schließ" title="Gero Schließ"></a>
+<p>Gero Schließ</p>
+</div> <p>
+通过沟通和建立行为准则可以帮助一个异乡人在不需要经历太多困难与挣扎的情况下，变成一个受到尊敬同时又可以保持自我身份认同的新公民。再加上强烈的价值观，这一切保障了这样一个庞大、机具影响力且文化复杂多样的国家始终保持为一个整体。正在苦于应对难民潮的德国可能正可以从中学到不少。</p>
+<p>
+不过美国是否可以这样继续保持下去，那么今年秋季的大选后恐怕才会见分晓。特朗普的"恐惧说"和"强势说"看起来比很多人想象得要更有效果。不过，我相信，美国人最终还是会把自己的能量放在信仰、追求"美国梦"上。</p>
+<p>
+<b>自信与自豪</b></p>
+<p>
+因为美国人身上有一种特殊的能量，完全不同于德国和欧洲。在德国或者欧洲，人们对国家充满信任，一切看起来都是那么规规整整井井有条。</p>
+<p>
+当然，美国所谓在全球的"特殊地位"在过去几年间有所折损。世界霸主地位的弱化，再加上中产阶级的减弱都影响到美国的"特殊地位"。但是有些时候美国人身上这种自信以及自豪感仍然可以清楚地感觉到。</p>
+<p>
+<b>令人感动的爱国主义</b></p>
+<p>
+我永远也不会忘记对格雷夫斯（Anthony Graves）做的采访。他曾被指控犯有谋杀罪并被判处死刑，而实际上他却是无辜的。历经10年的时间他才得以洗脱谋杀罪名。他在呼吁美国废除死刑的演讲中说："我们是美国。我们应该这样做，因为我们拥有更高的道德标准。"很多欧洲人听到这样的表述可能会觉得奇怪甚至觉得太天真，但这正是令人印象深刻的美国精神。作为一个在美国工作过的德国记者也不会不为之感动。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPKy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉民众抗议中国出资兴建电厂</a>
 </h2>
 <p>
@@ -897,75 +950,6 @@ rechts
 陈欣荣去年通过生态产品所挣的钱约值7000欧元。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOXq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：美军计划第三次巡航南中国海</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国海军计划在4月初再次驶过南中国海争议岛屿附近海域。一名知情人士周五向路透社透露了这一消息，这将是美国第三次执行此类行动，此前美军宣示"航行自由"的两次行动都引起了中国的强烈批评。</p>
-<p>
-目前尚不清楚这一计划具体会在什么时间执行。从过去的经验来看，美国应该会派出舰船驶入某一座争议岛礁12海里内的水域。美海军官员也曾表示，未来还计划在相关区域部署更多且更复杂的行动。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%B8%E5%AE%89%E5%85%A8%E5%B3%B0%E4%BC%9A%E9%A6%96%E6%97%A5%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98-%E7%BE%8E%E4%B8%AD%E4%BA%92%E6%9C%89%E8%AE%A9%E6%AD%A5/a-19157380" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">核安全峰会首日聚焦朝核问题 美中互有让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第四届国际核安全峰会首天，朝鲜核问题尤其成为东亚各国领导人与东道主奥巴马总统会谈的主题。美中两国元首达成协议，深化核安全合作；中国专家称，在朝鲜半岛问题上，美中分歧依旧，但两国领导人此次明显互有让步。 (01.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%8C%96%E5%8D%97%E6%B5%B7/a-19136145" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚抨击中国军事化南海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>澳大利亚总理特恩布尔周三表示，中国在南海争议海域的军事布署对解决南海争端只会起到“适得其反”的效果。值得注意的是，中国目前是澳大利亚最大的贸易伙伴；总理的此番强硬表态相当不寻常。 (23.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E6%8B%9F%E5%B0%BD%E5%BF%AB%E5%90%91%E8%8F%B2%E4%BA%94%E4%B8%AA%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0%E6%B4%BE%E5%85%B5/a-19128726" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美拟尽快向菲五个军事基地派兵</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国宣布，根据一份最新生效的防务协议，美军将可以使用菲律宾的五个军事基地，其中一个毗邻南中国海争议岛礁。 (19.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E7%BB%A7%E7%BB%AD%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%B2%9B/a-19126357" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军：中国可能在南海继续填海造岛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美海军上将理查森日前透露，美方观察到中国在与菲律宾存在争议的岛屿附近疑似为填海造岛做准备的活动。他还表示美方将会根据事态发展采取措施回应。 (18.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>美军的"斯坦尼斯号"（U.S.S. Stennis）航空母舰及其战斗编队目前正在南中国海域航行。不过，知情人士表示，此次宣示航行自由的行动应该不会由这种规模级别的航母来之行，而是较小的舰船。</p>
-<p>
-专家预测，美国下一次挑战南中国海主权争议的行动可能会在美济礁（Mischief Reef）附近进行。菲律宾对这座礁岩提出主权要求，但目前中国实际控制着该岛礁，将其划入海南省三沙市的行政管辖。从2014年起，中国在那里开始了填海造陆工程，并且建起了一条可以起降军用飞机的跑道。这也是中国在南沙群岛（Spratly，国际上称斯普特拉利群岛）修建的人造岛屿上三条军用飞机跑道中的一条。</p>
-<p>
-美国海军舰艇定期地对南中国海域进行巡航。而关于最新巡航任务的消息曝光前一天，美国总统奥巴马和中国国家主席习近平还刚刚在华盛顿的核安全峰会上见过面。</p>
-<p>
-在会谈中，习近平对奥巴马表示，同时不会接受任何以航行自由为借口损害中国国家主权和安全利益的行为，这是对白宫的明确警告。</p>
-<p>
-中国外交部发言人洪磊周六对路透社记者表示，中国反对任何的类似宣示航行自由行动。</p>
-<p>
-与此同时，美国和菲律宾年度联合军事演习将于周一拉开帷幕，这一为期11天代号"肩并肩"（shoulder-to-shoulder）的军事演习将是在南中国海主权争议中向对手中国大秀肌肉的机会。不过美菲双方均强调这一演习并非针对中国。</p>
-<p>
-而且今年菲律宾还计划为美国开放
-<a href="http://dw.com/zh/%E7%BE%8E%E6%8B%9F%E5%B0%BD%E5%BF%AB%E5%90%91%E8%8F%B2%E4%BA%94%E4%B8%AA%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0%E6%B4%BE%E5%85%B5/a-19128726">五个军事基地</a>，其位置均靠近南中国海域。这也是奥巴马政府主推的美国重返亚太战略的内容之一。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
