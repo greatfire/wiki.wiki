@@ -14,6 +14,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3960809216196129" target="freeweibo-mirror">//@福州很多事://@瞽聋: //@禾厶享宀: [话筒][…</a>
+</h2>
+<p>//@福州很多事://@瞽聋: //@禾厶享宀: [话筒][围观][话筒][话筒]//@世上没有不倒的高牆7: //@波波安并不乖:转发微博<br><br>RE: 今天全球最大的新闻。国内毫无动静，微博被屏蔽。<br><img src="http://ww4.sinaimg.cn/large/6764cadegw1f2l0ubu3y6j20k0av1b2c.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3960808751061540" target="freeweibo-mirror">SPAM //@沙棘花儿:巴拿马//@王周生:忽然，ba n…</a>
 </h2>
 <p>SPAM //@沙棘花儿:巴拿马//@王周生:忽然，ba na ma成敏感词了。<br><br>RE: 今天全球最大的新闻。国内毫无动静，微博被屏蔽。<br><img src="http://ww4.sinaimg.cn/large/6764cadegw1f2l0ubu3y6j20k0av1b2c.jpg"></p>
@@ -32,6 +38,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3960781596564304" target="freeweibo-mirror">//@毛毛562601514491:现在的一些地方政府太“强…</a>
+</h2>
+<p>//@毛毛562601514491:现在的一些地方政府太“强势”，每一项政策出台，都是打着加强管理的旗号，一看到增加5000所谓快递车配额，就知道权力又在寻租，一只利益的黑手又伸出来了，伸向可怜的快递工，真的无语！<br><br>RE: 深圳为什么收缴快递员电动三轮车？我可以很负责任的告诉你们：跟着深圳就会推出一种类似出租车那样的垄断经营的城市物流专用货的，至于经营权会在谁的手里，你们猜猜看？事实据消息人士透露，这种货的公司都控制在权贵家属手里，你想加入可以，加盟费十几万，比买辆面包车贵多了！人家挣钱就这么简单！</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3960773019001125" target="freeweibo-mirror">你不懂什么叫重灾区？是指元首中涉案比例高，不是涉案中元首比例…</a>
 </h2>
 <p>你不懂什么叫重灾区？是指元首中涉案比例高，不是涉案中元首比例高，右边连文科生都当不了了//@北京厨子新号: 元首未必是重灾区，只不过这些记者先从元首们开始扒而已。显然，能够拥有离岸账户的都是食物链的顶端。普通人一年赚个10亿美元，嘚瑟还来不及呢。<br><br>RE: 不意外。“文件”曝光全球72个在位元首或退休元首涉案，元首界是重灾区。老朋友圈除了金大大，无一幸免。当官不为财，当元首不在乎钱，你还信吗？[悲催]</p>
@@ -47,6 +59,12 @@
 	<a href="https://freeweibo.com/weibo/3960710985796887" target="freeweibo-mirror">SPAM 【首次粉丝福利】转发此微博并@三位好友 本博主送价…</a>
 </h2>
 <p>SPAM 【首次粉丝福利】转发此微博并@三位好友 本博主送价值¥998的品牌女包（图1）一个 ！感谢@ANNATOSANI 赞助产品！名额5位！活动截止日4月8日晚上24:00分！到时通过微博后台抽奖平台抽奖！转起来吧！！<br><img src="http://ww3.sinaimg.cn/large/49092bb8gw1f2l6h2cytdj20ku1120wt.jpg"></p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3960709853120456" target="freeweibo-mirror">不意外。“文件”曝光全球72个在位元首或退休元首涉案，元首界…</a>
+</h2>
+<p>不意外。“文件”曝光全球72个在位元首或退休元首涉案，元首界是重灾区。老朋友圈除了金大大，无一幸免。当官不为财，当元首不在乎钱，你还信吗？[悲催]</p>
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
@@ -114,25 +132,7 @@
 </h2>
 <p>SPAM 如此暴力，对付买不起汽车的电动车主 | 清明我默默点支蜡烛，关注lawxuxin回复 深圳<br><br>RE: 此文多处被删，关注徐昕微信lawxuxin回复 律协，要看稍快<br><img src="http://ww3.sinaimg.cn/large/656952ecjw1f2kz78m3bpj20qo1be76i.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3960661945896847" target="freeweibo-mirror">今天全球最大的新闻。国内毫无动静，微博被屏蔽。</a>
-</h2>
-<p>今天全球最大的新闻。国内毫无动静，微博被屏蔽。<br><img src="http://ww4.sinaimg.cn/large/6764cadegw1f2l0ubu3y6j20k0av1b2c.jpg"></p>
-<p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3960657264883059" target="freeweibo-mirror">同一手法。#时代周刊##经济学人#</a>
-</h2>
-<p>同一手法。#时代周刊##经济学人#<br><img src="http://ww2.sinaimg.cn/large/62b7e287gw1f2l0anekb0j20k00qo77z.jpg"></p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3960652647678108" target="freeweibo-mirror">SPAM 神马节奏？ //@荷宝荣:外媒瞎说，我不信喜大大会…</a>
-</h2>
-<p>SPAM 神马节奏？ //@荷宝荣:外媒瞎说，我不信喜大大会干这事。 //@1024专员:巴拿马<br><br>RE: 大撒B,马拉个币！<br><img src="http://ww1.sinaimg.cn/large/006iVbLFgw1f2kpwpbcesj30k00mln1l.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
