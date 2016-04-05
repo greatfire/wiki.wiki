@@ -21,7 +21,7 @@
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160405_fooc_migrants_new_routes" target="bbc-mirror">记者来鸿：难民潮巴尔干受阻寻路北上</a>
 </h2>
