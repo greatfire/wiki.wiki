@@ -38,7 +38,7 @@
 </h2>
 <p>天上浮云包含着多少有关地上生物的信息？科学家研究过去15年的卫星云图，发现云层分布情况可以帮助预测动植物的分布，有助于物种保育和环境监测。（欢迎读者试译本文）                Adam Wilson                从飞机舷窗俯瞰欧洲上空的云层。摄于2009年7月。基于15年卫星云图的研究数据显示，云层可以用于地面环境监测。                                    Adam Wilson                    从飞机舷窗俯瞰加勒比海的云层。摄于2009年5月。这片云层和中美洲热带雨林上空的云层有显著差异，显示出地球不同生...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/c05hongfilm/" target="nyt-mirror">《十年》香港电影金像奖折桂，大陆媒体噤声</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>一家巴拿马律所大批机密文件泄露，140名各国政要、体育及商业明星的离岸账户曝光。其中包括十几位现任和前任大国领导人，普京的两位密友也名列其中。                Maxim Shemetov/Agence France-Presse — Getty Images                这些文件披露了140名政界人士和官员的离岸银行账户，其中包括与俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)关系密切的数人。                                    J. Scott Applewhite/Associated Press  ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160405/c05db-anbang/" target="nyt-mirror">从安邦放弃收购喜达屋一窥中国海外投资风向</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。                Margeaux Walter                                在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160401/c01climate/" target="nyt-mirror">中美联合声明，带头承诺签署巴黎气候协议</a>
 </h2>
