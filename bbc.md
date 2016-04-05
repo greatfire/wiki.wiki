@@ -63,7 +63,7 @@
 </h2>
 <p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_aung_san_post" target="bbc-mirror">昂山将减少在缅甸新政府中负责的职位</a>
 </h2>
