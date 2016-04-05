@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
+</h2>
+<p>中国外交部长王毅星期二（4月5日）抵达缅甸，与昂山素季举行了会谈，成为她上台以后首位与她见面的外交部长。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_papers_china_reax" target="bbc-mirror">视频：中国怎样评论“巴拿马文件”？</a>
+</h2>
+<p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。记者随后多次追问，洪磊答：“我对此不作评论”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_guo_boxiong_prosecution_military" target="bbc-mirror">郭伯雄涉嫌受贿案侦查终结 移送审查起诉</a>
 </h2>
 <p>郭伯雄是解放军中被调查的职务最高、资历最深的一位军官。他被控直接和通过家人收受贿赂，数额特别巨大。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_chian_north_south_korea_tour" target="bbc-mirror">韩媒称52家“南北通吃”中国旅行社被停签</a>
+</h2>
+<p>据韩国媒体报道，东北三省代办赴韩签证的123家旅行社中，有52家接到韩国政府通知，从4月16日起暂停代办签证。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -39,7 +57,7 @@
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160405_fooc_migrants_new_routes" target="bbc-mirror">记者来鸿：难民潮巴尔干受阻寻路北上</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_video_panama_papers_leak" target="bbc-mirror">视频：机密文件暴露权贵如何隐藏财富</a>
 </h2>
 <p>从一家巴拿马公司泄露出来的机密档 显示，如何协助其客户洗钱、避开制裁以及逃避税赋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_kim_philby" target="bbc-mirror">旧视频爆英国“剑桥5谍”菲尔比的往事</a>
-</h2>
-<p>BBC找到了一段关于著名的双面间谍菲尔比(Kim Philby)的从未被曝光的视频，菲尔比在其中讲述自己的间谍经历。他在克格勃的前同事说，菲尔比一生无悔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_paper_assets_taxes_hidden" target="bbc-mirror">巴拿马文件：揭开隐藏资产及逃税黑幕</a>
-</h2>
-<p>“巴拿马文件”曝光，披露权贵们如何利用避税天堂来隐藏自己的财富，涉及十多名现任及前任各国领导人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
-</h2>
-<p>中国在核扩散问题上的政策是否一向是公平公正和不搞双重标准呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
