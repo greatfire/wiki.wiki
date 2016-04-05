@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_protesters_iceland_pm" target="bbc-mirror">巴拿马文件：示威者呼吁冰岛总理辞职</a>
+</h2>
+<p>大批示威民众聚集在冰岛首都雷克雅未克的国会大楼前，要求被指在一家离岸公司隐藏投资财富的冰岛总理下台。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_panama_cameron_father_client" target="bbc-mirror">巴拿马文件：英首相卡梅伦家族用“避税天堂”</a>
 </h2>
 <p>莫萨克冯赛卡泄露的文件显示，卡梅伦过世的父亲就曾利用过一种离岸贸易中最隐秘的手段。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_papers_iceland_pm" target="bbc-mirror">巴拿马文件：冰岛总理离岸投资遭质疑</a>
 </h2>
 <p>冰岛总理西格蒙杜尔·贡劳格松被指以一家秘密离岸公司的名义，将数百万美元的投资隐藏在该国的银行中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_hongkong_film_ten_years" target="bbc-mirror">香港亲北京阵营批评《十年》成金像奖最佳电影</a>
-</h2>
-<p>香港电影金像奖将最佳电影奖颁予争议性独立电影《十年》，亲北京阵营批评是“政治绑架”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
