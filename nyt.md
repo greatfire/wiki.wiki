@@ -38,13 +38,19 @@
 </h2>
 <p>天上浮云包含着多少有关地上生物的信息？科学家研究过去15年的卫星云图，发现云层分布情况可以帮助预测动植物的分布，有助于物种保育和环境监测。（欢迎读者试译本文）                Adam Wilson                从飞机舷窗俯瞰欧洲上空的云层。摄于2009年7月。基于15年卫星云图的研究数据显示，云层可以用于地面环境监测。                                    Adam Wilson                    从飞机舷窗俯瞰加勒比海的云层。摄于2009年5月。这片云层和中美洲热带雨林上空的云层有显著差异，显示出地球不同生...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/c05hongfilm/" target="nyt-mirror">《十年》香港电影金像奖折桂，大陆媒体噤声</a>
 </h2>
 <p>描绘香港被大陆同化丧失自治的反乌托邦电影《十年》在香港电影金像奖上获得最佳电影奖。大陆媒体在报道中对此缄口不提。官媒曾批《十年》是“思想病毒”。                Reuters                周日在香港电影金像奖颁奖礼上接受最佳电影奖后，《十年》的监制蔡廉明（中）与几位导演和演员在台上。                香港——在周日晚的一个类似奥斯卡颁奖仪式的晚会上，香港电影金像奖宣布了21个电影奖项的获奖名单。不过，如果你只看中国大陆的新闻报道的话，名单上只有20个奖项。这是因为本届最佳电影奖颁给了一部名为《十年》的独立制作的低成本影片。该片描绘了香港在大陆政府...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/c05chinaeberlein/" target="nyt-mirror">作家徐军谈文革：对文革保持沉默更多是自愿的</a>
+</h2>
+<p>徐军讲述了文革给她的家庭带来的创伤和重庆大规模武斗的原因。她认为对文革保持沉默更多是自愿的，因为很多人在当时既是受害者也是施害者，这也造成了年轻一代的无知。                                徐军的姐姐徐若丹参加了重庆的红卫兵组织，1968年在纪念毛泽东1966年畅游长江的活动中溺水身亡。照片由徐军提供，拍摄于徐若丹死前一周。                                                                                                Maple Xu                  ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160405/t05beefcake/" target="nyt-mirror">美国言情小说的封面男神</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160401/c01mag-hedgefund3/" target="nyt-mirror">“私募一哥”的覆灭（三）：魔法消失，王国崩盘</a>
 </h2>
 <p>随着去年夏天中国股市的崩塌，徐翔卷入腐败和内幕交易的流言，并最终被捕。在充斥着不法行为的市场中，徐翔成为了无处不在的金融腐败的象征。                Illustration by Tavis Coburn                                                    Illustration by Tavis Coburn                                                            Illustration by Tavis Coburn                      ...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160401/c01sanctions/" target="nyt-mirror">中朝边境有漏洞，违禁物资继续跨过鸭绿江</a>
-</h2>
-<p>联合国对朝鲜实施的新制裁很大程度上依赖中国的配合，才能见效。但在丹东中朝边境，海关的监管仍存疏漏，煤铁和稀土走私猖獗。中国还给朝鲜石油进口开了口子。                Johannes Eisele/Agence France-Presse — Getty Images                朝鲜新义州，与中国边境城市丹东的对面，中间隔着一条鸭绿江。3月通过的对朝鲜的制裁协议，似乎对中朝贸易影响不大。                                    Yonhap/Agence France-Presse — Getty Images          ...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
