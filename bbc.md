@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_panama_uk_cameron" target="bbc-mirror">父亲涉避税海外 英首相称家人未受益</a>
+</h2>
+<p>巴拿马密件揭露全球政商权贵避税、洗钱的秘密，当中包括英国首相卡梅伦的已故父亲经营一家离岸控股公司，在英国规避缴税达30年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_us_china_cyber_war" target="bbc-mirror">美国网战司令担心中国从事商业网络攻击</a>
+</h2>
+<p>罗杰斯将军说，美国承认许多国家都会通过网络获取信息，但美国情报机构不会同私营企业分享这样的信息，而为了经济利益这么做也是美国难以接受的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_myanmar_suukyi_new_post" target="bbc-mirror">缅甸国会通过 为昂山素季设立实权要职</a>
 </h2>
 <p>缅甸联邦议会上下两院先后通过设立国务顾问的法案，预计全国民主联盟主席昂山素季将出任这个职务。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_indonesia_plane_crash" target="bbc-mirror">印尼雅加达机场跑道上两架飞机擦撞</a>
 </h2>
 <p>印尼首都雅加达的内陆机场发生飞机擦撞事故，其中一架飞机机翼爆炸，但没有造成人员伤亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160405_fooc_migrants_new_routes" target="bbc-mirror">记者来鸿：难民潮巴尔干受阻寻路北上</a>
-</h2>
-<p>欧洲“巴尔干通道”被切断，仍有大量难民进入塞尔维亚。滞留的难民仍在等待机会，寻路进入西欧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_bangladesh_power_plant_clash" target="bbc-mirror">中资孟加拉电厂遭遇村民抗议 多人伤亡</a>
-</h2>
-<p>在抗议升级为骚乱后，警察周一向示威村民开枪并导致4人死亡。最新报道称，孟加拉警方已于周二以破坏和攻击罪名起诉了数千名示威村民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
