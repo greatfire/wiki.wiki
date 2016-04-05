@@ -57,7 +57,7 @@
 </h2>
 <p>一项研究显示，维他命D补充剂可以帮助心脏病人改善病情。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_china_nkorea_sanctions" target="bbc-mirror">中国宣布禁止从朝鲜进口煤炭和矿产</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国外交部长王毅星期二（4月5日）抵达缅甸，与昂山素季举行了会谈，成为她上台以后首位与她见面的外交部长。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_papers_china_reax" target="bbc-mirror">视频：中国怎样评论“巴拿马文件”？</a>
 </h2>
