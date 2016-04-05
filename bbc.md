@@ -33,7 +33,7 @@
 </h2>
 <p>国际媒体日前披露了多达1100余万份全球政要利用“避税天堂”的机密文件，震惊世界舆论。文件涉及中国多名现任及前任领导人家族成员。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_papers_china_leaders" target="bbc-mirror">巴拿马文件：中国领导人家族利用“避税天堂”</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160404_kim_philby" target="bbc-mirror">旧视频爆英国“剑桥5谍”菲尔比的往事</a>
 </h2>
 <p>BBC找到了一段关于著名的双面间谍菲尔比(Kim Philby)的从未被曝光的视频，菲尔比在其中讲述自己的间谍经历。他在克格勃的前同事说，菲尔比一生无悔。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_paper_assets_taxes_hidden" target="bbc-mirror">巴拿马文件：揭开隐藏资产及逃税黑幕</a>
+</h2>
+<p>“巴拿马文件”曝光，披露权贵们如何利用避税天堂来隐藏自己的财富，涉及十多名现任及前任各国领导人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_hongkong_film_ten_years" target="bbc-mirror">香港亲北京阵营批评《十年》成金像奖最佳电影</a>
 </h2>
 <p>香港电影金像奖将最佳电影奖颁予争议性独立电影《十年》，亲北京阵营批评是“政治绑架”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160403_panama_papers_putin" target="bbc-mirror">巴拿马文件：普京的亲信涉及“洗钱”</a>
-</h2>
-<p>这个数十亿美元的运作是由俄罗斯银行（Bank Rossiya）操作的，该银行在俄罗斯吞并克里米亚后遭到美国和欧盟的制裁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
