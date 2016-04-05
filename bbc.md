@@ -39,7 +39,7 @@
 </h2>
 <p>国际媒体日前披露了多达1100余万份全球政要利用“避税天堂”的机密文件，震惊世界舆论。文件涉及中国多名现任及前任领导人家族成员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_papers_china_leaders" target="bbc-mirror">巴拿马文件：中国领导人家族利用“避税天堂”</a>
 </h2>
