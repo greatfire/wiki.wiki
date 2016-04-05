@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPmc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季外交首秀会见王毅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）此次中国外长王毅出访缅甸是应缅甸外长昂山素季的邀请。中国官媒先前证实王毅的访问为期两天。在会晤后共同举行的记者会上，昂山素季表示，缅中双边关系无论从政治、社会还是经济角度都很重要。</p>
+<p>
+王毅表示，中国政府愿意为两国之间"建立更多互信"作出不懈努力，同时，中国支持缅甸的民族和解进程。他表示，中国是缅甸的友好邻邦，中方愿意推进两国之间的关系。</p>
+<p>
+北京方面曾为受到西方唾弃的前缅甸军政府提供支持。中国企业和缅甸军方将领及其势力进行过大笔交易。而这也被视为是对缅甸丰富的自然资源的掠夺。但在缅甸改革派前总统登盛执政时期，缅甸对华政策开始转变。2011年，登盛下令暂停造价高昂、中缅合建的密松大坝工程，引起国际轰动。去年，缅甸军队和与中国有联系的地方武装在缅中边境果敢地区发生冲突，也引起两国关系紧张。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19165354/19101132" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19101132_404,00.jpg" alt="China Chinesischer Außenminister Wang Yi auf der National People`s Konferenz" title="中国外交部长王毅"></a>
+<p>中国外交部长王毅</p>
+</div> <p>
+<b>修正两国关系</b></p>
+<p>
+分析家认为，在缅甸去年11月举行历史性的选举后，中缅两国希望平衡双边关系，缅甸新政府认识到中国的重要性，也希望修正两国关系的方方面面。尽管过去几年里，缅甸的改革吸引一些西方企业来到缅甸，但中国仍是缅甸最大的外国投资者，累计投资金额达到154亿美元，项目涉及修建石油、天然气管道、开发经济区，修建大坝、采矿等诸多领域。</p>
+<p>
+据悉，中缅双方官员在接下来的会谈中将涉及具体问题，其中可能包括之前被迫暂停的密松大坝工程。</p>
+<p>
+缅甸民主联盟组建的新政府于3月30日成立，昂山素季兼任外交部、总统府部、教育部、电力和能源部４个部的部长。去年6月，昂山素季访问了中国，并与习近平会晤。</p>
+<p>
+<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜可能已具备核武器小型化能力</a>
 </h2>
 <p>
@@ -247,7 +277,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPZa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历数被曝拥有秘密财富的中国政坛大佬们</a>
 </h2>
@@ -971,45 +1001,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOyG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国州政府将首次出现所谓“肯尼亚联盟”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周一，萨克森-昂哈特州开始就德国境内首个黑-红-绿州政府的组阁事宜进行谈判。绿党和社民党已在党代会上同意就组阁问题展开正式谈判。社民党在党代会上还提出为警察、学校、地方政府增加资金的要求。</p>
-<p>
-在3月13日举行的萨克森-昂哈特的州议会选举中，现基民党籍州长哈瑟罗夫（Reiner Haseloff)领导的黑红执政联盟（即基民盟与社民党共同执政）失去多数。其中社民党失去了约二分之一的选票，得票率仅为10.6%。而右倾政党德国选项党（AfD)却获得了约四分之一的选票。由于选票不及半数，基民盟和社民党若想执政，则必须借助第三方绿党的支持，即组成所谓的肯尼亚联盟（肯尼亚国旗为黑红绿三色）。在德国州政府层面，这样的组合还从未有过。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162232/19114476" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19114476_404,00.png" alt="Infografik Landtagswahl Sachsen-Anhalt Deutsch" title="萨克森-昂哈特州议会选举结果示意图"></a>
-<p>萨克森-昂哈特州议会选举结果示意图</p>
-</div> <p>
-<b>社民党、绿党提要求</b></p>
-<p>
-萨克森-昂哈特州的代理社民党主席卡迪亚·佩勒（Katja Pähle)在社民党党代会上呼吁给警察、教师、地方政府和大学提供更多资金。她说，我们不会为了进入州政府而不惜一切代价。迄今为止，社民党籍的州财政部长布勒亚恩（Jens Bullerjahn)一直遵循明确的节约路线。这一路线遭到被削减部门的抵制，但却为该州降低了一小部分债务。布勒亚恩在本次的州议会选举前已宣布退出政坛。</p>
-<p>
-绿党在上周五的党代会上批准开启组阁谈判。绿党的主张之一是阻止拓宽易北河的建议。基民盟主席团此前已经同意进行组阁谈判。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162232/19114423" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19114423_404,00.jpg" alt="Deutschland Landtagswahl Sachsen-Anhalt Wahlparty der AfD" title="德国选项党支持者在州议会选举后欢呼胜利"></a>
-<p>德国选项党支持者在州议会选举后欢呼胜利</p>
-</div> <p>
-<b>新旧更迭</b></p>
-<p>
-在三党谈判之后，各党将在党代会上对谈判结果进行表决。4月12日召开的新州议会首次会议将选出新议长，之后两周内，即在4月25日的会议上再选出新州长。</p>
-<p>
-萨克森-昂哈特的社民党在上周六的党代会上还完成了领导层的新旧更迭。迄今的党主席和议会党团主席卡特琳·布德（Katrin Budde)因选举失利宣布辞职。51岁的利什卡（Burkhard Lischka)以96%的选票高票当选新的党主席。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
