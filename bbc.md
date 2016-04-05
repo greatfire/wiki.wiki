@@ -63,7 +63,7 @@
 </h2>
 <p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。记者随后多次追问，洪磊答：“我对此不作评论”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_guo_boxiong_prosecution_military" target="bbc-mirror">郭伯雄涉嫌受贿案侦查终结 移送审查起诉</a>
 </h2>
