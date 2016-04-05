@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160405/c05nicaragua/" target="nyt-mirror">迷失尼加拉瓜：中国富豪王靖的运河梦</a>
+</h2>
+<p>王靖的尼加拉瓜运河项目动工一年后搁浅，传闻其百亿美元资产缩水约80%，项目前景陷入疑云。而针对环境、土地使用、经济效益等问题，当地民众的反对声浪也日渐高涨。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    在尼加拉瓜一些地区，为了表达对总统丹尼尔·奥尔特加支持运河项目的不满，有人用黑色颜料弹袭击他的画像，里瓦斯的这张就是如此...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160405/t05drive/" target="nyt-mirror">无人驾驶汽车，中国创业者的新冒险</a>
 </h2>
 <p>空气污染和糟糕的交通状况可能催生一个新产业：研究称中国将在15年内成为最大的自动驾驶车辆市场。除了百度这样的巨头，多家创业公司也雄心勃勃地投身这个新领域。                Imaginechina, via Associated Press Images                深圳的交通堵塞。中国的汽车拥有率飙升，交通问题困扰着中国的大城市。                                    Uisee                    吴甘沙（左二）和驭势科技的其他创始人。                    去年，两件事颠覆了当时还是英特尔资...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160401/c01climate/" target="nyt-mirror">中美联合声明，带头承诺签署巴黎气候协议</a>
 </h2>
 <p>习近平和奥巴马宣布将于4月22日签署联合国气候协议。奥巴马敦促其他国家也尽快签字。美国在环境问题上面临国内阻力，但中国出于自身利益会力推减排。                Evan Vucci/Associated Press                去年11月联合国气候变化大会期间，奥巴马总统与习近平主席在巴黎郊外的布尔歇。                 华盛顿——奥巴马总统和习近平主席周四表示，他们将于4月22日签署有关气候变化的《巴黎协议》(Paris Agreement)。当天是该联合国协议开放给各国政府签署的第一天。官员们表示，这个声明展示了世界上最大的两个温室气体排放国的...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160401/c01db-starwood/" target="nyt-mirror">安邦放弃收购喜达屋，竞购大战结束</a>
-</h2>
-<p>安邦周四正式撤回了对喜达屋140亿美元的收购方案，与万豪国际的竞购战戛然而止。安邦未明确解释为何放弃收购。尽管出价更高，但投资人和分析人士对安邦一直有顾虑。                Damian Dovarganes/Associated Press                洛杉矶，喜达屋酒店及度假村国际集团旗下的W酒店。                喜达屋酒店及度假村国际集团(Starwood Hotels and Resorts)并购战突然莫名其妙地终结了。目前，此家连锁酒店的最高出价者，由中国安邦保险领衔的财团在周四正式撤回了价值140亿美元的收购方案。 财团在周四的一份声...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
