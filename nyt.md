@@ -46,6 +46,24 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160405/t05beefcake/" target="nyt-mirror">美国言情小说的封面男神</a>
+</h2>
+<p>美国层出不穷的情爱小说越来越受欢迎，《五十度灰》就是个好例子。而小说封面上肌肉男是招揽更多读者的关键。因此，出版商们非常需要更多的美男子，来吸引读者的眼球。                Laura Morton for The New York Times                杰森·亚伦·巴卡在摄影师波希娅·邵的工作室里为一本爱情小说的封面摆姿势拍照。据42岁的巴卡估算，他上过近500个小说封面。                                    Laura Morton for The New York Times                    邵在电...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160405/t05futuretense/" target="nyt-mirror">数字时代里，那些对社交媒体说“不”的人</a>
+</h2>
+<p>由于厌恶社交媒体暴露个人隐私，有这么一些人，开始坚决抵制使用社交网络，小心翼翼地不在网上主动透露自己的一点儿信息。在数字时代，这些“透明人”显得神秘又反常。                Kiersten Essenpreis                                去年8月，奥特莎·莫什费格(Ottessa Moshfegh)出版她的处女小说《艾琳》(Eileen)时，没有使用任何网络宣传工具。《名利场》杂志(Vanity Fair)发现，34岁的莫什费格十分反常，既没有社交媒体简介，也没有自己的网站。在网上也找不到她的很多个人信息。莫什费格让自己“谷歌不到”（除了她的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160405/t05mag-warriors1/" target="nyt-mirror">当创投遇上NBA（上）：硅谷的篮球迷</a>
+</h2>
+<p>在硅谷地区，乃至围绕它形成的一个精通技术的精英阶层里，有着大量的篮球迷。他们在三四十岁赚了很多钱后，想做点有成就感的事。于是，他们开始纷纷购买NBA球队。                    Ian Allen for The New York Times                    金州勇士队的斯蒂芬·库里正在投篮。                    今年初的一个早上，天还没亮，金州勇士队(Golden State Warriors)的多数所有人乔·莱科布(Joe Lacob)开着他的梅赛德斯旅行车行驶在斯坦福大学校园里。他把车停在了商学院附近附近，而后在蒙蒙细雨中沿着人行道...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160405/c05nicaragua/" target="nyt-mirror">迷失尼加拉瓜：中国富豪王靖的运河梦</a>
 </h2>
 <p>王靖的尼加拉瓜运河项目动工一年后搁浅，传闻其百亿美元资产缩水约80%，项目前景陷入疑云。而针对环境、土地使用、经济效益等问题，当地民众的反对声浪也日渐高涨。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    在尼加拉瓜一些地区，为了表达对总统丹尼尔·奥尔特加支持运河项目的不满，有人用黑色颜料弹袭击他的画像，里瓦斯的这张就是如此...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160401/c01sanctions/" target="nyt-mirror">中朝边境有漏洞，违禁物资继续跨过鸭绿江</a>
 </h2>
 <p>联合国对朝鲜实施的新制裁很大程度上依赖中国的配合，才能见效。但在丹东中朝边境，海关的监管仍存疏漏，煤铁和稀土走私猖獗。中国还给朝鲜石油进口开了口子。                Johannes Eisele/Agence France-Presse — Getty Images                朝鲜新义州，与中国边境城市丹东的对面，中间隔着一条鸭绿江。3月通过的对朝鲜的制裁协议，似乎对中朝贸易影响不大。                                    Yonhap/Agence France-Presse — Getty Images          ...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160401/c01chinalee/" target="nyt-mirror">访谈：在中国躲藏十年的脱北女孩</a>
-</h2>
-<p>1997年，17岁的朝鲜女孩李炫秀穿过鸭绿江，在中国隐姓埋名躲藏了十年，最终抵达韩国。她最近在北京公开讲述了自己的故事，同时谈到脱北者的困境和中朝关系。                Helene Franchineau/Associated Press                中国与朝鲜之间的边界很大一部分在鸭绿江上。图为鸭绿江上的一艘朝鲜船只。                                    Fred Dufour/Agence France-Presse — Getty Images                    李炫秀                ...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160401/tc01lens-walter/" target="nyt-mirror">你的家具吞噬了你的个性？</a>
-</h2>
-<p>在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。                Margeaux Walter                                在琳琅满目应有尽有的宜家，你是否会感到迷失？艺术家玛格·沃克通过镜头呈现了在这样的大众化消费生活中，人们如何逐渐失去自己的个性，反而成为家具的“消费品”。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160401/c01climate/" target="nyt-mirror">中美联合声明，带头承诺签署巴黎气候协议</a>
-</h2>
-<p>习近平和奥巴马宣布将于4月22日签署联合国气候协议。奥巴马敦促其他国家也尽快签字。美国在环境问题上面临国内阻力，但中国出于自身利益会力推减排。                Evan Vucci/Associated Press                去年11月联合国气候变化大会期间，奥巴马总统与习近平主席在巴黎郊外的布尔歇。                 华盛顿——奥巴马总统和习近平主席周四表示，他们将于4月22日签署有关气候变化的《巴黎协议》(Paris Agreement)。当天是该联合国协议开放给各国政府签署的第一天。官员们表示，这个声明展示了世界上最大的两个温室气体排放国的...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>

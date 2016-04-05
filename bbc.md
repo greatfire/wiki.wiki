@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_usa_election_republican_candidates" target="bbc-mirror">美国大选观察：共和党能否“弄掉”特朗普？</a>
+</h2>
+<p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
 </h2>
 <p>中国外交部长王毅星期二（4月5日）抵达缅甸，与昂山素季举行了会谈，成为她上台以后首位与她见面的外交部长。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160404_vid_new_kim_philby" target="bbc-mirror">视频：英国著名的双面间谍菲尔比的旧视频曝光</a>
 </h2>
 <p>英国最著名的双面间谍菲尔比的从未被曝光的视频面世，菲尔比在视频中讲述自己双面间谍的生涯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_china_social_media" target="bbc-mirror">巴拿马文件涉中共高层 微博讨论似被禁</a>
-</h2>
-<p>中国似乎禁止在社交媒体上讨论被泄露出来的“巴拿马文件”，文件点名包括习近平姐夫在内的数名中国权贵在海外隐藏财富。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
