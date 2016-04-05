@@ -110,7 +110,7 @@
 </h2>
 <p>1997年，17岁的朝鲜女孩李炫秀穿过鸭绿江，在中国隐姓埋名躲藏了十年，最终抵达韩国。她最近在北京公开讲述了自己的故事，同时谈到脱北者的困境和中朝关系。                Helene Franchineau/Associated Press                中国与朝鲜之间的边界很大一部分在鸭绿江上。图为鸭绿江上的一艘朝鲜船只。                                    Fred Dufour/Agence France-Presse — Getty Images                    李炫秀                ...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/lens/20160401/tc01lens-walter/" target="nyt-mirror">你的家具吞噬了你的个性？</a>
 </h2>
