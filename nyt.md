@@ -140,7 +140,7 @@
 </h2>
 <p>中国外交官难打交道是出了名的，但你很少听到人讲述到底有多难。新加坡一位资深外交官近日在演讲中，谈到了中国在谈判、国家领导人接待、南海秩序等方面的强硬做法。                Armed Forces of The Philippines, via European Pressphoto Agency                在有争议的南沙群岛，中国在赤瓜礁上修造了建筑物。照片由菲律宾军方提供。菲律宾和其他几个东南亚国家在南海与中国存在尚未解决的领土争端。                北京——中国外交官难打交道是出了名的，但你很少听到人讲述到底有多难。新加坡一位资深外交官揭开...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160331/c31tibet/" target="nyt-mirror">藏语教育倡导者被控煽动分裂国家</a>
 </h2>
