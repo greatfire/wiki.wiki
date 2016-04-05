@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_world_reax" target="bbc-mirror">藏富密件曝光：西方急调查 东方称阴谋论</a>
+</h2>
+<p>巴拿马律师所全球权贵藏富资料被泄露以来，全球反响强烈。西方媒体聚焦知名涉案人物。俄中则在屏蔽消息同时，指责背后有“阴谋”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_china_link" target="bbc-mirror">视频：巴拿马文件涉及中国高层领导人亲属</a>
 </h2>
 <p>从名为莫萨克·冯赛卡的巴拿马法律服务公司泄露出来的文件显示，中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160405_panama_papers_sanctioned_clients" target="bbc-mirror">巴拿马文件：莫萨克·冯赛卡律所“协助被制裁企业”</a>
 </h2>
 <p>多份文件显示，在当前这次大规模资料外泄事件中心的巴拿马法律服务公司曾协助遭受国际制裁的客户。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_papers_protesters_iceland_pm" target="bbc-mirror">巴拿马文件：示威者呼吁冰岛总理辞职</a>
-</h2>
-<p>大批示威民众聚集在冰岛首都雷克雅未克的国会大楼前，要求被指在一家离岸公司隐藏投资财富的冰岛总理下台。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
