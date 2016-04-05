@@ -21,7 +21,7 @@
 </h2>
 <p>莫萨克冯赛卡泄露的文件显示，卡梅伦过世的父亲就曾利用过一种离岸贸易中最隐秘的手段。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_story_taiwan_chiang" target="bbc-mirror">台湾讲古：“总统蒋公”去世的那一天</a>
 </h2>
