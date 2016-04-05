@@ -27,7 +27,7 @@
 </h2>
 <p>1975年4月5日，许久已经没有出现在人们面前的蒋介石去世，当时他据称是87岁，接着台湾“举国悼唁”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_qa" target="bbc-mirror">巴拿马文件：我们知道的是什么？</a>
 </h2>
