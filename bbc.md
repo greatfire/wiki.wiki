@@ -39,7 +39,7 @@
 </h2>
 <p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_china_social_media" target="bbc-mirror">巴拿马文件涉中共高层 微博讨论似被禁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>BBC找到了一段关于著名的双面间谍菲尔比(Kim Philby)的从未被曝光的视频，菲尔比在其中讲述自己的间谍经历。他在克格勃的前同事说，菲尔比一生无悔。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160404_coc_china_nuclear_double_standard" target="bbc-mirror">大家谈中国：中国核安全观有没有双重标准？</a>
 </h2>
