@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_china_nkorea_sanctions" target="bbc-mirror">中国宣布禁止从朝鲜进口煤炭和矿产</a>
+</h2>
+<p>中国商务部宣布，为执行联合国有关朝鲜的决议，禁止从朝鲜进口黄金和稀土，也不准许向其出口飞机燃油和用于制造火箭燃料的其他石油产品。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_qingming_shanghai_ash_house" target="bbc-mirror">中国上海墓价贵 郊区商品房变“私人墓园”</a>
+</h2>
+<p>又到清明。上海崇明等地郊区的一些平日空闲的商品房忽然有了人气。不过，房主不是来小住，而是为了“扫墓”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_china_link" target="bbc-mirror">视频：巴拿马文件涉及中国高层领导人亲属</a>
 </h2>
 <p>从名为莫萨克·冯赛卡的巴拿马法律服务公司泄露出来的文件显示，中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
@@ -93,13 +105,13 @@
 </h2>
 <p>巴基斯坦当地媒体引用巴拿马文件中泄漏的内容称，谢里夫的三个孩子与离岸公司有关联。反对党已要求对谢里夫家族“隐藏在海外的财产”进行调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_ex-new_zealand_premier_clark_un" target="bbc-mirror">新西兰前总理克拉克将参选联合国秘书长</a>
 </h2>
 <p>新西兰前总理海伦·克拉克（Helen Clark）宣布竞选联合国秘书长，从而结束了此前长达几个月的猜测。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160405_panama_papers_sanctioned_clients" target="bbc-mirror">巴拿马文件：莫萨克·冯赛卡律所“协助被制裁企业”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_story_taiwan_chiang" target="bbc-mirror">台湾讲古：“总统蒋公”去世的那一天</a>
 </h2>
 <p>1975年4月5日，许久已经没有出现在人们面前的蒋介石去世，当时他据称是87岁，接着台湾“举国悼唁”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160404_panama_qa" target="bbc-mirror">巴拿马文件：我们知道的是什么？</a>
-</h2>
-<p>国际媒体日前披露了多达1100余万份全球政要利用“避税天堂”的机密文件，震惊世界舆论。文件涉及中国多名现任及前任领导人家族成员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160404_panama_papers_china_leaders" target="bbc-mirror">巴拿马文件：中国领导人家族利用“避税天堂”</a>
-</h2>
-<p>从名为莫萨克冯赛卡的巴拿马法律服务公司泄露出来的文件，披露中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
