@@ -63,7 +63,7 @@
 </h2>
 <p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。记者随后多次追问，洪磊答：“我对此不作评论”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_guo_boxiong_prosecution_military" target="bbc-mirror">郭伯雄涉嫌受贿案侦查终结 移送审查起诉</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>巴基斯坦当地媒体引用巴拿马文件中泄漏的内容称，谢里夫的三个孩子与离岸公司有关联。反对党已要求对谢里夫家族“隐藏在海外的财产”进行调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_ex-new_zealand_premier_clark_un" target="bbc-mirror">新西兰前总理克拉克将参选联合国秘书长</a>
 </h2>
 <p>新西兰前总理海伦·克拉克（Helen Clark）宣布竞选联合国秘书长，从而结束了此前长达几个月的猜测。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160405_panama_papers_sanctioned_clients" target="bbc-mirror">巴拿马文件：莫萨克·冯赛卡律所“协助被制裁企业”</a>
 </h2>
