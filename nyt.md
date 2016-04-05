@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/c05hongfilm/" target="nyt-mirror">《十年》香港电影金像奖折桂，大陆媒体噤声</a>
+</h2>
+<p>描绘香港被大陆同化丧失自治的反乌托邦电影《十年》在香港电影金像奖上获得最佳电影奖。大陆媒体在报道中对此缄口不提。官媒曾批《十年》是“思想病毒”。                Reuters                周日在香港电影金像奖颁奖礼上接受最佳电影奖后，《十年》的监制蔡廉明（中）与几位导演和演员在台上。                香港——在周日晚的一个类似奥斯卡颁奖仪式的晚会上，香港电影金像奖宣布了21个电影奖项的获奖名单。不过，如果你只看中国大陆的新闻报道的话，名单上只有20个奖项。这是因为本届最佳电影奖颁给了一部名为《十年》的独立制作的低成本影片。该片描绘了香港在大陆政府...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160405/c05leak/" target="nyt-mirror">“巴拿马文件”泄密，多国政要隐秘资产曝光</a>
 </h2>
 <p>一家巴拿马律所大批机密文件泄露，140名各国政要、体育及商业明星的离岸账户曝光。其中包括十几位现任和前任大国领导人，普京的两位密友也名列其中。                Maxim Shemetov/Agence France-Presse — Getty Images                这些文件披露了140名政界人士和官员的离岸银行账户，其中包括与俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)关系密切的数人。                                    J. Scott Applewhite/Associated Press  ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160331/c31db-wanda/" target="nyt-mirror">万达商业地产将退市，母公司高价回购</a>
 </h2>
 <p>万达集团宣布出高价对子公司万达商业启动私有化，消息传出，万达商业股价大涨。万达商业地产公司2014年在香港上市。集团没有解释退市决定的原因。                Ng Han Guan/Associated Press                北京，由万达经营的一家影院。2月，万达商业地产曾遭惠誉下调评级。                香港——周四，中国大连万达集团表示拟对旗下的万达商业地产公司启动私有化，估值约40亿美元。2014年，万达商业地产在香港的公开募股(IPO)为当时亚洲最大规模，筹集到了37亿美元。短短15个月后便可能退市。为何在上市后如此短时间内考虑私有化，万...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160331/t31smallcruise/" target="nyt-mirror">邮轮旅行，也可以小而美</a>
-</h2>
-<p>一艘船上数千人，食物管够管饱毫无特色，各种娱乐没完没了——如果大型邮轮让你感到厌烦不安，或许你该试试只能搭载数十人的小型邮轮，前往大型邮轮并不会去的地方。                Matthew Ryan Williams for The New York Times                搭载22名游客的“巡游探索号”停泊在不列颠哥伦比亚的路易莎公主湾。                                    Matthew Ryan Williams for The New York Times                    “巡游探索号”停泊在杰迪戴亚...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
