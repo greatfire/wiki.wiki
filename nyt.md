@@ -32,7 +32,7 @@
 </h2>
 <p>在中国媒体管制日益收紧之际，澎湃新闻把目光投向海外市场，推出了名为“第六声”的英文版。副主编魏星相信，“第六声”的政治色彩会“比较淡”。                Eric LeLeu for The New York Times                “我们只是用一种更具人性化的方式讲述这些故事，”魏星说道。他是由中国共产党监管的一家中文媒体的英文版“第六声”的编辑。                                    Eric LeLeu for The New York Times                    澎湃新闻将推出名为“第六声”的英文版，...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06artsbeat-zhang/" target="nyt-mirror">张大千《桃源图》拍出破纪录高价</a>
 </h2>
