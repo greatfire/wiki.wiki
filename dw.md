@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IQ08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美总统初选：特朗普再碰壁、桑德斯胜克林顿</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国共和党总统参选人克鲁兹（Ted Cruz）在威斯康辛州举行的初选中胜出。该党目前获总统候选人提名希望最大的特朗普（Donald Trump）遭受冲击，这名成功的商界大亨希望铺垫每一级通向胜利的台阶，期待今年7月共和党对其正式提名为该党的总统候选人。特朗普已经得到500名党代表的支持，离提名所需的最低限还差737名。克鲁兹目前只得到481名党代表的支持。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B8%8D%E7%AE%A1%E4%B8%8B%E5%B1%8A%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E6%98%AF%E8%B0%81%E6%97%A0%E7%A2%8D%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB/a-19119645" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京：不管下届美国总统是谁，无碍双边关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府总理李克强今天在两会闭幕记者会上表示，不管明年谁入主白宫，中美关系的发展都“不受影响”。这是中国最高层首次直接涉及美国选举话题。此前，尤其是共和党候选竞争人特朗普有关“六四”的言论曾引发不少海外民运组织及个人的批评。
+(16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%88%9D%E9%80%89%E5%A4%A7%E5%B1%80%E5%88%9D%E5%AE%9A/a-19119316" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国初选大局初定？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在昨天的又一个“超级星期二”初选中，共和党的特朗普和民主党的希拉里·克林顿再度获胜。特朗普党内最大竞争对手之一的卢比奥宣布退选。中国最高层首次直接表态。
+(16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E4%B8%8A%E6%BC%94%E8%AE%B2%E5%8F%96%E6%B6%88-%E5%8F%B0%E4%B8%8B%E4%B9%B1%E6%88%90%E4%B8%80%E5%9B%A2/a-19112660" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">特朗普台上演讲取消 台下乱成一团</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在美国的总统初选中，还没有人像共和党候选人特朗普这样受争议。这位亿万富翁在芝加哥大学举行竞选活动时，遭到反对者的强烈抗议。
+(12.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+克鲁兹周二的阶段性胜利多少让共和党获得喘息的机会，该党希望阻止来自纽约的富商特朗普继续向总统宝座挺进。美国共和党担心假如特朗普代表本党竞选总统，将会在11月的正式投票中大败于对方。</p>
+<p>
+威斯康辛州的选举结果一揭晓，克鲁兹便对他的支持者发表了演说："今夜是一个转折，一次集体的呐喊。"他还说，这一结果是威斯康辛州辛勤苦干的人民向全体美国人的发声。</p>
+<p>
+此间共和党内为争夺在党内出线展开了肮脏的口水战。克鲁兹竞选团的首席发言人说，目前共和党阵营第3号参选人、俄亥俄州州长卡西奇（John Kasich）之所以没有退出竞选，是因为觊觎副总统的职位，很可能是同特朗普密谋的结果。特朗普阵营对特鲁兹的攻击是："特鲁兹比玩偶更糟糕，他是一个共和党高层安插的特洛伊木马，企图盗窃该党对特朗普先生的总统候选人提名。"</p>
+<p>
+民主党在威斯康辛州的胜者是桑德斯，这是他在本次初选中连续6次战胜克林顿。但想超过克林顿还有很大的障碍，她在前一阶段的初选中拿下的选票优势很难被桑德斯撼动，而且党内所谓的"超级选举人"也都会将选票投给克林顿。据《华盛顿邮报》的报道，克林顿目前拥有的党内支持票数为1743，桑德斯为1056。4月19日的选举在纽约州举行，接下来的4月26日的5个州的投票均位于美国东部。威斯康辛的选举揭晓时，克林顿本人并不在场，她正在纽约州进行着募捐。通过推特她向桑德斯表示了祝贺。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQ05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”涉事律所心里也苦</a>
 </h2>
 <p>
@@ -947,109 +1003,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IP9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国没有“公平竞赛”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）里约热内卢奥运会还有五个月就要开始，距离欧洲足球锦标赛更是不到70天。正在人们翘首企盼本年度两大体育赛事之时，英国却曝出严重的兴奋剂丑闻。根据德国西德意志电视台（WDR）和英国报纸《星期日泰晤士报》（Sunday Times）的调查，伦敦妇科医生马克·博纳尔（Mark Bonar）在过去六年中为大约150名顶尖运动员提供兴奋剂，据称其中包括英超球队阿森纳、切尔西和莱切斯特城的球员，还有环法自行车大赛参赛者、拳击运动员以及网球选手。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E5%AE%98%E5%91%98%E5%8F%8D%E9%A9%B3%E6%8E%A9%E7%9B%96%E6%8C%87%E6%8E%A7/a-19141443" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国反兴奋剂官员反驳"掩盖"指控</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B4%E5%A5%8B%E5%89%82%E4%B8%91%E9%97%BB%E4%B8%8D%E6%96%AD-%E9%83%BD%E6%98%AF%E7%B1%B3%E5%B1%88%E8%82%BC%E6%83%B9%E7%9A%84%E7%A5%B8/a-19111742" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兴奋剂丑闻不断 都是米屈肼惹的祸</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际冬季两项联盟今冬已经查出三例使用兴奋剂案例。俄罗斯速滑协会也被指责曾大量购买米屈肼——从今年1月1日起被禁的药物。 (11.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%93%E5%9D%9B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB-%E8%8E%8E%E6%8B%89%E6%B3%A2%E5%A8%83%E4%B9%9F%E6%9C%AA%E8%83%BD%E5%B9%B8%E5%85%8D/a-19100447" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国电视台再次爆料俄罗斯田径领域的兴奋剂丑闻，其运动员参加巴西奥运会的前景堪忧。与此同时，前世界头号种子选手、俄罗斯网球美女莎拉波娃也因未能通过药检而可能面临1年禁赛。 (08.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%9C%BA%E6%9E%84%E5%86%BB%E7%BB%93%E4%BF%84%E7%BD%97%E6%96%AF%E4%BC%9A%E5%91%98%E8%B5%84%E6%A0%BC/a-18862227" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界反兴奋剂机构冻结俄罗斯会员资格</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国电视一台的一部电视纪录片揭露震惊世界的兴奋剂丑闻，现在世界反兴奋剂机构对俄罗斯做出严厉处罚。而另一个受到指责的国家肯尼亚暂时“躲过一劫”。其它一些国家的反兴奋剂机构也受到指责。
-(19.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E9%81%AD%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E4%B8%A5%E5%8E%89%E5%88%B6%E8%A3%81%E5%85%A8%E9%9D%A2%E7%A6%81%E8%B5%9B/a-18849925" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯遭国际田联严厉制裁全面禁赛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因涉嫌“系统性”使用兴奋剂的俄罗斯田协被国际田联暂时取消会员资格并禁止其运动员参加国际赛事，包括2016年里约热内卢奥运会。
-(14.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%B3%95/a-18848574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国联邦议院通过反兴奋剂法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经过多年的讨论与争议，德国终于通过了反兴奋剂法。在联邦议院对该法进行辩论表决之日，虽然议会大厅内参加辩论者人数不多，但是辩论非常热烈。执政联盟对该法表示满意，反对党则认为存在缺陷。
-(13.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><b>多年老手</b></p>
-<p>
-在西德意志电视台播放的<a href="http://www1.wdr.de/mediathek/video/sendungen/sport-inside/video-sport-inside---sendung-vom--108.html">记录片</a>中，一名佯装"顾客"的调查记者暗携摄像机前往伦敦拜会这名医生。面对"未来的主顾"，博纳尔颇为详尽地介绍了自己大量的秘密兴奋剂生意。"我所做的一些治疗在职业体育领域当然是被禁止的，"西德意志电视台发布的消息中引述了博纳尔当时的说法，"但是，很多年来已经有许多运动员接受了我的治疗，几乎涉及所有体育项目。"</p>
-<p>
-报道中涉及的三家英超俱乐部均驳斥相关指控。"这些指责是错误的，毫无根据的，"切尔西俱乐部如此回应。该俱乐部从未要求博纳尔提供服务，也不知道有切尔西俱乐部球员曾接受过他的诊治。拥有厄齐尔和默特萨克这两名德国国脚的阿森纳俱乐部则表示，他们完全遵守反兴奋剂规定。</p>
-<p>
-<b>运动员：压力与年龄同比增长</b></p>
-<p>
-但是，按照博纳尔的说法，他曾与英国和国外的球员做过兴奋剂交易。"其中还包括一个很有名的球员，我给他开了促红细胞生成素（EPO）、睾丸激素和生长激素，"这名医生在暗访中这样说道。"反正足球运动员也很少接受（兴奋剂）测试。超过30岁的球员必须做些什么，否则他们根本无法与18岁的小伙子们竞争。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19162933/19161145" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19161145_401,00.jpg" alt="Symbolbild Erstliga Fußball FC Arsenal" title="据称博纳尔医生的“客户”中也包括一些英超球员"></a>
-<p>据称博纳尔医生的“客户”中也包括一些英超球员</p>
-</div>
-<p>即将担任世界反兴奋剂组织（WADA）主席的奥利维尔·尼格利(Olivier Niggli)在观看了相关记录片后大表震惊："看到一名医师被揭发曾做出这样的事情，这让非常令人恐慌。"而更要命的是，在前不久俄罗斯体育界
-<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%9C%BA%E6%9E%84%E5%86%BB%E7%BB%93%E4%BF%84%E7%BD%97%E6%96%AF%E4%BC%9A%E5%91%98%E8%B5%84%E6%A0%BC/a-18862227">大规模使用兴奋剂</a>的消息传出后，正是英国反兴奋剂机构（UKAD）受到国际反兴奋剂组织的委托，负责制定对俄罗斯运动员进行检测的计划。而现在博纳尔丑闻曝光后，英国反兴奋剂机构自己也成为了众矢之的。</p>
-<p>
-<b>"如同兰斯·阿姆斯特朗的医生"</b></p>
-<p>
-根据西德意志电视台透露的消息，很久以前就有一名自己也成为兴奋剂受害者的运动员向英国反兴奋剂机构举报了博纳尔，甚至还提供了相关证据。但该机构却在2015年年初向这名举报者表示，没有足够理由对博纳尔展开调查。这名目前已经遭到禁赛的运动员表示："我认为，博纳尔医生就像是兰斯·阿姆斯特朗的兴奋剂医师费拉里……是博纳尔让我使用了睾丸激素和其他禁药。他曾问我：你有没有试过促红细胞生成素？或者生长激素？"</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Deeply concerned by allegations of doping revealed by <a href="https://twitter.com/hashtag/SundayTimes?src=hash">#SundayTimes</a> Have asked for urgent<br>investigation and will meet <a href="https://twitter.com/hashtag/UKAD?src=hash">#UKAD</a> tomorrow.</p>— John Whittingdale (@JWhittingdale) <a href="https://twitter.com/JWhittingdale/status/716706410650865664">2016年4月3日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-面对发生在本国的这起兴奋剂丑闻事件，英国文化、媒体、体育部大臣维廷戴尔（John Whittingdale）表示深感震惊，并极度忧虑。他已经下令，对针对英国反兴奋剂机构的相关指控展开调查。英国的七项全能奥运冠军得主恩尼斯-希尔（Jennifer Ennis-Hill）对这起丑闻感到气愤不已："这起事件显示出，英国体育界的兴奋剂问题比我们许多人所想象的要严重得多。"</p>
-<p>
-英国反兴奋剂组织发表声明称，那名提出举报的运动员所提供的证据并不足以取缔博纳尔的行医资格。"2014年10月，英国反兴奋剂机构从这名运动员那里得到一些手写处方。他宣称，这些是博纳尔医生开具的。"但是在经过中立鉴定人员的核查后，该机构当时决定不再对此案展开进一步调查。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
