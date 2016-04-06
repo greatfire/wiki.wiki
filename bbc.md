@@ -21,7 +21,7 @@
 </h2>
 <p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_usa_election_2016_cruz_wisconsin" target="bbc-mirror">美国大选：克鲁兹挫特朗普取胜威斯康辛州</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>巴拿马密件揭露全球政商权贵避税、洗钱的秘密，当中包括英国首相卡梅伦的已故父亲经营一家离岸控股公司，在英国规避缴税达30年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_us_china_cyber_war" target="bbc-mirror">美国网战司令担心中国从事商业网络攻击</a>
 </h2>
