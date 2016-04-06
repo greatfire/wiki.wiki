@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06xp-panamaqa/" target="nyt-mirror">关于“巴拿马文件”，我们知道些什么</a>
+</h2>
+<p>143名政界人士及其亲友出现在文件名单中，包括俄总统普京的密友；冰岛总理在文件曝光后辞职。泄密律所的客户包括中共政治局八名前任或现任委员，及中国官员的家人。                European Pressphoto Agency                周一，冰岛总理西格门迪尔·戴维·贡劳格松在雷克雅未克向议会致辞。他于周二辞去了总理一职。                本周，全球多家新闻机构根据一家巴拿马律师事务所泄露的一批机密文件发表了报道。文章披露了一些世界上最具权势的人物如何使用在离岸银行设立的账户，隐藏自己的财富或进行避税。据媒体报道，这些“巴拿马文件”中提到了许多...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160406/t06sting/" target="nyt-mirror">美国的“钓鱼执法”：设空壳学校打击签证诈骗</a>
 </h2>
 <p>学生签证诈骗在全美日渐增多，“野鸡大学”以办理签证作为交换，向中印等国学生非法收取费用。美国土安全部在2012年成立空壳学校“北新泽西大学”以诱捕犯罪分子。                Richard Perry/The New York Times                位于新泽西州克兰福德的这栋办公楼用作了北新泽西大学的地址。                表面上，北新泽西大学(University of Northern New Jersey)看似合法。学校有自己的网站，印章上用拉丁文写着“人文、求知、正直”(Humanus，Scientia，Integritas)。网站上还列...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>王靖的尼加拉瓜运河项目动工一年后搁浅，传闻其百亿美元资产缩水约80%，项目前景陷入疑云。而针对环境、土地使用、经济效益等问题，当地民众的反对声浪也日渐高涨。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    在尼加拉瓜一些地区，为了表达对总统丹尼尔·奥尔特加支持运河项目的不满，有人用黑色颜料弹袭击他的画像，里瓦斯的这张就是如此...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160405/t05drive/" target="nyt-mirror">无人驾驶汽车，中国创业者的新冒险</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160405/c05leak/" target="nyt-mirror">“巴拿马文件”泄密，多国政要隐秘资产曝光</a>
 </h2>
 <p>一家巴拿马律所大批机密文件泄露，140名各国政要、体育及商业明星的离岸账户曝光。其中包括十几位现任和前任大国领导人，普京的两位密友也名列其中。                Maxim Shemetov/Agence France-Presse — Getty Images                这些文件披露了140名政界人士和官员的离岸银行账户，其中包括与俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)关系密切的数人。                                    J. Scott Applewhite/Associated Press  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/c05chongqing/" target="nyt-mirror">重庆文革墓园：被湮没的红卫兵武斗往事</a>
-</h2>
-<p>在这座唯一保留至今的文革死难者大型墓园中，埋骨于此的多为死于武斗的红卫兵。中共回避文革历史，但对亲历者和遇难者家属来说，惨烈的伤痛记忆无法磨灭。                Gilles Sabrie for The New York Times                墓园的大门。这座墓园位于重庆沙坪坝区，通常不对公众开放。文革期间，不同的红卫兵派系在重庆进行武斗，当时的很多死者都葬在这里。                                                                            中国重庆——在悼念死者的中国传统节日里，郑志...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

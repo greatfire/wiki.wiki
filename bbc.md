@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fonseca" target="bbc-mirror">巴拿马文件：创办人称自己是“受害人”</a>
+</h2>
+<p>大批机密文件外泄的莫萨克·冯赛卡法律服务公司的合伙律师说，公司是黑客（骇客）攻击的“受害人”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_kangxi_seal_auction" target="bbc-mirror">视频：康熙御玺在香港苏富比千万美元成交</a>
+</h2>
+<p>中国清朝皇帝康熙的一枚用檀香木做的御玺（也称印玺）在香港苏富比拍卖行拍下一千多万美元。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160406_coc_china_graveyard_house" target="bbc-mirror">大家谈中国：买不起墓地买商品房存放骨灰是对谁的“敦促”？</a>
+</h2>
+<p>买不起墓地买商品房存放骨灰是对政府解决“死不起”的“敦促”，这表面看是民众的尴尬，说到底还是政府墓地执政不作为的尴尬。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_military_aircraft" target="bbc-mirror">日本军警联手在鹿儿岛山区寻找失联飞机</a>
 </h2>
 <p>日本的空中自卫队和鹿儿岛的警方与消防人员在当地山区搜寻一架在周三（6日）下午失去联系的飞机。</p>
@@ -45,7 +63,7 @@
 </h2>
 <p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_usa_election_2016_cruz_wisconsin" target="bbc-mirror">美国大选：克鲁兹挫特朗普取胜威斯康辛州</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_myanmar_suukyi_new_post" target="bbc-mirror">缅甸国会通过 为昂山素季设立实权要职</a>
 </h2>
 <p>缅甸联邦议会上下两院先后通过设立国务顾问的法案，预计全国民主联盟主席昂山素季将出任这个职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_japan_philippines_navy" target="bbc-mirror">日本大型护卫舰“伊势”号或参加美菲军演</a>
-</h2>
-<p>海上自卫队正在就最大级别的直升机护卫舰“伊势”号首次停靠菲律宾吕宋岛苏比克湾并与美菲两国海军进行联合演习一事进行协调。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_paper_iceland_quits" target="bbc-mirror">巴拿马密件发酵 冰岛总理被迫辞职</a>
-</h2>
-<p>泄露各国名人政要亲属财富状况的"巴拿马文件"不断发酵，冰岛总理贡劳格松宣布辞职，成为此次风波中首位下台的政府首脑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160405_vitamin_d_heals_heart" target="bbc-mirror">健康：维他命D可以帮助“修补破损的心脏”</a>
-</h2>
-<p>一项研究显示，维他命D补充剂可以帮助心脏病人改善病情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
