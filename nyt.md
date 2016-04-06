@@ -128,19 +128,19 @@
 </h2>
 <p>美国层出不穷的情爱小说越来越受欢迎，《五十度灰》就是个好例子。而小说封面上肌肉男是招揽更多读者的关键。因此，出版商们非常需要更多的美男子，来吸引读者的眼球。                Laura Morton for The New York Times                杰森·亚伦·巴卡在摄影师波希娅·邵的工作室里为一本爱情小说的封面摆姿势拍照。据42岁的巴卡估算，他上过近500个小说封面。                                    Laura Morton for The New York Times                    邵在电...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160405/t05futuretense/" target="nyt-mirror">数字时代里，那些对社交媒体说“不”的人</a>
 </h2>
 <p>由于厌恶社交媒体暴露个人隐私，有这么一些人，开始坚决抵制使用社交网络，小心翼翼地不在网上主动透露自己的一点儿信息。在数字时代，这些“透明人”显得神秘又反常。                Kiersten Essenpreis                                去年8月，奥特莎·莫什费格(Ottessa Moshfegh)出版她的处女小说《艾琳》(Eileen)时，没有使用任何网络宣传工具。《名利场》杂志(Vanity Fair)发现，34岁的莫什费格十分反常，既没有社交媒体简介，也没有自己的网站。在网上也找不到她的很多个人信息。莫什费格让自己“谷歌不到”（除了她的...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160405/t05mag-warriors1/" target="nyt-mirror">当创投遇上NBA（上）：硅谷的篮球迷</a>
 </h2>
 <p>在硅谷地区，乃至围绕它形成的一个精通技术的精英阶层里，有着大量的篮球迷。他们在三四十岁赚了很多钱后，想做点有成就感的事。于是，他们开始纷纷购买NBA球队。                    Ian Allen for The New York Times                    金州勇士队的斯蒂芬·库里正在投篮。                    今年初的一个早上，天还没亮，金州勇士队(Golden State Warriors)的多数所有人乔·莱科布(Joe Lacob)开着他的梅赛德斯旅行车行驶在斯坦福大学校园里。他把车停在了商学院附近附近，而后在蒙蒙细雨中沿着人行道...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160405/c05nicaragua/" target="nyt-mirror">迷失尼加拉瓜：中国富豪王靖的运河梦</a>
 </h2>
