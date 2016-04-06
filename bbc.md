@@ -27,7 +27,7 @@
 </h2>
 <p>中国外交部长王毅星期三（4月6日）表示，中国有信心通过与缅甸举行友好会谈来解决双方的经济纠纷。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/04/160406_china_watch_rothschild_qinghua_university" target="bbc-mirror">透视中国：从清华接待“假”罗斯柴尔德谈起</a>
 </h2>
