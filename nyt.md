@@ -38,7 +38,7 @@
 </h2>
 <p>张大千晚年巨作《桃源图》周二在香港苏富比拍卖会以3000多亿美元成交，创下张大千作品的新纪录。这件画作被上海龙美术馆创始人刘益谦和王薇购得。                    Bobby Yip/Reuters                    在香港苏富比中国书画拍卖会预展中展示的张大千《桃源图》。                     北京——周二，低迷的艺术品拍卖市场创下佳绩，在香港苏富比(Sotheby’s)中国书画拍卖会的第一部分中，20世纪中国画家张大千的一幅作品以创纪录的3470万美元（含佣金）成交。此画名为《桃源图》，是作于1982年的一幅立轴，成交价比估价830万美...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160406/cc06kato/" target="nyt-mirror">安倍的南海策略与特朗普的“小炸弹”</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>一家巴拿马律所大批机密文件泄露，140名各国政要、体育及商业明星的离岸账户曝光。其中包括十几位现任和前任大国领导人，普京的两位密友也名列其中。                Maxim Shemetov/Agence France-Presse — Getty Images                这些文件披露了140名政界人士和官员的离岸银行账户，其中包括与俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)关系密切的数人。                                    J. Scott Applewhite/Associated Press  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/c05chongqing/" target="nyt-mirror">重庆文革墓园：被湮没的红卫兵武斗往事</a>
 </h2>

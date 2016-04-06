@@ -60,7 +60,7 @@
 </h2>
 <p>//@崔小平律师: [哈哈][哈哈][哈哈]//@谢文://@陈业文新大都:今日中国各大媒体、北京的警力、亿万网民正聚焦798附近的一个商务酒店。[挖鼻] //@Ming_the_Great_大明: //@卓越兄:青瓦台發言人會不會罵自己的「央媒」捕风捉影？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961264197248625" target="freeweibo-mirror">大国抗压能力不一样。[酷]//@香山飘飘姐: 遇点小破事就辞…</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>任凭风浪起，稳坐钓鱼船<br><img src="http://ww2.sinaimg.cn/large/0062GPrqjw1f2muxorf2zj30eg0ez0vk.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961220941968131" target="freeweibo-mirror">棒子，你就捕风捉影吧就～[doge]//@鹰隼N1A晏欢:轉…</a>
 </h2>
