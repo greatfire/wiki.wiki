@@ -24,7 +24,7 @@
 </h2>
 <p>//@LifeTime:[瞧瞧] //@吴向宏_投资无国界:严厉谴责这种谣言[怒]//@盐光水灵Isabel:张&刘？又是捕风？[阴险] //@AuMans:晒谣棍 [怒]<br><br>RE: 驚爆：又發現兩位。<br><img src="http://ww1.sinaimg.cn/large/a380a663jw1f2mg2uxy69j20hs0olacz.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961155779805559" target="freeweibo-mirror">就提个名字能说明什么？刘常委和张常委的家属就不能在巴拿马设个…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>吓死宝宝了//@司马平邦: 图文不配啊。<br><br>RE: 郭伯雄涉嫌受贿犯罪案已移送审查起诉  http://t.cn/RqU3SFN<br><img src="http://ww1.sinaimg.cn/large/006kBVzvgw1f2m2ubv08gj30r9158qdh.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961018935751706" target="freeweibo-mirror">SPAM 这图形象。 //@浔阳女高音123://@蕙兰i百…</a>
 </h2>
