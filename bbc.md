@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯检察官说，奥姆真理教胁迫人们捐款，这个教派据信在俄罗斯有大约3万名追随者。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_panama_uk_cameron" target="bbc-mirror">父亲涉避税海外 英首相称家人未受益</a>
 </h2>
