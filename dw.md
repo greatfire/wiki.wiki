@@ -17,6 +17,103 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IPsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球死刑数量激增</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) "大赦国际"称，如果加上中国的死刑数字，全球去年死刑执行数量可能还要翻倍。</p>
+<p>
+过去数年间，
+<a href="http://dw.com/zh/%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E5%9B%BD%E5%AE%B6%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18351654">全球死刑数量一度出现得到遏制的迹象</a>：2014年共执行607例，2013年执行778例。而此次死刑人数再次激增，则与极端伊斯兰恐怖势力的壮大有关。但这并非唯一的原因。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E5%85%AC%E5%B8%83%E6%9C%80%E6%96%B0%E5%85%A8%E7%90%83%E4%BA%BA%E6%9D%83%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A/a-19069627" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大赦国际公布最新全球人权评估报告</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人权组织大赦国际今天公布了2015年全球人权评估报告。报告指出，2014年全球有数百万的民众受到国家机器或者武装团体的暴力侵犯。同时，大赦国际也对德国联邦政府划分的较安全原籍国以及中国持续糟糕的人权状况提出批评。
+(24.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%A4%A7%E5%BC%80%E6%9D%80%E6%88%92%E7%9A%84%E7%A5%9E%E6%9D%83%E5%9B%BD%E5%AE%B6/a-18957925" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：大开杀戒的神权国家</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>什叶派教士尼姆尔被沙特当局处决后，沙特和什叶派掌权的伊朗之间的矛盾激化。德国之声记者Kersten Knipp认为，这两个国家都希望利用这个机会在政治博弈中获取最大利益。 (04.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%E4%BA%BA%E6%95%B0%E4%BB%8D%E4%B8%BA%E4%B8%96%E7%95%8C%E4%B9%8B%E6%9C%80/a-18772588" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国执行死刑人数仍为世界之最</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>10月10日为世界反死刑日。中国是世界上执行死刑最多的国家。人权组织不断呼吁以中国为首的一些国家取消死刑。虽然近年来中国被执行死刑的人数明显减少，但仍然是全球最高。 (09.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E4%B8%AD%E5%9B%BD%E9%95%BF%E6%9C%9F%E7%9B%AE%E6%A0%87%E5%BA%94%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18353432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人权专员：中国长期目标应废除死刑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人权组织大赦国际周三发表2014全球死刑报告称，虽然世界各国执行死刑的数量减少，但判处死刑的次数却大幅增加。大赦国际认为，中国执行死刑的数字再次多于世界其他地方的总合。 (01.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E5%9B%BD%E5%AE%B6%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18351654" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 越来越多国家废除死刑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>过去几十年间，越来越多国家废除死刑。2014年全球共有22个国家仍执行死刑，与20年前相比减少了20国。 (01.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BB%8A%E5%B9%B4%E9%81%AD%E5%A4%84%E5%86%B3%E4%BA%BA%E6%95%B0%E8%BE%BE20%E5%B9%B4%E4%B9%8B%E6%9C%80/a-18838137" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特今年遭处决人数达20年之最</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人权组织敲响了警钟：今年沙特阿拉伯执行死刑人数达20年之最。这并不奇怪，根据伊斯兰教法规定，在沙特，抢劫和贩毒等罪行都要被判处死刑。 (10.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> 比如，巴基斯坦就在2014年底重新开始执行死刑。此前，该国一度暂停死刑达六年之久。而重启死刑的起因，则是塔利班武装袭击了一所学校，造成了150人丧生。巴基斯坦先是对这些恐怖分子嫌疑犯处以死刑，随后也对其他罪行的死刑犯执行死刑，总数达326人。在2015年度的全球死刑排名中，巴基斯坦位列第三。</p>
+<p>
+大赦国际同时也指出，
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%E4%BA%BA%E6%95%B0%E4%BB%8D%E4%B8%BA%E4%B8%96%E7%95%8C%E4%B9%8B%E6%9C%80/a-18772588">执行死刑数量最多的，依然是中国</a>。由于中国当局将死刑数量列为机密，因此大赦国际连续数年都无法指出中国死刑的确切数字。人权组织估计，中国每年执行死刑的数量为"上千例"。大赦国际德国分部的亨德里希(Oliver Hendrich)说： "我们估计，2015年，中国的死刑执行数量再次超过其他所有国家之和。"</p>
+<p>
+其他专家也估计，去年中国的死刑执行数量大约在2400起左右。位于美国的人权组织"对话基金会"则认为，几年前，中国的死刑数量显著下降，而近年来则趋于稳定；该组织还指出，虽然在一些犯罪领域的死刑数量有所下降，但是随着2014年后中国加大反恐力度，总的死刑数量并没有显著变化。</p>
+<p>
+按照人权组织对中国的推算数据，全球的死刑执行总数每年至少有4000例。</p>
+<p>
+<b>废除死刑国家首次占多数</b></p>
+<p>
+不过，死刑数量的上升不仅仅是反恐造成的。在有些国家，除了暴力犯罪，还有很多罪名可以被判处死刑。比如中国的《刑法》能够对腐败等经济犯罪判处死刑，在马尔代夫通奸也要冒被判死刑的风险。而在伊朗，侮辱宗教先知也会引来杀身之祸。</p>
+<p>
+2015年，伊朗至少执行了977次死刑，位列全球第二--其中大多是因为毒品犯罪。
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BB%8A%E5%B9%B4%E9%81%AD%E5%A4%84%E5%86%B3%E4%BA%BA%E6%95%B0%E8%BE%BE20%E5%B9%B4%E4%B9%8B%E6%9C%80/a-18838137">沙特阿拉伯则执行了158例死刑，为1995年以来的最高值</a>。值得一提的是，沙特阿拉伯依然保留了公开斩首这一死刑执行方式，死刑犯的尸体也会被公开展示。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19165699/18673476" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18673476_404,00.jpg" alt="Symbolbild - Todesstrafe in Saudi Arabien" title="1名沙特死囚正在吸“上路烟”"></a>
+<p>1名沙特死囚正在吸“上路烟”</p>
+</div> <p>
+在发达工业国中，美国以及日本去年执行了死刑，总数分别为28例以及3例。全球范围内还有大约2万多人被判处死刑、尚未执行。但是大赦国际的死刑问题专家亨德里希也指出了一个积极的趋势：去年，斐济、马达加斯加、刚果、苏里南四国彻底废除了死刑。亨德里希说，目前已经有102个国家从法典中删除了死刑，"保有死刑的国家少于废除死刑的国家，这是史上第一次。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPmc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂山素季外交首秀会见王毅</a>
 </h2>
 <p>
@@ -132,6 +229,33 @@
 </p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IPpn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冰岛总理迫于"巴拿马文件"压力宣布辞职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）泄露各国名人政要亲属财富状况的"巴拿马文件"影响力度继续扩大。冰岛总理贡劳格松（Sigmundur Gunnlaugsson）所属党派周二（4月5日）宣称，该国总理已经宣布辞职。</p>
+<p>
+与贡劳格松同属冰岛进步党的党副主席约翰松（Sigurdur Ingi Johannsson）在接受当地媒体直播采访时表示：“总理已经在进步党议会党团的会议中告知他将辞职，并委任我接替。”</p>
+<p>
+尽管如此，冰岛的在野党仍然希望尽快举行政府换届大选。左翼绿党领导人雅克博斯蒂尔（Katrín Jakobsdóttir）向路透社表示：“非常清楚的是，我们重新举行选举的诉求依然存在。 ”</p>
+<p>
+相关文件显示，贡劳格松和妻子利用一家离岸公司隐藏数以百万计美元的投资。此前，冰岛前总理西于尔扎多蒂（Johanna Sigurdardottir）已经在脸书上发文要求贡劳格松辞职。</p>
+<p>
+“巴拿马文件”涉及各国政要名人，包括俄罗斯总统普京的密友和中国国家主席习近平的家属。另外英国首相卡梅伦的父亲和阿根廷足球明星梅西以及影星成龙都是“巴拿马文件”的所指对象。他们中的许多人也都以坚决的态度否认了相关指责，称自己没有任何违规行为。</p>
+<p>
+<strong>对“巴拿马文件”的反驳</strong></p>
+<p>
+俄罗斯官方的一位发言人表示：“巴拿马文件”的主要目标是“普京、俄罗斯、我们的国家，我们国家的稳定和即将举行的选举，尤其是破坏局势的稳定”。他声称，参与分析“巴拿马文件”的许多记者都曾经是美国国务院、CIA和特勤机构的工作人员。</p>
+<p>
+冰岛总理贡劳格松也否认了有关他在海外隐藏财产的消息。但“巴拿马文件”细节曝光后，他所面临的压力越来越大。周一晚间，有大约12000名民众走上首都雷克雅未克的街头，向议会大楼投掷鸡蛋和香蕉，要求总理贡劳格松下台。这也是冰岛这个人口只有33万人的国家历史上规模最大的抗议活动。参加抗议活动的人数已经得到警方的确认。</p>
+<p>
+离岸金融交易本身并不违法，但它有可能成为隐藏财产避税的工具。另外，犯罪组织还可以通过离岸交易洗钱，并隐藏被违规挪用或在政治上无法说清的财产。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPk6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">百年相机老字号莱卡“咸鱼翻身”</a>
 </h2>
@@ -933,73 +1057,6 @@ rechts
 冰岛总理贡劳格松（Sigmundur Gunnlaugsson）则面临下台压力。"巴拿马文件"显示，他和妻子利用一家离岸公司隐藏数以百万计美元的投资。该国前总理西于尔扎多蒂（Johanna Sigurdardottir）在脸书上发文要求贡劳格松辞职。16000多名冰岛人也签署了一份要求其辞职的请愿书。反对党则表示可能会再下周在国会推动一项不信任投票。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IP7m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">齐普拉斯和他的反腐“十字军东征”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周二（3月29日）晚间，希腊议会举行了一场恐怕是最近几年最激烈也是持续时间最长的争论。代表左翼党派的总理齐普拉斯就反腐败话题同在野党争辩了8个多小时。希腊议会首次组成调查委员会，调查党派财务违规的问题。</p>
-<p>
-以前媒体公司获得贷款的事务现在也需要经过议会重新审查。齐普拉斯表示，他还要重新调查西门子公司行贿丑闻。在野党要求对2015年夏天引入资金审查制度进行调查，但这一要求却一直遭到拒绝。</p>
-<p>
-早在2015年年初，齐普拉斯当时还只是在野党领导人。那时候他就表示要打击"肮脏的权力网络"。左翼党派当时声称，希腊政府向银行施加压力，要求向媒体企业发放贷款，而媒体企业则用"好新闻"来进行回馈。</p>
-<p>
-当时齐普拉斯领导的激进左翼联盟要求对媒体行业进行改革，其中就包括重新发放电视台执照。激进左翼联盟曾经在选战中做出的这些承诺逐渐被人们忘掉了，现在齐普拉斯认为是时候进行打击腐败的十字军东征了。</p>
-<p>
-政治学者科索利斯（Levteris Koussoulis）分析认为，齐普拉斯选取这个时间派出"十字军东征"背后当然也有其政治考量："几周后议会将就新增的节俭措施计划进行表决。反腐败的话题能够转移人们的注意力。"这位学者认为，齐普拉斯政府希望通过反腐败运动赢取更多的时间以及公众舆论的支持。</p>
-<p>
-<b>进一步节约计划</b></p>
-<p>
-本周一（4月4日）开始，国际债权人方面将再次审核希腊改革措施实施的效果。只有审核的结果是希腊有效地开展了改革，那么新的一笔资金才会流向希腊。希腊议会就打击腐败问题展开讨论前几个小时，希腊副财长查理亚拉克斯（Jorgos Chouliarakis）在议会一个委员会上证实，政府将再次提高税收，并且要执行涉及54亿欧元的节省计划。而这一宣布对保守派在野党而言无异于是反腐运动无非是要转移公众注意力这一说法的又一凭证。</p>
-<p>
-<b>谁支持反腐败</b></p>
-<p>
-支持齐普拉斯反腐的不只是左翼铁杆选民。2013年秋季，欧洲议会议员斯齐拉卡齐斯（Theodoros Skylakakis）就曾在欧盟委员会投诉向当时联合执政的保守党和社会党发放新贷款。</p>
-<p>
-斯齐拉卡齐斯说，2012年，企业的财源已经被完全拧紧的时候，在金融危机中深受打击的金融机构仍然向希腊两大党派提供了高达3000万欧元的贷款。斯齐拉卡齐斯做出的这一指责并为遭到驳斥。尽管左翼党信誓旦旦地要打击腐败，但是斯齐拉卡齐斯投诉的丑闻细节究竟如何，公众也从未有机会知晓。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IP1l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">这边"遣返"、那边"上岛"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）4月4日清早，希腊莱斯沃斯和希俄斯岛有136名和66名不同国籍的难民在欧盟边境保护局（Frontex）的护送下，登上前往土耳其的船只。遣返难民行动是在欧盟边境保护局工作人员的"一对一"的陪同下和平进行的。</p>
-<p>
-另据北爱琴海警察总部的消息称，登上土耳其代号为"Nazli Jale"和"Lesvos"两艘船只的难民来自不同国家：其中有125名巴基斯坦难人、4名斯里兰卡人，还有3名孟加拉和2名印度人。另有两名叙利亚难民在没有强制的情况下，出于家庭原因希望返回土耳其。在希俄斯岛遣返的难民队伍中，主要是42名阿富汗人、10名伊朗人、6名巴基斯坦人及5名刚果人。此外，还有5名印度难民。索马里、象牙海岸、印度各1人。据欧盟边境保护局发言人埃娃·蒙库勒（Ewa Moncure）的消息称，被遣返者中没有人向希腊当局递交避难申请。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162449/19161800" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19161800_404,00.jpg" alt="Griechenland Lesbos Erster Rückführungstransport von Migranten in die Türkei" title="欧盟边境保护局发言人埃娃·蒙库勒"></a>
-<p>欧盟边境保护局发言人埃娃·蒙库勒</p>
-</div> <p>
-无论是北爱琴海警察总部，还是欧盟边界保护局Frontex都未Panagiotis Kouparanis 进一步透露，是否周一（4月4日）或今后几天还会有遣送至土耳其的难民船只。护送难民至土耳其的保护局工作人员来自法国、丹麦及爱沙尼亚，拉脱维亚和立陶宛三个波罗的海国家。据欧盟边界管理局发言人蒙库勒的消息称，欧盟已派出300名工作人员协助进行难民遣返行动。不过，欧盟边境管理局仍请求亟需1500名警卫人员，以便当成员国出现困难时可以将他们派去。</p>
-<p>
-<b>又有数十难民冒险上岛</b></p>
-<p>
-周一（4月4日）早上6点20分，4辆载有难民和欧盟边境管理局工作人员的大巴抵达希腊莱斯沃斯首府米蒂利尼（Mytilini ）的港口。为了防止可能发生的抗议活动，遣返行动比此前计划的提早进行。大巴从距港口8公里的莫瑞亚（Moria）难民营出发的。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162449/19161976" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19161976_401,00.jpg" alt="Griechenland Lesbos Erster Rückführungstransport von Migranten in die Türkei" title="护送难民回“土耳其”"></a>
-<p>护送难民回“土耳其”</p>
-</div> <p>
-难民抵达莱斯沃斯岛港口，遣返行动于6点30分正式开始。他们从大巴上下车，在欧盟边境管理局工作人员一对一的陪伴下登上遣返船只。难民既没有被强行带上船只，也没有带着手铐。整个过程在和平情况下完成的。大约7点25分左右，登船行动结束。之后不久，当地电台报道，周一早上又有数十名新难民乘船到达莱斯沃斯，预计当天还会有新难民冒生命危险越海上岛。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
