@@ -99,7 +99,7 @@
 </h2>
 <p>“北京和颐酒店女生遇袭”事件爆屏。母公司如家发表声明承认存在问题。北京警方称已介入调查。事件本身仍有待澄清。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_military_aircraft" target="bbc-mirror">日本军警联手在鹿儿岛山区寻找失联飞机</a>
 </h2>
