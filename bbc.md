@@ -45,13 +45,13 @@
 </h2>
 <p>海上自卫队正在就最大级别的直升机护卫舰“伊势”号首次停靠菲律宾吕宋岛苏比克湾并与美菲两国海军进行联合演习一事进行协调。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_paper_iceland_quits" target="bbc-mirror">巴拿马密件发酵 冰岛总理被迫辞职</a>
 </h2>
 <p>泄露各国名人政要亲属财富状况的"巴拿马文件"不断发酵，冰岛总理贡劳格松宣布辞职，成为此次风波中首位下台的政府首脑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160405_vitamin_d_heals_heart" target="bbc-mirror">健康：维他命D可以帮助“修补破损的心脏”</a>
 </h2>

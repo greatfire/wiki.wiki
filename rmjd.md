@@ -983,7 +983,7 @@
       
       </p>
 <p>
-	<small> ============== 71天前</small>
+	<small> ============== 72天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fayanguancha/20160121/15263.html" target="rmjd-mirror">绵阳中院两法官“通奸”被停职</a>
 </h2>
