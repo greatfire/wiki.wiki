@@ -36,7 +36,7 @@
 </h2>
 <p>//@闵玉平://@北京厨子新号:[笑cry] //@LifeTime:[瞧瞧] //@吴向宏_投资无国界:严厉谴责这种谣言[怒]//@盐光水灵Isabel:张&刘？又是捕风？[阴险] //@AuMans:晒谣棍 [怒]// @广西南宁老刘: 那个拼音不懂呢？[笑cry][笑cry][笑cry]@慧娴姐姐的南宁小粉丝 @泠泠秦筝<br><br>RE: 驚爆：又發現兩位。<br><img src="http://ww1.sinaimg.cn/large/a380a663jw1f2mg2uxy69j20hs0olacz.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961156048069440" target="freeweibo-mirror">//@LifeTime:[瞧瞧] //@吴向宏_投资无国界:…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM 不要去相信这些负面的东西，生活就是一瓶水，要相信正能量</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961047147045847" target="freeweibo-mirror">SPAM [哈哈][哈哈] //@福州很多事:[哈哈]//@…</a>
 </h2>
