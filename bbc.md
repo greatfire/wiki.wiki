@@ -75,7 +75,7 @@
 </h2>
 <p>罗杰斯将军说，美国承认许多国家都会通过网络获取信息，但美国情报机构不会同私营企业分享这样的信息，而为了经济利益这么做也是美国难以接受的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_myanmar_suukyi_new_post" target="bbc-mirror">缅甸国会通过 为昂山素季设立实权要职</a>
 </h2>
