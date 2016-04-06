@@ -21,7 +21,7 @@
 </h2>
 <p>《独立报》报道说，被曝光的巴拿马文件涉及俄罗斯，乌克兰，中国，阿根廷和其他几个国家的一些重要官员。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fonseca" target="bbc-mirror">巴拿马文件：创办人称自己是“受害人”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>日本的空中自卫队和鹿儿岛的警方与消防人员在当地山区搜寻一架在周三（6日）下午失去联系的飞机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_china_myanmar_talk" target="bbc-mirror">王毅：中国有信心解决与缅甸的经济纠纷</a>
 </h2>
@@ -93,19 +93,19 @@
 </h2>
 <p>国际特赦组织指出，全球去年至少对1634人执行死刑，同比增逾50%，但不包括估计仍是处决人数最多的中国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_panama_papers_banks_deny_claim" target="bbc-mirror">巴拿马文件：银行巨头纷纷否认曾帮助客户逃税</a>
 </h2>
 <p>泄漏的巴拿马文件涉及超过500家银行以及他们的下属公司及分支机构。这些银行和相关机构通过莫萨克•冯赛卡公司注册了近15600家壳公司。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_panama_papers_banks_deny_claim" target="bbc-mirror">银行巨头纷纷否认曾帮助客户逃税</a>
 </h2>
 <p>泄漏的巴拿马文件涉及超过500家银行以及他们的下属公司及分支机构。这些银行和相关机构通过莫萨克•冯赛卡公司注册了近15600家壳公司。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_fake_university_visa_scam" target="bbc-mirror">美执法当局打击签证骗局　逮捕21名中介</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>泄漏的文件披露，新任国际足联（FIFA）主席因凡蒂诺曾与两名商人签订合约，而该两名商人后来被指控贿赂。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_aum_shinrikyo_russia" target="bbc-mirror">俄国警方搜查25个奥姆真理教活动地点</a>
 </h2>
