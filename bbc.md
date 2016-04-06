@@ -63,7 +63,7 @@
 </h2>
 <p>美国执法官员说，美国当局逮捕了一个与签证骗局有关的21名嫌疑人。这21人因涉嫌参与一所假大学的“付学费换居留”签证骗局而被逮捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_infantino" target="bbc-mirror">巴拿马文件：国际足联主席因凡蒂诺文档泄漏</a>
 </h2>
