@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/cc07liaoyiwu/" target="nyt-mirror">“六四”后监狱里创作出《毛时代的爱情》</a>
+</h2>
+<p>流亡德国的中国作家廖亦武接受采访，谈论自己为什么会在监狱里开始创作一部文革小说，小说中的大胆性爱描写背后的寓意，文革期间的西藏，以及对习近平搞个人崇拜的看法。                Courtesy of Zhifeng Liao                流亡德国的中国作家廖亦武                                    Courtesy of Ali                    2014年3月，柏林，刘霞攝影展上的廖亦武。                    1966年文革伊始。庄子归17岁。为了上北京接受伟大领袖毛主席的接见，他第一个上...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160407/c07panamamedia/" target="nyt-mirror">谁公开了巴拿马文件？揭秘调查记者团队</a>
+</h2>
+<p>一条看似不起眼的讯息“对数据感兴趣吗”，引发了全球数百家媒体、约400名记者一年多的调查。他们分析深挖线索、完美地保密协作，最终在全球刮起风暴。                Schmidt/Hase, via European Pressphoto Agency                巴先·欧伯马尔（左）与弗雷德里克·奥尔伯迈尔，二人是《南德意志报》的记者，在一年多以前开始调查“巴拿马文件”。                把世界上的有钱人和有权人与一家兜售空壳公司和境外银行账户的神秘巴拿马律师事务联系起来的好几百万份私人金融文件的泄漏，开始于一年多前德国一家报纸收到的一位匿名举报者...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160406/c06chinamedia/" target="nyt-mirror">澎湃新闻上线英文版，没有“任务”只讲“故事”</a>
 </h2>
 <p>在中国媒体管制日益收紧之际，澎湃新闻把目光投向海外市场，推出了名为“第六声”的英文版。副主编魏星相信，“第六声”的政治色彩会“比较淡”。                Eric LeLeu for The New York Times                “我们只是用一种更具人性化的方式讲述这些故事，”魏星说道。他是由中国共产党监管的一家中文媒体的英文版“第六声”的编辑。                                    Eric LeLeu for The New York Times                    澎湃新闻将推出名为“第六声”的英文版，...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160405/t05beefcake/" target="nyt-mirror">美国言情小说的封面男神</a>
 </h2>
 <p>美国层出不穷的情爱小说越来越受欢迎，《五十度灰》就是个好例子。而小说封面上肌肉男是招揽更多读者的关键。因此，出版商们非常需要更多的美男子，来吸引读者的眼球。                Laura Morton for The New York Times                杰森·亚伦·巴卡在摄影师波希娅·邵的工作室里为一本爱情小说的封面摆姿势拍照。据42岁的巴卡估算，他上过近500个小说封面。                                    Laura Morton for The New York Times                    邵在电...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160405/t05futuretense/" target="nyt-mirror">数字时代里，那些对社交媒体说“不”的人</a>
-</h2>
-<p>由于厌恶社交媒体暴露个人隐私，有这么一些人，开始坚决抵制使用社交网络，小心翼翼地不在网上主动透露自己的一点儿信息。在数字时代，这些“透明人”显得神秘又反常。                Kiersten Essenpreis                                去年8月，奥特莎·莫什费格(Ottessa Moshfegh)出版她的处女小说《艾琳》(Eileen)时，没有使用任何网络宣传工具。《名利场》杂志(Vanity Fair)发现，34岁的莫什费格十分反常，既没有社交媒体简介，也没有自己的网站。在网上也找不到她的很多个人信息。莫什费格让自己“谷歌不到”（除了她的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160405/t05mag-warriors1/" target="nyt-mirror">当创投遇上NBA（上）：硅谷的篮球迷</a>
-</h2>
-<p>在硅谷地区，乃至围绕它形成的一个精通技术的精英阶层里，有着大量的篮球迷。他们在三四十岁赚了很多钱后，想做点有成就感的事。于是，他们开始纷纷购买NBA球队。                    Ian Allen for The New York Times                    金州勇士队的斯蒂芬·库里正在投篮。                    今年初的一个早上，天还没亮，金州勇士队(Golden State Warriors)的多数所有人乔·莱科布(Joe Lacob)开着他的梅赛德斯旅行车行驶在斯坦福大学校园里。他把车停在了商学院附近附近，而后在蒙蒙细雨中沿着人行道...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
