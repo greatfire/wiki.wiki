@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_usa_election_2016_cruz_wisconsin" target="bbc-mirror">美国大选：克鲁兹挫特朗普取胜威斯康辛州</a>
+</h2>
+<p>2016年美国总统大选，泰德·克鲁兹和伯尼·桑德斯分别在威斯康辛州各自政党的党内初选中获胜。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_nkorea_diplomacy_daniel_russel" target="bbc-mirror">特写：美高官详尽阐述美国对朝政策</a>
 </h2>
 <p>在本周初的一场演讲中，美国国务院高官罕见地详尽阐述了美国对朝鲜策略。他说，朝鲜在世界中被孤立的程度前所未见，但与此同时，美国“时刻准备与朝鲜展开可信的谈判”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_china_link" target="bbc-mirror">视频：巴拿马文件涉及中国高层领导人亲属</a>
 </h2>
 <p>从名为莫萨克·冯赛卡的巴拿马法律服务公司泄露出来的文件显示，中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_usa_election_republican_candidates" target="bbc-mirror">美国大选观察：共和党能否“弄掉”特朗普？</a>
-</h2>
-<p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
