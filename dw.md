@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IQ9D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同是难民 在德待遇有别</a>
+</h2>
+<p>
+<p>
+<b>从哪条路来？</b></p>
+<p>
+按照配额协议，参与分配的国家同意从某个危机地区接收一定数量的难民。难民接收国将从那里直接把难民运至本国，大多数情况下这一行动会与其他难民接收国，例如其他欧盟国家协商合作进行。根据欧盟-土耳其难民协议，欧盟在向土耳其遣返一名叙利亚难民的同时，要通过合法途径接收一名叙利亚难民。欧盟接纳叙利亚难民的上限是72000人。这其中有多少人会到德国，还无法确定。</p>
+<p>
+而普通的避难申请者都是自行前往自己选择的目的地，在那里寻求庇护。他们在自己选择的国家是否能如愿获得庇护权，则是另外一个问题。</p>
+<p>
+<b>哪些人可以来德国？</b></p>
+<p>
+配额难民的接收国会依据一定的标准，特别是人道主义标准来决定接收哪些难民。根据德国内政部的一份执行文件，考虑接纳难民的首要条件之一是其"寻求保护的急迫性"，也就是这些人特别亟需保护，这其中包括儿童和他们的父母、病人以及因宗教受迫害的人。对这项条件的审核大多由联合国难民署在当地进行。</p>
+<p>
+另一个考虑因素是"与德国的关系"，即这个难民是否在德国有亲属、后者是否愿意为这个难民承担生活费用。最后一点是看他"在冲突结束后是否能为重建家园做出特殊贡献"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19166755/18167100" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18167100_401,00.jpg" alt="Symbolbild Asylbewerber Beratung Erstaufnahme Antrag Prüfung Abschiebung " title="第一步：提交庇护申请"></a>
+<p>第一步：提交庇护申请</p>
+</div> <p>
+<b>避难权审核程序</b></p>
+<p>
+配额难民不必经过庇护申请的过程既可获得难民身份，因为在通过遴选的时候他们的庇护需求就已得到了确认。</p>
+<p>
+而普通的难民必须向德国联邦移民和难民署（BAMF）提交庇护申请，证明自己如何受到怎样的政治迫害。仅笼统地强调自己所在的国家在经历内战或危机，是不足以自动获得避难权利的。但叙利亚难民的申请通过率几乎达到100%。无法证明自己受到政治迫害的申请者，通常情况下必须离开德国。</p>
+<p>
+<b>避难能避多久？</b></p>
+<p>
+配额难民能获得为期两年的居留许可，这许可可再获延长。原则上说，只要所来自国家的冲突还在持续，难民就可以继续在德国得到庇护。</p>
+<p>
+普通避难申请者一旦通过审核，避难身份得到认可，就可获得3年的居留权。居留到期后如果没有确凿的反对理由，就可获得永久居留权。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19166755/18784381" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18784381_401,00.jpg" alt="Symbolbild Flüchtlinge als Fachkräfte" title="不是谁都能工作"></a>
+<p>不是谁都能工作</p>
+</div> <p>
+<b>能工作吗？</b></p>
+<p>
+在这一点上，两种难民有很大区别。配额难民在德国可以立即工作。普通避难申请者即使获得了避难居留权，也必须在德国呆满3个月才能工作。而且在此后一年之内，在应聘每个职位的时候，雇主也必须优先考虑德国人、欧盟公民和拥有合法难民身份的人。直到难民在德国居住满15个月后，在求职的时候才不再会受到"歧视"。</p>
+<p>
+此外，那些来自所谓"安全来源国"、在2015年8月31日之后提交庇护申请的人，在审核没有结束之前都不允许工作。</p>
+<p>
+<b>何处落脚</b></p>
+<p>
+配额难民在最初的两周时间里，都被安排在下萨克森州的弗里德兰（Friedland）和布拉姆舍（Bramsche）两个临时收容所。如果难民在德国有亲属，也可以投奔亲友。然后有关部门会按照现行的配额规定将他们分配到各个联邦州。</p>
+<p>
+根据所谓的"居住地限制"规定，普通的避难申请者在等待审批结果期间在德国境内不能完全自由地想去哪儿就去哪儿。在通过审核获得避难权之后，他们才能自由选择居住地。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南沙争议岛礁中国新灯塔启用</a>
 </h2>
 <p>
@@ -957,44 +1017,6 @@ rechts
 现在媒体公布的调查结果正是要唤起各国相关机构采取行动。澳大利亚、新西兰和以色列纷纷开始着手调查是否本国公民或者相关公司是莫萨克暦肴ǚ煞窆镜目突АＥ餐ひ挡砍ぢ矶骼嫉拢?Monica Maeland）要求挪威DNB银行在整桩事件中扮演的角色做出书面解释。DNB银行承认，为大约40名客户在塞舌尔群岛成立注册离岸公司过程中提供了帮助。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPSg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“纳粹名画”将在德国、瑞士展出</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）古利特私人收藏的发现曾轰动一时。2012至2014年间，德国警方在艺术收藏家科内利乌斯·古利特（Cornelius Gurlitt）位于慕尼黑和萨尔茨堡（Salzburg）的住宅内发现了1500多件艺术品。其中有许多被怀疑是在纳粹统治期间通过非正当手段获取的所谓"被掠夺艺术品"，包括著名画家夏加尔（Marc Chagall）、利伯曼（Max Liebermann）、马蒂斯（Henri Matisse）和毕加索（Pablo Picasso）的作品。</p>
-<p>
-不少画作是古利特的父亲希尔德布兰特（Hildebrand Gurlitt）留下的遗产，身为艺术商的他曾在二战期间作为中间人为纳粹政权买卖艺术品。2014年5月科内利乌斯·古利特去世，他在遗嘱中将全部收藏赠与瑞士伯尔尼博物馆。</p>
-<p>
-今年冬季，从古利特家族藏品中精选出的一部分将在两个展览上与公众见面。波恩的联邦艺术展览馆（Bundeskunsthalle）和瑞士伯尔尼艺术博物馆（Kunstmuseum Bern）将合作推出两个同时举办的、内容上有不同侧重的特展。目的是展现专业人士对古利特收藏的最新研究进展，通过提供更多信息增加这一神秘"宝藏"的透明度。两家博物馆在一份共同声明中表示："广大公众应有机会一睹这些数量庞大的艺术品，并获得尊重历史事实和科学性的诠释。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19164118/18108538" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18108538_401,00.jpg" alt="Screenshot Camarote.21 Gurlitts Sammlung" title="收藏被曝光后轰动一时"></a>
-<p>收藏被曝光后轰动一时</p>
-</div> <p>
-此外策展方还希望人们不要忘记那些在纳粹时期受到迫害的艺术收藏家的命运。在波恩举办展览的一个目的就是为那些尚未确定其归属的艺术品进一步寻找线索。</p>
-<p>
-主持策划展览的专家分别是在伯尔尼的马蒂亚斯·弗雷纳（Matthias Frehner）和瓦伦蒂娜·罗卡特利（Valentina Locatelli）以及在波恩的莱恩·沃尔夫斯（Rein Wolfs）和阿尼斯卡·卢林斯卡（Agnieszka Lulinska）。人们还考虑在更多的城市举办这一展览，比如2017年在柏林的马丁·葛罗彼乌斯博物馆（Martin-Gropius-Bau）。</p>
-<p>
-"古利特案"于2013年被媒体曝光而引起轰动。为了澄清大批艺术品的来历，德国政府当年就成立了一个特别工作组，专门调查某些艺术品是否属于纳粹时期的"被掠夺艺术品"，并将它们归还合法拥有者或继承人。在所调查的500件艺术品中，迄今只有5件被确认为"被掠夺艺术品"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19164118/18889513" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18889513_404,00.jpg" alt="Symbolbild Provenienzforschung" title="物归原主谈何容易"></a>
-<p>物归原主谈何容易</p>
-</div> <p>
-今年3月中旬有关部门宣布，设在德国马格德堡（Magdeburg）的由文化遗产协调中心（Koordinierungsstelle für Kulturgutverluste）管理的"失落艺术资料库"（Lost Art Internet Database）将184件疑似被掠夺艺术品的信息收入该资料库，以期日后能解开这些珍宝的身世之谜。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
