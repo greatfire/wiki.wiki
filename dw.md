@@ -17,6 +17,175 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南沙争议岛礁中国新灯塔启用</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国在南海渚碧礁修建的灯塔于周二开始启用。新华社的报道称，中国交通部为此专门举行了仪式并描述该塔道，这是一个圆柱钢筋混凝土结构的建筑，下层基座为八角形。灯塔高度为55米，照明灯的直径为4.5米并配有大型旋转灯器。灯塔夜间发白光，照明距离为22海里，每次照明期为5秒。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%99%BA%E5%BA%93%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%83%A8%E7%BD%B2%E9%9B%B7%E8%BE%BE%E8%AE%BE%E6%96%BD/a-19067021" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国智库：中国可能在南海部署雷达设施</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国智库周一的报告称，最新卫星图片显示，中国可能在有争议的南海岛屿部署了高频雷达系统，而该系统可以显著提高中国对南海地面与空中的监控能力。 (23.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E8%88%9E%E5%8F%B0%E5%8F%88%E6%B7%BB%E6%96%B0%E6%88%8F-%E7%81%AF%E5%A1%94%E4%B9%8B%E5%90%8E%E6%88%96%E6%9C%89%E7%BB%AD%E9%9B%86/a-18775414" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海"舞台"又添"新戏" 灯塔之后或有续集</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国在南中国海有主权争议海域已完成两座灯塔的建设。北京政府昨日宣布了这个消息，并表示还计划建立更多设施。 (11.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E8%88%B0%E5%B7%A1%E5%8D%97%E6%B5%B7-%E6%96%B0%E5%8D%8E%E7%A4%BE%E8%AF%84%E6%9C%89%E4%BA%BA%E6%83%B3%E6%90%9E%E4%BA%8B/a-18807488" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美舰巡南海 新华社评“有人想搞事”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国派遣导弹驱逐舰进入中国人工岛礁附近12海里内水域巡航。中国外交部警告美国不要“无事生非”，并召见了美驻华大使。美方则表示，巡航行动很平常，此事不应影响中美关系。
+(27.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+该报道还写道，灯塔于2015年10月开始动工，"渚碧灯塔的投入使用将有效提升周边水域助航、通航管理及应急搜救能力。"</p>
+<p>
+渚碧灯塔并不是中国在南海争议海域修建的首座灯塔。去年10月，根据新华社的报道，中国交通运输部已在华阳礁举办过华阳灯塔和赤瓜礁灯塔的竣工发光仪式。</p>
+<p>
+渚碧礁位于南中国海西南部，是一座原是天然环礁后经填海而成了人工岛，2015年6月时的测量面积约为4平方公里。它是仅次于美济岛的第二大岛，属于南沙群岛（Spratly，国际上称斯普特拉利群岛）的一部份。渚碧礁处在中国的实际控制之下，但除中国外，台湾、菲律宾和越南均声称对该岛享有主权。</p>
+<p>
+去年10月，美国海军派遣导弹驱逐舰"拉森号"（USS Lassen）巡视南海并穿行中国人工岛礁12海里的区域。华盛顿称此举在于宣示南海自由航行，但中国则称美国"无事生非"，巡航南海为"非法"之行，"是意图制造南海地区军事化的胁迫行动"。</p>
+<p>
+南中国海海域是全球航运的重要通道，每年通过这一海域的货运量高达5万亿美元。此外该地海底富含能源与矿藏，渔业资源也非常丰富。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IQ3y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国家公务人员频繁成怒民“出气筒”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"我们经常会听到一些不堪入耳的辱骂。"说这句话的是在巴伐利亚一座小城市职介中心工作的奥古斯坦（Jürgen Augstein）。因为不少前来职介中心的失业者都是火气冲天，这座城市的职介中心出于安全考虑，禁止工作人员单独接待求职者。在遇到袭击的情况下，工作人员还可以拉响警报，迅速逃离。</p>
+<p>
+工作人员的办公桌上不再摆放例如打孔机之类的金属办公用具，因为以前曾发生过愤怒的求职者抓起文具向职介中心工作人员投掷的案例。奥古斯坦在柏林内政部举行的一场会议上讲述说，每周都会发生两到四次他的办公桌被狂怒的求职者"清理"的事情，键盘和电话满天飞。过去几年德国甚至发生过两起职介中心的工作人员被求职者杀死的案例。</p>
+<p>
+<b>言语侮辱、肢体袭击</b></p>
+<p>
+内政部长德迈齐埃（Thomas de Maizière）说："我们注意到，相当长时间以来针对公务员的侮辱性言语以及暴力性袭击越来越多。这种现象绝不容姑息，我们要坚决地采取相应的手段。"遭到侮辱与袭击的不仅是职介中心的工作人员，消防员、教师、城管以及税务局的工作人员也都未能幸免。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19166430/19164039" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19164039_401,00.jpg" alt="Deutschland Gewalt gegen Beschäftigte im öffentlichen Dienst" title="2014年德国一家职介中心的工作人员遭袭遇难"></a>
+<p>2014年德国一家职介中心的工作人员遭袭遇难</p>
+</div> <p>
+以警察为代表的穿着制服的工作人员遭遇袭击的情况尤其严重，这从最近一些年受伤警察的数量上就可以看得出来。德迈齐埃说："警察常常不只是被踢上一脚，而是五脚或者六脚。这种针对警察的仇恨在社交网络上发酵，更渲染加重了这一态势。粗俗的言语就是一剂毒药。"</p>
+<p>
+德迈齐埃准备从技术手段方面增加对警察的保护，例如配备紧急呼救按钮，警察身上还应该配置摄像头，可以将袭警的一幕录下来。目前这些新手段仍处于测试阶段。德国特警部队负责人艾希勒（Friedrich Eichele）表示，为警察配置带有录影功能的摄像头"绝对必要合理"。他相信未来几年随身摄像头将成为警察的必备配置。</p>
+<p>
+<b>施暴者应该被送上法庭</b></p>
+<p>
+艾希勒还表示，警察必须应该可以通过法律途径解决袭警问题。他说："如果一群足球球迷一块在那里喊：'不让我们进场，我们就干掉一个条子。'那么法律在这种时候就该出面了。"他希望在证据充足清晰的情况下，法庭能够做出公正的判决。</p>
+<p>
+很多时候受到委屈的公务员向上级投诉时，得到的回应往往是："你别老哭丧个脸！"这些受了辱的公务员如果抱怨，还常常被看作是"废物"、"怂包蛋"。德国法定意外事故保险公司负责人布洛伊尔（Joachim Breuer）说："侮辱同样也是不可接受的。"该保险公司一年下来需要解决16000个事故案例，现在已经到了对侮辱袭击公务员"零容忍"的时刻了。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IQ4L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">强迫卖淫：皮条客和买春者也有罪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦政府希望加大力度打击人口贩子和强迫卖淫行为。内阁将通过司法部提交的一份法律草案，以此贯彻实施欧盟的相关规定。根据这份草案，今后如果买春者在"明知对方因为个人或经济方面的困境，或者因为生活在其他国家而孤立无援，却加以利用"，与对方进行性交易，那么就将面临法律惩处。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%80%A7%E5%B7%A5%E4%BD%9C%E8%80%85%E7%8E%B0%E7%8A%B6/a-18492706" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国性工作者现状</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>1975年6月2日，大约100多名妓女占领了法国里昂的一所教堂，以抗议当局和社会对性工作者的刁难。此后，6月2日就被定为国际性工作者日，以唤起对性工作者问题的关注。那么，德国的性工作者状况又如何呢？ (02.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%AE%E4%BC%9A%E9%80%9A%E8%BF%87%E6%96%B0%E6%B3%95%E6%A1%88%E5%8D%96%E6%B7%AB%E6%97%A0%E7%BD%AA-%E5%AB%96%E5%A8%BC%E5%8F%97%E7%BD%9A/a-18515209" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国议会通过新法案：卖淫无罪 嫖娼受罚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为打击卖淫业，法国议会通过了一项惩罚嫖客的法案。该法案引发性工作者、援助机构以及各界名人的批评。 (13.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B7%A8%E6%80%A7%E5%88%AB%E6%80%A7%E5%B7%A5%E4%BD%9C%E8%80%85%E4%BA%B2%E8%BF%B0%E5%B9%BF%E5%8F%97%E6%AD%A7%E8%A7%86-%E6%9C%80%E6%80%95%E8%AD%A6%E5%AF%9F/a-18212879" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国跨性别性工作者亲述：广受歧视 最怕警察</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“跨性别性工作者”背负多重“污名”，根据最新的一份报告，他们是当今中国最弱势和最受边缘化群体之一。作为这个群体中一员的章百之向德国之声叙述了Ta的经历。 (26.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%9A%E7%84%A6%E6%AC%A7%E6%B4%B2%E6%80%A7%E4%BA%A7%E4%B8%9A/a-17423954" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">聚焦欧洲性产业</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着东莞性产业成为中国官媒报道焦点，中国是否应该让卖淫嫖娼从灰色地带走向合法也引起更多讨论。在这个问题上，欧洲各国有怎样的态度呢？
+(11.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%90%E4%BA%86%E6%AC%A7%E6%B4%B2%E5%A4%A7%E5%A6%93%E9%99%A2%E4%B8%8A-%E5%8D%96%E6%B7%AB%E5%90%88%E6%B3%95-%E6%94%B6%E5%85%A5%E5%8F%AF%E8%A7%82/a-17043514" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国成了"欧洲大妓院"（上）- 卖淫合法 收入可观</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2002年，德国将卖淫全面合法化，从业人员可以光明正大的入保险、交税。时至今日，德国逐渐成了买春客的天堂，妓院老板暴富，而性工作者却愈加被挤到了社会的边缘。 (25.08.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%90%E4%BA%86%E6%AC%A7%E6%B4%B2%E5%A4%A7%E5%A6%93%E9%99%A2%E4%B8%8B-%E4%B9%90%E5%9D%8F%E6%9F%90%E4%BA%9B%E4%BA%BA-%E8%8B%A6%E4%BA%86%E4%BB%8E%E4%B8%9A%E8%80%85/a-17043515" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国成了"欧洲大妓院"（下）- 乐坏某些人 苦了从业者</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>卖淫在德国合法化后，德国性产业的规模猛增。去年德国发布的一份性产业报告显示，德国登记在册的性从业人员有40万，每天的性交易人次达120万。随着网络的愈发普及，性服务2.0让这一产业更多样，也更难以监管。 (25.08.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>不过，草案中同时规定，如果嫖客在事后举报强迫卖淫行为的话，就将免受处罚。</p>
+<p>
+<b>加强打击人贩子和皮条客</b></p>
+<p>
+假如有人明知对方会被强迫卖淫、从事犯罪活动或器官移植，却依然利用受害者身处困境，将其带到德国，那么此人的行为也将触犯法律。何谓"身处困境"，法律草案中也列举了一些例子：比如对受害者使用暴力、受害者明显身体状态很差或者出于受惊吓的状态。如果出现以上情况，犯罪者将面临最高可达十年的刑期。德国联邦司法部计划中的这一刑法修正案将作为去年3月联邦政府所通过的《性工作者保护法》的补充内容。新的法律同时规定性工作者有义务进行登记，妓院运营者要交纳税款。</p>
+<p>
+但是，基民盟/基社盟议会党团法律事务发言人温克迈尔-贝克（Elisabeth Winkelmeier-Becker）批评称，这份法律草案没有对"拉皮条和剥削性工作者的重要犯罪事实构成"作出改革。社民党法律问题发言人费希内尔（Johannes Fechner）则指出，德国估计有40万女性"在失去人格尊严的情况下遭到剥削利用"。而通过"新版的对贩卖人口行为的精确法律认定"，调查机关现在可以积极有效地打击人贩子，保护妇女。迄今为止，法官在判案的时候经常过于依赖受害者的证词，而后者则往往出于害怕受到暴力对待和报复而不敢说出真相</p>
+<p>
+除了这次有关强迫卖淫的法律修订之外，联邦政府还计划加强对于强迫劳工的刑法处罚。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQ3G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民潮趋弱 德国拟取消德奥边检</a>
 </h2>
 <p>
@@ -104,7 +273,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”涉事律所心里也苦</a>
 </h2>
@@ -833,162 +1002,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IP1U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”之家属藏富的中国领导人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）1150万份文件涉及214000家离岸公司过去40年的纪录，而这些文件都来自位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）。</p>
-<p>
-莫萨克•冯赛卡的公司网站上提供英文、西班牙语和中文三种语言服务。公司简介中介绍： "如果您需要最合适的信息关于注册离岸公司，我们的专业技能和知识将成为你最好的商业盟友"。该公司还提到其优势之一是机构保密、技术不断升级。该公司在中国大连、杭州、宁波、青岛、上海、深圳、济南和香港设立办公室。</p>
-<p>
-《南德意志报》最先获得、"国际调查报道记者联盟（ICIJ）分享的"
-<a href="http://dw.com/zh/%E5%A4%A7%E6%89%B9%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89%E9%80%83%E7%A8%8E-%E6%94%BF%E8%A6%81%E6%98%8E%E6%98%9F%E7%9A%86%E4%B8%8A%E6%A6%9C/a-19161819">巴拿马文件</a>（Panama Papers）" 涉及全球约140名政要，其中12名是现任和前任
-<a href="http://dw.com/zh/%E8%97%8F%E5%AF%8C%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89-%E5%90%84%E5%9B%BD%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19162818">国家元首</a>。文件指出以下现任和前任中国领导人的家人或朋友在海外拥有秘密资产：中国国家主席习近平姐夫邓家贵、前总理李鹏之女李小琳、中国政协前主席贾庆林外孙女李紫丹以及原中共重庆市委书记薄熙来妻子谷开的法国生意伙伴多维尔（Patrick Henri Devillers）。</p>
-<p>
-法新社5日援引“巴拿马文件”报道称，文件涉及至少8名现任和前任中国政治局常委的家人。莫萨克•冯赛卡公司在中国设立的办公室比其他任何国家都多。</p>
-<p>
-英国《卫报》指出，莫萨克•冯赛卡的一项内部调查显示，中国人在其离岸公司所有者中占比最大，其次是香港。</p>
-<p>
-<b>陆媒未提中国领导人</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162432/19161656" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19161656_404,00.jpg" alt="Panama Papers" title="引起全球关注的“巴拿马文件”"></a>
-<p>引起全球关注的“巴拿马文件”</p>
-</div>
-<p>文件显示：2009年9月，邓家贵成为两家英属维尔京群岛空壳公司的独立董事和股东。这两家公司分别叫作"Best Effect Enterprises Ltd" 和"Wealth Ming International Limited"。莫萨克•冯赛卡帮助邓家贵取得前者的公司印章。目前未知两家公司的用途。当时，习近平是九名政治局常委之一。当习近平分别与2012年和2013年被任命为中共总书记以及国家主席时，邓家贵的这两家公司便被搁置。</p>
-<p>
-截至发稿，中国大陆媒体对"巴拿马文件"鲜有报道，并且主要将焦点集中在俄罗斯总统和冰岛总理的身上，没有提及有关中国领导人的文件内容。</p>
-<p>
-中国大陆媒体对"巴拿马文件"鲜有报道，仅有的报道也主要将焦点集中在俄罗斯总统、冰岛总理和球星梅西的身上，只字未提有关中国领导人的文件内容。在新浪微博上查询“巴拿马文件”，得到的结果也寥寥无几。<br><br>
-中国官媒《环球时报》5日发表社评《偷或编“巴拿马文件”者绝非等闲之辈》，文章写道：“非西方国家领导（包括已下台的）成为最受关注的被打击对象，而其中俄罗斯总统普京一“密友”洗钱10亿美元的爆料尤为突出，西方媒体或明或暗将此称为‘普京洗钱’，并同时挖出涉及普京的其他‘丑闻’。” “对普京这样的非西方领导人，只要‘有爆料’，假的也会被当成‘疑似真的’。”<br><br>
-《环球时报》还称，“互联网时代来自基层的这种‘大泄密’，对欧美有顶级影响力的机构和精英来说大体是安全的，对‘西方’更伤害不了什么。从长远看，它会成为西方意识形态联盟‘顺势而为’，打击非西方世界政治精英和关键组织的一种新手段。</p>
-<p>
-不少港台媒体报道了此事，并提及习近平的家人。香港《苹果日报》指出，邓家贵两家公司的登记地址为香港谢斐道。该报记者根据登记地址上门，发现该单位门口与一般住宅无异，并无张贴任何公司名称等资料，记者按门铃但无人回应，也听不到屋内有声响。邻居表示该单位是一般住宅，"平时好少见到，不过是有人住的。"</p>
-<p>
-台湾三立新闻报道称，在两岸三地的境外金融调查中，"国际调查记者联盟"与香港《明报》、台湾《天下杂志》及德国《南德意志报》合作，其中台湾部分有超过1.6万名客户，在海外注册境外公司。</p>
-<p>
-<b>李鹏的女儿和贾庆林</b><b>的外孙女</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162432/18503990" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18503990_404,00.jpg" alt="China Li Xiaolin" title="李鹏的女儿李小琳榜上有名"></a>
-<p>李鹏的女儿李小琳榜上有名</p>
-</div>
-<p>""国际调查报道记者联盟在其网站公布的“巴拿马文件”介绍，李小琳与丈夫刘智源是“Fondation Silo”基金的受益权所有人，这一位于列支敦士登的基金是一家于英属维尔京群岛开立的“Cofic Investments Ltd”公司的唯一股东，该公司成立之时，李鹏仍为中国总理。这对夫妇的瑞士律师告诉莫萨克•冯赛卡，“Cofic Investments Ltd”的资金来源是协助客户从欧洲出口向中国出口重型机械的利润。莫萨克•冯赛卡似乎不知道李小琳是中国前总理的女儿。这名瑞士律师特别提供了李的香港护照以进行相关背景审查，相关文件也以“刘李小琳”称呼她，由此可能使莫萨克•冯赛卡更难将李小琳和李鹏联系在一起。</p>
-<p>
-文件另外指出，贾庆林外孙女李紫丹在美国斯坦福大学读书时，已是"Harvest Sun Trading"有限公司的单一股东，该公司于2009年在英属维京群岛注册。文件显示，2010年12月，中国名表零售连锁集团亨得利创始人张瑜平将该公司以1美元的价钱转让给李紫丹。李紫丹同时也是另一家英属维京群岛注册公司"Xin Sheng Investments"的单一股东。这两家公司是两家在北京注册的咨询公司的母公司。由于李紫丹以英属维京群岛公司的名义持有这两家公司，其名字无需刊登在公开的注册文件上，由此使她的这些公司资产得以保密。</p>
-<p>
-<b>并非首次被提名</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162432/19162367" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19162367_404,00.jpg" alt="Deutschland Titelseite Süddeutsche Zeitung Panama Papers" title="《南德意志报》最先获得“巴拿马文件”"></a>
-<p>《南德意志报》最先获得“巴拿马文件”</p>
-</div>
-<p>"国际调查记者联盟"曾于两年前发表过一份调查报告，披露中国高层官员家属在海外拥有秘密资产。当时的报告指出，除了邓家贵和李小琳在海外注册有离岸公司外，前总理温家宝的儿子温云松和女婿刘春航、前任国家主席胡锦涛的堂侄胡翼时和已故领导人邓小平的女婿吴建常等人也榜上有名。据2014年的这份报告估计，2000年以来，中国流失到境外的资金至少有1万亿，甚至可能高达4万亿美元。具体路线难以追踪。</p>
-<p>
-追溯到更早的2012年，彭博新闻社（Bloomberg）也发表过一篇英文报道，题为"习近平富豪亲属揭示精英阶层财富"。报道称，时任中国国家副主席习近平的亲属拥有企业资产3.76亿美元，间接持有一家价值17.3亿美元的稀土企业18%的股份，以及一家技术企业2000万美元的资产。其中，彭博社追溯到的大部分资产归习近平的姐姐齐桥桥、其丈夫邓家贵和女儿张燕南所有。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IOwi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：什么是美国精神？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这个国家了经历了一种改变，而它也改变了我。在美国担任驻站记者的3年是我人生中重要的3年。例如在内政方面。</p>
-<p>
-<b>空前的变革</b></p>
-<p>
-我不是要谈特朗普，我说的是那些真正影响到普通美国人生活的现实政治。比如奥巴马推行的健康医疗制度改革。去年6月，美国最高法院以6票对3票做出支持奥巴马医疗保健法案的裁决。成千上万的美国人再也无需担心在患重病的情况下求助无门了。这一法案对美国人的生活而言无异于一场变革。</p>
-<p>
-同样也是在去年6月，美国最高法院裁定同性婚姻在美国各州都是一项合法权益。这在一个受到保守派和宗教深刻影响的国家又是一场空前的变革。成千上万的同性恋将美国最高法院做出的这一裁决看作是一种解放，他们走上街头热情庆祝。</p>
-<p>
-<b>美国式行为vs.德国式思维</b></p>
-<p>
-而相比之下，德国政界在改变对同性婚姻规定方面的态度和做法却显得犹豫不决。直到现在没有哪个政界人士全力以赴地坚决推动德国同性婚姻合法化。联邦总理默克尔本人对同性婚姻持保留意见的态度显然让宪法附录变得不可改变。</p>
-<p>
-而在美国，人们理解到同性婚姻合法化涉及到的"不只是"少数族群的权益，而是作为整体的这个国家，涉及到的是崇尚自由的美国宪法的基本精神。与自己相爱的人结为婚姻伴侣也正是一种自由。</p>
-<p>
-<b>美国式教条</b></p>
-<p>
-对，美国人有时候也会变得十分死板教条。例如，有时候在一家餐厅里虽然明明有空位，但是客人却要等待招待为其安排一张桌子坐下。再或者美国人为约会也定了很多规则，虽然可能在现实中也有很多人不遵守执行，但是头脑中大家都清楚地知道这些条条框框。</p>
-<p>
-不过这些做法自然也有其道理。这些规则保证了美国人可以和睦地一起在这个历史较短的国家生活。因为几乎所有的美国人，无论向上追溯几代，都是外来移民。</p>
-<p>
-<b>从美国社会融入学到什么？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19162136/17632323" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17632323_404,00.jpg" alt="Deutsche Welle Gero Schließ" title="Gero Schließ"></a>
-<p>Gero Schließ</p>
-</div> <p>
-通过沟通和建立行为准则可以帮助一个异乡人在不需要经历太多困难与挣扎的情况下，变成一个受到尊敬同时又可以保持自我身份认同的新公民。再加上强烈的价值观，这一切保障了这样一个庞大、机具影响力且文化复杂多样的国家始终保持为一个整体。正在苦于应对难民潮的德国可能正可以从中学到不少。</p>
-<p>
-不过美国是否可以这样继续保持下去，那么今年秋季的大选后恐怕才会见分晓。特朗普的"恐惧说"和"强势说"看起来比很多人想象得要更有效果。不过，我相信，美国人最终还是会把自己的能量放在信仰、追求"美国梦"上。</p>
-<p>
-<b>自信与自豪</b></p>
-<p>
-因为美国人身上有一种特殊的能量，完全不同于德国和欧洲。在德国或者欧洲，人们对国家充满信任，一切看起来都是那么规规整整井井有条。</p>
-<p>
-当然，美国所谓在全球的"特殊地位"在过去几年间有所折损。世界霸主地位的弱化，再加上中产阶级的减弱都影响到美国的"特殊地位"。但是有些时候美国人身上这种自信以及自豪感仍然可以清楚地感觉到。</p>
-<p>
-<b>令人感动的爱国主义</b></p>
-<p>
-我永远也不会忘记对格雷夫斯（Anthony Graves）做的采访。他曾被指控犯有谋杀罪并被判处死刑，而实际上他却是无辜的。历经10年的时间他才得以洗脱谋杀罪名。他在呼吁美国废除死刑的演讲中说："我们是美国。我们应该这样做，因为我们拥有更高的道德标准。"很多欧洲人听到这样的表述可能会觉得奇怪甚至觉得太天真，但这正是令人印象深刻的美国精神。作为一个在美国工作过的德国记者也不会不为之感动。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPKy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉民众抗议中国出资兴建电厂</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，约500名村民聚集在孟加拉偏远的海边村镇甘达玛拉(Gandamara)，抗议兴建两座燃煤电站。村民称，数千人将被迫迁出该地区。</p>
-<p>
-当地有关部门此前下令禁止举行此次示威活动。警方称，当示威者向他们发动攻击的时候，他们向人群开枪。</p>
-<p>
-警方一名负责人阿克特尔(Hafiz Akter)向法新社表示，有4人死亡，其中包括一对兄弟。此外，另有数十人受伤，伤者中也有11名警员。</p>
-<p>
-目击者称，至少有5人被打死，100余人受伤。目击者估计，抗议人群约有1.5万人。</p>
-<p>
-吉大港专区一名政府官员梅斯巴何丁(M.Mesbahuddin)向法新社表示："当地村民抗议由中国出资、S.Alam集团兴建两座发电站。当警察受到抗议者攻击时，爆发冲突。在某一个阶段，警方开枪，以驱散煽动抗议的人，控制形势。"</p>
-<p>
-吉大港一家医院的负责人赛义夫·伊斯兰(Saifu Islam)表示，有7人被送往该医院，其中包括4名头部中弹的人。</p>
-<p>
-发起此次抗议的村民委员会一名成员艾哈麦迪(Abu Ahmed)向法新社电话表示："我们游行抗议时，警方开枪了。"艾哈麦迪表示，他腿部中弹。</p>
-<p>
-艾哈麦迪表示，孟加拉的S.Alam集团开始在位于孟加拉湾附近的该村征地后，村民举行了为期数日的和平抗议。</p>
-<p>
-法新社报道称，燃煤电站的成本估计为24亿美元，其中17.5亿美元的出资方是两家中国企业--山东电建和鸿泰公司。</p>
-<p>
-中国驻孟加拉使馆网站今年2月18日援引《每日星报》的报道称，山东电力建设第三工程公司、鸿泰公司与孟当地公司S.ALAM公司合资在吉大港建设一座装机容量1320MW燃煤电站，并成立项目公司，中方占比30%。预计今年3月动工，2019年竣工。总投资约25亿美元，70%资金约17.5亿美元来自中国贷款。</p>
-<p>
-2015年7月，中国电建集团网站刊登消息称，该集团所属山东三建正式签订孟加拉国艾萨拉姆2×660MW超临界燃煤电站项目EPC合同，为推动孟中印缅经济走廊和国家"一带一路"建设献上了一份厚礼。项目主机设备将全部采用中国制造，合同范围包括电站、码头，涵盖可研、勘探、设计、采购、施工、运行、维护等工作。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
