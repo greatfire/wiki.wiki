@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IQUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塞尔维亚总理：中国投资一到位 经济增长将翻番</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）塞尔维亚经济部周二（4月5日）宣布，中国河北钢铁集团有限公司拟出价4600万欧元（约合5200万美元）收购塞尔维亚斯梅代雷沃钢铁公司，并计划投资3亿美元用于扩大生产。</p>
+<p>
+欧盟委员会将对此进行评估。塞尔维亚正在申请加入欧盟。</p>
+<p>
+寻求连任的塞尔维亚总理武契奇(Aleksandar Vucic)表示，希望欧盟予以支持。他向记者表示："一旦完成该协议，塞尔维亚处境将大有改观。经济增长率有望从今年的1.75%跃升至明年的3.5-4%。"</p>
+<p>
+路透社分析认为，河北钢铁的收购报价意味着塞尔维亚5050个就业岗位得以保留。总理武契奇致力于关停该国亏损国有企业或实行私有化。但在欧洲钢铁业面临中国过剩产能和廉价竞争的压力背景下，塞尔维亚该钢铁厂在收购后若进一步扩大生产，或将引起欧洲其他国家钢铁业的不满。</p>
+<p>
+塞尔维亚斯梅代雷沃钢铁公司(Zelezara Smederevo)是该国最大的出口企业之一，但两年来每年亏损超过1亿美元。</p>
+<p>
+该公司首席执行官波耶克维奇（Bojan Bojkovic）表示，预计协议将在两周内签署。</p>
+<p>
+据路透社报道，河北省钢铁业存在产能过剩问题，当地政府要求钢铁企业削减国内产能，以海外项目取而代之。</p>
+<p>
+欧盟委员会一名官员则表示，塞尔维亚必须证明过去遵守了与欧盟的协议。根据协议，2015年2月以后，该国必须停止对钢铁业的国家补贴。</p>
+<p>
+据河北钢铁官方网站消息，去年11月，在中国总理李克强和塞尔维亚总理武契奇的共同见证下，河钢集团、"中投海外"与塞尔维亚政府签署了关于斯梅代雷沃钢铁公司的合作框架协议。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：贫富鸿沟助推中国梦？</a>
 </h2>
 <p>
@@ -102,7 +130,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQJf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黄之锋筹新党遇阻  申请帐户遭拒</a>
 </h2>
@@ -451,7 +479,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美总统初选：特朗普再碰壁、桑德斯胜克林顿</a>
 </h2>
@@ -982,99 +1010,6 @@ rechts
 参与到"巴拿马事件"调查的国际调查记者同盟（The International Consortium of Investigative Journalists）2014年曾发布文章披露了多名中国领导人的亲属在加勒比海地区开设离岸公司，不但涉及到了习近平和温家宝的家族，还提到了李鹏、胡锦涛及邓小平的家族。这份报告估计，2000年以来，中国流失到境外的资金至少有1万亿，甚至可能高达4万亿美元。具体路线难以追踪。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPVH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">离岸公司不违法，但涉嫌违法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）最近曝光的巴拿马离岸公司丑闻让世人有机会了解总共21万4千家这样的"离岸公司"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BB%BB%E5%87%AD%E5%AF%86%E4%BB%B6%E9%97%B9%E7%BF%BB%E5%A4%A9-%E4%B8%AD%E5%9B%BD%E5%B0%B1%E5%BD%93%E6%B2%A1%E7%9C%8B%E8%A7%81/a-19164144" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">任凭密件闹翻天 中国就当没看见</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>轰动全球、被称作史上最大离岸揭秘的“巴拿马文件”中，有关中国的内容受到关注，中国当局的大举审查和官媒的反应更是引起围观。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E7%9A%84%E6%AC%A2%E7%AC%91-%E5%AF%8C%E4%BA%BA%E7%9A%84%E5%86%B7%E6%B1%97/a-19164175" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">记者的欢笑 富人的冷汗</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于《南德意志报》而言，调查“巴拿马文件”恐怕是该报有史以来开展的最大规模的调查项目。对于所有参与这项调查的记者而言都是职业生涯中的一个大事件。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E6%89%B9%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89%E9%80%83%E7%A8%8E-%E6%94%BF%E8%A6%81%E6%98%8E%E6%98%9F%E7%9A%86%E4%B8%8A%E6%A6%9C/a-19161819" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大批密件曝光逃税 政要明星皆上榜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>被称为“史上最大离岸揭秘”的“巴拿马文件”披露大批政治家和名人在逃税天堂的秘密财富，其中包括中国国家主席习近平的家人、俄罗斯总统普京的亲信和影星成龙。
-(04.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-这类公司也经常被称为"信箱公司"，类似汉语语境里的"皮包公司"。之所以有信箱公司的名称，因为它们经常真的除信箱之外什么都没有，但信箱的作用却非同寻常。一家公司有了信箱才能申请公司所在地，而该公司则依据当地法律在当地纳税。</p>
-<p>
-这样做的好处在于，如果公司来源国的税率高于离岸公司所在的国家，就可以少交税节省资金。另一个好处，离岸公司可委托其他人代管，而财产的主人则可不必露面。此外还有隐蔽资金流动的好处，而这一点为洗钱提供便利。</p>
-<p>
-<b>有离岸公司的人便是罪人？</b></p>
-<p>
-不是。在海外有离岸公司，即便这样的公司是一个"信箱公司"，也并非等同于违法。但专家会问，设立这样一个公司的意图何在？绿党欧洲议会议员基戈尔特（Sven Giegold）认为，"之所以这样做，是因为在本国有事要隐瞒。"</p>
-<p>
-当一家公司在本国赚取了盈利却不缴税时，便出现了违法现象，即偷税漏税。根据全球普遍实施的所得税原则，必须在公司所在国缴纳税赋。</p>
-<p>
-<b>离岸公司的主人都是富人？</b></p>
-<p>
-未必。理论上每个人都可以开一个离岸公司，但用处不大，因为职员拿到的工资都是扣除了税务的，只有在他们有了额外的资本盈利时，而且盈利的规模很大，才有必要开一家离岸公司，因此低收入阶层很少有人开设这样的公司。</p>
-<p>
-基戈尔特认为，只有对本国银行以及法制体系完全失掉信心的人，才会动开设离岸公司的念头。</p>
-<p>
-其实，通过巴拿马泄密文件我们首先知道的内容仅限于，一些顶尖运动员以及政治家同信箱公司有关。税务局现在增添了新任务，即查看那些在巴拿马暴露有信箱公司的人是否在本国报税时做了交待，他们的盈利是否已经纳税。基戈尔特认为，就他所了解的在巴拿马文件里提及的欧洲名人，大多没有这样做。</p>
-<p>
-巴拿马泄露文件曝光后，西班牙和奥地利的税务人员已开始调查。</p>
-<p>
-美国在打击偷税漏税领域的经验是，同美国公司有业务联系的瑞士银行必须向美方提供商务伙伴的信息。这事实上远远不够，因为可以将资金挪到比如巴拿马。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19164279/18845152" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18845152_401,00.jpg" alt="China Internethandel Alibaba Taobao Tmal" title="阿里巴巴的成就中也有离岸公司的一份功劳"></a>
-<p>阿里巴巴的成就中也有离岸公司的一份功劳</p>
-</div> <p>
-<b>中国法律承认离岸公司吗？</b></p>
-<p>
-中国法律没有严格界定离岸公司的地位。但中国很多企业由离岸公司控股，很多商人利用离岸公司返程投资，很多企业被离岸公司并购。</p>
-<p>
-许多国有企业其中包括中国银行、国家电网、中国移动、中国联通、中国电信、中石油、中海油等都有离岸公司。不仅如此，百度百科有关的词条甚至写道，它们中"几乎无一不是通过在离岸法域设立离岸控股公司的方式而实现其巨大的成功和跨越的"。众多的民营企业如新浪、网易、搜狐、盛大、百度以及阿里巴巴都是利用离岸公司的渠道和其金融工具在进行商业操作。</p>
-<p>
-在外汇管制的中国，离岸公司充当的角色更多是转口贸易及其银行账户收款，它可在银行开设离岸帐户，汇款自由，从而规避了外汇管制。因此，离岸公司对中国企业和个人带来的最直接好处就是极为方便的资金运作和超低的税赋成本。</p>
-<p>
-中国有哪些个人利用这一工具呢？百度百科告诉人们，"从离岸注册的实际看，设立人主要为高收入阶层，主要有企业家、商人、高级管理人员、演员、作家、发明家、工程师、知识产权所有人、财富继承者以及律师和医生等专业人士。个人注册离岸公司多是为了进行投资、税收以及移民的筹划，而离岸公司正满足了办理这些事务隐私以及安全保密的要求。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
