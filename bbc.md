@@ -63,7 +63,7 @@
 </h2>
 <p>《独立报》报道说，被曝光的巴拿马文件涉及俄罗斯，乌克兰，中国，阿根廷和其他几个国家的一些重要官员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fonseca" target="bbc-mirror">巴拿马文件：创办人称自己是“受害人”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>“北京和颐酒店女生遇袭”事件爆屏。母公司如家发表声明承认存在问题。北京警方称已介入调查。事件本身仍有待澄清。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_military_aircraft" target="bbc-mirror">日本军警联手在鹿儿岛山区寻找失联飞机</a>
 </h2>
