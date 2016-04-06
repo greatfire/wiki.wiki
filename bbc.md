@@ -33,7 +33,7 @@
 </h2>
 <p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_panama_papers_china_capital_outflows" target="bbc-mirror">巴拿马文件：中国资金是如何逃到海外？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_china_tangshan_steel_workers" target="bbc-mirror">唐山国丰钢铁关厂工人维权“被迫停摆”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>北京清华大学领导会见了“罗斯柴尔德家族继承人”的冒充者而受到舆论非议，似乎清华接待了货真价实的罗斯柴尔德就没有问题了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160406_fooc_nokia_mobile" target="bbc-mirror">记者来鸿：诺基亚能否上演“王者归来”？</a>
 </h2>
