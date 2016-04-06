@@ -21,7 +21,7 @@
 </h2>
 <p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
 </h2>
