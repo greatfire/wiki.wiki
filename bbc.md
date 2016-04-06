@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_smart_app_office" target="bbc-mirror">视频：用智能手机控制的未来办公空间</a>
+</h2>
+<p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
 </h2>
 <p>巴拿马文件显示英国首相卡梅伦家族的人涉嫌在海外隐藏财产后，英国首相府被迫就卡梅伦的个人财务状况进一步做出澄清。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国清朝皇帝康熙的一枚用檀香木做的御玺（也称印玺）在香港苏富比拍卖行拍下一千多万美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160406_coc_china_graveyard_house" target="bbc-mirror">大家谈中国：买不起墓地买商品房存放骨灰是对谁的“敦促”？</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_usa_election_2016_cruz_wisconsin" target="bbc-mirror">美国大选：克鲁兹挫特朗普取胜威斯康辛州</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国执法官员说，美国当局逮捕了一个与签证骗局有关的21名嫌疑人。这21人因涉嫌参与一所假大学的“付学费换居留”签证骗局而被逮捕。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_infantino" target="bbc-mirror">巴拿马文件：国际足联主席因凡蒂诺文档泄漏</a>
-</h2>
-<p>泄漏的文件披露，新任国际足联（FIFA）主席因凡蒂诺曾与两名商人签订合约，而该两名商人后来被指控贿赂。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
