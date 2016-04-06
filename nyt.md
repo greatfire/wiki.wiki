@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160406/c06korea/" target="nyt-mirror">韩国称朝鲜已有能力为中程导弹装载核弹头</a>
+</h2>
+<p>韩国称已确认朝鲜有能力为其中程导弹装载核弹头，该导弹射程可涵盖整个韩国及日本大部分国土。朝鲜近来进行了四次核试验并多次试射导弹，宣称已实现核弹头小型化。                Jeon Heon-Kyun/European Pressphoto Agency                朝韩边境的双方哨岗。                韩国首尔─ 一位韩国高级政府官员在周二表示，该国已确认朝鲜有能力为其中程弹道导弹“芦洞”(Rodong)装载核弹头，此一型号的导弹射程可涵盖整个韩国以及大部分日本国土。韩国政府在一次背景资料简报会上和驻首尔的国外媒体分享了这份评估报告。朝鲜在不久前刚...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160406/tc06happiness/" target="nyt-mirror">通向幸福的9个法门</a>
 </h2>
 <p>世间或许并没有直达幸福的魔法妙方，但依据最近的研究结论与专家建议，我们或许能找到提升幸福感的一些有效方法。请看我们为你总结的幸福九大“法门”......                Beatrice de Gea for The New York Times                                世间或许并没有直达幸福的魔法妙方，但依据最近的研究结论与专家建议，我们或许能找到提升幸福感的一些有效方法。请看我们为你总结的幸福九大“法门”......根据《纽约时报》记者VICTORIA SHANNON的文章编译。相关文章:纽约时报中文网 国际纵览...</p>
@@ -128,7 +134,7 @@
 </h2>
 <p>在这座唯一保留至今的文革死难者大型墓园中，埋骨于此的多为死于武斗的红卫兵。中共回避文革历史，但对亲历者和遇难者家属来说，惨烈的伤痛记忆无法磨灭。                Gilles Sabrie for The New York Times                墓园的大门。这座墓园位于重庆沙坪坝区，通常不对公众开放。文革期间，不同的红卫兵派系在重庆进行武斗，当时的很多死者都葬在这里。                                                                            中国重庆——在悼念死者的中国传统节日里，郑志...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160405/c05db-anbang/" target="nyt-mirror">从安邦放弃收购喜达屋一窥中国海外投资风向</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160404/t04well-happy-life/" target="nyt-mirror">哈佛持续75年的研究找到幸福生活的秘密</a>
 </h2>
 <p>这项研究表明，最重要的就是不要吸烟。另外，上了年龄的自由派比保守派的性生活更长更活跃；饮酒是导致男性离婚的首要原因，而且酗酒往往发生于抑郁症之前，而非相反。                                                怎样才能过上美好的生活？调查显示，大多数年轻人认为，获取财富和名望是幸福生活的关键。但哈佛大学的一项长期研究表明，你能否老当益壮健康长寿，最重要的预测因子不是你聚敛的财富或者得到的恶名。你与家人、朋友和配偶间的亲密程度才是长期健康幸福更重要的晴雨表。以上是《哈佛成人发展研究》(Harvard Study of Adult Development)...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160404/t04well-diets/" target="nyt-mirror">间歇性禁食成瘦身界新宠？</a>
-</h2>
-<p>近年来，间歇性禁食却越来越受热捧，“金刚狼”和“卷福”都是推崇者，他们相信这会使人更加的苗条和健康。但也有人认为，对于管不住嘴的多数人，这根本就没有可行性。                Gary Taxali                                                    Gary Taxali                                                            Gary Taxali                                        马克·马特森(Mark Mattson)是...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

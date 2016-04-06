@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_zte_reshuffle" target="bbc-mirror">中兴通讯“易帅换解禁”舆论反应正面</a>
+</h2>
+<p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_usa_election_2016_cruz_wisconsin" target="bbc-mirror">美国大选：克鲁兹挫特朗普取胜威斯康辛州</a>
 </h2>
 <p>2016年美国总统大选，泰德·克鲁兹和伯尼·桑德斯分别在威斯康辛州各自政党的党内初选中获胜。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_world_reax" target="bbc-mirror">藏富密件曝光：西方急调查 东方称阴谋论</a>
 </h2>
 <p>巴拿马律师所全球权贵藏富资料被泄露以来，全球反响强烈。西方媒体聚焦知名涉案人物。俄中则在屏蔽消息同时，指责背后有“阴谋”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_china_link" target="bbc-mirror">视频：巴拿马文件涉及中国高层领导人亲属</a>
-</h2>
-<p>从名为莫萨克·冯赛卡的巴拿马法律服务公司泄露出来的文件显示，中国7名现任及前任领导人的家族在利用国际“避税天堂”的离岸交易。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
