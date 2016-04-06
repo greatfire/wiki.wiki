@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160406_press_review_panama" target="bbc-mirror">英媒：巴拿马文件涉及俄中等多国政要</a>
+</h2>
+<p>《独立报》报道说，被曝光的巴拿马文件涉及俄罗斯，乌克兰，中国，阿根廷和其他几个国家的一些重要官员。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fonseca" target="bbc-mirror">巴拿马文件：创办人称自己是“受害人”</a>
 </h2>
 <p>大批机密文件外泄的莫萨克·冯赛卡法律服务公司的合伙律师说，公司是黑客（骇客）攻击的“受害人”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_us_china_cyber_war" target="bbc-mirror">美国网战司令担心中国从事商业网络攻击</a>
 </h2>
 <p>罗杰斯将军说，美国承认许多国家都会通过网络获取信息，但美国情报机构不会同私营企业分享这样的信息，而为了经济利益这么做也是美国难以接受的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_myanmar_suukyi_new_post" target="bbc-mirror">缅甸国会通过 为昂山素季设立实权要职</a>
-</h2>
-<p>缅甸联邦议会上下两院先后通过设立国务顾问的法案，预计全国民主联盟主席昂山素季将出任这个职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
