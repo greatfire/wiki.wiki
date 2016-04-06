@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_panama_papers_banks_deny_claim" target="bbc-mirror">巴拿马文件：银行巨头纷纷否认曾帮助客户逃税</a>
+</h2>
+<p>泄漏的巴拿马文件涉及超过500家银行以及他们的下属公司及分支机构。这些银行和相关机构通过莫萨克•冯赛卡公司注册了近15600家壳公司。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_panama_papers_banks_deny_claim" target="bbc-mirror">银行巨头纷纷否认曾帮助客户逃税</a>
 </h2>
 <p>泄漏的巴拿马文件涉及超过500家银行以及他们的下属公司及分支机构。这些银行和相关机构通过莫萨克•冯赛卡公司注册了近15600家壳公司。</p>
@@ -35,11 +41,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_infantino" target="bbc-mirror">巴拿马文件：国际足联主席因凡蒂诺文档泄漏</a>
+</h2>
+<p>泄漏的文件披露，新任国际足联（FIFA）主席因凡蒂诺曾与两名商人签订合约，而该两名商人后来被指控贿赂。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_aum_shinrikyo_russia" target="bbc-mirror">俄国警方搜查25个奥姆真理教活动地点</a>
 </h2>
 <p>俄罗斯检察官说，奥姆真理教胁迫人们捐款，这个教派据信在俄罗斯有大约3万名追随者。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_panama_uk_cameron" target="bbc-mirror">父亲涉避税海外 英首相称家人未受益</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_papers_china_reax" target="bbc-mirror">视频：中国怎样评论“巴拿马文件”？</a>
 </h2>
 <p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。记者随后多次追问，洪磊答：“我对此不作评论”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_guo_boxiong_prosecution_military" target="bbc-mirror">郭伯雄涉嫌受贿案侦查终结 移送审查起诉</a>
-</h2>
-<p>郭伯雄是解放军中被调查的职务最高、资历最深的一位军官。他被控直接和通过家人收受贿赂，数额特别巨大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_chian_north_south_korea_tour" target="bbc-mirror">韩媒称52家“南北通吃”中国旅行社被停签</a>
-</h2>
-<p>据韩国媒体报道，东北三省代办赴韩签证的123家旅行社中，有52家接到韩国政府通知，从4月16日起暂停代办签证。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
