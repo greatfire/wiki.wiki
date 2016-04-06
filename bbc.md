@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_iceland_voices" target="bbc-mirror">巴拿马文件：冰岛民众的声音</a>
+</h2>
+<p>“巴拿马文件”引发的震荡继续发酵。据巴拿马一家法律服务公司泄露的文件揭发，冰岛总理贡劳格松与妻子共同持有一间离岸公司，贡劳格松也因事件而下台。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_amnesty_deaths_china" target="bbc-mirror">国际特赦组织：全球死刑数字猛涨　中国“仍属榜首”</a>
 </h2>
 <p>国际特赦组织指出，全球去年至少对1634人执行死刑，同比增逾50%，但不包括估计仍是处决人数最多的中国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
 </h2>
 <p>中国外交部长王毅星期二（4月5日）抵达缅甸，与昂山素季举行了会谈，成为她上台以后首位与她见面的外交部长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_papers_china_reax" target="bbc-mirror">视频：中国怎样评论“巴拿马文件”？</a>
-</h2>
-<p>“对于这种捕风捉影的东西，我们不作评论。”中国外交部新闻发言人洪磊在被外国记者问及时说。记者随后多次追问，洪磊答：“我对此不作评论”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
