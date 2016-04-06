@@ -73,6 +73,62 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国在南沙争议岛礁启用新灯塔</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国在南海渚碧礁修建的灯塔于周二开始启用。新华社的报道称，中国交通部为此专门举行了仪式并描述该塔道，这是一个圆柱钢筋混凝土结构的建筑，下层基座为八角形。灯塔高度为55米，照明灯的直径为4.5米并配有大型旋转灯器。灯塔夜间发白光，照明距离为22海里，每次照明期为5秒。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%99%BA%E5%BA%93%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%83%A8%E7%BD%B2%E9%9B%B7%E8%BE%BE%E8%AE%BE%E6%96%BD/a-19067021" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国智库：中国可能在南海部署雷达设施</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国智库周一的报告称，最新卫星图片显示，中国可能在有争议的南海岛屿部署了高频雷达系统，而该系统可以显著提高中国对南海地面与空中的监控能力。 (23.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E8%88%9E%E5%8F%B0%E5%8F%88%E6%B7%BB%E6%96%B0%E6%88%8F-%E7%81%AF%E5%A1%94%E4%B9%8B%E5%90%8E%E6%88%96%E6%9C%89%E7%BB%AD%E9%9B%86/a-18775414" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海"舞台"又添"新戏" 灯塔之后或有续集</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国在南中国海有主权争议海域已完成两座灯塔的建设。北京政府昨日宣布了这个消息，并表示还计划建立更多设施。 (11.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E8%88%B0%E5%B7%A1%E5%8D%97%E6%B5%B7-%E6%96%B0%E5%8D%8E%E7%A4%BE%E8%AF%84%E6%9C%89%E4%BA%BA%E6%83%B3%E6%90%9E%E4%BA%8B/a-18807488" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美舰巡南海 新华社评“有人想搞事”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国派遣导弹驱逐舰进入中国人工岛礁附近12海里内水域巡航。中国外交部警告美国不要“无事生非”，并召见了美驻华大使。美方则表示，巡航行动很平常，此事不应影响中美关系。
+(27.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+该报道还写道，灯塔于2015年10月开始动工，"渚碧灯塔的投入使用将有效提升周边水域助航、通航管理及应急搜救能力。"</p>
+<p>
+渚碧灯塔并不是中国在南海争议海域修建的首座灯塔。去年10月，根据新华社的报道，中国交通运输部已在华阳礁举办过华阳灯塔和赤瓜礁灯塔的竣工发光仪式。</p>
+<p>
+渚碧礁位于南中国海西南部，是一座原是天然环礁后经填海而成了人工岛，2015年6月时的测量面积约为4平方公里。它是仅次于美济岛的第二大岛，属于南沙群岛（Spratly，国际上称斯普特拉利群岛）的一部份。渚碧礁处在中国的实际控制之下，但除中国外，台湾、菲律宾和越南均声称对该岛享有主权。</p>
+<p>
+去年10月，美国海军派遣导弹驱逐舰"拉森号"（USS Lassen）巡视南海并穿行中国人工岛礁12海里的区域。华盛顿称此举在于宣示南海自由航行，但中国则称美国"无事生非"，巡航南海为"非法"之行，"是意图制造南海地区军事化的胁迫行动"。</p>
+<p>
+南中国海海域是全球航运的重要通道，每年通过这一海域的货运量高达5万亿美元。此外该地海底富含能源与矿藏，渔业资源也非常丰富。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQ3y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国家公务人员频繁成怒民“出气筒”</a>
 </h2>
 <p>
@@ -325,7 +381,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球死刑数量激增</a>
 </h2>
@@ -939,66 +995,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPPR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">SIPRI：全球军费开支4年来首次再升</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）瑞典斯德哥尔摩和平研究所（SIPRI）最新发布的报告显示，去年一年全球用于军事目的的财政支出高达1.676万亿美元，同比增加了1%，占同期世界国民生产总值的 2.3%。过去4年间，也就是从2011年至2014年，全球军费开支呈下降趋势，但此前从1998年至2011年连续13年，各国购买军火的资金总和一直在上升。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/sipri%E5%85%A8%E7%90%83%E5%86%9B%E5%94%AE%E5%A4%A7%E6%B6%A8-%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E8%BF%91%E7%BF%BB%E7%95%AA/a-19064754" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">SIPRI：全球军售大涨 中国出口近翻番</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>瑞典斯德哥尔摩国际和平研究所（SIPRI）公布了国际武器交易的新数字。美、俄仍然主导着军售市场，分别占全球武器销售量的三分之一与四分之一。作为世界第三大军火输出国中国则大幅增加武器出口，同时侧重自主研发。 (22.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A0%94%E7%A9%B6%E5%85%A8%E7%90%83%E5%86%9B%E7%81%AB%E9%94%80%E5%94%AE%E5%B0%8F%E5%B9%85%E5%9B%9E%E8%90%BD/a-18915863" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">研究：全球军火销售小幅回落 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据斯德哥尔摩和平研究所（SIPRI）本周一公布的报告，全球100个最大的军工企业去年出售的军火价值4010亿美元，比前年减少1.5%。欧美军工企业仍占有约80%的全球市场份额，但俄罗斯军火销售增长强劲。 (14.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/sipri%E5%86%9B%E8%B4%B9%E6%8A%A5%E5%91%8A%E7%BE%8E%E5%9B%BD%E9%98%B2%E5%BC%80%E6%94%AF%E6%9C%80%E9%AB%98%E6%B2%99%E7%89%B9%E5%A2%9E%E9%95%BF%E6%9C%80%E5%BF%AB/a-18377744" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">SIPRI军费报告：美国防开支最高，沙特增长最快</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因为中国、俄罗斯加强军力以及在乌克兰冲突中东欧国家强化国防，2014年的全球军费有增无减。这是瑞典斯德哥尔摩国际和平研究所（SIPRI）周一发表的报告。 (13.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-该研究所在这份年度评估报告中也明确指出了地区性差别：军费上升幅度最大的国家位于东欧以及中东地区。叙利亚内战、也门的军事冲突以及乌克兰东部的危机为武器需求的增加奠定了基础。</p>
-<p>
-<b>美国军费开支仍遥遥领先</b></p>
-<p>
-虽然北美和西欧的军费去年继续回落，但美国仍然是全球军事开支最多的国家，并且遥遥领先。根据斯德哥尔摩和平研究所的报告，美国去年的军费开支约为5960亿美元（5230亿欧元），同比减少了2.4%，占全球军费开支总额的36%。</p>
-<p>
-排列在第二位的是中国，去年中国的军费支出为1890亿欧元；接下来是沙特阿拉伯，765亿欧元，以及俄罗斯583亿欧元。沙特的排名位于俄罗斯之前的原因是俄罗斯货币卢比贬值的幅度很大。</p>
-<p>
-德国2015年的军费开支为346亿欧元，从第8位降至第9位，被日本取代。</p>
-<p>
-在军火强国里，俄罗斯军费开支以7.5%的幅度上升比例最大，接下来是中国（7.4%）以及沙特（5.7%）。</p>
-<p>
-斯德哥尔摩和平研究所军费开支研究小组组长弗里曼（ Sam Perlo-Freeman）总结道，鉴于不可预见的政治与经济因素很难估测来年的发展趋势。在他看来，"一方面全球许多地区冲突的加剧为购买军火推波助澜，但另一方面，数据也明确显示了同过去多年军费开支迅猛增加进行决裂的趋势。"他认为，过去4年间军费开支回落也有石油价格低廉造成资金不足的因素。</p>
-<p>
-军事专家们的评估还包括，鉴于德国、法国以及英国的军费自2009年以来连续下降、而现在均先后宣布增加本国军费的事实，全球军费下降的总趋势可能会告一段落。英法德提升军费的背景是与极端伊斯兰暴力武装做斗争以及与俄罗斯的关系持续紧张。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
