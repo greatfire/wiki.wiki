@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fifa_resign" target="bbc-mirror">巴拿马文件：国际足联一名涉案官员辞职</a>
+</h2>
+<p>国际足联的一位发言人说，“我们可以证实，达米亚尼已经辞去了他作为独立的国际足联道德委员会审判庭成员的职务。”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_uefa_search" target="bbc-mirror">巴拿马文件：瑞士警察搜查欧足联办公室</a>
 </h2>
 <p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_nkorea_diplomacy_daniel_russel" target="bbc-mirror">特写：美高官详尽阐述美国对朝政策</a>
 </h2>
 <p>在本周初的一场演讲中，美国国务院高官罕见地详尽阐述了美国对朝鲜策略。他说，朝鲜在世界中被孤立的程度前所未见，但与此同时，美国“时刻准备与朝鲜展开可信的谈判”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_iceland_voices" target="bbc-mirror">巴拿马文件：冰岛民众的声音</a>
-</h2>
-<p>“巴拿马文件”引发的震荡继续发酵。据巴拿马一家法律服务公司泄露的文件揭发，冰岛总理贡劳格松与妻子共同持有一间离岸公司，贡劳格松也因事件而下台。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
