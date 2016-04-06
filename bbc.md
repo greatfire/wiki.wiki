@@ -27,7 +27,7 @@
 </h2>
 <p>“巴拿马文件”引发的震荡继续发酵。据巴拿马一家法律服务公司泄露的文件揭发，冰岛总理贡劳格松与妻子共同持有一间离岸公司，贡劳格松也因事件而下台。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_amnesty_deaths_china" target="bbc-mirror">国际特赦组织：全球死刑数字猛涨　中国“仍属榜首”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>巴拿马密件揭露全球政商权贵避税、洗钱的秘密，当中包括英国首相卡梅伦的已故父亲经营一家离岸控股公司，在英国规避缴税达30年。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_us_china_cyber_war" target="bbc-mirror">美国网战司令担心中国从事商业网络攻击</a>
 </h2>
