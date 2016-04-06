@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯检察官说，奥姆真理教胁迫人们捐款，这个教派据信在俄罗斯有大约3万名追随者。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_panama_uk_cameron" target="bbc-mirror">父亲涉避税海外 英首相称家人未受益</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
 </h2>
