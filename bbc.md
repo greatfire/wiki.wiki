@@ -87,7 +87,7 @@
 </h2>
 <p>中国清朝皇帝康熙的一枚用檀香木做的御玺（也称印玺）在香港苏富比拍卖行拍下一千多万美元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160406_coc_china_graveyard_house" target="bbc-mirror">大家谈中国：买不起墓地买商品房存放骨灰是对谁的“敦促”？</a>
 </h2>
