@@ -93,7 +93,7 @@
 </h2>
 <p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
 </h2>
