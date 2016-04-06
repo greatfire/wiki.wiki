@@ -75,7 +75,7 @@
 </h2>
 <p>日本的空中自卫队和鹿儿岛的警方与消防人员在当地山区搜寻一架在周三（6日）下午失去联系的飞机。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_china_myanmar_talk" target="bbc-mirror">王毅：中国有信心解决与缅甸的经济纠纷</a>
 </h2>
