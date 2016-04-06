@@ -21,7 +21,7 @@
 </h2>
 <p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_panama_papers_china_capital_outflows" target="bbc-mirror">巴拿马文件：中国资金是如何逃到海外？</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_china_tangshan_steel_workers" target="bbc-mirror">唐山国丰钢铁关厂工人维权“被迫停摆”</a>
 </h2>
