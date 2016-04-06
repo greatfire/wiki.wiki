@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南沙争议岛礁中国新灯塔启用</a>
 </h2>
@@ -441,7 +441,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球死刑数量激增</a>
 </h2>
