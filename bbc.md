@@ -39,7 +39,7 @@
 </h2>
 <p>中国最富裕的人在各地存放和花费他们资金，也许包括最高层的人。他们试图保护自己，但这让中国变得更脆弱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_taiwan_passport_stickers" target="bbc-mirror">台湾修法 护照封面“台湾国”贴纸不违法</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>大批机密文件外泄的莫萨克·冯赛卡法律服务公司的合伙律师说，公司是黑客（骇客）攻击的“受害人”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_kangxi_seal_auction" target="bbc-mirror">视频：康熙御玺在香港苏富比千万美元成交</a>
 </h2>
