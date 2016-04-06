@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ9D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同是难民 在德待遇有别</a>
 </h2>
@@ -472,7 +472,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球死刑数量激增</a>
 </h2>
