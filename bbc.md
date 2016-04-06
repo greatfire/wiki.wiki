@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_fake_university_visa_scam" target="bbc-mirror">美执法当局打击签证骗局　逮捕21名中介</a>
+</h2>
+<p>美国执法官员说，美国当局逮捕了一个与签证骗局有关的21名嫌疑人。这21人因涉嫌参与一所假大学的“付学费换居留”签证骗局而被逮捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_aum_shinrikyo_russia" target="bbc-mirror">俄国警方搜查25个奥姆真理教活动地点</a>
 </h2>
 <p>俄罗斯检察官说，奥姆真理教胁迫人们捐款，这个教派据信在俄罗斯有大约3万名追随者。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_uk_mp_china_rights" target="bbc-mirror">英国议员批评政府在与中国交往中忽视人权</a>
 </h2>
 <p>英国国会议员对政府在外交中的人权工作提出批评，指责官员们在与中国，沙特和埃及的关系中重视贸易和安全放，却忽视人权问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160405_press_imf_china_school_panama" target="bbc-mirror">英媒：IMF警中国风险 家长忧男生女性化</a>
-</h2>
-<p>英媒4月5日中国相关报道除继续聚焦“巴拿马文件”内容外，也谈到IMF对中国风险的警告，以及中国担心师资队伍阴盛阳衰导致男生女性化的现状。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
