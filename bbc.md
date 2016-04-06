@@ -27,13 +27,13 @@
 </h2>
 <p>巴拿马密件揭露全球政商权贵避税、洗钱的秘密，当中包括英国首相卡梅伦的已故父亲经营一家离岸控股公司，在英国规避缴税达30年。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_us_china_cyber_war" target="bbc-mirror">美国网战司令担心中国从事商业网络攻击</a>
 </h2>
 <p>罗杰斯将军说，美国承认许多国家都会通过网络获取信息，但美国情报机构不会同私营企业分享这样的信息，而为了经济利益这么做也是美国难以接受的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_myanmar_suukyi_new_post" target="bbc-mirror">缅甸国会通过 为昂山素季设立实权要职</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>又到清明。上海崇明等地郊区的一些平日空闲的商品房忽然有了人气。不过，房主不是来小住，而是为了“扫墓”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_world_reax" target="bbc-mirror">藏富密件曝光：西方急调查 东方称阴谋论</a>
 </h2>
