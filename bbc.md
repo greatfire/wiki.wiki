@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_military_aircraft" target="bbc-mirror">日本军警联手在鹿儿岛山区寻找失联飞机</a>
+</h2>
+<p>日本的空中自卫队和鹿儿岛的警方与消防人员在当地山区搜寻一架在周三（6日）下午失去联系的飞机。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_china_myanmar_talk" target="bbc-mirror">王毅：中国有信心解决与缅甸的经济纠纷</a>
 </h2>
 <p>中国外交部长王毅星期三（4月6日）表示，中国有信心通过与缅甸举行友好会谈来解决双方的经济纠纷。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/04/160406_china_watch_rothschild_qinghua_university" target="bbc-mirror">透视中国：从清华接待“假”罗斯柴尔德谈起</a>
+</h2>
+<p>北京清华大学领导会见了“罗斯柴尔德家族继承人”的冒充者而受到舆论非议，似乎清华接待了货真价实的罗斯柴尔德就没有问题了。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160405_vitamin_d_heals_heart" target="bbc-mirror">健康：维他命D可以帮助“修补破损的心脏”</a>
 </h2>
 <p>一项研究显示，维他命D补充剂可以帮助心脏病人改善病情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_china_nkorea_sanctions" target="bbc-mirror">中国宣布禁止从朝鲜进口煤炭和矿产</a>
-</h2>
-<p>中国商务部宣布，为执行联合国有关朝鲜的决议，禁止从朝鲜进口黄金和稀土，也不准许向其出口飞机燃油和用于制造火箭燃料的其他石油产品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_china_users_criticize_panama" target="bbc-mirror">“巴拿马文件”遭审查 中国网友说了啥？</a>
-</h2>
-<p>自从有关中国现任和前任领导人家属涉及“巴拿马文件”的报道发表以来，中国的社交媒体审查者很快就开始屏蔽相关的内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
