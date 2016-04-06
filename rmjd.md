@@ -14,6 +14,254 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//shehuijilu/20160406/15522.html" target="rmjd-mirror">湖南衡阳雷政富案始末 </a>
+</h2>
+<p>
+	  <div class="img_wrapper" style="text-align: center; padding-bottom: 5px; margin-top: 30px; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53; font-size: 16px;">
+	<img alt="接到陌生女子短信后，衡阳官员赵安民与之保持联系，并邀约女子在长沙一家酒店房间见面。他被拍下不雅视频后遭敲诈勒索。图为双方见面的酒店。" data-link="" src="http://www.rmjdw.com/uploads/allimg/160406/1103411N0-0.jpg" style="margin: 0px auto; padding: 0px; border: none; display: block;"><span class="img_descr" style="line-height: 20px; display: inline-block; zoom: 1; color: rgb(102, 102, 102); padding: 15px 0px 0px; margin: 5px auto; font-size: 14px;">　　接到陌生女子短信后，衡阳官员赵安民与之保持联系，并邀约女子在长沙一家酒店房间见面。他被拍下不雅视频后遭敲诈勒索。图为双方见面的酒店。</span>
+</div>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53; text-align: justify;">
+	　　色诱43人，涉及湖南、湖北、江苏、浙江四省份。“大部分是官员。”</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　备受关注的湖南“衡阳雷政富案”“悄然”宣判，近日独家获得一审判决书：犯罪团伙12人均以敲诈勒索罪被判1年管制至14年有期徒刑不等的刑罚。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　这是一起毫无技术含量却牵涉众多官员的案件：女子打电话或发短信色诱官员，偷录发生性关系的过程，制成光盘后，对当事官员进行敲诈。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　衡阳市纪委于2014年初主动公布该案，并公布6名涉案官员，对6人采取党纪政纪处分；一起公布的，还有涉嫌敲诈勒索的6名人员。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　事实上，衡阳主动公布的6名官员和6名嫌疑人，只是案件冰山一角。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　警方调查信息、起诉书及判决书显示，该犯罪团伙6男6女，在2009年至2013 年期间，色诱或敲诈43人，涉案金额高达240多万元。涉及湖南衡阳、郴州等10个市、州，以及湖北、江苏、浙江三个省份，“大部分是官员。”一位接近衡 阳政法系统的人士称。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　去年9月，此案在衡阳市石鼓区人民法院不公开审理，11月19日，案件宣判。尽管公众持续关注案件进展，衡阳官方并未公布案情及判决结果。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　<strong>不雅视频</strong></p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　自2010年6月份以来，时任衡阳市卫生局局长的赵安民，多次收到一名为姜春艳的女子短信。她自称与赵安民相识，除了一些问候的话，还在短信中表示，愿意发生性关系。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　双方保持联系。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　当年10月份的一天，赵安民到长沙出差，打电话邀约姜春艳在长沙君逸康年酒店房间见面。二人当晚发生性关系，赵安民给了姜春艳1000元小费，姜用针孔摄像女式包将发生关系的过程录像。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　赵安民自此陷入“仙人跳”骗局。10多天后，两名男子将装有不雅视频的光盘以快递的形式送到衡阳市卫生局。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　赵安民随后接到两名男子的敲诈电话，要求拿10万元摆平此事。经过多次交涉，2010年11月份，赵安民给了对方5万元现金。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据判决书，姜春艳现年26岁，湖北利川市人；送快递的两名男子为李旭和漆建国，现年分别41岁和37岁，均为湖南祁阳县人；打电话给赵安民的两名男子为湖南祁阳县人唐国清、湖南祁东县人李毅，现年分别40岁、38岁。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　该犯罪团伙共计12人，除去上述5人，还包括：出生于1984年的湖南祁阳县人伍玉平，出生于1983年的湖南祁阳县人王育华，胡艺耀（女）、王小丹（女）、张秋英（女）、龙明珠（女）、侯雨兵（女）。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　这5名女性均出生于于1990年前后。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　12人分工明确。女性负责引诱官员发生性关系并偷录视频，唐国清、李毅等人负责提供各级领导通讯录、支付女性工资及敲诈后的提成；其他人负责安排日常生活、刻录光盘、将光盘交到被色诱者手中，再由唐国清等人打电话或发信息给被敲诈对象。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据警方调查信息，最开始的时候，李毅、唐国清只是让女性主动给官员打电话讲一些黄色肉麻的话，然后将通话录音刻成光盘，以此敲诈官员。由于没有确凿证据，很难敲诈到钱。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　他们转而色诱官员并偷录不雅视频。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据了解，作案前，李毅与唐国清到深圳市华强北电子市场花800元钱购买了一个针孔摄像女式包，李旭花600元在长沙买了6张他人名字的银行卡、2张他人姓名的假身份证。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　他们由广东北上湖南老家，开始针对官员群体设下桃色陷阱。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　<strong>四省份43人被色诱</strong></p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在赵安民前后，湖南衡阳已有多名官员收到涉及自己的不雅视频及敲诈电话。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据衡阳市纪委通报，除去赵安民，衡阳另有5名官员被色诱后拍下不雅视频：常宁市政协原副主席尹文、衡山县政协原副主席康俊良、耒阳市林业局原局长段定华、耒阳市旅游局原局长石东升、耒阳市发展和改革局原党委书记刘洪汉。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　被色诱后偷拍不雅视频的人员，远不止衡阳纪委主动公布的6人。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　当时，衡阳市纪委查出有7名官员涉案，“还有一个局长，这个事情发生后，我们还没查时就意外出车祸死了，所以没有追究责任”。衡阳市纪委副书记肖秀文曾表示。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据了解，这位官员是衡阳县某局蒋姓局长。2010年8月，他与姜春艳开房发生性关系并被偷录。他先后给唐国清指定的账户四次汇款，共计11.2万元。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　接到陌生女子电话后，官员尹文到衡阳赴约。当天，他与女子在该酒店开房，被拍下不雅视频后遭敲诈勒索。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　起诉书中，共提到55人被该团伙色惑、敲诈，涉及湖南、湖北、江苏、浙江四省份多个地市。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在判决书中，法院认定色诱43人，涉及湖南39人以及浙江4人。43人中，有30人被敲诈后付款。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　发生在湖南的39起案件中，涉及湖南14个地、市、州中的10个。其中衡阳被色诱者最多，为10人；郴州和岳阳次之，均为7人。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　另有永州市、株洲市、岳阳市、湘西自治州、娄底市、张家界市、湘潭市、怀化市等市州及其多个区县的14人被色诱。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　发生在浙江的4起敲诈案中，温州有3起，台州1起。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　“被色诱者大多数为当地官员，还有部分商人。”一位接近衡阳政法系统的人士称。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　衡阳市纪委一位工作人员介绍，李毅等犯罪嫌疑人选择的色诱对象多为50岁左右的正科级干部，他们认为这些人比较容易上钩，也比较有钱。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　案卷中，被色诱、敲诈者均以受害人的身份出现，但未出现具体职务及具体姓名。除衡阳主动公布涉案官员及其处罚情况外，其他地方尽管得知有自己的官员涉案，却并未公布。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据媒体报道，该案涉及的官员达数十人，但只有湖南省纪委和衡阳市公安局掌握详细名单。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　多方求证，除衡阳7位官员外，另有永州市的雷姓官员、陈姓官员、肖姓官员以及湘潭市一名处级官员涉案。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　事发后，衡阳对涉案的6位官员给予了党内撤职和行政撤职的处分。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　新京报记者了解到，因为此事，湘潭的涉案官员于去年被撤职并降级为副处级待遇；永州三名当事官员都被免职。但当地政坛及坊间多对此不知情，这些官员的生活没有受到太大影响。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　履历显示，上述10位官员的仕途大多自基层起步，摸爬滚打多年后才“坐”到现在的位置。多数人在当地口碑并不差。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　熟识上述官员的人多对此表示难以理解和惋惜。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　衡阳卫生系统一位与赵安民打过多次交道的官员说，“想不到他犯了如此低级的错误”；耒阳一位与刘洪汉私交很好的官员称，没想到刘“连这点鉴别能力都没有，他不争气，政治前途毁了。”</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　<strong>三批次作案</strong></p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　以犯罪人员构成和作案时间为节点，12人共分三批次作案。衡阳市纪委主动通报的6官员的案情，只是第二阶段案情中的一部分。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据起诉书，该团伙第一次作案是在2009年下半年至2010年3、4月间，仅有唐国清、李毅、李旭及王小丹4人。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　他们作案两起，涉案金额近2万元。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　第一次作案时，王小丹只是打电话给湖南怀化市中方县的唐某某讲一些暧昧的话，李毅、唐国清将通话录音制作成录音资料，邮寄给唐某某。唐向他们汇款8100元；</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　湖南永州市的曹某甲与王小丹在永州市银河宾馆开房，装在窗帘上的偷拍设备拍下发生关系的过程。曹向他们汇款1万元。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2010年6月至2011年4月，唐国清等人继续作案，但在这一阶段，王小丹退出，唐国清等人找来漆建国、姜春艳、龙明珠加入。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在不到一年的时间内，上述6人先后作案13起，涉及到衡阳市及衡山县、常宁市、衡阳县、耒阳市、衡东县等衡阳区县官员，以及永州市等官员。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　衡阳市纪委主动公布的案件，正发生在这一时期。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在13起案件中，有8人向李毅等人汇款，衡山县的彭某某汇款金额最少：2800元；衡阳县的蒋某某汇款最多：10万元。蒋某某正是意外车祸身亡而未被公布的官员。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在这一阶段，唐国清等人的涉案金额共计41万多元。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　正是在此期间，被敲诈的原常宁市劳动局局长尹文先后两次向常宁市公安局报案。常宁市曾侦破案件，但仅抓获李毅、唐国清、李旭3人后便草草结案，唐国清和李旭被判有期徒刑一年五个月，缓刑一年六个月，李毅被判三年，缓刑四年。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　常宁警方当年即得知另有其他官员被敲诈勒索，却并未上报衡阳纪检部门。案件无疾而终。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2014年3月，衡阳市纪委相关负责人说，常宁当初对犯罪嫌疑人“处理轻了”、“常宁自己抓、自己判，只起诉了3个人，也没跟我们报告。如果报告的话，我们当时就会深挖。”</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　被判缓刑的人得以继续作案，更多官员被同一伙人敲诈。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　案件的第三个阶段，是2011年3月至2013年10月。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在此期间，被判缓刑的李毅和李旭退出，被判缓刑的唐国清继续作案。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　唐国清和原有团伙成员漆建国、姜春艳及龙明珠，又召集胡艺耀（女）、张秋英（女）、侯雨兵（女）、伍玉平和王育华等5人。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　上述9人疯狂作案，先后在湖南、湖北、江苏、浙江等4省多地市敲诈勒索28起，敲诈成功21次，敲诈金额共计202万元。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在向唐国清等人付款的21人中，张家界市的杨某丙汇款最多：近22万元；岳阳市湘阴县的李某丁汇款最少：2000元。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　<strong>重罚</strong></p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　据判决书，12人均以敲诈勒索罪被判刑。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　判决书中，唐国清、李毅、李旭、漆建国被认为是组织领导者，是主犯。唐国清被判14年；李毅被判9年；李旭被判4年；漆建国被判11年。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　伍玉平、王育华，姜春艳（女）等8人被认定在该团伙中起次要作用，被法院认定为从犯。被判处一年管制到十年有期徒刑不等的刑罚。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　姜春艳是从犯当中被判刑最重的人，也是被检察机关指控为主犯的唯一一名女性。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　警方调查信息显示，2010年，漆建国从番禺市某酒店KTV场所找来姜春艳，以包吃包住、每月工资3000元、每拍摄一个与官员发生性关系的视频2000元的条件入伙。自此一直在该犯罪团伙。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　后来加入的龙明珠也是由姜春艳介绍。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　在后期，姜春艳在团伙中的地位上升。每偷拍一个性爱视频，唐国清等人向她支付1万元。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　案卷显示，李毅来自衡阳市祁东县，团伙中的其他5位男性，均为湖南永州祁阳县人，他们大多自幼相识。唐国清和漆建国为同村人，李旭和伍玉平同一个镇子。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2014年3月中旬及10月底，新京报记者走访了该团伙中李毅、唐国清、李旭等部分人员的家。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　李毅的岳父陈学斌（化名）说，李毅曾在部队当兵，转业后分配到祁东县妇幼保健院，后通过关系进入县政府，给县委办领导开车，但一直无法转正为“在编人员”。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　有一次，他对家人抱怨说，自己替领导做了很多事情，但工资远没有领导高，也没有年终奖、补助等福利，心理不平衡。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2004年左右，在朋友的邀请下，李毅辞职，到上海做起卖书的生意。“那段时间，由于生意不好，他基本上往返于祁东和上海、南京之间，没有正式落脚的地方。”</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　李旭、唐国清等人与李毅经历类似：他们高中毕业后，离家多年并经历多份不如意的工作，苦于“没有钱花”，想到利用女子色诱官员并录像，然后进行敲诈勒索的办法。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　<strong>湖南“衡阳雷政富案”始末</strong></p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2009年下半年至2010年3、4月间</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　作案人员：唐国清、李毅、李旭、王小丹</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　作案两起，湖南怀化市中方县的唐某某等两人被色诱，遭敲诈。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　涉案金额：1.81万元</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2010年6月至2011年4月</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　作案人员：唐国清、李毅、李旭、漆建国、姜春艳（女）、龙明珠（女）</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　作案13起（其中敲诈成功8起），涉及衡阳市及衡山县、常宁市等衡阳区县官员，以及永州市等官员。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　涉案金额41.08万元</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2011年7月</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　李毅等人被控制</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　由于遭敲诈的常宁市政协原副主席尹文报案，常宁市公安局刑侦大队抓获李毅、唐国清、李旭三人被判缓刑。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　常宁只针对“尹文被敲诈勒索案”调查、起诉、庭审，并未深挖，该团伙中的漆建国、姜春艳、龙明珠三人没有受到任何法律追究。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2011年7月</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　“案中案”</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　常宁公安局刑侦大队控制李毅时，查获了存在李毅电脑内的多部不雅视频，涉及耒阳市发展和改革局原党委书记刘洪汉等官员。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　刘洪汉找到耒阳市交警大队副大队长蒋青兰，通过其向常宁相关办案民警行贿以求销毁相关视频。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　（注：衡阳市纪委双规了5名常宁市公安局的警察，刘洪汉则因为发现了其他违法违纪行为也被双规。新京报曾对此“案中案”进行报道，详情请查阅《衡阳“雷政富案”三年后重审查》稿件）</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2011年3月至2013年10月作案人员：唐国清、漆建国、姜春艳（女）、龙明珠（女）、胡艺耀（女）、张秋英（女）、侯雨兵（女）、伍玉平、王育华</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　作案28起（其中敲诈成功21起），作案范围涉及湖南、湖北、江苏、浙江等4省多地。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　涉案金额：202.685万元</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2013年底至2014年1月衡阳市纪委查案过程中发现线索，要求常宁市公安局重查此案。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2014年2月24日衡阳市纪委向公众通报案情，衡阳6名遭色诱敲诈干部受到党内撤职、行政撤职的处分。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2015年9月份左右衡阳市石鼓区人民检察院提起公诉，石鼓区人民法院不公开庭审。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　2015年11月19日衡阳市石鼓区法院对该案一审宣判，犯罪团伙12人均以敲诈勒索罪被判1年管制至14年有期徒刑不等的刑罚。</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　（据起诉书、判决书等）</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　被色诱、敲诈者分布情况</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　湖南地区</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　衡阳市及其区县 10人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　郴州市及其区县 7人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　岳阳市及其区县 7人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　永州市及其区县 5人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　株洲市及其区县 4人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　娄底市及其区县 2人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　湘西自治州及其区县 1人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　张家界及其区县 1人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　湘潭市及其区县 1人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　怀化市及其区县 1人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　浙江地区</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　温州市 3人</p>
+<p style="margin: 15px 0px; padding: 0px; font-size: 16px; line-height: 2em; font-family: 'Microsoft YaHei', u5FAEu8F6Fu96C5u9ED1, Arial, SimSun, u5B8Bu4F53;">
+	　　台州市 1人</p>
+
+      
+      </p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20160323/15521.html" target="rmjd-mirror">广东省委常委、珠海市委书记李嘉被调查 </a>
 </h2>
 <p>
@@ -1451,33 +1699,6 @@
 	<span style="font-size:18px;">  他说：“因为，我看网络封杀这个情况在这放着。你看，2012年、2013年的时候，我们报道了多少贪官污吏，只要一报道，贪官不到40天之内，绝对会倒，厅级干部。现在，你报道个厅级干部，不但厅级干部没倒，人民监督网，呵呵，反而被封杀了。这是很可笑的事情。”</span></p>
 <p>
 	<span style="font-size:18px;">  三天前，中国国家主席习近平发表了2016新年贺词。他表示，要“高举反腐的利剑，扎牢制度的笼子，在中国共产党领导的社会主义国家里，腐败分子发现一个就要查处一个，有腐必惩，有贪必肃。”</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 93天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fazhizhongguo/20160104/15255.html" target="rmjd-mirror">张千帆:宪政是强国之本</a>
-</h2>
-<p>
-	  <p>
-	<span style="font-size:18px;">  我一直很不屑用“富国强兵”之类的话语为宪政辩护，因为在我看来，宪政是本，关乎每一个国民的尊严；富强是末，是个人尊严和自由得到有效保障和充分伸张的自然结果，因而为了富强而追求宪政必然是舍本逐末。然而，宪政造就强国却是一个不争的事实。我在这里只是想说，宪政和富强之间不只是存在经验上的因果关系，而且是一对逻辑关系。一个不实行宪政的国家注定是一个弱国。纵然它一时间强大崛起，也逃不脱衰败的命运。</span></p>
-<p>
-	<span style="font-size:18px;">  国何以强？国强在内，而不在外。一个国家之所以能对外显示经济和军事实力，根源在于内部强大。一国内部虚弱，百业凋敝、百姓受苦、社会不稳、政府合法性岌岌可危，哪来对外炫耀的本钱？因此，内强是因，外强是果，军事强大尤为皮毛。兵者，凶也；惟其凶，故为治国之末。一个只知强军的国家必然是弱国，因为相对外敌来说，本国的人民永远更好对付。在这样的国家，军队的存在理由与其说是攘外，不如说是安内，而这样的军队一般也不会有真正的战斗力。纵然朝鲜有能力制造核弹，但没有谁会认为这个遍地饥肠辘辘的国家是一个“强国”。</span></p>
-<p>
-	<span style="font-size:18px;">  国内何以强？强在国民团结，而宪政正是国民得以团结的根基。宪法保障人的基本权利，防止一部分人利用国家机器压迫其他人，避免人为造成内斗和分裂。宪政国家一面赋予每个人自由发展的平等机会，另一面则遏制了公权无限膨胀的可能，由此实现社会稳定和可持续发展。反之，不实行宪政的国家法度废弛、公权失控、人民堕落。统治者为了维护极少数人的既得利益，不仅剥夺人民的基本自由，使每个人都孤立虚弱，而且用其攫取的巨大利益中的一小部分收买不公体制的维护者，在人民之间制造各种利益矛盾，让他们相互争斗、自顾不暇，而一个热衷内耗、相互削弱的国家只能是弱国。</span></p>
-<p>
-	<span style="font-size:18px;">  当我们因为一部分人的思想言论不合“主流”就将他们打入另类，甚至动用国家机器对他们打击迫害，我们就在削弱这个国家，因为他们是为了原则而生活的君子，代表了这个国家的良心。趋利避害、趋炎附势是人的本性，也是多数人的生存哲学。在一个言论不自由的国家，多数人都会选择不说真话，因为他们不愿意承担由此带来的风险。如果国家压制敢言者，那么它所失去的不只是真理和真相，也将失去本来已很稀缺的道德良心。没有道德良心，一群唯利是图的小人只会为了眼前的利益明争暗斗，不会为了共同利益和集体行动而承担任何风险，遇到问题只知道逃避——遇到雾霾就戴口罩、水被污染就买瓶装水、奶粉有毒就去海外抢购……整个国家世风日衰、每况愈下，必将为政治、道德、物质环境等目不暇接的各种危机所困。</span><br><br><span style="font-size: 18px;">  当我们因为某些国民的宗教信仰和自己不一致就把他们打入“邪教”行列，剥夺他们的宗教活动自由，我们就在削弱这个国家，因为信仰是最重要的道德资源。压制宗教活动自由不仅伤害了信教者的权利，而且也剥夺了不信者在自由传播过程中接受信仰的机会。虽然中国的信教者已达数亿之众，但是多数人仍然没有宗教信仰。当然，不信宗教不等于没有信仰，但是世俗信仰往往不如宗教信仰坚定和强烈，“贫贱不能移、富贵不能淫、威武不能屈”的君子毕竟是极少数。如果多数人是唯利是图的小人，那么这个国家是不可能强大的。</span></p>
-<p>
-	<span style="font-size:18px;">  当我们歧视自己的国民，把本来属于同一个共同体的公民按照户籍、地域、性别、族群等不相关因素分为三六九等，对其中少部分人赋予特权，对其余大部分人施加负担和不便，让他们的子女不能就地上学和高考，把他们的自然资源挖走而不按市场公平价格给予补偿，强迫他们在自己的土地上种粮并剥夺其自由发展的机会……那么我们就在削弱这个国家，因为歧视者和被歧视者是不可能走到一起的。事实上，歧视是分裂国家的元凶，因为它人为制造受益者和受害者之间的利益冲突和内斗，让他们相互敌视、仇恨、提防，把原本统一在法律平等之下的共同体分裂成一个个特殊利益堡垒，各自为战、相互倾轧。</span></p>
-<p>
-	<span style="font-size:18px;">  当我们把至高无上、不可约束的无限权力交给这个国家的统治者，我们就在削弱这个国家，因为“绝对权力绝对地造成腐败”。绝对权力滋生的腐败病毒不只是限于少数统治者，而是会感染全社会。它使极少数家族成为被权力宠坏、腐败无能而桀骜不驯、胡作非为的八旗子弟，使绝大多数人成为唯权力是瞻的犬儒。绝对权力不仅消灭自由，而且消灭良知、消灭诚实、消灭创造性、消灭生命的主体意识、消灭除了短期利益之外的一切，把每个人都变成卑躬屈膝的伪君子和可怜虫。</span></p>
-<p>
-	<span style="font-size:18px;">  当我们自己不能积极行使宪法赋予的选举权，并为自己不履行公民义务制造各种借口，我们就在削弱这个国家，因为正是我们的不行为造就了专横的统治者，纵容飞扬跋扈的公权力任意伤害、割裂、弱化、糟践我们，而“我们”不是别人，就是这个国家。</span></p>
-<p>
-	<span style="font-size:18px;">  今天我们追求宪政，是要让我们自己变得更强大。宪政确实会給我们带来富强，但那只是因为只有宪政才能让我们每个人的潜力和才能自由发挥到极致。只有我们公民变得强大了，中国才能强大。</span></p>
-<p>
-	<strong><span style="font-size:18px;"><i>         注：作者是北京大学宪法学教授。</i></span></strong></p>
 
       
       </p>
