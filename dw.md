@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IQTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：贫富鸿沟助推中国梦？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<b>《南德意志报》</b>注意到了一名华裔美国学者的一项研究。该研究显示，虽然中国社会的贫富差距在扩大，但是中国民众的生活满意度却也在上升，其中的原因非常微妙。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AE%A1%E5%88%92%E5%85%AD%E5%B9%B4%E5%86%85%E5%AE%9E%E7%8E%B0%E5%85%A8%E6%B0%91%E8%84%B1%E8%B4%AB/a-18776580" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国计划六年内实现全民脱贫</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国务院官员表示，希望在六年内让贫困线以下的7000万人口全部脱贫，平均每月减贫100万人。 (12.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%83%E6%9F%A5%E8%85%90%E8%B4%A5%E6%B1%A1%E6%9F%93%E5%92%8C%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D%E8%AE%A9%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%93%8D%E7%A2%8E%E5%BF%83/a-18740920" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">调查：腐败、污染和贫富差距让中国人操碎心</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据美国调研机构最新的一份调查报告，大多数中国人最担心的问题包括官员腐败、空气和水污染、食品安全以及贫富差距拉大。其中逾一半人认为腐败将有所好转的说法引起网民质疑。 (25.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%AF%8C%E8%A3%95%E9%98%B6%E5%B1%82%E5%A3%AE%E5%A4%A7-%E7%BD%91%E6%B0%91%E5%8F%B9%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D%E5%A4%AA%E5%A4%A7/a-18421840" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众富裕阶层壮大 网民叹贫富差距太大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>如果你的个人可投资资产在60万元至600万元之间，那么你已进入“中国大众富裕阶层”。《福布斯》发布最新白皮书，介绍该阶层的收入来源、投资新招和发展前景。 (30.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%AF%8C%E8%A3%95%E9%98%B6%E5%B1%82%E5%A3%AE%E5%A4%A7-%E7%BD%91%E6%B0%91%E5%8F%B9%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D%E5%A4%AA%E5%A4%A7/a-18421840" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众富裕阶层壮大 网民叹贫富差距太大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>如果你的个人可投资资产在60万元至600万元之间，那么你已进入“中国大众富裕阶层”。《福布斯》发布最新白皮书，介绍该阶层的收入来源、投资新招和发展前景。 (30.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E8%B4%A2%E5%AF%8C%E6%8A%A5%E5%91%8A%E5%88%86%E9%85%8D%E4%B8%8D%E5%85%AC%E5%8A%A0%E5%89%A7-%E4%B8%AD%E5%9B%BD%E4%B9%9F%E4%B8%8D%E4%BE%8B%E5%A4%96/a-17995469" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球财富报告：分配不公加剧 中国也不例外</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>瑞信银行（Credit Suisse）最新发表报告称，去年全球财富猛增8.3%，达到创纪录的263万亿美元。但与此同时，包括中国在内的许多地区财富分配不公现象也进一步加剧。 (14.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"只要对美好的未来抱有希望，人们甚至可以接受眼前的巨大不公。这种希望就好像毒品一样。在中国，它甚至还有着神奇的副作用。中国的农村地区，贫富差距尤其大，但偏偏在那里，民众的生活满意度尤其高。这究竟是怎么回事？它是中国版的美国梦：每个人都能成功。拥有这种信念的穷人，会将身边的富人当作努力奋斗的动力。不过，这种效应的能量有限，也不能成为为贫富差距正当化的理由。"</p>
+<p>
+文章随后介绍了美国密歇根州立大学华裔学者Felix Cheung的研究，指出社会不公正对生活满意度的正面刺激效应只出现在中国偏远地区的农村，在城市地区该效应却并不明显。</p>
+<p>
+"在乡村，新近致富的邻居能够点燃他人的希望，让人认为自己的幸福也快要到来。中国梦在乡村鲜活地存在着。但在城市，中国梦却引发雾霾。Cheung的 研究现实，城市居民的生活满意度和社会不公的程度没有相关性--既非正相关，也不是负相关。但是我们可以这样认为：城市居民已经失去了幻想，身边其他人的成功不一定能点燃他们的幸福梦。"</p>
+<p>
+研究者还进一步解释说，农村地区的人际关系更为紧密，因此邻居的成功也对尚未致富的其他人更有示范效应；而在经济已经较发达的城市地区，穷人却要面对无数多的更富的人，这会削弱他们的希望、进而降低他们的生活满意度。</p>
+<p>
+文章最后指出，2012年，中国的基尼系数已经达到了0.55，而即便是发达国家中分配特别不公的美国，基尼系数也不过0.45。"中国正在各个领域全面赶超。根据多项研究显示，美国社会的不平等正在降低民众的生活满意度、侵蚀民众对社会的信任。在中国，这种情况也即将出现。"</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,5962553_4,00.jpg" alt="E-Bikes Lastentransporter" title="快递业离不开电动自行车"><p>快递业离不开电动自行车</p>
+</div> <p>
+<b>《法兰克福汇报》</b>驻上海记者则注意到了中国当局最近开始向电动轻骑宣战。作者先是以轻松愉快的笔触写道：</p>
+<p>
+"漂亮、快速、便宜。骑着电动轻骑探索中国城市的钢筋水泥森林，真是非常快活。作为派驻上海或是北京的西方人，很快就能认识到中国制造的电动轻骑的好处。最高时速能接近60公里，铮亮的塑料外壳模仿着意大利轻骑Vespa的模样，价钱却只要2000元人民币。它们可以在家充电，而中国的电费很便宜。在拥堵的城市街道上，电动轻骑能够给人以无价的自由。"</p>
+<p>
+"尽管许多中国的中产阶级根本就不想碰一下这种廉价产品的车把手；甚至我的一个在上海生活了15年的德国同事，也曾鄙夷地说，他可不想骑着这种车'就像一个法国实习生'。但是，电动轻骑就是中国仅存的社会主义元素之一。坐在人造皮革座椅之上，我这个派驻中国的富足西方人和那成千上亿的农民工是平等的，他们骑着电动自行车赶去摩天大厦的工地，或者为淘宝商家送快递。……如今，中国的电动轻骑数量已经达到了2亿，在它的车轮之上，载着中国的经济奇迹。又有谁会在意它引发的众多交通事故呢？人们驾驶着这种悄无声息的电动轻骑，在夜间逆向行驶，甚至为了省电还关掉车灯。"</p>
+<p>
+随后作者笔锋一转指出，中国政府在意电动轻骑引发的交通事故。近期，北京以及广东已经陆续出台了电动轻骑的禁令。但是过去数年间，中国当局多次试图禁止电动轻骑，都以失败告终。</p>
+<p>
+"理由很简单：中国每1000人的汽车保有量是70辆，而城市公共交通尽管进步迅速，但是依然不能满足北京、上海等特大城市居民的需求。因此，许多职工就选择电动轻骑。而服务业也尤其依赖这种交通工具。"</p>
+<p>
+文章指出，中国方兴未艾的快递业务、餐饮外卖业务都离不开电动轻骑。而随着禁令出台，许多服务业从业者都面临着不小的麻烦。"《环球时报》报道称，北京90%的饭店都是依靠电动轻骑派送外卖；而现在，餐饮经营者已经在考虑用普通自行车送外卖。若真是这样，那在飞速发展的中国首都，就又会出现80年代之前的场景。那时的中国，还是自行车王国。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQJf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黄之锋筹新党遇阻  申请帐户遭拒</a>
 </h2>
 <p>
@@ -472,7 +559,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球死刑数量激增</a>
 </h2>
@@ -988,34 +1075,6 @@ rechts
 中国有哪些个人利用这一工具呢？百度百科告诉人们，"从离岸注册的实际看，设立人主要为高收入阶层，主要有企业家、商人、高级管理人员、演员、作家、发明家、工程师、知识产权所有人、财富继承者以及律师和医生等专业人士。个人注册离岸公司多是为了进行投资、税收以及移民的筹划，而离岸公司正满足了办理这些事务隐私以及安全保密的要求。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPW8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民就地申请庇护 遣返受阻</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周一（4月4日）首批202名非法移民从希腊被遣送回土耳其。然而仅一天之后，遣返行动就陷入停滞。据希腊国家电视台ERT和德广联报道，周二没有难民从希腊的莱斯沃斯岛（Lesbos）和齐欧斯岛（Chios）被送往土耳其。</p>
-<p>
-希腊当地政府官员表示，这与难民们改变了"策略"有关：几乎所有滞留在岛上的难民都突然提交了庇护申请。此前大多数人都希望能继续前往欧洲中部，而没有在希腊申请庇护。</p>
-<p>
-希腊官员表示，即便启动快速处理程序，也需要数天时间。之后，那些申请被拒的难民才能被遣返土耳其。目前当地处理避难申请的办案人员不足，也造成了拖延。 </p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19164332/19163552" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163552_404,00.jpg" alt="Griechenland Lebos Migranten aus Pakistan Rückführung Türkei" title="莱斯沃斯岛上的难民宿营地"></a>
-<p>莱斯沃斯岛上的难民宿营地</p>
-</div>
-<p>与此同时，仍有难民继续从土耳其偷渡至希腊。希腊难民危机指挥部称，周一至周二上午，又有225名难民从海上到达希腊岛屿，前一天到达的人数为339人。</p>
-<p>
-另据希腊Skai电视台报道，齐欧斯岛上约有100多名申请庇护无望的难民"失踪"，报道称这些大多来自阿富汗的难民于上周五逃出收容营，希望逃避被遣送回土耳其的命运。但当地警方否认了这一说法。周一，希腊海岸警卫队和欧盟边境人员将66名无法获得庇护的难民从该岛遣送回土耳其。</p>
-<p>
-在希腊与马其顿交界的伊多美尼（Idomeni）和港口城市比雷埃乌斯（Piräus），难民聚集的临时营地的情况依然没有好转。两地分别有5000和12000名仍希望继续前往中欧的难民，尽管当地政府再次呼吁难民自愿前往正规的难民收容所，但相应者寥寥。据希腊官方的估计，自巴尔干路线被关闭后，有52000名难民滞留希腊境内。</p>
 
 </p>
 <p>
