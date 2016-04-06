@@ -51,7 +51,7 @@
 </h2>
 <p>中国清朝皇帝康熙的一枚用檀香木做的御玺（也称印玺）在香港苏富比拍卖行拍下一千多万美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160406_coc_china_graveyard_house" target="bbc-mirror">大家谈中国：买不起墓地买商品房存放骨灰是对谁的“敦促”？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_usa_election_2016_cruz_wisconsin" target="bbc-mirror">美国大选：克鲁兹挫特朗普取胜威斯康辛州</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>“巴拿马文件”引发的震荡继续发酵。据巴拿马一家法律服务公司泄露的文件揭发，冰岛总理贡劳格松与妻子共同持有一间离岸公司，贡劳格松也因事件而下台。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_amnesty_deaths_china" target="bbc-mirror">国际特赦组织：全球死刑数字猛涨　中国“仍属榜首”</a>
 </h2>
