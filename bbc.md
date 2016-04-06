@@ -69,7 +69,7 @@
 </h2>
 <p>世界卫生组织说，世界正面对糖尿病的“无情进攻”，几乎每11个成年人中就有一个染上糖尿病。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160406_press_review_panama" target="bbc-mirror">英媒：巴拿马文件涉及俄中等多国政要</a>
 </h2>
