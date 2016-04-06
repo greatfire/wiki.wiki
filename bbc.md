@@ -39,7 +39,7 @@
 </h2>
 <p>缅甸联邦议会上下两院先后通过设立国务顾问的法案，预计全国民主联盟主席昂山素季将出任这个职务。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_japan_philippines_navy" target="bbc-mirror">日本大型护卫舰“伊势”号或参加美菲军演</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>一项研究显示，维他命D补充剂可以帮助心脏病人改善病情。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_china_nkorea_sanctions" target="bbc-mirror">中国宣布禁止从朝鲜进口煤炭和矿产</a>
 </h2>
