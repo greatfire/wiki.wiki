@@ -39,7 +39,7 @@
 </h2>
 <p>缅甸联邦议会上下两院先后通过设立国务顾问的法案，预计全国民主联盟主席昂山素季将出任这个职务。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_japan_philippines_navy" target="bbc-mirror">日本大型护卫舰“伊势”号或参加美菲军演</a>
 </h2>
