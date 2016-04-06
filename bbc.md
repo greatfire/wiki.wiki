@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_wanwan_rujia_beating" target="bbc-mirror">观察：扑朔迷离的“女生北京和颐酒店被打”</a>
+</h2>
+<p>“北京和颐酒店女生遇袭”事件爆屏。母公司如家发表声明承认存在问题。北京警方称已介入调查。事件本身仍有待澄清。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_military_aircraft" target="bbc-mirror">日本军警联手在鹿儿岛山区寻找失联飞机</a>
 </h2>
 <p>日本的空中自卫队和鹿儿岛的警方与消防人员在当地山区搜寻一架在周三（6日）下午失去联系的飞机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_panama_uk_cameron" target="bbc-mirror">父亲涉避税海外 英首相称家人未受益</a>
 </h2>
 <p>巴拿马密件揭露全球政商权贵避税、洗钱的秘密，当中包括英国首相卡梅伦的已故父亲经营一家离岸控股公司，在英国规避缴税达30年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_us_china_cyber_war" target="bbc-mirror">美国网战司令担心中国从事商业网络攻击</a>
-</h2>
-<p>罗杰斯将军说，美国承认许多国家都会通过网络获取信息，但美国情报机构不会同私营企业分享这样的信息，而为了经济利益这么做也是美国难以接受的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -40,6 +40,24 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160406/t06largecruise/" target="nyt-mirror">4000人的海上小社会，这艘邮轮太大了</a>
+</h2>
+<p>这艘邮轮到底有多大？在船上逛一个星期都不会见到一张重复面孔，也足够举办一场“美腿先生”大赛；浴缸像泳池一样深；还有停机坪用来运送尸体；船上甚至每日发行报纸。                Moris Moreno for The New York Times                “挪威巡航线”公司的“挪威遁逸号”邮轮，上有盖伊·哈维绘制的大幅图案。                                    Moris Moreno for The New York Times                    “遁逸号”顶层甲板。                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06mag-warriors2/" target="nyt-mirror">当创投遇上NBA（中）：打造篮球界的谷歌</a>
+</h2>
+<p>体育已不再是小产业。举办比赛并让人付钱来观看，只是这个产业的一小部分。想控制一切细节的老板难以成功。球队总部在莱科布授意下，把墙拆掉，各部门共享一个开放式空间。                Ian Allen for The New York Times                斯蒂芬·库里，金州勇士队控球后卫。                当创投遇上NBA（上）：硅谷的篮球迷在甲骨文体育馆看台的下方，勇士队会所和球场之间的一条通道边，有一个不大的房间，是科恩掌管球队时款待家人和朋友的地方。莱科布接手后把那里改成了桥俱乐部(Bridge Club)，开放给球队少数股东和他们的宾客使用...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06caofei/" target="nyt-mirror">中国艺术家曹斐在美国举办回顾展</a>
+</h2>
+<p>广州出身的曹斐是以多媒体作品名扬海外的中国艺术家，擅长用视觉化方式呈现飞速变迁的中国和社会问题。上周，仅37岁的她在纽约现代艺术博物馆举办了个人回顾展。                Bess Adler for The New York Times                现代艺术博物馆PS1分馆正在举办艺术家曹斐的首场美国博物馆回顾展。                                    Vitamin Creative Space                    曹斐的作品《La Town: White Street》。                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06xp-panamaqa/" target="nyt-mirror">关于“巴拿马文件”，我们知道些什么</a>
 </h2>
 <p>143名政界人士及其亲友出现在文件名单中，包括俄总统普京的密友；冰岛总理在文件曝光后辞职。泄密律所的客户包括中共政治局八名前任或现任委员，及中国官员的家人。                European Pressphoto Agency                周一，冰岛总理西格门迪尔·戴维·贡劳格松在雷克雅未克向议会致辞。他于周二辞去了总理一职。                本周，全球多家新闻机构根据一家巴拿马律师事务所泄露的一批机密文件发表了报道。文章披露了一些世界上最具权势的人物如何使用在离岸银行设立的账户，隐藏自己的财富或进行避税。据媒体报道，这些“巴拿马文件”中提到了许多...</p>
@@ -127,24 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160405/c05nicaragua/" target="nyt-mirror">迷失尼加拉瓜：中国富豪王靖的运河梦</a>
 </h2>
 <p>王靖的尼加拉瓜运河项目动工一年后搁浅，传闻其百亿美元资产缩水约80%，项目前景陷入疑云。而针对环境、土地使用、经济效益等问题，当地民众的反对声浪也日渐高涨。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    在尼加拉瓜一些地区，为了表达对总统丹尼尔·奥尔特加支持运河项目的不满，有人用黑色颜料弹袭击他的画像，里瓦斯的这张就是如此...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160405/t05drive/" target="nyt-mirror">无人驾驶汽车，中国创业者的新冒险</a>
-</h2>
-<p>空气污染和糟糕的交通状况可能催生一个新产业：研究称中国将在15年内成为最大的自动驾驶车辆市场。除了百度这样的巨头，多家创业公司也雄心勃勃地投身这个新领域。                Imaginechina, via Associated Press Images                深圳的交通堵塞。中国的汽车拥有率飙升，交通问题困扰着中国的大城市。                                    Uisee                    吴甘沙（左二）和驭势科技的其他创始人。                    去年，两件事颠覆了当时还是英特尔资...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/cc05guoboxiong/" target="nyt-mirror">郭伯雄承认受贿，将被移送审查起诉</a>
-</h2>
-<p>据新华社报道，中央军委原副主席郭伯雄涉嫌利用职务便利，为他人谋求职位晋升，并直接或通过家人收受贿赂。郭伯雄对犯罪事实供认不讳。据中国官方媒体新华社报道，中国人民解放军军事检察院对中央军委原副主席郭伯雄涉嫌受贿犯罪案侦查终结，移送审查起诉。报道称，郭伯雄利用职务便利，为他人谋求职位晋升，并直接或通过家人收受贿赂。郭伯雄对涉嫌受贿犯罪事实供认不讳。相关文章:原中央军委副主席郭伯雄接受调查纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160405/c05leak/" target="nyt-mirror">“巴拿马文件”泄密，多国政要隐秘资产曝光</a>
-</h2>
-<p>一家巴拿马律所大批机密文件泄露，140名各国政要、体育及商业明星的离岸账户曝光。其中包括十几位现任和前任大国领导人，普京的两位密友也名列其中。                Maxim Shemetov/Agence France-Presse — Getty Images                这些文件披露了140名政界人士和官员的离岸银行账户，其中包括与俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)关系密切的数人。                                    J. Scott Applewhite/Associated Press  ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
