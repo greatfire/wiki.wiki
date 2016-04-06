@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IR2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：对非洲投资 中国更胜一筹</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E8%B5%84%E5%A4%A7%E9%87%87%E8%B4%AD-%E7%A9%B6%E7%AB%9F%E5%9B%BE%E4%B8%AA%E5%95%A5/a-19151901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中资大采购 究竟图个啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德语报刊周三关注了中资企业在海外的大规模收购潮，想探究中国的目的究竟何在。 (30.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9D%9E%E6%B4%B2%E8%AE%B0%E8%80%85%E5%85%8D%E8%B4%B9%E8%B5%B4%E5%8D%8E%E5%8F%97%E8%AE%AD-%E5%8C%97%E4%BA%AC%E5%BD%B0%E6%98%BE%E8%BD%AF%E5%AE%9E%E5%8A%9B/a-19070683" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">非洲记者免费赴华受训 北京彰显软实力？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>塞内加尔记者阿玛窦·萨拉·巴是数百名享受全额资助的中国行的非洲同行之一。去年，他参加了一次“培训班”，行程也包括参观长城以及中国国际广播电台总部。 (24.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B8%AD%E5%9B%BD%E4%B8%8E%E9%9D%9E%E6%B4%B2%E7%9A%84%E4%B8%80%E6%8B%8D%E5%8D%B3%E5%90%88/a-18896205" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：中国与非洲的一拍即合</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国与非洲之间的关系要好过西方国家。德国之声专栏作者泽林认为，其中原因在于，与西方仅仅提供技术和财政援助的方式不同，中国为非洲提供长期的投资。 (05.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%B4%A5%E5%85%B4%E8%80%8C%E5%BD%92%E7%9A%84%E9%9D%9E%E6%B4%B2%E4%BC%99%E4%BC%B4%E4%BB%AC/a-18896917" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：败兴而归的非洲伙伴们</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《柏林报》周六分析中非关系，称此次中非峰会的气氛较以往有所冷却，并分析了其中的症结；《世界报》则关注了中国美容、整形市场的蒸蒸日上。 (05.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）据路透社报道，周三（4月6日），德国总理默克尔与肯尼亚总统肯雅塔（Uhuru Kenyatta）在柏林会晤后表示："非洲国家期待的方案不单是修一条道路，而且连同融资方案在一起。"</p>
+<p>
+默克尔说，与此同时，这也是一个谁出手快的问题，"我们经常不是最快的"。</p>
+<p>
+默克尔强调说，在大型基建项目上，与中国相比，（欧洲）最欠缺的是提供"一揽子方案"。</p>
+<p>
+中国目前正在肯尼亚投资兴建一条铁路线。</p>
+<p>
+肯雅塔呼吁德国企业加大在肯尼亚的投资力度。他说，过去占主导地位的欧洲国家如今过于专注在本地区。肯雅塔表示，并非想要把中国伙伴挤走，而是希望"对重心进行微调"。</p>
+<p>
+肯雅塔在德国访问多日，日程也包括经济对话。</p>
+<p>
+德国经济界非洲协会此前预计，今年德国对非洲出口的增长势头将减弱。2015年德国的对非出口额增长6.5%，达到241亿欧元。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塞尔维亚总理：中国投资一到位 经济增长将翻番</a>
 </h2>
 <p>
@@ -479,7 +543,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美总统初选：特朗普再碰壁、桑德斯胜克林顿</a>
 </h2>
@@ -970,46 +1034,6 @@ rechts
 高加索地区的这一军事冲突具有复杂的背景，俄罗斯同亚美尼亚结有军事联盟关系，而北约成员国土耳其则支持阿塞拜疆的土耳其族裔。本次冲突中，虽然亚美尼亚支持冲突地区的反叛力量，但始终宣称该国军队并未染指其中。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPZa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历数被曝拥有秘密财富的中国政坛大佬们</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）被称为史上最大离岸揭秘的
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432">"巴拿马文件"</a>涉及1150万份文件、214000家离岸公司过去40年的纪录。这些文件都来自位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）。英国《卫报》指出，莫萨克•冯赛卡的一项内部调查显示，中国人在其离岸公司所有者中占比最大。</p>
-<p>
-文件指出，中国国家主席习近平姐夫邓家贵、前总理李鹏之女李小琳、中国政协前主席贾庆林外孙女李紫丹以及原中共重庆市委书记薄熙来妻子谷开的法国生意伙伴多维尔（Patrick Henri Devillers）在海外拥有秘密资产。事情曝光后，中国大陆媒体对"巴拿马文件"鲜有报道，相关关键词比如"巴拿马"或是"巴拿马文件"都成为遭到屏蔽的敏感词。</p>
-<p>
-习近平家族财富</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19164546/18055517" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18055517_404,00.jpg" alt="APEC Gipfel Xi Jinping 11.11.2014 Peking " title="习近平姐夫邓家贵被曝在海外拥有秘密资产"></a>
-<p>习近平姐夫邓家贵被曝在海外拥有秘密资产</p>
-</div>
-<p>这并不是习近平亲属首次被披露在海外拥有巨额财富。2012年，美国彭博新闻社（Bloomberg）发表了一篇文章，讲述了习近平的亲属所积累的财富。这篇题为"习近平富豪亲属揭示精英阶层财富"的英文报道称，习近平的亲属拥有企业资产3.76亿美元，间接持有一家价值17.3亿美元的稀土企业18%的股份，以及一家技术企业2000万美元的资产。该报道发表之后，该新闻社的网站在大陆遭到屏蔽，"习近平"在新浪微博上也一度成为搜索结果被屏蔽的敏感词。</p>
-<p>
-温氏家族财富</p>
-<p>
-同一年年底，《纽约时报》也发表了关于
-<a href="http://dw.com/zh/%E7%BA%BD%E6%97%B6%E9%A9%BB%E5%8D%8E%E8%AE%B0%E8%80%85%E8%BF%9D%E5%8F%8D%E4%B8%AD%E5%9B%BD%E8%A7%84%E5%AE%9A%E9%99%90%E6%9C%9F%E7%A6%BB%E5%A2%83/a-17391870">温家宝家族</a>积累财富的爆料文章，指出，1998年温家宝出任副总理职位后，温家财产便迅速膨胀，总额高达27亿美元。系列报道发表后引发舆论强烈关注，报道的作者之一、《纽约时报》驻上海分社社长张大卫也因此获得普利策国际新闻奖。</p>
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,3449884_4,00.jpg" alt="Olympiade Beijing 2008, Vogelnest, Birds nest" title="《纽约时报》报道曾指出，温氏家族公司参与鸟巢工程"><p>《纽约时报》报道曾指出，温氏家族公司参与鸟巢工程</p>
-</div>
-<p>这篇报道刊登之后，《纽约时报》称其网页遭到中国黑客攻击，"纽约时报中文网"也在大陆地区一度遭到全面封锁。据路透社报道，中国政府对于《纽约时报》的报道表示愤怒。外交部发言人洪磊在记者会被问到有关这一事件的问题时说："一些报道污蔑中国，有着不可告人的动机。"另有据称代表温家的律师向媒体发表声明，指责相关报道不符事实，温家不存在秘密财产，并声称保留追究法律责任的权利，但并未有后续动作见诸报端。</p>
-<p>
-参与到"巴拿马事件"调查的国际调查记者同盟（The International Consortium of Investigative Journalists）2014年曾发布文章披露了多名中国领导人的亲属在加勒比海地区开设离岸公司，不但涉及到了习近平和温家宝的家族，还提到了李鹏、胡锦涛及邓小平的家族。这份报告估计，2000年以来，中国流失到境外的资金至少有1万亿，甚至可能高达4万亿美元。具体路线难以追踪。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
