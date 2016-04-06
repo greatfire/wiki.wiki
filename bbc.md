@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
+</h2>
+<p>巴拿马文件显示英国首相卡梅伦家族的人涉嫌在海外隐藏财产后，英国首相府被迫就卡梅伦的个人财务状况进一步做出澄清。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160406_diabetes" target="bbc-mirror">致命的糖尿病正向人类发动“无情进攻”</a>
+</h2>
+<p>世界卫生组织说，世界正面对糖尿病的“无情进攻”，几乎每11个成年人中就有一个染上糖尿病。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160406_press_review_panama" target="bbc-mirror">英媒：巴拿马文件涉及俄中等多国政要</a>
 </h2>
 <p>《独立报》报道说，被曝光的巴拿马文件涉及俄罗斯，乌克兰，中国，阿根廷和其他几个国家的一些重要官员。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>2016年美国总统大选，泰德·克鲁兹和伯尼·桑德斯分别在威斯康辛州各自政党的党内初选中获胜。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_nkorea_diplomacy_daniel_russel" target="bbc-mirror">特写：美高官详尽阐述美国对朝政策</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_infantino" target="bbc-mirror">巴拿马文件：国际足联主席因凡蒂诺文档泄漏</a>
 </h2>
 <p>泄漏的文件披露，新任国际足联（FIFA）主席因凡蒂诺曾与两名商人签订合约，而该两名商人后来被指控贿赂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_aum_shinrikyo_russia" target="bbc-mirror">俄国警方搜查25个奥姆真理教活动地点</a>
-</h2>
-<p>俄罗斯检察官说，奥姆真理教胁迫人们捐款，这个教派据信在俄罗斯有大约3万名追随者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160405_panama_uk_cameron" target="bbc-mirror">父亲涉避税海外 英首相称家人未受益</a>
-</h2>
-<p>巴拿马密件揭露全球政商权贵避税、洗钱的秘密，当中包括英国首相卡梅伦的已故父亲经营一家离岸控股公司，在英国规避缴税达30年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
