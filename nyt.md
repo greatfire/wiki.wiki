@@ -122,7 +122,7 @@
 </h2>
 <p>空气污染和糟糕的交通状况可能催生一个新产业：研究称中国将在15年内成为最大的自动驾驶车辆市场。除了百度这样的巨头，多家创业公司也雄心勃勃地投身这个新领域。                Imaginechina, via Associated Press Images                深圳的交通堵塞。中国的汽车拥有率飙升，交通问题困扰着中国的大城市。                                    Uisee                    吴甘沙（左二）和驭势科技的其他创始人。                    去年，两件事颠覆了当时还是英特尔资...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/cc05guoboxiong/" target="nyt-mirror">郭伯雄承认受贿，将被移送审查起诉</a>
 </h2>
