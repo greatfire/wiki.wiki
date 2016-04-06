@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_nkorea_diplomacy_daniel_russel" target="bbc-mirror">特写：美高官详尽阐述美国对朝政策</a>
+</h2>
+<p>在本周初的一场演讲中，美国国务院高官罕见地详尽阐述了美国对朝鲜策略。他说，朝鲜在世界中被孤立的程度前所未见，但与此同时，美国“时刻准备与朝鲜展开可信的谈判”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_iceland_voices" target="bbc-mirror">巴拿马文件：冰岛民众的声音</a>
 </h2>
 <p>“巴拿马文件”引发的震荡继续发酵。据巴拿马一家法律服务公司泄露的文件揭发，冰岛总理贡劳格松与妻子共同持有一间离岸公司，贡劳格松也因事件而下台。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_amnesty_deaths_china" target="bbc-mirror">国际特赦组织：全球死刑数字猛涨　中国“仍属榜首”</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>巴拿马密件揭露全球政商权贵避税、洗钱的秘密，当中包括英国首相卡梅伦的已故父亲经营一家离岸控股公司，在英国规避缴税达30年。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_us_china_cyber_war" target="bbc-mirror">美国网战司令担心中国从事商业网络攻击</a>
 </h2>
 <p>罗杰斯将军说，美国承认许多国家都会通过网络获取信息，但美国情报机构不会同私营企业分享这样的信息，而为了经济利益这么做也是美国难以接受的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_myanmar_suukyi_new_post" target="bbc-mirror">缅甸国会通过 为昂山素季设立实权要职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_usa_election_republican_candidates" target="bbc-mirror">美国大选观察：共和党能否“弄掉”特朗普？</a>
 </h2>
 <p>共和党在阻挡特朗普方面有何招数？胜算几何？这些招数会招致哪些风险？共和党如何在来两难中应对这次政党政治危机？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_suu_kyi_wang_yi" target="bbc-mirror">中国外长王毅访缅甸与昂山素季举行会谈</a>
-</h2>
-<p>中国外交部长王毅星期二（4月5日）抵达缅甸，与昂山素季举行了会谈，成为她上台以后首位与她见面的外交部长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
