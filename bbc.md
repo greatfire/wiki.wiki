@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_panama_papers_china_capital_outflows" target="bbc-mirror">巴拿马文件：中国资金是如何逃到海外？</a>
+</h2>
+<p>中国最富裕的人在各地存放和花费他们资金，也许包括最高层的人。他们试图保护自己，但这让中国变得更脆弱。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_taiwan_passport_stickers" target="bbc-mirror">台湾修法 护照封面“台湾国”贴纸不违法</a>
+</h2>
+<p>台湾立法院审查护照条例，三读通过删除“施行细则”里的涂改范围，往后贴“台湾国贴纸”等将不违法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_smart_app_office" target="bbc-mirror">视频：用智能手机控制的未来办公空间</a>
 </h2>
 <p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>北京清华大学领导会见了“罗斯柴尔德家族继承人”的冒充者而受到舆论非议，似乎清华接待了货真价实的罗斯柴尔德就没有问题了。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160406_fooc_nokia_mobile" target="bbc-mirror">记者来鸿：诺基亚能否上演“王者归来”？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_amnesty_deaths_china" target="bbc-mirror">国际特赦组织：全球死刑数字猛涨　中国“仍属榜首”</a>
 </h2>
 <p>国际特赦组织指出，全球去年至少对1634人执行死刑，同比增逾50%，但不包括估计仍是处决人数最多的中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_panama_papers_banks_deny_claim" target="bbc-mirror">巴拿马文件：银行巨头纷纷否认曾帮助客户逃税</a>
-</h2>
-<p>泄漏的巴拿马文件涉及超过500家银行以及他们的下属公司及分支机构。这些银行和相关机构通过莫萨克•冯赛卡公司注册了近15600家壳公司。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_panama_papers_banks_deny_claim" target="bbc-mirror">银行巨头纷纷否认曾帮助客户逃税</a>
-</h2>
-<p>泄漏的巴拿马文件涉及超过500家银行以及他们的下属公司及分支机构。这些银行和相关机构通过莫萨克•冯赛卡公司注册了近15600家壳公司。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
