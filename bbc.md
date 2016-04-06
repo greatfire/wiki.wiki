@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_china_myanmar_talk" target="bbc-mirror">王毅：中国有信心解决与缅甸的经济纠纷</a>
+</h2>
+<p>中国外交部长王毅星期三（4月6日）表示，中国有信心通过与缅甸举行友好会谈来解决双方的经济纠纷。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_zte_reshuffle" target="bbc-mirror">中兴通讯“易帅换解禁”舆论反应正面</a>
 </h2>
 <p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_qingming_shanghai_ash_house" target="bbc-mirror">中国上海墓价贵 郊区商品房变“私人墓园”</a>
 </h2>
 <p>又到清明。上海崇明等地郊区的一些平日空闲的商品房忽然有了人气。不过，房主不是来小住，而是为了“扫墓”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160405_panama_world_reax" target="bbc-mirror">藏富密件曝光：西方急调查 东方称阴谋论</a>
-</h2>
-<p>巴拿马律师所全球权贵藏富资料被泄露以来，全球反响强烈。西方媒体聚焦知名涉案人物。俄中则在屏蔽消息同时，指责背后有“阴谋”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
