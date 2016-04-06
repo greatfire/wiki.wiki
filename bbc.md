@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_uefa_search" target="bbc-mirror">巴拿马文件：瑞士警察搜查欧足联办公室</a>
+</h2>
+<p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_panama_papers_china_capital_outflows" target="bbc-mirror">巴拿马文件：中国资金是如何逃到海外？</a>
 </h2>
 <p>中国最富裕的人在各地存放和花费他们资金，也许包括最高层的人。他们试图保护自己，但这让中国变得更脆弱。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>世界卫生组织说，世界正面对糖尿病的“无情进攻”，几乎每11个成年人中就有一个染上糖尿病。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160406_press_review_panama" target="bbc-mirror">英媒：巴拿马文件涉及俄中等多国政要</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_iceland_voices" target="bbc-mirror">巴拿马文件：冰岛民众的声音</a>
 </h2>
 <p>“巴拿马文件”引发的震荡继续发酵。据巴拿马一家法律服务公司泄露的文件揭发，冰岛总理贡劳格松与妻子共同持有一间离岸公司，贡劳格松也因事件而下台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_amnesty_deaths_china" target="bbc-mirror">国际特赦组织：全球死刑数字猛涨　中国“仍属榜首”</a>
-</h2>
-<p>国际特赦组织指出，全球去年至少对1634人执行死刑，同比增逾50%，但不包括估计仍是处决人数最多的中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
