@@ -39,7 +39,7 @@
 </h2>
 <p>中国最富裕的人在各地存放和花费他们资金，也许包括最高层的人。他们试图保护自己，但这让中国变得更脆弱。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_taiwan_passport_stickers" target="bbc-mirror">台湾修法 护照封面“台湾国”贴纸不违法</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>手机巨无霸诺基亚陨落后如何反思？诺基亚还能重返昔日的辉煌？但是不论怎样，诺基亚改变了芬兰。记者带着这个问题走访芬兰小镇诺基亚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_zte_reshuffle" target="bbc-mirror">中兴通讯“易帅换解禁”舆论反应正面</a>
 </h2>
