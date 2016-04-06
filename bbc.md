@@ -123,13 +123,13 @@
 </h2>
 <p>2016年美国总统大选，泰德·克鲁兹和伯尼·桑德斯分别在威斯康辛州各自政党的党内初选中获胜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_nkorea_diplomacy_daniel_russel" target="bbc-mirror">特写：美高官详尽阐述美国对朝政策</a>
 </h2>
 <p>在本周初的一场演讲中，美国国务院高官罕见地详尽阐述了美国对朝鲜策略。他说，朝鲜在世界中被孤立的程度前所未见，但与此同时，美国“时刻准备与朝鲜展开可信的谈判”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_iceland_voices" target="bbc-mirror">巴拿马文件：冰岛民众的声音</a>
 </h2>
