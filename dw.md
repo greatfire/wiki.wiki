@@ -102,7 +102,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQJf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黄之锋筹新党遇阻  申请帐户遭拒</a>
 </h2>
@@ -133,7 +133,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ9D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同是难民 在德待遇有别</a>
 </h2>
@@ -193,7 +193,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南沙争议岛礁中国新灯塔启用</a>
 </h2>
