@@ -39,7 +39,7 @@
 </h2>
 <p>中国最富裕的人在各地存放和花费他们资金，也许包括最高层的人。他们试图保护自己，但这让中国变得更脆弱。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_taiwan_passport_stickers" target="bbc-mirror">台湾修法 护照封面“台湾国”贴纸不违法</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>买不起墓地买商品房存放骨灰是对政府解决“死不起”的“敦促”，这表面看是民众的尴尬，说到底还是政府墓地执政不作为的尴尬。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_wanwan_rujia_beating" target="bbc-mirror">观察：扑朔迷离的“女生北京和颐酒店被打”</a>
 </h2>
