@@ -81,7 +81,7 @@
 </h2>
 <p>巴拿马律师所全球权贵藏富资料被泄露以来，全球反响强烈。西方媒体聚焦知名涉案人物。俄中则在屏蔽消息同时，指责背后有“阴谋”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160405_vid_panama_china_link" target="bbc-mirror">视频：巴拿马文件涉及中国高层领导人亲属</a>
 </h2>
