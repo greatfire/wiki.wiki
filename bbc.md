@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_china_tangshan_steel_workers" target="bbc-mirror">唐山国丰钢铁关厂工人维权“被迫停摆”</a>
+</h2>
+<p>来自中国的报道说，因为停产并且裁员引发不满抗议的国丰钢铁，工人们下一步的维权行动“被迫停摆”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
 </h2>
 <p>巴拿马文件显示英国首相卡梅伦家族的人涉嫌在海外隐藏财产后，英国首相府被迫就卡梅伦的个人财务状况进一步做出澄清。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_panama_papers_banks_deny_claim" target="bbc-mirror">银行巨头纷纷否认曾帮助客户逃税</a>
 </h2>
 <p>泄漏的巴拿马文件涉及超过500家银行以及他们的下属公司及分支机构。这些银行和相关机构通过莫萨克•冯赛卡公司注册了近15600家壳公司。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_fake_university_visa_scam" target="bbc-mirror">美执法当局打击签证骗局　逮捕21名中介</a>
-</h2>
-<p>美国执法官员说，美国当局逮捕了一个与签证骗局有关的21名嫌疑人。这21人因涉嫌参与一所假大学的“付学费换居留”签证骗局而被逮捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
