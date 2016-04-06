@@ -51,7 +51,7 @@
 </h2>
 <p>巴拿马文件显示英国首相卡梅伦家族的人涉嫌在海外隐藏财产后，英国首相府被迫就卡梅伦的个人财务状况进一步做出澄清。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160406_diabetes" target="bbc-mirror">致命的糖尿病正向人类发动“无情进攻”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>大批机密文件外泄的莫萨克·冯赛卡法律服务公司的合伙律师说，公司是黑客（骇客）攻击的“受害人”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_kangxi_seal_auction" target="bbc-mirror">视频：康熙御玺在香港苏富比千万美元成交</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>买不起墓地买商品房存放骨灰是对政府解决“死不起”的“敦促”，这表面看是民众的尴尬，说到底还是政府墓地执政不作为的尴尬。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_wanwan_rujia_beating" target="bbc-mirror">观察：扑朔迷离的“女生北京和颐酒店被打”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>手机巨无霸诺基亚陨落后如何反思？诺基亚还能重返昔日的辉煌？但是不论怎样，诺基亚改变了芬兰。记者带着这个问题走访芬兰小镇诺基亚。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_zte_reshuffle" target="bbc-mirror">中兴通讯“易帅换解禁”舆论反应正面</a>
 </h2>
