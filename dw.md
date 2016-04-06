@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IQ05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”涉事律所心里也苦</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴拿马律师事务所莫萨克•冯赛卡（Mossack Fonseca）的大批内部文件披露
+<a href="http://dw.com/zh/%E8%97%8F%E5%AF%8C%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89-%E5%90%84%E5%9B%BD%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19162818">全球数百名政要和名人</a>在避税天堂私藏财富，引起全球轰动。《南德意志报》最先通过匿名消息人士获得这些文件，之后通过"国际调查报道记者联盟（ICIJ）“分享给全球媒体。。</p>
+<p>
+莫萨克•冯赛卡公司认为自己是黑客袭击的受害者，目前已向检方提出诉讼。</p>
+<p>
+该律师事务所的一名发言人表示："没有人喜欢自己被偷。我们将尽全力让当事人受到惩罚。"</p>
+<p>
+<b>谁是提供这些文件的人？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19166189/19163449" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163449_404,00.jpg" alt="Ramon Fonseca Mora Direktor und Gründer der Firma Mossack Fonseca" title="莫萨克•冯赛卡的共同创始人冯赛卡•莫拉（Ramón Fonseca Mora）"></a>
+<p>莫萨克•冯赛卡的共同创始人冯赛卡•莫拉（Ramón Fonseca Mora）</p>
+</div>
+<p>《南德意志报》报道称，从一个匿名消息来源那里收到的总量达2.6TB的文件。该报记者奥博迈耶（Bastian Obermayer）在一个有关调查过程的纪录视频中表示："我从来没看过提供信息的人。我们通过加密聊天进行交流。"他也问过这名消息人士这么做的原因，消息人士回答说，他/她认为应该结束他们所从事的活动。</p>
+<p>
+莫萨克•冯赛卡的共同创始人冯赛卡•莫拉（Ramón Fonseca Mora）在一个电视采访中说：“黑客袭击是一种犯罪行为，而且是重罪，要获刑的。”该公司的法律部负责人介绍，他们已在巴拿马提出诉讼，“我们必须用这种方法来保护我们那些受到影响的顾客。”</p>
+<p>
+至于到底是谁窃取了文件，冯赛卡•莫拉说：“我们有嫌疑对象。但是我们还不能透露更多，因为我们没有证据。” 全球媒体报道“巴拿马文件”后，莫萨克•冯赛卡公司认为自己受到负面影响。冯赛卡•莫拉强调，他们的生意完全合法，他的律师事务所一直都遵纪守法。他介绍，其公司只是成立资本投资公司，然后出售给中间商，他们一般和最终顾客没有联系。</p>
+<p>
+<b>新任国际足联主席亦被提名</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19166189/19096429" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19096429_404,00.jpg" alt="FIFA Präsident Gianni Infantino" title="新任国际足联主席因凡蒂诺（Gianni Infantino）"></a>
+<p>新任国际足联主席因凡蒂诺（Gianni Infantino）</p>
+</div>
+<p>"
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432">巴拿马文件</a>"规模之大，涉及数百名全球政要和名流。据《南德意志报》6日报道，新任国际足联主席因凡蒂诺（Gianni Infantino）也榜上有名。</p>
+<p>
+在担任欧洲足联法律事务主管期间，因凡蒂诺和一个空壳公司签订过合约。这个公司的所有者是阿根廷因基斯（Hugo Jinkis及Mariano Jinkis）父子，早前被指贿赂国际足协高层以获取电视播映权，被美国起诉。</p>
+<p>
+过去几个月，《南德意志报》就此向因凡蒂诺发出多次书面置评请求。国际足联的发言人表示，因凡蒂诺本人在担任欧洲足联法律事务主管时和因基斯父子及其公司没有生意或其他任何关系。欧洲足联起初也否认他们之间的关系，但几天之后欧洲足联又承认：受到质疑的合同上确实有因凡蒂诺的签名。</p>
+<p>
+去年以来，国际足联丑闻不断，前主席布拉特也因丑闻缠身而宣布辞职，刚刚当选一个多月的新主席又卷入另一起丑闻，因此备受关注。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球死刑数量激增</a>
 </h2>
 <p>
@@ -142,7 +194,7 @@
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜可能已具备核武器小型化能力</a>
 </h2>
@@ -998,66 +1050,6 @@ rechts
 面对发生在本国的这起兴奋剂丑闻事件，英国文化、媒体、体育部大臣维廷戴尔（John Whittingdale）表示深感震惊，并极度忧虑。他已经下令，对针对英国反兴奋剂机构的相关指控展开调查。英国的七项全能奥运冠军得主恩尼斯-希尔（Jennifer Ennis-Hill）对这起丑闻感到气愤不已："这起事件显示出，英国体育界的兴奋剂问题比我们许多人所想象的要严重得多。"</p>
 <p>
 英国反兴奋剂组织发表声明称，那名提出举报的运动员所提供的证据并不足以取缔博纳尔的行医资格。"2014年10月，英国反兴奋剂机构从这名运动员那里得到一些手写处方。他宣称，这些是博纳尔医生开具的。"但是在经过中立鉴定人员的核查后，该机构当时决定不再对此案展开进一步调查。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IP7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">藏富密件曝光 各国反应不一</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）由《南德意志报》最先获得、"国际调查报道记者联盟（ICIJ）帮助传播的"
-<a href="http://dw.com/zh/%E5%A4%A7%E6%89%B9%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89%E9%80%83%E7%A8%8E-%E6%94%BF%E8%A6%81%E6%98%8E%E6%98%9F%E7%9A%86%E4%B8%8A%E6%A6%9C/a-19161819">巴拿马文件</a>（Panama Papers）" 涉及全球约140名政要，其中12名是现任和前任国家元首。 </p>
-<p>
-德国政要的名字没有出现在文件中。德国政府周一（4月4日）表示，希望所谓的"巴拿马文件"揭秘将刺激全球各国努力打击避税和洗钱行为。德国财政部发言人耶格（Martin Jaeger）说： "我们希望目前的讨论能加大对各国的压力。"</p>
-<p>
-文件中提及
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432">中国</a>国家主席习近平的姐夫、前总理李鹏的女儿和中国政协前主席贾庆林的外孙女等利用离岸公司秘藏财富，中国方面尚未就此作出回应。</p>
-<p>
-<b>俄罗斯：主要就是抹黑普京</b></p>
-<p>
-其中一份文件显示，普京的一些亲信透过银行和影子公司秘密转移总额多达20亿美元的资金，但是文件中没有直接提及普京本人的名字。</p>
-<p>
-普京的发言人佩斯科夫（Dmitry Peskov）周一在记者会上就此回应称："这一假信息的主要目标是我们的总统，特别是在议会选举即将到来的大背景下，以及出于长远考虑--我指的是两年后的总统选举。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162818/19161723" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19161723_404,00.jpg" alt="Panama Gebäude Mossack Fonseca" title="文件皆来自位于巴拿马的法律服务公司莫萨克•冯赛卡"></a>
-<p>文件皆来自位于巴拿马的法律服务公司莫萨克•冯赛卡</p>
-</div>
-<p>佩斯科夫继续指出："这种国外对普京的恐惧已经达到了如此的境地：称赞俄罗斯这个国家、俄罗斯的任何举动、或者俄罗斯的任何成就已成禁忌。相反，必须要抹黑俄罗斯，说很多坏话。无话可说的时候就捏造，这对我们而言就是显而易见的事。佩斯科夫强调，被公布的文件中没有任何有关普京的具体内容和新闻。"</p>
-<p>
-<b>英国：这是私事</b></p>
-<p>
-"巴拿马文件"中还提及英国首相卡梅伦的父亲、多名英国上议院议员和前保守党国会议员以及多名捐款人。</p>
-<p>
-卡梅伦办公室拒绝就首相家人在父亲设立的公司投资离岸基金一事置评，并称这是"私事"。英国政府则要求获得一份"巴拿马文件"的复印件，由此审查有关涉及避税的信息和文件。</p>
-<p>
-英国媒体曾于2012年报道，卡梅伦父亲建立离岸投资基金网络帮助积累家族财富。</p>
-<p>
-<b>乌克兰、法国要求调查</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19162818/19152646" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19152646_404,00.jpg" alt="Ukraine Präsident Petro Poroshenko" title="乌克兰国会应该调查有关总统波罗申科利用离岸公司避税的指称"></a>
-<p>乌克兰国会应该调查有关总统波罗申科利用离岸公司避税的指称</p>
-</div>
-<p>乌克兰议员周一表示，乌克兰国会应该调查有关总统波罗申科利用离岸公司避税的指称。波罗申科本人尚未作出公开表态。他的办公室称，代表文件中提及公司的律师事务所将于周一晚些时候发表一份声明，乌克兰检察长办公室的一名高级官员说，泄密文件没有显示波罗申科有任何犯罪行为。</p>
-<p>
-法国财政部周一宣布，该国政府将寻求查阅"巴拿马文件"揭秘背后的文件，一经核实将惩罚逃税者。法国总统奥朗德当天早些时候表示，"巴拿马文件"泄密是好消息，将有助于增加财政税收。</p>
-<p>
-<b>冰岛总理压力山大</b></p>
-<p>
-冰岛总理贡劳格松（Sigmundur Gunnlaugsson）则面临下台压力。"巴拿马文件"显示，他和妻子利用一家离岸公司隐藏数以百万计美元的投资。该国前总理西于尔扎多蒂（Johanna Sigurdardottir）在脸书上发文要求贡劳格松辞职。16000多名冰岛人也签署了一份要求其辞职的请愿书。反对党则表示可能会再下周在国会推动一项不信任投票。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
