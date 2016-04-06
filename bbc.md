@@ -81,7 +81,7 @@
 </h2>
 <p>2016年美国总统大选，泰德·克鲁兹和伯尼·桑德斯分别在威斯康辛州各自政党的党内初选中获胜。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_us_nkorea_diplomacy_daniel_russel" target="bbc-mirror">特写：美高官详尽阐述美国对朝政策</a>
 </h2>
