@@ -45,7 +45,7 @@
 </h2>
 <p>来自中国的报道说，因为停产并且裁员引发不满抗议的国丰钢铁，工人们下一步的维权行动“被迫停摆”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国外交部长王毅星期三（4月6日）表示，中国有信心通过与缅甸举行友好会谈来解决双方的经济纠纷。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/04/160406_china_watch_rothschild_qinghua_university" target="bbc-mirror">透视中国：从清华接待“假”罗斯柴尔德谈起</a>
 </h2>
