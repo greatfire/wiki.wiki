@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160406_fooc_nokia_mobile" target="bbc-mirror">记者来鸿：诺基亚能否上演“王者归来”？</a>
+</h2>
+<p>手机巨无霸诺基亚陨落后如何反思？诺基亚还能重返昔日的辉煌？但是不论怎样，诺基亚改变了芬兰。记者带着这个问题走访芬兰小镇诺基亚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160406_zte_reshuffle" target="bbc-mirror">中兴通讯“易帅换解禁”舆论反应正面</a>
 </h2>
 <p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_china_users_criticize_panama" target="bbc-mirror">“巴拿马文件”遭审查 中国网友说了啥？</a>
 </h2>
 <p>自从有关中国现任和前任领导人家属涉及“巴拿马文件”的报道发表以来，中国的社交媒体审查者很快就开始屏蔽相关的内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160405_qingming_shanghai_ash_house" target="bbc-mirror">中国上海墓价贵 郊区商品房变“私人墓园”</a>
-</h2>
-<p>又到清明。上海崇明等地郊区的一些平日空闲的商品房忽然有了人气。不过，房主不是来小住，而是为了“扫墓”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
