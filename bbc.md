@@ -33,7 +33,7 @@
 </h2>
 <p>在本周初的一场演讲中，美国国务院高官罕见地详尽阐述了美国对朝鲜策略。他说，朝鲜在世界中被孤立的程度前所未见，但与此同时，美国“时刻准备与朝鲜展开可信的谈判”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_iceland_voices" target="bbc-mirror">巴拿马文件：冰岛民众的声音</a>
 </h2>
