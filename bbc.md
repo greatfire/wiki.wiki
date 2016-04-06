@@ -33,7 +33,7 @@
 </h2>
 <p>中国清朝皇帝康熙的一枚用檀香木做的御玺（也称印玺）在香港苏富比拍卖行拍下一千多万美元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160406_coc_china_graveyard_house" target="bbc-mirror">大家谈中国：买不起墓地买商品房存放骨灰是对谁的“敦促”？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国中兴通讯全面替换包括总裁在内的管理层，被传希望以此解决美国商务部制裁问题，舆论反应正面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_usa_election_2016_cruz_wisconsin" target="bbc-mirror">美国大选：克鲁兹挫特朗普取胜威斯康辛州</a>
 </h2>
