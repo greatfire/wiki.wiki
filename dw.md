@@ -153,7 +153,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRYU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：巴拿马文件的中国“政治惊悚剧”</a>
 </h2>
@@ -347,7 +347,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRWi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州内政部曾试图“操纵”警方报告？</a>
 </h2>
