@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160407_vid_china_money_smurfing" target="bbc-mirror">视频：中国人是如何向海外转移资金的？</a>
+</h2>
+<p>中国是目前世界第二大经济体，但中国经济正在持续放缓。因此，一些中国公民感到紧张，人们正在通过各种手段设法把钱存到海外。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_ang_san_suu_kyi_prisoners" target="bbc-mirror">昂山素季：缅甸将释放所有政治犯</a>
+</h2>
+<p>昂山素季说，缅甸新政府在今后两周内将释放所有被关押的政治犯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_putin_denied" target="bbc-mirror">巴拿马文件：俄国总统普京驳斥腐败指称</a>
 </h2>
 <p>俄国总统普京否认巴拿马文件“有任何的腐败元素”，并且说他的政敌们试图引起俄国动荡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160407_press_review" target="bbc-mirror">英媒：中共高层家人涉及“巴拿马文件”</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>日本三重县将举行七国集团峰会。政府希望将三重县打造成为国际观光热点，振兴经济。当地传统的“海女”与“忍者”文化，是否能助一臂之力？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_hongkong_mong_kok_riot_court" target="bbc-mirror">香港旺角冲突：十名被告获撤销控罪</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>历史上最严重的一次避税问题文件泄漏，但是很多人都有疑问，为什么至今只有很少的美国人牵涉其中？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_france_spain_wine_protest" target="bbc-mirror">示威者劫车洒红酒 西班牙召见法国大使</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_uefa_search" target="bbc-mirror">巴拿马文件：瑞士警察搜查欧足联办公室</a>
 </h2>
 <p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_panama_papers_china_capital_outflows" target="bbc-mirror">巴拿马文件：中国资金是如何逃到海外？</a>
-</h2>
-<p>中国最富裕的人在各地存放和花费他们资金，也许包括最高层的人。他们试图保护自己，但这让中国变得更脆弱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_taiwan_passport_stickers" target="bbc-mirror">台湾修法 护照封面“台湾国”贴纸不违法</a>
-</h2>
-<p>台湾立法院审查护照条例，三读通过删除“施行细则”里的涂改范围，往后贴“台湾国贴纸”等将不违法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
