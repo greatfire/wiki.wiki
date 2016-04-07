@@ -57,7 +57,7 @@
 </h2>
 <p>西班牙农业生产组织说，五辆西班牙葡萄酒货车在法国南部边境城市勒布卢遭到攻击，成千上万升葡萄酒被排放。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_g7_china_sea" target="bbc-mirror">广岛G7外长会议拟表态“反对”南海军事化</a>
 </h2>
