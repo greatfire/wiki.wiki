@@ -51,7 +51,7 @@
 </h2>
 <p>中国是目前世界第二大经济体，但中国经济正在持续放缓。因此，一些中国公民感到紧张，人们正在通过各种手段设法把钱存到海外。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_ang_san_suu_kyi_prisoners" target="bbc-mirror">昂山素季：缅甸将释放所有政治犯</a>
 </h2>
