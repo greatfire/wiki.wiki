@@ -93,13 +93,13 @@
 </h2>
 <p>巴拿马文件问题闹得沸沸扬扬，它将在亚洲留下些什么深远影响？BBC亚洲商务记者瓦斯瓦利的观察。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
 </h2>
 <p>连通中国武汉和法国里昂的货运铁路线正式开通运营，令超过1万公里的路程用时缩短至原来的三分之一。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_us_election_pennsylvania_china" target="bbc-mirror">美国大选：希拉里称若当选将敦促中国“严守规则”</a>
 </h2>
