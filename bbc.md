@@ -21,7 +21,7 @@
 </h2>
 <p>周四，英国主要媒体继续关注中国官员家人涉及所谓“巴拿马文件”，另外还有几天前的“防火墙之父”翻墙。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_eu_referendum_govt_leaflets" target="bbc-mirror">欧盟公投：英政府耗资数百万宣传留在欧盟好处</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平宣布在执政的中国共产党内展开重申马克思主义的重要性的运动。BBC记者认为，这是中共在强调习近平是整个国家的中心的努力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_president" target="bbc-mirror">巴拿马文件：巴宣布成立专家小组增加透明</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_blog_panama_papers_asia" target="bbc-mirror">观察：巴拿马文件风暴　亚洲如何自处？</a>
 </h2>

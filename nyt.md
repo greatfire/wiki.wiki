@@ -122,19 +122,19 @@
 </h2>
 <p>这艘邮轮到底有多大？在船上逛一个星期都不会见到一张重复面孔，也足够举办一场“美腿先生”大赛；浴缸像泳池一样深；还有停机坪用来运送尸体；船上甚至每日发行报纸。                Moris Moreno for The New York Times                “挪威巡航线”公司的“挪威遁逸号”邮轮，上有盖伊·哈维绘制的大幅图案。                                    Moris Moreno for The New York Times                    “遁逸号”顶层甲板。                   ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06mag-warriors2/" target="nyt-mirror">当创投遇上NBA（中）：打造篮球界的谷歌</a>
 </h2>
 <p>体育已不再是小产业。举办比赛并让人付钱来观看，只是这个产业的一小部分。想控制一切细节的老板难以成功。球队总部在莱科布授意下，把墙拆掉，各部门共享一个开放式空间。                Ian Allen for The New York Times                斯蒂芬·库里，金州勇士队控球后卫。                当创投遇上NBA（上）：硅谷的篮球迷在甲骨文体育馆看台的下方，勇士队会所和球场之间的一条通道边，有一个不大的房间，是科恩掌管球队时款待家人和朋友的地方。莱科布接手后把那里改成了桥俱乐部(Bridge Club)，开放给球队少数股东和他们的宾客使用...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06caofei/" target="nyt-mirror">中国艺术家曹斐在美国举办回顾展</a>
 </h2>
 <p>广州出身的曹斐是以多媒体作品名扬海外的中国艺术家，擅长用视觉化方式呈现飞速变迁的中国和社会问题。上周，仅37岁的她在纽约现代艺术博物馆举办了个人回顾展。                Bess Adler for The New York Times                现代艺术博物馆PS1分馆正在举办艺术家曹斐的首场美国博物馆回顾展。                                    Vitamin Creative Space                    曹斐的作品《La Town: White Street》。                   ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06xp-panamaqa/" target="nyt-mirror">关于“巴拿马文件”，我们知道些什么</a>
 </h2>
