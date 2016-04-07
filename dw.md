@@ -487,7 +487,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"大众"面临新烦恼</a>
 </h2>
@@ -755,7 +755,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRCk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国是如何成为避税天堂？</a>
 </h2>
