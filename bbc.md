@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相承认曾在离岸公司持股</a>
+</h2>
+<p>英国首相卡梅伦说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_paper_argentine_president" target="bbc-mirror">巴拿马文件：阿根廷总统马克里面临调查</a>
+</h2>
+<p>史上最大规模的巴拿马文件泄密风暴越滚越大。阿根廷联邦检察官开始着手调查总统马克里涉嫌的金融交易。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160407_lithium_fly_life" target="bbc-mirror">研究：锂可能披露人类老化秘密</a>
 </h2>
 <p>英国研究发现，低剂量锂可以延长果蝇的寿命。这一进展可能最终导致延长人类寿命或保持生命健康的新药问世。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160407_twletter_wong_chi_huey_casecase" target="bbc-mirror">台湾来鸿：浩鼎案卷起的风暴</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>巴拿马将成立一个国际专家小组，帮助提高离岸金融业的透明度。之前巴拿马一个法律服务公司大量文件被泄露，显示其许多客户避税和逃避制裁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160407_fooc_jp-woman_of_the_sea" target="bbc-mirror">记者来鸿：“海女”和“忍者”能否振兴日本经济？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_panama_papers_hongkong_" target="bbc-mirror">巴拿马文件：华文媒体强调香港关系密切</a>
 </h2>
 <p>当中国国营媒体对“巴拿马文件”继续噤若寒蝉之际，境外华文媒体纷纷指出香港在事件中的重要角色。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_iceland_names_pm_replacement" target="bbc-mirror">巴拿马文件：冰岛任命总理接任人选</a>
-</h2>
-<p>冰岛执政的联盟政府已任命农业和渔业部长约翰松（Sigurdur Ingi Johannsson）继任总理一职，并宣布在秋季提前举行大选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_americans" target="bbc-mirror">巴拿马文件：美国人在哪里呢？</a>
-</h2>
-<p>历史上最严重的一次避税问题文件泄漏，但是很多人都有疑问，为什么至今只有很少的美国人牵涉其中？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
