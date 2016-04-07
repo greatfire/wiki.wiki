@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平宣布在执政的中国共产党内展开重申马克思主义的重要性的运动。BBC记者认为，这是中共在强调习近平是整个国家的中心的努力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_president" target="bbc-mirror">巴拿马文件：巴宣布成立专家小组增加透明</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
 </h2>
