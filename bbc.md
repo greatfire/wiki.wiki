@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_panama_papers_hongkong_" target="bbc-mirror">巴拿马文件：华文媒体强调香港关系密切</a>
+</h2>
+<p>当中国国营媒体对“巴拿马文件”继续噤若寒蝉之际，境外华文媒体纷纷指出香港在事件中的重要角色。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_iceland_names_pm_replacement" target="bbc-mirror">巴拿马文件：冰岛任命总理接任人选</a>
 </h2>
 <p>冰岛执政的联盟政府已任命农业和渔业部长约翰松（Sigurdur Ingi Johannsson）继任总理一职，并宣布在秋季提前举行大选。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_wanwan_rujia_beating" target="bbc-mirror">观察：扑朔迷离的“女生北京和颐酒店被打”</a>
 </h2>
 <p>“北京和颐酒店女生遇袭”事件爆屏。母公司如家发表声明承认存在问题。北京警方称已介入调查。事件本身仍有待澄清。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_military_aircraft" target="bbc-mirror">日本军警联手在鹿儿岛山区寻找失联飞机</a>
-</h2>
-<p>日本的空中自卫队和鹿儿岛的警方与消防人员在当地山区搜寻一架在周三（6日）下午失去联系的飞机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
