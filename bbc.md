@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_president" target="bbc-mirror">巴拿马文件：巴宣布成立专家小组增加透明</a>
+</h2>
+<p>巴拿马将成立一个国际专家小组，帮助提高离岸金融业的透明度。之前巴拿马一个法律服务公司大量文件被泄露，显示其许多客户避税和逃避制裁。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160407_fooc_jp-woman_of_the_sea" target="bbc-mirror">记者来鸿：“海女”和“忍者”能否振兴日本经济？</a>
+</h2>
+<p>日本三重县将举行七国集团峰会。政府希望将三重县打造成为国际观光热点，振兴经济。当地传统的“海女”与“忍者”文化，是否能助一臂之力？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_hongkong_mong_kok_riot_court" target="bbc-mirror">香港旺角冲突：十名被告获撤销控罪</a>
 </h2>
 <p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>法国通过一项新法案，将嫖客处以最高3750欧元的罚款。这项新法案将取代2003年开始执行的、对卖淫者进行处罚的旧法案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_panama_papers_hongkong_" target="bbc-mirror">巴拿马文件：华文媒体强调香港关系密切</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160406_press_review_panama" target="bbc-mirror">英媒：巴拿马文件涉及俄中等多国政要</a>
 </h2>
 <p>《独立报》报道说，被曝光的巴拿马文件涉及俄罗斯，乌克兰，中国，阿根廷和其他几个国家的一些重要官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fonseca" target="bbc-mirror">巴拿马文件：创办人称自己是“受害人”</a>
-</h2>
-<p>大批机密文件外泄的莫萨克·冯赛卡法律服务公司的合伙律师说，公司是黑客（骇客）攻击的“受害人”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_kangxi_seal_auction" target="bbc-mirror">视频：康熙御玺在香港苏富比千万美元成交</a>
-</h2>
-<p>中国清朝皇帝康熙的一枚用檀香木做的御玺（也称印玺）在香港苏富比拍卖行拍下一千多万美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
