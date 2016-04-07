@@ -17,6 +17,113 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRCk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国是如何成为避税天堂？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当人们说起在该在何处藏匿资产以免遭本国政府盯上时，首先想到的不外乎是瑞士、卢森堡或开曼群岛。然而，根据近期公布的"巴拿马文件"，上述地点都未挤入全球十大最受欢迎避税天堂的名单中，反倒是美国内华达州榜上有名。</p>
+<p>
+虽然此批文件都来自位于巴拿马的法律服务公司莫塞克·冯赛卡（Mossack Fonseca），缺乏代表性，但内华州跻身全球前十大避税港绝非偶然。</p>
+<p>
+<b>秘密港湾</b></p>
+<p>
+曾经深入研究全球避税天堂的澳大利亚格里菲斯大学教授沙曼（Jason Sharman）表示："内华达州大力向外国人士行销其作为秘密港湾的特点。"他对于内华达州成为避税胜地并不感到意外。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170818/16129318" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16129318_401,00.jpg" alt="Las Vegas Panorama" title="内华州跻身全球前十大避税港"></a>
+<p>内华州跻身全球前十大避税港</p>
+</div> <p>
+内华达州不仅是赌客的天堂，也是企图隐匿资产者的首选之地，原因在于该州具高度信息保密性及弹性，而且所需承担的法律责任极低。</p>
+<p>
+苏黎世律师事务所Anaford 的美国税务专家克托尔基努（Peter Cotorceanu） 表示，与其它声名狼藉的热带岛屿不同，内华达州深受欢迎的原因是它具有一定名声和地位，而且比传统的避税港更具保密性。</p>
+<p>
+<b>美国拒绝加入透明协议</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E9%A6%99%E6%B8%AF%E6%98%AF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E7%9A%84%E4%B8%BB%E8%A6%81%E5%AE%A2%E6%88%B7/a-19170657" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和香港是"巴拿马文件"的主要客户</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”的主角 - 莫萨克•冯赛卡律所在中国大陆和香港揽有大宗生意。该律师事务所近三分之一的客户来源以上两地。
+(07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%B6%89%E4%BA%8B%E5%BE%8B%E6%89%80%E5%BF%83%E9%87%8C%E4%B9%9F%E8%8B%A6/a-19166189" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> “巴拿马文件”涉事律所心里也苦</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>就在全球政要和名人因卷入“巴拿马文件”而做出各种回应或不回应时，文件的所有者——莫萨克•冯赛卡律所有话要说。另外，最新报道显示，新任国际足联主席的名字也出现在文件中。 (06.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E7%9A%84%E6%AC%A2%E7%AC%91-%E5%AF%8C%E4%BA%BA%E7%9A%84%E5%86%B7%E6%B1%97/a-19164175" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">记者的欢笑 富人的冷汗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于《南德意志报》而言，调查“巴拿马文件”恐怕是该报有史以来开展的最大规模的调查项目。对于所有参与这项调查的记者而言都是职业生涯中的一个大事件。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8E%86%E6%95%B0%E8%A2%AB%E6%9B%9D%E6%8B%A5%E6%9C%89%E7%A7%98%E5%AF%86%E8%B4%A2%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%9D%9B%E5%A4%A7%E4%BD%AC%E4%BB%AC/a-19164546" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">历数被曝拥有秘密财富的中国政坛大佬们</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>"巴拿马事件"成了全球各地舆论的一大焦点。文件中也涉及了中国现任和前任政要的家人。这并不是中国领导人首次被指拥有巨额秘密财产。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8%E4%B8%8D%E8%BF%9D%E6%B3%95%E4%BD%86%E6%B6%89%E5%AB%8C%E8%BF%9D%E6%B3%95/a-19164279" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">离岸公司不违法，但涉嫌违法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>政客、顶尖运动员、银行，他们的离岸公司常常不过是一个信箱，没有办公室。这种做法并非违法，但有违法的嫌疑。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>克托尔基努还指出，内华达州与众不同之处是，它积极行销其不愿与美国联邦机构配合的特点，不过在企业的金融保密方面，内华达州绝对不落其它州之后。</p>
+<p>
+美国杜克大学商学院专门研究税务及会计学的学者戴伦（Scott Dyreng）表示："在美国，几乎没有一个州要求商业组织提供所有人的详细信息。"</p>
+<p>
+令人惊讶的是，虽然华盛顿在国际上带头反对全球避税港的秘密作风，在2010年订立《外国帐户税务合规法案》（FATCA）强迫国际金融机构向美国税务当局公布美国帐户持有者资料，但该国却不愿公开在美国的外国资产持有者信息。</p>
+<p>
+两年前，经合组织（OECD）推动税务透明化倡议，要求各国税务当局交换外国帐户的信息。几乎所有传统的避税胜地都表明参与，但美国迄今拒绝加入这项跨国协议。</p>
+<p>
+加州大学欧文分校法学院的国际税务专家马里安（Omri Marian）表示："美国的官方说法是没有必要参与，因为双边途径已经足够。"</p>
+<p>
+"事实上，我认为如今存在着反对公开金融信息的强大政治压力。共和党在国会中提案要求废止FATCA，甚至起诉政府，以停止执行FATCA。反对FATCA的标准理由总是财产隐私。"</p>
+<p>
+随着多数传统避税港加入了经合组织的《共同申报准则》（CRS），美国突然间置身尴尬境地，成为藏匿秘密资产的首选地点。</p>
+<p>
+美国税务专家克托尔基努表示，过去许多国家都对财产隐私进行保护，"但在经合组织推出透明倡议，诸如瑞士、新加坡和所有离岸岛屿纷纷加入后，美国一夕间成为唯一在体制之外的大国。如今基于合法或非法理由，不少人想到美国藏匿资产。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+LINK: http://www.dw.de/dw/article/0,,19167884,00.html</p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IR8B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷公投否决欧-乌协议         欧盟怀疑论者得势</a>
 </h2>
 <p>
@@ -68,7 +175,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IR2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：对非洲投资 中国更胜一筹</a>
 </h2>
@@ -993,83 +1100,6 @@ rechts
 华为与莱卡的合作是否能为两家公司带来巨大收益，还要看市场对于P9手机的欢迎程度。但至少到目前为止，对于华为这个合作伙伴，莱卡老板考夫曼赞不绝口。他表示，还有许多其他智能手机厂商曾与莱卡洽谈合作事宜，"但没有人比华为更为认可莱卡的技术专业，此外他们也带来了很多自己的专业知识。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPjH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一荣俱荣，一损俱损</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>《南德意志报》</b>的文章指出，中国经济降温，全世界都能感受到其影响。而国际货币基金组织的最新报告显示，新兴工业国与发达国家之间的金融依存度非常高。</p>
-<p>
-"1997年东南亚金融危机时，新兴国家的市场波动对西方而言就好比遥远天边的雷雨云，发达国家所能听见的不过是几声闷雷而已。……如今，时代变了。去年8月底、今年1月，中国股市暴跌时，冲击波传遍整个世界，以至于强势的美联储都觉得有必要调整策略。美联储主席耶伦(Janet Yellen)解释说，这是因为'外国的'经济形势不稳定。她指的就是中国。"</p>
-<p>
-国际货币基金组织在一项针对新兴国家与发达工业国之间经济依存度的调研中发现，过去20年间，新兴国家金融市场的发展，对发达工业国的影响力迅猛增长；发达工业国股市及汇率市场的波动，大约有1/3都能归因于新兴国家的市场动向。</p>
-<p>
-文章接着指出，造成这一趋势的，主要有两方面原因："2000年之后，中国、印度、俄罗斯、印尼、巴西、南非等新兴大国的经济政治意义显著增长。过去15年间，全球经济增长的一半都来自于这些国家。全球商品及服务总产值中，现在有38%来源于这些经济体。发达国家与新兴国家之间的贸易规模，现在已经超过了发达国家之间的规模。新兴国家早已不仅是重要的原材料供应方以及销售市场，而是全球供应链的一部分。"</p>
-<p>
-"另一个重要原因则是：除了贸易，全球金融联系也变得愈发紧密。就在2005年与2013年之间，西方国家银行在新兴国家开展的业务量增长了一倍。现在，信贷、直接投资、资本项投资等跨境业务额已经达到了300万亿美元。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19165147/18884887" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18884887_401,00.jpg" alt="IMF Scheine chinesisches Yuan" title="从左至右：美元、欧元、人民币、日元"></a>
-<p>从左至右：美元、欧元、人民币、日元</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9Apmi%E9%AB%98%E4%BA%8E%E9%A2%84%E6%9C%9F-%E4%B8%93%E5%AE%B6%E5%8B%BF%E8%BF%87%E5%BA%A6%E8%A7%A3%E8%AF%BB/a-19157663" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业PMI高于预期 专家：勿过度解读</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年3月份中国制造业采购经理指数（PMI）出人预料地上升到高于50的荣枯分界线。有分析人士认为，刺激政策实施逾一年，可能终于显现出一些成效，但预测复苏言之过早，中国的经济仍需要政府和央行的更多扶持。 (01.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E5%B0%86%E4%B8%AD%E5%9B%BD%E8%AF%84%E7%BA%A7%E5%B1%95%E6%9C%9B%E4%B8%8B%E8%B0%83%E8%87%B3%E8%B4%9F%E9%9D%A2/a-19156721" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔将中国评级展望下调至负面</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>评级机构标准普尔周四表示，由于中国的改革步伐慢于预期，因此将中国的主权信用评级展望从“稳定”下调至“负面”。目前，标普将中国的长期主权信用评定为AA-。降低评级展望这一举动被认为是下调评级的预警信号。 (31.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E5%8F%91%E8%A1%8C%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9%E6%8B%96%E7%B4%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/a-19152426" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚发行：产能过剩拖累中国经济</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三，亚洲发展银行下调了对中国经济增长的预估。这已是这家银行第三次下调对2016年中国经济的预估值。 (30.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E8%82%A1%E7%81%BE-%E4%B8%AD%E5%9B%BD%E6%B1%82%E5%8A%A9%E7%BE%8E%E8%81%94%E5%82%A8/a-19131994" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：如何应对股灾？ 中国求助美联储</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据路透社报道，去年中国股市暴跌之际，中国央行向美联储求助，希望美联储分享其应对1987年华尔街“黑色星期一”的良策妙计。 (21.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>《法兰克福汇报》</b>的文章，则尤其关注了国际货币基金组织的调研中有关中国的部分。该报驻上海记者指出，中国经济对全球的影响剧增，不仅仅是因为日益增大的经济体量，还和人民币的国际化进程有关。</p>
-<p>
-"国际货币基金组织的报告中指出，中国经济对全球经济的影响是巨大的，将来还会更大；全球经济受中国不景气的拖累的可能性，在今后几年还可能会显著增加。"</p>
-<p>
-"除了巨大的经济规模、国际化的人民币，国际货币基金组织还指出，海外上市的中国企业越来越多，也是中国经济影响力上升的原因。以在纽约证交所上市的电商巨头阿里巴巴为例：该公司的4/5的业务都在中国进行。如果中国的失业率上升、工资收入下降，阿里巴巴的客户在网上购物的订单数就可能减少；这就会导致阿里巴巴的股价下跌，进而可能影响在纽约交易所的市值。"</p>
-<p>
-"国际货币基金组织因此要求中国经济战略更加透明。恰恰在这一方面，威权的共产党政权在过去一年间展露了其缺陷。政治分析人士认为，即便是在经济政策领域，更高的透明度也是与中国政府追求全面掌控之逻辑不相容的。如果这些分析人士的观点正确，那对全球经济可不是什么好消息。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
