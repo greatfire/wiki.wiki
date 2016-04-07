@@ -38,7 +38,13 @@
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160407/t07twins/" target="nyt-mirror">一对巴基斯坦连体姐妹的分离和新生</a>
+</h2>
+<p>一对出生在巴基斯坦贫苦小镇的孪生姐妹，腹部相连，共用一个肝脏。在获得医疗项目的资助后，她们前往沙特阿拉伯，接受罕见而危险的分离手术，这将彻底改变她们的生活。                Sergey Ponomarev for The New York Times                45岁的巴基斯坦人尼萨尔·加尼和他的连体双胞胎女儿法蒂玛和米沙勒在沙特阿拉伯的利雅得市。两姐妹度过1岁生日不久，家人就将她们从自己所在的贫穷巴基斯坦城镇带往盛产石油的沙特阿拉伯，接受一项罕见而有风险的分离手术。这个手术有望彻底改变她们的人生。                              ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160407/t07iht-rarthair/" target="nyt-mirror">用头发创作的艺术品，能激起你内心多少厌恶？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160406/t06largecruise/" target="nyt-mirror">4000人的海上小社会，这艘邮轮太大了</a>
 </h2>
 <p>这艘邮轮到底有多大？在船上逛一个星期都不会见到一张重复面孔，也足够举办一场“美腿先生”大赛；浴缸像泳池一样深；还有停机坪用来运送尸体；船上甚至每日发行报纸。                Moris Moreno for The New York Times                “挪威巡航线”公司的“挪威遁逸号”邮轮，上有盖伊·哈维绘制的大幅图案。                                    Moris Moreno for The New York Times                    “遁逸号”顶层甲板。                   ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06mag-warriors2/" target="nyt-mirror">当创投遇上NBA（中）：打造篮球界的谷歌</a>
-</h2>
-<p>体育已不再是小产业。举办比赛并让人付钱来观看，只是这个产业的一小部分。想控制一切细节的老板难以成功。球队总部在莱科布授意下，把墙拆掉，各部门共享一个开放式空间。                Ian Allen for The New York Times                斯蒂芬·库里，金州勇士队控球后卫。                当创投遇上NBA（上）：硅谷的篮球迷在甲骨文体育馆看台的下方，勇士队会所和球场之间的一条通道边，有一个不大的房间，是科恩掌管球队时款待家人和朋友的地方。莱科布接手后把那里改成了桥俱乐部(Bridge Club)，开放给球队少数股东和他们的宾客使用...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
