@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时公布机场恐袭第三名疑犯新视频</a>
+</h2>
+<p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯新视频片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_uk_natuional_lottery" target="bbc-mirror">英国彩票创纪录 开出3510万英镑头奖</a>
 </h2>
 <p>英国国家六合彩管理公司目前还没有说明这张中奖金额3510万英镑的彩票是一人独买，还是多人合买，也没有透露奖票在哪里售出。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>台湾中央研究院长翁启惠在立法院教育委员会要求下，发表声明说，他的人生从来没有受此名誉上严峻的挑战，且累及中研院及家人，身心俱疲。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_tw_cabinet" target="bbc-mirror">台新内阁公布首波名单  两岸专家任发言人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
 </h2>
 <p>连通中国武汉和法国里昂的货运铁路线正式开通运营，令超过1万公里的路程用时缩短至原来的三分之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_us_election_pennsylvania_china" target="bbc-mirror">美国大选：希拉里称若当选将敦促中国“严守规则”</a>
-</h2>
-<p>美国民主党总统候选人希拉里周三于宾夕法尼亚州拉票时，大力抨击中国，并指假如她成为美国总统，中国必须“严守规则”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
