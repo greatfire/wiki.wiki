@@ -134,7 +134,7 @@
 </h2>
 <p>学生签证诈骗在全美日渐增多，“野鸡大学”以办理签证作为交换，向中印等国学生非法收取费用。美国土安全部在2012年成立空壳学校“北新泽西大学”以诱捕犯罪分子。                Richard Perry/The New York Times                位于新泽西州克兰福德的这栋办公楼用作了北新泽西大学的地址。                表面上，北新泽西大学(University of Northern New Jersey)看似合法。学校有自己的网站，印章上用拉丁文写着“人文、求知、正直”(Humanus，Scientia，Integritas)。网站上还列...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160406/cc06kato/" target="nyt-mirror">安倍的南海策略与特朗普的“小炸弹”</a>
 </h2>
