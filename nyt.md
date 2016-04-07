@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160407/t07iht-rarthair/" target="nyt-mirror">用头发创作的艺术品，能激起你内心多少厌恶？</a>
+</h2>
+<p>与羊毛不同，人的头发离开身体那一刻起，就会让人觉得恐怖、变态和诡异。长出头发的粉红色高跟鞋、人发做的风衣和毯子……这个名为“头发！”的展览试图探索这种反应。                Zhu Tian                朱天的作品《北鼻》(2013)，于乌得勒支中央博物馆的“头发!”展览上展出。作品使用了橡胶、人发和颜料。                                    Juriaan Booij and Studio Swine                    录像《头发高速公路》(2014)中的画面，来自伦敦的斯维恩工作室，他们使用头发混合树脂制...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160407/t07mag-warriors3/" target="nyt-mirror">当创投遇上NBA（下）：根据概率行事</a>
 </h2>
 <p>除了团队的先拆再建，莱科布还敢于在人才的选用上拿成功冒险。这种做法在体育界极少出现，然而在风投业却是家常便饭。莱科布算了算牌，并根据概率行事，最终，他赢了。                    Ian Allen for The New York Times                    Joe Lacob.                    当创投遇上NBA（上）：硅谷的篮球迷当创投遇上NBA（中）：打造篮球界的谷歌拥有一支球队是莱科布九岁时就幻想过的事，当时他在故乡马萨诸塞州新贝德福德走进一家男孩俱乐部，人生第一次看到拼花的篮球地板。他是家族的第一个大学生，从加州大学欧文分校...</p>
@@ -128,7 +134,7 @@
 </h2>
 <p>德国经济曾经依靠对新兴市场的出口兴旺发达，成为欧洲稳健的基石。但随着中国、中东增长放缓，德国经济也陷入疲软。变化的经济格局也令德国的欧洲霸主地位备受考验。                Gordon Welters for The New York Times                德国艾柯夫采矿技术有限公司的一名工人。该公司主要生产采矿机械，由于新兴市场增长放缓，需求缩减，使得该公司的产品销售量大幅下降。                                    Gordon Welters for The New York Times                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160406/t06largecruise/" target="nyt-mirror">4000人的海上小社会，这艘邮轮太大了</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06mag-warriors2/" target="nyt-mirror">当创投遇上NBA（中）：打造篮球界的谷歌</a>
 </h2>
 <p>体育已不再是小产业。举办比赛并让人付钱来观看，只是这个产业的一小部分。想控制一切细节的老板难以成功。球队总部在莱科布授意下，把墙拆掉，各部门共享一个开放式空间。                Ian Allen for The New York Times                斯蒂芬·库里，金州勇士队控球后卫。                当创投遇上NBA（上）：硅谷的篮球迷在甲骨文体育馆看台的下方，勇士队会所和球场之间的一条通道边，有一个不大的房间，是科恩掌管球队时款待家人和朋友的地方。莱科布接手后把那里改成了桥俱乐部(Bridge Club)，开放给球队少数股东和他们的宾客使用...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06caofei/" target="nyt-mirror">中国艺术家曹斐在美国举办回顾展</a>
-</h2>
-<p>广州出身的曹斐是以多媒体作品名扬海外的中国艺术家，擅长用视觉化方式呈现飞速变迁的中国和社会问题。上周，仅37岁的她在纽约现代艺术博物馆举办了个人回顾展。                Bess Adler for The New York Times                现代艺术博物馆PS1分馆正在举办艺术家曹斐的首场美国博物馆回顾展。                                    Vitamin Creative Space                    曹斐的作品《La Town: White Street》。                   ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
