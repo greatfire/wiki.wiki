@@ -57,7 +57,7 @@
 </h2>
 <p>在日本广岛举行的七国集团外长会议将发表文件，首次对中国在南海推进军事基地化表示关切，并对单方面改变现状表示强烈“反对”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fifa_resign" target="bbc-mirror">巴拿马文件：国际足联一名涉案官员辞职</a>
 </h2>
