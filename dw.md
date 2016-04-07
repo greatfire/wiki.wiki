@@ -17,6 +17,144 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRdL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时检方公布“戴帽男子”新画面</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）比利时检方周四（4月7日）公布被称为"戴帽男子"的新画面。这名男子被认为是3月22日布鲁塞尔机场恐怖袭击事件的第三名嫌疑人。至少17人在机场的恐袭中遇难。</p>
+<p>
+检方发言人范·德·希普特（Eric van der Sypt）表示："我们特别呼吁那些可能对这名嫌犯拍过照片或视频的人提供信息。"他补充说，对所有提供线索者的身份都将保密。</p>
+
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19151565">
+<div class="mediaItem" data-media-id="19151565">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="https://tvdownloaddw-a.akamaihd.net/Events/mp4/vdt_zh/2016/bchi160330_001_molenbeek_01v_sd.mp4"><input type="hidden" name="file_duration" value="189"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="探访比利时的穆斯林区"><input type="hidden" name="media_id" value="19151565"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160330_001_molenbeek_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">03:09</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>探访比利时的穆斯林区</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/19151565">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IMCD%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA+http%3A%2F%2Fdw.com%2Fp%2F1IMCD%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Weibo-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Renren-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Digg-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1IMCD</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>探访比利时的穆斯林区</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>检方发布的新画面显示这名男子正在离开机场，先是走，后是跑。之后，监控录像显示，他步行穿过布鲁塞尔市中心，也是欧盟多个机构所在地。</p>
+<p>
+过程中，这名男子脱下了白色外套。检方另一名发言人说："我们也对这件外套的下落特别关注。"</p>
+<p>
+据估计，这名嫌犯在袭击事件后约两个小时在布鲁塞尔步行了数公里。</p>
+<p>
+这名"戴帽男子"被认为也与去年11月巴黎恐怖袭击团伙有关联。布鲁塞尔机场爆炸案的另外两名嫌犯被确认身份为巴克拉维（Ibrahim El Bakraoui）以及拉赫拉维（Najim Laachraoui）。</p>
+<p>
+布鲁塞尔机场爆炸后，市中心一地铁站也发生爆炸，导致至少14人遇难。两次爆炸还造成数百人受伤。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRYU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：巴拿马文件的中国“政治惊悚剧”</a>
 </h2>
 <p>
@@ -237,7 +375,7 @@ $('.share_whatsapp').show();
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRPn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲人每年花240亿购买毒品</a>
 </h2>
@@ -367,7 +505,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em><u>yingyong@dingyue.info</u></em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRL4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20峰会前中国寻求国际反恐支持</a>
 </h2>
@@ -1012,62 +1150,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南沙争议岛礁中国新灯塔启用</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国在南海渚碧礁修建的灯塔于周二开始启用。新华社的报道称，中国交通部为此专门举行了仪式并描述该塔道，这是一个圆柱钢筋混凝土结构的建筑，下层基座为八角形。灯塔高度为55米，照明灯的直径为4.5米并配有大型旋转灯器。灯塔夜间发白光，照明距离为22海里，每次照明期为5秒。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%99%BA%E5%BA%93%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%83%A8%E7%BD%B2%E9%9B%B7%E8%BE%BE%E8%AE%BE%E6%96%BD/a-19067021" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国智库：中国可能在南海部署雷达设施</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国智库周一的报告称，最新卫星图片显示，中国可能在有争议的南海岛屿部署了高频雷达系统，而该系统可以显著提高中国对南海地面与空中的监控能力。 (23.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E8%88%9E%E5%8F%B0%E5%8F%88%E6%B7%BB%E6%96%B0%E6%88%8F-%E7%81%AF%E5%A1%94%E4%B9%8B%E5%90%8E%E6%88%96%E6%9C%89%E7%BB%AD%E9%9B%86/a-18775414" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海"舞台"又添"新戏" 灯塔之后或有续集</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国在南中国海有主权争议海域已完成两座灯塔的建设。北京政府昨日宣布了这个消息，并表示还计划建立更多设施。 (11.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E8%88%B0%E5%B7%A1%E5%8D%97%E6%B5%B7-%E6%96%B0%E5%8D%8E%E7%A4%BE%E8%AF%84%E6%9C%89%E4%BA%BA%E6%83%B3%E6%90%9E%E4%BA%8B/a-18807488" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美舰巡南海 新华社评“有人想搞事”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国派遣导弹驱逐舰进入中国人工岛礁附近12海里内水域巡航。中国外交部警告美国不要“无事生非”，并召见了美驻华大使。美方则表示，巡航行动很平常，此事不应影响中美关系。
-(27.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-该报道还写道，灯塔于2015年10月开始动工，"渚碧灯塔的投入使用将有效提升周边水域助航、通航管理及应急搜救能力。"</p>
-<p>
-渚碧灯塔并不是中国在南海争议海域修建的首座灯塔。去年10月，根据新华社的报道，中国交通运输部已在华阳礁举办过华阳灯塔和赤瓜礁灯塔的竣工发光仪式。</p>
-<p>
-渚碧礁位于南中国海西南部，是一座原是天然环礁后经填海而成了人工岛，2015年6月时的测量面积约为4平方公里。它是仅次于美济岛的第二大岛，属于南沙群岛（Spratly，国际上称斯普特拉利群岛）的一部份。渚碧礁处在中国的实际控制之下，但除中国外，台湾、菲律宾和越南均声称对该岛享有主权。</p>
-<p>
-去年10月，美国海军派遣导弹驱逐舰"拉森号"（USS Lassen）巡视南海并穿行中国人工岛礁12海里的区域。华盛顿称此举在于宣示南海自由航行，但中国则称美国"无事生非"，巡航南海为"非法"之行，"是意图制造南海地区军事化的胁迫行动"。</p>
-<p>
-南中国海海域是全球航运的重要通道，每年通过这一海域的货运量高达5万亿美元。此外该地海底富含能源与矿藏，渔业资源也非常丰富。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国在南沙争议岛礁启用新灯塔</a>
 </h2>
 <p>
 <p>
