@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
+</h2>
+<p>连通中国武汉和法国里昂的货运铁路线正式开通运营，令超过1万公里的路程用时缩短至原来的三分之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_us_election_pennsylvania_china" target="bbc-mirror">美国大选：希拉里称若当选将敦促中国“严守规则”</a>
 </h2>
 <p>美国民主党总统候选人希拉里周三于宾夕法尼亚州拉票时，大力抨击中国，并指假如她成为美国总统，中国必须“严守规则”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>西班牙农业生产组织说，五辆西班牙葡萄酒货车在法国南部边境城市勒布卢遭到攻击，成千上万升葡萄酒被排放。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_g7_china_sea" target="bbc-mirror">广岛G7外长会议拟表态“反对”南海军事化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160406_coc_china_graveyard_house" target="bbc-mirror">大家谈中国：买不起墓地买商品房存放骨灰是对谁的“敦促”？</a>
 </h2>
 <p>买不起墓地买商品房存放骨灰是对政府解决“死不起”的“敦促”，这表面看是民众的尴尬，说到底还是政府墓地执政不作为的尴尬。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_wanwan_rujia_beating" target="bbc-mirror">观察：扑朔迷离的“女生北京和颐酒店被打”</a>
-</h2>
-<p>“北京和颐酒店女生遇袭”事件爆屏。母公司如家发表声明承认存在问题。北京警方称已介入调查。事件本身仍有待澄清。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
