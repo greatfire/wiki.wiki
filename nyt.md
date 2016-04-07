@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160407/c07chappatte/" target="nyt-mirror">欧洲把移民包袱推给土耳其（漫画）</a>
+</h2>
+<p>根据一项与土耳其达成的移民安置协议，欧盟开始驱逐在希腊的中东移民。恐怖主义威胁影响着欧洲对待移民问题的态度。                                                根据一项与土耳其达成的移民安置协议，欧盟开始驱逐在希腊的中东移民。相关文章:极右政党崛起，难民问题影响德国政局纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/cc07liaoyiwu/" target="nyt-mirror">“六四”后监狱里创作出《毛时代的爱情》</a>
 </h2>
 <p>流亡德国的中国作家廖亦武接受采访，谈论自己为什么会在监狱里开始创作一部文革小说，小说中的大胆性爱描写背后的寓意，文革期间的西藏，以及对习近平搞个人崇拜的看法。                Courtesy of Zhifeng Liao                流亡德国的中国作家廖亦武                                    Courtesy of Ali                    2014年3月，柏林，刘霞攝影展上的廖亦武。                    1966年文革伊始。庄子归17岁。为了上北京接受伟大领袖毛主席的接见，他第一个上...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160405/c05chinaeberlein/" target="nyt-mirror">作家徐军谈文革：对文革保持沉默更多是自愿的</a>
 </h2>
 <p>徐军讲述了文革给她的家庭带来的创伤和重庆大规模武斗的原因。她认为对文革保持沉默更多是自愿的，因为很多人在当时既是受害者也是施害者，这也造成了年轻一代的无知。                                徐军的姐姐徐若丹参加了重庆的红卫兵组织，1968年在纪念毛泽东1966年畅游长江的活动中溺水身亡。照片由徐军提供，拍摄于徐若丹死前一周。                                                                                                Maple Xu                  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160405/t05beefcake/" target="nyt-mirror">美国言情小说的封面男神</a>
-</h2>
-<p>美国层出不穷的情爱小说越来越受欢迎，《五十度灰》就是个好例子。而小说封面上肌肉男是招揽更多读者的关键。因此，出版商们非常需要更多的美男子，来吸引读者的眼球。                Laura Morton for The New York Times                杰森·亚伦·巴卡在摄影师波希娅·邵的工作室里为一本爱情小说的封面摆姿势拍照。据42岁的巴卡估算，他上过近500个小说封面。                                    Laura Morton for The New York Times                    邵在电...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
