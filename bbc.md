@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_americans" target="bbc-mirror">巴拿马文件：美国人在哪里呢？</a>
+</h2>
+<p>历史上最严重的一次避税问题文件泄漏，但是很多人都有疑问，为什么至今只有很少的美国人牵涉其中？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_france_spain_wine_protest" target="bbc-mirror">示威者劫车洒红酒 西班牙召见法国大使</a>
 </h2>
 <p>西班牙农业生产组织说，五辆西班牙葡萄酒货车在法国南部边境城市勒布卢遭到攻击，成千上万升葡萄酒被排放。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_panama_papers_china_capital_outflows" target="bbc-mirror">巴拿马文件：中国资金是如何逃到海外？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_military_aircraft" target="bbc-mirror">日本军警联手在鹿儿岛山区寻找失联飞机</a>
 </h2>
 <p>日本的空中自卫队和鹿儿岛的警方与消防人员在当地山区搜寻一架在周三（6日）下午失去联系的飞机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_china_myanmar_talk" target="bbc-mirror">王毅：中国有信心解决与缅甸的经济纠纷</a>
-</h2>
-<p>中国外交部长王毅星期三（4月6日）表示，中国有信心通过与缅甸举行友好会谈来解决双方的经济纠纷。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
