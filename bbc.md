@@ -57,7 +57,7 @@
 </h2>
 <p>台湾即将执政的民进党星期四（4月7日）公布了首波内阁名单，发言人将是熟稔两岸政经的专家童振源，同时蔡英文的亲戚也入阁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160407_vid_china_money_smurfing" target="bbc-mirror">视频：中国人是如何向海外转移资金的？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周四，英国主要媒体继续关注中国官员家人涉及所谓“巴拿马文件”，另外还有几天前的“防火墙之父”翻墙。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160407_coc_china_retired_age" target="bbc-mirror">大家谈中国：原来延迟退休官员也不喜欢？</a>
 </h2>
