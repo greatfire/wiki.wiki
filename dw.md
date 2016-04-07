@@ -17,6 +17,136 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRPn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲人每年花240亿购买毒品</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）近日公布的欧盟2016年毒品报告显示，欧洲人每年花掉240亿欧元用于购买非法毒品，欧洲因此成为有组织犯罪在全球最重要的收入来源地。因特网目前已成为最大的毒品交易市场。欧洲消费最多的毒品是大麻，年交易额约930亿欧元，海洛因和可卡因的交易额名列第二和第三位，分别为68亿欧元以及57亿欧元。</p>
+<p>
+<b>严重的社会后果</b></p>
+<p>
+报告指出，非法毒品交易的社会影响非常大，远远超出毒品本身的危害范畴。毒品交易也会导致机构腐败，并且危害环境。比如有些地区为种植大麻、鸦片等而砍伐森林，导致水土流失。此外，制造毒品会添加化学试剂，而这些化学品的残渣会对生态环境和人类造成危害。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19171627/19097241" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097241_404,00.jpg" alt="Deutschland Symbolbild Drogentote"></a>
+
+</div> <p>
+毒品消费还会带来严重的社会后果。毒品交易与其它犯罪形式之间有着紧密的联系。恐怖主义也和毒品交易有着千丝万缕的联系。比如不久前发生在布鲁塞尔的袭击事件就凸显了毒品与恐怖主义之间的紧密联系，许多恐怖袭击制造者都有吸毒贩毒的背景。恐怖组织也经常利用出售违禁麻醉品筹集资金。</p>
+<p>
+<b>近四分之一成年人尝试过毒品</b></p>
+<p>
+国际麻醉品管制局今年3月公布的2015年度报告显示，欧洲几乎每四个成年公民中就有一个在一生中至少尝试过一次毒品。消费最多的毒品是大麻，其次是可卡因、摇头丸、冰毒等。在欧盟国家15至64岁的公民中，一生中至少尝试过一次毒品的人在丹麦、法国和英国的比例最高。</p>
+<p>
+<i><em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IRPE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊公营业罢工抗议政府削减退休金</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）机场航班被取消，医院里也只剩下紧急救护仍在留守。本次罢工的组织者阿德里工会（Adedy）告诉媒体，这是一次"热身罢工"，而一旦政府将改革草案送交议会表决，将立即开始为期两天的正式罢工。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8A%95%E8%B5%84%E6%94%B9%E9%9D%A9%E5%B8%8C%E8%85%8A%E7%A5%9E%E8%AF%9D%E4%B9%8B%E7%BB%8F%E6%B5%8E%E7%AF%87/a-19166558" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">投资？改革？希腊神话之经济篇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际货币基金组织和欧盟目前又在对希腊的改革进度加以审核。尽管面临破产威胁，雅典政府仍然派出代表，到德国为吸引投资作宣传。 (06.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E5%92%8C%E4%BB%96%E7%9A%84%E5%8F%8D%E8%85%90%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81/a-19162822" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐普拉斯和他的反腐“十字军东征”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>左翼政治力量领导的希腊政府宣布在国内全面打击腐败。不过批评人士认为，政府的新举措不过是为了转移公众在节约计划上的注意力。 (04.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+工会还告知，自希腊危机爆发以来，雇员的工资已减的只剩下了一半，这一背景下再增加新的负担实在到了不可承受的地步。</p>
+<p>
+周五，位于雅典附近的希腊最大海港比雷埃夫斯港口也将举行大罢工，港口工人抗议国家将该港出售给中国中远集团。</p>
+<p>
+目前，欧盟委员会、欧洲央行以及国际货币基金的专家正在评估希腊的改革进程。上述机构得出的结论至关重要，它们不仅直接关系到希腊不久后能否继续得到援救资金，而且如果结论有利于希腊，这也将为下一步展开减免债务的谈判创造了有利条件。</p>
+<p>
+此前，希腊政府承诺出资方在今年年内降低1%的退休金以节约18亿欧元的财政支出。欧盟、欧洲央行以及国际货币基金还要求希腊对包括所得税在内的税收制度进行大刀阔斧的改革。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IRNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"大众"面临新烦恼</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）围绕柴油车尾气侧量值作假丑闻，著名德国汽车制造商-大众集团首次面临在美国的一个协议销售网起诉本公司的法律纠纷。美国当地时间周三（4月6日），一名拥有3家车行的协议销售商向伊利诺斯州一家法院起诉大众。据代理相关法律纠纷的美国哈根斯·贝尔曼（Hagens Berman）律师事务所通报，该销售商称，因大众的系统性造假行为受到了欺骗。起诉书强调，通过安装用于操控尾气测量值的非法欺瞒软件，大众有目标地欺骗了协议销售商，使其卷入非法行为。哈根斯·贝尔曼律师事务所宣布，代理这一起诉是为组成集体诉讼走出的一步，其他销售商也可能参加进来。</p>
+<p>
+总部位于德国沃尔夫斯堡的大众公司暂未就这一起诉置评。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19171511/19120553" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19120553_404,00.jpg" alt="Deutschland VW Abgas-Skandal Symbolbild "></a>
+
+</div> <p>
+去年9月，大众承认，全球范围在1100万辆柴油车中安置了一种非法软件。该软件可以确认，本车是否正在测试台上，从而根据需要显示不超过规定的有害气体氮氧化物排放值。迄今，大众已因其造假行为受到政府部门、汽车所有人和股东提出大量起诉。其中，美国司法部对大众提出的违反环境保护法的起诉赔款额度高达460亿美元。</p>
+<p>
+<b>《商报》：仅大众未通过联邦机动车局检测</b></p>
+<p>
+作为对尾气造假丑闻的反应，德国联邦机动车局对50种品牌车作了是否有造假行为的检查。《商报》称，从德国政府和业内人士处获悉，联邦机动车局在对柴油车所作的后续检查中，只有在大众车那里发现了非法尾气操控行为的迹象。该报报道说，虽然其它制造商的车也可能充分利用了相关手段，但均未超越法定框架。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19171511/18969499" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969499_404,00.jpg" alt="VW Skandal USA" title="“大众”尾气丑闻在美国曝光面临巨额赔款诉讼"></a>
+<p>“大众”尾气丑闻在美国曝光面临巨额赔款诉讼</p>
+</div> <p>
+《商报》报道说，相关检查数据都送达了有关生产商，并请其表态；本月底，联邦交通部将公布一份终结报告，其中将包含检查结果及改进建议。</p>
+<p>
+交通部尚未就这一报道表示态度。</p>
+<p>
+<b>重审柴油车税务优惠政策</b></p>
+<p>
+作为从尾气测量值操控丑闻的教训之一，多个联邦州的环境部长考虑对柴油车征税。德新社获悉，北莱茵-威斯特伐、不来梅、汉堡、黑森和下萨克森等州的环境部长在一份共同文件中要求逐步取消柴油燃料相对于汽油所享受的税务优惠。</p>
+<p>
+相关要求来自本周四在柏林举行的环境部长尾气丑闻特别会议的一份决议草案。根据该草案，还将评估在城区内全面实施30公里时速限制和对汽车生产商设定电动车最低比例制的可行性。5州环境部长的这一决议草案最终是否能如愿通过，尚难预料。根据德国行政法，环境部长会议的决议必须全票通过，而德国共有16个州。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19171511/18969498" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969498_404,00.jpg" alt="VW Skandal Environmental Protection Agency USA" title="美国环保署率先叫板“大众”"></a>
+<p>美国环保署率先叫板“大众”</p>
+</div> <p>
+<b>联邦机动车局的权威受质疑　</b></p>
+<p>
+由5州环境部长提交的会议决议草案还呼吁联邦政府，在欧盟层面致力于实现对机动车的实地检测，以确保"在真实行驶状态下对有效排放标准的遵守"，而相关费用须由生产商们承担。</p>
+<p>
+决议草案还要求取消联邦机动车局对汽车尾气的独家监控权。按5州环境部长的意愿，未来应由联邦环保局负责相关事务。如此，汽车生产商们或许得担心将来会受到更严厉监控了。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em><u>yingyong@dingyue.info</u></em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRL4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20峰会前中国寻求国际反恐支持</a>
 </h2>
 <p>
@@ -80,7 +210,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRFW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟计划制定统一避难法</a>
 </h2>
@@ -139,7 +269,7 @@ rechts
 <em>使</em><em>用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRFg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"巴拿马文件"：巴拿马人怎么看？</a>
 </h2>
@@ -913,211 +1043,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQ08?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美总统初选：特朗普再碰壁、桑德斯胜克林顿</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国共和党总统参选人克鲁兹（Ted Cruz）在威斯康辛州举行的初选中胜出。该党目前获总统候选人提名希望最大的特朗普（Donald Trump）遭受冲击，这名成功的商界大亨希望铺垫每一级通向胜利的台阶，期待今年7月共和党对其正式提名为该党的总统候选人。特朗普已经得到500名党代表的支持，离提名所需的最低限还差737名。克鲁兹目前只得到481名党代表的支持。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B8%8D%E7%AE%A1%E4%B8%8B%E5%B1%8A%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E6%98%AF%E8%B0%81%E6%97%A0%E7%A2%8D%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB/a-19119645" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京：不管下届美国总统是谁，无碍双边关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府总理李克强今天在两会闭幕记者会上表示，不管明年谁入主白宫，中美关系的发展都“不受影响”。这是中国最高层首次直接涉及美国选举话题。此前，尤其是共和党候选竞争人特朗普有关“六四”的言论曾引发不少海外民运组织及个人的批评。
-(16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%88%9D%E9%80%89%E5%A4%A7%E5%B1%80%E5%88%9D%E5%AE%9A/a-19119316" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国初选大局初定？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在昨天的又一个“超级星期二”初选中，共和党的特朗普和民主党的希拉里·克林顿再度获胜。特朗普党内最大竞争对手之一的卢比奥宣布退选。中国最高层首次直接表态。
-(16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E4%B8%8A%E6%BC%94%E8%AE%B2%E5%8F%96%E6%B6%88-%E5%8F%B0%E4%B8%8B%E4%B9%B1%E6%88%90%E4%B8%80%E5%9B%A2/a-19112660" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">特朗普台上演讲取消 台下乱成一团</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在美国的总统初选中，还没有人像共和党候选人特朗普这样受争议。这位亿万富翁在芝加哥大学举行竞选活动时，遭到反对者的强烈抗议。
-(12.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-克鲁兹周二的阶段性胜利多少让共和党获得喘息的机会，该党希望阻止来自纽约的富商特朗普继续向总统宝座挺进。美国共和党担心假如特朗普代表本党竞选总统，将会在11月的正式投票中大败于对方。</p>
-<p>
-威斯康辛州的选举结果一揭晓，克鲁兹便对他的支持者发表了演说："今夜是一个转折，一次集体的呐喊。"他还说，这一结果是威斯康辛州辛勤苦干的人民向全体美国人的发声。</p>
-<p>
-此间共和党内为争夺在党内出线展开了肮脏的口水战。克鲁兹竞选团的首席发言人说，目前共和党阵营第3号参选人、俄亥俄州州长卡西奇（John Kasich）之所以没有退出竞选，是因为觊觎副总统的职位，很可能是同特朗普密谋的结果。特朗普阵营对特鲁兹的攻击是："特鲁兹比玩偶更糟糕，他是一个共和党高层安插的特洛伊木马，企图盗窃该党对特朗普先生的总统候选人提名。"</p>
-<p>
-民主党在威斯康辛州的胜者是桑德斯，这是他在本次初选中连续6次战胜克林顿。但想超过克林顿还有很大的障碍，她在前一阶段的初选中拿下的选票优势很难被桑德斯撼动，而且党内所谓的"超级选举人"也都会将选票投给克林顿。据《华盛顿邮报》的报道，克林顿目前拥有的党内支持票数为1743，桑德斯为1056。4月19日的选举在纽约州举行，接下来的4月26日的5个州的投票均位于美国东部。威斯康辛的选举揭晓时，克林顿本人并不在场，她正在纽约州进行着募捐。通过推特她向桑德斯表示了祝贺。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQ05?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”涉事律所心里也苦</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴拿马律师事务所莫萨克•冯赛卡（Mossack Fonseca）的大批内部文件披露
-<a href="http://dw.com/zh/%E8%97%8F%E5%AF%8C%E5%AF%86%E4%BB%B6%E6%9B%9D%E5%85%89-%E5%90%84%E5%9B%BD%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19162818">全球数百名政要和名人</a>在避税天堂私藏财富，引起全球轰动。《南德意志报》最先通过匿名消息人士获得这些文件，之后通过"国际调查报道记者联盟（ICIJ）“分享给全球媒体。。</p>
-<p>
-莫萨克•冯赛卡公司认为自己是黑客袭击的受害者，目前已向检方提出诉讼。</p>
-<p>
-该律师事务所的一名发言人表示："没有人喜欢自己被偷。我们将尽全力让当事人受到惩罚。"</p>
-<p>
-<b>谁是提供这些文件的人？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19166189/19163449" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163449_404,00.jpg" alt="Ramon Fonseca Mora Direktor und Gründer der Firma Mossack Fonseca" title="莫萨克•冯赛卡的共同创始人冯赛卡•莫拉（Ramón Fonseca Mora）"></a>
-<p>莫萨克•冯赛卡的共同创始人冯赛卡•莫拉（Ramón Fonseca Mora）</p>
-</div>
-<p>《南德意志报》报道称，从一个匿名消息来源那里收到的总量达2.6TB的文件。该报记者奥博迈耶（Bastian Obermayer）在一个有关调查过程的纪录视频中表示："我从来没看过提供信息的人。我们通过加密聊天进行交流。"他也问过这名消息人士这么做的原因，消息人士回答说，他/她认为应该结束他们所从事的活动。</p>
-<p>
-莫萨克•冯赛卡的共同创始人冯赛卡•莫拉（Ramón Fonseca Mora）在一个电视采访中说：“黑客袭击是一种犯罪行为，而且是重罪，要获刑的。”该公司的法律部负责人介绍，他们已在巴拿马提出诉讼，“我们必须用这种方法来保护我们那些受到影响的顾客。”</p>
-<p>
-至于到底是谁窃取了文件，冯赛卡•莫拉说：“我们有嫌疑对象。但是我们还不能透露更多，因为我们没有证据。” 全球媒体报道“巴拿马文件”后，莫萨克•冯赛卡公司认为自己受到负面影响。冯赛卡•莫拉强调，他们的生意完全合法，他的律师事务所一直都遵纪守法。他介绍，其公司只是成立资本投资公司，然后出售给中间商，他们一般和最终顾客没有联系。</p>
-<p>
-<b>新任国际足联主席亦被提名</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19166189/19096429" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19096429_404,00.jpg" alt="FIFA Präsident Gianni Infantino" title="新任国际足联主席因凡蒂诺（Gianni Infantino）"></a>
-<p>新任国际足联主席因凡蒂诺（Gianni Infantino）</p>
-</div>
-<p>"
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432">巴拿马文件</a>"规模之大，涉及数百名全球政要和名流。据《南德意志报》6日报道，新任国际足联主席因凡蒂诺（Gianni Infantino）也榜上有名。</p>
-<p>
-在担任欧洲足联法律事务主管期间，因凡蒂诺和一个空壳公司签订过合约。这个公司的所有者是阿根廷因基斯（Hugo Jinkis及Mariano Jinkis）父子，早前被指贿赂国际足协高层以获取电视播映权，被美国起诉。</p>
-<p>
-过去几个月，《南德意志报》就此向因凡蒂诺发出多次书面置评请求。国际足联的发言人表示，因凡蒂诺本人在担任欧洲足联法律事务主管时和因基斯父子及其公司没有生意或其他任何关系。欧洲足联起初也否认他们之间的关系，但几天之后欧洲足联又承认：受到质疑的合同上确实有因凡蒂诺的签名。</p>
-<p>
-去年以来，国际足联丑闻不断，前主席布拉特也因丑闻缠身而宣布辞职，刚刚当选一个多月的新主席又卷入另一起丑闻，因此备受关注。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球死刑数量激增</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) "大赦国际"称，如果加上中国的死刑数字，全球去年死刑执行数量可能还要翻倍。</p>
-<p>
-过去数年间，
-<a href="http://dw.com/zh/%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E5%9B%BD%E5%AE%B6%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18351654">全球死刑数量一度出现得到遏制的迹象</a>：2014年共执行607例，2013年执行778例。而此次死刑人数再次激增，则与极端伊斯兰恐怖势力的壮大有关。但这并非唯一的原因。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E5%85%AC%E5%B8%83%E6%9C%80%E6%96%B0%E5%85%A8%E7%90%83%E4%BA%BA%E6%9D%83%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A/a-19069627" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大赦国际公布最新全球人权评估报告</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织大赦国际今天公布了2015年全球人权评估报告。报告指出，2014年全球有数百万的民众受到国家机器或者武装团体的暴力侵犯。同时，大赦国际也对德国联邦政府划分的较安全原籍国以及中国持续糟糕的人权状况提出批评。
-(24.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%A4%A7%E5%BC%80%E6%9D%80%E6%88%92%E7%9A%84%E7%A5%9E%E6%9D%83%E5%9B%BD%E5%AE%B6/a-18957925" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：大开杀戒的神权国家</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>什叶派教士尼姆尔被沙特当局处决后，沙特和什叶派掌权的伊朗之间的矛盾激化。德国之声记者Kersten Knipp认为，这两个国家都希望利用这个机会在政治博弈中获取最大利益。 (04.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%E4%BA%BA%E6%95%B0%E4%BB%8D%E4%B8%BA%E4%B8%96%E7%95%8C%E4%B9%8B%E6%9C%80/a-18772588" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国执行死刑人数仍为世界之最</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>10月10日为世界反死刑日。中国是世界上执行死刑最多的国家。人权组织不断呼吁以中国为首的一些国家取消死刑。虽然近年来中国被执行死刑的人数明显减少，但仍然是全球最高。 (09.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E4%B8%AD%E5%9B%BD%E9%95%BF%E6%9C%9F%E7%9B%AE%E6%A0%87%E5%BA%94%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18353432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人权专员：中国长期目标应废除死刑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织大赦国际周三发表2014全球死刑报告称，虽然世界各国执行死刑的数量减少，但判处死刑的次数却大幅增加。大赦国际认为，中国执行死刑的数字再次多于世界其他地方的总合。 (01.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E5%9B%BD%E5%AE%B6%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18351654" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 越来越多国家废除死刑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>过去几十年间，越来越多国家废除死刑。2014年全球共有22个国家仍执行死刑，与20年前相比减少了20国。 (01.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BB%8A%E5%B9%B4%E9%81%AD%E5%A4%84%E5%86%B3%E4%BA%BA%E6%95%B0%E8%BE%BE20%E5%B9%B4%E4%B9%8B%E6%9C%80/a-18838137" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特今年遭处决人数达20年之最</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权组织敲响了警钟：今年沙特阿拉伯执行死刑人数达20年之最。这并不奇怪，根据伊斯兰教法规定，在沙特，抢劫和贩毒等罪行都要被判处死刑。 (10.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> 比如，巴基斯坦就在2014年底重新开始执行死刑。此前，该国一度暂停死刑达六年之久。而重启死刑的起因，则是塔利班武装袭击了一所学校，造成了150人丧生。巴基斯坦先是对这些恐怖分子嫌疑犯处以死刑，随后也对其他罪行的死刑犯执行死刑，总数达326人。在2015年度的全球死刑排名中，巴基斯坦位列第三。</p>
-<p>
-大赦国际同时也指出，
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%E4%BA%BA%E6%95%B0%E4%BB%8D%E4%B8%BA%E4%B8%96%E7%95%8C%E4%B9%8B%E6%9C%80/a-18772588">执行死刑数量最多的，依然是中国</a>。由于中国当局将死刑数量列为机密，因此大赦国际连续数年都无法指出中国死刑的确切数字。人权组织估计，中国每年执行死刑的数量为"上千例"。大赦国际德国分部的亨德里希(Oliver Hendrich)说： "我们估计，2015年，中国的死刑执行数量再次超过其他所有国家之和。"</p>
-<p>
-其他专家也估计，去年中国的死刑执行数量大约在2400起左右。位于美国的人权组织"对话基金会"则认为，几年前，中国的死刑数量显著下降，而近年来则趋于稳定；该组织还指出，虽然在一些犯罪领域的死刑数量有所下降，但是随着2014年后中国加大反恐力度，总的死刑数量并没有显著变化。</p>
-<p>
-按照人权组织对中国的推算数据，全球的死刑执行总数每年至少有4000例。</p>
-<p>
-<b>废除死刑国家首次占多数</b></p>
-<p>
-不过，死刑数量的上升不仅仅是反恐造成的。在有些国家，除了暴力犯罪，还有很多罪名可以被判处死刑。比如中国的《刑法》能够对腐败等经济犯罪判处死刑，在马尔代夫通奸也要冒被判死刑的风险。而在伊朗，侮辱宗教先知也会引来杀身之祸。</p>
-<p>
-2015年，伊朗至少执行了977次死刑，位列全球第二--其中大多是因为毒品犯罪。
-<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E4%BB%8A%E5%B9%B4%E9%81%AD%E5%A4%84%E5%86%B3%E4%BA%BA%E6%95%B0%E8%BE%BE20%E5%B9%B4%E4%B9%8B%E6%9C%80/a-18838137">沙特阿拉伯则执行了158例死刑，为1995年以来的最高值</a>。值得一提的是，沙特阿拉伯依然保留了公开斩首这一死刑执行方式，死刑犯的尸体也会被公开展示。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19165699/18673476" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18673476_404,00.jpg" alt="Symbolbild - Todesstrafe in Saudi Arabien" title="1名沙特死囚正在吸“上路烟”"></a>
-<p>1名沙特死囚正在吸“上路烟”</p>
-</div> <p>
-在发达工业国中，美国以及日本去年执行了死刑，总数分别为28例以及3例。全球范围内还有大约2万多人被判处死刑、尚未执行。但是大赦国际的死刑问题专家亨德里希也指出了一个积极的趋势：去年，斐济、马达加斯加、刚果、苏里南四国彻底废除了死刑。亨德里希说，目前已经有102个国家从法典中删除了死刑，"保有死刑的国家少于废除死刑的国家，这是史上第一次。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
