@@ -27,7 +27,7 @@
 </h2>
 <p>日本三重县将举行七国集团峰会。政府希望将三重县打造成为国际观光热点，振兴经济。当地传统的“海女”与“忍者”文化，是否能助一臂之力？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_hongkong_mong_kok_riot_court" target="bbc-mirror">香港旺角冲突：十名被告获撤销控罪</a>
 </h2>
