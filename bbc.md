@@ -69,7 +69,7 @@
 </h2>
 <p>当中国国营媒体对“巴拿马文件”继续噤若寒蝉之际，境外华文媒体纷纷指出香港在事件中的重要角色。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_iceland_names_pm_replacement" target="bbc-mirror">巴拿马文件：冰岛任命总理接任人选</a>
 </h2>
