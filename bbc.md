@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_france_outlaw_paying-for-sex" target="bbc-mirror">法国通过新法案：“罚嫖不罚娼”</a>
+</h2>
+<p>法国通过一项新法案，将嫖客处以最高3750欧元的罚款。这项新法案将取代2003年开始执行的、对卖淫者进行处罚的旧法案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_iceland_names_pm_replacement" target="bbc-mirror">巴拿马文件：冰岛任命总理接任人选</a>
 </h2>
 <p>冰岛执政的联盟政府已任命农业和渔业部长约翰松（Sigurdur Ingi Johannsson）继任总理一职，并宣布在秋季提前举行大选。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在日本广岛举行的七国集团外长会议将发表文件，首次对中国在南海推进军事基地化表示关切，并对单方面改变现状表示强烈“反对”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fifa_resign" target="bbc-mirror">巴拿马文件：国际足联一名涉案官员辞职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/04/160406_china_watch_rothschild_qinghua_university" target="bbc-mirror">透视中国：从清华接待“假”罗斯柴尔德谈起</a>
 </h2>
 <p>北京清华大学领导会见了“罗斯柴尔德家族继承人”的冒充者而受到舆论非议，似乎清华接待了货真价实的罗斯柴尔德就没有问题了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160406_fooc_nokia_mobile" target="bbc-mirror">记者来鸿：诺基亚能否上演“王者归来”？</a>
-</h2>
-<p>手机巨无霸诺基亚陨落后如何反思？诺基亚还能重返昔日的辉煌？但是不论怎样，诺基亚改变了芬兰。记者带着这个问题走访芬兰小镇诺基亚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
