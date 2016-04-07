@@ -27,7 +27,7 @@
 </h2>
 <p>史上最大规模的巴拿马文件泄密风暴越滚越大。阿根廷联邦检察官开始着手调查总统马克里涉嫌的金融交易。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160407_lithium_fly_life" target="bbc-mirror">研究：锂可能披露人类老化秘密</a>
 </h2>
