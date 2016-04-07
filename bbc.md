@@ -21,13 +21,13 @@
 </h2>
 <p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_uk_natuional_lottery" target="bbc-mirror">英国彩票创纪录 开出3510万英镑头奖</a>
 </h2>
 <p>英国国家六合彩管理公司目前还没有说明这张中奖金额3510万英镑的彩票是一人独买，还是多人合买，也没有透露奖票在哪里售出。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相承认曾在离岸公司持股</a>
 </h2>
