@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160407_twletter_wong_chi_huey_casecase" target="bbc-mirror">台湾来鸿：浩鼎案卷起的风暴</a>
+</h2>
+<p>台湾中央研究院长翁启惠在立法院教育委员会要求下，发表声明说，他的人生从来没有受此名誉上严峻的挑战，且累及中研院及家人，身心俱疲。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_tw_cabinet" target="bbc-mirror">台新内阁公布首波名单  两岸专家任发言人</a>
 </h2>
 <p>台湾即将执政的民进党星期四（4月7日）公布了首波内阁名单，发言人将是熟稔两岸政经的专家童振源，同时蔡英文的亲戚也入阁。</p>
@@ -87,13 +93,13 @@
 </h2>
 <p>巴拿马文件问题闹得沸沸扬扬，它将在亚洲留下些什么深远影响？BBC亚洲商务记者瓦斯瓦利的观察。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
 </h2>
 <p>连通中国武汉和法国里昂的货运铁路线正式开通运营，令超过1万公里的路程用时缩短至原来的三分之一。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_us_election_pennsylvania_china" target="bbc-mirror">美国大选：希拉里称若当选将敦促中国“严守规则”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_france_spain_wine_protest" target="bbc-mirror">示威者劫车洒红酒 西班牙召见法国大使</a>
 </h2>
 <p>西班牙农业生产组织说，五辆西班牙葡萄酒货车在法国南部边境城市勒布卢遭到攻击，成千上万升葡萄酒被排放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_g7_china_sea" target="bbc-mirror">广岛G7外长会议拟表态“反对”南海军事化</a>
-</h2>
-<p>在日本广岛举行的七国集团外长会议将发表文件，首次对中国在南海推进军事基地化表示关切，并对单方面改变现状表示强烈“反对”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
