@@ -27,7 +27,7 @@
 </h2>
 <p>史上最大规模的巴拿马文件泄密风暴越滚越大。阿根廷联邦检察官开始着手调查总统马克里涉嫌的金融交易。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160407_lithium_fly_life" target="bbc-mirror">研究：锂可能披露人类老化秘密</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_blog_panama_papers_asia" target="bbc-mirror">观察：巴拿马文件风暴　亚洲如何自处？</a>
 </h2>
