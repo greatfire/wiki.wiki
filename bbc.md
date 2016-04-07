@@ -57,7 +57,7 @@
 </h2>
 <p>来自中国的报道说，因为停产并且裁员引发不满抗议的国丰钢铁，工人们下一步的维权行动“被迫停摆”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
 </h2>

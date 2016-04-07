@@ -32,13 +32,13 @@
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinafirewall/" target="nyt-mirror">中国“防火长城”屏蔽了它的缔造者</a>
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160407/c07chappatte/" target="nyt-mirror">欧洲把移民包袱推给土耳其（漫画）</a>
 </h2>
@@ -50,13 +50,13 @@
 </h2>
 <p>流亡德国的中国作家廖亦武接受采访，谈论自己为什么会在监狱里开始创作一部文革小说，小说中的大胆性爱描写背后的寓意，文革期间的西藏，以及对习近平搞个人崇拜的看法。                Courtesy of Zhifeng Liao                流亡德国的中国作家廖亦武                                    Courtesy of Ali                    2014年3月，柏林，刘霞攝影展上的廖亦武。                    1966年文革伊始。庄子归17岁。为了上北京接受伟大领袖毛主席的接见，他第一个上...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160407/c07panamamedia/" target="nyt-mirror">谁公开了巴拿马文件？揭秘调查记者团队</a>
 </h2>
 <p>一条看似不起眼的讯息“对数据感兴趣吗”，引发了全球数百家媒体、约400名记者一年多的调查。他们分析深挖线索、完美地保密协作，最终在全球刮起风暴。                Schmidt/Hase, via European Pressphoto Agency                巴先·欧伯马尔（左）与弗雷德里克·奥尔伯迈尔，二人是《南德意志报》的记者，在一年多以前开始调查“巴拿马文件”。                把世界上的有钱人和有权人与一家兜售空壳公司和境外银行账户的神秘巴拿马律师事务联系起来的好几百万份私人金融文件的泄漏，开始于一年多前德国一家报纸收到的一位匿名举报者...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160406/c06chinamedia/" target="nyt-mirror">澎湃新闻上线英文版，没有“任务”只讲“故事”</a>
 </h2>
