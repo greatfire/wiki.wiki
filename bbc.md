@@ -21,7 +21,7 @@
 </h2>
 <p>巴拿马将成立一个国际专家小组，帮助提高离岸金融业的透明度。之前巴拿马一个法律服务公司大量文件被泄露，显示其许多客户避税和逃避制裁。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160407_fooc_jp-woman_of_the_sea" target="bbc-mirror">记者来鸿：“海女”和“忍者”能否振兴日本经济？</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
 </h2>

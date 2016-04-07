@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRCk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国是如何成为避税天堂？</a>
 </h2>
