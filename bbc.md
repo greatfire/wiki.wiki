@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_us_election_pennsylvania_china" target="bbc-mirror">美国大选：希拉里称若当选将敦促中国“严守规则”</a>
+</h2>
+<p>美国民主党总统候选人希拉里周三于宾夕法尼亚州拉票时，大力抨击中国，并指假如她成为美国总统，中国必须“严守规则”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_france_outlaw_paying-for-sex" target="bbc-mirror">法国通过新法案：“罚嫖不罚娼”</a>
 </h2>
 <p>法国通过一项新法案，将嫖客处以最高3750欧元的罚款。这项新法案将取代2003年开始执行的、对卖淫者进行处罚的旧法案。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>西班牙农业生产组织说，五辆西班牙葡萄酒货车在法国南部边境城市勒布卢遭到攻击，成千上万升葡萄酒被排放。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_g7_china_sea" target="bbc-mirror">广岛G7外长会议拟表态“反对”南海军事化</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>国际足联的一位发言人说，“我们可以证实，达米亚尼已经辞去了他作为独立的国际足联道德委员会审判庭成员的职务。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_uefa_search" target="bbc-mirror">巴拿马文件：瑞士警察搜查欧足联办公室</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_china_myanmar_talk" target="bbc-mirror">王毅：中国有信心解决与缅甸的经济纠纷</a>
 </h2>
 <p>中国外交部长王毅星期三（4月6日）表示，中国有信心通过与缅甸举行友好会谈来解决双方的经济纠纷。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/04/160406_china_watch_rothschild_qinghua_university" target="bbc-mirror">透视中国：从清华接待“假”罗斯柴尔德谈起</a>
-</h2>
-<p>北京清华大学领导会见了“罗斯柴尔德家族继承人”的冒充者而受到舆论非议，似乎清华接待了货真价实的罗斯柴尔德就没有问题了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
