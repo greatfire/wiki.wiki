@@ -17,6 +17,140 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRXc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国外长施泰因迈尔周四启程访华</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德国外交部消息，施泰因迈尔首站访问北京，举行政治会晤，并为一个有关能源转型的展览揭幕。周六（4月9日），施泰因迈尔将前往湖南长沙访问。此次亚洲之行的最后一站是在日本广岛，他将出席七国集团外长会议。下周一返回德国。</p>
+<p>
+施泰因迈尔在北京的日程包括与中国总理李克强、国务委员杨洁篪、外长王毅会晤。据中国官方新华社消息，两国外长将举行第二轮外交与安全战略对话。二人将就加深具体领域的双边合作以及国际政治的诸多议题交流意见。德国外交部网站消息称，德中在许多方面展开合作，包括阿富汗和平进程中的措施。去年12月，两国外长在柏林主持首轮外交与安全战略对话。</p>
+
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18932311">
+<div class="mediaItem" data-media-id="18932311">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2015/bchi151221_001_dc_03v_sd.mp4"><input type="hidden" name="file_duration" value="85"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="圣诞市场上的外交"><input type="hidden" name="media_id" value="18932311"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi151221_001_dc_03v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">01:25</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>圣诞市场上的外交</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18932311">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HR9r%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4+http%3A%2F%2Fdw.com%2Fp%2F1HR9r%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Weibo-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Renren-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Digg-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1HR9r</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>圣诞市场上的外交</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>周五，施泰因迈尔还将在北京为一个有关德国能源转型的展览揭幕。德国外交部称，德国的能源政策受到国际关注。德国决定提高能效、扩大可再生能源、退出核能，在该领域为世界领先国家。</p>
+<p>
+该展览由德国外交部主办，介绍自1970年代石油危机以来德国能源政策上的重要里程碑。该展览将在世界许多城市巡回展出。德外交部强调，北京作为展览的首站，突显中国在国际能源政策中的重要性。中国是全球最大的能源消耗国、生产国和进口国。</p>
+<p>
+周日（4月10日），施泰因迈尔将飞往广岛，出席G7外长会议。议题包括叙利亚冲突、乌克兰局势以及反恐斗争等。上次G7外长会议在德国吕贝克举行。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRWi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州内政部曾试图“操纵”警方报告？</a>
 </h2>
 <p>
@@ -43,7 +177,7 @@
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRPn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲人每年花240亿购买毒品</a>
 </h2>
@@ -957,85 +1091,6 @@ rechts
 艾希勒还表示，警察必须应该可以通过法律途径解决袭警问题。他说："如果一群足球球迷一块在那里喊：'不让我们进场，我们就干掉一个条子。'那么法律在这种时候就该出面了。"他希望在证据充足清晰的情况下，法庭能够做出公正的判决。</p>
 <p>
 很多时候受到委屈的公务员向上级投诉时，得到的回应往往是："你别老哭丧个脸！"这些受了辱的公务员如果抱怨，还常常被看作是"废物"、"怂包蛋"。德国法定意外事故保险公司负责人布洛伊尔（Joachim Breuer）说："侮辱同样也是不可接受的。"该保险公司一年下来需要解决16000个事故案例，现在已经到了对侮辱袭击公务员"零容忍"的时刻了。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQ4L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">强迫卖淫：皮条客和买春者也有罪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦政府希望加大力度打击人口贩子和强迫卖淫行为。内阁将通过司法部提交的一份法律草案，以此贯彻实施欧盟的相关规定。根据这份草案，今后如果买春者在"明知对方因为个人或经济方面的困境，或者因为生活在其他国家而孤立无援，却加以利用"，与对方进行性交易，那么就将面临法律惩处。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%80%A7%E5%B7%A5%E4%BD%9C%E8%80%85%E7%8E%B0%E7%8A%B6/a-18492706" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国性工作者现状</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>1975年6月2日，大约100多名妓女占领了法国里昂的一所教堂，以抗议当局和社会对性工作者的刁难。此后，6月2日就被定为国际性工作者日，以唤起对性工作者问题的关注。那么，德国的性工作者状况又如何呢？ (02.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%AE%E4%BC%9A%E9%80%9A%E8%BF%87%E6%96%B0%E6%B3%95%E6%A1%88%E5%8D%96%E6%B7%AB%E6%97%A0%E7%BD%AA-%E5%AB%96%E5%A8%BC%E5%8F%97%E7%BD%9A/a-18515209" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国议会通过新法案：卖淫无罪 嫖娼受罚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为打击卖淫业，法国议会通过了一项惩罚嫖客的法案。该法案引发性工作者、援助机构以及各界名人的批评。 (13.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B7%A8%E6%80%A7%E5%88%AB%E6%80%A7%E5%B7%A5%E4%BD%9C%E8%80%85%E4%BA%B2%E8%BF%B0%E5%B9%BF%E5%8F%97%E6%AD%A7%E8%A7%86-%E6%9C%80%E6%80%95%E8%AD%A6%E5%AF%9F/a-18212879" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国跨性别性工作者亲述：广受歧视 最怕警察</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“跨性别性工作者”背负多重“污名”，根据最新的一份报告，他们是当今中国最弱势和最受边缘化群体之一。作为这个群体中一员的章百之向德国之声叙述了Ta的经历。 (26.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%9A%E7%84%A6%E6%AC%A7%E6%B4%B2%E6%80%A7%E4%BA%A7%E4%B8%9A/a-17423954" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">聚焦欧洲性产业</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着东莞性产业成为中国官媒报道焦点，中国是否应该让卖淫嫖娼从灰色地带走向合法也引起更多讨论。在这个问题上，欧洲各国有怎样的态度呢？
-(11.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%90%E4%BA%86%E6%AC%A7%E6%B4%B2%E5%A4%A7%E5%A6%93%E9%99%A2%E4%B8%8A-%E5%8D%96%E6%B7%AB%E5%90%88%E6%B3%95-%E6%94%B6%E5%85%A5%E5%8F%AF%E8%A7%82/a-17043514" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国成了"欧洲大妓院"（上）- 卖淫合法 收入可观</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2002年，德国将卖淫全面合法化，从业人员可以光明正大的入保险、交税。时至今日，德国逐渐成了买春客的天堂，妓院老板暴富，而性工作者却愈加被挤到了社会的边缘。 (25.08.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%90%E4%BA%86%E6%AC%A7%E6%B4%B2%E5%A4%A7%E5%A6%93%E9%99%A2%E4%B8%8B-%E4%B9%90%E5%9D%8F%E6%9F%90%E4%BA%9B%E4%BA%BA-%E8%8B%A6%E4%BA%86%E4%BB%8E%E4%B8%9A%E8%80%85/a-17043515" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国成了"欧洲大妓院"（下）- 乐坏某些人 苦了从业者</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>卖淫在德国合法化后，德国性产业的规模猛增。去年德国发布的一份性产业报告显示，德国登记在册的性从业人员有40万，每天的性交易人次达120万。随着网络的愈发普及，性服务2.0让这一产业更多样，也更难以监管。 (25.08.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>不过，草案中同时规定，如果嫖客在事后举报强迫卖淫行为的话，就将免受处罚。</p>
-<p>
-<b>加强打击人贩子和皮条客</b></p>
-<p>
-假如有人明知对方会被强迫卖淫、从事犯罪活动或器官移植，却依然利用受害者身处困境，将其带到德国，那么此人的行为也将触犯法律。何谓"身处困境"，法律草案中也列举了一些例子：比如对受害者使用暴力、受害者明显身体状态很差或者出于受惊吓的状态。如果出现以上情况，犯罪者将面临最高可达十年的刑期。德国联邦司法部计划中的这一刑法修正案将作为去年3月联邦政府所通过的《性工作者保护法》的补充内容。新的法律同时规定性工作者有义务进行登记，妓院运营者要交纳税款。</p>
-<p>
-但是，基民盟/基社盟议会党团法律事务发言人温克迈尔-贝克（Elisabeth Winkelmeier-Becker）批评称，这份法律草案没有对"拉皮条和剥削性工作者的重要犯罪事实构成"作出改革。社民党法律问题发言人费希内尔（Johannes Fechner）则指出，德国估计有40万女性"在失去人格尊严的情况下遭到剥削利用"。而通过"新版的对贩卖人口行为的精确法律认定"，调查机关现在可以积极有效地打击人贩子，保护妇女。迄今为止，法官在判案的时候经常过于依赖受害者的证词，而后者则往往出于害怕受到暴力对待和报复而不敢说出真相</p>
-<p>
-除了这次有关强迫卖淫的法律修订之外，联邦政府还计划加强对于强迫劳工的刑法处罚。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
