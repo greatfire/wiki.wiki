@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_putin_denied" target="bbc-mirror">巴拿马文件：俄国总统普京驳斥腐败指称</a>
+</h2>
+<p>俄国总统普京否认巴拿马文件“有任何的腐败元素”，并且说他的政敌们试图引起俄国动荡。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160407_press_review" target="bbc-mirror">英媒：中共高层家人涉及“巴拿马文件”</a>
 </h2>
 <p>周四，英国主要媒体继续关注中国官员家人涉及所谓“巴拿马文件”，另外还有几天前的“防火墙之父”翻墙。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>当中国国营媒体对“巴拿马文件”继续噤若寒蝉之际，境外华文媒体纷纷指出香港在事件中的重要角色。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_iceland_names_pm_replacement" target="bbc-mirror">巴拿马文件：冰岛任命总理接任人选</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_taiwan_passport_stickers" target="bbc-mirror">台湾修法 护照封面“台湾国”贴纸不违法</a>
 </h2>
 <p>台湾立法院审查护照条例，三读通过删除“施行细则”里的涂改范围，往后贴“台湾国贴纸”等将不违法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_smart_app_office" target="bbc-mirror">视频：用智能手机控制的未来办公空间</a>
-</h2>
-<p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
