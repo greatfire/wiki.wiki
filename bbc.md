@@ -33,7 +33,7 @@
 </h2>
 <p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_panama_papers_china_capital_outflows" target="bbc-mirror">巴拿马文件：中国资金是如何逃到海外？</a>
 </h2>
