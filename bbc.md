@@ -27,7 +27,7 @@
 </h2>
 <p>法国通过一项新法案，将嫖客处以最高3750欧元的罚款。这项新法案将取代2003年开始执行的、对卖淫者进行处罚的旧法案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_iceland_names_pm_replacement" target="bbc-mirror">巴拿马文件：冰岛任命总理接任人选</a>
 </h2>
