@@ -45,7 +45,7 @@
 </h2>
 <p>历史上最严重的一次避税问题文件泄漏，但是很多人都有疑问，为什么至今只有很少的美国人牵涉其中？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_france_spain_wine_protest" target="bbc-mirror">示威者劫车洒红酒 西班牙召见法国大使</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国际足联的一位发言人说，“我们可以证实，达米亚尼已经辞去了他作为独立的国际足联道德委员会审判庭成员的职务。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_uefa_search" target="bbc-mirror">巴拿马文件：瑞士警察搜查欧足联办公室</a>
 </h2>
