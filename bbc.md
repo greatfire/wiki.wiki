@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_eu_referendum_govt_leaflets" target="bbc-mirror">欧盟公投：英政府耗资数百万宣传留在欧盟好处</a>
+</h2>
+<p>英国政府预计将耗资900万英镑，印发手册然后把它们发送到所有英国家庭，阐述为什么英国应该留在欧盟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_china_communist_party_xi_jinping" target="bbc-mirror">习近平宣布从严治党 加强基层党组织</a>
 </h2>
 <p>中国国家主席习近平宣布在执政的中国共产党内展开重申马克思主义的重要性的运动。BBC记者认为，这是中共在强调习近平是整个国家的中心的努力。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>巴拿马将成立一个国际专家小组，帮助提高离岸金融业的透明度。之前巴拿马一个法律服务公司大量文件被泄露，显示其许多客户避税和逃避制裁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160407_fooc_jp-woman_of_the_sea" target="bbc-mirror">记者来鸿：“海女”和“忍者”能否振兴日本经济？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
 </h2>
 <p>巴拿马文件显示英国首相卡梅伦家族的人涉嫌在海外隐藏财产后，英国首相府被迫就卡梅伦的个人财务状况进一步做出澄清。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160406_diabetes" target="bbc-mirror">致命的糖尿病正向人类发动“无情进攻”</a>
-</h2>
-<p>世界卫生组织说，世界正面对糖尿病的“无情进攻”，几乎每11个成年人中就有一个染上糖尿病。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
