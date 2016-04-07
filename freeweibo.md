@@ -60,7 +60,7 @@
 </h2>
 <p>//@无悔今生1995:在民主宪政体制下是有力，可是在独裁专制下却是另外一回事。<br><br>RE: 【冰岛总理宣布辞职 被曝涉嫌用海外公司隐藏资产】因为被爆涉嫌利用海外公司隐藏资产，冰岛总理京勒伊格松受到各方批评，在“坚守”两天之后，于5日宣布辞职，成为丑闻曝光后受影响的第一张多米诺骨牌。看来，媒体的力量不容小视，不知道哪一国的谁还会跟着倒下？<br><img src="http://ww1.sinaimg.cn/large/562f4083gw1f2nb28a3dhj20j60d4adf.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961541495492678" target="freeweibo-mirror">//@高小曜://@不吸烟的男人11: //@柳梢上的明月:…</a>
 </h2>
@@ -126,7 +126,7 @@
 </h2>
 <p>SPAM 丫头，记得活得漂亮~[心]<br><img src="http://ww1.sinaimg.cn/large/d7eb27e2gw1f2na13fhvdj20c811wq6t.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3961442996624989" target="freeweibo-mirror">SPAM 【带路调研】扼守海上丝绸之路要冲 海南肩头任务重 …</a>
 </h2>
