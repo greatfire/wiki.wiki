@@ -17,6 +17,107 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRG3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">真正的丑闻是如何诞生的？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）数天来，巴拿马丑闻潜入国际公众视线。一个
+对通过巴拿马某金融服务公司运作的众多离岸公司的大量数据进行了评估，揭露了全球许多政要明星逃税的秘密。离岸公司并不违法，但是，如果
+<a href="http://dw.com/zh/%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8%E4%B8%8D%E8%BF%9D%E6%B3%95%E4%BD%86%E6%B6%89%E5%AB%8C%E8%BF%9D%E6%B3%95/a-19164279">离岸公司</a>被用于逃税或者洗白犯罪所得的黑钱，那它就是非法的了。虽然现在还没有证据表明这些离岸公司的非法性，但到处都已将该事件称为一起丑闻。</p>
+<p>
+但是，丑闻到底怎么定义的呢？本周四起，来自全球各地的学者在德国南部小城班贝格（Bamberg)参加堪称首次的国际丑闻学会议。</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19171023/19166803" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19166803_404,00.jpg" alt="Dr. André Haller " title="班贝格大学通讯问题专家安德烈·哈勒（ André Haller）"></a>
+<p>班贝格大学通讯问题专家安德烈·哈勒（ André Haller）</p>
+</div>
+<p>主办者之一安德烈·哈勒（ André Haller）是班贝格大学的通讯专家。他说："许多把某一事件丑闻化的努力最后都没有成功。"他说，一个真正的丑闻需要三个特征：首先是在法律或者道德上越界。第二是被公之于众，或者是被揭露或者是有意识地公布。最后就是公众的愤怒。巴拿马文件事件已经满足前两个特征，而公众是否对此表示出足够的愤怒尚有待观察。</p>
+<p>
+<b>丑闻的正面影响</b></p>
+<p>
+学者们认为，目前的趋势时，人们更经常、更轻意地将一个事件称为丑闻。哈勒表示，如果过于频繁，那么就为出现习以为常的现象。有朝一日，人们根本都不会感到愤怒了。比如斯诺登事件中，民众中表现出的愤怒远远不及媒体的愤怒。丑闻原本应该产生积极的效应：哈勒"真正的丑闻对一个社会来说是一个积极信号，因为它指出了错误。如果不公之于众，那就糟糕了。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19171023/18596862" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18596862_404,00.jpg" alt="Schweiz Sepp Blatter wird bei Pressekonferenz mit Geldscheinen beworfen" title="国际足联不断爆出丑闻"></a>
+<p>国际足联不断爆出丑闻</p>
+</div> <p>
+通讯问题研究者认为，丑闻的形式也能让人们了解社会的变化。"丑闻是当前价值观的晴雨表。"上个世纪60年代，电视上出现裸露的镜头或者谈论堕胎都会引起轰动，如今这些都不再是什么丑闻了。某一事件是否会成为丑闻，还取决于文化背景。比如，美国人对政治和性的态度就和欧洲人不同。媒体也扮演着重要角色。媒体也会从人们关注度提高中受益。一些小报就会有意夸大其辞。比如不用文学写作者称呼某人，而是称其为丑闻名人。</p>
+<p>
+<b>社交媒体的影响</b></p>
+<p>
+在丑闻研究会议上，３８岁的汉堡媒体研究者斯蒂芬·布卡哈德（Steffen Burkhardt)尤其谈到了他对因特网和社交媒体的研究结果。他说，如果某一观点像病毒般在网上传播，当事人就不能像以前那么容易做出反应。他对德新社表示，"以前人们在消息公布前还有机会对可能的反响做准备。今天人们却不再有这样的时间。而我们的社会还完全没有意识到，通过数字化途径，每个人都可能成为丑闻的主角，不管你是不是名人。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IRFW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟计划制定统一避难法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）过去几天，在布鲁塞尔，不同媒体收到欧盟委员会的若干内部文件。文件内容显示，欧委会将建议各成员国同意对避难申请程序实现"集中化"、由欧盟机构负责做出对避难申请的决定，视其为优化欧盟融入政策的一条途径。不过，4月6日的欧委会布鲁塞尔周会结束后，有关方面却不再提这些建议了。　</p>
+<p>
+全部28个成员国的相关磋商进展缓慢，欧委会建议文件中的这一最棘手提法被删去。</p>
+<p>
+德国基社盟欧盟议员费贝尔（Markus Ferber）在接受德国之声采访时表示，欧委会不会提出类似建议，否则，实在是冒险之举。他指出，若真的在欧盟层面设置这么一个庞大机构，那就太荒唐了。费贝尔在欧盟议会中代表保守派阵营负责移民政策。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170990/19167283" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19167283_404,00.jpg" alt="Italien Flüchtlinge aus Libyen gerettet" title="难民进入意大利（2016.3.16）"></a>
+<p>难民进入意大利（2016.3.16）</p>
+</div> <p>
+<b>两种方案</b></p>
+<p>
+欧委会副主席蒂默曼斯（Frans Timmermans）和欧委会移民事务委员阿夫拉莫普洛斯（Dimitris Avramopoulos）均意识到，在决定收容谁、拒绝谁的问题上，各成员国不会放弃本国主权。所以，两人在周会上只介绍了他们认为可行的两个方案，作为与各成员国内政部长讨论的基础。相关讨论将持续至今夏。这两个方案是：</p>
+<p>
+方案一：</p>
+<p>
+基本保持现状。俗称的"都柏林规定"继续有效，同时增设紧急机制，以应不测。根据这一方案，避难申请人抵达的第一个国家独自负责审批程序。目前，希腊和意大利通常是这"第一个国家"。其它成员国，例如奥地利或德国，可以将此前在希腊或意大利逗留过的难民送回这两个国家。而只有在希、意两国因难民涌入数量过于庞大而难以招架时，其它成员国方有责任，收容避难申请者。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170990/19162000" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19162000_404,00.jpg" alt="Griechenland Lesbos Proteste gegen Rückführung von Migranten in die Türkei" title="希腊莱斯沃斯岛上难民拒绝被送回土耳其（2016.4.4）"></a>
+<p>希腊莱斯沃斯岛上难民拒绝被送回土耳其（2016.4.4）</p>
+</div> <p>
+<b>方案二：</b></p>
+<p>
+取消"都柏林规定"。按欧委会副主席蒂默曼斯的解释，欧盟将修改相关条件，确定，哪个成员国对哪一个避难申请人负责，"从而，按照一种确定的分配标准，一开始就明确某国责任"。这一方案以所有成员国的团结精神为先决条件。意大利和希腊赞同此方案。德国可以接受名额分配制，但目前仍强调要严格执行都柏林规定。所有成员国都试图将对难民和避难申请人的责任推给希腊以致土耳其。这其实也是欧盟-土耳其经由爱琴海遣返难民协议的核心所在。</p>
+<p>
+<b>老建议　新启动</b></p>
+<p>
+欧委会副主席蒂默曼斯明确指出，他个人看好第二种方案。他表示，"依照目前的情况，都柏林体系极不完善，无法运作"。欧盟移民事务委员阿夫拉莫普洛斯强调，欧委会今天作为思考文件拿出来交付讨论的其实就是去年5月欧委会"移民议事日程"中包含的同样的建议。这些建议的核心也就是在全部28个成员国中实现避难审批程序及申请人条件一体化。两名欧委会委员均抱怨说，尽管它已在原则上获得批准，但并非在所有成员国中都得到贯彻。同样在去年夏季作出的关于将难民从希、意两国分配至其它成员国的决定也未能有效履行。原定分配最多16万难民，迄今只分配了1100名。阿夫拉莫普洛斯近乎沮丧地承认，"成员国缺乏相关政治意愿"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170990/19101326" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19101326_404,00.jpg" alt="Ankunftszentrum Trier Deutschland Registrierung Datenaufnahme BAMF" title="德国特里尔市难民登记处"></a>
+<p>德国特里尔市难民登记处</p>
+</div>
+<p>蒂默曼斯更发出强烈呼吁。他提醒道，即使是为了自己，欧盟也应克服难民危机。他指出，迄今，不论是德国还是巴尔干路线沿线国家的单独行动，都导致欧盟更为分裂。他称，所有各方迄今能取得一致的唯一"欧洲解决办法"就是将责任转移到土耳其去，这一解决办法目前正在爱琴海实施。他强调，"我们必须确保，需要保护的人们能得到这样的保护，而无须把自己的生命交到人口走私犯罪分子手上"。</p>
+<p>
+欧盟议员费贝尔在接受德国之声的采访时发出呼吁，在各成员国中协调避难审批程序，前提是，布鲁塞尔不摆出老板架势。他强调，必须思考，面对同样的群体，何以在各成员国中的认证率会大不相同，解决途径不应是"全然一致和集中化"，而是相互间的"更好协调"。</p>
+<p>
+欧委会副主席蒂默曼斯认为，尽管困难重重，人们仍应想到未来，目光应超越眼下的希腊难民危机。他警告说，问题不会消失不见，欧盟还要长期共同与之打交道，"相关挑战将继续存在"。</p>
+<p>
+<em>使</em><em>用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRFg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"巴拿马文件"：巴拿马人怎么看？</a>
 </h2>
 <p>
@@ -66,7 +167,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IREz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">侮辱外国首脑 德讽刺节目主持人面临官司</a>
 </h2>
@@ -1024,92 +1125,6 @@ rechts
 缅甸民主联盟组建的新政府于3月30日成立，昂山素季兼任外交部、总统府部、教育部、电力和能源部４个部的部长。去年6月，昂山素季访问了中国，并与习近平会晤。</p>
 <p>
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜可能已具备核武器小型化能力</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E8%AF%95%E5%B0%84%E8%87%B3%E5%B0%91%E4%B8%80%E6%9E%9A%E4%B8%AD%E7%A8%8B%E5%AF%BC%E5%BC%B9/a-19126154" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜试射至少一枚中程导弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国军方称，朝鲜周五早晨从其国土西部试射中程弹道导弹，后落入日本海。相关海域位于日本防空识别区内，东京对此试射行动表示谴责。 (18.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%A0%B8%E5%BC%B9%E5%A4%B4%E7%88%86%E7%82%B8%E8%AF%95%E9%AA%8C/a-19116870" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩称将进行核弹头爆炸试验</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据朝中社周二消息，金正恩日前表示，朝鲜将很快试爆核弹头，并试射能够搭载核弹头的弹道导弹。自两周前联合国宣布扩大对朝鲜制裁后，该国已经连续多次作出激烈反应。 (15.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E9%80%9A%E8%BF%87%E5%88%B6%E8%A3%81%E9%9A%94%E6%97%A5-%E6%9C%9D%E9%B2%9C%E5%8F%91%E5%B0%84%E7%9F%AD%E7%A8%8B%E5%AF%BC%E5%BC%B9/a-19088772" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国通过制裁隔日 朝鲜发射短程导弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在联合国通过加强对朝鲜制裁力度的制裁决议的数小时后，朝鲜周四向东海发射了数枚短程导弹。此举被视为是对联合国制裁决议的抗议。 (03.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%A7%B0%E6%B0%A2%E5%BC%B9%E8%AF%95%E9%AA%8C%E6%88%90%E5%8A%9F-%E5%90%84%E5%9B%BD%E7%82%B8%E5%BC%80%E4%BA%86%E9%94%85/a-18962603" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜称氢弹试验成功 各国“炸开了锅”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 朝鲜6日宣布首次成功进行氢弹试验后，中国表示未被提前告知，将传唤朝鲜大使。虽然消息尚未被各方证实，日、韩、德、美、英、法、俄，以及欧盟和北约皆作出回应。 (06.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> (德国之声中文网)这名不愿透露姓名的韩国官员称，朝鲜今年初进行了第四次核试验之后，韩国方面对其核能力进行了重新评估；"我们认为，朝鲜已经具有将核弹头小型化的能力，可以将其装载在'劳动'(Rodong又译'芦洞')中程弹道导弹上。"这名熟悉韩国评估过程的官员还表示，朝鲜方面是否会发射载有核弹头的导弹，则完全是政治决定。</p>
-<p>
-该官员还指出，"劳动"导弹可以携带1吨重的载荷飞行2000公里。这一射程已经能够覆盖韩国全境、日本大部，以及俄罗斯、中国的一部分国土。</p>
-<p>
-朝鲜领导人金正恩今年3月曾经对外界称，
-<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%A0%B8%E5%BC%B9%E5%A4%B4%E7%88%86%E7%82%B8%E8%AF%95%E9%AA%8C/a-19116870">朝鲜已经具备了核武器小型化能力</a>，可以将核弹头装载在弹道导弹之上。不过，当时外界尚无法证实金正恩说法的可靠性。</p>
-<p>
-而此次透露消息的韩国官员也说，目前并没有直接证据表明朝鲜已经成功地将核弹头装载在弹道导弹之上。该官员拒绝透露韩国方面此轮评估究竟进行了哪些变更。</p>
-<p>
-美国国防部发言人戴维斯(Jeff Davis)在周二的新闻通气会上表示，美国已经注意到朝鲜声称具有此项能力，"我们也必须先采信这一说法；但是我们还没有看到朝鲜展示这样的导弹，所以我们没有必要赞同韩国方面的评估结果。不过我们也确实将他们所说的认定为一个威胁，需要认真对待。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19165801/19031779" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19031779_404,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="今年2月，朝鲜试射了一枚弹道导弹/火箭"></a>
-<p>今年2月，朝鲜试射了一枚弹道导弹/火箭</p>
-</div> <p>
-就在今年1月初，朝鲜进行了该国第四次核试验。此后，该国又陆续试射了多种型号的导弹。联合国安理会今年3月初全票通过了新一轮对朝制裁协议。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPtg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国：中国不能老拿“不干涉内政”说事儿</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）正在中国访问的德国联邦议会外交委员会主席吕特根（Norbert Röttgen）表示，中国在解决像叙利亚冲突这样的危机当中，应该扮演更大的角色。这位与德国总理默克尔同属基民盟党(CDU)的外交官员表示，对于一个联合国安理会的常任理事国来说，"应该更加在中东地区有所作为"。</p>
-<p>
-吕特根认为，中国应该和俄罗斯展开对话，"并清楚地表明，叙利亚领导人阿萨德不是稳定的保障。"他明确指出，中国必须应该承担起更多的责任，不能躲在"不干涉内政"的基本原则之后。罗特根声称，他在和中国政界交流的过程中，已经明确指出德国对一个联合国安理会成员国家抱有怎样的期望。</p>
-<p>
-德国联邦议会外交委员会的成员们也看到，国际社会对中国的期望值越来越高，同时经济降温给中国内政所带来的挑战也越来越大。该委员会与中共中央对外联络部、外交部和人大的相关官员进行了会晤，话题涉及朝鲜和南中国海局势。本周五，德国外长施泰因迈尔（Frank-Walter Steinmeier）将对中国进行正式访问。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
