@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时警方发布机场恐袭第三名疑犯视频</a>
+</h2>
+<p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_uk_natuional_lottery" target="bbc-mirror">英国彩票创纪录 开出3510万英镑头奖</a>
+</h2>
+<p>英国国家六合彩管理公司目前还没有说明这张中奖金额3510万英镑的彩票是一人独买，还是多人合买，也没有透露奖票在哪里售出。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相承认曾在离岸公司持股</a>
 </h2>
 <p>英国首相卡梅伦说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>英国政府预计将耗资900万英镑，印发手册然后把它们发送到所有英国家庭，阐述为什么英国应该留在欧盟。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_china_communist_party_xi_jinping" target="bbc-mirror">习近平宣布从严治党 加强基层党组织</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_us_election_pennsylvania_china" target="bbc-mirror">美国大选：希拉里称若当选将敦促中国“严守规则”</a>
 </h2>
 <p>美国民主党总统候选人希拉里周三于宾夕法尼亚州拉票时，大力抨击中国，并指假如她成为美国总统，中国必须“严守规则”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_france_outlaw_paying-for-sex" target="bbc-mirror">法国通过新法案：“罚嫖不罚娼”</a>
-</h2>
-<p>法国通过一项新法案，将嫖客处以最高3750欧元的罚款。这项新法案将取代2003年开始执行的、对卖淫者进行处罚的旧法案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_panama_papers_hongkong_" target="bbc-mirror">巴拿马文件：华文媒体强调香港关系密切</a>
-</h2>
-<p>当中国国营媒体对“巴拿马文件”继续噤若寒蝉之际，境外华文媒体纷纷指出香港在事件中的重要角色。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
