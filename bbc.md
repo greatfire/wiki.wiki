@@ -33,7 +33,7 @@
 </h2>
 <p>英国政府预计将耗资900万英镑，印发手册然后把它们发送到所有英国家庭，阐述为什么英国应该留在欧盟。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_china_communist_party_xi_jinping" target="bbc-mirror">习近平宣布从严治党 加强基层党组织</a>
 </h2>
