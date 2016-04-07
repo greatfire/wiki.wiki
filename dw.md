@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRe3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“让中国融入国际安全体系”</a>
+</h2>
+<p>
+<p>
+<strong>德国之声：您认为，眼下中德两国之间最重要的外交安全政治话题有哪些？</strong></p>
+<p>
+<strong>鲁德华</strong>（Moritz Rudolf）：德国和中国都对欧亚地区的政治稳定感兴趣，尤其是在叙利亚和阿富汗。因为这一地区的冲突已经影响到了柏林和北京。</p>
+<p>
+中国和德国都积极参与叙利亚和平会谈。柏林所关注的是造成难民外逃的根本原因，因为德国是难民潮的主要目的地国之一。中国关注中东地区的稳定，只有这样才能继续推行自己的丝绸之路计划。</p>
+<p>
+中国担心，阿富汗内战的激化有可能影响到中国西部少数民族自治区新疆的稳定。所以中国和美国、巴基斯坦都希望阿富汗政府和塔利班展开和平谈判。考虑到德国在兴都库什地区的部署，柏林也希望阿富汗实现和平与稳定。</p>
+<p>
+双方另外一个共同的话题是伊斯兰的恐怖主义，尤其是从叙利亚和伊拉克返回的极端分子所带来的风险。</p>
+<p>
+此外，双方都有兴趣让中国与国际安全体系的联系更加紧密。柏林希望北京能够承担起更多的政治责任，能够更有效地参与到克服全球安全政治挑战的进程中。</p>
+<p>
+中国方面则更加注重自己在不冒太大风险的情况下，被视为安全政策领域的一个负责任的参与者。朝鲜的情况表明，北京有能力承担起安全政策方面的责任。</p>
+<p>
+<strong>德国之声：联手应对伊斯兰恐怖主义带来的威胁能够成为柏林和北京合作的新元素吗？到目前为止，北京在新疆地区打击</strong><strong>"</strong><strong>本国</strong><strong>"</strong><strong>伊斯兰分子的做法引来了许多批评的声音，认为北京是打着反恐的旗号实行压制性的少数民族政策。</strong></p>
+<p>
+<strong>鲁德华</strong><strong>：</strong>如果柏林和北京在商谈有关伊斯兰恐怖主义的话题时，能够绕开新疆问题，就是再好不过的事情了。因为这正是导致过去有关反恐问题的接触以失败而告终的原因。</p>
+<p>
+我认为，未来中国在这个问题上应该更具妥协态度。也就是说，北京不会把合作视为对自己少数民族地区政策的肯定。因为随着对欧亚地区基础设施建设的广泛投资，中国正在进入一个视恐怖主义为一大威胁的地区。中国公民由此可能成为伊斯兰恐怖分子的潜在袭击目标，而这些恐怖分子和新疆的冲突没有什么直接联系。</p>
+<p>
+<strong>德国之声：去年</strong><strong>11</strong><strong>月份，德中在举行了</strong><strong>"</strong><strong>战略对话</strong><strong>"</strong><strong>之后向媒体发表声明称，双方也会就</strong><strong>"</strong><strong>国际法事务</strong><strong>"</strong><strong>以及</strong><strong>"</strong><strong>地区问题</strong><strong>"</strong><strong>展开会谈。这其中也包括东中国海以及南中国地区的冲突。日本作为此次</strong><strong>G7</strong><strong>集团会议的东道主，也是东中国海地区冲突的主要参与方之一。柏林在这其中的定位是怎样的呢？它能够，或者应该扮演什么样的角色呢？</strong></p>
+<p>
+<strong>鲁德华</strong><strong>：</strong>德国应该努力推动通过法律手段解决领土争端。一个能够被冲突各方承认的法庭可以持久地解决领土争端。但北京则更愿意通过双边谈判解决问题。</p>
+<p>
+柏林也有可能在东中国海以及南中国海的冲突中扮演调和者的角色。德国要想被视为重要的调和者，就必须成为冲突中的一方。为此，德国首先可以通过向南中国海海域附近国家提供军武来加大对中国的压力。这样一来，柏林就能成为谈判桌上的一员。在当前局势不断激化的背景下，这不失为一种可能性。</p>
+<p>
+<em>Moritz Rudolf </em><em>是德国墨卡托中国研究中心的研究员，重点课题为中国外交和地缘战略。</em></p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRdL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时检方公布“戴帽男子”新画面</a>
 </h2>
 <p>
@@ -1144,62 +1182,6 @@ rechts
 根据所谓的"居住地限制"规定，普通的避难申请者在等待审批结果期间在德国境内不能完全自由地想去哪儿就去哪儿。在通过审核获得避难权之后，他们才能自由选择居住地。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQ47?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南沙争议岛礁中国新灯塔启用</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国在南海渚碧礁修建的灯塔于周二开始启用。新华社的报道称，中国交通部为此专门举行了仪式并描述该塔道，这是一个圆柱钢筋混凝土结构的建筑，下层基座为八角形。灯塔高度为55米，照明灯的直径为4.5米并配有大型旋转灯器。灯塔夜间发白光，照明距离为22海里，每次照明期为5秒。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%99%BA%E5%BA%93%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%83%A8%E7%BD%B2%E9%9B%B7%E8%BE%BE%E8%AE%BE%E6%96%BD/a-19067021" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国智库：中国可能在南海部署雷达设施</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国智库周一的报告称，最新卫星图片显示，中国可能在有争议的南海岛屿部署了高频雷达系统，而该系统可以显著提高中国对南海地面与空中的监控能力。 (23.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E8%88%9E%E5%8F%B0%E5%8F%88%E6%B7%BB%E6%96%B0%E6%88%8F-%E7%81%AF%E5%A1%94%E4%B9%8B%E5%90%8E%E6%88%96%E6%9C%89%E7%BB%AD%E9%9B%86/a-18775414" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海"舞台"又添"新戏" 灯塔之后或有续集</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国在南中国海有主权争议海域已完成两座灯塔的建设。北京政府昨日宣布了这个消息，并表示还计划建立更多设施。 (11.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E8%88%B0%E5%B7%A1%E5%8D%97%E6%B5%B7-%E6%96%B0%E5%8D%8E%E7%A4%BE%E8%AF%84%E6%9C%89%E4%BA%BA%E6%83%B3%E6%90%9E%E4%BA%8B/a-18807488" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美舰巡南海 新华社评“有人想搞事”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国派遣导弹驱逐舰进入中国人工岛礁附近12海里内水域巡航。中国外交部警告美国不要“无事生非”，并召见了美驻华大使。美方则表示，巡航行动很平常，此事不应影响中美关系。
-(27.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-该报道还写道，灯塔于2015年10月开始动工，"渚碧灯塔的投入使用将有效提升周边水域助航、通航管理及应急搜救能力。"</p>
-<p>
-渚碧灯塔并不是中国在南海争议海域修建的首座灯塔。去年10月，根据新华社的报道，中国交通运输部已在华阳礁举办过华阳灯塔和赤瓜礁灯塔的竣工发光仪式。</p>
-<p>
-渚碧礁位于南中国海西南部，是一座原是天然环礁后经填海而成了人工岛，2015年6月时的测量面积约为4平方公里。它是仅次于美济岛的第二大岛，属于南沙群岛（Spratly，国际上称斯普特拉利群岛）的一部份。渚碧礁处在中国的实际控制之下，但除中国外，台湾、菲律宾和越南均声称对该岛享有主权。</p>
-<p>
-去年10月，美国海军派遣导弹驱逐舰"拉森号"（USS Lassen）巡视南海并穿行中国人工岛礁12海里的区域。华盛顿称此举在于宣示南海自由航行，但中国则称美国"无事生非"，巡航南海为"非法"之行，"是意图制造南海地区军事化的胁迫行动"。</p>
-<p>
-南中国海海域是全球航运的重要通道，每年通过这一海域的货运量高达5万亿美元。此外该地海底富含能源与矿藏，渔业资源也非常丰富。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
