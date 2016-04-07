@@ -209,7 +209,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRWi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州内政部曾试图“操纵”警方报告？</a>
 </h2>
