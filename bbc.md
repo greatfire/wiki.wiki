@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_tw_cabinet" target="bbc-mirror">台新内阁公布首波名单  两岸专家任发言人</a>
+</h2>
+<p>台湾即将执政的民进党星期四（4月7日）公布了首波内阁名单，发言人将是熟稔两岸政经的专家童振源，同时蔡英文的亲戚也入阁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160407_vid_china_money_smurfing" target="bbc-mirror">视频：中国人是如何向海外转移资金的？</a>
 </h2>
 <p>中国是目前世界第二大经济体，但中国经济正在持续放缓。因此，一些中国公民感到紧张，人们正在通过各种手段设法把钱存到海外。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_japan_g7_china_sea" target="bbc-mirror">广岛G7外长会议拟表态“反对”南海军事化</a>
 </h2>
 <p>在日本广岛举行的七国集团外长会议将发表文件，首次对中国在南海推进军事基地化表示关切，并对单方面改变现状表示强烈“反对”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fifa_resign" target="bbc-mirror">巴拿马文件：国际足联一名涉案官员辞职</a>
-</h2>
-<p>国际足联的一位发言人说，“我们可以证实，达米亚尼已经辞去了他作为独立的国际足联道德委员会审判庭成员的职务。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
