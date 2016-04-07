@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160407_press_review" target="bbc-mirror">英媒：中共高层家人涉及“巴拿马文件”</a>
+</h2>
+<p>周四，英国主要媒体继续关注中国官员家人涉及所谓“巴拿马文件”，另外还有几天前的“防火墙之父”翻墙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_eu_referendum_govt_leaflets" target="bbc-mirror">欧盟公投：英政府耗资数百万宣传留在欧盟好处</a>
 </h2>
 <p>英国政府预计将耗资900万英镑，印发手册然后把它们发送到所有英国家庭，阐述为什么英国应该留在欧盟。</p>
@@ -47,6 +53,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_blog_panama_papers_asia" target="bbc-mirror">观察：巴拿马文件风暴　亚洲如何自处？</a>
+</h2>
+<p>巴拿马文件问题闹得沸沸扬扬，它将在亚洲留下些什么深远影响？BBC亚洲商务记者瓦斯瓦利的观察。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
 </h2>
 <p>连通中国武汉和法国里昂的货运铁路线正式开通运营，令超过1万公里的路程用时缩短至原来的三分之一。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里周三于宾夕法尼亚州拉票时，大力抨击中国，并指假如她成为美国总统，中国必须“严守规则”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_france_outlaw_paying-for-sex" target="bbc-mirror">法国通过新法案：“罚嫖不罚娼”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_smart_app_office" target="bbc-mirror">视频：用智能手机控制的未来办公空间</a>
 </h2>
 <p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_china_tangshan_steel_workers" target="bbc-mirror">唐山国丰钢铁关厂工人维权“被迫停摆”</a>
-</h2>
-<p>来自中国的报道说，因为停产并且裁员引发不满抗议的国丰钢铁，工人们下一步的维权行动“被迫停摆”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160406_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相府为卡梅伦辩护</a>
-</h2>
-<p>巴拿马文件显示英国首相卡梅伦家族的人涉嫌在海外隐藏财产后，英国首相府被迫就卡梅伦的个人财务状况进一步做出澄清。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
