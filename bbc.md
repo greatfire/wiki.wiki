@@ -51,7 +51,7 @@
 </h2>
 <p>你能想象，未来全部用智能手机操控的办公室会是什么样子的吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160406_china_tangshan_steel_workers" target="bbc-mirror">唐山国丰钢铁关厂工人维权“被迫停摆”</a>
 </h2>
