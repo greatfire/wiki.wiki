@@ -32,7 +32,7 @@
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinafirewall/" target="nyt-mirror">中国“防火长城”屏蔽了它的缔造者</a>
 </h2>
