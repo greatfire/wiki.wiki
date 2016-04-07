@@ -63,7 +63,7 @@
 </h2>
 <p>台湾立法院审查护照条例，三读通过删除“施行细则”里的涂改范围，往后贴“台湾国贴纸”等将不违法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160406_vid_smart_app_office" target="bbc-mirror">视频：用智能手机控制的未来办公空间</a>
 </h2>
