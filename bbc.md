@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160407_lithium_fly_life" target="bbc-mirror">研究：锂可能披露人类老化秘密</a>
+</h2>
+<p>英国研究发现，低剂量锂可以延长果蝇的寿命。这一进展可能最终导致延长人类寿命或保持生命健康的新药问世。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160407_twletter_wong_chi_huey_casecase" target="bbc-mirror">台湾来鸿：浩鼎案卷起的风暴</a>
 </h2>
 <p>台湾中央研究院长翁启惠在立法院教育委员会要求下，发表声明说，他的人生从来没有受此名誉上严峻的挑战，且累及中研院及家人，身心俱疲。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_americans" target="bbc-mirror">巴拿马文件：美国人在哪里呢？</a>
 </h2>
 <p>历史上最严重的一次避税问题文件泄漏，但是很多人都有疑问，为什么至今只有很少的美国人牵涉其中？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_france_spain_wine_protest" target="bbc-mirror">示威者劫车洒红酒 西班牙召见法国大使</a>
-</h2>
-<p>西班牙农业生产组织说，五辆西班牙葡萄酒货车在法国南部边境城市勒布卢遭到攻击，成千上万升葡萄酒被排放。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
