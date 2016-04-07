@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRFg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"巴拿马文件"：巴拿马人怎么看？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴拿马用了整一天的时间，来弄清对莫萨克•冯赛卡律所的指责能产生多大的负面影响。目前，该国媒体的评论显示对来自国外的“未判先定罪”的做法很反感。 巴拿马日报La Estrella认为记者调查团的行为是一场针对巴拿马的阴谋，并称“真正卓越的新闻报道”不该拿“巴拿马文件”做标题说事，而是就事论事，写上“莫萨克•冯赛卡文件”。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%98%AF%E5%A6%82%E4%BD%95%E6%88%90%E4%B8%BA%E9%81%BF%E7%A8%8E%E5%A4%A9%E5%A0%82/a-19170818" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国是如何成为避税天堂？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”的披露让世人注意到英属维尔京群岛、塞舌尔共和国、美国内华达州等避税天堂。专家们对于内华达州榜上有名并不意外，并称美国已成为隐藏财富的首选目的地。 (07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%B6%89%E4%BA%8B%E5%BE%8B%E6%89%80%E5%BF%83%E9%87%8C%E4%B9%9F%E8%8B%A6/a-19166189" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> “巴拿马文件”涉事律所心里也苦</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>就在全球政要和名人因卷入“巴拿马文件”而做出各种回应或不回应时，文件的所有者——莫萨克•冯赛卡律所有话要说。另外，最新报道显示，新任国际足联主席的名字也出现在文件中。 (06.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在巴拿马媒体看来，现在国际记者调查机构的做法则是玷污了整个国家的名声。“一个律所怎么能是国家？”该报评论道，“巴拿马共和国从不为腐败行为或贩毒提供保护”，并悉数该国近年来通过的旨在增大金融领域透明度的法律法规。</p>
+<p>
+巴拿马总统瓦雷拉（Juan Carlos Varela）开始同莫萨克•冯赛卡律所拉开距离。该国媒体援引总统的言论道“冯赛卡同政府以及政党都没有关系”，虽然冯赛卡曾任总统顾问，但一个月前因为另一桩公开言论而停止了顾问一职。<br><br>
+然而，巴拿马检察院已宣布对“巴拿马文件”中提到的每一个案子进行调查，彻底弄清其中是否存在违法行为。对此，莫萨克•冯赛卡律所的主人冯赛卡表现的十分淡定并对媒体表示，“我们从未受到控告。”他也认为在当下的喧嚣中巴拿马更多扮演了牺牲品的角色。该律所的律师发表的书面声明写道，“我们是全球化金融与经济世界里负责任的一员。”</p>
+<p>
+该律所认为，巴拿马堪称透明和金融领域卓越管制的先锋。但许多人对复杂的金融体制并不理解。在巴拿马，企业不必为在国外进行的投资和转帐缴纳所得税和资本收益税，恰恰这一点让巴拿马成为了国际投资者特别青睐的国家。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IREz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">侮辱外国首脑 德讽刺节目主持人面临官司</a>
 </h2>
 <p>
@@ -52,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRCk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国是如何成为避税天堂？</a>
 </h2>
@@ -1057,33 +1108,6 @@ rechts
 吕特根认为，中国应该和俄罗斯展开对话，"并清楚地表明，叙利亚领导人阿萨德不是稳定的保障。"他明确指出，中国必须应该承担起更多的责任，不能躲在"不干涉内政"的基本原则之后。罗特根声称，他在和中国政界交流的过程中，已经明确指出德国对一个联合国安理会成员国家抱有怎样的期望。</p>
 <p>
 德国联邦议会外交委员会的成员们也看到，国际社会对中国的期望值越来越高，同时经济降温给中国内政所带来的挑战也越来越大。该委员会与中共中央对外联络部、外交部和人大的相关官员进行了会晤，话题涉及朝鲜和南中国海局势。本周五，德国外长施泰因迈尔（Frank-Walter Steinmeier）将对中国进行正式访问。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IPpn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冰岛总理迫于"巴拿马文件"压力宣布辞职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）泄露各国名人政要亲属财富状况的"巴拿马文件"影响力度继续扩大。冰岛总理贡劳格松（Sigmundur Gunnlaugsson）所属党派周二（4月5日）宣称，该国总理已经宣布辞职。</p>
-<p>
-与贡劳格松同属冰岛进步党的党副主席约翰松（Sigurdur Ingi Johannsson）在接受当地媒体直播采访时表示：“总理已经在进步党议会党团的会议中告知他将辞职，并委任我接替。”</p>
-<p>
-尽管如此，冰岛的在野党仍然希望尽快举行政府换届大选。左翼绿党领导人雅克博斯蒂尔（Katrín Jakobsdóttir）向路透社表示：“非常清楚的是，我们重新举行选举的诉求依然存在。 ”</p>
-<p>
-相关文件显示，贡劳格松和妻子利用一家离岸公司隐藏数以百万计美元的投资。此前，冰岛前总理西于尔扎多蒂（Johanna Sigurdardottir）已经在脸书上发文要求贡劳格松辞职。</p>
-<p>
-“巴拿马文件”涉及各国政要名人，包括俄罗斯总统普京的密友和中国国家主席习近平的家属。另外英国首相卡梅伦的父亲和阿根廷足球明星梅西以及影星成龙都是“巴拿马文件”的所指对象。他们中的许多人也都以坚决的态度否认了相关指责，称自己没有任何违规行为。</p>
-<p>
-<strong>对“巴拿马文件”的反驳</strong></p>
-<p>
-俄罗斯官方的一位发言人表示：“巴拿马文件”的主要目标是“普京、俄罗斯、我们的国家，我们国家的稳定和即将举行的选举，尤其是破坏局势的稳定”。他声称，参与分析“巴拿马文件”的许多记者都曾经是美国国务院、CIA和特勤机构的工作人员。</p>
-<p>
-冰岛总理贡劳格松也否认了有关他在海外隐藏财产的消息。但“巴拿马文件”细节曝光后，他所面临的压力越来越大。周一晚间，有大约12000名民众走上首都雷克雅未克的街头，向议会大楼投掷鸡蛋和香蕉，要求总理贡劳格松下台。这也是冰岛这个人口只有33万人的国家历史上规模最大的抗议活动。参加抗议活动的人数已经得到警方的确认。</p>
-<p>
-离岸金融交易本身并不违法，但它有可能成为隐藏财产避税的工具。另外，犯罪组织还可以通过离岸交易洗钱，并隐藏被违规挪用或在政治上无法说清的财产。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
