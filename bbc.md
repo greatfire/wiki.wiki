@@ -45,7 +45,7 @@
 </h2>
 <p>俄国总统普京否认巴拿马文件“有任何的腐败元素”，并且说他的政敌们试图引起俄国动荡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160407_press_review" target="bbc-mirror">英媒：中共高层家人涉及“巴拿马文件”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>提前退休的干部可提高级别、增加待遇，甚至收入还有可能翻番。一句话，这些提前退休干部所得到的好处可比延迟退休强多了。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_eu_referendum_govt_leaflets" target="bbc-mirror">欧盟公投：英政府耗资数百万宣传留在欧盟好处</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>日本三重县将举行七国集团峰会。政府希望将三重县打造成为国际观光热点，振兴经济。当地传统的“海女”与“忍者”文化，是否能助一臂之力？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_hongkong_mong_kok_riot_court" target="bbc-mirror">香港旺角冲突：十名被告获撤销控罪</a>
 </h2>
