@@ -21,7 +21,7 @@
 </h2>
 <p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_wuhan_lyon_freight_train" target="bbc-mirror">中国武汉至法国里昂货运铁路线开通</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>法国通过一项新法案，将嫖客处以最高3750欧元的罚款。这项新法案将取代2003年开始执行的、对卖淫者进行处罚的旧法案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_panama_papers_hongkong_" target="bbc-mirror">巴拿马文件：华文媒体强调香港关系密切</a>
 </h2>
