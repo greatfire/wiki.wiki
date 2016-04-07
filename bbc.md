@@ -63,7 +63,7 @@
 </h2>
 <p>冰岛执政的联盟政府已任命农业和渔业部长约翰松（Sigurdur Ingi Johannsson）继任总理一职，并宣布在秋季提前举行大选。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_americans" target="bbc-mirror">巴拿马文件：美国人在哪里呢？</a>
 </h2>
