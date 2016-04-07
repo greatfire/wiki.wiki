@@ -32,13 +32,25 @@
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinafirewall/" target="nyt-mirror">中国“防火长城”屏蔽了它的缔造者</a>
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160407/t07mag-warriors3/" target="nyt-mirror">当创投遇上NBA（下）：根据概率行事</a>
+</h2>
+<p>除了团队的先拆再建，莱科布还敢于在人才的选用上拿成功冒险。这种做法在体育界极少出现，然而在风投业却是家常便饭。莱科布算了算牌，并根据概率行事，最终，他赢了。                    Ian Allen for The New York Times                    Joe Lacob.                    当创投遇上NBA（上）：硅谷的篮球迷当创投遇上NBA（中）：打造篮球界的谷歌拥有一支球队是莱科布九岁时就幻想过的事，当时他在故乡马萨诸塞州新贝德福德走进一家男孩俱乐部，人生第一次看到拼花的篮球地板。他是家族的第一个大学生，从加州大学欧文分校...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160407/t07underground/" target="nyt-mirror">巴黎的秘密地下派对是什么样的？</a>
+</h2>
+<p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160407/c07chappatte/" target="nyt-mirror">欧洲把移民包袱推给土耳其（漫画）</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160406/t06caofei/" target="nyt-mirror">中国艺术家曹斐在美国举办回顾展</a>
 </h2>
 <p>广州出身的曹斐是以多媒体作品名扬海外的中国艺术家，擅长用视觉化方式呈现飞速变迁的中国和社会问题。上周，仅37岁的她在纽约现代艺术博物馆举办了个人回顾展。                Bess Adler for The New York Times                现代艺术博物馆PS1分馆正在举办艺术家曹斐的首场美国博物馆回顾展。                                    Vitamin Creative Space                    曹斐的作品《La Town: White Street》。                   ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06xp-panamaqa/" target="nyt-mirror">关于“巴拿马文件”，我们知道些什么</a>
-</h2>
-<p>143名政界人士及其亲友出现在文件名单中，包括俄总统普京的密友；冰岛总理在文件曝光后辞职。泄密律所的客户包括中共政治局八名前任或现任委员，及中国官员的家人。                European Pressphoto Agency                周一，冰岛总理西格门迪尔·戴维·贡劳格松在雷克雅未克向议会致辞。他于周二辞去了总理一职。                本周，全球多家新闻机构根据一家巴拿马律师事务所泄露的一批机密文件发表了报道。文章披露了一些世界上最具权势的人物如何使用在离岸银行设立的账户，隐藏自己的财富或进行避税。据媒体报道，这些“巴拿马文件”中提到了许多...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160406/t06sting/" target="nyt-mirror">美国的“钓鱼执法”：设空壳学校打击签证诈骗</a>
-</h2>
-<p>学生签证诈骗在全美日渐增多，“野鸡大学”以办理签证作为交换，向中印等国学生非法收取费用。美国土安全部在2012年成立空壳学校“北新泽西大学”以诱捕犯罪分子。                Richard Perry/The New York Times                位于新泽西州克兰福德的这栋办公楼用作了北新泽西大学的地址。                表面上，北新泽西大学(University of Northern New Jersey)看似合法。学校有自己的网站，印章上用拉丁文写着“人文、求知、正直”(Humanus，Scientia，Integritas)。网站上还列...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
