@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160408/c08db-chinareserves/" target="nyt-mirror">中国外汇储备五个月来首次增长</a>
+</h2>
+<p>由于美元走弱，中国外汇储备三月结束四连跌，增加103亿美元，资本外流势头暂时被遏止。分析认为今秋G20峰会前人民币不会显著贬值，但风险犹存。                Mark Schiefelbein/Associated Press                位于北京的中国中央银行。对于刺激放缓经济和修复受损金融系统的能力，人们仍保持怀疑。                香港——去年，由于巨额资金开始流出，中国曾让世界各地的股票市场恐慌。估计流出的金额接近1万亿美元，这种流动意味着人们越来越怀疑中国有能力解决其深层次的问题、恢复其作为全球经济增长动力的地位。对北京扭转经济增长放缓、...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinafirewall/" target="nyt-mirror">中国“防火长城”挡住了它的缔造者</a>
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06germanecon/" target="nyt-mirror">中国等新兴市场需求不振，德国经济告急</a>
 </h2>
 <p>德国经济曾经依靠对新兴市场的出口兴旺发达，成为欧洲稳健的基石。但随着中国、中东增长放缓，德国经济也陷入疲软。变化的经济格局也令德国的欧洲霸主地位备受考验。                Gordon Welters for The New York Times                德国艾柯夫采矿技术有限公司的一名工人。该公司主要生产采矿机械，由于新兴市场增长放缓，需求缩减，使得该公司的产品销售量大幅下降。                                    Gordon Welters for The New York Times                  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160406/t06largecruise/" target="nyt-mirror">4000人的海上小社会，这艘邮轮太大了</a>
-</h2>
-<p>这艘邮轮到底有多大？在船上逛一个星期都不会见到一张重复面孔，也足够举办一场“美腿先生”大赛；浴缸像泳池一样深；还有停机坪用来运送尸体；船上甚至每日发行报纸。                Moris Moreno for The New York Times                “挪威巡航线”公司的“挪威遁逸号”邮轮，上有盖伊·哈维绘制的大幅图案。                                    Moris Moreno for The New York Times                    “遁逸号”顶层甲板。                   ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
