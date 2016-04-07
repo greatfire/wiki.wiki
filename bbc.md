@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_china_communist_party_xi_jinping" target="bbc-mirror">习近平宣布从严治党 加强基层党组织</a>
+</h2>
+<p>中国国家主席习近平宣布在执政的中国共产党内展开重申马克思主义的重要性的运动。BBC记者认为，这是中共在强调习近平是整个国家的中心的努力。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_president" target="bbc-mirror">巴拿马文件：巴宣布成立专家小组增加透明</a>
 </h2>
 <p>巴拿马将成立一个国际专家小组，帮助提高离岸金融业的透明度。之前巴拿马一个法律服务公司大量文件被泄露，显示其许多客户避税和逃避制裁。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>法国通过一项新法案，将嫖客处以最高3750欧元的罚款。这项新法案将取代2003年开始执行的、对卖淫者进行处罚的旧法案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_panama_papers_hongkong_" target="bbc-mirror">巴拿马文件：华文媒体强调香港关系密切</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160406_diabetes" target="bbc-mirror">致命的糖尿病正向人类发动“无情进攻”</a>
 </h2>
 <p>世界卫生组织说，世界正面对糖尿病的“无情进攻”，几乎每11个成年人中就有一个染上糖尿病。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160406_press_review_panama" target="bbc-mirror">英媒：巴拿马文件涉及俄中等多国政要</a>
-</h2>
-<p>《独立报》报道说，被曝光的巴拿马文件涉及俄罗斯，乌克兰，中国，阿根廷和其他几个国家的一些重要官员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
