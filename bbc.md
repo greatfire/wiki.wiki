@@ -21,7 +21,7 @@
 </h2>
 <p>中国是目前世界第二大经济体，但中国经济正在持续放缓。因此，一些中国公民感到紧张，人们正在通过各种手段设法把钱存到海外。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_ang_san_suu_kyi_prisoners" target="bbc-mirror">昂山素季：缅甸将释放所有政治犯</a>
 </h2>
@@ -40,6 +40,12 @@
 <p>周四，英国主要媒体继续关注中国官员家人涉及所谓“巴拿马文件”，另外还有几天前的“防火墙之父”翻墙。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160407_coc_china_retired_age" target="bbc-mirror">大家谈中国：原来延迟退休官员也不喜欢？</a>
+</h2>
+<p>提前退休的干部可提高级别、增加待遇，甚至收入还有可能翻番。一句话，这些提前退休干部所得到的好处可比延迟退休强多了。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_eu_referendum_govt_leaflets" target="bbc-mirror">欧盟公投：英政府耗资数百万宣传留在欧盟好处</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>冰岛执政的联盟政府已任命农业和渔业部长约翰松（Sigurdur Ingi Johannsson）继任总理一职，并宣布在秋季提前举行大选。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_americans" target="bbc-mirror">巴拿马文件：美国人在哪里呢？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_fifa_resign" target="bbc-mirror">巴拿马文件：国际足联一名涉案官员辞职</a>
 </h2>
 <p>国际足联的一位发言人说，“我们可以证实，达米亚尼已经辞去了他作为独立的国际足联道德委员会审判庭成员的职务。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160406_panama_papers_uefa_search" target="bbc-mirror">巴拿马文件：瑞士警察搜查欧足联办公室</a>
-</h2>
-<p>在提及前欧洲足联秘书长因凡蒂诺名字的巴拿马法律服务公司莫萨克·冯赛卡文件遭泄露之后，瑞士警察搜查了这个机构的办公室。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

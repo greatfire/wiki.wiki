@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"大众"面临新烦恼</a>
 </h2>
@@ -464,7 +464,7 @@ rechts
 LINK: http://www.dw.de/dw/article/0,,19167884,00.html</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IR8B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷公投否决欧-乌协议         欧盟怀疑论者得势</a>
 </h2>
