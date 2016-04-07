@@ -134,7 +134,7 @@
 </h2>
 <p>世间或许并没有直达幸福的魔法妙方，但依据最近的研究结论与专家建议，我们或许能找到提升幸福感的一些有效方法。请看我们为你总结的幸福九大“法门”......                Beatrice de Gea for The New York Times                                世间或许并没有直达幸福的魔法妙方，但依据最近的研究结论与专家建议，我们或许能找到提升幸福感的一些有效方法。请看我们为你总结的幸福九大“法门”......根据《纽约时报》记者VICTORIA SHANNON的文章编译。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160405/c05db-anbang/" target="nyt-mirror">从安邦放弃收购喜达屋窥探中国海外投资风向</a>
 </h2>
