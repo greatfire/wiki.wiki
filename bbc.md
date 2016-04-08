@@ -21,7 +21,7 @@
 </h2>
 <p>昂山素季与缅甸新政府首次举行内阁会议，宣布将尽快释放所有政治犯。法院宣布，首批69名学生全部获释。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_saudi_egypt_bridge" target="bbc-mirror">沙特与埃及宣布修建红海大桥连接两国</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>金立群承认，亚投行从筹办之初至今，遇到的质疑包括，能否建立起现代治理结构并实现高效管理，会不会抛弃现有的国际标准等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_china_xinjiang_pakistan_deals" target="bbc-mirror">中国新疆企业与巴基斯坦签订二十亿协议</a>
 </h2>
