@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IS45?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥总统涅托将访柏林</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）墨西哥总统涅托下周对德访问，开启两国双庆年活动。他将和德国外长施泰因迈尔共同为玛雅文化展剪彩。</p>
+<p>
+事实上，德国之行不过是墨西哥欧洲亲善循环外交活动的开场：今年，这位墨西哥总统也将与法国一起庆祝伙伴关系年；此前则是英国。不论是气候保护问题还是联合国维和使命，涅托总统都日益注重在国际舞台上现身。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174125/19071598" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19071598_404,00.jpg" alt="Mexiko Angehörige der 43 vermissten Studenten" title="格雷罗纳州大学生失踪事件引发墨西哥国内政治风暴"></a>
+<p>格雷罗纳州大学生失踪事件引发墨西哥国内政治风暴</p>
+</div> 
+<p>
+不过，在国际舞台上与他人握手的同时，涅托总统在国内的政治业绩却遭诟病。据该国《改革报》（Reforma）所作的一项民意调查结果，捏托的民意支持率是1990年代以来历届在职总统中最低的。经济了无增长、石油低价造成国库亏空、政治上几无宁日。新近，格雷罗纳州（Guerrero）Ayotzinapa师范学院43名失踪大学生家属便断然拒绝当局的赔偿金。正如失踪学生家属发言人克鲁兹（Felipe de la Cruz）所说的那样，他们要求得到真正的赔偿-当局说明事实的真相。</p>
+
+<p>
+<b>症结所在</b></p>
+<p>
+据拉美人权委员会（CIDH）提供的数字，自涅托总统2012年就职以来，墨西哥国内共有9.4万多人被杀害；98%的刑事犯罪行为未受法律追究；目前，仍有2.5万人失踪。拉美人权委员会数天前公布了这一数字，警告墨西哥有可能"回落为威权主义"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174125/16772773" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16772773_404,00.jpg" alt="Weltwirtschaftsforum Lateinamerika in Peru 24.04.2013" title="涅托总统希望墨西哥在国际舞台上扮演日益重要角色"></a>
+<p>涅托总统希望墨西哥在国际舞台上扮演日益重要角色</p>
+</div> 
+<p>
+对德国联邦议院绿党议员汉泽尔（Heike Hänsel）来说，墨西哥国家机构本身就是问题的一部分。她因此要求在涅托总统来访期间，公民安全与人权状况必须作为会谈的中心议题之一。</p>
+<p>
+<b>德国冲锋枪</b></p>
+<p>
+德墨两国早已在磋商签署双边安全协议。根据该条约，德国将对墨西哥警方在打击毒品犯罪方面提供支持。不过，这一协议的谈判目前处于冰冻状态，一大原因是，德国黑克勒/科赫（Heckler & Koch）公司制造的一款冲锋枪在2006至2009年期间落入刑事犯罪团伙手中，相关问题迄今未能澄清。鉴于德制冲锋枪也可能曾被用来对付格雷罗纳州Ayotzinapa师范学院的学生，因此，相关案件便更为棘手。</p>
+<p>
+绿党议员汉泽尔因此要求对墨西哥实施全面武器禁运。她认为，也不能签署双边安全协议，"因为，该协议的签署只会使当地冲突加剧，并使本身就是问题组成部分的结构得到强化"。</p>
+<p>
+德国科学与政治基金会副主席迈霍尔德（Günther Maihold）则认为，只要有助于加强法治机制，计划中的两国安全协议便意义重大。他指出，目前，两国间正进行法医学领域的交流，这一交流也是双边安全协议谈判框架内所达成的。这样的合作无可指摘。他说，掌握了必要的知识后，可以通过别的手段获得证据，从而最终能导致减少犯罪率。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174125/18830472" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18830472_404,00.jpg" alt="Mexiko Waffen von Heckler & Koch" title="德制冲锋枪落入墨西哥犯罪团伙事件影响两国关系"></a>
+<p>德制冲锋枪落入墨西哥犯罪团伙事件影响两国关系</p>
+</div> 
+<p>
+<b>经贸关系</b></p>
+<p>
+联邦绿党议员汉泽尔担心，双边经贸议题会成为墨西哥总统此行的中心议题。的确，德国是墨西哥最大的欧盟贸易伙伴国。迄今，在约1700家德国公司眼里，墨西哥颇具吸引力。那里，劳动力明显要便宜的多，而由于墨西哥和美国签署有自贸区协议，德国产品可以在无关税条件下进入世界上最大市场之一。</p>
+<p>
+德国科学与政治基金会副主席麦恩霍尔德指出，此外，鉴于墨西哥所具有的越来越大的国际分量，该国对德国也具有重要战略意义。他指出，正如中国、印度和南非一样，墨西哥在致力于南南合作的国家和传统的工业化国家之间扮演着中间人角色。对德国而言，仅仅考虑到明年7月的20国集团汉堡峰会，与墨西哥携手便极具魅力。至有20个工业发达国家和最重要发展中国家的代表明年7月聚集汉堡，尚有不少交谈、磋商的机会。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRyY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：自由媒体的价值</a>
 </h2>
 <p>
@@ -1140,113 +1201,6 @@ rechts
 <p>
 对波默曼的指控涉及德国刑法第103条，根据该条款，"侮辱外国国家首脑"可被判处最高3年的监禁，如果是出于恶意诋毁的动机，刑期更可高达5年。但这一司法程序的一项前提是，有关国家向德国提出刑事处罚的要求，并授权德国政府进行司法追究。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRCk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国是如何成为避税天堂？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当人们说起在该在何处藏匿资产以免遭本国政府盯上时，首先想到的不外乎是瑞士、卢森堡或开曼群岛。然而，根据近期公布的"巴拿马文件"，上述地点都未挤入全球十大最受欢迎避税天堂的名单中，反倒是美国内华达州榜上有名。</p>
-<p>
-虽然此批文件都来自位于巴拿马的法律服务公司莫塞克·冯赛卡（Mossack Fonseca），缺乏代表性，但内华州跻身全球前十大避税港绝非偶然。</p>
-<p>
-<b>秘密港湾</b></p>
-<p>
-曾经深入研究全球避税天堂的澳大利亚格里菲斯大学教授沙曼（Jason Sharman）表示："内华达州大力向外国人士行销其作为秘密港湾的特点。"他对于内华达州成为避税胜地并不感到意外。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170818/16129318" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16129318_401,00.jpg" alt="Las Vegas Panorama" title="内华州跻身全球前十大避税港"></a>
-<p>内华州跻身全球前十大避税港</p>
-</div> <p>
-内华达州不仅是赌客的天堂，也是企图隐匿资产者的首选之地，原因在于该州具高度信息保密性及弹性，而且所需承担的法律责任极低。</p>
-<p>
-苏黎世律师事务所Anaford 的美国税务专家克托尔基努（Peter Cotorceanu） 表示，与其它声名狼藉的热带岛屿不同，内华达州深受欢迎的原因是它具有一定名声和地位，而且比传统的避税港更具保密性。</p>
-<p>
-<b>美国拒绝加入透明协议</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E9%A6%99%E6%B8%AF%E6%98%AF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E7%9A%84%E4%B8%BB%E8%A6%81%E5%AE%A2%E6%88%B7/a-19170657" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和香港是"巴拿马文件"的主要客户</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”的主角 - 莫萨克•冯赛卡律所在中国大陆和香港揽有大宗生意。该律师事务所近三分之一的客户来源以上两地。
-(07.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%B6%89%E4%BA%8B%E5%BE%8B%E6%89%80%E5%BF%83%E9%87%8C%E4%B9%9F%E8%8B%A6/a-19166189" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> “巴拿马文件”涉事律所心里也苦</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>就在全球政要和名人因卷入“巴拿马文件”而做出各种回应或不回应时，文件的所有者——莫萨克•冯赛卡律所有话要说。另外，最新报道显示，新任国际足联主席的名字也出现在文件中。 (06.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E7%9A%84%E6%AC%A2%E7%AC%91-%E5%AF%8C%E4%BA%BA%E7%9A%84%E5%86%B7%E6%B1%97/a-19164175" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">记者的欢笑 富人的冷汗</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于《南德意志报》而言，调查“巴拿马文件”恐怕是该报有史以来开展的最大规模的调查项目。对于所有参与这项调查的记者而言都是职业生涯中的一个大事件。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8E%86%E6%95%B0%E8%A2%AB%E6%9B%9D%E6%8B%A5%E6%9C%89%E7%A7%98%E5%AF%86%E8%B4%A2%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%9D%9B%E5%A4%A7%E4%BD%AC%E4%BB%AC/a-19164546" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">历数被曝拥有秘密财富的中国政坛大佬们</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"巴拿马事件"成了全球各地舆论的一大焦点。文件中也涉及了中国现任和前任政要的家人。这并不是中国领导人首次被指拥有巨额秘密财产。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8%E4%B8%8D%E8%BF%9D%E6%B3%95%E4%BD%86%E6%B6%89%E5%AB%8C%E8%BF%9D%E6%B3%95/a-19164279" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">离岸公司不违法，但涉嫌违法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>政客、顶尖运动员、银行，他们的离岸公司常常不过是一个信箱，没有办公室。这种做法并非违法，但有违法的嫌疑。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>克托尔基努还指出，内华达州与众不同之处是，它积极行销其不愿与美国联邦机构配合的特点，不过在企业的金融保密方面，内华达州绝对不落其它州之后。</p>
-<p>
-美国杜克大学商学院专门研究税务及会计学的学者戴伦（Scott Dyreng）表示："在美国，几乎没有一个州要求商业组织提供所有人的详细信息。"</p>
-<p>
-令人惊讶的是，虽然华盛顿在国际上带头反对全球避税港的秘密作风，在2010年订立《外国帐户税务合规法案》（FATCA）强迫国际金融机构向美国税务当局公布美国帐户持有者资料，但该国却不愿公开在美国的外国资产持有者信息。</p>
-<p>
-两年前，经合组织（OECD）推动税务透明化倡议，要求各国税务当局交换外国帐户的信息。几乎所有传统的避税胜地都表明参与，但美国迄今拒绝加入这项跨国协议。</p>
-<p>
-加州大学欧文分校法学院的国际税务专家马里安（Omri Marian）表示："美国的官方说法是没有必要参与，因为双边途径已经足够。"</p>
-<p>
-"事实上，我认为如今存在着反对公开金融信息的强大政治压力。共和党在国会中提案要求废止FATCA，甚至起诉政府，以停止执行FATCA。反对FATCA的标准理由总是财产隐私。"</p>
-<p>
-随着多数传统避税港加入了经合组织的《共同申报准则》（CRS），美国突然间置身尴尬境地，成为藏匿秘密资产的首选地点。</p>
-<p>
-美国税务专家克托尔基努表示，过去许多国家都对财产隐私进行保护，"但在经合组织推出透明倡议，诸如瑞士、新加坡和所有离岸岛屿纷纷加入后，美国一夕间成为唯一在体制之外的大国。如今基于合法或非法理由，不少人想到美国藏匿资产。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-LINK: http://www.dw.de/dw/article/0,,19167884,00.html</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
