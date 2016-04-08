@@ -57,13 +57,13 @@
 </h2>
 <p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时公布机场恐袭第三名疑犯新视频</a>
 </h2>
 <p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯新视频片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_uk_natuional_lottery" target="bbc-mirror">英国彩票创纪录 开出3510万英镑头奖</a>
 </h2>
