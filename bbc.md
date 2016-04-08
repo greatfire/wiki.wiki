@@ -81,7 +81,7 @@
 </h2>
 <p>俄国总统普京否认巴拿马文件“有任何的腐败元素”，并且说他的政敌们试图引起俄国动荡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160407_press_review" target="bbc-mirror">英媒：中共高层家人涉及“巴拿马文件”</a>
 </h2>
