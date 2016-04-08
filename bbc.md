@@ -27,7 +27,7 @@
 </h2>
 <p>希腊将把该国最大港口比雷埃夫斯港67%的股权售予中远海运集团。这是希腊自去年末以来实施的第二宗大型私有化交易。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>达赖喇嘛在接受BBC采访时谈到达赖喇嘛的转世问题。他说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_hk_china_activists_dissent_sentenced" target="bbc-mirror">支持香港“占中” 中国四人因“煽动颠覆”入狱</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>曝光多国政要或家族离岸资产的“巴拿马文件”发布后，中共党报《人民日报》发表署名文章指西方媒体无法摆脱政党和资本控制，引发中国网友的质疑和嘲讽。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_13_north_koreans_defected_south_korea" target="bbc-mirror">13名朝鲜餐厅工作人员在海外叛逃</a>
 </h2>
