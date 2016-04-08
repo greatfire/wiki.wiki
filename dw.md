@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISBX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国企业家们用心良苦的考量</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《南德意志报》本周五（4月8日）发表的一篇文章开头指出，中国是"巴拿马文件"的主角莫萨克·冯赛卡律师事务所最重要的客户："这家事务所网站上列出的34个办事处，其中8处都在香港和中国大陆。根据巴拿马文件，就连并不那么知名的青岛和济南也都有这家公司的办事处，他们的业务是帮助客户开设离岸公司。"</p>
+<p>
+文章接着写道，在中国成立离岸公司费用少于1000欧元，仅用两个星期就可以"搞定"。大多人选择英属维尔京群岛和塞舌尔做为公司的地点。不过这篇题目为"越来越多的中国精英卷入漩涡"（Immer mehr chinesische Eliten verwickelt）也指出，这些中国客户的行为并非违法，许多人会通过离岸公司转移、保护自己的财产："中国的企业家们对受到国家控制的银行体制和并不独立的中国司法不信任，为了保护自己的资产不受到侵犯，一些人把目光转到了离岸公司这个选项。此外，因为台湾与中国政治意识形态上存在分歧，两岸间的一些投资必须通过海外离岸公司运作。"</p>
+<p>
+文章接着写道，因此，同样需要注意到的是，目前的媒体有关"巴拿马文件"中关于中国客户的部分几乎没有涉嫌非法行为的具体指控。只有落马高官薄熙来的妻子被指有洗钱行为。</p>
+<p>
+文章最后写到，习近平上台之后掀起了打击腐败的浪潮："但是结构性改革措施，比如公开财产至今不见动静。因为严格的审查制度，中国媒体对'巴拿马文件'几乎没有报道。与中国共产党接近的《环球日报》在本周四（4月7日）发表的一篇社评质疑文件的可信性。文章怀疑西方调查或为美国情报部门工作，这种怀疑的根据是，只有少数美国公民出现在这份名单之上。"</p>
+<p>
+特朗普被"打脸"？</p>
+<p>
+因为奥利奥要将部分生产迁至墨西哥而声称再也不吃一块奥利奥饼干的特朗普，曾向福特指责其生产工厂设于美国境外的这名美国共和党总统参选人，曾经批评苹果在中国进行生产的这位美国地产大亨现在被曝出，他本人的生意也与中国有着紧密的联系。《法兰克福汇报》本周五（4月8日）发表的一篇文章指出，除了房地产之外，以他名字命名的其他产品也在美国卖出："其中包括西装和领带，这两种商品大多贴着中国制造的标签。特朗普并没有否认这一点。他说，在美国制衣并不容易，这都怪操纵货币的中国人。他还向选民许下承诺，一旦当选将增收中国关税，力度最高将达到45%。在这一刻到来之前，他将会继续利用在中国生产的优势。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19174587/19072092" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19072092_401,00.jpg" alt="USA Spartanburg South Carolina Melania Trump (r) mit Donald Trump"></a>
+
+</div>
+<p>作者Roland Lindner还指出，不仅仅是特朗普，他的34岁的女儿伊万卡（Ivanka）也拥有以自己名字为品牌的产品。比如珠宝、手提包、鞋子和服饰。她旗下的一批围巾由于过分易燃被美国消费品安全委员会裁定进行召回："两万条女士围巾材质为100%人造丝，标签上"伊万卡·特朗普"几个字闪着银色的光泽。"</p>
+<p>
+题目为"特朗普自己在可恶的中国生产"（Trump selbst lässt im verteufelten China herstellen）还指出，在美国选战中，颜值颇高的伊万卡在特朗普团队占有重要的角色，存在感似乎要比特朗普现任妻子梅拉尼亚（Melania）还要强。刚刚生了第三个孩子不久的她本周三（4月6日）还为父亲站台宣传，表示，她曾经多次经历父亲成功地做成了"许多看起来不能成交的生意。"这种高超的谈判技巧也会让美国受益，如果他成为下届美国总统"将会谈成新的贸易协定，让工作岗位回到美国。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IS2T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令人产生疑问的金砖银行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）成立金砖开发银行的想法耗时整整3年，直到2015年夏季才变成现实。原因是全球5个最重要新兴工业国的各自利益区别太大，互不信任的程度太深。特别是巴西、俄罗斯、印度和南非，都不希望财政实力雄厚的中国占据银行的主导地位。他们甚至打算每个国家各拿出100亿美元作为银行的启动资金，以便所有国家享有同等的表决权。</p>
+<p>
+<strong>所有问题澄清</strong></p>
+<p>
+然而，钱不仅会导致友谊中断，而且还能使人丧失良好意志。最后，还是中国投入的资金最多，并成功地坚持让银行落户上海。5国达成协议，各国轮流派人出任银行行长。2月底，所有的问题都得到澄清，现在将开始发放首批贷款。</p>
+<p>
+为发展中国家成立一个开发银行，这个主意听起来不错，但是落实起来还是会遇到一些问题。由于金砖新开发银行的业务主要集中在为基础设施项目的集资上，因此人们要问的是，新开发银行同样是由中国倡议，与在2015年夏季成立的
+<a href="http://dw.com/zh/%E4%BA%9A%E6%8A%95%E8%A1%8C%E7%9A%84%E5%86%B2%E5%87%BB/a-18385966">亚洲基础设施投资银行（AIIB）</a>究竟有哪些不同。此外还有中国为实现一带一路新成立的丝路基金。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19174025/16385146" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16385146_404,00.jpg" alt="Deutschland Professor Rolf J. Langhammer" title="德国经济学家朗哈默尔 （ Rolf J. Langhammer）"></a>
+<p>德国经济学家朗哈默尔 （ Rolf J. Langhammer）</p>
+</div> <p>
+德国基尔世界经济研究所的朗哈默尔（Rolf Langhammer ）说："有各种各样的机构有着同样的目标，在协调方面有可能会遇到麻烦。"</p>
+<p>
+<strong>令人担心的问题</strong></p>
+<p>
+批评人士担心的是，金砖银行是否能够像世界银行和国际货币基金组织那样，使受援国遵守一定的社会福利标准。对亚投行这种担心就很有限，因为参加亚投行的还有包括英国和德国在内的西方国家。</p>
+<p>
+朗哈默尔对金融市场的纪律表示信任。他说："如果金砖国家的新开发银行像世界银行那样也进入国际资本市场，它就应遵守经济和社会领域的国际标准。"</p>
+<p>
+然而，金砖银行还不是一个真正意义上的银行，而更像是一个以500亿美元初始资本为首批项目进行融资的一个基金。如果钱用完了，新开发银行就必须从金融市场融资。因此，首批项目是否能够成功，取决于投资者对银行的信心。</p>
+<p>
+<strong>诸多的不确定性</strong></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19174025/18571687" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18571687_404,00.jpg" alt="7. Gipfel der Brics-Staaten in Ufa" title="2015年中国国家主席习近平出席在俄罗斯乌法举行的金砖国家峰会"></a>
+<p>2015年中国国家主席习近平出席在俄罗斯乌法举行的金砖国家峰会</p>
+</div>
+<p>德国经济学家朗哈默尔说， 不过人们首先提出的一个疑问是，由于巴西、俄罗斯和南非都陷入财政困境，所承诺的启动资金是否真的能够到位。印度本来就缺钱："看来一切都要指望中国。这可能意味着引起出资人对银行的不信任，对金砖银行是否由所有成员国共同支撑怀有疑问，或者怀疑银行完全依靠中国的资本。"</p>
+<p>
+由于银行存在着如此多的不确定性，因此金砖国家试图降低金砖银行的重要性。5国代表最近强调，成立新银行并非是为了与世界银行和国际货币基金竞争，而是作为
+<a href="http://dw.com/zh/%E9%87%91%E7%A0%96%E9%93%B6%E8%A1%8C%E6%98%AF%E8%A1%A5%E5%85%85%E8%80%8C%E9%9D%9E%E7%AB%9E%E4%BA%89/a-16714875">一种补充</a>。在世行和国际货币基金这两家金融机构，是美国和欧洲说了算。</p>
+<p>
+经济学家朗哈默尔也猜到金砖银行与世行和国际货币基金是
+<a href="http://dw.com/zh/%E9%87%91%E7%A0%96%E9%93%B6%E8%A1%8C-%E5%AF%B9%E6%89%8B%E8%BF%98%E6%98%AF%E4%BC%99%E4%BC%B4/a-18597874">合作而非竞争</a>关系。他认为这完全符合金砖国家银行的自身利益。因为竞争意味着资本市场将挑选出最安全的借贷方，而最安全的借贷方无疑是世行和国际货币基金。</p>
+<p>
+<i>用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IS9o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金融科技（FinTechs)将取代银行吗？</a>
 </h2>
 <p>
@@ -69,7 +156,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IS45?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥总统涅托将访柏林</a>
 </h2>
@@ -165,7 +252,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRqZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宪法保护机构与极右组织有复杂关系?</a>
 </h2>
@@ -345,7 +432,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRmh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦内政部：抵德难民人数显著下降</a>
 </h2>
@@ -1108,116 +1195,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRFW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟计划制定统一避难法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）过去几天，在布鲁塞尔，不同媒体收到欧盟委员会的若干内部文件。文件内容显示，欧委会将建议各成员国同意对避难申请程序实现"集中化"、由欧盟机构负责做出对避难申请的决定，视其为优化欧盟融入政策的一条途径。不过，4月6日的欧委会布鲁塞尔周会结束后，有关方面却不再提这些建议了。　</p>
-<p>
-全部28个成员国的相关磋商进展缓慢，欧委会建议文件中的这一最棘手提法被删去。</p>
-<p>
-德国基社盟欧盟议员费贝尔（Markus Ferber）在接受德国之声采访时表示，欧委会不会提出类似建议，否则，实在是冒险之举。他指出，若真的在欧盟层面设置这么一个庞大机构，那就太荒唐了。费贝尔在欧盟议会中代表保守派阵营负责移民政策。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170990/19167283" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19167283_404,00.jpg" alt="Italien Flüchtlinge aus Libyen gerettet" title="难民进入意大利（2016.3.16）"></a>
-<p>难民进入意大利（2016.3.16）</p>
-</div> <p>
-<b>两种方案</b></p>
-<p>
-欧委会副主席蒂默曼斯（Frans Timmermans）和欧委会移民事务委员阿夫拉莫普洛斯（Dimitris Avramopoulos）均意识到，在决定收容谁、拒绝谁的问题上，各成员国不会放弃本国主权。所以，两人在周会上只介绍了他们认为可行的两个方案，作为与各成员国内政部长讨论的基础。相关讨论将持续至今夏。这两个方案是：</p>
-<p>
-方案一：</p>
-<p>
-基本保持现状。俗称的"都柏林规定"继续有效，同时增设紧急机制，以应不测。根据这一方案，避难申请人抵达的第一个国家独自负责审批程序。目前，希腊和意大利通常是这"第一个国家"。其它成员国，例如奥地利或德国，可以将此前在希腊或意大利逗留过的难民送回这两个国家。而只有在希、意两国因难民涌入数量过于庞大而难以招架时，其它成员国方有责任，收容避难申请者。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170990/19162000" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19162000_404,00.jpg" alt="Griechenland Lesbos Proteste gegen Rückführung von Migranten in die Türkei" title="希腊莱斯沃斯岛上难民拒绝被送回土耳其（2016.4.4）"></a>
-<p>希腊莱斯沃斯岛上难民拒绝被送回土耳其（2016.4.4）</p>
-</div> <p>
-<b>方案二：</b></p>
-<p>
-取消"都柏林规定"。按欧委会副主席蒂默曼斯的解释，欧盟将修改相关条件，确定，哪个成员国对哪一个避难申请人负责，"从而，按照一种确定的分配标准，一开始就明确某国责任"。这一方案以所有成员国的团结精神为先决条件。意大利和希腊赞同此方案。德国可以接受名额分配制，但目前仍强调要严格执行都柏林规定。所有成员国都试图将对难民和避难申请人的责任推给希腊以致土耳其。这其实也是欧盟-土耳其经由爱琴海遣返难民协议的核心所在。</p>
-<p>
-<b>老建议　新启动</b></p>
-<p>
-欧委会副主席蒂默曼斯明确指出，他个人看好第二种方案。他表示，"依照目前的情况，都柏林体系极不完善，无法运作"。欧盟移民事务委员阿夫拉莫普洛斯强调，欧委会今天作为思考文件拿出来交付讨论的其实就是去年5月欧委会"移民议事日程"中包含的同样的建议。这些建议的核心也就是在全部28个成员国中实现避难审批程序及申请人条件一体化。两名欧委会委员均抱怨说，尽管它已在原则上获得批准，但并非在所有成员国中都得到贯彻。同样在去年夏季作出的关于将难民从希、意两国分配至其它成员国的决定也未能有效履行。原定分配最多16万难民，迄今只分配了1100名。阿夫拉莫普洛斯近乎沮丧地承认，"成员国缺乏相关政治意愿"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19170990/19101326" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19101326_404,00.jpg" alt="Ankunftszentrum Trier Deutschland Registrierung Datenaufnahme BAMF" title="德国特里尔市难民登记处"></a>
-<p>德国特里尔市难民登记处</p>
-</div>
-<p>蒂默曼斯更发出强烈呼吁。他提醒道，即使是为了自己，欧盟也应克服难民危机。他指出，迄今，不论是德国还是巴尔干路线沿线国家的单独行动，都导致欧盟更为分裂。他称，所有各方迄今能取得一致的唯一"欧洲解决办法"就是将责任转移到土耳其去，这一解决办法目前正在爱琴海实施。他强调，"我们必须确保，需要保护的人们能得到这样的保护，而无须把自己的生命交到人口走私犯罪分子手上"。</p>
-<p>
-欧盟议员费贝尔在接受德国之声的采访时发出呼吁，在各成员国中协调避难审批程序，前提是，布鲁塞尔不摆出老板架势。他强调，必须思考，面对同样的群体，何以在各成员国中的认证率会大不相同，解决途径不应是"全然一致和集中化"，而是相互间的"更好协调"。</p>
-<p>
-欧委会副主席蒂默曼斯认为，尽管困难重重，人们仍应想到未来，目光应超越眼下的希腊难民危机。他警告说，问题不会消失不见，欧盟还要长期共同与之打交道，"相关挑战将继续存在"。</p>
-<p>
-<em>使</em><em>用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRFg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"巴拿马文件"：巴拿马人怎么看？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴拿马用了整一天的时间，来弄清对莫萨克•冯赛卡律所的指责能产生多大的负面影响。目前，该国媒体的评论显示对来自国外的“未判先定罪”的做法很反感。 巴拿马日报La Estrella认为记者调查团的行为是一场针对巴拿马的阴谋，并称“真正卓越的新闻报道”不该拿“巴拿马文件”做标题说事，而是就事论事，写上“莫萨克•冯赛卡文件”。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%98%AF%E5%A6%82%E4%BD%95%E6%88%90%E4%B8%BA%E9%81%BF%E7%A8%8E%E5%A4%A9%E5%A0%82/a-19170818" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国是如何成为避税天堂？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”的披露让世人注意到英属维尔京群岛、塞舌尔共和国、美国内华达州等避税天堂。专家们对于内华达州榜上有名并不意外，并称美国已成为隐藏财富的首选目的地。 (07.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%B6%89%E4%BA%8B%E5%BE%8B%E6%89%80%E5%BF%83%E9%87%8C%E4%B9%9F%E8%8B%A6/a-19166189" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> “巴拿马文件”涉事律所心里也苦</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>就在全球政要和名人因卷入“巴拿马文件”而做出各种回应或不回应时，文件的所有者——莫萨克•冯赛卡律所有话要说。另外，最新报道显示，新任国际足联主席的名字也出现在文件中。 (06.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在巴拿马媒体看来，现在国际记者调查机构的做法则是玷污了整个国家的名声。“一个律所怎么能是国家？”该报评论道，“巴拿马共和国从不为腐败行为或贩毒提供保护”，并悉数该国近年来通过的旨在增大金融领域透明度的法律法规。</p>
-<p>
-巴拿马总统瓦雷拉（Juan Carlos Varela）开始同莫萨克•冯赛卡律所拉开距离。该国媒体援引总统的言论道“冯赛卡同政府以及政党都没有关系”，虽然冯赛卡曾任总统顾问，但一个月前因为另一桩公开言论而停止了顾问一职。<br><br>
-然而，巴拿马检察院已宣布对“巴拿马文件”中提到的每一个案子进行调查，彻底弄清其中是否存在违法行为。对此，莫萨克•冯赛卡律所的主人冯赛卡表现的十分淡定并对媒体表示，“我们从未受到控告。”他也认为在当下的喧嚣中巴拿马更多扮演了牺牲品的角色。该律所的律师发表的书面声明写道，“我们是全球化金融与经济世界里负责任的一员。”</p>
-<p>
-该律所认为，巴拿马堪称透明和金融领域卓越管制的先锋。但许多人对复杂的金融体制并不理解。在巴拿马，企业不必为在国外进行的投资和转帐缴纳所得税和资本收益税，恰恰这一点让巴拿马成为了国际投资者特别青睐的国家。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
