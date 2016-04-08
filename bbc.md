@@ -75,7 +75,7 @@
 </h2>
 <p>昂山素季说，缅甸新政府在今后两周内将释放所有被关押的政治犯。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_papers_putin_denied" target="bbc-mirror">巴拿马文件：俄国总统普京驳斥腐败指称</a>
 </h2>
