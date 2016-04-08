@@ -105,13 +105,13 @@
 </h2>
 <p>教皇将在这份文件中详细阐述他对家庭生活、婚姻、避孕以及抚养子女等问题的看法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160408_press_uk_hk_china_us_scs_ship" target="bbc-mirror">美无人舰投入南海 英外相警告香港</a>
 </h2>
 <p>英媒4月8日中国相关消息包括美无人舰试航投入亚太；英外相访港，警不要放弃自由法治。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
 </h2>
