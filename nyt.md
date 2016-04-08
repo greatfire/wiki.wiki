@@ -32,7 +32,7 @@
 </h2>
 <p>卷入“巴拿马文件”丑闻的俄罗斯总统普京首次公开回应此事。他为自己和自己的富豪朋友辩护，并说这是西方大国的阴谋，旨在破坏俄罗斯的“团结统一”。                Pool photo by Dmitry Astakhov/Sputnik / Kremlin                2009，（左起）大提琴演奏家谢尔盖·P·罗尔杜金、弗拉基米尔·V·普京和德米特里·A·梅德韦杰夫在圣彼得堡音乐学院。                莫斯科——多家媒体基于泄密文件发布报道，指出俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)的一些亲信通过在加勒比地区设立的离岸账户...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160408/c08chinatrade/" target="nyt-mirror">美国把中国“防火长城”首次列为贸易壁垒</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>由于美元走弱，中国外汇储备三月结束四连跌，增加103亿美元，资本外流势头暂时被遏止。分析认为今秋G20峰会前人民币不会显著贬值，但风险犹存。                Mark Schiefelbein/Associated Press                位于北京的中国中央银行。对于刺激放缓经济和修复受损金融系统的能力，人们仍保持怀疑。                香港——去年，由于巨额资金开始流出，中国曾让世界各地的股票市场恐慌。估计流出的金额接近1万亿美元，这种流动意味着人们越来越怀疑中国有能力解决其深层次的问题、恢复其作为全球经济增长动力的地位。对北京扭转经济增长放缓、...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160408/t08ms-mirror/" target="nyt-mirror">型男应该多长时间理一次发？</a>
+</h2>
+<p>优秀发型师也许能让你的发型保持很久，但具体是多久呢？三周？六周？还是10天？根据发型和场合的不同，你可能需要不同的答案。纽约时尚达人发表了他们各自的心得。                Alex Welsh for The New York Times                首席理发师加勒特·派克正在为顾客理发。                                    Marcy Swingle for The New York Times                    时尚顾问尼克·伍斯特常受到街拍摄影师的青睐，他每两周就要理一次发。              ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06xp-panamaqa/" target="nyt-mirror">3个问题快速了解“巴拿马文件”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160407/cc07france/" target="nyt-mirror">法国打击色情业，罚嫖客不罚妓女（英文）</a>
 </h2>
 <p>法国议会在周三通过法案，将通过惩罚嫖客的方式来打击色情业。根据新法规，对嫖客的罚款最高可达4000多美元。（中文网欢迎读者试译本文。）                Patrick Kovarik/Agence France-Presse — Getty Images                周三，法国议员穆德·奥莉维耶在国会上发言。                摘要：法国议会周三通过了一项法案，将通过惩罚嫖客的方式来打击色情业。根据新规，对嫖客的罚款最高可达4000多美元。法国总理称这是为女性争取权益的重大进步。据估计，法国有2万到4万名妓女。PARIS — After a deba...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/cc07liaoyiwu/" target="nyt-mirror">“六四”后监狱里创作出的《毛时代的爱情》</a>
-</h2>
-<p>流亡德国的中国作家廖亦武在访谈中谈到自己为什么会在监狱里开始创作一部文革小说，小说中大胆性爱描写背后的寓意，文革期间的西藏，以及对习近平搞个人崇拜的看法。                Courtesy of Zhifeng Liao                流亡德国的中国作家廖亦武                                    Courtesy of Ali                    2014年3月，柏林，刘霞攝影展上的廖亦武。                    1966年文革伊始。庄子归17岁。为了上北京接受伟大领袖毛主席的接见，他第一个上台，...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
