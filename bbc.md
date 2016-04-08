@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_china_xinjiang_pakistan_deals" target="bbc-mirror">中国新疆企业与巴基斯坦签订二十亿协议</a>
+</h2>
+<p>新疆维吾尔自治区党委书记张春贤访问巴基斯坦并会见该国总理谢里夫，表示中巴经济走廊是“一带一路”建设的旗舰项目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_macau_taiwan_trip" target="bbc-mirror">澳门民间团体被指因压力取消台湾交流团</a>
+</h2>
+<p>澳门的士业联合会内部文件周四流出，指因中央政府及澳门特区政府下令“制裁蔡英文当局”，所以取消原定七月前往台湾的交流团。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_sea_hunter_warship" target="bbc-mirror">美军反潜无人机械船”海猎号”举行下水礼</a>
 </h2>
 <p>美国国防部官员表示，美军星期四（4月7日）为一艘专门设计来猎杀潜艇的实验性自主航行无人舰举行了下水仪式。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_china_communist_party_xi_jinping" target="bbc-mirror">习近平宣布从严治党 加强基层党组织</a>
 </h2>
 <p>中国国家主席习近平宣布在执政的中国共产党内展开重申马克思主义的重要性的运动。BBC记者认为，这是中共在强调习近平是整个国家的中心的努力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_panama_president" target="bbc-mirror">巴拿马文件：巴宣布成立专家小组增加透明</a>
-</h2>
-<p>巴拿马将成立一个国际专家小组，帮助提高离岸金融业的透明度。之前巴拿马一个法律服务公司大量文件被泄露，显示其许多客户避税和逃避制裁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160407_fooc_jp-woman_of_the_sea" target="bbc-mirror">记者来鸿：“海女”和“忍者”能否振兴日本经济？</a>
-</h2>
-<p>日本三重县将举行七国集团峰会。政府希望将三重县打造成为国际观光热点，振兴经济。当地传统的“海女”与“忍者”文化，是否能助一臂之力？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
