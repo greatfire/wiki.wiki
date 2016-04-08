@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISFW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时恐袭新进展  戴帽男子或落网</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这名31岁的主要嫌犯名为穆罕默德·阿布里尼（Mohammed Abrini）。据悉，这个比利时人很有可能就是监控录像中头戴帽子的男子。警方怀疑他也与去年11月的巴黎系列恐袭案相关。</p>
+<p>
+去年11月13日巴黎恐袭案前两天，他被拍到与主嫌犯沙雷阿迪斯兰（Saleh Abdeslam）在一起，后者是巴黎袭击中唯一生还的嫌犯。此后，阿布里尼被列为"欧洲头号通缉犯"之一。3月18日，沙雷阿迪斯兰被警方逮捕。四天后，比利时发生连环袭击案，这场恐袭造成32人死亡。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174834/19134806" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19134806_404,00.jpg" alt="Belgien Brüssel Anschlag Terror Verdächtiger Videostill "></a>
+
+</div>
+<p>比利时检方周五也证实已经逮捕了更多的比利时恐袭嫌犯。目前还不能透露更多细节。</p>
+<p>
+比利时警方曾公布了一段通缉视频截图，图上可以看到一名
+<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E6%A3%80%E6%96%B9%E5%85%AC%E5%B8%83%E6%88%B4%E5%B8%BD%E7%94%B7%E5%AD%90%E6%96%B0%E7%94%BB%E9%9D%A2/a-19172467">穿白色衣服</a>，戴帽子的嫌疑犯。此人曾走在另两名在机场实施自杀式爆炸的袭击者身边。</p>
+<p>
+路透社指出，警方之前曾经逮捕了一名疑为"戴帽男子"的嫌犯，不过这名男子后来被释放。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISBX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国企业家们用心良苦的考量</a>
 </h2>
 <p>
@@ -1153,48 +1181,6 @@ rechts
 去年12月，中国人大常委会表决通过了备受争议的《反恐法》，内容规定建立国家反恐怖主义情报中心和跨部门情报信息运行机制。国际人权组织"人权观察"担忧，这项法案将赋予相关单位判定特定组织或个人为恐怖分子的权力，并使后者缺乏正当法律程序的保护。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRG3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">真正的丑闻是如何诞生的？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）数天来，巴拿马丑闻潜入国际公众视线。一个
-对通过巴拿马某金融服务公司运作的众多离岸公司的大量数据进行了评估，揭露了全球许多政要明星逃税的秘密。离岸公司并不违法，但是，如果
-<a href="http://dw.com/zh/%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8%E4%B8%8D%E8%BF%9D%E6%B3%95%E4%BD%86%E6%B6%89%E5%AB%8C%E8%BF%9D%E6%B3%95/a-19164279">离岸公司</a>被用于逃税或者洗白犯罪所得的黑钱，那它就是非法的了。虽然现在还没有证据表明这些离岸公司的非法性，但到处都已将该事件称为一起丑闻。</p>
-<p>
-但是，丑闻到底怎么定义的呢？本周四起，来自全球各地的学者在德国南部小城班贝格（Bamberg)参加堪称首次的国际丑闻学会议。</p>
-
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19171023/19166803" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,19166803_404,00.jpg" alt="Dr. André Haller " title="班贝格大学通讯问题专家安德烈·哈勒（ André Haller）"></a>
-<p>班贝格大学通讯问题专家安德烈·哈勒（ André Haller）</p>
-</div>
-<p>主办者之一安德烈·哈勒（ André Haller）是班贝格大学的通讯专家。他说："许多把某一事件丑闻化的努力最后都没有成功。"他说，一个真正的丑闻需要三个特征：首先是在法律或者道德上越界。第二是被公之于众，或者是被揭露或者是有意识地公布。最后就是公众的愤怒。巴拿马文件事件已经满足前两个特征，而公众是否对此表示出足够的愤怒尚有待观察。</p>
-<p>
-<b>丑闻的正面影响</b></p>
-<p>
-学者们认为，目前的趋势时，人们更经常、更轻意地将一个事件称为丑闻。哈勒表示，如果过于频繁，那么就为出现习以为常的现象。有朝一日，人们根本都不会感到愤怒了。比如斯诺登事件中，民众中表现出的愤怒远远不及媒体的愤怒。丑闻原本应该产生积极的效应：哈勒"真正的丑闻对一个社会来说是一个积极信号，因为它指出了错误。如果不公之于众，那就糟糕了。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19171023/18596862" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18596862_404,00.jpg" alt="Schweiz Sepp Blatter wird bei Pressekonferenz mit Geldscheinen beworfen" title="国际足联不断爆出丑闻"></a>
-<p>国际足联不断爆出丑闻</p>
-</div> <p>
-通讯问题研究者认为，丑闻的形式也能让人们了解社会的变化。"丑闻是当前价值观的晴雨表。"上个世纪60年代，电视上出现裸露的镜头或者谈论堕胎都会引起轰动，如今这些都不再是什么丑闻了。某一事件是否会成为丑闻，还取决于文化背景。比如，美国人对政治和性的态度就和欧洲人不同。媒体也扮演着重要角色。媒体也会从人们关注度提高中受益。一些小报就会有意夸大其辞。比如不用文学写作者称呼某人，而是称其为丑闻名人。</p>
-<p>
-<b>社交媒体的影响</b></p>
-<p>
-在丑闻研究会议上，３８岁的汉堡媒体研究者斯蒂芬·布卡哈德（Steffen Burkhardt)尤其谈到了他对因特网和社交媒体的研究结果。他说，如果某一观点像病毒般在网上传播，当事人就不能像以前那么容易做出反应。他对德新社表示，"以前人们在消息公布前还有机会对可能的反响做准备。今天人们却不再有这样的时间。而我们的社会还完全没有意识到，通过数字化途径，每个人都可能成为丑闻的主角，不管你是不是名人。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
