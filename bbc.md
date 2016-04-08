@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_hk_china_activists_dissent_sentenced" target="bbc-mirror">支持香港“占中” 中国四人因“煽动颠覆”入狱</a>
+</h2>
+<p>星期五（8日），中国广州中级人民法院以“煽动颠覆国家政权罪”判处人权活动人士王默四年半有期徒刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_panama_paper_peoples_daily" target="bbc-mirror">巴拿马文件：中共党报批西方媒体  网友质疑</a>
+</h2>
+<p>曝光多国政要或家族离岸资产的“巴拿马文件”发布后，中共党报《人民日报》发表署名文章指西方媒体无法摆脱政党和资本控制，引发中国网友的质疑和嘲讽。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_13_north_koreans_defected_south_korea" target="bbc-mirror">13名朝鲜餐厅工作人员在海外叛逃</a>
 </h2>
 <p>这名官员说，这虽然不是朝鲜人首次从海外的餐厅叛逃，但类似规模的集体逃逸还是头一回。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>澳门的士业联合会内部文件周四流出，指因中央政府及澳门特区政府下令“制裁蔡英文当局”，所以取消原定七月前往台湾的交流团。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_sea_hunter_warship" target="bbc-mirror">美军反潜无人机械船”海猎号”举行下水礼</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相承认曾在离岸公司持股</a>
 </h2>
 <p>英国首相卡梅伦说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_paper_argentine_president" target="bbc-mirror">巴拿马文件：阿根廷总统马克里面临调查</a>
-</h2>
-<p>史上最大规模的巴拿马文件泄密风暴越滚越大。阿根廷联邦检察官开始着手调查总统马克里涉嫌的金融交易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160407_lithium_fly_life" target="bbc-mirror">研究：锂可能披露人类老化秘密</a>
-</h2>
-<p>英国研究发现，低剂量锂可以延长果蝇的寿命。这一进展可能最终导致延长人类寿命或保持生命健康的新药问世。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
