@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_thaad_china_skorea" target="bbc-mirror">美防长：美将在韩部署萨德系统 与中国无关</a>
+</h2>
+<p>美国国防部长卡特在纽约的美国外交关系协会表示，部署萨德反弹系统是美国与韩国之间的事，以保护韩国及驻韩美军，与中国无关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_greece_china_port" target="bbc-mirror">希腊决定将比雷埃夫斯港售予中国远洋集团</a>
 </h2>
 <p>希腊将把该国最大港口比雷埃夫斯港67%的股权售予中远海运集团。这是希腊自去年末以来实施的第二宗大型私有化交易。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>沙特和埃及宣布将在红海建造一座桥梁。沙特国王萨勒曼表示，这么做将把非洲与亚洲连接起来，将大大促进两个大陆的经贸活动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_base_shooting" target="bbc-mirror">美国得州空军基地发生枪击案 2人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港独立“不是一个现实的选择”</a>
 </h2>
 <p>英国外交大臣菲利普·哈蒙德在接受BBC在香港的记者采访时还说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
-</h2>
-<p>金立群承认，亚投行从筹办之初至今，遇到的质疑包括，能否建立起现代治理结构并实现高效管理，会不会抛弃现有的国际标准等。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
