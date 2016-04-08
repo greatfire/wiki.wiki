@@ -21,7 +21,7 @@
 </h2>
 <p>这名官员说，这虽然不是朝鲜人首次从海外的餐厅叛逃，但类似规模的集体逃逸还是头一回。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160408_coc_china_market_officers" target="bbc-mirror">大家谈中国：城管叫嚣“随便拍”，莫把权力变成了“私有物”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国国防部官员表示，美军星期四（4月7日）为一艘专门设计来猎杀潜艇的实验性自主航行无人舰举行了下水仪式。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_uk_hammond_hk_visit" target="bbc-mirror">英国外交大臣哈蒙德访港将谈“铜锣湾书店案”</a>
 </h2>
