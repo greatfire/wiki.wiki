@@ -57,7 +57,7 @@
 </h2>
 <p>台湾中央研究院长翁启惠在立法院教育委员会要求下，发表声明说，他的人生从来没有受此名誉上严峻的挑战，且累及中研院及家人，身心俱疲。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_tw_cabinet" target="bbc-mirror">台新内阁公布首波名单  两岸专家任发言人</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国是目前世界第二大经济体，但中国经济正在持续放缓。因此，一些中国公民感到紧张，人们正在通过各种手段设法把钱存到海外。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_ang_san_suu_kyi_prisoners" target="bbc-mirror">昂山素季：缅甸将释放所有政治犯</a>
 </h2>
