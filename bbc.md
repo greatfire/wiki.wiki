@@ -69,7 +69,7 @@
 </h2>
 <p>英国研究发现，低剂量锂可以延长果蝇的寿命。这一进展可能最终导致延长人类寿命或保持生命健康的新药问世。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160407_twletter_wong_chi_huey_casecase" target="bbc-mirror">台湾来鸿：浩鼎案卷起的风暴</a>
 </h2>
