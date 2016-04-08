@@ -253,6 +253,140 @@ rechts
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IRXc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国外长施泰因迈尔访华</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德国外交部消息，施泰因迈尔首站访问北京，举行政治会晤，并为一个有关能源转型的展览揭幕。周六（4月9日），施泰因迈尔将前往湖南长沙访问。此次亚洲之行的最后一站是在日本广岛，他将出席七国集团外长会议。下周一返回德国。</p>
+<p>
+施泰因迈尔在北京的日程包括与中国总理李克强、国务委员杨洁篪、外长王毅会晤。据中国官方新华社消息，两国外长将举行第二轮外交与安全战略对话。二人将就加深具体领域的双边合作以及国际政治的诸多议题交流意见。德国外交部网站消息称，德中在许多方面展开合作，包括阿富汗和平进程中的措施。去年12月，两国外长在柏林主持首轮外交与安全战略对话。</p>
+
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18932311">
+<div class="mediaItem" data-media-id="18932311">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2015/bchi151221_001_dc_03v_sd.mp4"><input type="hidden" name="file_duration" value="85"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="圣诞市场上的外交"><input type="hidden" name="media_id" value="18932311"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi151221_001_dc_03v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">01:25</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>圣诞市场上的外交</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18932311">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HR9r%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4+http%3A%2F%2Fdw.com%2Fp%2F1HR9r%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Weibo-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Renren-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Digg-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1HR9r</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>圣诞市场上的外交</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>周五，施泰因迈尔还将在北京为一个有关德国能源转型的展览揭幕。德国外交部称，德国的能源政策受到国际关注。德国决定提高能效、扩大可再生能源、退出核能，在该领域为世界领先国家。</p>
+<p>
+该展览由德国外交部主办，介绍自1970年代石油危机以来德国能源政策上的重要里程碑。该展览将在世界许多城市巡回展出。德外交部强调，北京作为展览的首站，突显中国在国际能源政策中的重要性。中国是全球最大的能源消耗国、生产国和进口国。</p>
+<p>
+周日（4月10日），施泰因迈尔将飞往广岛，出席G7外长会议。议题包括叙利亚冲突、乌克兰局势以及反恐斗争等。上次G7外长会议在德国吕贝克举行。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRXc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国外长施泰因迈尔周四启程访华</a>
 </h2>
 <p>
@@ -1122,66 +1256,6 @@ rechts
 <a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432">"巴拿马文件"</a>中，汇丰银行也榜上有名，这家银行被指帮助富豪客户建立离岸公司。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQ9D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同是难民 在德待遇有别</a>
-</h2>
-<p>
-<p>
-<b>从哪条路来？</b></p>
-<p>
-按照配额协议，参与分配的国家同意从某个危机地区接收一定数量的难民。难民接收国将从那里直接把难民运至本国，大多数情况下这一行动会与其他难民接收国，例如其他欧盟国家协商合作进行。根据欧盟-土耳其难民协议，欧盟在向土耳其遣返一名叙利亚难民的同时，要通过合法途径接收一名叙利亚难民。欧盟接纳叙利亚难民的上限是72000人。这其中有多少人会到德国，还无法确定。</p>
-<p>
-而普通的避难申请者都是自行前往自己选择的目的地，在那里寻求庇护。他们在自己选择的国家是否能如愿获得庇护权，则是另外一个问题。</p>
-<p>
-<b>哪些人可以来德国？</b></p>
-<p>
-配额难民的接收国会依据一定的标准，特别是人道主义标准来决定接收哪些难民。根据德国内政部的一份执行文件，考虑接纳难民的首要条件之一是其"寻求保护的急迫性"，也就是这些人特别亟需保护，这其中包括儿童和他们的父母、病人以及因宗教受迫害的人。对这项条件的审核大多由联合国难民署在当地进行。</p>
-<p>
-另一个考虑因素是"与德国的关系"，即这个难民是否在德国有亲属、后者是否愿意为这个难民承担生活费用。最后一点是看他"在冲突结束后是否能为重建家园做出特殊贡献"。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19166755/18167100" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18167100_401,00.jpg" alt="Symbolbild Asylbewerber Beratung Erstaufnahme Antrag Prüfung Abschiebung " title="第一步：提交庇护申请"></a>
-<p>第一步：提交庇护申请</p>
-</div> <p>
-<b>避难权审核程序</b></p>
-<p>
-配额难民不必经过庇护申请的过程既可获得难民身份，因为在通过遴选的时候他们的庇护需求就已得到了确认。</p>
-<p>
-而普通的难民必须向德国联邦移民和难民署（BAMF）提交庇护申请，证明自己如何受到怎样的政治迫害。仅笼统地强调自己所在的国家在经历内战或危机，是不足以自动获得避难权利的。但叙利亚难民的申请通过率几乎达到100%。无法证明自己受到政治迫害的申请者，通常情况下必须离开德国。</p>
-<p>
-<b>避难能避多久？</b></p>
-<p>
-配额难民能获得为期两年的居留许可，这许可可再获延长。原则上说，只要所来自国家的冲突还在持续，难民就可以继续在德国得到庇护。</p>
-<p>
-普通避难申请者一旦通过审核，避难身份得到认可，就可获得3年的居留权。居留到期后如果没有确凿的反对理由，就可获得永久居留权。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19166755/18784381" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18784381_401,00.jpg" alt="Symbolbild Flüchtlinge als Fachkräfte" title="不是谁都能工作"></a>
-<p>不是谁都能工作</p>
-</div> <p>
-<b>能工作吗？</b></p>
-<p>
-在这一点上，两种难民有很大区别。配额难民在德国可以立即工作。普通避难申请者即使获得了避难居留权，也必须在德国呆满3个月才能工作。而且在此后一年之内，在应聘每个职位的时候，雇主也必须优先考虑德国人、欧盟公民和拥有合法难民身份的人。直到难民在德国居住满15个月后，在求职的时候才不再会受到"歧视"。</p>
-<p>
-此外，那些来自所谓"安全来源国"、在2015年8月31日之后提交庇护申请的人，在审核没有结束之前都不允许工作。</p>
-<p>
-<b>何处落脚</b></p>
-<p>
-配额难民在最初的两周时间里，都被安排在下萨克森州的弗里德兰（Friedland）和布拉姆舍（Bramsche）两个临时收容所。如果难民在德国有亲属，也可以投奔亲友。然后有关部门会按照现行的配额规定将他们分配到各个联邦州。</p>
-<p>
-根据所谓的"居住地限制"规定，普通的避难申请者在等待审批结果期间在德国境内不能完全自由地想去哪儿就去哪儿。在通过审核获得避难权之后，他们才能自由选择居住地。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
