@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
+</h2>
+<p>昂山素季与缅甸新政府首次举行内阁会议，宣布将尽快释放所有政治犯。法院宣布，首批69名学生全部获释。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_saudi_egypt_bridge" target="bbc-mirror">沙特与埃及宣布修建红海大桥连接两国</a>
+</h2>
+<p>沙特和埃及宣布将在红海建造一座桥梁。沙特国王萨勒曼表示，这么做将把非洲与亚洲连接起来，将大大促进两个大陆的经贸活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_base_shooting" target="bbc-mirror">美国得州空军基地发生枪击案 2人死亡</a>
 </h2>
 <p>美国得克萨斯州一个空军基地发生枪击案，至少2人死亡。 当局初步认为，这起枪击案是谋杀及自杀性质，已经在一个房间里发现2具尸体。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>教皇将在这份文件中详细阐述他对家庭生活、婚姻、避孕以及抚养子女等问题的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160408_press_uk_hk_china_us_scs_ship" target="bbc-mirror">美无人舰投入南海 英外相警告香港</a>
 </h2>
@@ -105,13 +117,13 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港独立“不是一个现实的选择”</a>
 </h2>
 <p>英国外交大臣菲利普·哈蒙德在接受BBC在香港的记者采访时还说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_china_xinjiang_pakistan_deals" target="bbc-mirror">中国新疆企业与巴基斯坦签订二十亿协议</a>
 </h2>
 <p>新疆维吾尔自治区党委书记张春贤访问巴基斯坦并会见该国总理谢里夫，表示中巴经济走廊是“一带一路”建设的旗舰项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_macau_taiwan_trip" target="bbc-mirror">澳门民间团体被指因压力取消台湾交流团</a>
-</h2>
-<p>澳门的士业联合会内部文件周四流出，指因中央政府及澳门特区政府下令“制裁蔡英文当局”，所以取消原定七月前往台湾的交流团。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_sea_hunter_warship" target="bbc-mirror">美军反潜无人机械船”海猎号”举行下水礼</a>
-</h2>
-<p>美国国防部官员表示，美军星期四（4月7日）为一艘专门设计来猎杀潜艇的实验性自主航行无人舰举行了下水仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
