@@ -21,7 +21,7 @@
 </h2>
 <p>这名官员说，这虽然不是朝鲜人首次从海外的餐厅叛逃，但类似规模的集体逃逸还是头一回。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160408_coc_china_market_officers" target="bbc-mirror">大家谈中国：城管叫嚣“随便拍”，莫把权力变成了“私有物”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英媒4月8日中国相关消息包括美无人舰试航投入亚太；英外相访港，警不要放弃自由法治。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
 </h2>
