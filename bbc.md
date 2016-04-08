@@ -63,7 +63,7 @@
 </h2>
 <p>教皇将在这份文件中详细阐述他对家庭生活、婚姻、避孕以及抚养子女等问题的看法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160408_press_uk_hk_china_us_scs_ship" target="bbc-mirror">美无人舰投入南海 英外相警告香港</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港独立“不是一个现实的选择”</a>
 </h2>
 <p>英国外交大臣菲利普·哈蒙德在接受BBC在香港的记者采访时还说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
 </h2>
