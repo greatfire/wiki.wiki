@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">法警方：巴黎恐袭关键嫌犯阿布里尼被捕</a>
+</h2>
+<p>比利时警方拘捕多人，怀疑与上月布鲁塞尔连环恐袭案有关。 巴黎警方证实，其中一名疑犯是去年巴黎连环恐袭案被通缉的关键疑犯阿布里尼。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_dalai_lama_tibet_reincarnation" target="bbc-mirror">达赖喇嘛：转世制度过时 要顺应民主</a>
 </h2>
 <p>达赖喇嘛在接受BBC采访时说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>越南星期五（4月8日）要求中国把海洋石油981号钻井平台从南海一个边界仍在划定中的区域移走，并表示北京的单边行动使地区紧张复杂化。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160408_vd_dalai_lama_bbc_interview_reincarnation" target="bbc-mirror">视频：达赖喇嘛说转世制度过时要与时俱进</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>这名官员说，这虽然不是朝鲜人首次从海外的餐厅叛逃，但类似规模的集体逃逸还是头一回。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160408_coc_china_market_officers" target="bbc-mirror">大家谈中国：城管叫嚣“随便拍”，莫把权力变成了“私有物”</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>英媒4月8日中国相关消息包括美无人舰试航投入亚太；英外相访港，警不要放弃自由法治。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_uk_hammond_hk_visit" target="bbc-mirror">英国外交大臣哈蒙德访港将谈“铜锣湾书店案”</a>
 </h2>
 <p>这是英国外交大臣五年多以来首次访问香港。哈蒙德可能在会见香港特首梁振英时强调香港重启政治改革的话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_beijing_hotel_assault_arrest" target="bbc-mirror">中国警方称抓获北京酒店女子遇袭案男子</a>
-</h2>
-<p>一段显示北京和颐酒店中女子被男子强行拖拽的片段引起中国网民广泛关注，北京警方在周五（4月8日）公布消息，称已在河南省抓获涉案的24岁男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
