@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_greece_china_port" target="bbc-mirror">希腊决定将比雷埃夫斯港售予中国远洋集团</a>
+</h2>
+<p>希腊将把该国最大港口比雷埃夫斯港67%的股权售予中远海运集团。这是希腊自去年末以来实施的第二宗大型私有化交易。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
 </h2>
 <p>昂山素季与缅甸新政府首次举行内阁会议，宣布将尽快释放所有政治犯。法院宣布，首批69名学生全部获释。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_saudi_egypt_bridge" target="bbc-mirror">沙特与埃及宣布修建红海大桥连接两国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
 </h2>
 <p>金立群承认，亚投行从筹办之初至今，遇到的质疑包括，能否建立起现代治理结构并实现高效管理，会不会抛弃现有的国际标准等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_china_xinjiang_pakistan_deals" target="bbc-mirror">中国新疆企业与巴基斯坦签订二十亿协议</a>
-</h2>
-<p>新疆维吾尔自治区党委书记张春贤访问巴基斯坦并会见该国总理谢里夫，表示中巴经济走廊是“一带一路”建设的旗舰项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
