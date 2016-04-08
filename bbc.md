@@ -63,7 +63,7 @@
 </h2>
 <p>金立群承认，亚投行从筹办之初至今，遇到的质疑包括，能否建立起现代治理结构并实现高效管理，会不会抛弃现有的国际标准等。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_china_xinjiang_pakistan_deals" target="bbc-mirror">中国新疆企业与巴基斯坦签订二十亿协议</a>
 </h2>
