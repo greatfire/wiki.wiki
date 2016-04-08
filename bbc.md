@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_sea_hunter_warship" target="bbc-mirror">美军反潜无人机械船”海猎号”举行下水礼</a>
+</h2>
+<p>美国国防部官员表示，美军星期四（4月7日）为一艘专门设计来猎杀潜艇的实验性自主航行无人舰举行了下水仪式。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_uk_hammond_hk_visit" target="bbc-mirror">英国外交大臣哈蒙德访港将谈“铜锣湾书店案”</a>
 </h2>
 <p>这是英国外交大臣五年多以来首次访问香港。哈蒙德可能在会见香港特首梁振英时强调香港重启政治改革的话题。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_paper_argentine_president" target="bbc-mirror">巴拿马文件：阿根廷总统马克里面临调查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_hongkong_mong_kok_riot_court" target="bbc-mirror">香港旺角冲突：十名被告获撤销控罪</a>
 </h2>
 <p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160407_blog_panama_papers_asia" target="bbc-mirror">观察：巴拿马文件风暴　亚洲如何自处？</a>
-</h2>
-<p>巴拿马文件问题闹得沸沸扬扬，它将在亚洲留下些什么深远影响？BBC亚洲商务记者瓦斯瓦利的观察。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
