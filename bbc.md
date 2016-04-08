@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_dalai_lama_tibet_reincarnation" target="bbc-mirror">达赖喇嘛：转世制度过时 要顺应民主</a>
+</h2>
+<p>达赖喇嘛在接受BBC采访时说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_taiwan_republic_passport_stickers" target="bbc-mirror">台立法院裁“台湾国”贴纸不违法后遭大陆谴责</a>
+</h2>
+<p>台湾立法院在两天前在审查护照条例时，作出决定称以后贴“台湾国”贴纸等将不违法。但这一决定在中国大陆引起广泛热议和强烈反弹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_viet_china_oil_rig" target="bbc-mirror">越南再次要求中国撤走石油钻井平台</a>
 </h2>
 <p>越南星期五（4月8日）要求中国把海洋石油981号钻井平台从南海一个边界仍在划定中的区域移走，并表示北京的单边行动使地区紧张复杂化。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>星期五（8日），中国广州中级人民法院以“煽动颠覆国家政权罪”判处人权活动人士王默四年半有期徒刑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_us_china_internet_censor_trade" target="bbc-mirror">美国首列互联网屏蔽为贸易壁垒 中国反驳</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>纵观城管与商贩之间的对决，受伤较多的总是商贩，他们大多数是弱势群体，从事着最简单的商品买卖活动，维系着最基本的生活。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_pope_francis_urges_more_family_understanding" target="bbc-mirror">罗马教皇呼吁少评判并可能接纳离婚者</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_beijing_hotel_assault_arrest" target="bbc-mirror">中国警方称抓获北京酒店女子遇袭案男子</a>
 </h2>
 <p>一段显示北京和颐酒店中女子被男子强行拖拽的片段引起中国网民广泛关注，北京警方在周五（4月8日）公布消息，称已在河南省抓获涉案的24岁男子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时警方发布机场恐袭第三名疑犯视频</a>
-</h2>
-<p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时公布机场恐袭第三名疑犯新视频</a>
-</h2>
-<p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯新视频片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
