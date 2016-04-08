@@ -45,7 +45,7 @@
 </h2>
 <p>这是英国外交大臣五年多以来首次访问香港。哈蒙德可能在会见香港特首梁振英时强调香港重启政治改革的话题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_beijing_hotel_assault_arrest" target="bbc-mirror">中国警方称抓获北京酒店女子遇袭案男子</a>
 </h2>
