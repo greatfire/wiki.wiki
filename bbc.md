@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160408_vd_dalai_lama_bbc_interview_reincarnation" target="bbc-mirror">视频：达赖喇嘛说转世制度过时要与时俱进</a>
+</h2>
+<p>达赖喇嘛在接受BBC采访时谈到达赖喇嘛的转世问题。他说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_hk_china_activists_dissent_sentenced" target="bbc-mirror">支持香港“占中” 中国四人因“煽动颠覆”入狱</a>
 </h2>
 <p>星期五（8日），中国广州中级人民法院以“煽动颠覆国家政权罪”判处人权活动人士王默四年半有期徒刑。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>新疆维吾尔自治区党委书记张春贤访问巴基斯坦并会见该国总理谢里夫，表示中巴经济走廊是“一带一路”建设的旗舰项目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_macau_taiwan_trip" target="bbc-mirror">澳门民间团体被指因压力取消台湾交流团</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时公布机场恐袭第三名疑犯新视频</a>
 </h2>
 <p>比利时首都布鲁塞尔3月发生自杀式恐怖袭击，警方公布一名布鲁塞尔机场疑犯新视频片段。警方呼吁公众提供线索和有关疑犯的相片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_uk_natuional_lottery" target="bbc-mirror">英国彩票创纪录 开出3510万英镑头奖</a>
-</h2>
-<p>英国国家六合彩管理公司目前还没有说明这张中奖金额3510万英镑的彩票是一人独买，还是多人合买，也没有透露奖票在哪里售出。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
