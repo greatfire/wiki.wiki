@@ -39,7 +39,7 @@
 </h2>
 <p>英国首相卡梅伦说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_paper_argentine_president" target="bbc-mirror">巴拿马文件：阿根廷总统马克里面临调查</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>俄国总统普京否认巴拿马文件“有任何的腐败元素”，并且说他的政敌们试图引起俄国动荡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160407_press_review" target="bbc-mirror">英媒：中共高层家人涉及“巴拿马文件”</a>
 </h2>
