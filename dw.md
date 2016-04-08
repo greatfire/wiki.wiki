@@ -17,6 +17,206 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISIW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国高层首次对"巴拿马文件"表态</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，本周五（4月8日），中国外长王毅与德国外长施泰因迈尔（Frank-Walter Steinmeier）会晤后在举行记者见面会时报表示，中国有意搞清与"巴拿马文件"有关的细节。这也是中国最高领导层成员首次针对"巴拿马文件"的公开表态。</p>
+<p>
+一位匿名人士向《南德意志报》提供的"巴拿马文件"据称记录了全球上百名政要和名人是如何通过位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）在逃税天堂隐藏财富。文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。负责宣传事务的刘云山以及副总理张高丽的亲属也被指涉及利用离岸公司隐瞒资产运作。主持分析相关数据的国际调查报道记者联盟（ICIJ）指出， 在莫萨克•冯赛卡律所的全球业务中，来自中国大陆和香港的离岸公司比例占到29%。</p>
+<div>
+路透社报道称，中国外长王毅与施泰因迈尔共同出席记者会时表示，中国政府看到了
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E5%B7%B4%E6%8B%BF%E9%A9%AC%E4%BA%BA%E6%80%8E%E4%B9%88%E7%9C%8B/a-19171000">"巴拿马文件"</a>所透露和澄清的信息。但他补充说，恐怕先要弄清事实。除此以外，王毅没有进一步说明中国政府是否会根据"巴拿马文件"所透露的信息采取行动。他只是说，在中国人民的支持下，反腐取得了进展。正如中国领导人习近平所说，中国会继续走反腐的道路。</div>
+<!-- PictureGallery -->
+
+<div class="gallery col2">
+<div class="imgTeaserM slideshow noDim" data-title="历数卷入“巴拿马事件”的名流政要" data-id="19167073" data-date="20160406" data-datetime="201604061301">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,16076309_302,00.jpg" alt="China Währung ein Handvoll 100 Yuan Banknoten" title="中国的“捕风捉影”说">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>中国的“捕风捉影”说</h2>
+<p>“巴拿马文件”涉及至少8名现任和前任中国政治局常委的家人，包括习近平的姐夫和李鹏的女儿。法新社和路透社昨日（4月5日）报道，中国外交部当天举行例行记者会，外交部发言人洪磊被外国记者问及“巴拿马文件”时回答，“对于这种捕风捉影的东西，我们不作评论。” </p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19162367_302,00.jpg" alt="Deutschland Titelseite Süddeutsche Zeitung Panama Papers" title="俄罗斯称之为“抹黑”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>俄罗斯称之为“抹黑”</h2>
+<p>这份文件也显示，普京的一些亲信透过银行和影子公司秘密转移总额多达20亿美元的资金，但是文件中没有直接提及普京本人的名字。普京的发言人佩斯科夫（Dmitry Peskov）周一在记者会上就此回应称：“这一假信息的主要目标是我们的总统，特别是在议会选举即将到来的大背景下，以及出于长远考虑--我指的是两年后的总统选举。” </p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18800659_302,00.jpg" alt="Großbritannien Staatsbesuch von Xi Jinping bei David Cameron" title="英国：这是私事">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>英国：这是私事</h2>
+<p>英国首相卡梅伦的父亲也在“巴拿马文件”之列。卡梅伦办公室拒绝就首相家人在父亲设立的公司投资离岸基金一事置评，并称这是“私事”。英国政府则要求获得一份“巴拿马文件”的复印件，由此审查有关涉及避税的信息和文件。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19165035_302,00.jpg" alt="Sigmundur David Gunnlaugsson Island Premierminister " title="冰岛总理中枪下马">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>冰岛总理中枪下马</h2>
+<p>压力山大的冰岛总理贡劳格松（Sigmundur Gunnlaugsson）已经“闪辞”。“巴拿马文件”显示，贡劳格松和妻子利用一家离岸公司隐藏数以百万计美元的投资。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19152646_302,00.jpg" alt="Ukraine Präsident Petro Poroshenko" title="乌克兰总统的澄清">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>乌克兰总统的澄清</h2>
+<p>乌克兰总统波罗申科 （Petro Poroshenko）被指设立离岸公司避税。根据路透社消息，波罗申科驳回了这个指控，本周三（4月6日）他表示，他将生意转移到中部美洲是为了将公司业务和政治利益分开。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19161556_302,00.jpg" alt="Formel 1 - Bahrain F1 Grand Prix" title="赛车手律师发声">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>赛车手律师发声</h2>
+<p>政界名人之外，多名体育和电影明星也榜上有名。比如德国知名F1赛车手尼科·罗斯博格（Nico Rosberg）。德新社消息，罗斯博格的律师否认了开设空壳公司的指控，表示，这名在德国威斯巴登（Wiesbaden）出生的赛车手居住地是摩纳哥，他按照当地的规定缴税，梅赛德斯F1车队向他支付的每一笔钱都直接打到他在摩纳哥的帐户。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19160678_302,00.jpg" alt="Fussball FC Barcelona gegen Real Madrid CF" title="梅西逃税？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>梅西逃税？</h2>
+<p>“巴拿马文件”中，在全球各地都拥有大批粉丝的足球巨星梅西也赫然在列。此前，梅西已经受到过涉嫌漏税的指责。不知道“巴拿马事件”是否影响了梅西昨晚对阵马德里竞技（Atletico Madrid）的发挥，这场比赛中，他未破门得分，没能一圆职业生涯第500个进球之梦。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18477808_302,00.jpg" alt="Schweiz FIFA Schriftzug Hauptquartier in Zürich" title="FIFA再蒙阴影">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>FIFA再蒙阴影</h2>
+<p>还没有摆脱腐败丑闻阴影的FIFA再次成为舆论的焦点。刚刚上任不久的新主席因凡蒂诺的名字也出现在“巴拿马文件”之中。据悉，他在担任欧洲足联法律事务主管期间曾和一个空壳公司签订过合约。德新社报道指出，过去几个月，《南德意志报》就此向因凡蒂诺发出多次书面置评请求。国际足联的发言人起初否认因凡蒂诺与此相关关系，但随后欧洲足联承认，受到质疑的合同上确实有因凡蒂诺的签名。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" border="0" src="http://dw.com/image/0,,773926_7,00.jpg" alt="Filmschauspieler Jackie Chan Szenenfoto " title="成龙也赫然在列">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>成龙也赫然在列</h2>
+<p>根据联合新闻网等多家媒体消息，“巴拿马文件”的所有者莫萨克•冯赛卡律师事务所也为成龙提供服务。中央社指出，从文件上可以看到，成龙名下至少有六间公司透过这家律师事务所管理。不过，并没有证据显示，成龙曾利用這些公司从事不法活动。到目前为止，并未见到成龙公开回应的报道。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19161723_302,00.jpg" alt="Panama Gebäude Mossack Fonseca" title="涉事律师事务所有话说">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>历数卷入“巴拿马事件”的名流政要</h4>
+<h2>涉事律师事务所有话说</h2>
+<p>引起全球轰动的“巴拿马文件”的所有者是莫萨克•冯赛卡律师事务所。莫萨克•冯赛卡公司认为已受到负面影响。路透社援引创始人之一冯赛卡•莫拉（Ramón Fonseca Mora）指出，他们的生意完全合法。该公司认为自己是黑客袭击的受害者，目前已向检方提出诉讼。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+<div class="longText">之前，中国外交部发言人洪磊称"巴拿马文件"是"捕风捉影的东西"，因此拒绝置评。中国党媒《环球时报》则在第一时间发表评论称："偷或编'巴拿马文件'者绝非等闲之辈"，最受关注的打击对象是包括俄罗斯总统普京在内的"非西方国家领导人"。评论指出，像巴拿马文件这样的"大泄密"，是西方意识形态联盟"打击非西方世界政治精英和关键组织的一种新手段。"该评论发布几日后被中国审查机关屏蔽。在包括《环球时报》、"凤凰网"等媒体的网站上已经无法找到评论原文。</div>
+<p>
+到目前为止，德国外交部没有透露施泰因迈尔是否与王毅谈及"巴拿马文件"一事。德国外交部表示，施泰因迈尔此次访问中国的重点是能源转型。他已经在北京为一个有关能源转型的展览揭幕。周六，德国外长将前往湖南长沙，为当地德国企业的一处新厂房揭幕，并和该企业的年轻技术学员见面。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1ISFX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士联邦主席访华 力争扩大合作</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国和瑞士有意深化两国的合作关系。瑞士联邦主席施奈德－阿曼(Johann Schneider-Ammann) 本周五与中国国家主席习近平举行会晤后表示："我们得出的结论是，应该更加系统的进行合作。"据称，两国领导人签署了多个合作意向书，并达成了"创新战略伙伴关系 "。</p>
+<p>
+施奈德－阿曼在为期三天的对华访问中也曾与中国总理李克强见面。李克强表示，中国经济的转型要求企业变得更具创新能力。所以中国希望更多的和瑞士企业、大学和科研机构展开合作。施奈德－阿曼则表示，除此之外，瑞士还愿意加强和中国在金融、旅游以及体育领域的合作。</p>
+<p>
+<b>自贸协议并不实用？</b></p>
+<p>
+施奈德－阿曼访华期间还提及了两年前瑞中两国签署的
+<a href="http://dw.com/zh/%E4%B8%8D%E5%B9%B3%E7%AD%89%E6%9D%A1%E7%BA%A6-%E7%91%9E%E4%B8%AD%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E7%94%9F%E6%95%88/a-17749616">自由贸易协议。</a>这位瑞士联邦主席对自由贸易协议给予了很高的评价，但也指出在许多领域有做出改进的必要。他表示，自从自贸协定生效以来，许多瑞士企业都对该协议在实际操作过程中的可行性提出
+<a href="http://dw.com/zh/%E7%91%9E%E4%B8%AD%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E5%8F%AF%E8%83%BD%E5%8F%AA%E6%98%AF%E5%AE%89%E6%85%B0%E5%89%82/a-17751671">批评。</a></p>
+<p>
+此次与瑞士联邦主席同行拜访中国的还包括一个由40人组成的经济和学术界人士代表团。本周六是施奈德－阿曼此次对华访问的最后一天，他将前往上海，与上海市市委书记韩正共进工作餐并出席多个经济会议。另外，他还将为上海瑞士中心新的办公地址揭幕，并参观瑞士诺华制药（Novartis）在当地的一家研究中心。瑞士联邦主席此次中国之行最后的行程安排是参加中欧国际工商学院的活动，并和经济界代表及毕业学生一道商议与学术合作及创新有关的话题。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRYU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：巴拿马文件之“薄谷开来篇”</a>
 </h2>
 <p>
@@ -136,7 +336,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IS2T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令人产生疑问的金砖银行</a>
 </h2>
@@ -1117,107 +1317,6 @@ $('.share_whatsapp').show();
 <p>
 <i><em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRPE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊公营业罢工抗议政府削减退休金</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）机场航班被取消，医院里也只剩下紧急救护仍在留守。本次罢工的组织者阿德里工会（Adedy）告诉媒体，这是一次"热身罢工"，而一旦政府将改革草案送交议会表决，将立即开始为期两天的正式罢工。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8A%95%E8%B5%84%E6%94%B9%E9%9D%A9%E5%B8%8C%E8%85%8A%E7%A5%9E%E8%AF%9D%E4%B9%8B%E7%BB%8F%E6%B5%8E%E7%AF%87/a-19166558" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">投资？改革？希腊神话之经济篇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际货币基金组织和欧盟目前又在对希腊的改革进度加以审核。尽管面临破产威胁，雅典政府仍然派出代表，到德国为吸引投资作宣传。 (06.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E5%92%8C%E4%BB%96%E7%9A%84%E5%8F%8D%E8%85%90%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81/a-19162822" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐普拉斯和他的反腐“十字军东征”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>左翼政治力量领导的希腊政府宣布在国内全面打击腐败。不过批评人士认为，政府的新举措不过是为了转移公众在节约计划上的注意力。 (04.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-工会还告知，自希腊危机爆发以来，雇员的工资已减的只剩下了一半，这一背景下再增加新的负担实在到了不可承受的地步。</p>
-<p>
-周五，位于雅典附近的希腊最大海港比雷埃夫斯港口也将举行大罢工，港口工人抗议国家将该港出售给中国中远集团。</p>
-<p>
-目前，欧盟委员会、欧洲央行以及国际货币基金的专家正在评估希腊的改革进程。上述机构得出的结论至关重要，它们不仅直接关系到希腊不久后能否继续得到援救资金，而且如果结论有利于希腊，这也将为下一步展开减免债务的谈判创造了有利条件。</p>
-<p>
-此前，希腊政府承诺出资方在今年年内降低1%的退休金以节约18亿欧元的财政支出。欧盟、欧洲央行以及国际货币基金还要求希腊对包括所得税在内的税收制度进行大刀阔斧的改革。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"大众"面临新烦恼</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）围绕柴油车尾气侧量值作假丑闻，著名德国汽车制造商-大众集团首次面临在美国的一个协议销售网起诉本公司的法律纠纷。美国当地时间周三（4月6日），一名拥有3家车行的协议销售商向伊利诺斯州一家法院起诉大众。据代理相关法律纠纷的美国哈根斯·贝尔曼（Hagens Berman）律师事务所通报，该销售商称，因大众的系统性造假行为受到了欺骗。起诉书强调，通过安装用于操控尾气测量值的非法欺瞒软件，大众有目标地欺骗了协议销售商，使其卷入非法行为。哈根斯·贝尔曼律师事务所宣布，代理这一起诉是为组成集体诉讼走出的一步，其他销售商也可能参加进来。</p>
-<p>
-总部位于德国沃尔夫斯堡的大众公司暂未就这一起诉置评。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19171511/19120553" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19120553_404,00.jpg" alt="Deutschland VW Abgas-Skandal Symbolbild "></a>
-
-</div> <p>
-去年9月，大众承认，全球范围在1100万辆柴油车中安置了一种非法软件。该软件可以确认，本车是否正在测试台上，从而根据需要显示不超过规定的有害气体氮氧化物排放值。迄今，大众已因其造假行为受到政府部门、汽车所有人和股东提出大量起诉。其中，美国司法部对大众提出的违反环境保护法的起诉赔款额度高达460亿美元。</p>
-<p>
-<b>《商报》：仅大众未通过联邦机动车局检测</b></p>
-<p>
-作为对尾气造假丑闻的反应，德国联邦机动车局对50种品牌车作了是否有造假行为的检查。《商报》称，从德国政府和业内人士处获悉，联邦机动车局在对柴油车所作的后续检查中，只有在大众车那里发现了非法尾气操控行为的迹象。该报报道说，虽然其它制造商的车也可能充分利用了相关手段，但均未超越法定框架。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19171511/18969499" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969499_404,00.jpg" alt="VW Skandal USA" title="“大众”尾气丑闻在美国曝光面临巨额赔款诉讼"></a>
-<p>“大众”尾气丑闻在美国曝光面临巨额赔款诉讼</p>
-</div> <p>
-《商报》报道说，相关检查数据都送达了有关生产商，并请其表态；本月底，联邦交通部将公布一份终结报告，其中将包含检查结果及改进建议。</p>
-<p>
-交通部尚未就这一报道表示态度。</p>
-<p>
-<b>重审柴油车税务优惠政策</b></p>
-<p>
-作为从尾气测量值操控丑闻的教训之一，多个联邦州的环境部长考虑对柴油车征税。德新社获悉，北莱茵-威斯特伐、不来梅、汉堡、黑森和下萨克森等州的环境部长在一份共同文件中要求逐步取消柴油燃料相对于汽油所享受的税务优惠。</p>
-<p>
-相关要求来自本周四在柏林举行的环境部长尾气丑闻特别会议的一份决议草案。根据该草案，还将评估在城区内全面实施30公里时速限制和对汽车生产商设定电动车最低比例制的可行性。5州环境部长的这一决议草案最终是否能如愿通过，尚难预料。根据德国行政法，环境部长会议的决议必须全票通过，而德国共有16个州。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19171511/18969498" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18969498_404,00.jpg" alt="VW Skandal Environmental Protection Agency USA" title="美国环保署率先叫板“大众”"></a>
-<p>美国环保署率先叫板“大众”</p>
-</div> <p>
-<b>联邦机动车局的权威受质疑　</b></p>
-<p>
-由5州环境部长提交的会议决议草案还呼吁联邦政府，在欧盟层面致力于实现对机动车的实地检测，以确保"在真实行驶状态下对有效排放标准的遵守"，而相关费用须由生产商们承担。</p>
-<p>
-决议草案还要求取消联邦机动车局对汽车尾气的独家监控权。按5州环境部长的意愿，未来应由联邦环保局负责相关事务。如此，汽车生产商们或许得担心将来会受到更严厉监控了。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em><u>yingyong@dingyue.info</u></em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

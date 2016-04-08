@@ -33,13 +33,13 @@
 </h2>
 <p>达赖喇嘛在接受BBC采访时说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_taiwan_republic_passport_stickers" target="bbc-mirror">台立法院裁“台湾国”贴纸不违法后遭大陆谴责</a>
 </h2>
 <p>台湾立法院在两天前在审查护照条例时，作出决定称以后贴“台湾国”贴纸等将不违法。但这一决定在中国大陆引起广泛热议和强烈反弹。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_viet_china_oil_rig" target="bbc-mirror">越南再次要求中国撤走石油钻井平台</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>金立群承认，亚投行从筹办之初至今，遇到的质疑包括，能否建立起现代治理结构并实现高效管理，会不会抛弃现有的国际标准等。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_china_xinjiang_pakistan_deals" target="bbc-mirror">中国新疆企业与巴基斯坦签订二十亿协议</a>
 </h2>
 <p>新疆维吾尔自治区党委书记张春贤访问巴基斯坦并会见该国总理谢里夫，表示中巴经济走廊是“一带一路”建设的旗舰项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_macau_taiwan_trip" target="bbc-mirror">澳门民间团体被指因压力取消台湾交流团</a>
 </h2>
