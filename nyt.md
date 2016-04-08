@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinaletter/" target="nyt-mirror">中国器官捐献缺口怎么填？</a>
+</h2>
+<p>中国曾依靠摘取死囚器官用以移植。这一备受争议的体系叫停后，虽然自愿捐献的数字有所增加，但受传统观念、费用和制度不完善等影响，目前器官缺口高达约29万个。                Imaginechina, via Associated Press                在中国民众缅怀逝者的清明节前夕，人们在一块刻有器官捐献者名字的纪念碑前向亡者致敬并当场落泪。                北京——曹燕芳离开护士工作，成为一名全职的“人体器官捐献协调员”，劝说家人捐献刚去世的亲人的器官时，她给自己定下的目标是说服百分之一的家庭。那是2010年的事情。当时，中国建立了一个全国性的自...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160408/c08chinatrillin/" target="nyt-mirror">一首调侃中餐的美国打油诗引发争议</a>
 </h2>
 <p>美国美食作家加尔文·特里林在《纽约客》上发表了一首戏谑中餐的打油诗，引来广泛争议。批评者称这首诗反映了他对中国的畏惧和无知，特里林则表示自己只是在打趣。                Christian Hansen for The New York Times                作家加尔文·特里林（中）在纽约China Grill的一个余兴派对上。特里林写过大量关于美食的文章，包括美国境内的中餐美食。                作家加尔文·特里林(Calvin Trillin)的一首诗作发表在4月4日的《纽约客》(The New Yorker)上，诗中以一个愤怒的美国美食爱好...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160407/c07panamamedia/" target="nyt-mirror">谁公开了巴拿马文件？揭秘调查记者团队</a>
 </h2>
 <p>一条看似不起眼的讯息“对数据感兴趣吗”，引发了全球数百家媒体、约400名记者一年多的调查。他们分析深挖线索、完美地保密协作，最终在全球刮起风暴。                Schmidt/Hase, via European Pressphoto Agency                巴先·欧伯马尔（左）与弗雷德里克·奥尔伯迈尔，二人是《南德意志报》的记者，在一年多以前开始调查“巴拿马文件”。                把世界上的有钱人和有权人与一家兜售空壳公司和境外银行账户的神秘巴拿马律师事务联系起来的好几百万份私人金融文件的泄漏，开始于一年多前德国一家报纸收到的一位匿名举报者...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinapanama/" target="nyt-mirror">巴拿马文件再撼中共高层：刘云山张高丽家人上榜</a>
-</h2>
-<p>除已被曝光的习近平姐夫邓家贵外，刘云山的儿媳、张高丽的女婿都在英属维尔京群岛拥有离岸公司。胡锦涛时代，九常委中至少有五人的家属或密友开设离岸账户。                Ed Jones/Agence France-Presse — Getty Images                习近平2012年在北京。他的姐夫和离岸公司的关系几年前就已经为人所知。                                    Wu Hong/European Pressphoto Agency                    负责宣传工作的常委刘云山今年3月在北京。他的儿媳是一...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
