@@ -117,7 +117,7 @@
 </h2>
 <p>澳门的士业联合会内部文件周四流出，指因中央政府及澳门特区政府下令“制裁蔡英文当局”，所以取消原定七月前往台湾的交流团。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_sea_hunter_warship" target="bbc-mirror">美军反潜无人机械船”海猎号”举行下水礼</a>
 </h2>
