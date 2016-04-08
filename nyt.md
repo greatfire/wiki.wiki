@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160408/c08panama-putin/" target="nyt-mirror">“巴拿马文件”震动全球，各国政府反应不同</a>
+</h2>
+<p>英国首相卡梅伦抵抗数天后承认曾拥有一个离岸信托基金的股份。冰岛受丑闻影响更换总理。阿根廷总统可能面临刑事调查。俄罗斯总统普京称：这都是美国阴谋。                Pool photo by Dmitry Astakhov/Sputnik / Kremlin                2009，（左起）大提琴演奏家谢尔盖·P·罗尔杜金、弗拉基米尔·V·普京和德米特里·A·梅德韦杰夫在圣彼得堡音乐学院。                莫斯科——“巴拿马文件”引发的丑闻周四在世界各国政府继续引发震荡。俄罗斯总统普京称这是美国阴谋。冰岛更换了总理，英国首相大卫·卡梅伦也承认曾从一个离...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160408/tc08tb-sacrifice/" target="nyt-mirror">为什么古代社会流行五花八门的活人祭祀（英文）</a>
 </h2>
 <p>活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？（中文网欢迎读者试译本文。）                Paulus Swaen Old Maps & Prints                一副1827年的版画描绘了在大溪地地区的一次人祭。                摘要：活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？One thing that’s definitely gotten better over time: not as ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160407/c07up-evade/" target="nyt-mirror">从“巴拿马文件”看全球避税新动向</a>
 </h2>
 <p>各国法律行动和国际组织的努力让反避税的战争取得了一些胜利。用于藏匿财富的离岸公司在减少，向尚乏透明度的国家集中。“巴拿马文件”也显示了这一点。                    Pool photo by Dmitry Astakhov                    弗拉基米尔·普京和他多年的好友谢尔盖·罗尔杜金（左）。根据巴拿马文件，罗尔杜金是一名大提琴家，是数家俄罗斯最大的公司的股东。                    打击猖獗逃税行为的战争也许并非毫无希望。刚刚发生的泄密事件或许让这场战争的前景看起来很不乐观。从巴拿马的一家律师事务所泄露出来的大量文件显示，世界各地的显赫...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160407/c07first-draft-ivanka-trumps/" target="nyt-mirror">特朗普女儿个人品牌丝巾系中国制造，面临召回</a>
-</h2>
-<p>2万条伊万卡·特朗普品牌的丝巾被发现不合格，被召回。这些丝巾就是中国制造的。特朗普经常抨击美国公司把生产流程向海外转移的做法。但他和他的女儿也在这么做。                Damon Winter/The New York Times                2月8日，新罕布什尔州曼彻斯特无线竞技场，伊万卡·特朗普和她的父亲在一场竞选集会上。                唐纳德·J·特朗普(Donald J. Trump)常常就美国公司在海外制造产品的经济风险发表意见。现在，他可以把他的女儿在中国制造的围巾添加到关注名单里了。 消费者产品安全委员会(Consumer Pro...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
