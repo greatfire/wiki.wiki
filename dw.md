@@ -17,6 +17,106 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRqZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宪法保护机构与极右组织有复杂关系?</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这实在是给那种"机谋论"起了"磨上注水"的作用。根据这一论点，极右组织-地下纳粹（NSU）甚至有可能是德国宪法保护机构的产物。《世界报》主编奥斯特（Stefan Aust）领导的一个记者小组的调查结果显示，3名涉嫌极右翼恐怖分子隐遁后，其中两人曾为一家设址茨维考（Zwickau）的拆房公司干活。记者们毫不怀疑，一名叫做蒙德罗斯（Uwe Mundlos）的涉嫌恐怖分子从2000至2002年化名在新纳粹分子马尔施纳（Ralf Marschner）的建筑公司工作，马尔施纳同时是"线人"，向宪法保护机构提供有关极右组织和个人的活动情况。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19173287/19172412" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19172412_404,00.jpg" alt="NSU-Terrorist Uwe Mundlos" title="“地下纳粹”NSU成员蒙德罗斯"></a>
+<p>“地下纳粹”NSU成员蒙德罗斯</p>
+</div> <p>
+总共10起有种族主义动机的谋杀案中有5起就发生在这段时间内。"地下纳粹"NSU在一段录像中宣布为这些谋杀行为负责。该极右恐怖组织于2011年11月4日告破。同一天，孟德罗斯与其同伙伯恩哈特（Uwe Böhnhardt）的尸体在爱森纳赫（Eisenach）的一辆基本被烧毁的房车中被发现。调查人员和"地下纳粹"NSU案控方都相信，这两人是畏罪自杀，以避免在一次未遂银行抢劫后落网。</p>
+<p>
+<b>政府缄默</b></p>
+<p>
+"地下纳粹"NSU中的第三人是切培（Beate Zschäpe）。她是慕尼黑高级州法院相关审判案中的主要被告。她也有可能像蒙德罗斯一样，曾替同一名"线人"工作过。本周三（4月6日）晚间，德国电视一台播放了取名为"NSU疑团"的纪录片。该片首次提出了"蒙德罗斯的线人关系"这样的说法。</p>
+<p>
+但是，正如所有其它案件一样，真情到底若何，无法完全澄清，因为，政府方面拒绝提供所有涉及国家秘密情报工作的信息。《世界报》从联邦内政部长德迈齐埃那里得到的只是那个司空见惯的答复：有关线人问题，政府"出于国家安全考虑不提供信息"。联邦宪法保护局局长马森（Hans-Georg Maaßen）更表示，"没有论据"说明，蒙德罗斯曾受雇于"线人"马尔施纳。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19173287/19171259" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19171259_404,00.jpg" alt="Deutschland Stefan Aust Autor" title="《世界报》主编奥斯特"></a>
+<p>《世界报》主编奥斯特</p>
+</div> <p>
+<b>怪异案件</b></p>
+<p>
+新近的曝光和谣传再度强化了许多人对政府机构的怀疑。他们怀疑，有关"地下纳粹" NSU，政府知道的其实要比它所承认的为多。但是，一旦涉及宪法保护，不论是在众多议院调查委员会内，还是在"地下纳粹" NSU案审理程序中，每一个试图获得澄清的努力迄今均无结果。</p>
+<p>
+最离奇的事件与线人负责人安德里亚斯·Ｔ（Andreas T.）有关。2006年4月6日，卡塞尔（Kassel）一家互联网咖啡馆主人约兹加特（Halit Yozgat）被枪杀那天，他就坐在咖啡馆内。最初，他否认知道该咖啡馆。此后，警方对他的涉嫌参与谋杀的调查中止。有关此案的更多信息或许都在黑森州的宪法保护局的档案内，但均不予公开。</p>
+<p>
+<b>"线人"怀念昔日"好时光"</b></p>
+<p>
+提诺·勃兰特（Tino Brandt）是NSU和宪法保护机构之间错综复杂关系网中的一名关键人物。这位来自图林根的新纳粹分子的线人身份于2000年曝光，从此以后被圈内人士视为叛徒。在他的周围，"地下纳粹" NSU的3名成员一个个都有极端化的发展。如今，他因性犯罪被判多年刑期。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19173287/18973211" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18973211_404,00.jpg" alt="Deutschland NSU Prozess München" title="“地下纳粹”NSU案审理现场（2016.1.12）"></a>
+<p>“地下纳粹”NSU案审理现场（2016.1.12）</p>
+</div> <p>
+在"NSU疑团"电视纪录片中，提诺·勃兰特毫不掩饰对自己曾扮演过的双重角色的怀念：不论什么都改变不了过去那段时光给自己留下的"美好记忆"。他称，他们无须替自己在政治上的所做所为感到羞耻，没有人会背叛他人。</p>
+<p>
+对"线人"背景的最新揭露在政界人士和NSU谋杀事件受害人的从属起诉方律师引起强烈反响。联邦议院第二NSU调查委员会主席宾宁格尔（Clemens Binninger）认为，他多年来的那种怀疑得到了证实。这位基民盟成员对德新社表示，他无法想像，没有任何一名线人当时会不知道"地下纳粹"NSU的３名成员的行踪。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IRqU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰公投对谁说不？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）荷兰举行这场公投针对的其实并非乌克兰，而是欧盟--这是乌克兰总统波罗申科（Petro Poroschenko）的看法。他在个人网页上写道，"公投组织者针对的目标并不是欧-乌联系国协议，这是对欧洲价值传播的一个打击。"与此同时，俄罗斯政府发言人也称此次公投是对欧-乌协议的一次"不信任投票"。</p>
+<p>
+人们普遍认为，虽然60%以上的人对联系国协议投了反对票，但协议本身并不是造成这一结果原因，而只是一个导火索。协议的反对者要利用这一投票结果，向荷兰政府和欧盟发出警告。右翼民粹派政治家维尔德斯（Geert Wilders）在推特上对公投结果表示高兴："这是民众对布鲁塞尔和海牙的政治精英们投出的反对票。"</p>
+<p>
+为赞成一方组织宣传活动的属于反对党D66的政治家费尔霍芬（Kees Verhoeven）则认为，选民对欧盟和乌克兰都不满意。他对德国之声表示，许多荷兰人认为乌克兰是个相当腐败的国家，想到有一天乌克兰会成为欧盟成员，让人觉得欧盟的步子走得太快了。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19173282/19166637" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19166637_401,00.jpg" alt="Niederlande stimmen über Ukraine-Abkommen ab" title="荷兰首相吕特"></a>
+<p>荷兰首相吕特</p>
+</div> <p>
+<b>说不，有许多理由</b></p>
+<p>
+欧盟代表做出了克制、低调的反应。欧盟委员会主席容克（Jean-Claude Junker）表示对此感到"难过"，但强调欧-乌协议整体上不会受到公投的影响。欧盟理事会主席图斯克（Donald Tusk）表示将等待荷兰首相吕特（Mark Rutt）及其政府做出相应的决定。已经开始实施的对乌克兰的优惠条件将继续有效。</p>
+<p>
+吕特则要先好好考虑一下。尽管此次共投对政府不具有约束力，但吕特仍表示，他不会对公民表决的结果视而不见。费尔霍芬也认为："政府不应该批准协议，而是应该根据人们说不的原因寻找一个相应的解决办法。"但这是很困难的，因为投反对票的人当中，有的只是反对欧盟，有的是反对欧-乌协议，还有的是要求只签署一个包含贸易内容的协议。尽管如此，费尔霍芬认为政府还是应该努力尝试，认真考虑主要的反对意见。一年后荷兰将举行议会选举，这也给政府造成了更大压力。</p>
+<p>
+荷兰目前还是欧盟轮值主席国，因此格外引人注目。一段时间以来，荷兰不再是以前的欧洲模范生，荷兰人对欧洲一体化表现出越来越大的疑虑。2005年荷兰和法国均在公投中否决了欧盟宪法。吕特本人也并非欧洲一体化的热切支持者。他一再表示要在欧盟内部加强各个国家的发言权。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19173282/19167309" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19167309_404,00.jpg" alt="Niederlande Ukraine EU Referendum" title="说不的理由各不相同"></a>
+<p>说不的理由各不相同</p>
+</div> <p>
+<b>欧盟反对者欢呼</b></p>
+<p>
+欧盟议会中欧洲人民党的党团主席韦伯（Manfred Weber）在接受法新社采访时，批评吕特在公投前像其他布鲁塞尔精英人士一样没有抛头露面，而欧洲政治家需要的是亲民和鼓励民众参政，"欧洲必须变得更加民主"。他还试图打消反对乌克兰入盟者的担忧："我保证，在本届欧盟议会任期里，欧盟不会接纳新成员。"</p>
+<p>
+荷兰公投的影响远远超越了其国界。在今年6月将就是否留在欧盟举行公投的英国，首相卡梅伦（David Cameron）表示："我希望（荷兰）这一结果不会对英国的公投产生影响，因为我们所表决的题目有很大差别。"反欧盟的英国独立党（UKIP）党魁法拉奇（Nigel Farage）则在推特上欢呼，称荷兰公投结果是"民主的巨大胜利"。</p>
+<p>
+赞成欧-乌协议的荷兰反对党政治家费尔霍芬尽管同首相吕特一样是公投中失败一方，但他并不反对此类公投。但他指出，公民投票应该在议会做出决议之后，而不是像英国那样在之前进行。他说，全民公投是件好事，因为它能迫使政治家们努力更好地向民众阐释议会所做出的决定。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRq0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“冲突不是融入失败的表现”</a>
 </h2>
 <p>
@@ -1168,98 +1268,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IR2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：对非洲投资 中国更胜一筹</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E8%B5%84%E5%A4%A7%E9%87%87%E8%B4%AD-%E7%A9%B6%E7%AB%9F%E5%9B%BE%E4%B8%AA%E5%95%A5/a-19151901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中资大采购 究竟图个啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德语报刊周三关注了中资企业在海外的大规模收购潮，想探究中国的目的究竟何在。 (30.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9D%9E%E6%B4%B2%E8%AE%B0%E8%80%85%E5%85%8D%E8%B4%B9%E8%B5%B4%E5%8D%8E%E5%8F%97%E8%AE%AD-%E5%8C%97%E4%BA%AC%E5%BD%B0%E6%98%BE%E8%BD%AF%E5%AE%9E%E5%8A%9B/a-19070683" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">非洲记者免费赴华受训 北京彰显软实力？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>塞内加尔记者阿玛窦·萨拉·巴是数百名享受全额资助的中国行的非洲同行之一。去年，他参加了一次“培训班”，行程也包括参观长城以及中国国际广播电台总部。 (24.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B8%AD%E5%9B%BD%E4%B8%8E%E9%9D%9E%E6%B4%B2%E7%9A%84%E4%B8%80%E6%8B%8D%E5%8D%B3%E5%90%88/a-18896205" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：中国与非洲的一拍即合</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国与非洲之间的关系要好过西方国家。德国之声专栏作者泽林认为，其中原因在于，与西方仅仅提供技术和财政援助的方式不同，中国为非洲提供长期的投资。 (05.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E8%B4%A5%E5%85%B4%E8%80%8C%E5%BD%92%E7%9A%84%E9%9D%9E%E6%B4%B2%E4%BC%99%E4%BC%B4%E4%BB%AC/a-18896917" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：败兴而归的非洲伙伴们</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《柏林报》周六分析中非关系，称此次中非峰会的气氛较以往有所冷却，并分析了其中的症结；《世界报》则关注了中国美容、整形市场的蒸蒸日上。 (05.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）据路透社报道，周三（4月6日），德国总理默克尔与肯尼亚总统肯雅塔（Uhuru Kenyatta）在柏林会晤后表示："非洲国家期待的方案不单是修一条道路，而且连同融资方案在一起。"</p>
-<p>
-默克尔说，与此同时，这也是一个谁出手快的问题，"我们经常不是最快的"。</p>
-<p>
-默克尔强调说，在大型基建项目上，与中国相比，（欧洲）最欠缺的是提供"一揽子方案"。</p>
-<p>
-中国目前正在肯尼亚投资兴建一条铁路线。</p>
-<p>
-肯雅塔呼吁德国企业加大在肯尼亚的投资力度。他说，过去占主导地位的欧洲国家如今过于专注在本地区。肯雅塔表示，并非想要把中国伙伴挤走，而是希望"对重心进行微调"。</p>
-<p>
-肯雅塔在德国访问多日，日程也包括经济对话。</p>
-<p>
-德国经济界非洲协会此前预计，今年德国对非洲出口的增长势头将减弱。2015年德国的对非出口额增长6.5%，达到241亿欧元。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塞尔维亚总理：中国投资一到位 经济增长将翻番</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）塞尔维亚经济部周二（4月5日）宣布，中国河北钢铁集团有限公司拟出价4600万欧元（约合5200万美元）收购塞尔维亚斯梅代雷沃钢铁公司，并计划投资3亿美元用于扩大生产。</p>
-<p>
-欧盟委员会将对此进行评估。塞尔维亚正在申请加入欧盟。</p>
-<p>
-寻求连任的塞尔维亚总理武契奇(Aleksandar Vucic)表示，希望欧盟予以支持。他向记者表示："一旦完成该协议，塞尔维亚处境将大有改观。经济增长率有望从今年的1.75%跃升至明年的3.5-4%。"</p>
-<p>
-路透社分析认为，河北钢铁的收购报价意味着塞尔维亚5050个就业岗位得以保留。总理武契奇致力于关停该国亏损国有企业或实行私有化。但在欧洲钢铁业面临中国过剩产能和廉价竞争的压力背景下，塞尔维亚该钢铁厂在收购后若进一步扩大生产，或将引起欧洲其他国家钢铁业的不满。</p>
-<p>
-塞尔维亚斯梅代雷沃钢铁公司(Zelezara Smederevo)是该国最大的出口企业之一，但两年来每年亏损超过1亿美元。</p>
-<p>
-该公司首席执行官波耶克维奇（Bojan Bojkovic）表示，预计协议将在两周内签署。</p>
-<p>
-据路透社报道，河北省钢铁业存在产能过剩问题，当地政府要求钢铁企业削减国内产能，以海外项目取而代之。</p>
-<p>
-欧盟委员会一名官员则表示，塞尔维亚必须证明过去遵守了与欧盟的协议。根据协议，2015年2月以后，该国必须停止对钢铁业的国家补贴。</p>
-<p>
-据河北钢铁官方网站消息，去年11月，在中国总理李克强和塞尔维亚总理武契奇的共同见证下，河钢集团、"中投海外"与塞尔维亚政府签署了关于斯梅代雷沃钢铁公司的合作框架协议。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
