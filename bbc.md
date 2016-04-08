@@ -27,7 +27,7 @@
 </h2>
 <p>新疆维吾尔自治区党委书记张春贤访问巴基斯坦并会见该国总理谢里夫，表示中巴经济走廊是“一带一路”建设的旗舰项目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_macau_taiwan_trip" target="bbc-mirror">澳门民间团体被指因压力取消台湾交流团</a>
 </h2>
