@@ -87,7 +87,7 @@
 </h2>
 <p>美国贸易代表年度报告首次把中国互联网屏蔽政策列为贸易壁垒；中国则要求尊重网络主权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_panama_paper_peoples_daily" target="bbc-mirror">巴拿马文件：中共党报批西方媒体  网友质疑</a>
 </h2>
