@@ -29,6 +29,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_pope_francis_urges_more_family_understanding" target="bbc-mirror">罗马教皇呼吁少评判并可能接纳离婚者</a>
+</h2>
+<p>教皇将在这份文件中详细阐述他对家庭生活、婚姻、避孕以及抚养子女等问题的看法。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160408_press_uk_hk_china_us_scs_ship" target="bbc-mirror">美无人舰投入南海 英外相警告香港</a>
+</h2>
+<p>英媒4月8日中国相关消息包括美无人舰试航投入亚太；英外相访港，警不要放弃自由法治。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
 </h2>
 <p>美国牛仔放牧需要广阔的牧场，许多牧场主租赁联邦政府的土地。但是，对如何使用这些土地，出现两种完全对立的观点，甚至引发了冲突。</p>
@@ -39,7 +51,13 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港独立“不是一个现实的选择”</a>
+</h2>
+<p>英国外交大臣菲利普·哈蒙德在接受BBC在香港的记者采访时还说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
 </h2>
@@ -69,7 +87,7 @@
 </h2>
 <p>这是英国外交大臣五年多以来首次访问香港。哈蒙德可能在会见香港特首梁振英时强调香港重启政治改革的话题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_beijing_hotel_assault_arrest" target="bbc-mirror">中国警方称抓获北京酒店女子遇袭案男子</a>
 </h2>
@@ -95,6 +113,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">英首相称曾在离岸公司持股 反对党指“虚伪”</a>
+</h2>
+<p>英国首相卡梅伦此前说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相承认曾在离岸公司持股</a>
 </h2>
 <p>英国首相卡梅伦说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160407_lithium_fly_life" target="bbc-mirror">研究：锂可能披露人类老化秘密</a>
 </h2>
 <p>英国研究发现，低剂量锂可以延长果蝇的寿命。这一进展可能最终导致延长人类寿命或保持生命健康的新药问世。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160407_twletter_wong_chi_huey_casecase" target="bbc-mirror">台湾来鸿：浩鼎案卷起的风暴</a>
-</h2>
-<p>台湾中央研究院长翁启惠在立法院教育委员会要求下，发表声明说，他的人生从来没有受此名誉上严峻的挑战，且累及中研院及家人，身心俱疲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_tw_cabinet" target="bbc-mirror">台新内阁公布首波名单  两岸专家任发言人</a>
-</h2>
-<p>台湾即将执政的民进党星期四（4月7日）公布了首波内阁名单，发言人将是熟稔两岸政经的专家童振源，同时蔡英文的亲戚也入阁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160407_vid_china_money_smurfing" target="bbc-mirror">视频：中国人是如何向海外转移资金的？</a>
-</h2>
-<p>中国是目前世界第二大经济体，但中国经济正在持续放缓。因此，一些中国公民感到紧张，人们正在通过各种手段设法把钱存到海外。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_ang_san_suu_kyi_prisoners" target="bbc-mirror">昂山素季：缅甸将释放所有政治犯</a>
-</h2>
-<p>昂山素季说，缅甸新政府在今后两周内将释放所有被关押的政治犯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
