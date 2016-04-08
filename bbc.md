@@ -39,7 +39,7 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>这是英国外交大臣五年多以来首次访问香港。哈蒙德可能在会见香港特首梁振英时强调香港重启政治改革的话题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_beijing_hotel_assault_arrest" target="bbc-mirror">中国警方称抓获北京酒店女子遇袭案男子</a>
 </h2>
