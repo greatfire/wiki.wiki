@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160408/c08chinatrillin/" target="nyt-mirror">一首调侃中餐的美国打油诗引发争议</a>
+</h2>
+<p>美国美食作家加尔文·特里林在《纽约客》上发表了一首戏谑中餐的打油诗，引来广泛争议。批评者称这首诗反映了他对中国的畏惧和无知，特里林则表示自己只是在打趣。                Christian Hansen for The New York Times                作家加尔文·特里林（中）在纽约China Grill的一个余兴派对上。特里林写过大量关于美食的文章，包括美国境内的中餐美食。                作家加尔文·特里林(Calvin Trillin)的一首诗作发表在4月4日的《纽约客》(The New Yorker)上，诗中以一个愤怒的美国美食爱好...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160408/t08ms-mirror/" target="nyt-mirror">型男应该多长时间理一次发？</a>
 </h2>
 <p>优秀发型师也许能让你的发型保持很久，但具体是多久呢？三周？六周？还是10天？根据发型和场合的不同，你可能需要不同的答案。纽约时尚达人发表了他们各自的心得。                Alex Welsh for The New York Times                首席理发师加勒特·派克正在为顾客理发。                                    Marcy Swingle for The New York Times                    时尚顾问尼克·伍斯特常受到街拍摄影师的青睐，他每两周就要理一次发。              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinapanama/" target="nyt-mirror">巴拿马文件再撼中共高层：刘云山张高丽家人上榜</a>
 </h2>
 <p>除已被曝光的习近平姐夫邓家贵外，刘云山的儿媳、张高丽的女婿都在英属维尔京群岛拥有离岸公司。胡锦涛时代，九常委中至少有五人的家属或密友开设离岸账户。                Ed Jones/Agence France-Presse — Getty Images                习近平2012年在北京。他的姐夫和离岸公司的关系几年前就已经为人所知。                                    Wu Hong/European Pressphoto Agency                    负责宣传工作的常委刘云山今年3月在北京。他的儿媳是一...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160407/cc07france/" target="nyt-mirror">法国打击色情业，罚嫖客不罚妓女（英文）</a>
-</h2>
-<p>法国议会在周三通过法案，将通过惩罚嫖客的方式来打击色情业。根据新法规，对嫖客的罚款最高可达4000多美元。（中文网欢迎读者试译本文。）                Patrick Kovarik/Agence France-Presse — Getty Images                周三，法国议员穆德·奥莉维耶在国会上发言。                摘要：法国议会周三通过了一项法案，将通过惩罚嫖客的方式来打击色情业。根据新规，对嫖客的罚款最高可达4000多美元。法国总理称这是为女性争取权益的重大进步。据估计，法国有2万到4万名妓女。PARIS — After a deba...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
