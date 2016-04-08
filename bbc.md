@@ -21,13 +21,19 @@
 </h2>
 <p>美国国防部官员表示，美军星期四（4月7日）为一艘专门设计来猎杀潜艇的实验性自主航行无人舰举行了下水仪式。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_uk_hammond_hk_visit" target="bbc-mirror">英国外交大臣哈蒙德访港将谈“铜锣湾书店案”</a>
 </h2>
 <p>这是英国外交大臣五年多以来首次访问香港。哈蒙德可能在会见香港特首梁振英时强调香港重启政治改革的话题。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_beijing_hotel_assault_arrest" target="bbc-mirror">中国警方称抓获北京酒店女子遇袭案男子</a>
+</h2>
+<p>一段显示北京和颐酒店中女子被男子强行拖拽的片段引起中国网民广泛关注，北京警方在周五（4月8日）公布消息，称已在河南省抓获涉案的24岁男子。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时警方发布机场恐袭第三名疑犯视频</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾中央研究院长翁启惠在立法院教育委员会要求下，发表声明说，他的人生从来没有受此名誉上严峻的挑战，且累及中研院及家人，身心俱疲。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_tw_cabinet" target="bbc-mirror">台新内阁公布首波名单  两岸专家任发言人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160407_fooc_jp-woman_of_the_sea" target="bbc-mirror">记者来鸿：“海女”和“忍者”能否振兴日本经济？</a>
 </h2>
 <p>日本三重县将举行七国集团峰会。政府希望将三重县打造成为国际观光热点，振兴经济。当地传统的“海女”与“忍者”文化，是否能助一臂之力？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160407_hongkong_mong_kok_riot_court" target="bbc-mirror">香港旺角冲突：十名被告获撤销控罪</a>
-</h2>
-<p>旺角冲突43名被捕人士周四提堂，其中十名被告获撤销控罪，包括前“学民思潮”成员林淳轩及香港大学学生刊物《学苑》候任总编辑顾博谦。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
