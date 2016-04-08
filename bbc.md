@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
+</h2>
+<p>美国牛仔放牧需要广阔的牧场，许多牧场主租赁联邦政府的土地。但是，对如何使用这些土地，出现两种完全对立的观点，甚至引发了冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港书商“是被胁迫带走的”</a>
+</h2>
+<p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
 </h2>
 <p>金立群承认，亚投行从筹办之初至今，遇到的质疑包括，能否建立起现代治理结构并实现高效管理，会不会抛弃现有的国际标准等。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160407_press_review" target="bbc-mirror">英媒：中共高层家人涉及“巴拿马文件”</a>
 </h2>
 <p>周四，英国主要媒体继续关注中国官员家人涉及所谓“巴拿马文件”，另外还有几天前的“防火墙之父”翻墙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160407_coc_china_retired_age" target="bbc-mirror">大家谈中国：原来延迟退休官员也不喜欢？</a>
-</h2>
-<p>提前退休的干部可提高级别、增加待遇，甚至收入还有可能翻番。一句话，这些提前退休干部所得到的好处可比延迟退休强多了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_eu_referendum_govt_leaflets" target="bbc-mirror">欧盟公投：英政府耗资数百万宣传留在欧盟好处</a>
-</h2>
-<p>英国政府预计将耗资900万英镑，印发手册然后把它们发送到所有英国家庭，阐述为什么英国应该留在欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
