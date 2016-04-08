@@ -105,7 +105,7 @@
 </h2>
 <p>一段显示北京和颐酒店中女子被男子强行拖拽的片段引起中国网民广泛关注，北京警方在周五（4月8日）公布消息，称已在河南省抓获涉案的24岁男子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160407_brussels_suspect_video" target="bbc-mirror">比利时警方发布机场恐袭第三名疑犯视频</a>
 </h2>
