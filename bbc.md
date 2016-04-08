@@ -21,7 +21,7 @@
 </h2>
 <p>纵观城管与商贩之间的对决，受伤较多的总是商贩，他们大多数是弱势群体，从事着最简单的商品买卖活动，维系着最基本的生活。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_hongkong_aiib_president_jin_speech" target="bbc-mirror">金立群：亚投行不是一家中国的银行</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>这是英国外交大臣五年多以来首次访问香港。哈蒙德可能在会见香港特首梁振英时强调香港重启政治改革的话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_beijing_hotel_assault_arrest" target="bbc-mirror">中国警方称抓获北京酒店女子遇袭案男子</a>
 </h2>
