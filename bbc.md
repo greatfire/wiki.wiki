@@ -45,7 +45,7 @@
 </h2>
 <p>美国得克萨斯州一个空军基地发生枪击案，至少2人死亡。 当局初步认为，这起枪击案是谋杀及自杀性质，已经在一个房间里发现2具尸体。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">法警方：巴黎恐袭关键嫌犯阿布里尼被捕</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>纵观城管与商贩之间的对决，受伤较多的总是商贩，他们大多数是弱势群体，从事着最简单的商品买卖活动，维系着最基本的生活。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_pope_francis_urges_more_family_understanding" target="bbc-mirror">罗马教皇呼吁少评判并可能接纳离婚者</a>
 </h2>
