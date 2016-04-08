@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160408/tc08tb-sacrifice/" target="nyt-mirror">为什么古代社会流行五花八门的活人祭祀（英文）</a>
+</h2>
+<p>活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？（中文网欢迎读者试译本文。）                Paulus Swaen Old Maps & Prints                一副1827年的版画描绘了在大溪地地区的一次人祭。                摘要：活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？One thing that’s definitely gotten better over time: not as ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinafirewall/" target="nyt-mirror">中国“防火长城”挡住了它的缔造者</a>
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
@@ -141,12 +147,6 @@
 <p>2万条伊万卡·特朗普品牌的丝巾被发现不合格，被召回。这些丝巾就是中国制造的。特朗普经常抨击美国公司把生产流程向海外转移的做法。但他和他的女儿也在这么做。                Damon Winter/The New York Times                2月8日，新罕布什尔州曼彻斯特无线竞技场，伊万卡·特朗普和她的父亲在一场竞选集会上。                唐纳德·J·特朗普(Donald J. Trump)常常就美国公司在海外制造产品的经济风险发表意见。现在，他可以把他的女儿在中国制造的围巾添加到关注名单里了。 消费者产品安全委员会(Consumer Pro...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160406/c06chinamedia/" target="nyt-mirror">澎湃新闻上线英文版，没有“任务”只讲“故事”</a>
-</h2>
-<p>在中国媒体管制日益收紧之际，澎湃新闻把目光投向海外市场，推出了名为“第六声”的英文版。副主编魏星相信，“第六声”的政治色彩会“比较淡”。                Eric LeLeu for The New York Times                “我们只是用一种更具人性化的方式讲述这些故事，”魏星说道。他是由中国共产党监管的一家中文媒体的英文版“第六声”的编辑。                                    Eric LeLeu for The New York Times                    澎湃新闻将推出名为“第六声”的英文版，...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
