@@ -51,13 +51,13 @@
 </h2>
 <p>达赖喇嘛在接受BBC采访时说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_taiwan_republic_passport_stickers" target="bbc-mirror">台立法院裁“台湾国”贴纸不违法后遭大陆谴责</a>
 </h2>
 <p>台湾立法院在两天前在审查护照条例时，作出决定称以后贴“台湾国”贴纸等将不违法。但这一决定在中国大陆引起广泛热议和强烈反弹。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_viet_china_oil_rig" target="bbc-mirror">越南再次要求中国撤走石油钻井平台</a>
 </h2>
