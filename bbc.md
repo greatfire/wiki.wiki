@@ -75,7 +75,7 @@
 </h2>
 <p>星期五（8日），中国广州中级人民法院以“煽动颠覆国家政权罪”判处人权活动人士王默四年半有期徒刑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_us_china_internet_censor_trade" target="bbc-mirror">美国首列互联网屏蔽为贸易壁垒 中国反驳</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>纵观城管与商贩之间的对决，受伤较多的总是商贩，他们大多数是弱势群体，从事着最简单的商品买卖活动，维系着最基本的生活。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_pope_francis_urges_more_family_understanding" target="bbc-mirror">罗马教皇呼吁少评判并可能接纳离婚者</a>
 </h2>
