@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IRq0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“冲突不是融入失败的表现”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2014年夏天，在德国迎来难民危机高峰时期的前一年，德国联邦总统高克就已经表现出其敏锐的政治嗅觉，预示了即将到来的挑战。在当时的一次演讲中，他呼吁就难民危机进行一场"坦诚、务实和清醒的辩论"。人们应该在"人道主义准则"和"政治可行性"之间寻找一条折中道路。他的这一建议相当具有前瞻性。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%90%8E%E7%BB%A7%E4%B9%8F%E4%BA%BA%E9%9A%BE%E6%B0%91%E6%9D%A5%E8%A1%A5/a-18823692" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">后继乏人？难民来补！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>很多德国企业面临缺乏年轻一代员工的问题。特别是在德国东部，很多实习岗位都处于空缺中。难民能否填补这个缺口？下面是来自勃兰登堡的一个事例。 (08.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%AC%E6%98%AF%E5%90%8C%E6%A0%B9-%E7%9B%B8%E7%85%8E%E4%BD%95%E6%80%A5%E7%A7%BB%E6%B0%91vs%E9%9A%BE%E6%B0%91/a-19072473" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">本是同根 相煎何急？移民Vs难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>具有移民背景的德国公民对德国境内因战乱新涌入的难民、移民往往心生怨恨 – 这和主流群体没什么两样，虽然他们中许多原本就是难民出身。 (25.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%80%8E%E4%B9%88%E4%BA%86/a-18998575" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：德国人怎么了？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>科隆跨年夜之后，德国有关难民危机的讨论由一个极端走向了另一个极端。近半年来，专栏作者张丹红对她自以为熟悉的德国人越来越不理解。 (22.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E7%A9%86%E6%96%AF%E6%9E%97-%E6%80%8E%E6%A0%B7%E7%9C%8B%E9%9A%BE%E6%B0%91/a-19060686" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国穆斯林 怎样看难民？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国大约生活有400万穆斯林，其中将近一半拥有德国国籍。他们怎样看待眼下纷拥而至的难民？拥有土耳其血统的德国之声作者Canan Topçu走访了一些在德国生活多年的阿富汗、土耳其、波斯尼亚以及阿拉伯裔移民。 (19.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>日前高克在其柏林的官邸美景宫（Schloss Bellevue）举办的一次讨论会上，对来自政界和公民社会的代表再次发表了移民政策主旨演说。他阐述了在行动上应付了难民潮涌入之后，德国所面临的局面。他希望能够以此为衡量"融入工作的宽广范围"提供一份贡献。高克认为，对于所有已经进入德国的难民，融入事务必须尽快启动。</p>
+<p>
+<b>帮扶对象和建设性的争论</b></p>
+<p>
+除了德国联邦、各州以及地方政府目前现有的工作日程之外，这位联邦总统还提出了两条行动准则。一是来自基层的动力，比如在民间为难民寻找帮扶对象、辅导员、咨询人等。这与高克一向热衷于公民社会参与的政治风格也十分相符。通过这种民间的支持，可以在移民和当地居民之间搭建沟通的桥梁--毕竟融入并非仅凭国家行政就能完成的任务。高克还明确呼吁那些已经在德国安居乐业的其他移民群体也伸出援助之手。</p>
+<p>
+另一方面，由于移民常常会给社会造成紧张气氛--"大多数是出于对利益损失的恐惧"，因此就文化和社会领域的冲突展开坦诚的辩论也是非常重要的。这些冲突并不是移民融入失败的表现，而"恰恰相反"，高克强调，"在建设性的争论中，社会可以实现自我更新，并且越是公开化地讨论问题，社会就越是和平安定"。因此，一个移民国家社会必须是一个具有协商能力的社会。而这个讨论的园地不能被"民粹主义者和种族主义者"所占领。</p>
+<p>
+<b>基本法与公民义务</b></p>
+<p>
+和以往一样，高克仍然将德国基本法作为其演讲的主线。这也意味着，当与社会主流持不同意见者没有获得依据基本法规定应该享有的保护时，必须要坚持原则。而对于那些违反法律的文化"异类"，也不应该加以容忍。</p>
+<p>
+但是高克发问，除了法律之外，还有什么可以将所有德国公民、移民和"临时居民"联系在一起呢？"能够将我们大家在德国联系在其一起的，应该是一种公民的态度。……也就是说，我们大家首先都是公民，然后才涉及到我们的文化和宗教背景。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19173252/19110365" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19110365_404,00.jpg" alt="Deutschland Frankfurt a.M. Werkstatt für Frauen Flüchtlinge Bild 1" title="一名来自叙利亚的难民女性在裁缝店帮工"></a>
+<p>一名来自叙利亚的难民女性在裁缝店帮工</p>
+</div>
+<p>而作为公民的身份也意味着"我们要互相关照，互相尊重，承担责任，积极参与"，高克描述道。"我们知道，民主、自由和宽容并不是天然形成的，我们必须要不断地为其注入新的生命力，有时候也要为捍卫它们作出斗争。"</p>
+<p>
+只有"各种不同出身的个人，在平等的条件下尽可能多地参与社会公共生活"，融入工作才算是成功了。因此，融入的目标应该是，让尽可能多的"希望留在德国并且有权利留在德国的新移民得到支持，尽快获得这种公民的身份，甚至可以成为德国公民"。</p>
+<p>
+这位联邦总统鼓励人们拿出勇气。尽管发生了众多改变，但是德国仍将忠于其法治精神，忠于自由和文化基础。"不要被恐惧所左右！"高克呼吁人们为德意志联邦共和国书写新的成功篇章。"我们可以建成一个社会，在这里重要的不是一个人来自哪里，而是他是谁，他要到哪里去。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IRmh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦内政部：抵德难民人数显著下降</a>
 </h2>
 <p>
@@ -1177,93 +1257,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：贫富鸿沟助推中国梦？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>《南德意志报》</b>注意到了一名华裔美国学者的一项研究。该研究显示，虽然中国社会的贫富差距在扩大，但是中国民众的生活满意度却也在上升，其中的原因非常微妙。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AE%A1%E5%88%92%E5%85%AD%E5%B9%B4%E5%86%85%E5%AE%9E%E7%8E%B0%E5%85%A8%E6%B0%91%E8%84%B1%E8%B4%AB/a-18776580" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国计划六年内实现全民脱贫</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国务院官员表示，希望在六年内让贫困线以下的7000万人口全部脱贫，平均每月减贫100万人。 (12.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%83%E6%9F%A5%E8%85%90%E8%B4%A5%E6%B1%A1%E6%9F%93%E5%92%8C%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D%E8%AE%A9%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%93%8D%E7%A2%8E%E5%BF%83/a-18740920" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">调查：腐败、污染和贫富差距让中国人操碎心</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据美国调研机构最新的一份调查报告，大多数中国人最担心的问题包括官员腐败、空气和水污染、食品安全以及贫富差距拉大。其中逾一半人认为腐败将有所好转的说法引起网民质疑。 (25.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%AF%8C%E8%A3%95%E9%98%B6%E5%B1%82%E5%A3%AE%E5%A4%A7-%E7%BD%91%E6%B0%91%E5%8F%B9%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D%E5%A4%AA%E5%A4%A7/a-18421840" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众富裕阶层壮大 网民叹贫富差距太大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>如果你的个人可投资资产在60万元至600万元之间，那么你已进入“中国大众富裕阶层”。《福布斯》发布最新白皮书，介绍该阶层的收入来源、投资新招和发展前景。 (30.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%AF%8C%E8%A3%95%E9%98%B6%E5%B1%82%E5%A3%AE%E5%A4%A7-%E7%BD%91%E6%B0%91%E5%8F%B9%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D%E5%A4%AA%E5%A4%A7/a-18421840" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众富裕阶层壮大 网民叹贫富差距太大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>如果你的个人可投资资产在60万元至600万元之间，那么你已进入“中国大众富裕阶层”。《福布斯》发布最新白皮书，介绍该阶层的收入来源、投资新招和发展前景。 (30.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E8%B4%A2%E5%AF%8C%E6%8A%A5%E5%91%8A%E5%88%86%E9%85%8D%E4%B8%8D%E5%85%AC%E5%8A%A0%E5%89%A7-%E4%B8%AD%E5%9B%BD%E4%B9%9F%E4%B8%8D%E4%BE%8B%E5%A4%96/a-17995469" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球财富报告：分配不公加剧 中国也不例外</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>瑞信银行（Credit Suisse）最新发表报告称，去年全球财富猛增8.3%，达到创纪录的263万亿美元。但与此同时，包括中国在内的许多地区财富分配不公现象也进一步加剧。 (14.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"只要对美好的未来抱有希望，人们甚至可以接受眼前的巨大不公。这种希望就好像毒品一样。在中国，它甚至还有着神奇的副作用。中国的农村地区，贫富差距尤其大，但偏偏在那里，民众的生活满意度尤其高。这究竟是怎么回事？它是中国版的美国梦：每个人都能成功。拥有这种信念的穷人，会将身边的富人当作努力奋斗的动力。不过，这种效应的能量有限，也不能成为为贫富差距正当化的理由。"</p>
-<p>
-文章随后介绍了美国密歇根州立大学华裔学者Felix Cheung的研究，指出社会不公正对生活满意度的正面刺激效应只出现在中国偏远地区的农村，在城市地区该效应却并不明显。</p>
-<p>
-"在乡村，新近致富的邻居能够点燃他人的希望，让人认为自己的幸福也快要到来。中国梦在乡村鲜活地存在着。但在城市，中国梦却引发雾霾。Cheung的 研究现实，城市居民的生活满意度和社会不公的程度没有相关性--既非正相关，也不是负相关。但是我们可以这样认为：城市居民已经失去了幻想，身边其他人的成功不一定能点燃他们的幸福梦。"</p>
-<p>
-研究者还进一步解释说，农村地区的人际关系更为紧密，因此邻居的成功也对尚未致富的其他人更有示范效应；而在经济已经较发达的城市地区，穷人却要面对无数多的更富的人，这会削弱他们的希望、进而降低他们的生活满意度。</p>
-<p>
-文章最后指出，2012年，中国的基尼系数已经达到了0.55，而即便是发达国家中分配特别不公的美国，基尼系数也不过0.45。"中国正在各个领域全面赶超。根据多项研究显示，美国社会的不平等正在降低民众的生活满意度、侵蚀民众对社会的信任。在中国，这种情况也即将出现。"</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5962553_4,00.jpg" alt="E-Bikes Lastentransporter" title="快递业离不开电动自行车"><p>快递业离不开电动自行车</p>
-</div> <p>
-<b>《法兰克福汇报》</b>驻上海记者则注意到了中国当局最近开始向电动轻骑宣战。作者先是以轻松愉快的笔触写道：</p>
-<p>
-"漂亮、快速、便宜。骑着电动轻骑探索中国城市的钢筋水泥森林，真是非常快活。作为派驻上海或是北京的西方人，很快就能认识到中国制造的电动轻骑的好处。最高时速能接近60公里，铮亮的塑料外壳模仿着意大利轻骑Vespa的模样，价钱却只要2000元人民币。它们可以在家充电，而中国的电费很便宜。在拥堵的城市街道上，电动轻骑能够给人以无价的自由。"</p>
-<p>
-"尽管许多中国的中产阶级根本就不想碰一下这种廉价产品的车把手；甚至我的一个在上海生活了15年的德国同事，也曾鄙夷地说，他可不想骑着这种车'就像一个法国实习生'。但是，电动轻骑就是中国仅存的社会主义元素之一。坐在人造皮革座椅之上，我这个派驻中国的富足西方人和那成千上亿的农民工是平等的，他们骑着电动自行车赶去摩天大厦的工地，或者为淘宝商家送快递。……如今，中国的电动轻骑数量已经达到了2亿，在它的车轮之上，载着中国的经济奇迹。又有谁会在意它引发的众多交通事故呢？人们驾驶着这种悄无声息的电动轻骑，在夜间逆向行驶，甚至为了省电还关掉车灯。"</p>
-<p>
-随后作者笔锋一转指出，中国政府在意电动轻骑引发的交通事故。近期，北京以及广东已经陆续出台了电动轻骑的禁令。但是过去数年间，中国当局多次试图禁止电动轻骑，都以失败告终。</p>
-<p>
-"理由很简单：中国每1000人的汽车保有量是70辆，而城市公共交通尽管进步迅速，但是依然不能满足北京、上海等特大城市居民的需求。因此，许多职工就选择电动轻骑。而服务业也尤其依赖这种交通工具。"</p>
-<p>
-文章指出，中国方兴未艾的快递业务、餐饮外卖业务都离不开电动轻骑。而随着禁令出台，许多服务业从业者都面临着不小的麻烦。"《环球时报》报道称，北京90%的饭店都是依靠电动轻骑派送外卖；而现在，餐饮经营者已经在考虑用普通自行车送外卖。若真是这样，那在飞速发展的中国首都，就又会出现80年代之前的场景。那时的中国，还是自行车王国。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
