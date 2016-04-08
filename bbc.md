@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_viet_china_oil_rig" target="bbc-mirror">越南再次要求中国撤走石油钻井平台</a>
+</h2>
+<p>越南星期五（4月8日）要求中国把海洋石油981号钻井平台从南海一个边界仍在划定中的区域移走，并表示北京的单边行动使地区紧张复杂化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_hk_china_activists_dissent_sentenced" target="bbc-mirror">支持香港“占中” 中国四人因“煽动颠覆”入狱</a>
 </h2>
 <p>星期五（8日），中国广州中级人民法院以“煽动颠覆国家政权罪”判处人权活动人士王默四年半有期徒刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_us_china_internet_censor_trade" target="bbc-mirror">美国首列互联网屏蔽为贸易壁垒 中国反驳</a>
+</h2>
+<p>美国贸易代表年度报告首次把中国互联网屏蔽政策列为贸易壁垒；中国则要求尊重网络主权。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_panama_paper_peoples_daily" target="bbc-mirror">巴拿马文件：中共党报批西方媒体  网友质疑</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>纵观城管与商贩之间的对决，受伤较多的总是商贩，他们大多数是弱势群体，从事着最简单的商品买卖活动，维系着最基本的生活。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_pope_francis_urges_more_family_understanding" target="bbc-mirror">罗马教皇呼吁少评判并可能接纳离婚者</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_uk_natuional_lottery" target="bbc-mirror">英国彩票创纪录 开出3510万英镑头奖</a>
 </h2>
 <p>英国国家六合彩管理公司目前还没有说明这张中奖金额3510万英镑的彩票是一人独买，还是多人合买，也没有透露奖票在哪里售出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">英首相称曾在离岸公司持股 反对党指“虚伪”</a>
-</h2>
-<p>英国首相卡梅伦此前说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160407_panama_papers_cameron" target="bbc-mirror">巴拿马文件：英首相承认曾在离岸公司持股</a>
-</h2>
-<p>英国首相卡梅伦说，他和妻子曾经在他父亲建立的一个离岸基金拥有股份，但是他们在2010年以3万英镑的价格出售了这些股权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
