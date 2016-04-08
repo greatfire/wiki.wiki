@@ -33,7 +33,7 @@
 </h2>
 <p>美国国防部官员表示，美军星期四（4月7日）为一艘专门设计来猎杀潜艇的实验性自主航行无人舰举行了下水仪式。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_uk_hammond_hk_visit" target="bbc-mirror">英国外交大臣哈蒙德访港将谈“铜锣湾书店案”</a>
 </h2>
