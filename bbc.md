@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_usa_apple_iphone_data_access" target="bbc-mirror">美司法部再次要求苹果公司协助解锁手机</a>
+</h2>
+<p>美国司法部将就一宗毒品案要求苹果（Apple）公司帮助解锁一台手机。一位波士顿法官已下令苹果公司就一宗刑事案协助当局。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
 </h2>
 <p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>沙特和埃及宣布将在红海建造一座桥梁。沙特国王萨勒曼表示，这么做将把非洲与亚洲连接起来，将大大促进两个大陆的经贸活动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_base_shooting" target="bbc-mirror">美国得州空军基地发生枪击案 2人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160408_coc_china_market_officers" target="bbc-mirror">大家谈中国：城管叫嚣“随便拍”，莫把权力变成了“私有物”</a>
 </h2>
 <p>纵观城管与商贩之间的对决，受伤较多的总是商贩，他们大多数是弱势群体，从事着最简单的商品买卖活动，维系着最基本的生活。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_pope_francis_urges_more_family_understanding" target="bbc-mirror">罗马教皇呼吁少评判并可能接纳离婚者</a>
-</h2>
-<p>教皇将在这份文件中详细阐述他对家庭生活、婚姻、避孕以及抚养子女等问题的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
