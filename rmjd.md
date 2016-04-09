@@ -14,6 +14,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fazhibobao/20160409/15524.html" target="rmjd-mirror">王珉的江淮旧事 </a>
+</h2>
+<p>
+	  <p class="detailPic" style="margin: 0px auto 10px; padding: 0px; text-indent: 28px; font-size: 14px; text-align: center; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><img alt="" height="259" src="http://www.rmjdw.com/uploads/allimg/160409/1UHT201-0.jpg" style="border: 0px; vertical-align: bottom; display: block; margin: 0px auto;" width="550"></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">《财经》记者张玉学尹岳/文</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2016年2月，中央巡视组开展巡视“回头看”，对已巡视过的省份、单位进行“回马枪”巡视，辽宁是第一批接受巡视的四省之一。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">未曾料到，“回马枪”刚刚开始，辽宁省委原书记王珉便应声落马。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉出身安徽淮南书香世家，祖父曾是旧时军队将领，父亲王积是著名医学专家，曾任淮南市副市长、市人大常委会副主任。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">作为当地名门之后，王珉深耕学业，在高校任职13年后突然进入仕途，以“学识渊博”、“教师出身”、“懂经济”之誉，获评“学者型官员”。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉偏爱江苏，调入东北后打开引资大门，许多江苏企业涌入投资，即便退居二线后，王珉也长期居住<a href="http://app.travel.ifeng.com/city_detail_259" style="text-decoration: none; color: rgb(0, 66, 118); font-weight: bold;" target="_blank">苏州</a>。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><strong>王珉祖父临终前曾留下遗训，要求子孙后代不得从政。</strong></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><strong>对此祖训，官至省级的王珉显然并未遵守，其落马时不知是否会想起祖上这一训嘱。</strong></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><strong>对同学“没有官架子”</strong></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉出生于1950年。他出生时，国立贵阳医学院毕业、曾在贵阳省立医院和<a href="http://app.travel.ifeng.com/city_detail_261" style="text-decoration: none; color: rgb(0, 66, 118); font-weight: bold;" target="_blank">南京</a>中央医院工作过的王积，正忙于安徽省淮南矿工医院的创建。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王积作为淮南医疗卫生事业的主要奠基人，长期担任淮南市科普协会主席，先后被选为淮南市副市长、市人大常委会副主任、安徽省政协常委等职，是著名的外科专家。王珉母亲退休前则担任淮南矿工医院的护士长。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉原籍为安徽长丰县水家湖乡王家圩。王家圩原属寿县，后划归淮南市大通区。王家在寿州（现称寿县）是书香门第。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王积所作的《回忆录》称，王珉的祖父王庆云，21岁考中秀才，26岁经复试被荐为贡生，在北伐战争中，加入革命组织，任起义军淮上军的总司令。北伐成功后，他自认是个读书人，不愿卷入官场，在上海法租界隐居多年。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉一辈或受王积影响，子女中除王珉外均从事医疗相关工作。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">不少同学、故交认为，王珉是一个谨慎务实的人，对他被调查一事“感到意外”。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉生于淮矿，幼年从托儿所到小学、初中，均在当时淮南矿务局所在地九龙岗度过，接触之人多为矿山子弟。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">初中同学回忆，王珉的成绩总是名列前茅，在班里担任学习委员，“王珉任辽宁省委书记时，我的几个同学曾去找过他，他对老同学很热情，一点官架子都没有”。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">“文革”开始时，王珉初中刚毕业。因王积有教授和“走资派”双重“黑”身份，被迫接受“造反派”批斗，之后转入劳动改造，1968年后，王家五个子女陆续下放农村，王珉下放到舒城县石岗公社，直到1972年4月，才被招工到淮南化工机械厂，成为一名开刨床的钣金工。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王积在《回忆录》中写道，1973年招收工农兵青年上大学，王珉有求知上学的强烈欲望，就向王积提出想上大学的要求。王积硬着头皮找了淮南市相关领导，幸得到支持。1975年9月，王珉被推荐到淮南煤炭学院（现安徽理工大学）机电系矿机专业学习，后留校在机制工艺教研室当教师。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1979年，恢复高考后第一届研究生招生，王珉被北京航空学院（现北京航空航天大学）录取。1981年12月，王珉研究生毕业后又回到淮南煤炭学院当教师。1983年2月，他在南京航空学院（现南京航空航天大学）机械工程系机械制造专业攻读博士研究生。当工人时的娴熟技术与对科研的兴趣，使他在金属材料切削领域有诸多建树。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1986年4月，王珉当上南京航空学院机械工程系讲师、实验室主任，1994年6月，担任南京航空航天大学常务副校长。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">1994年，在高校任职13年后，毫无从政经历的王珉突然出仕，担任正厅级的江苏省省长助理。这时距他出任南京航空航天大学常务副校长仅一个月。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">44岁的王珉为何在象牙塔中求学任教近20年后进入仕途？王珉的双胞胎哥哥对《财经》记者称，可能是“政治环境的需要，也是国家的需要”。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><strong>偏爱江苏</strong></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉在江苏执政10年，对江苏充满感情。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">在卸任辽宁省委书记退居人大二线后，王珉并未回淮南祖籍，而是长期居住在苏州。对淮南老家，王珉一直低调相对。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2014年2月1日，王积去世，王珉正担任辽宁省委书记。据王珉之前的邻居介绍，王珉回淮南没有让家人通知淮南市有关领导，葬礼举行得很低调，家属对参加葬礼的亲朋好友及淮南市党政官员、医院职工均未收礼金，也未让送花圈。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">村民称，村子里没有因他而发生改变，甚至修祠堂让他捐钱、题字，他都婉拒了。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">不过也有可能是出于保护家里人考虑，据熟识王珉的人介绍，王珉谨小慎微，基本上不怎么与老家人接触，“生怕出什么事情”。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">“曾经有苏州、吉林、辽宁等地的开发商来找过我，要我帮忙引荐去见见王珉，我一听就赶紧拒绝了。”王珉的哥哥对《财经》记者称。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">因王珉在东北任职时长于招商引资，许多江苏企业到东北投资，诸多江苏商人和王珉产生交集。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">王珉任辽宁省委书记期间，在一起苏州商人亲属涉及的命案背后，亦出现他的身影。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">苏州市吴中区人大常委会主任张炳华向《财经》记者介绍，早在2000年左右，王珉担任江苏省主管教育的副省长时，与时任苏州市吴中区教育局局长朱天晓结识并交好。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">在2002年王珉主导的国企改制大潮中，王珉亲自操作将吴中区教育局下属的企业改制为江苏吴中集团有限公司（下称吴中集团），此后经过重组完成上市，朱天晓从政府官员华丽转身为当地著名企业家。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">朱天晓与南京市原市长季建业（已获刑）过从甚密。从1995年开始，几乎每年的初一均由其召集季建业在苏州的政商圈朋友聚会，地点就在吴中集团的公司餐厅。朱天晓先后九次向季建业及其亲属行贿钱物241万元，并曾因此被有司要求协助调查。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">2010年11月6日晚，29岁的朱江涛与情人在苏州市吴中区小石湖将已被故意灌醉的妻子张岚推入湖中淹死。张岚为时任吴中区副区长张炳华的女儿，而凶手朱江涛则是朱天晓的侄子。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">公安机关三天即侦破此案。多名知情人士证实，时任辽宁省委书记王珉曾专程返回苏州十多天，协调公检法，试图使朱江涛免于死刑。但由于此案民间舆论压力很大，朱江涛最后还是被执行死刑。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><strong>王珉祖父在民国时期挂冠退隐，无心仕途的王庆云临终前曾留下遗训，要求子孙后代不得从政，最好从医救人。回看王珉经历，不胜唏嘘。</strong></span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20160409/15523.html" target="rmjd-mirror">王珉浮沉 </a>
 </h2>
 <p>
@@ -316,7 +403,7 @@
 <p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
 	<span style="font-size:18px;">2014年3月10日，恒力炼化注册成立，法定代表人陈新华，注册资金29.66亿元人民币，股东是由陈建华夫妇控制的恒峰公司和恒能投资。2015年8月28日，恒力炼化股东进行变更，增加了恒力石化，同年10月19日，恒力炼</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20160406/15522.html" target="rmjd-mirror">湖南衡阳雷政富案始末 </a>
 </h2>
@@ -1784,160 +1871,6 @@
       </p>
 <p>
 	<small> ============== 87天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fayanguancha/20160111/15257.html" target="rmjd-mirror">蒋洁敏妻子敛财的“夫人路线”</a>
-</h2>
-<p>
-	  <p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/allimg/160111/105I42F6-0.jpg"></span></p>
-<p class="picIntro">
-	<span style="font-size:18px;">蒋洁敏夫妇居住的大石桥胡同某小区房舍，是中石油集团分给蒋洁敏的已购公房。小区于1999年建成，即使到了今天，仍是二环内最高档小区之一。</span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/allimg/160111/105I45424-1.jpg"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;"><span style="font-family: 楷体_GB2312, 楷体;">蒋洁敏、史奎英夫妇为蒋峰购买的北京市昌平区三水青清庄园别墅，案发后该房产已被查封。</span></span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/allimg/160111/105I44910-2.jpg"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">史奎英工作过的青海油田驻京办已撤销，部分人员分流到青海油田北京疗养所。</span></p>
-<p style="text-align: center;">
-	<strong><span style="font-size:18px;">涉嫌与丈夫共同受贿1000余万元，为蒋下属提拔调动吹“枕边风”</span></strong></p>
-<p>
-	<span style="font-size:18px;">  2013年8月底，原国资委主任、中石油董事长蒋洁敏及其妻子，儿子被带走。2015年10月，蒋洁敏犯受贿罪、巨额财产来源不明罪、国有公司人员滥用职权罪，被判处有期徒刑16年。其妻史奎英和其子蒋峰相关案件已进入司法程序。</span></p>
-<p>
-	<span style="font-size:18px;">  蒋氏夫妇被查，源于在周永康指使下，蒋洁敏滥用职权为周滨、曹永正、李晓梅等人谋取利益，扰乱了国家油气资源管理等秩序，使国家利益遭受重大损失；也源于蒋氏夫妇收取下属财物，为下属在项目建设、职务调整、职级晋升等事项上谋取利益。</span></p>
-<p>
-	<span style="font-size:18px;">  案件知情人告诉新京报记者，史奎英是中石油下属单位基层退休干部，然而，因其夫掌舵中石油，中石油各方大吏经常求上家门。她接受蒋洁敏下属宴请，请托，甚至越过蒋洁敏直接吩咐其下属做事。蒋洁敏被认定的受贿罪，财物多由史奎英收受；所犯巨额财产来源不明罪，也与史有关。</span></p>
-<p>
-	<span style="font-size:18px;">  史奎英收受钱物后，都会告知蒋洁敏。而部下向蒋洁敏提出要求，一直没有音信的，在送给夫人钱物、求夫人向蒋洁敏“做工作”后，往往能如愿以偿。</span></p>
-<p>
-	<span style="font-size:18px;">  身为部级领导夫人，与大多数中国式传统家庭一样，遵循“男主外、女主内”模式，史奎英是“内掌柜”，掌握着家中财政大权。</span></p>
-<p>
-	<span style="font-size:18px;">  与大多数母亲一样，史奎英溺爱独子蒋峰，送蒋峰钱物，并为蒋峰购买房产别墅。蒋峰则栽在他素日爱玩的改装车上，在中石油下属公司的一项技术合同中充当“掮客”谋利，收受4台汽车而落马。</span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><strong>夫妻同被查</strong></span></p>
-<p>
-	<span style="font-size:18px;">  蒋洁敏之妻史奎英，是中石油青海油田驻京办事处基层退休干部。蒋洁敏从青海调任中石油总公司后，史奎英随之调到青海油田驻京办，管理办事处资产。</span></p>
-<p>
-	<span style="font-size:18px;">  北京市西城区大石桥胡同某欧式豪宅小区。不少影视明星、国企高管均安家于此。</span></p>
-<p>
-	<span style="font-size:18px;">  一幢楼的三楼某居室是原国资委主任、中石油董事长蒋洁敏夫妇的家。2013年8月底，蒋洁敏和其妻史奎英、其子蒋峰被带走时，蒋峰的妻子正身怀有孕。</span></p>
-<p>
-	<span style="font-size:18px;">  那一天，并不常来的蒋峰夫妻前来看望父亲，“当时是六点多钟，刚下班，蒋峰夫妻来了还没两分钟。来了一群便衣，带走了蒋洁敏。第二天带走了蒋洁敏的老婆和儿子，连司机家也抄了。”当时目睹的物业人员告诉新京报记者。</span></p>
-<p>
-	<span style="font-size:18px;">  蒋洁敏是山东阳信县商店镇蒋家村人，史奎英则是邻镇河流镇人。史奎英比蒋洁敏小两三岁。蒋洁敏20多岁时，经人介绍与史结婚。育有一子蒋峰。</span></p>
-<p>
-	<span style="font-size:18px;">  “蒋洁敏很朴素，有时会和媳妇一起遛弯，根本就看不出来是当官的。”同住在大石桥胡同小区的邻居说。</span></p>
-<p>
-	<span style="font-size:18px;">  与蒋洁敏的评价相反，“他老婆穿得不错。很刁，凡人不理。有次一楼有人停车堵住她家车位了，叫了物业的头头来，说话挺厉害。她回来时坐车，走也坐车，打交道不多。蒋洁敏是贫下中农的儿子，一步步走过来的，可惜了。”大石桥胡同蒋洁敏家所在小区的物业人员称。</span></p>
-<p>
-	<span style="font-size:18px;">  蒋洁敏之妻史奎英，是中石油青海油田驻京办事处基层退休干部。蒋洁敏从青海调任中石油总公司后，史奎英随之调到青海油田驻京办，管理办事处资产。</span></p>
-<p>
-	<span style="font-size:18px;">  现在，青海油田驻京办已撤销，人员分流到昌平郊区的青海油田北京离退休管理基地或青海油田北京疗养所。</span></p>
-<p>
-	<span style="font-size:18px;">  “当时办事处哪有什么资产啊，房子是租的一个单元，只有三四台车，几台电脑，办公桌……没几年她就退休了。办事处上班其实也没什么事，高原地区的女职工50岁就可以退。”原办事处一位管理人员说。</span></p>
-<p>
-	<span style="font-size:18px;">  与小区物业人员的评价不同，办事处管理人员对史奎英评价还不错：当时穿衣打扮一般，和大家差不多；那时办事处在黄寺大街，离中石油总公司和她家近，她按时上下班，不搞特殊；和同事关系不错，没架子。蒋洁敏调总公司当大领导后，青海油田领导来北京开会，蒋氏夫妇经常会来办事处看望，一起吃饭；青海局领导有时也到蒋家探望。</span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><strong>房子上的腐败</strong></span></p>
-<p>
-	<span style="font-size:18px;">  王文沧安排孙某支付了华悦国际该房的购房款及装修款480多万元。史奎英支付给王文沧购房款160万。至案发时，差价款321万多元一直不曾支付。</span></p>
-<p>
-	<span style="font-size:18px;">  新京报记者调查获知，2004至2013年，蒋洁敏利用职务上的便利，为他人在项目建设、职务调整、职级晋升等事项上谋取利益，直接或通过其妻史奎英索取或非法收受贿赂，共计1400余万元。</span></p>
-<p>
-	<span style="font-size:18px;">  据了解，蒋洁敏、史奎英夫妇从中国华油集团总经理王文沧处谋取了最多的利益。</span></p>
-<p>
-	<span style="font-size:18px;">  案件知情人说，中国华油集团是中石油集团的全资子公司，蒋洁敏为华油集团出力甚多。2008年底至2009年初，中石油有关领导曾提出将华油集团盈利的小油田开发业务收走。华油集团总经理王文沧找蒋洁敏做工作，为华油保留了该盈利业务。蒋洁敏还支持华油集团将生活服务类业务发展到海外，并给予投资。2008年，华油集团增加了物业、国际两项重要业务，中石油集团向华油集团拨付资产和投资资金有50亿到60亿元，为保障华油集团的经济效益和快速发展，起了很大作用。</span></p>
-<p>
-	<span style="font-size:18px;">  在这样的背景下，蒋洁敏夫妇主动提出的帮助，大多是找华油集团王文沧的。</span></p>
-<p>
-	<span style="font-size:18px;">  2008年春节过后，蒋洁敏夫妇要求时任华油集团总经理的王文沧为其装修位于北京昌平区的三水青清庄园别墅，王立即安排华油集团下属的北京阳光丽景装饰公司总经理杨某对别墅进行了装修，三个月左右装修完工，共花费近70万元，蒋夫妇未支付该笔费用，也未曾提过付款的事。</span></p>
-<p>
-	<span style="font-size:18px;">  2008年年初，蒋父病重，蒋洁敏为照顾父母，想在北京市中心城区购买一套住房，就向王文沧提出帮助找房的要求。王安排时任华油下属房地产公司总经理的孙某办理，同年6月，孙某通过房产中介，选取了北京大屯里华悦国际的房子，蒋洁敏夫妇看后表示满意，要求王文沧将该房买下，登记在史奎英的名下，并尽快装修。同年7月，王文沧向与华油集团有合作关系的陕西某开发有限公司法人代表孔某、上海某发展有限公司刘某各借款200万元，并安排孙某支付了华悦国际该房的购房款及装修款480多万元。同年11月，史奎英支付给王文沧购房款160万。至案发时，差价款321万多元一直不曾支付。</span></p>
-<p>
-	<span style="font-size:18px;">  2009年6月，史奎英要求孙某帮助将位于西坝河北里小区的房子过户给蒋峰，王文沧安排孙某陪同史去办理，孙代为支付契税4万多元。然后送史奎英回家，史奎英在下车时，递给孙五万元，孙说不用给，史便没给钱。事后史告知了蒋洁敏。</span></p>
-<p>
-	<span style="font-size:18px;">  2009年下半年，蒋氏夫妇商量在北京奥林匹克公园附近买套房，退休后居住，让王文沧办理此事，王将此事委托给与华油有合作关系的北京某公司法人代表王某办理，王某找到林翠东路国奥村一套房，蒋洁敏和史奎英看后满意，蒋当即要求王文沧将该房产买下，登记在史奎英名下。王文沧又要求王某出资办理，王某将该房产买下并登记在史名下，支付购房款、中介服务费税费950多万元。2011年3月，史奎英给了王文沧一张卡，卡上有二百余万。王文沧仅转出160万元。至案发时，总价差790多万元一直不曾支付。</span></p>
-<p>
-	<span style="font-size:18px;">  除了上述装修、帮助支付购房款之外，王文沧还送给史奎英一件价值16.8万元的貂皮大衣。</span></p>
-<p>
-	<span style="font-size:18px;">  案件知情人说，蒋洁敏受贿金额1400多万元中，约1200万元左右来自王文沧。蒋洁敏夫妇被查后，2013年9月，王文沧等华油高管也被调查。</span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><strong>夫人路线</strong></span></p>
-<p>
-	<span style="font-size:18px;">  知情人透露，蒋洁敏部下为获得提拔或调动，有时走蒋的路子走不通，也会通过史奎英来曲线救国，送给夫人钱物，求夫人向蒋洁敏“做工作”后，往往能如愿以偿。</span></p>
-<p>
-	<span style="font-size:18px;">  知情人透露，蒋洁敏所犯受贿罪中的钱物，大多是部下获得提拔或者调动，或者支持下属工作、为下属单位谋取利益后，部下出于感谢所送；或生病时部下所送；也有少部分是接受部下请托收受的。大多由史奎英收受。</span></p>
-<p>
-	<span style="font-size:18px;">  2012年春节前后，中石油昆仑燃气有限公司总经理项某某送给史奎英港元30万，以感谢蒋洁敏对其职务调动提拔的帮助。</span></p>
-<p>
-	<span style="font-size:18px;">  中石油规划计划部主任吴枚分六次送给史奎英8万元服装提货卡、4万元<a href="http://travel.ifeng.com/theme/shopping/list_0/0.shtml" target="_blank">购物</a>卡。2012年7月，蒋在华西医院住院期间，吴前去看望，送给史奎英五万元。此前，蒋洁敏曾为吴枚从中石油股份公司规划计划部副总经理提拔为总经理提供了帮助。</span></p>
-<p>
-	<span style="font-size:18px;">  2007年2月至2013年2月，蒋洁敏为时任中石油集团总经理助理兼中石油股份公司副总廖永远职务调整提供帮助。2008年至2013年春节期间，廖安排司机给史奎英送购物卡共计16万元。</span></p>
-<p>
-	<span style="font-size:18px;">  2013年春节前，中石油公司青海石油管理局局长宗某某安排下属送给史3万元购物卡。此前，蒋洁敏曾为宗从副局级提拔为正局级提供了帮助。</span></p>
-<p>
-	<span style="font-size:18px;">  中石油天然气香港有限公司总经理李华林在职务调整上得到了蒋洁敏的帮助，2005年曾送给蒋1万美元。后送给蒋氏夫妇价值3.6万元及3.4万元金条各一根。</span></p>
-<p>
-	<span style="font-size:18px;">  2012年7月，中石油集团纪检组长王立新为感谢并继续得到蒋对其分管工作的关照，借蒋在四川大学华西医院看病期间，以探望的名义送给史2万元。同年10月，王立新又到北京蒋洁敏家中送给史3万元购物卡。</span></p>
-<p>
-	<span style="font-size:18px;">  2012年12月，蒋为西南油气田分公司在油气田开发项目上谋取了利益，总经理李某某为表示感谢，2013年5月，请蒋夫妇在四川石油管理局驻京办吃饭，然后给了史8万元购物卡。</span></p>
-<p>
-	<span style="font-size:18px;">  知情人透露，蒋洁敏部下为获得提拔或调动，有时走蒋的路子走不通，也会通过史奎英来曲线救国，送给夫人钱物，求夫人向蒋洁敏“做工作”后，往往能如愿以偿。</span></p>
-<p>
-	<span style="font-size:18px;">  2007年底和2008年下半年，时任青海油田分公司副总经理的陈某某向蒋洁敏两次提出想调到平原地区工作，蒋洁敏没有回复。2008年12月，陈某某请史奎英给蒋做工作，称自己身体不好，不适合在高原工作，想调到内地好一点的地方。史奎英同意了。</span></p>
-<p>
-	<span style="font-size:18px;">  史奎英将陈某某的想法告诉了蒋洁敏，很快，在蒋洁敏帮助下，陈某某调任中石油股份河南销售分公司总经理。2009年2月，陈某某夫妇到蒋洁敏家中向史奎英表示感谢，送给史10万元。</span></p>
-<p>
-	<span style="font-size:18px;">  2009年和2012年春节前后，中石油股份有限公司上海销售分公司总经理佟某某在北京请史奎英吃饭，先后共给了她3万元购物卡，事后史告知了蒋，并说了佟的正局一直没有解决，希望蒋给予关照。</span></p>
-<p>
-	<span style="font-size:18px;">  2012年3月，蒋洁敏为佟提拔为正局级提供了帮助。2013年春节前，佟在北京请史奎英吃饭，又给了史3万元购物卡。</span></p>
-<p>
-	<span style="font-size:18px;">  2007年下半年，史奎英向蒋洁敏提出买一辆车。蒋洁敏向时任中石油集团东方地球物理勘探有限公司总经理的王某某提出要借一辆北京牌照的车给其妻使用，王以该公司国际勘探事业部的名义购买了一辆进口迈腾牌轿车，并在办理完登记手续后，送到蒋家楼下。直至案发，该车一直由史私用。此后，蒋为东方地球物理勘探有限公司在科技园项目上提供了帮助。</span></p>
-<p>
-	<span style="font-size:18px;">  2013年9月，前述走夫人路线的中石油规划设计部总经理吴枚被调查；2013年8月，时任中石油集团副总、昆仑能源有限公司董事会主席李华林被调查；2014年10月，蒋氏夫妇落马一年后，王立新被调查；2015年3月16日，中国石油天然气集团公司总经理廖永远被调查。</span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><strong>人去楼空</strong></span></p>
-<p>
-	<span style="font-size:18px;">  案发后，蒋洁敏夫妇和蒋峰的多处房产均被查封。蒋峰的岳父母陪同蒋峰的妻子就住到了大石桥胡同蒋氏夫妇这幢房子。“他们带着外孙女和出生不久的外孙子居住于此。”物业人员说，“儿子出生时，蒋峰都没看着。”</span></p>
-<p>
-	<span style="font-size:18px;">  蒋洁敏夫妇居住的西城区大石桥胡同某小区房舍，是中石油集团购买后分给蒋洁敏的已购公房，蒋洁敏支付23万多元购买。小区于1999年建成，即使到了今天，仍是二环内最高档的小区之一。</span></p>
-<p>
-	<span style="font-size:18px;">  当时，该小区房价为一平米一万二千元，而中石油分给蒋氏夫妇的房约220平米左右，折合人民币一平米一千多元。</span></p>
-<p>
-	<span style="font-size:18px;">  这个当年在二环内最豪华的小区，仅四栋楼，每栋两个单元，五层或六层高，一楼为车库，小区居民非富即贵。小区现有一套与蒋家房产同样面积的在售房，售价为一千八百多万。</span></p>
-<p>
-	<span style="font-size:18px;">  蒋家在该小区物业登记有三辆车：黑色大众、灰色广本、白色雪佛兰。“蒋洁敏老婆开的一个大众车，被带走时车被没收了。儿子蒋峰的车，还没上牌子，也被没收了。”小区物业人员说。</span></p>
-<p>
-	<span style="font-size:18px;">  小区门禁森严，非联系好住户，不得进入。同样门禁严格的，还有登记在史奎英名下的北京大屯里华悦国际。史奎英被查封的那套是一梯一户。小区仅两栋楼环绕，东边是幼儿园，西边是大门，中间是大花园。物业称蒋家这户“没住过人。”</span></p>
-<p>
-	<span style="font-size:18px;">  史奎英名下的林翠东路国奥村的房子，是紧邻奥森公园的高档小区，蒋家这栋是楼王位置，273.26平米，四室三厅。水系花木环绕，紧挨着小区健身房和游泳馆。2008年奥运会时，运动员们在这小区居住。中石化落马高管王天普在该小区也有房。</span></p>
-<p>
-	<span style="font-size:18px;">  “这家没人住过，连窗帘都没挂。”小区物业人员说。</span></p>
-<p>
-	<span style="font-size:18px;">  西坝河北里小区某楼1202室，是史奎英购买后，过户给蒋峰的房产，购房款加上过户费，总共花费174万元。</span></p>
-<p>
-	<span style="font-size:18px;">  在小区物业看来，这一家住户人挺好，挺随和，看不出是大官的子弟。男主人三十多岁，大高个，胖，戴眼镜。</span></p>
-<p>
-	<span style="font-size:18px;">  蒋峰爱玩车，喜欢改装车。物业称，他家好车和改装车很多。蒋峰的岳父一家原来也住这个小区，但“最近一两年没见着了。我们这里经常业主出国一两年，我们也不在意。”</span></p>
-<p>
-	<span style="font-size:18px;">  史奎英蒋洁敏夫妇还为蒋峰购买了北京市昌平区三水青清庄园别墅，共花费320多万元。</span></p>
-<p>
-	<span style="font-size:18px;">  这座蒋峰名下的别墅，外观还好，一楼小院一片衰败荒芜。物业人员说：“这家犯错误了，被抓了，抄走了字画等一堆东西。官不小，中石油的，这大官有时来住。”这样的别墅目前售价约为六七百万元。</span></p>
-<p>
-	<span style="font-size:18px;">  案发后，蒋洁敏夫妇和蒋峰的多处房产均被查封。蒋峰的岳父母陪同蒋峰的妻子就住到了大石桥胡同蒋氏夫妇这幢房子。“他们带着外孙女和出生不久的外孙子居住于此。”物业人员说，“儿子出生时，蒋峰都没看着。”</span><br>
-	 </p>
-<p>
-	<span style="font-size:18px;">  案件知情人说，蒋峰栽在他素日爱玩的改装车上。在一项汽柴油在线调合项目中，蒋峰充当“掮客”谋利，涉嫌收受利益相关人车辆4台、相机、现金等财物达200万元。</span></p>
-<p>
-	<span style="font-size:18px;">  蒋氏夫妇除受贿罪外，另有折合人民币1476万多元的巨额财产来源不明罪。新京报记者了解到，<strong>在扣押蒋氏夫妇的家庭物品中，有黄金制品22件，珠宝玉石23件，手表23块，木制品2件，家具一套，字画5幅，共计价值一千余万元，此外，查扣现金一百余万元。</strong></span></p>
-<p>
-	<span style="font-size:18px;">  1999年，蒋洁敏由青海上调中石油集团担任重组与上市筹备组组长，一年后，中石油成功登陆美国和香港股市。时年45岁的蒋洁敏被视为中石油最具国际视角和现代管理理念的“少壮派”。同一年，蒋洁敏夫妇居住的欧式豪宅小区建成。十六年过去，小区里欧式雕塑的天使，个别已变得残缺不全。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 89天前</small>
 </p>
 <table>
     <tr>
