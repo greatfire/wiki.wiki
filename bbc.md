@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_counterfeit_milk_powder_case" target="bbc-mirror">中国国务院通报上海假冒奶粉案调查进展</a>
+</h2>
+<p>中国国务院食品安全办公布，对涉嫌生产销售假冒婴幼儿配方奶粉的六人提出起诉，涉案金额超过350万元人民币。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">DNA证实坎特伯雷大主教生父是丘吉尔秘书</a>
 </h2>
 <p>坎特伯雷大主教表示，DNA测试证实他的亲生父亲是前英国首相丘吉尔的私人秘书，是“完全始料不及”。</p>
@@ -83,6 +89,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">巴黎恐袭关键嫌犯在比利时被捕</a>
+</h2>
+<p>比利时警方突击拘捕多人，其中一疑犯是去年巴黎连环恐袭被通缉的关键疑犯阿布里尼。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">法警方：巴黎恐袭关键嫌犯阿布里尼被捕</a>
 </h2>
 <p>比利时警方拘捕多人，怀疑与上月布鲁塞尔连环恐袭案有关。 巴黎警方证实，其中一名疑犯是去年巴黎连环恐袭案被通缉的关键疑犯阿布里尼。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_us_china_internet_censor_trade" target="bbc-mirror">美国首列互联网屏蔽为贸易壁垒 中国反驳</a>
 </h2>
 <p>美国贸易代表年度报告首次把中国互联网屏蔽政策列为贸易壁垒；中国则要求尊重网络主权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_panama_paper_peoples_daily" target="bbc-mirror">巴拿马文件：中共党报批西方媒体  网友质疑</a>
-</h2>
-<p>曝光多国政要或家族离岸资产的“巴拿马文件”发布后，中共党报《人民日报》发表署名文章指西方媒体无法摆脱政党和资本控制，引发中国网友的质疑和嘲讽。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_13_north_koreans_defected_south_korea" target="bbc-mirror">13名朝鲜餐厅工作人员在海外叛逃</a>
-</h2>
-<p>这名官员说，这虽然不是朝鲜人首次从海外的餐厅叛逃，但类似规模的集体逃逸还是头一回。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
