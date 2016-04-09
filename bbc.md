@@ -27,7 +27,7 @@
 </h2>
 <p>数千人在波兰首都华沙街头举行示威游行，抗议正在计划当中的全面禁止堕胎的法案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_belgium_terror_suspects_charge" target="bbc-mirror">比利时攻击：阿布里尼承认自己就是“戴帽男”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>一部四分多钟以中国“剩女”为题材的广告迅速火遍网络，引起单身女性以及世界的共鸣。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_cameron_tax_better" target="bbc-mirror">卡梅伦：处理税务风波“原可更妥善”</a>
 </h2>
