@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统马英九周六（4月9日）登上台湾外海彭佳屿岛礁，揭牌东海和平纪念碑，谈“三海和平”愿景。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_poland_abortion_demo" target="bbc-mirror">波兰华沙示威游行反对全面禁止堕胎</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>中国4月8日实施针对海外代购商品新税。新税大幅调高对部分“海淘”品税率，引发评议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_austria_hitler_house" target="bbc-mirror">奥地利拟立法强购希特勒故居房产</a>
 </h2>
 <p>为防止纳粹同情者将希特勒出生地变为“圣地”，奥地利拟立法强行收购这处私人房产。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_leftover_women" target="bbc-mirror">创意广告说出了中国“剩女”心声</a>
 </h2>
