@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_uk_hammond_wangyi" target="bbc-mirror">英外交大臣哈蒙德敦促中国减产钢铁</a>
+</h2>
+<p>英国外交大臣菲利普·哈蒙德与中国外长王毅在北京讨论了中国钢铁产能过剩的问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_taiwan_ma" target="bbc-mirror">马英九登彭佳屿揭牌东海和平纪念碑</a>
 </h2>
 <p>台湾总统马英九周六（4月9日）登上台湾外海彭佳屿岛礁，揭牌东海和平纪念碑，谈“三海和平”愿景。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
 </h2>
 <p>昂山素季与缅甸新政府首次举行内阁会议，宣布将尽快释放所有政治犯。法院宣布，首批69名学生全部获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_saudi_egypt_bridge" target="bbc-mirror">沙特与埃及宣布修建红海大桥连接两国</a>
-</h2>
-<p>沙特和埃及宣布将在红海建造一座桥梁。沙特国王萨勒曼表示，这么做将把非洲与亚洲连接起来，将大大促进两个大陆的经贸活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
