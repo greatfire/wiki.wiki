@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_belgium_terror_suspects_charge" target="bbc-mirror">比利时攻击：阿布里尼承认自己就是“戴帽男”</a>
+</h2>
+<p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_new_tax" target="bbc-mirror">中国海外代购新税实行 网民多不满</a>
 </h2>
 <p>中国4月8日实施针对海外代购商品新税。新税大幅调高对部分“海淘”品税率，引发评议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">巴黎恐袭关键嫌犯在比利时被捕</a>
 </h2>
 <p>比利时警方突击拘捕多人，其中一疑犯是去年巴黎连环恐袭被通缉的关键疑犯阿布里尼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">法警方：巴黎恐袭关键嫌犯阿布里尼被捕</a>
-</h2>
-<p>比利时警方拘捕多人，怀疑与上月布鲁塞尔连环恐袭案有关。 巴黎警方证实，其中一名疑犯是去年巴黎连环恐袭案被通缉的关键疑犯阿布里尼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
