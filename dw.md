@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISdc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被捕嫌犯承认自己是布鲁塞尔机场"戴帽男"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社、路透社、法新社等新闻机构报道，阿布里尼已经承认了相关犯罪事实。在比利时警方公布的一段
+<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E6%A3%80%E6%96%B9%E5%85%AC%E5%B8%83%E6%88%B4%E5%B8%BD%E7%94%B7%E5%AD%90%E6%96%B0%E7%94%BB%E9%9D%A2/a-19172467">视频截图</a>中，可以看到有一名身穿白色外套，戴帽子的嫌犯走在另外两名于布鲁塞尔机场实施自杀式爆炸袭击的案犯身边。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19176328/19134649" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134649_401,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtige" title="阿布里尼承认,自己就是监控录像中的“戴帽男”（右一）"></a>
+<p>阿布里尼承认,自己就是监控录像中的“戴帽男”（右一）</p>
+</div> <p>
+另外，欧洲警方也怀疑阿布里尼与去年11月的
+<a href="http://dw.com/zh/%E8%AD%A6%E6%96%B9%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E8%A2%AD%E5%AB%8C%E7%8A%AF%E6%9B%BE%E5%8F%82%E4%B8%8E%E5%B7%B4%E9%BB%8E%E6%81%90%E8%A2%AD/a-19136387">巴黎系列恐袭案</a>相关。去年11月13日巴黎恐袭案前两天，他被拍到与主嫌犯沙雷阿迪斯兰（Saleh Abdeslam）在一起，后者是巴黎袭击中唯一生还的嫌犯。此后，阿布里尼被列为"欧洲头号通缉犯"之一。3月18日，沙雷阿迪斯兰被警方逮捕。四天后，比利时机场和市中心欧盟总部附近的一处地铁站发生连环自杀爆炸袭击案，这场恐袭
+<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E8%A2%AD35%E4%BA%BA%E9%81%87%E9%9A%BE-%E6%AF%94%E8%AD%A6%E6%96%B9%E9%87%8A%E6%94%BE1%E5%AB%8C%E7%8A%AF/a-19146511">造成35人死亡。</a>到目前为止，所有三名在布鲁塞尔机场发动袭击的嫌犯身份已经确认。其中另外两人在爆炸袭击现场身亡。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19176328/19175154" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19175154_401,00.jpg" alt="Festnahme des Terrorverdächtigen Abrini" title="警方逮捕阿布里尼（Mohammed Abrini）的现场"></a>
+<p>警方逮捕阿布里尼（Mohammed Abrini）的现场</p>
+</div> <p>
+比利时检方周五（4月8日）证实了阿布里尼被捕的消息，同时也证实已经逮捕了更多的比利时恐袭嫌犯，但目前还不能透露更多细节。</p>
+<p>
+<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISc6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在德叙利亚人如何看待新难民？</a>
 </h2>
 <p>
@@ -503,7 +537,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"巴拿马文件"余震未消            涉事律所雪上加霜</a>
 </h2>
@@ -518,7 +552,7 @@ rechts
 <p>
 该联盟负责调查中国部分的成员欧蕾珊(Alexa Olesen)对美国之音表示，这份文件的曝光提供了线索，她希望这可以王岐山和其他反贪官员带来帮助：“这并不意味如果你的名字在文件中提到了，你就是腐败分子。但它确实意味你开设一家离岸公司是有原因的，而这正是中国反腐部门应该去调查的。”</p></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISIW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国高层首次对"巴拿马文件"表态</a>
 </h2>
@@ -945,67 +979,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IS45?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥总统涅托将访柏林</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）墨西哥总统涅托下周对德访问，开启两国双庆年活动。他将和德国外长施泰因迈尔共同为玛雅文化展剪彩。</p>
-<p>
-事实上，德国之行不过是墨西哥欧洲亲善循环外交活动的开场：今年，这位墨西哥总统也将与法国一起庆祝伙伴关系年；此前则是英国。不论是气候保护问题还是联合国维和使命，涅托总统都日益注重在国际舞台上现身。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174125/19071598" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19071598_404,00.jpg" alt="Mexiko Angehörige der 43 vermissten Studenten" title="格雷罗纳州大学生失踪事件引发墨西哥国内政治风暴"></a>
-<p>格雷罗纳州大学生失踪事件引发墨西哥国内政治风暴</p>
-</div> 
-<p>
-不过，在国际舞台上与他人握手的同时，涅托总统在国内的政治业绩却遭诟病。据该国《改革报》（Reforma）所作的一项民意调查结果，捏托的民意支持率是1990年代以来历届在职总统中最低的。经济了无增长、石油低价造成国库亏空、政治上几无宁日。新近，格雷罗纳州（Guerrero）Ayotzinapa师范学院43名失踪大学生家属便断然拒绝当局的赔偿金。正如失踪学生家属发言人克鲁兹（Felipe de la Cruz）所说的那样，他们要求得到真正的赔偿-当局说明事实的真相。</p>
-
-<p>
-<b>症结所在</b></p>
-<p>
-据拉美人权委员会（CIDH）提供的数字，自涅托总统2012年就职以来，墨西哥国内共有9.4万多人被杀害；98%的刑事犯罪行为未受法律追究；目前，仍有2.5万人失踪。拉美人权委员会数天前公布了这一数字，警告墨西哥有可能"回落为威权主义"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174125/16772773" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16772773_404,00.jpg" alt="Weltwirtschaftsforum Lateinamerika in Peru 24.04.2013" title="涅托总统希望墨西哥在国际舞台上扮演日益重要角色"></a>
-<p>涅托总统希望墨西哥在国际舞台上扮演日益重要角色</p>
-</div> 
-<p>
-对德国联邦议院绿党议员汉泽尔（Heike Hänsel）来说，墨西哥国家机构本身就是问题的一部分。她因此要求在涅托总统来访期间，公民安全与人权状况必须作为会谈的中心议题之一。</p>
-<p>
-<b>德国冲锋枪</b></p>
-<p>
-德墨两国早已在磋商签署双边安全协议。根据该条约，德国将对墨西哥警方在打击毒品犯罪方面提供支持。不过，这一协议的谈判目前处于冰冻状态，一大原因是，德国黑克勒/科赫（Heckler & Koch）公司制造的一款冲锋枪在2006至2009年期间落入刑事犯罪团伙手中，相关问题迄今未能澄清。鉴于德制冲锋枪也可能曾被用来对付格雷罗纳州Ayotzinapa师范学院的学生，因此，相关案件便更为棘手。</p>
-<p>
-绿党议员汉泽尔因此要求对墨西哥实施全面武器禁运。她认为，也不能签署双边安全协议，"因为，该协议的签署只会使当地冲突加剧，并使本身就是问题组成部分的结构得到强化"。</p>
-<p>
-德国科学与政治基金会副主席迈霍尔德（Günther Maihold）则认为，只要有助于加强法治机制，计划中的两国安全协议便意义重大。他指出，目前，两国间正进行法医学领域的交流，这一交流也是双边安全协议谈判框架内所达成的。这样的合作无可指摘。他说，掌握了必要的知识后，可以通过别的手段获得证据，从而最终能导致减少犯罪率。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174125/18830472" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18830472_404,00.jpg" alt="Mexiko Waffen von Heckler & Koch" title="德制冲锋枪落入墨西哥犯罪团伙事件影响两国关系"></a>
-<p>德制冲锋枪落入墨西哥犯罪团伙事件影响两国关系</p>
-</div> 
-<p>
-<b>经贸关系</b></p>
-<p>
-联邦绿党议员汉泽尔担心，双边经贸议题会成为墨西哥总统此行的中心议题。的确，德国是墨西哥最大的欧盟贸易伙伴国。迄今，在约1700家德国公司眼里，墨西哥颇具吸引力。那里，劳动力明显要便宜的多，而由于墨西哥和美国签署有自贸区协议，德国产品可以在无关税条件下进入世界上最大市场之一。</p>
-<p>
-德国科学与政治基金会副主席麦恩霍尔德指出，此外，鉴于墨西哥所具有的越来越大的国际分量，该国对德国也具有重要战略意义。他指出，正如中国、印度和南非一样，墨西哥在致力于南南合作的国家和传统的工业化国家之间扮演着中间人角色。对德国而言，仅仅考虑到明年7月的20国集团汉堡峰会，与墨西哥携手便极具魅力。至有20个工业发达国家和最重要发展中国家的代表明年7月聚集汉堡，尚有不少交谈、磋商的机会。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
