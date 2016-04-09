@@ -88,7 +88,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISOZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4名活跃人士被判刑  曾公开挺"占中"</a>
 </h2>
@@ -291,7 +291,7 @@ rechts
 <p>
 该联盟负责调查中国部分的成员欧蕾珊(Alexa Olesen)对美国之音表示，这份文件的曝光提供了线索，她希望这可以王岐山和其他反贪官员带来帮助：“这并不意味如果你的名字在文件中提到了，你就是腐败分子。但它确实意味你开设一家离岸公司是有原因的，而这正是中国反腐部门应该去调查的。”</p></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISIW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国高层首次对"巴拿马文件"表态</a>
 </h2>
