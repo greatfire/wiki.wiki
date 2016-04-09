@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISOJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤"气盛"，继续研发导弹技术</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）朝鲜中央通讯社周六（4月9日）报道说，在领袖金正恩的亲临指导下，成功进行了朝鲜自行研发的新型洲际弹道火箭发动机地面点火试验，达到了各项指标。朝中社援引金正恩报道说，"现在，朝鲜有能力装备携带更强大弹头的新型弹道的导弹，以打击包括美国本土在内的地球上任何一个邪恶巢穴"。报道称，"这样，朝鲜确保了一种能力，以另一种核打击方式展开对美帝国主义和其他敌对势力的攻击"。</p>
+<p>
+过去数月，朝鲜宣称进行了一系列导弹试验，并称，实现了核弹头小型化、实施了模拟弹道导弹载入大气层试验。不过，西方专家质疑朝鲜官方说法的真实性。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175379/19157278" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157278_404,00.jpg" alt="Nordkorea Kim Kong Un Raketentest KPA " title="金正恩亲临导弹发射试验现场（2016.3.22）"></a>
+<p>金正恩亲临导弹发射试验现场（2016.3.22）</p>
+</div> 
+<p>
+尽管在去年10月的平壤大规模阅兵式上展示了编号为KN-08的洲际弹道导弹，但朝鲜迄今从未做过洲际弹道导弹发动机的地面点火试验。西方军事专家迄今普遍认为，至掌握洲际弹道导弹投入实战技术，朝鲜尚需若干年。</p>
+<p>
+朝中社报道说，金正恩指出，此次地面点火试验是"一次令人大开眼界的事件"，向全世界显示了朝鲜的国防能力。金正恩还强调，这次成功的试验也是给即将召开的劳动党代表大会的另一个"伟大礼物"。</p>
+<p>
+朝鲜劳动党代表大会预定下月7日开幕。这次大会是时隔36年后首次举行。分析家指出，大会旨在显示朝鲜的成就、国家团结和对金正恩的忠诚。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175379/19125957" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19125957_404,00.jpg" alt="Symbolbild Nordkorea Atomtest" title="KN-08洲际弹道导弹在朝鲜阅兵式上亮相）（2015.10.12） "></a>
+<p>KN-08洲际弹道导弹在朝鲜阅兵式上亮相）（2015.10.12） </p>
+</div> 
+<p>
+威胁发动先发制人核打击</p>
+<p>
+自朝鲜今年1月进行该国第四次核试验以来，朝鲜半岛紧张局势骤然加剧。作为对其核试验及随后的远程运载火箭试射的反应，联合国安理会作出强化对朝鲜制裁决议。基本处于国际孤立状态的朝鲜的最后一个重要盟友-中国数天前也开始落实制裁措施。</p>
+<p>
+金正恩曾一再表示，朝鲜必须拥有实施首次核打击的能力。数星期以来，该国媒体多次威胁，将对韩美发动预防性核打击。</p>
+<p>
+一些分析家猜测，朝鲜有可能在劳动党大会前进行第5次核试验。韩国官方已表示，已准备好应对类似不测事件。</p>
+<p>
+凝炼/文木（德新社，法新社）</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IS1W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">裸体？德国那些想脱就脱的地方</a>
 </h2>
 <p>
@@ -945,7 +989,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IRdL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时检方公布“戴帽男子”新画面</a>
 </h2>
@@ -1141,140 +1185,6 @@ rechts
 《南德意志报》在巴拿马文件中发现："海伍德遇害两周后。谷开来曾尝试抹掉自己在离岸世界中的痕迹。表面上看，从2011年11月29号开始 Devillers就被指任为Russell Properties S.A.的独立经理。但这个移花接木行动的小小纰漏是：他（Devillers）在公司联系地址一栏填写的是北京奥运村附近的一栋高层住宅公寓。这里正是谷开来的住地。当时就埋下了指向她的线索。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRXc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国外长施泰因迈尔访华</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德国外交部消息，施泰因迈尔首站访问北京，举行政治会晤，并为一个有关能源转型的展览揭幕。周六（4月9日），施泰因迈尔将前往湖南长沙访问。此次亚洲之行的最后一站是在日本广岛，他将出席七国集团外长会议。下周一返回德国。</p>
-<p>
-施泰因迈尔在北京的日程包括与中国总理李克强、国务委员杨洁篪、外长王毅会晤。据中国官方新华社消息，两国外长将举行第二轮外交与安全战略对话。二人将就加深具体领域的双边合作以及国际政治的诸多议题交流意见。德国外交部网站消息称，德中在许多方面展开合作，包括阿富汗和平进程中的措施。去年12月，两国外长在柏林主持首轮外交与安全战略对话。</p>
-
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18932311">
-<div class="mediaItem" data-media-id="18932311">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2015/bchi151221_001_dc_03v_sd.mp4"><input type="hidden" name="file_duration" value="85"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="圣诞市场上的外交"><input type="hidden" name="media_id" value="18932311"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi151221_001_dc_03v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:25</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>圣诞市场上的外交</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18932311">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HR9r%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4+http%3A%2F%2Fdw.com%2Fp%2F1HR9r%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Weibo-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Renren-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Digg-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1HR9r</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>圣诞市场上的外交</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>周五，施泰因迈尔还将在北京为一个有关德国能源转型的展览揭幕。德国外交部称，德国的能源政策受到国际关注。德国决定提高能效、扩大可再生能源、退出核能，在该领域为世界领先国家。</p>
-<p>
-该展览由德国外交部主办，介绍自1970年代石油危机以来德国能源政策上的重要里程碑。该展览将在世界许多城市巡回展出。德外交部强调，北京作为展览的首站，突显中国在国际能源政策中的重要性。中国是全球最大的能源消耗国、生产国和进口国。</p>
-<p>
-周日（4月10日），施泰因迈尔将飞往广岛，出席G7外长会议。议题包括叙利亚冲突、乌克兰局势以及反恐斗争等。上次G7外长会议在德国吕贝克举行。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
