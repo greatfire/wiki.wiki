@@ -45,7 +45,7 @@
 </h2>
 <p>罗马尼亚一家拍卖行连续第5年出售该国前领导人齐奥塞斯库夫妇曾拥有的外交礼品和其它奢侈品。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_thaad_china_skorea" target="bbc-mirror">美防长：美将在韩部署萨德系统 与中国无关</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国得克萨斯州一个空军基地发生枪击案，至少2人死亡。 当局初步认为，这起枪击案是谋杀及自杀性质，已经在一个房间里发现2具尸体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">法警方：巴黎恐袭关键嫌犯阿布里尼被捕</a>
 </h2>
