@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISPr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈水扁特赦议题再度浮上台面</a>
+</h2>
+<p>
+<p>
+<b>绿营盼特赦陈水扁启动和解</b> </p>
+<p>
+<br></p>
+<p>
+（德国之声中文网）曾担任八年台湾总统的陈水扁，2008年卸任后便身陷海外洗钱、贪污、机密外交等案件，其中部份案件在2010年遭判刑定谳，成为台湾首位因贪污入狱的总统，直到2015年因健康恶化获准保外就医。</p>
+<p>
+<br></p>
+<p>
+随着新旧政府即将在520交接，陈水扁的特赦议题近来再度成为焦点，先是由前副总统吕秀莲抛出，接着台南市议会率先在3月底通过特赦陈水扁的提案，高雄市议会也随后跟进。</p>
+<p>
+<br></p>
+<p>
+先前民进党呼吁马英九政府让陈水扁保外就医，启动蓝绿和解第一步，如今绿营又再以同样理由要求特赦陈水扁。陪同副总统当选人陈建仁探视陈水扁的高雄市陈菊说，解铃还需系铃人，马总统如果可以在任内特赦陈水扁，这对台湾社会的团结和谐，打破蓝绿长期对立，以及对台湾社会是非常正面的期待与发展。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175475/19008744" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19008744_404,00.jpg" alt="Ma Ying-jeou besucht Insel Itu Aba "></a>
+
+</div> <p>
+<br></p>
+<p>
+<b>总统府指不符特赦条件</b> </p>
+<p>
+<br></p>
+<p>
+是否特赦陈水扁，台湾社会迄今仍有不少歧见，尤其陈水扁始终不认为自己有罪。依宪法，行使大赦、特赦等，是总统的职权。相较于大赦是通案性地针对所有罪犯一体适用，特赦则是针对个案，且必须判决罪刑确定。虽有人认为特赦也可以''免罪或免刑''，但法律适用上并无前例。</p>
+<p>
+<br></p>
+<p>
+总统府人士表示，关于总统特赦是在个案判决确定后才会发生的问题，然而前总统陈水扁所涉及刑案，仍有国务机要费等数案尚在审理当中。</p>
+<p>
+<br></p>
+<p>
+<b>朝野立委看法不一</b> </p>
+<p>
+<br></p>
+<p>
+在野小党亲民党表示，马英九总统即将卸任，不宜在此期间做出重大决策，相关提案有把麻烦事丢给马英九总统的嫌疑。亲民党认为，应该交由新政府、新总统来决定，以树立国家纲纪。曾任陈水扁辩护律师的民进党立委顾立雄也说，不期望马英九特赦陈水扁，会建议由总统当选人蔡英文特赦。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175475/15660560" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15660560_404,00.jpg" alt="Wahlen in Taiwan"></a>
+
+</div> <p>
+<br></p>
+<p>
+国民党立委陈学圣则表示，陈水扁现阶段的待遇比起许多服刑人已经好很多了。蔡英文在即将担任总统之际，若是第一个动作就是特赦陈水扁，未来4年执政一定会惨淡无光、困难重重。</p>
+<p>
+<br></p>
+<p>
+<b>蔡英文尊重社会共识</b> </p>
+<p>
+<br></p>
+<p>
+朝野立委都认为特赦陈水扁与否，应由新政府、新总统蔡英文决定。对此，民进党新闻部主任黄重谚表示，民进党的立场很清楚，就是尊重大家意见。</p>
+<p>
+<br></p>
+<p>
+蔡英文去年11月接受电视专访时曾表示，台湾的特赦需要一些要件，领导人在条件未成熟的情形下是否能特赦，需要进一步司法上的研究。陈水扁的特赦问题社会没有定论，也不是一个领导人的政治可以决定，应该参考国际作法而做出合适的处理，但最重要的是要顾及社会的和谐。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISOZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4名活跃人士被判刑  曾公开挺"占中"</a>
 </h2>
 <p>
@@ -996,144 +1069,6 @@ rechts
 <em>Moritz Rudolf </em><em>是德国墨卡托中国研究中心的研究员，重点课题为中国外交和地缘战略。</em></p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRdL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时检方公布“戴帽男子”新画面</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时检方周四（4月7日）公布被称为"戴帽男子"的新画面。这名男子被认为是3月22日布鲁塞尔机场恐怖袭击事件的第三名嫌疑人。至少17人在机场的恐袭中遇难。</p>
-<p>
-检方发言人范·德·希普特（Eric van der Sypt）表示："我们特别呼吁那些可能对这名嫌犯拍过照片或视频的人提供信息。"他补充说，对所有提供线索者的身份都将保密。</p>
-
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19151565">
-<div class="mediaItem" data-media-id="19151565">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="https://tvdownloaddw-a.akamaihd.net/Events/mp4/vdt_zh/2016/bchi160330_001_molenbeek_01v_sd.mp4"><input type="hidden" name="file_duration" value="189"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="探访比利时的穆斯林区"><input type="hidden" name="media_id" value="19151565"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160330_001_molenbeek_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">03:09</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>探访比利时的穆斯林区</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/19151565">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IMCD%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA+http%3A%2F%2Fdw.com%2Fp%2F1IMCD%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Weibo-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Renren-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Digg-sharing&title=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA%2Fav-19151565%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%8E%A2%E8%AE%BF%E6%AF%94%E5%88%A9%E6%97%B6%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%8C%BA', '19151565', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1IMCD</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>探访比利时的穆斯林区</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>检方发布的新画面显示这名男子正在离开机场，先是走，后是跑。之后，监控录像显示，他步行穿过布鲁塞尔市中心，也是欧盟多个机构所在地。</p>
-<p>
-过程中，这名男子脱下了白色外套。检方另一名发言人说："我们也对这件外套的下落特别关注。"</p>
-<p>
-据估计，这名嫌犯在袭击事件后约两个小时在布鲁塞尔步行了数公里。</p>
-<p>
-这名"戴帽男子"被认为也与去年11月巴黎恐怖袭击团伙有关联。布鲁塞尔机场爆炸案的另外两名嫌犯被确认身份为巴克拉维（Ibrahim El Bakraoui）以及拉赫拉维（Najim Laachraoui）。</p>
-<p>
-布鲁塞尔机场爆炸后，市中心一地铁站也发生爆炸，导致至少14人遇难。两次爆炸还造成数百人受伤。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
