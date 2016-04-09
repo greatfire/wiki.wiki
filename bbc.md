@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">DNA证实坎特伯雷大主教生父是丘吉尔秘书</a>
+</h2>
+<p>坎特伯雷大主教表示，DNA测试证实他的亲生父亲是前英国首相丘吉尔的私人秘书，是“完全始料不及”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_labor_criticise_pm" target="bbc-mirror">巴拿马文件：英反对党首称首相“丧失信任”</a>
 </h2>
 <p>反对党工党领袖称，卡梅伦承认自己拥有父亲的离岸基金一事对他的公众信任度造成了损害。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>希腊将把该国最大港口比雷埃夫斯港67%的股权售予中远海运集团。这是希腊自去年末以来实施的第二宗大型私有化交易。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_13_north_koreans_defected_south_korea" target="bbc-mirror">13名朝鲜餐厅工作人员在海外叛逃</a>
 </h2>
 <p>这名官员说，这虽然不是朝鲜人首次从海外的餐厅叛逃，但类似规模的集体逃逸还是头一回。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160408_coc_china_market_officers" target="bbc-mirror">大家谈中国：城管叫嚣“随便拍”，莫把权力变成了“私有物”</a>
-</h2>
-<p>纵观城管与商贩之间的对决，受伤较多的总是商贩，他们大多数是弱势群体，从事着最简单的商品买卖活动，维系着最基本的生活。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
