@@ -132,7 +132,7 @@ rechts
 <p>
 根据香港《南华早报》消息，另外两名被告人张圣雨和梁勤辉分别被判判处四年和一年半有期徒刑。有香港媒体报道，广州市中级人民法院外周五一早戒备森严，法院外一段行人路被封锁，大批公安在场巡逻。</p></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISOJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤"气盛"，继续研发导弹技术</a>
 </h2>
