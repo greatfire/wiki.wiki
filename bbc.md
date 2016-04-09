@@ -39,13 +39,13 @@
 </h2>
 <p>美国司法部将就一宗毒品案要求苹果（Apple）公司帮助解锁一台手机。一位波士顿法官已下令苹果公司就一宗刑事案协助当局。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
 </h2>
 <p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_n-korea_long_missile_engine_test" target="bbc-mirror">朝鲜自称“成功测试远程导弹发动机”</a>
 </h2>
