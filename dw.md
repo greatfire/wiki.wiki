@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">也门和平出现新希望</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）直到最后都在交战。停火协议本周日（4月10日）生效。此前两天，也门对立派别之间仍发生大规模交火。敌对双方均对争夺目前由胡塞叛军盘踞的首都-萨那给予最高度重视。谁要是控制了该市，谁就在定于4月18日启动的和谈中占居了更有利的谈判地位。美国海军上周在阿拉伯海截获一艘运送军火船只。此事凸现了争夺萨那的激烈程度。据称，该船军火来自伊朗，接收方是胡塞叛军。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175716/19137345" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19137345_404,00.jpg" alt="Jemen Sanaa Ruinen nach Bombenangriffen Kind" title="也门首都萨战争废墟随处可见"></a>
+<p>也门首都萨战争废墟随处可见</p>
+</div> <p>
+<b>"一场梦魇"</b></p>
+<p>
+沙特阿拉伯早就指控伊朗，试图将也门置于其影响圈内。若被视为什叶派堡垒的德黑兰意图得逞，将给沙特王国带来严重战略后果。一年半前，当胡塞族武装起而反抗萨那政府，并很快攻占首批城池后，利雅得当局十分紧张，感到受到南北夹击的威胁：南边是也门；北方是叙利亚和伊拉克。这3个国家目前都由什叶派掌控。在伊拉克，掌权的是一个什叶派多数政府；在叙利亚，依靠俄罗斯的支持，阿萨德总统在与反叛武装的交战中重占上风。阿萨德来自属于什叶派的少数族群阿拉维派。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175716/19101329" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19101329_404,00.jpg" alt="Iran Teheran Militärparade mit Raketen" title="德黑兰阅兵"></a>
+<p>德黑兰阅兵</p>
+</div>
+<p>当然，伊朗扶持什叶派胡塞武装的规模到底多大，对此存有分歧。著名智库"国际危机小组"（ICG）不久前公布的一份研究报告涉及伊朗在也门的活动。根据该报告，胡塞叛军的确从伊朗和与伊朗结盟的黎巴嫩真主党那里获得军事支持。不过，报告同时指出，相关的支持要明显小于海湾合作委员会成员国给胡斯对手们的支持，而且，对胡塞/萨利赫阵营的战斗力来说，伊朗的支持并不起决定性作用。报告指出，胡塞武装使用的武器大都来自遭抢劫的政府军火库。</p>
+<p>
+报告引证一名不愿透露姓名的伊朗军官指出，德黑兰在也门的影响力被高估了。不过，这名军官同时表示，也门战争对伊朗有战略价值："沙特在也门衰败，战争使沙特王国付出惨重代价，国家声誉受损，财政陷入窘境"。</p>
+<p>
+<b>人道灾难</b></p>
+<p>
+然而，主要受害人是平民。据联合国的一项报告，也门战争迄今已导致8100人丧生。</p>
+<p>
+人</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175716/19174499" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19174499_404,00.jpg" alt="Saudi-Arabien Militärparade in Mekka" title="沙特麦加阅兵"></a>
+<p>沙特麦加阅兵</p>
+</div>
+<p>道救援组织"爱心"（Care）秘书长岑特尔（Karl-Otto Zentel）在接受德国电台采访时表示，也门国内状况极其恶劣，数百万人得不到干净的饮用水，若干地区，水源几乎断绝。他指出，由于迄今未能达成政治解决方案，以及对人道援助的支持太少，迫使无数平民背井离乡，很多人在国内颠沛流离，也有一些人逃往本身也被暴力撕裂的邻国索马里。</p>
+<p>
+停火以及和谈获得成果，首先受益的将是平民。《阿拉伯新报》（Al araby al-jadeed）认为，这一天有望到来。该报指出，随着叙利亚出现各派之间的接近，也门的和谈也成为可能；历经一年有余、各方都未获实质性成果的激烈战争，所有各派也已渐生倦意。这一观点已越来越为各方所接受：靠武器无法赢得战争。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IPdm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国需要每年引入50万移民</a>
 </h2>
 <p>
@@ -38,7 +89,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISRJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：死刑-历史余绪</a>
 </h2>
@@ -199,7 +250,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IS1W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">裸体？德国那些想脱就脱的地方</a>
 </h2>
@@ -971,86 +1022,6 @@ rechts
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRq0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“冲突不是融入失败的表现”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2014年夏天，在德国迎来难民危机高峰时期的前一年，德国联邦总统高克就已经表现出其敏锐的政治嗅觉，预示了即将到来的挑战。在当时的一次演讲中，他呼吁就难民危机进行一场"坦诚、务实和清醒的辩论"。人们应该在"人道主义准则"和"政治可行性"之间寻找一条折中道路。他的这一建议相当具有前瞻性。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%90%8E%E7%BB%A7%E4%B9%8F%E4%BA%BA%E9%9A%BE%E6%B0%91%E6%9D%A5%E8%A1%A5/a-18823692" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">后继乏人？难民来补！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>很多德国企业面临缺乏年轻一代员工的问题。特别是在德国东部，很多实习岗位都处于空缺中。难民能否填补这个缺口？下面是来自勃兰登堡的一个事例。 (08.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%AC%E6%98%AF%E5%90%8C%E6%A0%B9-%E7%9B%B8%E7%85%8E%E4%BD%95%E6%80%A5%E7%A7%BB%E6%B0%91vs%E9%9A%BE%E6%B0%91/a-19072473" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">本是同根 相煎何急？移民Vs难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>具有移民背景的德国公民对德国境内因战乱新涌入的难民、移民往往心生怨恨 – 这和主流群体没什么两样，虽然他们中许多原本就是难民出身。 (25.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%80%8E%E4%B9%88%E4%BA%86/a-18998575" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：德国人怎么了？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>科隆跨年夜之后，德国有关难民危机的讨论由一个极端走向了另一个极端。近半年来，专栏作者张丹红对她自以为熟悉的德国人越来越不理解。 (22.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E7%A9%86%E6%96%AF%E6%9E%97-%E6%80%8E%E6%A0%B7%E7%9C%8B%E9%9A%BE%E6%B0%91/a-19060686" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国穆斯林 怎样看难民？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在德国大约生活有400万穆斯林，其中将近一半拥有德国国籍。他们怎样看待眼下纷拥而至的难民？拥有土耳其血统的德国之声作者Canan Topçu走访了一些在德国生活多年的阿富汗、土耳其、波斯尼亚以及阿拉伯裔移民。 (19.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>日前高克在其柏林的官邸美景宫（Schloss Bellevue）举办的一次讨论会上，对来自政界和公民社会的代表再次发表了移民政策主旨演说。他阐述了在行动上应付了难民潮涌入之后，德国所面临的局面。他希望能够以此为衡量"融入工作的宽广范围"提供一份贡献。高克认为，对于所有已经进入德国的难民，融入事务必须尽快启动。</p>
-<p>
-<b>帮扶对象和建设性的争论</b></p>
-<p>
-除了德国联邦、各州以及地方政府目前现有的工作日程之外，这位联邦总统还提出了两条行动准则。一是来自基层的动力，比如在民间为难民寻找帮扶对象、辅导员、咨询人等。这与高克一向热衷于公民社会参与的政治风格也十分相符。通过这种民间的支持，可以在移民和当地居民之间搭建沟通的桥梁--毕竟融入并非仅凭国家行政就能完成的任务。高克还明确呼吁那些已经在德国安居乐业的其他移民群体也伸出援助之手。</p>
-<p>
-另一方面，由于移民常常会给社会造成紧张气氛--"大多数是出于对利益损失的恐惧"，因此就文化和社会领域的冲突展开坦诚的辩论也是非常重要的。这些冲突并不是移民融入失败的表现，而"恰恰相反"，高克强调，"在建设性的争论中，社会可以实现自我更新，并且越是公开化地讨论问题，社会就越是和平安定"。因此，一个移民国家社会必须是一个具有协商能力的社会。而这个讨论的园地不能被"民粹主义者和种族主义者"所占领。</p>
-<p>
-<b>基本法与公民义务</b></p>
-<p>
-和以往一样，高克仍然将德国基本法作为其演讲的主线。这也意味着，当与社会主流持不同意见者没有获得依据基本法规定应该享有的保护时，必须要坚持原则。而对于那些违反法律的文化"异类"，也不应该加以容忍。</p>
-<p>
-但是高克发问，除了法律之外，还有什么可以将所有德国公民、移民和"临时居民"联系在一起呢？"能够将我们大家在德国联系在其一起的，应该是一种公民的态度。……也就是说，我们大家首先都是公民，然后才涉及到我们的文化和宗教背景。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19173252/19110365" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19110365_404,00.jpg" alt="Deutschland Frankfurt a.M. Werkstatt für Frauen Flüchtlinge Bild 1" title="一名来自叙利亚的难民女性在裁缝店帮工"></a>
-<p>一名来自叙利亚的难民女性在裁缝店帮工</p>
-</div>
-<p>而作为公民的身份也意味着"我们要互相关照，互相尊重，承担责任，积极参与"，高克描述道。"我们知道，民主、自由和宽容并不是天然形成的，我们必须要不断地为其注入新的生命力，有时候也要为捍卫它们作出斗争。"</p>
-<p>
-只有"各种不同出身的个人，在平等的条件下尽可能多地参与社会公共生活"，融入工作才算是成功了。因此，融入的目标应该是，让尽可能多的"希望留在德国并且有权利留在德国的新移民得到支持，尽快获得这种公民的身份，甚至可以成为德国公民"。</p>
-<p>
-这位联邦总统鼓励人们拿出勇气。尽管发生了众多改变，但是德国仍将忠于其法治精神，忠于自由和文化基础。"不要被恐惧所左右！"高克呼吁人们为德意志联邦共和国书写新的成功篇章。"我们可以建成一个社会，在这里重要的不是一个人来自哪里，而是他是谁，他要到哪里去。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info 发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

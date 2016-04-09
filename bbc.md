@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_leftover_women" target="bbc-mirror">创意广告说出了中国“剩女”心声</a>
+</h2>
+<p>一部四分多钟以中国“剩女”为题材的广告迅速火遍网络，引起单身女性以及世界的共鸣。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_cameron_tax_better" target="bbc-mirror">卡梅伦：处理税务风波“原可更妥善”</a>
 </h2>
 <p>英相卡梅伦首度承认在“巴拿马文件”所引发家族避税风波中“原本可更妥善处理”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_taiwan_republic_passport_stickers" target="bbc-mirror">台立法院裁“台湾国”贴纸不违法后遭大陆谴责</a>
 </h2>
 <p>台湾立法院在两天前在审查护照条例时，作出决定称以后贴“台湾国”贴纸等将不违法。但这一决定在中国大陆引起广泛热议和强烈反弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_viet_china_oil_rig" target="bbc-mirror">越南再次要求中国撤走石油钻井平台</a>
-</h2>
-<p>越南星期五（4月8日）要求中国把海洋石油981号钻井平台从南海一个边界仍在划定中的区域移走，并表示北京的单边行动使地区紧张复杂化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
