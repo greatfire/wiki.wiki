@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_n-korea_long_missile_engine_test" target="bbc-mirror">朝鲜自称“成功测试远程导弹发动机”</a>
+</h2>
+<p>朝鲜声称已经成功测试一种为远程洲际导弹而设计的发动机，“确保”有能力向美国本土发动核武攻击。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_romania_ceausescu_auction" target="bbc-mirror">罗马尼亚拍卖齐奥塞斯库遗留奢侈品</a>
 </h2>
 <p>罗马尼亚一家拍卖行连续第5年出售该国前领导人齐奥塞斯库夫妇曾拥有的外交礼品和其它奢侈品。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160408_press_uk_hk_china_us_scs_ship" target="bbc-mirror">美无人舰投入南海 英外相警告香港</a>
 </h2>
 <p>英媒4月8日中国相关消息包括美无人舰试航投入亚太；英外相访港，警不要放弃自由法治。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
-</h2>
-<p>美国牛仔放牧需要广阔的牧场，许多牧场主租赁联邦政府的土地。但是，对如何使用这些土地，出现两种完全对立的观点，甚至引发了冲突。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
