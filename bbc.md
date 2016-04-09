@@ -75,7 +75,7 @@
 </h2>
 <p>比利时警方拘捕多人，怀疑与上月布鲁塞尔连环恐袭案有关。 巴黎警方证实，其中一名疑犯是去年巴黎连环恐袭案被通缉的关键疑犯阿布里尼。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_dalai_lama_tibet_reincarnation" target="bbc-mirror">达赖喇嘛：转世制度过时 要顺应民主</a>
 </h2>
