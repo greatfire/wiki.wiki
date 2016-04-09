@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
+</h2>
+<p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_romania_ceausescu_auction" target="bbc-mirror">罗马尼亚拍卖齐奥塞斯库遗留奢侈品</a>
 </h2>
 <p>罗马尼亚一家拍卖行连续第5年出售该国前领导人齐奥塞斯库夫妇曾拥有的外交礼品和其它奢侈品。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>比利时警方拘捕多人，怀疑与上月布鲁塞尔连环恐袭案有关。 巴黎警方证实，其中一名疑犯是去年巴黎连环恐袭案被通缉的关键疑犯阿布里尼。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_dalai_lama_tibet_reincarnation" target="bbc-mirror">达赖喇嘛：转世制度过时 要顺应民主</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160408_fooc_new_threat_usa-cowboy" target="bbc-mirror">记者来鸿：美国牛仔“土地争夺战”鹿死谁手？</a>
 </h2>
 <p>美国牛仔放牧需要广阔的牧场，许多牧场主租赁联邦政府的土地。但是，对如何使用这些土地，出现两种完全对立的观点，甚至引发了冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港书商“是被胁迫带走的”</a>
-</h2>
-<p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
