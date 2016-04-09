@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_taiwan_ma" target="bbc-mirror">马英九登彭佳屿揭牌东海和平纪念碑</a>
+</h2>
+<p>台湾总统马英九周六（4月9日）登上台湾外海彭佳屿岛礁，揭牌东海和平纪念碑，谈“三海和平”愿景。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_poland_abortion_demo" target="bbc-mirror">波兰华沙示威游行反对全面禁止堕胎</a>
+</h2>
+<p>数千人在波兰首都华沙街头举行示威游行，抗议正在计划当中的全面禁止堕胎的法案。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_belgium_terror_suspects_charge" target="bbc-mirror">比利时攻击：阿布里尼承认自己就是“戴帽男”</a>
 </h2>
 <p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>中国4月8日实施针对海外代购商品新税。新税大幅调高对部分“海淘”品税率，引发评议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_austria_hitler_house" target="bbc-mirror">奥地利拟立法强购希特勒故居房产</a>
 </h2>
 <p>为防止纳粹同情者将希特勒出生地变为“圣地”，奥地利拟立法强行收购这处私人房产。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_leftover_women" target="bbc-mirror">创意广告说出了中国“剩女”心声</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>中国国务院食品安全办公布，对涉嫌生产销售假冒婴幼儿配方奶粉的六人提出起诉，涉案金额超过350万元人民币。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">DNA证实坎特伯雷大主教生父是丘吉尔秘书</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_saudi_egypt_bridge" target="bbc-mirror">沙特与埃及宣布修建红海大桥连接两国</a>
 </h2>
 <p>沙特和埃及宣布将在红海建造一座桥梁。沙特国王萨勒曼表示，这么做将把非洲与亚洲连接起来，将大大促进两个大陆的经贸活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_base_shooting" target="bbc-mirror">美国得州空军基地发生枪击案 2人死亡</a>
-</h2>
-<p>美国得克萨斯州一个空军基地发生枪击案，至少2人死亡。 当局初步认为，这起枪击案是谋杀及自杀性质，已经在一个房间里发现2具尸体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">巴黎恐袭关键嫌犯在比利时被捕</a>
-</h2>
-<p>比利时警方突击拘捕多人，其中一疑犯是去年巴黎连环恐袭被通缉的关键疑犯阿布里尼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
