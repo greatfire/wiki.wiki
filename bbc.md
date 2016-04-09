@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_us_congress_speaker_guilty" target="bbc-mirror">美国前议长承认曾出钱掩盖性虐丑闻</a>
+</h2>
+<p>美国国会共和党籍前议长哈斯特承认曾试图用钱“封嘴”，掩盖性虐未成年人丑闻。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_counterfeit_milk_powder_case" target="bbc-mirror">中国国务院通报上海假冒奶粉案调查进展</a>
 </h2>
 <p>中国国务院食品安全办公布，对涉嫌生产销售假冒婴幼儿配方奶粉的六人提出起诉，涉案金额超过350万元人民币。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">DNA证实坎特伯雷大主教生父是丘吉尔秘书</a>
 </h2>
 <p>坎特伯雷大主教表示，DNA测试证实他的亲生父亲是前英国首相丘吉尔的私人秘书，是“完全始料不及”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">坎特伯雷大主教生父是丘吉尔秘书</a>
+</h2>
+<p>坎特伯雷大主教表示，DNA测试证实他的生父是前英国首相丘吉尔私人秘书。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160408_vd_dalai_lama_bbc_interview_reincarnation" target="bbc-mirror">视频：达赖喇嘛说转世制度过时要与时俱进</a>
 </h2>
 <p>达赖喇嘛在接受BBC采访时谈到达赖喇嘛的转世问题。他说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_hk_china_activists_dissent_sentenced" target="bbc-mirror">支持香港“占中” 中国四人因“煽动颠覆”入狱</a>
-</h2>
-<p>星期五（8日），中国广州中级人民法院以“煽动颠覆国家政权罪”判处人权活动人士王默四年半有期徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_us_china_internet_censor_trade" target="bbc-mirror">美国首列互联网屏蔽为贸易壁垒 中国反驳</a>
-</h2>
-<p>美国贸易代表年度报告首次把中国互联网屏蔽政策列为贸易壁垒；中国则要求尊重网络主权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
