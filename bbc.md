@@ -69,7 +69,7 @@
 </h2>
 <p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_n-korea_long_missile_engine_test" target="bbc-mirror">朝鲜自称“成功测试远程导弹发动机”</a>
 </h2>
