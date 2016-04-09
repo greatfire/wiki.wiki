@@ -27,7 +27,7 @@
 </h2>
 <p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_n-korea_long_missile_engine_test" target="bbc-mirror">朝鲜自称“成功测试远程导弹发动机”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>希腊将把该国最大港口比雷埃夫斯港67%的股权售予中远海运集团。这是希腊自去年末以来实施的第二宗大型私有化交易。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
 </h2>
