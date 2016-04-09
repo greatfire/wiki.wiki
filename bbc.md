@@ -27,7 +27,7 @@
 </h2>
 <p>希腊将把该国最大港口比雷埃夫斯港67%的股权售予中远海运集团。这是希腊自去年末以来实施的第二宗大型私有化交易。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>达赖喇嘛在接受BBC采访时谈到达赖喇嘛的转世问题。他说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_hk_china_activists_dissent_sentenced" target="bbc-mirror">支持香港“占中” 中国四人因“煽动颠覆”入狱</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国贸易代表年度报告首次把中国互联网屏蔽政策列为贸易壁垒；中国则要求尊重网络主权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_panama_paper_peoples_daily" target="bbc-mirror">巴拿马文件：中共党报批西方媒体  网友质疑</a>
 </h2>
