@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISZ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">能力越大 责任越大</a>
 </h2>
@@ -315,7 +315,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISOZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4名活跃人士被判刑  曾公开挺"占中"</a>
 </h2>
