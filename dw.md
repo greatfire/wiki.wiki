@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISZ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">能力越大 责任越大</a>
 </h2>
@@ -518,7 +518,7 @@ rechts
 <p>
 该联盟负责调查中国部分的成员欧蕾珊(Alexa Olesen)对美国之音表示，这份文件的曝光提供了线索，她希望这可以王岐山和其他反贪官员带来帮助：“这并不意味如果你的名字在文件中提到了，你就是腐败分子。但它确实意味你开设一家离岸公司是有原因的，而这正是中国反腐部门应该去调查的。”</p></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISIW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国高层首次对"巴拿马文件"表态</a>
 </h2>
