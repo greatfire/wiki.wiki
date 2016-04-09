@@ -99,7 +99,7 @@
       
       </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20160409/15523.html" target="rmjd-mirror">王珉浮沉 </a>
 </h2>
