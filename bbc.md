@@ -21,7 +21,7 @@
 </h2>
 <p>美国国会共和党籍前议长哈斯特承认曾试图用钱“封嘴”，掩盖性虐未成年人丑闻。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_counterfeit_milk_powder_case" target="bbc-mirror">中国国务院通报上海假冒奶粉案调查进展</a>
 </h2>
