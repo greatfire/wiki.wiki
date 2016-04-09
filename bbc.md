@@ -51,19 +51,19 @@
 </h2>
 <p>中国国务院食品安全办公布，对涉嫌生产销售假冒婴幼儿配方奶粉的六人提出起诉，涉案金额超过350万元人民币。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">DNA证实坎特伯雷大主教生父是丘吉尔秘书</a>
 </h2>
 <p>坎特伯雷大主教表示，DNA测试证实他的亲生父亲是前英国首相丘吉尔的私人秘书，是“完全始料不及”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">坎特伯雷大主教生父是丘吉尔秘书</a>
 </h2>
 <p>坎特伯雷大主教表示，DNA测试证实他的生父是前英国首相丘吉尔私人秘书。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_labor_criticise_pm" target="bbc-mirror">巴拿马文件：英反对党首称首相“丧失信任”</a>
 </h2>

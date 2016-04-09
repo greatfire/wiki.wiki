@@ -49,7 +49,7 @@
 <em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISc6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在德叙利亚人如何看待新难民？</a>
 </h2>
@@ -359,7 +359,7 @@ rechts
 <p>
 根据香港《南华早报》消息，另外两名被告人张圣雨和梁勤辉分别被判判处四年和一年半有期徒刑。有香港媒体报道，广州市中级人民法院外周五一早戒备森严，法院外一段行人路被封锁，大批公安在场巡逻。</p></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISOJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤"气盛"，继续研发导弹技术</a>
 </h2>
