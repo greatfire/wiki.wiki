@@ -87,13 +87,13 @@
 </h2>
 <p>美国贸易代表年度报告首次把中国互联网屏蔽政策列为贸易壁垒；中国则要求尊重网络主权。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_panama_paper_peoples_daily" target="bbc-mirror">巴拿马文件：中共党报批西方媒体  网友质疑</a>
 </h2>
 <p>曝光多国政要或家族离岸资产的“巴拿马文件”发布后，中共党报《人民日报》发表署名文章指西方媒体无法摆脱政党和资本控制，引发中国网友的质疑和嘲讽。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_13_north_koreans_defected_south_korea" target="bbc-mirror">13名朝鲜餐厅工作人员在海外叛逃</a>
 </h2>
