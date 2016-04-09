@@ -68,7 +68,7 @@
 </h2>
 <p>美国美食作家加尔文·特里林在《纽约客》上发表了一首戏谑中餐的打油诗，引来广泛争议。批评者称这首诗反映了他对中国的畏惧和无知，特里林则表示自己只是在打趣。                Christian Hansen for The New York Times                作家加尔文·特里林（中）在纽约China Grill的一个余兴派对上。特里林写过大量关于美食的文章，包括美国境内的中餐美食。                作家加尔文·特里林(Calvin Trillin)的一首诗作发表在4月4日的《纽约客》(The New Yorker)上，诗中以一个愤怒的美国美食爱好...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160408/t08ms-mirror/" target="nyt-mirror">型男应该多长时间理一次发？</a>
 </h2>
