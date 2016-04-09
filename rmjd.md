@@ -99,7 +99,7 @@
       
       </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20160409/15523.html" target="rmjd-mirror">王珉浮沉 </a>
 </h2>
@@ -403,7 +403,7 @@
 <p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
 	<span style="font-size:18px;">2014年3月10日，恒力炼化注册成立，法定代表人陈新华，注册资金29.66亿元人民币，股东是由陈建华夫妇控制的恒峰公司和恒能投资。2015年8月28日，恒力炼化股东进行变更，增加了恒力石化，同年10月19日，恒力炼</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20160406/15522.html" target="rmjd-mirror">湖南衡阳雷政富案始末 </a>
 </h2>
