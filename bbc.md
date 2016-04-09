@@ -39,13 +39,13 @@
 </h2>
 <p>英相卡梅伦首度承认在“巴拿马文件”所引发家族避税风波中“原本可更妥善处理”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_us_congress_speaker_guilty" target="bbc-mirror">美国前议长承认曾出钱掩盖性虐丑闻</a>
 </h2>
 <p>美国国会共和党籍前议长哈斯特承认曾试图用钱“封嘴”，掩盖性虐未成年人丑闻。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_counterfeit_milk_powder_case" target="bbc-mirror">中国国务院通报上海假冒奶粉案调查进展</a>
 </h2>
