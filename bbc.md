@@ -81,7 +81,7 @@
 </h2>
 <p>星期五（8日），中国广州中级人民法院以“煽动颠覆国家政权罪”判处人权活动人士王默四年半有期徒刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160408_us_china_internet_censor_trade" target="bbc-mirror">美国首列互联网屏蔽为贸易壁垒 中国反驳</a>
 </h2>
