@@ -66,7 +66,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IPdm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国需要每年引入50万移民</a>
 </h2>
@@ -206,7 +206,7 @@ rechts
 <p>
 根据香港《南华早报》消息，另外两名被告人张圣雨和梁勤辉分别被判判处四年和一年半有期徒刑。有香港媒体报道，广州市中级人民法院外周五一早戒备森严，法院外一段行人路被封锁，大批公安在场巡逻。</p></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISOJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤"气盛"，继续研发导弹技术</a>
 </h2>
