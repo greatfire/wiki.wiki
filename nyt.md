@@ -74,7 +74,7 @@
 </h2>
 <p>优秀发型师也许能让你的发型保持很久，但具体是多久呢？三周？六周？还是10天？根据发型和场合的不同，你可能需要不同的答案。纽约时尚达人发表了他们各自的心得。                Alex Welsh for The New York Times                首席理发师加勒特·派克正在为顾客理发。                                    Marcy Swingle for The New York Times                    时尚顾问尼克·伍斯特常受到街拍摄影师的青睐，他每两周就要理一次发。              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06xp-panamaqa/" target="nyt-mirror">3个问题快速了解“巴拿马文件”</a>
 </h2>

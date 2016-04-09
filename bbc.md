@@ -39,7 +39,7 @@
 </h2>
 <p>朝鲜声称已经成功测试一种为远程洲际导弹而设计的发动机，“确保”有能力向美国本土发动核武攻击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_romania_ceausescu_auction" target="bbc-mirror">罗马尼亚拍卖齐奥塞斯库遗留奢侈品</a>
 </h2>
