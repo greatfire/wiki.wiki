@@ -21,7 +21,7 @@
 </h2>
 <p>反对党工党领袖称，卡梅伦承认自己拥有父亲的离岸基金一事对他的公众信任度造成了损害。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>昂山素季与缅甸新政府首次举行内阁会议，宣布将尽快释放所有政治犯。法院宣布，首批69名学生全部获释。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_saudi_egypt_bridge" target="bbc-mirror">沙特与埃及宣布修建红海大桥连接两国</a>
 </h2>
