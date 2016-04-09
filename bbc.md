@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_cameron_tax_better" target="bbc-mirror">卡梅伦：处理税务风波“原可更妥善”</a>
+</h2>
+<p>英相卡梅伦首度承认在“巴拿马文件”所引发家族避税风波中“原本可更妥善处理”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_us_congress_speaker_guilty" target="bbc-mirror">美国前议长承认曾出钱掩盖性虐丑闻</a>
 </h2>
 <p>美国国会共和党籍前议长哈斯特承认曾试图用钱“封嘴”，掩盖性虐未成年人丑闻。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>美国司法部将就一宗毒品案要求苹果（Apple）公司帮助解锁一台手机。一位波士顿法官已下令苹果公司就一宗刑事案协助当局。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
 </h2>
 <p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_n-korea_long_missile_engine_test" target="bbc-mirror">朝鲜自称“成功测试远程导弹发动机”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_viet_china_oil_rig" target="bbc-mirror">越南再次要求中国撤走石油钻井平台</a>
 </h2>
 <p>越南星期五（4月8日）要求中国把海洋石油981号钻井平台从南海一个边界仍在划定中的区域移走，并表示北京的单边行动使地区紧张复杂化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160408_vd_dalai_lama_bbc_interview_reincarnation" target="bbc-mirror">视频：达赖喇嘛说转世制度过时要与时俱进</a>
-</h2>
-<p>达赖喇嘛在接受BBC采访时谈到达赖喇嘛的转世问题。他说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
