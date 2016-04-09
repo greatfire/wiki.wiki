@@ -51,7 +51,7 @@
 </h2>
 <p>美国国防部长卡特在纽约的美国外交关系协会表示，部署萨德反弹系统是美国与韩国之间的事，以保护韩国及驻韩美军，与中国无关。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_greece_china_port" target="bbc-mirror">希腊决定将比雷埃夫斯港售予中国远洋集团</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>昂山素季与缅甸新政府首次举行内阁会议，宣布将尽快释放所有政治犯。法院宣布，首批69名学生全部获释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_saudi_egypt_bridge" target="bbc-mirror">沙特与埃及宣布修建红海大桥连接两国</a>
 </h2>
