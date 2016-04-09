@@ -21,7 +21,7 @@
 </h2>
 <p>一艘载有非法移民的船只在希腊萨摩斯岛附近沉没，造成4名妇女和1名儿童丧生。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_uk_hammond_wangyi" target="bbc-mirror">英外交大臣哈蒙德敦促中国减产钢铁</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>一部四分多钟以中国“剩女”为题材的广告迅速火遍网络，引起单身女性以及世界的共鸣。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_cameron_tax_better" target="bbc-mirror">卡梅伦：处理税务风波“原可更妥善”</a>
 </h2>
