@@ -27,7 +27,7 @@
 </h2>
 <p>反对党工党领袖称，卡梅伦承认自己拥有父亲的离岸基金一事对他的公众信任度造成了损害。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_usa_apple_iphone_data_access" target="bbc-mirror">美司法部再次要求苹果公司协助解锁手机</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国国防部长卡特在纽约的美国外交关系协会表示，部署萨德反弹系统是美国与韩国之间的事，以保护韩国及驻韩美军，与中国无关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_greece_china_port" target="bbc-mirror">希腊决定将比雷埃夫斯港售予中国远洋集团</a>
 </h2>
