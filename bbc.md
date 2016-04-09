@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_labor_criticise_pm" target="bbc-mirror">巴拿马文件：英反对党首称首相“丧失信任”</a>
+</h2>
+<p>反对党工党领袖称，卡梅伦承认自己拥有父亲的离岸基金一事对他的公众信任度造成了损害。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
 </h2>
 <p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_pope_francis_urges_more_family_understanding" target="bbc-mirror">罗马教皇呼吁少评判并可能接纳离婚者</a>
 </h2>
 <p>教皇将在这份文件中详细阐述他对家庭生活、婚姻、避孕以及抚养子女等问题的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160408_press_uk_hk_china_us_scs_ship" target="bbc-mirror">美无人舰投入南海 英外相警告香港</a>
-</h2>
-<p>英媒4月8日中国相关消息包括美无人舰试航投入亚太；英外相访港，警不要放弃自由法治。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
