@@ -45,7 +45,7 @@
 </h2>
 <p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_new_tax" target="bbc-mirror">中国海外代购新税实行 网民多不满</a>
 </h2>
