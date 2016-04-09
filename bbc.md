@@ -21,7 +21,7 @@
 </h2>
 <p>反对党工党领袖称，卡梅伦承认自己拥有父亲的离岸基金一事对他的公众信任度造成了损害。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>罗马尼亚一家拍卖行连续第5年出售该国前领导人齐奥塞斯库夫妇曾拥有的外交礼品和其它奢侈品。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_thaad_china_skorea" target="bbc-mirror">美防长：美将在韩部署萨德系统 与中国无关</a>
 </h2>
