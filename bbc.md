@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_new_tax" target="bbc-mirror">中国海外代购新税实行 网民多不满</a>
+</h2>
+<p>中国4月8日实施针对海外代购商品新税。新税大幅调高对部分“海淘”品税率，引发评议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_austria_hitler_house" target="bbc-mirror">奥地利拟立法强购希特勒故居房产</a>
+</h2>
+<p>为防止纳粹同情者将希特勒出生地变为“圣地”，奥地利拟立法强行收购这处私人房产。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_leftover_women" target="bbc-mirror">创意广告说出了中国“剩女”心声</a>
 </h2>
 <p>一部四分多钟以中国“剩女”为题材的广告迅速火遍网络，引起单身女性以及世界的共鸣。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_paris_attack_suspect" target="bbc-mirror">法警方：巴黎恐袭关键嫌犯阿布里尼被捕</a>
 </h2>
 <p>比利时警方拘捕多人，怀疑与上月布鲁塞尔连环恐袭案有关。 巴黎警方证实，其中一名疑犯是去年巴黎连环恐袭案被通缉的关键疑犯阿布里尼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_dalai_lama_tibet_reincarnation" target="bbc-mirror">达赖喇嘛：转世制度过时 要顺应民主</a>
-</h2>
-<p>达赖喇嘛在接受BBC采访时说，转世制度是在封建制度下形成的旧思维，已经过时。他本人支持民主制度，要与时俱进。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_taiwan_republic_passport_stickers" target="bbc-mirror">台立法院裁“台湾国”贴纸不违法后遭大陆谴责</a>
-</h2>
-<p>台湾立法院在两天前在审查护照条例时，作出决定称以后贴“台湾国”贴纸等将不违法。但这一决定在中国大陆引起广泛热议和强烈反弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
