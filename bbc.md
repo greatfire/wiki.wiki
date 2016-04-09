@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_migrants_death" target="bbc-mirror">欧盟土耳其协议生效后首次有移民葬身爱琴海</a>
+</h2>
+<p>一艘载有非法移民的船只在希腊萨摩斯岛附近沉没，造成4名妇女和1名儿童丧生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_uk_hammond_wangyi" target="bbc-mirror">英外交大臣哈蒙德敦促中国减产钢铁</a>
 </h2>
 <p>英国外交大臣菲利普·哈蒙德与中国外长王毅在北京讨论了中国钢铁产能过剩的问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_greece_china_port" target="bbc-mirror">希腊决定将比雷埃夫斯港售予中国远洋集团</a>
 </h2>
 <p>希腊将把该国最大港口比雷埃夫斯港67%的股权售予中远海运集团。这是希腊自去年末以来实施的第二宗大型私有化交易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_myanmar_free_students" target="bbc-mirror">昂山素季特赦兑现 首批69名学生获释</a>
-</h2>
-<p>昂山素季与缅甸新政府首次举行内阁会议，宣布将尽快释放所有政治犯。法院宣布，首批69名学生全部获释。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
