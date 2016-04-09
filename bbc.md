@@ -21,7 +21,7 @@
 </h2>
 <p>反对党工党领袖称，卡梅伦承认自己拥有父亲的离岸基金一事对他的公众信任度造成了损害。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>沙特和埃及宣布将在红海建造一座桥梁。沙特国王萨勒曼表示，这么做将把非洲与亚洲连接起来，将大大促进两个大陆的经贸活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_military_base_shooting" target="bbc-mirror">美国得州空军基地发生枪击案 2人死亡</a>
 </h2>
