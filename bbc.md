@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_romania_ceausescu_auction" target="bbc-mirror">罗马尼亚拍卖齐奥塞斯库遗留奢侈品</a>
+</h2>
+<p>罗马尼亚一家拍卖行连续第5年出售该国前领导人齐奥塞斯库夫妇曾拥有的外交礼品和其它奢侈品。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_thaad_china_skorea" target="bbc-mirror">美防长：美将在韩部署萨德系统 与中国无关</a>
 </h2>
 <p>美国国防部长卡特在纽约的美国外交关系协会表示，部署萨德反弹系统是美国与韩国之间的事，以保护韩国及驻韩美军，与中国无关。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港书商“是被胁迫带走的”</a>
 </h2>
 <p>英国外交大臣菲利普·哈蒙德（Philip Hammond）星期五（4月8日）说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160408_uk_hk_visit" target="bbc-mirror">英外交大臣: 香港独立“不是一个现实的选择”</a>
-</h2>
-<p>英国外交大臣菲利普·哈蒙德在接受BBC在香港的记者采访时还说，铜锣湾书店书商李波是被胁迫带走的，香港商界感到“担忧”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
