@@ -17,6 +17,140 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IS1W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">裸体？德国那些想脱就脱的地方</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）休·海夫纳（Hugh Hefner）的《花花公子》杂志被定义为情色杂志。但裸体并不一定要与性联系在一起。裸体甚至是普通到和色情无关--这是每个去过男女混蒸桑拿的人都知道的事情。</p>
+<p>
+德国与法国和意大利的开放程度相比显得有些保守。但这也同德国的气候情况不无关系，在德国年平均温度10度的气候条件下，天体爱好者能做到一丝不挂似乎也显得很"勇敢"。在德国一些特定的地方和公共场合，无论什么身材、年龄和健康状况，人们不会因裸体感到羞愧、或担心被抓。</p>
+<p>
+<b>混蒸桑拿</b></p>
+<p>
+来一次放松身心的温泉之旅在德国很受欢迎。这是很容易理解的，因为德国晴天的时候不多，而且即使在夏季，天气的温度也常令人失望。除大型室内游泳池，桑拿和蒸汽浴都提供男女混合浴室。</p>
+<p>
+据德国桑拿协会报告，德国约3000万人经常去桑拿，其中有1700万男性，1300万年女性。全德国有约2300个设施完善的公共桑拿，大部分桑拿要求一丝不挂，而且多数是男女混和。</p>
+<p>
+德国两性对在桑拿全裸这件事似乎并不十分在意，无论周围坐的是谁以及腰间的"救生圈"有多大。</p>
+<p>
+<b>自家花园或阳台</b></p>
+<p>
+理论上讲，德国允许在私人宅院或自家房子里晒裸体日光浴，但是最好只在邻居不在家的情况下。</p>
+<p>
+虽然房东不能只因为租房者晒裸体日光浴就终止合同，但邻居仍可提出正式投诉。</p>
+<p>
+自2006年以来，德国法律允许在有私密遮挡条件的花园或阳台，在不干扰其他人、或他人无法看见的情况下裸露。为了避免不必要的处罚，最简单的晒日光浴的做法是，穿上一条短裤。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19173966/17081206" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17081206_401,00.jpg" alt="Deutschland Ostsee FKK-Strand bei Greifswald" title="德国天体浴场上常会见到这样一幕"></a>
+<p>德国天体浴场上常会见到这样一幕</p>
+</div> <p>
+<b>裸体运动俱乐部</b></p>
+<p>
+德国的裸体文化运动世界闻名。尽管衣服对保护身体有明显的优势，尤其在雨雪天气下，但裸体运动的传统在德国仍坚持了一个多世纪已久。</p>
+<p>
+几千年欧洲文明以来，运动和裸体虽存在密切的联系，可提到德国裸体文化（FKK）的起源要追溯到19世纪末。<br><br>
+上世纪30-40年代纳粹时期，由于道德压力，裸体风潮略显低迷。战后，裸体文化运动在前西德和东德地区同时发展。支持者倡导与自然环境和谐相处，将身体运动与行动自由结合在一起。1963年，德国天体文化协会加入德国奥林匹克体育联合会（DOSB）。目前有约4万会员。每年天体运动爱好者在德国聚会，举行地滚球、排球和游泳等天体活动。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19173966/17183962" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17183962_401,00.jpg" alt="FKK Schild" title="裸体海滩标牌"></a>
+<p>裸体海滩标牌</p>
+</div> <p>
+<b>裸泳</b></p>
+<p>
+随着天体运动一个多世纪以来的发展，自然疗法开始盛行。德国北部波罗的海的海滩成了治疗支气管炎和风湿等常见疾病的灵验之地。海滩朝圣者希望通过在海滩裸泳、晒日光浴，使身心获得更多益处。</p>
+<p>
+德国第一个天体浴场（FKK-Strand）是在叙尔特岛（Sylt）建立的，这个德国北部岛屿也因此闻名。此外，在德国北部波罗的海的其他岛屿如博尔库姆（ Borkum）、诺德奈岛（Norderney）、阿姆鲁姆（Amrum）、吕根（Rügen ）等岛屿都设有裸体浴场，但只在特定区域进行。</p>
+<p>
+<b>裸体文化公园</b></p>
+<p>
+德国北部海岸到处都有裸泳浴场，以至于大部分德国游客无法进入海滩。尽管如此游客仍不能在岛上随处乱走，因为岛上一些公园设有天体活动区域，并立有提醒牌。</p>
+<p>
+<b>电视节目</b></p>
+<p>
+为保护青少年，德国命令禁止在黄金时间播放带有色情场景的节目。然而，穿着甚少的裸露镜头也并不少见。</p>
+<p>
+例如在德国电视真人秀"热带雨林生还计（Dschungelcamp）"和"犯罪现场（Tatort）"这样的节目里，女性的乳房（包括乳头）都能看到。，但其涉及的并不是真正的色情。</p>
+<p>
+尽管德国电视禁止播放色情节目，但午夜23点至凌晨6点为色情节目播放时段。其他时间恐怕要看海夫纳的香艳杂志了。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IS87?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“经过深思熟虑的违法行为”</a>
+</h2>
+<p>
+<p>
+<i>德国之声：康帕先生，您是版权法和媒体法领域的专业律师。德国电视二台（ZDF）讽刺节目主持人波默曼（Jan Böhmermann）朗读了一首嘲讽土耳其总统埃尔多安的打油诗，如同他自己所预料的一样，这首诗引起了轩然大波。那么从法律角度看，他的行为有哪些值得指摘之处呢？</i></p>
+<p>
+马尔库斯·康帕（Markus Kompa）：目前人们在讨论的，一方面是依据德国刑法第103条中有关侮辱外国政府代表的内容。但这一罪名成立的前提是，土耳其方面必须提出采取法律制裁的要求，而德国联邦政府则需要授权司法机构进行相关的司法调查。在这种情况下，默克尔就不得不扮演黑脸的角色。另一方面，如果埃尔多安先生本人出面，依据德国刑法第185条提起刑事诉讼，那么在这种情况下他和任何受到侮辱性言论攻击的普通公民一样成为原告，但是他必须要亲自起诉。任何其他对波默曼先生的言论不满者都无权替他完成这一项诉讼。而从民法的角度看，也可以提请法院命令被告停止侮辱行为，但是由于德国电视二台已经将这段节目视频从其网站音响资料库中删除--所以这已经毫无意义。当然也可以提出赔偿，但这也都仅限于理论层面。</p>
+<p>
+<i>德国之声：人们指责波默曼越过了讽刺节目的底线，因为他的言论已经具备了侮辱性。</i></p>
+<p>
+康帕：首先要看是否存在侮辱行为，也就是说对方认为自己受到侮辱的感受是否合理。在这个案例中这一点是不难判断的。</p>
+<p>
+<i>德国之声：您说不难判断是什么意思？</i></p>
+<p>
+康帕：波默曼的"打油诗"多多少少带有侮辱性，这个是不争的事实。然而这里的问题是：波默曼的言论是否违法？这个问题的答案不一定是肯定的，因为我们面对的是一档讽刺节目。德国基本法第5条明确对言论自由的保护作出了界定，而讽刺类节目也属于言论保护的一个子范畴。此外它还涉及到艺术创作自由的问题，这一自由权利受到了更为强力的保护。然而，讽刺节目的言论自由、艺术创作自由也不是凌驾于一切之上的，尤其当讽刺的对象是外国重要人物的情况下。这就需要根据具体的案例来进行衡量，并且作出辨别：这样的讽刺是否合理？谁的权利应该优先得到保护？</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174375/19163207" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163207_404,00.jpg" alt="Screenshot Jan Böhmermann in ZDF Neo Magazin Royale rezitiert Gedicht über Erdogan" title="波默曼在节目中朗读讽刺埃尔多安的打油诗"></a>
+<p>波默曼在节目中朗读讽刺埃尔多安的打油诗</p>
+</div> <p>
+<i>德国之声：目前德国已经有人针对波默曼提出了举报。任何人，只要认为埃尔多安受到了侮辱，都可以指控波默曼吗？</i></p>
+<p>
+康帕：不能。涉及普通侮辱行为的刑事诉讼都必须由当事人起诉作为必要前提，也就是埃尔多安亲自出面。而目前在讨论中提及的刑法第103条侮辱外国国家元首罪，则需要土耳其首先提出诉讼请求。</p>
+<p>
+<i>德国之声：美因茨检察院在接到举报之后，已经启动了相关的刑事调查。这又意味着什么呢？</i></p>
+<p>
+康帕：原则上讲，当检察院获知某种犯罪嫌疑的存在时，就可以首先进行调查备案，通常在这个过程中受害者就会出面，此时只需递交刑事诉讼文书即可。但是现在检察院在没有刑事诉讼的情况下，就公开启动刑事调查，这是不太寻常的。</p>
+<p>
+<i>德国之声：德国电视二台已经把这段节目的视频从音响资料库中删除，您认为这样的做法是过分"自觉"，还是合理妥当呢？</i></p>
+<p>
+康帕：都是。一方面，司法机构很有可能会给电视台下达停止侮辱行为的命令；另一方面删除行动背后更多的还是政治层面的考虑。因为在节目视频中出现的一些污秽猥琐的语言，原则上讲对任何人来说都是不能容忍的，即使不是因为引起舆论争议也难以站得住脚。因此我非常能理解二台所作出的这一决定。</p>
+<p>
+<i>德国之声：波默曼本人在念这首"打油诗"的时候，就已经说了它的内容低俗，他说的话都是被禁止的。这本身是否就是一种讽刺呢？</i></p>
+<p>
+康帕：仅仅是自我标榜为艺术或者是讽刺，并不能免于承担责任。但是在这个案例中，这一策略也许真的可以奏效。因为法庭会对讽刺的核心对象以及外部包装进行区分。波默曼的讽刺核心对象是，埃尔多安一定会禁止这首诗内容的公开。现在我们要提出的第二个问题是：这样的讽刺形式是否合理？而且他采取的形式的确是非常粗野，在这方面我不敢相信德国的法院会将其认定为合理。这是一个需要掂量的问题。即使要传达讽刺的核心内容，波默曼先生也不一定非得要把埃尔多安和恋兽癖联系在一起。尤其在涉及性问题的时候，法院还是比较敏感的。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174375/19171915" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19171915_404,00.html" alt="Markus Kompa Rechtsanwalt Porträt" title="律师康帕认为，波默曼最终很可能要面临罚款"></a>
+<p>律师康帕认为，波默曼最终很可能要面临罚款</p>
+</div> <p>
+<i>德国之声：我们一开始也谈到了刑法第103条的内容。如果真的受到起诉的话，波默曼是否面临牢狱之灾呢？</i></p>
+<p>
+康帕：我认为不太可能。这个案件最终很可能就是以罚款了结。一般只有被告人此前曾有过严重的刑事犯罪纪录，才会被判处监禁--像这个案件是不会的。而且由于波默曼过去曾经在科隆地方法院担任过陪审团成员，所以更有可能会得到宽容处理。我可以想象，他最终会被判处罚款。这对于他来说只不过是小意思。而他凭借这首"打油诗"以及相关的争论所创造的公关价值，却是无法估量的。</p>
+<p>
+<i>波默曼在节目中强调，在德国言论自由和艺术创作自由是受到保护的。您认为波默曼是否在这方面过于自信，还是说他明知有风险，还偏偏要玩火？</i></p>
+<p>
+康帕：这是一种经过深思熟虑的违法行为，当然对于像埃尔多安这样备受争议的政治人物，这样的讽刺是否也可以加以容忍，这是一个值得商榷的问题。比如过去有一幅讽刺弗朗茨-约瑟夫·施特劳斯（Franz-Joseph Strauß，已故德国基社盟政治家）的漫画，里面也有和动物发生性行为的画面，这幅漫画就曾遭到禁止。毫无界限的言论自由并不一定是文化上的胜利。言论自由还是需要一定的界限，并不是所有的言论都应该加以包容。个人名誉权还是需要得到尊重的，况且波默曼也是一位重要的意见领袖。</p>
+<p>
+<i>马尔库斯·康帕是科隆的版权法和媒体法律师。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"巴拿马文件"余震未消            涉事律所雪上加霜</a>
 </h2>
 <p>
@@ -1141,168 +1275,6 @@ $('.share_whatsapp').show();
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRXc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国外长施泰因迈尔周四启程访华</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德国外交部消息，施泰因迈尔首站访问北京，举行政治会晤，并为一个有关能源转型的展览揭幕。周六（4月9日），施泰因迈尔将前往湖南长沙访问。此次亚洲之行的最后一站是在日本广岛，他将出席七国集团外长会议。下周一返回德国。</p>
-<p>
-施泰因迈尔在北京的日程包括与中国总理李克强、国务委员杨洁篪、外长王毅会晤。据中国官方新华社消息，两国外长将举行第二轮外交与安全战略对话。二人将就加深具体领域的双边合作以及国际政治的诸多议题交流意见。德国外交部网站消息称，德中在许多方面展开合作，包括阿富汗和平进程中的措施。去年12月，两国外长在柏林主持首轮外交与安全战略对话。</p>
-
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18932311">
-<div class="mediaItem" data-media-id="18932311">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2015/bchi151221_001_dc_03v_sd.mp4"><input type="hidden" name="file_duration" value="85"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="圣诞市场上的外交"><input type="hidden" name="media_id" value="18932311"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi151221_001_dc_03v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:25</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>圣诞市场上的外交</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18932311">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HR9r%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4+http%3A%2F%2Fdw.com%2Fp%2F1HR9r%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Weibo-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Renren-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Digg-sharing&title=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4%2Fav-18932311%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%9C%A3%E8%AF%9E%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E5%A4%96%E4%BA%A4', '18932311', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1HR9r</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>圣诞市场上的外交</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>周五，施泰因迈尔还将在北京为一个有关德国能源转型的展览揭幕。德国外交部称，德国的能源政策受到国际关注。德国决定提高能效、扩大可再生能源、退出核能，在该领域为世界领先国家。</p>
-<p>
-该展览由德国外交部主办，介绍自1970年代石油危机以来德国能源政策上的重要里程碑。该展览将在世界许多城市巡回展出。德外交部强调，北京作为展览的首站，突显中国在国际能源政策中的重要性。中国是全球最大的能源消耗国、生产国和进口国。</p>
-<p>
-周日（4月10日），施泰因迈尔将飞往广岛，出席G7外长会议。议题包括叙利亚冲突、乌克兰局势以及反恐斗争等。上次G7外长会议在德国吕贝克举行。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IRWi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州内政部曾试图“操纵”警方报告？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在德国《世界报》获得的一封电邮中，科隆市警察局刑侦队长约哈希姆·H（Joachim H.)描述了警察局内部对跨年夜火车站事件的处理情况。电邮中说，2016年元月1日近13：30分，一名当班队长在科隆市警察局刑侦处早晚班交接时对他说，主管机构北威州警察局希望科隆市警察局"撤销"一个重要的报告并且"删去强奸这一表达。约哈希姆·H在电邮中说，"州警察局说，这是内政部的愿望。"他写道，他的同事当时在电话里指出，"有人将手指伸入一名妇女的阴道和肛门的行为"完全符合强奸的定义。这位同事说，"我们这里评估该事件为强奸，部里以后可以告诉我们其它的评估结果。"</p>
-<p>
-刑侦队长H和同事没有修改报告，并将其寄给有关部门，最后一直到了北威州州长那里。受害者是一名19岁女性，报告中还首次提到作案群体是北非人。</p>
-<p>
-刑侦队长H还将这份记录了同事电话内容的邮件寄给了科隆市警察局的一名部门负责人，该负责人1月10日将电邮转给北威州内政部州刑侦局长舒尔曼（Dieter Shürmann)，并告诉他，可以查到州警察局打过电话的纪录，但不能查出是谁打的电话。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19172056/18977936" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18977936_404,00.jpg" alt="Deutschland Sondersitzung des nordrhein-westfälischen Landtags" title="北威州内政部长拉夫·耶戈尔(Ralf Jäger )"></a>
-<p>北威州内政部长拉夫·耶戈尔(Ralf Jäger )</p>
-</div> <p>
-<b>北威州内政部予以驳斥</b></p>
-<p>
-对于媒体的有关报道，北威州内政部迅速作出反应，驳回了有关内政部指示科隆警察局撤销跨年夜重大事件报告书、试图隐瞒强奸事件的指控。内政部发言人表示，州警察局也没有和科隆警察局刑侦处通过电话。但他也承认，州刑侦局和科隆警察局之间有过沟通，讨论过事实描述、犯罪事实归类、警察措施等问题。</p>
-<p>
-作为北威州反对党的基民盟、自民党早就怀疑科隆跨年夜事件中，州内政部有所隐瞒和操纵，新曝光的电邮为反对党提供了更多口实。北威州内政部长拉夫·耶戈尔将不得不回答有关电邮中涉及的科隆警方被要求撤销报告的问题。</p>
-<p>
-<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
