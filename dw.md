@@ -17,6 +17,122 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IP56?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汽车制造商 “看上去很美“</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）全德国登记在册的车辆有4400万辆，也就是平均每两个德国人拥有一辆汽车。"德国汽车市场的需求主要来自替换需求，这个数量大约在每年300万辆"，德国杜伊斯堡-埃森大学汽车研究所（Car-Institut）所长杜登霍费尔（Ferdinand Dudenhöffer）指出。</p>
+<p>
+尽管如此，多年以来德国汽车市场一直都是供过于求的局面。为了弥合这一差距，汽车制造商绞尽脑汁想出了不少策略：他们自己去给汽车登记，再把它们拨给下面的经销商作为"临时牌照车"（Tageszulassung）降价出售。这就相当于从自己手里购买自己的汽车，然后再转手卖给顾客--这其中的折扣幅度最多能达到25%。</p>
+<p>
+<b>三分之一的新车买主是车行</b></p>
+<p>
+在德国登记的新车执照中，超过30%都是车行自行登记的。这是杜伊斯堡-埃森大学汽车研究所一项最新调查研究的结果。"汽车企业希望以此来充分利用其产能。因为生产线停滞所造成的代价要远远高于25%的折扣"，杜登霍费尔这样解释汽车制造商这一看起来"赔本"的买卖背后的动机。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%96%B0%E8%BD%A6%E4%B9%B0%E4%B8%BB%E5%B9%B3%E5%9D%87%E8%BF%87%E5%8D%8A%E7%99%BE/a-18934629" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国新车买主平均过半百</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“汽车王国”德国的购车族喜欢买二手车多于新车的趋势在2015得到继续。买新车的人的岁数略有上升。 (03.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A6%82%E4%BD%95%E6%88%90%E4%B8%BA%E8%BD%A6%E8%BF%B7%E5%A4%A9%E5%A0%82%E9%87%8C%E7%9A%84%E6%9C%89%E8%BD%A6%E6%97%8F/a-18826123" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">如何成为“车迷天堂”里的“有车族”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>说起德国什么最棒，那汽车的排名还是应该在足球和啤酒香肠之前。在这个“车迷天堂”，拥有一辆自己的汽车能让生活质量大幅度提高。如何在德国能成为“有车一族”，又要注意躲避怎样的陷阱呢？ (07.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%92%9F%E6%83%85%E8%B6%8A%E9%87%8E-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%96%9C%E6%AC%A2%E7%94%B5%E5%8A%A8/a-18899149" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人钟情越野 中国人喜欢电动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>越野车在德国颇受青睐，每5辆汽车中就有一辆是越野车。但是在中国，汽车的流行趋势则完全不同。
+(07.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2014%E5%B9%B4%E5%BE%B7%E5%9B%BD%E8%BD%A6%E8%B4%BC%E7%9A%84%E6%9C%80%E7%88%B1/a-18780870" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2014年德国车贼的最爱</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据德国保险行业联合会的调查统计，2014年全德境内汽车偷盗案件总数同比少了5%。换言之，车贼下手次数少了，不过“眼光”更高了。 (14.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>但由于降价出售会导致利润减少，人们还是不禁要问，为什么汽车厂商不能干脆压缩产能呢？杜登霍费尔在接受德国之声记者采访时指出，这是因为汽车企业都希望维持自己的市场占有率，并且向自己的股东证明业绩："所以大家都在假装成功。"</p>
+<p>
+这场降价大战最初主要是由大众汽车引发的。在捷克出产的斯柯达汽车是大众旗下的品牌，它的质量和技术其实和在沃尔夫斯堡出产的其它大众品牌是一样的，只不过斯柯达汽车相比之下价格要实惠许多。这就迫使大众品牌的汽车也打折促销。杜登霍费尔将这一现象称作"集团内部的自相残杀"。</p>
+<p>
+<b>危险的从众心理</b></p>
+<p>
+当作为市场领头羊的大众汽车面对旗下各品牌之间的内部竞争采取了降价策略之后，那么顾客们当然会敦促其他汽车制造商也下调价格。"如果所有人都朝着一个方向跑，就会产生一种旅鼠效应（Lemmings Effect）"，杜登霍费尔解释道。</p>
+<p>
+所谓旅鼠效应，就是指大量旅鼠聚集在一起之后，开始焦躁不安，然后它们会突然间盲目地向同一个方向进发，一起浩浩荡荡地冲向海边，跳入海水中。与这些恐慌迷茫的小动物类似，汽车业的降价大战也会把一些汽车制造商带向破产的深渊。目前，由于在海外市场业绩良好，德国国内价格战引起的消极后果还能多少得到抵消，所以汽车制造商的股东们还对此睁一只眼闭一只眼。由于中国市场的繁荣，德国汽车在全球的销量得以猛增。"2000年，我们的全球销量还在5000万左右，现在已经有8000万了"，杜登霍费尔说。尽管增长速度已经放缓，但是市场的发展趋势仍然在走上坡路。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19162656/19126430" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19126430_404,00.jpg" alt="Deutschland Urteil im Prozess gegen ehemalige Porsche-Vorstände Wendelin Wiedeking" title="保时捷前总裁魏德金的信条：宁愿减产，也不掉价！"></a>
+<p>保时捷前总裁魏德金的信条：宁愿减产，也不掉价！</p>
+</div>
+<p>然而全球销量的增长不能长久地平衡德国国内新车市场的弱势。因此早晚有一天，汽车制造商都必须对自己粉饰业绩数字的做法加以反省。杜登霍费尔回忆起在魏德金（Wendelin Wiedeking）领导下的保时捷在那个时代所坚持的商业秘籍，当然是在这家跑车制造商被大众吞并之前："魏德金总是能够在不参与价格战的前提下还能在市场的动荡中屹立不倒。"</p>
+<p>
+其实这个秘籍很简单：在需求减弱的时候，就减少保时捷的产量，售价仍然保持不菲。"保时捷并非自己完成全部的制造工序，他们当时与业内顶尖水平的生产服务商合作"，杜登霍费尔说。这就是产能的灵活性。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1ISjk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度寺庙大火致上百人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）印度南部喀拉拉邦的印度教寺庙普亭阁寺周日（4月10日）凌晨在举行新年庆祝仪式时发生大火，迄今已造成超过100人死亡，至少200人受伤。引发火灾的原因是寺庙的烟花汇演活动。</p>
+<p>
+美联社引述克拉拉邦行政长官强迪（Oommen Chandy）表示，该场烟花汇演并未获得当局的燃放许可，火星将存放在一旁的其它烟花引燃。事发时，寺庙中聚集了1万至1.5万观看烟花的人潮。当地官员介绍，凌晨3时左右，人潮拥挤的寺庙中发生强烈爆炸，火势快速蔓延至全寺庙，造成许多信徒受困。强迪称，死亡的102人多数是在存放烟花的建筑倒塌时丧命。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19176708/19176704" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19176704_401,00.jpg" alt="Indien Kollam Tempel Feuer Ruine" title="印度南部的一座印度教寺庙周日凌晨发生大火"></a>
+<p>印度南部的一座印度教寺庙周日凌晨发生大火</p>
+</div> 
+<p>
+当地电视台播送的画面显示，大量白烟从寺庙上方涌出，夜空中仍可看到烟花。一名当地居民表示，连续的爆炸将存放烟花的仓库炸开，大量水泥飞溅。</p>
+<p>
+该寺庙每年都会举办烟花竞赛，由不同组织的参赛者燃放烟花，吸引成千上万信徒在连续7日的毗湿奴节的最后一日前往观看。</p>
+<p>
+克拉拉邦内政部负责人拉梅什（Ramesh Chennitala）表示，消防人员和安全力量花费数小时扑灭火势，并使用推土机清除现场碎片，火势在清晨时已获得控制。</p>
+<p>
+据强迪的说法，寺庙人员在有关当局以安全顾虑为由拒绝批准燃放烟花后，仍执意展开烟花汇演。</p>
+<p>
+印度总统莫迪形容这场火灾"令人心碎"而且感到"无法言喻的震惊"。</p>
+<p>
+周日清晨，大量担忧的家属抵达寺庙寻找亲友。许多人围着警方和救援人员询问亲人下落。印度总统莫迪已在医师的陪同下启程前往克拉拉邦，与生还者与罹难者家属会面。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IQCA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么女性更容易狠心提分手？</a>
 </h2>
 <p>
@@ -45,7 +161,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQJa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：看不见的伤口</a>
 </h2>
@@ -102,7 +218,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISdc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被捕嫌犯承认自己是布鲁塞尔机场"戴帽男"</a>
 </h2>
@@ -897,67 +1013,6 @@ rechts
 《南德意志报》在巴拿马文件中发现："海伍德遇害两周后。谷开来曾尝试抹掉自己在离岸世界中的痕迹。表面上看，从2011年11月29号开始 Devillers就被指任为Russell Properties S.A.的独立经理。但这个移花接木行动的小小纰漏是：他（Devillers）在公司联系地址一栏填写的是北京奥运村附近的一栋高层住宅公寓。这里正是谷开来的住地。当时就埋下了指向她的线索。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISFW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时恐袭新进展  戴帽男子或落网</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这名31岁的主要嫌犯名为穆罕默德·阿布里尼（Mohammed Abrini）。据悉，这个比利时人很有可能就是监控录像中头戴帽子的男子。警方怀疑他也与去年11月的巴黎系列恐袭案相关。</p>
-<p>
-去年11月13日巴黎恐袭案前两天，他被拍到与主嫌犯沙雷阿迪斯兰（Saleh Abdeslam）在一起，后者是巴黎袭击中唯一生还的嫌犯。此后，阿布里尼被列为"欧洲头号通缉犯"之一。3月18日，沙雷阿迪斯兰被警方逮捕。四天后，比利时发生连环袭击案，这场恐袭造成32人死亡。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19174834/19134806" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19134806_404,00.jpg" alt="Belgien Brüssel Anschlag Terror Verdächtiger Videostill "></a>
-
-</div>
-<p>比利时检方周五也证实已经逮捕了更多的比利时恐袭嫌犯。目前还不能透露更多细节。</p>
-<p>
-比利时警方曾公布了一段通缉视频截图，图上可以看到一名
-<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E6%A3%80%E6%96%B9%E5%85%AC%E5%B8%83%E6%88%B4%E5%B8%BD%E7%94%B7%E5%AD%90%E6%96%B0%E7%94%BB%E9%9D%A2/a-19172467">穿白色衣服</a>，戴帽子的嫌疑犯。此人曾走在另两名在机场实施自杀式爆炸的袭击者身边。</p>
-<p>
-路透社指出，警方之前曾经逮捕了一名疑为"戴帽男子"的嫌犯，不过这名男子后来被释放。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISBX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国企业家们用心良苦的考量</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南德意志报》本周五（4月8日）发表的一篇文章开头指出，中国是"巴拿马文件"的主角莫萨克·冯赛卡律师事务所最重要的客户："这家事务所网站上列出的34个办事处，其中8处都在香港和中国大陆。根据巴拿马文件，就连并不那么知名的青岛和济南也都有这家公司的办事处，他们的业务是帮助客户开设离岸公司。"</p>
-<p>
-文章接着写道，在中国成立离岸公司费用少于1000欧元，仅用两个星期就可以"搞定"。大多人选择英属维尔京群岛和塞舌尔做为公司的地点。不过这篇题目为"越来越多的中国精英卷入漩涡"（Immer mehr chinesische Eliten verwickelt）也指出，这些中国客户的行为并非违法，许多人会通过离岸公司转移、保护自己的财产："中国的企业家们对受到国家控制的银行体制和并不独立的中国司法不信任，为了保护自己的资产不受到侵犯，一些人把目光转到了离岸公司这个选项。此外，因为台湾与中国政治意识形态上存在分歧，两岸间的一些投资必须通过海外离岸公司运作。"</p>
-<p>
-文章接着写道，因此，同样需要注意到的是，目前的媒体有关"巴拿马文件"中关于中国客户的部分几乎没有涉嫌非法行为的具体指控。只有落马高官薄熙来的妻子被指有洗钱行为。</p>
-<p>
-文章最后写到，习近平上台之后掀起了打击腐败的浪潮："但是结构性改革措施，比如公开财产至今不见动静。因为严格的审查制度，中国媒体对'巴拿马文件'几乎没有报道。与中国共产党接近的《环球日报》在本周四（4月7日）发表的一篇社评质疑文件的可信性。文章怀疑西方调查或为美国情报部门工作，这种怀疑的根据是，只有少数美国公民出现在这份名单之上。"</p>
-<p>
-特朗普被"打脸"？</p>
-<p>
-因为奥利奥要将部分生产迁至墨西哥而声称再也不吃一块奥利奥饼干的特朗普，曾向福特指责其生产工厂设于美国境外的这名美国共和党总统参选人，曾经批评苹果在中国进行生产的这位美国地产大亨现在被曝出，他本人的生意也与中国有着紧密的联系。《法兰克福汇报》本周五（4月8日）发表的一篇文章指出，除了房地产之外，以他名字命名的其他产品也在美国卖出："其中包括西装和领带，这两种商品大多贴着中国制造的标签。特朗普并没有否认这一点。他说，在美国制衣并不容易，这都怪操纵货币的中国人。他还向选民许下承诺，一旦当选将增收中国关税，力度最高将达到45%。在这一刻到来之前，他将会继续利用在中国生产的优势。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19174587/19072092" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19072092_401,00.jpg" alt="USA Spartanburg South Carolina Melania Trump (r) mit Donald Trump"></a>
-
-</div>
-<p>作者Roland Lindner还指出，不仅仅是特朗普，他的34岁的女儿伊万卡（Ivanka）也拥有以自己名字为品牌的产品。比如珠宝、手提包、鞋子和服饰。她旗下的一批围巾由于过分易燃被美国消费品安全委员会裁定进行召回："两万条女士围巾材质为100%人造丝，标签上"伊万卡·特朗普"几个字闪着银色的光泽。"</p>
-<p>
-题目为"特朗普自己在可恶的中国生产"（Trump selbst lässt im verteufelten China herstellen）还指出，在美国选战中，颜值颇高的伊万卡在特朗普团队占有重要的角色，存在感似乎要比特朗普现任妻子梅拉尼亚（Melania）还要强。刚刚生了第三个孩子不久的她本周三（4月6日）还为父亲站台宣传，表示，她曾经多次经历父亲成功地做成了"许多看起来不能成交的生意。"这种高超的谈判技巧也会让美国受益，如果他成为下届美国总统"将会谈成新的贸易协定，让工作岗位回到美国。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
