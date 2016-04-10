@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦公开其收入税单</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）卡梅伦办公室在网上公布的首相报税税单显示，2014/15年度卡梅伦纳税近7万6千英镑（约合9万欧元）。这一税额建立在其年收入20万英镑的基础之上。前一年的税务状况也大抵相当。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%9F%E8%AE%A9%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%8F%97%E5%8E%8B/a-19172758" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"巴拿马文件"也让卡梅伦受压</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国首相卡梅伦终于承认，已故父亲曾参与一家巴拿马“空壳公司”生意。卡梅伦并非“巴拿马文件”事件以来被迫表态的唯一顶级领导人。
+(08.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此外，数字显示卡梅伦得到其母价值20万英镑的馈赠，另外还有从父亲所得的30万英镑的遗产。人们要问，卡梅伦得到的馈赠和继承的遗产是否来自他已过世父亲的离岸公司？</p>
+<p>
+此前，卡梅伦曾承认，他在其父设在巴拿马的投资基金里占有过股份，而该基金出现在目前曝光的文件中。</p>
+<p>
+本周六，有数百人聚集在政府门前示威要求卡梅伦辞职，而卡梅伦也认为，他就这件事的处理并不明智。 他在英国保守党党代会上说，"这是很糟糕的一周。我清楚，我本可以更好地处理这一事件。"</p>
+<p>
+卡梅伦宣布将成立一个工作小组，专门就国际记者调查团队揭露的巴拿马莫萨克·冯塞卡律所的报道进行查询。该工作小组的目的是，弄清该律所客户是否犯有洗钱以及偷税漏税等违法行为。</p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISp6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔恐袭嫌犯原密谋再袭巴黎</a>
 </h2>
 <p>
@@ -43,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISnn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">剑指中国：美防长访问印度提升双边关系</a>
 </h2>
@@ -863,21 +898,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"巴拿马文件"余震未消            涉事律所雪上加霜</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）莫萨克•冯赛卡律师事务所位于萨尔瓦多的办事处受到警方搜查。萨尔瓦多检察院本周五（4月8日）公布了这个消息。根据媒体《新文画报》（La Prensa Gráfica）报道，该公司多台电脑被查收。此前曾有媒体报道，当局怀疑该公司或有萨尔瓦多公民涉嫌逃税的证据。</p>
-<p>
-大约一周前曝光的
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%AB%98%E5%B1%82%E9%A6%96%E6%AC%A1%E5%AF%B9%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A1%A8%E6%80%81/a-19175020">“巴拿马文件”</a>震惊全球。众多权贵名流榜上有名。这些文件都来自莫萨克•冯赛卡律师事务所，这家公司也有许多中国客户服务。</p>
-<p>
-德国《南德意志报》的一个匿名消息人士首先获得“巴拿马文件”资料，之后通过“国际调查报道记者联盟（ICIJ）"与全球媒体分享。</p>
-<p>
-该联盟负责调查中国部分的成员欧蕾珊(Alexa Olesen)对美国之音表示，这份文件的曝光提供了线索，她希望这可以王岐山和其他反贪官员带来帮助：“这并不意味如果你的名字在文件中提到了，你就是腐败分子。但它确实意味你开设一家离岸公司是有原因的，而这正是中国反腐部门应该去调查的。”</p></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
