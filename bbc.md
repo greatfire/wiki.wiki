@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_carter_china_cancel" target="bbc-mirror">美国防长卡特出访亚洲　临时取消中国行程</a>
+</h2>
+<p>美国国防部长卡特展开亚洲访问，却因“行程问题”临时取消访华，出访前卡特称中国挑起南海紧张情势。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_temple_fire" target="bbc-mirror">印度南部喀拉拉邦神庙大火致数十人死亡</a>
+</h2>
+<p>印度喀拉拉邦城镇帕拉沃奥尔一座印度教寺庙发生大火，警方称目前已造成超过80人死亡，200多人受伤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160409_panama_papers_ten_things_learnt" target="bbc-mirror">国际纵横： 巴拿马文件告诉我们的十件事</a>
 </h2>
 <p>从世界上最隐秘公司之一莫萨克·冯赛卡泄露的1150万份文件成为新闻头条。我们从中又到底知道了什么？</p>
@@ -33,13 +45,13 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德与中国外长王毅在北京讨论了中国钢铁产能过剩的问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_taiwan_ma" target="bbc-mirror">马英九登彭佳屿揭牌东海和平纪念碑</a>
 </h2>
 <p>台湾总统马英九周六（4月9日）登上台湾外海彭佳屿岛礁，揭牌东海和平纪念碑，谈“三海和平”愿景。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_poland_abortion_demo" target="bbc-mirror">波兰华沙示威游行反对全面禁止堕胎</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_n-korea_long_missile_engine_test" target="bbc-mirror">朝鲜自称“成功测试远程导弹发动机”</a>
 </h2>
 <p>朝鲜声称已经成功测试一种为远程洲际导弹而设计的发动机，“确保”有能力向美国本土发动核武攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_romania_ceausescu_auction" target="bbc-mirror">罗马尼亚拍卖齐奥塞斯库遗留奢侈品</a>
-</h2>
-<p>罗马尼亚一家拍卖行连续第5年出售该国前领导人齐奥塞斯库夫妇曾拥有的外交礼品和其它奢侈品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160408_us_thaad_china_skorea" target="bbc-mirror">美防长：美将在韩部署萨德系统 与中国无关</a>
-</h2>
-<p>美国国防部长卡特在纽约的美国外交关系协会表示，部署萨德反弹系统是美国与韩国之间的事，以保护韩国及驻韩美军，与中国无关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
