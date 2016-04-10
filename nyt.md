@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160410/c10temple/" target="nyt-mirror">印度寺庙因燃放烟花发生爆炸，死伤过百</a>
+</h2>
+<p>寺庙为庆祝宗教节日燃放烟花，火星掉落在储存烟花的仓库内，引发一系列爆炸，附近数座建筑物倒塌，至少106人死亡，数百人受伤。官员称当地明令禁止燃放烟花。                Sivaram V/Reuters                印度奎隆，周日爆炸现场的废墟。                                    Asianet News, via Associated Press                    周日，印度南都喀拉拉邦的一座寺庙发生爆炸后，伤者被抬上救护车。                    印度孟买——据当地政府消息，周日凌晨，印...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160410/c10brussels/" target="nyt-mirror">布鲁塞尔机场爆炸案第三名嫌犯落网</a>
 </h2>
 <p>嫌犯阿布里尼承认是布鲁塞尔机场爆炸案中的“戴帽男”，他还涉嫌为巴黎袭击提供后勤支持。调查人员称巴黎和布鲁塞尔恐怖团伙的重要成员均死亡或在押。                Stephanie Lecocq/European Pressphoto Agency                周六在布鲁塞尔的比利时警察。                                    Belgian Federal Police                    穆罕默德·阿布里尼出现在比利时联邦警察公布的一张未注明时间的照片中。                    巴黎——周六，比利...</p>
@@ -86,7 +92,7 @@
 </h2>
 <p>优秀发型师也许能让你的发型保持很久，但具体是多久呢？三周？六周？还是10天？根据发型和场合的不同，你可能需要不同的答案。纽约时尚达人发表了他们各自的心得。                Alex Welsh for The New York Times                首席理发师加勒特·派克正在为顾客理发。                                    Marcy Swingle for The New York Times                    时尚顾问尼克·伍斯特常受到街拍摄影师的青睐，他每两周就要理一次发。              ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160406/c06xp-panamaqa/" target="nyt-mirror">3个问题快速了解“巴拿马文件”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160407/t07underground/" target="nyt-mirror">巴黎的秘密地下派对是什么样的？</a>
 </h2>
 <p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160407/c07chappatte/" target="nyt-mirror">欧洲把移民包袱推给土耳其（漫画）</a>
-</h2>
-<p>根据一项与土耳其达成的移民安置协议，欧盟开始驱逐在希腊的中东移民。恐怖主义威胁影响着欧洲对待移民问题的态度。                                                根据一项与土耳其达成的移民安置协议，欧盟开始驱逐在希腊的中东移民。相关文章:极右政党崛起，难民问题影响德国政局纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
