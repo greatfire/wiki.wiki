@@ -33,13 +33,13 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德与中国外长王毅在北京讨论了中国钢铁产能过剩的问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_taiwan_ma" target="bbc-mirror">马英九登彭佳屿揭牌东海和平纪念碑</a>
 </h2>
 <p>台湾总统马英九周六（4月9日）登上台湾外海彭佳屿岛礁，揭牌东海和平纪念碑，谈“三海和平”愿景。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_poland_abortion_demo" target="bbc-mirror">波兰华沙示威游行反对全面禁止堕胎</a>
 </h2>
