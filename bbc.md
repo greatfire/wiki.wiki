@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_china_censorship_economist_time" target="bbc-mirror">《经济学人》及《时代》网站在中国被屏蔽</a>
+</h2>
+<p>普遍分析认为，这两家杂志的网站在中国被封，原因应该是它们最近发表了批评中国国家主席习近平集权的封面文章。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_belgium_paris_attacks" target="bbc-mirror">布鲁塞尔恐怖攻击者原拟袭击法国巴黎</a>
 </h2>
 <p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_new_tax" target="bbc-mirror">中国海外代购新税实行 网民多不满</a>
 </h2>
 <p>中国4月8日实施针对海外代购商品新税。新税大幅调高对部分“海淘”品税率，引发评议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_austria_hitler_house" target="bbc-mirror">奥地利拟立法强购希特勒故居房产</a>
-</h2>
-<p>为防止纳粹同情者将希特勒出生地变为“圣地”，奥地利拟立法强行收购这处私人房产。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
