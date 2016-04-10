@@ -27,7 +27,7 @@
 </h2>
 <p>希腊对马其顿警方在两国边境地区驱散数百名移民的做法表示谴责。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_ukraine_pm_resign" target="bbc-mirror">乌克兰总理亚采纽克决定辞去总理职务</a>
 </h2>
