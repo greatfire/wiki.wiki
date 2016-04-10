@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160410/t10byeidol/" target="nyt-mirror">《美国偶像》因网络民主而成，也因它而败</a>
+</h2>
+<p>2002年《美国偶像》初次登场之时，让公众通过手机投票是非常激进的举动。这个节目声称，正是它教会了美国人怎么发送短信。上周，这个节目被互联网的广泛民主推向尽头。                Fox Broadcasting                第一季《美国偶像》的获胜者凯利·克拉克森（中）与贾斯汀·加里尼（后）及尼基·麦克基宾（右前）。                                    Michael Becker/Fox                    安德鲁·加西亚在2010年的《美国偶像》中表演，他已经拥有网络粉丝的基础。              ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160410/t10limbo/" target="nyt-mirror">如果你家里有一幅德国纳粹抢来的画</a>
+</h2>
+<p>每当作者经过家里的这幅画，想到那些可能把指纹留在这幅画上面的德国纳粹，想到这可能是靠屠杀抢来的画作，都忍不住头皮发麻。于是，他开始调查这幅画的来历和故事。                Sotheby's                Jan Steen的画作。                                    Rob C. Croes/Anefo, via Nationaal Archief                    德国纳粹收藏家与战争投机商德克·曼腾(Dirk Menten)。                                        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160410/t10tel-aviv-hours/" target="nyt-mirror">36小时玩转以色列特拉维夫</a>
 </h2>
 <p>特拉维夫是一座夜无止息的城市：人们对完美咖啡的执着，对LGBT运动的投入，似乎都要比以色列错综复杂的政治局势重要得多。无论昼夜，这里始终生机盎然、热情洋溢。                Uriel Sinai for The New York Times                Mizlala餐厅。                                    Uriel Sinai for The New York Times                                                            Uriel Sinai for ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinafirewall/" target="nyt-mirror">中国“防火长城”屏蔽了它的缔造者</a>
 </h2>
 <p>领衔开发外国网站屏蔽技术的方滨兴在大学演讲时遭遇网络屏蔽，自己的VPN“翻墙”失败。方滨兴的防火长城让无数人的上网体验充满挫折感，他曾在公开场合被人扔鸡蛋。                Greg Baker/Agence France-Presse — Getty Images                北京的一个网吧里。中国用“防火长城”来管制互联网，阻止用户访问某些国外网站。                香港——中国用“防火长城”(Great Firewall)来屏蔽不受认可的外国网站，如果你试过翻越这道墙，就会知道失败时的挫折是什么感觉。被誉为该系统开发者的人也不例外。 这个人就...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160407/t07twins/" target="nyt-mirror">一对巴基斯坦连体姐妹的分离和新生</a>
-</h2>
-<p>一对出生在巴基斯坦贫苦小镇的孪生姐妹，腹部相连，共用一个肝脏。在获得医疗项目的资助后，她们前往沙特阿拉伯，接受罕见而危险的分离手术，这将彻底改变她们的生活。                Sergey Ponomarev for The New York Times                45岁的巴基斯坦人尼萨尔·加尼和他的连体双胞胎女儿法蒂玛和米沙勒在沙特阿拉伯的利雅得市。两姐妹度过1岁生日不久，家人就将她们从自己所在的贫穷巴基斯坦城镇带往盛产石油的沙特阿拉伯，接受一项罕见而有风险的分离手术。这个手术有望彻底改变她们的人生。                              ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160407/t07iht-rarthair/" target="nyt-mirror">用头发创作的艺术品，能激起你内心多少厌恶？</a>
-</h2>
-<p>与羊毛不同，人的头发离开身体那一刻起，就会让人觉得恐怖、变态和诡异。长出头发的粉红色高跟鞋、人发做的风衣和毯子……这个名为“头发！”的展览试图探索这种反应。                Zhu Tian                朱天的作品《北鼻》(2013)，于乌得勒支中央博物馆的“头发!”展览上展出。作品使用了橡胶、人发和颜料。                                    Juriaan Booij and Studio Swine                    录像《头发高速公路》(2014)中的画面，来自伦敦的斯维恩工作室，他们使用头发混合树脂制...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
