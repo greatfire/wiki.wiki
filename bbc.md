@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
+</h2>
+<p>美国民主党总统参选人桑德斯在怀俄明州拿下胜利，继续与希拉里·克林顿竞逐总统参选人提名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160410_china_corruption_sichuan" target="bbc-mirror">中国反腐败：四川原副省长李成云二度落马</a>
+</h2>
+<p>中共中纪委宣布调查四川省原副省长李成云。此为其二度落马，引发媒体议论背后原因。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_carter_china_cancel" target="bbc-mirror">美国防长卡特出访亚洲　临时取消中国行程</a>
 </h2>
 <p>美国国防部长卡特展开亚洲访问，却因“行程问题”临时取消访华，出访前卡特称中国挑起南海紧张情势。</p>
@@ -34,6 +46,12 @@
 <p>印度喀拉拉邦城镇帕拉沃奥尔一座印度教寺庙发生大火，警方称目前已造成超过80人死亡，200多人受伤。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_ukad_doping_whistleblower_talks" target="bbc-mirror">禁药泄密者：英国反兴奋剂组织“严重失效”</a>
+</h2>
+<p>伦敦一名医生涉嫌为运动员提供禁药处方事件当中的泄密者接受BBC体育部访问，指英国反兴奋剂组织（UKAD）在这件事上“严重失效”。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160409_panama_papers_ten_things_learnt" target="bbc-mirror">国际纵横： 巴拿马文件告诉我们的十件事</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">坎特伯雷大主教生父是丘吉尔秘书</a>
 </h2>
 <p>坎特伯雷大主教表示，DNA测试证实他的生父是前英国首相丘吉尔私人秘书。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_labor_criticise_pm" target="bbc-mirror">巴拿马文件：英反对党首称首相“丧失信任”</a>
-</h2>
-<p>反对党工党领袖称，卡梅伦承认自己拥有父亲的离岸基金一事对他的公众信任度造成了损害。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_usa_apple_iphone_data_access" target="bbc-mirror">美司法部再次要求苹果公司协助解锁手机</a>
-</h2>
-<p>美国司法部将就一宗毒品案要求苹果（Apple）公司帮助解锁一台手机。一位波士顿法官已下令苹果公司就一宗刑事案协助当局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_panama_papers_salvador_raid" target="bbc-mirror">莫萨克冯赛卡公司萨尔瓦多办公室遭查</a>
-</h2>
-<p>该国警方突袭了巴拿马法律服务公司“莫萨克•冯赛卡”位于萨尔瓦多的分支机构。检察长办公室称，该办公室为公司的全球客户提供后台服务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
