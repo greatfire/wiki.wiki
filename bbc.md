@@ -45,7 +45,7 @@
 </h2>
 <p>巴拿马文件冲击波继续影响西方政坛，英国首相卡梅伦公开过去六年的个人收入和交税资料：他在2014-15年间共缴纳个人所得税近76000英镑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国国防部长卡特展开亚洲访问，却因“行程问题”临时取消访华，出访前卡特称中国挑起南海紧张情势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_temple_fire" target="bbc-mirror">印度南部喀拉拉邦神庙大火致上百人死亡</a>
 </h2>
