@@ -45,7 +45,7 @@
 </h2>
 <p>巴拿马文件冲击波继续影响西方政坛，英国首相卡梅伦公开过去六年的个人收入和交税资料：他在2014-15年间共缴纳个人所得税近76000英镑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
 </h2>
