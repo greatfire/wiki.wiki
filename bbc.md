@@ -57,7 +57,7 @@
 </h2>
 <p>为期两天的七国集团（G7）外长会议周日在日本广岛市揭幕，将讨论中国南海军事化、朝鲜核试验、极端组织反恐与难民等国际焦点议题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_panama_papers_cameron_tax_info" target="bbc-mirror">巴拿马文件：卡梅伦在争议声中公开税务资料</a>
 </h2>
