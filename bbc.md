@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_afghan_quake" target="bbc-mirror">阿富汗与塔吉克斯坦边境发生大地震</a>
+</h2>
+<p>阿富汗和塔吉克斯坦接壤的兴都库什地区发生震度6.6级的地震，几个主要的南亚城市也感到了地震。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_cameron_tax_panama_papers" target="bbc-mirror">卡梅伦公布个人税务资料 风波是否平息?</a>
+</h2>
+<p>史无前例第一次，英国在任首相面对质疑公布了他任期个人收入和税务资料。此时透明对他是否有利？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_peru_vote" target="bbc-mirror">秘鲁总统大选前投票所设备载运车遇袭</a>
+</h2>
+<p>一辆载运投票所设备的军车在秘鲁乡间遇袭，造成3名军人死亡，为周日（10日）的大选蒙上阴影。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_g7_hiroshima_opening" target="bbc-mirror">G7外长会议广岛揭幕　日方盼落实核武减量</a>
 </h2>
 <p>为期两天的七国集团（G7）外长会议周日在日本广岛市揭幕，将讨论中国南海军事化、朝鲜核试验、极端组织反恐与难民等国际焦点议题。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_leftover_women" target="bbc-mirror">创意广告说出了中国“剩女”心声</a>
 </h2>
 <p>一部四分多钟以中国“剩女”为题材的广告迅速火遍网络，引起单身女性以及世界的共鸣。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_cameron_tax_better" target="bbc-mirror">卡梅伦：处理税务风波“原可更妥善”</a>
-</h2>
-<p>英相卡梅伦首度承认在“巴拿马文件”所引发家族避税风波中“原本可更妥善处理”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_us_congress_speaker_guilty" target="bbc-mirror">美国前议长承认曾出钱掩盖性虐丑闻</a>
-</h2>
-<p>美国国会共和党籍前议长哈斯特承认曾试图用钱“封嘴”，掩盖性虐未成年人丑闻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_counterfeit_milk_powder_case" target="bbc-mirror">中国国务院通报上海假冒奶粉案调查进展</a>
-</h2>
-<p>中国国务院食品安全办公布，对涉嫌生产销售假冒婴幼儿配方奶粉的六人提出起诉，涉案金额超过350万元人民币。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
