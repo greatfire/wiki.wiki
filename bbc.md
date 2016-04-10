@@ -27,7 +27,7 @@
 </h2>
 <p>史无前例第一次，英国在任首相面对质疑公布了他任期个人收入和税务资料。此时透明对他是否有利？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_peru_vote" target="bbc-mirror">秘鲁总统大选前投票所设备载运车遇袭</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国民主党总统参选人桑德斯在怀俄明州拿下胜利，继续与希拉里·克林顿竞逐总统参选人提名。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160410_china_corruption_sichuan" target="bbc-mirror">中国反腐败：四川原副省长李成云二度落马</a>
 </h2>

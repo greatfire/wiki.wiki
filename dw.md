@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISp6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔恐袭嫌犯原密谋再袭巴黎</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）比利时联邦检察官办公室周日发布消息称，一组在比利时活动的恐怖分子小组原本计划在法国发动新一波袭击，但比利时警方的搜查行动进展迅速，使其改变计划，紧急将目标改为布鲁塞尔。该组织在3月22日袭击了布鲁塞尔机场及市区内的一个地铁站。</p>
+<p>
+比利时检查官表示，这个恐怖分子小组直接参与了去年11月的巴黎恐袭。调查人员发现该小组与策划袭击巴黎的恐怖组织有联系。</p>
+<p>
+本周六，比利时当局以参与"恐怖谋杀"以及"恐怖组织活动"罪名起诉了四名涉嫌在比利时发动恐袭的男子，其中一人是日前被该国警方逮捕的穆罕默德·阿布里尼（Mohammed Abrini）。现年31岁的阿布里尼已经承认，自己就是布鲁塞尔机场监控录像中的"戴帽男子"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19177040/19134649" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134649_401,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtige" title="阿布里尼承认自己是监控录像中穿着白衣的“戴帽男”"></a>
+<p>阿布里尼承认自己是监控录像中穿着白衣的“戴帽男”</p>
+</div> <p>
+据通讯社报道，阿布里尼承认了相关犯罪事实。在比利时警方公布的一段视频截图中，可以看到有一名身穿白色外套，戴帽子的嫌犯走在另外两名于布鲁塞尔机场实施自杀式爆炸袭击的案犯身边。</p>
+<p>
+另外，欧洲警方也怀疑阿布里尼与去年11月的 巴黎系列恐袭案相关。去年11月13日巴黎恐袭案前两天，他被拍到与主嫌犯沙雷阿迪斯兰（Saleh Abdeslam）在一起，后者是巴黎袭击中唯一生还的嫌犯。此后，阿布里尼被列为"欧洲头号通缉犯"之一。3月18日，沙雷阿迪斯兰被警方逮捕。四天后，比利时机场和市中心欧盟总部附近的一处地铁站发生连环自杀爆炸袭击案，这场恐袭 造成35人死亡。到目前为止，所有三名在布鲁塞尔机场发动袭击的嫌犯身份已经确认。其中另外两人在爆炸袭击现场身亡。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISnn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">剑指中国：美防长访问印度提升双边关系</a>
 </h2>
 <p>
@@ -852,185 +880,6 @@ rechts
 该联盟负责调查中国部分的成员欧蕾珊(Alexa Olesen)对美国之音表示，这份文件的曝光提供了线索，她希望这可以王岐山和其他反贪官员带来帮助：“这并不意味如果你的名字在文件中提到了，你就是腐败分子。但它确实意味你开设一家离岸公司是有原因的，而这正是中国反腐部门应该去调查的。”</p></p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISIW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国高层首次对"巴拿马文件"表态</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，本周五（4月8日），中国外长王毅与德国外长施泰因迈尔（Frank-Walter Steinmeier）会晤后在举行记者见面会时报表示，中国有意搞清与"巴拿马文件"有关的细节。这也是中国最高领导层成员首次针对"巴拿马文件"的公开表态。</p>
-<p>
-一位匿名人士向《南德意志报》提供的"巴拿马文件"据称记录了全球上百名政要和名人是如何通过位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）在逃税天堂隐藏财富。文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。负责宣传事务的刘云山以及副总理张高丽的亲属也被指涉及利用离岸公司隐瞒资产运作。主持分析相关数据的国际调查报道记者联盟（ICIJ）指出， 在莫萨克•冯赛卡律所的全球业务中，来自中国大陆和香港的离岸公司比例占到29%。</p>
-<div>
-路透社报道称，中国外长王毅与施泰因迈尔共同出席记者会时表示，中国政府看到了
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E5%B7%B4%E6%8B%BF%E9%A9%AC%E4%BA%BA%E6%80%8E%E4%B9%88%E7%9C%8B/a-19171000">"巴拿马文件"</a>所透露和澄清的信息。但他补充说，恐怕先要弄清事实。除此以外，王毅没有进一步说明中国政府是否会根据"巴拿马文件"所透露的信息采取行动。他只是说，在中国人民的支持下，反腐取得了进展。正如中国领导人习近平所说，中国会继续走反腐的道路。</div>
-<!-- PictureGallery -->
-
-<div class="gallery col2">
-<div class="imgTeaserM slideshow noDim" data-title="历数卷入“巴拿马事件”的名流政要" data-id="19167073" data-date="20160406" data-datetime="201604061301">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,16076309_302,00.jpg" alt="China Währung ein Handvoll 100 Yuan Banknoten" title="中国的“捕风捉影”说">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>中国的“捕风捉影”说</h2>
-<p>“巴拿马文件”涉及至少8名现任和前任中国政治局常委的家人，包括习近平的姐夫和李鹏的女儿。法新社和路透社昨日（4月5日）报道，中国外交部当天举行例行记者会，外交部发言人洪磊被外国记者问及“巴拿马文件”时回答，“对于这种捕风捉影的东西，我们不作评论。” </p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19162367_302,00.jpg" alt="Deutschland Titelseite Süddeutsche Zeitung Panama Papers" title="俄罗斯称之为“抹黑”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>俄罗斯称之为“抹黑”</h2>
-<p>这份文件也显示，普京的一些亲信透过银行和影子公司秘密转移总额多达20亿美元的资金，但是文件中没有直接提及普京本人的名字。普京的发言人佩斯科夫（Dmitry Peskov）周一在记者会上就此回应称：“这一假信息的主要目标是我们的总统，特别是在议会选举即将到来的大背景下，以及出于长远考虑--我指的是两年后的总统选举。” </p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18800659_302,00.jpg" alt="Großbritannien Staatsbesuch von Xi Jinping bei David Cameron" title="英国：这是私事">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>英国：这是私事</h2>
-<p>英国首相卡梅伦的父亲也在“巴拿马文件”之列。卡梅伦办公室拒绝就首相家人在父亲设立的公司投资离岸基金一事置评，并称这是“私事”。英国政府则要求获得一份“巴拿马文件”的复印件，由此审查有关涉及避税的信息和文件。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19165035_302,00.jpg" alt="Sigmundur David Gunnlaugsson Island Premierminister " title="冰岛总理中枪下马">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>冰岛总理中枪下马</h2>
-<p>压力山大的冰岛总理贡劳格松（Sigmundur Gunnlaugsson）已经“闪辞”。“巴拿马文件”显示，贡劳格松和妻子利用一家离岸公司隐藏数以百万计美元的投资。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19152646_302,00.jpg" alt="Ukraine Präsident Petro Poroshenko" title="乌克兰总统的澄清">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>乌克兰总统的澄清</h2>
-<p>乌克兰总统波罗申科 （Petro Poroshenko）被指设立离岸公司避税。根据路透社消息，波罗申科驳回了这个指控，本周三（4月6日）他表示，他将生意转移到中部美洲是为了将公司业务和政治利益分开。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19161556_302,00.jpg" alt="Formel 1 - Bahrain F1 Grand Prix" title="赛车手律师发声">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>赛车手律师发声</h2>
-<p>政界名人之外，多名体育和电影明星也榜上有名。比如德国知名F1赛车手尼科·罗斯博格（Nico Rosberg）。德新社消息，罗斯博格的律师否认了开设空壳公司的指控，表示，这名在德国威斯巴登（Wiesbaden）出生的赛车手居住地是摩纳哥，他按照当地的规定缴税，梅赛德斯F1车队向他支付的每一笔钱都直接打到他在摩纳哥的帐户。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19160678_302,00.jpg" alt="Fussball FC Barcelona gegen Real Madrid CF" title="梅西逃税？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>梅西逃税？</h2>
-<p>“巴拿马文件”中，在全球各地都拥有大批粉丝的足球巨星梅西也赫然在列。此前，梅西已经受到过涉嫌漏税的指责。不知道“巴拿马事件”是否影响了梅西昨晚对阵马德里竞技（Atletico Madrid）的发挥，这场比赛中，他未破门得分，没能一圆职业生涯第500个进球之梦。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18477808_302,00.jpg" alt="Schweiz FIFA Schriftzug Hauptquartier in Zürich" title="FIFA再蒙阴影">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>FIFA再蒙阴影</h2>
-<p>还没有摆脱腐败丑闻阴影的FIFA再次成为舆论的焦点。刚刚上任不久的新主席因凡蒂诺的名字也出现在“巴拿马文件”之中。据悉，他在担任欧洲足联法律事务主管期间曾和一个空壳公司签订过合约。德新社报道指出，过去几个月，《南德意志报》就此向因凡蒂诺发出多次书面置评请求。国际足联的发言人起初否认因凡蒂诺与此相关关系，但随后欧洲足联承认，受到质疑的合同上确实有因凡蒂诺的签名。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" border="0" src="http://dw.com/image/0,,773926_7,00.jpg" alt="Filmschauspieler Jackie Chan Szenenfoto " title="成龙也赫然在列">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>成龙也赫然在列</h2>
-<p>根据联合新闻网等多家媒体消息，“巴拿马文件”的所有者莫萨克•冯赛卡律师事务所也为成龙提供服务。中央社指出，从文件上可以看到，成龙名下至少有六间公司透过这家律师事务所管理。不过，并没有证据显示，成龙曾利用這些公司从事不法活动。到目前为止，并未见到成龙公开回应的报道。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19161723_302,00.jpg" alt="Panama Gebäude Mossack Fonseca" title="涉事律师事务所有话说">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>历数卷入“巴拿马事件”的名流政要</h4>
-<h2>涉事律师事务所有话说</h2>
-<p>引起全球轰动的“巴拿马文件”的所有者是莫萨克•冯赛卡律师事务所。莫萨克•冯赛卡公司认为已受到负面影响。路透社援引创始人之一冯赛卡•莫拉（Ramón Fonseca Mora）指出，他们的生意完全合法。该公司认为自己是黑客袭击的受害者，目前已向检方提出诉讼。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-<div class="longText">之前，中国外交部发言人洪磊称"巴拿马文件"是"捕风捉影的东西"，因此拒绝置评。中国党媒《环球时报》则在第一时间发表评论称："偷或编'巴拿马文件'者绝非等闲之辈"，最受关注的打击对象是包括俄罗斯总统普京在内的"非西方国家领导人"。评论指出，像巴拿马文件这样的"大泄密"，是西方意识形态联盟"打击非西方世界政治精英和关键组织的一种新手段。"该评论发布几日后被中国审查机关屏蔽。在包括《环球时报》、"凤凰网"等媒体的网站上已经无法找到评论原文。</div>
-<p>
-到目前为止，德国外交部没有透露施泰因迈尔是否与王毅谈及"巴拿马文件"一事。德国外交部表示，施泰因迈尔此次访问中国的重点是能源转型。他已经在北京为一个有关能源转型的展览揭幕。周六，德国外长将前往湖南长沙，为当地德国企业的一处新厂房揭幕，并和该企业的年轻技术学员见面。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
