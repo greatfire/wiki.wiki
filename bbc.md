@@ -39,7 +39,7 @@
 </h2>
 <p>一艘载有非法移民的船只在希腊萨摩斯岛附近沉没，造成4名妇女和1名儿童丧生。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_uk_hammond_wangyi" target="bbc-mirror">英外交大臣哈蒙德敦促中国减产钢铁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>数千人在波兰首都华沙街头举行示威游行，抗议正在计划当中的全面禁止堕胎的法案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_belgium_terror_suspects_charge" target="bbc-mirror">比利时攻击：阿布里尼承认自己就是“戴帽男”</a>
 </h2>
