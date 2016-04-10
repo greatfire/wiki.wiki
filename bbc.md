@@ -21,7 +21,7 @@
 </h2>
 <p>美国民主党总统参选人桑德斯在怀俄明州拿下胜利，继续与希拉里·克林顿竞逐总统参选人提名。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160410_china_corruption_sichuan" target="bbc-mirror">中国反腐败：四川原副省长李成云二度落马</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>从世界上最隐秘公司之一莫萨克·冯赛卡泄露的1150万份文件成为新闻头条。我们从中又到底知道了什么？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_migrants_death" target="bbc-mirror">欧盟土耳其协议生效后首次有移民葬身爱琴海</a>
 </h2>
