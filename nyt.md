@@ -98,7 +98,7 @@
 </h2>
 <p>活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？（中文网欢迎读者试译本文。）                Paulus Swaen Old Maps & Prints                一副1827年的版画描绘了在大溪地地区的一次人祭。                摘要：活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？One thing that’s definitely gotten better over time: not as ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160407/c07chinafirewall/" target="nyt-mirror">中国“防火长城”挡住了它的缔造者</a>
 </h2>
