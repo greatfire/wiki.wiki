@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160410_planet_nine_profile" target="bbc-mirror">瑞士科学家推算太阳系第九行星可能状态</a>
+</h2>
+<p>美国科学家曾表示在太阳系遥远的外部边缘可能存在着第九颗行星，瑞士科学家现在用计算机模拟的方式进一步推断了这颗可能存在的行星的尺寸、温度和构成。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_new_dubai_tower" target="bbc-mirror">新迪拜塔“将超过”世界最高建筑哈利法塔</a>
+</h2>
+<p>即将在迪拜建造一座新摩天大楼的发展商称，这座塔的高度将超过目前世界最高建筑哈利法塔。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_fire_inquiry_order" target="bbc-mirror">印度寺庙火灾：政府下令展开司法调查</a>
 </h2>
 <p>印度南部喀拉拉邦一座印度教寺庙发生的爆炸和大火造成超过100人死亡，印度总理莫迪视察了灾难现场，并前往医院看望了伤员。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_migrants_death" target="bbc-mirror">欧盟土耳其协议生效后首次有移民葬身爱琴海</a>
 </h2>
 <p>一艘载有非法移民的船只在希腊萨摩斯岛附近沉没，造成4名妇女和1名儿童丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_uk_hammond_wangyi" target="bbc-mirror">英外交大臣哈蒙德敦促中国减产钢铁</a>
-</h2>
-<p>英国外交大臣菲利普·哈蒙德与中国外长王毅在北京讨论了中国钢铁产能过剩的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_taiwan_ma" target="bbc-mirror">马英九登彭佳屿揭牌东海和平纪念碑</a>
-</h2>
-<p>台湾总统马英九周六（4月9日）登上台湾外海彭佳屿岛礁，揭牌东海和平纪念碑，谈“三海和平”愿景。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
