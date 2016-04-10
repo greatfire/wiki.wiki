@@ -39,7 +39,7 @@
 </h2>
 <p>印度南部喀拉拉邦一座印度教寺庙发生的爆炸和大火造成超过100人死亡，印度总理莫迪视察了灾难现场，并前往医院看望了伤员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_migrants_macedonia_reaction" target="bbc-mirror">移民危机：希腊称马其顿应对“糟糕”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>自从乌克兰亲俄罗斯总统亚努科维奇在2014年2月被赶下台之后，亚采纽克就一直担任乌克兰总理职务。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_china_censorship_economist_time" target="bbc-mirror">《经济学人》及《时代》网站在中国被屏蔽</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>一辆载运投票所设备的军车在秘鲁乡间遇袭，造成3名军人死亡，为周日（10日）的大选蒙上阴影。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_g7_hiroshima_opening" target="bbc-mirror">G7外长会议广岛揭幕　日方盼落实核武减量</a>
 </h2>
