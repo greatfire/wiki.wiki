@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_ukraine_pm_resign" target="bbc-mirror">乌克兰总理亚采纽克决定辞去总理职务</a>
+</h2>
+<p>自从乌克兰亲俄罗斯总统亚努科维奇在2014年2月被赶下台之后，亚采纽克就一直担任乌克兰总理职务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_china_censorship_economist_time" target="bbc-mirror">《经济学人》及《时代》网站在中国被屏蔽</a>
 </h2>
 <p>普遍分析认为，这两家杂志的网站在中国被封，原因应该是它们最近发表了批评中国国家主席习近平集权的封面文章。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>阿富汗和塔吉克斯坦接壤的兴都库什地区发生震度6.6级的地震，几个主要的南亚城市也感到了地震。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_cameron_tax_panama_papers" target="bbc-mirror">卡梅伦公布个人税务资料 风波是否平息?</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>巴拿马文件冲击波继续影响西方政坛，英国首相卡梅伦公开过去六年的个人收入和交税资料：他在2014-15年间共缴纳个人所得税近76000英镑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_belgium_terror_suspects_charge" target="bbc-mirror">比利时攻击：阿布里尼承认自己就是“戴帽男”</a>
 </h2>
 <p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_new_tax" target="bbc-mirror">中国海外代购新税实行 网民多不满</a>
-</h2>
-<p>中国4月8日实施针对海外代购商品新税。新税大幅调高对部分“海淘”品税率，引发评议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
