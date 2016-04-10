@@ -57,7 +57,7 @@
 </h2>
 <p>为防止纳粹同情者将希特勒出生地变为“圣地”，奥地利拟立法强行收购这处私人房产。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_leftover_women" target="bbc-mirror">创意广告说出了中国“剩女”心声</a>
 </h2>
