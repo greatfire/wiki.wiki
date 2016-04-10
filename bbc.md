@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_g7_hiroshima_opening" target="bbc-mirror">G7外长会议广岛揭幕　日方盼落实核武减量</a>
+</h2>
+<p>为期两天的七国集团（G7）外长会议周日在日本广岛市揭幕，将讨论中国南海军事化、朝鲜核试验、极端组织反恐与难民等国际焦点议题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
 </h2>
 <p>美国民主党总统参选人桑德斯在怀俄明州拿下胜利，继续与希拉里·克林顿竞逐总统参选人提名。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">DNA证实坎特伯雷大主教生父是丘吉尔秘书</a>
 </h2>
 <p>坎特伯雷大主教表示，DNA测试证实他的亲生父亲是前英国首相丘吉尔的私人秘书，是“完全始料不及”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">坎特伯雷大主教生父是丘吉尔秘书</a>
-</h2>
-<p>坎特伯雷大主教表示，DNA测试证实他的生父是前英国首相丘吉尔私人秘书。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
