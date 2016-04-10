@@ -81,7 +81,7 @@
 </h2>
 <p>伦敦一名医生涉嫌为运动员提供禁药处方事件当中的泄密者接受BBC体育部访问，指英国反兴奋剂组织（UKAD）在这件事上“严重失效”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160409_panama_papers_ten_things_learnt" target="bbc-mirror">国际纵横： 巴拿马文件告诉我们的十件事</a>
 </h2>
