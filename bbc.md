@@ -27,7 +27,7 @@
 </h2>
 <p>普遍分析认为，这两家杂志的网站在中国被封，原因应该是它们最近发表了批评中国国家主席习近平集权的封面文章。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_belgium_paris_attacks" target="bbc-mirror">布鲁塞尔恐怖攻击者原拟袭击法国巴黎</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>史无前例第一次，英国在任首相面对质疑公布了他任期个人收入和税务资料。此时透明对他是否有利？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_peru_vote" target="bbc-mirror">秘鲁总统大选前投票所设备载运车遇袭</a>
 </h2>
