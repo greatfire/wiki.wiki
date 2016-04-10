@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_belgium_paris_attacks" target="bbc-mirror">布鲁塞尔恐怖攻击者原拟袭击法国巴黎</a>
+</h2>
+<p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_afghan_quake" target="bbc-mirror">阿富汗与塔吉克斯坦边境发生大地震</a>
 </h2>
 <p>阿富汗和塔吉克斯坦接壤的兴都库什地区发生震度6.6级的地震，几个主要的南亚城市也感到了地震。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_austria_hitler_house" target="bbc-mirror">奥地利拟立法强购希特勒故居房产</a>
 </h2>
 <p>为防止纳粹同情者将希特勒出生地变为“圣地”，奥地利拟立法强行收购这处私人房产。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_leftover_women" target="bbc-mirror">创意广告说出了中国“剩女”心声</a>
-</h2>
-<p>一部四分多钟以中国“剩女”为题材的广告迅速火遍网络，引起单身女性以及世界的共鸣。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
