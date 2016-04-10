@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160410/t10tel-aviv-hours/" target="nyt-mirror">36小时玩转以色列特拉维夫</a>
+</h2>
+<p>特拉维夫是一座夜无止息的城市：人们对完美咖啡的执着，对LGBT运动的投入，似乎都要比以色列错综复杂的政治局势重要得多。无论昼夜，这里始终生机盎然、热情洋溢。                Uriel Sinai for The New York Times                Mizlala餐厅。                                    Uriel Sinai for The New York Times                                                            Uriel Sinai for ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160410/c10fedoroff/" target="nyt-mirror">用转基因蚊子对抗兹卡没那么简单</a>
 </h2>
 <p>经过基因改造的蚊子可能是对抗兹卡最大的希望，但对于投放这种转基因生物，公众存在担忧，各国监管规则也不尽相同，短时间内恐难实现。                Victor Moriyama/Getty Images                今年2月，经过基因改造的蚊子投放在巴西的皮拉西卡巴。                经过基因改造的蚊子有理由被媒体关注和报道：在控制蚊媒传播的兹卡病毒方面，它们可能是我们最大的希望。美国食品与药品管理局(Food and Drug Administration)发布了这些蚊子不会带来重大环境影响的初步调研结果，正在就一项在佛罗里达群岛进行实地测试的计划...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160407/t07iht-rarthair/" target="nyt-mirror">用头发创作的艺术品，能激起你内心多少厌恶？</a>
 </h2>
 <p>与羊毛不同，人的头发离开身体那一刻起，就会让人觉得恐怖、变态和诡异。长出头发的粉红色高跟鞋、人发做的风衣和毯子……这个名为“头发！”的展览试图探索这种反应。                Zhu Tian                朱天的作品《北鼻》(2013)，于乌得勒支中央博物馆的“头发!”展览上展出。作品使用了橡胶、人发和颜料。                                    Juriaan Booij and Studio Swine                    录像《头发高速公路》(2014)中的画面，来自伦敦的斯维恩工作室，他们使用头发混合树脂制...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160407/t07mag-warriors3/" target="nyt-mirror">当创投遇上NBA（下）：根据概率行事</a>
-</h2>
-<p>除了团队的先拆再建，莱科布还敢于在人才的选用上拿成功冒险。这种做法在体育界极少出现，然而在风投业却是家常便饭。莱科布算了算牌，并根据概率行事，最终，他赢了。                    Ian Allen for The New York Times                    Joe Lacob.                    当创投遇上NBA（上）：硅谷的篮球迷当创投遇上NBA（中）：打造篮球界的谷歌拥有一支球队是莱科布九岁时就幻想过的事，当时他在故乡马萨诸塞州新贝德福德走进一家男孩俱乐部，人生第一次看到拼花的篮球地板。他是家族的第一个大学生，从加州大学欧文分校...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
