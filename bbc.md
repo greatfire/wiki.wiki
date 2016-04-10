@@ -75,7 +75,7 @@
 </h2>
 <p>英国外交大臣菲利普·哈蒙德与中国外长王毅在北京讨论了中国钢铁产能过剩的问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_taiwan_ma" target="bbc-mirror">马英九登彭佳屿揭牌东海和平纪念碑</a>
 </h2>
