@@ -27,7 +27,7 @@
 </h2>
 <p>印度喀拉拉邦城镇帕拉沃奥尔一座印度教寺庙发生大火，警方称目前已造成超过80人死亡，200多人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160409_panama_papers_ten_things_learnt" target="bbc-mirror">国际纵横： 巴拿马文件告诉我们的十件事</a>
 </h2>
