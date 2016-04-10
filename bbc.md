@@ -63,7 +63,7 @@
 </h2>
 <p>阿富汗和塔吉克斯坦接壤的兴都库什地区发生震度6.6级的地震，几个主要的南亚城市也感到了地震。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_cameron_tax_panama_papers" target="bbc-mirror">卡梅伦公布个人税务资料 风波是否平息?</a>
 </h2>
