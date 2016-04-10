@@ -111,7 +111,7 @@ Edkin说，作为香港人，应该为 ICIJ 的调查结果觉得心惊。香港
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IP56?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汽车制造商 “看上去很美“</a>
 </h2>
