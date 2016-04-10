@@ -21,7 +21,7 @@
 </h2>
 <p>阿富汗和塔吉克斯坦接壤的兴都库什地区发生震度6.6级的地震，几个主要的南亚城市也感到了地震。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_cameron_tax_panama_papers" target="bbc-mirror">卡梅伦公布个人税务资料 风波是否平息?</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国国防部长卡特展开亚洲访问，却因“行程问题”临时取消访华，出访前卡特称中国挑起南海紧张情势。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_temple_fire" target="bbc-mirror">印度南部喀拉拉邦神庙大火致上百人死亡</a>
 </h2>
