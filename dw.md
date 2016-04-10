@@ -50,7 +50,7 @@
 卡梅伦宣布将成立一个工作小组，专门就国际记者调查团队揭露的巴拿马莫萨克·冯塞卡律所的报道进行查询。该工作小组的目的是，弄清该律所客户是否犯有洗钱以及偷税漏税等违法行为。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISp6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布鲁塞尔恐袭嫌犯原密谋再袭巴黎</a>
 </h2>
@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISnn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">剑指中国：美防长访问印度提升双边关系</a>
 </h2>
@@ -255,7 +255,7 @@ Edkin说，作为香港人，应该为 ICIJ 的调查结果觉得心惊。香港
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISjk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度寺庙大火致上百人死亡</a>
 </h2>
@@ -290,7 +290,7 @@ Edkin说，作为香港人，应该为 ICIJ 的调查结果觉得心惊。香港
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IQCA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么女性更容易狠心提分手？</a>
 </h2>
