@@ -63,7 +63,7 @@
 </h2>
 <p>美国民主党总统参选人桑德斯在怀俄明州拿下胜利，继续与希拉里·克林顿竞逐总统参选人提名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160410_china_corruption_sichuan" target="bbc-mirror">中国反腐败：四川原副省长李成云二度落马</a>
 </h2>
