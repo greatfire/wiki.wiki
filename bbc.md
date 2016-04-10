@@ -21,7 +21,13 @@
 </h2>
 <p>为期两天的七国集团（G7）外长会议周日在日本广岛市揭幕，将讨论中国南海军事化、朝鲜核试验、极端组织反恐与难民等国际焦点议题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_panama_papers_cameron_tax_info" target="bbc-mirror">巴拿马文件：卡梅伦在争议声中公开税务资料</a>
+</h2>
+<p>巴拿马文件冲击波继续影响西方政坛，英国首相卡梅伦公开过去六年的个人收入和交税资料：他在2014-15年间共缴纳个人所得税近76000英镑。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160409_china_counterfeit_milk_powder_case" target="bbc-mirror">中国国务院通报上海假冒奶粉案调查进展</a>
 </h2>
 <p>中国国务院食品安全办公布，对涉嫌生产销售假冒婴幼儿配方奶粉的六人提出起诉，涉案金额超过350万元人民币。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160409_archbishop_of_canterbury_father" target="bbc-mirror">DNA证实坎特伯雷大主教生父是丘吉尔秘书</a>
-</h2>
-<p>坎特伯雷大主教表示，DNA测试证实他的亲生父亲是前英国首相丘吉尔的私人秘书，是“完全始料不及”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
