@@ -57,7 +57,7 @@
 </h2>
 <p>中共中纪委宣布调查四川省原副省长李成云。此为其二度落马，引发媒体议论背后原因。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_carter_china_cancel" target="bbc-mirror">美国防长卡特出访亚洲　临时取消中国行程</a>
 </h2>
