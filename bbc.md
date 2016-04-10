@@ -21,7 +21,7 @@
 </h2>
 <p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_afghan_quake" target="bbc-mirror">阿富汗与塔吉克斯坦边境发生大地震</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>一辆载运投票所设备的军车在秘鲁乡间遇袭，造成3名军人死亡，为周日（10日）的大选蒙上阴影。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_g7_hiroshima_opening" target="bbc-mirror">G7外长会议广岛揭幕　日方盼落实核武减量</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中共中纪委宣布调查四川省原副省长李成云。此为其二度落马，引发媒体议论背后原因。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_carter_china_cancel" target="bbc-mirror">美国防长卡特出访亚洲　临时取消中国行程</a>
 </h2>
