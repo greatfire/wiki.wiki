@@ -21,7 +21,7 @@
 </h2>
 <p>美国科学家曾表示在太阳系遥远的外部边缘可能存在着第九颗行星，瑞士科学家现在用计算机模拟的方式进一步推断了这颗可能存在的行星的尺寸、温度和构成。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_new_dubai_tower" target="bbc-mirror">新迪拜塔“将超过”世界最高建筑哈利法塔</a>
 </h2>
