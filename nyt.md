@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160410/c10brussels/" target="nyt-mirror">布鲁塞尔机场爆炸案第三名嫌犯落网</a>
+</h2>
+<p>嫌犯阿布里尼承认是布鲁塞尔机场爆炸案中的“戴帽男”，他还涉嫌为巴黎袭击提供后勤支持。调查人员称巴黎和布鲁塞尔恐怖团伙的重要成员均死亡或在押。                Stephanie Lecocq/European Pressphoto Agency                周六在布鲁塞尔的比利时警察。                                    Belgian Federal Police                    穆罕默德·阿布里尼出现在比利时联邦警察公布的一张未注明时间的照片中。                    巴黎——周六，比利...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160408/c08panama-putin/" target="nyt-mirror">普京称“巴拿马文件”是美国阴谋</a>
 </h2>
 <p>卷入“巴拿马文件”丑闻的俄罗斯总统普京首次公开回应此事。他为自己和自己的富豪朋友辩护，并说这是西方大国的阴谋，旨在破坏俄罗斯的“团结统一”。                Pool photo by Dmitry Astakhov/Sputnik / Kremlin                2009，（左起）大提琴演奏家谢尔盖·P·罗尔杜金、弗拉基米尔·V·普京和德米特里·A·梅德韦杰夫在圣彼得堡音乐学院。                莫斯科——多家媒体基于泄密文件发布报道，指出俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)的一些亲信通过在加勒比地区设立的离岸账户...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160407/c07chappatte/" target="nyt-mirror">欧洲把移民包袱推给土耳其（漫画）</a>
 </h2>
 <p>根据一项与土耳其达成的移民安置协议，欧盟开始驱逐在希腊的中东移民。恐怖主义威胁影响着欧洲对待移民问题的态度。                                                根据一项与土耳其达成的移民安置协议，欧盟开始驱逐在希腊的中东移民。相关文章:极右政党崛起，难民问题影响德国政局纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160407/c07xp-photoshop/" target="nyt-mirror">一张“亡灵”照片，一桩生母杀婴疑案</a>
-</h2>
-<p>一位年轻的美国妈妈用P图技术把2岁女儿的形象叠加在自己的照片上，悼念夭亡的孩子。但这不只是一个悲伤的丧女故事。这位母亲几个月后被控虐待儿童和一级谋杀。                Sunny Jo                2岁的女儿梅西死后，珍妮·K·迪蒂委托逊尼·乔制作了这张合成照。迪蒂目前面临杀害女儿的指控。                凌晨三点，逊尼·乔(Sunny Jo)的智能手机开始响个不停——是Facebook不断发来通知，提醒他有人提到了他的名字。叮。叮。叮。乔是一名来自宾夕法尼亚州黑泽尔顿的摄影师。上个月一个周六的晚上，他收到那些提醒的时候，第一次意识到自己为北卡罗莱...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
