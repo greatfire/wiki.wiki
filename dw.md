@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ISnn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">剑指中国：美防长访问印度提升双边关系</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)这已是美国防长卡特在一年内第二次出访印度。对后者而言，加强同美国的关系可以打开美国先进武器的大门，且中国海军在印度洋的频繁活动也让新德里不得不保持高度警觉。不过，一直以来印度就是一个同任何一个国度都保持着"不即不离 "关系的国家。位于华盛顿的史汀生中心(Stimson Center)的学者马森（Shane Mason）认为，印度不愿被看作同美国关系搞得火热，但五角大楼却表现得很固执。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E6%8B%9F%E5%B0%BD%E5%BF%AB%E5%90%91%E8%8F%B2%E4%BA%94%E4%B8%AA%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0%E6%B4%BE%E5%85%B5/a-19128726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美拟尽快向菲五个军事基地派兵</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国宣布，根据一份最新生效的防务协议，美军将可以使用菲律宾的五个军事基地，其中一个毗邻南中国海争议岛礁。 (19.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD-%E9%80%9A%E8%BF%87%E6%96%B0%E7%BE%8E%E8%8F%B2%E5%86%9B%E4%BA%8B%E5%8D%8F%E8%AE%AE/a-18975262" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾：抗议中国 通过新美菲军事协议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国三架飞机上周在南海争议岛礁降落，引起了美、越强烈抗议。如今，菲律宾外交部发言人也称试飞具有“挑衅性”，破坏曾经达成的共识。与此同时， 菲方通过了新美菲军事协议。 (13.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%86%9B%E6%96%B9%E8%AD%A6%E5%91%8A%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%9C%B0%E5%8C%BA%E5%B0%86%E5%87%BA%E7%8E%B0%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-18918047" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国军方警告南中国海地区将出现军备竞赛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国太平洋舰队司令警告称，南中国海区域国家越发倾向于采用军事行动解决主权纷争，这可能会引发军备竞赛并将影响到整个地区。 (15.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+去年由卡特提议在五角大楼内建立了旨在促进两国关系的专门部门。上周五卡特表示，无论美印关系得进展怎样，"我们都能控制和影响其进程，我也很想这样去做。"尤其在应对中国的问题上，美国军界一直毫无含糊地指出，将同印度进行更为密切的合作。</p>
+<p>
+上月，美国太平洋总司令哈里斯上将说，美国将扩大每年同印度海军军演的范围，将之扩展到在整个亚太地区进行的联合军事演习。</p>
+<p>
+但到目前为止，印度从未同任何一个国家进行过联合的边防巡逻，新德里声称，不存在扩大联合军事演习的计划。熟知该事背景的美国国会人士则认为，印度很在意邻国的态度，"印中之间有着存在着长久的双边关系。"</p>
+<p>
+<b>购买和生产军火</b></p>
+<p>
+美国军火生产商则希望改善在印度的贸易前景。自身生产能力低下的印度是全球军火最大的买主之一。印度也有意提升本国的空军防卫。上周，洛克希德·马丁公司和波音公司都向印度国防部展示了各自的战斗机。</p>
+<p>
+波音在一份声明中说，同印方就在印度生产F/A-18E/F"超级大黄蜂"的可能性正在进行探讨。洛克希德·马丁的一名发言人则说，该公司参与了美印就制造战斗机的谈判。</p>
+<p>
+除此之外，两国还在就购买40架无人驾驶机事宜进行着谈判。</p>
+<p>
+不过，两国间更深一步的安全合作仍是棘手的议题，印度不愿签署"后勤支持协定"的顾虑在于，该协定允许签署双方使用对方的军事基地，而印度担心这样一来协定则实质上变为一种同美国的军事结盟。</p>
+<p>
+卡特动身前往印度前，印度国防部的消息来源称，双方都热衷完成"后勤支持协定"的签署。</p>
+<p>
+卡特本次之行还将访问菲律宾，途经中东地区时在阿联酋以及沙特阿拉伯做短暂停留，而原定访问的北京的计划数周前被取消，官方的解释是"日程安排"问题，美国国防部发言人说"正为年内成行寻找另一个日期安排。"</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISmx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：政治绑架与黑金掮客</a>
 </h2>
 <p>
@@ -965,27 +1028,6 @@ rechts
 到目前为止，德国外交部没有透露施泰因迈尔是否与王毅谈及"巴拿马文件"一事。德国外交部表示，施泰因迈尔此次访问中国的重点是能源转型。他已经在北京为一个有关能源转型的展览揭幕。周六，德国外长将前往湖南长沙，为当地德国企业的一处新厂房揭幕，并和该企业的年轻技术学员见面。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISFX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士联邦主席访华 力争扩大合作</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国和瑞士有意深化两国的合作关系。瑞士联邦主席施奈德－阿曼(Johann Schneider-Ammann) 本周五与中国国家主席习近平举行会晤后表示："我们得出的结论是，应该更加系统的进行合作。"据称，两国领导人签署了多个合作意向书，并达成了"创新战略伙伴关系 "。</p>
-<p>
-施奈德－阿曼在为期三天的对华访问中也曾与中国总理李克强见面。李克强表示，中国经济的转型要求企业变得更具创新能力。所以中国希望更多的和瑞士企业、大学和科研机构展开合作。施奈德－阿曼则表示，除此之外，瑞士还愿意加强和中国在金融、旅游以及体育领域的合作。</p>
-<p>
-<b>自贸协议并不实用？</b></p>
-<p>
-施奈德－阿曼访华期间还提及了两年前瑞中两国签署的
-<a href="http://dw.com/zh/%E4%B8%8D%E5%B9%B3%E7%AD%89%E6%9D%A1%E7%BA%A6-%E7%91%9E%E4%B8%AD%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E7%94%9F%E6%95%88/a-17749616">自由贸易协议。</a>这位瑞士联邦主席对自由贸易协议给予了很高的评价，但也指出在许多领域有做出改进的必要。他表示，自从自贸协定生效以来，许多瑞士企业都对该协议在实际操作过程中的可行性提出
-<a href="http://dw.com/zh/%E7%91%9E%E4%B8%AD%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E5%8F%AF%E8%83%BD%E5%8F%AA%E6%98%AF%E5%AE%89%E6%85%B0%E5%89%82/a-17751671">批评。</a></p>
-<p>
-此次与瑞士联邦主席同行拜访中国的还包括一个由40人组成的经济和学术界人士代表团。本周六是施奈德－阿曼此次对华访问的最后一天，他将前往上海，与上海市市委书记韩正共进工作餐并出席多个经济会议。另外，他还将为上海瑞士中心新的办公地址揭幕，并参观瑞士诺华制药（Novartis）在当地的一家研究中心。瑞士联邦主席此次中国之行最后的行程安排是参加中欧国际工商学院的活动，并和经济界代表及毕业学生一道商议与学术合作及创新有关的话题。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
