@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_plane_dropped" target="bbc-mirror">印航飞机吊运脱落砸墙</a>
+</h2>
+<p>一架退役的飞机在吊运过程中掉下来砸在一堵墙上。这件事发生在印度南部。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_new_dubai_tower" target="bbc-mirror">新迪拜塔“将超过”世界最高建筑哈利法塔</a>
 </h2>
 <p>即将在迪拜建造一座新摩天大楼的发展商称，这座塔的高度将超过目前世界最高建筑哈利法塔。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/04/160409_panama_papers_ten_things_learnt" target="bbc-mirror">国际纵横： 巴拿马文件告诉我们的十件事</a>
 </h2>
 <p>从世界上最隐秘公司之一莫萨克·冯赛卡泄露的1150万份文件成为新闻头条。我们从中又到底知道了什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160409_migrants_death" target="bbc-mirror">欧盟土耳其协议生效后首次有移民葬身爱琴海</a>
-</h2>
-<p>一艘载有非法移民的船只在希腊萨摩斯岛附近沉没，造成4名妇女和1名儿童丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
