@@ -36,7 +36,7 @@
 </h2>
 <p>真相<br><br>RE: 衡阳这位宣传部新闻中心的主任火了。<br><img src="http://ww4.sinaimg.cn/large/6362d8eagw1f2rr697kj7j20m00edta5.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3962819822542240" target="freeweibo-mirror">这个宗教人士有女人面相，沙哑低沉男人声音，笑颜异常诡异</a>
 </h2>
@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 超度他去吧！ //@法律及其价值:法师必须要有特色。[哈哈]//@刘力博士://@保卫楠溪江:百度百科：“2000年，净空法师移居澳大利亚。”回来吧，大师！菩萨化身在这里，你跑偏了。[哈哈] //@晓雨闻铃:没牙是不是也叫作“无齿”？ //@六国虹: //@深圳王剑: //@防务君: //@八桂直播:[哈哈]<br><br>RE: 习主席，是菩萨化身。 http://t.cn/Rqfr2Qh</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3962788579963455" target="freeweibo-mirror">没牙是不是也叫作“无齿”？//@六国虹: //@深圳王剑:/…</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>三、只要现任高层没实据，其他的就好办得多。没见前任常委、军委副主席都能拿下？我非常非常好奇的是：上次纽约时报获普奖的报道，比这个巴拿马强大何止千倍万倍？为何少见今天力炒巴拿马的这些人逼逼？为什么呢？<br><br>RE: 转<br><img src="http://ww1.sinaimg.cn/large/664b5e3ajw1f2re95pwryj20ku0rstan.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
