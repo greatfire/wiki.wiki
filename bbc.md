@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部长卡特展开亚洲访问，却因“行程问题”临时取消访华，出访前卡特称中国挑起南海紧张情势。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_temple_fire" target="bbc-mirror">印度南部喀拉拉邦神庙大火致上百人死亡</a>
 </h2>
