@@ -21,7 +21,7 @@
 </h2>
 <p>自去年从巴西爆发以来，寨卡病毒已经导致美洲数以千计婴儿的出生缺陷。这种病也被称为“小头症”。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_coc_shendawei_chinese_political_system" target="bbc-mirror">大家谈中国：沈大伟对中国政治制度的估计错了吗？</a>
 </h2>
 <p>美国学者沈大伟这两年颇受关注，不仅沈大伟的文章引起读者的兴趣，一些点评他的文章也同样会吸引人们去浏览。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/04/160411_bbc_identity" target="bbc-mirror">BBC大论坛：你是什么身份？</a>
 </h2>
