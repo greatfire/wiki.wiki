@@ -33,7 +33,7 @@
 </h2>
 <p>南非将性别平等写入宪法，承认同性婚姻。然而，同性恋在南非的实际生活状态却令人担忧，同性恋者经常遭到迫害；尤其是女同性恋者，遭到迫害更是家常便饭。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_us_taiwan_naval_officer_espionage" target="bbc-mirror">台裔美籍军官涉嫌对中国泄漏军事机密遭关押</a>
 </h2>
