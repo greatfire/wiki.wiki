@@ -21,7 +21,7 @@
 </h2>
 <p>由于有十多人同一天试图自杀，一个位于加拿大北部的原住民部落宣布进入紧急状态。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160411_vd_spacex_rocket" target="bbc-mirror">视频：美SpaceX可回收火箭成功着陆</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国公布3月份居民消费价格总水平（CPI）同比上涨2.3%，与上月持平。上海股市在良好氛围下高收1.64%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160411_press_review" target="bbc-mirror">英媒：英国钢铁行业熔断 “不该怪”中国</a>
 </h2>
