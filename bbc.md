@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china" target="bbc-mirror">肯尼亚涉案获判无罪台湾人遭遣返至中国</a>
+</h2>
+<p>台湾外交部周一表示，中国强行将八名在肯尼亚涉及电信诈骗案获判无罪的台湾人遣送至中国，属于“非法掳人”，对此表达严正抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160411_italy_supervisory_inspection_boc_china" target="bbc-mirror">路透社：意大利央行调查中国银行意大利办公室</a>
 </h2>
 <p>路透社引述一位消息人士说，意大利央行正对中国银行意大利办公室展开现场调查。这家中国银行正面临协助将不法资金从意大利转移至中国的指控。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>希腊对马其顿警方在两国边境地区驱散数百名移民的做法表示谴责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_ukraine_pm_resign" target="bbc-mirror">乌克兰总理亚采纽克决定辞去总理职务</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_temple_fire" target="bbc-mirror">印度南部喀拉拉邦神庙大火致数十人死亡</a>
 </h2>
 <p>印度喀拉拉邦城镇帕拉沃奥尔一座印度教寺庙发生大火，警方称目前已造成超过80人死亡，200多人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_ukad_doping_whistleblower_talks" target="bbc-mirror">禁药泄密者：英国反兴奋剂组织“严重失效”</a>
-</h2>
-<p>伦敦一名医生涉嫌为运动员提供禁药处方事件当中的泄密者接受BBC体育部访问，指英国反兴奋剂组织（UKAD）在这件事上“严重失效”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
