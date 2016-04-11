@@ -51,7 +51,7 @@
 </h2>
 <p>印度南部喀拉拉邦一座印度教寺庙发生的爆炸和大火造成超过100人死亡，印度总理莫迪视察了灾难现场，并前往医院看望了伤员。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_migrants_macedonia_reaction" target="bbc-mirror">移民危机：希腊称马其顿应对“糟糕”</a>
 </h2>
