@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_obama_libya" target="bbc-mirror">奥巴马承认美对卡扎菲后利比亚缺乏准备</a>
+</h2>
+<p>美国总统奥巴马说，对于推翻利比亚领导人卡扎菲之后的后续工作缺乏准备，这是他在总统任期内犯下的“最糟糕的错误”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_canada_indigenous_suicide" target="bbc-mirror">加拿大原住民部落频发自杀而进入紧急状态</a>
 </h2>
 <p>由于有十多人同一天试图自杀，一个位于加拿大北部的原住民部落宣布进入紧急状态。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>路透社引述一位消息人士说，意大利央行正对中国银行意大利办公室展开现场调查。这家中国银行正面临协助将不法资金从意大利转移至中国的指控。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160410_planet_nine_profile" target="bbc-mirror">瑞士科学家推算太阳系第九行星可能状态</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_new_dubai_tower" target="bbc-mirror">新迪拜塔“将超过”世界最高建筑哈利法塔</a>
 </h2>
 <p>即将在迪拜建造一座新摩天大楼的发展商称，这座塔的高度将超过目前世界最高建筑哈利法塔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_fire_inquiry_order" target="bbc-mirror">印度寺庙火灾：政府下令展开司法调查</a>
-</h2>
-<p>印度南部喀拉拉邦一座印度教寺庙发生的爆炸和大火造成超过100人死亡，印度总理莫迪视察了灾难现场，并前往医院看望了伤员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
