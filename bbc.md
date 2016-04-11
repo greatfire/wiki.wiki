@@ -21,7 +21,7 @@
 </h2>
 <p>联合国世界粮食计划署说，那里的粮食价格过高，且居民家里和商店里的粮食储备正在锐减。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_trump_children_voting" target="bbc-mirror">未及时登记 特朗普两孩子无缘纽约初选投票</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>自去年从巴西爆发以来，寨卡病毒已经导致美洲数以千计婴儿的出生缺陷。这种病也被称为“小头症”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>伯明翰刑事法院经过6个星期的庭审认定，凯瑟琳·史密斯（Kathryn Smith）在2014年5月踩踏艾伊希亚·史密斯（Ayeeshia Jane Smith）致死，谋杀罪名成立。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_tata_sales" target="bbc-mirror">塔塔钢铁出售其在欧洲部分业务</a>
 </h2>
