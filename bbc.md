@@ -33,7 +33,7 @@
 </h2>
 <p>台湾外交部周一表示，中国强行将八名在肯尼亚涉及电信诈骗案获判无罪的台湾人遣送至中国，属于“非法掳人”，对此表达严正抗议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160411_italy_supervisory_inspection_boc_china" target="bbc-mirror">路透社：意大利央行调查中国银行意大利办公室</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>印度南部喀拉拉邦一座印度教寺庙发生的爆炸和大火造成超过100人死亡，印度总理莫迪视察了灾难现场，并前往医院看望了伤员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_migrants_macedonia_reaction" target="bbc-mirror">移民危机：希腊称马其顿应对“糟糕”</a>
 </h2>
