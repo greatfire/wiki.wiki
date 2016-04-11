@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IT1x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜情报高官 转投韩国怀抱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）韩国国防部发言人周一（4月11日）表示，一名上校级别的朝鲜军官在去年投奔韩国，该军官之前效力于负责对韩国等国间谍活动的朝鲜侦察总局。韩方表示，不能向公众披露更多细节。</p>
+<p>
+尽管一再有关于普通朝鲜士兵脱北的报道，然而如此级别的情报军官转投韩国则很不寻常。3天前，刚有报道称，一家驻外朝鲜饭店的13名工作人员集体脱北、来到韩国。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19177837/16776338" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16776338_404,00.jpg" alt="Flagge Fahne Nordkorea"></a>
+
+</div> 
+<p>
+这13人在驻外朝鲜饭店工作，借机逃到了韩国。韩国统一部发言人表示，这可能是联合国新近加强对朝制裁的第一波影响。这13人--1名男性经理和12名女性雇员是在周四抵达韩国的，但没有提及是来自哪个国家。韩国方面称，这是第一次有如此多朝鲜餐厅员工在国外集体脱北。</p>
+<p>
+目前朝鲜半岛局势极为紧张。作为对朝鲜一月份核试验以及火箭发射的回应，联合国加强了对这个封闭、孤立的共产主义政权的制裁，而韩国同时还有自己针对朝鲜的制裁措施。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ISyj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7外长会议向俄罗斯施压</a>
 </h2>
 <p>
@@ -825,16 +851,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISOZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4名活跃人士被判刑  曾公开挺"占中"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据路透社等多家媒体报道，两名被告人王默与谢文飞本周五被广州市中级人民法院判处四年半有期徒刑。他们的律师陈科云接受路透社采访时表示，两人的罪名是"煽动颠覆国家政权罪"。该通讯社试图联系广州市中级人民法院，后者拒绝给出案件的任何具体细节。</p>
-<p>
-根据香港《南华早报》消息，另外两名被告人张圣雨和梁勤辉分别被判判处四年和一年半有期徒刑。有香港媒体报道，广州市中级人民法院外周五一早戒备森严，法院外一段行人路被封锁，大批公安在场巡逻。</p></p>
 <p>
 	<small> ============== 2天前</small>
 </p>
