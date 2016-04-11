@@ -21,7 +21,7 @@
 </h2>
 <p>伯明翰刑事法院经过6个星期的庭审认定，凯瑟琳·史密斯（Kathryn Smith）在2014年5月踩踏艾伊希亚·史密斯（Ayeeshia Jane Smith）致死，谋杀罪名成立。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_tata_sales" target="bbc-mirror">塔塔钢铁出售其在欧洲部分业务</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国太空探索技术公司SpaceX经过5次测试，终于在海上成功回收猎鹰9号的第一级火箭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_football" target="bbc-mirror">中国发布足球发展规划    望实现强国梦</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>南非将性别平等写入宪法，承认同性婚姻。然而，同性恋在南非的实际生活状态却令人担忧，同性恋者经常遭到迫害；尤其是女同性恋者，遭到迫害更是家常便饭。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_us_taiwan_naval_officer_espionage" target="bbc-mirror">台裔美籍军官涉嫌对中国泄漏军事机密遭关押</a>
 </h2>
