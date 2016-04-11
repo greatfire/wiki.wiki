@@ -27,7 +27,7 @@
 </h2>
 <p>中共不是一般的政党，如今，这就好像是一个公司，而总书记习近平就好像是CEO。政治外向型的他，想要建设的是怎样的中国？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160411_fooc_south_africa_gays" target="bbc-mirror">记者来鸿：南非同性恋群体维权路漫漫</a>
 </h2>
