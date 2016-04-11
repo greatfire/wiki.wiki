@@ -21,7 +21,7 @@
 </h2>
 <p>日本广岛召开的七国集团（G7）外长会议周一（4月11日）下午以日本外相岸田文雄发表《广岛宣言》和《海洋安保声明》、《核裁军、核不扩散声明》、《议长声明》宣告闭幕。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_vaccine_lawyers" target="bbc-mirror">中国问题疫苗案：律师团呼吁允集体诉讼维权</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>韩国官员表示，负责对韩特务工作的一名朝鲜高级情报官员在去年投奔韩国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china" target="bbc-mirror">肯尼亚涉案获判无罪台湾人遭遣返至中国</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国科学家曾表示在太阳系遥远的外部边缘可能存在着第九颗行星，瑞士科学家现在用计算机模拟的方式进一步推断了这颗可能存在的行星的尺寸、温度和构成。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_plane_dropped" target="bbc-mirror">印航飞机吊运脱落砸墙</a>
 </h2>
