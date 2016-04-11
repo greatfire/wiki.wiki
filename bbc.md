@@ -21,7 +21,7 @@
 </h2>
 <p>联合国世界粮食计划署说，那里的粮食价格过高，且居民家里和商店里的粮食储备正在锐减。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_trump_children_voting" target="bbc-mirror">未及时登记 特朗普两孩子无缘纽约初选投票</a>
 </h2>
