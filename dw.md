@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IT5G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">非常联盟：欧洲钢铁业雇主和工人联手敲警钟</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一，德国最大的钢铁生产公司蒂森克虏伯钢铁厂的工人决定停工一天进行抗议。表面看这是一场劳工抗争活动，但这场活动却恰恰受到钢铁业雇主的支持。钢铁业老板们不仅口头支持，行动上更是同工人一道走上街头。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B3%E5%81%9C%E9%92%A2%E9%93%81%E5%8E%82-%E7%9B%B8%E8%BE%83%E4%B8%9C%E9%83%A8%E6%96%B0%E7%96%86%E7%97%9B%E6%84%9F%E6%9B%B4%E5%BC%BA/a-19089789" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关停钢铁厂 相较东部新疆“痛感”更强</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了化解钢铁、煤炭等行业产能过剩的问题，中国计划关停一大批钢铁、煤炭企业。在这一关停过程中，新疆地区的“痛感”大概要比东部工业地区更为强烈。 (06.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E6%B6%88%E8%B4%B9%E4%B8%8B%E6%BB%91-%E9%92%A2%E9%93%81%E7%85%A4%E7%82%AD%E4%B8%9A%E5%B0%86%E8%A3%81180%E4%B8%87%E4%BA%BA/a-19081662" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国煤炭消费下滑 钢铁煤炭业将裁180万人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据中国国家统计局公布的最新数据，中国煤炭消费量连续第二年出现下滑。与此同时，中国人社部宣布将分流安置180万职工，化解钢铁煤炭业产能过剩问题。 (29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%B7%A5%E4%BA%BA%E6%80%A5%E4%BA%86-%E4%B8%8D%E6%BB%A1%E4%B8%AD%E5%9B%BD%E9%92%A2%E9%93%81%E5%80%BE%E9%94%80/a-19049084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲工人“急了”！ 不满中国钢铁倾销</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数以千计的欧洲钢铁业工人看到了行业面临的经营困境，周一（2月15日）在布鲁塞尔街头举行集会游行，抗议中国廉价的钢铁产品如洪水般倾销到欧洲市场。 (15.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+劳资双方一同抗争的原委是该行业陷入的一场深刻的危机，他们希望通过抗议手段争取政界的同情与支持。</p>
+<p>
+蒂森克虏伯公司的员工委员会主席贝克（Günter Back）说，现在关系到大家的工作岗位，2016年可能是钢铁行业决定生死的关键一年。国际钢铁联合会主席埃德（Wolfgang Eder）也表示，"如果政界不立即采取行动以保证工业的未来，欧洲将会继续流失数万个工作岗位。"</p>
+<p>
+着眼于未来，钢铁业担心其生存。一方面，欧洲从中国进口大量廉价钢铁产品，另一方面，欧洲范围内实施更高标准的气候保护和能源标准，而这些都提高钢铁业的成本。根据蒂森克虏伯的员工委员会的数据，每两个工作位置中就有一个会丧失。这个位于德国杜伊斯堡的钢铁公司目前有大约13000名员工。如果员工委员会的预测果真兑现，那该地将会出现一场灾难，因为"每一个钢铁行业的工作岗位都联系着4至5个辅助性工作位置。"</p>
+<p>
+周一清晨，蒂森克虏伯公司的生产设备被关闭，按计划当天下午来自政界和工会的领导人也会出席在企业大门前的抗议集会地点。除德国五金工会主席霍夫曼（Jörg Hofmann）外，德国联邦经济部长加布里尔（Sigmar Gabriel）、北威州州长克拉夫特（Hannelore Kraft）以及德国钢铁经济联合会主席克霍夫（ Hans Jürgen Kerkhoff）也会赶到现场。同一日，德国的萨尔州、柏林也有计划举行抗议钢铁业萎缩的集会。</p>
+<p>
+今年2月，钢铁行业数千名工人和经理层人士在布鲁塞尔欧盟总部前举行了抗议。而这些抗议活动并非徒劳：欧盟决定对一些来自中国的钢铁产品施加惩罚性关税，对另一些是否附加关税正在进行评估。</p>
+<p>
+不过，这些措施并不能完全消除德国钢铁业的忧虑。德国钢铁经济联合会主席克霍夫表示，德国钢铁业拥有很强的竞争力，不能因为别国的倾销以及收紧排放权交易规定，而全部葬送。他说"这样做非常荒谬"，而为此布鲁塞尔和柏林必须作出决定。</p>
+<p>
+数天前，联邦经济长加布里尔发出支持该行业的信号，但他并没有具体阐明怎样支持。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19178042/18173596" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18173596_404,00.jpg" alt=" Symbolbild Deutschland als Krisengewinner" title="德国头号钢铁公司蒂森克虏伯位于杜伊斯堡的一座炼钢厂"></a>
+<p>德国头号钢铁公司蒂森克虏伯位于杜伊斯堡的一座炼钢厂</p>
+</div> 
+<p>
+<strong>为行业生存，科技创新是王道</strong></p>
+<p>
+企业咨询公司的专家们则认为，长远看，欧洲钢铁企业最大的生存希望在于科技创新。贸易保护性措施如提高关税等等只能让情况得到暂时缓解。同其他欧洲国家相比，德国的钢铁业的状态相对良好，但专家表示，"来自中国的竞争，即便在科技创新领域，也是一刻也没有放松。"从目前的状况看，欧洲只领先中国大约5年。</p>
+<p>
+批评者一直以来不断发出警告认为，欧洲范围内钢铁业的萎缩不可避免。南欧很多钢铁企业的生产并不饱和。国际钢铁联合会主席埃德不久前表示赞同关闭一些钢铁厂的建议。他说，除了采取反倾销措施外，在关闭工厂以及降低企业产能的过程中对工人提供补贴都在考虑之中。</p>
+<p>
+钢铁行业在行动。蒂森克虏伯总裁吉辛格（Heinrich Hiesinger）说，行业整顿是必须的。目前有传闻说，德国的头号钢铁公司蒂森克虏伯正在同印度钢铁巨头塔塔公司谈判筹建合资公司项目，即把塔塔公司在荷兰的工厂与蒂森克虏伯在欧洲的钢铁业务合并。如果谈判成功，将会为母公司带来节省劳动力成本的效益。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IT1x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜情报高官 转投韩国怀抱</a>
 </h2>
 <p>
@@ -777,79 +854,6 @@ rechts
 世上多数国家认识到，国家杀人不可能是对谋杀或其它罪行的恰当回答。102个国家全面废除了死刑。去年，又有4个国家加入了这一行列。这些国家每天都在告诉人们：现代司法、现代刑事犯罪法无需刽子手。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISPr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈水扁特赦议题再度浮上台面</a>
-</h2>
-<p>
-<p>
-<b>绿营盼特赦陈水扁启动和解</b> </p>
-<p>
-<br></p>
-<p>
-（德国之声中文网）曾担任八年台湾总统的陈水扁，2008年卸任后便身陷海外洗钱、贪污、机密外交等案件，其中部份案件在2010年遭判刑定谳，成为台湾首位因贪污入狱的总统，直到2015年因健康恶化获准保外就医。</p>
-<p>
-<br></p>
-<p>
-随着新旧政府即将在520交接，陈水扁的特赦议题近来再度成为焦点，先是由前副总统吕秀莲抛出，接着台南市议会率先在3月底通过特赦陈水扁的提案，高雄市议会也随后跟进。</p>
-<p>
-<br></p>
-<p>
-先前民进党呼吁马英九政府让陈水扁保外就医，启动蓝绿和解第一步，如今绿营又再以同样理由要求特赦陈水扁。陪同副总统当选人陈建仁探视陈水扁的高雄市陈菊说，解铃还需系铃人，马总统如果可以在任内特赦陈水扁，这对台湾社会的团结和谐，打破蓝绿长期对立，以及对台湾社会是非常正面的期待与发展。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175475/19008744" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19008744_404,00.jpg" alt="Ma Ying-jeou besucht Insel Itu Aba "></a>
-
-</div> <p>
-<br></p>
-<p>
-<b>总统府指不符特赦条件</b> </p>
-<p>
-<br></p>
-<p>
-是否特赦陈水扁，台湾社会迄今仍有不少歧见，尤其陈水扁始终不认为自己有罪。依宪法，行使大赦、特赦等，是总统的职权。相较于大赦是通案性地针对所有罪犯一体适用，特赦则是针对个案，且必须判决罪刑确定。虽有人认为特赦也可以''免罪或免刑''，但法律适用上并无前例。</p>
-<p>
-<br></p>
-<p>
-总统府人士表示，关于总统特赦是在个案判决确定后才会发生的问题，然而前总统陈水扁所涉及刑案，仍有国务机要费等数案尚在审理当中。</p>
-<p>
-<br></p>
-<p>
-<b>朝野立委看法不一</b> </p>
-<p>
-<br></p>
-<p>
-在野小党亲民党表示，马英九总统即将卸任，不宜在此期间做出重大决策，相关提案有把麻烦事丢给马英九总统的嫌疑。亲民党认为，应该交由新政府、新总统来决定，以树立国家纲纪。曾任陈水扁辩护律师的民进党立委顾立雄也说，不期望马英九特赦陈水扁，会建议由总统当选人蔡英文特赦。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19175475/15660560" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15660560_404,00.jpg" alt="Wahlen in Taiwan"></a>
-
-</div> <p>
-<br></p>
-<p>
-国民党立委陈学圣则表示，陈水扁现阶段的待遇比起许多服刑人已经好很多了。蔡英文在即将担任总统之际，若是第一个动作就是特赦陈水扁，未来4年执政一定会惨淡无光、困难重重。</p>
-<p>
-<br></p>
-<p>
-<b>蔡英文尊重社会共识</b> </p>
-<p>
-<br></p>
-<p>
-朝野立委都认为特赦陈水扁与否，应由新政府、新总统蔡英文决定。对此，民进党新闻部主任黄重谚表示，民进党的立场很清楚，就是尊重大家意见。</p>
-<p>
-<br></p>
-<p>
-蔡英文去年11月接受电视专访时曾表示，台湾的特赦需要一些要件，领导人在条件未成熟的情形下是否能特赦，需要进一步司法上的研究。陈水扁的特赦问题社会没有定论，也不是一个领导人的政治可以决定，应该参考国际作法而做出合适的处理，但最重要的是要顾及社会的和谐。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
