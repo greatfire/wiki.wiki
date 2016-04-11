@@ -105,13 +105,13 @@
 </h2>
 <p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_coc_shendawei_chinese_political_system" target="bbc-mirror">大家谈中国：沈大伟对中国政治制度的估计错了吗？</a>
 </h2>
 <p>美国学者沈大伟这两年颇受关注，不仅沈大伟的文章引起读者的兴趣，一些点评他的文章也同样会吸引人们去浏览。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/04/160411_bbc_identity" target="bbc-mirror">BBC大论坛：你是什么身份？</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中共不是一般的政党，如今，这就好像是一个公司，而总书记习近平就好像是CEO。政治外向型的他，想要建设的是怎样的中国？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160411_fooc_south_africa_gays" target="bbc-mirror">记者来鸿：南非同性恋群体维权路漫漫</a>
 </h2>
