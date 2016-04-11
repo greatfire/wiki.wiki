@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_vaccine_lawyers" target="bbc-mirror">中国问题疫苗案：律师团呼吁允集体诉讼维权</a>
+</h2>
+<p>近90名中国律师发表公开信，呼吁北京当局允许山东问题疫苗案受害家庭采取集体诉讼等维权行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_nkorea_senior_intelligence_officer_defect" target="bbc-mirror">朝鲜侦察总局高级情报军官“叛逃至韩国”</a>
 </h2>
 <p>韩国官员表示，负责对韩特务工作的一名朝鲜高级情报官员在去年投奔韩国。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>印度南部喀拉拉邦一座印度教寺庙发生的爆炸和大火造成超过100人死亡，印度总理莫迪视察了灾难现场，并前往医院看望了伤员。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_migrants_macedonia_reaction" target="bbc-mirror">移民危机：希腊称马其顿应对“糟糕”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_carter_china_cancel" target="bbc-mirror">美国防长卡特出访亚洲　临时取消中国行程</a>
 </h2>
 <p>美国国防部长卡特展开亚洲访问，却因“行程问题”临时取消访华，出访前卡特称中国挑起南海紧张情势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_temple_fire" target="bbc-mirror">印度南部喀拉拉邦神庙大火致上百人死亡</a>
-</h2>
-<p>印度喀拉拉邦城镇帕拉沃奥尔一座印度教寺庙发生大火，警方称目前已造成超过100人死亡，200多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

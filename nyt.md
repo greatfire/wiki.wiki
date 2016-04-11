@@ -104,7 +104,7 @@
 </h2>
 <p>嫌犯阿布里尼承认是布鲁塞尔机场爆炸案中的“戴帽男”，他还涉嫌为巴黎袭击提供后勤支持。调查人员称巴黎和布鲁塞尔恐怖团伙的重要成员均死亡或在押。                Stephanie Lecocq/European Pressphoto Agency                周六在布鲁塞尔的比利时警察。                                    Belgian Federal Police                    穆罕默德·阿布里尼出现在比利时联邦警察公布的一张未注明时间的照片中。                    巴黎——周六，比利...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160408/c08panama-putin/" target="nyt-mirror">普京称“巴拿马文件”是美国阴谋</a>
 </h2>
