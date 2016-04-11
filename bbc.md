@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_tata_sales" target="bbc-mirror">塔塔钢铁出售其在欧洲部分业务</a>
+</h2>
+<p>塔塔钢铁将包括英国斯肯索普工厂在内的欧洲长材业务以1英镑或1欧元的象征性价格出售给雷布尔资本。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_13_koreans_defection" target="bbc-mirror">中国表示十余朝鲜人以合法途径进出中国</a>
 </h2>
 <p>中国表示十多名朝鲜人以合法方式进入并离开中国。此前有报道说，这13名由中国进入韩国的朝鲜人是所谓的脱北者。</p>
@@ -130,12 +136,6 @@
 <p>韩国官员表示，负责对韩特务工作的一名朝鲜高级情报官员在去年投奔韩国。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china" target="bbc-mirror">肯尼亚涉案获判无罪台湾人遭遣返至中国</a>
-</h2>
-<p>台湾外交部周一表示，中国强行将八名在肯尼亚涉及电信诈骗案获判无罪的台湾人遣送至中国，属于“非法掳人”，对此表达严正抗议。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
