@@ -98,7 +98,7 @@
 </h2>
 <p>寺庙为庆祝宗教节日燃放烟花，火星掉落在储存烟花的仓库内，引发一系列爆炸，附近数座建筑物倒塌，至少106人死亡，数百人受伤。官员称当地明令禁止燃放烟花。                Sivaram V/Reuters                印度奎隆，周日爆炸现场的废墟。                                    Asianet News, via Associated Press                    周日，印度南都喀拉拉邦的一座寺庙发生爆炸后，伤者被抬上救护车。                    印度孟买——据当地政府消息，周日凌晨，印...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160410/c10brussels/" target="nyt-mirror">布鲁塞尔机场爆炸案第三名嫌犯落网</a>
 </h2>
