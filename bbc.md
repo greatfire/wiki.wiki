@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
+</h2>
+<p>四名香港居民因为涉及荃湾水泥封尸案而被台湾注销签证，并将遣返香港，其中一名女子先前甚至要求台湾警方保护。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_comments_xi_jinping_china_kerry_brown" target="bbc-mirror">点评中国：习近平想要建设怎样的中国？</a>
+</h2>
+<p>中共不是一般的政党，如今，这就好像是一个公司，而总书记习近平就好像是CEO。政治外向型的他，想要建设的是怎样的中国？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160411_fooc_south_africa_gays" target="bbc-mirror">记者来鸿：南非同性恋群体维权路漫漫</a>
 </h2>
 <p>南非将性别平等写入宪法，承认同性婚姻。然而，同性恋在南非的实际生活状态却令人担忧，同性恋者经常遭到迫害；尤其是女同性恋者，遭到迫害更是家常便饭。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>日本广岛召开的七国集团（G7）外长会议周一（4月11日）下午以日本外相岸田文雄发表《广岛宣言》和《海洋安保声明》、《核裁军、核不扩散声明》、《议长声明》宣告闭幕。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_vaccine_lawyers" target="bbc-mirror">中国问题疫苗案：律师团呼吁允集体诉讼维权</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>韩国官员表示，负责对韩特务工作的一名朝鲜高级情报官员在去年投奔韩国。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china" target="bbc-mirror">肯尼亚涉案获判无罪台湾人遭遣返至中国</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_afghan_quake" target="bbc-mirror">阿富汗与塔吉克斯坦边境发生大地震</a>
 </h2>
 <p>阿富汗和塔吉克斯坦接壤的兴都库什地区发生震度6.6级的地震，几个主要的南亚城市也感到了地震。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_cameron_tax_panama_papers" target="bbc-mirror">卡梅伦公布个人税务资料 风波是否平息?</a>
-</h2>
-<p>史无前例第一次，英国在任首相面对质疑公布了他任期个人收入和税务资料。此时透明对他是否有利？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_peru_vote" target="bbc-mirror">秘鲁总统大选前投票所设备载运车遇袭</a>
-</h2>
-<p>一辆载运投票所设备的军车在秘鲁乡间遇袭，造成3名军人死亡，为周日（10日）的大选蒙上阴影。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
