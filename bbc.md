@@ -39,7 +39,7 @@
 </h2>
 <p>如何纪念新加坡国父李光耀？李光耀家族内自己人之间的拌嘴，引发新加坡广大民众的关注和探讨。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_hk_demosisto_bank" target="bbc-mirror">“香港众志”暂用账户被取消存款功能</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在全球化、信息化、人际联系越来越紧密的当今世界，你感觉到自己的身份在改变吗? “你是哪里人？”这个问题该如何作答。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
 </h2>
