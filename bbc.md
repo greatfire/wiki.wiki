@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_cdc_zika_worse_than_thought" target="bbc-mirror">美国疾控中心：寨卡病毒“比想象的还可怕”</a>
+</h2>
+<p>自去年从巴西爆发以来，寨卡病毒已经导致美洲数以千计婴儿的出生缺陷。这种病也被称为“小头症”。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
 </h2>
 <p>上万钢铁工人周一在德国城市杜伊斯堡街头举行罢工，要求政府有效应对来自中国进口的廉价钢材和保护就业机会。这次罢工是德国全境钢铁工人罢工的一部分，工会称罢工总人数超过45000人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_osborne_corbyn_johnson_tax_returns" target="bbc-mirror">巴拿马文件：奥斯本与科尔宾相继公布税单</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160411_fooc_south_africa_gays" target="bbc-mirror">记者来鸿：南非同性恋群体维权路漫漫</a>
 </h2>
 <p>南非将性别平等写入宪法，承认同性婚姻。然而，同性恋在南非的实际生活状态却令人担忧，同性恋者经常遭到迫害；尤其是女同性恋者，遭到迫害更是家常便饭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_us_taiwan_naval_officer_espionage" target="bbc-mirror">台裔美籍军官涉嫌对中国泄漏军事机密遭关押</a>
-</h2>
-<p>台湾出生的美籍军官爱德华·林（Edward C. Lin）涉嫌向中国泄漏美军机密，并涉及嫖妓、违反美国军法等多项罪名，已被关押八个月。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
