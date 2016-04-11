@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160411_china_inflation" target="bbc-mirror">中国3月份CPI“意外持平”　股市高收</a>
+</h2>
+<p>中国公布3月份居民消费价格总水平（CPI）同比上涨2.3%，与上月持平。上海股市在良好氛围下高收1.64%。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160411_press_review" target="bbc-mirror">英媒：英国钢铁行业熔断 “不该怪”中国</a>
+</h2>
+<p>《每日电讯报》刊登中国驻英国大使刘晓明的署名文章，引述他的话称中国在英国钢铁行业危机中成了“替罪羊”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_japan_g7_hiroshima" target="bbc-mirror">七国外长广岛发放核裁军与海洋安保讯息</a>
 </h2>
 <p>日本广岛召开的七国集团（G7）外长会议周一（4月11日）下午以日本外相岸田文雄发表《广岛宣言》和《海洋安保声明》、《核裁军、核不扩散声明》、《议长声明》宣告闭幕。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_g7_hiroshima_opening" target="bbc-mirror">G7外长会议广岛揭幕　日方盼落实核武减量</a>
 </h2>
 <p>为期两天的七国集团（G7）外长会议周日在日本广岛市揭幕，将讨论中国南海军事化、朝鲜核试验、极端组织反恐与难民等国际焦点议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160410_panama_papers_cameron_tax_info" target="bbc-mirror">巴拿马文件：卡梅伦在争议声中公开税务资料</a>
-</h2>
-<p>巴拿马文件冲击波继续影响西方政坛，英国首相卡梅伦公开过去六年的个人收入和交税资料：他在2014-15年间共缴纳个人所得税近76000英镑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
-</h2>
-<p>美国民主党总统参选人桑德斯在怀俄明州拿下胜利，继续与希拉里·克林顿竞逐总统参选人提名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
