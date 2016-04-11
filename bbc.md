@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_hk_demosisto_bank" target="bbc-mirror">“香港众志”暂用账户被取消存款功能</a>
+</h2>
+<p>香港学运人士黄之锋等人组成的“香港众志”传出其暂用银行账户被取消存款功能。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_baby_murder_jailed" target="bbc-mirror">英国年轻母亲谋杀自己女儿被判终身监禁</a>
 </h2>
 <p>伯明翰刑事法院经过6个星期的庭审认定，凯瑟琳·史密斯（Kathryn Smith）在2014年5月踩踏艾伊希亚·史密斯（Ayeeshia Jane Smith）致死，谋杀罪名成立。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>塔塔钢铁将包括英国斯肯索普工厂在内的欧洲长材业务以1英镑或1欧元的象征性价格出售给雷布尔资本。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_13_koreans_defection" target="bbc-mirror">中国表示十余朝鲜人以合法途径进出中国</a>
 </h2>
@@ -45,19 +51,19 @@
 </h2>
 <p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台人被遣送至中国：马英九要求尽速放人</a>
 </h2>
 <p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_obama_libya" target="bbc-mirror">奥巴马承认美对卡扎菲后利比亚缺乏准备</a>
 </h2>
 <p>美国总统奥巴马说，对于推翻利比亚领导人卡扎菲之后的后续工作缺乏准备，这是他在总统任期内犯下的“最糟糕的错误”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_canada_indigenous_suicide" target="bbc-mirror">加拿大原住民部落频发自杀而进入紧急状态</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中共不是一般的政党，如今，这就好像是一个公司，而总书记习近平就好像是CEO。政治外向型的他，想要建设的是怎样的中国？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160411_fooc_south_africa_gays" target="bbc-mirror">记者来鸿：南非同性恋群体维权路漫漫</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>日本广岛召开的七国集团（G7）外长会议周一（4月11日）下午以日本外相岸田文雄发表《广岛宣言》和《海洋安保声明》、《核裁军、核不扩散声明》、《议长声明》宣告闭幕。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_vaccine_lawyers" target="bbc-mirror">中国问题疫苗案：律师团呼吁允集体诉讼维权</a>
-</h2>
-<p>近90名中国律师发表公开信，呼吁北京当局允许山东问题疫苗案受害家庭采取集体诉讼等维权行动。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
