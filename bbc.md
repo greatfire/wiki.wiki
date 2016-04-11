@@ -27,7 +27,7 @@
 </h2>
 <p>韩国官员表示，负责对韩特务工作的一名朝鲜高级情报官员在去年投奔韩国。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china" target="bbc-mirror">肯尼亚涉案获判无罪台湾人遭遣返至中国</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国科学家曾表示在太阳系遥远的外部边缘可能存在着第九颗行星，瑞士科学家现在用计算机模拟的方式进一步推断了这颗可能存在的行星的尺寸、温度和构成。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_plane_dropped" target="bbc-mirror">印航飞机吊运脱落砸墙</a>
 </h2>
