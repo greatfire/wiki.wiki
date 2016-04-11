@@ -45,7 +45,7 @@
 </h2>
 <p>即将在迪拜建造一座新摩天大楼的发展商称，这座塔的高度将超过目前世界最高建筑哈利法塔。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_fire_inquiry_order" target="bbc-mirror">印度寺庙火灾：政府下令展开司法调查</a>
 </h2>
