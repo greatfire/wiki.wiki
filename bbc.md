@@ -57,7 +57,7 @@
 </h2>
 <p>普遍分析认为，这两家杂志的网站在中国被封，原因应该是它们最近发表了批评中国国家主席习近平集权的封面文章。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_belgium_paris_attacks" target="bbc-mirror">布鲁塞尔恐怖攻击者原拟袭击法国巴黎</a>
 </h2>
