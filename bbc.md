@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_tw_baseball_player_wang-jianmin" target="bbc-mirror">观察：王建民带给棒球迷们的欢乐与哀愁</a>
+</h2>
+<p>台湾的职业棒球选手王建民，过去曾创造辉煌纪录，也被台湾球迷视为英雄。36岁的他正准备迎接生涯再次高峰。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台湾人被遣送至中国：马英九要求尽速放人</a>
 </h2>
 <p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>台湾外交部周一表示，中国强行将八名在肯尼亚涉及电信诈骗案获判无罪的台湾人遣送至中国，属于“非法掳人”，对此表达严正抗议。</p>
 <p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160411_italy_supervisory_inspection_boc_china" target="bbc-mirror">路透社：意大利央行调查中国银行意大利办公室</a>
-</h2>
-<p>路透社引述一位消息人士说，意大利央行正对中国银行意大利办公室展开现场调查。这家中国银行正面临协助将不法资金从意大利转移至中国的指控。</p>
-<p>
-	<small> ============== 12小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
