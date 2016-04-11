@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160411/cc11fisherman/" target="nyt-mirror">口述实录：陈德仁南海历险记</a>
+</h2>
+<p>陈德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160411/t11chinalux05/" target="nyt-mirror">中国人仍引领奢侈品消费，小众高端品牌成新动力</a>
 </h2>
 <p>经济放缓和人民币贬值浇不灭中国人“扫荡”奢侈品市场的热情，消费额领先全球。同时，中国人奢侈品消费习惯在改变，年轻一代购物者开始追求小众高端品牌和定制产品。                Marlene Awaad for The New York Times                巴黎老佛爷百货公司的中国游客。                                    Tim Franco for The New York Times                    上海的连卡佛百货公司。                    虽然中国经济增长放缓、打击送礼以及人民币...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160408/c08panama-putin/" target="nyt-mirror">普京称“巴拿马文件”是美国阴谋</a>
 </h2>
 <p>卷入“巴拿马文件”丑闻的俄罗斯总统普京首次公开回应此事。他为自己和自己的富豪朋友辩护，并说这是西方大国的阴谋，旨在破坏俄罗斯的“团结统一”。                Pool photo by Dmitry Astakhov/Sputnik / Kremlin                2009，（左起）大提琴演奏家谢尔盖·P·罗尔杜金、弗拉基米尔·V·普京和德米特里·A·梅德韦杰夫在圣彼得堡音乐学院。                莫斯科——多家媒体基于泄密文件发布报道，指出俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)的一些亲信通过在加勒比地区设立的离岸账户...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160408/c08chinatrade/" target="nyt-mirror">美国把中国“防火长城”首次列为贸易壁垒</a>
-</h2>
-<p>美国贸易官员在报告中正式把中国屏蔽外国网站的机制定性为贸易壁垒，称被屏蔽网站和依赖它们开展业务的公司遭受了损失。全球25个人气网站有八个在中国被屏蔽。                Ng Han Guan/Associated Press                北京街头，一家中国新闻门户网站的广告。中国屏蔽了一些互联网巨头的服务，比如谷歌、Facebook和Twitter。                香港——中国对网络的控制众所周知。人权团体、企业、中国网民等方面早就在对这种审查进行谴责。现在，美国政府又给这种控制添加了新的标签：贸易壁垒。美国贸易官员首次将中国的互联网过滤和拦截系...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
