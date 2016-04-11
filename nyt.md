@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160411/tc11xp-sweden/" target="nyt-mirror">致电瑞典，聊聊宜家、肉丸和美国大选（英文）</a>
+</h2>
+<p>瑞典旅游协会向国际公众提供了一条电话专线，无论身处何地，只要拨通号码便可以和处于当地的瑞典人聊天。已有7500通电话成功接通。（中文网欢迎读者试译本文。）                Sven Nackstrand/Agence France-Presse — Getty Images                斯德哥尔摩，游客和一艘维京船的复制品。                摘要：瑞典旅游协会为世界提供了一个和瑞典对话的机会。无论身处何地，只要拨通指定号码46-771-793-336,，便可以和950万瑞典人中的活动参与者，聊聊这个国家的习俗、小吃和刻板印象。比如，瑞典卖的肉丸子是...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11heng/" target="nyt-mirror">中国反腐“抓小放大”（漫画）</a>
 </h2>
 <p>中国当局承诺肃清腐败，但“巴拿马文件”曝光了权贵和秘密离岸公司的联系。对来源不明的巨额资产置若罔闻，说明了反腐的“选择性”。                                                中国共产党承诺要肃清腐败，但“巴拿马文件”曝光了中共高层与秘密离岸公司的联系。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160408/c08panama-putin/" target="nyt-mirror">“巴拿马文件”震动全球，各国政府反应不同</a>
 </h2>
 <p>英国首相卡梅伦抵抗数天后承认曾拥有一个离岸信托基金的股份。冰岛受丑闻影响更换总理。阿根廷总统可能面临刑事调查。俄罗斯总统普京称：这都是美国阴谋。                Pool photo by Dmitry Astakhov/Sputnik / Kremlin                2009，（左起）大提琴演奏家谢尔盖·P·罗尔杜金、弗拉基米尔·V·普京和德米特里·A·梅德韦杰夫在圣彼得堡音乐学院。                莫斯科——“巴拿马文件”引发的丑闻周四在世界各国政府继续引发震荡。俄罗斯总统普京称这是美国阴谋。冰岛更换了总理，英国首相大卫·卡梅伦也承认曾从一个离...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160408/tc08tb-sacrifice/" target="nyt-mirror">为什么古代社会流行五花八门的活人祭祀（英文）</a>
-</h2>
-<p>活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？（中文网欢迎读者试译本文。）                Paulus Swaen Old Maps & Prints                一副1827年的版画描绘了在大溪地地区的一次人祭。                摘要：活人献祭不只用于丧葬或宗教仪式。在一些社会，船舶完工或者新屋告竣，也要杀人祭祀。各种各样的活人祭祀和社会进化有什么关系？One thing that’s definitely gotten better over time: not as ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
