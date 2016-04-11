@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160411_fooc_south_africa_gays" target="bbc-mirror">记者来鸿：南非同性恋群体维权路漫漫</a>
+</h2>
+<p>南非将性别平等写入宪法，承认同性婚姻。然而，同性恋在南非的实际生活状态却令人担忧，同性恋者经常遭到迫害；尤其是女同性恋者，遭到迫害更是家常便饭。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_us_taiwan_naval_officer_espionage" target="bbc-mirror">台裔美籍军官涉嫌对中国泄漏军事机密遭关押</a>
 </h2>
 <p>台湾出生的美籍军官爱德华·林（Edward C. Lin）涉嫌向中国泄漏美军机密，并涉及嫖妓、违反美国军法等多项罪名，已被关押八个月。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_peru_vote" target="bbc-mirror">秘鲁总统大选前投票所设备载运车遇袭</a>
 </h2>
 <p>一辆载运投票所设备的军车在秘鲁乡间遇袭，造成3名军人死亡，为周日（10日）的大选蒙上阴影。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_g7_hiroshima_opening" target="bbc-mirror">G7外长会议广岛揭幕　日方盼落实核武减量</a>
-</h2>
-<p>为期两天的七国集团（G7）外长会议周日在日本广岛市揭幕，将讨论中国南海军事化、朝鲜核试验、极端组织反恐与难民等国际焦点议题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
