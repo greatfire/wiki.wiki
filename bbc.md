@@ -21,7 +21,7 @@
 </h2>
 <p>台湾出生的美籍军官爱德华·林（Edward C. Lin）涉嫌向中国泄漏美军机密，并涉及嫖妓、违反美国军法等多项罪名，已被关押八个月。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_japan_g7_hiroshima" target="bbc-mirror">七国外长广岛发放核裁军与海洋安保讯息</a>
 </h2>
