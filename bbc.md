@@ -33,7 +33,7 @@
 </h2>
 <p>如何纪念新加坡国父李光耀？李光耀家族内自己人之间的拌嘴，引发新加坡广大民众的关注和探讨。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_hk_demosisto_bank" target="bbc-mirror">“香港众志”暂用账户被取消存款功能</a>
 </h2>
