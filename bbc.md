@@ -21,7 +21,7 @@
 </h2>
 <p>伯明翰刑事法院经过6个星期的庭审认定，凯瑟琳·史密斯（Kathryn Smith）在2014年5月踩踏艾伊希亚·史密斯（Ayeeshia Jane Smith）致死，谋杀罪名成立。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_tata_sales" target="bbc-mirror">塔塔钢铁出售其在欧洲部分业务</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>台湾的职业棒球选手王建民，过去曾创造辉煌纪录，也被台湾球迷视为英雄。36岁的他正准备迎接生涯再次高峰。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台湾人被遣送至中国：马英九要求尽速放人</a>
 </h2>
