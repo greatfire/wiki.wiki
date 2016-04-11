@@ -21,7 +21,7 @@
 </h2>
 <p>英国财相和反对党领袖相继公布自己的税单。在英国，一场公务员是否需要公布税单的讨论正在展开。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_lee_family_spat" target="bbc-mirror">李家兄妹争吵引发新加坡反思纪念李光耀</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>塔塔钢铁将包括英国斯肯索普工厂在内的欧洲长材业务以1英镑或1欧元的象征性价格出售给雷布尔资本。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_13_koreans_defection" target="bbc-mirror">中国表示十余朝鲜人以合法途径进出中国</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台人被遣送至中国：马英九要求尽速放人</a>
 </h2>
 <p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_obama_libya" target="bbc-mirror">奥巴马承认美对卡扎菲后利比亚缺乏准备</a>
 </h2>
 <p>美国总统奥巴马说，对于推翻利比亚领导人卡扎菲之后的后续工作缺乏准备，这是他在总统任期内犯下的“最糟糕的错误”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_canada_indigenous_suicide" target="bbc-mirror">加拿大原住民部落频发自杀而进入紧急状态</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中共不是一般的政党，如今，这就好像是一个公司，而总书记习近平就好像是CEO。政治外向型的他，想要建设的是怎样的中国？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160411_fooc_south_africa_gays" target="bbc-mirror">记者来鸿：南非同性恋群体维权路漫漫</a>
 </h2>
