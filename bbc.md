@@ -21,13 +21,13 @@
 </h2>
 <p>上万钢铁工人周一在德国城市杜伊斯堡街头举行罢工，要求政府有效应对来自中国进口的廉价钢材和保护就业机会。这次罢工是德国全境钢铁工人罢工的一部分，工会称罢工总人数超过45000人。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_osborne_corbyn_johnson_tax_returns" target="bbc-mirror">巴拿马文件：奥斯本与科尔宾相继公布税单</a>
 </h2>
 <p>英国财相和反对党领袖相继公布自己的税单。在英国，一场公务员是否需要公布税单的讨论正在展开。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_lee_family_spat" target="bbc-mirror">李家兄妹争吵引发新加坡反思纪念李光耀</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>在全球化、信息化、人际联系越来越紧密的当今世界，你感觉到自己的身份在改变吗? “你是哪里人？”这个问题该如何作答。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
 </h2>
