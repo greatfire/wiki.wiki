@@ -122,19 +122,19 @@
 </h2>
 <p>2002年《美国偶像》初次登场之时，让公众通过手机投票是非常激进的举动。这个节目声称，正是它教会了美国人怎么发送短信。上周，这个节目被互联网的广泛民主推向尽头。                Fox Broadcasting                第一季《美国偶像》的获胜者凯利·克拉克森（中）与贾斯汀·加里尼（后）及尼基·麦克基宾（右前）。                                    Michael Becker/Fox                    安德鲁·加西亚在2010年的《美国偶像》中表演，他已经拥有网络粉丝的基础。              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160410/t10limbo/" target="nyt-mirror">如果你家里有一幅德国纳粹抢来的画</a>
 </h2>
 <p>每当作者经过家里的这幅画，想到那些可能把指纹留在这幅画上面的德国纳粹，想到这可能是靠屠杀抢来的画作，都忍不住头皮发麻。于是，他开始调查这幅画的来历和故事。                Sotheby's                Jan Steen的画作。                                    Rob C. Croes/Anefo, via Nationaal Archief                    德国纳粹收藏家与战争投机商德克·曼腾(Dirk Menten)。                                        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160410/t10tel-aviv-hours/" target="nyt-mirror">36小时玩转以色列特拉维夫</a>
 </h2>
 <p>特拉维夫是一座夜无止息的城市：人们对完美咖啡的执着，对LGBT运动的投入，似乎都要比以色列错综复杂的政治局势重要得多。无论昼夜，这里始终生机盎然、热情洋溢。                Uriel Sinai for The New York Times                Mizlala餐厅。                                    Uriel Sinai for The New York Times                                                            Uriel Sinai for ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160410/c10fedoroff/" target="nyt-mirror">用转基因蚊子对抗兹卡没那么简单</a>
 </h2>
