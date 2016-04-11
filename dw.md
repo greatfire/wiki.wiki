@@ -74,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IT5G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">非常联盟：欧洲钢铁业雇主和工人联手敲警钟</a>
 </h2>
