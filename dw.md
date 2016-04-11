@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IT7K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾人被强行遣返至大陆 引发争议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）肯尼亚当局在2014年11月逮捕了28名台湾人以及49名中国人，起诉其非法入境、涉嫌电信诈骗。据台湾外事部门称，肯尼亚一家法院上周二做出裁决，被起诉者中37人无罪，其中包括23名台湾人。</p>
+<p>
+据台湾中央社报道，这37人（包括23名台湾人）前往当地警局索回护照时，遭警局"无由扣留"。台外事部门向肯尼亚方面要求，依台湾与大陆方面在东南亚的合作模式及案例，由两岸各自遣返己方人员，切勿将他们遣送至大陆。</p>
+<p>
+台湾外事部门表示，出于北京的压力：肯尼亚当局在上周五将8名台湾人遣返至中国大陆，而非台湾。大陆使用"技术手段"，延迟驻南非的台湾外交官获得法院判决文书。"在我们工作人员赶到机场时，8名台湾人已经被大陆方面强行带上南方航空的班机，遣送至大陆。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%8C%E8%8B%B1%E4%BC%9A%E5%A7%97%E5%A7%97%E6%9D%A5%E8%BF%9F-%E6%9C%AA%E8%B0%88%E5%88%B0%E4%B9%9D%E4%BA%8C%E5%85%B1%E8%AF%86/a-19150859" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“双英会”姗姗来迟 未谈到“九二共识”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周三，台湾总统马英九同即将于5月20日接任总统一职的蔡英文举行会晤，讨论政权交接事宜。据报道，这也是二人在1月16日总统大选后首次正式会面。 (30.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B4%AA%E7%A7%80%E6%9F%B1-%E5%9B%BD%E6%B0%91%E5%85%9A%E6%95%91%E4%BA%A1%E5%9B%BE%E5%AD%98%E7%9A%84%E5%B8%8C%E6%9C%9B/a-19144838" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">洪秀柱 国民党救亡图存的希望？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>专家解析洪秀柱担任国民党主席后，可能带领国民党走出低潮，还是会造成进一步的分裂，以及对台湾政治和两岸关系的影响。 (27.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%9A%E9%B3%8C%E8%90%A7%E6%9D%8E%E4%BC%9A-%E6%9D%8E%E5%85%8B%E5%BC%BA%E9%87%8D%E7%94%B3%E4%B8%A4%E5%B2%B8%E5%90%8C%E5%B1%9E%E4%B8%80%E4%B8%AD/a-19143556" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博鳌''萧李会'' 李克强重申两岸同属一中 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>出席亚洲博鳌论坛的台湾前副总统萧万长，24日与中国国务院总理李克强会晤。萧万长发言提及''两岸一家亲''时，李克强特地打断萧万长，强调两岸同属一个中国，这是不能改变的事实。 (26.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+台方谴责此举是"非法"且"野蛮的"，称这8人的基本人权遭到侵犯。"（台湾）外交部要求大陆立刻将8人送返台湾"，同时要求肯尼亚当局释放另外15名被判无罪的台湾人。</p>
+<p>
+台湾陆委会副主席施惠芬在国会答疑时称，已经在上周五夜里向北京表示抗议。她说，"这不仅侵犯了（这8人的）基本人权，也伤害了台湾人民的感情，给两岸关系带来严重负面影响。"</p>
+<p>
+自香港书商事件以来，国际社会对于中国在海外的活动愈加担忧，同时有声音指责中国执法部门在香港特别行政区非法操作。</p>
+<p>
+1949年以来，台湾一直拥有独立的政府和司法体系。2009年，台湾与中国签署了《两岸经济合作架构协议》。尽管如此，北京始终将台湾看作其领土的一部分，并声称"不放弃使用武力解决台湾问题"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IT5G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">非常联盟：欧洲钢铁业雇主和工人联手敲警钟</a>
 </h2>
 <p>
@@ -820,40 +879,6 @@ rechts
 过去几十年德国在移民政策方面犯下的错误未来应该被避免。移民的子女应该同其他德国人的子女一样获得同等的机会。 </p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISRJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：死刑-历史余绪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）生命权是最基本人权，赫然列在国际人权宣言中。然而，经由战争和暴力冲突，恐怖主义和刑事犯罪，这一基本人权频繁遭受侵犯，令人难以忍受。同样不能令人容忍的是，仍有国家及政府，借司法之助杀人。去年，至少有1634人被执行死刑；国家数量：25个。</p>
-<p>
-<b>执行死刑真实数量不为人知</b></p>
-<p>
-非政府组织大赦国际提供了这一数字。它显示，全球范围取消死刑的努力遭受挫折。因为，执行死刑数量并未减少-2015年的数量高于过去四分之一世纪的平均数！何况，人们还应考虑到实际被处极刑的数量会高得多。很多国家根本就不提供相关信息。中国这样的国家把死刑判决数量作为国家机密。在中国，46种犯法行为被认为是罪该当死。在那里，死于国家之手的人数可能超过全球其余国家和地区的总合。由于外界无法确知，所以，在大赦国际的统计表上未出现中国的大名。</p>
-<p>
-在统计出来的死刑中，90%发生在伊朗、沙特阿拉伯和巴基斯坦。而在这3国中，死刑并不仅仅依据《旧约》"以眼还眼、以牙还牙"戒律，例如谋杀罪以死相抵，也不仅仅是依据国际法中也允许的对"最重罪行"的那种惩罚。在这些国家，宛若重返欧洲中世纪，通奸者被乱石砸死、同性恋者被处绞刑，或者，所谓的"亵渎者"亦被处死。</p>
-<p>
-其他一些不一定与涉及暴力的刑事犯罪行为，例如毒品交易或走私，也被判死刑。比如，伊朗：去年，约1000名被处死的犯人中，约三分之二是因毒品犯罪而获极刑。但是，即使是这样的严刑峻法也于事无补：毒品依然在伊朗国内到处都能弄到，且数量充足。这一点也表明，死刑的赞成者们所说的那种惩戒效应全不存在。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19175565/18521084" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18521084_404,00.jpg" alt="von Hein Matthias Kommentarbild App" title="本文作者"></a>
-<p>本文作者</p>
-</div> <p>
-<b>欧盟动议失利</b></p>
-<p>
-论及毒品问题，不能不提到：本月中旬在纽约举行的世界毒品大会预备会上，欧盟的一项动议未能获得通过，令人大为失望。欧盟要求废除毒品死刑罪。在会议结束文件中未出现相应的说法。中国、印尼、马来西亚、巴基斯坦、埃及和其它国家坚持其关于死刑属于主权国家司法权、不属于毒品大会议题的立场。</p>
-<p>
-死刑是注重报复而非公正的那些时代的遗留物。死刑毫无意义、残忍、侮辱人格、导致社会野蛮。白俄罗斯是欧洲境内唯一一个依然坚持死刑的国家，这让人心痛。去年，在政治和道德领域自诩有主导地位的美国，每两星期就处死一名犯人，这也令人唏嘘再三。</p>
-<p>
-世上多数国家认识到，国家杀人不可能是对谋杀或其它罪行的恰当回答。102个国家全面废除了死刑。去年，又有4个国家加入了这一行列。这些国家每天都在告诉人们：现代司法、现代刑事犯罪法无需刽子手。</p>
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
