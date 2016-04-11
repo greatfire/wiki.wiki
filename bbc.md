@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160411_vd_spacex_rocket" target="bbc-mirror">视频：美SpaceX可回收火箭成功着陆</a>
+</h2>
+<p>美国太空探索技术公司SpaceX经过5次测试，终于在海上成功回收猎鹰9号的第一级火箭。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_football" target="bbc-mirror">中国发布足球发展规划    望实现强国梦</a>
+</h2>
+<p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
 </h2>
 <p>四名香港居民因为涉及荃湾水泥封尸案而被台湾注销签证，并将遣返香港，其中一名女子先前甚至要求台湾警方保护。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>《每日电讯报》刊登中国驻英国大使刘晓明的署名文章，引述他的话称中国在英国钢铁行业危机中成了“替罪羊”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_japan_g7_hiroshima" target="bbc-mirror">七国外长广岛发放核裁军与海洋安保讯息</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_ukraine_pm_resign" target="bbc-mirror">乌克兰总理亚采纽克决定辞去总理职务</a>
 </h2>
 <p>自从乌克兰亲俄罗斯总统亚努科维奇在2014年2月被赶下台之后，亚采纽克就一直担任乌克兰总理职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_china_censorship_economist_time" target="bbc-mirror">《经济学人》及《时代》网站在中国被屏蔽</a>
-</h2>
-<p>普遍分析认为，这两家杂志的网站在中国被封，原因应该是它们最近发表了批评中国国家主席习近平集权的封面文章。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_belgium_paris_attacks" target="bbc-mirror">布鲁塞尔恐怖攻击者原拟袭击法国巴黎</a>
-</h2>
-<p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
