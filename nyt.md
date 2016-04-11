@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">不要迷信成功学理论</a>
+</h2>
+<p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160411/cc11fisherman/" target="nyt-mirror">口述实录：陈德仁南海历险记</a>
 </h2>
 <p>陈德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160410/c10chinacensor/" target="nyt-mirror">《经济学人》及《时代》周刊网站遭中国屏蔽</a>
 </h2>
 <p>《经济学人》网站、移动应用、微信账号遭全面封锁，《时代》周刊的移动应用仍可使用。这两家杂志近期均发表封面文章，批评习近平加强政治控制、创造个人崇拜。                Ng Han Guan/Associated Press                中国国家主席习近平在一年一度的全国人民代表大会上。《经济学人》和《时代》周刊发表文章，审视了习近平对中国政治日渐加强的控制。                《经济学人》(The Economist)和《时代》周刊(Time)也加入了被中国大陆屏蔽的外国新闻网站的行列。这两份杂志的网站受到审查，似乎是因为它们最近发表了批评中国国家主...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160410/c10temple/" target="nyt-mirror">印度寺庙因燃放烟花发生爆炸，死伤过百</a>
-</h2>
-<p>寺庙为庆祝宗教节日燃放烟花，火星掉落在储存烟花的仓库内，引发一系列爆炸，附近数座建筑物倒塌，至少106人死亡，数百人受伤。官员称当地明令禁止燃放烟花。                Sivaram V/Reuters                印度奎隆，周日爆炸现场的废墟。                                    Asianet News, via Associated Press                    周日，印度南都喀拉拉邦的一座寺庙发生爆炸后，伤者被抬上救护车。                    印度孟买——据当地政府消息，周日凌晨，印...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
