@@ -69,7 +69,7 @@
 </h2>
 <p>台湾的职业棒球选手王建民，过去曾创造辉煌纪录，也被台湾球迷视为英雄。36岁的他正准备迎接生涯再次高峰。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台湾人被遣送至中国：马英九要求尽速放人</a>
 </h2>
