@@ -21,7 +21,7 @@
 </h2>
 <p>联合国世界粮食计划署说，那里的粮食价格过高，且居民家里和商店里的粮食储备正在锐减。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_trump_children_voting" target="bbc-mirror">未及时登记 特朗普两孩子无缘纽约初选投票</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>如何纪念新加坡国父李光耀？李光耀家族内自己人之间的拌嘴，引发新加坡广大民众的关注和探讨。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_hk_demosisto_bank" target="bbc-mirror">“香港众志”暂用账户被取消存款功能</a>
 </h2>
