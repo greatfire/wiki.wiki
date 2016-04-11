@@ -81,7 +81,7 @@
 </h2>
 <p>在全球化、信息化、人际联系越来越紧密的当今世界，你感觉到自己的身份在改变吗? “你是哪里人？”这个问题该如何作答。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>近90名中国律师发表公开信，呼吁北京当局允许山东问题疫苗案受害家庭采取集体诉讼等维权行动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_nkorea_senior_intelligence_officer_defect" target="bbc-mirror">朝鲜侦察总局高级情报军官“叛逃至韩国”</a>
 </h2>
