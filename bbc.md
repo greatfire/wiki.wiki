@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_canada_indigenous_suicide" target="bbc-mirror">加拿大原住民部落频发自杀而进入紧急状态</a>
+</h2>
+<p>由于有十多人同一天试图自杀，一个位于加拿大北部的原住民部落宣布进入紧急状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
 </h2>
 <p>四名香港居民因为涉及荃湾水泥封尸案而被台湾注销签证，并将遣返香港，其中一名女子先前甚至要求台湾警方保护。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾外交部周一表示，中国强行将八名在肯尼亚涉及电信诈骗案获判无罪的台湾人遣送至中国，属于“非法掳人”，对此表达严正抗议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160411_italy_supervisory_inspection_boc_china" target="bbc-mirror">路透社：意大利央行调查中国银行意大利办公室</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_belgium_paris_attacks" target="bbc-mirror">布鲁塞尔恐怖攻击者原拟袭击法国巴黎</a>
 </h2>
 <p>比利时检察官说，周五逮捕的一名恐怖嫌疑人已经承认他就是布鲁塞尔机场闭路电视监控拍下的“戴帽男”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_afghan_quake" target="bbc-mirror">阿富汗与塔吉克斯坦边境发生大地震</a>
-</h2>
-<p>阿富汗和塔吉克斯坦接壤的兴都库什地区发生震度6.6级的地震，几个主要的南亚城市也感到了地震。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
