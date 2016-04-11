@@ -39,7 +39,7 @@
 </h2>
 <p>香港学运人士黄之锋等人组成的“香港众志”传出其暂用银行账户被取消存款功能。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_baby_murder_jailed" target="bbc-mirror">英国年轻母亲谋杀自己女儿被判终身监禁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国表示十多名朝鲜人以合法方式进入并离开中国。此前有报道说，这13名由中国进入韩国的朝鲜人是所谓的脱北者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_tw_baseball_player_wang-jianmin" target="bbc-mirror">观察：王建民带给棒球迷们的欢乐与哀愁</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>四名香港居民因为涉及荃湾水泥封尸案而被台湾注销签证，并将遣返香港，其中一名女子先前甚至要求台湾警方保护。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_comments_xi_jinping_china_kerry_brown" target="bbc-mirror">点评中国：习近平想要建设怎样的中国？</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>南非将性别平等写入宪法，承认同性婚姻。然而，同性恋在南非的实际生活状态却令人担忧，同性恋者经常遭到迫害；尤其是女同性恋者，遭到迫害更是家常便饭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_us_taiwan_naval_officer_espionage" target="bbc-mirror">台裔美籍军官涉嫌对中国泄漏军事机密遭关押</a>
 </h2>
