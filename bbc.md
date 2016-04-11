@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_us_taiwan_naval_officer_espionage" target="bbc-mirror">台裔美籍军官涉嫌对中国泄漏军事机密遭关押</a>
+</h2>
+<p>台湾出生的美籍军官爱德华·林（Edward C. Lin）涉嫌向中国泄漏美军机密，并涉及嫖妓、违反美国军法等多项罪名，已被关押八个月。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_japan_g7_hiroshima" target="bbc-mirror">七国外长广岛发放核裁军与海洋安保讯息</a>
 </h2>
 <p>日本广岛召开的七国集团（G7）外长会议周一（4月11日）下午以日本外相岸田文雄发表《广岛宣言》和《海洋安保声明》、《核裁军、核不扩散声明》、《议长声明》宣告闭幕。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_vaccine_lawyers" target="bbc-mirror">中国问题疫苗案：律师团呼吁允集体诉讼维权</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>韩国官员表示，负责对韩特务工作的一名朝鲜高级情报官员在去年投奔韩国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china" target="bbc-mirror">肯尼亚涉案获判无罪台湾人遭遣返至中国</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国科学家曾表示在太阳系遥远的外部边缘可能存在着第九颗行星，瑞士科学家现在用计算机模拟的方式进一步推断了这颗可能存在的行星的尺寸、温度和构成。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_plane_dropped" target="bbc-mirror">印航飞机吊运脱落砸墙</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_us_election_wyoming" target="bbc-mirror">美国大选：桑德斯在怀俄明州击败克林顿</a>
 </h2>
 <p>美国民主党总统参选人桑德斯在怀俄明州拿下胜利，继续与希拉里·克林顿竞逐总统参选人提名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160410_china_corruption_sichuan" target="bbc-mirror">中国反腐败：四川原副省长李成云二度落马</a>
-</h2>
-<p>中共中纪委宣布调查四川省原副省长李成云。此为其二度落马，引发媒体议论背后原因。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
