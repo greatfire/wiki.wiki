@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台人被遣送至中国：马英九要求尽速放人</a>
+</h2>
+<p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_canada_indigenous_suicide" target="bbc-mirror">加拿大原住民部落频发自杀而进入紧急状态</a>
 </h2>
 <p>由于有十多人同一天试图自杀，一个位于加拿大北部的原住民部落宣布进入紧急状态。</p>
@@ -34,6 +40,12 @@
 <p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/04/160411_bbc_identity" target="bbc-mirror">BBC大论坛：你是什么身份？</a>
+</h2>
+<p>在全球化、信息化、人际联系越来越紧密的当今世界，你感觉到自己的身份在改变吗? “你是哪里人？”这个问题该如何作答。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>近90名中国律师发表公开信，呼吁北京当局允许山东问题疫苗案受害家庭采取集体诉讼等维权行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_nkorea_senior_intelligence_officer_defect" target="bbc-mirror">朝鲜侦察总局高级情报军官“叛逃至韩国”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_india_fire_inquiry_order" target="bbc-mirror">印度寺庙火灾：政府下令展开司法调查</a>
 </h2>
 <p>印度南部喀拉拉邦一座印度教寺庙发生的爆炸和大火造成超过100人死亡，印度总理莫迪视察了灾难现场，并前往医院看望了伤员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_migrants_macedonia_reaction" target="bbc-mirror">移民危机：希腊称马其顿应对“糟糕”</a>
-</h2>
-<p>希腊对马其顿警方在两国边境地区驱散数百名移民的做法表示谴责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_ukraine_pm_resign" target="bbc-mirror">乌克兰总理亚采纽克决定辞去总理职务</a>
-</h2>
-<p>自从乌克兰亲俄罗斯总统亚努科维奇在2014年2月被赶下台之后，亚采纽克就一直担任乌克兰总理职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
