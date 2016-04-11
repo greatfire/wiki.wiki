@@ -51,7 +51,7 @@
 </h2>
 <p>《每日电讯报》刊登中国驻英国大使刘晓明的署名文章，引述他的话称中国在英国钢铁行业危机中成了“替罪羊”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_japan_g7_hiroshima" target="bbc-mirror">七国外长广岛发放核裁军与海洋安保讯息</a>
 </h2>
