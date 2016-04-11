@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12chinatrans/" target="nyt-mirror">中国跨性别就业歧视第一案启动仲裁</a>
+</h2>
+<p>贵阳的跨性别者C先生向仲裁机构申诉，称慈铭体检认为他“爱穿男装”，是“不健康”的表现，并以此为由将其辞退。专家认为跨性别者在中国遭遇歧视很普遍。                Wang Dasi                C先生（左）和他的律师在贵州省贵阳市的一个仲裁院。他们在当天提出对C先生受到职场歧视一事进行仲裁的要求。                北京——中国南部省份贵州的一个劳动仲裁委员会周一就被称为中国首例跨性别就业歧视案举行了听证会。有关裁定预计将在本月做出，申请仲裁者出生性别为女性，他说，他的前雇主因为他穿男人服装而将自己解雇。中国官方媒体只给出这位28岁当事人的化名是C先...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12spy/" target="nyt-mirror">美国军官被控向中国泄密和通奸</a>
 </h2>
 <p>美国官员证实，一名台湾裔美国海军少校被控向他的中国女友泄露保密信息。此外，他的罪名还包括召妓、通奸和对美国政府隐瞒其出国旅行的事实。                U.S. Navy, via Reuters                2008年，台湾裔美国海军少校爱德华·C·林在位于檀香山的宣誓入籍仪式上讲话。                华盛顿——美国官员说，一名归化成为美国公民的海军军官被指控向中国提供机密情报。被指控的海军少校爱德华·C·林(Edward C. Lin)出生于台湾，上述指控是一个神秘间谍案的一部分，林少校还被指控招妓。一名未被授权公开发表评论的美国官员在不透露姓名...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160411/tc11xp-sweden/" target="nyt-mirror">致电瑞典，聊聊宜家、肉丸和美国大选（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160410/t10tel-aviv-hours/" target="nyt-mirror">36小时玩转以色列特拉维夫</a>
 </h2>
 <p>特拉维夫是一座夜无止息的城市：人们对完美咖啡的执着，对LGBT运动的投入，似乎都要比以色列错综复杂的政治局势重要得多。无论昼夜，这里始终生机盎然、热情洋溢。                Uriel Sinai for The New York Times                Mizlala餐厅。                                    Uriel Sinai for The New York Times                                                            Uriel Sinai for ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160410/c10fedoroff/" target="nyt-mirror">用转基因蚊子对抗兹卡没那么简单</a>
-</h2>
-<p>经过基因改造的蚊子可能是对抗兹卡最大的希望，但对于投放这种转基因生物，公众存在担忧，各国监管规则也不尽相同，短时间内恐难实现。                Victor Moriyama/Getty Images                今年2月，经过基因改造的蚊子投放在巴西的皮拉西卡巴。                经过基因改造的蚊子有理由被媒体关注和报道：在控制蚊媒传播的兹卡病毒方面，它们可能是我们最大的希望。美国食品与药品管理局(Food and Drug Administration)发布了这些蚊子不会带来重大环境影响的初步调研结果，正在就一项在佛罗里达群岛进行实地测试的计划...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
