@@ -51,7 +51,7 @@
 </h2>
 <p>一架退役的飞机在吊运过程中掉下来砸在一堵墙上。这件事发生在印度南部。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_new_dubai_tower" target="bbc-mirror">新迪拜塔“将超过”世界最高建筑哈利法塔</a>
 </h2>
