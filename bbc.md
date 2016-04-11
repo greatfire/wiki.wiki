@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
+</h2>
+<p>上万钢铁工人周一在德国城市杜伊斯堡街头举行罢工，要求政府有效应对来自中国进口的廉价钢材和保护就业机会。这次罢工是德国全境钢铁工人罢工的一部分，工会称罢工总人数超过45000人。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_osborne_corbyn_johnson_tax_returns" target="bbc-mirror">巴拿马文件：奥斯本与科尔宾相继公布税单</a>
 </h2>
 <p>英国财相和反对党领袖相继公布自己的税单。在英国，一场公务员是否需要公布税单的讨论正在展开。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_lee_family_spat" target="bbc-mirror">李家兄妹争吵引发新加坡反思纪念李光耀</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>香港学运人士黄之锋等人组成的“香港众志”传出其暂用银行账户被取消存款功能。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_baby_murder_jailed" target="bbc-mirror">英国年轻母亲谋杀自己女儿被判终身监禁</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国表示十多名朝鲜人以合法方式进入并离开中国。此前有报道说，这13名由中国进入韩国的朝鲜人是所谓的脱北者。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_tw_baseball_player_wang-jianmin" target="bbc-mirror">观察：王建民带给棒球迷们的欢乐与哀愁</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>四名香港居民因为涉及荃湾水泥封尸案而被台湾注销签证，并将遣返香港，其中一名女子先前甚至要求台湾警方保护。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_comments_xi_jinping_china_kerry_brown" target="bbc-mirror">点评中国：习近平想要建设怎样的中国？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾出生的美籍军官爱德华·林（Edward C. Lin）涉嫌向中国泄漏美军机密，并涉及嫖妓、违反美国军法等多项罪名，已被关押八个月。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160411_china_inflation" target="bbc-mirror">中国3月份CPI“意外持平”　股市高收</a>
-</h2>
-<p>中国公布3月份居民消费价格总水平（CPI）同比上涨2.3%，与上月持平。上海股市在良好氛围下高收1.64%。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
