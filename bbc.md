@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台湾人被遣送至中国：马英九要求尽速放人</a>
+</h2>
+<p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台人被遣送至中国：马英九要求尽速放人</a>
 </h2>
 <p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
@@ -44,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_football" target="bbc-mirror">中国发布足球发展规划    望实现强国梦</a>
 </h2>
 <p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_coc_shendawei_chinese_political_system" target="bbc-mirror">大家谈中国：沈大伟对中国政治制度的估计错了吗？</a>
+</h2>
+<p>美国学者沈大伟这两年颇受关注，不仅沈大伟的文章引起读者的兴趣，一些点评他的文章也同样会吸引人们去浏览。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>台湾外交部周一表示，中国强行将八名在肯尼亚涉及电信诈骗案获判无罪的台湾人遣送至中国，属于“非法掳人”，对此表达严正抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160411_italy_supervisory_inspection_boc_china" target="bbc-mirror">路透社：意大利央行调查中国银行意大利办公室</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160410_planet_nine_profile" target="bbc-mirror">瑞士科学家推算太阳系第九行星可能状态</a>
 </h2>
 <p>美国科学家曾表示在太阳系遥远的外部边缘可能存在着第九颗行星，瑞士科学家现在用计算机模拟的方式进一步推断了这颗可能存在的行星的尺寸、温度和构成。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_plane_dropped" target="bbc-mirror">印航飞机吊运脱落砸墙</a>
-</h2>
-<p>一架退役的飞机在吊运过程中掉下来砸在一堵墙上。这件事发生在印度南部。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160410_world_new_dubai_tower" target="bbc-mirror">新迪拜塔“将超过”世界最高建筑哈利法塔</a>
-</h2>
-<p>即将在迪拜建造一座新摩天大楼的发展商称，这座塔的高度将超过目前世界最高建筑哈利法塔。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
