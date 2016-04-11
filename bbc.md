@@ -45,7 +45,7 @@
 </h2>
 <p>中国公布3月份居民消费价格总水平（CPI）同比上涨2.3%，与上月持平。上海股市在良好氛围下高收1.64%。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160411_press_review" target="bbc-mirror">英媒：英国钢铁行业熔断 “不该怪”中国</a>
 </h2>
