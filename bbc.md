@@ -45,7 +45,7 @@
 </h2>
 <p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/04/160411_bbc_identity" target="bbc-mirror">BBC大论坛：你是什么身份？</a>
 </h2>
