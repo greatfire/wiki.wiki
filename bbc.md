@@ -21,7 +21,7 @@
 </h2>
 <p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">台陆委会：肯尼亚涉案判无罪台湾人现正拘留于北京</a>
 </h2>
