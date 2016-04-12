@@ -33,7 +33,7 @@
 </h2>
 <p>自去年从巴西爆发以来，寨卡病毒已经导致美洲数以千计婴儿的出生缺陷。这种病也被称为“小头症”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>伯明翰刑事法院经过6个星期的庭审认定，凯瑟琳·史密斯（Kathryn Smith）在2014年5月踩踏艾伊希亚·史密斯（Ayeeshia Jane Smith）致死，谋杀罪名成立。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_tata_sales" target="bbc-mirror">塔塔钢铁出售其在欧洲部分业务</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国表示十多名朝鲜人以合法方式进入并离开中国。此前有报道说，这13名由中国进入韩国的朝鲜人是所谓的脱北者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_tw_baseball_player_wang-jianmin" target="bbc-mirror">观察：王建民带给棒球迷们的欢乐与哀愁</a>
 </h2>
