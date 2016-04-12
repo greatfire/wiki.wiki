@@ -87,7 +87,7 @@
 </h2>
 <p>过去一年，西非博科圣地（Boko Hara)儿童自杀炸弹袭击激增11倍, 有些儿童只有8岁，大多数是女孩子。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_belgium_attack_suspects" target="bbc-mirror">布鲁塞尔恐袭：又有两人被控“恐怖谋杀”</a>
 </h2>
