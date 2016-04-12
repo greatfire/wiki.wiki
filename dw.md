@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IU2A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利将在高速路上设边界检查</a>
+</h2>
+<p>
+<p>
+<b>（德国之声中文网）最迟到6月初，位于布伦纳（</b><b>Brenner)</b><b>的检查站将开始运作。奥地利国防部长多斯科泽尔（</b><b>Hans Peter Doskozil)</b><b>在维也纳宣布该消息时表示："如果移民问题继续发展，这对我来说已经晚得不能再晚了。"奥地利内政部长米克尔─莱特纳（</b><b>Johanna Mikl-Leitner</b><b>）之前曾表示，何时开始检查取决于难民潮的发展。</b></p>
+
+<p>
+<b>奥地利首先将在高速公路旁的停车场上搭一个篷子，以便在天气不好的时候也能对车辆进行检查。蒂罗尔州警察局表示，今后几天就将开始动工。通往意大利的布伦纳通道是欧洲南北货运和旅游业最重要的路线之一。</b></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19181694/19180592" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19180592_404,00.jpg" alt="Österreich Italien Grenzübergang Brenner" title="意大利4月初对奥地利设边界检查的计划表示抗议"></a>
+<p>意大利4月初对奥地利设边界检查的计划表示抗议</p>
+</div> 
+
+<p>
+<b>目前，对车辆的检查不是在边界进行。蒂罗尔州警方否认将在布伦纳通道修建栅栏。"对此还没有时间表"，警方称。</b></p>
+
+<p>
+<b>奥地利国防部长已经对来自国外的批评做好了准备。他说："意大利当然会抗议，德国也不会对我们在这里设边境检查感到高兴。"即将</b><b>接任下奥地利州长</b><b>的内政部长米克尔─莱特纳说："奥地利去年已经接受了９万人，今年的上限是３．７５万人，这个上限必须遵守。"</b></p>
+
+<p>
+<b>奥地利难民政策的核心是边界检查以及今后的难民快速审理程序。在巴尔干路线关闭后，现在只有很少的难民抵达奥地利。但奥地利方面担心难民会因此改道意大利，从意大利进入奥地利。</b></p>
+
+
+
+<p>
+<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ITx7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国“八成浅层地下水不适于作为饮用水水源地”</a>
 </h2>
 <p>
@@ -130,7 +164,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITYz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京因《海洋安保声明》召见日驻华大使</a>
 </h2>
@@ -851,69 +885,6 @@ G7年度领导人峰会将在5月日本的三重县志摩市举行。今年峰�
 另外，欧洲警方也怀疑阿布里尼与去年11月的 巴黎系列恐袭案相关。去年11月13日巴黎恐袭案前两天，他被拍到与主嫌犯沙雷阿迪斯兰（Saleh Abdeslam）在一起，后者是巴黎袭击中唯一生还的嫌犯。此后，阿布里尼被列为"欧洲头号通缉犯"之一。3月18日，沙雷阿迪斯兰被警方逮捕。四天后，比利时机场和市中心欧盟总部附近的一处地铁站发生连环自杀爆炸袭击案，这场恐袭 造成35人死亡。到目前为止，所有三名在布鲁塞尔机场发动袭击的嫌犯身份已经确认。其中另外两人在爆炸袭击现场身亡。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISnn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">剑指中国：美防长访问印度提升双边关系</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这已是美国防长卡特在一年内第二次出访印度。对后者而言，加强同美国的关系可以打开美国先进武器的大门，且中国海军在印度洋的频繁活动也让新德里不得不保持高度警觉。不过，一直以来印度就是一个同任何一个国度都保持着"不即不离 "关系的国家。位于华盛顿的史汀生中心(Stimson Center)的学者马森（Shane Mason）认为，印度不愿被看作同美国关系搞得火热，但五角大楼却表现得很固执。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E6%8B%9F%E5%B0%BD%E5%BF%AB%E5%90%91%E8%8F%B2%E4%BA%94%E4%B8%AA%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0%E6%B4%BE%E5%85%B5/a-19128726" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美拟尽快向菲五个军事基地派兵</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国宣布，根据一份最新生效的防务协议，美军将可以使用菲律宾的五个军事基地，其中一个毗邻南中国海争议岛礁。 (19.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD-%E9%80%9A%E8%BF%87%E6%96%B0%E7%BE%8E%E8%8F%B2%E5%86%9B%E4%BA%8B%E5%8D%8F%E8%AE%AE/a-18975262" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾：抗议中国 通过新美菲军事协议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国三架飞机上周在南海争议岛礁降落，引起了美、越强烈抗议。如今，菲律宾外交部发言人也称试飞具有“挑衅性”，破坏曾经达成的共识。与此同时， 菲方通过了新美菲军事协议。 (13.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%86%9B%E6%96%B9%E8%AD%A6%E5%91%8A%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%9C%B0%E5%8C%BA%E5%B0%86%E5%87%BA%E7%8E%B0%E5%86%9B%E5%A4%87%E7%AB%9E%E8%B5%9B/a-18918047" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国军方警告南中国海地区将出现军备竞赛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国太平洋舰队司令警告称，南中国海区域国家越发倾向于采用军事行动解决主权纷争，这可能会引发军备竞赛并将影响到整个地区。 (15.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-去年由卡特提议在五角大楼内建立了旨在促进两国关系的专门部门。上周五卡特表示，无论美印关系得进展怎样，"我们都能控制和影响其进程，我也很想这样去做。"尤其在应对中国的问题上，美国军界一直毫无含糊地指出，将同印度进行更为密切的合作。</p>
-<p>
-上月，美国太平洋总司令哈里斯上将说，美国将扩大每年同印度海军军演的范围，将之扩展到在整个亚太地区进行的联合军事演习。</p>
-<p>
-但到目前为止，印度从未同任何一个国家进行过联合的边防巡逻，新德里声称，不存在扩大联合军事演习的计划。熟知该事背景的美国国会人士则认为，印度很在意邻国的态度，"印中之间有着存在着长久的双边关系。"</p>
-<p>
-<b>购买和生产军火</b></p>
-<p>
-美国军火生产商则希望改善在印度的贸易前景。自身生产能力低下的印度是全球军火最大的买主之一。印度也有意提升本国的空军防卫。上周，洛克希德·马丁公司和波音公司都向印度国防部展示了各自的战斗机。</p>
-<p>
-波音在一份声明中说，同印方就在印度生产F/A-18E/F"超级大黄蜂"的可能性正在进行探讨。洛克希德·马丁的一名发言人则说，该公司参与了美印就制造战斗机的谈判。</p>
-<p>
-除此之外，两国还在就购买40架无人驾驶机事宜进行着谈判。</p>
-<p>
-不过，两国间更深一步的安全合作仍是棘手的议题，印度不愿签署"后勤支持协定"的顾虑在于，该协定允许签署双方使用对方的军事基地，而印度担心这样一来协定则实质上变为一种同美国的军事结盟。</p>
-<p>
-卡特动身前往印度前，印度国防部的消息来源称，双方都热衷完成"后勤支持协定"的签署。</p>
-<p>
-卡特本次之行还将访问菲律宾，途经中东地区时在阿联酋以及沙特阿拉伯做短暂停留，而原定访问的北京的计划数周前被取消，官方的解释是"日程安排"问题，美国国防部发言人说"正为年内成行寻找另一个日期安排。"</p>
 
 </p>
 <p>

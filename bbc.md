@@ -21,7 +21,7 @@
 </h2>
 <p>中国贵州开庭审理跨性别者C先生的就业歧视案后，接受BBC中文网专访，谈此案及中国跨性别人士的生活状况。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160412_imf_world_economy" target="bbc-mirror">IMF:世界经济“放缓了太久”</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国政府现正进行人口普查，尝试找出全国“留守儿童”的确实数字，有估计指全中国约有六千万“留守儿童”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_brazil_impeachment_vote_blow_rousseff" target="bbc-mirror">巴西国会弹劾委员会支持弹劾罗塞夫总统</a>
 </h2>
 <p>巴西国会众议院弹劾委员会表决通过支持弹劾总统罗塞夫。众议院预计在4月17日或18日举行的弹劾投票将成为大家关注的焦点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
