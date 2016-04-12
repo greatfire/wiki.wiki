@@ -21,7 +21,7 @@
 </h2>
 <p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_vid_china_left_behind_children_zhan_jiayue" target="bbc-mirror">中国留守儿童：与祖父母留在农村的詹嘉悦</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>由于未能及时登记，美国总统候选人唐纳德·特朗普的两个孩子将无法在下周举行的纽约州初选投票中给自己的父亲投票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_cdc_zika_worse_than_thought" target="bbc-mirror">美国疾控中心：寨卡病毒“比想象的还可怕”</a>
 </h2>
