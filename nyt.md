@@ -44,7 +44,7 @@
 </h2>
 <p>瑞士航空服务供应商Gategroup Holding周一表示，中国的海航集团已提出以14亿瑞士法郎的价格收购该公司。交易若达成，预计将大幅扩张海航的全球影响力。                Arnd Wiegmann/Reuters                Gategroup的董事会一致建议股东接受海航集团的收购要约。                伦敦——瑞士航空配餐及服务供应商Gategroup Holding周一表示，中国的海航集团提出以14亿瑞士法郎（约合95亿元人民币）的价格收购该公司。该交易将扩大海航集团在全球航空服务业中的实力。海航集团属于民营企业，1993年成立时是一家...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">别迷信虎妈的成功学</a>
 </h2>
