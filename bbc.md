@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160412_fooc_spanish_siesta" target="bbc-mirror">记者来鸿：把午睡习惯扫进历史垃圾堆？</a>
+</h2>
+<p>中午不睡、下午崩溃？和中国人一样，西班牙人也爱午间小憩。现代社会，这是不是有点过时？改革了，会不会丢掉慢生活的魅力？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160412_hkreview_hk-film_ten_years" target="bbc-mirror">香港观察：电影《十年》效应</a>
+</h2>
+<p>香港电影《十年》惹来全城热话，一票难求，却又遭中国全面封杀，这部“预言书”，威力何在？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160412_press_review_china_football" target="bbc-mirror">英媒：中国力争2050年成为世界足球强国</a>
 </h2>
 <p>路透社周二（4月12日）报道了中国国家发改委最新公布的振兴足球大计。</p>
@@ -45,13 +57,13 @@
 </h2>
 <p>中国政府现正进行人口普查，尝试找出全国“留守儿童”的确实数字，有估计指全中国约有六千万“留守儿童”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_brazil_impeachment_vote_blow_rousseff" target="bbc-mirror">巴西国会弹劾委员会支持弹劾罗塞夫总统</a>
 </h2>
 <p>巴西国会众议院弹劾委员会表决通过支持弹劾总统罗塞夫。众议院预计在4月17日或18日举行的弹劾投票将成为大家关注的焦点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_china_anger_g7_statement" target="bbc-mirror">中国指责七国集团声明涉及南海东海纠纷</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_baby_murder_jailed" target="bbc-mirror">英国年轻母亲谋杀自己女儿被判终身监禁</a>
 </h2>
 <p>伯明翰刑事法院经过6个星期的庭审认定，凯瑟琳·史密斯（Kathryn Smith）在2014年5月踩踏艾伊希亚·史密斯（Ayeeshia Jane Smith）致死，谋杀罪名成立。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_tata_sales" target="bbc-mirror">塔塔钢铁出售其在欧洲部分业务</a>
-</h2>
-<p>塔塔钢铁将包括英国斯肯索普工厂在内的欧洲长材业务以1英镑或1欧元的象征性价格出售给雷布尔资本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_13_koreans_defection" target="bbc-mirror">中国表示十余朝鲜人以合法途径进出中国</a>
-</h2>
-<p>中国表示十多名朝鲜人以合法方式进入并离开中国。此前有报道说，这13名由中国进入韩国的朝鲜人是所谓的脱北者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
