@@ -21,7 +21,7 @@
 </h2>
 <p>不仅如此，IMF还说，关于英国是否要离开欧盟的辩论，已经给投资者造成不确定。而最终若真的离开欧盟，这种不确定会加剧。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_world_brazil_rousseff_temer_coup" target="bbc-mirror">或遭弹劾 巴西总统罗塞夫指副总统“政变”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>过去一年，西非博科圣地（Boko Hara)儿童自杀炸弹袭击激增11倍, 有些儿童只有8岁，大多数是女孩子。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_belgium_attack_suspects" target="bbc-mirror">布鲁塞尔恐袭：又有两人被控“恐怖谋杀”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>路透社周二（4月12日）报道了中国国家发改委最新公布的振兴足球大计。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_water_pollution" target="bbc-mirror">中国水利部：“八成地下水不能饮用”报道解读有误</a>
 </h2>
