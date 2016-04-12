@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_india_us_agreement" target="bbc-mirror">美印同意共享军事物流供应以抗衡中国</a>
+</h2>
+<p>华盛顿多年以来一直敦促新德里能够签署一项物流供应协议，以允许两国的军队互用对方的领土、机场以及海军基地作为补给、休养生息以及维修等。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_zika_prevention_gch" target="bbc-mirror">目前世界对付“兹卡病毒”的10招妙方</a>
 </h2>
 <p>在拉美甚至美国快速散播、造成婴儿严重畸形的兹卡病毒，目前不但无药可医，也没有预防的疫苗，那要如何防范？</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160412_coc_china_officer_willingly_demoted_" target="bbc-mirror">大家谈中国：“局长请辞干科员”的正常与不正常</a>
+</h2>
+<p>当依附在权力之上的腐利被剔除，权力受到监督，没有“油水”可捞了，那些意志不坚定，在干实事上缺乏动力的干部，就有了变为闲职的意愿。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_hk_libo_unfortunate" target="bbc-mirror">中联办高官王振民：李波案“非常不幸”</a>
 </h2>
 <p>新上任的香港中联办法律部部长王振民首次就香港书商李波失踪案表态，称其为“非常不幸”的事件，不应该在香港重演。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_stephen_hawking_china_weibo" target="bbc-mirror">中国新网红——英国著名物理学家霍金</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_vid_china_left_behind_children_zhan_jiayue" target="bbc-mirror">中国留守儿童：与祖父母留在农村的詹嘉悦</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>台湾行政院大陆委员会周一晚间证实在肯尼亚获判无罪的八名台湾人，目前被拘留在北京海淀区看守所，并强调不接受中国外交部发言人陆慷对此事件“一个中国”的发言。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_iraq_fallujah_hunger" target="bbc-mirror">联合国：被困伊拉克城市法鲁贾面临饥荒</a>
-</h2>
-<p>联合国世界粮食计划署说，那里的粮食价格过高，且居民家里和商店里的粮食储备正在锐减。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_trump_children_voting" target="bbc-mirror">未及时登记 特朗普两孩子无缘纽约初选投票</a>
-</h2>
-<p>由于未能及时登记，美国总统候选人唐纳德·特朗普的两个孩子将无法在下周举行的纽约州初选投票中给自己的父亲投票。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
