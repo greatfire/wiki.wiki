@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160411/cc11fisherman/" target="nyt-mirror">口述实录：张德仁南海历险记</a>
+</h2>
+<p>张德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12chinatrans/" target="nyt-mirror">中国跨性别就业歧视第一案启动仲裁</a>
 </h2>
 <p>贵阳的跨性别者C先生向仲裁机构申诉，称慈铭体检认为他“爱穿男装”，是“不健康”的表现，并以此为由将其辞退。专家认为跨性别者在中国遭遇歧视很普遍。                Wang Dasi                C先生（左）和他的律师在贵州省贵阳市的一个仲裁院。他们在当天提出对C先生受到职场歧视一事进行仲裁的要求。                北京——中国南部省份贵州的一个劳动仲裁委员会周一就被称为中国首例跨性别就业歧视案举行了听证会。有关裁定预计将在本月做出，申请仲裁者出生性别为女性，他说，他的前雇主因为他穿男人服装而将自己解雇。中国官方媒体只给出这位28岁当事人的化名是C先...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160410/t10limbo/" target="nyt-mirror">如果你家里有一幅德国纳粹抢来的画</a>
 </h2>
 <p>每当作者经过家里的这幅画，想到那些可能把指纹留在这幅画上面的德国纳粹，想到这可能是靠屠杀抢来的画作，都忍不住头皮发麻。于是，他开始调查这幅画的来历和故事。                Sotheby's                Jan Steen的画作。                                    Rob C. Croes/Anefo, via Nationaal Archief                    德国纳粹收藏家与战争投机商德克·曼腾(Dirk Menten)。                                        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160410/t10tel-aviv-hours/" target="nyt-mirror">36小时玩转以色列特拉维夫</a>
-</h2>
-<p>特拉维夫是一座夜无止息的城市：人们对完美咖啡的执着，对LGBT运动的投入，似乎都要比以色列错综复杂的政治局势重要得多。无论昼夜，这里始终生机盎然、热情洋溢。                Uriel Sinai for The New York Times                Mizlala餐厅。                                    Uriel Sinai for The New York Times                                                            Uriel Sinai for ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
