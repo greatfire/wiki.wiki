@@ -39,7 +39,7 @@
 </h2>
 <p>自去年从巴西爆发以来，寨卡病毒已经导致美洲数以千计婴儿的出生缺陷。这种病也被称为“小头症”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港学运人士黄之锋等人组成的“香港众志”传出其暂用银行账户被取消存款功能。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_baby_murder_jailed" target="bbc-mirror">英国年轻母亲谋杀自己女儿被判终身监禁</a>
 </h2>

@@ -32,7 +32,7 @@
 </h2>
 <p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12taiwan/" target="nyt-mirror">肯尼亚向大陆遣送台湾人，台方：大陆非法掳人</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>美国官员证实，一名台湾裔美国海军少校被控向他的中国女友泄露保密信息。此外，他的罪名还包括召妓、通奸和对美国政府隐瞒其出国旅行的事实。                U.S. Navy, via Reuters                2008年，台湾裔美国海军少校爱德华·C·林在位于檀香山的宣誓入籍仪式上讲话。                华盛顿——美国官员说，一名归化成为美国公民的海军军官被指控向中国提供机密情报。被指控的海军少校爱德华·C·林(Edward C. Lin)出生于台湾，上述指控是一个神秘间谍案的一部分，林少校还被指控招妓。一名未被授权公开发表评论的美国官员在不透露姓名...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160411/tc11xp-sweden/" target="nyt-mirror">致电瑞典，聊聊宜家、肉丸和美国大选（英文）</a>
 </h2>
