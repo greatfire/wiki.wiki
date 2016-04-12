@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_panama_papers_china_jiemian_article_removed" target="bbc-mirror">巴拿马文件：上海界面新闻“开脱文”遭删除</a>
+</h2>
+<p>界面新闻网上的这篇“境外博客”上周即在海外华文媒体上出现。界面称此文来源为“读家”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_uk_economy_imf_warning_referendum" target="bbc-mirror">IMF：英国脱欧将产生“严重区域与国际损害”</a>
 </h2>
 <p>不仅如此，IMF还说，关于英国是否要离开欧盟的辩论，已经给投资者造成不确定。而最终若真的离开欧盟，这种不确定会加剧。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_child_suicide_bombings" target="bbc-mirror">西非儿童自杀炸弹袭击激增令人担忧</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_vid_china_left_behind_children_zhan_jiayue" target="bbc-mirror">中国留守儿童：与祖父母留在农村的詹嘉悦</a>
 </h2>
 <p>过去数十年，中国经济崛起，举世触目。不过，经济发展却有代价，当中最深受影响的群体就是农村的“留守儿童”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160412_vid_animation_china_left_behind_children" target="bbc-mirror">视频动画：中国留守儿童唐宇文的故事</a>
-</h2>
-<p>中国经济发展的同时，数以百万计的人从农村移居到城市，到工厂去打工。不过，他们的孩子却成为农村的“留守儿童”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
