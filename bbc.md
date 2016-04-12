@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160412_vid_animation_china_left_behind_children" target="bbc-mirror">视频动画：中国留守儿童唐宇文的故事</a>
+</h2>
+<p>中国经济发展的同时，数以百万计的人从农村移居到城市，到工厂去打工。不过，他们的孩子却成为农村的“留守儿童”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160412_vid_china_left_behind_children" target="bbc-mirror">中国留守儿童：经济发展的沉重代价</a>
 </h2>
 <p>中国政府现正进行人口普查，尝试找出全国“留守儿童”的确实数字，有估计指全中国约有六千万“留守儿童”。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_china_anger_g7_statement" target="bbc-mirror">中国指责七国集团声明涉及南海东海纠纷</a>
 </h2>
 <p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_india_royal_visit" target="bbc-mirror">剑桥公爵伉俪印度之旅向阵亡军人致敬</a>
+</h2>
+<p>英国剑桥公爵伉俪七天南亚之旅来到印度首都新德里，两人出席了纪念阵亡军人和庆祝女王寿辰的活动。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台人被遣送至中国：马英九要求尽速放人</a>
 </h2>
 <p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_obama_libya" target="bbc-mirror">奥巴马承认美对卡扎菲后利比亚缺乏准备</a>
-</h2>
-<p>美国总统奥巴马说，对于推翻利比亚领导人卡扎菲之后的后续工作缺乏准备，这是他在总统任期内犯下的“最糟糕的错误”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_canada_indigenous_suicide" target="bbc-mirror">加拿大原住民部落频发自杀而进入紧急状态</a>
-</h2>
-<p>由于有十多人同一天试图自杀，一个位于加拿大北部的原住民部落宣布进入紧急状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
