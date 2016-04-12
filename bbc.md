@@ -63,7 +63,7 @@
 </h2>
 <p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_vid_china_left_behind_children_zhan_jiayue" target="bbc-mirror">中国留守儿童：与祖父母留在农村的詹嘉悦</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>联合国世界粮食计划署说，那里的粮食价格过高，且居民家里和商店里的粮食储备正在锐减。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_trump_children_voting" target="bbc-mirror">未及时登记 特朗普两孩子无缘纽约初选投票</a>
 </h2>
