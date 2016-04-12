@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160412/t12db-dailymail/" target="nyt-mirror">英国《每日邮报》有意收购雅虎资产</a>
+</h2>
+<p>《每日邮报》确认正和其他投资者就收购雅虎资产进行洽谈，但表示谈判处在非常早期的阶段，尚不确定会否达成任何交易。雅虎于今年2月宣布考虑出售核心业务。                Ramin Rahimian for The New York Times                雅虎首席执行官玛丽莎·梅耶尔。                伦敦——英国报纸及新闻网站《每日邮报》(The Daily Mail)周一确认，它已经和其他投资者就收购雅虎资产展开商谈。在有意收购雅虎核心资产的买家提交第一轮报价的最后期限结束一周前，该媒体公司宣布了这一消息。“考虑到每日邮报网站和‘每日精英’(Eli...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160412/c12db-gategroup/" target="nyt-mirror">海航拟斥资95亿元收购瑞士航空服务商</a>
 </h2>
 <p>瑞士航空服务供应商Gategroup Holding周一表示，中国的海航集团已提出以14亿瑞士法郎的价格收购该公司。交易若达成，预计将大幅扩张海航的全球影响力。                Arnd Wiegmann/Reuters                Gategroup的董事会一致建议股东接受海航集团的收购要约。                伦敦——瑞士航空配餐及服务供应商Gategroup Holding周一表示，中国的海航集团提出以14亿瑞士法郎（约合95亿元人民币）的价格收购该公司。该交易将扩大海航集团在全球航空服务业中的实力。海航集团属于民营企业，1993年成立时是一家...</p>
@@ -38,7 +44,7 @@
 </h2>
 <p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12taiwan/" target="nyt-mirror">肯尼亚向大陆遣送台湾人，台方：大陆非法掳人</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160411/c11britain/" target="nyt-mirror">英国首相卡梅伦公布纳税信息回应“巴拿马文件”</a>
 </h2>
 <p>卡梅伦的父亲被曝光曾是一家离岸信托公司的董事，引发舆论哗然。卡梅伦的迟缓应对加剧了公众质疑，数千人示威要求其辞职。周日他公布自己的纳税信息，并承认处理失策。                Pool photo by Wpa                英国首相戴维·卡梅伦上周六在伦敦的一个保守党集会上讲话，承认在涉及他财务状况的问题上处理不当，并坚称责任在于自己。                伦敦——英国首相戴维·卡梅伦(David Cameron)承认，在回应自己继承父亲财产的问题时，他表现得一塌糊涂。周日，他公布了自己过去六年纳税申报单的信息。卡梅伦的父亲曾在海外拥有一家投资公司。“巴...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160411/c11lama/" target="nyt-mirror">当达赖喇嘛和孩子们聊天时，他聊些什么</a>
-</h2>
-<p>达赖喇嘛上周在新德里的美国大使馆学校发表演讲。面对孩子们，81岁的达赖时而风趣，时而严肃，时而感人。他会模仿老态龙钟的猫，也会批评伊斯兰教法和中国的强硬派。                                周五，达赖喇嘛在新德里美国大使馆学校向学生发表演讲。                新德里——周五，新德里美国大使馆学校(American Embassy School)的学生涌入学校礼堂，欢迎一位不同寻常的访客：将在今夏迎来81岁生日的十四世达赖喇嘛。在地上坐好后，他们抬头凝视着这位佛教领袖。后者脱稿演讲了一小时四十分钟。该校的学生中包括《纽约时报》南亚分社社长埃伦·巴里(E...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
