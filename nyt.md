@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160412/c12diplo/" target="nyt-mirror">克里历史性访问广岛，为奥巴马打前站？</a>
+</h2>
+<p>克里是迄今访问广岛核爆地的级别最高的美政府官员，引发奥巴马是否会在G7峰会期间造访广岛的猜测。克里未就原子弹轰炸道歉。G7官员不点名批评中国加剧地区紧张局势。                Pool photo by Jonathan Ernst                周一，美国国务卿约翰·克里（左中）与日本外相岸田文雄在广岛和平纪念公园。                日本广岛——本周一，美国国务卿约翰·克里(John Kerry)在广岛参加了一个仪式，纪念71年前美国原子弹轰炸的遇难者。在二战中破坏性最强的军事行动当中，广岛是打击目标之一，而克里是迄今访问这里的级别最高的美国政府官...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160412/tc12treeoflife/" target="nyt-mirror">科学家发布新的“生命之树”（英文）</a>
 </h2>
 <p>一个科学家团队发布了全新的“生命之树”，图列出所有生物的进化，重新诠释了达尔文的理论。研究发现，细菌在生命分支中占据重要地位。（中文网欢迎读者试译本文。）                    Jill Banfield/UC Berkeley, Laura Hug/University of Waterloo                    研究人员在周一发布了新的生命树。它展示出，地球上的生物多样性许多来自于细菌。                    摘要：一个科学家团队发布了全新的“生命之树”，图列出所有生物的进化，重新诠释了达尔文在《物种起源》中提出的理论。研究发现，细菌在生命...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160411/c11chinasea/" target="nyt-mirror">惊魂航程：被救船员回忆中国印尼南海交锋</a>
 </h2>
 <p>上月，印尼欲扣押一艘闯入争议海域的中国渔船，中国海警强势干预，带回渔船及一名船员。这名“幸运儿”回忆了这段惊心动魄的航程。近年来中国渔船与东盟邻国摩擦不断。                Yufan Huang/The New York Times                上月，中国海岸警卫队营救了一艘由印尼当局扣押的渔船。                                    Darren Whiteside/Reuters                    上月，印度尼西亚外交部长列特诺‧马尔苏迪。印尼和其他东盟国家对进入他国领域的中国船只感到不满。       ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160410/c10fedoroff/" target="nyt-mirror">用转基因蚊子对抗兹卡面临重重阻力</a>
-</h2>
-<p>经基因改造的蚊子可能是对抗兹卡最大的希望，但对于投放这种转基因生物，公众存在担忧，各国监管规则也不尽相同，短时间内恐难实现。                Victor Moriyama/Getty Images                今年2月，经过基因改造的蚊子投放在巴西的皮拉西卡巴。                经过基因改造的蚊子有理由被媒体关注和报道：在控制蚊媒传播的兹卡病毒方面，它们可能是我们最大的希望。美国食品与药品管理局(Food and Drug Administration)发布了这些蚊子不会带来重大环境影响的初步调研结果，正在就一项在佛罗里达群岛进行实地测试的计划征...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
