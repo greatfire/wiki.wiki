@@ -21,13 +21,13 @@
 </h2>
 <p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_child_suicide_bombings" target="bbc-mirror">西非儿童自杀炸弹袭击激增令人担忧</a>
 </h2>
 <p>过去一年，西非博科圣地（Boko Hara)儿童自杀炸弹袭击激增11倍, 有些儿童只有8岁，大多数是女孩子。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_belgium_attack_suspects" target="bbc-mirror">布鲁塞尔恐袭：又有两人被控“恐怖谋杀”</a>
 </h2>
