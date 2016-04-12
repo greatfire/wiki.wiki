@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">台陆委会：肯尼亚涉案判无罪台湾人现正拘留于北京</a>
+</h2>
+<p>台湾行政院大陆委员会周一晚间证实在肯尼亚获判无罪的八名台湾人，目前被拘留在北京海淀区看守所，并强调不接受中国外交部发言人陆慷对此事件“一个中国”的发言。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_iraq_fallujah_hunger" target="bbc-mirror">联合国：被困伊拉克城市法鲁贾面临饥荒</a>
 </h2>
 <p>联合国世界粮食计划署说，那里的粮食价格过高，且居民家里和商店里的粮食储备正在锐减。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/04/160411_bbc_identity" target="bbc-mirror">BBC大论坛：你是什么身份？</a>
 </h2>
 <p>在全球化、信息化、人际联系越来越紧密的当今世界，你感觉到自己的身份在改变吗? “你是哪里人？”这个问题该如何作答。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_taiwan_hk_suspects" target="bbc-mirror">香港水泥封尸案涉嫌人将被台湾当局遣返</a>
-</h2>
-<p>四名香港居民因为涉及荃湾水泥封尸案而被台湾注销签证，并将遣返香港，其中一名女子先前甚至要求台湾警方保护。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

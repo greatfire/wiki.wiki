@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">别迷信虎妈的成功学</a>
+</h2>
+<p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12taiwan/" target="nyt-mirror">肯尼亚向大陆遣送台湾人，台方：大陆非法掳人</a>
 </h2>
 <p>八名在肯尼亚受欺诈审判的台湾人被驱逐回中国大陆，台湾官方指责大陆阻止当事人返台，称之为“非法掳人”，呼吁肯尼亚政府确保同案台湾人返台。肯尼亚未与台湾建交。                Ritchie B. Tongo/European Pressphoto Agency                台湾当选总统蔡英文（左）与现任领导人马英九（右）上个月在台北。马英九寻求与大陆维系密切的经济联系，但蔡英文已经表示，她会更加谨慎。                香港——八名在肯尼亚遭受欺诈审判的台湾人被驱逐回中国大陆之后，本周一，台湾政府对北京提出了批评。4月5日，有37名被控电信欺诈、非法入...</p>
@@ -141,12 +147,6 @@
 <p>调查还发现，除了依赖伊斯兰国的极端主义者，恐袭策划者似乎还会依赖当地的犯罪网络，他们的行动层级比此前认为的更加复杂。英德等国也被认为有遭ISIS袭击的危险。                Nicolas Maeterlinck/Agence France-Presse — Getty Images                上周六，调查人员继续在布鲁塞尔搜集材料，这是对巴黎和布鲁塞尔恐怖袭击的调查的一部分。                布鲁塞尔——比利时当局周日宣布，3月22日在布鲁塞尔引爆炸弹的袭击者，起初打算在法国发动恐怖袭击。这一消息提醒我们，情报部门和警方仍然有待全盘了解伊斯兰国...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160410/t10byeidol/" target="nyt-mirror">《美国偶像》因网络民主而成，也因它而败</a>
-</h2>
-<p>2002年《美国偶像》初次登场之时，让公众通过手机投票是非常激进的举动。这个节目声称，正是它教会了美国人怎么发送短信。上周，这个节目被互联网的广泛民主推向尽头。                Fox Broadcasting                第一季《美国偶像》的获胜者凯利·克拉克森（中）与贾斯汀·加里尼（后）及尼基·麦克基宾（右前）。                                    Michael Becker/Fox                    安德鲁·加西亚在2010年的《美国偶像》中表演，他已经拥有网络粉丝的基础。              ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
