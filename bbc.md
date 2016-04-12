@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_belgium_attack_suspects" target="bbc-mirror">布鲁塞尔恐袭：又有两人被控“恐怖谋杀”</a>
+</h2>
+<p>3月22日布鲁塞尔恐怖袭击案又有两人因“恐怖谋杀”罪名被起诉。比利时检方确认，这二人为斯梅尔·F（Smail F）和易卜拉欣·F（Ibrahim F）。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160412_fooc_spanish_siesta" target="bbc-mirror">记者来鸿：把午睡习惯扫进历史垃圾堆？</a>
 </h2>
 <p>中午不睡、下午崩溃？和中国人一样，西班牙人也爱午间小憩。现代社会，这是不是有点过时？改革了，会不会丢掉慢生活的魅力？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_hk_demosisto_bank" target="bbc-mirror">“香港众志”暂用账户被取消存款功能</a>
 </h2>
 <p>香港学运人士黄之锋等人组成的“香港众志”传出其暂用银行账户被取消存款功能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_baby_murder_jailed" target="bbc-mirror">英国年轻母亲谋杀自己女儿被判终身监禁</a>
-</h2>
-<p>伯明翰刑事法院经过6个星期的庭审认定，凯瑟琳·史密斯（Kathryn Smith）在2014年5月踩踏艾伊希亚·史密斯（Ayeeshia Jane Smith）致死，谋杀罪名成立。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
