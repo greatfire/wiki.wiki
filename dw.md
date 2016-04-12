@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUCR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储官员呼吁加息需谨慎</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，美国央行美联储的领导层认为，应该奉行谨慎的
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%93%E5%AE%B6%E8%AF%84%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF/a-18924241">加息政策。</a>美联储费城分支机构主席哈克(Patrick Harker)本周二（4月12日）表示，从原则上来说他支持在经济复苏的情况下继续加息。他说："在经济增长持续的背景下，我支持继续推进正常化的进程。"但是，美联储应该等到价格上涨幅度更高的时候再有所行动。哈克指出，美联储在今年内仍可能分三次调整利息。这取决于2015年第四季度和今年第一季度的微弱增幅是例外还是常态。</p>
+<p>
+哈克认为，美联储每次召开会议的时候都有可能调整利率。但中国经济放缓以及美元汇率走高都有可能威胁到他预测结果的准确性。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19182331/19107265" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19107265_401,00.jpg" alt="USA, Gebäude der Federal Reserve Bank in Washington DC" title="会议记录显示，美联储内部对下次加息的合理时间尚存在争议。"></a>
+<p>会议记录显示，美联储内部对下次加息的合理时间尚存在争议。</p>
+</div> <p>
+美联储的目标是让经济达到2%左右的通货膨胀率。过去，该经济指标一直明显低于这一水平。去年12月，美联储推出了几乎是十年来的首次
+<a href="http://dw.com/zh/%E7%BE%8E%E8%81%94%E5%82%A8%E8%BF%9110%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%8A%A0%E6%81%AF/a-18923336">加息措施。</a>从此以后，它向商业银行放款的利率就维持在0.25%到0.5%之间。</p>
+<p>
+专家们正在猜测，美联储下一步会选择何时加息。许多人认为可能是2016年年中或年底。外界估计它不太可能在今年4月26日至27日的会议上宣布加息。今年3月的会议记录显示，美联储内部对下次加息的
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF-%E8%80%81%E5%A4%A7%E8%80%81%E4%BA%8C%E5%8A%BF%E5%A4%B4%E5%B7%B2%E5%8F%98/a-18924203">合理时间</a>尚存在争议。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ITV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被告德国主持人暂停节目</a>
 </h2>
 <p>
@@ -867,68 +895,6 @@ C.奢侈品类，例如名表、珠宝首饰、箱包的税率上调至60%左右
 周一（4月11日）美国国务卿克里和其他出席会议的外长们到访广岛和平纪念馆。克里成为亲临该地的最高级美国官员。一名美国高官此前一天曾表示，克里周一访问日本广岛和平纪念馆时不会为美国二战时向日本投掷原子弹道歉。克里在G7外长会议间隙与英国、加拿大、法国、德国、意大利及日本外长一同访问该纪念馆。</p>
 <p>
 G7年度领导人峰会将在5月日本的三重县志摩市举行。今年峰会的东道主为日本。此外，七国集团还包括美国、英国、法国、德国、意大利和加拿大。</p>
-<p>
-<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISsX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前双学成立新政团出选立法会 与伞兵本土派争票源</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上月，黄之锋宣布学民思潮停止运作，已事先张扬会成立新政团，香港众志(Demosistō)周日（10日）举行记者会，宣布这个由"双学"前成员牵头的政党正式成立。前学联秘书长罗冠聪担任党主席，黄之锋出任秘书长，前学民思潮成员周庭与黎汶洛，则为副秘书长与副主席。较为令人意外，是公开力撑金像奖最佳电影《十年》为香港宣言的演艺学院电影电视学院院长舒琪，亦加入该党出任常委，其余成员包括教师吴美兰及融乐会前总干事王惠芬。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%84%E4%B9%8B%E9%94%8B%E7%AD%B9%E6%96%B0%E5%85%9A%E9%81%87%E9%98%BB-%E7%94%B3%E8%AF%B7%E5%B8%90%E6%88%B7%E9%81%AD%E6%8B%92/a-19167403" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">黄之锋筹新党遇阻 申请帐户遭拒</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法新社消息，汇丰银行拒绝给"学民思潮"召集人黄之锋开用来筹组新党的联名帐户，也没有批准他开个人帐户的申请。黄之锋指责银行进行"政治审查"。 (06.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AD%A6%E6%B0%91%E6%80%9D%E6%BD%AE%E5%81%9C%E6%AD%A2%E8%BF%90%E4%BD%9C-%E6%96%B0%E6%94%BF%E5%9B%A2%E5%B0%9A%E5%AD%98%E6%94%BF%E6%B2%BB%E8%83%BD%E9%87%8F/a-19130850" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">学民思潮停止运作 新政团尚存政治能量？ </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>曾带领反对国民教育和占中运动的学民思潮，周日宣布停止运作，结束该学运组织极为活跃的五年历史。学民成员将会分道扬镳，一方面成立新学生组织，而召集人黄之锋等核心成员则筹组新参政团体，直指9月立法会选举。 (21.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%84%E4%B9%8B%E9%94%8B%E5%81%9A%E5%A5%BD%E8%BF%9B%E7%9B%91%E7%8B%B1%E7%9A%84%E5%87%86%E5%A4%87/a-18934649" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">黄之锋：做好进监狱的准备</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港雨伞运动的学生领袖，“学民思潮”召集人黄之锋本周二说，他已做好明年可能入狱的准备。黄之锋面临多项指控。 (22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>香港众志成立 推动公投自决</strong></p>
-<p>
-香港众志在宣言中，提出民主自决，以直接行动策动公投和非暴力抗争，推动政经自主。政党会以香港为本位，以抗衡中共和资本霸权，实践民主治港的理想愿景。对于近日港独的声音，罗冠聪不认为目前港独可行，但计划十年内推动公投，决定2047年后香港的前途。黄之锋则认为，自决运动不能一步登天，引国际社会关注，争取民间与官方的认同，才能促成其事。</p>
-<p>
-他们又提出制定《香港约章》，推动社会变革，争取港人在主权问题的自决权利，同时设立公民提案，由市民就各种诉求和议题发声，取得联署支持后，会在立法会提出动议。至诉今年9月的立法会选举，香港众志已考虑循两个地区出战直选，包括由罗冠聪及舒琪出选香港岛，黎汶洛出选九龙东。他们预计，需要至少200万选举经费，将向公众筹募资金。</p>
-<p>
-<strong>伞兵组成联盟出战立法会选举</strong></p>
-<p>
-同日，因佔中而衍生的伞后组织青年新政，宣布与另外五个伞后组织结盟，参与9月的立法会选举。伞兵们继去年进佔区议会版图后，再剑指立法会，他们以"香港民族、前途自决"为竞选纲领。虽然路线与香港众志相近，但伞兵计划在2021年推动公投自决，较香港众志提出还要早。而他们计划派人出选九龙东、九龙西、新界西和香港岛，其中两区会与香港众志"撞区"，会否与其他泛民主派协调，伞兵联盟只表示，愿意与政治理念相近的组织讨论，而香港众志则称持开放态度。</p>
-<p>
-<strong>本土伞倾学界齐参选 泛民选战更乱</strong></p>
-<p>
-此前，热血公民及本土民主前线等本土派別，亦已表明会派员出选9月立法会选举。纵使在"本土"、"自决"派別涌现出战立法会选举情况下，各组织仍称不影响选举部署，未有协作考虑。若互不协调的情况下，泛民主派选举形势更为陷於混战，皆因立法会地区直选以比例代表制选举，各派随时分薄票源，导致得票多、议席少的情况，令建制派渔人得利。</p>
-<p>
-据《明报》报道，香港中文大学政治与行政学系高级讲师蔡子强认为，本土派出选对激进泛民政党，如社民连和人民力量的挑战最大，因为本土派、学界与激进泛民票源重叠程度很高。面对本土新政团势头掀起，社民连与人民力量调整选举策略，宣布合组名单出选立法会，有別以往做法。</p>
-<p>
-据香港电台报道，香港大学政治与公共行政学系教授陈祖为认为，有提出港独的组织成立，或吸引青年人出来投票，影响到传统泛民选情，也可能令传统泛民被迫强调本土，政制争论焦点转移至香港主权和自治问题。然而，民主党立法会议员何俊仁认为，提出自决论的团体可能令泛民碎片化和割裂，令市民质疑和疏离民主派，有利建制选情。</p>
 <p>
 <br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
