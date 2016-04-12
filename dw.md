@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ITvY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前民德国安部档案馆将关闭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）怎样处理前民德国家安全部遗留下的秘密文档从来就是一个极富争议的话题。当时还从未有一个情报机构的遗留文件走入公众的视野，受到社会的评判。两德统一后最初的几个月里，也有人试图阻止将当年的秘密文档公布于众。东德当年的肇事者已开始销毁文件；而民权人士则及时冲击并占领了秘密文件中心，因此这些文件得以免遭更大不幸。</p>
+<p>
+本周二（4月12日），联邦议院委托的一个专家小组作出建议，将这个存在了25年之久的文献档案馆逐渐合并进联邦图书馆，而合并过程将在下届政府任期结束前完成。这些年来，档案馆接待了大量的受害者查看自己的档案，但数据也显示，查看档案的申请一直在下降。</p>
+<p>
+1991年成立了"施塔西档案机构"，也就是前国安部秘密文件阅览馆。该馆的首任主任便是现任德国总统高克。从1991年至2000年高克接受联邦议院的委托担任"前德意志民主共和国国安部文档联邦专员"。之前高克在民德的最后一届人民议会里担任一个特别委员会的主席，负责国家安全部的解散事宜。</p>
+<p>
+如果按照时任联邦总理、也被称为"统一总理"的科尔的意愿，国安部的秘密文件将永久性封存下去。这倒不一定是出于政治或个人原因，而是同西德对法律理解的传统一脉相承，即如此重量级的国家秘密文件必须封存而不能公开。但当年的民德民权人士，尤其是那些统一社会党（SED）独裁统治的受害者则坚持认为，这些文件必须重见天日。</p>
+<p>
+1992年高克在柏林行政法院再胜一案，法官裁决，为他的机构而颁布的新法律比现行联邦德国有关数据保护的法律享有更高的地位。在这一法律基础上，人们阅读有关自身的秘密文档的门槛大大降低。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19181284/19178585" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19178585_401,00.jpg" alt="Bildkombi Stasi-Unterlagen-Behörde" title="秘密文件档案馆的3名主任高克、Marianne Birthler和Roland Jahn（从右至左）"></a>
+<p>秘密文件档案馆的3名主任高克、Marianne Birthler和Roland Jahn（从右至左）</p>
+</div> 
+<p>
+总体而言，国安部秘密文件机构成立25年来取得的成就受到公认，它为东欧许多国家，甚至拉美以及中东地区怎样走出本国独裁统治的历史阴影，树立了榜样。使用文档提供的证据可以将当年的肇事者捉拿归案，还历史公正；受害者也拿出证据证实自己受到政治迫害并影响职业生涯。它也为受害者进行资金赔偿提供了线索。</p>
+<p>
+将以往的秘密文件存档、研究以及公开这些文件，犹如一场对个人和社会进行"平反"的综合项目。即便在当年的民主德国，除了几十万直接或间接为情报部门效力的人外，拒绝同国安部进行合作的人士也大有人在。将这一事实揭示给公众也是秘密文件机构的重要任务。</p>
+<p>
+重大揭露的时代早已成为历史。高克的继任们更将工作的重点聚焦在独裁统治的研究方面。今后，有关的研究将在重新整合的机构里继续下去。</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ITmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州警方对难民营展开大搜查行动</a>
 </h2>
 <p>
@@ -204,7 +239,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总统将德国主持人告上法庭</a>
 </h2>
@@ -867,87 +902,6 @@ Edkin说，作为香港人，应该为 ICIJ 的调查结果觉得心惊。香港
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IP56?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汽车制造商 “看上去很美“</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）全德国登记在册的车辆有4400万辆，也就是平均每两个德国人拥有一辆汽车。"德国汽车市场的需求主要来自替换需求，这个数量大约在每年300万辆"，德国杜伊斯堡-埃森大学汽车研究所（Car-Institut）所长杜登霍费尔（Ferdinand Dudenhöffer）指出。</p>
-<p>
-尽管如此，多年以来德国汽车市场一直都是供过于求的局面。为了弥合这一差距，汽车制造商绞尽脑汁想出了不少策略：他们自己去给汽车登记，再把它们拨给下面的经销商作为"临时牌照车"（Tageszulassung）降价出售。这就相当于从自己手里购买自己的汽车，然后再转手卖给顾客--这其中的折扣幅度最多能达到25%。</p>
-<p>
-<b>三分之一的新车买主是车行</b></p>
-<p>
-在德国登记的新车执照中，超过30%都是车行自行登记的。这是杜伊斯堡-埃森大学汽车研究所一项最新调查研究的结果。"汽车企业希望以此来充分利用其产能。因为生产线停滞所造成的代价要远远高于25%的折扣"，杜登霍费尔这样解释汽车制造商这一看起来"赔本"的买卖背后的动机。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%96%B0%E8%BD%A6%E4%B9%B0%E4%B8%BB%E5%B9%B3%E5%9D%87%E8%BF%87%E5%8D%8A%E7%99%BE/a-18934629" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国新车买主平均过半百</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“汽车王国”德国的购车族喜欢买二手车多于新车的趋势在2015得到继续。买新车的人的岁数略有上升。 (03.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A6%82%E4%BD%95%E6%88%90%E4%B8%BA%E8%BD%A6%E8%BF%B7%E5%A4%A9%E5%A0%82%E9%87%8C%E7%9A%84%E6%9C%89%E8%BD%A6%E6%97%8F/a-18826123" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">如何成为“车迷天堂”里的“有车族”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>说起德国什么最棒，那汽车的排名还是应该在足球和啤酒香肠之前。在这个“车迷天堂”，拥有一辆自己的汽车能让生活质量大幅度提高。如何在德国能成为“有车一族”，又要注意躲避怎样的陷阱呢？ (07.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%92%9F%E6%83%85%E8%B6%8A%E9%87%8E-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%96%9C%E6%AC%A2%E7%94%B5%E5%8A%A8/a-18899149" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国人钟情越野 中国人喜欢电动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>越野车在德国颇受青睐，每5辆汽车中就有一辆是越野车。但是在中国，汽车的流行趋势则完全不同。
-(07.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2014%E5%B9%B4%E5%BE%B7%E5%9B%BD%E8%BD%A6%E8%B4%BC%E7%9A%84%E6%9C%80%E7%88%B1/a-18780870" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2014年德国车贼的最爱</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据德国保险行业联合会的调查统计，2014年全德境内汽车偷盗案件总数同比少了5%。换言之，车贼下手次数少了，不过“眼光”更高了。 (14.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>但由于降价出售会导致利润减少，人们还是不禁要问，为什么汽车厂商不能干脆压缩产能呢？杜登霍费尔在接受德国之声记者采访时指出，这是因为汽车企业都希望维持自己的市场占有率，并且向自己的股东证明业绩："所以大家都在假装成功。"</p>
-<p>
-这场降价大战最初主要是由大众汽车引发的。在捷克出产的斯柯达汽车是大众旗下的品牌，它的质量和技术其实和在沃尔夫斯堡出产的其它大众品牌是一样的，只不过斯柯达汽车相比之下价格要实惠许多。这就迫使大众品牌的汽车也打折促销。杜登霍费尔将这一现象称作"集团内部的自相残杀"。</p>
-<p>
-<b>危险的从众心理</b></p>
-<p>
-当作为市场领头羊的大众汽车面对旗下各品牌之间的内部竞争采取了降价策略之后，那么顾客们当然会敦促其他汽车制造商也下调价格。"如果所有人都朝着一个方向跑，就会产生一种旅鼠效应（Lemmings Effect）"，杜登霍费尔解释道。</p>
-<p>
-所谓旅鼠效应，就是指大量旅鼠聚集在一起之后，开始焦躁不安，然后它们会突然间盲目地向同一个方向进发，一起浩浩荡荡地冲向海边，跳入海水中。与这些恐慌迷茫的小动物类似，汽车业的降价大战也会把一些汽车制造商带向破产的深渊。目前，由于在海外市场业绩良好，德国国内价格战引起的消极后果还能多少得到抵消，所以汽车制造商的股东们还对此睁一只眼闭一只眼。由于中国市场的繁荣，德国汽车在全球的销量得以猛增。"2000年，我们的全球销量还在5000万左右，现在已经有8000万了"，杜登霍费尔说。尽管增长速度已经放缓，但是市场的发展趋势仍然在走上坡路。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19162656/19126430" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19126430_404,00.jpg" alt="Deutschland Urteil im Prozess gegen ehemalige Porsche-Vorstände Wendelin Wiedeking" title="保时捷前总裁魏德金的信条：宁愿减产，也不掉价！"></a>
-<p>保时捷前总裁魏德金的信条：宁愿减产，也不掉价！</p>
-</div>
-<p>然而全球销量的增长不能长久地平衡德国国内新车市场的弱势。因此早晚有一天，汽车制造商都必须对自己粉饰业绩数字的做法加以反省。杜登霍费尔回忆起在魏德金（Wendelin Wiedeking）领导下的保时捷在那个时代所坚持的商业秘籍，当然是在这家跑车制造商被大众吞并之前："魏德金总是能够在不参与价格战的前提下还能在市场的动荡中屹立不倒。"</p>
-<p>
-其实这个秘籍很简单：在需求减弱的时候，就减少保时捷的产量，售价仍然保持不菲。"保时捷并非自己完成全部的制造工序，他们当时与业内顶尖水平的生产服务商合作"，杜登霍费尔说。这就是产能的灵活性。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
