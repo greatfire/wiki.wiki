@@ -51,7 +51,7 @@
 </h2>
 <p>在拉美甚至美国快速散播、造成婴儿严重畸形的兹卡病毒，目前不但无药可医，也没有预防的疫苗，那要如何防范？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160412_coc_china_officer_willingly_demoted_" target="bbc-mirror">大家谈中国：“局长请辞干科员”的正常与不正常</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>3月22日布鲁塞尔恐怖袭击案又有两人因“恐怖谋杀”罪名被起诉。比利时检方确认，这二人为斯梅尔·F（Smail F）和易卜拉欣·F（Ibrahim F）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160412_fooc_spanish_siesta" target="bbc-mirror">记者来鸿：把午睡习惯扫进历史垃圾堆？</a>
 </h2>
