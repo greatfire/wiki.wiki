@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12taiwan/" target="nyt-mirror">肯尼亚向大陆遣送台湾人，台方：大陆非法掳人</a>
+</h2>
+<p>八名在肯尼亚受欺诈审判的台湾人被驱逐回中国大陆，台湾官方指责大陆阻止当事人返台，称之为“非法掳人”，呼吁肯尼亚政府确保同案台湾人返台。肯尼亚未与台湾建交。                Ritchie B. Tongo/European Pressphoto Agency                台湾当选总统蔡英文（左）与现任领导人马英九（右）上个月在台北。马英九寻求与大陆维系密切的经济联系，但蔡英文已经表示，她会更加谨慎。                香港——八名在肯尼亚遭受欺诈审判的台湾人被驱逐回中国大陆之后，本周一，台湾政府对北京提出了批评。4月5日，有37名被控电信欺诈、非法入...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160411/cc11fisherman/" target="nyt-mirror">口述实录：张德仁南海历险记</a>
 </h2>
 <p>张德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/film-tv/20160410/t10byeidol/" target="nyt-mirror">《美国偶像》因网络民主而成，也因它而败</a>
 </h2>
 <p>2002年《美国偶像》初次登场之时，让公众通过手机投票是非常激进的举动。这个节目声称，正是它教会了美国人怎么发送短信。上周，这个节目被互联网的广泛民主推向尽头。                Fox Broadcasting                第一季《美国偶像》的获胜者凯利·克拉克森（中）与贾斯汀·加里尼（后）及尼基·麦克基宾（右前）。                                    Michael Becker/Fox                    安德鲁·加西亚在2010年的《美国偶像》中表演，他已经拥有网络粉丝的基础。              ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160410/t10limbo/" target="nyt-mirror">如果你家里有一幅德国纳粹抢来的画</a>
-</h2>
-<p>每当作者经过家里的这幅画，想到那些可能把指纹留在这幅画上面的德国纳粹，想到这可能是靠屠杀抢来的画作，都忍不住头皮发麻。于是，他开始调查这幅画的来历和故事。                Sotheby's                Jan Steen的画作。                                    Rob C. Croes/Anefo, via Nationaal Archief                    德国纳粹收藏家与战争投机商德克·曼腾(Dirk Menten)。                                        ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
