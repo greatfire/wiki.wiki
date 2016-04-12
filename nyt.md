@@ -32,7 +32,7 @@
 </h2>
 <p>瑞士航空服务供应商Gategroup Holding周一表示，中国的海航集团已提出以14亿瑞士法郎的价格收购该公司。交易若达成，预计将大幅扩张海航的全球影响力。                Arnd Wiegmann/Reuters                Gategroup的董事会一致建议股东接受海航集团的收购要约。                伦敦——瑞士航空配餐及服务供应商Gategroup Holding周一表示，中国的海航集团提出以14亿瑞士法郎（约合95亿元人民币）的价格收购该公司。该交易将扩大海航集团在全球航空服务业中的实力。海航集团属于民营企业，1993年成立时是一家...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">别迷信虎妈的成功学</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>张德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12chinatrans/" target="nyt-mirror">中国跨性别就业歧视第一案启动仲裁</a>
 </h2>
