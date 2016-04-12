@@ -45,7 +45,7 @@
 </h2>
 <p>英国财相和反对党领袖相继公布自己的税单。在英国，一场公务员是否需要公布税单的讨论正在展开。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_lee_family_spat" target="bbc-mirror">李家兄妹争吵引发新加坡反思纪念李光耀</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>香港学运人士黄之锋等人组成的“香港众志”传出其暂用银行账户被取消存款功能。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_baby_murder_jailed" target="bbc-mirror">英国年轻母亲谋杀自己女儿被判终身监禁</a>
 </h2>
