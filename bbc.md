@@ -21,7 +21,7 @@
 </h2>
 <p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_child_suicide_bombings" target="bbc-mirror">西非儿童自杀炸弹袭击激增令人担忧</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中午不睡、下午崩溃？和中国人一样，西班牙人也爱午间小憩。现代社会，这是不是有点过时？改革了，会不会丢掉慢生活的魅力？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_taiwan_hk_suspects_arrests" target="bbc-mirror">香港水泥封尸案：逃台嫌疑人被遣返</a>
 </h2>
