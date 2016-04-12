@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160412/c12db-gategroup/" target="nyt-mirror">海航拟斥资95亿元收购瑞士航空服务商</a>
+</h2>
+<p>瑞士航空服务供应商Gategroup Holding周一表示，中国的海航集团已提出以14亿瑞士法郎的价格收购该公司。交易若达成，预计将大幅扩张海航的全球影响力。                Arnd Wiegmann/Reuters                Gategroup的董事会一致建议股东接受海航集团的收购要约。                伦敦——瑞士航空配餐及服务供应商Gategroup Holding周一表示，中国的海航集团提出以14亿瑞士法郎（约合95亿元人民币）的价格收购该公司。该交易将扩大海航集团在全球航空服务业中的实力。海航集团属于民营企业，1993年成立时是一家...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">别迷信虎妈的成功学</a>
 </h2>
 <p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160411/c11lama/" target="nyt-mirror">当达赖喇嘛和孩子们聊天时，他聊些什么</a>
 </h2>
 <p>达赖喇嘛上周在新德里的美国大使馆学校发表演讲。面对孩子们，81岁的达赖时而风趣，时而严肃，时而感人。他会模仿老态龙钟的猫，也会批评伊斯兰教法和中国的强硬派。                                周五，达赖喇嘛在新德里美国大使馆学校向学生发表演讲。                新德里——周五，新德里美国大使馆学校(American Embassy School)的学生涌入学校礼堂，欢迎一位不同寻常的访客：将在今夏迎来81岁生日的十四世达赖喇嘛。在地上坐好后，他们抬头凝视着这位佛教领袖。后者脱稿演讲了一小时四十分钟。该校的学生中包括《纽约时报》南亚分社社长埃伦·巴里(E...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160411/c11brussels/" target="nyt-mirror">调查称布鲁塞尔恐袭嫌犯原计划袭击法国</a>
-</h2>
-<p>调查还发现，除了依赖伊斯兰国的极端主义者，恐袭策划者似乎还会依赖当地的犯罪网络，他们的行动层级比此前认为的更加复杂。英德等国也被认为有遭ISIS袭击的危险。                Nicolas Maeterlinck/Agence France-Presse — Getty Images                上周六，调查人员继续在布鲁塞尔搜集材料，这是对巴黎和布鲁塞尔恐怖袭击的调查的一部分。                布鲁塞尔——比利时当局周日宣布，3月22日在布鲁塞尔引爆炸弹的袭击者，起初打算在法国发动恐怖袭击。这一消息提醒我们，情报部门和警方仍然有待全盘了解伊斯兰国...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

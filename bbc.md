@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">肯尼亚案：台湾外交部称再有37人将被带往中国</a>
+</h2>
+<p>台湾外交部周二表示，在肯尼亚涉入另一起电信诈骗案的22名台湾人，与上周五被带往北京的八名台湾人涉及同案获判无罪的15人，都被强行带往机场准备前往中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">台陆委会：肯尼亚涉案判无罪台湾人现正拘留于北京</a>
 </h2>
 <p>台湾行政院大陆委员会周一晚间证实在肯尼亚获判无罪的八名台湾人，目前被拘留在北京海淀区看守所，并强调不接受中国外交部发言人陆慷对此事件“一个中国”的发言。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>上万钢铁工人周一在德国城市杜伊斯堡街头举行罢工，要求政府有效应对来自中国进口的廉价钢材和保护就业机会。这次罢工是德国全境钢铁工人罢工的一部分，工会称罢工总人数超过45000人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_osborne_corbyn_johnson_tax_returns" target="bbc-mirror">巴拿马文件：奥斯本与科尔宾相继公布税单</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_football" target="bbc-mirror">中国发布足球发展规划    望实现强国梦</a>
 </h2>
 <p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_coc_shendawei_chinese_political_system" target="bbc-mirror">大家谈中国：沈大伟对中国政治制度的估计错了吗？</a>
-</h2>
-<p>美国学者沈大伟这两年颇受关注，不仅沈大伟的文章引起读者的兴趣，一些点评他的文章也同样会吸引人们去浏览。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
