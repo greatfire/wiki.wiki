@@ -21,7 +21,7 @@
 </h2>
 <p>台湾行政院大陆委员会周一晚间证实在肯尼亚获判无罪的八名台湾人，目前被拘留在北京海淀区看守所，并强调不接受中国外交部发言人陆慷对此事件“一个中国”的发言。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_iraq_fallujah_hunger" target="bbc-mirror">联合国：被困伊拉克城市法鲁贾面临饥荒</a>
 </h2>
