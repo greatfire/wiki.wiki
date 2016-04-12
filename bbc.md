@@ -93,7 +93,7 @@
 </h2>
 <p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_india_royal_visit" target="bbc-mirror">剑桥公爵伉俪印度之旅向阵亡军人致敬</a>
 </h2>
