@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160412_press_review_china_football" target="bbc-mirror">英媒：中国力争2050年成为世界足球强国</a>
+</h2>
+<p>路透社周二（4月12日）报道了中国国家发改委最新公布的振兴足球大计。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_water_pollution" target="bbc-mirror">中国水利部：“八成地下水不能饮用”报道解读有误</a>
 </h2>
 <p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_13_koreans_defection" target="bbc-mirror">中国表示十余朝鲜人以合法途径进出中国</a>
 </h2>
 <p>中国表示十多名朝鲜人以合法方式进入并离开中国。此前有报道说，这13名由中国进入韩国的朝鲜人是所谓的脱北者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_tw_baseball_player_wang-jianmin" target="bbc-mirror">观察：王建民带给棒球迷们的欢乐与哀愁</a>
-</h2>
-<p>台湾的职业棒球选手王建民，过去曾创造辉煌纪录，也被台湾球迷视为英雄。36岁的他正准备迎接生涯再次高峰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
