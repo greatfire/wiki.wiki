@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_china_anger_g7_statement" target="bbc-mirror">中国指责七国集团声明涉及南海东海纠纷</a>
+</h2>
+<p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">台陆委会：肯尼亚涉案判无罪台湾人现正拘留于北京</a>
 </h2>
 <p>台湾行政院大陆委员会周一晚间证实在肯尼亚获判无罪的八名台湾人，目前被拘留在北京海淀区看守所，并强调不接受中国外交部发言人陆慷对此事件“一个中国”的发言。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>如何纪念新加坡国父李光耀？李光耀家族内自己人之间的拌嘴，引发新加坡广大民众的关注和探讨。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_hk_demosisto_bank" target="bbc-mirror">“香港众志”暂用账户被取消存款功能</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160411_coc_shendawei_chinese_political_system" target="bbc-mirror">大家谈中国：沈大伟对中国政治制度的估计错了吗？</a>
 </h2>
 <p>美国学者沈大伟这两年颇受关注，不仅沈大伟的文章引起读者的兴趣，一些点评他的文章也同样会吸引人们去浏览。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/interactive/2016/04/160411_bbc_identity" target="bbc-mirror">BBC大论坛：你是什么身份？</a>
-</h2>
-<p>在全球化、信息化、人际联系越来越紧密的当今世界，你感觉到自己的身份在改变吗? “你是哪里人？”这个问题该如何作答。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -32,7 +32,7 @@
 </h2>
 <p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12taiwan/" target="nyt-mirror">肯尼亚向大陆遣送台湾人，台方：大陆非法掳人</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>贵阳的跨性别者C先生向仲裁机构申诉，称慈铭体检认为他“爱穿男装”，是“不健康”的表现，并以此为由将其辞退。专家认为跨性别者在中国遭遇歧视很普遍。                Wang Dasi                C先生（左）和他的律师在贵州省贵阳市的一个仲裁院。他们在当天提出对C先生受到职场歧视一事进行仲裁的要求。                北京——中国南部省份贵州的一个劳动仲裁委员会周一就被称为中国首例跨性别就业歧视案举行了听证会。有关裁定预计将在本月做出，申请仲裁者出生性别为女性，他说，他的前雇主因为他穿男人服装而将自己解雇。中国官方媒体只给出这位28岁当事人的化名是C先...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12spy/" target="nyt-mirror">美国军官被控向中国泄密和通奸</a>
 </h2>
