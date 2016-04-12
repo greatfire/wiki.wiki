@@ -51,7 +51,7 @@
 </h2>
 <p>台湾财政部12日表示，不能容许“主权被矮化”而加入亚投行。中方至今态度坚定，台湾官方则表示将持续争取。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_india_us_agreement" target="bbc-mirror">美印同意共享军事物流供应以抗衡中国</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>当依附在权力之上的腐利被剔除，权力受到监督，没有“油水”可捞了，那些意志不坚定，在干实事上缺乏动力的干部，就有了变为闲职的意愿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_hk_libo_unfortunate" target="bbc-mirror">中联办高官王振民：李波案“非常不幸”</a>
 </h2>
