@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160412_vid_china_left_behind_children" target="bbc-mirror">中国留守儿童：经济发展的沉重代价</a>
+</h2>
+<p>中国政府现正进行人口普查，尝试找出全国“留守儿童”的确实数字，有估计指全中国约有六千万“留守儿童”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_brazil_impeachment_vote_blow_rousseff" target="bbc-mirror">巴西国会弹劾委员会支持弹劾罗塞夫总统</a>
 </h2>
 <p>巴西国会众议院弹劾委员会表决通过支持弹劾总统罗塞夫。众议院预计在4月17日或18日举行的弹劾投票将成为大家关注的焦点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_canada_indigenous_suicide" target="bbc-mirror">加拿大原住民部落频发自杀而进入紧急状态</a>
 </h2>
 <p>由于有十多人同一天试图自杀，一个位于加拿大北部的原住民部落宣布进入紧急状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160411_vd_spacex_rocket" target="bbc-mirror">视频：美SpaceX可回收火箭成功着陆</a>
-</h2>
-<p>美国太空探索技术公司SpaceX经过5次测试，终于在海上成功回收猎鹰9号的第一级火箭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
