@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_brazil_impeachment_vote_blow_rousseff" target="bbc-mirror">巴西国会弹劾委员会支持弹劾罗塞夫总统</a>
+</h2>
+<p>巴西国会众议院弹劾委员会表决通过支持弹劾总统罗塞夫。众议院预计在4月17日或18日举行的弹劾投票将成为大家关注的焦点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_china_anger_g7_statement" target="bbc-mirror">中国指责七国集团声明涉及南海东海纠纷</a>
 </h2>
 <p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160411_vd_spacex_rocket" target="bbc-mirror">视频：美SpaceX可回收火箭成功着陆</a>
 </h2>
 <p>美国太空探索技术公司SpaceX经过5次测试，终于在海上成功回收猎鹰9号的第一级火箭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_china_football" target="bbc-mirror">中国发布足球发展规划    望实现强国梦</a>
-</h2>
-<p>中国周一（4月11日）发布《中国足球中长期发展规划（2016-2050年）》，力争在2030年男足跻身亚洲前列水平，到2050年实现足球一流强国的目标。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
