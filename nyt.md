@@ -44,7 +44,7 @@
 </h2>
 <p>瑞士航空服务供应商Gategroup Holding周一表示，中国的海航集团已提出以14亿瑞士法郎的价格收购该公司。交易若达成，预计将大幅扩张海航的全球影响力。                Arnd Wiegmann/Reuters                Gategroup的董事会一致建议股东接受海航集团的收购要约。                伦敦——瑞士航空配餐及服务供应商Gategroup Holding周一表示，中国的海航集团提出以14亿瑞士法郎（约合95亿元人民币）的价格收购该公司。该交易将扩大海航集团在全球航空服务业中的实力。海航集团属于民营企业，1993年成立时是一家...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">别迷信虎妈的成功学</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>张德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160412/t12sketch/" target="nyt-mirror">对生活保持热情的秘诀：时常冒险</a>
+</h2>
+<p>走出舒适区，深入未知领域，那种要么游起来，要么沉下去的环境总会有种让人兴奋的特质，而这将迫使我们增加、调整和发展自己的技能。毁灭不了你的事，会让你更强大。                Carl Richards                                近日我和一个朋友开车出行的时候，向他讲了我的一些计划，这些计划让我十分兴奋。我提到自己正在写的一本新书，一篇文章，以及在沙漠里骑摩托车冒险的新爱好。他打断我说：“你是怎么对事情保持如此积极、如此兴奋的心态呢？”这个问题来得有些猝不及防。我真的没有想过“为什么”要做这些事情。但是一旦开始考虑这个问题，我就发现，这些让我动力十...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12chinatrans/" target="nyt-mirror">中国跨性别就业歧视第一案启动仲裁</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160411/t11chinalux05/" target="nyt-mirror">中国人仍引领奢侈品消费，小众高端品牌成新动力</a>
 </h2>
 <p>经济放缓和人民币贬值浇不灭中国人“扫荡”奢侈品市场的热情，消费额领先全球。同时，中国人奢侈品消费习惯在改变，年轻一代购物者开始追求小众高端品牌和定制产品。                Marlene Awaad for The New York Times                巴黎老佛爷百货公司的中国游客。                                    Tim Franco for The New York Times                    上海的连卡佛百货公司。                    虽然中国经济增长放缓、打击送礼以及人民币...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160411/t11babylon/" target="nyt-mirror">抢在ISIS前面，激光扫描文物</a>
-</h2>
-<p>面对多国政府和国际机构在阻止ISIS方面显得无能为力，所以很多文化组织正努力给濒危古迹留存数字记录，或创建开放性的图像数据库，争取在未来重建这些遗迹。                Institute for Digital Archaeology                贝尔神庙拱门效果图。                                    Christofori and Partner                    2010年，一位穿着防弹背心的德国测量员花了四天时间激光扫描和测量古巴比伦的废墟。                              ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
