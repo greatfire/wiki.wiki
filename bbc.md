@@ -21,7 +21,7 @@
 </h2>
 <p>IMF最新的世界经济展望预计今年全球经济增长将为3.2%， 2017年则是3.5%。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_tw_refused_relegated_in_aiib" target="bbc-mirror">不容许中国“降格” 台湾持续争取亚投行</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>过去一年，西非博科圣地（Boko Hara)儿童自杀炸弹袭击激增11倍, 有些儿童只有8岁，大多数是女孩子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_belgium_attack_suspects" target="bbc-mirror">布鲁塞尔恐袭：又有两人被控“恐怖谋杀”</a>
 </h2>
