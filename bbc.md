@@ -45,7 +45,7 @@
 </h2>
 <p>IMF最新的世界经济展望预计今年全球经济增长将为3.2%， 2017年则是3.5%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_tw_refused_relegated_in_aiib" target="bbc-mirror">不容许中国“降格” 台湾持续争取亚投行</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>华盛顿多年以来一直敦促新德里能够签署一项物流供应协议，以允许两国的军队互用对方的领土、机场以及海军基地作为补给、休养生息以及维修等。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_cctv_reichenggang_reappears" target="bbc-mirror">“开审芮成钢”： 报道被删 网民爆炒</a>
 </h2>
