@@ -51,7 +51,7 @@
 </h2>
 <p>在拉美甚至美国快速散播、造成婴儿严重畸形的兹卡病毒，目前不但无药可医，也没有预防的疫苗，那要如何防范？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160412_coc_china_officer_willingly_demoted_" target="bbc-mirror">大家谈中国：“局长请辞干科员”的正常与不正常</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>3月22日布鲁塞尔恐怖袭击案又有两人因“恐怖谋杀”罪名被起诉。比利时检方确认，这二人为斯梅尔·F（Smail F）和易卜拉欣·F（Ibrahim F）。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160412_fooc_spanish_siesta" target="bbc-mirror">记者来鸿：把午睡习惯扫进历史垃圾堆？</a>
 </h2>
@@ -117,25 +117,25 @@
 </h2>
 <p>过去数十年，中国经济崛起，举世触目。不过，经济发展却有代价，当中最深受影响的群体就是农村的“留守儿童”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160412_vid_animation_china_left_behind_children" target="bbc-mirror">视频动画：中国留守儿童唐宇文的故事</a>
 </h2>
 <p>中国经济发展的同时，数以百万计的人从农村移居到城市，到工厂去打工。不过，他们的孩子却成为农村的“留守儿童”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160412_vid_china_left_behind_children" target="bbc-mirror">中国留守儿童：经济发展的沉重代价</a>
 </h2>
 <p>中国政府现正进行人口普查，尝试找出全国“留守儿童”的确实数字，有估计指全中国约有六千万“留守儿童”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_brazil_impeachment_vote_blow_rousseff" target="bbc-mirror">巴西国会弹劾委员会支持弹劾罗塞夫总统</a>
 </h2>
 <p>巴西国会众议院弹劾委员会表决通过支持弹劾总统罗塞夫。众议院预计在4月17日或18日举行的弹劾投票将成为大家关注的焦点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
