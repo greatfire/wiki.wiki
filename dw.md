@@ -712,7 +712,7 @@ C.奢侈品类，例如名表、珠宝首饰、箱包的税率上调至60%左右
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IT7K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾人被强行遣返至大陆 引发争议</a>
 </h2>
