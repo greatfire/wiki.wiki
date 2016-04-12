@@ -75,7 +75,7 @@
 </h2>
 <p>中国表示十多名朝鲜人以合法方式进入并离开中国。此前有报道说，这13名由中国进入韩国的朝鲜人是所谓的脱北者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_tw_baseball_player_wang-jianmin" target="bbc-mirror">观察：王建民带给棒球迷们的欢乐与哀愁</a>
 </h2>
