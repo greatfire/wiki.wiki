@@ -69,7 +69,7 @@
 </h2>
 <p>在拉美甚至美国快速散播、造成婴儿严重畸形的兹卡病毒，目前不但无药可医，也没有预防的疫苗，那要如何防范？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160412_coc_china_officer_willingly_demoted_" target="bbc-mirror">大家谈中国：“局长请辞干科员”的正常与不正常</a>
 </h2>
