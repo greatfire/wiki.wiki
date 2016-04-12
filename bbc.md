@@ -45,7 +45,7 @@
 </h2>
 <p>中国一家媒体“独家”获悉芮成钢案近期将开审。大陆多家网站转载，但所有相关报道随即被删除。网民评论却依然火爆。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_zika_prevention_gch" target="bbc-mirror">目前世界对付“兹卡病毒”的10招妙方</a>
 </h2>
