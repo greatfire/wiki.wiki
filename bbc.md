@@ -45,19 +45,19 @@
 </h2>
 <p>英国剑桥公爵伉俪七天南亚之旅来到印度首都新德里，两人出席了纪念阵亡军人和庆祝女王寿辰的活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">肯尼亚案：台湾外交部称再有37人将被带往中国</a>
 </h2>
 <p>台湾外交部周二表示，在肯尼亚涉入另一起电信诈骗案的22名台湾人，与上周五被带往北京的八名台湾人涉及同案获判无罪的15人，都被强行带往机场准备前往中国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">台陆委会：肯尼亚涉案判无罪台湾人现正拘留于北京</a>
 </h2>
 <p>台湾行政院大陆委员会周一晚间证实在肯尼亚获判无罪的八名台湾人，目前被拘留在北京海淀区看守所，并强调不接受中国外交部发言人陆慷对此事件“一个中国”的发言。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_iraq_fallujah_hunger" target="bbc-mirror">联合国：被困伊拉克城市法鲁贾面临饥荒</a>
 </h2>
