@@ -647,7 +647,7 @@ G7年度领导人峰会将在5月日本的三重县志摩市举行。今年峰�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ISmx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：政治绑架与黑金掮客</a>
 </h2>
