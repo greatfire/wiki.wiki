@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ITYz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京指七国集团挑起地区矛盾</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）七国集团（G7)外长会议闭幕前发表了一系列声明，其中包括《海洋安保声明》。周二中国外交部发言人陆慷在新闻会上回答记者提出相关问题时说：</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%B9%BF%E5%B2%9B%E5%BC%80%E5%B9%95-%E6%97%A5%E6%9C%AC%E6%AC%B2%E6%8F%90%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98/a-19176830" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议广岛开幕 日本欲提南海问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本次G7外长会议的聚集地点极具意义：70年前，美国在日本广岛投下原子弹，如今多国外长齐聚在此地，讨论的主要议题包括去核武化、反恐以及南海问题等。 (10.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B2%99%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E5%90%AF%E7%94%A8%E6%96%B0%E7%81%AF%E5%A1%94/a-19166439" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国在南沙争议岛礁启用新灯塔</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在有多个国家申诉主权的南沙海域，中国再次为一座建造在人工岛礁的新灯塔举行了竣工仪式。 (06.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"中方在中国南沙群岛部分岛礁上的建设活动完全是主权范围内的事，东海和南海的航行与飞越自由也不存在任何问题。中方坚决维护本国领土主权和海洋权益，同时始终致力于同直接有关的当事国在尊重历史事实的基础上，根据国际法，通过谈判协商解决有关争议，维护有关海域的和平稳定。中方不会接受和参与任何非法强加的仲裁案。 "</p>
+<p>
+七国外长周一宣布的《海洋安全声明》包括以下内容，确认根据国际法维护海洋秩序，表明维护航行与上空飞行、合法使用海上专属经济区，依据国际法无害通过海域。</p>
+<p>
+该声明呼吁所有相关国家遵照国际法解决海洋争端，履行具有约束力的法院裁定。</p>
+<p>
+该文件反对改变现状、加剧紧张、具有挑衅性的单方面行动；要求所有国家对大规模填海、建立基地和军事利用等行为保持克制，在国际法框架内展开行动，有效执行南海行动宣言。</p>
+<p>
+中国外交部发言人在周二的发言中对七国集团的做法"表示强烈不满"。他说：</p>
+<p>
+"在当前世界经济复苏乏力的背景下，七国集团本应聚焦全球经济治理与合作，而不是炒作涉海问题，挑起地区矛盾。中方对七国集团有关做法表示强烈不满。我们敦促七国集团各成员国恪守在有关领土争议问题上不持立场的承诺，充分尊重本地区国家的努力，停止一切不负责任的言行，真正为地区和平稳定发挥建设性作用。"</p>
+<p>
+中国在南海与东海同菲律宾、越南及日本等多个地区邻国存在领土主权纠纷。马尼拉已寻求海牙国际仲裁法庭就菲中南海纷争做出仲裁，预计六月将做出判决。</p>
+<p>
+中国官方媒体《环球时报》周一批评日 本在G7外长会议利用东道主身份"幕后大搞'小动作'"，"撺掇G7炒作南海问题包藏卑劣用心"。该报撰文称，G7本应聚焦目前世界最关注的经济及发展议 题，但"日本出于一己私利，在南海问题上造势"。文章引述分析人士指出，日本的目的是要打压中国，而安倍政府打算借南海问题"鼓吹'中国威胁论'，为其松绑军事力量制造口实"，同时也欲扩大地区影响力。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ITV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总统将德国主持人告上法庭</a>
 </h2>
 <p>
@@ -884,40 +945,6 @@ Edkin说，作为香港人，应该为 ICIJ 的调查结果觉得心惊。香港
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISdc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被捕嫌犯承认自己是布鲁塞尔机场"戴帽男"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社、路透社、法新社等新闻机构报道，阿布里尼已经承认了相关犯罪事实。在比利时警方公布的一段
-<a href="http://dw.com/zh/%E6%AF%94%E5%88%A9%E6%97%B6%E6%A3%80%E6%96%B9%E5%85%AC%E5%B8%83%E6%88%B4%E5%B8%BD%E7%94%B7%E5%AD%90%E6%96%B0%E7%94%BB%E9%9D%A2/a-19172467">视频截图</a>中，可以看到有一名身穿白色外套，戴帽子的嫌犯走在另外两名于布鲁塞尔机场实施自杀式爆炸袭击的案犯身边。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19176328/19134649" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19134649_401,00.jpg" alt="Belgien Terroranschläge in Brüssel Fahndung Verdächtige" title="阿布里尼承认,自己就是监控录像中的“戴帽男”（右一）"></a>
-<p>阿布里尼承认,自己就是监控录像中的“戴帽男”（右一）</p>
-</div> <p>
-另外，欧洲警方也怀疑阿布里尼与去年11月的
-<a href="http://dw.com/zh/%E8%AD%A6%E6%96%B9%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E8%A2%AD%E5%AB%8C%E7%8A%AF%E6%9B%BE%E5%8F%82%E4%B8%8E%E5%B7%B4%E9%BB%8E%E6%81%90%E8%A2%AD/a-19136387">巴黎系列恐袭案</a>相关。去年11月13日巴黎恐袭案前两天，他被拍到与主嫌犯沙雷阿迪斯兰（Saleh Abdeslam）在一起，后者是巴黎袭击中唯一生还的嫌犯。此后，阿布里尼被列为"欧洲头号通缉犯"之一。3月18日，沙雷阿迪斯兰被警方逮捕。四天后，比利时机场和市中心欧盟总部附近的一处地铁站发生连环自杀爆炸袭击案，这场恐袭
-<a href="http://dw.com/zh/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E6%81%90%E8%A2%AD35%E4%BA%BA%E9%81%87%E9%9A%BE-%E6%AF%94%E8%AD%A6%E6%96%B9%E9%87%8A%E6%94%BE1%E5%AB%8C%E7%8A%AF/a-19146511">造成35人死亡。</a>到目前为止，所有三名在布鲁塞尔机场发动袭击的嫌犯身份已经确认。其中另外两人在爆炸袭击现场身亡。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19176328/19175154" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19175154_401,00.jpg" alt="Festnahme des Terrorverdächtigen Abrini" title="警方逮捕阿布里尼（Mohammed Abrini）的现场"></a>
-<p>警方逮捕阿布里尼（Mohammed Abrini）的现场</p>
-</div> <p>
-比利时检方周五（4月8日）证实了阿布里尼被捕的消息，同时也证实已经逮捕了更多的比利时恐袭嫌犯，但目前还不能透露更多细节。</p>
-<p>
-<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
