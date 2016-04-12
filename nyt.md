@@ -50,7 +50,7 @@
 </h2>
 <p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12taiwan/" target="nyt-mirror">肯尼亚向大陆遣送台湾人，台方：大陆非法掳人</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>张德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160412/c12olympus2/" target="nyt-mirror">奥林巴斯的中国代理人（下）：不寻常的报酬</a>
+</h2>
+<p>安远不仅帮助奥林巴斯搞定消防检查，也让奥林巴斯免于受到中国海关的巨额罚款。作为交换，安远和一个疑似空壳公司的附属机构收到了名目含混的大笔款项。                Lam Yik Fei for The New York Times                奥林巴斯的深圳厂区，该公司找到了经营其工厂食堂的一家不为人知的中国公司，来处理与政府之间的海关案件。                奥林巴斯的中国代理人（上）：餐饮公司摆平海关安远同意帮忙解决防火安全问题，并要求奥林巴斯以一种不寻常的方式支付报酬。奥林巴斯的多份文件显示，2011年10月，安远的一家附属公司受雇成为奥林巴斯工...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160412/t12sketch/" target="nyt-mirror">对生活保持热情的秘诀：时常冒险</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160411/c11rutenberg/" target="nyt-mirror">“巴拿马文件”和媒体大揭秘时代的来临</a>
 </h2>
 <p>这是一个主流新闻媒体“维基解密化”的时代。面对足以引发一场革命或导致国家首脑下台的秘密数据，记者该如何恪守天职，且又谨守道德的红线？                Birgir Por Hardarson/European Pressphoto Agency                冰岛财政部长比亚德尼·贝内迪克松在冰岛加尔扎拜耳参加了一场会议后离开。                 从《纽约时报》根据五角大楼泄密文件发出的第一篇报道，到越南战争结束，用了四年。 从《华盛顿邮报》将理查德·M·尼克松(Richard M. Nixon)与水门窃听事件建立关联的第一篇报道发出，到尼克松辞任美...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160411/t11chinalux05/" target="nyt-mirror">中国人仍引领奢侈品消费，小众高端品牌成新动力</a>
-</h2>
-<p>经济放缓和人民币贬值浇不灭中国人“扫荡”奢侈品市场的热情，消费额领先全球。同时，中国人奢侈品消费习惯在改变，年轻一代购物者开始追求小众高端品牌和定制产品。                Marlene Awaad for The New York Times                巴黎老佛爷百货公司的中国游客。                                    Tim Franco for The New York Times                    上海的连卡佛百货公司。                    虽然中国经济增长放缓、打击送礼以及人民币...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
