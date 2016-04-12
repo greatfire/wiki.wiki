@@ -39,7 +39,7 @@
 </h2>
 <p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_india_royal_visit" target="bbc-mirror">剑桥公爵伉俪印度之旅向阵亡军人致敬</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>联合国世界粮食计划署说，那里的粮食价格过高，且居民家里和商店里的粮食储备正在锐减。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_trump_children_voting" target="bbc-mirror">未及时登记 特朗普两孩子无缘纽约初选投票</a>
 </h2>
 <p>由于未能及时登记，美国总统候选人唐纳德·特朗普的两个孩子将无法在下周举行的纽约州初选投票中给自己的父亲投票。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_cdc_zika_worse_than_thought" target="bbc-mirror">美国疾控中心：寨卡病毒“比想象的还可怕”</a>
 </h2>
