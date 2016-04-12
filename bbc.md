@@ -21,7 +21,7 @@
 </h2>
 <p>不仅如此，IMF还说，关于英国是否要离开欧盟的辩论，已经给投资者造成不确定。而最终若真的离开欧盟，这种不确定会加剧。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_world_brazil_rousseff_temer_coup" target="bbc-mirror">或遭弹劾 巴西总统罗塞夫指副总统“政变”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_child_suicide_bombings" target="bbc-mirror">西非儿童自杀炸弹袭击激增令人担忧</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中午不睡、下午崩溃？和中国人一样，西班牙人也爱午间小憩。现代社会，这是不是有点过时？改革了，会不会丢掉慢生活的魅力？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_taiwan_hk_suspects_arrests" target="bbc-mirror">香港水泥封尸案：逃台嫌疑人被遣返</a>
 </h2>
