@@ -64,6 +64,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160412/t12well-vinegar/" target="nyt-mirror">吃醋真能让你越来越瘦吗？</a>
+</h2>
+<p>日本的研究发现，每天服用一两匙苹果醋，12周后体重下降2~4斤。瑞典也发现，饮用醋的人饱腹感较为强烈。但美国糖尿病协会不主张将醋视为减肥或管理糖尿病的灵丹妙药。                iStock                                问：苹果醋确实有助于减肥吗？它是否有其他的健康效益？答：人类将苹果醋、红酒醋、米醋、蒸馏白醋等各种形式的醋作为药用已经有几个世纪的历史，希波克拉底(Hippocrates)就曾建议用醋来治疗疮肿。现在也有人用它来平复水母蜇伤，亚利桑那州立大学(Arizona State University)营养项目的副主任卡罗尔·S·约翰斯顿(...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160412/t12jager/" target="nyt-mirror">《非请勿入》解密朝鲜绑架日本人计划</a>
+</h2>
+<p>1977年至1983年，至少有17名日本人遭到朝鲜特工的绑架。纽约大学的学者出书讲述了这些诡异的绑架案。但作者没有深入探讨金日成这么做的复杂政治背景。                Koichi Kamoshida/Getty Images                横田惠在朝鲜长大成人。                一位13岁的日本女学生练完羽毛球步行回家时神秘失踪。一对年轻情侣在海滩上散步时失踪。一个母亲和19岁的女儿像往常一样买完日用品回家时也失踪了。1977年至1983年，至少有17名日本人遭到朝鲜绑架。上述这些人就是其中的受害者。纽约大学(New York University...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160412/t12iht-iran05/" target="nyt-mirror">经济制裁解除后，奢侈品巨头瞄准伊朗市场</a>
 </h2>
 <p>几十年来，伊朗都被奢侈品行业所忽视。但在伊朗重新进入全球经济体系之后，不少奢侈品牌开始加快进驻伊朗。尽管挑战重重，奢侈品巨头仍看好伊朗的市场潜力和电商发展。                Newsha Tavakolian for The New York Times                米拉德·穆恩施波（左）和胡曼·达米尔齐正在伊朗开设奢侈品电子商务网站Madeleine Moda。                                                        德黑兰的Roberto Cavalli时装精品店。                    ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11heng/" target="nyt-mirror">中国反腐“抓小放大”（漫画）</a>
 </h2>
 <p>中国当局承诺肃清腐败，但“巴拿马文件”曝光了权贵和秘密离岸公司的联系。对来源不明的巨额资产置若罔闻，说明了反腐的“选择性”。                                                中国共产党承诺要肃清腐败，但“巴拿马文件”曝光了中共高层与秘密离岸公司的联系。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">不要迷信成功学理论</a>
-</h2>
-<p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160411/cc11fisherman/" target="nyt-mirror">口述实录：陈德仁南海历险记</a>
-</h2>
-<p>陈德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
