@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_water_pollution" target="bbc-mirror">中国水利部：“八成地下水不能饮用”报道解读有误</a>
+</h2>
+<p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_vid_china_left_behind_children_zhan_jiayue" target="bbc-mirror">中国留守儿童：与祖父母留在农村的詹嘉悦</a>
 </h2>
 <p>过去数十年，中国经济崛起，举世触目。不过，经济发展却有代价，当中最深受影响的群体就是农村的“留守儿童”。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>自去年从巴西爆发以来，寨卡病毒已经导致美洲数以千计婴儿的出生缺陷。这种病也被称为“小头症”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_tw_baseball_player_wang-jianmin" target="bbc-mirror">观察：王建民带给棒球迷们的欢乐与哀愁</a>
 </h2>
 <p>台湾的职业棒球选手王建民，过去曾创造辉煌纪录，也被台湾球迷视为英雄。36岁的他正准备迎接生涯再次高峰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160411_kenya_taiwan_china_ma" target="bbc-mirror">台湾人被遣送至中国：马英九要求尽速放人</a>
-</h2>
-<p>台湾总统马英九主持了两岸与国际小会议，会议针对讨论台湾公民被肯尼亚（肯亚）遣送至中国一案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
