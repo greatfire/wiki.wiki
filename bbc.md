@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160412_imf_world_economy" target="bbc-mirror">IMF:世界经济“放缓了太久”</a>
+</h2>
+<p>IMF最新的世界经济展望预计今年全球经济增长将为3.2%， 2017年则是3.5%。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_tw_refused_relegated_in_aiib" target="bbc-mirror">不容许中国“降格” 台湾持续争取亚投行</a>
+</h2>
+<p>台湾财政部12日表示，不能容许“主权被矮化”而加入亚投行。中方至今态度坚定，台湾官方则表示将持续争取。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_india_us_agreement" target="bbc-mirror">美印同意共享军事物流供应以抗衡中国</a>
 </h2>
 <p>华盛顿多年以来一直敦促新德里能够签署一项物流供应协议，以允许两国的军队互用对方的领土、机场以及海军基地作为补给、休养生息以及维修等。</p>
@@ -124,18 +136,6 @@
 <p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_india_royal_visit" target="bbc-mirror">剑桥公爵伉俪印度之旅向阵亡军人致敬</a>
-</h2>
-<p>英国剑桥公爵伉俪七天南亚之旅来到印度首都新德里，两人出席了纪念阵亡军人和庆祝女王寿辰的活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_kenya_china_taiwan" target="bbc-mirror">肯尼亚案：台湾外交部称再有37人将被带往中国</a>
-</h2>
-<p>台湾外交部周二表示，在肯尼亚涉入另一起电信诈骗案的22名台湾人，与上周五被带往北京的八名台湾人涉及同案获判无罪的15人，都被强行带往机场准备前往中国。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
