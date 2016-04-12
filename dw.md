@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ITYz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京因《海洋安保声明》召见日驻华大使</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）七国集团（G7)外长会议闭幕前发表了一系列声明，其中包括《海洋安保声明》。作为对《海洋安保声明》的抗议，中国外交部周二召见了日本驻华大使以及其他7国集团成员国的驻华公使，并向他们转达了一份“正式抗议书”。</p>
+<p>
+德国驻华的一名公使也在召见之列。日本是本次会议的东道国，负责会议日程的安排，因此中国认为日本在该事件中扮演了更重要的角色。除德国和日本外，7国集团还包括美国、加拿大、英国、法国以及意大利。<br><br>
+此前，中国外交部发言人陆慷在新闻会上回答记者提出相关问题时说：</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%B9%BF%E5%B2%9B%E5%BC%80%E5%B9%95-%E6%97%A5%E6%9C%AC%E6%AC%B2%E6%8F%90%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98/a-19176830" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议广岛开幕 日本欲提南海问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本次G7外长会议的聚集地点极具意义：70年前，美国在日本广岛投下原子弹，如今多国外长齐聚在此地，讨论的主要议题包括去核武化、反恐以及南海问题等。 (10.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B2%99%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E5%90%AF%E7%94%A8%E6%96%B0%E7%81%AF%E5%A1%94/a-19166439" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国在南沙争议岛礁启用新灯塔</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在有多个国家申诉主权的南沙海域，中国再次为一座建造在人工岛礁的新灯塔举行了竣工仪式。 (06.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"中方在中国南沙群岛部分岛礁上的建设活动完全是主权范围内的事，东海和南海的航行与飞越自由也不存在任何问题。中方坚决维护本国领土主权和海洋权益，同时始终致力于同直接有关的当事国在尊重历史事实的基础上，根据国际法，通过谈判协商解决有关争议，维护有关海域的和平稳定。中方不会接受和参与任何非法强加的仲裁案。 "</p>
+<p>
+七国外长周一宣布的《海洋安全声明》包括以下内容，确认根据国际法维护海洋秩序，表明维护航行与上空飞行、合法使用海上专属经济区，依据国际法无害通过海域。</p>
+<p>
+该声明呼吁所有相关国家遵照国际法解决海洋争端，履行具有约束力的法院裁定。</p>
+<p>
+该文件反对改变现状、加剧紧张、具有挑衅性的单方面行动；要求所有国家对大规模填海、建立基地和军事利用等行为保持克制，在国际法框架内展开行动，有效执行南海行动宣言。</p>
+<p>
+中国外交部发言人在周二的发言中对七国集团的做法"表示强烈不满"。他说：</p>
+<p>
+"在当前世界经济复苏乏力的背景下，七国集团本应聚焦全球经济治理与合作，而不是炒作涉海问题，挑起地区矛盾。中方对七国集团有关做法表示强烈不满。我们敦促七国集团各成员国恪守在有关领土争议问题上不持立场的承诺，充分尊重本地区国家的努力，停止一切不负责任的言行，真正为地区和平稳定发挥建设性作用。"</p>
+<p>
+中国在南海与东海同菲律宾、越南及日本等多个地区邻国存在领土主权纠纷。马尼拉已寻求海牙国际仲裁法庭就菲中南海纷争做出仲裁，预计六月将做出判决。</p>
+<p>
+中国官方媒体《环球时报》周一批评日 本在G7外长会议利用东道主身份"幕后大搞'小动作'"，"撺掇G7炒作南海问题包藏卑劣用心"。该报撰文称，G7本应聚焦目前世界最关注的经济及发展议 题，但"日本出于一己私利，在南海问题上造势"。文章引述分析人士指出，日本的目的是要打压中国，而安倍政府打算借南海问题"鼓吹'中国威胁论'，为其松绑军事力量制造口实"，同时也欲扩大地区影响力。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IThK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国处理难民申请忙不过来 “四大”白领搭把手</a>
 </h2>
 <p>
@@ -106,7 +170,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总统将德国主持人告上法庭</a>
 </h2>
@@ -885,36 +949,6 @@ Edkin说，作为香港人，应该为 ICIJ 的调查结果觉得心惊。香港
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IQCA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么女性更容易狠心提分手？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德国《图片报》报道，交友网站"Parship"就"谁先主动提出分手"做了一项调查，结果显示一段感情宣告结束往往是由女性最先提出。85%的受访女性表示，在过往的感情关系中至少有一次是她们先提出分手，而这一比例在受访男性中只占61%。</p>
-<p>
-美国电视剧《欲望都市》的两位编剧贝兰特（Greg Behrendt）和塔齐罗（Liz Tuccillo）曾联合写过一本名为《他其实没有那么喜欢你》的畅销书。这本畅销书被很多女性奉为恋爱宝典。书中列举了很多证明一个男性其实对和自己相处的女性并没有太大兴趣的证据，提醒被爱冲昏头智商降为零的女性迅速跳出"火坑"，继续寻找真正懂得珍视自己的"心灵挚友"。</p>
-<p>
-也可能正是因为女性在一段感情关系里对男性的考核条目尤其多，所以在综合考核评分之后，女性也就更容易"甩手走人"。不过《图片报》采访的感情问题专家黑格曼（Eric Hegmann）也表示，相对于男性而言，女性也是最先会想到去求助专业人士机构拯救感情关系。"她们发现问题的速度快，然后也会想办法尽快把问题解决掉。但如果男性伴侣回避解决问题，后果自然也是显而易见的了。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19166938/18414480" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18414480_401,00.jpg" alt="Aufgebrachte Frau schreit Mann mit Megaphon ins Ohr" title="“我要和你分手。这回你听见了吧！”"></a>
-<p>“我要和你分手。这回你听见了吧！”</p>
-</div> <p>
-黑格曼还指出，从统计数据分析，对单身状态感觉满意的女性数量要比男性高，因为女性更注重维护自己的社交圈子，她们也不怎么害怕一个人独处的生活。</p>
-<p>
-<b>六大分手理由</b></p>
-<p>
-"你不爱我了，我们分手吧。"这不只是影视作品中的台词，这也的确是现实生活的真实写照。根据Parship网站所做的调查，女性决定分手的最主要原因（16%）常常都是感觉缺少关注与爱护。劈腿（11%）、缺少共同语言（11%）、对未来的设想不同（10%）、外部因素（9%）以及争吵不断（8%）也是容易让女性做出分手决定的重要理由。</p>
-<p>
-情感专家指出，在一段感情关系中，如果两个人之间已经不再相互关注、相互肯定，过上了形同陌路的日子，那么至少在其中一人心里其实已经给这段感情判了死刑。专家还指出，出轨的一方往往是希望能够得到对方的足够关注，但这样的关系大多已经是无药可救了。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
