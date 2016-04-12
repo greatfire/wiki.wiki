@@ -45,7 +45,7 @@
 </h2>
 <p>台湾财政部12日表示，不能容许“主权被矮化”而加入亚投行。中方至今态度坚定，台湾官方则表示将持续争取。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_india_us_agreement" target="bbc-mirror">美印同意共享军事物流供应以抗衡中国</a>
 </h2>
