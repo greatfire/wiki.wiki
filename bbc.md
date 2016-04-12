@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_transgender_case" target="bbc-mirror">专访：中国跨性别就业歧视第一案的C先生</a>
+</h2>
+<p>中国贵州开庭审理跨性别者C先生的就业歧视案后，接受BBC中文网专访，谈此案及中国跨性别人士的生活状况。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160412_imf_world_economy" target="bbc-mirror">IMF:世界经济“放缓了太久”</a>
 </h2>
 <p>IMF最新的世界经济展望预计今年全球经济增长将为3.2%， 2017年则是3.5%。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_tw_refused_relegated_in_aiib" target="bbc-mirror">不容许中国“降格” 台湾持续争取亚投行</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>华盛顿多年以来一直敦促新德里能够签署一项物流供应协议，以允许两国的军队互用对方的领土、机场以及海军基地作为补给、休养生息以及维修等。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_cctv_reichenggang_reappears" target="bbc-mirror">“开审芮成钢”： 报道被删 网民爆炒</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>新上任的香港中联办法律部部长王振民首次就香港书商李波失踪案表态，称其为“非常不幸”的事件，不应该在香港重演。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_stephen_hawking_china_weibo" target="bbc-mirror">中国新网红——英国著名物理学家霍金</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_vid_china_left_behind_children_zhan_jiayue" target="bbc-mirror">中国留守儿童：与祖父母留在农村的詹嘉悦</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>巴西国会众议院弹劾委员会表决通过支持弹劾总统罗塞夫。众议院预计在4月17日或18日举行的弹劾投票将成为大家关注的焦点。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_china_anger_g7_statement" target="bbc-mirror">中国指责七国集团声明涉及南海东海纠纷</a>
-</h2>
-<p>在七国集团外长发表声明表示强烈反对发生在中国东海以及南中国海海域的挑衅行为后，中国外交部周二表达了不满。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
