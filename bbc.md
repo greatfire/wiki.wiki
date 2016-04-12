@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_stephen_hawking_china_weibo" target="bbc-mirror">中国新网红——英国著名物理学家霍金</a>
+</h2>
+<p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_child_suicide_bombings" target="bbc-mirror">西非儿童自杀炸弹袭击激增令人担忧</a>
+</h2>
+<p>过去一年，西非博科圣地（Boko Hara)儿童自杀炸弹袭击激增11倍, 有些儿童只有8岁，大多数是女孩子。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_belgium_attack_suspects" target="bbc-mirror">布鲁塞尔恐袭：又有两人被控“恐怖谋杀”</a>
 </h2>
 <p>3月22日布鲁塞尔恐怖袭击案又有两人因“恐怖谋杀”罪名被起诉。比利时检方确认，这二人为斯梅尔·F（Smail F）和易卜拉欣·F（Ibrahim F）。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
 </h2>
 <p>上万钢铁工人周一在德国城市杜伊斯堡街头举行罢工，要求政府有效应对来自中国进口的廉价钢材和保护就业机会。这次罢工是德国全境钢铁工人罢工的一部分，工会称罢工总人数超过45000人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160411_uk_osborne_corbyn_johnson_tax_returns" target="bbc-mirror">巴拿马文件：奥斯本与科尔宾相继公布税单</a>
-</h2>
-<p>英国财相和反对党领袖相继公布自己的税单。在英国，一场公务员是否需要公布税单的讨论正在展开。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_lee_family_spat" target="bbc-mirror">李家兄妹争吵引发新加坡反思纪念李光耀</a>
-</h2>
-<p>如何纪念新加坡国父李光耀？李光耀家族内自己人之间的拌嘴，引发新加坡广大民众的关注和探讨。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
