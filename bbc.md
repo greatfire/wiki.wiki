@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_zika_prevention_gch" target="bbc-mirror">目前世界对付“兹卡病毒”的10招妙方</a>
+</h2>
+<p>在拉美甚至美国快速散播、造成婴儿严重畸形的兹卡病毒，目前不但无药可医，也没有预防的疫苗，那要如何防范？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_hk_libo_unfortunate" target="bbc-mirror">中联办高官王振民：李波案“非常不幸”</a>
+</h2>
+<p>新上任的香港中联办法律部部长王振民首次就香港书商李波失踪案表态，称其为“非常不幸”的事件，不应该在香港重演。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_stephen_hawking_china_weibo" target="bbc-mirror">中国新网红——英国著名物理学家霍金</a>
 </h2>
 <p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_trump_children_voting" target="bbc-mirror">未及时登记 特朗普两孩子无缘纽约初选投票</a>
 </h2>
 <p>由于未能及时登记，美国总统候选人唐纳德·特朗普的两个孩子将无法在下周举行的纽约州初选投票中给自己的父亲投票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_us_cdc_zika_worse_than_thought" target="bbc-mirror">美国疾控中心：寨卡病毒“比想象的还可怕”</a>
-</h2>
-<p>自去年从巴西爆发以来，寨卡病毒已经导致美洲数以千计婴儿的出生缺陷。这种病也被称为“小头症”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160411_world_german_steelworkers_demo" target="bbc-mirror">应对中国钢材　德国数万钢铁工人举行罢工</a>
-</h2>
-<p>上万钢铁工人周一在德国城市杜伊斯堡街头举行罢工，要求政府有效应对来自中国进口的廉价钢材和保护就业机会。这次罢工是德国全境钢铁工人罢工的一部分，工会称罢工总人数超过45000人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
