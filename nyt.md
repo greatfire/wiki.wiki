@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150223/c23liang/" target="nyt-mirror">亚裔警官被控杀人，美国华人群体看法不一</a>
+</h2>
+<p>亚裔警察彼得·梁因开枪打死手无寸铁的黑人受到多项指控。华裔群体看法不一，有人看到了种族歧视，有人则认为可推动警方改革。                Sam Hodgson for The New York Times                在受到杀人指控的当天早上，警官彼得·梁走出位于布鲁克林本森赫斯特地区的家中。                                    Ángel Franco/The New York Times                    皇后区白石镇的任柏年说，他和其他华裔认为起诉梁警官的做法是在拿他作替罪羊。             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160412/tc12penguins/" target="nyt-mirror">珍稀而脆弱的新西兰黄眼企鹅（英文）</a>
 </h2>
 <p>个性羞涩的黄眼企鹅是新西兰南岛最隐蔽的居民之一。面临人类活动、天敌和气候变化等威胁，这种极为珍稀的企鹅品种濒临灭绝。（中文网欢迎读者试译本文。）                Tui De Roy/Minden Pictures                新西兰南极群岛之一——恩德比岛(Enderby Island)上的黄眼企鹅                                    Tui De Roy/Minden Pictures                    动物保护活动者表示，目前黄眼企鹅存世已不足两千只。                    摘要：黄眼企...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160412/c12vancouver/" target="nyt-mirror">中国富二代移民：父辈的财富和漂亮的兰博基尼</a>
 </h2>
 <p>长期以来，中国的富裕阶层一直在将家人和财富源源不断地送往温哥华等西方国家的城市。在那里，他们的子女开超级跑车，戴钻石名表，毫不避讳地炫耀着父辈的财富。                Ruth Fremson/The New York Times                上个月，（左起）洛丽塔·赖、切尔西·江和戴安娜·王参加兰博基尼一家经销商在不列颠哥伦比亚省温哥华市举办的招待会。                                    Ruth Fremson/The New York Times                    切尔西·江在一家兰博基尼经销商举办的招...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12spy/" target="nyt-mirror">美国军官被控向中国泄密和通奸</a>
-</h2>
-<p>美国官员证实，一名台湾裔美国海军少校被控向他的中国女友泄露保密信息。此外，他的罪名还包括召妓、通奸和对美国政府隐瞒其出国旅行的事实。                U.S. Navy, via Reuters                2008年，台湾裔美国海军少校爱德华·C·林在位于檀香山的宣誓入籍仪式上讲话。                华盛顿——美国官员说，一名归化成为美国公民的海军军官被指控向中国提供机密情报。被指控的海军少校爱德华·C·林(Edward C. Lin)出生于台湾，上述指控是一个神秘间谍案的一部分，林少校还被指控招妓。一名未被授权公开发表评论的美国官员在不透露姓名...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
