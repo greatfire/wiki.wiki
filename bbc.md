@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_same-sex_marriage_case" target="bbc-mirror">中国首例同性婚姻维权案判同性恋者败诉</a>
+</h2>
+<p>中国湖南省一名市民与同性恋男友控告当地民政局拒绝其登记结婚申请，长沙地区法院在周三（4月13日）很快判决原告败诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_eu_immigration" target="bbc-mirror">欧元区经济危机令更多移民涌入英国</a>
 </h2>
 <p>研究指出，欧元区的就业危机令更多来自南欧的移民移居到英国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_hk_libo_unfortunate" target="bbc-mirror">中联办高官王振民：李波案“非常不幸”</a>
 </h2>
 <p>新上任的香港中联办法律部部长王振民首次就香港书商李波失踪案表态，称其为“非常不幸”的事件，不应该在香港重演。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_stephen_hawking_china_weibo" target="bbc-mirror">中国新网红——英国著名物理学家霍金</a>
-</h2>
-<p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
