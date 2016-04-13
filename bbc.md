@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">中国国台办：陆委会探视涉电信诈骗案台湾人“有困难”</a>
+</h2>
+<p>中国国务院台湾事务办公室周三回应台湾行政院大陆委员会，表示欢迎台湾组团到中国了解在肯尼亚涉及对中国民众电信诈骗案之台湾人案情，但安排探视“有困难”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_south_korea_voting" target="bbc-mirror">韩国举行国会选举：牵动明年大选</a>
 </h2>
 <p>韩国政治圈在步入早春后已展开火药味浓厚的厮杀战。星期三（4月13日）登场的，是4年一度的国会选举。据最新民调显示，在野阵营分裂的情况下，执政的新世界党将有机会取得过半席次。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_stephen_hawking_china_weibo" target="bbc-mirror">中国新网红——英国著名物理学家霍金</a>
 </h2>
 <p>周二（4月12日），英国物理学家史蒂芬·霍金在中国发出了第一条微博，被称为是当日社交媒体上最大的热点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_child_suicide_bombings" target="bbc-mirror">西非儿童自杀炸弹袭击激增令人担忧</a>
-</h2>
-<p>过去一年，西非博科圣地（Boko Hara)儿童自杀炸弹袭击激增11倍, 有些儿童只有8岁，大多数是女孩子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
