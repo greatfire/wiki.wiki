@@ -27,7 +27,7 @@
 </h2>
 <p>台湾行政院大陆委员会主任委员夏立言周三表示，将争取在三日内组团前往中国探视从肯尼亚被遣送至中国的45名台湾人，周二两岸事务首长首度以热线商讨肯尼亚案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_south_korea_voting" target="bbc-mirror">韩国举行国会选举：牵动明年大选</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>罗塞夫指梅尔是这场政变中的“同谋”。她还暗示，这场“政变”旨在将她赶下总统职位。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_transgender_case" target="bbc-mirror">专访：中国跨性别就业歧视第一案的C先生</a>
 </h2>
