@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_south_korea_voting" target="bbc-mirror">韩国举行国会选举：牵动明年大选</a>
+</h2>
+<p>韩国政治圈在步入早春后已展开火药味浓厚的厮杀战。星期三（4月13日）登场的，是4年一度的国会选举。据最新民调显示，在野阵营分裂的情况下，执政的新世界党将有机会取得过半席次。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160413_tesco_sell_side_business" target="bbc-mirror">乐购向阿里巴巴出售亚洲电商Lazada控股权</a>
 </h2>
 <p>乐购已经将东南亚电商平台Lazada控股权转让给中国电商巨头阿里巴巴。乐购还计划出售连锁园艺、连锁咖啡店以及连锁酒店，希望回归连锁超市主业。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>界面新闻网上的这篇“境外博客”上周即在海外华文媒体上出现。界面称此文来源为“读家”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_uk_economy_imf_warning_referendum" target="bbc-mirror">IMF：英国脱欧将产生“严重区域与国际损害”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_taiwan_hk_suspects_arrests" target="bbc-mirror">香港水泥封尸案：逃台嫌疑人被遣返</a>
 </h2>
 <p>香港荃湾水泥封尸案中逃往台湾躲藏的3名男性嫌疑人已经被驱逐出境，随后在香港被警方逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160412_hkreview_hk-film_ten_years" target="bbc-mirror">香港观察：电影《十年》效应</a>
-</h2>
-<p>香港电影《十年》惹来全城热话，一票难求，却又遭中国全面封杀，这部“预言书”，威力何在？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
