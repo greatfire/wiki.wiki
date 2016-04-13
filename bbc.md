@@ -63,7 +63,7 @@
 </h2>
 <p>从巴西总统迪尔玛·罗塞夫的联合政府退出的两个政党表示他们要投票支持对总统进行弹劾，因为她操纵政府帐目。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>平淡无奇的日子，匆忙庸碌的生活，在刘涛的镜头里，忽然变得妙趣横生，空灵隽永。刘涛的工作是抄水表，他的粉丝称他是“街头摄影师”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_liu_tao_street_photos" target="bbc-mirror">图片故事：定格平凡日子里的感动瞬间</a>
 </h2>
 <p>平淡无奇的日子，匆忙庸碌的生活，在刘涛的镜头里，忽然变得妙趣横生，空灵隽永。刘涛的工作是抄水表，他的粉丝称他是“街头摄影师”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_watch_dalai_lama_reincarnations" target="bbc-mirror">透视中国：达赖喇嘛转世问题会更加复杂吗?</a>
 </h2>
