@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_dilma_rousseff" target="bbc-mirror">更多巴西议员支持弹劾总统罗塞夫</a>
+</h2>
+<p>从巴西总统迪尔玛·罗塞夫的联合政府退出的两个政党表示他们要投票支持对总统进行弹劾，因为她操纵政府帐目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
 </h2>
 <p>在台湾叫做肯亚的肯尼亚将电信诈骗集团嫌疑人遣送到中国，但是为什么涉嫌这一些案件的好像都是以台湾人居多呢？</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_liu_tao_street_photos" target="bbc-mirror">图片故事：定格平凡日子里的感动瞬间</a>
+</h2>
+<p>平淡无奇的日子，匆忙庸碌的生活，在刘涛的镜头里，忽然变得妙趣横生，空灵隽永。刘涛的工作是抄水表，他的粉丝称他是“街头摄影师”。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_watch_dalai_lama_reincarnations" target="bbc-mirror">透视中国：达赖喇嘛转世问题会更加复杂吗?</a>
 </h2>
@@ -69,13 +81,13 @@
 </h2>
 <p>台湾行政院大陆委员会主任委员夏立言周三表示，将争取在三日内组团前往中国探视从肯尼亚被遣送至中国的45名台湾人，周二两岸事务首长首度以热线商讨肯尼亚案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">中国国台办：陆委会探视涉电信诈骗案台湾人“有困难”</a>
 </h2>
 <p>中国国务院台湾事务办公室周三回应台湾行政院大陆委员会，表示欢迎台湾组团到中国了解在肯尼亚涉及对中国民众电信诈骗案之台湾人案情，但安排探视“有困难”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_south_korea_voting" target="bbc-mirror">韩国举行国会选举：牵动明年大选</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_world_brazil_rousseff_temer_coup" target="bbc-mirror">或遭弹劾 巴西总统罗塞夫指副总统“政变”</a>
 </h2>
 <p>罗塞夫指梅尔是这场政变中的“同谋”。她还暗示，这场“政变”旨在将她赶下总统职位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_transgender_case" target="bbc-mirror">专访：中国跨性别就业歧视第一案的C先生</a>
-</h2>
-<p>中国贵州开庭审理跨性别者C先生的就业歧视案后，接受BBC中文网专访，谈此案及中国跨性别人士的生活状况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160412_imf_world_economy" target="bbc-mirror">IMF:世界经济“放缓了太久”</a>
-</h2>
-<p>IMF最新的世界经济展望预计今年全球经济增长将为3.2%， 2017年则是3.5%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
