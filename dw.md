@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUa5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国首例同性恋结婚诉讼被法庭驳回</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2015年6月23日，该案的原告孙文麟与胡明亮到湖南省长沙市芙蓉区民政局申请登记结婚。登记处的工作人员认为孙、胡二人是同性恋，不符合中华人民共和国婚姻法规定的结婚登记条件，因此拒绝为二人办理结婚登记。孙文麟和胡明亮不服这一决定，将区民政局告上法庭。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E6%8B%92%E7%BB%9D%E6%89%BF%E8%AE%A4%E5%9C%A8%E8%8B%B1%E9%A2%86%E9%A6%86%E5%8A%9E%E7%90%86%E5%90%8C%E6%80%A7%E7%BB%93%E5%A9%9A/a-17693187" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港拒绝承认在英领馆办理同性结婚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国新法允许同性恋者在海外的领馆办理结婚登记，但这一结婚登记是否有效，还取决于当地政府的批准。香港对此的态度是拒绝承认。
+(09.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%87%BA%E6%9F%9C%E5%A4%A7%E5%AD%A6%E7%94%9F%E8%87%B4%E4%BF%A1%E4%B8%A4%E4%BC%9A%E4%BF%83%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB%E5%90%88%E6%B3%95/a-17458094" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“出柜”大学生致信两会，促同性婚姻合法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国多家媒体报道，昨日广州首位“出柜”的同性恋大学生梁文辉，继去年致信百名中国人大代表后，再向两会代表呼吁提交或附议同性婚姻立法议案。 (26.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%86%8D%E6%AC%A1%E7%88%86%E5%8F%91%E5%A4%A7%E5%9E%8B%E5%8F%8D%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB%E7%A4%BA%E5%A8%81/a-17404329" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国再次爆发大型反同性婚姻示威</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (02.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+周三，湖南省长沙市芙蓉区人民法院一审开庭做出判决，驳回孙胡诉讼。法庭内旁听人数达两、三百人，</p>
+<p>
+孙文麟和胡明亮的律师表示，原先也没有希望法官会做出另外的判决，但没想到过程会如此之短，仅用了几个小时。他说，这样的做法有悖于中国的法律精神。原告表示，中国法律没有禁止同性婚姻的明确规定，芙蓉区民政局的行政行为侵犯他们的合法权利，请求法院判令芙蓉区民政局为二人办理结婚登记手续。</p>
+<p>
+孙文麟说，虽然他们输掉一审，但他们将继续上诉，将法律空间使用到极限。</p>
+<p>
+在中国，同性恋行为并不违法，但官方不承认同性恋婚姻，中央政府有官员曾表示，近期内不会修改相关的法律。</p>
+<p>
+孙文麟在开庭前一天对美联社记者说，警方曾造访过他们同居的住宅，希望他们放弃起诉，但看到他们决心非常坚定，也只能作罢。他说，"我希望将路铺得尽量宽，尽量远。今后有同样愿望的人可以看到还存在着哪些机会。"</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IURL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚遣返案：台方将组团赴大陆</a>
 </h2>
 <p>
@@ -89,7 +147,7 @@
 <p>
 </p></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUMC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”李嘉诚“榜上有名”</a>
 </h2>
@@ -140,7 +198,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度被封  一可疑男子被捕</a>
 </h2>
@@ -780,35 +838,6 @@ C.奢侈品类，例如名表、珠宝首饰、箱包的税率上调至60%左右
 <p>
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITBo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台裔美军军官涉嫌间谍罪被起诉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社报道称，美国官方一位不具姓名的官员表示，受到起诉的这名军官名叫爱德华·林（Edward Lin）。林姓军官在台湾出生，后移民美国并获得美国国籍。</p>
-<p>
-《华盛顿邮报》报道称，美国海军没有对外透露这名军官的身份，也没有对爱德华·林被起诉一事发表评论。</p>
-<p>
-据台湾中央社报道，爱德华·林在美国海军从事最敏感的情报搜集工作。他曾在美军驻夏威夷军事基地负责EP-3E白羊II型（EP-3E AriesII）侦察机的飞行任务。</p>
-<p>
-针对爱德华·林的起诉书上称，他曾经两次成功地将机密文件交给他国政府，另外还有三次试图向他国政府代表交付机密文件，而"这些有意的行为都有可能让他国政府受益"。</p>
-<p>
-但是文件中并没有指出究竟是哪个国家或者哪些国家被卷入到此事。</p>
-<p>
-美国官员表示，中国和台湾都有可能与此桩间谍案有关，但是相关调查仍在进行之中。</p>
-<p>
-此外爱德华·林还面临嫖娼和通奸两项罪名的指控。</p>
-<p>
-美国海军方面记录的有关爱德华·林身份信息中记载，爱德华·林于2008年加入美国国籍。他在14岁的时候同家人一同从台湾移民美国，此前他曾在不同的国家生活过。他曾说过"我一直梦想着来到美国，这个希望之国。我小的时候相信，美国所有的道路都通往迪士尼乐园。"</p>
-<p>
-中国外交部发言陆慷在新闻例会上表示，他并不清楚有关美国海军军官涉嫌间谍罪被起诉的消息。中国国防部也没有发表评论。</p>
-<p>
-台湾国防部也表示不清楚这一案件。台湾外交部拒绝发表看法。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

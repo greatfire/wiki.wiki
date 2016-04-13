@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
+</h2>
+<p>在台湾叫做肯亚的肯尼亚将电信诈骗集团嫌疑人遣送到中国，但是为什么涉嫌这一些案件的好像都是以台湾人居多呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_watch_dalai_lama_reincarnations" target="bbc-mirror">透视中国：达赖喇嘛转世问题会更加复杂吗?</a>
 </h2>
 <p>流亡的西藏精神领袖达赖喇嘛前不久在谈到他的转世继承问题时说他本人支持民主制度。中国坚持按照历史传承继续达赖喇嘛转世制度，但中央政府册封达赖喇嘛转世的历史继承问题也可能变得很复杂。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>乐购已经将东南亚电商平台Lazada控股权转让给中国电商巨头阿里巴巴。乐购还计划出售连锁园艺、连锁咖啡店以及连锁酒店，希望回归连锁超市主业。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯塞卡”公司总部</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160412_imf_world_economy" target="bbc-mirror">IMF:世界经济“放缓了太久”</a>
 </h2>
 <p>IMF最新的世界经济展望预计今年全球经济增长将为3.2%， 2017年则是3.5%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_tw_refused_relegated_in_aiib" target="bbc-mirror">不容许中国“降格” 台湾持续争取亚投行</a>
-</h2>
-<p>台湾财政部12日表示，不能容许“主权被矮化”而加入亚投行。中方至今态度坚定，台湾官方则表示将持续争取。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
