@@ -27,7 +27,7 @@
 </h2>
 <p>英国报纸周三（4月13日）关注肯尼亚遣返台湾人去中国、长沙法庭裁决同性恋维权案以及在香港任教英国人在深圳被杀。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_china_left_behind_children" target="bbc-mirror">观察：中国留守儿童的家庭与生活</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>韩国政治圈在步入早春后已展开火药味浓厚的厮杀战。星期三（4月13日）登场的，是4年一度的国会选举。据最新民调显示，在野阵营分裂的情况下，执政的新世界党将有机会取得过半席次。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160413_tesco_sell_side_business" target="bbc-mirror">乐购向阿里巴巴出售亚洲电商Lazada控股权</a>
 </h2>
