@@ -69,7 +69,7 @@
 </h2>
 <p>在台湾叫做肯亚的肯尼亚将电信诈骗集团嫌疑人遣送到中国，但是为什么涉嫌这一些案件的好像都是以台湾人居多呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_liu_tao_street_photos" target="bbc-mirror">老城故事：定格平凡日子里的感动瞬间</a>
 </h2>
