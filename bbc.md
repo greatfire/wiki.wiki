@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾叫做肯亚的肯尼亚将电信诈骗集团嫌疑人遣送到中国，但是为什么涉嫌这一些案件的好像都是以台湾人居多呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_watch_dalai_lama_reincarnations" target="bbc-mirror">透视中国：达赖喇嘛转世问题会更加复杂吗?</a>
 </h2>
