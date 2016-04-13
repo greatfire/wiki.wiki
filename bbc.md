@@ -21,7 +21,7 @@
 </h2>
 <p>这次地震发生在缅甸城市曼德勒附近，震源深度135公里，在印度、中国和孟加拉国的某些地区都有震感。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_world_us_election_trump_republican_conspiracy" target="bbc-mirror">美国大选：特朗普批评共和党委员会对他不公</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>从巴西总统迪尔玛·罗塞夫的联合政府退出的两个政党表示他们要投票支持对总统进行弹劾，因为她操纵政府帐目。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>流亡的西藏精神领袖达赖喇嘛前不久在谈到他的转世继承问题时说他本人支持民主制度。中国坚持按照历史传承继续达赖喇嘛转世制度，但中央政府册封达赖喇嘛转世的历史继承问题也可能变得很复杂。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国湖南省一名市民与同性恋男友控告当地民政局拒绝其登记结婚申请，长沙地区法院在周三（4月13日）很快判决原告败诉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_eu_immigration" target="bbc-mirror">欧元区经济危机令更多移民涌入英国</a>
 </h2>
