@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_world_us_election_trump_republican_conspiracy" target="bbc-mirror">美国大选：特朗普批评共和党委员会对他不公</a>
+</h2>
+<p>在纽约被问及共和党全国委员会是否想要他赢得提名时，特朗普说：“不，我不这么认为，我真的不这么认为。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_vaccine_illegal_arrests" target="bbc-mirror">中国问题疫苗： 当局逮捕202嫌疑人</a>
 </h2>
 <p>中国爆出非法经营疫苗丑闻后，已经有202人被捕。中国政府周三表示要强化制度监管。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160413_fooc_panama_papers_putin" target="bbc-mirror">记者来鸿：巴拿马文件--力挺普京的俄国人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯赛卡”公司总部</a>
 </h2>
 <p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯赛卡”总部进行了搜查，搜查行动未受任何干扰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_whittingdale_escort" target="bbc-mirror">英国文化大臣惠廷戴尔承认与应召女郎有染</a>
-</h2>
-<p>英国文化大臣约翰·惠廷戴尔承认他曾和一名女子有关系，之后才得知她是应召女郎，但他坚称自己的工作未曾受影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
