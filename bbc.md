@@ -57,7 +57,7 @@
 </h2>
 <p>华盛顿多年以来一直敦促新德里能够签署一项物流供应协议，以允许两国的军队互用对方的领土、机场以及海军基地作为补给、休养生息以及维修等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_cctv_reichenggang_reappears" target="bbc-mirror">“开审芮成钢”： 报道被删 网民爆炒</a>
 </h2>
