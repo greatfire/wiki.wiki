@@ -213,7 +213,7 @@
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITx7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国“八成浅层地下水不适于作为饮用水水源地”</a>
 </h2>
@@ -259,7 +259,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITvY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前民德国安部档案馆将关闭</a>
 </h2>
@@ -294,7 +294,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州警方对难民营展开大搜查行动</a>
 </h2>
