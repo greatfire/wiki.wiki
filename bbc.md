@@ -21,7 +21,7 @@
 </h2>
 <p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯塞卡”总部进行了搜查，搜查行动未受任何干扰。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_panama_papers_china_jiemian_article_removed" target="bbc-mirror">巴拿马文件：上海界面新闻“开脱文”遭删除</a>
 </h2>
