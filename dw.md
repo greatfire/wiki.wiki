@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUvf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国国会大选 初步结果出人意料</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）此次国会议员选举结果事关下届总统选举，因此备受关注。13日的国会选举出口民调显示，目前执政的新世界党（Saenuri Party）没有取得国会中的多数席位。</p>
+<p>
+这一结果可能让不少专家都大吃一惊。因为此前这些专家预计，即使总统朴槿惠的经济政策受到越来越多的批评，她的政党还是会轻松赢得选举。</p>
+<p>
+根据三家电视台公布的出口民调结果，新世界党赢得的席位数介于147和188之间，主要反对党共同民主党（Minjoo Party）可望赢得97－128席。从共同民主党分裂出来不久的国民之党（People's Party）获席次在31至43之间。</p>
+<p>
+<b>日益不满</b></p>
+<p>
+选民表示，他们对朴槿惠政府忽视创造工作岗位的行为极为不满。韩国目前30岁以下人的失业率达到90年代末期金融危机以来的最高点。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19185135/19182666" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19182666_401,00.jpg" alt="Südkorea Parlamentswahlen" title="这一结果可能会影响到朴槿惠的未来计划"></a>
+<p>这一结果可能会影响到朴槿惠的未来计划</p>
+</div> <p>
+一些观察人士估计，这种不满将体现在低投票率上，然而，数据显示，此次投票率比上两次选举都高。</p>
+<p>
+另一些观察认识则猜测，朝鲜日益高涨的强硬姿态将对朴槿惠有利，因为她对朝鲜的态度在韩国一直广受肯定。</p>
+<p>
+新世界党周三的意外败选可能不仅会影响到朴槿惠剩下的总统任期，也会影响到朴槿惠2017年总统任期到期后其政党是否能继续执政。官方结果预计将于周四出炉。</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUr7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：德国截获大批假药  多数来自中国</a>
 </h2>
 <p>
@@ -59,7 +93,7 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUnW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：巴拿马新诗和“剩女”心声</a>
 </h2>
@@ -722,70 +756,6 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 在登记处，这些人的指纹和其他生物数据将被录入数据库，并根据这些数据确定当事人身份，核查他们是否曾以不同姓名骗取救济金，或是否曾有犯罪纪录。</p>
 <p>
 一段时间以来，不断有来自北非的移民因偷盗和性侵事件成为舆论关注焦点。科隆除夕夜的性侵事件中，目前因涉案接受警方调查的犯罪嫌疑人当中有三分之二来自摩洛哥，阿尔及利亚和突尼斯等北非国家。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITYz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京因《海洋安保声明》召见日驻华大使</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）七国集团（G7)外长会议闭幕前发表了一系列声明，其中包括《海洋安保声明》。作为对《海洋安保声明》的抗议，中国外交部周二召见了日本驻华大使以及其他7国集团成员国的驻华公使，并向他们转达了一份“正式抗议书”。</p>
-<p>
-德国驻华的一名公使也在召见之列。日本是本次会议的东道国，负责会议日程的安排，因此中国认为日本在该事件中扮演了更重要的角色。除德国和日本外，7国集团还包括美国、加拿大、英国、法国以及意大利。<br><br>
-此前，中国外交部发言人陆慷在新闻会上回答记者提出相关问题时说：</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%B9%BF%E5%B2%9B%E5%BC%80%E5%B9%95-%E6%97%A5%E6%9C%AC%E6%AC%B2%E6%8F%90%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98/a-19176830" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议广岛开幕 日本欲提南海问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本次G7外长会议的聚集地点极具意义：70年前，美国在日本广岛投下原子弹，如今多国外长齐聚在此地，讨论的主要议题包括去核武化、反恐以及南海问题等。 (10.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B2%99%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E5%90%AF%E7%94%A8%E6%96%B0%E7%81%AF%E5%A1%94/a-19166439" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国在南沙争议岛礁启用新灯塔</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在有多个国家申诉主权的南沙海域，中国再次为一座建造在人工岛礁的新灯塔举行了竣工仪式。 (06.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"中方在中国南沙群岛部分岛礁上的建设活动完全是主权范围内的事，东海和南海的航行与飞越自由也不存在任何问题。中方坚决维护本国领土主权和海洋权益，同时始终致力于同直接有关的当事国在尊重历史事实的基础上，根据国际法，通过谈判协商解决有关争议，维护有关海域的和平稳定。中方不会接受和参与任何非法强加的仲裁案。 "</p>
-<p>
-七国外长周一宣布的《海洋安全声明》包括以下内容，确认根据国际法维护海洋秩序，表明维护航行与上空飞行、合法使用海上专属经济区，依据国际法无害通过海域。</p>
-<p>
-该声明呼吁所有相关国家遵照国际法解决海洋争端，履行具有约束力的法院裁定。</p>
-<p>
-该文件反对改变现状、加剧紧张、具有挑衅性的单方面行动；要求所有国家对大规模填海、建立基地和军事利用等行为保持克制，在国际法框架内展开行动，有效执行南海行动宣言。</p>
-<p>
-中国外交部发言人在周二的发言中对七国集团的做法"表示强烈不满"。他说：</p>
-<p>
-"在当前世界经济复苏乏力的背景下，七国集团本应聚焦全球经济治理与合作，而不是炒作涉海问题，挑起地区矛盾。中方对七国集团有关做法表示强烈不满。我们敦促七国集团各成员国恪守在有关领土争议问题上不持立场的承诺，充分尊重本地区国家的努力，停止一切不负责任的言行，真正为地区和平稳定发挥建设性作用。"</p>
-<p>
-中国在南海与东海同菲律宾、越南及日本等多个地区邻国存在领土主权纠纷。马尼拉已寻求海牙国际仲裁法庭就菲中南海纷争做出仲裁，预计六月将做出判决。</p>
-<p>
-中国官方媒体《环球时报》周一批评日 本在G7外长会议利用东道主身份"幕后大搞'小动作'"，"撺掇G7炒作南海问题包藏卑劣用心"。该报撰文称，G7本应聚焦目前世界最关注的经济及发展议 题，但"日本出于一己私利，在南海问题上造势"。文章引述分析人士指出，日本的目的是要打压中国，而安倍政府打算借南海问题"鼓吹'中国威胁论'，为其松绑军事力量制造口实"，同时也欲扩大地区影响力。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
