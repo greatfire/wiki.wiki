@@ -122,19 +122,19 @@
 </h2>
 <p>日本的研究发现，每天服用一两匙苹果醋，12周后体重下降2~4斤。瑞典也发现，饮用醋的人饱腹感较为强烈。但美国糖尿病协会不主张将醋视为减肥或管理糖尿病的灵丹妙药。                iStock                                问：苹果醋确实有助于减肥吗？它是否有其他的健康效益？答：人类将苹果醋、红酒醋、米醋、蒸馏白醋等各种形式的醋作为药用已经有几个世纪的历史，希波克拉底(Hippocrates)就曾建议用醋来治疗疮肿。现在也有人用它来平复水母蜇伤，亚利桑那州立大学(Arizona State University)营养项目的副主任卡罗尔·S·约翰斯顿(...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160412/t12jager/" target="nyt-mirror">《非请勿入》解密朝鲜绑架日本人计划</a>
 </h2>
 <p>1977年至1983年，至少有17名日本人遭到朝鲜特工的绑架。纽约大学的学者出书讲述了这些诡异的绑架案。但作者没有深入探讨金日成这么做的复杂政治背景。                Koichi Kamoshida/Getty Images                横田惠在朝鲜长大成人。                一位13岁的日本女学生练完羽毛球步行回家时神秘失踪。一对年轻情侣在海滩上散步时失踪。一个母亲和19岁的女儿像往常一样买完日用品回家时也失踪了。1977年至1983年，至少有17名日本人遭到朝鲜绑架。上述这些人就是其中的受害者。纽约大学(New York University...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160412/t12iht-iran05/" target="nyt-mirror">经济制裁解除后，奢侈品巨头瞄准伊朗市场</a>
 </h2>
 <p>几十年来，伊朗都被奢侈品行业所忽视。但在伊朗重新进入全球经济体系之后，不少奢侈品牌开始加快进驻伊朗。尽管挑战重重，奢侈品巨头仍看好伊朗的市场潜力和电商发展。                Newsha Tavakolian for The New York Times                米拉德·穆恩施波（左）和胡曼·达米尔齐正在伊朗开设奢侈品电子商务网站Madeleine Moda。                                                        德黑兰的Roberto Cavalli时装精品店。                    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160412/c12olympus2/" target="nyt-mirror">奥林巴斯的中国代理人（下）：不寻常的报酬</a>
 </h2>
