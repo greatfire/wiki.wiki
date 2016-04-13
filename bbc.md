@@ -87,7 +87,7 @@
 </h2>
 <p>英国文化大臣约翰·惠廷戴尔承认他曾和一名女子有关系，之后才得知她是应召女郎，但他坚称自己的工作未曾受影响。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_panama_papers_china_jiemian_article_removed" target="bbc-mirror">巴拿马文件：上海界面新闻“开脱文”遭删除</a>
 </h2>
