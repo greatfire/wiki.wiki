@@ -21,13 +21,13 @@
 </h2>
 <p>美国官员说，星期一（4月11日）和星期二发生的事件是“近期记忆中最具进攻性的动作之一”。美国军舰指挥官形容这样的飞行是“模拟攻击”。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_myanmar_strong_earthquake" target="bbc-mirror">缅甸中部地区发生6.9级强烈地震</a>
 </h2>
 <p>这次地震发生在缅甸城市曼德勒附近，震源深度135公里，在印度、中国和孟加拉国的某些地区都有震感。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_world_us_election_trump_republican_conspiracy" target="bbc-mirror">美国大选：特朗普批评共和党委员会对他不公</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国爆出非法经营疫苗丑闻后，已经有202人被捕。中国政府周三表示要强化制度监管。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_korea_voting_poll" target="bbc-mirror">韩国国会大选：“执政党未获绝对多数”</a>
 </h2>
