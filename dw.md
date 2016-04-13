@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUMC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”李嘉诚“榜上有名”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）澳大利亚ABC电视台上周花大篇幅报道与"巴拿马文件"相关的新闻。电视报道中也提到香港首富李嘉诚。据报道，"巴拿马文件"中包含李嘉诚香港身份证的图像。报道中还称，长江基建要求莫萨克•冯赛卡律师事务所为其业务提供最高级别的保密。</p>
+<p>
+香港《南华早报》就此报道向长江基建提出问询，对方回应说，长江基建完全遵守了公司运作所在国家的法律。</p>
+<p>
+澳大利亚媒体的报道中也并未指出长江基建存在任何违法违规行为，只是称这家公司在缴税的问题上未能保持充分的透明度。</p>
+<p>
+《南华早报》在其报道中写道，"业内人士指出，香港很多公司出于多种理由都会设立离案公司，这种做法本身没有问题。即使这些离岸公司通常会在贪腐弊案中出现，而且被用于秘密转移违法所得"。</p>
+<p>
+《纽约时报》在一篇报道中指出，中国公民在海外开设离岸公司并非违法，而且存在着很多这样做的理由。数以千计的中国人在英属维尔京群岛以及塞舌尔拥有类似的离岸公司。不过，"巴拿马文件"让人们窥探到中国的政治精英已深入到全球律师以及富裕商人的巨大网络，可以通过支付费用构建的这些公司能够隐去他们的个人财富。</p>
+<p>
+"巴拿马文件"中涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。负责宣传事务的刘云山以及副总理张高丽的亲属也被指涉及利用离岸公司隐瞒资产运作。彭博通讯社曾在2012年报道了习近平家族海外财富事宜，但本次的报道称邓曾还拥有3家离岸公司，但这是在习近平上任中共总书记及国家主席之前。主持分析相关数据的国际调查报道记者联盟（ICIJ）指出， 在莫萨克·冯赛卡律所的全球业务中，来自中国大陆和香港的离岸公司比例占到29%。</p>
+<p>
+上周，中国外长王毅与到访的德国外长施泰因迈尔共同出席记者会时表示，中国政府看到了 "巴拿马文件"所透露和澄清的信息。但他补充说，恐怕先要弄清事实。除此以外，王毅没有进一步说明中国政府是否会根据"巴拿马文件"所透露的信息采取行动。他只是说，在中国人民的支持下，反腐取得了进展。正如中国领导人习近平所说，中国会继续走反腐的道路。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度部分被封  可疑男子被捕</a>
 </h2>
 <p>
@@ -822,83 +845,6 @@ C.奢侈品类，例如名表、珠宝首饰、箱包的税率上调至60%左右
 自香港书商事件以来，国际社会对于中国在海外的活动愈加担忧，同时有声音指责中国执法部门在香港特别行政区非法操作。</p>
 <p>
 1949年以来，台湾一直拥有独立的政府和司法体系。2009年，台湾与中国签署了《两岸经济合作架构协议》。尽管如此，北京始终将台湾看作其领土的一部分，并声称"不放弃使用武力解决台湾问题"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IT5G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">非常联盟：欧洲钢铁业雇主和工人联手敲警钟</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一，德国最大的钢铁生产公司蒂森克虏伯钢铁厂的工人决定停工一天进行抗议。表面看这是一场劳工抗争活动，但这场活动却恰恰受到钢铁业雇主的支持。钢铁业老板们不仅口头支持，行动上更是同工人一道走上街头。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B3%E5%81%9C%E9%92%A2%E9%93%81%E5%8E%82-%E7%9B%B8%E8%BE%83%E4%B8%9C%E9%83%A8%E6%96%B0%E7%96%86%E7%97%9B%E6%84%9F%E6%9B%B4%E5%BC%BA/a-19089789" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关停钢铁厂 相较东部新疆“痛感”更强</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了化解钢铁、煤炭等行业产能过剩的问题，中国计划关停一大批钢铁、煤炭企业。在这一关停过程中，新疆地区的“痛感”大概要比东部工业地区更为强烈。 (06.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E6%B6%88%E8%B4%B9%E4%B8%8B%E6%BB%91-%E9%92%A2%E9%93%81%E7%85%A4%E7%82%AD%E4%B8%9A%E5%B0%86%E8%A3%81180%E4%B8%87%E4%BA%BA/a-19081662" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国煤炭消费下滑 钢铁煤炭业将裁180万人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据中国国家统计局公布的最新数据，中国煤炭消费量连续第二年出现下滑。与此同时，中国人社部宣布将分流安置180万职工，化解钢铁煤炭业产能过剩问题。 (29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%B7%A5%E4%BA%BA%E6%80%A5%E4%BA%86-%E4%B8%8D%E6%BB%A1%E4%B8%AD%E5%9B%BD%E9%92%A2%E9%93%81%E5%80%BE%E9%94%80/a-19049084" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲工人“急了”！ 不满中国钢铁倾销</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数以千计的欧洲钢铁业工人看到了行业面临的经营困境，周一（2月15日）在布鲁塞尔街头举行集会游行，抗议中国廉价的钢铁产品如洪水般倾销到欧洲市场。 (15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-劳资双方一同抗争的原委是该行业陷入的一场深刻的危机，他们希望通过抗议手段争取政界的同情与支持。</p>
-<p>
-蒂森克虏伯公司的员工委员会主席贝克（Günter Back）说，现在关系到大家的工作岗位，2016年可能是钢铁行业决定生死的关键一年。国际钢铁联合会主席埃德（Wolfgang Eder）也表示，"如果政界不立即采取行动以保证工业的未来，欧洲将会继续流失数万个工作岗位。"</p>
-<p>
-着眼于未来，钢铁业担心其生存。一方面，欧洲从中国进口大量廉价钢铁产品，另一方面，欧洲范围内实施更高标准的气候保护和能源标准，而这些都提高钢铁业的成本。根据蒂森克虏伯的员工委员会的数据，每两个工作位置中就有一个会丧失。这个位于德国杜伊斯堡的钢铁公司目前有大约13000名员工。如果员工委员会的预测果真兑现，那该地将会出现一场灾难，因为"每一个钢铁行业的工作岗位都联系着4至5个辅助性工作位置。"</p>
-<p>
-周一清晨，蒂森克虏伯公司的生产设备被关闭，按计划当天下午来自政界和工会的领导人也会出席在企业大门前的抗议集会地点。除德国五金工会主席霍夫曼（Jörg Hofmann）外，德国联邦经济部长加布里尔（Sigmar Gabriel）、北威州州长克拉夫特（Hannelore Kraft）以及德国钢铁经济联合会主席克霍夫（ Hans Jürgen Kerkhoff）也会赶到现场。同一日，德国的萨尔州、柏林也有计划举行抗议钢铁业萎缩的集会。</p>
-<p>
-今年2月，钢铁行业数千名工人和经理层人士在布鲁塞尔欧盟总部前举行了抗议。而这些抗议活动并非徒劳：欧盟决定对一些来自中国的钢铁产品施加惩罚性关税，对另一些是否附加关税正在进行评估。</p>
-<p>
-不过，这些措施并不能完全消除德国钢铁业的忧虑。德国钢铁经济联合会主席克霍夫表示，德国钢铁业拥有很强的竞争力，不能因为别国的倾销以及收紧排放权交易规定，而全部葬送。他说"这样做非常荒谬"，而为此布鲁塞尔和柏林必须作出决定。</p>
-<p>
-数天前，联邦经济长加布里尔发出支持该行业的信号，但他并没有具体阐明怎样支持。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19178042/18173596" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18173596_404,00.jpg" alt=" Symbolbild Deutschland als Krisengewinner" title="德国头号钢铁公司蒂森克虏伯位于杜伊斯堡的一座炼钢厂"></a>
-<p>德国头号钢铁公司蒂森克虏伯位于杜伊斯堡的一座炼钢厂</p>
-</div> 
-<p>
-<strong>为行业生存，科技创新是王道</strong></p>
-<p>
-企业咨询公司的专家们则认为，长远看，欧洲钢铁企业最大的生存希望在于科技创新。贸易保护性措施如提高关税等等只能让情况得到暂时缓解。同其他欧洲国家相比，德国的钢铁业的状态相对良好，但专家表示，"来自中国的竞争，即便在科技创新领域，也是一刻也没有放松。"从目前的状况看，欧洲只领先中国大约5年。</p>
-<p>
-批评者一直以来不断发出警告认为，欧洲范围内钢铁业的萎缩不可避免。南欧很多钢铁企业的生产并不饱和。国际钢铁联合会主席埃德不久前表示赞同关闭一些钢铁厂的建议。他说，除了采取反倾销措施外，在关闭工厂以及降低企业产能的过程中对工人提供补贴都在考虑之中。</p>
-<p>
-钢铁行业在行动。蒂森克虏伯总裁吉辛格（Heinrich Hiesinger）说，行业整顿是必须的。目前有传闻说，德国的头号钢铁公司蒂森克虏伯正在同印度钢铁巨头塔塔公司谈判筹建合资公司项目，即把塔塔公司在荷兰的工厂与蒂森克虏伯在欧洲的钢铁业务合并。如果谈判成功，将会为母公司带来节省劳动力成本的效益。</p>
-
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
