@@ -21,7 +21,7 @@
 </h2>
 <p>从巴西总统迪尔玛·罗塞夫的联合政府退出的两个政党表示他们要投票支持对总统进行弹劾，因为她操纵政府帐目。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>流亡的西藏精神领袖达赖喇嘛前不久在谈到他的转世继承问题时说他本人支持民主制度。中国坚持按照历史传承继续达赖喇嘛转世制度，但中央政府册封达赖喇嘛转世的历史继承问题也可能变得很复杂。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>中国湖南省一名市民与同性恋男友控告当地民政局拒绝其登记结婚申请，长沙地区法院在周三（4月13日）很快判决原告败诉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_eu_immigration" target="bbc-mirror">欧元区经济危机令更多移民涌入英国</a>
 </h2>
 <p>研究指出，欧元区的就业危机令更多来自南欧的移民移居到英国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">台湾陆委会：争取三日内赴中国探视肯尼亚案台湾人</a>
 </h2>
