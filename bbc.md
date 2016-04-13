@@ -45,7 +45,7 @@
 </h2>
 <p>根据投票站出口所作的民意调查，韩国执政党预料将失去在国会中的绝对多数优势。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_dilma_rousseff" target="bbc-mirror">更多巴西议员支持弹劾总统罗塞夫</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>平淡无奇的日子，匆忙庸碌的生活，在刘涛的镜头里，忽然变得妙趣横生，空灵隽永。刘涛的工作是抄水表，他的粉丝称他是“街头摄影师”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_liu_tao_street_photos" target="bbc-mirror">图片故事：定格平凡日子里的感动瞬间</a>
 </h2>
 <p>平淡无奇的日子，匆忙庸碌的生活，在刘涛的镜头里，忽然变得妙趣横生，空灵隽永。刘涛的工作是抄水表，他的粉丝称他是“街头摄影师”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_watch_dalai_lama_reincarnations" target="bbc-mirror">透视中国：达赖喇嘛转世问题会更加复杂吗?</a>
 </h2>
 <p>流亡的西藏精神领袖达赖喇嘛前不久在谈到他的转世继承问题时说他本人支持民主制度。中国坚持按照历史传承继续达赖喇嘛转世制度，但中央政府册封达赖喇嘛转世的历史继承问题也可能变得很复杂。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
 </h2>
