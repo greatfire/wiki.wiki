@@ -63,7 +63,7 @@
 </h2>
 <p>经济的迅猛增长往往伴随着社会问题。要观察这些社会问题和社会代价的最佳角度，无疑是中国的“留守儿童”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_same-sex_marriage_case" target="bbc-mirror">中国首例同性婚姻维权案判同性恋者败诉</a>
 </h2>
