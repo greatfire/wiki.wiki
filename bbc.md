@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯塞卡”公司总部</a>
+</h2>
+<p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯塞卡”总部进行了搜查，搜查行动未受任何干扰。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_panama_papers_china_jiemian_article_removed" target="bbc-mirror">巴拿马文件：上海界面新闻“开脱文”遭删除</a>
 </h2>
 <p>界面新闻网上的这篇“境外博客”上周即在海外华文媒体上出现。界面称此文来源为“读家”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_water_pollution" target="bbc-mirror">中国水利部：“八成地下水不能饮用”报道解读有误</a>
 </h2>
 <p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_vid_china_left_behind_children_zhan_jiayue" target="bbc-mirror">中国留守儿童：与祖父母留在农村的詹嘉悦</a>
-</h2>
-<p>过去数十年，中国经济崛起，举世触目。不过，经济发展却有代价，当中最深受影响的群体就是农村的“留守儿童”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
