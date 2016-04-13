@@ -392,7 +392,7 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度部分被封  可疑男子被捕</a>
 </h2>
