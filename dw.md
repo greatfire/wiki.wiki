@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度部分被封  可疑男子被捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二晚间（4月12日），荷兰首都阿姆斯特丹的史基浦机场（Schiphol Airport）部分区域被疏散。机场一名发言人称，因机场出现"可疑情况"，一名男子被捕。据荷兰军警的报道称，拆弹小组对这名男子的行李进行了检查。大量警方人员还对机场大厅主要入口的汽车站进行了搜查。除机场外，一附近旅馆的客人也被警方疏离。</p>
+<p>
+史基浦机场在社交网站Twitter公布了机场部分区域疏散的消息。期间，机场航班没有受到影响，继续运行。地铁站也正常运行。</p>
+<p>
+<b>解除封锁</b></p>
+<p>
+数小时后，机场被封锁区域解除警戒。警方透露，安全人员的此次行动已结束。全副武装的警察和执行任务的车辆曾封锁机场入口处。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19182707/19182528" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19182528_401,00.jpg" alt="Niederlande Flughafen Schiphol Amsterdam Polizei Absperrung"></a>
+
+</div> <p>
+3月22日布鲁塞尔扎芬特姆机场和地铁站发生恐袭爆炸袭击。之后，阿姆斯特丹机场也紧急升级其安全措施。史基浦机场是欧洲规模最大的机场之一，是转机乘客重要的枢纽之一。机场每年迎接5000多万名旅客。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度被封  一可疑男子被捕</a>
 </h2>
 <p>
@@ -43,7 +71,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUCR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储官员呼吁加息需谨慎</a>
 </h2>
@@ -874,32 +902,6 @@ C.奢侈品类，例如名表、珠宝首饰、箱包的税率上调至60%左右
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IT1x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜情报高官 转投韩国怀抱</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）韩国国防部发言人周一（4月11日）表示，一名上校级别的朝鲜军官在去年投奔韩国，该军官之前效力于负责对韩国等国间谍活动的朝鲜侦察总局。韩方表示，不能向公众披露更多细节。</p>
-<p>
-尽管一再有关于普通朝鲜士兵脱北的报道，然而如此级别的情报军官转投韩国则很不寻常。3天前，刚有报道称，一家驻外朝鲜饭店的13名工作人员集体脱北、来到韩国。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19177837/16776338" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16776338_404,00.jpg" alt="Flagge Fahne Nordkorea"></a>
-
-</div> 
-<p>
-这13人在驻外朝鲜饭店工作，借机逃到了韩国。韩国统一部发言人表示，这可能是联合国新近加强对朝制裁的第一波影响。这13人--1名男性经理和12名女性雇员是在周四抵达韩国的，但没有提及是来自哪个国家。韩国方面称，这是第一次有如此多朝鲜餐厅员工在国外集体脱北。</p>
-<p>
-目前朝鲜半岛局势极为紧张。作为对朝鲜一月份核试验以及火箭发射的回应，联合国加强了对这个封闭、孤立的共产主义政权的制裁，而韩国同时还有自己针对朝鲜的制裁措施。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
