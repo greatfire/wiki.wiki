@@ -27,7 +27,7 @@
 </h2>
 <p>不仅如此，IMF还说，关于英国是否要离开欧盟的辩论，已经给投资者造成不确定。而最终若真的离开欧盟，这种不确定会加剧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_world_brazil_rousseff_temer_coup" target="bbc-mirror">或遭弹劾 巴西总统罗塞夫指副总统“政变”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国贵州开庭审理跨性别者C先生的就业歧视案后，接受BBC中文网专访，谈此案及中国跨性别人士的生活状况。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160412_imf_world_economy" target="bbc-mirror">IMF:世界经济“放缓了太久”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾财政部12日表示，不能容许“主权被矮化”而加入亚投行。中方至今态度坚定，台湾官方则表示将持续争取。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_india_us_agreement" target="bbc-mirror">美印同意共享军事物流供应以抗衡中国</a>
 </h2>
