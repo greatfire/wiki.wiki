@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_china_left_behind_children" target="bbc-mirror">观察：中国留守儿童的家庭与生活</a>
+</h2>
+<p>经济的迅猛增长往往伴随着社会问题。要观察这些社会问题和社会代价的最佳角度，无疑是中国的“留守儿童”。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_same-sex_marriage_case" target="bbc-mirror">中国首例同性婚姻维权案判同性恋者败诉</a>
 </h2>
 <p>中国湖南省一名市民与同性恋男友控告当地民政局拒绝其登记结婚申请，长沙地区法院在周三（4月13日）很快判决原告败诉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160412_coc_china_officer_willingly_demoted_" target="bbc-mirror">大家谈中国：“局长请辞干科员”的正常与不正常</a>
 </h2>
 <p>当依附在权力之上的腐利被剔除，权力受到监督，没有“油水”可捞了，那些意志不坚定，在干实事上缺乏动力的干部，就有了变为闲职的意愿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_hk_libo_unfortunate" target="bbc-mirror">中联办高官王振民：李波案“非常不幸”</a>
-</h2>
-<p>新上任的香港中联办法律部部长王振民首次就香港书商李波失踪案表态，称其为“非常不幸”的事件，不应该在香港重演。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
