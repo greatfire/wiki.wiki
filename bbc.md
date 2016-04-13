@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_watch_dalai_lama_reincarnations" target="bbc-mirror">透视中国：达赖喇嘛转世问题会更加复杂吗?</a>
+</h2>
+<p>流亡的西藏精神领袖达赖喇嘛前不久在谈到他的转世继承问题时说他本人支持民主制度。中国坚持按照历史传承继续达赖喇嘛转世制度，但中央政府册封达赖喇嘛转世的历史继承问题也可能变得很复杂。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
 </h2>
 <p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>英国文化大臣约翰·惠廷戴尔承认他曾和一名女子有关系，之后才得知她是应召女郎，但他坚称自己的工作未曾受影响。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_panama_papers_china_jiemian_article_removed" target="bbc-mirror">巴拿马文件：上海界面新闻“开脱文”遭删除</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_tw_refused_relegated_in_aiib" target="bbc-mirror">不容许中国“降格” 台湾持续争取亚投行</a>
 </h2>
 <p>台湾财政部12日表示，不能容许“主权被矮化”而加入亚投行。中方至今态度坚定，台湾官方则表示将持续争取。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_india_us_agreement" target="bbc-mirror">美印同意共享军事物流供应以抗衡中国</a>
-</h2>
-<p>华盛顿多年以来一直敦促新德里能够签署一项物流供应协议，以允许两国的军队互用对方的领土、机场以及海军基地作为补给、休养生息以及维修等。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
