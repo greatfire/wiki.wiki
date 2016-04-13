@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUnW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：巴拿马新诗和“剩女”心声</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"巴拿马文件"波及众多世界政要和名流，然而这股风吹到中国，却被坚固的"长城"挡了个密不透风。《南德意志报》（SZ）周三发表驻京记者评论文章指出，巴拿马已经在中国的微博上消失差不多一个星期了。使用微博搜索功能，输入"巴拿马"关键字，得到的回复是"根据相关法律法规和政策，搜索结果未予显示。"而使用"习近平"和"巴拿马"或者"姐夫"关键词，也得不到搜索结果。</p>
+<p>
+姐夫，这个原本稀松平常的亲戚称谓，一夜之间再次成为中国数字空间的敏感词。与习近平的姐夫邓家贵一样出现在巴拿马文件中的，还有前总理李鹏的女儿李小琳。《南德意志报》的文章援引"自由微博"（FreeWeibo）写道，"其实在2012年，邓家贵就已经出现在舆论的视野中。当时彭博社（Bloomberg）的记者调查揭露了习近平姐姐及其丈夫的秘密资产。自从那时起，'姐夫'就成为中国网民常用的指代腐败和权力高层裙带关系的暗语。"</p>
+<p>
+<b>旧诗新咏</b></p>
+<p>
+作者Kai Strittmatter还引用了网民中间流传的一首诗，这首诗模仿余光中的《乡愁》，对巴拿马丑闻给中国高层带来的尴尬进行了辛辣讽刺："小时候，巴拿马是一条宽宽的运河，太平洋在这头，大西洋在那头；长大后，巴拿马是一个独立的国家，哥伦比亚在这头，哥斯达黎加在那头；后来啊，巴拿马是一道长长的地峡，北美洲在这头，南美洲在那头；而现在，巴拿马是一堆泄漏的文件，姐夫在这头，小舅子在那头。"</p>
+<p>
+面对巴拿马文件所引起的轩然大波，北京显然有些措不及防。《南德意志报》的文章分析道："北京从三个不同的方向展开回击。
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%AB%98%E5%B1%82%E9%A6%96%E6%AC%A1%E5%AF%B9%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A1%A8%E6%80%81/a-19175020">外交部</a>驳回了所谓的'捕风捉影'，而审查机构从第一天就开始全面展开工作：'如果在网页上出现外国媒体攻击中国的内容，将会造成严重后果'，这是'中国数字时代'网站曝光的一份高层向媒体编辑部下达的指令。"</p>
+<p>
+作者认为，中共的宣传机器在这一风波的处理中也迷失了方向。《环球时报》先是在上周发表了一篇评论文章，指出"偷或编'巴拿马文件'者绝非等闲之辈"，称之为西方意识形态联盟打击非西方世界政治精英和关键组织的一种新手段。然而，这样的文章反而会吸引中国人对这一话题的注意力，所以这篇评论文章很快又从网络上被删除。</p>
+<p>
+对于巴拿马文件丑闻对中国造成的影响，作者评论道："面对普通大众，审查机器运行得还是相当有效，仅有少部分使用翻墙技术手段的城市精英阶层了解到相关信息。然而，中共精英阶层中也有一部分人知晓，这会给习近平带来更大的困扰：这位中共总书记面临着巨大压力，因为他的反腐运动和与之相关的党内清洗运动已经树敌颇多。这些不断曝光的有关他姐夫的丑闻，会使得他的弱点暴露在对手面前。"</p>
+<p>
+<b>"我是剩女我自豪"</b></p>
+<p>
+近日来在中国网络走红的一段视频也引起了德语媒体的关注。德国n-tv电视台网页版发表文章，关注护肤品牌SK-II拍摄的宣传片《剩女反击战（Marriage Market Takeover）》所引起的有关"剩女"话题的讨论。由于在德国，年轻女性所面临的婚姻压力并不像在中国那么大，所以文章作者开篇就描述了"剩女"这个标签给中国女性造成的阴影："在中国，年近30岁还没有找到老公的女性，就会被称作'剩女'。一些有意识选择不结婚的女性可以对此一笑置之，但是对于大多数年轻女性来说，'剩女'这个标签就意味着灾难。"</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/irfd74z52Cw?wmode=transparent" frameborder="0" allowfullscreen></iframe></div>
+<p>这部短片是SK-II"改变命运"系列宣传片中的一部，画面先是展示了多名大龄未婚女性所受到的压力，来自社会，也来自父母。说到苦处，几位女性不禁潸然泪下。不过，短片后半段基调转向积极，展示了她们在上海一座广场挂出自信的特写照片，说出自己的心声，比如：我不想为结婚而结婚，那并不会过得快乐。文章作者评论道："言下之意就是：一位有魅力的女性不一定需要男人。……美国女权主义者Leta Hong Fincher在推特种发文写道：终于有一个广告片是在赞美年轻、独立的中国女性。"</p>
+<p>
+"仅仅一部宣传片，仅仅因为几个女性挂出自己的照片，写上内心的情感独白，难以想象会对深层次的社会问题带来什么影响。尽管如此，这部短片显示，女性的形象在中国正在发生变化"，作者指出，该片在发表的头几天就获得了将近200万的点击量。不少女性在评论中写道，她们感觉自己受到了极大鼓舞。</p>
+<p>
+<em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUjg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿警方在边界对难民施放催泪弹</a>
 </h2>
 <p>
@@ -127,7 +159,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUa5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国首例同性恋结婚诉讼被法庭驳回</a>
 </h2>
@@ -259,7 +291,7 @@
 <p>
 </p></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUMC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”李嘉诚“榜上有名”</a>
 </h2>
@@ -310,7 +342,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度被封  一可疑男子被捕</a>
 </h2>
@@ -742,67 +774,6 @@
 <a href="http://dw.com/zh/%E6%95%B0%E5%8D%83%E9%9A%BE%E6%B0%91%E8%B5%B7%E8%AF%89%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E5%AE%A1%E6%89%B9%E6%9C%BA%E6%9E%84%E4%B8%8D%E4%BD%9C%E4%B8%BA/a-19011160">个案审核</a> ，这种审核程序本身已经决定处理申请的过程需要相当长的时间。对于加快和简化难民申请程序呼声的反对观点包括，每一份难民申请都关系到一个人的命运，不能为了打击经济难民就摒弃给躲避战乱和迫害的有难之人提供帮助的初衷。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITYz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京指七国集团挑起地区矛盾</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）七国集团（G7)外长会议闭幕前发表了一系列声明，其中包括《海洋安保声明》。周二中国外交部发言人陆慷在新闻会上回答记者提出相关问题时说：</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%B9%BF%E5%B2%9B%E5%BC%80%E5%B9%95-%E6%97%A5%E6%9C%AC%E6%AC%B2%E6%8F%90%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98/a-19176830" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议广岛开幕 日本欲提南海问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本次G7外长会议的聚集地点极具意义：70年前，美国在日本广岛投下原子弹，如今多国外长齐聚在此地，讨论的主要议题包括去核武化、反恐以及南海问题等。 (10.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B2%99%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E5%90%AF%E7%94%A8%E6%96%B0%E7%81%AF%E5%A1%94/a-19166439" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国在南沙争议岛礁启用新灯塔</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在有多个国家申诉主权的南沙海域，中国再次为一座建造在人工岛礁的新灯塔举行了竣工仪式。 (06.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"中方在中国南沙群岛部分岛礁上的建设活动完全是主权范围内的事，东海和南海的航行与飞越自由也不存在任何问题。中方坚决维护本国领土主权和海洋权益，同时始终致力于同直接有关的当事国在尊重历史事实的基础上，根据国际法，通过谈判协商解决有关争议，维护有关海域的和平稳定。中方不会接受和参与任何非法强加的仲裁案。 "</p>
-<p>
-七国外长周一宣布的《海洋安全声明》包括以下内容，确认根据国际法维护海洋秩序，表明维护航行与上空飞行、合法使用海上专属经济区，依据国际法无害通过海域。</p>
-<p>
-该声明呼吁所有相关国家遵照国际法解决海洋争端，履行具有约束力的法院裁定。</p>
-<p>
-该文件反对改变现状、加剧紧张、具有挑衅性的单方面行动；要求所有国家对大规模填海、建立基地和军事利用等行为保持克制，在国际法框架内展开行动，有效执行南海行动宣言。</p>
-<p>
-中国外交部发言人在周二的发言中对七国集团的做法"表示强烈不满"。他说：</p>
-<p>
-"在当前世界经济复苏乏力的背景下，七国集团本应聚焦全球经济治理与合作，而不是炒作涉海问题，挑起地区矛盾。中方对七国集团有关做法表示强烈不满。我们敦促七国集团各成员国恪守在有关领土争议问题上不持立场的承诺，充分尊重本地区国家的努力，停止一切不负责任的言行，真正为地区和平稳定发挥建设性作用。"</p>
-<p>
-中国在南海与东海同菲律宾、越南及日本等多个地区邻国存在领土主权纠纷。马尼拉已寻求海牙国际仲裁法庭就菲中南海纷争做出仲裁，预计六月将做出判决。</p>
-<p>
-中国官方媒体《环球时报》周一批评日 本在G7外长会议利用东道主身份"幕后大搞'小动作'"，"撺掇G7炒作南海问题包藏卑劣用心"。该报撰文称，G7本应聚焦目前世界最关注的经济及发展议 题，但"日本出于一己私利，在南海问题上造势"。文章引述分析人士指出，日本的目的是要打压中国，而安倍政府打算借南海问题"鼓吹'中国威胁论'，为其松绑军事力量制造口实"，同时也欲扩大地区影响力。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
