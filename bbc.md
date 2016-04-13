@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_economy_china_imf_debt_warning" target="bbc-mirror">IMF：中国1.3万亿美元银行对企业贷款有风险</a>
+</h2>
+<p>除了中国外，IMF今天还警告称，过去六个月里，全球金融稳定的风险加剧。其中原因也包括大宗商品价格的下跌和中国经济的担忧等。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_us_human_rights_report_china" target="bbc-mirror">美国年度人权报告严厉批评中国人权状况</a>
+</h2>
+<p>报告指出，数百名中国律师和法律工作者受到讯问和调查，甚至在未经起诉的情况下遭秘密地点关押长达数月，也不能同法律代表及家人见面。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_us_russia_boltic_encounter" target="bbc-mirror">俄战机贴近飞过美战舰引起美国严重不安</a>
 </h2>
 <p>美国官员说，星期一（4月11日）和星期二发生的事件是“近期记忆中最具进攻性的动作之一”。美国军舰指挥官形容这样的飞行是“模拟攻击”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">中国国台办：陆委会探视涉电信诈骗案台湾人“有困难”</a>
 </h2>
 <p>中国国务院台湾事务办公室周三回应台湾行政院大陆委员会，表示欢迎台湾组团到中国了解在肯尼亚涉及对中国民众电信诈骗案之台湾人案情，但安排探视“有困难”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_south_korea_voting" target="bbc-mirror">韩国举行国会选举：牵动明年大选</a>
-</h2>
-<p>韩国政治圈在步入早春后已展开火药味浓厚的厮杀战。星期三（4月13日）登场的，是4年一度的国会选举。据最新民调显示，在野阵营分裂的情况下，执政的新世界党将有机会取得过半席次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160413_tesco_sell_side_business" target="bbc-mirror">乐购向阿里巴巴出售亚洲电商Lazada控股权</a>
-</h2>
-<p>乐购已经将东南亚电商平台Lazada控股权转让给中国电商巨头阿里巴巴。乐购还计划出售连锁园艺、连锁咖啡店以及连锁酒店，希望回归连锁超市主业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
