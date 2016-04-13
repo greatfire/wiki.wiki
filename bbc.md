@@ -21,7 +21,7 @@
 </h2>
 <p>中国爆出非法经营疫苗丑闻后，已经有202人被捕。中国政府周三表示要强化制度监管。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_korea_voting_poll" target="bbc-mirror">韩国国会大选：“执政党未获绝对多数”</a>
 </h2>
