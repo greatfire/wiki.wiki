@@ -72,7 +72,7 @@
 </h2>
 <p>二胖这一家子，莫非真的想解放全人类？！<br><img src="http://ww2.sinaimg.cn/large/006oZDbdgw1f2u9r1to93j30cv0e2dh3.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3963558415133150" target="freeweibo-mirror">SPAM //@逻辑_50493: / //@龙神帝魂: […</a>
 </h2>
@@ -90,7 +90,7 @@
 </h2>
 <p>SPAM //@Merlot杜樱:[嘻嘻] //@梁惠王:哈哈。 //@天涯赵瑜:同意博主所言：））//@邓相超: //@龙神帝魂: [怒]<br><br>RE: 这个私人医生完全在说胡话[挖鼻] http://t.cn/Rqx9BhC</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3963539825947783" target="freeweibo-mirror">最后一张图片上的“门口”显然是形容词，博主拿这个与其他几张图…</a>
 </h2>
