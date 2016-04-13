@@ -18,25 +18,25 @@
 </h2>
 <p>//@童之伟:并非上了paper的都有问题，更不是上了paper的都没有问题，要具体情况具体对待。关键是要公开透明，要让公民自由表达看法。<br><br>RE: 【境外博客：习总管教好子女和亲戚没？ | 界面新闻】 http://t.cn/RqxFgs8<br><img src="http://ww1.sinaimg.cn/large/6bf8bea4jw1f2uboozeklj20jg0b4dhq.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3963582456499840" target="freeweibo-mirror">→_→//@GrowEasy:他有什么义务澄清亲属的事情呢？…</a>
 </h2>
 <p>→_→//@GrowEasy:他有什么义务澄清亲属的事情呢？何况是在他掌权之前发生的。难道要他自己站出来表功——是我让他们在我上台前关掉的？<br><br>RE: 【中国在回应那个文件？】 这篇文章看起来有理有据，不会没有背景。既然如此，为什么不通过正常渠道第一时间澄清呢？那样做既是作为国家领导人的应尽义务，还可以及时消除负面影响，在形象上加分。『境外博客：习总管教好子女和亲戚没？』http://t.cn/RqxYpms<br><img src="http://ww4.sinaimg.cn/large/4ce32014gw1f2u8yvoh2lj20k00tajwg.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3963582230818942" target="freeweibo-mirror">SPAM 境外博客：习总管教好子女和亲戚|界面新闻 http…</a>
 </h2>
 <p>SPAM 境外博客：习总管教好子女和亲戚|界面新闻 http://t.cn/RqJvx79</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3963582179639339" target="freeweibo-mirror">【境外博客：习总管教好子女和亲戚没？】作为一个国家领导人理应…</a>
 </h2>
 <p>【境外博客：习总管教好子女和亲戚没？】作为一个国家领导人理应有更高的标准，这是民众要求的，也是国际通行的道德标准。...@界面 http://t.cn/RqxQtWt<br><img src="http://ww4.sinaimg.cn/large/652c11a8jw1f2uc8io23cj20g4096jsy.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3963578878519948" target="freeweibo-mirror">博主很有意思[嘻嘻]//@用户周千骢:海外敌对势力，暗箱操作…</a>
 </h2>
