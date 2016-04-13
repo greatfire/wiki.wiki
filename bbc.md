@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160413_tesco_sell_side_business" target="bbc-mirror">乐购向阿里巴巴出售亚洲电商Lazada控股权</a>
+</h2>
+<p>乐购已经将东南亚电商平台Lazada控股权转让给中国电商巨头阿里巴巴。乐购还计划出售连锁园艺、连锁咖啡店以及连锁酒店，希望回归连锁超市主业。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯塞卡”公司总部</a>
 </h2>
 <p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯塞卡”总部进行了搜查，搜查行动未受任何干扰。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_whittingdale_escort" target="bbc-mirror">英国文化大臣惠廷戴尔承认与应召女郎有染</a>
+</h2>
+<p>英国文化大臣约翰·惠廷戴尔承认他曾和一名女子有关系，之后才得知她是应召女郎，但他坚称自己的工作未曾受影响。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160412_hkreview_hk-film_ten_years" target="bbc-mirror">香港观察：电影《十年》效应</a>
 </h2>
 <p>香港电影《十年》惹来全城热话，一票难求，却又遭中国全面封杀，这部“预言书”，威力何在？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160412_press_review_china_football" target="bbc-mirror">英媒：中国力争2050年成为世界足球强国</a>
-</h2>
-<p>路透社周二（4月12日）报道了中国国家发改委最新公布的振兴足球大计。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_china_water_pollution" target="bbc-mirror">中国水利部：“八成地下水不能饮用”报道解读有误</a>
-</h2>
-<p>中国水利部周一反驳日前关于超过八成的中国地下水遭到污染已不适合人类饮用的报道，称其采用的是“浅层地下水”数据，而非做为饮用水源的深层地下水。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
