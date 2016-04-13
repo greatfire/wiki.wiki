@@ -21,7 +21,7 @@
 </h2>
 <p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_china_left_behind_children" target="bbc-mirror">观察：中国留守儿童的家庭与生活</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>界面新闻网上的这篇“境外博客”上周即在海外华文媒体上出现。界面称此文来源为“读家”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_uk_economy_imf_warning_referendum" target="bbc-mirror">IMF：英国脱欧将产生“严重区域与国际损害”</a>
 </h2>
