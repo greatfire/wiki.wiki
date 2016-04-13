@@ -63,13 +63,13 @@
 </h2>
 <p>台湾行政院大陆委员会主任委员夏立言周三表示，将争取在三日内组团前往中国探视从肯尼亚被遣送至中国的45名台湾人，周二两岸事务首长首度以热线商讨肯尼亚案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">中国国台办：陆委会探视涉电信诈骗案台湾人“有困难”</a>
 </h2>
 <p>中国国务院台湾事务办公室周三回应台湾行政院大陆委员会，表示欢迎台湾组团到中国了解在肯尼亚涉及对中国民众电信诈骗案之台湾人案情，但安排探视“有困难”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_south_korea_voting" target="bbc-mirror">韩国举行国会选举：牵动明年大选</a>
 </h2>
