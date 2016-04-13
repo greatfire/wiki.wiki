@@ -39,7 +39,7 @@
 </h2>
 <p>中国贵州开庭审理跨性别者C先生的就业歧视案后，接受BBC中文网专访，谈此案及中国跨性别人士的生活状况。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160412_imf_world_economy" target="bbc-mirror">IMF:世界经济“放缓了太久”</a>
 </h2>
