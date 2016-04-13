@@ -21,7 +21,7 @@
 </h2>
 <p>研究指出，欧元区的就业危机令更多来自南欧的移民移居到英国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">台湾陆委会：争取三日内赴中国探视肯尼亚案台湾人</a>
 </h2>
