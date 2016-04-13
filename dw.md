@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUjg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿警方在边界对难民施放催泪弹</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在前南国家马其顿，边界警察周三向数十名抗议马其顿关闭希马边界的难民施放了催泪弹。</p>
+<p>
+抗议者呼吁马其顿警方开放边界，一些人试图冲破铁丝网。马其顿警察迅速作出反应，希腊警方也进行了干涉，试图驱散人群。</p>
+<p>
+冲突没有造成人员受伤。上周日，马其顿警察也数百名试图冲破边界铁丝网的难民动用了催泪弹、橡皮子弹和水枪。２５０人在冲突中受伤。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19184392/19183518" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19183518_404,00.jpg" alt="Griechenland Flüchtlinge in Idomeni " title="希腊伊多梅尼边界滞留着1.1万难民"></a>
+<p>希腊伊多梅尼边界滞留着1.1万难民</p>
+</div> 
+<p>
+自巴尔干路线上月初被关闭以来，大约１.1万来自中东和亚洲的难民滞留在伊多梅尼边界临时难民营里。虽然巴尔干路线的关闭止住了涌入欧洲北部国家的难民潮，但位于瓶颈处的希腊却滞留着５万经土耳其入境的难民。</p>
+<p>
+希腊政府鼓励伊多梅尼边界的难民前往收容中心，但许多人仍然抱前往北部欧洲的一线希望。本周一和周二，大约７００名难民同意乘坐大巴前往希腊北部的收容所。</p>
+<p>
+为了克服难民危机，欧盟和土耳其达成了一项协议。土耳其每接收一名重新回到土耳其的叙利亚难民，欧盟就将通过合法渠道接收一名新的叙利亚难民。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUh7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">走近员工集体出逃的朝鲜餐厅</a>
 </h2>
 <p>
@@ -776,43 +807,6 @@
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总统将德国主持人告上法庭</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，德国美因茨地方检察院周一（4月11日）宣布，土耳其总统埃尔多安（Recep Tayyip Erdogan）本人以受到侮辱为由对讽刺节目主持人波默曼（Jan Böhmermann）提起刑事诉讼，该检察院已收到相关诉讼书。</p>
-<p>
-在电视二台3月31日播出的讽刺节目"Neo Magazin Royal"中，主持人波默曼拿土耳其总统埃尔多安开涮。他读了一首饱含人身攻击这名总统的恶俗诗文，里面出现埃尔多安"对库尔德人和基督教徒拳打脚踢、同时看着儿童色情片"以及"变态、肮脏、恋兽癖" 等字眼。</p>
-<p>
-但波默曼事先强调这首诗是个"诽谤式批评"的典型例子，是"绝对不能播出"、"会惹来官司的"，他拿出来念是为了表明这才是"真正的诋毁和侮辱"，超越了讽刺的界限。这个噱头的背景是北德意志电视台（NDR）不久前的时政讽刺节目"Extra 3"播出了一首嘲讽埃尔多安的歌曲，批评他打压新闻自由、侵犯人权。土耳其对此大为震怒，德国驻安卡拉大使因此被土耳其外交部召见。</p>
-<p>
-<b>律师预计案件结果</b></p>
-<p>
-美因茨地方检察院上周三已宣布，对波默曼
-<a href="http://dw.com/zh/%E4%BE%AE%E8%BE%B1%E5%A4%96%E5%9B%BD%E9%A6%96%E8%84%91-%E5%BE%B7%E8%AE%BD%E5%88%BA%E8%8A%82%E7%9B%AE%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%9D%A2%E4%B8%B4%E5%AE%98%E5%8F%B8/a-19170957">展开调查</a>，原因是他涉嫌侮辱外国机构及代表。媒体法律师马尔库斯·康帕（Markus Kompa）当时接受德国之声
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E7%BB%8F%E8%BF%87%E6%B7%B1%E6%80%9D%E7%86%9F%E8%99%91%E7%9A%84%E8%BF%9D%E6%B3%95%E8%A1%8C%E4%B8%BA/a-19174375">采访</a>时表示，检察院在没有刑事诉讼的情况下，就公开启动刑事调查，这是不太寻常的。</p>
-<p>
-当被问及波默曼因为受到起诉而可能面临牢狱之灾时，康帕认为不太可能，他说："这个案件最终很可能就是以罚款了结。一般只有被告人此前曾有过严重的刑事犯罪纪录，才会被判处监禁--像这个案件是不会的。而且由于波默曼过去曾经在科隆地方法院担任过陪审团成员，所以更有可能会得到宽容处理。我可以想象，他最终会被判处罚款。这对于他来说只不过是小意思。而他凭借 这首"恶俗诗"以及相关的争论所创造的公关价值，却是无法估量的。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19179639/19163207" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19163207_401,00.jpg" alt="Screenshot Jan Böhmermann in ZDF Neo Magazin Royale rezitiert Gedicht über Erdogan" title="在电视二台3月31日播出的讽刺节目Neo Magazin Royal中念诗　的波默曼"></a>
-<p>在电视二台3月31日播出的讽刺节目"Neo Magazin Royal"中念诗　的波默曼</p>
-</div> <p>
-<b>默克尔左右为难</b></p>
-<p>
-在埃尔多安正式提出诉讼之前，土耳其已要求德国政府对波默曼进行刑事调查。德国总理默克尔的发言人周一早些时候表示，德国政府会仔细审查此事，审查过程可能只要几天。</p>
-<p>
-土耳其的这一要求 令德国陷入两难境地。外界之前已猜测默克尔尽量避免批评埃尔多安，因为她需要土耳其在难民危机中起到拦截的作用。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
