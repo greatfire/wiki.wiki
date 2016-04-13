@@ -75,7 +75,7 @@
 </h2>
 <p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160413_fooc_panama_papers_putin" target="bbc-mirror">记者来鸿：巴拿马文件--力挺普京的俄国人</a>
 </h2>
