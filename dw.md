@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度被封  一可疑男子被捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二（4月12日）晚间，荷兰首都阿姆斯特丹的史基浦机场（Schiphol Airport）部分区域被疏散。机场一名发言人称，因机场出现"可疑情况"，一名男子被捕。据荷兰军警的报道称，拆弹小组对这名男子的行李进行了检查。大量警方人员还对机场大厅主要入口的汽车站进行了搜查。除机场外，一附近旅馆的客人也被警方疏离。</p>
+<p>
+史基浦机场在社交网站Twitter公布了机场部分区域疏散的消息。期间，机场航班没有受到影响，继续运行。地铁站也正常运行。</p>
+<p>
+<b>解除封锁</b></p>
+<p>
+数小时后，机场被封锁区域解除警戒。警方透露，安全人员的此次行动已结束。全副武装的警察和执行任务的车辆曾封锁机场入口处。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19182707/19182528" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19182528_401,00.jpg" alt="Niederlande Flughafen Schiphol Amsterdam Polizei Absperrung"></a>
+
+</div> <p>
+3月22日布鲁塞尔扎芬特姆机场和地铁站发生恐袭爆炸袭击。之后，阿姆斯特丹机场也紧急升级其安全措施。史基浦机场是欧洲规模最大的机场之一，是转机乘客重要的枢纽之一。机场每年迎接5000多万名旅客。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUCR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储官员呼吁加息需谨慎</a>
 </h2>
 <p>
@@ -872,31 +900,6 @@ C.奢侈品类，例如名表、珠宝首饰、箱包的税率上调至60%左右
 目前朝鲜半岛局势极为紧张。作为对朝鲜一月份核试验以及火箭发射的回应，联合国加强了对这个封闭、孤立的共产主义政权的制裁，而韩国同时还有自己针对朝鲜的制裁措施。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ISyj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7外长会议向俄罗斯施压</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）为期两日的七国集团（G7）外长会议周日在日本广岛揭幕。七国集团外长已要求俄罗斯在解决乌克问题上做出更多努力，敦促俄罗斯对乌克兰东部亲俄的乌克兰分裂势力施加更多影响。只有在明斯克和平计划全面的到之后才能取消对俄罗斯的制裁措施。同时，G7会议强调集团愿同俄罗斯展开对话。</p>
-<p>
-2014年俄罗斯并吞克里米亚导致八国集团将俄罗斯除名。取而代之的是由七大工业国组成的七国集团（G7）。德新社引述G7外长闭幕宣言，"重申俄罗斯吞并克里米亚违反国际法。"并继续写道，"我们希望俄罗斯履行承诺。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19177637/19177614" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19177614_401,00.jpg" alt="Japan G7-Minister besuchen Atombomben-Mahnmal in Hiroshima" title="7国集团外长在广岛和平纪念馆"></a>
-<p>7国集团外长在广岛和平纪念馆</p>
-</div> <p>
-周一（4月11日）美国国务卿克里和其他出席会议的外长们到访广岛和平纪念馆。克里成为亲临该地的最高级美国官员。一名美国高官此前一天曾表示，克里周一访问日本广岛和平纪念馆时不会为美国二战时向日本投掷原子弹道歉。克里在G7外长会议间隙与英国、加拿大、法国、德国、意大利及日本外长一同访问该纪念馆。</p>
-<p>
-G7年度领导人峰会将在5月日本的三重县志摩市举行。今年峰会的东道主为日本。此外，七国集团还包括美国、英国、法国、德国、意大利和加拿大。</p>
-<p>
-<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
