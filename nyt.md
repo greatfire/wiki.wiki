@@ -32,7 +32,7 @@
 </h2>
 <p>一名台湾裔美国海军少校涉嫌向其中国女友泄露保密信息，可能被诉以间谍罪。台湾军方否认与该案有任何关联。中国对此未予置评。有分析称中国可能利用台湾展开间谍活动。                Ritchie B. Tongo/European Pressphoto Agency                台湾军舰上飘扬的台湾旗帜。近几十年来，美国发现的涉台情报活动案例非常少。                                    Sarah Murphy/US NAVY, via Associated Press                    海军少校爱德华·C·林是一...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160412/c12nkorea/" target="nyt-mirror">韩国证实一名朝鲜高级情报官员脱北</a>
 </h2>
