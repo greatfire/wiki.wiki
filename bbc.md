@@ -47,11 +47,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯赛卡”公司总部</a>
+</h2>
+<p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯赛卡”总部进行了搜查，搜查行动未受任何干扰。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_whittingdale_escort" target="bbc-mirror">英国文化大臣惠廷戴尔承认与应召女郎有染</a>
 </h2>
 <p>英国文化大臣约翰·惠廷戴尔承认他曾和一名女子有关系，之后才得知她是应召女郎，但他坚称自己的工作未曾受影响。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_panama_papers_china_jiemian_article_removed" target="bbc-mirror">巴拿马文件：上海界面新闻“开脱文”遭删除</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_child_suicide_bombings" target="bbc-mirror">西非儿童自杀炸弹袭击激增令人担忧</a>
 </h2>
 <p>过去一年，西非博科圣地（Boko Hara)儿童自杀炸弹袭击激增11倍, 有些儿童只有8岁，大多数是女孩子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_belgium_attack_suspects" target="bbc-mirror">布鲁塞尔恐袭：又有两人被控“恐怖谋杀”</a>
-</h2>
-<p>3月22日布鲁塞尔恐怖袭击案又有两人因“恐怖谋杀”罪名被起诉。比利时检方确认，这二人为斯梅尔·F（Smail F）和易卜拉欣·F（Ibrahim F）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
