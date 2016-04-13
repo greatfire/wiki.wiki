@@ -21,7 +21,7 @@
 </h2>
 <p>界面新闻网上的这篇“境外博客”上周即在海外华文媒体上出现。界面称此文来源为“读家”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_uk_economy_imf_warning_referendum" target="bbc-mirror">IMF：英国脱欧将产生“严重区域与国际损害”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国一家媒体“独家”获悉芮成钢案近期将开审。大陆多家网站转载，但所有相关报道随即被删除。网民评论却依然火爆。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_zika_prevention_gch" target="bbc-mirror">目前世界对付“兹卡病毒”的10招妙方</a>
 </h2>
