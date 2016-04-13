@@ -112,7 +112,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUOI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">手机游戏惹大祸?德国火车相撞事故最新进展</a>
 </h2>
