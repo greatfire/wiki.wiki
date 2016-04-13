@@ -21,7 +21,7 @@
 </h2>
 <p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160413_press_review_china_taiwan" target="bbc-mirror">英媒：中国被指绑架45名台湾人</a>
 </h2>

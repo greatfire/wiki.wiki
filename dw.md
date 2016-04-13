@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IUOI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">手机游戏惹大祸?德国火车相撞事故最新进展</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)目前，这名铁路调度员已经被正式逮捕。特劳恩施泰因(Traunstein)检察院发布通告称，调度员已经承认值班时在手机上玩网络游戏。检方指出，事发当天，该调度员在早晨值班时打开手机、启动一款网络游戏，并且长时间地"主动"玩这款手机游戏。检方认为，鉴于当班调度员玩游戏和火车相撞事故在时间上"密切相关"，因此他在指挥两列火车交会时有所分心。而这一分心，极有可能导致调度员错判了交会形势，从而发出了错误的行车信号，随后还按错了紧急呼叫按钮，导致两列火车的司机没能收到紧急停车指令。</p>
+<p>
+检察院在通告中还指出，鉴于该调度员当班玩手机的事实，对他的指控将不再仅限于"偶然疏失"(Augenblicksversagen)，而是严重得多的"玩忽职守"(Pflichtverletzung)。检方将指控这名39岁的调度员犯有过失杀人、过失伤害、危害铁路行车安全罪。</p>
+<p>
+目前，独立事故调查工作仍然在持续进行中。当班调度员虽然承认事发前在玩手机游戏，但却否认因此而分心。除了认为失误，调查人员也调查了铁路设备故障及缺陷导致事故的可能性，但至今没有发现这一方面的线索。</p>
+<p>
+检察院并没有透露该调度员事发当天究竟玩的是哪一款手机游戏。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19183066/17013982" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17013982_404,00.jpg" alt="Fahrdienstleiter Stellwerk " title="铁路调度员职责重大 (图为北威州的一处调度所，2013年资料图)"></a>
+<p>铁路调度员职责重大 (图为北威州的一处调度所，2013年资料图)</p>
+</div> 
+<p>
+<b>一连串失误</b></p>
+<p>
+巴伐利亚州内政部长海尔曼(Joachim Herrmann)则在接受媒体采访时表示，现在还不应该过早地对这名铁路调度员作出定断；但是"在指挥铁路行车的同时玩手机游戏，肯定不是什么好事"。</p>
+<p>
+今年2月9日发生在霍尔茨基尔辛（Holzkirchen）至罗森海姆（Rosenheim）路段的铁路事故中，两列短途火车在单线区间迎面相撞，造成11人丧生、85人受伤，其中多人重伤。此次事故被认为是德国历史上最严重的铁路事故之一。3月底，调查人员已经发现，当班调度员不仅仅是发出了错误的行车信号，还在随后
+<a href="http://dw.com/zh/%E4%BA%BA%E4%B8%BA%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9A%E5%B7%9E%E5%88%97%E8%BD%A6%E7%9B%B8%E6%92%9E%E4%BA%8B%E6%95%85/a-19147559">按错了紧急呼叫按钮</a>。当时，他已经发现两列火车正在错误信号的指引下相向行驶，而随后发出的紧急停车指令，却呼叫给了邻近路段的调度员。等到其他调度员作出回应、当事调度员再重新向两名司机发出紧急呼叫时，为时已晚。</p>
+<p>
+3月底的初步调查结果公布时，当地民众尚且对当班调度员抱有一丝同情。而在本周检察院披露调度员玩手机的事实之后，情况有了明显的改变。德广联记者在罗森海姆火车站询问后发现，许多当地乘客都认为该调度员的行为恶劣、不负责任。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+</p></p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUMC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”李嘉诚“榜上有名”</a>
 </h2>
 <p>
@@ -789,65 +824,6 @@ C.奢侈品类，例如名表、珠宝首饰、箱包的税率上调至60%左右
 科隆近郊拜仁塔尔的难民营今后还会扩大，达到可容纳960人的水平。科瓦克和他的小组表示："这一次我们做好了准备。"</p>
 <p>
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IT7K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾人被强行遣返至大陆 引发争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）肯尼亚当局在2014年11月逮捕了28名台湾人以及49名中国人，起诉其非法入境、涉嫌电信诈骗。据台湾外事部门称，肯尼亚一家法院上周二做出裁决，被起诉者中37人无罪，其中包括23名台湾人。</p>
-<p>
-据台湾中央社报道，这37人（包括23名台湾人）前往当地警局索回护照时，遭警局"无由扣留"。台外事部门向肯尼亚方面要求，依台湾与大陆方面在东南亚的合作模式及案例，由两岸各自遣返己方人员，切勿将他们遣送至大陆。</p>
-<p>
-台湾外事部门表示，出于北京的压力：肯尼亚当局在上周五将8名台湾人遣返至中国大陆，而非台湾。大陆使用"技术手段"，延迟驻南非的台湾外交官获得法院判决文书。"在我们工作人员赶到机场时，8名台湾人已经被大陆方面强行带上南方航空的班机，遣送至大陆。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%8C%E8%8B%B1%E4%BC%9A%E5%A7%97%E5%A7%97%E6%9D%A5%E8%BF%9F-%E6%9C%AA%E8%B0%88%E5%88%B0%E4%B9%9D%E4%BA%8C%E5%85%B1%E8%AF%86/a-19150859" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“双英会”姗姗来迟 未谈到“九二共识”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周三，台湾总统马英九同即将于5月20日接任总统一职的蔡英文举行会晤，讨论政权交接事宜。据报道，这也是二人在1月16日总统大选后首次正式会面。 (30.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B4%AA%E7%A7%80%E6%9F%B1-%E5%9B%BD%E6%B0%91%E5%85%9A%E6%95%91%E4%BA%A1%E5%9B%BE%E5%AD%98%E7%9A%84%E5%B8%8C%E6%9C%9B/a-19144838" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">洪秀柱 国民党救亡图存的希望？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>专家解析洪秀柱担任国民党主席后，可能带领国民党走出低潮，还是会造成进一步的分裂，以及对台湾政治和两岸关系的影响。 (27.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%9A%E9%B3%8C%E8%90%A7%E6%9D%8E%E4%BC%9A-%E6%9D%8E%E5%85%8B%E5%BC%BA%E9%87%8D%E7%94%B3%E4%B8%A4%E5%B2%B8%E5%90%8C%E5%B1%9E%E4%B8%80%E4%B8%AD/a-19143556" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">博鳌''萧李会'' 李克强重申两岸同属一中 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>出席亚洲博鳌论坛的台湾前副总统萧万长，24日与中国国务院总理李克强会晤。萧万长发言提及''两岸一家亲''时，李克强特地打断萧万长，强调两岸同属一个中国，这是不能改变的事实。 (26.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-台方谴责此举是"非法"且"野蛮的"，称这8人的基本人权遭到侵犯。"（台湾）外交部要求大陆立刻将8人送返台湾"，同时要求肯尼亚当局释放另外15名被判无罪的台湾人。</p>
-<p>
-台湾陆委会副主席施惠芬在国会答疑时称，已经在上周五夜里向北京表示抗议。她说，"这不仅侵犯了（这8人的）基本人权，也伤害了台湾人民的感情，给两岸关系带来严重负面影响。"</p>
-<p>
-自香港书商事件以来，国际社会对于中国在海外的活动愈加担忧，同时有声音指责中国执法部门在香港特别行政区非法操作。</p>
-<p>
-1949年以来，台湾一直拥有独立的政府和司法体系。2009年，台湾与中国签署了《两岸经济合作架构协议》。尽管如此，北京始终将台湾看作其领土的一部分，并声称"不放弃使用武力解决台湾问题"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
