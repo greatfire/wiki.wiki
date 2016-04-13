@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160413/t13starshot/" target="nyt-mirror">打造一支袖珍太空舰队，飞向“三体”世界</a>
+</h2>
+<p>一个由霍金、扎克伯格和俄罗斯富豪领衔的太空项目宣布了他们的星际旅行计划：发射只有iPhone那么大的飞船，探索4.37光年外的半人马座阿尔法星系。                European Southern Observatory                距离地球最近的恒星系统半人马座阿尔法星系。亿万富翁尤里·米尔纳牵头的一个项目希望能将一大群微型探测器送进该星系。                                    Karsten Moran for The New York Times                    周二，尤里·米尔纳（左）与史蒂芬·霍...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160413/c13china/" target="nyt-mirror">中国法院驳回同性情侣结婚诉求</a>
 </h2>
 <p>周三，中国首例同性婚姻案作出判决，同性情侣孙文麟和胡明亮败诉，两人不能结婚。但此案激励了同性恋权利倡导者。去年，两人向民政局申请登记结婚遭拒于是提起诉讼。                Gilles Sabrie for The New York Times                一月，孙文麟（左）和他的伴侣胡明亮在长沙。本案激励了一些中国的同性恋权利倡导者。                北京——周三，法官对中国首例同性婚姻案作出判决，一对同性情侣败诉。由于他们在2015年6月申请登记结婚时遭到拒绝，这对情侣——孙文麟和胡明亮——起诉了位于中国南方湖南省长沙市的一个民政局。令人意外的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/c12taiwan/" target="nyt-mirror">肯尼亚向大陆遣送台湾人，台方：大陆非法掳人</a>
 </h2>
 <p>八名在肯尼亚受欺诈审判的台湾人被驱逐回中国大陆，台湾官方指责大陆阻止当事人返台，称之为“非法掳人”，呼吁肯尼亚政府确保同案台湾人返台。肯尼亚未与台湾建交。                Ritchie B. Tongo/European Pressphoto Agency                台湾当选总统蔡英文（左）与现任领导人马英九（右）上个月在台北。马英九寻求与大陆维系密切的经济联系，但蔡英文已经表示，她会更加谨慎。                香港——八名在肯尼亚遭受欺诈审判的台湾人被驱逐回中国大陆之后，本周一，台湾政府对北京提出了批评。4月5日，有37名被控电信欺诈、非法入...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160411/cc11fisherman/" target="nyt-mirror">口述实录：张德仁南海历险记</a>
-</h2>
-<p>张德仁是他所在的渔船上唯一一名被中国海警从印尼官方手里“抢”回来的船员。在访谈中，他讲述了自己与印尼执法者的周旋，以及如何侥幸逃脱了被捕命运。                Courtesy of Yufan Huang                侨港码头一处造船厂内，工人们正在施工建造一艘新渔船。                                    Courtesy of Yufan Huang                    张德仁在家里讲述自己的历险。                                        Courtesy of Yuf...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
