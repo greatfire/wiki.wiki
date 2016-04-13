@@ -21,13 +21,13 @@
 </h2>
 <p>除了中国外，IMF今天还警告称，过去六个月里，全球金融稳定的风险加剧。其中原因也包括大宗商品价格的下跌和中国经济的担忧等。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_us_human_rights_report_china" target="bbc-mirror">美国年度人权报告严厉批评中国人权状况</a>
 </h2>
 <p>报告指出，数百名中国律师和法律工作者受到讯问和调查，甚至在未经起诉的情况下遭秘密地点关押长达数月，也不能同法律代表及家人见面。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_us_russia_boltic_encounter" target="bbc-mirror">俄战机贴近飞过美战舰引起美国严重不安</a>
 </h2>
