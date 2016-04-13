@@ -63,7 +63,7 @@
 </h2>
 <p>在许多俄国人看来，权力和财富本来就是手拉手的。他们颇有戒心，怀疑西方要“在普京脸上抹黑”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160413_press_review_china_taiwan" target="bbc-mirror">英媒：中国被指绑架45名台湾人</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>乐购已经将东南亚电商平台Lazada控股权转让给中国电商巨头阿里巴巴。乐购还计划出售连锁园艺、连锁咖啡店以及连锁酒店，希望回归连锁超市主业。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯塞卡”公司总部</a>
 </h2>
