@@ -45,7 +45,7 @@
 </h2>
 <p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯塞卡”总部进行了搜查，搜查行动未受任何干扰。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_whittingdale_escort" target="bbc-mirror">英国文化大臣惠廷戴尔承认与应召女郎有染</a>
 </h2>
