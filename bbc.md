@@ -93,13 +93,13 @@
 </h2>
 <p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯塞卡”总部进行了搜查，搜查行动未受任何干扰。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯赛卡”公司总部</a>
 </h2>
 <p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯赛卡”总部进行了搜查，搜查行动未受任何干扰。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_whittingdale_escort" target="bbc-mirror">英国文化大臣惠廷戴尔承认与应召女郎有染</a>
 </h2>
