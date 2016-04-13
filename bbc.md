@@ -27,7 +27,13 @@
 </h2>
 <p>在台湾叫做肯亚的肯尼亚将电信诈骗集团嫌疑人遣送到中国，但是为什么涉嫌这一些案件的好像都是以台湾人居多呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_liu_tao_street_photos" target="bbc-mirror">老城故事：定格平凡日子里的感动瞬间</a>
+</h2>
+<p>平淡无奇的日子，匆忙庸碌的生活，在刘涛的镜头里，忽然变得妙趣横生，空灵隽永。刘涛的工作是抄水表，他的粉丝称他是“街头摄影师”。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_liu_tao_street_photos" target="bbc-mirror">图片故事：定格平凡日子里的感动瞬间</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160412_uk_economy_imf_warning_referendum" target="bbc-mirror">IMF：英国脱欧将产生“严重区域与国际损害”</a>
 </h2>
 <p>不仅如此，IMF还说，关于英国是否要离开欧盟的辩论，已经给投资者造成不确定。而最终若真的离开欧盟，这种不确定会加剧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_world_brazil_rousseff_temer_coup" target="bbc-mirror">或遭弹劾 巴西总统罗塞夫指副总统“政变”</a>
-</h2>
-<p>罗塞夫指梅尔是这场政变中的“同谋”。她还暗示，这场“政变”旨在将她赶下总统职位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160413/c13philippines/" target="nyt-mirror">面对中国压力，美国与菲律宾扩大军事同盟</a>
+</h2>
+<p>根据美菲两国的新协议，美国将有机会向南海派遣更多的军队、飞机和舰船。中国在该海域的强势行动促使菲律宾修复与美国的关系，再次向美军打开大门。                Agence France-Presse — Getty Images                本周，菲律宾在安蒂克省与美国进行联合军演。图为菲律宾海军。                马尼拉——在经历了25年的起伏关系之后，美国和菲律宾将于本周巩固其日趋复杂的新的军事合作关系，而这背后的驱动力部分在于中国在南海的强势行动。一项允许美国在五个菲律宾军事基地建造设施的新协议将使这个岛国各处出现比以往几十年都多的美国军队、飞...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160413/t13springfashion/" target="nyt-mirror">七款让你想跳舞的春夏造型</a>
 </h2>
 <p>粉色配绿色、花朵和豹纹、格子搭蕾丝......这些看似不协调的春夏服装搭配，仿佛在暗示着对神圣传统的颠覆。最近，一种令人心旷神怡的混搭风正慢慢在时尚界蔓延。                Simon Burstall for The New York Times; styled by Susan Joy                                                    Simon Burstall for The New York Times                                        在黛安·冯芙斯汀宝(Diane von...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160412/t12well-vinegar/" target="nyt-mirror">吃醋真能让你越来越瘦吗？</a>
 </h2>
 <p>日本的研究发现，每天服用一两匙苹果醋，12周后体重下降2~4斤。瑞典也发现，饮用醋的人饱腹感较为强烈。但美国糖尿病协会不主张将醋视为减肥或管理糖尿病的灵丹妙药。                iStock                                问：苹果醋确实有助于减肥吗？它是否有其他的健康效益？答：人类将苹果醋、红酒醋、米醋、蒸馏白醋等各种形式的醋作为药用已经有几个世纪的历史，希波克拉底(Hippocrates)就曾建议用醋来治疗疮肿。现在也有人用它来平复水母蜇伤，亚利桑那州立大学(Arizona State University)营养项目的副主任卡罗尔·S·约翰斯顿(...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/books/20160412/t12jager/" target="nyt-mirror">《非请勿入》解密朝鲜绑架日本人计划</a>
-</h2>
-<p>1977年至1983年，至少有17名日本人遭到朝鲜特工的绑架。纽约大学的学者出书讲述了这些诡异的绑架案。但作者没有深入探讨金日成这么做的复杂政治背景。                Koichi Kamoshida/Getty Images                横田惠在朝鲜长大成人。                一位13岁的日本女学生练完羽毛球步行回家时神秘失踪。一对年轻情侣在海滩上散步时失踪。一个母亲和19岁的女儿像往常一样买完日用品回家时也失踪了。1977年至1983年，至少有17名日本人遭到朝鲜绑架。上述这些人就是其中的受害者。纽约大学(New York University...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
