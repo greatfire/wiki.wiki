@@ -33,7 +33,7 @@
 </h2>
 <p>在许多俄国人看来，权力和财富本来就是手拉手的。他们颇有戒心，怀疑西方要“在普京脸上抹黑”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160413_press_review_china_taiwan" target="bbc-mirror">英媒：中国被指绑架45名台湾人</a>
 </h2>
