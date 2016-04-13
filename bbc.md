@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_us_russia_boltic_encounter" target="bbc-mirror">俄战机贴近飞过美战舰引起美国严重不安</a>
+</h2>
+<p>美国官员说，星期一（4月11日）和星期二发生的事件是“近期记忆中最具进攻性的动作之一”。美国军舰指挥官形容这样的飞行是“模拟攻击”。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_myanmar_strong_earthquake" target="bbc-mirror">缅甸中部地区发生6.9级强烈地震</a>
 </h2>
 <p>这次地震发生在缅甸城市曼德勒附近，震源深度135公里，在印度、中国和孟加拉国的某些地区都有震感。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>从巴西总统迪尔玛·罗塞夫的联合政府退出的两个政党表示他们要投票支持对总统进行弹劾，因为她操纵政府帐目。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>流亡的西藏精神领袖达赖喇嘛前不久在谈到他的转世继承问题时说他本人支持民主制度。中国坚持按照历史传承继续达赖喇嘛转世制度，但中央政府册封达赖喇嘛转世的历史继承问题也可能变得很复杂。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160413_tesco_sell_side_business" target="bbc-mirror">乐购向阿里巴巴出售亚洲电商Lazada控股权</a>
 </h2>
 <p>乐购已经将东南亚电商平台Lazada控股权转让给中国电商巨头阿里巴巴。乐购还计划出售连锁园艺、连锁咖啡店以及连锁酒店，希望回归连锁超市主业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_panama_papers_fonseca_headquaters_raided" target="bbc-mirror">巴拿马文件：警方搜查“莫萨克·冯塞卡”公司总部</a>
-</h2>
-<p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯塞卡”总部进行了搜查，搜查行动未受任何干扰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
