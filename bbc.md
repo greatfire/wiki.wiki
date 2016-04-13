@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
+</h2>
+<p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_china_left_behind_children" target="bbc-mirror">观察：中国留守儿童的家庭与生活</a>
 </h2>
 <p>经济的迅猛增长往往伴随着社会问题。要观察这些社会问题和社会代价的最佳角度，无疑是中国的“留守儿童”。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_same-sex_marriage_case" target="bbc-mirror">中国首例同性婚姻维权案判同性恋者败诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160412_zika_prevention_gch" target="bbc-mirror">目前世界对付“兹卡病毒”的10招妙方</a>
 </h2>
 <p>在拉美甚至美国快速散播、造成婴儿严重畸形的兹卡病毒，目前不但无药可医，也没有预防的疫苗，那要如何防范？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160412_coc_china_officer_willingly_demoted_" target="bbc-mirror">大家谈中国：“局长请辞干科员”的正常与不正常</a>
-</h2>
-<p>当依附在权力之上的腐利被剔除，权力受到监督，没有“油水”可捞了，那些意志不坚定，在干实事上缺乏动力的干部，就有了变为闲职的意愿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
