@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">台湾陆委会：争取三日内赴中国探视肯尼亚案台湾人</a>
+</h2>
+<p>台湾行政院大陆委员会主任委员夏立言周三表示，将争取在三日内组团前往中国探视从肯尼亚被遣送至中国的45名台湾人，周二两岸事务首长首度以热线商讨肯尼亚案。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_south_korea_voting" target="bbc-mirror">韩国举行国会选举：牵动明年大选</a>
 </h2>
 <p>韩国政治圈在步入早春后已展开火药味浓厚的厮杀战。星期三（4月13日）登场的，是4年一度的国会选举。据最新民调显示，在野阵营分裂的情况下，执政的新世界党将有机会取得过半席次。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>巴拿马检方发表声明说，警方对位于巴拿马城的法律服务公“莫萨克·冯塞卡”总部进行了搜查，搜查行动未受任何干扰。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_whittingdale_escort" target="bbc-mirror">英国文化大臣惠廷戴尔承认与应召女郎有染</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160412_fooc_spanish_siesta" target="bbc-mirror">记者来鸿：把午睡习惯扫进历史垃圾堆？</a>
 </h2>
 <p>中午不睡、下午崩溃？和中国人一样，西班牙人也爱午间小憩。现代社会，这是不是有点过时？改革了，会不会丢掉慢生活的魅力？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160412_taiwan_hk_suspects_arrests" target="bbc-mirror">香港水泥封尸案：逃台嫌疑人被遣返</a>
-</h2>
-<p>香港荃湾水泥封尸案中逃往台湾躲藏的3名男性嫌疑人已经被驱逐出境，随后在香港被警方逮捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
