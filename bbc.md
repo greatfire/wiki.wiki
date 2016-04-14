@@ -51,7 +51,7 @@
 </h2>
 <p>有规划比没有规划好，但若规划实现不了怎么办？中国足球不缺规划，而缺执行和落实。多年来，口号、目标喊得震天响，基本上都没有实现。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160414_fooc_china_overseas_assets" target="bbc-mirror">记者来鸿：中国公司海外淘宝疯？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>“高尔夫”、“黑客”、“布克文学奖”、“同性婚姻维权案”，是周四（4月14日）英国媒体涉及中国消息的关键词。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160414_twletter_chen_shuibian_special_amnesty" target="bbc-mirror">台湾来鸿：谁会特赦陈水扁？</a>
 </h2>
