@@ -125,7 +125,7 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUjg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿警方在边界对难民施放催泪弹</a>
 </h2>
@@ -612,7 +612,7 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IU2A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利将在高速路上设边界检查</a>
 </h2>
