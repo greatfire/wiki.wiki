@@ -93,13 +93,13 @@
 </h2>
 <p>美国疾病防治与控制中心已证实兹卡病毒（Zika virus）可导致包括“小头症”（microcepaly）在内的严重的新生儿缺陷。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160414_us_health_zika" target="bbc-mirror">美国专家证实寨卡病毒可导致新生儿“小头症”</a>
 </h2>
 <p>美国疾病防治与控制中心已证实寨卡病毒（Zika virus）可导致包括“小头症”（microcepaly）在内的严重的新生儿缺陷。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_sport_nba_kobe_bryant_farewell" target="bbc-mirror">篮球巨星科比·布莱恩特告别NBA赛场</a>
 </h2>

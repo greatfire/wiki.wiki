@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV9I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府就融入政策达成共识</a>
 </h2>
@@ -384,7 +384,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV1C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒称，朝鲜近期可能又会试射导弹</a>
 </h2>
