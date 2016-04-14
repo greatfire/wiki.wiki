@@ -93,7 +93,7 @@
 </h2>
 <p>韩国国会选举结果揭晓，原先被看好席次过半的执政党新世界党，意外惨败；两大在野党─共同民主党与国民的党，囊括国会300席中的161席，朴槿惠总统执政末期，韩国将呈现“朝小野大”局面。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_hong_kong_tiananmen_museum_close" target="bbc-mirror">香港六四纪念馆将于今年九月前被迫关闭</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_pu_zhiqiang_lawyer_licence_revoked" target="bbc-mirror">维权人士浦志强：从今天开始我不再是律师</a>
 </h2>
