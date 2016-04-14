@@ -57,13 +57,13 @@
 </h2>
 <p>根据投票站出口所作的民意调查，韩国执政党预料将失去在国会中的绝对多数优势。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_dilma_rousseff" target="bbc-mirror">更多巴西议员支持弹劾总统罗塞夫</a>
 </h2>
 <p>从巴西总统迪尔玛·罗塞夫的联合政府退出的两个政党表示他们要投票支持对总统进行弹劾，因为她操纵政府帐目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
 </h2>
