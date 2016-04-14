@@ -21,7 +21,7 @@
 </h2>
 <p>尼日利亚伊斯兰极端武装组织“博科圣地”发布的一段视频显示，两年前在该国东北部博尔诺州奇博克镇被绑架的女童还活着。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160414_us_health_zika" target="bbc-mirror">美国专家证实兹卡病毒可导致新生儿“小头症”</a>
 </h2>
