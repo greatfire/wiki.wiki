@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_kumamoto_quake" target="bbc-mirror">日本官员称南部强震令数栋房屋倒塌</a>
+</h2>
+<p>日本内阁官房长官菅义伟说，南部熊本地区的地震造成数栋房屋倒塌，首相安倍晋三指示尽速掌握任何灾情。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_putin_phone_in" target="bbc-mirror">俄罗斯总统普京参加热线节目谈再婚</a>
 </h2>
 <p>当被问及他何时再婚时，普京表示这样的问题最好还是不要回答，以免影响汇率或油价。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>有规划比没有规划好，但若规划实现不了怎么办？中国足球不缺规划，而缺执行和落实。多年来，口号、目标喊得震天响，基本上都没有实现。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160414_fooc_china_overseas_assets" target="bbc-mirror">记者来鸿：中国公司海外淘宝疯？</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>“高尔夫”、“黑客”、“布克文学奖”、“同性婚姻维权案”，是周四（4月14日）英国媒体涉及中国消息的关键词。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160414_twletter_chen_shuibian_special_amnesty" target="bbc-mirror">台湾来鸿：谁会特赦陈水扁？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
 </h2>
 <p>金立群在华盛顿表示，亚投行的会员资格仍然向世界银行和亚洲开发银行会员国开放，因此台湾在加入亚投行的可能性问题上是“清楚的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_economy_china_imf_debt_warning" target="bbc-mirror">IMF：中国1.3万亿美元银行对企业贷款有风险</a>
-</h2>
-<p>除了中国外，IMF今天还警告称，过去六个月里，全球金融稳定的风险加剧。其中原因也包括大宗商品价格的下跌和中国经济的担忧等。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

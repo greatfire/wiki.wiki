@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160414/t14podcast-britton/" target="nyt-mirror">当我们在中国收养了一个病残孤儿</a>
+</h2>
+<p>做出收养决定14个月后，我们来到中国，见到了女儿娜塔莉。但她被诊断患有肿瘤和脊柱裂，可能瘫痪。收养机构建议我们换个孩子，但我们把她带回了家。这是个正确的选择。                David Chelsea                                第一次给娜塔莉(Natalie)换尿布，我就看到了那道疤痕，就在孤儿院院长走进南昌一家酒店的宴会厅把她交给我的一个钟头之后。南昌是中国东南部的一座省会城市。尽管天气湿热难当，保育员还是给她穿了两层衣裳。为她脱下汗津津的衣衫时，我发现了平生所见最严重的尿布疹，而且她脊柱下端长满了红疙瘩，有些脱皮的皮肤上有一道两英寸长的疤...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160414/t14hk-hours/" target="nyt-mirror">36小时玩转香港</a>
 </h2>
 <p>尽管香港已经拥有傲人的城市天际线，它却似乎从未停止过继续建设的步伐。但是，这并没有让香港失去它的灵魂——它依然是亚洲最具激情的创意城市，世界瞩目的中心。                Lam Yik Fei for The New York Times                中心区的大街。                                    Lam Yik Fei for The New York Times                    粗陋的黄竹坑区里，一个艺术画廊的大厅。                                        La...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160413/t13airport-architecture/" target="nyt-mirror">为何大机场这么惹人讨厌？</a>
 </h2>
 <p>刺眼的灯光、无法舒展身体的座椅、无休止的环境噪音，都让作者觉得，机场在设计时很少在乎旅客的舒适度。为什么机场建设不深入考虑内部设计的细节和旅客用户体验呢？                HKS, Inc.                乌鲁木齐国际机场北航站楼效果图。                                                        德国科隆机场。                                        Jeff Goldberg/Esto                    加拿大马尼托巴省的温尼伯机场。          ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160413/t13misconceptions/" target="nyt-mirror">口交之前，你需要了解的几件事</a>
-</h2>
-<p>年轻人中存在一种误解：口交无风险。但是研究表明，有多种疾病或病原体都可以通过口交传播，如衣原体、梅毒、淋病等。且牙龈出血、口腔溃疡等情况会增大传染可能性。                Zohar Lazar                                错误观念：口交不会传染性病。事实上：你当然会——而且许多人都是因为口交而传染上性病的。一项全国性的调查显示，口交相当普遍：在15岁到24岁的年轻人中，大约有三分之二都有口交的经验，而且这一比率一直很高。但也许是因为性交——尤其是口交——与个人的偏好和意图有关，美国国家健康统计中心(National Center for Hea...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
