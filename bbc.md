@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_south_korea_legislative_elections_reax" target="bbc-mirror">观察：韩国国会选举—— “朝小野大”</a>
+</h2>
+<p>韩国国会选举结果揭晓，原先被看好席次过半的执政党新世界党，意外惨败；两大在野党─共同民主党与国民的党，囊括国会300席中的161席，朴槿惠总统执政末期，韩国将呈现“朝小野大”局面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_hong_kong_tiananmen_museum_close" target="bbc-mirror">香港六四纪念馆将于今年九月前被迫关闭</a>
+</h2>
+<p>全世界首座以1989年北京天安门事件为主题的“六四纪念馆”将于今年9月前关闭。运营单位认为，闭馆是受到政治及资金因素影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160414_vid_china_hk_vaccine" target="bbc-mirror">视频：为何内地儿童“千里迢迢”到香港打疫苗？</a>
 </h2>
 <p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>美国疾病防治与控制中心已证实兹卡病毒（Zika virus）可导致包括“小头症”（microcepaly）在内的严重的新生儿缺陷。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_sport_nba_kobe_bryant_farewell" target="bbc-mirror">篮球巨星科比·布莱恩特告别NBA赛场</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_liu_tao_street_photos" target="bbc-mirror">图片故事：定格平凡日子里的感动瞬间</a>
 </h2>
 <p>平淡无奇的日子，匆忙庸碌的生活，在刘涛的镜头里，忽然变得妙趣横生，空灵隽永。刘涛的工作是抄水表，他的粉丝称他是“街头摄影师”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_watch_dalai_lama_reincarnations" target="bbc-mirror">透视中国：达赖喇嘛转世问题会更加复杂吗?</a>
-</h2>
-<p>流亡的西藏精神领袖达赖喇嘛前不久在谈到他的转世继承问题时说他本人支持民主制度。中国坚持按照历史传承继续达赖喇嘛转世制度，但中央政府册封达赖喇嘛转世的历史继承问题也可能变得很复杂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
-</h2>
-<p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
