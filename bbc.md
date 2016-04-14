@@ -33,7 +33,7 @@
 </h2>
 <p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160414_press_review_golf_hacking_booker_prize" target="bbc-mirror">英媒：中共下令打高尔夫球不再有罪</a>
 </h2>
