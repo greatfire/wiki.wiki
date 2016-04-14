@@ -32,7 +32,7 @@
 </h2>
 <p>北京警方周三解除了因计划在地铁散发抵制性骚扰传单而被羁押的五名女权活动人士的保释附加条件，意味着她们有了日常行动的自由。但针对她们的刑事指控并未撤销。                Didi Kirsten Tatlow/The New York Times                本周三，郑楚然（左二）、李婷婷、韦婷婷，以及郑楚然的律师陈进学（左）在北京海淀区看守所的牌子下。                                    Tyrone Siu/Reuters                    2015年4月11日香港举行抗议活动，呼吁释放李婷婷（左上）、韦婷...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160414/c14iht-chinasoccer13/" target="nyt-mirror">中国足球冲出亚洲的官方蓝图</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>亚裔警察彼得·梁因开枪打死手无寸铁的黑人受到多项指控。华裔群体看法不一，有人看到了种族歧视，有人则认为可推动警方改革。                Sam Hodgson for The New York Times                在受到杀人指控的当天早上，警官彼得·梁走出位于布鲁克林本森赫斯特地区的家中。                                    Ángel Franco/The New York Times                    皇后区白石镇的任柏年说，他和其他华裔认为起诉梁警官的做法是在拿他作替罪羊。             ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160412/tc12penguins/" target="nyt-mirror">珍稀而脆弱的新西兰黄眼企鹅（英文）</a>
 </h2>
