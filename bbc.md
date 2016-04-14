@@ -33,7 +33,7 @@
 </h2>
 <p>美国官员说，星期一（4月11日）和星期二发生的事件是“近期记忆中最具进攻性的动作之一”。美国军舰指挥官形容这样的飞行是“模拟攻击”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_myanmar_strong_earthquake" target="bbc-mirror">缅甸中部地区发生6.9级强烈地震</a>
 </h2>
