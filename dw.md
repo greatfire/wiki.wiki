@@ -150,7 +150,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IVQN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“界面”与“无界”争功？</a>
 </h2>
@@ -200,7 +200,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IVML?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国发行流通5欧元硬币</a>
 </h2>
@@ -529,7 +529,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV6u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国核电站工作人员8次进行“假检测”</a>
 </h2>
