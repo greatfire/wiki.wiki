@@ -69,19 +69,19 @@
 </h2>
 <p>中国维权人士浦志强周四（4月14日）向BBC中文网证实，他的律师资格被取消。周三，北京司法局印发了《行政处罚决定书》，明确决定吊销其律师执照。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_poisonous_fish_chinese_tourist" target="bbc-mirror">特写：东京官民追踪一毒鱼折射社会是非观</a>
 </h2>
 <p>东京筑地鱼市场本周二卖出一条毒鱼“玫瑰红斑”（ Variola Louti）令东京沸沸扬扬地追踪骚动，终于在周三（4月13日）下午获得东京中央区一中华料理店报称买下该鱼并提供给6名消费者，但6人并没感到中毒症状后，终于暂时落下帷幕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_negeria_kidnapped_girls_alive" target="bbc-mirror">伊斯兰极端组织视频显示被绑架女孩还活着</a>
 </h2>
 <p>尼日利亚伊斯兰极端武装组织“博科圣地”发布的一段视频显示，两年前在该国东北部博尔诺州奇博克镇被绑架的女童还活着。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160414_us_health_zika" target="bbc-mirror">美国专家证实兹卡病毒可导致新生儿“小头症”</a>
 </h2>
