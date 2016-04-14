@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160414_vid_china_hk_vaccine" target="bbc-mirror">视频：为何内地儿童“千里迢迢”到香港打疫苗？</a>
+</h2>
+<p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_pu_zhiqiang_lawyer_licence_revoked" target="bbc-mirror">维权人士浦志强：从今天开始我不再是律师</a>
 </h2>
 <p>中国维权人士浦志强周四（4月14日）向BBC中文网证实，他的律师资格被取消。周三，北京司法局印发了《行政处罚决定书》，明确决定吊销其律师执照。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_british_lecturer_hong_kong_china_killed" target="bbc-mirror">香港理工大学英籍讲师证实在中国遇害</a>
 </h2>
 <p>香港警方证实，上个月失踪的香港理工大学英国籍讲师鲍尔（Hilary Bower）已于3月22日在中国遇害。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160413_fooc_panama_papers_putin" target="bbc-mirror">记者来鸿：巴拿马文件--力挺普京的俄国人</a>
-</h2>
-<p>在许多俄国人看来，权力和财富本来就是手拉手的。他们颇有戒心，怀疑西方要“在普京脸上抹黑”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
