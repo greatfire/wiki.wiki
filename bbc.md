@@ -33,7 +33,13 @@
 </h2>
 <p>美国疾病防治与控制中心已证实兹卡病毒（Zika virus）可导致包括“小头症”（microcepaly）在内的严重的新生儿缺陷。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_sport_nba_kobe_bryant_farewell" target="bbc-mirror">篮球巨星科比·布莱恩特告别NBA赛场</a>
+</h2>
+<p>篮球巨星科比·布莱恩特（Kobe Bryant）在个人职业生涯最后一场比赛独得60分助球队获胜，以NBA史上总得分第三的成绩，结束长达20年的职业球员生涯。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160413_press_review_china_taiwan" target="bbc-mirror">英媒：中国被指绑架45名台湾人</a>
 </h2>
 <p>英国报纸周三（4月13日）关注肯尼亚遣返台湾人去中国、长沙法庭裁决同性恋维权案以及在香港任教英国人在深圳被杀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_china_left_behind_children" target="bbc-mirror">观察：中国留守儿童的家庭与生活</a>
-</h2>
-<p>经济的迅猛增长往往伴随着社会问题。要观察这些社会问题和社会代价的最佳角度，无疑是中国的“留守儿童”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
