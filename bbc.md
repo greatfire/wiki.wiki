@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
+</h2>
+<p>金立群在华盛顿表示，亚投行的会员资格仍然向世界银行和亚洲开发银行会员国开放，因此台湾在加入亚投行的可能性问题上是“清楚的”。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_economy_china_imf_debt_warning" target="bbc-mirror">IMF：中国1.3万亿美元银行对企业贷款有风险</a>
 </h2>
 <p>除了中国外，IMF今天还警告称，过去六个月里，全球金融稳定的风险加剧。其中原因也包括大宗商品价格的下跌和中国经济的担忧等。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国官员说，星期一（4月11日）和星期二发生的事件是“近期记忆中最具进攻性的动作之一”。美国军舰指挥官形容这样的飞行是“模拟攻击”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_myanmar_strong_earthquake" target="bbc-mirror">缅甸中部地区发生6.9级强烈地震</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">台湾陆委会：争取三日内赴中国探视肯尼亚案台湾人</a>
 </h2>
 <p>台湾行政院大陆委员会主任委员夏立言周三表示，将争取在三日内组团前往中国探视从肯尼亚被遣送至中国的45名台湾人，周二两岸事务首长首度以热线商讨肯尼亚案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">中国国台办：陆委会探视涉电信诈骗案台湾人“有困难”</a>
-</h2>
-<p>中国国务院台湾事务办公室周三回应台湾行政院大陆委员会，表示欢迎台湾组团到中国了解在肯尼亚涉及对中国民众电信诈骗案之台湾人案情，但安排探视“有困难”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
