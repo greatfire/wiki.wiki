@@ -21,7 +21,7 @@
 </h2>
 <p>此前几个月，德国警方调查了这家名为Artemis的妓院。这是德国最大的妓院之一。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_canada_euthanasia" target="bbc-mirror">加拿大安乐死新法案把外国人排除在外</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>有规划比没有规划好，但若规划实现不了怎么办？中国足球不缺规划，而缺执行和落实。多年来，口号、目标喊得震天响，基本上都没有实现。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160414_fooc_china_overseas_assets" target="bbc-mirror">记者来鸿：中国公司海外淘宝疯？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“高尔夫”、“黑客”、“布克文学奖”、“同性婚姻维权案”，是周四（4月14日）英国媒体涉及中国消息的关键词。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160414_twletter_chen_shuibian_special_amnesty" target="bbc-mirror">台湾来鸿：谁会特赦陈水扁？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>东京筑地鱼市场本周二卖出一条毒鱼“玫瑰红斑”（ Variola Louti）令东京沸沸扬扬地追踪骚动，终于在周三（4月13日）下午获得东京中央区一中华料理店报称买下该鱼并提供给6名消费者，但6人并没感到中毒症状后，终于暂时落下帷幕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_negeria_kidnapped_girls_alive" target="bbc-mirror">伊斯兰极端组织视频显示被绑架女孩还活着</a>
 </h2>
