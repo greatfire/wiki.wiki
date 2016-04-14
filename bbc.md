@@ -33,7 +33,7 @@
 </h2>
 <p>金立群在华盛顿表示，亚投行的会员资格仍然向世界银行和亚洲开发银行会员国开放，因此台湾在加入亚投行的可能性问题上是“清楚的”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_economy_china_imf_debt_warning" target="bbc-mirror">IMF：中国1.3万亿美元银行对企业贷款有风险</a>
 </h2>
