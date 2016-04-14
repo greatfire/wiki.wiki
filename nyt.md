@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160414/t14existentialist/" target="nyt-mirror">加缪，纽约的局外人</a>
+</h2>
+<p>1946年，《局外人》作者、法国作家阿尔贝·加缪来到纽约，受到热烈欢迎。70年后，“加缪：纽约的局外人”艺术节开幕，一系列音乐戏剧活动会带你走进加缪的世界。                Collection Catherine and Jean Camus                阿尔贝·加缪在《战斗报》的记者证。                                    Willie Davis for The New York Times                    阿尔贝·加缪在1946年访美时路过时代广场。他在笔记中写道：“那天晚上，我坐着出租车从百老汇大...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14panama1/" target="nyt-mirror">巴拿马文件背后的律所（上）：“巨型洗钱机器”</a>
 </h2>
 <p>1986年，德国移民莫萨克和小说家冯塞卡创立了一间律所。20年后，从这里泄露的文件震惊了世界。冯塞卡曾说希望“净化政府”，他的律所却被称为“巨型洗钱机器”。                Arnulfo Franco/Associated Press                周一，巴拿马城。巴拿马总统宣布，将配合针对一家律所泄露出的信息的相关司法调查。                墨西哥城――正值巴拿马政治与经济动荡之际，两个男人在这里相遇了：一位是内敛的德国移民，父亲曾在纳粹党内的武装派别工作；另一位则是爱好交际、颇有抱负的小说家，家人曾经反对巴拿马的军事独裁政权。当时是1986年，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160413/c13judge/" target="nyt-mirror">亚裔法官将为充满种族争议的彼得·梁案量刑</a>
 </h2>
 <p>法官丹尼·K·田素有客观、公正的名声。如何对枪杀无辜的警官彼得·梁量刑，将检验这些品质。该案因种族因素而被政治化，将成为田法官职业生涯的一大挑战。                Pool photo by Anthony Lanzilote                法官丹尼·K·田在布鲁克林的纽约州最高法院对彼得·梁案进行审理。田法官将在本周对彼得·梁量刑。彼得·梁在一座公屋的楼梯间里开枪导致阿凯·格利死亡。                                    Bryan R. Smith for The New York Times                  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160413/c13taipei/" target="nyt-mirror">台湾人被遣送大陆引发的外交争端</a>
-</h2>
-<p>肯尼亚将至少24名台湾人遣返至中国大陆。台当局称此行为违反国际法，是讨好中国的手段。中国外交部对肯尼亚表示感谢。台湾陆委会则表示，事件严重影响两岸互信。                Sam Yeh/Agence France-Presse — Getty Images                周二，国民党立法委员蒋孝严在台北的一个新闻发布会上播放了一段视频，显示一些台湾人被羁押在肯尼亚警局。                肯尼亚内罗毕——囚犯通常是盼望出狱的。但本周二，一群台湾公民竭尽所能要留在监狱里——他们在一间小牢房里设置了防御障碍，而一些持突击步枪的肯尼亚警员试图闯进去。但这些人...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
