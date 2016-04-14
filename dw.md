@@ -554,7 +554,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：巴黎恐袭主嫌藏有德国核研究中心照片</a>
 </h2>

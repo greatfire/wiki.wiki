@@ -21,7 +21,7 @@
 </h2>
 <p>不过这名母亲辩称，“氰化物”与花朵和植物有关，且“杀死了希特勒和戈培尔，我倒是认为这是一件好事。”</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_microsoft_us_government_suing" target="bbc-mirror">微软因政府获取个人信息纠纷起诉美国政府</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>高雄市议会通过“建议马英九于卸任前特赦陈水扁”的提案，让是否特赦陈水扁的议题再度浮上台面，也让人揣测，绿营一连串的动作，是否是为未来蔡英文特赦陈水扁预作铺陈？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_south_korea_legislative_elections_reax" target="bbc-mirror">观察：韩国国会选举—— “朝小野大”</a>
 </h2>
