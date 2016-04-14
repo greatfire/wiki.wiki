@@ -57,7 +57,7 @@
 </h2>
 <p>这次地震发生在缅甸城市曼德勒附近，震源深度135公里，在印度、中国和孟加拉国的某些地区都有震感。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_world_us_election_trump_republican_conspiracy" target="bbc-mirror">美国大选：特朗普批评共和党委员会对他不公</a>
 </h2>
