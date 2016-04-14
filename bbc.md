@@ -21,13 +21,13 @@
 </h2>
 <p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_kenya_china_taiwan_parliament_controversy" target="bbc-mirror">肯尼亚案：台法务部长被指“不站在台湾立场”</a>
 </h2>
 <p>肯尼亚案（台湾称：肯亚）争议在台湾持续，法务部长罗莹雪周四（4月14日）成为这场争议的焦点。在当天接受质询时，罗莹雪数度跟立委交锋。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160414_uk_powys_mum_ban_cyanide_hitler_names" target="bbc-mirror">英国法官禁止母亲给女婴起希特勒毒药名</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>微软公司说，美国政府在获取包括电子邮件在内的个人信息过程中要求互联网服务商为此保守秘密，这已成常态，非常过分，微软要求法庭解决这个问题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_world_germany_trafficking_brothel_raid" target="bbc-mirror">疑涉人口贩卖 九百警力突袭柏林大型妓院</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>肯尼亚也就是台湾所说的肯亚将数十名涉及电信诈骗案的台湾人遣送到中国，台湾方面的反应意味着什么？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
 </h2>

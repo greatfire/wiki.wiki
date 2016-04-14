@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160415/c15hongmuseum/" target="nyt-mirror">香港六四纪念馆将被迫关闭迁址</a>
+</h2>
+<p>建立纪念馆的支联会称大厦所有者出于政治原因，通过诉讼、骚扰大陆参观者等手段打压该馆，他们被迫将在八九月闭馆，另觅新址。纪念馆三分之一的参观者来自大陆。                Philippe Lopez/Agence France-Presse — Getty Images                一位参观者经过一处在香港六四纪念馆中的展览。                香港——纪念1989年天安门抗议运动的唯一一家博物馆，在香港一座办公楼五层开馆两年后，预计将于今年闭馆。六四纪念馆的组织者说，他们正在努力寻找新馆址。这个面积为80平米的纪念馆位于拥挤的尖沙咀购物旅游区，其中的...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160415/c15philippines/" target="nyt-mirror">美国菲律宾将在南海加强空军力量</a>
 </h2>
 <p>美国国防部长表示，由于中国不断在南海扩张势力，美菲两国海军上月已开始进行联合海上巡逻，并将很快在南海开展空中军事行动。美国将在菲律宾基地部署空军及直升机。                Francis R. Malasig/European Pressphoto Agency                周四，美国海军参加了在菲律宾的联合军演。                马尼拉——美国国防部长阿什顿·B·卡特(Ashton B. Carter)周四在这里访问时说，菲律宾和美国的军队已于上月开始在南中国海进行联合海上巡逻，并很快将在这个区域展开空中操作。联合海军巡逻的协议是在今年1月在华盛...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160414/c14chinafive/" target="nyt-mirror">中国警方解除5名女权活动人士保释附加条件</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160413/c13philippines/" target="nyt-mirror">面对中国压力，美国与菲律宾扩大军事同盟</a>
 </h2>
 <p>根据美菲两国的新协议，美国将有机会向南海派遣更多的军队、飞机和舰船。中国在该海域的强势行动促使菲律宾修复与美国的关系，再次向美军打开大门。                Agence France-Presse — Getty Images                本周，菲律宾在安蒂克省与美国进行联合军演。图为菲律宾海军。                马尼拉——在经历了25年的起伏关系之后，美国和菲律宾将于本周巩固其日趋复杂的新的军事合作关系，而这背后的驱动力部分在于中国在南海的强势行动。一项允许美国在五个菲律宾军事基地建造设施的新协议将使这个岛国各处出现比以往几十年都多的美国军队、飞...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160413/t13springfashion/" target="nyt-mirror">七款让你想跳舞的春夏造型</a>
-</h2>
-<p>粉色配绿色、花朵和豹纹、格子搭蕾丝......这些看似不协调的春夏服装搭配，仿佛在暗示着对神圣传统的颠覆。最近，一种令人心旷神怡的混搭风正慢慢在时尚界蔓延。                Simon Burstall for The New York Times; styled by Susan Joy                                                    Simon Burstall for The New York Times                                        在黛安·冯芙斯汀宝(Diane von...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
