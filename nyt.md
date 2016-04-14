@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160414/c14chinafive/" target="nyt-mirror">中国警方解除5名女权活动人士保释附加条件</a>
+</h2>
+<p>北京警方周三解除了因计划在地铁散发抵制性骚扰传单而被羁押的五名女权活动人士的保释附加条件，意味着她们有了日常行动的自由。但针对她们的刑事指控并未撤销。                Didi Kirsten Tatlow/The New York Times                本周三，郑楚然（左二）、李婷婷、韦婷婷，以及郑楚然的律师陈进学（左）在北京海淀区看守所的牌子下。                                    Tyrone Siu/Reuters                    2015年4月11日香港举行抗议活动，呼吁释放李婷婷（左上）、韦婷...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160414/c14iht-chinasoccer13/" target="nyt-mirror">中国足球冲出亚洲的官方蓝图</a>
 </h2>
 <p>中国政府公布了最新的振兴足球计划，希望到2050年跻身世界强队之列。为了达到这个目标，官方将在全国2万所学校推广足球运动，要求参与学生人数达到3000万人。                Reuters                上月，在2018年世界杯预选赛上击败卡塔尔后，中国队队员在欢呼庆祝。                马来西亚吉隆坡——虽然中国的排名也许不能与巴西或巴塞罗那相提并论，但该国正希望在足球史册上占据一席地位。周一，中国的国家发展和改革委员会公布了一项计划，到2050年让中国拥有一只世界领先的国家足球队。计划的第一阶段已经开始，就是建设2万所足球特色学校，到2020年让...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160411/c11gray/" target="nyt-mirror">别迷信虎妈的成功学</a>
 </h2>
 <p>缺乏安全感真的是成功的要素之一吗？《成功三法宝》一书对成功给出了颇有争议的解释，但书里的结论没有禁得住定量分析的检验。                Oscar Bolton Green                                你还记得两年前耶鲁大学(Yale)法学院教授蔡美儿（Amy Chua，著有《虎妈战歌》[ Battle Hymn of the Tiger Mother]）与贾德·鲁本菲尔德(Jed Rubenfeld)合作出版《成功三法宝：三种不可能的特质怎样解释美国文化群体起落》(The Triple Package: How Three Unlikely T...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160412/cc12hongkong/" target="nyt-mirror">中联办官员：英国法律禁止香港独立</a>
-</h2>
-<p>中国政府派驻香港的法务官员王振民周二发表罕见的评论，称英国殖民时代惩罚叛国与分离主义的法律在香港仍适用。关于香港书商被大陆抓捕，王说那是“不幸的事件”。                Isaac Lawrence/Agence France-Presse — Getty Images                周二，中国政府派驻香港的法务官员王振民（中）在香港外国记者会上发表评论。                中国政府派驻香港的法务官员王振民周二发表罕见的评论，称英国殖民时代惩罚叛国与分离主义的法律在香港仍适用。针对目前少数香港人倡言独立，王振民说，可以援引这些英国政府遗留下来的法律加以...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
