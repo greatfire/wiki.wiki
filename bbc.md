@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_poisonous_fish_chinese_tourist" target="bbc-mirror">特写：东京官民追踪一毒鱼折射社会是非观</a>
+</h2>
+<p>东京筑地鱼市场本周二卖出一条毒鱼“玫瑰红斑”（ Variola Louti）令东京沸沸扬扬地追踪骚动，终于在周三（4月13日）下午获得东京中央区一中华料理店报称买下该鱼并提供给6名消费者，但6人并没感到中毒症状后，终于暂时落下帷幕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_negeria_kidnapped_girls_alive" target="bbc-mirror">伊斯兰极端组织视频显示被绑架女孩还活着</a>
 </h2>
 <p>尼日利亚伊斯兰极端武装组织“博科圣地”发布的一段视频显示，两年前在该国东北部博尔诺州奇博克镇被绑架的女童还活着。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>报告指出，数百名中国律师和法律工作者受到讯问和调查，甚至在未经起诉的情况下遭秘密地点关押长达数月，也不能同法律代表及家人见面。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_us_russia_boltic_encounter" target="bbc-mirror">俄战机贴近飞过美战舰引起美国严重不安</a>
 </h2>
 <p>美国官员说，星期一（4月11日）和星期二发生的事件是“近期记忆中最具进攻性的动作之一”。美国军舰指挥官形容这样的飞行是“模拟攻击”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_myanmar_strong_earthquake" target="bbc-mirror">缅甸中部地区发生6.9级强烈地震</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_china_left_behind_children" target="bbc-mirror">观察：中国留守儿童的家庭与生活</a>
 </h2>
 <p>经济的迅猛增长往往伴随着社会问题。要观察这些社会问题和社会代价的最佳角度，无疑是中国的“留守儿童”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_same-sex_marriage_case" target="bbc-mirror">中国首例同性婚姻维权案判同性恋者败诉</a>
-</h2>
-<p>中国湖南省一名市民与同性恋男友控告当地民政局拒绝其登记结婚申请，长沙地区法院在周三（4月13日）很快判决原告败诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
