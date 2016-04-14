@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_world_germany_trafficking_brothel_raid" target="bbc-mirror">疑涉人口贩卖 九百警力突袭柏林大型妓院</a>
+</h2>
+<p>此前几个月，德国警方调查了这家名为Artemis的妓院。这是德国最大的妓院之一。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_canada_euthanasia" target="bbc-mirror">加拿大安乐死新法案把外国人排除在外</a>
+</h2>
+<p>这项即将由议会讨论和表决的法案规定，享受“安乐死”的只能是加拿大公民，这为外国人专门到加拿大自杀关上了大门。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_kumamoto_quake" target="bbc-mirror">日本官员称南部强震令数栋房屋倒塌</a>
 </h2>
 <p>日本内阁官房长官菅义伟说，南部熊本地区的地震造成数栋房屋倒塌，首相安倍晋三指示尽速掌握任何灾情。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160414_us_health_zika" target="bbc-mirror">美国专家证实寨卡病毒可导致新生儿“小头症”</a>
 </h2>
 <p>美国疾病防治与控制中心已证实寨卡病毒（Zika virus）可导致包括“小头症”（microcepaly）在内的严重的新生儿缺陷。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_sport_nba_kobe_bryant_farewell" target="bbc-mirror">篮球巨星科比·布莱恩特告别NBA赛场</a>
-</h2>
-<p>篮球巨星科比·布莱恩特（Kobe Bryant）在个人职业生涯最后一场比赛独得60分助球队获胜，以NBA史上总得分第三的成绩，结束长达20年的职业球员生涯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
-</h2>
-<p>金立群在华盛顿表示，亚投行的会员资格仍然向世界银行和亚洲开发银行会员国开放，因此台湾在加入亚投行的可能性问题上是“清楚的”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
