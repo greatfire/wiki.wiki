@@ -17,6 +17,103 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IV1I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人去澳洲手续从简，签证可为10年</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）堪培拉政府今年1月公布的数据显示，过去12个月里，有大约100万中国旅游者前往澳洲旅行，而15年前的这个数字只有10万。从绝对数字看，排在中国之前的只有新西兰。中国前往澳洲的人数不仅增加幅度最大，而且也是在当地消费最多的人群，去年中国旅游者在澳大利亚消费总额为77亿澳元。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E7%9A%84%E5%B9%B3%E8%A1%A1%E4%B9%8B%E6%9C%AF/a-19185102" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：澳大利亚的平衡之术</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚总理特恩布尔带领千人代表团展开在中国八个城市的访问之旅。德国之声专栏作者泽林认为，对于澳大利亚来说，中国变得越来越重要，尤其与美国相比。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%8C%96%E5%8D%97%E6%B5%B7/a-19136145" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚抨击中国军事化南海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚总理特恩布尔周三表示，中国在南海争议海域的军事布署对解决南海争端只会起到“适得其反”的效果。值得注意的是，中国目前是澳大利亚最大的贸易伙伴；总理的此番强硬表态相当不寻常。 (23.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%80%E4%B8%9D%E4%B8%8D%E8%8B%9F%E7%9A%84%E7%AD%BE%E8%AF%81%E5%88%B6%E5%BA%A6%E5%90%93%E8%B7%91%E4%B8%AD%E5%9B%BD%E4%BA%BA/a-19110912" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国一丝不苟的签证制度吓跑中国人？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管有恐怖主义威胁和难民危机的影响，到欧洲旅游的中国人却正迅速增加。但"难搞"的德国签证，在吸引出手阔绰的中国游客方面，却落后欧洲其他国家。 (13.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+腾博表示，澳大利亚政府希望简化签证手续，可以在网上直接申请办理签证手续，而且使用中文。此外，澳方将首次签发有效期为10年的签证。之前实施的8类学生签证将简化成两类。他说，"此举显示澳大利亚加强重要的旅游业的决心，它不仅是我国经济重要的组成部分，也将两国人民连接的更紧密。"腾博补充说，"越多的中国公民前往澳大利亚，越多的澳洲人前往中国，两国人民相互间的理解也会更多的得到加强，今后包括社会、学术、经济和贸易领域的活动也会获得更多的生机。"</p>
+<p>
+澳大利亚贸易领域出现萎缩现象后，该国发起了耗资4000澳元的全球性旅游宣传活动，尤其聚焦中国，希望有更多的中国人到澳洲度假。澳大利亚旅游研究报告显示，2014至2015年前，中国人的旅游消费将翻一倍，达到137亿澳元。</p>
+<p>
+随着近年来中国游客的迅猛增加，澳大利亚旅游业成为该国增长速度最快的领域，为50万人提供就业机会。堪培拉经济预测部门说，今年6月前，该国旅游的创收将达1130亿澳元，其中外国旅游者的份额达三分之一。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IV1C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒称，朝鲜近期可能又会试射导弹</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）韩国联合通讯社周四（4月14日）援引多个官方来源报道说，朝鲜军方正将一辆可发射两枚舞水端（Musudan）中程弹道导弹的机动发射车移动至该国东海岸。朝鲜于今年一月及二月分别进行核试验和远程运载火箭发射试验，引发国际社会强烈反应，联合国安理会作出扩大对朝制裁决议。</p>
+<p>
+舞水端弹道导弹设计射程超过3000公里。韩国国防部和军事问题专家们相信，该型导弹尚未作过实战试验。</p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19185478/15812268" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,15812268_404,00.jpg" alt="Nordkorea Raketenstart" title="“舞水端”导弹试射（2009.4.15）"></a>
+<p>“舞水端”导弹试射（2009.4.15）</p>
+</div> 
+<p>
+一些专家指出，朝鲜有可能在不久的将来试射舞水端，以为发射能达及美国本土的洲际弹道导弹积累经验。</p>
+<p>
+美国情报机构相信，朝鲜目前尚不能直接打击美国本土，但正持续开发导弹技术，以增进其打击能力。</p>
+<p>
+韩国国防部一名发言人拒绝证实联合通讯社的报道，但强调，自朝鲜领导人金正恩指令进行更多导弹试射以来，韩国军方对朝鲜可能进行的任何导弹发射都保持着高度警惕。</p>
+<p>
+金正恩上月称，朝鲜很快将试射拥有载核能力的弹道导弹。</p>
+<p>
+朝鲜半岛及地区紧张之际，朝鲜定期发出毁灭韩、美两国的威胁，多次发射导弹，并在受到国际社会制裁压力时进一步强化实施核计划和导弹计划。</p>
+<p>
+韩国军事专家指出，朝鲜有可能选择在劳动党下月召开党代大会之前或在4月15日金日成冥诞之日发射导弹，以显示其军事能力。时隔36年召开的首次劳动党代表大会上，朝鲜可能正式宣布该国是核国家。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19185478/19163843" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163843_404,00.jpg" alt="Nordkorea Kim Jong-un besucht Maschinenfabrik" title="金正恩视察军火工厂（2016.3.24）"></a>
+<p>金正恩视察军火工厂（2016.3.24）</p>
+</div> 
+<p>
+1950至1953年的朝鲜战争结束以来，在国际上孤立的朝鲜和富裕的民主国家韩国之间依然处于国际法意义上的战争状态，两国间迄今未签署和平协议。</p>
+<p>
+韩国宣布13名在华朝鲜餐馆雇员逃亡韩国4天后，本周二，朝鲜指控韩国劫持朝鲜公民。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IUvf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国国会大选 初步结果出人意料</a>
 </h2>
 <p>
@@ -690,75 +787,6 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 《地下水动态月报》的数据还显示，2016年1月，中国主要平原区地下水储存量比去年同期减少82.4亿立方米（约82.4亿吨）。其中松 辽平原减少 28.5 亿立方米，黄淮海平原减少 49.2 亿立方米，山西及西北地区盆地和平原减少 4.7 亿立方米。）</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITvY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前民德国安部档案馆将关闭</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）怎样处理前民德国家安全部遗留下的秘密文档从来就是一个极富争议的话题。当时还从未有一个情报机构的遗留文件走入公众的视野，受到社会的评判。两德统一后最初的几个月里，也有人试图阻止将当年的秘密文档公布于众。东德当年的肇事者已开始销毁文件；而民权人士则及时冲击并占领了秘密文件中心，因此这些文件得以免遭更大不幸。</p>
-<p>
-本周二（4月12日），联邦议院委托的一个专家小组作出建议，将这个存在了25年之久的文献档案馆逐渐合并进联邦图书馆，而合并过程将在下届政府任期结束前完成。这些年来，档案馆接待了大量的受害者查看自己的档案，但数据也显示，查看档案的申请一直在下降。</p>
-<p>
-1991年成立了"施塔西档案机构"，也就是前国安部秘密文件阅览馆。该馆的首任主任便是现任德国总统高克。从1991年至2000年高克接受联邦议院的委托担任"前德意志民主共和国国安部文档联邦专员"。之前高克在民德的最后一届人民议会里担任一个特别委员会的主席，负责国家安全部的解散事宜。</p>
-<p>
-如果按照时任联邦总理、也被称为"统一总理"的科尔的意愿，国安部的秘密文件将永久性封存下去。这倒不一定是出于政治或个人原因，而是同西德对法律理解的传统一脉相承，即如此重量级的国家秘密文件必须封存而不能公开。但当年的民德民权人士，尤其是那些统一社会党（SED）独裁统治的受害者则坚持认为，这些文件必须重见天日。</p>
-<p>
-1992年高克在柏林行政法院再胜一案，法官裁决，为他的机构而颁布的新法律比现行联邦德国有关数据保护的法律享有更高的地位。在这一法律基础上，人们阅读有关自身的秘密文档的门槛大大降低。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19181284/19178585" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19178585_401,00.jpg" alt="Bildkombi Stasi-Unterlagen-Behörde" title="秘密文件档案馆的3名主任高克、Marianne Birthler和Roland Jahn（从右至左）"></a>
-<p>秘密文件档案馆的3名主任高克、Marianne Birthler和Roland Jahn（从右至左）</p>
-</div> 
-<p>
-总体而言，国安部秘密文件机构成立25年来取得的成就受到公认，它为东欧许多国家，甚至拉美以及中东地区怎样走出本国独裁统治的历史阴影，树立了榜样。使用文档提供的证据可以将当年的肇事者捉拿归案，还历史公正；受害者也拿出证据证实自己受到政治迫害并影响职业生涯。它也为受害者进行资金赔偿提供了线索。</p>
-<p>
-将以往的秘密文件存档、研究以及公开这些文件，犹如一场对个人和社会进行"平反"的综合项目。即便在当年的民主德国，除了几十万直接或间接为情报部门效力的人外，拒绝同国安部进行合作的人士也大有人在。将这一事实揭示给公众也是秘密文件机构的重要任务。</p>
-<p>
-重大揭露的时代早已成为历史。高克的继任们更将工作的重点聚焦在独裁统治的研究方面。今后，有关的研究将在重新整合的机构里继续下去。</p>
-
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北威州警方对难民营展开大搜查行动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）参与本次行动的包括北威州警方，联邦移民和难民事务署以及各地方当局的外国人管理部门。</p>
-<p>
-三月七日，北威州全境对新来难民实施统一登记证制度以来，此后进入德国的难民都已经在北威州和联邦层面登记在案。但是，仍有许多在三月七日前入境的难民尚未进行被登记详细的身份信息。警方采取生物信息后，可以避免有些难民以不同身份多次申请难民，也可通过比对德国和国际间的信息库核查他们是否有犯罪记录。</p>
-<p>
-除此之外，难民通过被征集生物信息最终确定身份后，便可以直接向联邦移民和难民署提交避难申请，从而启动最安全的避难程序。</p>
-<p>
-对于没有提交避难申请的难民，警方将通过所谓的快速身份确定程序调查当事人是否涉嫌非法居留，并最终由外国人事务管理机构确定是否以非法居留罪名启动遣返程序。</p>
-<p>
-据今天的《图片报》报道，德国政府相信目前大约有五十万难民"黑户"，当局并不掌握他们的身份信息。过去几个月来，有关当局不断发现，有些难民变换姓名国籍多次提出难民申请，并在不同难民营以不同身份领取救济金。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19180745/19126896" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19126896_401,00.jpg" alt="Köln Übergriffe in der Silvesternacht"></a>
-
-</div> 
-<p>
-《图片报》的消息称，周二警方大规模行动主要针对来自北非的难民。这些主要来自摩洛哥和阿尔及利亚的青年男子还在睡梦中就被警方集合到大巴车上，然后直接送往登记处严明身份。</p>
-<p>
-在登记处，这些人的指纹和其他生物数据将被录入数据库，并根据这些数据确定当事人身份，核查他们是否曾以不同姓名骗取救济金，或是否曾有犯罪纪录。</p>
-<p>
-一段时间以来，不断有来自北非的移民因偷盗和性侵事件成为舆论关注焦点。科隆除夕夜的性侵事件中，目前因涉案接受警方调查的犯罪嫌疑人当中有三分之二来自摩洛哥，阿尔及利亚和突尼斯等北非国家。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
