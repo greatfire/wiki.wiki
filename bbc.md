@@ -21,7 +21,7 @@
 </h2>
 <p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160414_fooc_china_overseas_assets" target="bbc-mirror">记者来鸿：中国公司海外淘宝疯？</a>
 </h2>
