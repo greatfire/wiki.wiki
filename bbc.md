@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
+</h2>
+<p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160414_fooc_china_overseas_assets" target="bbc-mirror">记者来鸿：中国公司海外淘宝疯？</a>
+</h2>
+<p>中国公司加强海外并购，出手阔绰、呈志在必得之势，频频签下抓眼球的交易。背后原因何在？未来走向如何？会否遭遇磕绊？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_hk_vaccine_service" target="bbc-mirror">分析：中国“庞氏疫苗案”与香港“限苗令”</a>
 </h2>
 <p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
@@ -26,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160414_press_review_golf_hacking_booker_prize" target="bbc-mirror">英媒：中共下令打高尔夫球不再有罪</a>
 </h2>
 <p>“高尔夫”、“黑客”、“布克文学奖”、“同性婚姻维权案”，是周四（4月14日）英国媒体涉及中国消息的关键词。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160414_twletter_chen_shuibian_special_amnesty" target="bbc-mirror">台湾来鸿：谁会特赦陈水扁？</a>
+</h2>
+<p>高雄市议会通过“建议马英九于卸任前特赦陈水扁”的提案，让是否特赦陈水扁的议题再度浮上台面，也让人揣测，绿营一连串的动作，是否是为未来蔡英文特赦陈水扁预作铺陈？</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_vaccine_illegal_arrests" target="bbc-mirror">中国问题疫苗： 当局逮捕202嫌疑人</a>
 </h2>
 <p>中国爆出非法经营疫苗丑闻后，已经有202人被捕。中国政府周三表示要强化制度监管。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_korea_voting_poll" target="bbc-mirror">韩国国会大选：“执政党未获绝对多数”</a>
-</h2>
-<p>根据投票站出口所作的民意调查，韩国执政党预料将失去在国会中的绝对多数优势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_dilma_rousseff" target="bbc-mirror">更多巴西议员支持弹劾总统罗塞夫</a>
-</h2>
-<p>从巴西总统迪尔玛·罗塞夫的联合政府退出的两个政党表示他们要投票支持对总统进行弹劾，因为她操纵政府帐目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_ana_kenya_taiwanese_china" target="bbc-mirror">为何电信诈骗以“台湾嫌犯”居多？</a>
-</h2>
-<p>在台湾叫做肯亚的肯尼亚将电信诈骗集团嫌疑人遣送到中国，但是为什么涉嫌这一些案件的好像都是以台湾人居多呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
