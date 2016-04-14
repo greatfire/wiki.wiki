@@ -21,7 +21,7 @@
 </h2>
 <p>不过这名母亲辩称，“氰化物”与花朵和植物有关，且“杀死了希特勒和戈培尔，我倒是认为这是一件好事。”</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_microsoft_us_government_suing" target="bbc-mirror">微软因政府获取个人信息纠纷起诉美国政府</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160414_coc_china_football_dream" target="bbc-mirror">大家谈中国：无问责、缺监督，中国足球发展规划怎落实？</a>
 </h2>
