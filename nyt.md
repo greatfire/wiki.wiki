@@ -134,7 +134,7 @@
 </h2>
 <p>法官丹尼·K·田素有客观、公正的名声。如何对枪杀无辜的警官彼得·梁量刑，将检验这些品质。该案因种族因素而被政治化，将成为田法官职业生涯的一大挑战。                Pool photo by Anthony Lanzilote                法官丹尼·K·田在布鲁克林的纽约州最高法院对彼得·梁案进行审理。田法官将在本周对彼得·梁量刑。彼得·梁在一座公屋的楼梯间里开枪导致阿凯·格利死亡。                                    Bryan R. Smith for The New York Times                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160413/c13taipei/" target="nyt-mirror">台湾人被遣送大陆引发的外交争端</a>
 </h2>
