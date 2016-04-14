@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160414/t14hk-hours/" target="nyt-mirror">36小时玩转香港</a>
+</h2>
+<p>尽管香港已经拥有傲人的城市天际线，它却似乎从未停止过继续建设的步伐。但是，这并没有让香港失去它的灵魂——它依然是亚洲最具激情的创意城市，世界瞩目的中心。                Lam Yik Fei for The New York Times                中心区的大街。                                    Lam Yik Fei for The New York Times                    粗陋的黄竹坑区里，一个艺术画廊的大厅。                                        La...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160414/t14existentialist/" target="nyt-mirror">加缪，纽约的局外人</a>
 </h2>
 <p>1946年，《局外人》作者、法国作家阿尔贝·加缪来到纽约，受到热烈欢迎。70年后，“加缪：纽约的局外人”艺术节开幕，一系列音乐戏剧活动会带你走进加缪的世界。                Collection Catherine and Jean Camus                阿尔贝·加缪在《战斗报》的记者证。                                    Willie Davis for The New York Times                    阿尔贝·加缪在1946年访美时路过时代广场。他在笔记中写道：“那天晚上，我坐着出租车从百老汇大...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160413/t13misconceptions/" target="nyt-mirror">口交之前，你需要了解的几件事</a>
 </h2>
 <p>年轻人中存在一种误解：口交无风险。但是研究表明，有多种疾病或病原体都可以通过口交传播，如衣原体、梅毒、淋病等。且牙龈出血、口腔溃疡等情况会增大传染可能性。                Zohar Lazar                                错误观念：口交不会传染性病。事实上：你当然会——而且许多人都是因为口交而传染上性病的。一项全国性的调查显示，口交相当普遍：在15岁到24岁的年轻人中，大约有三分之二都有口交的经验，而且这一比率一直很高。但也许是因为性交——尤其是口交——与个人的偏好和意图有关，美国国家健康统计中心(National Center for Hea...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160413/c13judge/" target="nyt-mirror">亚裔法官将为充满种族争议的彼得·梁案量刑</a>
-</h2>
-<p>法官丹尼·K·田素有客观、公正的名声。如何对枪杀无辜的警官彼得·梁量刑，将检验这些品质。该案因种族因素而被政治化，将成为田法官职业生涯的一大挑战。                Pool photo by Anthony Lanzilote                法官丹尼·K·田在布鲁克林的纽约州最高法院对彼得·梁案进行审理。田法官将在本周对彼得·梁量刑。彼得·梁在一座公屋的楼梯间里开枪导致阿凯·格利死亡。                                    Bryan R. Smith for The New York Times                  ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
