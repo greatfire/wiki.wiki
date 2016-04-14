@@ -39,7 +39,7 @@
 </h2>
 <p>除了中国外，IMF今天还警告称，过去六个月里，全球金融稳定的风险加剧。其中原因也包括大宗商品价格的下跌和中国经济的担忧等。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_us_human_rights_report_china" target="bbc-mirror">美国年度人权报告严厉批评中国人权状况</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在纽约被问及共和党全国委员会是否想要他赢得提名时，特朗普说：“不，我不这么认为，我真的不这么认为。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_vaccine_illegal_arrests" target="bbc-mirror">中国问题疫苗： 当局逮捕202嫌疑人</a>
 </h2>
