@@ -93,7 +93,7 @@
 </h2>
 <p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_pu_zhiqiang_lawyer_licence_revoked" target="bbc-mirror">维权人士浦志强：从今天开始我不再是律师</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>篮球巨星科比·布莱恩特（Kobe Bryant）在个人职业生涯最后一场比赛独得60分助球队获胜，以NBA史上总得分第三的成绩，结束长达20年的职业球员生涯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
 </h2>
