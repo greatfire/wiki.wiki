@@ -39,7 +39,7 @@
 </h2>
 <p>全世界首座以1989年北京天安门事件为主题的“六四纪念馆”将于今年9月前关闭。运营单位认为，闭馆是受到政治及资金因素影响。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160414_vid_china_hk_vaccine" target="bbc-mirror">视频：为何内地儿童“千里迢迢”到香港打疫苗？</a>
 </h2>
