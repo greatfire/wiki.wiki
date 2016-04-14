@@ -45,7 +45,7 @@
 </h2>
 <p>报告指出，数百名中国律师和法律工作者受到讯问和调查，甚至在未经起诉的情况下遭秘密地点关押长达数月，也不能同法律代表及家人见面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_us_russia_boltic_encounter" target="bbc-mirror">俄战机贴近飞过美战舰引起美国严重不安</a>
 </h2>
