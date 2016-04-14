@@ -122,19 +122,19 @@
 </h2>
 <p>粉色配绿色、花朵和豹纹、格子搭蕾丝......这些看似不协调的春夏服装搭配，仿佛在暗示着对神圣传统的颠覆。最近，一种令人心旷神怡的混搭风正慢慢在时尚界蔓延。                Simon Burstall for The New York Times; styled by Susan Joy                                                    Simon Burstall for The New York Times                                        在黛安·冯芙斯汀宝(Diane von...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160413/t13airport-architecture/" target="nyt-mirror">为何大机场这么惹人讨厌？</a>
 </h2>
 <p>刺眼的灯光、无法舒展身体的座椅、无休止的环境噪音，都让作者觉得，机场在设计时很少在乎旅客的舒适度。为什么机场建设不深入考虑内部设计的细节和旅客用户体验呢？                HKS, Inc.                乌鲁木齐国际机场北航站楼效果图。                                                        德国科隆机场。                                        Jeff Goldberg/Esto                    加拿大马尼托巴省的温尼伯机场。          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160413/t13misconceptions/" target="nyt-mirror">口交之前，你需要了解的几件事</a>
 </h2>
 <p>年轻人中存在一种误解：口交无风险。但是研究表明，有多种疾病或病原体都可以通过口交传播，如衣原体、梅毒、淋病等。且牙龈出血、口腔溃疡等情况会增大传染可能性。                Zohar Lazar                                错误观念：口交不会传染性病。事实上：你当然会——而且许多人都是因为口交而传染上性病的。一项全国性的调查显示，口交相当普遍：在15岁到24岁的年轻人中，大约有三分之二都有口交的经验，而且这一比率一直很高。但也许是因为性交——尤其是口交——与个人的偏好和意图有关，美国国家健康统计中心(National Center for Hea...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160413/c13judge/" target="nyt-mirror">亚裔法官将为充满种族争议的彼得·梁案量刑</a>
 </h2>
