@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWAu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林最大妓院遭千名警员突击检查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据检察机关和警方掌握的消息，柏林最大的妓院Artemis涉嫌有组织的犯罪。最高检察官贝姆（Andreas Behm）周四（4月14日）介绍，该妓院涉嫌逃避社会保险税、使用暴力，"试图通过控制和剥削女性来创造最大的盈利" 。</p>
+<p>
+Artemis的网站上提供9种语言服务，其中包括中文。</p>
+<p>
+妓院还涉嫌贩卖人口，但是调查人员称，目前掌握的信息显示，可能只是个别案例。检察官贝姆将妓院所有者比作20年代因逃税罪被判入狱的芝加哥黑帮头目阿尔·卡彭（Al Capone），当然卡彭的实际罪行要远比逃税复杂。</p>
+<p>
+检察官介绍，Artemis妓院和犯罪团伙"地狱天使"（the Hells Angels）有直接联系。最高检察官卡穆司特拉（Sjors Kamstra）指出，这些性工作者为"地狱天使"的成员效力，而这层关系肯定是有暴力因素的。</p>
+<p>
+900名警察、海关官员和检察官于周三夜间至周四凌晨对Artemis妓院展开了突击检查。该妓院位于柏林西部，距离展会不远。柏林郊区的民宅也遭到检查。</p>
+<p>
+六名嫌疑人被捕。检察机关的史道克（Michael Stork）说，两名妓院经营者都涉嫌逃税。四名所谓的"女管家"被指协同犯罪，她们在经营者和性工作者之间起到联系和保证命令被执行的作用。</p>
+<p>
+调查人员认为，性工作者无法独立工作，而是受到控制。例如，她们有固定的排班，必须遵守妓院给出的着装和收费规定。</p>
+<p>
+海关总局的库路斯（Michael Kulus）透露，该妓院总共逃避交纳1750万欧元的社会保险税。妓院的材料和电脑将受到检查和分析。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19189924/19185623" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19185623_401,00.jpg" alt="Deutschland Bordell Artemis in Berlin" title="柏林妓院Artemis"></a>
+<p>柏林妓院Artemis</p>
+</div> <p>
+最高检察官卡穆司特拉透露，此次突击检查的决定性线索来自一名在这家妓院工作的女性。她的男友是"地狱天使"的成员，她被其男友送到妓院工作，受到百般折磨，因为走投无路才选择了报警。这名重要的证人目前已受到特殊保护。</p>
+<p>
+两名妓院经营者并不是"地狱天使"的成员，他们更多的是经营犯罪活动。据检方和警方称，突击检查中，缴获640万欧元的财产，96名性工作者陆续接受了警方问询。她们中的大多数人都证实了妓院的规定。警方的突击检查共涉及在场的232人，也有顾客受到警方的问询。</p>
+<p>
+周四上午，突击检查后，该妓院照常营业。一名现场的顾客说，里面有小姐，只是比平常少。也有出租车在妓院门前放客。妓院的工作人员告诉德新社的记者，负责人不在。检方称，工商局将决定该妓院是否允许继续营业。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IW7B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国称中国同意取消七大行业的出口补贴</a>
 </h2>
 <p>
@@ -238,7 +277,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宪法保护局：德国原核设施没有恐袭危险</a>
 </h2>
@@ -457,7 +496,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV8H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”揭开香港灰色金融地带</a>
 </h2>
@@ -515,7 +554,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：巴黎恐袭主嫌藏有德国核研究中心照片</a>
 </h2>
@@ -761,37 +800,6 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 "仅仅一部宣传片，仅仅因为几个女性挂出自己的照片，写上内心的情感独白，难以想象会对深层次的社会问题带来什么影响。尽管如此，这部短片显示，女性的形象在中国正在发生变化"，作者指出，该片在发表的头几天就获得了将近200万的点击量。不少女性在评论中写道，她们感觉自己受到了极大鼓舞。</p>
 <p>
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IUjg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿警方在边界对难民施放催泪弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在前南国家马其顿，边界警察周三向数十名抗议马其顿关闭希马边界的难民施放了催泪弹。</p>
-<p>
-抗议者呼吁马其顿警方开放边界，一些人试图冲破铁丝网。马其顿警察迅速作出反应，希腊警方也进行了干涉，试图驱散人群。</p>
-<p>
-冲突没有造成人员受伤。上周日，马其顿警察也数百名试图冲破边界铁丝网的难民动用了催泪弹、橡皮子弹和水枪。２５０人在冲突中受伤。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19184392/19183518" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19183518_404,00.jpg" alt="Griechenland Flüchtlinge in Idomeni " title="希腊伊多梅尼边界滞留着1.1万难民"></a>
-<p>希腊伊多梅尼边界滞留着1.1万难民</p>
-</div> 
-<p>
-自巴尔干路线上月初被关闭以来，大约１.1万来自中东和亚洲的难民滞留在伊多梅尼边界临时难民营里。虽然巴尔干路线的关闭止住了涌入欧洲北部国家的难民潮，但位于瓶颈处的希腊却滞留着５万经土耳其入境的难民。</p>
-<p>
-希腊政府鼓励伊多梅尼边界的难民前往收容中心，但许多人仍然抱前往北部欧洲的一线希望。本周一和周二，大约７００名难民同意乘坐大巴前往希腊北部的收容所。</p>
-<p>
-为了克服难民危机，欧盟和土耳其达成了一项协议。土耳其每接收一名重新回到土耳其的叙利亚难民，欧盟就将通过合法渠道接收一名新的叙利亚难民。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
