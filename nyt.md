@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14train/" target="nyt-mirror">德国致命火车相撞事故调查：调度员一直在玩手机</a>
+</h2>
+<p>德国巴伐利亚州2月发生的火车相撞事故造成了11人死亡。调查显示，该事故很可能是由于铁路调度员玩忽职守造成的。因为直到事故快发生时，他一直在手机上玩游戏。                Peter Kneffel/Deutsche Presse-Agentur, via Agence France-Presse — Getty Images                今年2月，德国巴特艾布灵附近发生一起铁路事故，造成11人死亡，80人受伤，其中部分人伤势严重。                柏林——据州检察官称，德国巴伐利亚州2月9日发生的两列火车相撞并造成人员伤亡的事故，似乎是一名铁路调度...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14panama/" target="nyt-mirror">巴拿马当局搜查涉文件泄密律师事务所</a>
 </h2>
 <p>巴拿马当局搜查了莫萨克-冯塞卡律师事务所的办公室，寻找其可能从事“违法活动”的证据。该律所创始人坚称自身清白。巴拿马总统称将审查本国金融活动。                Arnulfo Franco/Associated Press                巴拿马城，警方人员站在莫萨克-冯塞卡律师事务所的外部， 一项针对办公室的突击搜查周二开始。                 墨西哥城——官员周三表示，巴拿马当局搜查了莫萨克-冯塞卡(Mossack Fonseca)律师事务所的办公场所，并用了至少16个小时梳理该公司的文件，寻找其可能从事“违法活动”的证据。该律所是本月发生的大量文...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160412/t12db-dailymail/" target="nyt-mirror">英国《每日邮报》有意收购雅虎资产</a>
 </h2>
 <p>《每日邮报》确认正和其他投资者就收购雅虎资产进行洽谈，但表示谈判处在非常早期的阶段，尚不确定会否达成任何交易。雅虎于今年2月宣布考虑出售核心业务。                Ramin Rahimian for The New York Times                雅虎首席执行官玛丽莎·梅耶尔。                伦敦——英国报纸及新闻网站《每日邮报》(The Daily Mail)周一确认，它已经和其他投资者就收购雅虎资产展开商谈。在有意收购雅虎核心资产的买家提交第一轮报价的最后期限结束一周前，该媒体公司宣布了这一消息。“考虑到每日邮报网站和‘每日精英’(Eli...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160412/c12db-gategroup/" target="nyt-mirror">海航拟斥资95亿元收购瑞士航空服务商</a>
-</h2>
-<p>瑞士航空服务供应商Gategroup Holding周一表示，中国的海航集团已提出以14亿瑞士法郎的价格收购该公司。交易若达成，预计将大幅扩张海航的全球影响力。                Arnd Wiegmann/Reuters                Gategroup的董事会一致建议股东接受海航集团的收购要约。                伦敦——瑞士航空配餐及服务供应商Gategroup Holding周一表示，中国的海航集团提出以14亿瑞士法郎（约合95亿元人民币）的价格收购该公司。该交易将扩大海航集团在全球航空服务业中的实力。海航集团属于民营企业，1993年成立时是一家...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
