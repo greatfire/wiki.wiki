@@ -17,6 +17,153 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IV9I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府就融入政策达成共识</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦政府的一位代表向路透社表示，基民盟、基社盟和社民党领导人在联邦总理府就移民融入法的细节进行了磋商并达成一致。</p>
+<p>
+他表示，在联邦内政部长德迈齐埃（Thomas de Maizière）和劳动部长纳勒斯（Andrea Nahles）的主持下，谈判取得成功。两位部长应基民盟、基社盟和社民党主席的邀请参加了对融入法的讨论。社民党议会党团主席奥珀曼（ Thomas Oppermann）直接通过推特短消息证实联邦政府就移民融入法达成一致。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19185980/19015477" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19015477_404,00.jpg" alt="Deutschland Flüchtlinge aus Afghanistan in einem Flüchtlingsheim in Jena" title="德国难民营中的阿富汗难民"></a>
+<p>德国难民营中的阿富汗难民</p>
+</div> 
+<p>
+<b>"有扶助也有要求"</b></p>
+<p>
+联邦政府计划在3月24日在梅瑟贝格（Meseberg）举行的会议上就该草案做出决定。据称，该法将基于"有扶助也有要求"的原则。在融入措施遭到拒绝的情况下，将根据难民庇护法减少对难民的福利资助。</p>
+<p>
+根据移民融入法草案，当局有权对庇护申请者指定居住地点。"如果不遵守这一条件，将给肇事者带来明显的后果。"融入法还计划向难民提供10万个1欧元工作岗位。为了方便庇护申请者和获得容忍居留者进入劳动市场，对他们不再适用"国民优先"审核。迄今这些难民来德前3年中，只能在没有当地人和其他欧盟公民竞争的情况下才能获得就业岗位。此外今后难民也可以做临时工。</p>
+<p>
+<b>就安全计划达成共识</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19185980/19010548" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19010548_404,00.jpg" alt="Deutschland Bund Länder Spitzentreffen zur Flüchtlingskrise" title="德国执政联盟中的三个政党领导人就难民融入法达成共识"></a>
+<p>德国执政联盟中的三个政党领导人就难民融入法达成共识</p>
+</div>
+<p>联邦政府高层领导人还就一系列反恐措施达成一致。警方的调查权限将得到提高。例如为了防御发生危险，特别是在打击人口走私刑事犯罪方面，警方可以派遣便衣调查人员采取行动，而不是像迄今这样只能在发生犯罪事实之后。根据新的法律草案，德国将同一些重要国家进一步密切反恐合作。</p>
+<p>
+德国执政联盟中的基民盟主席、联邦总理默克尔，基社盟主席瑟霍费尔和社民党主席加布里尔定于周四中午举行新闻发布会，公布对移民融入法的讨论结果。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IV9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浦志强律师执照被吊销 美国再批中国人权状况</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）中国司法当局周四（4月14日）正式吊销了该国著名维权律师浦志强的律师执照。</p>
+<p>
+<b>正式取消律师资格</b></p>
+<p>
+现年49岁的浦志强于2014年5月被捕，去年12月被北京市第二中级法院以7条微博定罪，认定犯有 "煽动民族仇恨"、"寻衅滋事罪"，判处缓刑3年。</p>
+<p>
+浦志强对路透社表示，他今天签收了北京市司法局《行政处罚决定书》的正式文件，他的律师执业许可证被吊销。他没有作进一步的说明，但通过微信朋友圈说，"做了十九年律师，从今天起不再是了，我相信未来，相信未来会改变"。他对记者表示，因为仍然处在缓刑期间，不方便接受采访。他强调，"消息我是坚持要发布的，因为我不再是律师了，我要告诉朋友们知道。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19185997/18933630" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18933630_404,00.jpg" alt="China Prozess Pu Zhiqiang" title="一些香港公民声援浦志强（2015.12.15）"></a>
+<p>一些香港公民声援浦志强（2015.12.15）</p>
+</div> 
+<p>
+根据浦志强本人在网上公布的北京市司法局2016年第一号《行政处罚书》，司法当局称，浦志强故意犯罪，构成中华人民共和国律师法有关应吊销律师执业证书的情况，决定给予吊销律师执业证书的行政处罚。</p>
+<p>
+《行政处罚决定书》称，在法定上诉期内，浦志强未提出上诉，3年缓刑判决已生效。《决定书》称，北京市司法局认为，浦志强因故意犯罪受到刑事处罚，构成律师法和司法部《律师和律师事务所违法行为处罚办法》所规定的"应当吊销律师执业证书"的情形，"经过北京司法局2016年4月12日局长办公会集体研究决定，给予浦志强吊销律师执业证书的处罚。若当事人不服，可在60天内，向司法部或北京市政府申请行政复议，或在6个月内向北京市西城区法院提起行政诉讼"。</p>
+<p>
+浦志强多年来致力于以法律手段维护公民权益，参与调查多宗社会大案。他作为法律代言人的委托人中不乏著名异议人士，其中就有艾未未和"新公民运动"活动分子。该运动呼吁中国领导人公示个人财产、实行政治经济社会改革。浦志强案在西方引起广泛关注。</p>
+<p>
+浦志强曾于2013年实名举报当时尚在位的中共中央政治局常委周永康，要求高层查处政法委系统"十年维稳"问题，支持建设真正的法治和宪政。在构成"犯罪"的网文中，他要求当局反思在新疆等地区的少数民族政策和宗教政策。</p>
+<p>
+浦志强辩护律师尚宝军对路透社表示，自浦志强去年被判刑以来，吊销律师执照已在预料之中，这意味着他律师生涯的结束，不能再度从事律师一行，除非有一天对他的判决被推翻。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19185997/18915528" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18915528_404,00.jpg" alt="China Prozess Pu Zhiqiang" title="一名浦志强支持者在北京第二中法前被警方带走（2015.12.14）"></a>
+<p>一名浦志强支持者在北京第二中法前被警方带走（2015.12.14）</p>
+</div> 
+<p>
+<b>美国人权报告</b></p>
+<p>
+观察家注意到，北京司法当局正式吊销浦志强行业执照的消息正值美国国务院公布年度《全球人权报告》翌日。根据该报告，中国国内人权纪录持续恶劣。报告尤其谴责了北京当局过去一年里对法律工作者和律师事务所的打击，强调这一打击还在增强。报告指出，数百名中国律师和法律工作者受到讯问和调查，更有甚者，多人在未经起诉的情况下被秘密关押数月，并且不能同律师及家人见面。</p>
+<p>
+反映了199个国家人权状况的该报告指出，过去一年里，中国当局对维权组织和公民的迫害和打击显著增加，"对合法社团的迫害事实上非常严重，处理政府眼中'敏感'案件的律师和律师事务所成为打击目标"。报告指出，当局大量使用让人失踪和严厉软禁等"法外手段"，以阻止对政府的批评。</p>
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IVA6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国国会选举：朴槿惠执政党遭遇滑铁卢</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在总共300个席位中，新世界党得到122个席位，同上届相比损失35个席位。该党主席金武星已宣布引咎辞职。主要反对党民主党得以将席位扩展到123个。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E5%9B%BD%E4%BC%9A%E5%A4%A7%E9%80%89-%E5%88%9D%E6%AD%A5%E7%BB%93%E6%9E%9C%E5%87%BA%E4%BA%BA%E6%84%8F%E6%96%99/a-19185135" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国国会大选 初步结果出人意料</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>韩国国会选举的初步结果显示，韩国总统朴槿惠的保守党可能将失去其在国会中的绝对多数优势。这一结果出人意料，可能影响到朴槿惠的未来计划。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B5%B0%E8%BF%91%E5%91%98%E5%B7%A5%E9%9B%86%E4%BD%93%E5%87%BA%E9%80%83%E7%9A%84%E6%9C%9D%E9%B2%9C%E9%A4%90%E5%8E%85/a-19184233" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">走近员工集体出逃的朝鲜餐厅</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上周有报道称，宁波一家朝鲜餐厅的13名朝鲜籍工作人员集体叛逃韩国。路透社记者专门前往这家餐厅所在的商业街去打探个究竟。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%BE%8E%E5%A5%B3%E8%84%B1%E5%8C%97%E8%80%85%E5%9C%A8%E4%BA%AC%E5%85%AC%E5%BC%80%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD/a-19144440" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜美女脱北者在京公开抨击中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，朝鲜“脱北者” 李晛瑞在北京公开抨击中国当局遣返逃离朝鲜的难民。对于一名脱北者而言，这是相当罕见的举动。韩国方面此前曾警告她切勿发表此公开言论。 (26.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+选举结果将直接对朴槿惠的经济改革政策产生影响。在她剩下的1年半的执政期内，一般认为，国家政治上停滞不前的可能性更大。韩国2017年举行总统大选，从本次议会选举产生的结果看，反对派在明年总统大选中获胜的机会大有提高。本次的公民投票率为58%，好于预期。</p>
+<p>
+对政府持批评观点的人认为，朴槿惠过于使用了"朝鲜牌"。投票几天前曝出13名朝鲜在华餐厅工作人员以及一名情报高官叛逃韩国的事件，但情报官员叛逃是2015年发生的。一般情况下，韩国机构对类似事件的处理总是小心翼翼，尽量沉默，此次的例外做法，是政府企图在大选前制造"制裁政策硕果累累"的舆论。</p>
+<p>
+不过，贯穿本次选举的核心议题都是内政方面的，尤其是经济政策。目前，韩国年轻人的失业率几乎达到上世纪九十年代末期亚洲金融危机时的水平，加上出口萎缩，贫富之间的鸿沟加深，国家财政已背上超过8600亿欧元的债务。</p>
+<p>
+韩国人口结构的发展趋势也让人对前景深怀忧虑。在经合组织内，韩国是婴儿出生率最低的国家，原因之一是怀孕雇员会系统性受到雇主的歧视。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IV8H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”揭开香港灰色金融地带</a>
 </h2>
 <p>
@@ -73,7 +220,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主嫌藏有德国核研究中心照片</a>
 </h2>
@@ -625,123 +772,6 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IUCR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储官员呼吁加息需谨慎</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，美国央行美联储的领导层认为，应该奉行谨慎的
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%93%E5%AE%B6%E8%AF%84%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF/a-18924241">加息政策。</a>美联储费城分支机构主席哈克(Patrick Harker)本周二（4月12日）表示，从原则上来说他支持在经济复苏的情况下继续加息。他说："在经济增长持续的背景下，我支持继续推进正常化的进程。"但是，美联储应该等到价格上涨幅度更高的时候再有所行动。哈克指出，美联储在今年内仍可能分三次调整利息。这取决于2015年第四季度和今年第一季度的微弱增幅是例外还是常态。</p>
-<p>
-哈克认为，美联储每次召开会议的时候都有可能调整利率。但中国经济放缓以及美元汇率走高都有可能威胁到他预测结果的准确性。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19182331/19107265" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19107265_401,00.jpg" alt="USA, Gebäude der Federal Reserve Bank in Washington DC" title="会议记录显示，美联储内部对下次加息的合理时间尚存在争议。"></a>
-<p>会议记录显示，美联储内部对下次加息的合理时间尚存在争议。</p>
-</div> <p>
-美联储的目标是让经济达到2%左右的通货膨胀率。过去，该经济指标一直明显低于这一水平。去年12月，美联储推出了几乎是十年来的首次
-<a href="http://dw.com/zh/%E7%BE%8E%E8%81%94%E5%82%A8%E8%BF%9110%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%8A%A0%E6%81%AF/a-18923336">加息措施。</a>从此以后，它向商业银行放款的利率就维持在0.25%到0.5%之间。</p>
-<p>
-专家们正在猜测，美联储下一步会选择何时加息。许多人认为可能是2016年年中或年底。外界估计它不太可能在今年4月26日至27日的会议上宣布加息。今年3月的会议记录显示，美联储内部对下次加息的
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF-%E8%80%81%E5%A4%A7%E8%80%81%E4%BA%8C%E5%8A%BF%E5%A4%B4%E5%B7%B2%E5%8F%98/a-18924203">合理时间</a>尚存在争议。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被告德国主持人暂停节目</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国电视二台的讽刺节目"Neo Magazin Royal"周二（ 4月12日）在其脸书（ Facebook）专页上表示，停止制作原定于周四播出的节目，理由是：大量的媒体报道将使焦点过度聚焦在节目和主持人身上。</p>
-<p>
-德国美因茨地方检察院周一宣布，土耳其总统埃尔多安（Recep Tayyip Erdogan）本人以受到侮辱为由对讽刺节目主持人波默曼（Jan Böhmermann）提起刑事诉讼，该检察院已收到相关诉讼书。</p>
-<p>
-目前，波默曼已受到警方保护。科隆警方发言人介绍，一辆巡逻警车停在波默曼家门口，警方也与其他安全部门取得联系。“如果无法排除所有危险，那就必须行动起来，”这名发言人如是说。据德国媒体“焦点在线”报道，波默曼及其家人目前受到在德埃尔多安拥护者的威胁。</p>
-<p>
-<strong>事情起因</strong></p>
-<p>
-在3月31日播出"Neo Magazin Royal"中，主持人波默曼拿土耳其总统埃尔多安开涮。他读了一首饱含人身攻击这名总统的恶俗诗文，里面出现埃尔多安"对库尔德人和基督教徒拳打脚踢、同时看着儿童色情片"以及"变态、肮脏、恋兽癖" 等字眼。</p>
-<p>
-但波默曼事先强调这首诗是个"诽谤式批评"的典型例子，是"绝对不能播出"、"会惹来官司的"，他拿出来念是为了表明这才是"真正的诋毁和侮辱"，超越了讽刺的界限。这个噱头的背景是北德意志电视台（NDR）不久前的时政讽刺节目"Extra 3"播出了一首嘲讽埃尔多安的歌曲，批评他打压新闻自由、侵犯人权。土耳其对此大为震怒，德国驻安卡拉大使因此被土耳其外交部召见。</p>
-<p>
-<b>律师预计案件结果</b></p>
-<p>
-美因茨地方检察院上周三已宣布，对波默曼
-<a href="http://dw.com/zh/%E4%BE%AE%E8%BE%B1%E5%A4%96%E5%9B%BD%E9%A6%96%E8%84%91-%E5%BE%B7%E8%AE%BD%E5%88%BA%E8%8A%82%E7%9B%AE%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%9D%A2%E4%B8%B4%E5%AE%98%E5%8F%B8/a-19170957">展开调查</a>，原因是他涉嫌侮辱外国机构及代表。媒体法律师马尔库斯·康帕（Markus Kompa）当时接受德国之声
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E7%BB%8F%E8%BF%87%E6%B7%B1%E6%80%9D%E7%86%9F%E8%99%91%E7%9A%84%E8%BF%9D%E6%B3%95%E8%A1%8C%E4%B8%BA/a-19174375">采访</a>时表示，检察院在没有刑事诉讼的情况下，就公开启动刑事调查，这是不太寻常的。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19179639/19179682" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19179682_401,00.jpg" alt="Screenshot Jan Böhmermann in ZDF Neo Magazin Royale rezitiert Gedicht über Erdogan" title="土耳其总统埃尔多安将德国讽刺节目主持人波默曼告上法庭"></a>
-<p>土耳其总统埃尔多安将德国讽刺节目主持人波默曼告上法庭</p>
-</div> <p>
-当被问及波默曼因为受到起诉而可能面临牢狱之灾时，康帕认为不太可能，他说："这个案件最终很可能就是以罚款了结。一般只有被告人此前曾有过严重的刑事犯罪纪录，才会被判处监禁--像这个案件是不会的。而且由于波默曼过去曾经在科隆地方法院担任过陪审团成员，所以更有可能会得到宽容处理。我可以想象，他最终会被判处罚款。这对于他来说只不过是小意思。而他凭借 这首"恶俗诗"以及相关的争论所创造的公关价值，却是无法估量的。"</p>
-<p>
-<b>默克尔左右为难</b></p>
-<p>
-在埃尔多安正式提出诉讼之前，土耳其已要求德国政府对波默曼进行刑事调查。德国总理默克尔的发言人周一早些时候表示，德国政府会仔细审查此事，审查过程可能只要几天。</p>
-<p>
-土耳其的这一要求 令德国陷入两难境地。外界之前已猜测默克尔尽量避免批评埃尔多安，因为她需要土耳其在难民危机中起到拦截的作用。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IU2m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：巴拿马文件侵犯中国“信息主权”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"巴拿马文件"以空前巨量的揭密数据（已达1150万份、2.6TB）震动全球，也再次引发人们对媒体功能与伦理的思考。《纽约时报》媒体专栏作家Jim Rutenberg说，这是媒体处理大泄密（Big Breach）报道的一个标志性事件。</p>
-<p>
-和很多专家一样，Jim Rutenberg通过回顾五角大楼文件（Pentagon Papers）和水门事件（Watergate Scandal），把此次事件置入历史纵深图景。据报道，这也是参与记者为其取名巴拿马文件（Panama Papers）的本意。不过，很少有人讨论它和前述事件的如下区别：五角大楼文件和水门事件是本国媒体面对本国读者揭密本国政治秘闻，依据的是美国宪法保障言论自由的第一修正案；巴拿马文件是多国记者合作揭露他国政治秘闻，依据的是更加抽象的普世媒体伦理。"大泄密"之"大"，显然不仅仅是数据量之庞大。</p>
-<p>
-这并非头一遭。维基泄密、斯诺登泄密和国际调查记者同盟（ICIJ）运作的离岸泄密（Offshore Leaks）、中国泄密（China Leaks）、卢森堡泄密（Luxembourg Leaks）和瑞士泄密（Swiss Leaks）等已经走在前面。也正是这样的区别，使得五角大楼文件和水门事件无论在报道功能上，还是法律及伦理上，都有一个确定无疑的结论，而这些泄密事件面临很多不确定性，甚至让泄密者陷入险境。</p>
-<p>
-所有的泄密事件都以"揭露真相"作为正当性理由。然而，面临庞大到普通人穷其一生可能也无法读完的数据，"真相"只能经过选择。在报道维基解密事件时，《纽约时报》、《卫报》等传媒媒体曾按照自己的原则掩盖部分信息源，但是维基解密以揭示更多真相为由，把这些信息源暴露到网上，被指责危及到他人生命。除了这个因素之外，媒体报道或者大众传播维基泄密时，仍然不可能对所有"真相"一视同仁。</p>
-<p>
-毫无疑问，某些真相更加重要。"揭露真相"不足以解释一切。媒体无法回避的问题是：依据什么原则去筛选、调查和发布，以及进行下一步的行动？</p>
-<p>
-<strong>不准搜索的"姐夫"</strong></p>
-<p>
-《环球时报》发表评论称，"西方主流媒体把控着每一次爆料的'分析阐释权'"，它会成为西方意识形态联盟"打击非西方世界政治精英和关键组织的一种新手段"。这并非全然打胡乱说。如果它说的"西方意识形态联盟"是指包括基本人权、宪政民主和言论自由在内的政治伦理的话，西方媒体显然是其中一部分。假如这个联盟真的有一个对抗甚至颠覆违反上述政治伦理的极权政府的"阴谋"，它具有正当性吗？遗憾的是，它并没有这样的计划。但是，作为这种意识形态的一部分，西方媒体在充当民主政治的看门狗的同时，显然更不认同极权政治。这是没有必要遮掩、也毋须《环球时报》来揭露的价值观。</p>
-<p>
-中共宣传常以"国家利益"来模糊民主政治与极权政治之间的巨大差异。巴拿马文件让人们进一步看到，所谓"国家利益"到底是什么。当然，中国政府想方设法让人们看不见，或者看见了也只能假装"睁眼瞎"。这些天，在新浪微博搜索总理名字"李克强 "，可以显示结果；搜索并非政府高官的"邓家贵"，会被告知"搜索结果可能不符合相关法律法规和政策，未予显示"。后者是巴拿马文件的主角之一，习近平的姐夫。因此可以了解，中国所谓"法律法规和政策"是干什么用的。</p>
-<p>
-<strong>从"互联网主权"到"信息主权"</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19181732/19152120" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19152120_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="时评人长平"></a>
-<p>时评人长平</p>
-</div>
-<p>巴拿马文件揭示的西方政要丑闻和中国政要丑闻具有不同的性质。前者是巨额避税的法律与道德问题，后者除了避税之外，更有钱财来源的贪腐问题。有些西方记者害怕被扣上所谓"西方阴谋"的帽子，也担心来自中国政府的打击报复，会尽量显示"一视同仁"，不去就此不同之处进行更深入的调查。</p>
-<p>
-调查五角大楼泄密文件和水门事件的记者，在独立的司法制度中获得更多安全保障。中国政府却可以公开报复揭露其丑闻的记者和媒体。这些记者和媒体面临拒绝签证、人身骚扰及网络封禁等各种麻烦，这些麻烦甚至会在中国变成合法的行动。</p>
-<p>
-中国政府提出要维护"互联网主权"。在这个层面上，互联网并不神秘，不过就是信息和交流的平台而已。因此，这个概念的实质就是"信息主权"。有一天，中国政府宣布拥有"信息主权"，凡是不经同意或者不按照它规定的口径报道中国事务，都是对其国家主权的侵犯，请不要感到惊讶。</p>
-<p>
-包括国际调查记者联盟（ICIJ）在内的全球媒体机构，显然并没有做好应对这种报复的准备。这是"大泄密"事件中被有意无意回避掉的关键问题。</p>
-<p>
-长平是中国资深媒体人、时事评论作家，现居德国。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
