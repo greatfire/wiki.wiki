@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_putin_phone_in" target="bbc-mirror">俄罗斯总统普京参加热线节目谈再婚</a>
+</h2>
+<p>当被问及他何时再婚时，普京表示这样的问题最好还是不要回答，以免影响汇率或油价。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_usa_philippines_south_china_sea" target="bbc-mirror">美国透露同菲律宾在南海罕见联合巡逻</a>
 </h2>
 <p>美国官员说，美国海军正在南海同菲律宾进行联合巡逻。美国很少同其盟国在南海进行联合巡逻。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_economy_china_imf_debt_warning" target="bbc-mirror">IMF：中国1.3万亿美元银行对企业贷款有风险</a>
 </h2>
 <p>除了中国外，IMF今天还警告称，过去六个月里，全球金融稳定的风险加剧。其中原因也包括大宗商品价格的下跌和中国经济的担忧等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_us_human_rights_report_china" target="bbc-mirror">美国年度人权报告严厉批评中国人权状况</a>
-</h2>
-<p>报告指出，数百名中国律师和法律工作者受到讯问和调查，甚至在未经起诉的情况下遭秘密地点关押长达数月，也不能同法律代表及家人见面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
