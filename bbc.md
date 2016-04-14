@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_kenya_china_taiwan_parliament_controversy" target="bbc-mirror">肯尼亚案：台法务部长被指“不站在台湾立场”</a>
+</h2>
+<p>肯尼亚案（台湾称：肯亚）争议在台湾持续，法务部长罗莹雪周四（4月14日）成为这场争议的焦点。在当天接受质询时，罗莹雪数度跟立委交锋。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160414_uk_powys_mum_ban_cyanide_hitler_names" target="bbc-mirror">英国法官禁止母亲给女婴起希特勒毒药名</a>
 </h2>
 <p>不过这名母亲辩称，“氰化物”与花朵和植物有关，且“杀死了希特勒和戈培尔，我倒是认为这是一件好事。”</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>这项即将由议会讨论和表决的法案规定，享受“安乐死”的只能是加拿大公民，这为外国人专门到加拿大自杀关上了大门。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_kumamoto_quake" target="bbc-mirror">日本官员称南部强震令数栋房屋倒塌</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160414_coc_china_football_dream" target="bbc-mirror">大家谈中国：无问责、缺监督，中国足球发展规划怎落实？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_poisonous_fish_chinese_tourist" target="bbc-mirror">特写：东京官民追踪一毒鱼折射社会是非观</a>
 </h2>
 <p>东京筑地鱼市场本周二卖出一条毒鱼“玫瑰红斑”（ Variola Louti）令东京沸沸扬扬地追踪骚动，终于在周三（4月13日）下午获得东京中央区一中华料理店报称买下该鱼并提供给6名消费者，但6人并没感到中毒症状后，终于暂时落下帷幕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_negeria_kidnapped_girls_alive" target="bbc-mirror">伊斯兰极端组织视频显示被绑架女孩还活着</a>
-</h2>
-<p>尼日利亚伊斯兰极端武装组织“博科圣地”发布的一段视频显示，两年前在该国东北部博尔诺州奇博克镇被绑架的女童还活着。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
