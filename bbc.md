@@ -33,7 +33,7 @@
 </h2>
 <p>此前几个月，德国警方调查了这家名为Artemis的妓院。这是德国最大的妓院之一。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_canada_euthanasia" target="bbc-mirror">加拿大安乐死新法案把外国人排除在外</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>有规划比没有规划好，但若规划实现不了怎么办？中国足球不缺规划，而缺执行和落实。多年来，口号、目标喊得震天响，基本上都没有实现。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160414_fooc_china_overseas_assets" target="bbc-mirror">记者来鸿：中国公司海外淘宝疯？</a>
 </h2>
