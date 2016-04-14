@@ -122,7 +122,7 @@
 </h2>
 <p>一个由霍金、扎克伯格和俄罗斯富豪领衔的太空项目宣布了他们的星际旅行计划：发射只有iPhone那么大的飞船，探索4.37光年外的半人马座阿尔法星系。                European Southern Observatory                距离地球最近的恒星系统半人马座阿尔法星系。亿万富翁尤里·米尔纳牵头的一个项目希望能将一大群微型探测器送进该星系。                                    Karsten Moran for The New York Times                    周二，尤里·米尔纳（左）与史蒂芬·霍...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160413/c13china/" target="nyt-mirror">中国法院驳回同性情侣结婚诉求</a>
 </h2>
