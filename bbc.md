@@ -21,7 +21,7 @@
 </h2>
 <p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_kenya_china_taiwan_parliament_controversy" target="bbc-mirror">肯尼亚案：台法务部长被指“不站在台湾立场”</a>
 </h2>
