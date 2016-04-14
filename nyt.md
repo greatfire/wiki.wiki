@@ -116,7 +116,7 @@
 </h2>
 <p>一名台湾裔美国海军少校涉嫌向其中国女友泄露保密信息，可能被诉以间谍罪。台湾军方否认与该案有任何关联。中国对此未予置评。有分析称中国可能利用台湾展开间谍活动。                Ritchie B. Tongo/European Pressphoto Agency                台湾军舰上飘扬的台湾旗帜。近几十年来，美国发现的涉台情报活动案例非常少。                                    Sarah Murphy/US NAVY, via Associated Press                    海军少校爱德华·C·林是一...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160413/t13starshot/" target="nyt-mirror">打造一支袖珍太空舰队，飞向“三体”世界</a>
 </h2>
