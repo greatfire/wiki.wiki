@@ -69,7 +69,7 @@
 </h2>
 <p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160414_coc_china_football_dream" target="bbc-mirror">大家谈中国：无问责、缺监督，中国足球发展规划怎落实？</a>
 </h2>
