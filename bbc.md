@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_kenya_taiwan_china_deport" target="bbc-mirror">遣送电信诈骗案触动两岸的那条敏感神经</a>
+</h2>
+<p>肯尼亚也就是台湾所说的肯亚将数十名涉及电信诈骗案的台湾人遣送到中国，台湾方面的反应意味着什么？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
 </h2>
 <p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>韩国国会选举结果揭晓，原先被看好席次过半的执政党新世界党，意外惨败；两大在野党─共同民主党与国民的党，囊括国会300席中的161席，朴槿惠总统执政末期，韩国将呈现“朝小野大”局面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_hong_kong_tiananmen_museum_close" target="bbc-mirror">香港六四纪念馆将于今年九月前被迫关闭</a>
 </h2>
@@ -89,11 +95,17 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160414_us_health_zika" target="bbc-mirror">美国专家证实寨卡病毒可导致新生儿“小头症”</a>
+</h2>
+<p>美国疾病防治与控制中心已证实寨卡病毒（Zika virus）可导致包括“小头症”（microcepaly）在内的严重的新生儿缺陷。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_sport_nba_kobe_bryant_farewell" target="bbc-mirror">篮球巨星科比·布莱恩特告别NBA赛场</a>
 </h2>
 <p>篮球巨星科比·布莱恩特（Kobe Bryant）在个人职业生涯最后一场比赛独得60分助球队获胜，以NBA史上总得分第三的成绩，结束长达20年的职业球员生涯。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_myanmar_strong_earthquake" target="bbc-mirror">缅甸中部地区发生6.9级强烈地震</a>
 </h2>
 <p>这次地震发生在缅甸城市曼德勒附近，震源深度135公里，在印度、中国和孟加拉国的某些地区都有震感。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_world_us_election_trump_republican_conspiracy" target="bbc-mirror">美国大选：特朗普批评共和党委员会对他不公</a>
-</h2>
-<p>在纽约被问及共和党全国委员会是否想要他赢得提名时，特朗普说：“不，我不这么认为，我真的不这么认为。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_vaccine_illegal_arrests" target="bbc-mirror">中国问题疫苗： 当局逮捕202嫌疑人</a>
-</h2>
-<p>中国爆出非法经营疫苗丑闻后，已经有202人被捕。中国政府周三表示要强化制度监管。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
