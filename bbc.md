@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_us_china_arrest" target="bbc-mirror">美司法部起诉两名涉嫌窃取敏感技术华人</a>
+</h2>
+<p>美国司法部星期四（4月14日）发表声明，分别公布了涉及一名中国公民以及涉及一家中国公司和一名美籍华人的两起危害美国国家安全的案件。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”适用大型企业而非中小企业</a>
+</h2>
+<p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”试用大型企业而非中小企业</a>
 </h2>
 <p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_hong_kong_tiananmen_museum_close" target="bbc-mirror">香港六四纪念馆将于今年九月前被迫关闭</a>
 </h2>
 <p>全世界首座以1989年北京天安门事件为主题的“六四纪念馆”将于今年9月前关闭。运营单位认为，闭馆是受到政治及资金因素影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160414_vid_china_hk_vaccine" target="bbc-mirror">视频：为何内地儿童“千里迢迢”到香港打疫苗？</a>
-</h2>
-<p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_pu_zhiqiang_lawyer_licence_revoked" target="bbc-mirror">维权人士浦志强：从今天开始我不再是律师</a>
-</h2>
-<p>中国维权人士浦志强周四（4月14日）向BBC中文网证实，他的律师资格被取消。周三，北京司法局印发了《行政处罚决定书》，明确决定吊销其律师执照。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
