@@ -21,7 +21,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟说，南部熊本地区的地震造成数栋房屋倒塌，首相安倍晋三指示尽速掌握任何灾情。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_putin_phone_in" target="bbc-mirror">俄罗斯总统普京参加热线节目谈再婚</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>韩国国会选举结果揭晓，原先被看好席次过半的执政党新世界党，意外惨败；两大在野党─共同民主党与国民的党，囊括国会300席中的161席，朴槿惠总统执政末期，韩国将呈现“朝小野大”局面。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_hong_kong_tiananmen_museum_close" target="bbc-mirror">香港六四纪念馆将于今年九月前被迫关闭</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>篮球巨星科比·布莱恩特（Kobe Bryant）在个人职业生涯最后一场比赛独得60分助球队获胜，以NBA史上总得分第三的成绩，结束长达20年的职业球员生涯。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
 </h2>
