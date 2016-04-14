@@ -21,7 +21,7 @@
 </h2>
 <p>此前几个月，德国警方调查了这家名为Artemis的妓院。这是德国最大的妓院之一。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_canada_euthanasia" target="bbc-mirror">加拿大安乐死新法案把外国人排除在外</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国公司加强海外并购，出手阔绰、呈志在必得之势，频频签下抓眼球的交易。背后原因何在？未来走向如何？会否遭遇磕绊？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_hk_vaccine_service" target="bbc-mirror">分析：中国“庞氏疫苗案”与香港“限苗令”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>高雄市议会通过“建议马英九于卸任前特赦陈水扁”的提案，让是否特赦陈水扁的议题再度浮上台面，也让人揣测，绿营一连串的动作，是否是为未来蔡英文特赦陈水扁预作铺陈？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_south_korea_legislative_elections_reax" target="bbc-mirror">观察：韩国国会选举—— “朝小野大”</a>
 </h2>
