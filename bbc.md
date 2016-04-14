@@ -27,7 +27,7 @@
 </h2>
 <p>“高尔夫”、“黑客”、“布克文学奖”、“同性婚姻维权案”，是周四（4月14日）英国媒体涉及中国消息的关键词。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_south_korea_legislative_elections_reax" target="bbc-mirror">观察：韩国国会选举—— “朝小野大”</a>
 </h2>
