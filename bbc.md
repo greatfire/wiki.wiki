@@ -21,7 +21,7 @@
 </h2>
 <p>不过这名母亲辩称，“氰化物”与花朵和植物有关，且“杀死了希特勒和戈培尔，我倒是认为这是一件好事。”</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_microsoft_us_government_suing" target="bbc-mirror">微软因政府获取个人信息纠纷起诉美国政府</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>日本内阁官房长官菅义伟说，南部熊本地区的地震造成数栋房屋倒塌，首相安倍晋三指示尽速掌握任何灾情。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_putin_phone_in" target="bbc-mirror">俄罗斯总统普京参加热线节目谈再婚</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国官员说，美国海军正在南海同菲律宾进行联合巡逻。美国很少同其盟国在南海进行联合巡逻。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_kenya_taiwan_china_deport" target="bbc-mirror">遣送电信诈骗案触动两岸的那条敏感神经</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160414_press_review_golf_hacking_booker_prize" target="bbc-mirror">英媒：中共下令打高尔夫球不再有罪</a>
 </h2>
