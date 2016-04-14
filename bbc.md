@@ -21,7 +21,7 @@
 </h2>
 <p>肯尼亚也就是台湾所说的肯亚将数十名涉及电信诈骗案的台湾人遣送到中国，台湾方面的反应意味着什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
 </h2>
