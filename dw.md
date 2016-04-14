@@ -222,6 +222,26 @@ rechts
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：巴黎恐袭主嫌藏有德国核研究中心照片</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据媒体报道，去年巴黎恐怖袭击血案的主要嫌犯之一阿布德萨拉姆（Salah Abdeslam）被捕后，警方在其住宅里发现了有关德国于利希（Jülich）科研中心的资料。今年3月，阿布德萨拉姆在布鲁塞尔的莫伦贝克区（(Molenbeek）落网。</p>
+<p>
+据德国媒体引述联邦议会监督委员会成员报道，警方在阿布德萨拉姆的住宅里发现了大量从互联网里下载并复印的图片，其中包括于利希核研究中心主任马克瓦特（Wolfgang Marquardt）的照片。今年3月底，德国联邦宪法保护局局长马森（Hans-Georg Maaßen）逐个同联邦议会监督委员会的成员进行了单独交谈，但不清楚的是，马森是否将这一情报向总理府以及内政部作过汇报。</p>
+<p>
+到目前为止，总理府和联邦内政部都表示对此不知情。但联邦议院监督委员会的数名成员都证实了马森的确同他们进行过单独会谈。</p>
+<p>
+2006年之前，德国在于利希设有核研究反应堆。但经过1998年和2006年两次调整，反应堆停止了工作，现在那里还储藏一些核废料。</p>
+<p>
+去年11月13日，巴黎多个场所几乎同时发生自杀性恐怖袭击，130人丧生。阿布德萨拉姆的一名兄弟也充当了其中的人肉炸弹。但阿布德萨拉姆本人却得以逃离法国回到比利时 ，4个月之后才被捉拿归案。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主嫌藏有德国核研究中心照片</a>
 </h2>
 <p>
@@ -292,7 +312,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IV1C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒称，朝鲜近期可能又会试射导弹</a>
 </h2>
@@ -722,34 +742,6 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 <p>
 <p>
 （德国之声中文网）周二晚间（4月12日），荷兰首都阿姆斯特丹的史基浦机场（Schiphol Airport）部分区域被疏散。机场一名发言人称，因机场出现"可疑情况"，一名男子被捕。据荷兰军警的报道称，拆弹小组对这名男子的行李进行了检查。大量警方人员还对机场大厅主要入口的汽车站进行了搜查。除机场外，一附近旅馆的客人也被警方疏离。</p>
-<p>
-史基浦机场在社交网站Twitter公布了机场部分区域疏散的消息。期间，机场航班没有受到影响，继续运行。地铁站也正常运行。</p>
-<p>
-<b>解除封锁</b></p>
-<p>
-数小时后，机场被封锁区域解除警戒。警方透露，安全人员的此次行动已结束。全副武装的警察和执行任务的车辆曾封锁机场入口处。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19182707/19182528" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19182528_401,00.jpg" alt="Niederlande Flughafen Schiphol Amsterdam Polizei Absperrung"></a>
-
-</div> <p>
-3月22日布鲁塞尔扎芬特姆机场和地铁站发生恐袭爆炸袭击。之后，阿姆斯特丹机场也紧急升级其安全措施。史基浦机场是欧洲规模最大的机场之一，是转机乘客重要的枢纽之一。机场每年迎接5000多万名旅客。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IUIV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿姆斯特丹机场一度被封  一可疑男子被捕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二（4月12日）晚间，荷兰首都阿姆斯特丹的史基浦机场（Schiphol Airport）部分区域被疏散。机场一名发言人称，因机场出现"可疑情况"，一名男子被捕。据荷兰军警的报道称，拆弹小组对这名男子的行李进行了检查。大量警方人员还对机场大厅主要入口的汽车站进行了搜查。除机场外，一附近旅馆的客人也被警方疏离。</p>
 <p>
 史基浦机场在社交网站Twitter公布了机场部分区域疏散的消息。期间，机场航班没有受到影响，继续运行。地铁站也正常运行。</p>
 <p>
