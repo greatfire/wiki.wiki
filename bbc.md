@@ -39,7 +39,7 @@
 </h2>
 <p>“高尔夫”、“黑客”、“布克文学奖”、“同性婚姻维权案”，是周四（4月14日）英国媒体涉及中国消息的关键词。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160414_twletter_chen_shuibian_special_amnesty" target="bbc-mirror">台湾来鸿：谁会特赦陈水扁？</a>
 </h2>
