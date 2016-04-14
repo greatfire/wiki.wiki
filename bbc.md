@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_pu_zhiqiang_lawyer_licence_revoked" target="bbc-mirror">维权人士浦志强：从今天开始我不再是律师</a>
+</h2>
+<p>中国维权人士浦志强周四（4月14日）向BBC中文网证实，他的律师资格被取消。周三，北京司法局印发了《行政处罚决定书》，明确决定吊销其律师执照。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_poisonous_fish_chinese_tourist" target="bbc-mirror">特写：东京官民追踪一毒鱼折射社会是非观</a>
 </h2>
 <p>东京筑地鱼市场本周二卖出一条毒鱼“玫瑰红斑”（ Variola Louti）令东京沸沸扬扬地追踪骚动，终于在周三（4月13日）下午获得东京中央区一中华料理店报称买下该鱼并提供给6名消费者，但6人并没感到中毒症状后，终于暂时落下帷幕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160413_fooc_panama_papers_putin" target="bbc-mirror">记者来鸿：巴拿马文件--力挺普京的俄国人</a>
 </h2>
 <p>在许多俄国人看来，权力和财富本来就是手拉手的。他们颇有戒心，怀疑西方要“在普京脸上抹黑”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160413_press_review_china_taiwan" target="bbc-mirror">英媒：中国被指绑架45名台湾人</a>
-</h2>
-<p>英国报纸周三（4月13日）关注肯尼亚遣返台湾人去中国、长沙法庭裁决同性恋维权案以及在香港任教英国人在深圳被杀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
