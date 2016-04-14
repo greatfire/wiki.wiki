@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_negeria_kidnapped_girls_alive" target="bbc-mirror">伊斯兰极端组织视频显示被绑架女孩还活着</a>
+</h2>
+<p>尼日利亚伊斯兰极端武装组织“博科圣地”发布的一段视频显示，两年前在该国东北部博尔诺州奇博克镇被绑架的女童还活着。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160414_us_health_zika" target="bbc-mirror">美国专家证实兹卡病毒可导致新生儿“小头症”</a>
+</h2>
+<p>美国疾病防治与控制中心已证实兹卡病毒（Zika virus）可导致包括“小头症”（microcepaly）在内的严重的新生儿缺陷。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_taiwan_aiib_jin_liqun" target="bbc-mirror">金立群：会有办法处理台湾加入亚投行问题</a>
 </h2>
 <p>金立群在华盛顿表示，亚投行的会员资格仍然向世界银行和亚洲开发银行会员国开放，因此台湾在加入亚投行的可能性问题上是“清楚的”。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>在纽约被问及共和党全国委员会是否想要他赢得提名时，特朗普说：“不，我不这么认为，我真的不这么认为。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_vaccine_illegal_arrests" target="bbc-mirror">中国问题疫苗： 当局逮捕202嫌疑人</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_china_same-sex_marriage_case" target="bbc-mirror">中国首例同性婚姻维权案判同性恋者败诉</a>
 </h2>
 <p>中国湖南省一名市民与同性恋男友控告当地民政局拒绝其登记结婚申请，长沙地区法院在周三（4月13日）很快判决原告败诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160413_uk_eu_immigration" target="bbc-mirror">欧元区经济危机令更多移民涌入英国</a>
-</h2>
-<p>研究指出，欧元区的就业危机令更多来自南欧的移民移居到英国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_kenya_china_taiwan_reax" target="bbc-mirror">台湾陆委会：争取三日内赴中国探视肯尼亚案台湾人</a>
-</h2>
-<p>台湾行政院大陆委员会主任委员夏立言周三表示，将争取在三日内组团前往中国探视从肯尼亚被遣送至中国的45名台湾人，周二两岸事务首长首度以热线商讨肯尼亚案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
