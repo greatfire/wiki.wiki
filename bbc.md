@@ -27,7 +27,7 @@
 </h2>
 <p>中国公司加强海外并购，出手阔绰、呈志在必得之势，频频签下抓眼球的交易。背后原因何在？未来走向如何？会否遭遇磕绊？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_hk_vaccine_service" target="bbc-mirror">分析：中国“庞氏疫苗案”与香港“限苗令”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>高雄市议会通过“建议马英九于卸任前特赦陈水扁”的提案，让是否特赦陈水扁的议题再度浮上台面，也让人揣测，绿营一连串的动作，是否是为未来蔡英文特赦陈水扁预作铺陈？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_south_korea_legislative_elections_reax" target="bbc-mirror">观察：韩国国会选举—— “朝小野大”</a>
 </h2>
