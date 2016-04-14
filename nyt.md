@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160414/c14chinafive/" target="nyt-mirror">中国警方解除5名女权活动人士取保候审</a>
+</h2>
+<p>北京警方周三解除了因计划在地铁散发抵制性骚扰传单而被羁押的五名女权活动人士的取保候审，这意味着她们有了日常行动的自由。但针对她们的刑事指控并未撤销。                Didi Kirsten Tatlow/The New York Times                本周三，郑楚然（左二）、李婷婷、韦婷婷，以及郑楚然的律师陈进学（左）在北京海淀区看守所的路牌下。                                    Tyrone Siu/Reuters                    2015年4月11日香港举行抗议活动，呼吁释放李婷婷（左上）、韦婷婷...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14train/" target="nyt-mirror">德国致命火车相撞事故调查：调度员一直在玩手机</a>
 </h2>
 <p>德国巴伐利亚州2月发生的火车相撞事故造成了11人死亡。调查显示，该事故很可能是由于铁路调度员玩忽职守造成的。因为直到事故快发生时，他一直在手机上玩游戏。                Peter Kneffel/Deutsche Presse-Agentur, via Agence France-Presse — Getty Images                今年2月，德国巴特艾布灵附近发生一起铁路事故，造成11人死亡，80人受伤，其中部分人伤势严重。                柏林——据州检察官称，德国巴伐利亚州2月9日发生的两列火车相撞并造成人员伤亡的事故，似乎是一名铁路调度...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>个性羞涩的黄眼企鹅是新西兰南岛最隐蔽的居民之一。面临人类活动、天敌和气候变化等威胁，这种极为珍稀的企鹅品种濒临灭绝。（中文网欢迎读者试译本文。）                Tui De Roy/Minden Pictures                新西兰南极群岛之一——恩德比岛(Enderby Island)上的黄眼企鹅                                    Tui De Roy/Minden Pictures                    动物保护活动者表示，目前黄眼企鹅存世已不足两千只。                    摘要：黄眼企...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160413/c13india/" target="nyt-mirror">印度向美国靠拢，加强军事合作制衡中国</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160412/c12nkorea/" target="nyt-mirror">韩国证实一名朝鲜高级情报官员脱北</a>
 </h2>
 <p>这名上校是数十年来已知的逃往韩国的军衔最高的朝鲜军官。消息人士称他曾参与针对韩国的间谍行动，可能已交给韩方大量情报。13名朝鲜国外餐厅员工也被证实逃往韩国。                    Yonhap, via European Pressphoto Agency                    周一，朝鲜统一部发言人郑俊熙宣布一名朝鲜军官出逃至韩国。韩国反对党抨击，政府把公布消息的时机选在了周三的选举前夕。                    韩国首尔——韩国周一宣称，前不久一名任职于朝鲜间谍机构的上校逃往韩国。在最近几十年为外界所知的逃往韩国的朝鲜军官中，他是军衔最高的人之...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160412/t12db-dailymail/" target="nyt-mirror">英国《每日邮报》有意收购雅虎资产</a>
-</h2>
-<p>《每日邮报》确认正和其他投资者就收购雅虎资产进行洽谈，但表示谈判处在非常早期的阶段，尚不确定会否达成任何交易。雅虎于今年2月宣布考虑出售核心业务。                Ramin Rahimian for The New York Times                雅虎首席执行官玛丽莎·梅耶尔。                伦敦——英国报纸及新闻网站《每日邮报》(The Daily Mail)周一确认，它已经和其他投资者就收购雅虎资产展开商谈。在有意收购雅虎核心资产的买家提交第一轮报价的最后期限结束一周前，该媒体公司宣布了这一消息。“考虑到每日邮报网站和‘每日精英’(Eli...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
