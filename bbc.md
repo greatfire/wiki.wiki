@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_usa_philippines_south_china_sea" target="bbc-mirror">美国透露同菲律宾在南海罕见联合巡逻</a>
+</h2>
+<p>美国官员说，美国海军正在南海同菲律宾进行联合巡逻。美国很少同其盟国在南海进行联合巡逻。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_kenya_taiwan_china_deport" target="bbc-mirror">遣送电信诈骗案触动两岸的那条敏感神经</a>
 </h2>
 <p>肯尼亚也就是台湾所说的肯亚将数十名涉及电信诈骗案的台湾人遣送到中国，台湾方面的反应意味着什么？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160414_coc_china_football_dream" target="bbc-mirror">大家谈中国：无问责、缺监督，中国足球发展规划怎落实？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160413_us_human_rights_report_china" target="bbc-mirror">美国年度人权报告严厉批评中国人权状况</a>
 </h2>
 <p>报告指出，数百名中国律师和法律工作者受到讯问和调查，甚至在未经起诉的情况下遭秘密地点关押长达数月，也不能同法律代表及家人见面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160413_us_russia_boltic_encounter" target="bbc-mirror">俄战机贴近飞过美战舰引起美国严重不安</a>
-</h2>
-<p>美国官员说，星期一（4月11日）和星期二发生的事件是“近期记忆中最具进攻性的动作之一”。美国军舰指挥官形容这样的飞行是“模拟攻击”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
