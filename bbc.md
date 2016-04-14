@@ -21,7 +21,7 @@
 </h2>
 <p>此前几个月，德国警方调查了这家名为Artemis的妓院。这是德国最大的妓院之一。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_canada_euthanasia" target="bbc-mirror">加拿大安乐死新法案把外国人排除在外</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>肯尼亚也就是台湾所说的肯亚将数十名涉及电信诈骗案的台湾人遣送到中国，台湾方面的反应意味着什么？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
 </h2>
