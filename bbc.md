@@ -21,7 +21,7 @@
 </h2>
 <p>中国人民银行副行长易纲周四（4月14日）在华盛顿智库布鲁金斯学会表示，人民币汇率目前处于合理水平，他有信心人民币汇率可以继续保持相对稳定。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_economy_gdp" target="bbc-mirror">中国一季度经济增速降至6.7% 房地产投资反弹</a>
 </h2>
