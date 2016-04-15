@@ -21,7 +21,7 @@
 </h2>
 <p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160415_press_review" target="bbc-mirror">英媒：中国内衣名镇面临挑战</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_china_steel_gdp" target="bbc-mirror">视频：中国钢厂工人谈“失业”背后的生活危机</a>
 </h2>
