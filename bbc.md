@@ -21,7 +21,7 @@
 </h2>
 <p>改革进入深水区、攻坚期，只有发挥巡视这把“利剑”作用。利剑高悬、震慑常在，巡视监督永远在路上。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_carter_south_china_sea" target="bbc-mirror">美国防部长卡特在南中国海登访美国航母</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>美国国务卿克里说，俄罗斯战机在波罗的海国际水域飞过美国一艘导弹驱逐舰，美国军方“本来有权将其击落”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_china_defense_ministry_us-philippine" target="bbc-mirror">中国国防部：美菲联合军演体现“冷战思维”</a>
 </h2>
 <p>中国国防部新闻局回应美国透露将与菲律宾在中国南海进行联合巡航的消息时，批评美菲的行动不利于南海的和平稳定，将高度关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_us_china_arrest" target="bbc-mirror">美司法部起诉两名涉嫌窃取敏感技术华人</a>
 </h2>
