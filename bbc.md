@@ -111,7 +111,7 @@
 </h2>
 <p>肯尼亚案（台湾称：肯亚）争议在台湾持续，法务部长罗莹雪周四（4月14日）成为这场争议的焦点。在当天接受质询时，罗莹雪数度跟立委交锋。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160414_uk_powys_mum_ban_cyanide_hitler_names" target="bbc-mirror">英国法官禁止母亲给女婴起希特勒毒药名</a>
 </h2>
