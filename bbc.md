@@ -111,7 +111,7 @@
 </h2>
 <p>美国官员说，两架俄罗斯苏-24战斗轰炸机星期一（4月11日）曾近距离飞过美国的一艘导弹驱逐舰超过十次。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_fraud_suspects" target="bbc-mirror">马来西亚逮捕52名涉电信诈骗的台湾人</a>
 </h2>
