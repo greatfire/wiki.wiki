@@ -38,7 +38,13 @@
 </h2>
 <p>美国国防部长表示，由于中国不断在南海扩张势力，美菲两国海军上月已开始进行联合海上巡逻，并将很快在南海开展空中军事行动。美国将在菲律宾基地部署空军及直升机。                Francis R. Malasig/European Pressphoto Agency                周四，美国海军参加了在菲律宾的联合军演。                马尼拉——美国国防部长阿什顿·B·卡特(Ashton B. Carter)周四在这里访问时说，菲律宾和美国的军队已于上月开始在南中国海进行联合海上巡逻，并很快将在这个区域展开空中操作。联合海军巡逻的协议是在今年1月在华盛...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160415/t15lakers/" target="nyt-mirror">光荣科比，完美谢幕</a>
+</h2>
+<p>这是科比·布莱恩特的第六个单场60分，也是他职业生涯的最后一次60分。洛杉矶斯台普斯中心的紫色和黄色与球迷，他曾经的队友和对手一起见证了他找到魔法和最终告别。                Harry How/Getty Images                周三，洛杉矶斯台普斯中心，科比·布莱恩特在他的最后一场NBA比赛中砍下60分后进行庆祝。                                    Harry How/Getty Images                    周三，比赛中的第四节，科比跳起投篮以对抗爵士队的杰夫·威西。               ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160415/c15letter/" target="nyt-mirror">在非洲，“巴拿马文件”不是新闻</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160413/t13starshot/" target="nyt-mirror">打造一支袖珍太空舰队，飞向“三体”世界</a>
 </h2>
 <p>一个由霍金、扎克伯格和俄罗斯富豪领衔的太空项目宣布了他们的星际旅行计划：发射只有iPhone那么大的飞船，探索4.37光年外的半人马座阿尔法星系。                European Southern Observatory                距离地球最近的恒星系统半人马座阿尔法星系。亿万富翁尤里·米尔纳牵头的一个项目希望能将一大群微型探测器送进该星系。                                    Karsten Moran for The New York Times                    周二，尤里·米尔纳（左）与史蒂芬·霍...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160413/c13china/" target="nyt-mirror">中国法院驳回同性情侣结婚诉求</a>
-</h2>
-<p>周三，中国首例同性婚姻案作出判决，同性情侣孙文麟和胡明亮败诉，两人不能结婚。但此案激励了同性恋权利倡导者。去年，两人向民政局申请登记结婚遭拒于是提起诉讼。                Gilles Sabrie for The New York Times                一月，孙文麟（左）和他的伴侣胡明亮在长沙。本案激励了一些中国的同性恋权利倡导者。                北京——周三，法官对中国首例同性婚姻案作出判决，一对同性情侣败诉。由于他们在2015年6月申请登记结婚时遭到拒绝，这对情侣——孙文麟和胡明亮——起诉了位于中国南方湖南省长沙市的一个民政局。令人意外的...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
