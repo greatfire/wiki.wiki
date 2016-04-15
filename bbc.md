@@ -51,7 +51,7 @@
 </h2>
 <p>微软公司说，美国政府在获取包括电子邮件在内的个人信息过程中要求互联网服务商为此保守秘密，这已成常态，非常过分，微软要求法庭解决这个问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_world_germany_trafficking_brothel_raid" target="bbc-mirror">疑涉人口贩卖 九百警力突袭柏林大型妓院</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>当被问及他何时再婚时，普京表示这样的问题最好还是不要回答，以免影响汇率或油价。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_usa_philippines_south_china_sea" target="bbc-mirror">美国透露同菲律宾在南海罕见联合巡逻</a>
 </h2>
