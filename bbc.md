@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_nkorea_missile_test_fail" target="bbc-mirror">美韩称朝鲜最新导弹试射“失败”</a>
+</h2>
+<p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_china_steel_gdp" target="bbc-mirror">视频：中国钢厂工人谈“失业”背后的生活危机</a>
 </h2>
 <p>BBC驻北京记者麦笛文（Stephen McDonnell）来到国丰钢铁抗议现场采访了失业工人，让他们谈谈“失业”背后的生活危机。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>不过这名母亲辩称，“氰化物”与花朵和植物有关，且“杀死了希特勒和戈培尔，我倒是认为这是一件好事。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_microsoft_us_government_suing" target="bbc-mirror">微软因政府获取个人信息纠纷起诉美国政府</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_putin_phone_in" target="bbc-mirror">俄罗斯总统普京参加热线节目谈再婚</a>
 </h2>
 <p>当被问及他何时再婚时，普京表示这样的问题最好还是不要回答，以免影响汇率或油价。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_usa_philippines_south_china_sea" target="bbc-mirror">美国透露同菲律宾在南海罕见联合巡逻</a>
-</h2>
-<p>美国官员说，美国海军正在南海同菲律宾进行联合巡逻。美国很少同其盟国在南海进行联合巡逻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
