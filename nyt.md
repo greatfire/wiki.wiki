@@ -92,7 +92,7 @@
 </h2>
 <p>北京警方周三解除了因计划在地铁散发抵制性骚扰传单而被羁押的五名女权活动人士的保释附加条件，意味着她们有了日常行动的自由。但针对她们的刑事指控并未撤销。                Didi Kirsten Tatlow/The New York Times                本周三，郑楚然（左二）、李婷婷、韦婷婷，以及郑楚然的律师陈进学（左）在北京海淀区看守所的牌子下。                                    Tyrone Siu/Reuters                    2015年4月11日香港举行抗议活动，呼吁释放李婷婷（左上）、韦婷...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160414/t14podcast-britton/" target="nyt-mirror">当我们在中国收养了一个病残孤儿</a>
 </h2>
