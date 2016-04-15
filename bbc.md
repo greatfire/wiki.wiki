@@ -21,7 +21,13 @@
 </h2>
 <p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160415_press_review" target="bbc-mirror">英媒：中国内衣名镇面临挑战</a>
+</h2>
+<p>《经济学人》网络版周五（4月15日）发表文章说，中国广东的内衣名镇经营面临严峻挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_chinese_lawyer_detained" target="bbc-mirror">维权律师葛永喜“因巴拿马文件”被警方带走</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_china_steel_gdp" target="bbc-mirror">视频：中国钢厂工人谈“失业”背后的生活危机</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>日本九州周四（4月14日）发生地震，导致至少九人死亡，逾250人受伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_renminbi_yi_gang" target="bbc-mirror">中国央行副行长易纲：人民币汇率基本处于均衡合理水平</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_kenya_china_taiwan_parliament_controversy" target="bbc-mirror">肯尼亚案：台法务部长被指“不站在台湾立场”</a>
 </h2>
 <p>肯尼亚案（台湾称：肯亚）争议在台湾持续，法务部长罗莹雪周四（4月14日）成为这场争议的焦点。在当天接受质询时，罗莹雪数度跟立委交锋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160414_uk_powys_mum_ban_cyanide_hitler_names" target="bbc-mirror">英国法官禁止母亲给女婴起希特勒毒药名</a>
-</h2>
-<p>不过这名母亲辩称，“氰化物”与花朵和植物有关，且“杀死了希特勒和戈培尔，我倒是认为这是一件好事。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
