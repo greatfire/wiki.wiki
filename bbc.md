@@ -57,7 +57,7 @@
 </h2>
 <p>马来西亚警方逮捕的119名涉嫌电话诈骗的疑犯中包括52名台湾籍人士，台政府正试图协调要求将他们遣返至台湾。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_pm_visit_china" target="bbc-mirror">澳大利亚新总理首次访华避谈南海</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>虽然增速处于中国政府年初设定目标区间，但相对于去年全年 6.9%和四季度6.8的增速，中国经济还在进一步下滑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_uss_donald-cook_kerry_russia_jets" target="bbc-mirror">美国国务卿：“我们本可将俄战机击落”</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”试用大型企业而非中小企业</a>
 </h2>
 <p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_kenya_china_taiwan_parliament_controversy" target="bbc-mirror">肯尼亚案：台法务部长被指“不站在台湾立场”</a>
 </h2>

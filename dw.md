@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWNx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”重压之下 西班牙工业部长辞职</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E4%BA%94%E5%9B%BD%E6%96%BD%E5%8E%8B-%E4%BF%83%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%89%93%E5%87%BB%E9%81%BF%E7%A8%8E%E6%B4%97%E9%92%B1/a-19190472" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲五国施压 促巴拿马打击避税洗钱</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两周前，“巴拿马文件”被披露后，这个中美洲国家正面临越来越大的国际压力。日前，德国、英国、法国、意大利以及西班牙这五个欧洲国家提出倡议，在全球范围内有效打击逃税、洗钱等行为。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%85%AC%E5%BC%80%E5%85%B6%E6%94%B6%E5%85%A5%E7%A8%8E%E5%8D%95/a-19177047" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦公开其收入税单</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国首相卡梅伦公布了他6年来的报税税单。此前"巴拿马文件"曝光了卡梅伦父亲生前拥有离岸基金使卡梅伦本人深受压力。 (10.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%9F%E8%AE%A9%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%8F%97%E5%8E%8B/a-19172758" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"巴拿马文件"也让卡梅伦受压</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国首相卡梅伦终于承认，已故父亲曾参与一家巴拿马“空壳公司”生意。卡梅伦并非“巴拿马文件”事件以来被迫表态的唯一顶级领导人。
+(08.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%B0%E5%B2%9B%E6%80%BB%E7%90%86%E8%BF%AB%E4%BA%8E%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E5%8E%8B%E5%8A%9B%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-19165551" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">冰岛总理迫于"巴拿马文件"压力宣布辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>记录了世界各国名人政要及其家属财富信息的"巴拿马文件"曝光后，第一位被"巴拿马文件"压倒的国家领导人已经出现。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网)现年58岁的索利亚(José Manuel Soria)同时也宣布辞去国会议员以及西班牙人民党加纳利群岛主席职务。</p>
+<p>
+索利亚说，他辞职是因为他对人民党以及西班牙政府造成了损害，"这在当前政治情势下尤其严重"。此前，索利亚一度驳回有关他卷入离岸公司业务的指控，但是很快就陷入自相矛盾的境地。在辞职声明中，索利亚依然否认有违法行为，并强调他的辞职是为人民党作出的自我牺牲。</p>
+<p>
+近年来，执政的西班牙人民党已经卷入了数起腐败丑闻。在去年12月举行的国会大选中，尽管人民党依然保持住了第一大党的地位，但是却失去了绝对多数议席。目前，第二大党西班牙社会党正在尝试组阁。目前的看守内阁首相拉霍伊(人民党)则寄希望于社会党组阁失败，从而能够在今年6月26日重新举行大选。</p>
+<p>
+西班牙媒体此前报道指出，"巴拿马文件"显示索利亚曾经在1992年短暂地执掌过一家离岸公司，为期两个月。该报道出现后，索利亚很快就召开新闻发布会，否认和巴拿马的离岸公司有任何关联。但是，西班牙媒体随后紧追不舍，指出索利亚与离岸公司的关联并不止1992年的两个月。</p>
+<p>
+"巴拿马文件"迄今已经导致
+<a href="http://dw.com/zh/%E5%86%B0%E5%B2%9B%E6%80%BB%E7%90%86%E8%BF%AB%E4%BA%8E%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E5%8E%8B%E5%8A%9B%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-19165551">冰岛总理辞职</a>，而英国首相
+<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%85%AC%E5%BC%80%E5%85%B6%E6%94%B6%E5%85%A5%E7%A8%8E%E5%8D%95/a-19177047">卡梅伦也迫于压力</a>向公众承认他和离岸公司有关联。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+</p></p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWJk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲五国施压 促巴拿马打击避税洗钱</a>
 </h2>
 <p>
@@ -231,7 +295,7 @@ rechts
 LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWEf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济增速趋缓 问题依旧</a>
 </h2>
@@ -832,26 +896,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：巴黎恐袭主嫌藏有德国核研究中心照片</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据媒体报道，去年巴黎恐怖袭击血案的主要嫌犯之一阿布德萨拉姆（Salah Abdeslam）被捕后，警方在其住宅里发现了有关德国于利希（Jülich）科研中心的资料。今年3月，阿布德萨拉姆在布鲁塞尔的莫伦贝克区（(Molenbeek）落网。</p>
-<p>
-据德国媒体引述联邦议会监督委员会成员报道，警方在阿布德萨拉姆的住宅里发现了大量从互联网里下载并复印的图片，其中包括于利希核研究中心主任马克瓦特（Wolfgang Marquardt）的照片。今年3月底，德国联邦宪法保护局局长马森（Hans-Georg Maaßen）逐个同联邦议会监督委员会的成员进行了单独交谈，但不清楚的是，马森是否将这一情报向总理府以及内政部作过汇报。</p>
-<p>
-到目前为止，总理府和联邦内政部都表示对此不知情。但联邦议院监督委员会的数名成员都证实了马森的确同他们进行过单独会谈。</p>
-<p>
-2006年之前，德国在于利希设有核研究反应堆。但经过1998年和2006年两次调整，反应堆停止了工作，现在那里还储藏一些核废料。</p>
-<p>
-去年11月13日，巴黎多个场所几乎同时发生自杀性恐怖袭击，130人丧生。阿布德萨拉姆的一名兄弟也充当了其中的人肉炸弹。但阿布德萨拉姆本人却得以逃离法国回到比利时 ，4个月之后才被捉拿归案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
