@@ -88,7 +88,7 @@ Artemis的网站上提供9种语言服务，其中包括中文。</p>
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IVLX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美菲开始在南中国海联合巡逻</a>
 </h2>
