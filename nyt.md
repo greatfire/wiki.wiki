@@ -110,7 +110,7 @@
 </h2>
 <p>德国巴伐利亚州2月发生的火车相撞事故造成了11人死亡。调查显示，该事故很可能是由于铁路调度员玩忽职守造成的。因为直到事故快发生时，他一直在手机上玩游戏。                Peter Kneffel/Deutsche Presse-Agentur, via Agence France-Presse — Getty Images                今年2月，德国巴特艾布灵附近发生一起铁路事故，造成11人死亡，80人受伤，其中部分人伤势严重。                柏林——据州检察官称，德国巴伐利亚州2月9日发生的两列火车相撞并造成人员伤亡的事故，似乎是一名铁路调度...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14panama/" target="nyt-mirror">巴拿马当局搜查涉文件泄密律师事务所</a>
 </h2>
