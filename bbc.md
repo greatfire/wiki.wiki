@@ -87,7 +87,7 @@
 </h2>
 <p>这项即将由议会讨论和表决的法案规定，享受“安乐死”的只能是加拿大公民，这为外国人专门到加拿大自杀关上了大门。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_kumamoto_quake" target="bbc-mirror">日本官员称南部强震令数栋房屋倒塌</a>
 </h2>
