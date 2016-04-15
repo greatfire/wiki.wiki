@@ -81,7 +81,7 @@
 </h2>
 <p>美国官员说，美国海军正在南海同菲律宾进行联合巡逻。美国很少同其盟国在南海进行联合巡逻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_kenya_taiwan_china_deport" target="bbc-mirror">遣送电信诈骗案触动两岸的那条敏感神经</a>
 </h2>
