@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
+</h2>
+<p>俄罗斯总统普京昨天因为误称德国报纸《南德意志报》(Sueddeutsche Zeitung)为美国银行高盛所拥有而道歉，普京说他被助手误导。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_suspects" target="bbc-mirror">马来西亚将20名涉电话诈骗台湾人送回台湾</a>
 </h2>
 <p>马来西亚星期五（4月15日）将20名涉嫌电话诈骗的台湾籍人士遣返回台湾，尽管北京要求将这些人送到中国。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国欧盟去留公投小常识</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160415_coc_china_regularly_inspect" target="bbc-mirror">大家谈中国：巡视“回头看”必须常态化</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>中国维权律师葛永喜在广州被警察从家中带走，据称这可能与他在社交网站推特上发表的评论“巴拿马文件”的帖子有关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
 </h2>
 <p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师疑因情感纠纷被杀</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_economy_gdp" target="bbc-mirror">中国一季度经济增速降至6.7% 房地产投资反弹</a>
 </h2>
 <p>虽然增速处于中国政府年初设定目标区间，但相对于去年全年 6.9%和四季度6.8的增速，中国经济还在进一步下滑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_uss_donald-cook_kerry_russia_jets" target="bbc-mirror">美国国务卿：“我们本可将俄战机击落”</a>
-</h2>
-<p>美国国务卿克里说，俄罗斯战机在波罗的海国际水域飞过美国一艘导弹驱逐舰，美国军方“本来有权将其击落”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
