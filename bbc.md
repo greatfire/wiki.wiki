@@ -21,7 +21,7 @@
 </h2>
 <p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_belgium_minister_airport_security_resignation" target="bbc-mirror">被指忽视机场安全 比利时交通部长辞职</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国欧盟去留公投小常识</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160415_coc_china_regularly_inspect" target="bbc-mirror">大家谈中国：巡视“回头看”必须常态化</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国维权律师葛永喜在广州被警察从家中带走，据称这可能与他在社交网站推特上发表的评论“巴拿马文件”的帖子有关。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
 </h2>
