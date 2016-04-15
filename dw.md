@@ -770,7 +770,7 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUnW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：巴拿马新诗和“剩女”心声</a>
 </h2>
