@@ -75,7 +75,7 @@
 </h2>
 <p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160415_press_review" target="bbc-mirror">英媒：中国内衣名镇面临挑战</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师疑因情感纠纷被杀</a>
 </h2>
