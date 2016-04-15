@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师疑因情感纠纷被杀</a>
+</h2>
+<p>深圳南山警方周五（4月15日）在官方微博上公布，香港理工大学英籍导师鲍尔（Hilary Bower）的谋杀案，已拘捕三名疑犯，其中包括死者的同居女友徐某。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_nkorea_missile_test_fail" target="bbc-mirror">美韩称朝鲜最新导弹试射“失败”</a>
 </h2>
 <p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>肯尼亚案（台湾称：肯亚）争议在台湾持续，法务部长罗莹雪周四（4月14日）成为这场争议的焦点。在当天接受质询时，罗莹雪数度跟立委交锋。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160414_uk_powys_mum_ban_cyanide_hitler_names" target="bbc-mirror">英国法官禁止母亲给女婴起希特勒毒药名</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_kumamoto_quake" target="bbc-mirror">日本官员称南部强震令数栋房屋倒塌</a>
 </h2>
 <p>日本内阁官房长官菅义伟说，南部熊本地区的地震造成数栋房屋倒塌，首相安倍晋三指示尽速掌握任何灾情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_putin_phone_in" target="bbc-mirror">俄罗斯总统普京参加热线节目谈再婚</a>
-</h2>
-<p>当被问及他何时再婚时，普京表示这样的问题最好还是不要回答，以免影响汇率或油价。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
