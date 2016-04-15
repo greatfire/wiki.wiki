@@ -75,7 +75,7 @@
 </h2>
 <p>当被问及他何时再婚时，普京表示这样的问题最好还是不要回答，以免影响汇率或油价。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_usa_philippines_south_china_sea" target="bbc-mirror">美国透露同菲律宾在南海罕见联合巡逻</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>肯尼亚也就是台湾所说的肯亚将数十名涉及电信诈骗案的台湾人遣送到中国，台湾方面的反应意味着什么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
 </h2>
