@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160415_coc_china_regularly_inspect" target="bbc-mirror">大家谈中国：巡视“回头看”必须常态化</a>
+</h2>
+<p>改革进入深水区、攻坚期，只有发挥巡视这把“利剑”作用。利剑高悬、震慑常在，巡视监督永远在路上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_carter_south_china_sea" target="bbc-mirror">美国防部长卡特在南中国海登访美国航母</a>
 </h2>
 <p>美国国防部长卡特星期五（4月15日）访问了在南中国海有主权争议海域的美国史坦尼斯号航空母舰。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”适用大型企业而非中小企业</a>
-</h2>
-<p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”试用大型企业而非中小企业</a>
 </h2>
 <p>中国央行行长在出席经济与合作发展组织（OECD）的一场记者会时还表示，中小企业仍然面临着借贷难的问题。</p>
 <p>
