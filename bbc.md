@@ -33,7 +33,7 @@
 </h2>
 <p>《经济学人》网络版周五（4月15日）发表文章说，中国广东的内衣名镇经营面临严峻挑战。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_chinese_lawyer_detained" target="bbc-mirror">维权律师葛永喜“因巴拿马文件”被警方带走</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>BBC驻北京记者麦笛文（Stephen McDonnell）来到国丰钢铁抗议现场采访了失业工人，让他们谈谈“失业”背后的生活危机。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_uss_donald_cook_russian_jets" target="bbc-mirror">视频：俄罗斯战机近距离接近美导弹驱逐舰</a>
 </h2>
