@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160415_uk_terror_arrests_probe_europe" target="bbc-mirror">涉嫌与欧洲袭击有关 四男一女在英国被捕</a>
+</h2>
+<p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
 </h2>
 <p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_uss_donald_cook_russian_jets" target="bbc-mirror">视频：俄罗斯战机近距离接近美导弹驱逐舰</a>
 </h2>
 <p>美国官员说，两架俄罗斯苏-24战斗轰炸机星期一（4月11日）曾近距离飞过美国的一艘导弹驱逐舰超过十次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_fraud_suspects" target="bbc-mirror">马来西亚逮捕52名涉电信诈骗的台湾人</a>
-</h2>
-<p>马来西亚警方逮捕的119名涉嫌电话诈骗的疑犯中包括52名台湾籍人士，台政府正试图协调要求将他们遣返至台湾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
