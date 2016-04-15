@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
+</h2>
+<p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_belgium_minister_airport_security_resignation" target="bbc-mirror">被指忽视机场安全 比利时交通部长辞职</a>
 </h2>
 <p>一份秘密文件显示，比利时机场的安全漏洞早在去年就被欧盟的检查人员发现。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_fraud_suspects" target="bbc-mirror">马来西亚逮捕52名涉电信诈骗的台湾人</a>
 </h2>
 <p>马来西亚警方逮捕的119名涉嫌电话诈骗的疑犯中包括52名台湾籍人士，台政府正试图协调要求将他们遣返至台湾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_pm_visit_china" target="bbc-mirror">澳大利亚新总理首次访华避谈南海</a>
-</h2>
-<p>澳大利亚”史上最大贸易使团“和特恩布尔通行。作为美国的亲密盟友，澳大利亚政府在最近的一份报告中批评了中国在南中国海争议海域采取的行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
