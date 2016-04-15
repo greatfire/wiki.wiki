@@ -21,13 +21,13 @@
 </h2>
 <p>虽然增速处于中国政府年初设定目标区间，但相对于去年全年 6.9%和四季度6.8的增速，中国经济还在进一步下滑。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_uss_donald-cook_kerry_russia_jets" target="bbc-mirror">美国国务卿：“我们本可将俄战机击落”</a>
 </h2>
 <p>美国国务卿克里说，俄罗斯战机在波罗的海国际水域飞过美国一艘导弹驱逐舰，美国军方“本来有权将其击落”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_us_china_arrest" target="bbc-mirror">美司法部起诉两名涉嫌窃取敏感技术华人</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>这项即将由议会讨论和表决的法案规定，享受“安乐死”的只能是加拿大公民，这为外国人专门到加拿大自杀关上了大门。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_kumamoto_quake" target="bbc-mirror">日本官员称南部强震令数栋房屋倒塌</a>
 </h2>
