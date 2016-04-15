@@ -21,13 +21,13 @@
 </h2>
 <p>马来西亚星期五（4月15日）将20名涉嫌电话诈骗的台湾籍人士遣返回台湾，尽管北京要求将这些人送到中国。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_chinese_racist" target="bbc-mirror">悉尼大学华裔教员公开辱华惹争议</a>
 </h2>
 <p>澳大利亚籍华裔教员吴维在微博上发表歧视中国和中国学生的言论，引发多方关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_video_uk_eu" target="bbc-mirror">视频：英国欧盟去留公投小常识</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部长卡特星期五（4月15日）访问了在南中国海有主权争议海域的美国史坦尼斯号航空母舰。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_dancing_gorrila" target="bbc-mirror">视频：英国莱斯特郡动物园“跳舞”的大猩猩</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>澳大利亚”史上最大贸易使团“和特恩布尔通行。作为美国的亲密盟友，澳大利亚政府在最近的一份报告中批评了中国在南中国海争议海域采取的行动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_kumamoto_earthquakes" target="bbc-mirror">日本九州地震：至少九人死亡</a>
 </h2>
