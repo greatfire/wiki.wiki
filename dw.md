@@ -802,7 +802,7 @@ Wolfgang Schmitz是德国海关总署（Generalzolldirektion）的副发言人�
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
