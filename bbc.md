@@ -21,7 +21,7 @@
 </h2>
 <p>中国财政部长楼继伟周五（4月15日）在华盛顿的一场记者会上表示，国际信用评价机构调低对中国主权信用评级的展望，并不能反应中国经济的实际情况。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">里氏7.1级强烈地震重创日本熊本市周边</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国欧盟去留公投小常识</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160415_coc_china_regularly_inspect" target="bbc-mirror">大家谈中国：巡视“回头看”必须常态化</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>中国维权律师葛永喜在广州被警察从家中带走，据称这可能与他在社交网站推特上发表的评论“巴拿马文件”的帖子有关。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
 </h2>
 <p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师疑因情感纠纷被杀</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_china_steel_gdp" target="bbc-mirror">视频：中国钢厂工人谈“失业”背后的生活危机</a>
 </h2>
