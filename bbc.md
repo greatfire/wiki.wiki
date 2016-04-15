@@ -21,7 +21,7 @@
 </h2>
 <p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
 </h2>
