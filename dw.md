@@ -170,7 +170,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWUj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美防长登航母游弋南中国海</a>
 </h2>
@@ -441,7 +441,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IVIQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访科隆艺术展总裁：我们会继续发展</a>
 </h2>
@@ -513,7 +513,7 @@ LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWES?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"舞水端"试射失败  北京指控平壤炫耀武力</a>
 </h2>
