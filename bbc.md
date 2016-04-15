@@ -69,7 +69,7 @@
 </h2>
 <p>美国官员说，两架俄罗斯苏-24战斗轰炸机星期一（4月11日）曾近距离飞过美国的一艘导弹驱逐舰超过十次。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_fraud_suspects" target="bbc-mirror">马来西亚逮捕52名涉电信诈骗的台湾人</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚”史上最大贸易使团“和特恩布尔通行。作为美国的亲密盟友，澳大利亚政府在最近的一份报告中批评了中国在南中国海争议海域采取的行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_kumamoto_earthquakes" target="bbc-mirror">日本九州地震：至少九人死亡</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国人民银行副行长易纲周四（4月14日）在华盛顿智库布鲁金斯学会表示，人民币汇率目前处于合理水平，他有信心人民币汇率可以继续保持相对稳定。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_economy_gdp" target="bbc-mirror">中国一季度经济增速降至6.7% 房地产投资反弹</a>
 </h2>
