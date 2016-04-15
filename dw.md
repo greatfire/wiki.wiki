@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古共"七大"   经济改革为重点</a>
+</h2>
+<p>
+
+
+<p>
+（德国之声中文网）本周六（4月16日），面对近千名代表，古巴共产党中央第一书记、国务委员会主席劳尔·卡斯特罗将在哈瓦那宣布为期三天的古共第7次党代会开幕。5年一次的党代表大会制定政治经济大纲。古巴有意放宽对外来投资的限制，并促进本国个体企业发展，但不会动摇社会主义经济模式和一党制度。</p>
+<p>
+在5年前的"六大"上，代表们决定实施迄今最广泛的经济改革，以使国家避免经济全面崩溃。根据相关决定，个体经济得到许可、国有企业实行分散化。不过，据古共喉舌《格拉玛报》报道，"六大"确定的313项目标中，实现的只有21%，77%的项目尚在落实中，另有2%前途未卜。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190419/19134174" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19134174_404,00.jpg" alt="Raul Castro Rede an das kubanische Volk Kuba von Barack Obama Gran Teatro de la Habana Alicia Alonso" title="劳尔·卡斯特罗（2016.3.22）"></a>
+<p>劳尔·卡斯特罗（2016.3.22）</p>
+</div> 
+<p>
+尚未实现的目标中也包括取消不受欢迎的双重货币机制。根据该机制，用于本国人的国家比索和用于外来游客的可自由兑换比索目前在古巴共存。用"旅游比索"可购买进口商品，也可在超市购买食品。"旅游比索"与美元挂钩，兑换率固定为1比1。劳尔·卡斯特罗多次宣布的旨在取消双重比索机制的改革有可能导致比索大幅贬值。</p>
+<p>
+2014年12月突然宣布的古巴和美国之间政治冰冻期的结束也并非受到所有党代会代表们的欢迎。2015年，在中断半个多世纪后，古美双边外交关系开始逐步修复。今年3月，奥巴马成为88年来访问哈瓦那的首位美国总统。双方均赞扬了关系的进展，但劳尔·卡斯特罗同时强调，至双边关系完全正常化，还有很长的路要走。虽已有所放宽，但美国对古巴依然颁布有正式的贸易禁运。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190419/19179026" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19179026_404,00.jpg" alt="Kuba Havana Mann mit Zeitung" title="一男子手持登载奥巴马总统来访消息的《格拉玛报》（2016.3.23）"></a>
+<p>一男子手持登载奥巴马总统来访消息的《格拉玛报》（2016.3.23）</p>
+</div> 
+<p>
+此次党代会上，古巴领导层也必须面对早该启动的代际权力更迭问题。现年84岁的劳尔·卡斯特罗去年已表示，将在2018年国务委员会主席任期结束时退下。比他大5岁的长兄菲德尔·卡斯特罗因体弱长期住院。不过，本届大会已邀请他作为代表出席。</p>
+
+<p>
+<b>党代会</b></p>
+<p>
+古共代表大会是这个实行一党制国家的最重要政治会议。从1960年代以来，"社会主义"古巴禁止其它任何大规模政治集会。1975年起，古共大会不定期举行。2011年的"六大"是在间隔14年后首次举行的党代会。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190419/19146864" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19146864_404,00.jpg" alt="Kuba Havana ehemaliger Präsident Kubas Fidel Castro" title="古巴前领导人菲德尔·卡斯特罗（2015.12.1）"></a>
+<p>古巴前领导人菲德尔·卡斯特罗（2015.12.1）</p>
+</div>
+<p>古共党代会迄今依循前苏联党代会模式。中国、越南和老挝等国也继续举行此类模式党代会。</p>
+<p>
+在代表大会上，与领导层不同的声音难以发出。党代会的决议都是对党和国家领导层的支持，一般均以全票通过。2011年4月召开的"六大"便是以全票批准了党和国家领导人劳尔·卡斯特罗关于经济开放的改革计划。</p>
+
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWHz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本九州地震已造成9人死亡</a>
 </h2>
 <p>
@@ -742,57 +797,6 @@ rechts
 <p>
 去年11月13日，巴黎多个场所几乎同时发生自杀性恐怖袭击，130人丧生。阿布德萨拉姆的一名兄弟也充当了其中的人肉炸弹。但阿布德萨拉姆本人却得以逃离法国回到比利时 ，4个月之后才被捉拿归案。</p>
 
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IV1I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人去澳洲手续从简，签证可为10年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）堪培拉政府今年1月公布的数据显示，过去12个月里，有大约100万中国旅游者前往澳洲旅行，而15年前的这个数字只有10万。从绝对数字看，排在中国之前的只有新西兰。中国前往澳洲的人数不仅增加幅度最大，而且也是在当地消费最多的人群，去年中国旅游者在澳大利亚消费总额为77亿澳元。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E7%9A%84%E5%B9%B3%E8%A1%A1%E4%B9%8B%E6%9C%AF/a-19185102" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：澳大利亚的平衡之术</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>澳大利亚总理特恩布尔带领千人代表团展开在中国八个城市的访问之旅。德国之声专栏作者泽林认为，对于澳大利亚来说，中国变得越来越重要，尤其与美国相比。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%8C%96%E5%8D%97%E6%B5%B7/a-19136145" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚抨击中国军事化南海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>澳大利亚总理特恩布尔周三表示，中国在南海争议海域的军事布署对解决南海争端只会起到“适得其反”的效果。值得注意的是，中国目前是澳大利亚最大的贸易伙伴；总理的此番强硬表态相当不寻常。 (23.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%80%E4%B8%9D%E4%B8%8D%E8%8B%9F%E7%9A%84%E7%AD%BE%E8%AF%81%E5%88%B6%E5%BA%A6%E5%90%93%E8%B7%91%E4%B8%AD%E5%9B%BD%E4%BA%BA/a-19110912" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国一丝不苟的签证制度吓跑中国人？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管有恐怖主义威胁和难民危机的影响，到欧洲旅游的中国人却正迅速增加。但"难搞"的德国签证，在吸引出手阔绰的中国游客方面，却落后欧洲其他国家。 (13.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-腾博表示，澳大利亚政府希望简化签证手续，可以在网上直接申请办理签证手续，而且使用中文。此外，澳方将首次签发有效期为10年的签证。之前实施的8类学生签证将简化成两类。他说，"此举显示澳大利亚加强重要的旅游业的决心，它不仅是我国经济重要的组成部分，也将两国人民连接的更紧密。"腾博补充说，"越多的中国公民前往澳大利亚，越多的澳洲人前往中国，两国人民相互间的理解也会更多的得到加强，今后包括社会、学术、经济和贸易领域的活动也会获得更多的生机。"</p>
-<p>
-澳大利亚贸易领域出现萎缩现象后，该国发起了耗资4000澳元的全球性旅游宣传活动，尤其聚焦中国，希望有更多的中国人到澳洲度假。澳大利亚旅游研究报告显示，2014至2015年前，中国人的旅游消费将翻一倍，达到137亿澳元。</p>
-<p>
-随着近年来中国游客的迅猛增加，澳大利亚旅游业成为该国增长速度最快的领域，为50万人提供就业机会。堪培拉经济预测部门说，今年6月前，该国旅游的创收将达1130亿澳元，其中外国旅游者的份额达三分之一。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
