@@ -295,7 +295,7 @@ rechts
 LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWEf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济增速趋缓 问题依旧</a>
 </h2>
