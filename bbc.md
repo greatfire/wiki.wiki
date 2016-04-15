@@ -63,7 +63,7 @@
 </h2>
 <p>英国欧盟去留公投小常识</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160415_coc_china_regularly_inspect" target="bbc-mirror">大家谈中国：巡视“回头看”必须常态化</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160415_press_review" target="bbc-mirror">英媒：中国内衣名镇面临挑战</a>
 </h2>
