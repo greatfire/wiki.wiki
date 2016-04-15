@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
+</h2>
+<p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师疑因情感纠纷被杀</a>
 </h2>
 <p>深圳南山警方周五（4月15日）在官方微博上公布，香港理工大学英籍导师鲍尔（Hilary Bower）的谋杀案，已拘捕三名疑犯，其中包括死者的同居女友徐某。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_world_germany_trafficking_brothel_raid" target="bbc-mirror">疑涉人口贩卖 九百警力突袭柏林大型妓院</a>
 </h2>
 <p>此前几个月，德国警方调查了这家名为Artemis的妓院。这是德国最大的妓院之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_canada_euthanasia" target="bbc-mirror">加拿大安乐死新法案把外国人排除在外</a>
-</h2>
-<p>这项即将由议会讨论和表决的法案规定，享受“安乐死”的只能是加拿大公民，这为外国人专门到加拿大自杀关上了大门。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
