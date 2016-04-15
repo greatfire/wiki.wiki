@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">里氏7.1级强烈地震重创日本熊本市周边</a>
+</h2>
+<p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
 </h2>
 <p>俄罗斯总统普京昨天因为误称德国报纸《南德意志报》(Sueddeutsche Zeitung)为美国银行高盛所拥有而道歉，普京说他被助手误导。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>《经济学人》网络版周五（4月15日）发表文章说，中国广东的内衣名镇经营面临严峻挑战。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_chinese_lawyer_detained" target="bbc-mirror">维权律师葛永喜“因巴拿马文件”被警方带走</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>BBC驻北京记者麦笛文（Stephen McDonnell）来到国丰钢铁抗议现场采访了失业工人，让他们谈谈“失业”背后的生活危机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_uss_donald_cook_russian_jets" target="bbc-mirror">视频：俄罗斯战机近距离接近美导弹驱逐舰</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_renminbi_yi_gang" target="bbc-mirror">中国央行副行长易纲：人民币汇率基本处于均衡合理水平</a>
 </h2>
 <p>中国人民银行副行长易纲周四（4月14日）在华盛顿智库布鲁金斯学会表示，人民币汇率目前处于合理水平，他有信心人民币汇率可以继续保持相对稳定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_economy_gdp" target="bbc-mirror">中国一季度经济增速降至6.7% 房地产投资反弹</a>
-</h2>
-<p>虽然增速处于中国政府年初设定目标区间，但相对于去年全年 6.9%和四季度6.8的增速，中国经济还在进一步下滑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
