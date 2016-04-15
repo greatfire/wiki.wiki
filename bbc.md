@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_pm_visit_china" target="bbc-mirror">澳大利亚新总理首次访华避谈南海</a>
+</h2>
+<p>澳大利亚”史上最大贸易使团“和特恩布尔通行。作为美国的亲密盟友，澳大利亚政府在最近的一份报告中批评了中国在南中国海争议海域采取的行动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_renminbi_yi_gang" target="bbc-mirror">中国央行副行长易纲：人民币汇率基本处于均衡合理水平</a>
 </h2>
 <p>中国人民银行副行长易纲周四（4月14日）在华盛顿智库布鲁金斯学会表示，人民币汇率目前处于合理水平，他有信心人民币汇率可以继续保持相对稳定。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>虽然增速处于中国政府年初设定目标区间，但相对于去年全年 6.9%和四季度6.8的增速，中国经济还在进一步下滑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_uss_donald-cook_kerry_russia_jets" target="bbc-mirror">美国国务卿：“我们本可将俄战机击落”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160414_fooc_china_overseas_assets" target="bbc-mirror">记者来鸿：中国公司海外淘宝疯？</a>
 </h2>
 <p>中国公司加强海外并购，出手阔绰、呈志在必得之势，频频签下抓眼球的交易。背后原因何在？未来走向如何？会否遭遇磕绊？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_hk_vaccine_service" target="bbc-mirror">分析：中国“庞氏疫苗案”与香港“限苗令”</a>
-</h2>
-<p>为什么中国内地涉及商品质量的公共事件多次导致香港采取相应限制措施？香港的疫苗和内地的疫苗有何不同？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
