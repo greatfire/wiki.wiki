@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWHz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本九州地震已造成9人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间周四（4月14日）夜间，日本南部九州地区发生6.5级强烈地震。灾情最为严重的是熊本县。仅熊本县一地就已经至少有860受伤，其中50多人伤情严重。数十间房屋在地震中倒塌，并引起火灾。</p>
+<p>
+熊本县内大约4万人被安置在临时避难住所。当地至少1.4万户家庭断水断气。索尼和丰田等公司出于谨慎的考虑暂时停止了在九州工厂的生产。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190363/19189662" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19189662_401,00.jpg" alt="Japan Erdbeben Schäden Kumamoto"></a>
+
+</div> 
+<p>
+日本NHK电视台报道称，一名8个月大的婴儿被救援人员从废墟中救了出来。防灾担当大臣河野太郎表示，目前可能还有一些人被埋在废墟下。据报道，震区一家医院由于存在倒塌危险，医院内人员被紧急疏散。</p>
+<p>
+日本政府在地震发生后迅速成立了一个危机管理小组。日本政府发言人表示，救灾人员和救灾物资在第一时间被派往灾区。超过4000名警察、自卫队士兵以及消防人员正在参与救灾。日本首相安倍晋三向遇难人员家属表示慰问。</p>
+<p>
+此次地震的震中在熊本县，震源深度约为地下10公里。日本气象部门称，到目前为止已经发生过多次余震，余震最高震级甚至达到里氏6.4级。但是气象部门没有发出海啸警报。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190363/19189663" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19189663_401,00.jpg" alt="Japan Erdbeben Schäden Kumamoto"></a>
+
+</div> 
+<p>
+<b>核电站运行正常</b></p>
+<p>
+据九州电力株式会社公布的消息，九州境内的两座核电站没有受到地震的影响。目前两座核电站运行正常。《纽约时报》报道称，2011年日本东北福岛核事故之后，日本核工业大面积关停，唯一仍然在运行的核电站就在九州。</p>
+<p>
+日本是世界上地震灾害发生最为频繁的国家。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IVIQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访科隆艺术展总裁：我们会继续发展</a>
 </h2>
 <p>
@@ -755,52 +796,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IV1C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩媒称，朝鲜近期可能又会试射导弹</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）韩国联合通讯社周四（4月14日）援引多个官方来源报道说，朝鲜军方正将一辆可发射两枚舞水端（Musudan）中程弹道导弹的机动发射车移动至该国东海岸。朝鲜于今年一月及二月分别进行核试验和远程运载火箭发射试验，引发国际社会强烈反应，联合国安理会作出扩大对朝制裁决议。</p>
-<p>
-舞水端弹道导弹设计射程超过3000公里。韩国国防部和军事问题专家们相信，该型导弹尚未作过实战试验。</p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19185478/15812268" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,15812268_404,00.jpg" alt="Nordkorea Raketenstart" title="“舞水端”导弹试射（2009.4.15）"></a>
-<p>“舞水端”导弹试射（2009.4.15）</p>
-</div> 
-<p>
-一些专家指出，朝鲜有可能在不久的将来试射舞水端，以为发射能达及美国本土的洲际弹道导弹积累经验。</p>
-<p>
-美国情报机构相信，朝鲜目前尚不能直接打击美国本土，但正持续开发导弹技术，以增进其打击能力。</p>
-<p>
-韩国国防部一名发言人拒绝证实联合通讯社的报道，但强调，自朝鲜领导人金正恩指令进行更多导弹试射以来，韩国军方对朝鲜可能进行的任何导弹发射都保持着高度警惕。</p>
-<p>
-金正恩上月称，朝鲜很快将试射拥有载核能力的弹道导弹。</p>
-<p>
-朝鲜半岛及地区紧张之际，朝鲜定期发出毁灭韩、美两国的威胁，多次发射导弹，并在受到国际社会制裁压力时进一步强化实施核计划和导弹计划。</p>
-<p>
-韩国军事专家指出，朝鲜有可能选择在劳动党下月召开党代大会之前或在4月15日金日成冥诞之日发射导弹，以显示其军事能力。时隔36年召开的首次劳动党代表大会上，朝鲜可能正式宣布该国是核国家。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19185478/19163843" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163843_404,00.jpg" alt="Nordkorea Kim Jong-un besucht Maschinenfabrik" title="金正恩视察军火工厂（2016.3.24）"></a>
-<p>金正恩视察军火工厂（2016.3.24）</p>
-</div> 
-<p>
-1950至1953年的朝鲜战争结束以来，在国际上孤立的朝鲜和富裕的民主国家韩国之间依然处于国际法意义上的战争状态，两国间迄今未签署和平协议。</p>
-<p>
-韩国宣布13名在华朝鲜餐馆雇员逃亡韩国4天后，本周二，朝鲜指控韩国劫持朝鲜公民。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
