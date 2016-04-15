@@ -33,7 +33,7 @@
 </h2>
 <p>日本九州周四（4月14日）发生地震，导致至少九人死亡，逾250人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_renminbi_yi_gang" target="bbc-mirror">中国央行副行长易纲：人民币汇率基本处于均衡合理水平</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国司法部星期四（4月14日）发表声明，分别公布了涉及一名中国公民以及涉及一家中国公司和一名美籍华人的两起危害美国国家安全的案件。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”适用大型企业而非中小企业</a>
 </h2>
