@@ -79,7 +79,7 @@
 <p>
 </p></p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWJk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲五国施压 促巴拿马打击避税洗钱</a>
 </h2>
