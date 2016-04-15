@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160415/c15panama2/" target="nyt-mirror">巴拿马文件背后的律所（下）：财富与隐私</a>
+</h2>
+<p>两名创始人在商业和社会领域双双崛起。莫萨克行事低调，拒绝评论文件泄露事件；冯塞卡则坚称律所清白，并认为自己的公司被剥夺了保护客户隐私的权利。                Arnulfo Franco/Associated Press                周一，巴拿马城。巴拿马总统宣布，将配合针对一家律所泄露出的信息的相关司法调查。                阅读《巴拿马文件背后的律所（上）：“巨型洗钱机器”》但尽管两人在商业领域和社会地位方面双双崛起，莫萨克和冯塞卡似乎拥有各自不同的社交生活。朋友和同事们说他们两人的个性完全不一样。 莫萨克于1948年生于德国，国际调查报道记者...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160415/t15lin/" target="nyt-mirror">粉丝的控诉：那些年林书豪遭遇的恶意犯规</a>
 </h2>
 <p>脸部被重击、流血、摔倒……一名粉丝将林书豪近年来遭遇恶意犯规的片段剪成视频，迅速吸引百万点击，引发了关于NBA判罚公平性的质疑，并激起有关种族偏见的讨论。                Chuck Burton/Associated Press                对手与裁判员对待林书豪的方式引发其粉丝不满。                                    Mark J. Terrill/Associated Press                    1月9日，在被韦斯利·约翰逊撞击后，林书豪鼻子流血，但是裁判没有吹罚犯规。               ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160414/c14chinafive/" target="nyt-mirror">中国警方解除5名女权活动人士取保候审</a>
 </h2>
 <p>北京警方周三解除了因计划在地铁散发抵制性骚扰传单而被羁押的五名女权活动人士的取保候审，这意味着她们有了日常行动的自由。但针对她们的刑事指控并未撤销。                Didi Kirsten Tatlow/The New York Times                本周三，郑楚然（左二）、李婷婷、韦婷婷，以及郑楚然的律师陈进学（左）在北京海淀区看守所的路牌下。                                    Tyrone Siu/Reuters                    2015年4月11日香港举行抗议活动，呼吁释放李婷婷（左上）、韦婷婷...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14train/" target="nyt-mirror">德国致命火车相撞事故调查：调度员一直在玩手机</a>
-</h2>
-<p>德国巴伐利亚州2月发生的火车相撞事故造成了11人死亡。调查显示，该事故很可能是由于铁路调度员玩忽职守造成的。因为直到事故快发生时，他一直在手机上玩游戏。                Peter Kneffel/Deutsche Presse-Agentur, via Agence France-Presse — Getty Images                今年2月，德国巴特艾布灵附近发生一起铁路事故，造成11人死亡，80人受伤，其中部分人伤势严重。                柏林——据州检察官称，德国巴伐利亚州2月9日发生的两列火车相撞并造成人员伤亡的事故，似乎是一名铁路调度...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
