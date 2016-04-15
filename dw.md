@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWXJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔为法院审理波默曼侮辱埃尔多安案开绿灯</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)默克尔在新闻发布会上同时也透露，就是否授权德国司法当局对讽刺电视节目主持人波默曼(Jan Böhmermann)进行刑事诉讼，执政联盟内部一度存在分歧。她在新闻发布会上多次强调，德国是一个法治国家，因此权衡当事人的人身权利与新闻、艺术创作自由的，并非德国政府，而是法院以及检察院。"最终决定权不应在德国政府，而在司法机关。"默克尔解释说，德国政府是按照德国刑法第103条以及第104条的规定，授权司法机关审理此案的；这一授权并不意味着德国政府对波默曼案作出了论断，也不意味德国政府干预司法。</p>
+<p>
+根据德国刑法第103条，侮辱外国元首罪最高可判五年有期徒刑。不过，刑法第104条同时又规定，司法机关依据刑法103条立案，必须要由外国当局向德国政府提出相关立案要求、并由后者授权司法机关。</p>
+<p>
+默克尔同时还表示，刑法103条已经不合时宜。对该条款进行修订的立法草案已经形成，德国政府将力争推动该刑法修正案在本届议会立法任期内(即2017年联邦大选前)通过、并在2018年正式生效。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19191313/19163207" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19163207_401,00.jpg" alt="Screenshot Jan Böhmermann in ZDF Neo Magazin Royale rezitiert Gedicht über Erdogan"></a>
+
+</div> <p>
+在3月31日德国电视二台播出的"Neo Magazin Royal"中，主持人波默曼拿土耳其总统埃尔多安开涮。他读了一首饱含人身攻击这名总统的恶俗诗文，里面出现埃尔多安"对库尔德人和基督教徒拳打脚踢、同时看着儿童色情片"以及"变态、肮脏、恋兽癖" 等字眼。</p>
+<p>
+但波默曼事先强调这首诗是个"诽谤式批评"的典型例子，是"绝对不能播出"、"会惹来官司的"，他拿出来念是为了表明这才是"真正的诋毁和侮辱"，超越了讽刺的界限。这个噱头的背景是北德意志电视台（NDR）不久前的时政讽刺节目"Extra 3"播出了一首嘲讽埃尔多安的歌曲，批评他打压新闻自由、侵犯人权。土耳其对此大为震怒，德国驻安卡拉大使因此被土耳其外交部召见。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A2%AB%E5%91%8A%E5%BE%B7%E5%9B%BD%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%9A%82%E5%81%9C%E8%8A%82%E7%9B%AE/a-19179639" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">被告德国主持人暂停节目</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其总统埃尔多安将德国讽刺节目主持人波默曼告上法庭的次日，该节目宣布本周停播。而这名主持人目前已受到警方保护。 (12.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BE%AE%E8%BE%B1%E5%A4%96%E5%9B%BD%E9%A6%96%E8%84%91-%E5%BE%B7%E8%AE%BD%E5%88%BA%E8%8A%82%E7%9B%AE%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%9D%A2%E4%B8%B4%E5%AE%98%E5%8F%B8/a-19170957" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">侮辱外国首脑 德讽刺节目主持人面临官司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国一档电视讽刺节目对土耳其总统埃尔多安的贬损，再次引起土耳其方的震怒。这一次德国司法当局也行动起来，对节目主持人展开调查。 (07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E8%BF%99%E4%B8%AA%E6%81%AC%E4%B8%8D%E7%9F%A5%E8%80%BB%E7%9A%84%E5%AE%B6%E4%BC%99/a-19186135" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：“这个恬不知耻的家伙”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国电视二台讽刺节目（Neo Magazin Royal）主持人波默曼以一首恶俗诗引发国际纠纷，并使总理默克尔里外不是人。这不是一般人能做到的。专栏作者张丹红对他表示敬意。
+(14.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此后，默克尔与土耳其总理通电话，表示波默曼的恶俗诗是"恶意中伤"。而土耳其总统埃尔多安随后也分别以国家元首以及个人身份，要求德国当局追究波默曼的刑事责任。</p>
+<p>
+面临外界压力的波默曼则
+<a href="http://dw.com/zh/%E8%A2%AB%E5%91%8A%E5%BE%B7%E5%9B%BD%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%9A%82%E5%81%9C%E8%8A%82%E7%9B%AE/a-19179639">取消了本周的讽刺节目</a>"Neo Magazin Royal"。</p>
+<p>
+<b>难民危机 欧盟有求于土耳其</b></p>
+<p>
+目前，由于独特的地理位置，土耳其在难民危机中起到关键作用；欧盟希望土耳其能够有效地拦截中东难民前往欧洲。根据欧盟与土耳其达成的协议，土耳其已经从今年3月底起接纳从希腊遣返的难民；而每遣返一名非法难民，欧盟就将从土耳其的难民营中以合法途径接走一名叙利亚难民。</p>
+<p>
+按照计划，下周六(4月23日)，德国总理默克尔、欧洲理事会主席图斯克(Donald Tusk)等欧洲政要将共同对土耳其进行访问。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWW2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳总理赞邓，促中国继续开放</a>
 </h2>
 <p>
@@ -387,7 +459,7 @@ rechts
 LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWEf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济增速趋缓 问题依旧</a>
 </h2>
@@ -876,61 +948,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IVA6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国国会选举：朴槿惠执政党遭遇滑铁卢</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在总共300个席位中，新世界党得到122个席位，同上届相比损失35个席位。该党主席金武星已宣布引咎辞职。主要反对党民主党得以将席位扩展到123个。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E5%9B%BD%E4%BC%9A%E5%A4%A7%E9%80%89-%E5%88%9D%E6%AD%A5%E7%BB%93%E6%9E%9C%E5%87%BA%E4%BA%BA%E6%84%8F%E6%96%99/a-19185135" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国国会大选 初步结果出人意料</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国国会选举的初步结果显示，韩国总统朴槿惠的保守党可能将失去其在国会中的绝对多数优势。这一结果出人意料，可能影响到朴槿惠的未来计划。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B5%B0%E8%BF%91%E5%91%98%E5%B7%A5%E9%9B%86%E4%BD%93%E5%87%BA%E9%80%83%E7%9A%84%E6%9C%9D%E9%B2%9C%E9%A4%90%E5%8E%85/a-19184233" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">走近员工集体出逃的朝鲜餐厅</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上周有报道称，宁波一家朝鲜餐厅的13名朝鲜籍工作人员集体叛逃韩国。路透社记者专门前往这家餐厅所在的商业街去打探个究竟。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%BE%8E%E5%A5%B3%E8%84%B1%E5%8C%97%E8%80%85%E5%9C%A8%E4%BA%AC%E5%85%AC%E5%BC%80%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD/a-19144440" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜美女脱北者在京公开抨击中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，朝鲜“脱北者” 李晛瑞在北京公开抨击中国当局遣返逃离朝鲜的难民。对于一名脱北者而言，这是相当罕见的举动。韩国方面此前曾警告她切勿发表此公开言论。 (26.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-选举结果将直接对朴槿惠的经济改革政策产生影响。在她剩下的1年半的执政期内，一般认为，国家政治上停滞不前的可能性更大。韩国2017年举行总统大选，从本次议会选举产生的结果看，反对派在明年总统大选中获胜的机会大有提高。本次的公民投票率为58%，好于预期。</p>
-<p>
-对政府持批评观点的人认为，朴槿惠过于使用了"朝鲜牌"。投票几天前曝出13名朝鲜在华餐厅工作人员以及一名情报高官叛逃韩国的事件，但情报官员叛逃是2015年发生的。一般情况下，韩国机构对类似事件的处理总是小心翼翼，尽量沉默，此次的例外做法，是政府企图在大选前制造"制裁政策硕果累累"的舆论。</p>
-<p>
-不过，贯穿本次选举的核心议题都是内政方面的，尤其是经济政策。目前，韩国年轻人的失业率几乎达到上世纪九十年代末期亚洲金融危机时的水平，加上出口萎缩，贫富之间的鸿沟加深，国家财政已背上超过8600亿欧元的债务。</p>
-<p>
-韩国人口结构的发展趋势也让人对前景深怀忧虑。在经合组织内，韩国是婴儿出生率最低的国家，原因之一是怀孕雇员会系统性受到雇主的歧视。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
