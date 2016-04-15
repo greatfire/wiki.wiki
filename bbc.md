@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_uss_donald-cook_kerry_russia_jets" target="bbc-mirror">美国国务卿：“我们本可将俄战机击落”</a>
+</h2>
+<p>美国国务卿克里说，俄罗斯战机在波罗的海国际水域飞过美国一艘导弹驱逐舰，美国军方“本来有权将其击落”。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_us_china_arrest" target="bbc-mirror">美司法部起诉两名涉嫌窃取敏感技术华人</a>
 </h2>
 <p>美国司法部星期四（4月14日）发表声明，分别公布了涉及一名中国公民以及涉及一家中国公司和一名美籍华人的两起危害美国国家安全的案件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_south_korea_legislative_elections_reax" target="bbc-mirror">观察：韩国国会选举—— “朝小野大”</a>
 </h2>
 <p>韩国国会选举结果揭晓，原先被看好席次过半的执政党新世界党，意外惨败；两大在野党─共同民主党与国民的党，囊括国会300席中的161席，朴槿惠总统执政末期，韩国将呈现“朝小野大”局面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_hong_kong_tiananmen_museum_close" target="bbc-mirror">香港六四纪念馆将于今年九月前被迫关闭</a>
-</h2>
-<p>全世界首座以1989年北京天安门事件为主题的“六四纪念馆”将于今年9月前关闭。运营单位认为，闭馆是受到政治及资金因素影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
