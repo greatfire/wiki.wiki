@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_china_steel_gdp" target="bbc-mirror">视频：中国钢厂工人谈“失业”背后的生活危机</a>
+</h2>
+<p>BBC驻北京记者麦笛文（Stephen McDonnell）来到国丰钢铁抗议现场采访了失业工人，让他们谈谈“失业”背后的生活危机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_uss_donald_cook_russian_jets" target="bbc-mirror">视频：俄罗斯战机近距离接近美导弹驱逐舰</a>
+</h2>
+<p>美国官员说，两架俄罗斯苏-24战斗轰炸机星期一（4月11日）曾近距离飞过美国的一艘导弹驱逐舰超过十次。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_fraud_suspects" target="bbc-mirror">马来西亚逮捕52名涉电信诈骗的台湾人</a>
 </h2>
 <p>马来西亚警方逮捕的119名涉嫌电话诈骗的疑犯中包括52名台湾籍人士，台政府正试图协调要求将他们遣返至台湾。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>日本九州周四（4月14日）发生地震，导致至少九人死亡，逾250人受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_renminbi_yi_gang" target="bbc-mirror">中国央行副行长易纲：人民币汇率基本处于均衡合理水平</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>美国司法部星期四（4月14日）发表声明，分别公布了涉及一名中国公民以及涉及一家中国公司和一名美籍华人的两起危害美国国家安全的案件。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”适用大型企业而非中小企业</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_usa_philippines_south_china_sea" target="bbc-mirror">美国透露同菲律宾在南海罕见联合巡逻</a>
 </h2>
 <p>美国官员说，美国海军正在南海同菲律宾进行联合巡逻。美国很少同其盟国在南海进行联合巡逻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_ana_kenya_taiwan_china_deport" target="bbc-mirror">遣送电信诈骗案触动两岸的那条敏感神经</a>
-</h2>
-<p>肯尼亚也就是台湾所说的肯亚将数十名涉及电信诈骗案的台湾人遣送到中国，台湾方面的反应意味着什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
-</h2>
-<p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
