@@ -21,7 +21,7 @@
 </h2>
 <p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师疑因情感纠纷被杀</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国司法部星期四（4月14日）发表声明，分别公布了涉及一名中国公民以及涉及一家中国公司和一名美籍华人的两起危害美国国家安全的案件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_zhou_xiaochuan_washington_debt" target="bbc-mirror">周小川：“债转股”适用大型企业而非中小企业</a>
 </h2>
