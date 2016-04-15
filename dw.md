@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWjh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“这些数字当然不准确”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五，中国公布了2016年第一季度的经济增长数据，这引起德语媒体的纷纷关注。不过，《每日镜报》（Der Tagesspiegel）首先表达了对数据真实可靠性的怀疑。文章开篇带着讽刺的口吻写道："北京的国家统计局总是那么值得信任。周五上午10点整，和以往每次一样，该机构准时公布了最新经济增长数据。然而，不仅公布的时间，连公布的内容都是人们事先完全可以预料的：2016年第一季度6.7%的增长率与政府原先设定的目标分毫不差。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E8%B6%8B%E7%BC%93-%E9%97%AE%E9%A2%98%E4%BE%9D%E6%97%A7/a-19190157" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速趋缓 问题依旧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管中国第一季度经济增幅有所降低，但一些领域却出现了令人出乎意料的快速增长。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%89%E6%9C%88%E4%BB%BD%E5%87%BA%E5%8F%A3%E5%A2%9E%E5%B9%85%E8%BF%9C%E8%B6%85%E9%A2%84%E6%9C%9F/a-19183577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国三月份出口增幅远超预期</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国海关最新公布的3月份中国经济出口贸易额大幅增长，超出外界预期。分析人士指出，虽然季节性因素和政府的政策性助推起到了决定性作用，但短期内中国经济回暖的迹象已经明显。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F7%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%BE%88%E6%80%80%E7%96%91/a-18634035" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速7%？经济学家很怀疑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国的经济增长是否如北京政府宣称那般达到7%？西方经济学家质疑，中国实际GDP增速远低于官方数据。而央行在最新报告中表示，中国经济仍然面临下行压力。 (07.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E5%AE%B6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BD%AF%E7%9D%80%E9%99%86-gdp%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%8F%AF%E4%BF%A1/a-18790711" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专家：中国经济软着陆 GDP数据不可信</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年第三季度中国GDP增长幅度继续下滑，中国的经济增长速度再次成为全球关注的话题。一些业界人士担心这一趋势将持续下去，也有专家指出，中国经济正在软着陆。 (19.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>作者接着指出，尽管去年中国外贸总量骤降，股市连续动荡，人民币也倍受压力，但是国内生产总值增长率的变化始终维持稳定的步伐：去年四个季度分别是7.0%、7.0%、6.9%和6.8%，然后再到今年第一季度的6.7%。"这种极为平缓的减速过程放出的信号是：别慌，一切都在我们掌握之中，硬着陆不会发生。"</p>
+<p>
+越来越多的专家，包括中国经济学家，都已经不再相信官方的经济增长数据。而宏观经济研究者王福重则直接了当地对《每日镜报》表示："这些数字当然不准确。"文章援引这位知名财经评论员写道："去年中国的经济增长率应该是在5%左右，而不是官方宣称的6.9%--业界不少其他分析人士也认同这一估计。王福重认为，政府多年来一直在系统性地对统计数字进行'润色'。'如果经济状况不佳，政府也不希望公布糟糕的数据'。相反，在经济繁荣时期，为了不引起人们的过分激动和过高期望，当局还有可能会把增长率改低。"</p>
+<p>
+最大的问题在于，国家统计局是政府机构，肯定会不遗余力地完成高层下达的指标。"只有独立的研究机构才能够提供可靠的经济统计数据。"</p>
+<p>
+<b>中国经济"感冒"，世界也要"打个喷嚏"？</b></p>
+<p>
+既然官方统计数据不可信，那么为什么各国财经人士、媒体还是如此关注北京方面每次发布的经济增长率呢？《南德意志报》发表文章指出，中国经济的变革对于全世界的企业和政府来说具有重要意义："不计其数的国家对中国经济有很强的依赖性，德国就是其中之一：对于德国企业来说，中国已经是仅次于美、英、法的第四大贸易伙伴。德国的汽车公司向远东地区销售数以百万辆计算的汽车，众多德国中小企业也把自己的机械和设备出口到中国。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19192081/16268477" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16268477_404,00.jpg" alt="Elektroofen im Edelstahlwerk Shanghai im Baosteel" title="钢铁产业存在严重的产能过剩"></a>
+<p>钢铁产业存在严重的产能过剩</p>
+</div>
+<p>接下来作者指出了中国经济在尚可的统计数字背后存在的隐患："这个国家目前所面对的许多问题，是结构性的问题，并非一朝一夕可以解决。中国经济的迅速增长虽然带来了生活的日益富裕，但是在很多领域，中国的大型企业都出现了严重的产能过剩。仅仅在钢铁产业就有大约130万人面临失业，而在煤炭产业，至少也要削减50万个岗位。"</p>
+<p>
+而中国经济的疲软，逐渐走低的增长率数字，对于世界来说究竟意味着什么呢？《南德意志报》记者指出："中国经济走弱，对于那些原材料出口大国来说会造成格外惨痛的损失，比如巴西和俄罗斯。中国的高速经济增长也造成了石油和天然气市场需求的不断攀升。而前一段时间石油价格暴跌，中国经济疲软也至少是原因之一。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWfM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师葛永喜因评论“巴拿马文件”被短拘</a>
 </h2>
 <p>
@@ -867,46 +941,6 @@ rechts
 去年11月13日，巴黎多个场所几乎同时发生自杀性恐怖袭击，130人丧生。阿布德萨拉姆的一名兄弟也充当了其中的人肉炸弹。但阿布德萨拉姆本人却得以逃离法国回到比利时 ，4个月之后才被捉拿归案。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IV9I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府就融入政策达成共识</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦政府的一位代表向路透社表示，基民盟、基社盟和社民党领导人在联邦总理府就移民融入法的细节进行了磋商并达成一致。</p>
-<p>
-他表示，在联邦内政部长德迈齐埃（Thomas de Maizière）和劳动部长纳勒斯（Andrea Nahles）的主持下，谈判取得成功。两位部长应基民盟、基社盟和社民党主席的邀请参加了对融入法的讨论。社民党议会党团主席奥珀曼（ Thomas Oppermann）直接通过推特短消息证实联邦政府就移民融入法达成一致。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19185980/19015477" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19015477_404,00.jpg" alt="Deutschland Flüchtlinge aus Afghanistan in einem Flüchtlingsheim in Jena" title="德国难民营中的阿富汗难民"></a>
-<p>德国难民营中的阿富汗难民</p>
-</div> 
-<p>
-<b>"有扶助也有要求"</b></p>
-<p>
-联邦政府计划在3月24日在梅瑟贝格（Meseberg）举行的会议上就该草案做出决定。据称，该法将基于"有扶助也有要求"的原则。在融入措施遭到拒绝的情况下，将根据难民庇护法减少对难民的福利资助。</p>
-<p>
-根据移民融入法草案，当局有权对庇护申请者指定居住地点。"如果不遵守这一条件，将给肇事者带来明显的后果。"融入法还计划向难民提供10万个1欧元工作岗位。为了方便庇护申请者和获得容忍居留者进入劳动市场，对他们不再适用"国民优先"审核。迄今这些难民来德前3年中，只能在没有当地人和其他欧盟公民竞争的情况下才能获得就业岗位。此外今后难民也可以做临时工。</p>
-<p>
-<b>就安全计划达成共识</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19185980/19010548" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19010548_404,00.jpg" alt="Deutschland Bund Länder Spitzentreffen zur Flüchtlingskrise" title="德国执政联盟中的三个政党领导人就难民融入法达成共识"></a>
-<p>德国执政联盟中的三个政党领导人就难民融入法达成共识</p>
-</div>
-<p>联邦政府高层领导人还就一系列反恐措施达成一致。警方的调查权限将得到提高。例如为了防御发生危险，特别是在打击人口走私刑事犯罪方面，警方可以派遣便衣调查人员采取行动，而不是像迄今这样只能在发生犯罪事实之后。根据新的法律草案，德国将同一些重要国家进一步密切反恐合作。</p>
-<p>
-德国执政联盟中的基民盟主席、联邦总理默克尔，基社盟主席瑟霍费尔和社民党主席加布里尔定于周四中午举行新闻发布会，公布对移民融入法的讨论结果。</p>
 
 </p>
 <p>
