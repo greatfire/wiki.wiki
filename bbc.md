@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_kumamoto_earthquakes" target="bbc-mirror">日本九州地震：至少九人死亡</a>
+</h2>
+<p>日本九州周四（4月14日）发生地震，导致至少九人死亡，逾250人受伤。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_renminbi_yi_gang" target="bbc-mirror">中国央行副行长易纲：人民币汇率基本处于均衡合理水平</a>
 </h2>
 <p>中国人民银行副行长易纲周四（4月14日）在华盛顿智库布鲁金斯学会表示，人民币汇率目前处于合理水平，他有信心人民币汇率可以继续保持相对稳定。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160414_china_usa_human_rights" target="bbc-mirror">中国发表报告列举美国不良人权纪录</a>
 </h2>
 <p>美国国务院发表了年度人权报告对中国的人权状况作出谴责，次日（14日）中国也发布报告批驳美国的人权状况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160414_coc_china_football_dream" target="bbc-mirror">大家谈中国：无问责、缺监督，中国足球发展规划怎落实？</a>
-</h2>
-<p>有规划比没有规划好，但若规划实现不了怎么办？中国足球不缺规划，而缺执行和落实。多年来，口号、目标喊得震天响，基本上都没有实现。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
