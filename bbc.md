@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_dancing_gorrila" target="bbc-mirror">视频：英国莱斯特郡动物园“跳舞”的大猩猩</a>
+</h2>
+<p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_chinese_lawyer_detained" target="bbc-mirror">维权律师葛永喜“因巴拿马文件”被警方带走</a>
+</h2>
+<p>中国维权律师葛永喜在广州被警察从家中带走，据称这可能与他在社交网站推特上发表的评论“巴拿马文件”的帖子有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
 </h2>
 <p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160414_uk_powys_mum_ban_cyanide_hitler_names" target="bbc-mirror">英国法官禁止母亲给女婴起希特勒毒药名</a>
 </h2>
 <p>不过这名母亲辩称，“氰化物”与花朵和植物有关，且“杀死了希特勒和戈培尔，我倒是认为这是一件好事。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_microsoft_us_government_suing" target="bbc-mirror">微软因政府获取个人信息纠纷起诉美国政府</a>
-</h2>
-<p>微软公司说，美国政府在获取包括电子邮件在内的个人信息过程中要求互联网服务商为此保守秘密，这已成常态，非常过分，微软要求法庭解决这个问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_world_germany_trafficking_brothel_raid" target="bbc-mirror">疑涉人口贩卖 九百警力突袭柏林大型妓院</a>
-</h2>
-<p>此前几个月，德国警方调查了这家名为Artemis的妓院。这是德国最大的妓院之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

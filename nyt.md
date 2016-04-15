@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160415/t15lin/" target="nyt-mirror">粉丝的控诉：那些年林书豪遭遇的恶意犯规</a>
+</h2>
+<p>脸部被重击、流血、摔倒……一名粉丝将林书豪近年来遭遇恶意犯规的片段剪成视频，迅速吸引百万点击，引发了关于NBA判罚公平性的质疑，并激起有关种族偏见的讨论。                Chuck Burton/Associated Press                对手与裁判员对待林书豪的方式引发其粉丝不满。                                    Mark J. Terrill/Associated Press                    1月9日，在被韦斯利·约翰逊撞击后，林书豪鼻子流血，但是裁判没有吹罚犯规。               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160415/c15hongmuseum/" target="nyt-mirror">香港六四纪念馆将被迫关闭迁址</a>
 </h2>
 <p>建立纪念馆的支联会称大厦所有者出于政治原因，通过诉讼、骚扰大陆参观者等手段打压该馆，他们被迫将在八九月闭馆，另觅新址。纪念馆三分之一的参观者来自大陆。                Philippe Lopez/Agence France-Presse — Getty Images                一位参观者经过一处在香港六四纪念馆中的展览。                香港——纪念1989年天安门抗议运动的唯一一家博物馆，在香港一座办公楼五层开馆两年后，预计将于今年闭馆。六四纪念馆的组织者说，他们正在努力寻找新馆址。这个面积为80平米的纪念馆位于拥挤的尖沙咀购物旅游区，其中的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14train/" target="nyt-mirror">德国致命火车相撞事故调查：调度员一直在玩手机</a>
 </h2>
 <p>德国巴伐利亚州2月发生的火车相撞事故造成了11人死亡。调查显示，该事故很可能是由于铁路调度员玩忽职守造成的。因为直到事故快发生时，他一直在手机上玩游戏。                Peter Kneffel/Deutsche Presse-Agentur, via Agence France-Presse — Getty Images                今年2月，德国巴特艾布灵附近发生一起铁路事故，造成11人死亡，80人受伤，其中部分人伤势严重。                柏林——据州检察官称，德国巴伐利亚州2月9日发生的两列火车相撞并造成人员伤亡的事故，似乎是一名铁路调度...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14panama/" target="nyt-mirror">巴拿马当局搜查涉文件泄密律师事务所</a>
-</h2>
-<p>巴拿马当局搜查了莫萨克-冯塞卡律师事务所的办公室，寻找其可能从事“违法活动”的证据。该律所创始人坚称自身清白。巴拿马总统称将审查本国金融活动。                Arnulfo Franco/Associated Press                巴拿马城，警方人员站在莫萨克-冯塞卡律师事务所的外部， 一项针对办公室的突击搜查周二开始。                 墨西哥城——官员周三表示，巴拿马当局搜查了莫萨克-冯塞卡(Mossack Fonseca)律师事务所的办公场所，并用了至少16个小时梳理该公司的文件，寻找其可能从事“违法活动”的证据。该律所是本月发生的大量文...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
