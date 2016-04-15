@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWJk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲五国施压 促巴拿马打击避税洗钱</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)上述欧洲五国的财长是在国际货币基金组织年会即将召开前提出该倡议的。同时，他们还正在G20集团内寻求更多的支持。国际货币基金组织总裁拉加德(Christine Lagarde)已经对欧洲五国的该倡议表示欢迎。</p>
+<p>
+五国财长希望能够在所有国家的公司登记内容中，公开空壳公司、信托基金等背后的操纵者以及受益者。他们还希望，各国之间能够交换相关信息，从而对这些空壳公司的实际受益人进行征税。2014年，已经有 98个国家达成一致，就税务数据建立自动交换机制。不过美国以及一些小国并没有加入该协议。</p>
+<p>
+两周前，多国记者联手公布了调查，指出在中美洲小国巴拿马存在20多万空壳公司，其背后受益人包括全球商界巨头、多国政要。现在，据国际经合组织(OECD)秘书长古里亚(Angel Guria)透露，巴拿马已经决定今后与别国交换税务数据。古里亚说，这将是"正确的一步"。不过，对于巴拿马而言，这也将意味着许多金融业务就此告别巴拿马。按照计划，税务信息的交换工作2017年就将启动。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190472/19190002" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19190002_401,00.jpg" alt="Washington Schäuble Osborne, Sapin de Guindos Lagarde" title="从左至右依次为：英国财政大臣奥斯本、德国财长朔伊布勒、法国财长萨潘、西班牙经济部长德金多斯、国际货币基金组织总裁拉加德。"></a>
+<p>从左至右依次为：英国财政大臣奥斯本、德国财长朔伊布勒、法国财长萨潘、西班牙经济部长德金多斯、国际货币基金组织总裁拉加德。</p>
+</div> 
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%8F%AD%E5%BC%80%E9%A6%99%E6%B8%AF%E7%81%B0%E8%89%B2%E9%87%91%E8%9E%8D%E5%9C%B0%E5%B8%A6/a-19185917" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”揭开香港灰色金融地带</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据香港《南华早报》报道，莫萨克•冯赛卡律师事务所30%的业务来自于中国客户，而该事务所最忙碌的办公室就在香港。 (14.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%9D%8E%E5%98%89%E8%AF%9A%E6%A6%9C%E4%B8%8A%E6%9C%89%E5%90%8D/a-19182936" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”李嘉诚“榜上有名”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据澳大利亚ABC电视台报道，香港首富李嘉诚也是“巴拿马文件”所涉及的莫萨克•冯赛卡律师事务所的客户。据报道，长江基建通过该事务所在香港的办公室，在巴拿马和英属维京群岛开设了一系列子公司。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AD%A6%E6%96%B9%E7%AA%81%E5%87%BB%E6%90%9C%E6%9F%A5%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%B6%89%E6%A1%88%E5%BE%8B%E6%89%80/a-19182715" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">警方突击搜查“巴拿马文件”涉案律所</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”涉案律所莫萨克•冯赛卡（Mossack Fonseca）又遇到新的大麻烦。当地检察机关对该公司的总部进行了突击搜查。据称，搜查的目的也是寻找有组织犯罪的迹象。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%AB%98%E5%B1%82%E9%A6%96%E6%AC%A1%E5%AF%B9%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A1%A8%E6%80%81/a-19175020" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国高层首次对"巴拿马文件"表态</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>外交部长王毅是首位针对"巴拿马文件"公开表态的中国政府高层领导人。在与德国外长施泰因迈尔共同面对国际媒体的记者时，王毅表示中国政府已经看到了"巴拿马文件"所透露和澄清的信息，有意弄清事实真相。 (08.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+<b>欧洲五国拟树立标杆</b></p>
+<p>
+德国、英国、法国、意大利以及西班牙这五个欧洲国家则希望能够先行一步，打击避税天堂、切断非法资金流动。德国财长朔伊布勒(Wolfgang Schäuble)强调，应当利用眼下由"巴拿马文件"促成的有利时机，达成全球性的方案。英国财政大臣奥斯本(George Osborne)则说："对于那些将应缴税款藏在黑暗角落的人，这将是一次重击。"奥斯本还强调了国际合作的重要性，认为没有任何一个国家能够单独完成此项任务。法国财政萨潘(Michel Sapin)则要求对拒绝参与国际税务合作的国家进行制裁，从而推动税务透明化。</p>
+<p>
+本年度的G20集团轮值主席国是中国。欧洲五国财长也向中国政府致函，强调此项倡议的重要意义。他们希望，明年德国担任G20轮值主席国时，能够就全球税务合作达成决定，落实此项倡议。而现在，欧洲五国将争取首先落实该倡议，从而为全球各国树立一个榜样。</p>
+<p>
+值得一提的是，欧洲五国财长的倡议中，还要求将不予合作的国家列入黑名单，从而限制别国与这些"黑名单"国家的相关业务往来。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古共"七大"   经济改革为重点</a>
 </h2>
 <p>
@@ -70,7 +144,7 @@ rechts
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWHz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本九州地震已造成9人死亡</a>
 </h2>
@@ -222,7 +296,7 @@ LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWAu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林最大妓院遭千名警员突击检查</a>
 </h2>
@@ -776,27 +850,6 @@ rechts
 2006年之前，德国在于利希设有核研究反应堆。但经过1998年和2006年两次调整，反应堆停止了工作，现在那里还储藏一些核废料。</p>
 <p>
 去年11月13日，巴黎多个场所几乎同时发生自杀性恐怖袭击，130人丧生。阿布德萨拉姆的一名兄弟也充当了其中的人肉炸弹。但阿布德萨拉姆本人却得以逃离法国回到比利时 ，4个月之后才被捉拿归案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IV5t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎恐袭主嫌藏有德国核研究中心照片</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）去年巴黎恐怖袭击血案的主要嫌犯之一阿布德萨拉姆（Salah Abdeslam）被捕后，警方在其住宅里发现了有关德国于利希（Jülich）科研中心的资料。今年3月，阿布德萨拉姆在布鲁塞尔的莫伦贝克区（(Molenbeek）落网。</p>
-<p>
-据德国媒体引述联邦议会监督委员会成员报道，警方在阿布德萨拉姆的住宅里发现了大量从互联网里下载并复印的图片，其中包括于利希核研究中心主任马克瓦特（Wolfgang Marquardt）的照片。今年3月底，德国联邦宪法保护局局长马森（Hans-Georg Maaßen）逐个同联邦议会监督委员会的成员进行了单独交谈，但不清楚的是，马森是否将这一情报向总理府以及内政部作过汇报。</p>
-<p>
-到目前为止，总理府和联邦内政部都表示对此不知情。但联邦议院监督委员会的数名成员都证实了马森的确同他们进行过单独会谈。</p>
-<p>
-2006年之前，德国在于利希设有核研究反应堆。但经过1998年和2006年两次调整，反应堆停止了工作，现在那里还储藏一些核废料。</p>
-<p>
-去年11月13日，巴黎多个场所几乎同时发生自杀性恐怖袭击，130人丧生。阿布德萨拉姆的一名兄弟也充当了其中的人肉炸弹。但阿布德萨拉姆本人却得以逃离法国回到比利时 ，4个月之后才被捉拿归案。</p>
-
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 

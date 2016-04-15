@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师&quot;因情感纠纷&quot;被杀</a>
+</h2>
+<p>深圳南山警方周五（4月15日）在官方微博上公布，香港理工大学英籍导师鲍尔（Hilary Bower）的谋杀案，已拘捕三名疑犯，其中包括死者的同居女友徐某。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_nkorea_missile_test_fail" target="bbc-mirror">美韩称朝鲜最新导弹试射“失败”</a>
 </h2>
 <p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_canada_euthanasia" target="bbc-mirror">加拿大安乐死新法案把外国人排除在外</a>
 </h2>
 <p>这项即将由议会讨论和表决的法案规定，享受“安乐死”的只能是加拿大公民，这为外国人专门到加拿大自杀关上了大门。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160414_japan_kumamoto_quake" target="bbc-mirror">日本官员称南部强震令数栋房屋倒塌</a>
-</h2>
-<p>日本内阁官房长官菅义伟说，南部熊本地区的地震造成数栋房屋倒塌，首相安倍晋三指示尽速掌握任何灾情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
