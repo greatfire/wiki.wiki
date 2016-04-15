@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160415/c15liang/" target="nyt-mirror">彼得·梁案“诡异插曲”结束，将按原判决量刑</a>
+</h2>
+<p>经过两日的聆讯，该案主审法官判定，一名此前被怀疑说谎的陪审员并无不当行为。法官拒绝了撤销对彼得·梁定罪的动议，对梁的量刑结果将于下周二宣布。                Karsten Moran for The New York Times                前纽约警员彼得·梁周四在布鲁克林的纽约州最高法院。一名法官判定，针对他过失杀人的定罪有效。                                    Karsten Moran for The New York Times                    被告辩护律师指控现年62岁的陪审员迈克尔·巴尔加斯...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160415/t15lakers/" target="nyt-mirror">光荣科比，完美谢幕</a>
 </h2>
 <p>这是科比·布莱恩特的第六个单场60分，也是他职业生涯的最后一次60分。洛杉矶斯台普斯中心的紫色和黄色与球迷，他曾经的队友和对手一起见证了他找到魔法和最终告别。                Harry How/Getty Images                周三，洛杉矶斯台普斯中心，科比·布莱恩特在他的最后一场NBA比赛中砍下60分后进行庆祝。                                    Harry How/Getty Images                    周三，比赛中的第四节，科比跳起投篮以对抗爵士队的杰夫·威西。               ...</p>
@@ -98,7 +104,7 @@
 </h2>
 <p>中国官方宣布将指控涉案者电信诈骗罪，此举加剧了台方愤怒。大陆与台湾此前一直保持刑事司法合作，遣返对方涉案人员；分析称中国改变策略意在警告蔡英文。                Yin Gang/Xinhua, via Associated Press                周三，被指控犯有电信诈骗罪的台湾人抵达北京。他们戴着手铐，肯尼亚警察强制将他们送上了飞机。                 中国政府周三宣布，从肯尼亚被遣送回中国的多名台湾公民，将遭到电信诈骗罪名指控，尽管他们在肯尼亚因同样的罪名被起诉时，该国法院已经在本月初宣判他们无罪。台湾已经被外交战激怒，此举更是火上浇油。他们...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160414/c14rattner/" target="nyt-mirror">共和党造就了特朗普</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160413/c13taiwan/" target="nyt-mirror">台湾否认涉美国海军军官间谍案</a>
 </h2>
 <p>一名台湾裔美国海军少校涉嫌向其中国女友泄露保密信息，可能被诉以间谍罪。台湾军方否认与该案有任何关联。中国对此未予置评。有分析称中国可能利用台湾展开间谍活动。                Ritchie B. Tongo/European Pressphoto Agency                台湾军舰上飘扬的台湾旗帜。近几十年来，美国发现的涉台情报活动案例非常少。                                    Sarah Murphy/US NAVY, via Associated Press                    海军少校爱德华·C·林是一...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160413/t13starshot/" target="nyt-mirror">打造一支袖珍太空舰队，飞向“三体”世界</a>
-</h2>
-<p>一个由霍金、扎克伯格和俄罗斯富豪领衔的太空项目宣布了他们的星际旅行计划：发射只有iPhone那么大的飞船，探索4.37光年外的半人马座阿尔法星系。                European Southern Observatory                距离地球最近的恒星系统半人马座阿尔法星系。亿万富翁尤里·米尔纳牵头的一个项目希望能将一大群微型探测器送进该星系。                                    Karsten Moran for The New York Times                    周二，尤里·米尔纳（左）与史蒂芬·霍...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
