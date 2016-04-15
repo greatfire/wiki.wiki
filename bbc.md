@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_chinese_racist" target="bbc-mirror">悉尼大学华裔教员公开辱华惹争议</a>
+</h2>
+<p>澳大利亚籍华裔教员吴维在微博上发表歧视中国和中国学生的言论，引发多方关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_video_uk_eu" target="bbc-mirror">视频：英国欧盟去留公投小常识</a>
 </h2>
 <p>英国欧盟去留公投小常识</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>马来西亚警方逮捕的119名涉嫌电话诈骗的疑犯中包括52名台湾籍人士，台政府正试图协调要求将他们遣返至台湾。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_pm_visit_china" target="bbc-mirror">澳大利亚新总理首次访华避谈南海</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>中国人民银行副行长易纲周四（4月14日）在华盛顿智库布鲁金斯学会表示，人民币汇率目前处于合理水平，他有信心人民币汇率可以继续保持相对稳定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160415_china_economy_gdp" target="bbc-mirror">中国一季度经济增速降至6.7% 房地产投资反弹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_uss_donald-cook_kerry_russia_jets" target="bbc-mirror">美国国务卿：“我们本可将俄战机击落”</a>
 </h2>
 <p>美国国务卿克里说，俄罗斯战机在波罗的海国际水域飞过美国一艘导弹驱逐舰，美国军方“本来有权将其击落”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_china_defense_ministry_us-philippine" target="bbc-mirror">中国国防部：美菲联合军演体现“冷战思维”</a>
-</h2>
-<p>中国国防部新闻局回应美国透露将与菲律宾在中国南海进行联合巡航的消息时，批评美菲的行动不利于南海的和平稳定，将高度关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
