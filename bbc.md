@@ -81,7 +81,7 @@
 </h2>
 <p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160415_press_review" target="bbc-mirror">英媒：中国内衣名镇面临挑战</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国维权律师葛永喜在广州被警察从家中带走，据称这可能与他在社交网站推特上发表的评论“巴拿马文件”的帖子有关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
 </h2>
