@@ -21,7 +21,7 @@
 </h2>
 <p>由教皇带往梵蒂冈的12名叙利亚难民来自于3个穆斯林家庭，包括6名儿童，他们的家在叙利亚战争中被炸毁。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_tiawan_deportation_china_reaction" target="bbc-mirror">中国批评台湾立即释放遭遣返诈骗嫌疑人</a>
 </h2>

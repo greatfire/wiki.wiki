@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IX1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济神话之真实的谎言</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国国家统计局公布今年第一季度经济增长数据之后，美国经济学家鲍尔丁（Christopher Balding）就在推特上发文指出，中国的GDP增长数据这么的稳定，简直令人称奇。《南德意志报》（SZ）发表文章，介绍了这位美国学术界的"中国通"是如何看待中国经济状况的。"从2009年起，他（鲍尔丁）在北京大学汇丰商学院任教，北大是中国最具影响的高等学府之一，尽管如此，他仍然是中国经济政策最激烈的批评者之一。"作者接着援引了鲍尔丁对最新公布的经济数据的看法：中央政府设定的每年至少6.5%的增长指标，在这位学者看来是不可能完成的任务。"我认为现在的增长率应该在2%到4%之间"，他说。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E8%B6%8B%E7%BC%93-%E9%97%AE%E9%A2%98%E4%BE%9D%E6%97%A7/a-19190157" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速趋缓 问题依旧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管中国第一季度经济增幅有所降低，但一些领域却出现了令人出乎意料的快速增长。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E7%BB%8F%E6%B5%8E%E4%B8%8B%E8%A1%8C%E4%B8%8E%E6%94%BF%E6%B2%BB%E9%9B%86%E6%9D%83%E7%9A%84%E5%8F%8C%E9%87%8D%E5%8E%8B%E5%8A%9B/a-19120545" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：经济下行与政治集权的双重压力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周三（3月16日）闭幕的中国十二届人大四次会议批准了为中国经济和社会发展确定主要目标的“十三五”规划纲要。中国总理李克强会见中外记者时虽承认经济”下行的压力确实在持续加大”，但仍对中国经济完成既定目标表示信心。曾在清华大学政治系任教的自由学者吴强对此作出分析。 (16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AF%8C%E4%BA%BA%E6%88%90%E6%BE%B3%E6%B4%B2%E5%A4%A7%E9%A2%9D%E6%8A%95%E8%B5%84%E7%A7%BB%E6%B0%91%E4%B8%BB%E5%8A%9B%E5%86%9B/a-17407398" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国富人成澳洲大额投资移民主力军</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>港媒报道，澳大利亚新推出的一项吸引大额投资者的移民计划，实施首年，有91%的申请者为中国富人。不久前的一份报告也指，三成中国超级富豪已移民。 (04.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国的统计数据真的这么不可靠吗？文章继续写道，鲍尔丁也是因为被学生问自己是否相信官方数据之后，才开始进行相关的研究，他认为大量数据都是被操纵的。"有些地方政府故意美化其国有企业的业绩，以博得北京的青睐；而另一些则会隐瞒原本不错的数据，为的是得到国家的财政补助。所有人都在互相欺骗。"</p>
+<p>
+"连中国总理李克强自己都不相信这些增长数据，2007年他对一些美国外交官透露，自己更愿意去看另外三个数据：能源消耗量、贷款发放量和铁路货运量。当2010年美国使馆的文件曝光之后，以这位经济学博士命名的克强指数就问世了。目前克强指数明显低于官方的增长数据。"</p>
+<p>
+<b>可怕的真相</b></p>
+<p>
+最近，鲍尔丁在对官方"数据谎言"辨别真伪的过程中还发现了一个惊人的漏洞："如果看一看中国海关贸易数据，再和银行的境外转帐交易进行比较的话，就会发现一个巨大的差异。海关统计的进口货物总价值，远远低于转移到境外的资金数额。根据鲍尔丁的估算，在过去的12个月里，大约有5000亿美元流出了人民共和国。这应该是全球最大的资本外逃。"</p>
+<p>
+《南德意志报》的记者接着分析道，按照法律规定，每人每年可以带出中国国境的现金最多只有5万美金，因此许多试图将资产转移到国外的中国中产阶层，就从进口处贸易中寻找漏洞："他们成立贸易公司，比如一家小公司，虽然订单上进口的商品总价值是200万美元，但是真正运进中国的只有价值100万的商品，余下的100万就被存在了国外的帐户上。"而对于这样的障眼法，当局是很难监控的。鲍尔丁认为，这一资本外流的趋势是无法遏制的。"（中国的）政府官员称，资本外流的仅仅是因为目前的经济状况。……但我们看到的，却是一场针对北京的信任度投票。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19193210/18207898" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18207898_404,00.jpg" alt="China Geisterstadt Rushan city 01/2014" title="在中国，像这样大片住宅楼空置的“鬼城”并不少见"></a>
+<p>在中国，像这样大片住宅楼空置的“鬼城”并不少见</p>
+</div>
+<p>《新苏黎士报》（NZ）也对中国"看起来很美"的官方数据之后隐藏的问题提出担忧。该报评论文章写道："经济复苏背后的推动力来自国家，是中国政府采取强有力的措施来扶植经济。因此，中国那些常常是出于亏损状态下的国有企业在今年第一季度的投资总额竟然比2015年同期增长了23%以上。换个角度来讲，这也意味着这些原本就债台高筑的国企，如今所背负的债务负担更重了。相应地，银行所面临的呆账坏账比例也会继续上升。"</p>
+<p>
+此外，房地产业也报告了看似积极的数据。3月份抵押贷款总额上升了6390亿元人民币，新住宅的建设也在继续火热进行。文章记者笔锋一转指出："然而在中国已经部分发生饱和的房地产市场，继续加大投资是否还有必要，就是另外一个问题了。总而言之，北京继续延续其对经济进行大力干预的作风。但是未来当政者必须要展示出有别于这种自上而下的控制手法的经济能力，因为这条道路迟早要走近死胡同，不管你愿意还是不愿意。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWXJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">讽刺电视节目主持人波默曼暂别电视</a>
 </h2>
 <p>
@@ -389,7 +455,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWsZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">太阳花学运团体抗议民进党立场摇摆</a>
 </h2>
@@ -1032,52 +1098,6 @@ rechts
 日本是世界上地震灾害发生最为频繁的国家。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IVIQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访科隆艺术展总裁：我们会继续发展</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国之声：艺术品买卖是一直都存在的贸易方式。不过，五十年前刚刚建立艺术品交易市场的主意在当时仍然是非常不同寻常的。 艺术博览会是不是改变了我们对艺术的态度呢？今天我们是不是把艺术当成一种商品了呢？</p>
-<p>
-达尼尔·胡格：又是又不是。艺术博览会将艺术大众化了，通过博览会能够使更多的人对购买艺术品产生了兴趣。科隆艺术展同卡塞尔文献展一样，都是大型的艺术盛会，都会吸引大量的人来参观。科隆艺术展为现代艺术提供平台，画廊和活着的艺术家都来参展。这一做法彻底改变了艺术市场。</p>
-<p>
-德国之声：科隆艺术展的历史充满了波折，都有哪些重大事件呢？</p>
-<p>
-达尼尔·胡格：大事太多了。其中之一应当是1970年，柏林艺术品商维纳·布劳克以11万马克出售了博伊斯Joseph Beuys的装置艺术《狼群》。这是当时德国在世艺术家作品售价的记录。相比之下，同一时期美国流行艺术家利希滕施泰因（Roy Lichtenstein)的绘画作品可以买到10万马克。德国艺术品的售价明显偏低。还有就是2007年雅尼斯·库耐利斯的装置艺术《12匹轻骑》，这是对1969年的再现，艺术家将真马带到了展会上。1976年玛丽娜·亚巴拉莫维奇和乌莱的装置艺术也是一个高潮。科隆艺术展的历史上有过很多次高潮和轰动事件。我们现在出了一本很好的书，讲的就是科隆艺术展的历史。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19186546/16753830" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16753830_404,00.jpg" alt="Art Cologne 2013 Direktor Daniel Hug" title="科隆艺术展总裁胡格"></a>
-<p>科隆艺术展总裁胡格</p>
-</div> 
-<p>
-德国之声：科隆艺术展经历过那些困难呢？</p>
-<p>
-达尼尔·胡格：科隆艺术展是艺术市场兴盛和衰败的反映。艺术平市场疲软的时候，科隆展会也不景气。科隆艺术展经历过一系列的危机，许多危机接踵而至。七十年代末，甚至曾经考虑过停办的可能性。当时，科隆艺术展一蹶不振，情况很不好。进入公元两千年后，科隆艺术展也曾遇到困难，因为伦敦和迈阿密也突然办起了艺术展。不过，近来科隆艺术展的情况又恢复正常了。</p>
-<p>
-德国之声：以前艺术商和画廊老板是举办艺术展的主要推动力，而现在展会管理公司操控着展会的一切。这种专业化发展，或者说商业化发展，对展会本身有好处吗？</p>
-<p>
-达尼尔·胡格：由专业的展会管理公司承办艺术展，这种现象很早以前就有了。由专业公司承办会给展会本身带来很多好处。参展商租赁展台的费用会降低。服务设施更加完备。专业化发展是一个总体趋势，一些新生的，由画廊主办的展会也在朝这一方向发展。</p>
-<p>
-德国之声：在科隆艺术展上，也常常会涉及文化政策问题，比如艺术品交易，税务问题以及文化艺术品的保护等等。今年是科隆艺术展成立五十周年庆典，今年也会涉及这些问题吗？</p>
-<p>
-达尼尔·胡格：是的，新的文化艺术品保护法也将是今年的重要话题，尤其对那些从事战后艺术品和古典现代艺术品交易的商家和画廊来说。我个人对文化艺术品保护法持反对意见。因为这些画廊所作的工作，正是对那些被遗忘的艺术家进行重新发现和发掘。对这些艺术家进行营销是非常重要的，这有利于提升这些艺术家的地位。当一个艺术及的作品达到一个相当高的价格水平后，允许将他的作品出售到国外，比如出售给美国的一些博物馆本来是理所当然的事情。但新的法律堵住了销售渠道，总之这项法律带来了很多问题，应该对此进行思考。</p>
-<p>
-德国之声：很多其他地方的艺术展已经超过了科隆艺术展。那些有钱的艺术品收藏家更愿意光顾巴塞尔，香港或者迈阿密的展会。作为科隆艺术展的总裁，您还为科隆艺术展感到自豪吗?</p>
-<p>
-达尼尔·胡格：（笑）我更愿意这么说，是的，自从科隆1967年开办艺术展以来，是出现了一些新的展会：巴塞尔艺术展，巴黎国际现代艺术博览会，马德里Arcor展，伦敦的《冰冻》艺术展以及迈阿密的展会等等。总是会有新的展会出现，旧的展会关门。展会的平均寿命是10到15年，然后很多展会就消失了。芝加哥艺术展在长达20年的时间里，一直是美国最重要的艺术展，但后来却无法维持下去了。德国也曾经有过一段时间的柏林艺术展。但科隆艺术展一直得以生存，我们也会生存下去。从质量层面看，能和我们相提并论的展会并不多。依我看来，在现代艺术，古典现代派以及战后艺术领域，科隆艺术展在全球范围内属于前五名。今年展会的情况也是出乎意料的好。</p>
-<p>
-<i>达尼尔·克劳德·胡格（</i><i>Daniel Claude Hug</i><i>）是美国艺术品商人，2008年起担任科隆艺术展总裁。</i></p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-<p>
-LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
