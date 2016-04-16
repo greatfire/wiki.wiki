@@ -52,7 +52,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IX5A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">熊本二次强震致多死 救援人员“与时间赛跑”</a>
 </h2>
@@ -101,7 +101,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IX1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济神话之真实的谎言</a>
 </h2>
