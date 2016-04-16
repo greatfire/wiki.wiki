@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWt4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙反对派愿与阿萨德政权开展有限合作</a>
 </h2>
@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITKC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">存在性别歧视内容的广告将在德国被禁</a>
 </h2>
