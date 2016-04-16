@@ -80,7 +80,7 @@
 </h2>
 <p>这是科比·布莱恩特的第六个单场60分，也是他职业生涯的最后一次60分。洛杉矶斯台普斯中心的紫色和黄色与球迷，他曾经的队友和对手一起见证了他找到魔法和最终告别。                Harry How/Getty Images                周三，洛杉矶斯台普斯中心，科比·布莱恩特在他的最后一场NBA比赛中砍下60分后进行庆祝。                                    Harry How/Getty Images                    周三，比赛中的第四节，科比跳起投篮以对抗爵士队的杰夫·威西。               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160415/c15letter/" target="nyt-mirror">在非洲，“巴拿马文件”不是新闻</a>
 </h2>

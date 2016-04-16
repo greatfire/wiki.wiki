@@ -69,7 +69,7 @@
 据透露，贾法里在会谈中回避了叙利亚政权变革的问题，而只是就谈判框架文件的修订提出了一些建议。阿萨德政权圈内人士则透露，阿萨德的立场"不容讨论。"</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUh2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“德国制造”问题商品超过“中国制造”</a>
 </h2>
@@ -226,7 +226,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWjh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“这些数字当然不准确”</a>
 </h2>
@@ -912,7 +912,7 @@ Artemis的网站上提供9种语言服务，其中包括中文。</p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IW7B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国称中国同意取消七大行业的出口补贴</a>
 </h2>
