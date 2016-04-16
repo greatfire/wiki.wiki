@@ -62,7 +62,7 @@
 </h2>
 <p>美国国防部长表示，由于中国不断在南海扩张势力，美菲两国海军上月已开始进行联合海上巡逻，并将很快在南海开展空中军事行动。美国将在菲律宾基地部署空军及直升机。                Francis R. Malasig/European Pressphoto Agency                周四，美国海军参加了在菲律宾的联合军演。                马尼拉——美国国防部长阿什顿·B·卡特(Ashton B. Carter)周四在这里访问时说，菲律宾和美国的军队已于上月开始在南中国海进行联合海上巡逻，并很快将在这个区域展开空中操作。联合海军巡逻的协议是在今年1月在华盛...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160415/t15spotlight/" target="nyt-mirror">马岩松：中国的仿白宫建筑代表着糟糕的品味</a>
 </h2>
