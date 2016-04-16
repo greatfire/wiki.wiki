@@ -51,7 +51,7 @@
 </h2>
 <p>各国财政官员呼吁，要求各国当局公开离岸空壳公司背后的真正拥有者。同时将那些在信息共享问题上不合作的避税天堂列入黑名单。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_costa_rica_metro_joint_plants_suspend" target="bbc-mirror">哥斯达黎加单方中止与中国合建炼油厂计划</a>
 </h2>
@@ -72,6 +72,12 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">美国大选：华尔街会成希拉里的包袱吗?</a>
+</h2>
+<p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">国际纵横：华尔街会成希拉里的包袱吗?</a>
 </h2>
 <p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_video_uk_eu" target="bbc-mirror">视频：英国欧盟去留公投小常识</a>
 </h2>
 <p>英国欧盟去留公投小常识</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160415_coc_china_regularly_inspect" target="bbc-mirror">大家谈中国：巡视“回头看”必须常态化</a>
-</h2>
-<p>改革进入深水区、攻坚期，只有发挥巡视这把“利剑”作用。利剑高悬、震慑常在，巡视监督永远在路上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
