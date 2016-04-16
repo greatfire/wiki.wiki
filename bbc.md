@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_brazil_rousseff" target="bbc-mirror">巴西总统罗塞夫：弹劾支持者“保护腐败”</a>
+</h2>
+<p>巴西总统迪尔玛·罗塞夫指责支持弹劾她的人谴责无辜者以保护贪腐。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160416_william_kate_taj_india" target="bbc-mirror">剑桥公爵夫妇在印度泰姬陵前留影</a>
 </h2>
 <p>正在印度访问的英国剑桥公爵夫妇—威廉与凯特—像威廉的母亲戴安娜王妃24年前那样在著名的泰姬陵前的凳子上拍照留念。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
 </h2>
 <p>俄罗斯总统普京昨天因为误称德国报纸《南德意志报》(Sueddeutsche Zeitung)为美国银行高盛所拥有而道歉，普京说他被助手误导。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_suspects" target="bbc-mirror">马来西亚将20名涉电话诈骗台湾人送回台湾</a>
-</h2>
-<p>马来西亚星期五（4月15日）将20名涉嫌电话诈骗的台湾籍人士遣返回台湾，尽管北京要求将这些人送到中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
