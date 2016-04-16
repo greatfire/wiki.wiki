@@ -69,7 +69,7 @@
 据透露，贾法里在会谈中回避了叙利亚政权变革的问题，而只是就谈判框架文件的修订提出了一些建议。阿萨德政权圈内人士则透露，阿萨德的立场"不容讨论。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IUh2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“德国制造”问题商品超过“中国制造”</a>
 </h2>
@@ -98,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITKC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">存在性别歧视内容的广告将在德国被禁</a>
 </h2>
