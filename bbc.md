@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_costa_rica_metro_joint_plants_suspend" target="bbc-mirror">哥斯达黎加单方中止与中国合建炼油厂计划</a>
+</h2>
+<p>作为两国建交承诺之一的哥斯达黎加国营炼油厂更新扩建计划由哥方单方宣布终止。中方尚未对是否提交国际仲裁等作出声明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_twitter_new_md_great_china" target="bbc-mirror">中国广告激增  推特任命首位大中华区掌门人</a>
 </h2>
 <p>推特在2009年以后被中国大陆封锁，这家总部位于美国旧金山的公司去年3月在香港开设了办公室，希望为中国大陆的广告商提供服务。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师&quot;因情感纠纷&quot;被杀</a>
 </h2>
 <p>深圳南山警方周五（4月15日）在官方微博上公布，香港理工大学英籍导师鲍尔（Hilary Bower）的谋杀案，已拘捕三名疑犯，其中包括死者的同居女友徐某。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_nkorea_missile_test_fail" target="bbc-mirror">美韩称朝鲜最新导弹试射“失败”</a>
-</h2>
-<p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
