@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160416_vid_japan_earthquake" target="bbc-mirror">视频：日本九州再次发生强震 火山小规模喷发</a>
+</h2>
+<p>当地时间周六（4月16日）凌晨1点25分（格林尼治标准时间周五下午4点25分）发生的里氏7.3级在九州地区已造成至少28人死亡。 日本政府官员表示，伤亡数字可能会持续上升。日本当局一度发出海啸警报，约50分钟后解除。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_g20_pledge_combat_tax_haven" target="bbc-mirror">G20财长加强呼吁对抗“避税天堂”</a>
 </h2>
 <p>各国财政官员呼吁，要求各国当局公开离岸空壳公司背后的真正拥有者。同时将那些在信息共享问题上不合作的避税天堂列入黑名单。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
 </h2>
 <p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_hongkong_lecturer_murder" target="bbc-mirror">深圳警方：香港理工英籍教师疑因情感纠纷被杀</a>
-</h2>
-<p>深圳南山警方周五（4月15日）在官方微博上公布，香港理工大学英籍导师鲍尔（Hilary Bower）的谋杀案，已拘捕三名疑犯，其中包括死者的同居女友徐某。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

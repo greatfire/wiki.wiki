@@ -98,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ITKC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">存在性别歧视内容的广告将在德国被禁</a>
 </h2>
