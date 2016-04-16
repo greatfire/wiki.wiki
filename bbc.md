@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit_migrants" target="bbc-mirror">教皇访问希腊难民营带走12名叙利亚难民</a>
+</h2>
+<p>由教皇带往梵蒂冈的12名叙利亚难民来自于3个穆斯林家庭，包括6名儿童，他们的家在叙利亚战争中被炸毁。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_tiawan_deportation_china_reaction" target="bbc-mirror">中国批评台湾立即释放遭遣返诈骗嫌疑人</a>
 </h2>
 <p>台湾国民党同时发表声明，批评政府准备不周，严重影响国人对政府打击犯罪信心，让台湾遭外界嘲笑为“诈欺犯天堂”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_chinese_racist" target="bbc-mirror">悉尼大学华裔教员公开辱华惹争议</a>
 </h2>
 <p>澳大利亚籍华裔教员吴维在微博上发表歧视中国和中国学生的言论，引发多方关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_video_uk_eu" target="bbc-mirror">视频：英国欧盟去留公投小常识</a>
-</h2>
-<p>英国欧盟去留公投小常识</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
