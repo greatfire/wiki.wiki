@@ -21,7 +21,7 @@
 </h2>
 <p>由教皇带往梵蒂冈的12名叙利亚难民来自于3个穆斯林家庭，包括6名儿童，他们的家在叙利亚战争中被炸毁。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_tiawan_deportation_china_reaction" target="bbc-mirror">中国批评台湾立即释放遭遣返诈骗嫌疑人</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>推特在2009年以后被中国大陆封锁，这家总部位于美国旧金山的公司去年3月在香港开设了办公室，希望为中国大陆的广告商提供服务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160415_uk_terror_arrests_probe_europe" target="bbc-mirror">涉嫌与欧洲袭击有关 四男一女在英国被捕</a>
 </h2>
