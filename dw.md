@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWXJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">讽刺电视节目主持人波默曼暂别电视</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)波默曼通过其脸书账号表示，在经历了“恶俗诗”事件的混乱之后，他想要“短暂地从电视中休息一下”。这名讽刺电视节目主持人以充满揶揄的语气写道，"这样，公众以及网络舆论就能重新去关注那些真正重要的事情，比如难民危机，比如宠物视频，比如索菲亚·托马拉(Sophia Thomalla，德国女演员)的性生活。"</p>
+<p>
+波默曼还对众人对他的支持表示由衷感谢。他还特意强调，这种支持来自一种“压倒性的多数”，而组成这种压倒性多数的，则是那些“并非埃尔多安总统那样的人”。</p>
+<p>
+德国电视二台周六也透露，波默曼的暂时将休息四周，计划在5月12日恢复工作。台长贝鲁特(Thomas Bellut)表示，电视二台将全力支持波默曼。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19191313/19190935" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19190935_401,00.jpg" alt="Deutschland Angela Merkel Regierungserklärung im Fall Böhmermann"></a>
+
+</div> <p>
+德国总理默克尔周五表示，联邦政府授权德国司法当局对讽刺电视节目主持人波默曼(Jan Böhmermann)进行刑事诉讼。她在新闻发布会上同时也透露，就是否授权一事，执政联盟内部一度存在分歧。她在新闻发布会上多次强调，德国是一个法治国家，因此权衡当事人的人身权利与新闻、艺术创作自由的，并非德国政府，而是法院以及检察院。"最终决定权不应在德国政府，而在司法机关。"默克尔解释说，德国政府是按照德国刑法第103条以及第104条的规定，授权司法机关审理此案的；这一授权并不意味着德国政府对波默曼案作出了论断，也不意味德国政府干预司法。</p>
+<p>
+根据德国刑法第103条，侮辱外国元首罪最高可判五年有期徒刑。不过，刑法第104条同时又规定，司法机关依据刑法103条立案，必须要由外国当局向德国政府提出相关立案要求、并由后者授权司法机关。</p>
+<p>
+默克尔同时还表示，刑法103条已经不合时宜。对该条款进行修订的立法草案已经形成，德国政府将力争推动该刑法修正案在本届议会立法任期内(即2017年联邦大选前)通过、并在2018年正式生效。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19191313/19163207" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19163207_401,00.jpg" alt="Screenshot Jan Böhmermann in ZDF Neo Magazin Royale rezitiert Gedicht über Erdogan"></a>
+
+</div> <p>
+在3月31日德国电视二台播出的"Neo Magazin Royal"中，主持人波默曼拿土耳其总统埃尔多安开涮。他读了一首饱含人身攻击这名总统的恶俗诗文，里面出现埃尔多安"对库尔德人和基督教徒拳打脚踢、同时看着儿童色情片"以及"变态、肮脏、恋兽癖" 等字眼。</p>
+<p>
+但波默曼事先强调这首诗是个"诽谤式批评"的典型例子，是"绝对不能播出"、"会惹来官司的"，他拿出来念是为了表明这才是"真正的诋毁和侮辱"，超越了讽刺的界限。这个噱头的背景是北德意志电视台（NDR）不久前的时政讽刺节目"Extra 3"播出了一首嘲讽埃尔多安的歌曲，批评他打压新闻自由、侵犯人权。土耳其对此大为震怒，德国驻安卡拉大使因此被土耳其外交部召见。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A2%AB%E5%91%8A%E5%BE%B7%E5%9B%BD%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%9A%82%E5%81%9C%E8%8A%82%E7%9B%AE/a-19179639" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">被告德国主持人暂停节目</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其总统埃尔多安将德国讽刺节目主持人波默曼告上法庭的次日，该节目宣布本周停播。而这名主持人目前已受到警方保护。 (12.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BE%AE%E8%BE%B1%E5%A4%96%E5%9B%BD%E9%A6%96%E8%84%91-%E5%BE%B7%E8%AE%BD%E5%88%BA%E8%8A%82%E7%9B%AE%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%9D%A2%E4%B8%B4%E5%AE%98%E5%8F%B8/a-19170957" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">侮辱外国首脑 德讽刺节目主持人面临官司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国一档电视讽刺节目对土耳其总统埃尔多安的贬损，再次引起土耳其方的震怒。这一次德国司法当局也行动起来，对节目主持人展开调查。 (07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E8%BF%99%E4%B8%AA%E6%81%AC%E4%B8%8D%E7%9F%A5%E8%80%BB%E7%9A%84%E5%AE%B6%E4%BC%99/a-19186135" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：“这个恬不知耻的家伙”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国电视二台讽刺节目（Neo Magazin Royal）主持人波默曼以一首恶俗诗引发国际纠纷，并使总理默克尔里外不是人。这不是一般人能做到的。专栏作者张丹红对他表示敬意。
+(14.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此后，默克尔与土耳其总理通电话，表示波默曼的恶俗诗是"恶意中伤"。而土耳其总统埃尔多安随后也分别以国家元首以及个人身份，要求德国当局追究波默曼的刑事责任。</p>
+<p>
+面临外界压力的波默曼则
+<a href="http://dw.com/zh/%E8%A2%AB%E5%91%8A%E5%BE%B7%E5%9B%BD%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%9A%82%E5%81%9C%E8%8A%82%E7%9B%AE/a-19179639">取消了本周的讽刺节目</a>"Neo Magazin Royal"。</p>
+<p>
+<b>难民危机 欧盟有求于土耳其</b></p>
+<p>
+目前，由于独特的地理位置，土耳其在难民危机中起到关键作用；欧盟希望土耳其能够有效地拦截中东难民前往欧洲。根据欧盟与土耳其达成的协议，土耳其已经从今年3月底起接纳从希腊遣返的难民；而每遣返一名非法难民，欧盟就将从土耳其的难民营中以合法途径接走一名叙利亚难民。</p>
+<p>
+按照计划，下周六(4月23日)，德国总理默克尔、欧洲理事会主席图斯克(Donald Tusk)等欧洲政要将共同对土耳其进行访问。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWxM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京与台北的非洲争夺战</a>
 </h2>
 <p>
@@ -992,32 +1078,6 @@ rechts
 
 <p>
 LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWEf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济增速趋缓 问题依旧</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）中国经济今年第一季度与去年同期相比只增长了6.7%, 这是七年前爆发全球金融危机以来，世界第二大经济大国经济增幅最低的一次。不过，就总体经济数据而言，中国经济已显示出较为稳定的迹象，因为金融投资，工业生产以及零售业均得到出乎意料的增长。</p>
-<p>
-有鉴于此，中国国家统计局发言人表示，今年经济形势"有一个良好的开端。"经济增长又恢复了活力。不过，此番经济增长很大程度上得益于大量贷款的投入，因此，发展势头能够持续多久不得不被质疑。房地产市场从贷款业务扩大范围中受益最多。仅今年三月的房产贷款额度就比去年同期增加了1880亿元人民币。而金融投资的增幅更加出人意料，进入今年以来已经增加10.7%。而去年同期的增幅则为10%。</p>
-<p>
-工业生产的增幅为5.8%(去年同期为5.4%)。专家认为，新的五年计划开始实施以来，更多的资金进入市场，但一些长期性的问题并没有因此得到解决。欧洲商会主席武特克（Jörg Wuttke）对德新社表示："今后几个月内经济将呈现平稳发展的状态，但诸如债务负担，生产过剩，需求疲软以及金融市场过热等造成的根本性问题将在年底的时候显示出弊端。""现在还谈不上经济出现了转机，只是得到了暂时缓解。" </p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19190157/17425642" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17425642_401,00.jpg" alt="Symbolbild Export China"></a>
-
-</div> <p>
-深圳汇丰银行商业学校的巴尔丁（Christopher Balding)表示，目前的经济增长是通过急速增多的贷款发放得以实现的。这位经济学家表示；"这也暴露了中国领导人对中国经济实际状况的评判。他们很担心，如果政府不提供进一步支持，经济一旦进一步下滑将会引发其他问题。"他认为，一味增加贷款数额，而不进行必要的改革，是中国一个长久性的问题，但并没有得到重视。</p>
-<p>
-6.7%的经济增幅符合政府此前给出的6.5 - 7.0%的发展目标。去年中国的经济增长率为6.9%,是过去25年来，经济增幅最低的一次。不过对于官方数据的准确性，外界也有一些质疑。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
