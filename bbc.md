@@ -21,13 +21,13 @@
 </h2>
 <p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit" target="bbc-mirror">教皇方济各访问希腊拉斯沃斯岛难民营</a>
 </h2>
 <p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160416_vid_japan_earthquake" target="bbc-mirror">视频：日本九州再次发生强震 火山小规模喷发</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>作为两国建交承诺之一的哥斯达黎加国营炼油厂更新扩建计划由哥方单方宣布终止。中方尚未对是否提交国际仲裁等作出声明。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_twitter_new_md_great_china" target="bbc-mirror">中国广告激增  推特任命首位大中华区掌门人</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
 </h2>
