@@ -63,7 +63,7 @@
 </h2>
 <p>俄罗斯总统普京昨天因为误称德国报纸《南德意志报》(Sueddeutsche Zeitung)为美国银行高盛所拥有而道歉，普京说他被助手误导。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_suspects" target="bbc-mirror">马来西亚将20名涉电话诈骗台湾人送回台湾</a>
 </h2>
