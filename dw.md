@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12名难民随教宗方济各离开希腊</a>
+</h2>
+<p>
+<div>
+（德国之声中文网）当他们逃离战火纷飞的叙利亚的时候，估计没有谁会想到自己有朝一日会搭乘上天主教教宗的专机：这12名将要跟随教宗飞回意大利的“幸运儿”全部是穆斯林，他们是三个家庭，一共有六个孩子。在莱斯沃斯岛的柏油碎石路上与方济各进行了会面之后，这三个家庭登上了飞机。接纳这几名难民的行动是梵蒂冈、希腊和意大利之间协商的结果。</div>
+<div>
+梵蒂冈在声明中指出，教宗希望以此对那些在莱斯沃斯岛露营的难民作出一个“欢迎的姿态”。在3月20日欧盟与土耳其之间的遣返难民协议生效之前，包括这12人在内的大批难民在这座希腊小岛上露营，生活条件极其恶劣。梵蒂冈将负责给这三个难民家庭提供生活资助。不过，总部位于罗马的天主教圣艾智德团体（Comunità di Sant'Egidio）将会先负责他们的安置工作。</div>
+<div>
+梵蒂冈方面还透露，跟随教宗飞回意大利的三个叙利亚家庭都是在自己的住宅遭到轰炸之后流离失所，才踏上避难之路的。其中两个家庭来自首都大马士革，还有一个家庭来自靠近伊拉克边境的城市代尔祖尔（Deir el-Zour），伊斯兰国武装和叙利亚政府军在这座城市展开激烈的争夺。伊斯兰国极端武装此前曾经对该城市政府军控制的城区进行了长达数月的包围封锁，导致生活在该区域里的20万人生活供给严重匮乏。在过去几个月里，联合国曾经多次给该地区空投食物，以救济被困在那里的平民。</div>
+<div>
+据美联社报道，梵蒂冈原先已经安置了两个难民家庭，教宗也呼吁全球每个天主教区都至少接纳一个难民家庭。</div>
+<div>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192977/19193095" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19193095_401,00.jpg" alt="Griechenland Papst Franziskus auf Lesbos mit Flüchtlingen" title="方济各在莱斯沃斯看望难民"></a>
+<p>方济各在莱斯沃斯看望难民</p>
+</div>
+</div>
+<div>
+教宗方济各这次访问在莱斯沃斯仅仅停留了五个小时。在此期间他同希腊东正教主教巴尔多禄茂一世（Bartholomaios I）和东正教大主教海欧纳莫斯二世（Hieronymus II）进行了会晤。之后他们发表了一份共同声明，呼吁全世界展示出“慈悲、慷慨和及时的人道主义援助”。</div>
+<div>
+来自伊斯坦布尔的东正福音教名誉主教巴尔多禄茂一世称，教宗的访问是向国际社会发出的声援难民的呼吁。巴尔多禄茂一世说，要为那些需要帮助的人提供更多的帮助；教宗的访问使"成千上万的人深受感动。"巴尔多禄茂一世尤其对热心接纳难民的莱斯沃斯岛居民给予了赞扬。这位东正教大主教说："我们希望政界采纳我们的倡议，以达到将我们目前的问题国际化的目的。""因为这不是希腊，而是欧洲和全世界面临的问题。"</div>
+<div>
+2013年夏季教宗方济各首次访问意大利的兰佩杜萨岛时，该岛已经成为赴欧洲难民苦难生活的一个缩影。而2015年的秋季，成为希腊莱斯沃斯岛难民涌入的高峰期，每天抵达该岛的难民人数超过7000人。莱斯沃斯岛因此建立了首个大型难民收容中心。</div>
+<div>
+最近几个月，爱琴海岛屿莱斯沃斯尤其面临着难民危机的巨大压力。每天抵达岛屿的移民人数一度超过2万人，而该岛居民只有大约8.5万人。目前该岛有大约4100位移民，按照欧盟与土耳其达成的难民协议，他们中的大多数将被重新遣送回土耳其。</div>
+<div>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
+</div>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IX5A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">熊本二次强震致多死 救援人员“与时间赛跑”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本熊本县周六（4月16日）二次发生强震。《朝日新闻》引述日本气象厅称，周六凌晨1时25分的地震规模达里氏7.3级，震源深约12公里。日本警察厅表示，周六发生在熊本市和南阿苏村等地的地震确认造成32人死亡，逾2000人受伤，其中190人伤势严重。</p>
+<p>
+两日前，熊本县刚刚遭遇里氏6.5级浅层地震，当时共有9人丧生。熊本县连日来的两次地震至今共致41人死亡。</p>
+<p>
+《朝日新闻》指出，周六的地震导致位于熊本县南阿苏村的东海大学农学系学生公寓坍塌，12人被压埋在损毁建筑中。日本NHK电视台则报道，搜救人员已确认2名学生死亡。其它地区也有许多民众因受困于倒塌房屋中而丧生。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193412/19192607" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19192607_401,00.jpg" alt="Japan Erdbeben" title="灾区居民包裹毛毯在室外避难"></a>
+<p>灾区居民包裹毛毯在室外避难</p>
+</div> 
+<p>
+新闻画面显示，部分地区发生火灾，受灾地区遭遇停电，多处桥梁及道路坍塌。惊恐的民众包裹在毛毯中，坐在自家门前。也有民众在郊区的稻田中露宿。</p>
+<p>
+日本NHK电视台报道，由于两次地震造成地质不稳，有关当局担忧强降雨可能导致山体滑波，受灾地区约15万民众已被指示疏散。共同社报道，熊本县、宫崎县和大分县约有38.5万户停水，超过20万户遭遇停电。日本军方为被疏散的民众搭设帐篷，并派遣供水车至受影响地区。</p>
+<p>
+日本气象单位预测，周六夜间将出现暴雨及强风，气温可能降至摄氏13度。消防人员向民众分派防水布以遮盖受损屋顶。日本防卫大臣中谷元对记者表示，日本防卫省将增加救灾军队人数至2.5万人，目前已有数千名士兵抵达现场。日本气象厅地震学家青木元在一场新闻发布会上表示，未来可能发生更多起余震，豪雨及强风或将造成泥石流。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193412/19192611" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19192611_401,00.jpg" alt="Japan Erdbeben" title="两次地震造成地质不稳，部分地区发生泥石流"></a>
+<p>两次地震造成地质不稳，部分地区发生泥石流</p>
+</div> 
+<p>
+<b>核电站完好无损</b></p>
+<p>
+发生地震的日本九州地区有大量产业基地，其中包括汽车、钢铁和造船工业。据日本政府公布的消息，岛上的一家核电站完好无损。</p>
+<p>
+熊本市的机场候机楼屋顶也在地震中坍塌，所幸没有造成人员伤亡，但是导致机场暂停运营。</p>
+<p>
+据称，位于地震灾区的两家核电站工作正常。2011年3月，日本东部海域的特大地震引发海啸，造成了1.8万多人丧生。除此之外还导致了福岛核电站发生严重的核泄漏事故。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IX1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济神话之真实的谎言</a>
 </h2>
 <p>
@@ -284,7 +370,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各访问希腊探望难民</a>
 </h2>
@@ -324,7 +410,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWuB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟要求结束钢铁业“不公平”竞争</a>
 </h2>
@@ -1002,102 +1088,6 @@ rechts
 值得一提的是，欧洲五国财长的倡议中，还要求将不予合作的国家列入黑名单，从而限制别国与这些"黑名单"国家的相关业务往来。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古共"七大"   经济改革为重点</a>
-</h2>
-<p>
-
-
-<p>
-（德国之声中文网）本周六（4月16日），面对近千名代表，古巴共产党中央第一书记、国务委员会主席劳尔·卡斯特罗将在哈瓦那宣布为期三天的古共第7次党代会开幕。5年一次的党代表大会制定政治经济大纲。古巴有意放宽对外来投资的限制，并促进本国个体企业发展，但不会动摇社会主义经济模式和一党制度。</p>
-<p>
-在5年前的"六大"上，代表们决定实施迄今最广泛的经济改革，以使国家避免经济全面崩溃。根据相关决定，个体经济得到许可、国有企业实行分散化。不过，据古共喉舌《格拉玛报》报道，"六大"确定的313项目标中，实现的只有21%，77%的项目尚在落实中，另有2%前途未卜。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190419/19134174" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19134174_404,00.jpg" alt="Raul Castro Rede an das kubanische Volk Kuba von Barack Obama Gran Teatro de la Habana Alicia Alonso" title="劳尔·卡斯特罗（2016.3.22）"></a>
-<p>劳尔·卡斯特罗（2016.3.22）</p>
-</div> 
-<p>
-尚未实现的目标中也包括取消不受欢迎的双重货币机制。根据该机制，用于本国人的国家比索和用于外来游客的可自由兑换比索目前在古巴共存。用"旅游比索"可购买进口商品，也可在超市购买食品。"旅游比索"与美元挂钩，兑换率固定为1比1。劳尔·卡斯特罗多次宣布的旨在取消双重比索机制的改革有可能导致比索大幅贬值。</p>
-<p>
-2014年12月突然宣布的古巴和美国之间政治冰冻期的结束也并非受到所有党代会代表们的欢迎。2015年，在中断半个多世纪后，古美双边外交关系开始逐步修复。今年3月，奥巴马成为88年来访问哈瓦那的首位美国总统。双方均赞扬了关系的进展，但劳尔·卡斯特罗同时强调，至双边关系完全正常化，还有很长的路要走。虽已有所放宽，但美国对古巴依然颁布有正式的贸易禁运。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190419/19179026" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19179026_404,00.jpg" alt="Kuba Havana Mann mit Zeitung" title="一男子手持登载奥巴马总统来访消息的《格拉玛报》（2016.3.23）"></a>
-<p>一男子手持登载奥巴马总统来访消息的《格拉玛报》（2016.3.23）</p>
-</div> 
-<p>
-此次党代会上，古巴领导层也必须面对早该启动的代际权力更迭问题。现年84岁的劳尔·卡斯特罗去年已表示，将在2018年国务委员会主席任期结束时退下。比他大5岁的长兄菲德尔·卡斯特罗因体弱长期住院。不过，本届大会已邀请他作为代表出席。</p>
-
-<p>
-<b>党代会</b></p>
-<p>
-古共代表大会是这个实行一党制国家的最重要政治会议。从1960年代以来，"社会主义"古巴禁止其它任何大规模政治集会。1975年起，古共大会不定期举行。2011年的"六大"是在间隔14年后首次举行的党代会。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190419/19146864" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19146864_404,00.jpg" alt="Kuba Havana ehemaliger Präsident Kubas Fidel Castro" title="古巴前领导人菲德尔·卡斯特罗（2015.12.1）"></a>
-<p>古巴前领导人菲德尔·卡斯特罗（2015.12.1）</p>
-</div>
-<p>古共党代会迄今依循前苏联党代会模式。中国、越南和老挝等国也继续举行此类模式党代会。</p>
-<p>
-在代表大会上，与领导层不同的声音难以发出。党代会的决议都是对党和国家领导层的支持，一般均以全票通过。2011年4月召开的"六大"便是以全票批准了党和国家领导人劳尔·卡斯特罗关于经济开放的改革计划。</p>
-
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWHz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本九州地震已造成9人死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间周四（4月14日）夜间，日本南部九州地区发生6.5级强烈地震。灾情最为严重的是熊本县。仅熊本县一地就已经至少有860受伤，其中50多人伤情严重。数十间房屋在地震中倒塌，并引起火灾。</p>
-<p>
-熊本县内大约4万人被安置在临时避难住所。当地至少1.4万户家庭断水断气。索尼和丰田等公司出于谨慎的考虑暂时停止了在九州工厂的生产。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190363/19189662" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19189662_401,00.jpg" alt="Japan Erdbeben Schäden Kumamoto"></a>
-
-</div> 
-<p>
-日本NHK电视台报道称，一名8个月大的婴儿被救援人员从废墟中救了出来。防灾担当大臣河野太郎表示，目前可能还有一些人被埋在废墟下。据报道，震区一家医院由于存在倒塌危险，医院内人员被紧急疏散。</p>
-<p>
-日本政府在地震发生后迅速成立了一个危机管理小组。日本政府发言人表示，救灾人员和救灾物资在第一时间被派往灾区。超过4000名警察、自卫队士兵以及消防人员正在参与救灾。日本首相安倍晋三向遇难人员家属表示慰问。</p>
-<p>
-此次地震的震中在熊本县，震源深度约为地下10公里。日本气象部门称，到目前为止已经发生过多次余震，余震最高震级甚至达到里氏6.4级。但是气象部门没有发出海啸警报。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190363/19189663" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19189663_401,00.jpg" alt="Japan Erdbeben Schäden Kumamoto"></a>
-
-</div> 
-<p>
-<b>核电站运行正常</b></p>
-<p>
-据九州电力株式会社公布的消息，九州境内的两座核电站没有受到地震的影响。目前两座核电站运行正常。《纽约时报》报道称，2011年日本东北福岛核事故之后，日本核工业大面积关停，唯一仍然在运行的核电站就在九州。</p>
-<p>
-日本是世界上地震灾害发生最为频繁的国家。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
