@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_twitter_new_md_great_china" target="bbc-mirror">中国广告激增  推特任命首位大中华区掌门人</a>
+</h2>
+<p>推特在2009年以后被中国大陆封锁，这家总部位于美国旧金山的公司去年3月在香港开设了办公室，希望为中国大陆的广告商提供服务。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160415_uk_terror_arrests_probe_europe" target="bbc-mirror">涉嫌与欧洲袭击有关 四男一女在英国被捕</a>
 </h2>
 <p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_china_steel_gdp" target="bbc-mirror">视频：中国钢厂工人谈“失业”背后的生活危机</a>
 </h2>
 <p>BBC驻北京记者麦笛文（Stephen McDonnell）来到国丰钢铁抗议现场采访了失业工人，让他们谈谈“失业”背后的生活危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_uss_donald_cook_russian_jets" target="bbc-mirror">视频：俄罗斯战机近距离接近美导弹驱逐舰</a>
-</h2>
-<p>美国官员说，两架俄罗斯苏-24战斗轰炸机星期一（4月11日）曾近距离飞过美国的一艘导弹驱逐舰超过十次。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
