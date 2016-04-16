@@ -39,7 +39,7 @@
 </h2>
 <p>中国财政部长楼继伟周五（4月15日）在华盛顿的一场记者会上表示，国际信用评价机构调低对中国主权信用评级的展望，并不能反应中国经济的实际情况。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">里氏7.1级强烈地震重创日本熊本市周边</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>俄罗斯总统普京昨天因为误称德国报纸《南德意志报》(Sueddeutsche Zeitung)为美国银行高盛所拥有而道歉，普京说他被助手误导。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_suspects" target="bbc-mirror">马来西亚将20名涉电话诈骗台湾人送回台湾</a>
 </h2>
