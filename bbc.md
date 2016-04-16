@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_eu_iran" target="bbc-mirror">欧盟与伊朗关系“翻开新一页”</a>
+</h2>
+<p>欧盟外交政策负责人费代丽卡·莫盖里尼访问伊朗时表示，欧盟与伊朗之间的外交关系已“翻开新一页”。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_japan_earthquake" target="bbc-mirror">日本九州地震：成千上万人在寒冷潮湿中过夜</a>
 </h2>
 <p>日本九州发生两次强地震之后，成千上万民众周六（4月16日）晚间在临时避难所过夜。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">里氏7.1级强烈地震重创日本熊本市周边</a>
 </h2>
 <p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">日本九州地震：7.3级地震再袭熊本市至少20人死亡</a>
-</h2>
-<p>日本南部熊本市发生地震之后一天，周五午夜时分再次发生的剧烈地震比最初的前震更强烈，救援行动仍在继续。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
