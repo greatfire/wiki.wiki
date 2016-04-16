@@ -21,7 +21,7 @@
 </h2>
 <p>当地时间周六（4月16日）凌晨1点25分（格林尼治标准时间周五下午4点25分）发生的里氏7.3级在九州地区已造成至少28人死亡。 日本政府官员表示，伤亡数字可能会持续上升。日本当局一度发出海啸警报，约50分钟后解除。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_g20_pledge_combat_tax_haven" target="bbc-mirror">G20财长加强呼吁对抗“避税天堂”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_belgium_minister_airport_security_resignation" target="bbc-mirror">被指忽视机场安全 比利时交通部长辞职</a>
 </h2>
