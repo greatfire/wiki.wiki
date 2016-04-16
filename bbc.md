@@ -27,7 +27,7 @@
 </h2>
 <p>推特在2009年以后被中国大陆封锁，这家总部位于美国旧金山的公司去年3月在香港开设了办公室，希望为中国大陆的广告商提供服务。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160415_uk_terror_arrests_probe_europe" target="bbc-mirror">涉嫌与欧洲袭击有关 四男一女在英国被捕</a>
 </h2>
