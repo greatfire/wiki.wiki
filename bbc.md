@@ -45,7 +45,7 @@
 </h2>
 <p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国国防部长卡特星期五（4月15日）访问了在南中国海有主权争议海域的美国史坦尼斯号航空母舰。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_dancing_gorrila" target="bbc-mirror">视频：英国莱斯特郡动物园“跳舞”的大猩猩</a>
 </h2>
