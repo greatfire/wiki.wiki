@@ -33,7 +33,7 @@
 </h2>
 <p>台湾国民党同时发表声明，批评政府准备不周，严重影响国人对政府打击犯罪信心，让台湾遭外界嘲笑为“诈欺犯天堂”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_china_taiwan_deprotation" target="bbc-mirror">遭马来西亚遣返台籍电话诈骗嫌疑人获释</a>
 </h2>
