@@ -18,7 +18,7 @@
 </h2>
 <p>[围观]//@五行剑侠:如果我告诉你们，这个图片中的人，就出自北大（加分录取），你们又会作何感想？因为这些三股势力脑残的存在，我觉得全方位保护李总理是非常正常的事，不知道某些人想炒什么东西出来 http://t.cn/RqXdY7C //@云梦泽人:如果中国消灭了邪教暴恐，这样的事情就不会出现</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3964794882972049" target="freeweibo-mirror">//@牛尔8888://@羲和旸谷太阳马车999: //@尚…</a>
 </h2>
@@ -54,7 +54,7 @@
 </h2>
 <p>两条连在一起看，是不是更有意思？[哈哈]<br><img src="http://ww1.sinaimg.cn/large/879ee6bbjw1f2xq6agq2dj20qo1beaji.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3964630688676169" target="freeweibo-mirror">SPAM //@孔智勇51: //@黔山鹰:啧啧！[汗]</a>
 </h2>
