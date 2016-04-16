@@ -33,7 +33,7 @@
 </h2>
 <p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_belgium_minister_airport_security_resignation" target="bbc-mirror">被指忽视机场安全 比利时交通部长辞职</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">日本九州地震：7.3级地震再袭熊本市至少20人死亡</a>
 </h2>
 <p>日本南部熊本市发生地震之后一天，周五午夜时分再次发生的剧烈地震比最初的前震更强烈，救援行动仍在继续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
 </h2>
