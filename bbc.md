@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_china_taiwan_deprotation" target="bbc-mirror">遭马来西亚遣返台籍电话诈骗嫌疑人获释</a>
+</h2>
+<p>台湾当地媒体引述一名嫌疑人的话说，原以为要被带往大陆，很担心，知道被遣送回台，觉得很幸运，因为台湾比较有人权。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit" target="bbc-mirror">教皇方济各访问希腊莱斯沃斯岛难民营</a>
 </h2>
 <p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_carter_south_china_sea" target="bbc-mirror">美国防部长卡特在南中国海登访美国航母</a>
 </h2>
 <p>美国国防部长卡特星期五（4月15日）访问了在南中国海有主权争议海域的美国史坦尼斯号航空母舰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_dancing_gorrila" target="bbc-mirror">视频：英国莱斯特郡动物园“跳舞”的大猩猩</a>
-</h2>
-<p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
