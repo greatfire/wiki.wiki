@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160416_william_kate_taj_india" target="bbc-mirror">剑桥公爵夫妇在印度泰姬陵前留影</a>
+</h2>
+<p>正在印度访问的英国剑桥公爵夫妇—威廉与凯特—像威廉的母亲戴安娜王妃24年前那样在著名的泰姬陵前的凳子上拍照留念。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit_migrants" target="bbc-mirror">教皇访问希腊难民营带走12名叙利亚难民</a>
 </h2>
 <p>由教皇带往梵蒂冈的12名叙利亚难民来自于3个穆斯林家庭，包括6名儿童，他们的家在叙利亚战争中被炸毁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_malaysia_taiwan_suspects" target="bbc-mirror">马来西亚将20名涉电话诈骗台湾人送回台湾</a>
 </h2>
 <p>马来西亚星期五（4月15日）将20名涉嫌电话诈骗的台湾籍人士遣返回台湾，尽管北京要求将这些人送到中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_australia_chinese_racist" target="bbc-mirror">悉尼大学华裔教员公开辱华惹争议</a>
-</h2>
-<p>澳大利亚籍华裔教员吴维在微博上发表歧视中国和中国学生的言论，引发多方关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
