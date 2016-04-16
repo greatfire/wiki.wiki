@@ -21,7 +21,7 @@
 </h2>
 <p>日本九州发生两次强地震之后，成千上万民众周六（4月16日）晚间在临时避难所过夜。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_brazil_rousseff" target="bbc-mirror">巴西总统罗塞夫：弹劾支持者“保护腐败”</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit" target="bbc-mirror">教皇方济各访问希腊拉斯沃斯岛难民营</a>
 </h2>
 <p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160416_vid_japan_earthquake" target="bbc-mirror">视频：日本九州再次发生强震 火山小规模喷发</a>
 </h2>
