@@ -52,7 +52,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IX5A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">熊本二次强震致多死 救援人员“与时间赛跑”</a>
 </h2>
