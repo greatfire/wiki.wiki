@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">美国大选：华尔街会成希拉里的包袱吗?</a>
+</h2>
+<p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
 </h2>
 <p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_dancing_gorrila" target="bbc-mirror">视频：英国莱斯特郡动物园“跳舞”的大猩猩</a>
 </h2>
 <p>英国莱斯特郡一家动物园一只大猩猩的舞蹈在网上窜红。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160415_press_review" target="bbc-mirror">英媒：中国内衣名镇面临挑战</a>
-</h2>
-<p>《经济学人》网络版周五（4月15日）发表文章说，中国广东的内衣名镇经营面临严峻挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
