@@ -51,7 +51,13 @@
 </h2>
 <p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">日本九州地震：7.3级地震再袭熊本市至少20人死亡</a>
+</h2>
+<p>日本南部熊本市发生地震之后一天，周五午夜时分再次发生的剧烈地震比最初的前震更强烈，救援行动仍在继续。</p>
+<p>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_nkorea_missile_test_fail" target="bbc-mirror">美韩称朝鲜最新导弹试射“失败”</a>
 </h2>
 <p>美韩方面称尚不能确认这枚导弹的型号，但怀疑这就是朝鲜未经测试的“舞水端”（Musudan）中程弹道导弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160415_vid_china_steel_gdp" target="bbc-mirror">视频：中国钢厂工人谈“失业”背后的生活危机</a>
-</h2>
-<p>BBC驻北京记者麦笛文（Stephen McDonnell）来到国丰钢铁抗议现场采访了失业工人，让他们谈谈“失业”背后的生活危机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
