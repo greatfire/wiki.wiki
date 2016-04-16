@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟外交政策负责人费代丽卡·莫盖里尼访问伊朗时表示，欧盟与伊朗之间的外交关系已“翻开新一页”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_japan_earthquake" target="bbc-mirror">日本九州地震：成千上万人在寒冷潮湿中过夜</a>
 </h2>
