@@ -17,6 +17,163 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IWxM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京与台北的非洲争夺战</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)1949年国民党败退台湾之后，台海两岸的外交争斗便鲜有停息。其中最主要的游戏规则就是：不论什么国家，只能同时承认北京或台北之中的一个政权。</p>
+<p>
+在非洲，台北的中华民国政权一度具有领先优势，先后曾有30个非洲国家同台北建立正式外交关系。然而，近年来，北京的中华人民共和国政权越发娴熟地运用其经济优势，通过各类援助手段促使非洲国家与台北断交、转而同北京建立外交关系。如今，同台湾保持正式外交关系的非洲国家只剩3个：布基纳法索、圣多美和普林西比、斯威士兰。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192928/19190442" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19190442_404,00.jpg" alt="China Abschiebung von Taiwanesen aus Kenia" title="台湾嫌犯被遣送到北京"></a>
+<p>台湾嫌犯被遣送到北京</p>
+</div> <p>
+<b>肯尼亚：明确支持北京</b></p>
+<p>
+就在最近，肯尼亚向中国大陆
+<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%86%8D%E9%81%A3%E9%80%8137%E5%90%8D%E5%8F%B0%E6%B9%BE%E4%BA%BA%E8%87%B3%E4%B8%AD%E5%9B%BD-%E5%8F%B0%E4%B8%A5%E6%AD%A3%E6%8A%97%E8%AE%AE/a-19179901">遣送了45名台湾籍嫌犯</a>。肯尼亚当局指控这45人犯有诈骗、滞期居留等罪行。现在，北京方面有意正式审理这起案件。</p>
+<p>
+显然，肯尼亚向中国大陆遣送台湾嫌犯，是受到了北京方面的压力。中国是肯尼亚重要的经济伙伴，中资企业在肯尼亚参与多个大型基建项目。肯尼亚外长阿明娜·穆罕默德(Amina Mohamed)说："我国和台湾没有官方关系。"</p>
+<p>
+<b>冈比亚：北京的新伙伴</b></p>
+<p>
+冈比亚则在最近与台湾断交，转而同中华人民共和国建立外交关系。早在2013年，冈比亚总统贾梅(Yahya Jammeh)就表示，今后更愿意同北京进行合作。不过，北京方面先是婉言谢绝了冈比亚的提议。这主要是因为2008年之后两岸之间的"外交休兵"默契：北京与台北互不抢夺对方的邦交国。而在今年3月，
+<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4-%E4%B8%A4%E5%B2%B8%E5%A4%96%E4%BA%A4%E6%88%98%E9%A3%8E%E4%BA%91%E5%86%8D%E8%B5%B7/a-19127455">北京方面显然打破了这一默契</a>，正式签署文件与冈比亚恢复外交关系，而后者也与台湾断交。
+<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%8A%E9%A9%AC%E5%89%8D%E7%9A%84%E4%B8%8B%E9%A9%AC%E5%A8%81/a-19131511">分析人士认为</a>，这是中国大陆对台湾候任总统蔡英文的威胁，意图遏止民进党的台独倾向。</p>
+<p>
+<b>赞比亚：台海问题左右总统大选</b></p>
+<p>
+随着"外交休兵"被打破，北京与台北之间很可能将开始新一轮的外交争夺战。这场争夺不仅限于争抢对方的邦交国，还包括如何稳住自己的外交伙伴。2006年，赞比亚总统大选期间就发生了这样的案例。当时，候选人萨塔(Michael Sata)抨击了该国中资企业的劳动条件，并表示如果当选总统，他将让赞比亚转而同台湾建立外交关系。中国方面立刻作出了反映，并威胁说，如果萨塔胜选，中国就将中断同赞比亚的外交关系以及经济合作。对于铜矿资源丰富的赞比亚而言，中国这一贸易伙伴在铜矿开采领域起着举足轻重的作用。南非《电讯报》将当年的赞比亚大选称为"有关中国问题的全民公决"。事件的结尾也颇有戏剧性：萨塔在2006年的选举中失利，但是不久之后他就转变了态度，开始寻求与北京方面进行对话；对于他的政治生涯而言，萨塔的这一转向兴许多少有所帮助--2011年的大选中，他成功当选了赞比亚总统。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192928/19191517" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19191517_401,00.png" alt="Karte Länder mit diplomatischen Beziehungen zu Taiwan englisch" title="和台湾尚有正式外交关系的国家仅剩三个"></a>
+<p>和台湾尚有正式外交关系的国家仅剩三个</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%8E%E5%86%88%E6%AF%94%E4%BA%9A%E5%A4%8D%E4%BA%A4-%E4%B8%A4%E5%B2%B8%E7%BB%93%E6%9D%9F%E5%A4%96%E4%BA%A4%E4%BC%91%E5%85%B5/a-19125839" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国与冈比亚复交 两岸结束外交休兵?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国周四宣布与台湾前邦交国冈比亚复交，两岸近年来非正式的外交休兵似乎也由此告一段落。外界质疑，中国选择在此时与冈比亚复交，与民进党将再次执政不无关联。 (17.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4-%E4%B8%A4%E5%B2%B8%E5%A4%96%E4%BA%A4%E6%88%98%E9%A3%8E%E4%BA%91%E5%86%8D%E8%B5%B7/a-19127455" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中冈复交 两岸外交战风云再起?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国和非洲国家冈比亚日前宣布复交，台湾蓝营直指北京对蔡英文示警，绿营则批马英九总统的外交政失败，学者有不同解读。 (18.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%8A%E9%A9%AC%E5%89%8D%E7%9A%84%E4%B8%8B%E9%A9%AC%E5%A8%81/a-19131511" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中冈复交：蔡英文“上马前的下马威”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国上周宣布与冈比亚复交，引起台湾政坛对其背后意义的揣想。台湾国安局的情搜报告指出，中国与台湾前邦交国复交，意在于520台湾总统就职典礼前对候任总统蔡英文施压。
+(21.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%86%8D%E9%81%A3%E9%80%8137%E5%90%8D%E5%8F%B0%E6%B9%BE%E4%BA%BA%E8%87%B3%E4%B8%AD%E5%9B%BD-%E5%8F%B0%E4%B8%A5%E6%AD%A3%E6%8A%97%E8%AE%AE/a-19179901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚再遣送37名台湾人至中国 台严正抗议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继8名在肯尼亚涉电信诈欺案的台湾人被遣送中国后，周二再有37名台湾人被移送中国。台湾官员表示，肯尼亚警方破墙并动用催泪瓦斯强迫台湾人就范。台湾政府已对中国及肯尼亚表达严正抗议。 (12.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%AE%E8%A7%86%E6%92%AD%E5%87%BA%E7%94%B5%E4%BF%A1%E8%AF%88%E9%AA%97%E6%A1%88%E5%8F%B0%E6%B9%BE%E5%AB%8C%E7%8A%AF%E8%AE%A4%E7%BD%AA%E8%A7%86%E9%A2%91/a-19191611" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">央视播出“电信诈骗案”台湾嫌犯认罪视频</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国中央电视台周五午间新闻”播出“电信诈骗案”中两名台湾嫌疑人“认罪、忏悔”的视频。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E9%81%A3%E8%BF%94%E6%A1%88%E5%8F%B0%E6%96%B9%E5%B0%86%E7%BB%84%E5%9B%A2%E8%B5%B4%E5%A4%A7%E9%99%86/a-19183255" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚遣返案：台方将组团赴大陆</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近日，先后两批共45名台湾籍电信诈骗犯罪嫌疑人被肯尼亚遣送至中国。台湾方面对中国和肯尼亚表示严正抗议。本周三，大陆国台办表示欢迎台湾方面组团前往了解案情，但安排探视有困难。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>斯威士兰：依旧跟着台湾走</b></p>
+<p>
+斯威士兰是非洲唯一的君主制国家。和赞比亚不同，斯威士兰并没有令中国市场感兴趣的丰富自然资源。因此，同北京断交、与台北建交的决定并不是那么艰难。台湾提供的发展援助则让斯威士兰获益颇丰：2012年，仅有110万人口的小国斯威士兰获得了台湾援助的价值30万美元的电脑以及价值15万美元的大米。</p>
+<p>
+<b>南非：台湾外交之痛</b></p>
+<p>
+南非当初由白人种族隔离政权执掌时，曾经是台湾的重要邦交国。北京则支持非国大(ANC)的反种族压迫斗争。90年代，南非政权更迭；1998年，南非便宣布断绝与台湾的正式外交关系，转而与中华人民共和国建交。</p>
+<p>
+南非中国研究中心(CSS)的一项研究指出，时任南非总统曼德拉曾经一度试图同时与北京以及台北保持外交关系。但是对于北京而言，同时承认"两个中国"，相当于承认台湾独立。好在南非虽然同台湾断交，但却依然保持着良好的经济合作。在比勒陀利亚以及开普敦，台湾都设有代表处。</p>
+<p>
+进行该项研究的学者格利姆(Sven Grimm)指出，台湾与南非的正式外交关系中断后，台商进入南非市场的难度显著增大。这是因为，台湾经济界代表无法同南非政府官员进行相应的会谈--外交形势不允许。</p>
+<p>
+目前，中国已经成为了南非最重要的贸易伙伴之一，同属"金砖五国"集团。目前执政的非国大(ANC)，也依然是中国共产党的重要盟友。可以说，在争夺南非的赛跑中，台湾已经全方位落后。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IWy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各访问希腊探望难民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网） 2013年夏季教宗方济各首次访问意大利的兰佩杜萨岛时，该岛已经成为赴欧洲难民苦难生活的一个缩影。而2015年的秋季，成为希腊莱斯沃斯岛难民涌入的高峰期，每天抵达该岛的难民人数超过7000人。莱斯沃斯岛因此建立了首个大型难民收容中心。</p>
+<p>
+教宗方济各在莱斯沃斯的行政管理中心米蒂利尼的机场受到希腊总理齐普拉斯（Alexis Tsipras ）的欢迎。按照访问行程，教宗将同希腊东正教主教巴尔多禄茂一世（Bartholomaios I）和东正教大主教海欧纳莫斯二世（ Hieronymus II）进行会晤。教宗方济各还访问当地的难民中心，亲自欢迎250位难民，并签署一份要求共同解决难民危机的呼吁书。之后教宗将在港口为在越海逃亡途中丧身爱琴海的数百名难民默哀和祈祷。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192977/19192704" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19192704_404,00.jpg" alt="Griechenland Papst Franziskus auf Lesbos mit Bartholomeos I. & Alexis Tsipras" title="希腊总理齐普拉斯到机场迎接教宗来访"></a>
+<p>希腊总理齐普拉斯到机场迎接教宗来访</p>
+</div> <p>
+<b>"一次悲伤的旅行"</b></p>
+<p>
+教宗方济各在从罗马飞往莱斯沃斯的途中表示："这是一次令人悲伤的旅行。我们面临着二战以来最严重的人道主义灾难。我们将看到如此多的人遭受苦难，被迫逃亡，不知道前往何处。"</p>
+<p>
+据希腊国家电视台报道，教宗返回罗马时将带走10位移民。这8位叙利亚人和2名阿富汗人在欧盟与土耳其签署难民协议之前就已经抵达希腊。因此不应被遣送回土耳其。观察家认为，这是教宗发出的一个支持希腊，批评欧洲封锁边境的信号。</p>
+<p>
+<strong>"感动成千上万人的心"</strong></p>
+<p>
+来自伊斯坦布尔的东正福音教名誉主教巴尔多禄茂一世称，教宗的访问是向国际社会发出的声援难民的呼吁。巴尔多禄茂一世说，要为那些需要帮助的人提供更多的帮助；教宗的访问将使"成千上万的人深受感动。"巴尔多禄茂一世尤其对热心接纳难民的莱斯沃斯岛居民给予了赞扬。这位东正教大主教说："我们希望政界采纳我们的倡议，以达到将我们目前的问题国际化的目的。""因为这不是希腊，而是欧洲和全世界面临的问题。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192977/18958934" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18958934_404,00.jpg" alt="Griechenland Flüchtlinge bei Lesbos" title="众多难民越海逃亡葬身大海"></a>
+<p>众多难民越海逃亡葬身大海</p>
+</div>
+<p>最近几个月，爱琴海岛屿莱斯沃斯尤其面临着难民危机的巨大压力。每天抵达岛屿的移民人数一度超过2万人，而该岛居民只有大约8.5万人。目前该岛有大约4100位移民，按照欧盟与土耳其达成的难民协议，他们中的大多数将被重新遣送回土耳其。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWuB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟要求结束钢铁业“不公平”竞争</a>
 </h2>
 <p>
@@ -188,7 +345,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWoM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼的"恶俗诗"究竟说了啥？</a>
 </h2>
@@ -864,84 +1021,6 @@ LINK: http://www.dw.de/dw/article/0,,19181053,00.html</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWES?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"舞水端"试射失败  北京指控平壤炫耀武力</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）韩国联合通讯社报道说，朝鲜周五（4月15日）在该国东海岸发射了一枚设计射程超过3000公里的"舞水端" （Musudan）中程弹道导弹。韩国国防部称，此次导弹发射失败。美国五角大楼也通报说，美军方估计，朝鲜今天的导弹发射未能成功。美方同时要求朝鲜停止一切会导致地区紧张局势加剧的行动。</p>
-<p>
-昨天，韩国媒体已报道说，朝鲜可能在4月15日该国奠基人金日成冥诞之际发射"舞水端" 。报道称，朝鲜军方正将一辆可发射两枚舞水端中程弹道导弹的机动发射车移动至该国东海岸，有可能于本周五发射，以庆祝金日成冥诞，或为下月朝鲜劳动党代表大会"献礼"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190144/19130672" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130672_404,00.jpg" alt="Nordkorea Kim Jong-Un inspiziert einen Raketenkopf" title="金正恩视察一枚导弹弹头（2016.3.15）"></a>
-<p>金正恩视察一枚导弹弹头（2016.3.15）</p>
-</div> 
-<p>
-一位不愿透露姓名的美国军事专家对法新社表示，过去数天里，朝方移动了多台包括一个机动导弹系统的车辆，但不清楚，这是在为发射做准备，还是一种作秀行动。</p>
-<p>
-美国情报机构相信，朝鲜目前尚不能直接打击美国本土，但正持续开发导弹技术，以增进其打击能力。</p>
-<p>
-舞水端弹道导弹设计射程超过3000公里。韩国国防部和军事问题专家们估计，该型导弹尚未作过实战试验。一些专家指出，朝鲜试射舞水端，旨在为发射能达及美国本土的洲际弹道导弹积累经验。</p>
-
-<p>
-朝鲜于今年一月及二月分别进行核试验和远程运载火箭发射试验，引发国际社会强烈反应，联合国安理会作出扩大对朝制裁决议。在国际上基本孤立的朝鲜不久前宣布，已拥有先进火箭引擎，从而具备了可以对全球各地目标实施核打击的能力。</p>
-
-<p>
-<b>北京谴责</b></p>
-<p>
-中国官方喉舌新华社今天谴责朝鲜发射弹道导弹，指出，虽然发射未能成功，但构成该国炫耀武力的最新例子。新华社在一篇英文评论中表示，朝鲜民主主义人民共和国周五发射一枚中程弹道导弹，尽管试射未成功，但标志着该国炫耀武力的最新一例，此类行为不会给该国带来任何好处。</p>
-<p>
-官方喉舌明文抨击，实属罕见。中国是朝鲜最重要盟友，是该国迄今在经济和外交上的最大后盾。不过，平壤不顾中国也支持的联合国制裁，一再进行核试验和导弹发射，让北京十分恼怒。</p>
-
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWAu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林最大妓院遭千名警员突击检查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据检察机关和警方掌握的消息，柏林最大的妓院Artemis涉嫌有组织的犯罪。最高检察官贝姆（Andreas Behm）周四（4月14日）介绍，该妓院涉嫌逃避社会保险税、使用暴力，"试图通过控制和剥削女性来创造最大的盈利" 。</p>
-<p>
-Artemis的网站上提供9种语言服务，其中包括中文。</p>
-<p>
-妓院还涉嫌贩卖人口，但是调查人员称，目前掌握的信息显示，可能只是个别案例。检察官贝姆将妓院所有者比作20年代因逃税罪被判入狱的芝加哥黑帮头目阿尔·卡彭（Al Capone），当然卡彭的实际罪行要远比逃税复杂。</p>
-<p>
-检察官介绍，Artemis妓院和犯罪团伙"地狱天使"（the Hells Angels）有直接联系。最高检察官卡穆司特拉（Sjors Kamstra）指出，这些性工作者为"地狱天使"的成员效力，而这层关系肯定是有暴力因素的。</p>
-<p>
-900名警察、海关官员和检察官于周三夜间至周四凌晨对Artemis妓院展开了突击检查。该妓院位于柏林西部，距离展会不远。柏林郊区的民宅也遭到检查。</p>
-<p>
-六名嫌疑人被捕。检察机关的史道克（Michael Stork）说，两名妓院经营者都涉嫌逃税。四名所谓的"女管家"被指协同犯罪，她们在经营者和性工作者之间起到联系和保证命令被执行的作用。</p>
-<p>
-调查人员认为，性工作者无法独立工作，而是受到控制。例如，她们有固定的排班，必须遵守妓院给出的着装和收费规定。</p>
-<p>
-海关总局的库路斯（Michael Kulus）透露，该妓院总共逃避交纳1750万欧元的社会保险税。妓院的材料和电脑将受到检查和分析。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19189924/19185623" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19185623_401,00.jpg" alt="Deutschland Bordell Artemis in Berlin" title="柏林妓院Artemis"></a>
-<p>柏林妓院Artemis</p>
-</div> <p>
-最高检察官卡穆司特拉透露，此次突击检查的决定性线索来自一名在这家妓院工作的女性。她的男友是"地狱天使"的成员，她被其男友送到妓院工作，受到百般折磨，因为走投无路才选择了报警。这名重要的证人目前已受到特殊保护。</p>
-<p>
-两名妓院经营者并不是"地狱天使"的成员，他们更多的是经营犯罪活动。据检方和警方称，突击检查中，缴获640万欧元的财产，96名性工作者陆续接受了警方问询。她们中的大多数人都证实了妓院的规定。警方的突击检查共涉及在场的232人，也有顾客受到警方的问询。</p>
-<p>
-周四上午，突击检查后，该妓院照常营业。一名现场的顾客说，里面有小姐，只是比平常少。也有出租车在妓院门前放客。妓院的工作人员告诉德新社的记者，负责人不在。检方称，工商局将决定该妓院是否允许继续营业。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
