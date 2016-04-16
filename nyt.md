@@ -110,7 +110,7 @@
 </h2>
 <p>1946年，《局外人》作者、法国作家阿尔贝·加缪来到纽约，受到热烈欢迎。70年后，“加缪：纽约的局外人”艺术节开幕，一系列音乐戏剧活动会带你走进加缪的世界。                Collection Catherine and Jean Camus                阿尔贝·加缪在《战斗报》的记者证。                                    Willie Davis for The New York Times                    阿尔贝·加缪在1946年访美时路过时代广场。他在笔记中写道：“那天晚上，我坐着出租车从百老汇大...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160414/c14panama1/" target="nyt-mirror">巴拿马文件背后的律所（上）：“巨型洗钱机器”</a>
 </h2>
