@@ -51,7 +51,7 @@
 </h2>
 <p>中国财政部长楼继伟周五（4月15日）在华盛顿的一场记者会上表示，国际信用评价机构调低对中国主权信用评级的展望，并不能反应中国经济的实际情况。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">里氏7.1级强烈地震重创日本熊本市周边</a>
 </h2>
