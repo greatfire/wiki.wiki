@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit" target="bbc-mirror">教皇方济各访问希腊拉斯沃斯岛难民营</a>
+</h2>
+<p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160416_vid_japan_earthquake" target="bbc-mirror">视频：日本九州再次发生强震 火山小规模喷发</a>
 </h2>
 <p>当地时间周六（4月16日）凌晨1点25分（格林尼治标准时间周五下午4点25分）发生的里氏7.3级在九州地区已造成至少28人死亡。 日本政府官员表示，伤亡数字可能会持续上升。日本当局一度发出海啸警报，约50分钟后解除。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_chinese_lawyer_detained" target="bbc-mirror">维权律师葛永喜“因巴拿马文件”被警方带走</a>
 </h2>
 <p>中国维权律师葛永喜在广州被警察从家中带走，据称这可能与他在社交网站推特上发表的评论“巴拿马文件”的帖子有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160415_fooc_indian_housewife" target="bbc-mirror">记者来鸿：印度“绝望主妇”为何频频自杀</a>
-</h2>
-<p>每年，印度有超过两万家庭主妇轻生，个中原因何在？为什么社会对这一现象缺乏研究？媒体为什么视而不见？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
