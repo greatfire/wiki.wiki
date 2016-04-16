@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_tiawan_deportation_china_reaction" target="bbc-mirror">中国批评台湾立即释放遭遣返诈骗嫌疑人</a>
+</h2>
+<p>台湾国民党同时发表声明，批评政府准备不周，严重影响国人对政府打击犯罪信心，让台湾遭外界嘲笑为“诈欺犯天堂”。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_china_taiwan_deprotation" target="bbc-mirror">遭马来西亚遣返台籍电话诈骗嫌疑人获释</a>
 </h2>
 <p>台湾当地媒体引述一名嫌疑人的话说，原以为要被带往大陆，很担心，知道被遣送回台，觉得很幸运，因为台湾比较有人权。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>推特在2009年以后被中国大陆封锁，这家总部位于美国旧金山的公司去年3月在香港开设了办公室，希望为中国大陆的广告商提供服务。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160415_uk_terror_arrests_probe_europe" target="bbc-mirror">涉嫌与欧洲袭击有关 四男一女在英国被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160415_coc_china_regularly_inspect" target="bbc-mirror">大家谈中国：巡视“回头看”必须常态化</a>
 </h2>
 <p>改革进入深水区、攻坚期，只有发挥巡视这把“利剑”作用。利剑高悬、震慑常在，巡视监督永远在路上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_carter_south_china_sea" target="bbc-mirror">美国防部长卡特在南中国海登访美国航母</a>
-</h2>
-<p>美国国防部长卡特星期五（4月15日）访问了在南中国海有主权争议海域的美国史坦尼斯号航空母舰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
