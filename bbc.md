@@ -51,7 +51,7 @@
 </h2>
 <p>当地时间周六（4月16日）凌晨1点25分（格林尼治标准时间周五下午4点25分）发生的里氏7.3级在九州地区已造成至少28人死亡。 日本政府官员表示，伤亡数字可能会持续上升。日本当局一度发出海啸警报，约50分钟后解除。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_g20_pledge_combat_tax_haven" target="bbc-mirror">G20财长加强呼吁对抗“避税天堂”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>作为两国建交承诺之一的哥斯达黎加国营炼油厂更新扩建计划由哥方单方宣布终止。中方尚未对是否提交国际仲裁等作出声明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_twitter_new_md_great_china" target="bbc-mirror">中国广告激增  推特任命首位大中华区掌门人</a>
 </h2>
