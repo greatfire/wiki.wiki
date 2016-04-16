@@ -74,7 +74,7 @@
 </h2>
 <p>经过两日的聆讯，该案主审法官判定，一名此前被怀疑说谎的陪审员并无不当行为。法官拒绝了撤销对彼得·梁定罪的动议，对梁的量刑结果将于下周二宣布。                Karsten Moran for The New York Times                前纽约警员彼得·梁周四在布鲁克林的纽约州最高法院。一名法官判定，针对他过失杀人的定罪有效。                                    Karsten Moran for The New York Times                    被告辩护律师指控现年62岁的陪审员迈克尔·巴尔加斯...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160415/t15lakers/" target="nyt-mirror">光荣科比，完美谢幕</a>
 </h2>
