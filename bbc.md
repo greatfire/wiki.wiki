@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_japan_earthquake" target="bbc-mirror">日本九州地震：成千上万人在寒冷潮湿中过夜</a>
+</h2>
+<p>日本九州发生两次强地震之后，成千上万民众周六（4月16日）晚间在临时避难所过夜。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_brazil_rousseff" target="bbc-mirror">巴西总统罗塞夫：弹劾支持者“保护腐败”</a>
 </h2>
 <p>巴西总统迪尔玛·罗塞夫指责支持弹劾她的人谴责无辜者以保护贪腐。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160416_william_kate_taj_india" target="bbc-mirror">剑桥公爵夫妇在印度泰姬陵前留影</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">日本九州地震：7.3级地震再袭熊本市至少20人死亡</a>
 </h2>
 <p>日本南部熊本市发生地震之后一天，周五午夜时分再次发生的剧烈地震比最初的前震更强烈，救援行动仍在继续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_putin_sueddeutsche_zeitung" target="bbc-mirror">巴拿马文件：普京为提及《南德意志报》有误致歉</a>
-</h2>
-<p>俄罗斯总统普京昨天因为误称德国报纸《南德意志报》(Sueddeutsche Zeitung)为美国银行高盛所拥有而道歉，普京说他被助手误导。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
