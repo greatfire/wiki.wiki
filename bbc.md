@@ -21,7 +21,7 @@
 </h2>
 <p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160416_vid_japan_earthquake" target="bbc-mirror">视频：日本九州再次发生强震 火山小规模喷发</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>各国财政官员呼吁，要求各国当局公开离岸空壳公司背后的真正拥有者。同时将那些在信息共享问题上不合作的避税天堂列入黑名单。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_costa_rica_metro_joint_plants_suspend" target="bbc-mirror">哥斯达黎加单方中止与中国合建炼油厂计划</a>
 </h2>
