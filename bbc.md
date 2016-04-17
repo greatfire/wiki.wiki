@@ -57,7 +57,7 @@
 </h2>
 <p>来自多哈的消息称，旨在应对国际石油低价格的会谈因沙特和伊朗两大产油国无法达成一致陷入僵局。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_hongkong_airport_protest" target="bbc-mirror">香港空勤人员抗议特首女儿“行李特权”</a>
 </h2>
