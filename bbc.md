@@ -123,7 +123,7 @@
 </h2>
 <p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">美国大选：华尔街会成希拉里的包袱吗?</a>
 </h2>
