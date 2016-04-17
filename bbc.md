@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160417_qatar_oil_output" target="bbc-mirror">主要石油输出国家产量限制未能达成协议</a>
+</h2>
+<p>世界主要石油输出国家在卡塔尔举行的会议上，因为不能取得共识，因此未能就产量限制达成协议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_brazil_voting" target="bbc-mirror">巴西下议院为是否弹劾总统罗塞夫投票</a>
 </h2>
 <p>巴西国会下院的议员们正就总统罗塞夫涉嫌操纵国家账目，投票决定是否启动弹劾程序。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>大伦敦警察局说，据信一架正要进场降落的英航客机撞上了一架遥控无人飞机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_aid" target="bbc-mirror">日本九州地震：“由衷感谢”台湾的慰问</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_tiawan_deportation_china_reaction" target="bbc-mirror">中国批评台湾立即释放遭遣返诈骗嫌疑人</a>
 </h2>
 <p>台湾国民党同时发表声明，批评政府准备不周，严重影响国人对政府打击犯罪信心，让台湾遭外界嘲笑为“诈欺犯天堂”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_china_taiwan_deprotation" target="bbc-mirror">遭马来西亚遣返台籍电话诈骗嫌疑人获释</a>
-</h2>
-<p>台湾当地媒体引述一名嫌疑人的话说，原以为要被带往大陆，很担心，知道被遣送回台，觉得很幸运，因为台湾比较有人权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
