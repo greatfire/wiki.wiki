@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_showbiz_children" target="bbc-mirror">中国下达广电“限童令”《爸爸去哪儿》被点名批评</a>
+</h2>
+<p>中国广电总局正式发文严禁“炒作明星子女”的真人秀节目，新华社证实《爸爸去哪儿》中国版已停止制作。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_china_taiwan_reax" target="bbc-mirror">日本九州地震：台湾捐款中国讨论热烈</a>
 </h2>
 <p>日本九州熊本县地震踏入第四天，台湾政界民间踊跃捐款，中国网民对地震消息反应热烈。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake" target="bbc-mirror">厄瓜多尔发生里氏7.8级强烈地震</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
 </h2>
 <p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_belgium_minister_airport_security_resignation" target="bbc-mirror">被指忽视机场安全 比利时交通部长辞职</a>
-</h2>
-<p>一份秘密文件显示，比利时机场的安全漏洞早在去年就被欧盟的检查人员发现。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
