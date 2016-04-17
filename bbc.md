@@ -27,7 +27,7 @@
 </h2>
 <p>菲律宾大选热门人物杜特蒂调侃一位被奸杀的澳大利亚受害人的视频被曝光后，受到了广泛谴责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake_update" target="bbc-mirror">厄瓜多尔强烈地震 死亡人数大幅上升</a>
 </h2>
