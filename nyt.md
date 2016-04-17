@@ -140,7 +140,7 @@
 </h2>
 <p>尽管香港已经拥有傲人的城市天际线，它却似乎从未停止过继续建设的步伐。但是，这并没有让香港失去它的灵魂——它依然是亚洲最具激情的创意城市，世界瞩目的中心。                Lam Yik Fei for The New York Times                中心区的大街。                                    Lam Yik Fei for The New York Times                    粗陋的黄竹坑区里，一个艺术画廊的大厅。                                        La...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160414/t14existentialist/" target="nyt-mirror">加缪，纽约的局外人</a>
 </h2>
