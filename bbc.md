@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_japan_quake_us_osprey" target="bbc-mirror">日本九州地震：美军直升机准备投入救灾</a>
+</h2>
+<p>隶属冲绳普天间基地的美军鱼鹰偏转翼直升机已经抵达日本岩口县的岩国基地，准备投入14日发生的九州接连地震救灾工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160417_qatar_oil_output" target="bbc-mirror">主要石油输出国家产量限制未能达成协议</a>
 </h2>
 <p>世界主要石油输出国家在卡塔尔举行的会议上，因为不能取得共识，因此未能就产量限制达成协议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit_migrants" target="bbc-mirror">教皇访问希腊难民营带走12名叙利亚难民</a>
 </h2>
 <p>由教皇带往梵蒂冈的12名叙利亚难民来自于3个穆斯林家庭，包括6名儿童，他们的家在叙利亚战争中被炸毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_tiawan_deportation_china_reaction" target="bbc-mirror">中国批评台湾立即释放遭遣返诈骗嫌疑人</a>
-</h2>
-<p>台湾国民党同时发表声明，批评政府准备不周，严重影响国人对政府打击犯罪信心，让台湾遭外界嘲笑为“诈欺犯天堂”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
