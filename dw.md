@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXF4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸大赦政治犯</a>
 </h2>
@@ -234,7 +234,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IW1U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国立法加强对飞行员药物酒精检测</a>
 </h2>
@@ -260,7 +260,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12名难民随教宗方济各离开希腊</a>
 </h2>
