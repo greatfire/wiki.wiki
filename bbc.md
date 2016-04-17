@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_china_taiwan_reax" target="bbc-mirror">日本九州地震：台湾捐款中国讨论热烈</a>
+</h2>
+<p>日本九州熊本县地震踏入第四天，台湾政界民间踊跃捐款，中国网民对地震消息反应热烈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake" target="bbc-mirror">厄瓜多尔发生里氏7.8级强烈地震</a>
 </h2>
 <p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，太平洋海啸预警中心警告或见1米高海浪。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>巴西总统迪尔玛·罗塞夫指责支持弹劾她的人谴责无辜者以保护贪腐。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160416_william_kate_taj_india" target="bbc-mirror">剑桥公爵夫妇在印度泰姬陵前留影</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_belgium_minister_airport_security_resignation" target="bbc-mirror">被指忽视机场安全 比利时交通部长辞职</a>
 </h2>
 <p>一份秘密文件显示，比利时机场的安全漏洞早在去年就被欧盟的检查人员发现。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_lou_jiwei_rating_agencies_criticism" target="bbc-mirror">楼继伟：评级机构调低中国评级展望有偏见</a>
-</h2>
-<p>中国财政部长楼继伟周五（4月15日）在华盛顿的一场记者会上表示，国际信用评价机构调低对中国主权信用评级的展望，并不能反应中国经济的实际情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
