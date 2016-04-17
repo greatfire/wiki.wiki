@@ -123,19 +123,19 @@
 </h2>
 <p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">国际纵横：华尔街会成希拉里的包袱吗?</a>
 </h2>
 <p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
 </h2>
 <p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
