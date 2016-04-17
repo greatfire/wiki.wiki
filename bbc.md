@@ -21,7 +21,7 @@
 </h2>
 <p>日本官房长官菅义伟表示感谢台湾的慰问和提议支援救灾，但是目前日本只接受驻日美军所提供的援助。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_candidate_comments_condemned" target="bbc-mirror">菲总统候选人杜特蒂因调侃强奸受害人遭批</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，当局表示数以百计民众死伤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_showbiz_children" target="bbc-mirror">中国下达广电“限童令”《爸爸去哪儿》被点名批评</a>
 </h2>
