@@ -39,13 +39,13 @@
 </h2>
 <p>巴西总统迪尔玛·罗塞夫指责支持弹劾她的人谴责无辜者以保护贪腐。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160416_william_kate_taj_india" target="bbc-mirror">剑桥公爵夫妇在印度泰姬陵前留影</a>
 </h2>
 <p>正在印度访问的英国剑桥公爵夫妇—威廉与凯特—像威廉的母亲戴安娜王妃24年前那样在著名的泰姬陵前的凳子上拍照留念。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit_migrants" target="bbc-mirror">教皇访问希腊难民营带走12名叙利亚难民</a>
 </h2>
