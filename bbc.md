@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_aid" target="bbc-mirror">日本九州地震：“由衷感谢”台湾的慰问</a>
+</h2>
+<p>日本官房长官菅义伟表示感谢台湾的慰问和提议支援救灾，但是目前日本只接受驻日美军所提供的援助。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_candidate_comments_condemned" target="bbc-mirror">菲总统候选人杜特蒂因调侃强奸受害人遭批</a>
 </h2>
 <p>菲律宾大选热门人物杜特蒂调侃一位被奸杀的澳大利亚受害人的视频被曝光后，受到了广泛谴责。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_oil_price" target="bbc-mirror">石油输出大国多哈会议陷入僵局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit" target="bbc-mirror">教皇方济各访问希腊拉斯沃斯岛难民营</a>
 </h2>
 <p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160416_vid_japan_earthquake" target="bbc-mirror">视频：日本九州再次发生强震 火山小规模喷发</a>
-</h2>
-<p>当地时间周六（4月16日）凌晨1点25分（格林尼治标准时间周五下午4点25分）发生的里氏7.3级在九州地区已造成至少28人死亡。 日本政府官员表示，伤亡数字可能会持续上升。日本当局一度发出海啸警报，约50分钟后解除。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
