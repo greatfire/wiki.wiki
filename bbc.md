@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake_update" target="bbc-mirror">厄瓜多尔强烈地震 死亡人数大幅上升</a>
+</h2>
+<p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_oil_price" target="bbc-mirror">石油输出大国多哈会议陷入僵局</a>
 </h2>
 <p>来自多哈的消息称，旨在应对国际石油低价格的会谈因沙特和伊朗两大产油国无法达成一致陷入僵局。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_g20_pledge_combat_tax_haven" target="bbc-mirror">G20财长加强呼吁对抗“避税天堂”</a>
 </h2>
 <p>各国财政官员呼吁，要求各国当局公开离岸空壳公司背后的真正拥有者。同时将那些在信息共享问题上不合作的避税天堂列入黑名单。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_costa_rica_metro_joint_plants_suspend" target="bbc-mirror">哥斯达黎加单方中止与中国合建炼油厂计划</a>
-</h2>
-<p>作为两国建交承诺之一的哥斯达黎加国营炼油厂更新扩建计划由哥方单方宣布终止。中方尚未对是否提交国际仲裁等作出声明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
