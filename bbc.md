@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_brazil_voting" target="bbc-mirror">巴西下议院为是否弹劾总统罗塞夫投票</a>
+</h2>
+<p>巴西国会下院的议员们正就总统罗塞夫涉嫌操纵国家账目，投票决定是否启动弹劾程序。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160417_uk_drone_airlines" target="bbc-mirror">伦敦希思罗机场惊传无人机撞上民航客机</a>
+</h2>
+<p>大伦敦警察局说，据信一架正要进场降落的英航客机撞上了一架遥控无人飞机。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_aid" target="bbc-mirror">日本九州地震：“由衷感谢”台湾的慰问</a>
 </h2>
 <p>日本官房长官菅义伟表示感谢台湾的慰问和提议支援救灾，但是目前日本只接受驻日美军所提供的援助。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_oil_price" target="bbc-mirror">石油输出大国多哈会议陷入僵局</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160416_china_taiwan_deprotation" target="bbc-mirror">遭马来西亚遣返台籍电话诈骗嫌疑人获释</a>
 </h2>
 <p>台湾当地媒体引述一名嫌疑人的话说，原以为要被带往大陆，很担心，知道被遣送回台，觉得很幸运，因为台湾比较有人权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit" target="bbc-mirror">教皇方济各访问希腊莱斯沃斯岛难民营</a>
-</h2>
-<p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit" target="bbc-mirror">教皇方济各访问希腊拉斯沃斯岛难民营</a>
-</h2>
-<p>教皇在飞往莱斯沃斯岛途中对记者们说，“这是一次悲伤的访问，我们将目睹二战以来最严重的人道危机”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
