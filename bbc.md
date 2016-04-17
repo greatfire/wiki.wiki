@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_school_polluted" target="bbc-mirror">常州外国语学校新址“污染”影响数百学生</a>
+</h2>
+<p>继中国多家媒体今年1月披露校址环境导致学生健康问题后，中央电视台周日报道引述的环评结论与当地环境科学院的结论截然相反。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_taiwan_ministry_of_justice" target="bbc-mirror">台湾法务部长批评立法委员“操弄民粹”</a>
 </h2>
 <p>台湾法务部长罗莹雪亲自撰写的新闻稿还批评立法委员及一些政治名嘴“不分青红皂白”评论法务部与中国协商侦办台湾嫌犯的方式。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">美国大选：华尔街会成希拉里的包袱吗?</a>
-</h2>
-<p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">国际纵横：华尔街会成希拉里的包袱吗?</a>
 </h2>
 <p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
 <p>
