@@ -21,7 +21,7 @@
 </h2>
 <p>香港政府发言人回应机场静坐示威称，“有关行李的物主获得确认，行李在进入离境禁区前，亦经过保安检查。事件中，机场和航机的安全没有受到影响”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_school_polluted" target="bbc-mirror">常州外国语学校新址“污染”影响数百学生</a>
 </h2>
