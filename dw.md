@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXF4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸大赦政治犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）缅甸总统吴廷觉（Htin Kyaw)在该国佛教新年第一天宣布大赦83名政治犯，以在新的一年里推动该国的民族和解。在新年演讲中，这位全国民主联盟（NLD）政治家还表达了释放更多政治犯的决心。他说："我们将继续努力，释放那些因政治议题而面对审讯的政治犯、活动人士和学生。"</p>
+<p>
+尚不清楚的是，此次获得大赦的囚犯是否真的都是政治犯。据来自亲属的消息，获得大赦的人中有5名2014年被判10年监禁的记者。他们先前曾报道过一个化学武器工厂的修建。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194026/19151526" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19151526_401,00.jpg" alt="Myanmar Vereidigung Regierung - Htin Kyaw & Thein Sein" title="3月30日，缅甸军政府统治结束后的首届民选政府宣誓就职"></a>
+<p>3月30日，缅甸军政府统治结束后的首届民选政府宣誓就职</p>
+</div> 
+<p>
+<b>估计仍有数百名政治犯在押</b></p>
+<p>
+据警方消息，自三月底新政府就任后，已有近200名政治活跃人士获释，其中包括数十名因参与学生抗议而被关押一年多的人。缅甸监狱目前还关押着多少活跃人士，外界尚不清楚。观察家估计仍有数百名活跃人士在狱中。</p>
+<p>
+吴廷觉总统是诺贝尔和平奖得主、民主领袖昂山素季的亲密助手。因缅甸宪法中的一个条款规定，亲人拥有外国籍者无资格担任总统，身为全国民主联盟主席的昂山素季不能担任总统。不过，除任外长外，昂山素季还任教育、电力及能源部部长，并担任"国务顾问"，是吴廷觉身后真正的掌权者。在被任命为"国务顾问"，昂山素季发表声明，宣布把释放所有政治犯作为政府的首要任务。在缅甸军政府的统治下，昂山素季被软禁家中长达15年。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXEz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国为前外长根舍举行国葬</a>
 </h2>
 <p>
@@ -40,7 +69,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXD9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔发生强震 部分地区戒严</a>
 </h2>
@@ -956,78 +985,6 @@ rechts
 
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWXJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔为法院审理波默曼侮辱埃尔多安案开绿灯</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)默克尔在新闻发布会上同时也透露，就是否授权德国司法当局对讽刺电视节目主持人波默曼(Jan Böhmermann)进行刑事诉讼，执政联盟内部一度存在分歧。她在新闻发布会上多次强调，德国是一个法治国家，因此权衡当事人的人身权利与新闻、艺术创作自由的，并非德国政府，而是法院以及检察院。"最终决定权不应在德国政府，而在司法机关。"默克尔解释说，德国政府是按照德国刑法第103条以及第104条的规定，授权司法机关审理此案的；这一授权并不意味着德国政府对波默曼案作出了论断，也不意味德国政府干预司法。</p>
-<p>
-根据德国刑法第103条，侮辱外国元首罪最高可判五年有期徒刑。不过，刑法第104条同时又规定，司法机关依据刑法103条立案，必须要由外国当局向德国政府提出相关立案要求、并由后者授权司法机关。</p>
-<p>
-默克尔同时还表示，刑法103条已经不合时宜。对该条款进行修订的立法草案已经形成，德国政府将力争推动该刑法修正案在本届议会立法任期内(即2017年联邦大选前)通过、并在2018年正式生效。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19191313/19163207" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19163207_401,00.jpg" alt="Screenshot Jan Böhmermann in ZDF Neo Magazin Royale rezitiert Gedicht über Erdogan"></a>
-
-</div> <p>
-在3月31日德国电视二台播出的"Neo Magazin Royal"中，主持人波默曼拿土耳其总统埃尔多安开涮。他读了一首饱含人身攻击这名总统的恶俗诗文，里面出现埃尔多安"对库尔德人和基督教徒拳打脚踢、同时看着儿童色情片"以及"变态、肮脏、恋兽癖" 等字眼。</p>
-<p>
-但波默曼事先强调这首诗是个"诽谤式批评"的典型例子，是"绝对不能播出"、"会惹来官司的"，他拿出来念是为了表明这才是"真正的诋毁和侮辱"，超越了讽刺的界限。这个噱头的背景是北德意志电视台（NDR）不久前的时政讽刺节目"Extra 3"播出了一首嘲讽埃尔多安的歌曲，批评他打压新闻自由、侵犯人权。土耳其对此大为震怒，德国驻安卡拉大使因此被土耳其外交部召见。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A2%AB%E5%91%8A%E5%BE%B7%E5%9B%BD%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%9A%82%E5%81%9C%E8%8A%82%E7%9B%AE/a-19179639" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">被告德国主持人暂停节目</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其总统埃尔多安将德国讽刺节目主持人波默曼告上法庭的次日，该节目宣布本周停播。而这名主持人目前已受到警方保护。 (12.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BE%AE%E8%BE%B1%E5%A4%96%E5%9B%BD%E9%A6%96%E8%84%91-%E5%BE%B7%E8%AE%BD%E5%88%BA%E8%8A%82%E7%9B%AE%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%9D%A2%E4%B8%B4%E5%AE%98%E5%8F%B8/a-19170957" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">侮辱外国首脑 德讽刺节目主持人面临官司</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国一档电视讽刺节目对土耳其总统埃尔多安的贬损，再次引起土耳其方的震怒。这一次德国司法当局也行动起来，对节目主持人展开调查。 (07.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E8%BF%99%E4%B8%AA%E6%81%AC%E4%B8%8D%E7%9F%A5%E8%80%BB%E7%9A%84%E5%AE%B6%E4%BC%99/a-19186135" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：“这个恬不知耻的家伙”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国电视二台讽刺节目（Neo Magazin Royal）主持人波默曼以一首恶俗诗引发国际纠纷，并使总理默克尔里外不是人。这不是一般人能做到的。专栏作者张丹红对他表示敬意。
-(14.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此后，默克尔与土耳其总理通电话，表示波默曼的恶俗诗是"恶意中伤"。而土耳其总统埃尔多安随后也分别以国家元首以及个人身份，要求德国当局追究波默曼的刑事责任。</p>
-<p>
-面临外界压力的波默曼则
-<a href="http://dw.com/zh/%E8%A2%AB%E5%91%8A%E5%BE%B7%E5%9B%BD%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%9A%82%E5%81%9C%E8%8A%82%E7%9B%AE/a-19179639">取消了本周的讽刺节目</a>"Neo Magazin Royal"。</p>
-<p>
-<b>难民危机 欧盟有求于土耳其</b></p>
-<p>
-目前，由于独特的地理位置，土耳其在难民危机中起到关键作用；欧盟希望土耳其能够有效地拦截中东难民前往欧洲。根据欧盟与土耳其达成的协议，土耳其已经从今年3月底起接纳从希腊遣返的难民；而每遣返一名非法难民，欧盟就将从土耳其的难民营中以合法途径接走一名叙利亚难民。</p>
-<p>
-按照计划，下周六(4月23日)，德国总理默克尔、欧洲理事会主席图斯克(Donald Tusk)等欧洲政要将共同对土耳其进行访问。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
