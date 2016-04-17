@@ -17,6 +17,112 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ITuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳工出国赚外汇遭剥削</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）在朝鲜人心目中，赴海外打工象征着更好的社会地位，不少人通过贿赂和裙带关系取得这样的机会。42岁的李松姬（音）2000年初起曾经在中国大连的一家朝鲜餐厅工作，如今居住在韩国。她表示，朝鲜的女性憧憬到海外担任女服务员。</p>
+<p>
+李松姬以及其他三名朝鲜人的故事，或许能反映出成千上万被送往海外赚取外汇的朝鲜人的悲惨境遇。人权组织对朝鲜民众在国内人权遭践踏的情形予以谴责，并形容这些在海外打工的朝鲜人是现代版奴工。</p>
+<p>
+李松姬原本计划通过海外工作经验提升社会地位以觅得良婿。另外三名朝鲜男性则希望在一般为期三年的海外工作结束后，购买电视、卡式收录机和冰箱。</p>
+<p>
+90年代末曾在科威特一处建筑工地工作的林日（音）表示，他见过从国外打工返国的朝鲜人抽着高档香烟，出门喝酒。"对一般人而言，这样的东西遥不可及。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19181206/19180829" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19180829_404,00.jpg" alt="Nordkorea Zwangsarbeiter im Ausland" title="朝鲜人林日曾在科威特作木工，但从未领到承诺给他的每月120美元工资"></a>
+<p>朝鲜人林日曾在科威特作木工，但从未领到承诺给他的每月120美元工资</p>
+</div> 
+<p>
+多名韩国专家及活动分子在访问了近年曾在海外打工的朝鲜劳工或脱北者后得出结论，许多在海外工作的朝鲜人确实与林日持相同观点。</p>
+<p>
+据脱北者们透露，普通朝鲜劳工的月薪不到一美金。许多朝鲜家庭通过非法市场赚钱。</p>
+<p>
+<b>朝鲜政府的生存工具</b></p>
+<p>
+韩国峨山政策研究院的朝鲜问题专家Go Myong-Hyun表示，"从我们的观点看来，这是剥削劳工。但对他们而言，出国是特殊利益。他们将其视为摆脱在家乡恶劣生活的机会。问题是朝鲜政府正利用这样的想法。"</p>
+<p>
+朝鲜当局否认其劳工受到虐待，并称国际的批评是试图破坏其体制的阴谋。韩国情报部门表示，目前有5万至6万朝鲜人在全球约50个国家工作，其中多数人在俄罗斯及中国。部分专家相信，在海外打工的朝鲜人数更高。位于首尔的非营利机构朝鲜战略中心在2012年发表的一份报告指出，朝鲜海外劳工每年为国库赚进1.5亿至2.4亿美元的外汇。</p>
+<p>
+专家一致认为，长期遭受国际制裁的朝鲜正借由扩大劳工出口增加合法外汇收入。多数人被中国的工厂和餐厅雇用，或是在俄罗斯伐木场和建筑工地工作；其他人则在中东参加建筑工程，或在非洲建设大型政治塑像、教授跆拳道或提供健康护理。峨山政策研究院估计，这些人月收入介于120至150美元之间。 </p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19181206/19077561" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19077561_401,00.jpg" alt="China Okryugwan Restaurant in Peking" title="朝鲜在海外经营餐厅赚取外汇"></a>
+<p>朝鲜在海外经营餐厅赚取外汇</p>
+</div> 
+<p>
+朝鲜通常会派遣生活相对富裕、忠诚的公民出国工作，这样的群体被认为较不易受外国文化影响。朝鲜专家表示，被送出国的多数是已婚男性，其伴侣必须待在国内，以减少其脱北的可能性。</p>
+<p>
+李松姬原本是语文教师，其父以15000朝鲜圆（约合70美金）贿赂当地官员，为她谋得服务员的工作。林日则用20瓶高档酒和30包香烟行贿。1995年至1999年在西伯利亚担任卡车司机的金锡俊（音）表示，他是透过亲戚的牵线取得工作，当他得知能出国时喜出望外，"那可能是我一生最美好的时刻"。</p>
+<p>
+然而，多数朝鲜劳工在海外的实际经历都相当悲惨黯淡。</p>
+
+<p>
+<b>日以继夜的劳动</b></p>
+
+<p>
+李松姬表示，她每月只有一天休假，在接获母亲死讯时也必须工作。朝鲜秘密警察监视着女服务员的行动，私藏小费便会挨打。"有时客人会碰触我们的身体，但我们不能拒绝，因为我们的任务就是尽可能讨好他们，让他们掏出更多钱。当客人为我们斟酒，我们必须一饮而尽，但不能喝醉，否则会被批评对党不忠诚。" 她回忆称，一些女同事因为无法达到业绩，不得不陪客人上酒店发生关系，获取约650元人民币的报酬。</p>
+<p>
+林日则在科威特作了数月木工。他表示虽然在四周围布满铁丝网的工地从清晨工作至半夜，但未领到承诺给他的每月120美元工资。他在得知附近的孟加拉国和印尼工人每月至少有450美元收入时，心中气愤难平。</p>
+<p>
+另一名曾在俄罗斯伐木场工作的李永浩（音）则任卡车司机。他经常每日工作12至14小时，但从未思考过自己的工作条件。"奴工？我当时并没有真的想过这样的事。我只想着每月能赚多少钱。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19181206/19180833" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19180833_401,00.jpg" alt="Nordkorea Zwangsarbeiter im Ausland" title="曾在俄罗斯伐木场工作的李永浩表示，他经常每日工作12至14小时"></a>
+<p>曾在俄罗斯伐木场工作的李永浩表示，他经常每日工作12至14小时</p>
+</div> 
+<p>
+被西伯利亚另一处伐木场雇用的金锡俊与约900名朝鲜人一起工作。金锡俊称，在任职期间曾见到数十名工人死亡，其中许多人是被倾倒的树木压死。</p>
+<p>
+上述四人最后都在海外工作时脱北。逃到韩国的李松姬表示："我不想回到一个落后国家。"李松姬在脱北后得知，朝鲜当局强迫她的亲戚搬迁到偏远地区或实施更严厉的监视，以对她的叛逃进行报复。</p>
+<p>
+其他三名受访的朝鲜男性则对家人的命运一无所知。金锡俊表示，虽然"在尝到自由的滋味后"他选择不再回到朝鲜，但他仍思念在朝鲜的家人，包括在他离家时才刚出生不久的女儿。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IW1U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国立法加强对飞行员药物酒精检测</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国之翼空难发生一年之后，联邦议院通过了加强对飞行员安全监管的相关法律。根据新的法律规定，如果飞行员涉嫌服用药物、酒精或者其他刺激神经的物质，航空公司须对该飞行员进行飞前检测。除此之外，新的法律还计划对所有飞行员进行抽检。</p>
+<p>
+此外，航空公司还需单独设立一个数据库，储存对飞行员定期药检的结果。这些检查结果是鉴定飞行员是否可以获准飞行的基础。</p>
+<p>
+联邦交通部长多布林德在联邦议院的辩论会上表示，全世界的航空安全专家在讨论这一问题时都认为这样的监督可以对航空安全产生积极的效应。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19189340/19113786" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19113786_401,00.jpg" alt="Germanwings Flug 4U 9525 Neuer Bericht" title="2015年3月德国之翼空难导致150人丧生"></a>
+<p>2015年3月德国之翼空难导致150人丧生</p>
+</div> 
+<p>
+2015年3月，德国之翼的一架客机在法国境内的阿尔卑斯山脉坠毁。根据调查，飞机的副驾驶员故意驾机撞山，导致机上150人全部丧生。这名飞行员长期受到心理问题困扰。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IWy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12名难民随教宗方济各离开希腊</a>
 </h2>
 <p>
@@ -950,144 +1056,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWNx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴拿马文件”重压之下 西班牙工业部长辞职</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E4%BA%94%E5%9B%BD%E6%96%BD%E5%8E%8B-%E4%BF%83%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%89%93%E5%87%BB%E9%81%BF%E7%A8%8E%E6%B4%97%E9%92%B1/a-19190472" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲五国施压 促巴拿马打击避税洗钱</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两周前，“巴拿马文件”被披露后，这个中美洲国家正面临越来越大的国际压力。日前，德国、英国、法国、意大利以及西班牙这五个欧洲国家提出倡议，在全球范围内有效打击逃税、洗钱等行为。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%85%AC%E5%BC%80%E5%85%B6%E6%94%B6%E5%85%A5%E7%A8%8E%E5%8D%95/a-19177047" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦公开其收入税单</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国首相卡梅伦公布了他6年来的报税税单。此前"巴拿马文件"曝光了卡梅伦父亲生前拥有离岸基金使卡梅伦本人深受压力。 (10.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%9F%E8%AE%A9%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%8F%97%E5%8E%8B/a-19172758" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"巴拿马文件"也让卡梅伦受压</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国首相卡梅伦终于承认，已故父亲曾参与一家巴拿马“空壳公司”生意。卡梅伦并非“巴拿马文件”事件以来被迫表态的唯一顶级领导人。
-(08.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%B0%E5%B2%9B%E6%80%BB%E7%90%86%E8%BF%AB%E4%BA%8E%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E5%8E%8B%E5%8A%9B%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-19165551" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">冰岛总理迫于"巴拿马文件"压力宣布辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>记录了世界各国名人政要及其家属财富信息的"巴拿马文件"曝光后，第一位被"巴拿马文件"压倒的国家领导人已经出现。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网)现年58岁的索利亚(José Manuel Soria)同时也宣布辞去国会议员以及西班牙人民党加纳利群岛主席职务。</p>
-<p>
-索利亚说，他辞职是因为他对人民党以及西班牙政府造成了损害，"这在当前政治情势下尤其严重"。此前，索利亚一度驳回有关他卷入离岸公司业务的指控，但是很快就陷入自相矛盾的境地。在辞职声明中，索利亚依然否认有违法行为，并强调他的辞职是为人民党作出的自我牺牲。</p>
-<p>
-近年来，执政的西班牙人民党已经卷入了数起腐败丑闻。在去年12月举行的国会大选中，尽管人民党依然保持住了第一大党的地位，但是却失去了绝对多数议席。目前，第二大党西班牙社会党正在尝试组阁。目前的看守内阁首相拉霍伊(人民党)则寄希望于社会党组阁失败，从而能够在今年6月26日重新举行大选。</p>
-<p>
-西班牙媒体此前报道指出，"巴拿马文件"显示索利亚曾经在1992年短暂地执掌过一家离岸公司，为期两个月。该报道出现后，索利亚很快就召开新闻发布会，否认和巴拿马的离岸公司有任何关联。但是，西班牙媒体随后紧追不舍，指出索利亚与离岸公司的关联并不止1992年的两个月。</p>
-<p>
-"巴拿马文件"迄今已经导致
-<a href="http://dw.com/zh/%E5%86%B0%E5%B2%9B%E6%80%BB%E7%90%86%E8%BF%AB%E4%BA%8E%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E5%8E%8B%E5%8A%9B%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-19165551">冰岛总理辞职</a>，而英国首相
-<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%85%AC%E5%BC%80%E5%85%B6%E6%94%B6%E5%85%A5%E7%A8%8E%E5%8D%95/a-19177047">卡梅伦也迫于压力</a>向公众承认他和离岸公司有关联。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-</p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWJk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲五国施压 促巴拿马打击避税洗钱</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)上述欧洲五国的财长是在国际货币基金组织年会即将召开前提出该倡议的。同时，他们还正在G20集团内寻求更多的支持。国际货币基金组织总裁拉加德(Christine Lagarde)已经对欧洲五国的该倡议表示欢迎。</p>
-<p>
-五国财长希望能够在所有国家的公司登记内容中，公开空壳公司、信托基金等背后的操纵者以及受益者。他们还希望，各国之间能够交换相关信息，从而对这些空壳公司的实际受益人进行征税。2014年，已经有 98个国家达成一致，就税务数据建立自动交换机制。不过美国以及一些小国并没有加入该协议。</p>
-<p>
-两周前，多国记者联手公布了调查，指出在中美洲小国巴拿马存在20多万空壳公司，其背后受益人包括全球商界巨头、多国政要。现在，据国际经合组织(OECD)秘书长古里亚(Angel Guria)透露，巴拿马已经决定今后与别国交换税务数据。古里亚说，这将是"正确的一步"。不过，对于巴拿马而言，这也将意味着许多金融业务就此告别巴拿马。按照计划，税务信息的交换工作2017年就将启动。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19190472/19190002" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19190002_401,00.jpg" alt="Washington Schäuble Osborne, Sapin de Guindos Lagarde" title="从左至右依次为：英国财政大臣奥斯本、德国财长朔伊布勒、法国财长萨潘、西班牙经济部长德金多斯、国际货币基金组织总裁拉加德。"></a>
-<p>从左至右依次为：英国财政大臣奥斯本、德国财长朔伊布勒、法国财长萨潘、西班牙经济部长德金多斯、国际货币基金组织总裁拉加德。</p>
-</div> 
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%8F%AD%E5%BC%80%E9%A6%99%E6%B8%AF%E7%81%B0%E8%89%B2%E9%87%91%E8%9E%8D%E5%9C%B0%E5%B8%A6/a-19185917" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”揭开香港灰色金融地带</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据香港《南华早报》报道，莫萨克•冯赛卡律师事务所30%的业务来自于中国客户，而该事务所最忙碌的办公室就在香港。 (14.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%9D%8E%E5%98%89%E8%AF%9A%E6%A6%9C%E4%B8%8A%E6%9C%89%E5%90%8D/a-19182936" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”李嘉诚“榜上有名”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据澳大利亚ABC电视台报道，香港首富李嘉诚也是“巴拿马文件”所涉及的莫萨克•冯赛卡律师事务所的客户。据报道，长江基建通过该事务所在香港的办公室，在巴拿马和英属维京群岛开设了一系列子公司。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AD%A6%E6%96%B9%E7%AA%81%E5%87%BB%E6%90%9C%E6%9F%A5%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%B6%89%E6%A1%88%E5%BE%8B%E6%89%80/a-19182715" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">警方突击搜查“巴拿马文件”涉案律所</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”涉案律所莫萨克•冯赛卡（Mossack Fonseca）又遇到新的大麻烦。当地检察机关对该公司的总部进行了突击搜查。据称，搜查的目的也是寻找有组织犯罪的迹象。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%AB%98%E5%B1%82%E9%A6%96%E6%AC%A1%E5%AF%B9%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A1%A8%E6%80%81/a-19175020" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国高层首次对"巴拿马文件"表态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>外交部长王毅是首位针对"巴拿马文件"公开表态的中国政府高层领导人。在与德国外长施泰因迈尔共同面对国际媒体的记者时，王毅表示中国政府已经看到了"巴拿马文件"所透露和澄清的信息，有意弄清事实真相。 (08.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>欧洲五国拟树立标杆</b></p>
-<p>
-德国、英国、法国、意大利以及西班牙这五个欧洲国家则希望能够先行一步，打击避税天堂、切断非法资金流动。德国财长朔伊布勒(Wolfgang Schäuble)强调，应当利用眼下由"巴拿马文件"促成的有利时机，达成全球性的方案。英国财政大臣奥斯本(George Osborne)则说："对于那些将应缴税款藏在黑暗角落的人，这将是一次重击。"奥斯本还强调了国际合作的重要性，认为没有任何一个国家能够单独完成此项任务。法国财政萨潘(Michel Sapin)则要求对拒绝参与国际税务合作的国家进行制裁，从而推动税务透明化。</p>
-<p>
-本年度的G20集团轮值主席国是中国。欧洲五国财长也向中国政府致函，强调此项倡议的重要意义。他们希望，明年德国担任G20轮值主席国时，能够就全球税务合作达成决定，落实此项倡议。而现在，欧洲五国将争取首先落实该倡议，从而为全球各国树立一个榜样。</p>
-<p>
-值得一提的是，欧洲五国财长的倡议中，还要求将不予合作的国家列入黑名单，从而限制别国与这些"黑名单"国家的相关业务往来。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
