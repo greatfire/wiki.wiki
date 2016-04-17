@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake" target="bbc-mirror">厄瓜多尔发生里氏7.8级强烈地震</a>
+</h2>
+<p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，太平洋海啸预警中心警告或见1米高海浪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_eu_iran" target="bbc-mirror">欧盟与伊朗关系“翻开新一页”</a>
 </h2>
 <p>欧盟外交政策负责人费代丽卡·莫盖里尼访问伊朗时表示，欧盟与伊朗之间的外交关系已“翻开新一页”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_china_lou_jiwei_rating_agencies_criticism" target="bbc-mirror">楼继伟：评级机构调低中国评级展望有偏见</a>
 </h2>
 <p>中国财政部长楼继伟周五（4月15日）在华盛顿的一场记者会上表示，国际信用评价机构调低对中国主权信用评级的展望，并不能反应中国经济的实际情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160415_japan_earthquake_kumamoto" target="bbc-mirror">里氏7.1级强烈地震重创日本熊本市周边</a>
-</h2>
-<p>这场地震发生在东京时间周六早晨1点25分，即格林尼治标准时间周五下午4点25分，震源深度为10公里。第二次地震也随之而来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
