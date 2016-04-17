@@ -45,7 +45,7 @@
 </h2>
 <p>日本九州发生两次强地震之后，成千上万民众周六（4月16日）晚间在临时避难所过夜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_brazil_rousseff" target="bbc-mirror">巴西总统罗塞夫：弹劾支持者“保护腐败”</a>
 </h2>
