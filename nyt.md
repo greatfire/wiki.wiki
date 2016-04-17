@@ -74,7 +74,7 @@
 </h2>
 <p>脸部被重击、流血、摔倒……一名粉丝将林书豪近年来遭遇恶意犯规的片段剪成视频，迅速吸引百万点击，引发了关于NBA判罚公平性的质疑，并激起有关种族偏见的讨论。                Chuck Burton/Associated Press                对手与裁判员对待林书豪的方式引发其粉丝不满。                                    Mark J. Terrill/Associated Press                    1月9日，在被韦斯利·约翰逊撞击后，林书豪鼻子流血，但是裁判没有吹罚犯规。               ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160415/c15hongmuseum/" target="nyt-mirror">香港六四纪念馆将被迫关闭迁址</a>
 </h2>
