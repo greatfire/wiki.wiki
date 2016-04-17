@@ -21,7 +21,7 @@
 </h2>
 <p>日本九州熊本县地震踏入第四天，台湾政界民间踊跃捐款，中国网民对地震消息反应热烈。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake" target="bbc-mirror">厄瓜多尔发生里氏7.8级强烈地震</a>
 </h2>
