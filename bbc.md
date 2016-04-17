@@ -21,7 +21,7 @@
 </h2>
 <p>巴西国会下院的议员们正就总统罗塞夫涉嫌操纵国家账目，投票决定是否启动弹劾程序。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160417_uk_drone_airlines" target="bbc-mirror">伦敦希思罗机场惊传无人机撞上民航客机</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾法务部长罗莹雪亲自撰写的新闻稿还批评立法委员及一些政治名嘴“不分青红皂白”评论法务部与中国协商侦办台湾嫌犯的方式。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160417_gal_ecuador_earthquake" target="bbc-mirror">图辑：厄瓜多尔里氏7.8级地震造成严重伤亡</a>
 </h2>
