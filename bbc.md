@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_hongkong_airport_protest" target="bbc-mirror">香港空勤人员抗议特首女儿“行李特权”</a>
+</h2>
+<p>香港政府发言人回应机场静坐示威称，“有关行李的物主获得确认，行李在进入离境禁区前，亦经过保安检查。事件中，机场和航机的安全没有受到影响”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_school_polluted" target="bbc-mirror">常州外国语学校新址“污染”影响数百学生</a>
 </h2>
 <p>继中国多家媒体今年1月披露校址环境导致学生健康问题后，中央电视台周日报道引述的环评结论与当地环境科学院的结论截然相反。</p>
@@ -130,12 +136,6 @@
 <p>推特在2009年以后被中国大陆封锁，这家总部位于美国旧金山的公司去年3月在香港开设了办公室，希望为中国大陆的广告商提供服务。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160415_uk_terror_arrests_probe_europe" target="bbc-mirror">涉嫌与欧洲袭击有关 四男一女在英国被捕</a>
-</h2>
-<p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
