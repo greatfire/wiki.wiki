@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXD9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔发生强震 部分地区戒严</a>
+</h2>
+<p>
+<p>
+厄瓜多尔副总统戈拉斯（Jorge Glas）宣布，强烈地震发生后，目前死亡人数已经攀升至77人。他同时表示，为了维护公共秩序，当局已派出数千名士兵。马纳比已经发生骚乱，受灾最严重的六个地区，目前已经宣布进入戒严状态。</p>
+<p>
+全境大部地区灾情严重</p>
+<p>
+本次地震强度为里氏7.8级，是该国近几十年来最严重的一次地震。震中位于该国西北部海岸线附近，距离地表20公里。方圆数百公里内的大部分城市均有震感。据《电讯报》报道，在埃丝美拉达市，共有71座房屋倒塌，32人受伤。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193907/19193770" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19193770_401,00.jpg" alt="Ecuador Erdbeben - Schäden in Guayaquil" title="瓜亚奎尔市受损也相当严重"></a>
+<p>瓜亚奎尔市受损也相当严重</p>
+</div> 
+<p>
+首都基多也受到地震影响，居民纷纷逃往空旷地带，部分地区供电和电话通讯中断。</p>
+<p>
+担心海啸发生</p>
+<p>
+总统克雷亚（Rafael Correa)通过推特呼吁民众振作起来。地震发生时，克雷亚正在欧洲访问。他表示，鉴于有发生海啸的危险，沿海居民应向内地转移。太平洋海啸预警中心此前曾对太平洋沿岸十几个国家发出海啸警报，稍后又撤回了警报。不过对厄瓜多尔的警报依然有效。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193907/19193723" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19193723_401,00.jpg" alt="Ecuador Erdbeben - Schutzsuchende in Quito" title="首都基多居民在街道上避震"></a>
+<p>首都基多居民在街道上避震</p>
+</div> 
+<p>
+厄瓜多尔位于所谓的太平洋火山圈上，这一火山圈包括大约450个活火山，火山圈总长四万公里，形状类似马鞍铁。不同地球板块在这一地区相遇。而地块运动则经常引发火山爆发，地震以及海啸。</p>
+<p>
+<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ITuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳工出国赚外汇遭剥削</a>
 </h2>
 <p>
@@ -95,7 +134,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IW1U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国立法加强对飞行员药物酒精检测</a>
 </h2>
@@ -121,7 +160,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IWy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12名难民随教宗方济各离开希腊</a>
 </h2>
@@ -1019,43 +1058,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWUj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美防长登航母游弋南中国海</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，美国国防部长阿什顿·卡特（Ashton Carter）本周五在菲律宾巴拉望岛的一个基地听取情况简报后，飞抵正在南中国海附近航行的"斯塔尼斯"号航母。本周三，卡特在出席东盟防长扩大会议后就已经表示，他将登上"斯塔尼斯"号航母视察。</p>
-<p>
-尽管卡特此举并非出人意料，但很可能仍将加剧南中国海紧张局势。被问及卡特访问"斯坦尼斯"号航母时，中国外交部发言人陆慷在周五的例行记者会上说："美国的行动恰恰证明了谁才是南海军事化的真正推手。"他说，美方到现在都给不了一个民用航行安全与自由受到影响的例子，一些美方官员提到该问题时常偷换概念，"他们提的到底是商业的、民用的航行安全与自由，还是军事的航行安全与自由。如果美方指的是军事的航行安全与自由，这就不仅仅是本地区国家，世界上很多国家都希望按照国际法来行事。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19191153/19030495" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19030495_404,00.jpg" alt="USA Verteidigungsminister Ashton Carter" title="美国国防部长阿什顿·卡特（Ashton Carter）"></a>
-<p>美国国防部长阿什顿·卡特（Ashton Carter）</p>
-</div> 
-<p>
-<b>卡特：不是要与一个大国挑起冲突</b></p>
-<p>
-近两年来，美国多次派军舰进入南中国海争议岛礁和人工岛12海里内，以宣示航行自由。去年１１月，卡特曾与马来西亚防长一起登上在南中国海附近航行的美国航母"西奥多·罗斯福"号。</p>
-<p>
-卡特本周四阐述美国战略时表示，美国旨在维护和平，保障合法解决争端，而不是与世界上的一个大国挑起冲突。他说："我们将保卫安全和自由，为了我们的朋友和盟友，也为了那些长期为许多人带来福祉的价值观、原则和规定。"</p>
-<p>
-本周四，美国方面宣布已经开始和菲律宾一起在南中国海展开
-<a href="http://dw.com/zh/%E7%BE%8E%E8%8F%B2%E5%BC%80%E5%A7%8B%E5%9C%A8%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%81%94%E5%90%88%E5%B7%A1%E9%80%BB/a-19186739">海上巡逻</a>。此外，在菲律宾参加联合军演的部分美国官兵和飞机也将暂时留在该国。</p>
-<p>
-<b>范长龙视察南海岛礁</b></p>
-<p>
-据中国国防部本周五发表的简讯，中央军委副主席范长龙近日赴南沙相关岛礁视察，慰问驻守官兵和建设工人，同时了解南沙岛礁相关设施建设情况。简报没有指明范长龙去了哪个岛礁。中国在一些岛礁上修建了灯塔、自动气象站等民用设施，并称是为国际社会提供公益服务。据国防部周五的简报，5个用于航行安全的灯塔已建成，其中4个已
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B2%99%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E5%90%AF%E7%94%A8%E6%96%B0%E7%81%AF%E5%A1%94/a-19166439">正式启用</a>。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-
 </p>
 <p>
 	<small> ============== 2天前</small>
