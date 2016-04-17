@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160417_gal_ecuador_earthquake" target="bbc-mirror">图辑：厄瓜多尔里氏7.8级地震造成严重伤亡</a>
+</h2>
+<p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，当局表示数以百计民众死伤。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_showbiz_children" target="bbc-mirror">中国下达广电“限童令”《爸爸去哪儿》被点名批评</a>
 </h2>
 <p>中国广电总局正式发文严禁“炒作明星子女”的真人秀节目，新华社证实《爸爸去哪儿》中国版已停止制作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160415_uk_terror_arrests_probe_europe" target="bbc-mirror">涉嫌与欧洲袭击有关 四男一女在英国被捕</a>
 </h2>
 <p>警方说，这五人均来自英国的伯明翰。英国政府官员称此次行动“事关重大”。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">美国大选：华尔街会成希拉里的包袱吗?</a>
-</h2>
-<p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
