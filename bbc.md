@@ -21,7 +21,7 @@
 </h2>
 <p>日本官房长官菅义伟表示感谢台湾的慰问和提议支援救灾，但是目前日本只接受驻日美军所提供的援助。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_candidate_comments_condemned" target="bbc-mirror">菲总统候选人杜特蒂因调侃强奸受害人遭批</a>
 </h2>
