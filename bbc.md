@@ -39,7 +39,7 @@
 </h2>
 <p>巴西总统迪尔玛·罗塞夫指责支持弹劾她的人谴责无辜者以保护贪腐。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160416_william_kate_taj_india" target="bbc-mirror">剑桥公爵夫妇在印度泰姬陵前留影</a>
 </h2>
