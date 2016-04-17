@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_candidate_comments_condemned" target="bbc-mirror">菲总统候选人杜特蒂因调侃强奸受害人遭批</a>
+</h2>
+<p>菲律宾大选热门人物杜特蒂调侃一位被奸杀的澳大利亚受害人的视频被曝光后，受到了广泛谴责。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake_update" target="bbc-mirror">厄瓜多尔强烈地震 死亡人数大幅上升</a>
 </h2>
 <p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>来自多哈的消息称，旨在应对国际石油低价格的会谈因沙特和伊朗两大产油国无法达成一致陷入僵局。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_hongkong_airport_protest" target="bbc-mirror">香港空勤人员抗议特首女儿“行李特权”</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国广电总局正式发文严禁“炒作明星子女”的真人秀节目，新华社证实《爸爸去哪儿》中国版已停止制作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_china_taiwan_reax" target="bbc-mirror">日本九州地震：台湾捐款中国讨论热烈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160416_vid_japan_earthquake" target="bbc-mirror">视频：日本九州再次发生强震 火山小规模喷发</a>
 </h2>
 <p>当地时间周六（4月16日）凌晨1点25分（格林尼治标准时间周五下午4点25分）发生的里氏7.3级在九州地区已造成至少28人死亡。 日本政府官员表示，伤亡数字可能会持续上升。日本当局一度发出海啸警报，约50分钟后解除。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160416_g20_pledge_combat_tax_haven" target="bbc-mirror">G20财长加强呼吁对抗“避税天堂”</a>
-</h2>
-<p>各国财政官员呼吁，要求各国当局公开离岸空壳公司背后的真正拥有者。同时将那些在信息共享问题上不合作的避税天堂列入黑名单。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
