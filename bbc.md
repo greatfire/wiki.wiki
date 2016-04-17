@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_taiwan_ministry_of_justice" target="bbc-mirror">台湾法务部长批评立法委员“操弄民粹”</a>
+</h2>
+<p>台湾法务部长罗莹雪亲自撰写的新闻稿还批评立法委员及一些政治名嘴“不分青红皂白”评论法务部与中国协商侦办台湾嫌犯的方式。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_showbiz_children" target="bbc-mirror">中国下达广电“限童令”《爸爸去哪儿》被点名批评</a>
 </h2>
 <p>中国广电总局正式发文严禁“炒作明星子女”的真人秀节目，新华社证实《爸爸去哪儿》中国版已停止制作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_world_outlook_hilary_wall_street" target="bbc-mirror">国际纵横：华尔街会成希拉里的包袱吗?</a>
 </h2>
 <p>美国民主党总统参选人希拉里·克林顿同华尔街关系密切，这会影响她2016年的总统竞选吗？她没有华尔街的钱能行吗？</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160415_ana_kenya_taiwan_china_legal_extortion" target="bbc-mirror">观察：华人诈骗集团触手伸向发展中国家</a>
-</h2>
-<p>而不论这批人是否真的涉案，台湾人普遍对于诈骗的反感，依旧可以在舆论中看见；而中国“跨境逮人”是否合理，也将是两岸持续协商的关键。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
