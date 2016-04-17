@@ -32,7 +32,7 @@
 </h2>
 <p>中国公司和投资者正狂热地追逐海外资产，一些买家籍籍无名，收购动机也令人费解。这对华尔街的银行、律师及会计师的尽职调查和警惕性提出了更高要求。                CHINATOPIX, via Associated Press                大咨询公司隔三差五就要让其中国专家飞赴大洋彼岸推销资产。                纳尔逊·佩尔茨(Nelson Peltz)在管理着37亿美元的资产管理公司美盛集团(Legg Mason)董事会里待了五年，同时他的对冲基金特里安合伙人(Trian Partners)拿到该公司10%的股份。佩尔茨一如既往地进行了大刀阔斧的改革...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160415/c15inyt-edchang/" target="nyt-mirror">我为什么拒绝与中国政府交易</a>
 </h2>
