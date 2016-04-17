@@ -21,7 +21,7 @@
 </h2>
 <p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，太平洋海啸预警中心警告或见1米高海浪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_eu_iran" target="bbc-mirror">欧盟与伊朗关系“翻开新一页”</a>
 </h2>
