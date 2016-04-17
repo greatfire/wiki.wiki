@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18armsrace/" target="nyt-mirror">冷战阴云重现？美俄中掀起新一轮核军备竞赛</a>
+</h2>
+<p>三国正积极发展新一代小型的、毁灭性更小的核武器，可能导致冷战时期的军备竞赛重现，打破全球核平衡。美国倡导“核武器现代化”或成中俄扩充军力的借口。                Kirill Kudryavsev/Agence France-Presse — Getty Images                去年5月，一发可承载4个小型核弹头的俄国洲际弹道导弹在莫斯科红场的阅兵式上亮相。                                    Dino Vournas/Sandia National Laboratories                    武器专家在查...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160418/c18insider-cooper/" target="nyt-mirror">时报记者手记：南海六日和最大的威胁</a>
+</h2>
+<p>时报记者海琳·库珀讲述了她在南海上六天的随军采访经历。在美军切斯劳维尔号巡洋舰上，让她不安和痛苦的并非来自中国的鱼雷，而是在巨浪汹涌的海面上强烈的晕船反应。                Bryan Denton for The New York Times                海军中尉马修·斯密特(Lt. Cmdr. Matthew Smidt)在切斯劳维尔号巡洋舰于南海巡航期间，观察一艘中国护卫舰。                                    Lauren Cole                    海琳·库珀在切斯劳维尔号上，平静的海面之后变得巨浪...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160415/c15db-chinaviews/" target="nyt-mirror">华尔街读不懂的中国海外收购狂潮</a>
 </h2>
 <p>中国公司和投资者正狂热地追逐海外资产，一些买家籍籍无名，收购动机也令人费解。这对华尔街的银行、律师及会计师的尽职调查和警惕性提出了更高要求。                CHINATOPIX, via Associated Press                大咨询公司隔三差五就要让其中国专家飞赴大洋彼岸推销资产。                纳尔逊·佩尔茨(Nelson Peltz)在管理着37亿美元的资产管理公司美盛集团(Legg Mason)董事会里待了五年，同时他的对冲基金特里安合伙人(Trian Partners)拿到该公司10%的股份。佩尔茨一如既往地进行了大刀阔斧的改革...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160414/t14podcast-britton/" target="nyt-mirror">当我们在中国收养了一个病残孤儿</a>
 </h2>
 <p>做出收养决定14个月后，我们来到中国，见到了女儿娜塔莉。但她被诊断患有肿瘤和脊柱裂，可能瘫痪。收养机构建议我们换个孩子，但我们把她带回了家。这是个正确的选择。                David Chelsea                                第一次给娜塔莉(Natalie)换尿布，我就看到了那道疤痕，就在孤儿院院长走进南昌一家酒店的宴会厅把她交给我的一个钟头之后。南昌是中国东南部的一座省会城市。尽管天气湿热难当，保育员还是给她穿了两层衣裳。为她脱下汗津津的衣衫时，我发现了平生所见最严重的尿布疹，而且她脊柱下端长满了红疙瘩，有些脱皮的皮肤上有一道两英寸长的疤...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160414/t14hk-hours/" target="nyt-mirror">36小时玩转香港</a>
-</h2>
-<p>尽管香港已经拥有傲人的城市天际线，它却似乎从未停止过继续建设的步伐。但是，这并没有让香港失去它的灵魂——它依然是亚洲最具激情的创意城市，世界瞩目的中心。                Lam Yik Fei for The New York Times                中心区的大街。                                    Lam Yik Fei for The New York Times                    粗陋的黄竹坑区里，一个艺术画廊的大厅。                                        La...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160414/t14existentialist/" target="nyt-mirror">加缪，纽约的局外人</a>
-</h2>
-<p>1946年，《局外人》作者、法国作家阿尔贝·加缪来到纽约，受到热烈欢迎。70年后，“加缪：纽约的局外人”艺术节开幕，一系列音乐戏剧活动会带你走进加缪的世界。                Collection Catherine and Jean Camus                阿尔贝·加缪在《战斗报》的记者证。                                    Willie Davis for The New York Times                    阿尔贝·加缪在1946年访美时路过时代广场。他在笔记中写道：“那天晚上，我坐着出租车从百老汇大...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
