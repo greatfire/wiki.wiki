@@ -69,7 +69,7 @@
 </h2>
 <p>继中国多家媒体今年1月披露校址环境导致学生健康问题后，中央电视台周日报道引述的环评结论与当地环境科学院的结论截然相反。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_taiwan_ministry_of_justice" target="bbc-mirror">台湾法务部长批评立法委员“操弄民粹”</a>
 </h2>
