@@ -51,7 +51,7 @@
 </h2>
 <p>菲律宾大选热门人物杜特蒂调侃一位被奸杀的澳大利亚受害人的视频被曝光后，受到了广泛谴责。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake_update" target="bbc-mirror">厄瓜多尔强烈地震 死亡人数大幅上升</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港政府发言人回应机场静坐示威称，“有关行李的物主获得确认，行李在进入离境禁区前，亦经过保安检查。事件中，机场和航机的安全没有受到影响”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_school_polluted" target="bbc-mirror">常州外国语学校新址“污染”影响数百学生</a>
 </h2>
