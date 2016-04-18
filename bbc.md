@@ -21,7 +21,7 @@
 </h2>
 <p>俄国总统府发言人佩斯科夫说，因为他继承了父亲留下来的大笔遗产，所以他2015年的收入超过了总统普京。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_vid_china_parents_protests" target="bbc-mirror">老无所依 中国“失独父母”的生活困境</a>
 </h2>
