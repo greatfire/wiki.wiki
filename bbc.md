@@ -117,7 +117,7 @@
 </h2>
 <p>英国商务大臣赛义德·贾维德在布鲁塞尔出席峰会，讨论全球钢铁过剩议题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160418_press_review_drone_submarine" target="bbc-mirror">英媒：美国无人潜艇浮出水面&quot;阻吓&quot; 中国</a>
 </h2>
