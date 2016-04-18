@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_uk_brussels_steel_meeting" target="bbc-mirror">布鲁塞尔钢铁峰会 中国产能过剩争议继续</a>
+</h2>
+<p>英国商务大臣赛义德·贾维德在布鲁塞尔出席峰会，讨论全球钢铁过剩议题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160418_press_review_drone_submarine" target="bbc-mirror">英媒：美国无人潜艇浮出水面&quot;阻吓&quot; 中国</a>
 </h2>
 <p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_oil_price" target="bbc-mirror">石油输出大国多哈会议陷入僵局</a>
 </h2>
 <p>来自多哈的消息称，旨在应对国际石油低价格的会谈因沙特和伊朗两大产油国无法达成一致陷入僵局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_embargo_sport_john_barnes_chinese_football" target="bbc-mirror">英足球名宿：中国俱乐部发展应向英国学习</a>
-</h2>
-<p>英格兰传奇足球运动员约翰·巴恩斯（John Barnes）认为中超联赛巨额收购外援是好的开始，但最终只有本土球员能提升中国足球水平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
