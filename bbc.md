@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西总统弹劾案投票：执政党承认落败</a>
+</h2>
+<p>巴西执政劳工党领袖承认，反对派将能在国会下院表决中通过对罗塞夫总统的弹劾程序。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_japan_quake_us_osprey" target="bbc-mirror">日本九州地震：美军直升机准备投入救灾</a>
 </h2>
 <p>隶属冲绳普天间基地的美军鱼鹰偏转翼直升机已经抵达日本岩口县的岩国基地，准备投入14日发生的九州接连地震救灾工作。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_oil_price" target="bbc-mirror">石油输出大国多哈会议陷入僵局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160416_william_kate_taj_india" target="bbc-mirror">剑桥公爵夫妇在印度泰姬陵前留影</a>
 </h2>
 <p>正在印度访问的英国剑桥公爵夫妇—威廉与凯特—像威廉的母亲戴安娜王妃24年前那样在著名的泰姬陵前的凳子上拍照留念。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_pope_greece_visit_migrants" target="bbc-mirror">教皇访问希腊难民营带走12名叙利亚难民</a>
-</h2>
-<p>由教皇带往梵蒂冈的12名叙利亚难民来自于3个穆斯林家庭，包括6名儿童，他们的家在叙利亚战争中被炸毁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
