@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160418_press_review_drone_submarine" target="bbc-mirror">英媒：美国无人潜艇浮出水面&quot;阻吓&quot; 中国</a>
+</h2>
+<p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160418_fooc_china_economic_tightrope" target="bbc-mirror">记者来鸿：提心吊胆看中国经济走钢丝</a>
 </h2>
 <p>全球经济是否再次乌云压顶？风暴来自东方？中国经济预期增幅是否“与虎谋皮”？艰难转型将对世界带来怎样冲击？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>韩国总统朴槿惠周一表示，报告显示朝鲜主要核试验基地的人车出入次数增加，可能是朝鲜进行第五次核试验的迹象。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_earthquare_evacuation" target="bbc-mirror">日本九州地震：“还将有余震 近25万人需撤离”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_embargo_sport_john_barnes_chinese_football" target="bbc-mirror">英足球名宿：中国俱乐部发展应向英国学习</a>
 </h2>
 <p>英格兰传奇足球运动员约翰·巴恩斯（John Barnes）认为中超联赛巨额收购外援是好的开始，但最终只有本土球员能提升中国足球水平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_hongkong_airport_protest" target="bbc-mirror">香港空勤人员抗议特首女儿“行李特权”</a>
-</h2>
-<p>香港政府发言人回应机场静坐示威称，“有关行李的物主获得确认，行李在进入离境禁区前，亦经过保安检查。事件中，机场和航机的安全没有受到影响”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
