@@ -75,13 +75,13 @@
 </h2>
 <p>中共广东省政府原党组成员、副省长刘志庚“因严重违纪”正被中纪委立案调查，及开除党籍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东前副省长因“严重违纪”被立案调查</a>
 </h2>
 <p>中共广东省政府原党组成员、副省长刘志庚“因严重违纪”正被中纪委立案调查，及开除党籍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_australia_johnny_depp" target="bbc-mirror">走私宠物犬案：好莱坞影星约翰尼·德普妻子获澳洲撤诉</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>巴西国会下院在投票表决中通过针对巴西总统罗塞夫的弹劾程序。在漫长的投票流程之后，主张弹劾的阵营获得了下院三分之二的得票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西总统弹劾案投票：执政党承认落败</a>
 </h2>
 <p>巴西执政劳工党领袖承认，反对派将能在国会下院表决中通过对罗塞夫总统的弹劾程序。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_japan_quake_us_osprey" target="bbc-mirror">日本九州地震：美军直升机准备投入救灾</a>
 </h2>
