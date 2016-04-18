@@ -432,7 +432,7 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高：官员贪贿300万以上可面临死刑</a>
 </h2>
