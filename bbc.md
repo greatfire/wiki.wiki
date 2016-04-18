@@ -99,19 +99,19 @@
 </h2>
 <p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东副省长因“严重违纪”被立案调查</a>
 </h2>
 <p>中共广东省政府原党组成员、副省长刘志庚“因严重违纪”正被中纪委立案调查，及开除党籍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东前副省长因“严重违纪”被立案调查</a>
 </h2>
 <p>中共广东省政府原党组成员、副省长刘志庚“因严重违纪”正被中纪委立案调查，及开除党籍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_australia_johnny_depp" target="bbc-mirror">走私宠物犬案：好莱坞影星约翰尼·德普妻子获澳洲撤诉</a>
 </h2>
