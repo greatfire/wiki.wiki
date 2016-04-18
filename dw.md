@@ -187,7 +187,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXZ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被污染的学校：不止是环境污染的问题</a>
 </h2>
@@ -496,7 +496,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弹劾罗塞夫程序排除一关键障碍</a>
 </h2>
@@ -535,7 +535,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港特首之女行李事件引发抗议</a>
 </h2>
