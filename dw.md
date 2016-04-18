@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXk7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">楼继伟：特朗普“不理性”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，中国财政部长楼继伟接受《华尔街日报》（WSJ）采访时，驳回了美国总统大选参选人特朗普（Donald Trump）关于对华征收惩罚性关税的言论，称特朗普属于"不理性的那类人"。</p>
+<p>
+在这篇周日发表的采访中，楼继伟指出，这位共和党参选人提出要将中国商品的进口税提高到45%的建议，是违反世界贸易组织（WTO）规则的。他还表示，如果美国真的将特朗普的建议付诸实践，那就无法保住世界大国的地位。美国必须意识到，美中两国是相互依赖的。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19195951/19182527" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19182527_404,00.jpg" alt="USA Vorwahlen Donald Trump macht kluges Gesicht" title="特朗普：要让中国学会“听话”"></a>
+<p>特朗普：要让中国学会“听话”</p>
+</div>
+<p>不过他也表示理解，在美国竞选过程中，常常会出现较为激进的言辞，这并不能反映下一届政府真正要采取的措施。中国是美国最大的贸易伙伴。</p>
+<p>
+特朗普上周二在纽约州的一次选战活动中指责中国"拿走了我们的工作和金钱"，批评北京既不允许自由贸易，也不允许自由竞争，所以如果他当选总统，中国进口商品将会面临高达45%的关税，这样中国才能"学会公平公正地开展贸易"。</p>
+<p>
+法新社报道称，正在华盛顿出席国际货币基金组织和世界银行会议的楼继伟，在中国政府高层官员中以出言直率著称。他也是目前对特朗普直接公开表态的最高级别官员。</p>
+<p>
+根据《华尔街日报》称，几乎任何的跨国界提高税率的做法都会触犯世界贸易组织的条例。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%84%99%E8%A7%86%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E4%BA%BA%E8%B5%B0%E5%88%B0%E4%B8%80%E8%B5%B7%E6%9D%A5/a-19190798" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 鄙视特朗普的人，走到一起来！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在下周二的下一场初选开始之前，成千上万的美国人走上街头抗议唐纳德·特朗普（Donald Trump）的排外言论。德国之声驻美国记者认为这将是一场具有广泛号召力的运动。 (17.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A9%AC%E6%A1%B6%E6%92%9E%E5%90%8D%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%8F%82%E9%80%89%E4%BA%BA/a-19120105" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国马桶撞名美国总统参选人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深圳市创普公司近日引起美国《外交政策》的注意，因为该公司的英文名叫“Trump”，和美国共和党总统参选人特朗普（Donald Trump）同名。 (16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B8%8D%E7%AE%A1%E4%B8%8B%E5%B1%8A%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E6%98%AF%E8%B0%81%E6%97%A0%E7%A2%8D%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB/a-19119645" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京：不管下届美国总统是谁，无碍双边关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府总理李克强今天在两会闭幕记者会上表示，不管明年谁入主白宫，中美关系的发展都“不受影响”。这是中国最高层首次直接涉及美国选举话题。此前，尤其是共和党候选竞争人特朗普有关“六四”的言论曾引发不少海外民运组织及个人的批评。
+(16.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国政府很少直接出面对特朗普提出批评。国家媒体目前对美国总统大选各党党内初选的报道，大多不带评价导向性，仅有一次例外：上个月《环球时报》发表社评称特朗普是民粹主义者，并且称有人将他与通过选举夺取权力的墨索里尼和希特勒相比。</p>
+<p>
+特朗普的党内竞争对手克鲁兹（Ted Cruz）也对这个"45%关税"的建议提出批评："如果你们有这样一位总统，他过来告诉你们：如果你买纸尿布，我要对纸尿布征收45%的税；如果你要买车，我要对汽车征收同样的税；还有衣服也是一样。这会对你带来什么帮助？你会感觉受到了伤害"，这位来自德克萨斯的共和党参议员说。</p>
+<p>
+2015年，美国对中国的贸易逆差额达到3660亿美元，比2014年的3430亿又有所提高。而在2016年头两个月，美对华贸易逆差比去年同期增加了近12%，达到570亿美元。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数百难民海上遇难  临时难民营遭清除</a>
 </h2>
 <p>
@@ -62,7 +131,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXZ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被污染的学校：不止是环境污染的问题</a>
 </h2>
@@ -371,7 +440,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弹劾罗塞夫程序排除一关键障碍</a>
 </h2>
@@ -410,7 +479,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港特首之女行李事件引发抗议</a>
 </h2>
@@ -772,72 +841,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IX1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济神话之真实的谎言</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在中国国家统计局公布今年第一季度经济增长数据之后，美国经济学家鲍尔丁（Christopher Balding）就在推特上发文指出，中国的GDP增长数据这么的稳定，简直令人称奇。《南德意志报》（SZ）发表文章，介绍了这位美国学术界的"中国通"是如何看待中国经济状况的。"从2009年起，他（鲍尔丁）在北京大学汇丰商学院任教，北大是中国最具影响的高等学府之一，尽管如此，他仍然是中国经济政策最激烈的批评者之一。"作者接着援引了鲍尔丁对最新公布的经济数据的看法：中央政府设定的每年至少6.5%的增长指标，在这位学者看来是不可能完成的任务。"我认为现在的增长率应该在2%到4%之间"，他说。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E8%B6%8B%E7%BC%93-%E9%97%AE%E9%A2%98%E4%BE%9D%E6%97%A7/a-19190157" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速趋缓 问题依旧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管中国第一季度经济增幅有所降低，但一些领域却出现了令人出乎意料的快速增长。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E7%BB%8F%E6%B5%8E%E4%B8%8B%E8%A1%8C%E4%B8%8E%E6%94%BF%E6%B2%BB%E9%9B%86%E6%9D%83%E7%9A%84%E5%8F%8C%E9%87%8D%E5%8E%8B%E5%8A%9B/a-19120545" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：经济下行与政治集权的双重压力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周三（3月16日）闭幕的中国十二届人大四次会议批准了为中国经济和社会发展确定主要目标的“十三五”规划纲要。中国总理李克强会见中外记者时虽承认经济”下行的压力确实在持续加大”，但仍对中国经济完成既定目标表示信心。曾在清华大学政治系任教的自由学者吴强对此作出分析。 (16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AF%8C%E4%BA%BA%E6%88%90%E6%BE%B3%E6%B4%B2%E5%A4%A7%E9%A2%9D%E6%8A%95%E8%B5%84%E7%A7%BB%E6%B0%91%E4%B8%BB%E5%8A%9B%E5%86%9B/a-17407398" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国富人成澳洲大额投资移民主力军</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>港媒报道，澳大利亚新推出的一项吸引大额投资者的移民计划，实施首年，有91%的申请者为中国富人。不久前的一份报告也指，三成中国超级富豪已移民。 (04.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国的统计数据真的这么不可靠吗？文章继续写道，鲍尔丁也是因为被学生问自己是否相信官方数据之后，才开始进行相关的研究，他认为大量数据都是被操纵的。"有些地方政府故意美化其国有企业的业绩，以博得北京的青睐；而另一些则会隐瞒原本不错的数据，为的是得到国家的财政补助。所有人都在互相欺骗。"</p>
-<p>
-"连中国总理李克强自己都不相信这些增长数据，2007年他对一些美国外交官透露，自己更愿意去看另外三个数据：能源消耗量、贷款发放量和铁路货运量。当2010年美国使馆的文件曝光之后，以这位经济学博士命名的克强指数就问世了。目前克强指数明显低于官方的增长数据。"</p>
-<p>
-<b>可怕的真相</b></p>
-<p>
-最近，鲍尔丁在对官方"数据谎言"辨别真伪的过程中还发现了一个惊人的漏洞："如果看一看中国海关贸易数据，再和银行的境外转帐交易进行比较的话，就会发现一个巨大的差异。海关统计的进口货物总价值，远远低于转移到境外的资金数额。根据鲍尔丁的估算，在过去的12个月里，大约有5000亿美元流出了人民共和国。这应该是全球最大的资本外逃。"</p>
-<p>
-《南德意志报》的记者接着分析道，按照法律规定，每人每年可以带出中国国境的现金最多只有5万美金，因此许多试图将资产转移到国外的中国中产阶层，就从进口处贸易中寻找漏洞："他们成立贸易公司，比如一家小公司，虽然订单上进口的商品总价值是200万美元，但是真正运进中国的只有价值100万的商品，余下的100万就被存在了国外的帐户上。"而对于这样的障眼法，当局是很难监控的。鲍尔丁认为，这一资本外流的趋势是无法遏制的。"（中国的）政府官员称，资本外流的仅仅是因为目前的经济状况。……但我们看到的，却是一场针对北京的信任度投票。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19193210/18207898" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18207898_404,00.jpg" alt="China Geisterstadt Rushan city 01/2014" title="在中国，像这样大片住宅楼空置的“鬼城”并不少见"></a>
-<p>在中国，像这样大片住宅楼空置的“鬼城”并不少见</p>
-</div>
-<p>《新苏黎士报》（NZ）也对中国"看起来很美"的官方数据之后隐藏的问题提出担忧。该报评论文章写道："经济复苏背后的推动力来自国家，是中国政府采取强有力的措施来扶植经济。因此，中国那些常常是出于亏损状态下的国有企业在今年第一季度的投资总额竟然比2015年同期增长了23%以上。换个角度来讲，这也意味着这些原本就债台高筑的国企，如今所背负的债务负担更重了。相应地，银行所面临的呆账坏账比例也会继续上升。"</p>
-<p>
-此外，房地产业也报告了看似积极的数据。3月份抵押贷款总额上升了6390亿元人民币，新住宅的建设也在继续火热进行。文章记者笔锋一转指出："然而在中国已经部分发生饱和的房地产市场，继续加大投资是否还有必要，就是另外一个问题了。总而言之，北京继续延续其对经济进行大力干预的作风。但是未来当政者必须要展示出有别于这种自上而下的控制手法的经济能力，因为这条道路迟早要走近死胡同，不管你愿意还是不愿意。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
