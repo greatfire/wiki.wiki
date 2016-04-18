@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IY3v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平提议规范干部家属经商行为</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)这次由习近平主持的会议指出，规范领导干部配偶、子女及其配偶经商办企业行为是"贯彻全面从严治党要求的一个重要举措"。会议决定在上海先行开展试点的基础上，继续在北京、广东、重庆、新疆开展试点。</p>
+<p>
+新华社在其报道中引述与会人士称，中国当局今后"要严格界定经商办企业行为，细化规范程序，明确操作依据，确保规范工作有序进行；要把集中规范和日常监管有机结合起来，规范工作基本完成后，要转入常态化管理，推动形成常态化、长效化的制度安排。"</p>
+<p>
+中央全面深化改革领导小组由习近平本人担任组长，是中国共产党以及国家各领域改革的最高领导机构。三名副组长--总理李克强、中共中央书记处书记刘云山、副总理张高丽也参加了周一举行的会议。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19197179/19162853" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19162853_404,00.jpg" alt="Panama Papers Mossack Fonseca "></a>
+
+</div> <p>
+<b>"巴拿马文件"涉及习近平、刘云山、张高丽的家族成员</b></p>
+<p>
+在今年4月3日披露的"巴拿马文件"中，全球上百名政要以及社会名流在避税天堂开设离岸公司的事实被揭露。文件至少涉及8名现任或前任中共中央政治局常委的家人。习近平的姐夫、前总理李鹏的女儿也位列其中。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%91%9B%E6%B0%B8%E5%96%9C%E5%9B%A0%E8%AF%84%E8%AE%BA%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A2%AB%E7%9F%AD%E6%8B%98/a-19191812" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师葛永喜因评论“巴拿马文件”被短拘</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据推特等网络社交媒体的消息，中国维权律师葛永喜本周五曾一度被中国警方带走，据称原因是他在社交媒体上对涉及“巴拿马文件”的中国领导人发表的讽刺性评论。最新消息显示，葛永喜目前已获释放。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%AB%98%E5%B1%82%E9%A6%96%E6%AC%A1%E5%AF%B9%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A1%A8%E6%80%81/a-19175020" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国高层首次对"巴拿马文件"表态</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>外交部长王毅是首位针对"巴拿马文件"公开表态的中国政府高层领导人。在与德国外长施泰因迈尔共同面对国际媒体的记者时，王毅表示中国政府已经看到了"巴拿马文件"所透露和澄清的信息，有意弄清事实真相。 (08.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E9%A6%99%E6%B8%AF%E6%98%AF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E7%9A%84%E4%B8%BB%E8%A6%81%E5%AE%A2%E6%88%B7/a-19170657" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和香港是"巴拿马文件"的主要客户</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”的主角 - 莫萨克•冯赛卡律所在中国大陆和香港揽有大宗生意。该律师事务所近三分之一的客户来源以上两地。
+(07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8%E4%B8%8D%E8%BF%9D%E6%B3%95%E4%BD%86%E6%B6%89%E5%AB%8C%E8%BF%9D%E6%B3%95/a-19164279" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">离岸公司不违法，但涉嫌违法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>政客、顶尖运动员、银行，他们的离岸公司常常不过是一个信箱，没有办公室。这种做法并非违法，但有违法的嫌疑。 (05.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+文件显示，2009年9月，习近平的姐夫邓家贵成为两家英属维尔京群岛空壳公司的独立董事和股东。这两家公司分别叫作Best Effect Enterprises Ltd 和Wealth Ming International Limited。法律咨询事务所莫萨克·冯赛卡帮助邓家贵取得前者的公司印章。当时，习近平是九名中共中央政治局常委之一、国家副主席。当习近平分别与2012年和2013年被任命为中共总书记以及国家主席时，邓家贵的这两家公司便被搁置。</p>
+<p>
+牵涉到"巴拿马文件"中的还有现任中共中央政治局常委刘云山、张高丽的家族成员(分别为刘云山的儿媳以及张高丽的女婿)。</p>
+<p>
+<b>最高层首次表态</b></p>
+<p>
+"巴拿马文件"披露后，中国外交部曾称之为"捕风捉影"，《环球时报》则称这是西方"打击非西方世界政治精英和关键组织的一种新手段"。中国高层首次对"巴拿马文件"表态的是外长王毅。他4月8日与德国外长施泰因迈尔(Frank-Walter Steinmeier)会晤时说，中国政府已经看到了"巴拿马文件"所透露和澄清的信息，有意弄清事实真相。</p>
+<p>
+而此次习近平在中央全面深化改革领导小组会议上的表态，则是中国最高领导人在"巴拿马文件"披露后首次就干部家属经商问题发表看法。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXsC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济好坏的关键依然在于改革</a>
 </h2>
 <p>
@@ -396,7 +482,7 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXX8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔强震死伤人数继续攀升</a>
 </h2>
@@ -819,32 +905,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IW1U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国立法加强对飞行员药物酒精检测</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国之翼空难发生一年之后，联邦议院通过了加强对飞行员安全监管的相关法律。根据新的法律规定，如果飞行员涉嫌服用药物、酒精或者其他刺激神经的物质，航空公司须对该飞行员进行飞前检测。除此之外，新的法律还计划对所有飞行员进行抽检。</p>
-<p>
-此外，航空公司还需单独设立一个数据库，储存对飞行员定期药检的结果。这些检查结果是鉴定飞行员是否可以获准飞行的基础。</p>
-<p>
-联邦交通部长多布林德在联邦议院的辩论会上表示，全世界的航空安全专家在讨论这一问题时都认为这样的监督可以对航空安全产生积极的效应。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19189340/19113786" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19113786_401,00.jpg" alt="Germanwings Flug 4U 9525 Neuer Bericht" title="2015年3月德国之翼空难导致150人丧生"></a>
-<p>2015年3月德国之翼空难导致150人丧生</p>
-</div> 
-<p>
-2015年3月，德国之翼的一架客机在法国境内的阿尔卑斯山脉坠毁。根据调查，飞机的副驾驶员故意驾机撞山，导致机上150人全部丧生。这名飞行员长期受到心理问题困扰。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 </p>
 <p>
