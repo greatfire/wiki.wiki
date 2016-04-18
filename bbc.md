@@ -21,7 +21,13 @@
 </h2>
 <p>韩国总统朴槿惠周一表示，报告显示朝鲜主要核试验基地的人车出入次数增加，可能是朝鲜进行第五次核试验的迹象。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_earthquare_evacuation" target="bbc-mirror">日本九州地震：“还将有余震 近25万人需撤离”</a>
+</h2>
+<p>日本救援机构建议称，因恐余震再袭，近25万人应离家避震。日本的气象机构也警告称，未来日本还可能有余震。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160418_brexit_treasury_report" target="bbc-mirror">英国财政部：脱离欧盟将使贸易及家庭收入下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_taiwan_ministry_of_justice" target="bbc-mirror">台湾法务部长批评立法委员“操弄民粹”</a>
 </h2>
 <p>台湾法务部长罗莹雪亲自撰写的新闻稿还批评立法委员及一些政治名嘴“不分青红皂白”评论法务部与中国协商侦办台湾嫌犯的方式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160417_gal_ecuador_earthquake" target="bbc-mirror">图辑：厄瓜多尔里氏7.8级地震造成严重伤亡</a>
-</h2>
-<p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，当局表示数以百计民众死伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
