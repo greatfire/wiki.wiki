@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_chinese_internet_celebrity_papi_censorship" target="bbc-mirror">中国网络红人Papi酱疑似遭“封杀”惹争议</a>
+</h2>
+<p>中国官方媒体报道，近期受到一定关注的网络红人Papi酱遭到封杀。报道援引监管部门说，该节目“必须经过整改，符合要求之后才能重新上线”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_ana_china_manufacturing_industry" target="bbc-mirror">观察：中国制造业的丧钟是否已经敲响？</a>
 </h2>
 <p>中国的制造业正在面临一个前所未有的危机，这点既让人担忧又令人兴奋。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>上周，中国国家发改委印发了《中国足球中长期发展规划（2016-2050年）》，再次引爆了中国体育界热议。而从这份有关“中国足球梦”的规划中我们又读出些什么端倪呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_uk_brussels_steel_meeting" target="bbc-mirror">布鲁塞尔钢铁峰会 中国产能过剩争议继续</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>全球经济是否再次乌云压顶？风暴来自东方？中国经济预期增幅是否“与虎谋皮”？艰难转型将对世界带来怎样冲击？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_north_korea_fifth_nuclear_test" target="bbc-mirror">韩国政府：朝鲜可能在准备第五次核试验</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>日本救援机构建议称，因恐余震再袭，近25万人应离家避震。日本的气象机构也警告称，未来日本还可能有余震。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160418_brexit_treasury_report" target="bbc-mirror">英国财政部：脱离欧盟将使贸易及家庭收入下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东前副省长因“严重违纪”被立案调查</a>
 </h2>
 <p>中共广东省政府原党组成员、副省长刘志庚“因严重违纪”正被中纪委立案调查，及开除党籍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_australia_johnny_depp" target="bbc-mirror">走私宠物犬案：好莱坞影星约翰尼·德普妻子获澳洲撤诉</a>
-</h2>
-<p>好莱坞影星约翰尼·德普妻子涉嫌去年走私宠物犬入镜一事获澳大利亚检方撤诉，她转而承认作出虚假陈述。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
