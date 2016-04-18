@@ -21,13 +21,13 @@
 </h2>
 <p>来自日本熊本的报道说，由于灾民蜗居在汽车中过夜，导致数名灾民出现所谓的经济舱综合症。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_quake_deaths" target="bbc-mirror">厄瓜多尔强烈地震死亡人数上升到350</a>
 </h2>
 <p>厄瓜多尔周末发生强烈地震，政府说死亡人数已经上升到350。救援者和受害者家属在瓦砾中奋力寻找幸存者。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_world_australian_election" target="bbc-mirror">澳大利亚总理特恩布尔计划提前举行大选</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平强调规范干部配偶子女经商行为</a>
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日本救援机构建议称，因恐余震再袭，近25万人应离家避震。日本的气象机构也警告称，未来日本还可能有余震。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160418_brexit_treasury_report" target="bbc-mirror">英国财政部：脱离欧盟将使贸易及家庭收入下跌</a>
 </h2>
