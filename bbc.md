@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_john_barnes_china_football_subtitled" target="bbc-mirror">视频：英格兰名宿巴恩斯谈中国足球（字幕版）</a>
+</h2>
+<p>英格兰足球名宿、利物浦俱乐部传奇人物约翰·巴恩斯（John Barnes）在香港接受BBC中文网采访，谈论了他对中国足球的看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160418_china_review_football_china_strategy" target="bbc-mirror">点评中国：中国足球是否还有“诗和远方”？</a>
 </h2>
 <p>上周，中国国家发改委印发了《中国足球中长期发展规划（2016-2050年）》，再次引爆了中国体育界热议。而从这份有关“中国足球梦”的规划中我们又读出些什么端倪呢？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>英国商务大臣赛义德·贾维德在布鲁塞尔出席峰会，讨论全球钢铁过剩议题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160418_press_review_drone_submarine" target="bbc-mirror">英媒：美国无人潜艇浮出水面&quot;阻吓&quot; 中国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_candidate_comments_condemned" target="bbc-mirror">菲总统候选人杜特蒂因调侃强奸受害人遭批</a>
 </h2>
 <p>菲律宾大选热门人物杜特蒂调侃一位被奸杀的澳大利亚受害人的视频被曝光后，受到了广泛谴责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake_update" target="bbc-mirror">厄瓜多尔强烈地震 死亡人数大幅上升</a>
-</h2>
-<p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
