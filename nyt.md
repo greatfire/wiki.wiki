@@ -104,7 +104,7 @@
 </h2>
 <p>继周四晚间的6.2级地震后，周六凌晨九州再遭7.3级强震，至少41人遇难，数万人离家避难。熊本城部分城墙坍塌。九州岛上的核电站目前运转正常。                Kimimasa Mayama/European Pressphoto Agency                周六，第二次强震袭击日本西南部熊本县益城町之后，一座新倒塌房屋的废墟堵住了这里的一条主干道。                                    Yomiuri Shimbun/European Pressphoto Agency                    从直升机上拍摄到的熊本县...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160417/c17iht-retrospective-1966/" target="nyt-mirror">历史上的1966：印尼华人洗劫中国驻雅加达使馆</a>
 </h2>
