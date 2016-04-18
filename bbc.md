@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平强调规范干部配偶子女经商行为</a>
+</h2>
+<p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
 </h2>
 <p>在抗议者试图冲入会场的情况之下，印尼官方首次举行了研讨会，军方和当年事件的生还者面对面讨论1965年开始的反华屠杀。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160417_uk_drone_airlines" target="bbc-mirror">伦敦希思罗机场惊传无人机撞上民航客机</a>
 </h2>
 <p>大伦敦警察局说，据信一架正要进场降落的英航客机撞上了一架遥控无人飞机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_aid" target="bbc-mirror">日本九州地震：“由衷感谢”台湾的慰问</a>
-</h2>
-<p>日本官房长官菅义伟表示感谢台湾的慰问和提议支援救灾，但是目前日本只接受驻日美军所提供的援助。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

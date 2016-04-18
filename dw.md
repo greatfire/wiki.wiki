@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXmD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印防长访华   敏感话题不少</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）印度国防部长帕里卡尔（Manohar Parrikar）本周一和周二到北京访问，中国官方媒体和政府机构基本沉默，几乎未作报道。 印度媒体则对此次访华之行给予不少关注，并称，两国间数十年来悬而未决的喜玛拉雅地区边界争议属于此行中心议题。</p>
+<p>
+另一件事情可能会扮演至少同样重要的角色：美国新近加强努力，在军事和安全政策领域与印度结盟，以遏止中国的影响。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19196081/19181102" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19181102_404,00.jpg" title="美国国防部长卡特会晤帕里卡尔（2016.4.12）"></a>
+<p>美国国防部长卡特会晤帕里卡尔（2016.4.12）</p>
+</div> <p>
+美国国防部长卡特几天前刚访问过新德里。这位五角大楼负责人结束访印之行后眉飞色舞，对《纽约时报》表示，"在国际关系上，美印双边关系对21世纪具有具有决定性意义。这一关系现在就已越来越快、越来越明显地在成为现实"。</p>
+<p>
+<b>华盛顿争取新德里</b></p>
+<p>
+而另一方面，印度国内在对华政策上也已有广泛共识。柏林科学与政治基金会南亚问题专家瓦格纳（Christian Wagner）在接受德国之声采访时表示，面对中国，过去两年来，莫迪为首的印度新政府强化了与美国的关系，例如，两国发表了关于确保南中国海通航自由的共同声明。他指出，印度也同越南和菲律宾等与中国有外交纠纷的东南亚国家合作。他强调，若从中国的角度看，印度在这里采取的是何种政策再清楚不过。他认为，印度正越来越明显地成为某个松散国家集团的成员，该集团致力于制定并实施一种抗衡中国主权及强势要求的战略。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19196081/18453329" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18453329_404,00.jpg" title="中印总理签署巨额经贸协定（2015.5.15）"></a>
+<p>中印总理签署巨额经贸协定（2015.5.15）</p>
+</div> <p>
+<b>争议与合作并存</b></p>
+<p>
+与此同时，涉及与中国的领土纠纷，印度不得不努力同这个在军事、经济上均高出一头的邻居进行合作、取得谅解。《印度时报》便指出，在就任防长以来的首次访华之行中，帕里卡尔有意安排去成都，访问新组建的解放军西部战区总部。该报强调指出，西部战区是在解放军改革框架内首次建立，负责对整个有争议地区的防卫，中国在相关地区的军事能力由此大为增强。</p>
+<p>
+印度《防卫新闻》写道，边界争议问题"变得更加复杂，虽数十年谈判，仍未得到解决"。该报认为，将来的情况也不会有多少好转，因而，两国必须设法在别的领域加强合作，例如在经济领域。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19196081/18394437" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18394437_404,00.jpg" alt="Chinesischer Präsident Xi Jinping in Pakistan " title="中国主席习近平访问巴基斯坦，两国签署共建中巴经济走廊协议（2015.4.20）"></a>
+<p>中国主席习近平访问巴基斯坦，两国签署共建中巴经济走廊协议（2015.4.20）</p>
+</div> <p>
+德国科学与政治基金会东南亚事务专家瓦格纳也强调，除边界纠纷外，印中之间还有一系列共同安全政策议题。他指出，鉴于明年正式加入上合组织，印度将强化与中国在中亚的合作；伊斯兰恐怖主义也是两国面临的共同威胁：两国已多次举行联合反恐演习。</p>
+<p>
+<b>中巴友谊</b></p>
+<p>
+不过，在反恐问题上，印中之间也存在分歧。一段时间以来，新德里一直要求将一些巴基斯坦武装组织成员列入联合国制裁名单，而出于对巴基斯坦的荫庇，中国迄今予以阻挠。也就是说，巴基斯坦可以继续指望获得中国方面的"全天候友谊"。尤其是印度在美国外交政策中明显增值后，北京的"友谊"对伊斯兰堡来说意义便更大。</p>
+<p>
+巴基斯坦对计划中的从印度洋至中国西部的中巴"经济走廊"项目寄予厚望。未来数年，总投资达460亿美元的该项目实际上是国家的一个大规模经济计划，投资将不限于基本设施，而且也包括能源领域。</p>
+<p>
+巴基斯坦新近刚指控印度，企图破坏该经济走廊的建设。巴方还在俾路支省（Belutschistan）逮捕了一名曾为印度海军军官的"间谍"。这样，中国怎么着也是"卷入了"印巴纠纷。帕里卡尔防长在访问北京时当会记着这一点。</p>
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXk7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">楼继伟：特朗普“不理性”</a>
 </h2>
 <p>
@@ -341,7 +397,7 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高：官员贪贿300万以上可面临死刑</a>
 </h2>
@@ -792,55 +848,6 @@ rechts
 <div>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em>
 </div>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IX5A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">熊本二次强震致多死 救援人员“与时间赛跑”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本熊本县周六（4月16日）二次发生强震。《朝日新闻》引述日本气象厅称，周六凌晨1时25分的地震规模达里氏7.3级，震源深约12公里。日本警察厅表示，周六发生在熊本市和南阿苏村等地的地震确认造成32人死亡，逾2000人受伤，其中190人伤势严重。</p>
-<p>
-两日前，熊本县刚刚遭遇里氏6.5级浅层地震，当时共有9人丧生。熊本县连日来的两次地震至今共致41人死亡。</p>
-<p>
-《朝日新闻》指出，周六的地震导致位于熊本县南阿苏村的东海大学农学系学生公寓坍塌，12人被压埋在损毁建筑中。日本NHK电视台则报道，搜救人员已确认2名学生死亡。其它地区也有许多民众因受困于倒塌房屋中而丧生。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193412/19192607" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19192607_401,00.jpg" alt="Japan Erdbeben" title="灾区居民包裹毛毯在室外避难"></a>
-<p>灾区居民包裹毛毯在室外避难</p>
-</div> 
-<p>
-新闻画面显示，部分地区发生火灾，受灾地区遭遇停电，多处桥梁及道路坍塌。惊恐的民众包裹在毛毯中，坐在自家门前。也有民众在郊区的稻田中露宿。</p>
-<p>
-日本NHK电视台报道，由于两次地震造成地质不稳，有关当局担忧强降雨可能导致山体滑波，受灾地区约15万民众已被指示疏散。共同社报道，熊本县、宫崎县和大分县约有38.5万户停水，超过20万户遭遇停电。日本军方为被疏散的民众搭设帐篷，并派遣供水车至受影响地区。</p>
-<p>
-日本气象单位预测，周六夜间将出现暴雨及强风，气温可能降至摄氏13度。消防人员向民众分派防水布以遮盖受损屋顶。日本防卫大臣中谷元对记者表示，日本防卫省将增加救灾军队人数至2.5万人，目前已有数千名士兵抵达现场。日本气象厅地震学家青木元在一场新闻发布会上表示，未来可能发生更多起余震，豪雨及强风或将造成泥石流。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193412/19192611" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19192611_401,00.jpg" alt="Japan Erdbeben" title="两次地震造成地质不稳，部分地区发生泥石流"></a>
-<p>两次地震造成地质不稳，部分地区发生泥石流</p>
-</div> 
-<p>
-<b>核电站完好无损</b></p>
-<p>
-发生地震的日本九州地区有大量产业基地，其中包括汽车、钢铁和造船工业。据日本政府公布的消息，岛上的一家核电站完好无损。</p>
-<p>
-熊本市的机场候机楼屋顶也在地震中坍塌，所幸没有造成人员伤亡，但是导致机场暂停运营。</p>
-<p>
-据称，位于地震灾区的两家核电站工作正常。2011年3月，日本东部海域的特大地震引发海啸，造成了1.8万多人丧生。除此之外还导致了福岛核电站发生严重的核泄漏事故。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-
 </p>
 <p>
 	<small> ============== 2天前</small>
