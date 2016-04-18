@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_north_korea_fifth_nuclear_test" target="bbc-mirror">韩国政府：朝鲜可能在准备第五次核试验</a>
+</h2>
+<p>韩国总统朴槿惠周一表示，报告显示朝鲜主要核试验基地的人车出入次数增加，可能是朝鲜进行第五次核试验的迹象。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160418_brexit_treasury_report" target="bbc-mirror">英国财政部：脱离欧盟将使贸易及家庭收入下跌</a>
 </h2>
 <p>英国财政部将在周一公布的一份大型报告中指出，英国如果脱离欧盟，在 2030年前全国收入将会减少6%。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>巴西国会下院的议员们正就总统罗塞夫涉嫌操纵国家账目，投票决定是否启动弹劾程序。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160417_uk_drone_airlines" target="bbc-mirror">伦敦希思罗机场惊传无人机撞上民航客机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160417_gal_ecuador_earthquake" target="bbc-mirror">图辑：厄瓜多尔里氏7.8级地震造成严重伤亡</a>
 </h2>
 <p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，当局表示数以百计民众死伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_showbiz_children" target="bbc-mirror">中国下达广电“限童令”《爸爸去哪儿》被点名批评</a>
-</h2>
-<p>中国广电总局正式发文严禁“炒作明星子女”的真人秀节目，新华社证实《爸爸去哪儿》中国版已停止制作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
