@@ -57,13 +57,13 @@
 </h2>
 <p>中国官方媒体报道，近期受到一定关注的网络红人Papi酱遭到封杀。报道援引监管部门说，该节目“必须经过整改，符合要求之后才能重新上线”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_ana_china_manufacturing_industry" target="bbc-mirror">观察：中国制造业的丧钟是否已经敲响？</a>
 </h2>
 <p>中国的制造业正在面临一个前所未有的危机，这点既让人担忧又令人兴奋。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_kremlin_putin_russia_panama" target="bbc-mirror">“克里姆林宫发言人比普京总统还富有”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在抗议者试图冲入会场的情况之下，印尼官方首次举行了研讨会，军方和当年事件的生还者面对面讨论1965年开始的反华屠杀。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_john_barnes_china_football_subtitled" target="bbc-mirror">视频：英格兰名宿巴恩斯谈中国足球（字幕版）</a>
 </h2>
