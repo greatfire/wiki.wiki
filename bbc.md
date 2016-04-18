@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160418_china_review_football_china_strategy" target="bbc-mirror">点评中国：中国足球是否还有“诗和远方”？</a>
+</h2>
+<p>上周，中国国家发改委印发了《中国足球中长期发展规划（2016-2050年）》，再次引爆了中国体育界热议。而从这份有关“中国足球梦”的规划中我们又读出些什么端倪呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_uk_brussels_steel_meeting" target="bbc-mirror">布鲁塞尔钢铁峰会 中国产能过剩争议继续</a>
 </h2>
 <p>英国商务大臣赛义德·贾维德在布鲁塞尔出席峰会，讨论全球钢铁过剩议题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake_update" target="bbc-mirror">厄瓜多尔强烈地震 死亡人数大幅上升</a>
 </h2>
 <p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_oil_price" target="bbc-mirror">石油输出大国多哈会议陷入僵局</a>
-</h2>
-<p>来自多哈的消息称，旨在应对国际石油低价格的会谈因沙特和伊朗两大产油国无法达成一致陷入僵局。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
