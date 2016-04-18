@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18ecuador/" target="nyt-mirror">厄瓜多尔遭遇数十年来最强震，死伤惨重</a>
+</h2>
+<p>倒塌的建筑物绵延数百英里，至少造成246人死亡，数千人受伤。有地质学家认为，这场7.8级地震的威力比日本周六发生的强震大20倍。厄瓜多尔全国进入紧急状态。                Dolores Ochoa/Associated Press                                厄瓜多尔基多——厄瓜多尔遭受数十年来最强的地震袭击，令这个位于安第斯山脉的国家蒙受巨大损失。周日，倒塌的建筑物绵延数百英里。该国政府通报，地震造成至少246人死亡、2527人受伤，主要来自厄瓜多尔西北部沿海的马纳维省。地震于周六晚间发生，震级为7.8级，直达中部海岸地区。总统拉斐尔·科雷亚...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18armsrace/" target="nyt-mirror">冷战阴云重现？美俄中掀起新一轮核军备竞赛</a>
 </h2>
 <p>三国正积极发展新一代小型的、毁灭性更小的核武器，可能导致冷战时期的军备竞赛重现，打破全球核平衡。美国倡导“核武器现代化”或成中俄扩充军力的借口。                Kirill Kudryavsev/Agence France-Presse — Getty Images                去年5月，一发可承载4个小型核弹头的俄国洲际弹道导弹在莫斯科红场的阅兵式上亮相。                                    Dino Vournas/Sandia National Laboratories                    武器专家在查...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160414/c14chinafive/" target="nyt-mirror">中国警方解除5名女权活动人士保释附加条件</a>
 </h2>
 <p>北京警方周三解除了因计划在地铁散发抵制性骚扰传单而被羁押的五名女权活动人士的保释附加条件，意味着她们有了日常行动的自由。但针对她们的刑事指控并未撤销。                Didi Kirsten Tatlow/The New York Times                本周三，郑楚然（左二）、李婷婷、韦婷婷，以及郑楚然的律师陈进学（左）在北京海淀区看守所的牌子下。                                    Tyrone Siu/Reuters                    2015年4月11日香港举行抗议活动，呼吁释放李婷婷（左上）、韦婷...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160414/t14podcast-britton/" target="nyt-mirror">当我们在中国收养了一个病残孤儿</a>
-</h2>
-<p>做出收养决定14个月后，我们来到中国，见到了女儿娜塔莉。但她被诊断患有肿瘤和脊柱裂，可能瘫痪。收养机构建议我们换个孩子，但我们把她带回了家。这是个正确的选择。                David Chelsea                                第一次给娜塔莉(Natalie)换尿布，我就看到了那道疤痕，就在孤儿院院长走进南昌一家酒店的宴会厅把她交给我的一个钟头之后。南昌是中国东南部的一座省会城市。尽管天气湿热难当，保育员还是给她穿了两层衣裳。为她脱下汗津津的衣衫时，我发现了平生所见最严重的尿布疹，而且她脊柱下端长满了红疙瘩，有些脱皮的皮肤上有一道两英寸长的疤...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
