@@ -371,7 +371,7 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高发布贪贿案量刑标准 300万以上可面临死刑</a>
 </h2>
@@ -401,7 +401,7 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗塞夫遭弹劾程序排除一关键障碍</a>
 </h2>
