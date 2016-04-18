@@ -81,7 +81,7 @@
 </h2>
 <p>世界主要石油输出国家在卡塔尔举行的会议上，因为不能取得共识，因此未能就产量限制达成协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_brazil_voting" target="bbc-mirror">巴西下议院为是否弹劾总统罗塞夫投票</a>
 </h2>
