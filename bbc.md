@@ -33,7 +33,7 @@
 </h2>
 <p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160418_fooc_china_economic_tightrope" target="bbc-mirror">记者来鸿：提心吊胆看中国经济走钢丝</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国财政部将在周一公布的一份大型报告中指出，英国如果脱离欧盟，在 2030年前全国收入将会减少6%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_changzhou_school_polluted" target="bbc-mirror">常州学校新址“污染”：当地政府与央视环评相悖</a>
 </h2>
