@@ -50,7 +50,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXmD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印防长访华   敏感话题不少</a>
 </h2>
@@ -296,7 +296,7 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXYO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">限童令被证实  "爸爸"一去不复返</a>
 </h2>
