@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_migrant_crisis" target="bbc-mirror">移民危机：幸存者称翻船后数百人丧生</a>
+</h2>
+<p>一些幸存者告诉BBC说，翻船使得数百名移民在穿越地中海时被淹死。这一数字至今并未得到官方确认。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160418_science_working_hours" target="bbc-mirror">人过四十每周工作三天“状态最佳”</a>
 </h2>
 <p>经济学研究人员发现，年龄超过40岁的工薪族如果每周工作三天的话，他们的工作将处于最佳状态。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_north_korea_fifth_nuclear_test" target="bbc-mirror">韩国政府：朝鲜可能在准备第五次核试验</a>
 </h2>
 <p>韩国总统朴槿惠周一表示，报告显示朝鲜主要核试验基地的人车出入次数增加，可能是朝鲜进行第五次核试验的迹象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_earthquare_evacuation" target="bbc-mirror">日本九州地震：“还将有余震 近25万人需撤离”</a>
-</h2>
-<p>日本救援机构建议称，因恐余震再袭，近25万人应离家避震。日本的气象机构也警告称，未来日本还可能有余震。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
