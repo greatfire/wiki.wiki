@@ -39,7 +39,7 @@
 </h2>
 <p>巴西国会下院的议员们正就总统罗塞夫涉嫌操纵国家账目，投票决定是否启动弹劾程序。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160417_uk_drone_airlines" target="bbc-mirror">伦敦希思罗机场惊传无人机撞上民航客机</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>日本官房长官菅义伟表示感谢台湾的慰问和提议支援救灾，但是目前日本只接受驻日美军所提供的援助。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_candidate_comments_condemned" target="bbc-mirror">菲总统候选人杜特蒂因调侃强奸受害人遭批</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>来自多哈的消息称，旨在应对国际石油低价格的会谈因沙特和伊朗两大产油国无法达成一致陷入僵局。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_hongkong_airport_protest" target="bbc-mirror">香港空勤人员抗议特首女儿“行李特权”</a>
 </h2>
