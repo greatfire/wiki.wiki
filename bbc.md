@@ -33,7 +33,7 @@
 </h2>
 <p>隶属冲绳普天间基地的美军鱼鹰偏转翼直升机已经抵达日本岩口县的岩国基地，准备投入14日发生的九州接连地震救灾工作。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160417_qatar_oil_output" target="bbc-mirror">主要石油输出国家产量限制未能达成协议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>厄瓜多尔里氏7.8级强烈地震，已经造成233人死亡，救援工作正在展开。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_oil_price" target="bbc-mirror">石油输出大国多哈会议陷入僵局</a>
 </h2>
