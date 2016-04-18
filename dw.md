@@ -116,6 +116,45 @@ rechts
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弹劾罗塞夫程序排除一关键障碍</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）在当地时间4月17日举行的表决中，342名议员-三分之二多数-投了赞同票，同意启动弹劾左翼工党籍的国家总统罗塞夫程序。由于每个议员都有权对自己投出的一票作出说明，整个投票程序冗长。</p>
+<p>
+还在表决过程中，工党即已承认罗塞夫总统失利。工党议会党团主席称，"颠覆国家的阴谋家们已在这里获胜 "，政府已承认"这一暂时的败绩"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194817" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194817_404,00.jpg" alt="Brasilien Abstimmung Amtsenthebung Dilma Rousseff in Brasilia" title="众院表决现场（2016.4.17）"></a>
+<p>众院表决现场（2016.4.17）</p>
+</div> 
+<p>
+<b>轮到参议院</b></p>
+<p>
+随着众议院表决结果出笼，国会参议院将接着审议弹劾案。如果不出意外，参院将以简单多数通过弹劾案，从而将暂时使左翼总统罗塞夫暂停职务180天。现任副总统特梅尔（Michel Temer）将接任总统。 特梅尔所在的右翼自由派政党"民主运动党"（PMDB）不久前宣布解除与罗塞夫的工党之间的执政联盟关系，但特梅尔保留副总统职位，以能接替罗塞夫。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194847" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194847_404,00.jpg" alt="Brasilien Jubel Amtsenthebungsverfahren Dilma Rousseff" title="反对派欢呼（2016.4.17）"></a>
+<p>反对派欢呼（2016.4.17）</p>
+</div> 
+<p>
+在罗塞夫暂停职务的180天内，参院将从法律角度审议针对罗塞夫的指控。至今年10月，参院则可以三分之二多数最终批准解除罗塞夫总统职务。</p>
+<p>
+卢塞夫受到指控，为2014年再度当选而在国家财政预算问题上作弊。批评者们还指责她要对巴西发生数十年来最严重经济衰退承担责任。罗塞夫迄今否认对她的所有指控，拒绝下野。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港特首之女行李事件引发抗议</a>
 </h2>
 <p>
@@ -897,25 +936,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ITKC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">存在性别歧视内容的广告将在德国被禁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）电子产品商场的广告上竟然是女性袒露的胸脯。啤酒广告里正在饮酒的男性周围是好几个身着泳装的姑娘。恐怕很多时候我们都没有注意到，在大量的商业广告中包含了大量性别歧视的内容。</p>
-<p>
-不过这种现象很快就要被改变了。据《明镜》杂志报道，德国联邦司法部长马斯（Heiko Maas）计划对存在性别歧视内容的广告下达禁令。司法部近期内就将提交一份相关草案进行讨论表决。司法部还将修改反不正当竞争法。司法部一位发言人向德新社证实，该部正在审核相关的建议。</p>
-<p>
-根据草案，今后如果广告中出现女性或者男性被性物化的内容，这样的广告将被禁止。存在争议的情况下，法院将做出最终的判决。</p>
-<p>
-到目前为止，反不正当竞争管理中心只有接到大量投诉的情况下，才有权对一则广告播出或者张贴进行干预。德国广告协会还可以对这类广告做出惩罚。</p>
-<p>
-据报道，马斯部长还打算执行社民党高层做出的一项与去年年末科隆发生的大规模性骚扰事件相关的决议。社民党高层决定在社会上树立一种"更为现代化的性别形象"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
