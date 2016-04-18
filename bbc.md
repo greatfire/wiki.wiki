@@ -39,7 +39,7 @@
 </h2>
 <p>周一，数百位“失独父母”在北京聚集示威，向政府索要养老补贴。在失去了唯一子女后，这些日渐年长的父母无法继续生育，面临无人养老的生活困境。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_military_plane_south_china_sea" target="bbc-mirror">美国增加对菲律宾军事援助监控南海</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东副省长因“严重违纪”被立案调查</a>
 </h2>
