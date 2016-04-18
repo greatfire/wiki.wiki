@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160418_science_working_hours" target="bbc-mirror">人过四十每周工作三天“状态最佳”</a>
+</h2>
+<p>经济学研究人员发现，年龄超过40岁的工薪族如果每周工作三天的话，他们的工作将处于最佳状态。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_quake_economyclass_pg" target="bbc-mirror">日本九州岛地震：灾民出现经济舱综合症</a>
 </h2>
 <p>来自日本熊本的报道说，由于灾民蜗居在汽车中过夜，导致数名灾民出现所谓的经济舱综合症。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>常州外国语学校因选址紧邻“毒地”，导致数百名学生患病一事持续发酵。中国政府现已成立专门小组对这一事件进行相关调查处置。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_chinese_internet_celebrity_papi_censorship" target="bbc-mirror">中国网络红人Papi酱疑似遭“封杀”惹争议</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160418_fooc_china_economic_tightrope" target="bbc-mirror">记者来鸿：提心吊胆看中国经济走钢丝</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_earthquare_evacuation" target="bbc-mirror">日本九州地震：“还将有余震 近25万人需撤离”</a>
 </h2>
 <p>日本救援机构建议称，因恐余震再袭，近25万人应离家避震。日本的气象机构也警告称，未来日本还可能有余震。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160418_brexit_treasury_report" target="bbc-mirror">英国财政部：脱离欧盟将使贸易及家庭收入下跌</a>
-</h2>
-<p>英国财政部将在周一公布的一份大型报告中指出，英国如果脱离欧盟，在 2030年前全国收入将会减少6%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
