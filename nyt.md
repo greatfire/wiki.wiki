@@ -44,13 +44,13 @@
 </h2>
 <p>三国正积极发展新一代小型的、毁灭性更小的核武器，可能导致冷战时期的军备竞赛重现，打破全球核平衡。美国倡导“核武器现代化”或成中俄扩充军力的借口。                Kirill Kudryavsev/Agence France-Presse — Getty Images                去年5月，一发可承载4个小型核弹头的俄国洲际弹道导弹在莫斯科红场的阅兵式上亮相。                                    Dino Vournas/Sandia National Laboratories                    武器专家在查...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160418/c18insider-cooper/" target="nyt-mirror">时报记者手记：南海六日和最大的威胁</a>
 </h2>
 <p>时报记者海琳·库珀讲述了她在南海上六天的随军采访经历。在美军切斯劳维尔号巡洋舰上，让她不安和痛苦的并非来自中国的鱼雷，而是在巨浪汹涌的海面上强烈的晕船反应。                Bryan Denton for The New York Times                海军中尉马修·斯密特(Lt. Cmdr. Matthew Smidt)在切斯劳维尔号巡洋舰于南海巡航期间，观察一艘中国护卫舰。                                    Lauren Cole                    海琳·库珀在切斯劳维尔号上，平静的海面之后变得巨浪...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160418/tc18techtip/" target="nyt-mirror">如何不让你的手机“吃掉”太多流量？（英文）</a>
 </h2>

@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXZ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被污染的学校：不止是环境污染的问题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国官方媒体新华社周一报道，有关当局已经就
+<a href="http://dw.com/zh/%E5%B8%B8%E5%B7%9E%E5%A4%96%E5%9B%BD%E8%AF%AD%E5%AD%A6%E6%A0%A1500%E5%AD%A6%E7%94%9F%E5%9B%A0%E6%96%B0%E5%9D%80%E6%B1%A1%E6%9F%93%E6%82%A3%E7%97%85/a-19194331">常州外国语学校污染事件</a>展开调查。日前，央视新闻曝光了常州外国语学校自从迁到新校址以来，先后有641名学生被送到医院进行检查，其中493人出现皮炎、湿疹、支气管炎、血液指标异常、白细胞减少等异常症状，个别还被查出了淋巴癌、白血病等恶性疾病。</p>
+<p>
+该丑闻一经曝光，引起中国以及国际舆论的关注。路透社报道中指出，波及广泛的环境污染问题是中国从上世纪70年代以来不惜一切代价发展经济的政策所造成的负面效应。虽然执政的中共近年来投入了更多的资源和精力去改善受到污染的空气、水和土壤质量，但是要见到实效恐怕还需要数十年时间。</p>
+<p>
+<b>"高度负责"、"欢迎监督"</b></p>
+<p>
+在社交平台新浪微博上，#被污染的学校#成为热门话题，点击量超过4千万。4月18日，常州市人民政府新闻办公室通过其官方新浪微博发布声明，称在央视新闻报道"不该建的学校"播出之后，常州市委、市政府紧急召开会议，成立联合调查组，"本着对师生健康高度负责、对环境污染'零容忍'的态度"，迅速展开相关工作。声明中还指出，3月下旬专业检测机构对学校校内空气、土壤和水质进行监测的结果是"符合国家标准"的。</p>
+<p>
+常州市政府还表示，"欢迎媒体与社会各界的监督"，对于报道中提及的相关问题，将按照"客观公正、依法处理、公众参与、信息公开"的原则，认真调查核实，依法处置，对存在的问题绝不姑息，调查结果将及时向社会公开。</p>
+<p>
+在这条微博下，有网友质问道："所以1月份发生的事，现在才知道连夜成立调查组？"还有网友讽刺地评论道："市政府搬过去就是。"</p>
+<p>
+在其它微博中参与这一讨论话题的网友最为感到气愤的是常州市政府在处理这一事件上的做法。经媒体和网友曝光，其实在2015年常州外国语学校刚刚搬到新校址之后，很多学生就已经同时出现了皮炎、湿疹和其它身体不适症状，引起了家长们的担忧。而在学校所在地附近，原先曾经有三家大型化工厂，而且当时正在进行土地施工，这都是明显的事实。加上很多家长在去学校接孩子的时候，可以明显地闻到异味，这更加坚定了他们对于环境污染造成学生健康受损的怀疑。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19195268/19195360" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19195360_401,00.jpg" alt="China Campus für Fremdsprachen in Changzhou" title="从这张图片上可以看得很清楚：学校对面的一大片工地，原来是三家化工厂，现在正在施工，据说还要建成经济适用住宅房。"></a>
+<p>从这张图片上可以看得很清楚：学校对面的一大片工地，原来是三家化工厂，现在正在施工，据说还要建成经济适用住宅房。</p>
+</div> <p>
+然而地方政府对此采取的回应却是压制、隐瞒。有网友爆料，常州外国语学校教学质量在该市首屈一指，原本是不少社会精英家庭子女入学的首选。然而出现环境污染问题之后，不少身为公务员的学生家长还受到了上级的威胁，如果其子女转学离开，家长的工作就将不保。还有多名网友称，曾有家长就学校环境污染问题去抗议，结果政府出动特警将其驱散。若不是此次央视曝光，可能常州地方政府还在继续强行压制此事。</p>
+<p>
+<b>生存安全没保障 越来越多国人选择移民</b></p>
+<p>
+在央视播出的新闻报道中，一位曾在学校附近的化工厂工作过30多年的匿名人士透露，该工厂加工的多种化工产品都是剧毒，有些还是国家严令禁止生产的。而且对于有剧毒污染的生产废料，工厂根本没有进行正规的处理，而是直接将其排到地下暗河，或者掩埋在地下。一位名为"Rule-of-law"的网友在微博上评论道："选址前之前应该做一下环境监测，环保局难道不应该做这件事？中国的环保局就是政府企业的奴隶，毫无独立性，退一万步讲，原来这块土地上的化工厂超标排放污染物环保局你到底换管没管过？ "</p>
+<p>
+还有一位网友"riffharrise"感慨道："知情者都来爆料了，看完后只有一个疑问：这还算是人间？之前我一直觉得自己该待在国内，等局势变好，可能的话做点贡献。然而现在这种疯狂的势头真让人难以招架，我没法再肯定地说会留下来、想留下来了。"</p>
+<p>
+近年来，涉及食品安全、环境污染和医药安全的丑闻接连曝光。这次"被污染的学校"事件令学校家长绝望，也令民众为无辜的孩子感到悲痛；而不久前的
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%97%AE%E9%A2%98%E7%96%AB%E8%8B%97%E4%BA%8B%E4%BB%B6-%E6%95%B0%E5%8D%81%E4%BA%BA%E8%A2%AB%E6%8D%95/a-19135936">"毒疫苗"事件</a>更是令全体家有幼儿的父母感到不安。再加上多年前的"毒奶粉"丑闻以来，广大中国父母始终无法对国产的奶粉以及婴儿食品建立信任。因此稍有一些经济实力的家庭都宁愿花大价钱或者寻找代购，去买进口食品，也不愿意购买价格实惠的国产货。更有不少中产以上阶层的中国人都纷纷选择移民海外，除了政治、经济背景之外，环境和食品安全也是重要原因之一。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IXYX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里幕僚涉巴拿马文件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美国报业集团McClatchy报道，在巴拿马文件中，出现了好几个与克林顿家族关系不一般的人的名字，包括比尔和希拉里·克林顿曾经的幕僚和捐赠者。比如希拉里2000年竞选参议员时的财务总管菲亚克霍夫（Gabrielle Fialkoff），以及加拿大采矿企业家吉乌斯特拉（Frank Giustra），他曾向克林顿基金会捐赠三千万美元。</p>
+<p>
+此外，曾在上世纪90年代通过间接途径向民主党捐款的澳门房地产大亨吴立胜（Ng Lap Seng）的名字也在巴拿马文件中出现。有关报道的依据是从巴拿马莫萨克·冯赛卡律师事务所泄露出来的内部文件。</p>
+<p>
+同样参与巴拿马文件调查报道的《南德意志报》记者在对相关原始文件内容进行分析后，未能发现上述人士或克林顿夫妇有不当行为。菲亚克霍夫在接受记者询问时，否认自己在英属维京群岛拥有一家名叫Upac Holding的空壳公司。文件显示，该公司的持股人还包括菲亚克霍夫的兄弟和她已经去世的父亲。此外该公司是2012年才注册成立的，而希拉里竞选参议员已是十年前的事了。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19195233/19182594" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19182594_401,00.jpg" alt="Logo Mossack Fonseca" title="“全球瞩目”的莫萨克·冯赛卡律师事务所"></a>
+<p>“全球瞩目”的莫萨克·冯赛卡律师事务所</p>
+</div> <p>
+McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直接关联，但上面提到的该公司客户与克林顿家族的密切联系却是不可否认的。这使得克林顿家族与金融巨富阶层的密切关系再次受到关注。</p>
+<p>
+据《南德意志报》报道，过去数十年，克林顿夫妇为了竞选以及为其基金会筹资，共接受了30亿美元的捐款。其中希拉里就通过讲演、报告从华尔街多个金融机构获得了200万美元的报酬。仅在投资银行高胜所做的3次演讲，就为她带来了67.5万美元的收益。此外人们也怀疑，在希拉里担任外长期间，克林顿基金会的捐赠者有可能获得过好处。</p>
+<p>
+与财富阶层的"亲密接触"在本次竞选中给希拉里·克林顿带来的却是巨大的不利。她在党内的竞争对手桑德斯（Bernie Sanders）竞选的核心议题就是将对批评矛头指向华尔街银行、大型康采恩和富人。其竞选筹资主要来自小笔捐赠的桑德斯认为，巴拿马文件证明了他的观点，即目前的政治制度就是为有钱有势阶层服务的。</p>
+<p>
+现在，报道揭示冯塞卡公司的客户中有人同克林顿家族有关联，对桑德斯不啻是个利好消息。本周二（4月19日），人口众多的纽约州将举行初选，对桑德斯和克林顿来势这都是重要的一役。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXYO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">限童令被证实  "爸爸"一去不复返</a>
 </h2>
 <p>
@@ -181,7 +255,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高发布贪贿案量刑标准 300万以上可面临死刑</a>
 </h2>
@@ -211,7 +285,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗塞夫遭弹劾程序排除一关键障碍</a>
 </h2>
@@ -801,163 +875,6 @@ rechts
 目前，由于独特的地理位置，土耳其在难民危机中起到关键作用；欧盟希望土耳其能够有效地拦截中东难民前往欧洲。根据欧盟与土耳其达成的协议，土耳其已经从今年3月底起接纳从希腊遣返的难民；而每遣返一名非法难民，欧盟就将从土耳其的难民营中以合法途径接走一名叙利亚难民。</p>
 <p>
 按照计划，下周六(4月23日)，德国总理默克尔、欧洲理事会主席图斯克(Donald Tusk)等欧洲政要将共同对土耳其进行访问。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWxM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京与台北的非洲争夺战</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)1949年国民党败退台湾之后，台海两岸的外交争斗便鲜有停息。其中最主要的游戏规则就是：不论什么国家，只能同时承认北京或台北之中的一个政权。</p>
-<p>
-在非洲，台北的中华民国政权一度具有领先优势，先后曾有30个非洲国家同台北建立正式外交关系。然而，近年来，北京的中华人民共和国政权越发娴熟地运用其经济优势，通过各类援助手段促使非洲国家与台北断交、转而同北京建立外交关系。如今，同台湾保持正式外交关系的非洲国家只剩3个：布基纳法索、圣多美和普林西比、斯威士兰。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192928/19190442" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19190442_404,00.jpg" alt="China Abschiebung von Taiwanesen aus Kenia" title="台湾嫌犯被遣送到北京"></a>
-<p>台湾嫌犯被遣送到北京</p>
-</div> <p>
-<b>肯尼亚：明确支持北京</b></p>
-<p>
-就在最近，肯尼亚向中国大陆
-<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%86%8D%E9%81%A3%E9%80%8137%E5%90%8D%E5%8F%B0%E6%B9%BE%E4%BA%BA%E8%87%B3%E4%B8%AD%E5%9B%BD-%E5%8F%B0%E4%B8%A5%E6%AD%A3%E6%8A%97%E8%AE%AE/a-19179901">遣送了45名台湾籍嫌犯</a>。肯尼亚当局指控这45人犯有诈骗、滞期居留等罪行。现在，北京方面有意正式审理这起案件。</p>
-<p>
-显然，肯尼亚向中国大陆遣送台湾嫌犯，是受到了北京方面的压力。中国是肯尼亚重要的经济伙伴，中资企业在肯尼亚参与多个大型基建项目。肯尼亚外长阿明娜·穆罕默德(Amina Mohamed)说："我国和台湾没有官方关系。"</p>
-<p>
-<b>冈比亚：北京的新伙伴</b></p>
-<p>
-冈比亚则在最近与台湾断交，转而同中华人民共和国建立外交关系。早在2013年，冈比亚总统贾梅(Yahya Jammeh)就表示，今后更愿意同北京进行合作。不过，北京方面先是婉言谢绝了冈比亚的提议。这主要是因为2008年之后两岸之间的"外交休兵"默契：北京与台北互不抢夺对方的邦交国。而在今年3月，
-<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4-%E4%B8%A4%E5%B2%B8%E5%A4%96%E4%BA%A4%E6%88%98%E9%A3%8E%E4%BA%91%E5%86%8D%E8%B5%B7/a-19127455">北京方面显然打破了这一默契</a>，正式签署文件与冈比亚恢复外交关系，而后者也与台湾断交。
-<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%8A%E9%A9%AC%E5%89%8D%E7%9A%84%E4%B8%8B%E9%A9%AC%E5%A8%81/a-19131511">分析人士认为</a>，这是中国大陆对台湾候任总统蔡英文的威胁，意图遏止民进党的台独倾向。</p>
-<p>
-<b>赞比亚：台海问题左右总统大选</b></p>
-<p>
-随着"外交休兵"被打破，北京与台北之间很可能将开始新一轮的外交争夺战。这场争夺不仅限于争抢对方的邦交国，还包括如何稳住自己的外交伙伴。2006年，赞比亚总统大选期间就发生了这样的案例。当时，候选人萨塔(Michael Sata)抨击了该国中资企业的劳动条件，并表示如果当选总统，他将让赞比亚转而同台湾建立外交关系。中国方面立刻作出了反映，并威胁说，如果萨塔胜选，中国就将中断同赞比亚的外交关系以及经济合作。对于铜矿资源丰富的赞比亚而言，中国这一贸易伙伴在铜矿开采领域起着举足轻重的作用。南非《电讯报》将当年的赞比亚大选称为"有关中国问题的全民公决"。事件的结尾也颇有戏剧性：萨塔在2006年的选举中失利，但是不久之后他就转变了态度，开始寻求与北京方面进行对话；对于他的政治生涯而言，萨塔的这一转向兴许多少有所帮助--2011年的大选中，他成功当选了赞比亚总统。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192928/19191517" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19191517_401,00.png" alt="Karte Länder mit diplomatischen Beziehungen zu Taiwan englisch" title="和台湾尚有正式外交关系的国家仅剩三个"></a>
-<p>和台湾尚有正式外交关系的国家仅剩三个</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%8E%E5%86%88%E6%AF%94%E4%BA%9A%E5%A4%8D%E4%BA%A4-%E4%B8%A4%E5%B2%B8%E7%BB%93%E6%9D%9F%E5%A4%96%E4%BA%A4%E4%BC%91%E5%85%B5/a-19125839" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国与冈比亚复交 两岸结束外交休兵?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国周四宣布与台湾前邦交国冈比亚复交，两岸近年来非正式的外交休兵似乎也由此告一段落。外界质疑，中国选择在此时与冈比亚复交，与民进党将再次执政不无关联。 (17.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4-%E4%B8%A4%E5%B2%B8%E5%A4%96%E4%BA%A4%E6%88%98%E9%A3%8E%E4%BA%91%E5%86%8D%E8%B5%B7/a-19127455" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中冈复交 两岸外交战风云再起?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国和非洲国家冈比亚日前宣布复交，台湾蓝营直指北京对蔡英文示警，绿营则批马英九总统的外交政失败，学者有不同解读。 (18.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%86%88%E5%A4%8D%E4%BA%A4%E8%94%A1%E8%8B%B1%E6%96%87%E4%B8%8A%E9%A9%AC%E5%89%8D%E7%9A%84%E4%B8%8B%E9%A9%AC%E5%A8%81/a-19131511" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中冈复交：蔡英文“上马前的下马威”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国上周宣布与冈比亚复交，引起台湾政坛对其背后意义的揣想。台湾国安局的情搜报告指出，中国与台湾前邦交国复交，意在于520台湾总统就职典礼前对候任总统蔡英文施压。
-(21.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%86%8D%E9%81%A3%E9%80%8137%E5%90%8D%E5%8F%B0%E6%B9%BE%E4%BA%BA%E8%87%B3%E4%B8%AD%E5%9B%BD-%E5%8F%B0%E4%B8%A5%E6%AD%A3%E6%8A%97%E8%AE%AE/a-19179901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚再遣送37名台湾人至中国 台严正抗议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继8名在肯尼亚涉电信诈欺案的台湾人被遣送中国后，周二再有37名台湾人被移送中国。台湾官员表示，肯尼亚警方破墙并动用催泪瓦斯强迫台湾人就范。台湾政府已对中国及肯尼亚表达严正抗议。 (12.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%AE%E8%A7%86%E6%92%AD%E5%87%BA%E7%94%B5%E4%BF%A1%E8%AF%88%E9%AA%97%E6%A1%88%E5%8F%B0%E6%B9%BE%E5%AB%8C%E7%8A%AF%E8%AE%A4%E7%BD%AA%E8%A7%86%E9%A2%91/a-19191611" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">央视播出“电信诈骗案”台湾嫌犯认罪视频</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国中央电视台周五午间新闻”播出“电信诈骗案”中两名台湾嫌疑人“认罪、忏悔”的视频。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E9%81%A3%E8%BF%94%E6%A1%88%E5%8F%B0%E6%96%B9%E5%B0%86%E7%BB%84%E5%9B%A2%E8%B5%B4%E5%A4%A7%E9%99%86/a-19183255" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚遣返案：台方将组团赴大陆</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近日，先后两批共45名台湾籍电信诈骗犯罪嫌疑人被肯尼亚遣送至中国。台湾方面对中国和肯尼亚表示严正抗议。本周三，大陆国台办表示欢迎台湾方面组团前往了解案情，但安排探视有困难。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>斯威士兰：依旧跟着台湾走</b></p>
-<p>
-斯威士兰是非洲唯一的君主制国家。和赞比亚不同，斯威士兰并没有令中国市场感兴趣的丰富自然资源。因此，同北京断交、与台北建交的决定并不是那么艰难。台湾提供的发展援助则让斯威士兰获益颇丰：2012年，仅有110万人口的小国斯威士兰获得了台湾援助的价值30万美元的电脑以及价值15万美元的大米。</p>
-<p>
-<b>南非：台湾外交之痛</b></p>
-<p>
-南非当初由白人种族隔离政权执掌时，曾经是台湾的重要邦交国。北京则支持非国大(ANC)的反种族压迫斗争。90年代，南非政权更迭；1998年，南非便宣布断绝与台湾的正式外交关系，转而与中华人民共和国建交。</p>
-<p>
-南非中国研究中心(CSS)的一项研究指出，时任南非总统曼德拉曾经一度试图同时与北京以及台北保持外交关系。但是对于北京而言，同时承认"两个中国"，相当于承认台湾独立。好在南非虽然同台湾断交，但却依然保持着良好的经济合作。在比勒陀利亚以及开普敦，台湾都设有代表处。</p>
-<p>
-进行该项研究的学者格利姆(Sven Grimm)指出，台湾与南非的正式外交关系中断后，台商进入南非市场的难度显著增大。这是因为，台湾经济界代表无法同南非政府官员进行相应的会谈--外交形势不允许。</p>
-<p>
-目前，中国已经成为了南非最重要的贸易伙伴之一，同属"金砖五国"集团。目前执政的非国大(ANC)，也依然是中国共产党的重要盟友。可以说，在争夺南非的赛跑中，台湾已经全方位落后。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗方济各访问希腊探望难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网） 2013年夏季教宗方济各首次访问意大利的兰佩杜萨岛时，该岛已经成为赴欧洲难民苦难生活的一个缩影。而2015年的秋季，成为希腊莱斯沃斯岛难民涌入的高峰期，每天抵达该岛的难民人数超过7000人。莱斯沃斯岛因此建立了首个大型难民收容中心。</p>
-<p>
-教宗方济各在莱斯沃斯的行政管理中心米蒂利尼的机场受到希腊总理齐普拉斯（Alexis Tsipras ）的欢迎。按照访问行程，教宗将同希腊东正教主教巴尔多禄茂一世（Bartholomaios I）和东正教大主教海欧纳莫斯二世（ Hieronymus II）进行会晤。教宗方济各还访问当地的难民中心，亲自欢迎250位难民，并签署一份要求共同解决难民危机的呼吁书。之后教宗将在港口为在越海逃亡途中丧身爱琴海的数百名难民默哀和祈祷。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192977/19192704" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19192704_404,00.jpg" alt="Griechenland Papst Franziskus auf Lesbos mit Bartholomeos I. & Alexis Tsipras" title="希腊总理齐普拉斯到机场迎接教宗来访"></a>
-<p>希腊总理齐普拉斯到机场迎接教宗来访</p>
-</div> <p>
-<b>"一次悲伤的旅行"</b></p>
-<p>
-教宗方济各在从罗马飞往莱斯沃斯的途中表示："这是一次令人悲伤的旅行。我们面临着二战以来最严重的人道主义灾难。我们将看到如此多的人遭受苦难，被迫逃亡，不知道前往何处。"</p>
-<p>
-据希腊国家电视台报道，教宗返回罗马时将带走10位移民。这8位叙利亚人和2名阿富汗人在欧盟与土耳其签署难民协议之前就已经抵达希腊。因此不应被遣送回土耳其。观察家认为，这是教宗发出的一个支持希腊，批评欧洲封锁边境的信号。</p>
-<p>
-<strong>"感动成千上万人的心"</strong></p>
-<p>
-来自伊斯坦布尔的东正福音教名誉主教巴尔多禄茂一世称，教宗的访问是向国际社会发出的声援难民的呼吁。巴尔多禄茂一世说，要为那些需要帮助的人提供更多的帮助；教宗的访问将使"成千上万的人深受感动。"巴尔多禄茂一世尤其对热心接纳难民的莱斯沃斯岛居民给予了赞扬。这位东正教大主教说："我们希望政界采纳我们的倡议，以达到将我们目前的问题国际化的目的。""因为这不是希腊，而是欧洲和全世界面临的问题。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192977/18958934" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18958934_404,00.jpg" alt="Griechenland Flüchtlinge bei Lesbos" title="众多难民越海逃亡葬身大海"></a>
-<p>众多难民越海逃亡葬身大海</p>
-</div>
-<p>最近几个月，爱琴海岛屿莱斯沃斯尤其面临着难民危机的巨大压力。每天抵达岛屿的移民人数一度超过2万人，而该岛居民只有大约8.5万人。目前该岛有大约4100位移民，按照欧盟与土耳其达成的难民协议，他们中的大多数将被重新遣送回土耳其。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
