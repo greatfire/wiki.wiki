@@ -69,7 +69,7 @@
 </h2>
 <p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东副省长因“严重违纪”被立案调查</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>好莱坞影星约翰尼·德普妻子涉嫌去年走私宠物犬入镜一事获澳大利亚检方撤诉，她转而承认作出虚假陈述。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西危机：罗塞夫总统在弹劾案投票中落败</a>
 </h2>
