@@ -21,7 +21,7 @@
 </h2>
 <p>经济学研究人员发现，年龄超过40岁的工薪族如果每周工作三天的话，他们的工作将处于最佳状态。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_quake_economyclass_pg" target="bbc-mirror">日本九州岛地震：灾民出现经济舱综合症</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>韩国总统朴槿惠周一表示，报告显示朝鲜主要核试验基地的人车出入次数增加，可能是朝鲜进行第五次核试验的迹象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_earthquare_evacuation" target="bbc-mirror">日本九州地震：“还将有余震 近25万人需撤离”</a>
 </h2>
