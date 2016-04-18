@@ -21,7 +21,7 @@
 </h2>
 <p>英国财政部将在周一公布的一份大型报告中指出，英国如果脱离欧盟，在 2030年前全国收入将会减少6%。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_changzhou_school_polluted" target="bbc-mirror">常州学校新址“污染”：当地政府与央视环评相悖</a>
 </h2>
