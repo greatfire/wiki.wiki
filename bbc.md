@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东前副省长因“严重违纪”被立案调查</a>
+</h2>
+<p>中共广东省政府原党组成员、副省长刘志庚“因严重违纪”正被中纪委立案调查，及开除党籍。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_australia_johnny_depp" target="bbc-mirror">走私宠物犬案：好莱坞影星约翰尼·德普妻子获澳洲撤诉</a>
 </h2>
 <p>好莱坞影星约翰尼·德普妻子涉嫌去年走私宠物犬入镜一事获澳大利亚检方撤诉，她转而承认作出虚假陈述。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>大伦敦警察局说，据信一架正要进场降落的英航客机撞上了一架遥控无人飞机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_aid" target="bbc-mirror">日本九州地震：“由衷感谢”台湾的慰问</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_showbiz_children" target="bbc-mirror">中国下达广电“限童令”《爸爸去哪儿》被点名批评</a>
 </h2>
 <p>中国广电总局正式发文严禁“炒作明星子女”的真人秀节目，新华社证实《爸爸去哪儿》中国版已停止制作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_china_taiwan_reax" target="bbc-mirror">日本九州地震：台湾捐款中国讨论热烈</a>
-</h2>
-<p>日本九州熊本县地震踏入第四天，台湾政界民间踊跃捐款，中国网民对地震消息反应热烈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
