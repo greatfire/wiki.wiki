@@ -21,7 +21,7 @@
 </h2>
 <p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东副省长因“严重违纪”被立案调查</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>世界主要石油输出国家在卡塔尔举行的会议上，因为不能取得共识，因此未能就产量限制达成协议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_brazil_voting" target="bbc-mirror">巴西下议院为是否弹劾总统罗塞夫投票</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>大伦敦警察局说，据信一架正要进场降落的英航客机撞上了一架遥控无人飞机。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_aid" target="bbc-mirror">日本九州地震：“由衷感谢”台湾的慰问</a>
 </h2>
