@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_1965_sukharto_chinese" target="bbc-mirror">印尼讨论50年前的屠杀 反华仍是敏感话题</a>
+</h2>
+<p>周一印尼开始举行关于1965-66进行的反共大屠杀为期两天的研讨会，许多屠杀的幸存者和军方代表都参加了这次史无前例的讨论。那次屠杀中大批华人成为受害者，但在印尼“反华”仍然是敏感话题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_migrant_crisis" target="bbc-mirror">移民危机：幸存者称翻船后数百人丧生</a>
 </h2>
 <p>一些幸存者告诉BBC说，翻船使得数百名移民在穿越地中海时被淹死。这一数字至今并未得到官方确认。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在澳大利亚联邦上议院否决了针对监督建筑行业工会的立法后，澳大利亚将有可能在7月2日提前举行大选。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_social_media_angry" target="bbc-mirror">中国常州学校新址“污染”事件引发网民热议</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>周一，数百位“失独父母”在北京聚集示威，向政府索要养老补贴。在失去了唯一子女后，这些日渐年长的父母无法继续生育，面临无人养老的生活困境。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_military_plane_south_china_sea" target="bbc-mirror">美国增加对菲律宾军事援助监控南海</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160418_fooc_china_economic_tightrope" target="bbc-mirror">记者来鸿：提心吊胆看中国经济走钢丝</a>
 </h2>
 <p>全球经济是否再次乌云压顶？风暴来自东方？中国经济预期增幅是否“与虎谋皮”？艰难转型将对世界带来怎样冲击？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_north_korea_fifth_nuclear_test" target="bbc-mirror">韩国政府：朝鲜可能在准备第五次核试验</a>
-</h2>
-<p>韩国总统朴槿惠周一表示，报告显示朝鲜主要核试验基地的人车出入次数增加，可能是朝鲜进行第五次核试验的迹象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
