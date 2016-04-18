@@ -21,7 +21,7 @@
 </h2>
 <p>一些幸存者告诉BBC说，翻船使得数百名移民在穿越地中海时被淹死。这一数字至今并未得到官方确认。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160418_science_working_hours" target="bbc-mirror">人过四十每周工作三天“状态最佳”</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>来自日本熊本的报道说，由于灾民蜗居在汽车中过夜，导致数名灾民出现所谓的经济舱综合症。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_quake_deaths" target="bbc-mirror">厄瓜多尔强烈地震死亡人数上升到350</a>
 </h2>
 <p>厄瓜多尔周末发生强烈地震，政府说死亡人数已经上升到350。救援者和受害者家属在瓦砾中奋力寻找幸存者。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_world_australian_election" target="bbc-mirror">澳大利亚总理特恩布尔计划提前举行大选</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平强调规范干部配偶子女经商行为</a>
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>全球经济是否再次乌云压顶？风暴来自东方？中国经济预期增幅是否“与虎谋皮”？艰难转型将对世界带来怎样冲击？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_north_korea_fifth_nuclear_test" target="bbc-mirror">韩国政府：朝鲜可能在准备第五次核试验</a>
 </h2>
