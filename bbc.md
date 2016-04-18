@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_australia_johnny_depp" target="bbc-mirror">走私宠物犬案：好莱坞影星约翰尼·德普妻子获澳洲撤诉</a>
+</h2>
+<p>好莱坞影星约翰尼·德普妻子涉嫌去年走私宠物犬入镜一事获澳大利亚检方撤诉，她转而承认作出虚假陈述。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西危机：罗塞夫总统在弹劾案投票中落败</a>
 </h2>
 <p>巴西国会下院在投票表决中通过针对巴西总统罗塞夫的弹劾程序。在漫长的投票流程之后，主张弹劾的阵营获得了下院三分之二的得票。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_japan_earthquake" target="bbc-mirror">日本九州地震：成千上万人在寒冷潮湿中过夜</a>
 </h2>
 <p>日本九州发生两次强地震之后，成千上万民众周六（4月16日）晚间在临时避难所过夜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_brazil_rousseff" target="bbc-mirror">巴西总统罗塞夫：弹劾支持者“保护腐败”</a>
-</h2>
-<p>巴西总统迪尔玛·罗塞夫指责支持弹劾她的人谴责无辜者以保护贪腐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
