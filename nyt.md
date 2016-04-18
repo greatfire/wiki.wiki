@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160418/c18china/" target="nyt-mirror">中国军委副主席范长龙视察南海争议岛屿</a>
+</h2>
+<p>范长龙是中国级别最高的现役军事指挥官，他此行似乎意在表明中国捍卫南海岛屿领土主张的决心。目前中国与东南亚国家及美国就南海问题摩擦不断，地区矛盾可能升级。                Reuters                南沙群岛上的中国军人，摄于今年2月。右侧石碑上刻着，“南沙是我国土，神圣不容侵犯。”                                    Pool photo by Ng Han Guan                    范长龙上将似乎是视察过南沙群岛的级别最高的解放军将领。                    北京——根据中国国防部上周五的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160416/c18china/" target="nyt-mirror">中国军委副主席范长龙视察南海争议岛屿</a>
 </h2>
 <p>范长龙是中国级别最高的现役军事指挥官，他此行似乎意在表明中国捍卫南海岛屿领土主张的决心。目前中国与东南亚国家及美国就南海问题摩擦不断，地区矛盾可能升级。                Reuters                南沙群岛上的中国军人，摄于今年2月。右侧石碑上刻着，“南沙是我国土，神圣不容侵犯。”                                    Pool photo by Ng Han Guan                    范长龙上将似乎是视察过南沙群岛的级别最高的解放军将领。                    北京——根据中国国防部上周五的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160415/c15liang/" target="nyt-mirror">彼得·梁案“诡异插曲”结束，将按原判决量刑</a>
 </h2>
 <p>经过两日的聆讯，该案主审法官判定，一名此前被怀疑说谎的陪审员并无不当行为。法官拒绝了撤销对彼得·梁定罪的动议，对梁的量刑结果将于下周二宣布。                Karsten Moran for The New York Times                前纽约警员彼得·梁周四在布鲁克林的纽约州最高法院。一名法官判定，针对他过失杀人的定罪有效。                                    Karsten Moran for The New York Times                    被告辩护律师指控现年62岁的陪审员迈克尔·巴尔加斯...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160415/t15lakers/" target="nyt-mirror">光荣科比，完美谢幕</a>
-</h2>
-<p>这是科比·布莱恩特的第六个单场60分，也是他职业生涯的最后一次60分。洛杉矶斯台普斯中心的紫色和黄色与球迷，他曾经的队友和对手一起见证了他找到魔法和最终告别。                Harry How/Getty Images                周三，洛杉矶斯台普斯中心，科比·布莱恩特在他的最后一场NBA比赛中砍下60分后进行庆祝。                                    Harry How/Getty Images                    周三，比赛中的第四节，科比跳起投篮以对抗爵士队的杰夫·威西。               ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
