@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_changzhou_school_polluted" target="bbc-mirror">常州学校新址“污染”：当地政府与央视环评相悖</a>
+</h2>
+<p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东副省长因“严重违纪”被立案调查</a>
+</h2>
+<p>中共广东省政府原党组成员、副省长刘志庚“因严重违纪”正被中纪委立案调查，及开除党籍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_australia_johnny_depp" target="bbc-mirror">走私宠物犬案：好莱坞影星约翰尼·德普妻子获澳洲撤诉</a>
 </h2>
 <p>好莱坞影星约翰尼·德普妻子涉嫌去年走私宠物犬入镜一事获澳大利亚检方撤诉，她转而承认作出虚假陈述。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>隶属冲绳普天间基地的美军鱼鹰偏转翼直升机已经抵达日本岩口县的岩国基地，准备投入14日发生的九州接连地震救灾工作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160417_qatar_oil_output" target="bbc-mirror">主要石油输出国家产量限制未能达成协议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake" target="bbc-mirror">厄瓜多尔发生里氏7.8级强烈地震</a>
 </h2>
 <p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，太平洋海啸预警中心警告或见1米高海浪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_eu_iran" target="bbc-mirror">欧盟与伊朗关系“翻开新一页”</a>
-</h2>
-<p>欧盟外交政策负责人费代丽卡·莫盖里尼访问伊朗时表示，欧盟与伊朗之间的外交关系已“翻开新一页”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160416_japan_earthquake" target="bbc-mirror">日本九州地震：成千上万人在寒冷潮湿中过夜</a>
-</h2>
-<p>日本九州发生两次强地震之后，成千上万民众周六（4月16日）晚间在临时避难所过夜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
