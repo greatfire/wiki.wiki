@@ -39,7 +39,7 @@
 </h2>
 <p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东副省长因“严重违纪”被立案调查</a>
 </h2>
@@ -57,19 +57,19 @@
 </h2>
 <p>好莱坞影星约翰尼·德普妻子涉嫌去年走私宠物犬入镜一事获澳大利亚检方撤诉，她转而承认作出虚假陈述。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西危机：罗塞夫总统在弹劾案投票中落败</a>
 </h2>
 <p>巴西国会下院在投票表决中通过针对巴西总统罗塞夫的弹劾程序。在漫长的投票流程之后，主张弹劾的阵营获得了下院三分之二的得票。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西总统弹劾案投票：执政党承认落败</a>
 </h2>
 <p>巴西执政劳工党领袖承认，反对派将能在国会下院表决中通过对罗塞夫总统的弹劾程序。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_japan_quake_us_osprey" target="bbc-mirror">日本九州地震：美军直升机准备投入救灾</a>
 </h2>
@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_embargo_sport_john_barnes_chinese_football" target="bbc-mirror">英足球名宿：中国俱乐部发展应向英国学习</a>
+</h2>
+<p>英格兰传奇足球运动员约翰·巴恩斯（John Barnes）认为中超联赛巨额收购外援是好的开始，但最终只有本土球员能提升中国足球水平。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_hongkong_airport_protest" target="bbc-mirror">香港空勤人员抗议特首女儿“行李特权”</a>
 </h2>
 <p>香港政府发言人回应机场静坐示威称，“有关行李的物主获得确认，行李在进入离境禁区前，亦经过保安检查。事件中，机场和航机的安全没有受到影响”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_china_school_polluted" target="bbc-mirror">常州外国语学校新址“污染”影响数百学生</a>
 </h2>
 <p>继中国多家媒体今年1月披露校址环境导致学生健康问题后，中央电视台周日报道引述的环评结论与当地环境科学院的结论截然相反。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_taiwan_ministry_of_justice" target="bbc-mirror">台湾法务部长批评立法委员“操弄民粹”</a>
-</h2>
-<p>台湾法务部长罗莹雪亲自撰写的新闻稿还批评立法委员及一些政治名嘴“不分青红皂白”评论法务部与中国协商侦办台湾嫌犯的方式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
