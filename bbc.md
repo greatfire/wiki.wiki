@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_military_plane_south_china_sea" target="bbc-mirror">美国增加对菲律宾军事援助监控南海</a>
+</h2>
+<p>美国驻菲律宾大使菲利普·戈德堡周一（4月18日）表示，华盛顿将向马尼拉提供价值4200万美元的传感器、雷达和通讯设备。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平开会强调规范干部配偶子女经商行为</a>
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160418_fooc_china_economic_tightrope" target="bbc-mirror">记者来鸿：提心吊胆看中国经济走钢丝</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>英国财政部将在周一公布的一份大型报告中指出，英国如果脱离欧盟，在 2030年前全国收入将会减少6%。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_changzhou_school_polluted" target="bbc-mirror">常州学校新址“污染”：当地政府与央视环评相悖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西总统弹劾案投票：执政党承认落败</a>
 </h2>
 <p>巴西执政劳工党领袖承认，反对派将能在国会下院表决中通过对罗塞夫总统的弹劾程序。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_japan_quake_us_osprey" target="bbc-mirror">日本九州地震：美军直升机准备投入救灾</a>
-</h2>
-<p>隶属冲绳普天间基地的美军鱼鹰偏转翼直升机已经抵达日本岩口县的岩国基地，准备投入14日发生的九州接连地震救灾工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
