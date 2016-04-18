@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_kremlin_putin_russia_panama" target="bbc-mirror">“克里姆林宫发言人比普京总统还富有”</a>
+</h2>
+<p>俄国总统府发言人佩斯科夫说，因为他继承了父亲留下来的大笔遗产，所以他2015年的收入超过了总统普京。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_vid_china_parents_protests" target="bbc-mirror">老无所依 中国“失独父母”的生活困境</a>
 </h2>
 <p>周一，数百位“失独父母”在北京聚集示威，向政府索要养老补贴。在失去了唯一子女后，这些日渐年长的父母无法继续生育，面临无人养老的生活困境。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平强调规范干部配偶子女经商行为</a>
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_japan_quake_us_osprey" target="bbc-mirror">日本九州地震：美军直升机准备投入救灾</a>
 </h2>
 <p>隶属冲绳普天间基地的美军鱼鹰偏转翼直升机已经抵达日本岩口县的岩国基地，准备投入14日发生的九州接连地震救灾工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160417_qatar_oil_output" target="bbc-mirror">主要石油输出国家产量限制未能达成协议</a>
-</h2>
-<p>世界主要石油输出国家在卡塔尔举行的会议上，因为不能取得共识，因此未能就产量限制达成协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
