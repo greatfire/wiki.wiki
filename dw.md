@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXXi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军机首次降落争议人工岛永暑礁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国国防部网站周日消息，一架正在南海执行任务的海军巡逻机于周日（4月17日）上午紧急飞抵南沙群岛（国际一般称该群岛为"斯普拉特利群岛"）并降落在永暑礁机场。该消息说，此次飞行任务是将在永暑礁工作的3名患重病的工人送至海南省三亚市的425医院接受治疗。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E6%9C%89%E4%BA%89%E8%AE%AE%E5%B2%9B%E5%B1%BF%E6%B0%91%E8%88%AA%E6%9C%89%E6%9C%9B%E5%B9%B4%E5%86%85%E5%BC%80%E9%80%9A/a-19112366" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海有争议岛屿民航有望年内开通</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国官方媒体报道称，中国将在一年内开通往返于南中国海争议地区岛屿的民用航班。美国方面随即作出反应。 (11.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E5%91%BC%E5%90%81%E7%9B%9F%E5%9B%BD%E4%B8%80%E5%90%8C%E5%B7%A1%E8%88%AA%E5%8D%97%E6%B5%B7/a-19065108" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军呼吁盟国一同巡航南海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美军一名高级将领日前表示，澳大利亚等美国盟友也应当进入南海争议水域巡航，捍卫航行自由。而中国外交部则表示，澳大利亚等国不是南海问题当事国，不应提出不具建设性的意见。 (22.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%8A%E5%8D%97%E7%BB%A7%E7%BB%AD%E6%8A%97%E8%AE%AE-%E4%B8%AD%E5%9B%BD%E7%BB%A7%E7%BB%AD%E4%B8%8D%E7%90%86/a-18969010" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">越南继续抗议 中国继续不理 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国永暑礁试飞一事继续发酵，继越南外交部发表两次指责声明后，该国航空局指出，中国未事先通报而飞越越南领空的行为威胁航空安全。与此同时，中国媒体发布空姐登礁照片。 (09.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+永暑礁（Fiery Cross Reef）也称永暑岛，是在南沙群岛中面积第3大的一座人工岛屿。中国目前对该岛实际控制，但除中国外，越南、菲律宾以及中华民国均声称对永暑岛拥有主权。</p>
+<p>
+美联社认为，周日中国军机降落永暑岛据信是此类飞行的第一次。去年年底，中国在该岛修建的机场竣工，当时许多安全专家曾预言，大多数中国军机可以在该岛降落。</p>
+<p>
+今年1月，中国有两架民航客机降落在永暑岛新建机场并取得试飞成功。该行动引起美国的关注，在越南和菲律宾都发生过抗议活动，越南外交部发言人在一份声明中谴责中国"非法试飞"，"严重侵犯越南对斯普拉特利群岛的主权"。越方还向中国驻越大使递交了抗议照会，要求中国不要重复这样的行动。2014年，中国国企海洋石油公司在接近越南的主权争议海域建造石油钻井平台，在越南引发大规模反华暴力冲突。数月后中国撤走了平台。</p>
+<p>
+有关本次降落永暑礁机场军机的更详细数据没有公布，人们也不知道军机从哪个具体的地点飞到永暑岛。中国国防部发布的消息只写道，在接到南沙岛礁工程建设一线3名重病人需急救的紧急请示后，"海军领导高度重视，命令正在南海执行巡逻任务的一架海军巡逻机飞往永暑礁机场，紧急执行病人转运任务，并要求后勤部门全程做好病人后送医疗救护工作。" 美联社认为，从文章的配图来看，降落在永暑礁机场的军机应该是Y-8海上巡逻机。</p>
+<p>
+一段时间来，美国同中国在南中国海事物的较量中都动作频频。4月15日，美国防长卡特登上核动力的斯坦尼斯号航空母舰巡视南中国海，以表示美国对保护南海航行自由的决心。而与此同时，中国国防部也发表声明称，中共军委副主席范长龙近期也视察了南海的一些岛礁，其中包括南沙群岛。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXX8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔强震死伤人数继续攀升</a>
 </h2>
 <p>
@@ -51,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高：官员贪贿300万以上可面临死刑</a>
 </h2>
@@ -889,60 +944,6 @@ rechts
 <p>
 李京慧/安静（德新社）</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWt4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙反对派愿与阿萨德政权开展有限合作</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)叙利亚反对派在强调，他们有意与阿萨德政权在今后的过渡政权内展开合作，但是仅限于外交官以及技术官僚。反对派发言人梅斯利特(Salem al-Meslet)在日内瓦的第三轮过渡政权谈判上表示，今后过渡政府的构成，应当由参与谈判各方的在相互谅解的基础上决定。反对派代表团主席祖比(Asaad al-Subi)则强调，过渡政权绝不会让阿萨德本人或者现政权的高层人物参加。</p>
-<p>
-祖比说，阿萨德现政权已经发出了清晰的信号，表明他们不想政治解决危机。祖比将阿萨德政权称为"恐怖分子"，指责其不顾停火约定，依旧向阿勒颇地区发动攻势。祖比认为，这是造成当地3万多人踏上流亡之路的原因。</p>
-<p>
-目前，叙利亚北部战线上，政府军与反对派反复发生交火，停火协议名存实亡。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19192662/19191589" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19191589_401,00.jpg" alt="Syrien Krieg Kämpfe in Aleppo" title="阿勒坡地区，交战方屡次破坏停火协议"></a>
-<p>阿勒坡地区，交战方屡次破坏停火协议</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A8%E5%BE%B7%E5%8F%99%E5%88%A9%E4%BA%9A%E4%BA%BA%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%96%B0%E9%9A%BE%E6%B0%91/a-19176234" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在德叙利亚人如何看待新难民？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新一项调查的结果对此作此解答。在德叙利亚人受访时表达了自己的担心和期望。在一些问题上，他们居然和大多数德国人的态度惊人的一致。 (09.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E4%BC%9A%E8%AE%AE%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%B1%E6%9C%9B%E4%BD%86%E4%B8%8D%E7%81%B0%E5%BF%83/a-19152705" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚会议：联合国失望但不灰心 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面临几十年来最大的难民危机，联合国希望西方做出更多努力。然而在最新召开的叙利亚问题会议上，鲜有国家做出收容难民的具体承诺。 (31.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>阿萨德政权代表与会</strong></p>
-<p>
-美国国务卿克里(John Kerry)则呼吁俄罗斯敦促叙利亚遵守停火协议。克里在与俄罗斯外长拉夫罗夫(Sergej Lawrow)通话时许诺，美国也会同样敦促叙利亚反对派恪守停火；就停火协议不断被破坏，美方感到强烈不安。</p>
-<p>
-在周五开始的第三轮叙利亚过渡政权谈判中，阿萨德政权的代表也参加了会议。领队的贾法里(Baschar al-Dshafari)对外界表示，他与联合国叙利亚问题特使德米斯图拉(Staffan de Mistura)的首次会谈"具有建设性"。</p>
-<p>
-据透露，贾法里在会谈中回避了叙利亚政权变革的问题，而只是就谈判框架文件的修订提出了一些建议。阿萨德政权圈内人士则透露，阿萨德的立场"不容讨论。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
