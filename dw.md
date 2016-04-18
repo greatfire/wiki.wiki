@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗塞夫遭弹劾程序排除一关键障碍</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）在当地时间4月17日举行的表决中，342名议员-三分之二多数-投了赞同票，同意启动弹劾左翼工党籍的国家总统罗塞夫程序。由于每个议员都有权对自己投出的一票作出说明，整个投票程序冗长。</p>
+<p>
+还在表决过程中，工党即已承认罗塞夫总统失利。工党议会党团主席称，"颠覆国家的阴谋家们已在这里获胜 "，政府已承认"这一暂时的败绩"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194817" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194817_404,00.jpg" alt="Brasilien Abstimmung Amtsenthebung Dilma Rousseff in Brasilia" title="众院表决现场（2016.4.17）"></a>
+<p>众院表决现场（2016.4.17）</p>
+</div> 
+<p>
+<b>轮到参议院</b></p>
+<p>
+随着众议院表决结果出笼，国会参议院将接着审议弹劾案。如果不出意外，参院将以简单多数通过弹劾案，从而将暂时使左翼总统罗塞夫暂停职务180天。现任副总统特梅尔（Michel Temer）将接任总统。 特梅尔所在的右翼自由派政党"民主运动党"（PMDB）不久前宣布解除与罗塞夫的工党之间的执政联盟关系，但特梅尔保留副总统职位，以能接替罗塞夫。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194847" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194847_404,00.jpg" alt="Brasilien Jubel Amtsenthebungsverfahren Dilma Rousseff" title="反对派欢呼（2016.4.17）"></a>
+<p>反对派欢呼（2016.4.17）</p>
+</div> 
+<p>
+在罗塞夫暂停职务的180天内，参院将从法律角度审议针对罗塞夫的指控。至今年10月，参院则可以三分之二多数最终批准解除罗塞夫总统职务。</p>
+<p>
+卢塞夫受到指控，为2014年再度当选而在国家财政预算问题上作弊。批评者们还指责她要对巴西发生数十年来最严重经济衰退承担责任。罗塞夫迄今否认对她的所有指控，拒绝下野。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港特首之女行李事件引发抗议</a>
 </h2>
 <p>
@@ -929,80 +968,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IWjh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“这些数字当然不准确”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五，中国公布了2016年第一季度的经济增长数据，这引起德语媒体的纷纷关注。不过，《每日镜报》（Der Tagesspiegel）首先表达了对数据真实可靠性的怀疑。文章开篇带着讽刺的口吻写道："北京的国家统计局总是那么值得信任。周五上午10点整，和以往每次一样，该机构准时公布了最新经济增长数据。然而，不仅公布的时间，连公布的内容都是人们事先完全可以预料的：2016年第一季度6.7%的增长率与政府原先设定的目标分毫不差。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E8%B6%8B%E7%BC%93-%E9%97%AE%E9%A2%98%E4%BE%9D%E6%97%A7/a-19190157" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速趋缓 问题依旧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管中国第一季度经济增幅有所降低，但一些领域却出现了令人出乎意料的快速增长。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%89%E6%9C%88%E4%BB%BD%E5%87%BA%E5%8F%A3%E5%A2%9E%E5%B9%85%E8%BF%9C%E8%B6%85%E9%A2%84%E6%9C%9F/a-19183577" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国三月份出口增幅远超预期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国海关最新公布的3月份中国经济出口贸易额大幅增长，超出外界预期。分析人士指出，虽然季节性因素和政府的政策性助推起到了决定性作用，但短期内中国经济回暖的迹象已经明显。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F7%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%BE%88%E6%80%80%E7%96%91/a-18634035" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速7%？经济学家很怀疑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的经济增长是否如北京政府宣称那般达到7%？西方经济学家质疑，中国实际GDP增速远低于官方数据。而央行在最新报告中表示，中国经济仍然面临下行压力。 (07.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E5%AE%B6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BD%AF%E7%9D%80%E9%99%86-gdp%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%8F%AF%E4%BF%A1/a-18790711" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专家：中国经济软着陆 GDP数据不可信</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年第三季度中国GDP增长幅度继续下滑，中国的经济增长速度再次成为全球关注的话题。一些业界人士担心这一趋势将持续下去，也有专家指出，中国经济正在软着陆。 (19.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>作者接着指出，尽管去年中国外贸总量骤降，股市连续动荡，人民币也倍受压力，但是国内生产总值增长率的变化始终维持稳定的步伐：去年四个季度分别是7.0%、7.0%、6.9%和6.8%，然后再到今年第一季度的6.7%。"这种极为平缓的减速过程放出的信号是：别慌，一切都在我们掌握之中，硬着陆不会发生。"</p>
-<p>
-越来越多的专家，包括中国经济学家，都已经不再相信官方的经济增长数据。而宏观经济研究者王福重则直接了当地对《每日镜报》表示："这些数字当然不准确。"文章援引这位知名财经评论员写道："去年中国的经济增长率应该是在5%左右，而不是官方宣称的6.9%--业界不少其他分析人士也认同这一估计。王福重认为，政府多年来一直在系统性地对统计数字进行'润色'。'如果经济状况不佳，政府也不希望公布糟糕的数据'。相反，在经济繁荣时期，为了不引起人们的过分激动和过高期望，当局还有可能会把增长率改低。"</p>
-<p>
-最大的问题在于，国家统计局是政府机构，肯定会不遗余力地完成高层下达的指标。"只有独立的研究机构才能够提供可靠的经济统计数据。"</p>
-<p>
-<b>中国经济"感冒"，世界也要"打个喷嚏"？</b></p>
-<p>
-既然官方统计数据不可信，那么为什么各国财经人士、媒体还是如此关注北京方面每次发布的经济增长率呢？《南德意志报》发表文章指出，中国经济的变革对于全世界的企业和政府来说具有重要意义："不计其数的国家对中国经济有很强的依赖性，德国就是其中之一：对于德国企业来说，中国已经是仅次于美、英、法的第四大贸易伙伴。德国的汽车公司向远东地区销售数以百万辆计算的汽车，众多德国中小企业也把自己的机械和设备出口到中国。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19192081/16268477" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16268477_404,00.jpg" alt="Elektroofen im Edelstahlwerk Shanghai im Baosteel" title="钢铁产业存在严重的产能过剩"></a>
-<p>钢铁产业存在严重的产能过剩</p>
-</div>
-<p>接下来作者指出了中国经济在尚可的统计数字背后存在的隐患："这个国家目前所面对的许多问题，是结构性的问题，并非一朝一夕可以解决。中国经济的迅速增长虽然带来了生活的日益富裕，但是在很多领域，中国的大型企业都出现了严重的产能过剩。仅仅在钢铁产业就有大约130万人面临失业，而在煤炭产业，至少也要削减50万个岗位。"</p>
-<p>
-而中国经济的疲软，逐渐走低的增长率数字，对于世界来说究竟意味着什么呢？《南德意志报》记者指出："中国经济走弱，对于那些原材料出口大国来说会造成格外惨痛的损失，比如巴西和俄罗斯。中国的高速经济增长也造成了石油和天然气市场需求的不断攀升。而前一段时间石油价格暴跌，中国经济疲软也至少是原因之一。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
