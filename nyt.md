@@ -38,7 +38,7 @@
 </h2>
 <p>倒塌的建筑物绵延数百英里，至少造成246人死亡，数千人受伤。有地质学家认为，这场7.8级地震的威力比日本周六发生的强震大20倍。厄瓜多尔全国进入紧急状态。                Dolores Ochoa/Associated Press                                厄瓜多尔基多——厄瓜多尔遭受数十年来最强的地震袭击，令这个位于安第斯山脉的国家蒙受巨大损失。周日，倒塌的建筑物绵延数百英里。该国政府通报，地震造成至少246人死亡、2527人受伤，主要来自厄瓜多尔西北部沿海的马纳维省。地震于周六晚间发生，震级为7.8级，直达中部海岸地区。总统拉斐尔·科雷亚...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18armsrace/" target="nyt-mirror">冷战阴云重现？美俄中掀起新一轮核军备竞赛</a>
 </h2>
@@ -98,7 +98,7 @@
 </h2>
 <p>继周四晚间的6.2级地震后，周六凌晨九州再遭7.3级强震，至少41人遇难，约两千人受伤，数万人离家避难。熊本城部分城墙坍塌。九州岛上的核电站目前运转正常。                Kimimasa Mayama/European Pressphoto Agency                周六，第二次强震袭击日本西南部熊本县益城町之后，一座新倒塌房屋的废墟堵住了这里的一条主干道。                                    Yomiuri Shimbun/European Pressphoto Agency                    从直升机上...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160415/c15db-chinaviews/" target="nyt-mirror">华尔街读不懂的中国海外投资狂潮</a>
 </h2>
