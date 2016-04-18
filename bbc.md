@@ -39,7 +39,7 @@
 </h2>
 <p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_party_corruption_guangdong" target="bbc-mirror">中纪委：广东副省长因“严重违纪”被立案调查</a>
 </h2>
@@ -57,19 +57,19 @@
 </h2>
 <p>好莱坞影星约翰尼·德普妻子涉嫌去年走私宠物犬入镜一事获澳大利亚检方撤诉，她转而承认作出虚假陈述。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西危机：罗塞夫总统在弹劾案投票中落败</a>
 </h2>
 <p>巴西国会下院在投票表决中通过针对巴西总统罗塞夫的弹劾程序。在漫长的投票流程之后，主张弹劾的阵营获得了下院三分之二的得票。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_brazil_impeachment_vote_rousseff" target="bbc-mirror">巴西总统弹劾案投票：执政党承认落败</a>
 </h2>
 <p>巴西执政劳工党领袖承认，反对派将能在国会下院表决中通过对罗塞夫总统的弹劾程序。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_japan_quake_us_osprey" target="bbc-mirror">日本九州地震：美军直升机准备投入救灾</a>
 </h2>
