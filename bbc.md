@@ -21,7 +21,7 @@
 </h2>
 <p>一些幸存者告诉BBC说，翻船使得数百名移民在穿越地中海时被淹死。这一数字至今并未得到官方确认。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160418_science_working_hours" target="bbc-mirror">人过四十每周工作三天“状态最佳”</a>
 </h2>
