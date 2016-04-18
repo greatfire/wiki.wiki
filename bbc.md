@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160418_brexit_treasury_report" target="bbc-mirror">英国财政部：脱离欧盟将使贸易及家庭收入下跌</a>
+</h2>
+<p>英国财政部将在周一公布的一份大型报告中指出，英国如果脱离欧盟，在 2030年前全国收入将会减少6%。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_changzhou_school_polluted" target="bbc-mirror">常州学校新址“污染”：当地政府与央视环评相悖</a>
 </h2>
 <p>中国江苏常州外国语学校因新校址“污染”数百学生，中国官方称已成立调查组跟进相关事宜。官媒央视和当地政府对该校环评结果各执一词。而不少网民和家长亦对环评存在疑问。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_china_taiwan_reax" target="bbc-mirror">日本九州地震：台湾捐款中国讨论热烈</a>
 </h2>
 <p>日本九州熊本县地震踏入第四天，台湾政界民间踊跃捐款，中国网民对地震消息反应热烈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_ecuador_quake" target="bbc-mirror">厄瓜多尔发生里氏7.8级强烈地震</a>
-</h2>
-<p>美国地质勘探局测定，南美洲厄瓜多尔发生里氏7.8级地震，太平洋海啸预警中心警告或见1米高海浪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
