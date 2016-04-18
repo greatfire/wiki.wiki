@@ -308,7 +308,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国难民署尚无法证实数百难民海上遇难</a>
 </h2>
@@ -362,7 +362,7 @@ rechts
 <em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXZ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被污染的学校：不止是环境污染的问题</a>
 </h2>
