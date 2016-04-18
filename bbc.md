@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
+</h2>
+<p>在抗议者试图冲入会场的情况之下，印尼官方首次举行了研讨会，军方和当年事件的生还者面对面讨论1965年开始的反华屠杀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_john_barnes_china_football_subtitled" target="bbc-mirror">视频：英格兰名宿巴恩斯谈中国足球（字幕版）</a>
 </h2>
 <p>英格兰足球名宿、利物浦俱乐部传奇人物约翰·巴恩斯（John Barnes）在香港接受BBC中文网采访，谈论了他对中国足球的看法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160417_japan_quake_aid" target="bbc-mirror">日本九州地震：“由衷感谢”台湾的慰问</a>
 </h2>
 <p>日本官房长官菅义伟表示感谢台湾的慰问和提议支援救灾，但是目前日本只接受驻日美军所提供的援助。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160417_world_candidate_comments_condemned" target="bbc-mirror">菲总统候选人杜特蒂因调侃强奸受害人遭批</a>
-</h2>
-<p>菲律宾大选热门人物杜特蒂调侃一位被奸杀的澳大利亚受害人的视频被曝光后，受到了广泛谴责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
