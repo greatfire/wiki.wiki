@@ -34,6 +34,18 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160418/t18ledbetter/" target="nyt-mirror">英文新书讲述马云的商业帝国之路</a>
+</h2>
+<p>前阿里巴巴顾问，邓肯·克拉克的新书《阿里巴巴：马云的商业帝国》本月在美国出版。从一个普通学生，到商业帝国的铸造者，也许没什么能够阻挡他重新塑造西方商业世界。                Jewel Samad/Agence France-Presse — Getty Images                2014年9月19日，马云在纽约证券交易所。                《阿里巴巴：马云的商业帝国》(Alibaba: The House That Jack Ma Built)。邓肯·克拉克(Duncan Clark)著。有插图。287页。Ecco/HarperCollins出版...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人（上）</a>
+</h2>
+<p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18ecuador/" target="nyt-mirror">厄瓜多尔遭遇数十年来最强震，死伤惨重</a>
 </h2>
 <p>倒塌的建筑物绵延数百英里，至少造成246人死亡，数千人受伤。有地质学家认为，这场7.8级地震的威力比日本周六发生的强震大20倍。厄瓜多尔全国进入紧急状态。                Dolores Ochoa/Associated Press                                厄瓜多尔基多——厄瓜多尔遭受数十年来最强的地震袭击，令这个位于安第斯山脉的国家蒙受巨大损失。周日，倒塌的建筑物绵延数百英里。该国政府通报，地震造成至少246人死亡、2527人受伤，主要来自厄瓜多尔西北部沿海的马纳维省。地震于周六晚间发生，震级为7.8级，直达中部海岸地区。总统拉斐尔·科雷亚...</p>
@@ -135,18 +147,6 @@
 <p>1966年4月14日，印尼华人学生冲击中国大使馆，大肆破坏洗劫，进行示威游行。他们指责北京干涉印尼内务，呼吁暂停外交关系。骚乱中使馆工作人员用机枪射击示威者。雅加达——今天（4月14日），约2000名印度尼西亚华人叫嚣着洗劫了中国驻雅加达大使馆。在最近爆发的反北京情绪的驱使下，他们毁坏了大使馆的门窗，并烧毁了大量文件。这些印尼华人先是用卡车撞倒了一扇15英尺高的红色大门，闯入之后，他们又损毁了3辆轿车，拆掉了官邸代表中国的标志，扯下中国国旗并换上了印尼国旗。这场持续了2小时的劫掠之后，中国学生进行了游行示威，宣誓对印尼效忠。他们指责北京插手干涉印尼内务，并呼吁暂停双方的外交关系。一名印尼军方官...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160417/c17quake/" target="nyt-mirror">日本九州地震：7.3级强震再袭，超40人遇难</a>
-</h2>
-<p>继周四晚间的6.2级地震后，周六凌晨九州再遭7.3级强震，至少41人遇难，约两千人受伤，数万人离家避难。熊本城部分城墙坍塌。九州岛上的核电站目前运转正常。                Kimimasa Mayama/European Pressphoto Agency                周六，第二次强震袭击日本西南部熊本县益城町之后，一座新倒塌房屋的废墟堵住了这里的一条主干道。                                    Yomiuri Shimbun/European Pressphoto Agency                    从直升机上...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160415/c15db-chinaviews/" target="nyt-mirror">华尔街读不懂的中国海外投资狂潮</a>
-</h2>
-<p>中国公司和投资者正狂热地追逐海外资产，一些买家籍籍无名，收购动机也令人费解。这类案例的激增，对华尔街的银行、律师及会计师的尽职调查和警惕性提出了更高要求。                CHINATOPIX, via Associated Press                大咨询公司隔三差五就要让其中国专家飞赴大洋彼岸推销资产。                纳尔逊·佩尔茨(Nelson Peltz)在管理着37亿美元的资产管理公司美盛集团(Legg Mason)董事会里待了五年，同时他的对冲基金特里安合伙人(Trian Partners)拿到该公司10%的股份。佩尔茨一如既往地进行了...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>

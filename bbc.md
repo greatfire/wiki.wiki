@@ -33,7 +33,7 @@
 </h2>
 <p>在抗议者试图冲入会场的情况之下，印尼官方首次举行了研讨会，军方和当年事件的生还者面对面讨论1965年开始的反华屠杀。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_john_barnes_china_football_subtitled" target="bbc-mirror">视频：英格兰名宿巴恩斯谈中国足球（字幕版）</a>
 </h2>
