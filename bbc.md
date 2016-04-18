@@ -123,7 +123,7 @@
 </h2>
 <p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160418_fooc_china_economic_tightrope" target="bbc-mirror">记者来鸿：提心吊胆看中国经济走钢丝</a>
 </h2>
