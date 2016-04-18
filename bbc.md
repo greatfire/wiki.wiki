@@ -21,7 +21,7 @@
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>韩国总统朴槿惠周一表示，报告显示朝鲜主要核试验基地的人车出入次数增加，可能是朝鲜进行第五次核试验的迹象。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_earthquare_evacuation" target="bbc-mirror">日本九州地震：“还将有余震 近25万人需撤离”</a>
 </h2>
