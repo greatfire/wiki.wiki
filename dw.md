@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYGy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德警方逮捕多名极右翼恐怖嫌疑人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦警察周二在萨克森州逮捕了涉嫌建立右翼恐怖组织的4名男子和一名女性。据联邦检察院公布的消息，警方还在萨克森搜查了多处住宅及其他场所。被逮捕的五人涉嫌最迟于2015年参与建立极右翼恐怖组织"弗莱塔小组"（Gruppe Freital）。迄今为止的调查显示，该组织的目的是针对难民住所以及"政治异见人士"，即左派社团的社会公益住所项目进行爆炸袭击。</p>
+<p>
+为此该组织成员从捷克购买了不同型号的数百件燃烧型爆炸物。来自联邦刑侦局、联邦警察和萨克森州警方的两百多名警员参加了周二的搜捕行动。检察院称，此次追查的嫌疑人中，还有的涉嫌谋杀未遂、故意伤害、制造爆炸以及损坏他人财物等罪行。</p>
+<p>
+周二被捕的5人，是4名年龄在18到39岁之间的男性和一名27岁的女性。他们被指与另外3名男子建立了所谓的"弗莱塔小组"，在德累斯顿附近的小城弗莱塔（Freital）实施了多起刑事犯罪。检方指控上述8人最迟于2015年7月与其他有相同目的的人结成名为"弗莱塔小组"的恐怖组织。有3名嫌疑人，包括该小组的两名领导人Timo S.和Patrick F.已经在接受司法调查。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19197988/18576687" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18576687_401,00.jpg" alt="Rechte Proteste gegen das Flüchtlingslager in Freital" title="弗莱塔反对建难民营的示威"></a>
+<p>弗莱塔反对建难民营的示威</p>
+</div> <p>
+根据目前的调查结果，这一恐怖主义小组要为3起爆炸袭击事件负责，其中包括2015年9月和11月对弗莱塔两处难民收容所的袭击。10月19日，多名嫌疑人还袭击了德累斯顿一处致力于帮助难民的社会公益居住项目。联邦检察院表示，该恐怖组织是否还制造了更多的袭击事件，是今后的调查工作要澄清的内容。</p>
+<p>
+2015年6月，弗莱塔发生反对在当地设立难民收容所的排外游行示威曾在全德范围引起关注。此外，还曾有一名左翼党政治家的汽车在弗莱塔遭到爆炸物袭击。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYEh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈葵背景受质疑 推特驳斥“染红”指责</a>
 </h2>
 <p>
@@ -195,7 +222,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔发生血腥恐袭爆炸</a>
 </h2>
@@ -882,36 +909,6 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高：官员贪贿300万以上可面临死刑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据官媒新华社报道，周一（4月18日）中国两高--最高人民法院和最高人民检察院公布了一份最新司法解释，公布官员贪污、受贿的定罪量刑标准，并明确对上述两罪做出的死刑、死缓及终身监禁判决的适用原则。</p>
-<p>
-其中规定贪污受贿若"数额特别巨大"即300万元以上，可被判处死刑立即执行。将"数额较大"的标准由5000元调至3万元。其中还规定"数额巨大"的标准为20万以上，300万以内。</p>
-<p>
-两高的司法解释中还规定，对"数额特别巨大"可判处死刑立即执行者，但若同时具有法定从宽等处罚情节，可缓刑期两年执行。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194891/15790712" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15790712_401,00.jpg" alt="Symbolbild Geldwäsche"></a>
-
-</div> <p>
-三年前，中国国家主席习近平提出"老虎苍蝇一起打"的反腐运动。许多分析人士预计，中共表面上是在反腐问题上不分官员大小，而且持续时间长，但实际上尤其针对更高层官员。</p>
-<p>
-在过去的一些重大反腐案中，死缓在中国经常被改判为终身监禁。例如：去年10月，解放军总后勤部原副部长谷俊山因犯贪污、受贿等罪行被军事法院判处死刑，缓期两年执行。2013年7月，北京市第二中级人民法院对原铁道部部长刘志军受贿、滥用职权案作出一审宣判，对刘志军以受贿罪判处死刑，缓期二年执行。去年10月，福建省委副书记、省长苏树林涉嫌严重违纪，正在接受组织调查。2013年9月，前政治局委员、中共重庆市委书记薄熙来因受贿、贪污、滥用职权罪被判处终身监禁。</p>
-<p>
-两高还表示，周一公布的司法解释将于公布之日起立即执行。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高发布贪贿案量刑标准 300万以上可面临死刑</a>
 </h2>
 <p>
 <p>
