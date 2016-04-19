@@ -21,7 +21,7 @@
 </h2>
 <p>瑞士有关当局暂停了一个穆斯林家庭的入籍审批程序，因为这个家庭的两个男孩拒绝和女性教师握手。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_nuclear_us_warning" target="bbc-mirror">美国称朝鲜第五次核试验将引发更强制裁</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾变天将至 两岸关系走下坡？</a>
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_us_elections_newyork_primaries" target="bbc-mirror">美国大选：纽约州初选候选人力举地区关系</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中共推出干部子女经商管制试点。香港知名中国政治问题专家林和立认为，习近平出于维稳需要，不会对权钱利益网宣战。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160419_coc_changzhou_school_pollution" target="bbc-mirror">大家谈中国：常州“中学污染事件”岂能摆乌龙？</a>
 </h2>
