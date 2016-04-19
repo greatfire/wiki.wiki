@@ -21,7 +21,7 @@
 </h2>
 <p>奥巴马对伊朗和叙利亚的态度以及他最近指责一些国家“搭便车”的言论，令中东领导人感到不满。白宫需要对一些重要的反恐盟友作出重新表态。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_brazil_impeachment_rousseff" target="bbc-mirror">巴西总统弹劾案：罗塞夫称“问心无愧”</a>
 </h2>
