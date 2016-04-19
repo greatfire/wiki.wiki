@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_vid_japan_earthquake_shopping" target="bbc-mirror">地震过后　日本民众怎样购物维持生活？</a>
+</h2>
+<p>震后第四天，BBC记者白洛宾来到熊本县一处小型超市附近， 看看在灾害过后，当地人是如何购物，以维持正常生活的。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_xi_china_internet_meeting" target="bbc-mirror">习近平主持网络工作会议 强调“包容和耐心”</a>
 </h2>
 <p>习近平要求领导干部要学会通过网络走群众路线，经常上网看看，了解群众所思所愿，收集好想法好建议，积极回应网民关切、解疑释惑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_video_identity_taiwan_china" target="bbc-mirror">台湾人？中国人？宜兰一家这么说</a>
 </h2>
 <p>身份和身份认同仍是关乎每个人的话题。如果参杂了政治、宗教、文化和社会因素，这个话题就更复杂了。台湾这一家人怎么看？</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160419_press_review_china_english_education" target="bbc-mirror">英媒：公立学校加入大潮向中国推销英式教育</a>
-</h2>
-<p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
