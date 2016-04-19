@@ -51,13 +51,13 @@
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡能体验吗？</a>
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
