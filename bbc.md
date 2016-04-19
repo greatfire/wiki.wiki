@@ -51,7 +51,7 @@
 </h2>
 <p>在澳大利亚联邦上议院否决了针对监督建筑行业工会的立法后，澳大利亚将有可能在7月2日提前举行大选。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_social_media_angry" target="bbc-mirror">中国常州学校新址“污染”事件引发网民热议</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周一，数百位“失独父母”在北京聚集示威，向政府索要养老补贴。在失去了唯一子女后，这些日渐年长的父母无法继续生育，面临无人养老的生活困境。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_military_plane_south_china_sea" target="bbc-mirror">美国增加对菲律宾军事援助监控南海</a>
 </h2>
