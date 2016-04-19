@@ -17,6 +17,126 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYX6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：争相讨好中国</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《南德意志报》的文章以"几条推特"为题，指出推特、脸书等西方社交网站正在争相讨好中国。</p>
+<p>
+"中国网民数量接近7亿。全球其他国家互联网的重要网站，中国网民却大都连不上：谷歌、推特、YouTube，脸书等等。中共认为这些网站太危险。在习近平治下，中国的网络管制更加严格；但是中国市场却吊起了硅谷大老板们的胃口。溜须拍马早已开始，领跑者就是脸书老总扎克伯格(Mark Zuckerberg)。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%99%88%E8%91%B5%E8%83%8C%E6%99%AF%E5%8F%97%E8%B4%A8%E7%96%91-%E6%8E%A8%E7%89%B9%E9%A9%B3%E6%96%A5%E6%9F%93%E7%BA%A2%E6%8C%87%E8%B4%A3/a-19197847" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">陈葵背景受质疑 推特驳斥“染红”指责</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>推特新任命的大中华区“一姐”陈葵究竟何许人也？自从任命消息宣布之后，社交网络上关于她履历背景的争议就没有平息。对此，不仅推特正式出面为这一人事决定辩护，连环球时报也加入了口水战。 (19.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"而相对体量较小的推特则在中国用户中拥有无可指摘的名声。中国的推特用户并不多，只是少数会使用翻墙工具的人而已。四周前，许多中国用户都非常激动地祝推特十岁生日快乐。不少人称赞推特比扎克伯格的脸书更有尊严。但在刚刚过去的周末，这种激动转变成了无语。推特新任命了大中华区总经理陈葵。但是曾经在微软任职的陈葵，其简历上却存在不少问号。她早年间是解放军二炮部队里的程序员，后来又是一间软件公司的负责人，与中国公安部有合资关系。而且，上周五陈葵刚一上任，就兴奋地在推特上与央视、新华社等中国官媒进行互动：她发表推特说，'让我们共同合作，向世界讲述伟大中国故事！'"</p>
+<p>
+"目前，陈葵在中国的业务还只是吸纳广告合作客户。而脸书的扎克伯格并不满足于此。他希望能够让脸书进入中国市场。但是无论扎克伯格如何讨好中共中央政治局，北京允许脸书入华都是难以想像的。"</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,821073_4,00.jpg" alt="Golf Sport Schläger und Ball">
+</div> <p>
+德国<strong>《世界报》</strong>则注意到英文出版的官媒《中国日报》日前刊发了一篇评论，认为官员如果自掏腰包，打高尔夫球也未尝不可。《世界报》的文章不无揶揄地以"在中国打高尔夫不再是犯罪"为题，指出在被指责为"腐化堕落"之后，8500万中国人(指中共党员)终于又能打高尔夫了。</p>
+<p>
+"终于松了一口气，高尔夫不再是犯罪了。在中国位居高位总是会有各种各样的问题。而现在，官媒《中国日报》表示，高尔夫不过就是一种体育运动而已，不存在对错之分。官媒的这一表态，指的是中共的《纪律处分条例》第87条，即'违规取得、持有、实际使用高尔夫球卡等各种消费卡……将给予处分。'"</p>
+<p>
+"高尔夫球让中国官员困扰了许多年。早在1949年，毛泽东就批评高尔夫为资本家专享的娱乐方式。2015年，习近平也指出，高尔夫球场日益成为腐败、贿赂行为的场所。"</p>
+<p>
+文章接着指出，另一方面，高尔夫运动在中国方兴未艾，中国也被认为是全球最主要的高尔夫球增长市场；仅在2016年上半年，中国就将举办5场高尔夫锦标赛，且都得到中国官方体育机构的支持。</p>
+<p>
+"有鉴于此，2015年对高尔夫运动'腐化堕落'的指控，便和现实有些脱节。况且，中国人现在也积极参与海外的高尔夫运动，一些中国人还在澳大利亚拥有大量高等级的球场。"</p>
+<p>
+"所以，党员们又可以打高尔夫了。不过，就像《中国日报》所说，依然有一条限制：自掏腰包。"</p>
+<p>
+<em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IYWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约州初选为何如此关键？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"我们要在小丑和骗子之间作出选择，"高尔德斯坦（ Aaron Goldenstein）擦了擦脑门上的汗，接着说道："不知道怎么会变成现在这个样子。" 布魯克林今天很热，阳光直射在高尔德斯坦戴的正统犹太教徒的黑帽子上。</p>
+<p>
+在这名四个孩子的父亲眼中，唐纳德·特朗普（Donald Trump）是小丑，希拉里·克林顿（Hillary Clinton）是骗子。不少美国选民都会如此描述这两名共和和民主党最知名的候选人。</p>
+<p>
+高尔德斯坦介绍，其实他生活的小区的居民在经济和外交问题上更趋向保守。"伊朗核协议大错特错。我们还是需要一个能明显为犹太人造福的领导者。"</p>
+<p>
+<b>候选人克鲁兹挨批</b></p>
+<p>
+毫无疑问的是，犹太人在纽约州的总统初选中扮演重要角色。不少脱口秀节目就特德·克鲁兹（Ted Cruz）是否发表了露骨的反犹太言论展开激烈讨论。克鲁兹此前提到"纽约价值"时指出：纽约人"迷恋金钱和媒体"，遭到多方批评。</p>
+<p>
+外界的解读是：克鲁兹在纽约反正没有机会战胜纽约亿万富翁特朗普，于是就想利用这些言论赢得此后其它州选民的选票。</p>
+<p>
+民调结果显示，共和党方面，特朗普明显是纽约的最热门人选。美国弗吉尼亚大学政治学教授萨巴托（Larry J. Sabato）预计："他很有可能获得近95%的党代表票。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19198963/19196436" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19196436_404,00.jpg" alt="Ted Cruz Republikaner New York State Republican Gala USA " title="克鲁兹提及的“纽约价值”遭到批评"></a>
+<p>克鲁兹提及的“纽约价值”遭到批评</p>
+</div>
+<p>萨巴托分析，这一点至关重要，"如果他不能在纽约如此大举获胜，那么他就没有机会得到1237党代表票，这是特朗普要被提名成为共和党总统候选人、11月代表共和党去竞选总统所需的票数。"</p>
+<p>
+<b>许多共和党人的噩梦</b></p>
+<p>
+如果特朗普在纽约只是险胜或者甚至败北，那么许多共和党人的噩梦将有成真的可能。也就是说，如果特朗普折腾的奇葩政治秀无法使他最终被提名成为共和党总统候选人，那么今年夏天举行的共和党全国代表大会将决定，是否要派一个比特朗普更符合该党原则的人去竞选美国总统。而届时这名候选人却有一大劣势：他在初选中能够赢得的选票就为数不多。</p>
+<p>
+民主党的问题看上去并没有这么严重。希拉里·克林顿获得的选票明显比党内竞争者伯尼∙桑德斯(Bernie Sanders)要多。另外，希拉里·克林顿获得的超级代表的支持率也明显高于桑德斯。超级代表是民主党的一个特殊制度，是指在美国总统初选期间无需选举即自动当选的民主党全国代表大会代表。</p>
+<p>
+<b>马拉松式的初选</b></p>
+<p>
+理论上，希拉里·克林顿在纽约只要略胜一筹就够了。即使略败，纯算术角度，她也不会因此而陷入困境。政治学教授萨巴托预计："不管纽约选举的结果如何，希拉里·克林顿都将获得民主党总统候选人提名。当然，桑德斯赢得越多，他的支持者气势就越盛。"</p>
+<p>
+这种气焰已让希拉里·克林顿筋疲力尽。这名前国务卿其实早就想拿下初选战，但是现在她还要再努把力才能实现目标。纽约州选举的前一个周末，她还在洛杉矶为旷日持久的初选筹集更多资金。</p>
+<p>
+希拉里·克林顿在纽约州担任了8年的参议员。虽说桑德斯是土生土长的纽约人，但如果输掉其第二故乡纽约州，对希拉里·克林顿而言也将是沉重的打击。而这也证实那些持怀疑态度的人的观点。他们虽然毫不怀疑希拉里·克林顿的专业能力，但是却不相信她有能力赢得民心。特别是在美国，"感觉"在最终选举中至关重要。</p>
+<p>
+<b>亚裔群体投票积极性低</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,19176732_4,00.png" alt="Infografik US-Vorwahlen Stand 09.04.2016 Englisch" title="此次选举季有别于以往的是：两党在纽约州初选开始前，候选人之间的角逐依旧十分激烈"><p>此次选举季有别于以往的是：两党在纽约州初选开始前，候选人之间的角逐依旧十分激烈</p>
+</div>
+<p>另据美国"全国公共广播电台"（NPR)18日报道，美国大选初选的纽约州拥有全美最大的亚裔群体。在纽约州，仅纽约市就有超过90万有选举资格的亚裔选民。</p>
+<p>
+然而，让亚裔群体参与投票不仅是纽约州，同时也是全国各地的一项挑战。这一美国增速最快的群体投票的积极性极低。</p>
+<p>
+运营着全美最大针对亚裔选民的投票后民调机构--亚裔法律辩护和教育基金(Asian- American Legal Defense and Education Fund)的瓦塔马拉(Jerry Vattamala)介绍，亚裔群体在纽约可能面临的一个主要障碍就是，在这里只有那些注册过的党派成员才能参与非开放式的初选。他解释说:"纽约近一半的华裔都没有登记加入任何党派，也就意味着他们不能参与初选投票。"</p>
+<p>
+其他少数族裔群体也是类似情况。根据2012年的全国调查，虽然亚裔的投票在逐渐偏向民主党，但是还是有51%的亚裔对于民主和共和两党没有特别的倾向性。</p>
+<p>
+此次选举季有别于以往的是：民主党和共和党在纽约州初选开始前，候选人之间的角逐依旧十分激烈。瓦塔马拉指出："结果将不相上下，我想，候选人也很清楚这一点。这也是他们开始这么积极拉拢像亚裔这类群体的原因。"而且，民族极其多样化的纽约是一个理想的实验点，测试候选人是否具有拉拢亚裔选民的能力。</p>
+
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第100届普利策奖颁发</a>
 </h2>
 <p>
@@ -217,7 +337,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IY3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧佩克行将就木？</a>
 </h2>
@@ -284,7 +404,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IY9q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：香港年轻组织涌现，我不悲观</a>
 </h2>
@@ -853,97 +973,6 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 对此消息，多数网民表示不解和气愤，一名微博用户遗憾地写道："可惜了，我倒是觉得有底线的粗俗比无底线的文雅好！"还有人认为应该被封的是广电总局，"中国的创新力才能真正被释放出来"。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXXi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国军机首次降落争议人工岛永暑礁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国国防部网站周日消息，一架正在南海执行任务的海军巡逻机于周日（4月17日）上午紧急飞抵南沙群岛（国际一般称该群岛为"斯普拉特利群岛"）并降落在永暑礁机场。该消息说，此次飞行任务是将在永暑礁工作的3名患重病的工人送至海南省三亚市的425医院接受治疗。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E6%9C%89%E4%BA%89%E8%AE%AE%E5%B2%9B%E5%B1%BF%E6%B0%91%E8%88%AA%E6%9C%89%E6%9C%9B%E5%B9%B4%E5%86%85%E5%BC%80%E9%80%9A/a-19112366" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海有争议岛屿民航有望年内开通</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国官方媒体报道称，中国将在一年内开通往返于南中国海争议地区岛屿的民用航班。美国方面随即作出反应。 (11.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E5%91%BC%E5%90%81%E7%9B%9F%E5%9B%BD%E4%B8%80%E5%90%8C%E5%B7%A1%E8%88%AA%E5%8D%97%E6%B5%B7/a-19065108" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军呼吁盟国一同巡航南海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美军一名高级将领日前表示，澳大利亚等美国盟友也应当进入南海争议水域巡航，捍卫航行自由。而中国外交部则表示，澳大利亚等国不是南海问题当事国，不应提出不具建设性的意见。 (22.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%8A%E5%8D%97%E7%BB%A7%E7%BB%AD%E6%8A%97%E8%AE%AE-%E4%B8%AD%E5%9B%BD%E7%BB%A7%E7%BB%AD%E4%B8%8D%E7%90%86/a-18969010" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">越南继续抗议 中国继续不理 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国永暑礁试飞一事继续发酵，继越南外交部发表两次指责声明后，该国航空局指出，中国未事先通报而飞越越南领空的行为威胁航空安全。与此同时，中国媒体发布空姐登礁照片。 (09.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-永暑礁（Fiery Cross Reef）也称永暑岛，是在南沙群岛中面积第3大的一座人工岛屿。中国目前对该岛实际控制，但除中国外，越南、菲律宾以及中华民国均声称对永暑岛拥有主权。</p>
-<p>
-美联社认为，周日中国军机降落永暑岛据信是此类飞行的第一次。去年年底，中国在该岛修建的机场竣工，当时许多安全专家曾预言，大多数中国军机可以在该岛降落。</p>
-<p>
-今年1月，中国有两架民航客机降落在永暑岛新建机场并取得试飞成功。该行动引起美国的关注，在越南和菲律宾都发生过抗议活动，越南外交部发言人在一份声明中谴责中国"非法试飞"，"严重侵犯越南对斯普拉特利群岛的主权"。越方还向中国驻越大使递交了抗议照会，要求中国不要重复这样的行动。2014年，中国国企海洋石油公司在接近越南的主权争议海域建造石油钻井平台，在越南引发大规模反华暴力冲突。数月后中国撤走了平台。</p>
-<p>
-有关本次降落永暑礁机场军机的更详细数据没有公布，人们也不知道军机从哪个具体的地点飞到永暑岛。中国国防部发布的消息只写道，在接到南沙岛礁工程建设一线3名重病人需急救的紧急请示后，"海军领导高度重视，命令正在南海执行巡逻任务的一架海军巡逻机飞往永暑礁机场，紧急执行病人转运任务，并要求后勤部门全程做好病人后送医疗救护工作。" 美联社认为，从文章的配图来看，降落在永暑礁机场的军机应该是Y-8海上巡逻机。</p>
-<p>
-一段时间来，美国同中国在南中国海事物的较量中都动作频频。4月15日，美国防长卡特登上核动力的斯坦尼斯号航空母舰巡视南中国海，以表示美国对保护南海航行自由的决心。而与此同时，中国国防部也发表声明称，中共军委副主席范长龙近期也视察了南海的一些岛礁，其中包括南沙群岛。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXX8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔强震死伤人数继续攀升</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）厄瓜多尔总统克雷亚（ Rafael Correa）周日晚间宣布，地震造成的死亡人数至少是272人，受伤人数则超过2500人，数百人下落不明。克雷亚总统表示，死伤人数仍然会进一步攀升。克雷亚总统结束欧洲访问行程后，立即返国前往地震灾区。他说，此次地震是厄瓜多尔过去67年以来经历的最大悲剧。他呼吁民众保持团结。他说: "灾情越严重，我们的意志也越坚强。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19195146/19194763" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19194763_401,00.jpg" alt="Ecuador Erdbeben Rettungsarbeiten"></a>
-
-</div> <p>
-周六，该国政府就已宣布全国进入紧急状态，并出动了14000名士兵参与救援及维持秩序。厄瓜多尔救援机构宣布，当局已向灾区派出了两座移动医院和数百名医护人员。灾情严重的六个省份已经宣布戒严。</p>
-<p>
-地震发生在周六晚间，震中位于厄瓜多尔海岸线附近，强度为里氏7.8级，这也是过去几十年以来最严重的一次地震灾害。距离震中170公里的首都基多也受到波及。据官方报道，截至周日晚间，当地已发生230多次余震。厄瓜多尔总统克雷亚表示，只有1949年阿巴托发生地震比这次更为严重，当时死亡人数超过6000人。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19195146/19194356" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19194356_401,00.jpg" alt="Ecuador Erdbeben"></a>
-
-</div> <p>
-本次地震受影响最为严重的是海滨省份马纳比。人口大约四万的度假地彼得纳雷斯地处本次地震的中心地带，据当地媒体报道，这里已经变成一片瓦砾。厄瓜多尔大部分公路网络在地震中受损，这使救助伤员的工作变得更为艰难。当地《商业报》报道称，截至周日晚间，仍有很多城市没有恢复电力供应。地震造成的损失目前尚无法估量。厄瓜多尔人口第一大城市瓜亚基尔一座桥梁坍塌，两辆轿车落入水中。</p>
-<p>
-与此同时，国际救援工作也已全面展开。欧盟周日宣布将向该国提供财政和技术方面的援助。厄瓜多尔民众也开始了自救行动，周日晚间，大量载满食品，饮用水，服装和药物的汽车离开首都基多前往灾区。</p>
-<p>
-厄瓜多尔位于所谓的太平洋火山圈上，大陆和海洋板块在这里相遇，因此经常发生地震。美国地震监控部门称，周六晚间纳斯卡板块冲挤南美板块引发了本次地震。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
