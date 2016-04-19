@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾“变天”将至 两岸关系走下坡？</a>
+</h2>
+<p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾变天将至 两岸关系走下坡？</a>
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hebei_truck_fight" target="bbc-mirror">河北上演“铲车大战” 疑为涉枪案件</a>
 </h2>
 <p>河北石家庄市近日上演现实版《变形金刚》，多辆铲车在马路中间开铲。当地政府称铲车当街混战系两家搅拌站纠纷所致，警方已介入调查。北京青年报称，“铲车大战”的其中一名伤者为枪伤，疑为一起涉枪案件。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_abama_first_farewell_tour" target="bbc-mirror">奥巴马首期“告别访问”曝光　先中东后英德</a>
-</h2>
-<p>奥巴马对伊朗和叙利亚的态度以及他最近指责一些国家“搭便车”的言论，令中东领导人感到不满。白宫需要对一些重要的反恐盟友作出重新表态。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
