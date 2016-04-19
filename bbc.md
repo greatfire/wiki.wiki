@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_foreign_minister_visit_china" target="bbc-mirror">朝鲜外相李洙墉赴纽约之前“到访中国”</a>
+</h2>
+<p>韩联社说，李洙墉当天出现在北京的首都国际机场，有人看见他迅速走出机场后坐上了属于朝鲜驻华大使的一辆汽车。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_shopping_mall_slide" target="bbc-mirror">上海商场巨型滑梯开放　民众担心设施安全</a>
 </h2>
 <p>上海一间商场建有一条高达19米、长约54米的巨型滑梯在周一（4月18日）开放。虽然巨型滑梯构想新奇，但现行政府条例没有正式规管这类建筑物，也引起民众对滑梯安全的疑虑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_military_plane_south_china_sea" target="bbc-mirror">美国增加对菲律宾军事援助监控南海</a>
 </h2>
 <p>美国驻菲律宾大使菲利普·戈德堡周一（4月18日）表示，华盛顿将向马尼拉提供价值4200万美元的传感器、雷达和通讯设备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平开会强调规范干部配偶子女经商行为</a>
-</h2>
-<p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
