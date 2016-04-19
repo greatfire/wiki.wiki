@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_tw_china_discuss_fraud_case" target="bbc-mirror">争议之中　台法务部将赴陆协商“第三地犯罪”</a>
+</h2>
+<p>台湾法务部将于20日正式派遣10人访问团前往北京，就“肯尼亚”案爆发以来的两岸司法互助上的争议进行讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
 <p>布鲁塞尔钢铁会议结束，虽未能立即解决全球钢铁产能过剩引发市场冲击等问题，但也许开启了新的对话前景。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_duterte_apologises_for_rape_remark" target="bbc-mirror">菲律宾总统候选人为不当强奸言论道歉</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>韩联社说，李洙墉当天出现在北京的首都国际机场，有人看见他迅速走出机场后坐上了属于朝鲜驻华大使的一辆汽车。</p>
 <p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_shopping_mall_slide" target="bbc-mirror">上海商场巨型滑梯开放　民众担心设施安全</a>
-</h2>
-<p>上海一间商场建有一条高达19米、长约54米的巨型滑梯在周一（4月18日）开放。虽然巨型滑梯构想新奇，但现行政府条例没有正式规管这类建筑物，也引起民众对滑梯安全的疑虑。</p>
-<p>
-	<small> ============== 10小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
