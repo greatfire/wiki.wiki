@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡真能体验吗？</a>
+</h2>
+<p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡能体验吗？</a>
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>《央视新闻》报道指出，黄宇因末位淘汰制被解职。由于心怀不满，他自2002年起向境外间谍机关出卖国家机密长达9年时间，期间还利用妻子及姐夫犯案。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾“变天”将至 两岸关系走下坡？</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>风靡世界的意大利青酱传统上要用石钵木杵手工研磨，现代人多用电动工具省时省力。大师致力复兴古老工艺、彰显美食文化魅力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_video_identity_taiwan_china" target="bbc-mirror">台湾人？中国人？宜兰一家这么说</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hongkong_chief_executive_assault_court" target="bbc-mirror">香港特首梁振英被掷玻璃杯案开审</a>
 </h2>
 <p>香港立法会议员黄毓民前年七月涉嫌以玻璃杯掷向特首梁振英，被控普通袭击罪，案件周二（4月19日）开审。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_us_protest" target="bbc-mirror">南海争端：美国“抗议中国军机降落永暑礁”</a>
-</h2>
-<p>据报道，美国国防部不满中国派遣军机到南海争议水域内的永暑礁上接载患病工人，并已提出抗议。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
