@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_nuclear_us_warning" target="bbc-mirror">美国称朝鲜第五次核试验将引发更强制裁</a>
+</h2>
+<p>有专家预测，朝鲜可能很快进行第五次核试验，也许会把核试时间选择在5月份的党代会召开之前。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_vid_japan_earthquake_shopping" target="bbc-mirror">地震过后　日本民众怎样购物维持生活？</a>
 </h2>
 <p>震后第四天，BBC记者白洛宾来到熊本县一处小型超市附近， 看看在灾害过后，当地人是如何购物，以维持正常生活的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_xi_china_internet_meeting" target="bbc-mirror">习近平主持网络工作会议 强调“包容和耐心”</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>俄罗斯调查委员会主管亚历山大·巴斯特雷金敦促俄罗斯效法中国审查互联网，拦截外国媒体进入，以作为“信息战争的有效屏障。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化“运动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_gove_uk_eu_war" target="bbc-mirror">英国欧盟公投：戈夫称英国留欧派把公众当小孩</a>
 </h2>
 <p>随着英国欧盟去留公投日期（6月23日）的临近，主张留在欧盟和主张脱离欧盟的两大阵营之间的唇枪舌战开始升级。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160419_fooc_making_pesto_italy" target="bbc-mirror">记者来鸿：传统叫板现代--亮出你的捣蒜罐</a>
-</h2>
-<p>风靡世界的意大利青酱传统上要用石钵木杵手工研磨，现代人多用电动工具省时省力。大师致力复兴古老工艺、彰显美食文化魅力。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
