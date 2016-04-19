@@ -57,7 +57,7 @@
 </h2>
 <p>巴西总统罗塞夫表示，国会下院在表决中通过针对她的弹劾程序，她对此感到“愤慨”，可她“问心无愧”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_uk" target="bbc-mirror">英国外交官：南海仲裁有助中菲重启对话</a>
 </h2>
