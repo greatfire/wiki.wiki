@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_swiss_muslim_shakehands" target="bbc-mirror">瑞士穆斯林男孩拒与女教师握手引发争议</a>
+</h2>
+<p>瑞士有关当局暂停了一个穆斯林家庭的入籍审批程序，因为这个家庭的两个男孩拒绝和女性教师握手。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_nuclear_us_warning" target="bbc-mirror">美国称朝鲜第五次核试验将引发更强制裁</a>
 </h2>
 <p>有专家预测，朝鲜可能很快进行第五次核试验，也许会把核试时间选择在5月份的党代会召开之前。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化”运动</a>
 </h2>
 <p>在朝鲜劳动党代表大会前，该国禁止国人穿牛仔裤，打耳洞，似乎展开了一场西方潮流的取缔运动。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_gove_uk_eu_war" target="bbc-mirror">英国欧盟公投：戈夫称英国留欧派把公众当小孩</a>
-</h2>
-<p>随着英国欧盟去留公投日期（6月23日）的临近，主张留在欧盟和主张脱离欧盟的两大阵营之间的唇枪舌战开始升级。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
