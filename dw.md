@@ -66,7 +66,7 @@
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约州初选为何如此关键？</a>
 </h2>
@@ -281,7 +281,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYBp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中钢铁争议持续</a>
 </h2>
@@ -477,7 +477,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IY8h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国表态支持国际法庭仲裁南海案</a>
 </h2>
