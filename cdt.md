@@ -21,9 +21,24 @@
                 <td></td>
                 
         
-        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/04/%E3%80%90cdtv%E3%80%91%E7%B2%BE%E8%8B%B1%E7%A7%BB%E6%B0%91%E5%9C%B0%E5%9B%BE/" target="cdt-mirror">【CDTV】精英移民地图</a>
+</h2>
+<p><p>转自壹读视频</p>
+<p>【精英移民地图】经济学人报道说，超过16%的中国富人已经或正办理移民，44%准备离开。他们去了哪？美国虽然”名声差”，但绝对是中国投资移民最爱去的地儿，再加上澳洲和加拿大，三国拥抱了80%的中国投资移民……但，大多数人还是决定永远和祖国在一起，因为，贫贱不能移</p>
+<p><a href="https://www.youtube.com/v/R354zkTQNdk?version=3">https://www.youtube.com/v/R354zkTQNdk?version=3</a></p>
+<p><a title="精英移民地图" href="http://www.youtube.com/watch?v=R354zkTQNdk" target="_blank">精英移民地图</a></p>
+<p>如果您在墙内无法看到YouTube上的视频, 请<a href="https://link.getsync.com/#f=CDTV-recommended&sz=88E8&t=2&s=WJJ2JFJ42KCMWC7KCYYJ6KWPPCQD54Q5G3F4OPBPVLXLT37SQFXA&i=CULLVQ7ZTDIH4PFSTZIQPRIDJUI6H5LLY&v=2.0"><strong>点击这里</strong></a>使用BitTorrent Sync (Sync) 下载观看。</p>
+<hr><p><small>© 朝阳区群众 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
+<a href="https://chinadigitaltimes.net/chinese/2016/04/%E3%80%90cdtv%E3%80%91%E7%B2%BE%E8%8B%B1%E7%A7%BB%E6%B0%91%E5%9C%B0%E5%9B%BE/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AF%8C%E4%BA%BA%E7%A7%BB%E6%B0%91/?category=18271" rel="tag">富人移民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8A%95%E8%B5%84%E7%A7%BB%E6%B0%91/?category=18271" rel="tag">投资移民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A7%BB%E6%B0%91/?category=18271" rel="tag">移民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%B2%BE%E8%8B%B1%E7%A7%BB%E6%B0%91/?category=18271" rel="tag">精英移民</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/04/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2-%E7%96%AB%E8%8B%97%E5%8F%97%E5%AE%B3%E8%80%85%E5%AE%B6%E9%95%BF%E7%BB%B4%E6%9D%83%E9%81%AD%E5%BD%93%E5%B1%80%E5%A8%81%E8%83%81/" target="cdt-mirror">自由亚洲 | 疫苗受害者家长维权遭当局威胁</a>
 </h2>
 <p><p>山东问题疫苗事件引发的连串风波还未平息，推动疫苗立法维权十年的广东江门疫苗受害者家长余同安，近日却遭到当地便衣24小时跟踪，并被威胁不准前往北京参与其他受害者家长集体起诉卫计委的活动。</p>
@@ -91,7 +106,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AA%E4%BA%BA
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E7%BA%AA%E5%A7%94/?category=18271" rel="tag">中纪委</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%AA%E5%A7%94/?category=18271" rel="tag">纪委</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/04/%E7%BD%91%E6%98%93%E5%8F%A6%E4%B8%80%E9%9D%A2-%E5%AB%8C%E7%8A%AF%E6%9C%89%E6%B2%A1%E6%9C%89%E7%B2%BE%E7%A5%9E%E7%97%85-%E8%B0%81%E8%AF%B4%E4%BA%86%E7%AE%97%EF%BC%9F/" target="cdt-mirror">网易另一面 | 嫌犯有没有精神病 谁说了算？</a>
 </h2>
@@ -755,38 +770,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%AF%E5%A2%83
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/04/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E9%97%B4%E8%B0%8D%E5%B0%B1%E5%9C%A8%E4%BD%A0%E8%BA%AB%E8%BE%B9%EF%BC%8C%E5%A4%A7%E5%AE%B6%E8%B5%B6%E5%BF%AB%E8%A1%8C%E5%8A%A8%E8%B5%B7%E6%9D%A5/" target="cdt-mirror">【立此存照】间谍就在你身边，大家赶快行动起来</a>
-</h2>
-<p><p>2016年4月15日，是《中华人民共和国国家安全法》颁布实施以来的首个全民国家安全教育日。</p>
-<p>中共教育部办公厅在近日下发的《<a href="http://www.moe.edu.cn/srcsite/A12/s256/201604/t20160412_237690.html" target="_blank">关于深入开展首个全民国家安全教育日活动的通知</a>》中规定：教育部将组织或指导相关活动，各地各校要积极组织学生参加；在各学段有针对性地安排教育内容，落实“将国家安全教育纳入国民教育体系”；教育部下属网站及新媒体需要集中宣传报道国家安全教育活动开展情况，各地各校要通过校报校刊、广播电视、校园网络、橱窗板报等校内媒体进行配合。</p>
-<p>据网民透露，南京部分电影院会在电影放映前先播放以下这部“反间谍”宣传片。该片最早发布于2015年，在今年首个全民国家安全教育日期间再次回到人们的视线。</p>
-<p>宣传片片头截图：<br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%A3%E4%BC%A0%E7%89%87%E7%89%87%E5%A4%B4.jpg" rel="attachment wp-att-435211"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%A3%E4%BC%A0%E7%89%87%E7%89%87%E5%A4%B4.jpg?resize=550%2C320" alt="反间谍宣传片片头" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片片头.jpg?resize=300%2C175 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片片头.jpg?resize=768%2C447 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片片头.jpg?resize=1024%2C596 1024w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片片头.jpg?w=1384 1384w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a><br>
-片尾字幕截图：<br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%A3%E4%BC%A0%E7%89%871.jpg" rel="attachment wp-att-435209"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%A3%E4%BC%A0%E7%89%871.jpg?resize=550%2C315" alt="反间谍宣传片1" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片1.jpg?resize=300%2C172 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片1.jpg?resize=768%2C440 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片1.jpg?resize=1024%2C587 1024w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片1.jpg?w=1387 1387w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
-<blockquote><p>“反间谍斗争是隐蔽战线上一项长期的没有硝烟的战争。随着我国综合国力的提升，境外间谍情报机关必然把我国作为主要的进攻目标。市民朋友们，间谍就在你身边，大家赶快行动起来，筑牢犯奸防谍的人民防线！”——南京国家安全局</p></blockquote>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%A3%E4%BC%A0%E7%89%872.jpg" rel="attachment wp-att-435210"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%A3%E4%BC%A0%E7%89%872.jpg?resize=550%2C321" alt="反间谍宣传片2" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片2.jpg?resize=300%2C175 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片2.jpg?resize=768%2C449 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片2.jpg?resize=1024%2C598 1024w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/反间谍宣传片2.jpg?w=1361 1361w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a><br>
-（<a href="http://v.qq.com/page/r/f/6/r0194h4nbf6.html" target="_blank">视频地址</a>）</p>
-<p>以下图片来自新浪微博：</p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/005voqDojw1f2xvd7romdj30qo0zk77w.jpg" rel="attachment wp-att-435213"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/005voqDojw1f2xvd7romdj30qo0zk77w.jpg?resize=400%2C534" alt="005voqDojw1f2xvd7romdj30qo0zk77w" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/005voqDojw1f2xvd7romdj30qo0zk77w.jpg?resize=225%2C300 225w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/005voqDojw1f2xvd7romdj30qo0zk77w.jpg?w=440 440w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></a> <a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/a56c54d5gw1f2xu6z69z1j20qo0zkdq1.jpg" rel="attachment wp-att-435214"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/a56c54d5gw1f2xu6z69z1j20qo0zkdq1.jpg?resize=400%2C534" alt="a56c54d5gw1f2xu6z69z1j20qo0zkdq1" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/a56c54d5gw1f2xu6z69z1j20qo0zkdq1.jpg?resize=225%2C300 225w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/a56c54d5gw1f2xu6z69z1j20qo0zkdq1.jpg?w=440 440w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></a> <a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/e9a13b1cgw1f2xq9gn0u7j20zk0qoq8x.jpg" rel="attachment wp-att-435215"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/e9a13b1cgw1f2xq9gn0u7j20zk0qoq8x.jpg?resize=440%2C330" alt="e9a13b1cgw1f2xq9gn0u7j20zk0qoq8x" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/e9a13b1cgw1f2xq9gn0u7j20zk0qoq8x.jpg?resize=300%2C225 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/04/e9a13b1cgw1f2xq9gn0u7j20zk0qoq8x.jpg?w=440 440w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"></a></p>
-<blockquote><p><em>相关阅读：</em></p>
-<ul><li><a href="http://chinadigitaltimes.net/chinese/2015/11/%E7%AB%AF%E4%BC%A0%E5%AA%92-%E5%85%A8%E6%B0%91%E9%98%B2%E8%B0%8D%EF%BC%9F%E4%B8%AD%E5%9B%BD%E8%AE%BE%E9%97%B4%E8%B0%8D%E4%B8%BE%E6%8A%A5%E7%83%AD%E7%BA%BF12339/" target="_blank">端传媒 | 全民防谍？中国设间谍举报热线12339</a></li>
-<li><a href="http://chinadigitaltimes.net/chinese/2016/03/%E4%B8%AD%E7%BE%8E%E9%97%B4%E8%B0%8D%E6%A1%88%EF%BC%9A%E3%80%8A%E7%8E%AF%E6%97%B6%E3%80%8B%E4%B8%BA%E8%A2%AB%E5%91%8A%E5%A4%A7%E5%94%B1%E8%B5%9E%E6%AD%8C%EF%BC%9F/" target="_blank">BBC｜中美间谍案：《环时》为被告大唱赞歌？</a></li>
-</ul></blockquote>
-<p><strong>附：<a href="http://www.lsnews.com.cn/2016/system/2016/04/14/010699680.shtml" target="_blank">教育部关于开展首个全民国家安全教育日活动的通知</a></strong></p>
-<p>各省、自治区、直辖市党委教育工作部门、教育厅(教委)，新疆生产建设兵团教育局，部属各高等学校，中国教育电视台、中国教育报刊社：</p>
-<p>2016年4月15日是《中华人民共和国国家安全法》颁布实施以来的首个全民国家安全教育日。为贯彻落实中央有关部署安排，经研究决定，在各级各类学校深入开展国家安全教育，并于“4·15”前后集中开展教育活动。现将有关事项通知如下：</p>
-<p>开展首个全民国家安全教育日活动，要全面贯彻落实习近平总书记系列重要讲话精神，广泛动员部署，整合教育资源，积极组织开展国家安全教育活动，系统宣传总体国家安全观战略思想，加大对《国家安全法》及《反恐怖主义法》《反间谍法》等国家安全相关法律法规的普法宣传力度，让广大师生在教育活动中普遍掌握国家安全知识，提升国家安全意识，自觉维护国家安全。</p>
-<p>1.组织开展国家安全教育活动。教育部组织或指导举办中小学国家安全教育法律知识普及周、国家安全教育日网上宣传、第21个全国中小学安全教育日、首届全国高校学生国家安全教育教学能力大赛和第9届全国大学生信息安全竞赛等活动。全国青少年普法网将制作相关学习宣传材料，供下载学习。各地各校要积极组织学生参加相关活动，并结合本地本校实际，大力开展形式多样、内容丰富、各具特色的教育活动，邀请国家安全相关领域专家学者举办专题讲座，与相关部门合作开展国家安全知识培训和竞赛。</p>
-<p>2.切实加强国家安全教育教学。落实“将国家安全教育纳入国民教育体系”的要求，结合各学段学生的特点，有针对性地安排国家安全教育教学内容，使广大学生在校期间普遍接受国家安全教育。义务教育阶段主要在德育、历史、地理等相关学科课程以及综合实践活动中安排国家安全教育内容。高中阶段主要以集中军事训练和知识讲座等方式开展国家安全教育。大学阶段要在思想政治理论课及相关专业教学中安排一定学时，加强对高校学生的国家安全教育，有条件的高校可开设与国家安全相关的选修课程。</p>
-<p>3.加大国家安全教育宣传力度。中国教育报、中国教育电视台和教育部门户网站、“两微一端”等教育媒体，要集中宣传报道国家安全教育活动开展情况。各地各校要通过校报校刊、广播电视、校园网络、橱窗板报等校内媒体，大力宣传贯彻实施国家安全法、加强国家安全教育、做好国家安全工作的好做法好经验，增强宣传报道的针对性和实效性，为首个全民国家安全教育日营造良好氛围。</p>
-<p>各地各校要高度重视国家安全教育，精心设计、统筹安排、广泛动员、认真实施。教育活动要根据形势变化和学生特点，丰富教育形式，拓展教育载体，确保取得实效。要把集中教育活动与日常教育活动、课堂教育教学相结合，不断充实教育内容，完善教学体系，建立国家安全教育长效机制。</p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2016. |
-<a href="https://chinadigitaltimes.net/chinese/2016/04/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E9%97%B4%E8%B0%8D%E5%B0%B1%E5%9C%A8%E4%BD%A0%E8%BA%AB%E8%BE%B9%EF%BC%8C%E5%A4%A7%E5%AE%B6%E8%B5%B6%E5%BF%AB%E8%A1%8C%E5%8A%A8%E8%B5%B7%E6%9D%A5/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%AB%E6%9C%89%E7%94%A8%E5%BF%83/?category=18271" rel="tag">别有用心</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A2%83%E5%A4%96%E5%8A%BF%E5%8A%9B/?category=18271" rel="tag">境外势力</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81/?category=18271" rel="tag">意识形态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%95%8C%E5%AF%B9%E5%8A%BF%E5%8A%9B/?category=18271" rel="tag">敌对势力</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%97%E8%84%91%E6%95%99%E8%82%B2/?category=18271" rel="tag">洗脑教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%97%B4%E8%B0%8D%E4%B8%BE%E6%8A%A5%E7%83%AD%E7%BA%BF/?category=18271" rel="tag">间谍举报热线</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -808,5 +791,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%AB%E6%9C%89
                 <td></td>
                 
         
-        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
 </table>
