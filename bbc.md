@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hebei_truck_fight" target="bbc-mirror">河北上演“铲车大战” 疑为涉枪案件</a>
+</h2>
+<p>河北石家庄市近日上演现实版《变形金刚》，多辆铲车在马路中间开铲。当地政府称铲车当街混战系两家搅拌站纠纷所致，警方已介入调查。北京青年报称，“铲车大战”的其中一名伤者为枪伤，疑为一起涉枪案件。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_abama_first_farewell_tour" target="bbc-mirror">奥巴马首期“告别访问”曝光　先中东后英德</a>
 </h2>
 <p>奥巴马对伊朗和叙利亚的态度以及他最近指责一些国家“搭便车”的言论，令中东领导人感到不满。白宫需要对一些重要的反恐盟友作出重新表态。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_brazil_impeachment_rousseff" target="bbc-mirror">巴西总统弹劾案：罗塞夫称“问心无愧”</a>
 </h2>
@@ -39,13 +45,13 @@
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔强烈地震：死亡人数升至413人</a>
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_1965_sukharto_chinese" target="bbc-mirror">印尼讨论50年前的屠杀 反华仍是敏感话题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平强调规范干部配偶子女经商行为</a>
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
-</h2>
-<p>在抗议者试图冲入会场的情况之下，印尼官方首次举行了研讨会，军方和当年事件的生还者面对面讨论1965年开始的反华屠杀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
