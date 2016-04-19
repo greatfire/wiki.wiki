@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYEh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈葵背景受质疑 推特驳斥“染红”指责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）知名社交网络平台推特（Twitter）任命陈葵为新的大中华区总经理的消息一经宣布，在网络上引起热议。其中争议的焦点就在于陈葵曾经有过在中国人民解放军和国家安全机构任职的经历，而推特至今仍然被北京的审查机构封锁。</p>
+<p>
+尽管在中国大陆无法通过正常渠道登陆使用，但是推特仍然是颇受华人欢迎的一个可以用母语自由表达观点的社交平台--尤其是生活在海外的华人。中国已经推出了本土化的"翻版"--微博，在这一网络平台上的言论受到政府的严格控制。</p>
+<p>
+旅居美国的媒体人温云超在他的个人推特上发表推文，称陈葵曾经为解放军二炮一研究所工作七年，后来还在一家与公安部有关系的合资企业担任CEO五年。"由于这个人事决定，人们不得不质疑推特的方向"，他写道。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="zh" dir="ltr">从陈葵 <a href="https://twitter.com/kathychen2016">@kathychen2016</a> 与新华社央视等党媒推特账号的热络互动来看，推特是盯上中国的大外宣经费了。一年好几百亿美元，分个零头，推特的财务报表就能改善不少。</p>— 北风（温云超, Yunchao Wen） (@wenyunchao) <a href="https://twitter.com/wenyunchao/status/721376158898614273">2016年4月16日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+陈葵1966年出生于上海，1987年从北方交通大学计算机专业毕业之后，在解放军研究机构担任技术工程师。在先后供职于数家信息技术公司之后，陈葵接任冠群金辰软件公司总经理，而据《环球时报》称，这家企业是美国国际联合电脑公司同中国公安部联合组建。</p>
+<p>
+新华社在其官方推特帐号上发文，祝贺陈葵获得这一任命。而这位新任推特中华"一姐"则回应表达感谢，并表示非常期待未来能够更紧密的合作。她在推特上发文，@cctvnews（央视新闻英文频道的官推帐户）写道："让我们通力协作，一起把中国的精彩故事讲给世界听！"</p>
+<p>
+中国国内外的推特用户中，有不少对陈葵的新职务表示质疑。他们有的质问道："你想要通过和共产党的媒体合作来达到什么目的？加强防火长城吗？"还有的网友直接写道："这不是共产党宣传的阵地，你走开。"</p>
+<p>
+对于网友的质疑和批评，推特日前作出回应解释道，在上世纪八十年代，大学生毕业之后国家给分配工作是非常正常的事情。而当时作为计算机专业的毕业生，她是解放军初级工程师的合适人选。该声明继续写道："随着九十年代中国经济改革开放的进一步推进，陈葵选择了追求在技术职业生涯的继续发展，并于1994年转到私营领域工作。"</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">A true love knot, elegant handcraft by local artisan, connects our hearts. <a href="https://twitter.com/hashtag/discoverChina?src=hash">#discoverChina</a> <a href="https://twitter.com/TwitterGCN">@TwitterGCN</a> <a href="https://t.co/omGM6K6ZQ6">pic.twitter.com/omGM6K6ZQ6</a></p>— Kathy Chen (@kathychen2016) <a href="https://twitter.com/kathychen2016/status/721180454498373632">2016年4月16日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+推特方面还强调，陈葵在金辰公司所扮演的角色是作为美方合作企业美国国际联合电脑公司的代表，她"从未为公安部工作过"。</p>
+<p>
+据悉陈葵的工作地点将设在香港。她的上一份工作是微软公司亚太地区的研发负责人。目前，陈葵尚未对推友的质疑做出正式回应。</p>
+<p>
+不过，《环球时报》倒是在4月19日发表了署名单仁平的评论文章，而且标题相当"劲爆"--《"共军"执掌推特中国区，这噱头火爆》。文章指出，推特并没有正式进入中国网络传播市场，它的中文用户圈大多是海外华人，"其中最活跃的是敌视中国政治体制的那个小圈子"。</p>
+<p>
+作者还解释道，陈葵这个"总经理"应属"销售总经理"，与推特"内容审查"大概不会有什么关系。在被宣布任命后与中国官媒的英文账号有过友好互动，这与她要进一步"开拓中国广告市场"，希望给中方留个好印象估计不无关系。</p>
+<p>
+最后这篇官媒评论文章还强调，推特不会变成中国的"微博"。"不过它如果想全面进入中国市场，就需围绕遵守中国法律做出相应调整。相信推特会为了公司的利益最大化而反复斟酌。"</p>
+<p>
+推特公司亚太区副总裁沙列什·拉奥（Shailesh Rao）曾对《南华早报》表示，推特在中国的发展策略主要是做广告生意，向中国网民提供社交平台使用"目前还不是一个选项"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYCF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Pegida领导人涉嫌煽动仇恨案开审</a>
 </h2>
 <p>
@@ -886,45 +937,6 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗塞夫遭弹劾程序排除一关键障碍</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）在当地时间4月17日举行的表决中，342名议员-三分之二多数-投了赞同票，同意启动弹劾左翼工党籍的国家总统罗塞夫程序。由于每个议员都有权对自己投出的一票作出说明，整个投票程序冗长。</p>
-<p>
-还在表决过程中，工党即已承认罗塞夫总统失利。工党议会党团主席称，"颠覆国家的阴谋家们已在这里获胜 "，政府已承认"这一暂时的败绩"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194817" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194817_404,00.jpg" alt="Brasilien Abstimmung Amtsenthebung Dilma Rousseff in Brasilia" title="众院表决现场（2016.4.17）"></a>
-<p>众院表决现场（2016.4.17）</p>
-</div> 
-<p>
-<b>轮到参议院</b></p>
-<p>
-随着众议院表决结果出笼，国会参议院将接着审议弹劾案。如果不出意外，参院将以简单多数通过弹劾案，从而将暂时使左翼总统罗塞夫暂停职务180天。现任副总统特梅尔（Michel Temer）将接任总统。 特梅尔所在的右翼自由派政党"民主运动党"（PMDB）不久前宣布解除与罗塞夫的工党之间的执政联盟关系，但特梅尔保留副总统职位，以能接替罗塞夫。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194847" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194847_404,00.jpg" alt="Brasilien Jubel Amtsenthebungsverfahren Dilma Rousseff" title="反对派欢呼（2016.4.17）"></a>
-<p>反对派欢呼（2016.4.17）</p>
-</div> 
-<p>
-在罗塞夫暂停职务的180天内，参院将从法律角度审议针对罗塞夫的指控。至今年10月，参院则可以三分之二多数最终批准解除罗塞夫总统职务。</p>
-<p>
-卢塞夫受到指控，为2014年再度当选而在国家财政预算问题上作弊。批评者们还指责她要对巴西发生数十年来最严重经济衰退承担责任。罗塞夫迄今否认对她的所有指控，拒绝下野。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
