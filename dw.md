@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYCF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Pegida领导人涉嫌煽动仇恨案开审</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"Pegida"运动发起人之一巴赫曼（Lutz Bachmann）涉嫌煽动暴力仇恨（Volksverhetzung）一案4月19日在德累斯顿地方法院开始审理。43岁的巴赫曼被指在脸书上发帖辱骂战争难民和申请避难者为"废物"、"畜牲"、"混蛋"。</p>
+<p>
+检方指责巴赫曼的侮辱性言论侵犯了难民的人权，并煽动了对他们的仇恨情绪，由此扰乱了社会的和平。2014年9月，巴赫曼在脸书上发表了这番评论。根据德国刑法，一旦煽动民众罪名成立，被告可能会面临最高5年的监禁。巴赫曼表示，这是一次政治性的审判，目的是诬蔑他本人以及Pegida运动。</p>
+<p>
+"Pegida"是"爱国欧洲人反对西方伊斯兰化"运动的简称。2014年10月，该运动首次在德累斯顿举行大规模游行示威，其主要批评目标之一是德国政府的移民和难民政策。2015年年初集会的参与者一度超过2万人。同时"Pegida"运动也蔓延到了德国的其他城市。但今年以来仅在德累斯顿还有定期的集会活动，参加人数也减少到几千人。</p>
+<p>
+周二在庭审开始前，巴赫曼的一些支持者来到法院门前，打出"无罪释放巴赫曼"的条幅。同时也有反对者呼喊"巴赫曼进监狱！"。福音教通讯社援引检察长哈泽（Lorenz Haase）称，对巴赫曼的量刑应该不会超过两年。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19197695/19197230" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19197230_401,00.jpg" alt="Dresden Altmarkt Pegida Demonstration Lutz Bachmann Schilder" title="巴赫曼的支持者"></a>
+<p>巴赫曼的支持者</p>
+</div> <p>
+巴赫曼本人已有数罪前科，其中包括2010年因买卖可卡因被判刑两年，因此巴赫曼目前仍在假释期内。检方表示，一般来说有前科的被告在下一次审判中可能获刑较重，就巴赫曼来说，可能被处以罚金或监禁。</p>
+<p>
+自上世纪90年代以来，巴赫曼多次触犯刑律，罪名包括故意伤害、入室行窃、偷盗和毒品买卖。据当地媒体报道，他曾受雇于德累斯顿的色情业从事有针对性的盗窃；1998年巴赫曼因盗窃罪被判两年零八个月徒刑后，逃往南非以躲避牢狱之灾。后来他在南非被移民局发现持无效签证，被迫返回德国。在德累斯顿服刑一段时间后，巴赫曼被提前假释，但后来又因其他罪行被判刑。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYBp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中钢铁争议持续</a>
 </h2>
 <p>
@@ -71,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IY3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧佩克行将就木？</a>
 </h2>
@@ -138,7 +166,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IY9q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：香港年轻组织涌现，我不悲观</a>
 </h2>
@@ -863,45 +891,6 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗塞夫遭弹劾程序排除一关键障碍</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）在当地时间4月17日举行的表决中，342名议员-三分之二多数-投了赞同票，同意启动弹劾左翼工党籍的国家总统罗塞夫程序。由于每个议员都有权对自己投出的一票作出说明，整个投票程序冗长。</p>
-<p>
-还在表决过程中，工党即已承认罗塞夫总统失利。工党议会党团主席称，"颠覆国家的阴谋家们已在这里获胜 "，政府已承认"这一暂时的败绩"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194817" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194817_404,00.jpg" alt="Brasilien Abstimmung Amtsenthebung Dilma Rousseff in Brasilia" title="众院表决现场（2016.4.17）"></a>
-<p>众院表决现场（2016.4.17）</p>
-</div> 
-<p>
-<b>轮到参议院</b></p>
-<p>
-随着众议院表决结果出笼，国会参议院将接着审议弹劾案。如果不出意外，参院将以简单多数通过弹劾案，从而将暂时使左翼总统罗塞夫暂停职务180天。现任副总统特梅尔（Michel Temer）将接任总统。 特梅尔所在的右翼自由派政党"民主运动党"（PMDB）不久前宣布解除与罗塞夫的工党之间的执政联盟关系，但特梅尔保留副总统职位，以能接替罗塞夫。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194865/19194847" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19194847_404,00.jpg" alt="Brasilien Jubel Amtsenthebungsverfahren Dilma Rousseff" title="反对派欢呼（2016.4.17）"></a>
-<p>反对派欢呼（2016.4.17）</p>
-</div> 
-<p>
-在罗塞夫暂停职务的180天内，参院将从法律角度审议针对罗塞夫的指控。至今年10月，参院则可以三分之二多数最终批准解除罗塞夫总统职务。</p>
-<p>
-卢塞夫受到指控，为2014年再度当选而在国家财政预算问题上作弊。批评者们还指责她要对巴西发生数十年来最严重经济衰退承担责任。罗塞夫迄今否认对她的所有指控，拒绝下野。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXSb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弹劾罗塞夫程序排除一关键障碍</a>
 </h2>
 <p>
 
