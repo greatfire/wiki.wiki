@@ -33,7 +33,7 @@
 </h2>
 <p>经济学研究人员发现，年龄超过40岁的工薪族如果每周工作三天的话，他们的工作将处于最佳状态。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_quake_economyclass_pg" target="bbc-mirror">日本九州岛地震：灾民出现经济舱综合症</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>俄国总统府发言人佩斯科夫说，因为他继承了父亲留下来的大笔遗产，所以他2015年的收入超过了总统普京。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_vid_china_parents_protests" target="bbc-mirror">老无所依 中国“失独父母”的生活困境</a>
 </h2>
