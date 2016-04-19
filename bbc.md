@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_depp_dog_video" target="bbc-mirror">“约翰尼·德普像是参加教父电影选角”</a>
+</h2>
+<p>澳大利亚副总理乔伊斯讽刺了好莱坞明星约翰尼·德普（也称：强尼·戴普）所作的道歉影片。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
 <p>布鲁塞尔钢铁会议结束，虽未能立即解决全球钢铁产能过剩引发市场冲击等问题，但也许开启了新的对话前景。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>香港立法会议员黄毓民前年七月涉嫌以玻璃杯掷向特首梁振英，被控普通袭击罪，案件周二（4月19日）开审。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_us_protest" target="bbc-mirror">南海争端：美国“抗议中国军机降落永暑礁”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>上海一间商场建有一条高达19米、长约54米的巨型滑梯在周一（4月18日）开放。虽然巨型滑梯构想新奇，但现行政府条例没有正式规管这类建筑物，也引起民众对滑梯安全的疑虑。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hebei_truck_fight" target="bbc-mirror">河北上演“铲车大战” 疑为涉枪案件</a>
-</h2>
-<p>河北石家庄市近日上演现实版《变形金刚》，多辆铲车在马路中间开铲。当地政府称铲车当街混战系两家搅拌站纠纷所致，警方已介入调查。北京青年报称，“铲车大战”的其中一名伤者为枪伤，疑为一起涉枪案件。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
