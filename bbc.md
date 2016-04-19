@@ -57,7 +57,7 @@
 </h2>
 <p>身份和身份认同仍是关乎每个人的话题。如果参杂了政治、宗教、文化和社会因素，这个话题就更复杂了。台湾这一家人怎么看？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160419_press_review_china_english_education" target="bbc-mirror">英媒：公立学校加入大潮向中国推销英式教育</a>
 </h2>
