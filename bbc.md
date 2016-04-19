@@ -21,7 +21,7 @@
 </h2>
 <p>有专家预测，朝鲜可能很快进行第五次核试验，也许会把核试时间选择在5月份的党代会召开之前。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_vid_japan_earthquake_shopping" target="bbc-mirror">地震过后　日本民众怎样购物维持生活？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国民主党和共和党周二（19日）在纽约举行初选，两党角逐总统提名的各候选人力争这个重要地区的支持。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_iv_willylam_xi_speech_government_business" target="bbc-mirror">新闻分析：习近平谈干部子女经商重在“公关”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>常州“中学污染事件”发生在常州地盘上，常州地方政府当然难辞其咎，发生这么大的污染事件，影响这么恶劣，应该追究相关责任人的责任。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_russia_bastrykin" target="bbc-mirror">俄调查委员会主管促普京效法中国审查互联网</a>
 </h2>
