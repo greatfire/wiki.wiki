@@ -32,7 +32,7 @@
 </h2>
 <p>美联社获普利策公共服务新闻奖；《纽约时报》获得突发新闻摄影和国际报道两个奖项。百老汇音乐剧《汉密尔顿》获得戏剧奖。                Tyler Hicks/The New York Times                                今年，普利策新闻奖迎来了100周年，周一公布的获奖名单显示出媒体业经历的巨大变革。其中，仅成立17个月的网络媒体The Marshall Project与另一家数字媒体ProPublica合作的报道获得了释义性报道奖。《纽约时报》(The New York Times)获得突发新闻摄影和国际新闻两个奖项。以下是完整获奖名单：公共...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulitzers/" target="nyt-mirror">《纽约时报》获两项普利策奖，大奖归属美联社</a>
 </h2>
