@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_brazil_impeachment_rousseff" target="bbc-mirror">巴西总统弹劾案：罗塞夫称“问心无愧”</a>
+</h2>
+<p>巴西总统罗塞夫表示，国会下院在表决中通过针对她的弹劾程序，她对此感到“愤慨”，可她“问心无愧”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔地震：死亡人数升至413人</a>
+</h2>
+<p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔强烈地震：死亡人数升至413人</a>
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160418_china_review_football_china_strategy" target="bbc-mirror">点评中国：中国足球是否还有“诗和远方”？</a>
 </h2>
 <p>上周，中国国家发改委印发了《中国足球中长期发展规划（2016-2050年）》，再次引爆了中国体育界热议。而从这份有关“中国足球梦”的规划中我们又读出些什么端倪呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_uk_brussels_steel_meeting" target="bbc-mirror">布鲁塞尔钢铁峰会 中国产能过剩争议继续</a>
-</h2>
-<p>英国商务大臣赛义德·贾维德在布鲁塞尔出席峰会，讨论全球钢铁过剩议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160418_press_review_drone_submarine" target="bbc-mirror">英媒：美国无人潜艇浮出水面&quot;阻吓&quot; 中国</a>
-</h2>
-<p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
