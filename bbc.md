@@ -21,7 +21,7 @@
 </h2>
 <p>韩联社说，李洙墉当天出现在北京的首都国际机场，有人看见他迅速走出机场后坐上了属于朝鲜驻华大使的一辆汽车。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_shopping_mall_slide" target="bbc-mirror">上海商场巨型滑梯开放　民众担心设施安全</a>
 </h2>
