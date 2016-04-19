@@ -21,7 +21,7 @@
 </h2>
 <p>震后第四天，BBC记者白洛宾来到熊本县一处小型超市附近， 看看在灾害过后，当地人是如何购物，以维持正常生活的。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_xi_china_internet_meeting" target="bbc-mirror">习近平主持网络工作会议 强调“包容和耐心”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>俄罗斯调查委员会主管亚历山大·巴斯特雷金敦促俄罗斯效法中国审查互联网，拦截外国媒体进入，以作为“信息战争的有效屏障。”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化“运动</a>
 </h2>
