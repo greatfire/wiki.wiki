@@ -33,7 +33,7 @@
 </h2>
 <p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hongkong_chief_executive_assault_court" target="bbc-mirror">香港特首梁振英被掷玻璃杯案开审</a>
 </h2>
