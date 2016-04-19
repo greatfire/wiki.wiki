@@ -57,7 +57,7 @@
 </h2>
 <p>布鲁塞尔钢铁会议结束，虽未能立即解决全球钢铁产能过剩引发市场冲击等问题，但也许开启了新的对话前景。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_world_kabul_suicide_attack" target="bbc-mirror">喀布尔发生恶性自杀袭击 死伤惨重</a>
 </h2>
