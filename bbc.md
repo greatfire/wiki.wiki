@@ -39,7 +39,7 @@
 </h2>
 <p>英国外交部东亚事务次官斯怀尔说，英国认为快将在海牙宣判的南海仲裁案是中国与菲律宾重启对话的机会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔地震：死亡人数升至413人</a>
 </h2>
