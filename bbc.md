@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_uk" target="bbc-mirror">英国外交官：南海仲裁有助中菲重启对话</a>
+</h2>
+<p>英国外交部东亚事务次官斯怀尔说，英国认为快将在海牙宣判的南海仲裁案是中国与菲律宾重启对话的机会。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔地震：死亡人数升至413人</a>
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>在澳大利亚联邦上议院否决了针对监督建筑行业工会的立法后，澳大利亚将有可能在7月2日提前举行大选。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_social_media_angry" target="bbc-mirror">中国常州学校新址“污染”事件引发网民热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_john_barnes_china_football_subtitled" target="bbc-mirror">视频：英格兰名宿巴恩斯谈中国足球（字幕版）</a>
 </h2>
 <p>英格兰足球名宿、利物浦俱乐部传奇人物约翰·巴恩斯（John Barnes）在香港接受BBC中文网采访，谈论了他对中国足球的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160418_china_review_football_china_strategy" target="bbc-mirror">点评中国：中国足球是否还有“诗和远方”？</a>
-</h2>
-<p>上周，中国国家发改委印发了《中国足球中长期发展规划（2016-2050年）》，再次引爆了中国体育界热议。而从这份有关“中国足球梦”的规划中我们又读出些什么端倪呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
