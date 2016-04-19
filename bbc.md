@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_duterte_apologises_for_rape_remark" target="bbc-mirror">菲律宾总统候选人为不当强奸言论道歉</a>
+</h2>
+<p>一名澳大利亚传教士杰奎琳·哈米尔在1989年达沃市监狱的骚乱中遭性侵谋杀。而身为当时市长的杜特蒂却做出不雅评论。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_huangyu_deathpenalty" target="bbc-mirror">中国国家安全日之际 男子因间谍罪被判死刑</a>
 </h2>
 <p>《央视新闻》报道指出，黄宇因末位淘汰制被解职。由于心怀不满，他自2002年起向境外间谍机关出卖国家机密长达9年时间，期间还利用妻子及姐夫犯案。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>香港立法会议员黄毓民前年七月涉嫌以玻璃杯掷向特首梁振英，被控普通袭击罪，案件周二（4月19日）开审。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_us_protest" target="bbc-mirror">南海争端：美国“抗议中国军机降落永暑礁”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>巴西总统罗塞夫表示，国会下院在表决中通过针对她的弹劾程序，她对此感到“愤慨”，可她“问心无愧”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_uk" target="bbc-mirror">英国外交官：南海仲裁有助中菲重启对话</a>
-</h2>
-<p>英国外交部东亚事务次官斯怀尔说，英国认为快将在海牙宣判的南海仲裁案是中国与菲律宾重启对话的机会。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
