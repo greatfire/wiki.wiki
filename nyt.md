@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19ivanka2/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人（下）</a>
+</h2>
+<p>虽然伊万卡对特朗普的支持坚定不移，但他成为共和党的领跑者并非没有给她带来负面影响。她努力地在女商人和特朗普宠爱和信任的女儿这两个角色之间，保持着平衡。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                阅读《在竞选和生意中，特朗普离不了的女人（上）》伊万卡追求一定程度的独立，去做模特的部分原因也是为了有自己的零用钱（“她有着完美的身材，”2003年特朗普跟霍华德·斯特恩(Howard Stern)谈...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160419/c19xp-columbus/" target="nyt-mirror">网络直播强奸，美国女孩面临重罪指控</a>
 </h2>
 <p>官员称，一位18岁少女目睹朋友被强奸时举起手机拍摄，并实时上传到Twitter的应用Periscope，获得很多人点赞。如定罪，她与施暴者面临40年以上的监禁。                THE ASSOCIATED PRESS                18岁的马里纳·洛尼纳在法庭上，她被控犯下绑架、强奸、性暴力以及纵容涉及未成年人的性事等罪行。                                    Franklin County Sheriff's Office, via Associated Press                    29岁的雷蒙德·盖茨。...</p>
@@ -141,12 +147,6 @@
 <p>继肯尼亚之后，马来西亚可能也将把数十名台湾人遣送至中国大陆。台湾官方表示关切。中国官媒报道，许多针对大陆的电话诈骗，主谋是台湾人。                Yin Gang/Xinhua News Agency, via Associated Press                周三，涉嫌参与电信欺诈的大陆人和台湾人（中间位置）抵达北京首都国际机场。                                    Ashley Pon/Getty Images                    台湾的外交部长林永乐表示，目前还不清楚北京是否在试图迫使身在马来西亚的多名嫌疑...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160418/tc18techtip/" target="nyt-mirror">如何不让你的手机“吃掉”太多流量？（英文）</a>
-</h2>
-<p>如何节省你每月的蜂窝数据流量？一些小技巧可以帮到你。不用蜂窝数据来上传照片和视频；使用手机网页版而非APP等，都能限制流量的消耗。（中文网欢迎读者试译本文。）                    The New York Times                    安卓版Chrome浏览器中的节省流量工具，可以将页面压缩成更小的数据进行加载。但谷歌警告称，使用该功能可能会导致与一些无线运营商服务有所冲突。                    摘要：如何节省你每月的蜂窝数据流量？一些小技巧可以帮到你。例如不用蜂窝数据来上传照片和视频；使用手机网页版，而不是会自动更新的APP等，都能有效...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
