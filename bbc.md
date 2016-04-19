@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化“运动</a>
+</h2>
+<p>在朝鲜劳动党代表大会前，该国禁止国人穿牛仔裤，打耳洞，似乎展开了一场西方潮流的取缔运动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_gove_uk_eu_war" target="bbc-mirror">英国欧盟公投：戈夫称英国留欧派把公众当小孩</a>
+</h2>
+<p>随着英国欧盟去留公投日期（6月23日）的临近，主张留在欧盟和主张脱离欧盟的两大阵营之间的唇枪舌战开始升级。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160419_press_review_china_english_education" target="bbc-mirror">英媒：公立学校加入大潮向中国推销英式教育</a>
 </h2>
 <p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_social_media_angry" target="bbc-mirror">中国常州学校新址“污染”事件引发网民热议</a>
 </h2>
 <p>常州外国语学校因选址紧邻“毒地”，导致数百名学生患病一事持续发酵。中国政府现已成立专门小组对这一事件进行相关调查处置。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_chinese_internet_celebrity_papi_censorship" target="bbc-mirror">中国网络红人Papi酱疑似遭“封杀”惹争议</a>
-</h2>
-<p>中国官方媒体报道，近期受到一定关注的网络红人Papi酱遭到封杀。报道援引监管部门说，该节目“必须经过整改，符合要求之后才能重新上线”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_ana_china_manufacturing_industry" target="bbc-mirror">观察：中国制造业的丧钟是否已经敲响？</a>
-</h2>
-<p>中国的制造业正在面临一个前所未有的危机，这点既让人担忧又令人兴奋。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
