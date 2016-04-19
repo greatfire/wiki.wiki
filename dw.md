@@ -60,7 +60,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔发生血腥恐袭爆炸</a>
 </h2>
