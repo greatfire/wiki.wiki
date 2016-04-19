@@ -116,13 +116,13 @@
 </h2>
 <p>前阿里巴巴顾问，邓肯·克拉克的新书《阿里巴巴：马云的商业帝国》本月在美国出版。从一个普通学生，到商业帝国的铸造者，也许没什么能够阻挡他重新塑造西方商业世界。                Jewel Samad/Agence France-Presse — Getty Images                2014年9月19日，马云在纽约证券交易所。                《阿里巴巴：马云的商业帝国》(Alibaba: The House That Jack Ma Built)。邓肯·克拉克(Duncan Clark)著。有插图。287页。Ecco/HarperCollins出版...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人（上）</a>
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18ecuador/" target="nyt-mirror">厄瓜多尔遭遇数十年来最强震，死伤惨重</a>
 </h2>
