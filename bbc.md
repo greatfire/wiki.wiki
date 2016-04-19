@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_shopping_mall_slide" target="bbc-mirror">上海商场巨型滑梯开放　民众担心设施安全</a>
+</h2>
+<p>上海一间商场建有一条高达19米、长约54米的巨型滑梯在周一（4月18日）开放。虽然巨型滑梯构想新奇，但现行政府条例没有正式规管这类建筑物，也引起民众对滑梯安全的疑虑。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hebei_truck_fight" target="bbc-mirror">河北上演“铲车大战” 疑为涉枪案件</a>
 </h2>
 <p>河北石家庄市近日上演现实版《变形金刚》，多辆铲车在马路中间开铲。当地政府称铲车当街混战系两家搅拌站纠纷所致，警方已介入调查。北京青年报称，“铲车大战”的其中一名伤者为枪伤，疑为一起涉枪案件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_abama_first_farewell_tour" target="bbc-mirror">奥巴马首期“告别访问”曝光　先中东后英德</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平开会强调规范干部配偶子女经商行为</a>
-</h2>
-<p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平强调规范干部配偶子女经商行为</a>
 </h2>
 <p>这是自震惊全球的“巴拿马文件”公布后，中国最高领导人首次谈及中国干部家属经商的话题。</p>
 <p>
