@@ -33,19 +33,19 @@
 </h2>
 <p>在朝鲜劳动党代表大会前，该国禁止国人穿牛仔裤，打耳洞，似乎展开了一场西方潮流的取缔运动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化”运动</a>
 </h2>
 <p>在朝鲜劳动党代表大会前，该国禁止国人穿牛仔裤，打耳洞，似乎展开了一场西方潮流的取缔运动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_gove_uk_eu_war" target="bbc-mirror">英国欧盟公投：戈夫称英国留欧派把公众当小孩</a>
 </h2>
 <p>随着英国欧盟去留公投日期（6月23日）的临近，主张留在欧盟和主张脱离欧盟的两大阵营之间的唇枪舌战开始升级。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160419_fooc_making_pesto_italy" target="bbc-mirror">记者来鸿：传统叫板现代--亮出你的捣蒜罐</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港人的快乐程度，恰似经济贫困的索马里，苦过政治动荡的利比亚，无论港府与社会各界都应该进行反思。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hongkong_chief_executive_assault_court" target="bbc-mirror">香港特首梁振英被掷玻璃杯案开审</a>
 </h2>
