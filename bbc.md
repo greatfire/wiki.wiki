@@ -51,7 +51,7 @@
 </h2>
 <p>澳大利亚副总理乔伊斯讽刺了好莱坞明星约翰尼·德普（也称：强尼·戴普）所作的道歉影片。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_tw_china_discuss_fraud_case" target="bbc-mirror">争议之中　台法务部将赴陆协商“第三地犯罪”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>阿富汗首都喀布尔发生恶性自杀炸弹袭击，至少造成28人死亡，329人受伤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_duterte_apologises_for_rape_remark" target="bbc-mirror">菲律宾总统候选人为不当强奸言论道歉</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>常州“中学污染事件”发生在常州地盘上，常州地方政府当然难辞其咎，发生这么大的污染事件，影响这么恶劣，应该追究相关责任人的责任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_russia_bastrykin" target="bbc-mirror">俄调查委员会主管促普京效法中国审查互联网</a>
 </h2>
