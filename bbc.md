@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_xi_china_internet_meeting" target="bbc-mirror">习近平主持网络工作会议 强调“包容和耐心”</a>
+</h2>
+<p>习近平要求领导干部要学会通过网络走群众路线，经常上网看看，了解群众所思所愿，收集好想法好建议，积极回应网民关切、解疑释惑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_depp_dog_video" target="bbc-mirror">“约翰尼·德普像是参加教父电影选角”</a>
 </h2>
 <p>澳大利亚副总理乔伊斯讽刺了好莱坞明星约翰尼·德普（也称：强尼·戴普）所作的道歉影片。</p>
@@ -44,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
 <p>布鲁塞尔钢铁会议结束，虽未能立即解决全球钢铁产能过剩引发市场冲击等问题，但也许开启了新的对话前景。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_world_kabul_suicide_attack" target="bbc-mirror">喀布尔发生恶性自杀袭击 死伤惨重</a>
+</h2>
+<p>阿富汗首都喀布尔发生恶性自杀炸弹袭击，至少造成28人死亡，329人受伤。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160419_hkreview_hkpeople_rich_not_happy" target="bbc-mirror">香港观察：香港，不要只问金钱回报</a>
-</h2>
-<p>香港人的快乐程度，恰似经济贫困的索马里，苦过政治动荡的利比亚，无论港府与社会各界都应该进行反思。</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hongkong_chief_executive_assault_court" target="bbc-mirror">香港特首梁振英被掷玻璃杯案开审</a>
-</h2>
-<p>香港立法会议员黄毓民前年七月涉嫌以玻璃杯掷向特首梁振英，被控普通袭击罪，案件周二（4月19日）开审。</p>
-<p>
-	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
