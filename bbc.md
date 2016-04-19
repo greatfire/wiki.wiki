@@ -21,7 +21,7 @@
 </h2>
 <p>震后第四天，BBC记者白洛宾来到熊本县一处小型超市附近， 看看在灾害过后，当地人是如何购物，以维持正常生活的。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_xi_china_internet_meeting" target="bbc-mirror">习近平主持网络工作会议 强调“包容和耐心”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>布鲁塞尔钢铁会议结束，虽未能立即解决全球钢铁产能过剩引发市场冲击等问题，但也许开启了新的对话前景。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_world_kabul_suicide_attack" target="bbc-mirror">喀布尔发生恶性自杀袭击 死伤惨重</a>
 </h2>
@@ -95,6 +95,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_iv_willylam_xi_speech_government_business" target="bbc-mirror">新闻分析：习近平谈干部子女经商重在“公关”</a>
+</h2>
+<p>中共推出干部子女经商管制试点。香港知名中国政治问题专家林和立认为，习近平出于维稳需要，不会对权钱利益网宣战。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160419_coc_changzhou_school_pollution" target="bbc-mirror">大家谈中国：常州“中学污染事件”岂能摆乌龙？</a>
 </h2>
 <p>常州“中学污染事件”发生在常州地盘上，常州地方政府当然难辞其咎，发生这么大的污染事件，影响这么恶劣，应该追究相关责任人的责任。</p>
@@ -130,12 +136,6 @@
 <p>风靡世界的意大利青酱传统上要用石钵木杵手工研磨，现代人多用电动工具省时省力。大师致力复兴古老工艺、彰显美食文化魅力。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_video_identity_taiwan_china" target="bbc-mirror">台湾人？中国人？宜兰一家这么说</a>
-</h2>
-<p>身份和身份认同仍是关乎每个人的话题。如果参杂了政治、宗教、文化和社会因素，这个话题就更复杂了。台湾这一家人怎么看？</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
