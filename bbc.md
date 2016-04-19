@@ -81,7 +81,7 @@
 </h2>
 <p>一名澳大利亚传教士杰奎琳·哈米尔在1989年达沃市监狱的骚乱中遭性侵谋杀。而身为当时市长的杜特蒂却做出不雅评论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_huangyu_deathpenalty" target="bbc-mirror">中国国家安全日之际 男子因间谍罪被判死刑</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>在朝鲜劳动党代表大会前，该国禁止国人穿牛仔裤，打耳洞，似乎展开了一场西方潮流的取缔运动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化”运动</a>
 </h2>
 <p>在朝鲜劳动党代表大会前，该国禁止国人穿牛仔裤，打耳洞，似乎展开了一场西方潮流的取缔运动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
