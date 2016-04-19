@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔发生血腥恐袭爆炸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）喀布尔市中心周二（４月１９日）发生一起严重爆炸事件，导致惨重人员伤亡。阿富汗总统贾尼对路透社作了通报。该国内政部一名发言人透露，爆炸发生在早晨时分，地点是喀布尔的一个繁忙市区。阿富汗新闻电视台TOLO News报道说，至少有２０人被炸死。阿富汗卫生部一名发言人表示，爆炸导致多人丧生，上者人数至少200，已有４３人被送往医院抢救。阿富汗国防部一名发言人称，爆炸发生在国防部附近，但声震全城。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19197564/19197562" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19197562_404,00.jpg" alt="Afghanistan Explosion in Kabul" title="安全人员加强戒备（2016.4.19）"></a>
+<p>安全人员加强戒备（2016.4.19）</p>
+</div> <p>
+极端伊斯兰组织塔利班宣布对此次爆炸袭击负责。塔利班发言人穆贾希德（Zabihullah Mujahid）称，塔利班成员成功进入了阿富汗情报机构建筑物内，实施了爆炸。阿富汗官方未证实这一说法。</p>
+<p>
+数月来，首都喀布尔以及阿富汗其余地区的安全状况恶化。一周前，塔利班宣布发动本年度春季攻势。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IY9q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：香港年轻组织涌现，我不悲观</a>
 </h2>
 <p>
@@ -52,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IY8h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国表态支持国际法庭仲裁南海案</a>
 </h2>
@@ -890,35 +912,6 @@ rechts
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
 
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXF4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸大赦政治犯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）缅甸总统吴廷觉（Htin Kyaw)在该国佛教新年第一天宣布大赦83名政治犯，以在新的一年里推动该国的民族和解。在新年演讲中，这位全国民主联盟（NLD）政治家还表达了释放更多政治犯的决心。他说："我们将继续努力，释放那些因政治议题而面对审讯的政治犯、活动人士和学生。"</p>
-<p>
-尚不清楚的是，此次获得大赦的囚犯是否真的都是政治犯。据来自亲属的消息，获得大赦的人中有5名2014年被判10年监禁的记者。他们先前曾报道过一个化学武器工厂的修建。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194026/19151526" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19151526_401,00.jpg" alt="Myanmar Vereidigung Regierung - Htin Kyaw & Thein Sein" title="3月30日，缅甸军政府统治结束后的首届民选政府宣誓就职"></a>
-<p>3月30日，缅甸军政府统治结束后的首届民选政府宣誓就职</p>
-</div> 
-<p>
-<b>估计仍有数百名政治犯在押</b></p>
-<p>
-据警方消息，自三月底新政府就任后，已有近200名政治活跃人士获释，其中包括数十名因参与学生抗议而被关押一年多的人。缅甸监狱目前还关押着多少活跃人士，外界尚不清楚。观察家估计仍有数百名活跃人士在狱中。</p>
-<p>
-吴廷觉总统是诺贝尔和平奖得主、民主领袖昂山素季的亲密助手。因缅甸宪法中的一个条款规定，亲人拥有外国籍者无资格担任总统，身为全国民主联盟主席的昂山素季不能担任总统。不过，除任外长外，昂山素季还任教育、电力及能源部部长，并担任"国务顾问"，是吴廷觉身后真正的掌权者。在被任命为"国务顾问"，昂山素季发表声明，宣布把释放所有政治犯作为政府的首要任务。在缅甸军政府的统治下，昂山素季被软禁家中长达15年。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
 </p>
