@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYBp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中钢铁争议持续</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一（4月18日）晚间，在布鲁塞尔举行的有关钢铁市场严峻形势的会议上，欧盟贸易专员玛姆斯托姆（Cecilia Malmström）对中国出口廉价钢铁产品表示不满。欧委会已针对中国实施一系列反倾销、反补贴措施。</p>
+<p>
+玛姆斯托姆在经合组织的这次会议上说，对许多企业而言，这是事关生死的时刻。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%A6%81%E6%B1%82%E7%BB%93%E6%9D%9F%E9%92%A2%E9%93%81%E4%B8%9A%E4%B8%8D%E5%85%AC%E5%B9%B3%E7%AB%9E%E4%BA%89/a-19192731" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟要求结束钢铁业“不公平”竞争</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲的钢铁危机令人担忧。价格下跌是导致这场危机的原因之一。欧盟委员会认为中国的“倾销”是导致危机的罪魁祸首。现在欧盟委员会正在努力寻求解决方案。
+(16.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9D%9E%E5%B8%B8%E8%81%94%E7%9B%9F%E6%AC%A7%E6%B4%B2%E9%92%A2%E9%93%81%E4%B8%9A%E9%9B%87%E4%B8%BB%E5%92%8C%E5%B7%A5%E4%BA%BA%E8%81%94%E6%89%8B%E6%95%B2%E8%AD%A6%E9%92%9F/a-19178042" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">非常联盟：欧洲钢铁业雇主和工人联手敲警钟</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>来自中国的倾销、欧洲生产标准的苛刻以及产能过剩，欧洲钢铁行业目前正深陷危机。为争取政界的支持，周一该行业的员工和雇主共同走上街头。 (11.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>北京驳斥指责</p>
+<p>
+但中国贸易部副部长张骥驳斥这样的指责。他说，中国出口的钢铁产品仅占总产量的14%。钢铁市场上供过于求的主要原因在于经济增长趋缓。</p>
+<p>
+今年2月，中国宣布计划裁减钢铁煤炭行业约180万个就业岗位。</p>
+<p>
+2015年，欧洲钢铁工业约有32.8万名员工。此外，钢铁行业也是汽车等工业重要的供货商。经合组织宣布，今年将再度举行会议，就钢铁市场困难形势举行磋商。</p>
+<p>
+<b>欧委会"反思"国家补贴</b></p>
+<p>
+在钢铁行业国家补贴的争议上，欧盟内部市场专员别恩科夫斯卡（Elzbieta Bienkowska）发出信号，欧委会可能作出让步。她向《法兰克福汇报》表示："我们必须讨论，在如何判断国家补贴的问题上采取更灵活的态度。"</p>
+<p>
+根据目前的规定，欧委会必须拒绝成员国为本国企业提供补贴。别恩科夫斯卡认为，鉴于钢铁行业的困难形势，欧委会至少应当反思这一做法。她说，欧盟必须商讨继续为该行业减负，"也包括碳排放交易的负担"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IY3x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧佩克行将就木？</a>
 </h2>
 <p>
@@ -883,39 +939,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港特首之女行李事件引发抗议</a>
-</h2>
-<p>
-<p>
-上千人在香港举行示威集会， 抗议特首女儿涉嫌违反机场有关行李的规定。这是受北京支持的梁振英出任香港特首以来，又一度引发争议。目前他的民意支持率越来越低。</p>
-<p>
-抗议者当中包括空勤人员，飞行员以及民权活跃人士。示威活动在香港机场的抵港大厅举行，示威者指责梁振英家人获得了特殊照顾。</p>
-<p>
-示威者称，梁振英女儿梁颂昕3月底在机场离境时将手提行李遗留在机场禁区外，香港机管局最后容许将行李送入禁区。而据香港当地媒体称，行李被送入禁区前，梁振英曾致电机场官员。梁振英本人承认曾打过电话，但否认曾对有关官员施压。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194438/18050520" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18050520_404,00.jpg" alt="Hongkong Protestmarsch 09.11.2014" title="梁振英上任以来已引发多次抗议"></a>
-<p>梁振英上任以来已引发多次抗议</p>
-</div> <p>
-抗议者称，梁振英此举属于滥用职权，并对航空安全造成威胁。</p>
-<p>
-香港空乘人员联合会成员，也是本次示威活动组织者的一位吴姓女士对法新社表示："我们坚决反对特权。我们对此次事件非常愤怒。我们决不会保持沉默。"</p>
-<p>
-示威者的横幅上写着"在机场安全问题上决不容许有任何妥协。""飞行安全必须百分之百。"历时三个小时的示威活动最后以示威者绕行机场一周结束。很多旅行者用智能手机拍摄下了示威的场面。</p>
-<p>
-香港主权1997年在"一国两制"原则下从英国移交中国。中方承诺，香港的自由五十年不变。但近来越来越多的人担心，由于北京的幕后操控，香港的自由度已经在受到影响。</p>
-<p>
-一名机场发言人表示，梁振英女儿的行李受到了常规安检，飞行安全并没有受到影响。</p>
-<p>
-同1997年以后的历届香港领导人一样，梁振英也是通过一个亲北京精英占据多数的委员会选举产生的。梁出任特首后，不断引发各种争议。比如2012年的豪宅争议以及2014年有关就任前收取澳大利亚巨额酬金的问题。梁振英本人对各类指控一律予以坚决否认。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

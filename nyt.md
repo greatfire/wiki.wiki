@@ -44,13 +44,13 @@
 </h2>
 <p>中俄边境的贸易织出一条横跨欧亚的道路，至今影响周边人民的生活。但友谊有时会毁于暴力，通常是两个大国之间的摩擦不可避免的产物。一次，这种摩擦差点引发世界末日。                Davide Monteleone                两名哥萨克人骑着马在马在莫格席洛夫卡附近，这是一座拉左地区的村庄。阿穆尔河（中文称黑龙江）和乌苏里江在这里形成了中国黑龙江省最东北部的边境。更多图片请浏览(http://www.chinafile.com/multimedia/photo-gallery/peoples-friendship)。作品是“中国边境”(China Borderlan...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160419/c19chinaproperty/" target="nyt-mirror">中国楼市反弹暴露深层经济风险</a>
 </h2>
 <p>周一公布的政府数字显示，中国一线城市房价大幅上扬，对日见放缓的经济增长来说，是一种推动力。但房价畸高也暴露了中国经济“双轨”发展的风险。                Qilai Shen/Bloomberg                上海嘉定区的住宅。中国最大的城市的新建住房房价正在急剧上涨。                香港——中国的发展放缓已给全球经济蒙上一层阴影，也让世界各地的投资者担忧。发展放缓的部分原因是国内重要的房地产市场的深度萧条。现在，随着起重机重返某些城市的建设工地，一些最好地段的房地产销售处也重新充满了要购房的客户，房地产的萧条看似有所缓解。据官方周一公布的数据，中...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160419/c19trade/" target="nyt-mirror">中国铝出口激增，美国工会请愿要求提高关税</a>
 </h2>

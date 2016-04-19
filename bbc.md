@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_us_protest" target="bbc-mirror">南海争端：美国“抗议中国军机降落永暑礁”</a>
+</h2>
+<p>据报道，美国国防部不满中国派遣军机到南海争议水域内的永暑礁上接载患病工人，并已提出抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_foreign_minister_visit_china" target="bbc-mirror">朝鲜外相李洙墉赴纽约之前“到访中国”</a>
 </h2>
 <p>韩联社说，李洙墉当天出现在北京的首都国际机场，有人看见他迅速走出机场后坐上了属于朝鲜驻华大使的一辆汽车。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔强烈地震：死亡人数升至413人</a>
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_1965_sukharto_chinese" target="bbc-mirror">印尼讨论50年前的屠杀 反华仍是敏感话题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_vid_china_parents_protests" target="bbc-mirror">老无所依 中国“失独父母”的生活困境</a>
 </h2>
 <p>周一，数百位“失独父母”在北京聚集示威，向政府索要养老补贴。在失去了唯一子女后，这些日渐年长的父母无法继续生育，面临无人养老的生活困境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_military_plane_south_china_sea" target="bbc-mirror">美国增加对菲律宾军事援助监控南海</a>
-</h2>
-<p>美国驻菲律宾大使菲利普·戈德堡周一（4月18日）表示，华盛顿将向马尼拉提供价值4200万美元的传感器、雷达和通讯设备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
