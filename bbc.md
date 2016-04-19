@@ -21,7 +21,13 @@
 </h2>
 <p>《央视新闻》报道指出，黄宇因末位淘汰制被解职。由于心怀不满，他自2002年起向境外间谍机关出卖国家机密长达9年时间，期间还利用妻子及姐夫犯案。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_us_elections_newyork_primaries" target="bbc-mirror">美国大选：纽约州初选候选人力举地区关系</a>
+</h2>
+<p>美国民主党和共和党周二（19日）在纽约举行初选，两党角逐总统提名的各候选人力争这个重要地区的支持。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160419_coc_changzhou_school_pollution" target="bbc-mirror">大家谈中国：常州“中学污染事件”岂能摆乌龙？</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>风靡世界的意大利青酱传统上要用石钵木杵手工研磨，现代人多用电动工具省时省力。大师致力复兴古老工艺、彰显美食文化魅力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_video_identity_taiwan_china" target="bbc-mirror">台湾人？中国人？宜兰一家这么说</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>据报道，美国国防部不满中国派遣军机到南海争议水域内的永暑礁上接载患病工人，并已提出抗议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_foreign_minister_visit_china" target="bbc-mirror">朝鲜外相李洙墉赴纽约之前“到访中国”</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔强烈地震：死亡人数升至413人</a>
-</h2>
-<p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
