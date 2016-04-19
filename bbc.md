@@ -39,7 +39,7 @@
 </h2>
 <p>巴西总统罗塞夫表示，国会下院在表决中通过针对她的弹劾程序，她对此感到“愤慨”，可她“问心无愧”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_uk" target="bbc-mirror">英国外交官：南海仲裁有助中菲重启对话</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>一些幸存者告诉BBC说，翻船使得数百名移民在穿越地中海时被淹死。这一数字至今并未得到官方确认。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160418_science_working_hours" target="bbc-mirror">人过四十每周工作三天“状态最佳”</a>
 </h2>
