@@ -32,7 +32,7 @@
 </h2>
 <p>中俄边境的贸易织出一条横跨欧亚的道路，至今影响周边人民的生活。但友谊有时会毁于暴力，通常是两个大国之间的摩擦不可避免的产物。一次，这种摩擦差点引发世界末日。                Davide Monteleone                两名哥萨克人骑着马在马在莫格席洛夫卡附近，这是一座拉左地区的村庄。阿穆尔河（中文称黑龙江）和乌苏里江在这里形成了中国黑龙江省最东北部的边境。更多图片请浏览(http://www.chinafile.com/multimedia/photo-gallery/peoples-friendship)。作品是“中国边境”(China Borderlan...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160419/c19chinaproperty/" target="nyt-mirror">中国楼市反弹暴露深层经济风险</a>
 </h2>

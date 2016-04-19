@@ -63,7 +63,7 @@
 </h2>
 <p>中国官方媒体报道，近期受到一定关注的网络红人Papi酱遭到封杀。报道援引监管部门说，该节目“必须经过整改，符合要求之后才能重新上线”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_ana_china_manufacturing_industry" target="bbc-mirror">观察：中国制造业的丧钟是否已经敲响？</a>
 </h2>
