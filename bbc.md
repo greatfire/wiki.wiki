@@ -21,7 +21,7 @@
 </h2>
 <p>虽然现年84岁的劳尔·卡斯特罗将在2018年离开古巴总统的职位，但是古共中央第一书记被认为和总统的权力一样大。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_swiss_muslim_shakehands" target="bbc-mirror">瑞士穆斯林男孩拒与女教师握手引发争议</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>有专家预测，朝鲜可能很快进行第五次核试验，也许会把核试时间选择在5月份的党代会召开之前。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_vid_japan_earthquake_shopping" target="bbc-mirror">地震过后　日本民众怎样购物维持生活？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国民主党和共和党周二（19日）在纽约举行初选，两党角逐总统提名的各候选人力争这个重要地区的支持。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_iv_willylam_xi_speech_government_business" target="bbc-mirror">新闻分析：习近平谈干部子女经商重在“公关”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>常州“中学污染事件”发生在常州地盘上，常州地方政府当然难辞其咎，发生这么大的污染事件，影响这么恶劣，应该追究相关责任人的责任。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_russia_bastrykin" target="bbc-mirror">俄调查委员会主管促普京效法中国审查互联网</a>
 </h2>
