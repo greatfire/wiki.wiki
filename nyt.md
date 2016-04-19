@@ -32,13 +32,13 @@
 </h2>
 <p>美联社获普利策公共服务新闻奖；《纽约时报》获得突发新闻摄影和国际报道两个奖项。百老汇音乐剧《汉密尔顿》获得戏剧奖。                Tyler Hicks/The New York Times                                今年，普利策新闻奖迎来了100周年，周一公布的获奖名单显示出媒体业经历的巨大变革。其中，仅成立17个月的网络媒体The Marshall Project与另一家数字媒体ProPublica合作的报道获得了释义性报道奖。《纽约时报》(The New York Times)获得突发新闻摄影和国际新闻两个奖项。以下是完整获奖名单：公共...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulitzers/" target="nyt-mirror">《纽约时报》获两项普利策奖，大奖归属美联社</a>
 </h2>
 <p>时报共有10项作品入围，讲述阿富汗妇女困苦处境的报道获国际报道奖；与汤森路透分享突发新闻摄影奖。公共服务奖被授予美联社的东南亚渔业奴役劳工报道。                Sergey Ponomarev for The New York Times                2015年11月16日。移民乘坐一艘土耳其船只抵达希腊莱斯沃斯岛斯卡拉村附近。                 周一，美联社的一个系列报道获得了普利策公共服务奖。报道揭露了东南亚渔业贸易中的奴役和虐待惨况，促使2000名被囚禁者获得释放，令一个作为美国重要海鲜供应源的行业开展广泛改革。今年是普利策奖一百周年，哥伦...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/c19artsbeat-chinarealitytv/" target="nyt-mirror">政府态度逆转，官方叫停《爸爸去哪儿》</a>
 </h2>
