@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第100届普利策奖颁发</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）南加州大学副教授阮越清（Viet Thanh Nguyen）的处女作《同情者》<b>（</b>The Sympathizer<b>）</b>以越战为题材。普利策奖管理人普赖德（Mike Pride）在宣布获奖人名单时指出，这部间谍惊怵小说讲述了有双重人格、生活在两个国度的一名男人的故事。</p>
+<p>
+1975年，阮越清随父母以难民身份从越南来到美国。</p>
+<p>
+<b>因对奴工的调查获奖</b></p>
+<p>
+普利策奖根据报业巨子约瑟夫·普利策（Joseph Pulitzer）的遗愿设立于1917年，近几十年来声誉日隆，被视为全球地位最高的新闻奖。授奖范围包括媒体，也包括、戏剧、小说等艺术工作，以及知识性图书。今年是普利策奖满100届。</p>
+<p>
+美国多家主流传媒成为本届普利策奖大赢家。</p>
+<p>
+美联社因对东南亚的一个渔业作坊内奴工的调查获普利策"公共服务奖"。获奖人是4名记者，他们在18个月时间里调查记录了印尼等东南亚国家海鲜食品业的有损于人类尊严的劳动条件。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19198389/19197241" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19197241_404,00.jpg" alt="2016 Pulitzer Preis Lin-Manuel Miranda " title="普利策戏剧奖得主米兰达"></a>
+<p>普利策戏剧奖得主米兰达</p>
+</div> <p>
+美联社记者们揭露了当事国渔业内普遍存在的奴工现象，跟踪调查了从捕捞到销售的整个过程，使相关企业受到压力。有一次，为确切搞清楚涉事船只的名字，记者们藏身于一辆货车内整整4天。他们的采访报道问世后，影响巨大，导致2000多名奴工重获自由，多名嫌犯被捕，价值数百万美元的货物被没收，并引发东南亚多国渔业的全面改革。</p>
+<p>
+《洛杉矶时报》获突发报道奖。该报报道了两名涉嫌伊斯兰国极端分子在加州圣贝尔纳迪诺郡（San Bernardino）圣诞节活动上的杀人抢劫事件。《纽约时报》因其有关阿富汗女性的文章和反映难民的摄影作品而获奖。《波士顿环球报》、《纽约客》以及佛罗里达《坦帕湾时报》也分别得奖。</p>
+<p>
+<b>评审作品</b><b>3000</b><b>件</b></p>
+<p>
+本年度最佳戏剧奖授予音乐剧《汉密尔顿》。这是一部以首位美国财长亚历山大·汉密尔顿（Alexander Hamilton）为主人公的嘻哈传奇作品，作者是米兰达（Lin-Manuel Miranda）。</p>
+<p>
+普利策奖目前共21项。申请作品今年近3000件，其中涉及新闻业的约1200件。评委会由美国记者和出版人组成。评委会并不评审所有媒体作品，而是只评审提交申请作品。</p>
+<p>
+本年度获奖人各得奖金１万美元。</p>
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYGy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德警方逮捕多名极右翼恐怖嫌疑人</a>
 </h2>
 <p>
@@ -903,36 +943,6 @@ McClatchy在线版的报道也称，克林顿夫妇与冯赛卡公司并无直�
 厄瓜多尔位于所谓的太平洋火山圈上，大陆和海洋板块在这里相遇，因此经常发生地震。美国地震监控部门称，周六晚间纳斯卡板块冲挤南美板块引发了本次地震。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXT1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两高：官员贪贿300万以上可面临死刑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据官媒新华社报道，周一（4月18日）中国两高--最高人民法院和最高人民检察院公布了一份最新司法解释，公布官员贪污、受贿的定罪量刑标准，并明确对上述两罪做出的死刑、死缓及终身监禁判决的适用原则。</p>
-<p>
-其中规定贪污受贿若"数额特别巨大"即300万元以上，可被判处死刑立即执行。将"数额较大"的标准由5000元调至3万元。其中还规定"数额巨大"的标准为20万以上，300万以内。</p>
-<p>
-两高的司法解释中还规定，对"数额特别巨大"可判处死刑立即执行者，但若同时具有法定从宽等处罚情节，可缓刑期两年执行。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19194891/15790712" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15790712_401,00.jpg" alt="Symbolbild Geldwäsche"></a>
-
-</div> <p>
-三年前，中国国家主席习近平提出"老虎苍蝇一起打"的反腐运动。许多分析人士预计，中共表面上是在反腐问题上不分官员大小，而且持续时间长，但实际上尤其针对更高层官员。</p>
-<p>
-在过去的一些重大反腐案中，死缓在中国经常被改判为终身监禁。例如：去年10月，解放军总后勤部原副部长谷俊山因犯贪污、受贿等罪行被军事法院判处死刑，缓期两年执行。2013年7月，北京市第二中级人民法院对原铁道部部长刘志军受贿、滥用职权案作出一审宣判，对刘志军以受贿罪判处死刑，缓期二年执行。去年10月，福建省委副书记、省长苏树林涉嫌严重违纪，正在接受组织调查。2013年9月，前政治局委员、中共重庆市委书记薄熙来因受贿、贪污、滥用职权罪被判处终身监禁。</p>
-<p>
-两高还表示，周一公布的司法解释将于公布之日起立即执行。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>

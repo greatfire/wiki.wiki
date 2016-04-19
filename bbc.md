@@ -75,7 +75,7 @@
 </h2>
 <p>香港立法会议员黄毓民前年七月涉嫌以玻璃杯掷向特首梁振英，被控普通袭击罪，案件周二（4月19日）开审。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_us_protest" target="bbc-mirror">南海争端：美国“抗议中国军机降落永暑礁”</a>
 </h2>
