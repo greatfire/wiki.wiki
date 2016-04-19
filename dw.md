@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IY8h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国表态支持国际法庭仲裁南海案</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%9C%BA%E9%A6%96%E6%AC%A1%E9%99%8D%E8%90%BD%E4%BA%89%E8%AE%AE%E4%BA%BA%E5%B7%A5%E5%B2%9B%E6%B0%B8%E6%9A%91%E7%A4%81/a-19195182" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国军机首次降落争议人工岛永暑礁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年年底建成的永暑礁机场周日迎来中国的首架军机。中国国防部说，此举旨在抢救生命垂危的岛上工人。 (18.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E9%98%B2%E9%95%BF%E7%99%BB%E8%88%AA%E6%AF%8D%E6%B8%B8%E5%BC%8B%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7/a-19191153" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美防长登航母游弋南中国海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周五（4月15日），美国国防部长卡特登上了在南中国海航行的美国航母。同一天，中国国防部发布消息称，中央军委副主席范长龙最近赴南沙群岛相关岛礁视察。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E7%9A%84%E5%B9%B3%E8%A1%A1%E4%B9%8B%E6%9C%AF/a-19185102" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：澳大利亚的平衡之术</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚总理特恩布尔带领千人代表团展开在中国八个城市的访问之旅。德国之声专栏作者泽林认为，对于澳大利亚来说，中国变得越来越重要，尤其与美国相比。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%9B%A0%E6%B5%B7%E6%B4%8B%E5%AE%89%E4%BF%9D%E5%A3%B0%E6%98%8E%E5%8F%AC%E8%A7%81%E6%97%A5%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF/a-19179885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京因《海洋安保声明》召见日驻华大使</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国外交部因七国集团外长会议发表《海洋安保声明》而召见了日本驻华大使以及其他6国的驻华公使。此前中国外交部发言人已对该声明表示了不满。 (12.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）北京称，海牙永久仲裁法庭在此案上没有司法管辖权。菲律宾于2013年向仲裁庭提交了诉状。预计今年年中将作出裁决。</p>
+<p>
+英国外交部次官斯怀尔（Hugo Swire）4月18日向一家华盛顿智库表示，中国的强硬行动导致南中国海紧张情势加剧。他说，仲裁庭作出的任何判决都对双方有约束力，但这也可以成为中菲重新对话的契机。</p>
+<p>
+斯怀尔在"战略与国际研究中心"表示，英国将与美国及更广泛的国际社会站在同一立场上，对相关裁决作出回应。</p>
+<p>
+斯怀尔同时驳斥有关英国不愿挑战北京、因为希望获得中国投资的说法。他说，伦敦将"继续为支持规则、反对压制而响亮发声"。</p>
+<p>
+去年10月中国国家主席习近平访英期间，两国签署超过300亿英镑的商业协定，包括中国投资英格兰核电站的计划。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IY3v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平提议规范干部家属经商行为</a>
 </h2>
 <p>
@@ -841,45 +909,6 @@ rechts
 <p>
 现任德国自民党主席克里斯蒂安·林德内尔（Chrisian Lindner)在接受报章采访时表示："在当前难民潮引发的种种讨论中，我们缺少就是一位像汉斯·迪特里希·根舍这样的政治家。""他平易近人，因此对于我们自民党来说，根舍是一位父亲般的良师益友，直到生命最后一刻，他都在关注着自民党的发展。最近一次州议会选举当天，根舍就和我通过电话，心情也非常之好。"</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXD9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔发生强震 部分地区戒严</a>
-</h2>
-<p>
-<p>
-厄瓜多尔副总统戈拉斯（Jorge Glas）宣布，强烈地震发生后，目前死亡人数已经攀升至77人。他同时表示，为了维护公共秩序，当局已派出数千名士兵。马纳比已经发生骚乱，受灾最严重的六个地区，目前已经宣布进入戒严状态。</p>
-<p>
-全境大部地区灾情严重</p>
-<p>
-本次地震强度为里氏7.8级，是该国近几十年来最严重的一次地震。震中位于该国西北部海岸线附近，距离地表20公里。方圆数百公里内的大部分城市均有震感。据《电讯报》报道，在埃丝美拉达市，共有71座房屋倒塌，32人受伤。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193907/19193770" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19193770_401,00.jpg" alt="Ecuador Erdbeben - Schäden in Guayaquil" title="瓜亚奎尔市受损也相当严重"></a>
-<p>瓜亚奎尔市受损也相当严重</p>
-</div> 
-<p>
-首都基多也受到地震影响，居民纷纷逃往空旷地带，部分地区供电和电话通讯中断。</p>
-<p>
-担心海啸发生</p>
-<p>
-总统克雷亚（Rafael Correa)通过推特呼吁民众振作起来。地震发生时，克雷亚正在欧洲访问。他表示，鉴于有发生海啸的危险，沿海居民应向内地转移。太平洋海啸预警中心此前曾对太平洋沿岸十几个国家发出海啸警报，稍后又撤回了警报。不过对厄瓜多尔的警报依然有效。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19193907/19193723" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19193723_401,00.jpg" alt="Ecuador Erdbeben - Schutzsuchende in Quito" title="首都基多居民在街道上避震"></a>
-<p>首都基多居民在街道上避震</p>
-</div> 
-<p>
-厄瓜多尔位于所谓的太平洋火山圈上，这一火山圈包括大约450个活火山，火山圈总长四万公里，形状类似马鞍铁。不同地球板块在这一地区相遇。而地块运动则经常引发火山爆发，地震以及海啸。</p>
-<p>
-<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
