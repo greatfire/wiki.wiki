@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾变天将至 两岸关系走下坡？</a>
+</h2>
+<p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_us_elections_newyork_primaries" target="bbc-mirror">美国大选：纽约州初选候选人力举地区关系</a>
 </h2>
 <p>美国民主党和共和党周二（19日）在纽约举行初选，两党角逐总统提名的各候选人力争这个重要地区的支持。</p>
@@ -123,19 +129,13 @@
 </h2>
 <p>巴西总统罗塞夫表示，国会下院在表决中通过针对她的弹劾程序，她对此感到“愤慨”，可她“问心无愧”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_south_china_sea_uk" target="bbc-mirror">英国外交官：南海仲裁有助中菲重启对话</a>
 </h2>
 <p>英国外交部东亚事务次官斯怀尔说，英国认为快将在海牙宣判的南海仲裁案是中国与菲律宾重启对话的机会。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔地震：死亡人数升至413人</a>
-</h2>
-<p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
