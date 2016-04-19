@@ -63,7 +63,7 @@
 </h2>
 <p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160419_hkreview_hkpeople_rich_not_happy" target="bbc-mirror">香港观察：香港，不要只问金钱回报</a>
 </h2>
