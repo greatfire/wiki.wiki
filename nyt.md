@@ -32,13 +32,19 @@
 </h2>
 <p>美联社获普利策公共服务新闻奖；《纽约时报》获得突发新闻摄影和国际报道两个奖项。百老汇音乐剧《汉密尔顿》获得戏剧奖。                Tyler Hicks/The New York Times                                今年，普利策新闻奖迎来了100周年，周一公布的获奖名单显示出媒体业经历的巨大变革。其中，仅成立17个月的网络媒体The Marshall Project与另一家数字媒体ProPublica合作的报道获得了释义性报道奖。《纽约时报》(The New York Times)获得突发新闻摄影和国际新闻两个奖项。以下是完整获奖名单：公共...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulitzers/" target="nyt-mirror">《纽约时报》获两项普利策奖，大奖归属美联社</a>
 </h2>
 <p>时报共有10项作品入围，讲述阿富汗妇女困苦处境的报道获国际报道奖；与汤森路透分享突发新闻摄影奖。公共服务奖被授予美联社的东南亚渔业奴役劳工报道。                Sergey Ponomarev for The New York Times                2015年11月16日。移民乘坐一艘土耳其船只抵达希腊莱斯沃斯岛斯卡拉村附近。                 周一，美联社的一个系列报道获得了普利策公共服务奖。报道揭露了东南亚渔业贸易中的奴役和虐待惨况，促使2000名被囚禁者获得释放，令一个作为美国重要海鲜供应源的行业开展广泛改革。今年是普利策奖一百周年，哥伦...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160419/c19afghanistan/" target="nyt-mirror">喀布尔自杀式爆炸数十人死亡</a>
+</h2>
+<p>塔利班武装分子声称制造了这起汽车炸弹袭击。袭击发生在喀布尔市中心人流稠密地段。城市袭击已经成为叛乱分子惯用的手段，帮助他们制造混乱，为他们带来媒体关注。                Wakil Kohsar/Agence France-Presse — Getty Images                喀布尔周二发生炸弹袭击之后，一名伤者接受抢救。                                    Massoud Hossaini/Associated Press                    阿富汗安全部队在周二袭击事件现场。               ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/cc19sino-russian/" target="nyt-mirror">中俄友谊隐瞒的历史真相</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18armsrace/" target="nyt-mirror">冷战阴云重现？美俄中掀起新一轮核军备竞赛</a>
 </h2>
 <p>三国正积极发展新一代小型的、毁灭性更小的核武器，可能导致冷战时期的军备竞赛重现，打破全球核平衡。美国倡导“核武器现代化”或成中俄扩充军力的借口。                Kirill Kudryavsev/Agence France-Presse — Getty Images                去年5月，一发可承载4个小型核弹头的俄国洲际弹道导弹在莫斯科红场的阅兵式上亮相。                                    Dino Vournas/Sandia National Laboratories                    武器专家在查...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160418/c18insider-cooper/" target="nyt-mirror">时报记者手记：南海六日和最大的威胁</a>
-</h2>
-<p>时报记者海琳·库珀讲述了她在南海上六天的随军采访经历。在美军切斯劳维尔号巡洋舰上，让她不安和痛苦的并非来自中国的鱼雷，而是在巨浪汹涌的海面上强烈的晕船反应。                Bryan Denton for The New York Times                海军中尉马修·斯密特(Lt. Cmdr. Matthew Smidt)在切斯劳维尔号巡洋舰于南海巡航期间，观察一艘中国护卫舰。                                    Lauren Cole                    海琳·库珀在切斯劳维尔号上，平静的海面之后变得巨浪...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
