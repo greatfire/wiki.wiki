@@ -23,15 +23,33 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化”运动</a>
+</h2>
+<p>在朝鲜劳动党代表大会前，该国禁止国人穿牛仔裤，打耳洞，似乎展开了一场西方潮流的取缔运动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160419_gove_uk_eu_war" target="bbc-mirror">英国欧盟公投：戈夫称英国留欧派把公众当小孩</a>
 </h2>
 <p>随着英国欧盟去留公投日期（6月23日）的临近，主张留在欧盟和主张脱离欧盟的两大阵营之间的唇枪舌战开始升级。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160419_fooc_making_pesto_italy" target="bbc-mirror">记者来鸿：传统叫板现代--亮出你的捣蒜罐</a>
+</h2>
+<p>风靡世界的意大利青酱传统上要用石钵木杵手工研磨，现代人多用电动工具省时省力。大师致力复兴古老工艺、彰显美食文化魅力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160419_press_review_china_english_education" target="bbc-mirror">英媒：公立学校加入大潮向中国推销英式教育</a>
 </h2>
 <p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160419_hkreview_hkpeople_rich_not_happy" target="bbc-mirror">香港观察：香港，不要只问金钱回报</a>
+</h2>
+<p>香港人的快乐程度，恰似经济贫困的索马里，苦过政治动荡的利比亚，无论港府与社会各界都应该进行反思。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -51,7 +69,7 @@
 </h2>
 <p>韩联社说，李洙墉当天出现在北京的首都国际机场，有人看见他迅速走出机场后坐上了属于朝鲜驻华大使的一辆汽车。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_shopping_mall_slide" target="bbc-mirror">上海商场巨型滑梯开放　民众担心设施安全</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_quake_economyclass_pg" target="bbc-mirror">日本九州岛地震：灾民出现经济舱综合症</a>
 </h2>
 <p>来自日本熊本的报道说，由于灾民蜗居在汽车中过夜，导致数名灾民出现所谓的经济舱综合症。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_quake_deaths" target="bbc-mirror">厄瓜多尔强烈地震死亡人数上升到350</a>
-</h2>
-<p>厄瓜多尔周末发生强烈地震，政府说死亡人数已经上升到350。救援者和受害者家属在瓦砾中奋力寻找幸存者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_world_australian_election" target="bbc-mirror">澳大利亚总理特恩布尔计划提前举行大选</a>
-</h2>
-<p>在澳大利亚联邦上议院否决了针对监督建筑行业工会的立法后，澳大利亚将有可能在7月2日提前举行大选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_china_social_media_angry" target="bbc-mirror">中国常州学校新址“污染”事件引发网民热议</a>
-</h2>
-<p>常州外国语学校因选址紧邻“毒地”，导致数百名学生患病一事持续发酵。中国政府现已成立专门小组对这一事件进行相关调查处置。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
