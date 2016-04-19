@@ -21,7 +21,7 @@
 </h2>
 <p>震后第四天，BBC记者白洛宾来到熊本县一处小型超市附近， 看看在灾害过后，当地人是如何购物，以维持正常生活的。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_xi_china_internet_meeting" target="bbc-mirror">习近平主持网络工作会议 强调“包容和耐心”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾变天将至 两岸关系走下坡？</a>
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_us_elections_newyork_primaries" target="bbc-mirror">美国大选：纽约州初选候选人力举地区关系</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>身份和身份认同仍是关乎每个人的话题。如果参杂了政治、宗教、文化和社会因素，这个话题就更复杂了。台湾这一家人怎么看？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
