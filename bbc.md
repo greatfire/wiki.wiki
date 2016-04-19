@@ -57,19 +57,19 @@
 </h2>
 <p>台湾法务部将于20日正式派遣10人访问团前往北京，就“肯尼亚”案爆发以来的两岸司法互助上的争议进行讨论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡真能体验吗？</a>
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡能体验吗？</a>
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>一名澳大利亚传教士杰奎琳·哈米尔在1989年达沃市监狱的骚乱中遭性侵谋杀。而身为当时市长的杜特蒂却做出不雅评论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_huangyu_deathpenalty" target="bbc-mirror">中国国家安全日之际 男子因间谍罪被判死刑</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>俄罗斯调查委员会主管亚历山大·巴斯特雷金敦促俄罗斯效法中国审查互联网，拦截外国媒体进入，以作为“信息战争的有效屏障。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化“运动</a>
 </h2>
