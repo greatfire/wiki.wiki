@@ -87,7 +87,7 @@
 </h2>
 <p>美国驻菲律宾大使菲利普·戈德堡周一（4月18日）表示，华盛顿将向马尼拉提供价值4200万美元的传感器、雷达和通讯设备。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_panama_papers_xi_jinping_business_regulation" target="bbc-mirror">习近平开会强调规范干部配偶子女经商行为</a>
 </h2>
