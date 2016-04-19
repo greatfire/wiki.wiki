@@ -21,7 +21,7 @@
 </h2>
 <p>常州“中学污染事件”发生在常州地盘上，常州地方政府当然难辞其咎，发生这么大的污染事件，影响这么恶劣，应该追究相关责任人的责任。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_russia_bastrykin" target="bbc-mirror">俄调查委员会主管促普京效法中国审查互联网</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>河北石家庄市近日上演现实版《变形金刚》，多辆铲车在马路中间开铲。当地政府称铲车当街混战系两家搅拌站纠纷所致，警方已介入调查。北京青年报称，“铲车大战”的其中一名伤者为枪伤，疑为一起涉枪案件。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_abama_first_farewell_tour" target="bbc-mirror">奥巴马首期“告别访问”曝光　先中东后英德</a>
 </h2>
