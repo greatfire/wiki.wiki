@@ -33,7 +33,7 @@
 </h2>
 <p>经济学研究人员发现，年龄超过40岁的工薪族如果每周工作三天的话，他们的工作将处于最佳状态。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_japan_quake_economyclass_pg" target="bbc-mirror">日本九州岛地震：灾民出现经济舱综合症</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>俄国总统府发言人佩斯科夫说，因为他继承了父亲留下来的大笔遗产，所以他2015年的收入超过了总统普京。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_vid_china_parents_protests" target="bbc-mirror">老无所依 中国“失独父母”的生活困境</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在抗议者试图冲入会场的情况之下，印尼官方首次举行了研讨会，军方和当年事件的生还者面对面讨论1965年开始的反华屠杀。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_john_barnes_china_football_subtitled" target="bbc-mirror">视频：英格兰名宿巴恩斯谈中国足球（字幕版）</a>
 </h2>
