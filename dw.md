@@ -66,7 +66,7 @@
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约州初选为何如此关键？</a>
 </h2>
@@ -135,7 +135,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第100届普利策奖颁发</a>
 </h2>
