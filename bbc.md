@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚副总理乔伊斯讽刺了好莱坞明星约翰尼·德普（也称：强尼·戴普）所作的道歉影片。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160419_hkreview_hkpeople_rich_not_happy" target="bbc-mirror">香港观察：香港，不要只问金钱回报</a>
 </h2>
