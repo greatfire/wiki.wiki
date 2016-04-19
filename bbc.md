@@ -33,7 +33,7 @@
 </h2>
 <p>上海一间商场建有一条高达19米、长约54米的巨型滑梯在周一（4月18日）开放。虽然巨型滑梯构想新奇，但现行政府条例没有正式规管这类建筑物，也引起民众对滑梯安全的疑虑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hebei_truck_fight" target="bbc-mirror">河北上演“铲车大战” 疑为涉枪案件</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国外交部东亚事务次官斯怀尔说，英国认为快将在海牙宣判的南海仲裁案是中国与菲律宾重启对话的机会。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔地震：死亡人数升至413人</a>
 </h2>
