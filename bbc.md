@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_abama_first_farewell_tour" target="bbc-mirror">奥巴马首期“告别访问”曝光　先中东后英德</a>
+</h2>
+<p>奥巴马对伊朗和叙利亚的态度以及他最近指责一些国家“搭便车”的言论，令中东领导人感到不满。白宫需要对一些重要的反恐盟友作出重新表态。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_brazil_impeachment_rousseff" target="bbc-mirror">巴西总统弹劾案：罗塞夫称“问心无愧”</a>
 </h2>
 <p>巴西总统罗塞夫表示，国会下院在表决中通过针对她的弹劾程序，她对此感到“愤慨”，可她“问心无愧”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_massacres_symposium" target="bbc-mirror">印尼首次举行60年代排华事件研讨会</a>
 </h2>
 <p>在抗议者试图冲入会场的情况之下，印尼官方首次举行了研讨会，军方和当年事件的生还者面对面讨论1965年开始的反华屠杀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160418_john_barnes_china_football_subtitled" target="bbc-mirror">视频：英格兰名宿巴恩斯谈中国足球（字幕版）</a>
-</h2>
-<p>英格兰足球名宿、利物浦俱乐部传奇人物约翰·巴恩斯（John Barnes）在香港接受BBC中文网采访，谈论了他对中国足球的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
