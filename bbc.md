@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔地震：死亡人数升至413人</a>
+</h2>
+<p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_1965_sukharto_chinese" target="bbc-mirror">印尼讨论50年前的屠杀 反华仍是敏感话题</a>
 </h2>
 <p>周一印尼开始举行关于1965-66进行的反共大屠杀为期两天的研讨会，许多屠杀的幸存者和军方代表都参加了这次史无前例的讨论。那次屠杀中大批华人成为受害者，但在印尼“反华”仍然是敏感话题。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>常州外国语学校因选址紧邻“毒地”，导致数百名学生患病一事持续发酵。中国政府现已成立专门小组对这一事件进行相关调查处置。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_chinese_internet_celebrity_papi_censorship" target="bbc-mirror">中国网络红人Papi酱疑似遭“封杀”惹争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160418_press_review_drone_submarine" target="bbc-mirror">英媒：美国无人潜艇浮出水面&quot;阻吓&quot; 中国</a>
 </h2>
 <p>周一（4月18日）英国报章涉及中国新闻的关键词包括：美国、无人潜艇、南海、中国、楼继伟和特朗普。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160418_fooc_china_economic_tightrope" target="bbc-mirror">记者来鸿：提心吊胆看中国经济走钢丝</a>
-</h2>
-<p>全球经济是否再次乌云压顶？风暴来自东方？中国经济预期增幅是否“与虎谋皮”？艰难转型将对世界带来怎样冲击？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
