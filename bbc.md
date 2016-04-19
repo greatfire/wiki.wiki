@@ -33,7 +33,7 @@
 </h2>
 <p>台湾法务部将于20日正式派遣10人访问团前往北京，就“肯尼亚”案爆发以来的两岸司法互助上的争议进行讨论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡真能体验吗？</a>
 </h2>
