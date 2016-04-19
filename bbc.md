@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡能体验吗？</a>
+</h2>
+<p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
 <p>布鲁塞尔钢铁会议结束，虽未能立即解决全球钢铁产能过剩引发市场冲击等问题，但也许开启了新的对话前景。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>俄罗斯调查委员会主管亚历山大·巴斯特雷金敦促俄罗斯效法中国审查互联网，拦截外国媒体进入，以作为“信息战争的有效屏障。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_ban_jeans" target="bbc-mirror">牛仔裤耳洞都遭禁 朝鲜发起“去西化“运动</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>据报道，美国国防部不满中国派遣军机到南海争议水域内的永暑礁上接载患病工人，并已提出抗议。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_foreign_minister_visit_china" target="bbc-mirror">朝鲜外相李洙墉赴纽约之前“到访中国”</a>
-</h2>
-<p>韩联社说，李洙墉当天出现在北京的首都国际机场，有人看见他迅速走出机场后坐上了属于朝鲜驻华大使的一辆汽车。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
