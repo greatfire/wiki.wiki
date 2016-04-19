@@ -44,13 +44,19 @@
 </h2>
 <p>中俄边境的贸易织出一条横跨欧亚的道路，至今影响周边人民的生活。但友谊有时会毁于暴力，通常是两个大国之间的摩擦不可避免的产物。一次，这种摩擦差点引发世界末日。                Davide Monteleone                两名哥萨克人骑着马在马在莫格席洛夫卡附近，这是一座拉左地区的村庄。阿穆尔河（中文称黑龙江）和乌苏里江在这里形成了中国黑龙江省最东北部的边境。更多图片请浏览(http://www.chinafile.com/multimedia/photo-gallery/peoples-friendship)。作品是“中国边境”(China Borderlan...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160419/c19chinaproperty/" target="nyt-mirror">中国楼市反弹暴露深层经济风险</a>
 </h2>
 <p>周一公布的政府数字显示，中国一线城市房价大幅上扬，对日见放缓的经济增长来说，是一种推动力。但房价畸高也暴露了中国经济“双轨”发展的风险。                Qilai Shen/Bloomberg                上海嘉定区的住宅。中国最大的城市的新建住房房价正在急剧上涨。                香港——中国的发展放缓已给全球经济蒙上一层阴影，也让世界各地的投资者担忧。发展放缓的部分原因是国内重要的房地产市场的深度萧条。现在，随着起重机重返某些城市的建设工地，一些最好地段的房地产销售处也重新充满了要购房的客户，房地产的萧条看似有所缓解。据官方周一公布的数据，中...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160419/c19xp-columbus/" target="nyt-mirror">网络直播强奸，美国女孩面临重罪指控</a>
+</h2>
+<p>官员称，一位18岁少女目睹朋友被强奸时举起手机拍摄，并实时上传到Twitter的应用Periscope，获得很多人点赞。如定罪，她与施暴者面临40年以上的监禁。                THE ASSOCIATED PRESS                18岁的马里纳·洛尼纳在法庭上，她被控犯下绑架、强奸、性暴力以及纵容涉及未成年人的性事等罪行。                                    Franklin County Sheriff's Office, via Associated Press                    29岁的雷蒙德·盖茨。...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/c19chinatwitter/" target="nyt-mirror">Twitter首位大中华主管上任，“红色背景”惹争议</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160418/tc18techtip/" target="nyt-mirror">如何不让你的手机“吃掉”太多流量？（英文）</a>
 </h2>
 <p>如何节省你每月的蜂窝数据流量？一些小技巧可以帮到你。不用蜂窝数据来上传照片和视频；使用手机网页版而非APP等，都能限制流量的消耗。（中文网欢迎读者试译本文。）                    The New York Times                    安卓版Chrome浏览器中的节省流量工具，可以将页面压缩成更小的数据进行加载。但谷歌警告称，使用该功能可能会导致与一些无线运营商服务有所冲突。                    摘要：如何节省你每月的蜂窝数据流量？一些小技巧可以帮到你。例如不用蜂窝数据来上传照片和视频；使用手机网页版，而不是会自动更新的APP等，都能有效...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18brazil/" target="nyt-mirror">巴西众议院通过对总统罗塞夫的弹劾</a>
-</h2>
-<p>参议院预计将在下个月举行投票，以决定是否对罗塞夫进行审判，她被指控非法使用国有银行资金。在此期间，罗塞夫将被暂停职务，副总统特梅尔将担任总统职位。                Christophe Simon/Agence France-Presse — Getty Images                周日，里约热内卢科帕科班纳海滩，罗塞夫的支持者们。                巴西利亚——周日晚上，巴西国会议员投票通过了对总统迪尔玛·罗塞夫(Dilma Rousseff)的弹劾。罗塞夫是巴西首位女性总统，在她任内，巴西曝出惊人的贪腐丑闻，经济下滑，幻灭丛生。在历时三天、群情激昂...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
