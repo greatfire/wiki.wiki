@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160419_press_review_china_english_education" target="bbc-mirror">英媒：公立学校加入大潮向中国推销英式教育</a>
+</h2>
+<p>周二（4月19日），英国报纸上的中国消息关键词有：英式教育、推特大中华区总经理和失独父母举行抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_hongkong_chief_executive_assault_court" target="bbc-mirror">香港特首梁振英被掷玻璃杯案开审</a>
 </h2>
 <p>香港立法会议员黄毓民前年七月涉嫌以玻璃杯掷向特首梁振英，被控普通袭击罪，案件周二（4月19日）开审。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>奥巴马对伊朗和叙利亚的态度以及他最近指责一些国家“搭便车”的言论，令中东领导人感到不满。白宫需要对一些重要的反恐盟友作出重新表态。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_brazil_impeachment_rousseff" target="bbc-mirror">巴西总统弹劾案：罗塞夫称“问心无愧”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_ana_china_manufacturing_industry" target="bbc-mirror">观察：中国制造业的丧钟是否已经敲响？</a>
 </h2>
 <p>中国的制造业正在面临一个前所未有的危机，这点既让人担忧又令人兴奋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_kremlin_putin_russia_panama" target="bbc-mirror">“克里姆林宫发言人比普京总统还富有”</a>
-</h2>
-<p>俄国总统府发言人佩斯科夫说，因为他继承了父亲留下来的大笔遗产，所以他2015年的收入超过了总统普京。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
