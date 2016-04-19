@@ -57,7 +57,7 @@
 </h2>
 <p>常州外国语学校因选址紧邻“毒地”，导致数百名学生患病一事持续发酵。中国政府现已成立专门小组对这一事件进行相关调查处置。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160418_chinese_internet_celebrity_papi_censorship" target="bbc-mirror">中国网络红人Papi酱疑似遭“封杀”惹争议</a>
 </h2>
