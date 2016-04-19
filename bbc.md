@@ -39,7 +39,7 @@
 </h2>
 <p>风靡世界的意大利青酱传统上要用石钵木杵手工研磨，现代人多用电动工具省时省力。大师致力复兴古老工艺、彰显美食文化魅力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160419_press_review_china_english_education" target="bbc-mirror">英媒：公立学校加入大潮向中国推销英式教育</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>据报道，美国国防部不满中国派遣军机到南海争议水域内的永暑礁上接载患病工人，并已提出抗议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_foreign_minister_visit_china" target="bbc-mirror">朝鲜外相李洙墉赴纽约之前“到访中国”</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_ecuador_earthquake_death_rescue" target="bbc-mirror">厄瓜多尔强烈地震：死亡人数升至413人</a>
 </h2>
 <p>厄瓜多尔政府表示，该国周末发生的强烈地震已导致至少413人死亡。厄瓜多尔总统科雷亚在走访地震灾区时表示，灾区重建开支可能达数十亿美元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160418_indonesia_1965_sukharto_chinese" target="bbc-mirror">印尼讨论50年前的屠杀 反华仍是敏感话题</a>
 </h2>

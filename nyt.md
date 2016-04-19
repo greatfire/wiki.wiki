@@ -146,7 +146,7 @@
 </h2>
 <p>三国正积极发展新一代小型的、毁灭性更小的核武器，可能导致冷战时期的军备竞赛重现，打破全球核平衡。美国倡导“核武器现代化”或成中俄扩充军力的借口。                Kirill Kudryavsev/Agence France-Presse — Getty Images                去年5月，一发可承载4个小型核弹头的俄国洲际弹道导弹在莫斯科红场的阅兵式上亮相。                                    Dino Vournas/Sandia National Laboratories                    武器专家在查...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
