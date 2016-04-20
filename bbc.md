@@ -45,7 +45,7 @@
 </h2>
 <p>习近平要求领导干部要学会通过网络走群众路线，经常上网看看，了解群众所思所愿，收集好想法好建议，积极回应网民关切、解疑释惑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_depp_dog_video" target="bbc-mirror">“约翰尼·德普像是参加教父电影选角”</a>
 </h2>
