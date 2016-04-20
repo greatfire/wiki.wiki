@@ -129,7 +129,7 @@
 </h2>
 <p>《卫报》周三报道了江苏常州外国语学校学生因化学污染患病的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_jiangsu_haian_pollution_school" target="bbc-mirror">中国江苏再现“有毒学校”  政府宣布停产化工厂</a>
 </h2>
