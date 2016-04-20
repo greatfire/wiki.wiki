@@ -21,13 +21,13 @@
 </h2>
 <p>2011年7月发动恐怖攻击造成77人死亡的右翼极端分子布雷维克针对国家提出诉讼，声称自己在监禁期间受到“不人道、羞辱性和惩罚性”的对待。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160420_loneliness" target="bbc-mirror">研究：孤独大幅增加心脏病或中风的危险</a>
 </h2>
 <p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国外交部发言人华春莹在例行的记者发布会上表示，斯怀尔的话忽视了事实，并且有歧视性，有偏见，严重违背了英国不选择立场的承诺。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_arctic" target="bbc-mirror">中国希望借全球变暖之机开辟北极航道</a>
 </h2>
