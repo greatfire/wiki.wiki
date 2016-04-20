@@ -17,7 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYsA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国暂停G20“反腐败议题工作组”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）G20框架下的"20国集团工商界活动"被称为B20。B20原下设六个议题工作组。但据路透社报道，今年1月，"反腐败议题工作组"被暂停，因为没有中国企业愿意参与。</p>
+<p>
+中国贸促会是今年B20会议的主办方。据三名曾参与B20"反腐败议题工作组"的国际、美国和欧洲代表向路透社透露，中国贸促会未能说服任何一家中国企业领导"反腐败议题工作组"。</p>
+<p>
+不久前，"巴拿马文件"曝光后，中国政商界人物也被指牵涉其中。</p>
+<p>
+这三名消息人士透露，中国贸促会表示，本月底举行的"2016年B20反腐败论坛"足以替代"反腐败议题工作组"。</p>
+<p>
+在B20今年的官方中文网页上，"议题工作组"下列出了"金融促增长"、"贸易投资"、"基础设施"、"中小企业发展"、"就业"和"反腐败论坛"六个主题。在"反腐败论坛"的页面上，"工作组架构"的内容为空。</p>
+<p>
+据中新社1月26日报道，在B20启动仪式上，中国贸促会介绍今年共设有6个议题。对前5个议题，B20成立了相应的工作组，包括阿里巴巴集团执行主席马云、百度公司董事长兼首席执行官李彦宏在内的13名中国企业家担任各议题工作组主席。</p>
+<p>
+中国媒体《21世纪经济报道》也于1月27日报道说，围绕前5个议题，B20成立了相应的工作组，关于腐败议题，将组织专题论坛开展讨论。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200294/18694959" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18694959_404,00.jpg" alt="Türkei B20 Gipfel Davutoglu " title="去年的土耳其B20会议"></a>
+<p>去年的土耳其B20会议</p>
+</div>
+<p>在2015年在土耳其举行的B20官方英文网页上，尚可看到当年"反腐败议题工作组"的人员架构。</p>
+<p>
+不过，也有曾参与"反腐败议题工作组"的人士向路透社表示，他们认为中国政府仍致力于扫除腐败。国际商会（ICC）公关部负责人威尔逊（Andrew Wilson）表示："我们对B20进程中反腐败的工作感到非常高兴。"国际商会有多名代表曾参与"反腐败议题工作组"。</p>
+<p>
+三名消息人士向路透社透露，他们希望下届G20主席国德国能恢复"反腐败议题工作组"的工作。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果：中国曾要源代码 我们没给</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二（4月19日）召开的听证会旨在讨论数据加密对执法机构带来多大的阻碍，以及科技公司应当如何回应执法机构的相关要求。</p>
+<p>
+苹果在国会的证词凸显该公司与美国联邦调查局(FBI)之间的核心分歧：私有科技公司应当配合政府到何种程度。去年12月，FBI要求苹果解锁与加州
+<a href="http://dw.com/zh/%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%94%AF%E6%8C%81%E8%8B%B9%E6%9E%9C%E6%8B%92%E7%BB%9D%E8%A7%A3%E9%94%81iphone/a-19060536">圣贝纳迪诺</a>（San Bernardino）枪杀案有关的iPhone。</p>
+<p>
+执法官员试图指控苹果可能出于商业目的向中国政府提供信息，但却拒绝配合美国当局获得刑事案件中隐私数据的要求。</p>
+<p>
+苹果法律总顾问瑟韦尔（Bruce Sewell）周二在听证会上表示："我想澄清此事，我们并没有向中国政府提供源代码。" 他补充说："中国政府在过去两年里确实问我们（要过源代码）。" </p>
+<p>
+美国众议院能源和商务委员会议员表示，他们希望听证会上的讨论可以帮助争论双方找到一些共同点，使隐私受到保护的同时，执法部门也能获得其在破获刑事案件中所需的数据。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200242/17959029" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17959029_401,00.jpg" alt="iPhone 6 in Hong Kong" title="中国是苹果的重要市场"></a>
+<p>中国是苹果的重要市场</p>
+</div> <p>
+苹果此前也否认过美国司法部的指控，并称其为"诽谤"。美国司法部要求苹果帮助解锁圣贝纳迪诺枪杀案中一名凶手的iPhone 5c。</p>
+<p>
+印第安那州警局局长科恩（Charles Cohen）再次指出，苹果悄悄与中国政府合作，以换取中国市场。</p>
+<p>
+但是，当加州民主党众议员艾苏（Anna Eshoo）问及科恩的消息来源是，他只引述了媒体报道。"这让我很震惊，" 艾苏失望地说："这可是很严重的指控。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IYrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果：中国曾要源代码 我们拒绝了</a>
 </h2>
 <p>
 <p>
@@ -784,122 +856,6 @@ rechts
 巴基斯坦新近刚指控印度，企图破坏该经济走廊的建设。巴方还在俾路支省（Belutschistan）逮捕了一名曾为印度海军军官的"间谍"。这样，中国怎么着也是"卷入了"印巴纠纷。帕里卡尔防长在访问北京时当会记着这一点。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXk7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">楼继伟：特朗普“不理性”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，中国财政部长楼继伟接受《华尔街日报》（WSJ）采访时，驳回了美国总统大选参选人特朗普（Donald Trump）关于对华征收惩罚性关税的言论，称特朗普属于"不理性的那类人"。</p>
-<p>
-在这篇周日发表的采访中，楼继伟指出，这位共和党参选人提出要将中国商品的进口税提高到45%的建议，是违反世界贸易组织（WTO）规则的。他还表示，如果美国真的将特朗普的建议付诸实践，那就无法保住世界大国的地位。美国必须意识到，美中两国是相互依赖的。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19195951/19182527" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19182527_404,00.jpg" alt="USA Vorwahlen Donald Trump macht kluges Gesicht" title="特朗普：要让中国学会“听话”"></a>
-<p>特朗普：要让中国学会“听话”</p>
-</div>
-<p>不过他也表示理解，在美国竞选过程中，常常会出现较为激进的言辞，这并不能反映下一届政府真正要采取的措施。中国是美国最大的贸易伙伴。</p>
-<p>
-特朗普上周二在纽约州的一次选战活动中指责中国"拿走了我们的工作和金钱"，批评北京既不允许自由贸易，也不允许自由竞争，所以如果他当选总统，中国进口商品将会面临高达45%的关税，这样中国才能"学会公平公正地开展贸易"。</p>
-<p>
-法新社报道称，正在华盛顿出席国际货币基金组织和世界银行会议的楼继伟，在中国政府高层官员中以出言直率著称。他也是目前对特朗普直接公开表态的最高级别官员。</p>
-<p>
-根据《华尔街日报》称，几乎任何的跨国界提高税率的做法都会触犯世界贸易组织的条例。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%84%99%E8%A7%86%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E4%BA%BA%E8%B5%B0%E5%88%B0%E4%B8%80%E8%B5%B7%E6%9D%A5/a-19190798" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 鄙视特朗普的人，走到一起来！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在下周二的下一场初选开始之前，成千上万的美国人走上街头抗议唐纳德·特朗普（Donald Trump）的排外言论。德国之声驻美国记者认为这将是一场具有广泛号召力的运动。 (17.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A9%AC%E6%A1%B6%E6%92%9E%E5%90%8D%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%8F%82%E9%80%89%E4%BA%BA/a-19120105" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国马桶撞名美国总统参选人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深圳市创普公司近日引起美国《外交政策》的注意，因为该公司的英文名叫“Trump”，和美国共和党总统参选人特朗普（Donald Trump）同名。 (16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B8%8D%E7%AE%A1%E4%B8%8B%E5%B1%8A%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E6%98%AF%E8%B0%81%E6%97%A0%E7%A2%8D%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB/a-19119645" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京：不管下届美国总统是谁，无碍双边关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府总理李克强今天在两会闭幕记者会上表示，不管明年谁入主白宫，中美关系的发展都“不受影响”。这是中国最高层首次直接涉及美国选举话题。此前，尤其是共和党候选竞争人特朗普有关“六四”的言论曾引发不少海外民运组织及个人的批评。
-(16.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国政府很少直接出面对特朗普提出批评。国家媒体目前对美国总统大选各党党内初选的报道，大多不带评价导向性，仅有一次例外：上个月《环球时报》发表社评称特朗普是民粹主义者，并且称有人将他与通过选举夺取权力的墨索里尼和希特勒相比。</p>
-<p>
-特朗普的党内竞争对手克鲁兹（Ted Cruz）也对这个"45%关税"的建议提出批评："如果你们有这样一位总统，他过来告诉你们：如果你买纸尿布，我要对纸尿布征收45%的税；如果你要买车，我要对汽车征收同样的税；还有衣服也是一样。这会对你带来什么帮助？你会感觉受到了伤害"，这位来自德克萨斯的共和党参议员说。</p>
-<p>
-2015年，美国对中国的贸易逆差额达到3660亿美元，比2014年的3430亿又有所提高。而在2016年头两个月，美对华贸易逆差比去年同期增加了近12%，达到570亿美元。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IXiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数百难民海上遇难  临时难民营遭清除</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）意大利总统马塔雷拉(Sergio Mattarella)周一（4月18日）宣布，数百人很可能在一场发生在地中海的难民悲剧中丧身。</p>
-<p>
-正在参加欧盟外长会议的德国外长施泰因迈尔称，据其掌握的消息，企图越过地中海抵达欧洲的船只翻船，超过300人遇难。据悉，船只从埃及出发。但是，意大利的海岸警卫队向路透社表示，他们尚未获悉有关该事故的消息。</p>
-<p>
-埃及媒体此前报道称，可能有400人遇难，多艘船只沉没。</p>
-<p>
-<b>比雷埃乌斯临时难民营遭遇清除</b></p>
-<p>
-周一当天，在希腊与马其顿交界的港口城市比雷埃乌斯(Piräus)临时难民营里，难民之间发生冲突。希腊电视台Skai介绍，难民们因为争夺一部手机而引发冲突，一名由此头部受伤的男子已被送往医院。</p>
-<p>
-数月以来，超过4000名难民生活在比雷埃乌斯的非正式难民营。那里的气氛紧张，难民之间已多次发生冲突。迄今为止，那里的难民却不愿搬去希腊官方正式难民营。他们对那里的情况提出批评，并表示担心自己会被遗忘在正式难民营里。</p>
-<p>
-然而，希腊国防部副部长维特萨斯（Dimitris Vitsas）周末宣布，本周之内，也就是旅游旺季到来之前，比雷埃乌斯港口的难民营将被逐步清除。</p>
-<p>
-据希腊电视台Skai周一报道，清理工作已经开始，比雷埃乌斯有多辆汽车将500名难民送往附近的正式难民营。目前尚没有有关难民们反应的报道。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19195849/19195558" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19195558_401,00.jpg" alt="Griechenland Flüchtlinge in Idomeni" title="伊多梅尼的卧轨抗议者"></a>
-<p>伊多梅尼的卧轨抗议者</p>
-</div> 
-<p>
-<b>伊多梅尼卧轨抗议者被疏散</b></p>
-<p>
-在同样位于希腊与马其顿交界的伊多梅尼（Idomeni），一伙在火车铁轨上抗议的人群周一上午被疏散。但是，仍有不少人继续滞留在铁道上。电视画面显示，希腊警方一如既往地没有使用暴力。</p>
-<p>
-这条对希腊经济十分重要的北上铁路31天以来首次再次通行货运火车。难民们将这条边界铁轨封锁了31天，希望借此向当局施压，要求开放通往马其顿的边界，让他们得以继续前往中欧。</p>
-<p>
-<b>欧土协议执行缓慢</b></p>
-<p>
-时隔两周后，从希腊的莱斯沃斯岛（Lesbos）又有难民被送往土耳其。希腊电台Athina 984报道称，周一上午，载有45名巴基斯坦难民的土耳其船只离驶莱斯沃斯岛的首府米蒂利尼（Mytilini），他们将被送往土耳其西部的迪克利（Dikili）。</p>
-<p>
-按照计划，周一一共将有150名难民被送回土耳其。为抗议这种遣返行动，活动人士跳入船坞，试图阻止船只离驶。</p>
-<p>
-3月20日，欧盟与土耳其达成的难民协议正式生效。根据协议，此后从土耳其非法前往希腊岛屿的所有移民，只要未获得难民身份，均将被遣返。但是，由于缺乏人力，难民身份的审核过程漫长。4月4日协议被执行以来，一共仅有300人被送回土耳其。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
