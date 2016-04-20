@@ -57,7 +57,7 @@
 </h2>
 <p>台湾法务部将于20日正式派遣10人访问团前往北京，就“肯尼亚”案爆发以来的两岸司法互助上的争议进行讨论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡真能体验吗？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>布鲁塞尔钢铁会议结束，虽未能立即解决全球钢铁产能过剩引发市场冲击等问题，但也许开启了新的对话前景。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_world_kabul_suicide_attack" target="bbc-mirror">喀布尔发生恶性自杀袭击 死伤惨重</a>
 </h2>
