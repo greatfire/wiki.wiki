@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160420/c20liang/" target="nyt-mirror">彼得·梁被判处五年缓刑，无需入狱</a>
+</h2>
+<p>梁还被判处800小时的社区服务。检察官称没有证据证明梁存心杀人，加之他没有犯罪纪录，对公众安全没有威胁，因此不寻求对其进行监禁。被杀黑人的家属对量刑不满。                Bryan R. Smith for The New York Times                前纽约市警察彼得·梁本周二离开布鲁克林的州最高法院。他在2014年11月开枪打死了阿凯·格利。本周二，法院宣判他无需入狱服刑。                                    Karsten Moran for The New York Times                   ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160420/c20chinazhu/" target="nyt-mirror">金融学教授朱宁谈中国经济的“刚性泡沫”</a>
 </h2>
 <p>朱宁在其新书中提出“刚性泡沫”的概念，称中国政府为银行、国有企业，及楼市和股市等投资领域提供隐性担保，鼓励了高杠杆率，其危险性随着经济增长放缓而提高。                Nicolas Asfouri/Agence France-Presse — Getty Images                工人们在北京一处建筑工地。                                    Shanghai Advanced Institute of Finance                    朱宁                                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18ecuador/" target="nyt-mirror">厄瓜多尔遭遇数十年来最强震，死伤惨重</a>
 </h2>
 <p>倒塌的建筑物绵延数百英里，至少造成246人死亡，数千人受伤。有地质学家认为，这场7.8级地震的威力比日本周六发生的强震大20倍。厄瓜多尔全国进入紧急状态。                Dolores Ochoa/Associated Press                                厄瓜多尔基多——厄瓜多尔遭受数十年来最强的地震袭击，令这个位于安第斯山脉的国家蒙受巨大损失。周日，倒塌的建筑物绵延数百英里。该国政府通报，地震造成至少246人死亡、2527人受伤，主要来自厄瓜多尔西北部沿海的马纳维省。地震于周六晚间发生，震级为7.8级，直达中部海岸地区。总统拉斐尔·科雷亚...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160418/c18asiamilitary/" target="nyt-mirror">美国南海军事部署是一场怎样的赌博</a>
-</h2>
-<p>美国国防部长的亚洲之行向其盟友传达了一个信号：美国将与它们合作，维护其南海共同利益。但此举也可能刺激中国采取更激进的行动，与美国抗衡。                Erik De Castro/Reuters                周五，美国国防部长阿什顿·B·卡特出席了在菲律宾奎松城举行的美菲联合军事演习闭幕式。                随约翰·C·斯坦尼斯号航空母舰于南海——上周，美国国防部长阿什顿·B·卡特(Ashton B. Carter)在亚洲地区视察了两艘航空母舰，披露了与印度和菲律宾达成的新军事协议。这基本上是在宣告，奥巴马政府决定更加依赖军事力量来制衡中国在这一...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
