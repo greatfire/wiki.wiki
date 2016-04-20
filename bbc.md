@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160420_loneliness" target="bbc-mirror">研究：孤独大幅增加心脏病或中风的危险</a>
+</h2>
+<p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
 </h2>
 <p>美国纽约南区联邦检察官说，希望英文简称ICIJ的“国际调查记者联盟”组织成员就“巴拿马文件”与其联络。</p>
@@ -130,12 +136,6 @@
 <p>江苏常州外国语学校新址“毒污染”一事还在发酵，中国媒体与当地政府的“掐架”也仍在继续。BBC中文网为您整理目前此事件背景和存在争议的问题。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_china_steel_overcapacity" target="bbc-mirror">比利时会议无解：美国称中国应对全球钢铁产能过剩负责</a>
-</h2>
-<p>连同美国在内的八个国家周二呼吁采取紧急行动来应对全球钢铁产能过剩，因应中国及其他钢铁主要生产国无法在解决钢铁产业问题上达成协议。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
