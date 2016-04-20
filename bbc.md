@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_iran_frozen_assets" target="bbc-mirror">美国最高法院：用伊朗资产赔偿受害者家属</a>
+</h2>
+<p>美国最高法院裁决，要求将价值20亿美元被冻结的伊朗资产分给在受伊朗支持的组织发动的攻击中丧生者的家属。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_panama_papers_us_investigation" target="bbc-mirror">巴拿马文件：美国将就相关案件展开调查</a>
 </h2>
 <p>美国纽约曼哈顿区检察官巴拉拉写信给“国际调查记者协会”，要求同这个组织与巴拿马文件项目相关的雇员或代表尽快会面，以便进行进一步的讨论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160420_press_review_toxic_land" target="bbc-mirror">英媒：常州学校建在有毒废址上数百人患病</a>
 </h2>
 <p>《卫报》周三报道了江苏常州外国语学校学生因化学污染患病的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_jiangsu_haian_pollution_school" target="bbc-mirror">中国江苏再现“有毒学校”  政府宣布停产化工厂</a>
-</h2>
-<p>在常州“毒校”事件最终调查结果仍未完全公布的情况下，常州市所在的中国东南部经济大省江苏再次曝出“有毒学校”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
