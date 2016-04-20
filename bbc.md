@@ -21,7 +21,7 @@
 </h2>
 <p>美国犹他州通过法案，成为首个宣布色情片是公众健康危机的地方。犹他州州长说，这项措施是为了“保护我们的家庭及年青人”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_test_df41_missile" target="bbc-mirror">美媒：中国再次试射陆基洲际弹道导弹</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>虽然现年84岁的劳尔·卡斯特罗将在2018年离开古巴总统的职位，但是古共中央第一书记被认为和总统的权力一样大。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_swiss_muslim_shakehands" target="bbc-mirror">瑞士穆斯林男孩拒与女教师握手引发争议</a>
 </h2>
