@@ -21,13 +21,13 @@
 </h2>
 <p>2011年7月发动恐怖攻击造成77人死亡的右翼极端分子布雷维克针对国家提出诉讼，声称自己在监禁期间受到“不人道、羞辱性和惩罚性”的对待。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160420_loneliness" target="bbc-mirror">研究：孤独大幅增加心脏病或中风的危险</a>
 </h2>
 <p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港《明报》周三（4月20日）辞退执行总编辑姜国元，引起各方关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_japan_mitsubish_scandal" target="bbc-mirror">日本三菱汽车承认油耗造假 股价大跌15%</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>《卫报》周三报道了江苏常州外国语学校学生因化学污染患病的消息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_jiangsu_haian_pollution_school" target="bbc-mirror">中国江苏再现“有毒学校”  政府宣布停产化工厂</a>
 </h2>
