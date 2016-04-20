@@ -21,7 +21,7 @@
 </h2>
 <p>虽然现年84岁的劳尔·卡斯特罗将在2018年离开古巴总统的职位，但是古共中央第一书记被认为和总统的权力一样大。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_swiss_muslim_shakehands" target="bbc-mirror">瑞士穆斯林男孩拒与女教师握手引发争议</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>有专家预测，朝鲜可能很快进行第五次核试验，也许会把核试时间选择在5月份的党代会召开之前。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160419_vid_japan_earthquake_shopping" target="bbc-mirror">地震过后　日本民众怎样购物维持生活？</a>
 </h2>
