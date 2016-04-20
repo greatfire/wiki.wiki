@@ -38,13 +38,19 @@
 </h2>
 <p>朱宁在其新书中提出“刚性泡沫”的概念，称中国政府为银行、国有企业，及楼市和股市等投资领域提供隐性担保，鼓励了高杠杆率，其危险性随着经济增长放缓而提高。                Nicolas Asfouri/Agence France-Presse — Getty Images                工人们在北京一处建筑工地。                                    Shanghai Advanced Institute of Finance                    朱宁                                 ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20chinabattle/" target="nyt-mirror">河北水泥工人械斗，上演铲车大战</a>
 </h2>
 <p>河北行唐县两个水泥搅拌站的工人为工程项目纠纷引发殴斗，六辆铲车相互冲撞，场面仿佛是在拍“变形金刚”电影。据报道，冲突中还动用了枪支，一名铲车工人身中枪伤。                CCTV, via Reuters                周日于河北省拍摄的手机视频显示，两家竞争建筑公司的工人，使用重型机械发生了对峙。                 香港——中国北方尘土飞扬的一条大街上两辆铲车的相撞，起初看来像是一起可能的工地事故。不过，随着一名目击者低声表示难以置信，相撞的暴力意图已非常清楚。这两辆铲车，像决斗的天牛举起硬角那样，把车斗高高举起，多次冲撞对方。另一辆铲车加入到战...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160420/c20primary/" target="nyt-mirror">纽约州初选：特朗普希拉里轻松胜出</a>
+</h2>
+<p>被克鲁兹压制数周后，特朗普在家乡获得压倒性胜利，提高了赢得共和党候选人提名的几率。而凭借女性和黑人选民的广泛支持，克林顿也终结了桑德斯的连胜。                Chang W. Lee/The New York Times                周二，在纽约州民主党初选中战胜参议员伯尼·桑德斯后，希拉里·克林顿讲话。                周二晚上，唐纳德·J·特朗普(Donald J. Trump)在纽约州的共和党初选中获得压倒性胜利，从而夺回了对党内选战的控制。 与此同时，把纽约州视为第二故乡的希拉里·克林顿(Hillary Clinton)重挫参议员伯尼·桑...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulizers-winners/" target="nyt-mirror">2016年普利策新闻奖获奖名单</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人（上）</a>
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160418/c18ecuador/" target="nyt-mirror">厄瓜多尔遭遇数十年来最强震，死伤惨重</a>
-</h2>
-<p>倒塌的建筑物绵延数百英里，至少造成246人死亡，数千人受伤。有地质学家认为，这场7.8级地震的威力比日本周六发生的强震大20倍。厄瓜多尔全国进入紧急状态。                Dolores Ochoa/Associated Press                                厄瓜多尔基多——厄瓜多尔遭受数十年来最强的地震袭击，令这个位于安第斯山脉的国家蒙受巨大损失。周日，倒塌的建筑物绵延数百英里。该国政府通报，地震造成至少246人死亡、2527人受伤，主要来自厄瓜多尔西北部沿海的马纳维省。地震于周六晚间发生，震级为7.8级，直达中部海岸地区。总统拉斐尔·科雷亚...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
