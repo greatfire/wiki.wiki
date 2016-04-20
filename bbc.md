@@ -27,7 +27,7 @@
 </h2>
 <p>瑞士有关当局暂停了一个穆斯林家庭的入籍审批程序，因为这个家庭的两个男孩拒绝和女性教师握手。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_nuclear_us_warning" target="bbc-mirror">美国称朝鲜第五次核试验将引发更强制裁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾法务部将于20日正式派遣10人访问团前往北京，就“肯尼亚”案爆发以来的两岸司法互助上的争议进行讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡真能体验吗？</a>
 </h2>
