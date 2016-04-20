@@ -63,13 +63,13 @@
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡能体验吗？</a>
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160419_analysis_brussels_iron_meeting" target="bbc-mirror">新闻解析：经济变迁下全球钢铁业开启对话？</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾变天将至 两岸关系走下坡？</a>
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_us_elections_newyork_primaries" target="bbc-mirror">美国大选：纽约州初选候选人力举地区关系</a>
 </h2>
