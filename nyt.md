@@ -134,7 +134,7 @@
 </h2>
 <p>被任命为Twitter首任大中华区主管的陈葵，因其在中国军队的工作背景而遭质疑。Twitter称并非试图在中国获得解禁。这显示出Twitter与中国的复杂关系。                Adam Dean for The New York Times                在中国平遥的一位游客。很多境外的中国用户对陈葵的任命表示谴责。                在被任命为Twitter首任大中华区主管这一天，陈葵(Kathy Chen)发推向人数庞大且话很多的用户群介绍自己。“非常感谢你们对我的支持，”在上周末通过Twitter大中华区官方推号发布的一段短视频中，新任大中华区...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/c19china/" target="nyt-mirror">化工污染导致学生患病，中国家长愤怒</a>
 </h2>
