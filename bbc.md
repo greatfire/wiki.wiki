@@ -21,7 +21,7 @@
 </h2>
 <p>美国纽约南区联邦检察官说，希望英文简称ICIJ的“国际调查记者联盟”组织成员就“巴拿马文件”与其联络。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_g20_anticorruption" target="bbc-mirror">“中国暂停了一个二十国集团的反腐败工作组”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>4月21日是英女王伊丽莎白二世的90岁生日。这里回顾她这些年来的一些生活照片。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_nkorea_nuclear-test_6possibilities" target="bbc-mirror">观点：朝鲜半岛未来的六种可能性</a>
 </h2>
