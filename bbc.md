@@ -45,7 +45,7 @@
 </h2>
 <p>路透社报道说，今年中国接任了20国集团主席国后，暂停了一个国际反腐败工作组。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_vid_china_space_interview" target="bbc-mirror">BBC专访吴伟仁：中国未来的太空计划</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>正在韩国访问的美国副国务卿布林肯告诉记者们说，为了回应朝鲜的威胁，美日韩三国将加深彼此间的军事情报分享。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160420_fooc_the_hard-hitting_soap_syria" target="bbc-mirror">记者来鸿：爱情与炸弹--战火中的肥皂剧</a>
 </h2>
 <p>战乱中，叙利亚人同样追求爱情，同样要欢笑，要生活。火光下，各种感情都被放大。广播剧再煽情恐怕也不算耸人听闻吧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_uk_terror_response" target="bbc-mirror">英国百万工作者将接受应对恐怖袭击培训</a>
 </h2>
