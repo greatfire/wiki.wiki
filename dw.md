@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZ0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲尔德·卡斯特罗伤感说"再见"</a>
 </h2>
