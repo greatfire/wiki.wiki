@@ -17,6 +17,103 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZ5W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华盛顿与利雅得：不再亲密的盟友</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）总统先生很生气。所以他就跟自己的政治盟友、澳大利亚总理特恩布尔发了发牢骚，谈到了他对于沙特王国和其它海湾国家要在更多地方（比如印尼）推行严格的伊斯兰法的看法。"但沙特不是你们的朋友吗？"特恩布尔问道。"这个问题很复杂"，奥巴马回答道。</p>
+<p>
+美国《大西洋月刊》（The Atlantic）不久前刊登的这段小插曲给人造成的印象是，沙特与美国之间昔日那种理所当然的同盟关系已经严重受损。两国之间维系了数十年的默契已经不复存在，取而代之的是相互间的不信任和有所保留。</p>
+<p>
+<b>9·11的后遗症</b></p>
+<p>
+这一切的改变始于2001年9月11日，纽约和华盛顿在这一天同时遭受恐怖袭击。而在19名袭击者当中有15人都持有沙特护照。从那时起，华盛顿对于沙特的伊斯兰逊尼派瓦哈比主义就改变了看法，至少是换了一种批评性的目光。因为从宗教理论上看，沙特的瓦哈比派国家神学理论家，与逊尼派圣战主义者就算没有渊源，也至少是思想上十分靠近的。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%9F%E9%97%A8%E5%92%8C%E5%B9%B3%E5%87%BA%E7%8E%B0%E6%96%B0%E5%B8%8C%E6%9C%9B/a-19175716" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">也门和平出现新希望</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>交战各方达成停火协议，并将举行和平谈判。不过，也门停火协议生效前夕，依然发生激战。无辜平民是主要受害人。
+(09.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E4%BD%A9%E5%85%8B%E8%A1%8C%E5%B0%86%E5%B0%B1%E6%9C%A8/a-19197181" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧佩克行将就木？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>全球油价低迷令产油国头痛不已，尽管如此，欧佩克成员国与其它产油国却未能在多哈举行的会议上就限制产量达成一致。欧佩克已经成了纸老虎吗？ (19.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%8E%E6%B2%99%E7%89%B9%E6%AC%B2%E6%8E%A7%E5%88%B6%E5%8E%9F%E6%B2%B9%E4%BA%A7%E9%87%8F/a-19052610" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯与沙特欲控制原油产量</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近年来，国际油价持续走低。现在，俄罗斯、沙特以及卡塔尔、委内瑞拉这四个产油国决定将其原油开采量维持在今年1月的水平，不再增加。这四国希望通过这一手段来阻止油价进一步下滑。 (16.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E7%A7%B0%E6%84%BF%E6%84%8F%E5%87%BA%E5%8A%A8%E5%9C%B0%E9%9D%A2%E9%83%A8%E9%98%9F%E6%89%93%E5%87%BBis/a-19028289" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特称愿意出动地面部队打击IS</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>沙特陆军准将阿西里日前表示，如果由美国主导的多国联盟决定对叙利亚境内的恐怖组织“伊斯兰国”发动地面攻势，沙特“也将作出积极的贡献”。埃尔多安则要求俄罗斯停止在叙空袭。 (05.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>就在最近几个星期里，一份之前没有公开过的9·11袭击国家调查委员会总结报告的附加文件成为美国舆论讨论的焦点。当年这个调查委员会的一员、前参议员凯瑞（Bob Kerrey）在美国新闻节目《60分钟》里表示："对于沙特阿拉伯，我们当时肯定是没有追踪所有的线索。"</p>
+<p>
+而反过来看，沙特则是长期以来一直在努力获取这份机密报告文件，尽管未获成功。"如果那里面有针对沙特阿拉伯的指责的话，我们希望对其作出回应，因为我们知道那些指责都是没有根据的"，2003年时任沙特外交大臣费萨尔亲王（Saud al-Faisal）这样说道。直到今天，沙特方面也没有看到这份文件的内容。</p>
+<p>
+<b>被友邦弃之不顾</b></p>
+<p>
+仅仅考虑到9·11的问题，美国总统奥巴马这次的利雅得之行已经是相当艰难。而两国之间近来的一些口角则更使局面雪上加霜。</p>
+<p>
+"沙特感觉自己被美国弃之不顾"，德国外交政策协会（DGAP）的中东问题专家桑斯（Sebastian Sons）在接受德国之声采访时指出，"这主要是因为美国与沙特的宿敌--伊朗达成了核协议。当然，美国对于沙特在也门的军事行动只是非常勉强的提供支持，这也是其中一个原因。"此外，在叙利亚问题上两国的利益也存在分歧。"沙特坚决要求巴沙尔·阿萨德下台，而美国至今在这方面的立场还比较保守。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19201122/18309676" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18309676_404,00.jpg" alt="USA Deutsche Rohstoff AG" title="美国科罗拉多州的页岩气开采工地"></a>
+<p>美国科罗拉多州的页岩气开采工地</p>
+</div> <p>
+沙特希望美国能够重新加强合作热情，桑斯指出，尽管两国在经济上存在公开的竞争关系。"不能忘记的是，美国对页岩气的开采，也对沙特在石油市场上的霸主地位构成了严重威胁。正因为这个原因，沙特也有意继续维持石油的低价格。"</p>
+<p>
+伦敦国王学院（London King´s College）的社会人类学家拉希德（Madawi al-Rasheed）也认为，美国和沙特的利益目前的确是背道而驰。奥巴马希望在中东实现一个多极化、几个地区大国平分秋色的政治秩序，而沙特则希望维持自己一枝独秀的地区霸主地位。"对于利雅得方面来说，奥巴马是迄今为止唯一一个对沙特的中东霸主梦提出挑战的美国总统，他通过与伊朗的和解，让沙特不得不从梦中醒来，认识到令人不悦的现实"，拉希德在网络杂志"Al-Monitor"上撰文指出。</p>
+<p>
+<b>共同利益</b></p>
+<p>
+尽管存在种种分歧，美国和沙特之间还是有足以维系其同盟关系的共同利益的。桑斯指出："打击伊斯兰国的斗争肯定是符合两国利益的。利雅得王室目前也认识到，伊斯兰国所带来的挑战不仅存在于安全政治领域，还存在于意识形态领域。在过去几个月里，伊斯兰国武装对沙特领土的袭击也有所增加，这令沙特感到深深的不安。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19201122/19000231" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19000231_404,00.jpg" alt="Saudi Arabien König Salman Porträt " title="王国命运的掌舵人：国王萨尔曼"></a>
+<p>王国命运的掌舵人：国王萨尔曼</p>
+</div>
+<p>同样令利雅得坐立不安的，还有邻国也门的动荡。所以沙特下决心采取军事手段对也门局势进行干预。桑斯指出，其实沙特直接采取军事干预的做法至今是非常少见的。而这一干预也是在向华盛顿发出信号：即使没有美国的支持，沙特在紧急情况下也能自救。但问题是，这个信号是否十分令人信服。"从表面上看这是一种示强的举动，但在表象之下隐藏的实际上是软弱，因为沙特因此而放弃了原本通过外交途径施加影响的传统路线，转向军事对峙路线，况且这在也门没有取得任何成功"，桑斯说。</p>
+<p>
+总而言之，奥巴马面对的是一次绝不轻松的访问。美沙两国之间的关系处于艰难的十字路口，前景有可能更黯淡，也有可能变光明。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息</i><i>!</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZ26?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">问题核电站：德国要关，比利时不干</a>
 </h2>
 <p>
@@ -44,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZ0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲尔德·卡斯特罗伤感说"再见"</a>
 </h2>
@@ -340,7 +437,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果：中国曾要源代码 我们没给</a>
 </h2>
@@ -804,24 +901,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔自杀式袭击造成至少30人死亡</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）一名自杀性袭击者周二在喀布尔中心城区引爆汽车炸弹，造成大量人员伤亡。袭击的目标是阿富汗情报机构的办公室。美国大使馆、北约驻阿富汗总部以及该国各政府部门都坐落在该地区。</p>
-<p>
-阿富汗塔利班已宣布对袭击负责。这是塔利班在全国展开春季攻势以来首次如此规模的袭击事件。</p>
-<p>
-据报道，至少30人在袭击中丧生，其中绝大多数是平民。爆炸后塔利班武装和阿富汗安全力量展开了一场枪战。有报道说，有327人在袭击事件中受伤。数十座房屋，包括住家和商店在袭击中受损。</p>
-<p>
-阿富汗总统加尼(Ashraf Ghani)在一项声明中对此次恐袭表示强烈谴责。正在海牙访问的联合国秘书长潘基文对受害者表示最沉痛的悼念并对其亲友表示慰问。他说：“我强烈谴责这些恐怖袭击。没有任何理由能够为袭击平民和安全力量作辩护。”潘基文还表示，必须坚决与恐怖袭击作斗争，国际社会必须团结起来。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
