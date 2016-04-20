@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZ26?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">问题核电站：德国要关，比利时不干</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）比利时的Tihange 2号和Doel 3号核反应堆一再成为此间媒体关注的问题。德国环境部长亨德里克斯（Barbara Hendricks）日前请求比利时政府，暂时停止这两座核反应堆的运行。德国环境部周三（4月20日）发布的消息称，德国希望"在澄清诸多安全问题之前"，有关核电站应该停止并网发电。</p>
+<p>
+上述两座核反应堆都曾发现裂纹。独立的德国核反应堆安全委员会在调查后无法确定，反应堆在发生故障的情况下能保障安全，但也未能证明存在直接的安全威胁。</p>
+<p>
+正在南京参加德中环保论坛的德国环境部长表示，如果比利时能购暂时关闭核电站，将是一个"未雨绸缪"的有力信号，也表明比利时认真对待邻国德国的忧虑。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200910/18916268" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18916268_404,00.jpg" alt="Deutschland Barbara Hendricks Bundesumweltministerin PK zur Weltklimakonferenz in Paris" title="德国环境部长Barbara Hendricks"></a>
+<p>德国环境部长Barbara Hendricks</p>
+</div> <p>
+但比利时政府并不打算这样做。比利时联邦核安全署（AFCN）的负责人本斯（Jan Bens）周三在布鲁塞尔表示："我们仍认为，Doel 3号和Tihange 2号反应堆符合安全要求，目前没有理由改变这一看法。"比利时核安全署表示对德国环境部长的要求感到意外，并指出，该机构本月初曾与德国环境部及核反应堆安全委员会的代表在布鲁塞尔会晤，当时也谈到德方的顾虑，但并没有对比利时重新启用核电站提出质疑。</p>
+<p>
+目前德国无法通过法律途径对比利时施加更多压力。距离德国西部城市亚琛（Aachen）约70公里的Tihange以及比利时安特卫普（Antwerpen）附近的Doel核电站已多次被披露存在安全隐患。早在2012年，这两座反应堆就被发现有上千条细小裂纹，当时运营商曾将反应堆暂时关闭。亚琛地区已同所在的北威州共同向比利时最高行政法院提起诉讼，反对重新启用Tihange 2号核反应堆。</p>
+<p>
+此外，与比利时接壤的德国北威州和莱法州已决定向欧盟委员会提出申诉，因为比利时在审核核电站运营期限延长时没有进行跨国界的环境评估。这两座核电站本应于2015年停止运营，但比利时已批准其运营至2025年。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZ0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲尔德·卡斯特罗伤感说"再见"</a>
 </h2>
 <p>
@@ -791,28 +820,6 @@ rechts
 据报道，至少30人在袭击中丧生，其中绝大多数是平民。爆炸后塔利班武装和阿富汗安全力量展开了一场枪战。有报道说，有327人在袭击事件中受伤。数十座房屋，包括住家和商店在袭击中受损。</p>
 <p>
 阿富汗总统加尼(Ashraf Ghani)在一项声明中对此次恐袭表示强烈谴责。正在海牙访问的联合国秘书长潘基文对受害者表示最沉痛的悼念并对其亲友表示慰问。他说：“我强烈谴责这些恐怖袭击。没有任何理由能够为袭击平民和安全力量作辩护。”潘基文还表示，必须坚决与恐怖袭击作斗争，国际社会必须团结起来。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔发生血腥恐袭爆炸</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）喀布尔市中心周二（４月１９日）发生一起严重爆炸事件，导致惨重人员伤亡。阿富汗总统贾尼对路透社作了通报。该国内政部一名发言人透露，爆炸发生在早晨时分，地点是喀布尔的一个繁忙市区。阿富汗新闻电视台TOLO News报道说，至少有２０人被炸死。阿富汗卫生部一名发言人表示，爆炸导致多人丧生，上者人数至少200，已有４３人被送往医院抢救。阿富汗国防部一名发言人称，爆炸发生在国防部附近，但声震全城。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19197564/19197562" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19197562_404,00.jpg" alt="Afghanistan Explosion in Kabul" title="安全人员加强戒备（2016.4.19）"></a>
-<p>安全人员加强戒备（2016.4.19）</p>
-</div> <p>
-极端伊斯兰组织塔利班宣布对此次爆炸袭击负责。塔利班发言人穆贾希德（Zabihullah Mujahid）称，塔利班成员成功进入了阿富汗情报机构建筑物内，实施了爆炸。阿富汗官方未证实这一说法。</p>
-<p>
-数月来，首都喀布尔以及阿富汗其余地区的安全状况恶化。一周前，塔利班宣布发动本年度春季攻势。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
