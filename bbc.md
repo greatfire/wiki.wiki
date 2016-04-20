@@ -33,7 +33,7 @@
 </h2>
 <p>《华盛顿自由灯塔报》引用五角大楼官员的话称，中国上周二试射的是新型的东风41洲际导弹，携带了两枚分导式弹头。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_south_china_sea_us_east_asia" target="bbc-mirror">南海争端：拉塞尔称美国是在为国际规则发声</a>
 </h2>
