@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYuk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件再曝香港政界要员</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴拿马文件显示，2002年唐英年就任香港工商及科技局局长的3天前，他将其拥有一半股权的从事机场生意的名为Fairs Alliance的公司转到父亲的名下，而唐英年仍是这个信托公司的受益者。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%8F%AD%E5%BC%80%E9%A6%99%E6%B8%AF%E7%81%B0%E8%89%B2%E9%87%91%E8%9E%8D%E5%9C%B0%E5%B8%A6/a-19185917" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”揭开香港灰色金融地带</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据香港《南华早报》报道，莫萨克•冯赛卡律师事务所30%的业务来自于中国客户，而该事务所最忙碌的办公室就在香港。 (14.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%9D%8E%E5%98%89%E8%AF%9A%E6%A6%9C%E4%B8%8A%E6%9C%89%E5%90%8D/a-19182936" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”李嘉诚“榜上有名”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据澳大利亚ABC电视台报道，香港首富李嘉诚也是“巴拿马文件”所涉及的莫萨克•冯赛卡律师事务所的客户。据报道，长江基建通过该事务所在香港的办公室，在巴拿马和英属维京群岛开设了一系列子公司。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E9%A6%99%E6%B8%AF%E6%98%AF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E7%9A%84%E4%B8%BB%E8%A6%81%E5%AE%A2%E6%88%B7/a-19170657" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和香港是"巴拿马文件"的主要客户</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“巴拿马文件”的主角 - 莫萨克•冯赛卡律所在中国大陆和香港揽有大宗生意。该律师事务所近三分之一的客户来源以上两地。
+(07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+据《香港01》的消息，自2002年起，唐英年在申报税务单上写道，"我已将我持有的所有家族公司股份转往由我父亲担任信托人的一个信托公司，我是该信托其中一名合资格受益人。我无权向该信托公司或其信托人发出指示。"换言之，唐英年从2002年开始没有为Fairs Alliance公司报税。</p>
+<p>
+唐英年于2002年7月加入董建华为特首的香港政府，被委任为工商科技局局长，2003年8月升任财政司司长，2007年6月至2011年9月任政务司司长，2012年参选特首败给了梁振英。按照香港行政会议成员利益申报制度的规定，官员必须申报有实质利益的投资。</p>
+<p>
+有律师对《香港01》表示，公开的巴拿马文件显示，即便在股权移交后，从法律上看唐英年仍然是Fairs Alliance公司的实质拥有人。因此，唐英年没有申报该公司则违反了行政会议有关申报税务的机制。香港立法会会计界议员梁继昌更是直白地表示，"就好像将钱收进一个信封后，申报自己只有一个信封"。</p>
+<p>
+唐英年通过发言人回应该事件，表示在担任政府官员期间，"一直严格按照行政会议及政府的申报利益机制，作出指定及合规申报，以高度透明方式处理事情。"</p>
+<p>
+另一名在巴拿马文件里榜上有名的香港官员是发展局局长陈茂波(Paul Chan Mo-po)。陈茂波曾在2013年即承认过家族拥有两家离岸公司EA（Excellent Assets Limited）和FM（Fidelity Management Limited）。新曝光的巴拿马文件告诉人们，早在上世纪九十年代，陈茂波家族就通过莫萨克・丰塞卡律所还开设了其他公司。</p>
+<p>
+香港特首梁振英执政班底的另一位行政会议成员陈智思(Bernard Chan)也卷入到巴拿马风波。据《一周刊》的报道，2013年陈智思分别拥有两家注册在英属维京群岛的离岸公司。查看陈智思当年的利益申报记录发现，陈均申明担任上述两家公司的董事，并持有其中一家公司1%的股份。但这两家公司均可避税的性质，外界不清楚陈智思公司的更多细节以及他在此涉及的经济利益。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息!</i></p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYth?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平呼吁官员多上网听取意见</a>
 </h2>
 <p>
@@ -755,92 +812,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IY3v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平提议规范干部家属经商行为</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这次由习近平主持的会议指出，规范领导干部配偶、子女及其配偶经商办企业行为是"贯彻全面从严治党要求的一个重要举措"。会议决定在上海先行开展试点的基础上，继续在北京、广东、重庆、新疆开展试点。</p>
-<p>
-新华社在其报道中引述与会人士称，中国当局今后"要严格界定经商办企业行为，细化规范程序，明确操作依据，确保规范工作有序进行；要把集中规范和日常监管有机结合起来，规范工作基本完成后，要转入常态化管理，推动形成常态化、长效化的制度安排。"</p>
-<p>
-中央全面深化改革领导小组由习近平本人担任组长，是中国共产党以及国家各领域改革的最高领导机构。三名副组长--总理李克强、中共中央书记处书记刘云山、副总理张高丽也参加了周一举行的会议。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19197179/19162853" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19162853_404,00.jpg" alt="Panama Papers Mossack Fonseca "></a>
-
-</div> <p>
-<b>"巴拿马文件"涉及习近平、刘云山、张高丽的家族成员</b></p>
-<p>
-在今年4月3日披露的"巴拿马文件"中，全球上百名政要以及社会名流在避税天堂开设离岸公司的事实被揭露。文件至少涉及8名现任或前任中共中央政治局常委的家人。习近平的姐夫、前总理李鹏的女儿也位列其中。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%91%9B%E6%B0%B8%E5%96%9C%E5%9B%A0%E8%AF%84%E8%AE%BA%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A2%AB%E7%9F%AD%E6%8B%98/a-19191812" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师葛永喜因评论“巴拿马文件”被短拘</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据推特等网络社交媒体的消息，中国维权律师葛永喜本周五曾一度被中国警方带走，据称原因是他在社交媒体上对涉及“巴拿马文件”的中国领导人发表的讽刺性评论。最新消息显示，葛永喜目前已获释放。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%AB%98%E5%B1%82%E9%A6%96%E6%AC%A1%E5%AF%B9%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A1%A8%E6%80%81/a-19175020" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国高层首次对"巴拿马文件"表态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>外交部长王毅是首位针对"巴拿马文件"公开表态的中国政府高层领导人。在与德国外长施泰因迈尔共同面对国际媒体的记者时，王毅表示中国政府已经看到了"巴拿马文件"所透露和澄清的信息，有意弄清事实真相。 (08.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E9%A6%99%E6%B8%AF%E6%98%AF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E7%9A%84%E4%B8%BB%E8%A6%81%E5%AE%A2%E6%88%B7/a-19170657" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和香港是"巴拿马文件"的主要客户</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”的主角 - 莫萨克•冯赛卡律所在中国大陆和香港揽有大宗生意。该律师事务所近三分之一的客户来源以上两地。
-(07.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E4%B9%8B%E5%AE%B6%E5%B1%9E%E8%97%8F%E5%AF%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA/a-19162432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”之家属藏富的中国领导人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”揭露上百名政要和名人如何在逃税天堂隐藏财富。据报道，文件涉及至少8名现任和前任中国政治局常委的家人，包括中国国家主席习近平的姐夫和前总理李鹏的女儿。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8%E4%B8%8D%E8%BF%9D%E6%B3%95%E4%BD%86%E6%B6%89%E5%AB%8C%E8%BF%9D%E6%B3%95/a-19164279" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">离岸公司不违法，但涉嫌违法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>政客、顶尖运动员、银行，他们的离岸公司常常不过是一个信箱，没有办公室。这种做法并非违法，但有违法的嫌疑。 (05.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-文件显示，2009年9月，习近平的姐夫邓家贵成为两家英属维尔京群岛空壳公司的独立董事和股东。这两家公司分别叫作Best Effect Enterprises Ltd 和Wealth Ming International Limited。法律咨询事务所莫萨克·冯赛卡帮助邓家贵取得前者的公司印章。当时，习近平是九名中共中央政治局常委之一、国家副主席。当习近平分别与2012年和2013年被任命为中共总书记以及国家主席时，邓家贵的这两家公司便被搁置。</p>
-<p>
-牵涉到"巴拿马文件"中的还有现任中共中央政治局常委刘云山、张高丽的家族成员(分别为刘云山的儿媳以及张高丽的女婿)。</p>
-<p>
-<b>最高层首次表态</b></p>
-<p>
-"巴拿马文件"披露后，中国外交部曾称之为"捕风捉影"，《环球时报》则称这是西方"打击非西方世界政治精英和关键组织的一种新手段"。中国高层首次对"巴拿马文件"表态的是外长王毅。他4月8日与德国外长施泰因迈尔(Frank-Walter Steinmeier)会晤时说，中国政府已经看到了"巴拿马文件"所透露和澄清的信息，有意弄清事实真相。</p>
-<p>
-而此次习近平在中央全面深化改革领导小组会议上的表态，则是中国最高领导人在"巴拿马文件"披露后首次就干部家属经商问题发表看法。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
