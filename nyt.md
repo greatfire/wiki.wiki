@@ -38,7 +38,13 @@
 </h2>
 <p>朱宁在其新书中提出“刚性泡沫”的概念，称中国政府为银行、国有企业，及楼市和股市等投资领域提供隐性担保，鼓励了高杠杆率，其危险性随着经济增长放缓而提高。                Nicolas Asfouri/Agence France-Presse — Getty Images                工人们在北京一处建筑工地。                                    Shanghai Advanced Institute of Finance                    朱宁                                 ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160420/c20letter/" target="nyt-mirror">反避税行动，美国为何执行双重标准</a>
+</h2>
+<p>“巴拿马文件”再次提醒世界金融不透明的严重性。美国虽然积极追查本国公司在海外的行为，但对自己国内的隐秘财富，却有失查处。透明度立法在州级政府阻力很大。                    Joshua Roberts/Reuters                    英国财政大臣乔治·奥斯本                    巴黎——借着又一批海量文件的外泄，记者们再度克尽职责，揭露了世界各地利用离岸公司隐藏财产的富豪与政要的名单。这一回，在“巴拿马文件”的推动下，数个欧洲国家的政府跟进新措施，试图揭开使它们损失无数税收的隐秘机制的面纱。“光是群情激愤，连一个子儿的税收也讨不回来，也...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20chinabattle/" target="nyt-mirror">河北水泥工人械斗，上演铲车大战</a>
 </h2>
@@ -104,7 +110,7 @@
 </h2>
 <p>三年前，党的喉舌《人民日报》还点名表扬《爸爸去哪儿》“以亲情为核心”，如今，广电总局却下令，禁止未成年人上真人秀节目，尤其是名人的孩子。孩子们可以是可爱的，蠢萌的，容易闹脾气的。但根据中国广播电视行业最高监管机构的规定，有一件事他们再也不可以做了，那就是成为中国电视真人秀的主角。国家新闻出版广电总局给出新的指导方针，禁止孩子——尤其是名人的孩子——参加电视真人秀节目。率先报道此事的官方通讯社新华社称，该禁令旨在防止儿童落入“一夜成名”的陷阱。出台上述监管规定，是中国政府持续收紧对快速增长的网络电视行业的控制而采取的最新举措。两家行业协会——其中一家是官方认可的机构——上月发布的新规，呈现出一项...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160419/c19afghanistan/" target="nyt-mirror">喀布尔自杀式爆炸数十人死亡</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160419/c19xp-columbus/" target="nyt-mirror">网络直播强奸，美国女孩面临重罪指控</a>
 </h2>
 <p>官员称，一位18岁少女目睹朋友被强奸时举起手机拍摄，并实时上传到Twitter的应用Periscope，获得很多人点赞。如定罪，她与施暴者面临40年以上的监禁。                THE ASSOCIATED PRESS                18岁的马里纳·洛尼纳在法庭上，她被控犯下绑架、强奸、性暴力以及纵容涉及未成年人的性事等罪行。                                    Franklin County Sheriff's Office, via Associated Press                    29岁的雷蒙德·盖茨。...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/c19chinatwitter/" target="nyt-mirror">Twitter首位大中华主管上任，“红色背景”惹争议</a>
-</h2>
-<p>被任命为Twitter首任大中华区主管的陈葵，因其在中国军队的工作背景而遭质疑。Twitter称并非试图在中国获得解禁。这显示出Twitter与中国的复杂关系。                Adam Dean for The New York Times                在中国平遥的一位游客。很多境外的中国用户对陈葵的任命表示谴责。                在被任命为Twitter首任大中华区主管这一天，陈葵(Kathy Chen)发推向人数庞大且话很多的用户群介绍自己。“非常感谢你们对我的支持，”在上周末通过Twitter大中华区官方推号发布的一段短视频中，新任大中华区...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
