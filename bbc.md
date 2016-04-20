@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
+</h2>
+<p>美国纽约南区联邦检察官说，希望英文简称ICIJ的“国际调查记者联盟”组织成员就“巴拿马文件”与其联络。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_g20_anticorruption" target="bbc-mirror">“中国暂停了一个二十国集团的反腐败工作组”</a>
+</h2>
+<p>路透社报道说，今年中国接任了20国集团主席国后，暂停了一个国际反腐败工作组。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_vid_china_space_interview" target="bbc-mirror">BBC专访吴伟仁：中国未来的太空计划</a>
 </h2>
 <p>中国探月工程总设计师吴伟仁院士接受了BBC采访，揭开了中国未来太空计划的神秘面纱。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>中国外交部发言人华春莹在例行的记者发布会上表示，斯怀尔的话忽视了事实，并且有歧视性，有偏见，严重违背了英国不选择立场的承诺。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_arctic" target="bbc-mirror">中国希望借全球变暖之机开辟北极航道</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>连同美国在内的八个国家周二呼吁采取紧急行动来应对全球钢铁产能过剩，因应中国及其他钢铁主要生产国无法在解决钢铁产业问题上达成协议。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_us_utah_porn_bill" target="bbc-mirror">美国犹他州宣布色情片是健康公害</a>
-</h2>
-<p>美国犹他州通过法案，成为首个宣布色情片是公众健康危机的地方。犹他州州长说，这项措施是为了“保护我们的家庭及年青人”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_test_df41_missile" target="bbc-mirror">美媒：中国再次试射陆基洲际弹道导弹</a>
-</h2>
-<p>《华盛顿自由灯塔报》引用五角大楼官员的话称，中国上周二试射的是新型的东风41洲际导弹，携带了两枚分导式弹头。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
