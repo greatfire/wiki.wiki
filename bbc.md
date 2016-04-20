@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_test_df41_missile" target="bbc-mirror">美媒：中国再次试射陆基洲际弹道导弹</a>
+</h2>
+<p>《华盛顿自由灯塔报》引用五角大楼官员的话称，中国上周二试射的是新型的东风41洲际导弹，携带了两枚分导式弹头。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_south_china_sea_us_east_asia" target="bbc-mirror">南海争端：拉塞尔称美国是在为国际规则发声</a>
 </h2>
 <p>美国国务院官员出席美国国会众议院外交委员会听证会，要求增加东亚和太平洋事务部门经费，结果引起民主党和共和党的争论。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_election_new_york" target="bbc-mirror">美国大选：特朗普和希拉里分别攻下纽约</a>
+</h2>
+<p>媒体民调预测，共和党的特朗普与民主党的希拉里·克林顿分别在纽约州的美国总统初选中获胜。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_cuba_party_castro" target="bbc-mirror">劳尔·卡斯特罗将继续担任五年古共领导人</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_iv_willylam_xi_speech_government_business" target="bbc-mirror">新闻分析：习近平谈干部子女经商重在“公关”</a>
 </h2>
 <p>中共推出干部子女经商管制试点。香港知名中国政治问题专家林和立认为，习近平出于维稳需要，不会对权钱利益网宣战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160419_coc_changzhou_school_pollution" target="bbc-mirror">大家谈中国：常州“中学污染事件”岂能摆乌龙？</a>
-</h2>
-<p>常州“中学污染事件”发生在常州地盘上，常州地方政府当然难辞其咎，发生这么大的污染事件，影响这么恶劣，应该追究相关责任人的责任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_russia_bastrykin" target="bbc-mirror">俄调查委员会主管促普京效法中国审查互联网</a>
-</h2>
-<p>俄罗斯调查委员会主管亚历山大·巴斯特雷金敦促俄罗斯效法中国审查互联网，拦截外国媒体进入，以作为“信息战争的有效屏障。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
