@@ -21,7 +21,7 @@
 </h2>
 <p>正在韩国访问的美国副国务卿布林肯告诉记者们说，为了回应朝鲜的威胁，美日韩三国将加深彼此间的军事情报分享。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_queen_90th_birthday" target="bbc-mirror">英国女王90岁寿辰将至 威廉王子向祖母致敬</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>媒体民调预测，共和党的特朗普与民主党的希拉里·克林顿分别在纽约州的美国总统初选中获胜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_cuba_party_castro" target="bbc-mirror">劳尔·卡斯特罗将继续担任五年古共领导人</a>
 </h2>
