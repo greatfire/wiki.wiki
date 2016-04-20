@@ -128,7 +128,7 @@
 </h2>
 <p>摄影师记录了一个叙利亚难民家庭从希腊长途跋涉至瑞典寻求庇护的旅程，展现了“庞大难民群体的全景及个体经历的苦难”。这是时报三年来获得的第四个普利策摄影类奖项。                Sergey Ponomarev for The New York Times                2015年11月16日。移民乘坐一艘土耳其船只抵达希腊莱斯沃斯岛斯卡拉村附近。                凭借关于欧洲难民的图片报道，来自《纽约时报》(The New York Times)的三位摄影记者与汤森路透(Thomson Reuters)共同获得了今年的普利策突发新闻摄影奖。这是《纽约时...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160418/c18heng/" target="nyt-mirror">13人集体脱北只是冰山一角（漫画）</a>
 </h2>
