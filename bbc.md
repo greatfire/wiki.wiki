@@ -21,7 +21,7 @@
 </h2>
 <p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国探月工程总设计师吴伟仁院士接受了BBC采访，揭开了中国未来太空计划的神秘面纱。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_exus_treasury_secretaries_uk_eu" target="bbc-mirror">美前财政部长称英国留在欧盟是“最佳希望”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国女王90岁大寿前夕，威廉王子接受BBC采访，回应对他的批判并表示：时候到了将承担更多王室责任。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_hongkong_ming_pao_editor" target="bbc-mirror">港《明报》突然辞退资深编辑 编采自由惹关注</a>
 </h2>
