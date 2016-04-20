@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160420_press_review_toxic_land" target="bbc-mirror">英媒：常州学校建在有毒废址上数百人患病</a>
+</h2>
+<p>《卫报》周三报道了江苏常州外国语学校学生因化学污染患病的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_jiangsu_haian_pollution_school" target="bbc-mirror">中国江苏再现“有毒学校”  政府宣布停产化工厂</a>
 </h2>
 <p>在常州“毒校”事件最终调查结果仍未完全公布的情况下，常州市所在的中国东南部经济大省江苏再次曝出“有毒学校”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>《华盛顿自由灯塔报》引用五角大楼官员的话称，中国上周二试射的是新型的东风41洲际导弹，携带了两枚分导式弹头。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_south_china_sea_us_east_asia" target="bbc-mirror">南海争端：拉塞尔称美国是在为国际规则发声</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_duterte_apologises_for_rape_remark" target="bbc-mirror">菲律宾总统候选人为不当强奸言论道歉</a>
 </h2>
 <p>一名澳大利亚传教士杰奎琳·哈米尔在1989年达沃市监狱的骚乱中遭性侵谋杀。而身为当时市长的杜特蒂却做出不雅评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_huangyu_deathpenalty" target="bbc-mirror">中国国家安全日之际 男子因间谍罪被判死刑</a>
-</h2>
-<p>《央视新闻》报道指出，黄宇因末位淘汰制被解职。由于心怀不满，他自2002年起向境外间谍机关出卖国家机密长达9年时间，期间还利用妻子及姐夫犯案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
