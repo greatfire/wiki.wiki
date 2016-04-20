@@ -51,7 +51,7 @@
 </h2>
 <p>4月21日是英女王伊丽莎白二世的90岁生日。这里回顾她这些年来的一些生活照片。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_nkorea_nuclear-test_6possibilities" target="bbc-mirror">观点：朝鲜半岛未来的六种可能性</a>
 </h2>
