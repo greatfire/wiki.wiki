@@ -32,7 +32,7 @@
 </h2>
 <p>朱宁在其新书中提出“刚性泡沫”的概念，称中国政府为银行、国有企业，及楼市和股市等投资领域提供隐性担保，鼓励了高杠杆率，其危险性随着经济增长放缓而提高。                Nicolas Asfouri/Agence France-Presse — Getty Images                工人们在北京一处建筑工地。                                    Shanghai Advanced Institute of Finance                    朱宁                                 ...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20chinabattle/" target="nyt-mirror">河北水泥工人械斗，上演铲车大战</a>
 </h2>
