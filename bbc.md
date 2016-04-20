@@ -21,7 +21,7 @@
 </h2>
 <p>在常州“毒校”事件最终调查结果仍未完全公布的情况下，常州市所在的中国东南部经济大省江苏再次曝出“有毒学校”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_changzhou_school_follow_up" target="bbc-mirror">常州外国语学校新址“毒污染”已知的几件事</a>
 </h2>
