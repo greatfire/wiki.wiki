@@ -57,7 +57,7 @@
 </h2>
 <p>八名前美国财政部部长表示，英国离开欧盟将是“危险的赌注”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_korea_japan_usa_blinken_china" target="bbc-mirror">美国证实将与日韩加强军情合作对应朝鲜</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国交通运输部近日发行其新编撰的《北极航行指南》，为计划航行北极西北航线的中国籍船舶提供全方位航海信息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_queen_birthday_photos" target="bbc-mirror">视频：英女王90寿辰 回看生活点滴</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>金正恩继续一意孤行，顶住制裁的压力，强行进行地下核试验和导弹试验，同时投资大量的资源修建核武器的运载平台和核武器库。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160420_press_review_toxic_land" target="bbc-mirror">英媒：常州学校建在有毒废址上数百人患病</a>
 </h2>
