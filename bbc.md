@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_panama_papers_us_investigation" target="bbc-mirror">巴拿马文件：美国将就相关案件展开调查</a>
+</h2>
+<p>美国纽约曼哈顿区检察官巴拉拉写信给“国际调查记者协会”，要求同这个组织与巴拿马文件项目相关的雇员或代表尽快会面，以便进行进一步的讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_breivik_human_rights_ruling" target="bbc-mirror">挪威杀人犯布雷维克控告政府不人道胜诉</a>
 </h2>
 <p>2011年7月发动恐怖攻击造成77人死亡的右翼极端分子布雷维克针对国家提出诉讼，声称自己在监禁期间受到“不人道、羞辱性和惩罚性”的对待。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_jiangsu_haian_pollution_school" target="bbc-mirror">中国江苏再现“有毒学校”  政府宣布停产化工厂</a>
 </h2>
 <p>在常州“毒校”事件最终调查结果仍未完全公布的情况下，常州市所在的中国东南部经济大省江苏再次曝出“有毒学校”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_australia_china_farm_sales" target="bbc-mirror">中资再竞购澳洲牧场 堪培拉延至大选后决定</a>
-</h2>
-<p>澳大利亚财长莫里斯宣布将等到估计即将来临的提前大选后才审议中国大康牧业收购Kidman牧场的申请。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
