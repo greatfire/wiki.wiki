@@ -134,7 +134,7 @@
 </h2>
 <p>官员称，一位18岁少女目睹朋友被强奸时举起手机拍摄，并实时上传到Twitter的应用Periscope，获得很多人点赞。如定罪，她与施暴者面临40年以上的监禁。                THE ASSOCIATED PRESS                18岁的马里纳·洛尼纳在法庭上，她被控犯下绑架、强奸、性暴力以及纵容涉及未成年人的性事等罪行。                                    Franklin County Sheriff's Office, via Associated Press                    29岁的雷蒙德·盖茨。...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/c19chinatwitter/" target="nyt-mirror">Twitter首位大中华主管上任，“红色背景”惹争议</a>
 </h2>
