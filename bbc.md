@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_queen_birthday_photos" target="bbc-mirror">视频：英女王90寿辰 回看生活点滴</a>
+</h2>
+<p>4月21日是英女王伊丽莎白二世的90岁生日。这里回顾她这些年来的一些生活照片。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_nkorea_nuclear-test_6possibilities" target="bbc-mirror">观点：朝鲜半岛未来的六种可能性</a>
 </h2>
 <p>金正恩继续一意孤行，顶住制裁的压力，强行进行地下核试验和导弹试验，同时投资大量的资源修建核武器的运载平台和核武器库。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>江苏常州外国语学校新址“毒污染”一事还在发酵，中国媒体与当地政府的“掐架”也仍在继续。BBC中文网为您整理目前此事件背景和存在争议的问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_china_steel_overcapacity" target="bbc-mirror">比利时会议无解：美国称中国应对全球钢铁产能过剩负责</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡真能体验吗？</a>
-</h2>
-<p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_shanghai_death_experience" target="bbc-mirror">上海死亡体验馆创办人：死亡能体验吗？</a>
 </h2>
 <p>上海黄浦区开办了一所“死亡体验馆”，着眼于表达生命的终极命题，为公众提供体验式的探索机会。</p>
 <p>
