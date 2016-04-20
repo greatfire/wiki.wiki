@@ -111,7 +111,7 @@
 </h2>
 <p>媒体民调预测，共和党的特朗普与民主党的希拉里·克林顿分别在纽约州的美国总统初选中获胜。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_cuba_party_castro" target="bbc-mirror">劳尔·卡斯特罗将继续担任五年古共领导人</a>
 </h2>
