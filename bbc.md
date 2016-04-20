@@ -51,7 +51,7 @@
 </h2>
 <p>澳大利亚副总理乔伊斯讽刺了好莱坞明星约翰尼·德普（也称：强尼·戴普）所作的道歉影片。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_tw_china_discuss_fraud_case" target="bbc-mirror">争议之中　台法务部将赴陆协商“第三地犯罪”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>阿富汗首都喀布尔发生恶性自杀炸弹袭击，至少造成28人死亡，329人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_duterte_apologises_for_rape_remark" target="bbc-mirror">菲律宾总统候选人为不当强奸言论道歉</a>
 </h2>
