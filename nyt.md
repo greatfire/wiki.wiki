@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160420/c20chinazhu/" target="nyt-mirror">金融学教授朱宁谈中国经济的“刚性泡沫”</a>
+</h2>
+<p>朱宁在其新书中提出“刚性泡沫”的概念，称中国政府为银行、国有企业，及楼市和股市等投资领域提供隐性担保，鼓励了高杠杆率，其危险性随着经济增长放缓而提高。                Nicolas Asfouri/Agence France-Presse — Getty Images                工人们在北京一处建筑工地。                                    Shanghai Advanced Institute of Finance                    朱宁                                 ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20chinabattle/" target="nyt-mirror">河北水泥工人械斗，上演铲车大战</a>
 </h2>
 <p>河北行唐县两个水泥搅拌站的工人为工程项目纠纷引发殴斗，六辆铲车相互冲撞，场面仿佛是在拍“变形金刚”电影。据报道，冲突中还动用了枪支，一名铲车工人身中枪伤。                CCTV, via Reuters                周日于河北省拍摄的手机视频显示，两家竞争建筑公司的工人，使用重型机械发生了对峙。                 香港——中国北方尘土飞扬的一条大街上两辆铲车的相撞，起初看来像是一起可能的工地事故。不过，随着一名目击者低声表示难以置信，相撞的暴力意图已非常清楚。这两辆铲车，像决斗的天牛举起硬角那样，把车斗高高举起，多次冲撞对方。另一辆铲车加入到战...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160418/c18asiamilitary/" target="nyt-mirror">美国南海军事部署是一场怎样的赌博</a>
 </h2>
 <p>美国国防部长的亚洲之行向其盟友传达了一个信号：美国将与它们合作，维护其南海共同利益。但此举也可能刺激中国采取更激进的行动，与美国抗衡。                Erik De Castro/Reuters                周五，美国国防部长阿什顿·B·卡特出席了在菲律宾奎松城举行的美菲联合军事演习闭幕式。                随约翰·C·斯坦尼斯号航空母舰于南海——上周，美国国防部长阿什顿·B·卡特(Ashton B. Carter)在亚洲地区视察了两艘航空母舰，披露了与印度和菲律宾达成的新军事协议。这基本上是在宣告，奥巴马政府决定更加依赖军事力量来制衡中国在这一...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160418/c18indonesia/" target="nyt-mirror">打破沉默，印尼首次公开讨论剿共大屠杀历史</a>
-</h2>
-<p>1965至1966年，印尼发生了针对共产党的大清洗运动，至少50万人被杀害。周一，印尼官方首次允许对此举行公开的讨论。幸存者希望这是揭开真相的第一步。                Rony Zakaria for The New York Times                普图·奥卡·苏坎达在雅加达的家中，他未经审判即被收监，坐了10年牢。                                    Associated Press                    1965年10月，印尼共产党青年组织被带至雅加达一所监狱。                    印度尼...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
