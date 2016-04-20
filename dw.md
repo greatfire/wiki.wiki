@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">挪威血案凶犯铁窗内打官司胜诉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）导致数十人死亡的挪威凶犯布雷维克（Anders Behring Breivik）在针对国家诉讼案中获得了部分胜诉。奥斯陆一家法院法官认为他在服刑期间遭到了"不人道"的对待。此前，布雷维克因被隔离关押而针对国家提起诉讼。法院指出，这名37岁的男子近5年来都被单独禁闭。布雷维克还提出自己的通信自由受到侵犯，但是法院认为他的这项权利并没有受到侵犯。</p>
+<p>
+布雷维克在法庭上表示，单独禁闭违反了欧洲人权公约。被告律师对裁决结果表示惊讶，但是还没有决定是否作出上诉。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="16191368">
+<div class="mediaItem" data-media-id="16191368">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_chi/2012/bchi120824_002_2408breivik_01o_sd"><input type="hidden" name="file_duration" value="145"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="布雷维克被判刑"><input type="hidden" name="media_id" value="16191368"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,16190614_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:25</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>布雷维克被判刑</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>2011年7月22日，布雷维克先是在奥斯陆政府区引爆一枚炸弹，导致8人死亡，之后他又前往于特岛，枪杀了参加社民党青年夏令营活动的69名成员，其中大部分是年轻人。2012年，布雷维克被判处有期徒刑21年。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国西部地区空气质量尤其差</a>
 </h2>
 <p>
@@ -811,57 +857,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYEh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陈葵背景受质疑 推特驳斥“染红”指责</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）知名社交网络平台推特（Twitter）任命陈葵为新的大中华区总经理的消息一经宣布，在网络上引起热议。其中争议的焦点就在于陈葵曾经有过在中国人民解放军和国家安全机构任职的经历，而推特至今仍然被北京的审查机构封锁。</p>
-<p>
-尽管在中国大陆无法通过正常渠道登陆使用，但是推特仍然是颇受华人欢迎的一个可以用母语自由表达观点的社交平台--尤其是生活在海外的华人。中国已经推出了本土化的"翻版"--微博，在这一网络平台上的言论受到政府的严格控制。</p>
-<p>
-旅居美国的媒体人温云超在他的个人推特上发表推文，称陈葵曾经为解放军二炮一研究所工作七年，后来还在一家与公安部有关系的合资企业担任CEO五年。"由于这个人事决定，人们不得不质疑推特的方向"，他写道。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="zh" dir="ltr">从陈葵 <a href="https://twitter.com/kathychen2016">@kathychen2016</a> 与新华社央视等党媒推特账号的热络互动来看，推特是盯上中国的大外宣经费了。一年好几百亿美元，分个零头，推特的财务报表就能改善不少。</p>— 北风（温云超, Yunchao Wen） (@wenyunchao) <a href="https://twitter.com/wenyunchao/status/721376158898614273">2016年4月16日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-陈葵1966年出生于上海，1987年从北方交通大学计算机专业毕业之后，在解放军研究机构担任技术工程师。在先后供职于数家信息技术公司之后，陈葵接任冠群金辰软件公司总经理，而据《环球时报》称，这家企业是美国国际联合电脑公司同中国公安部联合组建。</p>
-<p>
-新华社在其官方推特帐号上发文，祝贺陈葵获得这一任命。而这位新任推特中华"一姐"则回应表达感谢，并表示非常期待未来能够更紧密的合作。她在推特上发文，@cctvnews（央视新闻英文频道的官推帐户）写道："让我们通力协作，一起把中国的精彩故事讲给世界听！"</p>
-<p>
-中国国内外的推特用户中，有不少对陈葵的新职务表示质疑。他们有的质问道："你想要通过和共产党的媒体合作来达到什么目的？加强防火长城吗？"还有的网友直接写道："这不是共产党宣传的阵地，你走开。"</p>
-<p>
-对于网友的质疑和批评，推特日前作出回应解释道，在上世纪八十年代，大学生毕业之后国家给分配工作是非常正常的事情。而当时作为计算机专业的毕业生，她是解放军初级工程师的合适人选。该声明继续写道："随着九十年代中国经济改革开放的进一步推进，陈葵选择了追求在技术职业生涯的继续发展，并于1994年转到私营领域工作。"</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">A true love knot, elegant handcraft by local artisan, connects our hearts. <a href="https://twitter.com/hashtag/discoverChina?src=hash">#discoverChina</a> <a href="https://twitter.com/TwitterGCN">@TwitterGCN</a> <a href="https://t.co/omGM6K6ZQ6">pic.twitter.com/omGM6K6ZQ6</a></p>— Kathy Chen (@kathychen2016) <a href="https://twitter.com/kathychen2016/status/721180454498373632">2016年4月16日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-推特方面还强调，陈葵在金辰公司所扮演的角色是作为美方合作企业美国国际联合电脑公司的代表，她"从未为公安部工作过"。</p>
-<p>
-据悉陈葵的工作地点将设在香港。她的上一份工作是微软公司亚太地区的研发负责人。目前，陈葵尚未对推友的质疑做出正式回应。</p>
-<p>
-不过，《环球时报》倒是在4月19日发表了署名单仁平的评论文章，而且标题相当"劲爆"--《"共军"执掌推特中国区，这噱头火爆》。文章指出，推特并没有正式进入中国网络传播市场，它的中文用户圈大多是海外华人，"其中最活跃的是敌视中国政治体制的那个小圈子"。</p>
-<p>
-作者还解释道，陈葵这个"总经理"应属"销售总经理"，与推特"内容审查"大概不会有什么关系。在被宣布任命后与中国官媒的英文账号有过友好互动，这与她要进一步"开拓中国广告市场"，希望给中方留个好印象估计不无关系。</p>
-<p>
-最后这篇官媒评论文章还强调，推特不会变成中国的"微博"。"不过它如果想全面进入中国市场，就需围绕遵守中国法律做出相应调整。相信推特会为了公司的利益最大化而反复斟酌。"</p>
-<p>
-推特公司亚太区副总裁沙列什·拉奥（Shailesh Rao）曾对《南华早报》表示，推特在中国的发展策略主要是做广告生意，向中国网民提供社交平台使用"目前还不是一个选项"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
