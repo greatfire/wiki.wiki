@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_exus_treasury_secretaries_uk_eu" target="bbc-mirror">美前财政部长称英国留在欧盟是“最佳希望”</a>
+</h2>
+<p>八名前美国财政部部长表示，英国离开欧盟将是“危险的赌注”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_korea_japan_usa_blinken_china" target="bbc-mirror">美国证实将与日韩加强军情合作对应朝鲜</a>
 </h2>
 <p>正在韩国访问的美国副国务卿布林肯告诉记者们说，为了回应朝鲜的威胁，美日韩三国将加深彼此间的军事情报分享。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160420_fooc_the_hard-hitting_soap_syria" target="bbc-mirror">记者来鸿：爱情与炸弹--战火中的肥皂剧</a>
+</h2>
+<p>战乱中，叙利亚人同样追求爱情，同样要欢笑，要生活。火光下，各种感情都被放大。广播剧再煽情恐怕也不算耸人听闻吧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_uk_terror_response" target="bbc-mirror">英国百万工作者将接受应对恐怖袭击培训</a>
+</h2>
+<p>英国在繁忙地区就业的一百万人将在未来的一年里接受应对可能发生恐怖袭击的培训。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>中国交通运输部近日发行其新编撰的《北极航行指南》，为计划航行北极西北航线的中国籍船舶提供全方位航海信息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_queen_birthday_photos" target="bbc-mirror">视频：英女王90寿辰 回看生活点滴</a>
 </h2>
@@ -69,7 +87,7 @@
 </h2>
 <p>金正恩继续一意孤行，顶住制裁的压力，强行进行地下核试验和导弹试验，同时投资大量的资源修建核武器的运载平台和核武器库。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160420_press_review_toxic_land" target="bbc-mirror">英媒：常州学校建在有毒废址上数百人患病</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>美国国务院官员出席美国国会众议院外交委员会听证会，要求增加东亚和太平洋事务部门经费，结果引起民主党和共和党的争论。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_election_new_york" target="bbc-mirror">美国大选：特朗普和希拉里分别攻下纽约</a>
-</h2>
-<p>媒体民调预测，共和党的特朗普与民主党的希拉里·克林顿分别在纽约州的美国总统初选中获胜。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_cuba_party_castro" target="bbc-mirror">劳尔·卡斯特罗将继续担任五年古共领导人</a>
-</h2>
-<p>虽然现年84岁的劳尔·卡斯特罗将在2018年离开古巴总统的职位，但是古共中央第一书记被认为和总统的权力一样大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_swiss_muslim_shakehands" target="bbc-mirror">瑞士穆斯林男孩拒与女教师握手引发争议</a>
-</h2>
-<p>瑞士有关当局暂停了一个穆斯林家庭的入籍审批程序，因为这个家庭的两个男孩拒绝和女性教师握手。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
