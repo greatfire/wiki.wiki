@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZBm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的扎克伯格</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）腾讯创始人马化腾宣布将捐出一亿股腾讯股票作慈善的新闻引起了《南德意志报》的注意，该媒体本周三（4月20日）一篇题为《中国的扎克伯格》的文章先是提到脸书Facebook创始人扎克伯格："女儿马克斯出生不久，扎克伯格和妻子就在脸书上公开了一封给女儿的信，宣布将把99%脸书股份捐给一家慈善组织。"接着文章引出马化腾："虽然马没有扎克伯格那么大手笔，但一些人已经称他为中国的扎克伯格。因为这位互联网大亨愿将自己财富的约10%捐赠出去：马化腾宣布将捐出一亿股腾讯股票，捐赠给一家有医疗、教育、环保等项目的公益机构，这些股票市值约20亿美元。"<br></p>
+<p>
+作者接着"起底"了这位富豪："大学毕业后马化腾于1998年和同学共同创立了腾讯。"他们开发出一个中国风味的"ICQ"，名为"OICQ"。之后他们被"ICQ" 母公司AOL起诉，因为"OICQ"与当时十分流行的"ICQ"名字过于相似。于是"OICQ"成了"QQ"，这款软件风靡中国各地："因为前三年的财政赤字，马化腾和他的同事需要资金上的支持。2001年南非传媒集团Naspers加盟，直到今天，这家公司都还持有腾讯34%的股份，这些股份价值数十亿。因为腾讯现在是全球最大的互联网公司之一，这很大程度上离不开'微信'的功劳。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19201510/17316083" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17316083_404,00.jpg" alt="WeChat Logo" title="2011年问世的微信拥有庞大的客户群"></a>
+<p>2011年问世的微信拥有庞大的客户群</p>
+</div>
+<p>作者Christoph Giesen写到，2011年问世的微信在中国受到广泛的使用，这款App大约有7亿用户。现在在中国，微信成了普遍使用的通讯工具，人们通常不会互留电话而是互留微信。<br><br>
+文章接着又把话题转回马化腾的捐赠，指出，值得注意的是，这笔捐赠的股票并非是腾讯在中国注册公司的资产，而是该公司在开曼群岛注册公司的资产："由于对中国的司法缺乏信任，许多中国企业家都选择将母公司设置在避税天堂。看起来，仿佛马化腾也抱有类似的疑虑，早早将母公司'离岸化' 。这样做的好处是：可以更容易将在中国的收入转移到国外，另外，一旦他'失宠'于中国领导人，部分资金也不会遭到冻结。"<br><br>
+文章最后写到，现在看起来，腾讯和政府的关系颇为融洽，微信与政府部门有着广泛的合。比如，关于"巴拿马文件"以及卷入"巴拿马文件"中国权贵们的消息在微信一律遭到屏蔽。<br></p>
+<p>
+宝马高层的新东家</p>
+<p>
+《法兰克福汇报》则注意到了腾讯的另一个动作：根据多家媒体的报道，宝马的几名重量级人物，宝马i电动汽车的核心团队加入一家初创公司，这家企业是腾讯和台湾富士康的合资公司："根据报道，宝马的三元'大将' Dirk Abendroht、Benoit Jacob和Henrik Wenders都跳槽到一家名为刚起步的公司"Future Mobility Corporation"。另外，负责宝马旗下i8研发的Carsten Breitfeld也被这家公司挖走。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19201510/18414545" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18414545_401,00.jpg" alt="China 2015 Shanghai International Automobile Industry Exhibition" title="汽车制造商预计近几年中国绿色汽车的销量会大幅增长"></a>
+<p>汽车制造商预计近几年中国绿色汽车的销量会大幅增长</p>
+</div>
+<p>作者Hendrik Ankenbrand接着写到，中国经济报刊《21世纪经济报道》今年二月份报道指出，这家新公司专门研发电子汽车，总部位于深圳。研发中心不仅设置在深圳，也会设在台湾和慕尼黑。彭博社相关报道称，公司也打算在硅谷建立一家研发中心。生产地点则定在人工廉价的中国。</p>
+<p>
+文章接着写到，网络巨头腾讯不希望看到电动汽车市场被美国制造商特斯拉（Tesla）独占鳌头，而中国政府也愿意给本土企业提供支持，如有必要，企业可能会得到国有银行数十亿的贷款。作者写到："大约三十年持续得到西方汽车制造商，譬如大众的技术转让，但中国汽车行业依然在国际市场上竞争乏力，现在，中国人把赌注放在了新的电动汽车之上。"</p>
+<p>
+[摘编自其它媒体，不代表德国之声观点]</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZB2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS瞄准欧洲海滨度假胜地？</a>
 </h2>
 <p>
@@ -50,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZ5W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华盛顿与利雅得：不再亲密的盟友</a>
 </h2>
@@ -228,7 +268,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZ0Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟邻国望英国留步</a>
 </h2>
@@ -400,7 +440,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息!</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYsA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国暂停G20“反腐败工作组”</a>
 </h2>
@@ -835,62 +875,6 @@ rechts
 自上世纪90年代以来，巴赫曼多次触犯刑律，罪名包括故意伤害、入室行窃、偷盗和毒品买卖。据当地媒体报道，他曾受雇于德累斯顿的色情业从事有针对性的盗窃；1998年巴赫曼因盗窃罪被判两年零八个月徒刑后，逃往南非以躲避牢狱之灾。后来他在南非被移民局发现持无效签证，被迫返回德国。在德累斯顿服刑一段时间后，巴赫曼被提前假释，但后来又因其他罪行被判刑。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYBp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中钢铁争议持续</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一（4月18日）晚间，在布鲁塞尔举行的有关钢铁市场严峻形势的会议上，欧盟贸易专员玛姆斯托姆（Cecilia Malmström）对中国出口廉价钢铁产品表示不满。欧委会已针对中国实施一系列反倾销、反补贴措施。</p>
-<p>
-玛姆斯托姆在经合组织的这次会议上说，对许多企业而言，这是事关生死的时刻。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%A6%81%E6%B1%82%E7%BB%93%E6%9D%9F%E9%92%A2%E9%93%81%E4%B8%9A%E4%B8%8D%E5%85%AC%E5%B9%B3%E7%AB%9E%E4%BA%89/a-19192731" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟要求结束钢铁业“不公平”竞争</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲的钢铁危机令人担忧。价格下跌是导致这场危机的原因之一。欧盟委员会认为中国的“倾销”是导致危机的罪魁祸首。现在欧盟委员会正在努力寻求解决方案。
-(16.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9D%9E%E5%B8%B8%E8%81%94%E7%9B%9F%E6%AC%A7%E6%B4%B2%E9%92%A2%E9%93%81%E4%B8%9A%E9%9B%87%E4%B8%BB%E5%92%8C%E5%B7%A5%E4%BA%BA%E8%81%94%E6%89%8B%E6%95%B2%E8%AD%A6%E9%92%9F/a-19178042" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">非常联盟：欧洲钢铁业雇主和工人联手敲警钟</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>来自中国的倾销、欧洲生产标准的苛刻以及产能过剩，欧洲钢铁行业目前正深陷危机。为争取政界的支持，周一该行业的员工和雇主共同走上街头。 (11.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>北京驳斥指责</p>
-<p>
-但中国贸易部副部长张骥驳斥这样的指责。他说，中国出口的钢铁产品仅占总产量的14%。钢铁市场上供过于求的主要原因在于经济增长趋缓。</p>
-<p>
-今年2月，中国宣布计划裁减钢铁煤炭行业约180万个就业岗位。</p>
-<p>
-2015年，欧洲钢铁工业约有32.8万名员工。此外，钢铁行业也是汽车等工业重要的供货商。经合组织宣布，今年将再度举行会议，就钢铁市场困难形势举行磋商。</p>
-<p>
-<b>欧委会"反思"国家补贴</b></p>
-<p>
-在钢铁行业国家补贴的争议上，欧盟内部市场专员别恩科夫斯卡（Elzbieta Bienkowska）发出信号，欧委会可能作出让步。她向《法兰克福汇报》表示："我们必须讨论，在如何判断国家补贴的问题上采取更灵活的态度。"</p>
-<p>
-根据目前的规定，欧委会必须拒绝成员国为本国企业提供补贴。别恩科夫斯卡认为，鉴于钢铁行业的困难形势，欧委会至少应当反思这一做法。她说，欧盟必须商讨继续为该行业减负，"也包括碳排放交易的负担"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
