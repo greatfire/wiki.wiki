@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IYvY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔余震不断 救援紧张进行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）厄瓜多尔海滨再度发生强烈地震。太平洋海啸预警中心今天宣布，本次地震的震级为里氏6.2级。</p>
+<p>
+有关人员伤亡和财产损失的情况目前尚无报道。震中位于埃丝美拉达以西70公里处，距离地表大约十公里。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200504/19197437" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19197437_401,00.jpg" alt="Ecuador Erdbeben"></a>
+
+</div> <p>
+上周六，该国刚刚发生里氏7.8级强烈地震，这是该地区近几十年来最严重的一次地震灾害，港口城市瓜亚奎以及海滨旅游区受损严重。目前死亡数字已经超过五百人，还有更多的人下落不明。灾区局势严峻，但来自世界各地的救援也已全面展开。</p>
+<p>
+来自官方的消息称，目前确认死亡人数为525人，其中518人已经确定身份后移交家属。厄瓜多尔有关当局称，死亡人口中至少有11名外籍人士，包括三名哥伦比亚人，三名古巴人，两名加拿大人，其他三人分别来自多美尼加，英国和爱尔兰。救灾部门称，目前伤员人数为4605人，还有很多人下落不明。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200504/19199765" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19199765_401,00.jpg" alt="Ecuador Trümmer Erdbeben Vermisstensuche "></a>
+
+</div> <p>
+厄瓜多尔外交部长纪尧姆·朗（Guillaume Long）透过推特向来自世界各地的援助表示感谢："兄弟国家表现出的团结精神让我们非常高兴。有些国家还派来了救援人员，这在当前至关重要。"媒体报道称，目前已有20个国家向厄瓜多尔灾区派遣了专家队伍，其中包括救援人员，医生以及消防队。德国救援队伍也已抵达灾区。这位外长周二还会晤联合国紧急救助协调专员斯蒂凡·奥伯里安（Stephen Obrien)。奥伯里安今天将前往灾区实地考察，并研判联合国提供援助的可能性。</p>
+<p>
+美国总统奥巴马也已承诺对灾区提供援助。奥巴马致电厄瓜多尔总统克雷亚时表示，美国将尽全力提供支持。克雷亚表示，这是该国1949nia年以来经历的最严重灾难。1949年该国发生里氏6.8级地震，造成至少5000人丧生。克雷亚表示，本次地震后重建工作将需要投入大约20至30亿美元。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IYuk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件再曝香港政界要员</a>
 </h2>
 <p>
@@ -182,7 +218,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果：中国曾要源代码 我们没给</a>
 </h2>
@@ -741,74 +777,6 @@ rechts
 <br>
 朱耀明：我们看到年轻人走出来，我是乐观的。我自己72岁了，还有多少年呢？现在的官员也都六、七十岁了。未来是下一代的。我希望他们对未来做出正确的决定。我们过去也是这样争取的。他们之间有不合的地方，没有关系，因为任何公民社会的发展都要经历这个过程。每个团体本身目前关注的重点不一样，但是如果他们能找到共同的议题，他们就能联合起来。他们才刚刚起步，不能在开端就判断他们未来会怎样。如果发展民主是他们共同的议题，那么他们可能会慢慢走到一起。还有，一些团体有历史的背景，相互之间过去也有合作过。比如 （"香港众志"的秘书长）黄之锋是之前学民思潮的召集人，因此整个公民社会中我们不会限制团体的数量，这也不是我们能够决定的。当他们朝一个方向发展，那才是真正的力量所在，所以我并不悲观。<br><br><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i><br><br></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IY8h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国表态支持国际法庭仲裁南海案</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%9C%BA%E9%A6%96%E6%AC%A1%E9%99%8D%E8%90%BD%E4%BA%89%E8%AE%AE%E4%BA%BA%E5%B7%A5%E5%B2%9B%E6%B0%B8%E6%9A%91%E7%A4%81/a-19195182" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国军机首次降落争议人工岛永暑礁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年年底建成的永暑礁机场周日迎来中国的首架军机。中国国防部说，此举旨在抢救生命垂危的岛上工人。 (18.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E9%98%B2%E9%95%BF%E7%99%BB%E8%88%AA%E6%AF%8D%E6%B8%B8%E5%BC%8B%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7/a-19191153" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美防长登航母游弋南中国海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周五（4月15日），美国国防部长卡特登上了在南中国海航行的美国航母。同一天，中国国防部发布消息称，中央军委副主席范长龙最近赴南沙群岛相关岛礁视察。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E7%9A%84%E5%B9%B3%E8%A1%A1%E4%B9%8B%E6%9C%AF/a-19185102" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：澳大利亚的平衡之术</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>澳大利亚总理特恩布尔带领千人代表团展开在中国八个城市的访问之旅。德国之声专栏作者泽林认为，对于澳大利亚来说，中国变得越来越重要，尤其与美国相比。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%9B%A0%E6%B5%B7%E6%B4%8B%E5%AE%89%E4%BF%9D%E5%A3%B0%E6%98%8E%E5%8F%AC%E8%A7%81%E6%97%A5%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF/a-19179885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京因《海洋安保声明》召见日驻华大使</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外交部因七国集团外长会议发表《海洋安保声明》而召见了日本驻华大使以及其他6国的驻华公使。此前中国外交部发言人已对该声明表示了不满。 (12.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）北京称，海牙永久仲裁法庭在此案上没有司法管辖权。菲律宾于2013年向仲裁庭提交了诉状。预计今年年中将作出裁决。</p>
-<p>
-英国外交部次官斯怀尔（Hugo Swire）4月18日向一家华盛顿智库表示，中国的强硬行动导致南中国海紧张情势加剧。他说，仲裁庭作出的任何判决都对双方有约束力，但这也可以成为中菲重新对话的契机。</p>
-<p>
-斯怀尔在"战略与国际研究中心"表示，英国将与美国及更广泛的国际社会站在同一立场上，对相关裁决作出回应。</p>
-<p>
-斯怀尔同时驳斥有关英国不愿挑战北京、因为希望获得中国投资的说法。他说，伦敦将"继续为支持规则、反对压制而响亮发声"。</p>
-<p>
-去年10月中国国家主席习近平访英期间，两国签署超过300亿英镑的商业协定，包括中国投资英格兰核电站的计划。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
