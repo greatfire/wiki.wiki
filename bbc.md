@@ -87,7 +87,7 @@
 </h2>
 <p>一名澳大利亚传教士杰奎琳·哈米尔在1989年达沃市监狱的骚乱中遭性侵谋杀。而身为当时市长的杜特蒂却做出不雅评论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_huangyu_deathpenalty" target="bbc-mirror">中国国家安全日之际 男子因间谍罪被判死刑</a>
 </h2>
