@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZ0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲尔德·卡斯特罗伤感说"再见"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"也许这是我最后一次在这个大厅发表讲话"，古巴共产党的七大会议闭幕式上，菲德尔·卡斯特罗对与会的党代表说，他即将年满90周岁，生命总会有个尽头。人们能够看到的电视画面显示，1000多名党代表们以及列席会议的客人，对老卡斯特罗的讲话报以热烈的掌声并齐声有节奏地呼喊"菲德尔、菲德尔！"革命胜利后，菲德尔·卡斯特罗以苏联一党制为样板，统治古巴长达近半个世纪。2006年，菲德尔因健康原因将大权交给了弟弟劳尔·卡斯特罗。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%A7%E7%BB%AD%E6%94%B9%E9%9D%A9-%E5%8A%B3%E5%B0%94%E4%B8%BA%E5%8F%A4%E5%85%B1%E4%B8%83%E5%A4%A7%E5%AE%9A%E8%B0%83/a-19195245" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"继续改革" 劳尔为古共"七大"定调</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>古巴领导人劳尔·卡斯特罗当地时间4月16日在古共第七次代表大会上作开幕报告，为"国门开放路线"作辩护，要求实现领导机构年轻化，同时强调“永不放弃社会主义”。 (18.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%A4%E5%85%B1%E4%B8%83%E5%A4%A7-%E7%BB%8F%E6%B5%8E%E6%94%B9%E9%9D%A9%E4%B8%BA%E9%87%8D%E7%82%B9/a-19190419" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">古共"七大" 经济改革为重点</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>古巴共产党"七大"4月16日开幕，深化经济改革和进一步缓和与前宿敌美国的关系是大会中心议题。此次大会很可能是劳尔·卡斯特罗以党和国家及政府最高领导人的多重身份出席的最后一次党代会。
+(15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%8F%A4%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E6%99%A4%E6%96%B0%E7%AF%87%E7%AB%A0-%E6%97%A7%E5%88%86%E6%AD%A7/a-19132535" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美古领导人会晤：新篇章 旧分歧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马和古巴领导人劳尔·卡斯特罗在哈瓦那举行历史性会晤。之后的联合记者会上，两人不仅在人权问题上表达了不同观点，针对两国关系深化的障碍，双方也存在分歧。 (21.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+古巴七大会议期间，劳尔·卡斯特罗毫无悬念地被选为古共第一总书记，但他暗示不会将该职履行到5年后的下届党代会。现年84岁的劳尔·卡斯特罗还宣布，2018年从国家元首的位置上退下来。</p>
+<p>
+除卡斯特罗外，85岁的本图拉（José Ramón Machado Ventura）是另一位革命元老，当选古共第二总书记。劳尔·卡斯特罗还为本届大会带来一套致力于党内年轻化的建议：新任中央委员的年龄不得超过60岁。计划在2021年八大举行前全面落实该计划。</p>
+<p>
+大会全体通过了党的路线。依照这一路线，过去数年里开启经济改革将继续深入，劳尔·卡斯特罗说，改革不能急躁，但也不能停滞不前。他强调指出，"古巴社会主义体制决不会使用新自由主义的药方。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZ0Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟邻国望英国留步</a>
 </h2>
 <p>
@@ -56,7 +108,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYvY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">厄瓜多尔余震不断 救援紧张进行</a>
 </h2>
@@ -761,24 +813,6 @@ rechts
 极端伊斯兰组织塔利班宣布对此次爆炸袭击负责。塔利班发言人穆贾希德（Zabihullah Mujahid）称，塔利班成员成功进入了阿富汗情报机构建筑物内，实施了爆炸。阿富汗官方未证实这一说法。</p>
 <p>
 数月来，首都喀布尔以及阿富汗其余地区的安全状况恶化。一周前，塔利班宣布发动本年度春季攻势。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYA8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔自杀式袭击造成至少28人死亡</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）一名自杀性袭击者周二在喀布尔中心城区引爆汽车炸弹，造成大量人员伤亡。袭击的目标是阿富汗情报机构的办公室。美国大使馆、北约驻阿富汗总部以及该国各政府部门都坐落在该地区。</p>
-<p>
-阿富汗塔利班已宣布对袭击负责。这是塔利班在全国展开春季攻势以来首次如此规模的袭击事件。</p>
-<p>
-喀布尔警方发言人穆贾迪（Basir Mujahid)说，至少28人在袭击中丧生，其中绝大多数是平民。爆炸后塔利班武装和阿富汗安全力量展开了一场枪战。有报道说，有327人在袭击事件中受伤。数十座房屋，包括住家和商店在袭击中受损。</p>
-<p>
-阿富汗总统加尼(Ashraf Ghani)在一项声明中对此次恐袭表示强烈谴责。正在海牙访问的联合国秘书长潘基文对受害者表示最沉痛的悼念并对其亲友表示慰问。他说：“我强烈谴责这些恐怖袭击。没有任何理由能够为袭击平民和安全力量作辩护。”潘基文还表示，必须坚决与恐怖袭击作斗争，国际社会必须团结起来。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
