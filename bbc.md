@@ -87,7 +87,7 @@
 </h2>
 <p>中国外交部发言人华春莹在例行的记者发布会上表示，斯怀尔的话忽视了事实，并且有歧视性，有偏见，严重违背了英国不选择立场的承诺。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_arctic" target="bbc-mirror">中国希望借全球变暖之机开辟北极航道</a>
 </h2>
