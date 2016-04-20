@@ -87,13 +87,13 @@
 </h2>
 <p>一名澳大利亚传教士杰奎琳·哈米尔在1989年达沃市监狱的骚乱中遭性侵谋杀。而身为当时市长的杜特蒂却做出不雅评论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_huangyu_deathpenalty" target="bbc-mirror">中国国家安全日之际 男子因间谍罪被判死刑</a>
 </h2>
 <p>《央视新闻》报道指出，黄宇因末位淘汰制被解职。由于心怀不满，他自2002年起向境外间谍机关出卖国家机密长达9年时间，期间还利用妻子及姐夫犯案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾“变天”将至 两岸关系走下坡？</a>
 </h2>
