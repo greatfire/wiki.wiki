@@ -129,7 +129,7 @@
 </h2>
 <p>江苏常州外国语学校新址“毒污染”一事还在发酵，中国媒体与当地政府的“掐架”也仍在继续。BBC中文网为您整理目前此事件背景和存在争议的问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_china_steel_overcapacity" target="bbc-mirror">比利时会议无解：美国称中国应对全球钢铁产能过剩负责</a>
 </h2>
