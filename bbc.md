@@ -39,7 +39,7 @@
 </h2>
 <p>震后第四天，BBC记者白洛宾来到熊本县一处小型超市附近， 看看在灾害过后，当地人是如何购物，以维持正常生活的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_xi_china_internet_meeting" target="bbc-mirror">习近平主持网络工作会议 强调“包容和耐心”</a>
 </h2>
