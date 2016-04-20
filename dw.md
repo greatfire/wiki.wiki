@@ -695,7 +695,7 @@ rechts
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXmD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印防长访华   敏感话题不少</a>
 </h2>
