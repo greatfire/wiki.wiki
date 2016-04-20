@@ -110,7 +110,7 @@
 </h2>
 <p>塔利班武装分子声称制造了这起汽车炸弹袭击。袭击发生在喀布尔市中心人流稠密地段。城市袭击已经成为叛乱分子惯用的手段，帮助他们制造混乱，为他们带来媒体关注。                Wakil Kohsar/Agence France-Presse — Getty Images                喀布尔周二发生炸弹袭击之后，一名伤者接受抢救。                                    Massoud Hossaini/Associated Press                    阿富汗安全部队在周二袭击事件现场。               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/cc19sino-russian/" target="nyt-mirror">中俄友谊隐瞒的历史真相</a>
 </h2>

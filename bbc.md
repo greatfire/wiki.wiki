@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_australia_china_farm_sales" target="bbc-mirror">中资再竞购澳洲牧场 堪培拉延至大选后决定</a>
+</h2>
+<p>澳大利亚财长莫里斯宣布将等到估计即将来临的提前大选后才审议中国大康牧业收购Kidman牧场的申请。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_changzhou_school_follow_up" target="bbc-mirror">常州外国语学校新址“毒污染”已知的几件事</a>
 </h2>
 <p>江苏常州外国语学校新址“毒污染”一事还在发酵，中国媒体与当地政府的“掐架”也仍在继续。BBC中文网为您整理目前此事件背景和存在争议的问题。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>媒体民调预测，共和党的特朗普与民主党的希拉里·克林顿分别在纽约州的美国总统初选中获胜。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_cuba_party_castro" target="bbc-mirror">劳尔·卡斯特罗将继续担任五年古共领导人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_world_kabul_suicide_attack" target="bbc-mirror">喀布尔发生恶性自杀袭击 死伤惨重</a>
 </h2>
 <p>阿富汗首都喀布尔发生恶性自杀炸弹袭击，至少造成28人死亡，329人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_duterte_apologises_for_rape_remark" target="bbc-mirror">菲律宾总统候选人为不当强奸言论道歉</a>
-</h2>
-<p>一名澳大利亚传教士杰奎琳·哈米尔在1989年达沃市监狱的骚乱中遭性侵谋杀。而身为当时市长的杜特蒂却做出不雅评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
