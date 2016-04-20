@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_china_steel_overcapacity" target="bbc-mirror">比利时会议无解：美国称中国应对全球钢铁产能过剩负责</a>
+</h2>
+<p>连同美国在内的八个国家周二呼吁采取紧急行动来应对全球钢铁产能过剩，因应中国及其他钢铁主要生产国无法在解决钢铁产业问题上达成协议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_us_utah_porn_bill" target="bbc-mirror">美国犹他州宣布色情片是健康公害</a>
 </h2>
 <p>美国犹他州通过法案，成为首个宣布色情片是公众健康危机的地方。犹他州州长说，这项措施是为了“保护我们的家庭及年青人”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国国务院官员出席美国国会众议院外交委员会听证会，要求增加东亚和太平洋事务部门经费，结果引起民主党和共和党的争论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_election_new_york" target="bbc-mirror">美国大选：特朗普和希拉里分别攻下纽约</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_ana_taiwan_china_crossstraight" target="bbc-mirror">观察：台湾变天将至 两岸关系走下坡？</a>
 </h2>
 <p>台湾代表在比利时钢铁生产会议高层会被请出场、遣送电信诈骗嫌犯是否意味着两岸关系在蔡英文接任总统之前就开始恶化？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_us_elections_newyork_primaries" target="bbc-mirror">美国大选：纽约州初选候选人力举地区关系</a>
-</h2>
-<p>美国民主党和共和党周二（19日）在纽约举行初选，两党角逐总统提名的各候选人力争这个重要地区的支持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
