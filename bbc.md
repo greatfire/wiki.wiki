@@ -63,7 +63,7 @@
 </h2>
 <p>虽然现年84岁的劳尔·卡斯特罗将在2018年离开古巴总统的职位，但是古共中央第一书记被认为和总统的权力一样大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_swiss_muslim_shakehands" target="bbc-mirror">瑞士穆斯林男孩拒与女教师握手引发争议</a>
 </h2>
