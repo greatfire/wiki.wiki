@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160420/tc20well-gap-year/" target="nyt-mirror">高中毕业后，不必忙着上大学（英文）</a>
+</h2>
+<p>在进入大学前，并不是每个人都准备好了。间隔年则可以帮助学生在面对诸如酒精、性爱等事物时做出更好的选择，更有目标性地度过大学时光。（中文网欢迎读者试译本文。）                                                            摘要：在进入大学前，并不是每个人都准备好了。间隔年则可以帮助学生在面对诸如酒精、性爱等事物时做出更好的选择，更有目标性地度过大学时光。Not every child who gets into college is ready to go. For some, taking a “gap year” — deferring...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160420/t20climate/" target="nyt-mirror">全球气温连续11个月创同比新高</a>
 </h2>
 <p>数据显示，今年前三个月的气温均超过2015年同期，已连续11个月刷新温度纪录。创纪录的高温给巴黎气候协议的控温目标带来挑战。但科学家认为厄尔尼诺将走向衰减。                Rungroj Yongrit/European Pressphoto Agency                泰国北部南邦府的美昌水库几乎干涸，摄于今年3月。全球变暖加剧了当前的厄尔尼诺现象。                今年一开始，全球气温就频频刷新纪录。美国国家海洋与大气管理局（National Oceanic and Atmospheric Administration，简称NOAA）的新数据显...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19lens-refugees/" target="nyt-mirror">普利策突发新闻摄影奖：难民的苦难之路</a>
 </h2>
 <p>摄影师记录了一个叙利亚难民家庭从希腊长途跋涉至瑞典寻求庇护的旅程，展现了“庞大难民群体的全景及个体经历的苦难”。这是时报三年来获得的第四个普利策摄影类奖项。                Sergey Ponomarev for The New York Times                2015年11月16日。移民乘坐一艘土耳其船只抵达希腊莱斯沃斯岛斯卡拉村附近。                凭借关于欧洲难民的图片报道，来自《纽约时报》(The New York Times)的三位摄影记者与汤森路透(Thomson Reuters)共同获得了今年的普利策突发新闻摄影奖。这是《纽约时...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160418/c18heng/" target="nyt-mirror">13人集体脱北只是冰山一角（漫画）</a>
-</h2>
-<p>13名朝鲜公民本月从中国集体脱北，成为金正恩统治期间规模最大的集体出逃事件。对朝鲜来说这并非个例，当局无法阻止脱北愈演愈烈。                                                 “曾经还发生过更多的出逃事件，敬爱的领袖……”4月，13名朝鲜驻外餐厅的员工集体脱北，前往韩国寻求政治庇护。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
