@@ -57,13 +57,13 @@
 </h2>
 <p>日本的三菱汽车举行记者会，对该公司的两款汽车油耗造假道歉。造假的消息传出后，该公司股价下跌了15%。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/04/160420_focusonchina_mabufang_house" target="bbc-mirror">透视中国：马步芳故居颠覆中国的政治正确</a>
 </h2>
 <p>中共治理下的国家的政治正统和政治正确几经修正，仍处于混乱和矛盾状态。最近青海省西宁市的旧军阀马步芳故居成了互联网的热门话题即为一例。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_south_china_sea_china_reax" target="bbc-mirror">中国抗议英官员有关海牙仲裁南海争端表态</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>《华盛顿自由灯塔报》引用五角大楼官员的话称，中国上周二试射的是新型的东风41洲际导弹，携带了两枚分导式弹头。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_south_china_sea_us_east_asia" target="bbc-mirror">南海争端：拉塞尔称美国是在为国际规则发声</a>
 </h2>

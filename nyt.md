@@ -32,7 +32,7 @@
 </h2>
 <p>梁还被判处800小时的社区服务。检察官称没有证据证明梁存心杀人，加之他没有犯罪纪录，对公众安全没有威胁，因此不寻求对其进行监禁。被杀黑人的家属对量刑不满。                Bryan R. Smith for The New York Times                前纽约市警察彼得·梁本周二离开布鲁克林的州最高法院。他在2014年11月开枪打死了阿凯·格利。本周二，法院宣判他无需入狱服刑。                                    Karsten Moran for The New York Times                   ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160420/c20chinazhu/" target="nyt-mirror">金融学教授朱宁谈中国经济的“刚性泡沫”</a>
 </h2>
