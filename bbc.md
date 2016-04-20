@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_us_utah_porn_bill" target="bbc-mirror">美国犹他州宣布色情片是健康公害</a>
+</h2>
+<p>美国犹他州通过法案，成为首个宣布色情片是公众健康危机的地方。犹他州州长说，这项措施是为了“保护我们的家庭及年青人”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_test_df41_missile" target="bbc-mirror">美媒：中国再次试射陆基洲际弹道导弹</a>
 </h2>
 <p>《华盛顿自由灯塔报》引用五角大楼官员的话称，中国上周二试射的是新型的东风41洲际导弹，携带了两枚分导式弹头。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_us_elections_newyork_primaries" target="bbc-mirror">美国大选：纽约州初选候选人力举地区关系</a>
 </h2>
 <p>美国民主党和共和党周二（19日）在纽约举行初选，两党角逐总统提名的各候选人力争这个重要地区的支持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160419_iv_willylam_xi_speech_government_business" target="bbc-mirror">新闻分析：习近平谈干部子女经商重在“公关”</a>
-</h2>
-<p>中共推出干部子女经商管制试点。香港知名中国政治问题专家林和立认为，习近平出于维稳需要，不会对权钱利益网宣战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
