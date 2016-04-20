@@ -21,7 +21,7 @@
 </h2>
 <p>美国纽约曼哈顿区检察官巴拉拉写信给“国际调查记者协会”，要求同这个组织与巴拿马文件项目相关的雇员或代表尽快会面，以便进行进一步的讨论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_breivik_human_rights_ruling" target="bbc-mirror">挪威杀人犯布雷维克控告政府不人道胜诉</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>金正恩继续一意孤行，顶住制裁的压力，强行进行地下核试验和导弹试验，同时投资大量的资源修建核武器的运载平台和核武器库。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160420_press_review_toxic_land" target="bbc-mirror">英媒：常州学校建在有毒废址上数百人患病</a>
 </h2>
