@@ -27,7 +27,7 @@
 </h2>
 <p>连同美国在内的八个国家周二呼吁采取紧急行动来应对全球钢铁产能过剩，因应中国及其他钢铁主要生产国无法在解决钢铁产业问题上达成协议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_us_utah_porn_bill" target="bbc-mirror">美国犹他州宣布色情片是健康公害</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国务院官员出席美国国会众议院外交委员会听证会，要求增加东亚和太平洋事务部门经费，结果引起民主党和共和党的争论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_election_new_york" target="bbc-mirror">美国大选：特朗普和希拉里分别攻下纽约</a>
 </h2>
