@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160420/t20climate/" target="nyt-mirror">全球气温连续11个月创同比新高</a>
+</h2>
+<p>数据显示，今年前三个月的气温均超过2015年同期，已连续11个月刷新温度纪录。创纪录的高温给巴黎气候协议的控温目标带来挑战。但科学家认为厄尔尼诺将走向衰减。                Rungroj Yongrit/European Pressphoto Agency                泰国北部南邦府的美昌水库几乎干涸，摄于今年3月。全球变暖加剧了当前的厄尔尼诺现象。                今年一开始，全球气温就频频刷新纪录。美国国家海洋与大气管理局（National Oceanic and Atmospheric Administration，简称NOAA）的新数据显...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20china/" target="nyt-mirror">中国公民被指从事间谍活动获死刑</a>
 </h2>
 <p>这名前计算机工程师被指向外国间谍出售15万封机密文件，获利约70万美元。这是中国近年规模最大的泄密事件之一。分析称该案突显政府在国家安全事务上的强硬立场。北京——官方媒体周二的报道，因向外国间谍出售15万封机密文件，一名前计算机工程师被中国政府判处死刑。这一案件显示出中国政府在打击间谍行动和其他安全威胁方面日益严厉。据中国官方广播电视机构中央电视台报道，41岁的黄宇之前在成都一家研究机构从事密码学研究。在2002至2011年间，他出卖了包括军方密码在内的诸多资料，从中获利约70万美元。政府没有详细指明他所协助的是哪几家间谍机构。这是2008年以后第一起中国公民因从事间谍活动而被判处死刑的案例。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160418/c18heng/" target="nyt-mirror">13人集体脱北只是冰山一角（漫画）</a>
 </h2>
 <p>13名朝鲜公民本月从中国集体脱北，成为金正恩统治期间规模最大的集体出逃事件。对朝鲜来说这并非个例，当局无法阻止脱北愈演愈烈。                                                 “曾经还发生过更多的出逃事件，敬爱的领袖……”4月，13名朝鲜驻外餐厅的员工集体脱北，前往韩国寻求政治庇护。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160418/t18ledbetter/" target="nyt-mirror">英文新书讲述马云的商业帝国之路</a>
-</h2>
-<p>前阿里巴巴顾问，邓肯·克拉克的新书《阿里巴巴：马云的商业帝国》本月在美国出版。从一个普通学生，到商业帝国的铸造者，也许没什么能够阻挡他重新塑造西方商业世界。                Jewel Samad/Agence France-Presse — Getty Images                2014年9月19日，马云在纽约证券交易所。                《阿里巴巴：马云的商业帝国》(Alibaba: The House That Jack Ma Built)。邓肯·克拉克(Duncan Clark)著。有插图。287页。Ecco/HarperCollins出版...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
