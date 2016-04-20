@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_korea_japan_usa_blinken_china" target="bbc-mirror">美国证实将与日韩加强军情合作对应朝鲜</a>
+</h2>
+<p>正在韩国访问的美国副国务卿布林肯告诉记者们说，为了回应朝鲜的威胁，美日韩三国将加深彼此间的军事情报分享。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_queen_90th_birthday" target="bbc-mirror">英国女王90岁寿辰将至 威廉王子向祖母致敬</a>
 </h2>
 <p>英国女王90岁大寿前夕，威廉王子接受BBC采访，回应对他的批判并表示：时候到了将承担更多王室责任。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_hongkong_ming_pao_editor" target="bbc-mirror">港《明报》突然辞退资深编辑 编采自由惹关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_swiss_muslim_shakehands" target="bbc-mirror">瑞士穆斯林男孩拒与女教师握手引发争议</a>
 </h2>
 <p>瑞士有关当局暂停了一个穆斯林家庭的入籍审批程序，因为这个家庭的两个男孩拒绝和女性教师握手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160419_nkorea_nuclear_us_warning" target="bbc-mirror">美国称朝鲜第五次核试验将引发更强制裁</a>
-</h2>
-<p>有专家预测，朝鲜可能很快进行第五次核试验，也许会把核试时间选择在5月份的党代会召开之前。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
