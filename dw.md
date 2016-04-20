@@ -17,6 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZNe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国证实多达500人在地中海上遇难</a>
+</h2>
+<p>
+<p>
+<b>（德国之声中文网）</b>本周一，意大利官方称有数百名难民在地中海上遇难，但联合国难民署尚无法证实该消息。周三，联合国难民署表示，据获救难民报告，确实有多达500名难民在海上遇难。</p>
+<p>
+获救的难民共有41名，分别来自索马里、埃塞俄比亚和苏丹。他们目前已抵达希腊罗奔尼撒半岛南部的卡拉马塔(Kalamata)。难民们讲述说，他们是从利比亚西部港口城市托布鲁克（Tobruk）乘坐一艘破旧的小船经地中海前往欧洲。船上共载有100到200人。航行数小时后，蛇头让他们在海上改乘一艘更大的船。当时，大船已完全超载。人群上船的过程中，大船发生剧烈摇晃，最终导致翻船。一些人游回了小船上，在漂流三天后被一艘商船救起并送到希腊。41被营救的人中包括37名男性，三名妇女和一名3岁儿童。</p>
+<p>
+据国际移民组织的数据，从今年1月到4月17日，已有700多人在从利比亚经地中海逃亡欧洲的途中丧生，另有17.9万人抵达欧洲，大部分到了希腊。自巴尔干路线被关闭以来，经海路抵达欧洲的难民数量显著增多。意大利海岸警卫队今年头三个月在地中海上救起16000多名难民，去年同期的这一数字为10165人。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">挪威血案凶犯铁窗内打官司胜诉</a>
 </h2>
 <p>
@@ -61,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国西部地区空气质量尤其差</a>
 </h2>
@@ -830,33 +845,6 @@ rechts
 本年度获奖人各得奖金１万美元。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYGy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德警方逮捕多名极右翼恐怖嫌疑人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦警察周二在萨克森州逮捕了涉嫌建立右翼恐怖组织的4名男子和一名女性。据联邦检察院公布的消息，警方还在萨克森搜查了多处住宅及其他场所。被逮捕的五人涉嫌最迟于2015年参与建立极右翼恐怖组织"弗莱塔小组"（Gruppe Freital）。迄今为止的调查显示，该组织的目的是针对难民住所以及"政治异见人士"，即左派社团的社会公益住所项目进行爆炸袭击。</p>
-<p>
-为此该组织成员从捷克购买了不同型号的数百件燃烧型爆炸物。来自联邦刑侦局、联邦警察和萨克森州警方的两百多名警员参加了周二的搜捕行动。检察院称，此次追查的嫌疑人中，还有的涉嫌谋杀未遂、故意伤害、制造爆炸以及损坏他人财物等罪行。</p>
-<p>
-周二被捕的5人，是4名年龄在18到39岁之间的男性和一名27岁的女性。他们被指与另外3名男子建立了所谓的"弗莱塔小组"，在德累斯顿附近的小城弗莱塔（Freital）实施了多起刑事犯罪。检方指控上述8人最迟于2015年7月与其他有相同目的的人结成名为"弗莱塔小组"的恐怖组织。有3名嫌疑人，包括该小组的两名领导人Timo S.和Patrick F.已经在接受司法调查。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19197988/18576687" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18576687_401,00.jpg" alt="Rechte Proteste gegen das Flüchtlingslager in Freital" title="弗莱塔反对建难民营的示威"></a>
-<p>弗莱塔反对建难民营的示威</p>
-</div> <p>
-根据目前的调查结果，这一恐怖主义小组要为3起爆炸袭击事件负责，其中包括2015年9月和11月对弗莱塔两处难民收容所的袭击。10月19日，多名嫌疑人还袭击了德累斯顿一处致力于帮助难民的社会公益居住项目。联邦检察院表示，该恐怖组织是否还制造了更多的袭击事件，是今后的调查工作要澄清的内容。</p>
-<p>
-2015年6月，弗莱塔发生反对在当地设立难民收容所的排外游行示威曾在全德范围引起关注。此外，还曾有一名左翼党政治家的汽车在弗莱塔遭到爆炸物袭击。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
