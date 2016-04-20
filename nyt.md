@@ -32,7 +32,7 @@
 </h2>
 <p>梁还被判处800小时的社区服务。检察官称没有证据证明梁存心杀人，加之他没有犯罪纪录，对公众安全没有威胁，因此不寻求对其进行监禁。被杀黑人的家属对量刑不满。                Bryan R. Smith for The New York Times                前纽约市警察彼得·梁本周二离开布鲁克林的州最高法院。他在2014年11月开枪打死了阿凯·格利。本周二，法院宣判他无需入狱服刑。                                    Karsten Moran for The New York Times                   ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160420/c20chinazhu/" target="nyt-mirror">金融学教授朱宁谈中国经济的“刚性泡沫”</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>河北行唐县两个水泥搅拌站的工人为工程项目纠纷引发殴斗，六辆铲车相互冲撞，场面仿佛是在拍“变形金刚”电影。据报道，冲突中还动用了枪支，一名铲车工人身中枪伤。                CCTV, via Reuters                周日于河北省拍摄的手机视频显示，两家竞争建筑公司的工人，使用重型机械发生了对峙。                 香港——中国北方尘土飞扬的一条大街上两辆铲车的相撞，起初看来像是一起可能的工地事故。不过，随着一名目击者低声表示难以置信，相撞的暴力意图已非常清楚。这两辆铲车，像决斗的天牛举起硬角那样，把车斗高高举起，多次冲撞对方。另一辆铲车加入到战...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160420/c20liang/" target="nyt-mirror">彼得·梁被判处5年缓刑，无需入狱</a>
+</h2>
+<p>梁还被判处800小时的社区服务。检察官称没有证据证明梁存心杀人，加之他没有犯罪纪录，对公众安全没有威胁，因此不寻求对其进行监禁。被杀黑人的家属对量刑不满。                Bryan R. Smith for The New York Times                前纽约市警察彼得·梁本周二离开布鲁克林的州最高法院。他在2014年11月开枪打死了阿凯·格利。本周二，法院宣判他无需入狱服刑。                                    Karsten Moran for The New York Times                   ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160420/tc20well-gap-year/" target="nyt-mirror">高中毕业后，不必忙着上大学（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160419/c19trade/" target="nyt-mirror">中国铝出口激增，美国工会请愿要求提高关税</a>
 </h2>
 <p>美国钢铁工人联合会称，主要来自中国的铝进口量激增，导致全美超过四分之三的炼铝产业闲置或关闭，建议对进口铝全面开征高额关税。中国铝材出口量过去两年激增了27%。                Aly Song/Reuters                无锡的铝锭。中国生产的铝材产量已超过全球产量的一半，并且还在扩充产能。                香港——一个美国劳工工会计划援引某条鲜少使用，但管制范围十分广泛的贸易法规，以促使美国政府对进口铝全面开征高额关税。这条法规在过去曾令美国的贸易伙伴十分恼怒。伴随着美国钢铁工人联合会(United Steelworkers union)的这种做...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19lens-refugees/" target="nyt-mirror">普利策突发新闻摄影奖：难民的苦难之路</a>
-</h2>
-<p>摄影师记录了一个叙利亚难民家庭从希腊长途跋涉至瑞典寻求庇护的旅程，展现了“庞大难民群体的全景及个体经历的苦难”。这是时报三年来获得的第四个普利策摄影类奖项。                Sergey Ponomarev for The New York Times                2015年11月16日。移民乘坐一艘土耳其船只抵达希腊莱斯沃斯岛斯卡拉村附近。                凭借关于欧洲难民的图片报道，来自《纽约时报》(The New York Times)的三位摄影记者与汤森路透(Thomson Reuters)共同获得了今年的普利策突发新闻摄影奖。这是《纽约时...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
