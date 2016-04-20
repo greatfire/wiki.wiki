@@ -30,7 +30,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">挪威血案凶犯铁窗内打官司胜诉</a>
 </h2>
@@ -76,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国西部地区空气质量尤其差</a>
 </h2>
@@ -91,7 +91,7 @@
 <p>
 环境部部长陈吉宁去年曾表示将防止污染型企业向西部转移。</p></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZBm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的扎克伯格</a>
 </h2>
@@ -551,7 +551,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYsA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国暂停G20“反腐败议题工作组”</a>
 </h2>
