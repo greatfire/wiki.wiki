@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_breivik_human_rights_ruling" target="bbc-mirror">挪威杀人犯布雷维克控告政府不人道胜诉</a>
+</h2>
+<p>2011年7月发动恐怖攻击造成77人死亡的右翼极端分子布雷维克针对国家提出诉讼，声称自己在监禁期间受到“不人道、羞辱性和惩罚性”的对待。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160420_loneliness" target="bbc-mirror">研究：孤独大幅增加心脏病或中风的危险</a>
 </h2>
 <p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>路透社报道说，今年中国接任了20国集团主席国后，暂停了一个国际反腐败工作组。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_vid_china_space_interview" target="bbc-mirror">BBC专访吴伟仁：中国未来的太空计划</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>正在韩国访问的美国副国务卿布林肯告诉记者们说，为了回应朝鲜的威胁，美日韩三国将加深彼此间的军事情报分享。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160420_fooc_the_hard-hitting_soap_syria" target="bbc-mirror">记者来鸿：爱情与炸弹--战火中的肥皂剧</a>
 </h2>
 <p>战乱中，叙利亚人同样追求爱情，同样要欢笑，要生活。火光下，各种感情都被放大。广播剧再煽情恐怕也不算耸人听闻吧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_uk_terror_response" target="bbc-mirror">英国百万工作者将接受应对恐怖袭击培训</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_australia_china_farm_sales" target="bbc-mirror">中资再竞购澳洲牧场 堪培拉延至大选后决定</a>
 </h2>
 <p>澳大利亚财长莫里斯宣布将等到估计即将来临的提前大选后才审议中国大康牧业收购Kidman牧场的申请。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_changzhou_school_follow_up" target="bbc-mirror">常州外国语学校新址“毒污染”已知的几件事</a>
-</h2>
-<p>江苏常州外国语学校新址“毒污染”一事还在发酵，中国媒体与当地政府的“掐架”也仍在继续。BBC中文网为您整理目前此事件背景和存在争议的问题。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
