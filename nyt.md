@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160421/c21db-lexmark/" target="nyt-mirror">中国财团36亿美元收购美国打印机公司</a>
+</h2>
+<p>打印技术与软件公司利盟周三达成协议，同意将公司出售给由中国艾派克科技和太盟投资集团牵头的财团。交易有助于利盟在亚洲扩张，也延续了中国公司大举海外收购的势头。香港——打印技术与软件公司利盟(Lexmark)周三达成协议，以36亿美元的价格（包含债务），将公司出售给一个由中国的艾派克科技和私募公司太盟投资集团(PAG Asia Capital)牵头的财团。利盟考虑战略性选择已经有一段时间。收购它的财团包括风投公司联想投资管理。收购将以全现金方式进行，报价每股40.50美元。利盟表示，该价格比去年10月21日的收盘价溢价30%，该公司在这一天宣布正在考虑各种选择。利盟表示，这项交易将帮助其在亚洲扩张...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160421/tc21well-loneliness/" target="nyt-mirror">孤独不是病，但可能会让你患病（英文）</a>
 </h2>
 <p>一项针对18万多成年人进行的研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。（中文网欢迎读者试译本文。）摘要：一项针对18万多成年人进行的科学研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。Loneliness may make you sick.Researchers, writing in the journal Heart, pooled data from 23 studies and found that social isolation or feelings of loneline...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160420/c20primary/" target="nyt-mirror">纽约州初选：特朗普希拉里轻松胜出</a>
 </h2>
 <p>被克鲁兹压制数周后，特朗普在家乡获得压倒性胜利，提高了赢得共和党候选人提名的几率。而凭借女性和黑人选民的广泛支持，克林顿也终结了桑德斯的连胜。                Chang W. Lee/The New York Times                周二，在纽约州民主党初选中战胜参议员伯尼·桑德斯后，希拉里·克林顿讲话。                周二晚上，唐纳德·J·特朗普(Donald J. Trump)在纽约州的共和党初选中获得压倒性胜利，从而夺回了对党内选战的控制。 与此同时，把纽约州视为第二故乡的希拉里·克林顿(Hillary Clinton)重挫参议员伯尼·桑...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulizers-winners/" target="nyt-mirror">2016年普利策新闻奖获奖名单</a>
-</h2>
-<p>美联社获普利策公共服务新闻奖；《纽约时报》获得突发新闻摄影和国际报道两个奖项。百老汇音乐剧《汉密尔顿》获得戏剧奖。                Tyler Hicks/The New York Times                                今年，普利策新闻奖迎来了100周年，周一公布的获奖名单显示出媒体业经历的巨大变革。其中，仅成立17个月的网络媒体The Marshall Project与另一家数字媒体ProPublica合作的报道获得了释义性报道奖。《纽约时报》(The New York Times)获得突发新闻摄影和国际新闻两个奖项。以下是完整获奖名单：公共...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
