@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">马来西亚遣返抵台湾诈骗犯裁定羁押禁见</a>
+</h2>
+<p>在马来西亚涉及电信诈骗案的台湾嫌犯，周三被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。上周五20名嫌犯被遣送回台，但因罪证不足被先行释放。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_australia_cyber_security" target="bbc-mirror">澳洲公布网络国防计划  承认有能力发动网络攻击</a>
 </h2>
 <p>澳大利亚总理特恩布尔公布总值2.2亿美元的网络安全计划，并首次证实澳洲气象局曾遭遇黑客攻击。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>美国最高法院裁决，要求将价值20亿美元被冻结的伊朗资产分给在受伊朗支持的组织发动的攻击中丧生者的家属。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_panama_papers_us_investigation" target="bbc-mirror">巴拿马文件：美国将就相关案件展开调查</a>
 </h2>
 <p>美国纽约曼哈顿区检察官巴拉拉写信给“国际调查记者协会”，要求同这个组织与巴拿马文件项目相关的雇员或代表尽快会面，以便进行进一步的讨论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_breivik_human_rights_ruling" target="bbc-mirror">挪威杀人犯布雷维克控告政府不人道胜诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_arctic" target="bbc-mirror">中国希望借全球变暖之机开辟北极航道</a>
 </h2>
 <p>中国交通运输部近日发行其新编撰的《北极航行指南》，为计划航行北极西北航线的中国籍船舶提供全方位航海信息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_queen_birthday_photos" target="bbc-mirror">视频：英女王90寿辰 回看生活点滴</a>
-</h2>
-<p>4月21日是英女王伊丽莎白二世的90岁生日。这里回顾她这些年来的一些生活照片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
