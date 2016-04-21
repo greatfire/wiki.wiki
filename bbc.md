@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
+</h2>
+<p>台湾代表团周四在北京探视肯尼亚案遭拘留的台湾嫌犯。在马来西亚涉及电信诈骗案的台湾嫌犯，周四凌晨被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">马来西亚遣返抵台湾诈骗犯裁定羁押禁见</a>
 </h2>
 <p>在马来西亚涉及电信诈骗案的台湾嫌犯，周三被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。上周五20名嫌犯被遣送回台，但因罪证不足被先行释放。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>美国最高法院裁决，要求将价值20亿美元被冻结的伊朗资产分给在受伊朗支持的组织发动的攻击中丧生者的家属。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_panama_papers_us_investigation" target="bbc-mirror">巴拿马文件：美国将就相关案件展开调查</a>
 </h2>
 <p>美国纽约曼哈顿区检察官巴拉拉写信给“国际调查记者协会”，要求同这个组织与巴拿马文件项目相关的雇员或代表尽快会面，以便进行进一步的讨论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_breivik_human_rights_ruling" target="bbc-mirror">挪威杀人犯布雷维克控告政府不人道胜诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_south_china_sea_china_reax" target="bbc-mirror">中国抗议英官员有关海牙仲裁南海争端表态</a>
 </h2>
 <p>中国外交部发言人华春莹在例行的记者发布会上表示，斯怀尔的话忽视了事实，并且有歧视性，有偏见，严重违背了英国不选择立场的承诺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_arctic" target="bbc-mirror">中国希望借全球变暖之机开辟北极航道</a>
-</h2>
-<p>中国交通运输部近日发行其新编撰的《北极航行指南》，为计划航行北极西北航线的中国籍船舶提供全方位航海信息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
