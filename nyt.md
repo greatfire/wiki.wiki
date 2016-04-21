@@ -110,7 +110,7 @@
 </h2>
 <p>印度的腐败问题使民众愤怒情绪日益加重。新的生物识别身份系统使平民收入不再被官员克扣，制度更加透明。这将是印度反腐的良好开端。                Sam Brewster                                旧金山——几年前，我还在美国国务院(State Department)任职时去过一次印度。美国政府对收受礼物有着严格的规定。我收下的唯一一件礼物是一个粉色的塑料闹钟，它会用响亮的召唤穆斯林做礼拜的宣礼声叫人起床。外国政府知道这一点，往往明白不可能和美国官员进行什么不正当交易。但我在印度科技部(Ministry of Science and Technol...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160420/c20indonesia/" target="nyt-mirror">印尼官方：反共大屠杀是一段黑暗历史</a>
 </h2>
