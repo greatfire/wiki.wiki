@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_iran_assets_reactions" target="bbc-mirror">伊朗称美用冻结资产赔攻击受害人属盗窃</a>
+</h2>
+<p>美国最高法院此前作出裁决，要求把价值20亿美元被冻结的伊朗资产分给据称在受伊朗支持的组织发动的攻击中丧生的受害者家属。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_prince_singer_dies" target="bbc-mirror">美国歌星“王子”(Prince)突然去世</a>
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>在台湾叫做肯亚的肯尼亚遣送了一批涉嫌电信诈骗的台湾人到中国之后，两岸之间的关系突然变得波涛汹涌。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160421_uk_steel" target="bbc-mirror">英国钢铁行业危机：政府愿意持股25%</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：“全面主席”习近平还要什么头衔?</a>
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>三菱汽车公司油耗数据造假事件曝光后，日本官员搜查了该公司在岗崎市的一个办公室和车厂。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160421_fooc_norway_protection_children" target="bbc-mirror">记者来鸿：挪威保护儿童触动前共产党国家</a>
-</h2>
-<p>挪威惹起众怒，被指成了“保姆”。政府干预养孩子为什么特别触动前共产主义国家人的神经？为什么也很合克里姆林宫心意？</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
