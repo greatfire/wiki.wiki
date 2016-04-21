@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟即将达成难民分配份额</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲有序接收叙利亚难民计划即将正式开始。据德新社周四（4月21日）消息，欧洲收留难民的筹备工作已近尾声，各国就难民分配份额达成了一致。根据这项暂定为4个月的计划，每月土耳其将向欧盟国家总共输送1100名难民，这样，德国每月将接收100名叙利亚难民，法国148名，意大利118名，挪威最多，218名。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%A8%E5%BE%B7%E5%8F%99%E5%88%A9%E4%BA%9A%E4%BA%BA%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%96%B0%E9%9A%BE%E6%B0%91/a-19176234" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在德叙利亚人如何看待新难民？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最新一项调查的结果对此作此解答。在德叙利亚人受访时表达了自己的担心和期望。在一些问题上，他们居然和大多数德国人的态度惊人的一致。 (09.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E5%85%B6%E9%A1%BF%E8%AD%A6%E6%96%B9%E5%9C%A8%E8%BE%B9%E7%95%8C%E5%AF%B9%E9%9A%BE%E6%B0%91%E6%96%BD%E6%94%BE%E5%82%AC%E6%B3%AA%E5%BC%B9/a-19184392" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马其顿警方在边界对难民施放催泪弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马其顿警方再次对一群试图从希腊伊多梅尼边界进入该国的难民使用了催泪弹。伊多梅尼边界上目前滞留着1.1万难民。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%AE%A1%E5%88%92%E5%88%B6%E5%AE%9A%E7%BB%9F%E4%B8%80%E9%81%BF%E9%9A%BE%E6%B3%95/a-19170990" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟计划制定统一避难法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>现有建议难以解决难民危机。鉴于此，欧委会计划继续集思广益，制定欧盟统一避难法。问题是，如何制定，何时完成？
+(07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+但4个月过后出现怎样的情形目前还没有做出进一步的澄清。欧盟、土耳其签署的难民协议规定了难民的上限，即最多从土耳其向欧洲输送72000名叙利亚难民。</p>
+<p>
+欧盟同土耳其之间于今年3月20日就难民事宜签署的新协议是目前迁移难民的法律基础。欧土难民协议规定，希腊向土耳其遣返几乎全部非法入境的难民，其中叙利亚难民的数量，也是土耳其通过合法渠道向欧盟输送叙利亚难民数量。这份欧土难民协议是在荷兰作为欧盟轮值主席国期间产生，它依赖的基础是去年夏天各欧洲国家做出承诺的数字。</p>
+<p>
+从欧盟圈传出消息，新的难民分配份额仅受到波兰、斯洛伐克和捷克的反对。新的份额规定下，这3个国家每月总共需要收留84名叙利亚难民。匈牙利则不参加新的分配规定，原因是布达佩斯去年夏季没有做出任何接收难民的承诺。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZS4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其《自由日报》总编获DW言论自由奖</a>
 </h2>
 <p>
@@ -826,57 +879,6 @@ rechts
 被奥巴马任命为驻韩美军司令的四星上将文森特·布鲁克斯（Vincent Brooks)本周二（4月19日）向参议院的一次听证会做书面陈述时说，朝鲜领导人金正恩在打造军事计划时比其父"更爱冒险、更狂妄、更浮躁"，甚至连朝鲜的盟友中国也感到沮丧。他说："和其父相比，金正恩更加大肆推动朝鲜核计划，无视国际担忧。"此外，布鲁克斯说，金正恩接替其父执掌大权后还迫害、处决了高级官员，其行为加大了不稳定的危险。在谈及中国的影响力时，布鲁克斯说，一些中国军方领导人告诉他，中国对朝鲜的影响力已经不如从前，"我认为，中国实际上很沮丧，但不愿施加可能威胁朝鲜政权存在的压力。"布鲁克斯称，美军的立场是必须做好防御性准备，以应对最糟糕的局面，也就是朝鲜可能有能力发射能携带核弹头的弹道导弹。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYX6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：争相讨好中国</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《南德意志报》的文章以"几条推特"为题，指出推特、脸书等西方社交网站正在争相讨好中国。</p>
-<p>
-"中国网民数量接近7亿。全球其他国家互联网的重要网站，中国网民却大都连不上：谷歌、推特、YouTube，脸书等等。中共认为这些网站太危险。在习近平治下，中国的网络管制更加严格；但是中国市场却吊起了硅谷大老板们的胃口。溜须拍马早已开始，领跑者就是脸书老总扎克伯格(Mark Zuckerberg)。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%99%88%E8%91%B5%E8%83%8C%E6%99%AF%E5%8F%97%E8%B4%A8%E7%96%91-%E6%8E%A8%E7%89%B9%E9%A9%B3%E6%96%A5%E6%9F%93%E7%BA%A2%E6%8C%87%E8%B4%A3/a-19197847" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">陈葵背景受质疑 推特驳斥“染红”指责</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>推特新任命的大中华区“一姐”陈葵究竟何许人也？自从任命消息宣布之后，社交网络上关于她履历背景的争议就没有平息。对此，不仅推特正式出面为这一人事决定辩护，连环球时报也加入了口水战。 (19.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"而相对体量较小的推特则在中国用户中拥有无可指摘的名声。中国的推特用户并不多，只是少数会使用翻墙工具的人而已。四周前，许多中国用户都非常激动地祝推特十岁生日快乐。不少人称赞推特比扎克伯格的脸书更有尊严。但在刚刚过去的周末，这种激动转变成了无语。推特新任命了大中华区总经理陈葵。但是曾经在微软任职的陈葵，其简历上却存在不少问号。她早年间是解放军二炮部队里的程序员，后来又是一间软件公司的负责人，与中国公安部有合资关系。而且，上周五陈葵刚一上任，就兴奋地在推特上与央视、新华社等中国官媒进行互动：她发表推特说，'让我们共同合作，向世界讲述伟大中国故事！'"</p>
-<p>
-"目前，陈葵在中国的业务还只是吸纳广告合作客户。而脸书的扎克伯格并不满足于此。他希望能够让脸书进入中国市场。但是无论扎克伯格如何讨好中共中央政治局，北京允许脸书入华都是难以想像的。"</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,821073_4,00.jpg" alt="Golf Sport Schläger und Ball">
-</div> <p>
-德国<strong>《世界报》</strong>则注意到英文出版的官媒《中国日报》日前刊发了一篇评论，认为官员如果自掏腰包，打高尔夫球也未尝不可。《世界报》的文章不无揶揄地以"在中国打高尔夫不再是犯罪"为题，指出在被指责为"腐化堕落"之后，8500万中国人(指中共党员)终于又能打高尔夫了。</p>
-<p>
-"终于松了一口气，高尔夫不再是犯罪了。在中国位居高位总是会有各种各样的问题。而现在，官媒《中国日报》表示，高尔夫不过就是一种体育运动而已，不存在对错之分。官媒的这一表态，指的是中共的《纪律处分条例》第87条，即'违规取得、持有、实际使用高尔夫球卡等各种消费卡……将给予处分。'"</p>
-<p>
-"高尔夫球让中国官员困扰了许多年。早在1949年，毛泽东就批评高尔夫为资本家专享的娱乐方式。2015年，习近平也指出，高尔夫球场日益成为腐败、贿赂行为的场所。"</p>
-<p>
-文章接着指出，另一方面，高尔夫运动在中国方兴未艾，中国也被认为是全球最主要的高尔夫球增长市场；仅在2016年上半年，中国就将举办5场高尔夫锦标赛，且都得到中国官方体育机构的支持。</p>
-<p>
-"有鉴于此，2015年对高尔夫运动'腐化堕落'的指控，便和现实有些脱节。况且，中国人现在也积极参与海外的高尔夫运动，一些中国人还在澳大利亚拥有大量高等级的球场。"</p>
-<p>
-"所以，党员们又可以打高尔夫了。不过，就像《中国日报》所说，依然有一条限制：自掏腰包。"</p>
-<p>
-<em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

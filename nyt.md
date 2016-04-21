@@ -122,7 +122,7 @@
 </h2>
 <p>在进入大学前，并不是每个人都准备好了。间隔年则可以帮助学生在面对诸如酒精、性爱等事物时做出更好的选择，更有目标性地度过大学时光。（中文网欢迎读者试译本文。）                                                            摘要：在进入大学前，并不是每个人都准备好了。间隔年则可以帮助学生在面对诸如酒精、性爱等事物时做出更好的选择，更有目标性地度过大学时光。Not every child who gets into college is ready to go. For some, taking a “gap year” — deferring...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160420/t20climate/" target="nyt-mirror">全球气温连续11个月创同比新高</a>
 </h2>

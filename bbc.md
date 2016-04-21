@@ -33,7 +33,7 @@
 </h2>
 <p>中国媒体报导，曾是毛泽东秘书且参与起草了文革宣言的中央文革小组最后一名成员戚本禹“在上海病逝”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_changzhou_school_report" target="bbc-mirror">常外新址“毒污染”：检测标准不同？</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>澳大利亚总理特恩布尔公布总值2.2亿美元的网络安全计划，并首次证实澳洲气象局曾遭遇黑客攻击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_zika_virus_at-risk_areas" target="bbc-mirror">寨卡病毒：全球有22亿人身处“风险”区域</a>
 </h2>
 <p>根据科学期刊《eLife》发布的一份详细地图显示，全球有22亿人口正生活在寨卡病毒可能会扩散的区域。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_iran_frozen_assets" target="bbc-mirror">美国最高法院：用伊朗资产赔偿受害者家属</a>
 </h2>
