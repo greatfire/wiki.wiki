@@ -21,7 +21,7 @@
 </h2>
 <p>在马来西亚涉及电信诈骗案的台湾嫌犯，周三被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。上周五20名嫌犯被遣送回台，但因罪证不足被先行释放。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_australia_cyber_security" target="bbc-mirror">澳洲公布网络国防计划  承认有能力发动网络攻击</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>2011年7月发动恐怖攻击造成77人死亡的右翼极端分子布雷维克针对国家提出诉讼，声称自己在监禁期间受到“不人道、羞辱性和惩罚性”的对待。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160420_loneliness" target="bbc-mirror">研究：孤独大幅增加心脏病或中风的危险</a>
 </h2>
 <p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
 </h2>
