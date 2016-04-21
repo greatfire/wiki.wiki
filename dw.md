@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZRc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚承认政府遭黑客攻击</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%B0%94%E8%B1%A1%E5%B1%80%E7%94%B5%E8%84%91%E7%96%91%E9%81%AD%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB/a-18888331" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚气象局电脑疑遭中国黑客攻击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚气象局的电脑系统日前遭网络攻击。据澳大利亚媒体报道，圈内人士指这一可能涉及国家安全敏感信息的举动背后，可能是中国黑客。 (02.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E6%BD%9C%E8%89%87%E8%AE%A1%E5%88%92%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB-%E6%9D%A5%E8%87%AA%E4%B8%AD%E4%BF%84/a-18836007" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳潜艇计划遭黑客攻击 来自中俄？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据澳洲媒体报道，澳大利亚新一代潜艇的三家竞标方受到网络黑客攻击。他们私下认为，间谍行动来自中国和俄罗斯。不过，报道指出，也不排除三家竞标方互相窃取对方信息。 (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%AA%92%E6%8A%A5%E9%81%93%E8%81%94%E6%83%B3%E7%A6%81%E4%BB%A4%E6%BE%B3%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94/a-16991264" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳媒报道联想禁令，澳国防部回应 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据澳媒报道，澳大利亚、英国等5个国家禁止在政府机密网络使用联想电脑。本周，澳国防部回应称，报道事实有误。 (01.08.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%96%E9%95%BF%E9%BB%91%E5%AE%A2%E4%BA%8B%E4%BB%B6%E4%B8%8D%E4%BC%9A%E5%BD%B1%E5%93%8D%E4%B8%AD%E6%BE%B3%E5%85%B3%E7%B3%BB/a-16841682" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳外长：黑客事件不会影响中澳关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>澳大利亚外长鲍勃・卡尔（Bob Carr）本周二称，之前关于中国黑客窃取澳情报机构总部新楼绝密图纸的报道并不会给澳中关系带来负面影响。 (28.05.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%B9%BF%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E7%AA%83%E8%B5%B0%E6%BE%B3%E6%83%85%E6%8A%A5%E6%9C%BA%E6%9E%84%E5%A4%A7%E6%A5%BC%E7%BB%93%E6%9E%84%E5%9B%BE%E7%BA%B8/a-16841520" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳广：中国黑客窃走澳情报机构大楼结构图纸</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (28.05.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）澳大利亚总理特恩布尔（Malcolm Turnbull）周四（4月21日）表示，黑客行动来自国外，包括政府和非政府方面。"我可以证实气象局曾遭受重大黑客攻击的报道，攻击最早是去年初发现的。近年来，国会的管理部门（department of parliamentary services）也曾遭受类似的攻击。"</p>
+<p>
+在新闻发布会上，当被问及气象局遭受的攻击是否来自中国时，特恩布尔表示："除了我今天已经说的之外，我没有任何要补充的了。"</p>
+<p>
+去年12月，澳大利亚广播公司援引一位匿名官员称，北京应该为这次重大规模的网络攻击负责。据称，黑客进入气象局的电脑系统，气象局拥有该国最大的超级电脑之一，并与国防部联网。</p>
+<p>
+特恩布尔在悉尼宣布，将拨款2.3亿澳元（约合1.8亿美元）用于新的网络安全战略，包括政府、商界和学者定期举行会议商讨应对黑客攻击。此前，政府已拨款4亿澳元用于未来10年加强网络安全。</p>
+<p>
+新拨款还将用于加强国际努力，打击印度洋-太平洋地区网络犯罪。</p>
+<p>
+特恩布尔称，澳大利亚每年因网络犯罪造成的直接损失超过10亿澳元。"但还有估计认为，每年的损失高达GDP的1%，约170亿澳元。"</p>
+<p>
+特恩布尔表示，政府的重点不单是防御，也包括进攻，强调澳大利亚信号局（ASD）与美英盟国一样，有"非常可观的能力"。他没有透露细节。</p>
+<p>
+2013年，有媒体报道称，来自中国的黑客曾受到指责窃取澳大利亚情报机关新总部的高度机密蓝图。在此之前两年，有报道称，澳总理、外长、防长电脑受到黑客攻击，攻击怀疑来自中国。中国驳斥相关指责。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZNe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国证实多达500人在地中海上遇难</a>
 </h2>
 <p>
@@ -805,46 +879,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第100届普利策奖颁发</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）南加州大学副教授阮越清（Viet Thanh Nguyen）的处女作《同情者》<b>（</b>The Sympathizer<b>）</b>以越战为题材。普利策奖管理人普赖德（Mike Pride）在宣布获奖人名单时指出，这部间谍惊怵小说讲述了有双重人格、生活在两个国度的一名男人的故事。</p>
-<p>
-1975年，阮越清随父母以难民身份从越南来到美国。</p>
-<p>
-<b>因对奴工的调查获奖</b></p>
-<p>
-普利策奖根据报业巨子约瑟夫·普利策（Joseph Pulitzer）的遗愿设立于1917年，近几十年来声誉日隆，被视为全球地位最高的新闻奖。授奖范围包括媒体，也包括、戏剧、小说等艺术工作，以及知识性图书。今年是普利策奖满100届。</p>
-<p>
-美国多家主流传媒成为本届普利策奖大赢家。</p>
-<p>
-美联社因对东南亚的一个渔业作坊内奴工的调查获普利策"公共服务奖"。获奖人是4名记者，他们在18个月时间里调查记录了印尼等东南亚国家海鲜食品业的有损于人类尊严的劳动条件。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19198389/19197241" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19197241_404,00.jpg" alt="2016 Pulitzer Preis Lin-Manuel Miranda " title="普利策戏剧奖得主米兰达"></a>
-<p>普利策戏剧奖得主米兰达</p>
-</div> <p>
-美联社记者们揭露了当事国渔业内普遍存在的奴工现象，跟踪调查了从捕捞到销售的整个过程，使相关企业受到压力。有一次，为确切搞清楚涉事船只的名字，记者们藏身于一辆货车内整整4天。他们的采访报道问世后，影响巨大，导致2000多名奴工重获自由，多名嫌犯被捕，价值数百万美元的货物被没收，并引发东南亚多国渔业的全面改革。</p>
-<p>
-《洛杉矶时报》获突发报道奖。该报报道了两名涉嫌伊斯兰国极端分子在加州圣贝尔纳迪诺郡（San Bernardino）圣诞节活动上的杀人抢劫事件。《纽约时报》因其有关阿富汗女性的文章和反映难民的摄影作品而获奖。《波士顿环球报》、《纽约客》以及佛罗里达《坦帕湾时报》也分别得奖。</p>
-<p>
-<b>评审作品</b><b>3000</b><b>件</b></p>
-<p>
-本年度最佳戏剧奖授予音乐剧《汉密尔顿》。这是一部以首位美国财长亚历山大·汉密尔顿（Alexander Hamilton）为主人公的嘻哈传奇作品，作者是米兰达（Lin-Manuel Miranda）。</p>
-<p>
-普利策奖目前共21项。申请作品今年近3000件，其中涉及新闻业的约1200件。评委会由美国记者和出版人组成。评委会并不评审所有媒体作品，而是只评审提交申请作品。</p>
-<p>
-本年度获奖人各得奖金１万美元。</p>
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
