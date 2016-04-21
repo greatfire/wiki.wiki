@@ -27,13 +27,13 @@
 </h2>
 <p>中国国防部对中国在南海附近发射洲际导弹问题非直接作出回应说，不针对任何国家和目标。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_hk_media_queen_birthday" target="bbc-mirror">香港媒体庆祝英女王“事头婆”90大寿</a>
 </h2>
 <p>香港《文汇报》和《大公报》都刊登了王室的照片。《文汇报》的标题是“四代同堂贺女王90大寿”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160421_vid_ding_junhui_snooker" target="bbc-mirror">丁俊晖：我很久没有取得这样的胜利了</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>在香港迪士尼乐园宣布裁员约100名员工之后，一些员工和工会成员21日早晨在乐园外举行了静坐抗议。香港迪士尼乐园去年亏损1.48亿元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐表达不满</a>
 </h2>
 <p>在香港迪士尼乐园宣布裁员约100名员工之后，一些员工和工会成员21日早晨在乐园外举行了静坐抗议。香港迪士尼乐园去年亏损1.48亿元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_mitsubishi" target="bbc-mirror">日本三菱汽车油耗数据造假 办公室遭搜查</a>
 </h2>
 <p>三菱汽车公司油耗数据造假事件曝光后，日本官员搜查了该公司在岗崎市的一个办公室和车厂。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160421_fooc_norway_protection_children" target="bbc-mirror">记者来鸿：挪威保护儿童触动前共产党国家</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>《金融时报》刊登记者分析文章认为“现实是，中国共产党可能宁愿看到特朗普而不是其他人入主白宫，特别是另一个选项是希拉里·克林顿时。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160421_china_wenzhou_land-use_right_dispute" target="bbc-mirror">温州否认土地使用权免费续期引发法律争议</a>
 </h2>
 <p>温州一批使用权为20年的住宅用地年限最近到期，房主需花几十万甚至上百万元“延期”。但在中国另一座城市深圳，类似土地的使用权可以免费延长至70年。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_flint_water_charges" target="bbc-mirror">美密歇根州“铅水”危机：三名官员被刑事起诉</a>
 </h2>
