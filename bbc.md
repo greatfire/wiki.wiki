@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_prince_singer_dies" target="bbc-mirror">美国歌星“王子”(Prince)突然去世</a>
+</h2>
+<p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
 </h2>
 <p>美国加州地区法官没有说明车主具体能拿到多少钱，但是声称大众公司、美国政府以及私人律师之间达成的协议涉及“数额可观的赔偿”。</p>
@@ -130,12 +136,6 @@
 <p>《金融时报》刊登记者分析文章认为“现实是，中国共产党可能宁愿看到特朗普而不是其他人入主白宫，特别是另一个选项是希拉里·克林顿时。”</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160421_china_wenzhou_land-use_right_dispute" target="bbc-mirror">温州否认土地使用权免费续期引发法律争议</a>
-</h2>
-<p>温州一批使用权为20年的住宅用地年限最近到期，房主需花几十万甚至上百万元“延期”。但在中国另一座城市深圳，类似土地的使用权可以免费延长至70年。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
