@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_indonesia_uighurs" target="bbc-mirror">中国要求印尼以四名维吾尔人换经济逃犯</a>
+</h2>
+<p>印尼官员说，中国在遣返印尼逃犯哈托诺的同时要求印尼向中国引渡四名企图加入印尼极端组织的中国维吾尔族穆斯林，但印尼还没有答应这个要求。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
 </h2>
 <p>美国加州地区法官没有说明车主具体能拿到多少钱，但是声称大众公司、美国政府以及私人律师之间达成的协议涉及“数额可观的赔偿”。</p>
@@ -130,12 +136,6 @@
 <p>挪威惹起众怒，被指成了“保姆”。政府干预养孩子为什么特别触动前共产主义国家人的神经？为什么也很合克里姆林宫心意？</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160421_press_review_china_trump" target="bbc-mirror">英媒：美国大选 中国自然要选特朗普</a>
-</h2>
-<p>《金融时报》刊登记者分析文章认为“现实是，中国共产党可能宁愿看到特朗普而不是其他人入主白宫，特别是另一个选项是希拉里·克林顿时。”</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
