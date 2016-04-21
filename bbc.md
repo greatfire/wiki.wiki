@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_cultural_revolution_qi_benyu" target="bbc-mirror">戚本禹：文革初命运大起大落的政治人物</a>
+</h2>
+<p>中共中央文革小组最后一名成员，在文革初就大起大落的政治人物戚本禹在上海病逝，享年85岁。戚本禹曾经担任毛泽东的秘书，参与起草了文革的纲领文件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160421_uk_steel" target="bbc-mirror">英国钢铁行业危机：政府愿意持股25%</a>
 </h2>
 <p>英国政府为了拯救塔塔钢铁公司英国部，表示愿意救援持股25%。</p>
@@ -51,7 +57,13 @@
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：“全面主席”习近平还要什么头衔?</a>
+</h2>
+<p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_military_xi" target="bbc-mirror">习近平冠军事新头衔　迷彩服马赛克引围观</a>
 </h2>
 <p>中共中央总书记习近平获冠新军事头衔后身穿作战服视察指挥中心，央视报道时将片段打马赛克引来关注。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
-</h2>
-<p>台湾代表团周四在北京探视肯尼亚案遭拘留的台湾嫌犯。在马来西亚涉及电信诈骗案的台湾嫌犯，周四凌晨被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">马来西亚遣返抵台湾诈骗犯裁定羁押禁见</a>
-</h2>
-<p>在马来西亚涉及电信诈骗案的台湾嫌犯，周三被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。上周五20名嫌犯被遣送回台，但因罪证不足被先行释放。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
