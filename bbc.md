@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160421_uk_steel" target="bbc-mirror">英国钢铁行业危机：政府愿意持股25%</a>
+</h2>
+<p>英国政府为了拯救塔塔钢铁公司英国部，表示愿意救援持股25%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_chinese_defence_df41" target="bbc-mirror">中国回应导弹试射：不针对任何国家和目标</a>
+</h2>
+<p>中国国防部对中国在南海附近发射洲际导弹问题非直接作出回应说，不针对任何国家和目标。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_hk_media_queen_birthday" target="bbc-mirror">香港媒体庆祝英女王“事头婆”90大寿</a>
+</h2>
+<p>香港《文汇报》和《大公报》都刊登了王室的照片。《文汇报》的标题是“四代同堂贺女王90大寿”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160421_vid_ding_junhui_snooker" target="bbc-mirror">丁俊晖：我很久没有取得这样的胜利了</a>
 </h2>
 <p>2016年斯诺克世锦赛正在紧张进行中，丁俊晖10：8惊险晋级16强。赛后丁俊晖向BBC讲述了他比赛过程的起伏与成功晋级的心情。</p>
@@ -87,13 +105,13 @@
 </h2>
 <p>美国密歇根州首席检察官就自来水被铅污染的事件，起诉三名官员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_qi_benyu_death" target="bbc-mirror">中共前中央文革小组成员戚本禹“在上海病逝”</a>
 </h2>
 <p>中国媒体报导，曾是毛泽东秘书且参与起草了文革宣言的中央文革小组最后一名成员戚本禹“在上海病逝”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_changzhou_school_report" target="bbc-mirror">常外新址“毒污染”：检测标准不同？</a>
 </h2>
@@ -111,31 +129,13 @@
 </h2>
 <p>台湾代表团周四在北京探视肯尼亚案遭拘留的台湾嫌犯。在马来西亚涉及电信诈骗案的台湾嫌犯，周四凌晨被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">马来西亚遣返抵台湾诈骗犯裁定羁押禁见</a>
 </h2>
 <p>在马来西亚涉及电信诈骗案的台湾嫌犯，周三被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。上周五20名嫌犯被遣送回台，但因罪证不足被先行释放。</p>
 <p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_australia_cyber_security" target="bbc-mirror">澳洲公布网络国防计划  承认有能力发动网络攻击</a>
-</h2>
-<p>澳大利亚总理特恩布尔公布总值2.2亿美元的网络安全计划，并首次证实澳洲气象局曾遭遇黑客攻击。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_zika_virus_at-risk_areas" target="bbc-mirror">寨卡病毒：全球有22亿人身处“风险”区域</a>
-</h2>
-<p>根据科学期刊《eLife》发布的一份详细地图显示，全球有22亿人口正生活在寨卡病毒可能会扩散的区域。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_iran_frozen_assets" target="bbc-mirror">美国最高法院：用伊朗资产赔偿受害者家属</a>
-</h2>
-<p>美国最高法院裁决，要求将价值20亿美元被冻结的伊朗资产分给在受伊朗支持的组织发动的攻击中丧生者的家属。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>

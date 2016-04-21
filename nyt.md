@@ -32,7 +32,7 @@
 </h2>
 <p>俄罗斯不仅在北大西洋炫耀武力，争夺水下霸主地位，还在扩充核武，增强网络战能力。美军官员称双方“回到大国竞争年代”，竞相升级军事装备，对抗加剧。                Anatoly Maltsev/European Pressphoto Agency                2014年，柴电攻击潜艇“顿河畔罗斯托夫”号(Rostov-on-Don)在俄罗斯圣彼得堡下水。                                    Lev Fedoseyev/TASS, via Getty Images                    今年3月，两艘核动力巡航导弹潜...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21ladysalon/" target="nyt-mirror">在北京女性书店讨论哲学、腋毛和烤蛋糕</a>
 </h2>
@@ -104,13 +104,13 @@
 </h2>
 <p>就在头版报道“巴拿马文件”揭露香港政商名人的当天，《明报》二把手姜国元突然被解职。报社职工愤慨，要求给出详细解释。很多人担心香港新闻自由不保。                    Ming Pao                    《明报》周三的头版版面                    香港——本地知名新闻媒体《明报》周三头版只有一篇文章：“巴拿马文件”披露的香港政商巨子和知名人物的离岸账户。随后，该报一名高级编辑即被解职。这份中文报纸没有在声明中提及这位编辑的名字，只是说裁员是出于“经营环境困难”。但《明报》员工作出了愤怒的反应；除他们之外，香港还有很多人认为，执行总编姜国元被辞...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160420/c20liang/" target="nyt-mirror">彼得·梁被判处五年缓刑，无需入狱</a>
 </h2>
 <p>梁还被判处800小时的社区服务。检察官称没有证据证明梁存心杀人，加之他没有犯罪纪录，对公众安全没有威胁，因此不寻求对其进行监禁。被杀黑人的家属对量刑不满。                Bryan R. Smith for The New York Times                前纽约市警察彼得·梁本周二离开布鲁克林的州最高法院。他在2014年11月开枪打死了阿凯·格利。本周二，法院宣判他无需入狱服刑。                                    Karsten Moran for The New York Times                   ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160420/c20chinazhu/" target="nyt-mirror">金融学教授朱宁谈中国经济的“刚性泡沫”</a>
 </h2>
