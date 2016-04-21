@@ -105,7 +105,7 @@
 </h2>
 <p>去年收购香港《南华早报》的阿里巴巴主席马云接受该报专访时说，《南华早报》要做的应该是“对读者公平”，让读者从更多的角度来认识中国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_korean_waitresses_claim_tricked" target="bbc-mirror">朝鲜餐厅服务员称逃逸同胞“受骗上当了”</a>
 </h2>
