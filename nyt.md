@@ -134,7 +134,7 @@
 </h2>
 <p>被克鲁兹压制数周后，特朗普在家乡获得压倒性胜利，提高了赢得共和党候选人提名的几率。而凭借女性和黑人选民的广泛支持，克林顿也终结了桑德斯的连胜。                Chang W. Lee/The New York Times                周二，在纽约州民主党初选中战胜参议员伯尼·桑德斯后，希拉里·克林顿讲话。                周二晚上，唐纳德·J·特朗普(Donald J. Trump)在纽约州的共和党初选中获得压倒性胜利，从而夺回了对党内选战的控制。 与此同时，把纽约州视为第二故乡的希拉里·克林顿(Hillary Clinton)重挫参议员伯尼·桑...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulizers-winners/" target="nyt-mirror">2016年普利策新闻奖获奖名单</a>
 </h2>
