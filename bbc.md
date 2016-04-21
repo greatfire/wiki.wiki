@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_qi_benyu_death" target="bbc-mirror">中共前中央文革小组成员戚本禹“在上海病逝”</a>
+</h2>
+<p>中国媒体报导，曾是毛泽东秘书且参与起草了文革宣言的中央文革小组最后一名成员戚本禹“在上海病逝”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_changzhou_school_report" target="bbc-mirror">常外新址“毒污染”：检测标准不同？</a>
+</h2>
+<p>常州外国语学校与附近的化工厂旧址“毒地”一路之隔，学生爆出健康问题，家长与学校的检测结果大相径庭。地方检测机构回应称，检测标准不同导致结果迥异。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
 </h2>
 <p>台湾代表团周四在北京探视肯尼亚案遭拘留的台湾嫌犯。在马来西亚涉及电信诈骗案的台湾嫌犯，周四凌晨被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_hongkong_ming_pao_editor" target="bbc-mirror">港《明报》突然辞退资深编辑 编采自由惹关注</a>
 </h2>
 <p>香港《明报》周三（4月20日）辞退执行总编辑姜国元，引起各方关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160420_japan_mitsubish_scandal" target="bbc-mirror">日本三菱汽车承认油耗造假 股价大跌15%</a>
-</h2>
-<p>日本的三菱汽车举行记者会，对该公司的两款汽车油耗造假道歉。造假的消息传出后，该公司股价下跌了15%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/04/160420_focusonchina_mabufang_house" target="bbc-mirror">透视中国：马步芳故居颠覆中国的政治正确</a>
-</h2>
-<p>中共治理下的国家的政治正统和政治正确几经修正，仍处于混乱和矛盾状态。最近青海省西宁市的旧军阀马步芳故居成了互联网的热门话题即为一例。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
