@@ -21,7 +21,7 @@
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
 </h2>
