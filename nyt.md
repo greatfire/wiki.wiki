@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinaxi/" target="nyt-mirror">习近平有了新头衔——习总指挥</a>
+</h2>
+<p>官媒报道习近平视察军委联合作战指挥中心的文章中，使用了习近平的新头衔：军委联指总指挥。分析人士认为，这个头衔反映了习更直接控制军队的意图。                CCTV, via Associated Press                周三，中国国家主席习近平（前排中）在北京的中央军委联合作战指挥中心。                香港——中国国家主席习近平周三身穿迷彩服来到中央军委联合作战指挥中心视察，他敦促那里的官兵努力建设一个“能打胜仗”的联合作战指挥系统，据官方新闻媒体报道。身为中国共产党总书记的习近平，也是负责国内武装力量的中央军事委员会的主席。在他周三视察之后，...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160421/c21subs/" target="nyt-mirror">俄罗斯加大潜艇巡航力度，美俄军事对抗升级</a>
 </h2>
 <p>俄罗斯不仅在北大西洋炫耀武力，争夺水下霸主地位，还在扩充核武，增强网络战能力。美军官员称双方“回到大国竞争年代”，竞相升级军事装备，对抗加剧。                Anatoly Maltsev/European Pressphoto Agency                2014年，柴电攻击潜艇“顿河畔罗斯托夫”号(Rostov-on-Don)在俄罗斯圣彼得堡下水。                                    Lev Fedoseyev/TASS, via Getty Images                    今年3月，两艘核动力巡航导弹潜...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20chinabattle/" target="nyt-mirror">河北水泥工人械斗，上演铲车大战</a>
 </h2>
 <p>河北行唐县两个水泥搅拌站的工人为工程项目纠纷引发殴斗，六辆铲车相互冲撞，场面仿佛是在拍“变形金刚”电影。据报道，冲突中还动用了枪支，一名铲车工人身中枪伤。                CCTV, via Reuters                周日于河北省拍摄的手机视频显示，两家竞争建筑公司的工人，使用重型机械发生了对峙。                 香港——中国北方尘土飞扬的一条大街上两辆铲车的相撞，起初看来像是一起可能的工地事故。不过，随着一名目击者低声表示难以置信，相撞的暴力意图已非常清楚。这两辆铲车，像决斗的天牛举起硬角那样，把车斗高高举起，多次冲撞对方。另一辆铲车加入到战...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160420/t20afghanwomen1/" target="nyt-mirror">时报普利策奖作品：被侮辱的与被损害的（上）</a>
-</h2>
-<p>一名27岁的阿富汗女子因遭污蔑焚烧《古兰经》，在数百人围观下，于喀布尔街头遭受数小时折磨后死去。法庭判决是否将迟来的正义，带给了饱受虐待的阿富汗妇女？                Lynsey Addario for The New York Times                双剑王清真寺。这是喀布尔最著名的几个寺之一。                                    Massoud Hossaini/Associated Press                    数百人前来埋葬法尔昆达。女人们抬着棺材。这是对女人不能参加葬礼的习俗的反抗。       ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
