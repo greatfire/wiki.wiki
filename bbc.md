@@ -27,7 +27,7 @@
 </h2>
 <p>美国加州地区法官没有说明车主具体能拿到多少钱，但是声称大众公司、美国政府以及私人律师之间达成的协议涉及“数额可观的赔偿”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_taiwan_corruption" target="bbc-mirror">台湾中研院长涉嫌背信及贪污遭限制出境</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国政府为了拯救塔塔钢铁公司英国部，表示愿意救援持股25%。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_chinese_defence_df41" target="bbc-mirror">中国回应导弹试射：不针对任何国家和目标</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>星期四，在朝鲜首都平壤的一家饭店里，7名年轻的女服务员在接受美国有线电视新闻网（CNN）的专访中泪流满面地说，她们的同胞是被骗的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐抗议</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>挪威惹起众怒，被指成了“保姆”。政府干预养孩子为什么特别触动前共产主义国家人的神经？为什么也很合克里姆林宫心意？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160421_press_review_china_trump" target="bbc-mirror">英媒：美国大选 中国自然要选特朗普</a>
 </h2>
