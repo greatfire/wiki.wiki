@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_military_xi" target="bbc-mirror">习近平冠军事新头衔　迷彩服马赛克引围观</a>
+</h2>
+<p>中共中央总书记习近平获冠新军事头衔后身穿作战服视察指挥中心，央视报道时将片段打马赛克引来关注。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
 </h2>
 <p>台湾代表团周四在北京探视肯尼亚案遭拘留的台湾嫌犯。在马来西亚涉及电信诈骗案的台湾嫌犯，周四凌晨被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_uk_terror_response" target="bbc-mirror">英国百万工作者将接受应对恐怖袭击培训</a>
 </h2>
 <p>英国在繁忙地区就业的一百万人将在未来的一年里接受应对可能发生恐怖袭击的培训。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_queen_90th_birthday" target="bbc-mirror">英国女王90岁寿辰将至 威廉王子向祖母致敬</a>
-</h2>
-<p>英国女王90岁大寿前夕，威廉王子接受BBC采访，回应对他的批判并表示：时候到了将承担更多王室责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

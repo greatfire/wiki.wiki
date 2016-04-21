@@ -128,7 +128,7 @@
 </h2>
 <p>数据显示，今年前三个月的气温均超过2015年同期，已连续11个月刷新温度纪录。创纪录的高温给巴黎气候协议的控温目标带来挑战。但科学家认为厄尔尼诺将走向衰减。                Rungroj Yongrit/European Pressphoto Agency                泰国北部南邦府的美昌水库几乎干涸，摄于今年3月。全球变暖加剧了当前的厄尔尼诺现象。                今年一开始，全球气温就频频刷新纪录。美国国家海洋与大气管理局（National Oceanic and Atmospheric Administration，简称NOAA）的新数据显...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20china/" target="nyt-mirror">中国公民被指从事间谍活动获死刑</a>
 </h2>
