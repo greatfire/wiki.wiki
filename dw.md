@@ -17,6 +17,177 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZZX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国讨论取消恐怖分子德国国籍</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国执政党之一基民盟（CDU）负责内部政策的政治家要求取消拥有所谓双重国籍的恐怖分子的德国国籍，基民盟联邦专家委员会为此公布了一项新的决议。由博伊特（Peter Beuth）领导的联邦内政事务委员会通过了这份"打击伊斯兰主义和萨拉菲主义"文件。文件明确表示，那些"支持蔑视人类尊严的思想、甚至支持恐怖组织"的人，应受到"法制国家的严厉制裁"。</p>
+<p>
+早在去年，德国联邦和各联邦州内政部长已经就取消恐怖分子的双重护照和国籍问题进行了讨论。原因是随着人们对德国发生恐怖袭击事件的担忧与日俱增，要求取消恐怖分子国籍的呼声再次高涨。此外，从德国前往叙利亚或者伊拉克参加所谓"伊斯兰国"战争的极端伊斯兰主义分子人数也不断增加。根据联邦宪法保护局掌握的资料，目前共有大约700个类似案例。负责内政事务的德国基民盟政治家希望通过修改法律加强对这些恐怖分子的防范。根据联邦内政部的一份审核报告，在2011年至2015年期间，德国总共对164名拥有双重国籍的圣战嫌疑分子启动调查程序。而修改国籍法有可能会起到防范作用，阻止激进分子重新返回德国。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202983/19161716" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19161716_404,00.jpg" alt="Syrien IS Al-Nusra Front Kämpfer " title="很多西方国家的极端分子加入“伊斯兰国”"></a>
+<p>很多西方国家的极端分子加入“伊斯兰国”</p>
+</div> 
+<p>
+<b>难以实施的改革</b></p>
+<p>
+根据新的法律建议，来自德国的恐怖分子将无法再利用多重国籍的身份进行恐怖目的的旅行。联邦议会专家委员会在一项决议中称，"同情刑事犯罪或者恐怖组织"为来应受到法律制裁。所谓取消德国国籍主要是针对参加国外恐怖组织，拥有多重国籍的德国人。该法律建议的实施将需要对国籍法进行相应修改。</p>
+<p>
+德国贝塔斯曼基金会"融入"项目经理科贝尔（Ulrich Kober）虽然认为要对恐怖分子进行刑事追究，但是基民盟专家委员会通过的要求取消恐怖分子国籍的决议将难以落实。因为这意味着一个国家可以"放弃对其公民的责任"。尤其是对于那些"在德国出生长大，与其父母的原籍国几乎没有关联"的人来说，实施这一规定更加困难。另一个问题是今后刑事部门如何证明哪些罪行是在新修改的法律生效之后犯下的。</p>
+<p>
+<b>法国宪法改革失败</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202983/18850144" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18850144_404,00.jpg" alt="Frankreich Attentat Opfer" title="2015年11月13日巴黎恐怖袭击案导致130多人丧生"></a>
+<p>2015年11月13日巴黎恐怖袭击案导致130多人丧生</p>
+</div>
+<p>在基民盟政治家通过相关决议之前，法国也曾展开过类似讨论。在去年11月13日巴黎发生恐怖袭击案之后，法国总统奥朗德计划修改宪法，剥夺被判决的恐怖分子的法国国籍，但是遭到失败。为了避免出现无国籍者，保守派占多数的法国参议院主张新法规只针对双重国籍者，与德国基民盟现在提出的建议相同。奥朗德总统最初对此并不表示反对，但是由于遭到党内人士的抗议，被迫在3月底放弃了这项改革。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IZWT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众汽车与美国政府将达成和解</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)美国西海岸时间本周四(4月21日)上午8时，大众汽车将在旧金山出席一个听证会。这家欧洲最大的汽车厂商必须在听证会开始前，向美国联邦法官布莱耶(Charles Breyer)提交一份与美国国家环保局(EPA)达成的和解方案，从而消减"尾气门"丑闻造成的不利后果。否则，今年夏天美国当局就会启动对大众集团的诉讼，这将给这家老牌德国企业带来高昂的费用。</p>
+<p>
+而现在传出了大众与美国环保局实现庭外和解的消息。联邦法官布莱耶此前已经表示，他不会再次延长庭外和解期限--原先的期限是在3月底。如果此次的和解方案不能够令布莱耶法官感到满意，他有权下令禁止所有安装了尾气作弊软件的大众柴油车上路行驶。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19202793/19088544" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088544_401,00.jpg" alt="Volkswagen Abgasskandal Symbolbild" title="仅在美国市场，就有约60万辆大众柴油车的尾气数据通过软件作弊。"></a>
+<p>仅在美国市场，就有约60万辆大众柴油车的尾气数据通过软件作弊。</p>
+</div> 
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E9%9D%A2%E4%B8%B4%E6%96%B0%E7%83%A6%E6%81%BC/a-19171511" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"大众"面临新烦恼</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众柴油车尾气门事件溯源地美国首次有协议销售商起诉大众；德国多州环境部长起意取消对柴油车的税务优惠。
+(07.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E9%94%80%E6%AF%81%E8%AF%81%E6%8D%AE%E5%89%8D%E9%9B%87%E5%91%98%E7%A7%B0%E6%8B%92%E7%BB%9D%E5%8F%82%E4%B8%8E%E9%81%AD%E8%A7%A3%E9%9B%87/a-19117685" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众销毁证据？前雇员称拒绝参与遭解雇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众在美的一名前雇员称，在“尾气门”事件调查中，大众销毁证据、干扰司法，而他因拒绝参与遭到解雇。大众则宣称，此名雇员离开公司与“尾气门”事件无关。 (15.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B0%BE%E6%B0%94%E9%97%A8%E5%A4%A7%E4%BC%97%E7%BE%8E%E5%9B%BD%E6%80%BB%E8%A3%81%E8%BE%9E%E8%81%8C/a-19105968" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“尾气门”：大众美国总裁辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众“尾气门”还远远没有了结。如今，大众美国总裁霍恩（Michael Horn)宣布辞职，而对大众高层的指控仍然有效。 (10.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%A4%A7%E4%BC%97%E6%9C%AA%E6%96%99%E5%88%B0%E5%B0%BE%E6%B0%94%E9%97%A8%E4%BC%9A%E6%9B%9D%E5%85%89/a-19098912" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：大众未料到"尾气门"会曝光</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据多家媒体报道，大众集团以为向美国当局上缴罚款即可了结"尾气门"，并未料到该事件会被公布于众。 (07.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+<b>高昂赔偿</b></p>
+<p>
+《世界报》称，根据目前达成的庭外和解方案，凡是驾驶装有作弊软件的大众车的美国车主，将能够得到约5000美元的赔偿金；此外，大众集团还必须出资对这些车辆进行改造。《世界报》还透露，美国市场上60万大众柴油车的具体改造方案，可能会和此前外界期待的有所不同。不过该报暂时没有掌握更为详细的信息。《世界报》还援引一名此案的知情人士称，此次大众与美国当局达成的庭外和解，暂时只是一份框架性文件，确立了今后几个月内的谈判方针；具体的和解方案还将继续完善。</p>
+<p>
+而路透社则援引其他消息人士称，此次初步和解方案的内容系大众回购约50万辆问题柴油车，具体包括捷达、高尔夫、奥迪A3等排量2.0升的柴油车型。3.0升排量的车型(保时捷等)暂不包括在内。路透社还称，对于将问题柴油车回售或维修的车主，大众汽车将给予现金补偿。回售车的车主，除了获得2015年9月排放丑闻曝光前其汽车估值的等值现金外，还将得到额外的现金补偿。</p>
+<p>
+路透社引述另一名消息人士估计，仅额外赔偿部分，大众集团就将支出至少10亿美元。</p>
+<p>
+大众集团、美国国家环保局、美国司法部暂时没有对相关的媒体报道予以置评。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IZWw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平的新头衔：军委联指总指挥</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）新华社报道称，这是习主席首次以"军委联指总指挥"的身份出现在公众视野，也是"军委联合作战指挥中心"这一机构首次披露。报道称，"联合作战指挥体系"是军队改革的"热词"。</p>
+<p>
+多家中国媒体援引微信公号"学习小组"的文章，对习近平周三（4月20日）视察联指中心的报道进行剖析。从习近平"向军委和战区两级联指中心全体指战员致以诚挚问候"中分析说："没错，联指中心分两级，一个军委层面，一个战区层面。"从习近平"通过视频了解５个战区联指中心有关情况"中分析说："没错，军委和战区两级联指中心，可以通过视频直接对话。"</p>
+<p>
+新华社援引习近平2013年一次"重要会议"上的讲话，称"要把领导指挥体制作为重点"，"联合作战指挥体制是重中之重"，"现代战争需要高效指挥体制"。</p>
+<p>
+报道还写道："回顾世界军事史，军兵种由单一走向多样、由独立走向合成是必然的发展趋势。"</p>
+<p>
+习近平在讲话中要求"紧跟世界新军事革命潮流"，"努力构建适应打赢信息化战争的联合作战指挥体系" ，该机构应"绝对忠诚、善谋打仗、指挥高效、敢打必胜"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202822/18691203" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18691203_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie " title="习近平在去年9月的阅兵式上"></a>
+<p>习近平在去年9月的阅兵式上</p>
+</div> 
+<p>
+<b>为何又添新头衔？</b></p>
+<p>
+美联社报道称，联指中心位于北京西郊地下，受中央军委直接领导。任军委主席的习近平领导下的230万中国人民解放军是世界上最大规模的常备武装力量。</p>
+<p>
+在新头衔之前，习近平已身兼7个领导小组负责人，分别是国家安全委员会主席、中央全面深化改革领导小组组长、中央军委深化国防和军队改革领导小组组长、中央网络安全和信息化小组组长、中央外事国家安全工作领导小组组长、中央对台工作领导小组组长，以及中央财经领导小组组长。</p>
+<p>
+在习近平领导下，中国军队将七大军区改为五大战区。他下令裁军30万，并将重点从地面部队进一步转向海军、空军和导弹部队。</p>
+<p>
+除战区和人事改革外，习近平频繁高调访问军事基地，并于去年9月出席大规模的阅兵式。</p>
+<p>
+美联社分析认为，习近平周三身着迷彩服视察，凸显其更直接参与军队事务。作为军委主席，他通常与前任一样身着绿色中山装。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202822/19028838" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19028838_401,00.jpg" alt="China Präsident Xi Jinping übergibt Flaggen an Parteimitglieder" title="今年年初习近平在战区授旗仪式上"></a>
+<p>今年年初习近平在战区授旗仪式上</p>
+</div> 
+<p>
+上海政法学院军事问题专家倪乐雄向美联社分析说，习近平选择身着迷彩服意味着，他不但控制着军队，而且是绝对控制，在战时，他将亲自指挥。</p>
+<p>
+设于香港的《汉和防务评论》总编辑平可夫向美联社分析说，习近平的新头衔和视察联指中心，其意义更多在于"政治"而非"军事"，并不意味着习近平将掌管军队的日常事务。他分析说，在中国历史上，政治权力总是建立在掌控军队的基础之上，习近平此次视察即是向潜在政敌显示，他强硬且权力在手。</p>
+<p>
+此外，习近平的新头衔和装束亦可能是向美、日、菲律宾和台湾等对手发出信号。倪乐雄认为，战斗装束不单是显示习近平对军队的掌控，也显示中国在必要时不惜一战。特别在南中国海问题上，不会让步。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息!</i></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IZUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟即将达成难民分配份额</a>
 </h2>
 <p>
@@ -135,7 +306,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZRc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚承认政府遭黑客攻击</a>
 </h2>
@@ -783,105 +954,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果：中国曾要源代码 我们没给</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二（4月19日）召开的听证会旨在讨论数据加密对执法机构带来多大的阻碍，以及科技公司应当如何回应执法机构的相关要求。</p>
-<p>
-苹果在国会的证词凸显该公司与美国联邦调查局(FBI)之间的核心分歧：私有科技公司应当配合政府到何种程度。去年12月，FBI要求苹果解锁与加州
-<a href="http://dw.com/zh/%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%94%AF%E6%8C%81%E8%8B%B9%E6%9E%9C%E6%8B%92%E7%BB%9D%E8%A7%A3%E9%94%81iphone/a-19060536">圣贝纳迪诺</a>（San Bernardino）枪杀案有关的iPhone。</p>
-<p>
-执法官员试图指控苹果可能出于商业目的向中国政府提供信息，但却拒绝配合美国当局获得刑事案件中隐私数据的要求。</p>
-<p>
-苹果法律总顾问瑟韦尔（Bruce Sewell）周二在听证会上表示："我想澄清此事，我们并没有向中国政府提供源代码。" 他补充说："中国政府在过去两年里确实问我们（要过源代码）。" </p>
-<p>
-美国众议院能源和商务委员会议员表示，他们希望听证会上的讨论可以帮助争论双方找到一些共同点，使隐私受到保护的同时，执法部门也能获得其在破获刑事案件中所需的数据。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200242/17959029" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17959029_401,00.jpg" alt="iPhone 6 in Hong Kong" title="中国是苹果的重要市场"></a>
-<p>中国是苹果的重要市场</p>
-</div> <p>
-苹果此前也否认过美国司法部的指控，并称其为"诽谤"。美国司法部要求苹果帮助解锁圣贝纳迪诺枪杀案中一名凶手的iPhone 5c。</p>
-<p>
-印第安那州警局局长科恩（Charles Cohen）再次指出，苹果悄悄与中国政府合作，以换取中国市场。</p>
-<p>
-但是，当加州民主党众议员艾苏（Anna Eshoo）问及科恩的消息来源是，他只引述了媒体报道。"这让我很震惊，" 艾苏失望地说："这可是很严重的指控。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果：中国曾要源代码 我们拒绝了</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二（4月19日）召开的听证会旨在讨论数据加密对执法机构带来多大的阻碍，以及科技公司应当如何回应执法机构的相关要求。</p>
-<p>
-苹果在国会的证词凸显该公司与美国联邦调查局(FBI)之间的核心分歧：私有科技公司应当配合政府到何种程度。去年12月，FBI要求苹果解锁与加州
-<a href="http://dw.com/zh/%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%94%AF%E6%8C%81%E8%8B%B9%E6%9E%9C%E6%8B%92%E7%BB%9D%E8%A7%A3%E9%94%81iphone/a-19060536">圣贝纳迪诺</a>（San Bernardino）枪杀案有关的iPhone。</p>
-<p>
-执法官员试图指控苹果可能出于商业目的向中国政府提供信息，但却拒绝配合美国当局获得刑事案件中隐私数据的要求。</p>
-<p>
-苹果法律总顾问瑟韦尔（Bruce Sewell）周二在听证会上表示："我想澄清此事，我们并没有向中国政府提供源代码。" 他补充说："中国政府在过去两年里确实问我们（要过源代码）。" </p>
-<p>
-美国众议院能源和商务委员会议员表示，他们希望听证会上的讨论可以帮助争论双方找到一些共同点，使隐私受到保护的同时，执法部门也能获得其在破获刑事案件中所需的数据。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200242/17959029" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17959029_401,00.jpg" alt="iPhone 6 in Hong Kong" title="中国是苹果的重要市场"></a>
-<p>中国是苹果的重要市场</p>
-</div> <p>
-苹果此前也否认过美国司法部的指控，并称其为"诽谤"。美国司法部要求苹果帮助解锁圣贝纳迪诺枪杀案中一名凶手的iPhone 5c。</p>
-<p>
-印第安那州警局局长科恩（Charles Cohen）再次指出，苹果悄悄与中国政府合作，以换取中国市场。</p>
-<p>
-但是，当加州民主党众议员艾苏（Anna Eshoo）问及科恩的消息来源是，他只引述了媒体报道。"这让我很震惊，" 艾苏失望地说："这可是很严重的指控。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYj8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国：朝鲜第五次核试验将引发更强制裁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国负责东亚和太平洋事务的助理国务卿拉塞尔（Danny Russel）表示，朝鲜如进行第五次核试验，将可能引发新的制裁，包括切断其劳工在国外赚取硬通货的渠道。他说，实施制裁的可能是联合国安理会，也可能是美国自己或者美国、欧盟国家及东南亚国家组成的团体。</p>
-<p>
-朝鲜今年一月进行了第四次核试验，二月进行了远程导弹试射。联合国随之扩大了制裁，旨在阻断其发展核武计划的资金。</p>
-<p>
-一些专家认为，朝鲜将在不久后，也就是五月初举行劳动党党代会前进行第5次核试验。上周，朝鲜进行了中程导弹试射，但未能成功。</p>
-<p>
-美国助理国务卿拉塞尔表示，如果朝鲜进行第五次核试验，美国和盟友韩国以及日本将采取"防御性措施"。他同时指出，目前也存在外交渠道，朝鲜可以选择重启长期处于冻结状态的朝核问题会谈。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19199734/19190054" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19190054_404,00.jpg" alt="Nordkorea Raktenstart anlässlich des Geburtstags von Staatsgründer Kim Il Sung " title="朝鲜本月早些时候试射一枚中程导弹，但未能成功"></a>
-<p>朝鲜本月早些时候试射一枚中程导弹，但未能成功</p>
-</div> 
-<p>
-<b>中国很沮丧，但不愿朝鲜政权受威胁</b></p>
-<p>
-被奥巴马任命为驻韩美军司令的四星上将文森特·布鲁克斯（Vincent Brooks)本周二（4月19日）向参议院的一次听证会做书面陈述时说，朝鲜领导人金正恩在打造军事计划时比其父"更爱冒险、更狂妄、更浮躁"，甚至连朝鲜的盟友中国也感到沮丧。他说："和其父相比，金正恩更加大肆推动朝鲜核计划，无视国际担忧。"此外，布鲁克斯说，金正恩接替其父执掌大权后还迫害、处决了高级官员，其行为加大了不稳定的危险。在谈及中国的影响力时，布鲁克斯说，一些中国军方领导人告诉他，中国对朝鲜的影响力已经不如从前，"我认为，中国实际上很沮丧，但不愿施加可能威胁朝鲜政权存在的压力。"布鲁克斯称，美军的立场是必须做好防御性准备，以应对最糟糕的局面，也就是朝鲜可能有能力发射能携带核弹头的弹道导弹。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
