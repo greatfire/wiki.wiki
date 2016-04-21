@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_korean_waitresses_claim_tricked" target="bbc-mirror">朝鲜餐厅服务员称逃逸同胞“受骗上当了”</a>
+</h2>
+<p>星期四，在朝鲜首都平壤的一家饭店里，7名年轻的女服务员在接受美国有线电视新闻网（CNN）的专访中泪流满面地说，她们的同胞是被骗的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐抗议</a>
+</h2>
+<p>在香港迪士尼乐园宣布裁员约100名员工之后，一些员工和工会成员21日早晨在乐园外举行了静坐抗议。香港迪士尼乐园去年亏损1.48亿元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160421_press_review_china_trump" target="bbc-mirror">英媒：美国大选 中国自然要选特朗普</a>
 </h2>
 <p>《金融时报》刊登记者分析文章认为“现实是，中国共产党可能宁愿看到特朗普而不是其他人入主白宫，特别是另一个选项是希拉里·克林顿时。”</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>中共中央总书记习近平获冠新军事头衔后身穿作战服视察指挥中心，央视报道时将片段打马赛克引来关注。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_exus_treasury_secretaries_uk_eu" target="bbc-mirror">美前财政部长称英国留在欧盟是“最佳希望”</a>
 </h2>
 <p>八名前美国财政部部长表示，英国离开欧盟将是“危险的赌注”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_korea_japan_usa_blinken_china" target="bbc-mirror">美国证实将与日韩加强军情合作对应朝鲜</a>
-</h2>
-<p>正在韩国访问的美国副国务卿布林肯告诉记者们说，为了回应朝鲜的威胁，美日韩三国将加深彼此间的军事情报分享。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160420_fooc_the_hard-hitting_soap_syria" target="bbc-mirror">记者来鸿：爱情与炸弹--战火中的肥皂剧</a>
-</h2>
-<p>战乱中，叙利亚人同样追求爱情，同样要欢笑，要生活。火光下，各种感情都被放大。广播剧再煽情恐怕也不算耸人听闻吧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
