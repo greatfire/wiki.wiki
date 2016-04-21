@@ -63,7 +63,7 @@
 </h2>
 <p>八名前美国财政部部长表示，英国离开欧盟将是“危险的赌注”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_korea_japan_usa_blinken_china" target="bbc-mirror">美国证实将与日韩加强军情合作对应朝鲜</a>
 </h2>
