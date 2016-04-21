@@ -166,7 +166,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZ5W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华盛顿与利雅得：不再亲密的盟友</a>
 </h2>
@@ -807,7 +807,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第100届普利策奖颁发</a>
 </h2>
