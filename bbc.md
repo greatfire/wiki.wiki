@@ -21,13 +21,13 @@
 </h2>
 <p>2016年斯诺克世锦赛正在紧张进行中，丁俊晖10：8惊险晋级16强。赛后丁俊晖向BBC讲述了他比赛过程的起伏与成功晋级的心情。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_shrine_china_southkorea" target="bbc-mirror">日本首相安倍向靖国神社供奉 中韩批评</a>
 </h2>
 <p>日本首相安倍晋三在靖国神社春季大祭之际没有前往参拜，但供奉了祭品。中国和韩国都提出批评。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>常州外国语学校与附近的化工厂旧址“毒地”一路之隔，学生爆出健康问题，家长与学校的检测结果大相径庭。地方检测机构回应称，检测标准不同导致结果迥异。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_military_xi" target="bbc-mirror">习近平冠军事新头衔　迷彩服马赛克引围观</a>
 </h2>
