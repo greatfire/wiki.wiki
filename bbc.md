@@ -21,7 +21,7 @@
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中共中央文革小组最后一名成员，在文革初就大起大落的政治人物戚本禹在上海病逝，享年85岁。戚本禹曾经担任毛泽东的秘书，参与起草了文革的纲领文件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160421_tw_letter_fraud" target="bbc-mirror">台湾来鸿：电信诈骗犯搞出来的两岸风暴</a>
 </h2>
