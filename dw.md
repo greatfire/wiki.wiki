@@ -738,7 +738,7 @@ rechts
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IYWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约州初选为何如此关键？</a>
 </h2>
