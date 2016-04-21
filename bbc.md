@@ -39,7 +39,7 @@
 </h2>
 <p>去年收购香港《南华早报》的阿里巴巴主席马云接受该报专访时说，《南华早报》要做的应该是“对读者公平”，让读者从更多的角度来认识中国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_korean_waitresses_claim_tricked" target="bbc-mirror">朝鲜餐厅服务员称逃逸同胞“受骗上当了”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>根据科学期刊《eLife》发布的一份详细地图显示，全球有22亿人口正生活在寨卡病毒可能会扩散的区域。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_iran_frozen_assets" target="bbc-mirror">美国最高法院：用伊朗资产赔偿受害者家属</a>
 </h2>
