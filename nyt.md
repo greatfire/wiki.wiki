@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21chinaclassical/" target="nyt-mirror">古典音乐在中国陷入“成长的烦恼”</a>
+</h2>
+<p>在很多二三线城市，新建的音乐厅熠熠生辉，却很难吸引来高质量的演出和观众。体制性的束缚、观众和职业经理人的培养都还欠缺，构成古典音乐发展的障碍。                Chang W. Lee/The New York Times                在2007年投入运营的北京国家大剧院，古典音乐演出节目丰富。但中等城市未有效扶持古典音乐。                北京——十多年过去了，被世人寄予厚望的中国古典音乐市场正在陷入成长的烦恼。许多城市里的观众依然热情高涨，名家的数量依然在增加，音乐学院和音乐厅也依然如雨后春笋般冒出来。纽约爱乐乐团(New York Philh...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21currency/" target="nyt-mirror">美元大改版，呈现杰出女性形象</a>
 </h2>
 <p>这是美元一个世纪以来规模最大，也最具象征意义的一次改版。财政部折衷众议，决定在新版20美元上采用废奴英雄塔布曼的形象。女性形象还将登上10美元和5美元的背面。                H. B. Lindslev, via Library of Congress                                                    From left: Hulton Archive, via Getty Images; via Library of Congress: via Library of Congress; Hulton Archive, via...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160420/t20euandroid/" target="nyt-mirror">谷歌面临欧盟反垄断指控，麻烦来自安卓系统</a>
 </h2>
 <p>欧盟官员认为，谷歌安卓系统存在对谷歌自身产品的使用偏好，对竞争对手构成不正当优势，违反企业竞争法规。谷歌对此表示否认。欧洲77%的智能手机安装了安卓系统。                Justin Sullivan/Getty Images                谷歌服务展示墙。谷歌否认自己违反了欧盟严格的竞争法规。它将有数月时间对这一指控作出回应。                谷歌(Google)在欧洲面临的反垄断问题可能会比想象中的严重许多。该公司有可能被指控违反欧盟的企业竞争法规，理由是它在安卓智能手机操作系统上偏向谷歌自身的业务，比如它的搜索引擎和谷歌地图，使其获得了相对于...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160420/c20liang/" target="nyt-mirror">彼得·梁被判处5年缓刑，无需入狱</a>
-</h2>
-<p>梁还被判处800小时的社区服务。检察官称没有证据证明梁存心杀人，加之他没有犯罪纪录，对公众安全没有威胁，因此不寻求对其进行监禁。被杀黑人的家属对量刑不满。                Bryan R. Smith for The New York Times                前纽约市警察彼得·梁本周二离开布鲁克林的州最高法院。他在2014年11月开枪打死了阿凯·格利。本周二，法院宣判他无需入狱服刑。                                    Karsten Moran for The New York Times                   ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
