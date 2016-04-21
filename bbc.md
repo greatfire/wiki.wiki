@@ -45,7 +45,7 @@
 </h2>
 <p>中共中央总书记习近平获冠新军事头衔后身穿作战服视察指挥中心，央视报道时将片段打马赛克引来关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
 </h2>
