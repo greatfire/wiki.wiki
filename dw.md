@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IaY3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流行乐坛巨星“王子”陨落</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）对于世界乐坛而言，这是一个沉重打击：在20世纪乐坛留下一笔重彩的Prince（"王子"）周四（4月21日）在明尼苏达州去世了。</p>
+<p>
+他本名普林斯·罗杰·尼尔森（Prince Rogers Nelson），而人们一般称他为"王子"。他1958年6月7日出生于美国明尼苏达州，80年代走红美国流行乐坛。其音乐融合了摇滚、说唱、蓝调、嘻哈、爵士、流行等元素，风格多变、跨度很大，不少作品曾问鼎歌曲排行榜。除了7项格莱美大奖、32项格莱美提名外，他还曾在1985年获得奥斯卡、2007年受颁金球奖。2004年，他被列入了"摇滚名人堂"（Rock and Roll Hall of Fame）。在世界范围内，他共卖出了超过1亿张唱片。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19206735/19206714" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19206714_404,00.jpg" alt="USA Sänger Prince im Apollo Theater in New York"></a>
+
+</div> <p>
+据法新社援引Prince的经纪人证实，这位一代巨星周四死于家中。"我非常难过地证实，传奇的、时代符号一般的表演者普林斯·罗杰·尼尔森今天早晨死于他在佩兹利公园的住所。"死因尚且没有公布。</p>
+<p>
+对于Prince的死讯，明星、粉丝纷纷在推特等社交媒体上表达了惋惜与震惊。小贾（Justin Timberlake）写道："天哪，这不可能是真的。"篮球明星奥尼尔（Shaquille O'Neal）说："Prince，一路走好，又一位偶像太早陨落了。""水果姐"凯蒂·佩里（Katy Perry）则惋惜道，"世界失去了很多魔力……Prince，谢谢你给了我们那么多"。</p>
+<p>
+在中国社交媒体微博上，Prince的乐迷、粉丝也纷纷点起蜡烛、寄托哀思。一位网友写道："你的作品刺激了我对音乐的狂热，重塑了我对音乐的定义，你的每一个音符都敲在我心弦上--我想这是我能给一位最伟大艺术家最好的恭维和悼词"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IaWn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">批评声中，欧央行维持其宽松货币政策</a>
 </h2>
 <p>
@@ -902,63 +929,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IYuk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件再曝香港政界要员</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴拿马文件显示，2002年唐英年就任香港工商及科技局局长的3天前，他将其拥有一半股权的从事机场生意的名为Fairs Alliance的公司转到父亲的名下，而唐英年仍是这个信托公司的受益者。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%8F%AD%E5%BC%80%E9%A6%99%E6%B8%AF%E7%81%B0%E8%89%B2%E9%87%91%E8%9E%8D%E5%9C%B0%E5%B8%A6/a-19185917" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”揭开香港灰色金融地带</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据香港《南华早报》报道，莫萨克•冯赛卡律师事务所30%的业务来自于中国客户，而该事务所最忙碌的办公室就在香港。 (14.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E6%9D%8E%E5%98%89%E8%AF%9A%E6%A6%9C%E4%B8%8A%E6%9C%89%E5%90%8D/a-19182936" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”李嘉诚“榜上有名”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据澳大利亚ABC电视台报道，香港首富李嘉诚也是“巴拿马文件”所涉及的莫萨克•冯赛卡律师事务所的客户。据报道，长江基建通过该事务所在香港的办公室，在巴拿马和英属维京群岛开设了一系列子公司。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E9%A6%99%E6%B8%AF%E6%98%AF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E7%9A%84%E4%B8%BB%E8%A6%81%E5%AE%A2%E6%88%B7/a-19170657" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和香港是"巴拿马文件"的主要客户</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“巴拿马文件”的主角 - 莫萨克•冯赛卡律所在中国大陆和香港揽有大宗生意。该律师事务所近三分之一的客户来源以上两地。
-(07.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-据《香港01》的消息，自2002年起，唐英年在申报税务单上写道，"我已将我持有的所有家族公司股份转往由我父亲担任信托人的一个信托公司，我是该信托其中一名合资格受益人。我无权向该信托公司或其信托人发出指示。"换言之，唐英年从2002年开始没有为Fairs Alliance公司报税。</p>
-<p>
-唐英年于2002年7月加入董建华为特首的香港政府，被委任为工商科技局局长，2003年8月升任财政司司长，2007年6月至2011年9月任政务司司长，2012年参选特首败给了梁振英。按照香港行政会议成员利益申报制度的规定，官员必须申报有实质利益的投资。</p>
-<p>
-有律师对《香港01》表示，公开的巴拿马文件显示，即便在股权移交后，从法律上看唐英年仍然是Fairs Alliance公司的实质拥有人。因此，唐英年没有申报该公司则违反了行政会议有关申报税务的机制。香港立法会会计界议员梁继昌更是直白地表示，"就好像将钱收进一个信封后，申报自己只有一个信封"。</p>
-<p>
-唐英年通过发言人回应该事件，表示在担任政府官员期间，"一直严格按照行政会议及政府的申报利益机制，作出指定及合规申报，以高度透明方式处理事情。"</p>
-<p>
-另一名在巴拿马文件里榜上有名的香港官员是发展局局长陈茂波(Paul Chan Mo-po)。陈茂波曾在2013年即承认过家族拥有两家离岸公司EA（Excellent Assets Limited）和FM（Fidelity Management Limited）。新曝光的巴拿马文件告诉人们，早在上世纪九十年代，陈茂波家族就通过莫萨克・丰塞卡律所还开设了其他公司。</p>
-<p>
-香港特首梁振英执政班底的另一位行政会议成员陈智思(Bernard Chan)也卷入到巴拿马风波。据《一周刊》的报道，2013年陈智思分别拥有两家注册在英属维京群岛的离岸公司。查看陈智思当年的利益申报记录发现，陈均申明担任上述两家公司的董事，并持有其中一家公司1%的股份。但这两家公司均可避税的性质，外界不清楚陈智思公司的更多细节以及他在此涉及的经济利益。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息!</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
