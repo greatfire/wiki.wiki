@@ -87,13 +87,13 @@
 </h2>
 <p>2016年斯诺克世锦赛正在紧张进行中，丁俊晖10：8惊险晋级16强。赛后丁俊晖向BBC讲述了他比赛过程的起伏与成功晋级的心情。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_shrine_china_southkorea" target="bbc-mirror">日本首相安倍向靖国神社供奉 中韩批评</a>
 </h2>
 <p>日本首相安倍晋三在靖国神社春季大祭之际没有前往参拜，但供奉了祭品。中国和韩国都提出批评。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：习近平都“全面主席”了还要什么头衔</a>
 </h2>
