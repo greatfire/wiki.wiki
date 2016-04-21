@@ -21,7 +21,7 @@
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港《文汇报》和《大公报》都刊登了王室的照片。《文汇报》的标题是“四代同堂贺女王90大寿”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160421_coc_guilin_fish" target="bbc-mirror">大家谈中国：市场“乱作为”的根源是执法部门的不作为</a>
 </h2>
