@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_australia_cyber_security" target="bbc-mirror">澳洲公布网络国防计划  承认有能力发动网络攻击</a>
+</h2>
+<p>澳大利亚总理特恩布尔公布总值2.2亿美元的网络安全计划，并首次证实澳洲气象局曾遭遇黑客攻击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_zika_virus_at-risk_areas" target="bbc-mirror">寨卡病毒：全球有22亿人身处“风险”区域</a>
+</h2>
+<p>根据科学期刊《eLife》发布的一份详细地图显示，全球有22亿人口正生活在寨卡病毒可能会扩散的区域。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_iran_frozen_assets" target="bbc-mirror">美国最高法院：用伊朗资产赔偿受害者家属</a>
 </h2>
 <p>美国最高法院裁决，要求将价值20亿美元被冻结的伊朗资产分给在受伊朗支持的组织发动的攻击中丧生者的家属。</p>
@@ -33,13 +45,13 @@
 </h2>
 <p>2011年7月发动恐怖攻击造成77人死亡的右翼极端分子布雷维克针对国家提出诉讼，声称自己在监禁期间受到“不人道、羞辱性和惩罚性”的对待。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160420_loneliness" target="bbc-mirror">研究：孤独大幅增加心脏病或中风的危险</a>
 </h2>
 <p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_queen_birthday_photos" target="bbc-mirror">视频：英女王90寿辰 回看生活点滴</a>
 </h2>
 <p>4月21日是英女王伊丽莎白二世的90岁生日。这里回顾她这些年来的一些生活照片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_nkorea_nuclear-test_6possibilities" target="bbc-mirror">观点：朝鲜半岛未来的六种可能性</a>
-</h2>
-<p>金正恩继续一意孤行，顶住制裁的压力，强行进行地下核试验和导弹试验，同时投资大量的资源修建核武器的运载平台和核武器库。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160420_press_review_toxic_land" target="bbc-mirror">英媒：常州学校建在有毒废址上数百人患病</a>
-</h2>
-<p>《卫报》周三报道了江苏常州外国语学校学生因化学污染患病的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
