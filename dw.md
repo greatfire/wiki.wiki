@@ -76,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国西部地区空气质量尤其差</a>
 </h2>
@@ -91,7 +91,7 @@
 <p>
 环境部部长陈吉宁去年曾表示将防止污染型企业向西部转移。</p></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZBm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的扎克伯格</a>
 </h2>
@@ -292,7 +292,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZ0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲尔德·卡斯特罗伤感说"再见"</a>
 </h2>
