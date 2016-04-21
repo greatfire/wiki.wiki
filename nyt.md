@@ -32,7 +32,13 @@
 </h2>
 <p>俄罗斯不仅在北大西洋炫耀武力，争夺水下霸主地位，还在扩充核武，增强网络战能力。美军官员称双方“回到大国竞争年代”，竞相升级军事装备，对抗加剧。                Anatoly Maltsev/European Pressphoto Agency                2014年，柴电攻击潜艇“顿河畔罗斯托夫”号(Rostov-on-Don)在俄罗斯圣彼得堡下水。                                    Lev Fedoseyev/TASS, via Getty Images                    今年3月，两艘核动力巡航导弹潜...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21currency/" target="nyt-mirror">美元大改版，呈现杰出女性形象</a>
+</h2>
+<p>这是美元一个世纪以来规模最大，也最具象征意义的一次改版。财政部折衷众议，决定在新版20美元上采用废奴英雄塔布曼的形象。女性形象还将登上10美元和5美元的背面。                H. B. Lindslev, via Library of Congress                                                    From left: Hulton Archive, via Getty Images; via Library of Congress: via Library of Congress; Hulton Archive, via...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21chinaletter/" target="nyt-mirror">驻外职业母亲和她的三位中国阿姨</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160420/c20liang/" target="nyt-mirror">彼得·梁被判处5年缓刑，无需入狱</a>
 </h2>
 <p>梁还被判处800小时的社区服务。检察官称没有证据证明梁存心杀人，加之他没有犯罪纪录，对公众安全没有威胁，因此不寻求对其进行监禁。被杀黑人的家属对量刑不满。                Bryan R. Smith for The New York Times                前纽约市警察彼得·梁本周二离开布鲁克林的州最高法院。他在2014年11月开枪打死了阿凯·格利。本周二，法院宣判他无需入狱服刑。                                    Karsten Moran for The New York Times                   ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160420/tc20well-gap-year/" target="nyt-mirror">高中毕业后，不必忙着上大学（英文）</a>
-</h2>
-<p>在进入大学前，并不是每个人都准备好了。间隔年则可以帮助学生在面对诸如酒精、性爱等事物时做出更好的选择，更有目标性地度过大学时光。（中文网欢迎读者试译本文。）                                                            摘要：在进入大学前，并不是每个人都准备好了。间隔年则可以帮助学生在面对诸如酒精、性爱等事物时做出更好的选择，更有目标性地度过大学时光。Not every child who gets into college is ready to go. For some, taking a “gap year” — deferring...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

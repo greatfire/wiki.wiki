@@ -29,6 +29,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐表达不满</a>
+</h2>
+<p>在香港迪士尼乐园宣布裁员约100名员工之后，一些员工和工会成员21日早晨在乐园外举行了静坐抗议。香港迪士尼乐园去年亏损1.48亿元。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_mitsubishi" target="bbc-mirror">日本三菱汽车油耗数据造假 办公室遭搜查</a>
+</h2>
+<p>三菱汽车公司油耗数据造假事件曝光后，日本官员搜查了该公司在岗崎市的一个办公室和车厂。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160421_press_review_china_trump" target="bbc-mirror">英媒：美国大选 中国自然要选特朗普</a>
 </h2>
 <p>《金融时报》刊登记者分析文章认为“现实是，中国共产党可能宁愿看到特朗普而不是其他人入主白宫，特别是另一个选项是希拉里·克林顿时。”</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_g20_anticorruption" target="bbc-mirror">“中国暂停了一个二十国集团的反腐败工作组”</a>
 </h2>
 <p>路透社报道说，今年中国接任了20国集团主席国后，暂停了一个国际反腐败工作组。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160420_vid_china_space_interview" target="bbc-mirror">BBC专访吴伟仁：中国未来的太空计划</a>
-</h2>
-<p>中国探月工程总设计师吴伟仁院士接受了BBC采访，揭开了中国未来太空计划的神秘面纱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_exus_treasury_secretaries_uk_eu" target="bbc-mirror">美前财政部长称英国留在欧盟是“最佳希望”</a>
-</h2>
-<p>八名前美国财政部部长表示，英国离开欧盟将是“危险的赌注”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
