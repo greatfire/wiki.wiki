@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160421/c21subs/" target="nyt-mirror">俄罗斯加大潜艇巡航力度，美俄军事对抗升级</a>
+</h2>
+<p>俄罗斯不仅在北大西洋炫耀武力，争夺水下霸主地位，还在扩充核武，增强网络战能力。美军官员称双方“回到大国竞争年代”，竞相升级军事装备，对抗加剧。                Anatoly Maltsev/European Pressphoto Agency                2014年，柴电攻击潜艇“顿河畔罗斯托夫”号(Rostov-on-Don)在俄罗斯圣彼得堡下水。                                    Lev Fedoseyev/TASS, via Getty Images                    今年3月，两艘核动力巡航导弹潜...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/cc21lishenzhi/" target="nyt-mirror">老右派李慎之放在今天，能被习近平所容纳吗？</a>
 </h2>
 <p>社科院的老专家李慎之多次因反专制、要求民主而变成了打压的目标，但一直在体制内坚持。改革开放初期，因为他，作者发生了人生中的一大转变，呼吸到了自由的空气。                Photo by Qixing Wang                李慎之与王飞（右）2001年在春节期间会面。                李慎之，资深新闻人，著名国际问题专家，他以要求民主自由的言论出名。最出名的是他的言论遭到毛泽东亲自点名。具体过程是1956年发生了“波匈事件”，整个社会主义阵营为之震惊，毛泽东想到他得到的有关消息是从“参考资料”里来的，就派秘书林克向时任新华社国际部主任王飞和副主任李...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160419/c19afghanistan/" target="nyt-mirror">喀布尔自杀式爆炸数十人死亡</a>
 </h2>
 <p>塔利班武装分子声称制造了这起汽车炸弹袭击。袭击发生在喀布尔市中心人流稠密地段。城市袭击已经成为叛乱分子惯用的手段，帮助他们制造混乱，为他们带来媒体关注。                Wakil Kohsar/Agence France-Presse — Getty Images                喀布尔周二发生炸弹袭击之后，一名伤者接受抢救。                                    Massoud Hossaini/Associated Press                    阿富汗安全部队在周二袭击事件现场。               ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160419/cc19sino-russian/" target="nyt-mirror">中俄友谊隐瞒的历史真相</a>
-</h2>
-<p>中俄边境的贸易织出一条横跨欧亚的道路，至今影响周边人民的生活。但友谊有时会毁于暴力，通常是两个大国之间的摩擦不可避免的产物。一次，这种摩擦差点引发世界末日。                Davide Monteleone                两名哥萨克人骑着马在马在莫格席洛夫卡附近，这是一座拉左地区的村庄。阿穆尔河（中文称黑龙江）和乌苏里江在这里形成了中国黑龙江省最东北部的边境。更多图片请浏览(http://www.chinafile.com/multimedia/photo-gallery/peoples-friendship)。作品是“中国边境”(China Borderlan...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
