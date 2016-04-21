@@ -63,7 +63,7 @@
 </h2>
 <p>中国国防部对中国在南海附近发射洲际导弹问题非直接作出回应说，不针对任何国家和目标。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_hk_media_queen_birthday" target="bbc-mirror">香港媒体庆祝英女王“事头婆”90大寿</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>在香港迪士尼乐园宣布裁员约100名员工之后，一些员工和工会成员21日早晨在乐园外举行了静坐抗议。香港迪士尼乐园去年亏损1.48亿元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐表达不满</a>
 </h2>
 <p>在香港迪士尼乐园宣布裁员约100名员工之后，一些员工和工会成员21日早晨在乐园外举行了静坐抗议。香港迪士尼乐园去年亏损1.48亿元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_mitsubishi" target="bbc-mirror">日本三菱汽车油耗数据造假 办公室遭搜查</a>
 </h2>
 <p>三菱汽车公司油耗数据造假事件曝光后，日本官员搜查了该公司在岗崎市的一个办公室和车厂。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160421_fooc_norway_protection_children" target="bbc-mirror">记者来鸿：挪威保护儿童触动前共产党国家</a>
 </h2>
