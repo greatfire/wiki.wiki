@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21ladysalon/" target="nyt-mirror">在北京女性书店讨论哲学、腋毛和烤蛋糕</a>
+</h2>
+<p>雨枫书馆是大陆少有的几家面向女性的书店之一，现已成为寻求精神满足的职业女性的港湾。她们在这里交流家庭和事业，讨论女权主张，寻找生活的方向和内心的力量。                Gilles Sabrie for The New York Times                本月，雨枫书馆的创始人许春宇在北京。从两年前开业以来，雨枫书馆已经成了寻求精神满足的职业女性的港湾，是她们交流和经营家庭及事业有关的建议的地方。                                    Gilles Sabrie for The New York Times             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21chinaclassical/" target="nyt-mirror">古典音乐在中国陷入“成长的烦恼”</a>
 </h2>
 <p>在很多二三线城市，新建的音乐厅熠熠生辉，却很难吸引来高质量的演出和观众。体制性的束缚、观众和职业经理人的培养都还欠缺，构成古典音乐发展的障碍。                Chang W. Lee/The New York Times                在2007年投入运营的北京国家大剧院，古典音乐演出节目丰富。但中等城市未有效扶持古典音乐。                北京——十多年过去了，被世人寄予厚望的中国古典音乐市场正在陷入成长的烦恼。许多城市里的观众依然热情高涨，名家的数量依然在增加，音乐学院和音乐厅也依然如雨后春笋般冒出来。纽约爱乐乐团(New York Philh...</p>
@@ -110,7 +116,7 @@
 </h2>
 <p>朱宁在其新书中提出“刚性泡沫”的概念，称中国政府为银行、国有企业，及楼市和股市等投资领域提供隐性担保，鼓励了高杠杆率，其危险性随着经济增长放缓而提高。                Nicolas Asfouri/Agence France-Presse — Getty Images                工人们在北京一处建筑工地。                                    Shanghai Advanced Institute of Finance                    朱宁                                 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160420/c20manuel-inyt/" target="nyt-mirror">印度如何用科技遏制腐败</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160420/t20afghanwomen1/" target="nyt-mirror">时报普利策奖作品：被侮辱的与被损害的（上）</a>
 </h2>
 <p>一名27岁的阿富汗女子因遭污蔑焚烧《古兰经》，在数百人围观下，于喀布尔街头遭受数小时折磨后死去。法庭判决是否将迟来的正义，带给了饱受虐待的阿富汗妇女？                Lynsey Addario for The New York Times                双剑王清真寺。这是喀布尔最著名的几个寺之一。                                    Massoud Hossaini/Associated Press                    数百人前来埋葬法尔昆达。女人们抬着棺材。这是对女人不能参加葬礼的习俗的反抗。       ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160420/t20euandroid/" target="nyt-mirror">谷歌面临欧盟反垄断指控，麻烦来自安卓系统</a>
-</h2>
-<p>欧盟官员认为，谷歌安卓系统存在对谷歌自身产品的使用偏好，对竞争对手构成不正当优势，违反企业竞争法规。谷歌对此表示否认。欧洲77%的智能手机安装了安卓系统。                Justin Sullivan/Getty Images                谷歌服务展示墙。谷歌否认自己违反了欧盟严格的竞争法规。它将有数月时间对这一指控作出回应。                谷歌(Google)在欧洲面临的反垄断问题可能会比想象中的严重许多。该公司有可能被指控违反欧盟的企业竞争法规，理由是它在安卓智能手机操作系统上偏向谷歌自身的业务，比如它的搜索引擎和谷歌地图，使其获得了相对于...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
