@@ -21,7 +21,7 @@
 </h2>
 <p>星期四，在朝鲜首都平壤的一家饭店里，7名年轻的女服务员在接受美国有线电视新闻网（CNN）的专访中泪流满面地说，她们的同胞是被骗的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐抗议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中共中央总书记习近平获冠新军事头衔后身穿作战服视察指挥中心，央视报道时将片段打马赛克引来关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
 </h2>
