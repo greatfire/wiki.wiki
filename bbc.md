@@ -27,7 +27,7 @@
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_indonesia_uighurs" target="bbc-mirror">中国要求印尼以四名维吾尔人换经济逃犯</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾中央研究院院长翁启惠，涉嫌不当得利，被限制出境。翁启惠国际知名的生物科技专家，其研究实绩一度被认为可以问鼎诺贝尔化学奖。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_cultural_revolution_qi_benyu" target="bbc-mirror">戚本禹：文革初命运大起大落的政治人物</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：“全面主席”习近平还要什么头衔?</a>
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
 </h2>
