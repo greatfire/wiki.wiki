@@ -38,7 +38,13 @@
 </h2>
 <p>社科院的老专家李慎之多次因反专制、要求民主而变成了打压的目标，但一直在体制内坚持。改革开放初期，因为他，作者发生了人生中的一大转变，呼吸到了自由的空气。                Photo by Qixing Wang                李慎之与王飞（右）2001年在春节期间会面。                李慎之，资深新闻人，著名国际问题专家，他以要求民主自由的言论出名。最出名的是他的言论遭到毛泽东亲自点名。具体过程是1956年发生了“波匈事件”，整个社会主义阵营为之震惊，毛泽东想到他得到的有关消息是从“参考资料”里来的，就派秘书林克向时任新华社国际部主任王飞和副主任李...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21afghanwomen2/" target="nyt-mirror">被侮辱的与被损害的（中）：仓促的审判</a>
+</h2>
+<p>虽然几乎所有参与法尔昆达案审理的人都参加过西方资助的法律培训，但面对阿富汗千疮百孔的法律体系，加之西方法治努力的局限性以及偶尔的傲慢，公平审判仍然面临挑战。                Lynsey Addario for The New York Times                双剑王清真寺。这是喀布尔最著名的几个寺之一。                                    Wakil Kohsar/Agence France-Presse — Getty Images                    50多个跟本次案件有关的人被逮捕，包括了19名警察。 ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">中国煎饼占领曼哈顿</a>
 </h2>
@@ -116,7 +122,7 @@
 </h2>
 <p>一名27岁的阿富汗女子因遭污蔑焚烧《古兰经》，在数百人围观下，于喀布尔街头遭受数小时折磨后死去。法庭判决是否将迟来的正义，带给了饱受虐待的阿富汗妇女？                Lynsey Addario for The New York Times                双剑王清真寺。这是喀布尔最著名的几个寺之一。                                    Massoud Hossaini/Associated Press                    数百人前来埋葬法尔昆达。女人们抬着棺材。这是对女人不能参加葬礼的习俗的反抗。       ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160420/t20euandroid/" target="nyt-mirror">谷歌面临欧盟反垄断指控，麻烦来自安卓系统</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160420/t20climate/" target="nyt-mirror">全球气温连续11个月创同比新高</a>
 </h2>
 <p>数据显示，今年前三个月的气温均超过2015年同期，已连续11个月刷新温度纪录。创纪录的高温给巴黎气候协议的控温目标带来挑战。但科学家认为厄尔尼诺将走向衰减。                Rungroj Yongrit/European Pressphoto Agency                泰国北部南邦府的美昌水库几乎干涸，摄于今年3月。全球变暖加剧了当前的厄尔尼诺现象。                今年一开始，全球气温就频频刷新纪录。美国国家海洋与大气管理局（National Oceanic and Atmospheric Administration，简称NOAA）的新数据显...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160420/c20china/" target="nyt-mirror">中国公民被指从事间谍活动获死刑</a>
-</h2>
-<p>这名前计算机工程师被指向外国间谍出售15万封机密文件，获利约70万美元。这是中国近年规模最大的泄密事件之一。分析称该案突显政府在国家安全事务上的强硬立场。北京——官方媒体周二的报道，因向外国间谍出售15万封机密文件，一名前计算机工程师被中国政府判处死刑。这一案件显示出中国政府在打击间谍行动和其他安全威胁方面日益严厉。据中国官方广播电视机构中央电视台报道，41岁的黄宇之前在成都一家研究机构从事密码学研究。在2002至2011年间，他出卖了包括军方密码在内的诸多资料，从中获利约70万美元。政府没有详细指明他所协助的是哪几家间谍机构。这是2008年以后第一起中国公民因从事间谍活动而被判处死刑的案例。...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
