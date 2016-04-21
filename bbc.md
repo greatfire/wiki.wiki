@@ -33,7 +33,7 @@
 </h2>
 <p>常州外国语学校与附近的化工厂旧址“毒地”一路之隔，学生爆出健康问题，家长与学校的检测结果大相径庭。地方检测机构回应称，检测标准不同导致结果迥异。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">电信诈骗案：台湾官员北京探视肯尼亚案台湾嫌犯</a>
 </h2>

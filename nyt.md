@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160421/tc21well-loneliness/" target="nyt-mirror">孤独不是病，但可能会让你患病（英文）</a>
+</h2>
+<p>一项针对18万多成年人进行的研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。（中文网欢迎读者试译本文。）摘要：一项针对18万多成年人进行的科学研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。Loneliness may make you sick.Researchers, writing in the journal Heart, pooled data from 23 studies and found that social isolation or feelings of loneline...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21queen/" target="nyt-mirror">90岁生日快乐！“坚定不移的女王”伊丽莎白二世</a>
 </h2>
 <p>被称为“坚定不移的女王”的伊丽莎白二世今天迎来了90岁生日。从丘吉尔开始，已经有12位首相为她效劳；她经历了大英帝国的衰落；勇敢地面对了家庭和民族的悲剧。                Ranald Mackechnie/Royal Mail, via Associated Press                                伦敦——从丘吉尔开始，已经有12位首相为她效劳；她经历了大英帝国的衰落；勇敢地面对了家庭和民族的悲剧；去年9月9日，她超过维多利亚女王，成为英国历史上在位时间最长的君主：从登基到现在已然64年。人们称赞她是联合王国最能咬紧牙关的人。本周四，英国女王伊...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulizers-winners/" target="nyt-mirror">2016年普利策新闻奖获奖名单</a>
 </h2>
 <p>美联社获普利策公共服务新闻奖；《纽约时报》获得突发新闻摄影和国际报道两个奖项。百老汇音乐剧《汉密尔顿》获得戏剧奖。                Tyler Hicks/The New York Times                                今年，普利策新闻奖迎来了100周年，周一公布的获奖名单显示出媒体业经历的巨大变革。其中，仅成立17个月的网络媒体The Marshall Project与另一家数字媒体ProPublica合作的报道获得了释义性报道奖。《纽约时报》(The New York Times)获得突发新闻摄影和国际新闻两个奖项。以下是完整获奖名单：公共...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160419/t19pulitzers/" target="nyt-mirror">《纽约时报》获两项普利策奖，大奖归属美联社</a>
-</h2>
-<p>时报共有10项作品入围，讲述阿富汗妇女困苦处境的报道获国际报道奖；与汤森路透分享突发新闻摄影奖。公共服务奖被授予美联社的东南亚渔业奴役劳工报道。                Sergey Ponomarev for The New York Times                2015年11月16日。移民乘坐一艘土耳其船只抵达希腊莱斯沃斯岛斯卡拉村附近。                 周一，美联社的一个系列报道获得了普利策公共服务奖。报道揭露了东南亚渔业贸易中的奴役和虐待惨况，促使2000名被囚禁者获得释放，令一个作为美国重要海鲜供应源的行业开展广泛改革。今年是普利策奖一百周年，哥伦...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
