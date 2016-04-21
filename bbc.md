@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_flint_water_charges" target="bbc-mirror">美密歇根州“铅水”危机：三名官员被刑事起诉</a>
+</h2>
+<p>美国密歇根州首席检察官就自来水被铅污染的事件，起诉三名官员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_qi_benyu_death" target="bbc-mirror">中共前中央文革小组成员戚本禹“在上海病逝”</a>
 </h2>
 <p>中国媒体报导，曾是毛泽东秘书且参与起草了文革宣言的中央文革小组最后一名成员戚本禹“在上海病逝”。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>美国最高法院裁决，要求将价值20亿美元被冻结的伊朗资产分给在受伊朗支持的组织发动的攻击中丧生者的家属。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_panama_papers_us_investigation" target="bbc-mirror">巴拿马文件：美国将就相关案件展开调查</a>
 </h2>
 <p>美国纽约曼哈顿区检察官巴拉拉写信给“国际调查记者协会”，要求同这个组织与巴拿马文件项目相关的雇员或代表尽快会面，以便进行进一步的讨论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_breivik_human_rights_ruling" target="bbc-mirror">挪威杀人犯布雷维克控告政府不人道胜诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_queen_90th_birthday" target="bbc-mirror">英国女王90岁寿辰将至 威廉王子向祖母致敬</a>
 </h2>
 <p>英国女王90岁大寿前夕，威廉王子接受BBC采访，回应对他的批判并表示：时候到了将承担更多王室责任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_hongkong_ming_pao_editor" target="bbc-mirror">港《明报》突然辞退资深编辑 编采自由惹关注</a>
-</h2>
-<p>香港《明报》周三（4月20日）辞退执行总编辑姜国元，引起各方关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
