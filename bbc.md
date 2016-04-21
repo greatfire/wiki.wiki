@@ -57,7 +57,7 @@
 </h2>
 <p>中国探月工程总设计师吴伟仁院士接受了BBC采访，揭开了中国未来太空计划的神秘面纱。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_exus_treasury_secretaries_uk_eu" target="bbc-mirror">美前财政部长称英国留在欧盟是“最佳希望”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国在繁忙地区就业的一百万人将在未来的一年里接受应对可能发生恐怖袭击的培训。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_queen_90th_birthday" target="bbc-mirror">英国女王90岁寿辰将至 威廉王子向祖母致敬</a>
 </h2>
