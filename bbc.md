@@ -51,7 +51,7 @@
 </h2>
 <p>在台湾叫做肯亚的肯尼亚遣送了一批涉嫌电信诈骗的台湾人到中国之后，两岸之间的关系突然变得波涛汹涌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160421_uk_steel" target="bbc-mirror">英国钢铁行业危机：政府愿意持股25%</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：“全面主席”习近平还要什么头衔?</a>
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
 </h2>
