@@ -21,7 +21,7 @@
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>类似“天价鱼”事件已不止一处一地发生，职能部门总是找理由推卸责任。与其说不良商家不好管，不如说执法力度不会管、不愿管、不想管。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160421_vid_ding_junhui_snooker" target="bbc-mirror">丁俊晖：我很久没有取得这样的胜利了</a>
 </h2>
