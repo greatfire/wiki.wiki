@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160421_press_review_china_trump" target="bbc-mirror">英媒：美国大选 中国自然要选特朗普</a>
+</h2>
+<p>《金融时报》刊登记者分析文章认为“现实是，中国共产党可能宁愿看到特朗普而不是其他人入主白宫，特别是另一个选项是希拉里·克林顿时。”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160421_china_wenzhou_land-use_right_dispute" target="bbc-mirror">温州否认土地使用权免费续期引发法律争议</a>
 </h2>
 <p>温州一批使用权为20年的住宅用地年限最近到期，房主需花几十万甚至上百万元“延期”。但在中国另一座城市深圳，类似土地的使用权可以免费延长至70年。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国密歇根州首席检察官就自来水被铅污染的事件，起诉三名官员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_qi_benyu_death" target="bbc-mirror">中共前中央文革小组成员戚本禹“在上海病逝”</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>台湾代表团周四在北京探视肯尼亚案遭拘留的台湾嫌犯。在马来西亚涉及电信诈骗案的台湾嫌犯，周四凌晨被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_malaysia_taiwan_fraud" target="bbc-mirror">马来西亚遣返抵台湾诈骗犯裁定羁押禁见</a>
 </h2>
 <p>在马来西亚涉及电信诈骗案的台湾嫌犯，周三被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。上周五20名嫌犯被遣送回台，但因罪证不足被先行释放。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_australia_cyber_security" target="bbc-mirror">澳洲公布网络国防计划  承认有能力发动网络攻击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160420_fooc_the_hard-hitting_soap_syria" target="bbc-mirror">记者来鸿：爱情与炸弹--战火中的肥皂剧</a>
 </h2>
 <p>战乱中，叙利亚人同样追求爱情，同样要欢笑，要生活。火光下，各种感情都被放大。广播剧再煽情恐怕也不算耸人听闻吧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_uk_terror_response" target="bbc-mirror">英国百万工作者将接受应对恐怖袭击培训</a>
-</h2>
-<p>英国在繁忙地区就业的一百万人将在未来的一年里接受应对可能发生恐怖袭击的培训。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
