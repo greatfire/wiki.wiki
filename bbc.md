@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
+</h2>
+<p>去年收购香港《南华早报》的阿里巴巴主席马云接受该报专访时说，《南华早报》要做的应该是“对读者公平”，让读者从更多的角度来认识中国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_korean_waitresses_claim_tricked" target="bbc-mirror">朝鲜餐厅服务员称逃逸同胞“受骗上当了”</a>
 </h2>
 <p>星期四，在朝鲜首都平壤的一家饭店里，7名年轻的女服务员在接受美国有线电视新闻网（CNN）的专访中泪流满面地说，她们的同胞是被骗的。</p>
@@ -41,6 +47,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160421_fooc_norway_protection_children" target="bbc-mirror">记者来鸿：挪威保护儿童触动前共产党国家</a>
+</h2>
+<p>挪威惹起众怒，被指成了“保姆”。政府干预养孩子为什么特别触动前共产主义国家人的神经？为什么也很合克里姆林宫心意？</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160421_press_review_china_trump" target="bbc-mirror">英媒：美国大选 中国自然要选特朗普</a>
 </h2>
 <p>《金融时报》刊登记者分析文章认为“现实是，中国共产党可能宁愿看到特朗普而不是其他人入主白宫，特别是另一个选项是希拉里·克林顿时。”</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>中国媒体报导，曾是毛泽东秘书且参与起草了文革宣言的中央文革小组最后一名成员戚本禹“在上海病逝”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_changzhou_school_report" target="bbc-mirror">常外新址“毒污染”：检测标准不同？</a>
 </h2>
@@ -93,13 +105,13 @@
 </h2>
 <p>澳大利亚总理特恩布尔公布总值2.2亿美元的网络安全计划，并首次证实澳洲气象局曾遭遇黑客攻击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_zika_virus_at-risk_areas" target="bbc-mirror">寨卡病毒：全球有22亿人身处“风险”区域</a>
 </h2>
 <p>根据科学期刊《eLife》发布的一份详细地图显示，全球有22亿人口正生活在寨卡病毒可能会扩散的区域。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_iran_frozen_assets" target="bbc-mirror">美国最高法院：用伊朗资产赔偿受害者家属</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160420_loneliness" target="bbc-mirror">研究：孤独大幅增加心脏病或中风的危险</a>
 </h2>
 <p>英国研究人员对过去有18万成年人参与的实验数据进行了分析，得出结论认为，孤独和独处会导致患心脏病的风险增加25%。而中风的危险程度也是相似的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_panama_papers_criminal_probe" target="bbc-mirror">巴拿马文件：美国司法部展开刑事犯罪调查</a>
-</h2>
-<p>美国纽约南区联邦检察官说，希望英文简称ICIJ的“国际调查记者联盟”组织成员就“巴拿马文件”与其联络。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_g20_anticorruption" target="bbc-mirror">“中国暂停了一个二十国集团的反腐败工作组”</a>
-</h2>
-<p>路透社报道说，今年中国接任了20国集团主席国后，暂停了一个国际反腐败工作组。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
