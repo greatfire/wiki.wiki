@@ -21,7 +21,7 @@
 </h2>
 <p>在马来西亚涉及电信诈骗案的台湾嫌犯，周三被台中地方法院以涉及诈欺罪且有串证之虞，裁定羁押禁见。上周五20名嫌犯被遣送回台，但因罪证不足被先行释放。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_australia_cyber_security" target="bbc-mirror">澳洲公布网络国防计划  承认有能力发动网络攻击</a>
 </h2>
