@@ -45,7 +45,7 @@
 </h2>
 <p>美国纽约南区联邦检察官说，希望英文简称ICIJ的“国际调查记者联盟”组织成员就“巴拿马文件”与其联络。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_g20_anticorruption" target="bbc-mirror">“中国暂停了一个二十国集团的反腐败工作组”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>英国在繁忙地区就业的一百万人将在未来的一年里接受应对可能发生恐怖袭击的培训。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160420_queen_90th_birthday" target="bbc-mirror">英国女王90岁寿辰将至 威廉王子向祖母致敬</a>
 </h2>
 <p>英国女王90岁大寿前夕，威廉王子接受BBC采访，回应对他的批判并表示：时候到了将承担更多王室责任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_hongkong_ming_pao_editor" target="bbc-mirror">港《明报》突然辞退资深编辑 编采自由惹关注</a>
 </h2>
