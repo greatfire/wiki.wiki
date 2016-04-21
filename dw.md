@@ -50,7 +50,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IaY3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流行乐坛巨星“王子”陨落</a>
 </h2>
@@ -235,7 +235,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZWT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众汽车与美国政府将达成和解</a>
 </h2>
