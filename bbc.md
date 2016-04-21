@@ -45,7 +45,7 @@
 </h2>
 <p>美国纽约南区联邦检察官说，希望英文简称ICIJ的“国际调查记者联盟”组织成员就“巴拿马文件”与其联络。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_china_g20_anticorruption" target="bbc-mirror">“中国暂停了一个二十国集团的反腐败工作组”</a>
 </h2>
