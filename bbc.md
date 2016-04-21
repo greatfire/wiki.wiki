@@ -21,7 +21,13 @@
 </h2>
 <p>中共中央文革小组最后一名成员，在文革初就大起大落的政治人物戚本禹在上海病逝，享年85岁。戚本禹曾经担任毛泽东的秘书，参与起草了文革的纲领文件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160421_tw_letter_fraud" target="bbc-mirror">台湾来鸿：电信诈骗犯搞出来的两岸风暴</a>
+</h2>
+<p>在台湾叫做肯亚的肯尼亚遣送了一批涉嫌电信诈骗的台湾人到中国之后，两岸之间的关系突然变得波涛汹涌。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160421_uk_steel" target="bbc-mirror">英国钢铁行业危机：政府愿意持股25%</a>
 </h2>
@@ -39,7 +45,13 @@
 </h2>
 <p>香港《文汇报》和《大公报》都刊登了王室的照片。《文汇报》的标题是“四代同堂贺女王90大寿”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160421_coc_guilin_fish" target="bbc-mirror">大家谈中国：市场“乱作为”的根源是执法部门的不作为</a>
+</h2>
+<p>类似“天价鱼”事件已不止一处一地发生，职能部门总是找理由推卸责任。与其说不良商家不好管，不如说执法力度不会管、不愿管、不想管。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160421_vid_ding_junhui_snooker" target="bbc-mirror">丁俊晖：我很久没有取得这样的胜利了</a>
 </h2>
@@ -117,23 +129,11 @@
 </h2>
 <p>美国密歇根州首席检察官就自来水被铅污染的事件，起诉三名官员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_qi_benyu_death" target="bbc-mirror">中共前中央文革小组成员戚本禹“在上海病逝”</a>
 </h2>
 <p>中国媒体报导，曾是毛泽东秘书且参与起草了文革宣言的中央文革小组最后一名成员戚本禹“在上海病逝”。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_changzhou_school_report" target="bbc-mirror">常外新址“毒污染”：检测标准不同？</a>
-</h2>
-<p>常州外国语学校与附近的化工厂旧址“毒地”一路之隔，学生爆出健康问题，家长与学校的检测结果大相径庭。地方检测机构回应称，检测标准不同导致结果迥异。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_military_xi" target="bbc-mirror">习近平冠军事新头衔　迷彩服马赛克引围观</a>
-</h2>
-<p>中共中央总书记习近平获冠新军事头衔后身穿作战服视察指挥中心，央视报道时将片段打马赛克引来关注。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
