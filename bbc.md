@@ -117,7 +117,7 @@
 </h2>
 <p>星期四，在朝鲜首都平壤的一家饭店里，7名年轻的女服务员在接受美国有线电视新闻网（CNN）的专访中泪流满面地说，她们的同胞是被骗的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐抗议</a>
 </h2>
