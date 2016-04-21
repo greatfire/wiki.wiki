@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：习近平都“全面主席”了还要什么头衔</a>
+</h2>
+<p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
 </h2>
 <p>去年收购香港《南华早报》的阿里巴巴主席马云接受该报专访时说，《南华早报》要做的应该是“对读者公平”，让读者从更多的角度来认识中国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_us_iran_frozen_assets" target="bbc-mirror">美国最高法院：用伊朗资产赔偿受害者家属</a>
 </h2>
 <p>美国最高法院裁决，要求将价值20亿美元被冻结的伊朗资产分给在受伊朗支持的组织发动的攻击中丧生者的家属。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_panama_papers_us_investigation" target="bbc-mirror">巴拿马文件：美国将就相关案件展开调查</a>
-</h2>
-<p>美国纽约曼哈顿区检察官巴拉拉写信给“国际调查记者协会”，要求同这个组织与巴拿马文件项目相关的雇员或代表尽快会面，以便进行进一步的讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
