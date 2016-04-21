@@ -45,7 +45,7 @@
 </h2>
 <p>常州外国语学校与附近的化工厂旧址“毒地”一路之隔，学生爆出健康问题，家长与学校的检测结果大相径庭。地方检测机构回应称，检测标准不同导致结果迥异。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_china_military_xi" target="bbc-mirror">习近平冠军事新头衔　迷彩服马赛克引围观</a>
 </h2>
