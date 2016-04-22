@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_skorea_thaad_china_diplomacy" target="bbc-mirror">美韩磋商萨德之际 中美韩外交官争论不休</a>
+</h2>
+<p>美国朝鲜特使宋金周四（4月21日）在北京说，中国不需要担心美国在韩国部署导弹防御系统。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_iran_assets_reactions" target="bbc-mirror">伊朗称美用冻结资产赔攻击受害人属盗窃</a>
 </h2>
 <p>美国最高法院此前作出裁决，要求把价值20亿美元被冻结的伊朗资产分给据称在受伊朗支持的组织发动的攻击中丧生的受害者家属。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中共中央文革小组最后一名成员，在文革初就大起大落的政治人物戚本禹在上海病逝，享年85岁。戚本禹曾经担任毛泽东的秘书，参与起草了文革的纲领文件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160421_tw_letter_fraud" target="bbc-mirror">台湾来鸿：电信诈骗犯搞出来的两岸风暴</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_hk_disneyland_protest" target="bbc-mirror">香港迪士尼大举裁员 员工静坐表达不满</a>
 </h2>
 <p>在香港迪士尼乐园宣布裁员约100名员工之后，一些员工和工会成员21日早晨在乐园外举行了静坐抗议。香港迪士尼乐园去年亏损1.48亿元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_mitsubishi" target="bbc-mirror">日本三菱汽车油耗数据造假 办公室遭搜查</a>
-</h2>
-<p>三菱汽车公司油耗数据造假事件曝光后，日本官员搜查了该公司在岗崎市的一个办公室和车厂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
