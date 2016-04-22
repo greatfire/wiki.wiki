@@ -50,7 +50,7 @@
 </h2>
 <p>官媒报道习近平视察军委联合作战指挥中心的文章中，使用了习近平的新头衔：军委联指总指挥。分析人士认为，这个头衔反映了习更直接控制军队的意图。                CCTV, via Associated Press                周三，中国国家主席习近平（前排中）在北京的中央军委联合作战指挥中心。                香港——中国国家主席习近平周三身穿迷彩服来到中央军委联合作战指挥中心视察，他敦促那里的官兵努力建设一个“能打胜仗”的联合作战指挥系统，据官方新闻媒体报道。身为中国共产党总书记的习近平，也是负责国内武装力量的中央军事委员会的主席。在他周三视察之后，...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22shakespear-quiz/" target="nyt-mirror">莎翁逝世400年，关于他的冷知识你知道多少</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>虽然几乎所有参与法尔昆达案审理的人都参加过西方资助的法律培训，但面对阿富汗千疮百孔的法律体系，加之西方法治努力的局限性以及偶尔的傲慢，公平审判仍然面临挑战。                Lynsey Addario for The New York Times                双剑王清真寺。这是喀布尔最著名的几个寺之一。                                    Wakil Kohsar/Agence France-Presse — Getty Images                    50多个跟本次案件有关的人被逮捕，包括了19名警察。 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">中国煎饼占领曼哈顿</a>
 </h2>
