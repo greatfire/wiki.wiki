@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件后续：默克尔承认说错话</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五（4月22日）默克尔在柏林表示："4月4日那天我说了' 故意伤害'这几个词，对此我感到十分懊恼。"4月4日联邦政府发言人赛博特（Steffen Seibert）表示，默克尔与土耳其总理达武特奥卢（Ahmet Davutoglu）互通电话，双方谈论德国电视二台主持人
+<a href="http://dw.com/zh/%E6%B3%A2%E9%BB%98%E6%9B%BC%E7%9A%84%E6%81%B6%E4%BF%97%E8%AF%97%E7%A9%B6%E7%AB%9F%E8%AF%B4%E4%BA%86%E5%95%A5/a-19192370">波默曼</a>拿土耳其总统埃尔多安开涮的问题时，默克尔使用了这种表述。默克尔说，现在想起来，这种说法是不对的。因为这种说法会令人错误地以为，作为总理，言论自由和新闻自由不再重要。不过，对她来说，现在以及将来，这些都会是重要的价值："这是我在所有对话中奉行的准则。"</p>
+<p>
+默克尔本周末将前往土耳其，与土方谈论的话题也包括人权问题。她表示有两种处理问题与批评的方式--公开和幕后："但是人权、自由、新闻自由是不可或缺的。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19209146/19171350" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19171350_404,00.jpg" alt="Bildkombo Jan Böhmermann und Recep Tayyip Erdogan" title="波默曼在节目中朗读了讽刺埃尔多安的打油诗"></a>
+<p>波默曼在节目中朗读了讽刺埃尔多安的打油诗</p>
+</div>
+<p>法新社报道指出，默克尔这次行程中不包括与土耳其总统埃尔多安（Recep Tayyip Erdogan）的会面。她表示，本次访问的重点是土叙边境的难民危机："不过，与土耳其总理的会晤过程中当然会谈论所有的问题。</p>
+<p>
+波默曼上周宣布暂时中止电视工作。此前德国总理默克尔宣布，联邦政府经过审议后，决定接受土耳其总统埃尔多安的要求，授权德国司法部门审理波默曼涉嫌对埃尔多安进行人身侮辱一案。电视二台则表示将全力支持波默曼。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IbBk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尾气门事件 德国车企将召回63万辆汽车</a>
 </h2>
 <p>
@@ -817,73 +843,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZS4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其《自由日报》总编获DW言论自由奖</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在德国之声台长林堡（Peter Limbourg）看来，土耳其发行量最大的独立报纸《自由日报》（Hürriyet）总编获此殊荣当之无愧："艾金和他的同事们每天都必须为他们的独立新闻报道和新闻自由而斗争，并为此承担巨大的风险。"所以德国之声将"言论自由奖"颁发给了艾金，同时他也代表着土耳其数百名必须在
-<a href="http://dw.com/zh/%E5%A4%A7%E9%80%89%E5%89%8D%E5%9C%9F%E8%80%B3%E5%85%B6%E9%AB%98%E5%8E%8B%E7%AE%A1%E5%88%B6%E5%AA%92%E4%BD%93/a-18814372">艰难环境</a>下工作的新闻记者。</p>
-<p>
-<b> "只有法庭里才有新闻自由"</b></p>
-<p>
-艾金在得知即将获得本年度德国之声言论自由奖时，表达了他感激的心情："能获得这个致力于维护全球新闻自由的殊荣，我感到非常荣幸。"</p>
-<p>
-对于经常受侵犯的土耳其记者来说，这个奖项来的正是时候。艾金于今年3月在法庭上陈述时，描述了他的同行所身处的艰难困境："2016年，土耳其的新闻自由被局限在法庭的走廊上。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202520/19072095" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19072095_404,00.jpg" alt="Peter Limbourg" title="德国之声台长林堡（Peter Limbourg）认为，艾金获奖荣当之无愧。"></a>
-<p>德国之声台长林堡（Peter Limbourg）认为，艾金获奖荣当之无愧。</p>
-</div>
-<p>正是这样，对于德国之声台长林堡来说，支持土耳其的同仁们就变得更为重要。"德国之声从1962年开始就启动了土耳其语广播。我们和土耳其人民有着紧密的友谊。但在看到记者、艺术家和学者们系统性地遭到政府机构的威慑和刁难时，我们不能袖手旁观。"</p>
-<p>
-<b>被埃尔多安盯上</b></p>
-<p>
-艾金是否能于今年6月份在波恩举行的
-<a href="http://www.dw.com/en/global-media-forum/global-media-forum/s-101219">全球媒体论坛</a>上领取言论自由奖，还完全不得而知。从今年3月起，这名记者就必须面对法庭的审判，原因是他被指控侮辱了土耳其总统埃尔多安。</p>
-<p>
-具体来说，就是艾金在《自由日报》发表的一篇文章中，嘲讽了埃尔多安一次有关土耳其被禁的库尔德工人党（PKK）袭击该国政府军士兵的演讲。埃尔多安的一名律师随后向这名主编提出指控。检察机关的指控认为，艾金"恶意扭曲"了总统演讲的原文， "目的是操控公共舆论。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202520/19201340" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19201340_404,00.jpg" alt="Sedat Ergin" title="艾金和他的报社经常需要面对棘手问题"></a>
-<p>艾金和他的报社经常需要面对棘手问题</p>
-</div>
-<p>对于艾金和他的报社来说，这不是他们第一次陷入争端。效忠埃尔多安的律师们已经多次要求逮捕《自由日报》的这位主编。比如说，该报在报道当时埃及首位民选总统穆尔西（Mohammad Mursi）被判处死刑时，指出穆尔西的投票支持率曾是52%。埃尔多安认为，这是间接呼吁要让他下台，因为他在去年8月份土耳其的首次总统直选中，也获得了52%的支持率。</p>
-<p>
-<b>监督功能岌岌可危</b></p>
-<p>
-在类似情况不断出现，记者在报道时受到限制甚至威胁的情况下，有越来越多的土耳其新闻业代表担心媒体会失去监督的功能。2015年5月，土耳其记者工会（TGC）主席葛驰（Ugur Güc）就曾担心民众早已经失去了民主独立信息的来源。"已经有21名记者被捕。新闻工作者大部分的时间都被浪费在思考如何就数千例起诉调查表态。"</p>
-<p>
-而且，有越来越多的媒体机构开始自我审查，目的是保住自己的经济收入并提高获得政府项目的可能性。葛驰指出，在这种气氛下，完全没有独立新闻工作可言。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202520/19201108" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19201108_401,00.jpg" alt="Freedom of Speech Award" title="德国之声的言论自由奖 是Bobs新媒体大赛的一部分。"></a>
-<p>德国之声的"言论自由奖 "是Bobs新媒体大赛的一部分。</p>
-</div> <p>
-<b>为人权和言论自由</b></p>
-<p>
-德国之声从2015年开始颁发的"言论自由奖 "是
-<a href="https://thebobs.com/chinese/" rel="nofollow" target="external" class="icon external">Bobs新媒体大赛</a>的一部分。专门奖励那些用特别的方式维护人权和言论自由的个人或项目。</p>
-<p>
-首次"言论自由奖"的得主是沙特阿拉伯博客作家
-<a href="http://dw.com/zh/%E5%B7%B4%E8%BE%BE%E7%BB%B4%E8%8E%B7%E6%AE%8A%E8%8D%A3%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%E6%96%B0%E5%AA%92%E4%BD%93%E5%A4%A7%E8%B5%9B%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1%E5%A5%96/a-18538707">巴达维（Raif Badawi）</a>。这位"沙特自由派"网站的创始人之一从2012年开始就身陷囹圄，因此她的妻子海达尔（Ensaf Haidar）代替巴达维领取了该奖项。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
