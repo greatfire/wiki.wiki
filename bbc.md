@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_indonesia_china_uighurs" target="bbc-mirror">印尼决定不向中国遣返四名维吾尔人</a>
+</h2>
+<p>印尼拒绝了中国的请求，决定不把四名在印尼关押的维吾尔人遣返中国，以换取中国向印尼遣返一名印尼逃犯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_usa_climate_paris_agreement" target="bbc-mirror">中国和美国承诺年内核准巴黎气候协议</a>
 </h2>
 <p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>就在习近平高调要求官员网上倾听民意讲话发布不久，苹果公司证实中国区两大网务被关闭，引发国际媒体关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">研究：人为何在新地方第一夜睡得不踏实？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_start_skynet2016" target="bbc-mirror">中国启动“天网2016行动”：称追逃追赃任务艰巨</a>
-</h2>
-<p>中国试图通过更多的国际合作来追捕涉嫌腐败的逃亡官员。但很多西方国家不愿对此行动提供协助，不愿将相关人员送回中国。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
