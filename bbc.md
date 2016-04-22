@@ -27,7 +27,7 @@
 </h2>
 <p>一项针对全球15个城市的调查发现，北京的租房成本是最难以负担的，平均价格是市民平均收入的1.2倍以上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_2016_why_so_many_deaths" target="bbc-mirror">为什么这么多国际名人在2016年去世？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>美国朝鲜特使宋金周四（4月21日）在北京说，中国不需要担心美国在韩国部署导弹防御系统。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_iran_assets_reactions" target="bbc-mirror">伊朗称美用冻结资产赔攻击受害人属盗窃</a>
 </h2>
