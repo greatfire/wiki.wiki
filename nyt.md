@@ -32,7 +32,7 @@
 </h2>
 <p>核心的广告业务下滑，导致谷歌利润及营收均不及预期。此外，谷歌与欧洲监管机构矛盾不断，面临反垄断指控；在云计算领域发展不及竞争对手也困扰着谷歌的扩张步伐。                Mark Lennihan/Associated Press                今年2月，Alphabet在纳斯达克MarketSite的股价。周四一公布收益，公司股价就下挫了5%左右。                谷歌(Google)与欧洲监管机构矛盾不断。华尔街也对其兴致索然。周四公布今年一季度业绩时，去年重组成名为Alphabet的控股公司的谷歌，利润和营收均不及早前的预测。今年一季度收入20...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinasecurity/" target="nyt-mirror">中国政府警示女性：与外国间谍的“危险爱情”</a>
 </h2>
