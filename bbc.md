@@ -39,7 +39,7 @@
 </h2>
 <p>中国警方表示，肯尼亚电信诈骗案的45名台湾疑犯皆已认罪，而中国公安部刑事侦查局副巡视员陈士渠表示，台湾疑犯会按照中国大陆法律惩处。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_reaffirm_taiwan_act" target="bbc-mirror">蔡英文上任倒计时  美国会决议重申对台“六项保证”</a>
 </h2>
