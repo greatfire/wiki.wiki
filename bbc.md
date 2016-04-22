@@ -69,7 +69,7 @@
 </h2>
 <p>中国国防部对中国在南海附近发射洲际导弹问题非直接作出回应说，不针对任何国家和目标。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_hk_media_queen_birthday" target="bbc-mirror">香港媒体庆祝英女王“事头婆”90大寿</a>
 </h2>
