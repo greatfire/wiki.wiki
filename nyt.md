@@ -32,7 +32,7 @@
 </h2>
 <p>核心的广告业务下滑，导致谷歌利润及营收均不及预期。此外，谷歌与欧洲监管机构矛盾不断，面临反垄断指控；在云计算领域发展不及竞争对手也困扰着谷歌的扩张步伐。                Mark Lennihan/Associated Press                今年2月，Alphabet在纳斯达克MarketSite的股价。周四一公布收益，公司股价就下挫了5%左右。                谷歌(Google)与欧洲监管机构矛盾不断。华尔街也对其兴致索然。周四公布今年一季度业绩时，去年重组成名为Alphabet的控股公司的谷歌，利润和营收均不及早前的预测。今年一季度收入20...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinasecurity/" target="nyt-mirror">中国政府警示女性：与外国间谍的“危险爱情”</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>朝鲜建议韩国允许出逃的13名餐厅员工在板门店与家人会面，遭韩方拒绝。涉事餐厅其他服务员在平壤接受采访称，出逃者被餐厅经理及韩国当局合谋诱骗。                Joseph Campbell/Reuters                中国宁波，一家店门紧闭的朝鲜餐厅外悬挂着中国和朝鲜国旗。据称本月13名朝鲜餐厅员工出逃至韩国，但平壤方面称他们遭到了绑架。                韩国首尔——朝鲜周四提议，派家人与本月抵达韩国的13名朝鲜餐厅工作人员见面。韩国称这一事件是一场罕见的集体出逃。韩国立即拒绝了提议，称其是一种宣传，并重申那些朝鲜人为自愿脱北。朝鲜要求将他们送回，...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160422/t22climate/" target="nyt-mirror">气候变化备忘录：几大关键国家的现状与承诺</a>
+</h2>
+<p>100多个国家的外交官聚集纽约签署去年12月在巴黎达成的气候协议。全球最大排放国在未来的行动将是各国履约的关键。本文介绍了几个主要国家的情况。                    Wang Zhao/Agence France-Presse — Getty Images                    去年12月，北京发布空气污染“红色预警”。                                        Spencer Platt/Getty Images                    德克萨斯州科罗拉多一家风力发电厂的涡轮机。                ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinaxi/" target="nyt-mirror">习近平有了新头衔——习总指挥</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21afghanwomen2/" target="nyt-mirror">被侮辱的与被损害的（中）：仓促的审判</a>
 </h2>
 <p>虽然几乎所有参与法尔昆达案审理的人都参加过西方资助的法律培训，但面对阿富汗千疮百孔的法律体系，加之西方法治努力的局限性以及偶尔的傲慢，公平审判仍然面临挑战。                Lynsey Addario for The New York Times                双剑王清真寺。这是喀布尔最著名的几个寺之一。                                    Wakil Kohsar/Agence France-Presse — Getty Images                    50多个跟本次案件有关的人被逮捕，包括了19名警察。 ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">中国煎饼占领曼哈顿</a>
-</h2>
-<p>中国北方城市到处可见的煎饼漂洋过海，风靡美国。在纽约，两个华裔创业者推出的“飞天猪”大煎饼生意火爆。他们甚至计划回到中国，在北京卖符合纽约卫生标准的煎饼。                Chang W. Lee/The New York Times                曼哈顿的“飞天猪煎饼”餐车曾是辆做法国薄饼的餐车。                                    Chang W. Lee/The New York Times                    在纽约，一个煎饼从最初的状态（左上）到成品（右下）。                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
