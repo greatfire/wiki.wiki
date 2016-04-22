@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   八人丧生</a>
+</h2>
+<p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，8人被打死。警方说，死者都是一家人，其中包括一名儿童。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   七人丧生</a>
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，至少7人被打死。警方说，死者包括5名成年人和两名儿童，据信都是一家人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160422_fooc_germans_lost_its_wanderlust" target="bbc-mirror">记者来鸿：德国--世界那么大不想去看看</a>
 </h2>
 <p>原来，德国人出口豪车赚大钱，然后出口自己让别人挣大钱。但是，家有美景何必远行？德国人现在好像也不再迷恋出国度假了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_north_korea_defectors_south_korea" target="bbc-mirror">韩国拒绝朝鲜派家属与脱北者会面</a>
-</h2>
-<p>朝鲜提出让曾在中国宁波朝鲜餐厅工作、现已抵达韩国的13名朝鲜人的亲属前往会晤他们。在韩国政府拒绝后，朝鲜周五（4月22日）再度提议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
