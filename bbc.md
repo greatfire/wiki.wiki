@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_usa_climate_paris_agreement" target="bbc-mirror">中国和美国承诺年内核准巴黎气候协议</a>
+</h2>
+<p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_time_tsaiingwen" target="bbc-mirror">台湾候任总统蔡英文当选“2016时代百人”</a>
 </h2>
 <p>美国《时代杂志》公布2016全球最具影响力百大人物，台湾候任总统蔡英文当选为其中一员。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>北京龙泉寺近日推出一个名为“贤二”的机器僧人，其凭借呆萌的外表迅速走红网络。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160422_un_parisclimatedeal" target="bbc-mirror">联合国开始正式签署《巴黎气候协议》</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国试图通过更多的国际合作来追捕涉嫌腐败的逃亡官员。但很多西方国家不愿对此行动提供协助，不愿将相关人员送回中国。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_public_relations_pr_west" target="bbc-mirror">路透社：西方公关公司竞争“讲好中国故事”</a>
-</h2>
-<p>路透社刊登独家报道说，四家西方公关公司消息人士向路透社证实，为了更好地与西方沟通，中国政府已经分别听取了五家国际公关公司关于一项新公关活动的提案。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
