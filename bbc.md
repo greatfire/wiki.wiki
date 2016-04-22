@@ -81,7 +81,7 @@
 </h2>
 <p>类似“天价鱼”事件已不止一处一地发生，职能部门总是找理由推卸责任。与其说不良商家不好管，不如说执法力度不会管、不愿管、不想管。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160421_vid_ding_junhui_snooker" target="bbc-mirror">丁俊晖：我很久没有取得这样的胜利了</a>
 </h2>
