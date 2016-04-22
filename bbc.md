@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160422_un_parisclimatedeal" target="bbc-mirror">联合国开始正式签署《巴黎气候协议》</a>
+</h2>
+<p>在世界关注下，约170国代表在纽约联合国总部周五（4月22日）陆续签署《巴黎气候协议》。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_shanghai_guanshengyuan_death" target="bbc-mirror">“上海冠生园前董事长在一景区被石块砸死”</a>
 </h2>
 <p>网传原上海冠生园集团董事长在河南一个景区被猴子蹬掉的石块砸中脑部身亡。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_start_skynet2016" target="bbc-mirror">中国启动“天网2016行动”：称追逃追赃任务艰巨</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>世界反兴奋剂机构星期四（4月21日）发表声明，位于北京的中国国家反兴奋剂中心实验室水平未能符合国际标准，宣布暂停中心的注册资格四个月。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_skorea_thaad_china_diplomacy" target="bbc-mirror">美韩磋商萨德之际 中美韩外交官争论不休</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_iran_assets_reactions" target="bbc-mirror">伊朗称美用冻结资产赔攻击受害人属盗窃</a>
 </h2>
 <p>美国最高法院此前作出裁决，要求把价值20亿美元被冻结的伊朗资产分给据称在受伊朗支持的组织发动的攻击中丧生的受害者家属。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_prince_singer_dies" target="bbc-mirror">美国歌星“王子”(Prince)突然去世</a>
-</h2>
-<p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
