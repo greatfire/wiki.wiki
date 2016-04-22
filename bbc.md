@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_visit" target="bbc-mirror">奥巴马称英国留在欧盟对反恐斗争更有利</a>
+</h2>
+<p>奥巴马在英国《每日电讯报》上发表的一篇文章中说，英国留在欧盟会扩大英国在全球的影响力。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160422_fooc_germans_lost_its_wanderlust" target="bbc-mirror">记者来鸿：德国--世界那么大不想去看看</a>
 </h2>
 <p>原来，德国人出口豪车赚大钱，然后出口自己让别人挣大钱。但是，家有美景何必远行？德国人现在好像也不再迷恋出国度假了。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160421_uk_steel" target="bbc-mirror">英国钢铁行业危机：政府愿意持股25%</a>
 </h2>
 <p>英国政府为了拯救塔塔钢铁公司英国部，表示愿意救援持股25%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_chinese_defence_df41" target="bbc-mirror">中国回应导弹试射：不针对任何国家和目标</a>
-</h2>
-<p>中国国防部对中国在南海附近发射洲际导弹问题非直接作出回应说，不针对任何国家和目标。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
