@@ -63,7 +63,7 @@
 </h2>
 <p>北京龙泉寺近日推出一个名为“贤二”的机器僧人，其凭借呆萌的外表迅速走红网络。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160422_un_parisclimatedeal" target="bbc-mirror">联合国开始正式签署《巴黎气候协议》</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">“人在新地方睡眠时一半大脑保持警惕”</a>
 </h2>
 <p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_visit" target="bbc-mirror">奥巴马称英国留在欧盟对反恐斗争更有利</a>
 </h2>
