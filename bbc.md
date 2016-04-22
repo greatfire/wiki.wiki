@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_itune_shutdown_xi" target="bbc-mirror">新闻观察：苹果被封 习近平网信座谈话白讲？</a>
+</h2>
+<p>就在习近平高调要求官员网上倾听民意讲话发布不久，苹果公司证实中国区两大网务被关闭，引发国际媒体关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">研究：人为何在新地方第一夜睡得不踏实？</a>
 </h2>
 <p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>美国朝鲜特使宋金周四（4月21日）在北京说，中国不需要担心美国在韩国部署导弹防御系统。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_iran_assets_reactions" target="bbc-mirror">伊朗称美用冻结资产赔攻击受害人属盗窃</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_cultural_revolution_qi_benyu" target="bbc-mirror">戚本禹：文革初命运大起大落的政治人物</a>
 </h2>
 <p>中共中央文革小组最后一名成员，在文革初就大起大落的政治人物戚本禹在上海病逝，享年85岁。戚本禹曾经担任毛泽东的秘书，参与起草了文革的纲领文件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160421_tw_letter_fraud" target="bbc-mirror">台湾来鸿：电信诈骗犯搞出来的两岸风暴</a>
-</h2>
-<p>在台湾叫做肯亚的肯尼亚遣送了一批涉嫌电信诈骗的台湾人到中国之后，两岸之间的关系突然变得波涛汹涌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
