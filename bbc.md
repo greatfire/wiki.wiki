@@ -33,7 +33,7 @@
 </h2>
 <p>美国《时代杂志》公布2016全球最具影响力百大人物，台湾候任总统蔡英文当选为其中一员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_trump_change_image" target="bbc-mirror">美国大选：共和党参选人特朗普“承诺改变形象”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在世界关注下，约170国代表在纽约联合国总部周五（4月22日）陆续签署《巴黎气候协议》。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_passport" target="bbc-mirror">护照贴纸风波：台外交部呼吁勿改护照原状</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
