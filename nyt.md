@@ -52,6 +52,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22afghanwomen3/" target="nyt-mirror">被侮辱的与被损害的（下）：正义何时到来？</a>
+</h2>
+<p>阿富汗刑事诉讼的漏洞、死亡时间的不确定，让杀人者受到的刑罚减轻。49个男人杀害1个女人却得不到应有惩罚。最高法院是否重审悬而未定，阿富汗女性的未来到底在哪？                Lynsey Addario for The New York Times                法尔昆达没有完工的墓地。                                    Lynsey Addario for The New York Times                    法尔昆达的舅舅在她生前的卧室里。                    阅读：时报普利策奖作品：...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22poems-1976/" target="nyt-mirror">毛泽东诗词告诫国人勿忘阶级斗争</a>
+</h2>
+<p>1976年元旦，中国的党报党刊同时刊发了两首毛泽东诗词，并配发社论，强调以阶级斗争为纲。垂暮之年的毛泽东仍想确保中国的走向符合他的革命路线。                                                                                                                        文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。今天的人们大概了解那一年发生了些...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22shakespear-quiz/" target="nyt-mirror">莎翁逝世400年，关于他的冷知识你知道多少</a>
 </h2>
 <p>今年是莎士比亚逝世400年，全世界戏剧迷都在准备纪念这位伟大文豪。通过这个测试，来看看这些关于莎翁的冷知识你都知道多少？                Geoff Pugh/EPA                1610年前后，威廉·莎士比亚的一张画像。                今年是莎士比亚逝世400周年。全世界戏剧迷都在准备纪念这位伟大文豪，《纽约时报》的这个小测试，可以让你了解一些关于莎翁的冷知识。欢迎在评论中提交您的答案。1、下面哪个词在莎士比亚的作品里出现的次数最多？BloodLoveKingSun2、下面哪句骂人的话语不是出自莎士比亚的作品？“你这个独眼爪、傻瓜蛋和色胚子！”...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160421/c21db-lexmark/" target="nyt-mirror">中国财团36亿美元收购美国打印机公司</a>
 </h2>
 <p>打印技术与软件公司利盟周三达成协议，同意将公司出售给由中国艾派克科技和太盟投资集团牵头的财团。交易有助于利盟在亚洲扩张，也延续了中国公司大举海外收购的势头。香港——打印技术与软件公司利盟(Lexmark)周三达成协议，以36亿美元的价格（包含债务），将公司出售给一个由中国的艾派克科技和私募公司太盟投资集团(PAG Asia Capital)牵头的财团。利盟考虑战略性选择已经有一段时间。收购它的财团包括风投公司联想投资管理。收购将以全现金方式进行，报价每股40.50美元。利盟表示，该价格比去年10月21日的收盘价溢价30%，该公司在这一天宣布正在考虑各种选择。利盟表示，这项交易将帮助其在亚洲扩张...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160421/tc21well-loneliness/" target="nyt-mirror">孤独不是病，但可能会让你患病（英文）</a>
-</h2>
-<p>一项针对18万多成年人进行的研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。（中文网欢迎读者试译本文。）摘要：一项针对18万多成年人进行的科学研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。Loneliness may make you sick.Researchers, writing in the journal Heart, pooled data from 23 studies and found that social isolation or feelings of loneline...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21queen/" target="nyt-mirror">90岁生日快乐！“坚定不移的女王”伊丽莎白二世</a>
-</h2>
-<p>被称为“坚定不移的女王”的伊丽莎白二世今天迎来了90岁生日。从丘吉尔开始，已经有12位首相为她效劳；她经历了大英帝国的衰落；勇敢地面对了家庭和民族的悲剧。                Ranald Mackechnie/Royal Mail, via Associated Press                                伦敦——从丘吉尔开始，已经有12位首相为她效劳；她经历了大英帝国的衰落；勇敢地面对了家庭和民族的悲剧；去年9月9日，她超过维多利亚女王，成为英国历史上在位时间最长的君主：从登基到现在已然64年。人们称赞她是联合王国最能咬紧牙关的人。本周四，英国女王伊...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160422_fooc_germans_lost_its_wanderlust" target="bbc-mirror">记者来鸿：德国--世界那么大不想去看看</a>
+</h2>
+<p>原来，德国人出口豪车赚大钱，然后出口自己让别人挣大钱。但是，家有美景何必远行？德国人现在好像也不再迷恋出国度假了。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_north_korea_defectors_south_korea" target="bbc-mirror">韩国拒绝朝鲜派家属与脱北者会面</a>
 </h2>
 <p>朝鲜提出让曾在中国宁波朝鲜餐厅工作、现已抵达韩国的13名朝鲜人的亲属前往会晤他们。在韩国政府拒绝后，朝鲜周五（4月22日）再度提议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_chinese_defence_df41" target="bbc-mirror">中国回应导弹试射：不针对任何国家和目标</a>
 </h2>
 <p>中国国防部对中国在南海附近发射洲际导弹问题非直接作出回应说，不针对任何国家和目标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_hk_media_queen_birthday" target="bbc-mirror">香港媒体庆祝英女王“事头婆”90大寿</a>
-</h2>
-<p>香港《文汇报》和《大公报》都刊登了王室的照片。《文汇报》的标题是“四代同堂贺女王90大寿”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
