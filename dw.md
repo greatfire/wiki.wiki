@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IaLR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：且看“欢迎批评”这把尚方宝剑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）习近平语录："对广大网民，要多一些包容和耐心"，"对网上那些出于善意的批评，……我们不仅要欢迎，而且要认真研究和吸取"。（来源：新华网北京4月19日电，习近平在北京主持召开网络安全和信息化工作座谈会并发表重要讲话。）</p>
+<p>
+这两句话没有任何智慧含量，不过是中共领导人习以为常的官腔，但是仍然被一些网民奉为至宝，拿它当作寒光闪闪的尚方宝剑，用来保护自己丧失殆尽的言论自由。让他们尴尬的是，当他们准备去发布此语录的官方微博点赞时，却发现被禁止评论。</p>
+<p>
+关闭评论不是因为习近平羞于接受赞美，而是官方完全明白这些话有多么虚伪，它"欢迎"到的更多将是潮水般涌来的批评和讽刺，即便全副武装的"五毛"队伍也难以抵挡。</p>
+<p>
+他们无法顾及的是，这种做法本身就是最大的讽刺，显示官方对于网络批评既没有包容，也没有耐心。连股民在股市崩盘时卖掉自己的股票逃命，都被称为"恶意做空"，还有什么真正的批评会被定义为"善意"？</p>
+<p>
+因此有网民言简意赅地说："我只是来看看能不能评论。"</p>
+<p>
+<strong>因言获罪的名单仍在延长</strong></p>
+<p>
+还有网民提醒说，以前说的可是"尖锐批评"。他们指的是，习近平上台不久的2013年2月，在中南海邀请各民主党派中央、全国工商联新老领导人和无党派人士代表，"欢聚一堂,共迎新春"，"并发表重要讲话"，宣称要继续加强民主监督："对中国共产党而言，要容得下尖锐批评"，"对党外人士而言，要敢于讲真话，敢于讲逆耳之言，真实反映群众心声，做到知无不言、言无不尽"。</p>
+<p>
+这些话让人想到，1956年毛泽东提出"百花齐放，百家争鸣"的方针，号召党外人士"大鸣大放"。众多知识分子赞美他"英明纳谏"，提出诸多批评意见，结果他翻脸宣称这是引蛇出洞的"阳谋"，展开了残酷的"反右斗争"，批评者及受株连者被批斗、判刑和劳教，无数人被折磨至死，或者生死不明。</p>
+<p>
+这一次，早已变得聪明乖巧的"党外人士"没有上当。一些学者、媒体人和维权人士发表了批评意见，大多远远谈不上"知无不言、言无不尽"，就被骚扰、拘捕、审判、绑架家人。从许志永、浦志强、高瑜、伊力哈木、刘萍、郭飞雄……一直到近日开庭审判的苏昌兰，即将开庭审判的王宇……以及那些被关押、折磨之后又释放、软禁的人们，名单长到令人窒息，但是这场打压运动仍在延续。</p>
+<p>
+<strong>尚方宝剑保护不了言论自由</strong></p>
+<p>
+从网民意见可以看到，在很多人看穿这种语录的同时，也有不少人对它抱持期待。有些人认为，关闭批评的网站或者网络主管机构，违背了习近平的意旨，给习近平抹黑（所谓"高级黑"）。有人宣称要向更高级的机构甚至习近平本人举报，要求他们查处阳奉阴违的下级官员。</p>
+<p>
+且不说这些官员如何在体制内"经受了长期考验"，单是习近平以反腐为名进行的严厉吏治，就不可能允许这么多官员敢于"违背圣意"。准确地理解和执行领导人的"讲话精神"，是下级官员的基本功。何况不少对于批评意见的打压，显然来自习近平的直接指示。</p>
+<p>
+更重要的是，舆论监督的关键，并不在于国家领导人是否欢迎，无论其真心还是假意。欢迎批评就可以批评，跟不欢迎批评就不能批评，二者之间并没有本质区别，同样是舆论管控。真正的舆论监督，需要独立运作的媒体和司法体制，多元制衡的政治力量，以及表达自由的公民社会。</p>
+<p>
+当领导人"欢迎批评"被意欲批评者欣欣然视作尚方宝剑时，社会仍然处于专制的皇权时代。</p>
+<p>
+民间对于执政者的批评被区别为"善意"和"恶意"，并以此作为被包容还是被打压的依据，在言论自由的社会无疑是一个笑话。</p>
+<p>
+<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IacE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界反兴奋剂机构叫停驻中国实验室</a>
 </h2>
 <p>
@@ -867,58 +909,6 @@ rechts
 此外，与比利时接壤的德国北威州和莱法州已决定向欧盟委员会提出申诉，因为比利时在审核核电站运营期限延长时没有进行跨国界的环境评估。这两座核电站本应于2015年停止运营，但比利时已批准其运营至2025年。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZ0p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲尔德·卡斯特罗伤感说"再见"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"也许这是我最后一次在这个大厅发表讲话"，古巴共产党的七大会议闭幕式上，菲德尔·卡斯特罗对与会的党代表说，他即将年满90周岁，生命总会有个尽头。人们能够看到的电视画面显示，1000多名党代表们以及列席会议的客人，对老卡斯特罗的讲话报以热烈的掌声并齐声有节奏地呼喊"菲德尔、菲德尔！"革命胜利后，菲德尔·卡斯特罗以苏联一党制为样板，统治古巴长达近半个世纪。2006年，菲德尔因健康原因将大权交给了弟弟劳尔·卡斯特罗。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%A7%E7%BB%AD%E6%94%B9%E9%9D%A9-%E5%8A%B3%E5%B0%94%E4%B8%BA%E5%8F%A4%E5%85%B1%E4%B8%83%E5%A4%A7%E5%AE%9A%E8%B0%83/a-19195245" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"继续改革" 劳尔为古共"七大"定调</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>古巴领导人劳尔·卡斯特罗当地时间4月16日在古共第七次代表大会上作开幕报告，为"国门开放路线"作辩护，要求实现领导机构年轻化，同时强调“永不放弃社会主义”。 (18.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%A4%E5%85%B1%E4%B8%83%E5%A4%A7-%E7%BB%8F%E6%B5%8E%E6%94%B9%E9%9D%A9%E4%B8%BA%E9%87%8D%E7%82%B9/a-19190419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">古共"七大" 经济改革为重点</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>古巴共产党"七大"4月16日开幕，深化经济改革和进一步缓和与前宿敌美国的关系是大会中心议题。此次大会很可能是劳尔·卡斯特罗以党和国家及政府最高领导人的多重身份出席的最后一次党代会。
-(15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%8F%A4%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E6%99%A4%E6%96%B0%E7%AF%87%E7%AB%A0-%E6%97%A7%E5%88%86%E6%AD%A7/a-19132535" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美古领导人会晤：新篇章 旧分歧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马和古巴领导人劳尔·卡斯特罗在哈瓦那举行历史性会晤。之后的联合记者会上，两人不仅在人权问题上表达了不同观点，针对两国关系深化的障碍，双方也存在分歧。 (21.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-古巴七大会议期间，劳尔·卡斯特罗毫无悬念地被选为古共第一总书记，但他暗示不会将该职履行到5年后的下届党代会。现年84岁的劳尔·卡斯特罗还宣布，2018年从国家元首的位置上退下来。</p>
-<p>
-除卡斯特罗外，85岁的本图拉（José Ramón Machado Ventura）是另一位革命元老，当选古共第二总书记。劳尔·卡斯特罗还为本届大会带来一套致力于党内年轻化的建议：新任中央委员的年龄不得超过60岁。计划在2021年八大举行前全面落实该计划。</p>
-<p>
-大会全体通过了党的路线。依照这一路线，过去数年里开启经济改革将继续深入，劳尔·卡斯特罗说，改革不能急躁，但也不能停滞不前。他强调指出，"古巴社会主义体制决不会使用新自由主义的药方。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
