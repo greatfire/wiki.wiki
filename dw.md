@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IbBk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尾气门事件 德国车企将召回63万辆汽车</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)在周五的新闻发布会上，德国交通部长多布林特(Alexander Dobrindt)确认了这一信息。他说，几乎所有的德国汽车制造商都因为尾气过滤装置存在违规现象，而必须召回车辆。</p>
+<p>
+多布林特强调，此次召回行动是基于自愿的原则。他还透露，其他欧洲国家的汽车厂商也牵涉到尾气作弊丑闻中；不过，政府部门暂时还没有和他们就召回行动达成共识。</p>
+<p>
+去年9月，大众集团尾气排放数据作弊丑闻刚被揭露不久，德国交通部就委托一个调查委员会以及联邦机动车管理局(KBA)，调查是否其他汽车厂商是否也有尾气数据作弊行为。</p>
+<p>
+交通部长多布林特在新闻发布会上透露，除了大众集团，其他德国车企并没有直接使用软件来对柴油尾气进行作弊。调查人员发现，他们使用的是另一种手段：某些车型的尾气过滤装置会在温度上升到一定程度时，自动关闭或是降低过滤效率。</p>
+<p>
+欧盟的相关法规允许这一做法，但是设定了非常严格的前提：只有在可能损坏发动机、或引发事故的情况下，才可以调低尾气过滤系统的效率。调查人员怀疑，目前车企根据温度来调节过滤装置、以期保护引擎的做法并无必要。因此，汽车厂商被要求对相关车型进行整改。</p>
+<p>
+多布林特表示，今后，汽车尾气排放数字将不仅仅在实验室内测量，而将在真实路况中加以检测。</p>
+<p>
+大众集团2015年亏损16亿欧元</p>
+<p>
+周五当天，大众集团还宣布，2015财年公司亏损16亿欧元。而在之前一年，大众集团还实现了将近110亿欧元的盈利。受"尾气门"事件的影响，大众在2015年预先支出了162亿欧元。而大众的营业额则在2015年实现了5.4%的增长，达到了2130亿欧元。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19209196/19120553" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19120553_404,00.jpg" alt="Deutschland VW Abgas-Skandal Symbolbild " title="仅在美国市场，就有约60万辆大众柴油车的尾气数据通过软件作弊。"></a>
+<p>仅在美国市场，就有约60万辆大众柴油车的尾气数据通过软件作弊。</p>
+</div> <p>
+大众集团预计，2016年的营业额可能将面临缩水，但是有望重新实现盈利。</p>
+<p>
+据下萨克森州州长魏尔(Stephan Weil)透露，由于"尾气门"事件造成的经济影响，大众集团董事会成员的奖金将缩水30%。不过，奖金缩水部分将被转化为股票的形式；如果在3年后这些股票增殖幅度超过1/4，这部分被暂时"扣留"奖金将依然会被发放给董事会成员。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件再起波澜： 默克尔承认说错话</a>
 </h2>
 <p>
@@ -847,80 +884,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZRc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚承认政府遭黑客攻击</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%B0%94%E8%B1%A1%E5%B1%80%E7%94%B5%E8%84%91%E7%96%91%E9%81%AD%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB/a-18888331" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚气象局电脑疑遭中国黑客攻击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>澳大利亚气象局的电脑系统日前遭网络攻击。据澳大利亚媒体报道，圈内人士指这一可能涉及国家安全敏感信息的举动背后，可能是中国黑客。 (02.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E6%BD%9C%E8%89%87%E8%AE%A1%E5%88%92%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB-%E6%9D%A5%E8%87%AA%E4%B8%AD%E4%BF%84/a-18836007" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳潜艇计划遭黑客攻击 来自中俄？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据澳洲媒体报道，澳大利亚新一代潜艇的三家竞标方受到网络黑客攻击。他们私下认为，间谍行动来自中国和俄罗斯。不过，报道指出，也不排除三家竞标方互相窃取对方信息。 (09.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%AA%92%E6%8A%A5%E9%81%93%E8%81%94%E6%83%B3%E7%A6%81%E4%BB%A4%E6%BE%B3%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94/a-16991264" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳媒报道联想禁令，澳国防部回应 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据澳媒报道，澳大利亚、英国等5个国家禁止在政府机密网络使用联想电脑。本周，澳国防部回应称，报道事实有误。 (01.08.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%96%E9%95%BF%E9%BB%91%E5%AE%A2%E4%BA%8B%E4%BB%B6%E4%B8%8D%E4%BC%9A%E5%BD%B1%E5%93%8D%E4%B8%AD%E6%BE%B3%E5%85%B3%E7%B3%BB/a-16841682" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳外长：黑客事件不会影响中澳关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>澳大利亚外长鲍勃・卡尔（Bob Carr）本周二称，之前关于中国黑客窃取澳情报机构总部新楼绝密图纸的报道并不会给澳中关系带来负面影响。 (28.05.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%B9%BF%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E7%AA%83%E8%B5%B0%E6%BE%B3%E6%83%85%E6%8A%A5%E6%9C%BA%E6%9E%84%E5%A4%A7%E6%A5%BC%E7%BB%93%E6%9E%84%E5%9B%BE%E7%BA%B8/a-16841520" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳广：中国黑客窃走澳情报机构大楼结构图纸</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (28.05.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）澳大利亚总理特恩布尔（Malcolm Turnbull）周四（4月21日）表示，黑客行动来自国外，包括政府和非政府方面。"我可以证实气象局曾遭受重大黑客攻击的报道，攻击最早是去年初发现的。近年来，国会的管理部门（department of parliamentary services）也曾遭受类似的攻击。"</p>
-<p>
-在新闻发布会上，当被问及气象局遭受的攻击是否来自中国时，特恩布尔表示："除了我今天已经说的之外，我没有任何要补充的了。"</p>
-<p>
-去年12月，澳大利亚广播公司援引一位匿名官员称，北京应该为这次重大规模的网络攻击负责。据称，黑客进入气象局的电脑系统，气象局拥有该国最大的超级电脑之一，并与国防部联网。</p>
-<p>
-特恩布尔在悉尼宣布，将拨款2.3亿澳元（约合1.8亿美元）用于新的网络安全战略，包括政府、商界和学者定期举行会议商讨应对黑客攻击。此前，政府已拨款4亿澳元用于未来10年加强网络安全。</p>
-<p>
-新拨款还将用于加强国际努力，打击印度洋-太平洋地区网络犯罪。</p>
-<p>
-特恩布尔称，澳大利亚每年因网络犯罪造成的直接损失超过10亿澳元。"但还有估计认为，每年的损失高达GDP的1%，约170亿澳元。"</p>
-<p>
-特恩布尔表示，政府的重点不单是防御，也包括进攻，强调澳大利亚信号局（ASD）与美英盟国一样，有"非常可观的能力"。他没有透露细节。</p>
-<p>
-2013年，有媒体报道称，来自中国的黑客曾受到指责窃取澳大利亚情报机关新总部的高度机密蓝图。在此之前两年，有报道称，澳总理、外长、防长电脑受到黑客攻击，攻击怀疑来自中国。中国驳斥相关指责。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
