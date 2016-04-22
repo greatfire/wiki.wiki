@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IaiZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"天网2016"启动 海外追逃追赃难题依旧</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在百人"红通令"公布一年之际，中共中央纪律检查委员会副书记、中央反腐败协调小组国际追逃追赃工作办公室主任黄树贤日前在一次会议中表示，"反腐败国际追逃追赃的任务十分艰巨，要多管齐下，综合施策，让已经潜逃的无处藏身，让企图外逃的丢掉幻想，决不让腐败分子躲进'避罪天堂'"。中国新闻网等媒体于周四（4月21日）报道了上述会议。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A2%E8%89%B2%E9%80%9A%E7%BC%89%E4%BB%A4%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%A4%A7%E7%94%A8/a-18931766" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">红色通缉令到底有多大用？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国和加拿大两国都表示，愿意配合中国在海外开展的反腐“天网”行动，遣返涉嫌经济犯罪、生活在海外的中国人。但是就目前的情况来看，这类合作显然是有限度的。 (21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%99%BE%E5%90%8D%E7%BA%A2%E9%80%9A%E7%AC%AC4%E5%8F%B7%E5%AB%8C%E7%8A%AF%E4%BB%8E%E7%BE%8E%E5%9B%BD%E8%BF%94%E4%BA%AC%E8%87%AA%E9%A6%96/a-18896515" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"百名红通"第4号嫌犯从美国返京自首</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在美国居住逾10年的涉贪嫌犯黄玉荣返回中国自首。中纪委监察部周六在网站上公布了这个消息。据悉，她是"百名红通"第4号嫌犯。 (05.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%A6%96%E6%AC%A1%E9%81%A3%E8%BF%94%E7%BA%A2%E9%80%9A%E5%AB%8C%E7%8A%AF/a-18721966" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国首次遣返“红通”嫌犯</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平正式访美前不久，美国首次向中国遣返一位受“红色通缉”人员。这表明，中国政府肃贪的“天网行动”，如今能够得到美国方面的支持。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A2%E9%80%9A1%E5%8F%B7%E7%96%91%E7%8A%AF%E6%9D%A8%E7%A7%80%E7%8F%A0%E6%A1%88%E5%9C%A8%E7%BE%8E%E5%BC%80%E5%AE%A1/a-18505705" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“红通”1号疑犯杨秀珠案在美开审</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据美国媒体报道，中国海外反腐“红色通缉令”上头号通缉犯杨秀珠案周9日上午在纽约曼哈顿的美国移民法庭开审。中国媒体指出，若中美双方无法达成引渡共识，那其遣返或将是一个漫长的过程。 (09.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+去年4月22日晚，国际刑警组织中国国家中心局公布了"红色通缉令"，点名追缉100名涉嫌犯罪的外逃国家工作人员、重要腐败案件涉案人。这种做法在中国尚属首次。截至目前，已有26名嫌犯归案。</p>
+<p>
+但从海外引渡嫌疑人以及追赃的行动难度仍然很大。西方国家至今为止拒绝提供帮助，不愿向中国引渡嫌疑人，理由之一正像一些人权组织所说"嫌疑人将在中国受到虐待"，此外西方国家还抱怨中国不提供涉嫌人的犯罪证据。中新社报道指出， 中国与美国、加拿大等国之间没有签署引渡条约，在这一条件下，追逃只能通过劝返、遣返、异地追诉等方式来实现。因此，"一直以来，西方国家是追逃追赃的重点，同时也是难点。"</p>
+<p>
+去年公布"红通令"名单时就曾指出，嫌疑人中逃往美国的最多，为40人；逃往加拿大的次之，为26人；新西兰、澳大利亚、泰国、新加坡等也是外逃人员相对集中的国家。</p>
+<p>
+在反腐协调工作会议上，国际追赃办公室主任黄树贤宣布启动"天网2016"行动。2016年的追逃追赃任务将是查清外逃人员的藏匿地，再集中公布一批"红通"名单。参与这一行动的多个机构将进行更密切的协调，比如中国人民银行将同公安部合作调查嫌疑人利用离岸公司和地下钱庄进行洗钱等的行为勾当。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IacU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多汽车厂家卷入尾气门</a>
 </h2>
 <p>
@@ -821,103 +881,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZ5W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华盛顿与利雅得：不再亲密的盟友</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）总统先生很生气。所以他就跟自己的政治盟友、澳大利亚总理特恩布尔发了发牢骚，谈到了他对于沙特王国和其它海湾国家要在更多地方（比如印尼）推行严格的伊斯兰法的看法。"但沙特不是你们的朋友吗？"特恩布尔问道。"这个问题很复杂"，奥巴马回答道。</p>
-<p>
-美国《大西洋月刊》（The Atlantic）不久前刊登的这段小插曲给人造成的印象是，沙特与美国之间昔日那种理所当然的同盟关系已经严重受损。两国之间维系了数十年的默契已经不复存在，取而代之的是相互间的不信任和有所保留。</p>
-<p>
-<b>9·11的后遗症</b></p>
-<p>
-这一切的改变始于2001年9月11日，纽约和华盛顿在这一天同时遭受恐怖袭击。而在19名袭击者当中有15人都持有沙特护照。从那时起，华盛顿对于沙特的伊斯兰逊尼派瓦哈比主义就改变了看法，至少是换了一种批评性的目光。因为从宗教理论上看，沙特的瓦哈比派国家神学理论家，与逊尼派圣战主义者就算没有渊源，也至少是思想上十分靠近的。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%9F%E9%97%A8%E5%92%8C%E5%B9%B3%E5%87%BA%E7%8E%B0%E6%96%B0%E5%B8%8C%E6%9C%9B/a-19175716" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">也门和平出现新希望</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>交战各方达成停火协议，并将举行和平谈判。不过，也门停火协议生效前夕，依然发生激战。无辜平民是主要受害人。
-(09.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E4%BD%A9%E5%85%8B%E8%A1%8C%E5%B0%86%E5%B0%B1%E6%9C%A8/a-19197181" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧佩克行将就木？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>全球油价低迷令产油国头痛不已，尽管如此，欧佩克成员国与其它产油国却未能在多哈举行的会议上就限制产量达成一致。欧佩克已经成了纸老虎吗？ (19.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%8E%E6%B2%99%E7%89%B9%E6%AC%B2%E6%8E%A7%E5%88%B6%E5%8E%9F%E6%B2%B9%E4%BA%A7%E9%87%8F/a-19052610" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯与沙特欲控制原油产量</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近年来，国际油价持续走低。现在，俄罗斯、沙特以及卡塔尔、委内瑞拉这四个产油国决定将其原油开采量维持在今年1月的水平，不再增加。这四国希望通过这一手段来阻止油价进一步下滑。 (16.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B2%99%E7%89%B9%E7%A7%B0%E6%84%BF%E6%84%8F%E5%87%BA%E5%8A%A8%E5%9C%B0%E9%9D%A2%E9%83%A8%E9%98%9F%E6%89%93%E5%87%BBis/a-19028289" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">沙特称愿意出动地面部队打击IS</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>沙特陆军准将阿西里日前表示，如果由美国主导的多国联盟决定对叙利亚境内的恐怖组织“伊斯兰国”发动地面攻势，沙特“也将作出积极的贡献”。埃尔多安则要求俄罗斯停止在叙空袭。 (05.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>就在最近几个星期里，一份之前没有公开过的9·11袭击国家调查委员会总结报告的附加文件成为美国舆论讨论的焦点。当年这个调查委员会的一员、前参议员凯瑞（Bob Kerrey）在美国新闻节目《60分钟》里表示："对于沙特阿拉伯，我们当时肯定是没有追踪所有的线索。"</p>
-<p>
-而反过来看，沙特则是长期以来一直在努力获取这份机密报告文件，尽管未获成功。"如果那里面有针对沙特阿拉伯的指责的话，我们希望对其作出回应，因为我们知道那些指责都是没有根据的"，2003年时任沙特外交大臣费萨尔亲王（Saud al-Faisal）这样说道。直到今天，沙特方面也没有看到这份文件的内容。</p>
-<p>
-<b>被友邦弃之不顾</b></p>
-<p>
-仅仅考虑到9·11的问题，美国总统奥巴马这次的利雅得之行已经是相当艰难。而两国之间近来的一些口角则更使局面雪上加霜。</p>
-<p>
-"沙特感觉自己被美国弃之不顾"，德国外交政策协会（DGAP）的中东问题专家桑斯（Sebastian Sons）在接受德国之声采访时指出，"这主要是因为美国与沙特的宿敌--伊朗达成了核协议。当然，美国对于沙特在也门的军事行动只是非常勉强的提供支持，这也是其中一个原因。"此外，在叙利亚问题上两国的利益也存在分歧。"沙特坚决要求巴沙尔·阿萨德下台，而美国至今在这方面的立场还比较保守。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19201122/18309676" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18309676_404,00.jpg" alt="USA Deutsche Rohstoff AG" title="美国科罗拉多州的页岩气开采工地"></a>
-<p>美国科罗拉多州的页岩气开采工地</p>
-</div> <p>
-沙特希望美国能够重新加强合作热情，桑斯指出，尽管两国在经济上存在公开的竞争关系。"不能忘记的是，美国对页岩气的开采，也对沙特在石油市场上的霸主地位构成了严重威胁。正因为这个原因，沙特也有意继续维持石油的低价格。"</p>
-<p>
-伦敦国王学院（London King´s College）的社会人类学家拉希德（Madawi al-Rasheed）也认为，美国和沙特的利益目前的确是背道而驰。奥巴马希望在中东实现一个多极化、几个地区大国平分秋色的政治秩序，而沙特则希望维持自己一枝独秀的地区霸主地位。"对于利雅得方面来说，奥巴马是迄今为止唯一一个对沙特的中东霸主梦提出挑战的美国总统，他通过与伊朗的和解，让沙特不得不从梦中醒来，认识到令人不悦的现实"，拉希德在网络杂志"Al-Monitor"上撰文指出。</p>
-<p>
-<b>共同利益</b></p>
-<p>
-尽管存在种种分歧，美国和沙特之间还是有足以维系其同盟关系的共同利益的。桑斯指出："打击伊斯兰国的斗争肯定是符合两国利益的。利雅得王室目前也认识到，伊斯兰国所带来的挑战不仅存在于安全政治领域，还存在于意识形态领域。在过去几个月里，伊斯兰国武装对沙特领土的袭击也有所增加，这令沙特感到深深的不安。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19201122/19000231" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19000231_404,00.jpg" alt="Saudi Arabien König Salman Porträt " title="王国命运的掌舵人：国王萨尔曼"></a>
-<p>王国命运的掌舵人：国王萨尔曼</p>
-</div>
-<p>同样令利雅得坐立不安的，还有邻国也门的动荡。所以沙特下决心采取军事手段对也门局势进行干预。桑斯指出，其实沙特直接采取军事干预的做法至今是非常少见的。而这一干预也是在向华盛顿发出信号：即使没有美国的支持，沙特在紧急情况下也能自救。但问题是，这个信号是否十分令人信服。"从表面上看这是一种示强的举动，但在表象之下隐藏的实际上是软弱，因为沙特因此而放弃了原本通过外交途径施加影响的传统路线，转向军事对峙路线，况且这在也门没有取得任何成功"，桑斯说。</p>
-<p>
-总而言之，奥巴马面对的是一次绝不轻松的访问。美沙两国之间的关系处于艰难的十字路口，前景有可能更黯淡，也有可能变光明。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息</i><i>!</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
