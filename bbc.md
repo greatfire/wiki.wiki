@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_shakespeare_anniversary" target="bbc-mirror">莎士比亚逝世400周年：《理查三世》登陆中国</a>
+</h2>
+<p>为纪念英国文学巨匠莎士比亚逝世400周年，由中国国家话剧院著名导演王晓鹰执导，张东雨领衔主演普通话版莎翁历史剧《理查三世》将于近日上演。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_attack_death_penalty" target="bbc-mirror">台湾捷运杀人案：郑捷死刑上诉被驳回　全案定谳</a>
 </h2>
 <p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160421_coc_guilin_fish" target="bbc-mirror">大家谈中国：市场“乱作为”的根源是执法部门的不作为</a>
 </h2>
 <p>类似“天价鱼”事件已不止一处一地发生，职能部门总是找理由推卸责任。与其说不良商家不好管，不如说执法力度不会管、不愿管、不想管。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160421_vid_ding_junhui_snooker" target="bbc-mirror">丁俊晖：我很久没有取得这样的胜利了</a>
-</h2>
-<p>2016年斯诺克世锦赛正在紧张进行中，丁俊晖10：8惊险晋级16强。赛后丁俊晖向BBC讲述了他比赛过程的起伏与成功晋级的心情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
