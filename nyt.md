@@ -32,7 +32,7 @@
 </h2>
 <p>核心的广告业务下滑，导致谷歌利润及营收均不及预期。此外，谷歌与欧洲监管机构矛盾不断，面临反垄断指控；在云计算领域发展不及竞争对手也困扰着谷歌的扩张步伐。                Mark Lennihan/Associated Press                今年2月，Alphabet在纳斯达克MarketSite的股价。周四一公布收益，公司股价就下挫了5%左右。                谷歌(Google)与欧洲监管机构矛盾不断。华尔街也对其兴致索然。周四公布今年一季度业绩时，去年重组成名为Alphabet的控股公司的谷歌，利润和营收均不及早前的预测。今年一季度收入20...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinasecurity/" target="nyt-mirror">中国政府警示女性：与外国间谍的“危险爱情”</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>这是美元一个世纪以来规模最大，也最具象征意义的一次改版。财政部折衷众议，决定在新版20美元上采用废奴英雄塔布曼的形象。女性形象还将登上10美元和5美元的背面。                H. B. Lindslev, via Library of Congress                                                    From left: Hulton Archive, via Getty Images; via Library of Congress: via Library of Congress; Hulton Archive, via...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21chinaletter/" target="nyt-mirror">驻外职业母亲和她的三位中国阿姨</a>
 </h2>

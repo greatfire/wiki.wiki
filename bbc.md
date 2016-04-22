@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_2016_why_so_many_deaths" target="bbc-mirror">为什么这么多国际名人在2016年去世？</a>
+</h2>
+<p>2016年刚刚过了还不到四个月，就已经有不少国际名人去世。很多人都在质疑名人逝世潮会不会成了新常态？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_itune_shutdown_xi" target="bbc-mirror">新闻观察：苹果被封 习近平网信座谈话白讲？</a>
 </h2>
 <p>就在习近平高调要求官员网上倾听民意讲话发布不久，苹果公司证实中国区两大网务被关闭，引发国际媒体关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
 </h2>
 <p>美国加州地区法官没有说明车主具体能拿到多少钱，但是声称大众公司、美国政府以及私人律师之间达成的协议涉及“数额可观的赔偿”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_taiwan_corruption" target="bbc-mirror">台湾中研院长涉嫌背信及贪污遭限制出境</a>
-</h2>
-<p>台湾中央研究院院长翁启惠，涉嫌不当得利，被限制出境。翁启惠国际知名的生物科技专家，其研究实绩一度被认为可以问鼎诺贝尔化学奖。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
