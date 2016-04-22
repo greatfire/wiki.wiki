@@ -101,6 +101,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160422_britain_focus_chinese_china" target="bbc-mirror">漫话英伦：一个英国农民的四千万镑中国瓷器</a>
+</h2>
+<p>朋友和村民们记忆中的“胖子”皮尔金顿，是个少言寡语的乡绅。只有他的家人知道他有一个秘密。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160421_uk_steel" target="bbc-mirror">英国钢铁行业危机：政府愿意持股25%</a>
 </h2>
 <p>英国政府为了拯救塔塔钢铁公司英国部，表示愿意救援持股25%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160421_vid_ding_junhui_snooker" target="bbc-mirror">丁俊晖：我很久没有取得这样的胜利了</a>
 </h2>
 <p>2016年斯诺克世锦赛正在紧张进行中，丁俊晖10：8惊险晋级16强。赛后丁俊晖向BBC讲述了他比赛过程的起伏与成功晋级的心情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_shrine_china_southkorea" target="bbc-mirror">日本首相安倍向靖国神社供奉 中韩批评</a>
-</h2>
-<p>日本首相安倍晋三在靖国神社春季大祭之际没有前往参拜，但供奉了祭品。中国和韩国都提出批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
