@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IacE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界反兴奋剂机构叫停驻中国实验室</a>
 </h2>
@@ -125,7 +125,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IaY3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流行乐坛巨星“王子”陨落</a>
 </h2>
