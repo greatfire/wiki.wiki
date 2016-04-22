@@ -33,7 +33,7 @@
 </h2>
 <p>美国朝鲜特使宋金周四（4月21日）在北京说，中国不需要担心美国在韩国部署导弹防御系统。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_us_iran_assets_reactions" target="bbc-mirror">伊朗称美用冻结资产赔攻击受害人属盗窃</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾中央研究院院长翁启惠，涉嫌不当得利，被限制出境。翁启惠国际知名的生物科技专家，其研究实绩一度被认为可以问鼎诺贝尔化学奖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_cultural_revolution_qi_benyu" target="bbc-mirror">戚本禹：文革初命运大起大落的政治人物</a>
 </h2>
