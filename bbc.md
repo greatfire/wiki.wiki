@@ -63,7 +63,7 @@
 </h2>
 <p>英国政府为了拯救塔塔钢铁公司英国部，表示愿意救援持股25%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_chinese_defence_df41" target="bbc-mirror">中国回应导弹试射：不针对任何国家和目标</a>
 </h2>
