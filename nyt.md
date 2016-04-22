@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22taiwan/" target="nyt-mirror">台湾籍电话诈骗嫌疑人遣送大陆后认罪</a>
+</h2>
+<p>中国警方称，45名台湾籍电话诈骗嫌疑人已经承认有罪，将面临审判。其中两人已在电视上公开认罪。他们被控在肯尼亚从事诈骗活动，受害者多数是大陆人。                Yin Gang/Xinhua, via Reuters                被控参与电话诈骗案的数人在被肯尼亚驱逐后，抵达北京。                中国警方称，45名台湾籍电话诈骗嫌疑人已经承认有罪，将面临审判；他们被控在肯尼亚从事诈骗活动，受害者是大陆人。这是中国官方媒体周五的报道。这些嫌疑人早先从肯尼亚被遣送到中国，让台湾方面担心大陆利用其国际影响力操纵这些人的命运。周四，台湾官员来到北京造访羁...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160422/t22climate/" target="nyt-mirror">气候变化备忘录：几大关键国家的现状与承诺</a>
 </h2>
 <p>100多个国家的外交官聚集纽约签署去年12月在巴黎达成的气候协议。全球最大排放国在未来的行动将是各国履约的关键。本文介绍了几个主要国家的情况。                    Wang Zhao/Agence France-Presse — Getty Images                    去年12月，北京发布空气污染“红色预警”。                                        Spencer Platt/Getty Images                    德克萨斯州科罗拉多一家风力发电厂的涡轮机。                ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/cc21lishenzhi/" target="nyt-mirror">老右派李慎之放在今天，能被习近平所容纳吗？</a>
 </h2>
 <p>社科院的老专家李慎之多次因反专制、要求民主而变成了打压的目标，但一直在体制内坚持。改革开放初期，因为他，作者发生了人生中的一大转变，呼吸到了自由的空气。                Photo by Qixing Wang                李慎之与王飞（右）2001年在春节期间会面。                李慎之，资深新闻人，著名国际问题专家，他以要求民主自由的言论出名。最出名的是他的言论遭到毛泽东亲自点名。具体过程是1956年发生了“波匈事件”，整个社会主义阵营为之震惊，毛泽东想到他得到的有关消息是从“参考资料”里来的，就派秘书林克向时任新华社国际部主任王飞和副主任李...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21afghanwomen2/" target="nyt-mirror">被侮辱的与被损害的（中）：仓促的审判</a>
-</h2>
-<p>虽然几乎所有参与法尔昆达案审理的人都参加过西方资助的法律培训，但面对阿富汗千疮百孔的法律体系，加之西方法治努力的局限性以及偶尔的傲慢，公平审判仍然面临挑战。                Lynsey Addario for The New York Times                双剑王清真寺。这是喀布尔最著名的几个寺之一。                                    Wakil Kohsar/Agence France-Presse — Getty Images                    50多个跟本次案件有关的人被逮捕，包括了19名警察。 ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
