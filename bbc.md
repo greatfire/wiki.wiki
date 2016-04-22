@@ -105,7 +105,7 @@
 </h2>
 <p>2016年刚刚过了还不到四个月，就已经有不少国际名人去世。很多人都在质疑名人逝世潮会不会成了新常态？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_itune_shutdown_xi" target="bbc-mirror">新闻观察：苹果被封 习近平网信座谈话白讲？</a>
 </h2>
