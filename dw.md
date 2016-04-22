@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iazh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：南海风云之新焦点--海上核电站</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"什么是海上浮动核电站？海洋上是否已飘浮着这种核电站了呢？答案是：还没，不过可能马上就有了。"《法兰克福汇报》本周五（4月22日）发表的一篇文章以这样的自问自答做开头，作者接着写道："很长时间以来，俄罗斯就开始尝试建造海上浮动的核电站，多个媒体来源显示，2017或者是2018年，核电站将投入使用。该平台会被拖至城市附近或工业设施的沿海水域。"接着作者将话题转向中国："中国也欲打造一个海上浮动核电站。与俄罗斯不同，它被放置的位置可能将成为政治炸药：根据中国官方媒体本周五的报道，北京政府有意将它拖到南中国海，为建设岛上军事设置提供支持。"</p>
+<p>
+作者Hendrik Ankenbrand写到，早在今年一月，中国国家原子能机构就宣布了海上浮动核电站这一规划，该机构主任、国家国防科技工业局局长许哲达表示，中国致力于建设海洋强国，所以海洋资源一定要充分地挖掘利用。有中国媒体报道说，核电站将在2018年建成，2019年即可投入使用。</p>
+<p>
+标题为《中国打造海上浮动核电站》（China baut schwimmendes Atomkraftwerk）的文章写道："北京一再强调，在南中国海斯普拉特利群岛（Spratlys/中方称南沙群岛）上的设施主要为民用。而今，中国官媒《环球时报》援引的一位专家表示，海上浮动核电站不仅可以给灯塔和海上救援设施提供电力，也可以给海港、机场等国防设施提供能源。"这名专家表示，南沙群岛距离中国大陆过远，不便于向岛屿运输煤炭与燃油："因此发展海上浮动核电站有着重要的意义。"</p>
+<p>
+危险的外国爱人</p>
+<p>
+北京街头的一组宣传漫画引起了《南德意志报》的注意。文章先是简单描绘了这部名为"危险的爱情"的内容：这是由十几幅卡通画组成的故事，讲述了一名年轻的女公务员坠入外国间谍男友的情网，受到了后者的利用。文章写道，这是一出典型的"美男计"， 前东德国家安全机构"史塔西"（Stasi）曾使用过这种手段："他们训练出一批'罗密欧'，目标是在西德政府部门工作的单身秘书，利用这种渠道窃取情报。但是在如今的时代？在一个网络上收集数据，可以发动黑客攻击的时代（还用这种方式）？"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19208449/19207419" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19207419_401,00.jpg" alt="Screenshot Website edition.cnn.com" title="自称为访问学者的外国男大卫要求女主人公小李提供内参"></a>
+<p>自称为访问学者的外国男"大卫"要求女主人公小李提供"内参"</p>
+</div>
+<p>标题为"爱我的间谍"（Der Spion, der mich liebte）接着写到："几个月以来，中国移动服务商就发出短信，希望民众擦亮眼睛，一旦发现间谍活动的嫌疑应立即与当局取得联系。上个星期，中国各地开始为期一周的首个《国家安全法》宣传教育活动周活动。接下来的一步出现在本周：一名科技部门原研究人员因泄露国家机被判死刑的消息登上了多个官媒的头条。据报道说，这名密码通信的专家向中国境外的情报机构提供了15万份秘密资料。早在2011年他就被逮捕。5年后，穿着橙色监狱背心、带着手铐的他被送上央视。"</p>
+<p>
+作者Christoph Giesen指出："中国政府鲜少公开间谍案，上一次还是在2008年，尽管国际社会出现反对的声音，一名经商的生化学家还是因为间谍罪被处死，北京当局认为他为台湾提供情报。"</p>
+<p>
+文章写道，而今，中国政府发出警告，警惕外国间谍，媒体报道中指名道姓地点出了几个可能对中国军事机密感兴趣的几个国家。作者写道，这场警惕外国间谍的运动才刚刚开始："毫无疑问，它与习近平日益见浓的民族主义腔调完全相符。媒体中尤其可以看到对美国和日本的攻击：外国人是去年股市大跌的罪魁祸首；南中国海事务与美国无关；而一些网站被中国屏蔽的原因则是，网站上的内容危害公共道德。"</p>
+<p>
+<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iauk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汽车厂商再度大宗召回柴油车</a>
 </h2>
 <p>
@@ -875,52 +908,6 @@ rechts
 据国际移民组织的数据，从今年1月到4月17日，已有700多人在从利比亚经地中海逃亡欧洲的途中丧生，另有17.9万人抵达欧洲，大部分到了希腊。自巴尔干路线被关闭以来，经海路抵达欧洲的难民数量显著增多。意大利海岸警卫队今年头三个月在地中海上救起16000多名难民，去年同期的这一数字为10165人。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">挪威血案凶犯铁窗内打官司胜诉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）导致数十人死亡的挪威凶犯布雷维克（Anders Behring Breivik）在针对国家诉讼案中获得了部分胜诉。奥斯陆一家法院法官认为他在服刑期间遭到了"不人道"的对待。此前，布雷维克因被隔离关押而针对国家提起诉讼。法院指出，这名37岁的男子近5年来都被单独禁闭。布雷维克还提出自己的通信自由受到侵犯，但是法院认为他的这项权利并没有受到侵犯。</p>
-<p>
-布雷维克在法庭上表示，单独禁闭违反了欧洲人权公约。被告律师对裁决结果表示惊讶，但是还没有决定是否作出上诉。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="16191368">
-<div class="mediaItem" data-media-id="16191368">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_chi/2012/bchi120824_002_2408breivik_01o_sd"><input type="hidden" name="file_duration" value="145"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="布雷维克被判刑"><input type="hidden" name="media_id" value="16191368"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,16190614_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:25</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>布雷维克被判刑</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>2011年7月22日，布雷维克先是在奥斯陆政府区引爆一枚炸弹，导致8人死亡，之后他又前往于特岛，枪杀了参加社民党青年夏令营活动的69名成员，其中大部分是年轻人。2012年，布雷维克被判处有期徒刑21年。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
