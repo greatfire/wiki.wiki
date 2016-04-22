@@ -87,13 +87,13 @@
 </h2>
 <p>网传原上海冠生园集团董事长在河南一个景区被猴子蹬掉的石块砸中脑部身亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_japan_shrine_yasukuni_protests" target="bbc-mirror">日本约90名国会议员集体参拜靖国神社</a>
 </h2>
 <p>继日本首相等供奉祭品后，日本国会跨党派议员团体约90名议员周五（4月22日）集体参拜靖国神社，再遭中韩批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160422_press_review" target="bbc-mirror">英媒：中国北京房租全球最贵</a>
 </h2>
