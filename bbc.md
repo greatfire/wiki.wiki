@@ -45,7 +45,7 @@
 </h2>
 <p>一项针对全球15个城市的调查发现，北京的租房成本是最难以负担的，平均价格是市民平均收入的1.2倍以上。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_2016_why_so_many_deaths" target="bbc-mirror">为什么这么多国际名人在2016年去世？</a>
 </h2>
