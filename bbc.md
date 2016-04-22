@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_eu_membership" target="bbc-mirror">奥巴马到访伦敦  促英国留在欧盟</a>
+</h2>
+<p>正在访问英国的美国总统奥巴马表示，如果英国公投赞成离开欧盟，那么英国就要从头排队同美国签署贸易协议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   七人丧生</a>
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，至少7人被打死。警方说，死者包括5名成年人和两名儿童，据信都是一家人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_north_korea_defectors_south_korea" target="bbc-mirror">韩国拒绝朝鲜派家属与脱北者会面</a>
 </h2>
 <p>朝鲜提出让曾在中国宁波朝鲜餐厅工作、现已抵达韩国的13名朝鲜人的亲属前往会晤他们。在韩国政府拒绝后，朝鲜周五（4月22日）再度提议。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_shakespeare_anniversary" target="bbc-mirror">莎士比亚逝世400周年：《理查三世》登陆中国</a>
-</h2>
-<p>为纪念英国文学巨匠莎士比亚逝世400周年，由中国国家话剧院著名导演王晓鹰执导，张东雨领衔主演普通话版莎翁历史剧《理查三世》将于近日上演。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
