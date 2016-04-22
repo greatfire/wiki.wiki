@@ -93,7 +93,7 @@
 </h2>
 <p>为纪念英国文学巨匠莎士比亚逝世400周年，由中国国家话剧院著名导演王晓鹰执导，张东雨领衔主演普通话版莎翁历史剧《理查三世》将于近日上演。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_attack_death_penalty" target="bbc-mirror">台湾捷运杀人案：郑捷死刑上诉被驳回　全案定谳</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国试图通过更多的国际合作来追捕涉嫌腐败的逃亡官员。但很多西方国家不愿对此行动提供协助，不愿将相关人员送回中国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_public_relations_pr_west" target="bbc-mirror">路透社：西方公关公司竞争“讲好中国故事”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>世界反兴奋剂机构星期四（4月21日）发表声明，位于北京的中国国家反兴奋剂中心实验室水平未能符合国际标准，宣布暂停中心的注册资格四个月。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_skorea_thaad_china_diplomacy" target="bbc-mirror">美韩磋商萨德之际 中美韩外交官争论不休</a>
 </h2>
