@@ -21,7 +21,7 @@
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，至少7人被打死。警方说，死者包括5名成年人和两名儿童，据信都是一家人。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_indonesia_china_uighurs" target="bbc-mirror">印尼决定不向中国遣返四名维吾尔人</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_time_tsaiingwen" target="bbc-mirror">台湾候任总统蔡英文当选“2016时代百人”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>一项针对全球15个城市的调查发现，北京的租房成本是最难以负担的，平均价格是市民平均收入的1.2倍以上。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_2016_why_so_many_deaths" target="bbc-mirror">为什么这么多国际名人在2016年去世？</a>
 </h2>
