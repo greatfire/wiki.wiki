@@ -50,7 +50,13 @@
 </h2>
 <p>官媒报道习近平视察军委联合作战指挥中心的文章中，使用了习近平的新头衔：军委联指总指挥。分析人士认为，这个头衔反映了习更直接控制军队的意图。                CCTV, via Associated Press                周三，中国国家主席习近平（前排中）在北京的中央军委联合作战指挥中心。                香港——中国国家主席习近平周三身穿迷彩服来到中央军委联合作战指挥中心视察，他敦促那里的官兵努力建设一个“能打胜仗”的联合作战指挥系统，据官方新闻媒体报道。身为中国共产党总书记的习近平，也是负责国内武装力量的中央军事委员会的主席。在他周三视察之后，...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22shakespear-answers/" target="nyt-mirror">莎士比亚冷知识小测试答案</a>
+</h2>
+<p>莎士比亚冷知识小测试的答案。                Geoff Pugh/EPA                1610年前后，威廉·莎士比亚的一张画像。                                    Folger Shakespeare Library                    莎士比亚的《维洛那二绅士》的绘画作品。                                        National Portrait Gallery/European Pressphoto Agency                          ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22afghanwomen3/" target="nyt-mirror">被侮辱的与被损害的（下）：正义何时到来？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">中国煎饼占领曼哈顿</a>
 </h2>
 <p>中国北方城市到处可见的煎饼漂洋过海，风靡美国。在纽约，两个华裔创业者推出的“飞天猪”大煎饼生意火爆。他们甚至计划回到中国，在北京卖符合纽约卫生标准的煎饼。                Chang W. Lee/The New York Times                曼哈顿的“飞天猪煎饼”餐车曾是辆做法国薄饼的餐车。                                    Chang W. Lee/The New York Times                    在纽约，一个煎饼从最初的状态（左上）到成品（右下）。                      ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160421/c21db-lexmark/" target="nyt-mirror">中国财团36亿美元收购美国打印机公司</a>
-</h2>
-<p>打印技术与软件公司利盟周三达成协议，同意将公司出售给由中国艾派克科技和太盟投资集团牵头的财团。交易有助于利盟在亚洲扩张，也延续了中国公司大举海外收购的势头。香港——打印技术与软件公司利盟(Lexmark)周三达成协议，以36亿美元的价格（包含债务），将公司出售给一个由中国的艾派克科技和私募公司太盟投资集团(PAG Asia Capital)牵头的财团。利盟考虑战略性选择已经有一段时间。收购它的财团包括风投公司联想投资管理。收购将以全现金方式进行，报价每股40.50美元。利盟表示，该价格比去年10月21日的收盘价溢价30%，该公司在这一天宣布正在考虑各种选择。利盟表示，这项交易将帮助其在亚洲扩张...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
