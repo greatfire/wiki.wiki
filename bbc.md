@@ -21,13 +21,13 @@
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，至少7人被打死。警方说，死者包括5名成年人和两名儿童，据信都是一家人。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_indonesia_china_uighurs" target="bbc-mirror">印尼决定不向中国遣返四名维吾尔人</a>
 </h2>
 <p>印尼拒绝了中国的请求，决定不把四名在印尼关押的维吾尔人遣返中国，以换取中国向印尼遣返一名印尼逃犯。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_usa_climate_paris_agreement" target="bbc-mirror">中国和美国承诺年内核准巴黎气候协议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国政府2015年度民主自由报告批评中国继续打压民权，封锁言论和破坏一国两制。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_shanghai_guanshengyuan_death" target="bbc-mirror">“上海冠生园前董事长在一景区被石块砸死”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>继日本首相等供奉祭品后，日本国会跨党派议员团体约90名议员周五（4月22日）集体参拜靖国神社，再遭中韩批评。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160422_press_review" target="bbc-mirror">英媒：中国北京房租全球最贵</a>
 </h2>
