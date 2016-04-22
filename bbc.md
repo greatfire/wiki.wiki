@@ -51,7 +51,7 @@
 </h2>
 <p>就在习近平高调要求官员网上倾听民意讲话发布不久，苹果公司证实中国区两大网务被关闭，引发国际媒体关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">研究：人为何在新地方第一夜睡得不踏实？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国警方表示，肯尼亚电信诈骗案的45名台湾疑犯皆已认罪，而中国公安部刑事侦查局副巡视员陈士渠表示，台湾疑犯会按照中国大陆法律惩处。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_reaffirm_taiwan_act" target="bbc-mirror">蔡英文上任倒计时  美国会决议重申对台“六项保证”</a>
 </h2>
