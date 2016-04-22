@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_time_tsaiingwen" target="bbc-mirror">台湾候任总统蔡英文当选“2016时代百人”</a>
+</h2>
+<p>美国《时代杂志》公布2016全球最具影响力百大人物，台湾候任总统蔡英文当选为其中一员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_trump_change_image" target="bbc-mirror">美国大选：共和党参选人特朗普“承诺改变形象”</a>
+</h2>
+<p>2016美国总统大选共和党提名参选人唐纳德·特朗普在与该党领袖的一次内部会议上通过助理承诺会改变自己的形象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_beijing_tample_robot_monk" target="bbc-mirror">认识北京呆萌机器僧人“贤二”</a>
 </h2>
 <p>北京龙泉寺近日推出一个名为“贤二”的机器僧人，其凭借呆萌的外表迅速走红网络。</p>
@@ -27,7 +39,19 @@
 </h2>
 <p>在世界关注下，约170国代表在纽约联合国总部周五（4月22日）陆续签署《巴黎气候协议》。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_passport" target="bbc-mirror">护照贴纸风波：台外交部呼吁勿改护照原状</a>
+</h2>
+<p>“台湾国护照”贴纸风波仍然在继续。据台湾外交部的消息称，自去年底迄今为止已经有21个持“台湾国护照”贴纸被遣返的案例。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160422_uk_china_democracy_report_2015" target="bbc-mirror">英国年度报告批评中国打压民权封锁言路</a>
+</h2>
+<p>英国政府2015年度民主自由报告批评中国继续打压民权，封锁言论和破坏一国两制。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_shanghai_guanshengyuan_death" target="bbc-mirror">“上海冠生园前董事长在一景区被石块砸死”</a>
 </h2>
@@ -99,7 +123,7 @@
 </h2>
 <p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_start_skynet2016" target="bbc-mirror">中国启动“天网2016行动”：称追逃追赃任务艰巨</a>
 </h2>
@@ -112,30 +136,6 @@
 <p>路透社刊登独家报道说，四家西方公关公司消息人士向路透社证实，为了更好地与西方沟通，中国政府已经分别听取了五家国际公关公司关于一项新公关活动的提案。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_kenya_china_taiwan_suspects" target="bbc-mirror">肯尼亚电信诈骗案：45名台湾疑犯皆已认罪</a>
-</h2>
-<p>中国警方表示，肯尼亚电信诈骗案的45名台湾疑犯皆已认罪，而中国公安部刑事侦查局副巡视员陈士渠表示，台湾疑犯会按照中国大陆法律惩处。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_reaffirm_taiwan_act" target="bbc-mirror">蔡英文上任倒计时  美国会决议重申对台“六项保证”</a>
-</h2>
-<p>美国国会通过决议，重申《台湾关系法》和美国对台“六项保证”是美国台湾政策的基石。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_wada_anti-doping_china_laboratory_suspend" target="bbc-mirror">中国反兴奋剂实验室被暂停注册资格四个月</a>
-</h2>
-<p>世界反兴奋剂机构星期四（4月21日）发表声明，位于北京的中国国家反兴奋剂中心实验室水平未能符合国际标准，宣布暂停中心的注册资格四个月。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_skorea_thaad_china_diplomacy" target="bbc-mirror">美韩磋商萨德之际 中美韩外交官争论不休</a>
-</h2>
-<p>美国朝鲜特使宋金周四（4月21日）在北京说，中国不需要担心美国在韩国部署导弹防御系统。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
