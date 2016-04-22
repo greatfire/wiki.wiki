@@ -21,7 +21,7 @@
 </h2>
 <p>中国试图通过更多的国际合作来追捕涉嫌腐败的逃亡官员。但很多西方国家不愿对此行动提供协助，不愿将相关人员送回中国。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_public_relations_pr_west" target="bbc-mirror">路透社：西方公关公司竞争“讲好中国故事”</a>
 </h2>
