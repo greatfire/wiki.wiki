@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">研究：人为何在新地方第一夜睡得不踏实？</a>
+</h2>
+<p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">“人在新地方睡眠时一半大脑保持警惕”</a>
 </h2>
 <p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>原来，德国人出口豪车赚大钱，然后出口自己让别人挣大钱。但是，家有美景何必远行？德国人现在好像也不再迷恋出国度假了。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_north_korea_defectors_south_korea" target="bbc-mirror">韩国拒绝朝鲜派家属与脱北者会面</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/04/160421_tw_letter_fraud" target="bbc-mirror">台湾来鸿：电信诈骗犯搞出来的两岸风暴</a>
 </h2>
 <p>在台湾叫做肯亚的肯尼亚遣送了一批涉嫌电信诈骗的台湾人到中国之后，两岸之间的关系突然变得波涛汹涌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160422_britain_focus_chinese_china" target="bbc-mirror">漫话英伦：一个英国农民的四千万镑中国瓷器</a>
-</h2>
-<p>朋友和村民们记忆中的“胖子”皮尔金顿，是个少言寡语的乡绅。只有他的家人知道他有一个秘密。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
