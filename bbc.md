@@ -57,7 +57,7 @@
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_indonesia_uighurs" target="bbc-mirror">中国要求印尼以四名维吾尔人换经济逃犯</a>
 </h2>
