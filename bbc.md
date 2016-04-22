@@ -57,7 +57,7 @@
 </h2>
 <p>美国加州地区法官没有说明车主具体能拿到多少钱，但是声称大众公司、美国政府以及私人律师之间达成的协议涉及“数额可观的赔偿”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_taiwan_corruption" target="bbc-mirror">台湾中研院长涉嫌背信及贪污遭限制出境</a>
 </h2>
