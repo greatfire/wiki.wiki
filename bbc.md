@@ -21,7 +21,7 @@
 </h2>
 <p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_time_tsaiingwen" target="bbc-mirror">台湾候任总统蔡英文当选“2016时代百人”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>2016年刚刚过了还不到四个月，就已经有不少国际名人去世。很多人都在质疑名人逝世潮会不会成了新常态？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_itune_shutdown_xi" target="bbc-mirror">新闻观察：苹果被封 习近平网信座谈话白讲？</a>
 </h2>
