@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_north_korea_defectors_south_korea" target="bbc-mirror">韩国拒绝朝鲜派家属与脱北者会面</a>
+</h2>
+<p>朝鲜提出让曾在中国宁波朝鲜餐厅工作、现已抵达韩国的13名朝鲜人的亲属前往会晤他们。在韩国政府拒绝后，朝鲜周五（4月22日）再度提议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_shakespeare_anniversary" target="bbc-mirror">莎士比亚逝世400周年：《理查三世》登陆中国</a>
 </h2>
 <p>为纪念英国文学巨匠莎士比亚逝世400周年，由中国国家话剧院著名导演王晓鹰执导，张东雨领衔主演普通话版莎翁历史剧《理查三世》将于近日上演。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_start_skynet2016" target="bbc-mirror">中国启动“天网2016行动”：称追逃追赃任务艰巨</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>世界反兴奋剂机构星期四（4月21日）发表声明，位于北京的中国国家反兴奋剂中心实验室水平未能符合国际标准，宣布暂停中心的注册资格四个月。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_skorea_thaad_china_diplomacy" target="bbc-mirror">美韩磋商萨德之际 中美韩外交官争论不休</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_hk_media_queen_birthday" target="bbc-mirror">香港媒体庆祝英女王“事头婆”90大寿</a>
 </h2>
 <p>香港《文汇报》和《大公报》都刊登了王室的照片。《文汇报》的标题是“四代同堂贺女王90大寿”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160421_coc_guilin_fish" target="bbc-mirror">大家谈中国：市场“乱作为”的根源是执法部门的不作为</a>
-</h2>
-<p>类似“天价鱼”事件已不止一处一地发生，职能部门总是找理由推卸责任。与其说不良商家不好管，不如说执法力度不会管、不愿管、不想管。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
