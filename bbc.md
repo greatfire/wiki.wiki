@@ -57,7 +57,7 @@
 </h2>
 <p>奥巴马在英国《每日电讯报》上发表的一篇文章中说，英国留在欧盟会扩大英国在全球的影响力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160422_fooc_germans_lost_its_wanderlust" target="bbc-mirror">记者来鸿：德国--世界那么大不想去看看</a>
 </h2>
