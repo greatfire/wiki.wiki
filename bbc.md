@@ -81,7 +81,7 @@
 </h2>
 <p>路透社刊登独家报道说，四家西方公关公司消息人士向路透社证实，为了更好地与西方沟通，中国政府已经分别听取了五家国际公关公司关于一项新公关活动的提案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_kenya_china_taiwan_suspects" target="bbc-mirror">肯尼亚电信诈骗案：45名台湾疑犯皆已认罪</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国国会通过决议，重申《台湾关系法》和美国对台“六项保证”是美国台湾政策的基石。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_wada_anti-doping_china_laboratory_suspend" target="bbc-mirror">中国反兴奋剂实验室被暂停注册资格四个月</a>
 </h2>
