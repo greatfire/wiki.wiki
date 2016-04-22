@@ -116,7 +116,7 @@
 </h2>
 <p>一项针对18万多成年人进行的研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。（中文网欢迎读者试译本文。）摘要：一项针对18万多成年人进行的科学研究发现，社会隔离和孤独感会让人们罹患心脏病、心绞痛和猝死的几率增加29%，使中风风险增加32%。Loneliness may make you sick.Researchers, writing in the journal Heart, pooled data from 23 studies and found that social isolation or feelings of loneline...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21queen/" target="nyt-mirror">90岁生日快乐！“坚定不移的女王”伊丽莎白二世</a>
 </h2>

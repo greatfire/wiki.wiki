@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IacU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多汽车厂家卷入尾气门</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周五美国交通管理部门要求三菱汽车和戴姆勒提交详细技术参数。而周四，法国警方则对标致公司总部展开了调查。</p>
+<p>
+英国交通部周四发布一项调研报告称，在对37家汽车制造商尾气指标展开调查之后发现，只有大众公司使用了作弊软件。 不过，该报告也指出，对一些车辆进行道路试验时，其二氧化氮排放量超过厂家指标数倍之多。但是，报告中同时指出，这并不违法。因为法律规定是以车辆的实验室指标为准。英国交通部计划，从2017年起对柴油车实施以道路实际测试为准的新的规定。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19207010/19120553" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19120553_401,00.jpg" title="大众作假引爆“尾气门”"></a>
+<p>大众作假引爆“尾气门”</p>
+</div> <p>
+在大众汽车尾气指标造假引发丑闻之后，其他厂家也先后成为怀疑对象。周四，法国有关当局对标致（Peugeot）的调查已经开始。标致公司周四证实，警方对公司多个分部展开搜查行动。该公司在一份声明中称，在所有开展业务的国家都遵纪守法，汽车尾气标准也符合相关国家的规定。对于司法部门的调查，标致公司会全力配合。</p>
+<p>
+标致公司一名发言人稍后表示，该公司四个实验室被警方查封，电脑设备被带走。</p>
+<p>
+今年一月，大众公司柴油车尾气指标造假事件被曝光之后，法国司法当局首先对雷诺汽车展开调查。此举曾导致雷诺股票大幅下跌。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19207010/19026198" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19026198_401,00.jpg" alt="Deutschland Jahrespressekonferenz Daimler " title="戴姆勒总裁Dieter Zetsche"></a>
+<p>戴姆勒总裁Dieter Zetsche</p>
+</div> <p>
+今天，美国交通监理部门宣布，三菱公司已被要求提交该公司车辆的详细技术数据。该部门并没有解释这样做的原因。周三，三菱公司首次承认，在耗油量问题上存在造假行为。受影响的主要是为日本市场制造的62万5千辆汽车。摩根大通公司表示，这一丑闻至少会使三菱公司蒙受四亿欧元损失，市场信誉也将大打折扣。</p>
+<p>
+周五凌晨，总部设在德国斯图加特的戴姆勒公司也宣布，美国交通部要求该公司提供技术指标。原因是美国消费者对该品牌车辆排放值严重超标提出集体诉讼。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IaLR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：且看“欢迎批评”这把尚方宝剑</a>
 </h2>
 <p>
@@ -881,35 +918,6 @@ rechts
 总而言之，奥巴马面对的是一次绝不轻松的访问。美沙两国之间的关系处于艰难的十字路口，前景有可能更黯淡，也有可能变光明。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息</i><i>!</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZ26?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">问题核电站：德国要关，比利时不干</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）比利时的Tihange 2号和Doel 3号核反应堆一再成为此间媒体关注的问题。德国环境部长亨德里克斯（Barbara Hendricks）日前请求比利时政府，暂时停止这两座核反应堆的运行。德国环境部周三（4月20日）发布的消息称，德国希望"在澄清诸多安全问题之前"，有关核电站应该停止并网发电。</p>
-<p>
-上述两座核反应堆都曾发现裂纹。独立的德国核反应堆安全委员会在调查后无法确定，反应堆在发生故障的情况下能保障安全，但也未能证明存在直接的安全威胁。</p>
-<p>
-正在南京参加德中环保论坛的德国环境部长表示，如果比利时能购暂时关闭核电站，将是一个"未雨绸缪"的有力信号，也表明比利时认真对待邻国德国的忧虑。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19200910/18916268" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18916268_404,00.jpg" alt="Deutschland Barbara Hendricks Bundesumweltministerin PK zur Weltklimakonferenz in Paris" title="德国环境部长Barbara Hendricks"></a>
-<p>德国环境部长Barbara Hendricks</p>
-</div> <p>
-但比利时政府并不打算这样做。比利时联邦核安全署（AFCN）的负责人本斯（Jan Bens）周三在布鲁塞尔表示："我们仍认为，Doel 3号和Tihange 2号反应堆符合安全要求，目前没有理由改变这一看法。"比利时核安全署表示对德国环境部长的要求感到意外，并指出，该机构本月初曾与德国环境部及核反应堆安全委员会的代表在布鲁塞尔会晤，当时也谈到德方的顾虑，但并没有对比利时重新启用核电站提出质疑。</p>
-<p>
-目前德国无法通过法律途径对比利时施加更多压力。距离德国西部城市亚琛（Aachen）约70公里的Tihange以及比利时安特卫普（Antwerpen）附近的Doel核电站已多次被披露存在安全隐患。早在2012年，这两座反应堆就被发现有上千条细小裂纹，当时运营商曾将反应堆暂时关闭。亚琛地区已同所在的北威州共同向比利时最高行政法院提起诉讼，反对重新启用Tihange 2号核反应堆。</p>
-<p>
-此外，与比利时接壤的德国北威州和莱法州已决定向欧盟委员会提出申诉，因为比利时在审核核电站运营期限延长时没有进行跨国界的环境评估。这两座核电站本应于2015年停止运营，但比利时已批准其运营至2025年。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
