@@ -45,7 +45,7 @@
 </h2>
 <p>美国歌星王子(Prince)在明尼苏达家中去世，终年57岁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_indonesia_uighurs" target="bbc-mirror">中国要求印尼以四名维吾尔人换经济逃犯</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾中央研究院院长翁启惠，涉嫌不当得利，被限制出境。翁启惠国际知名的生物科技专家，其研究实绩一度被认为可以问鼎诺贝尔化学奖。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_cultural_revolution_qi_benyu" target="bbc-mirror">戚本禹：文革初命运大起大落的政治人物</a>
 </h2>
