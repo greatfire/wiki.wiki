@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   七人丧生</a>
+</h2>
+<p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，至少7人被打死。警方说，死者包括5名成年人和两名儿童，据信都是一家人。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_indonesia_china_uighurs" target="bbc-mirror">印尼决定不向中国遣返四名维吾尔人</a>
 </h2>
 <p>印尼拒绝了中国的请求，决定不把四名在印尼关押的维吾尔人遣返中国，以换取中国向印尼遣返一名印尼逃犯。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>2016年刚刚过了还不到四个月，就已经有不少国际名人去世。很多人都在质疑名人逝世潮会不会成了新常态？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_itune_shutdown_xi" target="bbc-mirror">新闻观察：苹果被封 习近平网信座谈话白讲？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>为纪念英国文学巨匠莎士比亚逝世400周年，由中国国家话剧院著名导演王晓鹰执导，张东雨领衔主演普通话版莎翁历史剧《理查三世》将于近日上演。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_attack_death_penalty" target="bbc-mirror">台湾捷运杀人案：郑捷死刑上诉被驳回　全案定谳</a>
-</h2>
-<p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
