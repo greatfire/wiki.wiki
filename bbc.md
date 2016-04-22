@@ -21,7 +21,7 @@
 </h2>
 <p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_visit" target="bbc-mirror">奥巴马称英国留在欧盟对反恐斗争更有利</a>
 </h2>
