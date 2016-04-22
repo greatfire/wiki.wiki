@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_japan_shrine_yasukuni_protests" target="bbc-mirror">日本约90名国会议员集体参拜靖国神社</a>
+</h2>
+<p>继日本首相等供奉祭品后，日本国会跨党派议员团体约90名议员周五（4月22日）集体参拜靖国神社，再遭中韩批评。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160422_press_review" target="bbc-mirror">英媒：中国北京房租全球最贵</a>
 </h2>
 <p>一项针对全球15个城市的调查发现，北京的租房成本是最难以负担的，平均价格是市民平均收入的1.2倍以上。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>为纪念英国文学巨匠莎士比亚逝世400周年，由中国国家话剧院著名导演王晓鹰执导，张东雨领衔主演普通话版莎翁历史剧《理查三世》将于近日上演。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_attack_death_penalty" target="bbc-mirror">台湾捷运杀人案：郑捷死刑上诉被驳回　全案定谳</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>中国试图通过更多的国际合作来追捕涉嫌腐败的逃亡官员。但很多西方国家不愿对此行动提供协助，不愿将相关人员送回中国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_public_relations_pr_west" target="bbc-mirror">路透社：西方公关公司竞争“讲好中国故事”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160420_china_indonesia_uighurs" target="bbc-mirror">中国要求印尼以四名维吾尔人换经济逃犯</a>
 </h2>
 <p>印尼官员说，中国在遣返印尼逃犯哈托诺的同时要求印尼向中国引渡四名企图加入印尼极端组织的中国维吾尔族穆斯林，但印尼还没有答应这个要求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_vw_us_scandal_deal" target="bbc-mirror">大众汽车就排放丑闻同美方达成赔偿协议</a>
-</h2>
-<p>美国加州地区法官没有说明车主具体能拿到多少钱，但是声称大众公司、美国政府以及私人律师之间达成的协议涉及“数额可观的赔偿”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
