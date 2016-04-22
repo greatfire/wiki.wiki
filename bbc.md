@@ -69,7 +69,7 @@
 </h2>
 <p>朝鲜提出让曾在中国宁波朝鲜餐厅工作、现已抵达韩国的13名朝鲜人的亲属前往会晤他们。在韩国政府拒绝后，朝鲜周五（4月22日）再度提议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_shakespeare_anniversary" target="bbc-mirror">莎士比亚逝世400周年：《理查三世》登陆中国</a>
 </h2>
