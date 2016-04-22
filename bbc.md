@@ -51,7 +51,7 @@
 </h2>
 <p>英国政府2015年度民主自由报告批评中国继续打压民权，封锁言论和破坏一国两制。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_shanghai_guanshengyuan_death" target="bbc-mirror">“上海冠生园前董事长在一景区被石块砸死”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>继日本首相等供奉祭品后，日本国会跨党派议员团体约90名议员周五（4月22日）集体参拜靖国神社，再遭中韩批评。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160422_press_review" target="bbc-mirror">英媒：中国北京房租全球最贵</a>
 </h2>
