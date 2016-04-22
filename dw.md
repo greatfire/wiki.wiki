@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iauk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汽车厂商再度大宗召回柴油车</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这次召回行动的背景是，大众尾气门丑闻发生后，去年开始对多家汽车厂商生产的柴油车展开了重新检验。现在出炉的结果显示，很多车型的尾气清洁系统在达到特定温度时，会自动关闭，而这一点必须进行调整。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9B%B4%E5%A4%9A%E6%B1%BD%E8%BD%A6%E5%8E%82%E5%AE%B6%E5%8D%B7%E5%85%A5%E5%B0%BE%E6%B0%94%E9%97%A8/a-19207010" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">更多汽车厂家卷入尾气门</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五美国交通管理部门要求戴姆勒和三菱汽车提交详细技术参数。而周四，法国警方则对标志公司总部展开了调查。 (22.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%8E%AF%E4%BF%9D%E6%9C%BA%E6%9E%84%E9%A9%B3%E5%9B%9E%E5%A4%A7%E4%BC%97%E5%8F%AC%E5%9B%9E%E8%AE%A1%E5%88%92/a-18974713" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国环保机构驳回大众召回计划</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>加州空气资源局周二驳回了大众集团去年年底提交的柴油车召回计划，认为大众的方案未能充分解决“造假软件”对汽车性能、排放和安全的整体影响。 (12.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%B1%BD%E8%BD%A6%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%B0%86%E8%BE%BE%E6%88%90%E5%92%8C%E8%A7%A3/a-19202793" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众汽车与美国政府将达成和解</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据德国《世界报》等媒体透露，深陷“尾气门”困扰的大众集团将与美国国家环保局达成和解。路透社称，大众将回购约50万辆安装了尾气作弊软件的柴油车。 (21.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+德国政府还没有确认召回事宜。《明镜在线》周五报道，博世公司除了向大众提供了作弊软件外，还向包括奥迪、保时捷、奔驰以及欧宝等多家汽车生产商供应了被禁的自动关闭清洁尾气系统的软件。</p>
+<p>
+德国联邦交通部部长多布林特（Alexander Dobrindt）宣布今天会公布新的柴油车尾气排放值。去年秋季，大众"尾气门"曝光后，多布林特下令对多家厂商的汽车进行有关的重新测试。</p>
+<p>
+德国联邦交通部强调，对尾气排放的重新测量内容广泛，标准严格。测试除在实验室条件下进行外，对大约50辆柴油车也做了路面行驶测试。</p>
+<p>
+《商报》周五援引政府圈内知情者的话报道，测试的结果"令人震惊"。虽然汽车都能达到给出的临界值，但厂商为此都使用了"诡计"。一些厂商将尾气清洁装置设置成，只有在室外温度达到某一值时，过滤装置才开始启动。这一所谓的"温度窗口"没有违反欧盟的相关规定，但这需要对欧盟的法律文本进行特别宽松的解读。</p>
+<p>
+《商报》还称，本次测试中，一家法国的、一家美国的和一家来自的亚洲的汽车厂家尤其引起了人们的注意。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息!</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iao3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马呼吁英国留在欧盟</a>
 </h2>
 <p>
@@ -151,7 +205,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IacU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多汽车厂家卷入尾气门</a>
 </h2>
@@ -868,21 +922,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 </p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国西部地区空气质量尤其差</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）绿色和平的调查结果指出，新疆和河南是中国空气污染最严重的两个省份。专家表示，这一结果或反映了污染型企业因更严格环保措施的出台而向西移动的趋势。</p>
-<p>
-中国饱受
-<a href="http://dw.com/zh/%E5%80%9F%E9%A3%8E%E5%90%B9%E9%9C%BE%E5%8C%97%E4%BA%AC%E6%8B%9F%E5%BB%BA%E9%80%9A%E9%A3%8E%E5%BB%8A%E6%B2%BB%E9%9B%BE%E9%9C%BE/a-19064100">空气污染</a>困扰，造成污染的主要原因包括燃煤发电，重工业以及汽车尾气。而空气污染成为民众对政府不满的一个主要来源。</p>
-<p>
-绿色和平在报告中表示，今年第一季度，中国东部地区的空气质量有所改善。该组织对中国大陆地区空气污染微颗粒PM2.5浓度数据的分析表明，中国政府在东部主要人口集中地区的空气污染治理措施奏效。绿色和平也指出，中西部地区空气污染情况恶化的原因在于，这些地区的煤电投资增长，同时，空气污染和排放监管较为松懈。绿色和平的报告对362个城市的政府数据进行了分析。结果显示，10个污染最严重的中国城市中，6个都位于新疆。空气质量最差的是喀什，其次是五家渠、乌鲁木齐、和田以及克孜勒苏柯尔克孜自治州。河南省和山东省也分别有两个城市榜上有名。</p>
-<p>
-环境部部长陈吉宁去年曾表示将防止污染型企业向西部转移。</p></p>
 <p>
 	<small> ============== 2天前</small>
 </p>
