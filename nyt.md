@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22prince/" target="nyt-mirror">美国流行音乐巨星“王子”逝世</a>
+</h2>
+<p>唱作人、技艺精湛的表演者“王子”(Prince)周四在明尼苏达州昌哈森佩斯利园家中去世，时年57岁。他曾七次获得格莱美奖，并获得过一次奥斯卡原创音乐奖。                Kristian Dowling/Getty Images                2009年，王子在洛杉矶演出。                据其公关人员伊维特·尼尔-许尔(Yvette Noel-Schure)发表的声明，唱作人、制作人，单人录音室乐队与技艺精湛的表演者“王子”(Prince)周四于明尼苏达州昌哈森佩斯利园家中去世，时年57岁。他的死因目前尚未给出。在一份声明中，卡沃郡警长吉姆·奥尔森...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160421/c21subs/" target="nyt-mirror">俄罗斯加大潜艇巡航力度，美俄军事对抗升级</a>
 </h2>
 <p>俄罗斯不仅在北大西洋炫耀武力，争夺水下霸主地位，还在扩充核武，增强网络战能力。美军官员称双方“回到大国竞争年代”，竞相升级军事装备，对抗加剧。                Anatoly Maltsev/European Pressphoto Agency                2014年，柴电攻击潜艇“顿河畔罗斯托夫”号(Rostov-on-Don)在俄罗斯圣彼得堡下水。                                    Lev Fedoseyev/TASS, via Getty Images                    今年3月，两艘核动力巡航导弹潜...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160420/c20chinazhu/" target="nyt-mirror">金融学教授朱宁谈中国经济的“刚性泡沫”</a>
 </h2>
 <p>朱宁在其新书中提出“刚性泡沫”的概念，称中国政府为银行、国有企业，及楼市和股市等投资领域提供隐性担保，鼓励了高杠杆率，其危险性随着经济增长放缓而提高。                Nicolas Asfouri/Agence France-Presse — Getty Images                工人们在北京一处建筑工地。                                    Shanghai Advanced Institute of Finance                    朱宁                                 ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160420/c20manuel-inyt/" target="nyt-mirror">印度如何用科技遏制腐败</a>
-</h2>
-<p>印度的腐败问题使民众愤怒情绪日益加重。新的生物识别身份系统使平民收入不再被官员克扣，制度更加透明。这将是印度反腐的良好开端。                Sam Brewster                                旧金山——几年前，我还在美国国务院(State Department)任职时去过一次印度。美国政府对收受礼物有着严格的规定。我收下的唯一一件礼物是一个粉色的塑料闹钟，它会用响亮的召唤穆斯林做礼拜的宣礼声叫人起床。外国政府知道这一点，往往明白不可能和美国官员进行什么不正当交易。但我在印度科技部(Ministry of Science and Technol...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
