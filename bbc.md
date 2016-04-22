@@ -81,7 +81,7 @@
 </h2>
 <p>网传原上海冠生园集团董事长在河南一个景区被猴子蹬掉的石块砸中脑部身亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_japan_shrine_yasukuni_protests" target="bbc-mirror">日本约90名国会议员集体参拜靖国神社</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>原来，德国人出口豪车赚大钱，然后出口自己让别人挣大钱。但是，家有美景何必远行？德国人现在好像也不再迷恋出国度假了。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_north_korea_defectors_south_korea" target="bbc-mirror">韩国拒绝朝鲜派家属与脱北者会面</a>
 </h2>
