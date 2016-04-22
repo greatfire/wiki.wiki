@@ -111,7 +111,7 @@
 </h2>
 <p>就在习近平高调要求官员网上倾听民意讲话发布不久，苹果公司证实中国区两大网务被关闭，引发国际媒体关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">研究：人为何在新地方第一夜睡得不踏实？</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>奥巴马在英国《每日电讯报》上发表的一篇文章中说，英国留在欧盟会扩大英国在全球的影响力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160422_fooc_germans_lost_its_wanderlust" target="bbc-mirror">记者来鸿：德国--世界那么大不想去看看</a>
 </h2>
