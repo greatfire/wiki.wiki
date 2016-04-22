@@ -21,7 +21,7 @@
 </h2>
 <p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_start_skynet2016" target="bbc-mirror">中国启动“天网2016行动”：称追逃追赃任务艰巨</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>世界反兴奋剂机构星期四（4月21日）发表声明，位于北京的中国国家反兴奋剂中心实验室水平未能符合国际标准，宣布暂停中心的注册资格四个月。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_skorea_thaad_china_diplomacy" target="bbc-mirror">美韩磋商萨德之际 中美韩外交官争论不休</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国最高法院此前作出裁决，要求把价值20亿美元被冻结的伊朗资产分给据称在受伊朗支持的组织发动的攻击中丧生的受害者家属。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160420_prince_singer_dies" target="bbc-mirror">美国歌星“王子”(Prince)突然去世</a>
 </h2>
