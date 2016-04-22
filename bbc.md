@@ -21,7 +21,7 @@
 </h2>
 <p>美国国会通过决议，重申《台湾关系法》和美国对台“六项保证”是美国台湾政策的基石。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_wada_anti-doping_china_laboratory_suspend" target="bbc-mirror">中国反兴奋剂实验室被暂停注册资格四个月</a>
 </h2>
