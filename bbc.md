@@ -51,7 +51,7 @@
 </h2>
 <p>“台湾国护照”贴纸风波仍然在继续。据台湾外交部的消息称，自去年底迄今为止已经有21个持“台湾国护照”贴纸被遣返的案例。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160422_uk_china_democracy_report_2015" target="bbc-mirror">英国年度报告批评中国打压民权封锁言路</a>
 </h2>
