@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_attack_death_penalty" target="bbc-mirror">台湾捷运杀人案：郑捷死刑上诉被驳回　全案定谳</a>
+</h2>
+<p>台湾最高法院宣判，2014年在台北捷运杀害四人的郑捷上诉被驳回，维持判决死刑，全案定谳。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_start_skynet2016" target="bbc-mirror">中国启动“天网2016行动”：称追逃追赃任务艰巨</a>
 </h2>
 <p>中国试图通过更多的国际合作来追捕涉嫌腐败的逃亡官员。但很多西方国家不愿对此行动提供协助，不愿将相关人员送回中国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_japan_shrine_china_southkorea" target="bbc-mirror">日本首相安倍向靖国神社供奉 中韩批评</a>
 </h2>
 <p>日本首相安倍晋三在靖国神社春季大祭之际没有前往参拜，但供奉了祭品。中国和韩国都提出批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：习近平都“全面主席”了还要什么头衔</a>
-</h2>
-<p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
