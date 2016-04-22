@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160422/t22alphabet/" target="nyt-mirror">谷歌一季度业绩低于预期，股价大跌</a>
+</h2>
+<p>核心的广告业务下滑，导致谷歌利润及营收均不及预期。此外，谷歌与欧洲监管机构矛盾不断，面临反垄断指控；在云计算领域发展不及竞争对手也困扰着谷歌的扩张步伐。                Mark Lennihan/Associated Press                今年2月，Alphabet在纳斯达克MarketSite的股价。周四一公布收益，公司股价就下挫了5%左右。                谷歌(Google)与欧洲监管机构矛盾不断。华尔街也对其兴致索然。周四公布今年一季度业绩时，去年重组成名为Alphabet的控股公司的谷歌，利润和营收均不及早前的预测。今年一季度收入20...</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinasecurity/" target="nyt-mirror">中国政府警示女性：与外国间谍的“危险爱情”</a>
 </h2>
 <p>中国开始进行打击间谍的宣传运动。在北京的公共场所，题为《危险的爱情》的漫画警示女性，要小心与外籍男子恋爱，因为他们可能是危险的间谍。普通民众对此却不以为然。                Didi Kirsten Tatlow/The New York Times                北京东单地铁站的站台，乘客并未注意到中国首个全民国家安全教育日的宣传海报。这张海报警告中国人要提防外国间谍。                                    Didi Kirsten Tatlow/The New York Times                    《危险的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160420/c20manuel-inyt/" target="nyt-mirror">印度如何用科技遏制腐败</a>
 </h2>
 <p>印度的腐败问题使民众愤怒情绪日益加重。新的生物识别身份系统使平民收入不再被官员克扣，制度更加透明。这将是印度反腐的良好开端。                Sam Brewster                                旧金山——几年前，我还在美国国务院(State Department)任职时去过一次印度。美国政府对收受礼物有着严格的规定。我收下的唯一一件礼物是一个粉色的塑料闹钟，它会用响亮的召唤穆斯林做礼拜的宣礼声叫人起床。外国政府知道这一点，往往明白不可能和美国官员进行什么不正当交易。但我在印度科技部(Ministry of Science and Technol...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160420/c20indonesia/" target="nyt-mirror">印尼官方：反共大屠杀是一段黑暗历史</a>
-</h2>
-<p>印尼安全部长公开表示，政府不会对50年前的反共大清洗展开刑事调查，但会对受害者及其家属表达“遗憾”。印尼官方此前一直宣称大清洗期间的施暴者是英雄。                Achmad Ibrahim/Associated Press                周一，印尼雅加达举行了一场有关1965到1966年间的反共大屠杀的研讨会。图为警察在会场外阻拦抗议者。                印度尼西亚雅加达——以半个世纪前印尼反共大清洗期间发生的大规模暴行为主题的一场研讨会于周一召开。印尼安全部长在会上表示，政府已经排除了针对当时的事件展开刑事调查的可能性，但会考虑一个前所未有的举...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
