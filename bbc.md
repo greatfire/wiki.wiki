@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_public_relations_pr_west" target="bbc-mirror">路透社：西方公关公司竞争“讲好中国故事”</a>
+</h2>
+<p>路透社刊登独家报道说，四家西方公关公司消息人士向路透社证实，为了更好地与西方沟通，中国政府已经分别听取了五家国际公关公司关于一项新公关活动的提案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_kenya_china_taiwan_suspects" target="bbc-mirror">肯尼亚电信诈骗案：45名台湾疑犯皆已认罪</a>
+</h2>
+<p>中国警方表示，肯尼亚电信诈骗案的45名台湾疑犯皆已认罪，而中国公安部刑事侦查局副巡视员陈士渠表示，台湾疑犯会按照中国大陆法律惩处。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_us_reaffirm_taiwan_act" target="bbc-mirror">蔡英文上任倒计时  美国会决议重申对台“六项保证”</a>
 </h2>
 <p>美国国会通过决议，重申《台湾关系法》和美国对台“六项保证”是美国台湾政策的基石。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_ana_xijinping_chairman_of_everything" target="bbc-mirror">观察：“全面主席”习近平还要什么头衔?</a>
 </h2>
 <p>新华社报道：“中共中央总书记、国家主席、中央军委主席、军委联指总指挥习近平20日上午到...”。看出名堂了么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160421_mayun_on_scmp" target="bbc-mirror">马云指《南华早报》要让世界更全面理解中国</a>
-</h2>
-<p>去年收购香港《南华早报》的阿里巴巴主席马云接受该报专访时说，《南华早报》要做的应该是“对读者公平”，让读者从更多的角度来认识中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160421_korean_waitresses_claim_tricked" target="bbc-mirror">朝鲜餐厅服务员称逃逸同胞“受骗上当了”</a>
-</h2>
-<p>星期四，在朝鲜首都平壤的一家饭店里，7名年轻的女服务员在接受美国有线电视新闻网（CNN）的专访中泪流满面地说，她们的同胞是被骗的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
