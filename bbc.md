@@ -51,7 +51,7 @@
 </h2>
 <p>美国《时代杂志》公布2016全球最具影响力百大人物，台湾候任总统蔡英文当选为其中一员。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_trump_change_image" target="bbc-mirror">美国大选：共和党参选人特朗普“承诺改变形象”</a>
 </h2>
