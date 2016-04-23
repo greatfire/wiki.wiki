@@ -27,13 +27,13 @@
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，8人被打死。警方说，死者都是一家人，其中包括一名儿童。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   七人丧生</a>
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，至少7人被打死。警方说，死者包括5名成年人和两名儿童，据信都是一家人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_indonesia_china_uighurs" target="bbc-mirror">印尼决定不向中国遣返四名维吾尔人</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在世界关注下，约170国代表在纽约联合国总部周五（4月22日）陆续签署《巴黎气候协议》。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_passport" target="bbc-mirror">护照贴纸风波：台外交部呼吁勿改护照原状</a>
 </h2>
