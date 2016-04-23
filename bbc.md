@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家新闻出版广电总局发出通报，公布15家媒体发布虚假失实报道的查处情况。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_jiangsu_chemical_explosion" target="bbc-mirror">江苏靖江化工仓库爆炸大火被扑灭</a>
 </h2>
