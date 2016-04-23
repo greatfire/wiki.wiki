@@ -138,7 +138,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IZAK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国经济界腐败案件有所减少</a>
 </h2>
