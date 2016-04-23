@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_investor_manchester" target="bbc-mirror">英国建北方经济引擎 中国投资涌向曼城</a>
+</h2>
+<p>在英国财政大臣奥斯本倡导的“北方经济引擎”计划刺激下，中国投资人正沿着M6高速公路涌向曼城。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160423_china_ban_apple_service" target="bbc-mirror">中国封锁内容服务让苹果生意雪上加霜</a>
 </h2>
 <p>苹果公司正准备发布历史上首次苹果手机销量下跌的季度分析报告。此刻从中国市场传来的消息可能让这家公司感觉雪上加霜。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>正在访问英国的美国总统奥巴马表示，如果英国公投赞成离开欧盟，那么英国就要从头排队同美国签署贸易协议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   八人丧生</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_time_tsaiingwen" target="bbc-mirror">台湾候任总统蔡英文当选“2016时代百人”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">“人在新地方睡眠时一半大脑保持警惕”</a>
 </h2>
 <p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_visit" target="bbc-mirror">奥巴马称英国留在欧盟对反恐斗争更有利</a>
-</h2>
-<p>奥巴马在英国《每日电讯报》上发表的一篇文章中说，英国留在欧盟会扩大英国在全球的影响力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
