@@ -239,7 +239,7 @@
 </div> 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件后续：默克尔承认说错话</a>
 </h2>
