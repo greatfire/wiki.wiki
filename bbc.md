@@ -21,7 +21,7 @@
 </h2>
 <p>苹果公司正准备发布历史上首次苹果手机销量下跌的季度分析报告。此刻从中国市场传来的消息可能让这家公司感觉雪上加霜。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_eu_membership" target="bbc-mirror">奥巴马到访伦敦  促英国留在欧盟</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，8人被打死。警方说，死者都是一家人，其中包括一名儿童。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   七人丧生</a>
 </h2>
 <p>美国俄亥俄州乡村的三处相互邻近的住宅发生凶案，至少7人被打死。警方说，死者包括5名成年人和两名儿童，据信都是一家人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_indonesia_china_uighurs" target="bbc-mirror">印尼决定不向中国遣返四名维吾尔人</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国《时代杂志》公布2016全球最具影响力百大人物，台湾候任总统蔡英文当选为其中一员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_trump_change_image" target="bbc-mirror">美国大选：共和党参选人特朗普“承诺改变形象”</a>
 </h2>
