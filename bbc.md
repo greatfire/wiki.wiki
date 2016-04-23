@@ -21,7 +21,7 @@
 </h2>
 <p>孟加拉警方说，西迪克教授之死与此前疑似伊斯兰极端分子杀害世俗博客作者、无神论者的案件相似。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_germany_ttip_protest" target="bbc-mirror">德国民众游行抗议跨大西洋贸易协议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>发生在江苏省靖江市的化工仓库爆炸引发的大火在事发16小时之后于周六被扑灭，但目前仍没有伤亡情况报告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160423_shakespear_anniversary" target="bbc-mirror">纪念莎翁辞世400周年  英国推出两场盛大活动</a>
 </h2>
