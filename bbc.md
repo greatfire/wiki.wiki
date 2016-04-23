@@ -81,7 +81,7 @@
 </h2>
 <p>英国政府2015年度民主自由报告批评中国继续打压民权，封锁言论和破坏一国两制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_shanghai_guanshengyuan_death" target="bbc-mirror">“上海冠生园前董事长在一景区被石块砸死”</a>
 </h2>
