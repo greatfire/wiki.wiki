@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbFd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾准农委会主委引爆美猪争议</a>
 </h2>
@@ -277,7 +277,7 @@
 </div> 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件后续：默克尔承认说错话</a>
 </h2>
