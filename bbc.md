@@ -39,7 +39,7 @@
 </h2>
 <p>苹果公司正准备发布历史上首次苹果手机销量下跌的季度分析报告。此刻从中国市场传来的消息可能让这家公司感觉雪上加霜。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_eu_membership" target="bbc-mirror">奥巴马到访伦敦  促英国留在欧盟</a>
 </h2>
