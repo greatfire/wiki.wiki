@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_uk_us_obama" target="bbc-mirror">奥巴马促英国不要退出欧盟遭反弹</a>
+</h2>
+<p>呼吁英国退出欧盟的人士指责正在访问英国的美国总统奥巴马为英国政府站台，警告英国不要离开欧盟。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_jiangsu_chemical_explosion" target="bbc-mirror">江苏靖江化工仓库爆炸大火被扑灭</a>
 </h2>
 <p>发生在江苏省靖江市的化工仓库爆炸引发的大火在事发16小时之后于周六被扑灭，但目前仍没有伤亡情况报告。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>苹果公司正准备发布历史上首次苹果手机销量下跌的季度分析报告。此刻从中国市场传来的消息可能让这家公司感觉雪上加霜。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_eu_membership" target="bbc-mirror">奥巴马到访伦敦  促英国留在欧盟</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_2016_why_so_many_deaths" target="bbc-mirror">为什么这么多国际名人在2016年去世？</a>
 </h2>
 <p>2016年刚刚过了还不到四个月，就已经有不少国际名人去世。很多人都在质疑名人逝世潮会不会成了新常态？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_itune_shutdown_xi" target="bbc-mirror">新闻观察：苹果被封 习近平网信座谈话白讲？</a>
-</h2>
-<p>就在习近平高调要求官员网上倾听民意讲话发布不久，苹果公司证实中国区两大网务被关闭，引发国际媒体关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
