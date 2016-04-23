@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_" target="bbc-mirror">中国贵州侦破单笔上亿元电信诈骗案</a>
+</h2>
+<p>中国贵州警方侦破中国近年来单笔最大的一起电信诈骗案， 涉案金额等多方面都创下历史之最。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_eu_turkey_migrants" target="bbc-mirror">德国总理默克尔访问土耳其难民营</a>
 </h2>
 <p>德国总理默克尔等欧洲领导人访问土耳其南部的一个叙利亚难民营，以期推动欧盟和土耳其达成的移民协议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160422_un_parisclimatedeal" target="bbc-mirror">联合国正式签署《巴黎气候协议》</a>
 </h2>
 <p>在世界关注下，约170国代表在纽约联合国总部周五（4月22日）签署《巴黎气候协议》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_taiwan_passport" target="bbc-mirror">护照贴纸风波：台外交部呼吁勿改护照原状</a>
-</h2>
-<p>“台湾国护照”贴纸风波仍然在继续。据台湾外交部的消息称，自去年底迄今为止已经有21个持“台湾国护照”贴纸被遣返的案例。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
