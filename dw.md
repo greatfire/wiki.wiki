@@ -40,7 +40,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbIc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国15家媒体因"造假"遭查办</a>
 </h2>
