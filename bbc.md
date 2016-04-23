@@ -39,7 +39,7 @@
 </h2>
 <p>印尼拒绝了中国的请求，决定不把四名在印尼关押的维吾尔人遣返中国，以换取中国向印尼遣返一名印尼逃犯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_usa_climate_paris_agreement" target="bbc-mirror">中国和美国承诺年内核准巴黎气候协议</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>英国政府2015年度民主自由报告批评中国继续打压民权，封锁言论和破坏一国两制。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_shanghai_guanshengyuan_death" target="bbc-mirror">“上海冠生园前董事长在一景区被石块砸死”</a>
 </h2>
 <p>网传原上海冠生园集团董事长在河南一个景区被猴子蹬掉的石块砸中脑部身亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_japan_shrine_yasukuni_protests" target="bbc-mirror">日本约90名国会议员集体参拜靖国神社</a>
 </h2>
