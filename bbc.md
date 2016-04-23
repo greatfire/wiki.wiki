@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_northkorea_missile" target="bbc-mirror">“朝鲜发射一枚潜射疑似弹道导弹”</a>
+</h2>
+<p>联社发布消息称，朝鲜周六（4月23日）发射一枚疑似是潜射弹道导弹的飞行物。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_uk_us_obama" target="bbc-mirror">奥巴马促英国不要退出欧盟遭反弹</a>
 </h2>
 <p>呼吁英国退出欧盟的人士指责正在访问英国的美国总统奥巴马为英国政府站台，警告英国不要离开欧盟。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>发生在江苏省靖江市的化工仓库爆炸引发的大火在事发16小时之后于周六被扑灭，但目前仍没有伤亡情况报告。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160423_shakespear_anniversary" target="bbc-mirror">纪念莎翁辞世400周年  英国推出两场盛大活动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_shanghai_guanshengyuan_death" target="bbc-mirror">“上海冠生园前董事长在一景区被石块砸死”</a>
 </h2>
 <p>网传原上海冠生园集团董事长在河南一个景区被猴子蹬掉的石块砸中脑部身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_japan_shrine_yasukuni_protests" target="bbc-mirror">日本约90名国会议员集体参拜靖国神社</a>
-</h2>
-<p>继日本首相等供奉祭品后，日本国会跨党派议员团体约90名议员周五（4月22日）集体参拜靖国神社，再遭中韩批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
