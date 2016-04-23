@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160423_shakespear_anniversary" target="bbc-mirror">纪念莎翁辞世400周年  英国推出两场盛大活动</a>
+</h2>
+<p>奥巴马前往助兴。在莎士比亚故乡举办的一场晚会内容还将包括嘻哈、蓝调、爵士等，据称这些音乐作品都受到过莎士比亚戏剧作品的影响。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_investor_manchester" target="bbc-mirror">英国建北方经济引擎 中国投资涌向曼城</a>
 </h2>
 <p>在英国财政大臣奥斯本倡导的“北方经济引擎”计划刺激下，中国投资人正沿着M6高速公路涌向曼城。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">研究：人为何在新地方第一夜睡得不踏实？</a>
-</h2>
-<p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160422_human_sleep_brain" target="bbc-mirror">“人在新地方睡眠时一半大脑保持警惕”</a>
 </h2>
 <p>研究发现，人在不熟悉的环境睡眠的时候，大脑只有一半能够休息好，另一半处在警惕状态。</p>
 <p>
