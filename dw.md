@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IbSk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">西方外交官探望倪玉兰被阻</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美联社，周六（4月23日）下午，5名西方外交官来到倪玉兰在北京的出租房看望她。倪玉兰介绍说，来看望她的是来自欧盟、德国、 加拿大、 法国和瑞士的外交官。但是6名中国便衣警察拦住他们不让进屋，其中一人还"口吐脏字"侮辱这些外交官。</p>
+<p>
+一位不愿透露姓名的西方外交官说，"我们此行释放的信息明确：请不要骚扰这位女士。"</p>
+<p>
+德国驻华使馆证实曾试图与倪玉兰进行接触，但是没有透露更多细节。此前，中国政府禁止倪玉兰前往美国，参加3月29日美国国务卿克里主持的"国际妇女勇气奖"的颁奖仪式。克里在颁奖仪式上发表讲话，赞扬倪玉兰勇敢地致力于维护中国公民的权利，并表示，倪玉兰"为此付出了沉重的代价。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19210250/15868376" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15868376_404,00.jpg" alt="Ni Yulan" title="中国知名维权人士倪玉兰为维权付出沉重代价"></a>
+<p>中国知名维权人士倪玉兰为维权付出沉重代价</p>
+</div> <p>
+<b>处境引起关注</b></p>
+<p>
+德新社指出，德国驻华使馆多年来一直关注着倪玉兰的处境。就在几天前，德国大使馆还致函中国外交部，要求对这位维权人士实施的新的打压行为做出解释，但是至今未得到回复。</p>
+<p>
+倪玉兰通过电话告诉美联社记者，自从她被授予美国国际妇女勇气奖之后，从4月13日开始便被公安局和派出所的警察囚禁在她的出租屋，禁止她外出。并限令她在4月30日之前搬离现在的出租屋。周六5名西方外交官前来看望她时，她的丈夫出去迎接，但是警察不让他们进屋。她说，"他们给我买来了食品，我非常感谢五位外交官来看望我，给我带来了这么多的温暖、爱心、祝福！"</p>
+<p>
+<b>维权受到奖励</b></p>
+<p>
+多年来致力于反抗当局强拆迁行为的维权人士倪玉兰近期荣获美国国际妇女勇气奖。她说，由于当局拒绝为其发放新的护照，她无法在上月底前往华盛顿参加颁奖仪式。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19210250/15622520" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15622520_404,00.jpg" alt="China Menschenrechte Peking Polizisten unterdrücken Rufe nach Jasmin-Protesten" title="中国维权人士不断受到警方监控"></a>
+<p>中国维权人士不断受到警方监控</p>
+</div>
+<p>倪玉兰此前因帮助遭遇强迫拆迁的民众维护权利而知名。根据路透社消息，2002年4月，倪玉兰因拍摄北京西城区新街口大四条55号强拆现场，而被警察拉到新街口派出所殴打，导致身体受伤。同年11月，西城区法院以"妨害公务罪"判处其有期徒刑一年，并吊销其律师资格。据称，倪玉兰在狱中伤势没有得到救治，从而落下终身残废，双腿无法行走。</p>
+<p>
+2011年12月，荷兰政府宣布授予倪玉兰2011年人权捍卫者郁金香奖。该奖旨在奖励那些为捍卫和促进他人权利而表现出罕见勇气的人。</p>
+<p>
+倪玉兰当时由于身在狱中无法领奖，她的女儿董璇也在1月被警方禁止前往领取总值10万欧元的奖金。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IbOW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚对中国廉价钢铁实施惩罚性关税</a>
 </h2>
 <p>
@@ -758,33 +805,6 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息</i><i>!</i></p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IaY3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流行乐坛巨星“王子”陨落</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对于世界乐坛而言，这是一个沉重打击：在20世纪乐坛留下一笔重彩的Prince（"王子"）周四（4月21日）在明尼苏达州去世了。</p>
-<p>
-他本名普林斯·罗杰·尼尔森（Prince Rogers Nelson），而人们一般称他为"王子"。他1958年6月7日出生于美国明尼苏达州，80年代走红美国流行乐坛。其音乐融合了摇滚、说唱、蓝调、嘻哈、爵士、流行等元素，风格多变、跨度很大，不少作品曾问鼎歌曲排行榜。除了7项格莱美大奖、32项格莱美提名外，他还曾在1985年获得奥斯卡、2007年受颁金球奖。2004年，他被列入了"摇滚名人堂"（Rock and Roll Hall of Fame）。在世界范围内，他共卖出了超过1亿张唱片。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19206735/19206714" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19206714_404,00.jpg" alt="USA Sänger Prince im Apollo Theater in New York"></a>
-
-</div> <p>
-据法新社援引Prince的经纪人证实，这位一代巨星周四死于家中。"我非常难过地证实，传奇的、时代符号一般的表演者普林斯·罗杰·尼尔森今天早晨死于他在佩兹利公园的住所。"死因尚且没有公布。</p>
-<p>
-对于Prince的死讯，明星、粉丝纷纷在推特等社交媒体上表达了惋惜与震惊。小贾（Justin Timberlake）写道："天哪，这不可能是真的。"篮球明星奥尼尔（Shaquille O'Neal）说："Prince，一路走好，又一位偶像太早陨落了。""水果姐"凯蒂·佩里（Katy Perry）则惋惜道，"世界失去了很多魔力……Prince，谢谢你给了我们那么多"。</p>
-<p>
-在中国社交媒体微博上，Prince的乐迷、粉丝也纷纷点起蜡烛、寄托哀思。一位网友写道："你的作品刺激了我对音乐的狂热，重塑了我对音乐的定义，你的每一个音符都敲在我心弦上--我想这是我能给一位最伟大艺术家最好的恭维和悼词"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
