@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IZAK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国经济界腐败案件有所减少</a>
+</h2>
+<p>
+<p>
+国际足协这样作过，西门子也这样做过。载重车辆制造商MAN不是例外，工业服务商Ferrostaal同样不是例外。这些企业和机构都曾经通过"小意思"获取过好处和订单。戴姆勒曾建立过小金库，而大众集团则用金钱和美女让工会成员就范。这样的例子不胜枚举，还可以罗列很多。</p>
+<p>
+<b>德国企业中腐败案例有所减少</b></p>
+<p>
+直到2002年，行贿用的款项在德国甚至可以用来抵税，好在现在行贿要被追究刑责了。近年为遏制腐败付出的诸多努力已经初见成效了。最近两年，被发现有严重欺骗或腐败行为的企业已降至企业总数的七分之一。而2014年，发案比例还占四分之一。不过，全球总体情况还是要比德国好一些：全球范围内，有腐败行为的企业占八分之一，当然不同国家的情况也大不一样。斯洛伐克，土耳其以及印度尼西亚企业几乎不存在腐败问题，而乌克兰一半的企业都卷入了欺骗和行贿行为。肯尼亚企业的发案率是36%，南非则是26%。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19201420/19198394" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19198394_401,00.png" alt="Infografik Aufträge gegen Geschenke und Geld Deutsch" title="馈赠礼物和现金能换来订单吗？各国经理这样回答"></a>
+<p>馈赠礼物和现金能换来订单吗？各国经理这样回答</p>
+</div> <p>
+以上数据来自安永会计事务所的一项调研报告。安永对62个国家的2800家企业展开了问卷调查。至于德国的腐败发生率为什么会高于国际平均水平，尚无法做出权威的解释，既有可能是德国企业的腐败行为依然猖獗，也有可能是德国的监管机制健全，腐败行为被发现的概率较高。</p>
+<p>
+<b>经理人员如何看待腐败？</b></p>
+<p>
+德国人在自我评估时认为自己并不是很腐败，这也说明德国的守法经营机制比较健全。安永公司的斯蒂凡·海斯内尔（Stefan Heißner)证实，"过去几起较大的腐败案件被曝光之后，很多企业都提高了对守法经营的重视程度，并制定了相关的规章制度。"只有6%的经理人员认为，行贿受贿和腐败在德国仍然是普遍现象。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19201420/19198316" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19198316_401,00.png" alt="Infografik Weltweite Verbreitung von Korruption und Bestechung Deutsch" title="经理眼中各国腐败普遍程度"></a>
+<p>经理眼中各国腐败普遍程度</p>
+</div> <p>
+相比之下，全球范围内，大约39%，也就是三分之二强的经理人员认为在他们的国家，使用非法手段是非常常见的。其中最严重的是巴西，90%的经理人员认为腐败已经是企业日常生活的一部分，乌克兰的比例是88%，泰国和尼日利亚的这一比例都是86%。</p>
+<p>
+斯堪的纳维亚半岛以及沙特阿拉伯的高级经管人员则对本国企业的廉洁度非常满意。</p>
+<p>
+<b>守法经营：有相关规定，但没有相应惩罚？</b></p>
+<p>
+安永公司的调研指出，目前德国大约98%的企业都制定了反行贿受贿以及反腐败的规章制度，这一点值得称道，因为全球范围内这一比例仅为84%。海斯内尔指出，但是对腐败问题的惩戒还不够严格。只有68%的经理担心一旦违反规定会受到惩罚，这一比例比两年前还要低。全球范围内，75%的经理认为如果他们使用非法手段就会受到相应的处罚。</p>
+<p>
+如此多的经理人员是非观念淡薄，恰恰说明完善处罚制度的重要性。海斯内尔说："守法经营条例的价值在于，即使是在经营遇到困难的时候，仍然能做到不使用违法手段。"德国五分之一的经理会为了避免企业亏损，为对方支付娱乐费或者馈赠礼品。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19201420/19198701" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19198701_401,00.png" alt="Infografik Bestechung Korruption Umfrage Deutsch" title="诚信守法是否会使企业吃亏？"></a>
+<p>诚信守法是否会使企业吃亏？</p>
+</div> <p>
+海斯内尔认为，这一点足以引起警觉。在英国，芬兰，意大利和以色列，没有一个经理认为，建立守法经营的规章制度会使自家企业的竞争力受到影响。而在沙特阿拉伯，认为守法经营会对企业产生负面影响的经理人员比例高达38%。</p>
+<p>
+<b>严刑厉法能够遏制腐败吗？</b></p>
+<p>
+法制观念淡薄？这一点全球范围内情况都不看好。在花钱或支付服务费用的方式促成自己生意方面，全球的普遍情况要比德国严重得多。在德国，五分之一的经理会采用上述手段，而全球的比例则为三分之一。</p>
+<p>
+德国比例较低的原因之一是，在德国行贿被发现的风险要大得多。三分之二的德国经管人员相信，德国司法机构会对行贿受贿以及腐败案件严厉追查，相关人员要被判刑。而全球范围内，只有三分之一的经理认为，腐败行为会带来严重后果。</p>
+<p>
+海斯内尔相信，在很多国家，被披露的腐败犯罪行为只是冰山一角，实际情况要严重得多。"尤其在那些司法制度健全的国家，经理人员也许会感到非常失望。"难道那些讲诚信的经理人员要自认倒霉吗？不是的，海斯内尔如是说。"行贿受贿和腐败永远都是一半双刃剑。初次之外，腐败也绝不能解决经营问题，只能是对企业缺乏创新精神的一种暂时补偿。"</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IXr2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人会共享汽车吗？</a>
 </h2>
 <p>
@@ -51,7 +111,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IaxO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平、王健林入选“全球最具影响力人物”</a>
 </h2>
@@ -119,7 +179,7 @@
 </div> 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件后续：默克尔承认说错话</a>
 </h2>
@@ -182,7 +242,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件再起波澜： 默克尔承认说错话</a>
 </h2>
@@ -760,82 +820,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZWT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众汽车与美国政府将达成和解</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)美国西海岸时间本周四(4月21日)上午8时，大众汽车将在旧金山出席一个听证会。这家欧洲最大的汽车厂商必须在听证会开始前，向美国联邦法官布莱耶(Charles Breyer)提交一份与美国国家环保局(EPA)达成的和解方案，从而消减"尾气门"丑闻造成的不利后果。否则，今年夏天美国当局就会启动对大众集团的诉讼，这将给这家老牌德国企业带来高昂的费用。</p>
-<p>
-而现在传出了大众与美国环保局实现庭外和解的消息。联邦法官布莱耶此前已经表示，他不会再次延长庭外和解期限--原先的期限是在3月底。如果此次的和解方案不能够令布莱耶法官感到满意，他有权下令禁止所有安装了尾气作弊软件的大众柴油车上路行驶。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19202793/19088544" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088544_401,00.jpg" alt="Volkswagen Abgasskandal Symbolbild" title="仅在美国市场，就有约60万辆大众柴油车的尾气数据通过软件作弊。"></a>
-<p>仅在美国市场，就有约60万辆大众柴油车的尾气数据通过软件作弊。</p>
-</div> 
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E9%9D%A2%E4%B8%B4%E6%96%B0%E7%83%A6%E6%81%BC/a-19171511" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"大众"面临新烦恼</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众柴油车尾气门事件溯源地美国首次有协议销售商起诉大众；德国多州环境部长起意取消对柴油车的税务优惠。
-(07.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E9%94%80%E6%AF%81%E8%AF%81%E6%8D%AE%E5%89%8D%E9%9B%87%E5%91%98%E7%A7%B0%E6%8B%92%E7%BB%9D%E5%8F%82%E4%B8%8E%E9%81%AD%E8%A7%A3%E9%9B%87/a-19117685" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众销毁证据？前雇员称拒绝参与遭解雇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众在美的一名前雇员称，在“尾气门”事件调查中，大众销毁证据、干扰司法，而他因拒绝参与遭到解雇。大众则宣称，此名雇员离开公司与“尾气门”事件无关。 (15.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B0%BE%E6%B0%94%E9%97%A8%E5%A4%A7%E4%BC%97%E7%BE%8E%E5%9B%BD%E6%80%BB%E8%A3%81%E8%BE%9E%E8%81%8C/a-19105968" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“尾气门”：大众美国总裁辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众“尾气门”还远远没有了结。如今，大众美国总裁霍恩（Michael Horn)宣布辞职，而对大众高层的指控仍然有效。 (10.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%A4%A7%E4%BC%97%E6%9C%AA%E6%96%99%E5%88%B0%E5%B0%BE%E6%B0%94%E9%97%A8%E4%BC%9A%E6%9B%9D%E5%85%89/a-19098912" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：大众未料到"尾气门"会曝光</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据多家媒体报道，大众集团以为向美国当局上缴罚款即可了结"尾气门"，并未料到该事件会被公布于众。 (07.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>高昂赔偿</b></p>
-<p>
-《世界报》称，根据目前达成的庭外和解方案，凡是驾驶装有作弊软件的大众车的美国车主，将能够得到约5000美元的赔偿金；此外，大众集团还必须出资对这些车辆进行改造。《世界报》还透露，美国市场上60万大众柴油车的具体改造方案，可能会和此前外界期待的有所不同。不过该报暂时没有掌握更为详细的信息。《世界报》还援引一名此案的知情人士称，此次大众与美国当局达成的庭外和解，暂时只是一份框架性文件，确立了今后几个月内的谈判方针；具体的和解方案还将继续完善。</p>
-<p>
-而路透社则援引其他消息人士称，此次初步和解方案的内容系大众回购约50万辆问题柴油车，具体包括捷达、高尔夫、奥迪A3等排量2.0升的柴油车型。3.0升排量的车型(保时捷等)暂不包括在内。路透社还称，对于将问题柴油车回售或维修的车主，大众汽车将给予现金补偿。回售车的车主，除了获得2015年9月排放丑闻曝光前其汽车估值的等值现金外，还将得到额外的现金补偿。</p>
-<p>
-路透社引述另一名消息人士估计，仅额外赔偿部分，大众集团就将支出至少10亿美元。</p>
-<p>
-大众集团、美国国家环保局、美国司法部暂时没有对相关的媒体报道予以置评。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
