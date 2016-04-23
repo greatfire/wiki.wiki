@@ -21,13 +21,13 @@
 </h2>
 <p>中国贵州警方侦破中国近年来单笔最大的一起电信诈骗案， 涉案金额等多方面都创下历史之最。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_eu_turkey_migrants" target="bbc-mirror">德国总理默克尔访问土耳其难民营</a>
 </h2>
 <p>德国总理默克尔等欧洲领导人访问土耳其南部的一个叙利亚难民营，以期推动欧盟和土耳其达成的移民协议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_northkorea_missile" target="bbc-mirror">“朝鲜发射一枚潜射疑似弹道导弹”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>呼吁英国退出欧盟的人士指责正在访问英国的美国总统奥巴马为英国政府站台，警告英国不要离开欧盟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_media" target="bbc-mirror">中国新闻广电总局公布就假新闻肃整媒体</a>
 </h2>
