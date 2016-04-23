@@ -45,7 +45,7 @@
 </h2>
 <p>正在访问英国的美国总统奥巴马表示，如果英国公投赞成离开欧盟，那么英国就要从头排队同美国签署贸易协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   八人丧生</a>
 </h2>
