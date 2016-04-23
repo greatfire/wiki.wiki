@@ -104,7 +104,7 @@
 </h2>
 <p>仅在中国推出半年的iBooks商店和iTunes电影服务意外被关停，可能预示着苹果与中国政府的良好关系生变。分析称中国将继续强化对外国科技公司的限制。                Gilles Sabrie for The New York Times                北京的一家苹果专卖店。iPhone手机在美国的销售势头放缓，苹果正在从中国寻求增长。                多年来，美国科技公司在中国获得的成功一直很有限。如果占取太多的市场份额，拥有太大的影响力，就会遭到北京的抵制。在很大程度上，苹果(Apple)是这种趋势的一个例外。然而，这家硅谷公司在中国提供的服务...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22prince/" target="nyt-mirror">美国流行音乐巨星“王子”逝世</a>
 </h2>
