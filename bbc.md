@@ -21,7 +21,7 @@
 </h2>
 <p>德国总理默克尔等欧洲领导人访问土耳其南部的一个叙利亚难民营，以期推动欧盟和土耳其达成的移民协议。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_northkorea_missile" target="bbc-mirror">“朝鲜发射一枚潜射疑似弹道导弹”</a>
 </h2>
