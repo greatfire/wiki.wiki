@@ -45,7 +45,7 @@
 </h2>
 <p>德国总理默克尔等欧洲领导人访问土耳其南部的一个叙利亚难民营，以期推动欧盟和土耳其达成的移民协议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_northkorea_missile" target="bbc-mirror">“朝鲜发射一枚潜射疑似弹道导弹”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>呼吁英国退出欧盟的人士指责正在访问英国的美国总统奥巴马为英国政府站台，警告英国不要离开欧盟。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_media" target="bbc-mirror">中国新闻广电总局公布就假新闻肃整媒体</a>
 </h2>
