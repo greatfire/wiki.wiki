@@ -17,6 +17,110 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IXr2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人会共享汽车吗？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）近日，德国戴姆勒旗下的汽车共享服务品牌"即行car2go" 在重庆正式上线。这座中国西南部的城市拥有3000万人口，是全球最大的城市之一，但是它对德国人来说还较为陌生。戴姆勒"即行car2go"项目负责人克普勒（Roland Keppler）强调："重庆是一座拥有开放、创新文化的城市。人们可不能小看这一点：重庆市长很支持我们，例如在停车规定方面。"</p>
+<p>
+这一点也是"即行car2go" 管理层将重庆选为其亚洲首站的主要原因之一。即行car2go项目在重庆市中心投放400辆smart，用户可以在规定区域内取车和还车，就像其他29个拥有car2go服务的欧美城市一样：汽车按照使用时间和车程计费，用户通过智能手机订车。</p>
+<p>
+<b>有待适应</b></p>
+<p>
+对许多中国人而言，这项服务尚有待适应。一位重庆的生意人看着这些蓝白色smart中的一辆说："老实说，在我成为客户之前，还要弄清不少具体的使用问题。"他举例说："如果车坏了，怎么办？或者不小心开得太远，怎么办？这些问题不搞明白，这项服务对我来说就没什么用。"</p>
+<p>
+<b>地位高于一切的中国</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19196380/16032290" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16032290_404,00.jpg" alt="Carsharing in Amsterdam Niederlande" title="在不少欧洲城市，汽车共享服务已较为成熟"></a>
+<p>在不少欧洲城市，汽车共享服务已较为成熟</p>
+</div>
+<p>潜在用户的即兴反应显示，"即行car2go"在世界上最大国家大获成功之前，德国汽车共享服务的市场主导者还有不少东西要向中国用户解释。虽然在北京已有中国公司提供类似的汽车共享服务，但是和完全陌生的人共用汽车一类的东西，在重视社会地位的中国仍是一种全新的体验。</p>
+<p>
+共享经济专家如中国市场研究集团的分析师罗伊（James Roy）称中国是一个人与人之间信任水平较低的社会。这一点会带来一些问题："汽车共享尚未在中国真正扎根。一个世界各地都会有的问题在中国将会尤其严重：人们不会特别善待共用的汽车。"</p>
+<p>
+<b>试点城市--重庆</b></p>
+<p>
+"即行car2go"项目负责人克普勒认为这些顾虑是多余的。他强调中国的"即行car2go"是一个试验项目。他和他的团队可以骄傲地宣布，这一试验已开始进行，"对我们来说关键的问题是：我们以后是否能鼓励顾客使用和驾驶我们的商品？现在的主要任务是积累经验，弄清中国是否适合作我们的市场。如果不做试验，将无从而知。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IaxO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平、王健林入选“全球最具影响力人物”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）大连万达集团董事长、中国首富王健林作为中国企业家的代表入选名人榜的"巨人"（Titans）类别。王健林的企业帝国跨地产、影视娱乐、体育、医疗诸多行业，他与中国的政治精英也有密切的联系。万达集团在全球的资本扩张，如收购美国传奇影业、马德里竞技足球俱乐部等举动，引起国际媒体的广泛关注。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/18972785" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18972785_401,00.jpg" alt="China Wang Jianlin Wanda Group übernimmt US-Firma Legendary Entertainment" title="王健林"></a>
+<p>王健林</p>
+</div> <p>
+入选"巨人"系列的还有苹果CEO库克、Facebook创始人扎克伯格和华裔妻子Priscilla Chan等。</p>
+<p>
+中国国家主席习近平被列入"领袖"系列。为《时代》撰写其介绍的哈佛大学教授麦克法夸尔（Roderick MacFarquhar）称习近平是毛泽东以来中国最有权力的领导人。他不仅集党政军权于一身，而且是经济、国家安全等多个决策机构领导。他推动反腐运动深得民心，但同时限制言论和新闻自由、压制公民社会。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/19157024" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19157024_401,00.jpg" alt="Nuklear-Gipfel in Washington" title="习近平"></a>
+<p>习近平</p>
+</div> <p>
+同时入选"领袖"系列的还有即将上任台湾总统的蔡英文。介绍文字称，蔡英文代表台湾2300万民众，他们中的大多数对中国大陆的态度是既不反对也不支持。与中国领导人不同的是，蔡英文是台湾选民选出来的，这证明民主在一个中国人的社会里是能够和平实现的。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/19178723" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19178723_401,00.jpg" alt="Symbolbild Taiwan Präsidentin Tsai Ing-wen" title="蔡英文"></a>
+<p>蔡英文</p>
+</div> <p>
+亚洲基础设施投资银行行长金立群也跻身同一系列。诺贝尔经济学奖得主，著名经济学家约瑟夫·斯蒂格利茨（Joseph E. Stiglitz）认为，亚投行体现了新兴经济体不断增长的实力和影响，正在改变全球地缘经济和政治的版图。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/18985113" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18985113_401,00.jpg" alt="China AIIB Entwicklungsbank Jin Liqun" title="金立群"></a>
+<p>金立群</p>
+</div> <p>
+同时进入"全球最具影响力"百人榜的领袖人物还包括德国总理默克尔、美国现任总统奥巴马及总统竞选人特朗普、克林顿、俄罗斯总统普京、朝鲜领导人金正恩等。</p>
+<p>
+入选"偶像"（Icons）系列的唯一中国面孔是诺贝尔医学奖得主、研制出新型抗疟疾药用成分-青蒿素的屠呦呦。世界卫生组织将青蒿素列为抗疟疾的标准用药。美国疾病防控中心主任弗里顿（Tom Frieden）指出，屠呦呦是世界上少数几个拯救了数百万生命的人之一。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/18761804" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18761804_401,00.jpg" alt="Tu Youyou ARCHIV" title="屠呦呦"></a>
+<p>屠呦呦</p>
+</div> <p>
+"偶像"系列的入选名人还有，英国流行歌后阿黛尔（Adele）、好莱坞男星迪卡普里奥（Leonardo DiCaprio）、田径飞人博尔特（Usain Bolt）等。</p>
+<p>
+在"艺术家"一栏中，中国时装设计师郭培榜上有名。郭培在中国早已颇有名气，而进入国际时装界的视线，是去年她为美国流行歌手蕾哈娜(Rihanna)设计的一款华丽礼服惊艳纽约大都会艺术博物馆慈善舞会。郭培的作品被认为展示了中国服饰独特的技巧和工艺。今年春夏巴黎高级定制时装周品牌秀最后一天，郭培的"庭院"主题作品为其压轴。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/19208085" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19208085_401,00.jpg" alt="Paris 2016 Spring/Summer Haute Couture - Guo Pei " title="郭培"></a>
+<p>郭培</p>
+</div> 
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件后续：默克尔承认说错话</a>
 </h2>
 <p>
@@ -41,7 +145,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbBk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尾气门事件 德国车企将召回63万辆汽车</a>
 </h2>
@@ -732,114 +836,6 @@ rechts
 大众集团、美国国家环保局、美国司法部暂时没有对相关的媒体报道予以置评。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZWw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平的新头衔：军委联指总指挥</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新华社报道称，这是习主席首次以"军委联指总指挥"的身份出现在公众视野，也是"军委联合作战指挥中心"这一机构首次披露。报道称，"联合作战指挥体系"是军队改革的"热词"。</p>
-<p>
-多家中国媒体援引微信公号"学习小组"的文章，对习近平周三（4月20日）视察联指中心的报道进行剖析。从习近平"向军委和战区两级联指中心全体指战员致以诚挚问候"中分析说："没错，联指中心分两级，一个军委层面，一个战区层面。"从习近平"通过视频了解５个战区联指中心有关情况"中分析说："没错，军委和战区两级联指中心，可以通过视频直接对话。"</p>
-<p>
-新华社援引习近平2013年一次"重要会议"上的讲话，称"要把领导指挥体制作为重点"，"联合作战指挥体制是重中之重"，"现代战争需要高效指挥体制"。</p>
-<p>
-报道还写道："回顾世界军事史，军兵种由单一走向多样、由独立走向合成是必然的发展趋势。"</p>
-<p>
-习近平在讲话中要求"紧跟世界新军事革命潮流"，"努力构建适应打赢信息化战争的联合作战指挥体系" ，该机构应"绝对忠诚、善谋打仗、指挥高效、敢打必胜"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202822/18691203" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18691203_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie " title="习近平在去年9月的阅兵式上"></a>
-<p>习近平在去年9月的阅兵式上</p>
-</div> 
-<p>
-<b>为何又添新头衔？</b></p>
-<p>
-美联社报道称，联指中心位于北京西郊地下，受中央军委直接领导。任军委主席的习近平领导下的230万中国人民解放军是世界上最大规模的常备武装力量。</p>
-<p>
-在新头衔之前，习近平已身兼7个领导小组负责人，分别是国家安全委员会主席、中央全面深化改革领导小组组长、中央军委深化国防和军队改革领导小组组长、中央网络安全和信息化小组组长、中央外事国家安全工作领导小组组长、中央对台工作领导小组组长，以及中央财经领导小组组长。</p>
-<p>
-在习近平领导下，中国军队将七大军区改为五大战区。他下令裁军30万，并将重点从地面部队进一步转向海军、空军和导弹部队。</p>
-<p>
-除战区和人事改革外，习近平频繁高调访问军事基地，并于去年9月出席大规模的阅兵式。</p>
-<p>
-美联社分析认为，习近平周三身着迷彩服视察，凸显其更直接参与军队事务。作为军委主席，他通常与前任一样身着绿色中山装。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19202822/19028838" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19028838_401,00.jpg" alt="China Präsident Xi Jinping übergibt Flaggen an Parteimitglieder" title="今年年初习近平在战区授旗仪式上"></a>
-<p>今年年初习近平在战区授旗仪式上</p>
-</div> 
-<p>
-上海政法学院军事问题专家倪乐雄向美联社分析说，习近平选择身着迷彩服意味着，他不但控制着军队，而且是绝对控制，在战时，他将亲自指挥。</p>
-<p>
-设于香港的《汉和防务评论》总编辑平可夫向美联社分析说，习近平的新头衔和视察联指中心，其意义更多在于"政治"而非"军事"，并不意味着习近平将掌管军队的日常事务。他分析说，在中国历史上，政治权力总是建立在掌控军队的基础之上，习近平此次视察即是向潜在政敌显示，他强硬且权力在手。</p>
-<p>
-此外，习近平的新头衔和装束亦可能是向美、日、菲律宾和台湾等对手发出信号。倪乐雄认为，战斗装束不单是显示习近平对军队的掌控，也显示中国在必要时不惜一战。特别在南中国海问题上，不会让步。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息!</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IZUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟即将达成难民分配份额</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧洲有序接收叙利亚难民计划即将正式开始。据德新社周四（4月21日）消息，欧洲收留难民的筹备工作已近尾声，各国就难民分配份额达成了一致。根据这项暂定为4个月的计划，每月土耳其将向欧盟国家总共输送1100名难民，这样，德国每月将接收100名叙利亚难民，法国148名，意大利118名，挪威最多，218名。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A8%E5%BE%B7%E5%8F%99%E5%88%A9%E4%BA%9A%E4%BA%BA%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%96%B0%E9%9A%BE%E6%B0%91/a-19176234" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在德叙利亚人如何看待新难民？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新一项调查的结果对此作此解答。在德叙利亚人受访时表达了自己的担心和期望。在一些问题上，他们居然和大多数德国人的态度惊人的一致。 (09.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E5%85%B6%E9%A1%BF%E8%AD%A6%E6%96%B9%E5%9C%A8%E8%BE%B9%E7%95%8C%E5%AF%B9%E9%9A%BE%E6%B0%91%E6%96%BD%E6%94%BE%E5%82%AC%E6%B3%AA%E5%BC%B9/a-19184392" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马其顿警方在边界对难民施放催泪弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马其顿警方再次对一群试图从希腊伊多梅尼边界进入该国的难民使用了催泪弹。伊多梅尼边界上目前滞留着1.1万难民。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%AE%A1%E5%88%92%E5%88%B6%E5%AE%9A%E7%BB%9F%E4%B8%80%E9%81%BF%E9%9A%BE%E6%B3%95/a-19170990" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟计划制定统一避难法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>现有建议难以解决难民危机。鉴于此，欧委会计划继续集思广益，制定欧盟统一避难法。问题是，如何制定，何时完成？
-(07.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-但4个月过后出现怎样的情形目前还没有做出进一步的澄清。欧盟、土耳其签署的难民协议规定了难民的上限，即最多从土耳其向欧洲输送72000名叙利亚难民。</p>
-<p>
-欧盟同土耳其之间于今年3月20日就难民事宜签署的新协议是目前迁移难民的法律基础。欧土难民协议规定，希腊向土耳其遣返几乎全部非法入境的难民，其中叙利亚难民的数量，也是土耳其通过合法渠道向欧盟输送叙利亚难民数量。这份欧土难民协议是在荷兰作为欧盟轮值主席国期间产生，它依赖的基础是去年夏天各欧洲国家做出承诺的数字。</p>
-<p>
-从欧盟圈传出消息，新的难民分配份额仅受到波兰、斯洛伐克和捷克的反对。新的份额规定下，这3个国家每月总共需要收留84名叙利亚难民。匈牙利则不参加新的分配规定，原因是布达佩斯去年夏季没有做出任何接收难民的承诺。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
