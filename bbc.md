@@ -45,7 +45,7 @@
 </h2>
 <p>中国国家新闻出版广电总局发出通报，公布15家媒体发布虚假失实报道的查处情况。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_jiangsu_chemical_explosion" target="bbc-mirror">江苏靖江化工仓库爆炸大火被扑灭</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>奥巴马前往助兴。在莎士比亚故乡举办的一场晚会内容还将包括嘻哈、蓝调、爵士等，据称这些音乐作品都受到过莎士比亚戏剧作品的影响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_investor_manchester" target="bbc-mirror">英国建北方经济引擎 中国投资涌向曼城</a>
 </h2>
