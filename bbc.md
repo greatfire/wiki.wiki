@@ -33,7 +33,7 @@
 </h2>
 <p>孟加拉警方说，西迪克教授之死与此前疑似伊斯兰极端分子杀害世俗博客作者、无神论者的案件相似。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_germany_ttip_protest" target="bbc-mirror">德国民众游行抗议跨大西洋贸易协议</a>
 </h2>
