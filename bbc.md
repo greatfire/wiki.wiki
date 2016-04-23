@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_china_north_korea" target="bbc-mirror">中国否认向朝鲜边界派遣重兵</a>
+</h2>
+<p>《环球时报》英文网站说，中国国防部周五（4月22日）否认向中朝边界地区派遣大量军队的报道。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_bangladeshi_death" target="bbc-mirror">孟加拉教授被疑似伊斯兰极端者砍死</a>
 </h2>
 <p>孟加拉警方说，西迪克教授之死与此前疑似伊斯兰极端分子杀害世俗博客作者、无神论者的案件相似。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_trump_change_image" target="bbc-mirror">美国大选：共和党参选人特朗普“承诺改变形象”</a>
 </h2>
 <p>2016美国总统大选共和党提名参选人唐纳德·特朗普在与该党领袖的一次内部会议上通过助理承诺会改变自己的形象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_beijing_tample_robot_monk" target="bbc-mirror">认识北京呆萌机器僧人“贤二”</a>
-</h2>
-<p>北京龙泉寺近日推出一个名为“贤二”的机器僧人，其凭借呆萌的外表迅速走红网络。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
