@@ -173,7 +173,7 @@
 海斯内尔相信，在很多国家，被披露的腐败犯罪行为只是冰山一角，实际情况要严重得多。"尤其在那些司法制度健全的国家，经理人员也许会感到非常失望。"难道那些讲诚信的经理人员要自认倒霉吗？不是的，海斯内尔如是说。"行贿受贿和腐败永远都是一半双刃剑。初次之外，腐败也绝不能解决经营问题，只能是对企业缺乏创新精神的一种暂时补偿。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IXr2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人会共享汽车吗？</a>
 </h2>
@@ -209,7 +209,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IaxO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平、王健林入选“全球最具影响力人物”</a>
 </h2>
