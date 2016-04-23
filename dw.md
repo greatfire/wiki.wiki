@@ -87,7 +87,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbIc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国15家媒体因"造假"遭查办</a>
 </h2>
@@ -739,7 +739,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IacE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界反兴奋剂机构叫停驻中国实验室</a>
 </h2>
