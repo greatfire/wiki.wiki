@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_media" target="bbc-mirror">中国新闻广电总局公布就假新闻肃整媒体</a>
+</h2>
+<p>中国国家新闻出版广电总局发出通报，公布15家媒体发布虚假失实报道的查处情况。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_jiangsu_chemical_explosion" target="bbc-mirror">江苏靖江化工仓库爆炸大火被扑灭</a>
 </h2>
 <p>发生在江苏省靖江市的化工仓库爆炸引发的大火在事发16小时之后于周六被扑灭，但目前仍没有伤亡情况报告。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>奥巴马前往助兴。在莎士比亚故乡举办的一场晚会内容还将包括嘻哈、蓝调、爵士等，据称这些音乐作品都受到过莎士比亚戏剧作品的影响。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_investor_manchester" target="bbc-mirror">英国建北方经济引擎 中国投资涌向曼城</a>
 </h2>
@@ -74,6 +80,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_usa_climate_paris_agreement" target="bbc-mirror">中国和美国承诺年内核准巴黎气候协议</a>
 </h2>
 <p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_us_uk_special_relationship" target="bbc-mirror">国际纵横：英美特殊关系还能维持多久？</a>
+</h2>
+<p>华盛顿相信如果英国脱离欧盟将会削弱其大西洋盟友的势力，英美的特殊关系正在经历考验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_japan_shrine_yasukuni_protests" target="bbc-mirror">日本约90名国会议员集体参拜靖国神社</a>
 </h2>
 <p>继日本首相等供奉祭品后，日本国会跨党派议员团体约90名议员周五（4月22日）集体参拜靖国神社，再遭中韩批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160422_press_review" target="bbc-mirror">英媒：中国北京房租全球最贵</a>
-</h2>
-<p>一项针对全球15个城市的调查发现，北京的租房成本是最难以负担的，平均价格是市民平均收入的1.2倍以上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_2016_why_so_many_deaths" target="bbc-mirror">为什么这么多国际名人在2016年去世？</a>
-</h2>
-<p>2016年刚刚过了还不到四个月，就已经有不少国际名人去世。很多人都在质疑名人逝世潮会不会成了新常态？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
