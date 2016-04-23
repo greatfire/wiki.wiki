@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_bangladeshi_death" target="bbc-mirror">孟加拉教授被疑似伊斯兰极端者砍死</a>
+</h2>
+<p>孟加拉警方说，西迪克教授之死与此前疑似伊斯兰极端分子杀害世俗博客作者、无神论者的案件相似。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_germany_ttip_protest" target="bbc-mirror">德国民众游行抗议跨大西洋贸易协议</a>
 </h2>
 <p>成千上万民众在德国汉诺威示威游行，抗议跨大西洋贸易及投资伙伴协议（TTIP）草案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_" target="bbc-mirror">中国贵州侦破单笔上亿元电信诈骗案</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>联社发布消息称，朝鲜周六（4月23日）发射一枚疑似是潜射弹道导弹的飞行物。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_uk_us_obama" target="bbc-mirror">奥巴马促英国不要退出欧盟遭反弹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_beijing_tample_robot_monk" target="bbc-mirror">认识北京呆萌机器僧人“贤二”</a>
 </h2>
 <p>北京龙泉寺近日推出一个名为“贤二”的机器僧人，其凭借呆萌的外表迅速走红网络。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160422_un_parisclimatedeal" target="bbc-mirror">联合国开始正式签署《巴黎气候协议》</a>
-</h2>
-<p>在世界关注下，约170国代表在纽约联合国总部周五（4月22日）陆续签署《巴黎气候协议》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
