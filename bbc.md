@@ -45,7 +45,7 @@
 </h2>
 <p>中国贵州警方侦破中国近年来单笔最大的一起电信诈骗案， 涉案金额等多方面都创下历史之最。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_eu_turkey_migrants" target="bbc-mirror">德国总理默克尔访问土耳其难民营</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>联社发布消息称，朝鲜周六（4月23日）发射一枚疑似是潜射弹道导弹的飞行物。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_uk_us_obama" target="bbc-mirror">奥巴马促英国不要退出欧盟遭反弹</a>
 </h2>
