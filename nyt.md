@@ -122,7 +122,7 @@
 </h2>
 <p>雨枫书馆是大陆少有的几家面向女性的书店之一，现已成为寻求精神满足的职业女性的港湾。她们在这里交流家庭和事业，讨论女权主张，寻找生活的方向和内心的力量。                Gilles Sabrie for The New York Times                本月，雨枫书馆的创始人许春宇在北京。从两年前开业以来，雨枫书馆已经成了寻求精神满足的职业女性的港湾，是她们交流和经营家庭及事业有关的建议的地方。                                    Gilles Sabrie for The New York Times             ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21chinaclassical/" target="nyt-mirror">古典音乐在中国陷入“成长的烦恼”</a>
 </h2>
