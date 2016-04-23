@@ -21,7 +21,7 @@
 </h2>
 <p>呼吁英国退出欧盟的人士指责正在访问英国的美国总统奥巴马为英国政府站台，警告英国不要离开欧盟。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_jiangsu_chemical_explosion" target="bbc-mirror">江苏靖江化工仓库爆炸大火被扑灭</a>
 </h2>
