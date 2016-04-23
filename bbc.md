@@ -45,7 +45,7 @@
 </h2>
 <p>印尼拒绝了中国的请求，决定不把四名在印尼关押的维吾尔人遣返中国，以换取中国向印尼遣返一名印尼逃犯。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_usa_climate_paris_agreement" target="bbc-mirror">中国和美国承诺年内核准巴黎气候协议</a>
 </h2>
