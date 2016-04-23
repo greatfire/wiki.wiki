@@ -21,7 +21,7 @@
 </h2>
 <p>呼吁英国退出欧盟的人士指责正在访问英国的美国总统奥巴马为英国政府站台，警告英国不要离开欧盟。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_media" target="bbc-mirror">中国新闻广电总局公布就假新闻肃整媒体</a>
 </h2>
