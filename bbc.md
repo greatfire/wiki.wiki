@@ -57,7 +57,7 @@
 </h2>
 <p>2016美国总统大选共和党提名参选人唐纳德·特朗普在与该党领袖的一次内部会议上通过助理承诺会改变自己的形象。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_beijing_tample_robot_monk" target="bbc-mirror">认识北京呆萌机器僧人“贤二”</a>
 </h2>
