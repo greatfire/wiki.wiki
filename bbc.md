@@ -57,13 +57,13 @@
 </h2>
 <p>2016美国总统大选共和党提名参选人唐纳德·特朗普在与该党领袖的一次内部会议上通过助理承诺会改变自己的形象。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160422_vid_beijing_tample_robot_monk" target="bbc-mirror">认识北京呆萌机器僧人“贤二”</a>
 </h2>
 <p>北京龙泉寺近日推出一个名为“贤二”的机器僧人，其凭借呆萌的外表迅速走红网络。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160422_un_parisclimatedeal" target="bbc-mirror">联合国开始正式签署《巴黎气候协议》</a>
 </h2>
