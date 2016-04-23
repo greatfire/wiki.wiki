@@ -63,7 +63,7 @@
 </h2>
 <p>发生在江苏省靖江市的化工仓库爆炸引发的大火在事发16小时之后于周六被扑灭，但目前仍没有伤亡情况报告。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160423_shakespear_anniversary" target="bbc-mirror">纪念莎翁辞世400周年  英国推出两场盛大活动</a>
 </h2>
