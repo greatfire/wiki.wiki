@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_uk_students_visa_curtailment" target="bbc-mirror">英国内政部每年缩短三万余学生签证惹争议</a>
+</h2>
+<p>BBC获取的数据显示，过去三年英国内政部每年缩短超过三万名非欧盟学生的签证，遭到学生组织的批评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_china_north_korea" target="bbc-mirror">中国否认向朝鲜边界派遣重兵</a>
 </h2>
 <p>《环球时报》英文网站说，中国国防部周五（4月22日）否认向中朝边界地区派遣大量军队的报道。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_time_tsaiingwen" target="bbc-mirror">台湾候任总统蔡英文当选“2016时代百人”</a>
 </h2>
 <p>美国《时代杂志》公布2016全球最具影响力百大人物，台湾候任总统蔡英文当选为其中一员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_trump_change_image" target="bbc-mirror">美国大选：共和党参选人特朗普“承诺改变形象”</a>
-</h2>
-<p>2016美国总统大选共和党提名参选人唐纳德·特朗普在与该党领袖的一次内部会议上通过助理承诺会改变自己的形象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
