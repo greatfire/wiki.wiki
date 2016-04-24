@@ -21,7 +21,7 @@
 </h2>
 <p>右翼反移民的政党“自由党”候选人很可能没有获得50%以上的选票，奥地利将进入第二轮总统选举投票。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_china_asean_southsea" target="bbc-mirror">中国称与东南亚三国达成南海共识</a>
 </h2>
