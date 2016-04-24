@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马称，朝鲜仍在继续其“挑衅行为”，希望中国能加大施加压力。此前，朝鲜证实试验潜艇发射导弹“大获成功”。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_india_jugdes_number_warning" target="bbc-mirror">印度法官人数不足 积压案件堆积如山</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>阳光动力号继续环球飞行，从夏威夷起飞后，横越太平洋抵达美国加州。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_northkorea_rockets" target="bbc-mirror">“朝鲜在非军事区以北部属多管火箭”</a>
 </h2>
