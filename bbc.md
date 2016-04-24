@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜称最高领导人金正恩满意最新一次潜射弹道导弹试射，外相李洙墉则公开列出朝鲜停止核试验的条件。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_uk_students_visa_curtailment" target="bbc-mirror">英国内政部每年缩短三万余学生签证惹争议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国贵州警方侦破中国近年来单笔最大的一起电信诈骗案， 涉案金额等多方面都创下历史之最。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_eu_turkey_migrants" target="bbc-mirror">德国总理默克尔访问土耳其难民营</a>
 </h2>
