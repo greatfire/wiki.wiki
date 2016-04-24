@@ -74,13 +74,13 @@
 </h2>
 <p>阿富汗刑事诉讼的漏洞、死亡时间的不确定，让杀人者受到的刑罚减轻。49个男人杀害1个女人却得不到应有惩罚。最高法院是否重审悬而未定，阿富汗女性的未来到底在哪？                Lynsey Addario for The New York Times                法尔昆达没有完工的墓地。                                    Lynsey Addario for The New York Times                    法尔昆达的舅舅在她生前的卧室里。                    阅读：时报普利策奖作品：...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22poems-1976/" target="nyt-mirror">毛泽东诗词告诫国人勿忘阶级斗争</a>
 </h2>
 <p>1976年元旦，中国的党报党刊同时刊发了两首毛泽东诗词，并配发社论，强调以阶级斗争为纲。垂暮之年的毛泽东仍想确保中国的走向符合他的革命路线。                                                                                                                        文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。今天的人们大概了解那一年发生了些...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22shakespear-quiz/" target="nyt-mirror">莎翁逝世400年，关于他的冷知识你知道多少</a>
 </h2>
