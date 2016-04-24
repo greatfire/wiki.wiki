@@ -69,7 +69,7 @@
 </h2>
 <p>中国大陆与台湾因“电信诈骗”再启交流，外界认为这些动作是针对新政府而来，然而候任总统蔡英文始终保持低调。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_china_religion_xi" target="bbc-mirror">习近平要求中国“坚持社会主义宗教理论”</a>
 </h2>
