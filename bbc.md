@@ -27,7 +27,7 @@
 </h2>
 <p>奥巴马访英期间接受英国广播公司BBC采访说，美国、或者英国派遣地面部队进入叙利亚推翻阿萨德政权将是“错误”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_austria_election" target="bbc-mirror">奥地利总统大选 右翼政党领先</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>负责冲绳海域的日本海上保安本部说，三艘中国的海警船在周日“入侵”了尖阁诸岛、也就是中国所称钓鱼岛附近海域。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_hongkong_mingpao_protest" target="bbc-mirror">香港《明报》专栏作家开天窗声援解职编辑</a>
 </h2>
