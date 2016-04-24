@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_ana_taiwan_china_tsai" target="bbc-mirror">观察：蔡英文上任前持续冷处理两岸议题</a>
+</h2>
+<p>中国大陆与台湾因“电信诈骗”再启交流，外界认为这些动作是针对新政府而来，然而候任总统蔡英文始终保持低调。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_china_religion_xi" target="bbc-mirror">习近平要求中国“坚持社会主义宗教理论”</a>
 </h2>
 <p>中国国家主席习近平在全国宗教工作会议上要求坚持马克思主义宗教观，坚决抵御境外宗教渗透与极端思想。</p>
@@ -130,12 +136,6 @@
 <p>苹果公司正准备发布历史上首次苹果手机销量下跌的季度分析报告。此刻从中国市场传来的消息可能让这家公司感觉雪上加霜。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_obama_uk_eu_membership" target="bbc-mirror">奥巴马到访伦敦  促英国留在欧盟</a>
-</h2>
-<p>正在访问英国的美国总统奥巴马表示，如果英国公投赞成离开欧盟，那么英国就要从头排队同美国签署贸易协议。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
