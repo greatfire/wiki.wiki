@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_serbia_election" target="bbc-mirror">塞尔维亚选举：亲欧盟现任总理宣布获胜</a>
+</h2>
+<p>塞尔维亚24日举行议会选举，亲西方的现任总理武契奇宣布，他所领导的政党获得半数选票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
 </h2>
 <p>联合国安理会星期日（4月24日）发表声明，谴责朝鲜进行潜艇弹道导弹试射，认为此类活动属于发展核武器投放系统，并表达严重关切。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>右翼反移民的政党“自由党”候选人很可能没有获得50%以上的选票，奥地利将进入第二轮总统选举投票。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_china_asean_southsea" target="bbc-mirror">中国称与东南亚三国达成南海共识</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_germany_ttip_protest" target="bbc-mirror">德国民众游行抗议跨大西洋贸易协议</a>
 </h2>
 <p>成千上万民众在德国汉诺威示威游行，抗议跨大西洋贸易及投资伙伴协议（TTIP）草案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_" target="bbc-mirror">中国贵州侦破单笔上亿元电信诈骗案</a>
-</h2>
-<p>中国贵州警方侦破中国近年来单笔最大的一起电信诈骗案， 涉案金额等多方面都创下历史之最。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
