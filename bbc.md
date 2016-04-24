@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160424_obama_eu_uk" target="bbc-mirror">奥巴马：英国脱欧后或需十年以上与美国谈贸易协商</a>
+</h2>
+<p>美国总统奥巴马访英期间表示，如果英国脱离欧盟，将可能花十年以上和美国协商贸易条约。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_north_korea_missile" target="bbc-mirror">朝鲜称成功试射潜射导弹　外相列停核试条件</a>
 </h2>
 <p>朝鲜称最高领导人金正恩满意最新一次潜射弹道导弹试射，外相李洙墉则公开列出朝鲜停止核试验的条件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_uk_students_visa_curtailment" target="bbc-mirror">英国内政部每年缩短三万余学生签证惹争议</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>成千上万民众在德国汉诺威示威游行，抗议跨大西洋贸易及投资伙伴协议（TTIP）草案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_" target="bbc-mirror">中国贵州侦破单笔上亿元电信诈骗案</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_us_uk_special_relationship" target="bbc-mirror">国际纵横：英美特殊关系还能维持多久？</a>
-</h2>
-<p>华盛顿相信如果英国脱离欧盟将会削弱其大西洋盟友的势力，英美的特殊关系正在经历考验。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
