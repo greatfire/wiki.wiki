@@ -92,7 +92,7 @@
 </h2>
 <p>林书豪曾经被贴上过许多标签：不被看好者、救世主、身价虚高的雇佣兵。而本赛季在黄蜂，他终于摆脱了迷惘，找回了自己，也让人们重新认识了“可靠的球员”林书豪。                Steve Mitchell/USA Today Sports, via Reuters                NBA季后赛首轮第二场，黄蜂队的后卫林书豪运球突破热火队的戈兰·德拉季奇。                                    Scott Halleran/Getty Images                    去年12月的林书豪。社交媒体上的粉丝试图寻找出他本赛季不...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160422/t22zimmer/" target="nyt-mirror">研究发现人类“戴绿帽子”的比例约为1%</a>
 </h2>
