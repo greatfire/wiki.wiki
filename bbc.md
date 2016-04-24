@@ -63,7 +63,7 @@
 </h2>
 <p>公关代表证实，美国歌星“王子”（Prince）的遗体已经在亲朋好友等参加的一场小型私人仪式中被火化。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_ana_taiwan_china_tsai" target="bbc-mirror">观察：蔡英文上任前持续冷处理两岸议题</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国国家主席习近平在全国宗教工作会议上要求坚持马克思主义宗教观，坚决抵御境外宗教渗透与极端思想。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160424_obama_eu_uk" target="bbc-mirror">奥巴马：英国脱欧后或需十年以上与美国谈贸易协商</a>
 </h2>
