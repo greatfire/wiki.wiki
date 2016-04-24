@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ibjd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平要求坚持“中国特色社会主义宗教理论”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国官方新华社周日（4月24日）报道，习近平在22-23日的全国宗教工作会议上表示，要"坚持和发展中国特色社会主义宗教理论"，"坚持独立自主自办原则"。他还表示，"共产党员要做坚定的马克思主义无神论者，严守党章规定，坚定理想信念，牢记党的宗旨，绝不能在宗教中寻找自己的价值和信念"。习近平同时要求"加强对青少年的科学世界观宣传教育，引导他们相信科学、学习科学、传播科学，树立正确的世界观、人生观、价值观"。</p>
+<p>
+会议由总理李克强主持。中共中央政治局常委张德江、刘云山、王岐山、俞正声均出席会议。</p>
+<p>
+习近平还表示，宗教工作"关系社会和谐、民族团结，关系国家安全和祖国统一"。</p>
+<p>
+美联社分析称，北京认为新疆极端伊斯兰主义的影响力在增加，令人忧虑。过去数年来，暴力事件已导致数百人丧生。当地官员制订出多种禁令，包括禁止戴面纱、留胡子等。</p>
+<p>
+与此同时，浙江基督教堂被拆十字架也引起国际媒体的关注。</p>
+<p>
+习近平在会议上表示，"实践证明，我们党关于宗教问题的理论和方针政策是正确的"。他说，"处理我国宗教关系，必须牢牢把握坚持党的领导、巩固党的执政地位、强化党的执政基础这个根本"。他还强调"要坚持政治上靠得住、宗教上有造诣、品德上能服众、关键时起作用的标准，支持宗教界搞好人才队伍建设"。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IbcU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马总统任内最后一次访德</a>
 </h2>
 <p>
@@ -771,66 +792,6 @@ rechts
 上海政法学院的中国军事问题专家倪乐雄向美联社表示，国防部的做法看上去是为了彰显中国的能力和决心，同时又想给它的行动和意图留下猜测的空间。这种做法的目的是表明中国"已经做好了应对冲突、甚至是战争的准备，但实际上不愿意看到它真的发生。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IaiZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"天网2016"启动 海外追逃追赃难题依旧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在百人"红通令"公布一年之际，中共中央纪律检查委员会副书记、中央反腐败协调小组国际追逃追赃工作办公室主任黄树贤日前在一次会议中表示，"反腐败国际追逃追赃的任务十分艰巨，要多管齐下，综合施策，让已经潜逃的无处藏身，让企图外逃的丢掉幻想，决不让腐败分子躲进'避罪天堂'"。中国新闻网等媒体于周四（4月21日）报道了上述会议。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A2%E8%89%B2%E9%80%9A%E7%BC%89%E4%BB%A4%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%A4%A7%E7%94%A8/a-18931766" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">红色通缉令到底有多大用？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国和加拿大两国都表示，愿意配合中国在海外开展的反腐“天网”行动，遣返涉嫌经济犯罪、生活在海外的中国人。但是就目前的情况来看，这类合作显然是有限度的。 (21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%99%BE%E5%90%8D%E7%BA%A2%E9%80%9A%E7%AC%AC4%E5%8F%B7%E5%AB%8C%E7%8A%AF%E4%BB%8E%E7%BE%8E%E5%9B%BD%E8%BF%94%E4%BA%AC%E8%87%AA%E9%A6%96/a-18896515" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"百名红通"第4号嫌犯从美国返京自首</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在美国居住逾10年的涉贪嫌犯黄玉荣返回中国自首。中纪委监察部周六在网站上公布了这个消息。据悉，她是"百名红通"第4号嫌犯。 (05.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%A6%96%E6%AC%A1%E9%81%A3%E8%BF%94%E7%BA%A2%E9%80%9A%E5%AB%8C%E7%8A%AF/a-18721966" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国首次遣返“红通”嫌犯</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平正式访美前不久，美国首次向中国遣返一位受“红色通缉”人员。这表明，中国政府肃贪的“天网行动”，如今能够得到美国方面的支持。 (18.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A2%E9%80%9A1%E5%8F%B7%E7%96%91%E7%8A%AF%E6%9D%A8%E7%A7%80%E7%8F%A0%E6%A1%88%E5%9C%A8%E7%BE%8E%E5%BC%80%E5%AE%A1/a-18505705" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“红通”1号疑犯杨秀珠案在美开审</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据美国媒体报道，中国海外反腐“红色通缉令”上头号通缉犯杨秀珠案周9日上午在纽约曼哈顿的美国移民法庭开审。中国媒体指出，若中美双方无法达成引渡共识，那其遣返或将是一个漫长的过程。 (09.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-去年4月22日晚，国际刑警组织中国国家中心局公布了"红色通缉令"，点名追缉100名涉嫌犯罪的外逃国家工作人员、重要腐败案件涉案人。这种做法在中国尚属首次。截至目前，已有26名嫌犯归案。</p>
-<p>
-但从海外引渡嫌疑人以及追赃的行动难度仍然很大。西方国家至今为止拒绝提供帮助，不愿向中国引渡嫌疑人，理由之一正像一些人权组织所说"嫌疑人将在中国受到虐待"，此外西方国家还抱怨中国不提供涉嫌人的犯罪证据。中新社报道指出， 中国与美国、加拿大等国之间没有签署引渡条约，在这一条件下，追逃只能通过劝返、遣返、异地追诉等方式来实现。因此，"一直以来，西方国家是追逃追赃的重点，同时也是难点。"</p>
-<p>
-去年公布"红通令"名单时就曾指出，嫌疑人中逃往美国的最多，为40人；逃往加拿大的次之，为26人；新西兰、澳大利亚、泰国、新加坡等也是外逃人员相对集中的国家。</p>
-<p>
-在反腐协调工作会议上，国际追赃办公室主任黄树贤宣布启动"天网2016"行动。2016年的追逃追赃任务将是查清外逃人员的藏匿地，再集中公布一批"红通"名单。参与这一行动的多个机构将进行更密切的协调，比如中国人民银行将同公安部合作调查嫌疑人利用离岸公司和地下钱庄进行洗钱等的行为勾当。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
