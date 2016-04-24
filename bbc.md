@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_china_asean_southsea" target="bbc-mirror">中国称与东南亚三国达成南海共识</a>
+</h2>
+<p>中国外长王毅表示，与文莱、柬埔寨和老挝三国达成共识：南海争议不是东盟和中国之间的问题，不应该影响中国与东盟关系。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_solar_impulse_pacific" target="bbc-mirror">阳光动力号太阳能飞机完成太平洋之旅</a>
 </h2>
 <p>阳光动力号继续环球飞行，从夏威夷起飞后，横越太平洋抵达美国加州。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平在全国宗教工作会议上要求坚持马克思主义宗教观，坚决抵御境外宗教渗透与极端思想。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160424_obama_eu_uk" target="bbc-mirror">奥巴马：英国脱欧后或需十年以上与美国谈贸易协商</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_jiangsu_chemical_explosion" target="bbc-mirror">江苏靖江化工仓库爆炸大火被扑灭</a>
 </h2>
 <p>发生在江苏省靖江市的化工仓库爆炸引发的大火在事发16小时之后于周六被扑灭，但目前仍没有伤亡情况报告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/04/160423_shakespear_anniversary" target="bbc-mirror">纪念莎翁辞世400周年  英国推出两场盛大活动</a>
-</h2>
-<p>奥巴马前往助兴。在莎士比亚故乡举办的一场晚会内容还将包括嘻哈、蓝调、爵士等，据称这些音乐作品都受到过莎士比亚戏剧作品的影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
