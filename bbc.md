@@ -51,7 +51,7 @@
 </h2>
 <p>来自韩国的消息称，朝鲜在韩朝非军事区以北地区，部署了300座新型多管火箭，韩国首都首尔及周边地区都在射程范围之内。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_japan_china_island_boat" target="bbc-mirror">日本：中国海警船连续多天“入侵领海”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港《明报》为周日的三个空白专栏刊登编者按称，裁减员工出于节省开支政策，将坚持编辑方针不变。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_prince_cremation" target="bbc-mirror">美国歌星“王子”举行私人火葬仪式</a>
 </h2>
