@@ -69,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平在全国宗教工作会议上要求坚持马克思主义宗教观，坚决抵御境外宗教渗透与极端思想。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160424_obama_eu_uk" target="bbc-mirror">奥巴马：英国脱欧后或需十年以上与美国谈贸易协商</a>
 </h2>
