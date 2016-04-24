@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_prince_cremation" target="bbc-mirror">美国歌星“王子”举行私人火葬仪式</a>
+</h2>
+<p>公关代表证实，美国歌星“王子”（Prince）的遗体已经在亲朋好友等参加的一场小型私人仪式中被火化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160424_obama_eu_uk" target="bbc-mirror">奥巴马：英国脱欧后或需十年以上与美国谈贸易协商</a>
 </h2>
 <p>美国总统奥巴马访英期间表示，如果英国脱离欧盟，将可能花十年以上和美国协商贸易条约。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>正在访问英国的美国总统奥巴马表示，如果英国公投赞成离开欧盟，那么英国就要从头排队同美国签署贸易协议。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160422_ohio_shooting" target="bbc-mirror">美国俄亥俄州发生凶杀案   八人丧生</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_indonesia_china_uighurs" target="bbc-mirror">印尼决定不向中国遣返四名维吾尔人</a>
 </h2>
 <p>印尼拒绝了中国的请求，决定不把四名在印尼关押的维吾尔人遣返中国，以换取中国向印尼遣返一名印尼逃犯。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160422_china_usa_climate_paris_agreement" target="bbc-mirror">中国和美国承诺年内核准巴黎气候协议</a>
-</h2>
-<p>中国和美国这两个世界最大的温室气体排放国周五承诺要在年底前正式采纳减慢全球变暖的巴黎协议，从而使巴黎协议有希望得到更快实施。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
