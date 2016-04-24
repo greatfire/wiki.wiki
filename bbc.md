@@ -69,7 +69,7 @@
 </h2>
 <p>美国总统奥巴马访英期间表示，如果英国脱离欧盟，将可能花十年以上和美国协商贸易条约。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_north_korea_missile" target="bbc-mirror">朝鲜称成功试射潜射导弹　外相列停核试条件</a>
 </h2>
