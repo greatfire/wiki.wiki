@@ -33,7 +33,7 @@
 </h2>
 <p>公关代表证实，美国歌星“王子”（Prince）的遗体已经在亲朋好友等参加的一场小型私人仪式中被火化。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_ana_taiwan_china_tsai" target="bbc-mirror">观察：蔡英文上任前持续冷处理两岸议题</a>
 </h2>
