@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160425/c25chinanuclear/" target="nyt-mirror">中国计划在南海建立海上浮动核电站</a>
+</h2>
+<p>据官方媒体报道，中国将着手建设海上核电站，为南海人工岛上的军事设施提供电力。中国官员将该计划与“海洋强国”的愿景联系起来。美国曾在二战时期使用海洋浮动核电站。中国在南海新建人工岛上设置的那些雷达系统、灯塔、军营、海港和机场需要大量的电力，而国家电网很难将电输送到那些几千里以外的地方。北京可能想出了一个解决方案：海上浮动核电站。据官方报纸《环球时报》周五报道，国有的中国船舶重工集团公司将着手建设一批为海上石油钻井平台和有争议的人工岛屿等偏远地区提供电力的船只。《环球时报》在其英文报道中引用中船重工总经理办公室主任刘郑国的话表示，对海上浮动核电站的“需求相当强劲”，他说海上浮动核电站将由中船重工的...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160424/t24iht-reshanghai/" target="nyt-mirror">在老上海最显赫的建筑里安一个家</a>
 </h2>
 <p>开业于1929年的锦江饭店是上海最具历史意义的一座建筑，曾见证中美关系走向正常化的第一步。如今这里变身高档公寓，久居美国的设计师韩枫也把工作室搬到了这里。                Jonathan Browning for The New York Times                餐厅与客厅相连。这是时尚设计师韩枫在上海锦江饭店贵宾楼的住所。                上海——十年前回到祖国时，韩枫几乎完全出于偶然地搬进了上海最具历史意义的一座建筑。此前，她在纽约生活了20年，已是小有名气的时尚设计师。在抵达上海这座中国金融之都几天后，韩枫在一个跳蚤市场碰到一位老友。“她建...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21chinaclassical/" target="nyt-mirror">古典音乐在中国陷入“成长的烦恼”</a>
 </h2>
 <p>在很多二三线城市，新建的音乐厅熠熠生辉，却很难吸引来高质量的演出和观众。体制性的束缚、观众和职业经理人的培养都还欠缺，构成古典音乐发展的障碍。                Chang W. Lee/The New York Times                在2007年投入运营的北京国家大剧院，古典音乐演出节目丰富。但中等城市未有效扶持古典音乐。                北京——十多年过去了，被世人寄予厚望的中国古典音乐市场正在陷入成长的烦恼。许多城市里的观众依然热情高涨，名家的数量依然在增加，音乐学院和音乐厅也依然如雨后春笋般冒出来。纽约爱乐乐团(New York Philh...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21currency/" target="nyt-mirror">美元大改版，呈现杰出女性形象</a>
-</h2>
-<p>这是美元一个世纪以来规模最大，也最具象征意义的一次改版。财政部折衷众议，决定在新版20美元上采用废奴英雄塔布曼的形象。女性形象还将登上10美元和5美元的背面。                H. B. Lindslev, via Library of Congress                                                    From left: Hulton Archive, via Getty Images; via Library of Congress: via Library of Congress; Hulton Archive, via...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>

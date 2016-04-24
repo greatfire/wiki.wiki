@@ -21,7 +21,7 @@
 </h2>
 <p>联合国安理会星期日（4月24日）发表声明，谴责朝鲜进行潜艇弹道导弹试射，认为此类活动属于发展核武器投放系统，并表达严重关切。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_us_nkorea_china" target="bbc-mirror">朝鲜试射导弹 奥巴马呼吁中国加大压力</a>
 </h2>
