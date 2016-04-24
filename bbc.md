@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜称最高领导人金正恩满意最新一次潜射弹道导弹试射，外相李洙墉则公开列出朝鲜停止核试验的条件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_uk_students_visa_curtailment" target="bbc-mirror">英国内政部每年缩短三万余学生签证惹争议</a>
 </h2>
