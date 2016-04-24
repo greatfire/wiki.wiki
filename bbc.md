@@ -27,7 +27,7 @@
 </h2>
 <p>BBC获取的数据显示，过去三年英国内政部每年缩短超过三万名非欧盟学生的签证，遭到学生组织的批评。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_china_north_korea" target="bbc-mirror">中国否认向朝鲜边界派遣重兵</a>
 </h2>
