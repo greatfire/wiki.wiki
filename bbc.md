@@ -45,13 +45,13 @@
 </h2>
 <p>成千上万民众在德国汉诺威示威游行，抗议跨大西洋贸易及投资伙伴协议（TTIP）草案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_" target="bbc-mirror">中国贵州侦破单笔上亿元电信诈骗案</a>
 </h2>
 <p>中国贵州警方侦破中国近年来单笔最大的一起电信诈骗案， 涉案金额等多方面都创下历史之最。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_eu_turkey_migrants" target="bbc-mirror">德国总理默克尔访问土耳其难民营</a>
 </h2>
