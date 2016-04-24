@@ -27,7 +27,7 @@
 </h2>
 <p>中国外长王毅表示，与文莱、柬埔寨和老挝三国达成共识：南海争议不是东盟和中国之间的问题，不应该影响中国与东盟关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_solar_impulse_pacific" target="bbc-mirror">阳光动力号太阳能飞机完成太平洋之旅</a>
 </h2>
