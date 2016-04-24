@@ -62,7 +62,7 @@
 </h2>
 <p>100多个国家的外交官聚集纽约签署去年12月在巴黎达成的气候协议。全球最大排放国在未来的行动将是各国履约的关键。本文介绍了几个主要国家的情况。                    Wang Zhao/Agence France-Presse — Getty Images                    去年12月，北京发布空气污染“红色预警”。                                        Spencer Platt/Getty Images                    德克萨斯州科罗拉多一家风力发电厂的涡轮机。                ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinaxi/" target="nyt-mirror">习近平有了新头衔——习总指挥</a>
 </h2>
