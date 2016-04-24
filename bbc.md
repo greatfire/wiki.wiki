@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_obama_us_syria" target="bbc-mirror">奥巴马：美国不会向叙利亚派遣地面部队</a>
+</h2>
+<p>奥巴马访英期间接受英国广播公司BBC采访说，美国、或者英国派遣地面部队进入叙利亚推翻阿萨德政权将是“错误”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_austria_election" target="bbc-mirror">奥地利总统大选 右翼政党领先</a>
 </h2>
 <p>右翼反移民的政党“自由党”候选人很可能没有获得50%以上的选票，奥地利将进入第二轮总统选举投票。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_uk_us_obama" target="bbc-mirror">奥巴马促英国不要退出欧盟遭反弹</a>
 </h2>
 <p>呼吁英国退出欧盟的人士指责正在访问英国的美国总统奥巴马为英国政府站台，警告英国不要离开欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_media" target="bbc-mirror">中国新闻广电总局公布就假新闻肃整媒体</a>
-</h2>
-<p>中国国家新闻出版广电总局发出通报，公布15家媒体发布虚假失实报道的查处情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
