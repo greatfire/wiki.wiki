@@ -51,7 +51,7 @@
 </h2>
 <p>《环球时报》英文网站说，中国国防部周五（4月22日）否认向中朝边界地区派遣大量军队的报道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_bangladeshi_death" target="bbc-mirror">孟加拉教授被疑似伊斯兰极端者砍死</a>
 </h2>
