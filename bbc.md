@@ -21,7 +21,7 @@
 </h2>
 <p>公关代表证实，美国歌星“王子”（Prince）的遗体已经在亲朋好友等参加的一场小型私人仪式中被火化。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_china_religion_xi" target="bbc-mirror">习近平要求中国“坚持社会主义宗教理论”</a>
 </h2>
