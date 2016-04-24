@@ -33,7 +33,7 @@
 </h2>
 <p>印度最高法院首席法官塔库尔向印度总理莫迪发出呼吁，要求雇佣更多的法官，以处理堆积如山的积压案件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_obama_us_syria" target="bbc-mirror">奥巴马：美国不会向叙利亚派遣地面部队</a>
 </h2>
