@@ -21,7 +21,7 @@
 </h2>
 <p>负责冲绳海域的日本海上保安本部说，三艘中国的海警船在周日“入侵”了尖阁诸岛、也就是中国所称钓鱼岛附近海域。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_prince_cremation" target="bbc-mirror">美国歌星“王子”举行私人火葬仪式</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>朝鲜称最高领导人金正恩满意最新一次潜射弹道导弹试射，外相李洙墉则公开列出朝鲜停止核试验的条件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_uk_students_visa_curtailment" target="bbc-mirror">英国内政部每年缩短三万余学生签证惹争议</a>
 </h2>
