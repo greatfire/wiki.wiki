@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160424/t24iht-reshanghai/" target="nyt-mirror">在老上海最显赫的建筑里安一个家</a>
+</h2>
+<p>开业于1929年的锦江饭店是上海最具历史意义的一座建筑，曾见证中美关系走向正常化的第一步。如今这里变身高档公寓，久居美国的设计师韩枫也把工作室搬到了这里。                Jonathan Browning for The New York Times                餐厅与客厅相连。这是时尚设计师韩枫在上海锦江饭店贵宾楼的住所。                上海——十年前回到祖国时，韩枫几乎完全出于偶然地搬进了上海最具历史意义的一座建筑。此前，她在纽约生活了20年，已是小有名气的时尚设计师。在抵达上海这座中国金融之都几天后，韩枫在一个跳蚤市场碰到一位老友。“她建...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160424/c24baird/" target="nyt-mirror">为什么男性喜欢喋喋不休</a>
 </h2>
 <p>越是强势的男性话越多，他们喜欢发表长篇大论，自顾自滔滔不绝。在大多数场合，男性得到更多发言时间，健谈的女性却会让人觉得咄咄逼人。                Kaye Blegvad                                澳大利亚悉尼——最近到访印度尼西亚期间，当一位男性官僚在无人问及的情况下自顾自地就一大堆议题发表看法时，我意识到英语中需要增添一个新词汇：男性独白(manologue)。那个在其他方面相当吸引人的男子唠唠叨叨没完没了，而我只能坐在一个狭小的房间里，和一群记者朋友挤在一起，用眼角的余光瞥着被殷勤地摆在面前桌子上的那些汽水罐上的标签。终于，我辨认出了标签...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160421/t21currency/" target="nyt-mirror">美元大改版，呈现杰出女性形象</a>
 </h2>
 <p>这是美元一个世纪以来规模最大，也最具象征意义的一次改版。财政部折衷众议，决定在新版20美元上采用废奴英雄塔布曼的形象。女性形象还将登上10美元和5美元的背面。                H. B. Lindslev, via Library of Congress                                                    From left: Hulton Archive, via Getty Images; via Library of Congress: via Library of Congress; Hulton Archive, via...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21chinaletter/" target="nyt-mirror">驻外职业母亲和她的三位中国阿姨</a>
-</h2>
-<p>作为一个驻华记者，兼顾职业与家庭真的很难。多亏了三位中国保姆，她们有了不起的带孩子能力和丰富的民间智慧，在过去13年中，带给我莫大的支持。                Yao Ayi                在北京帮我照顾过孩子的三位阿姨：史阿姨和王阿姨（后排左起），以及前排的姚阿姨。                北京——清晨，在让孩子们做好准备去学校的忙乱之中，有那么一个瞬间，我的目光落到了冰箱上贴着的一张三名中年中国女人的合影上。在过去的13年里，她们都曾帮我照顾过孩子。没错，姚阿姨、史阿姨和王阿姨是我花钱雇来的帮手，但她们又远不止于此——这些“代妈妈”让我能继续自己的职业追求。...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
