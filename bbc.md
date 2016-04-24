@@ -57,7 +57,7 @@
 </h2>
 <p>阳光动力号继续环球飞行，从夏威夷起飞后，横越太平洋抵达美国加州。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_northkorea_rockets" target="bbc-mirror">“朝鲜在非军事区以北部属多管火箭”</a>
 </h2>
