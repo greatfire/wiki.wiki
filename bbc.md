@@ -21,7 +21,7 @@
 </h2>
 <p>塞尔维亚24日举行议会选举，亲西方的现任总理武契奇宣布，他所领导的政党获得半数选票。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
 </h2>
