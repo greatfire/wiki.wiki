@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_us_nkorea_china" target="bbc-mirror">朝鲜试射导弹 奥巴马呼吁中国加大压力</a>
+</h2>
+<p>美国总统奥巴马称，朝鲜仍在继续其“挑衅行为”，希望中国能加大施加压力。此前，朝鲜证实试验潜艇发射导弹“大获成功”。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_india_jugdes_number_warning" target="bbc-mirror">印度法官人数不足 积压案件堆积如山</a>
 </h2>
 <p>印度最高法院首席法官塔库尔向印度总理莫迪发出呼吁，要求雇佣更多的法官，以处理堆积如山的积压案件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_eu_turkey_migrants" target="bbc-mirror">德国总理默克尔访问土耳其难民营</a>
 </h2>
 <p>德国总理默克尔等欧洲领导人访问土耳其南部的一个叙利亚难民营，以期推动欧盟和土耳其达成的移民协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_northkorea_missile" target="bbc-mirror">“朝鲜发射一枚潜射疑似弹道导弹”</a>
-</h2>
-<p>联社发布消息称，朝鲜周六（4月23日）发射一枚疑似是潜射弹道导弹的飞行物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
