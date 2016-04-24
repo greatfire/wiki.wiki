@@ -39,7 +39,7 @@
 </h2>
 <p>负责冲绳海域的日本海上保安本部说，三艘中国的海警船在周日“入侵”了尖阁诸岛、也就是中国所称钓鱼岛附近海域。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_hongkong_mingpao_protest" target="bbc-mirror">香港《明报》专栏作家开天窗声援解职编辑</a>
 </h2>
