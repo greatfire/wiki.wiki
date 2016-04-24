@@ -68,7 +68,7 @@
 </h2>
 <p>莎士比亚冷知识小测试的答案。                Geoff Pugh/EPA                1610年前后，威廉·莎士比亚的一张画像。                                    Folger Shakespeare Library                    莎士比亚的《维洛那二绅士》的绘画作品。                                        National Portrait Gallery/European Pressphoto Agency                          ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22afghanwomen3/" target="nyt-mirror">被侮辱的与被损害的（下）：正义何时到来？</a>
 </h2>
