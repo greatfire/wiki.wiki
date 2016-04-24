@@ -27,7 +27,7 @@
 </h2>
 <p>香港《明报》为周日的三个空白专栏刊登编者按称，裁减员工出于节省开支政策，将坚持编辑方针不变。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_prince_cremation" target="bbc-mirror">美国歌星“王子”举行私人火葬仪式</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国大陆与台湾因“电信诈骗”再启交流，外界认为这些动作是针对新政府而来，然而候任总统蔡英文始终保持低调。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_china_religion_xi" target="bbc-mirror">习近平要求中国“坚持社会主义宗教理论”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国总统奥巴马访英期间表示，如果英国脱离欧盟，将可能花十年以上和美国协商贸易条约。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_north_korea_missile" target="bbc-mirror">朝鲜称成功试射潜射导弹　外相列停核试条件</a>
 </h2>
