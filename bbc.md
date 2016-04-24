@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
+</h2>
+<p>联合国安理会星期日（4月24日）发表声明，谴责朝鲜进行潜艇弹道导弹试射，认为此类活动属于发展核武器投放系统，并表达严重关切。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_us_nkorea_china" target="bbc-mirror">朝鲜试射导弹 奥巴马呼吁中国加大压力</a>
 </h2>
 <p>美国总统奥巴马称，朝鲜仍在继续其“挑衅行为”，希望中国能加大施加压力。此前，朝鲜证实试验潜艇发射导弹“大获成功”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_" target="bbc-mirror">中国贵州侦破单笔上亿元电信诈骗案</a>
 </h2>
 <p>中国贵州警方侦破中国近年来单笔最大的一起电信诈骗案， 涉案金额等多方面都创下历史之最。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_eu_turkey_migrants" target="bbc-mirror">德国总理默克尔访问土耳其难民营</a>
-</h2>
-<p>德国总理默克尔等欧洲领导人访问土耳其南部的一个叙利亚难民营，以期推动欧盟和土耳其达成的移民协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
