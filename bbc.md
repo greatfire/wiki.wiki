@@ -39,7 +39,7 @@
 </h2>
 <p>成千上万民众在德国汉诺威示威游行，抗议跨大西洋贸易及投资伙伴协议（TTIP）草案。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160423_china_" target="bbc-mirror">中国贵州侦破单笔上亿元电信诈骗案</a>
 </h2>
