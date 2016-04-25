@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_peking_opera_mei_baojiu" target="bbc-mirror">京剧泰斗梅兰芳之子梅葆玖因病逝世</a>
+</h2>
+<p>北京京剧院证实京剧泰斗梅兰芳幼子梅葆玖病逝，享年82岁。他生前曾持续提倡推广繁体字与书法等文化。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：政府“阻碍”独立调查</a>
 </h2>
 <p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_prince_cremation" target="bbc-mirror">美国歌星“王子”举行私人火葬仪式</a>
 </h2>
 <p>公关代表证实，美国歌星“王子”（Prince）的遗体已经在亲朋好友等参加的一场小型私人仪式中被火化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_ana_taiwan_china_tsai" target="bbc-mirror">观察：蔡英文上任前持续冷处理两岸议题</a>
-</h2>
-<p>中国大陆与台湾因“电信诈骗”再启交流，外界认为这些动作是针对新政府而来，然而候任总统蔡英文始终保持低调。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
