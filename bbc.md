@@ -33,7 +33,7 @@
 </h2>
 <p>针对前不久山东济南非法经营疫苗系列丑闻，中国总理李克强签署国务院令，公布《国务院关于修改〈疫苗流通和预防接种管理条例〉的决定》。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_india_cancel_uighur_isa_visa" target="bbc-mirror">印度被指因北京压力取消维族异见人士签证</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>北京京剧院证实京剧泰斗梅兰芳幼子梅葆玖病逝，享年82岁。他生前曾持续提倡推广繁体字与书法等文化。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：政府“阻碍”独立调查</a>
 </h2>
