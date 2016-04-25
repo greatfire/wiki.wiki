@@ -123,7 +123,7 @@
 </h2>
 <p>香港律政司司长袁国强上周六表示“港独”违反《基本法》，律政司会严肃处理。提倡“港独”或“民族自决”的新政治组织担忧言论自由被打压，对“港独有罪”的不同看法掀起论战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_peking_opera_mei_baojiu" target="bbc-mirror">京剧泰斗梅兰芳之子梅葆玖因病逝世</a>
 </h2>
