@@ -39,7 +39,7 @@
 </h2>
 <p>根据中国人大常委会正在三审中的草案，海外非政府组织（NGO）如果被列入公安部门黑名单，将不得在中国设立代表机构或活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">中国观察：马步芳评议继续发酵涉及宗教敏感</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>今年3月22日布鲁塞尔遭遇连环袭击，马尔比克（Maelbeek）地铁站刚开出的一辆列车上自杀炸弹爆炸，16人丧生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_faeces_bacteria_found_kfc_ice" target="bbc-mirror">BBC调查：肯德基快餐店冰中发现粪便细菌</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>一辆搭载中国江苏青旅社旅游团的游览巴士在台湾的高速公路上翻覆，造成死伤，伤者目前已经送医治疗中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_mingpao_more_empty_columns" target="bbc-mirror">《明报》专栏作者接力开天窗声援被解职总编</a>
 </h2>
 <p>香港《明报》星期一(4月25日)又有两位专栏作者接力“开天窗”，抗议该报解雇笔名“安裕”的执行总编姜国元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160425_press_review_china_debt" target="bbc-mirror">英媒：中国新一轮经济增长接近峰值</a>
 </h2>
