@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160425_uk_bhs_administration" target="bbc-mirror">英国著名连锁百货BHS进入破产管理</a>
+</h2>
+<p>如果找不到买主，这个具有88年历史的品牌将会消失，成为继2008年英国著名百货商店Woolworths消失之后的又一家不复存在的连锁百货商店。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_us_china_navigation" target="bbc-mirror">美国去年向中国等13国执行航行自由行动</a>
 </h2>
 <p>美国国防部表示，针对中国的行动，包括挑战中国海上专属经济海域上管辖的空域，以及为飞越中国沿岸防空识别区飞机企图施加的限制。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">观察：马步芳评议继续发酵涉及宗教敏感</a>
 </h2>
 <p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_wangzhou_yangweiguo" target="bbc-mirror">望洲财富主席杨卫国否认卷巨款逃走</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>香港的《南华早报》援引中国消息人士的话说，中国将从今年晚些时候起在南海的黄岩岛展开填海工程。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_new_rule_on_china_vaccine" target="bbc-mirror">山东问题疫苗后 中国国务院修改疫苗条例</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/04/160425_cr_ccp_anti-corruption" target="bbc-mirror">点评中国：中共反腐败能够成功吗？</a>
 </h2>
 <p>巴拿马文件曝光，中国和西方均榜上有名。但中国封锁消息的做法，也引发全球对其解决腐败问题的诚意和能力的质疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160425_beijing_car_show_2016" target="bbc-mirror">2016北京车展：SUV和新能源汽车成赢家</a>
-</h2>
-<p>在全球竞争的不断上升，和汽车市场销售增长放缓的背景下，本次车展最大亮点在SUV车型和新能源汽车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
