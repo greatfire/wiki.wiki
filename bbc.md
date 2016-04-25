@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_pic_gallery_beijing_2016_car_show" target="bbc-mirror">图辑：2016北京车展拉开帷幕</a>
+</h2>
+<p>2016北京国际汽车展览会（2016北京车展）于周一（4月25日）至5月4日举行。中外汽车业界今年有哪些新车展示？来看看BBC中文网的图辑。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
 </h2>
 <p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>塞尔维亚24日举行议会选举，亲西方的现任总理武契奇宣布，他所领导的政党获得半数选票。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160424_obama_eu_uk" target="bbc-mirror">奥巴马：英国脱欧后或需十年以上与美国谈贸易协商</a>
 </h2>
 <p>美国总统奥巴马访英期间表示，如果英国脱离欧盟，将可能花十年以上和美国协商贸易条约。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_north_korea_missile" target="bbc-mirror">朝鲜称成功试射潜射导弹　外相列停核试条件</a>
-</h2>
-<p>朝鲜称最高领导人金正恩满意最新一次潜射弹道导弹试射，外相李洙墉则公开列出朝鲜停止核试验的条件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
