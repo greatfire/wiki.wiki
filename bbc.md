@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：政府“阻碍”独立调查</a>
+</h2>
+<p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
+</h2>
+<p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_japan_tourism_chinese_tourist" target="bbc-mirror">特稿：访日游客涌至 中国游客行为聚焦</a>
 </h2>
 <p>日本政府观光厅宣布，2015年度的访日外国游客已突破2000万人次。其中今年3月访日游客达200万人次，创下单月最大纪录。观光厅长官田村明比古说，其中最骄人的旅客增长数字来自中国。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>美国总统奥巴马称，朝鲜仍在继续其“挑衅行为”，希望中国能加大施加压力。此前，朝鲜证实试验潜艇发射导弹“大获成功”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_india_jugdes_number_warning" target="bbc-mirror">印度法官人数不足 积压案件堆积如山</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>奥巴马访英期间接受英国广播公司BBC采访说，美国、或者英国派遣地面部队进入叙利亚推翻阿萨德政权将是“错误”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_austria_election" target="bbc-mirror">奥地利总统大选 右翼政党领先</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_uk_students_visa_curtailment" target="bbc-mirror">英国内政部每年缩短三万余学生签证惹争议</a>
 </h2>
 <p>BBC获取的数据显示，过去三年英国内政部每年缩短超过三万名非欧盟学生的签证，遭到学生组织的批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_china_north_korea" target="bbc-mirror">中国否认向朝鲜边界派遣重兵</a>
-</h2>
-<p>《环球时报》英文网站说，中国国防部周五（4月22日）否认向中朝边界地区派遣大量军队的报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_bangladeshi_death" target="bbc-mirror">孟加拉教授被疑似伊斯兰极端者砍死</a>
-</h2>
-<p>孟加拉警方说，西迪克教授之死与此前疑似伊斯兰极端分子杀害世俗博客作者、无神论者的案件相似。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
