@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_india_cancel_uighur_isa_visa" target="bbc-mirror">印度被指因北京压力取消维族异见人士签证</a>
+</h2>
+<p>目前居住在德国的艾沙是世界维吾尔大会的主席，他准备下周到印度的达兰萨拉出席一个年度大会。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_brussels_metro_return_normal" target="bbc-mirror">布鲁塞尔3月遭袭击地铁站全面恢复运营</a>
 </h2>
 <p>今年3月22日布鲁塞尔遭遇连环袭击，马尔比克（Maelbeek）地铁站刚开出的一辆列车上自杀炸弹爆炸，16人丧生。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一年前的今天，尼泊尔大地震夺走九千多人的生命。被夷为平地的藏人小村，人们的心灵创伤仍未愈合，流着泪，努力重建生活。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160425_yuan_yafei_house_of_fraser" target="bbc-mirror">中国富豪袁亚非考虑出售弗雷泽百货商店</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>周一（4月25日）英国媒体关注中国最新的债务问题，担心到今年夏末中国经济后力不继，新一轮经济增长和对大宗商品的需求希望将破灭。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/04/160425_cr_ccp_anti-corruption" target="bbc-mirror">点评中国：中共反腐败能够成功吗？</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>在全球竞争的不断上升，和汽车市场销售增长放缓的背景下，本次车展最大亮点在SUV车型和新能源汽车。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_hong_kong_independence_dispute" target="bbc-mirror">观察：香港律政司长称“港独”违反基本法引各界热议</a>
 </h2>
 <p>香港律政司司长袁国强上周六表示“港独”违反《基本法》，律政司会严肃处理。提倡“港独”或“民族自决”的新政治组织担忧言论自由被打压，对“港独有罪”的不同看法掀起论战。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_peking_opera_mei_baojiu" target="bbc-mirror">京剧泰斗梅兰芳之子梅葆玖因病逝世</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
 </h2>
 <p>联合国安理会星期日（4月24日）发表声明，谴责朝鲜进行潜艇弹道导弹试射，认为此类活动属于发展核武器投放系统，并表达严重关切。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_us_nkorea_china" target="bbc-mirror">朝鲜试射导弹 奥巴马呼吁中国加大压力</a>
-</h2>
-<p>美国总统奥巴马称，朝鲜仍在继续其“挑衅行为”，希望中国能加大施加压力。此前，朝鲜证实试验潜艇发射导弹“大获成功”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
