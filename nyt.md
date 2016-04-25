@@ -32,7 +32,7 @@
 </h2>
 <p>行动目标是破坏伊斯兰国的一些能力，包括传播信息、招募人员、下达指挥官命令、支付薪酬等。此前美国一直对ISIS进行监听，但未曾展开任何网络战行动。                Chip Somodevilla/Getty Images                美国国家安全局局长兼美军网络战司令部司令迈克尔·S·罗杰斯海军上将本月于华盛顿在参议院军事委员会作证。                                    Patrick Semansky/Associated Press                    美国国家安全局在马里兰州米德堡的总部。多年来，该机构一...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160425/c25trade/" target="nyt-mirror">美国工会撤回限制铝进口请愿行动</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>全世界据估有7.5亿只流浪狗，他们生活在海边、乡间，甚至博物馆。时报邀请读者讲述与流浪狗的难忘经历：有些小狗留下来成为了他们的家人和朋友，有些则永远地消失了。                Nagesh Ohal                孟买，一个去上学的男生将一只流浪狗放在他的双肩包上。                                                                                                                                                        ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160425/c25chinanuclear/" target="nyt-mirror">中国计划在南海建立海上浮动核电站</a>
 </h2>
