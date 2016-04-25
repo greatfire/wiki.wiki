@@ -49,7 +49,7 @@ rechts
 <p>最近以来，奥巴马与默克尔更加接近。美国政府担心英国退出欧盟是原因之一。奥巴马访问伦敦时明确警告英国不要退出欧盟并威胁说，美国与孤立的英国之间的自由贸易协定谈判将会持续几十年的时间。<br><br><br><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbxY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国年内启动在南海一有争议岛屿基建</a>
 </h2>
