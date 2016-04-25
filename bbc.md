@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_south_china_sea_scarborough_construction" target="bbc-mirror">“中国将在有领土争议的黄岩岛展开填海工程”</a>
+</h2>
+<p>香港的《南华早报》援引中国消息人士的话说，中国将从今年晚些时候起在南海的黄岩岛展开填海工程。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_india_cancel_uighur_isa_visa" target="bbc-mirror">印度被指因北京压力取消维族异见人士签证</a>
 </h2>
 <p>目前居住在德国的艾沙是世界维吾尔大会的主席，他准备下周到印度的达兰萨拉出席一个年度大会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_serbia_election" target="bbc-mirror">塞尔维亚选举：亲欧盟现任总理宣布获胜</a>
 </h2>
 <p>塞尔维亚24日举行议会选举，亲西方的现任总理武契奇宣布，他所领导的政党获得半数选票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
-</h2>
-<p>联合国安理会星期日（4月24日）发表声明，谴责朝鲜进行潜艇弹道导弹试射，认为此类活动属于发展核武器投放系统，并表达严重关切。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
