@@ -33,13 +33,13 @@
 </h2>
 <p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">观察：马步芳评议继续发酵涉及宗教敏感</a>
 </h2>
 <p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_wangzhou_yangweiguo" target="bbc-mirror">望洲财富主席杨卫国否认卷巨款逃走</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>香港的《南华早报》援引中国消息人士的话说，中国将从今年晚些时候起在南海的黄岩岛展开填海工程。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_new_rule_on_china_vaccine" target="bbc-mirror">山东问题疫苗后 中国国务院修改疫苗条例</a>
 </h2>
