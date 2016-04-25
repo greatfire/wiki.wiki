@@ -99,7 +99,7 @@
 </h2>
 <p>一年前的今天，尼泊尔大地震夺走九千多人的生命。被夷为平地的藏人小村，人们的心灵创伤仍未愈合，流着泪，努力重建生活。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160425_yuan_yafei_house_of_fraser" target="bbc-mirror">中国富豪袁亚非考虑出售弗雷泽百货商店</a>
 </h2>
