@@ -44,7 +44,7 @@
 </h2>
 <p>全世界据估有7.5亿只流浪狗，他们生活在海边、乡间，甚至博物馆。时报邀请读者讲述与流浪狗的难忘经历：有些小狗留下来成为了他们的家人和朋友，有些则永远地消失了。                Nagesh Ohal                孟买，一个去上学的男生将一只流浪狗放在他的双肩包上。                                                                                                                                                        ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160425/c25chinanuclear/" target="nyt-mirror">中国计划在南海建立海上浮动核电站</a>
 </h2>
