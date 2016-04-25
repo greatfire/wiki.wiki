@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160425/c25trade/" target="nyt-mirror">美国工会撤回限制铝进口请愿行动</a>
+</h2>
+<p>要求对铝进口全面提高关税的请愿主要针对中国，但却受到加拿大政府和工人、铝业公司的强烈反对。加拿大在其他国际市场受中国铝出口影响，对美国出货量增加。香港——美国钢铁工人联合会(United Steelworkers)之前开展行动，推动美国政府限制所有铝材进口，但在遭到铝业公司、加拿大政府和甚至该工会的加拿大成员的反对之后，他们无限期暂停了这项不同寻常的行动。上周五，联合会撤回了上周一向美国一个国际贸易委员会提交的请愿书，在此之前，一个铝业行会同意与联合会合作，解决他们关切的主要问题：中国的铝产能过剩以及铝材出口。“对于中国的铝产能过剩，铝业协会(The Aluminum Association)...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160425/t25dogs/" target="nyt-mirror">时报读者会：那些流浪狗教给我的事</a>
 </h2>
 <p>全世界据估有7.5亿只流浪狗，他们生活在海边、乡间，甚至博物馆。时报邀请读者讲述与流浪狗的难忘经历：有些小狗留下来成为了他们的家人和朋友，有些则永远地消失了。                Nagesh Ohal                孟买，一个去上学的男生将一只流浪狗放在他的双肩包上。                                                                                                                                                        ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160421/c21subs/" target="nyt-mirror">俄罗斯加大潜艇巡航力度，美俄军事对抗升级</a>
 </h2>
 <p>俄罗斯不仅在北大西洋炫耀武力，争夺水下霸主地位，还在扩充核武，增强网络战能力。美军官员称双方“回到大国竞争年代”，竞相升级军事装备，对抗加剧。                Anatoly Maltsev/European Pressphoto Agency                2014年，柴电攻击潜艇“顿河畔罗斯托夫”号(Rostov-on-Don)在俄罗斯圣彼得堡下水。                                    Lev Fedoseyev/TASS, via Getty Images                    今年3月，两艘核动力巡航导弹潜...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160421/c21ladysalon/" target="nyt-mirror">在北京女性书店讨论哲学、腋毛和烤蛋糕</a>
-</h2>
-<p>雨枫书馆是大陆少有的几家面向女性的书店之一，现已成为寻求精神满足的职业女性的港湾。她们在这里交流家庭和事业，讨论女权主张，寻找生活的方向和内心的力量。                Gilles Sabrie for The New York Times                本月，雨枫书馆的创始人许春宇在北京。从两年前开业以来，雨枫书馆已经成了寻求精神满足的职业女性的港湾，是她们交流和经营家庭及事业有关的建议的地方。                                    Gilles Sabrie for The New York Times             ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
