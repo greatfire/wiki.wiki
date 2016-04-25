@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ic2r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利总统选举呈右倾趋势</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）右翼民粹主义色彩浓厚的自由党候选人霍费尔（Norbert Hofer）在日前（4月24日）举行的奥地利下届总统选举首轮投票中获得约36%的得票率，排名第一。这一结果对传统的奥地利大党-人民党和社民党是一大打击。根据该国选举法，霍费尔将与排名第二的绿党阵营推举的候选人范德贝伦（Alexander van der Bellen，得票率20%）在下月22日举行的第二轮投票中一决雌雄。</p>
+<p>
+<b>失利者是传统的"全民党"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19212489/19211521" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19211521_404,00.jpg" alt="Österreich Wahl 2016 Alexander Van der Bellen" title="绿党阵营候寻人范德贝伦排名第二"></a>
+<p>绿党阵营候寻人范德贝伦排名第二</p>
+</div>
+<p>传统的两大"全民党"-奥地利社民党和人民党候选人失去参与第二轮竞争资格。这是1945年以来的第一次。人民党候选人科尔（Andreas Khol）和社民党候选人洪茨德费尔（Rudolf Hundstorfer）惨败，得票率均在11%上下。这是现代奥地利历史上第一次出现总统不由这两大政党出人担任的情况。对以蓝色为标志的自由党而言，首轮投票结果意味着1956年建党以来第一次在国家层面获胜。该党主席施特拉赫（Heinz-Christian Strache）称，这是"历史性的一天"，奥地利开启了"政治新时代"。他确信，社民党和人民党这两个传统大党的糟糕得票率显示出了人民对红黑大联合政府政策的强烈不满。</p>
+<p>
+现任联邦政府总理费曼（Werner Faymann，社民党籍）指出，投票结果是对政府发出的一个警告，人民党和社民党必须加强合作。副总理米特雷内尔（Reinhold Mitterlehner，人民党籍）承认这是"一个令人失望的结果"。他表示，大联合政府应"重振旗鼓"，不能再失去"最后一次机会"。</p>
+<p>
+航空工程师霍费尔现年45岁，现任奥地利议会副议长，是奥地利历届总统候选人中年龄最轻的。分析家认为，他尤其吸引年轻选民。首轮投票前公布的最后一次选情调查结果曾显示，绿党阵营推举的候选人范德贝伦会小幅领先于他。曾长期担任绿党主席的前大学教授范德贝伦最初以无党派身份出马竞争，后得到绿党支持。得票率排名第三的是以独立人士资格参与竞选的前宪法法院院长格里斯（Irmgard Griss）。成为奥地利首位女总统的希望虽未实现，但这位此前在公众中并不出名的女法官取得如此骄人的成绩，对独立人士阵营而言，是一大成功。</p>
+<p>
+<b>"奥地利优先"</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19212489/19211554" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19211554_404,00.jpg" alt="Österreich Wahl 2016 Irmgard Griss" title="独立人士格里斯"></a>
+<p>独立人士格里斯</p>
+</div>
+<p>第二次世界大战结束以来轮流执政的两个"全民党"在选民中的支持率呈下降趋势已历多年。尽管人民党籍的费曼总理的政府从去年秋季以来收紧了难民政策，但右翼民粹主义的自由党仍从难民危机中捞取到大量政治资本。霍费尔威胁说，若政府不在难民问题上实施更严格措施，作为总统，他就将解散现政府。在"奥地利优先"的口号下，自由党在长达数月的时间里一直利用难民问题为自己造势。</p>
+<p>
+与联邦德国类似，奥地利总统在传统上主要扮演代表人角色，不过，他有权任命政府总理，并可在特定情况下宣布解散议会。</p>
+<p>
+已蝉联一届的现总统菲舍尔（Heinz Fischer，社民党籍）不能再度竞选连任。在第二轮投票中，左翼阵营和温和派右翼有可能联合支持范德贝伦。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ibxi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔与奥巴马显示一致立场</a>
 </h2>
 <p>
@@ -751,31 +794,6 @@ rechts
 大众集团预计，2016年的营业额可能将面临缩水，但是有望重新实现盈利。</p>
 <p>
 据下萨克森州州长魏尔(Stephan Weil)透露，由于"尾气门"事件造成的经济影响，大众集团董事会成员的奖金将缩水30%。不过，奖金缩水部分将被转化为股票的形式；如果在3年后这些股票增殖幅度超过1/4，这部分被暂时"扣留"奖金将依然会被发放给董事会成员。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件再起波澜： 默克尔承认说错话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五（4月22日）默克尔在柏林表示："4月4日那天我说了' 故意伤害'这几个词，对此我感到十分懊恼。"4月4日联邦政府发言人赛博特（Steffen Seibert）表示，默克尔与土耳其总理达武特奥卢（Ahmet Davutoglu）互通电话，双方谈论德国电视二台主持人波默曼拿土耳其总统埃尔多安开涮的问题时，默克尔使用了这种表述。默克尔说，现在想起来，这种说法是不对的。因为这种说法会令人错误地以为，作为总理，言论自由和新闻自由不再重要。不过，对她来说，现在以及将来，这些都会是重要的价值："这是我在所有对话中奉行的准则。"</p>
-<p>
-默克尔本周末将前往土耳其，与土方谈论的话题也包括人权问题。她表示有两种处理问题与批评的方式--公开和幕后："但是人权、自由、新闻自由是不可或缺的。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19209146/19171350" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19171350_404,00.jpg" alt="Bildkombo Jan Böhmermann und Recep Tayyip Erdogan" title="波默曼在节目中朗读了讽刺埃尔多安的打油诗"></a>
-<p>波默曼在节目中朗读了讽刺埃尔多安的打油诗</p>
-</div>
-<p>法新社报道指出，默克尔这次行程中不包括与土耳其总统埃尔多安（Recep Tayyip Erdogan）的会面。她表示，本次访问的重点是土叙边境的难民危机："不过，与土耳其总理的会晤过程中当然会谈论所有的问题。</p>
-<p>
-波默曼上周宣布暂时中止电视工作。此前德国总理默克尔宣布，联邦政府经过审议后，决定接受土耳其总统埃尔多安的要求，授权德国司法部门审理波默曼涉嫌对埃尔多安进行人身侮辱一案。电视二台则表示将全力支持波默曼。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
