@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160425/t25rutenberg/" target="nyt-mirror">在Snapchat时代，大选丑闻转瞬即逝</a>
+</h2>
+<p>在“点击刷新”的政治文化里，新闻周期以秒计。特朗普意识到，如果你经常发布流媒体文件，就能摆脱最新的麻烦，加速大众的健忘症，他藉此掌握了这个注意力短暂的时代。                Ian Thomas Jansen-Lonnquist for The New York Times                今年2月，Snapchat的彼得·汉比在报道新罕布什尔州曼彻斯特举行的一个约翰·卡西奇竞选活动。                 现代的每一次美国总统选举，至少从部分上讲，都是由当时最酷的新媒体发展所定义的。2000年有电子邮件，那跟传真可是天壤之别。竞选团队可以随时把他们的讯息...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160425/c25dulong/" target="nyt-mirror">中国的独龙族面临现代化“蜕变”</a>
 </h2>
 <p>在云南的一个偏僻河谷，生活着中国近全部的七千独龙族人口。现在，公路将这里的隔绝打破，附近修建了至少两座水电站，旅馆如雨后春笋般冒出。他们能接受这种跳跃式发展吗？                Gilles Sabrie for The New York Times                21岁的孔明清（音）准备种植草果。独龙人没有多少曾在峡谷外生活，但他是个例外。                中国独龙江乡——这座狭长的河谷是中国最为原始偏远的地区之一。猴子、亚洲黑熊和稀有的羚羊在雨水浸透的森林中出没，下面是一湾碧绿的江水。春天的时候，山坡上开满了粉色的杜鹃。直到两年前，这里下雪就会导...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>朝鲜建议韩国允许出逃的13名餐厅员工在板门店与家人会面，遭韩方拒绝。涉事餐厅其他服务员在平壤接受采访称，出逃者被餐厅经理及韩国当局合谋诱骗。                Joseph Campbell/Reuters                中国宁波，一家店门紧闭的朝鲜餐厅外悬挂着中国和朝鲜国旗。据称本月13名朝鲜餐厅员工出逃至韩国，但平壤方面称他们遭到了绑架。                韩国首尔——朝鲜周四提议，派家人与本月抵达韩国的13名朝鲜餐厅工作人员见面。韩国称这一事件是一场罕见的集体出逃。韩国立即拒绝了提议，称其是一种宣传，并重申那些朝鲜人为自愿脱北。朝鲜要求将他们送回，...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22taiwan/" target="nyt-mirror">台湾籍电话诈骗嫌疑人遣送大陆后认罪</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinaxi/" target="nyt-mirror">习近平有了新头衔——习总指挥</a>
 </h2>
 <p>官媒报道习近平视察军委联合作战指挥中心的文章中，使用了习近平的新头衔：军委联指总指挥。分析人士认为，这个头衔反映了习更直接控制军队的意图。                CCTV, via Associated Press                周三，中国国家主席习近平（前排中）在北京的中央军委联合作战指挥中心。                香港——中国国家主席习近平周三身穿迷彩服来到中央军委联合作战指挥中心视察，他敦促那里的官兵努力建设一个“能打胜仗”的联合作战指挥系统，据官方新闻媒体报道。身为中国共产党总书记的习近平，也是负责国内武装力量的中央军事委员会的主席。在他周三视察之后，...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22shakespear-answers/" target="nyt-mirror">莎士比亚冷知识小测试答案</a>
-</h2>
-<p>莎士比亚冷知识小测试的答案。                Geoff Pugh/EPA                1610年前后，威廉·莎士比亚的一张画像。                                    Folger Shakespeare Library                    莎士比亚的《维洛那二绅士》的绘画作品。                                        National Portrait Gallery/European Pressphoto Agency                          ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
