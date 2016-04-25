@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
+</h2>
+<p>一辆搭载中国江苏青旅社旅游团的游览巴士在台湾的高速公路上翻覆，造成死伤，伤者目前已经送医治疗中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160425_press_review_china_debt" target="bbc-mirror">英媒：中国新一轮经济增长接近峰值</a>
+</h2>
+<p>周一（4月25日）英国媒体关注中国最新的债务问题，担心到今年夏末中国经济后力不继，新一轮经济增长和对大宗商品的需求希望将破灭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160425_beijing_car_show_2016" target="bbc-mirror">2016北京车展：SUV和新能源汽车成赢家</a>
 </h2>
 <p>在全球竞争的不断上升，和汽车市场销售增长放缓的背景下，本次车展最大亮点在SUV车型和新能源汽车。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_japan_china_island_boat" target="bbc-mirror">日本：中国海警船连续多天“入侵领海”</a>
 </h2>
 <p>负责冲绳海域的日本海上保安本部说，三艘中国的海警船在周日“入侵”了尖阁诸岛、也就是中国所称钓鱼岛附近海域。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_hongkong_mingpao_protest" target="bbc-mirror">香港《明报》专栏作家开天窗声援解职编辑</a>
-</h2>
-<p>香港《明报》为周日的三个空白专栏刊登编者按称，裁减员工出于节省开支政策，将坚持编辑方针不变。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_prince_cremation" target="bbc-mirror">美国歌星“王子”举行私人火葬仪式</a>
-</h2>
-<p>公关代表证实，美国歌星“王子”（Prince）的遗体已经在亲朋好友等参加的一场小型私人仪式中被火化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
