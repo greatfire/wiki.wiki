@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160425_yuan_yafei_house_of_fraser" target="bbc-mirror">中国富豪袁亚非考虑出售弗雷泽百货商店</a>
+</h2>
+<p>中国三胞集团主席袁亚非正考虑出售两年前刚刚收购的英国老牌弗雷泽百货商店集团（House of Fraser）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
 </h2>
 <p>一辆搭载中国江苏青旅社旅游团的游览巴士在台湾的高速公路上翻覆，造成死伤，伤者目前已经送医治疗中。</p>
@@ -95,11 +101,17 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻 官媒讥失败</a>
+</h2>
+<p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_japan_tourism_chinese_tourist" target="bbc-mirror">特稿：访日游客涌至 中国游客行为聚焦</a>
 </h2>
 <p>日本政府观光厅宣布，2015年度的访日外国游客已突破2000万人次。其中今年3月访日游客达200万人次，创下单月最大纪录。观光厅长官田村明比古说，其中最骄人的旅客增长数字来自中国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_serbia_election" target="bbc-mirror">塞尔维亚选举：亲欧盟现任总理宣布获胜</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_india_jugdes_number_warning" target="bbc-mirror">印度法官人数不足 积压案件堆积如山</a>
 </h2>
 <p>印度最高法院首席法官塔库尔向印度总理莫迪发出呼吁，要求雇佣更多的法官，以处理堆积如山的积压案件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_obama_us_syria" target="bbc-mirror">奥巴马：美国不会向叙利亚派遣地面部队</a>
-</h2>
-<p>奥巴马访英期间接受英国广播公司BBC采访说，美国、或者英国派遣地面部队进入叙利亚推翻阿萨德政权将是“错误”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_austria_election" target="bbc-mirror">奥地利总统大选 右翼政党领先</a>
-</h2>
-<p>右翼反移民的政党“自由党”候选人很可能没有获得50%以上的选票，奥地利将进入第二轮总统选举投票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
