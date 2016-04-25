@@ -33,7 +33,7 @@
 </h2>
 <p>北京京剧院证实京剧泰斗梅兰芳幼子梅葆玖病逝，享年82岁。他生前曾持续提倡推广繁体字与书法等文化。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：政府“阻碍”独立调查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>塞尔维亚24日举行议会选举，亲西方的现任总理武契奇宣布，他所领导的政党获得半数选票。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
 </h2>
