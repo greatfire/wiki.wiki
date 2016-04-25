@@ -21,7 +21,7 @@
 </h2>
 <p>香港的《南华早报》援引中国消息人士的话说，中国将从今年晚些时候起在南海的黄岩岛展开填海工程。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_india_cancel_uighur_isa_visa" target="bbc-mirror">印度被指因北京压力取消维族异见人士签证</a>
 </h2>
