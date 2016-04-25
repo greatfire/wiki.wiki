@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_eu_china_products" target="bbc-mirror">欧盟：逾六成危险产品系“中国制造”</a>
+</h2>
+<p>欧盟消费者事务专员尧罗娃说，她将在6月前往北京，希望能够阻止大量的危险产品进入欧盟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_japan_parties" target="bbc-mirror">日本“民进党”访台湾 会晤蔡英文谈重生</a>
 </h2>
 <p>日本民进党访问台湾，并与台湾民进党候任总统蔡英文会面，日本民进党更好奇台湾民进党是“如何重生”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_hong_kong_independence_dispute" target="bbc-mirror">观察：香港律政司长称“港独”违反基本法引各界热议</a>
 </h2>
 <p>香港律政司司长袁国强上周六表示“港独”违反《基本法》，律政司会严肃处理。提倡“港独”或“民族自决”的新政治组织担忧言论自由被打压，对“港独有罪”的不同看法掀起论战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_peking_opera_mei_baojiu" target="bbc-mirror">京剧泰斗梅兰芳之子梅葆玖因病逝世</a>
-</h2>
-<p>北京京剧院证实京剧泰斗梅兰芳幼子梅葆玖病逝，享年82岁。他生前曾持续提倡推广繁体字与书法等文化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
