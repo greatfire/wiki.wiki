@@ -39,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马称，朝鲜仍在继续其“挑衅行为”，希望中国能加大施加压力。此前，朝鲜证实试验潜艇发射导弹“大获成功”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_india_jugdes_number_warning" target="bbc-mirror">印度法官人数不足 积压案件堆积如山</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>奥巴马访英期间接受英国广播公司BBC采访说，美国、或者英国派遣地面部队进入叙利亚推翻阿萨德政权将是“错误”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_austria_election" target="bbc-mirror">奥地利总统大选 右翼政党领先</a>
 </h2>
 <p>右翼反移民的政党“自由党”候选人很可能没有获得50%以上的选票，奥地利将进入第二轮总统选举投票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_china_asean_southsea" target="bbc-mirror">中国称与东南亚三国达成南海共识</a>
 </h2>
