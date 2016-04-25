@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_mingpao_more_empty_columns" target="bbc-mirror">《明报》专栏作者接力开天窗声援被解职总编</a>
+</h2>
+<p>香港《明报》星期一(4月25日)又有两位专栏作者接力“开天窗”，抗议该报解雇笔名“安裕”的执行总编姜国元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160425_press_review_china_debt" target="bbc-mirror">英媒：中国新一轮经济增长接近峰值</a>
 </h2>
 <p>周一（4月25日）英国媒体关注中国最新的债务问题，担心到今年夏末中国经济后力不继，新一轮经济增长和对大宗商品的需求希望将破灭。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>2016北京国际汽车展览会（2016北京车展）于周一（4月25日）至5月4日举行。中外汽车业界今年有哪些新车展示？来看看BBC中文网的图辑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
 </h2>
 <p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_japan_tourism_chinese_tourist" target="bbc-mirror">特稿：访日游客涌至 中国游客行为聚焦</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_northkorea_rockets" target="bbc-mirror">“朝鲜在非军事区以北部属多管火箭”</a>
 </h2>
 <p>来自韩国的消息称，朝鲜在韩朝非军事区以北地区，部署了300座新型多管火箭，韩国首都首尔及周边地区都在射程范围之内。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_japan_china_island_boat" target="bbc-mirror">日本：中国海警船连续多天“入侵领海”</a>
-</h2>
-<p>负责冲绳海域的日本海上保安本部说，三艘中国的海警船在周日“入侵”了尖阁诸岛、也就是中国所称钓鱼岛附近海域。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
