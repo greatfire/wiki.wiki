@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：当局“阻碍”独立调查</a>
+</h2>
+<p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
 </h2>
 <p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_north_korea_missile" target="bbc-mirror">朝鲜称成功试射潜射导弹　外相列停核试条件</a>
 </h2>
 <p>朝鲜称最高领导人金正恩满意最新一次潜射弹道导弹试射，外相李洙墉则公开列出朝鲜停止核试验的条件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160423_uk_students_visa_curtailment" target="bbc-mirror">英国内政部每年缩短三万余学生签证惹争议</a>
-</h2>
-<p>BBC获取的数据显示，过去三年英国内政部每年缩短超过三万名非欧盟学生的签证，遭到学生组织的批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
