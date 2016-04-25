@@ -69,7 +69,7 @@
 </h2>
 <p>上周失踪的中国理财基金望洲财富董事长杨卫国强烈否认自己拿走了股东的钱，并表示他是在做一个短暂的私人旅行。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_south_china_sea_scarborough_construction" target="bbc-mirror">“中国将在有领土争议的黄岩岛展开填海工程”</a>
 </h2>
