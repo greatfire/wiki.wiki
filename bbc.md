@@ -45,7 +45,7 @@
 </h2>
 <p>根据中国人大常委会正在三审中的草案，海外非政府组织（NGO）如果被列入公安部门黑名单，将不得在中国设立代表机构或活动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">中国观察：马步芳评议继续发酵涉及宗教敏感</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>今年3月22日布鲁塞尔遭遇连环袭击，马尔比克（Maelbeek）地铁站刚开出的一辆列车上自杀炸弹爆炸，16人丧生。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_faeces_bacteria_found_kfc_ice" target="bbc-mirror">BBC调查：肯德基快餐店冰中发现粪便细菌</a>
 </h2>
 <p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160425_fooc_nepal_earthquake" target="bbc-mirror">记者来鸿：凤凰涅槃心痛依旧的藏人小村</a>
 </h2>
