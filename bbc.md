@@ -93,7 +93,7 @@
 </h2>
 <p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160425_fooc_nepal_earthquake" target="bbc-mirror">记者来鸿：凤凰涅槃心痛依旧的藏人小村</a>
 </h2>
