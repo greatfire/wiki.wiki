@@ -33,7 +33,7 @@
 </h2>
 <p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160425_fooc_nepal_earthquake" target="bbc-mirror">记者来鸿：凤凰涅槃心痛依旧的藏人小村</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>一辆搭载中国江苏青旅社旅游团的游览巴士在台湾的高速公路上翻覆，造成死伤，伤者目前已经送医治疗中。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_mingpao_more_empty_columns" target="bbc-mirror">《明报》专栏作者接力开天窗声援被解职总编</a>
 </h2>
 <p>香港《明报》星期一(4月25日)又有两位专栏作者接力“开天窗”，抗议该报解雇笔名“安裕”的执行总编姜国元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160425_press_review_china_debt" target="bbc-mirror">英媒：中国新一轮经济增长接近峰值</a>
 </h2>
