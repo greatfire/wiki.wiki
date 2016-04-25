@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160425/c25dulong/" target="nyt-mirror">中国的独龙族面临现代化“蜕变”</a>
+</h2>
+<p>在云南的一个偏僻河谷，生活着中国近全部的七千独龙族人口。现在，公路将这里的隔绝打破，附近修建了至少两座水电站，旅馆如雨后春笋般冒出。他们能接受这种跳跃式发展吗？                Gilles Sabrie for The New York Times                21岁的孔明清（音）准备种植草果。独龙人没有多少曾在峡谷外生活，但他是个例外。                中国独龙江乡——这座狭长的河谷是中国最为原始偏远的地区之一。猴子、亚洲黑熊和稀有的羚羊在雨水浸透的森林中出没，下面是一湾碧绿的江水。春天的时候，山坡上开满了粉色的杜鹃。直到两年前，这里下雪就会导...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160425/c25whletter/" target="nyt-mirror">奥巴马解开任内困扰世人最久的一个谜团</a>
 </h2>
 <p>奥巴马就任总统之后，曾在白宫椭圆形办公室占有一席之地的那尊丘吉尔半身像就被送回英国。究竟发生了什么？奥巴马近日亲自解开谜团。不过，白宫官员的前后说辞并不一致。                Brendan Smialowski for The New York Times                在乔治·W·布什总统2008年摄于白宫椭圆形办公室的一张照片中，他的身后有一尊温斯顿·丘吉尔像。                德国汉诺威——这可能是奥巴马总统执政期间困扰世人最久的谜团之一：曾在椭圆形办公室(Oval Office)占有一席之地的那尊温斯顿·丘吉尔(Winston Church...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22shakespear-answers/" target="nyt-mirror">莎士比亚冷知识小测试答案</a>
 </h2>
 <p>莎士比亚冷知识小测试的答案。                Geoff Pugh/EPA                1610年前后，威廉·莎士比亚的一张画像。                                    Folger Shakespeare Library                    莎士比亚的《维洛那二绅士》的绘画作品。                                        National Portrait Gallery/European Pressphoto Agency                          ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22afghanwomen3/" target="nyt-mirror">被侮辱的与被损害的（下）：正义何时到来？</a>
-</h2>
-<p>阿富汗刑事诉讼的漏洞、死亡时间的不确定，让杀人者受到的刑罚减轻。49个男人杀害1个女人却得不到应有惩罚。最高法院是否重审悬而未定，阿富汗女性的未来到底在哪？                Lynsey Addario for The New York Times                法尔昆达没有完工的墓地。                                    Lynsey Addario for The New York Times                    法尔昆达的舅舅在她生前的卧室里。                    阅读：时报普利策奖作品：...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>

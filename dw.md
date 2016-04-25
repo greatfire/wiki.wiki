@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IcHm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟进口“危险商品”多数来自中国</a>
+</h2>
+<p>
+<p>
+（德国之声）欧盟委员会的消费者保护机构周一（4月25日）公布了2015年度欧盟"危险商品"快速预警系统（Rapex）的统计报告。报告显示，去年欧盟市场上共有2000多件商品被拉响了"警报"。其中占比例最多的是玩具（27%）、服装、纺织品和装饰用品（17%）。</p>
+<p>
+从危险的类型来看，有害化学成分（25%）和可能导致受伤的危险（22%）排在最前列。最常见的包括含有镍、铅等有害重金属成分的时尚饰品，以及含有鄰苯二甲酸酯类（<i>Phthalate</i><i>）</i>塑化剂的玩具等。这种塑化剂能对男性的生殖系统造成影响，尤其对幼儿危害更大。</p>
+<p>
+与往年一样，中国是危险商品的最大来源国。2015年欧盟产品安全预警系统记录在案在的危险商品中，62%来自中国。欧盟进口的商品中，中国产品的比例也是最大的。</p>
+<p>
+为此欧盟已同中国建立了重点合作机制。预警系统每登记一件来自中国的产品，就会向中国有关部门通报信息，以便后者能及时同生产商及出口商取得联系。迄今为止，中国方面已对11540件产品进行了立案跟踪，并对其中3748件采取了善后处理。不过在许多情况下已无法找到出口或生产厂家。负责消费者保护的欧盟委员约洛娃（Věra Jourová）表示，她今年6月将访问中国，将与中方商讨产品安全领域的进一步合作。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19213414/18334009" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18334009_401,00.jpg" alt="Vera Jourova EU Kommissarin Rapex Bericht 2015 " title="欧盟消费者保护委员Věra Jourová（右）"></a>
+<p>欧盟消费者保护委员Věra Jourová（右）</p>
+</div> <p>
+在产品安全方面，欧盟委员会面临的另一个挑战是跨境电商。据统计，从2006年到2015年，在网上购物的欧盟消费者数量上升了27%；去年有65%欧盟居民在网上购物。随着跨境电商的增加，越来越多的欧洲人在网上购买的商品直接来自欧盟以外，在出产地可能没有经过安全检测，或检测标准不同。</p>
+<p>
+欧盟委员会表示，目前已同海关、边检以及购物网站开展合作，以期在这方面将继续完善预警机制。</p>
+<p>
+欧盟在产品安全快速预警机制建立于2003年。一旦有欧盟成员国发现可能危害消费者健康的非食用产品，即可通过这一机制与其他欧盟国家和欧盟委员会实现信息共享，并使在欧盟范围内采取对应措施（如禁售、退货、召回、禁止入关等）成为可能。目前除欧盟28个成员国外，冰岛、列支敦士登和挪威也是这一系统的成员。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IcDr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京汽车展开幕      SUV仍为增长亮点</a>
 </h2>
 <p>
@@ -218,7 +249,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ic2r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利总统选举呈右倾趋势</a>
 </h2>
@@ -744,35 +775,6 @@ rechts
 莱克多巴胺会刺激动物的交感神经，促进新陈代谢，使脂肪较不容易堆积体内，可增加畜禽瘦肉比例，所以又俗称瘦肉精。各国对饲料中添加莱克多巴胺规定不一，欧盟、中国等禁止添加，美国、加拿大等则开放，而台湾目前仅开放用于牛饲料。</p>
 <p>
 <em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IbFV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本又一内阁大臣参拜靖国神社</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本法务大臣岩城光英在春祭期间参拜供奉着250万战争亡灵，其中包括14名甲级战犯的靖国神社。</p>
-<p>
-德新社引述岩城光英的话称，"不论哪个国家都会向为国捐躯者表示敬意。至于怎么实行，这是遵循各国传统进行的。"</p>
-<p>
-日本首相安倍晋三周四（4月21日）春祭开始当天向靖国神社提供供品，本人没有亲自到场参拜。</p>
-<p>
-周五，日本内阁总务大臣高市早苗同约90名国会议员集体前往神社参拜。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19209429/18792293" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18792293_401,00.jpg" alt="Japan Politiker am Yasukuni Schrein in Tokyo" title="靖国神社（资料照片）"></a>
-<p>靖国神社（资料照片）</p>
-</div> <p>
-此举引发亚洲邻国的不满，尤其是中韩两国的批评，认为这是日本美化战时侵略的行径。韩联社引述韩国外交部发言人赵俊赫在一次例行记者会上的谴责称，韩方对日本首相安倍晋三再次向供奉有二战甲级战犯、美化殖民统治与侵略战争的靖国神社献上祭品深表忧虑。</p>
-<p>
-中国官媒新华社引述中国外交部发言人华春莹说，"我们希望日本政界秉持正确历史观，多做有利于日本同亚洲邻国实现和解、增进互信的事。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
