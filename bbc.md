@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_japan_tourism_chinese_tourist" target="bbc-mirror">特稿：访日游客涌至 中国游客行为聚焦</a>
+</h2>
+<p>日本政府观光厅宣布，2015年度的访日外国游客已突破2000万人次。其中今年3月访日游客达200万人次，创下单月最大纪录。观光厅长官田村明比古说，其中最骄人的旅客增长数字来自中国。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_serbia_election" target="bbc-mirror">塞尔维亚选举：亲欧盟现任总理宣布获胜</a>
 </h2>
 <p>塞尔维亚24日举行议会选举，亲西方的现任总理武契奇宣布，他所领导的政党获得半数选票。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_nkorea_nuclear_un" target="bbc-mirror">联合国安理会谴责朝鲜试射潜艇弹道导弹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_bangladeshi_death" target="bbc-mirror">孟加拉教授被疑似伊斯兰极端者砍死</a>
 </h2>
 <p>孟加拉警方说，西迪克教授之死与此前疑似伊斯兰极端分子杀害世俗博客作者、无神论者的案件相似。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160423_germany_ttip_protest" target="bbc-mirror">德国民众游行抗议跨大西洋贸易协议</a>
-</h2>
-<p>成千上万民众在德国汉诺威示威游行，抗议跨大西洋贸易及投资伙伴协议（TTIP）草案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
