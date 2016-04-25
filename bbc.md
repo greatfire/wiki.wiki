@@ -39,7 +39,7 @@
 </h2>
 <p>中国三胞集团主席袁亚非正考虑出售两年前刚刚收购的英国老牌弗雷泽百货商店集团（House of Fraser）。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>巴拿马文件曝光，中国和西方均榜上有名。但中国封锁消息的做法，也引发全球对其解决腐败问题的诚意和能力的质疑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160425_beijing_car_show_2016" target="bbc-mirror">2016北京车展：SUV和新能源汽车成赢家</a>
 </h2>
