@@ -21,7 +21,7 @@
 </h2>
 <p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
 </h2>
@@ -39,19 +39,25 @@
 </h2>
 <p>周一（4月25日）英国媒体关注中国最新的债务问题，担心到今年夏末中国经济后力不继，新一轮经济增长和对大宗商品的需求希望将破灭。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/04/160425_cr_ccp_anti-corruption" target="bbc-mirror">点评中国：中共反腐败能够成功吗？</a>
+</h2>
+<p>巴拿马文件曝光，中国和西方均榜上有名。但中国封锁消息的做法，也引发全球对其解决腐败问题的诚意和能力的质疑。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160425_beijing_car_show_2016" target="bbc-mirror">2016北京车展：SUV和新能源汽车成赢家</a>
 </h2>
 <p>在全球竞争的不断上升，和汽车市场销售增长放缓的背景下，本次车展最大亮点在SUV车型和新能源汽车。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_hong_kong_independence_dispute" target="bbc-mirror">观察：香港律政司长称“港独”违反基本法引各界热议</a>
 </h2>
 <p>香港律政司司长袁国强上周六表示“港独”违反《基本法》，律政司会严肃处理。提倡“港独”或“民族自决”的新政治组织担忧言论自由被打压，对“港独有罪”的不同看法掀起论战。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_peking_opera_mei_baojiu" target="bbc-mirror">京剧泰斗梅兰芳之子梅葆玖因病逝世</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_china_asean_southsea" target="bbc-mirror">中国称与东南亚三国达成南海共识</a>
 </h2>
 <p>中国外长王毅表示，与文莱、柬埔寨和老挝三国达成共识：南海争议不是东盟和中国之间的问题，不应该影响中国与东盟关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_solar_impulse_pacific" target="bbc-mirror">阳光动力号太阳能飞机完成太平洋之旅</a>
-</h2>
-<p>阳光动力号继续环球飞行，从夏威夷起飞后，横越太平洋抵达美国加州。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

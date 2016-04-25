@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ic6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波恩樱花节</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周末（4月23、24日），街道两旁种植着成排樱花树的波恩赫尔（Heerstraße）大街人群熙攘，吸引了众多前来赏花的游客。虽然突来的寒流寒气袭人，天公不作美，但令人欣慰的是，至少在樱花节期间，所有樱花绽放，景色宜人。</p>
+<p>
+对于日本人来说，樱花节是其文化的一个重要象征。日本庆贺樱花节已经有上千年的历史。记者本以为会有成群的日本人前来波恩赏花，因为在德国的北威州生活着大约12.500名左右的日本人。然而，第一批前来赏花的大约20位左右的亚洲人，却分别来自中国、韩国、越南或者泰国。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19212745/19211649" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19211649_404,00.jpg" alt="Kirschblütenfest Bonn 2016" title="前来波恩观赏樱花的日本大学生"></a>
+<p>前来波恩观赏樱花的日本大学生</p>
+</div> 
+<p>
+人群中终于出现了几位来自日本的大学交换生。 真吉、梅和彦爽快地答应记者，谈一谈他们家乡的樱花节。</p>
+<p>
+<b>春天的节日</b></p>
+<p>
+他们当中的梅今年2月刚刚来到德国。她在科隆国际学院学习几个月的服装设计。在她位于东京东北部的家乡松户，有着全日本最富盛名的100条樱花街当中的一条。她说，要想沿着她家乡的樱花街走到尽头，大约要走一个半小时。"根据气象台的预报，2月份就开始进入樱花盛开的季节。"樱花节是日本最重要的节日之一。它意味着春天的到来。</p>
+<p>
+<b>樱花节"赏花"</b></p>
+<p>
+梅说，日语樱花节（Hanami ）实际上是赏花的意思。赏花期间除了能够令人怡情养性之外，也举行很多庆贺樱花盛开的庆祝活动，但是与波恩这里的庆贺形式不同。梅说："一般是举行阅兵式或者表演传统的舞蹈。不像这里现场演奏音乐。当我在这里听到说唱乐时，我感到非常惊讶。"另一位日本大学生彦的家乡仙台根本就没有举行庆祝樱花盛开的节日，但是河岸旁种植着大量樱花树。人们可以坐在岸边赏景观花。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19212745/19156195" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19156195_404,00.jpg" alt="Japan Jahreszeiten Kirschblüten" title="樱花节是日本重要节日之一"></a>
+<p>樱花节是日本重要节日之一</p>
+</div>
+<p>从去年9月就来到科隆的日本大学生真吉也谈了波恩樱花节与其家乡樱花节的许多不同之处。她认为首先德国樱花的形状与日本樱花有别，日本的樱花要小一些。她说:"樱花节赏花时，我们主要是和朋友一起在樱花树下野餐，而在这里人们只是逛街。"尽管如此，来自京都的这位22岁日本大学生还是对在德国也能看到这么多的樱花充满感激之情。在欧洲人看来这不免有些夸张，但是在日本，表达感激之情是日本民族的核心价值观。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ic50?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“人们觉得欧盟被收买了”</a>
 </h2>
 <p>
@@ -107,7 +150,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ibxi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔与奥巴马显示一致立场</a>
 </h2>
@@ -786,32 +829,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件后续：默克尔承认说错话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五（4月22日）默克尔在柏林表示："4月4日那天我说了' 故意伤害'这几个词，对此我感到十分懊恼。"4月4日联邦政府发言人赛博特（Steffen Seibert）表示，默克尔与土耳其总理达武特奥卢（Ahmet Davutoglu）互通电话，双方谈论德国电视二台主持人
-<a href="http://dw.com/zh/%E6%B3%A2%E9%BB%98%E6%9B%BC%E7%9A%84%E6%81%B6%E4%BF%97%E8%AF%97%E7%A9%B6%E7%AB%9F%E8%AF%B4%E4%BA%86%E5%95%A5/a-19192370">波默曼</a>拿土耳其总统埃尔多安开涮的问题时，默克尔使用了这种表述。默克尔说，现在想起来，这种说法是不对的。因为这种说法会令人错误地以为，作为总理，言论自由和新闻自由不再重要。不过，对她来说，现在以及将来，这些都会是重要的价值："这是我在所有对话中奉行的准则。"</p>
-<p>
-默克尔本周末将前往土耳其，与土方谈论的话题也包括人权问题。她表示有两种处理问题与批评的方式--公开和幕后："但是人权、自由、新闻自由是不可或缺的。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19209146/19171350" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19171350_404,00.jpg" alt="Bildkombo Jan Böhmermann und Recep Tayyip Erdogan" title="波默曼在节目中朗读了讽刺埃尔多安的打油诗"></a>
-<p>波默曼在节目中朗读了讽刺埃尔多安的打油诗</p>
-</div>
-<p>法新社报道指出，默克尔这次行程中不包括与土耳其总统埃尔多安（Recep Tayyip Erdogan）的会面。她表示，本次访问的重点是土叙边境的难民危机："不过，与土耳其总理的会晤过程中当然会谈论所有的问题。</p>
-<p>
-波默曼上周宣布暂时中止电视工作。此前德国总理默克尔宣布，联邦政府经过审议后，决定接受土耳其总统埃尔多安的要求，授权德国司法部门审理波默曼涉嫌对埃尔多安进行人身侮辱一案。电视二台则表示将全力支持波默曼。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
