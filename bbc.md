@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_faeces_bacteria_found_kfc_ice" target="bbc-mirror">BBC调查：肯德基快餐店冰中发现粪便细菌</a>
+</h2>
+<p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
 </h2>
 <p>一辆搭载中国江苏青旅社旅游团的游览巴士在台湾的高速公路上翻覆，造成死伤，伤者目前已经送医治疗中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_solar_impulse_pacific" target="bbc-mirror">阳光动力号太阳能飞机完成太平洋之旅</a>
 </h2>
 <p>阳光动力号继续环球飞行，从夏威夷起飞后，横越太平洋抵达美国加州。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_northkorea_rockets" target="bbc-mirror">“朝鲜在非军事区以北部属多管火箭”</a>
-</h2>
-<p>来自韩国的消息称，朝鲜在韩朝非军事区以北地区，部署了300座新型多管火箭，韩国首都首尔及周边地区都在射程范围之内。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
