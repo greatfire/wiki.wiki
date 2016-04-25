@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160425/c25chappatte/" target="nyt-mirror">奥巴马捎给卡梅伦的“口信”（漫画）</a>
+</h2>
+<p>奥巴马总统对英国进行了为期三天的访问，其间撰文评论，呼吁英国留在欧盟，遭到英国“脱欧派”反对。英国公投将于今年6月23日进行。                                                美国总统奥巴马利用访问之机劝说英国留在欧盟。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160425/c25nepal/" target="nyt-mirror">悲剧的尼泊尔童婚家庭</a>
 </h2>
 <p>尼泊尔是童婚比例最高的国家之一，41%的女孩和11%的男孩在18岁前就结了婚，地震可能使这一比例继续上升。他们经历着怎样的生活？                Stephanie Sinclair/Too Young to Wed                今年2月，16岁的阿妮塔在尼泊尔加德满都谷底地的卡加蒂农社举办婚礼。去年，尼泊尔经历大规模地震，与其他自然灾害一样，地震可能增加童婚的比例。                2015年4月25日，乌云在尼泊尔加德满都谷地上空聚集，山坡上的几个村庄下起了雨。在首都郊外的小型农社卡加蒂，25岁的杜尔加(Durga)正在煮自家收获的土豆，这时传...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>莎士比亚冷知识小测试的答案。                Geoff Pugh/EPA                1610年前后，威廉·莎士比亚的一张画像。                                    Folger Shakespeare Library                    莎士比亚的《维洛那二绅士》的绘画作品。                                        National Portrait Gallery/European Pressphoto Agency                          ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22afghanwomen3/" target="nyt-mirror">被侮辱的与被损害的（下）：正义何时到来？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22shakespear-quiz/" target="nyt-mirror">莎翁逝世400年，关于他的冷知识你知道多少</a>
 </h2>
 <p>今年是莎士比亚逝世400年，全世界戏剧迷都在准备纪念这位伟大文豪。通过这个测试，来看看这些关于莎翁的冷知识你都知道多少？                Geoff Pugh/EPA                1610年前后，威廉·莎士比亚的一张画像。                今年是莎士比亚逝世400周年。全世界戏剧迷都在准备纪念这位伟大文豪，《纽约时报》的这个小测试，可以让你了解一些关于莎翁的冷知识。欢迎在评论中提交您的答案。1、下面哪个词在莎士比亚的作品里出现的次数最多？BloodLoveKingSun2、下面哪句骂人的话语不是出自莎士比亚的作品？“你这个独眼爪、傻瓜蛋和色胚子！”...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22lin/" target="nyt-mirror">抛开光环和争议，林书豪只想做个好球员</a>
-</h2>
-<p>林书豪曾经被贴上过许多标签：不被看好者、救世主、身价虚高的雇佣兵。而本赛季在黄蜂，他终于摆脱了迷惘，找回了自己，也让人们重新认识了“可靠的球员”林书豪。                Steve Mitchell/USA Today Sports, via Reuters                NBA季后赛首轮第二场，黄蜂队的后卫林书豪运球突破热火队的戈兰·德拉季奇。                                    Scott Halleran/Getty Images                    去年12月的林书豪。社交媒体上的粉丝试图寻找出他本赛季不...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
