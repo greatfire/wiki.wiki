@@ -21,7 +21,7 @@
 </h2>
 <p>国际金融协会发表的报告警告说，如果出现人民币大幅贬值的状况，投资外流将会重新加速，并引发新一轮的竞争性货币贬值，</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">中国观察：马步芳评议继续发酵涉及宗教敏感</a>
 </h2>
