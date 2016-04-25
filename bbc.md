@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160425_beijing_car_show_2016" target="bbc-mirror">2016北京车展：SUV和新能源汽车成赢家</a>
+</h2>
+<p>在全球竞争的不断上升，和汽车市场销售增长放缓的背景下，本次车展最大亮点在SUV车型和新能源汽车。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_hong_kong_independence_dispute" target="bbc-mirror">观察：香港律政司长称“港独”违反基本法引各界热议</a>
 </h2>
 <p>香港律政司司长袁国强上周六表示“港独”违反《基本法》，律政司会严肃处理。提倡“港独”或“民族自决”的新政治组织担忧言论自由被打压，对“港独有罪”的不同看法掀起论战。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_ana_taiwan_china_tsai" target="bbc-mirror">观察：蔡英文上任前持续冷处理两岸议题</a>
 </h2>
 <p>中国大陆与台湾因“电信诈骗”再启交流，外界认为这些动作是针对新政府而来，然而候任总统蔡英文始终保持低调。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160424_china_religion_xi" target="bbc-mirror">习近平要求中国“坚持社会主义宗教理论”</a>
-</h2>
-<p>中国国家主席习近平在全国宗教工作会议上要求坚持马克思主义宗教观，坚决抵御境外宗教渗透与极端思想。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
