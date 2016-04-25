@@ -45,7 +45,7 @@
 </h2>
 <p>今年3月22日布鲁塞尔遭遇连环袭击，马尔比克（Maelbeek）地铁站刚开出的一辆列车上自杀炸弹爆炸，16人丧生。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_faeces_bacteria_found_kfc_ice" target="bbc-mirror">BBC调查：肯德基快餐店冰中发现粪便细菌</a>
 </h2>
