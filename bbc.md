@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_brussels_metro_return_normal" target="bbc-mirror">布鲁塞尔3月遭袭击地铁站全面恢复运营</a>
+</h2>
+<p>今年3月22日布鲁塞尔遭遇连环袭击，马尔比克（Maelbeek）地铁站刚开出的一辆列车上自杀炸弹爆炸，16人丧生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_faeces_bacteria_found_kfc_ice" target="bbc-mirror">BBC调查：肯德基快餐店冰中发现粪便细菌</a>
 </h2>
 <p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
@@ -93,19 +99,19 @@
 </h2>
 <p>2016北京国际汽车展览会（2016北京车展）于周一（4月25日）至5月4日举行。中外汽车业界今年有哪些新车展示？来看看BBC中文网的图辑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
 </h2>
 <p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻 官媒讥失败</a>
 </h2>
 <p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_japan_tourism_chinese_tourist" target="bbc-mirror">特稿：访日游客涌至 中国游客行为聚焦</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_us_nkorea_china" target="bbc-mirror">朝鲜试射导弹 奥巴马呼吁中国加大压力</a>
 </h2>
 <p>美国总统奥巴马称，朝鲜仍在继续其“挑衅行为”，希望中国能加大施加压力。此前，朝鲜证实试验潜艇发射导弹“大获成功”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_india_jugdes_number_warning" target="bbc-mirror">印度法官人数不足 积压案件堆积如山</a>
-</h2>
-<p>印度最高法院首席法官塔库尔向印度总理莫迪发出呼吁，要求雇佣更多的法官，以处理堆积如山的积压案件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
