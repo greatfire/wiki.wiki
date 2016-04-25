@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟消费者事务专员尧罗娃说，她将在6月前往北京，希望能够阻止大量的危险产品进入欧盟。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_japan_parties" target="bbc-mirror">日本“民进党”访台湾 会晤蔡英文谈重生</a>
 </h2>
