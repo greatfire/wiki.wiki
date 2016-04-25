@@ -27,7 +27,7 @@
 </h2>
 <p>日本民进党访问台湾，并与台湾民进党候任总统蔡英文会面，日本民进党更好奇台湾民进党是“如何重生”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_capital_flows" target="bbc-mirror">报告：中国资本外流放缓 但仍面临压力</a>
 </h2>
