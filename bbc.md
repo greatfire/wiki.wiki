@@ -69,7 +69,7 @@
 </h2>
 <p>奥巴马访英期间接受英国广播公司BBC采访说，美国、或者英国派遣地面部队进入叙利亚推翻阿萨德政权将是“错误”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_austria_election" target="bbc-mirror">奥地利总统大选 右翼政党领先</a>
 </h2>
