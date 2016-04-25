@@ -63,7 +63,7 @@
 </h2>
 <p>目前居住在德国的艾沙是世界维吾尔大会的主席，他准备下周到印度的达兰萨拉出席一个年度大会。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_brussels_metro_return_normal" target="bbc-mirror">布鲁塞尔3月遭袭击地铁站全面恢复运营</a>
 </h2>
