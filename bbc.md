@@ -87,7 +87,7 @@
 </h2>
 <p>北京京剧院证实京剧泰斗梅兰芳幼子梅葆玖病逝，享年82岁。他生前曾持续提倡推广繁体字与书法等文化。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：政府“阻碍”独立调查</a>
 </h2>
