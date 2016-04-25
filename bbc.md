@@ -21,7 +21,7 @@
 </h2>
 <p>香港的《南华早报》援引中国消息人士的话说，中国将从今年晚些时候起在南海的黄岩岛展开填海工程。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_india_cancel_uighur_isa_visa" target="bbc-mirror">印度被指因北京压力取消维族异见人士签证</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>北京京剧院证实京剧泰斗梅兰芳幼子梅葆玖病逝，享年82岁。他生前曾持续提倡推广繁体字与书法等文化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：政府“阻碍”独立调查</a>
 </h2>
