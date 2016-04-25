@@ -21,13 +21,13 @@
 </h2>
 <p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：当局“阻碍”独立调查</a>
 </h2>
 <p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
 </h2>
