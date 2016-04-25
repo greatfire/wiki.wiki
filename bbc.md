@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_us_china_navigation" target="bbc-mirror">美国去年向中国等13国执行航行自由行动</a>
+</h2>
+<p>美国国防部表示，针对中国的行动，包括挑战中国海上专属经济海域上管辖的空域，以及为飞越中国沿岸防空识别区飞机企图施加的限制。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_eu_china_products" target="bbc-mirror">欧盟：逾六成危险产品系“中国制造”</a>
 </h2>
 <p>欧盟消费者事务专员尧罗娃说，她将在6月前往北京，希望能够阻止大量的危险产品进入欧盟。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>国际金融协会发表的报告警告说，如果出现人民币大幅贬值的状况，投资外流将会重新加速，并引发新一轮的竞争性货币贬值，</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_law_ngo" target="bbc-mirror">中国审议境外NGO管理法草案引关注</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国三胞集团主席袁亚非正考虑出售两年前刚刚收购的英国老牌弗雷泽百货商店集团（House of Fraser）。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160425_beijing_car_show_2016" target="bbc-mirror">2016北京车展：SUV和新能源汽车成赢家</a>
 </h2>
 <p>在全球竞争的不断上升，和汽车市场销售增长放缓的背景下，本次车展最大亮点在SUV车型和新能源汽车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_hong_kong_independence_dispute" target="bbc-mirror">观察：香港律政司长称“港独”违反基本法引各界热议</a>
-</h2>
-<p>香港律政司司长袁国强上周六表示“港独”违反《基本法》，律政司会严肃处理。提倡“港独”或“民族自决”的新政治组织担忧言论自由被打压，对“港独有罪”的不同看法掀起论战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
