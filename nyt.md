@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160425/c25isiscyber/" target="nyt-mirror">美国将首次对ISIS发动网络袭击</a>
+</h2>
+<p>行动目标是破坏伊斯兰国的一些能力，包括传播信息、招募人员、下达指挥官命令、支付薪酬等。此前美国一直对ISIS进行监听，但未曾展开任何网络战行动。                Chip Somodevilla/Getty Images                美国国家安全局局长兼美军网络战司令部司令迈克尔·S·罗杰斯海军上将本月于华盛顿在参议院军事委员会作证。                                    Patrick Semansky/Associated Press                    美国国家安全局在马里兰州米德堡的总部。多年来，该机构一...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160425/c25trade/" target="nyt-mirror">美国工会撤回限制铝进口请愿行动</a>
 </h2>
 <p>要求对铝进口全面提高关税的请愿主要针对中国，但却受到加拿大政府和工人、铝业公司的强烈反对。加拿大在其他国际市场受中国铝出口影响，对美国出货量增加。香港——美国钢铁工人联合会(United Steelworkers)之前开展行动，推动美国政府限制所有铝材进口，但在遭到铝业公司、加拿大政府和甚至该工会的加拿大成员的反对之后，他们无限期暂停了这项不同寻常的行动。上周五，联合会撤回了上周一向美国一个国际贸易委员会提交的请愿书，在此之前，一个铝业行会同意与联合会合作，解决他们关切的主要问题：中国的铝产能过剩以及铝材出口。“对于中国的铝产能过剩，铝业协会(The Aluminum Association)...</p>
@@ -141,12 +147,6 @@
 <p>唱作人、技艺精湛的表演者“王子”(Prince)周四在明尼苏达州昌哈森佩斯利园家中去世，时年57岁。他曾七次获得格莱美奖，并获得过一次奥斯卡原创音乐奖。                Kristian Dowling/Getty Images                2009年，王子在洛杉矶演出。                据其公关人员伊维特·尼尔-许尔(Yvette Noel-Schure)发表的声明，唱作人、制作人，单人录音室乐队与技艺精湛的表演者“王子”(Prince)周四于明尼苏达州昌哈森佩斯利园家中去世，时年57岁。他的死因目前尚未给出。在一份声明中，卡沃郡警长吉姆·奥尔森...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160421/c21subs/" target="nyt-mirror">俄罗斯加大潜艇巡航力度，美俄军事对抗升级</a>
-</h2>
-<p>俄罗斯不仅在北大西洋炫耀武力，争夺水下霸主地位，还在扩充核武，增强网络战能力。美军官员称双方“回到大国竞争年代”，竞相升级军事装备，对抗加剧。                Anatoly Maltsev/European Pressphoto Agency                2014年，柴电攻击潜艇“顿河畔罗斯托夫”号(Rostov-on-Don)在俄罗斯圣彼得堡下水。                                    Lev Fedoseyev/TASS, via Getty Images                    今年3月，两艘核动力巡航导弹潜...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
