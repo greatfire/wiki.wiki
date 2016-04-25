@@ -117,7 +117,7 @@
 </h2>
 <p>周一（4月25日）英国媒体关注中国最新的债务问题，担心到今年夏末中国经济后力不继，新一轮经济增长和对大宗商品的需求希望将破灭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/04/160425_cr_ccp_anti-corruption" target="bbc-mirror">点评中国：中共反腐败能够成功吗？</a>
 </h2>
