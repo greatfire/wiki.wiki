@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">观察：马步芳评议继续发酵涉及宗教敏感</a>
+</h2>
+<p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_wangzhou_yangweiguo" target="bbc-mirror">望洲财富主席杨卫国否认卷巨款逃走</a>
 </h2>
 <p>上周失踪的中国理财基金望洲财富董事长杨卫国强烈否认自己拿走了股东的钱，并表示他是在做一个短暂的私人旅行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_south_china_sea_scarborough_construction" target="bbc-mirror">“中国将在有领土争议的黄岩岛展开填海工程”</a>
 </h2>
@@ -123,15 +129,9 @@
 </h2>
 <p>2016北京国际汽车展览会（2016北京车展）于周一（4月25日）至5月4日举行。中外汽车业界今年有哪些新车展示？来看看BBC中文网的图辑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
-</h2>
-<p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻 官媒讥失败</a>
 </h2>
 <p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
 <p>
