@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_wangzhou_yangweiguo" target="bbc-mirror">望洲财富主席杨卫国否认卷巨款逃走</a>
+</h2>
+<p>上周失踪的中国理财基金望洲财富董事长杨卫国强烈否认自己拿走了股东的钱，并表示他是在做一个短暂的私人旅行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_south_china_sea_scarborough_construction" target="bbc-mirror">“中国将在有领土争议的黄岩岛展开填海工程”</a>
 </h2>
 <p>香港的《南华早报》援引中国消息人士的话说，中国将从今年晚些时候起在南海的黄岩岛展开填海工程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_new_rule_on_china_vaccine" target="bbc-mirror">山东问题疫苗后 中国国务院修改疫苗条例</a>
+</h2>
+<p>针对前不久山东济南非法经营疫苗系列丑闻，中国总理李克强签署国务院令，公布《国务院关于修改〈疫苗流通和预防接种管理条例〉的决定》。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -99,13 +111,13 @@
 </h2>
 <p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_mexico_missing_students_inquiry" target="bbc-mirror">墨西哥学生失踪案：当局“阻碍”独立调查</a>
 </h2>
 <p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_pic_gallery_beijing_2016_car_show" target="bbc-mirror">图辑：2016北京车展拉开帷幕</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>五名驻华外交官探望维权人士倪玉兰被阻，中共《环球时报》评论称，“西方对人权议题的操弄越来越失败”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_japan_tourism_chinese_tourist" target="bbc-mirror">特稿：访日游客涌至 中国游客行为聚焦</a>
-</h2>
-<p>日本政府观光厅宣布，2015年度的访日外国游客已突破2000万人次。其中今年3月访日游客达200万人次，创下单月最大纪录。观光厅长官田村明比古说，其中最骄人的旅客增长数字来自中国。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_serbia_election" target="bbc-mirror">塞尔维亚选举：亲欧盟现任总理宣布获胜</a>
-</h2>
-<p>塞尔维亚24日举行议会选举，亲西方的现任总理武契奇宣布，他所领导的政党获得半数选票。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
