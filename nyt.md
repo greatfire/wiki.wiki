@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160425/c25whletter/" target="nyt-mirror">奥巴马解开任内困扰世人最久的一个谜团</a>
+</h2>
+<p>奥巴马就任总统之后，曾在白宫椭圆形办公室占有一席之地的那尊丘吉尔半身像就被送回英国。究竟发生了什么？奥巴马近日亲自解开谜团。不过，白宫官员的前后说辞并不一致。                Brendan Smialowski for The New York Times                在乔治·W·布什总统2008年摄于白宫椭圆形办公室的一张照片中，他的身后有一尊温斯顿·丘吉尔像。                德国汉诺威——这可能是奥巴马总统执政期间困扰世人最久的谜团之一：曾在椭圆形办公室(Oval Office)占有一席之地的那尊温斯顿·丘吉尔(Winston Church...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160425/t25dogs/" target="nyt-mirror">时报读者会：那些流浪狗教给我的事</a>
 </h2>
 <p>全世界据估有7.5亿只流浪狗，他们生活在海边、乡间，甚至博物馆。时报邀请读者讲述与流浪狗的难忘经历：有些小狗留下来成为了他们的家人和朋友，有些则永远地消失了。                Nagesh Ohal                孟买，一个去上学的男生将一只流浪狗放在他的双肩包上。                                                                                                                                                        ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20160422/t22afghanwomen3/" target="nyt-mirror">被侮辱的与被损害的（下）：正义何时到来？</a>
 </h2>
 <p>阿富汗刑事诉讼的漏洞、死亡时间的不确定，让杀人者受到的刑罚减轻。49个男人杀害1个女人却得不到应有惩罚。最高法院是否重审悬而未定，阿富汗女性的未来到底在哪？                Lynsey Addario for The New York Times                法尔昆达没有完工的墓地。                                    Lynsey Addario for The New York Times                    法尔昆达的舅舅在她生前的卧室里。                    阅读：时报普利策奖作品：...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22poems-1976/" target="nyt-mirror">毛泽东诗词告诫国人勿忘阶级斗争</a>
-</h2>
-<p>1976年元旦，中国的党报党刊同时刊发了两首毛泽东诗词，并配发社论，强调以阶级斗争为纲。垂暮之年的毛泽东仍想确保中国的走向符合他的革命路线。                                                                                                                        文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。今天的人们大概了解那一年发生了些...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
