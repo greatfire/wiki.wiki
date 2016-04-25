@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ic8a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">31省“首虎”现在都怎么样了？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）新华网周一盘点了31个省/直辖市"首虎"落马之后的司法审理情况。其中，最近刚刚因受贿案被提起公诉的是河南人大原党组书记秦玉海和新疆自治区人大原副主任栗智。此二人也分别是所在省份十八大之后落马并被提起公诉的最高级别官员。</p>
+<p>
+据新华网统计，在31省落马"首虎"当中，已有13人被宣判获刑，刑期从5年到无期不等；5人所涉案件已审理完毕等待择期宣判；除栗智和秦玉海外，另有10人案件尚处在立案侦查阶段尚未被提起公诉，此外还有1人仅被做降职处理。算上秦玉海和栗智，目前有17人尚未获刑。</p>
+<p>
+这些落马"大老虎"从被纪委带走调查到最终获刑，大致都会经历纪委组织调查、开除党籍和公职、移交司法机关、立案侦查、提起公诉、开庭审理和法院宣判这些阶段。不过，整个流程的持续时间则有长有短。</p>
+<p>
+比如，四川省原副书记
+<a href="http://dw.com/zh/%E8%92%8B%E6%B4%81%E6%95%8F%E6%9D%8E%E6%98%A5%E5%9F%8E%E8%A2%AB%E5%88%A410%E4%BD%99%E5%B9%B4%E7%9B%91%E7%A6%81/a-18776795">李春城</a>是十八大之后落马的首个省部级高官，他在2012年12月被通报接受组织调查，但之后等了近三年才被以受贿、滥用职权罪判处13年有期徒刑。</p>
+<p>
+只比较从接受组织调查到立案侦查之间的时间，也是李春城的案件所耗费时间最长（近17个月），而时间最短的包括宁夏政协原副主席白雪山和北京市委原副书记吕锡文，从纪委调查到立案近不少两个月的时间。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19212844/18512157" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18512157_404,00.jpg" alt="China Zhou Yongkang ehemaliger Polizeichef " title="周永康于去年被判处无期徒刑，他也是目前为止落马的最高级别官员"></a>
+<p>周永康于去年被判处无期徒刑，他也是目前为止落马的最高级别官员</p>
+</div>
+<p>除了周永康（原中央政治局常委）和刘铁男（原国家能源局局长）这两个中央官员之外，内蒙古自治区原统战部副部长王素毅是在目前已经获刑的"大老虎"中唯一被判处无期徒刑的。</p>
+<p>
+<b>"首虎"名单，不断更新中</b></p>
+<p>
+除了上述的31省"首虎"之外，据最高检周一公布，有"东莞一哥"外号的广东原副省长刘志庚也已经被以受贿罪立案侦查并采取强制措施。</p>
+<p>
+此外还有多名省部级官员已经被纪委带走接受组织调查，目前尚未公布调查结果的，这些人也有可能在不远的将来被立案侦查，从而刷新这个"首虎榜单"。比如在今年两会期间因"涉嫌严重违纪"被带走的辽宁省委原书记
+<a href="http://dw.com/zh/%E4%B8%A4%E4%BC%9A%E6%9C%9F%E9%97%B4%E6%89%93%E8%99%8E%E6%9C%89%E6%88%8F%E7%9C%8B/a-19098852">王珉</a>，目前尚未传出立案的消息。</p>
+<p>
+对于那些尚未开庭审理以及宣判的高官贪腐案件来说，上周最高法和最高检发布的对《刑法修正案（九）》的最新司法解释是否会意味着变化，也是舆论关注的热点。</p>
+<p>
+这一司法解释对哪些财物算"受贿"，受贿额如何累计，以及如何根据受贿金额量刑进行了新的规定。受贿金额在300万元人民币以上，即为"数额特别巨大"。而且"两高"这次还新增了在对贪污受贿犯罪在判处死缓的基础上加判"终身监禁"的规定，而且一旦判处终身监禁之后就不得减刑假释。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ic6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波恩樱花节</a>
 </h2>
 <p>
@@ -758,74 +799,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IaxO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平、王健林入选“全球最具影响力人物”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大连万达集团董事长、中国首富王健林作为中国企业家的代表入选名人榜的"巨人"（Titans）类别。王健林的企业帝国跨地产、影视娱乐、体育、医疗诸多行业，他与中国的政治精英也有密切的联系。万达集团在全球的资本扩张，如收购美国传奇影业、马德里竞技足球俱乐部等举动，引起国际媒体的广泛关注。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/18972785" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18972785_401,00.jpg" alt="China Wang Jianlin Wanda Group übernimmt US-Firma Legendary Entertainment" title="王健林"></a>
-<p>王健林</p>
-</div> <p>
-入选"巨人"系列的还有苹果CEO库克、Facebook创始人扎克伯格和华裔妻子Priscilla Chan等。</p>
-<p>
-中国国家主席习近平被列入"领袖"系列。为《时代》撰写其介绍的哈佛大学教授麦克法夸尔（Roderick MacFarquhar）称习近平是毛泽东以来中国最有权力的领导人。他不仅集党政军权于一身，而且是经济、国家安全等多个决策机构领导。他推动反腐运动深得民心，但同时限制言论和新闻自由、压制公民社会。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/19157024" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19157024_401,00.jpg" alt="Nuklear-Gipfel in Washington" title="习近平"></a>
-<p>习近平</p>
-</div> <p>
-同时入选"领袖"系列的还有即将上任台湾总统的蔡英文。介绍文字称，蔡英文代表台湾2300万民众，他们中的大多数对中国大陆的态度是既不反对也不支持。与中国领导人不同的是，蔡英文是台湾选民选出来的，这证明民主在一个中国人的社会里是能够和平实现的。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/19178723" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19178723_401,00.jpg" alt="Symbolbild Taiwan Präsidentin Tsai Ing-wen" title="蔡英文"></a>
-<p>蔡英文</p>
-</div> <p>
-亚洲基础设施投资银行行长金立群也跻身同一系列。诺贝尔经济学奖得主，著名经济学家约瑟夫·斯蒂格利茨（Joseph E. Stiglitz）认为，亚投行体现了新兴经济体不断增长的实力和影响，正在改变全球地缘经济和政治的版图。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/18985113" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18985113_401,00.jpg" alt="China AIIB Entwicklungsbank Jin Liqun" title="金立群"></a>
-<p>金立群</p>
-</div> <p>
-同时进入"全球最具影响力"百人榜的领袖人物还包括德国总理默克尔、美国现任总统奥巴马及总统竞选人特朗普、克林顿、俄罗斯总统普京、朝鲜领导人金正恩等。</p>
-<p>
-入选"偶像"（Icons）系列的唯一中国面孔是诺贝尔医学奖得主、研制出新型抗疟疾药用成分-青蒿素的屠呦呦。世界卫生组织将青蒿素列为抗疟疾的标准用药。美国疾病防控中心主任弗里顿（Tom Frieden）指出，屠呦呦是世界上少数几个拯救了数百万生命的人之一。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/18761804" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18761804_401,00.jpg" alt="Tu Youyou ARCHIV" title="屠呦呦"></a>
-<p>屠呦呦</p>
-</div> <p>
-"偶像"系列的入选名人还有，英国流行歌后阿黛尔（Adele）、好莱坞男星迪卡普里奥（Leonardo DiCaprio）、田径飞人博尔特（Usain Bolt）等。</p>
-<p>
-在"艺术家"一栏中，中国时装设计师郭培榜上有名。郭培在中国早已颇有名气，而进入国际时装界的视线，是去年她为美国流行歌手蕾哈娜(Rihanna)设计的一款华丽礼服惊艳纽约大都会艺术博物馆慈善舞会。郭培的作品被认为展示了中国服饰独特的技巧和工艺。今年春夏巴黎高级定制时装周品牌秀最后一天，郭培的"庭院"主题作品为其压轴。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19208306/19208085" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19208085_401,00.jpg" alt="Paris 2016 Spring/Summer Haute Couture - Guo Pei " title="郭培"></a>
-<p>郭培</p>
-</div> 
 </p>
 <p>
 	<small> ============== 2天前</small>

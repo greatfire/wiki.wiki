@@ -32,7 +32,7 @@
 </h2>
 <p>行动目标是破坏伊斯兰国的一些能力，包括传播信息、招募人员、下达指挥官命令、支付薪酬等。此前美国一直对ISIS进行监听，但未曾展开任何网络战行动。                Chip Somodevilla/Getty Images                美国国家安全局局长兼美军网络战司令部司令迈克尔·S·罗杰斯海军上将本月于华盛顿在参议院军事委员会作证。                                    Patrick Semansky/Associated Press                    美国国家安全局在马里兰州米德堡的总部。多年来，该机构一...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160425/c25trade/" target="nyt-mirror">美国工会撤回限制铝进口请愿行动</a>
 </h2>
