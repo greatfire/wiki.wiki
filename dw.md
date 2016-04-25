@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IcLP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">明报专栏作者再开天窗抗议“炒姜”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据多家海外华文媒体报道，香港《明报》周一继续有专栏作者在版面上开"天窗"，以抗议解雇原执行总编姜国元（笔名安裕）的决定。</p>
+<p>
+据BBC中文网报道，周一出版的《明报》有两个专栏呈现空白，其中一名作者是电台主持人李慧玲，她的专栏只有一个英文标题：They Can't Kill Us All（中文大意是"他们不能把我们赶尽杀绝"）；另一名作者新闻与传播学院讲师谭惠芸的专栏也只有标题，也是抗议安裕被炒得不明不白，明报有失"报格"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B8%80%E4%B8%AA%E6%96%B0%E9%97%BB%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC/a-19211562" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：一个新闻人的价值</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《明报》辞退知名新闻人、执行总编辑姜国元，尽管声明乃因节流紧缩的财务政策，仍然被广泛认为真正的原因是香港新闻自由的沉沦。 (24.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E4%BA%91%E6%97%A0%E6%84%8F%E5%B9%B2%E6%B6%89%E5%8D%97%E5%8D%8E%E6%97%A9%E6%8A%A5%E6%96%B0%E9%97%BB%E5%B7%A5%E4%BD%9C/a-19203341" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马云：无意干涉《南华早报》新闻工作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港《南华早报》的新“东家”马云指出，有必要让读者从另一个角度了解中国正在发生什么。面对他是否会干涉该报新闻选题的担忧，马云明确表示：“我没有做过记者。” (21.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8A%A5%E5%91%8A%E7%A7%B0%E9%A6%99%E6%B8%AF%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1%E5%86%8D%E6%81%B6%E5%8C%96/a-19012983" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">报告称香港新闻自由再恶化 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际记者联盟的最新报告指出，2015年北京扩大对香港媒体的影响力，使自我审查和政府干预的情况增加，香港新闻自由度进一步下降。另外，粤公安厅就书商失踪事件作出回复。 (30.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%90%A6%E8%AE%A4%E6%AC%B2%E6%94%B6%E8%B4%AD%E6%98%8E%E6%8A%A5/a-18925174" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里否认欲收购《明报》 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿里巴巴集团继上周收购《南华早报》后，澳媒周四引述消息称，集团有意＂再下一城＂，目标是香港传统报章《明报》，但阿里巴巴否认传闻。有学者分析，北京政府控制港媒舆论不再单靠政治手段，以中资企业大浑资本收购，或会更为奏效。
+(17.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>而在刚刚过去的周日，《明报》已经有三个专栏开过了"天窗"，以抗议姜国元的被解职。据美国之音报道，公民党主席余若薇的"法政随笔"专栏，只有一个标题"安裕不安、明报不明"；时事评论员吴志森的"三言堂"专栏，则以安裕常引述的1976年天安门诗抄"欲悲闻鬼叫、我哭豺狼笑"为标题；而中大学者陈惜姿 "女人心"专栏的标题则是"明报炒姜、不明不白、梁柱砍断、日月无光"。</p>
+<p>
+在开了"天窗"的专栏空白处，《明报》添加了"编者按"，声明解雇姜国元是为了节省资源，"实非得已"，并强调报社采编方针不变。作为执行总编的姜国元在被解职之前是《明报》报社的第二号人物。</p>
+<p>
+《明报》在4月20日宣布解雇执行总编姜国元的决定之后，引起了香港记者界和民众的不满。据美联社报道，就在姜国元被解雇的当天，《明报》刚刚在当日的头版上以全版篇幅报道了"巴拿马文件"中所涉及的香港政界和商界知名人物的离岸帐户。</p>
+<p>
+据悉，全世界多家报纸与华盛顿的国际调查记者同盟(International Consortium of Investigative Journalists)合作，披露了总数上千万份的文件，揭露全球政界人士和富豪与秘密离岸公司的之间关系。而《明报》也是参与的媒体之一。</p>
+<p>
+不少人猜测，姜国元被"炒"就是和该报发表有关"巴拿马文件"的披露性报道有关。八家香港记者协会组织发表了联合声明，对姜国元被解职的遭遇表示"震惊"，并且指出《明报》管理层欠该报读者和公众一个解释。而该报总编辑钟天祥则称解雇姜是为了节省资源。</p>
+<p>
+近年来，很多香港记者和政界人士都对北京日益增长的影响力感到担忧不安。与北京方面有着密切商务合作和个人关系的媒体机构，常常被指责帮助中国政府及其在香港的盟友在可能会令其感到尴尬的话题上文过饰非。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IcHm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟进口“危险商品”多数来自中国</a>
 </h2>
 <p>
@@ -744,37 +811,6 @@ rechts
 <p>
 <em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IbFd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾准农委会主委引爆美猪争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾媒体报导，即将在5月20日民进党政府上台后担任农委会主委的曹启鸿表示，上任后，没有能耐不开放美猪进口，还说就算猪农抗议，他不惜下台。在各界质疑下，曹启鸿澄清，是媒体过度解读。他强调，农委会的职责是改善养殖环境，让养猪成为永续产业，否则面对美猪，台湾的养猪户就会被打垮。至于是否开放美猪，他认为应由内阁分工合作，共同面对，不是由哪一个部会单独承担，但全球化的趋势，恐怕挡不住。</p>
-<p>
-回顾历史，ＴＩＦＡ（台美贸易暨投资架构协议）与美国牛肉开放的两难，是马英九4年前连任后第一个挑战。尽管马政府提出加强检验及"牛猪分离"等条件，以民进党为首的在野党均反对，认为牛、猪都不应含有莱克多巴胺，要求"零检出"，民进党团更发动立委夜宿议场，朝野大战5天4夜。如今美猪争议再起，政治生态却已主客易位。</p>
-<p>
-<b>民进党声明立场没有改变</b></p>
-<p>
-行政院长张善政批评民进党的做法是"换位子换脑袋"，台湾民众吃猪肉量大，还包括猪内脏，必须要有针对台湾饮食的科学证据，才能决定是否开放。他呼吁，新政府接手美猪议题，一定要以民众健康为重。</p>
-<p>
-民进党中央则表示，加入由美日主导的《跨太平洋伙伴关系协议》（TPP），对台湾经贸发展至关重要，而美猪的核心问题在于妥善处理安全疑虑与产业冲击。准行政院发言人童振源也重申对美猪的4原则，包括确保食品安全、降低产业冲击、国际规范接轨、建立全方位沟通机制。</p>
-<p>
-<b>猪农将上街抗议</b></p>
-<p>
-虽然民进党已声明，立场没有改变，谈判前都言之过早，但过去民进党立委多针对含莱克多巴胺的美牛强力批评国民党政府，现在却改变态度，反让国民党抨击民进党，根本是诈骗集团。国民党团书记长林德福表示，民进党还没上任就变脸，牺牲全民健康，既然曹启鸿说做对的事下台没关系，那就不用上台了。国民党立委赖士葆则警告，民进党若要强度关山，国民党不惜上街头。</p>
-<p>
-准备上街头的还有猪农，养猪协会秘书长张金生表示，2012年猪农曾上街抗议，当时在野的民进党立委有很多攻击执政国民党的动作，但现在物换星移，换了一批人成为执政者，就很容易忘记了。张生金说，事关国人健康，不只是养猪产业的事，若挡不住，万一开放，猪农一定会抗议的！</p>
-<p>
-<b>开放美猪</b> <b>绿委不挺</b></p>
-<p>
-农业县的民进党籍立委对此也多持反对态度。立委刘建国批评认为曹启鸿失言，他强调，美猪进口敏感，养猪户反弹大，政府须照顾猪农利益及人民健康，坚守立场及配套。立委黄伟哲批评，曹启鸿怎能未战先降？干脆去美国农业部任职好了。但若开放，他表示应寻求国家、猪农及消费者三方利益皆赢办法。</p>
-<p>
-莱克多巴胺会刺激动物的交感神经，促进新陈代谢，使脂肪较不容易堆积体内，可增加畜禽瘦肉比例，所以又俗称瘦肉精。各国对饲料中添加莱克多巴胺规定不一，欧盟、中国等禁止添加，美国、加拿大等则开放，而台湾目前仅开放用于牛饲料。</p>
-<p>
-<em><span style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</span></em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
