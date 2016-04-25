@@ -21,7 +21,7 @@
 </h2>
 <p>负责调查墨西哥格雷罗州43名师范学生失踪案的国际专家小组表示，墨西哥总统涅托领导的政府“阻碍”了调查的展开。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_activist_ni_yulan" target="bbc-mirror">五地驻华外交官探倪玉兰受阻　官媒讥失败</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>印度最高法院首席法官塔库尔向印度总理莫迪发出呼吁，要求雇佣更多的法官，以处理堆积如山的积压案件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160424_obama_us_syria" target="bbc-mirror">奥巴马：美国不会向叙利亚派遣地面部队</a>
 </h2>
