@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IbxY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：中国年内启动在南海一有争议岛屿基建</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《南华早报》周一（4月25日）援引一名与人民解放军有密切关系的未透露姓名的人士报道说，中国将在斯卡伯勒浅滩（Scarborough Shoal，中国称"黄岩岛"，菲律宾称"民主岛"）设置前哨营地。斯卡伯勒浅滩距菲律宾海岸约230公里，马尼拉称该岛屿属于该国专属经济区。</p>
+<p>
+尽管与多个东南亚国家有争议，北京宣称对几乎整个南中国海拥有主权，该海域具有重要战略意义，是重要的海上运输通道，年商品运输量达5万亿美元。一段时间以来，中国在南海大兴土木，或填海造岛，并铺设飞机跑道。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19212160/18082160" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18082160_404,00.jpg" alt="Konflikt China Philippinen - Fischerboote nördlich von Manila " title="菲律宾渔船"></a>
+<p>菲律宾渔船</p>
+</div> 
+<p>
+马尼拉声索对斯卡伯勒浅滩的主权，但指出，从2012年以来，北京已实际控制该岛，向相关海域定期派遣巡逻船队，强行驱赶菲律宾渔船。</p>
+<p>
+《南华早报》援引该消息来源报道说，随着这一前哨营地的建成，北京将能"进一步完善"对整个南中国海空域的管控能力，为此，将计划铺设一条飞行跑道。</p>
+<p>
+观察家注意到，应马尼拉政府的请求，国际海事仲裁法庭将在数月内开庭审理涉及南中国海主权争议案。另外，美国和菲律宾新近宣布，未来将在相关海域共同实施海上巡逻。</p>
+<p>
+《南华早报》援引该消息人士称，北京的相关计划很可能是对此作出的反应。该消息人士指出，华盛顿试图通过其在该地区的军事存在遏制北京，因此，中方需要重新夺回主动权。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19212160/18491660" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18491660_404,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="在南中国海游弋的美国军舰"></a>
+<p>在南中国海游弋的美国军舰</p>
+</div>
+<p>华盛顿已向中国声称拥有主权的岛屿附近海域派遣舰只，指责北京军事化南海、在相关地区部署导弹。</p>
+<p>
+北京称，南海是中国领土不可分割的一部分，中方有权在自己的领土上建造能用于军事目的飞行跑道，并在若干岛屿上部署了未公开说明的武器系统。北京同时指控美方的海上巡逻只会加剧局势紧张。</p>
+<p>
+菲律宾、越南、马来西亚、文莱以及台湾等国家和地区也都对南中国海提出部分主权要求。</p>
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ibnu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：一个新闻人的价值</a>
 </h2>
 <p>
@@ -677,7 +722,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼"恶俗诗"事件再起波澜： 默克尔承认说错话</a>
 </h2>
@@ -733,60 +778,6 @@ rechts
 <p>
 <i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
 
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iauk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汽车厂商再度大宗召回柴油车</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这次召回行动的背景是，大众尾气门丑闻发生后，去年开始对多家汽车厂商生产的柴油车展开了重新检验。现在出炉的结果显示，很多车型的尾气清洁系统在达到特定温度时，会自动关闭，而这一点必须进行调整。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9B%B4%E5%A4%9A%E6%B1%BD%E8%BD%A6%E5%8E%82%E5%AE%B6%E5%8D%B7%E5%85%A5%E5%B0%BE%E6%B0%94%E9%97%A8/a-19207010" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">更多汽车厂家卷入尾气门</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五美国交通管理部门要求戴姆勒和三菱汽车提交详细技术参数。而周四，法国警方则对标志公司总部展开了调查。 (22.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%8E%AF%E4%BF%9D%E6%9C%BA%E6%9E%84%E9%A9%B3%E5%9B%9E%E5%A4%A7%E4%BC%97%E5%8F%AC%E5%9B%9E%E8%AE%A1%E5%88%92/a-18974713" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国环保机构驳回大众召回计划</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>加州空气资源局周二驳回了大众集团去年年底提交的柴油车召回计划，认为大众的方案未能充分解决“造假软件”对汽车性能、排放和安全的整体影响。 (12.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%B1%BD%E8%BD%A6%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%B0%86%E8%BE%BE%E6%88%90%E5%92%8C%E8%A7%A3/a-19202793" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众汽车与美国政府将达成和解</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据德国《世界报》等媒体透露，深陷“尾气门”困扰的大众集团将与美国国家环保局达成和解。路透社称，大众将回购约50万辆安装了尾气作弊软件的柴油车。 (21.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-德国政府还没有确认召回事宜。《明镜在线》周五报道，博世公司除了向大众提供了作弊软件外，还向包括奥迪、保时捷、奔驰以及欧宝等多家汽车生产商供应了被禁的自动关闭清洁尾气系统的软件。</p>
-<p>
-德国联邦交通部部长多布林特（Alexander Dobrindt）宣布今天会公布新的柴油车尾气排放值。去年秋季，大众"尾气门"曝光后，多布林特下令对多家厂商的汽车进行有关的重新测试。</p>
-<p>
-德国联邦交通部强调，对尾气排放的重新测量内容广泛，标准严格。测试除在实验室条件下进行外，对大约50辆柴油车也做了路面行驶测试。</p>
-<p>
-《商报》周五援引政府圈内知情者的话报道，测试的结果"令人震惊"。虽然汽车都能达到给出的临界值，但厂商为此都使用了"诡计"。一些厂商将尾气清洁装置设置成，只有在室外温度达到某一值时，过滤装置才开始启动。这一所谓的"温度窗口"没有违反欧盟的相关规定，但这需要对欧盟的法律文本进行特别宽松的解读。</p>
-<p>
-《商报》还称，本次测试中，一家法国的、一家美国的和一家来自的亚洲的汽车厂家尤其引起了人们的注意。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息!</i></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
