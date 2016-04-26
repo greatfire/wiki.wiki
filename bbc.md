@@ -21,7 +21,7 @@
 </h2>
 <p>乌克兰周二展开切尔诺贝利核事故（台湾译车诺比）30周年纪念活动。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>如果找不到买主，这个具有88年历史的品牌将会消失，成为继2008年英国著名百货商店Woolworths消失之后的又一家不复存在的连锁百货商店。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_us_china_navigation" target="bbc-mirror">美国去年向中国等13国执行航行自由行动</a>
 </h2>
