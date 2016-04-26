@@ -39,7 +39,7 @@
 </h2>
 <p>1989年英格兰谢菲尔德的希尔斯伯勒足球场惨案中96名被践踏死亡的球迷，经调查后确定属于非法被杀。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_semiconductor" target="bbc-mirror">台湾矽品暂时搁置清华紫光入股交易</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>如果民主党的希拉里·克林顿和共和党的特朗普得胜，将进一步确定他们争取党内总统提名的胜算。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160426_hkreview_hk-election_hk-independence" target="bbc-mirror">香港观察：选举时节话“港独”</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>台湾士林法院就去年八仙乐园尘爆作出一审判决，裁定负责人呂忠吉犯有业务过失致死罪，判监4年10个月。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
