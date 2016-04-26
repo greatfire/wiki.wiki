@@ -66,7 +66,7 @@
 </h2>
 <p>嗷！！【《死侍》(Deadpool)正式高清支援 终于来啦！！】可以洗掉之前的韩文硬字版本啦！！终于啊！！！快来洗版刷高清贱贱吧！！见图！<br><img src="http://ww2.sinaimg.cn/large/76c73f8djw1f39rsaiw15j21bn1xge81.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3968289455522738" target="freeweibo-mirror">SPAM 蠢货佐政，必出大乱子！ //@酷是我的专利: //…</a>
 </h2>
@@ -89,6 +89,12 @@
 	<a href="https://freeweibo.com/weibo/3968266147745933" target="freeweibo-mirror">//@哒摩-之剑: 裆奴恶犬！[怒] //@回头系岸D://…</a>
 </h2>
 <p>//@哒摩-之剑: 裆奴恶犬！[怒] //@回头系岸D://@X大胡话://@深圳吕伟江苏://@国际商报观察://@涛声依旧201566:转发微博<br><br>RE: 民众有诉求，警察就上阵。奇葩！政府官员躲猫猫。 http://t.cn/Rq0nh9q .</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3968252139010433" target="freeweibo-mirror">习近平来到安徽凤阳小岗村，围上来一帮抢拍族，除了这，不知总书…</a>
+</h2>
+<p>习近平来到安徽凤阳小岗村，围上来一帮抢拍族，除了这，不知总书记还看到了什么？小岗村的地里还有庄稼吗？这儿的人民都富裕了吗？http://t.cn/RqOz7GH<br><img src="http://ww2.sinaimg.cn/large/cb787320gw1f398kiyecrj20k00qoq5z.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -125,12 +131,6 @@
 	<a href="https://freeweibo.com/weibo/3968197458143592" target="freeweibo-mirror">//@腾讯廉政公暑: //@涛声依旧201566: //@郭…</a>
 </h2>
 <p>//@腾讯廉政公暑: //@涛声依旧201566: //@郭解放v: 转发微博<br><br>RE: 转帖：如果没有台湾，我们可能会相信中华民族是劣等民族，中国人素质低不适合民主。台湾用了短短二十年时间，就走完了美国佬两百多年走过的路程，把同时代走上民主之路的西方大国俄罗斯远远甩在后边，用雄辩的事实证明了中国人一样能把人类文明的共同成果民主宪政做得很出色！ http://t.cn/Ryhj0Lg<br><img src="http://ww4.sinaimg.cn/large/005AYMpwgw1f388nznx12j30l30hsdhf.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3968195205672884" target="freeweibo-mirror">@老夫子001:@觉远_27445:秘密分地?回@法律谷歌:…</a>
-</h2>
-<p>@老夫子001:@觉远_27445:秘密分地?回@法律谷歌:中国是社会主义国家!不准违反宪法!土地归国家和集体所有!农村和城市居民在平均地权下即人平百平米以下自住房,享受免费续用公地的权力!超面积私有住房,私占,私用,私人承包公地,必须上交超面积公地费!   http://t.cn/Rq03hwd</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
