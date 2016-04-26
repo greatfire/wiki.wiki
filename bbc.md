@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_semiconductor" target="bbc-mirror">台湾矽品暂时搁置清华紫光入股交易</a>
+</h2>
+<p>台湾矽品精密工业表示，在台湾新政府就中国大陆的投资政策问题做出澄清之前，暂时搁置与清华紫光之间总值近20亿美元的股份交易。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160426_vid_beijing_autoshow" target="bbc-mirror">2016北京车展 亮点何在？</a>
 </h2>
 <p>相比之前2014年北京车展展示的79辆新能源车，显然，此次新能源车参展的数量已有大幅提升；新能源热可见一斑。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
 <p>英国全民医疗保健系统（NHS）历史上首次初级医生全员大罢工在英格兰开始展开。卫生大臣将这一天形容为“NHS非常非常悲凉的一天”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_chernobyl_30th_anniversary_taiwan" target="bbc-mirror">切尔诺贝利核事故30周年：台湾人重返现场</a>
+</h2>
+<p>切尔诺贝利（台湾称：车诺比）核电站事故30周年之际，相隔超过5千公里的台湾，展出了七名台湾人重返管制区所取得的第一手华文资料，团队成员与BBC中文网分享当地见闻。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>日本三菱汽车公司承认该公司自从1991年开始就开始存在油耗测试造假行为。自从该公司爆出造假丑闻以来，股价下跌比例近50%。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_tw_long-yingtai_new_book" target="bbc-mirror">龙应台专访：“倾听”是两岸三地的必做功课</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟称香港铜锣湾书店案威胁一国两制 北京斥无理</a>
 </h2>
 <p>欧盟报告批评铜锣湾书店失踪事件是对香港“一国两制”的“最严重威胁”，中国外交部称“坚决反对”。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
-</h2>
-<p>欧盟发表香港年度报告中称，铜锣湾书店五人失踪事件是自主权移交以来对“一国两制”的“最严重威胁”。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_australia_submarines_france_contract" target="bbc-mirror">澳洲潜艇项目：法国夺得巨额合同在澳洲建造</a>
-</h2>
-<p>澳大利亚媒体说，法国已击败德国和日本，夺得澳洲新型潜艇招标项目，为皇家澳洲海军建造耗资500亿澳元的新一代潜艇。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>

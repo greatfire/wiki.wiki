@@ -44,7 +44,13 @@
 </h2>
 <p>艾沙原计划前往印度会见达赖喇嘛，印度本已初步批准其签证。中国对此震并怒予以公开谴责后，他的签证被撤销。艾沙是一名主张新疆自决的活动人士，被中国列为恐怖分子。                    Yoshikazu Tsuno/Agence France-Presse — Getty Images                    多力坤·艾沙是世界维吾尔代表大会的一名领导者。                     北京——周一，一位知名民主人士表示，在中国政府敦促印度官员撤销自己的签证之后，他前往印度会见达赖喇嘛的行程受到阻碍。这名活动人士名为多力坤·艾沙(Dolkun Isa)，原定...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160426/c26iguala/" target="nyt-mirror">墨西哥43名遭绑学生的最后一夜</a>
+</h2>
+<p>2014年9月的一个晚上，43名大学生在墨西哥伊瓜拉市被警方带走后失踪。一个国际调查委员会进行了一年多的研究，还原了当晚的场景。但学生们为什么遭绑架仍然是个谜。                Sebastian Liste/Noor                在格雷罗州首府奇尔潘辛戈，挂出了43名失踪学生的部分画像。他们被绑走的原因至今是个谜。                                    Adriana Zehbrauskas for The New York Times                    失踪学生的家长在孩子们就读的阿尤兹纳帕的那所师范学校聚...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/cc26prison/" target="nyt-mirror">加州霸凌案中国男生来自狱中的问答</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160425/t25xp-handwashing/" target="nyt-mirror">你真的会洗手吗？</a>
 </h2>
 <p>研究发现，世卫组织推荐的六步洗手法比美国疾控中心推荐的三步洗手法更能有效减少细菌。当然这种方法也更麻烦，即使有专家指导，近1/3的专业人员都无法完成全过程。                Yousur Al-Hlou/The New York Times                古屋洋子(Yoko Furuya)博士演示世界卫生组织推荐的洗手方式。                你洗手的方式可能大错特错了。你的手肯定很脏。科学家发现，一种被广泛使用，甚至受到美国疾病防控中心(Centers for Disease Control and Prevention)推荐的消毒洗手液使用方式，不...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160425/t25trumpair/" target="nyt-mirror">特朗普的私人“空军一号”</a>
-</h2>
-<p>这架波音757的固定装置使用24K包金，马桶座采用名贵皮革，购价号称达1亿美金；媒体一度怀疑它比“空军一号”还高档。机身印有特朗普大名，成了绝佳的宣传工具。                John Bazemore/Associated Press                今年2月在阿肯色州本顿维尔，唐纳德·特朗普在他的一架飞机前讲话。                                    Damon Winter/The New York Times                    今年1月，唐纳德·特朗普的波音757在艾奥瓦迪比克地区机场。这架飞机耗油量大，但特...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
