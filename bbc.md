@@ -45,7 +45,7 @@
 </h2>
 <p>如果找不到买主，这个具有88年历史的品牌将会消失，成为继2008年英国著名百货商店Woolworths消失之后的又一家不复存在的连锁百货商店。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_us_china_navigation" target="bbc-mirror">美国去年向中国等13国执行航行自由行动</a>
 </h2>
