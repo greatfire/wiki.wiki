@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IcYa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“继续挑战”      朝鲜可能再度试射弹道导弹</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）韩国媒体周二（4月26日）报道说，朝鲜军方已准备再度发生"舞水端"中程弹道导弹。这样，上周末刚进行过潜射导弹试验的朝鲜再度对国际社会显示挑战姿态。联合国安理会日前曾严厉谴责平壤当局的潜射试验。</p>
+<p>
+根据迄今做出的多项有关朝鲜核问题的决议，联合国安理会禁止该国研发和使用弹道导弹技术。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19214456/19211220" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19211220_404,00.jpg" alt="Nordkorea Raketentest U-Boot" title="朝鲜进行潜射导弹试验（2016.4.24）"></a>
+<p>朝鲜进行潜射导弹试验（2016.4.24）</p>
+</div>
+<p>韩国联合通讯社今天援引未注明的政府来源报道说，韩国军方观察到的迹象显示，朝鲜极有可能于近期发射一枚"舞水端"中程弹道导弹。</p>
+<p>
+应用再返大气层技术的"舞水端"弹道导弹的射程据信在2500至4000公里之间，从而可以覆盖整个韩国和日本，并可打击在关岛的美国军事基地。该型导弹迄今尚未成功进行过实战试验。</p>
+<p>
+本月15日，朝鲜曾试射过"舞水端"，但未成功。据五角大楼的描述，那次试验"以灾难性的失败告终"，导弹升空数秒钟后即发生爆炸。</p>
+<p>
+联合通讯社报道说，朝方为试射准备了两枚"舞水端"。在第一枚试射失败后，预留的第二枚导弹目前正准备发射。</p>
+<p>
+韩国国防部一名发言人在例行新闻会上拒绝证实媒体的这一报道，并表示，他没有得到与即将发射"舞水端"导弹有关的"情报"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19214456/19157278" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19157278_404,00.jpg" alt="Nordkorea Kim Kong Un Raketentest KPA " title="金正恩亲临导弹试射现场（2016.3.22）"></a>
+<p>金正恩亲临导弹试射现场（2016.3.22）</p>
+</div> 
+<p>
+一段时间以来，有消息称，平壤可能会在5月上旬朝鲜劳动党七大召开前进行该国第5次核试验。再度试射新型中程导弹导弹的报道有可能使国际社会的忧虑增加。分析家指出，现领导人金正恩有意利用时隔36年后首次举行的此次党代会显示自己的执政能力，通过将国家的核武器及导弹能力提升至更高水平获取更多政治资本。</p>
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IcUM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“迷你”峰会规模小 话题多</a>
 </h2>
 <p>
@@ -775,31 +818,6 @@ rechts
 倪玉兰当时由于身在狱中无法领奖，她的女儿董璇也在1月被警方禁止前往领取总值10万欧元的奖金。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IbOW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚对中国廉价钢铁实施惩罚性关税</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）澳大利亚反倾销委员会认为，中国以低于生产成本的价格向澳大利亚出口钢铁，给当地的钢铁工业造成"严重损害"。反倾销委员会因此建议对中国的廉价钢铁产品实行惩罚性关税。</p>
-<p>
-澳大利亚工业部长佩尼（Christopher Pyne）说："我们的制造商能在市场上公平竞争才是合理的。"此前，陷入财政困境的澳大利亚钢铁制造商Arrium公司曾要求采取这一步骤。在德国和欧洲，要求制裁中国廉价出口产品，保护当地钢铁工业的呼声也越来越高。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19209988/19190656" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19190656_401,00.jpg" alt="Deutschland Stahlindustrie Proteste in Duisburg" title="德国钢铁工人示威抗议中国廉价倾销钢铁产品"></a>
-<p>德国钢铁工人示威抗议中国廉价倾销钢铁产品</p>
-</div> <p>
-不久前，成千上万的德国钢铁工人出于对工作岗位的担忧走上街头示威。由于中国钢铁生产过剩，而经济增长速度则放缓，因此越来越多的钢铁产品被廉价出口。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-李京慧/文木 （路透社）</p>
 
 </p>
 <p>
