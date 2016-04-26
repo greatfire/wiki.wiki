@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_hillsborough_conclusion" target="bbc-mirror">希尔斯伯勒球场惨案  利物浦球迷27年后获清白</a>
+</h2>
+<p>1989年英格兰谢菲尔德的希尔斯伯勒足球场惨案中96名被践踏死亡的球迷，经调查后确定属于非法被杀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_semiconductor" target="bbc-mirror">台湾矽品暂时搁置清华紫光入股交易</a>
 </h2>
 <p>台湾矽品精密工业表示，在台湾新政府就中国大陆的投资政策问题做出澄清之前，暂时搁置与清华紫光之间总值近20亿美元的股份交易。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_philippines_canadian_hostage_trudeau" target="bbc-mirror">特鲁多谴责杀害加籍人质的菲律宾武装分子</a>
 </h2>
 <p>加拿大总理特鲁多公开谴责杀害加籍人质的菲律宾伊斯兰武装分子。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟称铜锣湾书店案威胁一国两制 北京斥无理</a>
-</h2>
-<p>欧盟报告批评铜锣湾书店失踪事件是对香港“一国两制”的“最严重威胁”，中国外交部称“坚决反对”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
