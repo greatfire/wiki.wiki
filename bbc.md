@@ -27,7 +27,7 @@
 </h2>
 <p>美国国防部表示，针对中国的行动，包括挑战中国海上专属经济海域上管辖的空域，以及为飞越中国沿岸防空识别区飞机企图施加的限制。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_eu_china_products" target="bbc-mirror">欧盟：逾六成危险产品系“中国制造”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>针对前不久山东济南非法经营疫苗系列丑闻，中国总理李克强签署国务院令，公布《国务院关于修改〈疫苗流通和预防接种管理条例〉的决定》。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_india_cancel_uighur_isa_visa" target="bbc-mirror">印度被指因北京压力取消维族异见人士签证</a>
 </h2>
