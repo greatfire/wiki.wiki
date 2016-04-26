@@ -45,7 +45,7 @@
 </h2>
 <p>国际金融协会发表的报告警告说，如果出现人民币大幅贬值的状况，投资外流将会重新加速，并引发新一轮的竞争性货币贬值，</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_law_ngo" target="bbc-mirror">中国审议境外NGO管理法草案引关注</a>
 </h2>
