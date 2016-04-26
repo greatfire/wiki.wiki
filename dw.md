@@ -82,7 +82,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IcoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第一季度大众夺得全球销量冠军</a>
 </h2>
@@ -105,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Icnp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英：港独威胁经济</a>
 </h2>
@@ -145,7 +145,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Icnv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾“彩色派对”主办人一审获刑</a>
 </h2>
@@ -237,7 +237,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Icj6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">400个亿！ 巴黎获巨额潜艇合同</a>
 </h2>
@@ -311,7 +311,7 @@ DCNS提供的是一种本国5000吨级"梭鱼"核动力潜艇的柴电动力版�
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Icdf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选：最后未必选民说了算</a>
 </h2>
