@@ -21,13 +21,13 @@
 </h2>
 <p>乌克兰周二展开切尔诺贝利核事故（台湾译车诺比）30周年纪念活动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_philippines_canadian_hostage_trudeau" target="bbc-mirror">特鲁多谴责杀害加籍人质的菲律宾武装分子</a>
 </h2>
 <p>加拿大总理特鲁多公开谴责杀害加籍人质的菲律宾伊斯兰武装分子。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
