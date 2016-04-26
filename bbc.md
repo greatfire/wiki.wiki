@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
+</h2>
+<p>特供巧克力，惊险谍战片，御医御厨健身房……拿到一张总统专机的登机牌可不容易。记者有此殊荣，秀秀经历，讲讲奇闻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_5_states_primaries" target="bbc-mirror">美国大选：五州初选 希拉里和特朗普胜算高</a>
+</h2>
+<p>如果民主党的希拉里·克林顿和共和党的特朗普得胜，将进一步确定他们争取党内总统提名的胜算。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160426_hkreview_hk-election_hk-independence" target="bbc-mirror">香港观察：选举时节话“港独”</a>
 </h2>
 <p>香港特别行政区成立后的第六届立法会选举，将于2016年9月4日举行。鼓吹或反对“港独”，将成为选举的重要话题。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>台湾作家、前文化部长龙应台发表新书《倾听》。龙应台对大陆崛起印象深刻，但对两岸三地至今没有放下既有成见，相互了解对方，则多有感触。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160426_press_review_navigation_freedom" target="bbc-mirror">英媒：美国航行自由军事行动 中国首当其冲</a>
 </h2>
@@ -89,6 +101,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟称香港铜锣湾书店案威胁一国两制 北京斥无理</a>
+</h2>
+<p>欧盟报告批评铜锣湾书店失踪事件是对香港“一国两制”的“最严重威胁”，中国外交部称“坚决反对”。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
 <p>欧盟发表香港年度报告中称，铜锣湾书店五人失踪事件是自主权移交以来对“一国两制”的“最严重威胁”。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_eu_china_products" target="bbc-mirror">欧盟：逾六成危险产品系“中国制造”</a>
 </h2>
 <p>欧盟消费者事务专员尧罗娃说，她将在6月前往北京，希望能够阻止大量的危险产品进入欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_japan_parties" target="bbc-mirror">日本“民进党”访台湾 会晤蔡英文谈重生</a>
-</h2>
-<p>日本民进党访问台湾，并与台湾民进党候任总统蔡英文会面，日本民进党更好奇台湾民进党是“如何重生”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_capital_flows" target="bbc-mirror">报告：中国资本外流放缓 但仍面临压力</a>
-</h2>
-<p>国际金融协会发表的报告警告说，如果出现人民币大幅贬值的状况，投资外流将会重新加速，并引发新一轮的竞争性货币贬值，</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_law_ngo" target="bbc-mirror">中国审议境外NGO管理法草案引关注</a>
-</h2>
-<p>根据中国人大常委会正在三审中的草案，海外非政府组织（NGO）如果被列入公安部门黑名单，将不得在中国设立代表机构或活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
