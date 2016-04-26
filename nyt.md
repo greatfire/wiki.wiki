@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160426/c26trade/" target="nyt-mirror">来自中国的贸易冲击让美国选民左右转</a>
+</h2>
+<p>研究显示，美国严重的政治割裂很大程度上是因为全球化的进程让制造业的工作岗位锐减，中国是主要竞争者之一。面临着经济压力，选民最简单的办法是归罪于他人，寻求简单化。                Joe Buglewicz for The New York Times                阿拉巴马州考特兰的造纸厂，在2014年被关闭，导致当地经济损失了1000多个就业岗位。                阿拉巴马州考特兰——这是一个荒凉的南方小镇，近年来，由于产自亚洲的进口商品大量涌入，镇上原本喧嚣忙碌的工厂受到了重创。43岁的小镇居民朗达·休斯(Rhonda Hughes)是唐纳德·特...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160426/c26iguala/" target="nyt-mirror">墨西哥43名遭绑学生的最后一夜</a>
 </h2>
 <p>2014年9月的一个晚上，43名大学生在墨西哥伊瓜拉市被警方带走后失踪。一个国际调查委员会进行了一年多的研究，还原了当晚的场景。但学生们为什么遭绑架仍然是个谜。                Sebastian Liste/Noor                在格雷罗州首府奇尔潘辛戈，挂出了43名失踪学生的部分画像。他们被绑走的原因至今是个谜。                                    Adriana Zehbrauskas for The New York Times                    失踪学生的家长在孩子们就读的阿尤兹纳帕的那所师范学校聚...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20160425/c25nepal/" target="nyt-mirror">悲剧的尼泊尔童婚家庭</a>
 </h2>
 <p>尼泊尔是童婚比例最高的国家之一，41%的女孩和11%的男孩在18岁前就结了婚，地震可能使这一比例继续上升。他们经历着怎样的生活？                Stephanie Sinclair/Too Young to Wed                今年2月，16岁的阿妮塔在尼泊尔加德满都谷底地的卡加蒂农社举办婚礼。去年，尼泊尔经历大规模地震，与其他自然灾害一样，地震可能增加童婚的比例。                2015年4月25日，乌云在尼泊尔加德满都谷地上空聚集，山坡上的几个村庄下起了雨。在首都郊外的小型农社卡加蒂，25岁的杜尔加(Durga)正在煮自家收获的土豆，这时传...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20160425/t25xp-handwashing/" target="nyt-mirror">你真的会洗手吗？</a>
-</h2>
-<p>研究发现，世卫组织推荐的六步洗手法比美国疾控中心推荐的三步洗手法更能有效减少细菌。当然这种方法也更麻烦，即使有专家指导，近1/3的专业人员都无法完成全过程。                Yousur Al-Hlou/The New York Times                古屋洋子(Yoko Furuya)博士演示世界卫生组织推荐的洗手方式。                你洗手的方式可能大错特错了。你的手肯定很脏。科学家发现，一种被广泛使用，甚至受到美国疾病防控中心(Centers for Disease Control and Prevention)推荐的消毒洗手液使用方式，不...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
