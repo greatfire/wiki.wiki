@@ -21,7 +21,7 @@
 </h2>
 <p>韩联社周二（4月26日）报道说，朝鲜似乎在准备一次远程弹道导弹试射。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_hillsborough_conclusion" target="bbc-mirror">希尔斯伯勒球场惨案  利物浦球迷27年后获清白</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>相比之前2014年北京车展展示的79辆新能源车，显然，此次新能源车参展的数量已有大幅提升；新能源热可见一斑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_china_p2p_scandal_us_slcrisis" target="bbc-mirror">新闻观察：中国理财平台重蹈美国80年代覆辙？</a>
 </h2>
 <p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>特供巧克力，惊险谍战片，御医御厨健身房……拿到一张总统专机的登机牌可不容易。记者有此殊荣，秀秀经历，讲讲奇闻。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160426_eu_macau_money_laundering" target="bbc-mirror">欧盟报告“关切”澳门与北京间的反洗钱协作</a>
 </h2>
 <p>欧盟澳门年度报告提及澳门与中国央行反洗钱信息交换受到质疑，澳门金融管理局称两地各自按照法律监管。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_5_states_primaries" target="bbc-mirror">美国大选：五州初选 希拉里和特朗普胜算高</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>一艘台湾屏东琉球籍渔船周一（4月25日）日本公务船拦截扣查，引起台湾方面的抗议，台湾外交部周二下午（4月26日）约五时指，日本已把全船人员都释放了，并将会返回台湾。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hk_independence_cy_leung" target="bbc-mirror">梁振英：鼓吹“港独”后果全港承担</a>
 </h2>
