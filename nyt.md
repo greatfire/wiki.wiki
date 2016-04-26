@@ -44,7 +44,7 @@
 </h2>
 <p>艾沙原计划前往印度会见达赖喇嘛，印度本已初步批准其签证。中国对此震并怒予以公开谴责后，他的签证被撤销。艾沙是一名主张新疆自决的活动人士，被中国列为恐怖分子。                    Yoshikazu Tsuno/Agence France-Presse — Getty Images                    多力坤·艾沙是世界维吾尔代表大会的一名领导者。                     北京——周一，一位知名民主人士表示，在中国政府敦促印度官员撤销自己的签证之后，他前往印度会见达赖喇嘛的行程受到阻碍。这名活动人士名为多力坤·艾沙(Dolkun Isa)，原定...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/cc26prison/" target="nyt-mirror">加州霸凌案中国男生来自狱中的问答</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>研究发现，世卫组织推荐的六步洗手法比美国疾控中心推荐的三步洗手法更能有效减少细菌。当然这种方法也更麻烦，即使有专家指导，近1/3的专业人员都无法完成全过程。                Yousur Al-Hlou/The New York Times                古屋洋子(Yoko Furuya)博士演示世界卫生组织推荐的洗手方式。                你洗手的方式可能大错特错了。你的手肯定很脏。科学家发现，一种被广泛使用，甚至受到美国疾病防控中心(Centers for Disease Control and Prevention)推荐的消毒洗手液使用方式，不...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160425/t25trumpair/" target="nyt-mirror">特朗普的私人“空军一号”</a>
 </h2>
