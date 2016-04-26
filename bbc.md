@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_chernobyl_30th_anniversary" target="bbc-mirror">切尔诺贝利核事故30周年　封存工作仍在进行</a>
+</h2>
+<p>乌克兰周二展开切尔诺贝利核事故（台湾译车诺比）30周年纪念活动。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
 <p>欧盟发表香港年度报告中称，铜锣湾书店五人失踪事件是自主权移交以来对“一国两制”的“最严重威胁”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>澳大利亚媒体说，法国已击败德国和日本，夺得澳洲新型潜艇招标项目，为皇家澳洲海军建造耗资500亿澳元的新一代潜艇。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160425_uk_bhs_administration" target="bbc-mirror">英国著名连锁百货BHS进入破产管理</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国国防部表示，针对中国的行动，包括挑战中国海上专属经济海域上管辖的空域，以及为飞越中国沿岸防空识别区飞机企图施加的限制。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_eu_china_products" target="bbc-mirror">欧盟：逾六成危险产品系“中国制造”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
 </h2>
 <p>一辆搭载中国江苏青旅社旅游团的游览巴士在台湾的高速公路上翻覆，造成死伤，伤者目前已经送医治疗中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_mingpao_more_empty_columns" target="bbc-mirror">《明报》专栏作者接力开天窗声援被解职总编</a>
-</h2>
-<p>香港《明报》星期一(4月25日)又有两位专栏作者接力“开天窗”，抗议该报解雇笔名“安裕”的执行总编姜国元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
