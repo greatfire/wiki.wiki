@@ -110,7 +110,7 @@
 </h2>
 <p>奥巴马就任总统之后，曾在白宫椭圆形办公室占有一席之地的那尊丘吉尔半身像就被送回英国。究竟发生了什么？奥巴马近日亲自解开谜团。不过，白宫官员的前后说辞并不一致。                Brendan Smialowski for The New York Times                在乔治·W·布什总统2008年摄于白宫椭圆形办公室的一张照片中，他的身后有一尊温斯顿·丘吉尔像。                德国汉诺威——这可能是奥巴马总统执政期间困扰世人最久的谜团之一：曾在椭圆形办公室(Oval Office)占有一席之地的那尊温斯顿·丘吉尔(Winston Church...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160425/t25dogs/" target="nyt-mirror">时报读者会：那些流浪狗教给我的事</a>
 </h2>
