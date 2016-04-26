@@ -21,7 +21,7 @@
 </h2>
 <p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_north_korea_obama" target="bbc-mirror">韩联社：朝鲜正准备新一次导弹试射</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>一艘台湾屏东琉球籍渔船周一（4月25日）日本公务船拦截扣查，引起台湾方面的抗议，台湾外交部周二下午（4月26日）约五时指，日本已把全船人员都释放了，并将会返回台湾。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hk_independence_cy_leung" target="bbc-mirror">梁振英：鼓吹“港独”后果全港承担</a>
 </h2>
