@@ -63,7 +63,7 @@
 </h2>
 <p>如果民主党的希拉里·克林顿和共和党的特朗普得胜，将进一步确定他们争取党内总统提名的胜算。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160426_hkreview_hk-election_hk-independence" target="bbc-mirror">香港观察：选举时节话“港独”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾士林法院就去年八仙乐园尘爆作出一审判决，裁定负责人呂忠吉犯有业务过失致死罪，判监4年10个月。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_changzhou_school_investigation" target="bbc-mirror">常外新址“毒污染”：当地政府承认部分问题</a>
 </h2>
