@@ -33,7 +33,7 @@
 </h2>
 <p>抗议者签署的请愿书说，残忍对待动物的现象经常隐蔽发生，给动物造成终身悲剧，而这头大象的死亡应该敲响警钟。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_philippines_navy" target="bbc-mirror">日本准航母“伊势”号停靠菲律宾苏比克港</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>相比之前2014年北京车展展示的79辆新能源车，显然，此次新能源车参展的数量已有大幅提升；新能源热可见一斑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_china_p2p_scandal_us_slcrisis" target="bbc-mirror">新闻观察：中国理财平台重蹈美国80年代覆辙？</a>
 </h2>
 <p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
 <p>英国全民医疗保健系统（NHS）历史上首次初级医生全员大罢工在英格兰开始展开。卫生大臣将这一天形容为“NHS非常非常悲凉的一天”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_chernobyl_30th_anniversary_taiwan" target="bbc-mirror">切尔诺贝利核事故30周年：台湾人重返现场</a>
 </h2>
