@@ -69,7 +69,7 @@
 </h2>
 <p>台湾矽品精密工业表示，在台湾新政府就中国大陆的投资政策问题做出澄清之前，暂时搁置与清华紫光之间总值近20亿美元的股份交易。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160426_vid_beijing_autoshow" target="bbc-mirror">2016北京车展 亮点何在？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国全民医疗保健系统（NHS）历史上首次初级医生全员大罢工在英格兰开始展开。卫生大臣将这一天形容为“NHS非常非常悲凉的一天”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_chernobyl_30th_anniversary_taiwan" target="bbc-mirror">切尔诺贝利核事故30周年：台湾人重返现场</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港特别行政区成立后的第六届立法会选举，将于2016年9月4日举行。鼓吹或反对“港独”，将成为选举的重要话题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_disney_alibaba" target="bbc-mirror">迪士尼与阿里巴巴合作在线服务被迫停止</a>
 </h2>
