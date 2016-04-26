@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160426_press_review_navigation_freedom" target="bbc-mirror">英媒：美国航行自由军事行动 中国首当其冲</a>
+</h2>
+<p>周二（4月26日）英国报纸关注中国报道的关键词有：南海、航行自由、台湾、美国、巴基斯坦、瓜达尔、海上丝绸之路。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hk_independence_cy_leung" target="bbc-mirror">梁振英：鼓吹“港独”后果全港承担</a>
 </h2>
 <p>继香港律政司司长袁国强近日表示“港独”违反《基本法》，律政司会严肃处理后，香港行政长官梁振英周二（4月26日）表示，少数人鼓吹香港“独立”或自决，会令香港丢失中央的信任，全港700万人也要共同承担政治和经济后果。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_brussels_metro_return_normal" target="bbc-mirror">布鲁塞尔3月遭袭击地铁站全面恢复运营</a>
 </h2>
 <p>今年3月22日布鲁塞尔遭遇连环袭击，马尔比克（Maelbeek）地铁站刚开出的一辆列车上自杀炸弹爆炸，16人丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_faeces_bacteria_found_kfc_ice" target="bbc-mirror">BBC调查：肯德基快餐店冰中发现粪便细菌</a>
-</h2>
-<p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
