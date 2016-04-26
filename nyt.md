@@ -44,7 +44,7 @@
 </h2>
 <p>艾沙原计划前往印度会见达赖喇嘛，印度本已初步批准其签证。中国对此震并怒予以公开谴责后，他的签证被撤销。艾沙是一名主张新疆自决的活动人士，被中国列为恐怖分子。                    Yoshikazu Tsuno/Agence France-Presse — Getty Images                    多力坤·艾沙是世界维吾尔代表大会的一名领导者。                     北京——周一，一位知名民主人士表示，在中国政府敦促印度官员撤销自己的签证之后，他前往印度会见达赖喇嘛的行程受到阻碍。这名活动人士名为多力坤·艾沙(Dolkun Isa)，原定...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160426/c26trade/" target="nyt-mirror">来自中国的贸易冲击让美国选民左右转</a>
 </h2>
