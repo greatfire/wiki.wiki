@@ -87,7 +87,7 @@
 </h2>
 <p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
