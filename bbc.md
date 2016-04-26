@@ -69,7 +69,7 @@
 </h2>
 <p>1989年英格兰谢菲尔德的希尔斯伯勒足球场惨案中96名被践踏死亡的球迷，经调查后确定属于非法被杀。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_semiconductor" target="bbc-mirror">台湾矽品暂时搁置清华紫光入股交易</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>切尔诺贝利（台湾称：车诺比）核电站事故30周年之际，相隔超过5千公里的台湾，展出了七名台湾人重返管制区所取得的第一手华文资料，团队成员与BBC中文网分享当地见闻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
 </h2>
