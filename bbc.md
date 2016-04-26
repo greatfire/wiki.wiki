@@ -17,17 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_disney_alibaba" target="bbc-mirror">迪士尼与阿里巴巴合作在线服务被迫停止</a>
+</h2>
+<p>迪士尼与阿里巴巴合作在线服务被迫停止</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_mitsubishi_suspension" target="bbc-mirror">三菱汽车承认油耗测试造假行为始于1991年</a>
+</h2>
+<p>日本三菱汽车公司承认该公司自从1991年开始就开始存在油耗测试造假行为。自从该公司爆出造假丑闻以来，股价下跌比例近50%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_tw_long-yingtai_new_book" target="bbc-mirror">龙应台专访：“倾听”是两岸三地的必做功课</a>
+</h2>
+<p>台湾作家、前文化部长龙应台发表新书《倾听》。龙应台对大陆崛起印象深刻，但对两岸三地至今没有放下既有成见，相互了解对方，则多有感触。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160426_press_review_navigation_freedom" target="bbc-mirror">英媒：美国航行自由军事行动 中国首当其冲</a>
 </h2>
 <p>周二（4月26日）英国报纸关注中国报道的关键词有：南海、航行自由、台湾、美国、巴基斯坦、瓜达尔、海上丝绸之路。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_japan_fishing_boat_dispute" target="bbc-mirror">台渔船被日本扣捕　台日对岛、礁定义有异</a>
+</h2>
+<p>一艘台湾屏东琉球籍渔船周一（4月25日）日本公务船拦截扣查，引起台湾方面的抗议，台湾外交部周二下午（4月26日）约五时指，日本已把全船人员都释放了，并将会返回台湾。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hk_independence_cy_leung" target="bbc-mirror">梁振英：鼓吹“港独”后果全港承担</a>
 </h2>
 <p>继香港律政司司长袁国强近日表示“港独”违反《基本法》，律政司会严肃处理后，香港行政长官梁振英周二（4月26日）表示，少数人鼓吹香港“独立”或自决，会令香港丢失中央的信任，全港700万人也要共同承担政治和经济后果。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_blast_sentence" target="bbc-mirror">台湾八仙尘爆　派对负责人因过失致死罪获刑</a>
+</h2>
+<p>台湾士林法院就去年八仙乐园尘爆作出一审判决，裁定负责人呂忠吉犯有业务过失致死罪，判监4年10个月。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_changzhou_school_investigation" target="bbc-mirror">常外新址“毒污染”：当地政府承认部分问题</a>
 </h2>
@@ -104,36 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">观察：马步芳评议继续发酵涉及宗教敏感</a>
 </h2>
 <p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_wangzhou_yangweiguo" target="bbc-mirror">望洲财富主席杨卫国否认卷巨款逃走</a>
-</h2>
-<p>上周失踪的中国理财基金望洲财富董事长杨卫国强烈否认自己拿走了股东的钱，并表示他是在做一个短暂的私人旅行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_south_china_sea_scarborough_construction" target="bbc-mirror">“中国将在有领土争议的黄岩岛展开填海工程”</a>
-</h2>
-<p>香港的《南华早报》援引中国消息人士的话说，中国将从今年晚些时候起在南海的黄岩岛展开填海工程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_new_rule_on_china_vaccine" target="bbc-mirror">山东问题疫苗后 中国国务院修改疫苗条例</a>
-</h2>
-<p>针对前不久山东济南非法经营疫苗系列丑闻，中国总理李克强签署国务院令，公布《国务院关于修改〈疫苗流通和预防接种管理条例〉的决定》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_india_cancel_uighur_isa_visa" target="bbc-mirror">印度被指因北京压力取消维族异见人士签证</a>
-</h2>
-<p>目前居住在德国的艾沙是世界维吾尔大会的主席，他准备下周到印度的达兰萨拉出席一个年度大会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_brussels_metro_return_normal" target="bbc-mirror">布鲁塞尔3月遭袭击地铁站全面恢复运营</a>
-</h2>
-<p>今年3月22日布鲁塞尔遭遇连环袭击，马尔比克（Maelbeek）地铁站刚开出的一辆列车上自杀炸弹爆炸，16人丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
