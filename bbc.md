@@ -27,7 +27,7 @@
 </h2>
 <p>迪士尼与阿里巴巴合作在线服务被迫停止</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_mitsubishi_suspension" target="bbc-mirror">三菱汽车承认油耗测试造假行为始于1991年</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>周二（4月26日）英国报纸关注中国报道的关键词有：南海、航行自由、台湾、美国、巴基斯坦、瓜达尔、海上丝绸之路。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_japan_fishing_boat_dispute" target="bbc-mirror">台渔船被日本扣捕　台日对岛、礁定义有异</a>
 </h2>
