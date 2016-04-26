@@ -45,7 +45,7 @@
 </h2>
 <p>韩联社周二（4月26日）报道说，朝鲜似乎在准备一次远程弹道导弹试射。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_big_ben_repair" target="bbc-mirror">英国巨资维修大本钟 需要“静音变色”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾作家、前文化部长龙应台发表新书《倾听》。龙应台对大陆崛起印象深刻，但对两岸三地至今没有放下既有成见，相互了解对方，则多有感触。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160426_press_review_navigation_freedom" target="bbc-mirror">英媒：美国航行自由军事行动 中国首当其冲</a>
 </h2>
