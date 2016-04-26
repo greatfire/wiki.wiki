@@ -39,7 +39,7 @@
 </h2>
 <p>日本民进党访问台湾，并与台湾民进党候任总统蔡英文会面，日本民进党更好奇台湾民进党是“如何重生”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_capital_flows" target="bbc-mirror">报告：中国资本外流放缓 但仍面临压力</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>上周失踪的中国理财基金望洲财富董事长杨卫国强烈否认自己拿走了股东的钱，并表示他是在做一个短暂的私人旅行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_south_china_sea_scarborough_construction" target="bbc-mirror">“中国将在有领土争议的黄岩岛展开填海工程”</a>
 </h2>
