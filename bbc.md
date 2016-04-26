@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_australia_submarines_france_contract" target="bbc-mirror">澳洲潜艇项目：法国夺得巨额合同在澳洲建造</a>
+</h2>
+<p>澳大利亚媒体说，法国已击败德国和日本，夺得澳洲新型潜艇招标项目，为皇家澳洲海军建造耗资500亿澳元的新一代潜艇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160425_uk_bhs_administration" target="bbc-mirror">英国著名连锁百货BHS进入破产管理</a>
 </h2>
 <p>如果找不到买主，这个具有88年历史的品牌将会消失，成为继2008年英国著名百货商店Woolworths消失之后的又一家不复存在的连锁百货商店。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160425_press_review_china_debt" target="bbc-mirror">英媒：中国新一轮经济增长接近峰值</a>
 </h2>
 <p>周一（4月25日）英国媒体关注中国最新的债务问题，担心到今年夏末中国经济后力不继，新一轮经济增长和对大宗商品的需求希望将破灭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/04/160425_cr_ccp_anti-corruption" target="bbc-mirror">点评中国：中共反腐败能够成功吗？</a>
-</h2>
-<p>巴拿马文件曝光，中国和西方均榜上有名。但中国封锁消息的做法，也引发全球对其解决腐败问题的诚意和能力的质疑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
