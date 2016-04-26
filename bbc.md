@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160426_hkreview_hk-election_hk-independence" target="bbc-mirror">香港观察：选举时节话“港独”</a>
+</h2>
+<p>香港特别行政区成立后的第六届立法会选举，将于2016年9月4日举行。鼓吹或反对“港独”，将成为选举的重要话题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_disney_alibaba" target="bbc-mirror">迪士尼与阿里巴巴合作在线服务被迫停止</a>
 </h2>
 <p>迪士尼与阿里巴巴合作在线服务被迫停止</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>一艘台湾屏东琉球籍渔船周一（4月25日）日本公务船拦截扣查，引起台湾方面的抗议，台湾外交部周二下午（4月26日）约五时指，日本已把全船人员都释放了，并将会返回台湾。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hk_independence_cy_leung" target="bbc-mirror">梁振英：鼓吹“港独”后果全港承担</a>
 </h2>
@@ -76,6 +82,12 @@
 <p>加拿大总理特鲁多公开谴责杀害加籍人质的菲律宾伊斯兰武装分子。</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟称铜锣湾书店案威胁一国两制 北京斥无理</a>
+</h2>
+<p>欧盟报告批评铜锣湾书店失踪事件是对香港“一国两制”的“最严重威胁”，中国外交部称“坚决反对”。</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_law_ngo" target="bbc-mirror">中国审议境外NGO管理法草案引关注</a>
 </h2>
 <p>根据中国人大常委会正在三审中的草案，海外非政府组织（NGO）如果被列入公安部门黑名单，将不得在中国设立代表机构或活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">中国观察：马步芳评议继续发酵涉及宗教敏感</a>
-</h2>
-<p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">观察：马步芳评议继续发酵涉及宗教敏感</a>
-</h2>
-<p>中国网络名人梁道士因“发文批评马步芳而被喝茶、并被威胁开除道籍”令关于马步芳的网络讨论持续发酵，讨论触及了敏感的宗教问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
