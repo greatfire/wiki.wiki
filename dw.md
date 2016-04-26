@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Id8Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局局长离职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据北德意志电台（NDR）、西德意志电台（WDR）和《南德意志报》了解的信息，德国联邦情报局（BND）局长辛德勒（Gerhard Schindler）离任，取而代之的将是德国财政部长朔伊布勒的亲信布鲁诺·卡尔（Bruno Kahl）。德国总理府负责人阿尔特迈耶尔（Peter Altmaier）会在周三（4月27日)召开新闻会。媒体猜测，阿尔特迈耶尔届时会正式宣布辛德勒的继任人选。</p>
+<p>
+现年63岁的辛德勒离任这一决定，也体现出联邦情报局在进行改革方面发出的明确信号。辛德勒从2012年初担任联邦情报局局长，手下有6500多名员工。按照正常的法定退休年龄规定，辛德勒还有两年就可以正式退休。但在过去几个月中，他的健康状况明显变差。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19216678/19216634" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19216634_404,00.jpg" alt="Bruno Kahl Leiter der Abteilung VIII im Bundesministerium der Finanzen" title="辛德勒可能的继任卡尔（Bruno Kahl）"></a>
+<p>辛德勒可能的继任卡尔（Bruno Kahl）</p>
+</div> <p>
+过去几年内，联邦情报局不断成为多方批评的对象。美国前情报工作人员斯诺登爆料的美国国家安全局（NSA）对德国公民和政客长期窃听以及德国情报部门与NSA进行合作共同监听欧洲盟国的消息，让联邦情报局无言以辩。德国联邦议院成立的关于NSA在德国进行窃听行动一事的调查小组运作多年。联邦情报局急需的改革开展缓慢。此外，原定的联邦情报局总部迁址工程也因多次发生失误而一再耽搁、尚未完成。</p>
+<p>
+外界猜测的辛德勒的继任卡尔现年53岁，是法学博士，曾于2005年任德国内政部发言人。现在的财长部长朔伊布勒是当年的内政部长。卡尔也是朔伊布勒最信赖的手下之一。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Id7z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卢森堡避税泄密案：“合法未必合理”</a>
 </h2>
 <p>
@@ -112,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IcwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：国际仲裁会给解决南海争端增加难度</a>
 </h2>
@@ -571,7 +597,7 @@ DCNS提供的是一种本国5000吨级"梭鱼"核动力潜艇的柴电动力版�
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IcYa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“继续挑战”      朝鲜可能再度试射弹道导弹</a>
 </h2>
@@ -849,49 +875,6 @@ rechts
 这一司法解释对哪些财物算"受贿"，受贿额如何累计，以及如何根据受贿金额量刑进行了新的规定。受贿金额在300万元人民币以上，即为"数额特别巨大"。而且"两高"这次还新增了在对贪污受贿犯罪在判处死缓的基础上加判"终身监禁"的规定，而且一旦判处终身监禁之后就不得减刑假释。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ic6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波恩樱花节</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周末（4月23、24日），街道两旁种植着成排樱花树的波恩赫尔（Heerstraße）大街人群熙攘，吸引了众多前来赏花的游客。虽然突来的寒流寒气袭人，天公不作美，但令人欣慰的是，至少在樱花节期间，所有樱花绽放，景色宜人。</p>
-<p>
-对于日本人来说，樱花节是其文化的一个重要象征。日本庆贺樱花节已经有上千年的历史。记者本以为会有成群的日本人前来波恩赏花，因为在德国的北威州生活着大约12.500名左右的日本人。然而，第一批前来赏花的大约20位左右的亚洲人，却分别来自中国、韩国、越南或者泰国。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19212745/19211649" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19211649_404,00.jpg" alt="Kirschblütenfest Bonn 2016" title="前来波恩观赏樱花的日本大学生"></a>
-<p>前来波恩观赏樱花的日本大学生</p>
-</div> 
-<p>
-人群中终于出现了几位来自日本的大学交换生。 真吉、梅和彦爽快地答应记者，谈一谈他们家乡的樱花节。</p>
-<p>
-<b>春天的节日</b></p>
-<p>
-他们当中的梅今年2月刚刚来到德国。她在科隆国际学院学习几个月的服装设计。在她位于东京东北部的家乡松户，有着全日本最富盛名的100条樱花街当中的一条。她说，要想沿着她家乡的樱花街走到尽头，大约要走一个半小时。"根据气象台的预报，2月份就开始进入樱花盛开的季节。"樱花节是日本最重要的节日之一。它意味着春天的到来。</p>
-<p>
-<b>樱花节"赏花"</b></p>
-<p>
-梅说，日语樱花节（Hanami ）实际上是赏花的意思。赏花期间除了能够令人怡情养性之外，也举行很多庆贺樱花盛开的庆祝活动，但是与波恩这里的庆贺形式不同。梅说："一般是举行阅兵式或者表演传统的舞蹈。不像这里现场演奏音乐。当我在这里听到说唱乐时，我感到非常惊讶。"另一位日本大学生彦的家乡仙台根本就没有举行庆祝樱花盛开的节日，但是河岸旁种植着大量樱花树。人们可以坐在岸边赏景观花。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19212745/19156195" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19156195_404,00.jpg" alt="Japan Jahreszeiten Kirschblüten" title="樱花节是日本重要节日之一"></a>
-<p>樱花节是日本重要节日之一</p>
-</div>
-<p>从去年9月就来到科隆的日本大学生真吉也谈了波恩樱花节与其家乡樱花节的许多不同之处。她认为首先德国樱花的形状与日本樱花有别，日本的樱花要小一些。她说:"樱花节赏花时，我们主要是和朋友一起在樱花树下野餐，而在这里人们只是逛街。"尽管如此，来自京都的这位22岁日本大学生还是对在德国也能看到这么多的樱花充满感激之情。在欧洲人看来这不免有些夸张，但是在日本，表达感激之情是日本民族的核心价值观。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
