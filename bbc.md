@@ -57,7 +57,7 @@
 </h2>
 <p>澳大利亚媒体说，法国已击败德国和日本，夺得澳洲新型潜艇招标项目，为皇家澳洲海军建造耗资500亿澳元的新一代潜艇。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160425_uk_bhs_administration" target="bbc-mirror">英国著名连锁百货BHS进入破产管理</a>
 </h2>
