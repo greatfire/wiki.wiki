@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/c26beijing/" target="nyt-mirror">中国再次审议境外NGO管理法草案，有望通过</a>
+</h2>
+<p>该法案前两版草案曾引发广泛批评。新华社报道称，正在审议的第三版放宽了部分限制，明确了哪些组织会受到该法规监管；但要求披露财务细节，并赋予警方更多监管权力。                Greg Baker/Associated Press                2009年，绿色和平组织在北京永定门投影的一条标语。一项已提交审议的法律将把境外组织置于警方监管之下。                北京——中国官方新闻社周一报道，中国距离一项新的立法越来越近，该法将严格控制数以千计的在华境外非政府组织。报道称，官员们有望快速通过该法案目前的版本，使之成为最终版本。 外国政府和非政府机构曾对...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160426/tc26gorillas/" target="nyt-mirror">濒临灭绝的格劳尔大猩猩（英文）</a>
 </h2>
 <p>格劳尔大猩猩是世界上个头最大的灵长类动物。过去20年中，它们的数量减少了77%，目前仅存不到3800只。战争和非法捕猎带来巨大威胁。（中文网欢迎读者试译本文。）                Christophe Courteau/NPL, via Minden Pictures                刚果民主共和国境内的猩猩。                                    Frans Lanting/National Geographic Creative                    东非低地大猩猩的数量在20年中减少了77%，现在降至3800只以下...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160422/t22alphabet/" target="nyt-mirror">谷歌一季度业绩低于预期，股价大跌</a>
 </h2>
 <p>核心的广告业务下滑，导致谷歌利润及营收均不及预期。此外，谷歌与欧洲监管机构矛盾不断，面临反垄断指控；在云计算领域发展不及竞争对手也困扰着谷歌的扩张步伐。                Mark Lennihan/Associated Press                今年2月，Alphabet在纳斯达克MarketSite的股价。周四一公布收益，公司股价就下挫了5%左右。                谷歌(Google)与欧洲监管机构矛盾不断。华尔街也对其兴致索然。周四公布今年一季度业绩时，去年重组成名为Alphabet的控股公司的谷歌，利润和营收均不及早前的预测。今年一季度收入20...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinasecurity/" target="nyt-mirror">中国政府警示女性：与外国间谍的“危险爱情”</a>
-</h2>
-<p>中国开始进行打击间谍的宣传运动。在北京的公共场所，题为《危险的爱情》的漫画警示女性，要小心与外籍男子恋爱，因为他们可能是危险的间谍。普通民众对此却不以为然。                Didi Kirsten Tatlow/The New York Times                北京东单地铁站的站台，乘客并未注意到中国首个全民国家安全教育日的宣传海报。这张海报警告中国人要提防外国间谍。                                    Didi Kirsten Tatlow/The New York Times                    《危险的...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
