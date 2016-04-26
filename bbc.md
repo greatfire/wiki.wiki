@@ -27,7 +27,7 @@
 </h2>
 <p>美国参议院军事委员会通过总统奥巴马提名空军上将洛丽·罗宾逊出任美军北方司令部指挥官，成为美军战区司令部的首名女司令。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_cambodia_elephant_tourism" target="bbc-mirror">柬埔寨大象暴毙 公众联署要求禁止骑象</a>
 </h2>
@@ -39,19 +39,19 @@
 </h2>
 <p>日本海上自卫队日本准航母“伊势”号停靠菲律宾苏比克港。针对推进南海军事基地化的中国，日方意在彰显日菲两国强化防务合作。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_austin_reed_administration" target="bbc-mirror">英国百年男装店奥斯汀里德陷入破产保护</a>
 </h2>
 <p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_austin_reed_administration" target="bbc-mirror">英国百年男装店奥斯汀里德陷入破产管理</a>
 </h2>
 <p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_north_korea_obama" target="bbc-mirror">韩联社：朝鲜正准备新一次导弹试射</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>切尔诺贝利（台湾称：车诺比）核电站事故30周年之际，相隔超过5千公里的台湾，展出了七名台湾人重返管制区所取得的第一手华文资料，团队成员与BBC中文网分享当地见闻。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>如果民主党的希拉里·克林顿和共和党的特朗普得胜，将进一步确定他们争取党内总统提名的胜算。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160426_hkreview_hk-election_hk-independence" target="bbc-mirror">香港观察：选举时节话“港独”</a>
 </h2>
