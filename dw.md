@@ -68,7 +68,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IcsF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察："四二六"社论的污名之旅</a>
 </h2>
@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Icl9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《境外NGO管理法》草案 部分条款有所调整</a>
 </h2>
@@ -173,7 +173,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IcoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第一季度大众夺得全球销量冠军</a>
 </h2>
