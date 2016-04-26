@@ -57,7 +57,7 @@
 </h2>
 <p>台湾士林法院就去年八仙乐园尘爆作出一审判决，裁定负责人呂忠吉犯有业务过失致死罪，判监4年10个月。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_changzhou_school_investigation" target="bbc-mirror">常外新址“毒污染”：当地政府承认部分问题</a>
 </h2>
