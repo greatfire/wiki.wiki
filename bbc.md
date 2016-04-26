@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_austin_reed_administration" target="bbc-mirror">英国百年男装店奥斯汀里德陷入破产保护</a>
+</h2>
+<p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_north_korea_obama" target="bbc-mirror">韩联社：朝鲜正准备新一次导弹试射</a>
 </h2>
 <p>韩联社周二（4月26日）报道说，朝鲜似乎在准备一次远程弹道导弹试射。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_big_ben_repair" target="bbc-mirror">英国巨资维修大本钟 需要“静音变色”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾士林法院就去年八仙乐园尘爆作出一审判决，裁定负责人呂忠吉犯有业务过失致死罪，判监4年10个月。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_changzhou_school_investigation" target="bbc-mirror">常外新址“毒污染”：当地政府承认部分问题</a>
-</h2>
-<p>针对江苏常州外国语学校被揭新址“染毒”事件，常州市政府周一（4月25日）晚间作出回应，承认常外附近的地块修复等存在问题，并称对相关责任人进行立案调查。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
