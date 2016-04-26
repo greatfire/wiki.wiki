@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_philippines_canadian_hostage_trudeau" target="bbc-mirror">特鲁多谴责杀害加籍人质的菲律宾武装分子</a>
+</h2>
+<p>加拿大总理特鲁多公开谴责杀害加籍人质的菲律宾伊斯兰武装分子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
 <p>欧盟发表香港年度报告中称，铜锣湾书店五人失踪事件是自主权移交以来对“一国两制”的“最严重威胁”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>日本民进党访问台湾，并与台湾民进党候任总统蔡英文会面，日本民进党更好奇台湾民进党是“如何重生”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_china_capital_flows" target="bbc-mirror">报告：中国资本外流放缓 但仍面临压力</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160425_yuan_yafei_house_of_fraser" target="bbc-mirror">中国富豪袁亚非考虑出售弗雷泽百货商店</a>
 </h2>
 <p>中国三胞集团主席袁亚非正考虑出售两年前刚刚收购的英国老牌弗雷泽百货商店集团（House of Fraser）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_china_bus_crash" target="bbc-mirror">江苏旅游团游览巴士台湾高速公路出车祸</a>
-</h2>
-<p>一辆搭载中国江苏青旅社旅游团的游览巴士在台湾的高速公路上翻覆，造成死伤，伤者目前已经送医治疗中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
