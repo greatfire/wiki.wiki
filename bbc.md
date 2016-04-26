@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_changzhou_school_investigation" target="bbc-mirror">常外新址“毒污染”：当地政府承认部分问题</a>
+</h2>
+<p>针对江苏常州外国语学校被揭新址“染毒”事件，常州市政府周一（4月25日）晚间作出回应，承认常外附近的地块修复等存在问题，并称对相关责任人进行立案调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_chernobyl_30th_anniversary" target="bbc-mirror">切尔诺贝利核事故30周年　封存工作仍在进行</a>
 </h2>
 <p>乌克兰周二展开切尔诺贝利核事故（台湾译车诺比）30周年纪念活动。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>如果找不到买主，这个具有88年历史的品牌将会消失，成为继2008年英国著名百货商店Woolworths消失之后的又一家不复存在的连锁百货商店。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_us_china_navigation" target="bbc-mirror">美国去年向中国等13国执行航行自由行动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160425_fooc_nepal_earthquake" target="bbc-mirror">记者来鸿：凤凰涅槃心痛依旧的藏人小村</a>
 </h2>
 <p>一年前的今天，尼泊尔大地震夺走九千多人的生命。被夷为平地的藏人小村，人们的心灵创伤仍未愈合，流着泪，努力重建生活。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160425_yuan_yafei_house_of_fraser" target="bbc-mirror">中国富豪袁亚非考虑出售弗雷泽百货商店</a>
-</h2>
-<p>中国三胞集团主席袁亚非正考虑出售两年前刚刚收购的英国老牌弗雷泽百货商店集团（House of Fraser）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
