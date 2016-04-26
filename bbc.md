@@ -75,13 +75,13 @@
 </h2>
 <p>台湾矽品精密工业表示，在台湾新政府就中国大陆的投资政策问题做出澄清之前，暂时搁置与清华紫光之间总值近20亿美元的股份交易。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160426_vid_beijing_autoshow" target="bbc-mirror">2016北京车展 亮点何在？</a>
 </h2>
 <p>相比之前2014年北京车展展示的79辆新能源车，显然，此次新能源车参展的数量已有大幅提升；新能源热可见一斑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_china_p2p_scandal_us_slcrisis" target="bbc-mirror">新闻观察：中国理财平台重蹈美国80年代覆辙？</a>
 </h2>
