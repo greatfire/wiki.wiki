@@ -21,7 +21,7 @@
 </h2>
 <p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_north_korea_obama" target="bbc-mirror">韩联社：朝鲜正准备新一次导弹试射</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>切尔诺贝利（台湾称：车诺比）核电站事故30周年之际，相隔超过5千公里的台湾，展出了七名台湾人重返管制区所取得的第一手华文资料，团队成员与BBC中文网分享当地见闻。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>迪士尼与阿里巴巴合作在线服务被迫停止</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_mitsubishi_suspension" target="bbc-mirror">三菱汽车承认油耗测试造假行为始于1991年</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>周二（4月26日）英国报纸关注中国报道的关键词有：南海、航行自由、台湾、美国、巴基斯坦、瓜达尔、海上丝绸之路。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_japan_fishing_boat_dispute" target="bbc-mirror">台渔船被日本扣捕　台日对岛、礁定义有异</a>
 </h2>
