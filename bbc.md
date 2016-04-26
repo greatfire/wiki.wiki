@@ -57,7 +57,7 @@
 </h2>
 <p>1989年英格兰谢菲尔德的希尔斯伯勒足球场惨案中96名被践踏死亡的球迷，经调查后确定属于非法被杀。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_semiconductor" target="bbc-mirror">台湾矽品暂时搁置清华紫光入股交易</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>如果民主党的希拉里·克林顿和共和党的特朗普得胜，将进一步确定他们争取党内总统提名的胜算。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160426_hkreview_hk-election_hk-independence" target="bbc-mirror">香港观察：选举时节话“港独”</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>周二（4月26日）英国报纸关注中国报道的关键词有：南海、航行自由、台湾、美国、巴基斯坦、瓜达尔、海上丝绸之路。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
