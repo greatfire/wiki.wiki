@@ -21,7 +21,7 @@
 </h2>
 <p>针对江苏常州外国语学校被揭新址“染毒”事件，常州市政府周一（4月25日）晚间作出回应，承认常外附近的地块修复等存在问题，并称对相关责任人进行立案调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_chernobyl_30th_anniversary" target="bbc-mirror">切尔诺贝利核事故30周年　封存工作仍在进行</a>
 </h2>
