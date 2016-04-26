@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_cambodia_elephant_tourism" target="bbc-mirror">柬埔寨大象暴毙 公众联署要求禁止骑象</a>
+</h2>
+<p>抗议者签署的请愿书说，残忍对待动物的现象经常隐蔽发生，给动物造成终身悲剧，而这头大象的死亡应该敲响警钟。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_philippines_navy" target="bbc-mirror">日本准航母“伊势”号停靠菲律宾苏比克港</a>
 </h2>
 <p>日本海上自卫队日本准航母“伊势”号停靠菲律宾苏比克港。针对推进南海军事基地化的中国，日方意在彰显日菲两国强化防务合作。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160426_press_review_navigation_freedom" target="bbc-mirror">英媒：美国航行自由军事行动 中国首当其冲</a>
 </h2>
 <p>周二（4月26日）英国报纸关注中国报道的关键词有：南海、航行自由、台湾、美国、巴基斯坦、瓜达尔、海上丝绸之路。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_japan_fishing_boat_dispute" target="bbc-mirror">台渔船被日本扣捕　台日对岛、礁定义有异</a>
-</h2>
-<p>一艘台湾屏东琉球籍渔船周一（4月25日）日本公务船拦截扣查，引起台湾方面的抗议，台湾外交部周二下午（4月26日）约五时指，日本已把全船人员都释放了，并将会返回台湾。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
