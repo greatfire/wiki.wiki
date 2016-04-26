@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160426_vid_beijing_autoshow" target="bbc-mirror">2016北京车展 亮点何在？</a>
+</h2>
+<p>相比之前2014年北京车展展示的79辆新能源车，显然，此次新能源车参展的数量已有大幅提升；新能源热可见一斑。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
+</h2>
+<p>英国全民医疗保健系统（NHS）历史上首次初级医生全员大罢工在英格兰开始展开。卫生大臣将这一天形容为“NHS非常非常悲凉的一天”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
 </h2>
 <p>特供巧克力，惊险谍战片，御医御厨健身房……拿到一张总统专机的登机牌可不容易。记者有此殊荣，秀秀经历，讲讲奇闻。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>针对江苏常州外国语学校被揭新址“染毒”事件，常州市政府周一（4月25日）晚间作出回应，承认常外附近的地块修复等存在问题，并称对相关责任人进行立案调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_chernobyl_30th_anniversary" target="bbc-mirror">切尔诺贝利核事故30周年　封存工作仍在进行</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160425_uk_bhs_administration" target="bbc-mirror">英国著名连锁百货BHS进入破产管理</a>
 </h2>
 <p>如果找不到买主，这个具有88年历史的品牌将会消失，成为继2008年英国著名百货商店Woolworths消失之后的又一家不复存在的连锁百货商店。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_us_china_navigation" target="bbc-mirror">美国去年向中国等13国执行航行自由行动</a>
-</h2>
-<p>美国国防部表示，针对中国的行动，包括挑战中国海上专属经济海域上管辖的空域，以及为飞越中国沿岸防空识别区飞机企图施加的限制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_eu_china_products" target="bbc-mirror">欧盟：逾六成危险产品系“中国制造”</a>
-</h2>
-<p>欧盟消费者事务专员尧罗娃说，她将在6月前往北京，希望能够阻止大量的危险产品进入欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

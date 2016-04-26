@@ -116,7 +116,7 @@
 </h2>
 <p>旧金山的财产犯罪与2010年相比激增60%，而且实际增长率可能更高。在这座以同情受压迫者而闻名的城市，民众对于究竟应该加强执法还是坚持宽容态度产生了分歧。                Jim Wilson/The New York Times                旧金山弯曲陡峭的隆巴德街的底部的游客们。这里的财产犯罪案在增多。                                    Jim Wilson/The New York Times                    朱迪思·卡尔森在旧金山隆巴德街自己的家中。“以前我从不认为这个地区是犯罪高发区，”她说。 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160425/c25chinanuclear/" target="nyt-mirror">中国计划在南海建立海上浮动核电站</a>
 </h2>
