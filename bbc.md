@@ -21,7 +21,7 @@
 </h2>
 <p>韩联社周二（4月26日）报道说，朝鲜似乎在准备一次远程弹道导弹试射。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_hillsborough_conclusion" target="bbc-mirror">希尔斯伯勒球场惨案  利物浦球迷27年后获清白</a>
 </h2>
