@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
+</h2>
+<p>欧盟发表香港年度报告中称，铜锣湾书店五人失踪事件是自主权移交以来对“一国两制”的“最严重威胁”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_australia_submarines_france_contract" target="bbc-mirror">澳洲潜艇项目：法国夺得巨额合同在澳洲建造</a>
 </h2>
 <p>澳大利亚媒体说，法国已击败德国和日本，夺得澳洲新型潜艇招标项目，为皇家澳洲海军建造耗资500亿澳元的新一代潜艇。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>欧盟消费者事务专员尧罗娃说，她将在6月前往北京，希望能够阻止大量的危险产品进入欧盟。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_taiwan_japan_parties" target="bbc-mirror">日本“民进党”访台湾 会晤蔡英文谈重生</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_mingpao_more_empty_columns" target="bbc-mirror">《明报》专栏作者接力开天窗声援被解职总编</a>
 </h2>
 <p>香港《明报》星期一(4月25日)又有两位专栏作者接力“开天窗”，抗议该报解雇笔名“安裕”的执行总编姜国元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160425_press_review_china_debt" target="bbc-mirror">英媒：中国新一轮经济增长接近峰值</a>
-</h2>
-<p>周一（4月25日）英国媒体关注中国最新的债务问题，担心到今年夏末中国经济后力不继，新一轮经济增长和对大宗商品的需求希望将破灭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
