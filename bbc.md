@@ -21,7 +21,7 @@
 </h2>
 <p>继香港律政司司长袁国强近日表示“港独”违反《基本法》，律政司会严肃处理后，香港行政长官梁振英周二（4月26日）表示，少数人鼓吹香港“独立”或自决，会令香港丢失中央的信任，全港700万人也要共同承担政治和经济后果。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_changzhou_school_investigation" target="bbc-mirror">常外新址“毒污染”：当地政府承认部分问题</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国国防部表示，针对中国的行动，包括挑战中国海上专属经济海域上管辖的空域，以及为飞越中国沿岸防空识别区飞机企图施加的限制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_eu_china_products" target="bbc-mirror">欧盟：逾六成危险产品系“中国制造”</a>
 </h2>
