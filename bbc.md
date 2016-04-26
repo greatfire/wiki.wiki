@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_military_lori_robinson" target="bbc-mirror">美军战区司令部首迎女帅 负责本土防卫</a>
+</h2>
+<p>美国参议院军事委员会通过总统奥巴马提名空军上将洛丽·罗宾逊出任美军北方司令部指挥官，成为美军战区司令部的首名女司令。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_cambodia_elephant_tourism" target="bbc-mirror">柬埔寨大象暴毙 公众联署要求禁止骑象</a>
 </h2>
 <p>抗议者签署的请愿书说，残忍对待动物的现象经常隐蔽发生，给动物造成终身悲剧，而这头大象的死亡应该敲响警钟。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>日本三菱汽车公司承认该公司自从1991年开始就开始存在油耗测试造假行为。自从该公司爆出造假丑闻以来，股价下跌比例近50%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_tw_long-yingtai_new_book" target="bbc-mirror">龙应台专访：“倾听”是两岸三地的必做功课</a>
 </h2>
 <p>台湾作家、前文化部长龙应台发表新书《倾听》。龙应台对大陆崛起印象深刻，但对两岸三地至今没有放下既有成见，相互了解对方，则多有感触。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160426_press_review_navigation_freedom" target="bbc-mirror">英媒：美国航行自由军事行动 中国首当其冲</a>
-</h2>
-<p>周二（4月26日）英国报纸关注中国报道的关键词有：南海、航行自由、台湾、美国、巴基斯坦、瓜达尔、海上丝绸之路。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
