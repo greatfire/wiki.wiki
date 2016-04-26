@@ -27,13 +27,13 @@
 </h2>
 <p>相比之前2014年北京车展展示的79辆新能源车，显然，此次新能源车参展的数量已有大幅提升；新能源热可见一斑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_china_p2p_scandal_us_slcrisis" target="bbc-mirror">新闻观察：中国理财平台重蹈美国80年代覆辙？</a>
 </h2>
 <p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>特供巧克力，惊险谍战片，御医御厨健身房……拿到一张总统专机的登机牌可不容易。记者有此殊荣，秀秀经历，讲讲奇闻。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160426_eu_macau_money_laundering" target="bbc-mirror">欧盟报告“关切”澳门与北京间的反洗钱协作</a>
 </h2>
 <p>欧盟澳门年度报告提及澳门与中国央行反洗钱信息交换受到质疑，澳门金融管理局称两地各自按照法律监管。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_5_states_primaries" target="bbc-mirror">美国大选：五州初选 希拉里和特朗普胜算高</a>
 </h2>
