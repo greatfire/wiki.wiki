@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_china_p2p_scandal_us_slcrisis" target="bbc-mirror">新闻观察：中国理财平台重蹈美国80年代覆辙？</a>
+</h2>
+<p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
 <p>英国全民医疗保健系统（NHS）历史上首次初级医生全员大罢工在英格兰开始展开。卫生大臣将这一天形容为“NHS非常非常悲凉的一天”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>香港特别行政区成立后的第六届立法会选举，将于2016年9月4日举行。鼓吹或反对“港独”，将成为选举的重要话题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_disney_alibaba" target="bbc-mirror">迪士尼与阿里巴巴合作在线服务被迫停止</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>继香港律政司司长袁国强近日表示“港独”违反《基本法》，律政司会严肃处理后，香港行政长官梁振英周二（4月26日）表示，少数人鼓吹香港“独立”或自决，会令香港丢失中央的信任，全港700万人也要共同承担政治和经济后果。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_blast_sentence" target="bbc-mirror">台湾八仙尘爆　派对负责人因过失致死罪获刑</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>澳大利亚媒体说，法国已击败德国和日本，夺得澳洲新型潜艇招标项目，为皇家澳洲海军建造耗资500亿澳元的新一代潜艇。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160425_uk_bhs_administration" target="bbc-mirror">英国著名连锁百货BHS进入破产管理</a>
-</h2>
-<p>如果找不到买主，这个具有88年历史的品牌将会消失，成为继2008年英国著名百货商店Woolworths消失之后的又一家不复存在的连锁百货商店。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
