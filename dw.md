@@ -43,7 +43,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IcLP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">明报专栏作者再开天窗抗议“炒姜”</a>
 </h2>
@@ -141,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IcDr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京汽车展开幕      SUV仍为增长亮点</a>
 </h2>
@@ -558,7 +558,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IbcU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马总统任内最后一次访德</a>
 </h2>
