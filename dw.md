@@ -17,6 +17,96 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Icl9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《境外NGO管理法》草案 部分条款有所调整</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)根据这份草案，中国公安部门将拥有对被怀疑的境外非政府组织(NGO)进行约谈负责人、停止活动、列入黑名单这三项权力。新华社报道中称，三审稿中新增加的这三项权力，主要针对的是"危害国家安全、颠覆国家政权、分裂国家"等情形。</p>
+<p>
+这部《境外非政府组织管理法》自从两年前浮出水面以来，一直充满着争议。去年，该法律草案第二次审议期间，欧美国家的政府、商业、学术机构纷纷表达了忧虑，认为该法案一旦获通过，将极大地限制外国NGO在华的运作，进而阻碍NGO领域的国际交流，损害中国公民社会的发展。</p>
+<p>
+目前，在华运作的境外NGO或境外资助的中国本土NGO有上千家，业务领域既包括体育、动物保护等领域，也涵盖人权、法治等敏感议题。许多境外NGO选择与中国的学术、社会机构进行合作，由此也游走在法律的灰色地带；这也给中国当局打击境外NGO留下了口实。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19215235/18990912" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990912_404,00.jpg" alt="China nimmt schwedischen Menschenrechtsaktivisten fest - Peter Dahlin" title="瑞典公民达林今年1月被控危害国家安全，遭驱逐出境"></a>
+<p>瑞典公民达林今年1月被控危害国家安全，遭驱逐出境</p>
+</div> <p>
+就在今年1月，为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的瑞典公民达林(Peter Dahlin)被中国当局指控"危害国家安全"，在被拘押三个星期后遭驱逐出境。中国官方媒体称，"中国维权紧急援助组"长期接受"某外国非政府组织等7家境外机构的巨额资助，……在中国资助和培训无照'律师'、少数访民，利用他们搜集各类负面情况，加以歪曲、扩大甚至凭空捏造，向境外提供所谓'中国人权报告'"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%BE%BE%E6%9E%97%E8%BF%94%E5%9B%9E%E5%AE%B6%E4%B9%A1/a-19006123" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典维权人士达林返回家乡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>他是在中国严厉打压维权律师的行动中被捕的第一个外国人。这位瑞典人的遭遇引起了国际上的抗议。现在，他已经重获自由，返回家乡。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%83%E5%A4%96ngo%E7%AE%A1%E7%90%86%E6%B3%95%E7%89%B5%E5%8A%A8%E5%9B%BD%E9%99%85%E7%A5%9E%E7%BB%8F/a-18495418" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“境外NGO管理法”牵动国际神经</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>6月4日是中国全国人大上月公布的《境外非政府组织管理法（草案）》公开征求意见的截止日。一些西方组织和机构正在请求中国软化、甚至敦促取消制定这一饱受争议的法律。 (04.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%96%E5%9B%BDngo%E5%9C%A8%E5%8D%8E%E5%BC%80%E8%AE%BE%E5%88%86%E6%94%AF-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%A7%B0%E6%94%BE%E5%AE%BD%E7%A6%81%E4%BB%A4/a-18405752" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外国NGO在华开设分支 中国人大称放宽禁令</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大称，对境外非政府组织管理法草案的二审稿将“放宽限制”。二审稿还规定对危害中国国家安全的境外非政府组织“依法严格管理”。 (24.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>部分条款有所放宽</b></p>
+<p>
+据新华社报道，本周人大常委会正在进行审议的三审草案，与二审草案相比，除了增加了公安部门的三项权力以外，还部分放宽了对境外NGO的规定。比如，境内外学校、医院等机构之间的正常学术交流不再纳入《境外NGO法》的适用范围；原先在二审稿中对境外NGO设立代表机构、驻在期限、招募志愿者和聘用工作人员的"限制"内容，在三审稿中则被删除。新华社称，这将为"合法、友好的境外非政府组织" 在我国境内开展活动提供更多便利。</p>
+<p>
+而针对境外非政府组织在我国境内活动的资金来源、收付及账户管理，三审稿则作出严格规定，要求相关财务会计报告须经审计，并向社会公开。</p>
+<p>
+此外，二审稿草案中，"境外非政府组织不得在中国境内发展或者变相发展会员"之条款依然在三审稿中保留，但是新增了一例外条款："国务院另有规定的除外。"新华社解释说，这是考虑到"我国有不少专家、学者都是境外科技类非政府组织的会员，国家也鼓励我国科学家加入有影响力的国际科技类组织，并担任职务"。</p>
+<p>
+按照全国人大常委会以往的工作惯例，这部法律草案第三次审议之后，极有可能在本周内进行表决。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IcoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第一季度大众夺得全球销量冠军</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年第一季度，德国大众汽车公司凭借其良好的销售业绩成为全球销量冠军。而日本丰田则因一起爆炸事故造成国内几家工厂一度停产，今年头3个月的销售额因此下降2.3%，汽车销售减少到246万辆。</p>
+<p>
+德国大众汽车公司4月中旬就已经宣布，尽管因汽车尾气造假丑闻在美国遇到麻烦，但是公司的汽车销售量仍然上涨0,8%,销量增加到251万辆。大众第一季度销售业绩增长主要得益于中国市场生意火爆。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19215445/18781063" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18781063_401,00.jpg" alt="Toyota Lexus RX350" title="日本丰田是德国大众的最大竞争对手"></a>
+<p>日本丰田是德国大众的最大竞争对手</p>
+</div> <p>
+早在去年上半年，大众汽车公司的销量就曾超越其日本竞争对手，但是因发生柴油车尾气造假丑闻而丢掉领先地位。2015年日本丰田汽车公司销量高达1015万辆，连续4年稳坐全球销量第一。大众汽车公司屈居第二，去年总共销售汽车993万辆。美国通用汽车公司去年全年和今年第一季度都排名第三。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Icnp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英：港独威胁经济</a>
 </h2>
 <p>
@@ -55,7 +145,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Icnv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾“彩色派对”主办人一审获刑</a>
 </h2>
@@ -80,7 +170,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IciL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特阿拉伯决定摆脱对石油的依赖</a>
 </h2>
@@ -788,77 +878,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ibnu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：一个新闻人的价值</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《明报》辞退执行总编辑姜国元（笔名“安裕”），被疑打压新闻自由。在辅以编者按说明《明报》集团称裁减人手乃节流紧缩政策的情况下，《明报》刊发了刘锐绍文章《从财产之密到“炒姜”之密》，认为虽然巴拿马文件也披露了一些与中国高层有关的隐蔽资产，但他们仍然可以稳如磐石、雷打不动。首先因为中国全面封锁消息，即使报道巴拿马文件，但却删去中国政商人士的部分。其次，即使老百姓用自己的方法知悉实情，但也没有任何方法动摇权贵的地位和利益。还有，倘若风吹草动，官方马上打压，全然忘掉经常挂在嘴边的“反贪腐”宣传。所以，巴拿马文件在中国的唯一作用，就是当中共高层发生宫廷内斗时，这些材料就会成为他们斗争的工具。</p>
-<p>
-刘锐绍说，明报的“炒姜”之密，同样也有无奈之处。“按香港法律，只要资方按照劳资法例办事，就可以不需说明原因，甚至无缘无故炒人，就像当年‘六四’后我被《文汇报》炒鱿鱼一样”。不过，刘锐绍说，资方有权，但是否等于资方有理？却完全是另一回事。他提示《明报》读者，“请你们用雪亮的眼睛，继续观察和监督明报的表现，好的赞，坏的弹。这是你们的消费者权益，也是你们保卫香港新闻和言论自由的责任”。</p>
-<p>
-<strong>又见“天窗”</strong></p>
-<p>
-香港《01周刊》发表报道，介绍《明报•星期日生活》以一片姜作为封面，象征遭辞退的执行总编辑姜国元。同时有三名作者的专栏“开天窗”，以表达姜国元被裁退的不满；深受读者欢迎的“安裕周记”未见安裕撰文，7个栏目都有提到安裕的点滴或对被裁一事的看法。</p>
-<p>
-文章说，继两年前因时任明报总编辑刘进图被调职，多个专栏“开天窗”后，今期再度有三名作者因姜国元被裁而“开天窗”，包括“法政随笔”余若薇，在其栏目只写下“安裕不安明报不明”的题；栏目“三言堂”的吴志森撰题“欲悲闻鬼叫　我哭豺狼笑”，注明是“安裕常引述的1976年天安门诗抄”；栏目“女人心”的陈惜姿也写下“明报炒姜不明不白　梁柱砍断　日月无光”的大题。每篇文章后都有由编辑注明《明报》裁员的声明内容。</p>
-<p>
-另外，漫画家黄照达的6格漫画中，其中5格分别有1至5个点，第6格则写上“......我明”，然后画了一张空了的电脑桌椅，椅子上画了一件红色风褛，象征安裕在报馆总会穿上的红色风褛。</p>
-<p>
-<strong>“侮辱读者的智慧”</strong></p>
-<p>
-香港执业大律师、时评人吴霭仪在《端传媒》发表文章《解雇安裕，明报自戕》说，“我不知道《明报》当局明不明白，《明报》的公信力和对新一代的意义，有多大是有赖《星期日生活》，有多大是有赖不时有不畏大陆当局、不畏本地权贵的新闻报导”，“解僱姜国元，《明报》最直接是伤害《明报》自己”。</p>
-<p>
-明报总编锺天祥解释说，非关政治考虑，只为节省开支。吴霭仪认为，“如此毫无逻辑之言，只会侮辱读者的智慧；人才是报刊最重大的资产──即是主要‘生财器具’”。她说，《明报》高层，总是有一些半自欺的想法：妥协一时，留得青山在，哪怕没柴烧？“我不相信这种东西，做生意有很多种，办一张公信力破产的报纸，是天天公开侮辱自己一次，有什么意思呢？与其日渐沉沦，不如光荣结业好了”。</p>
-<p>
-<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ibla?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">总能请来“政坛大牌”的汉诺威工业展</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国北部下萨克森州首府城市汉诺威是个展会城市，比如汉诺威工业展（Hannover Messe)是全世界规模最大的工业展会。今年该展会的伙伴国是美国，这也是美国首次扮演这一角色。而更加让世人瞩目的一场"首演"则是，首次由一位美国在任总统来为汉诺威工业展揭幕。</p>
-<p>
-最初，德国汉诺威展览公司（Deutsche Messe AG）的负责人冯弗里奇（Wolfram von Fritsch）提出邀请美国总统奥巴马前来汉诺威、亲自为工业展揭幕的设想时，不少人间接以"呵呵"回复。如今，笑到最后的的确是冯弗里奇，因为奥巴马总统任期接近尾声的 
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%80%BB%E7%BB%9F%E4%BB%BB%E5%86%85%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E8%AE%BF%E5%BE%B7/a-19210854">告别访问</a> 德国一行，的确选择了汉诺威。汉诺威在奥巴马到访的两天内必将成为世界关注的焦点之一，这对于汉诺威工业展来说无疑是极为宝贵的自我宣传机会，也是德国和美国这两个世界顶尖工业国家展示工业未来发展走势的良机。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19211418/15904232" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15904232_401,00.jpg" alt=" Rundgang Merkel Wen Jiabao Hannover Messe" title="2012年温家宝为汉诺威工业展揭幕"></a>
-<p>2012年温家宝为汉诺威工业展揭幕</p>
-</div> <p>
-<b>嘉宾多是最有影响力的政治人物</b></p>
-<p>
-汉诺威工业展有和伙伴国合作的传统。比如2012年的伙伴国是中国。时任中国国家总理温家宝访问德国并在汉诺威为工业展揭幕。2013年的伙伴国是俄罗斯，总统普京亲自出席汉诺威工业展开幕仪式。去年印度总理莫迪也作为伙伴国的政府首脑给汉诺威工业展揭幕。今年更是迎来美国总统奥巴马的光临。德国汉诺威展览公司董事会成员、负责汉诺威工业展的科克勒尔（Jochen Köckler）向德国之声介绍说，早在5年前，他们就想邀请美国作为工业展的伙伴国。当时美国正开始大规模利用液压破裂开采页岩气，几乎开启了新的工业革命。美国重新回到了汉诺威工业展的关注焦点，毕竟这一展会是全世界最大规模的工业技术和设备展览。汉诺威工业展随之在华盛顿成立了办公室，负责人希贝特（Marco Siebert）的任务是在美国展开公关攻势，赢得美国这一伙伴国。希贝特在接受北德意志电台采访时坦言，在美国不知进行了多少推广和谈判。一年多前，汉诺威工业展每年的固定嘉宾 - 德国总理默克尔邀请美国总统奥巴马访问汉诺威。去年年底，奥巴马通过推特公布了自己到访德国的行程：汉诺威是被选中的地点！</p>
-<p>
-<b>工业4.0</b></p>
-<p>
-有美国总统的到访，汉诺威今年工业展的安保级别自然更高。比如奥巴马周一（4月25日）要参观的展厅，一天前（4月24日）就进行封场。参加展会的展商对安保措施表示理解，毕竟奥巴马这样的重量级政治人物的出席，也能让展会吸引更多关注以及更多工业界领袖。不过，一位政治领袖带来的如此之多的公关效应，反而让本次展会的主题 
-<a href="http://dw.com/zh/%E5%B7%A5%E4%B8%9A40%E8%B5%9B%E8%B7%91%E5%88%9A%E5%88%9A%E5%BC%80%E5%A7%8B/a-18380346">工业4.0</a> 多少被忽视了。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19211418/19200631" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19200631_401,00.jpg" alt="Hannover Messe - Industrie 4.0"></a>
-
-</div> <p>
-德美两国正是未来工业技术的两大领头羊。美国公司尤其在IT方面领先，机械工艺和汽车制造则是德国的传统强项。两国之间当然也存在竞争关系。比如技术标准以哪国为准？德国政府提出的高科技计划"工业4.0"不是创造新的工业技术，而是提升制造业的智能化。美国制造业振兴计划则提出工业互联网（Industrial Internet），目标是通过高功能设备、低成本网络、大数据收集和分析提高现有产业的效率并创造新产业。今年年初，德美两国在建设过硬的工业基础设施和体系方面制定了共同的目标。</p>
-<p>
-今年有465家美国公司参展汉诺威工业展，也是美国公司在美洲之外的展会上参展数量最多的一次。今年总共有来自75个国家的5200多位展商亮相汉诺威工业展。这些展商是否都冲着奥巴马的"面子"前来，不得而知。而笑到最后的当然是展会的主办方。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
