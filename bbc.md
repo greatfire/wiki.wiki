@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_is_cyber_war" target="bbc-mirror">美军称开始对“伊斯兰国”发动网络攻击</a>
+</h2>
+<p>派驻伊拉克的美国军官格斯滕少将在华盛顿对记者发表谈话说，美国已经开始使用自己的网络能力打击“伊斯兰国”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_military_lori_robinson" target="bbc-mirror">美军战区司令部首迎女帅 负责本土防卫</a>
 </h2>
 <p>美国参议院军事委员会通过总统奥巴马提名空军上将洛丽·罗宾逊出任美军北方司令部指挥官，成为美军战区司令部的首名女司令。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>抗议者签署的请愿书说，残忍对待动物的现象经常隐蔽发生，给动物造成终身悲剧，而这头大象的死亡应该敲响警钟。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_philippines_navy" target="bbc-mirror">日本准航母“伊势”号停靠菲律宾苏比克港</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>相比之前2014年北京车展展示的79辆新能源车，显然，此次新能源车参展的数量已有大幅提升；新能源热可见一斑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_china_p2p_scandal_us_slcrisis" target="bbc-mirror">新闻观察：中国理财平台重蹈美国80年代覆辙？</a>
 </h2>
 <p>在中国民间理财平台丑闻不断同时，一些资深国际媒体人也指出，其实即使是资本市场运行历史很久、立法和监管相对完善的多的美国也曾经发生过类似的危机与丑闻。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_england_nhs_junior_doctors_strike" target="bbc-mirror">英格兰NHS初级医生史上首次全员大罢工</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>特供巧克力，惊险谍战片，御医御厨健身房……拿到一张总统专机的登机牌可不容易。记者有此殊荣，秀秀经历，讲讲奇闻。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160426_eu_macau_money_laundering" target="bbc-mirror">欧盟报告“关切”澳门与北京间的反洗钱协作</a>
 </h2>
 <p>欧盟澳门年度报告提及澳门与中国央行反洗钱信息交换受到质疑，澳门金融管理局称两地各自按照法律监管。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_5_states_primaries" target="bbc-mirror">美国大选：五州初选 希拉里和特朗普胜算高</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>香港特别行政区成立后的第六届立法会选举，将于2016年9月4日举行。鼓吹或反对“港独”，将成为选举的重要话题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_disney_alibaba" target="bbc-mirror">迪士尼与阿里巴巴合作在线服务被迫停止</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_mitsubishi_suspension" target="bbc-mirror">三菱汽车承认油耗测试造假行为始于1991年</a>
 </h2>
 <p>日本三菱汽车公司承认该公司自从1991年开始就开始存在油耗测试造假行为。自从该公司爆出造假丑闻以来，股价下跌比例近50%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_tw_long-yingtai_new_book" target="bbc-mirror">龙应台专访：“倾听”是两岸三地的必做功课</a>
-</h2>
-<p>台湾作家、前文化部长龙应台发表新书《倾听》。龙应台对大陆崛起印象深刻，但对两岸三地至今没有放下既有成见，相互了解对方，则多有感触。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
