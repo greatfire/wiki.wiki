@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hk_independence_cy_leung" target="bbc-mirror">梁振英：鼓吹“港独”后果全港承担</a>
+</h2>
+<p>继香港律政司司长袁国强近日表示“港独”违反《基本法》，律政司会严肃处理后，香港行政长官梁振英周二（4月26日）表示，少数人鼓吹香港“独立”或自决，会令香港丢失中央的信任，全港700万人也要共同承担政治和经济后果。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_changzhou_school_investigation" target="bbc-mirror">常外新址“毒污染”：当地政府承认部分问题</a>
 </h2>
 <p>针对江苏常州外国语学校被揭新址“染毒”事件，常州市政府周一（4月25日）晚间作出回应，承认常外附近的地块修复等存在问题，并称对相关责任人进行立案调查。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>乌克兰周二展开切尔诺贝利核事故（台湾译车诺比）30周年纪念活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_philippines_canadian_hostage_trudeau" target="bbc-mirror">特鲁多谴责杀害加籍人质的菲律宾武装分子</a>
 </h2>
 <p>加拿大总理特鲁多公开谴责杀害加籍人质的菲律宾伊斯兰武装分子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160425_faeces_bacteria_found_kfc_ice" target="bbc-mirror">BBC调查：肯德基快餐店冰中发现粪便细菌</a>
 </h2>
 <p>负责检验结果的一名科学家告诉该节目组说，如果食品中含有粪便细菌将会增加任何消费者患病的风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160425_fooc_nepal_earthquake" target="bbc-mirror">记者来鸿：凤凰涅槃心痛依旧的藏人小村</a>
-</h2>
-<p>一年前的今天，尼泊尔大地震夺走九千多人的生命。被夷为平地的藏人小村，人们的心灵创伤仍未愈合，流着泪，努力重建生活。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
