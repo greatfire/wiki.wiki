@@ -21,7 +21,7 @@
 </h2>
 <p>乌克兰周二展开切尔诺贝利核事故（台湾译车诺比）30周年纪念活动。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_hongkong_bookstore_row_eu" target="bbc-mirror">欧盟香港报告：铜锣湾书店事件严重威胁一国两制</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>根据中国人大常委会正在三审中的草案，海外非政府组织（NGO）如果被列入公安部门黑名单，将不得在中国设立代表机构或活动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160425_ma_bufang_islamism_china" target="bbc-mirror">中国观察：马步芳评议继续发酵涉及宗教敏感</a>
 </h2>

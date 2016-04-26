@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160426/tc26gorillas/" target="nyt-mirror">濒临灭绝的格劳尔大猩猩（英文）</a>
+</h2>
+<p>格劳尔大猩猩是世界上个头最大的灵长类动物。过去20年中，它们的数量减少了77%，目前仅存不到3800只。战争和非法捕猎带来巨大威胁。（中文网欢迎读者试译本文。）                Christophe Courteau/NPL, via Minden Pictures                刚果民主共和国境内的猩猩。                                    Frans Lanting/National Geographic Creative                    东非低地大猩猩的数量在20年中减少了77%，现在降至3800只以下...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/c26china/" target="nyt-mirror">中国施压，印度撤销维吾尔活动人士签证</a>
 </h2>
 <p>艾沙原计划前往印度会见达赖喇嘛，印度本已初步批准其签证。中国对此震并怒予以公开谴责后，他的签证被撤销。艾沙是一名主张新疆自决的活动人士，被中国列为恐怖分子。                    Yoshikazu Tsuno/Agence France-Presse — Getty Images                    多力坤·艾沙是世界维吾尔代表大会的一名领导者。                     北京——周一，一位知名民主人士表示，在中国政府敦促印度官员撤销自己的签证之后，他前往印度会见达赖喇嘛的行程受到阻碍。这名活动人士名为多力坤·艾沙(Dolkun Isa)，原定...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160422/c22chinasecurity/" target="nyt-mirror">中国政府警示女性：与外国间谍的“危险爱情”</a>
 </h2>
 <p>中国开始进行打击间谍的宣传运动。在北京的公共场所，题为《危险的爱情》的漫画警示女性，要小心与外籍男子恋爱，因为他们可能是危险的间谍。普通民众对此却不以为然。                Didi Kirsten Tatlow/The New York Times                北京东单地铁站的站台，乘客并未注意到中国首个全民国家安全教育日的宣传海报。这张海报警告中国人要提防外国间谍。                                    Didi Kirsten Tatlow/The New York Times                    《危险的...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160422/c22korea/" target="nyt-mirror">朝鲜提议安排13名脱北者与家人会面</a>
-</h2>
-<p>朝鲜建议韩国允许出逃的13名餐厅员工在板门店与家人会面，遭韩方拒绝。涉事餐厅其他服务员在平壤接受采访称，出逃者被餐厅经理及韩国当局合谋诱骗。                Joseph Campbell/Reuters                中国宁波，一家店门紧闭的朝鲜餐厅外悬挂着中国和朝鲜国旗。据称本月13名朝鲜餐厅员工出逃至韩国，但平壤方面称他们遭到了绑架。                韩国首尔——朝鲜周四提议，派家人与本月抵达韩国的13名朝鲜餐厅工作人员见面。韩国称这一事件是一场罕见的集体出逃。韩国立即拒绝了提议，称其是一种宣传，并重申那些朝鲜人为自愿脱北。朝鲜要求将他们送回，...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
