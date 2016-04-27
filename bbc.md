@@ -21,7 +21,7 @@
 </h2>
 <p>美国财政部国际办公室主任希茨发表谈话说，美国财政部首先需要看到亚投行积极的运作记录，然后才能考虑投资问题。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_panama_papers_go_public" target="bbc-mirror">国际调查记者联盟：巴拿马文件5月9日公开</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>周三（4月27日），比利时将去年巴黎袭击案的嫌疑人萨拉赫（Salah Abdeslam）引渡回法国受审。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_china_guizhou_miao_village" target="bbc-mirror">苗寨纪行 － 逐渐消逝的村寨</a>
 </h2>
