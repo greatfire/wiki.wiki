@@ -33,7 +33,7 @@
 </h2>
 <p>西藏流亡政府周三（4月27日）在印度达兰萨拉宣布，洛桑桑盖当选连任西藏流亡政府总理。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_human_right_campaigner_harry_wu" target="bbc-mirror">劳改基金会创办人吴弘达遇意外去世终年79岁</a>
 </h2>

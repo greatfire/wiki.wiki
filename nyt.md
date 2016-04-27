@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160427/c27chinastrange/" target="nyt-mirror">担心激怒中国，漫威电影人物失去藏族身份</a>
+</h2>
+<p>漫画中的藏人角色“古一”被改写成凯尔特人，由白人女演员出演，引发选角种族歧视的批评。主创则称有意回避西藏出身，以避免冒犯中国当局，从而失去这个最赚钱的市场。                Michael Kappeler/European Pressphoto Agency                二月11日，蒂尔达·斯温顿出席柏林电影节。有人质疑，为什么选择她来扮演《奇异博士》中的角色“古一”。                                    Neal Preston/Columbia Pictures/Sony Pictures Releasing       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160427/c27espionage/" target="nyt-mirror">华裔屡次蒙冤，美国出台反间谍执法新规</a>
 </h2>
 <p>美国司法部将扩大国家安全官员对涉及间谍问题的案件的审核权限。过去几年来，连续发生华裔美国人被错误地指控从事间谍活动，政府倍觉尴尬。                Mark Makela for The New York Times                去年美国司法部撤销了这对天普大学物理系主任郗小星的所指控；此前他被指控向中国透露敏感的美国技术。                                    Maddie McGarvey for The New York Times                    2014年，在俄亥俄州供职政府部门的水文学家雪莉·陈被...</p>
@@ -141,12 +147,6 @@
 <p>中国发改委和国家能源局周一下发通知，要求暂停批准新建燃煤电厂。根据新政策，约200个计划中的电厂将不会建成。中国煤电产能过剩，新能源利用受限。                Kevin Frayer/Getty Images                中国山西燃煤电厂附近的居民戴着口罩，防止吸入空气污染物。                                    Johannes Eisele/Agence France-Presse — Getty Images                    上海一家燃煤电厂。使用煤炭等化石燃料发电，是全球碳排放量增加的最大单一因素...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20160426/t26adco/" target="nyt-mirror">“纽约市制造”重新定义美国制造业</a>
-</h2>
-<p>凭借消费者对工艺与手作商品新产生的爱好，以“纽约市制造”为标志的一些美国大都会制造业团体正在结成联盟，大力进行市场推广，在逆全球化的方式中着重保护本土经济。                                “纽约市制造”鼓励消费者支持匠人精神，购买本地产品。                在普罗大众的想像中，美国工厂的形象就像福特T型车组装线一样传统，也与之一样历久不衰。数十年来，从事制造业工作都是家境平平、教育背景普通的美国人晋身中产阶级之道。因此，当推广本地制造业的团体“纽约市制造”(Made in NYC)在今年春天开始进行广告宣传的时候，他们的目标不只是吸引大家对本城产品...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
