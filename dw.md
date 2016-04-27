@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IdJi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">iPhone销量首次下跌 苹果调整战略</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）苹果表示，iPhone销量同比首次下跌，今年第一季度销量为5119万部，而去年同期为6117万部。</p>
+<p>
+利润也下滑：今年第一税务季度净收入为105亿美元，去年为136亿美元。</p>
+<p>
+iPhone仍是苹果最大的来源。自2003年以来，苹果营收同比首次下降，去年为580亿美元，今年为506亿美元。</p>
+<p>
+苹果股价下跌超过8%，至每股95.50美元。</p>
+<p>
+iPhone销量下降16%。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19217378/19132445" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19132445_401,00.jpg" alt="Kalifornien Cuptertino Apple präsentiert neues Iphone 5SE" title="苹果寄望iPhone SE"></a>
+<p>苹果寄望iPhone SE</p>
+</div> <p>
+<b>分析：全球智能手机市场饱和</b></p>
+<p>
+分析人士认为，鉴于全球智能手机市场的饱和，苹果销售下滑不足为奇。</p>
+<p>
+穴鸟研究公司（Jackdaw Research）的詹·道森（Jan Dawson）认为，经过2007-2011年新兴市场的快速扩张，在目前的销售渠道内，苹果已接近饱和；支付得起iPhone的消费者或者已经拥有iPhone，或者拥有安卓系统的高端产品。</p>
+<p>
+道森评价说，此前苹果通过大屏幕产品得以在低增长市场中推动销售，但目前能否再次掀起这样的势头还不清楚。</p>
+<p>
+苹果也在进军可穿戴技术如Apple Watch，以及音乐订阅服务，但其营收和利润仍主要依靠iPhone.</p>
+<p>
+<b>低价</b><b>iPhone SE</b><b>销量拭目以待</b></p>
+<p>
+不过，穆尔咨询与战略公司（Moor Insights and Strategy）首席分析师穆尔海德（Patrick Moorhead）指出，尽管华尔街对苹果业绩表示失望，但这并不意味着苹果是一家陷入困境的公司。而且，iPhone SE的中期表现如何令人拭目以待。</p>
+<p>
+苹果上月推出小屏幕、低价版本的iPhone和iPad，以吸引新兴市场上的初次购买者。 </p>
+<p>
+在美国市场上，一部新的iPhone SE近期无合同的售价是399美元，明显低于iPhone 6。</p>
+<p>
+鉴于iPhone SE上市的时间较晚，其销售未列入季度营收内。不过苹果称该产品已经供不应求。该机型被认为在中国、印度有强大市场潜力。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19217378/19141079" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19141079_401,00.jpg" alt="Tokyo Fan von Apple Macintosh " title="东京的“果粉”"></a>
+<p>东京的“果粉”</p>
+</div> <p>
+<b>库克：印度有巨大市场潜力</b></p>
+<p>
+尽管iPhone SE价格仍高于占据新兴市场的低端安卓产品，仍有助于苹果扩大在这些市场的份额。</p>
+<p>
+苹果在中国第一季度营收同比下降26%，至125亿美元，但在印度却上升了56%。</p>
+<p>
+但库克表示，中国市场表现仍比外界预期稳健得多。他指出，苹果在大中华区的营收下滑主要是在香港，因港币与美元挂钩而美元走强所致。苹果在大陆的表现较好。</p>
+<p>
+库克同时表示，印度具有巨大的市场潜力，随着高速电讯网络的扩展，预期iPhone销量将不断增加。</p>
+<p>
+苹果仍是世界利润和市值最高的企业，但因预期增长势头减弱，苹果开始调整战略。</p>
+<p>
+苹果称包括Apple Music、iTunes、Apple Pay、App Store在内的服务领域营收创新高，至接近100亿美元。</p>
+<p>
+库克表示，服务领域已发展到相当大的利润规模。</p>
+<p>
+目前全世界约有10亿部苹果设备被使用，这意味着在数字内容与服务领域，有着巨大的潜在客户群体。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IdHM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳动党党代会在即  36年首次引观望</a>
 </h2>
 <p>
@@ -49,7 +122,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdGN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">服务行业工会举行罢工 多座机场陷入瘫痪</a>
 </h2>
@@ -790,73 +863,6 @@ rechts
 这一次德国政府的新闻部（Bundespresseamt）在会晤前就向媒体强调，此次会晤并非"G5峰会"，因为会议的性质只是几位领导人交换意见的会面。默克尔在会后向媒体表示，几位与会领导人没有做出具体的协议，比如美国方面要求欧盟在叙利亚提供更多军事援助没有得到四个欧盟大国的承诺，而是以寻求政治解决方案为主。默克尔补充说，德、意、英、法、美几国领导人都对叙利亚停火协议遭到破坏表示忧虑。而在难民危机问题上，五国领导人认为欧盟-土耳其协定必须执行下去。美国已经参与北约军舰在爱琴海上阻截偷渡团伙船只的行动。意大利总理伦齐呼吁北约也在利比亚海域进行类似的行动，阻止偷渡人员选择海路进入意大利境内。默克尔说，美国方面已经表示，也愿意参与在利比亚海域的阻截偷渡船只的行动。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IcLP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">明报专栏作者再开天窗抗议“炒姜”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据多家海外华文媒体报道，香港《明报》周一继续有专栏作者在版面上开"天窗"，以抗议解雇原执行总编姜国元（笔名安裕）的决定。</p>
-<p>
-据BBC中文网报道，周一出版的《明报》有两个专栏呈现空白，其中一名作者是电台主持人李慧玲，她的专栏只有一个英文标题：They Can't Kill Us All（中文大意是"他们不能把我们赶尽杀绝"）；另一名作者新闻与传播学院讲师谭惠芸的专栏也只有标题，也是抗议安裕被炒得不明不白，明报有失"报格"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B8%80%E4%B8%AA%E6%96%B0%E9%97%BB%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC/a-19211562" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：一个新闻人的价值</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《明报》辞退知名新闻人、执行总编辑姜国元，尽管声明乃因节流紧缩的财务政策，仍然被广泛认为真正的原因是香港新闻自由的沉沦。 (24.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E4%BA%91%E6%97%A0%E6%84%8F%E5%B9%B2%E6%B6%89%E5%8D%97%E5%8D%8E%E6%97%A9%E6%8A%A5%E6%96%B0%E9%97%BB%E5%B7%A5%E4%BD%9C/a-19203341" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马云：无意干涉《南华早报》新闻工作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港《南华早报》的新“东家”马云指出，有必要让读者从另一个角度了解中国正在发生什么。面对他是否会干涉该报新闻选题的担忧，马云明确表示：“我没有做过记者。” (21.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8A%A5%E5%91%8A%E7%A7%B0%E9%A6%99%E6%B8%AF%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1%E5%86%8D%E6%81%B6%E5%8C%96/a-19012983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">报告称香港新闻自由再恶化 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际记者联盟的最新报告指出，2015年北京扩大对香港媒体的影响力，使自我审查和政府干预的情况增加，香港新闻自由度进一步下降。另外，粤公安厅就书商失踪事件作出回复。 (30.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%90%A6%E8%AE%A4%E6%AC%B2%E6%94%B6%E8%B4%AD%E6%98%8E%E6%8A%A5/a-18925174" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里否认欲收购《明报》 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>阿里巴巴集团继上周收购《南华早报》后，澳媒周四引述消息称，集团有意＂再下一城＂，目标是香港传统报章《明报》，但阿里巴巴否认传闻。有学者分析，北京政府控制港媒舆论不再单靠政治手段，以中资企业大浑资本收购，或会更为奏效。
-(17.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>而在刚刚过去的周日，《明报》已经有三个专栏开过了"天窗"，以抗议姜国元的被解职。据美国之音报道，公民党主席余若薇的"法政随笔"专栏，只有一个标题"安裕不安、明报不明"；时事评论员吴志森的"三言堂"专栏，则以安裕常引述的1976年天安门诗抄"欲悲闻鬼叫、我哭豺狼笑"为标题；而中大学者陈惜姿 "女人心"专栏的标题则是"明报炒姜、不明不白、梁柱砍断、日月无光"。</p>
-<p>
-在开了"天窗"的专栏空白处，《明报》添加了"编者按"，声明解雇姜国元是为了节省资源，"实非得已"，并强调报社采编方针不变。作为执行总编的姜国元在被解职之前是《明报》报社的第二号人物。</p>
-<p>
-《明报》在4月20日宣布解雇执行总编姜国元的决定之后，引起了香港记者界和民众的不满。据美联社报道，就在姜国元被解雇的当天，《明报》刚刚在当日的头版上以全版篇幅报道了"巴拿马文件"中所涉及的香港政界和商界知名人物的离岸帐户。</p>
-<p>
-据悉，全世界多家报纸与华盛顿的国际调查记者同盟(International Consortium of Investigative Journalists)合作，披露了总数上千万份的文件，揭露全球政界人士和富豪与秘密离岸公司的之间关系。而《明报》也是参与的媒体之一。</p>
-<p>
-不少人猜测，姜国元被"炒"就是和该报发表有关"巴拿马文件"的披露性报道有关。八家香港记者协会组织发表了联合声明，对姜国元被解职的遭遇表示"震惊"，并且指出《明报》管理层欠该报读者和公众一个解释。而该报总编辑钟天祥则称解雇姜是为了节省资源。</p>
-<p>
-近年来，很多香港记者和政界人士都对北京日益增长的影响力感到担忧不安。与北京方面有着密切商务合作和个人关系的媒体机构，常常被指责帮助中国政府及其在香港的盟友在可能会令其感到尴尬的话题上文过饰非。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

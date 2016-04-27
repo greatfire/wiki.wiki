@@ -32,13 +32,13 @@
 </h2>
 <p>特朗普获胜优势巨大，距离锁定共和党提名更近一步，也给克鲁兹施压更大压力，后者必须要在下周赢下印第安纳。希拉里的胜利则可能推动她提前获得提名资格。                Damon Winter/The New York Times                                                    Eric Thayer for The New York Times                    希拉里·克林顿周一在费城开展竞选活动。                    周二，唐纳德·J·特朗普(Donald J. Trump)在宾夕法尼亚、...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160427/t27db-ant/" target="nyt-mirror">阿里巴巴旗下蚂蚁金服融资45亿美元</a>
 </h2>
 <p>支付宝用户已超过4.5亿，这让蚂蚁金服成为全球最大的电子支付企业之一。其投资者包括多家国企，获得政府支持。马云希望蚂蚁金服能在中国上市，但时间安排尚未公布。                Reuters                铁路检票员庞宇（音）展示自己手机上的蚂蚁花呗。这是阿里巴巴旗下的在线支付公司蚂蚁金服推出的一项服务。                香港——周二，中国电商巨头阿里巴巴集团旗下的一家在线支付公司宣布从投资者手中募集到45亿美元。这一迹象表明，该公司的抱负在扩大。凭借支付宝，名为蚂蚁金服的这家公司成为了全世界最大的电子支付企业之一。支付宝是一种与PayPal类似的服务...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education-career/20160426/tc26prison/" target="nyt-mirror">加州霸凌案中国男生来自狱中的问答</a>
 </h2>
