@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_apple_result_greater_china" target="bbc-mirror">库克：香港表现欠佳致苹果大中华盈利猛跌</a>
+</h2>
+<p>美国苹果公司盈利自2003年以来首次下跌，其中，总裁库克指出，香港表现欠佳导致了大中华区利润骤降。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_is_cyber_war" target="bbc-mirror">美军称开始对“伊斯兰国”发动网络攻击</a>
 </h2>
 <p>派驻伊拉克的美国军官格斯滕少将在华盛顿对记者发表谈话说，美国已经开始使用自己的网络能力打击“伊斯兰国”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160426_eu_macau_money_laundering" target="bbc-mirror">欧盟报告“关切”澳门与北京间的反洗钱协作</a>
 </h2>
 <p>欧盟澳门年度报告提及澳门与中国央行反洗钱信息交换受到质疑，澳门金融管理局称两地各自按照法律监管。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_5_states_primaries" target="bbc-mirror">美国大选：五州初选 希拉里和特朗普胜算高</a>
-</h2>
-<p>如果民主党的希拉里·克林顿和共和党的特朗普得胜，将进一步确定他们争取党内总统提名的胜算。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
