@@ -27,7 +27,7 @@
 </h2>
 <p>基加村是个有一百多家农户的苗寨，坐落在碧绿的乌滩河岸边，四周青山环绕，好一个城里人梦想的世外桃源。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_manus_australia_camp" target="bbc-mirror">巴布亚新几内亚将关闭澳洲避难者扣留营</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>委内瑞拉政府实施公务员每周工作两天的临时措施，希望有助缓解严重的能源危机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160427_press_internet_firewall" target="bbc-mirror">英媒：俄罗斯互联网审查主管向中国取经</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国著名人权活跃分子、劳改基金创立人吴弘达周二（4月26日）在洪都拉斯与朋友度假时发生意外离世，终年79岁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160427_fooc_french_police" target="bbc-mirror">记者来鸿：法国人学会爱警察了</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国钢铁公司当地时间周二（4月27日）对中国的钢铁制造商和经销商提起行业申诉，以其禁止中国的钢铁倾通过“不正当竞争”进入美国市场。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160427_china_rural_children_junk_food" target="bbc-mirror">研究：中国农村儿童“吃更多垃圾食品而肥胖”</a>
 </h2>
