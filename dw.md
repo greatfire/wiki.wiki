@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IdZs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局长易人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦情报局（BND）局长格哈特·辛德勒（Gerhard Schindler）将于7月1日提前退休。辛德勒自2012年任情报局局长。最近几年，德国联邦情报局多次受到丑闻影响。</p>
+<p>
+总理府办公室主任阿尔特迈尔（Peter Altmaier）在柏林宣布了这一消息。他说，德国联邦情报局未来将面临各方面的巨大挑战。无论在技术上还是人事上，都需要得到加强。阿尔特迈尔表示，联邦情报局还面临从巴伐利亚州迁往柏林的任务，以及从"窃听门"事件中吸取教训。</p>
+<p>
+阿尔特迈尔证实，此前任职财政部管理部门的布鲁诺·卡尔（Bruno Kahl）将接任情报局长职务。53岁的卡尔是财政部长朔伊布勒的亲信。早在朔伊布勒任内政部长期间，卡尔就已在其手下任职。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19218380/19217403" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19217403_401,00.jpg" alt="Gerhard Schindler BND Präsident " title="格哈特·辛德勒（Gerhard Schindler）将于7月1日提前退休"></a>
+<p>格哈特·辛德勒（Gerhard Schindler）将于7月1日提前退休</p>
+</div> <p>
+朔伊布勒在联盟党中被视为安全政策的强硬派。不久前，他曾向总理默克尔指出，计划中的改革将对联邦情报局的工作带来过大的限制。这有可能危及德国的安全。在过去数年的丑闻之后，预期卡尔将稳定联邦情报局的工作状况。</p>
+<p>
+过去几年内，联邦情报局不断成为多方批评的对象。美国前情报工作人员斯诺登曾爆料，美国国家安全局（NSA）对德国公民和政客长期窃听，德国情报部门与NSA进行合作共同监听欧洲盟国，让联邦情报局无言以辩。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IdUd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">预防马路“吃人” 没有英雄警察怎么办？</a>
 </h2>
 <p>
@@ -117,7 +145,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑龙江省刺激房市 力争去库存</a>
 </h2>
@@ -799,80 +827,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Icj6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">400个亿！ 巴黎获巨额潜艇合同</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）澳大利亚总理特恩布尔（Malcolm Turnbull）周二（4月26日）宣布，法国国有船舶制造企业集团（DCNS Group）在相关竞标中，击败德国和日本，获得总额500亿澳元（400亿美元）的军火合同，参与联合研发，为澳大利亚建造12艘新型潜艇。</p>
-<p>
-该合同被视为全球范围最有利可图的国防合同之一。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19215108/19071753" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19071753_404,00.jpg" alt="Australien U-Boot der Klasse Collins" title="美制“克林斯级”潜艇在澳大利亚海军中已服役多年"></a>
-<p>美制“克林斯级”潜艇在澳大利亚海军中已服役多年</p>
-</div>
-<p>在美国及其盟友在相关地区应对日益强硬的中国背景下，澳大利亚大笔增加国防经费， 寻求保护它在亚太地区的战略与通商利益。</p>
-<p>
-DCNS Group中标显示了澳方对法国国防工业的信心，而对日本首相安倍晋三推进本国国防技术出口的努力则不啻为一大打击。这一努力是安倍政府雄心勃勃的安保政策日程的组成部分之一。</p>
-<p>
-路透社在先已援引与熟悉相关竞标程序的人士报道说，法国DCNS Group将被宣布为中标者。</p>
-
-<p>
-澳大利亚总理特恩布尔周二在正式宣布这一消息时指出，国防部及竞争力评估程序小组的专家认为，法国提供的潜艇方案最能满足澳大利亚独特需求。他告诉记者说，潜艇将在澳大利亚南部的阿德莱德州建造。</p>
-<p>
-<b>日、德空手而归</b></p>
-<p>
-日本三菱重工和川崎重工早先曾被视为中标热门，但因缺乏国际防卫合同经验以及无意在澳大利亚建造，使法国DCNS Group和德国蒂森克虏伯集团（ThyssenKrupp AG）在竞标中处于领先地位。</p>
-<p>
-三菱重工和川崎重工以及最后也希望落空的德国蒂森克虏伯公司均对澳大利亚方面的决定感到失望，但表示，会继续保持同澳方的商务关系。</p>
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,2199828_4,00.jpg" alt="Japan steigert Militärausgaben" title="日本一艘“苍龙”潜艇"><p>日本一艘“苍龙”潜艇</p>
-</div> 
-<p>
-曾对中标信心十足的蒂森克虏伯海军技术系统负责人阿茨波迪恩（Hans Atzpodien）称，蒂森克虏伯未来也将愿意为提升澳大利亚海军能力作出贡献。</p>
-<p>
-日本防卫大臣中谷元今天表示，澳方的决定令人深为遗憾，日方将要求澳方解释未选择日本方案的原因。</p>
-
-<p>
-<b>政治因素</b></p>
-<p>
-除价格考量外，澳方的此次潜艇合同决定也是一项政治决定，会在国内外产生政治影响。业界观察家曾预期，堪培拉会在今年晚些时候做出决定，但特恩布尔安排于7月2日举行提前大选，加快了相关进程。迄今的民意调查结果显示，当地的选情对有意蝉联的现政府而言并不理想。</p>
-<p>
-特恩布尔在宣布潜艇合同决定时指出，随着合同的实施，将给南澳造船工业带来数以千计的就业机会。他强调，根据相关合同，这12艘潜艇将由澳大利亚工人使用澳大利亚钢材在澳大利亚建造。</p>
-<p>
-DCNS提供的是一种本国5000吨级"梭鱼"核动力潜艇的柴电动力版，以满足澳大利亚方面的特殊要求。</p>
-<p>
-日本曾向澳方提供本国4000吨级的"苍龙"（Soryu）潜艇的改型版方案。</p>
-<p>
-分析家指出，若日方获得合同，将标志着华盛顿在该地区的最密切伙伴之间战略和防卫关系趋于更加巩固，但澳方将因此面临与其最大贸易伙伴国-中国产生对立的风险。</p>
-<p>
-在澳大利亚前总理阿博特执政期间，日本曾被认为在潜艇项目竞标中处于领先地位。随着阿博特在党内斗争中落败于特恩布尔，对与日本达成相关合同的批评声音增加。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19215108/19214401" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19214401_404,00.jpg" alt="Deutschland U-Boot Werft ThyssenKrupp Marine Systems Kiel" title="德国蒂森克虏伯海上防卫系统位于基尔的潜艇制造基地"></a>
-<p>德国蒂森克虏伯海上防卫系统位于基尔的潜艇制造基地</p>
-</div> 
-<p>
-德国的蒂森克虏伯在竞标中提出的方案是向澳方提供改进型的本国排水量2000吨的"214级"潜艇。未能中标的消息传来，蒂森克虏伯的股票应声跌落，降幅一度超过2.5%，成为周二达克斯股指的跌幅冠军。</p>
-<p>
-另一项招标中，建造澳大利亚老一代克林斯级潜艇的美国"雷神"（Raytheon）公司与洛克希德马丁集团（Lockheed Martin Corp）展开竞标为澳大利亚新一代潜艇提供战斗系统合同。洛克希德马丁集团是美国海军潜艇武器系统的供应商。澳方预期在今年晚些时候做出相关决定。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
