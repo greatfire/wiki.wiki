@@ -21,7 +21,7 @@
 </h2>
 <p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_formosa_vietnam_fish" target="bbc-mirror">越南大批海产死亡 台企否认与污染有关</a>
 </h2>
