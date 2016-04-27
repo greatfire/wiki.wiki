@@ -21,7 +21,7 @@
 </h2>
 <p>委内瑞拉政府实施公务员每周工作两天的临时措施，希望有助缓解严重的能源危机。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_tibet_lobsangsangay" target="bbc-mirror">洛桑桑盖当选连任西藏流亡政府总理</a>
 </h2>
