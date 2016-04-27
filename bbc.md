@@ -63,7 +63,7 @@
 </h2>
 <p>周三（4月27日），比利时将去年巴黎袭击案的嫌疑人萨拉赫（Salah Abdeslam）引渡回法国受审。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_china_guizhou_miao_village" target="bbc-mirror">苗寨纪行 － 逐渐消逝的村寨</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾前行政院长，曾参选过总统的谢长廷，将出任下任驻日大使。他在接受日媒访问时，强调不会刻意挑起争端。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_nkorea_7th_party_congress" target="bbc-mirror">朝鲜时隔36年将再开劳动党全国代表大会</a>
 </h2>
