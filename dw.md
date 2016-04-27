@@ -97,7 +97,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdbZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：苹果过分依赖中国市场</a>
 </h2>
@@ -132,7 +132,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdZs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局长易人</a>
 </h2>
@@ -232,7 +232,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdQt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本扣押台湾渔船 不交钱不放人</a>
 </h2>
@@ -420,7 +420,7 @@ iPhone销量下降16%。</p>
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdGN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">服务行业工会举行罢工 多座机场陷入瘫痪</a>
 </h2>
@@ -476,7 +476,7 @@ iPhone销量下降16%。</p>
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美五州初选：特朗普、希拉里双双稳前</a>
 </h2>
