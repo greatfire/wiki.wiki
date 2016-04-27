@@ -17,6 +17,123 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IdZy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土总统、总理表示将坚守世俗化宪法</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)土耳其议长卡拉曼(Ismail Kahraman)在本周二（4月26日）上午的一场讨论伊斯兰文化复兴的会议上说："土耳其是一个伊斯兰国家，所以我们应当制订一部宗教化的宪法。"他还将矛头指向了土耳其国父凯末尔奠定的世俗化国策，强调"在新宪法中，世俗主义将没有地位"。</p>
+<p>
+目前，身为国会议长的卡拉曼，也正在主持修订新宪法草案的工作。此番言论一出，立刻在国内外引发轩然大波。首都安卡拉甚至发生了民众街头抗议事件，警方动用了催泪瓦斯方才平息。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19218386/19214449" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19214449_404,00.jpg" alt="Türkei Parlamentspräsident Ismail Kahraman" title="土耳其议长卡拉曼"></a>
+<p>土耳其议长卡拉曼</p>
+</div> <p>
+仅仅一天后，卡拉曼就转变了语气。他说，他要求废除宪法世俗化条款，只是表达了他的个人看法。而土耳其总统埃尔多安、总理达武特奥卢也立刻和卡拉曼的言论划清界线，强调卡拉曼的讲话只是"个人言论"。埃尔多安说，作为国家，土耳其和所有宗教都保持同等的距离。达武特奥卢表示，世俗化原则在宪法修订后依然会保留。他同时也强调，虔诚的穆斯林不应当被歧视。达武特奥卢说："在我们的宪法中，我们将为自由的世俗主义理念提供空间，但是这不包括威权化的世俗主义。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%A4%A7%E9%80%89%E6%89%A7%E6%94%BF%E5%85%9A%E8%83%9C%E9%80%89%E8%8E%B7%E7%BB%9D%E5%AF%B9%E5%A4%9A%E6%95%B0/a-18819806" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其大选：执政党胜选获绝对多数</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其执政党正义与发展党将能再次单独执政。周日议会选举的结果出炉，该党以近50%的得票率取得议会绝对多数。 (02.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%94%BF%E6%B2%BB%E5%9C%B0%E9%9C%87%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E6%94%BF%E5%85%9A%E5%A4%B1%E5%8E%BB%E8%AE%AE%E4%BC%9A%E7%BB%9D%E5%AF%B9%E5%A4%9A%E6%95%B0/a-18501820" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政治地震：埃尔多安政党失去议会绝对多数</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其选民使伊斯兰保守主义执政党—正义与发展党（AKP）失去了在议会的绝对多数。埃尔多安总统引入总统制的计划暂告泡汤。
+(08.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E8%AE%B8%E8%AF%BA%E6%96%B0%E6%97%B6%E4%BB%A3/a-17845211" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安许诺“新时代”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其现任总理埃尔多安在昨天举行的首次总统直选首轮投票中即获绝对多数。这位来自保守派阵营的强势政治家许诺成为“全民总统”。 (11.08.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%86%9B%E6%96%B9%E6%9C%80%E9%AB%98%E9%A2%86%E5%AF%BC%E5%B1%82%E5%85%A8%E9%83%A8%E6%9B%B4%E6%96%B0/a-15295565" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其军方最高领导层全部更新</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (04.08.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%8A%95%E8%B5%9E%E5%90%8C%E4%BF%AE%E5%AE%AA/a-5999647" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其公投赞同修宪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其人民通过公投批准了修改宪法的方案。这将是几十年来该国首次进行全面的宪法改革。埃尔多安总理称这是"民主的胜利"。土耳其宪法将做出26处修改，比如将首次给予个人向宪法法院递交申诉的权力，此外发动军事政变的将领可以被送上法庭。 (13.09.2010)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>世俗主义是土耳其百年国策</b></p>
+<p>
+自2002年以来，土耳其都由正义与发展党(AKP)执政。该党持伊斯兰保守主义立场。该党发言人切利克(Ömer Celik)一方面与卡拉曼的"宗教化宪法"言论保持距离，另一 方面却也表示，正义与发展党支持的是"自由化的世俗主义"，而非"军事化"的政教分离。</p>
+<p>
+切利克的这一表态，暗指数十年来始终恪守政教分离政策的土耳其军方。历史上，土耳其军方曾经多次发动政变，遏制伊斯兰宗教势力对政治的影响力。最近的一次政变发生在1997年，军方在国家安全委员会会议上向伊斯兰主义的繁荣党总理施压，迫使其签署保护土耳其世俗主义的决议，最终导致总理辞职。而目前恪守国父凯末尔所确立的世俗主义的宪法，也是由土耳其军方在1980年政变之后，强力通过并实施的。</p>
+<p>
+而脱胎于繁荣党的正义与发展党在2002年上台之后，则逐渐削弱了军方的影响力。同时，一系列放松对伊斯兰教法限制的法规得以出台，许多针对伊斯兰教的禁令被取消。2014年起，女性被允许在公众场合佩戴头巾。</p>
+<p>
+不过，目前正在制订过程中的土耳其新宪法草案，并没有赋予伊斯兰以"国教"地位。土耳其政府表示，新宪法将立足于欧盟的人权标准。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IdbZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：苹果过分依赖中国市场</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）苹果周二公布2016年第二财季业绩，该公司营收13年来首次出现下滑。《世界报》分析了箇中原因认为，苹果最大的失误是在iPhone这项单一产品上倾尽资源，而过度依赖中国市场则是苹果的第二大错误。</p>
+<p>
+该报写道："苹果太过依赖阴晴不定的中国市场作为其增长动力。该公司执行长库克早已宣布，中国很快将成为苹果最重要的市场。如今的中国已是全球最大智能手机市场。苹果去年超过半数的销售增长皆仰仗中国。最新季度中，苹果在中国的营收占整体营收近四分之一。"</p>
+<p>
+德国《明星》周刊也认为，苹果过于依赖"混乱"的中国市场。该报指出，没有一个市场如同中国市场这般，iPhone等苹果产品被视为身份象征，与此同时也没有一个市场的竞争如此激烈。</p>
+<p>
+"在中国，越来越细致、精良的产品互相削价竞争，这是各企业迄今在本国内难以想象的情况。包括小米机在内的许多品质不输iPhone的手机，在中国的要价极低。而且随时都有其它智能手机制造商加入市场。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19218485/17932015" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17932015_401,00.jpg" alt="Ein Mann benutzt ein Apple iPad und ein iPhone" title="德语媒体指出，苹果产品在中国被视为地位象征"></a>
+<p>德语媒体指出，苹果产品在中国被视为地位象征</p>
+</div> 
+<p>
+《世界报》指出，库克曾经多次造访中国，以提高其重要性。中国不断增长的中产阶层将为苹果带来更多买家。根据该公司的内部预测，截至2020年，中国的中产阶层人数将增加至5亿人。</p>
+<p>
+然而，作者笔锋一转指出，"几乎没有一个市场像中国那样难以捉摸"。"苹果在过去几周内也有过亲身经历。中国监管机构强迫该公司，中止半年前在中国推出的电子书和影片在线销售。"</p>
+<p>
+"iPhone 6在中国上市时也经历了推迟，原因是未取得所需的许可。据苹果的说法，中国政府甚至要求苹果向其公开作业系统的原始码，但遭到该公司拒绝。"</p>
+<p>
+"从苹果的财报看来，该公司在中国的运营如同在坐过山车。去年前三个月，苹果在华营收还增加了70%，但今年初开始却萎缩了26%。"作者提出疑问："在中国做生意究竟有多少可预测性？苹果最终得向中国政府做出多少让步？该公司是否又愿意让步？"文章最后还特意点出，谷歌在2010年退出了中国市场，Facebook和推特在中国都被封锁。</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IdZs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局长易人</a>
 </h2>
 <p>
@@ -196,7 +313,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdJi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">iPhone销量首次下跌 苹果调整战略</a>
 </h2>
@@ -735,98 +852,6 @@ iPhone销量下降16%。</p>
 欧盟周一（4月25日）发表《2015年香港年度报告》，称“一国两制”在香港的实施受到严重挑战。中国外交部发言人华春莹周二回应称，“欧方报告罔顾事实，对香港事务妄加评论，无理指责，我们对此表示坚决反对”。她说：“香港是中国的特别行政区，香港事务属于中国内政，任何外国无权干预。我们要求欧方谨言慎行，停止干预香港事务。 ”</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Icnv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾“彩色派对”主办人一审获刑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台北士林法院周二判处水上乐园经营者和彩色派对组织者吕忠吉4年零10个月监禁。法官宣判时，吕忠吉并没有到庭。合议庭认为，八仙尘爆意外夺走15条人命，伤亡惨重，被害人家属遭受家人骤然离世，天伦梦碎，椎心之痛与遗憾永难平复，而多数幸存者承受身心巨大的痛苦与折磨。而爆炸则是被告疏忽导致的。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19215407/18545279" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18545279_401,00.jpg" alt="Taiwan Explosion Freizeitpark"></a>
-
-</div> <p>
-<b>家属不满判决</b></p>
-<p>
-事故受难者家属对判决表示不满，因为吕忠吉是唯一一个被追究责任的参与者。一些抗议者聚集在法庭外，高举"还我公道"等横幅标语。也有家属指责对吕忠吉的量刑太轻。</p>
-<p>
-据法新社报道，台北高检已经重新展开对其他八名嫌疑人的调查。吕忠吉是玩色创意亚洲公司老板，去年六月在八仙乐园租用泳池举办彩色派对时，舞台灯光引发尘暴。事件造成15人丧生，500多人受伤。大约两百人严重烧伤，多人仍在接受治疗。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IciL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特阿拉伯决定摆脱对石油的依赖</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）一年一度的麦加朝圣，不仅是教徒对真主的一次虔诚的顶礼膜拜，也是商家赚钱的一个机会。旅行社、航空公司、餐馆和饭店，就连通讯公司也早已从年复一年前来麦加朝圣的数百万教徒身上赚足了钱。例如2012年，仅靠近麦加大清真寺的酒店，一个房间就每晚高达700美元。</p>
-<p>
-一些豪华酒店的价格更是惊人。这些酒店服务的对象是那些朝圣期间也不想放弃安逸享受的富豪。因此，一套普通套房的价格也极其昂贵。</p>
-<p>
-对于沙特阿拉伯来说，加强穆斯林的信仰绝对值得。据沙特阿拉伯商会公布的数字，仅2012年的麦加朝圣，沙特阿拉伯就足足赚了大约100亿美元。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19215061/17155074" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17155074_404,00.jpg" alt="Islam Hadsch Zeremonie Saudi-Arabien Mekka" title="每年有数百万穆斯林前往麦加朝圣"></a>
-<p>每年有数百万穆斯林前往麦加朝圣</p>
-</div> 
-<p>
-然而沙特阿拉伯还有能力接待更多的旅行者。沙特王国因此也向其他游客敞开大门。周一（4月26日），沙特王储萨尔曼（ Mohammed Bin Salman）在介绍该国"2030年远景规划"时宣布，沙特开始"石油高峰期"之后的准备工作，也就是准备进入石油资源接近枯竭，国家必须依靠其它收入来源的时代。相对来说，扩大旅游资源只是沙特王国改革计划的一小部分。</p>
-<p>
-<b>对原油的依赖</b></p>
-<p>
-沙特王储萨尔曼说："沙特阿拉伯非常依赖石油，这很危险，而且最近几年妨碍了许多其他领域的发展。"萨尔曼王储强调，必须结束这种局面。"2030年前景规划是我们实现未来发展和经济目标的指南。"</p>
-<p>
-最近几个月的情况说明了沙特王国摆脱对石油的依赖是多么重要。自2014年夏季以来，原油价格急剧下跌，已经从原来的每桶大约100美元下降到每桶35美元。对于石油收入占其国民总收入80% 的沙特阿拉伯来说，这种发展状况是灾难性的。2014年该国也确实出现了财政赤字。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19215061/18418836" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18418836_404,00.jpg" alt="Saudi-Arabien desiginierter Verteidigungsminister Prinz Mohammad bin Salman bin Abdulaziz al-Saud" title="王储萨尔曼宣布沙特阿拉伯改革计划"></a>
-<p>王储萨尔曼宣布沙特阿拉伯改革计划</p>
-</div>
-<p>福布斯杂志写道："虽然沙特王国可以动用国外的巨额存款或者通过借贷多年持续弥补巨额赤字，但是如果明年油价继续低迷，或许它也将减少开支。"</p>
-<p>
-<b>2030年前景规划</b></p>
-<p>
-但是从长远来看，沙特必须采取一个全新的战略。麦肯锡咨询公司在一份调查报告中说，"鉴于全球能源市场和人口结构的变化，国家不能再长期依赖石油收入和公共投资来促进经济增长。"</p>
-<p>
-沙特的劳动市场未来将雇佣更多的毕业生。如果能够成功转型，其国民经济有可能获得大幅增长。最好的情况下，其国民生产总值可以翻番，从目前的8000亿美元增加到16.000亿美元。</p>
-<p>
-实现这一目标的指南是"2030年"前景规划。沙特王储表示，在2020年之前，沙特阿拉伯不依赖石油生存。为了实现这一目标，沙特应将国有阿美石油公司不到5%的股权出售给投资者。该公司价值2到2.5万亿美元。</p>
-<p>
-<b>世界最大投资基金</b></p>
-<p>
-同时，沙特王国打算设立一个价值2万亿美元的投资基金。萨尔曼王储说，该基金将拥有全球10%的投资力量。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19215061/19214103" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19214103_404,00.jpg" alt="Saudi Arabien King Saud University in Riad" title="位于首都利雅得的沙特国王科技大学"></a>
-<p>位于首都利雅得的沙特国王科技大学</p>
-</div> 
-<p>
-与此同时，沙特还必须改革其经济结构。据国际货币基金组织的一项调查，"自2008年以来，沙特阿拉伯创造了270万个新就业岗位。使1百万沙特公民获得工作。但是这些就业岗位大部分是在公共部门。"</p>
-<p>
-国际货币基金的报告称，从长远看沙特必须加强私有化企业的发展。国际货币基金组织建议沙特王国进行改革，尤其是促进教育、劳动市场和基础设施领域的改革，促进中小企业的发展。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

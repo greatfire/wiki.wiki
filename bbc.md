@@ -21,7 +21,7 @@
 </h2>
 <p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_formosa_vietnam_fish" target="bbc-mirror">越南大批海产死亡 台企否认与污染有关</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>据朝鲜中央通讯社周三（4月27日）消息，朝鲜将于2016年5月6日在平壤召开劳动党第七次全国代表大会。这也是金正恩在位期间的第一次党代会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_espionage_zhen_sentence" target="bbc-mirror">台湾高等法院判“共谍”镇小江四年徒刑</a>
 </h2>
