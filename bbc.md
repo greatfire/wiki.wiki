@@ -93,7 +93,7 @@
 </h2>
 <p>委内瑞拉政府实施公务员每周工作两天的临时措施，希望有助缓解严重的能源危机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160427_press_internet_firewall" target="bbc-mirror">英媒：俄罗斯互联网审查主管向中国取经</a>
 </h2>
