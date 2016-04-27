@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_profile_harry_wu" target="bbc-mirror">新闻人物： “劳改基金会”创立人吴弘达</a>
+</h2>
+<p>中国著名人权活跃分子、劳改基金创立人吴弘达周二（4月26日）在洪都拉斯与朋友度假时发生意外离世，终年79岁。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160427_fooc_french_police" target="bbc-mirror">记者来鸿：法国人学会爱警察了</a>
 </h2>
 <p>在法国，警察长期被看作打压的工具。巴黎连遭血案后，警察成为人们心目中的英雄。去年，报名当警察的法国人创下历史纪录。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>据朝鲜中央通讯社周三（4月27日）消息，朝鲜将于2016年5月6日在平壤召开劳动党第七次全国代表大会。这也是金正恩在位期间的第一次党代会。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_espionage_zhen_sentence" target="bbc-mirror">台湾高等法院判“共谍”镇小江四年徒刑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_cambodia_elephant_tourism" target="bbc-mirror">柬埔寨大象暴毙 公众联署要求禁止骑象</a>
 </h2>
 <p>抗议者签署的请愿书说，残忍对待动物的现象经常隐蔽发生，给动物造成终身悲剧，而这头大象的死亡应该敲响警钟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_philippines_navy" target="bbc-mirror">日本准航母“伊势”号停靠菲律宾苏比克港</a>
-</h2>
-<p>日本海上自卫队日本准航母“伊势”号停靠菲律宾苏比克港。针对推进南海军事基地化的中国，日方意在彰显日菲两国强化防务合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
