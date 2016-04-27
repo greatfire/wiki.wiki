@@ -57,7 +57,7 @@
 </h2>
 <p>美国参议院军事委员会通过总统奥巴马提名空军上将洛丽·罗宾逊出任美军北方司令部指挥官，成为美军战区司令部的首名女司令。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_cambodia_elephant_tourism" target="bbc-mirror">柬埔寨大象暴毙 公众联署要求禁止骑象</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>日本海上自卫队日本准航母“伊势”号停靠菲律宾苏比克港。针对推进南海军事基地化的中国，日方意在彰显日菲两国强化防务合作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_austin_reed_administration" target="bbc-mirror">英国百年男装店奥斯汀里德陷入破产保护</a>
 </h2>
