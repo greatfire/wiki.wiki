@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美五州初选：特朗普、希拉里双双稳前</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国五州周二（4月26日）的党内初选投票结束，共和党的特朗普轻松击败对手，在全部5州取得胜利，向共和党总统提名人的头衔又靠近了一步。这名房地产大亨获得了118名可供争取的党代表中大多数代表的支持，也因此有可能在今年7月党代会之前就拿到提名所需的1237张党代表票。</p>
+<p>
+民主党方面，大热门希拉里·克林顿在马里兰、宾夕法尼亚、和特拉华三个州的票数大幅领先，在康涅狄格州取得险胜，仅以51%支持率的微弱优势超过了党内竞争者桑德斯（Bernie Sanders），在罗德岛则败给了这名74岁的参议员。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19216982/19216833" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19216833_401,00.jpg" alt="USA Indiana Vorwahlen Hillary Clinton"></a>
+
+</div> <p>
+法新社指出，因为美国东海岸人口密集，这轮初选拥有大量代表人票。初选结果出炉后，特朗普信心满满地在纽约表示，他认为自己是准候选人（presumptive nominee）并且再次向竞争对手克鲁兹和卡西奇发出呼吁，希望他们放弃选举。特朗普表示，二人已没有机会拿到大多数党代表票。</p>
+<p>
+现在，共和党人把关注的目标转向中西部的印第安纳州。如果克鲁兹在那里不能取得胜利，那么特朗普极有可能拿到绝大多数党代表票，反之，特朗普在7月的党代会前拿到1237张党代表票可能比较困难。</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Thank you, Maryland. <a href="https://t.co/hLFanifqmL">pic.twitter.com/hLFanifqmL</a></p>— Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/725112873714900992">2016年4月27日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+民主党一边，克林顿与提名所需的2383张党代表票距离已经不远。根据CNN报道，迄今为止，她已达到了2156张党代表票。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Id8Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局局长离职</a>
 </h2>
 <p>
@@ -834,47 +868,6 @@ rechts
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ic8a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">31省“首虎”现在都怎么样了？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新华网周一盘点了31个省/直辖市"首虎"落马之后的司法审理情况。其中，最近刚刚因受贿案被提起公诉的是河南人大原党组书记秦玉海和新疆自治区人大原副主任栗智。此二人也分别是所在省份十八大之后落马并被提起公诉的最高级别官员。</p>
-<p>
-据新华网统计，在31省落马"首虎"当中，已有13人被宣判获刑，刑期从5年到无期不等；5人所涉案件已审理完毕等待择期宣判；除栗智和秦玉海外，另有10人案件尚处在立案侦查阶段尚未被提起公诉，此外还有1人仅被做降职处理。算上秦玉海和栗智，目前有17人尚未获刑。</p>
-<p>
-这些落马"大老虎"从被纪委带走调查到最终获刑，大致都会经历纪委组织调查、开除党籍和公职、移交司法机关、立案侦查、提起公诉、开庭审理和法院宣判这些阶段。不过，整个流程的持续时间则有长有短。</p>
-<p>
-比如，四川省原副书记
-<a href="http://dw.com/zh/%E8%92%8B%E6%B4%81%E6%95%8F%E6%9D%8E%E6%98%A5%E5%9F%8E%E8%A2%AB%E5%88%A410%E4%BD%99%E5%B9%B4%E7%9B%91%E7%A6%81/a-18776795">李春城</a>是十八大之后落马的首个省部级高官，他在2012年12月被通报接受组织调查，但之后等了近三年才被以受贿、滥用职权罪判处13年有期徒刑。</p>
-<p>
-只比较从接受组织调查到立案侦查之间的时间，也是李春城的案件所耗费时间最长（近17个月），而时间最短的包括宁夏政协原副主席白雪山和北京市委原副书记吕锡文，从纪委调查到立案近不少两个月的时间。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19212844/18512157" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18512157_404,00.jpg" alt="China Zhou Yongkang ehemaliger Polizeichef " title="周永康于去年被判处无期徒刑，他也是目前为止落马的最高级别官员"></a>
-<p>周永康于去年被判处无期徒刑，他也是目前为止落马的最高级别官员</p>
-</div>
-<p>除了周永康（原中央政治局常委）和刘铁男（原国家能源局局长）这两个中央官员之外，内蒙古自治区原统战部副部长王素毅是在目前已经获刑的"大老虎"中唯一被判处无期徒刑的。</p>
-<p>
-<b>"首虎"名单，不断更新中</b></p>
-<p>
-除了上述的31省"首虎"之外，据最高检周一公布，有"东莞一哥"外号的广东原副省长刘志庚也已经被以受贿罪立案侦查并采取强制措施。</p>
-<p>
-此外还有多名省部级官员已经被纪委带走接受组织调查，目前尚未公布调查结果的，这些人也有可能在不远的将来被立案侦查，从而刷新这个"首虎榜单"。比如在今年两会期间因"涉嫌严重违纪"被带走的辽宁省委原书记
-<a href="http://dw.com/zh/%E4%B8%A4%E4%BC%9A%E6%9C%9F%E9%97%B4%E6%89%93%E8%99%8E%E6%9C%89%E6%88%8F%E7%9C%8B/a-19098852">王珉</a>，目前尚未传出立案的消息。</p>
-<p>
-对于那些尚未开庭审理以及宣判的高官贪腐案件来说，上周最高法和最高检发布的对《刑法修正案（九）》的最新司法解释是否会意味着变化，也是舆论关注的热点。</p>
-<p>
-这一司法解释对哪些财物算"受贿"，受贿额如何累计，以及如何根据受贿金额量刑进行了新的规定。受贿金额在300万元人民币以上，即为"数额特别巨大"。而且"两高"这次还新增了在对贪污受贿犯罪在判处死缓的基础上加判"终身监禁"的规定，而且一旦判处终身监禁之后就不得减刑假释。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
