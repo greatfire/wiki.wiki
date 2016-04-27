@@ -33,7 +33,7 @@
 </h2>
 <p>抗议者签署的请愿书说，残忍对待动物的现象经常隐蔽发生，给动物造成终身悲剧，而这头大象的死亡应该敲响警钟。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_philippines_navy" target="bbc-mirror">日本准航母“伊势”号停靠菲律宾苏比克港</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾矽品精密工业表示，在台湾新政府就中国大陆的投资政策问题做出澄清之前，暂时搁置与清华紫光之间总值近20亿美元的股份交易。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160426_vid_beijing_autoshow" target="bbc-mirror">2016北京车展 亮点何在？</a>
 </h2>
