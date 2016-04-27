@@ -504,7 +504,7 @@ iPhone销量下降16%。</p>
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美五州初选：特朗普、希拉里双双稳前</a>
 </h2>
