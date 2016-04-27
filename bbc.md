@@ -81,7 +81,7 @@
 </h2>
 <p>从4月下旬的2016高尔夫深圳国际赛起，未来三个月的多项大赛对于希望入选里约奥运会中国高尔夫代表队的球员来说有关键意义；小将李昊桐与BBC中文网分享了未来展望。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_belgim_extradites_paris_attack_suspect" target="bbc-mirror">巴黎袭击：比利时引渡嫌犯萨拉赫至法国</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>巴布亚新几内亚总理彼得·奥尼尔周三（27日）宣布，即将关闭澳大利亚用来扣留寻求庇护者的扣留营。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_venezuela_energy_crisis" target="bbc-mirror">委内瑞拉能源缺　减省公务图节能</a>
 </h2>
