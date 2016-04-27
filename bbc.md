@@ -111,7 +111,7 @@
 </h2>
 <p>创立“劳改基金会”的美籍中国人权活动者吴弘达周二在洪都拉斯与朋友度假时发生意外去世，终年79岁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_envoy_japan" target="bbc-mirror">台湾前行政院长将驻日：“不刻意挑争端”</a>
 </h2>
