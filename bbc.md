@@ -69,7 +69,7 @@
 </h2>
 <p>1989年英格兰谢菲尔德的希尔斯伯勒足球场惨案中96名被践踏死亡的球迷，经调查后确定属于非法被杀。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_semiconductor" target="bbc-mirror">台湾矽品暂时搁置清华紫光入股交易</a>
 </h2>
