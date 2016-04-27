@@ -63,7 +63,7 @@
 </h2>
 <p>在法国，警察长期被看作打压的工具。巴黎连遭血案后，警察成为人们心目中的英雄。去年，报名当警察的法国人创下历史纪录。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_human_right_campaigner_harry_wu" target="bbc-mirror">劳改基金会创办人吴弘达遇意外去世终年79岁</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普囊括东北部五个州初选胜利，克鲁兹和卡西奇将在接下来合作阻挡特朗普继续胜选。民主党的希拉里·克林顿在四个州拿下胜利，加大与桑德斯的差距。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_complaint_china_steel" target="bbc-mirror">美钢铁公司发起活动禁止中国钢铁进口</a>
 </h2>
