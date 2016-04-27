@@ -27,7 +27,7 @@
 </h2>
 <p>国际调查记者联盟表示，这个资料库将包括设在“由香港到美国内华达州”等21个避税天堂的20多万份秘密公司、信讬和基金相关资料。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_boy_shooting" target="bbc-mirror">美国枪支泛滥 两岁男童开枪误杀母亲</a>
 </h2>
@@ -51,19 +51,19 @@
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话，强烈抨击现任总统奥巴马的外交政策，指责他使美国变得更加虚弱。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普发表外交政策演说</a>
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普谈“美国优先”外交政策</a>
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_germany_bnd" target="bbc-mirror">德国联邦情报局负责人将提前离任</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>周三（4月27日），比利时将去年巴黎袭击案的嫌疑人萨拉赫（Salah Abdeslam）引渡回法国受审。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_china_guizhou_miao_village" target="bbc-mirror">苗寨纪行 － 逐渐消逝的村寨</a>
 </h2>
