@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_germany_bnd" target="bbc-mirror">德国联邦情报局负责人将提前离任</a>
+</h2>
+<p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_formosa_vietnam_fish" target="bbc-mirror">越南大批海产死亡 台企否认与污染有关</a>
+</h2>
+<p>越南中部沿海四个省份近日发生海产大规模死亡事件，台湾河静省的台塑河静钢铁厂被怀疑排放废水，造成生态灾难，影响渔民和相关行业人员生计。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160427_vid_china_golf_li_haotong" target="bbc-mirror">视频：中国高尔夫球手李昊桐希望进军里约</a>
 </h2>
 <p>从4月下旬的2016高尔夫深圳国际赛起，未来三个月的多项大赛对于希望入选里约奥运会中国高尔夫代表队的球员来说有关键意义；小将李昊桐与BBC中文网分享了未来展望。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_belgim_extradites_paris_attack_suspect" target="bbc-mirror">巴黎袭击：比利时引渡嫌犯萨拉赫至法国</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>《金融时报》周三（4月27日）刊登报道称：对一个专制政府来说，在收紧控制互联网需要找人帮忙时，还有谁能好得过中国的'防火墙'设计师呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_tibet_lobsangsangay" target="bbc-mirror">洛桑桑盖当选连任西藏流亡政府总理</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国苹果公司盈利自2003年以来首次下跌，其中，总裁库克指出，香港表现欠佳导致了大中华区利润骤降。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_is_cyber_war" target="bbc-mirror">美军称开始对“伊斯兰国”发动网络攻击</a>
-</h2>
-<p>派驻伊拉克的美国军官格斯滕少将在华盛顿对记者发表谈话说，美国已经开始使用自己的网络能力打击“伊斯兰国”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_military_lori_robinson" target="bbc-mirror">美军战区司令部首迎女帅 负责本土防卫</a>
-</h2>
-<p>美国参议院军事委员会通过总统奥巴马提名空军上将洛丽·罗宾逊出任美军北方司令部指挥官，成为美军战区司令部的首名女司令。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
