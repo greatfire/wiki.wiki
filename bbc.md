@@ -57,7 +57,7 @@
 </h2>
 <p>美国钢铁公司当地时间周二（4月27日）对中国的钢铁制造商和经销商提起行业申诉，以其禁止中国的钢铁倾通过“不正当竞争”进入美国市场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160427_china_rural_children_junk_food" target="bbc-mirror">研究：中国农村儿童“吃更多垃圾食品而肥胖”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>派驻伊拉克的美国军官格斯滕少将在华盛顿对记者发表谈话说，美国已经开始使用自己的网络能力打击“伊斯兰国”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_military_lori_robinson" target="bbc-mirror">美军战区司令部首迎女帅 负责本土防卫</a>
 </h2>
