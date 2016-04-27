@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdmI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“一个智商好比烟灰缸的小笨蛋”</a>
 </h2>
@@ -210,7 +210,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdZs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局长易人</a>
 </h2>
