@@ -69,7 +69,7 @@
 </h2>
 <p>基加村是个有一百多家农户的苗寨，坐落在碧绿的乌滩河岸边，四周青山环绕，好一个城里人梦想的世外桃源。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_manus_australia_camp" target="bbc-mirror">巴布亚新几内亚将关闭澳洲避难者扣留营</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>委内瑞拉政府实施公务员每周工作两天的临时措施，希望有助缓解严重的能源危机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160427_press_internet_firewall" target="bbc-mirror">英媒：俄罗斯互联网审查主管向中国取经</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>中国著名人权活跃分子、劳改基金创立人吴弘达周二（4月26日）在洪都拉斯与朋友度假时发生意外离世，终年79岁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160427_fooc_french_police" target="bbc-mirror">记者来鸿：法国人学会爱警察了</a>
 </h2>
 <p>在法国，警察长期被看作打压的工具。巴黎连遭血案后，警察成为人们心目中的英雄。去年，报名当警察的法国人创下历史纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_human_right_campaigner_harry_wu" target="bbc-mirror">劳改基金会创办人吴弘达遇意外去世终年79岁</a>
 </h2>
