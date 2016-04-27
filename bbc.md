@@ -21,7 +21,7 @@
 </h2>
 <p>美国威斯康星州最大城市密尔沃基一名妇女遭自己两岁的儿子枪击身亡，成为美国类似事故中的最新一起。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_china_sea_navigation" target="bbc-mirror">美国议员促当局下令对南海开展更多巡航</a>
 </h2>
