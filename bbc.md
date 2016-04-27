@@ -21,7 +21,7 @@
 </h2>
 <p>周三（4月27日），比利时将去年巴黎袭击案的嫌疑人萨拉赫（Salah Abdeslam）引渡回法国受审。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_china_guizhou_miao_village" target="bbc-mirror">苗寨纪行 － 逐渐消逝的村寨</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾高等法院于周三（4月27日）宣判，前中国大陆解放军军官镇小江利诱台湾政界及军界人士收买台军战机资料，被判监禁四年。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_hongkong_mingpao_column" target="bbc-mirror">香港《明报》连续第四天有专栏“开天窗”抗议　</a>
 </h2>
