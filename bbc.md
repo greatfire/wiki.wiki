@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160427_china_rural_children_junk_food" target="bbc-mirror">研究：中国农村儿童“吃更多垃圾食品而肥胖”</a>
+</h2>
+<p>医学研究人员警告说，随着中国农村儿童摄入西式含高糖和碳水化合物的食品越来越多，农村儿童的肥胖症也日益严重。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_is_cyber_war" target="bbc-mirror">美军称开始对“伊斯兰国”发动网络攻击</a>
 </h2>
 <p>派驻伊拉克的美国军官格斯滕少将在华盛顿对记者发表谈话说，美国已经开始使用自己的网络能力打击“伊斯兰国”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_military_lori_robinson" target="bbc-mirror">美军战区司令部首迎女帅 负责本土防卫</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_disney_alibaba" target="bbc-mirror">迪士尼与阿里巴巴合作在线服务被迫停止</a>
 </h2>
 <p>迪士尼与阿里巴巴合作在线服务被迫停止</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_japan_mitsubishi_suspension" target="bbc-mirror">三菱汽车承认油耗测试造假行为始于1991年</a>
-</h2>
-<p>日本三菱汽车公司承认该公司自从1991年开始就开始存在油耗测试造假行为。自从该公司爆出造假丑闻以来，股价下跌比例近50%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
