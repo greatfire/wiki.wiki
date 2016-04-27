@@ -21,7 +21,13 @@
 </h2>
 <p>委内瑞拉政府实施公务员每周工作两天的临时措施，希望有助缓解严重的能源危机。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160427_press_internet_firewall" target="bbc-mirror">英媒：俄罗斯互联网审查主管向中国取经</a>
+</h2>
+<p>《金融时报》周三（4月27日）刊登报道称：对一个专制政府来说，在收紧控制互联网需要找人帮忙时，还有谁能好得过中国的'防火墙'设计师呢？</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_tibet_lobsangsangay" target="bbc-mirror">洛桑桑盖当选连任西藏流亡政府总理</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_north_korea_obama" target="bbc-mirror">韩联社：朝鲜正准备新一次导弹试射</a>
 </h2>
 <p>韩联社周二（4月26日）报道说，朝鲜似乎在准备一次远程弹道导弹试射。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_big_ben_repair" target="bbc-mirror">英国巨资维修大本钟 需要“静音变色”</a>
-</h2>
-<p>英国议会表示，在近157年几乎不停歇的报时之后，为了防止出现机械问题，伦敦大本钟必须停止报时，进行修缮。工程将从明年开始。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
