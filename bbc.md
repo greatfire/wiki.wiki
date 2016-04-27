@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普谈“美国优先”外交政策</a>
+</h2>
+<p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_germany_bnd" target="bbc-mirror">德国联邦情报局负责人将提前离任</a>
 </h2>
 <p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>巴布亚新几内亚总理彼得·奥尼尔周三（27日）宣布，即将关闭澳大利亚用来扣留寻求庇护者的扣留营。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_venezuela_energy_crisis" target="bbc-mirror">委内瑞拉能源缺　减省公务图节能</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_election_northeast_clinton_trump" target="bbc-mirror">2016美国大选：特朗普再度全胜　克林顿拉大与桑德斯差距</a>
 </h2>
 <p>美国共和党总统参选人特朗普囊括东北部五个州初选胜利，克鲁兹和卡西奇将在接下来合作阻挡特朗普继续胜选。民主党的希拉里·克林顿在四个州拿下胜利，加大与桑德斯的差距。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_complaint_china_steel" target="bbc-mirror">美钢铁公司发起活动禁止中国钢铁进口</a>
-</h2>
-<p>美国钢铁公司当地时间周二（4月27日）对中国的钢铁制造商和经销商提起行业申诉，以其禁止中国的钢铁倾通过“不正当竞争”进入美国市场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
