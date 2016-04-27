@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IdPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑龙江省刺激房市 力争去库存</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)目前，全国多个省份都面临房地产库存过高的问题。黑龙江省也同样面临着房地产不景气、拖累宏观经济的困扰。就在本周一，黑龙江省政府公布了一份《全省房地产去库存的指导意见》，这份文件中强调，"将商品房库存较大、去化周期超过24个月的市、县商品住宅用地供应和新开发商品住宅用地计划纳入控制范围，原则上两年内不能新增开发商品住宅建设用地"。文件将这一限制土地供应措施称为"供给侧调控"。</p>
+<p>
+而在需求侧，黑龙江省则计划对个人购买家庭第一套、第二套房的交易进行税收减免，契税税率降低到1%~2%。而境外个人、境外机构在黑龙江购买自用、自住商品房的限制也将被取消。文件强调，要"在事权范围内，取消过时的限制性措施"。同时，房地产库存较大的市、县，则被鼓励"对购买首套普通商品住房者给予补贴，特别是对农民和农民工进城购房要给予补贴或贷款贴息"。</p>
+<p>
+根据中国房地产信息集团(CRIC)的数据，仅在省会城市哈尔滨，房地产库存就需要25.88个月才能消化。</p>
+
+<div class="col3">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserL video" data-media-id="18285723">
+<div class="mediaItem" data-media-id="18285723">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150227_002_markt_01v_sd"><input type="hidden" name="file_duration" value="95"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="全球最贵的房价和地产泡沫"><input type="hidden" name="media_id" value="18285723"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi150227_002_markt_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">01:35</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>全球最贵的房价和地产泡沫</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+<b>专家：刺激措施可能适得其反</b></p>
+<p>
+而在一线、二线城市，房地产市场的情况则有所不同。根据国家统计局公布的3月份数据，北上广深等一线城市新建商品房价格同比上涨31.48%。已经有多个城市出台了限购措施。</p>
+<p>
+《新京报》援引中国社科院财经战略专家邹琳华指出，目前，一、二线城市的楼市回暖，并不是因为宏观经济形势的好转，而是由于政策放松、金融政策宽松的缘故。他认为，这波所谓的回暖很可能只是短期的市场投机炒作， "最多到第三季度就会出现停滞"。而针对包括黑龙江省在内的许多地区欲借楼市回暖加大"去库存"力度的做法，邹琳华则担心，这可能会刺激房地产市场投资增加，导致库存进一步加大。他呼吁，各地的房地产政策还应以"稳定"为主。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IdJi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">iPhone销量首次下跌 苹果调整战略</a>
 </h2>
 <p>
@@ -838,34 +889,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IcUM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“迷你”峰会规模小 话题多</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这一由德国总理默克尔、美国总统奥巴马、英国首相卡梅伦、法国总统奥朗德和意大利总理伦齐出席的小型圆桌会议虽然是临时安排，却是难得的良机。奥巴马在德国北部展会城市汉诺威访问两天，这个城市调动了规模前所未有的安保力量，正好可以为"五国峰会"顺便保安。也好在法、英、意三国政府首脑前来德国的路途并不遥远。用默克尔总理的话说，这一圆桌会议，旨在交流意见，并非正式的领导人峰会。</p>
-<p>
-规模小、时间短，但在座的几位领导人却谈及了不少重要议题。尤其是美国总统奥巴马在会议召开前就在汉诺威工业展上 
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%91%BC%E5%90%81%E6%AC%A7%E6%B4%B2%E4%BF%9D%E6%8C%81%E5%BC%BA%E5%A4%A7%E5%9B%A2%E7%BB%93/a-19213367">讲话时</a> 表达了急于想和欧洲伙伴们表达的心声："世界需要一个强大的、团结的欧洲！"奥巴马当然知道欧洲目前正面临前所未有的挑战。而美国正处更加需要欧洲的时刻，叙利亚危机、伊拉克局势、阿富汗、利比亚、乌克兰、欧美与俄罗斯的分歧等等，这一系列难题已经相当棘手，如果欧洲再分崩离析，对于美国来说无疑是个噩梦。奥巴马也直说了："我们需要一个强大的欧洲，和美国来分担重负。"不过奥巴马也承诺："欧洲最大的盟友-美国， 会和欧洲肩并肩站在一起，现在会这么做，以后也永远这么做。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19214194/19213405" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19213405_401,00.jpg" alt="Deutschland Merkel, Obama, Hollande, Renzi und Cameron in Herrenhausen" title="（左起）英国首相卡梅伦、美国总统奥巴马、德国总理默克尔、法国总统奥朗德、意大利总理伦齐"></a>
-<p>（左起）英国首相卡梅伦、美国总统奥巴马、德国总理默克尔、法国总统奥朗德、意大利总理伦齐</p>
-</div> <p>
-奥巴马也在讲话中强调了美国和欧洲合作的重要性，并举例说，没有双方的合作，就不可能促成伊朗核协议，也不会有巴黎气候峰会的结果。</p>
-<p>
-德国总理默克尔周一（4月25日）晚向媒体表示，在与美、英、法、意四国领导人的短暂会谈中，各方决定今后在外交和安全政策方面进行更紧密地协商。这四个最大的欧盟国家外加美国领导人之间进行的被称为"G5"的小规模会晤，在去年土耳其G20峰会期间已经举行过一次，也遭到一些欧盟小国的质疑和批评。</p>
-<p>
-这一次德国政府的新闻部（Bundespresseamt）在会晤前就向媒体强调，此次会晤并非"G5峰会"，因为会议的性质只是几位领导人交换意见的会面。默克尔在会后向媒体表示，几位与会领导人没有做出具体的协议，比如美国方面要求欧盟在叙利亚提供更多军事援助没有得到四个欧盟大国的承诺，而是以寻求政治解决方案为主。默克尔补充说，德、意、英、法、美几国领导人都对叙利亚停火协议遭到破坏表示忧虑。而在难民危机问题上，五国领导人认为欧盟-土耳其协定必须执行下去。美国已经参与北约军舰在爱琴海上阻截偷渡团伙船只的行动。意大利总理伦齐呼吁北约也在利比亚海域进行类似的行动，阻止偷渡人员选择海路进入意大利境内。默克尔说，美国方面已经表示，也愿意参与在利比亚海域的阻截偷渡船只的行动。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
