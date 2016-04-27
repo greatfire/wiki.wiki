@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/cc28macfarquhar2/" target="nyt-mirror">哈佛文革专家评当年毛主席与今日习主席（下）</a>
+</h2>
+<p>今日中国对文革最大的误解有哪些？学术界关于文革的突破性研究又有哪些？85岁的中国历史学家马若德在访谈中阐述了文革对当今中国社会与政治的影响。                Associated Press                1967年2月10日，在北京游行的红卫兵。他们抬着一幅毛泽东像，还举着显示他们属于哪些学联的旗帜。                                    Michael Forsythe/The New York Times                    马若德                    哈佛文革专家马若德谈毛时代与习时代（上...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/c28uighur/" target="nyt-mirror">维族学者狱中获得国际人权大奖提名</a>
+</h2>
+<p>因民族分裂罪名被中国判处无期徒刑的维族学者伊力哈木成为马丁·恩纳尔斯人权捍卫者奖今年的三名最终候选人之一。该人权组织赞扬了伊力哈木为民族对话作出的努力。                Andy Wong/Associated Press                2013年2月，维族学者伊力哈木在北京的家中。                日内瓦——一位因分裂国家罪在中国监狱服无期徒刑的知名维吾尔学者，周三被一项著名的人权奖评选为最终候选人之一，理由是他试图在中国动乱的新疆地区促进对话。总部设在瑞士的马丁·恩纳尔斯基金会(Martin Ennals Foundation)，将学者伊力哈木·...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160427/c27primaries/" target="nyt-mirror">美大选初选：特朗普横扫五州，希拉里扩大优势</a>
 </h2>
 <p>特朗普获胜优势巨大，距离锁定共和党提名更近一步，也给克鲁兹施压更大压力，后者必须要在下周赢下印第安纳。希拉里的胜利则可能推动她提前获得提名资格。                Damon Winter/The New York Times                                                    Eric Thayer for The New York Times                    希拉里·克林顿周一在费城开展竞选活动。                    周二，唐纳德·J·特朗普(Donald J. Trump)在宾夕法尼亚、...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160426/c26trade/" target="nyt-mirror">来自中国的贸易冲击让美国选民左右转</a>
 </h2>
 <p>研究显示，美国严重的政治割裂很大程度上是因为全球化的进程让制造业的工作岗位锐减，中国是主要竞争者之一。面临着经济压力，选民最简单的办法是归罪于他人，寻求简单化。                Joe Buglewicz for The New York Times                阿拉巴马州考特兰的造纸厂，在2014年被关闭，导致当地经济损失了1000多个就业岗位。                阿拉巴马州考特兰——这是一个荒凉的南方小镇，近年来，由于产自亚洲的进口商品大量涌入，镇上原本喧嚣忙碌的工厂受到了重创。43岁的小镇居民朗达·休斯(Rhonda Hughes)是唐纳德·特...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160426/c26iguala/" target="nyt-mirror">墨西哥43名遭绑学生的最后一夜</a>
-</h2>
-<p>2014年9月的一个晚上，43名大学生在墨西哥伊瓜拉市被警方带走后失踪。一个国际调查委员会进行了一年多的研究，还原了当晚的场景。但学生们为什么遭绑架仍然是个谜。                Sebastian Liste/Noor                在格雷罗州首府奇尔潘辛戈，挂出了43名失踪学生的部分画像。他们被绑走的原因至今是个谜。                                    Adriana Zehbrauskas for The New York Times                    失踪学生的家长在孩子们就读的阿尤兹纳帕的那所师范学校聚...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/cc26prison/" target="nyt-mirror">加州霸凌案中国男生来自狱中的问答</a>
-</h2>
-<p>正在加州服刑的章鑫磊通过代理过此案的美国律师，回答了纽约时报中文网的问题，谈到了对来自中国的“降落伞儿童”和美国司法体系判决的看法，以及他困在牢房里的生活。                倪可欣/美国新闻速递                今年2月17日，洛杉矶高等法院对案件进行宣判，中国留学生章鑫磊走上法庭。                2012年，15岁的章鑫磊在父母的安排下离开出生成长的深圳去往美国。在洛杉矶，他和一个墨西哥移民家庭同住，并在当地高中就读。他整日和一群中国同学混在一起，打起电脑游戏无人能敌，但英语却总是学不好。如今，19岁的他被关在一个中途监狱——加利福尼亚州克恩县(K...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

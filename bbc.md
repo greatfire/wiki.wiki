@@ -93,7 +93,7 @@
 </h2>
 <p>基加村是个有一百多家农户的苗寨，坐落在碧绿的乌滩河岸边，四周青山环绕，好一个城里人梦想的世外桃源。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_manus_australia_camp" target="bbc-mirror">巴布亚新几内亚将关闭澳洲避难者扣留营</a>
 </h2>
