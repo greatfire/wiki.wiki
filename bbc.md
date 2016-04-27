@@ -93,7 +93,7 @@
 </h2>
 <p>西藏流亡政府周三（4月27日）在印度达兰萨拉宣布，洛桑桑盖当选连任西藏流亡政府总理。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_profile_harry_wu" target="bbc-mirror">新闻人物： “劳改基金会”创立人吴弘达</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>创立“劳改基金会”的美籍中国人权活动者吴弘达周二在洪都拉斯与朋友度假时发生意外去世，终年79岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_envoy_japan" target="bbc-mirror">台湾前行政院长将驻日：“不刻意挑争端”</a>
 </h2>
