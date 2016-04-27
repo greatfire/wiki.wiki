@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美五州初选：特朗普、希拉里双双稳前</a>
 </h2>
@@ -88,7 +88,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Id8Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局局长离职</a>
 </h2>

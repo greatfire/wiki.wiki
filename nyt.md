@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160427/c27taiwan/" target="nyt-mirror">台湾水上乐园爆炸事故责任人获刑近五年</a>
+</h2>
+<p>去年6月，台湾新北市一场派对发生爆炸，数吨彩色粉末燃烧，造成15人死亡，近500人受伤。派对组织者近日被判业务过失罪名成立，获刑四年十个月。                Sam Yeh/Agence France-Presse — Getty Images                去年台湾水上乐园爆炸事故的受害者的家属举标语呼吁伸张正义。                香港——周二，台湾去年那场以大爆炸告终的水上乐园派对活动的组织者，因过失行为被判处近五年有期徒刑。爆炸导致15人死亡，数百人受伤。去年6月，在新北市八仙海岸水上乐园的“彩色派对”上，数吨彩色粉末被喷到了正在听音乐跳舞的参...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160427/t27apple/" target="nyt-mirror">中国iPhone销量下滑，苹果13年增长神话终结</a>
 </h2>
 <p>中国经济增长放缓，苹果受到的监管也日益加强。中国区iPhone销售下跌26%，幅度最大。iPhone以外产品销售表现欠佳；第二财季苹果营收减少13%，净利润下挫22%。                China Daily/Reuters                上个月在中国杭州，人们在苹果商店外等待iPhone SE开售。                                    Andrew Burton for The New York Times                    在上月的发布会上，苹果的格雷格·乔斯维亚克介绍新的iPhone SE。       ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160425/c25trade/" target="nyt-mirror">美国工会撤回限制铝进口请愿行动</a>
 </h2>
 <p>要求对铝进口全面提高关税的请愿主要针对中国，但却受到加拿大政府和工人、铝业公司的强烈反对。加拿大在其他国际市场受中国铝出口影响，对美国出货量增加。香港——美国钢铁工人联合会(United Steelworkers)之前开展行动，推动美国政府限制所有铝材进口，但在遭到铝业公司、加拿大政府和甚至该工会的加拿大成员的反对之后，他们无限期暂停了这项不同寻常的行动。上周五，联合会撤回了上周一向美国一个国际贸易委员会提交的请愿书，在此之前，一个铝业行会同意与联合会合作，解决他们关切的主要问题：中国的铝产能过剩以及铝材出口。“对于中国的铝产能过剩，铝业协会(The Aluminum Association)...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160425/t25rutenberg/" target="nyt-mirror">在Snapchat时代，大选丑闻转瞬即逝</a>
-</h2>
-<p>在“点击刷新”的政治文化里，新闻周期以秒计。特朗普意识到，如果你经常发布流媒体文件，就能摆脱最新的麻烦，加速大众的健忘症，他藉此掌握了这个注意力短暂的时代。                Ian Thomas Jansen-Lonnquist for The New York Times                今年2月，Snapchat的彼得·汉比在报道新罕布什尔州曼彻斯特举行的一个约翰·卡西奇竞选活动。                 现代的每一次美国总统选举，至少从部分上讲，都是由当时最酷的新媒体发展所定义的。2000年有电子邮件，那跟传真可是天壤之别。竞选团队可以随时把他们的讯息...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

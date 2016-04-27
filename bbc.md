@@ -33,7 +33,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普囊括东北部五个州初选胜利，克鲁兹和卡西奇将在接下来合作阻挡特朗普继续胜选。民主党的希拉里·克林顿在四个州拿下胜利，加大与桑德斯的差距。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_complaint_china_steel" target="bbc-mirror">美钢铁公司发起活动禁止中国钢铁进口</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>派驻伊拉克的美国军官格斯滕少将在华盛顿对记者发表谈话说，美国已经开始使用自己的网络能力打击“伊斯兰国”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_military_lori_robinson" target="bbc-mirror">美军战区司令部首迎女帅 负责本土防卫</a>
 </h2>
