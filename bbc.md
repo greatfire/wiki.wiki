@@ -39,7 +39,7 @@
 </h2>
 <p>据朝鲜中央通讯社周三（4月27日）消息，朝鲜将于2016年5月6日在平壤召开劳动党第七次全国代表大会。这也是金正恩在位期间的第一次党代会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_espionage_zhen_sentence" target="bbc-mirror">台湾高等法院判“共谍”镇小江四年徒刑</a>
 </h2>
