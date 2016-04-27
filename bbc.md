@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_indonesia_us_china" target="bbc-mirror">印尼将利用微型卫星监视非法捕捞渔船</a>
+</h2>
+<p>印尼政府和美国Spire Global公司签署协议，印尼将使用这家公司的微型卫星提供的数据，确定在自己水域内非法捕鱼的渔船位置。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普讲演抨击奥巴马外交政策</a>
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话，强烈抨击现任总统奥巴马的外交政策，指责他使美国变得更加虚弱。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_formosa_vietnam_fish" target="bbc-mirror">越南大批海产死亡 台企否认与污染有关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_hongkong_mingpao_column" target="bbc-mirror">香港《明报》连续第四天有专栏“开天窗”抗议　</a>
 </h2>
 <p>香港《明报》前执行总编辑姜国元（笔名安裕）上周三被辞退，连续第四天有专栏作者“开天窗”抗议《明报》管理层决定。中国官媒《环球时报》发表社评，称专栏连续“开天窗”一事为“政治天窗”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_election_northeast_clinton_trump" target="bbc-mirror">2016美国大选：特朗普再度全胜　克林顿拉大与桑德斯差距</a>
-</h2>
-<p>美国共和党总统参选人特朗普囊括东北部五个州初选胜利，克鲁兹和卡西奇将在接下来合作阻挡特朗普继续胜选。民主党的希拉里·克林顿在四个州拿下胜利，加大与桑德斯的差距。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
