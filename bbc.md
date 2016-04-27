@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_manus_australia_camp" target="bbc-mirror">巴布亚新几内亚将关闭澳洲避难者扣留营</a>
+</h2>
+<p>巴布亚新几内亚总理彼得·奥尼尔周三（27日）宣布，即将关闭澳大利亚用来扣留寻求庇护者的扣留营。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_venezuela_energy_crisis" target="bbc-mirror">委内瑞拉能源缺　减省公务图节能</a>
 </h2>
 <p>委内瑞拉政府实施公务员每周工作两天的临时措施，希望有助缓解严重的能源危机。</p>
@@ -34,6 +40,12 @@
 <p>西藏流亡政府周三（4月27日）在印度达兰萨拉宣布，洛桑桑盖当选连任西藏流亡政府总理。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160427_fooc_french_police" target="bbc-mirror">记者来鸿：法国人学会爱警察了</a>
+</h2>
+<p>在法国，警察长期被看作打压的工具。巴黎连遭血案后，警察成为人们心目中的英雄。去年，报名当警察的法国人创下历史纪录。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_human_right_campaigner_harry_wu" target="bbc-mirror">劳改基金会创办人吴弘达遇意外去世终年79岁</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_austin_reed_administration" target="bbc-mirror">英国百年男装店奥斯汀里德陷入破产管理</a>
 </h2>
 <p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/04/160427_focusonchina_paris_deal_supply_side_reform" target="bbc-mirror">透视中国：供给侧改革助推《巴黎协议》</a>
-</h2>
-<p>正当对人类生活和经济发展将产生深远影响的《巴黎气候协议》在纽约正式签署之际，中国国内正展开符合协议目标的供给侧改革。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_north_korea_obama" target="bbc-mirror">韩联社：朝鲜正准备新一次导弹试射</a>
-</h2>
-<p>韩联社周二（4月26日）报道说，朝鲜似乎在准备一次远程弹道导弹试射。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
