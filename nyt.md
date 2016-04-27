@@ -146,7 +146,7 @@
 </h2>
 <p>中国发改委和国家能源局周一下发通知，要求暂停批准新建燃煤电厂。根据新政策，约200个计划中的电厂将不会建成。中国煤电产能过剩，新能源利用受限。                Kevin Frayer/Getty Images                中国山西燃煤电厂附近的居民戴着口罩，防止吸入空气污染物。                                    Johannes Eisele/Agence France-Presse — Getty Images                    上海一家燃煤电厂。使用煤炭等化石燃料发电，是全球碳排放量增加的最大单一因素...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
