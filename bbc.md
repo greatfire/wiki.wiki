@@ -21,7 +21,7 @@
 </h2>
 <p>医学研究人员警告说，随着中国农村儿童摄入西式含高糖和碳水化合物的食品越来越多，农村儿童的肥胖症也日益严重。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_is_cyber_war" target="bbc-mirror">美军称开始对“伊斯兰国”发动网络攻击</a>
 </h2>
