@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_election_northeast_clinton_trump" target="bbc-mirror">2016美国大选：特朗普再度全胜　克林顿拉大与桑德斯差距</a>
+</h2>
+<p>美国共和党总统参选人特朗普囊括东北部五个州初选胜利，克鲁兹和卡西奇将在接下来合作阻挡特朗普继续胜选。民主党的希拉里·克林顿在四个州拿下胜利，加大与桑德斯的差距。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_complaint_china_steel" target="bbc-mirror">美钢铁公司发起活动禁止中国钢铁进口</a>
 </h2>
 <p>美国钢铁公司当地时间周二（4月27日）对中国的钢铁制造商和经销商提起行业申诉，以其禁止中国的钢铁倾通过“不正当竞争”进入美国市场。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_austin_reed_administration" target="bbc-mirror">英国百年男装店奥斯汀里德陷入破产管理</a>
 </h2>
 <p>奥斯汀里德创建于1900年，开始时只是一家裁缝店，并曾经为英国战时首相丘吉尔提供服务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_north_korea_obama" target="bbc-mirror">韩联社：朝鲜正准备新一次导弹试射</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
 </h2>
 <p>特供巧克力，惊险谍战片，御医御厨健身房……拿到一张总统专机的登机牌可不容易。记者有此殊荣，秀秀经历，讲讲奇闻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160426_eu_macau_money_laundering" target="bbc-mirror">欧盟报告“关切”澳门与北京间的反洗钱协作</a>
-</h2>
-<p>欧盟澳门年度报告提及澳门与中国央行反洗钱信息交换受到质疑，澳门金融管理局称两地各自按照法律监管。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

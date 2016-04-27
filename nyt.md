@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160427/t27apple/" target="nyt-mirror">中国iPhone销量下滑，苹果13年增长神话终结</a>
+</h2>
+<p>中国经济增长放缓，苹果受到的监管也日益加强。中国区iPhone销售下跌26%，幅度最大。iPhone以外产品销售表现欠佳；第二财季苹果营收减少13%，净利润下挫22%。                China Daily/Reuters                上个月在中国杭州，人们在苹果商店外等待iPhone SE开售。                                    Andrew Burton for The New York Times                    在上月的发布会上，苹果的格雷格·乔斯维亚克介绍新的iPhone SE。       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/c26beijing/" target="nyt-mirror">中国再次审议境外NGO管理法草案，有望通过</a>
 </h2>
 <p>该法案前两版草案曾引发广泛批评。新华社报道称，正在审议的第三版放宽了部分限制，明确了哪些组织会受到该法规监管；但要求披露财务细节，并赋予警方更多监管权力。                Greg Baker/Associated Press                2009年，绿色和平组织在北京永定门投影的一条标语。一项已提交审议的法律将把境外组织置于警方监管之下。                北京——中国官方新闻社周一报道，中国距离一项新的立法越来越近，该法将严格控制数以千计的在华境外非政府组织。报道称，官员们有望快速通过该法案目前的版本，使之成为最终版本。 外国政府和非政府机构曾对...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160425/t25rutenberg/" target="nyt-mirror">在Snapchat时代，大选丑闻转瞬即逝</a>
 </h2>
 <p>在“点击刷新”的政治文化里，新闻周期以秒计。特朗普意识到，如果你经常发布流媒体文件，就能摆脱最新的麻烦，加速大众的健忘症，他藉此掌握了这个注意力短暂的时代。                Ian Thomas Jansen-Lonnquist for The New York Times                今年2月，Snapchat的彼得·汉比在报道新罕布什尔州曼彻斯特举行的一个约翰·卡西奇竞选活动。                 现代的每一次美国总统选举，至少从部分上讲，都是由当时最酷的新媒体发展所定义的。2000年有电子邮件，那跟传真可是天壤之别。竞选团队可以随时把他们的讯息...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160425/c25dulong/" target="nyt-mirror">中国的独龙族面临现代化“蜕变”</a>
-</h2>
-<p>在云南的一个偏僻河谷，生活着中国近全部的七千独龙族人口。现在，公路将这里的隔绝打破，附近修建了至少两座水电站，旅馆如雨后春笋般冒出。他们能接受这种跳跃式发展吗？                Gilles Sabrie for The New York Times                21岁的孔明清（音）准备种植草果。独龙人没有多少曾在峡谷外生活，但他是个例外。                中国独龙江乡——这座狭长的河谷是中国最为原始偏远的地区之一。猴子、亚洲黑熊和稀有的羚羊在雨水浸透的森林中出没，下面是一湾碧绿的江水。春天的时候，山坡上开满了粉色的杜鹃。直到两年前，这里下雪就会导...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
