@@ -32,7 +32,7 @@
 </h2>
 <p>特朗普获胜优势巨大，距离锁定共和党提名更近一步，也给克鲁兹施压更大压力，后者必须要在下周赢下印第安纳。希拉里的胜利则可能推动她提前获得提名资格。                Damon Winter/The New York Times                                                    Eric Thayer for The New York Times                    希拉里·克林顿周一在费城开展竞选活动。                    周二，唐纳德·J·特朗普(Donald J. Trump)在宾夕法尼亚、...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160427/t27db-ant/" target="nyt-mirror">阿里巴巴旗下蚂蚁金服融资45亿美元</a>
 </h2>

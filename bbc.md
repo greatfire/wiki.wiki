@@ -87,7 +87,7 @@
 </h2>
 <p>创立“劳改基金会”的美籍中国人权活动者吴弘达周二在洪都拉斯与朋友度假时发生意外去世，终年79岁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_envoy_japan" target="bbc-mirror">台湾前行政院长将驻日：“不刻意挑争端”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>香港《明报》前执行总编辑姜国元（笔名安裕）上周三被辞退，连续第四天有专栏作者“开天窗”抗议《明报》管理层决定。中国官媒《环球时报》发表社评，称专栏连续“开天窗”一事为“政治天窗”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_election_northeast_clinton_trump" target="bbc-mirror">2016美国大选：特朗普再度全胜　克林顿拉大与桑德斯差距</a>
 </h2>
