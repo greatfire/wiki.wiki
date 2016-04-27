@@ -57,7 +57,7 @@
 </h2>
 <p>韩联社周二（4月26日）报道说，朝鲜似乎在准备一次远程弹道导弹试射。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_uk_big_ben_repair" target="bbc-mirror">英国巨资维修大本钟 需要“静音变色”</a>
 </h2>
