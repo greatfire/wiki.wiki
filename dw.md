@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdGN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">服务行业工会举行罢工 多座机场陷入瘫痪</a>
 </h2>
@@ -66,7 +66,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdDM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国钢铁公司欲阻止中国进口钢铁</a>
 </h2>
@@ -105,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美五州初选：特朗普、希拉里双双稳前</a>
 </h2>
@@ -139,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Id8Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局局长离职</a>
 </h2>
