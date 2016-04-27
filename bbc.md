@@ -105,7 +105,7 @@
 </h2>
 <p>在法国，警察长期被看作打压的工具。巴黎连遭血案后，警察成为人们心目中的英雄。去年，报名当警察的法国人创下历史纪录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_human_right_campaigner_harry_wu" target="bbc-mirror">劳改基金会创办人吴弘达遇意外去世终年79岁</a>
 </h2>
