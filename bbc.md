@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_espionage_zhen_sentence" target="bbc-mirror">台湾高等法院判“共谍”镇小江四年徒刑</a>
+</h2>
+<p>台湾高等法院于周三（4月27日）宣判，前中国大陆解放军军官镇小江利诱台湾政界及军界人士收买台军战机资料，被判监禁四年。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_hongkong_mingpao_column" target="bbc-mirror">香港《明报》连续第四天有专栏“开天窗”抗议　</a>
 </h2>
 <p>香港《明报》前执行总编辑姜国元（笔名安裕）上周三被辞退，连续第四天有专栏作者“开天窗”抗议《明报》管理层决定。中国官媒《环球时报》发表社评，称专栏连续“开天窗”一事为“政治天窗”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_chernobyl_30th_anniversary_taiwan" target="bbc-mirror">切尔诺贝利核事故30周年：台湾人重返现场</a>
 </h2>
 <p>切尔诺贝利（台湾称：车诺比）核电站事故30周年之际，相隔超过5千公里的台湾，展出了七名台湾人重返管制区所取得的第一手华文资料，团队成员与BBC中文网分享当地见闻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160426_fooc_us_air_force_one" target="bbc-mirror">记者来鸿：有图有真相--空军一号那些事</a>
-</h2>
-<p>特供巧克力，惊险谍战片，御医御厨健身房……拿到一张总统专机的登机牌可不容易。记者有此殊荣，秀秀经历，讲讲奇闻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
