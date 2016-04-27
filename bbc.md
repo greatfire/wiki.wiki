@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_hongkong_mingpao_column" target="bbc-mirror">香港《明报》连续第四天有专栏“开天窗”抗议　</a>
+</h2>
+<p>香港《明报》前执行总编辑姜国元（笔名安裕）上周三被辞退，连续第四天有专栏作者“开天窗”抗议《明报》管理层决定。中国官媒《环球时报》发表社评，称专栏连续“开天窗”一事为“政治天窗”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_complaint_china_steel" target="bbc-mirror">美钢铁公司发起活动禁止中国钢铁进口</a>
 </h2>
 <p>美国钢铁公司当地时间周二（4月27日）对中国的钢铁制造商和经销商提起行业申诉，以其禁止中国的钢铁倾通过“不正当竞争”进入美国市场。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_5_states_primaries" target="bbc-mirror">美国大选：五州初选 希拉里和特朗普胜算高</a>
 </h2>
 <p>如果民主党的希拉里·克林顿和共和党的特朗普得胜，将进一步确定他们争取党内总统提名的胜算。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/04/160426_hkreview_hk-election_hk-independence" target="bbc-mirror">香港观察：选举时节话“港独”</a>
-</h2>
-<p>香港特别行政区成立后的第六届立法会选举，将于2016年9月4日举行。鼓吹或反对“港独”，将成为选举的重要话题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
