@@ -21,7 +21,7 @@
 </h2>
 <p>美国威斯康星州最大城市密尔沃基一名妇女遭自己两岁的儿子枪击身亡，成为美国类似事故中的最新一起。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_china_sea_navigation" target="bbc-mirror">美国议员促当局下令对南海开展更多巡航</a>
 </h2>
@@ -39,19 +39,19 @@
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话，强烈抨击现任总统奥巴马的外交政策，指责他使美国变得更加虚弱。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普发表外交政策演说</a>
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普谈“美国优先”外交政策</a>
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_germany_bnd" target="bbc-mirror">德国联邦情报局负责人将提前离任</a>
 </h2>
