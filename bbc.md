@@ -33,7 +33,7 @@
 </h2>
 <p>从4月下旬的2016高尔夫深圳国际赛起，未来三个月的多项大赛对于希望入选里约奥运会中国高尔夫代表队的球员来说有关键意义；小将李昊桐与BBC中文网分享了未来展望。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_belgim_extradites_paris_attack_suspect" target="bbc-mirror">巴黎袭击：比利时引渡嫌犯萨拉赫至法国</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>《金融时报》周三（4月27日）刊登报道称：对一个专制政府来说，在收紧控制互联网需要找人帮忙时，还有谁能好得过中国的'防火墙'设计师呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_tibet_lobsangsangay" target="bbc-mirror">洛桑桑盖当选连任西藏流亡政府总理</a>
 </h2>
