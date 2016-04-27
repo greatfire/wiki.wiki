@@ -51,7 +51,7 @@
 </h2>
 <p>西藏流亡政府周三（4月27日）在印度达兰萨拉宣布，洛桑桑盖当选连任西藏流亡政府总理。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160427_fooc_french_police" target="bbc-mirror">记者来鸿：法国人学会爱警察了</a>
 </h2>
