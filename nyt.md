@@ -116,7 +116,7 @@
 </h2>
 <p>格劳尔大猩猩是世界上个头最大的灵长类动物。过去20年中，它们的数量减少了77%，目前仅存不到3800只。战争和非法捕猎带来巨大威胁。（中文网欢迎读者试译本文。）                Christophe Courteau/NPL, via Minden Pictures                刚果民主共和国境内的猩猩。                                    Frans Lanting/National Geographic Creative                    东非低地大猩猩的数量在20年中减少了77%，现在降至3800只以下...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/travel/20160426/t26velvetrope/" target="nyt-mirror">在特权时代，同船不同命</a>
 </h2>
