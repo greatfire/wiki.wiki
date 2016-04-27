@@ -21,7 +21,7 @@
 </h2>
 <p>派驻伊拉克的美国军官格斯滕少将在华盛顿对记者发表谈话说，美国已经开始使用自己的网络能力打击“伊斯兰国”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_us_military_lori_robinson" target="bbc-mirror">美军战区司令部首迎女帅 负责本土防卫</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国议会表示，在近157年几乎不停歇的报时之后，为了防止出现机械问题，伦敦大本钟必须停止报时，进行修缮。工程将从明年开始。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_hillsborough_conclusion" target="bbc-mirror">希尔斯伯勒球场惨案  利物浦球迷27年后获清白</a>
 </h2>
