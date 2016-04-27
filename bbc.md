@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_tibet_lobsangsangay" target="bbc-mirror">洛桑桑盖当选连任西藏流亡政府总理</a>
+</h2>
+<p>西藏流亡政府周三（4月27日）在印度达兰萨拉宣布，洛桑桑盖当选连任西藏流亡政府总理。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_human_right_campaigner_harry_wu" target="bbc-mirror">劳改基金会创办人吴弘达遇意外去世终年79岁</a>
 </h2>
 <p>创立“劳改基金会”的美籍中国人权活动者吴弘达周二在洪都拉斯与朋友度假时发生意外去世，终年79岁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160426_hillsborough_conclusion" target="bbc-mirror">希尔斯伯勒球场惨案  利物浦球迷27年后获清白</a>
 </h2>
 <p>1989年英格兰谢菲尔德的希尔斯伯勒足球场惨案中96名被践踏死亡的球迷，经调查后确定属于非法被杀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160426_taiwan_semiconductor" target="bbc-mirror">台湾矽品暂时搁置清华紫光入股交易</a>
-</h2>
-<p>台湾矽品精密工业表示，在台湾新政府就中国大陆的投资政策问题做出澄清之前，暂时搁置与清华紫光之间总值近20亿美元的股份交易。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
