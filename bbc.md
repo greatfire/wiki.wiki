@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_boy_shooting" target="bbc-mirror">美国枪支泛滥 两岁男童开枪误杀母亲</a>
+</h2>
+<p>美国威斯康星州最大城市密尔沃基一名妇女遭自己两岁的儿子枪击身亡，成为美国类似事故中的最新一起。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_china_sea_navigation" target="bbc-mirror">美国议员促当局下令对南海开展更多巡航</a>
+</h2>
+<p>美国国会数位共和党议员指出，美军在南海人工岛礁12海里范围内开展的“航行自由”行动应该成为常规行动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_indonesia_us_china" target="bbc-mirror">印尼将利用微型卫星监视非法捕捞渔船</a>
 </h2>
 <p>印尼政府和美国Spire Global公司签署协议，印尼将使用这家公司的微型卫星提供的数据，确定在自己水域内非法捕鱼的渔船位置。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普讲演抨击奥巴马外交政策</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_nkorea_7th_party_congress" target="bbc-mirror">朝鲜时隔36年将再开劳动党全国代表大会</a>
 </h2>
 <p>据朝鲜中央通讯社周三（4月27日）消息，朝鲜将于2016年5月6日在平壤召开劳动党第七次全国代表大会。这也是金正恩在位期间的第一次党代会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_taiwan_espionage_zhen_sentence" target="bbc-mirror">台湾高等法院判“共谍”镇小江四年徒刑</a>
-</h2>
-<p>台湾高等法院于周三（4月27日）宣判，前中国大陆解放军军官镇小江利诱台湾政界及军界人士收买台军战机资料，被判监禁四年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_hongkong_mingpao_column" target="bbc-mirror">香港《明报》连续第四天有专栏“开天窗”抗议　</a>
-</h2>
-<p>香港《明报》前执行总编辑姜国元（笔名安裕）上周三被辞退，连续第四天有专栏作者“开天窗”抗议《明报》管理层决定。中国官媒《环球时报》发表社评，称专栏连续“开天窗”一事为“政治天窗”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
