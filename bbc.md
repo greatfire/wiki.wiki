@@ -87,7 +87,7 @@
 </h2>
 <p>巴布亚新几内亚总理彼得·奥尼尔周三（27日）宣布，即将关闭澳大利亚用来扣留寻求庇护者的扣留营。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_venezuela_energy_crisis" target="bbc-mirror">委内瑞拉能源缺　减省公务图节能</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>《金融时报》周三（4月27日）刊登报道称：对一个专制政府来说，在收紧控制互联网需要找人帮忙时，还有谁能好得过中国的'防火墙'设计师呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_tibet_lobsangsangay" target="bbc-mirror">洛桑桑盖当选连任西藏流亡政府总理</a>
 </h2>
