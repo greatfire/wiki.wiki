@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdUd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">预防马路“吃人” 没有英雄警察怎么办？</a>
 </h2>
@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdTy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">流亡藏人选举洛桑森格连任司政</a>
 </h2>
