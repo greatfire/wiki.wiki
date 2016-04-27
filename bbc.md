@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普讲演抨击奥巴马外交政策</a>
+</h2>
+<p>美国共和党总统参选人特朗普在首都华盛顿发表讲话，强烈抨击现任总统奥巴马的外交政策，指责他使美国变得更加虚弱。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_germany_bnd" target="bbc-mirror">德国联邦情报局负责人将提前离任</a>
 </h2>
 <p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>巴布亚新几内亚总理彼得·奥尼尔周三（27日）宣布，即将关闭澳大利亚用来扣留寻求庇护者的扣留营。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_venezuela_energy_crisis" target="bbc-mirror">委内瑞拉能源缺　减省公务图节能</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/04/160427_china_rural_children_junk_food" target="bbc-mirror">研究：中国农村儿童“吃更多垃圾食品而肥胖”</a>
 </h2>
 <p>医学研究人员警告说，随着中国农村儿童摄入西式含高糖和碳水化合物的食品越来越多，农村儿童的肥胖症也日益严重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_apple_result_greater_china" target="bbc-mirror">库克：香港表现欠佳致苹果大中华盈利猛跌</a>
-</h2>
-<p>美国苹果公司盈利自2003年以来首次下跌，其中，总裁库克指出，香港表现欠佳导致了大中华区利润骤降。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
