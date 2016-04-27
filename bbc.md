@@ -63,7 +63,7 @@
 </h2>
 <p>美国参议院军事委员会通过总统奥巴马提名空军上将洛丽·罗宾逊出任美军北方司令部指挥官，成为美军战区司令部的首名女司令。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160426_cambodia_elephant_tourism" target="bbc-mirror">柬埔寨大象暴毙 公众联署要求禁止骑象</a>
 </h2>
