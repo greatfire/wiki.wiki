@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普：美国让中国占了便宜</a>
+</h2>
+<p>
+<p>
+<span lang="ZH">（德国之声中文网）美国共和党总统参选人特朗普周三在华盛顿发表电视讲话时表示，若当选总统，他将实施“美国优先”的政策，并让欧盟和亚洲盟国为各自的防务承担更多财政重担，否则上述地区将必须自行肩负起防务责任。</span></p>
+
+<p>
+<span lang="ZH">特朗普在谈话时称美国过去的外交政策“完全是场灾难”。他还批评奥巴马让中国占了美国的便宜，而且无力击溃恐怖组织“伊斯兰国“（IS）。他誓言要为美国的外交政策“除锈”，并寻求与中国和俄罗斯建立更良好的关系。他批评美国在中东的活动以及对华贸易赤字都是在“重建其他国家，削弱美国国力”。</span></p>
+
+<p>
+<span lang="ZH">此外，特朗普还剑指北约以及日本、韩国等亚洲盟国表示：“我们的盟国没有公平承担责任。”</span></p>
+<p>
+<span lang="ZH">“这些由美国提供防御的国家必须支付防务成本。若不这么做，美国必须作好让这些国家自己防卫自己的准备。”</span></p>
+<p>
+<strong>美五州初选：特朗普、希拉里双双稳前</strong></p>
+<p>
+国五州周二（4月26日）的党内初选投票结束，共和党的特朗普轻松击败对手，在全部5州取得胜利，向共和党总统提名人的头衔又靠近了一步。这名房地产大亨获得了118名可供争取的党代表中大多数代表的支持，也因此有可能在今年7月党代会之前就拿到提名所需的1237张党代表票。</p>
+<p>
+民主党方面，大热门希拉里·克林顿在马里兰、宾夕法尼亚、和特拉华三个州的票数大幅领先，在康涅狄格州取得险胜，仅以51%支持率的微弱优势超过了党内竞争者桑德斯（Bernie Sanders），在罗德岛则败给了这名74岁的参议员。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19216982/19216833" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19216833_401,00.jpg" alt="USA Indiana Vorwahlen Hillary Clinton"></a>
+
+</div> 
+<p>
+法新社指出，因为美国东海岸人口密集，这轮初选拥有大量代表人票。初选结果出炉后，特朗普信心满满地在纽约表示，他认为自己是准候选人（presumptive nominee）并且再次向竞争对手克鲁兹和卡西奇发出呼吁，希望他们放弃选举。特朗普表示，二人已没有机会拿到大多数党代表票。</p>
+<p>
+现在，共和党人把关注的目标转向中西部的印第安纳州。如果克鲁兹在那里不能取得胜利，那么特朗普极有可能拿到绝大多数党代表票，反之，特朗普在7月的党代会前拿到1237张党代表票可能比较困难。</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Thank you, Maryland. <a href="https://t.co/hLFanifqmL">pic.twitter.com/hLFanifqmL</a></p>— Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/725112873714900992">2016年4月27日</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+民主党一边，克林顿与提名所需的2383张党代表票距离已经不远。根据CNN报道，迄今为止，她已达到了2156张党代表票。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IeLK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利收紧避难法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）奥地利议会周三（4月27日）通过的决议还包括，今后该国可以在面临难民潮挑战时宣布进入"紧急状态"。而一旦处于紧急状态，奥地利就可以拒绝避难申请者入境。比如奥地利边境警察可以直接在边界就驳回难民申请，这些避难申请者即使进入奥地利境内，也不能再递交避难申请。</p>
+<p>
+这一"紧急状态"法目前的有效期为6个月，可以延长3次，每次各6个月。此外，奥地利修改的避难法的内容还包括，难民身份可以有期限，比如只限3年。还有，已经获得难民身份的人的家人想前来奥地利团聚也受到限制。经过修改后的奥地利的避难法成了欧盟国家内对难民身份限制最严格的法律之一。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221322/19180592" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19180592_401,00.jpg" alt="Österreich Italien Grenzübergang Brenner" title="奥地利意大利边境通道Brenner"></a>
+<p>奥地利意大利边境通道Brenner</p>
+</div> <p>
+奥地利在野党绿党主席格拉威什尼希（Eva Glawischnig）强烈批评奥地利避难法修改法案，认为这等于是"取消了奥地利法律赋予的避难权"，奥地利的法制原则遭到破坏。联合国难民署（UNHCR）、天主教会也对奥地利收紧避难条件提出抗议。奥地利内务部长索博特卡（Wolfgang Sobotka）则为修改法案辩护说，"奥地利可接收难民的量，是以奥地利公民的承受力为准的。"</p>
+<p>
+奥地利蒂罗尔地区警察长托马克（Helmut Tomac）在同一天还宣布，在奥地利与意大利接壤的布伦纳（Brenner）通道地带，奥方随时有可能增设边检。同属申根国家的奥地利与意大利原本取消了出入境边检。由于所谓的巴尔干路线封闭，来自中东、非洲、亚洲等国的难民申请人无法走陆路进入欧盟，越来越多的人又选择地中海海路冒险前往意大利，希望随后能继续北上前往富有的西北欧国家申请避难。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IeKi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“西藏完全自治的机会渺茫”</a>
 </h2>
 <p>
@@ -762,111 +836,6 @@ iPhone销量下降16%。</p>
 <em>斯特芬·塔尔蒙（Stefan Talmon）是德国波恩大学法律系教授，国际法专家。</em></p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IcsF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察："四二六"社论的污名之旅</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）二十七年前的今天，《人民日报》发表了著名的"四二六"社论。和往年一样，今天一大早，它就偷偷地出现在中国各类社交媒体空间。一方面，在中国直接讨论这篇社论的机会越来越少；另一方面，几乎所有为"六四"镇压所作的辩护，都以它作为基调，也就是"不坚决地制止这场动乱，将国无宁日"，就不会有今天的经济发展。</p>
-<p>
-这篇社论是"六四"运动的一个关键点。时任中共总书记赵紫阳在回忆录中也认为，"四二六"社论激化了学生和政府之间的矛盾。而且，如此激化矛盾乃是时任国务院总理李鹏故意为之。他趁赵紫阳访问朝鲜之机，将时局对邓小平作了夸大其词的汇报，并根据邓小平的内部讲话，让人写出了这篇社论"。这篇社论引发了次日规模空前的"四二七"大游行，并将学生运动变为全社会参与的民主运动，一步步导致了军队戒严、学生绝食和武力镇压的悲剧性结局。</p>
-<p>
-这篇短短的千字文，是如何完成这个"重大的历史使命"的？从媒体专业的角度看，很少有人注意到的一点就是，它成功地实现了污名化运动的议程设置和舆论引导。</p>
-<p>
-议程设置是指大众媒体通过提供信息及安排相关议题来有效地左右人们关注的事实及其先后。该理论认为，大众传播可能无法影响人们怎么想，却可以影响人们想什么。在中共宣传体系里，议程设置演变为舆论引导（public opinion guidance）。舆论引导不一样的地方是，它不仅决定人们想什么，而且要求人们怎么想。</p>
-<p>
-<strong>污名化议程困扰运动主要诉求</strong></p>
-<p>
-在中国，抗议活动不叫言论自由或者表达权利。"六四"运动组织者也根据中共党史中的定义，把它称作爱国主义行动。在那些教科书中，中共组织的抗议国民党政府的行为，无论多么阴谋和暴力都是爱国主义。</p>
-<p>
-爱国主义宣传是一个很大的坑。正是根据它的逻辑， "四二六"社论 标题"必须旗帜鲜明地反对动乱"才有那么大的震慑力。社论称，"有极少数别有用心的人"利用学生制造混乱，"全党和全国人民都要充分认识这场斗争的严重性，团结起来，旗帜鲜明地反对动乱"。</p>
-<p>
-这篇社论大概是历史上最成功的污名之作，给参加运动的人造成了极大的心理压力，成为至今都不能解脱的魔咒。"动乱"之论一出，运动前期"反腐败"、"新闻自由"、"政治民主"等政治口号纷纷让路，要求摘去"动乱"帽子、戴上"爱国"桂冠，成为运动后期的主要诉求。</p>
-<p>
-正如学生领袖王丹所说，"1989年当时，学生发动绝食相应提出两条件：一是跟政府对话；二是修改《人民日报》四二六社论"。其实第一个诉求，也就是要求对话，很大程度上也是要求政府承认学生上街是爱国行为。</p>
-<p>
-一个运动以要求抗议对象承认运动的正当性为主要诉求，在当时的历史条件下，有着令人同情的理由。但是，拉开一点距离看，不得不说，这有点怪异，等于它被污名者的议题设置牵着鼻子走了。这几乎决定了运动策略的困境。</p>
-<p>
-从今天的政治局势看，当年学生运动提出的"反腐败"、"新闻自由"、"政治民主"等诉求，都具有特别宝贵的前瞻性。"四二六"社论之后，学生们坚持抗争，社会各阶层全面参与，成为改变全球冷战格局的苏联东欧巨变的先驱。</p>
-<p>
-遗憾的是，这些价值未能被全世界充分认识。与此同时，"四二六"社论的污名化议程设置从未止步，它装备了中国年轻一代的头脑，并向全世界扩张。</p>
-<p>
-长平是中国资深媒体人、时事评论作家，现居德国。</p>
-<p>
-关键词：六四，四二六社论，议程设置，污名化，抗议，反腐败，新闻自由，政治民主</p>
-<p>
-德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Icl9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《境外NGO管理法》草案 部分条款有所调整</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)根据这份草案，中国公安部门将拥有对被怀疑的境外非政府组织(NGO)进行约谈负责人、停止活动、列入黑名单这三项权力。新华社报道中称，三审稿中新增加的这三项权力，主要针对的是"危害国家安全、颠覆国家政权、分裂国家"等情形。</p>
-<p>
-这部《境外非政府组织管理法》自从两年前浮出水面以来，一直充满着争议。去年，该法律草案第二次审议期间，欧美国家的政府、商业、学术机构纷纷表达了忧虑，认为该法案一旦获通过，将极大地限制外国NGO在华的运作，进而阻碍NGO领域的国际交流，损害中国公民社会的发展。</p>
-<p>
-目前，在华运作的境外NGO或境外资助的中国本土NGO有上千家，业务领域既包括体育、动物保护等领域，也涵盖人权、法治等敏感议题。许多境外NGO选择与中国的学术、社会机构进行合作，由此也游走在法律的灰色地带；这也给中国当局打击境外NGO留下了口实。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19215235/18990912" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990912_404,00.jpg" alt="China nimmt schwedischen Menschenrechtsaktivisten fest - Peter Dahlin" title="瑞典公民达林今年1月被控危害国家安全，遭驱逐出境"></a>
-<p>瑞典公民达林今年1月被控危害国家安全，遭驱逐出境</p>
-</div> <p>
-就在今年1月，为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的瑞典公民达林(Peter Dahlin)被中国当局指控"危害国家安全"，在被拘押三个星期后遭驱逐出境。中国官方媒体称，"中国维权紧急援助组"长期接受"某外国非政府组织等7家境外机构的巨额资助，……在中国资助和培训无照'律师'、少数访民，利用他们搜集各类负面情况，加以歪曲、扩大甚至凭空捏造，向境外提供所谓'中国人权报告'"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%BE%BE%E6%9E%97%E8%BF%94%E5%9B%9E%E5%AE%B6%E4%B9%A1/a-19006123" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典维权人士达林返回家乡</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>他是在中国严厉打压维权律师的行动中被捕的第一个外国人。这位瑞典人的遭遇引起了国际上的抗议。现在，他已经重获自由，返回家乡。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%83%E5%A4%96ngo%E7%AE%A1%E7%90%86%E6%B3%95%E7%89%B5%E5%8A%A8%E5%9B%BD%E9%99%85%E7%A5%9E%E7%BB%8F/a-18495418" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“境外NGO管理法”牵动国际神经</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>6月4日是中国全国人大上月公布的《境外非政府组织管理法（草案）》公开征求意见的截止日。一些西方组织和机构正在请求中国软化、甚至敦促取消制定这一饱受争议的法律。 (04.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%96%E5%9B%BDngo%E5%9C%A8%E5%8D%8E%E5%BC%80%E8%AE%BE%E5%88%86%E6%94%AF-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%A7%B0%E6%94%BE%E5%AE%BD%E7%A6%81%E4%BB%A4/a-18405752" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外国NGO在华开设分支 中国人大称放宽禁令</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国人大称，对境外非政府组织管理法草案的二审稿将“放宽限制”。二审稿还规定对危害中国国家安全的境外非政府组织“依法严格管理”。 (24.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>部分条款有所放宽</b></p>
-<p>
-据新华社报道，本周人大常委会正在进行审议的三审草案，与二审草案相比，除了增加了公安部门的三项权力以外，还部分放宽了对境外NGO的规定。比如，境内外学校、医院等机构之间的正常学术交流不再纳入《境外NGO法》的适用范围；原先在二审稿中对境外NGO设立代表机构、驻在期限、招募志愿者和聘用工作人员的"限制"内容，在三审稿中则被删除。新华社称，这将为"合法、友好的境外非政府组织" 在我国境内开展活动提供更多便利。</p>
-<p>
-而针对境外非政府组织在我国境内活动的资金来源、收付及账户管理，三审稿则作出严格规定，要求相关财务会计报告须经审计，并向社会公开。</p>
-<p>
-此外，二审稿草案中，"境外非政府组织不得在中国境内发展或者变相发展会员"之条款依然在三审稿中保留，但是新增了一例外条款："国务院另有规定的除外。"新华社解释说，这是考虑到"我国有不少专家、学者都是境外科技类非政府组织的会员，国家也鼓励我国科学家加入有影响力的国际科技类组织，并担任职务"。</p>
-<p>
-按照全国人大常委会以往的工作惯例，这部法律草案第三次审议之后，极有可能在本周内进行表决。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
