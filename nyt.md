@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160428/c28northkorea/" target="nyt-mirror">朝鲜将召开36年来首次党代会</a>
+</h2>
+<p>朝鲜宣布下周召开劳动党代表大会，这是该党自1980年以来的第一次党代会，分析人士认为，金正恩很可能利用这次大会巩固自己的领导地位。                Franck Robichon/European Pressphoto Agency                位于朝鲜首都平壤的一座纪念雕塑，纪念朝鲜劳动党的成立。                韩国首尔——朝鲜周三表示，将于下周召开劳动党第七次代表大会，劳动党是朝鲜的执政党。这将是该国三十多年来最大的一次政治大会，大会很可能成为国家领导人金正恩巩固自己权威的平台。劳动党中央政治局常委会宣布，将于下周五召开代表大会，并表示，劳动...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/cc28macfarquhar2/" target="nyt-mirror">哈佛文革专家评当年毛主席与今日习主席（下）</a>
 </h2>
 <p>今日中国对文革最大的误解有哪些？学术界关于文革的突破性研究又有哪些？85岁的中国历史学家马若德在访谈中阐述了文革对当今中国社会与政治的影响。                Associated Press                1967年2月10日，在北京游行的红卫兵。他们抬着一幅毛泽东像，还举着显示他们属于哪些学联的旗帜。                                    Michael Forsythe/The New York Times                    马若德                    哈佛文革专家马若德谈毛时代与习时代（上...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/c28uighur/" target="nyt-mirror">维族学者狱中获得国际人权大奖提名</a>
 </h2>
 <p>因民族分裂罪名被中国判处无期徒刑的维族学者伊力哈木成为马丁·恩纳尔斯人权捍卫者奖今年的三名最终候选人之一。该人权组织赞扬了伊力哈木为民族对话作出的努力。                Andy Wong/Associated Press                2013年2月，维族学者伊力哈木在北京的家中。                日内瓦——一位因分裂国家罪在中国监狱服无期徒刑的知名维吾尔学者，周三被一项著名的人权奖评选为最终候选人之一，理由是他试图在中国动乱的新疆地区促进对话。总部设在瑞士的马丁·恩纳尔斯基金会(Martin Ennals Foundation)，将学者伊力哈木·...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160427/c27primaries/" target="nyt-mirror">美大选初选：特朗普横扫五州，希拉里扩大优势</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/c26china/" target="nyt-mirror">中国施压，印度撤销维吾尔活动人士签证</a>
 </h2>
 <p>艾沙原计划前往印度会见达赖喇嘛，印度本已初步批准其签证。中国对此震并怒予以公开谴责后，他的签证被撤销。艾沙是一名主张新疆自决的活动人士，被中国列为恐怖分子。                    Yoshikazu Tsuno/Agence France-Presse — Getty Images                    多力坤·艾沙是世界维吾尔代表大会的一名领导者。                     北京——周一，一位知名民主人士表示，在中国政府敦促印度官员撤销自己的签证之后，他前往印度会见达赖喇嘛的行程受到阻碍。这名活动人士名为多力坤·艾沙(Dolkun Isa)，原定...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20160426/c26trade/" target="nyt-mirror">来自中国的贸易冲击让美国选民左右转</a>
-</h2>
-<p>研究显示，美国严重的政治割裂很大程度上是因为全球化的进程让制造业的工作岗位锐减，中国是主要竞争者之一。面临着经济压力，选民最简单的办法是归罪于他人，寻求简单化。                Joe Buglewicz for The New York Times                阿拉巴马州考特兰的造纸厂，在2014年被关闭，导致当地经济损失了1000多个就业岗位。                阿拉巴马州考特兰——这是一个荒凉的南方小镇，近年来，由于产自亚洲的进口商品大量涌入，镇上原本喧嚣忙碌的工厂受到了重创。43岁的小镇居民朗达·休斯(Rhonda Hughes)是唐纳德·特...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
