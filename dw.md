@@ -84,7 +84,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Icl9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人大批准《境外NGO管理法》</a>
 </h2>
@@ -149,7 +149,7 @@ rechts
 此外，二审稿草案中，"境外非政府组织不得在中国境内发展或者变相发展会员"之条款依然在三审稿中保留，但是新增了一例外条款："国务院另有规定的除外。"新华社解释说，这是考虑到"我国有不少专家、学者都是境外科技类非政府组织的会员，国家也鼓励我国科学家加入有影响力的国际科技类组织，并担任职务"。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IePo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告：全球媒体自由降至12年最低</a>
 </h2>
