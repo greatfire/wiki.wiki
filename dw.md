@@ -139,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdmI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“一个智商好比烟灰缸的小笨蛋”</a>
 </h2>
@@ -284,7 +284,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdZs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局长易人</a>
 </h2>
@@ -312,7 +312,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdUd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">预防马路“吃人” 没有英雄警察怎么办？</a>
 </h2>
