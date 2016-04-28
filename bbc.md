@@ -51,7 +51,7 @@
 </h2>
 <p>奥林匹克圣火在距离里约奥运开幕还有100天时移交给巴西组织方，火炬将于下周抵达巴西。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_china_aiib" target="bbc-mirror">美国：亚投行可起到“建设性补充作用”</a>
 </h2>
