@@ -58,7 +58,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IePp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国决不允许朝鲜半岛生战生乱”</a>
 </h2>
@@ -109,7 +109,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普：美国让中国占了便宜</a>
 </h2>
@@ -782,7 +782,7 @@ iPhone销量下降16%。</p>
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Id7z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卢森堡避税泄密案：“合法未必合理”</a>
 </h2>
