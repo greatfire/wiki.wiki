@@ -21,7 +21,7 @@
 </h2>
 <p>美国国家安全委员会发言人普莱斯表示，“这项法律将进一步收紧中国公民社会的空间，限制美中两国个人和团体的接触。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_vietnam_us_weapons" target="bbc-mirror">美国政府支持取消对越南武器出口限制</a>
 </h2>
@@ -40,6 +40,12 @@
 <p>大众汽车说，他们目前将暂时保留高层管理人员奖金的一部分，但是可能会在晚一些时候再发放。</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_talk_to_li-yundi" target="bbc-mirror">对话李云迪：专注与传承</a>
+</h2>
+<p>中国著名钢琴家李云迪在伦敦皇家节日大厅的《肖邦传奇》演奏会受到各界一致好评。他为什么会选择肖邦为主攻方向？ 希望此文为您提供答案。</p>
+<p>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_lego_admits_aiweiwei_mistake" target="bbc-mirror">乐高承认在艾未未风波中犯了“错误”</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>非洲东部国家公民被用作“毒驴”走私毒品到香港后被捕判刑数字近来有所增加，BBC记者了解情况。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_syria_hospital" target="bbc-mirror">叙利亚内战：无国界医师组织支援医院遇袭</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>不请自来的导游女郎文质彬彬、温文尔雅。说到“党”，却用了句全球通用的糙话。一不留神走嘴了、还是心里确实明白？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160428_press_review_koreas_china" target="bbc-mirror">英媒：中国绝不允许朝鲜半岛生战生乱</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_hna_carlson_hotels_acquisition" target="bbc-mirror">中国海航集团将收购卡尔森酒店集团</a>
 </h2>
 <p>中国跨国大型企业海航集团（HNA Group）旗下公司将收购美国卡尔森酒店集团（Carlson Hotels），这是海航近三个月来的第三宗海外并购。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_bbc_identity_poll" target="bbc-mirror">BBC身份调查：“世界公民”认同感上升</a>
-</h2>
-<p>BBC国际台的一项调查结果显示，越来越多的人认为自己是“世界公民”，而非某个国家的公民。其中，有71%的中国受访者认为自己是“世界公民”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
