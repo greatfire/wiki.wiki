@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_royal_mail_cat" target="bbc-mirror">英国猫咪张牙舞爪 邮递员拒绝送邮件</a>
+</h2>
+<p>皇家邮政引述邮递员的报告说，每当邮递员从投信口推入信件的时候，桑普森夫妇豢养的猫咪就会立即抢走信件，让邮递员的手指处于受伤的危险之中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_spain_roman_coins" target="bbc-mirror">西班牙南部惊现600公斤古罗马铜币</a>
 </h2>
 <p>在西班牙工人在该国南部维修地下管道时发现了19个古罗马土罐，里面有超过600公斤的公元4世纪的铜币。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>慈善组织“无国界医师”说，一间该组织在叙利亚城市阿勒颇所支援的医院受到空袭，造成众多死伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
 </h2>
 <p>新法律的详细条文还未有公布，但是根据过去发表的草稿，非政府组织将需要受到警方的监管，并且要申报资金来源。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160428_fooc_china_girl_guides" target="bbc-mirror">记者来鸿：奇人雷语--中国导游小姑娘</a>
-</h2>
-<p>不请自来的导游女郎文质彬彬、温文尔雅。说到“党”，却用了句全球通用的糙话。一不留神走嘴了、还是心里确实明白？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
