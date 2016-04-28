@@ -56,7 +56,7 @@
 </h2>
 <p>几大科技巨头近期发布的财报均令人失望，但Facebook凭借移动端营收业绩拔群，第一季度利润增至15亿美元。扎克伯格称将聚焦10年计划，让所有人“分享任何东西”。                Stephen Lam/Reuters                Facebook首席执行官马克·扎克伯格本月在旧金山召开的本公司开发者大会上。                旧金山——对于大多数科技企业来说，本次的季度财报成为了一个适者生存的游戏。从这个角度来看，Facebook可能会比其他公司生存得更久远。Facebook周三公布，其第一季度销售额比去年同期上涨了52%，达53亿美元，利润增至1...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润猛增2倍</a>
 </h2>
