@@ -38,13 +38,13 @@
 </h2>
 <p>今日中国对文革最大的误解有哪些？学术界关于文革的突破性研究又有哪些？85岁的中国历史学家马若德在访谈中阐述了文革对当今中国社会与政治的影响。                Associated Press                1967年2月10日，在北京游行的红卫兵。他们抬着一幅毛泽东像，还举着显示他们属于哪些学联的旗帜。                                    Michael Forsythe/The New York Times                    马若德                    哈佛文革专家马若德谈毛时代与习时代（上...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/c28uighur/" target="nyt-mirror">维族学者狱中获得国际人权大奖提名</a>
 </h2>
 <p>因民族分裂罪名被中国判处无期徒刑的维族学者伊力哈木成为马丁·恩纳尔斯人权捍卫者奖今年的三名最终候选人之一。该人权组织赞扬了伊力哈木为民族对话作出的努力。                Andy Wong/Associated Press                2013年2月，维族学者伊力哈木在北京的家中。                日内瓦——一位因分裂国家罪在中国监狱服无期徒刑的知名维吾尔学者，周三被一项著名的人权奖评选为最终候选人之一，理由是他试图在中国动乱的新疆地区促进对话。总部设在瑞士的马丁·恩纳尔斯基金会(Martin Ennals Foundation)，将学者伊力哈木·...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160427/c27primaries/" target="nyt-mirror">美大选初选：特朗普横扫五州，希拉里扩大优势</a>
 </h2>
