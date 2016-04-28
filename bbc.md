@@ -27,7 +27,7 @@
 </h2>
 <p>美国国家安全委员会发言人普莱斯表示，“这项法律将进一步收紧中国公民社会的空间，限制美中两国个人和团体的接触。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_vietnam_us_weapons" target="bbc-mirror">美国政府支持取消对越南武器出口限制</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国著名钢琴家李云迪在伦敦皇家节日大厅的《肖邦传奇》演奏会受到各界一致好评。他为什么会选择肖邦为主攻方向？ 希望此文为您提供答案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_lego_admits_aiweiwei_mistake" target="bbc-mirror">乐高承认在艾未未风波中犯了“错误”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>非洲东部国家公民被用作“毒驴”走私毒品到香港后被捕判刑数字近来有所增加，BBC记者了解情况。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_syria_hospital" target="bbc-mirror">叙利亚内战：无国界医师组织支援医院遇袭</a>
 </h2>
