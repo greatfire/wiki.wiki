@@ -39,13 +39,13 @@
 </h2>
 <p>美国国会数位共和党议员指出，美军在南海人工岛礁12海里范围内开展的“航行自由”行动应该成为常规行动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_indonesia_us_china" target="bbc-mirror">印尼将利用微型卫星监视非法捕捞渔船</a>
 </h2>
 <p>印尼政府和美国Spire Global公司签署协议，印尼将使用这家公司的微型卫星提供的数据，确定在自己水域内非法捕鱼的渔船位置。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普讲演抨击奥巴马外交政策</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，台湾河静省的台塑河静钢铁厂被怀疑排放废水，造成生态灾难，影响渔民和相关行业人员生计。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160427_vid_china_golf_li_haotong" target="bbc-mirror">视频：中国高尔夫球手李昊桐希望进军里约</a>
 </h2>
