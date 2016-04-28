@@ -75,7 +75,7 @@
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，台湾河静省的台塑河静钢铁厂被怀疑排放废水，造成生态灾难，影响渔民和相关行业人员生计。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160427_vid_china_golf_li_haotong" target="bbc-mirror">视频：中国高尔夫球手李昊桐希望进军里约</a>
 </h2>
