@@ -21,19 +21,19 @@
 </h2>
 <p>美国人权组织“自由之家”公布报告，指出全球新闻自由在2015年度跌至12年来新低。香港铜锣湾书店员工失踪及中国加强媒体监管力度也在报告中被提及。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_us_copyright_piracy_china" target="bbc-mirror">美国继续将中国列入知识产权保护“优先观察名单”</a>
 </h2>
 <p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_china_aiib" target="bbc-mirror">美国：亚投行可起到“建设性补充作用”</a>
 </h2>
 <p>美国财政部国际办公室主任希茨发表谈话说，美国财政部首先需要看到亚投行积极的运作记录，然后才能考虑投资问题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_panama_papers_go_public" target="bbc-mirror">国际调查记者联盟：巴拿马文件5月9日公开</a>
 </h2>
