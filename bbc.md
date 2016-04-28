@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160428_volkswagen_bosses_pay" target="bbc-mirror">大众汽车亏损严重但高层仍拿高额薪金</a>
+</h2>
+<p>大众汽车说，他们目前将暂时保留高层管理人员奖金的一部分，但是可能会在晚一些时候再发放。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_lego_admits_aiweiwei_mistake" target="bbc-mirror">乐高承认在艾未未风波中犯了“错误”</a>
 </h2>
 <p>丹麦玩具制造商乐高公司承认，去年他们拒绝了中国艺术家艾未未购买乐高积木产品这一决定是一个“错误”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在美国的“自由之家”称香港只有部分新闻自由，但是最近香港出现一系列危及言论自由的事件令新闻自由和记者安全再次成为热门话题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_tw_wen-jiabao_statue" target="bbc-mirror">中国前总理温家宝台湾立铜像一天就拆除</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_key_facts" target="bbc-mirror">里约2016：倒数百日你需要知道的事</a>
 </h2>
 <p>谁会出现在里约？谁会成为社交网络大红人？还有多少条死鱼须从水里捞走？BBC一览里约奥运会倒数100日内的重点信息。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_us_copyright_piracy_china" target="bbc-mirror">美国继续将中国列入知识产权保护“优先观察名单”</a>
-</h2>
-<p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
