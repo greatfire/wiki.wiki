@@ -39,7 +39,7 @@
 </h2>
 <p>韩国表示，朝鲜一天两次试射中程弹道导弹，结果都失败，联合国秘书长发言人杜加里克表示，朝鲜此举令人不安，敦促平壤停止进一步挑衅。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160428_volkswagen_bosses_pay" target="bbc-mirror">大众汽车亏损严重但高层仍拿高额薪金</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>BBC欲将中文服务的主体从伦敦搬迁香港的计划引起关注争论。BBC编辑方针及记者的安全、否能绕开中国政府封堵是争论焦点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
 </h2>
