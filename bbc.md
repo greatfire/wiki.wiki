@@ -21,13 +21,13 @@
 </h2>
 <p>非洲东部国家公民被用作“毒驴”走私毒品到香港后被捕判刑数字近来有所增加，BBC记者了解情况。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_syria_hospital" target="bbc-mirror">叙利亚内战：无国界医师组织支援医院遇袭</a>
 </h2>
 <p>慈善组织“无国界医师”说，一间该组织在叙利亚城市阿勒颇所支援的医院受到空袭，造成众多死伤。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>路透社周四（4月28日）报道中国国家主席习近平对朝鲜半岛局势讲话，“一旦发生这样的情况对谁都没有好处”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_hna_carlson_hotels_acquisition" target="bbc-mirror">中国海航集团将收购卡尔森酒店集团</a>
 </h2>
@@ -93,19 +93,19 @@
 </h2>
 <p>美国人权组织“自由之家”公布报告，指出全球新闻自由在2015年度跌至12年来新低。香港铜锣湾书店员工失踪及中国加强媒体监管力度也在报告中被提及。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_key_facts" target="bbc-mirror">里约2016：倒数百日你需要知道的事</a>
 </h2>
 <p>谁会出现在里约？谁会成为社交网络大红人？还有多少条死鱼须从水里捞走？BBC一览里约奥运会倒数100日内的重点信息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_us_copyright_piracy_china" target="bbc-mirror">美国继续将中国列入知识产权保护“优先观察名单”</a>
 </h2>
 <p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_flame" target="bbc-mirror">里约2016：奥运圣火在雅典移交巴西</a>
 </h2>
