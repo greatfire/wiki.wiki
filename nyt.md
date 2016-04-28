@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润猛增2倍</a>
+</h2>
+<p>几大科技巨头近期发布的财报均令人失望，但Facebook凭借移动端营收业绩拔群，第一季度利润增至15亿美元。扎克伯格称将聚焦10年计划，让所有人“分享任何东西”。                Stephen Lam/Reuters                Facebook首席执行官马克·扎克伯格本月在旧金山召开的本公司开发者大会上。                旧金山——对于大多数科技企业来说，本次的季度财报成为了一个适者生存的游戏。从这个角度来看，Facebook可能会比其他公司生存得更久远。Facebook周三公布，其第一季度销售额比去年同期上涨了52%，达53亿美元，利润增至1...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160428/c28press/" target="nyt-mirror">全球新闻自由度创12年来最低，香港情况恶化</a>
 </h2>
 <p>自由之家发布的报告称，对新闻媒体从业人员的袭击正在从传统的危险地区向欧洲等地扩散。中国对金融制度和污染信息的审查加强，对媒体的恐吓延伸到了香港。一家著名的民主倡导团体在周三发布的年度报告中称，因为政治、犯罪和激进力量试图打压或控制新闻媒体，世界各地的新闻自由在2015年受到重创，达到12年来的最低水平。统计数据和传闻显示，对新闻媒体从业人员的袭击正在从中东、北美、南亚和拉美的部分地区等传统危险地带向外扩散。这些证据得到了自由之家(Freedom House)发布的这份报告的支持。“媒体自由度下滑的现象不仅发生在专制社会，欧洲也未能幸免，”自由之家《新闻自由》(Freedom of the Pr...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160428/c28tibet/" target="nyt-mirror">藏人流亡政府现任政治领袖获连任</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160426/c26beijing/" target="nyt-mirror">中国再次审议境外NGO管理法草案，有望通过</a>
 </h2>
 <p>该法案前两版草案曾引发广泛批评。新华社报道称，正在审议的第三版放宽了部分限制，明确了哪些组织会受到该法规监管；但要求披露财务细节，并赋予警方更多监管权力。                Greg Baker/Associated Press                2009年，绿色和平组织在北京永定门投影的一条标语。一项已提交审议的法律将把境外组织置于警方监管之下。                北京——中国官方新闻社周一报道，中国距离一项新的立法越来越近，该法将严格控制数以千计的在华境外非政府组织。报道称，官员们有望快速通过该法案目前的版本，使之成为最终版本。 外国政府和非政府机构曾对...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20160426/tc26gorillas/" target="nyt-mirror">濒临灭绝的格劳尔大猩猩（英文）</a>
-</h2>
-<p>格劳尔大猩猩是世界上个头最大的灵长类动物。过去20年中，它们的数量减少了77%，目前仅存不到3800只。战争和非法捕猎带来巨大威胁。（中文网欢迎读者试译本文。）                Christophe Courteau/NPL, via Minden Pictures                刚果民主共和国境内的猩猩。                                    Frans Lanting/National Geographic Creative                    东非低地大猩猩的数量在20年中减少了77%，现在降至3800只以下...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
