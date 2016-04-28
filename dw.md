@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IeVx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普要让“美国优先”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国共和党总统参选人特朗普周三在华盛顿发表电视讲话时表示，若当选总统，他将实施"美国优先"的政策，并让欧盟和亚洲盟国为各自的防务承担更多财政重担，否则上述地区将必须自行肩负起防务责任。</p>
+<p>
+他承诺将撕毁某些贸易协定，改造北约以打击移民和"极端伊斯兰教"，始终将美国的利益置于所有其他因素之上。"美国优先，将是我领导的政府的核心和首要议题"，特朗普说。"美国优先"（America first）最初是二战前所谓"孤立主义者"反对美国加入世界大战时提出的口号。 </p>
+<p>
+特朗普称美国目前的外交政策是"一场彻头彻尾的灾难"，"让其他国家获得重建，却削弱了我们自己"，他认为中东和解进程和美国对中国的贸易逆差都是前任的败笔。</p>
+<p>
+他还指出，包括北约以及日本和韩国等亚洲盟友享受美国提供的安全保障的惠及，但"我们的盟国并不为自己公平买单"。"这些受到我们保护的国家必须为此承担费用。否则的话，美国就要让这些国家自己来保护自己。" </p>
+<p>
+<b>以色列怎么办？</b> </p>
+<p>
+但于与此矛盾的是，特朗普在攻击奥巴马的中东政策时，又指责后者背弃长期的盟友以色列转而接近伊朗。"我们和最老的朋友挑起争端，现在人家开始到别处寻求帮助。这不是一件好事。" </p>
+<p>
+特朗普十分明确地指出美国面临的最大威胁："制止极端伊斯兰教的扩散必须成为美国--事实上是整个世界--对外政策的一个主要目标。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221981/18321902" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18321902_401,00.jpg" alt="Washington Barack Obama Benjamin Netanjahu" title="美国背弃了以色列？"></a>
+<p>美国背弃了以色列？</p>
+</div> <p>
+特朗普的此次讲话被认为是他在共和党内部竞争中争取党内传统势力支持的一次机会。美国国务院前顾问、华盛顿研究院学者波洛克（David Pollock）对法新社表示，此次讲话似乎是将特朗普原有的议题作了更温和和机智的包装，但对许多问题他还是没有给出答案。</p>
+<p>
+<b>与中国、俄罗斯重建关系</b></p>
+<p>
+布鲁金斯研究院国际秩序和战略项目的主任莱特（Tom Wright）则表示，特朗普与共和党主流意见还相差甚远。不过这次讲话可能为共和党内部分人士，即那些不属于外交政策圈子，又一心相信特朗普能在今年11月的大选前拿出有说服力的外交政策的人士提供了一种心理安慰。</p>
+<p>
+莱特指出特朗普的一些主张自相矛盾。"他说他希望成为一个可靠的盟友，要关注美国的利益，可美国同时又要发挥其作用，然后他又说如果盟国不为其防卫承担大部分支出，美国就该一走了之。"</p>
+<p>
+莱特认为特朗普还是无法得到共和党内传统外交政策势力的认可，"很多人会担心他将与美国的竞争对手达成什么交易"。因为特朗普没有提及乌克兰危机，还暗示他可以同俄罗斯谈判某种新的双边关系。此外他在谈及中国的时候，仅将其视为经济上的，而非地缘政治的挑战。 </p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IeVg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">节节败退，克鲁兹邀前惠普女CEO做搭档</a>
 </h2>
 <p>
@@ -851,40 +891,6 @@ iPhone销量下降16%。</p>
 钢铁市场情报（Steel Market Intelligence）的分析师阿普勒鲍姆（Michelle Applebaum）指出，甚至在ITC做出裁决之前，中国出口商可能就会因为担心实施追溯性措施而主动削减出口。</p>
 <p>
 面对来自各方的投诉，中国政府辩护称，已采取足够的措施减少钢铁过剩产能，并认为全球性产能过剩和需求疲弱是该行业疲软的原因。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美五州初选：特朗普、希拉里双双稳前</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国五州周二（4月26日）的党内初选投票结束，共和党的特朗普轻松击败对手，在全部5州取得胜利，向共和党总统提名人的头衔又靠近了一步。这名房地产大亨获得了118名可供争取的党代表中大多数代表的支持，也因此有可能在今年7月党代会之前就拿到提名所需的1237张党代表票。</p>
-<p>
-民主党方面，大热门希拉里·克林顿在马里兰、宾夕法尼亚、和特拉华三个州的票数大幅领先，在康涅狄格州取得险胜，仅以51%支持率的微弱优势超过了党内竞争者桑德斯（Bernie Sanders），在罗德岛则败给了这名74岁的参议员。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19216982/19216833" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19216833_401,00.jpg" alt="USA Indiana Vorwahlen Hillary Clinton"></a>
-
-</div> <p>
-法新社指出，因为美国东海岸人口密集，这轮初选拥有大量代表人票。初选结果出炉后，特朗普信心满满地在纽约表示，他认为自己是准候选人（presumptive nominee）并且再次向竞争对手克鲁兹和卡西奇发出呼吁，希望他们放弃选举。特朗普表示，二人已没有机会拿到大多数党代表票。</p>
-<p>
-现在，共和党人把关注的目标转向中西部的印第安纳州。如果克鲁兹在那里不能取得胜利，那么特朗普极有可能拿到绝大多数党代表票，反之，特朗普在7月的党代会前拿到1237张党代表票可能比较困难。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Thank you, Maryland. <a href="https://t.co/hLFanifqmL">pic.twitter.com/hLFanifqmL</a></p>— Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/725112873714900992">2016年4月27日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-民主党一边，克林顿与提名所需的2383张党代表票距离已经不远。根据CNN报道，迄今为止，她已达到了2156张党代表票。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
