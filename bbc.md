@@ -27,7 +27,7 @@
 </h2>
 <p>在西班牙工人在该国南部维修地下管道时发现了19个古罗马土罐，里面有超过600公斤的公元4世纪的铜币。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_india_tibet_china_dissident" target="bbc-mirror">印度撤销中国异议人士吕京花赴印签证</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在美国的“自由之家”称香港只有部分新闻自由，但是最近香港出现一系列危及言论自由的事件令新闻自由和记者安全再次成为热门话题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_tw_wen-jiabao_statue" target="bbc-mirror">中国前总理温家宝台湾立铜像一天就拆除</a>
 </h2>
