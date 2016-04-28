@@ -45,7 +45,7 @@
 </h2>
 <p>大众汽车说，他们目前将暂时保留高层管理人员奖金的一部分，但是可能会在晚一些时候再发放。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_talk_to_li-yundi" target="bbc-mirror">对话李云迪：专注与传承</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>印度尼西亚警方称，他们周日（24日）在印尼中苏拉威西省坡苏县与恐怖分子桑托索领导的武装团体交火中，击毙1名中国维族男子。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_ba" target="bbc-mirror">英国政府调查：未曾有无人机撞客机</a>
 </h2>
