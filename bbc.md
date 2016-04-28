@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_hk_press_freedom" target="bbc-mirror">“自由之家”报告令香港新闻自由再受关注</a>
+</h2>
+<p>在美国的“自由之家”称香港只有部分新闻自由，但是最近香港出现一系列危及言论自由的事件令新闻自由和记者安全再次成为热门话题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_tw_wen-jiabao_statue" target="bbc-mirror">中国前总理温家宝台湾立铜像一天就拆除</a>
 </h2>
 <p>台湾北部城市基隆的墓园，设立了“温家宝铜像”，并称呼“台湾英雄”，立刻引起抗议，铜像一天后就被移走。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>慈善组织“无国界医师”说，一间该组织在叙利亚城市阿勒颇所支援的医院受到空袭，造成众多死伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>路透社周四（4月28日）报道中国国家主席习近平对朝鲜半岛局势讲话，“一旦发生这样的情况对谁都没有好处”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_hna_carlson_hotels_acquisition" target="bbc-mirror">中国海航集团将收购卡尔森酒店集团</a>
 </h2>
@@ -99,19 +105,19 @@
 </h2>
 <p>美国人权组织“自由之家”公布报告，指出全球新闻自由在2015年度跌至12年来新低。香港铜锣湾书店员工失踪及中国加强媒体监管力度也在报告中被提及。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_key_facts" target="bbc-mirror">里约2016：倒数百日你需要知道的事</a>
 </h2>
 <p>谁会出现在里约？谁会成为社交网络大红人？还有多少条死鱼须从水里捞走？BBC一览里约奥运会倒数100日内的重点信息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_us_copyright_piracy_china" target="bbc-mirror">美国继续将中国列入知识产权保护“优先观察名单”</a>
 </h2>
 <p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_flame" target="bbc-mirror">里约2016：奥运圣火在雅典移交巴西</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_panama_papers_go_public" target="bbc-mirror">国际调查记者联盟：巴拿马文件5月9日公开</a>
 </h2>
 <p>国际调查记者联盟表示，这个资料库将包括设在“由香港到美国内华达州”等21个避税天堂的20多万份秘密公司、信讬和基金相关资料。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_boy_shooting" target="bbc-mirror">美国枪支泛滥 两岁男童开枪误杀母亲</a>
-</h2>
-<p>美国威斯康星州最大城市密尔沃基一名妇女遭自己两岁的儿子枪击身亡，成为美国类似事故中的最新一起。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
