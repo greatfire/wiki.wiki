@@ -75,7 +75,7 @@
 </h2>
 <p>新法律的详细条文还未有公布，但是根据过去发表的草稿，非政府组织将需要受到警方的监管，并且要申报资金来源。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160428_fooc_china_girl_guides" target="bbc-mirror">记者来鸿：奇人雷语--中国导游小姑娘</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>BBC国际台的一项调查结果显示，越来越多的人认为自己是“世界公民”，而非某个国家的公民。其中，有71%的中国受访者认为自己是“世界公民”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_hongkong_andrei_chang_kanwa" target="bbc-mirror">汉和杂志主编平可夫：铜锣湾书店事件令我决定离开香港</a>
 </h2>

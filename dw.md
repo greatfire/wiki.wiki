@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ien6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜疑似导弹试验以失败告终</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）朝鲜周四进行的一次中程导弹试验，疑似在升空瞬间以失败告终。韩国国防部称，这已经是过去几周内，朝鲜第二次试射导弹失败。</p>
+<p>
+本次试射导弹失败的时机非常敏感，因为下周朝鲜劳动党的会议上，金正恩原本会以此标榜自己强有力的执政能力。2011年金正日逝世后，金正恩作为金家第三代传人接管了这一独裁政权。</p>
+<p>
+有迹象显示，这似乎是朝鲜方面第二次试射"舞水端"。这款新型中程导弹有朝一日可能打击到亚太地区的美军基地。</p>
+<p>
+韩国国防部一位不愿透露姓名的官员称，这枚导弹从朝鲜一个海滨城市发射升空数秒后即坠毁，目前尚不清楚弹头坠毁于陆地还是海中。韩国外交部称，本次导弹试验是挑衅行为，韩国将推动国际社会增加对北朝鲜的压力。'</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19223044/19175181" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19175181_401,00.jpg" alt="Symbolbild Rakentest in Nordkorea Kim Jong-un" title="朝鲜金正恩观看导弹试验"></a>
+<p>朝鲜金正恩观看导弹试验</p>
+</div> <p>
+本次失败的导弹试验正值每年一度的美韩联合军事演习期间。平壤称，这一演习是侵略朝鲜的预演。过去几个月内，朝鲜曾多次对近海海域发射火炮，以示抗议。美韩军演将于本周六结束。</p>
+<p>
+本周早些时候，韩国媒体报道称，一枚舞水端导弹已经进入准备试射的状态。报导称，这是朝鲜两枚舞水端导弹中的一枚，此前部署在该国东北部。</p>
+<p>
+韩国及美国官员称，朝鲜曾于4月15日试射一枚导弹，以纪念前领导人金日成的生日。不过，尚未能证实这是一枚舞水端导弹。美国官员称，这次导弹试验最终以失败告终。</p>
+<p>
+舞水端导弹的射程可达3500公里，可覆盖关岛美军基地。朝鲜还努力推进远程核导弹的研制，以期拥有覆盖美国本土的能力。不过，韩国方面认为，朝鲜尚不具备这种能力。</p>
+<p>
+本次朝鲜涉嫌试验舞水端导弹之前，从未对这种导弹进行过实战试验，只是在2010年平壤阅兵式上展示过。</p>
+<p>
+韩国方面有人推测，朝鲜将在不久后进行第五次核试验。朝鲜在今年一月进行第四次核试验和二月远程导弹试验之后，引发全球抗议，并引发了联合国更为严厉的制裁措施。</p>
+<p>
+韩国总统朴槿惠称有未经证实的消息朝鲜第五次核爆即将进行。她警告说，如果朝鲜再度进行核爆，将引发更为严厉的制裁。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IelT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：梦寐以求的收购对象</a>
 </h2>
 <p>
@@ -53,7 +92,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IdYS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：挖得起人才还造什么假</a>
 </h2>
@@ -814,57 +853,6 @@ rechts
 《自由时报》报道称，国民党主席洪秀柱在中常会上指出，"从美猪问题到日本公务船强行扣押台湾渔船事件，可以看出未来的准总统蔡英文、准农委会主委以及民进党的表现，让人怀疑民进党政府是否真如外界所说的'逢中必反，逢美、日必软'，这是国民党所不乐见的事情"。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IdPs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑龙江省刺激房市 力争去库存</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)目前，全国多个省份都面临房地产库存过高的问题。黑龙江省也同样面临着房地产不景气、拖累宏观经济的困扰。就在本周一，黑龙江省政府公布了一份《全省房地产去库存的指导意见》，这份文件中强调，"将商品房库存较大、去化周期超过24个月的市、县商品住宅用地供应和新开发商品住宅用地计划纳入控制范围，原则上两年内不能新增开发商品住宅建设用地"。文件将这一限制土地供应措施称为"供给侧调控"。</p>
-<p>
-而在需求侧，黑龙江省则计划对个人购买家庭第一套、第二套房的交易进行税收减免，契税税率降低到1%~2%。而境外个人、境外机构在黑龙江购买自用、自住商品房的限制也将被取消。文件强调，要"在事权范围内，取消过时的限制性措施"。同时，房地产库存较大的市、县，则被鼓励"对购买首套普通商品住房者给予补贴，特别是对农民和农民工进城购房要给予补贴或贷款贴息"。</p>
-<p>
-根据中国房地产信息集团(CRIC)的数据，仅在省会城市哈尔滨，房地产库存就需要25.88个月才能消化。</p>
-
-<div class="col3">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserL video" data-media-id="18285723">
-<div class="mediaItem" data-media-id="18285723">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150227_002_markt_01v_sd"><input type="hidden" name="file_duration" value="95"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="全球最贵的房价和地产泡沫"><input type="hidden" name="media_id" value="18285723"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi150227_002_markt_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:35</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>全球最贵的房价和地产泡沫</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-<b>专家：刺激措施可能适得其反</b></p>
-<p>
-而在一线、二线城市，房地产市场的情况则有所不同。根据国家统计局公布的3月份数据，北上广深等一线城市新建商品房价格同比上涨31.48%。已经有多个城市出台了限购措施。</p>
-<p>
-《新京报》援引中国社科院财经战略专家邹琳华指出，目前，一、二线城市的楼市回暖，并不是因为宏观经济形势的好转，而是由于政策放松、金融政策宽松的缘故。他认为，这波所谓的回暖很可能只是短期的市场投机炒作， "最多到第三季度就会出现停滞"。而针对包括黑龙江省在内的许多地区欲借楼市回暖加大"去库存"力度的做法，邹琳华则担心，这可能会刺激房地产市场投资增加，导致库存进一步加大。他呼吁，各地的房地产政策还应以"稳定"为主。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
