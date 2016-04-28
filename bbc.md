@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_ba" target="bbc-mirror">英国政府调查：未曾有无人机撞客机</a>
+</h2>
+<p>英国政府说，不久前正在准备降落的英航客机受到物体撞击可能根本与无人机没有关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
 </h2>
 <p>新法律的详细条文还未有公布，但是根据过去发表的草稿，非政府组织将需要受到警方的监管，并且要申报资金来源。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>奥林匹克圣火在距离里约奥运开幕还有100天时移交给巴西组织方，火炬将于下周抵达巴西。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_china_aiib" target="bbc-mirror">美国：亚投行可起到“建设性补充作用”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_germany_bnd" target="bbc-mirror">德国联邦情报局负责人将提前离任</a>
 </h2>
 <p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_formosa_vietnam_fish" target="bbc-mirror">越南大批海产死亡 台企否认与污染有关</a>
-</h2>
-<p>越南中部沿海四个省份近日发生海产大规模死亡事件，台湾河静省的台塑河静钢铁厂被怀疑排放废水，造成生态灾难，影响渔民和相关行业人员生计。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
