@@ -63,7 +63,7 @@
 </h2>
 <p>来自韩国的消息说，朝鲜在周四（28日）上午发射了一枚类似导弹的飞行物，但是升空之后不久就坠落海中。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_twletter_tw-new-goverment_tsai_in-wen" target="bbc-mirror">台湾来鸿：引起支持者不安的蔡英文政府</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC欲将中文服务的主体从伦敦搬迁香港的计划引起关注争论。BBC编辑方针及记者的安全、否能绕开中国政府封堵是争论焦点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>汉和防务评论》主编平可夫将于一个月后离开香港，往日本定居。他指铜锣湾书店事件只是导火线，香港于过去12年变化极大，令他产生离开的念头。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_freedom_house_report_2015" target="bbc-mirror">自由之家：全球新闻自由度12年来最低　香港引发关注</a>
 </h2>
