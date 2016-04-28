@@ -39,7 +39,7 @@
 </h2>
 <p>美国参议院军事委员会主席麦凯恩在听证会上询问美国国防部长卡特是否支持解除有关限制，卡特对此做出了肯定的回答。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_un_nkorea_missiles" target="bbc-mirror">联合国安理会28日讨论朝鲜发射导弹事件</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英国政府说，不久前正在准备降落的英航客机受到物体撞击可能根本与无人机没有关系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_bbc_chinese_raido_4_debate" target="bbc-mirror">讨论：BBC中文搬香港“棋高一着还是馊主意”？</a>
 </h2>
