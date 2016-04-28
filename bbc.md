@@ -21,7 +21,7 @@
 </h2>
 <p>丹麦玩具制造商乐高公司承认，去年他们拒绝了中国艺术家艾未未购买乐高积木产品这一决定是一个“错误”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160428_coc_gussing_tw-tsai_inaugural_address" target="bbc-mirror">大家谈中国：国家定位明朗化是两岸和解共荣的出路</a>
 </h2>
@@ -75,7 +75,13 @@
 </h2>
 <p>英国政府说，不久前正在准备降落的英航客机受到物体撞击可能根本与无人机没有关系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_bbc_chinese_raido_4_debate" target="bbc-mirror">讨论：BBC中文搬香港“棋高一着还是馊主意”？</a>
+</h2>
+<p>BBC欲将中文服务的主体从伦敦搬迁香港的计划引起关注争论。BBC编辑方针及记者的安全、否能绕开中国政府封堵是争论焦点。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_flame" target="bbc-mirror">里约2016：奥运圣火在雅典移交巴西</a>
-</h2>
-<p>奥林匹克圣火在距离里约奥运开幕还有100天时移交给巴西组织方，火炬将于下周抵达巴西。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
