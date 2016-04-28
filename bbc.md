@@ -21,7 +21,7 @@
 </h2>
 <p>来自韩国的消息说，朝鲜在周四（28日）上午发射了一枚类似导弹的飞行物，但是升空之后不久就坠落海中。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>汉和防务评论》主编平可夫将于一个月后离开香港，往日本定居。他指铜锣湾书店事件只是导火线，香港于过去12年变化极大，令他产生离开的念头。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_freedom_house_report_2015" target="bbc-mirror">自由之家：全球新闻自由度12年来最低　香港引发关注</a>
 </h2>
