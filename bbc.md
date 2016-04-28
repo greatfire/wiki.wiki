@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_india_tibet_china_dissident" target="bbc-mirror">印度撤销中国异议人士吕京花赴印签证</a>
+</h2>
+<p>“六四”民主运动后逃离中国的吕京花在美国纽约发表谈话说，“我要去达兰萨拉见达赖喇嘛，这就是他们拒绝给我签证的原因。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_us_china_law_ngo" target="bbc-mirror">中国通过境外NGO管理法 美国深表关切</a>
 </h2>
 <p>美国国家安全委员会发言人普莱斯表示，“这项法律将进一步收紧中国公民社会的空间，限制美中两国个人和团体的接触。”</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾北部城市基隆的墓园，设立了“温家宝铜像”，并称呼“台湾英雄”，立刻引起抗议，铜像一天后就被移走。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160428_vid_africa_hongkong_drug_mules" target="bbc-mirror">视频：“东非毒驴赴香港数字急增”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>路透社周四（4月28日）报道中国国家主席习近平对朝鲜半岛局势讲话，“一旦发生这样的情况对谁都没有好处”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_hna_carlson_hotels_acquisition" target="bbc-mirror">中国海航集团将收购卡尔森酒店集团</a>
-</h2>
-<p>中国跨国大型企业海航集团（HNA Group）旗下公司将收购美国卡尔森酒店集团（Carlson Hotels），这是海航近三个月来的第三宗海外并购。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
