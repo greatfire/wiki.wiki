@@ -69,7 +69,7 @@
 </h2>
 <p>国际调查记者联盟表示，这个资料库将包括设在“由香港到美国内华达州”等21个避税天堂的20多万份秘密公司、信讬和基金相关资料。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_boy_shooting" target="bbc-mirror">美国枪支泛滥 两岁男童开枪误杀母亲</a>
 </h2>
