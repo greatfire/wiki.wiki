@@ -27,7 +27,7 @@
 </h2>
 <p>不请自来的导游女郎文质彬彬、温文尔雅。说到“党”，却用了句全球通用的糙话。一不留神走嘴了、还是心里确实明白？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160428_press_review_koreas_china" target="bbc-mirror">英媒：中国绝不允许朝鲜半岛生战生乱</a>
 </h2>
