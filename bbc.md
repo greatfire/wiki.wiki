@@ -45,7 +45,7 @@
 </h2>
 <p>美国参议院军事委员会主席麦凯恩在听证会上询问美国国防部长卡特是否支持解除有关限制，卡特对此做出了肯定的回答。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_un_nkorea_missiles" target="bbc-mirror">联合国安理会28日讨论朝鲜发射导弹事件</a>
 </h2>
