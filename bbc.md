@@ -63,7 +63,7 @@
 </h2>
 <p>英国政府说，不久前正在准备降落的英航客机受到物体撞击可能根本与无人机没有关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
 </h2>
