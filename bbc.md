@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_us_china_law_ngo" target="bbc-mirror">中国通过境外NGO管理法 美国深表关切</a>
+</h2>
+<p>美国国家安全委员会发言人普莱斯表示，“这项法律将进一步收紧中国公民社会的空间，限制美中两国个人和团体的接触。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_vietnam_us_weapons" target="bbc-mirror">美国政府支持取消对越南武器出口限制</a>
 </h2>
 <p>美国参议院军事委员会主席麦凯恩在听证会上询问美国国防部长卡特是否支持解除有关限制，卡特对此做出了肯定的回答。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_bbc_identity_poll" target="bbc-mirror">BBC身份调查：“世界公民”认同感上升</a>
 </h2>
 <p>BBC国际台的一项调查结果显示，越来越多的人认为自己是“世界公民”，而非某个国家的公民。其中，有71%的中国受访者认为自己是“世界公民”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_hongkong_andrei_chang_kanwa" target="bbc-mirror">汉和杂志主编平可夫：铜锣湾书店事件令我决定离开香港</a>
-</h2>
-<p>汉和防务评论》主编平可夫将于一个月后离开香港，往日本定居。他指铜锣湾书店事件只是导火线，香港于过去12年变化极大，令他产生离开的念头。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
