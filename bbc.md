@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_hna_carlson_hotels_acquisition" target="bbc-mirror">中国海航集团将收购卡尔森酒店集团</a>
+</h2>
+<p>中国跨国大型企业海航集团（HNA Group）旗下公司将收购美国卡尔森酒店集团（Carlson Hotels），这是海航近三个月来的第三宗海外并购。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_bbc_identity_poll" target="bbc-mirror">BBC身份调查：“世界公民”认同感上升</a>
 </h2>
 <p>BBC国际台的一项调查结果显示，越来越多的人认为自己是“世界公民”，而非某个国家的公民。其中，有71%的中国受访者认为自己是“世界公民”。</p>
@@ -33,19 +39,19 @@
 </h2>
 <p>美国人权组织“自由之家”公布报告，指出全球新闻自由在2015年度跌至12年来新低。香港铜锣湾书店员工失踪及中国加强媒体监管力度也在报告中被提及。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_key_facts" target="bbc-mirror">里约2016：倒数百日你需要知道的事</a>
 </h2>
 <p>谁会出现在里约？谁会成为社交网络大红人？还有多少条死鱼须从水里捞走？BBC一览里约奥运会倒数100日内的重点信息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_us_copyright_piracy_china" target="bbc-mirror">美国继续将中国列入知识产权保护“优先观察名单”</a>
 </h2>
 <p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_flame" target="bbc-mirror">里约2016：奥运圣火在雅典移交巴西</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国财政部国际办公室主任希茨发表谈话说，美国财政部首先需要看到亚投行积极的运作记录，然后才能考虑投资问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_panama_papers_go_public" target="bbc-mirror">国际调查记者联盟：巴拿马文件5月9日公开</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_china_guizhou_miao_village" target="bbc-mirror">苗寨纪行 － 逐渐消逝的村寨</a>
 </h2>
 <p>基加村是个有一百多家农户的苗寨，坐落在碧绿的乌滩河岸边，四周青山环绕，好一个城里人梦想的世外桃源。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_manus_australia_camp" target="bbc-mirror">巴布亚新几内亚将关闭澳洲避难者扣留营</a>
-</h2>
-<p>巴布亚新几内亚总理彼得·奥尼尔周三（27日）宣布，即将关闭澳大利亚用来扣留寻求庇护者的扣留营。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
