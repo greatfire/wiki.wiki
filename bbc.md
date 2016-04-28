@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160428_fooc_china_girl_guides" target="bbc-mirror">记者来鸿：奇人雷语--中国导游小姑娘</a>
+</h2>
+<p>不请自来的导游女郎文质彬彬、温文尔雅。说到“党”，却用了句全球通用的糙话。一不留神走嘴了、还是心里确实明白？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160428_press_review_koreas_china" target="bbc-mirror">英媒：中国绝不允许朝鲜半岛生战生乱</a>
 </h2>
 <p>路透社周四（4月28日）报道中国国家主席习近平对朝鲜半岛局势讲话，“一旦发生这样的情况对谁都没有好处”。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>美国财政部国际办公室主任希茨发表谈话说，美国财政部首先需要看到亚投行积极的运作记录，然后才能考虑投资问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_panama_papers_go_public" target="bbc-mirror">国际调查记者联盟：巴拿马文件5月9日公开</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160427_vid_china_golf_li_haotong" target="bbc-mirror">视频：中国高尔夫球手李昊桐希望进军里约</a>
 </h2>
 <p>从4月下旬的2016高尔夫深圳国际赛起，未来三个月的多项大赛对于希望入选里约奥运会中国高尔夫代表队的球员来说有关键意义；小将李昊桐与BBC中文网分享了未来展望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_belgim_extradites_paris_attack_suspect" target="bbc-mirror">巴黎袭击：比利时引渡嫌犯萨拉赫至法国</a>
-</h2>
-<p>周三（4月27日），比利时将去年巴黎袭击案的嫌疑人萨拉赫（Salah Abdeslam）引渡回法国受审。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
