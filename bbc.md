@@ -75,7 +75,7 @@
 </h2>
 <p>“一个中国、两个国家”，希望能由蔡英文主席在520就职演说中提出</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_hk_press_freedom" target="bbc-mirror">“自由之家”报告令香港新闻自由再受关注</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>印度尼西亚警方称，他们周日（24日）在印尼中苏拉威西省坡苏县与恐怖分子桑托索领导的武装团体交火中，击毙1名中国维族男子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_ba" target="bbc-mirror">英国政府调查：未曾有无人机撞客机</a>
 </h2>
