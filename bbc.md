@@ -21,7 +21,7 @@
 </h2>
 <p>“六四”民主运动后逃离中国的吕京花在美国纽约发表谈话说，“我要去达兰萨拉见达赖喇嘛，这就是他们拒绝给我签证的原因。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_us_china_law_ngo" target="bbc-mirror">中国通过境外NGO管理法 美国深表关切</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾北部城市基隆的墓园，设立了“温家宝铜像”，并称呼“台湾英雄”，立刻引起抗议，铜像一天后就被移走。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160428_vid_africa_hongkong_drug_mules" target="bbc-mirror">视频：“东非毒驴赴香港数字急增”</a>
 </h2>
