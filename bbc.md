@@ -51,7 +51,7 @@
 </h2>
 <p>在美国的“自由之家”称香港只有部分新闻自由，但是最近香港出现一系列危及言论自由的事件令新闻自由和记者安全再次成为热门话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_tw_wen-jiabao_statue" target="bbc-mirror">中国前总理温家宝台湾立铜像一天就拆除</a>
 </h2>
