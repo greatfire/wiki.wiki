@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_tw_wen-jiabao_statue" target="bbc-mirror">中国前总理温家宝台湾立铜像一天就拆除</a>
+</h2>
+<p>台湾北部城市基隆的墓园，设立了“温家宝铜像”，并称呼“台湾英雄”，立刻引起抗议，铜像一天后就被移走。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160428_vid_africa_hongkong_drug_mules" target="bbc-mirror">视频：“东非毒驴赴香港数字急增”</a>
 </h2>
 <p>非洲东部国家公民被用作“毒驴”走私毒品到香港后被捕判刑数字近来有所增加，BBC记者了解情况。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>今年初以压倒性选票赢得大选的新任总统蔡英文，即将在下个月上任，但其任命由林全组织的新政府，还未上任就已引起了支持者间的不安。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_boy_shooting" target="bbc-mirror">美国枪支泛滥 两岁男童开枪误杀母亲</a>
 </h2>
 <p>美国威斯康星州最大城市密尔沃基一名妇女遭自己两岁的儿子枪击身亡，成为美国类似事故中的最新一起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_china_sea_navigation" target="bbc-mirror">美国议员促当局下令对南海开展更多巡航</a>
-</h2>
-<p>美国国会数位共和党议员指出，美军在南海人工岛礁12海里范围内开展的“航行自由”行动应该成为常规行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
