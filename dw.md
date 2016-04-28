@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IeoL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">观点：“中国要的是不受西方政治影响的公民社会”</a>
 </h2>
@@ -223,7 +223,7 @@
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IeZL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刚建就拆！台湾墓园竖温家宝铜像</a>
 </h2>
