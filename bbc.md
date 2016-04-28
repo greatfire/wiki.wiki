@@ -39,7 +39,7 @@
 </h2>
 <p>台湾北部城市基隆的墓园，设立了“温家宝铜像”，并称呼“台湾英雄”，立刻引起抗议，铜像一天后就被移走。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160428_vid_africa_hongkong_drug_mules" target="bbc-mirror">视频：“东非毒驴赴香港数字急增”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国跨国大型企业海航集团（HNA Group）旗下公司将收购美国卡尔森酒店集团（Carlson Hotels），这是海航近三个月来的第三宗海外并购。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_bbc_identity_poll" target="bbc-mirror">BBC身份调查：“世界公民”认同感上升</a>
 </h2>
