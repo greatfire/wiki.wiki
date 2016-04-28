@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_lego_admits_aiweiwei_mistake" target="bbc-mirror">乐高承认在艾未未风波中犯了“错误”</a>
+</h2>
+<p>丹麦玩具制造商乐高公司承认，去年他们拒绝了中国艺术家艾未未购买乐高积木产品这一决定是一个“错误”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_hk_press_freedom" target="bbc-mirror">“自由之家”报告令香港新闻自由再受关注</a>
 </h2>
 <p>在美国的“自由之家”称香港只有部分新闻自由，但是最近香港出现一系列危及言论自由的事件令新闻自由和记者安全再次成为热门话题。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>奥林匹克圣火在距离里约奥运开幕还有100天时移交给巴西组织方，火炬将于下周抵达巴西。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_china_aiib" target="bbc-mirror">美国：亚投行可起到“建设性补充作用”</a>
 </h2>
 <p>美国财政部国际办公室主任希茨发表谈话说，美国财政部首先需要看到亚投行积极的运作记录，然后才能考虑投资问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_panama_papers_go_public" target="bbc-mirror">国际调查记者联盟：巴拿马文件5月9日公开</a>
-</h2>
-<p>国际调查记者联盟表示，这个资料库将包括设在“由香港到美国内华达州”等21个避税天堂的20多万份秘密公司、信讬和基金相关资料。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
