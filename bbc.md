@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_freedom_house_report_2015" target="bbc-mirror">自由之家：全球新闻自由度12年来最低　香港引发关注</a>
+</h2>
+<p>美国人权组织“自由之家”公布报告，指出全球新闻自由在2015年度跌至12年来新低。香港铜锣湾书店员工失踪及中国加强媒体监管力度也在报告中被提及。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_china_aiib" target="bbc-mirror">美国：亚投行可起到“建设性补充作用”</a>
 </h2>
 <p>美国财政部国际办公室主任希茨发表谈话说，美国财政部首先需要看到亚投行积极的运作记录，然后才能考虑投资问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160427_fooc_french_police" target="bbc-mirror">记者来鸿：法国人学会爱警察了</a>
 </h2>
 <p>在法国，警察长期被看作打压的工具。巴黎连遭血案后，警察成为人们心目中的英雄。去年，报名当警察的法国人创下历史纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_human_right_campaigner_harry_wu" target="bbc-mirror">劳改基金会创办人吴弘达遇意外去世终年79岁</a>
-</h2>
-<p>创立“劳改基金会”的美籍中国人权活动者吴弘达周二在洪都拉斯与朋友度假时发生意外去世，终年79岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
