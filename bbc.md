@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_hongkong_andrei_chang_kanwa" target="bbc-mirror">汉和杂志主编平可夫：铜锣湾书店事件令我决定离开香港</a>
+</h2>
+<p>汉和防务评论》主编平可夫将于一个月后离开香港，往日本定居。他指铜锣湾书店事件只是导火线，香港于过去12年变化极大，令他产生离开的念头。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_freedom_house_report_2015" target="bbc-mirror">自由之家：全球新闻自由度12年来最低　香港引发关注</a>
 </h2>
 <p>美国人权组织“自由之家”公布报告，指出全球新闻自由在2015年度跌至12年来新低。香港铜锣湾书店员工失踪及中国加强媒体监管力度也在报告中被提及。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国国会数位共和党议员指出，美军在南海人工岛礁12海里范围内开展的“航行自由”行动应该成为常规行动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_indonesia_us_china" target="bbc-mirror">印尼将利用微型卫星监视非法捕捞渔船</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_venezuela_energy_crisis" target="bbc-mirror">委内瑞拉能源缺　减省公务图节能</a>
 </h2>
 <p>委内瑞拉政府实施公务员每周工作两天的临时措施，希望有助缓解严重的能源危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160427_press_internet_firewall" target="bbc-mirror">英媒：俄罗斯互联网审查主管向中国取经</a>
-</h2>
-<p>《金融时报》周三（4月27日）刊登报道称：对一个专制政府来说，在收紧控制互联网需要找人帮忙时，还有谁能好得过中国的'防火墙'设计师呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

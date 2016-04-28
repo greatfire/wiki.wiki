@@ -56,7 +56,7 @@
 </h2>
 <p>几大科技巨头近期发布的财报均令人失望，但Facebook凭借移动端营收业绩拔群，第一季度利润增至15亿美元。扎克伯格称将聚焦10年计划，让所有人“分享任何东西”。                Stephen Lam/Reuters                Facebook首席执行官马克·扎克伯格本月在旧金山召开的本公司开发者大会上。                旧金山——对于大多数科技企业来说，本次的季度财报成为了一个适者生存的游戏。从这个角度来看，Facebook可能会比其他公司生存得更久远。Facebook周三公布，其第一季度销售额比去年同期上涨了52%，达53亿美元，利润增至1...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润猛增2倍</a>
 </h2>
@@ -104,13 +104,13 @@
 </h2>
 <p>今日中国对文革最大的误解有哪些？学术界关于文革的突破性研究又有哪些？85岁的中国历史学家马若德在访谈中阐述了文革对当今中国社会与政治的影响。                Associated Press                1967年2月10日，在北京游行的红卫兵。他们抬着一幅毛泽东像，还举着显示他们属于哪些学联的旗帜。                                    Michael Forsythe/The New York Times                    马若德                    哈佛文革专家马若德谈毛时代与习时代（上...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/c28uighur/" target="nyt-mirror">维族学者狱中获得国际人权大奖提名</a>
 </h2>
 <p>因民族分裂罪名被中国判处无期徒刑的维族学者伊力哈木成为马丁·恩纳尔斯人权捍卫者奖今年的三名最终候选人之一。该人权组织赞扬了伊力哈木为民族对话作出的努力。                Andy Wong/Associated Press                2013年2月，维族学者伊力哈木在北京的家中。                日内瓦——一位因分裂国家罪在中国监狱服无期徒刑的知名维吾尔学者，周三被一项著名的人权奖评选为最终候选人之一，理由是他试图在中国动乱的新疆地区促进对话。总部设在瑞士的马丁·恩纳尔斯基金会(Martin Ennals Foundation)，将学者伊力哈木·...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28chinamonk/" target="nyt-mirror">来北京龙泉寺，和“贤二机器僧”谈谈人生</a>
 </h2>
