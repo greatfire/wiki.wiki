@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160428_vid_africa_hongkong_drug_mules" target="bbc-mirror">视频：“东非毒驴赴香港数字急增”</a>
+</h2>
+<p>非洲东部国家公民被用作“毒驴”走私毒品到香港后被捕判刑数字近来有所增加，BBC记者了解情况。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_syria_hospital" target="bbc-mirror">叙利亚内战：无国界医师组织支援医院遇袭</a>
+</h2>
+<p>慈善组织“无国界医师”说，一间该组织在叙利亚城市阿勒颇所支援的医院受到空袭，造成众多死伤。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
 </h2>
 <p>来自韩国的消息说，朝鲜在周四（28日）上午发射了一枚类似导弹的飞行物，但是升空之后不久就坠落海中。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_twletter_tw-new-goverment_tsai_in-wen" target="bbc-mirror">台湾来鸿：引起支持者不安的蔡英文政府</a>
+</h2>
+<p>今年初以压倒性选票赢得大选的新任总统蔡英文，即将在下个月上任，但其任命由林全组织的新政府，还未上任就已引起了支持者间的不安。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_china_sea_navigation" target="bbc-mirror">美国议员促当局下令对南海开展更多巡航</a>
 </h2>
 <p>美国国会数位共和党议员指出，美军在南海人工岛礁12海里范围内开展的“航行自由”行动应该成为常规行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_indonesia_us_china" target="bbc-mirror">印尼将利用微型卫星监视非法捕捞渔船</a>
-</h2>
-<p>印尼政府和美国Spire Global公司签署协议，印尼将使用这家公司的微型卫星提供的数据，确定在自己水域内非法捕鱼的渔船位置。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普讲演抨击奥巴马外交政策</a>
-</h2>
-<p>美国共和党总统参选人特朗普在首都华盛顿发表讲话，强烈抨击现任总统奥巴马的外交政策，指责他使美国变得更加虚弱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普发表外交政策演说</a>
-</h2>
-<p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
