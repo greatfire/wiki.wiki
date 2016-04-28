@@ -32,13 +32,13 @@
 </h2>
 <p>1986年的核灾难爆发只用几秒钟，彻底的清理和保护却还需要超过一个世纪的时间。在切尔诺贝利事故30周年之际，一个金属穹顶接近完工，将用于封存危险的放射性物质。                William Daniels for The New York Times                                在1986年4月26日的晚上，在当时的苏联加盟共和国乌克兰的切尔诺贝利核电站，工程师们对4号反应堆进行了安全测试。事情并不顺利。几秒钟后，反应堆中铀和石墨堆芯的功率飙升到失控状态，导致蒸汽爆发，随后发生的大火将放射性粒子喷入了大气层。根据苏联的官方描述，数十名车间工人和...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160427/c27chinastrange/" target="nyt-mirror">担心激怒中国，漫威电影“洗白”藏人角色</a>
 </h2>
 <p>漫画中的藏人角色“古一”被改写成凯尔特人，由白人女演员出演，引发选角种族歧视的批评。主创则称有意回避西藏出身，以避免冒犯中国当局，从而失去这个最赚钱的市场。                Michael Kappeler/European Pressphoto Agency                二月11日，蒂尔达·斯温顿出席柏林电影节。有人质疑，为什么选择她来扮演《奇异博士》中的角色“古一”。                                    Neal Preston/Columbia Pictures/Sony Pictures Releasing       ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160428/c28chinaplankers/" target="nyt-mirror">普伦克斯：文革给中国人留下的心理创伤</a>
 </h2>
