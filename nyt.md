@@ -32,19 +32,25 @@
 </h2>
 <p>1986年的核灾难爆发只用几秒钟，彻底的清理和保护却还需要超过一个世纪的时间。在切尔诺贝利事故30周年之际，一个金属穹顶接近完工，将用于封存危险的放射性物质。                William Daniels for The New York Times                                在1986年4月26日的晚上，在当时的苏联加盟共和国乌克兰的切尔诺贝利核电站，工程师们对4号反应堆进行了安全测试。事情并不顺利。几秒钟后，反应堆中铀和石墨堆芯的功率飙升到失控状态，导致蒸汽爆发，随后发生的大火将放射性粒子喷入了大气层。根据苏联的官方描述，数十名车间工人和...</p>
 <p>
-	<small> ============== 2分钟前</small>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160427/c27chinastrange/" target="nyt-mirror">担心激怒中国，漫威电影“洗白”藏人角色</a>
+</h2>
+<p>漫画中的藏人角色“古一”被改写成凯尔特人，由白人女演员出演，引发选角种族歧视的批评。主创则称有意回避西藏出身，以避免冒犯中国当局，从而失去这个最赚钱的市场。                Michael Kappeler/European Pressphoto Agency                二月11日，蒂尔达·斯温顿出席柏林电影节。有人质疑，为什么选择她来扮演《奇异博士》中的角色“古一”。                                    Neal Preston/Columbia Pictures/Sony Pictures Releasing       ...</p>
+<p>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160428/c28chinaplankers/" target="nyt-mirror">普伦克斯：文革给中国人留下的心理创伤</a>
 </h2>
 <p>研究文革心理学后果的普伦克斯指出，文革话题可以从个体记忆和公共讨论中消失，但它留下的心理创伤会不断延续。“内心的集权主义东西”让人们保持沉默，痴迷于成功。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                                    Dr. Tomas Plänkers                    托马斯·普伦克斯                    文化大革命于1966年爆...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160428/c28fed/" target="nyt-mirror">国内经济增长放缓，美联储宣布不加息</a>
 </h2>
 <p>美联储指出，美国国内经济增长减缓，但劳动力市场进一步改善，通货膨胀有所加强；同时，美联储对全球经济疲软的担忧有所减少。今年晚些时候可能加息。华盛顿——周三，尽管美联储(Federal Reserve)称劳动力市场正在改善、通货膨胀有所加强，但该机构仍决定保持基准利率不变。不出所料，在其政策制定委员会举行了一场为期两天的会议后，美联储决定保持利率不变，并指出美国国内经济增长出现了减缓现象。不过，作为美国央行，美联储似乎准备在今年晚些时候加息。“尽管经济活力的增加看来有所放缓，但劳动力市场的情况有了进一步的改善，”联邦公开市场委员会(Federal Open Market Committee)在会...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润环比增2倍</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160426/c26trade/" target="nyt-mirror">来自中国的贸易冲击让美国选民左右转</a>
 </h2>
 <p>研究显示，美国严重的政治割裂很大程度上源于全球化带来的贸易冲击，尤其是来自中国。面临着经济压力，白人选民最简单的办法是归罪于他人，寻求简单化。                Joe Buglewicz for The New York Times                阿拉巴马州考特兰的造纸厂，在2014年被关闭，导致当地经济损失了1000多个就业岗位。                阿拉巴马州考特兰——这是一个荒凉的南方小镇，近年来，由于产自亚洲的进口商品大量涌入，镇上原本喧嚣忙碌的工厂受到了重创。43岁的小镇居民朗达·休斯(Rhonda Hughes)是唐纳德·特朗普(Donald...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160427/t27apple/" target="nyt-mirror">中国iPhone销量下滑，苹果13年增长神话终结</a>
-</h2>
-<p>中国经济增长放缓，苹果受到的监管也日益加强。中国区iPhone销售下跌26%，幅度最大。iPhone以外产品销售表现欠佳；第二财季苹果营收减少13%，净利润下挫22%。                China Daily/Reuters                上个月在中国杭州，人们在苹果商店外等待iPhone SE开售。                                    Andrew Burton for The New York Times                    在上月的发布会上，苹果的格雷格·乔斯维亚克介绍新的iPhone SE。       ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
