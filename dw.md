@@ -17,6 +17,140 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IeVg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">节节败退，克鲁兹邀前惠普女CEO做搭档</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"她是小心的、慎重的、严肃的。她不会慌乱"，共和党总统候选人、得克萨斯州联邦参议员克鲁兹（Ted Cruz）这样评价他经过大量"考量和祈祷"挑选的这位竞选搭档（如克鲁兹出任美国总统，菲奧莉娜将担任副总统）。她就是惠普前总裁菲奧莉娜（Carly Fiorina）。</p>
+<p>
+通常而言，美国总统候选人会在得到党内提名后再公布搭档人选。然而面对特朗普的势如破竹、周二再次横扫5个州的初选，克鲁兹已经有些难以招架。很多观察人士认为，克鲁兹宣布竞选搭档一举是绝地一搏。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221964/18766846" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18766846_404,00.jpg" alt="USA Präsidentschaftswahl 2016 Kandidaten Carly Florina" title="61岁的菲奧莉娜之前也参加了美国总统竞选、希望获得共和党的提名"></a>
+<p>61岁的菲奧莉娜之前也参加了美国总统竞选、希望获得共和党的提名</p>
+</div> <p>
+在受任演讲中，菲奧莉娜说，对于克鲁兹的邀请感到"非常自豪和受宠若惊"。她说"这是一场为了我们党的灵魂以及我们国家未来的战斗"。她还与克鲁兹的两个女儿一起唱了一首歌。</p>
+<p>
+<b>有争议的前惠普总裁</b></p>
+<p>
+菲奧莉娜从不讳言她对特朗普和希拉里的批评态度，同时是克鲁兹最鲜明的盟友。尽管她从未在政治领域担任公职，不过作为前美国电话电报公司（AT&T）高管以及前惠普公司CEO，她的知名度很高。</p>
+<p>
+"卡莉（菲奧莉娜的名）从不会被恶霸吓倒，"克鲁兹在宣布搭档的集会上讲。"一次又一次，卡莉跨越了难以逾越的障碍。"</p>
+<p>
+尽管如此，菲奧莉娜的职业生涯并非毫无争议：在2005年，她面对盈利不佳而被迫从惠普辞职，而在她掌舵的6年中，约3万人丢掉饭碗。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221964/19219296" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19219296_404,00.jpg" alt="Donald Trump Rede Washington" title="特朗普捷报频传，周二再次横扫5个州的初选"></a>
+<p>特朗普捷报频传，周二再次横扫5个州的初选</p>
+</div> <p>
+现年61岁的菲奧莉娜之前也参加了美国总统竞选、希望获得共和党的提名，然而在2月新罕布什尔州的失利后退选。</p>
+<p>
+<b>来自四面八方的批评</b></p>
+<p>
+面对克鲁兹此举，在共和党总统候选人中领跑的特朗普称这"完全是浪费时间"，是"试图营救即将失败的竞选的一个绝望尝试"。他还说，"克鲁兹完全没有胜利的可能"。</p>
+<p>
+在社交媒体上，特朗普的话得到了支持者的响应，他们称克鲁兹与菲奧莉娜是一个失败的组合。</p>
+<p>
+很多美国民主党人也攻击克鲁兹此举，并借此联系克鲁兹的移民政策和菲奧莉娜的业绩。"形容此举的最好方式是刻薄与更刻薄，"加州参议员鲍克斯（Barbara Boxer）说，"他想把人们从这个国家赶出去，而她让这个国家成千上万人失业。真是绝配"。</p>
+<p>
+目前，克鲁兹想要获得提名，异常艰难。特朗普已获得了提名所需的77%的党代表票。目前克鲁兹要做的是说服足够多的党代表，在7月的总统候选人提名大会支持他。</p>
+<p>
+<b>桑德斯裁员</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221964/19199878" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19199878_404,00.jpg" alt="USA New York Vorwahlen Bernie Sanders"></a>
+
+</div> <p>
+在民主党阵营，68岁的希拉里·克林顿赢得了周二5场初选中的4场，相对于桑德斯（Bernie Sanders）的领先优势明显。</p>
+<p>
+桑德斯在近日接受《纽约时报》采访时，宣布其竞选团队裁员一事。据CNN等美国媒体援引桑德斯竞选团队经理威弗尔（Jeff Weaver ）称，该团队将裁员200余人，团队规模从目前的550人减至325-350人。而威弗尔也表示，该团队人员规模曾超过1000人。</p>
+<p>
+威弗尔对CNN说，目前剩下的州不多了，不需要那么多人手了，"这对于每个竞选团队而言都是很正常的发展"。一名桑德斯的幕僚也进行了类似的表态。</p>
+<p>
+在接受《纽约时报》采访时，桑德斯表示不会退出初选，希望集中火力改善选情。然而很多选战专家认为，桑德斯已经认识到自己无法扭转大局，开始准备收场。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Icl9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人大批准《境外NGO管理法》</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)中国人大常委会周四（4月28日）批准了《境外NGO管理法》。<br><br>
+中国人大网发表了新闻发布会的文字实录。人大常委会法工委副主任张勇表示，法律草案二审稿是在2015年4月公布的，到今天通过这部法律用了整整一年的时间。过程中也包括专门去听取了在华活动的很多境外的非政府组织的意见和建议，比如国际地质科学联合会秘书处、美国能源基金会北京办事处、英国国际救助儿童会北京代表处，还有德国工商大会、英国英中贸易协会等等。<br><br>
+《人民日报》记者提问说：境外有担忧，制定这部法律是否意味着中国会收紧境外非政府组织来华活动的政策？张勇表示：“这个完全没有必要担心”，“但是，我想也毋庸讳言，的确有极少数的境外非政府组织企图或者已经做过了危害中国社会稳定和国家安全的事情”。<br><br>
+《金融时报》记者问及国外资金来源的问题。公安部境外非政府组织管理办公室负责人郝云宏回答说：“这个方面我们不是担心什么问题”，“但是我们也注意到，也有极少数的境外非政府组织通过资金的渠道和方法，从事一些损害中国的国家安全、利益和其他违法犯罪的事情”。<br><br>
+法新社记者提问说：“损害国家安全、损害国家利益、煽动分裂国家活动，这些概念比较模糊。您说过已经有个别国外的NGO在中国从事损害中国利益的活动，您可以详细介绍一下吗？这些NGO是什么？他们干过什么？另外，损害国家的利益，或者损害国家安全，跟损害共产党的安全是一回事吗？”郝云宏回答说：“任何一个国家都不允许任何组织和个人从事损害国家安全的行为。”</p>
+<p>
+英国广播公司记者问说：“我还是不明白，那种损害中国国家利益的NGO是什么样的NGO？可以举个例子吗？...做关于中国人权问题的工作的组织可以在中国当NGO吗？”人大常委会法工委社会法室巡视员郭林茂回答说：“我看了法国法律有这么一个规定，任何社会团体，其宗旨不得破坏法国领土完整，不得反对共和国政体，不得违反法律和社会风俗，否则不予批准成立。所以说什么叫危害国家利益，那就是国家的领土完整、国家政权的维护及广大人大群众的利益，这就是国家利益。”<br><br><strong>国际广泛关注 颇受争议</strong><br><br>
+此前，人大常委会对该草案进行了第三次审议。根据这份草案，中国公安部门将拥有对被怀疑的境外非政府组织(NGO)进行约谈负责人、停止活动、列入黑名单这三项权力。新华社报道中称，三审稿中新增加的这三项权力，主要针对的是"危害国家安全、颠覆国家政权、分裂国家"等情形。人权组织批评该法案可允许警方在未提出正式指控的情况下将NGO工作人员关押最长15天，并没收材料设备。<br><br>
+这部《境外非政府组织管理法》自从两年前浮出水面以来，一直充满着争议。去年，该法律草案第二次审议期间，欧美国家的政府、商业、学术机构纷纷表达了忧虑，认为该法案一旦获通过，将极大地限制外国NGO在华的运作，进而阻碍NGO领域的国际交流，损害中国公民社会的发展。<br><br>
+目前，在华运作的境外NGO或境外资助的中国本土NGO有上千家，业务领域既包括体育、动物保护等领域，也涵盖人权、法治等敏感议题。许多境外NGO选择与中国的学术、社会机构进行合作，由此也游走在法律的灰色地带；这也给中国当局打击境外NGO留下了口实。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19215235/18990912" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990912_404,00.jpg" alt="China nimmt schwedischen Menschenrechtsaktivisten fest - Peter Dahlin" title="瑞典公民达林今年1月被控危害国家安全，遭驱逐出境"></a>
+<p>瑞典公民达林今年1月被控危害国家安全，遭驱逐出境</p>
+</div>
+<p><br><br>
+就在今年1月，为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的瑞典公民达林(Peter Dahlin)被中国当局指控"危害国家安全"，在被拘押三个星期后遭驱逐出境。中国官方媒体称，"中国维权紧急援助组"长期接受"某外国非政府组织等7家境外机构的巨额资助，……在中国资助和培训无照'律师'、少数访民，利用他们搜集各类负面情况，加以歪曲、扩大甚至凭空捏造，向境外提供所谓'中国人权报告'"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%BE%BE%E6%9E%97%E8%BF%94%E5%9B%9E%E5%AE%B6%E4%B9%A1/a-19006123" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典维权人士达林返回家乡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>他是在中国严厉打压维权律师的行动中被捕的第一个外国人。这位瑞典人的遭遇引起了国际上的抗议。现在，他已经重获自由，返回家乡。 (26.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%83%E5%A4%96ngo%E7%AE%A1%E7%90%86%E6%B3%95%E7%89%B5%E5%8A%A8%E5%9B%BD%E9%99%85%E7%A5%9E%E7%BB%8F/a-18495418" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“境外NGO管理法”牵动国际神经</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>6月4日是中国全国人大上月公布的《境外非政府组织管理法（草案）》公开征求意见的截止日。一些西方组织和机构正在请求中国软化、甚至敦促取消制定这一饱受争议的法律。 (04.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%96%E5%9B%BDngo%E5%9C%A8%E5%8D%8E%E5%BC%80%E8%AE%BE%E5%88%86%E6%94%AF-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%A7%B0%E6%94%BE%E5%AE%BD%E7%A6%81%E4%BB%A4/a-18405752" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外国NGO在华开设分支 中国人大称放宽禁令</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大称，对境外非政府组织管理法草案的二审稿将“放宽限制”。二审稿还规定对危害中国国家安全的境外非政府组织“依法严格管理”。 (24.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><br><br><strong>部分条款有所放宽</strong><br><br>
+据新华社报道，本周人大常委会进行审议的三审草案，与二审草案相比，除了增加了公安部门的三项权力以外，还部分放宽了对境外NGO的规定。比如，境内外学校、医院等机构之间的正常学术交流不再纳入《境外NGO法》的适用范围；原先在二审稿中对境外NGO设立代表机构、驻在期限、招募志愿者和聘用工作人员的"限制"内容，在三审稿中则被删除。新华社称，这将为"合法、友好的境外非政府组织" 在我国境内开展活动提供更多便利。<br><br>
+而针对境外非政府组织在我国境内活动的资金来源、收付及账户管理，三审稿则作出严格规定，要求相关财务会计报告须经审计，并向社会公开。<br><br>
+此外，二审稿草案中，"境外非政府组织不得在中国境内发展或者变相发展会员"之条款依然在三审稿中保留，但是新增了一例外条款："国务院另有规定的除外。"新华社解释说，这是考虑到"我国有不少专家、学者都是境外科技类非政府组织的会员，国家也鼓励我国科学家加入有影响力的国际科技类组织，并担任职务"。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IePo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告：全球媒体自由降至12年最低</a>
 </h2>
 <p>
@@ -757,91 +891,6 @@ iPhone销量下降16%。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Id8Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局局长离职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据北德意志电台（NDR）、西德意志电台（WDR）和《南德意志报》了解的信息，德国联邦情报局（BND）局长辛德勒（Gerhard Schindler）离任，取而代之的将是德国财政部长朔伊布勒的亲信布鲁诺·卡尔（Bruno Kahl）。德国总理府负责人阿尔特迈耶尔（Peter Altmaier）会在周三（4月27日)召开新闻会。媒体猜测，阿尔特迈耶尔届时会正式宣布辛德勒的继任人选。</p>
-<p>
-现年63岁的辛德勒离任这一决定，也体现出联邦情报局在进行改革方面发出的明确信号。辛德勒从2012年初担任联邦情报局局长，手下有6500多名员工。按照正常的法定退休年龄规定，辛德勒还有两年就可以正式退休。但在过去几个月中，他的健康状况明显变差。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19216678/19216634" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19216634_404,00.jpg" alt="Bruno Kahl Leiter der Abteilung VIII im Bundesministerium der Finanzen" title="辛德勒可能的继任卡尔（Bruno Kahl）"></a>
-<p>辛德勒可能的继任卡尔（Bruno Kahl）</p>
-</div> <p>
-过去几年内，联邦情报局不断成为多方批评的对象。美国前情报工作人员斯诺登爆料的美国国家安全局（NSA）对德国公民和政客长期窃听以及德国情报部门与NSA进行合作共同监听欧洲盟国的消息，让联邦情报局无言以辩。德国联邦议院成立的关于NSA在德国进行窃听行动一事的调查小组运作多年。联邦情报局急需的改革开展缓慢。此外，原定的联邦情报局总部迁址工程也因多次发生失误而一再耽搁、尚未完成。</p>
-<p>
-外界猜测的辛德勒的继任卡尔现年53岁，是法学博士，曾于2005年任德国内政部发言人。现在的财长部长朔伊布勒是当年的内政部长。卡尔也是朔伊布勒最信赖的手下之一。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Id7z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卢森堡避税泄密案：“合法未必合理”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"我们来这里就是为了支持戴乐图尔（Antoine Deltour），支持税收公平的"，说这番话的是德拉埃（Odile Delahye），像其他大约一百名同行者一样，他也来自戴乐图尔的家乡--法国的埃皮纳勒市。</p>
-<p>
-这辆来自法国的大巴开到卢森堡法院门口的时候已经有些晚了。但这并没有影响支持者团体的心情和决心：对于他们来说，戴乐图尔这个曾经就职于企业咨询公司普华永道的职员是一名英雄。所以，他们为他在互联网上发起了筹集资金的活动，用于支付他的辩护费用。</p>
-<p>
-站在卢森堡法院前的不是像宜家、亚马逊、美国联邦快运、百事可乐或迪士尼这样的跨国公司。多年来，它们借着所谓的"税务裁定"（Tax-Ruling）把在欧洲赚取的巨额利润全部
-<a href="http://dw.com/zh/%E6%9C%BA%E5%AF%86%E6%96%87%E4%BB%B6%E5%8D%A2%E6%A3%AE%E5%A0%A1%E6%98%AF%E9%81%BF%E7%A8%8E%E7%BB%BF%E6%B4%B2/a-18045839">装进自己的口袋。</a>"税务裁定"的背后是卢森堡税务机关和大型企业集团就税务优惠达成的协议。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19216651/19214615" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19214615_401,00.jpg" alt="Luxemburg Prozess LuxLeaks" title="对外曝光卢森堡避税文件的第一人：法国记者佩琳（Edouard Perrin）"></a>
-<p>对外曝光卢森堡避税文件的第一人：法国记者佩琳（Edouard Perrin）</p>
-</div> <p>
-<b>泄露商业机密</b></p>
-<p>
-如今需要上法庭的不是企业，而是
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E7%9A%84%E9%81%BF%E7%A8%8E%E5%A4%A9%E5%A0%82%E5%9C%A8%E5%93%AA%E9%87%8C/a-16733430">避税</a>政策的批评者。他们包括将28000页的税务材料交给他人并公开的戴乐图尔，以及他的同伴哈雷特（Raphael Halet）和记者佩琳 （Edouard Perrin）。对他们发出的指控是偷窃、非法进入电脑系统、转交商业机密和协助犯罪。根据卢森堡的现行法律，相关指控一旦成立，当事人最多可能被判十年监禁。</p>
-<p>
-记者佩琳2012年的时候通过一个特殊的软件，将有关信息公布于众。但刚开始并没有引起多大的反响。直到在德国媒体2014年开始关注这一事件，当时新当选的欧盟委员会主席容克陷入巨大压力的情况下，整件事情才转变成了一桩实实在在的丑闻。</p>
-<p>
-容克多年来担任卢森堡首相和财政部长--他容忍了，甚至在某种程度上支持了这种
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E7%9A%84%E9%81%BF%E7%A8%8E%E5%A4%A9%E5%A0%82%E5%9C%A8%E5%93%AA%E9%87%8C/a-16733430">避税</a>的做法。但他曾发誓，没有从事非法行为，所以勉强躲过了被撤职的命运。</p>
-<p>
-现在，欧洲议会下的一个调查委员会正试着调查事情的真相。欧盟各国财长已经就首批政策法规上的改动达成一致：他们希望通过互相公开税务裁定的具体规则让其它成员国的公共财政人员有可能
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A%E5%8D%8F%E5%95%86%E6%89%93%E5%87%BB%E9%80%83%E7%A8%8E%E9%81%BF%E7%A8%8E/a-16831037">监督企业</a>履行纳税义务。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19216651/18719251" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18719251_401,00.jpg" alt="EU Kommissionschef Jean Claude Juncker Archiv Porträt " title="卢森堡泄密让容克“压力山大”"></a>
-<p>卢森堡泄密让容克“压力山大”</p>
-</div> <p>
-<b>政治上的丑态百出</b></p>
-<p>
-在卢森堡刑事法庭上的审判没有一点政治惊悚剧的味道，更像是司法特意安排的一场平淡无聊。普华永道的一位女证人用了好几个小时的时间陈述公司对相关税务资料保护的有多好、被告是否是偶然发现了这些材料还是专门寻找。</p>
-<p>
-辩护律师彭宁（Philippe Penning）对第一天的庭审感到满意："我们可以证明，戴乐图尔不是有针对性地去寻找那些税务资料，这在法律评估上有区别。"他同时也称赞了法庭，称庭审的气氛庄严肃穆。几天后，审判才会涉及到案件在政治上的那一部分，届时被告会陈述自己的动机。</p>
-<p>
-<b>对泄密者的批评</b></p>
-<p>
-支持者们在法庭外要求不应该审判戴乐图尔和他的同伴，而是应该向他们颁奖的同时，也有人对这名告密者发出了批评的声音。这些声音指出，他损害了卢森堡的形象。</p>
-<p>
-但与闻名世界的泄密者阿桑奇和斯诺登相比，戴乐图尔更不愿意抛头露面。第一天的庭审过去后，这个法国人很快从法庭的旁门消失，躲避了等在外面的媒体。</p>
-<p>
-律师们不愿意就量刑的种种可能性发表意见。观察人士相信，最后司法机关可能会做出能让其保全脸面的轻判。因为，任何重判都有可能增加政治形象受损的程度。更令人惊讶的是，提起诉讼的是企业咨询公司普华永道，难道这一丑闻本身对它来说还不够丢人吗？</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
