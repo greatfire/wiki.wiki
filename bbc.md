@@ -39,7 +39,7 @@
 </h2>
 <p>丹麦玩具制造商乐高公司承认，去年他们拒绝了中国艺术家艾未未购买乐高积木产品这一决定是一个“错误”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160428_coc_gussing_tw-tsai_inaugural_address" target="bbc-mirror">大家谈中国：国家定位明朗化是两岸和解共荣的出路</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国政府说，不久前正在准备降落的英航客机受到物体撞击可能根本与无人机没有关系。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_bbc_chinese_raido_4_debate" target="bbc-mirror">讨论：BBC中文搬香港“棋高一着还是馊主意”？</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>BBC国际台的一项调查结果显示，越来越多的人认为自己是“世界公民”，而非某个国家的公民。其中，有71%的中国受访者认为自己是“世界公民”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_hongkong_andrei_chang_kanwa" target="bbc-mirror">汉和杂志主编平可夫：铜锣湾书店事件令我决定离开香港</a>
 </h2>
