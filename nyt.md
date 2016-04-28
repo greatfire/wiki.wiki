@@ -44,7 +44,7 @@
 </h2>
 <p>研究文革心理学后果的普伦克斯指出，文革话题可以从个体记忆和公共讨论中消失，但它留下的心理创伤会不断延续。“内心的集权主义东西”让人们保持沉默，痴迷于成功。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                                    Dr. Tomas Plänkers                    托马斯·普伦克斯                    文化大革命于1966年爆...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160428/c28fed/" target="nyt-mirror">国内经济增长放缓，美联储宣布不加息</a>
 </h2>
@@ -112,6 +112,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160428/c28chinateng/" target="nyt-mirror">中国律师新书命运引发在华NGO自我审查争议</a>
+</h2>
+<p>人权律师滕彪称，美国律师协会反悔，拒绝出版他的一本新书。他还公开了该协会员工的邮件，其中写道有人担心出版该书会令中国政府不快。此事引发NGO自我审查争议。                    Gillian Wong/Associated Press                    腾彪。摄于2013年。                    北京——美国律师协会 (American Bar Association) 拒绝出版中国人权律师滕彪正在写作的一本可能具有煽动性的新书，但另外一些出版机构正在探寻发行它的可能性。“目前，美国有一些出版商正在和我联系，说是有兴趣出我的书，”滕彪在接...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28chinamonk/" target="nyt-mirror">来北京龙泉寺，和“贤二机器僧”谈谈人生</a>
 </h2>
 <p>中国民众对信仰的追求日渐迫切，对人工智能也兴趣盎然，穿着橙色僧袍、一脸稚气的贤二成了万人迷。寺院称希望以现代化方式传播佛法，但他真能为人们指点迷津吗？                Kim Kyung-Hoon/Reuters                北京西北部龙泉寺，一位僧人和机器人“贤二”，来拜访寺庙的人可以通过机器人的触摸屏获取建议。                北京——阿宝，也就是“功夫熊猫”系列电影中那个追寻智慧的主人公，也许会对这座中国寺庙激赏有加，这里生活着世界上首个机器人和尚。阿宝有翡翠宫，这里有龙泉寺，一个坐落于北京西北部山区的佛教寺庙。在怪石盘踞的凤凰岭，这个四面红...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20160427/c27primaries/" target="nyt-mirror">美大选初选：特朗普横扫五州，希拉里扩大优势</a>
 </h2>
 <p>特朗普获胜优势巨大，距离锁定共和党提名更近一步，也给克鲁兹施压更大压力，后者必须要在下周赢下印第安纳。希拉里的胜利则可能推动她提前获得提名资格。                Damon Winter/The New York Times                                                    Eric Thayer for The New York Times                    希拉里·克林顿周一在费城开展竞选活动。                    周二，唐纳德·J·特朗普(Donald J. Trump)在宾夕法尼亚、...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160307/c07kenya/" target="nyt-mirror">为与李宁竞争，耐克涉嫌贿赂肯尼亚田联</a>
-</h2>
-<p>当肯尼亚田联打算结束与耐克的赞助合同，转而选择中国品牌李宁时，耐克发起了各种攻势，最终用巨额“承诺奖金”保住了自己的地位。内幕曝光后，耐克成了丑闻的主角。                Simon Maina/Agence France-Presse — Getty Images                今年1月，肯尼亚长跑选手在内罗毕以北的东非大裂谷训练。                                    Simon Maina/Agence France-Presse — Getty Images                    去年11月，肯尼亚运动员在内...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
