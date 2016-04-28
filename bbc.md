@@ -99,7 +99,7 @@
 </h2>
 <p>慈善组织“无国界医师”说，一间该组织在叙利亚城市阿勒颇所支援的医院受到空袭，造成众多死伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
 </h2>
