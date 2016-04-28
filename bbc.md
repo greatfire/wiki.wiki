@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
+</h2>
+<p>新法律的详细条文还未有公布，但是根据过去发表的草稿，非政府组织将需要受到警方的监管，并且要申报资金来源。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160428_fooc_china_girl_guides" target="bbc-mirror">记者来鸿：奇人雷语--中国导游小姑娘</a>
 </h2>
 <p>不请自来的导游女郎文质彬彬、温文尔雅。说到“党”，却用了句全球通用的糙话。一不留神走嘴了、还是心里确实明白？</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>BBC国际台的一项调查结果显示，越来越多的人认为自己是“世界公民”，而非某个国家的公民。其中，有71%的中国受访者认为自己是“世界公民”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_hongkong_andrei_chang_kanwa" target="bbc-mirror">汉和杂志主编平可夫：铜锣湾书店事件令我决定离开香港</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_formosa_vietnam_fish" target="bbc-mirror">越南大批海产死亡 台企否认与污染有关</a>
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，台湾河静省的台塑河静钢铁厂被怀疑排放废水，造成生态灾难，影响渔民和相关行业人员生计。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160427_vid_china_golf_li_haotong" target="bbc-mirror">视频：中国高尔夫球手李昊桐希望进军里约</a>
-</h2>
-<p>从4月下旬的2016高尔夫深圳国际赛起，未来三个月的多项大赛对于希望入选里约奥运会中国高尔夫代表队的球员来说有关键意义；小将李昊桐与BBC中文网分享了未来展望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
