@@ -23,11 +23,23 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_key_facts" target="bbc-mirror">里约2016：倒数百日你需要知道的事</a>
+</h2>
+<p>谁会出现在里约？谁会成为社交网络大红人？还有多少条死鱼须从水里捞走？BBC一览里约奥运会倒数100日内的重点信息。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_us_copyright_piracy_china" target="bbc-mirror">美国继续将中国列入知识产权保护“优先观察名单”</a>
 </h2>
 <p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_rio_2016_olympics_flame" target="bbc-mirror">里约2016：奥运圣火在雅典移交巴西</a>
+</h2>
+<p>奥林匹克圣火在距离里约奥运开幕还有100天时移交给巴西组织方，火炬将于下周抵达巴西。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_china_aiib" target="bbc-mirror">美国：亚投行可起到“建设性补充作用”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160427_press_internet_firewall" target="bbc-mirror">英媒：俄罗斯互联网审查主管向中国取经</a>
 </h2>
 <p>《金融时报》周三（4月27日）刊登报道称：对一个专制政府来说，在收紧控制互联网需要找人帮忙时，还有谁能好得过中国的'防火墙'设计师呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_tibet_lobsangsangay" target="bbc-mirror">洛桑桑盖当选连任西藏流亡政府总理</a>
-</h2>
-<p>西藏流亡政府周三（4月27日）在印度达兰萨拉宣布，洛桑桑盖当选连任西藏流亡政府总理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_profile_harry_wu" target="bbc-mirror">新闻人物： “劳改基金会”创立人吴弘达</a>
-</h2>
-<p>中国著名人权活跃分子、劳改基金创立人吴弘达周二（4月26日）在洪都拉斯与朋友度假时发生意外离世，终年79岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
