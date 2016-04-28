@@ -44,7 +44,7 @@
 </h2>
 <p>研究文革心理学后果的普伦克斯指出，文革话题可以从个体记忆和公共讨论中消失，但它留下的心理创伤会不断延续。“内心的集权主义东西”让人们保持沉默，痴迷于成功。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                                    Dr. Tomas Plänkers                    托马斯·普伦克斯                    文化大革命于1966年爆...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160428/c28fed/" target="nyt-mirror">国内经济增长放缓，美联储宣布不加息</a>
 </h2>
@@ -98,7 +98,7 @@
 </h2>
 <p>朝鲜宣布下周召开劳动党代表大会，这是该党自1980年以来的第一次党代会，分析人士认为，金正恩很可能利用这次大会巩固自己的领导地位。                Franck Robichon/European Pressphoto Agency                位于朝鲜首都平壤的一座纪念雕塑，纪念朝鲜劳动党的成立。                韩国首尔——朝鲜周三表示，将于下周召开劳动党第七次代表大会，劳动党是朝鲜的执政党。这将是该国三十多年来最大的一次政治大会，大会很可能成为国家领导人金正恩巩固自己权威的平台。劳动党中央政治局常委会宣布，将于下周五召开代表大会，并表示，劳动...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/cc28macfarquhar2/" target="nyt-mirror">哈佛文革专家评当年毛主席与今日习主席（下）</a>
 </h2>
