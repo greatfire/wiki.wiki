@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
+</h2>
+<p>来自韩国的消息说，朝鲜在周四（28日）上午发射了一枚类似导弹的飞行物，但是升空之后不久就坠落海中。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
 </h2>
 <p>印度尼西亚警方称，他们周日（24日）在印尼中苏拉威西省坡苏县与恐怖分子桑托索领导的武装团体交火中，击毙1名中国维族男子。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>新法律的详细条文还未有公布，但是根据过去发表的草稿，非政府组织将需要受到警方的监管，并且要申报资金来源。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160428_fooc_china_girl_guides" target="bbc-mirror">记者来鸿：奇人雷语--中国导游小姑娘</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>BBC国际台的一项调查结果显示，越来越多的人认为自己是“世界公民”，而非某个国家的公民。其中，有71%的中国受访者认为自己是“世界公民”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_hongkong_andrei_chang_kanwa" target="bbc-mirror">汉和杂志主编平可夫：铜锣湾书店事件令我决定离开香港</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普发表外交政策演说</a>
-</h2>
-<p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普谈“美国优先”外交政策</a>
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
 <p>
