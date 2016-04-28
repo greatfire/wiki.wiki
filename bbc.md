@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_us_copyright_piracy_china" target="bbc-mirror">美国继续将中国列入知识产权保护“优先观察名单”</a>
+</h2>
+<p>美国贸易代表署公布年度“特别301报告”，将中国、俄罗斯和印度等11个国家列入奥巴马政府的“优先观察名单”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160427_us_china_aiib" target="bbc-mirror">美国：亚投行可起到“建设性补充作用”</a>
 </h2>
 <p>美国财政部国际办公室主任希茨发表谈话说，美国财政部首先需要看到亚投行积极的运作记录，然后才能考虑投资问题。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>美国国会数位共和党议员指出，美军在南海人工岛礁12海里范围内开展的“航行自由”行动应该成为常规行动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_indonesia_us_china" target="bbc-mirror">印尼将利用微型卫星监视非法捕捞渔船</a>
 </h2>
 <p>印尼政府和美国Spire Global公司签署协议，印尼将使用这家公司的微型卫星提供的数据，确定在自己水域内非法捕鱼的渔船位置。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普讲演抨击奥巴马外交政策</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160427_profile_harry_wu" target="bbc-mirror">新闻人物： “劳改基金会”创立人吴弘达</a>
 </h2>
 <p>中国著名人权活跃分子、劳改基金创立人吴弘达周二（4月26日）在洪都拉斯与朋友度假时发生意外离世，终年79岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160427_fooc_french_police" target="bbc-mirror">记者来鸿：法国人学会爱警察了</a>
-</h2>
-<p>在法国，警察长期被看作打压的工具。巴黎连遭血案后，警察成为人们心目中的英雄。去年，报名当警察的法国人创下历史纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
