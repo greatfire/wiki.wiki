@@ -51,7 +51,7 @@
 </h2>
 <p>韩国表示，朝鲜一天两次试射中程弹道导弹，结果都失败，联合国秘书长发言人杜加里克表示，朝鲜此举令人不安，敦促平壤停止进一步挑衅。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160428_volkswagen_bosses_pay" target="bbc-mirror">大众汽车亏损严重但高层仍拿高额薪金</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>来自韩国的消息说，朝鲜在周四（28日）上午发射了一枚类似导弹的飞行物，但是升空之后不久就坠落海中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_twletter_tw-new-goverment_tsai_in-wen" target="bbc-mirror">台湾来鸿：引起支持者不安的蔡英文政府</a>
 </h2>

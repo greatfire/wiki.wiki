@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29china/" target="nyt-mirror">中国立法授权公安部门管理境外NGO</a>
+</h2>
+<p>周四通过的《境外NGO管理法》要求外国非政府组织必须在公安部门注册，并必须有一个中国合作方。未获官方批准的机构将不得不撤出中国。                Elizabeth Dalziel/Associated Press                2009年，绿色和平在北京举办的关于气候变化的活动。                                    Pool photo by Iori Sagisawa                    在习近平的掌权之下，中国对外国NGO组织的疑虑日益增长。                    北京——周四，中国在习近平...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160427/t27chernobyl/" target="nyt-mirror">核灾30周年：给切尔诺贝利罩上安全外壳</a>
 </h2>
 <p>1986年的核灾难爆发只用几秒钟，彻底的清理和保护却还需要超过一个世纪的时间。在切尔诺贝利事故30周年之际，一个金属穹顶接近完工，将用于封存危险的放射性物质。                William Daniels for The New York Times                                在1986年4月26日的晚上，在当时的苏联加盟共和国乌克兰的切尔诺贝利核电站，工程师们对4号反应堆进行了安全测试。事情并不顺利。几秒钟后，反应堆中铀和石墨堆芯的功率飙升到失控状态，导致蒸汽爆发，随后发生的大火将放射性粒子喷入了大气层。根据苏联的官方描述，数十名车间工人和...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/cc28macfarquhar2/" target="nyt-mirror">哈佛文革专家评当年毛主席与今日习主席（下）</a>
 </h2>
 <p>今日中国对文革最大的误解有哪些？学术界关于文革的突破性研究又有哪些？85岁的中国历史学家马若德在访谈中阐述了文革对当今中国社会与政治的影响。                Associated Press                1967年2月10日，在北京游行的红卫兵。他们抬着一幅毛泽东像，还举着显示他们属于哪些学联的旗帜。                                    Michael Forsythe/The New York Times                    马若德                    哈佛文革专家马若德谈毛时代与习时代（上...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20160428/c28uighur/" target="nyt-mirror">维族学者狱中获得国际人权大奖提名</a>
-</h2>
-<p>因民族分裂罪名被中国判处无期徒刑的维族学者伊力哈木成为马丁·恩纳尔斯人权捍卫者奖今年的三名最终候选人之一。该人权组织赞扬了伊力哈木为民族对话作出的努力。                Andy Wong/Associated Press                2013年2月，维族学者伊力哈木在北京的家中。                日内瓦——一位因分裂国家罪在中国监狱服无期徒刑的知名维吾尔学者，周三被一项著名的人权奖评选为最终候选人之一，理由是他试图在中国动乱的新疆地区促进对话。总部设在瑞士的马丁·恩纳尔斯基金会(Martin Ennals Foundation)，将学者伊力哈木·...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
