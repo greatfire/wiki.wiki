@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
+</h2>
+<p>印度尼西亚警方称，他们周日（24日）在印尼中苏拉威西省坡苏县与恐怖分子桑托索领导的武装团体交火中，击毙1名中国维族男子。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_ba" target="bbc-mirror">英国政府调查：未曾有无人机撞客机</a>
 </h2>
 <p>英国政府说，不久前正在准备降落的英航客机受到物体撞击可能根本与无人机没有关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_us_trump_foreign_policy" target="bbc-mirror">美国大选：特朗普谈“美国优先”外交政策</a>
 </h2>
 <p>美国共和党总统参选人特朗普在首都华盛顿发表讲话表示，如果当选总统，将寻求与俄罗斯和中国改善关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160427_germany_bnd" target="bbc-mirror">德国联邦情报局负责人将提前离任</a>
-</h2>
-<p>德国联邦情报局(BND)负责人辛德勒（Gerhard Schindler）将离任，有报道称他是被排挤出去的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
