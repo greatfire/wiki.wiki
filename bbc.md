@@ -87,7 +87,7 @@
 </h2>
 <p>今年初以压倒性选票赢得大选的新任总统蔡英文，即将在下个月上任，但其任命由林全组织的新政府，还未上任就已引起了支持者间的不安。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
 </h2>
