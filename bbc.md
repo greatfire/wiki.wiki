@@ -33,7 +33,7 @@
 </h2>
 <p>“一个中国、两个国家”，希望能由蔡英文主席在520就职演说中提出</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_hk_press_freedom" target="bbc-mirror">“自由之家”报告令香港新闻自由再受关注</a>
 </h2>
