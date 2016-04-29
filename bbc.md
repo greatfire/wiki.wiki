@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_us_carrier_hk_denied" target="bbc-mirror">南海对抗或升级 北京拒美航母靠港请求</a>
+</h2>
+<p>中国拒绝美国航母斯坦尼斯号在港停靠。有分析认为，这可能是南海局势再度升级前兆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_norway_helicopter_crash" target="bbc-mirror">挪威直升机空难“已经造成11人丧生”</a>
 </h2>
 <p>救援人员说，一架直升机在挪威西部城市卑尔根坠毁，造成11人死亡，另有二人失踪。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>上海虹口的“海乃家”曾是40名来自中国、朝鲜和日本的慰安妇被迫“服务”的场地。年初因城市规划计划曾面临拆除危机，也引发了人们关于“如何保留特殊历史记忆”的思考。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_south_africa_zuma_supreme_court" target="bbc-mirror">南非高等法院复议对总统祖马腐败指控</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普在加利福尼亚州举行集会之际，场外数百名抗议者阻塞交通。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_australia_china_deal_reject" target="bbc-mirror">澳洲政府再次拒绝中资财团购入最大牧场</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_cuba_visit_philip_hammond" target="bbc-mirror">英外交大臣哈蒙德访问古巴望“建立新联系”</a>
 </h2>
 <p>英国外交及联邦事务大臣菲利普·哈蒙德对古巴进行历史性访问，透露英国将在能源、教育和文化等方面与古巴达成合作协议。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_nkorea_skorea_us_spying" target="bbc-mirror">朝鲜判处美籍韩国人金东哲10年劳教</a>
-</h2>
-<p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
