@@ -123,7 +123,7 @@
 </h2>
 <p>最新《中国家庭财富调查报告》显示，2015年中国家庭人均财富为144197元人民币，网民纷纷表示“拖后腿”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_helicopters_everest" target="bbc-mirror">珠峰观光直升飞机“可能促发雪崩”</a>
 </h2>
