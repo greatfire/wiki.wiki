@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_kenya_ivory_summit" target="bbc-mirror">为禁象牙买卖 肯尼亚将销毁105吨象牙</a>
+</h2>
+<p>肯尼亚大象数量正逐年减少，为杜绝日趋严重偷猎，政府决心于周六烧毁105吨象牙。目前相关事宜已准备完毕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_who_is_localism_hk-people" target="bbc-mirror">BBC中文周末阅读：谁是香港本土派？</a>
 </h2>
 <p>本土主义近几年在香港兴起，亦有不同本土团体成立。BBC中文网介绍其中三个较为人熟悉的本土派团体。</p>
@@ -130,12 +136,6 @@
 <p>科罗拉多州，消遣用大麻合法化催生一连串新兴产业，引来一大批过瘾游客。早餐前，私家小客栈已成烟雾缭绕的仙境……</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_hongkong_gucci_paper_offerings" target="bbc-mirror">知名时装品牌古驰要求香港纸扎铺停售带商标祭品</a>
-</h2>
-<p>国际知名时装品牌古驰（Gucci）向香港最少两间售卖纸扎供品的店铺发出警告信，指其货品有品牌商标，侵犯版权，并要求店铺停止售卖货品。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
