@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美国副国务卿布林肯：期待与台湾首位女领导人合作</a>
+</h2>
+<p>美国国务院副国务卿布林肯当地时间星期四（4月28日）在众议院听证会上表示，美国期待与台湾的首位女总统和各党领袖合作，进一步强化美台关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_royal_mail_cat" target="bbc-mirror">英国猫咪张牙舞爪 邮递员拒绝送邮件</a>
 </h2>
 <p>皇家邮政引述邮递员的报告说，每当邮递员从投信口推入信件的时候，桑普森夫妇豢养的猫咪就会立即抢走信件，让邮递员的手指处于受伤的危险之中。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>“六四”民主运动后逃离中国的吕京花在美国纽约发表谈话说，“我要去达兰萨拉见达赖喇嘛，这就是他们拒绝给我签证的原因。”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_us_china_law_ngo" target="bbc-mirror">中国通过境外NGO管理法 美国深表关切</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_bbc_chinese_raido_4_debate" target="bbc-mirror">讨论：BBC中文搬香港“棋高一着还是馊主意”？</a>
 </h2>
 <p>BBC欲将中文服务的主体从伦敦搬迁香港的计划引起关注争论。BBC编辑方针及记者的安全、否能绕开中国政府封堵是争论焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_china_law_ngo" target="bbc-mirror">中国通过法律监管外国非政府组织在华活动</a>
-</h2>
-<p>新法律的详细条文还未有公布，但是根据过去发表的草稿，非政府组织将需要受到警方的监管，并且要申报资金来源。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
