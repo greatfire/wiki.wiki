@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160429_press_review_gay_film_approved" target="bbc-mirror">英媒：中国罕见放行同性恋影片《寻找罗麦》</a>
+</h2>
+<p>本周的《经济学人》杂志从中国允许放映一部反映同性恋题材的影片讨论中国近年来同性恋权利的一些变化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_moon" target="bbc-mirror">“中国计划在2036年前实现载人登月”</a>
 </h2>
 <p>中国一位航天高官表示，北京计划在2036年之前派宇航员登陆月球。《中国日报》说，这标志着“中国首次确认其载人探月计划”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_tw_jp_fish_boat_dispute" target="bbc-mirror">台日渔船扣留案延烧 台湾官方将派船巡护</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_vietnam_us_weapons" target="bbc-mirror">美国政府支持取消对越南武器出口限制</a>
 </h2>
 <p>美国参议院军事委员会主席麦凯恩在听证会上询问美国国防部长卡特是否支持解除有关限制，卡特对此做出了肯定的回答。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_un_nkorea_missiles" target="bbc-mirror">联合国安理会28日讨论朝鲜发射导弹事件</a>
-</h2>
-<p>韩国表示，朝鲜一天两次试射中程弹道导弹，结果都失败，联合国秘书长发言人杜加里克表示，朝鲜此举令人不安，敦促平壤停止进一步挑衅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
