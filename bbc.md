@@ -33,7 +33,7 @@
 </h2>
 <p>澳洲政府周五（4月29日）宣布因不符合国家利益，所以阻止中资财团购入基德曼公司。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160429_fooc_breakfast_plus_cannabis" target="bbc-mirror">记者来鸿：早餐加大麻 生意好兴隆</a>
 </h2>

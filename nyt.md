@@ -92,7 +92,7 @@
 </h2>
 <p>周四通过的《境外NGO管理法》要求外国非政府组织必须在公安部门注册，并必须有一个中国合作方。未获官方批准的机构将不得不撤出中国。                Elizabeth Dalziel/Associated Press                2009年，绿色和平在北京举办的关于气候变化的活动。                                    Pool photo by Iori Sagisawa                    在习近平的掌权之下，中国对外国NGO组织的疑虑日益增长。                    北京——周四，中国在习近平...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29zhou-1976/" target="nyt-mirror">周恩来的逝世留给中国一个不确定的未来</a>
 </h2>
