@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美副国务卿布林肯：期待与台湾首位女总统合作</a>
+</h2>
+<p>美国国务院副国务卿布林肯当地时间星期四（4月28日）在众议院听证会上表示，美国期待与台湾的首位女总统和各党领袖合作，进一步强化美台关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美国副国务卿布林肯：期待与台湾首位女领导人合作</a>
 </h2>
 <p>美国国务院副国务卿布林肯当地时间星期四（4月28日）在众议院听证会上表示，美国期待与台湾的首位女总统和各党领袖合作，进一步强化美台关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_china_japan_li_kishida" target="bbc-mirror">日外相岸田文雄访华“基本确定与李克强会谈”</a>
+</h2>
+<p>日本外相岸田文雄于周五（4月29日）访问中国，日本媒体指他已经基本确定将会在北京与中国国务院总理李克强会谈。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
 </h2>
 <p>印度尼西亚警方称，他们周日（24日）在印尼中苏拉威西省坡苏县与恐怖分子桑托索领导的武装团体交火中，击毙1名中国维族男子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_ba" target="bbc-mirror">英国政府调查：未曾有无人机撞客机</a>
-</h2>
-<p>英国政府说，不久前正在准备降落的英航客机受到物体撞击可能根本与无人机没有关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_bbc_chinese_raido_4_debate" target="bbc-mirror">讨论：BBC中文搬香港“棋高一着还是馊主意”？</a>
-</h2>
-<p>BBC欲将中文服务的主体从伦敦搬迁香港的计划引起关注争论。BBC编辑方针及记者的安全、否能绕开中国政府封堵是争论焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
