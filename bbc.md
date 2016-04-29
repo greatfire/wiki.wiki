@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_panama_canal_china" target="bbc-mirror">巴拿马运河扩建竣工 中国货船将首先通过</a>
+</h2>
+<p>巴拿马政府官员表示，巴拿马运河扩建竣工仪式将在6月举行，届时一艘中国货船将首先通过。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_russia_submarine_fire" target="bbc-mirror">俄罗斯太平洋舰队一退役核潜艇起火</a>
 </h2>
 <p>俄罗斯太平洋舰队一艘退役核潜艇意外起火。出事点位于堪察加半岛维柳钦斯克基地。目前火势已被控制。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>习近平的“足球梦”促使中国富豪不断投巨资收购海外劲旅。中国投资者出价购买意大利AC米兰足球俱乐部。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_tw_jp_fish_boat_dispute" target="bbc-mirror">台日渔船扣留案延烧 台湾官方将派船巡护</a>
 </h2>
 <p>台湾渔船日前被日方扣留一案，台日双方始终坚持立场。台官方今日召见驻日代表表达抗议，未来更将派船巡护。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160429_icahn_apple_shares" target="bbc-mirror">担忧中国前景 投资家伊坎抛售全部苹果股票</a>
-</h2>
-<p>美国著名投资家卡尔·伊坎（Carl Icahn）抛售了他持有的苹果电脑公司的所有股票，他称苹果公司在中国的盈利前景让他感到担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
