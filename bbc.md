@@ -21,7 +21,7 @@
 </h2>
 <p>在南海局势持续升温之际，五角大楼说中国拒绝了以美国“斯坦尼斯”号为首的航母战斗群访问香港的要求。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_panama_canal_china" target="bbc-mirror">巴拿马运河扩建竣工 中国货船将首先通过</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>习近平的“足球梦”促使中国富豪不断投巨资收购海外劲旅。中国投资者出价购买意大利AC米兰足球俱乐部。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>本周的《经济学人》杂志从中国允许放映一部反映同性恋题材的影片讨论中国近年来同性恋权利的一些变化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_average_income" target="bbc-mirror">《中国家庭财富调查报告》引发中国网民质疑</a>
 </h2>
