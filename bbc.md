@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_ac_milan_football" target="bbc-mirror">习近平足球梦 中国富豪拟7亿欧元购AC米兰</a>
+</h2>
+<p>习近平的“足球梦”促使中国富豪不断投巨资收购海外劲旅。中国投资者出价购买意大利AC米兰足球俱乐部。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
 </h2>
 <p>中国和俄罗斯指责美国在朝鲜半岛部署导弹防御系统的计划。而不到24小时前朝鲜进行了两次弹道导弹试验。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>南非高等法院做出裁决称，应该对总统祖马的783项腐败指控进行司法复议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160429_press_review_gay_film_approved" target="bbc-mirror">英媒：中国罕见放行同性恋影片《寻找罗麦》</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160429_icahn_apple_shares" target="bbc-mirror">担忧中国前景 投资家伊坎抛售全部苹果股票</a>
 </h2>
 <p>美国著名投资家卡尔·伊坎（Carl Icahn）抛售了他持有的苹果电脑公司的所有股票，他称苹果公司在中国的盈利前景让他感到担忧。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_us_primaries_trump_clashes" target="bbc-mirror">美国大选：示威者场外抗议特朗普加州集会</a>
-</h2>
-<p>美国共和党总统候选人特朗普在加利福尼亚州举行集会之际，场外数百名抗议者阻塞交通。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
