@@ -57,13 +57,13 @@
 </h2>
 <p>中国拒绝美国航母斯坦尼斯号在港停靠。有分析认为，这可能是南海局势再度升级前兆。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_norway_helicopter_crash" target="bbc-mirror">挪威直升机空难“已经造成11人丧生”</a>
 </h2>
 <p>救援人员说，一架直升机在挪威西部城市卑尔根坠毁，造成11人死亡，另有二人失踪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时戴帽人提供资金人出庭</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">中信证券总经理等因去年股灾被正式批捕</a>
 </h2>
 <p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160429_uk_labour_antisemite_row" target="bbc-mirror">英国：工党突遇“反犹门” 选举季节内斗升温</a>
 </h2>
 <p>英国工党接连两人因反犹太言论被停职处分，随着选季临近，党内斗争山雨欲来……</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160429_vid_shanghai_comfort_women" target="bbc-mirror">上海“海乃家”拆迁引发特殊历史记忆</a>
 </h2>
