@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IfYt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拒绝美军航母停靠香港</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)美国国防部发言人厄尔班(Bill Urban)说，美军航母战斗群停靠香港已经有许多年的历史，但是这次的停泊请求被拒绝。他还透露，目前，第七舰队旗舰"蓝岭号"正停泊香港；美方希望"蓝岭号"能够继续停靠。</p>
+<p>
+中国官方暂时没有对此事置评。</p>
+<p>
+美国太平洋舰队司令哈里斯（Harry Harris）今年曾表示，中国"明确地在南中国海实施军事化"。而中国方面则认为美军进入南海争议海域"自由巡航"是"挑衅行为"。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,5748884_4,00.jpg" alt="Hongkong Flash-Galerie">
+</div> <p>
+<b>中美关系晴雨表</b></p>
+<p>
+就在今年4月15日，美国国防部长卡特(Ashton Carter)
+<a href="http://dw.com/zh/%E7%BE%8E%E9%98%B2%E9%95%BF%E7%99%BB%E8%88%AA%E6%AF%8D%E6%B8%B8%E5%BC%8B%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7/a-19191153">登上了正在通过南中国海水域的"斯坦尼斯号"航母</a>，再次强调了美方对南海航行自由的关切。而在3月初，
+<a href="http://dw.com/zh/%E7%BE%8E%E6%A0%B8%E5%8A%A8%E5%8A%9B%E8%88%AA%E6%AF%8D%E6%88%98%E6%96%97%E7%BE%A4%E8%BF%9B%E5%85%A5%E5%8D%97%E6%B5%B7/a-19094306">该航母战斗群也曾经驶入南中国海争议海域进行巡航</a>。</p>
+<p>
+殖民地时期，香港一直是各国军舰在东亚地区的重要补给港口，美军舰艇也时常停靠香港。而在香港回归中国之后，根据香港《基本法》规定，事先得到中央人民政府的特别许可后，外国军用船只可以进入香港。而中美双方也在1997年初，达成额外协议，允许美国军舰在香港回归后继续到香港进行维修和补给。</p>
+<p>
+此后，美军舰艇能否停靠香港，也成为了两国关系的晴雨表。2001年，美中两国军机南海相撞事件之后，美国军舰就一度被拒绝停靠香港。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IfWY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“私募一哥”徐翔等人涉内幕交易被批捕</a>
 </h2>
 <p>
@@ -266,7 +297,7 @@ NGO人士可以不发出批评的声音吗？一年前，在哥廷根大学（Un
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IfKn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">闲话德国：歌德与中国皇帝</a>
 </h2>
@@ -402,7 +433,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1If9x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府欲修劳动法 法国人民不买账！</a>
 </h2>
@@ -459,7 +490,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1If4E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨德、南海：中俄立场一致</a>
 </h2>
@@ -824,75 +855,6 @@ rechts
 莱特认为特朗普还是无法得到共和党内传统外交政策势力的认可，"很多人会担心他将与美国的竞争对手达成什么交易"。因为特朗普没有提及乌克兰危机，还暗示他可以同俄罗斯谈判某种新的双边关系。此外他在谈及中国的时候，仅将其视为经济上的，而非地缘政治的挑战。 </p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IeVg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">节节败退，克鲁兹邀前惠普女CEO做搭档</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"她是小心的、慎重的、严肃的。她不会慌乱"，共和党总统候选人、得克萨斯州联邦参议员克鲁兹（Ted Cruz）这样评价他经过大量"考量和祈祷"挑选的这位竞选搭档（如克鲁兹出任美国总统，菲奧莉娜将担任副总统）。她就是惠普前总裁菲奧莉娜（Carly Fiorina）。</p>
-<p>
-通常而言，美国总统候选人会在得到党内提名后再公布搭档人选。然而面对特朗普的势如破竹、周二再次横扫5个州的初选，克鲁兹已经有些难以招架。很多观察人士认为，克鲁兹宣布竞选搭档一举是绝地一搏。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221964/18766846" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18766846_404,00.jpg" alt="USA Präsidentschaftswahl 2016 Kandidaten Carly Florina" title="61岁的菲奧莉娜之前也参加了美国总统竞选、希望获得共和党的提名"></a>
-<p>61岁的菲奧莉娜之前也参加了美国总统竞选、希望获得共和党的提名</p>
-</div> <p>
-在受任演讲中，菲奧莉娜说，对于克鲁兹的邀请感到"非常自豪和受宠若惊"。她说"这是一场为了我们党的灵魂以及我们国家未来的战斗"。她还与克鲁兹的两个女儿一起唱了一首歌。</p>
-<p>
-<b>有争议的前惠普总裁</b></p>
-<p>
-菲奧莉娜从不讳言她对特朗普和希拉里的批评态度，同时是克鲁兹最鲜明的盟友。尽管她从未在政治领域担任公职，不过作为前美国电话电报公司（AT&T）高管以及前惠普公司CEO，她的知名度很高。</p>
-<p>
-"卡莉（菲奧莉娜的名）从不会被恶霸吓倒，"克鲁兹在宣布搭档的集会上讲。"一次又一次，卡莉跨越了难以逾越的障碍。"</p>
-<p>
-尽管如此，菲奧莉娜的职业生涯并非毫无争议：在2005年，她面对盈利不佳而被迫从惠普辞职，而在她掌舵的6年中，约3万人丢掉饭碗。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221964/19219296" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19219296_404,00.jpg" alt="Donald Trump Rede Washington" title="特朗普捷报频传，周二再次横扫5个州的初选"></a>
-<p>特朗普捷报频传，周二再次横扫5个州的初选</p>
-</div> <p>
-现年61岁的菲奧莉娜之前也参加了美国总统竞选、希望获得共和党的提名，然而在2月新罕布什尔州的失利后退选。</p>
-<p>
-<b>来自四面八方的批评</b></p>
-<p>
-面对克鲁兹此举，在共和党总统候选人中领跑的特朗普称这"完全是浪费时间"，是"试图营救即将失败的竞选的一个绝望尝试"。他还说，"克鲁兹完全没有胜利的可能"。</p>
-<p>
-在社交媒体上，特朗普的话得到了支持者的响应，他们称克鲁兹与菲奧莉娜是一个失败的组合。</p>
-<p>
-很多美国民主党人也攻击克鲁兹此举，并借此联系克鲁兹的移民政策和菲奧莉娜的业绩。"形容此举的最好方式是刻薄与更刻薄，"加州参议员鲍克斯（Barbara Boxer）说，"他想把人们从这个国家赶出去，而她让这个国家成千上万人失业。真是绝配"。</p>
-<p>
-目前，克鲁兹想要获得提名，异常艰难。特朗普已获得了提名所需的77%的党代表票。目前克鲁兹要做的是说服足够多的党代表，在7月的总统候选人提名大会支持他。</p>
-<p>
-<b>桑德斯裁员</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221964/19199878" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19199878_404,00.jpg" alt="USA New York Vorwahlen Bernie Sanders"></a>
-
-</div> <p>
-在民主党阵营，68岁的希拉里·克林顿赢得了周二5场初选中的4场，相对于桑德斯（Bernie Sanders）的领先优势明显。</p>
-<p>
-桑德斯在近日接受《纽约时报》采访时，宣布其竞选团队裁员一事。据CNN等美国媒体援引桑德斯竞选团队经理威弗尔（Jeff Weaver ）称，该团队将裁员200余人，团队规模从目前的550人减至325-350人。而威弗尔也表示，该团队人员规模曾超过1000人。</p>
-<p>
-威弗尔对CNN说，目前剩下的州不多了，不需要那么多人手了，"这对于每个竞选团队而言都是很正常的发展"。一名桑德斯的幕僚也进行了类似的表态。</p>
-<p>
-在接受《纽约时报》采访时，桑德斯表示不会退出初选，希望集中火力改善选情。然而很多选战专家认为，桑德斯已经认识到自己无法扭转大局，开始准备收场。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
