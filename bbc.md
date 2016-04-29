@@ -63,7 +63,7 @@
 </h2>
 <p>中国著名钢琴家李云迪在伦敦皇家节日大厅的《肖邦传奇》演奏会受到各界一致好评。他为什么会选择肖邦为主攻方向？ 希望此文为您提供答案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_lego_admits_aiweiwei_mistake" target="bbc-mirror">乐高承认在艾未未风波中犯了“错误”</a>
 </h2>
