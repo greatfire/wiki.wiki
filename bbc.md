@@ -45,7 +45,7 @@
 </h2>
 <p>美国参议院军事委员会主席麦凯恩在听证会上询问美国国防部长卡特是否支持解除有关限制，卡特对此做出了肯定的回答。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_un_nkorea_missiles" target="bbc-mirror">联合国安理会28日讨论朝鲜发射导弹事件</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>丹麦玩具制造商乐高公司承认，去年他们拒绝了中国艺术家艾未未购买乐高积木产品这一决定是一个“错误”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160428_coc_gussing_tw-tsai_inaugural_address" target="bbc-mirror">大家谈中国：国家定位明朗化是两岸和解共荣的出路</a>
 </h2>
