@@ -93,7 +93,7 @@
 </h2>
 <p>最新《中国家庭财富调查报告》显示，2015年中国家庭人均财富为144197元人民币，网民纷纷表示“拖后腿”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_helicopters_everest" target="bbc-mirror">珠峰观光直升飞机“可能促发雪崩”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾渔船日前被日方扣留一案，台日双方始终坚持立场。台官方今日召见驻日代表表达抗议，未来更将派船巡护。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160429_icahn_apple_shares" target="bbc-mirror">担忧中国前景 投资家伊坎抛售全部苹果股票</a>
 </h2>

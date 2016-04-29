@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IfWY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“私募一哥”徐翔等人涉内幕交易被批捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在2015年中国股市暴跌后，中国当局加紧对涉嫌操纵证券交易的行为进行调查。这场造成市值蒸发高达5万亿美元的股灾，恰恰发生在在官方媒体鼓励公众购买股票后。外界普遍认为，中国共产党企图通过此举转移投资者的怒火。 </p>
+<p>
+中国官方媒体新华社引述青岛市公安机关报道，泽熙投资管理有限公司法定代理人、总经理徐翔去年11月2日被拘，他被指控"操纵证券市场及内幕交易"，于近日依法批准逮捕。</p>
+<p>
+青岛市公安局负责经济犯罪的一名雇员在回答美联社提问时表示，对该案无可奉告。中国公安部则未回应询问电话。</p>
+<p>
+新华社报道还指出，中信证券股份有限公司总经理程博明、经纪业务发展委员会行政负责人刘军、权益投资部负责人许骏等人涉嫌犯罪，也于近日被依法批捕。报道并未阐述细节，仅透露上述案件均在进一步侦办中。</p>
+<p>
+2014年末，在官方媒体报道股价低廉后，沪指"五连阳"上涨逾150点，投资者因此相信北京政府在必要时会注资拉抬股市。</p>
+<p>
+2015年6月12日中国股市一度达到峰值，但银行监管机构的政策调整引起投资者质疑，北京可能撤出对股市的支持，大盘指数随之下跌逾30%，造成在靠近峰值时入场的投资新手损失惨重。中国股市急坠引发普通股民抱怨，政府的政策让少数内部人士获利，却让小股民买单。北京随即出台救市措施，去年7月决定禁止持股5%以上的大股东在6个月内减持股份，并要求上市购公司回购其公司股票。</p>
+<p>
+中国公安部在7月12日发表的一份声明中透露，工作组在对涉嫌恶意做空股市的机购和个人进行调查时发现，"有证据显示，个别贸易公司涉嫌操纵证券期货交易等犯罪线索。"声明还透露，目前正在进行刑事调查，没有透露进一步细节。</p>
+<p>
+新华社去年8月报道称，中信证券包括执委会委员徐刚在内的8名骨干被带走调查。同年9月15日，中信证券发布公告，该公司总经理程博明、经纪业务发展与管理委员会运营管理部负责人于新利和信息技术中心汪锦岭等人，"因涉嫌内幕交易、泄露内幕信息"遭到公安机关调查。去年11月，中信证券、国信证券以及海通证券分别透露正接受调查。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1If9j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新NGO法案意在区分"好""坏"NGO</a>
 </h2>
 <p>
@@ -90,7 +116,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IfQ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：给不速之客的紧箍咒</a>
 </h2>
@@ -867,71 +893,6 @@ rechts
 在接受《纽约时报》采访时，桑德斯表示不会退出初选，希望集中火力改善选情。然而很多选战专家认为，桑德斯已经认识到自己无法扭转大局，开始准备收场。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Icl9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人大批准《境外NGO管理法》</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)中国人大常委会周四（4月28日）批准了《境外NGO管理法》。<br><br>
-中国人大网发表了新闻发布会的文字实录。人大常委会法工委副主任张勇表示，法律草案二审稿是在2015年4月公布的，到今天通过这部法律用了整整一年的时间。过程中也包括专门去听取了在华活动的很多境外的非政府组织的意见和建议，比如国际地质科学联合会秘书处、美国能源基金会北京办事处、英国国际救助儿童会北京代表处，还有德国工商大会、英国英中贸易协会等等。<br><br>
-《人民日报》记者提问说：境外有担忧，制定这部法律是否意味着中国会收紧境外非政府组织来华活动的政策？张勇表示：“这个完全没有必要担心”，“但是，我想也毋庸讳言，的确有极少数的境外非政府组织企图或者已经做过了危害中国社会稳定和国家安全的事情”。<br><br>
-《金融时报》记者问及国外资金来源的问题。公安部境外非政府组织管理办公室负责人郝云宏回答说：“这个方面我们不是担心什么问题”，“但是我们也注意到，也有极少数的境外非政府组织通过资金的渠道和方法，从事一些损害中国的国家安全、利益和其他违法犯罪的事情”。<br><br>
-法新社记者提问说：“损害国家安全、损害国家利益、煽动分裂国家活动，这些概念比较模糊。您说过已经有个别国外的NGO在中国从事损害中国利益的活动，您可以详细介绍一下吗？这些NGO是什么？他们干过什么？另外，损害国家的利益，或者损害国家安全，跟损害共产党的安全是一回事吗？”郝云宏回答说：“任何一个国家都不允许任何组织和个人从事损害国家安全的行为。”</p>
-<p>
-英国广播公司记者问说：“我还是不明白，那种损害中国国家利益的NGO是什么样的NGO？可以举个例子吗？...做关于中国人权问题的工作的组织可以在中国当NGO吗？”人大常委会法工委社会法室巡视员郭林茂回答说：“我看了法国法律有这么一个规定，任何社会团体，其宗旨不得破坏法国领土完整，不得反对共和国政体，不得违反法律和社会风俗，否则不予批准成立。所以说什么叫危害国家利益，那就是国家的领土完整、国家政权的维护及广大人大群众的利益，这就是国家利益。”<br><br><strong>国际广泛关注 颇受争议</strong><br><br>
-此前，人大常委会对该草案进行了第三次审议。根据这份草案，中国公安部门将拥有对被怀疑的境外非政府组织(NGO)进行约谈负责人、停止活动、列入黑名单这三项权力。新华社报道中称，三审稿中新增加的这三项权力，主要针对的是"危害国家安全、颠覆国家政权、分裂国家"等情形。人权组织批评该法案可允许警方在未提出正式指控的情况下将NGO工作人员关押最长15天，并没收材料设备。<br><br>
-这部《境外非政府组织管理法》自从两年前浮出水面以来，一直充满着争议。去年，该法律草案第二次审议期间，欧美国家的政府、商业、学术机构纷纷表达了忧虑，认为该法案一旦获通过，将极大地限制外国NGO在华的运作，进而阻碍NGO领域的国际交流，损害中国公民社会的发展。<br><br>
-目前，在华运作的境外NGO或境外资助的中国本土NGO有上千家，业务领域既包括体育、动物保护等领域，也涵盖人权、法治等敏感议题。许多境外NGO选择与中国的学术、社会机构进行合作，由此也游走在法律的灰色地带；这也给中国当局打击境外NGO留下了口实。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19215235/18990912" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18990912_404,00.jpg" alt="China nimmt schwedischen Menschenrechtsaktivisten fest - Peter Dahlin" title="瑞典公民达林今年1月被控危害国家安全，遭驱逐出境"></a>
-<p>瑞典公民达林今年1月被控危害国家安全，遭驱逐出境</p>
-</div>
-<p><br><br>
-就在今年1月，为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的瑞典公民达林(Peter Dahlin)被中国当局指控"危害国家安全"，在被拘押三个星期后遭驱逐出境。中国官方媒体称，"中国维权紧急援助组"长期接受"某外国非政府组织等7家境外机构的巨额资助，……在中国资助和培训无照'律师'、少数访民，利用他们搜集各类负面情况，加以歪曲、扩大甚至凭空捏造，向境外提供所谓'中国人权报告'"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%91%9E%E5%85%B8%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E8%BE%BE%E6%9E%97%E8%BF%94%E5%9B%9E%E5%AE%B6%E4%B9%A1/a-19006123" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">瑞典维权人士达林返回家乡</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>他是在中国严厉打压维权律师的行动中被捕的第一个外国人。这位瑞典人的遭遇引起了国际上的抗议。现在，他已经重获自由，返回家乡。 (26.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%83%E5%A4%96ngo%E7%AE%A1%E7%90%86%E6%B3%95%E7%89%B5%E5%8A%A8%E5%9B%BD%E9%99%85%E7%A5%9E%E7%BB%8F/a-18495418" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“境外NGO管理法”牵动国际神经</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>6月4日是中国全国人大上月公布的《境外非政府组织管理法（草案）》公开征求意见的截止日。一些西方组织和机构正在请求中国软化、甚至敦促取消制定这一饱受争议的法律。 (04.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%96%E5%9B%BDngo%E5%9C%A8%E5%8D%8E%E5%BC%80%E8%AE%BE%E5%88%86%E6%94%AF-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A4%A7%E7%A7%B0%E6%94%BE%E5%AE%BD%E7%A6%81%E4%BB%A4/a-18405752" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外国NGO在华开设分支 中国人大称放宽禁令</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国人大称，对境外非政府组织管理法草案的二审稿将“放宽限制”。二审稿还规定对危害中国国家安全的境外非政府组织“依法严格管理”。 (24.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><br><br><strong>部分条款有所放宽</strong><br><br>
-据新华社报道，本周人大常委会进行审议的三审草案，与二审草案相比，除了增加了公安部门的三项权力以外，还部分放宽了对境外NGO的规定。比如，境内外学校、医院等机构之间的正常学术交流不再纳入《境外NGO法》的适用范围；原先在二审稿中对境外NGO设立代表机构、驻在期限、招募志愿者和聘用工作人员的"限制"内容，在三审稿中则被删除。新华社称，这将为"合法、友好的境外非政府组织" 在我国境内开展活动提供更多便利。<br><br>
-而针对境外非政府组织在我国境内活动的资金来源、收付及账户管理，三审稿则作出严格规定，要求相关财务会计报告须经审计，并向社会公开。<br><br>
-此外，二审稿草案中，"境外非政府组织不得在中国境内发展或者变相发展会员"之条款依然在三审稿中保留，但是新增了一例外条款："国务院另有规定的除外。"新华社解释说，这是考虑到"我国有不少专家、学者都是境外科技类非政府组织的会员，国家也鼓励我国科学家加入有影响力的国际科技类组织，并担任职务"。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
