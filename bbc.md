@@ -45,7 +45,7 @@
 </h2>
 <p>日本外相岸田文雄于周五（4月29日）访问中国，日本媒体指他已经基本确定将会在北京与中国国务院总理李克强会谈。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_royal_mail_cat" target="bbc-mirror">英国猫咪张牙舞爪 邮递员拒绝送邮件</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国参议院军事委员会主席麦凯恩在听证会上询问美国国防部长卡特是否支持解除有关限制，卡特对此做出了肯定的回答。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_un_nkorea_missiles" target="bbc-mirror">联合国安理会28日讨论朝鲜发射导弹事件</a>
 </h2>
