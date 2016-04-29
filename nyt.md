@@ -28,11 +28,53 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160404/t04well-happy-life/" target="nyt-mirror">哈佛的研究找到幸福生活的秘密</a>
+</h2>
+<p>这项研究表明，最重要的就是不要吸烟。另外，上了年龄的自由派比保守派的性生活更长更活跃；饮酒是导致男性离婚的首要原因，而且酗酒往往发生于抑郁症之前，而非相反。                                                怎样才能过上美好的生活？调查显示，大多数年轻人认为，获取财富和名望是幸福生活的关键。但哈佛大学的一项长期研究表明，你能否老当益壮健康长寿，最重要的预测因子不是你聚敛的财富或者得到的恶名。你与家人、朋友和配偶间的亲密程度才是长期健康幸福更重要的晴雨表。以上是《哈佛成人发展研究》(Harvard Study of Adult Development)...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160407/c07chinapanama/" target="nyt-mirror">巴拿马文件再撼中共高层</a>
+</h2>
+<p>除已曝光的习近平姐夫邓家贵外，刘云山的儿媳、张高丽的女婿都在英属维尔京群岛拥有离岸公司。胡锦涛时代，九常委中至少有五人的家属或密友开设离岸账户。                Ed Jones/Agence France-Presse — Getty Images                习近平2012年在北京。他的姐夫和离岸公司的关系几年前就已经为人所知。                                    Wu Hong/European Pressphoto Agency                    负责宣传工作的常委刘云山今年3月在北京。他的儿媳是一家...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160321/c21darwin/" target="nyt-mirror">中企租借澳大利亚港口令美国担忧</a>
+</h2>
+<p>澳大利亚去年以3.61亿美元将达尔文港口租赁给一家中国公司，引发地缘政治斗争。美国担心取得港口使用权便于中国刺探、搜集美国和澳大利亚的军事情报。                The New York Times                澳大利亚北领地达尔文港的经理特里·奥康纳。该港口去年10月出租给一家中国公司，租金为3.61亿美元。                                    The New York Times                    “北领地没有发展所需资金，”当地大亨鲁滨逊表示。“澳大利亚也没有。我们需要中国这样的大玩家。”       ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160328/c28koreaphone/" target="nyt-mirror">他们用走私的中国手机从朝鲜拨号</a>
+</h2>
+<p>金正恩政府严密控制通讯和网络，朝鲜人只能依靠走私来的中国手机与脱北的家人联系。手机和中国通讯网络也是朝鲜资讯流向外界、脱北者策划实施逃亡的途径。                Jean Chung for The New York Times                                                    Jean Chung for The New York Times                    身在首尔的脱北者崔智友（左）在朝鲜首都平壤生活时与朋友的合影。                                        Jea...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160225/t25indonesia-cultured/" target="nyt-mirror">在印尼古都感受爪哇文化</a>
+</h2>
+<p>在西方罕为人知的印尼古都日惹是爪哇传统文化的心脏，所有宫廷艺术都发源于此。随着印尼人民对未来的追寻，日惹也开始跻身世界上最有活力的艺术创新与冒险城市之列。                Justin Mott for The New York Times                舞蹈家兼编舞者马丁尼·密罗陀在自己日惹的工作室练舞。                                    Justin Mott for The New York Times                    甘美兰乐手在日惹苏丹王宫表演。                          ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">中国“私募一哥”的覆灭</a>
+</h2>
+<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                    Illustration by Tavis Coburn                                        “私募一哥”的覆灭（二）：天才还是权贵傀儡？“私募一哥”的覆灭（三）：魔法消失，王国崩盘去年11月1日，周日，上午10点33分，东部沿海工业城市宁波的高速交警在其官方微博上发了一条看似无关痛痒的消息：“因临时交通管制，G15沈海南接线、杭州湾跨海大桥所有进口都已关闭。”那个周末，富...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160317/c17db-bounty/" target="nyt-mirror">赏金猎人帮美国投资者向中国讨债</a>
+</h2>
+<p>进入中国后，塞登会用一次性手机，行踪神出鬼没。他是专业赏金猎人，向被控商业欺诈的中国公司追债。他说，只要中国政府抓不到他，他就要完成任务。                Bryan Anselm for The New York Times                罗伯特·W·塞登（中）秘密全球调查公司总裁和他的员工在位于曼哈顿的办公室。                                    Bryan Anselm for The New York Times                    法官指定罗伯特·W·塞登担任资产管理人，监管九家曾在美国上市的中国公司的...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160317/t17florence/" target="nyt-mirror">游客乱写，意大利发明电子涂鸦墙</a>
 </h2>
 <p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinagraft/" target="nyt-mirror">报告称中国国家统计局官员“以数谋利”</a>
 </h2>
@@ -103,48 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160428/c28press/" target="nyt-mirror">全球新闻自由度创12年来最低，香港情况恶化</a>
 </h2>
 <p>自由之家发布的报告称，对新闻媒体从业人员的袭击正在从传统的危险地区向欧洲等地扩散。中国对金融制度和污染信息的审查加强，对媒体的恐吓延伸到了香港。一家著名的民主倡导团体在周三发布的年度报告中称，因为政治、犯罪和激进力量试图打压或控制新闻媒体，世界各地的新闻自由在2015年受到重创，达到12年来的最低水平。统计数据和传闻显示，对新闻媒体从业人员的袭击正在从中东、北美、南亚和拉美的部分地区等传统危险地带向外扩散。这些证据得到了自由之家(Freedom House)发布的这份报告的支持。“媒体自由度下滑的现象不仅发生在专制社会，欧洲也未能幸免，”自由之家《新闻自由》(Freedom of the Pr...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28chinaapple/" target="nyt-mirror">曾经的身份象征，苹果iPhone在中国渐渐失宠</a>
-</h2>
-<p>面临竞争对手的赶超，苹果手机在中国的销路已经不如从前那样火爆。公司第二季度财报也显示了，要想继续赢得挑剔、见异思迁的中国消费者，是多么不容易。                Gilles Sabrie for The New York Times                在北京的一家苹果店。                香港——自2010年起，于凯每年必做的一件事情是：在苹果(Apple)推出新款iPhone手机的时候处理掉手上的旧款，前往北京的一家零售店购买新款。不过，于凯今年有些犹豫不决。他没有买iPhone 6s，而是等着看下一款iPhone会是什么样子。他说自己甚至可能转而购买...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160428/c28tibet/" target="nyt-mirror">藏人流亡政府现任政治领袖获连任</a>
-</h2>
-<p>洛桑森格承诺将延续达赖喇嘛的中道策略，推动与中国对话，寻求西藏在中国境内自治；同时侧重在教育和经济上为流亡藏人增加机会。中国政府迄今拒绝与藏人流亡政府对话。新德里——藏人流亡政府选举事务署本周三宣布，现任政治领袖洛桑森格(Lobsang Sangay)在本届选举中以大幅优势获得连任。他承诺，将更努力地推动与中国的对话，争取为西藏确立一个明朗的未来。“我的主要目标是通过中道策略来解决西藏问题，”洛桑森格在接受电话采访时说。“中道”策略由藏人精神与政治领袖达赖喇嘛(Dalai Lama)在将近30年前制定，软化了要求中国藏区大约600万藏人独立的主张，转而寻求在中国境内自治。现年80岁的达赖喇嘛在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20160428/c28tibet/" target="nyt-mirror">藏人流亡政府现任政治领袖获连任</a>
-</h2>
-<p>洛桑森格承诺将延续达赖喇嘛的中道策略，推动与中国对话，寻求西藏在中国境内自治；同时侧重在教育和经济上为流亡藏人增加机会。中国政府迄今拒绝与藏人流亡政府对话。新德里——藏人流亡政府选举事务署本周三宣布，现任政治领袖洛桑森格(Lobsang Sangay)在本届选举中以大幅优势获得连任。他承诺，将更努力地推动与中国的对话，争取为西藏确立一个明朗的未来。“我的主要目标是通过中道策略来解决西藏问题，”洛桑森格在接受电话采访时说。“中道”策略由藏人精神与政治领袖达赖喇嘛(Dalai Lama)在将近30年前制定，软化了要求中国藏区大约600万藏人独立的主张，转而寻求在中国境内自治。现年80岁的达赖喇嘛在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160428/c28koreateach/" target="nyt-mirror">朝鲜脱北者跟“美国鬼子”学英语</a>
-</h2>
-<p>在朝鲜的官方宣传里，美国人，尤其是美国兵，都是恶魔的化身。颇有讽刺意味的是，逃离朝鲜的那些脱北者，最普遍的愿望竟是学习他们祖国的敌人的语言。                Jean Chung for The New York Times                上个月，位于韩国首都首尔的美国重要军事基地龙山美国陆军基地的指挥官马里亚·厄弗上校，和一名韩国教师（右起第二位），以及几名脱北者学生在一次英语课上。                                    Jean Chung for The New York Times                    上个...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160428/c28wu/" target="nyt-mirror">把“劳改”一词收入牛津词典的人权活动家逝世</a>
-</h2>
-<p>吴弘达在中共的劳改营中度过了19年。移民美国后，他成为劳改制度的不懈批评者，曾把劳改营比作苏联的古拉格和纳粹集中营。吴弘达周二去世，享年79岁。                    Jason Reed/Reuters                    2010年，吴弘达在美国国会大厦前。他在1985年来到美国，前往加州做一名无薪的访问学者，身上只有40美元现金。                    周二，人权活动人士吴弘达(Harry Wu)在洪都拉斯度假时逝世，享年79岁。自从他在中共的劳改营中被残酷对待，度过整整19年后，就再也无法忍受这个世界忽视在自己的故国发生的侵犯人权行为。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160428/t28shooting/" target="nyt-mirror">美国2岁儿童玩手枪走火误杀母亲</a>
-</h2>
-<p>26岁的普赖斯驾驶汽车的途中被她两岁的孩子从汽车后座开枪打死。小孩玩枪走火的悲剧并不少见。过去一年多，美国有300多人被未成年人不小心开枪击中。                Andre Price, via Associated Press                周二驾车经过密尔沃基时，帕翠斯·普赖斯中弹身亡。                没人确切地知道，那个周二开枪打死开车穿过密尔沃基的女子的人，脑子里究竟在想什么。枪手是一名两岁的孩子。密尔沃基县治安官办公室周三公布，死在175号州级公路上的是26岁的帕翠斯·普赖斯(Patrice Price)，持枪的则是她自己的孩子。调查人员...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160428/c28northkorea/" target="nyt-mirror">朝鲜将召开36年来首次党代会</a>
-</h2>
-<p>朝鲜宣布下周召开劳动党代表大会，这是该党自1980年以来的第一次党代会，分析人士认为，金正恩很可能利用这次大会巩固自己的领导地位。                Franck Robichon/European Pressphoto Agency                位于朝鲜首都平壤的一座纪念雕塑，纪念朝鲜劳动党的成立。                韩国首尔——朝鲜周三表示，将于下周召开劳动党第七次代表大会，劳动党是朝鲜的执政党。这将是该国三十多年来最大的一次政治大会，大会很可能成为国家领导人金正恩巩固自己权威的平台。劳动党中央政治局常委会宣布，将于下周五召开代表大会，并表示，劳动...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
