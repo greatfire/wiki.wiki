@@ -45,7 +45,7 @@
 </h2>
 <p>中国和俄罗斯指责美国在朝鲜半岛部署导弹防御系统的计划。而不到24小时前朝鲜进行了两次弹道导弹试验。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_kenya_ivory_summit" target="bbc-mirror">为禁象牙买卖 肯尼亚将销毁105吨象牙</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>本土主义近几年在香港兴起，亦有不同本土团体成立。BBC中文网介绍其中三个较为人熟悉的本土派团体。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_us_carrier_hk_denied" target="bbc-mirror">南海对抗或升级 北京拒美航母靠港请求</a>
 </h2>
