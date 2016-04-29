@@ -93,7 +93,7 @@
 </h2>
 <p>尼泊尔官员说，有直升飞机公司未经准许，带观光客在珠峰顶部周围飞行。当地夏尔巴人担心直升飞机引起的震动可能会促发雪崩。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_moon" target="bbc-mirror">“中国计划在2036年前实现载人登月”</a>
 </h2>
