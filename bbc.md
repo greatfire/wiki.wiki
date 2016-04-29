@@ -57,7 +57,7 @@
 </h2>
 <p>大众汽车说，他们目前将暂时保留高层管理人员奖金的一部分，但是可能会在晚一些时候再发放。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_talk_to_li-yundi" target="bbc-mirror">对话李云迪：专注与传承</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>“一个中国、两个国家”，希望能由蔡英文主席在520就职演说中提出</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_hk_press_freedom" target="bbc-mirror">“自由之家”报告令香港新闻自由再受关注</a>
 </h2>
