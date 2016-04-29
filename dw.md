@@ -17,6 +17,145 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1If9s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又有中国异议人士遭新德里拒签</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）印度政府日前表示，撤销了吕京花和黄台仰的入境签证。</p>
+<p>
+现年54岁的吕京花现居美国，为著名异议人士。黄台仰是香港民主人士。两人此前都因准备出席在达兰萨拉举行的有关中国民主化大会申请入境印度签证。会议日期是4月28日至5月1日。会议由总部位于美国的民运组织"公民力量"主办。该组织的创办者杨建利是1989天安门民主运动活跃人士之一。</p>
+<p>
+达兰萨拉是流亡西藏宗教领袖、诺贝尔和平奖得主达赖喇嘛的住地，也是西藏流亡政府-藏人行政中央所在地。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224456/19129673" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19129673_404,00.jpg" alt="Indien Dharamsala Wahlen Exil-Tibeter" title="达兰萨拉流亡藏人登记选举（2016.3.20）"></a>
+<p>达兰萨拉流亡藏人登记选举（2016.3.20）</p>
+</div> <p>
+印度当局反驳相关批评称，取消吕京花和黄台仰入境签证，不是迫于北京的压力，阻止异议人士进入印度。</p>
+<p>
+<b>不是第一次</b></p>
+<p>
+印度政府一名高层官员称，取消签证有充足理由。他指出，吕京花提供的文件字迹混乱不清，并隐瞒了来印的真实目的。这名不愿透露姓名的官员称，黄台仰提供的文件上数据不一致。</p>
+<p>
+吕京花昨天对印度电视台表示，她在纽约肯尼迪机场准备登机时得知签证被取消。</p>
+<p>
+现为美国公民的吕京花是1989年"六四"民主运动参与者，曾被中国当局列为"重大刑事犯"。据《印度斯坦时报》报道，吕京花对印度媒体说，她原打算去见达赖喇嘛，而这是印方取消签证的原因。</p>
+<p>
+印度政府拒绝给予在海外中国异议人士签证并非第一次。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224456/19042880" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19042880_404,00.jpg" alt="Migration Ray Wong Hong Kong China " title="香港民运人士黄台仰（2015.5.25）"></a>
+<p>香港民运人士黄台仰（2015.5.25）</p>
+</div> <p>
+本周一，新德里当局宣布，取消了给予在德流亡维族领导人多里坤·艾沙的旅游签证。多里坤·艾沙亦准备出席达兰萨拉会议。</p>
+<p>
+多里坤·艾沙是总部位于德国慕尼黑的世界维吾尔人大会执行主席。该组织自称，致力于推进新疆地区和中国的民主与人权。</p>
+<p>
+北京指控多里坤·艾沙支持新疆地区的分离主义武装分子。中国外交部本周对媒体表示，多里坤·艾沙受到中国警方通缉，并已被列入受国际刑警组织通缉的"红色名单"。</p>
+<p>
+莫迪总理的印度教民族主义政府2014年5月上任以来，致力于扩大印度的影响力，与同包括中国在内的各邻国之间的摩擦增加，但同时又着力加深与中国的经济关系，吸引中方投资。</p>
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1If9j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“NGO管理法将限制中国公民社会发展”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国人大经三次审议通过的《境外非政府组织境内活动管理法》，安全部门对境外NGO将拥有广泛的监管和限制权限。例如对被怀疑"危害国家安全、颠覆国家政权、分裂国家"的境外非政府组织，公安部门将拥有进行约谈负责人、停止活动、列入黑名单等权力。此外对NGO的资金来源和财政收支，规定要予以公开，严格审查。</p>
+<p>
+美国政府和一些人权组织已对该法案表示忧虑，认为这将限制广泛的民间组织在华活动，进一步阻碍中国公民社会的成长发展，给中国的国际交往制造障碍。</p>
+<p>
+美国国务卿克里（John Kerry）在一份声明中表示，他对此深感忧虑，因为该法将制造一种"高度不安和敌对的气氛"，有损美中民间交往的关系。美国国家安全委员会发言人普莱斯（Ned Price）在华盛顿表示，有关法律可能进一步限制中国公民社会的发展空间，并呼吁中国尊重公民权利和言论自由。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224447/19083665" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19083665_404,00.jpg" alt="USA John Kerry in Washington" title="美国国务卿克里“深表忧虑”"></a>
+<p>美国国务卿克里“深表忧虑”</p>
+</div> <p>
+新的NGO管理法将于明年1月1日开始生效。根据该法，被怀疑"非法获取国家机密"、"传播有害信息"、"危害国家安全"的国外非政府组织，警方有权将其列入"不受欢迎"的黑名单，禁止其活动。</p>
+<p>
+大赦国际中国问题研究员倪伟平（William Nee）在接受路透社采访时批评该法"从根本上有问题"，因为当局，特别是警方被授予几乎不受限的权力，以限制NGO的活动，扼杀公民社会。</p>
+<p>
+法新社援引位于华盛顿的"中国人权卫士"组织（Chinese Human Rights Defenders）称，新的NGO管理法是一部"严酷"的法律，除了将NGO置于无所不在的监控之下，"危害国家安全"这一宽泛的罪名没有明确的定义，给当局肆意打压留下了充分的余地。 </p>
+<p>
+此次人大通过的法律草案中，对境外NGO的某些规定有部分放宽。比如，境内外学校、医院等机构之间的正常学术交流不再纳入《境外NGO法》的适用范围；原先在二审稿中对境外NGO设立代表机构、驻在期限、招募志愿者和聘用工作人员的一些"限制"内容，在三审稿中被删除。</p>
+<p>
+德国驻北京大使馆在一份声明中指出，新的NGO管理法也出现一些积极的变化，例如取消了对注册登记的一些限制规定，但总体上来看仍然过于严格。"该法关注的焦点依然是国家安全，包含大量要求审批和注册登记，以及其他限制NGO活动的规定。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1If9x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府欲修劳动法 法国人民不买账！</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在马赛和首都巴黎，抗议者与警方周四（4月28日）发生了冲突。空中交通管制人员的罢工导致巴黎奥利机场20%的班机取消、巴黎查理戴高乐机场的班机延迟。</p>
+<p>
+从上面的大图中可以看到，在巴黎民族广场上玛丽安娜雕像旁，年轻人与警察发生了冲突，警方使用了催泪弹。而这只是法国全国上下反对劳动法改革抗议、罢工的冰山一角。</p>
+<p>
+在法国西北部大西洋沿岸城市南特等地，防暴警察也使用了催泪弹，来对抗议进行干预。在法国各地，工人们设置路障、焚烧轮胎。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224461/19223689" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19223689_404,00.jpg" alt="Frankreich Demonstrationen gegen Arbeitsrechtsreform" title="抗议者与警方周四发生冲突"></a>
+<p>抗议者与警方周四发生冲突</p>
+</div> <p>
+目前政府的劳动法修改草案提出修改每周35小时工作制，同时放宽其他劳动法规。根据草案，每周35小时工作制仍将作为劳动法的基础，但允许公司们不需要统一的行业交涉，就可以引入其他工作时长。工人将可以每周工作48小时，或者某天工作12小时。</p>
+<p>
+鉴于之前大规模的抗议活动，在现行草案中，改革力度已经有所减弱。</p>
+<p>
+<b>事关重大</b></p>
+<p>
+法国总统奥朗德希望在明年大选中连任，然而该愿望可能受到劳动法修法影响--据近期的一项民意调查，58%的法国人反对这些措施。</p>
+<p>
+在法国，劳动法长期以来被看作是神圣不可侵犯的。此前历届法国政府对该法的10000条款进行了零碎修订，例如解除对裁员的限制，然而从未做过全面修订。</p>
+<p>
+这些由法国总理瓦尔斯（Manuel Valls）提出的修订建议，被看作是对目前政府改革决心的测试，可能是可以改变法国全国10%失业率的一个机会。这些建议也被看作是对该国经济部长马克朗（Emmanuel Macron）的考验--据报道，草案中最具争议的部分正是马克朗的主意。</p>
+<p>
+在更广的层面上，这些修订建议也关系着法国社会与经济模式的可持续性，让这个国家少一些调控、更加重商--尽管很多人对此并不情愿。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224461/19223707" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19223707_404,00.jpg" alt="Frankreich Demonstrationen gegen Arbeitsrechtsreform"></a>
+
+</div> <p>
+<b>来自四面八方的反对声</b></p>
+<p>
+目前的抗议活动已经举行了四次、每次一天，工会领导人试图保持运动势头。</p>
+<p>
+法国总工会（CGT）负责人抨击了劳动法修改草案，称其给雇主"缩减国家规定的工人基本权利、拥有更多自由决定工资、休息和加班补助"开绿灯，并要求撤回该草案。</p>
+<p>
+在本周日的五一劳动节，很多集会将在当天举行。法国当地媒体开始猜测，可能会爆发更广泛的运动，甚至是滚动罢工。</p>
+<p>
+法国BFM TV公布的一项民意调查显示，近80%的法国人担心抗议升级。</p>
+<p>
+与此同时，执政党社会党也面对来自党内的反对声音。一些党内异议声音展开了"反改革"抗议。其领导者是前社会党领袖、《每周35小时》一书作者奥布里（Martine Aubry）。她辞去了党内全部职务，谴责该草案是对法国"社会协议"的背叛。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1If4E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨德、南海：中俄立场一致</a>
 </h2>
 <p>
@@ -759,151 +898,6 @@ rechts
 不过律师的上述表述也可能是辩护策略的一部分，有意将当事人描述成一个不太重要的小人物，而并非"大恐怖分子"，以此误导公众的评判。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IdZy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土总统、总理表示将坚守世俗化宪法</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)土耳其议长卡拉曼(Ismail Kahraman)在本周二（4月26日）上午的一场讨论伊斯兰文化复兴的会议上说："土耳其是一个伊斯兰国家，所以我们应当制订一部宗教化的宪法。"他还将矛头指向了土耳其国父凯末尔奠定的世俗化国策，强调"在新宪法中，世俗主义将没有地位"。</p>
-<p>
-目前，身为国会议长的卡拉曼，也正在主持修订新宪法草案的工作。此番言论一出，立刻在国内外引发轩然大波。首都安卡拉甚至发生了民众街头抗议事件，警方动用了催泪瓦斯方才平息。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19218386/19214449" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19214449_404,00.jpg" alt="Türkei Parlamentspräsident Ismail Kahraman" title="土耳其议长卡拉曼"></a>
-<p>土耳其议长卡拉曼</p>
-</div> <p>
-仅仅一天后，卡拉曼就转变了语气。他说，他要求废除宪法世俗化条款，只是表达了他的个人看法。而土耳其总统埃尔多安、总理达武特奥卢也立刻和卡拉曼的言论划清界线，强调卡拉曼的讲话只是"个人言论"。埃尔多安说，作为国家，土耳其和所有宗教都保持同等的距离。达武特奥卢表示，世俗化原则在宪法修订后依然会保留。他同时也强调，虔诚的穆斯林不应当被歧视。达武特奥卢说："在我们的宪法中，我们将为自由的世俗主义理念提供空间，但是这不包括威权化的世俗主义。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%A4%A7%E9%80%89%E6%89%A7%E6%94%BF%E5%85%9A%E8%83%9C%E9%80%89%E8%8E%B7%E7%BB%9D%E5%AF%B9%E5%A4%9A%E6%95%B0/a-18819806" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其大选：执政党胜选获绝对多数</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其执政党正义与发展党将能再次单独执政。周日议会选举的结果出炉，该党以近50%的得票率取得议会绝对多数。 (02.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%BF%E6%B2%BB%E5%9C%B0%E9%9C%87%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E6%94%BF%E5%85%9A%E5%A4%B1%E5%8E%BB%E8%AE%AE%E4%BC%9A%E7%BB%9D%E5%AF%B9%E5%A4%9A%E6%95%B0/a-18501820" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政治地震：埃尔多安政党失去议会绝对多数</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其选民使伊斯兰保守主义执政党—正义与发展党（AKP）失去了在议会的绝对多数。埃尔多安总统引入总统制的计划暂告泡汤。
-(08.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E8%AE%B8%E8%AF%BA%E6%96%B0%E6%97%B6%E4%BB%A3/a-17845211" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安许诺“新时代”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其现任总理埃尔多安在昨天举行的首次总统直选首轮投票中即获绝对多数。这位来自保守派阵营的强势政治家许诺成为“全民总统”。 (11.08.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%86%9B%E6%96%B9%E6%9C%80%E9%AB%98%E9%A2%86%E5%AF%BC%E5%B1%82%E5%85%A8%E9%83%A8%E6%9B%B4%E6%96%B0/a-15295565" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其军方最高领导层全部更新</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (04.08.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%8A%95%E8%B5%9E%E5%90%8C%E4%BF%AE%E5%AE%AA/a-5999647" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其公投赞同修宪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其人民通过公投批准了修改宪法的方案。这将是几十年来该国首次进行全面的宪法改革。埃尔多安总理称这是"民主的胜利"。土耳其宪法将做出26处修改，比如将首次给予个人向宪法法院递交申诉的权力，此外发动军事政变的将领可以被送上法庭。 (13.09.2010)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>世俗主义是土耳其百年国策</b></p>
-<p>
-自2002年以来，土耳其都由正义与发展党(AKP)执政。该党持伊斯兰保守主义立场。该党发言人切利克(Ömer Celik)一方面与卡拉曼的"宗教化宪法"言论保持距离，另一 方面却也表示，正义与发展党支持的是"自由化的世俗主义"，而非"军事化"的政教分离。</p>
-<p>
-切利克的这一表态，暗指数十年来始终恪守政教分离政策的土耳其军方。历史上，土耳其军方曾经多次发动政变，遏制伊斯兰宗教势力对政治的影响力。最近的一次政变发生在1997年，军方在国家安全委员会会议上向伊斯兰主义的繁荣党总理施压，迫使其签署保护土耳其世俗主义的决议，最终导致总理辞职。而目前恪守国父凯末尔所确立的世俗主义的宪法，也是由土耳其军方在1980年政变之后，强力通过并实施的。</p>
-<p>
-而脱胎于繁荣党的正义与发展党在2002年上台之后，则逐渐削弱了军方的影响力。同时，一系列放松对伊斯兰教法限制的法规得以出台，许多针对伊斯兰教的禁令被取消。2014年起，女性被允许在公众场合佩戴头巾。</p>
-<p>
-不过，目前正在制订过程中的土耳其新宪法草案，并没有赋予伊斯兰以"国教"地位。土耳其政府表示，新宪法将立足于欧盟的人权标准。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IdbZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：苹果过分依赖中国市场</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）苹果周二公布2016年第二财季业绩，该公司营收13年来首次出现下滑。《世界报》分析了箇中原因认为，苹果最大的失误是在iPhone这项单一产品上倾尽资源，而过度依赖中国市场则是苹果的第二大错误。</p>
-<p>
-该报写道："苹果太过依赖阴晴不定的中国市场作为其增长动力。该公司执行长库克早已宣布，中国很快将成为苹果最重要的市场。如今的中国已是全球最大智能手机市场。苹果去年超过半数的销售增长皆仰仗中国。最新季度中，苹果在中国的营收占整体营收近四分之一。"</p>
-<p>
-德国《明星》周刊也认为，苹果过于依赖"混乱"的中国市场。该报指出，没有一个市场如同中国市场这般，iPhone等苹果产品被视为身份象征，与此同时也没有一个市场的竞争如此激烈。</p>
-<p>
-"在中国，越来越细致、精良的产品互相削价竞争，这是各企业迄今在本国内难以想象的情况。包括小米机在内的许多品质不输iPhone的手机，在中国的要价极低。而且随时都有其它智能手机制造商加入市场。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19218485/17932015" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17932015_401,00.jpg" alt="Ein Mann benutzt ein Apple iPad und ein iPhone" title="德语媒体指出，苹果产品在中国被视为地位象征"></a>
-<p>德语媒体指出，苹果产品在中国被视为地位象征</p>
-</div> 
-<p>
-《世界报》指出，库克曾经多次造访中国，以提高其重要性。中国不断增长的中产阶层将为苹果带来更多买家。根据该公司的内部预测，截至2020年，中国的中产阶层人数将增加至5亿人。</p>
-<p>
-然而，作者笔锋一转指出，"几乎没有一个市场像中国那样难以捉摸"。"苹果在过去几周内也有过亲身经历。中国监管机构强迫该公司，中止半年前在中国推出的电子书和影片在线销售。"</p>
-<p>
-"iPhone 6在中国上市时也经历了推迟，原因是未取得所需的许可。据苹果的说法，中国政府甚至要求苹果向其公开作业系统的原始码，但遭到该公司拒绝。"</p>
-<p>
-"从苹果的财报看来，该公司在中国的运营如同在坐过山车。去年前三个月，苹果在华营收还增加了70%，但今年初开始却萎缩了26%。"作者提出疑问："在中国做生意究竟有多少可预测性？苹果最终得向中国政府做出多少让步？该公司是否又愿意让步？"文章最后还特意点出，谷歌在2010年退出了中国市场，Facebook和推特在中国都被封锁。</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IdZs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦情报局长易人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦情报局（BND）局长格哈特·辛德勒（Gerhard Schindler）将于7月1日提前退休。辛德勒自2012年任情报局局长。最近几年，德国联邦情报局多次受到丑闻影响。</p>
-<p>
-总理府办公室主任阿尔特迈尔（Peter Altmaier）在柏林宣布了这一消息。他说，德国联邦情报局未来将面临各方面的巨大挑战。无论在技术上还是人事上，都需要得到加强。阿尔特迈尔表示，联邦情报局还面临从巴伐利亚州迁往柏林的任务，以及从"窃听门"事件中吸取教训。</p>
-<p>
-阿尔特迈尔证实，此前任职财政部管理部门的布鲁诺·卡尔（Bruno Kahl）将接任情报局长职务。53岁的卡尔是财政部长朔伊布勒的亲信。早在朔伊布勒任内政部长期间，卡尔就已在其手下任职。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19218380/19217403" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19217403_401,00.jpg" alt="Gerhard Schindler BND Präsident " title="格哈特·辛德勒（Gerhard Schindler）将于7月1日提前退休"></a>
-<p>格哈特·辛德勒（Gerhard Schindler）将于7月1日提前退休</p>
-</div> <p>
-朔伊布勒在联盟党中被视为安全政策的强硬派。不久前，他曾向总理默克尔指出，计划中的改革将对联邦情报局的工作带来过大的限制。这有可能危及德国的安全。在过去数年的丑闻之后，预期卡尔将稳定联邦情报局的工作状况。</p>
-<p>
-过去几年内，联邦情报局不断成为多方批评的对象。美国前情报工作人员斯诺登曾爆料，美国国家安全局（NSA）对德国公民和政客长期窃听，德国情报部门与NSA进行合作共同监听欧洲盟国，让联邦情报局无言以辩。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
