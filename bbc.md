@@ -27,7 +27,7 @@
 </h2>
 <p>习近平的“足球梦”促使中国富豪不断投巨资收购海外劲旅。中国投资者出价购买意大利AC米兰足球俱乐部。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>美国著名投资家卡尔·伊坎（Carl Icahn）抛售了他持有的苹果电脑公司的所有股票，他称苹果公司在中国的盈利前景让他感到担忧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
