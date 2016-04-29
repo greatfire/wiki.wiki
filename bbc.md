@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯太平洋舰队一艘退役核潜艇意外起火。出事点位于堪察加半岛维柳钦斯克基地。目前火势已被控制。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>尼泊尔官员说，有直升飞机公司未经准许，带观光客在珠峰顶部周围飞行。当地夏尔巴人担心直升飞机引起的震动可能会促发雪崩。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_moon" target="bbc-mirror">“中国计划在2036年前实现载人登月”</a>
 </h2>
