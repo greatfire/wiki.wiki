@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160429/c29women/" target="nyt-mirror">希拉里打“女人牌”，特朗普出险棋招</a>
+</h2>
+<p>特朗普谴责希拉里·克林顿“打女人牌”，意在利用和强化男性选民乃至白人女性对她的反感。但考虑到特朗普已经得罪了太多女性，这个竞选策略也有风险。                Eric Thayer for The New York Times                特朗普周四在印第安纳州。有人指责他仇视女性，说他因为克林顿是女人而对其展开攻击。                                    Chang W. Lee/The New York Times                    民主党人认为这种战术只会激起克林顿的支持者更大的热情，就像在其4月19日的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160429/c29bittner/" target="nyt-mirror">警惕北极地区的新冷战</a>
 </h2>
 <p>俄罗斯充分看重北极的战略意义，而且积极行动增强俄军在北方的部署。避免北极成为俄罗斯与北约冲突的战场，这需要美国作出冷静决策。                James Hill for The New York Times                俄罗斯摩尔曼斯克展示的军事装备。                                    James Hill for The New York Times                    摩尔曼斯克港的核动力破冰船。                    汉堡——在俄罗斯北极城市摩尔曼斯克四处探访那里的冰天雪地的时候，很快...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/tc29luxe-sydney/" target="nyt-mirror">LUXE旅游指南： 悉尼的自然美</a>
 </h2>
 <p>阳光、沙滩、蓝天、碧水——不论春夏秋冬，在悉尼，选择去沙滩放松游玩肯定错不了。悉尼的自然美教人欲罢不能。下面就让LUXE城市指南告诉你如何尽情享受你的悉尼假日。                                                阳光、沙滩、蓝天、碧水——悉尼的自然美教人欲罢不能。下面就让LUXE城市指南告诉你如何尽情享受你的悉尼假日。住宿悉尼双湾洲际酒店经过一段时间的装修，双湾洲际以崭新的面貌再次开始迎接住客。酒店的装潢精致考究，客房宽敞宁静且带有大理石浴室，更有风景独好的套房和顶楼露天泳池。如果喜欢晒太阳，可以向酒店要求带阳台的庭院客房，价钱和不带阳台的客房没有别...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160429/c29northkorea/" target="nyt-mirror">韩国称朝鲜试射中程导弹连续失败</a>
-</h2>
-<p>朝鲜4月15日以来三次试射“舞水端”导弹均告失败。朝鲜即将召开36年来首次党代会，试射导弹被认为意在提升金正恩的形象。韩国还警告称朝鲜可能进行第五次核试验。                Reuters                在朝鲜发射了两枚洲际弹道导弹后，联合国秘书长发言人斯特凡·杜加里克敦促朝鲜遵守其国际上的责任与义务。                                    Wong Maye-E/Associated Press                    朝鲜领导人金正恩，图片摄于去年10月。今年，金正恩下令军队增加对能够运载这类弹头的弹道导弹进行的试...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
