@@ -57,7 +57,7 @@
 </h2>
 <p>皇家邮政引述邮递员的报告说，每当邮递员从投信口推入信件的时候，桑普森夫妇豢养的猫咪就会立即抢走信件，让邮递员的手指处于受伤的危险之中。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_spain_roman_coins" target="bbc-mirror">西班牙南部惊现600公斤古罗马铜币</a>
 </h2>
