@@ -93,7 +93,7 @@
 </h2>
 <p>非洲东部国家公民被用作“毒驴”走私毒品到香港后被捕判刑数字近来有所增加，BBC记者了解情况。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_syria_hospital" target="bbc-mirror">叙利亚内战：无国界医师组织支援医院遇袭</a>
 </h2>
