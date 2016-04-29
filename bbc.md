@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160429_vid_shanghai_comfort_women" target="bbc-mirror">上海“海乃家”拆迁引发特殊历史记忆</a>
+</h2>
+<p>上海虹口的“海乃家”曾是40名来自中国、朝鲜和日本的慰安妇被迫“服务”的场地。年初因城市规划计划曾面临拆除危机，也引发了人们关于“如何保留特殊历史记忆”的思考。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_south_africa_zuma_supreme_court" target="bbc-mirror">南非高等法院复议对总统祖马腐败指控</a>
+</h2>
+<p>南非高等法院做出裁决称，应该对总统祖马的783项腐败指控进行司法复议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_moon" target="bbc-mirror">“中国计划在2036年前实现载人登月”</a>
 </h2>
 <p>中国一位航天高官表示，北京计划在2036年之前派宇航员登陆月球。《中国日报》说，这标志着“中国首次确认其载人探月计划”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_un_nkorea_missiles" target="bbc-mirror">联合国安理会28日讨论朝鲜发射导弹事件</a>
 </h2>
 <p>韩国表示，朝鲜一天两次试射中程弹道导弹，结果都失败，联合国秘书长发言人杜加里克表示，朝鲜此举令人不安，敦促平壤停止进一步挑衅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160428_volkswagen_bosses_pay" target="bbc-mirror">大众汽车亏损严重但高层仍拿高额薪金</a>
-</h2>
-<p>大众汽车说，他们目前将暂时保留高层管理人员奖金的一部分，但是可能会在晚一些时候再发放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160429_britain_focus_pdsa_dog_obe" target="bbc-mirror">漫话英伦：救生犬与“动物大英帝国勋章”</a>
-</h2>
-<p>一个名叫“小旋风”的纽芬兰犬极尽哀荣，被追认授予动物王国里的OBE勋章。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
