@@ -93,7 +93,7 @@
 </h2>
 <p>英国外交及联邦事务大臣菲利普·哈蒙德对古巴进行历史性访问，透露英国将在能源、教育和文化等方面与古巴达成合作协议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_nkorea_skorea_us_spying" target="bbc-mirror">朝鲜判处美籍韩国人金东哲10年劳教</a>
 </h2>
