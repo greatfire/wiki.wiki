@@ -33,7 +33,7 @@
 </h2>
 <p>“六四”民主运动后逃离中国的吕京花在美国纽约发表谈话说，“我要去达兰萨拉见达赖喇嘛，这就是他们拒绝给我签证的原因。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_us_china_law_ngo" target="bbc-mirror">中国通过境外NGO管理法 美国深表关切</a>
 </h2>
