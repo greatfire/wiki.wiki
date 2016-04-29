@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_nkorea_skorea_us_spying" target="bbc-mirror">朝鲜判处美籍韩国人金东哲10年劳教</a>
+</h2>
+<p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美副国务卿布林肯：期待与台湾首位女总统合作</a>
 </h2>
 <p>美国国务院副国务卿布林肯当地时间星期四（4月28日）在众议院听证会上表示，美国期待与台湾的首位女总统和各党领袖合作，进一步强化美台关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_twletter_tw-new-goverment_tsai_in-wen" target="bbc-mirror">台湾来鸿：引起支持者不安的蔡英文政府</a>
 </h2>
 <p>今年初以压倒性选票赢得大选的新任总统蔡英文，即将在下个月上任，但其任命由林全组织的新政府，还未上任就已引起了支持者间的不安。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_indonesia_police_kill_another_uighur" target="bbc-mirror">印尼警方称又击毙一名中国维族男子</a>
-</h2>
-<p>印度尼西亚警方称，他们周日（24日）在印尼中苏拉威西省坡苏县与恐怖分子桑托索领导的武装团体交火中，击毙1名中国维族男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
