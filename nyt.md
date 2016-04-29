@@ -80,7 +80,7 @@
 </h2>
 <p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinagraft/" target="nyt-mirror">报告称中国国家统计局官员“以数谋利”</a>
 </h2>
@@ -93,6 +93,12 @@
 <p>周四通过的《境外NGO管理法》要求外国非政府组织必须在公安部门注册，并必须有一个中国合作方。未获官方批准的机构将不得不撤出中国。                Elizabeth Dalziel/Associated Press                2009年，绿色和平在北京举办的关于气候变化的活动。                                    Pool photo by Iori Sagisawa                    在习近平的掌权之下，中国对外国NGO组织的疑虑日益增长。                    北京——周四，中国在习近平...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160429/c29nkorea/" target="nyt-mirror">朝鲜以间谍等罪名判处一美国公民10年劳教</a>
+</h2>
+<p>金东哲去年10月起被朝鲜扣押，今年三月在平壤出席新闻发布会，承认自己与韩国共谋、窃取朝鲜军事机密并道歉。朝鲜最高法院以间谍等罪名判处他10年劳教。                Kim Kwang Hyon/Associated Press                周五，朝鲜平壤，金东哲被押送接受宣判。                韩国首尔——据中国和日本媒体从朝鲜首都平壤报道，去年10月起被朝鲜扣押的一名美国人因间谍等罪名被判处10年劳教。金东哲(Kim Dong-chul)也是最新一名受到朝鲜严厉判决的美国公民，朝鲜经常利用这些被扣押的美国人的命运作为对付华盛顿的筹码。而就在一个半...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinastrange/" target="nyt-mirror">编剧澄清：藏人角色相关言论不代表漫威</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润猛增2倍</a>
 </h2>
 <p>几大科技巨头近期发布的财报均令人失望，但Facebook凭借移动端营收业绩拔群，第一季度利润增至15亿美元。扎克伯格称将聚焦10年计划，让所有人“分享任何东西”。                Stephen Lam/Reuters                Facebook首席执行官马克·扎克伯格本月在旧金山召开的本公司开发者大会上。                旧金山——对于大多数科技企业来说，本次的季度财报成为了一个适者生存的游戏。从这个角度来看，Facebook可能会比其他公司生存得更久远。Facebook周三公布，其第一季度销售额比去年同期上涨了52%，达53亿美元，利润增至1...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160428/c28wu/" target="nyt-mirror">让“劳改”一词进入牛津词典的人权活动家逝世</a>
-</h2>
-<p>吴弘达在中共的劳改营中度过了19年。移民美国后，他成为劳改制度的不懈批评者，曾把劳改营比作苏联的古拉格和纳粹集中营。吴弘达周二去世，享年79岁。                    Jason Reed/Reuters                    2010年，吴弘达在美国国会大厦前。他在1985年来到美国，前往加州做一名无薪的访问学者，身上只有40美元现金。                    周二，人权活动人士吴弘达(Harry Wu)在洪都拉斯度假时逝世，享年79岁。自从他在中共的劳改营中被残酷对待，度过整整19年后，就再也无法忍受这个世界忽视在自己的故国发生的侵犯人权行为。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
