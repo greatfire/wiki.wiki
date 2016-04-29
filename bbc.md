@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_hongkong_gucci_paper_offerings" target="bbc-mirror">知名时装品牌古驰要求香港纸扎铺停售带商标祭品</a>
+</h2>
+<p>国际知名时装品牌古驰（Gucci）向香港最少两间售卖纸扎供品的店铺发出警告信，指其货品有品牌商标，侵犯版权，并要求店铺停止售卖货品。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_cuba_visit_philip_hammond" target="bbc-mirror">英外交大臣哈蒙德访问古巴望“建立新联系”</a>
 </h2>
 <p>英国外交及联邦事务大臣菲利普·哈蒙德对古巴进行历史性访问，透露英国将在能源、教育和文化等方面与古巴达成合作协议。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美副国务卿布林肯：期待与台湾首位女总统合作</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_syria_hospital" target="bbc-mirror">叙利亚内战：无国界医师组织支援医院遇袭</a>
 </h2>
 <p>慈善组织“无国界医师”说，一间该组织在叙利亚城市阿勒颇所支援的医院受到空袭，造成众多死伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
-</h2>
-<p>来自韩国的消息说，朝鲜在周四（28日）上午发射了一枚类似导弹的飞行物，但是升空之后不久就坠落海中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
