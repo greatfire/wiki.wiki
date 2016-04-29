@@ -21,7 +21,7 @@
 </h2>
 <p>救援人员说，一架直升机在挪威西部城市卑尔根坠毁，造成11人死亡，另有二人失踪。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时戴帽人提供资金人出庭</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国著名投资家卡尔·伊坎（Carl Icahn）抛售了他持有的苹果电脑公司的所有股票，他称苹果公司在中国的盈利前景让他感到担忧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_us_primaries_trump_clashes" target="bbc-mirror">美国大选：示威者场外抗议特朗普加州集会</a>
 </h2>
