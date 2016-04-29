@@ -57,7 +57,7 @@
 </h2>
 <p>大众汽车说，他们目前将暂时保留高层管理人员奖金的一部分，但是可能会在晚一些时候再发放。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_talk_to_li-yundi" target="bbc-mirror">对话李云迪：专注与传承</a>
 </h2>
