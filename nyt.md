@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160429/c29syria/" target="nyt-mirror">叙利亚战况升级，阿勒颇医院遭轰炸</a>
+</h2>
+<p>叙利亚阿勒颇重新陷入了数月未见的全面战争。政府军空袭医院后，反政府武装分子进行了报复性的迫击炮攻击。局部停火协议被打破。俄罗斯军方否认应对此事负责。                Karam Al-Masri/Agence France-Presse — Getty Images                一个男孩的兄弟周三在阿勒颇的袭击中丧生。 男孩哭道：“希望死的是我，不是你。”                                    Ameer Alhalbi/Agence France-Presse — Getty Images                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/t29colombia/" target="nyt-mirror">迷失在哥伦比亚丛林的叛军少女战士</a>
 </h2>
 <p>哥伦比亚政府与游击队的战争已经持续了半个世纪，无数儿童被诱拐、被迫成为游击队战士。梅里达被掳走时才9岁，当她16岁离开丛林时，她已经难以适应和平和家庭生活。                Juan Arredondo for The New York Times                梅里达在探望表姐的坟墓。表姐跟她一样，在很年轻的时候被诱拐作为哥伦比亚的游击队战士。                梅里达(Mélida)在外面玩耍的时候，被游击队员用吃的诱拐走了。那年她才9岁。接下来的七年里，她被叛军扣押，被迫成了儿童兵。家人觉得她已经在战场上死了。然而16岁的梅里达突然带着手枪和手榴...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160429/c29nkorea/" target="nyt-mirror">朝鲜以间谍等罪名判处一美国公民10年劳教</a>
 </h2>
 <p>金东哲去年10月起被朝鲜扣押，今年三月在平壤出席新闻发布会，承认自己与韩国共谋、窃取朝鲜军事机密并道歉。朝鲜最高法院以间谍等罪名判处他10年劳教。                Kim Kwang Hyon/Associated Press                周五，朝鲜平壤，金东哲被押送接受宣判。                韩国首尔——据中国和日本媒体从朝鲜首都平壤报道，去年10月起被朝鲜扣押的一名美国人因间谍等罪名被判处10年劳教。金东哲(Kim Dong-chul)也是最新一名受到朝鲜严厉判决的美国公民，朝鲜经常利用这些被扣押的美国人的命运作为对付华盛顿的筹码。而就在一个半...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinastrange/" target="nyt-mirror">编剧澄清：藏人角色相关言论不代表漫威</a>
-</h2>
-<p>卡吉尔在访谈中称抹去角色的藏人身份是为了避免激怒中国，从而失去该市场。这番言论引发争议，很多人批评漫威讨好中共。卡吉尔随后公开澄清，称自己的言论不代表漫威。                    Jessica Cargill                    C·罗伯特·卡吉尔                     北京——关于为什么漫威电影公司(Marvel Studios)在《奇异博士》(Doctor Strange)一片中，请英国女演员蒂尔达·斯温顿(Tilda Swinton)来扮演原作漫画中的一个藏人角色，该片编剧C·罗伯特·卡吉尔(C. Robert Cargill)的解释...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
