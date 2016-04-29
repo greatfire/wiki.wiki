@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_us_primaries_trump_clashes" target="bbc-mirror">美国大选：示威者场外抗议特朗普加州集会</a>
+</h2>
+<p>美国共和党总统候选人特朗普在加利福尼亚州举行集会之际，场外数百名抗议者阻塞交通。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_australia_china_deal_reject" target="bbc-mirror">澳洲政府再次拒绝中资财团购入最大牧场</a>
+</h2>
+<p>澳洲政府周五（4月29日）宣布因不符合国家利益，所以阻止中资财团购入基德曼公司。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160429_fooc_breakfast_plus_cannabis" target="bbc-mirror">记者来鸿：早餐加大麻 生意好兴隆</a>
+</h2>
+<p>科罗拉多州，消遣用大麻合法化催生一连串新兴产业，引来一大批过瘾游客。早餐前，私家小客栈已成烟雾缭绕的仙境……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_hongkong_gucci_paper_offerings" target="bbc-mirror">知名时装品牌古驰要求香港纸扎铺停售带商标祭品</a>
 </h2>
 <p>国际知名时装品牌古驰（Gucci）向香港最少两间售卖纸扎供品的店铺发出警告信，指其货品有品牌商标，侵犯版权，并要求店铺停止售卖货品。</p>
@@ -95,6 +113,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160429_britain_focus_pdsa_dog_obe" target="bbc-mirror">漫话英伦：救生犬与“动物大英帝国勋章”</a>
+</h2>
+<p>一个名叫“小旋风”的纽芬兰犬极尽哀荣，被追认授予动物王国里的OBE勋章。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_talk_to_li-yundi" target="bbc-mirror">对话李云迪：专注与传承</a>
 </h2>
 <p>中国著名钢琴家李云迪在伦敦皇家节日大厅的《肖邦传奇》演奏会受到各界一致好评。他为什么会选择肖邦为主攻方向？ 希望此文为您提供答案。</p>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/04/160428_coc_gussing_tw-tsai_inaugural_address" target="bbc-mirror">大家谈中国：国家定位明朗化是两岸和解共荣的出路</a>
 </h2>
 <p>“一个中国、两个国家”，希望能由蔡英文主席在520就职演说中提出</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_hk_press_freedom" target="bbc-mirror">“自由之家”报告令香港新闻自由再受关注</a>
-</h2>
-<p>在美国的“自由之家”称香港只有部分新闻自由，但是最近香港出现一系列危及言论自由的事件令新闻自由和记者安全再次成为热门话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_tw_wen-jiabao_statue" target="bbc-mirror">中国前总理温家宝台湾立铜像一天就拆除</a>
-</h2>
-<p>台湾北部城市基隆的墓园，设立了“温家宝铜像”，并称呼“台湾英雄”，立刻引起抗议，铜像一天后就被移走。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160428_vid_africa_hongkong_drug_mules" target="bbc-mirror">视频：“东非毒驴赴香港数字急增”</a>
-</h2>
-<p>非洲东部国家公民被用作“毒驴”走私毒品到香港后被捕判刑数字近来有所增加，BBC记者了解情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_syria_hospital" target="bbc-mirror">叙利亚内战：无国界医师组织支援医院遇袭</a>
-</h2>
-<p>慈善组织“无国界医师”说，一间该组织在叙利亚城市阿勒颇所支援的医院受到空袭，造成众多死伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
