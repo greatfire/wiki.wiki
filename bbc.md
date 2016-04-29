@@ -33,7 +33,7 @@
 </h2>
 <p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美副国务卿布林肯：期待与台湾首位女总统合作</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在西班牙工人在该国南部维修地下管道时发现了19个古罗马土罐，里面有超过600公斤的公元4世纪的铜币。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_india_tibet_china_dissident" target="bbc-mirror">印度撤销中国异议人士吕京花赴印签证</a>
 </h2>
