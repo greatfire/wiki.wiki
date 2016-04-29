@@ -27,7 +27,7 @@
 </h2>
 <p>肯尼亚大象数量正逐年减少，为杜绝日趋严重偷猎，政府决心于周六烧毁105吨象牙。目前相关事宜已准备完毕。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_who_is_localism_hk-people" target="bbc-mirror">BBC中文周末阅读：谁是香港本土派？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>本周的《经济学人》杂志从中国允许放映一部反映同性恋题材的影片讨论中国近年来同性恋权利的一些变化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_average_income" target="bbc-mirror">《中国家庭财富调查报告》引发中国网民质疑</a>
 </h2>
