@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_cuba_visit_philip_hammond" target="bbc-mirror">英外交大臣哈蒙德访问古巴望“建立新联系”</a>
+</h2>
+<p>英国外交及联邦事务大臣菲利普·哈蒙德对古巴进行历史性访问，透露英国将在能源、教育和文化等方面与古巴达成合作协议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_nkorea_skorea_us_spying" target="bbc-mirror">朝鲜判处美籍韩国人金东哲10年劳教</a>
 </h2>
 <p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_korea_missiles" target="bbc-mirror">韩国：朝鲜再次发射类似导弹的飞行物</a>
 </h2>
 <p>来自韩国的消息说，朝鲜在周四（28日）上午发射了一枚类似导弹的飞行物，但是升空之后不久就坠落海中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_twletter_tw-new-goverment_tsai_in-wen" target="bbc-mirror">台湾来鸿：引起支持者不安的蔡英文政府</a>
-</h2>
-<p>今年初以压倒性选票赢得大选的新任总统蔡英文，即将在下个月上任，但其任命由林全组织的新政府，还未上任就已引起了支持者间的不安。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
