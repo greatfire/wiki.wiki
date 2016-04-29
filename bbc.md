@@ -99,7 +99,7 @@
 </h2>
 <p>中国一位航天高官表示，北京计划在2036年之前派宇航员登陆月球。《中国日报》说，这标志着“中国首次确认其载人探月计划”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_tw_jp_fish_boat_dispute" target="bbc-mirror">台日渔船扣留案延烧 台湾官方将派船巡护</a>
 </h2>
