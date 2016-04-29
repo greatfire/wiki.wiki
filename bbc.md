@@ -21,7 +21,7 @@
 </h2>
 <p>两名男子因涉嫌出钱资助布鲁塞尔恐爆袭击人“戴帽人”周五（29日）在英国出庭。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">因去年股灾 中信证券总经理等被正式批捕</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>上海虹口的“海乃家”曾是40名来自中国、朝鲜和日本的慰安妇被迫“服务”的场地。年初因城市规划计划曾面临拆除危机，也引发了人们关于“如何保留特殊历史记忆”的思考。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_south_africa_zuma_supreme_court" target="bbc-mirror">南非高等法院复议对总统祖马腐败指控</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普在加利福尼亚州举行集会之际，场外数百名抗议者阻塞交通。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_australia_china_deal_reject" target="bbc-mirror">澳洲政府再次拒绝中资财团购入最大牧场</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美副国务卿布林肯：期待与台湾首位女总统合作</a>
 </h2>
