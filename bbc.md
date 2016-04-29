@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯太平洋舰队一艘退役核潜艇意外起火。出事点位于堪察加半岛维柳钦斯克基地。目前火势已被控制。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_ac_milan_football" target="bbc-mirror">习近平足球梦 中国富豪拟7亿欧元购AC米兰</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国一位航天高官表示，北京计划在2036年之前派宇航员登陆月球。《中国日报》说，这标志着“中国首次确认其载人探月计划”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_tw_jp_fish_boat_dispute" target="bbc-mirror">台日渔船扣留案延烧 台湾官方将派船巡护</a>
 </h2>
