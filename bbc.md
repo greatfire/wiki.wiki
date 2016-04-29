@@ -33,7 +33,7 @@
 </h2>
 <p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美副国务卿布林肯：期待与台湾首位女总统合作</a>
 </h2>
