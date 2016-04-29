@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">中信证券总经理等因去年股灾被正式批捕</a>
+</h2>
+<p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160429_uk_labour_antisemite_row" target="bbc-mirror">英国：工党突遇“反犹门” 选举季节内斗升温</a>
+</h2>
+<p>英国工党接连两人因反犹太言论被停职处分，随着选季临近，党内斗争山雨欲来……</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160429_vid_shanghai_comfort_women" target="bbc-mirror">上海“海乃家”拆迁引发特殊历史记忆</a>
 </h2>
 <p>上海虹口的“海乃家”曾是40名来自中国、朝鲜和日本的慰安妇被迫“服务”的场地。年初因城市规划计划曾面临拆除危机，也引发了人们关于“如何保留特殊历史记忆”的思考。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>本周的《经济学人》杂志从中国允许放映一部反映同性恋题材的影片讨论中国近年来同性恋权利的一些变化。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_average_income" target="bbc-mirror">《中国家庭财富调查报告》引发中国网民质疑</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>科罗拉多州，消遣用大麻合法化催生一连串新兴产业，引来一大批过瘾游客。早餐前，私家小客栈已成烟雾缭绕的仙境……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_hongkong_gucci_paper_offerings" target="bbc-mirror">知名时装品牌古驰要求香港纸扎铺停售带商标祭品</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_china_japan_li_kishida" target="bbc-mirror">日外相岸田文雄访华“基本确定与李克强会谈”</a>
 </h2>
 <p>日本外相岸田文雄于周五（4月29日）访问中国，日本媒体指他已经基本确定将会在北京与中国国务院总理李克强会谈。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_royal_mail_cat" target="bbc-mirror">英国猫咪张牙舞爪 邮递员拒绝送邮件</a>
-</h2>
-<p>皇家邮政引述邮递员的报告说，每当邮递员从投信口推入信件的时候，桑普森夫妇豢养的猫咪就会立即抢走信件，让邮递员的手指处于受伤的危险之中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_spain_roman_coins" target="bbc-mirror">西班牙南部惊现600公斤古罗马铜币</a>
-</h2>
-<p>在西班牙工人在该国南部维修地下管道时发现了19个古罗马土罐，里面有超过600公斤的公元4世纪的铜币。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
