@@ -80,7 +80,7 @@
 </h2>
 <p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinagraft/" target="nyt-mirror">报告称中国国家统计局官员“以数谋利”</a>
 </h2>
@@ -94,9 +94,21 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/food-wine/20160315/t15headsup-singapore/" target="nyt-mirror">隐匿在新加坡“死人街”的啤酒秘境</a>
+</h2>
+<p>在牛车水大厦，不仅可以吃到东南亚各国美食，还有新加坡的第一个精酿啤酒专卖摊和第一个卖生啤的酒摊。有些啤酒，恐怕一辈子也难得喝到一次，甚至到原产地也未必能找到。                                                                    Lauryn Ishak for The New York Times                    “好酒坊”的老板丹尼尔·高在“史密斯大街酒档”，他和伙伴在这里卖精酿啤酒。                                        Lauryn Ishak for The ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160429/c29nkorea/" target="nyt-mirror">朝鲜以间谍罪判处一美国公民10年劳教</a>
 </h2>
 <p>金东哲去年10月起被朝鲜扣押，今年三月在平壤出席新闻发布会，承认自己与韩国共谋、窃取朝鲜军事机密并道歉。朝鲜最高法院以间谍等罪名判处他10年劳教。                Kim Kwang Hyon/Associated Press                周五，朝鲜平壤，金东哲被押送接受宣判。                韩国首尔——据中国和日本媒体从朝鲜首都平壤报道，去年10月起被朝鲜扣押的一名美国人因间谍等罪行被判处10年劳教。金东哲(Kim Dong-chul)也是最新一名受到朝鲜严厉判决的美国公民，朝鲜经常利用这些被扣押的美国人的命运作为对付华盛顿的筹码。而就在一个半...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/tc29luxe-sydney/" target="nyt-mirror">LUXE旅游指南： 悉尼的自然美</a>
+</h2>
+<p>阳光、沙滩、蓝天、碧水——不论春夏秋冬，在悉尼，选择去沙滩放松游玩肯定错不了。悉尼的自然美教人欲罢不能。下面就让LUXE城市指南告诉你如何尽情享受你的悉尼假日。                                                阳光、沙滩、蓝天、碧水——悉尼的自然美教人欲罢不能。下面就让LUXE城市指南告诉你如何尽情享受你的悉尼假日。住宿悉尼双湾洲际酒店经过一段时间的装修，双湾洲际以崭新的面貌再次开始迎接住客。酒店的装潢精致考究，客房宽敞宁静且带有大理石浴室，更有风景独好的套房和顶楼露天泳池。如果喜欢晒太阳，可以向酒店要求带阳台的庭院客房，价钱和不带阳台的客房没有别...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160428/c28chinaplankers/" target="nyt-mirror">普伦克斯：文革给中国人留下的心理创伤</a>
 </h2>
 <p>研究文革心理学后果的普伦克斯指出，文革话题可以从个体记忆和公共讨论中消失，但它留下的心理创伤会不断延续。“内心的集权主义东西”让人们保持沉默，痴迷于成功。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                                    Dr. Tomas Plänkers                    托马斯·普伦克斯                    文化大革命于1966年爆...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160428/c28fed/" target="nyt-mirror">国内经济增长放缓，美联储宣布不加息</a>
-</h2>
-<p>美联储指出，美国国内经济增长减缓，但劳动力市场进一步改善，通货膨胀有所加强；同时，美联储对全球经济疲软的担忧有所减少。今年晚些时候可能加息。华盛顿——周三，尽管美联储(Federal Reserve)称劳动力市场正在改善、通货膨胀有所加强，但该机构仍决定保持基准利率不变。不出所料，在其政策制定委员会举行了一场为期两天的会议后，美联储决定保持利率不变，并指出美国国内经济增长出现了减缓现象。不过，作为美国央行，美联储似乎准备在今年晚些时候加息。“尽管经济活力的增加看来有所放缓，但劳动力市场的情况有了进一步的改善，”联邦公开市场委员会(Federal Open Market Committee)在会...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润环比增2倍</a>
-</h2>
-<p>几大科技巨头近期发布的财报均令人失望，但Facebook凭借移动端营收业绩拔群，第一季度利润增至15亿美元。扎克伯格称将聚焦10年计划，让所有人“分享任何东西”。                Stephen Lam/Reuters                Facebook首席执行官马克·扎克伯格本月在旧金山召开的本公司开发者大会上。                旧金山——对于大多数科技企业来说，本次的季度财报成为了一个适者生存的游戏。从这个角度来看，Facebook可能会比其他公司生存得更久远。Facebook周三公布，其第一季度销售额比去年同期上涨了52%，达53亿美元，利润增至1...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -21,7 +21,7 @@
 </h2>
 <p>国际知名时装品牌古驰（Gucci）向香港最少两间售卖纸扎供品的店铺发出警告信，指其货品有品牌商标，侵犯版权，并要求店铺停止售卖货品。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_cuba_visit_philip_hammond" target="bbc-mirror">英外交大臣哈蒙德访问古巴望“建立新联系”</a>
 </h2>
