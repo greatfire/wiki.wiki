@@ -17,6 +17,109 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IfQ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：给不速之客的紧箍咒</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国人大周四三审通过的《境外非政府组织境内活动管理法》赋予安全部门对境外非政府组织（NGO）的活动监管和限制权限，7000多家境外NGO将受到影响。《南德意志报》周五在题为"害怕境外势力"（Angst vor fremden Mächten）的署名文章中写道："过去中国并没有针对NGO活动的法规，这些组织活动于灰色地带，部分NGO过去是以公司的名义注册。而根据中国官方媒体新华社的说法，新NGO法是为了保护境外NGO的权益。数月来，将受影响的团体对于中国计划出台的措施感到焦虑和不安。"<br><br>
+人权观察组织的中国分部主任里查森（Sophie Richardson）对该报表示："这项法规就如同习近平时代中的其它措施一样，它是一个更强有力的武器，赋予侵犯人权合法名义。"</p>
+<p>
+文章接着写道，中国并不是首个以国家安全名义限制NGO活动的国家，马来西亚、摩洛哥、埃塞俄比亚都有类似法规，印度和俄罗斯也对境外NGO做出诸多限制。"中国只是迟来者，不过观察人士们认为，这项新法格外严苛。"</p>
+<p>
+"在中国党和国家领导人习近平的任内，中国安全机构自2013年来便收紧对公民社会的管控。共产党高层干部不断重复声称'境外敌对势力'试图颠覆共产党政权。2014年香港的雨伞运动以及西藏抗议活动都被视为证明。'西方价值观'因此上了黑名单：著名的《九号文件》--一份号召所有共产党员的内部文件--明确指称公民社会是必须被遏止的思想。"</p>
+<p>
+"人权观察组织的里查森认为，正在萌芽的公民社会是中国近年来在公民权益方面少数的正面成绩，公民社会的延续'对中国的未来有着至关重要的意义'。"</p>
+<p>
+瑞士《新苏黎世报》周五也发表了署名文章"给不速之客的紧箍咒"（Ein Korsett für ungebetene Gäste），关注中国的新境外NGO管理法。</p>
+<p>
+作者指出，虽然在周四的记者会上，中方强调欢迎境外NGO的到来，但中国掌权者一直以来不断表达对外国政府可能利用NGO在中国境内传递政治思想的忧虑。</p>
+<p>
+"新法规的核心是，境外NGO必须向安全机构进行登记，并受到其监视。警方有权搜索其办公室、约谈工作人员、搜查文件并停止活动。"作者指出，要求境外NGO向有关当局登记的法规背后，隐藏着直截了当的威胁："你们对国家安全构成威胁，我们会拿放大镜检视。"</p>
+<p>
+文章接着写道，在被询问有哪些NGO会上中国的黑名单时，中方并未做出回应；究竟哪些行为被认定为违反国家安全法，其定义同样模糊不清。"去年七月时，中国通过了国家安全法，而且刻意模糊用词，以赋予安全机构更大的活动空间。此次对草案二审稿的调整可以视为是一种粉饰性的修改，目的是让通过草案所需的漫长时间显得合理。"</p>
+<p>
+作者也提到，三审稿中放宽了部分限制，包括允许长期在华活动的NGO拥有超过一处的分部，但必须向有关当局通报办公室的数量和地点。此外，新法案也删除NGO每五年注册一次的条款。"中国掌权者的逻辑很简单：安全当局有权撤销对被视为危害国家安全的NGO的核准。因此，制定注册有效期限变得多余。"</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IfPv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：NGO隐忍换空间？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在很多中国人想方设法获得外国护照、希望在中国享受外国公民待遇的同时，中国政府也让越来越多的外国人享受中国公民待遇。中国人大周四（4月28日）批准的《境外非政府组织境内活动管理法》，把这一待遇加诸中国活动的境外NGO人士。</p>
+<p>
+根据这个新法，在没有任何犯罪指控的情况下，境外NGO人士随时可能遭到警方约谈、被勒令停止活动或被列入黑名单。境外NGO的资金来源和财政收支，也要受到严格审查。事实上，他们从中国人那里"分享"的待遇还不止于此。今年1月，为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的瑞典公民达林(Peter Dahlin)，已经被用来作了示范：上电视"公开忏悔"。这一切都可以用"危害国家安全"作为理由，而很多中国公民获得这一罪名，只需在网络上发出一点批评的声音。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/ngo%E7%AE%A1%E7%90%86%E6%B3%95%E5%B0%86%E9%99%90%E5%88%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95/a-19224447" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“NGO管理法将限制中国公民社会发展”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大常委会周四通过《境外NGO管理法》后，美国和欧洲国家的政府代表、商业和学术机构以及人权组织纷纷对该法将对中国社会带来的影响表示忧虑。
+(29.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A7%82%E7%82%B9%E4%B8%AD%E5%9B%BD%E8%A6%81%E7%9A%84%E6%98%AF%E4%B8%8D%E5%8F%97%E8%A5%BF%E6%96%B9%E6%94%BF%E6%B2%BB%E5%BD%B1%E5%93%8D%E7%9A%84%E5%85%AC%E6%B0%91%E7%A4%BE%E4%BC%9A/a-19223121" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">观点：“中国要的是不受西方政治影响的公民社会”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>经过约一年的细节修改，中国4月28日批准了境外NGO管理法，将于2017年1月1日生效。约1000家外国在华NGO将面临严重的限制。德国墨卡托中国研究中心（Merics）以问答的形式对此进行分析。 (28.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A4%A7%E6%89%B9%E5%87%86%E5%A2%83%E5%A4%96ngo%E7%AE%A1%E7%90%86%E6%B3%95/a-19215235" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国人大批准《境外NGO管理法》</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人大常委会于本周四对充满争议的《境外NGO管理法》草案进行表决并通过。此前，不少在华运作的境外NGO以及一些西方国家政府对该草案感到忧虑，认为该法一旦通过，境外NGO将进一步被收紧管制。 (28.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>NGO</b><b>源自公民权利运动</b></p>
+<p>
+NGO人士可以不发出批评的声音吗？一年前，在哥廷根大学（Universität Göttingen）的一个座谈会上，我谈到中国政府对NGO的控制时，一位德国NGO人士和我发生了激烈的争论。她的组织和中国政府控制的一家慈善机构合作，"也做了很多有意义的工作"。</p>
+<p>
+这是很典型的中国NGO人士的想法：我们没有必要批评政府，而是提出"建设性"意见，争取它的支持与合作，力所能及地做一些"实事"。这种想法也被大多数在中国活动的境外NGO人士所接受，成了他们的行动指南。而且，他们还时刻准备为自己的策略辩护，反对那些尖锐的批评。但他们在自己的国家可不是这样。</p>
+<p>
+并非如一些中国人想象的那样，现代NGO来源于古代的济贫赈灾。它其实是一个来自西方的权利概念，其根源可以追溯到十八世纪欧洲的社会运动，成熟于二十世纪六十年代的"新社会运动"（New Social Mouvements），其核心价值是社会正义、公民权利、妇女运动与劳工运动。因此，联合国《全球契约》对非政府组织的定义中说："公民社会组织，也被称为非政府组织，是推广人权、环境、劳工标准和反腐败相关普世价值观的关键角色。"</p>
+<p>
+公民社会不仅是对政府和市场的补充，而且对二者尤其是把持公权力的政府机构持天然的监督与批判态度，而且争取绝对的自主权。</p>
+<p>
+<b>NGO</b><b>放弃了批判政府的社会责任</b></p>
+<p>
+1995年北京世界妇女大会之后，境外NGO大量进入中国。和在本国针对政府的各种高调抗议不同，这些NGO组织普遍地小心翼翼避免和中国政府发生冲突，理由是唯有如此可以获得生存空间，而且保障中国工作人员的安全。</p>
+<p>
+对中国政治环境的误读，从一开始就存在了。中国政府允许NGO进入发展，其根本原因是1989年镇压"六四"运动之后，受到西方民主国家的强烈谴责和普遍制裁，孤立无援之下不得不做出姿态"与国际接轨"。境外NGO组织忽略这样的背景，而把进入中国的功劳归结为自己谨小慎微，即便不是完全错误，也是误人误己的片面夸张。</p>
+<p>
+正是这样的认识，令大多进入中国的境外NGO弱化、甚至放弃了批判立场，演变为中国特色的"做实事"。谁也不会否认"做实事"的价值：西方NGO对政府高调批判正是为了保住和扩展"做实事"的空间。丧失批判力量的NGO在中国并没有换来更多的活动空间，实事证明，已有的空间也在逐步丧失，这部将NGO置于犯罪边缘的严厉法律的出台，就是一个最新的例子。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19225451/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
+<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
+</div> <p>
+国际社会对这部新法表达了普遍的担忧，认为问题出在中国政府日益强化社会控制上。公民社会发展历史已经清楚地表明，政府的社会控制并非单方面运作的，国际社会放弃对公平正义的坚持，NGO未能承担批判政府的社会责任，是中国政府能够强化社会控制的重要原因。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IfCj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩裔美国人在朝鲜被判重刑</a>
 </h2>
 <p>
@@ -62,7 +165,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IfKn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">闲话德国：歌德与中国皇帝</a>
 </h2>
@@ -198,7 +301,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1If9x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府欲修劳动法 法国人民不买账！</a>
 </h2>
@@ -255,7 +358,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1If4E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨德、南海：中俄立场一致</a>
 </h2>
@@ -851,80 +954,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IdDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普：美国让中国占了便宜</a>
-</h2>
-<p>
-<p>
-<span lang="ZH">（德国之声中文网）美国共和党总统参选人特朗普周三在华盛顿发表电视讲话时表示，若当选总统，他将实施“美国优先”的政策，并让欧盟和亚洲盟国为各自的防务承担更多财政重担，否则上述地区将必须自行肩负起防务责任。</span></p>
-
-<p>
-<span lang="ZH">特朗普在谈话时称美国过去的外交政策“完全是场灾难”。他还批评奥巴马让中国占了美国的便宜，而且无力击溃恐怖组织“伊斯兰国“（IS）。他誓言要为美国的外交政策“除锈”，并寻求与中国和俄罗斯建立更良好的关系。他批评美国在中东的活动以及对华贸易赤字都是在“重建其他国家，削弱美国国力”。</span></p>
-
-<p>
-<span lang="ZH">此外，特朗普还剑指北约以及日本、韩国等亚洲盟国表示：“我们的盟国没有公平承担责任。”</span></p>
-<p>
-<span lang="ZH">“这些由美国提供防御的国家必须支付防务成本。若不这么做，美国必须作好让这些国家自己防卫自己的准备。”</span></p>
-<p>
-<strong>美五州初选：特朗普、希拉里双双稳前</strong></p>
-<p>
-国五州周二（4月26日）的党内初选投票结束，共和党的特朗普轻松击败对手，在全部5州取得胜利，向共和党总统提名人的头衔又靠近了一步。这名房地产大亨获得了118名可供争取的党代表中大多数代表的支持，也因此有可能在今年7月党代会之前就拿到提名所需的1237张党代表票。</p>
-<p>
-民主党方面，大热门希拉里·克林顿在马里兰、宾夕法尼亚、和特拉华三个州的票数大幅领先，在康涅狄格州取得险胜，仅以51%支持率的微弱优势超过了党内竞争者桑德斯（Bernie Sanders），在罗德岛则败给了这名74岁的参议员。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19216982/19216833" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19216833_401,00.jpg" alt="USA Indiana Vorwahlen Hillary Clinton"></a>
-
-</div> 
-<p>
-法新社指出，因为美国东海岸人口密集，这轮初选拥有大量代表人票。初选结果出炉后，特朗普信心满满地在纽约表示，他认为自己是准候选人（presumptive nominee）并且再次向竞争对手克鲁兹和卡西奇发出呼吁，希望他们放弃选举。特朗普表示，二人已没有机会拿到大多数党代表票。</p>
-<p>
-现在，共和党人把关注的目标转向中西部的印第安纳州。如果克鲁兹在那里不能取得胜利，那么特朗普极有可能拿到绝大多数党代表票，反之，特朗普在7月的党代会前拿到1237张党代表票可能比较困难。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Thank you, Maryland. <a href="https://t.co/hLFanifqmL">pic.twitter.com/hLFanifqmL</a></p>— Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/725112873714900992">2016年4月27日</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-民主党一边，克林顿与提名所需的2383张党代表票距离已经不远。根据CNN报道，迄今为止，她已达到了2156张党代表票。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IeLK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利收紧避难法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）奥地利议会周三（4月27日）通过的决议还包括，今后该国可以在面临难民潮挑战时宣布进入"紧急状态"。而一旦处于紧急状态，奥地利就可以拒绝避难申请者入境。比如奥地利边境警察可以直接在边界就驳回难民申请，这些避难申请者即使进入奥地利境内，也不能再递交避难申请。</p>
-<p>
-这一"紧急状态"法目前的有效期为6个月，可以延长3次，每次各6个月。此外，奥地利修改的避难法的内容还包括，难民身份可以有期限，比如只限3年。还有，已经获得难民身份的人的家人想前来奥地利团聚也受到限制。经过修改后的奥地利的避难法成了欧盟国家内对难民身份限制最严格的法律之一。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19221322/19180592" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19180592_401,00.jpg" alt="Österreich Italien Grenzübergang Brenner" title="奥地利意大利边境通道Brenner"></a>
-<p>奥地利意大利边境通道Brenner</p>
-</div> <p>
-奥地利在野党绿党主席格拉威什尼希（Eva Glawischnig）强烈批评奥地利避难法修改法案，认为这等于是"取消了奥地利法律赋予的避难权"，奥地利的法制原则遭到破坏。联合国难民署（UNHCR）、天主教会也对奥地利收紧避难条件提出抗议。奥地利内务部长索博特卡（Wolfgang Sobotka）则为修改法案辩护说，"奥地利可接收难民的量，是以奥地利公民的承受力为准的。"</p>
-<p>
-奥地利蒂罗尔地区警察长托马克（Helmut Tomac）在同一天还宣布，在奥地利与意大利接壤的布伦纳（Brenner）通道地带，奥方随时有可能增设边检。同属申根国家的奥地利与意大利原本取消了出入境边检。由于所谓的巴尔干路线封闭，来自中东、非洲、亚洲等国的难民申请人无法走陆路进入欧盟，越来越多的人又选择地中海海路冒险前往意大利，希望随后能继续北上前往富有的西北欧国家申请避难。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
