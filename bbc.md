@@ -33,7 +33,7 @@
 </h2>
 <p>本周的《经济学人》杂志从中国允许放映一部反映同性恋题材的影片讨论中国近年来同性恋权利的一些变化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_average_income" target="bbc-mirror">《中国家庭财富调查报告》引发中国网民质疑</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>科罗拉多州，消遣用大麻合法化催生一连串新兴产业，引来一大批过瘾游客。早餐前，私家小客栈已成烟雾缭绕的仙境……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_hongkong_gucci_paper_offerings" target="bbc-mirror">知名时装品牌古驰要求香港纸扎铺停售带商标祭品</a>
 </h2>

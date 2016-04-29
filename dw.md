@@ -62,7 +62,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IfKn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">闲话德国：歌德与中国皇帝</a>
 </h2>
