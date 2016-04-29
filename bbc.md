@@ -21,7 +21,7 @@
 </h2>
 <p>中国和俄罗斯指责美国在朝鲜半岛部署导弹防御系统的计划。而不到24小时前朝鲜进行了两次弹道导弹试验。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_kenya_ivory_summit" target="bbc-mirror">为禁象牙买卖 肯尼亚将销毁105吨象牙</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>本土主义近几年在香港兴起，亦有不同本土团体成立。BBC中文网介绍其中三个较为人熟悉的本土派团体。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_us_carrier_hk_denied" target="bbc-mirror">南海对抗或升级 北京拒美航母靠港请求</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>上海虹口的“海乃家”曾是40名来自中国、朝鲜和日本的慰安妇被迫“服务”的场地。年初因城市规划计划曾面临拆除危机，也引发了人们关于“如何保留特殊历史记忆”的思考。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_south_africa_zuma_supreme_court" target="bbc-mirror">南非高等法院复议对总统祖马腐败指控</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普在加利福尼亚州举行集会之际，场外数百名抗议者阻塞交通。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_australia_china_deal_reject" target="bbc-mirror">澳洲政府再次拒绝中资财团购入最大牧场</a>
 </h2>
