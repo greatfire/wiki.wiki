@@ -94,6 +94,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29zhou-1976/" target="nyt-mirror">周恩来的逝世留给中国一个不确定的未来</a>
+</h2>
+<p>1976年1月8日，周恩来在北京逝世。中国正在努力挣脱文革深渊，向着稳定与经济发展的道路走去。中国未来的领导人究竟会是谁？他们将把中国引向何方？                Agence France-Presse — Getty Images                毛泽东与周恩来，摄于1960年代。                                    Sovfoto/UIG, via Getty Images                    1973年的周恩来。他是中华人民共和国第一任总理。                                  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/food-wine/20160315/t15headsup-singapore/" target="nyt-mirror">隐匿在新加坡“死人街”的啤酒秘境</a>
 </h2>
 <p>在牛车水大厦，不仅可以吃到东南亚各国美食，还有新加坡的第一个精酿啤酒专卖摊和第一个卖生啤的酒摊。有些啤酒，恐怕一辈子也难得喝到一次，甚至到原产地也未必能找到。                                                                    Lauryn Ishak for The New York Times                    “好酒坊”的老板丹尼尔·高在“史密斯大街酒档”，他和伙伴在这里卖精酿啤酒。                                        Lauryn Ishak for The ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160427/c27chinastrange/" target="nyt-mirror">担心激怒中国，漫威电影“洗白”藏人角色</a>
 </h2>
 <p>漫画中的藏人角色“古一”被改写成凯尔特人，由白人女演员出演，引发选角种族歧视的批评。主创则称有意回避西藏出身，以避免冒犯中国当局，从而失去这个最赚钱的市场。                Michael Kappeler/European Pressphoto Agency                二月11日，蒂尔达·斯温顿出席柏林电影节。有人质疑，为什么选择她来扮演《奇异博士》中的角色“古一”。                                    Neal Preston/Columbia Pictures/Sony Pictures Releasing       ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160428/c28chinaplankers/" target="nyt-mirror">普伦克斯：文革给中国人留下的心理创伤</a>
-</h2>
-<p>研究文革心理学后果的普伦克斯指出，文革话题可以从个体记忆和公共讨论中消失，但它留下的心理创伤会不断延续。“内心的集权主义东西”让人们保持沉默，痴迷于成功。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                                    Dr. Tomas Plänkers                    托马斯·普伦克斯                    文化大革命于1966年爆...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
