@@ -81,7 +81,7 @@
 </h2>
 <p>南非高等法院做出裁决称，应该对总统祖马的783项腐败指控进行司法复议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160429_press_review_gay_film_approved" target="bbc-mirror">英媒：中国罕见放行同性恋影片《寻找罗麦》</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>澳洲政府周五（4月29日）宣布因不符合国家利益，所以阻止中资财团购入基德曼公司。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160429_fooc_breakfast_plus_cannabis" target="bbc-mirror">记者来鸿：早餐加大麻 生意好兴隆</a>
 </h2>
