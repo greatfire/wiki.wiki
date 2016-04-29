@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">因去年股灾 中信证券总经理等被正式批捕</a>
+</h2>
+<p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160429_vid_shanghai_comfort_women" target="bbc-mirror">上海“海乃家”拆迁引发特殊历史记忆</a>
 </h2>
 <p>上海虹口的“海乃家”曾是40名来自中国、朝鲜和日本的慰安妇被迫“服务”的场地。年初因城市规划计划曾面临拆除危机，也引发了人们关于“如何保留特殊历史记忆”的思考。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_spain_roman_coins" target="bbc-mirror">西班牙南部惊现600公斤古罗马铜币</a>
 </h2>
 <p>在西班牙工人在该国南部维修地下管道时发现了19个古罗马土罐，里面有超过600公斤的公元4世纪的铜币。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160428_india_tibet_china_dissident" target="bbc-mirror">印度撤销中国异议人士吕京花赴印签证</a>
-</h2>
-<p>“六四”民主运动后逃离中国的吕京花在美国纽约发表谈话说，“我要去达兰萨拉见达赖喇嘛，这就是他们拒绝给我签证的原因。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
