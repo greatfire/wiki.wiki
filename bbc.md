@@ -123,7 +123,7 @@
 </h2>
 <p>美国著名投资家卡尔·伊坎（Carl Icahn）抛售了他持有的苹果电脑公司的所有股票，他称苹果公司在中国的盈利前景让他感到担忧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_us_primaries_trump_clashes" target="bbc-mirror">美国大选：示威者场外抗议特朗普加州集会</a>
 </h2>
