@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_who_is_localism_hk-people" target="bbc-mirror">BBC中文周末阅读：谁是香港本土派？</a>
+</h2>
+<p>本土主义近几年在香港兴起，亦有不同本土团体成立。BBC中文网介绍其中三个较为人熟悉的本土派团体。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_us_carrier_hk_denied" target="bbc-mirror">南海对抗或升级 北京拒美航母靠港请求</a>
 </h2>
 <p>中国拒绝美国航母斯坦尼斯号在港停靠。有分析认为，这可能是南海局势再度升级前兆。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_hongkong_gucci_paper_offerings" target="bbc-mirror">知名时装品牌古驰要求香港纸扎铺停售带商标祭品</a>
 </h2>
 <p>国际知名时装品牌古驰（Gucci）向香港最少两间售卖纸扎供品的店铺发出警告信，指其货品有品牌商标，侵犯版权，并要求店铺停止售卖货品。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_cuba_visit_philip_hammond" target="bbc-mirror">英外交大臣哈蒙德访问古巴望“建立新联系”</a>
-</h2>
-<p>英国外交及联邦事务大臣菲利普·哈蒙德对古巴进行历史性访问，透露英国将在能源、教育和文化等方面与古巴达成合作协议。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
