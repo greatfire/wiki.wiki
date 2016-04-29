@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
+</h2>
+<p>中国和俄罗斯指责美国在朝鲜半岛部署导弹防御系统的计划。而不到24小时前朝鲜进行了两次弹道导弹试验。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_kenya_ivory_summit" target="bbc-mirror">为禁象牙买卖 肯尼亚将销毁105吨象牙</a>
 </h2>
 <p>肯尼亚大象数量正逐年减少，为杜绝日趋严重偷猎，政府决心于周六烧毁105吨象牙。目前相关事宜已准备完毕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_australia_china_deal_reject" target="bbc-mirror">澳洲政府再次拒绝中资财团购入最大牧场</a>
 </h2>
 <p>澳洲政府周五（4月29日）宣布因不符合国家利益，所以阻止中资财团购入基德曼公司。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/04/160429_fooc_breakfast_plus_cannabis" target="bbc-mirror">记者来鸿：早餐加大麻 生意好兴隆</a>
-</h2>
-<p>科罗拉多州，消遣用大麻合法化催生一连串新兴产业，引来一大批过瘾游客。早餐前，私家小客栈已成烟雾缭绕的仙境……</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
