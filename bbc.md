@@ -21,7 +21,7 @@
 </h2>
 <p>韩联社和中国新华社表示，朝鲜最高法院以阴谋颠覆国家罪和间谍罪判处被扣留美籍韩国人金东哲10年劳动教养刑。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美副国务卿布林肯：期待与台湾首位女总统合作</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>皇家邮政引述邮递员的报告说，每当邮递员从投信口推入信件的时候，桑普森夫妇豢养的猫咪就会立即抢走信件，让邮递员的手指处于受伤的危险之中。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160428_spain_roman_coins" target="bbc-mirror">西班牙南部惊现600公斤古罗马铜币</a>
 </h2>
