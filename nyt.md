@@ -94,6 +94,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160429/c29northkorea/" target="nyt-mirror">韩国称朝鲜试射中程导弹连续失败</a>
+</h2>
+<p>朝鲜4月15日以来三次试射“舞水端”导弹均告失败。朝鲜即将召开36年来首次党代会，试射导弹被认为意在提升金正恩的形象。韩国还警告称朝鲜可能进行第五次核试验。                Reuters                在朝鲜发射了两枚洲际弹道导弹后，联合国秘书长发言人斯特凡·杜加里克敦促朝鲜遵守其国际上的责任与义务。                                    Wong Maye-E/Associated Press                    朝鲜领导人金正恩，图片摄于去年10月。今年，金正恩下令军队增加对能够运载这类弹头的弹道导弹进行的试...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160429/c29nkorea/" target="nyt-mirror">朝鲜以间谍等罪名判处一美国公民10年劳教</a>
 </h2>
 <p>金东哲去年10月起被朝鲜扣押，今年三月在平壤出席新闻发布会，承认自己与韩国共谋、窃取朝鲜军事机密并道歉。朝鲜最高法院以间谍等罪名判处他10年劳教。                Kim Kwang Hyon/Associated Press                周五，朝鲜平壤，金东哲被押送接受宣判。                韩国首尔——据中国和日本媒体从朝鲜首都平壤报道，去年10月起被朝鲜扣押的一名美国人因间谍等罪名被判处10年劳教。金东哲(Kim Dong-chul)也是最新一名受到朝鲜严厉判决的美国公民，朝鲜经常利用这些被扣押的美国人的命运作为对付华盛顿的筹码。而就在一个半...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润猛增2倍</a>
-</h2>
-<p>几大科技巨头近期发布的财报均令人失望，但Facebook凭借移动端营收业绩拔群，第一季度利润增至15亿美元。扎克伯格称将聚焦10年计划，让所有人“分享任何东西”。                Stephen Lam/Reuters                Facebook首席执行官马克·扎克伯格本月在旧金山召开的本公司开发者大会上。                旧金山——对于大多数科技企业来说，本次的季度财报成为了一个适者生存的游戏。从这个角度来看，Facebook可能会比其他公司生存得更久远。Facebook周三公布，其第一季度销售额比去年同期上涨了52%，达53亿美元，利润增至1...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20160428/t28facebook/" target="nyt-mirror">一枝独秀的Facebook：一季度利润猛增2倍</a>
 </h2>
 <p>几大科技巨头近期发布的财报均令人失望，但Facebook凭借移动端营收业绩拔群，第一季度利润增至15亿美元。扎克伯格称将聚焦10年计划，让所有人“分享任何东西”。                Stephen Lam/Reuters                Facebook首席执行官马克·扎克伯格本月在旧金山召开的本公司开发者大会上。                旧金山——对于大多数科技企业来说，本次的季度财报成为了一个适者生存的游戏。从这个角度来看，Facebook可能会比其他公司生存得更久远。Facebook周三公布，其第一季度销售额比去年同期上涨了52%，达53亿美元，利润增至1...</p>
 <p>
