@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160317/t17florence/" target="nyt-mirror">游客乱写，意大利发明电子涂鸦墙</a>
+</h2>
+<p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinagraft/" target="nyt-mirror">报告称中国国家统计局官员“以数谋利”</a>
 </h2>
 <p>中纪委发布报告称，国家统计局工作人员利用职务谋取私利，收取提供统计数据和进行课题研究的“劳务费”，金额达323万元。原统计局局长王保安1月涉贪腐被免。                How Hwee Young/European Pressphoto Agence                中国国家统计局正面临越来越多的审视。今年1月，原局长王保安被免职。                 香港——中国国家统计局每季度发布的国内生产总值报告遭到强烈质疑，以至现任中国总理李克强在担任省级官员时，制定了另一种衡量经济增长的方法。今年1月，国家统计局局长王保安在腐败调查中落马。 周三，共产党反腐监...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29china/" target="nyt-mirror">中国立法授权公安部门管理境外NGO</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20160428/c28northkorea/" target="nyt-mirror">朝鲜将召开36年来首次党代会</a>
 </h2>
 <p>朝鲜宣布下周召开劳动党代表大会，这是该党自1980年以来的第一次党代会，分析人士认为，金正恩很可能利用这次大会巩固自己的领导地位。                Franck Robichon/European Pressphoto Agency                位于朝鲜首都平壤的一座纪念雕塑，纪念朝鲜劳动党的成立。                韩国首尔——朝鲜周三表示，将于下周召开劳动党第七次代表大会，劳动党是朝鲜的执政党。这将是该国三十多年来最大的一次政治大会，大会很可能成为国家领导人金正恩巩固自己权威的平台。劳动党中央政治局常委会宣布，将于下周五召开代表大会，并表示，劳动...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160428/t28well-exercise/" target="nyt-mirror">高效健身，1分钟抵得上45分钟</a>
-</h2>
-<p>总觉得没时间运动的人有福了。关于运动与健康收益的最新研究发现，一分钟高强度的锻炼，在健身效果上，和45分钟的持续中度锻炼是相同的。                iStock                                对我们很多人来说，关于锻炼最迫切的问题是：我最少需要锻炼多长时间？关于间歇性训练的一项复杂的新研究表明，你只需要锻炼很短很短的时间。实际上，在这项新实验中，60秒钟的高强度运动被证明和45分钟的中等强度锻炼在改善健康状况和身体机能方面的作用是一样的。我再重复一遍这项发现：一分钟高强度锻炼的生理效果与45分钟温和运动的效果是一样的。我撰写关于高强度间歇性训练潜在...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
