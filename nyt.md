@@ -86,13 +86,19 @@
 </h2>
 <p>中纪委发布报告称，国家统计局工作人员利用职务谋取私利，收取提供统计数据和进行课题研究的“劳务费”，金额达323万元。原统计局局长王保安1月涉贪腐被免。                How Hwee Young/European Pressphoto Agence                中国国家统计局正面临越来越多的审视。今年1月，原局长王保安被免职。                 香港——中国国家统计局每季度发布的国内生产总值报告遭到强烈质疑，以至现任中国总理李克强在担任省级官员时，制定了另一种衡量经济增长的方法。今年1月，国家统计局局长王保安在腐败调查中落马。 周三，共产党反腐监...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29china/" target="nyt-mirror">中国立法授权公安部门管理境外NGO</a>
 </h2>
 <p>周四通过的《境外NGO管理法》要求外国非政府组织必须在公安部门注册，并必须有一个中国合作方。未获官方批准的机构将不得不撤出中国。                Elizabeth Dalziel/Associated Press                2009年，绿色和平在北京举办的关于气候变化的活动。                                    Pool photo by Iori Sagisawa                    在习近平的掌权之下，中国对外国NGO组织的疑虑日益增长。                    北京——周四，中国在习近平...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/t29olympics/" target="nyt-mirror">巴西在成堆的问题中进入奥运倒计时</a>
+</h2>
+<p>距离里约奥运会还有不到100天，各种困难在巴西集中爆发：总统面临弹劾、经济陷于衰退、兹卡病毒肆虐、环境污染......人们怀疑，巴西究竟能不能办好这届奥运会。                Ricardo Moraes/Reuters                里约热内卢奥运会不到100天就要召开了，在巴西经济与政治的种种问题中，奥运筹备的赛跑已经进入白热化阶段。                                    Felipe Dana/Associated Press                    在里约，奥运赛事的永久性场馆已经基本完成。4月初，工人们正在清...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29zhou-1976/" target="nyt-mirror">周恩来的逝世留给中国一个不确定的未来</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160427/t27chernobyl/" target="nyt-mirror">核灾30周年：给切尔诺贝利罩上安全外壳</a>
 </h2>
 <p>1986年的核灾难爆发只用几秒钟，彻底的清理和保护却还需要超过一个世纪的时间。在切尔诺贝利事故30周年之际，一个金属穹顶接近完工，将用于封存危险的放射性物质。                William Daniels for The New York Times                                在1986年4月26日的晚上，在当时的苏联加盟共和国乌克兰的切尔诺贝利核电站，工程师们对4号反应堆进行了安全测试。事情并不顺利。几秒钟后，反应堆中铀和石墨堆芯的功率飙升到失控状态，导致蒸汽爆发，随后发生的大火将放射性粒子喷入了大气层。根据苏联的官方描述，数十名车间工人和...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160427/c27chinastrange/" target="nyt-mirror">担心激怒中国，漫威电影“洗白”藏人角色</a>
-</h2>
-<p>漫画中的藏人角色“古一”被改写成凯尔特人，由白人女演员出演，引发选角种族歧视的批评。主创则称有意回避西藏出身，以避免冒犯中国当局，从而失去这个最赚钱的市场。                Michael Kappeler/European Pressphoto Agency                二月11日，蒂尔达·斯温顿出席柏林电影节。有人质疑，为什么选择她来扮演《奇异博士》中的角色“古一”。                                    Neal Preston/Columbia Pictures/Sony Pictures Releasing       ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
