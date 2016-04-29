@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时戴帽人提供资金人出庭</a>
+</h2>
+<p>两名男子因涉嫌出钱资助布鲁塞尔恐爆袭击人“戴帽人”周五（29日）在英国出庭。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">因去年股灾 中信证券总经理等被正式批捕</a>
 </h2>
 <p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_us_house_blinken_taiwan_china" target="bbc-mirror">美国副国务卿布林肯：期待与台湾首位女领导人合作</a>
 </h2>
 <p>美国国务院副国务卿布林肯当地时间星期四（4月28日）在众议院听证会上表示，美国期待与台湾的首位女总统和各党领袖合作，进一步强化美台关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_china_japan_li_kishida" target="bbc-mirror">日外相岸田文雄访华“基本确定与李克强会谈”</a>
-</h2>
-<p>日本外相岸田文雄于周五（4月29日）访问中国，日本媒体指他已经基本确定将会在北京与中国国务院总理李克强会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
