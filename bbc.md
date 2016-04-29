@@ -27,7 +27,7 @@
 </h2>
 <p>台湾渔船日前被日方扣留一案，台日双方始终坚持立场。台官方今日召见驻日代表表达抗议，未来更将派船巡护。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/04/160429_icahn_apple_shares" target="bbc-mirror">担忧中国前景 投资家伊坎抛售全部苹果股票</a>
 </h2>

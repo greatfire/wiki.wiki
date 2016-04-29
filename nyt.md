@@ -32,7 +32,7 @@
 </h2>
 <p>在执政末期，奥巴马开始享受那份孤独中的自我坚持。他绕过国会和古巴改善关系，对恐怖袭击的反应冷静克制到近乎冷酷。                Carlos Barria/Reuters                美国总统贝拉克·奥巴马在阿根廷总统毛里西奥·马克里举办的国宴上跳探戈。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——贝拉克·奥巴马正跳着探戈退出历史舞台。从某种意义上说，这种做法十分适合他。探...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160404/t04well-happy-life/" target="nyt-mirror">哈佛的研究找到幸福生活的秘密</a>
 </h2>
@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/t29colombia/" target="nyt-mirror">迷失在哥伦比亚丛林的叛军少女战士</a>
+</h2>
+<p>哥伦比亚政府与游击队的战争已经持续了半个世纪，无数儿童被诱拐、被迫成为游击队战士。梅里达被掳走时才9岁，当她16岁离开丛林时，她已经难以适应和平和家庭生活。                Juan Arredondo for The New York Times                梅里达在探望表姐的坟墓。表姐跟她一样，在很年轻的时候被诱拐作为哥伦比亚的游击队战士。                梅里达(Mélida)在外面玩耍的时候，被游击队员用吃的诱拐走了。那年她才9岁。接下来的七年里，她被叛军扣押，被迫成了儿童兵。家人觉得她已经在战场上死了。然而16岁的梅里达突然带着手枪和手榴...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29china/" target="nyt-mirror">中国立法授权公安部门管理境外NGO</a>
 </h2>
 <p>周四通过的《境外NGO管理法》要求外国非政府组织必须在公安部门注册，并必须有一个中国合作方。未获官方批准的机构将不得不撤出中国。                Elizabeth Dalziel/Associated Press                2009年，绿色和平在北京举办的关于气候变化的活动。                                    Pool photo by Iori Sagisawa                    在习近平的掌权之下，中国对外国NGO组织的疑虑日益增长。                    北京——周四，中国在习近平...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinastrange/" target="nyt-mirror">编剧澄清：藏人角色相关言论不代表漫威</a>
 </h2>
 <p>卡吉尔在访谈中称抹去角色的藏人身份是为了避免激怒中国，从而失去该市场。这番言论引发争议，很多人批评漫威讨好中共。卡吉尔随后公开澄清，称自己的言论不代表漫威。                    Jessica Cargill                    C·罗伯特·卡吉尔                     北京——关于为什么漫威电影公司(Marvel Studios)在《奇异博士》(Doctor Strange)一片中，请英国女演员蒂尔达·斯温顿(Tilda Swinton)来扮演原作漫画中的一个藏人角色，该片编剧C·罗伯特·卡吉尔(C. Robert Cargill)的解释...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160427/t27chernobyl/" target="nyt-mirror">核灾30周年：给切尔诺贝利罩上安全外壳</a>
-</h2>
-<p>1986年的核灾难爆发只用几秒钟，彻底的清理和保护却还需要超过一个世纪的时间。在切尔诺贝利事故30周年之际，一个金属穹顶接近完工，将用于封存危险的放射性物质。                William Daniels for The New York Times                                在1986年4月26日的晚上，在当时的苏联加盟共和国乌克兰的切尔诺贝利核电站，工程师们对4号反应堆进行了安全测试。事情并不顺利。几秒钟后，反应堆中铀和石墨堆芯的功率飙升到失控状态，导致蒸汽爆发，随后发生的大火将放射性粒子喷入了大气层。根据苏联的官方描述，数十名车间工人和...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
