@@ -63,7 +63,7 @@
 </h2>
 <p>美国著名投资家卡尔·伊坎（Carl Icahn）抛售了他持有的苹果电脑公司的所有股票，他称苹果公司在中国的盈利前景让他感到担忧。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_us_primaries_trump_clashes" target="bbc-mirror">美国大选：示威者场外抗议特朗普加州集会</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>日本外相岸田文雄于周五（4月29日）访问中国，日本媒体指他已经基本确定将会在北京与中国国务院总理李克强会谈。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160428_uk_royal_mail_cat" target="bbc-mirror">英国猫咪张牙舞爪 邮递员拒绝送邮件</a>
 </h2>
