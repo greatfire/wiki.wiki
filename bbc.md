@@ -57,7 +57,7 @@
 </h2>
 <p>中国和俄罗斯指责美国在朝鲜半岛部署导弹防御系统的计划。而不到24小时前朝鲜进行了两次弹道导弹试验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_kenya_ivory_summit" target="bbc-mirror">为禁象牙买卖 肯尼亚将销毁105吨象牙</a>
 </h2>
