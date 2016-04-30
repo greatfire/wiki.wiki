@@ -21,7 +21,7 @@
 </h2>
 <p>英国计划将所有公立中小学改为学院之后，校长们威胁罢工抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_afd_detained" target="bbc-mirror">阻止德国右翼政党集会400名抗议者被拘捕</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>数百名什叶派穆斯林活动者冲进伊拉克议会，抗议新内阁人选迟迟未能决定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_china_japan_li_kishida" target="bbc-mirror">中日关系回暖　李克强会见岸田文雄</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>极右德国另类选择党召开党代会，拟修改党章明确反穆斯林移民政策，引发街头冲突。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会见日本外相岸田文雄</a>
 </h2>
