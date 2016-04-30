@@ -59,7 +59,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IflL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“下线”与公关</a>
 </h2>
@@ -480,7 +480,7 @@ rechts
 Sabine Kinkartz</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IfYt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拒绝美军航母停靠香港</a>
 </h2>
