@@ -129,7 +129,7 @@ IT巨头IBM的展台上放着一台曼海姆出品的拖拉机。曼海姆工厂
 Sabine Kinkartz</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IfYt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拒绝美军航母停靠香港</a>
 </h2>
