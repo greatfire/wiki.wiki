@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_iraq_protesters_parliament" target="bbc-mirror">什叶派支持者闯入伊拉克议会抗议</a>
+</h2>
+<p>数百名什叶派穆斯林活动者冲进伊拉克议会，抗议新内阁人选迟迟未能决定。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_china_japan_li_kishida" target="bbc-mirror">中日关系回暖　李克强会见岸田文雄</a>
 </h2>
 <p>中国总理李克强会见到访的日本外相岸田文雄；双方均对改善两国关系表示谨慎乐观。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_semitism_livingstone" target="bbc-mirror">工党危机 伦敦前市长拒收反犹言论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_us_carrier_hk_denied" target="bbc-mirror">南海对抗或升级 北京拒美航母靠港请求</a>
 </h2>
 <p>中国拒绝美国航母斯坦尼斯号在港停靠。有分析认为，这可能是南海局势再度升级前兆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_norway_helicopter_crash" target="bbc-mirror">挪威直升机空难“已经造成11人丧生”</a>
-</h2>
-<p>救援人员说，一架直升机在挪威西部城市卑尔根坠毁，造成11人死亡，另有二人失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
