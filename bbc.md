@@ -21,7 +21,7 @@
 </h2>
 <p>美国五角大楼表示，造成42人死亡的阿富汗医院被炸事件不是战争罪行，但同时确认16名美军士兵会面临纪律处分。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_usa_trump_california_delay" target="bbc-mirror">美国大选：特朗普加州演讲因数百人抗议延迟</a>
 </h2>
