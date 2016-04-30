@@ -75,7 +75,7 @@
 </h2>
 <p>极右德国另类选择党召开党代会，拟修改党章明确反穆斯林移民政策，引发街头冲突。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会见日本外相岸田文雄</a>
 </h2>
