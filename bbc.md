@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯太平洋舰队一艘退役核潜艇意外起火。出事点位于堪察加半岛维柳钦斯克基地。目前火势已被控制。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_ac_milan_football" target="bbc-mirror">习近平足球梦 中国富豪拟7亿欧元购AC米兰</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>两名男子因涉嫌出钱资助布鲁塞尔恐爆袭击人“戴帽人”周五（29日）在英国出庭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时“戴帽男”提供资金人出庭</a>
 </h2>
 <p>两名男子因涉嫌出钱资助布鲁塞尔恐爆袭击人“戴帽人”周五（29日）在英国出庭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">因去年股灾 中信证券总经理等被正式批捕</a>
 </h2>
