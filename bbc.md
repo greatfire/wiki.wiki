@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160430_vid_uk_usa_queen_parody" target="bbc-mirror">视频：英女王与奥巴马 “针锋相对”</a>
+</h2>
+<p>哈里王子在推特（Twitter）上发布视频，看看他与英女王如何回应奥巴马夫妇的挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_syria_temporary_partial_truce" target="bbc-mirror">叙利亚冲突：局部休战协议“平静政权”生效</a>
 </h2>
 <p>一个名为“平静政权”的休战协议在叙利亚生效，除了第二大城市阿勒颇外的大部分地区停火。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在南海局势持续升温之际，五角大楼说中国拒绝了以美国“斯坦尼斯”号为首的航母战斗群访问香港的要求。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_panama_canal_china" target="bbc-mirror">巴拿马运河扩建竣工 中国货船将首先通过</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_south_africa_zuma_supreme_court" target="bbc-mirror">南非高等法院复议对总统祖马腐败指控</a>
 </h2>
 <p>南非高等法院做出裁决称，应该对总统祖马的783项腐败指控进行司法复议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160429_press_review_gay_film_approved" target="bbc-mirror">英媒：中国罕见放行同性恋影片《寻找罗麦》</a>
-</h2>
-<p>本周的《经济学人》杂志从中国允许放映一部反映同性恋题材的影片讨论中国近年来同性恋权利的一些变化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
