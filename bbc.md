@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_afghanistan_kunduz_pentagon" target="bbc-mirror">五角大楼：昆都士医院被炸“不是战争罪行”</a>
+</h2>
+<p>美国五角大楼表示，造成42人死亡的阿富汗医院被炸事件不是战争罪行，但同时确认16名美军士兵会面临纪律处分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_usa_trump_california_delay" target="bbc-mirror">美国大选：特朗普加州演讲因数百人抗议延迟</a>
 </h2>
 <p>美国共和党总统参选人特朗普在加州一家酒店的演讲，因数百名抗议冲破围栏投掷鸡蛋而延迟进行。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_average_income" target="bbc-mirror">《中国家庭财富调查报告》引发中国网民质疑</a>
 </h2>
 <p>最新《中国家庭财富调查报告》显示，2015年中国家庭人均财富为144197元人民币，网民纷纷表示“拖后腿”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_helicopters_everest" target="bbc-mirror">珠峰观光直升飞机“可能促发雪崩”</a>
-</h2>
-<p>尼泊尔官员说，有直升飞机公司未经准许，带观光客在珠峰顶部周围飞行。当地夏尔巴人担心直升飞机引起的震动可能会促发雪崩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
