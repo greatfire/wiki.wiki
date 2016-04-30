@@ -63,13 +63,13 @@
 </h2>
 <p>中国拒绝美国航母斯坦尼斯号在港停靠。有分析认为，这可能是南海局势再度升级前兆。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_norway_helicopter_crash" target="bbc-mirror">挪威直升机空难“已经造成11人丧生”</a>
 </h2>
 <p>救援人员说，一架直升机在挪威西部城市卑尔根坠毁，造成11人死亡，另有二人失踪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时戴帽人提供资金人出庭</a>
 </h2>
