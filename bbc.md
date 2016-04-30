@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_semitism_livingstone" target="bbc-mirror">工党危机 伦敦前市长拒收反犹言论</a>
+</h2>
+<p>英国工党迫于压力展开党内是否存在反犹思维调查；前伦敦市长拒收回反犹言论让工党尴尬。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_russia_us_jets" target="bbc-mirror">俄回应战机“挑衅”美巡逻机指称</a>
+</h2>
+<p>莫斯科周六说，俄军战机周五在波罗的海上空拦截一架美国空军侦查机是完全正确的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_us_currencies" target="bbc-mirror">美将中日韩德列入外汇操纵观察名单</a>
 </h2>
 <p>美国财政部报告将中国、德国、日本、韩国、台湾等国家和地区列入外汇政策观察名单。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时“戴帽男”提供资金人出庭</a>
 </h2>
 <p>两名男子因涉嫌出钱资助布鲁塞尔恐爆袭击人“戴帽人”周五（29日）在英国出庭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">因去年股灾 中信证券总经理等被正式批捕</a>
-</h2>
-<p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">中信证券总经理等因去年股灾被正式批捕</a>
-</h2>
-<p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
