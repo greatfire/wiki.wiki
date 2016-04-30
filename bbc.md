@@ -27,7 +27,7 @@
 </h2>
 <p>巴拿马政府官员表示，巴拿马运河扩建竣工仪式将在6月举行，届时一艘中国货船将首先通过。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_russia_submarine_fire" target="bbc-mirror">俄罗斯太平洋舰队一退役核潜艇起火</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>肯尼亚大象数量正逐年减少，为杜绝日趋严重偷猎，政府决心于周六烧毁105吨象牙。目前相关事宜已准备完毕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_who_is_localism_hk-people" target="bbc-mirror">BBC中文周末阅读：谁是香港本土派？</a>
 </h2>
