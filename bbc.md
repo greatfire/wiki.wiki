@@ -39,7 +39,7 @@
 </h2>
 <p>巴拿马政府官员表示，巴拿马运河扩建竣工仪式将在6月举行，届时一艘中国货船将首先通过。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_russia_submarine_fire" target="bbc-mirror">俄罗斯太平洋舰队一退役核潜艇起火</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>习近平的“足球梦”促使中国富豪不断投巨资收购海外劲旅。中国投资者出价购买意大利AC米兰足球俱乐部。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
 </h2>
