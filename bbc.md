@@ -69,7 +69,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普在加州一家酒店的演讲，因数百名抗议冲破围栏投掷鸡蛋而延迟进行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_uss_carrier_hongkong" target="bbc-mirror">五角大楼：中国拒绝美航母战斗群访问香港</a>
 </h2>
