@@ -21,7 +21,7 @@
 </h2>
 <p>德国警方拘捕了大约400名左翼示威者，他们试图阻止人们进入右翼政党在斯图加特集会的地点。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_migrant_boat" target="bbc-mirror">移民危机：船只在利比亚海域沉没多人失踪</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>中国外交部长王毅在北京与到访的日本外相岸田文雄会面，并向岸田表示中日关系须“建立在合作而不是对抗的基础之上”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会晤到访日本外相岸田文雄</a>
 </h2>
 <p>中国外长王毅在北京与到访日本外相岸田文雄会面；并表示两国关系须“建立在合作而不是对抗基础上”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160430_vid_uk_usa_queen_parody" target="bbc-mirror">视频：英女王与奥巴马 “针锋相对”</a>
 </h2>
 <p>哈里王子在推特（Twitter）上发布视频，看看他与英女王如何回应奥巴马夫妇的挑战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_syria_temporary_partial_truce" target="bbc-mirror">叙利亚冲突：局部休战协议“平静政权”生效</a>
 </h2>
