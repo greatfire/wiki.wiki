@@ -21,7 +21,7 @@
 </h2>
 <p>德国警方拘捕了大约400名左翼示威者，他们试图阻止人们进入右翼政党在斯图加特集会的地点。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_migrant_boat" target="bbc-mirror">移民危机：船只在利比亚海域沉没多人失踪</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国财政部报告将中国、德国、日本、韩国、台湾等国家和地区列入外汇政策观察名单。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_clash_far_right" target="bbc-mirror">德国极右政党集会发生大规模警民冲突</a>
 </h2>
