@@ -21,13 +21,13 @@
 </h2>
 <p>一艘载有非法移民的充气橡皮艇在利比亚海岸附近沉没，至少70人失踪。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_iraq_protesters_parliament" target="bbc-mirror">什叶派支持者闯入伊拉克议会抗议</a>
 </h2>
 <p>数百名什叶派穆斯林活动者冲进伊拉克议会，抗议新内阁人选迟迟未能决定。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_china_japan_li_kishida" target="bbc-mirror">中日关系回暖　李克强会见岸田文雄</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>中国外交部长王毅在北京与到访的日本外相岸田文雄会面，并向岸田表示中日关系须“建立在合作而不是对抗的基础之上”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会晤到访日本外相岸田文雄</a>
 </h2>
 <p>中国外长王毅在北京与到访日本外相岸田文雄会面；并表示两国关系须“建立在合作而不是对抗基础上”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160430_vid_uk_usa_queen_parody" target="bbc-mirror">视频：英女王与奥巴马 “针锋相对”</a>
 </h2>
