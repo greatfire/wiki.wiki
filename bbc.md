@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160430_china_india" target="bbc-mirror">华春莹：中国与印度关系出现转机</a>
+</h2>
+<p>中国外交部发言人华春莹表示，尽管存在问题，中印关系已出现转机。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_teacher_strike_threat" target="bbc-mirror">英中小学校长或因改革计划展开罢工</a>
 </h2>
 <p>英国计划将所有公立中小学改为学院之后，校长们威胁罢工抗议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_ac_milan_football" target="bbc-mirror">习近平足球梦 中国富豪拟7亿欧元购AC米兰</a>
 </h2>
 <p>习近平的“足球梦”促使中国富豪不断投巨资收购海外劲旅。中国投资者出价购买意大利AC米兰足球俱乐部。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_russia_us_skorea_anti_missile" target="bbc-mirror">中俄指责美国在韩国部署导弹防御计划</a>
-</h2>
-<p>中国和俄罗斯指责美国在朝鲜半岛部署导弹防御系统的计划。而不到24小时前朝鲜进行了两次弹道导弹试验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
