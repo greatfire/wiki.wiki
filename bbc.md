@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_syria_temporary_partial_truce" target="bbc-mirror">叙利亚冲突：局部休战协议“平静政权”生效</a>
+</h2>
+<p>一个名为“平静政权”的休战协议在叙利亚生效，除了第二大城市阿勒颇外的大部分地区停火。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_afghanistan_kunduz_pentagon" target="bbc-mirror">五角大楼：昆都士医院被炸“不是战争罪行”</a>
 </h2>
 <p>美国五角大楼表示，造成42人死亡的阿富汗医院被炸事件不是战争罪行，但同时确认16名美军士兵会面临纪律处分。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/04/160429_press_review_gay_film_approved" target="bbc-mirror">英媒：中国罕见放行同性恋影片《寻找罗麦》</a>
 </h2>
 <p>本周的《经济学人》杂志从中国允许放映一部反映同性恋题材的影片讨论中国近年来同性恋权利的一些变化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_average_income" target="bbc-mirror">《中国家庭财富调查报告》引发中国网民质疑</a>
-</h2>
-<p>最新《中国家庭财富调查报告》显示，2015年中国家庭人均财富为144197元人民币，网民纷纷表示“拖后腿”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
