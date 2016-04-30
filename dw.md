@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IfdR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅呼吁日本“正视历史、恪守承诺”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，中国外长王毅周六在与日本外相岸田文雄会见时表示，中日关系应该建立在合作而不是对峙的基础之上。他还表示，中国将根据日方的实际行动，来评判其改善双边关系的诚意。</p>
+<p>
+分别是世界第二和第三经济大国的中国和日本，近年来由于二战历史遗留问题和东海岛屿主权争议始终关系紧张。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E5%A4%96%E7%9B%B84%E5%B9%B4%E5%8D%8A%E9%A6%96%E8%AE%BF%E5%8D%8E-%E4%B8%AD%E6%97%A5%E7%9B%B8%E5%90%91%E8%80%8C%E8%A1%8C/a-19223971" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日外相4年半首访华 中日“相向而行”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本外相岸田文雄时隔4年半首次访华，受到中、日媒体的广泛关注。普遍认为，岸田此行意在修复关系、推动合作。中国官媒《环球》则发表社评，质疑日本是在“摆样子”还是想“真修好”。 (29.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%9B%A0%E6%B5%B7%E6%B4%8B%E5%AE%89%E4%BF%9D%E5%A3%B0%E6%98%8E%E5%8F%AC%E8%A7%81%E6%97%A5%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF/a-19179885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京因《海洋安保声明》召见日驻华大使</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国外交部因七国集团外长会议发表《海洋安保声明》而召见了日本驻华大使以及其他6国的驻华公使。此前中国外交部发言人已对该声明表示了不满。 (12.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%B9%BF%E5%B2%9B%E5%BC%80%E5%B9%95-%E6%97%A5%E6%9C%AC%E6%AC%B2%E6%8F%90%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98/a-19176830" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议广岛开幕 日本欲提南海问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本次G7外长会议的聚集地点极具意义：70年前，美国在日本广岛投下原子弹，如今多国外长齐聚在此地，讨论的主要议题包括去核武化、反恐以及南海问题等。 (10.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>不过自从中国国家主席习近平和日本首相安倍晋三会面之后，两国关系已经有所缓和，但是北京始终对日本充满深深的怀疑，尤其是在安倍晋三力推安保法案允许日本自卫队参与海外军事行动之后。</p>
+<p>
+周六，中国外长王毅与正在北京访问的日本外相岸田文雄举行了会晤，他表示中日关系近年来一再落入低谷，"其中的原因日方自己最清楚"。</p>
+<p>
+"近来，日方多次提出希望改善两国关系，你也表示愿意迈出第一步。如果你是真心诚意而来，我们欢迎。还是中国那句老话：听其言，观其行。今天我愿听取你对如何改善中日关系的意见，同时也要看日方能否真正落实到行动上"，王毅对岸田文雄表示。</p>
+<p>
+王毅还强调，中日希望与日本发展健康稳定的睦邻友好关系，但是"这一关系一定要建立在正视历史的基础之上，建立在恪守承诺的基础之上，建立在合作而不是对抗的基础之上"。</p>
+<p>
+岸田文雄感谢王毅对日本熊本县不久前发生地震表达的慰问。</p>
+<p>
+这是日本外相四年多以来第一次专程访问中国。自从2012年日本对东海存在主权争议的无人岛屿进行"国有化"之后，中日关系急剧恶化。</p>
+<p>
+据新浪网援引《日经新闻》报道，岸田文雄还将获得中国总理李克强的接见。在访问北京之后，这位日本外相还将访问泰国、越南等东盟四国，与相关国家外长举行会谈。5月3日，他还将在缅甸与该国外长昂山素季会谈。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IeSB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉诺威工业展：我的企业如何联网</a>
 </h2>
 <p>
@@ -873,34 +941,6 @@ rechts
 <i>德国之专栏作者泽林(Frank Sieren)已经在北京生活了20多年。</i></p>
 <p>
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IeZL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刚建就拆！台湾墓园竖温家宝铜像</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）从互联网曝光的"温家宝铜像"照片看，身着一身西装的"温家宝"赤脚，手中提着一双鞋，铜像底座刻有四个金色大字"台湾英雄"。</p>
-<p>
-不过，铜像从4月27日揭幕那刻起便引发网民热议。有网民评论说，"你们台湾人欺负人也不能这么欺负吧，大陆的朋友不知道，你们会不知道？这个文创园区是干嘛的？你们台湾人不知道吗？是墓地唉，你们见过有把活人铜像立到墓地里的？这叫哪门子尊敬？还是说你们台湾人对你们认为的英雄，就是给他在墓地里立一个铜像是吗？欺人太甚了吧。"</p>
-<p>
-也有台媒引述网民评论说，"让温家宝当守墓人，这招真赞。"</p>
-<p>
-台湾政界人士也就此事发表看法，民进党基隆市长林右昌得知铜像的消息后表示，"替温家宝立铜像的行为，跟台湾社会认知落差太大，也非常突兀，社会观感极为不佳，"已亲自致电园区负责人。</p>
-<p>
-台湾陆委会主委夏立言称，"一个活人在墓园前被立碑，我想温家宝本人也不见得会高兴。"</p>
-<p>
-事件之所以引起哗然，一是因为"为活人立像还是头一次"，二是称温家宝为"台湾英雄"。台湾媒体人李正纯对德国之声表示，"认为温家宝为"台湾英雄"是极少数台湾人的想法。随着民进党政府即将上台，未来两岸关系如何其实是十分敏感的事情。从台湾政界的反应来看，在这样一个敏感时期，民进党的反应尤为强烈。"</p>
-<p>
-李正纯引述台湾民进党一位立委的话称，"把中国领导人放在生命文化园区，这难道是要诅咒中国领导人吗？觉得这样一种"拍马屁的方式是拍错了地方"。</p>
-<p>
-园区策展人此前对媒体解释说，温家宝总理在其任内开放了两岸的观光，促进两岸经济，让两岸更和平。认为温是台湾的英雄，所以要为其建碑。</p>
-<p>
-尽管如此，在各方的强烈反应之下，园区负责人在铜像揭幕24小时不到已连夜将铜像拆除。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
