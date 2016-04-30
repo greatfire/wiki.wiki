@@ -27,13 +27,13 @@
 </h2>
 <p>英国工党迫于压力展开党内是否存在反犹思维调查；前伦敦市长拒收回反犹言论让工党尴尬。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_russia_us_jets" target="bbc-mirror">俄回应战机“挑衅”美巡逻机指称</a>
 </h2>
 <p>莫斯科周六说，俄军战机周五在波罗的海上空拦截一架美国空军侦查机是完全正确的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_us_currencies" target="bbc-mirror">美将中日韩德列入外汇操纵观察名单</a>
 </h2>
