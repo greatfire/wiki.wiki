@@ -27,7 +27,7 @@
 </h2>
 <p>哈里王子在推特（Twitter）上发布视频，看看他与英女王如何回应奥巴马夫妇的挑战。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_syria_temporary_partial_truce" target="bbc-mirror">叙利亚冲突：局部休战协议“平静政权”生效</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>在南海局势持续升温之际，五角大楼说中国拒绝了以美国“斯坦尼斯”号为首的航母战斗群访问香港的要求。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_panama_canal_china" target="bbc-mirror">巴拿马运河扩建竣工 中国货船将首先通过</a>
 </h2>
 <p>巴拿马政府官员表示，巴拿马运河扩建竣工仪式将在6月举行，届时一艘中国货船将首先通过。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_russia_submarine_fire" target="bbc-mirror">俄罗斯太平洋舰队一退役核潜艇起火</a>
 </h2>
