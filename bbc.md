@@ -21,7 +21,7 @@
 </h2>
 <p>美国财政部报告将中国、德国、日本、韩国、台湾等国家和地区列入外汇政策观察名单。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_clash_far_right" target="bbc-mirror">德国极右政党集会发生大规模警民冲突</a>
 </h2>
