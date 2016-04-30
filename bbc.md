@@ -57,7 +57,7 @@
 </h2>
 <p>本土主义近几年在香港兴起，亦有不同本土团体成立。BBC中文网介绍其中三个较为人熟悉的本土派团体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_us_carrier_hk_denied" target="bbc-mirror">南海对抗或升级 北京拒美航母靠港请求</a>
 </h2>
