@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_china_japan_li_kishida" target="bbc-mirror">中日关系回暖　李克强会见岸田文雄</a>
+</h2>
+<p>中国总理李克强会见到访的日本外相岸田文雄；双方均对改善两国关系表示谨慎乐观。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_semitism_livingstone" target="bbc-mirror">工党危机 伦敦前市长拒收反犹言论</a>
 </h2>
 <p>英国工党迫于压力展开党内是否存在反犹思维调查；前伦敦市长拒收回反犹言论让工党尴尬。</p>
@@ -45,7 +51,13 @@
 </h2>
 <p>中国外交部长王毅在北京与到访的日本外相岸田文雄会面，并向岸田表示中日关系须“建立在合作而不是对抗的基础之上”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会晤到访日本外相岸田文雄</a>
+</h2>
+<p>中国外长王毅在北京与到访日本外相岸田文雄会面；并表示两国关系须“建立在合作而不是对抗基础上”。</p>
+<p>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160430_vid_uk_usa_queen_parody" target="bbc-mirror">视频：英女王与奥巴马 “针锋相对”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_norway_helicopter_crash" target="bbc-mirror">挪威直升机空难“已经造成11人丧生”</a>
 </h2>
 <p>救援人员说，一架直升机在挪威西部城市卑尔根坠毁，造成11人死亡，另有二人失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时戴帽人提供资金人出庭</a>
-</h2>
-<p>两名男子因涉嫌出钱资助布鲁塞尔恐爆袭击人“戴帽人”周五（29日）在英国出庭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_men_accused_giving_money_to_abrini" target="bbc-mirror">三名涉嫌为比利时“戴帽男”提供资金人出庭</a>
-</h2>
-<p>两名男子因涉嫌出钱资助布鲁塞尔恐爆袭击人“戴帽人”周五（29日）在英国出庭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
