@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_us_currencies" target="bbc-mirror">美将中日韩德列入外汇操纵观察名单</a>
+</h2>
+<p>美国财政部报告将中国、德国、日本、韩国、台湾等国家和地区列入外汇政策观察名单。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_clash_far_right" target="bbc-mirror">德国极右政党集会发生大规模警民冲突</a>
 </h2>
 <p>极右德国另类选择党召开党代会，拟修改党章明确反穆斯林移民政策，引发街头冲突。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_stockmarket_investigation" target="bbc-mirror">中信证券总经理等因去年股灾被正式批捕</a>
 </h2>
 <p>中国官方媒体宣布，经过半年多调查，被指对去年中国股市动荡大跌负有责任的多名中国证券业大佬被正式逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160429_uk_labour_antisemite_row" target="bbc-mirror">英国：工党突遇“反犹门” 选举季节内斗升温</a>
-</h2>
-<p>英国工党接连两人因反犹太言论被停职处分，随着选季临近，党内斗争山雨欲来……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
