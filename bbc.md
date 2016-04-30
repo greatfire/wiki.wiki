@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_clash_far_right" target="bbc-mirror">德国极右政党集会发生大规模警民冲突</a>
+</h2>
+<p>极右德国另类选择党召开党代会，拟修改党章明确反穆斯林移民政策，引发街头冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会见日本外相岸田文雄</a>
 </h2>
 <p>中国外交部长王毅在北京与到访的日本外相岸田文雄会面，并向岸田表示中日关系须“建立在合作而不是对抗的基础之上”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国五角大楼表示，造成42人死亡的阿富汗医院被炸事件不是战争罪行，但同时确认16名美军士兵会面临纪律处分。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_usa_trump_california_delay" target="bbc-mirror">美国大选：特朗普加州演讲因数百人抗议延迟</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160429_uk_labour_antisemite_row" target="bbc-mirror">英国：工党突遇“反犹门” 选举季节内斗升温</a>
 </h2>
 <p>英国工党接连两人因反犹太言论被停职处分，随着选季临近，党内斗争山雨欲来……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160429_vid_shanghai_comfort_women" target="bbc-mirror">上海“海乃家”拆迁引发特殊历史记忆</a>
-</h2>
-<p>上海虹口的“海乃家”曾是40名来自中国、朝鲜和日本的慰安妇被迫“服务”的场地。年初因城市规划计划曾面临拆除危机，也引发了人们关于“如何保留特殊历史记忆”的思考。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
