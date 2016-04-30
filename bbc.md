@@ -69,7 +69,7 @@
 </h2>
 <p>一个名为“平静政权”的休战协议在叙利亚生效，除了第二大城市阿勒颇外的大部分地区停火。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_afghanistan_kunduz_pentagon" target="bbc-mirror">五角大楼：昆都士医院被炸“不是战争罪行”</a>
 </h2>
