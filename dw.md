@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IflL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“下线”与公关</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"中国审查者再次告诉了美国娱乐公司，在这个国家对于节目播放谁说了算。先是在4月中旬一夜间叫停了苹果 iTunes的电影、书籍服务，随后又突然下线了迪士尼视界（DisneyLife）"，《南德意志报》周六（4月30日）一篇文章在开头这样写道。</p>
+<p>
+"在党总书记习近平执政下，中国审查部门的权力再次增强。而同样增强的还有中共对"外国势力渗透"的恐惧……。对于西方娱乐公司而言，希望之国与肆意妄为间的界限仅仅是几周时间，以及北京领导层疑神疑鬼的新举措。因此，对于（西方）媒体和娱乐公司的老板们而言，这是一个坏消息，毕竟很多都希望通过传奇的中国市场来弥补其国内市场销售业绩的疲软。而中国的难以揣测让很多投资者紧张。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19226779/19146651" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19146651_404,00.jpg" alt="Tschechien Staatsbesuch Xi Jinping" title="习近平上台以来，加强了舆论管控"></a>
+<p>习近平上台以来，加强了舆论管控</p>
+</div> <p>
+文章随后写道，好莱坞极度重视中国市场，甚至专门为此改剧本。然而从2014年底开始，西方电影业开始面对第一波冲击--北京出台了针对网络平台的新规，收紧对外剧的审查。</p>
+<p>
+"这背后恐怕也有保护主义。……但意识形态仍然发挥着重要作用。共青团将西方价值在中国的传播比作'僵尸病毒'入侵。……不久前，中共宣传外国情侣可能是安全威胁（间谍）。而在迪斯尼的动画片《疯狂动物城》在中国创下票房纪录后，《解放军报》警告称，该片是美国对中国'看不见的宣传'。"</p>
+<p>
+<b>请西方公关公司提建议</b></p>
+<p>
+《明镜周刊》则关注了中国政府聘请西方公关公司来改善自己形象一事。文章称，"因为侵犯人权和媒体审查而备受批评的中国政府，担心自己的形象。如今，中国政府请5家西方公关公司为其提建议，如何提高自己的名誉。根据路透社的一份独家报道，其中也包括纽约的咨询公司伟达公共关系顾问公司（Hill & Knowlton）。这家公司颇具争议：其顾客包括山达基教（也称科学教/Scientology）教会以及被维权人士指责打压反对派的乌干达总统。"</p>
+<p>
+路透社在报道中提到，中国政府此举是因为觉得外媒没有公正地报道中国。</p>
+<p>
+"……在中国，媒体的作用是'喉舌'，而这个公关活动遭到抨击与嘲讽：一名博主问道，如果北京对于西方媒体的报道不满，'（解除网络封锁）让我们直接看到他们的错误报道，以便能对其进行订正，岂不更好？'"</p>
+<p>
+<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ifk9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊拉克炸弹袭击致20余什叶派朝圣者遇难</a>
 </h2>
 <p>
@@ -145,7 +178,7 @@ rechts
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ifg3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本扣押台湾渔船 双方关系紧张</a>
 </h2>
@@ -876,69 +909,6 @@ rechts
 与此同时，执政党社会党也面对来自党内的反对声音。一些党内异议声音展开了"反改革"抗议。其领导者是前社会党领袖、《每周35小时》一书作者奥布里（Martine Aubry）。她辞去了党内全部职务，谴责该草案是对法国"社会协议"的背叛。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1If4E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨德、南海：中俄立场一致</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）正在中国作为期3天访问的俄罗斯外长拉夫罗夫周五（4月29日）在北京强调，不能把朝方的举动作为部署末段高空区域防御系统（THAAD，简称"萨德"）的借口。拉夫罗夫与中国外长王毅在共同举行的记者会上表达了这一立场。拉夫罗夫还表示，有关南中国海争议，所有各方都不应采取会导致事态计划的行动。</p>
-<p>
-<b>强调既有立场</b></p>
-<p>
-针对朝鲜两周来多次试射新型中程弹道导弹，联合国安理会周四开始举行磋商。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224106/19223935" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19223935_404,00.jpg" alt="Sergei Lavrov in Peking China " title="拉夫罗夫外长出席记者会（2016.4.29）"></a>
-<p>拉夫罗夫外长出席记者会（2016.4.29）</p>
-</div> <p>
-拉夫罗夫外长今天在北京举行的记者会上强调，一些重要的国家不能因平壤的行为而作为借口，增加其在朝鲜半岛的军事存在。他称，俄中都确信，萨德的部署无助于解决问题。</p>
-<p>
-中国外长王毅也重申，反对华盛顿政府关于在韩国部署萨德导弹防御系统的计划。他强调说，就抵御任何可能来自朝鲜的威胁来说，部署萨德导弹毫无必要，如果部署将直接威胁到中俄两国的国家安全。他表示，部署萨德只会加剧紧张局势，破坏地区战略平衡。</p>
-<p>
-两位外长都敦促做出努力，重启朝核问题六方会谈。</p>
-<p>
-两国外长是两人在北京会谈后做出这一表态的，显示了中俄双方的共同利益、尤其在亚洲事务上，在外交上相互支持，遏制美国及其盟友影响的立场。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224106/16718353" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16718353_404,00.jpg" alt="US Raketenabwehrsystem THAAD" title="一枚发射升空的萨德导弹（2012.5.21）"></a>
-<p>一枚发射升空的萨德导弹（2012.5.21）</p>
-</div> <p>
-今年以来，中俄两国已多次表态，反对美韩两国以应对朝鲜威胁为由计划在韩国境内部署萨德导弹防御系统。2月底，中国外长王毅在访问华盛顿时就首次明确表达了中方的反对立场，指出，萨德反导系统X波段雷达已远远超越朝鲜半岛，深入到中国内地，从而很可能使中国国家安全利益受到损害甚至威胁。中国驻韩国大使也在当月表示，韩中关系有可能因萨德问题而受到影响。</p>
-<p>
-萨德系统的工作原理是：拦截导弹发射后，依靠动能在来袭导弹飞行的最后阶段将之击毁。</p>
-<p>
-针对中俄的反应，美国方面迄今表示，两国的担心没有必要，美国国务院强调，萨德纯粹是防御性质，鉴于朝鲜方面不断的挑衅，继续进行部署萨德的磋商是必要的。韩国方面也强调，任何反导弹防御系统的部署都只用于遏制朝鲜日益增加的核威胁和导弹威胁。</p>
-<p>
-<b>南海问题</b></p>
-<p>
-中国对几乎整个南中国海都提出主权要求。越南、菲律宾、马来西亚、文莱以及台湾等国家和地区也对南海提出部分主权争议。美国迄今表示，不偏袒任何一方，但强调需保障相关海域的国际通航自由。这一立场被视为是对北京的挑战。拉夫罗夫在周五的记者会上表示，任何外部势力都不应干涉南海争议。</p>
-<p>
-王毅也表示，国际社会，尤其是南中国海以外地区国家应在保持和平与稳定方面发挥建设性作用，而不应搅乱局势。拉夫罗夫和王毅此言被认为主要意指华盛顿。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224106/19069995" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069995_404,00.jpg" alt="John Kerry Wang Yi USA China Pressekonferenz Washington " title="王毅外长在华盛顿表态（2016.2.23）"></a>
-<p>王毅外长在华盛顿表态（2016.2.23）</p>
-</div>
-<p>因其在南中国海争议上咄咄逼人的政策及人工填海建造岛礁、海港和雷达站，北京尤其受到美方质疑和批评。中国寻求俄罗斯的外交支持，以应对美国的批评和菲律宾等国提出的相关主权要求。马尼拉已将南海争议提交国际海事仲裁法庭。北京反对将南海问题 "国际化"，拒绝承认该法庭的权威，拒绝成为相关诉讼案中的一方，坚持以国与国之间的双边谈判方式解决问题。</p>
-<p>
-到目前为止，在俄罗斯的支持下，中国分别与文莱、柬埔寨和老挝达成其所称的"新共识"，即：南中国海纠纷不应成为由10国组成的东盟（ASEAN）的整体事务。文莱、柬埔寨和老挝是该组织成员。</p>
-<p>
-中国此举被批评为是一种策略，通过软硬兼施手段，迫使小国就范，以分化东盟。</p>
-<p>
-<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
