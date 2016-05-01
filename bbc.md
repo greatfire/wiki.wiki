@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_vietnam_protest_fish_formosa" target="bbc-mirror">越南集会抗议台塑钢铁厂排污造成海产死亡</a>
+</h2>
+<p>越南中部沿海四个省份近日发生海产大规模死亡事件，示威人群还抗议政府对此事件反应迟缓。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_china_telecom_fraud_spat" target="bbc-mirror">台湾拟再组团赴中国大陆协查电信诈骗案</a>
 </h2>
 <p>台北抗议马来西亚将32名涉及电信诈骗犯罪的台湾人交予中国大陆，但一夜过后态度转为正面，将再组团赴大陆。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占领议会　总理称安全“受控”</a>
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160501_china_economy_pmi" target="bbc-mirror">中国4月份制造业PMI守住临界点但仍逊预期</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会晤到访日本外相岸田文雄</a>
 </h2>
 <p>中国外长王毅在北京与到访日本外相岸田文雄会面；并表示两国关系须“建立在合作而不是对抗基础上”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160430_vid_uk_usa_queen_parody" target="bbc-mirror">视频：英女王与奥巴马 “针锋相对”</a>
-</h2>
-<p>哈里王子在推特（Twitter）上发布视频，看看他与英女王如何回应奥巴马夫妇的挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

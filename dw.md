@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ifzx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业增长速度放慢</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国工业生产在今年4月份出人意料地放慢了增长速度。据路透社报道，中国官方统计的采购经理人指数（PMI）4月份降到50.1，略低于上个月的50.2。该指数50点是标志增长的最低界限，如果低于50点就说明工业生产陷入萎缩。这一数据使得人们对于这个全球第二大经济体的工业复苏是否具有持续性动力产生更多的怀疑。此前接受路透社问卷调查的分析人士曾经预测，4月份PMI指数有望升至50.4。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%89%E6%9C%88%E4%BB%BD%E5%87%BA%E5%8F%A3%E5%A2%9E%E5%B9%85%E8%BF%9C%E8%B6%85%E9%A2%84%E6%9C%9F/a-19183577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国三月份出口增幅远超预期</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国海关最新公布的3月份中国经济出口贸易额大幅增长，超出外界预期。分析人士指出，虽然季节性因素和政府的政策性助推起到了决定性作用，但短期内中国经济回暖的迹象已经明显。 (13.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9Apmi%E9%AB%98%E4%BA%8E%E9%A2%84%E6%9C%9F-%E4%B8%93%E5%AE%B6%E5%8B%BF%E8%BF%87%E5%BA%A6%E8%A7%A3%E8%AF%BB/a-19157663" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业PMI高于预期 专家：勿过度解读</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年3月份中国制造业采购经理指数（PMI）出人预料地上升到高于50的荣枯分界线。有分析人士认为，刺激政策实施逾一年，可能终于显现出一些成效，但预测复苏言之过早，中国的经济仍需要政府和央行的更多扶持。 (01.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E5%8F%91%E8%A1%8C%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9%E6%8B%96%E7%B4%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/a-19152426" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚发行：产能过剩拖累中国经济</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三，亚洲发展银行下调了对中国经济增长的预估。这已是这家银行第三次下调对2016年中国经济的预估值。 (30.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>德国商业银行（Commerzbank）驻新加坡的新兴市场高级经济分析师认为，这一最新公布的数据"有些令人失望"，但是他也指出："从某种程度上讲，这也意味着近来对中国经济复苏的热情有些超出实际，而且3月份统计数据所显示出的积极增长只是昙花一现。"</p>
+<p>
+工厂继续大幅缩减成品库存，而由于最近钢铁等原材料价格的上涨，工业企业的原材料库存似乎也在减少。此外，工业领域仍在继续裁员，削减就业岗位的速度比3月份有所增加。在统计中尤其重视大型国企的官方采购经理人指数显示，从一年半以来工业企业就已经开始裁员。</p>
+<p>
+在3月统计数据公布之后，业界人士认为，中国工业生产的下滑应该已经到达谷底，有望开始回升。但是在4月份的最新数据出来之后，分析人士担心，这种所谓的复苏信号也许是企业和地方政府增加负债所造成的假象。而房地产市场的回温也导致水泥、钢铁和玻璃等材料的需求量攀升。随着最近原料价格的回升，一些企业的流动资金增加，他们可以利用这些资金偿还一部分债务。</p>
+<p>
+服务业继续保持稳定，尽管在4月份的增长幅度有所减弱。官方统计的第三产业采购经理人指数4月份为53.3，比3月份53.8的水平相比有所下降。中国政府致力于将经济发展的主要动力从出口转向服务业和消费。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ify6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：“九二共识”与“第22条规定”</a>
 </h2>
 <p>
@@ -888,60 +940,6 @@ NGO人士可以不发出批评的声音吗？一年前，在哥廷根大学（Un
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IfKn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">闲话德国：歌德与中国皇帝</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 中国人讲话很少把"我"挂在嘴边。比如和女儿们对话的时候，我仍然习惯用单数第三人称说自己，比如"妈妈明天晚回家"，或"妈妈爱你们"，尽管她们已经不是小孩子。</p>
-<p>
-为什么会是这样？一个张口闭口都是"我"的中国人会给人高傲、自私、咄咄逼人的感觉。过去中国的皇帝也不说"我"，而是自称"朕"，意思是船上的缝儿，或龟壳的裂纹。当然，他的自谦不过是摆摆样子。</p>
-<p>
-中国的传统诗歌基本上看不到"我"。读唐诗、宋词，难得与"我"相遇。李白是个例外。这位经常在烂醉如泥状态下创作的诗仙曾经写下"天生我材必有用"的豪放诗句，不过听起来仍不免自负，或者干脆给人醉醺醺的感觉。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101347/c-19225133/18647407" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18647407_404,00.jpg" alt="Gemälde Goethe in Italien" title="油画作品：歌德在意大利"></a>
-<p>油画作品：歌德在意大利</p>
-</div> <p>
-<b>隐形的"我"</b></p>
-<p>
-避免写"我"并不意味着古人的诗篇不带个人色彩，相反，再纯粹的写景诗同时也是诗人心情的写照。不过，"我"不用直接出现，中文的语法也没有这样的要求。</p>
-<p>
-德国的诗作如何呢？我们来看看大文豪歌德那首脍炙人口的"五月歌"。"自然多明媚，向我照耀！"歌德在诗的开头儿就大大方方地亮相。"啊，姑娘，姑娘，我多爱你!我目光炯炯，你多爱我！"对中国人来说，这不免太露骨了。</p>
-<p>
-在德国，"我想"、"我认为"、"我估计"，如雷贯耳，同事、朋友或生活伴侣随时随地告诉我们他们的看法，不拐弯抹角，不管对方的承受能力。在中国，人与人对话讲究字里行间，含蓄婉转。嘴上说"不"，可能是在客气，实际上接受；说"没问题"，也许是在敷衍，不要抱太大希望。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101347/c-19225133/18471998" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18471998_404,00.jpg" alt="China Super Reisegruppen" title="去年五月，中国一家私企老板率领六千员工来欧洲旅游"></a>
-<p>去年五月，中国一家私企老板率领六千员工来欧洲旅游</p>
-</div> <p>
-<b>隐士、道士或诗人</b></p>
-<p>
-而"我"往往隐藏在"我们"的后面。个人服从集体。过去，理想的中国人知书达理，谨言慎行，牢记孔夫子的教诲，尊长爱幼，不显眼，不冒尖儿。拒绝随大流的，往往也会被主流拒之门外。他一般有三种活法儿：隐士、道士或诗人。</p>
-<p>
-在今天具有社会主义特色的资本主义的中国，中国人得到了追求个人财富和幸福的自由，但集体仍然扮演重要的角色。对很多中国人来说，工作单位就像是自己的第二个家。他们一起做工间操，打乒乓球。</p>
-<p>
-还没有与同事呆够的可以下班后约着聚餐或唱卡拉OK。或者干脆一起出去度假。去年五月，中国一家私企老板率领六千员工来欧洲旅游，创吉尼斯世界最大旅游团纪录。随着如此规模的团队出行，谁也不会想到提个人的要求。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101347/c-19225133/18428315" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18428315_404,00.jpg" alt="Zhang Danhong Kommentarbild App" title="德国之声作者张丹红已经在德国生活了近30年。"></a>
-<p>德国之声作者张丹红已经在德国生活了近30年。</p>
-</div> <p>
-家庭是最小、最密切的集体。在这个集体里，每个人有自己的角色和义务。率先富裕起来的有义务帮助其他家庭成员，这不仅包括父母，七大姑八大姨都要照顾一下。在孩子未成年的时候，妈妈的角色就是保姆加司机加课外辅导员。我想这也许就是我在孩子面前难以理直气壮地说"我"的原因。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
