@@ -21,7 +21,7 @@
 </h2>
 <p>这个政党在斯图加特举行的一次党代表大会上形容伊斯兰教“不属于德国”，主张禁止清真寺发出祈祷呼唤，并取缔全遮面面纱。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_malia_havard" target="bbc-mirror">白宫：奥巴马长女2017年入读哈佛</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>丹尼尔·贝利根在纽约逝世，享年94岁。他1960年代的一次大胆抗议活动成为美国一波反战抗议的导火索。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，示威人群还抗议政府对此事件反应迟缓。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_china_telecom_fraud_spat" target="bbc-mirror">台湾拟再组团赴中国大陆协查电信诈骗案</a>
 </h2>
