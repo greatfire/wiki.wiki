@@ -39,7 +39,7 @@
 </h2>
 <p>法国已经就劳工法改革的问题出现持续两个月的动荡，此前在星期四全国各地的抗议中已经有数名警员受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_berrigan_death" target="bbc-mirror">美国知名反越战人士贝利根神父辞世</a>
 </h2>
