@@ -51,19 +51,19 @@
 </h2>
 <p>中国总理李克强会见到访的日本外相岸田文雄；双方均对改善两国关系表示谨慎乐观。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_semitism_livingstone" target="bbc-mirror">工党危机 伦敦前市长拒收反犹言论</a>
 </h2>
 <p>英国工党迫于压力展开党内是否存在反犹思维调查；前伦敦市长拒收回反犹言论让工党尴尬。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_russia_us_jets" target="bbc-mirror">俄回应战机“挑衅”美巡逻机指称</a>
 </h2>
 <p>莫斯科周六说，俄军战机周五在波罗的海上空拦截一架美国空军侦查机是完全正确的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_us_currencies" target="bbc-mirror">美将中日韩德列入外汇操纵观察名单</a>
 </h2>
