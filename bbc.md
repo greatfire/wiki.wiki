@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_labourday_taiwan_hk_korea" target="bbc-mirror">五一劳动节：亚洲多个地区劳工举行示威</a>
+</h2>
+<p>台湾、香港、韩国等地的劳工举行了集会，要求政府提高劳工待遇、重视劳工权益。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_vietnam_protest_fish_formosa" target="bbc-mirror">越南集会抗议台塑钢铁厂排污造成海产死亡</a>
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，示威人群还抗议政府对此事件反应迟缓。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会见日本外相岸田文雄</a>
 </h2>
 <p>中国外交部长王毅在北京与到访的日本外相岸田文雄会面，并向岸田表示中日关系须“建立在合作而不是对抗的基础之上”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会晤到访日本外相岸田文雄</a>
-</h2>
-<p>中国外长王毅在北京与到访日本外相岸田文雄会面；并表示两国关系须“建立在合作而不是对抗基础上”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
