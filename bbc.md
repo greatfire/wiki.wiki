@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
+</h2>
+<p>由剑桥公爵夫人拍摄的夏洛特公主照片周日发布，庆祝公主一周岁生日。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_hongkong_sheungshui_china_tourist" target="bbc-mirror">香港反水货行动因“外人渗透”临时取消</a>
+</h2>
+<p>香港北区水货客关注组原定在周日于香港上水发起反水货客的游行，但是发起人说由于担心被外人渗透，临时叫停。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_japan_philippines_aircraft_southsea" target="bbc-mirror">“日本将出租教练机供菲律宾巡逻南海”</a>
 </h2>
 <p>日本媒体报道说，日本将出借5架小型飞机给菲律宾，提升菲律宾巡逻南海、“牵制中国”的能力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_japan" target="bbc-mirror">台湾巡护船赴冲之鸟争议海域“护渔”</a>
+</h2>
+<p>台湾5月1日派遣巡护船前往冲之鸟礁周遭展开护渔任务，官方并表示，若日方船只有所回应，“我们也会有相对应作为”。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -39,7 +57,7 @@
 </h2>
 <p>台湾、香港、韩国等地的劳工举行了集会，要求政府提高劳工待遇、重视劳工权益。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_vietnam_protest_fish_formosa" target="bbc-mirror">越南集会抗议台塑钢铁厂排污造成海产死亡</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_iraq_protesters_parliament" target="bbc-mirror">什叶派支持者闯入伊拉克议会抗议</a>
 </h2>
 <p>数百名什叶派穆斯林活动者冲进伊拉克议会，抗议新内阁人选迟迟未能决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_china_japan_li_kishida" target="bbc-mirror">中日关系回暖　李克强会见岸田文雄</a>
-</h2>
-<p>中国总理李克强会见到访的日本外相岸田文雄；双方均对改善两国关系表示谨慎乐观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_semitism_livingstone" target="bbc-mirror">工党危机 伦敦前市长拒收反犹言论</a>
-</h2>
-<p>英国工党迫于压力展开党内是否存在反犹思维调查；前伦敦市长拒收回反犹言论让工党尴尬。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_russia_us_jets" target="bbc-mirror">俄回应战机“挑衅”美巡逻机指称</a>
-</h2>
-<p>莫斯科周六说，俄军战机周五在波罗的海上空拦截一架美国空军侦查机是完全正确的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
