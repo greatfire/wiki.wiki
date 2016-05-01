@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_snooker_world_champ_ding" target="bbc-mirror">丁俊晖成首位斯诺克世锦赛决赛亚洲球手</a>
+</h2>
+<p>中国球手丁俊晖以17比11击败阿兰·麦克马努斯，成为首位晋身斯诺克世锦赛决赛的亚洲球手。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160430_china_india" target="bbc-mirror">华春莹：中国与印度关系出现转机</a>
 </h2>
 <p>中国外交部发言人华春莹表示，尽管存在问题，中印关系已出现转机。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>德国警方拘捕了大约400名左翼示威者，他们试图阻止人们进入右翼政党在斯图加特集会的地点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_migrant_boat" target="bbc-mirror">移民危机：船只在利比亚海域沉没多人失踪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_russia_submarine_fire" target="bbc-mirror">俄罗斯太平洋舰队一退役核潜艇起火</a>
 </h2>
 <p>俄罗斯太平洋舰队一艘退役核潜艇意外起火。出事点位于堪察加半岛维柳钦斯克基地。目前火势已被控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_china_ac_milan_football" target="bbc-mirror">习近平足球梦 中国富豪拟7亿欧元购AC米兰</a>
-</h2>
-<p>习近平的“足球梦”促使中国富豪不断投巨资收购海外劲旅。中国投资者出价购买意大利AC米兰足球俱乐部。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
