@@ -39,7 +39,7 @@
 </h2>
 <p>肯尼亚总统乌胡鲁·肯雅塔（Uhuru Muigai Kenyatta）下令烧毁大量库存象牙，以显示国家致力保护非洲象的决心，但此举同样引来批评。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占据议会　总理称安全“受控”</a>
 </h2>
