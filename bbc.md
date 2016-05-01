@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_japan_philippines_aircraft_southsea" target="bbc-mirror">“日本将出租教练机供菲律宾巡逻南海”</a>
+</h2>
+<p>日本媒体报道说，日本将出借5架小型飞机给菲律宾，提升菲律宾巡逻南海、“牵制中国”的能力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_fishing_boat_sail" target="bbc-mirror">台湾海巡署派船前往冲之鸟海域加强护渔</a>
 </h2>
 <p>台湾的海巡署和农委会派出两艘舰艇，前往前不久日本扣押一艘台湾渔船的冲之鸟海域，进行“加强护渔”的任务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_russia_us_jets" target="bbc-mirror">俄回应战机“挑衅”美巡逻机指称</a>
 </h2>
 <p>莫斯科周六说，俄军战机周五在波罗的海上空拦截一架美国空军侦查机是完全正确的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_us_currencies" target="bbc-mirror">美将中日韩德列入外汇操纵观察名单</a>
-</h2>
-<p>美国财政部报告将中国、德国、日本、韩国、台湾等国家和地区列入外汇政策观察名单。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
