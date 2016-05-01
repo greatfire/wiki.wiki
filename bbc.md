@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部发言人华春莹表示，尽管存在问题，中印关系已出现转机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_teacher_strike_threat" target="bbc-mirror">英中小学校长或因改革计划展开罢工</a>
 </h2>
