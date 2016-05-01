@@ -75,7 +75,7 @@
 </h2>
 <p>中国公布4月份制造业采购经理指数（PMI）为50.1，虽然连续两个月守在枯荣线以上，但仍低于市场预期。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_snooker_world_champ_ding" target="bbc-mirror">丁俊晖成首位斯诺克世锦赛决赛亚洲球手</a>
 </h2>
