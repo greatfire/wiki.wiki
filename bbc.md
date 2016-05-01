@@ -39,7 +39,7 @@
 </h2>
 <p>一艘载有非法移民的充气橡皮艇在利比亚海岸附近沉没，至少70人失踪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_iraq_protesters_parliament" target="bbc-mirror">什叶派支持者闯入伊拉克议会抗议</a>
 </h2>
