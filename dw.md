@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IegN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国“泛亚铁路” ——诱惑不小，亏钱不少？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国方面的规划，泛亚高铁将于2020年建成通车，届时从昆明坐车到新加坡只需10小时。</p>
+<p>
+泛亚高铁的部分路段已开始施工。规模巨大的"泛亚铁路网"包含三条分别介于4500至5500公里之间、连接中国和东南亚大陆的铁路线，用于客货运。</p>
+<p>
+中心线将经过老挝、
+<a href="http://dw.com/zh/%E4%B8%AD%E6%B3%B0%E5%8A%A0%E5%BC%BA%E5%85%B3%E7%B3%BB%E5%A4%A7%E7%B1%B3%E6%8D%A2%E9%AB%98%E9%93%81%E5%BC%80%E5%A7%8B%E8%90%BD%E5%AE%9E/a-18894859">泰国</a>和马来西亚首都吉隆坡，终至新加坡。东线将经过越南、柬埔寨，并在泰国和中心线并合。西线在泰国并入中线之前将经过更多的中国西南地区和缅甸。昆明和曼谷将是这一铁路网的两大中心。</p>
+<p>
+该项目已筹备了十年多，可能会使东南亚国家受益。过去50年里，许多东南亚国家无法投资维修翻新其铁路网，导致铁轨和火车年久失修。</p>
+<p>
+<b>诱人的买卖</b></p>
+<p>
+交通运输专家巴诺米扬（Ruth Banomyong）指出，一个现代铁路网的经济效益现在对于许多较穷的东南亚国家而言太具诱惑性，它们是绝对不会说不的。</p>
+<p>
+这名曼谷法政大学（Thammasat University）的教授告诉德国之声："高铁造价昂贵，老挝、缅甸、越南和柬埔寨都没有能力自行建设高铁。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19222627/19217617" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19217617_404,00.jpg" alt="Thailand Eisenbahn überquert Brücke über den Kwai Noi " title="亚洲不少地方的铁路都年久失修"></a>
+<p>亚洲不少地方的铁路都年久失修</p>
+</div>
+<p>他补充说，计划经过中等收入国家--泰国的铁路线的成本依旧未知。虽然整个项目的耗资尚未公开，但是据估计，仅泰国这一段的造价就要高达230亿美元。</p>
+<p>
+<b>不乏阻碍</b></p>
+<p>
+这一创新项目也遭遇了一些挫折。2014年，缅甸政府宣布无限期搁置该铁路项目。泰国军政府则表示，在拒绝接受北京贷款利率这一错误后，将自行承担泰国铁路段的成本。</p>
+<p>
+新加坡《海峡时报（The Straits Times）》报道称，泰国计划于7月或8月进行第一部分曼谷和北部呵叻府（Nakhon Ratchasima）之间铁路的施工。但是剩下通向老挝和昆明的部分将取决于未来的需求和经济情况。</p>
+<p>
+政治分析人士将这一雄心勃勃的项目称作"铁路外交"--中国"一带一路"计划的一个关键部分。</p>
+<p>
+中国也计划在印度建造高铁线路，并提议直接建到伊朗首都德黑兰。欧洲外交关系委员会亚洲事务研究员斯坦泽尔（Angela Stanzel）向德国之声分析："许多亚洲小国争取和中国建立更好的经济关系，但是其中一些国家也担心北京在该地区获得更多政治影响力。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19222627/19217348" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19217348_404,00.jpg" alt="China Fuzhou CRH Schnellzug Zugnetz Ausbau" title="预计新铁路网上的列车时速将达到190公里，堪比中国国内的高铁网"></a>
+<p>预计新铁路网上的列车时速将达到190公里，堪比中国国内的高铁网</p>
+</div>
+<p>斯坦泽尔补充说，大型铁路基础设施建设项目具有"象征性的政治意义"，有利于说服邻国"接受中国在亚洲日益增长的影响力"。</p>
+<p>
+<b>有利中国公司</b></p>
+<p>
+泛亚铁路项目还将给予中国工程公司和列车制造厂进一步开拓市场的机会。去年由南北车合并的中国中车和中国中铁已被视为欧洲和日本列车生产商的一大威胁，而它们现在将稳赢"泛亚铁路网"的订单。但是，再次提醒：不是所有的中国邻国都会同意中国公司稳赢一事。</p>
+<p>
+巴诺米扬介绍："经过老挝的泛亚铁路将完全被中国控制"。当地媒体报道，中国制造的火车将在昆明和泰国之间行使，还和中国人签订了一份承包保养铁路的合同。</p>
+<p>
+巴诺米扬补充道："鉴于在历史上对中国的不信任，越南人更想用日本的技术。"现在泰国拒绝了中国的资金，"问题是他们是否会继续选择中国的技术。"</p>
+<p>
+新加坡和吉隆坡之间的铁路线已经存在，但是预计今年年底将展开将其升级为高铁线路的工作。当地媒体称，新加坡更青睐日本或欧洲的竞标者，但是马来西亚则倾向选择中国公司。</p>
+<p>
+<b>资金问题</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19222627/18892794" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18892794_404,00.jpg" alt="Zug China" title="中国已投资3000亿美元建设国内高铁网"></a>
+<p>中国已投资3000亿美元建设国内高铁网</p>
+</div>
+<p>然而，问题是，这一耗资百亿美元的项目能带来那些被大肆宣传的经济效益吗？新加坡国际公共政策的研究员林清兴分析："如果相关国家（如老挝和越南）可以和中国达成良好的融资协议，那么是可以实现短期成本最小化的。""长期而言，该项目理论上有助于加大贸易规模，而这将提振这些国家的经济。"</p>
+<p>
+巴诺米扬预计，该项目的不少铁路线将会亏本，但是他也相信真正的收益将会来自铁路沿线的地区发展。</p>
+<p>
+巴诺米扬向德国之声表示："这些项目也许经济上不可行，但是它们将有助促进新城市中心和房地产业的发展。</p>
+<p>
+欧洲外交关系委员会的斯坦泽尔同意，对中国的新铁路合作伙伴而言，长期的鼓励因素是"一个有利经济增长的铁路网。"她说，这一项目将会在几个国家创造成千上万的工作岗位，而且在中国同意承担部分资金的情况下，该项目将为较穷的国家提供"投资共享"。</p>
+<p>
+但她也承认，铁路网项目经历二十年后才初有成果，"成本可能会大于经济效益"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iflz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曝光：大众汽车领导年薪高 退休金更高</a>
 </h2>
 <p>
@@ -863,39 +950,6 @@ rechts
 莫迪总理的印度教民族主义政府2014年5月上任以来，致力于扩大印度的影响力，与同包括中国在内的各邻国之间的摩擦增加，但同时又着力加深与中国的经济关系，吸引中方投资。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1If9j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“NGO管理法将限制中国公民社会发展”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国人大经三次审议通过的《境外非政府组织境内活动管理法》，安全部门对境外NGO将拥有广泛的监管和限制权限。例如对被怀疑"危害国家安全、颠覆国家政权、分裂国家"的境外非政府组织，公安部门将拥有进行约谈负责人、停止活动、列入黑名单等权力。此外对NGO的资金来源和财政收支，规定要予以公开，严格审查。</p>
-<p>
-美国政府和一些人权组织已对该法案表示忧虑，认为这将限制广泛的民间组织在华活动，进一步阻碍中国公民社会的成长发展，给中国的国际交往制造障碍。</p>
-<p>
-美国国务卿克里（John Kerry）在一份声明中表示，他对此深感忧虑，因为该法将制造一种"高度不安和敌对的气氛"，有损美中民间交往的关系。美国国家安全委员会发言人普莱斯（Ned Price）在华盛顿表示，有关法律可能进一步限制中国公民社会的发展空间，并呼吁中国尊重公民权利和言论自由。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224447/19083665" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19083665_404,00.jpg" alt="USA John Kerry in Washington" title="美国国务卿克里“深表忧虑”"></a>
-<p>美国国务卿克里“深表忧虑”</p>
-</div> <p>
-新的NGO管理法将于明年1月1日开始生效。根据该法，被怀疑"非法获取国家机密"、"传播有害信息"、"危害国家安全"的国外非政府组织，警方有权将其列入"不受欢迎"的黑名单，禁止其活动。</p>
-<p>
-大赦国际中国问题研究员倪伟平（William Nee）在接受路透社采访时批评该法"从根本上有问题"，因为当局，特别是警方被授予几乎不受限的权力，以限制NGO的活动，扼杀公民社会。</p>
-<p>
-法新社援引位于华盛顿的"中国人权卫士"组织（Chinese Human Rights Defenders）称，新的NGO管理法是一部"严酷"的法律，除了将NGO置于无所不在的监控之下，"危害国家安全"这一宽泛的罪名没有明确的定义，给当局肆意打压留下了充分的余地。 </p>
-<p>
-此次人大通过的法律草案中，对境外NGO的某些规定有部分放宽。比如，境内外学校、医院等机构之间的正常学术交流不再纳入《境外NGO法》的适用范围；原先在二审稿中对境外NGO设立代表机构、驻在期限、招募志愿者和聘用工作人员的一些"限制"内容，在三审稿中被删除。</p>
-<p>
-德国驻北京大使馆在一份声明中指出，新的NGO管理法也出现一些积极的变化，例如取消了对注册登记的一些限制规定，但总体上来看仍然过于严格。"该法关注的焦点依然是国家安全，包含大量要求审批和注册登记，以及其他限制NGO活动的规定。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
