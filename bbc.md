@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_china_telecom_fraud_spat" target="bbc-mirror">台湾拟再组团赴中国大陆协查电信诈骗案</a>
+</h2>
+<p>台北抗议马来西亚将32名涉及电信诈骗犯罪的台湾人交予中国大陆，但一夜过后态度转为正面，将再组团赴大陆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160501_vid_kenya_ivory" target="bbc-mirror">视频：肯尼亚公开烧毁100余吨象牙</a>
 </h2>
 <p>肯尼亚当局公开放火销毁超过100公吨的象牙库存，以示下定决心打击非法捕猎大象。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>肯尼亚总统乌胡鲁·肯雅塔（Uhuru Muigai Kenyatta）下令烧毁大量库存象牙，以显示国家致力保护非洲象的决心，但此举同样引来批评。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占据议会　总理称安全“受控”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/04/160430_vid_uk_usa_queen_parody" target="bbc-mirror">视频：英女王与奥巴马 “针锋相对”</a>
 </h2>
 <p>哈里王子在推特（Twitter）上发布视频，看看他与英女王如何回应奥巴马夫妇的挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_syria_temporary_partial_truce" target="bbc-mirror">叙利亚冲突：局部休战协议“平静政权”生效</a>
-</h2>
-<p>一个名为“平静政权”的休战协议在叙利亚生效，除了第二大城市阿勒颇外的大部分地区停火。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
