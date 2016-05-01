@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IehX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家：德国部分全日制学校徒有虚名</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）直到十几年前，德国的绝大部分公立中小学校都是半天上课。2000年德国在经合组织的国际学科测试（PISA）中成绩落后，政府在压力下推动教育改革，才使得全日制学校逐渐开始普及。但孩子们一天在学校，都能得到专业的辅导吗？</p>
+<p>
+由贝塔斯曼基金会（Bertelsmann-Stiftung）委托进行的调查显示，在德国16个联邦州，全日制学校的标准和条件差别很大。除了柏林和萨尔州，其他地方还无法保证在从小学到初中的各个阶段都提供合理的下午课后学习时间和相应的师资。莱法州中学初级（5到10年级） 的情况也相对不错，而不来梅和图林根州的情况则整体较差。</p>
+<p>
+<b>有课时，没老师</b></p>
+<p>
+调查报告的作者指出，在多数联邦州，课后的学习时间和师资并不匹配。例如在不来梅和黑森州的小学，只有在22%的课后学习时间里，孩子们是由资质相应的教师辅导的。图林根州的初中阶段，这个比例是20%。萨克森-安哈尔特州的这一比例虽然最高，但该州学校提供的课后学习辅导时间很短。</p>
+<p>
+"虽然都叫全日制学校，可有的时候是徒有虚名。"贝塔斯曼基金会董事会的德莱格（Jörg Dräger）说。他呼吁为全日制学校建立全德国统一的标准，这样才能为所有学生创造平等的学习机会。此外重要的是"从教育专业的角度对合理的资源配置进行讨论"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19222699/19037485" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19037485_401,00.jpg" alt="Deutschland Unterricht Schule Mathematik Schülerin Tafel" title="没有老师的自习？"></a>
+<p>没有老师的自习？</p>
+</div> 
+<p>
+德莱格还批评了财政资金的使用不够透明的现象。目前联邦政府负责校舍费用，各州负责提供人员师资，城镇自己负责下午对学生的照管。在这样分工错杂的条件下，收集统计相关的资料数字都是一件难度很大的工作。<br></p>
+<p>
+<b>中学不如小学</b></p>
+<p>
+此次调查的是所谓的"义务全日制"学校，即所有学生每周至少有3天要在学校待上7小时。"开放式全日制"，即学生可自由选择是否下午在校的学校并不在本次调查之列。目前德国共有6300所义务全日制学校，趋势是在不断增加。</p>
+<p>
+专家比较了各州全日制学校的法规后指出，相比之下，中学阶段为学生提供午后辅导的时间和师资的配置整体上不如小学。在全日制小学，学生平均每周有14小时的课后学习时间，在中学只有8小时。</p>
+<p>
+然而更显著的差别存在于不同的联邦州之间。例如小学生课后学习时间的长短，图林根、萨克森和北威州只有8小时，黑森州则有22小时。在中学的5到10年级阶段，最长的也是黑森州（6小时），最短的是梅前州、北威州、萨克森、图林根和萨安州，为4小时。</p>
+<p>
+为全日制学校额外配备的教师及课时数量差别也很大。小学一个班级课后平均每周有12小时能有老师辅导，中学只有5个小时。如果按教育部门的实际拨款来看，在不来梅的全日制小学，只够课后平均每周有3小时让专业教师辅导，而在萨尔州则有32个小时。在中学阶段，柏林、萨尔州和莱法州能达到10小时，不来梅、萨克森和图林根州只有1.5个小时。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ig1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国选项党：不要欧元和欧盟!</a>
 </h2>
 <p>
@@ -849,80 +889,6 @@ Sabine Kinkartz</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IfPv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：NGO隐忍换空间？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在很多中国人想方设法获得外国护照、希望在中国享受外国公民待遇的同时，中国政府也让越来越多的外国人享受中国公民待遇。中国人大周四（4月28日）批准的《境外非政府组织境内活动管理法》，把这一待遇加诸中国活动的境外NGO人士。</p>
-<p>
-根据这个新法，在没有任何犯罪指控的情况下，境外NGO人士随时可能遭到警方约谈、被勒令停止活动或被列入黑名单。境外NGO的资金来源和财政收支，也要受到严格审查。事实上，他们从中国人那里"分享"的待遇还不止于此。今年1月，为"中国维权紧急援助组"（Chinese Urgent Action Working Group）工作的瑞典公民达林(Peter Dahlin)，已经被用来作了示范：上电视"公开忏悔"。这一切都可以用"危害国家安全"作为理由，而很多中国公民获得这一罪名，只需在网络上发出一点批评的声音。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/ngo%E7%AE%A1%E7%90%86%E6%B3%95%E5%B0%86%E9%99%90%E5%88%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95/a-19224447" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“NGO管理法将限制中国公民社会发展”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国人大常委会周四通过《境外NGO管理法》后，美国和欧洲国家的政府代表、商业和学术机构以及人权组织纷纷对该法将对中国社会带来的影响表示忧虑。
-(29.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A7%82%E7%82%B9%E4%B8%AD%E5%9B%BD%E8%A6%81%E7%9A%84%E6%98%AF%E4%B8%8D%E5%8F%97%E8%A5%BF%E6%96%B9%E6%94%BF%E6%B2%BB%E5%BD%B1%E5%93%8D%E7%9A%84%E5%85%AC%E6%B0%91%E7%A4%BE%E4%BC%9A/a-19223121" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">观点：“中国要的是不受西方政治影响的公民社会”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经过约一年的细节修改，中国4月28日批准了境外NGO管理法，将于2017年1月1日生效。约1000家外国在华NGO将面临严重的限制。德国墨卡托中国研究中心（Merics）以问答的形式对此进行分析。 (28.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A4%A7%E6%89%B9%E5%87%86%E5%A2%83%E5%A4%96ngo%E7%AE%A1%E7%90%86%E6%B3%95/a-19215235" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国人大批准《境外NGO管理法》</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国人大常委会于本周四对充满争议的《境外NGO管理法》草案进行表决并通过。此前，不少在华运作的境外NGO以及一些西方国家政府对该草案感到忧虑，认为该法一旦通过，境外NGO将进一步被收紧管制。 (28.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>NGO</b><b>源自公民权利运动</b></p>
-<p>
-NGO人士可以不发出批评的声音吗？一年前，在哥廷根大学（Universität Göttingen）的一个座谈会上，我谈到中国政府对NGO的控制时，一位德国NGO人士和我发生了激烈的争论。她的组织和中国政府控制的一家慈善机构合作，"也做了很多有意义的工作"。</p>
-<p>
-这是很典型的中国NGO人士的想法：我们没有必要批评政府，而是提出"建设性"意见，争取它的支持与合作，力所能及地做一些"实事"。这种想法也被大多数在中国活动的境外NGO人士所接受，成了他们的行动指南。而且，他们还时刻准备为自己的策略辩护，反对那些尖锐的批评。但他们在自己的国家可不是这样。</p>
-<p>
-并非如一些中国人想象的那样，现代NGO来源于古代的济贫赈灾。它其实是一个来自西方的权利概念，其根源可以追溯到十八世纪欧洲的社会运动，成熟于二十世纪六十年代的"新社会运动"（New Social Mouvements），其核心价值是社会正义、公民权利、妇女运动与劳工运动。因此，联合国《全球契约》对非政府组织的定义中说："公民社会组织，也被称为非政府组织，是推广人权、环境、劳工标准和反腐败相关普世价值观的关键角色。"</p>
-<p>
-公民社会不仅是对政府和市场的补充，而且对二者尤其是把持公权力的政府机构持天然的监督与批判态度，而且争取绝对的自主权。</p>
-<p>
-<b>NGO</b><b>放弃了批判政府的社会责任</b></p>
-<p>
-1995年北京世界妇女大会之后，境外NGO大量进入中国。和在本国针对政府的各种高调抗议不同，这些NGO组织普遍地小心翼翼避免和中国政府发生冲突，理由是唯有如此可以获得生存空间，而且保障中国工作人员的安全。</p>
-<p>
-对中国政治环境的误读，从一开始就存在了。中国政府允许NGO进入发展，其根本原因是1989年镇压"六四"运动之后，受到西方民主国家的强烈谴责和普遍制裁，孤立无援之下不得不做出姿态"与国际接轨"。境外NGO组织忽略这样的背景，而把进入中国的功劳归结为自己谨小慎微，即便不是完全错误，也是误人误己的片面夸张。</p>
-<p>
-正是这样的认识，令大多进入中国的境外NGO弱化、甚至放弃了批判立场，演变为中国特色的"做实事"。谁也不会否认"做实事"的价值：西方NGO对政府高调批判正是为了保住和扩展"做实事"的空间。丧失批判力量的NGO在中国并没有换来更多的活动空间，实事证明，已有的空间也在逐步丧失，这部将NGO置于犯罪边缘的严厉法律的出台，就是一个最新的例子。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19225451/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
-<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
-</div> <p>
-国际社会对这部新法表达了普遍的担忧，认为问题出在中国政府日益强化社会控制上。公民社会发展历史已经清楚地表明，政府的社会控制并非单方面运作的，国际社会放弃对公平正义的坚持，NGO未能承担批判政府的社会责任，是中国政府能够强化社会控制的重要原因。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
