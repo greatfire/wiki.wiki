@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_france_may_day_clash" target="bbc-mirror">法国巴黎五一节游行 示威者与警察冲突</a>
+</h2>
+<p>法国已经就劳工法改革的问题出现持续两个月的动荡，此前在星期四全国各地的抗议中已经有数名警员受伤。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_berrigan_death" target="bbc-mirror">美国知名反越战人士贝利根神父辞世</a>
 </h2>
 <p>丹尼尔·贝利根在纽约逝世，享年94岁。他1960年代的一次大胆抗议活动成为美国一波反战抗议的导火索。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_afd_detained" target="bbc-mirror">阻止德国右翼政党集会400名抗议者被拘捕</a>
 </h2>
 <p>德国警方拘捕了大约400名左翼示威者，他们试图阻止人们进入右翼政党在斯图加特集会的地点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_migrant_boat" target="bbc-mirror">移民危机：船只在利比亚海域沉没多人失踪</a>
-</h2>
-<p>一艘载有非法移民的充气橡皮艇在利比亚海岸附近沉没，至少70人失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
