@@ -51,7 +51,7 @@
 </h2>
 <p>中国总理李克强会见到访的日本外相岸田文雄；双方均对改善两国关系表示谨慎乐观。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_semitism_livingstone" target="bbc-mirror">工党危机 伦敦前市长拒收反犹言论</a>
 </h2>
