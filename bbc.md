@@ -63,7 +63,7 @@
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，示威人群还抗议政府对此事件反应迟缓。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_china_telecom_fraud_spat" target="bbc-mirror">台湾拟再组团赴中国大陆协查电信诈骗案</a>
 </h2>
