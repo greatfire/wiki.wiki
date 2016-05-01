@@ -21,7 +21,7 @@
 </h2>
 <p>法国已经就劳工法改革的问题出现持续两个月的动荡，此前在星期四全国各地的抗议中已经有数名警员受伤。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_berrigan_death" target="bbc-mirror">美国知名反越战人士贝利根神父辞世</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，示威人群还抗议政府对此事件反应迟缓。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_china_telecom_fraud_spat" target="bbc-mirror">台湾拟再组团赴中国大陆协查电信诈骗案</a>
 </h2>
