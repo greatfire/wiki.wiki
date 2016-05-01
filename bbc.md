@@ -45,7 +45,7 @@
 </h2>
 <p>英国计划将所有公立中小学改为学院之后，校长们威胁罢工抗议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_afd_detained" target="bbc-mirror">阻止德国右翼政党集会400名抗议者被拘捕</a>
 </h2>
