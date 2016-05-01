@@ -93,7 +93,7 @@
 </h2>
 <p>肯尼亚当局公开放火销毁超过100公吨的象牙库存，以示下定决心打击非法捕猎大象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_kenya_burn_ivory_stockpile" target="bbc-mirror">保护非洲象：肯尼亚烧毁大量库存象牙</a>
 </h2>
