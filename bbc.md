@@ -33,7 +33,7 @@
 </h2>
 <p>中国球手丁俊晖以17比11击败阿兰·麦克马努斯，成为首位晋身斯诺克世锦赛决赛的亚洲球手。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160430_china_india" target="bbc-mirror">华春莹：中国与印度关系出现转机</a>
 </h2>
