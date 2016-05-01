@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_berrigan_death" target="bbc-mirror">美国知名反越战人士贝利根神父辞世</a>
+</h2>
+<p>丹尼尔·贝利根在纽约逝世，享年94岁。他1960年代的一次大胆抗议活动成为美国一波反战抗议的导火索。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
 </h2>
 <p>由剑桥公爵夫人拍摄的夏洛特公主照片周日发布，庆祝公主一周岁生日。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾、香港、韩国等地的劳工举行了集会，要求政府提高劳工待遇、重视劳工权益。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_vietnam_protest_fish_formosa" target="bbc-mirror">越南集会抗议台塑钢铁厂排污造成海产死亡</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>肯尼亚总统乌胡鲁·肯雅塔（Uhuru Muigai Kenyatta）下令烧毁大量库存象牙，以显示国家致力保护非洲象的决心，但此举同样引来批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占据议会　总理称安全“受控”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_migrant_boat" target="bbc-mirror">移民危机：船只在利比亚海域沉没多人失踪</a>
 </h2>
 <p>一艘载有非法移民的充气橡皮艇在利比亚海岸附近沉没，至少70人失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_iraq_protesters_parliament" target="bbc-mirror">什叶派支持者闯入伊拉克议会抗议</a>
-</h2>
-<p>数百名什叶派穆斯林活动者冲进伊拉克议会，抗议新内阁人选迟迟未能决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
