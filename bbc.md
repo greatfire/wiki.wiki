@@ -17,7 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160501_vid_kenya_ivory" target="bbc-mirror">视频：肯尼亚公开烧毁100余吨象牙</a>
+</h2>
+<p>肯尼亚当局公开放火销毁超过100公吨的象牙库存，以示下定决心打击非法捕猎大象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_kenya_burn_ivory_stockpile" target="bbc-mirror">保护非洲象：肯尼亚烧毁大量库存象牙</a>
+</h2>
+<p>肯尼亚总统乌胡鲁·肯雅塔（Uhuru Muigai Kenyatta）下令烧毁大量库存象牙，以显示国家致力保护非洲象的决心，但此举同样引来批评。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占据议会　总理称安全“受控”</a>
+</h2>
+<p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占领议会　总理称安全“受控”</a>
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_syria_temporary_partial_truce" target="bbc-mirror">叙利亚冲突：局部休战协议“平静政权”生效</a>
 </h2>
 <p>一个名为“平静政权”的休战协议在叙利亚生效，除了第二大城市阿勒颇外的大部分地区停火。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_afghanistan_kunduz_pentagon" target="bbc-mirror">五角大楼：昆都士医院被炸“不是战争罪行”</a>
-</h2>
-<p>美国五角大楼表示，造成42人死亡的阿富汗医院被炸事件不是战争罪行，但同时确认16名美军士兵会面临纪律处分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_usa_trump_california_delay" target="bbc-mirror">美国大选：特朗普加州演讲因数百人抗议延迟</a>
-</h2>
-<p>美国共和党总统参选人特朗普在加州一家酒店的演讲，因数百名抗议冲破围栏投掷鸡蛋而延迟进行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_uss_carrier_hongkong" target="bbc-mirror">五角大楼：中国拒绝美航母战斗群访问香港</a>
-</h2>
-<p>在南海局势持续升温之际，五角大楼说中国拒绝了以美国“斯坦尼斯”号为首的航母战斗群访问香港的要求。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
