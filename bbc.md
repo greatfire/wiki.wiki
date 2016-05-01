@@ -39,19 +39,19 @@
 </h2>
 <p>中国外交部发言人华春莹表示，尽管存在问题，中印关系已出现转机。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_teacher_strike_threat" target="bbc-mirror">英中小学校长或因改革计划展开罢工</a>
 </h2>
 <p>英国计划将所有公立中小学改为学院之后，校长们威胁罢工抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_afd_detained" target="bbc-mirror">阻止德国右翼政党集会400名抗议者被拘捕</a>
 </h2>
 <p>德国警方拘捕了大约400名左翼示威者，他们试图阻止人们进入右翼政党在斯图加特集会的地点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_migrant_boat" target="bbc-mirror">移民危机：船只在利比亚海域沉没多人失踪</a>
 </h2>
