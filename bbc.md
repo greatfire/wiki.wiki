@@ -21,19 +21,19 @@
 </h2>
 <p>丹尼尔·贝利根在纽约逝世，享年94岁。他1960年代的一次大胆抗议活动成为美国一波反战抗议的导火索。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
 </h2>
 <p>由剑桥公爵夫人拍摄的夏洛特公主照片周日发布，庆祝公主一周岁生日。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_hongkong_sheungshui_china_tourist" target="bbc-mirror">香港反水货行动因“外人渗透”临时取消</a>
 </h2>
 <p>香港北区水货客关注组原定在周日于香港上水发起反水货客的游行，但是发起人说由于担心被外人渗透，临时叫停。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_japan_philippines_aircraft_southsea" target="bbc-mirror">“日本将出租教练机供菲律宾巡逻南海”</a>
 </h2>
