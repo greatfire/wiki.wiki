@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占据议会　总理称安全“受控”</a>
+</h2>
+<p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160501_china_economy_pmi" target="bbc-mirror">中国4月份制造业PMI守住临界点但仍逊预期</a>
+</h2>
+<p>中国公布4月份制造业采购经理指数（PMI）为50.1，虽然连续两个月守在枯荣线以上，但仍低于市场预期。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_snooker_world_champ_ding" target="bbc-mirror">丁俊晖成首位斯诺克世锦赛决赛亚洲球手</a>
 </h2>
 <p>中国球手丁俊晖以17比11击败阿兰·麦克马努斯，成为首位晋身斯诺克世锦赛决赛的亚洲球手。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160429_uss_carrier_hongkong" target="bbc-mirror">五角大楼：中国拒绝美航母战斗群访问香港</a>
 </h2>
 <p>在南海局势持续升温之际，五角大楼说中国拒绝了以美国“斯坦尼斯”号为首的航母战斗群访问香港的要求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_panama_canal_china" target="bbc-mirror">巴拿马运河扩建竣工 中国货船将首先通过</a>
-</h2>
-<p>巴拿马政府官员表示，巴拿马运河扩建竣工仪式将在6月举行，届时一艘中国货船将首先通过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160429_russia_submarine_fire" target="bbc-mirror">俄罗斯太平洋舰队一退役核潜艇起火</a>
-</h2>
-<p>俄罗斯太平洋舰队一艘退役核潜艇意外起火。出事点位于堪察加半岛维柳钦斯克基地。目前火势已被控制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
