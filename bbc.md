@@ -51,7 +51,7 @@
 </h2>
 <p>德国警方拘捕了大约400名左翼示威者，他们试图阻止人们进入右翼政党在斯图加特集会的地点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_migrant_boat" target="bbc-mirror">移民危机：船只在利比亚海域沉没多人失踪</a>
 </h2>
