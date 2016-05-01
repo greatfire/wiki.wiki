@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_fishing_boat_sail" target="bbc-mirror">台湾海巡署派船前往冲之鸟海域加强护渔</a>
+</h2>
+<p>台湾的海巡署和农委会派出两艘舰艇，前往前不久日本扣押一艘台湾渔船的冲之鸟海域，进行“加强护渔”的任务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_kate_vogue" target="bbc-mirror">《时尚》英国一百年 封面女郎——凯特王妃</a>
 </h2>
 <p>今年6月的《时尚》（Vogue）y英国版杂志上，将刊登7幅凯特王妃在诺福克（Norfolk）乡下拍摄的照片。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_us_currencies" target="bbc-mirror">美将中日韩德列入外汇操纵观察名单</a>
 </h2>
 <p>美国财政部报告将中国、德国、日本、韩国、台湾等国家和地区列入外汇政策观察名单。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_clash_far_right" target="bbc-mirror">德国极右政党集会发生大规模警民冲突</a>
-</h2>
-<p>极右德国另类选择党召开党代会，拟修改党章明确反穆斯林移民政策，引发街头冲突。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
