@@ -57,13 +57,13 @@
 </h2>
 <p>日本媒体报道说，日本将出借5架小型飞机给菲律宾，提升菲律宾巡逻南海、“牵制中国”的能力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_japan" target="bbc-mirror">台湾巡护船赴冲之鸟争议海域“护渔”</a>
 </h2>
 <p>台湾5月1日派遣巡护船前往冲之鸟礁周遭展开护渔任务，官方并表示，若日方船只有所回应，“我们也会有相对应作为”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_fishing_boat_sail" target="bbc-mirror">台湾海巡署派船前往冲之鸟海域加强护渔</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>今年6月的《时尚》（Vogue）y英国版杂志上，将刊登7幅凯特王妃在诺福克（Norfolk）乡下拍摄的照片。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_labourday_taiwan_hk_korea" target="bbc-mirror">五一劳动节：亚洲多个地区劳工举行示威</a>
 </h2>
