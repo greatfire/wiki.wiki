@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_kate_vogue" target="bbc-mirror">《时尚》英国一百年 封面女郎——凯特王妃</a>
+</h2>
+<p>今年6月的《时尚》（Vogue）y英国版杂志上，将刊登7幅凯特王妃在诺福克（Norfolk）乡下拍摄的照片。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_labourday_taiwan_hk_korea" target="bbc-mirror">五一劳动节：亚洲多个地区劳工举行示威</a>
 </h2>
 <p>台湾、香港、韩国等地的劳工举行了集会，要求政府提高劳工待遇、重视劳工权益。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国公布4月份制造业采购经理指数（PMI）为50.1，虽然连续两个月守在枯荣线以上，但仍低于市场预期。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_snooker_world_champ_ding" target="bbc-mirror">丁俊晖成首位斯诺克世锦赛决赛亚洲球手</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_germany_clash_far_right" target="bbc-mirror">德国极右政党集会发生大规模警民冲突</a>
 </h2>
 <p>极右德国另类选择党召开党代会，拟修改党章明确反穆斯林移民政策，引发街头冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/04/160430_japan_china_kishida_wang_yi" target="bbc-mirror">中国外长王毅会见日本外相岸田文雄</a>
-</h2>
-<p>中国外交部长王毅在北京与到访的日本外相岸田文雄会面，并向岸田表示中日关系须“建立在合作而不是对抗的基础之上”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
