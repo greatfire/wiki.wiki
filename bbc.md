@@ -87,7 +87,7 @@
 </h2>
 <p>台北抗议马来西亚将32名涉及电信诈骗犯罪的台湾人交予中国大陆，但一夜过后态度转为正面，将再组团赴大陆。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160501_vid_kenya_ivory" target="bbc-mirror">视频：肯尼亚公开烧毁100余吨象牙</a>
 </h2>
