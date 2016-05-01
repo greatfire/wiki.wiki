@@ -21,7 +21,7 @@
 </h2>
 <p>日本媒体报道说，日本将出借5架小型飞机给菲律宾，提升菲律宾巡逻南海、“牵制中国”的能力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_fishing_boat_sail" target="bbc-mirror">台湾海巡署派船前往冲之鸟海域加强护渔</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>今年6月的《时尚》（Vogue）y英国版杂志上，将刊登7幅凯特王妃在诺福克（Norfolk）乡下拍摄的照片。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_labourday_taiwan_hk_korea" target="bbc-mirror">五一劳动节：亚洲多个地区劳工举行示威</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>肯尼亚当局公开放火销毁超过100公吨的象牙库存，以示下定决心打击非法捕猎大象。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_kenya_burn_ivory_stockpile" target="bbc-mirror">保护非洲象：肯尼亚烧毁大量库存象牙</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占领议会　总理称安全“受控”</a>
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160501_china_economy_pmi" target="bbc-mirror">中国4月份制造业PMI守住临界点但仍逊预期</a>
 </h2>
