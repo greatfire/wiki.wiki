@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_germany_afd_islam" target="bbc-mirror">德国右翼政党AfD采取明确反伊斯兰政策</a>
+</h2>
+<p>这个政党在斯图加特举行的一次党代表大会上形容伊斯兰教“不属于德国”，主张禁止清真寺发出祈祷呼唤，并取缔全遮面面纱。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_malia_havard" target="bbc-mirror">白宫：奥巴马长女2017年入读哈佛</a>
 </h2>
 <p>美国“第一千金“、奥巴马的长女玛利亚（Malia Obama）将于2017年秋进入哈佛大学读书。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾的海巡署和农委会派出两艘舰艇，前往前不久日本扣押一艘台湾渔船的冲之鸟海域，进行“加强护渔”的任务。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_kate_vogue" target="bbc-mirror">《时尚》英国一百年 封面女郎——凯特王妃</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/04/160430_china_india" target="bbc-mirror">华春莹：中国与印度关系出现转机</a>
 </h2>
 <p>中国外交部发言人华春莹表示，尽管存在问题，中印关系已出现转机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/04/160430_uk_teacher_strike_threat" target="bbc-mirror">英中小学校长或因改革计划展开罢工</a>
-</h2>
-<p>英国计划将所有公立中小学改为学院之后，校长们威胁罢工抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
