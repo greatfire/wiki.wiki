@@ -88,7 +88,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ig1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国选项党：不要欧元和欧盟!</a>
 </h2>
@@ -569,7 +569,7 @@ rechts
 国民党主席洪秀柱日前曾批评民进党逢中必反、逢日必软，台湾准总统当选人蔡英文周五赴外交部听取机密简报后，被问及如何捍卫渔民权益时，举起右手握拳，首度表态回应''全力捍卫''，随即驱车离去。民进党发言人王闵生发表4点声明，呼吁日方克制，未来新政府上任后，将全力沟通，确保台湾渔民权益。<br><br><i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IfdR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅呼吁日本“正视历史、恪守承诺”</a>
 </h2>
