@@ -21,7 +21,7 @@
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160501_china_economy_pmi" target="bbc-mirror">中国4月份制造业PMI守住临界点但仍逊预期</a>
 </h2>
