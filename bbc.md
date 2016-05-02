@@ -21,7 +21,13 @@
 </h2>
 <p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160502_fooc_north_korea_open_door_nobel_laureates" target="bbc-mirror">记者来鸿：朝鲜紧闭的国门“开了一条缝”？</a>
+</h2>
+<p>谈谈总比打打好？诺奖得主去朝鲜能打破一点平壤的隔绝吗？试了这么多年，连中国都没劝成！小金放了核弹放导弹，真有心开门？</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160502_press_review_china_rural" target="bbc-mirror">英媒：中国乡村乌托邦　梦断安徽碧山村</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_japan_philippines_aircraft_southsea" target="bbc-mirror">“日本将出租教练机供菲律宾巡逻南海”</a>
 </h2>
 <p>日本媒体报道说，日本将出借5架小型飞机给菲律宾，提升菲律宾巡逻南海、“牵制中国”的能力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_japan" target="bbc-mirror">台湾巡护船赴冲之鸟争议海域“护渔”</a>
-</h2>
-<p>台湾5月1日派遣巡护船前往冲之鸟礁周遭展开护渔任务，官方并表示，若日方船只有所回应，“我们也会有相对应作为”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
