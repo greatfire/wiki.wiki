@@ -21,7 +21,7 @@
 </h2>
 <p>英国利洁时公司首次承认出售了导致一些韩国人死亡的加湿器杀菌剂。韩国分公司主管阿托尔·萨夫达尔道歉时受到愤怒的受害者家属的攻击。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_zika_virus_more_dangerous" target="bbc-mirror">“寨卡病毒可能比原先所想的更危险”</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>香港新闻团体工会及政界人士在《明报》总部外集会，声援被解雇的执行总编姜国元。示威者高呼“捍卫新闻自由”和“捍卫明报，新闻加油” 的口号。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160502_coc_civil_servants_job_interview_training" target="bbc-mirror">大家谈中国：面试无需“四面楚歌”</a>
 </h2>
 <p>培训机构给考生带上“面具”的做法，在短时间内将考生演变成一个“伪装者”，忽视了面试对考生内在涵养的提取，甚至是与面试初衷背道而驰。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_ren_zhiqiang_party_discipline" target="bbc-mirror">任志强质疑“官媒姓党”被留党察看一年</a>
 </h2>
