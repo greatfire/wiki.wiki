@@ -244,7 +244,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgIl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟对土耳其免签将从6月底开始</a>
 </h2>
