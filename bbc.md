@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚企业家克雷格·赖特公开承认自己是网络虚拟货币彼特币的创始人“中本聪”。此举结束了数年来大家对到底是谁发明了比特币的揣测。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hk_mingpao_protest" target="bbc-mirror">香港团体集会抗议《明报》解雇编辑</a>
 </h2>
