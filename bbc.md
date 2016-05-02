@@ -87,7 +87,7 @@
 </h2>
 <p>一艘美国邮轮星期日（5月1日）从迈阿密启程前往古巴。这是古巴和美国关系恶化近半个世纪以来，美国邮轮首次重启古巴之旅。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛决赛：塞尔比上段领先丁俊晖</a>
 </h2>
