@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IgEp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TTIP秘密文件曝光</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国政府在TTIP（跨大西洋贸易与投资伙伴关系协定）谈判中对欧洲方面的压力要远大于迄今人们所知道的程度。《南德意志报》、西德意志电台和北德意志电台等多家德国媒体得到的秘密谈判文件显示了这一点。环保组织"绿色和平"首先向媒体提供了总共有240页的这些文件。本周一（5月2日），所有人都可阅读到相关文件。</p>
+<p>
+<b>一场"梦魇"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19228607/19228501" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19228501_404,00.jpg" alt="Berlin TTIP Infoveranstaltung" title="柏林的一个TTIP信息交流场所"></a>
+<p>柏林的一个TTIP信息交流场所</p>
+</div>
+<p>绿色和平组织尤其担心，达成TTIP后，欧洲的环保标准将受到威胁。根据美方谈判者的设想，未来将实行美国的"风险原则"。由此可能造成的后果是，欧洲内部对之有激烈争议、迄今在许多国家遭禁的转基因植物和食品都可以种植和消费，直到它们的有害性得到证实为止。</p>
+<p>
+绿色和平组织贸易问题专家克尼尔施（Jürgen Knirsch）表示，这就像是"一场梦魇"，人们所忧虑的东西很快就有可能变成赤裸的现实。多名熟悉谈判情况的人士证实了媒体看到的这些文件的真实性。</p>
+<p>
+《南意志报》根据曝光文件报道说，华盛顿方面威胁欧盟，如果欧盟不同意进口更多美国农产品，美方将就对欧洲汽车业设限。此外，拒绝接受欧方的愿望，在与跨国康采恩发生争议时，由公共司法模式替代引起争议的私人仲裁模式。该报指出，随着相关秘密文件的曝光，各国公民首次得以一窥美欧TTIP谈判的真实内幕。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19228607/19228489" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19228489_404,00.jpg" alt="Berlin Wirtschaftsministerium TTIP-Dokumente Leseraum" title="德国联邦议员迄今也只能在专设的经济部阅览室内读到TTIP谈判文件（2016.1.28）"></a>
+<p>德国联邦议员迄今也只能在专设的经济部阅览室内读到TTIP谈判文件（2016.1.28）</p>
+</div>
+<p>美欧TTIP谈判启动近3年来，对双方到底在谈判什么，公众主要只能猜测。这也导致了对TTIP反对态度的增加。欧盟方面总是公布本方的建议，美方则坚持不对外透露自己的立场。即使是德国议员迄今也只能在设于联邦经济部的阅览室内阅读相关材料。</p>
+<p>
+<b>转基因食品很快成常态？</b></p>
+<p>
+联邦德国消费者保护中心联合会主席团成员米勒（Klaus Müller）对媒体表示，从这些内部文件中了解到美方的要求到底何在，非常有意义。他指出，消费者保护组织迄今关于美方意图在TTIP谈判中与食品市场领域所达到目的有关的各种担心，几乎都从这些文件中得到了证实。他警告说，一旦签署并实施现有形式的TTIP，转基因食品就有可能在欧洲也很快成为常态。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19228607/19212043" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19212043_404,00.jpg" alt="Barack Obama Angela Merkel Hannover Messe " title="奥巴马和默克尔敦促加快谈判进程"></a>
+<p>奥巴马和默克尔敦促加快谈判进程</p>
+</div> 
+<p>
+美国总统奥巴马和联邦德国总理默克尔上周在汉诺威会晤时敦促加快TTIP 谈判进程。默克尔强调说，从欧洲人角度看，欧美之间签署自贸协议对欧洲的经济增长而言极其重要。奥巴马也表示，希望在2017年1月之前完成谈判。不过，鉴于下届总统选举，他也认为，TTIP不会在这么短的时间里得到国会批准。</p>
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ig8f?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工会领袖：右翼民粹与社会公正毫无关系</a>
 </h2>
 <p>
@@ -852,42 +905,6 @@ Sabine Kinkartz</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1If9j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新NGO法案意在区分"好""坏"NGO</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国人大经三次审议通过的《境外非政府组织境内活动管理法》，安全部门对境外NGO将拥有广泛的监管和限制权限。例如对被怀疑"危害国家安全、颠覆国家政权、分裂国家"的境外非政府组织，公安部门将拥有进行约谈负责人、停止活动、列入黑名单等权力。此外对NGO的资金来源和财政收支，规定要予以公开，严格审查。</p>
-<p>
-德国亚洲基金会(Asien)的中国NGO问题专家苏娜博士(Dr. Nora Sausmikat)在接受德国之声采访时表示，这部新出台的法律，和不久前生效的《慈善法》、《反恐怖主义法》一样，背后都有“维护国家安全”之考量。她指出，中国当局制订这部法律，其目的之一就是“将那些所谓‘好NGO’与‘坏NGO’区分开来”，而后者在中国的运作将更为艰难。</p>
-<p>
-新的NGO管理法将于明年1月1日开始生效。根据该法，被怀疑"非法获取国家机密"、"传播有害信息"、"危害国家安全"的国外非政府组织，警方有权将其列入"不受欢迎"的黑名单，禁止其活动。</p>
-<p>
-大赦国际中国问题研究员倪伟平（William Nee）在接受路透社采访时批评该法"从根本上有问题"，因为当局，特别是警方被授予几乎不受限的权力，以限制NGO的活动，扼杀公民社会。</p>
-<p>
-法新社援引位于华盛顿的"中国人权卫士"组织（Chinese Human Rights Defenders）称，新的NGO管理法是一部"严酷"的法律，除了将NGO置于无所不在的监控之下，"危害国家安全"这一宽泛的罪名没有明确的定义，给当局肆意打压留下了充分的余地。 </p>
-<p>
-美国政府和一些人权组织也对该法案表示忧虑，认为这将限制广泛的民间组织在华活动，进一步阻碍中国公民社会的成长发展，给中国的国际交往制造障碍。</p>
-<p>
-美国国务卿克里（John Kerry）在一份声明中表示，他对此深感忧虑，因为该法将制造一种"高度不安和敌对的气氛"，有损美中民间交往的关系。美国国家安全委员会发言人普莱斯（Ned Price）在华盛顿表示，有关法律可能进一步限制中国公民社会的发展空间，并呼吁中国尊重公民权利和言论自由。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19224447/19083665" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19083665_401,00.jpg" alt="USA John Kerry in Washington" title="美国国务卿克里“深表忧虑”"></a>
-<p>美国国务卿克里“深表忧虑”</p>
-</div> <p>
-此次人大通过的法律草案中，对境外NGO的某些规定有部分放宽。比如，境内外学校、医院等机构之间的正常学术交流不再纳入《境外NGO法》的适用范围；原先在二审稿中对境外NGO设立代表机构、驻在期限、招募志愿者和聘用工作人员的一些"限制"内容，在三审稿中被删除。</p>
-<p>
-上海复恩社会组织法律服务中心理事长陆璇则在接受德国之声采访时指出，相比二审草案，部分条款有所放宽，这说明“近一年来境内外各方面的抱怨、意见、呼吁还是起到了相当的作用的”。这位长期为中国境内外NGO提供法律咨询的律师同时也表示，新法案规定境外NGO在华活动不归民政部、而是公安部管辖，这一做法“向国外的NGO发出了一个明显的收紧管制的信号”。</p>
-<p>
-德国驻北京大使馆也在一份声明中指出，新的NGO管理法也出现一些积极的变化，例如取消了对注册登记的一些限制规定，但总体上来看仍然过于严格。"该法关注的焦点依然是国家安全，包含大量要求审批和注册登记，以及其他限制NGO活动的规定。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
