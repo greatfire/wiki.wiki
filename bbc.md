@@ -21,7 +21,7 @@
 </h2>
 <p>华盛顿一列货运列车出轨，几节车厢翻覆，导致有毒化学物质泄漏。不过目前没有伤亡报告，当局也没有下令疏散。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_germany_afd_islam" target="bbc-mirror">德国右翼政党AfD采取明确反伊斯兰政策</a>
 </h2>
