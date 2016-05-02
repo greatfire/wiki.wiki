@@ -111,7 +111,7 @@
 </h2>
 <p>在英国谢菲尔德举行的斯诺克世锦赛展开了马拉松般的决赛，世界第一塞尔比暂时以10比七领先中国的丁俊晖。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_pamana_canal_taiwan_china" target="bbc-mirror">巴拿马前外长：不预期两岸领导人出席运河拓宽竣工仪式</a>
 </h2>
