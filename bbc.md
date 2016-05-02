@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普抨击与中国贸易逆差：不容中国“强奸”美国</a>
+</h2>
+<p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_us_cruise_ship_cuba" target="bbc-mirror">半世纪来美国邮轮首次重启古巴之旅</a>
 </h2>
 <p>一艘美国邮轮星期日（5月1日）从迈阿密启程前往古巴。这是古巴和美国关系恶化近半个世纪以来，美国邮轮首次重启古巴之旅。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_kenya_burn_ivory_stockpile" target="bbc-mirror">保护非洲象：肯尼亚烧毁大量库存象牙</a>
 </h2>
 <p>肯尼亚总统乌胡鲁·肯雅塔（Uhuru Muigai Kenyatta）下令烧毁大量库存象牙，以显示国家致力保护非洲象的决心，但此举同样引来批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占据议会　总理称安全“受控”</a>
-</h2>
-<p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
