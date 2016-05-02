@@ -99,7 +99,7 @@
 </h2>
 <p>BBC中文网举行谷歌环聊讨论“肯尼亚案”（台湾称肯亚）与“马来西亚案”中，台湾电信诈骗嫌犯牵涉到的司法主权、两案法制异同以及两岸关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_tibet_us_climbers" target="bbc-mirror">失踪16年　美国登山家遗体在西藏寻获</a>
 </h2>
