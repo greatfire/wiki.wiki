@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_cr_south_china_sea" target="bbc-mirror">点评中国：南海仲裁案：一场没有赢家的争斗</a>
+</h2>
+<p>南海局势日趋“风高浪急、矛盾丛生”，似乎离解决争端的“初衷”渐行渐远。即便指日可待的裁决结果如“众”所愿，也无助于争端的缓解，反而成为一场没有赢家的争斗。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hangout_taiwan_china_telecom_fraud" target="bbc-mirror">视频讨论预告：台湾电信诈骗案嫌犯由中国审理是否“合理”？</a>
 </h2>
 <p>BBC中文网举行谷歌环聊讨论“肯尼亚案”（台湾称肯亚）与“马来西亚案”中，台湾电信诈骗嫌犯牵涉到的司法主权、两案法制异同以及两岸关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_kate_vogue" target="bbc-mirror">《时尚》英国一百年 封面女郎——凯特王妃</a>
 </h2>
 <p>今年6月的《时尚》（Vogue）y英国版杂志上，将刊登7幅凯特王妃在诺福克（Norfolk）乡下拍摄的照片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_labourday_taiwan_hk_korea" target="bbc-mirror">五一劳动节：亚洲多个地区劳工举行示威</a>
-</h2>
-<p>台湾、香港、韩国等地的劳工举行了集会，要求政府提高劳工待遇、重视劳工权益。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
