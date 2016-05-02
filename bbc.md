@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_india_china_navy" target="bbc-mirror">美印商讨反潜作战 应对印度洋中国潜艇</a>
+</h2>
+<p>印度海军表示，中国潜艇被观察到的出现频率为每三个月四次，其中包括出现在靠近马六甲海峡的安达曼群岛和尼科巴群岛附近。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_reckitt_benckise_korea" target="bbc-mirror">利洁时承认加湿器杀菌剂导致韩国人丧生</a>
 </h2>
 <p>英国利洁时公司首次承认出售了导致一些韩国人死亡的加湿器杀菌剂。韩国分公司主管阿托尔·萨夫达尔道歉时受到愤怒的受害者家属的攻击。</p>
@@ -111,13 +117,13 @@
 </h2>
 <p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普把美中贸易逆差与“强奸”相提并论</a>
 </h2>
 <p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_us_cruise_ship_cuba" target="bbc-mirror">半世纪来美国邮轮首次重启古巴之旅</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛决赛：塞尔比上段领先丁俊晖</a>
 </h2>
 <p>在英国谢菲尔德举行的斯诺克世锦赛展开了马拉松般的决赛，世界第一塞尔比暂时以10比七领先中国的丁俊晖。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_pamana_canal_taiwan_china" target="bbc-mirror">巴拿马前外长：不预期两岸领导人出席运河拓宽竣工仪式</a>
-</h2>
-<p>国际水道巴拿马运河扩建工程即将竣工，巴拿马已向台海两岸领导人发出正式邀请。北京保持异常缄默而台北观望之际，巴拿马卸任外交部长预期两岸在目前妥协氛围下，将不会出席该仪式。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
