@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">美国国务卿克里：叙利亚冲突“很多方面已经失控”</a>
+</h2>
+<p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_wha_china_invitation" target="bbc-mirror">台湾官方尚未收到世卫组织邀请函 或将旁听</a>
 </h2>
 <p>面对是否受到“中方压力”的质疑，台湾官方表示“过去也有迟收状况。若最后无法报名，将会有‘旁听’备案”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>根据报道，在台湾录制《我去上学啦！》实景秀的中国艺人鹿晗，涉嫌在台湾非法打工，将被台湾移民局约谈。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_australia_wild_horses" target="bbc-mirror">保护环境 澳洲拟处死数千野马引发抗议</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>5年前，本·拉登这个“世界上头号通缉犯”在巴基斯坦一座别墅中被美国海军突击队击毙。但是当今世界仍受恐怖主义威胁，而且还出现一些新特点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_india_china_navy" target="bbc-mirror">美印商讨反潜作战 应对印度洋中国潜艇</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160502_press_review_china_rural" target="bbc-mirror">英媒：中国乡村乌托邦　梦断安徽碧山村</a>
 </h2>
 <p>《泰晤士报》周一报道了安徽碧山村一项乡村复兴项目的终结；《每日电讯报》报道了一名帮助朝鲜叛逃者的中国籍牧师死亡的消息。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_cr_south_china_sea" target="bbc-mirror">点评中国：南海仲裁案：一场没有赢家的争斗</a>
-</h2>
-<p>南海局势日趋“风高浪急、矛盾丛生”，似乎离解决争端的“初衷”渐行渐远。即便指日可待的裁决结果如“众”所愿，也无助于争端的缓解，反而成为一场没有赢家的争斗。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
