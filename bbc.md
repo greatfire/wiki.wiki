@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛决赛：塞尔比上段领先丁俊晖</a>
+</h2>
+<p>在英国谢菲尔德举行的斯诺克世锦赛展开了马拉松般的决赛，世界第一塞尔比暂时以10比七领先中国的丁俊晖。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_pamana_canal_taiwan_china" target="bbc-mirror">巴拿马前外长：不预期两岸领导人出席运河拓宽竣工仪式</a>
 </h2>
 <p>国际水道巴拿马运河扩建工程即将竣工，巴拿马已向台海两岸领导人发出正式邀请。北京保持异常缄默而台北观望之际，巴拿马卸任外交部长预期两岸在目前妥协氛围下，将不会出席该仪式。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占据议会　总理称安全“受控”</a>
-</h2>
-<p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占领议会　总理称安全“受控”</a>
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
 <p>
