@@ -116,7 +116,7 @@
 </h2>
 <p>叙利亚阿勒颇重新陷入了数月未见的全面战争。政府军空袭医院后，反政府武装分子进行了报复性的迫击炮攻击。局部停火协议被打破。俄罗斯军方否认应对此事负责。                Karam Al-Masri/Agence France-Presse — Getty Images                一个男孩的兄弟周三在阿勒颇的袭击中丧生。 男孩哭道：“希望死的是我，不是你。”                                    Ameer Alhalbi/Agence France-Presse — Getty Images                    ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/t29colombia/" target="nyt-mirror">迷失在哥伦比亚丛林的叛军少女战士</a>
 </h2>
