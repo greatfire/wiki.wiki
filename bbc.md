@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_australia_wild_horses" target="bbc-mirror">保护环境 澳洲拟处死数千野马引发抗议</a>
+</h2>
+<p>专家认为野马破坏了当地脆弱的生态系统，对原生的野生生物造成破坏，但保护野马活动人士声称野马是澳大利亚文化的一部分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
 </h2>
 <p>度旁遮普邦一名男学童持一把手枪自拍时意外走火，子弹打中头部，现在这名男孩已经死亡。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>香港新闻团体工会及政界人士在《明报》总部外集会，声援被解雇的执行总编姜国元。示威者高呼“捍卫新闻自由”和“捍卫明报，新闻加油” 的口号。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160502_coc_civil_servants_job_interview_training" target="bbc-mirror">大家谈中国：面试无需“四面楚歌”</a>
 </h2>
 <p>培训机构给考生带上“面具”的做法，在短时间内将考生演变成一个“伪装者”，忽视了面试对考生内在涵养的提取，甚至是与面试初衷背道而驰。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_ren_zhiqiang_party_discipline" target="bbc-mirror">任志强质疑“官媒姓党”被留党察看一年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_hospital_search_engine_baidu" target="bbc-mirror">魏则西之死：百度广告竞价和莆田系引争议</a>
 </h2>
 <p>大学生魏则西因患“滑膜肉瘤”的罕见癌症于今年4月“医治无效”去世。20天后，“魏则西事件”把中国最大的搜索引擎百度的医疗竞价排名和莆田系等问题推向了中国的舆论风口。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普抨击与中国贸易逆差：不容中国“强奸”美国</a>
-</h2>
-<p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
