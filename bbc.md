@@ -21,7 +21,7 @@
 </h2>
 <p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_wha_china_invitation" target="bbc-mirror">台湾官方尚未收到世卫组织邀请函 或将旁听</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>澳大利亚企业家克雷格·赖特公开承认自己是网络虚拟货币彼特币的创始人“中本聪”。此举结束了数年来大家对到底是谁发明了比特币的揣测。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hk_mingpao_protest" target="bbc-mirror">香港团体集会抗议《明报》解雇编辑</a>
 </h2>
