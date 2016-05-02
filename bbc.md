@@ -21,7 +21,7 @@
 </h2>
 <p>美国登山家洛威与摄像师布里奇斯16年前在西藏段喜马拉雅山遇雪崩失踪，两人遗体上周被其他登山者寻获。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_hospital_search_engine_baidu" target="bbc-mirror">魏则西之死：百度广告竞价和莆田系引争议</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>国际水道巴拿马运河扩建工程即将竣工，巴拿马已向台海两岸领导人发出正式邀请。北京保持异常缄默而台北观望之际，巴拿马卸任外交部长预期两岸在目前妥协氛围下，将不会出席该仪式。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_derailment_chemical" target="bbc-mirror">华盛顿列车出轨导致有毒化学物质泄漏</a>
 </h2>
