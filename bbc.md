@@ -69,7 +69,7 @@
 </h2>
 <p>南海局势日趋“风高浪急、矛盾丛生”，似乎离解决争端的“初衷”渐行渐远。即便指日可待的裁决结果如“众”所愿，也无助于争端的缓解，反而成为一场没有赢家的争斗。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hangout_taiwan_china_telecom_fraud" target="bbc-mirror">视频讨论预告：台湾电信诈骗案嫌犯由中国审理是否“合理”？</a>
 </h2>
