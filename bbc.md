@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_pamana_canal_taiwan_china" target="bbc-mirror">巴拿马前外长：不预期两岸领导人出席运河拓宽竣工仪式</a>
+</h2>
+<p>国际水道巴拿马运河扩建工程即将竣工，巴拿马已向台海两岸领导人发出正式邀请。北京保持异常缄默而台北观望之际，巴拿马卸任外交部长预期两岸在目前妥协氛围下，将不会出席该仪式。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_derailment_chemical" target="bbc-mirror">华盛顿列车出轨导致有毒化学物质泄漏</a>
 </h2>
 <p>华盛顿一列货运列车出轨，几节车厢翻覆，导致有毒化学物质泄漏。不过目前没有伤亡报告，当局也没有下令疏散。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160501_china_economy_pmi" target="bbc-mirror">中国4月份制造业PMI守住临界点但仍逊预期</a>
 </h2>
 <p>中国公布4月份制造业采购经理指数（PMI）为50.1，虽然连续两个月守在枯荣线以上，但仍低于市场预期。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_snooker_world_champ_ding" target="bbc-mirror">丁俊晖成首位斯诺克世锦赛决赛亚洲球手</a>
-</h2>
-<p>中国球手丁俊晖以17比11击败阿兰·麦克马努斯，成为首位晋身斯诺克世锦赛决赛的亚洲球手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
