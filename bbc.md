@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_tourists_italy_police_cooperation" target="bbc-mirror">中国游客纷至 中意警方将展开“联合执法”</a>
+</h2>
+<p>意大利内政部长安杰利诺·阿尔法诺在两国联合召开的新闻发布会上表示，这次罕见的“联合行动”旨在让中国游客感受到更加安全。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_germany_airport_poison" target="bbc-mirror">德国警方调查揭露腐败工程师遭投毒指称</a>
 </h2>
 <p>德国媒体报道说，这位工程师的咖啡在2015年被投入“致命物质”，而检察官当时正在就机场官员遭行贿的指称展开调查。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>巴西的科学家说，他们认为蚊虫所传染的寨卡病毒可能比以前所想像的还要危险许多。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_britain_tipping_service_charge" target="bbc-mirror">到底小费应该给谁？英国各界展开大讨论</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>正在泰国访问的日本外相岸田文雄说，未来三年，日本将在湄公河地区注资70亿美元促进当地的发展。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bitcoins_inventor" target="bbc-mirror">比特币发明者克雷格·赖特公开自己身份</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_ren_zhiqiang_party_discipline" target="bbc-mirror">任志强留党察看一年 被指“违背党路线政策”</a>
 </h2>
 <p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160502_fooc_north_korea_open_door_nobel_laureates" target="bbc-mirror">记者来鸿：朝鲜紧闭的国门“开了一条缝”？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hangout_taiwan_china_telecom_fraud" target="bbc-mirror">视频讨论预告：台湾电信诈骗案嫌犯由中国审理是否“合理”？</a>
 </h2>
 <p>BBC中文网举行谷歌环聊讨论“肯尼亚案”（台湾称肯亚）与“马来西亚案”中，台湾电信诈骗嫌犯牵涉到的司法主权、两案法制异同以及两岸关系。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_tibet_us_climbers" target="bbc-mirror">失踪16年　美国登山家遗体在西藏寻获</a>
-</h2>
-<p>美国登山家洛威与摄像师布里奇斯16年前在西藏段喜马拉雅山遇雪崩失踪，两人遗体上周被其他登山者寻获。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
