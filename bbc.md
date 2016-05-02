@@ -33,7 +33,7 @@
 </h2>
 <p>国际水道巴拿马运河扩建工程即将竣工，巴拿马已向台海两岸领导人发出正式邀请。北京保持异常缄默而台北观望之际，巴拿马卸任外交部长预期两岸在目前妥协氛围下，将不会出席该仪式。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_derailment_chemical" target="bbc-mirror">华盛顿列车出轨导致有毒化学物质泄漏</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>这个政党在斯图加特举行的一次党代表大会上形容伊斯兰教“不属于德国”，主张禁止清真寺发出祈祷呼唤，并取缔全遮面面纱。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_malia_havard" target="bbc-mirror">白宫：奥巴马长女2017年入读哈佛</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>丹尼尔·贝利根在纽约逝世，享年94岁。他1960年代的一次大胆抗议活动成为美国一波反战抗议的导火索。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
 </h2>
