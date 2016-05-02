@@ -21,7 +21,7 @@
 </h2>
 <p>意大利内政部长安杰利诺·阿尔法诺在两国联合召开的新闻发布会上表示，这次罕见的“联合行动”旨在让中国游客感受到更加安全。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_germany_airport_poison" target="bbc-mirror">德国警方调查揭露腐败工程师遭投毒指称</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>南海局势日趋“风高浪急、矛盾丛生”，似乎离解决争端的“初衷”渐行渐远。即便指日可待的裁决结果如“众”所愿，也无助于争端的缓解，反而成为一场没有赢家的争斗。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hangout_taiwan_china_telecom_fraud" target="bbc-mirror">视频讨论预告：台湾电信诈骗案嫌犯由中国审理是否“合理”？</a>
 </h2>
