@@ -87,7 +87,7 @@
 </h2>
 <p>大学生魏则西因患“滑膜肉瘤”的罕见癌症于今年4月“医治无效”去世。20天后，“魏则西事件”把中国最大的搜索引擎百度的医疗竞价排名和莆田系等问题推向了中国的舆论风口。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普抨击与中国贸易逆差：不容中国“强奸”美国</a>
 </h2>
