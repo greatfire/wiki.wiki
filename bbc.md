@@ -33,7 +33,7 @@
 </h2>
 <p>美国“第一千金“、奥巴马的长女玛利亚（Malia Obama）将于2017年秋进入哈佛大学读书。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_france_may_day_clash" target="bbc-mirror">法国巴黎五一节游行 示威者与警察冲突</a>
 </h2>
