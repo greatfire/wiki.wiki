@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160502_coc_civil_servants_job_interview_training" target="bbc-mirror">大家谈中国：面试无需“四面楚歌”</a>
+</h2>
+<p>培训机构给考生带上“面具”的做法，在短时间内将考生演变成一个“伪装者”，忽视了面试对考生内在涵养的提取，甚至是与面试初衷背道而驰。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_ren_zhiqiang_party_discipline" target="bbc-mirror">任志强留党察看一年 被指“违背党路线政策”</a>
 </h2>
 <p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_hongkong_sheungshui_china_tourist" target="bbc-mirror">香港反水货行动因“外人渗透”临时取消</a>
 </h2>
 <p>香港北区水货客关注组原定在周日于香港上水发起反水货客的游行，但是发起人说由于担心被外人渗透，临时叫停。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_japan_philippines_aircraft_southsea" target="bbc-mirror">“日本将出租教练机供菲律宾巡逻南海”</a>
-</h2>
-<p>日本媒体报道说，日本将出借5架小型飞机给菲律宾，提升菲律宾巡逻南海、“牵制中国”的能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
