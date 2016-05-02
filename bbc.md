@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_tibet_us_climbers" target="bbc-mirror">失踪16年　美国登山家遗体在西藏寻获</a>
+</h2>
+<p>美国登山家洛威与摄像师布里奇斯16年前在西藏段喜马拉雅山遇雪崩失踪，两人遗体上周被其他登山者寻获。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_hospital_search_engine_baidu" target="bbc-mirror">魏则西之死：百度广告竞价和莆田系引争议</a>
 </h2>
 <p>大学生魏则西因患“滑膜肉瘤”的罕见癌症于今年4月“医治无效”去世。20天后，“魏则西事件”把中国最大的搜索引擎百度的医疗竞价排名和莆田系等问题推向了中国的舆论风口。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>华盛顿一列货运列车出轨，几节车厢翻覆，导致有毒化学物质泄漏。不过目前没有伤亡报告，当局也没有下令疏散。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_germany_afd_islam" target="bbc-mirror">德国右翼政党AfD采取明确反伊斯兰政策</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_vietnam_protest_fish_formosa" target="bbc-mirror">越南集会抗议台塑钢铁厂排污造成海产死亡</a>
 </h2>
 <p>越南中部沿海四个省份近日发生海产大规模死亡事件，示威人群还抗议政府对此事件反应迟缓。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_china_telecom_fraud_spat" target="bbc-mirror">台湾拟再组团赴中国大陆协查电信诈骗案</a>
-</h2>
-<p>台北抗议马来西亚将32名涉及电信诈骗犯罪的台湾人交予中国大陆，但一夜过后态度转为正面，将再组团赴大陆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
