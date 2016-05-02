@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_hospital_search_engine_baidu" target="bbc-mirror">魏则西之死：百度广告竞价和莆田系引争议</a>
+</h2>
+<p>大学生魏则西因患“滑膜肉瘤”的罕见癌症于今年4月“医治无效”去世。20天后，“魏则西事件”把中国最大的搜索引擎百度的医疗竞价排名和莆田系等问题推向了中国的舆论风口。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普抨击与中国贸易逆差：不容中国“强奸”美国</a>
 </h2>
 <p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一艘美国邮轮星期日（5月1日）从迈阿密启程前往古巴。这是古巴和美国关系恶化近半个世纪以来，美国邮轮首次重启古巴之旅。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛决赛：塞尔比上段领先丁俊晖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_china_telecom_fraud_spat" target="bbc-mirror">台湾拟再组团赴中国大陆协查电信诈骗案</a>
 </h2>
 <p>台北抗议马来西亚将32名涉及电信诈骗犯罪的台湾人交予中国大陆，但一夜过后态度转为正面，将再组团赴大陆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160501_vid_kenya_ivory" target="bbc-mirror">视频：肯尼亚公开烧毁100余吨象牙</a>
-</h2>
-<p>肯尼亚当局公开放火销毁超过100公吨的象牙库存，以示下定决心打击非法捕猎大象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
