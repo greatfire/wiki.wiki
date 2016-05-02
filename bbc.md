@@ -21,7 +21,7 @@
 </h2>
 <p>英国某些餐馆被指经常扣下顾客留给侍应生的小费后，各界开始讨论是否应该立法使小费制度更加透明公正。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_thailand_japan_mekong" target="bbc-mirror">日本外相宣布注巨资促进湄公河地区发展</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>谈谈总比打打好？诺奖得主去朝鲜能打破一点平壤的隔绝吗？试了这么多年，连中国都没劝成！小金放了核弹放导弹，真有心开门？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160502_press_review_china_rural" target="bbc-mirror">英媒：中国乡村乌托邦　梦断安徽碧山村</a>
 </h2>
