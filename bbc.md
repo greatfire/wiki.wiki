@@ -21,13 +21,13 @@
 </h2>
 <p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_wha_china_invitation" target="bbc-mirror">台湾官方尚未收到世卫组织邀请函 或将旁听</a>
 </h2>
 <p>面对是否受到“中方压力”的质疑，台湾官方表示“过去也有迟收状况。若最后无法报名，将会有‘旁听’备案”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_tourists_italy_police_cooperation" target="bbc-mirror">中国游客纷至 中意警方将展开“联合执法”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>巴西的科学家说，他们认为蚊虫所传染的寨卡病毒可能比以前所想像的还要危险许多。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_britain_tipping_service_charge" target="bbc-mirror">到底小费应该给谁？英国各界展开大讨论</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>正在泰国访问的日本外相岸田文雄说，未来三年，日本将在湄公河地区注资70亿美元促进当地的发展。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bitcoins_inventor" target="bbc-mirror">比特币发明者克雷格·赖特公开自己身份</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_ren_zhiqiang_party_discipline" target="bbc-mirror">任志强留党察看一年 被指“违背党路线政策”</a>
 </h2>
 <p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160502_fooc_north_korea_open_door_nobel_laureates" target="bbc-mirror">记者来鸿：朝鲜紧闭的国门“开了一条缝”？</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>《泰晤士报》周一报道了安徽碧山村一项乡村复兴项目的终结；《每日电讯报》报道了一名帮助朝鲜叛逃者的中国籍牧师死亡的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
