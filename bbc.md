@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚企业家克雷格·赖特公开承认自己是网络虚拟货币彼特币的创始人“中本聪”。此举结束了数年来大家对到底是谁发明了比特币的揣测。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hk_mingpao_protest" target="bbc-mirror">香港团体集会抗议《明报》解雇编辑</a>
 </h2>
@@ -38,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160502_coc_civil_servants_job_interview_training" target="bbc-mirror">大家谈中国：面试无需“四面楚歌”</a>
 </h2>
 <p>培训机构给考生带上“面具”的做法，在短时间内将考生演变成一个“伪装者”，忽视了面试对考生内在涵养的提取，甚至是与面试初衷背道而驰。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_ren_zhiqiang_party_discipline" target="bbc-mirror">任志强质疑“官媒姓党”被留党察看一年</a>
+</h2>
+<p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>一艘美国邮轮星期日（5月1日）从迈阿密启程前往古巴。这是古巴和美国关系恶化近半个世纪以来，美国邮轮首次重启古巴之旅。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛决赛：塞尔比上段领先丁俊晖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_malia_havard" target="bbc-mirror">白宫：奥巴马长女2017年入读哈佛</a>
 </h2>
 <p>美国“第一千金“、奥巴马的长女玛利亚（Malia Obama）将于2017年秋进入哈佛大学读书。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_france_may_day_clash" target="bbc-mirror">法国巴黎五一节游行 示威者与警察冲突</a>
-</h2>
-<p>法国已经就劳工法改革的问题出现持续两个月的动荡，此前在星期四全国各地的抗议中已经有数名警员受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
