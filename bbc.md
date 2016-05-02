@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_china_entertainer_luhan" target="bbc-mirror">中国艺人鹿晗被爆在台涉嫌非法打工</a>
+</h2>
+<p>根据报道，在台湾录制《我去上学啦！》实景秀的中国艺人鹿晗，涉嫌在台湾非法打工，将被台湾移民局约谈。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
 </h2>
 <p>度旁遮普邦一名男学童持一把手枪自拍时意外走火，子弹打中头部，现在这名男孩已经死亡。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>BBC中文网举行谷歌环聊讨论“肯尼亚案”（台湾称肯亚）与“马来西亚案”中，台湾电信诈骗嫌犯牵涉到的司法主权、两案法制异同以及两岸关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_tibet_us_climbers" target="bbc-mirror">失踪16年　美国登山家遗体在西藏寻获</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普抨击与中国贸易逆差：不容中国“强奸”美国</a>
-</h2>
-<p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普把美中贸易逆差与“强奸”相提并论</a>
 </h2>
 <p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
 <p>
