@@ -21,7 +21,7 @@
 </h2>
 <p>英国利洁时公司首次承认出售了导致一些韩国人死亡的加湿器杀菌剂。韩国分公司主管阿托尔·萨夫达尔道歉时受到愤怒的受害者家属的攻击。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_zika_virus_more_dangerous" target="bbc-mirror">“寨卡病毒可能比原先所想的更危险”</a>
 </h2>
