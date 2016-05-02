@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五一香港零售业下滑  业界要反省？</a>
 </h2>
@@ -81,7 +81,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgEp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TTIP秘密文件曝光</a>
 </h2>
