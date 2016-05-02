@@ -87,7 +87,7 @@
 </h2>
 <p>《泰晤士报》周一报道了安徽碧山村一项乡村复兴项目的终结；《每日电讯报》报道了一名帮助朝鲜叛逃者的中国籍牧师死亡的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_cr_south_china_sea" target="bbc-mirror">点评中国：南海仲裁案：一场没有赢家的争斗</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国登山家洛威与摄像师布里奇斯16年前在西藏段喜马拉雅山遇雪崩失踪，两人遗体上周被其他登山者寻获。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_hospital_search_engine_baidu" target="bbc-mirror">魏则西之死：百度广告竞价和莆田系引争议</a>
 </h2>
