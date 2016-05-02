@@ -21,7 +21,7 @@
 </h2>
 <p>这也是该俱乐部历史上首次获得顶级联赛的冠军奖杯。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">克里：叙利亚冲突“在很多方面已经失控”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>正在泰国访问的日本外相岸田文雄说，未来三年，日本将在湄公河地区注资70亿美元促进当地的发展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bitcoins_inventor" target="bbc-mirror">比特币发明者克雷格·赖特公开自己身份</a>
 </h2>
