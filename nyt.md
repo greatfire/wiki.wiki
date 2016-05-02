@@ -92,7 +92,7 @@
 </h2>
 <p>酿酒和航空业大亨马尔雅上月离开印度时，名下有14亿美元的欠账，被认为是躲债潜逃。和中国一样，印度也陷入了坏账危机，马尔雅则成了这场危机的一个典型案例。                Saurabh Das/Associated Press                维贾伊·马尔雅是印度商业大亨，翠鸟航空公司的所有者。他被指欠下印度银行十多亿美元的债务，逃离了该国。                                    Agence France-Presse — Getty Images                    酒业大亨马尔雅，号称“寻欢之王”。图为2014年...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160429/c29women/" target="nyt-mirror">希拉里的“女人牌”遇上特朗普的冒险棋招</a>
 </h2>

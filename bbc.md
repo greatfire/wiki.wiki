@@ -21,7 +21,7 @@
 </h2>
 <p>根据报道，在台湾录制《我去上学啦！》实景秀的中国艺人鹿晗，涉嫌在台湾非法打工，将被台湾移民局约谈。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>5年前，本·拉登这个“世界上头号通缉犯”在巴基斯坦一座别墅中被美国海军突击队击毙。但是当今世界仍受恐怖主义威胁，而且还出现一些新特点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_india_china_navy" target="bbc-mirror">美印商讨反潜作战 应对印度洋中国潜艇</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>大学生魏则西因患“滑膜肉瘤”的罕见癌症于今年4月“医治无效”去世。20天后，“魏则西事件”把中国最大的搜索引擎百度的医疗竞价排名和莆田系等问题推向了中国的舆论风口。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_donald_trump_trade_china" target="bbc-mirror">特朗普抨击与中国贸易逆差：不容中国“强奸”美国</a>
 </h2>
