@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IgJI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：选项党得势是各传统政党咎由自取</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）不妨先简要回顾一下：德国选项党（AfD-Alternative für Deutschland）成立于欧元危机之中。在危机有所缓和、并且内部发生分裂后，该党民意大跌，选民支持率只有3-4%。那是2015年夏，选项党是否能存活大有疑问。</p>
+<p>
+这时，发生了难民危机。基民盟、社民党、绿党以及左翼党一味强调"欢迎文化"，在民众中，这一做法所起的作用犹如宣泄阀，早已在许多社群里发酵的那种反官方路线情绪由此得以宣泄。局面开始激化，选项党时来运转，民意支持率重新上升。</p>
+<p>
+很多政界人士曾希望，该党早晚又会自行消失。记者和社会问题专家们发出的警报被置若罔闻，-政界自傲的产物。</p>
+<p>
+轻视民众的忧虑、忽视该政党的上升趋势，-随着这一双重蔑视态度而来的是对选项党的妖魔化宣传。而在这里，事情也走向愿望的反面：该党被认为遭受不公，民意支持率再度上升。</p>
+<p>
+<b>继续成功之路</b></p>
+<p>
+现在，选项党似乎在选民那里得到了奖励。即使出现关于边境安全力量可以向非法过境人员开枪的说法也未影响对该党的看法。在德东地区学校园区内，选项党眼下拥有了"劫富济贫者"的形象。在课间休息期间，人们私下交换着信息，家长们的看法和公共舆论大相径庭。然而，"禁果"犹甜。正如当年与绿党运动相共鸣的那一代一样，在这里，或许也正产生着与选项党声气相投的一代青年。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19228884/17573276" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17573276_404,00.jpg" alt="Kommentarfoto Kay-Alexander Scholz Hauptstadtstudio" title="本文作者"></a>
+<p>本文作者</p>
+</div> <p>
+这些战略错误与数年来的政治发展情况有关：由于基民盟/基社盟只聚焦于政治中间，导致在舆论空间的右翼出现缺口。选项党利用了这一机会，拉拢了那些失去家园的保守人士。如今，这些人要么是选项党的忠实成员，要么是该党的粉丝。因为，对许多人来说，除了选项党，"没有别的选项"。</p>
+<p>
+新"全民党"？</p>
+<p>
+竞争对手们曾希望在斯图加特大会上，选项党会大幅右倾，其程度之烈，会使该党游离于民主之外，或导致领导层分崩离析。然而，此次选项党大会却表明，这是一厢情愿的自欺欺人。会上没有发生"起义"。因得不到多数支持，在相对温和的新党纲中，涉及诸如伊斯兰、移民或堕胎等议题，找不到更尖锐的纲领性措辞。值得注意的是，党内年轻人反倒赞同走一条更极端的路线。</p>
+<p>
+从欧洲也送来顺风。在许多欧洲国家，类似于选项党的政党正处于上升态势，相反，传统型政党正失去民意。</p>
+<p>
+若这一情况持续下去，则未来数年德国将出现两个新的"全民党"-绿党和选项党。不过，或许联盟党和社民党还有一些好主意，知道以后该怎么做了。毕竟，错误是成功之母嘛。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IgIl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟对土耳其免签将从6月底开始</a>
 </h2>
 <p>
@@ -41,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">质疑“党媒姓党” 任志强留党察看一年</a>
 </h2>
@@ -58,7 +95,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">业界要反省？五一内地赴港人数增销售减</a>
 </h2>
@@ -764,74 +801,6 @@ rechts
 张善政也表示，从311地震台湾对日本的捐款，占全世界最高，就可以知道台湾民众对日本非常友善，且日本政府也应该珍惜，不要让台湾民众觉得是''热脸贴冷屁股''。<br><br><b>台湾渔民希望政府硬起来</b><br><br>
 台湾渔船在冲之鸟礁公海遭日本扣押，引发台湾渔民不满前往日本交流协会抗议，痛骂日本是贪婪民族、欺人太甚，韩国的渔船也在附近，为什么只抓台湾！渔民希望政府硬起来、国人站出来齐心护渔。<br><br>
 国民党主席洪秀柱日前曾批评民进党逢中必反、逢日必软，台湾准总统当选人蔡英文周五赴外交部听取机密简报后，被问及如何捍卫渔民权益时，举起右手握拳，首度表态回应''全力捍卫''，随即驱车离去。民进党发言人王闵生发表4点声明，呼吁日方克制，未来新政府上任后，将全力沟通，确保台湾渔民权益。<br><br><i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IfdR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅呼吁日本“正视历史、恪守承诺”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，中国外长王毅周六在与日本外相岸田文雄会见时表示，中日关系应该建立在合作而不是对峙的基础之上。他还表示，中国将根据日方的实际行动，来评判其改善双边关系的诚意。</p>
-<p>
-分别是世界第二和第三经济大国的中国和日本，近年来由于二战历史遗留问题和东海岛屿主权争议始终关系紧张。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E5%A4%96%E7%9B%B84%E5%B9%B4%E5%8D%8A%E9%A6%96%E8%AE%BF%E5%8D%8E-%E4%B8%AD%E6%97%A5%E7%9B%B8%E5%90%91%E8%80%8C%E8%A1%8C/a-19223971" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日外相4年半首访华 中日“相向而行”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本外相岸田文雄时隔4年半首次访华，受到中、日媒体的广泛关注。普遍认为，岸田此行意在修复关系、推动合作。中国官媒《环球》则发表社评，质疑日本是在“摆样子”还是想“真修好”。 (29.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%9B%A0%E6%B5%B7%E6%B4%8B%E5%AE%89%E4%BF%9D%E5%A3%B0%E6%98%8E%E5%8F%AC%E8%A7%81%E6%97%A5%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF/a-19179885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京因《海洋安保声明》召见日驻华大使</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外交部因七国集团外长会议发表《海洋安保声明》而召见了日本驻华大使以及其他6国的驻华公使。此前中国外交部发言人已对该声明表示了不满。 (12.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A3%B0%E6%98%8E%E6%B6%89%E5%8D%97%E6%B5%B7-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%89%B9%E6%97%A5%E6%90%9E%E5%B0%8F%E5%8A%A8%E4%BD%9C/a-19177920" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7声明涉南海 中国官媒批日搞“小动作”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>首次在日本广岛举行的七国集团外长会议周一落幕。G7在声明中强烈反对任何在东海及南海的挑衅行为。与此同时，七国集团还呼吁建立无核世界，谴责朝鲜核试验等行为。 (11.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%B9%BF%E5%B2%9B%E5%BC%80%E5%B9%95-%E6%97%A5%E6%9C%AC%E6%AC%B2%E6%8F%90%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98/a-19176830" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议广岛开幕 日本欲提南海问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本次G7外长会议的聚集地点极具意义：70年前，美国在日本广岛投下原子弹，如今多国外长齐聚在此地，讨论的主要议题包括去核武化、反恐以及南海问题等。 (10.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>不过自从中国国家主席习近平和日本首相安倍晋三会面之后，两国关系已经有所缓和，但是北京始终对日本充满深深的怀疑，尤其是在安倍晋三力推安保法案允许日本自卫队参与海外军事行动之后。</p>
-<p>
-周六，中国外长王毅与正在北京访问的日本外相岸田文雄举行了会晤，他表示中日关系近年来一再落入低谷，"其中的原因日方自己最清楚"。</p>
-<p>
-"近来，日方多次提出希望改善两国关系，你也表示愿意迈出第一步。如果你是真心诚意而来，我们欢迎。还是中国那句老话：听其言，观其行。今天我愿听取你对如何改善中日关系的意见，同时也要看日方能否真正落实到行动上"，王毅对岸田文雄表示。</p>
-<p>
-王毅还强调，中日希望与日本发展健康稳定的睦邻友好关系，但是"这一关系一定要建立在正视历史的基础之上，建立在恪守承诺的基础之上，建立在合作而不是对抗的基础之上"。</p>
-<p>
-岸田文雄感谢王毅对日本熊本县不久前发生地震表达的慰问。</p>
-<p>
-这是日本外相四年多以来第一次专程访问中国。自从2012年日本对东海存在主权争议的无人岛屿进行"国有化"之后，中日关系急剧恶化。</p>
-<p>
-据新浪网援引《日经新闻》报道，岸田文雄还将获得中国总理李克强的接见。在访问北京之后，这位日本外相还将访问泰国、越南等东盟四国，与相关国家外长举行会谈。5月3日，他还将在缅甸与该国外长昂山素季会谈。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
