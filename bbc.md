@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
+</h2>
+<p>度旁遮普邦一名男学童持一把手枪自拍时意外走火，子弹打中头部，现在这名男孩已经死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bin_laden_legacy" target="bbc-mirror">本拉登毙命5周年 恐怖主义阴影不散</a>
 </h2>
 <p>5年前，本·拉登这个“世界上头号通缉犯”在巴基斯坦一座别墅中被美国海军突击队击毙。但是当今世界仍受恐怖主义威胁，而且还出现一些新特点。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>谈谈总比打打好？诺奖得主去朝鲜能打破一点平壤的隔绝吗？试了这么多年，连中国都没劝成！小金放了核弹放导弹，真有心开门？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160502_press_review_china_rural" target="bbc-mirror">英媒：中国乡村乌托邦　梦断安徽碧山村</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国共和党总统提名战参选人特朗普再次就美国对中国的庞大贸易逆差提出批评，并首次以“强奸”一词来形容中国对美国贸易的支配优势。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_us_cruise_ship_cuba" target="bbc-mirror">半世纪来美国邮轮首次重启古巴之旅</a>
-</h2>
-<p>一艘美国邮轮星期日（5月1日）从迈阿密启程前往古巴。这是古巴和美国关系恶化近半个世纪以来，美国邮轮首次重启古巴之旅。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
