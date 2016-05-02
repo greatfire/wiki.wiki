@@ -214,7 +214,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">质疑“党媒姓党” 任志强留党察看一年</a>
 </h2>
@@ -231,7 +231,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">业界要反省？五一内地赴港人数增销售减</a>
 </h2>
