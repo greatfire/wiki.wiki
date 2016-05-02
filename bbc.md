@@ -123,7 +123,7 @@
 </h2>
 <p>《泰晤士报》周一报道了安徽碧山村一项乡村复兴项目的终结；《每日电讯报》报道了一名帮助朝鲜叛逃者的中国籍牧师死亡的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_cr_south_china_sea" target="bbc-mirror">点评中国：南海仲裁案：一场没有赢家的争斗</a>
 </h2>
