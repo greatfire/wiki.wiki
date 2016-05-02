@@ -51,7 +51,7 @@
 </h2>
 <p>英国某些餐馆被指经常扣下顾客留给侍应生的小费后，各界开始讨论是否应该立法使小费制度更加透明公正。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_thailand_japan_mekong" target="bbc-mirror">日本外相宣布注巨资促进湄公河地区发展</a>
 </h2>
