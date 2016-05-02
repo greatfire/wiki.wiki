@@ -98,7 +98,7 @@
 </h2>
 <p>特朗普谴责希拉里·克林顿“打女人牌”，意在利用和强化男性选民乃至白人女性对她的反感。但考虑到特朗普已经得罪了太多女性，这个竞选策略也有风险。                Eric Thayer for The New York Times                特朗普周四在印第安纳州。有人指责他仇视女性，说他因为克林顿是女人而对其展开攻击。                                    Chang W. Lee/The New York Times                    民主党人认为这种战术只会激起克林顿的支持者更大的热情，就像在其4月19日的...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160429/c29women/" target="nyt-mirror">希拉里打“女人牌”，特朗普出险棋招</a>
 </h2>
