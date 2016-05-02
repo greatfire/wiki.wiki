@@ -60,7 +60,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgLA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：马克思主义与普世价值无正面冲突</a>
 </h2>
