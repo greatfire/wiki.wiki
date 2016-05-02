@@ -45,7 +45,7 @@
 </h2>
 <p>谈谈总比打打好？诺奖得主去朝鲜能打破一点平壤的隔绝吗？试了这么多年，连中国都没劝成！小金放了核弹放导弹，真有心开门？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160502_press_review_china_rural" target="bbc-mirror">英媒：中国乡村乌托邦　梦断安徽碧山村</a>
 </h2>
