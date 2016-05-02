@@ -63,13 +63,13 @@
 </h2>
 <p>日本媒体报道说，日本将出借5架小型飞机给菲律宾，提升菲律宾巡逻南海、“牵制中国”的能力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_japan" target="bbc-mirror">台湾巡护船赴冲之鸟争议海域“护渔”</a>
 </h2>
 <p>台湾5月1日派遣巡护船前往冲之鸟礁周遭展开护渔任务，官方并表示，若日方船只有所回应，“我们也会有相对应作为”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_taiwan_fishing_boat_sail" target="bbc-mirror">台湾海巡署派船前往冲之鸟海域加强护渔</a>
 </h2>
