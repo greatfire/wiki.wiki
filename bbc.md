@@ -45,7 +45,7 @@
 </h2>
 <p>国际水道巴拿马运河扩建工程即将竣工，巴拿马已向台海两岸领导人发出正式邀请。北京保持异常缄默而台北观望之际，巴拿马卸任外交部长预期两岸在目前妥协氛围下，将不会出席该仪式。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_derailment_chemical" target="bbc-mirror">华盛顿列车出轨导致有毒化学物质泄漏</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>这个政党在斯图加特举行的一次党代表大会上形容伊斯兰教“不属于德国”，主张禁止清真寺发出祈祷呼唤，并取缔全遮面面纱。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_malia_havard" target="bbc-mirror">白宫：奥巴马长女2017年入读哈佛</a>
 </h2>
 <p>美国“第一千金“、奥巴马的长女玛利亚（Malia Obama）将于2017年秋进入哈佛大学读书。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_france_may_day_clash" target="bbc-mirror">法国巴黎五一节游行 示威者与警察冲突</a>
 </h2>
