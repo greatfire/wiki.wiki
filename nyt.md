@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160503/t03obama/" target="nyt-mirror">白宫记者晚宴，“段子手”奥巴马的告别秀</a>
+</h2>
+<p>奥巴马在任内最后一次白宫记者晚宴上“火力”全开，拿希拉里开涮，尖刻地讽刺了共和党参选人，特别是特朗普。他也拿自己的年龄、肤色和卸任后的生活打趣。                    Zach Gibson/The New York Times                                        华盛顿——周六晚，在每年一次的白宫记者晚宴上，奥巴马总统拿希拉里·克林顿(Hillary Clinton)对年轻人缺乏吸引力开玩笑，说克林顿夫人像是一个不知道怎么用Facebook的长辈亲戚。奥巴马想象希拉里试图使用这个流行社交媒体网站时这样问人，“你收到我的戳一下(poke...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160328/c28dowd/" target="nyt-mirror">奥巴马最后的探戈</a>
 </h2>
 <p>在执政末期，奥巴马开始享受那份孤独中的自我坚持。他绕过国会和古巴改善关系，对恐怖袭击的反应冷静克制到近乎冷酷。                Carlos Barria/Reuters                美国总统贝拉克·奥巴马在阿根廷总统毛里西奥·马克里举办的国宴上跳探戈。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——贝拉克·奥巴马正跳着探戈退出历史舞台。从某种意义上说，这种做法十分适合他。探...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29zhou-1976/" target="nyt-mirror">周恩来的逝世留给中国一个不确定的未来</a>
 </h2>
 <p>1976年1月8日，周恩来在北京逝世。中国正在努力挣脱文革深渊，向着稳定与经济发展的道路走去。中国未来的领导人究竟会是谁？他们将把中国引向何方？                Agence France-Presse — Getty Images                毛泽东与周恩来，摄于1960年代。                                    Sovfoto/UIG, via Getty Images                    1973年的周恩来。他是中华人民共和国第一任总理。                                  ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/food-wine/20160315/t15headsup-singapore/" target="nyt-mirror">隐匿在新加坡“死人街”的啤酒秘境</a>
-</h2>
-<p>在牛车水大厦，不仅可以吃到东南亚各国美食，还有新加坡的第一个精酿啤酒专卖摊和第一个卖生啤的酒摊。有些啤酒，恐怕一辈子也难得喝到一次，甚至到原产地也未必能找到。                                                                    Lauryn Ishak for The New York Times                    “好酒坊”的老板丹尼尔·高在“史密斯大街酒档”，他和伙伴在这里卖精酿啤酒。                                        Lauryn Ishak for The ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
