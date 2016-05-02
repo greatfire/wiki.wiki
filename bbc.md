@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hk_mingpao_protest" target="bbc-mirror">香港团体集会抗议《明报》解雇编辑</a>
+</h2>
+<p>香港新闻团体工会及政界人士在《明报》总部外集会，声援被解雇的执行总编姜国元。示威者高呼“捍卫新闻自由”和“捍卫明报，新闻加油” 的口号。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160502_coc_civil_servants_job_interview_training" target="bbc-mirror">大家谈中国：面试无需“四面楚歌”</a>
 </h2>
 <p>培训机构给考生带上“面具”的做法，在短时间内将考生演变成一个“伪装者”，忽视了面试对考生内在涵养的提取，甚至是与面试初衷背道而驰。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
 </h2>
 <p>由剑桥公爵夫人拍摄的夏洛特公主照片周日发布，庆祝公主一周岁生日。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160501_hongkong_sheungshui_china_tourist" target="bbc-mirror">香港反水货行动因“外人渗透”临时取消</a>
-</h2>
-<p>香港北区水货客关注组原定在周日于香港上水发起反水货客的游行，但是发起人说由于担心被外人渗透，临时叫停。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
