@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IgF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">业界要反省？五一内地赴港人数增销售减</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）正在进行的五一黄金周假期，赴港中国大陆游客人数意外强劲增长。香港入境事务处报告称，上周六（4月30日）黄金周首日，大陆赴港游客人数增长14.1%。</p>
+<p>
+《南华早报》引述业内人士消息称，这一增长主要来自邻近的广东省游客。由于香港酒店相继减价和交通的便利，因此选择从4月30到5月2日--利用长周末到香港旅游观光。</p>
+<p>
+港府统计数据显示，与去年同期的17.7万相比，今年内地访客人数五一假期首日便超过20万。</p>
+
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,775816_4,00.jpg" alt="Die Skyline von Hong Kong ">
+</div> <p>
+然而，香港主要购物区的零售业似乎并未享受假期带来的销售热潮。香港尖沙咀一位陈姓药方经理对南华早报表示，进入店里的7个大陆客中只有1人消费。平均消费从去年的300港币减少到100港币。药店经理预计，与去年五一黄金周相比，其销售额将下降70%。</p>
+<p>
+报道还引述了一位巧克力店负责人的表述称，与一年前相比，5月1日上午在其店面附近停靠的旅游团大巴数量只有去年的一半。</p>
+<p>
+此外，珠宝、名表等奢侈品的销售业绩似乎也并不理想。</p>
+<p>
+香港旅游业议会总干事董耀中对港媒表示，游客人数和奢侈品销售业绩间的差异是个"好兆头，说明这个城市的旅游业已正常化"。</p>
+<p>
+香港商业电台引述董耀中的话说，"今年香港自由行旅客增长理想是好现象。自由行对香港整体经济更有好处。"但他也承认，内地旅行团数量减少，业界也应反省，部分服务不达水平。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IgF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五一香港零售业下滑  业界要反省？</a>
 </h2>
 <p>
@@ -48,7 +81,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgEp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TTIP秘密文件曝光</a>
 </h2>
@@ -101,7 +134,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ig8f?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工会领袖：右翼民粹与社会公正毫无关系</a>
 </h2>
@@ -881,37 +914,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 Sabine Kinkartz</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IfYt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拒绝美军航母停靠香港</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)美国国防部发言人厄尔班(Bill Urban)说，美军航母战斗群停靠香港已经有许多年的历史，但是这次的停泊请求被拒绝。他还透露，目前，第七舰队旗舰"蓝岭号"正停泊香港；美方希望"蓝岭号"能够继续停靠。</p>
-<p>
-中国官方暂时没有对此事置评。</p>
-<p>
-美国太平洋舰队司令哈里斯（Harry Harris）今年曾表示，中国"明确地在南中国海实施军事化"。而中国方面则认为美军进入南海争议海域"自由巡航"是"挑衅行为"。</p>
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5748884_4,00.jpg" alt="Hongkong Flash-Galerie">
-</div> <p>
-<b>中美关系晴雨表</b></p>
-<p>
-就在今年4月15日，美国国防部长卡特(Ashton Carter)
-<a href="http://dw.com/zh/%E7%BE%8E%E9%98%B2%E9%95%BF%E7%99%BB%E8%88%AA%E6%AF%8D%E6%B8%B8%E5%BC%8B%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7/a-19191153">登上了正在通过南中国海水域的"斯坦尼斯号"航母</a>，再次强调了美方对南海航行自由的关切。而在3月初，
-<a href="http://dw.com/zh/%E7%BE%8E%E6%A0%B8%E5%8A%A8%E5%8A%9B%E8%88%AA%E6%AF%8D%E6%88%98%E6%96%97%E7%BE%A4%E8%BF%9B%E5%85%A5%E5%8D%97%E6%B5%B7/a-19094306">该航母战斗群也曾经驶入南中国海争议海域进行巡航</a>。</p>
-<p>
-殖民地时期，香港一直是各国军舰在东亚地区的重要补给港口，美军舰艇也时常停靠香港。而在香港回归中国之后，根据香港《基本法》规定，事先得到中央人民政府的特别许可后，外国军用船只可以进入香港。而中美双方也在1997年初，达成额外协议，允许美国军舰在香港回归后继续到香港进行维修和补给。</p>
-<p>
-此后，美军舰艇能否停靠香港，也成为了两国关系的晴雨表。2001年，美中两国军机南海相撞事件之后，美国军舰就一度被拒绝停靠香港。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
