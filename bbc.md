@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bitcoins_inventor" target="bbc-mirror">比特币发明者克雷格·赖特公开自己身份</a>
+</h2>
+<p>澳大利亚企业家克雷格·赖特公开承认自己是网络虚拟货币彼特币的创始人“中本聪”。此举结束了数年来大家对到底是谁发明了比特币的揣测。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hk_mingpao_protest" target="bbc-mirror">香港团体集会抗议《明报》解雇编辑</a>
 </h2>
 <p>香港新闻团体工会及政界人士在《明报》总部外集会，声援被解雇的执行总编姜国元。示威者高呼“捍卫新闻自由”和“捍卫明报，新闻加油” 的口号。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>南海局势日趋“风高浪急、矛盾丛生”，似乎离解决争端的“初衷”渐行渐远。即便指日可待的裁决结果如“众”所愿，也无助于争端的缓解，反而成为一场没有赢家的争斗。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hangout_taiwan_china_telecom_fraud" target="bbc-mirror">视频讨论预告：台湾电信诈骗案嫌犯由中国审理是否“合理”？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_berrigan_death" target="bbc-mirror">美国知名反越战人士贝利根神父辞世</a>
 </h2>
 <p>丹尼尔·贝利根在纽约逝世，享年94岁。他1960年代的一次大胆抗议活动成为美国一波反战抗议的导火索。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
-</h2>
-<p>由剑桥公爵夫人拍摄的夏洛特公主照片周日发布，庆祝公主一周岁生日。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
