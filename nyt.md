@@ -110,7 +110,7 @@
 </h2>
 <p>俄罗斯充分看重北极的战略意义，而且积极行动增强俄军在北方的部署。避免北极成为俄罗斯与北约冲突的战场，这需要美国作出冷静决策。                James Hill for The New York Times                俄罗斯摩尔曼斯克展示的军事装备。                                    James Hill for The New York Times                    摩尔曼斯克港的核动力破冰船。                    汉堡——在俄罗斯北极城市摩尔曼斯克四处探访那里的冰天雪地的时候，很快...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160429/c29syria/" target="nyt-mirror">叙利亚战况升级，阿勒颇医院遭轰炸</a>
 </h2>

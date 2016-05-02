@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_britain_tipping_service_charge" target="bbc-mirror">到底小费应该给谁？英国各界展开大讨论</a>
+</h2>
+<p>英国某些餐馆被指经常扣下顾客留给侍应生的小费后，各界开始讨论是否应该立法使小费制度更加透明公正。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_thailand_japan_mekong" target="bbc-mirror">日本外相宣布注巨资促进湄公河地区发展</a>
 </h2>
 <p>正在泰国访问的日本外相岸田文雄说，未来三年，日本将在湄公河地区注资70亿美元促进当地的发展。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_germany_afd_islam" target="bbc-mirror">德国右翼政党AfD采取明确反伊斯兰政策</a>
 </h2>
 <p>这个政党在斯图加特举行的一次党代表大会上形容伊斯兰教“不属于德国”，主张禁止清真寺发出祈祷呼唤，并取缔全遮面面纱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_malia_havard" target="bbc-mirror">白宫：奥巴马长女2017年入读哈佛</a>
-</h2>
-<p>美国“第一千金“、奥巴马的长女玛利亚（Malia Obama）将于2017年秋进入哈佛大学读书。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

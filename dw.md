@@ -116,7 +116,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgLA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：马克思主义与普世价值无正面冲突</a>
 </h2>
@@ -207,7 +207,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgJI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：选项党得势是各传统政党咎由自取</a>
 </h2>
