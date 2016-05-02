@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_us_cruise_ship_cuba" target="bbc-mirror">半世纪来美国邮轮首次重启古巴之旅</a>
+</h2>
+<p>一艘美国邮轮星期日（5月1日）从迈阿密启程前往古巴。这是古巴和美国关系恶化近半个世纪以来，美国邮轮首次重启古巴之旅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_pamana_canal_taiwan_china" target="bbc-mirror">巴拿马前外长：不预期两岸领导人出席运河拓宽竣工仪式</a>
 </h2>
 <p>国际水道巴拿马运河扩建工程即将竣工，巴拿马已向台海两岸领导人发出正式邀请。北京保持异常缄默而台北观望之际，巴拿马卸任外交部长预期两岸在目前妥协氛围下，将不会出席该仪式。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_derailment_chemical" target="bbc-mirror">华盛顿列车出轨导致有毒化学物质泄漏</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>这个政党在斯图加特举行的一次党代表大会上形容伊斯兰教“不属于德国”，主张禁止清真寺发出祈祷呼唤，并取缔全遮面面纱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_us_malia_havard" target="bbc-mirror">白宫：奥巴马长女2017年入读哈佛</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>丹尼尔·贝利根在纽约逝世，享年94岁。他1960年代的一次大胆抗议活动成为美国一波反战抗议的导火索。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160501_princess_charlotte_birthday" target="bbc-mirror">夏洛特公主周岁前夕英国王室公布新照片</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160501_iraq_parliament_portest" target="bbc-mirror">伊拉克什叶派占领议会　总理称安全“受控”</a>
 </h2>
 <p>什叶派穆斯林活动人士冲击伊拉克议会造成一天的混乱之后，伊拉克总理海德尔·阿巴迪（Haider al-Abadi）表示，巴格达的安全状况已受到控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160501_china_economy_pmi" target="bbc-mirror">中国4月份制造业PMI守住临界点但仍逊预期</a>
-</h2>
-<p>中国公布4月份制造业采购经理指数（PMI）为50.1，虽然连续两个月守在枯荣线以上，但仍低于市场预期。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
