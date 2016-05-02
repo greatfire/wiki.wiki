@@ -39,7 +39,7 @@
 </h2>
 <p>度旁遮普邦一名男学童持一把手枪自拍时意外走火，子弹打中头部，现在这名男孩已经死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bin_laden_legacy" target="bbc-mirror">本拉登毙命5周年 恐怖主义阴影不散</a>
 </h2>
