@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160503_press_review_baidu" target="bbc-mirror">英媒：魏则西事件发酵 中国调查百度</a>
+</h2>
+<p>《卫报》网络版报道了中国热点新闻魏则西事件； 《金融时报》报道中国为应对南海问题的外交公关战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_hsbc_results" target="bbc-mirror">汇丰银行一季度财报：盈利同比急跌14%</a>
 </h2>
 <p>跨国金融巨头汇丰银行（HSBC）称，受金融市场“极度波动”拖累，集团2016年一季度盈利急跌14%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_reckitt_benckise_korea" target="bbc-mirror">利洁时承认加湿器杀菌剂导致韩国人丧生</a>
 </h2>
 <p>英国利洁时公司首次承认出售了导致一些韩国人死亡的加湿器杀菌剂。韩国分公司主管阿托尔·萨夫达尔道歉时受到愤怒的受害者家属的攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_zika_virus_more_dangerous" target="bbc-mirror">“寨卡病毒可能比原先所想的更危险”</a>
-</h2>
-<p>巴西的科学家说，他们认为蚊虫所传染的寨卡病毒可能比以前所想像的还要危险许多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Igx4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英超现代童话           莱斯特首次夺冠</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）卫冕冠军切尔西在英超本周一与托特纳姆热刺队赛事中打成平手，使本无甚名气的莱斯特城市队提前两轮称冠，这是该队破天荒首次登上英超王座，被公认为奇迹一桩，再次证明，足球场上什么事都可能发生，悬念无限，因而魅力无穷。</p>
+<p>
+莱斯特队上周日与保持英超夺冠次数最多纪录的曼切斯特队战平，随着切尔西与热刺队的战事结束，无论在剩下的两轮比赛中出现何种情况，根据积分，此前已居首位的莱斯队的王座地位都将无法撼动-目前排名第二的托特纳姆热刺队落后7分。</p>
+<p>
+<b>主帅不失为孝子</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19231350/19230833" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19230833_404,00.jpg" alt="English Premier League Leicester City Sieg" title="蓝衣军从胜利走向胜利"></a>
+<p>蓝衣军从胜利走向胜利</p>
+</div>
+<p>有意思的是，这一足球奇迹之父-主教练克劳迪欧·拉涅里（Claudio Ranieri）本人却并没能在第一时间就获得这个足以轰动整个足球世界的捷报。他当时是在万米高空。此前，这位64岁的意大利人决定去罗马同母亲共进午餐，而不是呆在莱斯特，等待比赛结果。把莱斯特从降级候选队变成冠军队的拉涅里告知，他母亲雷娜塔年届96，自己已答应和妈妈一起吃饭，"托特纳姆热刺队比赛时我在空中，可能是最后一个才知道比赛结果的"。拉涅里甘愿用一次短旅程冒错过这个恐怕是英国足球史上迄今最奇异童话篇章的风险。他指出，待他回来后还有的是机会欢庆，"重要的不是夺冠的那一刻，而是夺冠这件事情"，"所以，竞争者托特纳姆是在周一或是以后失利，无伤大雅"。</p>
+<p>
+当然，即使从经济角度看，拉涅里也有足够理由欢庆。据报道，根据他本人在赛季前与俱乐部签约时提出的要求，若本队夺冠，他将获得500万英镑奖金，这可是他150万镑主帅年薪的3倍以上！</p>
+<p>
+<b>世事无常</b></p>
+<p>
+莱斯特摘得桂冠还可以让至少12位"赌民"称幸。据称，这些人在赛季开始前以1：5000的赔率买下莱斯特赌票。这一赌注下得如何成功，如今自不待言。全球最大的体育赌彩公司立博（Labrokes）周一不得不支付迄今最大一笔约值3800万美元的赌金。</p>
+<p>
+不过，有消息说，正如世上从来不缺倒霉蛋一样，铁杆球迷中也有大不走运的。据报道，有一莱斯特球迷，20年来矢志不移购买本球队赌票，一般都注资20英镑，从未拉下一赛季，唯独本赛季，忙于搬家，错过买票，从而丢掉10万镑。</p>
+<p>
+要说倒霉，也可算上在同一天在世界台球冠军赛上折桂的莱斯特人塞尔比（Mark Selby）。就在莱斯特队夺冠消息传出后数分钟，塞尔比捧得世界台球冠军桂冠。然而，这一消息完全湮没在莱斯特足球队的夺冠大新闻的海洋里。不过，塞尔比倒不失君子风度，推文道，"成为英超冠军是一桩无与伦比的成就，我要向克劳迪欧和所有球员们由衷致贺"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19231350/19228104" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19228104_404,00.jpg" alt="England Fußball Manchester United vs. Leicester City" title="莱斯特队球星摩根（Wes Morgan ）"></a>
+<p>莱斯特队球星摩根（Wes Morgan ）</p>
+</div> <p>
+莱斯特将在本周六的最后一场对埃弗顿队（Everton）的赛事结束后高高捧起英超冠军杯。</p>
+<p>
+<b>反响</b></p>
+<p>
+莱斯特惊天夺冠消息传出，英伦三岛轰动。球迷们如何癫狂、彻夜狂欢、各媒体如何大篇幅报道自不待言，球界、政界大佬也抢先在社交网站表态，犹如生怕错过祝贺机会，给自己带来不利。各种反应的主调是：年经费仅8000万美元的一支球队竟能在英超称雄，不是奇迹，还是什么？（须知，那些顶级球队动辄一掷数千万，购买某一大牌球星。赚钱有方的利物浦队（Liverpool）上个赛季仅电视传播费收入便超过1亿欧元）。</p>
+<p>
+前莱斯特球员、英足传奇人物莱因克尔推文道：莱斯特夺得英超冠军是我一生中最大的体育震撼，而这一奇迹只有我曾属于它的这个球队才会有。</p>
+<p>
+英国首相卡梅伦也向莱斯特表达了祝贺。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Igq1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意在北京？   日本同意租军机给菲律宾</a>
 </h2>
 <p>
@@ -732,58 +784,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ifzx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国制造业增长速度放慢</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国工业生产在今年4月份出人意料地放慢了增长速度。据路透社报道，中国官方统计的采购经理人指数（PMI）4月份降到50.1，略低于上个月的50.2。该指数50点是标志增长的最低界限，如果低于50点就说明工业生产陷入萎缩。这一数据使得人们对于这个全球第二大经济体的工业复苏是否具有持续性动力产生更多的怀疑。此前接受路透社问卷调查的分析人士曾经预测，4月份PMI指数有望升至50.4。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%89%E6%9C%88%E4%BB%BD%E5%87%BA%E5%8F%A3%E5%A2%9E%E5%B9%85%E8%BF%9C%E8%B6%85%E9%A2%84%E6%9C%9F/a-19183577" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国三月份出口增幅远超预期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国海关最新公布的3月份中国经济出口贸易额大幅增长，超出外界预期。分析人士指出，虽然季节性因素和政府的政策性助推起到了决定性作用，但短期内中国经济回暖的迹象已经明显。 (13.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9Apmi%E9%AB%98%E4%BA%8E%E9%A2%84%E6%9C%9F-%E4%B8%93%E5%AE%B6%E5%8B%BF%E8%BF%87%E5%BA%A6%E8%A7%A3%E8%AF%BB/a-19157663" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业PMI高于预期 专家：勿过度解读</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年3月份中国制造业采购经理指数（PMI）出人预料地上升到高于50的荣枯分界线。有分析人士认为，刺激政策实施逾一年，可能终于显现出一些成效，但预测复苏言之过早，中国的经济仍需要政府和央行的更多扶持。 (01.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E5%8F%91%E8%A1%8C%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9%E6%8B%96%E7%B4%AF%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/a-19152426" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚发行：产能过剩拖累中国经济</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三，亚洲发展银行下调了对中国经济增长的预估。这已是这家银行第三次下调对2016年中国经济的预估值。 (30.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>德国商业银行（Commerzbank）驻新加坡的新兴市场高级经济分析师认为，这一最新公布的数据"有些令人失望"，但是他也指出："从某种程度上讲，这也意味着近来对中国经济复苏的热情有些超出实际，而且3月份统计数据所显示出的积极增长只是昙花一现。"</p>
-<p>
-工厂继续大幅缩减成品库存，而由于最近钢铁等原材料价格的上涨，工业企业的原材料库存似乎也在减少。此外，工业领域仍在继续裁员，削减就业岗位的速度比3月份有所增加。在统计中尤其重视大型国企的官方采购经理人指数显示，从一年半以来工业企业就已经开始裁员。</p>
-<p>
-在3月统计数据公布之后，业界人士认为，中国工业生产的下滑应该已经到达谷底，有望开始回升。但是在4月份的最新数据出来之后，分析人士担心，这种所谓的复苏信号也许是企业和地方政府增加负债所造成的假象。而房地产市场的回温也导致水泥、钢铁和玻璃等材料的需求量攀升。随着最近原料价格的回升，一些企业的流动资金增加，他们可以利用这些资金偿还一部分债务。</p>
-<p>
-服务业继续保持稳定，尽管在4月份的增长幅度有所减弱。官方统计的第三产业采购经理人指数4月份为53.3，比3月份53.8的水平相比有所下降。中国政府致力于将经济发展的主要动力从出口转向服务业和消费。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
