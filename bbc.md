@@ -27,7 +27,7 @@
 </h2>
 <p>据消息人士对BBC表示，欧盟将从星期三（5月4日）开始有条件批准对土耳其公民入境实施免签政策。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛塞尔比夺冠　丁俊晖屈居亚军</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>意大利内政部长安杰利诺·阿尔法诺在两国联合召开的新闻发布会上表示，这次罕见的“联合行动”旨在让中国游客感受到更加安全。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_germany_airport_poison" target="bbc-mirror">德国警方调查揭露腐败工程师遭投毒指称</a>
 </h2>
