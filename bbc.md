@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_spain_king_election" target="bbc-mirror">西班牙国王下令解散国会重新举行大选</a>
+</h2>
+<p>西班牙国王费利佩六世签署了诏令，为解决四个主要政党之间僵持不下的政治困局而解散该国的议会。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_64_miao_release" target="bbc-mirror">六四最后“刑事犯”苗德顺10月将获释</a>
+</h2>
+<p>在美国的人权组织“对话基金会”称，因参与六四抗议被监禁近28载的苗德顺将10月获释。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_taiwan_china_entertainer_luhan_visa" target="bbc-mirror">台湾移民署禁止中国艺人鹿晗入境两年</a>
 </h2>
 <p>台湾移民主管单位确定中国艺人鹿晗在台活动“不符合”申请入境目的，限令他十天之内出境、并列管两年不能申请到台湾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_eu_turkey_visa" target="bbc-mirror">欧盟将有条件批准土耳其人免签前往申根区</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160503_coc_cancer_drug" target="bbc-mirror">大家谈中国：先救癌患者生命 再谈科技创新</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_migrant_crisis_eu_turkey_visa-free" target="bbc-mirror">移民危机：欧盟“将对土耳其实行免签”</a>
 </h2>
 <p>据消息人士对BBC表示，欧盟将从星期三（5月4日）开始有条件批准对土耳其公民入境实施免签政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛塞尔比夺冠　丁俊晖屈居亚军</a>
-</h2>
-<p>世界排名第一，莱斯特城老乡塞尔比在斯诺克世锦赛以局数18比14二度封王，中国的丁俊晖无缘创造历史。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160502_leicester_city_premier_league" target="bbc-mirror">莱斯特城创造历史 提前两轮英超夺冠</a>
-</h2>
-<p>这也是该俱乐部历史上首次获得顶级联赛的冠军奖杯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
