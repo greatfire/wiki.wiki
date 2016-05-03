@@ -57,7 +57,7 @@
 </h2>
 <p>在美国的人权组织“对话基金会”称，因参与六四抗议被监禁近28载的苗德顺将10月获释。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_nkorea_rupert_wingfield_hayes" target="bbc-mirror">访朝特稿：不爱说话的朝鲜陪同官员</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>《卫报》网络版报道了中国热点新闻魏则西事件； 《金融时报》报道中国为应对南海问题的外交公关战。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
