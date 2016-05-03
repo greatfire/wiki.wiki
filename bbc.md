@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_hongkong_mainland_tourists_change" target="bbc-mirror">内地客不再青睐购物团  13年香港自由行走入瓶颈期</a>
+</h2>
+<p>虽然今年“五一”假期入境香港的内地游客出现较大幅度增长，但以购物游、低价团为特色的香港传统旅游产品仍在不断萎缩。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员向中国游客索小费引冲突</a>
 </h2>
 <p>中国传媒报道，越南芽庄机场周一晚上因边检人员向中国游客索取小费，而引起冲突。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_britain_tipping_service_charge" target="bbc-mirror">到底小费应该给谁？英国各界展开大讨论</a>
 </h2>
 <p>英国某些餐馆被指经常扣下顾客留给侍应生的小费后，各界开始讨论是否应该立法使小费制度更加透明公正。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_thailand_japan_mekong" target="bbc-mirror">日本外相宣布注巨资促进湄公河地区发展</a>
-</h2>
-<p>正在泰国访问的日本外相岸田文雄说，未来三年，日本将在湄公河地区注资70亿美元促进当地的发展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
