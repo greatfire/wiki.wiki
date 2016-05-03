@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_taiwan_china_entertainer_luhan_visa" target="bbc-mirror">台湾移民署禁止中国艺人鹿晗入境两年</a>
+</h2>
+<p>台湾移民主管单位确定中国艺人鹿晗在台活动“不符合”申请入境目的，限令他十天之内出境、并列管两年不能申请到台湾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_eu_turkey_visa" target="bbc-mirror">欧盟将有条件批准土耳其人免签前往申根区</a>
 </h2>
 <p>据消息人士对BBC表示，欧盟将从周三开始有条件批准对土耳其公民入境实施免签政策。但欧盟外交官表示，土耳其目前仅满足了约一半的条件。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160503_coc_cancer_drug" target="bbc-mirror">大家谈中国：先救癌患者生命 再谈科技创新</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">美国国务卿克里：叙利亚冲突“很多方面已经失控”</a>
 </h2>
 <p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_wha_china_invitation" target="bbc-mirror">台湾官方尚未收到世卫组织邀请函 或将旁听</a>
-</h2>
-<p>面对是否受到“中方压力”的质疑，台湾官方表示“过去也有迟收状况。若最后无法报名，将会有‘旁听’备案”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
