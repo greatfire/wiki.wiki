@@ -39,13 +39,13 @@
 </h2>
 <p>当知识创造的财富绝大多数流向了1%的富裕阶级，挤压的不仅仅是普通人的生存空间，还有整个社会本就奢侈的向上流动的机会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_apple_cook_china_forecast" target="bbc-mirror">苹果八连跌 库克重申“看好”中国中产</a>
 </h2>
 <p>苹果股价八连跌，市值损失800亿美元。总裁库克重申看好中国，认为股价波动是反应过激。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_hk_passenger_theft" target="bbc-mirror">飞香港途中一旅客遭窃 名表现金不翼而飞</a>
 </h2>
