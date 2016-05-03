@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_indonesia_sexdoll" target="bbc-mirror">印尼警方没收被人误作“天使”的性玩具</a>
+</h2>
+<p>印尼一个偏远的村庄的渔民捡到一个充气娃娃性玩具，误以为是“天使”，警方调查后将其没收。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160503_china_media_mornitoring" target="bbc-mirror">世界新闻自由日中国呼吁更严控媒体</a>
 </h2>
 <p>5月3日是世界新闻自由日，中国媒体告诫新闻机构需要更仔细审核其内容，避免丧失人民的信任和尊重。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>近日魏则西和百度推广事件成为举国议论的热门话题，关于互联网引擎操纵搜索结果的争议不独百度有。世界搜索巨头谷歌主宰市场也引起不少人担忧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_spain_king_election" target="bbc-mirror">西班牙国王下令解散国会重新举行大选</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>大学生魏则西去世消息，引起舆论对“莆田系”游医、武警北京总队第二医院以及百度推广服务的关注，事件不断发酵，在中国引起新一轮诚信危机。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_leicester_fivethings" target="bbc-mirror">英超黑马莱斯特：你可能不知道的5件事</a>
 </h2>
@@ -111,13 +117,13 @@
 </h2>
 <p>当知识创造的财富绝大多数流向了1%的富裕阶级，挤压的不仅仅是普通人的生存空间，还有整个社会本就奢侈的向上流动的机会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_apple_cook_china_forecast" target="bbc-mirror">苹果八连跌 库克重申“看好”中国中产</a>
 </h2>
 <p>苹果股价八连跌，市值损失800亿美元。总裁库克重申看好中国，认为股价波动是反应过激。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_ana_weizexi_responsibility" target="bbc-mirror">观察：魏则西之死 怪谁？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_ana_weizexi_responsibility" target="bbc-mirror">观察：魏泽西之死 怪谁？</a>
 </h2>
 <p>一个身患罕见绝症、迄今没有已知的有效疗法的中国年轻病人死了，为什么激起全国人如此的愤怒？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_hk_passenger_theft" target="bbc-mirror">飞香港途中一旅客遭窃 名表现金不翼而飞</a>
-</h2>
-<p>在搭乘阿联酋航空公司的航班从杜拜飞往香港的途中，一名土耳其男子发现存放在机舱里的手提行李包中的名表和现金不翼而飞。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
