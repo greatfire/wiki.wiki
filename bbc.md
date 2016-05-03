@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_hsbc_results" target="bbc-mirror">汇丰银行一季度财报：盈利同比急跌14%</a>
+</h2>
+<p>跨国金融巨头汇丰银行（HSBC）称，受金融市场“极度波动”拖累，集团2016年一季度盈利急跌14%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_hongkong_mainland_tourists_change" target="bbc-mirror">内地客不再青睐购物团  13年香港自由行走入瓶颈期</a>
 </h2>
 <p>虽然今年“五一”假期入境香港的内地游客出现较大幅度增长，但以购物游、低价团为特色的香港传统旅游产品仍在不断萎缩。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>中国传媒报道，越南芽庄机场周一晚上因边检人员向中国游客索取小费，而引起冲突。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员“向中国游客索小费”引冲突</a>
 </h2>
 <p>中国传媒报道，越南芽庄机场周一晚上因边检人员向中国游客索取小费，而引起冲突。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_social_media_baidu_hospital" target="bbc-mirror">新闻观察：“魏则西事件”背后的网友力量</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_zika_virus_more_dangerous" target="bbc-mirror">“寨卡病毒可能比原先所想的更危险”</a>
 </h2>
 <p>巴西的科学家说，他们认为蚊虫所传染的寨卡病毒可能比以前所想像的还要危险许多。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_britain_tipping_service_charge" target="bbc-mirror">到底小费应该给谁？英国各界展开大讨论</a>
-</h2>
-<p>英国某些餐馆被指经常扣下顾客留给侍应生的小费后，各界开始讨论是否应该立法使小费制度更加透明公正。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
