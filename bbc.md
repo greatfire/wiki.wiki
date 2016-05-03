@@ -39,7 +39,7 @@
 </h2>
 <p>西班牙国王费利佩六世签署了诏令，为解决四个主要政党之间僵持不下的政治困局而解散该国的议会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_greatest_sport_story" target="bbc-mirror">比一比：莱斯特与运动史的其它奇迹</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC记者傅东飞陪同三位诺贝尔奖得主和列支敦士登阿尔弗莱德王子访问朝鲜，一路遇到当地的各种人物，逐渐揭开朝鲜的神秘面纱。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_taiwan_china_entertainer_luhan_visa" target="bbc-mirror">台湾移民署禁止中国艺人鹿晗入境两年</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>莱斯特城终于拿到了英超冠军，创造了历史。不过你是否了解与这支球队发展有关的5件事呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_taiwan_death_inmate_release" target="bbc-mirror">台湾死刑犯郑性泽被拘14年后暂时获释</a>
 </h2>
