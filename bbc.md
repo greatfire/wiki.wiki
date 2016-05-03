@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160503_coc_cancer_drug" target="bbc-mirror">大家谈中国：先救癌患者生命 再谈科技创新</a>
+</h2>
+<p>当知识创造的财富绝大多数流向了1%的富裕阶级，挤压的不仅仅是普通人的生存空间，还有整个社会本就奢侈的向上流动的机会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_hk_passenger_theft" target="bbc-mirror">飞香港途中一旅客遭窃 名表现金不翼而飞</a>
 </h2>
 <p>在搭乘阿联酋航空公司的航班从杜拜飞往香港的途中，一名土耳其男子发现存放在机舱里的手提行李包中的名表和现金不翼而飞。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>随着“魏则西事件”的进一步发酵，中国国家网信办的联合调查组调查百度，百度在纳斯达的股价下跌7.92%。而这些新进展，不得不给中国的网友记上一功。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_migrant_crisis_eu_turkey_visa-free" target="bbc-mirror">移民危机：欧盟“将对土耳其实行免签”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_australia_wild_horses" target="bbc-mirror">保护环境 澳洲拟处死数千野马引发抗议</a>
 </h2>
 <p>专家认为野马破坏了当地脆弱的生态系统，对原生的野生生物造成破坏，但保护野马活动人士声称野马是澳大利亚文化的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
-</h2>
-<p>度旁遮普邦一名男学童持一把手枪自拍时意外走火，子弹打中头部，现在这名男孩已经死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
