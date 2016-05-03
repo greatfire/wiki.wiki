@@ -39,7 +39,7 @@
 </h2>
 <p>面对是否受到“中方压力”的质疑，台湾官方表示“过去也有迟收状况。若最后无法报名，将会有‘旁听’备案”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_tourists_italy_police_cooperation" target="bbc-mirror">中国游客纷至 中意警方将展开“联合执法”</a>
 </h2>
