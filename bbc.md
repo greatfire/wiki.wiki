@@ -45,7 +45,7 @@
 </h2>
 <p>意大利内政部长安杰利诺·阿尔法诺在两国联合召开的新闻发布会上表示，这次罕见的“联合行动”旨在让中国游客感受到更加安全。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_germany_airport_poison" target="bbc-mirror">德国警方调查揭露腐败工程师遭投毒指称</a>
 </h2>
