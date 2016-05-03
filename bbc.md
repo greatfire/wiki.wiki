@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_leicester_fivethings" target="bbc-mirror">英超黑马莱斯特：你可能不知道的5件事</a>
+</h2>
+<p>莱斯特城终于拿到了英超冠军，创造了历史。不过你是否了解与这支球队发展有关的5件事呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_taiwan_death_inmate_release" target="bbc-mirror">台湾死刑犯郑性泽被拘14年后暂时获释</a>
 </h2>
 <p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_china_entertainer_luhan" target="bbc-mirror">中国艺人鹿晗被爆在台涉嫌非法打工</a>
 </h2>
 <p>根据报道，在台湾录制《我去上学啦！》实景秀的中国艺人鹿晗，涉嫌在台湾非法打工，将被台湾移民局约谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_australia_wild_horses" target="bbc-mirror">保护环境 澳洲拟处死数千野马引发抗议</a>
-</h2>
-<p>专家认为野马破坏了当地脆弱的生态系统，对原生的野生生物造成破坏，但保护野马活动人士声称野马是澳大利亚文化的一部分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
