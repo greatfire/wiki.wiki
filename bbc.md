@@ -69,7 +69,7 @@
 </h2>
 <p>台湾移民主管单位确定中国艺人鹿晗在台活动“不符合”申请入境目的，限令他十天之内出境、并列管两年不能申请到台湾。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_eu_turkey_visa" target="bbc-mirror">欧盟将有条件批准土耳其人免签前往申根区</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160503_coc_cancer_drug" target="bbc-mirror">大家谈中国：先救癌患者生命 再谈科技创新</a>
 </h2>
