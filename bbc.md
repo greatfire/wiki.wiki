@@ -63,7 +63,7 @@
 </h2>
 <p>专家认为野马破坏了当地脆弱的生态系统，对原生的野生生物造成破坏，但保护野马活动人士声称野马是澳大利亚文化的一部分。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
 </h2>
