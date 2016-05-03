@@ -21,7 +21,13 @@
 </h2>
 <p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_hk_passenger_theft" target="bbc-mirror">飞香港途中一旅客遭窃 名表现金不翼而飞</a>
+</h2>
+<p>在搭乘阿联酋航空公司的航班从杜拜飞往香港的途中，一名土耳其男子发现存放在机舱里的手提行李包中的名表和现金不翼而飞。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160503_fooc_nuclear_chernobyl" target="bbc-mirror">记者来鸿：灾难阴魂未散为何又搞核电？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
 </h2>
 <p>度旁遮普邦一名男学童持一把手枪自拍时意外走火，子弹打中头部，现在这名男孩已经死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bin_laden_legacy" target="bbc-mirror">本拉登毙命5周年 恐怖主义阴影不散</a>
-</h2>
-<p>5年前，本·拉登这个“世界上头号通缉犯”在巴基斯坦一座别墅中被美国海军突击队击毙。但是当今世界仍受恐怖主义威胁，而且还出现一些新特点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
