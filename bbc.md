@@ -57,7 +57,7 @@
 </h2>
 <p>根据报道，在台湾录制《我去上学啦！》实景秀的中国艺人鹿晗，涉嫌在台湾非法打工，将被台湾移民局约谈。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_australia_wild_horses" target="bbc-mirror">保护环境 澳洲拟处死数千野马引发抗议</a>
 </h2>
