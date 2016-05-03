@@ -21,7 +21,7 @@
 </h2>
 <p>5月3日是世界新闻自由日，中国媒体告诫新闻机构需要更仔细审核其内容，避免丧失人民的信任和尊重。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>近日魏则西和百度推广事件成为举国议论的热门话题，关于互联网引擎操纵搜索结果的争议不独百度有。世界搜索巨头谷歌主宰市场也引起不少人担忧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_spain_king_election" target="bbc-mirror">西班牙国王下令解散国会重新举行大选</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>大学生魏则西去世消息，引起舆论对“莆田系”游医、武警北京总队第二医院以及百度推广服务的关注，事件不断发酵，在中国引起新一轮诚信危机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_leicester_fivethings" target="bbc-mirror">英超黑马莱斯特：你可能不知道的5件事</a>
 </h2>
