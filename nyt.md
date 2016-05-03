@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160503/t03metgala/" target="nyt-mirror">2016 Met Gala：科技时代的时尚</a>
+</h2>
+<p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinanavy/" target="nyt-mirror">中国拒绝美国海军舰队进入香港港口</a>
 </h2>
 <p>中美在南海地区的对抗日益紧张。美国国防部长卡特两周前曾搭乘“斯坦尼斯”号航母前往南海视察，他批评中国的南海主张，并表示将与盟国在该地区合作。华盛顿——五角大楼官员上周五表示，中国政府周四拒绝让一支美国海军舰队进入香港港口。这是中美之间矛盾升级的最新表现。中国拒绝让“约翰·C·斯坦尼斯”号航空母舰(John C. Stennis)及其他几艘同行船只进港，这种情况比较少见。此前两周，“斯坦尼斯”号曾载美国国防部长阿什顿·B·卡特(Ashton B. Carter)前往南海视察。在那里，美国正就在它看来有些过多的中国领海主张发起挑战。访问期间，卡特对中国发出批评，并表示美国将在这一地区与盟国展开合作...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/t29colombia/" target="nyt-mirror">迷失在哥伦比亚丛林的叛军少女战士</a>
 </h2>
 <p>哥伦比亚政府与游击队的战争已经持续了半个世纪，无数儿童被诱拐、被迫成为游击队战士。梅里达被掳走时才9岁，当她16岁离开丛林时，她已经难以适应和平和家庭生活。                Juan Arredondo for The New York Times                梅里达在探望表姐的坟墓。表姐跟她一样，在很年轻的时候被诱拐作为哥伦比亚的游击队战士。                梅里达(Mélida)在外面玩耍的时候，被游击队员用吃的诱拐走了。那年她才9岁。接下来的七年里，她被叛军扣押，被迫成了儿童兵。家人觉得她已经在战场上死了。然而16岁的梅里达突然带着手枪和手榴...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29china/" target="nyt-mirror">中国立法授权公安部门管理境外NGO</a>
-</h2>
-<p>周四通过的《境外NGO管理法》要求外国非政府组织必须在公安部门注册，并必须有一个中国合作方。未获官方批准的机构将不得不撤出中国。                Elizabeth Dalziel/Associated Press                2009年，绿色和平在北京举办的关于气候变化的活动。                                    Pool photo by Iori Sagisawa                    在习近平的掌权之下，中国对外国NGO组织的疑虑日益增长。                    北京——周四，中国在习近平...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
