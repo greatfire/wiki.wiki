@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160503_hkreview_hk_shopping_may_day" target="bbc-mirror">香港观察：黄金周启示--香港旅游业何去何从？</a>
+</h2>
+<p>黄金周刚过去，香港的旅游业是进入寒冬，还是是时候要转型了？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160503_vid_nkorea_mayday_fun" target="bbc-mirror">视频：在神秘国度朝鲜欢度五一节</a>
 </h2>
 <p>BBC记者傅东飞及其一行被罕见的允许对世界上最封闭的国度朝鲜进行几天的访问。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160503_press_review_baidu" target="bbc-mirror">英媒：魏则西事件发酵 中国调查百度</a>
 </h2>
 <p>《卫报》网络版报道了中国热点新闻魏则西事件； 《金融时报》报道中国为应对南海问题的外交公关战。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_hsbc_results" target="bbc-mirror">汇丰银行一季度财报：盈利同比急跌14%</a>
-</h2>
-<p>跨国金融巨头汇丰银行（HSBC）称，受金融市场“极度波动”拖累，集团2016年一季度盈利急跌14%。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
