@@ -75,7 +75,7 @@
 </h2>
 <p>据消息人士对BBC表示，欧盟将从周三开始有条件批准对土耳其公民入境实施免签政策。但欧盟外交官表示，土耳其目前仅满足了约一半的条件。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_weizexi_hospital_investigation" target="bbc-mirror">魏则西事件：中国当局调查涉案武警医院</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在搭乘阿联酋航空公司的航班从杜拜飞往香港的途中，一名土耳其男子发现存放在机舱里的手提行李包中的名表和现金不翼而飞。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160503_fooc_nuclear_chernobyl" target="bbc-mirror">记者来鸿：灾难阴魂未散为何又搞核电？</a>
 </h2>
