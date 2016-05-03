@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160503/t03cao/" target="nyt-mirror">把文革写进童话的曹文轩：人性价值观永不过时</a>
+</h2>
+<p>文革是曹文轩许多故事的背景，他说儿童文学首先应该为人性和正确的道德观打好基础，所以讲述那个年代的成长经历至关重要。“那么多令人心碎的故事，你怎么能避而不写？”                Gilles Sabrie for The New York Times                作家曹文轩在北京的家中。                                                        曹文轩的《山羊不吃天堂草》。                                        China Children's Press & Public...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160503/t03malia/" target="nyt-mirror">奥巴马长女马莉娅“间隔年”后上哈佛</a>
 </h2>
 <p>马莉娅此前的择校动向引发各方猜测，最终她选择了双亲的母校哈佛大学，成为该校大批总统子女学生中的一员。她将入学时间推迟到明年奥巴马卸任后，先度过一个“间隔年”。                Doug Mills/The New York Times                奥巴马夫妇及女儿马莉娅（左）和萨莎1月在白宫外。马莉娅选择就读哈佛大学，不过入学时间是2017年秋季，此前会度过一个“间隔年”。                                    Charlie Mahoney for The New York Times                    马莉...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160429/c29women/" target="nyt-mirror">希拉里打“女人牌”，特朗普出险棋招</a>
 </h2>
 <p>特朗普谴责希拉里·克林顿“打女人牌”，意在利用和强化男性选民乃至白人女性对她的反感。但考虑到特朗普已经得罪了太多女性，这个竞选策略也有风险。                Eric Thayer for The New York Times                特朗普周四在印第安纳州。有人指责他仇视女性，说他因为克林顿是女人而对其展开攻击。                                    Chang W. Lee/The New York Times                    民主党人认为这种战术只会激起克林顿的支持者更大的热情，就像在其4月19日的...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160429/c29bittner/" target="nyt-mirror">警惕北极地区的新冷战</a>
-</h2>
-<p>俄罗斯充分看重北极的战略意义，而且积极行动增强俄军在北方的部署。避免北极成为俄罗斯与北约冲突的战场，这需要美国作出冷静决策。                James Hill for The New York Times                俄罗斯摩尔曼斯克展示的军事装备。                                    James Hill for The New York Times                    摩尔曼斯克港的核动力破冰船。                    汉堡——在俄罗斯北极城市摩尔曼斯克四处探访那里的冰天雪地的时候，很快...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
