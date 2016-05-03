@@ -27,7 +27,7 @@
 </h2>
 <p>《卫报》网络版报道了中国热点新闻魏则西事件； 《金融时报》报道中国为应对南海问题的外交公关战。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_hsbc_results" target="bbc-mirror">汇丰银行一季度财报：盈利同比急跌14%</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>据消息人士对BBC表示，欧盟将从星期三（5月4日）开始有条件批准对土耳其公民入境实施免签政策。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛塞尔比夺冠　丁俊晖屈居亚军</a>
 </h2>
