@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_eu_turkey_visa" target="bbc-mirror">欧盟将有条件批准土耳其人免签前往申根区</a>
+</h2>
+<p>据消息人士对BBC表示，欧盟将从周三开始有条件批准对土耳其公民入境实施免签政策。但欧盟外交官表示，土耳其目前仅满足了约一半的条件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_weizexi_hospital_investigation" target="bbc-mirror">魏则西事件：中国当局调查涉案武警医院</a>
 </h2>
 <p>大学生魏则西去世消息，引起舆论对“莆田系”游医、武警北京总队第二医院以及百度推广服务的关注，事件不断发酵，在中国引起新一轮诚信危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_wha_china_invitation" target="bbc-mirror">台湾官方尚未收到世卫组织邀请函 或将旁听</a>
 </h2>
 <p>面对是否受到“中方压力”的质疑，台湾官方表示“过去也有迟收状况。若最后无法报名，将会有‘旁听’备案”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_china_tourists_italy_police_cooperation" target="bbc-mirror">中国游客纷至 中意警方将展开“联合执法”</a>
-</h2>
-<p>意大利内政部长安杰利诺·阿尔法诺在两国联合召开的新闻发布会上表示，这次罕见的“联合行动”旨在让中国游客感受到更加安全。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
