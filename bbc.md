@@ -59,11 +59,17 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_ana_weizexi_responsibility" target="bbc-mirror">观察：魏则西之死 怪谁？</a>
+</h2>
+<p>一个身患罕见绝症、迄今没有已知的有效疗法的中国年轻病人死了，为什么激起全国人如此的愤怒？</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_ana_weizexi_responsibility" target="bbc-mirror">观察：魏泽西之死 怪谁？</a>
 </h2>
 <p>一个身患罕见绝症、迄今没有已知的有效疗法的中国年轻病人死了，为什么激起全国人如此的愤怒？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_hk_passenger_theft" target="bbc-mirror">飞香港途中一旅客遭窃 名表现金不翼而飞</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>切尔诺贝利余毒仍未消尽，当年受灾最严重的国家之一白俄罗斯正在紧锣密鼓修建核电站！人们怎么想的？不怕悲剧重演？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160503_press_review_baidu" target="bbc-mirror">英媒：魏则西事件发酵 中国调查百度</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>虽然今年“五一”假期入境香港的内地游客出现较大幅度增长，但以购物游、低价团为特色的香港传统旅游产品仍在不断萎缩。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员向中国游客索小费引冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160502_leicester_city_premier_league" target="bbc-mirror">莱斯特城创造历史 提前两轮英超夺冠</a>
 </h2>
 <p>这也是该俱乐部历史上首次获得顶级联赛的冠军奖杯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">克里：叙利亚冲突“在很多方面已经失控”</a>
-</h2>
-<p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
