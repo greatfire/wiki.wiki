@@ -45,7 +45,7 @@
 </h2>
 <p>意大利内政部长安杰利诺·阿尔法诺在两国联合召开的新闻发布会上表示，这次罕见的“联合行动”旨在让中国游客感受到更加安全。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_germany_airport_poison" target="bbc-mirror">德国警方调查揭露腐败工程师遭投毒指称</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>5年前，本·拉登这个“世界上头号通缉犯”在巴基斯坦一座别墅中被美国海军突击队击毙。但是当今世界仍受恐怖主义威胁，而且还出现一些新特点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_india_china_navy" target="bbc-mirror">美印商讨反潜作战 应对印度洋中国潜艇</a>
 </h2>
