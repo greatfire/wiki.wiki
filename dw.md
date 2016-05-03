@@ -214,7 +214,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iglp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德、法等欧洲六国欲延长边境检查</a>
 </h2>
@@ -630,7 +630,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五一香港零售业下滑  业界要反省？</a>
 </h2>
@@ -663,7 +663,7 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgEp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TTIP秘密文件曝光</a>
 </h2>
