@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_social_media_baidu_hospital" target="bbc-mirror">新闻观察：“魏则西事件”背后的网友力量</a>
+</h2>
+<p>随着“魏则西事件”的进一步发酵，中国国家网信办的联合调查组调查百度，百度在纳斯达的股价下跌7.92%。而这些新进展，不得不给中国的网友记上一功。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_migrant_crisis_eu_turkey_visa-free" target="bbc-mirror">移民危机：欧盟“将对土耳其实行免签”</a>
 </h2>
 <p>据消息人士对BBC表示，欧盟将从星期三（5月4日）开始有条件批准对土耳其公民入境实施免签政策。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛塞尔比夺冠　丁俊晖屈居亚军</a>
+</h2>
+<p>世界排名第一，莱斯特城老乡塞尔比在斯诺克世锦赛以局数18比14二度封王，中国的丁俊晖无缘创造历史。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160502_leicester_city_premier_league" target="bbc-mirror">莱斯特城创造历史 提前两轮英超夺冠</a>
 </h2>
@@ -33,13 +45,13 @@
 </h2>
 <p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">美国国务卿克里：叙利亚冲突“很多方面已经失控”</a>
 </h2>
 <p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_wha_china_invitation" target="bbc-mirror">台湾官方尚未收到世卫组织邀请函 或将旁听</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hk_mingpao_protest" target="bbc-mirror">香港团体集会抗议《明报》解雇编辑</a>
 </h2>
 <p>香港新闻团体工会及政界人士在《明报》总部外集会，声援被解雇的执行总编姜国元。示威者高呼“捍卫新闻自由”和“捍卫明报，新闻加油” 的口号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160502_coc_civil_servants_job_interview_training" target="bbc-mirror">大家谈中国：面试无需“四面楚歌”</a>
-</h2>
-<p>培训机构给考生带上“面具”的做法，在短时间内将考生演变成一个“伪装者”，忽视了面试对考生内在涵养的提取，甚至是与面试初衷背道而驰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_ren_zhiqiang_party_discipline" target="bbc-mirror">任志强质疑“官媒姓党”被留党察看一年</a>
-</h2>
-<p>被称为“任大炮”的网络名人，著名地产商任志强受到留党察看处分。此前他在网络上批评中国领导人习近平要求党媒姓党引起争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
