@@ -27,7 +27,7 @@
 </h2>
 <p>虽然今年“五一”假期入境香港的内地游客出现较大幅度增长，但以购物游、低价团为特色的香港传统旅游产品仍在不断萎缩。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员向中国游客索小费引冲突</a>
 </h2>

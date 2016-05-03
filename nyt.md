@@ -50,7 +50,7 @@
 </h2>
 <p>奥巴马在任内最后一次白宫记者晚宴上“火力”全开，拿希拉里开涮，尖刻地讽刺了共和党参选人，特别是特朗普。他也拿自己的年龄、肤色和卸任后的生活打趣。                    Zach Gibson/The New York Times                                        华盛顿——周六晚，在每年一次的白宫记者晚宴上，奥巴马总统拿希拉里·克林顿(Hillary Clinton)对年轻人缺乏吸引力开玩笑，说克林顿夫人像是一个不知道怎么用Facebook的长辈亲戚。奥巴马想象希拉里试图使用这个流行社交媒体网站时这样问人，“你收到我的戳一下(poke...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinademolition/" target="nyt-mirror">海口强拆现场殴打妇孺，视频曝光后官员下台</a>
 </h2>
