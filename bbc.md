@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者傅东飞及其一行被罕见的允许对世界上最封闭的国度朝鲜进行几天的访问。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_baidu_google_manipulation" target="bbc-mirror">魏则西事件令百度受质疑，谷歌又如何？</a>
 </h2>
