@@ -21,7 +21,7 @@
 </h2>
 <p>西班牙国王费利佩六世签署了诏令，为解决四个主要政党之间僵持不下的政治困局而解散该国的议会。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_64_miao_release" target="bbc-mirror">六四最后“刑事犯”苗德顺10月将获释</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>随着“魏则西事件”的进一步发酵，中国国家网信办的联合调查组调查百度，百度在纳斯达的股价下跌7.92%。而这些新进展，不得不给中国的网友记上一功。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_migrant_crisis_eu_turkey_visa-free" target="bbc-mirror">移民危机：欧盟“将对土耳其实行免签”</a>
 </h2>
