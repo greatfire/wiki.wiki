@@ -57,7 +57,7 @@
 </h2>
 <p>切尔诺贝利余毒仍未消尽，当年受灾最严重的国家之一白俄罗斯正在紧锣密鼓修建核电站！人们怎么想的？不怕悲剧重演？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160503_press_review_baidu" target="bbc-mirror">英媒：魏则西事件发酵 中国调查百度</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>虽然今年“五一”假期入境香港的内地游客出现较大幅度增长，但以购物游、低价团为特色的香港传统旅游产品仍在不断萎缩。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员向中国游客索小费引冲突</a>
 </h2>
