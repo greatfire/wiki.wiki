@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_taiwan_death_inmate_release" target="bbc-mirror">台湾死刑犯郑性泽被拘14年后暂时获释</a>
+</h2>
+<p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160503_fooc_nuclear_chernobyl" target="bbc-mirror">记者来鸿：灾难阴魂未散为何又搞核电？</a>
 </h2>
 <p>切尔诺贝利余毒仍未消尽，当年受灾最严重的国家之一白俄罗斯正在紧锣密鼓修建核电站！人们怎么想的？不怕悲剧重演？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160503_press_review_baidu" target="bbc-mirror">英媒：魏则西事件发酵 中国调查百度</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>虽然今年“五一”假期入境香港的内地游客出现较大幅度增长，但以购物游、低价团为特色的香港传统旅游产品仍在不断萎缩。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员向中国游客索小费引冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bin_laden_legacy" target="bbc-mirror">本拉登毙命5周年 恐怖主义阴影不散</a>
 </h2>
 <p>5年前，本·拉登这个“世界上头号通缉犯”在巴基斯坦一座别墅中被美国海军突击队击毙。但是当今世界仍受恐怖主义威胁，而且还出现一些新特点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_us_india_china_navy" target="bbc-mirror">美印商讨反潜作战 应对印度洋中国潜艇</a>
-</h2>
-<p>印度海军表示，中国潜艇被观察到的出现频率为每三个月四次，其中包括出现在靠近马六甲海峡的安达曼群岛和尼科巴群岛附近。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
