@@ -21,7 +21,7 @@
 </h2>
 <p>跨国金融巨头汇丰银行（HSBC）称，受金融市场“极度波动”拖累，集团2016年一季度盈利急跌14%。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_hongkong_mainland_tourists_change" target="bbc-mirror">内地客不再青睐购物团  13年香港自由行走入瓶颈期</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>中国传媒报道，越南芽庄机场周一晚上因边检人员向中国游客索取小费，而引起冲突。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员“向中国游客索小费”引冲突</a>
 </h2>
 <p>中国传媒报道，越南芽庄机场周一晚上因边检人员向中国游客索取小费，而引起冲突。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_social_media_baidu_hospital" target="bbc-mirror">新闻观察：“魏则西事件”背后的网友力量</a>
 </h2>
