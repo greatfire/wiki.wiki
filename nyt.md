@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/cc04hunan/" target="nyt-mirror">一位西方学者眼里的湖南人与中国革命</a>
+</h2>
+<p>虽然湖南出了许多革命人物，但历史研究往往将他们笼统地归结为“爱吃辣椒”。一个美国专家试图为湖南人发声。他发现湖南人追求独立的省籍意识深刻影响了中国的政治版图。                CFP                湖南橘子洲头                如果你旅游到过湖南，一定不会忘记当地导游反复告诉过你的：湖南乃是一片人杰地灵之所在。当然，你完全可能会认为这是虚夸——尤其是当你恰好来自沿海省份，则更是多半会在潜意识里将地处内陆的湖南当作一定程度上仍未开化的“蛮荒之地”。不过倘若读过美国汉学家裴士锋(Stephen R. Platt)的著作《湖南人与近代中国》，对于这块土地的...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160504/c04chinabaidu/" target="nyt-mirror">“魏则西事件”发酵，中国调查百度及涉事医院</a>
+</h2>
+<p>21岁的大学生魏则西之死引发舆论对百度搜索竞价排名、武警北京总队第二医院及莆田系医疗机构的质疑与声讨。中国官方宣布对百度公司及涉事医院进行调查。                Greg Baker/Agence France-Presse — Getty Images                位于北京的百度总部。这家搜索引擎巨头因对医疗相关信息的处理招致批评。                香港——中国监管机构已开始调查互联网巨头百度，此前，一名最近去世的大学生曾表示，他从百度的搜索引擎查到的癌症治疗信息是误导。这名学生叫魏则西，来自陕西省中部，于4月12日因滑膜肉瘤去世，享年21岁，那...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160503/t03metgala/" target="nyt-mirror">2016 Met Gala：科技时代的时尚</a>
 </h2>
 <p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160328/c28koreaphone/" target="nyt-mirror">他们用走私的中国手机从朝鲜拨号</a>
 </h2>
 <p>金正恩政府严密控制通讯和网络，朝鲜人只能依靠走私来的中国手机与脱北的家人联系。手机和中国通讯网络也是朝鲜资讯流向外界、脱北者策划实施逃亡的途径。                Jean Chung for The New York Times                                                    Jean Chung for The New York Times                    身在首尔的脱北者崔智友（左）在朝鲜首都平壤生活时与朋友的合影。                                        Jea...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160225/t25indonesia-cultured/" target="nyt-mirror">在印尼古都感受爪哇文化</a>
-</h2>
-<p>在西方罕为人知的印尼古都日惹是爪哇传统文化的心脏，所有宫廷艺术都发源于此。随着印尼人民对未来的追寻，日惹也开始跻身世界上最有活力的艺术创新与冒险城市之列。                Justin Mott for The New York Times                舞蹈家兼编舞者马丁尼·密罗陀在自己日惹的工作室练舞。                                    Justin Mott for The New York Times                    甘美兰乐手在日惹苏丹王宫表演。                          ...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">中国“私募一哥”的覆灭</a>
-</h2>
-<p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                    Illustration by Tavis Coburn                                        “私募一哥”的覆灭（二）：天才还是权贵傀儡？“私募一哥”的覆灭（三）：魔法消失，王国崩盘去年11月1日，周日，上午10点33分，东部沿海工业城市宁波的高速交警在其官方微博上发了一条看似无关痛痒的消息：“因临时交通管制，G15沈海南接线、杭州湾跨海大桥所有进口都已关闭。”那个周末，富...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
