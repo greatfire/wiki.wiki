@@ -45,7 +45,7 @@
 </h2>
 <p>意大利内政部长安杰利诺·阿尔法诺在两国联合召开的新闻发布会上表示，这次罕见的“联合行动”旨在让中国游客感受到更加安全。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_germany_airport_poison" target="bbc-mirror">德国警方调查揭露腐败工程师遭投毒指称</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>根据报道，在台湾录制《我去上学啦！》实景秀的中国艺人鹿晗，涉嫌在台湾非法打工，将被台湾移民局约谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_australia_wild_horses" target="bbc-mirror">保护环境 澳洲拟处死数千野马引发抗议</a>
 </h2>
