@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03china/" target="nyt-mirror">美国批评中国境外NGO管理新法</a>
+</h2>
+<p>白宫发表声明，称该法规将进一步压缩中国公民社会的空间，限制两国个人和机构间的交流。国务卿克里及一些利益相关方也对此表示担忧和失望。新法将于明年1月1日生效。                Fred Dufour/Agence France-Presse — Getty Images                上周四在北京，中国官员公布针对境外NGO的新限制措施。                北京——美国领导人和利益相关方对中国的一项新法律进行了尖锐批评，称它会导致中国民众和境外人士之间关系恶化。该法旨在控制和限制境外非政府组织（简称NGO）在中国开展活动。这项法律于上周四通过，而对它的批...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160328/c28dowd/" target="nyt-mirror">奥巴马最后的探戈</a>
 </h2>
 <p>在执政末期，奥巴马开始享受那份孤独中的自我坚持。他绕过国会和古巴改善关系，对恐怖袭击的反应冷静克制到近乎冷酷。                Carlos Barria/Reuters                美国总统贝拉克·奥巴马在阿根廷总统毛里西奥·马克里举办的国宴上跳探戈。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——贝拉克·奥巴马正跳着探戈退出历史舞台。从某种意义上说，这种做法十分适合他。探...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160429/c29syria/" target="nyt-mirror">叙利亚战况升级，阿勒颇医院遭轰炸</a>
 </h2>
 <p>叙利亚阿勒颇重新陷入了数月未见的全面战争。政府军空袭医院后，反政府武装分子进行了报复性的迫击炮攻击。局部停火协议被打破。俄罗斯军方否认应对此事负责。                Karam Al-Masri/Agence France-Presse — Getty Images                一个男孩的兄弟周三在阿勒颇的袭击中丧生。 男孩哭道：“希望死的是我，不是你。”                                    Ameer Alhalbi/Agence France-Presse — Getty Images                    ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/t29colombia/" target="nyt-mirror">迷失在哥伦比亚丛林的叛军少女战士</a>
-</h2>
-<p>哥伦比亚政府与游击队的战争已经持续了半个世纪，无数儿童被诱拐、被迫成为游击队战士。梅里达被掳走时才9岁，当她16岁离开丛林时，她已经难以适应和平和家庭生活。                Juan Arredondo for The New York Times                梅里达在探望表姐的坟墓。表姐跟她一样，在很年轻的时候被诱拐作为哥伦比亚的游击队战士。                梅里达(Mélida)在外面玩耍的时候，被游击队员用吃的诱拐走了。那年她才9岁。接下来的七年里，她被叛军扣押，被迫成了儿童兵。家人觉得她已经在战场上死了。然而16岁的梅里达突然带着手枪和手榴...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
