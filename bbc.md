@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_weizexi_hospital_investigation" target="bbc-mirror">魏则西事件：中国当局调查涉案武警医院</a>
+</h2>
+<p>大学生魏则西去世消息，引起舆论对“莆田系”游医、武警北京总队第二医院以及百度推广服务的关注，事件不断发酵，在中国引起新一轮诚信危机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_leicester_fivethings" target="bbc-mirror">英超黑马莱斯特：你可能不知道的5件事</a>
 </h2>
 <p>莱斯特城终于拿到了英超冠军，创造了历史。不过你是否了解与这支球队发展有关的5件事呢？</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>《卫报》网络版报道了中国热点新闻魏则西事件； 《金融时报》报道中国为应对南海问题的外交公关战。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_hsbc_results" target="bbc-mirror">汇丰银行一季度财报：盈利同比急跌14%</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>据消息人士对BBC表示，欧盟将从星期三（5月4日）开始有条件批准对土耳其公民入境实施免签政策。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛塞尔比夺冠　丁俊晖屈居亚军</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_germany_airport_poison" target="bbc-mirror">德国警方调查揭露腐败工程师遭投毒指称</a>
 </h2>
 <p>德国媒体报道说，这位工程师的咖啡在2015年被投入“致命物质”，而检察官当时正在就机场官员遭行贿的指称展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_taiwan_china_entertainer_luhan" target="bbc-mirror">中国艺人鹿晗被爆在台涉嫌非法打工</a>
-</h2>
-<p>根据报道，在台湾录制《我去上学啦！》实景秀的中国艺人鹿晗，涉嫌在台湾非法打工，将被台湾移民局约谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
