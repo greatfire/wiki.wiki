@@ -45,7 +45,7 @@
 </h2>
 <p>太阳能飞机“阳光动力”号从美国西岸的加州起飞，正飞往亚利桑那州凤凰城市郊的古德伊尔。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_64_miao_release" target="bbc-mirror">六四最后“刑事犯”苗德顺10月将获释</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>一个身患罕见绝症、迄今没有已知的有效疗法的中国年轻病人死了，为什么激起全国人如此的愤怒？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_ana_weizexi_responsibility" target="bbc-mirror">观察：魏泽西之死 怪谁？</a>
 </h2>
 <p>一个身患罕见绝症、迄今没有已知的有效疗法的中国年轻病人死了，为什么激起全国人如此的愤怒？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_hk_passenger_theft" target="bbc-mirror">飞香港途中一旅客遭窃 名表现金不翼而飞</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>切尔诺贝利余毒仍未消尽，当年受灾最严重的国家之一白俄罗斯正在紧锣密鼓修建核电站！人们怎么想的？不怕悲剧重演？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160503_press_review_baidu" target="bbc-mirror">英媒：魏则西事件发酵 中国调查百度</a>
 </h2>
