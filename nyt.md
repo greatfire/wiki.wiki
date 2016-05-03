@@ -32,7 +32,7 @@
 </h2>
 <p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinanavy/" target="nyt-mirror">中国拒绝美国海军舰队进入香港港口</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>因质疑“媒体姓党”，任志强微博账号遭删除，并遭到中共宣传部门公开批评。习近平对言论自由的广泛打压愈发激起知识分子不满。这一事件也引发中共高层权力斗争的猜测。                ChinaFotoPress, via Getty Images                任志强在微博上表示，中国新闻媒体应该把为人民服务放在为党服务之前。他的微博大号拥有近3800万关注者。                北京——中国新闻网站本周一报道，中共官方对一名坦率发表意见的地产大亨处以留党察看一年，因为他在网上发表评论，质疑习近平主席的宣传政策。这位大亨名为任志强，而留党察看意味着，如果他再做...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160503/c03db-chinalend/" target="nyt-mirror">中国信贷扩张催生投资泡沫，鸡蛋期价飙升</a>
+</h2>
+<p>中国最新一轮扩大支出、放松信贷的刺激经济举措，使资金涌入大宗商品市场，抬高多种商品的期货价格。自三月以来，鸡蛋期价飙升三分之一。保增长的努力显示出潜在风险。                How Hwee Young/European Pressphoto Agency                目前尚不清楚，鸡蛋期价飙升是否会影响现货价格。图为北京的一个市场。                                    Wang Zhao/Agence France-Presse — Getty Images                    中国河北省邯郸市一家钢铁厂的仓...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160503/t03obama/" target="nyt-mirror">白宫记者晚宴，“段子手”奥巴马的告别秀</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160317/t17florence/" target="nyt-mirror">游客乱写，意大利发明电子涂鸦墙</a>
 </h2>
 <p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29chinagraft/" target="nyt-mirror">报告称中国国家统计局官员“以数谋利”</a>
-</h2>
-<p>中纪委发布报告称，国家统计局工作人员利用职务谋取私利，收取提供统计数据和进行课题研究的“劳务费”，金额达323万元。原统计局局长王保安1月涉贪腐被免。                How Hwee Young/European Pressphoto Agence                中国国家统计局正面临越来越多的审视。今年1月，原局长王保安被免职。                 香港——中国国家统计局每季度发布的国内生产总值报告遭到强烈质疑，以至现任中国总理李克强在担任省级官员时，制定了另一种衡量经济增长的方法。今年1月，国家统计局局长王保安在腐败调查中落马。 周三，共产党反腐监...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
