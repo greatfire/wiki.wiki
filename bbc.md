@@ -93,7 +93,7 @@
 </h2>
 <p>巴西的科学家说，他们认为蚊虫所传染的寨卡病毒可能比以前所想像的还要危险许多。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160502_britain_tipping_service_charge" target="bbc-mirror">到底小费应该给谁？英国各界展开大讨论</a>
 </h2>
