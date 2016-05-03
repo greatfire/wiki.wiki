@@ -32,7 +32,7 @@
 </h2>
 <p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinanavy/" target="nyt-mirror">中国拒绝美国海军舰队进入香港港口</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>奥巴马在任内最后一次白宫记者晚宴上“火力”全开，拿希拉里开涮，尖刻地讽刺了共和党参选人，特别是特朗普。他也拿自己的年龄、肤色和卸任后的生活打趣。                    Zach Gibson/The New York Times                                        华盛顿——周六晚，在每年一次的白宫记者晚宴上，奥巴马总统拿希拉里·克林顿(Hillary Clinton)对年轻人缺乏吸引力开玩笑，说克林顿夫人像是一个不知道怎么用Facebook的长辈亲戚。奥巴马想象希拉里试图使用这个流行社交媒体网站时这样问人，“你收到我的戳一下(poke...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160328/c28dowd/" target="nyt-mirror">奥巴马最后的探戈</a>
 </h2>
