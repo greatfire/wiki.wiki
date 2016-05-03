@@ -39,7 +39,7 @@
 </h2>
 <p>黄金周刚过去，香港的旅游业是进入寒冬，还是是时候要转型了？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160503_vid_nkorea_mayday_fun" target="bbc-mirror">视频：在神秘国度朝鲜欢度五一节</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>太阳能飞机“阳光动力”号从美国西岸的加州起飞，正飞往亚利桑那州凤凰城市郊的古德伊尔。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_64_miao_release" target="bbc-mirror">六四最后“刑事犯”苗德顺10月将获释</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>莱斯特城终于拿到了英超冠军，创造了历史。不过你是否了解与这支球队发展有关的5件事呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_taiwan_death_inmate_release" target="bbc-mirror">台湾死刑犯郑性泽被拘14年后暂时获释</a>
 </h2>
