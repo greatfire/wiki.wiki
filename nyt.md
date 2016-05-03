@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160503/c03trumptrade/" target="nyt-mirror">专家警告特朗普对华提高关税可能引发贸易战争</a>
+</h2>
+<p>美国自二战后开始降低关税，目的是促进贸易，防止冲突。特朗普的高关税政策对缓解美国经济、创造就业帮助不大，反而可能导致中国采取报复行动，引发贸易战争。                CHINATOPIX, via Associated Press                很多专家认为，更大的可能是特朗普的提议会加剧美国的经济阵痛，特别是中国或其他被针对的国家也许不仅不接受他的要求，反而会采取报复行动。                在竞选活动中，唐纳德·J·特朗普(Donald J. Trump)做出的不少承诺超出了美国总统的权力范围，比如让墨西哥出钱在美墨边境修墙。不过，在对外贸易方面，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160503/c03db-chinalend/" target="nyt-mirror">中国信贷扩张催生投资泡沫，鸡蛋期价飙升</a>
 </h2>
 <p>中国最新一轮扩大支出、放松信贷的刺激经济举措，使资金涌入大宗商品市场，抬高多种商品的期货价格。自三月以来，鸡蛋期价飙升三分之一。保增长的努力显示出潜在风险。                How Hwee Young/European Pressphoto Agency                目前尚不清楚，鸡蛋期价飙升是否会影响现货价格。图为北京的一个市场。                                    Wang Zhao/Agence France-Presse — Getty Images                    中国河北省邯郸市一家钢铁厂的仓...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160317/c17db-bounty/" target="nyt-mirror">赏金猎人帮美国投资者向中国讨债</a>
 </h2>
 <p>进入中国后，塞登会用一次性手机，行踪神出鬼没。他是专业赏金猎人，向被控商业欺诈的中国公司追债。他说，只要中国政府抓不到他，他就要完成任务。                Bryan Anselm for The New York Times                罗伯特·W·塞登（中）秘密全球调查公司总裁和他的员工在位于曼哈顿的办公室。                                    Bryan Anselm for The New York Times                    法官指定罗伯特·W·塞登担任资产管理人，监管九家曾在美国上市的中国公司的...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160317/t17florence/" target="nyt-mirror">游客乱写，意大利发明电子涂鸦墙</a>
-</h2>
-<p>无论有关机构如何劝阻、监督和清理，游览意大利古迹的人们总是抑制不住想要乱写乱画的冲动。佛罗伦萨官员为此推出了数字涂鸦墙，游客的留言会在网上永久保存。                Alessandro Grassani for The New York Times                意大利佛罗伦萨，圣母百花大教堂的穹顶和乔托的钟楼。                                    Alessandro Grassani for The New York Times                    本月参观乔托的钟楼的游客。对涂鸦感到担心的官员们，在钟楼里...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
