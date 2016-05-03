@@ -32,7 +32,7 @@
 </h2>
 <p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinanavy/" target="nyt-mirror">中国拒绝美国海军舰队进入香港港口</a>
 </h2>
