@@ -45,7 +45,7 @@
 </h2>
 <p>随着“魏则西事件”的进一步发酵，中国国家网信办的联合调查组调查百度，百度在纳斯达的股价下跌7.92%。而这些新进展，不得不给中国的网友记上一功。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_migrant_crisis_eu_turkey_visa-free" target="bbc-mirror">移民危机：欧盟“将对土耳其实行免签”</a>
 </h2>
