@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160503_china_media_mornitoring" target="bbc-mirror">世界新闻自由日中国呼吁更严控媒体</a>
+</h2>
+<p>5月3日是世界新闻自由日，中国媒体告诫新闻机构需要更仔细审核其内容，避免丧失人民的信任和尊重。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
 </h2>
 <p>美国国防部长卡特指责俄国“炫耀核武”，有意破坏国际秩序。他说，他对与莫斯科关系出现紧张感到遗憾，但是表示美国必须在北约东翼“侧重防御”。</p>
@@ -130,12 +136,6 @@
 <p>在搭乘阿联酋航空公司的航班从杜拜飞往香港的途中，一名土耳其男子发现存放在机舱里的手提行李包中的名表和现金不翼而飞。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160503_fooc_nuclear_chernobyl" target="bbc-mirror">记者来鸿：灾难阴魂未散为何又搞核电？</a>
-</h2>
-<p>切尔诺贝利余毒仍未消尽，当年受灾最严重的国家之一白俄罗斯正在紧锣密鼓修建核电站！人们怎么想的？不怕悲剧重演？</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
