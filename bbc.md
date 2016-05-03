@@ -39,7 +39,7 @@
 </h2>
 <p>莱斯特城终于拿到了英超冠军，创造了历史。不过你是否了解与这支球队发展有关的5件事呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_taiwan_death_inmate_release" target="bbc-mirror">台湾死刑犯郑性泽被拘14年后暂时获释</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_apple_cook_china_forecast" target="bbc-mirror">苹果八连跌 库克重申“看好”中国中产</a>
 </h2>
 <p>苹果股价八连跌，市值损失800亿美元。总裁库克重申看好中国，认为股价波动是反应过激。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_ana_weizexi_responsibility" target="bbc-mirror">观察：魏泽西之死 怪谁？</a>
+</h2>
+<p>一个身患罕见绝症、迄今没有已知的有效疗法的中国年轻病人死了，为什么激起全国人如此的愤怒？</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">克里：叙利亚冲突“在很多方面已经失控”</a>
-</h2>
-<p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">美国国务卿克里：叙利亚冲突“很多方面已经失控”</a>
 </h2>
 <p>已经持续了五年多的叙利亚冲突在近期有所缓和，但最近几天冲突又加剧。</p>
 <p>
