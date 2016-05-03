@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhCM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：环环相扣的中国“锁子甲”</a>
 </h2>
@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ih3t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国警察在意大利街头巡逻保护中国游客安全</a>
 </h2>
@@ -141,7 +141,7 @@ TTIP的积极推动者、美国总统奥巴马明年1月将结束总统任期，
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Igx4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英超现代童话           莱斯特首次夺冠</a>
 </h2>
