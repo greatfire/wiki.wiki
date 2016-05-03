@@ -21,7 +21,7 @@
 </h2>
 <p>印尼一个偏远的村庄的渔民捡到一个充气娃娃性玩具，误以为是“天使”，警方调查后将其没收。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160503_china_media_mornitoring" target="bbc-mirror">世界新闻自由日中国呼吁更严控媒体</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>BBC记者傅东飞及其一行被罕见的允许对世界上最封闭的国度朝鲜进行几天的访问。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_baidu_google_manipulation" target="bbc-mirror">魏则西事件令百度受质疑，谷歌又如何？</a>
 </h2>
