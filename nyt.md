@@ -32,7 +32,7 @@
 </h2>
 <p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinanavy/" target="nyt-mirror">中国拒绝美国海军舰队进入香港港口</a>
 </h2>
@@ -43,6 +43,12 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinaren/" target="nyt-mirror">质疑习近平政策，任志强被留党察看一年</a>
 </h2>
 <p>因质疑“媒体姓党”，任志强微博账号遭删除，并遭到中共宣传部门公开批评。习近平对言论自由的广泛打压愈发激起知识分子不满。这一事件也引发中共高层权力斗争的猜测。                ChinaFotoPress, via Getty Images                任志强在微博上表示，中国新闻媒体应该把为人民服务放在为党服务之前。他的微博大号拥有近3800万关注者。                北京——中国新闻网站本周一报道，中共官方对一名坦率发表意见的地产大亨处以留党察看一年，因为他在网上发表评论，质疑习近平主席的宣传政策。这位大亨名为任志强，而留党察看意味着，如果他再做...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03shenyang/" target="nyt-mirror">经济衰退，中国工人在绝望中寻找希望</a>
+</h2>
+<p>沈阳曾因工业增长而繁荣，但随着中国经济整体放缓，城市中的劳务机会日益减少。身怀一技之长的工人们每日聚在劳务市场，寻找雇主、等待雇佣，偶尔也制造些黑色幽默。                Gilles Sabrié for The New York Times                上周，沈阳一名男子在人行道上等候工作机会。失业的工人用挂在电瓶车上的牌子宣传自己的技能。                                    Gilles Sabrié for The New York Times                    沈阳，失业男子聚集在一辆小货车周围，希...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160330/c30mag-hedgefund1/" target="nyt-mirror">中国“私募一哥”的覆灭</a>
 </h2>
 <p>从自学成才的股民到“私募一哥”，徐翔的人生是一个隐秘的传奇。在经历无数市场风波和反腐运动却岿然不动之后，这个传奇在一段徒劳的逃亡路上悄然终止。                    Illustration by Tavis Coburn                                        “私募一哥”的覆灭（二）：天才还是权贵傀儡？“私募一哥”的覆灭（三）：魔法消失，王国崩盘去年11月1日，周日，上午10点33分，东部沿海工业城市宁波的高速交警在其官方微博上发了一条看似无关痛痒的消息：“因临时交通管制，G15沈海南接线、杭州湾跨海大桥所有进口都已关闭。”那个周末，富...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160317/c17db-bounty/" target="nyt-mirror">赏金猎人帮美国投资者向中国讨债</a>
-</h2>
-<p>进入中国后，塞登会用一次性手机，行踪神出鬼没。他是专业赏金猎人，向被控商业欺诈的中国公司追债。他说，只要中国政府抓不到他，他就要完成任务。                Bryan Anselm for The New York Times                罗伯特·W·塞登（中）秘密全球调查公司总裁和他的员工在位于曼哈顿的办公室。                                    Bryan Anselm for The New York Times                    法官指定罗伯特·W·塞登担任资产管理人，监管九家曾在美国上市的中国公司的...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
