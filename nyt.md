@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinaren/" target="nyt-mirror">质疑习近平政策，任志强被留党察看一年</a>
+</h2>
+<p>因质疑“媒体姓党”，任志强微博账号遭删除，并遭到中共宣传部门公开批评。习近平对言论自由的广泛打压愈发激起知识分子不满。这一事件也引发中共高层权力斗争的猜测。                ChinaFotoPress, via Getty Images                任志强在微博上表示，中国新闻媒体应该把为人民服务放在为党服务之前。他的微博大号拥有近3800万关注者。                北京——中国新闻网站本周一报道，中共官方对一名坦率发表意见的地产大亨处以留党察看一年，因为他在网上发表评论，质疑习近平主席的宣传政策。这位大亨名为任志强，而留党察看意味着，如果他再做...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160503/t03obama/" target="nyt-mirror">白宫记者晚宴，“段子手”奥巴马的告别秀</a>
 </h2>
 <p>奥巴马在任内最后一次白宫记者晚宴上“火力”全开，拿希拉里开涮，尖刻地讽刺了共和党参选人，特别是特朗普。他也拿自己的年龄、肤色和卸任后的生活打趣。                    Zach Gibson/The New York Times                                        华盛顿——周六晚，在每年一次的白宫记者晚宴上，奥巴马总统拿希拉里·克林顿(Hillary Clinton)对年轻人缺乏吸引力开玩笑，说克林顿夫人像是一个不知道怎么用Facebook的长辈亲戚。奥巴马想象希拉里试图使用这个流行社交媒体网站时这样问人，“你收到我的戳一下(poke...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160429/t29olympics/" target="nyt-mirror">巴西在成堆的问题中进入奥运倒计时</a>
 </h2>
 <p>距离里约奥运会还有不到100天，各种困难在巴西集中爆发：总统面临弹劾、经济陷于衰退、兹卡病毒肆虐、环境污染......人们怀疑，巴西究竟能不能办好这届奥运会。                Ricardo Moraes/Reuters                里约热内卢奥运会不到100天就要召开了，在巴西经济与政治的种种问题中，奥运筹备的赛跑已经进入白热化阶段。                                    Felipe Dana/Associated Press                    在里约，奥运赛事的永久性场馆已经基本完成。4月初，工人们正在清...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/c29zhou-1976/" target="nyt-mirror">周恩来的逝世留给中国一个不确定的未来</a>
-</h2>
-<p>1976年1月8日，周恩来在北京逝世。中国正在努力挣脱文革深渊，向着稳定与经济发展的道路走去。中国未来的领导人究竟会是谁？他们将把中国引向何方？                Agence France-Presse — Getty Images                毛泽东与周恩来，摄于1960年代。                                    Sovfoto/UIG, via Getty Images                    1973年的周恩来。他是中华人民共和国第一任总理。                                  ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
