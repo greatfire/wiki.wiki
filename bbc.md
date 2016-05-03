@@ -27,7 +27,7 @@
 </h2>
 <p>这也是该俱乐部历史上首次获得顶级联赛的冠军奖杯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_syria_truce_kerry_out_of_control" target="bbc-mirror">克里：叙利亚冲突“在很多方面已经失控”</a>
 </h2>
