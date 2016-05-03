@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Igyf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TTIP谈判难以为继？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）环保组织"绿色和平"向媒体曝光TTIP谈判文件后，美国和欧盟方面都试图淡化其影响，称其有"误导性"，引起错误评估。</p>
+<p>
+<b>时间紧迫</b> <b>相距甚远</b></p>
+<p>
+但不容忽视的事实是，文件的曝光也凸显了美国和欧盟的距离。华盛顿智库外交关系委员会的爱德华·阿尔登（Edward Alden）在一次采访中说："此次曝光最劲爆的部分不是它的内容，而是双方在谈判中相距还如此遥远，还有那么大的议题尚未解决。"</p>
+<p>
+美国与欧盟希望通过该协议消除贸易和投资中的行政及关税壁垒。争议议题包括开放欧洲服务业市场以及允许欧盟进入美国政府的采购项目等问题，但正是在这些议题上，双方还有很大分歧。</p>
+<p>
+TTIP的积极推动者、美国总统奥巴马明年1月将结束总统任期，而他的继任很可能并不那么热衷于推动自由贸易 。哈佛大学法律教授、前美国贸易代表伍人英（Mark Wu）说："如果该协议不能在奥巴马政权下达成，可能就要等到2017年欧洲各国选举之后才能取得更多进展。"明年，德、法两个大国将举行大选，而有关TTIP的讨论可能将成为选战议题。伍人英认为，绿色和平的曝光将增强协议反对者的力量，让克服分歧变得更为困难。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19231449/19229213" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19229213_404,00.jpg" alt="Deutschland Greenpeace geheime TTIP Papiere Leseraum #ttipleaks" title="绿色和平在柏林勃兰登堡大门前设立TTIP谈判文件阅览室"></a>
+<p>绿色和平在柏林勃兰登堡大门前设立TTIP谈判文件阅览室</p>
+</div> <p>
+<b>白宫反应镇定</b></p>
+<p>
+美国环境组织塞拉俱乐部（Sierra Club）对TTIP发出抨击，称其误入歧途，可能将奥巴马总统的贸易政策推向历史的错误一边。</p>
+<p>
+不过，白宫对TTIP谈判内容的曝光反应镇定。奥巴马的发言人厄尼思特（Josh Earnest）周一表示，他对"所谓的曝光没有感到特别不安"。美国国务院发言人约翰·柯比（John Kirby）强调，美国仍然认为，在奥巴马任期内签署协议是可能的。他说，大西洋两岸都有怀疑，但全球化是人们面临的现实。美国谈判代表迈克尔·弗罗曼（Michael Froman）说，TTIP将坚持消费者保护，对公民及环境的保护，而不是削弱它们。</p>
+<p>
+<b>德法意见不一</b></p>
+<p>
+德国政府发言人赛博特（Steffen Seibert）周一表示，布鲁塞尔和华盛顿之间的谈判应该尽可能迅速地完成。而德国社民党中要求社民党籍经济部长加布里尔放弃TTIP的呼声越发高涨；基社盟主席泽霍费尔也表示，如果不能做到完全透明，该党将反对TTIP协议。TTIP谈判一直在欧盟境内面对批评，其中来自德国的反对声音尤为强烈。法国外贸国务秘书菲克尔（Matthias Fekl）本周二表示，他认为停止TTIP谈判目前是"最为可能的选择"。他说，就目前的谈判结果看，法国不会接受这项协议。</p>
+<p>
+《南德意志报》、西德意志电台和北德意志电台同绿色和平一起对240页曝光文件作出评估并认为，美国政府在TTIP谈判中对欧洲方面的压力要远大于人们所知的程度。比如，为了促使欧盟接受更多美国农产品，美国方面阻碍放宽对欧洲汽车的进口。此外，华盛顿不接受欧盟有关让公共法庭取代私人法庭受理公司诉讼的建议。消费者保护人士还担心，美国还试图让欧盟取消对转基因食品、危险产品的严格规定。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Igx4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英超现代童话           莱斯特首次夺冠</a>
 </h2>
 <p>
@@ -67,7 +105,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Igq1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意在北京？   日本同意租军机给菲律宾</a>
 </h2>
@@ -743,40 +781,6 @@ rechts
 <img width="340" height="191" border="0" src="http://dw.com/image/0,,19227632_404,00.jpg" alt="Deutschland AfD Bundesparteitag in Stuttgart Petry und Stroch" title="党主席Frauke Petry和副主席Beatrix von Storch（右）"></a>
 <p>党主席Frauke Petry和副主席Beatrix von Storch（右）</p>
 </div> 
-<p>
-据《星期日图片报》报道，民调机构Emnid本周末的最新调查结果，目前德国选项党的民意支持率已经飙升至13%，甚至超过了绿党的12%，成为支持率排在第三位的政党。这已不是该党第一次在民调中排名超过绿党。执政的联盟党和社民党的支持率分别为33%和22%，左翼党为9%，自民党6%。</p>
-<p>
-基民盟和社民党认为，德国选项党党代会上的辩论表明，该党的政治立场是要逆历史的发展而进。基民盟秘书长陶伯（Peteer Tauber）对《星期日图片报》表示，选项党理想中要回到的德国，从来就没有存在过。"这并不是保守，而是反动"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ig1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国选项党：反欧盟、反伊斯兰教、反堕胎</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国选项党（AfD）在斯图加特举行的此次代表大会的主要任务是通过一份基本纲领，这也是该党的第一份政治纲领。德国媒体认为从纲领草案看，该党是一个拒绝外来移民、并主张让欧洲一体化进程开倒车的德意志民族主义政党。</p>
-<p>
-周六，与会代表通过了草案部分条款。其中包括原则上反对土耳其加入欧盟；反对欧盟建立统一的银行联盟，并主张如果欧盟不能推进改革，德国就应退出欧盟和欧元区。</p>
-<p>
-纲领草案中还有以下表述："我们不应重复上世纪60和70年代的错误，从国外引进劳动力。"对移民政策，纲领草案中还有以下表述："我们不应重复上世纪60和70年代的错误，从国外引进劳动力。"</p>
-<p>
-<span lang="ZH">周日，大会还对德国社会应如何对待伊斯兰教的问题进行了讨论，并通过了纲领草案的相关部分。其中明确指出：“伊斯兰教不属于德国。”该党认为伊斯兰教的宗旨有悖于德国基本法。通过的文件称，穆斯林移民的增加对德国是一个巨大的挑战。纲领具体提出反对建造清真寺高塔和伊斯兰教神职人员呼唤祷告，并要求禁止穆斯林女性穿戴遮盖全身及面部的罩袍。</span></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19227806/19227632" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19227632_404,00.jpg" alt="Deutschland AfD Bundesparteitag in Stuttgart Petry und Stroch" title="党主席Frauke Petry和副主席Beatrix von Storch（右）"></a>
-<p>党主席Frauke Petry和副主席Beatrix von Storch（右）</p>
-</div> 
-<p>
-在家庭政策方面，大会决议要求减少堕胎的数量。</p>
-<p>
-德国选项党自3年前成立以来，力量不断壮大，现已进入8个州议会。它的目标是在2017年秋天的大选中进入联邦议院。</p>
 <p>
 据《星期日图片报》报道，民调机构Emnid本周末的最新调查结果，目前德国选项党的民意支持率已经飙升至13%，甚至超过了绿党的12%，成为支持率排在第三位的政党。这已不是该党第一次在民调中排名超过绿党。执政的联盟党和社民党的支持率分别为33%和22%，左翼党为9%，自民党6%。</p>
 <p>
