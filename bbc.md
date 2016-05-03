@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员“向中国游客索小费”引冲突</a>
+</h2>
+<p>中国传媒报道，越南芽庄机场周一晚上因边检人员向中国游客索取小费，而引起冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_social_media_baidu_hospital" target="bbc-mirror">新闻观察：“魏则西事件”背后的网友力量</a>
 </h2>
 <p>随着“魏则西事件”的进一步发酵，中国国家网信办的联合调查组调查百度，百度在纳斯达的股价下跌7.92%。而这些新进展，不得不给中国的网友记上一功。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>据消息人士对BBC表示，欧盟将从星期三（5月4日）开始有条件批准对土耳其公民入境实施免签政策。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_snooker_world_championship_final" target="bbc-mirror">斯诺克世锦赛塞尔比夺冠　丁俊晖屈居亚军</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_thailand_japan_mekong" target="bbc-mirror">日本外相宣布注巨资促进湄公河地区发展</a>
 </h2>
 <p>正在泰国访问的日本外相岸田文雄说，未来三年，日本将在湄公河地区注资70亿美元促进当地的发展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bitcoins_inventor" target="bbc-mirror">比特币发明者克雷格·赖特公开自己身份</a>
-</h2>
-<p>澳大利亚企业家克雷格·赖特公开承认自己是网络虚拟货币彼特币的创始人“中本聪”。此举结束了数年来大家对到底是谁发明了比特币的揣测。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
