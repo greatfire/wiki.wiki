@@ -39,7 +39,7 @@
 </h2>
 <p>当知识创造的财富绝大多数流向了1%的富裕阶级，挤压的不仅仅是普通人的生存空间，还有整个社会本就奢侈的向上流动的机会。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_hk_passenger_theft" target="bbc-mirror">飞香港途中一旅客遭窃 名表现金不翼而飞</a>
 </h2>
