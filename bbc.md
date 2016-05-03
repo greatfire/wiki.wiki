@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_vietnam_china_tourists_conflict" target="bbc-mirror">越南机场人员向中国游客索小费引冲突</a>
+</h2>
+<p>中国传媒报道，越南芽庄机场周一晚上因边检人员向中国游客索取小费，而引起冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_social_media_baidu_hospital" target="bbc-mirror">新闻观察：“魏则西事件”背后的网友力量</a>
 </h2>
 <p>随着“魏则西事件”的进一步发酵，中国国家网信办的联合调查组调查百度，百度在纳斯达的股价下跌7.92%。而这些新进展，不得不给中国的网友记上一功。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_migrant_crisis_eu_turkey_visa-free" target="bbc-mirror">移民危机：欧盟“将对土耳其实行免签”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_bitcoins_inventor" target="bbc-mirror">比特币发明者克雷格·赖特公开自己身份</a>
 </h2>
 <p>澳大利亚企业家克雷格·赖特公开承认自己是网络虚拟货币彼特币的创始人“中本聪”。此举结束了数年来大家对到底是谁发明了比特币的揣测。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160502_hk_mingpao_protest" target="bbc-mirror">香港团体集会抗议《明报》解雇编辑</a>
-</h2>
-<p>香港新闻团体工会及政界人士在《明报》总部外集会，声援被解雇的执行总编姜国元。示威者高呼“捍卫新闻自由”和“捍卫明报，新闻加油” 的口号。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
