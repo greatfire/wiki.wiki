@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160503/t03malia/" target="nyt-mirror">奥巴马长女马莉娅“间隔年”后上哈佛</a>
+</h2>
+<p>马莉娅此前的择校动向引发各方猜测，最终她选择了双亲的母校哈佛大学，成为该校大批总统子女学生中的一员。她将入学时间推迟到明年奥巴马卸任后，先度过一个“间隔年”。                Doug Mills/The New York Times                奥巴马夫妇及女儿马莉娅（左）和萨莎1月在白宫外。马莉娅选择就读哈佛大学，不过入学时间是2017年秋季，此前会度过一个“间隔年”。                                    Charlie Mahoney for The New York Times                    马莉...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03china/" target="nyt-mirror">美国批评中国境外NGO管理新法</a>
 </h2>
 <p>白宫发表声明，称该法规将进一步压缩中国公民社会的空间，限制两国个人和机构间的交流。国务卿克里及一些利益相关方也对此表示担忧和失望。新法将于明年1月1日生效。                Fred Dufour/Agence France-Presse — Getty Images                上周四在北京，中国官员公布针对境外NGO的新限制措施。                北京——美国领导人和利益相关方对中国的一项新法律进行了尖锐批评，称它会导致中国民众和境外人士之间关系恶化。该法旨在控制和限制境外非政府组织（简称NGO）在中国开展活动。这项法律于上周四通过，而对它的批...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160429/c29bittner/" target="nyt-mirror">警惕北极地区的新冷战</a>
 </h2>
 <p>俄罗斯充分看重北极的战略意义，而且积极行动增强俄军在北方的部署。避免北极成为俄罗斯与北约冲突的战场，这需要美国作出冷静决策。                James Hill for The New York Times                俄罗斯摩尔曼斯克展示的军事装备。                                    James Hill for The New York Times                    摩尔曼斯克港的核动力破冰船。                    汉堡——在俄罗斯北极城市摩尔曼斯克四处探访那里的冰天雪地的时候，很快...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160429/c29syria/" target="nyt-mirror">叙利亚战况升级，阿勒颇医院遭轰炸</a>
-</h2>
-<p>叙利亚阿勒颇重新陷入了数月未见的全面战争。政府军空袭医院后，反政府武装分子进行了报复性的迫击炮攻击。局部停火协议被打破。俄罗斯军方否认应对此事负责。                Karam Al-Masri/Agence France-Presse — Getty Images                一个男孩的兄弟周三在阿勒颇的袭击中丧生。 男孩哭道：“希望死的是我，不是你。”                                    Ameer Alhalbi/Agence France-Presse — Getty Images                    ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
