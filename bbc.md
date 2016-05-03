@@ -63,7 +63,7 @@
 </h2>
 <p>专家认为野马破坏了当地脆弱的生态系统，对原生的野生生物造成破坏，但保护野马活动人士声称野马是澳大利亚文化的一部分。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_india_selfie_death" target="bbc-mirror">印度男童拿手枪玩自拍 头部中弹死亡</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>印度海军表示，中国潜艇被观察到的出现频率为每三个月四次，其中包括出现在靠近马六甲海峡的安达曼群岛和尼科巴群岛附近。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_reckitt_benckise_korea" target="bbc-mirror">利洁时承认加湿器杀菌剂导致韩国人丧生</a>
 </h2>
 <p>英国利洁时公司首次承认出售了导致一些韩国人死亡的加湿器杀菌剂。韩国分公司主管阿托尔·萨夫达尔道歉时受到愤怒的受害者家属的攻击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160502_zika_virus_more_dangerous" target="bbc-mirror">“寨卡病毒可能比原先所想的更危险”</a>
 </h2>
