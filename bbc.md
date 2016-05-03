@@ -105,7 +105,7 @@
 </h2>
 <p>世界排名第一，莱斯特城老乡塞尔比在斯诺克世锦赛以局数18比14二度封王，中国的丁俊晖无缘创造历史。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160502_leicester_city_premier_league" target="bbc-mirror">莱斯特城创造历史 提前两轮英超夺冠</a>
 </h2>
