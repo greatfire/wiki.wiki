@@ -63,7 +63,7 @@
 </h2>
 <p>在美国的人权组织“对话基金会”称，因参与六四抗议被监禁近28载的苗德顺将10月获释。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_nkorea_rupert_wingfield_hayes" target="bbc-mirror">访朝特稿：不爱说话的朝鲜陪同官员</a>
 </h2>
