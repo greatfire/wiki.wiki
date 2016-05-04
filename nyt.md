@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160504/tc04wit-suukyi/" target="nyt-mirror">昂山素季的名字（英文）</a>
+</h2>
+<p>“昂山”来源于父亲的名字，“素”来自祖母，“季”来自母亲。缅甸人通常叫她“素女士”、“素妈妈”，希拉里当国务卿时叫她“素季”。（中文网欢迎读者试译本文。）                Cari Vander Yacht and Erik Blad                                                    Tomas Munita for The New York Times                    2014年，昂山素季在缅甸仰光参加一间学校的开学典礼。                    摘要：“昂山”并不是她的姓，而是取自其父昂山...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160503/t03metgala/" target="nyt-mirror">2016 Met Gala：科技时代的时尚</a>
 </h2>
 <p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160404/t04well-happy-life/" target="nyt-mirror">哈佛的研究找到幸福生活的秘密</a>
 </h2>
 <p>这项研究表明，最重要的就是不要吸烟。另外，上了年龄的自由派比保守派的性生活更长更活跃；饮酒是导致男性离婚的首要原因，而且酗酒往往发生于抑郁症之前，而非相反。                                                怎样才能过上美好的生活？调查显示，大多数年轻人认为，获取财富和名望是幸福生活的关键。但哈佛大学的一项长期研究表明，你能否老当益壮健康长寿，最重要的预测因子不是你聚敛的财富或者得到的恶名。你与家人、朋友和配偶间的亲密程度才是长期健康幸福更重要的晴雨表。以上是《哈佛成人发展研究》(Harvard Study of Adult Development)...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160407/c07chinapanama/" target="nyt-mirror">巴拿马文件再撼中共高层</a>
-</h2>
-<p>除已曝光的习近平姐夫邓家贵外，刘云山的儿媳、张高丽的女婿都在英属维尔京群岛拥有离岸公司。胡锦涛时代，九常委中至少有五人的家属或密友开设离岸账户。                Ed Jones/Agence France-Presse — Getty Images                习近平2012年在北京。他的姐夫和离岸公司的关系几年前就已经为人所知。                                    Wu Hong/European Pressphoto Agency                    负责宣传工作的常委刘云山今年3月在北京。他的儿媳是一家...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
