@@ -45,7 +45,7 @@
 </h2>
 <p>台湾电信诈骗嫌犯在中国审理如何牵动司法主权、两案法制异同以及两岸关系？BBC中文网与您谷歌环聊。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_nkorea_university" target="bbc-mirror">视频：BBC记者参观朝鲜金日成大学</a>
 </h2>
