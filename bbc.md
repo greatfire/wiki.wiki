@@ -39,7 +39,7 @@
 </h2>
 <p>黄金周刚过去，香港的旅游业是进入寒冬，还是是时候要转型了？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160503_vid_nkorea_mayday_fun" target="bbc-mirror">视频：在神秘国度朝鲜欢度五一节</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>西班牙国王费利佩六世签署了诏令，为解决四个主要政党之间僵持不下的政治困局而解散该国的议会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_greatest_sport_story" target="bbc-mirror">比一比：莱斯特与运动史的其它奇迹</a>
 </h2>
