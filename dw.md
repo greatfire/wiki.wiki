@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IhV0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">合法就合理吗？德国银行帮外国投资者避税引争议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）用于避税的这一招，银行和国外大投资者已经使用数十年了。如今，在德国引发了一场政治辩论。德语中，它被称为"Cum/Cum"业务。银行及其客户钻的空子是，德国对国内和国外股东红利的征税不同。多家德国媒体报道，德国国家每年因此少征收10亿欧元税款。特别是德国商业银行（Commerzbank）在该业务上十分活跃。该银行15%归国家所有。</p>
+<p>
+德国联邦议会绿党金融专家希克（Gerhard Schick）说："这样一家几年前还靠纳税人的钱被救活的银行，如今却大规模地从事损害纳税人利益的事，我对这样的行为没有任何的谅解。"媒体报道说，德意志银行也参与了该业务。无论是德意志银行，还是商业银行，都强调他们没有触犯现行的税务法。</p>
+<p>
+"Cum/Cum"业务究竟合不合法，业界颇有争议。德国财政部发言人表示："我们认为Cum/Cum业务是不合理不合法的，因为其唯一目的是逃避对红利的法定税收。"然而，完全依照法律，却无从追究。该业务过程复杂。有时甚至很难辨别究竟是Cum/Cum业务，还是普通业务。</p>
+<p>
+德国政府正在修改相关税法，填补漏洞。但绿党专家希克颇有怀疑。因为新法同样有空子可钻。希克还批评说，早自1978年起，Cum/Cum业务就被使用，为什么国家从未采取措施，令人费解。</p>
+<p>
+据报道，自2013-2015年，商业银行从事了约250次Cum/Cum业务。具体而言，就是德国公司股票的外国持股人在发放红利前，将股票转移至德国银行，等到发放红利后，短短数天之内，再将股票收回。由此，德国银行通过复杂的程序，可以退得税款，与外国持股人"分享"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IhSV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宋祖英率文工团赴南中国海多个岛礁慰问演出</a>
 </h2>
 <p>
@@ -726,59 +745,6 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IgEp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TTIP秘密文件曝光</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国政府在TTIP（跨大西洋贸易与投资伙伴关系协定）谈判中对欧洲方面的压力要远大于迄今人们所知道的程度。《南德意志报》、西德意志电台和北德意志电台等多家德国媒体得到的秘密谈判文件显示了这一点。环保组织"绿色和平"首先向媒体提供了总共有240页的这些文件。本周一（5月2日），所有人都可阅读到相关文件。</p>
-<p>
-<b>一场"梦魇"</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19228607/19228501" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19228501_404,00.jpg" alt="Berlin TTIP Infoveranstaltung" title="柏林的一个TTIP信息交流场所"></a>
-<p>柏林的一个TTIP信息交流场所</p>
-</div>
-<p>绿色和平组织尤其担心，达成TTIP后，欧洲的环保标准将受到威胁。根据美方谈判者的设想，未来将实行美国的"风险原则"。由此可能造成的后果是，欧洲内部对之有激烈争议、迄今在许多国家遭禁的转基因植物和食品都可以种植和消费，直到它们的有害性得到证实为止。</p>
-<p>
-绿色和平组织贸易问题专家克尼尔施（Jürgen Knirsch）表示，这就像是"一场梦魇"，人们所忧虑的东西很快就有可能变成赤裸的现实。多名熟悉谈判情况的人士证实了媒体看到的这些文件的真实性。</p>
-<p>
-《南意志报》根据曝光文件报道说，华盛顿方面威胁欧盟，如果欧盟不同意进口更多美国农产品，美方将就对欧洲汽车业设限。此外，拒绝接受欧方的愿望，在与跨国康采恩发生争议时，由公共司法模式替代引起争议的私人仲裁模式。该报指出，随着相关秘密文件的曝光，各国公民首次得以一窥美欧TTIP谈判的真实内幕。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19228607/19228489" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19228489_404,00.jpg" alt="Berlin Wirtschaftsministerium TTIP-Dokumente Leseraum" title="德国联邦议员迄今也只能在专设的经济部阅览室内读到TTIP谈判文件（2016.1.28）"></a>
-<p>德国联邦议员迄今也只能在专设的经济部阅览室内读到TTIP谈判文件（2016.1.28）</p>
-</div>
-<p>美欧TTIP谈判启动近3年来，对双方到底在谈判什么，公众主要只能猜测。这也导致了对TTIP反对态度的增加。欧盟方面总是公布本方的建议，美方则坚持不对外透露自己的立场。即使是德国议员迄今也只能在设于联邦经济部的阅览室内阅读相关材料。</p>
-<p>
-<b>转基因食品很快成常态？</b></p>
-<p>
-联邦德国消费者保护中心联合会主席团成员米勒（Klaus Müller）对媒体表示，从这些内部文件中了解到美方的要求到底何在，非常有意义。他指出，消费者保护组织迄今关于美方意图在TTIP谈判中与食品市场领域所达到目的有关的各种担心，几乎都从这些文件中得到了证实。他警告说，一旦签署并实施现有形式的TTIP，转基因食品就有可能在欧洲也很快成为常态。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19228607/19212043" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19212043_404,00.jpg" alt="Barack Obama Angela Merkel Hannover Messe " title="奥巴马和默克尔敦促加快谈判进程"></a>
-<p>奥巴马和默克尔敦促加快谈判进程</p>
-</div> 
-<p>
-美国总统奥巴马和联邦德国总理默克尔上周在汉诺威会晤时敦促加快TTIP 谈判进程。默克尔强调说，从欧洲人角度看，欧美之间签署自贸协议对欧洲的经济增长而言极其重要。奥巴马也表示，希望在2017年1月之前完成谈判。不过，鉴于下届总统选举，他也认为，TTIP不会在这么短的时间里得到国会批准。</p>
-
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

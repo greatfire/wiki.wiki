@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_military_hostpital_scandal" target="bbc-mirror">“魏则西事件”：谁在监管“为民服务”的军队医院</a>
+</h2>
+<p>军队医院的监管明显存在真空。如果是面向普通民众的公立医院，那就应该接受卫生部门监管；但军队医院的人事管理权和所有权又属于军方。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_reef_military_performance" target="bbc-mirror">中国军方歌手宋祖英前往南海永暑礁演出</a>
 </h2>
 <p>在中国海军组织下，海政文工团团长宋祖英周一晚上（5月2日）带领团员，前往南海有主权争议的永暑礁为官兵表演歌舞。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_canada_wildfire" target="bbc-mirror">加拿大艾伯塔省丛林大火麦克默里堡全市紧急撤离</a>
+</h2>
+<p>加拿大西部艾伯塔省发生丛林大火，威胁油砂重镇麦克默里堡，当局下令全市6万名居民紧急疏散。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160503_solar_impulse_10th_leg" target="bbc-mirror">世界最大太阳能飞机开始横跨美国大陆</a>
 </h2>
 <p>太阳能飞机“阳光动力”号从美国西岸的加州起飞，正飞往亚利桑那州凤凰城市郊的古德伊尔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_64_miao_release" target="bbc-mirror">六四最后“刑事犯”苗德顺10月将获释</a>
-</h2>
-<p>在美国的人权组织“对话基金会”称，因参与六四抗议被监禁近28载的苗德顺将10月获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_nkorea_rupert_wingfield_hayes" target="bbc-mirror">访朝特稿：不爱说话的朝鲜陪同官员</a>
-</h2>
-<p>BBC记者傅东飞陪同三位诺贝尔奖得主和列支敦士登阿尔弗莱德王子访问朝鲜，一路遇到当地的各种人物，逐渐揭开朝鲜的神秘面纱。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
