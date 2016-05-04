@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_china_tiens" target="bbc-mirror">天狮集团送2500名雇员赴西班牙旅游</a>
+</h2>
+<p>中国天狮集团在去年送6400名雇员赴法国旅游后，据称今年安排2500名员工赴西班牙旅游。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_vietnam_camranhairport" target="bbc-mirror">越南金兰机场总监否认官员殴打中国乘客</a>
 </h2>
 <p>越南芽庄的金兰国际机场的总监否认机场工作人员周一（5月2日）在飞机延误导致冲突时，殴打中国的游客。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇退出选举，使特朗普成为有绝对领先优势的候选人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_ngo_law" target="bbc-mirror">联合国批评中国NGO管理法 北京称“偏见”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>美国苹果公司在“IPHONE”商标争夺战最终败诉，意味着苹果公司无法在中国垄断IPHONE的商标。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160504_coc_china_private_hospital_putian" target="bbc-mirror">大家谈中国：莆田系告诉我们民营医院并非救世主</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>军队医院的监管明显存在真空。如果是面向普通民众的公立医院，那就应该接受卫生部门监管；但军队医院的人事管理权和所有权又属于军方。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160504_press_review_military_recruit_video" target="bbc-mirror">英媒：中国军队推出喊“杀”视频吸引年轻一代</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_sports_ministry_anti-graft" target="bbc-mirror">中共中纪委约谈体总局官员加强反腐败</a>
 </h2>
 <p>中纪委监察部网站公布指，该反腐机构认为中国个别体育项目管理单位对反腐建设责任履行不到位，约谈了17个单位的纪委书记。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州水域四人失踪　一人为香港居民</a>
-</h2>
-<p>马来西亚当局正在沙巴州海域搜寻四名乘搭快艇时失踪人员，他们分别是一名香港居民、两名西班牙人和一名大马人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
