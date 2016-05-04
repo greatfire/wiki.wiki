@@ -63,7 +63,7 @@
 </h2>
 <p>莱斯特夺得本赛季的英超冠军，谱写了传奇篇章。但是这能够算是运动史上的最伟大奇迹吗？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160503_solar_impulse_10th_leg" target="bbc-mirror">世界最大太阳能飞机开始横跨美国大陆</a>
 </h2>
