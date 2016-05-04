@@ -69,7 +69,7 @@
 </h2>
 <p>欧盟委员会提出庇护法律改革建议，拟对拒绝按配额收容难民的成员国征收罚金，估计数额为每名难民约25万欧元。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160504_focus_on_china_us_election" target="bbc-mirror">透视中国：中国在乎美国总统参选人“敲打中国”吗？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>军队医院的监管明显存在真空。如果是面向普通民众的公立医院，那就应该接受卫生部门监管；但军队医院的人事管理权和所有权又属于军方。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160504_press_review_military_recruit_video" target="bbc-mirror">英媒：中国军队推出喊“杀”视频吸引年轻一代</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>在中国海军组织下，海政文工团团长宋祖英周一晚上（5月2日）带领团员，前往南海有主权争议的永暑礁为官兵表演歌舞。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_canada_wildfire" target="bbc-mirror">加拿大艾伯塔省丛林大火麦克默里堡全市紧急撤离</a>
 </h2>
 <p>加拿大西部艾伯塔省发生丛林大火，威胁油砂重镇麦克默里堡，当局下令全市6万名居民紧急疏散。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_sports_ministry_anti-graft" target="bbc-mirror">中共中纪委约谈体总局官员加强反腐败</a>
 </h2>
