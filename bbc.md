@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
+</h2>
+<p>吴哥窟大象暴毙街头震撼人心。业界称想骑大象的西方游客确实减少了，但亚洲游客热情却越来越高。大象的悲惨命运何时是个头？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_military_hostpital_scandal" target="bbc-mirror">“魏则西事件”：谁在监管“为民服务”的军队医院</a>
 </h2>
 <p>军队医院的监管明显存在真空。如果是面向普通民众的公立医院，那就应该接受卫生部门监管；但军队医院的人事管理权和所有权又属于军方。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160504_press_review_military_recruit_video" target="bbc-mirror">英媒：中国军队推出喊“杀”视频吸引年轻一代</a>
+</h2>
+<p>英国媒体周三关注中国军方八一电视制作的征兵宣传片以及将被释放的最后一名天安门事件政治犯苗德顺。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>中国公安部刑事侦查局周二通报，公安部发布A级通缉令的十大电信诈骗犯罪嫌疑人文龙坚在广西南宁落网。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_hostages_philippines_video_plea" target="bbc-mirror">菲律宾伊斯兰民兵公布勒索录像并威胁再杀人质</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_spain_king_election" target="bbc-mirror">西班牙国王下令解散国会重新举行大选</a>
 </h2>
 <p>西班牙国王费利佩六世签署了诏令，为解决四个主要政党之间僵持不下的政治困局而解散该国的议会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_greatest_sport_story" target="bbc-mirror">比一比：莱斯特与运动史的其它奇迹</a>
-</h2>
-<p>莱斯特夺得本赛季的英超冠军，谱写了传奇篇章。但是这能够算是运动史上的最伟大奇迹吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160503_solar_impulse_10th_leg" target="bbc-mirror">世界最大太阳能飞机开始横跨美国大陆</a>
-</h2>
-<p>太阳能飞机“阳光动力”号从美国西岸的加州起飞，正飞往亚利桑那州凤凰城市郊的古德伊尔。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
