@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160504_london_mayor_candidates" target="bbc-mirror">伦敦市长选举在即：各党候选人简介</a>
+</h2>
+<p>伦敦市长这个位置在英国政治上举足轻重，向来是个大小政党必争之地。 周四（5月5日）选出新市长。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_migrants_fine" target="bbc-mirror">欧盟商讨修法 成员国拒收难民将被重罚</a>
 </h2>
 <p>欧盟委员会提出庇护法律改革建议，拟对拒绝按配额收容难民的成员国征收罚金，估计数额为每名难民约25万欧元。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160503_china_media_mornitoring" target="bbc-mirror">世界新闻自由日中国呼吁更严控媒体</a>
 </h2>
 <p>5月3日是世界新闻自由日，中国媒体告诫新闻机构需要更仔细审核其内容，避免丧失人民的信任和尊重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
-</h2>
-<p>美国国防部长卡特指责俄国“炫耀核武”，有意破坏国际秩序。他说，他对与莫斯科关系出现紧张感到遗憾，但是表示美国必须在北约东翼“侧重防御”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
