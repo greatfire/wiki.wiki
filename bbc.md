@@ -21,7 +21,7 @@
 </h2>
 <p>军队医院的监管明显存在真空。如果是面向普通民众的公立医院，那就应该接受卫生部门监管；但军队医院的人事管理权和所有权又属于军方。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_reef_military_performance" target="bbc-mirror">中国军方歌手宋祖英前往南海永暑礁演出</a>
 </h2>
