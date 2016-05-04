@@ -63,7 +63,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">要么接收难民，要么拿钱！</a>
 </h2>
@@ -323,7 +323,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhV0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">合法就合理吗？德国银行帮外国投资者避税引争议</a>
 </h2>
@@ -402,7 +402,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件：贾庆林女婿涉离岸公司</a>
 </h2>
