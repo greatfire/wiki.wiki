@@ -57,7 +57,7 @@
 </h2>
 <p>美国国防部长卡特指责俄国“炫耀核武”，有意破坏国际秩序。他说，他对与莫斯科关系出现紧张感到遗憾，但是表示美国必须在北约东翼“侧重防御”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160503_hkreview_hk_shopping_may_day" target="bbc-mirror">香港观察：黄金周启示--香港旅游业何去何从？</a>
 </h2>
