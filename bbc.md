@@ -45,7 +45,7 @@
 </h2>
 <p>马来西亚当局正在沙巴州海域搜寻四名乘搭快艇时失踪人员，他们分别是一名香港居民、两名西班牙人和一名大马人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_taiwan_ma_taiping_island" target="bbc-mirror">马英九卸任前夕 再派“访视团”登太平岛</a>
 </h2>
