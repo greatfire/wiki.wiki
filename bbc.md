@@ -93,7 +93,7 @@
 </h2>
 <p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国媒体周三关注中国军方八一电视制作的征兵宣传片以及将被释放的最后一名天安门事件政治犯苗德顺。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_reef_military_performance" target="bbc-mirror">中国军方歌手宋祖英前往南海永暑礁演出</a>
 </h2>
