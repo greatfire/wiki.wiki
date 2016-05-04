@@ -93,7 +93,7 @@
 </h2>
 <p>据消息人士对BBC表示，欧盟将从周三开始有条件批准对土耳其公民入境实施免签政策。但欧盟外交官表示，土耳其目前仅满足了约一半的条件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_weizexi_hospital_investigation" target="bbc-mirror">魏则西事件：中国当局调查涉案武警医院</a>
 </h2>
