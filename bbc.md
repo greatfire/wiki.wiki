@@ -45,7 +45,7 @@
 </h2>
 <p>特朗普现在可以为共和党代表大会和秋天的大选作准备了，而希拉里·克林顿则需要准备对付这个非常规的共和党对手。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_iphone_brand_china" target="bbc-mirror">苹果失去在华垄断IPHONE商标权利</a>
 </h2>
@@ -123,19 +123,19 @@
 </h2>
 <p>联合国人权专家周二（5月3日）呼吁中国废除境外非政府组织（NGO）管理法草案，指草案会打压中国境内异见。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹退出共和党初选</a>
 </h2>
 <p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹宣布退出共和党初选</a>
 </h2>
 <p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
