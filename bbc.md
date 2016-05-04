@@ -63,7 +63,7 @@
 </h2>
 <p>印尼一个偏远的村庄的渔民捡到一个充气娃娃性玩具，误以为是“天使”，警方调查后将其没收。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160503_china_media_mornitoring" target="bbc-mirror">世界新闻自由日中国呼吁更严控媒体</a>
 </h2>
