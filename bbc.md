@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_guangxi_telecom_fraud_suspect" target="bbc-mirror">中国十大电信诈骗嫌犯文龙坚广西落网</a>
+</h2>
+<p>中国公安部刑事侦查局周二通报，公安部发布A级通缉令的十大电信诈骗犯罪嫌疑人文龙坚在广西南宁落网。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_hostages_philippines_video_plea" target="bbc-mirror">菲律宾伊斯兰民兵公布勒索录像并威胁再杀人质</a>
 </h2>
 <p>在加拿大籍人质约翰‧里斯德尔被斩首一个星期之后，菲律宾伊斯兰武装民兵威胁说，如果不交出赎金，另外三名被绑架的人质将被杀害。</p>
@@ -27,19 +33,19 @@
 </h2>
 <p>联合国人权专家周二（5月3日）呼吁中国废除境外非政府组织（NGO）管理法草案，指草案会打压中国境内异见。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹退出共和党初选</a>
 </h2>
 <p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹宣布退出共和党初选</a>
 </h2>
 <p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_indonesia_sexdoll" target="bbc-mirror">印尼警方没收被人误作“天使”的性玩具</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>5月3日是世界新闻自由日，中国媒体告诫新闻机构需要更仔细审核其内容，避免丧失人民的信任和尊重。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160503_leicester_fivethings" target="bbc-mirror">英超黑马莱斯特：你可能不知道的5件事</a>
 </h2>
 <p>莱斯特城终于拿到了英超冠军，创造了历史。不过你是否了解与这支球队发展有关的5件事呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_taiwan_death_inmate_release" target="bbc-mirror">台湾死刑犯郑性泽被拘14年后暂时获释</a>
-</h2>
-<p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
