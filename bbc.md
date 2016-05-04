@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_hongkong_chinese_putonghua" target="bbc-mirror">香港民意调查：八成受访者赞成学普通话</a>
+</h2>
+<p>香港中文大学一项调查发现，超过八成受访市民赞成在中小学教授普通话，但在学习简体字方面则意见相当分歧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_turkey_visa" target="bbc-mirror">欧盟建议有条件批准土耳其人申根区免签</a>
 </h2>
 <p>欧盟委员会建议有条件批准对土耳其公民入境申根区实施免签政策。但是 欧盟说，土耳其还有工作要做，而且需要增加“紧迫感”。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国公安部刑事侦查局周二通报，公安部发布A级通缉令的十大电信诈骗犯罪嫌疑人文龙坚在广西南宁落网。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_hostages_philippines_video_plea" target="bbc-mirror">菲律宾伊斯兰民兵公布勒索录像并威胁再杀人质</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹退出共和党初选</a>
-</h2>
-<p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹宣布退出共和党初选</a>
 </h2>
 <p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
 <p>
