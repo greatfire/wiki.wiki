@@ -48,7 +48,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">要么接收难民，要么拿钱！</a>
 </h2>
@@ -121,7 +121,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ihim?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后一名天安门狱犯将获释</a>
 </h2>
@@ -141,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ihgw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">500欧元纸币面临取缔</a>
 </h2>
