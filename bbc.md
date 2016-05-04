@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_ngo_law" target="bbc-mirror">联合国批评中国NGO管理法 北京称“偏见”</a>
+</h2>
+<p>中国政府对联合国批评中国一项有关管理外国非政府组织的新法律作出回应，形容联合国的批评“充满了对中国的偏见”，是“不实指责”。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_nkorea_university" target="bbc-mirror">视频：BBC记者参观朝鲜金日成大学</a>
 </h2>
 <p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>欧盟委员会提出庇护法律改革建议，拟对拒绝按配额收容难民的成员国征收罚金，估计数额为每名难民约25万欧元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160504_focus_on_china_us_election" target="bbc-mirror">透视中国：中国在乎美国总统参选人“敲打中国”吗？</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>军队医院的监管明显存在真空。如果是面向普通民众的公立医院，那就应该接受卫生部门监管；但军队医院的人事管理权和所有权又属于军方。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160504_press_review_military_recruit_video" target="bbc-mirror">英媒：中国军队推出喊“杀”视频吸引年轻一代</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_hostages_philippines_video_plea" target="bbc-mirror">菲律宾伊斯兰民兵公布勒索录像并威胁再杀人质</a>
 </h2>
 <p>在加拿大籍人质约翰‧里斯德尔被斩首一个星期之后，菲律宾伊斯兰武装民兵威胁说，如果不交出赎金，另外三名被绑架的人质将被杀害。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_united_nations_ngo" target="bbc-mirror">联合国人权专家呼吁中国废除监管境外NGO草案</a>
-</h2>
-<p>联合国人权专家周二（5月3日）呼吁中国废除境外非政府组织（NGO）管理法草案，指草案会打压中国境内异见。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
