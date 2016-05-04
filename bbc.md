@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_hostages_philippines_video_plea" target="bbc-mirror">菲律宾伊斯兰民兵公布勒索录像并威胁再杀人质</a>
+</h2>
+<p>在加拿大籍人质约翰‧里斯德尔被斩首一个星期之后，菲律宾伊斯兰武装民兵威胁说，如果不交出赎金，另外三名被绑架的人质将被杀害。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_united_nations_ngo" target="bbc-mirror">联合国人权专家呼吁中国废除监管境外NGO草案</a>
+</h2>
+<p>联合国人权专家周二（5月3日）呼吁中国废除境外非政府组织（NGO）管理法草案，指草案会打压中国境内异见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹退出共和党初选</a>
 </h2>
 <p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹宣布退出共和党初选</a>
+</h2>
+<p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_indonesia_sexdoll" target="bbc-mirror">印尼警方没收被人误作“天使”的性玩具</a>
 </h2>
@@ -33,7 +51,7 @@
 </h2>
 <p>5月3日是世界新闻自由日，中国媒体告诫新闻机构需要更仔细审核其内容，避免丧失人民的信任和尊重。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_taiwan_death_inmate_release" target="bbc-mirror">台湾死刑犯郑性泽被拘14年后暂时获释</a>
 </h2>
 <p>因为被指控开枪射杀警察而被判处死刑的郑性泽，因为检察官提出重审，经法院裁定暂时获释。他在获释步出法院的时候说“自由的感觉真好”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160503_coc_cancer_drug" target="bbc-mirror">大家谈中国：先救癌患者生命 再谈科技创新</a>
-</h2>
-<p>当知识创造的财富绝大多数流向了1%的富裕阶级，挤压的不仅仅是普通人的生存空间，还有整个社会本就奢侈的向上流动的机会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160503_apple_cook_china_forecast" target="bbc-mirror">苹果八连跌 库克重申“看好”中国中产</a>
-</h2>
-<p>苹果股价八连跌，市值损失800亿美元。总裁库克重申看好中国，认为股价波动是反应过激。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_ana_weizexi_responsibility" target="bbc-mirror">观察：魏则西之死 怪谁？</a>
-</h2>
-<p>一个身患罕见绝症、迄今没有已知的有效疗法的中国年轻病人死了，为什么激起全国人如此的愤怒？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
