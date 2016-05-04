@@ -39,7 +39,7 @@
 </h2>
 <p>黄金周刚过去，香港的旅游业是进入寒冬，还是是时候要转型了？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160503_vid_nkorea_mayday_fun" target="bbc-mirror">视频：在神秘国度朝鲜欢度五一节</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>太阳能飞机“阳光动力”号从美国西岸的加州起飞，正飞往亚利桑那州凤凰城市郊的古德伊尔。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_china_64_miao_release" target="bbc-mirror">六四最后“刑事犯”苗德顺10月将获释</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC记者傅东飞陪同三位诺贝尔奖得主和列支敦士登阿尔弗莱德王子访问朝鲜，一路遇到当地的各种人物，逐渐揭开朝鲜的神秘面纱。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_taiwan_china_entertainer_luhan_visa" target="bbc-mirror">台湾移民署禁止中国艺人鹿晗入境两年</a>
 </h2>
