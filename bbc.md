@@ -21,7 +21,7 @@
 </h2>
 <p>中国议题一直是美国总统大选中的外交话题，多负面且极具争议。分析人士指出，这一方面突出中国本身的变化，另一方面也凸显中美之间复杂和交融的利益格局。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_iphone_brand_china" target="bbc-mirror">苹果失去在华垄断IPHONE商标权利</a>
 </h2>
