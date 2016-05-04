@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_sports_ministry_anti-graft" target="bbc-mirror">中共中纪委约谈体总局官员加强反腐败</a>
+</h2>
+<p>中纪委监察部网站公布指，该反腐机构认为中国个别体育项目管理单位对反腐建设责任履行不到位，约谈了17个单位的纪委书记。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州水域四人失踪　一人为香港居民</a>
 </h2>
 <p>马来西亚当局正在沙巴州海域搜寻四名乘搭快艇时失踪人员，他们分别是一名香港居民、两名西班牙人和一名大马人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_taiwan_china_entertainer_luhan_visa" target="bbc-mirror">台湾移民署禁止中国艺人鹿晗入境两年</a>
 </h2>
 <p>台湾移民主管单位确定中国艺人鹿晗在台活动“不符合”申请入境目的，限令他十天之内出境、并列管两年不能申请到台湾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_eu_turkey_visa" target="bbc-mirror">欧盟将有条件批准土耳其人免签前往申根区</a>
-</h2>
-<p>据消息人士对BBC表示，欧盟将从周三开始有条件批准对土耳其公民入境实施免签政策。但欧盟外交官表示，土耳其目前仅满足了约一半的条件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
