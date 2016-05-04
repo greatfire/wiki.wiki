@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_vietnam_camranhairport" target="bbc-mirror">越南金兰机场总监否认官员殴打中国乘客</a>
+</h2>
+<p>越南芽庄的金兰国际机场的总监否认机场工作人员周一（5月2日）在飞机延误导致冲突时，殴打中国的游客。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手退出</a>
 </h2>
 <p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇退出选举，使特朗普成为有绝对领先优势的候选人。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州水域四人失踪　一人为香港居民</a>
 </h2>
 <p>马来西亚当局正在沙巴州海域搜寻四名乘搭快艇时失踪人员，他们分别是一名香港居民、两名西班牙人和一名大马人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_taiwan_ma_taiping_island" target="bbc-mirror">马英九卸任前夕 再派“访视团”登太平岛</a>
-</h2>
-<p>台湾官方即将于5月5日再度组访视团前往南海太平岛，对于海牙“南海仲裁案”宣判前，希望再次“宣示主权”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
