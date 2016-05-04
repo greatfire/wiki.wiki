@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟委员会建议有条件批准对土耳其公民入境申根区实施免签政策。但是 欧盟说，土耳其还有工作要做，而且需要增加“紧迫感”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160504_london_mayor_candidates" target="bbc-mirror">伦敦市长选举在即：各党候选人简介</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾官方即将于5月5日再度组访视团前往南海太平岛，对于海牙“南海仲裁案”宣判前，希望再次“宣示主权”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_guangxi_telecom_fraud_suspect" target="bbc-mirror">中国十大电信诈骗嫌犯文龙坚广西落网</a>
 </h2>
