@@ -45,7 +45,7 @@
 </h2>
 <p>中国公安部刑事侦查局周二通报，公安部发布A级通缉令的十大电信诈骗犯罪嫌疑人文龙坚在广西南宁落网。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_hostages_philippines_video_plea" target="bbc-mirror">菲律宾伊斯兰民兵公布勒索录像并威胁再杀人质</a>
 </h2>
