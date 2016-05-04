@@ -39,7 +39,7 @@
 </h2>
 <p>台湾电信诈骗嫌犯在中国审理如何牵动司法主权、两案法制异同以及两岸关系？BBC中文网与您谷歌环聊。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_nkorea_university" target="bbc-mirror">视频：BBC记者参观朝鲜金日成大学</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国媒体周三关注中国军方八一电视制作的征兵宣传片以及将被释放的最后一名天安门事件政治犯苗德顺。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_reef_military_performance" target="bbc-mirror">中国军方歌手宋祖英前往南海永暑礁演出</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中纪委监察部网站公布指，该反腐机构认为中国个别体育项目管理单位对反腐建设责任履行不到位，约谈了17个单位的纪委书记。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州水域四人失踪　一人为香港居民</a>
 </h2>
