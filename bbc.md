@@ -51,7 +51,7 @@
 </h2>
 <p>近日魏则西和百度推广事件成为举国议论的热门话题，关于互联网引擎操纵搜索结果的争议不独百度有。世界搜索巨头谷歌主宰市场也引起不少人担忧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_spain_king_election" target="bbc-mirror">西班牙国王下令解散国会重新举行大选</a>
 </h2>
