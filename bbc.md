@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_turkey_visa" target="bbc-mirror">欧盟建议有条件批准土耳其人申根区免签</a>
+</h2>
+<p>欧盟委员会建议有条件批准对土耳其公民入境申根区实施免签政策。但是 欧盟说，土耳其还有工作要做，而且需要增加“紧迫感”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160504_london_mayor_candidates" target="bbc-mirror">伦敦市长选举在即：各党候选人简介</a>
 </h2>
 <p>伦敦市长这个位置在英国政治上举足轻重，向来是个大小政党必争之地。 周四（5月5日）选出新市长。</p>
@@ -130,12 +136,6 @@
 <p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_indonesia_sexdoll" target="bbc-mirror">印尼警方没收被人误作“天使”的性玩具</a>
-</h2>
-<p>印尼一个偏远的村庄的渔民捡到一个充气娃娃性玩具，误以为是“天使”，警方调查后将其没收。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
