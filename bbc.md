@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_hangout_taiwan_china_fraud" target="bbc-mirror">视频讨论回放：中国审理台湾嫌犯是否合理？</a>
+</h2>
+<p>台湾电信诈骗嫌犯在中国审理如何牵动司法主权、两案法制异同以及两岸关系？BBC中文网与您谷歌环聊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_nkorea_university" target="bbc-mirror">视频：BBC记者参观朝鲜金日成大学</a>
 </h2>
 <p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国议题一直是美国总统大选中的外交话题，多负面且极具争议。分析人士指出，这一方面突出中国本身的变化，另一方面也凸显中美之间复杂和交融的利益格局。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_trump_clinton" target="bbc-mirror">美国大选：特朗普对决希拉里胜算几何？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_guangxi_telecom_fraud_suspect" target="bbc-mirror">中国十大电信诈骗嫌犯文龙坚广西落网</a>
 </h2>
 <p>中国公安部刑事侦查局周二通报，公安部发布A级通缉令的十大电信诈骗犯罪嫌疑人文龙坚在广西南宁落网。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_hostages_philippines_video_plea" target="bbc-mirror">菲律宾伊斯兰民兵公布勒索录像并威胁再杀人质</a>
-</h2>
-<p>在加拿大籍人质约翰‧里斯德尔被斩首一个星期之后，菲律宾伊斯兰武装民兵威胁说，如果不交出赎金，另外三名被绑架的人质将被杀害。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
