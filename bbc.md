@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州水域四人失踪　一人为香港居民</a>
+</h2>
+<p>马来西亚当局正在沙巴州海域搜寻四名乘搭快艇时失踪人员，他们分别是一名香港居民、两名西班牙人和一名大马人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_taiwan_ma_taiping_island" target="bbc-mirror">马英九卸任前夕 再派“访视团”登太平岛</a>
 </h2>
 <p>台湾官方即将于5月5日再度组访视团前往南海太平岛，对于海牙“南海仲裁案”宣判前，希望再次“宣示主权”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_eu_turkey_visa" target="bbc-mirror">欧盟将有条件批准土耳其人免签前往申根区</a>
 </h2>
 <p>据消息人士对BBC表示，欧盟将从周三开始有条件批准对土耳其公民入境实施免签政策。但欧盟外交官表示，土耳其目前仅满足了约一半的条件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_weizexi_hospital_investigation" target="bbc-mirror">魏则西事件：中国当局调查涉案武警医院</a>
-</h2>
-<p>大学生魏则西去世消息，引起舆论对“莆田系”游医、武警北京总队第二医院以及百度推广服务的关注，事件不断发酵，在中国引起新一轮诚信危机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
