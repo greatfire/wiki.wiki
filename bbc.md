@@ -33,7 +33,7 @@
 </h2>
 <p>美国国防部长卡特指责俄国“炫耀核武”，有意破坏国际秩序。他说，他对与莫斯科关系出现紧张感到遗憾，但是表示美国必须在北约东翼“侧重防御”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160503_hkreview_hk_shopping_may_day" target="bbc-mirror">香港观察：黄金周启示--香港旅游业何去何从？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>西班牙国王费利佩六世签署了诏令，为解决四个主要政党之间僵持不下的政治困局而解散该国的议会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_greatest_sport_story" target="bbc-mirror">比一比：莱斯特与运动史的其它奇迹</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC记者傅东飞陪同三位诺贝尔奖得主和列支敦士登阿尔弗莱德王子访问朝鲜，一路遇到当地的各种人物，逐渐揭开朝鲜的神秘面纱。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_taiwan_china_entertainer_luhan_visa" target="bbc-mirror">台湾移民署禁止中国艺人鹿晗入境两年</a>
 </h2>
