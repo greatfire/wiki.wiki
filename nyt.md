@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160504/t04marines/" target="nyt-mirror">父辈的旗帜，儿子的质疑</a>
+</h2>
+<p>一段二战历史的细节引发了新的疑问。畅销书《父辈的旗帜》的作者布拉德利最近表示，他的父亲虽然参加了硫磺岛战役，但很可能并没有出现在那张著名的升旗照片里。                Joe Rosenthal/Associated Press                1945年2月23日，美国军人在硫磺岛折钵山山顶插上美国国旗。                华盛顿——最具代表性的二战题材照片之一《硫磺岛上升起星条旗》中的一位美国军人的身份，遭到了他儿子的质疑，后者曾写过一本畅销书纪念父亲在其中扮演的角色。著有《父辈的旗帜》(Flags of Our Fathers)一书的詹姆斯·布拉德...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160504/c04russia/" target="nyt-mirror">俄罗斯经济陷入泥潭，普京不是万能的</a>
 </h2>
 <p>俄罗斯正处在普京掌权以来最漫长的衰退中。普京无所不能的强人领袖形象被动摇，而且，因为大权独揽，这意味着他还必须为“手下所有的蠢货负责”。                James Hill for The New York Times                3月，俄罗斯皮卡列沃一家生产氧化铝的工厂的正门。氧化铝是熔炼铝时要用到的一种化合物。俄罗斯经济衰退使当地的工业基础遭受重创。                                    James Hill for The New York Times                    在皮卡列沃一家生产氧化铝的工厂里...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinabrand/" target="nyt-mirror">中国公司山寨知名运动品牌安德玛遭质疑</a>
 </h2>
 <p>中国消费者似乎已厌倦了自己国家的山寨产品。新品牌安可玛汀因产品标识与知名运动品牌安德玛高度雷同而遭到网民的尖锐批评和质疑。安德玛公司也表示将诉诸法律行为。                Justin Sullivan/Getty Images                安德玛在中国的发展一直顺风顺水，今年一季度在这里的销售额同比上涨近两倍。                香港——新英格兰爱国者队(New England Patriots)四分卫汤姆·布拉迪(Tom Brady)和他的模特妻子吉赛尔·邦臣(Gisele Bündchen)等人喜欢穿着这个知名运动品牌，而在中国这个最火热的市场...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160503/c03patel/" target="nyt-mirror">9·11后，我为本·拉登配音</a>
-</h2>
-<p>那时，我是一名刚刚进入电视台的实习生，负责给本·拉登发来的影像消息配音。我努力揣摩演绎，却只得到一句简短的评价：“别胡闹了”。                Al Jazeera, via Associated Press                2002年，一段来自奥萨马·本·拉登的视频。视频下方的字幕写着“声音来自奥萨马·本·拉登”。                能够作为正确的人出现在正确的时间和地点，这样的机会少之又少。通常情况下，不是有这样的遗憾就是那样的遗憾：地点对了，时间也正好――只是你不在场。那年我22岁，9·11袭击的前一天刚刚进入ABC台的“夜线”(Nightline...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
