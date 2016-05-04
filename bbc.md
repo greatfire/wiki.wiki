@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_nkorea_university" target="bbc-mirror">视频：BBC记者参观朝鲜金日成大学</a>
+</h2>
+<p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_hongkong_chinese_putonghua" target="bbc-mirror">香港民意调查：八成受访者赞成学普通话</a>
 </h2>
 <p>香港中文大学一项调查发现，超过八成受访市民赞成在中小学教授普通话，但在学习简体字方面则意见相当分歧。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>联合国人权专家周二（5月3日）呼吁中国废除境外非政府组织（NGO）管理法草案，指草案会打压中国境内异见。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_election_cruz_pulls_out_race" target="bbc-mirror">美国大选：克鲁兹退出共和党初选</a>
-</h2>
-<p>美国总统大选共和党参选者泰德·克鲁兹在印第安纳州初选中大败后宣布退选。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
