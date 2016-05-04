@@ -81,7 +81,7 @@
 </h2>
 <p>欧盟委员会提出庇护法律改革建议，拟对拒绝按配额收容难民的成员国征收罚金，估计数额为每名难民约25万欧元。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160504_focus_on_china_us_election" target="bbc-mirror">透视中国：中国在乎美国总统参选人“敲打中国”吗？</a>
 </h2>
