@@ -21,7 +21,7 @@
 </h2>
 <p>在加拿大籍人质约翰‧里斯德尔被斩首一个星期之后，菲律宾伊斯兰武装民兵威胁说，如果不交出赎金，另外三名被绑架的人质将被杀害。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_united_nations_ngo" target="bbc-mirror">联合国人权专家呼吁中国废除监管境外NGO草案</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>印尼一个偏远的村庄的渔民捡到一个充气娃娃性玩具，误以为是“天使”，警方调查后将其没收。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160503_china_media_mornitoring" target="bbc-mirror">世界新闻自由日中国呼吁更严控媒体</a>
 </h2>
