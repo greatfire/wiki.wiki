@@ -81,7 +81,7 @@
 </h2>
 <p>特朗普现在可以为共和党代表大会和秋天的大选作准备了，而希拉里·克林顿则需要准备对付这个非常规的共和党对手。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_iphone_brand_china" target="bbc-mirror">苹果失去在华垄断IPHONE商标权利</a>
 </h2>
