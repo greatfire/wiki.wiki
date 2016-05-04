@@ -122,7 +122,7 @@
 </h2>
 <p>中国最新一轮扩大支出、放松信贷的刺激经济举措，使资金涌入大宗商品市场，抬高多种商品的期货价格。自三月以来，鸡蛋期价飙升三分之一。保增长的努力显示出潜在风险。                How Hwee Young/European Pressphoto Agency                目前尚不清楚，鸡蛋期价飙升是否会影响现货价格。图为北京的一个市场。                                    Wang Zhao/Agence France-Presse — Getty Images                    中国河北省邯郸市一家钢铁厂的仓...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160503/t03obama/" target="nyt-mirror">白宫记者晚宴，“段子手”奥巴马的告别秀</a>
 </h2>
