@@ -39,7 +39,7 @@
 </h2>
 <p>在加拿大籍人质约翰‧里斯德尔被斩首一个星期之后，菲律宾伊斯兰武装民兵威胁说，如果不交出赎金，另外三名被绑架的人质将被杀害。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_united_nations_ngo" target="bbc-mirror">联合国人权专家呼吁中国废除监管境外NGO草案</a>
 </h2>
