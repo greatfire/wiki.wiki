@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_reef_military_performance" target="bbc-mirror">中国军方歌手宋祖英前往南海永暑礁演出</a>
+</h2>
+<p>在中国海军组织下，海政文工团团长宋祖英周一晚上（5月2日）带领团员，前往南海有主权争议的永暑礁为官兵表演歌舞。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_sports_ministry_anti-graft" target="bbc-mirror">中共中纪委约谈体总局官员加强反腐败</a>
 </h2>
 <p>中纪委监察部网站公布指，该反腐机构认为中国个别体育项目管理单位对反腐建设责任履行不到位，约谈了17个单位的纪委书记。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州水域四人失踪　一人为香港居民</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>在加拿大籍人质约翰‧里斯德尔被斩首一个星期之后，菲律宾伊斯兰武装民兵威胁说，如果不交出赎金，另外三名被绑架的人质将被杀害。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_united_nations_ngo" target="bbc-mirror">联合国人权专家呼吁中国废除监管境外NGO草案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_nkorea_rupert_wingfield_hayes" target="bbc-mirror">访朝特稿：不爱说话的朝鲜陪同官员</a>
 </h2>
 <p>BBC记者傅东飞陪同三位诺贝尔奖得主和列支敦士登阿尔弗莱德王子访问朝鲜，一路遇到当地的各种人物，逐渐揭开朝鲜的神秘面纱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_taiwan_china_entertainer_luhan_visa" target="bbc-mirror">台湾移民署禁止中国艺人鹿晗入境两年</a>
-</h2>
-<p>台湾移民主管单位确定中国艺人鹿晗在台活动“不符合”申请入境目的，限令他十天之内出境、并列管两年不能申请到台湾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
