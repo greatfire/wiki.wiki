@@ -50,7 +50,13 @@
 </h2>
 <p>21岁的大学生魏则西之死引发舆论对百度搜索竞价排名、武警北京总队第二医院及莆田系医疗机构的质疑与声讨。中国官方宣布对百度公司及涉事医院进行调查。                Greg Baker/Agence France-Presse — Getty Images                位于北京的百度总部。这家搜索引擎巨头因对医疗相关信息的处理招致批评。                香港——中国监管机构已开始调查互联网巨头百度，此前，一名最近去世的大学生曾表示，他从百度的搜索引擎查到的癌症治疗信息是误导。这名学生叫魏则西，来自陕西省中部，于4月12日因滑膜肉瘤去世，享年21岁，那...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160504/c04bae/" target="nyt-mirror">被朝鲜囚禁最久的美国人回忆劳改营中的磨难</a>
+</h2>
+<p>美国传教士肯尼斯·裴是被朝鲜关押时间最长的美国公民。他在周二上市的《不曾遗忘》一书中，披露了他在狱中经历磨难的细节。他被指控在朝鲜传教而入狱。                Todd Heisler/The New York Times                肯尼斯·裴本周四在纽约。作为被朝鲜囚禁时间最长的美国人，他写了一本书记载自己的被囚经历。                肯尼斯·裴(Kenneth Bae)表示，在被监禁的前四周里，朝鲜官员每日审问他达15小时之久，并且不耐烦地咆哮，直到他写出令人满意的自白书为止。不过他之后便获准阅读圣经与祷告。这些朝鲜官员告诉裴，美国没有人在乎...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160504/c04dumping/" target="nyt-mirror">中国钢材冲击欧美，贸易规则即将改写</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160503/t03cao/" target="nyt-mirror">把文革写进童话的曹文轩：人性价值观永不过时</a>
 </h2>
 <p>文革是曹文轩许多故事的背景，他说儿童文学首先应该为人性和正确的道德观打好基础，所以讲述那个年代的成长经历至关重要。“那么多令人心碎的故事，你怎么能避而不写？”                Gilles Sabrie for The New York Times                作家曹文轩在北京的家中。                                                        曹文轩的《山羊不吃天堂草》。                                        China Children's Press & Public...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160503/t03malia/" target="nyt-mirror">奥巴马长女马莉娅“间隔年”后上哈佛</a>
-</h2>
-<p>马莉娅此前的择校动向引发各方猜测，最终她选择了双亲的母校哈佛大学，成为该校大批总统子女学生中的一员。她将入学时间推迟到明年奥巴马卸任后，先度过一个“间隔年”。                Doug Mills/The New York Times                奥巴马夫妇及女儿马莉娅（左）和萨莎1月在白宫外。马莉娅选择就读哈佛大学，不过入学时间是2017年秋季，此前会度过一个“间隔年”。                                    Charlie Mahoney for The New York Times                    马莉...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
