@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手退出</a>
+</h2>
+<p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇退出选举，使特朗普成为有绝对领先优势的候选人。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_ngo_law" target="bbc-mirror">联合国批评中国NGO管理法 北京称“偏见”</a>
 </h2>
 <p>中国政府对联合国批评中国一项有关管理外国非政府组织的新法律作出回应，形容联合国的批评“充满了对中国的偏见”，是“不实指责”。</p>
@@ -130,12 +136,6 @@
 <p>台湾官方即将于5月5日再度组访视团前往南海太平岛，对于海牙“南海仲裁案”宣判前，希望再次“宣示主权”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_guangxi_telecom_fraud_suspect" target="bbc-mirror">中国十大电信诈骗嫌犯文龙坚广西落网</a>
-</h2>
-<p>中国公安部刑事侦查局周二通报，公安部发布A级通缉令的十大电信诈骗犯罪嫌疑人文龙坚在广西南宁落网。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
