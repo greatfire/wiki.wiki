@@ -21,7 +21,7 @@
 </h2>
 <p>中国天狮集团在去年送6400名雇员赴法国旅游后，据称今年安排2500名员工赴西班牙旅游。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_vietnam_camranhairport" target="bbc-mirror">越南金兰机场总监否认官员殴打中国乘客</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>特朗普现在可以为共和党代表大会和秋天的大选作准备了，而希拉里·克林顿则需要准备对付这个非常规的共和党对手。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_iphone_brand_china" target="bbc-mirror">苹果失去在华垄断IPHONE商标权利</a>
 </h2>
