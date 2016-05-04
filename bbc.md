@@ -39,7 +39,7 @@
 </h2>
 <p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_hongkong_chinese_putonghua" target="bbc-mirror">香港民意调查：八成受访者赞成学普通话</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>吴哥窟大象暴毙街头震撼人心。业界称想骑大象的西方游客确实减少了，但亚洲游客热情却越来越高。大象的悲惨命运何时是个头？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_military_hostpital_scandal" target="bbc-mirror">“魏则西事件”：谁在监管“为民服务”的军队医院</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>马来西亚当局正在沙巴州海域搜寻四名乘搭快艇时失踪人员，他们分别是一名香港居民、两名西班牙人和一名大马人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_taiwan_ma_taiping_island" target="bbc-mirror">马英九卸任前夕 再派“访视团”登太平岛</a>
 </h2>
 <p>台湾官方即将于5月5日再度组访视团前往南海太平岛，对于海牙“南海仲裁案”宣判前，希望再次“宣示主权”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
