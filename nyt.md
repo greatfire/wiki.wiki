@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160504/c04chinatiananmen/" target="nyt-mirror">最后一名在押“六四”囚犯苗德顺将获释</a>
+</h2>
+<p>据人权组织对话基金会称，“六四”最后一名在押囚犯苗德顺或将于今年10月获释。他因在天安门抗议期间向一辆起火的坦克扔箩筐被判处死缓。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                香港——一个人权组织称，一名男子将在今年晚些时候获释，他被认为是最后一名仍被囚禁的1989年天安门抗议活动参与者。根据对话基金会的消息，今年春天，苗德顺获得了11个月的减刑，这意味着他将...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160504/t04wit-brazil-erotika/" target="nyt-mirror">巴西拟建情色主题游乐园</a>
 </h2>
 <p>商人们计划打造名为“情色美地”的成人主题游乐园，内有情色雕塑公园、生殖器造型的碰碰车、供应催情餐点的小吃店等，不过，游客们将不被允许在园内翻云覆雨。                Illustration by Tamara Shopsin; Photo by druvo/istock.com                                情色雕塑公园？有了。 生殖器造型的碰碰车？有了。供应催情餐点的小吃店？也有了。在现场翻云覆雨？最好免了 。一群巴西企业家正设法在该国皮拉西卡巴市近郊、距圣保罗约两小时车程处打造一个名叫"情色美地"(ErotikaLand)的成人主题游乐园，并...</p>
@@ -141,12 +147,6 @@
 <p>白宫发表声明，称该法规将进一步压缩中国公民社会的空间，限制两国个人和机构间的交流。国务卿克里及一些利益相关方也对此表示担忧和失望。新法将于明年1月1日生效。                Fred Dufour/Agence France-Presse — Getty Images                上周四在北京，中国官员公布针对境外NGO的新限制措施。                北京——美国领导人和利益相关方对中国的一项新法律进行了尖锐批评，称它会导致中国民众和境外人士之间关系恶化。该法旨在控制和限制境外非政府组织（简称NGO）在中国开展活动。这项法律于上周四通过，而对它的批...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160328/c28dowd/" target="nyt-mirror">奥巴马最后的探戈</a>
-</h2>
-<p>在执政末期，奥巴马开始享受那份孤独中的自我坚持。他绕过国会和古巴改善关系，对恐怖袭击的反应冷静克制到近乎冷酷。                Carlos Barria/Reuters                美国总统贝拉克·奥巴马在阿根廷总统毛里西奥·马克里举办的国宴上跳探戈。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——贝拉克·奥巴马正跳着探戈退出历史舞台。从某种意义上说，这种做法十分适合他。探...</p>
-<p>
-	<small> ============== 5天前</small>
 </p>
 <table>
     <tr>
