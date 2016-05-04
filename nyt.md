@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160504/t04wit-brazil-erotika/" target="nyt-mirror">巴西拟建情色主题游乐园</a>
+</h2>
+<p>商人们计划打造名为“情色美地”的成人主题游乐园，内有情色雕塑公园、生殖器造型的碰碰车、供应催情餐点的小吃店等，不过，游客们将不被允许在园内翻云覆雨。                Illustration by Tamara Shopsin; Photo by druvo/istock.com                                情色雕塑公园？有了。 生殖器造型的碰碰车？有了。供应催情餐点的小吃店？也有了。在现场翻云覆雨？最好免了 。一群巴西企业家正设法在该国皮拉西卡巴市近郊、距圣保罗约两小时车程处打造一个名叫"情色美地"(ErotikaLand)的成人主题游乐园，并...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160504/tc04wit-suukyi/" target="nyt-mirror">昂山素季的名字（英文）</a>
 </h2>
 <p>“昂山”来源于父亲的名字，“素”来自祖母，“季”来自母亲。缅甸人通常叫她“素女士”、“素妈妈”，希拉里当国务卿时叫她“素季”。（中文网欢迎读者试译本文。）                Cari Vander Yacht and Erik Blad                                                    Tomas Munita for The New York Times                    2014年，昂山素季在缅甸仰光参加一间学校的开学典礼。                    摘要：“昂山”并不是她的姓，而是取自其父昂山...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160328/c28dowd/" target="nyt-mirror">奥巴马最后的探戈</a>
 </h2>
 <p>在执政末期，奥巴马开始享受那份孤独中的自我坚持。他绕过国会和古巴改善关系，对恐怖袭击的反应冷静克制到近乎冷酷。                Carlos Barria/Reuters                美国总统贝拉克·奥巴马在阿根廷总统毛里西奥·马克里举办的国宴上跳探戈。                                    Fred R.Conrad/The New York Times                     莫琳·多德                    华盛顿——贝拉克·奥巴马正跳着探戈退出历史舞台。从某种意义上说，这种做法十分适合他。探...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160404/t04well-happy-life/" target="nyt-mirror">哈佛的研究找到幸福生活的秘密</a>
-</h2>
-<p>这项研究表明，最重要的就是不要吸烟。另外，上了年龄的自由派比保守派的性生活更长更活跃；饮酒是导致男性离婚的首要原因，而且酗酒往往发生于抑郁症之前，而非相反。                                                怎样才能过上美好的生活？调查显示，大多数年轻人认为，获取财富和名望是幸福生活的关键。但哈佛大学的一项长期研究表明，你能否老当益壮健康长寿，最重要的预测因子不是你聚敛的财富或者得到的恶名。你与家人、朋友和配偶间的亲密程度才是长期健康幸福更重要的晴雨表。以上是《哈佛成人发展研究》(Harvard Study of Adult Development)...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
