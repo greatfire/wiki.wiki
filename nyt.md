@@ -134,7 +134,7 @@
 </h2>
 <p>马莉娅此前的择校动向引发各方猜测，最终她选择了双亲的母校哈佛大学，成为该校大批总统子女学生中的一员。她将入学时间推迟到明年奥巴马卸任后，先度过一个“间隔年”。                Doug Mills/The New York Times                奥巴马夫妇及女儿马莉娅（左）和萨莎1月在白宫外。马莉娅选择就读哈佛大学，不过入学时间是2017年秋季，此前会度过一个“间隔年”。                                    Charlie Mahoney for The New York Times                    马莉...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03china/" target="nyt-mirror">美国批评中国境外NGO管理新法</a>
 </h2>
