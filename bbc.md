@@ -21,7 +21,7 @@
 </h2>
 <p>越南芽庄的金兰国际机场的总监否认机场工作人员周一（5月2日）在飞机延误导致冲突时，殴打中国的游客。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手退出</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_hongkong_chinese_putonghua" target="bbc-mirror">香港民意调查：八成受访者赞成学普通话</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>吴哥窟大象暴毙街头震撼人心。业界称想骑大象的西方游客确实减少了，但亚洲游客热情却越来越高。大象的悲惨命运何时是个头？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_military_hostpital_scandal" target="bbc-mirror">“魏则西事件”：谁在监管“为民服务”的军队医院</a>
 </h2>
