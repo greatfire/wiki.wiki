@@ -39,7 +39,7 @@
 </h2>
 <p>中国议题一直是美国总统大选中的外交话题，多负面且极具争议。分析人士指出，这一方面突出中国本身的变化，另一方面也凸显中美之间复杂和交融的利益格局。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_trump_clinton" target="bbc-mirror">美国大选：特朗普对决希拉里胜算几何？</a>
 </h2>
