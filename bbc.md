@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_migrants_fine" target="bbc-mirror">欧盟商讨修法 成员国拒收难民将被重罚</a>
+</h2>
+<p>欧盟委员会提出庇护法律改革建议，拟对拒绝按配额收容难民的成员国征收罚金，估计数额为每名难民约25万欧元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160504_focus_on_china_us_election" target="bbc-mirror">透视中国：中国在乎美国总统参选人“敲打中国”吗？</a>
 </h2>
 <p>中国议题一直是美国总统大选中的外交话题，多负面且极具争议。分析人士指出，这一方面突出中国本身的变化，另一方面也凸显中美之间复杂和交融的利益格局。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
 </h2>
 <p>美国国防部长卡特指责俄国“炫耀核武”，有意破坏国际秩序。他说，他对与莫斯科关系出现紧张感到遗憾，但是表示美国必须在北约东翼“侧重防御”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160503_hkreview_hk_shopping_may_day" target="bbc-mirror">香港观察：黄金周启示--香港旅游业何去何从？</a>
-</h2>
-<p>黄金周刚过去，香港的旅游业是进入寒冬，还是是时候要转型了？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

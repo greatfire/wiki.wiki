@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IhbJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">没有女消费者“剁手”怎有运动品牌拍手</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）多年来，对于运动服装产业来说，赚女性的钱只是一种额外的收入。很多女式运动员只是在男式运动鞋上稍作些改动。不过现如今，再这样做生意可就行不通了。</p>
+<p>
+大量女性涌入健身房，和男性健身爱好者一样进行力量训练和耐力训练。</p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19233845/19233521" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19233521_404,00.jpg" alt="Großbritannien Cara Delevingne beim 5 km Lady Garden Lauf in London" title="英国超模Cara Delevingne身穿Adidas Supergirl运动裤参加一场慈善跑步比赛"></a>
+<p>英国超模Cara Delevingne身穿Adidas Supergirl运动裤参加一场慈善跑步比赛</p>
+</div> <p>
+市场研究人员发现，去年德国运动品市场增幅3%，总额达到134亿欧元。女性消费者在运动品上的花销为这一行业的增长做出巨大贡献。社交媒体也成为体育用品行业营销的重要平台。</p>
+<p>
+女性本来就比男性更喜欢在服装上多花钱。现在运动品行业不惜斥资数百万广告费大力推销为女性量身定做的各种运动服装和运动品。</p>
+<p>
+著名运动品牌耐克推出为女性消费者专属的"Better for it"宣传攻势。耐克公司为自己定下到2020年营业额达到110亿美元的目标，同期网上营业额达到70亿美元。</p>
+<p>
+女性运动品市场的增长速度远远超过整个运动品市场。彪马总裁古尔登（Bjørn Gulden）说，现在醉心于健身的不只是德国和美国女性，中国和印度的女性也都越来越多地加入到健身大军中。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19233845/19233809" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19233809_401,00.jpg" alt="Frankreich Kendall Jenner und Gigi Hadid" title="金小妹（Kendall Jenner）和闺蜜Gigi Hadid身穿Nike观看体育比赛"></a>
+<p>金小妹（Kendall Jenner）和闺蜜Gigi Hadid身穿Nike观看体育比赛</p>
+</div> <p>
+而且现在在运动品牌中又诞生了一个新生的词汇：Athleisure，运动休闲。这个词由Athletics和Leisure两个词组成。代表了一系列即便是在日常生活中甚至是工作中也可以穿着的运动服装。简单来说就是虽是运动服，但是穿起来看着并不像是去参加运动会。</p>
+<p>
+人气天后蕾哈娜（Rihanna）出任PUMA品牌女装系列创意总监及全球形象大使之后，有统计称PUMA2015年在鞋帽类的销售实现了11%的增长。Rihanna推出主打暗黑风格的"Creeper"运动鞋，单价120美元。Creeper首发系列开售3个小时就被抢购一空。而之后所推出的两款新色Creeper鞋子发售不久后，也立刻售罄。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19233845/19233793" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19233793_401,00.jpg" alt="USA Monica Braithwaite, Rihanna, Rajad Fenty" title="“日日”为Puma带来丰厚利润"></a>
+<p>“日日”为Puma带来丰厚利润</p>
+</div> <p>
+阿迪达斯公司还雇用了甲壳虫乐队主唱Paul McCartney的女儿Stella McCartney担任设计师，而且是从2005年就已开始。她设计的慢跑上衣一件就售价230欧元。她的设计的色彩缤纷的运动胸罩单品售价65欧元。</p>
+<p>
+阿迪达斯公司为了拓宽美国市场，了解美国女性消费者的喜好需求，还专门雇用美国瑜伽运动专家Christine Day担任顾问。可以预见的是不久后女性服装和用品将在整个运动品行业成为霸主。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IhXM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波默曼因“讽刺诗”风波向默克尔“泄愤”</a>
 </h2>
 <p>
@@ -44,7 +93,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhV9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">体坛反腐，谈何容易</a>
 </h2>
@@ -717,32 +766,6 @@ CNN的报道中写道，特朗普曾多次指责中国操纵人民币汇率，�
 从欧洲也送来顺风。在许多欧洲国家，类似于选项党的政党正处于上升态势，相反，传统型政党正失去民意。</p>
 <p>
 若这一情况持续下去，则未来数年德国将出现两个新的"全民党"-绿党和选项党。不过，或许联盟党和社民党还有一些好主意，知道以后该怎么做了。毕竟，错误是成功之母嘛。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IgIl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟对土耳其免签将从6月底开始</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟对土耳其开放申根区不是没有条件的，它同双边今年3月达成的难民协议紧密挂钩。透露到外界的欧盟委员会的文稿显示，土耳其必须满足协议提出的所有72项要求。如果这些条件都得到满足，那么从今年6月底开始，土耳其公民进入申根区便获免签。</p>
-<p>
-对土耳其公民实施旅行免签的政策在欧盟内有很大争议。人们担心土耳其境内的库尔德人会借机前往欧洲国家并长期居留，而该政策是否为伊斯兰极端分子敞开大门也是人们的忧虑。上周四德国和法国联合倡议推出了紧急情况下暂停免签政策的机制。</p>
-<p>
-该机制规定，即便开始了免签政策，也可以阶段性暂缓执行，比如短期内发生该国前往欧盟非法定居人数迅猛增加的情况，或者该国在欧盟申请避难人数猛增、避难前景却渺茫的情况。</p>
-<p>
-土耳其方面则不断强调，他们与欧盟在难民危机上合作的前提之一，便是为短期访问申根国家的土耳其公民取消签证，而在这一领域不能设立其它限制。</p>
-<p>
-<b>政治现实让布鲁塞尔不能说"不"</b></p>
-<p>
-按计划，本周三欧盟委员会将宣布土耳其已满足大部分免签的条件并做出免签的建议，接着提请相关欧盟国家政府以及欧盟议会就6月底对土耳其免签事宜进行表决。而土耳其则必须在6月中旬前在数据保护、反恐法以及反腐败方面有所改善。此外，新护照必须使用生物信息照片。</p>
-<p>
-虽然欧盟对外表示没有降低对土耳其的既定标准，但就在两周前，欧盟委员会还声称安卡拉目前满足的条件还不到一半。</p>
-<p>
-路透社的一份报道表示，"政治现实是，布鲁塞尔不能说'不'，不能让今年3月18日达成的成为难民事宜转折点的协议成为一张废纸。"该文还写道，也许还缺乏持续性说"同意"的政治支持，但土耳其政府不会接受一个"以后再说"的答案。"在时间的压力下，欧盟委员会只能给出一个各方都各有所获的计划。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
