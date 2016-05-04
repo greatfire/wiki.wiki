@@ -21,7 +21,7 @@
 </h2>
 <p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇退出选举，使特朗普成为有绝对领先优势的候选人。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_ngo_law" target="bbc-mirror">联合国批评中国NGO管理法 北京称“偏见”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>伦敦市长这个位置在英国政治上举足轻重，向来是个大小政党必争之地。 周四（5月5日）选出新市长。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_migrants_fine" target="bbc-mirror">欧盟商讨修法 成员国拒收难民将被重罚</a>
 </h2>
