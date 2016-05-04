@@ -93,7 +93,7 @@
 </h2>
 <p>台湾官方即将于5月5日再度组访视团前往南海太平岛，对于海牙“南海仲裁案”宣判前，希望再次“宣示主权”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_guangxi_telecom_fraud_suspect" target="bbc-mirror">中国十大电信诈骗嫌犯文龙坚广西落网</a>
 </h2>
