@@ -99,7 +99,7 @@
 </h2>
 <p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
 </h2>
