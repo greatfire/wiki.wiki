@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IiRn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会建议对土耳其公民免签</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧委会建议对土耳其公民免签，欧委会副主席蒂莫曼斯（Frans Timmermans）周三（5月4日）在布鲁塞尔宣布了这一消息。这里指的不是在全部欧盟国家，而是在申根区享受90天免签。一般而言，申根区内是没有边境检查的，不过鉴于近来的难民危机，包括德国在内的多国最近重新开始进行边境检查或者抽查。</p>
+<p>
+欧委会称，商人、游客还有那些走亲访友的人们将从免签中获得便利。事实上，安卡拉早就要求欧盟对该国国民免签，但没有被欧盟提上日程。如今为了与土耳其合作、共同解决难民危机，欧盟做出让步，允诺满足安卡拉的这一要求。土耳其方面近日则进一步提出，应让其公民可以享受全部欧盟国家（不仅是申根国）的免签。</p>
+<p>
+要实现免签，安卡拉总共要满足72个前提条件。欧委会副主席蒂莫曼斯表示，目前还剩5个条件没有得到满足，例如：安卡拉与欧洲刑警组织（Europol）的协议、修订反恐法以及在保障公民基本权利的法律领域做出修订。想要实现免签，安卡拉必须在6月前对这些进行落实。</p>
+<p>
+目前，针对土耳其免签问题，欧盟和欧洲议会内部存在严重分歧，一些国家对此坚决反对。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19237099/19237098" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19237098_404,00.jpg" alt="Brüssel EU Kommission Aufhebung Visumspflicht für Türkische Staatsbürger"></a>
+
+</div>
+<p><br><br><strong>颁新法管控安保力量</strong></p>
+<p>
+在欧委会提出对土耳其免签建议前不久，安卡拉颁布了针对管控安全力量的新法，满足了免签72条中的又一条。土耳其议会网站的一个声明表示，“警察监督委员会”将保证，未来针对安保人员的投诉将得到“快速、有效”的处理；如果需要，将采取惩戒诉讼程序。</p>
+<p>
+该法在生效前，还将在官方文件中得到公布。该法中的安保力量涵盖了警署、宪兵队和海岸警卫队。该警察监督委员会受内政部管辖。</p>
+<p>
+土耳其政府将欧盟的免签建议看作是一个成功。土耳其外长称，该国实现了“重要一步”。“之前存在不公正，如今这个不公正将被废除”，不过他表示，土耳其的目标是成为真正的欧盟成员国。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IiQ9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">要么接收难民，要么拿钱！</a>
 </h2>
 <p>
@@ -685,62 +718,6 @@ rechts
 然而在批评者眼中，什么能谈、什么不能谈、在什么场合适合谈，这本身就是主办方头脑中的一条红线。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IgRG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又是一年春来到 Bobs大奖落谁家？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网<i>）</i>对于由14人组成的评委会来说，这不是一个轻松的任务：它们需要从今年2300多个网友推荐作品中，最后选出今年德国之声Bobs新媒体大赛的4名获奖者。全球网友发来的互联网作品多种多样，包括网页、手机应用软件(APP)和Instagram、推特及脸书帐号。今年的提名作品尤其能够反映互联网的多样性，也展现了网络行动派多种多样的存在形式。</p>
-<p>
-<b>公民新闻奖</b><b> Citizen Journalism </b></p>
-<p>
-今年"公民新闻奖"的获奖者是孟加拉的纪录片"刀锋"（<a href="https://www.youtube.com/watch?v=Lxg_iHMGSjA&feature=youtu.be">https://www.youtube.com/watch?v=Lxg_iHMGSjA&feature=youtu.be</a>）。该片体现了对政府持批评态度的博主和作家在这个以穆斯林为主的国家里，需要面对怎样的危险。在过去几年中，数名世俗派博主和作家遭到极端伊斯兰组织的攻击，仅2015年一年就有4人受袭丧生。笔名为"nastiker dharmakatha"的孟加拉博主是这部17分钟纪录片的制作者。海外流亡的他把这部影片上载至YouTube，目的是展示就连孟加拉国的高层政治领导人也间接参与了规划谋杀异教博主和作家的过程。</p>
-<p>
-孟加拉语评委阿美得 （Rafida Bonya Ahmed）强调，如果对犯罪行为不加以惩罚的文化能够在一个国家的政府中蔓延，那与其斗争，维护公平正义的任务就落在了该国公民的身上。"这个纪录片很好的展现了人们如何可以让外界关注孟加拉国内令人震惊的现状"，对于评委阿美得来说，这是评委会将今年的"公民新闻奖"颁发给该片的理由。</p>
-<p>
-<b>科技为善奖</b><b> Tech For Good </b></p>
-<p>
-波斯语的手机应用程序 „Gershad"（ https://www.gershad.com/）是今年"科技为善奖"的获奖者。伊朗对人民的穿着有着严格规定，尤其是对于妇女来说：在公共场合她们必须戴头巾遮掩头发和身体。在大街和公共产所的检查是家常便饭。违规行为将遭到调查。这个手机应用软件的开发者们推出了一种针对当地所谓"风俗警察"的预警系统。软件的工作原理是"众包"（Crowd-Sourcing）。用户们可以实时互相告知所谓的"风俗警察"们目前身在何处。所收集的信息会体现在一张公开的地图上：上面会清楚的标注警察目前的所在位置。如果有关信息最后一次更新的时间太长，地图上警察图标的颜色就会渐渐变淡。</p>
-<p>
-评委会成员埃斯凡迪亚里（Golnaz Esfandiari）解释说，评委会决定将奖项颁发给这个手机应用的原因是它能够帮助许多人。在伊朗，风俗警察刁难和逮捕的行为影响着数百万妇女的生活。埃斯凡迪亚里认为："这个APP的重要之处在于它不仅具备实用功能，而且也能引起人们注意伊朗政府刁难妇女，强迫她们戴头巾的打压手段。"<strong></strong></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-8219/c-19229378/19228146" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19228146_404,00.jpg" alt="Kampagne des Zentrums für politische Schönheit" title="行为艺术的“政治之美”"></a>
-<p>行为艺术的“政治之美”</p>
-</div>
-<p></p>
-<p>
-<b>艺术和文化奖</b><b> Arts and Culture </b></p>
-<p>
-在今年"艺术和文化奖"的评选过程中，德国的"政治之美中心"（<a href="http://www.politicalbeauty.de">www.politicalbeauty.de</a>）获得了大多数好评。这个由艺术家组成的"政治之美中心"致力于组织介于艺术和政治之间的行为艺术。他们通过形式上不同寻常的抗议活动，引起了人们对欧洲难民问题以及阿拉伯之春过程中德国向沙特出口武器等问题的注意。</p>
-<p>
-谈到评委会授奖的理由，来自德国的评委诺昆（Katharina Nocun）表示，尤其是对于阿拉伯地区和其它受德国武器出口影响地区的民众来说，他们可以欣慰的看到不仅仅是他们所生活的地区有抵制战争和暴力的运动，在德国这个向那些地区输出武器的国家中也是如此。获奖本身对于这位网络行动派人士来说意味着"呼吁人们拓宽眼界，了解全球性问题背后的相互关联。"</p>
-<p>
-<b>社会变革奖</b> <b>Social Change </b></p>
-<p>
-印度网站"停止硫酸攻击"（ http://www.stopacidattacks.org/）征服了各国评委。这个项目着重关注硫酸攻击这一印度的禁忌话题。网站的创办者试图在受害者与社会之间架起一座桥梁。在印度，硫酸攻击的受害者们经常被社会羞辱或遗忘。在这个运动的帮助下，"女英雄休闲"咖啡厅应运而生。硫酸攻击的受害者们在那里找到了自食其力，自主生活的空间。<strong></strong></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-8219/c-19229378/19228456" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19228456_404,00.jpg" alt="The BOBs 2016 Category Social Change Acid Attacks Voting link" title="社会变革奖关注硫酸受害者"></a>
-<p>社会变革奖关注硫酸受害者</p>
-</div>
-<p></p>
-<p>
-"在像印度这样的国家里，社会阶层和性别严重左右着人们的社会地位，父权国家的元素随处可见。这样的项目就更具独特意义。项目的发起者也给其他人带来了灵感，为社会变革做出贡献。这个组织已经促成印度当局修改了多项法律。"评委塞克里 （Abhinandan Sekhri）在谈到"停止硫酸攻击"获奖的原因时如是说。</p>
-<p>
-今年，入围Bobs新媒体大赛的中文作品或个人包括人权律师浦志强、美丽诗人余秀华、翻墙神器"自由浏览"和"大炮"任志强。中文公众奖的获奖者为"女声网"。其创办者为一家中国妇女维权组织。今年Bobs新媒体大赛的颁奖仪式将于6月（6月13日－15日）在波恩德国之声全球媒体论坛（ http://www.dw.com/en/global-media-forum/global-media-forum/s-101219）上隆重举行。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
