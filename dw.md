@@ -281,7 +281,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhbJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">没有女消费者“剁手”怎有运动品牌拍手</a>
 </h2>
@@ -472,7 +472,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件：贾庆林女婿涉离岸公司</a>
 </h2>
