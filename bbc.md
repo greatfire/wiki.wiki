@@ -21,7 +21,13 @@
 </h2>
 <p>美国苹果公司在“IPHONE”商标争夺战最终败诉，意味着苹果公司无法在中国垄断IPHONE的商标。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160504_coc_china_private_hospital_putian" target="bbc-mirror">大家谈中国：莆田系告诉我们民营医院并非救世主</a>
+</h2>
+<p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>在中国海军组织下，海政文工团团长宋祖英周一晚上（5月2日）带领团员，前往南海有主权争议的永暑礁为官兵表演歌舞。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_canada_wildfire" target="bbc-mirror">加拿大艾伯塔省丛林大火麦克默里堡全市紧急撤离</a>
 </h2>
 <p>加拿大西部艾伯塔省发生丛林大火，威胁油砂重镇麦克默里堡，当局下令全市6万名居民紧急疏散。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_sports_ministry_anti-graft" target="bbc-mirror">中共中纪委约谈体总局官员加强反腐败</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160503_vid_nkorea_mayday_fun" target="bbc-mirror">视频：在神秘国度朝鲜欢度五一节</a>
 </h2>
 <p>BBC记者傅东飞及其一行被罕见的允许对世界上最封闭的国度朝鲜进行几天的访问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160503_baidu_google_manipulation" target="bbc-mirror">魏则西事件令百度受质疑，谷歌又如何？</a>
-</h2>
-<p>近日魏则西和百度推广事件成为举国议论的热门话题，关于互联网引擎操纵搜索结果的争议不独百度有。世界搜索巨头谷歌主宰市场也引起不少人担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
