@@ -69,7 +69,7 @@
 </h2>
 <p>5月3日是世界新闻自由日，中国媒体告诫新闻机构需要更仔细审核其内容，避免丧失人民的信任和尊重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160503_us_russia_nuclear" target="bbc-mirror">美国防部长指责俄国炫耀核武</a>
 </h2>
