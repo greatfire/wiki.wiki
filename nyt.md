@@ -134,7 +134,7 @@
 </h2>
 <p>文革是曹文轩许多故事的背景，他说儿童文学首先应该为人性和正确的道德观打好基础，所以讲述那个年代的成长经历至关重要。“那么多令人心碎的故事，你怎么能避而不写？”                Gilles Sabrie for The New York Times                作家曹文轩在北京的家中。                                                        曹文轩的《山羊不吃天堂草》。                                        China Children's Press & Public...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160503/t03malia/" target="nyt-mirror">奥巴马长女马莉娅“间隔年”后上哈佛</a>
 </h2>
