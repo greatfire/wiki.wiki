@@ -51,7 +51,7 @@
 </h2>
 <p>中国政府称将扩大低空空域开放，简化通用航空飞行任务审批备案。这可能对旅游、紧急医疗服务、小型飞机及直升机飞行员培训等产业带来利好。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_corruption_military" target="bbc-mirror">军队反腐：中共中央军委纪委正式下派纪检组</a>
 </h2>
