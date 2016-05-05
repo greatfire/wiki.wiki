@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05up-electoralmap/" target="nyt-mirror">特朗普还是希拉里？数据告诉你</a>
+</h2>
+<p>目前的民调显示，如果特朗普和克林顿在大选中对决，后者将轻松胜出。只有当特朗普在各州的支持率提升10个百分点时，才有机会获胜。这种大幅赶超十分罕见，但也有先例。                    Maps are based on current general election polling and 2012 general election results.                                                                                                                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05trumphundred/" target="nyt-mirror">“特朗普总统”打算这样度过他任内的前100天</a>
 </h2>
 <p>随着把党内竞争对手全部踢出局，特朗普问鼎总统宝座的机会已经不再那么渺茫。他对未来要如何管理国家已经颇有想法，上任后的前100天，他有很多事要做。                Stephen Crowley/The New York Times                上周，特朗普在华盛顿就自己的外交政策提发表讲话。“我知道人们现在不确定让特朗普当总统会是什么样，”他在接受采访时说。“但一切都会很顺利。”                唐纳德·J·特朗普(Donald J. Trump)现在是共和党总统提名大热人选，但他也深知自己政党中的许多人——坦白讲是很多美国人——对于他入主椭圆形办...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160503/t03metgala/" target="nyt-mirror">2016 Met Gala：科技时代的时尚</a>
 </h2>
 <p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03chinanavy/" target="nyt-mirror">中国拒绝美国海军舰队进入香港港口</a>
-</h2>
-<p>中美在南海地区的对抗日益紧张。美国国防部长卡特两周前曾搭乘“斯坦尼斯”号航母前往南海视察，他批评中国的南海主张，并表示将与盟国在该地区合作。华盛顿——五角大楼官员上周五表示，中国政府周四拒绝让一支美国海军舰队进入香港港口。这是中美之间矛盾升级的最新表现。中国拒绝让“约翰·C·斯坦尼斯”号航空母舰(John C. Stennis)及其他几艘同行船只进港，这种情况比较少见。此前两周，“斯坦尼斯”号曾载美国国防部长阿什顿·B·卡特(Ashton B. Carter)前往南海视察。在那里，美国正就在它看来有些过多的中国领海主张发起挑战。访问期间，卡特对中国发出批评，并表示美国将在这一地区与盟国展开合作...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

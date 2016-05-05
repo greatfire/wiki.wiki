@@ -21,7 +21,7 @@
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_china_general_aviation_market" target="bbc-mirror">中国今年航空基建投资将达119亿美元</a>
 </h2>
