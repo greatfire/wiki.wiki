@@ -21,7 +21,7 @@
 </h2>
 <p>加拿大艾伯塔省发生丛林大火，迫使麦克默里堡全市所有8.8万人紧急撤离，该省已宣布进入紧急状态。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_china_tiens" target="bbc-mirror">天狮集团送2500名雇员赴西班牙旅游</a>
 </h2>
