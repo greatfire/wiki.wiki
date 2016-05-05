@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160505_instagram_famous" target="bbc-mirror">视频：英女孩怎样在Instagram走红？</a>
+</h2>
+<p>一名英国女孩在Instagram和网上放自拍照片，因此走红。“网红”是怎样炼成的？虚拟和真实世界的她有何不一样呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160505_coc_china_baidu_google" target="bbc-mirror">大家谈中国：百度事件背后，信息封锁下的医患悲歌</a>
 </h2>
 <p>魏则西事件反映出中国医改药改造成以药养医的问题。但除此之外，为了维稳而制造的网络防火墙系统对肿瘤免疫治疗等前沿医疗造成了重大的阻碍。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>研究发现，在污染比较集中的城市，只有每天骑自行车7个小时或步行16个小时以上其带来的危害才大于运动的好处。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_the_qinghuabeida_oxbridge" target="bbc-mirror">泰晤士报大学排行：牛剑下滑 清华窜升</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_macau_australia_parker_casino" target="bbc-mirror">澳洲赌业大亭帕克减持澳门新濠博亚娱乐股份</a>
 </h2>
 <p>澳洲赌业大亭詹姆斯·帕克(James Parker)旗下的皇冠集团减持澳门新濠博亚娱乐的股份，套回8亿美元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hongkong_rita_fan_on_zhang_visit" target="bbc-mirror">范徐丽泰：张德江访港非显示不信任梁振英</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手宣布退出</a>
 </h2>
 <p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇正式宣布退出选举，使特朗普成为有绝对领先优势的候选人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手退出</a>
-</h2>
-<p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇退出选举，使特朗普成为有绝对领先优势的候选人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
