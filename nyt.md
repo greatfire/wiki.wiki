@@ -44,13 +44,19 @@
 </h2>
 <p>中国的新通天地公司赢得与苹果的商标拉锯战，获得使用iPhone商标出售皮具制品的权利。中国商标法的“先申请制”使乔丹、新百伦等品牌在中国折戟，苹果iPad也曾遭遇麻烦。                                新通天地推出的iPhone皮具。它的胜诉不过是中国一连串令人瞩目的商标和侵权案件中的一例。                                                        护照壳上印着的iPhone标志。                    香港——在中国，只要花上一笔远远不到官方价格的小钱，你就能买到iPhone产品。但它可能连手机...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160505/t05cheng/" target="nyt-mirror">把数学烘焙成一道美味甜点</a>
 </h2>
 <p>39岁的数学家尤金妮娅·郑在糕点、蛋黄酱、千层面和数学理论之间找到了共通性。普罗大众认为，数学是天才的玩具，郑却通过烹饪新书表示，数学让普通人的生活变得简单。                Whitten Sabbatini for The New York Times                尤金妮娅·郑在厨房中制作一道受数学启发的甜点。                                    Whitten Sabbatini for The New York Times                    郑博士是一位理论数学家，研究罕为人知的范畴论，她以数学科普者...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160505/c05thomas/" target="nyt-mirror">美国需要外交政策精英</a>
+</h2>
+<p>特朗普反精英的民粹主义是个大错误。好的外交政策离不开一批受过良好教育的专业人才，而民粹路线则在历史上导致决策失败。                The White House                1972年，理查德·尼克松和亨利·基辛格在白宫。                要论对东部精英的批评，没有人比理查德·M·尼克松(Richard M. Nixon)更甚，就连唐纳德·J·特朗普(Donald J. Trump)也不行。尼克松尤其把矛头对准了哈佛大学(Harvard)。“内阁里一个他们的人都不许有，你明白吗？那些哈佛杂种谁也别想进来！”他冲他的幕僚长H·R·霍尔德曼(H. R...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05hongkong/" target="nyt-mirror">古驰捍卫商标权，香港冥品店纸鞋下架</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160504/c04chinabaidu/" target="nyt-mirror">“魏则西事件”发酵，中国调查百度及涉事医院</a>
 </h2>
 <p>21岁的大学生魏则西之死引发舆论对百度搜索竞价排名、武警北京总队第二医院及莆田系医疗机构的质疑与声讨。中国官方宣布对百度公司及涉事医院进行调查。                Greg Baker/Agence France-Presse — Getty Images                位于北京的百度总部。这家搜索引擎巨头因对医疗相关信息的处理招致批评。                香港——中国监管机构已开始调查互联网巨头百度，此前，一名最近去世的大学生曾表示，他从百度的搜索引擎查到的癌症治疗信息是误导。这名学生叫魏则西，来自陕西省中部，于4月12日因滑膜肉瘤去世，享年21岁，那...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160504/c04bae/" target="nyt-mirror">被朝鲜囚禁最久的美国人回忆劳改营中的磨难</a>
-</h2>
-<p>美国传教士肯尼斯·裴是被朝鲜关押时间最长的美国公民。他在周二上市的《不曾遗忘》一书中，披露了他在狱中经历磨难的细节。他被指控在朝鲜传教而入狱。                Todd Heisler/The New York Times                肯尼斯·裴本周四在纽约。作为被朝鲜囚禁时间最长的美国人，他写了一本书记载自己的被囚经历。                肯尼斯·裴(Kenneth Bae)表示，在被监禁的前四周里，朝鲜官员每日审问他达15小时之久，并且不耐烦地咆哮，直到他写出令人满意的自白书为止。不过他之后便获准阅读圣经与祷告。这些朝鲜官员告诉裴，美国没有人在乎...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
