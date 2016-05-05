@@ -122,7 +122,7 @@
 </h2>
 <p>商人们计划打造名为“情色美地”的成人主题游乐园，内有情色雕塑公园、生殖器造型的碰碰车、供应催情餐点的小吃店等，不过，游客们将不被允许在园内翻云覆雨。                Illustration by Tamara Shopsin; Photo by druvo/istock.com                                情色雕塑公园？有了。 生殖器造型的碰碰车？有了。供应催情餐点的小吃店？也有了。在现场翻云覆雨？最好免了 。一群巴西企业家正设法在该国皮拉西卡巴市近郊、距圣保罗约两小时车程处打造一个名叫"情色美地"(ErotikaLand)的成人主题游乐园，并...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160504/tc04wit-suukyi/" target="nyt-mirror">昂山素季的名字（英文）</a>
 </h2>
