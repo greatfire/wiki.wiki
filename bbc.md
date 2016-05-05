@@ -105,7 +105,7 @@
 </h2>
 <p>英国泰晤士报2016年全球大学声誉排行榜上，英国大学排名普遍下滑，中国、亚洲大学挺进，清华大学首次冲入前20名。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160505_press_review_china_trump" target="bbc-mirror">英媒：特朗普贸易言论后中国敦促美国理性客观</a>
 </h2>
