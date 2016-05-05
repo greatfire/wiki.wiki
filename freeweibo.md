@@ -54,13 +54,19 @@
 </h2>
 <p>SPAM 这。。。 //@牛文文:[挖鼻][挖鼻]//@罗昌平:好厉害的样子？！<br><br>RE: 百度一下，怎么这样？<br><img src="http://ww1.sinaimg.cn/large/74ab24d1jw1f3kqltlgyuj20v90woadx.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3971865934097615" target="freeweibo-mirror">SPAM //@喷嚏网铂程://@罗昌平:好厉害的样子？！</a>
 </h2>
 <p>SPAM //@喷嚏网铂程://@罗昌平:好厉害的样子？！<br><br>RE: 百度一下，怎么这样？<br><img src="http://ww1.sinaimg.cn/large/74ab24d1jw1f3kqltlgyuj20v90woadx.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3971858682318847" target="freeweibo-mirror">【郭飞雄的辩护律师不能通过考核】济南市律师协会今日公布了今年…</a>
+</h2>
+<p>【郭飞雄的辩护律师不能通过考核】济南市律师协会今日公布了今年“补充通过考核”的律师名单，付永刚、袭祥栋、李仲伟、王振江通过考核，只有@伍雷 一人未通过，说是因为他代理了郭飞雄案的原因。按律协这意思，伟大祖国的部分被告人是只剩下自我辩护的权利咯？<br><img src="http://ww3.sinaimg.cn/large/6a80bfcdgw1f3kqs246grj20go0m80u7.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3971858062164412" target="freeweibo-mirror">SPAM //@金乐敏:"莆田系生物免疫假技术攻克武警总院、…</a>
 </h2>
@@ -114,7 +120,7 @@
 </h2>
 <p>SPAM //@邀宇:全世界最好的良民，如果在一个好的制度下。都是温顺有礼的绅士。<br><br>RE: 最不能理解的是自焚者，命都舍得了，却不敢讨公道，对自己下手，却对坏人下跪。http://t.cn/Rqp0iYM</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3971814452919980" target="freeweibo-mirror">这是很危险的举动//@金子art:这是威胁么？[嘻嘻] //…</a>
 </h2>
@@ -125,12 +131,6 @@
 	<a href="https://freeweibo.com/weibo/3971801577043769" target="freeweibo-mirror">SPAM [吃惊]百度急了？</a>
 </h2>
 <p>SPAM [吃惊]百度急了？<br><img src="http://ww4.sinaimg.cn/large/5d7ca92cjw1f3kk6h265dj20ci0m8mys.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3971801521860614" target="freeweibo-mirror">SPAM 哈哈哈哈哈哈哈</a>
-</h2>
-<p>SPAM 哈哈哈哈哈哈哈<br><br>RE: 百度怒了！<br><img src="http://ww4.sinaimg.cn/large/c38ab5aajw1f3kgsedx6wj20qo1bfgrc.jpg"></p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
