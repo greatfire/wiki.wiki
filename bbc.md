@@ -45,7 +45,7 @@
 </h2>
 <p>中国政府对联合国批评中国一项有关管理外国非政府组织的新法律作出回应，形容联合国的批评“充满了对中国的偏见”，是“不实指责”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_hangout_taiwan_china_fraud" target="bbc-mirror">视频讨论回放：中国审理台湾嫌犯是否合理？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港中文大学一项调查发现，超过八成受访市民赞成在中小学教授普通话，但在学习简体字方面则意见相当分歧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_turkey_visa" target="bbc-mirror">欧盟建议有条件批准土耳其人申根区免签</a>
 </h2>
