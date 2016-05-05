@@ -75,13 +75,13 @@
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">分析：电商巨头马云是下一个默多克吗？</a>
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济不佳 香港零售业遭遇99年来最糟记录</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>魏则西事件反映出中国医改药改造成以药养医的问题。但除此之外，为了维稳而制造的网络防火墙系统对肿瘤免疫治疗等前沿医疗造成了重大的阻碍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160505_uk_super_thursday_elections" target="bbc-mirror">英国举行“超级星期四”选举 伦敦将选出新市长</a>
 </h2>
 <p>在所谓“超级星期四”举行的选举包括引人注目的大伦敦市长选举，苏格兰、威尔士和北爱尔兰地方议会选举，以及在两个选区的英国议会议员补选。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160505_benefits_cycling_outweigh_harm" target="bbc-mirror">研究：污染环境中骑车和走路仍对健康有益</a>
 </h2>
