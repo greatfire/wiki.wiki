@@ -99,13 +99,13 @@
 </h2>
 <p>新华社报道中共中央军委派驻干部参加集中培训，宣告习近平向解放军各单位派驻纪检组的改革措施正式落实。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_us_trump" target="bbc-mirror">中国呼吁美国选民理性看待中美关系</a>
 </h2>
 <p>特朗普势以破竹，成为共和党总统候选人，而中国周三（5月4 日）呼吁美国选民以理性、客观的态度去看待中美关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_iphone_trademark_rights" target="bbc-mirror">分析：中国“IPHONE”商标案中的国际品牌困境</a>
 </h2>
