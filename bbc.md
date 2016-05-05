@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_google-hangout_china_taiwan_telecom_fraud" target="bbc-mirror">特写：两岸如何看待中国审理台湾电信诈骗犯？</a>
+</h2>
+<p>BBC中文网周三举办谷歌环聊，邀请中国与台湾的律师及民众，在线上讨论台湾电信诈骗嫌犯在中国受审所牵涉的司法主权、两案法制异同以及两岸关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_migrants_fine" target="bbc-mirror">欧盟商讨修法 成员国拒收难民将被重罚</a>
 </h2>
 <p>欧盟委员会提出庇护法律改革建议，拟对拒绝按配额收容难民的成员国征收罚金，估计数额为每名难民约25万欧元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160504_focus_on_china_us_election" target="bbc-mirror">透视中国：中国在乎美国总统参选人“敲打中国”吗？</a>
-</h2>
-<p>中国议题一直是美国总统大选中的外交话题，多负面且极具争议。分析人士指出，这一方面突出中国本身的变化，另一方面也凸显中美之间复杂和交融的利益格局。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
