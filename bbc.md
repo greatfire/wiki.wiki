@@ -21,7 +21,7 @@
 </h2>
 <p>中国天狮集团在去年送6400名雇员赴法国旅游后，据称今年安排2500名员工赴西班牙旅游。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_vietnam_camranhairport" target="bbc-mirror">越南金兰机场总监否认官员殴打中国乘客</a>
 </h2>
