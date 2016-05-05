@@ -21,7 +21,7 @@
 </h2>
 <p>美国前总统老布什和小布什的助理们均对当地媒体说，他们父子都不支持提名特朗普竞选总统。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160505_china_media_obama" target="bbc-mirror">奥巴马调侃晚宴促中国人盼“幽默”领导</a>
 </h2>
