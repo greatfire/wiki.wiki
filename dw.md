@@ -44,7 +44,36 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Iis5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：英国退出欧盟将“人气大减”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本首相安倍周四（5月5日）表示，希望英国留在欧盟。他说，如果英国不再欧盟内，"日本投资者会减少对英国的兴趣。"许多日本企业都将英国视为欧洲的大门。</p>
+<p>
+下月23日，英国将举行公投决定是否退出欧盟。4月末，美国总统奥巴马在访问英国时也曾公开表示反对英国退欧。</p>
+<p>
+安倍拜访伦敦的同一天，伦敦举行市长选举。候选人大热门之一是工党议员萨迪克·汗（Sadiq Khan）。他的父亲来自巴基斯坦，是一名公交车司机。如果萨迪克·汗当选，将成为伦敦历史上第一位穆斯林市长。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19238729/19237659" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19237659_404,00.jpg" alt="London Wahl des Bürgermeisters" title="伦敦周四举行市长选举"></a>
+<p>伦敦周四举行市长选举</p>
+</div>
+<p>他的竞争对手、保守党候选人是古德史密斯(Zac Goldsmith)，与45岁的萨迪克·汗不同，他出身于一个富裕的家庭。</p>
+<p>
+除了伦敦市长选举之外，周四举行的苏格兰、威尔士和北爱尔兰地方议会选举也引人关注。尤其是苏格兰地方议会选举，上次选举中，苏格兰国家党(SNP)获得129席位中的69个席位，这次选举该党派希望能够进一步扩大优势。苏格兰国家党支持苏格兰独立。如果英国退出欧盟，苏格兰国家党计划再次谋求苏格兰独立。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+文木 / 叶宣（美联社，法新社，德新社）</p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiTe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿勒颇停火协议基本得到遵守</a>
 </h2>
@@ -108,7 +137,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiTe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿勒颇停火是重启叙利亚和谈的前提</a>
 </h2>
@@ -138,7 +167,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iija?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年卡尔奖颁发给教宗方济各</a>
 </h2>
@@ -386,7 +415,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IgPk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：红卫兵——破坏秩序还是挑战权威？</a>
 </h2>
@@ -711,55 +740,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IhbJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">没有女消费者“剁手”怎有运动品牌拍手</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）多年来，对于运动服装产业来说，赚女性的钱只是一种额外的收入。很多女式运动员只是在男式运动鞋上稍作些改动。不过现如今，再这样做生意可就行不通了。</p>
-<p>
-大量女性涌入健身房，和男性健身爱好者一样进行力量训练和耐力训练。</p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19233845/19233521" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,19233521_404,00.jpg" alt="Großbritannien Cara Delevingne beim 5 km Lady Garden Lauf in London" title="英国超模Cara Delevingne身穿Adidas Supergirl运动裤参加一场慈善跑步比赛"></a>
-<p>英国超模Cara Delevingne身穿Adidas Supergirl运动裤参加一场慈善跑步比赛</p>
-</div> <p>
-市场研究人员发现，去年德国运动品市场增幅3%，总额达到134亿欧元。女性消费者在运动品上的花销为这一行业的增长做出巨大贡献。社交媒体也成为体育用品行业营销的重要平台。</p>
-<p>
-女性本来就比男性更喜欢在服装上多花钱。现在运动品行业不惜斥资数百万广告费大力推销为女性量身定做的各种运动服装和运动品。</p>
-<p>
-著名运动品牌耐克推出为女性消费者专属的"Better for it"宣传攻势。耐克公司为自己定下到2020年营业额达到110亿美元的目标，同期网上营业额达到70亿美元。</p>
-<p>
-女性运动品市场的增长速度远远超过整个运动品市场。彪马总裁古尔登（Bjørn Gulden）说，现在醉心于健身的不只是德国和美国女性，中国和印度的女性也都越来越多地加入到健身大军中。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19233845/19233809" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19233809_401,00.jpg" alt="Frankreich Kendall Jenner und Gigi Hadid" title="金小妹（Kendall Jenner）和闺蜜Gigi Hadid身穿Nike观看体育比赛"></a>
-<p>金小妹（Kendall Jenner）和闺蜜Gigi Hadid身穿Nike观看体育比赛</p>
-</div> <p>
-而且现在在运动品牌中又诞生了一个新生的词汇：Athleisure，运动休闲。这个词由Athletics和Leisure两个词组成。代表了一系列即便是在日常生活中甚至是工作中也可以穿着的运动服装。简单来说就是虽是运动服，但是穿起来看着并不像是去参加运动会。</p>
-<p>
-人气天后蕾哈娜（Rihanna）出任PUMA品牌女装系列创意总监及全球形象大使之后，有统计称PUMA2015年在鞋帽类的销售实现了11%的增长。Rihanna推出主打暗黑风格的"Creeper"运动鞋，单价120美元。Creeper首发系列开售3个小时就被抢购一空。而之后所推出的两款新色Creeper鞋子发售不久后，也立刻售罄。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19233845/19233793" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19233793_401,00.jpg" alt="USA Monica Braithwaite, Rihanna, Rajad Fenty" title="“日日”为Puma带来丰厚利润"></a>
-<p>“日日”为Puma带来丰厚利润</p>
-</div> <p>
-阿迪达斯公司还雇用了甲壳虫乐队主唱Paul McCartney的女儿Stella McCartney担任设计师，而且是从2005年就已开始。她设计的慢跑上衣一件就售价230欧元。她的设计的色彩缤纷的运动胸罩单品售价65欧元。</p>
-<p>
-阿迪达斯公司为了拓宽美国市场，了解美国女性消费者的喜好需求，还专门雇用美国瑜伽运动专家Christine Day担任顾问。可以预见的是不久后女性服装和用品将在整个运动品行业成为霸主。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
