@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_turkey_davutoglu_quit" target="bbc-mirror">土耳其总理达武特奥卢证实即将辞职</a>
+</h2>
+<p>在媒体报道他与总统埃尔多安有分歧后，土耳其总理达武特奥卢说他将在本月晚些时候辞职。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_brazil_house_speaker_suspension" target="bbc-mirror">推动弹劾总统的巴西议长库尼亚遭停职</a>
 </h2>
 <p>库尼亚是巴西总统罗塞芙的严厉批评者，也是对罗塞芙发起的弹劾行动的领导者之一。他在此前受到了腐败调查。</p>
@@ -130,12 +136,6 @@
 <p>新华社报道中共中央军委派驻干部参加集中培训，宣告习近平向解放军各单位派驻纪检组的改革措施正式落实。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_us_trump" target="bbc-mirror">中国呼吁美国选民理性看待中美关系</a>
-</h2>
-<p>特朗普势以破竹，成为共和党总统候选人，而中国周三（5月4 日）呼吁美国选民以理性、客观的态度去看待中美关系。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
