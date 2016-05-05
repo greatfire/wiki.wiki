@@ -27,7 +27,7 @@
 </h2>
 <p>越南芽庄的金兰国际机场的总监否认机场工作人员周一（5月2日）在飞机延误导致冲突时，殴打中国的游客。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手宣布退出</a>
 </h2>
