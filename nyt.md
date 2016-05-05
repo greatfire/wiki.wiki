@@ -32,7 +32,7 @@
 </h2>
 <p>54%的受访者支持希拉里，41%支持特朗普。希拉里的支持者中有51%的人表示，选择希拉里是为了抵制特朗普。民调还表明，桑德斯对决特朗普的胜算比希拉里更大。                Ty Wright for The New York Times                周二，希拉里·克林顿在俄亥俄州阿森斯的Jackie O’s啤酒厂向支持者发表演讲。                就在曼哈顿商人唐纳德·J·特朗普(Donald J. Trump)成为共和党总统提名大热人选之后不久，一项新的全美民意调查结果出炉，显示希拉里·克林顿(Hillary Clinton)大幅领先于他。周三上...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160505/c05chinaletter/" target="nyt-mirror">为证明“姐姐是姐姐”，她被拘留15天</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>39岁的数学家尤金妮娅·郑在糕点、蛋黄酱、千层面和数学理论之间找到了共通性。普罗大众认为，数学是天才的玩具，郑却通过烹饪新书表示，数学让普通人的生活变得简单。                Whitten Sabbatini for The New York Times                尤金妮娅·郑在厨房中制作一道受数学启发的甜点。                                    Whitten Sabbatini for The New York Times                    郑博士是一位理论数学家，研究罕为人知的范畴论，她以数学科普者...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160505/c05thomas/" target="nyt-mirror">美国需要外交政策精英</a>
 </h2>
