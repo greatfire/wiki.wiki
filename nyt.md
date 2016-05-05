@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160505/c05nkcongress/" target="nyt-mirror">朝鲜劳动党代表大会，金正恩的加冕典礼</a>
+</h2>
+<p>朝鲜劳动党将于周五召开全国代表大会，为36年来首次。会议将产生新的领导层，巩固金正恩的权力。估计金正恩将利用这次党代会完成权力核心的代际过渡。                Korean Central News Agency, via Agence France-Presse — Getty Images                周二，将在朝鲜平壤参加劳动党第七次全国代表大会的与会者。                                    Korean Central News Agency, via Agence France-Presse — Getty Image...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160505/t05losers/" target="nyt-mirror">努力减肥后体重反弹？那不是你的错</a>
 </h2>
 <p>卡希尔是真人秀《超级减肥王》的第8季冠军，七个月里减掉了200多斤，但随后又迅速长回90多斤。科学研究发现，身体对体重减轻会作出持久的反抗。                Ilana Panich-Linsman for The New York Times                丹尼·卡希尔曾减掉239磅，从而赢得NBC频道电视真人秀节目《超级减肥王》第8季的冠军。后来他的体重又增加了逾100磅。图为卡希尔在俄克拉何马州塔尔萨市附近的一次教堂活动上弹贝斯。                丹尼·卡希尔(Danny Cahill)站在漫天的五彩纸屑中，微微有点懵，观众们在尖叫，他的家人飞...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160504/c04dumping/" target="nyt-mirror">中国钢材冲击欧美，贸易规则即将改写</a>
 </h2>
 <p>尽管国内需求萎缩，中国的钢铁产量仍占全球的一半。过去三年，中国钢材出口翻番。有关中国的一项贸易规则今年将发生改变，钢铁行业成为争议的焦点。                Tom Jamieson for The New York Times                在威尔士加的夫，Celsa集团正在制造用回收的废旧金属制造的钢筋。                威尔士加的夫——伴随着雷鸣般的响声和蓝色闪光，在这个工业城市的一座钢铁厂里，电弧炉一次可以融化170吨废铁，将它们制成英国各地建设项目所需的钢筋。这座电弧炉拥有各种最新装备，使用当地废钢铁而非进口材料，有助于降低成本。这是一个综合...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160504/c04chinatiananmen/" target="nyt-mirror">最后一名在押“六四”囚犯苗德顺将获释</a>
-</h2>
-<p>据人权组织对话基金会称，“六四”最后一名在押囚犯苗德顺或将于今年10月获释。他因在天安门抗议期间向一辆起火的坦克扔箩筐被判处死缓。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                香港——一个人权组织称，一名男子将在今年晚些时候获释，他被认为是最后一名仍被囚禁的1989年天安门抗议活动参与者。根据对话基金会的消息，今年春天，苗德顺获得了11个月的减刑，这意味着他将...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
