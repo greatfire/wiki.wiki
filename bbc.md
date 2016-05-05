@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_arabic_islamism_public" target="bbc-mirror">观察：宁夏用阿拉伯文引伊斯兰主义争论</a>
+</h2>
+<p>宁夏回族自治区使用阿拉伯语也引起了网络关注和关于伊斯兰主义抬头的指责。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_nkorea_party_congress" target="bbc-mirror">朝鲜劳动党将召开代表大会巩固金正恩地位</a>
 </h2>
 <p>届时，将有数千名代表聚集在首都平壤。专家们称这场大会将是一个精心安排好的支持金正恩的大会，无异于一个加冕大会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_google-hangout_china_taiwan_telecom_fraud" target="bbc-mirror">特写：两岸如何看待中国审理台湾电信诈骗犯？</a>
 </h2>
 <p>BBC中文网周三举办谷歌环聊，邀请中国与台湾的律师及民众，在线上讨论台湾电信诈骗嫌犯在中国受审所牵涉的司法主权、两案法制异同以及两岸关系。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
-</h2>
-<p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
