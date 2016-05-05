@@ -116,7 +116,7 @@
 </h2>
 <p>俄罗斯正处在普京掌权以来最漫长的衰退中。普京无所不能的强人领袖形象被动摇，而且，因为大权独揽，这意味着他还必须为“手下所有的蠢货负责”。                James Hill for The New York Times                3月，俄罗斯皮卡列沃一家生产氧化铝的工厂的正门。氧化铝是熔炼铝时要用到的一种化合物。俄罗斯经济衰退使当地的工业基础遭受重创。                                    James Hill for The New York Times                    在皮卡列沃一家生产氧化铝的工厂里...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160504/t04include/" target="nyt-mirror">硅谷够不够多元，让数据说话</a>
 </h2>
