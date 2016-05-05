@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20150329/c29kleiner/" target="nyt-mirror">硅谷性别歧视案女高管鲍康如败诉</a>
+</h2>
+<p>华裔女性高管鲍康如在硅谷风投凯鹏华盈性别歧视一案中因证据不足败诉。但本案因关涉科技产业中的性别不平等，引发了高度关注。                Jim Wilson/The New York Times                鲍康如（中）周五在法院门外。鲍康如现任社交媒体网站Reddit临时首席执行官。                                    Robert Galbraith/Reuters                    凯鹏华盈合伙人约翰·德尔（右）本月早些时候在法庭外。德尔在证词中曾表示，女性风险投资家的比例低得“可怜”。不过在证人席上发...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05up-electoralmap/" target="nyt-mirror">特朗普还是希拉里？数据告诉你</a>
 </h2>
 <p>目前的民调显示，如果特朗普和克林顿在大选中对决，后者将轻松胜出。只有当特朗普在各州的支持率提升10个百分点时，才有机会获胜。这种大幅赶超十分罕见，但也有先例。                    Maps are based on current general election polling and 2012 general election results.                                                                                                                    ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160504/tc04wit-suukyi/" target="nyt-mirror">昂山素季的名字（英文）</a>
 </h2>
 <p>“昂山”来源于父亲的名字，“素”来自祖母，“季”来自母亲。缅甸人通常叫她“素女士”、“素妈妈”，希拉里当国务卿时叫她“素季”。（中文网欢迎读者试译本文。）                Cari Vander Yacht and Erik Blad                                                    Tomas Munita for The New York Times                    2014年，昂山素季在缅甸仰光参加一间学校的开学典礼。                    摘要：“昂山”并不是她的姓，而是取自其父昂山...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160503/t03metgala/" target="nyt-mirror">2016 Met Gala：科技时代的时尚</a>
-</h2>
-<p>2016年的纽约大都会艺术博物馆慈善舞会盛大开场，主题为“手工x机械：科技时代的时尚”。去年，Met Gala的“中国：镜花水月”主题引发关注和争议。                                                2016年的Met Gala在纽约当地时间5月2日举行。继去年以“镜花水月”为主题的中国风后，今年的纽约大都会慈善舞会以“手工x机械：科技时代的时尚”(Manus x Machina: Fashion in an Age of Technology)为主题，时尚界明星以充满未来感的时装出现在红毯之上。今年的舞会由英国演员伊德瑞斯·艾尔巴(Idris E...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
