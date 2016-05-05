@@ -57,7 +57,7 @@
 </h2>
 <p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_hongkong_chinese_putonghua" target="bbc-mirror">香港民意调查：八成受访者赞成学普通话</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>欧盟委员会建议有条件批准对土耳其公民入境申根区实施免签政策。但是 欧盟说，土耳其还有工作要做，而且需要增加“紧迫感”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160504_london_mayor_candidates" target="bbc-mirror">伦敦市长选举在即：各党候选人简介</a>
 </h2>
