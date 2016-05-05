@@ -32,13 +32,13 @@
 </h2>
 <p>39岁的数学家尤金妮娅·郑在糕点、蛋黄酱、千层面和数学理论之间找到了共通性。普罗大众认为，数学是天才的玩具，郑却通过烹饪新书表示，数学让普通人的生活变得简单。                Whitten Sabbatini for The New York Times                尤金妮娅·郑在厨房中制作一道受数学启发的甜点。                                    Whitten Sabbatini for The New York Times                    郑博士是一位理论数学家，研究罕为人知的范畴论，她以数学科普者...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05splinter/" target="nyt-mirror">特朗普的胜利引发共和党人“叛党”</a>
 </h2>
 <p>赢得印第安纳初选之后，特朗普基本锁定了党内角逐的胜局。但共和党内反特朗普的情绪也随之高涨，一些人甚至宣布倒戈，转而支持希拉里·克林顿。                Sam Hodgson for The New York Times                唐纳德·J·特朗普周日在韦恩堡举办的集会。周二，他赢得了共和党在印第安纳州的初选。                唐纳德·J·特朗普成为总统候选人已基本可以确定，共和党的一系列主要领导人正在打破党内团结的传统和老规矩，向他发出一个直截了当的信息：不。绝不。我不能。我不会。在过去24小时里，在社交媒体帖子和采访中，这些共和党人竞相表态...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160504/c04shanghai/" target="nyt-mirror">美国驻华外交官与台湾同性恋人结婚引发关注</a>
 </h2>
