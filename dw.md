@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iigh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总理宣布不再竞选AKP党主席</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四，土耳其总理达武特奥卢在新闻会上表示，不会在党代会上继续谋求党主席的职位，也不会申请其他职位。按照目前的党章，如果AKP组阁，只有该党的党主席才能担任总理一职。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%81%9A%E4%BA%A4%E6%98%93%E5%B0%B1%E8%A6%81%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7/a-19237727" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：与土耳其做交易就要付出代价</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟与土耳其在解决难民潮的问题上达成交易。德国之声评论员Barbara Wesel认为，欧盟许给土耳其的好处就得兑现，因为既然张了口，就覆水难收。 (05.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE/a-19237099" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧委会建议对土耳其公民免签</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其人即将享受免签？布鲁塞尔表示，前提是安卡拉满足欧盟提出的全部条件。目前计划的免签日期从6月底开始，而之前先要得到欧盟各国和欧洲议会的通过。 (04.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E6%80%BB%E7%BB%9F%E6%80%BB%E7%90%86%E8%A1%A8%E7%A4%BA%E5%B0%86%E5%9D%9A%E5%AE%88%E4%B8%96%E4%BF%97%E5%8C%96%E5%AE%AA%E6%B3%95/a-19218386" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土总统、总理表示将坚守世俗化宪法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周二，土耳其国会议长要求废除宪法中的世俗化条款、新修伊斯兰化宪法的言论在全球范围内都引发了争议。而仅仅一天后，同属一个政党的土耳其总统、总理都出面反驳了议长的言论，表示土耳其宪法将依然是一部世俗化的宪法。 (27.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+此前有达武特奥卢总理辞职的消息传出。土耳其媒体报道，该国执政党发展与正义党（AKP）宣布即将召开特别党代会。具体日期尚未确定，人们猜测5月末或6月初会是可能的日期选项。</p>
+<p>
+昨晚达武特奥卢在总统府同埃尔多安总统进行了一个半小时的长谈，内容没有透露到外界。</p>
+<p>
+土耳其媒体有报道称，新总理的人选可能在现任交通部部长伊尔迪里姆（Binali Yildirim）和埃尔多安的女婿、该国能源部长阿尔巴拉克（Berat Albayrak）之间产生。</p>
+<p>
+土耳其媒体一直对埃尔多安同达武特奥卢之间关系破裂有所报道。上周，土耳其发展与正义党高层甚至限制了达武特奥卢的权限。但周四的新闻会上，达武特奥卢表示，他不会说一句埃尔多安的"坏话"，同埃尔多安的友谊对他而言高于一切。</p>
+<p>
+2014年夏季埃尔多安当选土耳其总统后，达武特奥卢接任AKP主席并出任土耳其总理。媒体认为，他们二人在修宪以及引入总统制问题上意见不一。在总统制下，埃尔多安将得到更大权势。然而修宪要求AKP在议会拥有60%的席位，但目前该党还缺少13个议席。</p>
+<p>
+除修宪外，土耳其的外交政策也饱受争议。达武特奥卢是欧盟同土耳其达成难民协议的主要推手和功臣。一名欧盟高层官员对路透社表示，"看来达武特奥卢真心想让土耳其入盟，而埃尔多安则不然。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iic0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国要求财经新闻也"积极正面"</a>
 </h2>
 <p>
@@ -69,7 +127,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iiam?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新报告显示 难民融入就业市场艰难</a>
 </h2>
@@ -681,30 +739,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IhKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件：贾庆林女婿涉离岸公司</a>
-</h2>
-<p>
-<p>
-据香港媒体报道，从最新被披露的巴拿马文件看，前中共中央政治局常委贾庆林的女婿和外孙女都在避税天堂英属维尔京群岛拥有离岸公司。</p>
-<p>
-（德国之声中文网）《明报》、《南华早报》等香港媒体报道，调查记者最新查阅的一批巴拿马文件显示，前中共中央政治局常委、全国政协主席贾庆林的女婿李伯潭和外孙女李紫丹，通过英属维尔京群岛的离岸公司作广泛投资，再由一名港人任董事打理日常运作。</p>
-<p>
-据《南华早报》报道，李伯潭拥有一家在英属维尔京群岛注册、名为Fung Shing Development Ltd的公司。该公司于2000年成立，其单一持有者是Healey（Enterprises Ldt）公司，而该公司代表也是李伯潭。4年后，Healey将Fung Shing以一美元的价格转让给了李伯潭。Fung Shing公司一位前经理Polly Pau Tsz-yim，同时也是另一家位于维尔京群岛的名为Harvest Sun Trading的公司经理。</p>
-<p>
-据媒体此前披露的巴拿马文件显示，李伯潭的女儿李紫丹在美国斯坦福大学读书时，已是Harvest Sun Trading有限公司的单一股东，该公司于2009年在英属维京群岛注册。2010年12月，中国名表零售连锁集团亨得利创始人张瑜平将该公司以1美元的价钱转让给李紫丹。</p>
-<p>
-李紫丹同时也是另一家英属维京群岛注册公司鑫昇投资的单一股东。这两家公司是两家在北京注册的咨询公司的母公司。由于李紫丹以英属维京群岛公司的名义持有这两家公司，其名字无需刊登在公开的注册文件上，由此使她的这些公司资产得以保密。</p>
-<p>
-《南华早报》称，李紫丹在京公司的执行经理和监理人均是与李伯潭关系密切的生意伙伴。据《明报》称，李伯潭还将一间名下的内地公司，先转移入女儿名下离岸公司鑫昇投资的子公司，再邀由许家印任主席的内地民营企业恒大地产入股，变相借离岸公司隐藏双方合作关系。李伯潭和恒大地产主席许家印的生意关系直至巴拿马文件曝光才为人知晓。</p>
-<p>
-《南华早报》报道称，此番巴拿马文件中出现的涉离岸公司的中国领导人家属名单中，还有前中国领导人邓小平的外甥女栗晓兵和丈夫俞一平。</p>
-<p>
-报道称有关文件来自国际调查记者联盟（ICIJ），除《南华早报》、《明报》外，网络媒体"香港01"和《壹周刊》也获得了有关资料。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
