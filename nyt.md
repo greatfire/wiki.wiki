@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160505/c05chinaletter/" target="nyt-mirror">为证明“姐姐是姐姐”，她被拘留15天</a>
+</h2>
+<p>野靖环在开亲属证明文件时被拒绝，警方称“父母一样不一定意味着两人是姐妹”。她和朋友前往法院就此提起诉讼并多次申诉却遭无视，最终因为与法院人员肢体冲突被拘留。                    Su Nan                    今年4月，野靖环在北京。                    北京——一部持续数月的官僚超现实主义大戏在上周终结。中国一家大型企业的退休经理、63岁的野靖环跌倒在北京一座法院的地板上，之后又和四位朋友一齐接受了15天的拘留处罚。在西城区法院一个分区发生的这些事，加深了野靖环的朋友及一些律师的一种感觉：中国的公安和司法系统出了严重的问题，尽管国家主席...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160505/t05chinaiphone/" target="nyt-mirror">中国iPhone商标权大战苹果败诉</a>
 </h2>
 <p>中国的新通天地公司赢得与苹果的商标拉锯战，获得使用iPhone商标出售皮具制品的权利。中国商标法的“先申请制”使乔丹、新百伦等品牌在中国折戟，苹果iPad也曾遭遇麻烦。                                新通天地推出的iPhone皮具。它的胜诉不过是中国一连串令人瞩目的商标和侵权案件中的一例。                                                        护照壳上印着的iPhone标志。                    香港——在中国，只要花上一笔远远不到官方价格的小钱，你就能买到iPhone产品。但它可能连手机...</p>
@@ -38,7 +44,7 @@
 </h2>
 <p>39岁的数学家尤金妮娅·郑在糕点、蛋黄酱、千层面和数学理论之间找到了共通性。普罗大众认为，数学是天才的玩具，郑却通过烹饪新书表示，数学让普通人的生活变得简单。                Whitten Sabbatini for The New York Times                尤金妮娅·郑在厨房中制作一道受数学启发的甜点。                                    Whitten Sabbatini for The New York Times                    郑博士是一位理论数学家，研究罕为人知的范畴论，她以数学科普者...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05splinter/" target="nyt-mirror">特朗普的胜利引发共和党人“叛党”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160503/c03shenyang/" target="nyt-mirror">经济衰退，中国工人在绝望中寻找希望</a>
 </h2>
 <p>沈阳曾因工业增长而繁荣，但随着中国经济整体放缓，城市中的劳务机会日益减少。身怀一技之长的工人们每日聚在劳务市场，寻找雇主、等待雇佣，偶尔也制造些黑色幽默。                Gilles Sabrié for The New York Times                上周，沈阳一名男子在人行道上等候工作机会。失业的工人用挂在电瓶车上的牌子宣传自己的技能。                                    Gilles Sabrié for The New York Times                    沈阳，失业男子聚集在一辆小货车周围，希...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160503/c03trumptrade/" target="nyt-mirror">专家警告特朗普对华提高关税可能引发贸易战争</a>
-</h2>
-<p>美国自二战后开始降低关税，目的是促进贸易，防止冲突。特朗普的高关税政策对缓解美国经济、创造就业帮助不大，反而可能导致中国采取报复行动，引发贸易战争。                CHINATOPIX, via Associated Press                很多专家认为，更大的可能是特朗普的提议会加剧美国的经济阵痛，特别是中国或其他被针对的国家也许不仅不接受他的要求，反而会采取报复行动。                在竞选活动中，唐纳德·J·特朗普(Donald J. Trump)做出的不少承诺超出了美国总统的权力范围，比如让墨西哥出钱在美墨边境修墙。不过，在对外贸易方面，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
