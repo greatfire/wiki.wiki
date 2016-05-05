@@ -21,11 +21,17 @@
 </h2>
 <p>警方先后收到7宗市民举报，称这家美容院声称能通过吸氧、红外线等方式治疗癌症，骗取他们共计500万港币的治疗费用。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_macau_australia_parker_casino" target="bbc-mirror">澳洲赌业大亭帕克减持澳门新濠博亚娱乐股份</a>
+</h2>
+<p>澳洲赌业大亭詹姆斯·帕克(James Parker)旗下的皇冠集团减持澳门新濠博亚娱乐的股份，套回8亿美元。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_trump_clinton" target="bbc-mirror">美国大选：特朗普对决希拉里胜算几何？</a>
 </h2>
 <p>特朗普现在可以为共和党代表大会和秋天的大选作准备了，而希拉里·克林顿则需要准备对付这个非常规的共和党对手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_iphone_brand_china" target="bbc-mirror">苹果失去在华垄断IPHONE商标权利</a>
-</h2>
-<p>美国苹果公司在“IPHONE”商标争夺战最终败诉，意味着苹果公司无法在中国垄断IPHONE的商标。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
