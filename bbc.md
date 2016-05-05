@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">媒体：电商巨头马云是下一个默多克吗？</a>
+</h2>
+<p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济不佳 香港零售业遭遇99年来最糟记录</a>
+</h2>
+<p>香港今年第一季度的零售业额与去年同期相比下降了12.5%，成为自1999年以来业绩表现最差的一个季度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160505_instagram_famous" target="bbc-mirror">视频：英女孩怎样在Instagram走红？</a>
 </h2>
 <p>一名英国女孩在Instagram和网上放自拍照片，因此走红。“网红”是怎样炼成的？虚拟和真实世界的她有何不一样呢？</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_china_tiens" target="bbc-mirror">天狮集团送2500名雇员赴西班牙旅游</a>
 </h2>
 <p>中国天狮集团在去年送6400名雇员赴法国旅游后，据称今年安排2500名员工赴西班牙旅游。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_vietnam_camranhairport" target="bbc-mirror">越南金兰机场总监否认官员殴打中国乘客</a>
-</h2>
-<p>越南芽庄的金兰国际机场的总监否认机场工作人员周一（5月2日）在飞机延误导致冲突时，殴打中国的游客。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手宣布退出</a>
-</h2>
-<p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇正式宣布退出选举，使特朗普成为有绝对领先优势的候选人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

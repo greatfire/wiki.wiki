@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05hongkong/" target="nyt-mirror">古驰捍卫商标权，香港冥品店纸鞋下架</a>
+</h2>
+<p>一双崭新的古驰乐福鞋，售价不到3美元，不过那不是真的古驰鞋，而是为逝者准备的“高档”祭品。古驰母公司近日发出维权信，要求冥品制造者停止侵权。                Lam Yik Fei for The New York Times                香港宝福纪念馆，有人带来了一辆纸做的梅赛德斯奔驰车。这些用来烧给过世亲人的硬纸板奢侈品仿品正变得越来越精美。                                    Lam Yik Fei for The New York Times                                        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160505/c05nkcongress/" target="nyt-mirror">朝鲜劳动党代表大会，金正恩的加冕典礼</a>
 </h2>
 <p>朝鲜劳动党将于周五召开全国代表大会，为36年来首次。会议将产生新的领导层，巩固金正恩的权力。估计金正恩将利用这次党代会完成权力核心的代际过渡。                Korean Central News Agency, via Agence France-Presse — Getty Images                周二，将在朝鲜平壤参加劳动党第七次全国代表大会的与会者。                                    Korean Central News Agency, via Agence France-Presse — Getty Image...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160504/c04bae/" target="nyt-mirror">被朝鲜囚禁最久的美国人回忆劳改营中的磨难</a>
 </h2>
 <p>美国传教士肯尼斯·裴是被朝鲜关押时间最长的美国公民。他在周二上市的《不曾遗忘》一书中，披露了他在狱中经历磨难的细节。他被指控在朝鲜传教而入狱。                Todd Heisler/The New York Times                肯尼斯·裴本周四在纽约。作为被朝鲜囚禁时间最长的美国人，他写了一本书记载自己的被囚经历。                肯尼斯·裴(Kenneth Bae)表示，在被监禁的前四周里，朝鲜官员每日审问他达15小时之久，并且不耐烦地咆哮，直到他写出令人满意的自白书为止。不过他之后便获准阅读圣经与祷告。这些朝鲜官员告诉裴，美国没有人在乎...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160504/c04dumping/" target="nyt-mirror">中国钢材冲击欧美，贸易规则即将改写</a>
-</h2>
-<p>尽管国内需求萎缩，中国的钢铁产量仍占全球的一半。过去三年，中国钢材出口翻番。有关中国的一项贸易规则今年将发生改变，钢铁行业成为争议的焦点。                Tom Jamieson for The New York Times                在威尔士加的夫，Celsa集团正在制造用回收的废旧金属制造的钢筋。                威尔士加的夫——伴随着雷鸣般的响声和蓝色闪光，在这个工业城市的一座钢铁厂里，电弧炉一次可以融化170吨废铁，将它们制成英国各地建设项目所需的钢筋。这座电弧炉拥有各种最新装备，使用当地废钢铁而非进口材料，有助于降低成本。这是一个综合...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
