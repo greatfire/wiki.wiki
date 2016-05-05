@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160505_teletter_tsai_new_government_crisis" target="bbc-mirror">台湾来鸿：蔡英文的内忧与外患</a>
+</h2>
+<p>距离五二0就职仅剩半个月，但是最近几起新闻事件，突显出蔡英文政府即将面对的内忧外患着实不少。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_vid_philippines_south_china_sea_explainer" target="bbc-mirror">南海争端：菲律宾总统候选人持何立场</a>
 </h2>
 <p>菲律宾大选在即，各位总统候选人在这一议题上持何立场？他们又发表过哪些言论呢？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在媒体报道他与总统埃尔多安有分歧后，土耳其总理达武特奥卢说他将在本月晚些时候辞职。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_brazil_house_speaker_suspension" target="bbc-mirror">推动弹劾总统的巴西议长库尼亚遭停职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_macau_australia_parker_casino" target="bbc-mirror">澳洲赌业大亭帕克减持澳门新濠博亚娱乐股份</a>
 </h2>
 <p>澳洲赌业大亭詹姆斯·帕克(James Parker)旗下的皇冠集团减持澳门新濠博亚娱乐的股份，套回8亿美元。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hongkong_rita_fan_on_zhang_visit" target="bbc-mirror">范徐丽泰：张德江访港非显示不信任梁振英</a>
-</h2>
-<p>全国人大常委范徐丽泰告诉香港媒体，全国人大委员长张德江于五月到访香港时可能会表达政治立场，对现任特首表示支持将“很正常”。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
