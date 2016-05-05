@@ -21,7 +21,7 @@
 </h2>
 <p>库尼亚是巴西总统罗塞芙的严厉批评者，也是对罗塞芙发起的弹劾行动的领导者之一。他在此前受到了腐败调查。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">媒体：电商巨头马云是下一个默多克吗？</a>
 </h2>
