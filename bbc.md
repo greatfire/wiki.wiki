@@ -39,7 +39,7 @@
 </h2>
 <p>在媒体报道他与总统埃尔多安有分歧后，土耳其总理达武特奥卢说他将在本月晚些时候辞职。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_brazil_house_speaker_suspension" target="bbc-mirror">推动弹劾总统的巴西议长库尼亚遭停职</a>
 </h2>
