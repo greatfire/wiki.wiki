@@ -45,7 +45,7 @@
 </h2>
 <p>中国政府对联合国批评中国一项有关管理外国非政府组织的新法律作出回应，形容联合国的批评“充满了对中国的偏见”，是“不实指责”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_hangout_taiwan_china_fraud" target="bbc-mirror">视频讨论回放：中国审理台湾嫌犯是否合理？</a>
 </h2>
