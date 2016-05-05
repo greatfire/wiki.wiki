@@ -32,7 +32,7 @@
 </h2>
 <p>54%的受访者支持希拉里，41%支持特朗普。希拉里的支持者中有51%的人表示，选择希拉里是为了抵制特朗普。民调还表明，桑德斯对决特朗普的胜算比希拉里更大。                Ty Wright for The New York Times                周二，希拉里·克林顿在俄亥俄州阿森斯的Jackie O’s啤酒厂向支持者发表演讲。                就在曼哈顿商人唐纳德·J·特朗普(Donald J. Trump)成为共和党总统提名大热人选之后不久，一项新的全美民意调查结果出炉，显示希拉里·克林顿(Hillary Clinton)大幅领先于他。周三上...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160505/c05chinaletter/" target="nyt-mirror">为证明“姐姐是姐姐”，她被拘留15天</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>39岁的数学家尤金妮娅·郑在糕点、蛋黄酱、千层面和数学理论之间找到了共通性。普罗大众认为，数学是天才的玩具，郑却通过烹饪新书表示，数学让普通人的生活变得简单。                Whitten Sabbatini for The New York Times                尤金妮娅·郑在厨房中制作一道受数学启发的甜点。                                    Whitten Sabbatini for The New York Times                    郑博士是一位理论数学家，研究罕为人知的范畴论，她以数学科普者...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160505/t05zuck/" target="nyt-mirror">美国前教育部官员加盟扎克伯格慈善计划</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>由鲍康如等八名硅谷女性创立的“容纳计划”旨在分享数据，追踪初创公司推动员工多样性的进展。她们此前分别以法律、成立组织、公开晒工资等方式关注职场的不公待遇。                Damien Maloney for The New York Times                Project Include，左起：苏珊·吴、劳拉·I·戈麦斯、埃里卡·贝克、鲍康如、周怡君、伊冯娜·哈钦森、贝萨耶·麦金尼·布朗特、弗里德·卡普尔·克莱因。                旧金山——鲍康如(Ellen Pao)这几年来一直致力于揭露科技行业缺乏多样性的情况，不论是在法庭上还是法庭外。埃里...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160429/cc04hunan/" target="nyt-mirror">一位西方学者眼里的湖南人与中国革命</a>
 </h2>

@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160505_coc_china_baidu_google" target="bbc-mirror">大家谈中国：百度事件背后，信息封锁下的医患悲歌</a>
+</h2>
+<p>魏则西事件反映出中国医改药改造成以药养医的问题。但除此之外，为了维稳而制造的网络防火墙系统对肿瘤免疫治疗等前沿医疗造成了重大的阻碍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160505_uk_super_thursday_elections" target="bbc-mirror">英国举行“超级星期四”选举 伦敦将选出新市长</a>
+</h2>
+<p>在所谓“超级星期四”举行的选举包括引人注目的大伦敦市长选举，苏格兰、威尔士和北爱尔兰地方议会选举，以及在两个选区的英国议会议员补选。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160505_benefits_cycling_outweigh_harm" target="bbc-mirror">研究：污染环境中骑车和走路仍对健康有益</a>
 </h2>
 <p>研究发现，在污染比较集中的城市，只有每天骑自行车7个小时或步行16个小时以上其带来的危害才大于运动的好处。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>中国政府称将扩大低空空域开放，简化通用航空飞行任务审批备案。这可能对旅游、紧急医疗服务、小型飞机及直升机飞行员培训等产业带来利好。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_corruption_military" target="bbc-mirror">军队反腐：中共中央军委纪委正式下派纪检组</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_ngo_law" target="bbc-mirror">联合国批评中国NGO管理法 北京称“偏见”</a>
 </h2>
 <p>中国政府对联合国批评中国一项有关管理外国非政府组织的新法律作出回应，形容联合国的批评“充满了对中国的偏见”，是“不实指责”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_hangout_taiwan_china_fraud" target="bbc-mirror">视频讨论回放：中国审理台湾嫌犯是否合理？</a>
-</h2>
-<p>台湾电信诈骗嫌犯在中国审理如何牵动司法主权、两案法制异同以及两岸关系？BBC中文网与您谷歌环聊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_nkorea_university" target="bbc-mirror">视频：BBC记者参观朝鲜金日成大学</a>
-</h2>
-<p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
