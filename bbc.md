@@ -75,13 +75,13 @@
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">分析：电商巨头马云是下一个默多克吗？</a>
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济不佳 香港零售业遭遇99年来最糟记录</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>周四（5月5日）《卫报》报道了美国总统大选共和党竞选人特朗普就中美贸易发表讲话后中国方面的回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160505_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：再访“卖身”交超生罚款的教授</a>
 </h2>
