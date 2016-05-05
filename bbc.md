@@ -21,7 +21,7 @@
 </h2>
 <p>德国总理默克尔敦促欧洲领导人保护欧盟外部边界，防止民族主义在欧洲重新抬头。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_nkorea_party_congress" target="bbc-mirror">朝鲜劳动党将召开代表大会巩固金正恩地位</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>一名英国女孩在Instagram和网上放自拍照片，因此走红。“网红”是怎样炼成的？虚拟和真实世界的她有何不一样呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160505_coc_china_baidu_google" target="bbc-mirror">大家谈中国：百度事件背后，信息封锁下的医患悲歌</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>研究发现，在污染比较集中的城市，只有每天骑自行车7个小时或步行16个小时以上其带来的危害才大于运动的好处。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_the_qinghuabeida_oxbridge" target="bbc-mirror">泰晤士报大学排行：牛剑下滑 清华窜升</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
