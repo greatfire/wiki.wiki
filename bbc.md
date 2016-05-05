@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马在最后一次白宫记者晚宴上的调侃，让中国网民再次呼吁中国政府“轻松一点”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_merkel_eu_borders" target="bbc-mirror">默克尔促欧洲领导人保护欧盟外部边界</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>香港今年第一季度的零售业额与去年同期相比下降了12.5%，成为自1999年以来业绩表现最差的一个季度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济：香港零售业遭遇1999年来最糟记录</a>
 </h2>
 <p>香港今年第一季度的零售业额与去年同期相比下降了12.5%，成为自1999年以来业绩表现最差的一个季度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160505_instagram_famous" target="bbc-mirror">视频：英女孩怎样在Instagram走红？</a>
 </h2>
