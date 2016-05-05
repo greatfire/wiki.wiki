@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
+</h2>
+<p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_china_general_aviation_market" target="bbc-mirror">中国今年航空基建投资将达119亿美元</a>
 </h2>
 <p>中国政府称将扩大低空空域开放，简化通用航空飞行任务审批备案。这可能对旅游、紧急医疗服务、小型飞机及直升机飞行员培训等产业带来利好。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160504_coc_china_private_hospital_putian" target="bbc-mirror">大家谈中国：莆田系告诉我们民营医院并非救世主</a>
 </h2>
 <p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160504_fooc_cambodia_elephant_rides" target="bbc-mirror">记者来鸿：游客的享受  大象的悲哀</a>
-</h2>
-<p>吴哥窟大象暴毙街头震撼人心。业界称想骑大象的西方游客确实减少了，但亚洲游客热情却越来越高。大象的悲惨命运何时是个头？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
