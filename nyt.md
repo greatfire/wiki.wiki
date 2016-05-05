@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160505/t05losers/" target="nyt-mirror">努力减肥后体重反弹？那不是你的错</a>
+</h2>
+<p>卡希尔是真人秀《超级减肥王》的第8季冠军，七个月里减掉了200多斤，但随后又迅速长回90多斤。科学研究发现，身体对体重减轻会作出持久的反抗。                Ilana Panich-Linsman for The New York Times                丹尼·卡希尔曾减掉239磅，从而赢得NBC频道电视真人秀节目《超级减肥王》第8季的冠军。后来他的体重又增加了逾100磅。图为卡希尔在俄克拉何马州塔尔萨市附近的一次教堂活动上弹贝斯。                丹尼·卡希尔(Danny Cahill)站在漫天的五彩纸屑中，微微有点懵，观众们在尖叫，他的家人飞...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160505/t05zuck/" target="nyt-mirror">美国前教育部官员加盟扎克伯格慈善计划</a>
 </h2>
 <p>扎克伯格夫妇周三宣布，他们已雇佣美国教育部前副部长詹姆斯·H·谢尔顿三世，负责管理他们的教育慈善项目。前联邦官员在硅谷找到工作，已形成一股趋势。                Charles Ommanney/Facebook                左起：詹姆斯·H·谢尔顿三世，美国教育部前副部长；普莉希拉·陈与马克·扎克伯格。                Facebook的首席执行官马克·扎克伯格(Mark Zuckerberg)与他的妻子，儿科医生普莉希拉·陈(Priscilla Chan)医生周三宣布，他们已雇用美国教育部前副部长詹姆斯·H·谢尔顿三世(James H. She...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160504/c04chinatiananmen/" target="nyt-mirror">最后一名在押“六四”囚犯苗德顺将获释</a>
 </h2>
 <p>据人权组织对话基金会称，“六四”最后一名在押囚犯苗德顺或将于今年10月获释。他因在天安门抗议期间向一辆起火的坦克扔箩筐被判处死缓。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                香港——一个人权组织称，一名男子将在今年晚些时候获释，他被认为是最后一名仍被囚禁的1989年天安门抗议活动参与者。根据对话基金会的消息，今年春天，苗德顺获得了11个月的减刑，这意味着他将...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160504/t04wit-brazil-erotika/" target="nyt-mirror">巴西拟建情色主题游乐园</a>
-</h2>
-<p>商人们计划打造名为“情色美地”的成人主题游乐园，内有情色雕塑公园、生殖器造型的碰碰车、供应催情餐点的小吃店等，不过，游客们将不被允许在园内翻云覆雨。                Illustration by Tamara Shopsin; Photo by druvo/istock.com                                情色雕塑公园？有了。 生殖器造型的碰碰车？有了。供应催情餐点的小吃店？也有了。在现场翻云覆雨？最好免了 。一群巴西企业家正设法在该国皮拉西卡巴市近郊、距圣保罗约两小时车程处打造一个名叫"情色美地"(ErotikaLand)的成人主题游乐园，并...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
