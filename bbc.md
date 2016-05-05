@@ -21,7 +21,7 @@
 </h2>
 <p>警方先后收到7宗市民举报，称这家美容院声称能通过吸氧、红外线等方式治疗癌症，骗取他们共计500万港币的治疗费用。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_google-hangout_china_taiwan_telecom_fraud" target="bbc-mirror">特写：两岸如何看待中国审理台湾电信诈骗犯？</a>
 </h2>
