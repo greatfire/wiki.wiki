@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iiss?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权组织：叙难民营遭空袭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）总部位于伦敦的"叙利亚人权观察"表示，这场空袭造成约28人死亡，因为一些受伤者伤势严重，有可能死亡人数还会上升。</p>
+<p>
+据悉，事情发生在叙利亚伊德利卜省（Idlib）萨马达（Sarmada）市附近，伊德利卜省与土耳其接壤。目前还不能识别空袭者的身份。</p>
+<p>
+法新社指出，该省是恐怖网络基地组织的据点之一。</p>
+<p>
+美联社报道，该难民营有数百名来自阿勒颇和哈马省的逃亡者。</p>
+<p>
+在距离事发地点约30公里的
+<a href="http://dw.com/zh/%E9%98%BF%E5%8B%92%E9%A2%87%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E5%9F%BA%E6%9C%AC%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88/a-19237214">阿勒颇</a>，停火协议在周四基本得到遵守，不过美国方面担心，部分地点可能还会出现冲突。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IisY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">力推弹劾总统 巴西议长遭解职</a>
 </h2>
 <p>
@@ -162,7 +183,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiTe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿勒颇停火是重启叙利亚和谈的前提</a>
 </h2>
@@ -192,7 +213,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iija?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年卡尔奖颁发给教宗方济各</a>
 </h2>
@@ -690,26 +711,6 @@ rechts
 欧盟委员会周三（5月4日）将讨论改革"都柏林协议"的建议，其中就包括新的"制裁机制"。原则上仍然继续执行难民申请者在其到达的第一个欧盟国家提交难民申请的规定。与此同时还将执行补充性的"公平机制"，以此减轻意大利和希腊等首要"目的地国家"的负担。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ihim?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后一名天安门狱犯将获释</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当年25岁的苗德顺最初被判死刑，他在天安门抗议中向一辆燃烧的坦克扔了一个箩筐。后来，他被改判长年的监禁。</p>
-<p>
-据德新社报道，1989年抗议中至少有1602名参与者被判刑。"人权观察"等组织不断呼吁北京释放政治犯。</p>
-<p>
-苗德顺当时是河北省的一名工人。1989年8月7日被判纵火罪。</p>
-<p>
-位于美国的"对话"基金会周三（5月4日）表示，预计苗德顺将于2016年10月15日获释。</p>
-<p>
-德新社引述相关报道称，苗德顺身患多种疾病，他大约10年前要求家人停止探访。"对话"基金会在声明中称，1990年代与他一起服刑的人回忆说，他很瘦，拒绝认罪，拒绝参加监狱劳动。据说，他曾被单独关押。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
