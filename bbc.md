@@ -51,7 +51,7 @@
 </h2>
 <p>中国政府称将扩大低空空域开放，简化通用航空飞行任务审批备案。这可能对旅游、紧急医疗服务、小型飞机及直升机飞行员培训等产业带来利好。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_us_trump" target="bbc-mirror">中国呼吁美国选民理性看待中美关系</a>
 </h2>
