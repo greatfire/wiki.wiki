@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160505_china_media_obama" target="bbc-mirror">奥巴马调侃晚宴促中国人盼“幽默”领导</a>
+</h2>
+<p>美国总统奥巴马在最后一次白宫记者晚宴上的调侃，让中国网民再次呼吁中国政府“轻松一点”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_merkel_eu_borders" target="bbc-mirror">默克尔促欧洲领导人保护欧盟外部边界</a>
 </h2>
 <p>德国总理默克尔敦促欧洲领导人保护欧盟外部边界，防止民族主义在欧洲重新抬头。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>菲律宾大选在即，各位总统候选人在这一议题上持何立场？他们又发表过哪些言论呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_turkey_davutoglu_quit" target="bbc-mirror">土耳其总理达武特奥卢证实即将辞职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hongkong_beauty_salon_arrests" target="bbc-mirror">香港一美容公司被警方调查  自称能治疗癌症</a>
 </h2>
 <p>警方先后收到7宗市民举报，称这家美容院声称能通过吸氧、红外线等方式治疗癌症，骗取他们共计500万港币的治疗费用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_google-hangout_china_taiwan_telecom_fraud" target="bbc-mirror">特写：两岸如何看待中国审理台湾电信诈骗犯？</a>
-</h2>
-<p>BBC中文网周三举办谷歌环聊，邀请中国与台湾的律师及民众，在线上讨论台湾电信诈骗嫌犯在中国受审所牵涉的司法主权、两案法制异同以及两岸关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
