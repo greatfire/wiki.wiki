@@ -21,7 +21,7 @@
 </h2>
 <p>研究发现，在污染比较集中的城市，只有每天骑自行车7个小时或步行16个小时以上其带来的危害才大于运动的好处。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160505_press_review_china_trump" target="bbc-mirror">英媒：特朗普贸易言论后中国敦促美国理性客观</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_macau_australia_parker_casino" target="bbc-mirror">澳洲赌业大亭帕克减持澳门新濠博亚娱乐股份</a>
 </h2>
 <p>澳洲赌业大亭詹姆斯·帕克(James Parker)旗下的皇冠集团减持澳门新濠博亚娱乐的股份，套回8亿美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hongkong_rita_fan_on_zhang_visit" target="bbc-mirror">范徐丽泰：张德江访港非显示不信任梁振英</a>
 </h2>
