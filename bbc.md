@@ -21,7 +21,7 @@
 </h2>
 <p>警方先后收到7宗市民举报，称这家美容院声称能通过吸氧、红外线等方式治疗癌症，骗取他们共计500万港币的治疗费用。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
 </h2>
@@ -32,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_macau_australia_parker_casino" target="bbc-mirror">澳洲赌业大亭帕克减持澳门新濠博亚娱乐股份</a>
 </h2>
 <p>澳洲赌业大亭詹姆斯·帕克(James Parker)旗下的皇冠集团减持澳门新濠博亚娱乐的股份，套回8亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hongkong_rita_fan_on_zhang_visit" target="bbc-mirror">范徐丽泰：张德江访港非显示不信任梁振英</a>
+</h2>
+<p>全国人大常委范徐丽泰告诉香港媒体，全国人大委员长张德江于五月到访香港时可能会表达政治立场，对现任特首表示支持将“很正常”。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160504_focus_on_china_us_election" target="bbc-mirror">透视中国：中国在乎美国总统参选人“敲打中国”吗？</a>
 </h2>
 <p>中国议题一直是美国总统大选中的外交话题，多负面且极具争议。分析人士指出，这一方面突出中国本身的变化，另一方面也凸显中美之间复杂和交融的利益格局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_trump_clinton" target="bbc-mirror">美国大选：特朗普对决希拉里胜算几何？</a>
-</h2>
-<p>特朗普现在可以为共和党代表大会和秋天的大选作准备了，而希拉里·克林顿则需要准备对付这个非常规的共和党对手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
