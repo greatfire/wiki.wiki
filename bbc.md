@@ -21,13 +21,13 @@
 </h2>
 <p>警方先后收到7宗市民举报，称这家美容院声称能通过吸氧、红外线等方式治疗癌症，骗取他们共计500万港币的治疗费用。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_china_general_aviation_market" target="bbc-mirror">中国今年航空基建投资将达119亿美元</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国天狮集团在去年送6400名雇员赴法国旅游后，据称今年安排2500名员工赴西班牙旅游。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_vietnam_camranhairport" target="bbc-mirror">越南金兰机场总监否认官员殴打中国乘客</a>
 </h2>
