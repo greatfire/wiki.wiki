@@ -45,7 +45,7 @@
 </h2>
 <p>全国人大常委范徐丽泰告诉香港媒体，全国人大委员长张德江于五月到访香港时可能会表达政治立场，对现任特首表示支持将“很正常”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_china_general_aviation_market" target="bbc-mirror">中国今年航空基建投资将达119亿美元</a>
 </h2>
