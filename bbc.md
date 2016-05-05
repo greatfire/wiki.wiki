@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_corruption_military" target="bbc-mirror">军队反腐：中共中央军委纪委正式下派纪检组</a>
+</h2>
+<p>新华社报道中共中央军委派驻干部参加集中培训，宣告习近平向解放军各单位派驻纪检组的改革措施正式落实。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_us_trump" target="bbc-mirror">中国呼吁美国选民理性看待中美关系</a>
 </h2>
 <p>特朗普势以破竹，成为共和党总统候选人，而中国周三（5月4 日）呼吁美国选民以理性、客观的态度去看待中美关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160504_london_mayor_candidates" target="bbc-mirror">伦敦市长选举在即：各党候选人简介</a>
 </h2>
 <p>伦敦市长这个位置在英国政治上举足轻重，向来是个大小政党必争之地。 周四（5月5日）选出新市长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_migrants_fine" target="bbc-mirror">欧盟商讨修法 成员国拒收难民将被重罚</a>
-</h2>
-<p>欧盟委员会提出庇护法律改革建议，拟对拒绝按配额收容难民的成员国征收罚金，估计数额为每名难民约25万欧元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
