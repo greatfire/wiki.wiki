@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_iphone_trademark_rights" target="bbc-mirror">分析：中国“IPHONE”商标案中的国际品牌困境</a>
+</h2>
+<p>电子产品巨头品牌苹果（Apple）在一宗“IPHONE”商标诉讼中败给了一家中国本土公司，体现了国际大品牌要在中国市场保护自己的商标要面对较大挑战。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_canada_wildfire_alberta_emergency" target="bbc-mirror">加拿大林火：艾伯塔省宣布进入紧急状态</a>
 </h2>
 <p>加拿大艾伯塔省发生丛林大火，迫使麦克默里堡全市所有8.8万人紧急撤离，该省已宣布进入紧急状态。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇正式宣布退出选举，使特朗普成为有绝对领先优势的候选人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_us_republican_trump" target="bbc-mirror">美国共和党内竞选：特朗普最后对手退出</a>
 </h2>
 <p>在美国共和党内对总统候选人提名的竞争中，排名第三的俄亥俄州州长卡西奇退出选举，使特朗普成为有绝对领先优势的候选人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_ngo_law" target="bbc-mirror">联合国批评中国NGO管理法 北京称“偏见”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160504_press_review_military_recruit_video" target="bbc-mirror">英媒：中国军队推出喊“杀”视频吸引年轻一代</a>
 </h2>
 <p>英国媒体周三关注中国军方八一电视制作的征兵宣传片以及将被释放的最后一名天安门事件政治犯苗德顺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_reef_military_performance" target="bbc-mirror">中国军方歌手宋祖英前往南海永暑礁演出</a>
-</h2>
-<p>在中国海军组织下，海政文工团团长宋祖英周一晚上（5月2日）带领团员，前往南海有主权争议的永暑礁为官兵表演歌舞。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
