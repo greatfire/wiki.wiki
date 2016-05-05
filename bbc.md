@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_us_trump" target="bbc-mirror">中国呼吁美国选民理性看待中美关系</a>
+</h2>
+<p>特朗普势以破竹，成为共和党总统候选人，而中国周三（5月4 日）呼吁美国选民以理性、客观的态度去看待中美关系。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_iphone_trademark_rights" target="bbc-mirror">分析：中国“IPHONE”商标案中的国际品牌困境</a>
 </h2>
 <p>电子产品巨头品牌苹果（Apple）在一宗“IPHONE”商标诉讼中败给了一家中国本土公司，体现了国际大品牌要在中国市场保护自己的商标要面对较大挑战。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_military_hostpital_scandal" target="bbc-mirror">“魏则西事件”：谁在监管“为民服务”的军队医院</a>
 </h2>
 <p>军队医院的监管明显存在真空。如果是面向普通民众的公立医院，那就应该接受卫生部门监管；但军队医院的人事管理权和所有权又属于军方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160504_press_review_military_recruit_video" target="bbc-mirror">英媒：中国军队推出喊“杀”视频吸引年轻一代</a>
-</h2>
-<p>英国媒体周三关注中国军方八一电视制作的征兵宣传片以及将被释放的最后一名天安门事件政治犯苗德顺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -32,7 +32,7 @@
 </h2>
 <p>54%的受访者支持希拉里，41%支持特朗普。希拉里的支持者中有51%的人表示，选择希拉里是为了抵制特朗普。民调还表明，桑德斯对决特朗普的胜算比希拉里更大。                Ty Wright for The New York Times                周二，希拉里·克林顿在俄亥俄州阿森斯的Jackie O’s啤酒厂向支持者发表演讲。                就在曼哈顿商人唐纳德·J·特朗普(Donald J. Trump)成为共和党总统提名大热人选之后不久，一项新的全美民意调查结果出炉，显示希拉里·克林顿(Hillary Clinton)大幅领先于他。周三上...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160505/c05chinaletter/" target="nyt-mirror">为证明“姐姐是姐姐”，她被拘留15天</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>“昂山”来源于父亲的名字，“素”来自祖母，“季”来自母亲。缅甸人通常叫她“素女士”、“素妈妈”，希拉里当国务卿时叫她“素季”。（中文网欢迎读者试译本文。）                Cari Vander Yacht and Erik Blad                                                    Tomas Munita for The New York Times                    2014年，昂山素季在缅甸仰光参加一间学校的开学典礼。                    摘要：“昂山”并不是她的姓，而是取自其父昂山...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160503/t03metgala/" target="nyt-mirror">2016 Met Gala：科技时代的时尚</a>
 </h2>
