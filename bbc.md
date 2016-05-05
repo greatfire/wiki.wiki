@@ -21,7 +21,7 @@
 </h2>
 <p>美国前总统老布什和小布什的助理们均对当地媒体说，他们父子都不支持提名特朗普竞选总统。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160505_china_media_obama" target="bbc-mirror">奥巴马调侃晚宴促中国人盼“幽默”领导</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>魏则西事件反映出中国医改药改造成以药养医的问题。但除此之外，为了维稳而制造的网络防火墙系统对肿瘤免疫治疗等前沿医疗造成了重大的阻碍。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160505_uk_super_thursday_elections" target="bbc-mirror">英国举行“超级星期四”选举 伦敦将选出新市长</a>
 </h2>
 <p>在所谓“超级星期四”举行的选举包括引人注目的大伦敦市长选举，苏格兰、威尔士和北爱尔兰地方议会选举，以及在两个选区的英国议会议员补选。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160505_benefits_cycling_outweigh_harm" target="bbc-mirror">研究：污染环境中骑车和走路仍对健康有益</a>
 </h2>
