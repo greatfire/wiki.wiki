@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160505_benefits_cycling_outweigh_harm" target="bbc-mirror">研究：污染环境中骑车和走路仍对健康有益</a>
+</h2>
+<p>研究发现，在污染比较集中的城市，只有每天骑自行车7个小时或步行16个小时以上其带来的危害才大于运动的好处。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160505_press_review_china_trump" target="bbc-mirror">英媒：特朗普贸易言论后中国敦促美国理性客观</a>
+</h2>
+<p>周四（5月5日）《卫报》报道了美国总统大选共和党竞选人特朗普就中美贸易发表讲话后中国方面的回应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160505_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：再访“卖身”交超生罚款的教授</a>
+</h2>
+<p>取消一胎化政策了，中国的广告牌上出现甜美温馨的一家四口。从前那些因为生二胎受处分、甚至要“卖身”交罚款的人怎么想？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hongkong_beauty_salon_arrests" target="bbc-mirror">香港一美容公司被警方调查  自称能治疗癌症</a>
 </h2>
 <p>警方先后收到7宗市民举报，称这家美容院声称能通过吸氧、红外线等方式治疗癌症，骗取他们共计500万港币的治疗费用。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160504_vid_nkorea_university" target="bbc-mirror">视频：BBC记者参观朝鲜金日成大学</a>
 </h2>
 <p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_hongkong_chinese_putonghua" target="bbc-mirror">香港民意调查：八成受访者赞成学普通话</a>
-</h2>
-<p>香港中文大学一项调查发现，超过八成受访市民赞成在中小学教授普通话，但在学习简体字方面则意见相当分歧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_turkey_visa" target="bbc-mirror">欧盟建议有条件批准土耳其人申根区免签</a>
-</h2>
-<p>欧盟委员会建议有条件批准对土耳其公民入境申根区实施免签政策。但是 欧盟说，土耳其还有工作要做，而且需要增加“紧迫感”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160504_london_mayor_candidates" target="bbc-mirror">伦敦市长选举在即：各党候选人简介</a>
-</h2>
-<p>伦敦市长这个位置在英国政治上举足轻重，向来是个大小政党必争之地。 周四（5月5日）选出新市长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
