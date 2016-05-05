@@ -117,7 +117,7 @@
 </h2>
 <p>研究发现，在污染比较集中的城市，只有每天骑自行车7个小时或步行16个小时以上其带来的危害才大于运动的好处。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_the_qinghuabeida_oxbridge" target="bbc-mirror">泰晤士报大学排行：牛剑下滑 清华窜升</a>
 </h2>
