@@ -81,13 +81,13 @@
 </h2>
 <p>魏则西事件反映出中国医改药改造成以药养医的问题。但除此之外，为了维稳而制造的网络防火墙系统对肿瘤免疫治疗等前沿医疗造成了重大的阻碍。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160505_uk_super_thursday_elections" target="bbc-mirror">英国举行“超级星期四”选举 伦敦将选出新市长</a>
 </h2>
 <p>在所谓“超级星期四”举行的选举包括引人注目的大伦敦市长选举，苏格兰、威尔士和北爱尔兰地方议会选举，以及在两个选区的英国议会议员补选。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160505_benefits_cycling_outweigh_harm" target="bbc-mirror">研究：污染环境中骑车和走路仍对健康有益</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>周四（5月5日）《卫报》报道了美国总统大选共和党竞选人特朗普就中美贸易发表讲话后中国方面的回应。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160505_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：再访“卖身”交超生罚款的教授</a>
 </h2>
