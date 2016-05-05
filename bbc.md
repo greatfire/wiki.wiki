@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马在最后一次白宫记者晚宴上的调侃，让中国网民再次呼吁中国政府“轻松一点”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_merkel_eu_borders" target="bbc-mirror">默克尔促欧洲领导人保护欧盟外部边界</a>
 </h2>
