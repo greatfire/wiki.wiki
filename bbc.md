@@ -33,13 +33,13 @@
 </h2>
 <p>电子产品巨头品牌苹果（Apple）在一宗“IPHONE”商标诉讼中败给了一家中国本土公司，体现了国际大品牌要在中国市场保护自己的商标要面对较大挑战。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_canada_wildfire_alberta_emergency" target="bbc-mirror">加拿大林火：艾伯塔省宣布进入紧急状态</a>
 </h2>
 <p>加拿大艾伯塔省发生丛林大火，迫使麦克默里堡全市所有8.8万人紧急撤离，该省已宣布进入紧急状态。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_china_tiens" target="bbc-mirror">天狮集团送2500名雇员赴西班牙旅游</a>
 </h2>
