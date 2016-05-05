@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_nkorea_party_congress" target="bbc-mirror">朝鲜劳动党将召开代表大会巩固金正恩地位</a>
+</h2>
+<p>届时，将有数千名代表聚集在首都平壤。专家们称这场大会将是一个精心安排好的支持金正恩的大会，无异于一个加冕大会。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_vid_philippines_south_china_sea_explainer" target="bbc-mirror">南海争端：菲律宾总统候选人持何立场</a>
+</h2>
+<p>菲律宾大选在即，各位总统候选人在这一议题上持何立场？他们又发表过哪些言论呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_turkey_davutoglu_quit" target="bbc-mirror">土耳其总理达武特奥卢证实即将辞职</a>
 </h2>
 <p>在媒体报道他与总统埃尔多安有分歧后，土耳其总理达武特奥卢说他将在本月晚些时候辞职。</p>
@@ -105,7 +117,7 @@
 </h2>
 <p>BBC中文网周三举办谷歌环聊，邀请中国与台湾的律师及民众，在线上讨论台湾电信诈骗嫌犯在中国受审所牵涉的司法主权、两案法制异同以及两岸关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>全国人大常委范徐丽泰告诉香港媒体，全国人大委员长张德江于五月到访香港时可能会表达政治立场，对现任特首表示支持将“很正常”。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_china_general_aviation_market" target="bbc-mirror">中国今年航空基建投资将达119亿美元</a>
-</h2>
-<p>中国政府称将扩大低空空域开放，简化通用航空飞行任务审批备案。这可能对旅游、紧急医疗服务、小型飞机及直升机飞行员培训等产业带来利好。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_corruption_military" target="bbc-mirror">军队反腐：中共中央军委纪委正式下派纪检组</a>
-</h2>
-<p>新华社报道中共中央军委派驻干部参加集中培训，宣告习近平向解放军各单位派驻纪检组的改革措施正式落实。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
