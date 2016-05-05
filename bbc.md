@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济：香港零售业遭遇1999年来最糟记录</a>
+</h2>
+<p>香港今年第一季度的零售业额与去年同期相比下降了12.5%，成为自1999年以来业绩表现最差的一个季度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160505_instagram_famous" target="bbc-mirror">视频：英女孩怎样在Instagram走红？</a>
 </h2>
 <p>一名英国女孩在Instagram和网上放自拍照片，因此走红。“网红”是怎样炼成的？虚拟和真实世界的她有何不一样呢？</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>BBC中文网周三举办谷歌环聊，邀请中国与台湾的律师及民众，在线上讨论台湾电信诈骗嫌犯在中国受审所牵涉的司法主权、两案法制异同以及两岸关系。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>加拿大艾伯塔省发生丛林大火，迫使麦克默里堡全市所有8.8万人紧急撤离，该省已宣布进入紧急状态。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_china_tiens" target="bbc-mirror">天狮集团送2500名雇员赴西班牙旅游</a>
-</h2>
-<p>中国天狮集团在去年送6400名雇员赴法国旅游后，据称今年安排2500名员工赴西班牙旅游。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
