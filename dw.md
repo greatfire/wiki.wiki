@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iic0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国要求财经新闻也"积极正面"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《华尔街日报》报道称，据内部人士透露的消息，最近以来，中国政府的财经监管部门、媒体监督等都向财经评论人士发出了口头警告，要求他们不要做同政府的鼓励性口径相左的报道。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E6%9A%82%E5%81%9Cg20%E5%8F%8D%E8%85%90%E8%B4%A5%E5%B7%A5%E4%BD%9C%E7%BB%84/a-19200294" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：中国暂停G20“反腐败工作组”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据路透社报道，今年的G20主席国中国年初暂停了一个“反腐败工作组”，以“反腐败论坛”代替。消息人士称，原因是没有中国企业愿意领导该工作组。 (20.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%8F%E7%9A%84%E6%AC%A2%E8%BF%8E%E5%A4%96%E5%9B%BD%E5%AA%92%E4%BD%93%E6%9D%A5%E5%8D%8E/a-18725412" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平式的“欢迎外国媒体来华”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平在首次对美国进行国事访问前不久，会晤了美国新闻集团执行董事长默多克。虽然中国屏蔽了许多西方国家新闻机构的网站，但习近平仍向默多克表示，“欢迎”西方媒体进入中国。 (20.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%89%93%E5%93%8D%E8%82%A1%E5%B8%82%E4%BF%9D%E5%8D%AB%E6%88%98/a-18566569" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“国家队”打响股市“保卫战”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市的紧张气氛仍在持续。股民热切盼来的“国家队”并未能力挽狂澜，扭转股市继续下跌的趋势。德意志银行的分析师表态称，中国股市目前虽然形势严峻，但说“股灾”还为时过早。 (07.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+过去，中国当局主要打击政治异议人士的言论，而一般认为 ，财经评论以及报道的自由度则更大些。但自去年中国的股市和货币政策都出现失误之后，北京开始加强对财经舆论的控制。这一舆论导向做法会导致投资者对中国政府应对经济发展放缓的能力产生怀疑。</p>
+<p>
+该文举例写道，国泰君安证券的首席经济学家林采宜曾对企业债务上升、楼市过热以及人民币贬值表示过忧虑，前几周她第二次收到了类似警告。第一次警告来自监管部门，去年10月她曾表示，她被告知不要建议做空人民币，因此她只能建议购买美元。第二次警告来自她供职的国有企业的投诉部门，这次要求她不要对尤其是人民币汇率发表主调基本悲观的评论。</p>
+<p>
+面对旨在稳定市场的来自金融监管部门的压力，股市分析家越来越小心发表针对上市公司的负面报道。报道称，熟悉该领域的人说，至少有一家大陆智库被告知不要对政府帮助企业削减债务的规划表示怀疑。</p>
+<p>
+报道提到，虽然政府对财经报道进行控制的证据是零星的，但它们的传播似乎很广泛。 </p>
+<p>
+位于华盛顿的智库"战略与国际研究中心"（Center for Strategic and International Studies）副主任肯尼迪（Scott Kennedy）对《华尔街日报》表示，如果中国希望能够成功渡过经济险滩，经济学家的直白讨论以及公众社会对辩论持有的信心是非常关键的，"如果共产党和中国政府只想听到好消息，那最好是什么也不要听，因为这些言论一文不值。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iiam?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新报告显示 难民融入就业市场艰难</a>
 </h2>
 <p>
@@ -50,7 +104,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiZ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反对TTIP协定的德国人日益增多</a>
 </h2>
@@ -647,40 +701,6 @@ rechts
 《南华早报》报道称，此番巴拿马文件中出现的涉离岸公司的中国领导人家属名单中，还有前中国领导人邓小平的外甥女栗晓兵和丈夫俞一平。</p>
 <p>
 报道称有关文件来自国际调查记者联盟（ICIJ），除《南华早报》、《明报》外，网络媒体"香港01"和《壹周刊》也获得了有关资料。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IhCM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：环环相扣的中国“锁子甲”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"如今在亚洲，再没有什么决定是无需顾及中国的"，《法兰克福汇报》周二（5月3日）经济版一篇文章这样写道。文章称，北京正在继续加固其在亚洲的影响力，其中的核心内容就是"一带一路"。</p>
-<p>
-"中国人想要经由中亚以及南亚各岛国，向欧洲和非洲投资数十亿。复兴古老的商路（丝绸之路）听起来很迷人，而这个计划其实非常现代：增加中国在海外的就业与影响力。"……'珍珠链战略'（中国通过向孟加拉、尼泊尔等国施加影响力从而包围、遏制印度）如今已经演变成了向四面八方延伸、深入太平洋的'锁子甲'。"</p>
-<p>
-"北京通过慷慨的财政资助，来支持其聪明的战略考量。泰国、印尼的铁路是中国企业建的，是中国发展银行们无息、无条件资助的。欧洲民主派无法和那些在泰国靠军事政变上台的将军们合作？中国很乐意轻易地补上这个缺口。如今，中方已经在多边层面上一跃而上：丝路基金和中方牵头的亚投行，对美日主导的亚洲发展银行形成正面冲击……。"</p>
-<p>
-"亚洲目前正体会着，（对中国）日益增加的依赖是多么的危险。自从中国购买量下降以来，韩国、新加坡等国的出口大幅下降。亚洲其他国家早就已习惯于将中国作为（发展的）避风港。因为忽视了改革，而缺乏其自身发展动力。如果中国发展……内需型经济的结构改革不成功，整个（亚太）区域都会遭殃。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19232298/17453585" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17453585_404,00.jpg" alt="Journalisten Protest Hongkong"></a>
-
-</div> <p>
-<b>媒体自由再遭挤压</b></p>
-<p>
-5月3日是世界新闻和言论自由日，《柏林报》在当天关注了中国新闻自由的情况。文章在开头援引一名从一家大报社辞职的编辑说，"如今从事调查性报道几乎变得不可能"，"我们本来应该发挥监督作用，整个社会也能从中获利，然而我们现在几乎什么都做不了 "。</p>
-<p>
-"据'自由之家'的数据，在中国，目前有49名职业记者因其报导而在监狱服刑。在该组织对媒体自由度的排行榜中，中国的负面得分达到87分（最差总分100），与伊朗、沙特比肩而立。习近平显然是想要让整个社会走党的路线，而该方案的其中一部分就是对所有信息渠道的严密审查。"</p>
-<p>
-"目前，一个非常敏感的题目是关于中国宪法意义的争论。人权、新闻自由、法制国家都被写入了这部宪法。然而，那些指出理论与实践仍然有很大差距的言论非常不受欢迎。另外，中国高层积累的巨大财富也是禁忌话题，尽管中共内部也在强力反腐。"文章在最后再次引用那位辞职编辑的话说，"但是高层决不允许任何来自外部的干预"。</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 
 </p>
 <p>
