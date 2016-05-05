@@ -57,13 +57,13 @@
 </h2>
 <p>BBC记者傅东飞以及几位诺贝尔奖得主访问朝鲜， 并罕见地被允许参观在平壤的朝鲜名校金日成大学。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_hongkong_chinese_putonghua" target="bbc-mirror">香港民意调查：八成受访者赞成学普通话</a>
 </h2>
 <p>香港中文大学一项调查发现，超过八成受访市民赞成在中小学教授普通话，但在学习简体字方面则意见相当分歧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_eu_turkey_visa" target="bbc-mirror">欧盟建议有条件批准土耳其人申根区免签</a>
 </h2>
