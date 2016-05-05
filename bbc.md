@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_canada_wildfire_alberta_emergency" target="bbc-mirror">加拿大林火：艾伯塔省宣布进入紧急状态</a>
+</h2>
+<p>加拿大艾伯塔省发生丛林大火，迫使麦克默里堡全市所有8.8万人紧急撤离，该省已宣布进入紧急状态。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_china_tiens" target="bbc-mirror">天狮集团送2500名雇员赴西班牙旅游</a>
 </h2>
 <p>中国天狮集团在去年送6400名雇员赴法国旅游后，据称今年安排2500名员工赴西班牙旅游。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_vietnam_camranhairport" target="bbc-mirror">越南金兰机场总监否认官员殴打中国乘客</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160504_china_reef_military_performance" target="bbc-mirror">中国军方歌手宋祖英前往南海永暑礁演出</a>
 </h2>
 <p>在中国海军组织下，海政文工团团长宋祖英周一晚上（5月2日）带领团员，前往南海有主权争议的永暑礁为官兵表演歌舞。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_canada_wildfire" target="bbc-mirror">加拿大艾伯塔省丛林大火麦克默里堡全市紧急撤离</a>
-</h2>
-<p>加拿大西部艾伯塔省发生丛林大火，威胁油砂重镇麦克默里堡，当局下令全市6万名居民紧急疏散。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
