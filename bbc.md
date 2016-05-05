@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hongkong_beauty_salon_arrests" target="bbc-mirror">香港一美容公司被警方调查  自称能治疗癌症</a>
+</h2>
+<p>警方先后收到7宗市民举报，称这家美容院声称能通过吸氧、红外线等方式治疗癌症，骗取他们共计500万港币的治疗费用。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_teacher_protest" target="bbc-mirror">湖南衡阳千余教师讨薪 政府回应存争议</a>
 </h2>
 <p>中国湖南衡阳县两位教师向BBC中文网证实，从5月3日起，该县千余教师聚集到县政府门口讨薪。中国媒体凤凰网援引官方回复称：“认账还账不赖账”。但教师证实，官方还称：“财政好起来再发。”</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160505_china_general_aviation_market" target="bbc-mirror">中国今年航空基建投资将达119亿美元</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160504_iphone_brand_china" target="bbc-mirror">苹果失去在华垄断IPHONE商标权利</a>
 </h2>
 <p>美国苹果公司在“IPHONE”商标争夺战最终败诉，意味着苹果公司无法在中国垄断IPHONE的商标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160504_coc_china_private_hospital_putian" target="bbc-mirror">大家谈中国：莆田系告诉我们民营医院并非救世主</a>
-</h2>
-<p>魏则西事件将莆田系的丑态暴露无遗。莆田系打入公办医院内部，甚至打入了军队、武警系统医院，他们披上了官方的伪装，让患者更容易上当！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
