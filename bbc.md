@@ -99,7 +99,7 @@
 </h2>
 <p>一名英国女孩在Instagram和网上放自拍照片，因此走红。“网红”是怎样炼成的？虚拟和真实世界的她有何不一样呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160505_coc_china_baidu_google" target="bbc-mirror">大家谈中国：百度事件背后，信息封锁下的医患悲歌</a>
 </h2>
