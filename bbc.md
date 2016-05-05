@@ -27,7 +27,7 @@
 </h2>
 <p>周四（5月5日）《卫报》报道了美国总统大选共和党竞选人特朗普就中美贸易发表讲话后中国方面的回应。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160505_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：再访“卖身”交超生罚款的教授</a>
 </h2>

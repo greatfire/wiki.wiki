@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160505/t05zuck/" target="nyt-mirror">美国前教育部官员加盟扎克伯格慈善计划</a>
+</h2>
+<p>扎克伯格夫妇周三宣布，他们已雇佣美国教育部前副部长詹姆斯·H·谢尔顿三世，负责管理他们的教育慈善项目。前联邦官员在硅谷找到工作，已形成一股趋势。                Charles Ommanney/Facebook                左起：詹姆斯·H·谢尔顿三世，美国教育部前副部长；普莉希拉·陈与马克·扎克伯格。                Facebook的首席执行官马克·扎克伯格(Mark Zuckerberg)与他的妻子，儿科医生普莉希拉·陈(Priscilla Chan)医生周三宣布，他们已雇用美国教育部前副部长詹姆斯·H·谢尔顿三世(James H. She...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05splinter/" target="nyt-mirror">特朗普的胜利引发共和党人“叛党”</a>
 </h2>
 <p>赢得印第安纳初选之后，特朗普基本锁定了党内角逐的胜局。但共和党内反特朗普的情绪也随之高涨，一些人甚至宣布倒戈，转而支持希拉里·克林顿。                Sam Hodgson for The New York Times                唐纳德·J·特朗普周日在韦恩堡举办的集会。周二，他赢得了共和党在印第安纳州的初选。                唐纳德·J·特朗普成为总统候选人已基本可以确定，共和党的一系列主要领导人正在打破党内团结的传统和老规矩，向他发出一个直截了当的信息：不。绝不。我不能。我不会。在过去24小时里，在社交媒体帖子和采访中，这些共和党人竞相表态...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160504/t04wit-brazil-erotika/" target="nyt-mirror">巴西拟建情色主题游乐园</a>
 </h2>
 <p>商人们计划打造名为“情色美地”的成人主题游乐园，内有情色雕塑公园、生殖器造型的碰碰车、供应催情餐点的小吃店等，不过，游客们将不被允许在园内翻云覆雨。                Illustration by Tamara Shopsin; Photo by druvo/istock.com                                情色雕塑公园？有了。 生殖器造型的碰碰车？有了。供应催情餐点的小吃店？也有了。在现场翻云覆雨？最好免了 。一群巴西企业家正设法在该国皮拉西卡巴市近郊、距圣保罗约两小时车程处打造一个名叫"情色美地"(ErotikaLand)的成人主题游乐园，并...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160504/tc04wit-suukyi/" target="nyt-mirror">昂山素季的名字（英文）</a>
-</h2>
-<p>“昂山”来源于父亲的名字，“素”来自祖母，“季”来自母亲。缅甸人通常叫她“素女士”、“素妈妈”，希拉里当国务卿时叫她“素季”。（中文网欢迎读者试译本文。）                Cari Vander Yacht and Erik Blad                                                    Tomas Munita for The New York Times                    2014年，昂山素季在缅甸仰光参加一间学校的开学典礼。                    摘要：“昂山”并不是她的姓，而是取自其父昂山...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
