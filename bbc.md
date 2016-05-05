@@ -33,7 +33,7 @@
 </h2>
 <p>菲律宾大选在即，各位总统候选人在这一议题上持何立场？他们又发表过哪些言论呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_turkey_davutoglu_quit" target="bbc-mirror">土耳其总理达武特奥卢证实即将辞职</a>
 </h2>
