@@ -33,13 +33,13 @@
 </h2>
 <p>德国总理默克尔敦促欧洲领导人保护欧盟外部边界，防止民族主义在欧洲重新抬头。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_arabic_islamism_public" target="bbc-mirror">观察：宁夏用阿拉伯文引伊斯兰主义争论</a>
 </h2>
 <p>宁夏回族自治区使用阿拉伯语也引起了网络关注和关于伊斯兰主义抬头的指责。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_nkorea_party_congress" target="bbc-mirror">朝鲜劳动党将召开代表大会巩固金正恩地位</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>一名英国女孩在Instagram和网上放自拍照片，因此走红。“网红”是怎样炼成的？虚拟和真实世界的她有何不一样呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160505_coc_china_baidu_google" target="bbc-mirror">大家谈中国：百度事件背后，信息封锁下的医患悲歌</a>
 </h2>
