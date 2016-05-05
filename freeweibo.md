@@ -84,7 +84,7 @@
 </h2>
 <p>SPAM [doge] //@朋友圈那点事:呵呵//@杰克波比: 啧啧~//@四包叔叔: 真拽 //@御前四品带套护卫: 呵呵//@达啾啾:[思考]//@牛角少女:百度牛逼<br><br>RE: 这个笑话，我怎么看不懂呢？[doge]<br><img src="http://ww1.sinaimg.cn/large/4abc2d1fgw1f3k9kiomyxj20ci0m8abu.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3971821163837126" target="freeweibo-mirror">SPAM //@邀宇:全世界最好的良民，如果在一个好的制度下…</a>
 </h2>
