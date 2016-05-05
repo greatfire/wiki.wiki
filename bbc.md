@@ -51,7 +51,7 @@
 </h2>
 <p>特朗普势以破竹，成为共和党总统候选人，而中国周三（5月4 日）呼吁美国选民以理性、客观的态度去看待中美关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_iphone_trademark_rights" target="bbc-mirror">分析：中国“IPHONE”商标案中的国际品牌困境</a>
 </h2>
