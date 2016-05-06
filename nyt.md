@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">第一批美国气候难民，何处是家园</a>
+</h2>
+<p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                    The New York Times                                                            Josh Haner/The New York Times                    15岁的奇扬德·奥瑟曼在小岛上扔石头。这里的很多人对小岛感情深厚。                                        Jos...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160506/c06policy/" target="nyt-mirror">一个拥护特朗普的美国对世界意味着什么</a>
 </h2>
 <p>特朗普的崛起被美国的盟友视为一个预兆，美国的外交政策很可能转向新孤立主义。中国不为他的贸易保护言论所动，反倒对他的日韩政策和反移民政策感兴趣。                Stephen Crowley/The New York Times                上个月，特朗普在华盛顿五月花酒店就外交政策发表演说。                华盛顿——唐纳德·J·特朗普(Donald J. Trump)稳获共和党总统提名的前景，令世界各国领导人不安。他们在艰难地对抗一种可能性：即便特朗普在大选中失利，他的崛起也反映出一种美国民意，而这种民意可能会极大地重塑美国应对安全结盟和贸易问...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05splinter/" target="nyt-mirror">特朗普的胜利引发共和党人“叛党”</a>
 </h2>
 <p>赢得印第安纳初选之后，特朗普基本锁定了党内角逐的胜局。但共和党内反特朗普的情绪也随之高涨，一些人甚至宣布倒戈，转而支持希拉里·克林顿。                Sam Hodgson for The New York Times                唐纳德·J·特朗普周日在韦恩堡举办的集会。周二，他赢得了共和党在印第安纳州的初选。                唐纳德·J·特朗普成为总统候选人已基本可以确定，共和党的一系列主要领导人正在打破党内团结的传统和老规矩，向他发出一个直截了当的信息：不。绝不。我不能。我不会。在过去24小时里，在社交媒体帖子和采访中，这些共和党人竞相表态...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20150329/c29kleiner/" target="nyt-mirror">硅谷性别歧视案女高管鲍康如败诉</a>
-</h2>
-<p>华裔女性高管鲍康如在硅谷风投凯鹏华盈性别歧视一案中因证据不足败诉。但本案因关涉科技产业中的性别不平等，引发了高度关注。                Jim Wilson/The New York Times                鲍康如（中）周五在法院门外。鲍康如现任社交媒体网站Reddit临时首席执行官。                                    Robert Galbraith/Reuters                    凯鹏华盈合伙人约翰·德尔（右）本月早些时候在法庭外。德尔在证词中曾表示，女性风险投资家的比例低得“可怜”。不过在证人席上发...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
