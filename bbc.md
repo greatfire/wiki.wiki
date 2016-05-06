@@ -17,9 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_china_semicounductor_business" target="bbc-mirror">观察：中国的半导体野心与台湾的困境</a>
+</h2>
+<p>近年来，中国政府计划性增进本土半导体产业的竞争力，主要是因为该产业具有国家安全的重要性。在中国决策官员的眼中，一个强大的本土半导体产业不只是国家经济发展的支柱，更有助于国防实力的精进。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial_dismiss" target="bbc-mirror">科隆跨年夜性侵案嫌犯因偷窃被判缓刑</a>
+</h2>
+<p>德国城市科隆的一位法官驳回针对一名涉嫌在跨年夜性侵的阿尔及利亚人的指控。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_gansu_school_muslim_ban" target="bbc-mirror">中国甘肃“坚决禁止宗教活动进校园”</a>
+</h2>
+<p>有超过一百万回族人口的中国甘肃省当局下令禁止宗教活动进校园，引发关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial" target="bbc-mirror">德国：科隆跨年夜性侵案首次开庭</a>
 </h2>
 <p>德国城市科隆2015/16新年跨年夜大规模性侵事件犯罪嫌疑人周五（5月6日）首次开庭受审。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160506_press_china_debt_alibaba_burberry" target="bbc-mirror">英媒：中国债务危楼 阿里利润井喷</a>
+</h2>
+<p>英媒5月6日有关中国的主要内容包括中国债务危机行将崩塌，阿里巴巴利润激增。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -75,13 +99,13 @@
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称打人的安检员被停职 但否认索贿</a>
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_canada_wildfire_spreads" target="bbc-mirror">加拿大林火继续肆虐　更多居民紧急疏散</a>
 </h2>
@@ -93,7 +117,7 @@
 </h2>
 <p>归化美国军官爱德华·C·林被控向中国及台湾泄漏机密信息，其律师在近日公开的听证会记录中指，美国特勤人员对被告施行了“不道德的阴谋”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡宣布扩展军事训练基地</a>
 </h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_us_trump" target="bbc-mirror">美国前总统布什父子均不支持特朗普</a>
 </h2>
 <p>美国前总统老布什和小布什的助理们均对当地媒体说，他们父子都不支持提名特朗普竞选总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160505_china_media_obama" target="bbc-mirror">奥巴马调侃晚宴促中国人盼“幽默”领导</a>
-</h2>
-<p>美国总统奥巴马在最后一次白宫记者晚宴上的调侃，让中国网民再次呼吁中国政府“轻松一点”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_merkel_eu_borders" target="bbc-mirror">默克尔促欧洲领导人保护欧盟外部边界</a>
-</h2>
-<p>德国总理默克尔敦促欧洲领导人保护欧盟外部边界，防止民族主义在欧洲重新抬头。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_arabic_islamism_public" target="bbc-mirror">观察：宁夏用阿拉伯文引伊斯兰主义争论</a>
-</h2>
-<p>宁夏回族自治区使用阿拉伯语也引起了网络关注和关于伊斯兰主义抬头的指责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_nkorea_party_congress" target="bbc-mirror">朝鲜劳动党将召开代表大会巩固金正恩地位</a>
-</h2>
-<p>届时，将有数千名代表聚集在首都平壤。专家们称这场大会将是一个精心安排好的支持金正恩的大会，无异于一个加冕大会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
