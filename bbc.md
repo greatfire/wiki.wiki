@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜召开数十年来最重要的政治会议，被外界认为是最高领导人金正恩确立其地位和方针政策的一次象征性事件。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>在古巴，年龄是个敏感问题。人口老化，领导层更老化。年过八旬的老革命仍然没有要交棒的意思，古巴如何打开历史新篇章？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜召开36年来首次劳动党代表大会</a>
 </h2>
 <p>朝鲜劳动党第七次党代表大会是该国数十年来最重要的政治会议，被外界认为是金正恩体制确立的一次象征性事件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称工作人员因打人被停职 但否认索贿</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>归化美国军官爱德华·C·林被控向中国及台湾泄漏机密信息，其律师在近日公开的听证会记录中指，美国特勤人员对被告施行了“不道德的阴谋”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡宣布扩展军事训练基地</a>
 </h2>
