@@ -51,7 +51,7 @@
 </h2>
 <p>距离五二0就职仅剩半个月，但是最近几起新闻事件，突显出蔡英文政府即将面对的内忧外患着实不少。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_vid_philippines_south_china_sea_explainer" target="bbc-mirror">南海争端：菲律宾总统候选人持何立场</a>
 </h2>
