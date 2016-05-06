@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡将联合扩展军事训练基地</a>
+</h2>
+<p>澳大利亚和新加坡将落实拟定的“澳新全面战略伙伴关系”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_us_trump" target="bbc-mirror">美国前总统布什父子均不支持特朗普</a>
 </h2>
 <p>美国前总统老布什和小布什的助理们均对当地媒体说，他们父子都不支持提名特朗普竞选总统。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160505_press_review_china_trump" target="bbc-mirror">英媒：特朗普贸易言论后中国敦促美国理性客观</a>
 </h2>
 <p>周四（5月5日）《卫报》报道了美国总统大选共和党竞选人特朗普就中美贸易发表讲话后中国方面的回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160505_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：再访“卖身”交超生罚款的教授</a>
-</h2>
-<p>取消一胎化政策了，中国的广告牌上出现甜美温馨的一家四口。从前那些因为生二胎受处分、甚至要“卖身”交罚款的人怎么想？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
