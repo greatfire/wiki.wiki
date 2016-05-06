@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160506/c06cong/" target="nyt-mirror">美国众议院议长瑞安：现阶段不支持特朗普</a>
+</h2>
+<p>瑞安称自己还“没准备好”支持特朗普。这位目前位阶最高的共和党人曾表示会支持本党提名人，但也多次批评特朗普的观点和政策。瑞安说共和党人需要能体现本党准则的旗手。                Drew Angerer for The New York Times                上周，保罗·D·瑞安在国会山。                华盛顿——众议院议长、当今美国位阶最高的民选共和党人保罗·D·瑞安(Paul D. Ryan)在周四表示，他还“没准备好”支持共和党提名大热人选唐纳德·J·特朗普(Donald J. Trump)。兼任共和党全国大会(Republican Nat...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05poll/" target="nyt-mirror">民调显示希拉里支持率大幅领先特朗普</a>
 </h2>
 <p>54%的受访者支持希拉里，41%支持特朗普。希拉里的支持者中有51%的人表示，选择希拉里是为了抵制特朗普。民调还表明，桑德斯对决特朗普的胜算比希拉里更大。                Ty Wright for The New York Times                周二，希拉里·克林顿在俄亥俄州阿森斯的Jackie O’s啤酒厂向支持者发表演讲。                就在曼哈顿商人唐纳德·J·特朗普(Donald J. Trump)成为共和党总统提名大热人选之后不久，一项新的全美民意调查结果出炉，显示希拉里·克林顿(Hillary Clinton)大幅领先于他。周三上...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160504/c04primary/" target="nyt-mirror">印第安纳州初选：特朗普桑德斯胜出，克鲁兹退选</a>
 </h2>
 <p>克鲁兹宣布退选后，特朗普几乎已经稳获共和党总统候选人提名。他也将成为艾森豪威尔之后首位不担任政府公职的党内提名人。民主党方面桑德斯反弹胜出。                Eric Thayer for The New York Times                周一，特朗普在印第安纳州卡梅尔表演艺术中心的守护神剧院发表演讲。                更新：特德·克鲁兹在印第安纳州遭遇失利后宣布退选。周二，唐纳德·J·特朗普(Donald J. Trump)赢得印第安纳州的共和党初选，朝获得党内总统提名又近了一步，也给参议员特德·克鲁兹(Ted Cruz)及其他希望阻止他的共和党...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160504/t04marines/" target="nyt-mirror">父辈的旗帜，儿子的质疑</a>
-</h2>
-<p>一段二战历史的细节引发了新的疑问。畅销书《父辈的旗帜》的作者布拉德利最近表示，他的父亲虽然参加了硫磺岛战役，但很可能并没有出现在那张著名的升旗照片里。                Joe Rosenthal/Associated Press                1945年2月23日，美国军人在硫磺岛折钵山山顶插上美国国旗。                华盛顿——最具代表性的二战题材照片之一《硫磺岛上升起星条旗》中的一位美国军人的身份，遭到了他儿子的质疑，后者曾写过一本畅销书纪念父亲在其中扮演的角色。著有《父辈的旗帜》(Flags of Our Fathers)一书的詹姆斯·布拉德...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
