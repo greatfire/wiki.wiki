@@ -21,7 +21,7 @@
 </h2>
 <p>近年来，中国政府计划性增进本土半导体产业的竞争力，主要是因为该产业具有国家安全的重要性。在中国决策官员的眼中，一个强大的本土半导体产业不只是国家经济发展的支柱，更有助于国防实力的精进。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial_dismiss" target="bbc-mirror">科隆跨年夜性侵案嫌犯因偷窃被判缓刑</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>有超过一百万回族人口的中国甘肃省当局下令禁止宗教活动进校园，引发关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial" target="bbc-mirror">德国：科隆跨年夜性侵案首次开庭</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普（也称：川普）说，如果英国退出欧盟将会“更好”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_vid_nkorea_congress" target="bbc-mirror">视频：朝鲜召开数十年来首次政治会议</a>
 </h2>
