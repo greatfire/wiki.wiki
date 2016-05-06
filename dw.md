@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ij4q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">甘肃省教育厅发文严禁宗教活动进校园</a>
 </h2>
@@ -79,7 +79,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ij0i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：俄中共同发声</a>
 </h2>
