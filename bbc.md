@@ -45,13 +45,13 @@
 </h2>
 <p>英国综合市政、地方议会和国家议会补选的“超级星期四”选举结果陆续出笼：苏民失绝对多数，英独首赢地方议席，伦敦或选出首位穆斯林市长。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160506_fooc_cuba_ageing_and_leaders" target="bbc-mirror">记者来鸿：老人当政  国家能获新生？</a>
 </h2>
 <p>在古巴，年龄是个敏感问题。人口老化，领导层更老化。年过八旬的老革命仍然没有要交棒的意思，古巴如何打开历史新篇章？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_hongkong_kfc_nail_polish" target="bbc-mirror">记者手记：可以吃的指甲油 想尝尝吗？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>朝鲜劳动党第七次党代表大会是该国数十年来最重要的政治会议，被外界认为是金正恩体制确立的一次象征性事件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称工作人员因打人被停职 但否认索贿</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>归化美国军官爱德华·C·林被控向中国及台湾泄漏机密信息，其律师在近日公开的听证会记录中指，美国特勤人员对被告施行了“不道德的阴谋”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡宣布扩展军事训练基地</a>
 </h2>
