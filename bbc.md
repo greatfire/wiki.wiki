@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_london_khan" target="bbc-mirror">萨迪克·汗笃定将当选伦敦的新市长</a>
+</h2>
+<p>英国工党候选人萨迪克·汗（Sadiq Khan）在伦敦市长选举中已经笃定将当选伦敦新市长。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_taiwan_japan" target="bbc-mirror">马英九重申冲之鸟不是日本领土</a>
 </h2>
 <p>台湾总统马英九在接见到访的日本首相安倍晋三的弟弟岸信夫时，重申日本不能宣称冲之鸟是大陆架延伸的礁。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>BBC中文网拿到肯德基新推出的可食用指甲油，并测试它的味道、质感和外观。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜劳动党代表大会 金正恩赞扬核试</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_canada_wildfire_spreads" target="bbc-mirror">加拿大林火继续肆虐　更多居民紧急疏散</a>
 </h2>
 <p>加拿大艾伯塔省发生的丛林大火过火面积已增至850平方公顷，数以千计当地居民被迫在三天内第二次紧急疏散。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_usa_navy_officer_espionage_case" target="bbc-mirror">美军官泄密案：律师指联邦调查局设陷阱</a>
-</h2>
-<p>归化美国军官爱德华·C·林被控向中国及台湾泄漏机密信息，其律师在近日公开的听证会记录中指，美国特勤人员对被告施行了“不道德的阴谋”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
