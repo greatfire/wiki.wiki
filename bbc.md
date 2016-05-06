@@ -45,7 +45,7 @@
 </h2>
 <p>宁夏回族自治区使用阿拉伯语也引起了网络关注和关于伊斯兰主义抬头的指责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_nkorea_party_congress" target="bbc-mirror">朝鲜劳动党将召开代表大会巩固金正恩地位</a>
 </h2>
