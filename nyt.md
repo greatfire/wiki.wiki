@@ -116,7 +116,7 @@
 </h2>
 <p>54%的受访者支持希拉里，41%支持特朗普。希拉里的支持者中有51%的人表示，选择希拉里是为了抵制特朗普。民调还表明，桑德斯对决特朗普的胜算比希拉里更大。                Ty Wright for The New York Times                周二，希拉里·克林顿在俄亥俄州阿森斯的Jackie O’s啤酒厂向支持者发表演讲。                就在曼哈顿商人唐纳德·J·特朗普(Donald J. Trump)成为共和党总统提名大热人选之后不久，一项新的全美民意调查结果出炉，显示希拉里·克林顿(Hillary Clinton)大幅领先于他。周三上...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160505/c05chinaletter/" target="nyt-mirror">为证明“姐姐是姐姐”，她被拘留15天</a>
 </h2>

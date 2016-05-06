@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_kim_jungun_party_congress" target="bbc-mirror">朝鲜召开党代表大会  中国未受邀请</a>
+</h2>
+<p>朝鲜第七次劳动党代表大会星期五（5月6日）在首都平壤举行，朝鲜未邀请中国方面的人士参加此次大会。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_china_semicounductor_business" target="bbc-mirror">观察：中国的半导体野心与台湾的困境</a>
 </h2>
 <p>近年来，中国政府计划性增进本土半导体产业的竞争力，主要是因为该产业具有国家安全的重要性。在中国决策官员的眼中，一个强大的本土半导体产业不只是国家经济发展的支柱，更有助于国防实力的精进。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>BBC中文网拿到肯德基新推出的可食用指甲油，并测试它的味道、质感和外观。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜劳动党代表大会 金正恩赞扬核试</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡宣布扩展军事训练基地</a>
 </h2>
 <p>澳大利亚和新加坡星期五（5月6日）宣布落实拟定的“澳新全面战略伙伴关系协定”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡将联合扩展军事训练基地</a>
-</h2>
-<p>澳大利亚和新加坡将落实拟定的“澳新全面战略伙伴关系”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
