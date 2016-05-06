@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjJd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海争端：中国寻求国际支持</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）南中国海争端局势愈益激化，中国试图将美国和其盟国排除在争议之外，此一背景下，北京寻找盟友的过程也并不顺利。</p>
+<p>
+俄罗斯外交部长拉夫罗夫上月做出的表态对于北京来说是一大胜利。拉夫罗夫表示，南中国海海域地区外的国家不应该予以干涉。</p>
+<p>
+然而，新加坡外交官员王景荣（Ong Keng Yong）对中国新近就文莱、老挝和柬埔寨支持北京的表态做出了不同寻常的强烈批评。王景荣表示，北京可能正在试图分化东南亚国家联盟。这四个国家都是东盟的成员。中国的表态甚至也遭到了柬埔寨政府发言人帕西潘(Phay Siphan)的质疑，表示该国并没有和中国达成任何新的协议。</p>
+<p>
+虽然出现挫折，中国外交部边海司司长欧阳玉靖周五向媒体表示："世界上其他一些国家，对中国处理南海问题的立场表示理解和支持，我们认为这是国际社会对中国政府在菲律宾南海仲裁案，包括我们中国在处理南海问题上的通过谈判和协商解决争议，维护南海地区的和平稳定，全面落实DUC（南海各方行为宣言）这种立场的理解和支持。"</p>
+<p>
+<b>国际法庭裁决在即</b></p>
+<p>
+欧阳玉靖所说的南海仲裁案是指菲律宾2013年针对与中国在南中国海的主权纠纷问题向国际仲裁法院递交的诉讼，要求法庭根据《联合国海洋法公约》作出仲裁。中国已经表态拒绝接受仲裁，也不会参与。2015年11月，海牙国际仲裁已经就南海争议的管辖权等问题开启听证会。在接下来的几周内，国际仲裁法庭有可能就此做出判决。</p>
+<p>
+美国海军学院教授、中国军事问题专家余茂春向美联社表示，北京的做法显示其渴望得到国际社会的尊重，避免在有关问题上处于孤立状态。"有丝毫的进展都会表现出自我满足"。</p>
+<p>
+余茂春认为，在这个问题上，俄罗斯的支持尤其重要，对中国和全世界来说都是如此，因为一个反美国、反西方的阵线联盟正在发展壮大。他说："这给全世界带来了一大潜在威胁。大国联盟对立的格局正在形成，其中中国和俄罗斯联手对抗以美国为首的民主联盟。"</p>
+<p>
+同时，布鲁塞尔自由大学国际政治学教授霍斯拉克（Jonathan Holslag）指出，中国作为世界上第二大经济体，只得到了少数非民主，而且经济上对其有所依赖国家的支持更显示出它在努力获得更大外交影响力时实力有限。他认为："实际上，在大规模提供财政援助的背景下，中国支持者的所剩数目少的惊人……这一切都展示了中国在经济外交政策上的局限性。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19240437/18570509" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国声称对九段线内的南中国海地区拥有主权"></a>
+<p>中国声称对九段线内的南中国海地区拥有主权</p>
+</div> <p>
+<b>"肆无忌惮"</b></p>
+<p>
+中国社会科学院边疆研究所党委书记李国强近日指出，有美方记者质疑中方在抗议美方等域外国家对南海事务的干预的同时，允许同样身为"域外国家"的俄罗斯、老挝等国"表态"。对此，李国强批其有意"混淆概念"。</p>
+<p>
+他指出："俄、老挝等国仅表达了自身的政治立场，未有实质性的干预措施，相反，美国等域外国家从隐形介入到公开介入，从政治介入转为军事介入，可谓肆无忌惮。"</p>
+<p>
+美联社报道称，中国在南中国海争端的问题上寻求国际社会支持，也是因为它宣称基本上对整个南中国海地区拥有主权的做法引起了国际社会的广泛关注。</p>
+<p>
+在此过程中，美国保持施压的状态，派遣舰艇和飞机挑战中国在相关海域的领土主张，中国在这一地区的多个珊瑚岛礁上修建了人工岛，并声称对其附近海域享有主权。</p>
+<p>
+华盛顿和其包括日本在内的盟国都表示，在南中国海地区大规模修建人工岛屿，并配以简易机场和军事设施的做法加剧了地区内的紧张局势。这片海域拥有丰富的海产资源和潜在的石油天然气储备，同时也是每年5万亿美元贸易商品海运的必经之地。</p>
+<p>
+<b>国际法庭仲裁：中国的"不接受、不承认"</b></p>
+<p>
+对此中国回应，称华盛顿及其海军行动威胁到了南中国海地区的和平与稳定。本周五，北京重申它享有南中国海海域主权，并向菲律宾诉诸国际仲裁法庭的做法发出了新一轮攻击。外交部边海司司长欧阳玉靖表示，《联合国海洋法公约》不涉及领土主权问题。在海洋划界的问题上中国也已经作出排除性声明。因此，中国"不接受、不参与仲裁"。因为该仲裁案"一开始就是非法的"，无论仲裁案结果如何，"中国都不会接受和承认。"</p>
+<p>
+部分观察人士猜测，如果中国开始继续新一轮建造岛礁的工作，该地区还将增加紧张的力度，比如在斯卡伯勒浅滩（中国称之为黄岩岛），这个无人居住的珊瑚岛位于菲律宾吕宋岛附近，中国官方船只曾于2012年进入相关海域，并与菲律宾船只陷入紧张对峙。</p>
+<p>
+至今为止，中国国防部没有表明相关计划是否存在。但重申了对这个岛礁拥有主权，并有权以任何合适的方式对其进行开发。</p>
+<p>
+在被问及与未来发展有关的问题时，欧阳玉靖大多只是重复了中国政府之前的表态，称所有的填海工程已经于2015年6月底结束。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjGq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京办世界杯只是个时间问题？</a>
 </h2>
 <p>
@@ -370,7 +427,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iiwe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">关系破损？中方缺席朝鲜党代会</a>
 </h2>
@@ -826,60 +883,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iic0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国要求财经新闻也"积极正面"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《华尔街日报》报道称，据内部人士透露的消息，最近以来，中国政府的财经监管部门、媒体监督等都向财经评论人士发出了口头警告，要求他们不要做同政府的鼓励性口径相左的报道。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E6%9A%82%E5%81%9Cg20%E5%8F%8D%E8%85%90%E8%B4%A5%E5%B7%A5%E4%BD%9C%E7%BB%84/a-19200294" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：中国暂停G20“反腐败工作组”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据路透社报道，今年的G20主席国中国年初暂停了一个“反腐败工作组”，以“反腐败论坛”代替。消息人士称，原因是没有中国企业愿意领导该工作组。 (20.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%8F%E7%9A%84%E6%AC%A2%E8%BF%8E%E5%A4%96%E5%9B%BD%E5%AA%92%E4%BD%93%E6%9D%A5%E5%8D%8E/a-18725412" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平式的“欢迎外国媒体来华”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平在首次对美国进行国事访问前不久，会晤了美国新闻集团执行董事长默多克。虽然中国屏蔽了许多西方国家新闻机构的网站，但习近平仍向默多克表示，“欢迎”西方媒体进入中国。 (20.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%89%93%E5%93%8D%E8%82%A1%E5%B8%82%E4%BF%9D%E5%8D%AB%E6%88%98/a-18566569" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“国家队”打响股市“保卫战”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市的紧张气氛仍在持续。股民热切盼来的“国家队”并未能力挽狂澜，扭转股市继续下跌的趋势。德意志银行的分析师表态称，中国股市目前虽然形势严峻，但说“股灾”还为时过早。 (07.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-过去，中国当局主要打击政治异议人士的言论，而一般认为 ，财经评论以及报道的自由度则更大些。但自去年中国的股市和货币政策都出现失误之后，北京开始加强对财经舆论的控制。这一舆论导向做法会导致投资者对中国政府应对经济发展放缓的能力产生怀疑。</p>
-<p>
-该文举例写道，国泰君安证券的首席经济学家林采宜曾对企业债务上升、楼市过热以及人民币贬值表示过忧虑，前几周她第二次收到了类似警告。第一次警告来自监管部门，去年10月她曾表示，她被告知不要建议做空人民币，因此她只能建议购买美元。第二次警告来自她供职的国有企业的投诉部门，这次要求她不要对尤其是人民币汇率发表主调基本悲观的评论。</p>
-<p>
-面对旨在稳定市场的来自金融监管部门的压力，股市分析家越来越小心发表针对上市公司的负面报道。报道称，熟悉该领域的人说，至少有一家大陆智库被告知不要对政府帮助企业削减债务的规划表示怀疑。</p>
-<p>
-报道提到，虽然政府对财经报道进行控制的证据是零星的，但它们的传播似乎很广泛。 </p>
-<p>
-位于华盛顿的智库"战略与国际研究中心"（Center for Strategic and International Studies）副主任肯尼迪（Scott Kennedy）对《华尔街日报》表示，如果中国希望能够成功渡过经济险滩，经济学家的直白讨论以及公众社会对辩论持有的信心是非常关键的，"如果共产党和中国政府只想听到好消息，那最好是什么也不要听，因为这些言论一文不值。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

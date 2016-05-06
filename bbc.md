@@ -89,6 +89,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜劳动党代表大会 金正恩赞扬核试</a>
+</h2>
+<p>朝鲜最高领导人金正恩在劳动党罕见的党代会上说，朝鲜的核试验取得了“前所未有的结果”。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜召开36年来首次劳动党代表大会</a>
 </h2>
 <p>朝鲜劳动党第七次党代表大会是该国数十年来最重要的政治会议，被外界认为是金正恩体制确立的一次象征性事件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡将联合扩展军事训练基地</a>
 </h2>
 <p>澳大利亚和新加坡将落实拟定的“澳新全面战略伙伴关系”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_us_trump" target="bbc-mirror">美国前总统布什父子均不支持特朗普</a>
-</h2>
-<p>美国前总统老布什和小布什的助理们均对当地媒体说，他们父子都不支持提名特朗普竞选总统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
