@@ -51,7 +51,7 @@
 </h2>
 <p>有超过一百万回族人口的中国甘肃省当局下令禁止宗教活动进校园，引发关注。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial" target="bbc-mirror">德国：科隆跨年夜性侵案首次开庭</a>
 </h2>
