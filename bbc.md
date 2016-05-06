@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_vid_nkorea_congress" target="bbc-mirror">视频：朝鲜召开数十年来首次政治会议</a>
+</h2>
+<p>朝鲜召开数十年来最重要的政治会议，被外界认为是最高领导人金正恩确立其地位和方针政策的一次象征性事件。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
 </h2>
 <p>对动车让座，舆论必须对道德说教、挟持说不，否则，侵害的不仅是代价付出者的现实利益，还会助长“弱者有理”的不良社会风气。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">媒体：电商巨头马云是下一个默多克吗？</a>
-</h2>
-<p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">分析：电商巨头马云是下一个默多克吗？</a>
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
