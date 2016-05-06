@@ -33,7 +33,7 @@
 </h2>
 <p>朝鲜第七次劳动党代表大会星期五（5月6日）在首都平壤举行，朝鲜未邀请中国方面的人士参加此次大会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_china_semicounductor_business" target="bbc-mirror">观察：中国的半导体野心与台湾的困境</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普（也称：川普）说，如果英国退出欧盟将会“更好”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_vid_nkorea_congress" target="bbc-mirror">视频：朝鲜召开数十年来首次政治会议</a>
 </h2>
