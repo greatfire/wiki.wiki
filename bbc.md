@@ -45,7 +45,7 @@
 </h2>
 <p>届时，将有数千名代表聚集在首都平壤。专家们称这场大会将是一个精心安排好的支持金正恩的大会，无异于一个加冕大会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160505_teletter_tsai_new_government_crisis" target="bbc-mirror">台湾来鸿：蔡英文的内忧与外患</a>
 </h2>
