@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
+</h2>
+<p>对动车让座，舆论必须对道德说教、挟持说不，否则，侵害的不仅是代价付出者的现实利益，还会助长“弱者有理”的不良社会风气。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160506_fooc_cuba_ageing_and_leaders" target="bbc-mirror">记者来鸿：老人当政  国家能获新生？</a>
 </h2>
 <p>在古巴，年龄是个敏感问题。人口老化，领导层更老化。年过八旬的老革命仍然没有要交棒的意思，古巴如何打开历史新篇章？</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称打人的安检员被停职 但否认索贿</a>
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_canada_wildfire_spreads" target="bbc-mirror">加拿大林火继续肆虐　更多居民紧急疏散</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">分析：电商巨头马云是下一个默多克吗？</a>
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济不佳 香港零售业遭遇99年来最糟记录</a>
-</h2>
-<p>香港今年第一季度的零售业额与去年同期相比下降了12.5%，成为自1999年以来业绩表现最差的一个季度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

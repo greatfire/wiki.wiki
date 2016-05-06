@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160506/c06deng-1976/" target="nyt-mirror">邓小平悼念周恩来，致辞弱化“阶级斗争”</a>
+</h2>
+<p>在周恩来的追悼会上，党内排名第四的邓小平致悼词，充分表明他已成为中国的实际掌权者。讲话呼应了周的现代化主张，毛的“阶级斗争”被摆在次要位置。                                        1976年1月16日《纽约时报》刊登的图片。美国国务卿亨利·A·基辛格在中国驻华盛顿联络处向去世的周恩来致哀。                                                            1976年1月16日《纽约时报》刊登的本文原文。                    编者按：文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160506/tc06cartoons-lastcall/" target="nyt-mirror">高墙内的世界（一）：最后一通电话</a>
 </h2>
 <p>我和妻子为死囚举办了一个艺术展，搜集他们在狱中创作的艺术作品，来向人们展示铁窗内的真实世界。普列托提交了他的绘画作品。在他被处决前，我给他打了最后一通电话。                                                                                                                                                                                                                              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05up-electoralmap/" target="nyt-mirror">特朗普还是希拉里？数据告诉你</a>
 </h2>
 <p>目前的民调显示，如果特朗普和克林顿在大选中对决，后者将轻松胜出。只有当特朗普在各州的支持率提升10个百分点时，才有机会获胜。这种大幅赶超十分罕见，但也有先例。                    Maps are based on current general election polling and 2012 general election results.                                                                                                                    ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05trumphundred/" target="nyt-mirror">“特朗普总统”打算这样度过他任内的前100天</a>
-</h2>
-<p>随着把党内竞争对手全部踢出局，特朗普问鼎总统宝座的机会已经不再那么渺茫。他对未来要如何管理国家已经颇有想法，上任后的前100天，他有很多事要做。                Stephen Crowley/The New York Times                上周，特朗普在华盛顿就自己的外交政策提发表讲话。“我知道人们现在不确定让特朗普当总统会是什么样，”他在接受采访时说。“但一切都会很顺利。”                唐纳德·J·特朗普(Donald J. Trump)现在是共和党总统提名大热人选，但他也深知自己政党中的许多人——坦白讲是很多美国人——对于他入主椭圆形办...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
