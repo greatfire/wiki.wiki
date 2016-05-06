@@ -21,7 +21,7 @@
 </h2>
 <p>近年来，中国政府计划性增进本土半导体产业的竞争力，主要是因为该产业具有国家安全的重要性。在中国决策官员的眼中，一个强大的本土半导体产业不只是国家经济发展的支柱，更有助于国防实力的精进。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial_dismiss" target="bbc-mirror">科隆跨年夜性侵案嫌犯因偷窃被判缓刑</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网拿到肯德基新推出的可食用指甲油，并测试它的味道、质感和外观。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜召开36年来首次劳动党代表大会</a>
 </h2>
