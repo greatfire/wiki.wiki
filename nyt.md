@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160506/t06otrchanel/" target="nyt-mirror">香奈儿古巴时装秀，让共产主义遇见奢华情调</a>
+</h2>
+<p>古巴的个人平均工资仍停留在每月25美元左右。香奈儿成为首个在该国举办时装秀的欧洲时装公司。这场吸引了600多位名人的热闹集会，带来投资，还是浪费？                Olivier Saillant                                                    Olivier Saillant                    香奈儿的度假系列在古巴展示。                                        Olivier Saillant                    香奈儿在古巴展示的服装系列。   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">首批美国气候难民，何处是家园</a>
 </h2>
 <p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                Josh Haner/The New York Times                路易斯安那州东南部的让·查尔斯岛。这里洪水频发，正在慢慢被海水淹没。4800万美元的联邦拨款将被用于安置这里的居民。                                    Josh Haner/The New York Times                    3岁的艾米娅·布鲁内坐在通过她家的桥上...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>中国的新通天地公司赢得与苹果的商标拉锯战，获得使用iPhone商标出售皮具制品的权利。中国商标法的“先申请制”使乔丹、新百伦等品牌在中国折戟，苹果iPad也曾遭遇麻烦。                                新通天地推出的iPhone皮具。它的胜诉不过是中国一连串令人瞩目的商标和侵权案件中的一例。                                                        护照壳上印着的iPhone标志。                    香港——在中国，只要花上一笔远远不到官方价格的小钱，你就能买到iPhone产品。但它可能连手机...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160505/t05cheng/" target="nyt-mirror">把数学烘焙成一道美味甜点</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05hongkong/" target="nyt-mirror">古驰捍卫商标权，香港冥品店纸鞋下架</a>
 </h2>
 <p>一双崭新的古驰乐福鞋，售价不到3美元，不过那不是真的古驰鞋，而是为逝者准备的“高档”祭品。古驰母公司近日发出维权信，要求冥品制造者停止侵权。                Lam Yik Fei for The New York Times                香港宝福纪念馆，有人带来了一辆纸做的梅赛德斯奔驰车。这些用来烧给过世亲人的硬纸板奢侈品仿品正变得越来越精美。                                    Lam Yik Fei for The New York Times                                        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160505/c05nkcongress/" target="nyt-mirror">朝鲜劳动党代表大会，金正恩的加冕典礼</a>
-</h2>
-<p>朝鲜劳动党将于周五召开全国代表大会，为36年来首次。会议将产生新的领导层，巩固金正恩的权力。估计金正恩将利用这次党代会完成权力核心的代际过渡。                Korean Central News Agency, via Agence France-Presse — Getty Images                周二，将在朝鲜平壤参加劳动党第七次全国代表大会的与会者。                                    Korean Central News Agency, via Agence France-Presse — Getty Image...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

@@ -27,7 +27,7 @@
 </h2>
 <p>德国城市科隆的一位法官驳回针对一名涉嫌在跨年夜性侵的阿尔及利亚人的指控。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_gansu_school_muslim_ban" target="bbc-mirror">中国甘肃“坚决禁止宗教活动进校园”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>加拿大艾伯塔省发生的丛林大火过火面积已增至850平方公顷，数以千计当地居民被迫在三天内第二次紧急疏散。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_usa_navy_officer_espionage_case" target="bbc-mirror">美军官泄密案：律师指联邦调查局设陷阱</a>
 </h2>
