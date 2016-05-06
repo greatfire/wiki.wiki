@@ -21,7 +21,7 @@
 </h2>
 <p>归化美国军官爱德华·C·林被控向中国及台湾泄漏机密信息，其律师在近日公开的听证会记录中指，美国特勤人员对被告施行了“不道德的阴谋”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡将联合扩展军事训练基地</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国前总统老布什和小布什的助理们均对当地媒体说，他们父子都不支持提名特朗普竞选总统。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160505_china_media_obama" target="bbc-mirror">奥巴马调侃晚宴促中国人盼“幽默”领导</a>
 </h2>
