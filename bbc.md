@@ -57,7 +57,7 @@
 </h2>
 <p>德国总理默克尔敦促欧洲领导人保护欧盟外部边界，防止民族主义在欧洲重新抬头。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_arabic_islamism_public" target="bbc-mirror">观察：宁夏用阿拉伯文引伊斯兰主义争论</a>
 </h2>
