@@ -21,7 +21,7 @@
 </h2>
 <p>美国前总统老布什和小布什的助理们均对当地媒体说，他们父子都不支持提名特朗普竞选总统。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160505_china_media_obama" target="bbc-mirror">奥巴马调侃晚宴促中国人盼“幽默”领导</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在媒体报道他与总统埃尔多安有分歧后，土耳其总理达武特奥卢说他将在本月晚些时候辞职。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_brazil_house_speaker_suspension" target="bbc-mirror">推动弹劾总统的巴西议长库尼亚遭停职</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">分析：电商巨头马云是下一个默多克吗？</a>
 </h2>
 <p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济不佳 香港零售业遭遇99年来最糟记录</a>
 </h2>
