@@ -128,7 +128,7 @@
 </h2>
 <p>卡希尔是真人秀《超级减肥王》的第8季冠军，七个月里减掉了200多斤，但随后又迅速长回90多斤。科学研究发现，身体对体重减轻会作出持久的反抗。                Ilana Panich-Linsman for The New York Times                丹尼·卡希尔曾减掉239磅，从而赢得NBC频道电视真人秀节目《超级减肥王》第8季的冠军。后来他的体重又增加了逾100磅。图为卡希尔在俄克拉何马州塔尔萨市附近的一次教堂活动上弹贝斯。                丹尼·卡希尔(Danny Cahill)站在漫天的五彩纸屑中，微微有点懵，观众们在尖叫，他的家人飞...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160505/t05zuck/" target="nyt-mirror">美国前教育部官员加盟扎克伯格慈善计划</a>
 </h2>
