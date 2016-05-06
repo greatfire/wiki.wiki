@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160506/t06toddlers/" target="nyt-mirror">7天4孩丧命，美国儿童玩枪走火事故频发</a>
+</h2>
+<p>4月的一周中，有四名美国幼儿不慎开枪打死自己。他们的家庭成员有的因此受到刑事指控。类似事件在美国平均每周发生两起。这是不幸的意外，还是枪支管控之失？                Melissa Golden for The New York Times                本周，4岁的扎伊·德西尔德斯在位于佐治亚州石头山的家中。上周，德西尔德斯在她祖母位于得克萨斯州阿灵顿的家中，从一个背包里拽出一把手枪，开枪打伤了她叔叔的腿。                                    Haven Parrish, Jr.                    沙奎尔呆在...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160506/c06northkoreaexplainer/" target="nyt-mirror">5个问题解读朝鲜劳动党七大</a>
 </h2>
 <p>朝鲜劳动党第七次全国代表大会周五开幕。分析人士称此次会议或将把朝鲜定义为一个核武国家，并以此巩固金正恩的领导地位。会议或将标志着金正恩时代的正式开启。                Wong Maye-E/Associated Press                周四，朝鲜首都平壤文化会馆外装饰的劳动党旗帜。                                    Wong Maye-E/Associated Press                    朝鲜领导人金正恩将自己宣传为一位可以凭借核武器维护本国“独立与尊严”的领导人。                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160505/t05losers/" target="nyt-mirror">努力减肥后体重反弹？那不是你的错</a>
 </h2>
 <p>卡希尔是真人秀《超级减肥王》的第8季冠军，七个月里减掉了200多斤，但随后又迅速长回90多斤。科学研究发现，身体对体重减轻会作出持久的反抗。                Ilana Panich-Linsman for The New York Times                丹尼·卡希尔曾减掉239磅，从而赢得NBC频道电视真人秀节目《超级减肥王》第8季的冠军。后来他的体重又增加了逾100磅。图为卡希尔在俄克拉何马州塔尔萨市附近的一次教堂活动上弹贝斯。                丹尼·卡希尔(Danny Cahill)站在漫天的五彩纸屑中，微微有点懵，观众们在尖叫，他的家人飞...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160505/t05zuck/" target="nyt-mirror">美国前教育部官员加盟扎克伯格慈善计划</a>
-</h2>
-<p>扎克伯格夫妇周三宣布，他们已雇佣美国教育部前副部长詹姆斯·H·谢尔顿三世，负责管理他们的教育慈善项目。前联邦官员在硅谷找到工作，已形成一股趋势。                Charles Ommanney/Facebook                左起：詹姆斯·H·谢尔顿三世，美国教育部前副部长；普莉希拉·陈与马克·扎克伯格。                Facebook的首席执行官马克·扎克伯格(Mark Zuckerberg)与他的妻子，儿科医生普莉希拉·陈(Priscilla Chan)医生周三宣布，他们已雇用美国教育部前副部长詹姆斯·H·谢尔顿三世(James H. She...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

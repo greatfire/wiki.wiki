@@ -33,13 +33,13 @@
 </h2>
 <p>朝鲜召开数十年来最重要的政治会议，被外界认为是最高领导人金正恩确立其地位和方针政策的一次象征性事件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_north_korea_kyj" target="bbc-mirror">金正恩妹妹金与正或将出任劳动党要职</a>
 </h2>
 <p>朝鲜劳动党36年来首次召开代表大会之际，观察家说该国领导人金正恩的妹妹金与正有望在核心领导层出任重要职务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国综合市政、地方议会和国家议会补选的“超级星期四”选举结果陆续出笼：苏民失绝对多数，英独首赢地方议席，伦敦或选出首位穆斯林市长。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160506_fooc_cuba_ageing_and_leaders" target="bbc-mirror">记者来鸿：老人当政  国家能获新生？</a>
 </h2>
