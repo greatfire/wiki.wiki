@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">首批美国气候难民，何处是家园</a>
+</h2>
+<p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                Josh Haner/The New York Times                路易斯安那州东南部的让·查尔斯岛。这里洪水频发，正在慢慢被海水淹没。4800万美元的联邦拨款将被用于安置这里的居民。                                    Josh Haner/The New York Times                    3岁的艾米娅·布鲁内坐在通过她家的桥上...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160506/t06italy/" target="nyt-mirror">意大利最高法院：为生存偷窃食物无罪</a>
 </h2>
 <p>一名无家可归的男子因试图偷窃香肠和奶酪被捕，初审被判入狱6个月，但意大利最高法院近日宣判他无罪，称在危急状态下，他对食物有迫切且必要的需求，不构成犯罪。罗马――在意大利，如果你无家可归，饥肠辘辘，从超市偷食物可能不构成犯罪，意大利最高上诉法院作出了这样的判决。在这个堪与《悲惨世界》(Les Misérables)相对比的案件中，来自乌克兰的无家可归男子罗曼·奥斯特里亚科夫(Roman Ostriakov)在热那亚一家商店被试图偷窃价值4.07欧元（约合30元人民币）的奶酪和香肠被抓到，最高上诉法院判决他不用为此付款。2015年2月，初审法庭宣判他需为此入狱六个月，付罚款100欧元。“被告的情况...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160505/c05nkcongress/" target="nyt-mirror">朝鲜劳动党代表大会，金正恩的加冕典礼</a>
 </h2>
 <p>朝鲜劳动党将于周五召开全国代表大会，为36年来首次。会议将产生新的领导层，巩固金正恩的权力。估计金正恩将利用这次党代会完成权力核心的代际过渡。                Korean Central News Agency, via Agence France-Presse — Getty Images                周二，将在朝鲜平壤参加劳动党第七次全国代表大会的与会者。                                    Korean Central News Agency, via Agence France-Presse — Getty Image...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160505/t05losers/" target="nyt-mirror">努力减肥后体重反弹？那不是你的错</a>
-</h2>
-<p>卡希尔是真人秀《超级减肥王》的第8季冠军，七个月里减掉了200多斤，但随后又迅速长回90多斤。科学研究发现，身体对体重减轻会作出持久的反抗。                Ilana Panich-Linsman for The New York Times                丹尼·卡希尔曾减掉239磅，从而赢得NBC频道电视真人秀节目《超级减肥王》第8季的冠军。后来他的体重又增加了逾100磅。图为卡希尔在俄克拉何马州塔尔萨市附近的一次教堂活动上弹贝斯。                丹尼·卡希尔(Danny Cahill)站在漫天的五彩纸屑中，微微有点懵，观众们在尖叫，他的家人飞...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
