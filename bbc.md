@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜召开36年来首次劳动党代表大会</a>
+</h2>
+<p>朝鲜劳动党第七次党代表大会是该国数十年来最重要的政治会议，被外界认为是金正恩体制确立的一次象征性事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称工作人员因打人被停职 但否认索贿</a>
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>澳大利亚和新加坡星期五（5月6日）宣布落实拟定的“澳新全面战略伙伴关系协定”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡将联合扩展军事训练基地</a>
 </h2>
 <p>澳大利亚和新加坡将落实拟定的“澳新全面战略伙伴关系”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_us_trump" target="bbc-mirror">美国前总统布什父子均不支持特朗普</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马在最后一次白宫记者晚宴上的调侃，让中国网民再次呼吁中国政府“轻松一点”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_merkel_eu_borders" target="bbc-mirror">默克尔促欧洲领导人保护欧盟外部边界</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160505_instagram_famous" target="bbc-mirror">视频：英女孩怎样在Instagram走红？</a>
 </h2>
 <p>一名英国女孩在Instagram和网上放自拍照片，因此走红。“网红”是怎样炼成的？虚拟和真实世界的她有何不一样呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160505_coc_china_baidu_google" target="bbc-mirror">大家谈中国：百度事件背后，信息封锁下的医患悲歌</a>
-</h2>
-<p>魏则西事件反映出中国医改药改造成以药养医的问题。但除此之外，为了维稳而制造的网络防火墙系统对肿瘤免疫治疗等前沿医疗造成了重大的阻碍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
