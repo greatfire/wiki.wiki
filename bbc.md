@@ -93,7 +93,7 @@
 </h2>
 <p>在古巴，年龄是个敏感问题。人口老化，领导层更老化。年过八旬的老革命仍然没有要交棒的意思，古巴如何打开历史新篇章？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_hongkong_kfc_nail_polish" target="bbc-mirror">记者手记：可以吃的指甲油 想尝尝吗？</a>
 </h2>
