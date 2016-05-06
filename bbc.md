@@ -27,13 +27,13 @@
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称打人的安检员被停职 但否认索贿</a>
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_canada_wildfire_spreads" target="bbc-mirror">加拿大林火继续肆虐　更多居民紧急疏散</a>
 </h2>
