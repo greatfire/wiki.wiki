@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜召开数十年来最重要的政治会议，被外界认为是最高领导人金正恩确立其地位和方针政策的一次象征性事件。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
 </h2>
