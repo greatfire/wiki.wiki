@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_usa_navy_officer_espionage_case" target="bbc-mirror">美军官泄密案：律师指联邦调查局设陷阱</a>
+</h2>
+<p>归化美国军官爱德华·C·林被控向中国及台湾泄漏机密信息，其律师在近日公开的听证会记录中指，美国特勤人员对被告施行了“不道德的阴谋”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡将联合扩展军事训练基地</a>
 </h2>
 <p>澳大利亚和新加坡将落实拟定的“澳新全面战略伙伴关系”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>德国总理默克尔敦促欧洲领导人保护欧盟外部边界，防止民族主义在欧洲重新抬头。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_arabic_islamism_public" target="bbc-mirror">观察：宁夏用阿拉伯文引伊斯兰主义争论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_the_qinghuabeida_oxbridge" target="bbc-mirror">泰晤士报大学排行：牛剑下滑 清华窜升</a>
 </h2>
 <p>英国泰晤士报2016年全球大学声誉排行榜上，英国大学排名普遍下滑，中国、亚洲大学挺进，清华大学首次冲入前20名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160505_press_review_china_trump" target="bbc-mirror">英媒：特朗普贸易言论后中国敦促美国理性客观</a>
-</h2>
-<p>周四（5月5日）《卫报》报道了美国总统大选共和党竞选人特朗普就中美贸易发表讲话后中国方面的回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
