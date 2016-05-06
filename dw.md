@@ -148,7 +148,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IjJd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海争端：中国寻求国际支持</a>
 </h2>
@@ -607,7 +607,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiwV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿勒颇基本停火 难民营遭空袭</a>
 </h2>
