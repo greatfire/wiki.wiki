@@ -23,15 +23,33 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_north_korea_kyj" target="bbc-mirror">金正恩妹妹金与正或将出任劳动党要职</a>
+</h2>
+<p>朝鲜劳动党36年来首次召开代表大会之际，观察家说该国领导人金正恩的妹妹金与正有望在核心领导层出任重要职务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
 </h2>
 <p>对动车让座，舆论必须对道德说教、挟持说不，否则，侵害的不仅是代价付出者的现实利益，还会助长“弱者有理”的不良社会风气。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_election_results" target="bbc-mirror">英国选举：苏格兰三分天下 伦敦或出穆斯林市长</a>
+</h2>
+<p>英国综合市政、地方议会和国家议会补选的“超级星期四”选举结果陆续出笼：苏民失绝对多数，英独首赢地方议席，伦敦或选出首位穆斯林市长。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160506_fooc_cuba_ageing_and_leaders" target="bbc-mirror">记者来鸿：老人当政  国家能获新生？</a>
 </h2>
 <p>在古巴，年龄是个敏感问题。人口老化，领导层更老化。年过八旬的老革命仍然没有要交棒的意思，古巴如何打开历史新篇章？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_hongkong_kfc_nail_polish" target="bbc-mirror">记者手记：可以吃的指甲油 想尝尝吗？</a>
+</h2>
+<p>BBC中文网拿到肯德基新推出的可食用指甲油，并测试它的味道、质感和外观。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_vid_philippines_south_china_sea_explainer" target="bbc-mirror">南海争端：菲律宾总统候选人持何立场</a>
 </h2>
 <p>菲律宾大选在即，各位总统候选人在这一议题上持何立场？他们又发表过哪些言论呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_turkey_davutoglu_quit" target="bbc-mirror">土耳其总理达武特奥卢证实即将辞职</a>
-</h2>
-<p>在媒体报道他与总统埃尔多安有分歧后，土耳其总理达武特奥卢说他将在本月晚些时候辞职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_brazil_house_speaker_suspension" target="bbc-mirror">推动弹劾总统的巴西议长库尼亚遭停职</a>
-</h2>
-<p>库尼亚是巴西总统罗塞芙的严厉批评者，也是对罗塞芙发起的弹劾行动的领导者之一。他在此前受到了腐败调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">媒体：电商巨头马云是下一个默多克吗？</a>
-</h2>
-<p>中国电子商务巨头马云迅速扩张的传媒帝国，也让一些中国的观察人士将他与国际传媒巨头默多克相提并论。马云真的是中国版的默多克吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
