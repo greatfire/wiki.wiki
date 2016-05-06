@@ -17,6 +17,139 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆除夕夜事件：首起性侵案开庭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这名26岁的男子被指控性侵和偷窃。法庭最终宣布此项罪名不成立，科隆地方法院表示，没有证据显示，这名被告是一个性侵、偷窃女性团伙的成员。该团伙将女性包围起来进行侵犯。被害人在庭审时没有识别出这名来自阿尔及利亚的男子。</p>
+<p>
+这是科隆跨年夜性侵案首次开庭。人们在被告身上搜到了受害人的手机。他否认指控，表示电话是从一个熟人那里买的。最终，他因收受赃物，伙同他人撬汽车，被法庭判处六个月缓刑。</p>
+<p>
+被告人23岁的弟弟也被控性侵。他也涉嫌偷窃一名女性手机。此外，这对兄弟涉嫌在去年12月13日试图撬开一辆汽车，偷取车内值钱物品。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18966016">
+<div class="mediaItem" data-media-id="18966016">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160107_001_koeln_01v_sd"><input type="hidden" name="file_duration" value="156"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="科隆性骚扰事件之后"><input type="hidden" name="media_id" value="18966016"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160107_001_koeln_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:36</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>科隆性骚扰事件之后</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18966016">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HZvU%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E+http%3A%2F%2Fdw.com%2Fp%2F1HZvU%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Tumblr-sharing&name=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Weibo-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Renren-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Kaixin-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Digg-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1HZvU</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>科隆性骚扰事件之后</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>今年二月，法院做出了科隆跨年夜事件的首批宣判，三名涉案人因偷盗被判处不同程度的缓刑。</p>
+<p>
+2015年12月31日夜间，大量年轻男子在科隆火车站附近主要针对年轻女子进行偷盗或性侵。据称，作案者主要是来自北非和阿拉伯的移民群体。迄今为止科隆检方已经收到逾1000份报案，约有一半涉嫌性侵。迄今为止，只有不到10名男性因犯有偷盗罪被判刑。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjJd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海争端：中国寻求国际支持</a>
 </h2>
 <p>
@@ -825,64 +958,6 @@ rechts
 教宗尽管接受了卡尔奖，但没有时间专程前往亚琛领奖。于是，亚琛颁奖人员以及欧洲名流将前往梵蒂冈。传统上，卡尔奖是在耶稣升天日颁发。由于方济各这一天的忙碌程度可想而知，今年的颁奖典礼推迟一天。发表颁奖致词的是三位曾获奖的欧盟政界人士--欧盟议会议长舒尔茨、欧委会主席容克以及欧盟理事会主席图斯克。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iigh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总理宣布不再竞选AKP党主席</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周四，土耳其总理达武特奥卢在新闻会上表示，不会在党代会上继续谋求党主席的职位，也不会申请其他职位。按照目前的党章，如果AKP组阁，只有该党的党主席才能担任总理一职。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%81%9A%E4%BA%A4%E6%98%93%E5%B0%B1%E8%A6%81%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7/a-19237727" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：与土耳其做交易就要付出代价</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟与土耳其在解决难民潮的问题上达成交易。德国之声评论员Barbara Wesel认为，欧盟许给土耳其的好处就得兑现，因为既然张了口，就覆水难收。 (05.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE/a-19237099" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧委会建议对土耳其公民免签</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其人即将享受免签？布鲁塞尔表示，前提是安卡拉满足欧盟提出的全部条件。目前计划的免签日期从6月底开始，而之前先要得到欧盟各国和欧洲议会的通过。 (04.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E6%80%BB%E7%BB%9F%E6%80%BB%E7%90%86%E8%A1%A8%E7%A4%BA%E5%B0%86%E5%9D%9A%E5%AE%88%E4%B8%96%E4%BF%97%E5%8C%96%E5%AE%AA%E6%B3%95/a-19218386" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土总统、总理表示将坚守世俗化宪法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周二，土耳其国会议长要求废除宪法中的世俗化条款、新修伊斯兰化宪法的言论在全球范围内都引发了争议。而仅仅一天后，同属一个政党的土耳其总统、总理都出面反驳了议长的言论，表示土耳其宪法将依然是一部世俗化的宪法。 (27.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-此前有达武特奥卢总理辞职的消息传出。土耳其媒体报道，该国执政党发展与正义党（AKP）宣布即将召开特别党代会。具体日期尚未确定，人们猜测5月末或6月初会是可能的日期选项。</p>
-<p>
-昨晚达武特奥卢在总统府同埃尔多安总统进行了一个半小时的长谈，内容没有透露到外界。</p>
-<p>
-土耳其媒体有报道称，新总理的人选可能在现任交通部部长伊尔迪里姆（Binali Yildirim）和埃尔多安的女婿、该国能源部长阿尔巴拉克（Berat Albayrak）之间产生。</p>
-<p>
-土耳其媒体一直对埃尔多安同达武特奥卢之间关系破裂有所报道。上周，土耳其发展与正义党高层甚至限制了达武特奥卢的权限。但周四的新闻会上，达武特奥卢表示，他不会说一句埃尔多安的"坏话"，同埃尔多安的友谊对他而言高于一切。</p>
-<p>
-2014年夏季埃尔多安当选土耳其总统后，达武特奥卢接任AKP主席并出任土耳其总理。媒体认为，他们二人在修宪以及引入总统制问题上意见不一。在总统制下，埃尔多安将得到更大权势。然而修宪要求AKP在议会拥有60%的席位，但目前该党还缺少13个议席。</p>
-<p>
-除修宪外，土耳其的外交政策也饱受争议。达武特奥卢是欧盟同土耳其达成难民协议的主要推手和功臣。一名欧盟高层官员对路透社表示，"看来达武特奥卢真心想让土耳其入盟，而埃尔多安则不然。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
