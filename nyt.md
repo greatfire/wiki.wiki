@@ -122,7 +122,7 @@
 </h2>
 <p>一双崭新的古驰乐福鞋，售价不到3美元，不过那不是真的古驰鞋，而是为逝者准备的“高档”祭品。古驰母公司近日发出维权信，要求冥品制造者停止侵权。                Lam Yik Fei for The New York Times                香港宝福纪念馆，有人带来了一辆纸做的梅赛德斯奔驰车。这些用来烧给过世亲人的硬纸板奢侈品仿品正变得越来越精美。                                    Lam Yik Fei for The New York Times                                        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160505/c05nkcongress/" target="nyt-mirror">朝鲜劳动党代表大会，金正恩的加冕典礼</a>
 </h2>
