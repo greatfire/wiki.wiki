@@ -39,7 +39,7 @@
 </h2>
 <p>德国城市科隆的一位法官驳回针对一名涉嫌在跨年夜性侵的阿尔及利亚人的指控。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_gansu_school_muslim_ban" target="bbc-mirror">中国甘肃“坚决禁止宗教活动进校园”</a>
 </h2>
