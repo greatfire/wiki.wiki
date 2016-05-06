@@ -134,7 +134,7 @@
 </h2>
 <p>目前的民调显示，如果特朗普和克林顿在大选中对决，后者将轻松胜出。只有当特朗普在各州的支持率提升10个百分点时，才有机会获胜。这种大幅赶超十分罕见，但也有先例。                    Maps are based on current general election polling and 2012 general election results.                                                                                                                    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05trumphundred/" target="nyt-mirror">“特朗普总统”打算这样度过他任内的前100天</a>
 </h2>
