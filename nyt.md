@@ -44,13 +44,13 @@
 </h2>
 <p>这是真的。肯德基将在香港推出一款可食用的炸鸡口味指甲油，分原味和香辣两种。公司营销团队说，希望年轻一代回忆起这个品牌所代表的美味和美好时光。                    Ogilvy & Mather for KFC                    一名市场高管说，肯德基在香港的市场推广活动旨在“提醒更年轻的一代”，这个“品牌所代表的美味和美好时光”。                    香港——为了方便讨论起见，假设肯德基的炸鸡像广告所说，“令人吮指回味。”你真的希望它留在你的手指上吗？而且是无限期地留着？这只是这家炸鸡连锁店在香港的新营销活动引发的突出问题中的两个，新营销...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160506/c06chinakroeber/" target="nyt-mirror">访谈：中国经济还有多少创新余地？</a>
 </h2>
 <p>中国还能靠追赶、改造外国技术成果走多远？习近平政府对私营部门和改革进程的控制将带来什么后果？中国经济问题研究者葛艺豪在访谈中分享了他的看法。                Reuters                浙江嘉兴，工人正在为广告牌焊接钢架。                                    CEIC, Gavekal Data/Macrobond                    中国国有企业的生产力已经停滞，加大了和私有企业之间的差距。葛艺豪提供的这个图表跟踪了中国工业企业的资产回报率。                                  ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160506/tc06cartoons-lastcall/" target="nyt-mirror">高墙内的世界（一）：最后一通电话</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>华裔女性高管鲍康如在硅谷风投凯鹏华盈性别歧视一案中因证据不足败诉。但本案因关涉科技产业中的性别不平等，引发了高度关注。                Jim Wilson/The New York Times                鲍康如（中）周五在法院门外。鲍康如现任社交媒体网站Reddit临时首席执行官。                                    Robert Galbraith/Reuters                    凯鹏华盈合伙人约翰·德尔（右）本月早些时候在法庭外。德尔在证词中曾表示，女性风险投资家的比例低得“可怜”。不过在证人席上发...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05up-electoralmap/" target="nyt-mirror">特朗普还是希拉里？数据告诉你</a>
 </h2>

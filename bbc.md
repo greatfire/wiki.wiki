@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160506_fooc_cuba_ageing_and_leaders" target="bbc-mirror">记者来鸿：老人当政  国家能获新生？</a>
+</h2>
+<p>在古巴，年龄是个敏感问题。人口老化，领导层更老化。年过八旬的老革命仍然没有要交棒的意思，古巴如何打开历史新篇章？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜召开36年来首次劳动党代表大会</a>
 </h2>
 <p>朝鲜劳动党第七次党代表大会是该国数十年来最重要的政治会议，被外界认为是金正恩体制确立的一次象征性事件。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>加拿大艾伯塔省发生的丛林大火过火面积已增至850平方公顷，数以千计当地居民被迫在三天内第二次紧急疏散。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_usa_navy_officer_espionage_case" target="bbc-mirror">美军官泄密案：律师指联邦调查局设陷阱</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济不佳 香港零售业遭遇99年来最糟记录</a>
-</h2>
-<p>香港今年第一季度的零售业额与去年同期相比下降了12.5%，成为自1999年以来业绩表现最差的一个季度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_hk_retail_slumps" target="bbc-mirror">经济：香港零售业遭遇1999年来最糟记录</a>
 </h2>
 <p>香港今年第一季度的零售业额与去年同期相比下降了12.5%，成为自1999年以来业绩表现最差的一个季度。</p>
 <p>
