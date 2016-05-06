@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚和新加坡将落实拟定的“澳新全面战略伙伴关系”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_us_trump" target="bbc-mirror">美国前总统布什父子均不支持特朗普</a>
 </h2>
