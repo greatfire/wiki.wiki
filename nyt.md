@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160506/c06northkoreaexplainer/" target="nyt-mirror">5个问题解读朝鲜劳动党七大</a>
+</h2>
+<p>朝鲜劳动党第七次全国代表大会周五开幕。分析人士称此次会议或将把朝鲜定义为一个核武国家，并以此巩固金正恩的领导地位。会议或将标志着金正恩时代的正式开启。                Wong Maye-E/Associated Press                周四，朝鲜首都平壤文化会馆外装饰的劳动党旗帜。                                    Wong Maye-E/Associated Press                    朝鲜领导人金正恩将自己宣传为一位可以凭借核武器维护本国“独立与尊严”的领导人。                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">第一批美国气候难民，何处是家园</a>
 </h2>
 <p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                    The New York Times                                                            Josh Haner/The New York Times                    15岁的奇扬德·奥瑟曼在小岛上扔石头。这里的很多人对小岛感情深厚。                                        Jos...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160505/t05zuck/" target="nyt-mirror">美国前教育部官员加盟扎克伯格慈善计划</a>
 </h2>
 <p>扎克伯格夫妇周三宣布，他们已雇佣美国教育部前副部长詹姆斯·H·谢尔顿三世，负责管理他们的教育慈善项目。前联邦官员在硅谷找到工作，已形成一股趋势。                Charles Ommanney/Facebook                左起：詹姆斯·H·谢尔顿三世，美国教育部前副部长；普莉希拉·陈与马克·扎克伯格。                Facebook的首席执行官马克·扎克伯格(Mark Zuckerberg)与他的妻子，儿科医生普莉希拉·陈(Priscilla Chan)医生周三宣布，他们已雇用美国教育部前副部长詹姆斯·H·谢尔顿三世(James H. She...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05splinter/" target="nyt-mirror">特朗普的胜利引发共和党人“叛党”</a>
-</h2>
-<p>赢得印第安纳初选之后，特朗普基本锁定了党内角逐的胜局。但共和党内反特朗普的情绪也随之高涨，一些人甚至宣布倒戈，转而支持希拉里·克林顿。                Sam Hodgson for The New York Times                唐纳德·J·特朗普周日在韦恩堡举办的集会。周二，他赢得了共和党在印第安纳州的初选。                唐纳德·J·特朗普成为总统候选人已基本可以确定，共和党的一系列主要领导人正在打破党内团结的传统和老规矩，向他发出一个直截了当的信息：不。绝不。我不能。我不会。在过去24小时里，在社交媒体帖子和采访中，这些共和党人竞相表态...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
