@@ -21,7 +21,7 @@
 </h2>
 <p>对动车让座，舆论必须对道德说教、挟持说不，否则，侵害的不仅是代价付出者的现实利益，还会助长“弱者有理”的不良社会风气。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160506_fooc_cuba_ageing_and_leaders" target="bbc-mirror">记者来鸿：老人当政  国家能获新生？</a>
 </h2>
