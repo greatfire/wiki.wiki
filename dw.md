@@ -90,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iis5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：英国退出欧盟将“人气大减”</a>
 </h2>
@@ -119,7 +119,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IiTe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿勒颇停火协议基本得到遵守</a>
 </h2>
