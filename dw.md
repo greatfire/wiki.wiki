@@ -17,6 +17,128 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjQD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其喊话欧盟 “各走各的路”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)周五(5月6日)，在伊斯坦布尔的一场活动中，土耳其总统埃尔多安(RecepTayyip Erdogan)面对现场的支持者，明确地表达了对欧盟的强硬立场。此前，欧盟方面要求土耳其必须再作出5项改革，方可在6月底获得免签证待遇，其中包括修订反恐法案。对此，埃尔多安在讲话中说："我们走我们的路，你走你的路。……请和你认为可以的人去达成协议。"而现场的民众则热烈地回应道："站直了，别弯腰。"</p>
+<p>
+给予土耳其公民免签证待遇是欧盟与土耳其就难民危机达成协议的一部分。
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E8%A1%8C%E5%8A%A8%E4%BA%86-%E6%AC%A7%E5%9C%9F%E5%8D%8F%E8%AE%AE%E9%9A%BE%E6%B0%91%E9%81%A3%E8%BF%94%E6%AD%A3%E5%BC%8F%E5%AE%9E%E6%96%BD/a-19161821">根据该协议</a>，三月底之后非法从土耳其偷渡到欧洲的难民将被遣送回土耳其；而每向土耳其遣返一名难民，欧洲就必须从土耳其境内的难民营中再接走一名难民。而作为回报，欧盟则向土耳其提供数十亿欧元的资金援助，并重新加快土耳其加入欧盟的谈判进程，且土耳其公民将获得免签证进入申根区的待遇。</p>
+<p>
+本周三，欧盟委员会
+<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE/a-19237099">正式提议在6月底给予土耳其公民免签证待遇</a>，但是同时也强调，土耳其必须在此之前满足一定的前提条件，其中包括对反恐法案进行修订，限定反恐的适用范围，以防止该法被用于打击批评政府的人士。而埃尔多安周五的表态，则是对欧洲要求的明确回绝。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19240845/19237966" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19237966_404,00.jpg" alt="Türkei PK Ahmet Davutoglu in Ankara" title="达武特奥卢一手推动的与欧盟的协议受到了威胁。"></a>
+<p>达武特奥卢一手推动的与欧盟的协议受到了威胁。</p>
+</div> <p>
+<b>难民协议受威胁</b></p>
+<p>
+欧洲方面则担心，这会对充满争议的欧盟土耳其协议构成威胁。该协议的主要推动者之一、亲欧洲的土耳其总理
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E4%B8%8D%E5%86%8D%E7%AB%9E%E9%80%89akp%E5%85%9A%E4%B8%BB%E5%B8%AD/a-19238023">达武特奥卢已经在周四宣布即将辞职</a>。而总统埃尔多安则一直被外界认为对协议抱怀疑的态度。不久前，他曾表示，欧洲需要土耳其，甚过土耳其需要欧洲。</p>
+<p>
+德国外长施泰因迈尔(Frank-Walter Steinmeier)表示，土耳其和欧盟双方都必须有效落实已经达成的协议。他强调，"达成协议的是国家以及政府，并非个人。"</p>
+<p>
+分析人士则指出，欧盟与土耳其的协议试图将应对难民危机、土耳其入盟谈判、土耳其公民免签证待遇等并非完全相关的问题捆绑在一起；一旦有一个环节出现了阻碍，整个协议都会被动摇。</p>
+<p>
+在周五的讲话中，埃尔多安还表示，他将尽快推动修宪公投，从而能够强化总统的权力。而这也是导致他与达武特奥卢产生裂隙的一个主要原因--埃尔多安的支持者认为，达武特奥卢没有如埃尔多安所要求的那样，全力推动有关实行总统制的宪法修订案。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19240845/19240603" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19240603_404,00.jpg" alt="Türkei Prozess gegen kritische Journalisten nach Anschlag" title="正在等待法庭判决结果的两名记者并没有在枪击案中受伤。"></a>
+<p>正在等待法庭判决结果的两名记者并没有在枪击案中受伤。</p>
+</div> <p>
+<b>稳定与安全的保障？</b></p>
+<p>
+埃尔多安在讲话中强调，实行总统制是"土耳其稳定与安全的保障"。</p>
+<p>
+而就在埃尔多安讲话之后的一个小时，伊斯坦布尔便发生了一起枪击案。对政府持批评态度的记者、《共和报》(Cumhuriyet)主编丁达尔（Can Dündar）遭到了枪击，所幸没有受伤。事发时，丁达尔正在法院前等待针对他的判决。他和《共和报》的另一名同事居尔（Erdem Gül）被检察院公诉涉嫌泄密、间谍活动、颠覆政权、支持恐怖主义。总统埃尔多安也以个人名义向这两名记者提起诉讼。</p>
+<p>
+枪击案发生后，凶手并没有反抗，立即被警方拘捕。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E4%B8%8D%E5%86%8D%E7%AB%9E%E9%80%89akp%E5%85%9A%E4%B8%BB%E5%B8%AD/a-19238023" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其总理宣布不再竞选AKP党主席</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其总理达武特奥卢宣布，在即将召开的党代会上从AKP党主席的位置上退下，这也意味着，达武特奥卢不再担任土耳其总理。 (05.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE/a-19237099" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧委会建议对土耳其公民免签</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其人即将享受免签？布鲁塞尔表示，前提是安卡拉满足欧盟提出的全部条件。目前计划的免签日期从6月底开始，而之前先要得到欧盟各国和欧洲议会的通过。 (04.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%81%9A%E4%BA%A4%E6%98%93%E5%B0%B1%E8%A6%81%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7/a-19237727" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：与土耳其做交易就要付出代价</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟与土耳其在解决难民潮的问题上达成交易。德国之声评论员Barbara Wesel认为，欧盟许给土耳其的好处就得兑现，因为既然张了口，就覆水难收。 (05.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E8%A1%8C%E5%8A%A8%E4%BA%86-%E6%AC%A7%E5%9C%9F%E5%8D%8F%E8%AE%AE%E9%9A%BE%E6%B0%91%E9%81%A3%E8%BF%94%E6%AD%A3%E5%BC%8F%E5%AE%9E%E6%96%BD/a-19161821" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊“行动”了！ 欧土协议难民遣返正式实施 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>作为执行土耳其和欧盟上月协议的第一步，首批滞留希腊的叙利亚难民被送回土耳其的工作已开始。大巴将人们送抵莱斯沃斯港。首批载有难民的船只已驶离莱斯沃斯岛。 (04.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8A%AB%E9%9C%B2%E6%94%BF%E5%BA%9C%E5%90%91is%E5%81%B7%E8%BF%90%E6%AD%A6%E5%99%A8-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AE%B0%E8%80%85%E9%81%AD%E9%80%AE%E6%8D%95/a-18881409" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">披露政府向IS偷运武器 土耳其记者遭逮捕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其报纸《共和报》两名记者因报道土耳其政府向“伊斯兰国”提供武器被逮捕。该事件在国际上也引起强烈反应。
+(28.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8A%A5%E7%A4%BE%E9%81%AD%E8%AD%A6%E6%96%B9%E7%AA%81%E8%A2%AD/a-19095870" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其报社遭警方突袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其法院判定一家对政府持批评态度的报社归国家接管后，警方强行闯进这家媒体的编辑部，并动用催泪瓦斯及水柱驱离在外聚集的示威民众。 (05.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>记者被判刑</b></p>
+<p>
+土耳其《共和报》在2014年1月
+<a href="http://dw.com/zh/%E6%8A%AB%E9%9C%B2%E6%94%BF%E5%BA%9C%E5%90%91is%E5%81%B7%E8%BF%90%E6%AD%A6%E5%99%A8-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AE%B0%E8%80%85%E9%81%AD%E9%80%AE%E6%8D%95/a-18881409">曾经披露一批照片</a>，显示土耳其秘密情报机构的一个车队在向叙利亚境内的极端恐怖组织"伊斯兰国"运送武器。</p>
+<p>
+周五的晚些时候，伊斯坦布尔的法院就此案作出了宣判。丁达尔与居尔分别被判处5年10个月以及5年的有期徒刑，罪名则是泄密。法庭同时驳回了检方对两名被告涉嫌颠覆政权、间谍罪的指控。法官还指出，有关两名被告涉嫌支持恐怖主义的指控，应当通过一个特别的审理程序另行判决。</p>
+<p>
+丁达尔的律师在此之前已经表示，如果法庭作出有罪判决，一定会进行上诉。他还透露，在最终判决生效前，两名记者暂时不用进监狱服刑。</p>
+<p>
+值得一提的是，在土耳其入盟谈判中，欧盟方面对土耳其的一大要求就是后者的法治必须符合欧盟的标准，其中就包括新闻自由。而土耳其公民在6月底获得免签证待遇的一大前提，也是土耳其必须对保障公民基本权利的法律进行修订。</p>
+<p>
+根据记者无疆界组织公布的全球新闻自由指数，土耳其在全部180个国家中排名第149。就在今年3月，对政府持批评态度的《时代报》（Zaman）被法院下令由政府接管，随后
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8A%A5%E7%A4%BE%E9%81%AD%E8%AD%A6%E6%96%B9%E7%AA%81%E8%A2%AD/a-19095870">警方突袭了报社</a>，以强制手段执行了法庭的接管令。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆除夕夜事件：首起性侵案开庭</a>
 </h2>
 <p>
@@ -913,49 +1035,6 @@ rechts
 美国国务院发言人托纳（Mark Toner）表示，停火当地时间凌晨开始生效后，阿勒颇市的武装交战行动有所减少，但并未完全停止。</p>
 <p>
 他说："我们的目标始终，今后也仍然是在叙利亚全国范围实现统一的停火，而不是一系列地区性的停火。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iija?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年卡尔奖颁发给教宗方济各</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）卡尔奖自1950年开始颁发，表彰对欧洲与和平有贡献的个人或团体。多位欧洲领导人、多位德国总理、一位美国总统、卢森堡全民、货币欧元以及一位教宗都曾荣获过卡尔奖。2004年，重病在身的约翰·保罗二世因在东欧共产主义政权下台过程中的角色而获奖。"亚琛市国际卡尔奖"享有盛誉，是德国历史最悠久的欧洲政策奖项之一。</p>
-<p>
-<b>创始人</b></p>
-<p>
-卡尔奖的创始人是库尔特·普费弗（Kurt Pfeiffer）。二战后，他担任亚琛市长，有了成立卡尔奖的想法。于是，他成立了一个协会，说服许多亚琛政界人士参与。起初，英国占领军对此并不支持，因为普费弗等人曾是纳粹党成员。但普费弗成功扫除了这些忧虑。很快，卡尔奖就获得跨地区的声誉。</p>
-<p>
-卡尔奖创立者们认为，中世纪的卡尔大帝是欧洲统一之父，为欧洲的身份认同奠定基础。而亚琛则曾是卡尔大帝皇宫所在地。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19238202/16700248" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16700248_401,00.jpg" alt="Aachen" title="小城亚琛"></a>
-<p>小城亚琛</p>
-</div> <p>
-<b>评选条件</b></p>
-<p>
-卡尔奖协会的17名董事会成员负责选出每年的获奖者。选择的条件、讨论的过程不对外公开。相关档案保密至少30年。亚琛市议会的左派政党批评说，获奖的总是保守派政治家。比如，社民党籍总理勃兰特和施密特不曾获奖，基民盟籍总理则尽数获奖，包括总理默克尔。在亚琛市政厅举行的颁奖典礼也曾受到过抗议，比如获奖者美国国务卿基辛格被认为应为越战负责。</p>
-<p>
-教宗方济各荣获2016年卡尔奖，是因为他"出众的道德权威，提醒我们欧洲的责任与任务，实现和平、自由、法治、民主、团结和对生命的尊重"。教宗在欧盟议会讲话时，曾强调指出欧盟停滞不前的状态，并且用言语和行动对欧洲难民政策的缺乏怜悯之心作出批评。2013年他曾访问涌入大量难民的兰佩杜萨，不久前还到莱斯沃斯岛探望难民。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19238202/19237070" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19237070_401,00.jpg" alt="Aachen Rathausplatz Denkmal Karl der Große," title="卡尔大帝雕像"></a>
-<p>卡尔大帝雕像</p>
-</div> <p>
-<b>例外：在罗马颁奖</b></p>
-<p>
-教宗尽管接受了卡尔奖，但没有时间专程前往亚琛领奖。于是，亚琛颁奖人员以及欧洲名流将前往梵蒂冈。传统上，卡尔奖是在耶稣升天日颁发。由于方济各这一天的忙碌程度可想而知，今年的颁奖典礼推迟一天。发表颁奖致词的是三位曾获奖的欧盟政界人士--欧盟议会议长舒尔茨、欧委会主席容克以及欧盟理事会主席图斯克。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
