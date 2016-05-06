@@ -142,7 +142,7 @@
 俄罗斯方面先前表示，此举是全面停火的序幕，但俄罗斯少将伊戈里·科纳申科夫（Igor Konaschenkow）也表示，如果恐怖组织胜利阵线（Al-Nusra-Front，又译努斯拉阵线)故意反对和平，它就会不断挑衅、攻击各方。胜利阵线是基地恐怖组织在叙利亚的一个分支，同"伊斯兰国"恐怖组织一样不属于停火涉及的范围。阿萨德在写给俄罗斯总统普京的一封信中明确表示，他将继续与反叛武装斗争，直到"最后胜利"。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iiwe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩秀权力？中方缺席朝鲜党代会</a>
 </h2>
@@ -189,7 +189,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iiwe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜党代会今召开 金正恩秀实力秀权力？</a>
 </h2>
@@ -227,7 +227,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iiss?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人权组织：叙难民营遭空袭</a>
 </h2>

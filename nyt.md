@@ -122,7 +122,7 @@
 </h2>
 <p>朝鲜劳动党将于周五召开全国代表大会，为36年来首次。会议将产生新的领导层，巩固金正恩的权力。估计金正恩将利用这次党代会完成权力核心的代际过渡。                Korean Central News Agency, via Agence France-Presse — Getty Images                周二，将在朝鲜平壤参加劳动党第七次全国代表大会的与会者。                                    Korean Central News Agency, via Agence France-Presse — Getty Image...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160505/t05losers/" target="nyt-mirror">努力减肥后体重反弹？那不是你的错</a>
 </h2>
