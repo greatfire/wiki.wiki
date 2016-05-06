@@ -87,7 +87,7 @@
 </h2>
 <p>加拿大艾伯塔省发生的丛林大火过火面积已增至850平方公顷，数以千计当地居民被迫在三天内第二次紧急疏散。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_usa_navy_officer_espionage_case" target="bbc-mirror">美军官泄密案：律师指联邦调查局设陷阱</a>
 </h2>
