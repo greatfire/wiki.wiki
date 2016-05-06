@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial" target="bbc-mirror">德国：科隆跨年夜性侵案首次开庭</a>
+</h2>
+<p>德国城市科隆2015/16新年跨年夜大规模性侵事件犯罪嫌疑人周五（5月6日）首次开庭受审。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_trump_backs_brexit" target="bbc-mirror">欧盟公投：特朗普支持英国退出欧盟</a>
 </h2>
 <p>美国共和党总统候选人特朗普（也称：川普）说，如果英国退出欧盟将会“更好”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_nkorea_party_congress" target="bbc-mirror">朝鲜劳动党将召开代表大会巩固金正恩地位</a>
 </h2>
 <p>届时，将有数千名代表聚集在首都平壤。专家们称这场大会将是一个精心安排好的支持金正恩的大会，无异于一个加冕大会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160505_teletter_tsai_new_government_crisis" target="bbc-mirror">台湾来鸿：蔡英文的内忧与外患</a>
-</h2>
-<p>距离五二0就职仅剩半个月，但是最近几起新闻事件，突显出蔡英文政府即将面对的内忧外患着实不少。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
