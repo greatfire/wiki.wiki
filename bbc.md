@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马在最后一次白宫记者晚宴上的调侃，让中国网民再次呼吁中国政府“轻松一点”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_merkel_eu_borders" target="bbc-mirror">默克尔促欧洲领导人保护欧盟外部边界</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>届时，将有数千名代表聚集在首都平壤。专家们称这场大会将是一个精心安排好的支持金正恩的大会，无异于一个加冕大会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160505_teletter_tsai_new_government_crisis" target="bbc-mirror">台湾来鸿：蔡英文的内忧与外患</a>
 </h2>
