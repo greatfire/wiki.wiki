@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡宣布扩展军事训练基地</a>
+</h2>
+<p>澳大利亚和新加坡星期五（5月6日）宣布落实拟定的“澳新全面战略伙伴关系协定”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_australia_singapore_defence_military" target="bbc-mirror">澳大利亚和新加坡将联合扩展军事训练基地</a>
 </h2>
 <p>澳大利亚和新加坡将落实拟定的“澳新全面战略伙伴关系”配套细节，并扩展位于澳洲昆士兰州的军事训练基地。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160505_coc_china_baidu_google" target="bbc-mirror">大家谈中国：百度事件背后，信息封锁下的医患悲歌</a>
 </h2>
 <p>魏则西事件反映出中国医改药改造成以药养医的问题。但除此之外，为了维稳而制造的网络防火墙系统对肿瘤免疫治疗等前沿医疗造成了重大的阻碍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160505_uk_super_thursday_elections" target="bbc-mirror">英国举行“超级星期四”选举 伦敦将选出新市长</a>
-</h2>
-<p>在所谓“超级星期四”举行的选举包括引人注目的大伦敦市长选举，苏格兰、威尔士和北爱尔兰地方议会选举，以及在两个选区的英国议会议员补选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
