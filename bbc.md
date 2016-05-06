@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网拿到肯德基新推出的可食用指甲油，并测试它的味道、质感和外观。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜劳动党代表大会 金正恩赞扬核试</a>
 </h2>
