@@ -99,13 +99,13 @@
 </h2>
 <p>朝鲜最高领导人金正恩在劳动党罕见的党代会上说，朝鲜的核试验取得了“前所未有的结果”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜召开36年来首次劳动党代表大会</a>
 </h2>
 <p>朝鲜劳动党第七次党代表大会是该国数十年来最重要的政治会议，被外界认为是金正恩体制确立的一次象征性事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称工作人员因打人被停职 但否认索贿</a>
 </h2>
