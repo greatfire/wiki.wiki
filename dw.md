@@ -17,6 +17,217 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjCP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中海军：一边斗嘴 一边握手</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）正在随旗舰"蓝岭号"两栖指挥舰访问上海的美军第七舰队司令、海军中将约瑟夫·奥库安（Joseph Aucoin）5月6日表示，尽管之前中国拒绝美军航母"约翰·C· 斯坦尼斯号"战斗群停靠香港，但这一"小小困难"（minor hurdle）不会成为两军发展关系的阻碍。</p>
+<p>
+上周，美国国务院表示中国
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%92%E7%BB%9D%E7%BE%8E%E5%86%9B%E8%88%AA%E6%AF%8D%E5%81%9C%E9%9D%A0%E9%A6%99%E6%B8%AF/a-19226007">拒绝斯坦尼斯号停靠香港</a>。</p>
+<p>
+4月15日，美国国防部长卡特在访问菲律宾期间曾与该国国防部长加斯明一起乘坐军用运输机，登上正在南中国海进行巡航的"斯坦尼斯号"。</p>
+<p>
+中国官媒新华社引述"观察人士"称，中国拒绝"斯坦尼斯号"访港，是对该航母充当美军在南海挑衅"急先锋"的小小惩戒。</p>
+<p>
+奥库安周五在香港则表示，他并不清楚斯坦尼斯号被拒绝停靠香港是何原因，同时表示这个问题应该问中国政府。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19239989/19240056" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19240056_401,00.jpg" alt="USA Flugzeugträger USS John C. Stennis" title="美军航母约翰·C· 斯坦尼斯号（资料图片）"></a>
+<p>美军航母"约翰·C· 斯坦尼斯号"（资料图片）</p>
+</div>
+<p>中国并未就此给出官方理由，但此前曾发生过类似先例，每当中美两国在诸如台湾问题或南中国海问题上发生政治或军事冲突时，中方便会拒绝美国军舰停靠香港。比如2001年中美军机相撞事件发生后，美军舰访问中国港口的申请就曾遭拒绝。</p>
+<p>
+尽管美中近来尤其围绕南中国海争议不断，但两国海军的关系却似乎并未受到根本性损害。双方逐步加大接触层面，并就一系列行为准则达成协议，以避免在海上"擦枪走火"。</p>
+<p>
+<b>美军：中国将参加"环太军演"</b></p>
+<p>
+本月，中美海军还与东盟十国共同举行了一场海上训练。此外，奥库安周五还透露，中国将参加两年一度在夏威夷举行的"环太平洋军演"。这一军事演习被视为全球范围内规模最大的海上军演。</p>
+<p>
+奥库安表示，"这是增进彼此了解、密切合作的一种途径，这样我们就能互相帮助，尤其是在诸如人道主义援助或救灾方面。"</p>
+<p>
+中国媒体此前报道称，中国海军将在南中国海进行一场海上军事战斗演习，三艘军舰已经为此于周三启程前往演习区域。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="中国南海“微整形”工程 效果清晰可见" data-id="18560709" data-date="20150703" data-datetime="201507031657">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558429_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="接近完工">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>接近完工</h2>
+<p>今年6月28日拍摄的卫星图像显示，中国在存在主权争议的永暑礁（Fiery Cross Riff）修建的一条3000米长的飞机跑道修建已经进入尾声。理论上，该跑道足以满足空客A380机型的起降。与7个月之前的卫星图像比较，中国在南中国海人工岛屿的建造速度惊人。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270381_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="岛上设施">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>岛上设施</h2>
+<p>这张卫星图片是去年11月拍摄的，人们可以看到岛上正在进行建造工程。据悉，岛屿上已经设有一个直升机停机坪，一个300米长的码头，还有面积大到足以停靠军队油轮的海港。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558433_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="赤瓜礁">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>赤瓜礁</h2>
+<p>中国在争议海域填的首个海造地工程之一就是在赤瓜礁（South Johnson Reef）进行的。赤瓜礁由中国实际控制。这张最近拍摄的图片可以看到，岛上北端一座雷达塔的修建接近完工。华盛顿战略与国际研究中心下属机构亚洲海事透明倡议（AMTI）表示，岛屿中心位置可能修建了一座大型的多层军事基地。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18389801_303,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="军事基地？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>军事基地？</h2>
+<p>自从今年年初，在斯普拉特利群岛（Spratly Islands，中国称为南沙群岛)之内的美济礁（Mischief Reef）附近，中国也开始大兴土木。专家推测，美济礁未来可能会成为中方的海军军事基地。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17993844_303,00.jpg" alt="EINSCHRÄNKUNG Projekt IHS Jane’s " title="飞速建设">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>飞速建设</h2>
+<p>南熏礁（Gaven-Riff）的人工岛工程始于2014年，施工速度很快，已经填海造出11.4万平方米土地。对比2014年3月的左图和2014年8月的右图，一座人工新岛赫然成形。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270389_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="防空塔">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>防空塔</h2>
+<p>根据亚洲海事透明倡议，自2003年起，中国就在南熏礁部署了军力。专家们表示，岛上主广场上似乎建立一个防空塔。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270391_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="如何造岛">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>如何造岛</h2>
+<p>扩张岛礁的基本流程是从海底疏浚砂石，倒在浅滩上，砂会聚集至高水位线以上，之前岸床或者岛礁的位置就被隐藏起来。然后用推土机等工具将砂子弄平。建造完想要的土地面积后，岛屿周边工人要建立壁垒，防止侵蚀和风暴潮。之后就开始建造各种设施。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15847554_303,00.jpg" alt="Karte Südchinesisches Meer Chinesisch" title="“沙土长城”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>“沙土长城”</h2>
+<p>中国对南中国海上约90%的区域提出领土要求，而菲律宾、越南、马来西亚、文莱等国也对这块资源丰富的水域提出主权要求。南中国海是重要的世界贸易航运通道，每年都有价值约5万亿美元的货物经由该海域运往全球各地。中国的填海造地被美国军方称为“沙土长城”工程，美国对建造人工岛屿的意图表示严重关切。北京认为，其对南中国海拥有“历史性权利”。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18491654_303,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国的担忧">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>美国的担忧</h2>
+<p>华盛顿担心，中国在南中国海地区军事层面的努力会削弱美国在太平洋地区的海军和经济力量。美国考虑派遣美国军机和军舰进入南中国海新造岛礁12海里内海域。华盛顿一再向北京和其他在争议海域进行填海的国家结束工程，但北京对此表示拒绝。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17081533_303,00.jpg" alt="Thunfischschwarm" title="生态影响 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>生态影响 </h2>
+<p>菲律宾政府表示，中国的人工造岛活动对南中国海的“生物多样性和生态平衡造成不可逆转的广泛破坏”。并且，珊瑚礁系统因此遭到破坏，导致周边沿海国家每年蒙受1亿美元的经济损失。</p>
+<p class="author">
+作者: Gabriel Domínguez
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>近年来，中国的南海政策日益咄咄逼人，在多处岛礁营造人工岛屿，建设军事和民用设施。而美国将中方此举视为对于南中国海航行自由的威胁，并派出飞机和军舰在这一区域展开巡航行动，以示抗衡。</p>
+<p>
+在被问及这一问题时，奥库安否认美军在南中国海海域的行动引发地区局势紧张。他表示，美军的目的在于确保国际水域的海上通道。他同时呼吁中方合作维护该地区的和平与安全。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjC5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊举行大罢工抗议新一轮财政紧缩措施</a>
 </h2>
 <p>
@@ -43,7 +254,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ij4q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">甘肃省教育厅发文严禁宗教活动进校园</a>
 </h2>
@@ -660,34 +871,6 @@
 根据报告，德国每五名居民中就有一人有移民背景。早在2015年难民潮之前，每三个德国孩子中就有一个有部分的外国血统。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IiZ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反对TTIP协定的德国人日益增多</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据不久前德国电视一台委托进行的"德国趋势"民意调查的结果，大多数德国人以批评的眼光审视欧盟与美国之间的自由贸易协定。德国民意调查机构Infratest dimap称，70%的被调查者认为，跨大西洋贸易与投资伙伴关系协定（TTIP）给德国主要带来不利。而一年前进行的同一民意调查，持这种看法的德国人只占55%。此次调查结果表明，认为TTIP协定利多弊少的德国人只占17%，13%的人没有发表意见。</p>
-<p>
-在询问受访者的具体担忧时，五分之四的人表示，TTIP协定有可能会削弱德国的消费者保护。此外，83%的认为，布鲁塞尔与华盛顿对谈判内容进行保密，是故弄玄虚的错误行为。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19237549/19228501" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19228501_401,00.jpg" alt="Berlin TTIP Infoveranstaltung" title="柏林的一个TTIP信息交流站"></a>
-<p>柏林的一个TTIP信息交流站</p>
-</div> <p>
-<b>政府支持率下降</b></p>
-<p>
-3月份德国巴符州和萨克森-安哈尔特州的议会选举结果，也说明了全德国范围内的一个发展趋势：联盟党和社民党的支持率继续下降。如果本周日举行选举的话，联盟党将只能赢得33%的选票，社民党将只有20%。对于联盟党来说，这是2011年9月德国电视一台开始所谓的"德国趋势"周日民调栏目以来的最低支持率。绿党仍保持着13%的支持率，左翼党的支持率增加了一个百分点，上升到8%。根据调查机构Infratest dimap的民调结果，选项党继续赢得潜在选民的支持，其支持率已经达到15%，是迄今以来获得的最佳成绩。</p>
-<p>
-<b>希望继续控制边境</b></p>
-<p>
-鉴于抵达德国的难民数量下降，民意调查人员对是否继续实行去年秋季在部分区域重新恢复的边境检查还是予以取消进行了询问。62%的受访者表示赞成继续管控边境，34%的人表示反对。尤其是选项党、自民党和联盟党中支持继续控制边境者明显占多数。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
