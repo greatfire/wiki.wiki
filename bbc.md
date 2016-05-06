@@ -45,13 +45,13 @@
 </h2>
 <p>届时，将有数千名代表聚集在首都平壤。专家们称这场大会将是一个精心安排好的支持金正恩的大会，无异于一个加冕大会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160505_teletter_tsai_new_government_crisis" target="bbc-mirror">台湾来鸿：蔡英文的内忧与外患</a>
 </h2>
 <p>距离五二0就职仅剩半个月，但是最近几起新闻事件，突显出蔡英文政府即将面对的内忧外患着实不少。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160505_vid_philippines_south_china_sea_explainer" target="bbc-mirror">南海争端：菲律宾总统候选人持何立场</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>库尼亚是巴西总统罗塞芙的严厉批评者，也是对罗塞芙发起的弹劾行动的领导者之一。他在此前受到了腐败调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160505_china_median_tycoon_ma-yun" target="bbc-mirror">媒体：电商巨头马云是下一个默多克吗？</a>
 </h2>
