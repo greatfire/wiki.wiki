@@ -48,7 +48,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ihkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汉学家回忆文革中的北大</a>
 </h2>
@@ -161,7 +161,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhFv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：过半数德国人不信任媒体</a>
 </h2>
