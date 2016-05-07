@@ -21,13 +21,13 @@
 </h2>
 <p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire" target="bbc-mirror">加拿大森林野火面积可能会扩大一倍</a>
 </h2>
 <p>加拿大公共安全部长古德尔表示，在未来24小时之内，艾伯塔省蔓延的大片森林野火面积可能会扩大一倍。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_military_services" target="bbc-mirror">中国军警展开全面停止有偿服务试点</a>
 </h2>
