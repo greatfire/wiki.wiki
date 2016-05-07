@@ -17,23 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_un_iraq_isis_graves" target="bbc-mirror">联合国：伊拉克发现逾五十处IS乱葬坑</a>
+</h2>
+<p>联合国特使称，伊拉克各地已经发现五十余处所谓伊斯兰国处决异己的乱葬坑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_atopodentatus" target="bbc-mirror">云南化石揭示新种史前“怪异”爬行动物</a>
 </h2>
 <p>出土化石显示，生活在2.42亿年前的一种鳄鱼大小物种是最早已知素食海洋爬行动物。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire_convoy" target="bbc-mirror">加拿大林火灾区救援车队被困</a>
 </h2>
 <p>加拿大官员称，一支由1500辆机动车组成的公路疏散人口的车队因火头封路被困。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_cultural_revolution_concert" target="bbc-mirror">人大会堂红歌会发酵　主办团体被指造假</a>
 </h2>
 <p>北京人大会堂近日一演唱会出现文革歌曲，惹来非议；审批机构声明，主办方作出虚假申报。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_uk_london_mayor_reax" target="bbc-mirror">穆斯林当选市长 “伦敦选择团结摒弃恐惧”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_vid_nkorea_congress" target="bbc-mirror">视频：朝鲜召开数十年来首次政治会议</a>
 </h2>
 <p>朝鲜召开数十年来最重要的政治会议，被外界认为是最高领导人金正恩确立其地位和方针政策的一次象征性事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_north_korea_kyj" target="bbc-mirror">金正恩妹妹金与正或将出任劳动党要职</a>
-</h2>
-<p>朝鲜劳动党36年来首次召开代表大会之际，观察家说该国领导人金正恩的妹妹金与正有望在核心领导层出任重要职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
