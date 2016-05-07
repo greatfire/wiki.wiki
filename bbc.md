@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_david_attenborough_boat" target="bbc-mirror">90岁BBC主持人成科考船名 他还在拍3D纪录片</a>
+</h2>
+<p>英国广播公司著名自然科学节目主持人大卫·艾登堡爵士年届90之际，英国一艘新的极地科学考察船以他的名字命名。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160506_profile_sadiqkhan" target="bbc-mirror">新闻人物：伦敦新市长萨迪克·汗</a>
 </h2>
 <p>英国工党候选人萨迪克·汗（Sadiq Khan）当选国际大都市伦敦新市长。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_hongkong_kfc_nail_polish" target="bbc-mirror">记者手记：可以吃的指甲油 想尝尝吗？</a>
 </h2>
 <p>BBC中文网拿到肯德基新推出的可食用指甲油，并测试它的味道、质感和外观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜劳动党代表大会 金正恩赞扬核试</a>
-</h2>
-<p>朝鲜最高领导人金正恩在劳动党罕见的党代会上说，朝鲜的核试验取得了“前所未有的结果”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
