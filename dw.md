@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ijk0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚阿勒坡地区维持停火</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)德新社援引叙利亚一民众的消息称，阿勒坡地区周六已经听不到军用飞机的呼啸声。这名叫做沙米(Mahmoud al-Shami)的活跃人士同时也指出，当地的人们外出依然十分谨慎，担心会遭到新一轮的空袭。沙米目前位于阿勒坡市东部，当地为叙利亚反对派所控制。</p>
+<p>
+俄罗斯方面在周五夜间、周六凌晨宣布，原定两天的阿勒坡停火将延长到下周二(5月10日)。美国方面也证实了这一消息。维权组织"叙利亚人权观察处"则表示，停火状态得到了交战各方的遵守。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242072/19231954" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19231954_404,00.jpg" alt="Syrien Bombardiertes Krankenhaus in Aleppo" title="本周二的一次空隙击中了阿勒坡地区的一间医院"></a>
+<p>本周二的一次空隙击中了阿勒坡地区的一间医院</p>
+</div> <p>
+<b>当地学校复课</b></p>
+<p>
+在停火之前的两个星期内，激烈的战事大约造成了300名平民身亡。当地消息称，平民遭到的袭击既来自叙利亚政府军，也来自反对派。</p>
+<p>
+穆罕默德(Abu Mohammed)是六个孩子的父亲，他居住在由反对派控制的东部市区；他说，交火地点血流成河，迫使他们不得不逃离；而在亲戚告诉他战事停歇的消息后，穆罕默德决定带着6个孩子重返阿勒坡。</p>
+<p>
+法新社的前方记者则报道，本周六，已经关闭两周的当地学校复课。一名小学教师说，除了那些外出逃难的学生，几乎所有学生都到齐了。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E7%9B%B8%E4%BF%A1%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E6%9C%89%E8%BD%AC%E6%9C%BA/a-19241215" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧委会主席相信，难民危机有"转机"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>逃亡欧洲的难民人数近来明显下降。欧盟委员会主席容克期待出现转机。他相信，从难民危机中汲取教训的时机已成熟。 (07.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E5%8B%92%E9%A2%87%E5%9F%BA%E6%9C%AC%E5%81%9C%E7%81%AB-%E9%9A%BE%E6%B0%91%E8%90%A5%E9%81%AD%E7%A9%BA%E8%A2%AD/a-19239003" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿勒颇基本停火 难民营遭空袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>饱受内战蹂躏的叙利亚本来出现一线和平曙光：停火协议已扩大到战斗激烈的北部城市阿勒颇。但本周四，离阿勒颇不远处的一所难民营却遭到空袭，造成严重伤亡。联合国已下令立即对难民营遭空袭事件展开调查。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E5%8B%92%E9%A2%87%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E5%9F%BA%E6%9C%AC%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88/a-19237214" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿勒颇停火协议基本得到遵守</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国和俄罗斯促成了战事激烈的阿勒颇省的新一轮停火协议。德国外长施泰因迈尔表示，这为重启叙利亚和平谈判创造了前提条件。 (05.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B9%B3%E9%9D%99%E6%94%BF%E6%9D%83%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E7%94%9F%E6%95%88/a-19226428" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚“平静政权”临时停火协议生效</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯和美国促成叙利亚主要战线实现停火，名为“平静政权”的局部停火协议生效。但是阿勒颇是例外，该市正面临着人道主义灾难继续加剧的危险。
+(30.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E9%81%AD%E8%BD%B0%E7%82%B8-%E6%97%A0%E5%9B%BD%E7%95%8C%E5%8C%BB%E7%94%9F%E6%AE%89%E8%81%8C/a-19223591" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒颇遭轰炸 无国界医生殉职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚的和平之路再次遭遇重挫：援助组织称，无国界医生组织在阿勒颇经营的一家医院周四遭到有针对性的轰炸。叙利亚政府则撇清所有责任。 (28.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>和谈新希望？</b></p>
+<p>
+而伊朗方面日前则透露，13名伊朗革命卫队的士兵在阿勒坡附近的战事中阵亡。伊朗法斯通讯社(Fars)援引革命卫队一名军官的消息称，此外还有21名士兵受伤。这也是伊朗革命卫队前往叙利亚支援同属什叶派的阿萨德政权以来，所蒙受的最大损失。</p>
+<p>
+德国外长施泰因迈尔周六则在接受媒体采访时表示，能够给叙利亚带来和平的，只有政治谈判；军事手段并不能解决问题。他说，目前已经有了一个各方都能够接受的谈判框架，美国、俄罗斯、土耳其、伊朗、沙特等相关方都能在该框架内进行磋商。德国外长强调，叙利亚的战火以及难民潮如果再持续五年，将是无法承受的。</p>
+<p>
+国际社会现在希望，阿勒坡地区的停火能够给目前陷入僵局的和谈带来新的动力。叙利亚战乱至今，已经整整五年，造成了27万多人丧生，还触发了数以百万计的难民潮。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjeJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：西方艺术藏家的"中国私语"</a>
 </h2>
 <p>
@@ -219,7 +305,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IjbJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚将关闭全球最大难民营</a>
 </h2>
@@ -1284,33 +1370,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IiwV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿勒颇基本停火 难民营遭空袭</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）叙利亚和平进程遭遇挫折。总部位于伦敦的"叙利亚人权观察"表示，发生在叙利亚伊德利卜省（Idlib）萨马达（Sarmada）市附近难民营的这场空袭至少造成28人死亡，其中包括至少7名儿童。萨马达靠近土耳其边界。空袭者的身份目前尚未确定。</p>
-<p>
-叙利亚中部政府控制的姆哈拉姆-弗卡尼（Muharram Fukani）发生两起自杀式炸弹袭击，导致40多人受伤。据叙利亚官方萨那通讯社报道，两名袭击者引爆了汽车炸弹和摩托车上的炸弹。目前尚没有人宣称对袭击负责。该市离恐怖组织"伊斯兰国"控制的地区不远。叙利亚人权观察"表示，"伊斯兰国"在三天激战后拿下了该市以东重要的天然气田阿尔沙伊尔（Al Schair)。阿尔沙伊尔2014年夏天曾短暂落入"伊斯兰国"之手，但叙利亚政府军后来收复了这片失地。</p>
-<p>
-<b>阿勒颇停火拉开全面停火序幕？</b></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19239003/19238756" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19238756_404,00.jpg" alt="Syrien Luftangriffe in Maaret al-Numan"></a>
-
-</div> 
-<p>
-在叙利亚战斗最为激烈的阿勒颇，本周四只发生零星交火，但许多居民出于恐惧仍不敢离开住所。"叙利亚人权观察"称，最近至少有285名平民在政府军的空袭以及反叛武装的袭击中丧生。出于抗议，叙利亚反对派曾退出日内瓦和平谈判。</p>
-<p>
-美国和叙利亚盟友俄罗斯先前就阿勒颇停火达成一致。白宫发言人伊内斯特（Josh Earnest)在华盛顿表示，"冲突的激烈和频繁程度降低，但我们仍对停火协议不断遭到触犯深感担忧。"美国国务院表示，期待俄罗斯对阿萨德政权施加影响力。</p>
-<p>
-俄罗斯方面先前表示，此举是全面停火的序幕，但俄罗斯少将伊戈里·科纳申科夫（Igor Konaschenkow）也表示，如果恐怖组织胜利阵线（Al-Nusra-Front，又译努斯拉阵线)故意反对和平，它就会不断挑衅、攻击各方。胜利阵线是基地恐怖组织在叙利亚的一个分支，同"伊斯兰国"恐怖组织一样不属于停火涉及的范围。阿萨德在写给俄罗斯总统普京的一封信中明确表示，他将继续与反叛武装斗争，直到"最后胜利"。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
