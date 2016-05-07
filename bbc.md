@@ -45,7 +45,7 @@
 </h2>
 <p>“我只能报道我能看到的东西，而我能看到的是他们希望我看的。作为一名记者，我的哲学是，有的看总比没的看强。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_david_attenborough_boat" target="bbc-mirror">90岁BBC主持人成科考船名 他还在拍3D纪录片</a>
 </h2>
