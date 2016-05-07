@@ -140,7 +140,7 @@
 </h2>
 <p>特朗普反精英的民粹主义是个大错误。好的外交政策离不开一批受过良好教育的专业人才，而民粹路线则在历史上导致决策失败。                The White House                1972年，理查德·尼克松和亨利·基辛格在白宫。                要论对东部精英的批评，没有人比理查德·M·尼克松(Richard M. Nixon)更甚，就连唐纳德·J·特朗普(Donald J. Trump)也不行。尼克松尤其把矛头对准了哈佛大学(Harvard)。“内阁里一个他们的人都不许有，你明白吗？那些哈佛杂种谁也别想进来！”他冲他的幕僚长H·R·霍尔德曼(H. R...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160505/t05hongkong/" target="nyt-mirror">古驰捍卫商标权，香港冥品店纸鞋下架</a>
 </h2>
