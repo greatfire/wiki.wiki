@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire_convoy" target="bbc-mirror">加拿大林火灾区救援车队被困</a>
+</h2>
+<p>加拿大官员称，一支由1500辆机动车组成的公路疏散人口的车队因火头封路被困。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_uk_london_mayor_reax" target="bbc-mirror">穆斯林当选市长 “伦敦选择团结摒弃恐惧”</a>
 </h2>
 <p>有人说“假如看到一名黑人或亚裔的总理，肯定要归功萨迪克·汗。”也有人警告，假如特朗普当选总统，萨迪克·汗可能会被禁入美国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_election_results" target="bbc-mirror">英国选举：苏格兰三分天下 伦敦或出穆斯林市长</a>
 </h2>
 <p>英国综合市政、地方议会和国家议会补选的“超级星期四”选举结果陆续出笼：苏民失绝对多数，英独首赢地方议席，伦敦或选出首位穆斯林市长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160506_fooc_cuba_ageing_and_leaders" target="bbc-mirror">记者来鸿：老人当政  国家能获新生？</a>
-</h2>
-<p>在古巴，年龄是个敏感问题。人口老化，领导层更老化。年过八旬的老革命仍然没有要交棒的意思，古巴如何打开历史新篇章？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
