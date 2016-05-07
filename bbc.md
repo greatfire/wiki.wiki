@@ -33,13 +33,13 @@
 </h2>
 <p>中国军队和武警部队周六（5月7日）开始全面展开停止有偿服务的试点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_nkorea_sanctions_nobel_plea" target="bbc-mirror">诺贝尔奖得主吁放松对朝鲜部分制裁</a>
 </h2>
 <p>三名诺贝尔奖得主访问平壤后，呼吁放松部分对朝制裁，以减少对医药科研负面影响。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_philippines_election" target="bbc-mirror">菲律宾大选前夜 南海问题再成焦点</a>
 </h2>
