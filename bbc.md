@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党候选人萨迪克·汗（Sadiq Khan）当选国际大都市伦敦新市长。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_london_khan" target="bbc-mirror">萨迪克·汗笃定将当选伦敦的新市长</a>
 </h2>
