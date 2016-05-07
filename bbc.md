@@ -39,7 +39,7 @@
 </h2>
 <p>加拿大公共安全部长古德尔表示，在未来24小时之内，艾伯塔省蔓延的大片森林野火面积可能会扩大一倍。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_military_services" target="bbc-mirror">中国军警展开全面停止有偿服务试点</a>
 </h2>
