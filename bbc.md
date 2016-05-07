@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_cultural_revolution_concert" target="bbc-mirror">人大会堂红歌会发酵　主办团体被指造假</a>
+</h2>
+<p>北京人大会堂近日一演唱会出现文革歌曲，惹来非议；审批机构声明，主办方作出虚假申报。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_uk_london_mayor_reax" target="bbc-mirror">穆斯林当选市长 “伦敦选择团结摒弃恐惧”</a>
 </h2>
 <p>有人说“假如看到一名黑人或亚裔的总理，肯定要归功萨迪克·汗。”也有人警告，假如特朗普当选总统，萨迪克·汗可能会被禁入美国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
 </h2>
 <p>对动车让座，舆论必须对道德说教、挟持说不，否则，侵害的不仅是代价付出者的现实利益，还会助长“弱者有理”的不良社会风气。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_election_results" target="bbc-mirror">英国选举：苏格兰三分天下 伦敦或出穆斯林市长</a>
-</h2>
-<p>英国综合市政、地方议会和国家议会补选的“超级星期四”选举结果陆续出笼：苏民失绝对多数，英独首赢地方议席，伦敦或选出首位穆斯林市长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
