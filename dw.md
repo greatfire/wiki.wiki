@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IjUG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中媒：东海中国渔船被“外轮”撞沉</a>
 </h2>
