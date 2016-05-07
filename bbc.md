@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_saudiarabia_reshuffle" target="bbc-mirror">沙特政府大改组意图减少经济对石油依赖</a>
+</h2>
+<p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire" target="bbc-mirror">加拿大森林野火面积可能会扩大一倍</a>
 </h2>
 <p>加拿大公共安全部长古德尔表示，在未来24小时之内，艾伯塔省蔓延的大片森林野火面积可能会扩大一倍。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial_dismiss" target="bbc-mirror">科隆跨年夜性侵案嫌犯因偷窃被判缓刑</a>
 </h2>
 <p>德国城市科隆的一位法官驳回针对一名涉嫌在跨年夜性侵的阿尔及利亚人的指控。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_gansu_school_muslim_ban" target="bbc-mirror">中国甘肃“坚决禁止宗教活动进校园”</a>
-</h2>
-<p>有超过一百万回族人口的中国甘肃省当局下令禁止宗教活动进校园，引发关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
