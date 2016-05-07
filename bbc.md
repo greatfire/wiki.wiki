@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党候选人萨迪克·汗（Sadiq Khan）在伦敦市长选举中已经笃定将当选伦敦新市长。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_taiwan_japan" target="bbc-mirror">马英九重申冲之鸟不是日本领土</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>德国城市科隆的一位法官驳回针对一名涉嫌在跨年夜性侵的阿尔及利亚人的指控。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_gansu_school_muslim_ban" target="bbc-mirror">中国甘肃“坚决禁止宗教活动进校园”</a>
 </h2>
