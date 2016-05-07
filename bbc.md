@@ -33,7 +33,7 @@
 </h2>
 <p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire" target="bbc-mirror">加拿大森林野火面积可能会扩大一倍</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>联合国特使称，伊拉克各地已经发现五十余处所谓伊斯兰国处决异己的乱葬坑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_atopodentatus" target="bbc-mirror">云南化石揭示新种史前“怪异”爬行动物</a>
 </h2>
