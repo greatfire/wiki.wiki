@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjUm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦迎来首位穆斯林市长</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）世界各地政界人士纷纷向伦敦历史上首位穆斯林市长-萨迪克·汗（Sadiq Khan）致贺。还在最后一批选票尚未计算前，巴黎和纽约的市长、法国总理便已向他表达了祝贺之意。英国工党主席科尔宾 （Jeremy Corbyn）也已在计票结果正式出炉前推文向这位45岁的巴基斯坦裔政治家的胜利表达了祝贺："我已急不可耐，期待着和你一道，创造一个对所有人都更为公正的伦敦"。初步计票结果已显示，萨迪克·汗领先于排名第二的来自保守派阵营的竞争对手戈尔德史密斯（Zac Goldsmith）10个百分点。至周五深夜，最终计票证实了萨迪克·汗的胜利。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241128/19240820" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19240820_404,00.jpg" alt="London Bürgermeister Wahl Kandidat Sadiq Khan" title="萨迪克·汗赞同英国留在欧盟内"></a>
+<p>萨迪克·汗赞同英国留在欧盟内</p>
+</div> <p>
+<b>伦敦人看好萨迪克·汗</b></p>
+<p>
+伦敦现任市长是约翰逊（Boris Johnson），他被认为有意问鼎下届首相宝座。蝉联一届后，广受欢迎约翰森不在竞选再度连任。萨迪克·汗以明显的领先地位出发投入选战。随着他的成功，中断8年后，英国工党再度得以掌控首都。</p>
+<p>
+萨迪克·汗是巴基斯坦移民后代，有7个兄弟姐妹，在伦敦南部的一个福利房里长大。他父亲是计程车司机，母亲是裁缝。心存大志的萨的克·汗学习法律，以后成为维权律师。2005年，伦敦市民以直选方式将他选举成为住区议员。他曾在前布朗内阁中人交通大臣。当时，在白金汉宫举行的内阁成员枢密院就职宣誓中，他不是对着《圣经》而是对着《古兰经》发誓。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241128/19239695" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19239695_404,00.jpg" alt="Großbritannien Sadiq Khan & Zac Goldsmith in Sikh Tempel" title="萨迪克·汗和竞争对手戈尔德史密斯选战中访问伦敦一锡克庙（2016.4.10）"></a>
+<p>萨迪克·汗和竞争对手戈尔德史密斯选战中访问伦敦一锡克庙（2016.4.10）</p>
+</div> <p>
+<b>对工党领袖科尔宾的民意测试</b></p>
+<p>
+周四的地方选举不只限于伦敦，而是涵盖英国全境。除地方议会外，还选举市长。一般认为，此次地方选举也是对新任工党主席科尔宾的一次民意测试。科尔宾去年晚夏方被选举为党主席。计票结果显示，工党的选民得票率低于2011年和2012年，损失了20多个席位，但少于预计。科尔宾就此表示，工党未被打败，在很多地方或得了支持。现任保守派首相卡梅伦则表示，媒体所称的"超级周四"显示出，工党已"完全失去"了同选民之间的联系。</p>
+<p>
+<strong>民族主义者在多地得势</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241128/19231075" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19231075_404,00.jpg" alt="Großbritannien Boris Johnson Politiker" title="保守派籍的约翰逊市长蝉联一届后退下"></a>
+<p>保守派籍的约翰逊市长蝉联一届后退下</p>
+</div>
+<p>在威尔士，工党再度成为最大政治势力。不过，敌视欧盟的英国独立党获得多个议席，从而得以首次进入议会。该党领袖法拉奇（Nigel Farage）称这是一个"突破"。在苏格兰，工党损失惨重。保守党超过工党，成为仅次于左翼苏格兰民族党（SNP）的议会第二大政党。苏格兰民族党此次是接连第３次成为议会第一大党。该党主席斯特金（Nicola Sturgeon）就此表示，该党创造了历史。</p>
+<p>
+今年３月，苏格兰民族党宣布，将在６月２３日的英国退出欧盟的全民共投后，在苏格兰再度举行退出英国的全民共投，并为苏格兰留在欧盟内造势。</p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjUG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中媒：东海中国渔船被“外轮”撞沉</a>
 </h2>
 <p>
@@ -1002,38 +1050,6 @@ rechts
 <p>
 文木 / 叶宣（美联社，法新社，德新社）</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IiTe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿勒颇停火协议基本得到遵守</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国和俄罗斯斡旋下达成的阿勒颇停火协议在生效近一天后基本得到遵守。据法新社的消息，许多阿勒颇居民在周四当天出门购买食物，记者看到，许多蔬菜和水果摊店均已开张。叙利亚人权观察机构报道，协议生效后至少没有再出现空袭阿勒颇的现象，不过在该城西部，停火协定生效后的几分钟里，有一名平民被打死，火力来自反叛组织方。</p>
-<p>
-周三（5月4日），美国与俄罗斯已同意将叙利亚停火协议的范围扩大到阿勒颇（Aleppo）省，并加强对新协议执行的监督。</p>
-<p>
-美国务院表示，现在重要的是，俄罗斯要加大对叙利亚总统阿萨德的压力，说服其遵守新的协议，而华盛顿则将对叙利亚反对派武装进行说服工作。</p>
-<p>
-阿勒颇曾是叙利亚重要的经济中心，也内战中争夺最激烈的战场之一。尽管今年2月就有一份停火协议开始生效，但这里的战斗未曾间断。据人权组织称，上周以来阿勒颇市有280名平民在战火中丧生。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19237214/19231955" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19231955_404,00.jpg" alt="Syrien Bombardiertes Krankenhaus in Aleppo Tariq al-Bab" title="一家遭到轰炸的医院"></a>
-<p>一家遭到轰炸的医院</p>
-</div> <p>
-上周，在美国和俄罗斯的敦促下，叙利亚两大战线就名为"平静政权"的局部停火协议达成一致，包括大马士革东部的东乌塔地区和拉塔基亚地区，但不包括阿勒颇市。据来自叙利亚安全部门的消息，美国也曾要求阿勒颇实现停火，但是遭到莫斯科的反对。一名美国代表也表示，对于这个城市的停火问题各方未能达成一致。</p>
-<p>
-出于对过去数周暴力冲突升级的抗议，叙利亚反对派退出了在日内瓦举行的和平会谈。反对派温和力量代表希贾卜（Riad Hidschab）周三在柏林参加一个叙利亚问题会议时还表示，对日内瓦和谈在近期能够继续不抱大的希望。他拒绝组建民族统一政府，指出实现和平的前提条件之一是阿萨德下台。</p>
-<p>
-美国国务院发言人托纳（Mark Toner）表示，停火当地时间凌晨开始生效后，阿勒颇市的武装交战行动有所减少，但并未完全停止。</p>
-<p>
-他说："我们的目标始终，今后也仍然是在叙利亚全国范围实现统一的停火，而不是一系列地区性的停火。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
