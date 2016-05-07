@@ -21,7 +21,7 @@
 </h2>
 <p>墨西哥将再度被捕的大毒枭“矮子”古兹曼转押到距离美国边境不远的监狱。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_uk_naked_gardening_day" target="bbc-mirror">英国园艺工作者举办裸体园艺日活动</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire" target="bbc-mirror">加拿大森林野火面积可能会扩大一倍</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>出土化石显示，生活在2.42亿年前的一种鳄鱼大小物种是最早已知素食海洋爬行动物。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire_convoy" target="bbc-mirror">加拿大林火灾区救援车队被困</a>
 </h2>
