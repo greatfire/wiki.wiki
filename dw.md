@@ -17,6 +17,210 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjeJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：西方艺术藏家的"中国私语"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）七十年代末，乌力·希克（Uli Sigg）在中国建立了首家中外合资企业。他也曾是瑞士驻中国大使，与中国有着几十年的渊源。他举办的"中国私语"（Chinese Whispers）当代艺术联展目前在瑞士伯尔尼两大美术馆内展出。</p>
+<p>
+接受《明镜在线》记者Maximilian Kalkhof采访时，他谈到了习近平上台后现代艺术家的创作变化："艺术家们更小心了，赞助商和展馆也都变得更为保守。影射政治的作品要少于十年或二十年前。当时艺术曾具有很高的政治思想内容。随着时间的推移，中国也出现了后现代主义和后后现代主义的艺术作品。政治只是许多主题中的一个。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19241719/19241756" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19241756_404,00.jpg" alt="Schweiz Kunstmuseum Bern Künstler Ai WeiWei" title="乌力·希克与艾未未（资料图片）"></a>
+<p>乌力·希克与艾未未（资料图片）</p>
+</div>
+<p>在中国的艺术圈，乌力·希克无疑是一位名人。他曾将自己收藏的约1500幅作品赠与了将在2019年投入运营的香港视觉文化博物馆"M+"。他也善于发掘、扶植年轻的艺术家。</p>
+<p>
+题目为"乌力·希克：中国人把我当成明星"（ Uli Sigg: "In China behandeln sie mich wie einen Popstar"）的文章也提到了艾未未。文章作者向乌力·希克问到："您被认为是艾未未的发掘人。他在德国十分受到欢迎，不过，自从他在柏林生活以来，对他的批评也越来越多。这是为什么呢？" 乌力·希克答道："他在中国的时候，非常大胆地积极寻求人权，这也使他成了媒体争相报道的对象。他来到德国的时候，媒体显然期待着他会在继续下去。他们有着这样的愿望。但是艾未未却转向了其他主题，这绝对无可厚非。"</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col2 right">
+<div class="imgTeaserM slideshow noDim" data-title="“现在将来时” – 波恩中国当代青年艺术展" data-id="18684203" data-date="20150901" data-datetime="201509010751">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679136_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="张哲溢：蔬瓜集 之 夏瓜图">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>张哲溢：蔬瓜集 之 夏瓜图</h2>
+<p>作品看似从古画里滑落地面的西瓜碎片，近看却是现代玩具拼接成传统农耕时代的有机果实。挂在墙上的画作只剩下题跋和落款，作者写的五言绝句用古人的情怀描述了这一当下的装置作品。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679145_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="史国威：门">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>史国威：门</h2>
+<p>艺术家在作品自述里写道：“门”暗示着自由也蕴含着保护。在动物园里这扇门限制了自由，同时也提供安全，隔开光线。表面上这件作品是对动物的思考，而它也暗示出人类社会的各种内在结构。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679143_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="卢征远：慢性 No.4">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>卢征远：慢性 No.4</h2>
+<p>中央美术学院赵力教授认为，卢征远的创作有意识地模糊各自领域的边界、将其“混为一谈”，以此结构出种种的“创作奇观”。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679141_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="郑菁：半真体">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>郑菁：半真体</h2>
+<p>作者希望作品能促使大家来思考他们所认为习惯性的东西，或者仅仅是几分钟的停留也好。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679175_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="蒙志刚：惹尘埃系列之 晾翅">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>蒙志刚：惹尘埃系列之 晾翅</h2>
+<p>“尘埃”在超然的文化语境里寓意深长，隐含“有为”与“无为”的辩证关系。图像有图像的逻辑，有时艺术更像寓言，一言难尽。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679170_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="王恩来：浪潮">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>王恩来：浪潮</h2>
+<p>王恩来：“我的兴趣是发现确定的物质材料之中不确定的新的可能性，从而使这些现成品脱离其原本的功能语境，生发出新的关系。”
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679168_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="王敏：斗">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>王敏：斗</h2>
+<p>小人物们在戏剧化和被规划的棋局中静谧的求生存，外面世界翻滚着，算计和中庸握手言和，控制需要温顺来帮衬。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679167_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="迟群：两条斜线">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>迟群：两条斜线</h2>
+<p>在中央美术学院赵力教授看来，画面上的“线条”不仅是“理性的秩序”的化身，同时更是敏感的、跳跃的情感的印痕。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679164_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="唐晖：奈良鹿 No.10">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>唐晖：奈良鹿 No.10</h2>
+<p>中央美术学院院长范迪安评价，在唐晖的观念中，任何存在的东西都是真实的，在伟大的和平凡的事物之间，在历史的和现实的存在之间，只有形态的差异而没有性质的区别。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679162_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="周杰：'-∞• No.2">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
+<h2>周杰：'-∞• No.2</h2>
+<p>四川美术学院张奇开教授认为，周杰作品中那种捉摸不定又清晰可辨，既犹豫未决又明确无误的态度正好阐明的是一位青年艺术家复杂而执著的探寻精神。
+</p>
+<p class="author">
+作者: 杨光
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>石荷州的"中国情"</p>
+<p>
+《世界报》则关注到石荷州州长带领经济代表团的中国之行。 "尽管中国经济现在处于放缓期，对我们的中型企业来说，中国依旧是继丹麦后我们最重要的增长引擎。"文章开头援引了石荷州州经济部长莱茵哈德·迈耶（Reinhard Meyer）的讲话。该州州长阿尔比希（Torsten Albig）、迈耶还有大约40个来自经济、科技和政治领域的代表前往亚洲。</p>
+<p>
+标题为"石荷州依旧看好中国"（Schleswig-Holstein setzt weiter auf China）的文章介绍，为期一周的行程中，他们将访问中国和日本："中国之行，他们将与中方签署合作协定，拜访阿里巴巴，并且将与对方就环保、再生能源、食品技术展开会谈。" 迈耶认为："中国在许多领域都很不错，但是依旧依靠海外的专业技术知识，这正是我们能够提供的。"</p>
+<p>
+此行之中，代表们还将前往友好伙伴省份浙江参加石荷州商务中心成立二十周年纪念活动。对这家机构的负责人博舍（Bernd Bösche）来说，这是一个成功的合作典范："中心现在已经发展成为一个拥有13个员工的机构，帮助逾200家企业在中国市场立足。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjbJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚将关闭全球最大难民营</a>
 </h2>
 <p>
@@ -1107,53 +1311,6 @@ rechts
 美国和叙利亚盟友俄罗斯先前就阿勒颇停火达成一致。白宫发言人伊内斯特（Josh Earnest)在华盛顿表示，"冲突的激烈和频繁程度降低，但我们仍对停火协议不断遭到触犯深感担忧。"美国国务院表示，期待俄罗斯对阿萨德政权施加影响力。</p>
 <p>
 俄罗斯方面先前表示，此举是全面停火的序幕，但俄罗斯少将伊戈里·科纳申科夫（Igor Konaschenkow）也表示，如果恐怖组织胜利阵线（Al-Nusra-Front，又译努斯拉阵线)故意反对和平，它就会不断挑衅、攻击各方。胜利阵线是基地恐怖组织在叙利亚的一个分支，同"伊斯兰国"恐怖组织一样不属于停火涉及的范围。阿萨德在写给俄罗斯总统普京的一封信中明确表示，他将继续与反叛武装斗争，直到"最后胜利"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iiwe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩秀权力？中方缺席朝鲜党代会</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）朝鲜最高领导人金正恩预计会在周五（5月6日）的朝鲜劳动党全国党代会上发表讲话。除此之外，没有多少人知道时隔近40年此次盛大会议的内容是什么。而这也恰巧符合朝鲜领导人对信息控制的喜好。</p>
-<p>
-观察家表示，尽管如此，金正恩召开此次党代会是为巩固其作为国家无可争议和执政党合法领导人的统治地位。</p>
-<p>
-上一次党代会的召开要追溯到金正恩的父亲金日成政权时期的1980年。理论上朝鲜劳动党应每五年举行一次党代会。</p>
-<p>
-此次会议发生在朝鲜半岛局势升温之际，今年1月朝鲜进行第四次核试验，又在不久后进行远程导弹试射。</p>
-<p>
-<strong>中方的缺席</strong></p>
-<p>
-环球时报透露，朝鲜方面未邀请中方人士参加朝鲜最高领导人金正恩的会议。</p>
-<p>
-东北亚研究所所长笪志刚对环球时报表示，“朝鲜希望保持自己的独立姿态。”“它无法决定到底邀请谁，因为这涉及到许多方面的利益。”</p>
-<p>
-1980年举行的党代会上，当时来自118个国家的177个代表团访朝参加大会，包括时任中共中央副主席李先念等多位重要外宾。<br><br>
-环球时报的一篇社论曾指出，北京与朝鲜的关系是复杂的。北京“坚决反对朝鲜核试与核开发”。“国际社会频频向朝鲜发出指责，但中国并不是其中之一。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19239012/19031818" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031818_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete"></a>
-
-</div> <p>
-<b>极大的热情</b></p>
-<p>
-最近朝鲜全国各地为迎接党代会举行各种政治、文化活动。各主要街道都悬挂国旗和党旗。劳动党成员积极参与筹划和准备工作。</p>
-<p>
-有横幅标语上写着："伟大的金日成与金正日同志永远与我们同在"。另据韩媒"每日朝鲜"介绍，朝鲜当局还将5月4日到8日定为休息日，要求朝鲜人收听收看党代会报道。</p>
-<p>
-朝鲜一所大学的学生柳金松（音译）告诉美联社记者，"我们自愿参与这一大型活动，以表明我们的人民都在支持我们尊敬的元帅。"</p>
-<p>
-国际社会将密切关注此次会议上有关朝鲜政策变化或人事更迭的宣布或承诺。</p>
-<p>
-柏林自由大学的朝鲜问题专家巴尔巴赫（Eric Ballbach）告诉德国之声，"此次党代会上，是否会获得政策改革上的具体成果，或做出党的路线方针的决定还有待观察。"</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
