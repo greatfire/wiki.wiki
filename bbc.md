@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_philippines_election" target="bbc-mirror">菲律宾大选前夜 南海问题再成焦点</a>
+</h2>
+<p>菲律宾大选周一投票，各竞选人周末在马尼拉展开最后造势活动，南海争议仍是一大焦点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_un_iraq_isis_graves" target="bbc-mirror">联合国：伊拉克发现逾五十处IS乱葬坑</a>
 </h2>
 <p>联合国特使称，伊拉克各地已经发现五十余处所谓伊斯兰国处决异己的乱葬坑。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>有人说“假如看到一名黑人或亚裔的总理，肯定要归功萨迪克·汗。”也有人警告，假如特朗普当选总统，萨迪克·汗可能会被禁入美国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_foreign_media_in_pyongyang" target="bbc-mirror">平壤一周：外媒眼中的朝鲜2016</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_trump_backs_brexit" target="bbc-mirror">欧盟公投：特朗普支持英国退出欧盟</a>
 </h2>
 <p>美国共和党总统候选人特朗普（也称：川普）说，如果英国退出欧盟将会“更好”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_vid_nkorea_congress" target="bbc-mirror">视频：朝鲜召开数十年来首次政治会议</a>
-</h2>
-<p>朝鲜召开数十年来最重要的政治会议，被外界认为是最高领导人金正恩确立其地位和方针政策的一次象征性事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
