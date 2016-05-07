@@ -51,7 +51,7 @@
 </h2>
 <p>英国广播公司著名自然科学节目主持人大卫·艾登堡爵士年届90之际，英国一艘新的极地科学考察船以他的名字命名。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_oulook_us_election_trump" target="bbc-mirror">国际纵横: 特朗普真能当总统吗？</a>
 </h2>
