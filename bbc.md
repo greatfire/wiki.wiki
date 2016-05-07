@@ -27,7 +27,7 @@
 </h2>
 <p>台湾总统马英九在接见到访的日本首相安倍晋三的弟弟岸信夫时，重申日本不能宣称冲之鸟是大陆架延伸的礁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_kim_jungun_party_congress" target="bbc-mirror">朝鲜召开党代表大会  中国未受邀请</a>
 </h2>
