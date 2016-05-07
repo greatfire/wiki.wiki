@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
+</h2>
+<p>墨西哥将再度被捕的大毒枭“矮子”古兹曼转押到距离美国边境不远的监狱。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_uk_naked_gardening_day" target="bbc-mirror">英国园艺工作者举办裸体园艺日活动</a>
 </h2>
 <p>英国一些园艺工作者在皇家园艺学会的展览上举办了世界裸体园艺日的活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_kim_jungun_party_congress" target="bbc-mirror">朝鲜召开党代表大会  中国未受邀请</a>
 </h2>
 <p>朝鲜第七次劳动党代表大会星期五（5月6日）在首都平壤举行，朝鲜未邀请中国方面的人士参加此次大会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_china_semicounductor_business" target="bbc-mirror">观察：中国的半导体野心与台湾的困境</a>
-</h2>
-<p>近年来，中国政府计划性增进本土半导体产业的竞争力，主要是因为该产业具有国家安全的重要性。在中国决策官员的眼中，一个强大的本土半导体产业不只是国家经济发展的支柱，更有助于国防实力的精进。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
