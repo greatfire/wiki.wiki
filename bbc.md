@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_atopodentatus" target="bbc-mirror">云南化石揭示新种史前“怪异”爬行动物</a>
+</h2>
+<p>出土化石显示，生活在2.42亿年前的一种鳄鱼大小物种是最早已知素食海洋爬行动物。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire_convoy" target="bbc-mirror">加拿大林火灾区救援车队被困</a>
 </h2>
 <p>加拿大官员称，一支由1500辆机动车组成的公路疏散人口的车队因火头封路被困。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_north_korea_kyj" target="bbc-mirror">金正恩妹妹金与正或将出任劳动党要职</a>
 </h2>
 <p>朝鲜劳动党36年来首次召开代表大会之际，观察家说该国领导人金正恩的妹妹金与正有望在核心领导层出任重要职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160506_coc_china_speed_train_seat" target="bbc-mirror">大家谈中国：动车上给人让座是美德  不让也是权利</a>
-</h2>
-<p>对动车让座，舆论必须对道德说教、挟持说不，否则，侵害的不仅是代价付出者的现实利益，还会助长“弱者有理”的不良社会风气。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
