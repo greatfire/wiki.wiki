@@ -27,7 +27,7 @@
 </h2>
 <p>“我只能报道我能看到的东西，而我能看到的是他们希望我看的。作为一名记者，我的哲学是，有的看总比没的看强。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160506_profile_sadiqkhan" target="bbc-mirror">新闻人物：伦敦新市长萨迪克·汗</a>
 </h2>
