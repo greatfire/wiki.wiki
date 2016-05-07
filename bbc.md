@@ -51,7 +51,7 @@
 </h2>
 <p>有人说“假如看到一名黑人或亚裔的总理，肯定要归功萨迪克·汗。”也有人警告，假如特朗普当选总统，萨迪克·汗可能会被禁入美国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_foreign_media_in_pyongyang" target="bbc-mirror">平壤一周：外媒眼中的朝鲜2016</a>
 </h2>
