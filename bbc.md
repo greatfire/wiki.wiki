@@ -21,13 +21,13 @@
 </h2>
 <p>加拿大官员称，一支由1500辆机动车组成的公路疏散人口的车队因火头封路被困。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_cultural_revolution_concert" target="bbc-mirror">人大会堂红歌会发酵　主办团体被指造假</a>
 </h2>
 <p>北京人大会堂近日一演唱会出现文革歌曲，惹来非议；审批机构声明，主办方作出虚假申报。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_uk_london_mayor_reax" target="bbc-mirror">穆斯林当选市长 “伦敦选择团结摒弃恐惧”</a>
 </h2>
