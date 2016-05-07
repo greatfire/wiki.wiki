@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_military_services" target="bbc-mirror">中国军警展开全面停止有偿服务试点</a>
+</h2>
+<p>中国军队和武警部队周六（5月7日）开始全面展开停止有偿服务的试点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_nkorea_sanctions_nobel_plea" target="bbc-mirror">诺贝尔奖得主吁放松对朝鲜部分制裁</a>
+</h2>
+<p>三名诺贝尔奖得主访问平壤后，呼吁放松部分对朝制裁，以减少对医药科研负面影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_philippines_election" target="bbc-mirror">菲律宾大选前夜 南海问题再成焦点</a>
 </h2>
 <p>菲律宾大选周一投票，各竞选人周末在马尼拉展开最后造势活动，南海争议仍是一大焦点。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial" target="bbc-mirror">德国：科隆跨年夜性侵案首次开庭</a>
 </h2>
 <p>德国城市科隆2015/16新年跨年夜大规模性侵事件犯罪嫌疑人周五（5月6日）首次开庭受审。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160506_press_china_debt_alibaba_burberry" target="bbc-mirror">英媒：中国债务危楼 阿里利润井喷</a>
-</h2>
-<p>英媒5月6日有关中国的主要内容包括中国债务危机行将崩塌，阿里巴巴利润激增。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_trump_backs_brexit" target="bbc-mirror">欧盟公投：特朗普支持英国退出欧盟</a>
-</h2>
-<p>美国共和党总统候选人特朗普（也称：川普）说，如果英国退出欧盟将会“更好”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
