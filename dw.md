@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjbJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚将关闭全球最大难民营</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)据肯尼亚《标准报》报道，该国政府已经终止了国家难民局的运作，现在正在制订一份难民营关闭方案，从而能够尽快关闭位于该国北部的两座难民营。</p>
+<p>
+近年来，肯尼亚已经陆续接纳了约60万难民，其中大多来自索马里等周边战乱国家。肯尼亚内政部国务秘书基比楚(Karanja Kibicho)表示，肯尼亚为整个地区乃至国际社会承担了沉重的经济以及安全负担。他表示，政府现在决定不再接纳难民，是出于国内安全之考量。肯尼亚当局担心，恐怖组织索马里青年党的成员混迹在入境难民中，策划在肯尼亚境内发动恐怖袭击。</p>
+<p>
+根据联合国的统计，在卡库马以及达达布两座难民营中，仅索马里难民就有38万之多。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241533/15972414" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15972414_401,00.jpg" alt="Kenia Kakuma Flüchtlingslager" title="卡库马难民营中，苏丹难民占多数"></a>
+<p>卡库马难民营中，苏丹难民占多数</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%A0%A1%E5%9B%AD%E5%B1%A0%E6%9D%80%E8%AD%A6%E6%96%B9%E8%A2%AB%E6%8C%87%E5%A4%B1%E8%81%8C/a-18362469" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚校园屠杀：警方被指失职 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>肯尼亚加里萨大学的屠杀持续了约16个小时，近150人遇难。在世界对恐怖行径进行谴责后，当地安保人员的救援不力也遭严厉批评。 (05.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E4%B8%A5%E6%89%93%E6%81%90%E6%80%96%E5%88%86%E5%AD%90-%E5%85%A8%E5%9B%BD%E5%93%80%E6%82%BC3%E5%A4%A9/a-18361306" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚：严打恐怖分子 全国哀悼3天 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>加里萨大学校园屠杀事件震惊了肯尼亚和世界。肯尼亚总统肯雅塔发誓要严惩对袭击负责的“青年党”（Al-Shabab），而该索马里极端武装组织宣布将进行更多袭击行动。 (04.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A2%AD%E5%87%BB%E4%B9%8B%E5%90%8E-%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%B0%86%E7%BB%A7%E7%BB%AD%E5%8F%8D%E6%81%90/a-18360766" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">袭击之后 肯尼亚将继续反恐</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四，肯尼亚遭到了“索马里青年党”恐怖分子的袭击，将近150人丧生。现在，肯尼亚方面表示，将继续坚定不移地实行反恐策略。 (03.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%A0%A1%E5%9B%AD%E5%A4%A7%E5%B1%A0%E6%9D%80-%E4%BC%A4%E4%BA%A1%E6%83%A8%E9%87%8D/a-18357749" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚校园大屠杀 伤亡惨重</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四，伊斯兰武装分子袭击了肯尼亚东北部的一所大学，进行了疯狂的大屠杀。据肯尼亚内政部消息，这场袭击已造成至少147人丧生。
+(02.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+自从肯尼亚军队参与非洲联盟打击索马里境内极端分子的军事行动以来，"索马里青年党"就日益将矛头指向肯尼亚。2015年4月，极端伊斯兰恐怖分子对肯尼亚的大学城加里萨发动了袭击，造成了150多人身亡。袭击发生后，肯尼亚政府就宣布将在3个月内关闭达达布以及卡库马难民营。不过，在与联合国方面进行协商后，肯尼亚当局暂时搁置了关闭难民营的计划。</p>
+<p>
+<b>人权组织抨击</b></p>
+<p>
+"人权观察"组织强烈批评了肯尼亚政府关闭难民营的决定。该组织还指责肯尼亚军警虐待索马里难民。"人权观察"难民事务专家弗雷里克(Bill Frelick)指出："肯尼亚不能就这样对寻求帮助的人撒手不管"。"大赦国际"则担心，这些被遣散的难民将会被迫返回他们自己的国家，从而导致其人身安全受到威胁。"医生无国界"表示，被遣返的难民很可能无法获得医疗卫生服务，这会导致人道主义灾难。</p>
+<p>
+目前，肯尼亚政府并没有透露难民营关闭后，数十万难民的具体去处。而在北方邻国索马里境内，持续了20多年的内战依旧没有停歇，大片区域处于恐怖组织"索马里青年军"的控制之下。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IjXG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谜一样的朝鲜“七大”</a>
 </h2>
 <p>
@@ -1058,44 +1131,6 @@ rechts
 <p>
 1980年举行的党代会上，当时来自118个国家的177个代表团访朝参加大会，包括时任中共中央副主席李先念等多位重要外宾。<br><br>
 环球时报的一篇社论曾指出，北京与朝鲜的关系是复杂的。北京“坚决反对朝鲜核试与核开发”。“国际社会频频向朝鲜发出指责，但中国并不是其中之一。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19239012/19031818" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031818_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete"></a>
-
-</div> <p>
-<b>极大的热情</b></p>
-<p>
-最近朝鲜全国各地为迎接党代会举行各种政治、文化活动。各主要街道都悬挂国旗和党旗。劳动党成员积极参与筹划和准备工作。</p>
-<p>
-有横幅标语上写着："伟大的金日成与金正日同志永远与我们同在"。另据韩媒"每日朝鲜"介绍，朝鲜当局还将5月4日到8日定为休息日，要求朝鲜人收听收看党代会报道。</p>
-<p>
-朝鲜一所大学的学生柳金松（音译）告诉美联社记者，"我们自愿参与这一大型活动，以表明我们的人民都在支持我们尊敬的元帅。"</p>
-<p>
-国际社会将密切关注此次会议上有关朝鲜政策变化或人事更迭的宣布或承诺。</p>
-<p>
-柏林自由大学的朝鲜问题专家巴尔巴赫（Eric Ballbach）告诉德国之声，"此次党代会上，是否会获得政策改革上的具体成果，或做出党的路线方针的决定还有待观察。"</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iiwe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜党代会今召开 金正恩秀实力秀权力？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）朝鲜最高领导人金正恩预计会在周五（5月6日）的朝鲜劳动党全国党代会上发表讲话。除此之外，没有多少人知道时隔近40年此次盛大会议的内容是什么。而这也恰巧符合朝鲜领导人对信息控制的喜好。</p>
-<p>
-观察家表示，尽管如此，金正恩召开此次党代会是为巩固其作为国家无可争议和执政党合法领导人的统治地位。</p>
-<p>
-上一次党代会的召开要追溯到金正恩的父亲金日成政权时期的1980年。理论上朝鲜劳动党应每五年举行一次党代会。</p>
-<p>
-此次会议发生在朝鲜半岛局势升温之际，今年1月朝鲜进行第四次核试验，又在不久后进行远程导弹试射。</p>
 
 <div class="picBox	full
 
