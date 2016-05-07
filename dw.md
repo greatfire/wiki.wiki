@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IjWB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会主席相信，难民危机有"转机"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟委员会主席容克对丰克传媒集团（Funke-Mediengruppe）属下多家报纸表示，欧盟与土耳其政府之间的协议起了作用，难民数量明显下降。他称，他看到了"转折点"　：欧-土双边协议生效后，仅头三个星期，难民人数就减少了８０％。他同时指出，只有当难民数量长期保持低水平时，才能"彻底解除警报"。不过，他强调，与土耳其的协议给欧盟提供了活动空间，在中期内建起一个更为公平、高效的政治庇护体系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241215/19000372" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19000372_404,00.jpg" alt="Flüchtlinge Slowenien" title="容克称，界墙再高也不能阻挡决心进入欧洲的难民"></a>
+<p>容克称，界墙再高也不能阻挡决心进入欧洲的难民</p>
+</div> <p>
+<b>警告设置界墙</b></p>
+<p>
+容克对在马其顿-希腊交界线上设置隔离栅栏提出严厉批评。他表示，他不同意某些人的观点，根据这一观点，这个隔离栅栏，或在整个欧洲建造隔离栅栏能有助于长期解决难民危机。他指出，栅栏或许能阻止难民继续往前，但再高的栅栏或界墙都无法阻挡因躲避家乡的战争和暴力而决心前往欧洲的人们。</p>
+<p>
+容克警告奥地利，为阻挡移民而在与意大利交界的布伦纳山口（Brenner-Pass）实施边检。他称，那将是一个"政治灾难"。他指出，无论从哪种角度看，布伦纳山口都是连接南、北欧洲的一大交通枢纽。他强调指出，所有在这一交通枢纽发生的受阻现象都不仅会带来巨大经济后果，也将，而且首先将导致严重政治后果。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241215/19181223" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19181223_404,00.jpg" alt="Österreich Brenner Grenzübergang" title="奥—意布伦纳山口过境点"></a>
+<p>奥—意布伦纳山口过境点</p>
+</div> <p>
+经艰难谈判，欧盟和土耳其与今年３月达成有关难民问题的协议。根据该协议，土耳其接回所有非法进入希腊岛屿的移民；作为交换，欧盟以一比一的方式，从土耳其收容叙利亚难民。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ihkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汉学家回忆文革中的北大</a>
 </h2>
 <p>
@@ -1033,35 +1066,6 @@ rechts
 库尼亚否认对他的指控。但巴西联邦总检察长雅诺特（Rodrigo Janot）还指责库尼亚滥用议会权力，阻碍司法调查。</p>
 <p>
 <em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iis5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：英国退出欧盟将"人气大减"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本首相安倍周四（5月5日）表示，希望英国留在欧盟。他说，如果英国不再欧盟内，"日本投资者会减少对英国的兴趣。"许多日本企业都将英国视为欧洲的大门。</p>
-<p>
-下月23日，英国将举行公投决定是否退出欧盟。4月末，美国总统奥巴马在访问英国时也曾公开表示反对英国退欧。</p>
-<p>
-安倍拜访伦敦的同一天，伦敦举行市长选举。候选人大热门之一是工党议员萨迪克·汗（Sadiq Khan）。他的父亲来自巴基斯坦，是一名公交车司机。如果萨迪克·汗当选，将成为伦敦历史上第一位穆斯林市长。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19238729/19237659" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19237659_404,00.jpg" alt="London Wahl des Bürgermeisters" title="伦敦周四举行市长选举"></a>
-<p>伦敦周四举行市长选举</p>
-</div>
-<p>他的竞争对手、保守党候选人是古德史密斯(Zac Goldsmith)，与45岁的萨迪克·汗不同，他出身于一个富裕的家庭。</p>
-<p>
-除了伦敦市长选举之外，周四举行的苏格兰、威尔士和北爱尔兰地方议会选举也引人关注。尤其是苏格兰地方议会选举，上次选举中，苏格兰国家党(SNP)获得129席位中的69个席位，这次选举该党派希望能够进一步扩大优势。苏格兰国家党支持苏格兰独立。如果英国退出欧盟，苏格兰国家党计划再次谋求苏格兰独立。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-文木 / 叶宣（美联社，法新社，德新社）</p>
 
 </p>
 <p>
