@@ -21,7 +21,7 @@
 </h2>
 <p>墨西哥将再度被捕的大毒枭“矮子”古兹曼转押到距离美国边境不远的监狱。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_uk_naked_gardening_day" target="bbc-mirror">英国园艺工作者举办裸体园艺日活动</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>加拿大公共安全部长古德尔表示，在未来24小时之内，艾伯塔省蔓延的大片森林野火面积可能会扩大一倍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_military_services" target="bbc-mirror">中国军警展开全面停止有偿服务试点</a>
 </h2>
