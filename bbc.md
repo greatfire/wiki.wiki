@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_uk_london_mayor_reax" target="bbc-mirror">穆斯林当选市长 “伦敦选择团结摒弃恐惧”</a>
+</h2>
+<p>有人说“假如看到一名黑人或亚裔的总理，肯定要归功萨迪克·汗。”也有人警告，假如特朗普当选总统，萨迪克·汗可能会被禁入美国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160506_profile_sadiqkhan" target="bbc-mirror">新闻人物：伦敦新市长萨迪克·汗</a>
 </h2>
 <p>英国工党候选人萨迪克·汗（Sadiq Khan）当选国际大都市伦敦新市长。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>台湾总统马英九在接见到访的日本首相安倍晋三的弟弟岸信夫时，重申日本不能宣称冲之鸟是大陆架延伸的礁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_kim_jungun_party_congress" target="bbc-mirror">朝鲜召开党代表大会  中国未受邀请</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_n-korea_political_event" target="bbc-mirror">朝鲜召开36年来首次劳动党代表大会</a>
 </h2>
 <p>朝鲜劳动党第七次党代表大会是该国数十年来最重要的政治会议，被外界认为是金正恩体制确立的一次象征性事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称工作人员因打人被停职 但否认索贿</a>
-</h2>
-<p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
