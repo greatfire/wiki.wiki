@@ -132,7 +132,7 @@
 </h2>
 <p>//@天山刀郎: 若不彻底反思文革，以后还会有人为文革招魂。//@胥荣东主任医师: [圍觀]//@邓相超<br><br>RE: 静待严查结果。<br><img src="http://ww1.sinaimg.cn/large/ad37d1f9gw1f3my1rk0e1j20j60y3wno.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
