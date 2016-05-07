@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_london_khan" target="bbc-mirror">英国工党候选人当选伦敦首位穆斯林市长</a>
+</h2>
+<p>英国工党候选人萨迪克·汗（Sadiq Khan）在伦敦市长选举中击败保守党候选人，当选伦敦新市长。这是首次由穆斯林族裔担任伦敦市长。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_taiwan_japan" target="bbc-mirror">马英九重申冲之鸟不是日本领土</a>
 </h2>
 <p>台湾总统马英九在接见到访的日本首相安倍晋三的弟弟岸信夫时，重申日本不能宣称冲之鸟是大陆架延伸的礁。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>朝鲜第七次劳动党代表大会星期五（5月6日）在首都平壤举行，朝鲜未邀请中国方面的人士参加此次大会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_china_semicounductor_business" target="bbc-mirror">观察：中国的半导体野心与台湾的困境</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>有超过一百万回族人口的中国甘肃省当局下令禁止宗教活动进校园，引发关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_cologne_trial" target="bbc-mirror">德国：科隆跨年夜性侵案首次开庭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_vietnam_airport_staff_suspend" target="bbc-mirror">越南机场称打人的安检员被停职 但否认索贿</a>
 </h2>
 <p>越南《青年报》称，越南芽庄金兰国际机场总监潘黎宦承认有工作人员击打中国游客，但否认机场工作人员曾经索贿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_canada_wildfire_spreads" target="bbc-mirror">加拿大林火继续肆虐　更多居民紧急疏散</a>
-</h2>
-<p>加拿大艾伯塔省发生的丛林大火过火面积已增至850平方公顷，数以千计当地居民被迫在三天内第二次紧急疏散。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
