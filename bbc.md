@@ -21,13 +21,13 @@
 </h2>
 <p>菲律宾大选周一投票，各竞选人周末在马尼拉展开最后造势活动，南海争议仍是一大焦点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_un_iraq_isis_graves" target="bbc-mirror">联合国：伊拉克发现逾五十处IS乱葬坑</a>
 </h2>
 <p>联合国特使称，伊拉克各地已经发现五十余处所谓伊斯兰国处决异己的乱葬坑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_atopodentatus" target="bbc-mirror">云南化石揭示新种史前“怪异”爬行动物</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>“我只能报道我能看到的东西，而我能看到的是他们希望我看的。作为一名记者，我的哲学是，有的看总比没的看强。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_david_attenborough_boat" target="bbc-mirror">90岁BBC主持人成科考船名 他还在拍3D纪录片</a>
 </h2>
