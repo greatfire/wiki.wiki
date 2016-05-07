@@ -33,7 +33,7 @@
 </h2>
 <p>英国广播公司著名自然科学节目主持人大卫·艾登堡爵士年届90之际，英国一艘新的极地科学考察船以他的名字命名。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160506_profile_sadiqkhan" target="bbc-mirror">新闻人物：伦敦新市长萨迪克·汗</a>
 </h2>
