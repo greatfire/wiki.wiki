@@ -186,7 +186,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IjWB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会主席相信，难民危机有"转机"</a>
 </h2>
@@ -261,7 +261,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IjUm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦迎来首位穆斯林市长</a>
 </h2>
