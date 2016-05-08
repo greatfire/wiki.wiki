@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_china_fishing_vessel_collision" target="bbc-mirror">中国扣留涉嫌撞沉山东渔船的外籍货船人员</a>
+</h2>
+<p>一艘中国渔船在与马耳他籍货船相撞后沉没，17人下落不明，这艘外籍货船的20人被中方扣留。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_us_trump_tax_rich" target="bbc-mirror">特朗普出尔反尔 富人“或许得多交税”</a>
 </h2>
 <p>美国共和党总统候选人特朗普说，对美国富人所征收的税或许应该提高，与他此前竞选政策出现180度大转弯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_saudiarabia_reshuffle" target="bbc-mirror">沙特政府大改组意图减少经济对石油依赖</a>
 </h2>
 <p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire" target="bbc-mirror">加拿大森林野火面积可能会扩大一倍</a>
-</h2>
-<p>加拿大公共安全部长古德尔表示，在未来24小时之内，艾伯塔省蔓延的大片森林野火面积可能会扩大一倍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
