@@ -21,7 +21,7 @@
 </h2>
 <p>生活在亚洲、欧洲的人平均睡眠有何不同？男性和女性睡眠时间谁长水端，科学家通过手机软件做出调查，告诉你结果。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_greece_pension_protest" target="bbc-mirror">希腊民众议会外集会抗议退休金改革</a>
 </h2>
