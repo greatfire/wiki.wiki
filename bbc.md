@@ -45,7 +45,7 @@
 </h2>
 <p>台湾候任行政院发言人抗议中国大陆国台办称台湾参与世界卫生大会（WHA）“是在一个中国原则下所做的安排”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160508_sleeping_pattern" target="bbc-mirror">科学家通过手机软件分析全球睡眠模式</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>希腊退休金改革与个人收入税征收制度改革，是国际债券人是否同意支付新的金融救援款项的关键。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160508_vid_short_attenborough_at_90" target="bbc-mirror">视频：BBC自然科学泰斗大卫·艾登堡精彩90</a>
 </h2>
 <p>BBC自然科学电视节目主持人大卫·艾登堡爵士迎来90大寿，让我们重温其广播事业的精彩瞬间。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_exports_imports" target="bbc-mirror">中国4月进出口双下降 低于预期</a>
 </h2>
