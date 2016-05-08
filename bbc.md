@@ -57,7 +57,7 @@
 </h2>
 <p>上百名越南人周日上街抗议台湾企业台塑越南钢铁厂污染海洋，造成越南中部沿海鱼群大量死亡，越南警方介入示威，将多人带走拘留。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_flight_delay_italian_economist" target="bbc-mirror">乘客飞机上算数学方程引怀疑致航班延误</a>
 </h2>

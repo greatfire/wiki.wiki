@@ -38,7 +38,7 @@
 </h2>
 <p>古巴的个人平均工资仍停留在每月25美元左右。香奈儿成为首个在该国举办时装秀的欧洲时装公司。这场吸引了600多位名人的热闹集会，带来投资，还是浪费？                Olivier Saillant                                                    Olivier Saillant                    香奈儿的度假系列在古巴展示。                                        Olivier Saillant                    香奈儿在古巴展示的服装系列。   ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">首批美国气候难民，何处是家园</a>
 </h2>
