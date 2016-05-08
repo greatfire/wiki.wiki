@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_wha_china" target="bbc-mirror">台湾WHA邀请函加注“一个中国”原则引朝野关注</a>
+</h2>
+<p>台湾总统府据报向即将就职的民进党蔡英文新政府表示，参加加注“一个中国原则”的世界卫生大会（WHA），就是接受“一中原则”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
 </h2>
 <p>福建三明泰宁县池潭水电站扩建工地发生滑坡事故，中国官方媒体称，泥石流将至少30名工人活埋。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_london_khan" target="bbc-mirror">萨迪克·汗笃定将当选伦敦的新市长</a>
 </h2>
 <p>英国工党候选人萨迪克·汗（Sadiq Khan）在伦敦市长选举中已经笃定将当选伦敦新市长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_london_khan" target="bbc-mirror">英国工党候选人当选伦敦首位穆斯林市长</a>
-</h2>
-<p>英国工党候选人萨迪克·汗（Sadiq Khan）在伦敦市长选举中击败保守党候选人，当选伦敦新市长。这是首次由穆斯林族裔担任伦敦市长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
