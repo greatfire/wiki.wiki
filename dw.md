@@ -347,7 +347,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Igah?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“艺术换煤炭”：鲁尔戏剧节70岁</a>
 </h2>
@@ -401,7 +401,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IhlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">四分之一德国人愿提前退休</a>
 </h2>
