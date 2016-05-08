@@ -110,7 +110,7 @@
 </h2>
 <p>瑞安称自己还“没准备好”支持特朗普。这位目前位阶最高的共和党人曾表示会支持本党提名人，但也多次批评特朗普的观点和政策。瑞安说共和党人需要能体现本党准则的旗手。                Drew Angerer for The New York Times                上周，保罗·D·瑞安在国会山。                华盛顿——众议院议长、当今美国位阶最高的民选共和党人保罗·D·瑞安(Paul D. Ryan)在周四表示，他还“没准备好”支持共和党提名大热人选唐纳德·J·特朗普(Donald J. Trump)。兼任共和党全国大会(Republican Nat...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05poll/" target="nyt-mirror">民调显示希拉里支持率大幅领先特朗普</a>
 </h2>
