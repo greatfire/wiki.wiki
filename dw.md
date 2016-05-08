@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ijq8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前东德末代领导人遗孀在智利去世</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据通讯社报道，出席玛格特·昂纳克（Margot Honecker）葬礼的人数约为30人，均为家属。智利当地新闻媒体报道称，智利政要并没有出席昂纳克的葬礼。玛格特·昂纳克生前患有癌症。周五（5月6日），她在位于圣地亚哥的家中去世。</p>
+<p>
+1992年，玛格特·昂纳克从德国流亡智利。一直到去世前，她始终为前东德执行的社会主义制度做辩护。她被看作是共产主义路线的强硬派，态度和立场甚至强硬到让人无法理解。2012年德国电视一台曾播出过一部名为"崩塌：昂纳克的终结"的纪录片。在这部纪录片中，玛格特·昂纳克评价两德的统一是一个"错误"，她称赞民主德国是"天堂"。她指责因翻越柏林墙而不幸遇难的人们"咎由自取"。她在接受采访时说："他们完全没必要去翻墙，最终只是豁上性命去证明自己的愚蠢。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242452/19240901" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19240901_401,00.jpg" alt="Margot Honecker ehamalige Ministerin für Volksbildung DDR" title="玛格特·昂纳克和埃里希·昂纳克"></a>
+<p>玛格特·昂纳克和埃里希·昂纳克</p>
+</div> <p>
+1927年，玛格特·昂纳克出生在德国东部城市哈勒（Halle）。结婚前她姓费斯特（Margot Feist）。22岁时，她成为前东德人民议会中最年轻的议员。她还曾担任东德少年先锋运动"恩斯特·台尔曼先锋组织"主席。</p>
+<p>
+1949年，玛格特·昂纳克结识了后来成为她丈夫的埃里希·昂纳克（Erich Honecker）。两人于1953年完婚，结婚前一年二人的女儿出生。</p>
+<p>
+1963年玛格特·昂纳克开始担任前东德教育部长，直至1989年统一社会党垮台。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242452/19240903" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19240903_401,00.jpg" alt="Margot Honecker ehamalige Ministerin für Volksbildung DDR" title="1963年玛格特·昂纳克开始担任前东德教育部长，直至1989年统一社会党垮台。"></a>
+<p>1963年玛格特·昂纳克开始担任前东德教育部长，直至1989年统一社会党垮台。</p>
+</div> <p>
+两德统一后，1991年，前东德"第一夫人"同丈夫一起流亡莫斯科。次年，埃里希·昂纳克被遣返回德国。玛格特·昂纳克移居智利，投靠在那里生活的女儿。埃里希·昂纳克因身患肝癌，对他的审判没有最终结束。1993年他也移居智利直至1994年去世。</p>
+<p>
+玛格特·昂纳克与智利共产党关系亲密。该党周五发表纪念玛格特·昂纳克的悼词中赞扬玛格特·昂纳克在智利军事独裁时期向智利共产党表达出的团结之情。皮诺切特独裁时期，前东德接纳了数千名遭迫害的流亡者，其中就包括智利现总统巴切莱特（Michelle Bachelet）。</p>
+<p>
+据媒体报道，玛格特·昂纳克生前最后一次公开露面是在2014年参加共产党举行的一场庆祝活动。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IgVQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访： "亚洲需要巨额投资"</a>
 </h2>
 <p>
@@ -1410,34 +1449,6 @@ rechts
 在被问及这一问题时，奥库安否认美军在南中国海海域的行动引发地区局势紧张。他表示，美军的目的在于确保国际水域的海上通道。他同时呼吁中方合作维护该地区的和平与安全。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IjC5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊举行大罢工抗议新一轮财政紧缩措施</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）迫于国际出资方的压力，希腊政府开始了新一轮财政紧缩政策。这也有足够的理由，促使希腊工会发起抗议和大罢工。组织者阿德里工会（Adedy）表示，应阻止希腊政府针对雇员和希腊人采取新的养老金制度和增税措施。代表私营部门的希腊全国劳工总会（GSEE）将削减养老金制度比喻为养老保险制度的一个"墓碑"。举例来说，谁要是从下周一开始退休，其获得的养老金将减少30%。</p>
-<p>
-直到本周六，希腊的公交车、火车都将因反对新的养老制度和增税措施停运。其他领域的罢工将持续到下周二。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19239969/19239552" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19239552_401,00.jpg" alt="Griechenland Generalstreik U-Bahn-Haltestelle Syntagma in Athen" title="雅典地铁关门"></a>
-<p>雅典地铁关门</p>
-</div> <p>
-大部分船舶都停滞在港口。雅典和全国其他地区的公交车和火车周五起处于停运状态。公立学校、政府部门和国家机构均关门。清洁工将停止处理垃圾。媒体记者也罢工两天，届时广播和电视中只播放音乐和电影。只有一个私营电视台在播放关于罢工和改革的消息。</p>
-<p>
-雅典机场报告，民航系统至今没有受到罢工的限制。另外超市和商店是开门的。</p>
-<p>
-作为财政紧缩的一部分，希腊养老金将进一步被削减，政府的目的是节省180亿欧元的开支。按计划，除养老金削减问题，希腊议会最迟将在周日晚间批准增加180亿欧元的税收。紧缩措施是为进一步争取国际出资方数十亿欧元的资助。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
