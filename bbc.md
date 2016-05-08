@@ -45,7 +45,7 @@
 </h2>
 <p>尽管AC米兰老板贝卢斯科尼表示更希望由意大利人接手这家财政不稳的欧洲豪门俱乐部，但有消息指来自中国的财团可能将在下周与米兰展开谈判。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_wha_china" target="bbc-mirror">台湾WHA邀请函加注“一个中国”原则引朝野关注</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>朝鲜官媒引述最高领导人金正恩表示，朝鲜将会履行核不扩散义务，并声称在国家主权受到威胁时才会使用核武。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>
