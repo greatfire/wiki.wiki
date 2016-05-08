@@ -21,7 +21,7 @@
 </h2>
 <p>中国前财政部部长项怀诚表示，自2014年成为资本输出国以来，“走出去”成功与否对中国是一个新考验。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_reaction_china_wha" target="bbc-mirror">“一中”争议下台湾将派员参加世界卫生大会</a>
 </h2>
@@ -83,6 +83,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡失联人数增加至41人</a>
+</h2>
+<p>福建三明市泰宁县开善乡发生山体滑坡，造成池潭水电厂1座办公楼被冲垮、1座项目工地住宿工棚被埋压。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
 </h2>
 <p>福建三明泰宁县池潭水电站扩建工地发生滑坡事故，中国官方媒体称，泥石流将至少30名工人活埋。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_nkorea_sanctions_nobel_plea" target="bbc-mirror">诺贝尔奖得主吁放松对朝鲜部分制裁</a>
 </h2>
 <p>三名诺贝尔奖得主访问平壤后，呼吁放松部分对朝制裁，以减少对医药科研负面影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_philippines_election" target="bbc-mirror">菲律宾大选前夜 南海问题再成焦点</a>
-</h2>
-<p>菲律宾大选周一投票，各竞选人周末在马尼拉展开最后造势活动，南海争议仍是一大焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
