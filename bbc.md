@@ -45,7 +45,7 @@
 </h2>
 <p>台湾候任行政院发言人抗议中国大陆国台办称台湾参与世界卫生大会（WHA）“是在一个中国原则下所做的安排”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160508_sleeping_pattern" target="bbc-mirror">科学家通过手机软件分析全球睡眠模式</a>
 </h2>
