@@ -23,11 +23,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_flight_delay_italian_economist" target="bbc-mirror">乘客飞机上算数学方程引怀疑致航班延误</a>
+</h2>
+<p>一名意大利经济学者在飞机上运算一组微分议程，引起旁边乘客的怀疑并报告航班工作人员，致使航班发生延误。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_australia_dissolution" target="bbc-mirror">特恩布尔正式解散澳大利亚议会提前大选</a>
+</h2>
+<p>澳大利亚总理特恩布尔宣布提前于7月2日举行联邦大选，其竞选活动期将是该国史上最长的一次。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160508_football_ac_milan_deal_speculation" target="bbc-mirror">AC米兰足球俱乐部“或与中国财团谈判”</a>
 </h2>
 <p>尽管AC米兰老板贝卢斯科尼表示更希望由意大利人接手这家财政不稳的欧洲豪门俱乐部，但有消息指来自中国的财团可能将在下周与米兰展开谈判。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_wha_china" target="bbc-mirror">台湾WHA邀请函加注“一个中国”原则引朝野关注</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>朝鲜官媒引述最高领导人金正恩表示，朝鲜将会履行核不扩散义务，并声称在国家主权受到威胁时才会使用核武。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>“我只能报道我能看到的东西，而我能看到的是他们希望我看的。作为一名记者，我的哲学是，有的看总比没的看强。”</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_david_attenborough_boat" target="bbc-mirror">90岁BBC主持人成科考船名 他还在拍3D纪录片</a>
-</h2>
-<p>英国广播公司著名自然科学节目主持人大卫·艾登堡爵士年届90之际，英国一艘新的极地科学考察船以他的名字命名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_oulook_us_election_trump" target="bbc-mirror">国际纵横: 特朗普真能当总统吗？</a>
-</h2>
-<p>BBC驻美记者认为，特朗普非寻常政客；美国人对政治社会现状的不满正把他推向白宫。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
