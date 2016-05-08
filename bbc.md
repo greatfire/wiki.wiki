@@ -21,7 +21,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普说，对美国富人所征收的税或许应该提高，与他此前竞选政策出现180度大转弯。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_world_afghanistan_bus_crash" target="bbc-mirror">阿富汗公交与油罐车相撞导致73人死亡</a>
 </h2>
