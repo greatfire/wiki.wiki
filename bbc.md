@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160508_vid_short_attenborough_at_90" target="bbc-mirror">视频：BBC自然科学泰斗大卫·艾登堡精彩90</a>
+</h2>
+<p>BBC自然科学电视节目主持人大卫·艾登堡爵士迎来90大寿，让我们重温其广播事业的精彩瞬间。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_exports_imports" target="bbc-mirror">中国4月进出口双下降 低于预期</a>
 </h2>
 <p>中国4月份的进出口额均下降，而且降幅超过预期。这让一些对中国经济的乐观估计降温。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>尽管AC米兰老板贝卢斯科尼表示更希望由意大利人接手这家财政不稳的欧洲豪门俱乐部，但有消息指来自中国的财团可能将在下周与米兰展开谈判。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_wha_china" target="bbc-mirror">台湾WHA邀请函加注“一个中国”原则引朝野关注</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>朝鲜官媒引述最高领导人金正恩表示，朝鲜将会履行核不扩散义务，并声称在国家主权受到威胁时才会使用核武。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire_convoy" target="bbc-mirror">加拿大林火灾区救援车队被困</a>
 </h2>
 <p>加拿大官员称，一支由1500辆机动车组成的公路疏散人口的车队因火头封路被困。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_cultural_revolution_concert" target="bbc-mirror">人大会堂红歌会发酵　主办团体被指造假</a>
-</h2>
-<p>北京人大会堂近日一演唱会出现文革歌曲，惹来非议；审批机构声明，主办方作出虚假申报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
