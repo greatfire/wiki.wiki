@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ik25?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭绑架西班牙记者从叙利亚平安返乡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）获释的三名记者分别是安东尼·帕普利加（Antonio Pampliega），约瑟·马努埃尔·洛佩茨（Jose Manuel Lopez）和安格尔 ·萨斯特（Angel Sastre）。5月7日，西班牙政府发言人证实了三人获释的消息并称他们状况良好。该发言人表示，土耳其、卡塔尔和其它盟友的干预对他们的获释起到了重要作用。外界普遍相信，马德里方面为此支付了赎金，但西班牙官方没有承认。周日（5月8日），三名获释记者乘坐西班牙空军达索猎鹰900返回西班牙。</p>
+<p>
+帕普利加、洛佩茨和萨斯特去年7月10日从土耳其前往叙利亚报道当地战况。两天后，三人在阿勒坡失踪。失踪之时，当地区处于"胜利阵线"（努斯拉阵线）的控制下。目前尚无这些记者被囚禁期间的详细情况。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243193/18602485" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18602485_401,00.jpg" alt="Syrien Spanische Journalisten werden vermisst " title="从左至右：约瑟·马努埃尔·洛佩茨（Jose Manuel Lopez）、安格尔 ·萨斯特（Angel Sastre）、安东尼·帕普利加（Antonio Pampliega）"></a>
+<p>从左至右：约瑟·马努埃尔·洛佩茨（Jose Manuel Lopez）、安格尔 ·萨斯特（Angel Sastre）、安东尼·帕普利加（Antonio Pampliega）</p>
+</div> 
+<p>
+<b>叙利亚-对记者而言最危险的国家</b></p>
+<p>
+西班牙记者联合会主席贡扎勒茨（Elsa Gonzalez)表示，三位富有经验的自由记者都曾在叙利亚工作过，知道采取何种预防措施。33岁的帕普利加为美联社提供有关叙利亚和伊拉克的报道，45岁的洛佩茨是摄影师，曾多次获奖，他先前为美联社提供叙利亚等战区的图像。萨斯特35岁，为西班牙电视、电台等媒体进行报道。</p>
+<p>
+记者无疆界组织将叙利亚评为全球范围内对记者而言最危险的国家。2014年,在叙利亚北部被绑架的美国记者詹姆斯·弗莱（James Foley）被恐怖组织"伊斯兰国"斩首。2014年3月，曾有3名数月遭到吉哈德武装绑架的西班牙记者获释。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+乐然／洪沙（路透社、美联社）</p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ijxf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建泰宁泥石流失联人数上升至41人</a>
 </h2>
 <p>
@@ -1108,128 +1137,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IjQD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其喊话欧盟 “各走各的路”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)周五(5月6日)，在伊斯坦布尔的一场活动中，土耳其总统埃尔多安(RecepTayyip Erdogan)面对现场的支持者，明确地表达了对欧盟的强硬立场。此前，欧盟方面要求土耳其必须再作出5项改革，方可在6月底获得免签证待遇，其中包括修订反恐法案。对此，埃尔多安在讲话中说："我们走我们的路，你走你的路。……请和你认为可以的人去达成协议。"而现场的民众则热烈地回应道："站直了，别弯腰。"</p>
-<p>
-给予土耳其公民免签证待遇是欧盟与土耳其就难民危机达成协议的一部分。
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E8%A1%8C%E5%8A%A8%E4%BA%86-%E6%AC%A7%E5%9C%9F%E5%8D%8F%E8%AE%AE%E9%9A%BE%E6%B0%91%E9%81%A3%E8%BF%94%E6%AD%A3%E5%BC%8F%E5%AE%9E%E6%96%BD/a-19161821">根据该协议</a>，三月底之后非法从土耳其偷渡到欧洲的难民将被遣送回土耳其；而每向土耳其遣返一名难民，欧洲就必须从土耳其境内的难民营中再接走一名难民。而作为回报，欧盟则向土耳其提供数十亿欧元的资金援助，并重新加快土耳其加入欧盟的谈判进程，且土耳其公民将获得免签证进入申根区的待遇。</p>
-<p>
-本周三，欧盟委员会
-<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE/a-19237099">正式提议在6月底给予土耳其公民免签证待遇</a>，但是同时也强调，土耳其必须在此之前满足一定的前提条件，其中包括对反恐法案进行修订，限定反恐的适用范围，以防止该法被用于打击批评政府的人士。而埃尔多安周五的表态，则是对欧洲要求的明确回绝。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19240845/19237966" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19237966_404,00.jpg" alt="Türkei PK Ahmet Davutoglu in Ankara" title="达武特奥卢一手推动的与欧盟的协议受到了威胁。"></a>
-<p>达武特奥卢一手推动的与欧盟的协议受到了威胁。</p>
-</div> <p>
-<b>难民协议受威胁</b></p>
-<p>
-欧洲方面则担心，这会对充满争议的欧盟土耳其协议构成威胁。该协议的主要推动者之一、亲欧洲的土耳其总理
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E4%B8%8D%E5%86%8D%E7%AB%9E%E9%80%89akp%E5%85%9A%E4%B8%BB%E5%B8%AD/a-19238023">达武特奥卢已经在周四宣布即将辞职</a>。而总统埃尔多安则一直被外界认为对协议抱怀疑的态度。不久前，他曾表示，欧洲需要土耳其，甚过土耳其需要欧洲。</p>
-<p>
-德国外长施泰因迈尔(Frank-Walter Steinmeier)表示，土耳其和欧盟双方都必须有效落实已经达成的协议。他强调，"达成协议的是国家以及政府，并非个人。"</p>
-<p>
-分析人士则指出，欧盟与土耳其的协议试图将应对难民危机、土耳其入盟谈判、土耳其公民免签证待遇等并非完全相关的问题捆绑在一起；一旦有一个环节出现了阻碍，整个协议都会被动摇。</p>
-<p>
-在周五的讲话中，埃尔多安还表示，他将尽快推动修宪公投，从而能够强化总统的权力。而这也是导致他与达武特奥卢产生裂隙的一个主要原因--埃尔多安的支持者认为，达武特奥卢没有如埃尔多安所要求的那样，全力推动有关实行总统制的宪法修订案。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19240845/19240603" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19240603_404,00.jpg" alt="Türkei Prozess gegen kritische Journalisten nach Anschlag" title="正在等待法庭判决结果的两名记者并没有在枪击案中受伤。"></a>
-<p>正在等待法庭判决结果的两名记者并没有在枪击案中受伤。</p>
-</div> <p>
-<b>稳定与安全的保障？</b></p>
-<p>
-埃尔多安在讲话中强调，实行总统制是"土耳其稳定与安全的保障"。</p>
-<p>
-而就在埃尔多安讲话之后的一个小时，伊斯坦布尔便发生了一起枪击案。对政府持批评态度的记者、《共和报》(Cumhuriyet)主编丁达尔（Can Dündar）遭到了枪击，所幸没有受伤。事发时，丁达尔正在法院前等待针对他的判决。他和《共和报》的另一名同事居尔（Erdem Gül）被检察院公诉涉嫌泄密、间谍活动、颠覆政权、支持恐怖主义。总统埃尔多安也以个人名义向这两名记者提起诉讼。</p>
-<p>
-枪击案发生后，凶手并没有反抗，立即被警方拘捕。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E4%B8%8D%E5%86%8D%E7%AB%9E%E9%80%89akp%E5%85%9A%E4%B8%BB%E5%B8%AD/a-19238023" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其总理宣布不再竞选AKP党主席</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其总理达武特奥卢宣布，在即将召开的党代会上从AKP党主席的位置上退下，这也意味着，达武特奥卢不再担任土耳其总理。 (05.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%AF%B9%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E5%85%8D%E7%AD%BE/a-19237099" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧委会建议对土耳其公民免签</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其人即将享受免签？布鲁塞尔表示，前提是安卡拉满足欧盟提出的全部条件。目前计划的免签日期从6月底开始，而之前先要得到欧盟各国和欧洲议会的通过。 (04.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%81%9A%E4%BA%A4%E6%98%93%E5%B0%B1%E8%A6%81%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7/a-19237727" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：与土耳其做交易就要付出代价</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟与土耳其在解决难民潮的问题上达成交易。德国之声评论员Barbara Wesel认为，欧盟许给土耳其的好处就得兑现，因为既然张了口，就覆水难收。 (05.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E8%A1%8C%E5%8A%A8%E4%BA%86-%E6%AC%A7%E5%9C%9F%E5%8D%8F%E8%AE%AE%E9%9A%BE%E6%B0%91%E9%81%A3%E8%BF%94%E6%AD%A3%E5%BC%8F%E5%AE%9E%E6%96%BD/a-19161821" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊“行动”了！ 欧土协议难民遣返正式实施 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>作为执行土耳其和欧盟上月协议的第一步，首批滞留希腊的叙利亚难民被送回土耳其的工作已开始。大巴将人们送抵莱斯沃斯港。首批载有难民的船只已驶离莱斯沃斯岛。 (04.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8A%AB%E9%9C%B2%E6%94%BF%E5%BA%9C%E5%90%91is%E5%81%B7%E8%BF%90%E6%AD%A6%E5%99%A8-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AE%B0%E8%80%85%E9%81%AD%E9%80%AE%E6%8D%95/a-18881409" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">披露政府向IS偷运武器 土耳其记者遭逮捕</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其报纸《共和报》两名记者因报道土耳其政府向“伊斯兰国”提供武器被逮捕。该事件在国际上也引起强烈反应。
-(28.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8A%A5%E7%A4%BE%E9%81%AD%E8%AD%A6%E6%96%B9%E7%AA%81%E8%A2%AD/a-19095870" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其报社遭警方突袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其法院判定一家对政府持批评态度的报社归国家接管后，警方强行闯进这家媒体的编辑部，并动用催泪瓦斯及水柱驱离在外聚集的示威民众。 (05.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>记者被判刑</b></p>
-<p>
-土耳其《共和报》在2014年1月
-<a href="http://dw.com/zh/%E6%8A%AB%E9%9C%B2%E6%94%BF%E5%BA%9C%E5%90%91is%E5%81%B7%E8%BF%90%E6%AD%A6%E5%99%A8-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AE%B0%E8%80%85%E9%81%AD%E9%80%AE%E6%8D%95/a-18881409">曾经披露一批照片</a>，显示土耳其秘密情报机构的一个车队在向叙利亚境内的极端恐怖组织"伊斯兰国"运送武器。</p>
-<p>
-周五的晚些时候，伊斯坦布尔的法院就此案作出了宣判。丁达尔与居尔分别被判处5年10个月以及5年的有期徒刑，罪名则是泄密。法庭同时驳回了检方对两名被告涉嫌颠覆政权、间谍罪的指控。法官还指出，有关两名被告涉嫌支持恐怖主义的指控，应当通过一个特别的审理程序另行判决。</p>
-<p>
-丁达尔的律师在此之前已经表示，如果法庭作出有罪判决，一定会进行上诉。他还透露，在最终判决生效前，两名记者暂时不用进监狱服刑。</p>
-<p>
-值得一提的是，在土耳其入盟谈判中，欧盟方面对土耳其的一大要求就是后者的法治必须符合欧盟的标准，其中就包括新闻自由。而土耳其公民在6月底获得免签证待遇的一大前提，也是土耳其必须对保障公民基本权利的法律进行修订。</p>
-<p>
-根据记者无疆界组织公布的全球新闻自由指数，土耳其在全部180个国家中排名第149。就在今年3月，对政府持批评态度的《时代报》（Zaman）被法院下令由政府接管，随后
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8A%A5%E7%A4%BE%E9%81%AD%E8%AD%A6%E6%96%B9%E7%AA%81%E8%A2%AD/a-19095870">警方突袭了报社</a>，以强制手段执行了法庭的接管令。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
