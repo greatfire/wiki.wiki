@@ -33,7 +33,7 @@
 </h2>
 <p>朝鲜官媒引述最高领导人金正恩表示，朝鲜将会履行核不扩散义务，并声称在国家主权受到威胁时才会使用核武。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire" target="bbc-mirror">加拿大森林野火面积可能会扩大一倍</a>
 </h2>
