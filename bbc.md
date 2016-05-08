@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160508_sleeping_pattern" target="bbc-mirror">科学家通过手机软件分析全球睡眠模式</a>
+</h2>
+<p>生活在亚洲、欧洲的人平均睡眠有何不同？男性和女性睡眠时间谁长水端，科学家通过手机软件做出调查，告诉你结果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_greece_pension_protest" target="bbc-mirror">希腊民众议会外集会抗议退休金改革</a>
 </h2>
 <p>希腊退休金改革与个人收入税征收制度改革，是国际债券人是否同意支付新的金融救援款项的关键。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_atopodentatus" target="bbc-mirror">云南化石揭示新种史前“怪异”爬行动物</a>
 </h2>
 <p>出土化石显示，生活在2.42亿年前的一种鳄鱼大小物种是最早已知素食海洋爬行动物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire_convoy" target="bbc-mirror">加拿大林火灾区救援车队被困</a>
-</h2>
-<p>加拿大官员称，一支由1500辆机动车组成的公路疏散人口的车队因火头封路被困。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
