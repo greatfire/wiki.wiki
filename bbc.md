@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_vietnam_taiwan_pollution_demo" target="bbc-mirror">越南警方逮捕抗议台湾企业污染海洋示威者</a>
+</h2>
+<p>上百名越南人周日上街抗议台湾企业台塑越南钢铁厂污染海洋，造成越南中部沿海鱼群大量死亡，越南警方介入示威，将多人带走拘留。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160508_football_ac_milan_deal_speculation" target="bbc-mirror">AC米兰足球俱乐部“或与中国财团谈判”</a>
 </h2>
 <p>尽管AC米兰老板贝卢斯科尼表示更希望由意大利人接手这家财政不稳的欧洲豪门俱乐部，但有消息指来自中国的财团可能将在下周与米兰展开谈判。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_oulook_us_election_trump" target="bbc-mirror">国际纵横: 特朗普真能当总统吗？</a>
 </h2>
 <p>BBC驻美记者认为，特朗普非寻常政客；美国人对政治社会现状的不满正把他推向白宫。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160506_profile_sadiqkhan" target="bbc-mirror">新闻人物：伦敦新市长萨迪克·汗</a>
-</h2>
-<p>英国工党候选人萨迪克·汗（Sadiq Khan）当选国际大都市伦敦新市长。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
