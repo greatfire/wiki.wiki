@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
+</h2>
+<p>福建三明泰宁县池潭水电站扩建工地发生滑坡事故，中国官方媒体称，泥石流将至少30名工人活埋。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>
 <p>墨西哥将再度被捕的大毒枭“矮子”古兹曼转押到距离美国边境不远的监狱。</p>
@@ -130,12 +136,6 @@
 <p>台湾总统马英九在接见到访的日本首相安倍晋三的弟弟岸信夫时，重申日本不能宣称冲之鸟是大陆架延伸的礁。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160506_kim_jungun_party_congress" target="bbc-mirror">朝鲜召开党代表大会  中国未受邀请</a>
-</h2>
-<p>朝鲜第七次劳动党代表大会星期五（5月6日）在首都平壤举行，朝鲜未邀请中国方面的人士参加此次大会。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
