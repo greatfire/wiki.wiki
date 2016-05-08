@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_world_afghanistan_bus_crash" target="bbc-mirror">阿富汗公交与油罐车相撞导致73人死亡</a>
+</h2>
+<p>BBC从阿富汗卫生部获悉，两部公交车在阿富汗的一条主要交通干道上与一辆油罐车相撞，导致73人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_economy" target="bbc-mirror">从资本输入国到输出国 中国“面临新考验”</a>
 </h2>
 <p>中国前财政部部长项怀诚表示，自2014年成为资本输出国以来，“走出去”成功与否对中国是一个新考验。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_military_services" target="bbc-mirror">中国军警展开全面停止有偿服务试点</a>
 </h2>
 <p>中国军队和武警部队周六（5月7日）开始全面展开停止有偿服务的试点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_nkorea_sanctions_nobel_plea" target="bbc-mirror">诺贝尔奖得主吁放松对朝鲜部分制裁</a>
-</h2>
-<p>三名诺贝尔奖得主访问平壤后，呼吁放松部分对朝制裁，以减少对医药科研负面影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
