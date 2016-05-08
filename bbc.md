@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_economy" target="bbc-mirror">从资本输入国到输出国 中国“面临新考验”</a>
+</h2>
+<p>中国前财政部部长项怀诚表示，自2014年成为资本输出国以来，“走出去”成功与否对中国是一个新考验。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_reaction_china_wha" target="bbc-mirror">“一中”争议下台湾将派员参加世界卫生大会</a>
 </h2>
 <p>台湾候任行政院发言人抗议中国大陆国台办称台湾参与世界卫生大会（WHA）“是在一个中国原则下所做的安排”。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>一名意大利经济学者在飞机上运算一组微分议程，引起旁边乘客的怀疑并报告航班工作人员，致使航班发生延误。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_australia_dissolution" target="bbc-mirror">特恩布尔正式解散澳大利亚议会提前大选</a>
 </h2>
 <p>澳大利亚总理特恩布尔宣布提前于7月2日举行联邦大选，其竞选活动期将是该国史上最长的一次。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160508_football_ac_milan_deal_speculation" target="bbc-mirror">AC米兰足球俱乐部“或与中国财团谈判”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_philippines_election" target="bbc-mirror">菲律宾大选前夜 南海问题再成焦点</a>
 </h2>
 <p>菲律宾大选周一投票，各竞选人周末在马尼拉展开最后造势活动，南海争议仍是一大焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_un_iraq_isis_graves" target="bbc-mirror">联合国：伊拉克发现逾五十处IS乱葬坑</a>
-</h2>
-<p>联合国特使称，伊拉克各地已经发现五十余处所谓伊斯兰国处决异己的乱葬坑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
