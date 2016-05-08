@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_exports_imports" target="bbc-mirror">中国4月进出口双下降 低于预期</a>
+</h2>
+<p>中国4月份的进出口额均下降，而且降幅超过预期。这让一些对中国经济的乐观估计降温。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_vietnam_taiwan_pollution_demo" target="bbc-mirror">越南警方逮捕抗议台湾企业污染海洋示威者</a>
 </h2>
 <p>上百名越南人周日上街抗议台湾企业台塑越南钢铁厂污染海洋，造成越南中部沿海鱼群大量死亡，越南警方介入示威，将多人带走拘留。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_uk_london_mayor_reax" target="bbc-mirror">穆斯林当选市长 “伦敦选择团结摒弃恐惧”</a>
 </h2>
 <p>有人说“假如看到一名黑人或亚裔的总理，肯定要归功萨迪克·汗。”也有人警告，假如特朗普当选总统，萨迪克·汗可能会被禁入美国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_foreign_media_in_pyongyang" target="bbc-mirror">平壤一周：外媒眼中的朝鲜2016</a>
-</h2>
-<p>“我只能报道我能看到的东西，而我能看到的是他们希望我看的。作为一名记者，我的哲学是，有的看总比没的看强。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
