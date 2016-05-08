@@ -33,7 +33,7 @@
 </h2>
 <p>生活在亚洲、欧洲的人平均睡眠有何不同？男性和女性睡眠时间谁长水端，科学家通过手机软件做出调查，告诉你结果。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_greece_pension_protest" target="bbc-mirror">希腊民众议会外集会抗议退休金改革</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾总统府据报向即将就职的民进党蔡英文新政府表示，参加加注“一个中国原则”的世界卫生大会（WHA），就是接受“一中原则”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
 </h2>
