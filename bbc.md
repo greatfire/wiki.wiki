@@ -51,13 +51,13 @@
 </h2>
 <p>一名意大利经济学者在飞机上运算一组微分议程，引起旁边乘客的怀疑并报告航班工作人员，致使航班发生延误。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_australia_dissolution" target="bbc-mirror">特恩布尔正式解散澳大利亚议会提前大选</a>
 </h2>
 <p>澳大利亚总理特恩布尔宣布提前于7月2日举行联邦大选，其竞选活动期将是该国史上最长的一次。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160508_football_ac_milan_deal_speculation" target="bbc-mirror">AC米兰足球俱乐部“或与中国财团谈判”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜官媒引述最高领导人金正恩表示，朝鲜将会履行核不扩散义务，并声称在国家主权受到威胁时才会使用核武。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>

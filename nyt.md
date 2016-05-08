@@ -56,7 +56,7 @@
 </h2>
 <p>4月的一周中，有四名美国幼儿不慎开枪打死自己。他们的家庭成员有的因此受到刑事指控。类似事件在美国平均每周发生两起。这是不幸的意外，还是枪支管控之失？                Melissa Golden for The New York Times                本周，4岁的扎伊·德西尔德斯在位于佐治亚州石头山的家中。上周，德西尔德斯在她祖母位于得克萨斯州阿灵顿的家中，从一个背包里拽出一把手枪，开枪打伤了她叔叔的腿。                                    Haven Parrish, Jr.                    沙奎尔呆在...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160506/c06northkoreaexplainer/" target="nyt-mirror">5个问题解读朝鲜劳动党七大</a>
 </h2>
