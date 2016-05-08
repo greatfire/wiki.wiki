@@ -75,7 +75,7 @@
 </h2>
 <p>澳大利亚总理特恩布尔宣布提前于7月2日举行联邦大选，其竞选活动期将是该国史上最长的一次。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160508_football_ac_milan_deal_speculation" target="bbc-mirror">AC米兰足球俱乐部“或与中国财团谈判”</a>
 </h2>
