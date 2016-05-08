@@ -14,6 +14,15 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//tebiebaodao/20160508/15526.html" target="rmjd-mirror">sdadsadasda </a>
+</h2>
+<p>
+	  dsadsa
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20160502/15528.html" target="rmjd-mirror">百度与莆田再陷“虚假广告”争议 </a>
 </h2>
 <p>
@@ -1891,89 +1900,6 @@
       </p>
 <p>
 	<small> ============== 108天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fazhibobao/20160120/15262.html" target="rmjd-mirror">龚清概落马，那个水手掌不住舵了</a>
-</h2>
-<p>
-	  <p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="365" src="http://www.rmjdw.com/uploads/allimg/160120/10425321b-0.jpg" width="550"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">这个时间有点巧，未免有些小伙伴调侃：对岸选战情势不好，国台办官员落马了。</span></p>
-<p>
-	<span style="font-size: 18px;">  </span><strong style="font-size: 18px;">亲家成冤家</strong></p>
-<p>
-	<span style="font-size:18px;">  这两件事之间当然没啥关系。他出的事情恐怕跟国台办也没太大关系。</span></p>
-<p>
-	<span style="font-size:18px;">  这位福建出身的官员是泉州石狮人，调任北京前长期在福建工作生活。在2007年之前，一直在泉州地区从政，从镇长当到晋江市委书记、泉州市委副书记，而后到闽北南平任市长，2010年到平潭实验区担任管委会主任，2013年才进京。</span></p>
-<p>
-	<span style="font-size:18px;">  而根据政知圈（微信ID：wepolitics）获知，他的落马很大程度上是其亲家举报的。据知，龚清概此前与泉州当地一位级别不低的官员结为儿女亲家，但是龚的儿子婚姻却并不美满，儿媳有外遇并被儿子抓“现行”，一时间闹得沸沸扬扬，两家因而结怨，终以离婚收场。龚的亲家就此举报。</span></p>
-<p>
-	<span style="font-size:18px;">  “在本地有一定身份，想要搜集一些龚的材料，肯定不难吧。”当地人士说。</span></p>
-<p>
-	<span style="font-size:18px;"><strong>  龚十亿</strong></span></p>
-<p>
-	<span style="font-size:18px;">  龚清概在长期任职的晋江地界上，有一个绰号：“龚十亿”。</span></p>
-<p>
-	<span style="font-size:18px;">  当地人调侃，龚的身家有十亿之多。在其主政晋江期间，路边的绿化撤了弄、弄了撤，城市建设经常在搞。知情人士告诉政知圈（微信ID：wepolitics），在去晋江市区的路上有个醒目的城雕，是一个水手在掌舵。这一城雕是龚清概任内竖起来的，据说龚本人就是水手的原型。</span></p>
-<p>
-	<span style="font-size:18px;">  当地人承认，在龚主政晋江期间，市容市貌变得更好，当然也有人认为，这些建设不排除有获利的空间。</span></p>
-<p>
-	<span style="font-size:18px;">  在申报个人事项的时候，据称龚申报的资产上亿元。因为其儿子在晋江一家知名的上市企业工作，他将不少资产解释为儿子持有的股份或收益。</span></p>
-<p>
-	<span style="font-size:18px;"><strong>  霸气的官员</strong></span></p>
-<p>
-	<span style="font-size:18px;">  有人形容龚清概“霸气”“匪气”。毕竟，从基层一步步爬上来，要开拓局面，经常要有不一般的魄力和手段。据称，他在泉州工作期间，与某副厅级官员争执，差点打起来。</span></p>
-<p>
-	<span style="font-size:18px;">  在官场打拼多年，龚清概也是个有争议的人物。有人认为，他为人低调，长期与企业家交好，为当地实业做了不少工作；还有人表示，其官声并不好。</span></p>
-<p>
-	<span style="font-size:18px;">  熟悉福建的朋友都知道，当地有个知名的茶叶品牌，是其亲属经营做起来的。政知圈（微信ID：wepolitics）到福建曾多次听闻，不少官商经常给该品牌捧场，茶叶销售火爆。不过实事求是地说，这茶叶的确精制，口感和档次都很好。倘若没有“捧”的因素，行情应该也不错。</span></p>
-<p>
-	<span style="font-size:18px;"><strong>  进京</strong></span></p>
-<p>
-	<span style="font-size:18px;">  在福建，泉州经济总量排名第一；在泉州，晋江的经济总量始终是老大。一般情况下，晋江市委书记都能兼任泉州市委常委，并且自1992年晋江撤县建市到2012年，20年间担任过晋江市委书记的官员，最后都能提拔为厅级官员，而龚清概是唯一一位最终跻身副部级行列的。</span></p>
-<p>
-	<span style="font-size:18px;">  在政知圈（微信ID：wepolitics）看来，就龚的履历和经验来看，调任国台办颇为合适。近年来，大陆对台事务主管部门注重从福建调入官员。毕竟地处海峡西岸，该省官员大多具有丰富的工作经验。此前是原<a href="http://app.travel.ifeng.com/city_detail_98" target="_blank">厦门</a>市委书记郑立中担任国台办副主任，1951年出生的郑立中退休后，2013年，同样具有丰富对台经验的龚清概调入。其广泛的人脉、通晓民风民俗、娴熟的闽南语，应为对台工作加分不少。</span></p>
-<p>
-	<span style="font-size:18px;">  只是，他却倒在这条重要的战线上。至于他究竟为什么落马，等着权威部门的权威发布吧。</span></p>
-<p>
-	<span style="font-size:18px;"><strong>  龚清概简历</strong></span></p>
-<p>
-	<span style="font-size:18px;">  龚清概，男，汉族，1958年6月生，福建石狮人，1979年3月入党，1980年9月参加工作，香港公开大学高级工商管理硕士研修班毕业，在职研究生学历，工商管理硕士。</span></p>
-<p>
-	<span style="font-size:18px;">  1978.07--1980.09 福建省晋江县永宁公社沙堤大队团总支书记</span></p>
-<p>
-	<span style="font-size:18px;">  1980.09—1987.07 福建省晋江县委组织部干部、组织科科长</span></p>
-<p>
-	<span style="font-size:18px;">  （1985.09—1987.07 泉州市委党校脱产学习）</span></p>
-<p>
-	<span style="font-size:18px;">  1987.07—1992.12 福建省晋江县深沪镇党委副书记、镇长（1987.10）</span></p>
-<p>
-	<span style="font-size:18px;">  1992.12—1995.04 福建省晋江市副市长</span></p>
-<p>
-	<span style="font-size:18px;">  1995.04—2002.05 福建省晋江市委副书记、代市长、市长（1996.01）</span></p>
-<p>
-	<span style="font-size:18px;">  2002.05—2003.10 福建省泉州市委常委，晋江市委书记、市长</span></p>
-<p>
-	<span style="font-size:18px;">  （2000.08—2002.12 中央党校在职学习）</span><br><br><span style="font-size: 18px;">  2003.10—2005.03 福建省泉州市委常委，晋江市委书记</span></p>
-<p>
-	<span style="font-size:18px;">  2005.03—2005.06 福建省泉州市委副书记，晋江市委书记</span></p>
-<p>
-	<span style="font-size:18px;">  2005.06—2007.01 福建省泉州市委副书记</span></p>
-<p>
-	<span style="font-size:18px;">  2007.01—2007.06 福建省南平市委副书记、副市长</span></p>
-<p>
-	<span style="font-size:18px;">  2007.06—2010.02 福建省南平市委副书记、市长</span></p>
-<p>
-	<span style="font-size:18px;">  2010.02—2012.08 福建省平潭综合实验区党工委书记、管委会主任</span></p>
-<p>
-	<span style="font-size:18px;">  2012.08—2013.10 福建省政府党组成员，平潭综合实验区党工委书记、管委会主任</span></p>
-<p>
-	<span style="font-size:18px;">2013.10-- 中央台办、国台办副主任（简历摘自中共中央台办、国务院台办网站）</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 109天前</small>
 </p>
 <table>
     <tr>
