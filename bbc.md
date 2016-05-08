@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统府据报向即将就职的民进党蔡英文新政府表示，参加加注“一个中国原则”的世界卫生大会（WHA），就是接受“一中原则”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
 </h2>
