@@ -45,7 +45,7 @@
 </h2>
 <p>英国一些园艺工作者在皇家园艺学会的展览上举办了世界裸体园艺日的活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_saudiarabia_reshuffle" target="bbc-mirror">沙特政府大改组意图减少经济对石油依赖</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>英国工党候选人萨迪克·汗（Sadiq Khan）在伦敦市长选举中已经笃定将当选伦敦新市长。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
