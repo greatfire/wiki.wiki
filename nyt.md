@@ -68,7 +68,7 @@
 </h2>
 <p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                    The New York Times                                                            Josh Haner/The New York Times                    15岁的奇扬德·奥瑟曼在小岛上扔石头。这里的很多人对小岛感情深厚。                                        Jos...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160506/c06policy/" target="nyt-mirror">一个拥护特朗普的美国对世界意味着什么</a>
 </h2>
