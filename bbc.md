@@ -75,7 +75,7 @@
 </h2>
 <p>福建三明泰宁县池潭水电站扩建工地发生滑坡事故，中国官方媒体称，泥石流将至少30名工人活埋。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_north_korea_nuclear" target="bbc-mirror">金正恩：朝鲜将履行核不扩散义务</a>
 </h2>

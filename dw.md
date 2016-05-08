@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ijxf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建泰宁泥石流失联人数上升至41人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）福建数日来普降暴雨到大暴雨。当地时间5月8日凌晨5时左右，强降雨在泰宁县引发大型泥石流。据现场报告，滑坡体土石方量约10万余方。泥石流冲毁了中国华电集团所属池潭水电厂扩建工程施工单位的工地宿舍和办公楼。当地出动400多消防人员、武警和医疗人员参加搜救，在现场救出7人，但到周日下午，仍有30余人失联。通往现场一些道路塌方或被洪水淹没增加了救援的难度。</p>
+<p>
+泥石流发生后，泰宁县旅游管委会决定暂时关闭泰宁县所有景区的运营。中国媒体报道，中国国家主席习近平要求福建省和相关部门全力搜救失踪人员，加强监测预报，防止发生次生灾害。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242919/19242372" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19242372_404,00.jpg" alt="China Taining Erdrutsch "></a>
+
+</div> 
+<p>
+中国一再发生重大滑坡灾害。去年12月，深圳一处渣土受纳场因违规作业而导致土石崩塌，渣土和泥浆冲入附近的恒泰裕工业园，造成70多人死亡，数十人受伤，另有33栋建筑物被掩埋或不同程度受损。受灾面积达38万平方米。中国当局当时总计出动了4000多人参加救援和搜救。</p>
+<p>
+近日，重庆、贵州、湖北等地出现暴雨天气。5月7日凌晨，暴雨致川黔铁路因突发坡面泥石流中断行车。泥石流约1200多方。中国今年面临汛情严重的一年。据报道，受强降雨影响，三峡水库入库流量８日８时达到１７８００立方米每秒，为１９９２年实施此项监测以来历史同时刻最高纪录。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ijxf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建泰宁泥石流造成30余人失踪</a>
 </h2>
 <p>
@@ -1202,139 +1227,6 @@ rechts
 <a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8A%A5%E7%A4%BE%E9%81%AD%E8%AD%A6%E6%96%B9%E7%AA%81%E8%A2%AD/a-19095870">警方突袭了报社</a>，以强制手段执行了法庭的接管令。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IjKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆除夕夜事件：首起性侵案开庭</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这名26岁的男子被指控性侵和偷窃。法庭最终宣布此项罪名不成立，科隆地方法院表示，没有证据显示，这名被告是一个性侵、偷窃女性团伙的成员。该团伙将女性包围起来进行侵犯。被害人在庭审时没有识别出这名来自阿尔及利亚的男子。</p>
-<p>
-这是科隆跨年夜性侵案首次开庭。人们在被告身上搜到了受害人的手机。他否认指控，表示电话是从一个熟人那里买的。最终，他因收受赃物，伙同他人撬汽车，被法庭判处六个月缓刑。</p>
-<p>
-被告人23岁的弟弟也被控性侵。他也涉嫌偷窃一名女性手机。此外，这对兄弟涉嫌在去年12月13日试图撬开一辆汽车，偷取车内值钱物品。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18966016">
-<div class="mediaItem" data-media-id="18966016">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160107_001_koeln_01v_sd"><input type="hidden" name="file_duration" value="156"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="科隆性骚扰事件之后"><input type="hidden" name="media_id" value="18966016"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160107_001_koeln_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:36</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>科隆性骚扰事件之后</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18966016">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HZvU%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E+http%3A%2F%2Fdw.com%2Fp%2F1HZvU%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Tumblr-sharing&name=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Weibo-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Renren-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Kaixin-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Digg-sharing&title=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E%2Fav-18966016%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%A7%91%E9%9A%86%E6%80%A7%E9%AA%9A%E6%89%B0%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%90%8E', '18966016', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1HZvU</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>科隆性骚扰事件之后</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>今年二月，法院做出了科隆跨年夜事件的首批宣判，三名涉案人因偷盗被判处不同程度的缓刑。</p>
-<p>
-2015年12月31日夜间，大量年轻男子在科隆火车站附近主要针对年轻女子进行偷盗或性侵。据称，作案者主要是来自北非和阿拉伯的移民群体。迄今为止科隆检方已经收到逾1000份报案，约有一半涉嫌性侵。迄今为止，只有不到10名男性因犯有偷盗罪被判刑。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
