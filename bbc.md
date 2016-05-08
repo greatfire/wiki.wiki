@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_reaction_china_wha" target="bbc-mirror">“一中”争议下台湾将派员参加世界卫生大会</a>
+</h2>
+<p>台湾候任行政院发言人抗议中国大陆国台办称台湾参与世界卫生大会（WHA）“是在一个中国原则下所做的安排”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160508_sleeping_pattern" target="bbc-mirror">科学家通过手机软件分析全球睡眠模式</a>
 </h2>
 <p>生活在亚洲、欧洲的人平均睡眠有何不同？男性和女性睡眠时间谁长水端，科学家通过手机软件做出调查，告诉你结果。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾总统府据报向即将就职的民进党蔡英文新政府表示，参加加注“一个中国原则”的世界卫生大会（WHA），就是接受“一中原则”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_un_iraq_isis_graves" target="bbc-mirror">联合国：伊拉克发现逾五十处IS乱葬坑</a>
 </h2>
 <p>联合国特使称，伊拉克各地已经发现五十余处所谓伊斯兰国处决异己的乱葬坑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_atopodentatus" target="bbc-mirror">云南化石揭示新种史前“怪异”爬行动物</a>
-</h2>
-<p>出土化石显示，生活在2.42亿年前的一种鳄鱼大小物种是最早已知素食海洋爬行动物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
