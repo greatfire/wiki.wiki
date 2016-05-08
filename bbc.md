@@ -21,7 +21,7 @@
 </h2>
 <p>希腊退休金改革与个人收入税征收制度改革，是国际债券人是否同意支付新的金融救援款项的关键。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_exports_imports" target="bbc-mirror">中国4月进出口双下降 低于预期</a>
 </h2>
