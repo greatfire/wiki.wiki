@@ -17,6 +17,138 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ijtd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩自称朝鲜是负责任的核国家</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据朝鲜中央通讯社报道，金正恩还在党代会上表示，"朝鲜将在国际社会面前诚实履行防止核扩散义务，为实现世界无核化而努力"。</p>
+<p>
+金正恩还表示，朝鲜方面已经作好准备，实现与美国之间的关系关系正常化。</p>
+<p>
+朝鲜在此次党代会召开前举行了一系列导弹和其它武器试验。其中的一些试验以失败告终。今年4月底，韩国国防部称，朝鲜进行了一次中程导弹试验，疑似在升空瞬间以失败告终。</p>
+<p>
+在此之前，韩国及美国官员也曾通报称，朝鲜曾于4月15日试射一枚导弹，以纪念前领导人金日成的生日。不过，尚未能证实这是一枚舞水端导弹。美国官员称，这次导弹试验最终以失败告终。</p>
+<p>
+朝鲜不断进行武器测试让国际社会倍感担忧。今年1月，朝鲜进行了该国第4次核试验。3月，联合国再次加强对朝鲜的制裁。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19240870">
+<div class="mediaItem" data-media-id="19240870">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt/2016/beng160506_011_qwinkoreaweb_01g_sd"><input type="hidden" name="file_duration" value="115"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="North Korea holds party congress"><input type="hidden" name="media_id" value="19240870"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt/2016/beng160506_011_qwinkoreaweb_01g.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">01:55</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>North Korea holds party congress</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/30478/19240870">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IjQc%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=North+Korea+holds+party+congress+http%3A%2F%2Fdw.com%2Fp%2F1IjQc%3Ftw&via=dwnews" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=en&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=North%20Korea%20holds%20party%20congress%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Tumblr-sharing&name=North+Korea+holds+party+congress&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_linkedin">
+<a dir="ltr" class="icon share linkedin" target="new" rel="nofollow" href="http://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-linkedin-sharing&title=North+Korea+holds+party+congress&source=DW.COM" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'linkedin')">linkedin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_stumbleupon">
+<a dir="ltr" class="icon share stumbleupon" target="new" rel="nofollow" href="http://www.stumbleupon.com/submit?url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-stumble-sharing&title=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'stumbleupon')">stumble</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Digg-sharing&title=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_reddit">
+<a dir="ltr" class="icon share reddit" target="new" rel="nofollow" href="http://www.reddit.com/submit?url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-reddit-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'reddit')">reddit</a>
+</span>
+
+
+
+<span dir="ltr" class="share_delicious">
+<a dir="ltr" class="icon share delicious" target="new" rel="nofollow" href="http://del.icio.us/post?v=2&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-del.icio.us-sharing&title=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'delicious')">del.icio.us</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Newsvine-sharing&tags=&blurb=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1IjQc</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>North Korea holds party congress </h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+本次召开的朝鲜党代会是朝鲜劳动党第七次全国代表大会，大约3400名代表出席参加了这届党代会。距离上一届党代会的召开已经时隔36年。外界也不清楚这一届党代会会持续多长时间。</p>
+<p>
+虽然近百名外国记者登记报道朝鲜这一届党代会，但到目前为止，外国记者只获准在会场外眺望大会礼堂。金正恩在党大会开幕式上的讲话中盛赞朝鲜1月进行的核试验和2月发射的卫星是"历史性的里程碑"。</p>
+<p>
+外界推测朝鲜劳动党拥有300万至400万党员。朝鲜总人口数量约为2500万人。2011年年底，金正恩上台后，他并没有延续父亲金正日的执政风格，而是越来越像他的祖父金日成靠拢。1998年修改的朝鲜民主主义人民共和国宪法将金日成定义为"共和国永远的主席"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ijq8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前东德末代领导人遗孀在智利去世</a>
 </h2>
 <p>
@@ -1238,217 +1370,6 @@ rechts
 <p>
 <br><em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IjCP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中海军：一边斗嘴 一边握手</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）正在随旗舰"蓝岭号"两栖指挥舰访问上海的美军第七舰队司令、海军中将约瑟夫·奥库安（Joseph Aucoin）5月6日表示，尽管之前中国拒绝美军航母"约翰·C· 斯坦尼斯号"战斗群停靠香港，但这一"小小困难"（minor hurdle）不会成为两军发展关系的阻碍。</p>
-<p>
-上周，美国国务院表示中国
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%92%E7%BB%9D%E7%BE%8E%E5%86%9B%E8%88%AA%E6%AF%8D%E5%81%9C%E9%9D%A0%E9%A6%99%E6%B8%AF/a-19226007">拒绝斯坦尼斯号停靠香港</a>。</p>
-<p>
-4月15日，美国国防部长卡特在访问菲律宾期间曾与该国国防部长加斯明一起乘坐军用运输机，登上正在南中国海进行巡航的"斯坦尼斯号"。</p>
-<p>
-中国官媒新华社引述"观察人士"称，中国拒绝"斯坦尼斯号"访港，是对该航母充当美军在南海挑衅"急先锋"的小小惩戒。</p>
-<p>
-奥库安周五在香港则表示，他并不清楚斯坦尼斯号被拒绝停靠香港是何原因，同时表示这个问题应该问中国政府。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19239989/19240056" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19240056_401,00.jpg" alt="USA Flugzeugträger USS John C. Stennis" title="美军航母约翰·C· 斯坦尼斯号（资料图片）"></a>
-<p>美军航母"约翰·C· 斯坦尼斯号"（资料图片）</p>
-</div>
-<p>中国并未就此给出官方理由，但此前曾发生过类似先例，每当中美两国在诸如台湾问题或南中国海问题上发生政治或军事冲突时，中方便会拒绝美国军舰停靠香港。比如2001年中美军机相撞事件发生后，美军舰访问中国港口的申请就曾遭拒绝。</p>
-<p>
-尽管美中近来尤其围绕南中国海争议不断，但两国海军的关系却似乎并未受到根本性损害。双方逐步加大接触层面，并就一系列行为准则达成协议，以避免在海上"擦枪走火"。</p>
-<p>
-<b>美军：中国将参加"环太军演"</b></p>
-<p>
-本月，中美海军还与东盟十国共同举行了一场海上训练。此外，奥库安周五还透露，中国将参加两年一度在夏威夷举行的"环太平洋军演"。这一军事演习被视为全球范围内规模最大的海上军演。</p>
-<p>
-奥库安表示，"这是增进彼此了解、密切合作的一种途径，这样我们就能互相帮助，尤其是在诸如人道主义援助或救灾方面。"</p>
-<p>
-中国媒体此前报道称，中国海军将在南中国海进行一场海上军事战斗演习，三艘军舰已经为此于周三启程前往演习区域。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="中国南海“微整形”工程 效果清晰可见" data-id="18560709" data-date="20150703" data-datetime="201507031657">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558429_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="接近完工">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>接近完工</h2>
-<p>今年6月28日拍摄的卫星图像显示，中国在存在主权争议的永暑礁（Fiery Cross Riff）修建的一条3000米长的飞机跑道修建已经进入尾声。理论上，该跑道足以满足空客A380机型的起降。与7个月之前的卫星图像比较，中国在南中国海人工岛屿的建造速度惊人。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270381_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="岛上设施">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>岛上设施</h2>
-<p>这张卫星图片是去年11月拍摄的，人们可以看到岛上正在进行建造工程。据悉，岛屿上已经设有一个直升机停机坪，一个300米长的码头，还有面积大到足以停靠军队油轮的海港。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558433_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="赤瓜礁">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>赤瓜礁</h2>
-<p>中国在争议海域填的首个海造地工程之一就是在赤瓜礁（South Johnson Reef）进行的。赤瓜礁由中国实际控制。这张最近拍摄的图片可以看到，岛上北端一座雷达塔的修建接近完工。华盛顿战略与国际研究中心下属机构亚洲海事透明倡议（AMTI）表示，岛屿中心位置可能修建了一座大型的多层军事基地。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18389801_303,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="军事基地？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>军事基地？</h2>
-<p>自从今年年初，在斯普拉特利群岛（Spratly Islands，中国称为南沙群岛)之内的美济礁（Mischief Reef）附近，中国也开始大兴土木。专家推测，美济礁未来可能会成为中方的海军军事基地。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17993844_303,00.jpg" alt="EINSCHRÄNKUNG Projekt IHS Jane’s " title="飞速建设">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>飞速建设</h2>
-<p>南熏礁（Gaven-Riff）的人工岛工程始于2014年，施工速度很快，已经填海造出11.4万平方米土地。对比2014年3月的左图和2014年8月的右图，一座人工新岛赫然成形。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270389_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="防空塔">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>防空塔</h2>
-<p>根据亚洲海事透明倡议，自2003年起，中国就在南熏礁部署了军力。专家们表示，岛上主广场上似乎建立一个防空塔。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270391_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="如何造岛">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>如何造岛</h2>
-<p>扩张岛礁的基本流程是从海底疏浚砂石，倒在浅滩上，砂会聚集至高水位线以上，之前岸床或者岛礁的位置就被隐藏起来。然后用推土机等工具将砂子弄平。建造完想要的土地面积后，岛屿周边工人要建立壁垒，防止侵蚀和风暴潮。之后就开始建造各种设施。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15847554_303,00.jpg" alt="Karte Südchinesisches Meer Chinesisch" title="“沙土长城”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>“沙土长城”</h2>
-<p>中国对南中国海上约90%的区域提出领土要求，而菲律宾、越南、马来西亚、文莱等国也对这块资源丰富的水域提出主权要求。南中国海是重要的世界贸易航运通道，每年都有价值约5万亿美元的货物经由该海域运往全球各地。中国的填海造地被美国军方称为“沙土长城”工程，美国对建造人工岛屿的意图表示严重关切。北京认为，其对南中国海拥有“历史性权利”。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18491654_303,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国的担忧">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>美国的担忧</h2>
-<p>华盛顿担心，中国在南中国海地区军事层面的努力会削弱美国在太平洋地区的海军和经济力量。美国考虑派遣美国军机和军舰进入南中国海新造岛礁12海里内海域。华盛顿一再向北京和其他在争议海域进行填海的国家结束工程，但北京对此表示拒绝。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17081533_303,00.jpg" alt="Thunfischschwarm" title="生态影响 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>生态影响 </h2>
-<p>菲律宾政府表示，中国的人工造岛活动对南中国海的“生物多样性和生态平衡造成不可逆转的广泛破坏”。并且，珊瑚礁系统因此遭到破坏，导致周边沿海国家每年蒙受1亿美元的经济损失。</p>
-<p class="author">
-作者: Gabriel Domínguez
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>近年来，中国的南海政策日益咄咄逼人，在多处岛礁营造人工岛屿，建设军事和民用设施。而美国将中方此举视为对于南中国海航行自由的威胁，并派出飞机和军舰在这一区域展开巡航行动，以示抗衡。</p>
-<p>
-在被问及这一问题时，奥库安否认美军在南中国海海域的行动引发地区局势紧张。他表示，美军的目的在于确保国际水域的海上通道。他同时呼吁中方合作维护该地区的和平与安全。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
