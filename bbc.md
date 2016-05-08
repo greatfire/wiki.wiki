@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_north_korea_nuclear" target="bbc-mirror">金正恩：朝鲜将履行核不扩散义务</a>
+</h2>
+<p>朝鲜官媒引述最高领导人金正恩表示，朝鲜将会履行核不扩散义务，并声称在国家主权受到威胁时才会使用核武。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>
 <p>墨西哥将再度被捕的大毒枭“矮子”古兹曼转押到距离美国边境不远的监狱。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>加拿大公共安全部长古德尔表示，在未来24小时之内，艾伯塔省蔓延的大片森林野火面积可能会扩大一倍。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160507_china_military_services" target="bbc-mirror">中国军警展开全面停止有偿服务试点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160506_uk_london_khan" target="bbc-mirror">英国工党候选人当选伦敦首位穆斯林市长</a>
 </h2>
 <p>英国工党候选人萨迪克·汗（Sadiq Khan）在伦敦市长选举中击败保守党候选人，当选伦敦新市长。这是首次由穆斯林族裔担任伦敦市长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160506_taiwan_japan" target="bbc-mirror">马英九重申冲之鸟不是日本领土</a>
-</h2>
-<p>台湾总统马英九在接见到访的日本首相安倍晋三的弟弟岸信夫时，重申日本不能宣称冲之鸟是大陆架延伸的礁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
