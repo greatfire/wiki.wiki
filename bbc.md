@@ -39,7 +39,7 @@
 </h2>
 <p>墨西哥将再度被捕的大毒枭“矮子”古兹曼转押到距离美国边境不远的监狱。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_uk_naked_gardening_day" target="bbc-mirror">英国园艺工作者举办裸体园艺日活动</a>
 </h2>
