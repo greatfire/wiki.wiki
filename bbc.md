@@ -51,7 +51,7 @@
 </h2>
 <p>中国4月份的进出口额均下降，而且降幅超过预期。这让一些对中国经济的乐观估计降温。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_vietnam_taiwan_pollution_demo" target="bbc-mirror">越南警方逮捕抗议台湾企业污染海洋示威者</a>
 </h2>
