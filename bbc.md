@@ -33,7 +33,7 @@
 </h2>
 <p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_canada_fire" target="bbc-mirror">加拿大森林野火面积可能会扩大一倍</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾大选周一投票，各竞选人周末在马尼拉展开最后造势活动，南海争议仍是一大焦点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_un_iraq_isis_graves" target="bbc-mirror">联合国：伊拉克发现逾五十处IS乱葬坑</a>
 </h2>
