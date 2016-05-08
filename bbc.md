@@ -129,7 +129,7 @@
 </h2>
 <p>BBC驻美记者认为，特朗普非寻常政客；美国人对政治社会现状的不满正把他推向白宫。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160506_profile_sadiqkhan" target="bbc-mirror">新闻人物：伦敦新市长萨迪克·汗</a>
 </h2>
