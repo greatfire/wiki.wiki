@@ -33,7 +33,7 @@
 </h2>
 <p>中国前财政部部长项怀诚表示，自2014年成为资本输出国以来，“走出去”成功与否对中国是一个新考验。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_reaction_china_wha" target="bbc-mirror">“一中”争议下台湾将派员参加世界卫生大会</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>上百名越南人周日上街抗议台湾企业台塑越南钢铁厂污染海洋，造成越南中部沿海鱼群大量死亡，越南警方介入示威，将多人带走拘留。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_flight_delay_italian_economist" target="bbc-mirror">乘客飞机上算数学方程引怀疑致航班延误</a>
 </h2>
