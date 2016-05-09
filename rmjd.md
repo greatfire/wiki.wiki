@@ -21,7 +21,7 @@
       
       </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//tebiebaodao/20160509/15528.html" target="rmjd-mirror">“莆田系”北京德胜门中医院年赚3亿 </a>
 </h2>
@@ -30,7 +30,7 @@
       
       </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20160509/15527.html" target="rmjd-mirror">福建山体滑坡已致39人失联  </a>
 </h2>

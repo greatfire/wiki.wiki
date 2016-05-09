@@ -111,7 +111,7 @@
 </h2>
 <p>在周一欧元区财长举行关键会议之前，希腊议会通过退休金制度及个人收入税征收制度改革，期望争取欧盟继续援助希腊债务危机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_canada_wildfire" target="bbc-mirror">加拿大丛林大火“吞噬麦克默里堡20%家园”</a>
 </h2>
