@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 今天的内容来啦：【姿势对了，走路也能瘦肚腩！3个月瘦17厘米！】<br><img src="http://ww1.sinaimg.cn/large/abb913fcgw1f3p3qxvnbxj20k00zk40z.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3973222040683836" target="freeweibo-mirror">回复@这是一块努力的橡皮:看来，魏则西是个挺正常的爱国青年，…</a>
 </h2>
@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM 第一个笑尿了</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3973106718906684" target="freeweibo-mirror">无风起浪？//@浪浪浪之魂: 支持习总，支持公平，支持正义。</a>
 </h2>
