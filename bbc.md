@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦警告，如果英国公众投票脱离欧盟，那么欧洲和平或处在危险中。不过，主张脱离欧盟的声音说，欧盟带来不稳定力量。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_korea_kim_jung_un_new_title" target="bbc-mirror">朝鲜劳动党七大闭幕 金正恩又获一新头衔</a>
 </h2>

@@ -474,7 +474,7 @@ Ipsos-MORI是在3月25日至4月8日进行该项调查的。</p>
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"红歌会"事件惹争议</a>
 </h2>
@@ -512,7 +512,7 @@ Ipsos-MORI是在3月25日至4月8日进行该项调查的。</p>
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkDL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾：派员参加世卫大会不代表承认"一中"</a>
 </h2>
