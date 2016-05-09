@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯军队在莫斯科市中心游行阅兵以纪念前苏联在二战中击败纳粹德国71周年，部分俄军最新武器在阅兵中亮相。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_panama_papers_database_public" target="bbc-mirror">“巴拿马文件”继续发酵 数据库公诸于众</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>由于发现几名考生的高科技作弊行为，三千名泰国学生将被迫重新参加牙科入学考试。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_cameron_leave_eu_peace" target="bbc-mirror">首相卡梅伦警告英国脱欧会使和平受到威胁</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>戴眼镜的66岁中国女子杨凤兰可能不是多数人想象中的走私象牙头目，但坦桑尼亚调查人员说，此人就是这个身份。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_candidates" target="bbc-mirror">菲总统选举：引争议候选人杜特蒂遥遥领先</a>
 </h2>
