@@ -51,7 +51,7 @@
 </h2>
 <p>金正恩的头衔有：朝鲜劳动党第一书记、国防委员会第一委员长、和朝鲜人民军最高司令官。新头衔表明他的权力得到进一步巩固。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_weizexi_investigation_second_hospital" target="bbc-mirror">“魏则西事件”调查：整治武警二院虚假信息和医疗广告</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>文革是中共的一块伤疤。今天的中国民间，虽有纪念文革的冲动，但文革，无论是原版还是新版，都不可能重来。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_tanzania_china_ivory_queen" target="bbc-mirror">坦桑尼亚法庭再次推迟“象牙女王”杨凤兰案</a>
 </h2>
