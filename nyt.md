@@ -32,7 +32,7 @@
 </h2>
 <p>我和妻子为死囚举办了一个艺术展，向人们展示铁窗内的真实世界。普列托提交了他的绘画作品。在他被处决前，我给他打了最后一通电话。                                                                                                                                                                                                                                              ...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160509/t09chinamiao/" target="nyt-mirror">寻一抹青黛：苗族染布工匠的返朴归真之旅</a>
 </h2>
