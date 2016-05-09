@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_tanzania_china_ivory_queen" target="bbc-mirror">坦桑尼亚法庭再次推迟“象牙女王”杨凤兰案</a>
+</h2>
+<p>坦桑尼亚法院再度推迟开审中国女商人杨凤兰案，这位“象牙女王”涉嫌将至少700头大象的象牙走私出境。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_facebook_trademark_china" target="bbc-mirror">Facebook在中国打赢商标抢注官司</a>
 </h2>
 <p>中国北京市高级人民法院判决以“face book”做商标的中国厂商故意抄袭，判决撤销其注册，商标拥有人美国Facebook公司胜诉。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现26具遇难者遗体。截至星期一（5月9日）下午15时，仍有失联人员13名。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现19具遗体仍有20人失联</a>
 </h2>
 <p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现19具遇难者遗体。截至星期一（5月9日）中午12时，仍有失联人员20名。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_north_korea_bbc" target="bbc-mirror">朝鲜拘留BBC采访队侦讯后将其驱逐出境</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>菲律宾总统大选星期一（5月9日）开始投票。由于担心发生暴力事件，当局在全国各地部署了逾10万名警察，强化安保。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_china_fishing_vessel_collision" target="bbc-mirror">中国扣留涉嫌撞沉山东渔船的外籍货船人员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_flight_delay_italian_economist" target="bbc-mirror">乘客飞机上算数学方程引怀疑致航班延误</a>
 </h2>
 <p>一名意大利经济学者在飞机上运算一组微分议程，引起旁边乘客的怀疑并报告航班工作人员，致使航班发生延误。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_australia_dissolution" target="bbc-mirror">特恩布尔正式解散澳大利亚议会提前大选</a>
-</h2>
-<p>澳大利亚总理特恩布尔宣布提前于7月2日举行联邦大选，其竞选活动期将是该国史上最长的一次。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
