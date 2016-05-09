@@ -134,7 +134,7 @@
 </h2>
 <p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                Josh Haner/The New York Times                路易斯安那州东南部的让·查尔斯岛。这里洪水频发，正在慢慢被海水淹没。4800万美元的联邦拨款将被用于安置这里的居民。                                    Josh Haner/The New York Times                    3岁的艾米娅·布鲁内坐在通过她家的桥上...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160506/t06italy/" target="nyt-mirror">意大利最高法院：为生存偷窃食物无罪</a>
 </h2>
