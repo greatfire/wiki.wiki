@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160509_uk_chilcot_report_date" target="bbc-mirror">伊战调查报告几经周折 英国确定发表日期</a>
+</h2>
+<p>英国官方调查委员会主席柴考特表示，英国卷入伊拉克战争的调查报告将于7月6日发表。 首相卡梅伦表示，报告发表日期的公布是个“好消息”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_auction_hitler_statue" target="bbc-mirror">希特勒下跪雕塑拍卖1720万美元成交</a>
 </h2>
 <p>意大利艺术家卡特兰展示的一尊希特勒下跪雕像在纽约的佳士得拍卖会拍出1720万美元天价，创下该艺术家作品拍卖的世界纪录。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>将全球逃漏税内情曝光的“巴拿马文件”继续发酵，国际调查记者联盟将这些文件的数据库公诸于众。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160509_health_yoghurt" target="bbc-mirror">和肥胖作斗争 酸奶难脱干系</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>中国政府就“魏则西事件”联合调查组说，百度搜索相关关键词竞价排名结果客观上对魏则西选择就医产生了影响。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_school_bulling_method" target="bbc-mirror">中国拟对中小学“校园欺凌”展开专项治理</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现19具遗体仍有20人失联</a>
 </h2>
 <p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现19具遇难者遗体。截至星期一（5月9日）中午12时，仍有失联人员20名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_north_korea_bbc" target="bbc-mirror">朝鲜拘留BBC采访队侦讯后将其驱逐出境</a>
-</h2>
-<p>BBC记者傅东飞等三人摄制队在朝鲜首都平壤结束采访之际被当局拘留，继而驱逐出境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
