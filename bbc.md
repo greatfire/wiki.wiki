@@ -39,7 +39,7 @@
 </h2>
 <p>菲律宾总统大选星期一（5月9日）开始投票。由于担心发生暴力事件，当局在全国各地部署了逾10万名警察，强化安保。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_china_fishing_vessel_collision" target="bbc-mirror">中国扣留涉嫌撞沉山东渔船的外籍货船人员</a>
 </h2>
