@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160509_press_review_china_mes" target="bbc-mirror">英媒：英国人红卫兵柯马凯谈文革五十年</a>
+</h2>
+<p>曾是红卫兵的英国人柯马凯（Michael Crook）说：“我们那时候都认为，毛主席发动的（文化大革命）是一件了不起的事。”</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160509_cr_cultural_revolution_china_today_comment" target="bbc-mirror">点评中国：纪念文革的冲动和“反文革”的基础</a>
 </h2>
 <p>文革是中共的一块伤疤。今天的中国民间，虽有纪念文革的冲动，但文革，无论是原版还是新版，都不可能重来。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_vietnam_taiwan_pollution_demo" target="bbc-mirror">越南警方逮捕抗议台湾企业污染海洋示威者</a>
 </h2>
 <p>上百名越南人周日上街抗议台湾企业台塑越南钢铁厂污染海洋，造成越南中部沿海鱼群大量死亡，越南警方介入示威，将多人带走拘留。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_flight_delay_italian_economist" target="bbc-mirror">乘客飞机上算数学方程引怀疑致航班延误</a>
-</h2>
-<p>一名意大利经济学者在飞机上运算一组微分议程，引起旁边乘客的怀疑并报告航班工作人员，致使航班发生延误。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
