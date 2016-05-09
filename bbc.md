@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_baidu_weizexi_investigation_results" target="bbc-mirror">“魏则西事件”中国官方调查组：百度必须整改</a>
+</h2>
+<p>中国政府就“魏则西事件”联合调查组说，百度搜索相关关键词竞价排名结果客观上对魏则西选择就医产生了影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160509_press_review_china_mes" target="bbc-mirror">英媒：英国人红卫兵柯马凯谈文革五十年</a>
 </h2>
 <p>曾是红卫兵的英国人柯马凯（Michael Crook）说：“我们那时候都认为，毛主席发动的（文化大革命）是一件了不起的事。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160508_vid_short_attenborough_at_90" target="bbc-mirror">视频：BBC自然科学泰斗大卫·艾登堡精彩90</a>
 </h2>
 <p>BBC自然科学电视节目主持人大卫·艾登堡爵士迎来90大寿，让我们重温其广播事业的精彩瞬间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_exports_imports" target="bbc-mirror">中国4月进出口双下降 低于预期</a>
-</h2>
-<p>中国4月份的进出口额均下降，而且降幅超过预期。这让一些对中国经济的乐观估计降温。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
