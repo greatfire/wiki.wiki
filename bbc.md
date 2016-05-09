@@ -57,7 +57,7 @@
 </h2>
 <p>曾是红卫兵的英国人柯马凯（Michael Crook）说：“我们那时候都认为，毛主席发动的（文化大革命）是一件了不起的事。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160509_fooc_north_korea_shopping" target="bbc-mirror">记者来鸿：平壤经历“迷你腾飞”？</a>
 </h2>
