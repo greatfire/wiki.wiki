@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160509/t09mag-rhodes1/" target="nyt-mirror">白宫笔杆子（一）：用创意写作讲述美国故事</a>
+</h2>
+<p>过去七年，奥巴马的重要演讲以及整个白宫的公关战略都出自本·罗兹之手。他曾经只是个名不见经传的小说作家。9·11事件让他投身政治，成为美国故事的主笔。                Doug Mills/The New York Times                                试想年轻的他站在北威廉斯堡湖滨的一个投票站，那天是2001年9月11日，也是纽约市的选举日。他望着飞机撞向世贸中心双子塔，那令人难忘的一刻先是让人感到绝对无法置信，继之而来的是震惊和慌乱，最后变成了持久的恐惧。后来，这一幕总是莫名让他想起唐·德里罗(Don DeLillo)的小说《地下世界》(Un...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160509/c09harris/" target="nyt-mirror">提防中国，他要求美军做好“今夜开战”准备</a>
 </h2>
 <p>作为美军在亚太地区的总指挥官，海军上将哈里斯敲打中国的时候毫不留情。他激烈的言辞不仅激怒北京，也让华盛顿为难。哈里斯说，警惕潜在的敌人是军人职责。                Cliff Owen/Associated Press                “我要说我是一个军人，观察事情会阴暗一些，这是我的职责。”——小哈利·B·哈里斯上将                檀香山——他把中国称为“挑衅者和扩张主义者”，指责它“用海沙建起一座长城”，“显而易见”将西太平洋争议水域“军事化”。“除非认为地球是平的，你才不会这么想，”他有一次在国会露面时说。这些话出自美国负责亚太地区军事行动的指...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160506/c06northkoreaexplainer/" target="nyt-mirror">5个问题解读朝鲜劳动党七大</a>
 </h2>
 <p>朝鲜劳动党第七次全国代表大会周五开幕。分析人士称此次会议或将把朝鲜定义为一个核武国家，并以此巩固金正恩的领导地位。会议或将标志着金正恩时代的正式开启。                Wong Maye-E/Associated Press                周四，朝鲜首都平壤文化会馆外装饰的劳动党旗帜。                                    Wong Maye-E/Associated Press                    朝鲜领导人金正恩将自己宣传为一位可以凭借核武器维护本国“独立与尊严”的领导人。                   ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">第一批美国气候难民，何处是家园</a>
-</h2>
-<p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                    The New York Times                                                            Josh Haner/The New York Times                    15岁的奇扬德·奥瑟曼在小岛上扔石头。这里的很多人对小岛感情深厚。                                        Jos...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
