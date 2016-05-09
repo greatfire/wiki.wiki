@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160509_cr_cultural_revolution_china_today_comment" target="bbc-mirror">点评中国：纪念文革的冲动和“反文革”的基础</a>
+</h2>
+<p>文革是中共的一块伤疤。今天的中国民间，虽有纪念文革的冲动，但文革，无论是原版还是新版，都不可能重来。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_facebook_trademark_china" target="bbc-mirror">Facebook在中国打赢商标抢注官司</a>
 </h2>
 <p>中国北京市高级人民法院判决以“face book”做商标的中国厂商故意抄袭，判决撤销其注册，商标拥有人美国Facebook公司胜诉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_australia_dissolution" target="bbc-mirror">特恩布尔正式解散澳大利亚议会提前大选</a>
 </h2>
 <p>澳大利亚总理特恩布尔宣布提前于7月2日举行联邦大选，其竞选活动期将是该国史上最长的一次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160508_football_ac_milan_deal_speculation" target="bbc-mirror">AC米兰足球俱乐部“或与中国财团谈判”</a>
-</h2>
-<p>尽管AC米兰老板贝卢斯科尼表示更希望由意大利人接手这家财政不稳的欧洲豪门俱乐部，但有消息指来自中国的财团可能将在下周与米兰展开谈判。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

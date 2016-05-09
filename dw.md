@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"红歌会"事件惹争议</a>
 </h2>
@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkDL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾：派员参加世卫大会不代表承认"一中"</a>
 </h2>
