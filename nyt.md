@@ -140,7 +140,7 @@
 </h2>
 <p>朝鲜劳动党第七次全国代表大会周五开幕。分析人士称此次会议或将把朝鲜定义为一个核武国家，并以此巩固金正恩的领导地位。会议或将标志着金正恩时代的正式开启。                Wong Maye-E/Associated Press                周四，朝鲜首都平壤文化会馆外装饰的劳动党旗帜。                                    Wong Maye-E/Associated Press                    朝鲜领导人金正恩将自己宣传为一位可以凭借核武器维护本国“独立与尊严”的领导人。                   ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">第一批美国气候难民，何处是家园</a>
 </h2>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_weizexi_investigation_second_hospital" target="bbc-mirror">“魏则西事件”调查：整治武警二院虚假信息和医疗广告</a>
+</h2>
+<p>21岁的中国大学生魏则西通过百度搜索后，在武警二院寻求治疗罕见病症，最终不治身亡，也将武警二院推向风暴之眼。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_ivory_queen_yangfenglan" target="bbc-mirror">新闻人物：中国“象牙女王”杨凤兰是谁？</a>
 </h2>
 <p>戴眼镜的66岁中国女子杨凤兰可能不是多数人想象中的走私象牙头目，但坦桑尼亚调查人员说，此人就是这个身份。</p>
@@ -35,11 +41,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_school_bulling_method" target="bbc-mirror">中国拟对中小学“校园欺凌”展开专项治理</a>
+</h2>
+<p>中国教育部下发《关于开展校园欺凌专项治理的通知》，要求各地中小学对学生之间欺凌行为予以专项治理。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160509_press_review_china_mes" target="bbc-mirror">英媒：英国人红卫兵柯马凯谈文革五十年</a>
 </h2>
 <p>曾是红卫兵的英国人柯马凯（Michael Crook）说：“我们那时候都认为，毛主席发动的（文化大革命）是一件了不起的事。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160509_fooc_north_korea_shopping" target="bbc-mirror">记者来鸿：平壤经历“迷你腾飞”？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_world_afghanistan_bus_crash" target="bbc-mirror">阿富汗公交与油罐车相撞导致73人死亡</a>
 </h2>
 <p>BBC从阿富汗卫生部获悉，两部公交车在阿富汗的一条主要交通干道上与一辆油罐车相撞，导致73人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_economy" target="bbc-mirror">从资本输入国到输出国 中国“面临新考验”</a>
-</h2>
-<p>中国前财政部部长项怀诚表示，自2014年成为资本输出国以来，“走出去”成功与否对中国是一个新考验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_reaction_china_wha" target="bbc-mirror">“一中”争议下台湾将派员参加世界卫生大会</a>
-</h2>
-<p>台湾候任行政院发言人抗议中国大陆国台办称台湾参与世界卫生大会（WHA）“是在一个中国原则下所做的安排”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
