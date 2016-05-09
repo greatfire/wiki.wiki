@@ -39,7 +39,7 @@
 </h2>
 <p>BBC从阿富汗卫生部获悉，两部公交车在阿富汗的一条主要交通干道上与一辆油罐车相撞，导致73人死亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_economy" target="bbc-mirror">从资本输入国到输出国 中国“面临新考验”</a>
 </h2>
