@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160509/t09rings/" target="nyt-mirror">男人为什么不戴婚戒？</a>
+</h2>
+<p>不少男性不戴婚戒，包括特朗普、Jay Z、威廉王子等名人。心理学家认为，不戴婚戒可能反映了一种想要获得自由的潜意识。但也有人不在乎这种旧俗。                Left, Scott Olson/Getty Images; right, Rebecca Smeyne for The New York Times.                特朗普（左）与Jay Z，二人都没有佩戴婚戒。Jay Z和他的妻子碧昂斯的手指上刺有情侣纹身。                                    Swerzey/Agence France-Presse — Getty I...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160509/t09mag-rhodes1/" target="nyt-mirror">白宫笔杆子（一）：用创意写作讲述美国故事</a>
 </h2>
 <p>过去七年，奥巴马的重要演讲以及整个白宫的公关战略都出自本·罗兹之手。他曾经只是个名不见经传的小说作家。9·11事件让他投身政治，成为美国故事的主笔。                Doug Mills/The New York Times                                试想年轻的他站在北威廉斯堡湖滨的一个投票站，那天是2001年9月11日，也是纽约市的选举日。他望着飞机撞向世贸中心双子塔，那令人难忘的一刻先是让人感到绝对无法置信，继之而来的是震惊和慌乱，最后变成了持久的恐惧。后来，这一幕总是莫名让他想起唐·德里罗(Don DeLillo)的小说《地下世界》(Un...</p>
@@ -141,12 +147,6 @@
 <p>4月的一周中，有四名美国幼儿不慎开枪打死自己。他们的家庭成员有的因此受到刑事指控。类似事件在美国平均每周发生两起。这是不幸的意外，还是枪支管控之失？                Melissa Golden for The New York Times                本周，4岁的扎伊·德西尔德斯在位于佐治亚州石头山的家中。上周，德西尔德斯在她祖母位于得克萨斯州阿灵顿的家中，从一个背包里拽出一把手枪，开枪打伤了她叔叔的腿。                                    Haven Parrish, Jr.                    沙奎尔呆在...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160506/c06northkoreaexplainer/" target="nyt-mirror">5个问题解读朝鲜劳动党七大</a>
-</h2>
-<p>朝鲜劳动党第七次全国代表大会周五开幕。分析人士称此次会议或将把朝鲜定义为一个核武国家，并以此巩固金正恩的领导地位。会议或将标志着金正恩时代的正式开启。                Wong Maye-E/Associated Press                周四，朝鲜首都平壤文化会馆外装饰的劳动党旗帜。                                    Wong Maye-E/Associated Press                    朝鲜领导人金正恩将自己宣传为一位可以凭借核武器维护本国“独立与尊严”的领导人。                   ...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
