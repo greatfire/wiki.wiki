@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_candidates" target="bbc-mirror">菲总统选举：引争议候选人杜特蒂遥遥领先</a>
+</h2>
+<p>菲律宾投票选举新总统和地方领导人。在五位总统候选人中，大胆直言的达沃市市长杜特蒂是在民调中领先的热门候选人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_baidu_weizexi_investigation_results" target="bbc-mirror">“魏则西事件”中国官方调查组：百度必须整改</a>
 </h2>
 <p>中国政府就“魏则西事件”联合调查组说，百度搜索相关关键词竞价排名结果客观上对魏则西选择就医产生了影响。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>在周一欧元区财长举行关键会议之前，希腊议会通过退休金制度及个人收入税征收制度改革，期望争取欧盟继续援助希腊债务危机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_canada_wildfire" target="bbc-mirror">加拿大丛林大火“吞噬麦克默里堡20%家园”</a>
 </h2>
 <p>加拿大国会议员对BBC称，艾伯塔省仍未受控的丛林大火已经把油砂重镇麦克默里堡的20%民居化为灰烬。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_election_security" target="bbc-mirror">菲律宾大选投票开始　当局强化各地安保</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_greece_pension_protest" target="bbc-mirror">希腊民众议会外集会抗议退休金改革</a>
 </h2>
 <p>希腊退休金改革与个人收入税征收制度改革，是国际债券人是否同意支付新的金融救援款项的关键。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160508_vid_short_attenborough_at_90" target="bbc-mirror">视频：BBC自然科学泰斗大卫·艾登堡精彩90</a>
-</h2>
-<p>BBC自然科学电视节目主持人大卫·艾登堡爵士迎来90大寿，让我们重温其广播事业的精彩瞬间。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
