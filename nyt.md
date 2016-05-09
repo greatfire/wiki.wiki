@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20141010/c10nkorea/" target="nyt-mirror">金正恩多日未公开露面引发猜测</a>
+</h2>
+<p>金正恩五周未现身，在惯用领导人亮相凝聚民心的朝鲜实属少见。但美韩官员认为，金正恩应该只是疾病缠身，目前并无迹象表明朝鲜发生政变。朝媒照常日日歌颂金的恩德。                Korea Central News Agency, via Reuters                金正恩7月在朝鲜平壤。他自9月3日起便自公众视野中消失。                韩国首尔——在大多数国家，显示领导人一瘸一拐走路的视频片断可能会产生一些好奇。但是，在严密控制的朝鲜，这种镜头、加上该国的统治者金正恩从公众视野中消失五周的情况，已在外交官员和分析人士中引发了无休止的争论，他们总在留心...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160509/c09koreanuke/" target="nyt-mirror">金正恩：朝鲜已成为核国家，不会率先使用核武</a>
 </h2>
 <p>金正恩在党代会上发言，称朝鲜已经成为核国家，核威慑力将成为对抗美国的筹码；但他也表示，朝鲜将履行不扩散核武器承诺，不率先使用核武器；愿与敌对国家改善关系。                Photographs by Korean Central News Agency, via Reuters                朝鲜领导人金正恩在劳动党代表大会上发言。                                    Korean Central News Agency, via Reuters                    金正恩在朝鲜执政党劳动党的代表大会上讲话。 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160506/c06cong/" target="nyt-mirror">美国众议院议长瑞安：现阶段不支持特朗普</a>
 </h2>
 <p>瑞安称自己还“没准备好”支持特朗普。这位目前位阶最高的共和党人曾表示会支持本党提名人，但也多次批评特朗普的观点和政策。瑞安说共和党人需要能体现本党准则的旗手。                Drew Angerer for The New York Times                上周，保罗·D·瑞安在国会山。                华盛顿——众议院议长、当今美国位阶最高的民选共和党人保罗·D·瑞安(Paul D. Ryan)在周四表示，他还“没准备好”支持共和党提名大热人选唐纳德·J·特朗普(Donald J. Trump)。兼任共和党全国大会(Republican Nat...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160505/c05poll/" target="nyt-mirror">民调显示希拉里支持率大幅领先特朗普</a>
-</h2>
-<p>54%的受访者支持希拉里，41%支持特朗普。希拉里的支持者中有51%的人表示，选择希拉里是为了抵制特朗普。民调还表明，桑德斯对决特朗普的胜算比希拉里更大。                Ty Wright for The New York Times                周二，希拉里·克林顿在俄亥俄州阿森斯的Jackie O’s啤酒厂向支持者发表演讲。                就在曼哈顿商人唐纳德·J·特朗普(Donald J. Trump)成为共和党总统提名大热人选之后不久，一项新的全美民意调查结果出炉，显示希拉里·克林顿(Hillary Clinton)大幅领先于他。周三上...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
