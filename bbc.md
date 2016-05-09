@@ -75,7 +75,7 @@
 </h2>
 <p>21岁的中国大学生魏则西通过百度搜索后，在武警二院寻求治疗罕见病症，最终不治身亡，也将武警二院推向风暴之眼。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_ivory_queen_yangfenglan" target="bbc-mirror">新闻人物：中国“象牙女王”杨凤兰是谁？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>菲律宾投票选举新总统和地方领导人。在五位总统候选人中，大胆直言的达沃市市长杜特蒂是在民调中领先的热门候选人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_baidu_weizexi_investigation_results" target="bbc-mirror">“魏则西事件”中国官方调查组：百度必须整改</a>
 </h2>
