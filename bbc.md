@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_panama_papers_database_public" target="bbc-mirror">“巴拿马文件”继续发酵 数据库公诸于众</a>
+</h2>
+<p>将全球逃漏税内情曝光的“巴拿马文件”继续发酵，国际调查记者联盟将这些文件的数据库公诸于众。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160509_health_yoghurt" target="bbc-mirror">和肥胖作斗争 酸奶难脱干系</a>
 </h2>
 <p>要想更好地了解全英国都是怎样应对肥胖难题的，拿酸奶说事儿或许是个不错的话头。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_greece_tax_pension_reforms" target="bbc-mirror">欧元区财长会议前希腊通过新一波财政改革</a>
 </h2>
 <p>在周一欧元区财长举行关键会议之前，希腊议会通过退休金制度及个人收入税征收制度改革，期望争取欧盟继续援助希腊债务危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_canada_wildfire" target="bbc-mirror">加拿大丛林大火“吞噬麦克默里堡20%家园”</a>
-</h2>
-<p>加拿大国会议员对BBC称，艾伯塔省仍未受控的丛林大火已经把油砂重镇麦克默里堡的20%民居化为灰烬。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
