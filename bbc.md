@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现19具遗体仍有20人失联</a>
+</h2>
+<p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现19具遇难者遗体。截至星期一（5月9日）中午12时，仍有失联人员20名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_north_korea_bbc" target="bbc-mirror">朝鲜拘留BBC采访队侦讯后将其驱逐出境</a>
 </h2>
 <p>BBC记者傅东飞等三人摄制队在朝鲜首都平壤结束采访之际被当局拘留，继而驱逐出境。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡失联人数增加至41人</a>
 </h2>
 <p>福建三明市泰宁县开善乡发生山体滑坡，造成池潭水电厂1座办公楼被冲垮、1座项目工地住宿工棚被埋压。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
-</h2>
-<p>福建三明泰宁县池潭水电站扩建工地发生滑坡事故，中国官方媒体称，泥石流将至少30名工人活埋。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
