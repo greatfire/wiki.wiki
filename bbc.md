@@ -33,13 +33,13 @@
 </h2>
 <p>在周一欧元区财长举行关键会议之前，希腊议会通过退休金制度及个人收入税征收制度改革，期望争取欧盟继续援助希腊债务危机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_canada_wildfire" target="bbc-mirror">加拿大丛林大火“吞噬麦克默里堡20%家园”</a>
 </h2>
 <p>加拿大国会议员对BBC称，艾伯塔省仍未受控的丛林大火已经把油砂重镇麦克默里堡的20%民居化为灰烬。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_election_security" target="bbc-mirror">菲律宾大选投票开始　当局强化各地安保</a>
 </h2>
