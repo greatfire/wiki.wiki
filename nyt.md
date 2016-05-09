@@ -38,7 +38,7 @@
 </h2>
 <p>我和妻子为死囚举办了一个艺术展，向人们展示铁窗内的真实世界。普列托提交了他的绘画作品。在他被处决前，我给他打了最后一通电话。                                                                                                                                                                                                                                              ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160509/cc09cartoons-sanity/" target="nyt-mirror">高墙内的世界（二）：单独监禁</a>
 </h2>
