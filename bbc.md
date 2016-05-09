@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾投票选举新总统和地方领导人。在五位总统候选人中，大胆直言的达沃市市长杜特蒂是在民调中领先的热门候选人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_baidu_weizexi_investigation_results" target="bbc-mirror">“魏则西事件”中国官方调查组：百度必须整改</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现26具遇难者遗体。截至星期一（5月9日）下午15时，仍有失联人员13名。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现19具遗体仍有20人失联</a>
 </h2>
 <p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现19具遇难者遗体。截至星期一（5月9日）中午12时，仍有失联人员20名。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_north_korea_bbc" target="bbc-mirror">朝鲜拘留BBC采访队侦讯后将其驱逐出境</a>
 </h2>
