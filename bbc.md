@@ -39,7 +39,7 @@
 </h2>
 <p>金正恩的头衔有：朝鲜劳动党第一书记、国防委员会第一委员长、和朝鲜人民军最高司令官。新头衔表明他的权力得到进一步巩固。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_weizexi_investigation_second_hospital" target="bbc-mirror">“魏则西事件”调查：整治武警二院虚假信息和医疗广告</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国教育部下发《关于开展校园欺凌专项治理的通知》，要求各地中小学对学生之间欺凌行为予以专项治理。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160509_press_review_china_mes" target="bbc-mirror">英媒：英国人红卫兵柯马凯谈文革五十年</a>
 </h2>
