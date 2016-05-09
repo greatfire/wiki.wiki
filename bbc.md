@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_ivory_queen_yangfenglan" target="bbc-mirror">新闻人物：中国“象牙女王”杨凤兰是谁？</a>
+</h2>
+<p>戴眼镜的66岁中国女子杨凤兰可能不是多数人想象中的走私象牙头目，但坦桑尼亚调查人员说，此人就是这个身份。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_candidates" target="bbc-mirror">菲总统选举：引争议候选人杜特蒂遥遥领先</a>
 </h2>
 <p>菲律宾投票选举新总统和地方领导人。在五位总统候选人中，大胆直言的达沃市市长杜特蒂是在民调中领先的热门候选人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_reaction_china_wha" target="bbc-mirror">“一中”争议下台湾将派员参加世界卫生大会</a>
 </h2>
 <p>台湾候任行政院发言人抗议中国大陆国台办称台湾参与世界卫生大会（WHA）“是在一个中国原则下所做的安排”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160508_sleeping_pattern" target="bbc-mirror">科学家通过手机软件分析全球睡眠模式</a>
-</h2>
-<p>生活在亚洲、欧洲的人平均睡眠有何不同？男性和女性睡眠时间谁长水端，科学家通过手机软件做出调查，告诉你结果。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
