@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者傅东飞等三人摄制队在朝鲜首都平壤结束采访之际被当局拘留，继而驱逐出境。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_greece_tax_pension_reforms" target="bbc-mirror">欧元区财长会议前希腊通过新一波财政改革</a>
 </h2>
