@@ -57,7 +57,7 @@
 </h2>
 <p>中国政府就“魏则西事件”联合调查组说，百度搜索相关关键词竞价排名结果客观上对魏则西选择就医产生了影响。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_school_bulling_method" target="bbc-mirror">中国拟对中小学“校园欺凌”展开专项治理</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在周一欧元区财长举行关键会议之前，希腊议会通过退休金制度及个人收入税征收制度改革，期望争取欧盟继续援助希腊债务危机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_canada_wildfire" target="bbc-mirror">加拿大丛林大火“吞噬麦克默里堡20%家园”</a>
 </h2>
