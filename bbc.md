@@ -33,7 +33,7 @@
 </h2>
 <p>曾是红卫兵的英国人柯马凯（Michael Crook）说：“我们那时候都认为，毛主席发动的（文化大革命）是一件了不起的事。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160509_cr_cultural_revolution_china_today_comment" target="bbc-mirror">点评中国：纪念文革的冲动和“反文革”的基础</a>
 </h2>
