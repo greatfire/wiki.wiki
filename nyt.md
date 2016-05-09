@@ -32,7 +32,7 @@
 </h2>
 <p>在朝鲜劳动党36年来的首次代表大会上，金正恩称要把“强大的核威慑力”作为对抗美国的筹码，并称核武项目提升了“尊严和国力”。                Heng                                在朝鲜劳动党36年来的首次代表大会上，金正恩宣称，他的核武器和导弹项目为国家提升了“尊严和国力”。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160506/cc06cartoons-lastcall/" target="nyt-mirror">高墙内的世界（一）：最后一通电话</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>古巴的个人平均工资仍停留在每月25美元左右。香奈儿成为首个在该国举办时装秀的欧洲时装公司。这场吸引了600多位名人的热闹集会，带来投资，还是浪费？                Olivier Saillant                                                    Olivier Saillant                    香奈儿的度假系列在古巴展示。                                        Olivier Saillant                    香奈儿在古巴展示的服装系列。   ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160506/t06climate/" target="nyt-mirror">首批美国气候难民，何处是家园</a>
 </h2>
