@@ -21,7 +21,7 @@
       
       </p>
 <p>
-	<small> ============== 2分钟前</small>
+	<small> ============== 7分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20160509/15527.html" target="rmjd-mirror">福建山体滑坡已致39人失联  </a>
 </h2>
