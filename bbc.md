@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯军队在莫斯科市中心游行阅兵以纪念前苏联在二战中击败纳粹德国71周年，部分俄军最新武器在阅兵中亮相。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_panama_papers_database_public" target="bbc-mirror">“巴拿马文件”继续发酵 数据库公诸于众</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>由于发现几名考生的高科技作弊行为，三千名泰国学生将被迫重新参加牙科入学考试。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_cameron_leave_eu_peace" target="bbc-mirror">首相卡梅伦警告英国脱欧会使和平受到威胁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>戴眼镜的66岁中国女子杨凤兰可能不是多数人想象中的走私象牙头目，但坦桑尼亚调查人员说，此人就是这个身份。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_candidates" target="bbc-mirror">菲总统选举：引争议候选人杜特蒂遥遥领先</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国教育部下发《关于开展校园欺凌专项治理的通知》，要求各地中小学对学生之间欺凌行为予以专项治理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160509_press_review_china_mes" target="bbc-mirror">英媒：英国人红卫兵柯马凯谈文革五十年</a>
 </h2>
