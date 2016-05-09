@@ -75,7 +75,7 @@
 </h2>
 <p>中国政府就“魏则西事件”联合调查组说，百度搜索相关关键词竞价排名结果客观上对魏则西选择就医产生了影响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_school_bulling_method" target="bbc-mirror">中国拟对中小学“校园欺凌”展开专项治理</a>
 </h2>
