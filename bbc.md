@@ -21,7 +21,7 @@
 </h2>
 <p>要想更好地了解全英国都是怎样应对肥胖难题的，拿酸奶说事儿或许是个不错的话头。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_thailand_exam_cheats" target="bbc-mirror">泰国考生高科技作弊迫使数千人重考</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜党代会，很难摸清金正日到底打什么算盘。不过，平壤经济确实出现变化迹象，但是享受变化带来的好处？上层人首当其冲。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160509_cr_cultural_revolution_china_today_comment" target="bbc-mirror">点评中国：纪念文革的冲动和“反文革”的基础</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>坦桑尼亚法院再度推迟开审中国女商人杨凤兰案，这位“象牙女王”涉嫌将至少700头大象的象牙走私出境。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_facebook_trademark_china" target="bbc-mirror">Facebook在中国打赢商标抢注官司</a>
 </h2>
