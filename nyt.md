@@ -32,7 +32,7 @@
 </h2>
 <p>在朝鲜劳动党36年来的首次代表大会上，金正恩称要把“强大的核威慑力”作为对抗美国的筹码，并称核武项目提升了“尊严和国力”。                Heng                                在朝鲜劳动党36年来的首次代表大会上，金正恩宣称，他的核武器和导弹项目为国家提升了“尊严和国力”。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160506/cc06cartoons-lastcall/" target="nyt-mirror">高墙内的世界（一）：最后一通电话</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>美国让·查尔斯岛居民搬迁计划是第一个由联邦拨款支持的气候移民安置项目。气候变暖导致频繁的洪水，岛上生活岌岌可危，原住民可能不得不放弃祖先的土地，背井离乡。                    The New York Times                                                            Josh Haner/The New York Times                    15岁的奇扬德·奥瑟曼在小岛上扔石头。这里的很多人对小岛感情深厚。                                        Jos...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160506/c06policy/" target="nyt-mirror">一个拥护特朗普的美国对世界意味着什么</a>
 </h2>
