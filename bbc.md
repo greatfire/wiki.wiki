@@ -33,7 +33,7 @@
 </h2>
 <p>坦桑尼亚法院再度推迟开审中国女商人杨凤兰案，这位“象牙女王”涉嫌将至少700头大象的象牙走私出境。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_facebook_trademark_china" target="bbc-mirror">Facebook在中国打赢商标抢注官司</a>
 </h2>
