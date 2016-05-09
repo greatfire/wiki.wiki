@@ -138,7 +138,7 @@
       
       </p>
 <p>
-	<small> ============== 6天前</small>
+	<small> ============== 7天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20160424/15526.html" target="rmjd-mirror">河北省委常委、政法委书记张越被免去领导职务 </a>
 </h2>
