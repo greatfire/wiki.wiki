@@ -21,7 +21,7 @@
       
       </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//tebiebaodao/20160509/15528.html" target="rmjd-mirror">“莆田系”北京德胜门中医院年赚3亿 </a>
 </h2>
