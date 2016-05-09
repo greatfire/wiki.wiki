@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_cameron_leave_eu_peace" target="bbc-mirror">首相卡梅伦警告英国脱欧会使和平受到威胁</a>
+</h2>
+<p>英国首相卡梅伦警告，如果英国公众投票脱离欧盟，那么欧洲和平或处在危险中。不过，主张脱离欧盟的声音说，欧盟带来不稳定力量。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_korea_kim_jung_un_new_title" target="bbc-mirror">朝鲜劳动党七大闭幕 金正恩又获一新头衔</a>
 </h2>
 <p>金正恩的头衔有：朝鲜劳动党第一书记、国防委员会第一委员长、和朝鲜人民军最高司令官。新头衔表明他的权力得到进一步巩固。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_china_fishing_vessel_collision" target="bbc-mirror">中国扣留涉嫌撞沉山东渔船的外籍货船人员</a>
 </h2>
 <p>一艘中国渔船在与马耳他籍货船相撞后沉没，17人下落不明，这艘外籍货船的20人被中方扣留。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_us_trump_tax_rich" target="bbc-mirror">特朗普出尔反尔 富人“或许得多交税”</a>
-</h2>
-<p>美国共和党总统候选人特朗普说，对美国富人所征收的税或许应该提高，与他此前竞选政策出现180度大转弯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
