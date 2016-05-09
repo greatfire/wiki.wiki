@@ -45,7 +45,7 @@
 </h2>
 <p>一艘中国渔船在与马耳他籍货船相撞后沉没，17人下落不明，这艘外籍货船的20人被中方扣留。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_us_trump_tax_rich" target="bbc-mirror">特朗普出尔反尔 富人“或许得多交税”</a>
 </h2>
