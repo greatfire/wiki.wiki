@@ -91,7 +91,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkfO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“魏则西事件”调查组令百度整改   安抚民意之举？</a>
 </h2>
@@ -139,7 +139,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkfO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"魏则西事件"调查组令百度整改 安抚民意之举？</a>
 </h2>
@@ -187,7 +187,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkV2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：独裁者金正恩错过了历史机遇</a>
 </h2>
@@ -220,7 +220,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲大选投票结束      热门人物保持领先地位</a>
 </h2>
