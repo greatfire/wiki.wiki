@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_canada_wildfire" target="bbc-mirror">加拿大丛林大火“吞噬麦克默里堡20%家园”</a>
+</h2>
+<p>加拿大国会议员对BBC称，艾伯塔省仍未受控的丛林大火已经把油砂重镇麦克默里堡的20%民居化为灰烬。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_election_security" target="bbc-mirror">菲律宾大选投票开始　当局强化各地安保</a>
 </h2>
 <p>菲律宾总统大选星期一（5月9日）开始投票。由于担心发生暴力事件，当局在全国各地部署了逾10万名警察，强化安保。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_mexico_druglord" target="bbc-mirror">墨西哥大毒枭古兹曼转押至墨美边境监狱</a>
 </h2>
 <p>墨西哥将再度被捕的大毒枭“矮子”古兹曼转押到距离美国边境不远的监狱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_uk_naked_gardening_day" target="bbc-mirror">英国园艺工作者举办裸体园艺日活动</a>
-</h2>
-<p>英国一些园艺工作者在皇家园艺学会的展览上举办了世界裸体园艺日的活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
