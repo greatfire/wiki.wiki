@@ -94,7 +94,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">违背常理的秘密协定</a>
 </h2>
@@ -269,7 +269,7 @@ Ipsos-MORI是在3月25日至4月8日进行该项调查的。</p>
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"红歌会"事件惹争议</a>
 </h2>
@@ -307,7 +307,7 @@ Ipsos-MORI是在3月25日至4月8日进行该项调查的。</p>
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkDL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾：派员参加世卫大会不代表承认"一中"</a>
 </h2>
@@ -331,7 +331,7 @@ Ipsos-MORI是在3月25日至4月8日进行该项调查的。</p>
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ik8K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议中希腊通过又一轮财政紧缩方案</a>
 </h2>
