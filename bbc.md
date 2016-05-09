@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_north_korea_bbc" target="bbc-mirror">朝鲜拘留BBC采访队侦讯后将其驱逐出境</a>
+</h2>
+<p>BBC记者傅东飞等三人摄制队在朝鲜首都平壤结束采访之际被当局拘留，继而驱逐出境。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_greece_tax_pension_reforms" target="bbc-mirror">欧元区财长会议前希腊通过新一波财政改革</a>
 </h2>
 <p>在周一欧元区财长举行关键会议之前，希腊议会通过退休金制度及个人收入税征收制度改革，期望争取欧盟继续援助希腊债务危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_fujian_landslide" target="bbc-mirror">福建泰宁水电厂工地滑坡　至少30人被埋</a>
 </h2>
 <p>福建三明泰宁县池潭水电站扩建工地发生滑坡事故，中国官方媒体称，泥石流将至少30名工人活埋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_north_korea_nuclear" target="bbc-mirror">金正恩：朝鲜将履行核不扩散义务</a>
-</h2>
-<p>朝鲜官媒引述最高领导人金正恩表示，朝鲜将会履行核不扩散义务，并声称在国家主权受到威胁时才会使用核武。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
