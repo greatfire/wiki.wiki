@@ -21,7 +21,7 @@
 </h2>
 <p>中国北京市高级人民法院判决以“face book”做商标的中国厂商故意抄袭，判决撤销其注册，商标拥有人美国Facebook公司胜诉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现26具遗体仍有13人失联</a>
 </h2>
