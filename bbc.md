@@ -27,7 +27,7 @@
 </h2>
 <p>文革是中共的一块伤疤。今天的中国民间，虽有纪念文革的冲动，但文革，无论是原版还是新版，都不可能重来。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_tanzania_china_ivory_queen" target="bbc-mirror">坦桑尼亚法庭再次推迟“象牙女王”杨凤兰案</a>
 </h2>
