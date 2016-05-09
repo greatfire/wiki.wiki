@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ik8K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议中希腊通过又一轮财政紧缩方案</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在议会的300名议员中，希腊执政联盟的153名议员投赞成票--这一极其微弱多数使得齐普拉斯顺利过关。此前各方对5月8日深夜举行的投票结果均没有把握。</p>
+<p>
+据希腊国家电台报道，希腊议会中执政联盟的153名议员投攒成票。此前，总理齐普拉斯再次宣布支持对希腊实施新一轮财政紧缩措施。他在议会举行投票前说，如果不进行改革，希腊的养老金体系将会崩溃。</p>
+<p>
+<b>反对派要求齐普拉斯下台</b></p>
+<p>
+希腊最大反对党"新民主党"（Nea Dimokratia）发言人指责政府，没有勇气缩减公共部门的规模，反而将矛头指向养老金。该党主席米佐塔基斯（Kyriakos Mitsotakis）要求齐普拉斯辞职。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243580/19243427" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19243427_401,00.jpg" alt="Griechenland Demonstration gegen Reformpläne Ausschreitungen" title="抗议者向希腊警方投掷燃烧瓶"></a>
+<p>抗议者向希腊警方投掷燃烧瓶</p>
+</div> <p>
+通过削减养老金，希腊政府可以节约18亿欧元的财政开始。此外，这一轮紧缩方案还包括增加税收，这也有助于国家再节约18亿欧元。紧缩措施是为进一步争取国际出资方数十亿欧元的资助。</p>
+<p>
+周日（5月8日），成千上万民众在雅典街头抗议又一轮紧缩措施。有横幅标语上写道，"停止葬送我们养老金的财政紧缩措施。"几百名抗议者向警方投掷燃烧瓶，警方使用催泪瓦斯。</p>
+<p>
+周一（5月9日）布鲁塞尔举行欧元区财长会议，会上希腊将向欧盟委员会，欧洲央行和国际货币基金组织的评估机构，报告改革的进展情况。欧盟委员会主席容克透露，除此之外，会议还将讨论希腊债务的永续性。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ik8E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳动党大会批准扩建核武库</a>
 </h2>
 <p>
@@ -63,7 +95,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ik25?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭绑架西班牙记者从叙利亚平安返乡</a>
 </h2>
@@ -1123,29 +1155,6 @@ rechts
 <p>
 今年３月，苏格兰民族党宣布，将在６月２３日的英国退出欧盟的全民共投后，在苏格兰再度举行退出英国的全民共投，并为苏格兰留在欧盟内造势。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IjUG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中媒：东海中国渔船被“外轮”撞沉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中新网的消息显示，周六（5月7日）早上6时左右，东海舰队指挥部位接到宁波海上搜救中心通报称，山东籍渔船鲁荣渔58398号凌晨3时40分在东海某海域被外轮撞沉，船上有19人落水，有2人被附近渔船救起，17人下落不明。宁波海上搜救中心请东海舰队协助展开搜救工作。</p>
-<p>
-随后，东海舰队立即通知正在事发海域附近执行任务的泉州舰等2艘舰艇赶往事发海域展开搜救工作。东海舰队值班人员向中新社表示，已经有两艘舰艇抵达事发海域展开搜救工作。由于事发海域能见度较差，舰队后续又投入5艘舰艇加入搜救工作，目前这些舰艇正赶赴事发海域。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241096/18887142" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18887142_401,00.jpg" alt="China Japan Taiwan Konflikt um die umstrittenen Senkaku Inseln Symbolbild" title="中日船只经常在东海进入对峙状态（资料图片）"></a>
-<p>中日船只经常在东海进入对峙状态（资料图片）</p>
-</div> <p>
-到目前为止，中国方面没有具体说明撞沉中国渔船的"外轮"来自哪个国家，也没有给出撞船发生的详细地点。中国和日本对东海海域包括尖阁列岛(中方称钓鱼岛)在内诸多岛礁的主权归属存在争议。2010年9月7日，一艘中国渔船在钓鱼岛海域先后与两艘日本巡逻船相撞。2015年12月，日本当局宣称计划在尖阁列岛附近部署规模约500人的自卫队，并配署防空导弹以及反舰导弹系统。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

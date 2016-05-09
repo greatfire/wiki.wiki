@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者傅东飞等三人摄制队在朝鲜首都平壤结束采访之际被当局拘留，继而驱逐出境。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_greece_tax_pension_reforms" target="bbc-mirror">欧元区财长会议前希腊通过新一波财政改革</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普说，对美国富人所征收的税或许应该提高，与他此前竞选政策出现180度大转弯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_world_afghanistan_bus_crash" target="bbc-mirror">阿富汗公交与油罐车相撞导致73人死亡</a>
 </h2>
