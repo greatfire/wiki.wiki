@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现26具遗体仍有13人失联</a>
+</h2>
+<p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现26具遇难者遗体。截至星期一（5月9日）下午15时，仍有失联人员13名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现19具遗体仍有20人失联</a>
 </h2>
 <p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现19具遇难者遗体。截至星期一（5月9日）中午12时，仍有失联人员20名。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160508_football_ac_milan_deal_speculation" target="bbc-mirror">AC米兰足球俱乐部“或与中国财团谈判”</a>
 </h2>
 <p>尽管AC米兰老板贝卢斯科尼表示更希望由意大利人接手这家财政不稳的欧洲豪门俱乐部，但有消息指来自中国的财团可能将在下周与米兰展开谈判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_taiwan_wha_china" target="bbc-mirror">台湾WHA邀请函加注“一个中国”原则引朝野关注</a>
-</h2>
-<p>台湾总统府据报向即将就职的民进党蔡英文新政府表示，参加加注“一个中国原则”的世界卫生大会（WHA），就是接受“一中原则”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
