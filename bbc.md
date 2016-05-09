@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_election_security" target="bbc-mirror">菲律宾大选投票开始　当局强化各地安保</a>
+</h2>
+<p>菲律宾总统大选星期一（5月9日）开始投票。由于担心发生暴力事件，当局在全国各地部署了逾10万名警察，强化安保。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_china_fishing_vessel_collision" target="bbc-mirror">中国扣留涉嫌撞沉山东渔船的外籍货船人员</a>
 </h2>
 <p>一艘中国渔船在与马耳他籍货船相撞后沉没，17人下落不明，这艘外籍货船的20人被中方扣留。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_us_trump_tax_rich" target="bbc-mirror">特朗普出尔反尔 富人“或许得多交税”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160507_uk_naked_gardening_day" target="bbc-mirror">英国园艺工作者举办裸体园艺日活动</a>
 </h2>
 <p>英国一些园艺工作者在皇家园艺学会的展览上举办了世界裸体园艺日的活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160507_saudiarabia_reshuffle" target="bbc-mirror">沙特政府大改组意图减少经济对石油依赖</a>
-</h2>
-<p>沙特阿拉伯国王萨尔曼撤掉已经担任20年石油部长的老臣职位，并将沙特石油部更名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
