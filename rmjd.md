@@ -14,6 +14,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//shehuijilu/20160509/15527.html" target="rmjd-mirror">福建山体滑坡已致39人失联  </a>
+</h2>
+<p>
+	  <p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">@新华社中国网事：【福建泰宁滑坡现场己发现8具失联人员遗体】记者从福建泰宁滑坡救援现场了解到，截至9日上午9时，己发现8具失联人员遗体，具体身份仍在确认中。</span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;"><strong>水电厂回应“选址问题”：事先已严格考证</strong></span></p>
+<p style="margin: 0px 0px 25px; padding: 0px; text-indent: 28px; font-size: 14px; color: rgb(43, 43, 43); font-family: simsun, arial, helvetica, clean, sans-serif;">
+	<span style="font-size:18px;">据新京报报道，昨日约21时，福建泰宁县召开新闻发布会，对失联人数、救援进展以及泥石流原因等进行通报。对于网上质疑的水电厂办公楼和生活营地等选址问题，中国华电集团福建分公司总经理李立新回应说，办公楼30多年来未现灾害，生活营地选址搭建严格按照相关规定。“此次灾害的发生主要是因为连续的暴雨所致。”</span></p>
+<div>
+	 </div>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//tebiebaodao/20160508/15526.html" target="rmjd-mirror">sdadsadasda </a>
 </h2>
 <p>
@@ -1855,51 +1872,6 @@
       </p>
 <p>
 	<small> ============== 105天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fayanguancha/20160121/15263.html" target="rmjd-mirror">绵阳中院两法官“通奸”被停职</a>
-</h2>
-<p>
-	  <p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="600" src="http://www.rmjdw.com/uploads/allimg/160121/1132134c8-0.jpg" width="338"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">绵阳中院微博截图</span></p>
-<p>
-	<span style="font-size: 18px;">  四川绵阳中院两名法官被曝“上班开房通奸”又有新进展：20日晚11点15分，绵阳中院官方微博发布信息称，绵阳中院已决定对两名涉事干警停职，接受一步调查。</span></p>
-<p>
-	<span style="font-size:18px;">  这是绵阳中院在不到8小时内，第二次发布相关信息。</span></p>
-<p>
-	<span style="font-size:18px;"><strong>  网曝绵阳中院两名上班时间“通奸”</strong></span></p>
-<p>
-	<span style="font-size:18px;">  从19日开始，网络上出现了题为《卑鄙法官长期上班时间通奸》、《绵阳史诗级的“通奸”大片》长微博和帖子。</span></p>
-<p>
-	<span style="font-size:18px;">  两条帖子的标题虽然不同，但内容一致，均称绵阳市中院办公室副主任唐某和该院庭长高某长期在上班时间跑出办公室狼狈“通奸”。</span></p>
-<p>
-	<span style="font-size:18px;">  记者调查发现，该消息最早来自腾讯微博网友@wswd爆料称，绵阳中院两名法官通奸。其中，唐某长期以来上下班时开的是川BGA7XX家庭用车，上班开房打麻将娱乐时却改为驾驶川A37SXX小轿车。</span></p>
-<p>
-	<span style="font-size:18px;">  网友称，从去年12月份到今年，唐某和高某就有四次开房的记录，分别于12月11日、18日23日和1月15日，到园艺山会议中心开房和去外地游玩。</span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="349" src="http://www.rmjdw.com/uploads/allimg/160121/1132135c1-1.jpg" width="500"></span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="365" src="http://www.rmjdw.com/uploads/allimg/160121/113213J17-2.jpg" style="text-indent: 2em;" width="500"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">视频截图</span></p>
-<p>
-	<span style="font-size:18px;">  随微博和帖子还配发了16张照片，说明唐某与高某开房的整个过程。</span></p>
-<p>
-	<span style="font-size:18px;"><strong>  官方两次发声两名当事人被停职</strong></span></p>
-<p>
-	<span style="font-size:18px;">  20日上午，记者曾从绵阳中院政治部了解到，被举报的唐某是该院办公室副主任，高某是该院审判委员会委员、某某庭庭长。唐某正在接受中院纪检组的调查，另一名当事人高某正在休假。当时，二人尚未停职。</span></p>
-<p>
-	<span style="font-size:18px;">  20日下午3点48分，绵阳中院官方微博对外发布，关于对“绵阳中院两法官上班时间开房”相关新闻报道的声明。</span></p>
-<p>
-	<span style="font-size:18px;">  声明称，两名当事人确系为绵阳中院的干警，有关事实正在调查核实中，绵阳中院将根据查实的情况依纪依法严肃处理。</span></p>
-<p>
-	<span style="font-size:18px;">  20日晚上11点多，绵阳中院官方微博再次更新，称关于网曝绵阳中院两名干警上班时间在外开房一事，绵阳中院已决定对两名涉事干警停职，接受进一步调查，并及时向社会公布结果。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 109天前</small>
 </p>
 <table>
     <tr>
