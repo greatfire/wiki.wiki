@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_north_korea_bbc" target="bbc-mirror">被驱逐的BBC赴朝鲜采访记者返抵北京</a>
+</h2>
+<p>BBC记者傅东飞（Rupert Wingfield-Hayes）的三人采访团队被朝鲜当局拘留后驱逐，目前已抵达北京。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_greece_tax_pension_reforms" target="bbc-mirror">欧元区财长会议前希腊通过新一波财政改革</a>
 </h2>
 <p>在周一欧元区财长举行关键会议之前，希腊议会通过退休金制度及个人收入税征收制度改革，期望争取欧盟继续援助希腊债务危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160508_china_exports_imports" target="bbc-mirror">中国4月进出口双下降 低于预期</a>
 </h2>
 <p>中国4月份的进出口额均下降，而且降幅超过预期。这让一些对中国经济的乐观估计降温。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160508_vietnam_taiwan_pollution_demo" target="bbc-mirror">越南警方逮捕抗议台湾企业污染海洋示威者</a>
-</h2>
-<p>上百名越南人周日上街抗议台湾企业台塑越南钢铁厂污染海洋，造成越南中部沿海鱼群大量死亡，越南警方介入示威，将多人带走拘留。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
