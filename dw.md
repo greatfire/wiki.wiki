@@ -17,6 +17,150 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IkDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲大选投票结束      热门人物保持领先地位</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）菲律宾周一（5月9日）举行大选。当地时间早晨6时，各地投票站开门。投票持续至17时。</p>
+<p>
+<strong>热门人物果然领先</strong></p>
+<p>
+根据对8％选票的首轮非正式计票结果，在民意调查中一路领先的长年担任南部都市达沃（Davao）市长的杜特尔特（Rodrigo Duterte）已获130万张选票，明显领先于另两名最大竞争对手（各获75．7万张选票，并列第二）。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19244043" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19244043_404,00.jpg" alt="Philippinen Wahlen Unterstützer von Rodrigo Digong Duterte" title="选战场面（2016.5.8）"></a>
+<p>选战场面（2016.5.8）</p>
+</div> <p>
+此次共有5位候选人竞争总统职位。因已蝉联一届，现总统阿基诺三世不能再度竞选连任。阿基诺的母亲曾领导推翻了前独裁者马科斯的民主运动，并成为菲律宾历史上首位女总统，任职6年。阿基诺三世的任期到今年7月结束。</p>
+<p>
+本届大选中有4.5万名候选人竞争从国家到地方的1.8万个各级议会议席及行政部门首长职位。选战中，菲律宾各地，尤其是广大乡村地区，曾一再发生骚乱现象。菲律宾司法部门称，今年以来，在被确证与选战有关的骚乱中，已至少有15人丧生；在其它与政治争执有关的骚乱事件中还有更多人死亡。</p>
+<p>
+阿基诺三世呼吁选民以和平方式投票，从而能向世界表明，尽管大家充满热情、全力支持本阵营候选人，但菲律宾人仍能以和平、有序和民主的方式实现大选。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19243718" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19243718_404,00.jpg" alt="Rodrigo Duterte " title="以“硬汉”形象造势的下届总统候选人杜特尔特（2016.4.29）"></a>
+<p>以“硬汉”形象造势的下届总统候选人杜特尔特（2016.4.29）</p>
+</div> <p>
+民意调查结果显示，多年担任南部都市达沃（Davao）市长的杜特尔特（Rodrigo Duterte）在选民支持率中明显领先。杜特尔特在选战中许诺以坚决的态度，在短期内解决腐败问题和民生问题，赢得大量选民。</p>
+<p>
+<strong>"</strong><strong>菲律宾特朗普</strong><strong>"</strong></p>
+<p>
+杜特尔特在选战中严词抨击现有政治精英集团，声言将铁腕治理国家和社会，迎合了不少对现状不满、求变的选民心理，被不少人称为"菲律宾版特朗普"。杜特尔特赞同死刑，许诺在６个月内根除吸毒、刑事犯罪和腐败。上周末，杜特尔特明确警告说，现总统阿基诺三世对民主制构成威胁，并称他是现代阿道夫·希特勒。</p>
+<p>
+不过，批评者警告说，杜特尔特如果当选，有可能使国家重回专制与骚乱的黑暗时代。他们指出，在前总统马科斯被"人民的力量"推翻之前，菲律宾就曾处于这样的时代整整３０年。</p>
+<p>
+<strong>期待高投票率</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19233595" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19233595_404,00.jpg" alt="Philippine Rodrigo Duterte " title="杜特尔特在选战中（216.4.23）"></a>
+<p>杜特尔特在选战中（216.4.23）</p>
+</div>
+<p>菲律宾有满18周岁选民5５00万。虽然投票不是法律规定的责任，但自前独裁者马科斯1986年下台以来，菲律宾选民均踊跃参选，历届大选投票率平均在74%以上。</p>
+<p>
+根据宪法，现任总统阿基诺三世不得再度竞选连任。在他的两届任期内，菲律宾经济年均增长6％，并因致力于打击腐败赢得国际赞赏。</p>
+<p>
+阿基诺三世的亲信、出身政治世家的前内政部长罗哈斯（Mar Roxas）在民调结果中排名第二。</p>
+<p>
+在民调结果中，选民支持率并列第二的前影星养女格蕾丝·坡（Grace Poe）参议员因有关其美国籍身份的争议而一度受到影响。</p>
+<p>
+前独裁总统马科斯的儿子被认为是副总统的热门侯选人。如他竞选成功，将被视为声誉受损的马科斯王朝在政治上的重返。</p>
+<p>
+<strong>投票当天又发生暴力</strong></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19243475" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19243475_404,00.jpg" alt="Philippinen Wahlplakaten" title="投票站工作人员（2016.5.8）"></a>
+<p>投票站工作人员（2016.5.8）</p>
+</div>
+<p>据有关当局报告，多个城市和省份，投票过程受到影响，多个地方发生暴力事件。当天清晨，在首都马尼拉近郊的罗萨里奥，不明身份者袭击了一支车队，射杀了7人；在南部的科塔巴托，有一人死于市场上的一次炸弹爆炸；在南部库达拉特，20名暴力分子冲入一个投票站，抢走了选举资料和文件；在南部省份马京达瑙，一选民遭人枪杀；在北部省份阿布拉，竞争下届市长的不同候选人支持者之间发生武装冲突，导致至少1人死亡，2人受伤。</p>
+<p>
+选举委员会称，当天发生的暴力冲突不会对大选构成影响。军方也称，暴力冲突是“孤立事件”，对大选的形象微不足道。</p>
+<p>
+根据菲律宾选举法，无论得票率多少，得票数量最多的候选人即告当选。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IkTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">违背常理的秘密协定</a>
+</h2>
+<p>
+<p>
+挖土机正在拆除一堵墙。很快挖土机铲出的道路就已经足够宽，可以让吉普和载重车等车辆通行。这里是叙利亚和伊拉克的边境，不过，现在已经没有边界检查了。"伊斯兰国"的武装人员射杀了边防警察，边界已经名存实亡了。2014年六月在网络发表的这段视频要告诉世人的讯息是，伊拉克和叙利亚作为国家已经不复存在了。</p>
+<p>
+"伊斯兰国"在其宣传片中声称，西方帝国主义对中东的操控已经被划上了句号。叙利亚同伊拉克的边境存在了近一百年的时间。1916年五月，英国外交官马克·塞克斯（Mark Sykes）和法国外交官法兰索瓦·乔治·皮科（François Georges-Picot）签署秘密协定，奠定了这段边界的走向。正因为如此，"伊斯兰国"在其宣传片中宣布了"塞克斯和皮科的终结。"</p>
+<p>
+那么，塞克斯皮科协定是不是欧洲人反阿拉伯世界的一场阴谋呢？很多阿拉伯人确实是这样认为的。叙利亚裔德国政治学家巴撒姆·迪比（Bassam Tibi ）对德国之声表示，过去几年中，他不得不经常谈到这份协定。"每个中学生都要在历史课上不断学习塞克斯皮科协定及其造成的历史创伤。不仅对叙利亚人，而且对所有阿拉伯人来说，这都是一个历史创伤。"</p>
+<p>
+<b>对中东的划分</b></p>
+<p>
+根据塞克斯皮科协定，英法两国在一战获胜前，就已经开始了对奥斯曼帝国的大部分地区的瓜分，而当地人却没有任何发言权。法国人分到的地盘从今天的土耳其东南横跨伊拉克北部直到黎巴嫩的广泛地区。英国人得到的地盘包括伊拉克中部和南部。而英法各自地盘的中间地带，也就是今天叙利亚、约旦、伊拉克西部以及阿拉伯半岛的东北部，在计划建立一个由英法共同控制的阿拉伯王国。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19244911/19239734" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19239734_401,00.jpg" alt="Sykes-Picot Abkommen Mark Sykes und Jacques Picot" title="协定签署人塞克斯和皮科"></a>
+<p>协定签署人塞克斯和皮科</p>
+</div> <p>
+在这段历史中，德国人也同样扮演了一个不光彩的角色：德国人希望通过战争在中东地区削弱其敌对国。德国当时是奥斯曼帝国的盟友。德国人同逊尼派最高宗教领袖伊斯坦布尔哈利发合作，呼吁阿拉伯人发动针对英国人的圣战。而英国人则同贵族胡赛因·本·阿里结盟。当时，本阿里作为圣城麦加和麦地那的守护者，是仅次于哈里发的第二位宗教领袖。</p>
+<p>
+1915年10月，英国驻埃及最高长官麦克马洪向胡赛因·本·阿里提出一个颇具诱惑力的建议：如果阿拉伯人能够支持英国人，那么英国愿意帮助本阿里建立一个独立的王国。"英国愿意在本阿里提出的边界内建立一个阿拉伯国家，并予以外交承认。"</p>
+<p>
+<b>"阿拉伯外墙之后"</b></p>
+<p>
+英国人和本阿里的联盟很快得以确立。本阿里之子费塞尔·本·胡赛因称为阿拉伯人的统帅，在英国间谍托马斯·劳伦斯（Thomas Edward Lawrauce）的协助下，他们很快打败了奥斯曼帝国的军队。</p>
+<p>
+一战结束后，巴黎和会开始讨论中东的新秩序。费塞尔努力捍卫阿拉伯人的利益。"我相信，各国列强肯定会把阿拉伯民众的利益置于各国物质利益之上。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19244911/19239703" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19239703_401,00.jpg" alt="Historische Karte Sykes-Picot Abkommen" title="协定原图：蓝色为法控区 红色为英控区"></a>
+<p>协定原图：蓝色为法控区 红色为英控区</p>
+</div> <p>
+最终，费塞尔还是失望了：法国和英国仍坚持此前对中东的划分。可以存在阿拉伯国家，但必须置于英法的管控之下。当时的英国外交大臣乔治·寇松（George Lord Curzon）宣称，要将英国的经济利益藏在"阿拉伯外墙"的后面。"执政权掌握在英国人手中，而由一个由穆斯林 - 有可能的话 - 阿拉伯团队来进行管理。"</p>
+<p>
+<b>新的国家秩序</b></p>
+<p>
+巴黎和会各类协定所产生影响非常之大。根据这些协定，诞生了两个新的国家：叙利亚和伊拉克。1922年成立的国际联盟还对另一个新国家予以承认：黎巴嫩。与此同时，国联还计划在同一年为"犹太民族及建立一个家园"，这也就是后来以色列建国的基础。费塞尔当时曾在巴黎表示"我要强调，我们阿拉伯人并没有针对犹太人的民族或者宗教仇恨，尽管世界很多地区令人遗憾地存在这种观点。"然而，费塞尔的良好愿望很快就在残酷现实面前破灭了。</p>
+<p>
+第二年，也就是1923年，英国人将外约旦地区从巴勒斯坦分割出去，这为后来约旦国的建立奠定了基础。早在十九世纪末，英国人就已将小酋长国科威特至于自己的保护之下。一战后，科威特宣布独立。</p>
+<p>
+尚未解决的争端</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19244911/18275704" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18275704_401,00.jpg" alt="Islamischer Staat / Flagge auf Berg / Syrien" title="“伊斯兰国”成了阴谋论的受益者"></a>
+<p>“伊斯兰国”成了阴谋论的受益者</p>
+</div> <p>
+新的国家秩序为日后接连不断的冲突和战争埋下了伏笔，直到今天依然如此：日益激化的以巴冲突，1975年至1990年的黎巴嫩战争，1990年萨达姆入侵科威特引发的第二次海湾战争，一直处于准战争状态的土耳其以及伊拉克的库尔德地区，叙利亚后来也卷入了相关的冲突。</p>
+<p>
+2003年，美国人的入侵使局势变得更加糟糕。美国人的管理无方，使得教派分割线一带产生对峙状态，并进而产生了恐怖主义组织"伊斯兰国"。伊斯兰国很快就渗透到正在遭受内战之苦的叙利亚。尽管"伊斯兰国"的产生并不能完全归咎于1920年代对中东地区的重新划分，但这种划分确实为中东地区日后的冲突，暴乱和战争提供了土壤。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IkRE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"英国退盟"赞同、反对者旗鼓相当</a>
 </h2>
 <p>
@@ -219,7 +363,7 @@ Ipsos-MORI是在3月25日至4月8日进行该项调查的。</p>
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ik8E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳动党大会批准扩建核武库</a>
 </h2>
@@ -829,283 +973,6 @@ rechts
 国际社会现在希望，阿勒坡地区的停火能够给目前陷入僵局的和谈带来新的动力。叙利亚战乱至今，已经整整五年，造成了27万多人丧生，还触发了数以百万计的难民潮。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IjeJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：西方艺术藏家的"中国私语"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）七十年代末，乌力·希克（Uli Sigg）在中国建立了首家中外合资企业。他也曾是瑞士驻中国大使，与中国有着几十年的渊源。他举办的"中国私语"（Chinese Whispers）当代艺术联展目前在瑞士伯尔尼两大美术馆内展出。</p>
-<p>
-接受《明镜在线》记者Maximilian Kalkhof采访时，他谈到了习近平上台后现代艺术家的创作变化："艺术家们更小心了，赞助商和展馆也都变得更为保守。影射政治的作品要少于十年或二十年前。当时艺术曾具有很高的政治思想内容。随着时间的推移，中国也出现了后现代主义和后后现代主义的艺术作品。政治只是许多主题中的一个。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19241719/19241756" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19241756_404,00.jpg" alt="Schweiz Kunstmuseum Bern Künstler Ai WeiWei" title="乌力·希克与艾未未（资料图片）"></a>
-<p>乌力·希克与艾未未（资料图片）</p>
-</div>
-<p>在中国的艺术圈，乌力·希克无疑是一位名人。他曾将自己收藏的约1500幅作品赠与了将在2019年投入运营的香港视觉文化博物馆"M+"。他也善于发掘、扶植年轻的艺术家。</p>
-<p>
-题目为"乌力·希克：中国人把我当成明星"（ Uli Sigg: "In China behandeln sie mich wie einen Popstar"）的文章也提到了艾未未。文章作者向乌力·希克问到："您被认为是艾未未的发掘人。他在德国十分受到欢迎，不过，自从他在柏林生活以来，对他的批评也越来越多。这是为什么呢？" 乌力·希克答道："他在中国的时候，非常大胆地积极寻求人权，这也使他成了媒体争相报道的对象。他来到德国的时候，媒体显然期待着他会在继续下去。他们有着这样的愿望。但是艾未未却转向了其他主题，这绝对无可厚非。"</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2 right">
-<div class="imgTeaserM slideshow noDim" data-title="“现在将来时” – 波恩中国当代青年艺术展" data-id="18684203" data-date="20150901" data-datetime="201509010751">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679136_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="张哲溢：蔬瓜集 之 夏瓜图">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>张哲溢：蔬瓜集 之 夏瓜图</h2>
-<p>作品看似从古画里滑落地面的西瓜碎片，近看却是现代玩具拼接成传统农耕时代的有机果实。挂在墙上的画作只剩下题跋和落款，作者写的五言绝句用古人的情怀描述了这一当下的装置作品。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679145_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="史国威：门">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>史国威：门</h2>
-<p>艺术家在作品自述里写道：“门”暗示着自由也蕴含着保护。在动物园里这扇门限制了自由，同时也提供安全，隔开光线。表面上这件作品是对动物的思考，而它也暗示出人类社会的各种内在结构。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679143_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="卢征远：慢性 No.4">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>卢征远：慢性 No.4</h2>
-<p>中央美术学院赵力教授认为，卢征远的创作有意识地模糊各自领域的边界、将其“混为一谈”，以此结构出种种的“创作奇观”。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679141_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="郑菁：半真体">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>郑菁：半真体</h2>
-<p>作者希望作品能促使大家来思考他们所认为习惯性的东西，或者仅仅是几分钟的停留也好。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679175_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="蒙志刚：惹尘埃系列之 晾翅">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>蒙志刚：惹尘埃系列之 晾翅</h2>
-<p>“尘埃”在超然的文化语境里寓意深长，隐含“有为”与“无为”的辩证关系。图像有图像的逻辑，有时艺术更像寓言，一言难尽。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679170_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="王恩来：浪潮">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>王恩来：浪潮</h2>
-<p>王恩来：“我的兴趣是发现确定的物质材料之中不确定的新的可能性，从而使这些现成品脱离其原本的功能语境，生发出新的关系。”
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679168_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="王敏：斗">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>王敏：斗</h2>
-<p>小人物们在戏剧化和被规划的棋局中静谧的求生存，外面世界翻滚着，算计和中庸握手言和，控制需要温顺来帮衬。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679167_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="迟群：两条斜线">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>迟群：两条斜线</h2>
-<p>在中央美术学院赵力教授看来，画面上的“线条”不仅是“理性的秩序”的化身，同时更是敏感的、跳跃的情感的印痕。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679164_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="唐晖：奈良鹿 No.10">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>唐晖：奈良鹿 No.10</h2>
-<p>中央美术学院院长范迪安评价，在唐晖的观念中，任何存在的东西都是真实的，在伟大的和平凡的事物之间，在历史的和现实的存在之间，只有形态的差异而没有性质的区别。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18679162_302,00.jpg" alt="China, Ausstellung Art Nova 100" title="周杰：'-∞• No.2">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>“现在将来时” – 波恩中国当代青年艺术展</h4>
-<h2>周杰：'-∞• No.2</h2>
-<p>四川美术学院张奇开教授认为，周杰作品中那种捉摸不定又清晰可辨，既犹豫未决又明确无误的态度正好阐明的是一位青年艺术家复杂而执著的探寻精神。
-</p>
-<p class="author">
-作者: 杨光
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>石荷州的"中国情"</p>
-<p>
-《世界报》则关注到石荷州州长带领经济代表团的中国之行。 "尽管中国经济现在处于放缓期，对我们的中型企业来说，中国依旧是继丹麦后我们最重要的增长引擎。"文章开头援引了石荷州州经济部长莱茵哈德·迈耶（Reinhard Meyer）的讲话。该州州长阿尔比希（Torsten Albig）、迈耶还有大约40个来自经济、科技和政治领域的代表前往亚洲。</p>
-<p>
-标题为"石荷州依旧看好中国"（Schleswig-Holstein setzt weiter auf China）的文章介绍，为期一周的行程中，他们将访问中国和日本："中国之行，他们将与中方签署合作协定，拜访阿里巴巴，并且将与对方就环保、再生能源、食品技术展开会谈。" 迈耶认为："中国在许多领域都很不错，但是依旧依靠海外的专业技术知识，这正是我们能够提供的。"</p>
-<p>
-此行之中，代表们还将前往友好伙伴省份浙江参加石荷州商务中心成立二十周年纪念活动。对这家机构的负责人博舍（Bernd Bösche）来说，这是一个成功的合作典范："中心现在已经发展成为一个拥有13个员工的机构，帮助逾200家企业在中国市场立足。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IjbJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">肯尼亚将关闭全球最大难民营</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)据肯尼亚《标准报》报道，该国政府已经终止了国家难民局的运作，现在正在制订一份难民营关闭方案，从而能够尽快关闭位于该国北部的两座难民营。</p>
-<p>
-近年来，肯尼亚已经陆续接纳了约60万难民，其中大多来自索马里等周边战乱国家。肯尼亚内政部国务秘书基比楚(Karanja Kibicho)表示，肯尼亚为整个地区乃至国际社会承担了沉重的经济以及安全负担。他表示，政府现在决定不再接纳难民，是出于国内安全之考量。肯尼亚当局担心，恐怖组织索马里青年党的成员混迹在入境难民中，策划在肯尼亚境内发动恐怖袭击。</p>
-<p>
-根据联合国的统计，在卡库马以及达达布两座难民营中，仅索马里难民就有38万之多。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19241533/15972414" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15972414_401,00.jpg" alt="Kenia Kakuma Flüchtlingslager" title="卡库马难民营中，苏丹难民占多数"></a>
-<p>卡库马难民营中，苏丹难民占多数</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%A0%A1%E5%9B%AD%E5%B1%A0%E6%9D%80%E8%AD%A6%E6%96%B9%E8%A2%AB%E6%8C%87%E5%A4%B1%E8%81%8C/a-18362469" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚校园屠杀：警方被指失职 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>肯尼亚加里萨大学的屠杀持续了约16个小时，近150人遇难。在世界对恐怖行径进行谴责后，当地安保人员的救援不力也遭严厉批评。 (05.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E4%B8%A5%E6%89%93%E6%81%90%E6%80%96%E5%88%86%E5%AD%90-%E5%85%A8%E5%9B%BD%E5%93%80%E6%82%BC3%E5%A4%A9/a-18361306" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚：严打恐怖分子 全国哀悼3天 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>加里萨大学校园屠杀事件震惊了肯尼亚和世界。肯尼亚总统肯雅塔发誓要严惩对袭击负责的“青年党”（Al-Shabab），而该索马里极端武装组织宣布将进行更多袭击行动。 (04.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A2%AD%E5%87%BB%E4%B9%8B%E5%90%8E-%E8%82%AF%E5%B0%BC%E4%BA%9A%E5%B0%86%E7%BB%A7%E7%BB%AD%E5%8F%8D%E6%81%90/a-18360766" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">袭击之后 肯尼亚将继续反恐</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四，肯尼亚遭到了“索马里青年党”恐怖分子的袭击，将近150人丧生。现在，肯尼亚方面表示，将继续坚定不移地实行反恐策略。 (03.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%AF%E5%B0%BC%E4%BA%9A%E6%A0%A1%E5%9B%AD%E5%A4%A7%E5%B1%A0%E6%9D%80-%E4%BC%A4%E4%BA%A1%E6%83%A8%E9%87%8D/a-18357749" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">肯尼亚校园大屠杀 伤亡惨重</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四，伊斯兰武装分子袭击了肯尼亚东北部的一所大学，进行了疯狂的大屠杀。据肯尼亚内政部消息，这场袭击已造成至少147人丧生。
-(02.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-自从肯尼亚军队参与非洲联盟打击索马里境内极端分子的军事行动以来，"索马里青年党"就日益将矛头指向肯尼亚。2015年4月，极端伊斯兰恐怖分子对肯尼亚的大学城加里萨发动了袭击，造成了150多人身亡。袭击发生后，肯尼亚政府就宣布将在3个月内关闭达达布以及卡库马难民营。不过，在与联合国方面进行协商后，肯尼亚当局暂时搁置了关闭难民营的计划。</p>
-<p>
-<b>人权组织抨击</b></p>
-<p>
-"人权观察"组织强烈批评了肯尼亚政府关闭难民营的决定。该组织还指责肯尼亚军警虐待索马里难民。"人权观察"难民事务专家弗雷里克(Bill Frelick)指出："肯尼亚不能就这样对寻求帮助的人撒手不管"。"大赦国际"则担心，这些被遣散的难民将会被迫返回他们自己的国家，从而导致其人身安全受到威胁。"医生无国界"表示，被遣返的难民很可能无法获得医疗卫生服务，这会导致人道主义灾难。</p>
-<p>
-目前，肯尼亚政府并没有透露难民营关闭后，数十万难民的具体去处。而在北方邻国索马里境内，持续了20多年的内战依旧没有停歇，大片区域处于恐怖组织"索马里青年军"的控制之下。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

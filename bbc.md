@@ -21,13 +21,13 @@
 </h2>
 <p>21岁的中国大学生魏则西通过百度搜索后，在武警二院寻求治疗罕见病症，最终不治身亡，也将武警二院推向风暴之眼。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_ivory_queen_yangfenglan" target="bbc-mirror">新闻人物：中国“象牙女王”杨凤兰是谁？</a>
 </h2>
 <p>戴眼镜的66岁中国女子杨凤兰可能不是多数人想象中的走私象牙头目，但坦桑尼亚调查人员说，此人就是这个身份。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_candidates" target="bbc-mirror">菲总统选举：引争议候选人杜特蒂遥遥领先</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>文革是中共的一块伤疤。今天的中国民间，虽有纪念文革的冲动，但文革，无论是原版还是新版，都不可能重来。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_tanzania_china_ivory_queen" target="bbc-mirror">坦桑尼亚法庭再次推迟“象牙女王”杨凤兰案</a>
 </h2>
