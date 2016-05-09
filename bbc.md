@@ -45,7 +45,7 @@
 </h2>
 <p>中国教育部下发《关于开展校园欺凌专项治理的通知》，要求各地中小学对学生之间欺凌行为予以专项治理。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160509_press_review_china_mes" target="bbc-mirror">英媒：英国人红卫兵柯马凯谈文革五十年</a>
 </h2>

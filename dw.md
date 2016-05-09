@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IkV2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：独裁者金正恩错过了历史机遇</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"如果想测试一个人的品格，就给他权力。"亚伯拉罕·林肯曾经这样说过。过去四年，金氏家族最新当权者没有利用巨大权力做出睿智之举。他也许通过系统性清除党内和军中反对派巩固了自己的权力，用所谓的核弹试验以及只部分成功的导弹试射宣示了决心，但是，他却将国家继续推向深渊。</p>
+<p>
+36年来的首次党代会虽然出现一线希望--会议前传来金正恩要做出重大宣布的消息，之后，这位年轻的独裁者庄严地在巨大的演讲台上宣布，朝鲜只会防御性使用核武器，并将推动世界核裁军--这虽然听起来让国际社会感到些许安慰，但其实只是又一次试图展示朝鲜是个名副其实的核国家。金正恩还表示，作为"充满责任感的核武国家"，朝鲜将可持续性地改善经济。这听起来也很明智，但更多却是安抚一下严厉制裁下的国民，尤其是干部们。新建的休闲公园看来满足不了忍饥挨饿的臣民的需要。</p>
+<p>
+<b>胡萝卜加大棒</b></p>
+<p>
+党代会上真正令人吃惊的只是金正恩宣布要与迄今被视为"敌对"国家改善关系。与韩国重开互信对话至少是一个开端，尽管和解的声调主要是针对可能比保守的朴槿惠更愿意妥协的今后的韩国政府。</p>
+<p>
+通过举行36年来的首次党代会，金正恩本来拥有一次稳步带领朝鲜走进21世纪的机会。现今33岁的金正恩在瑞士上过学，见过孤立的朝鲜以外的世界。他本应在党代会上用忠实的新人替代老人，并宣告方向性的转变。借助人们对金氏家族的崇拜，他本来可以让朝鲜以中国为榜样逐步走上开放之路，让统一党，而不是军队掌控所有的权力，并且推动经济发展。为此，朝鲜当然必须完全放弃侵略性的威胁姿态。只有这样，金正恩才能改变没有人希望看到的国家崩溃的命运，结束孤立，建立一个能在未来立足的国家。但是，金正恩却错过了历史的机会。他显然没有意愿，或者缺乏所需的贯彻力。</p>
+<p>
+<b>咎由自取的孤立</b></p>
+<p>
+相反，朝鲜陷入更深的孤立局面。它最后的盟友中国因朝鲜所谓核试验和导弹试验将其冷落，这位老大哥这次还加入了国际社会对朝鲜实施严厉制裁的行列。从那以后，向朝鲜提供各种物品以及朝鲜矿产的出口完全陷入瘫痪。朝鲜国家机器失去了不仅是核试验、导弹试验所需的大部分外汇收入。韩国也退出了共同运营的开成特别经济区。虽然人们对以德国为榜样贸易促转变的模式寄予了希望，但并不想不惜一切代价。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19244988/18374158" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18374158_404,00.jpg" alt="Freund Alexander Kommentarbild App"></a>
+
+</div> <p>
+低估朝鲜和金氏家族肯定是一个错误，因为在有关生死存亡的问题上，这个国家和政权善于忍受，也不择手段。同时，人们也不要高估朝鲜和金氏家族。制裁在起作用，朝鲜已经走投无路。为此，朝鲜政府已经让人民做好了进一步节衣缩食的准备，甚至再次用起了形容90年代末大饥荒的说法"艰难的长征"。朝鲜政权本应在党代会上转变格局，但这位年轻的元首虽然大权在握，却只是一个与时代背道而驰的制度下没有行动能力的囚徒。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IkDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲大选投票结束      热门人物保持领先地位</a>
 </h2>
 <p>
@@ -94,7 +127,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">违背常理的秘密协定</a>
 </h2>
@@ -887,92 +920,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ijk0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚阿勒坡地区维持停火</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)德新社援引叙利亚一民众的消息称，阿勒坡地区周六已经听不到军用飞机的呼啸声。这名叫做沙米(Mahmoud al-Shami)的活跃人士同时也指出，当地的人们外出依然十分谨慎，担心会遭到新一轮的空袭。沙米目前位于阿勒坡市东部，当地为叙利亚反对派所控制。</p>
-<p>
-俄罗斯方面在周五夜间、周六凌晨宣布，原定两天的阿勒坡停火将延长到下周二(5月10日)。美国方面也证实了这一消息。维权组织"叙利亚人权观察处"则表示，停火状态得到了交战各方的遵守。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242072/19231954" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19231954_404,00.jpg" alt="Syrien Bombardiertes Krankenhaus in Aleppo" title="本周二的一次空隙击中了阿勒坡地区的一间医院"></a>
-<p>本周二的一次空隙击中了阿勒坡地区的一间医院</p>
-</div> <p>
-<b>当地学校复课</b></p>
-<p>
-在停火之前的两个星期内，激烈的战事大约造成了300名平民身亡。当地消息称，平民遭到的袭击既来自叙利亚政府军，也来自反对派。</p>
-<p>
-穆罕默德(Abu Mohammed)是六个孩子的父亲，他居住在由反对派控制的东部市区；他说，交火地点血流成河，迫使他们不得不逃离；而在亲戚告诉他战事停歇的消息后，穆罕默德决定带着6个孩子重返阿勒坡。</p>
-<p>
-法新社的前方记者则报道，本周六，已经关闭两周的当地学校复课。一名小学教师说，除了那些外出逃难的学生，几乎所有学生都到齐了。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E7%9B%B8%E4%BF%A1%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E6%9C%89%E8%BD%AC%E6%9C%BA/a-19241215" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧委会主席相信，难民危机有"转机"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>逃亡欧洲的难民人数近来明显下降。欧盟委员会主席容克期待出现转机。他相信，从难民危机中汲取教训的时机已成熟。 (07.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E5%8B%92%E9%A2%87%E5%9F%BA%E6%9C%AC%E5%81%9C%E7%81%AB-%E9%9A%BE%E6%B0%91%E8%90%A5%E9%81%AD%E7%A9%BA%E8%A2%AD/a-19239003" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿勒颇基本停火 难民营遭空袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>饱受内战蹂躏的叙利亚本来出现一线和平曙光：停火协议已扩大到战斗激烈的北部城市阿勒颇。但本周四，离阿勒颇不远处的一所难民营却遭到空袭，造成严重伤亡。联合国已下令立即对难民营遭空袭事件展开调查。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E5%8B%92%E9%A2%87%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E5%9F%BA%E6%9C%AC%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88/a-19237214" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿勒颇停火协议基本得到遵守</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国和俄罗斯促成了战事激烈的阿勒颇省的新一轮停火协议。德国外长施泰因迈尔表示，这为重启叙利亚和平谈判创造了前提条件。 (05.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B9%B3%E9%9D%99%E6%94%BF%E6%9D%83%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E7%94%9F%E6%95%88/a-19226428" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚“平静政权”临时停火协议生效</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯和美国促成叙利亚主要战线实现停火，名为“平静政权”的局部停火协议生效。但是阿勒颇是例外，该市正面临着人道主义灾难继续加剧的危险。
-(30.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E9%A2%87%E9%81%AD%E8%BD%B0%E7%82%B8-%E6%97%A0%E5%9B%BD%E7%95%8C%E5%8C%BB%E7%94%9F%E6%AE%89%E8%81%8C/a-19223591" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒颇遭轰炸 无国界医生殉职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚的和平之路再次遭遇重挫：援助组织称，无国界医生组织在阿勒颇经营的一家医院周四遭到有针对性的轰炸。叙利亚政府则撇清所有责任。 (28.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>和谈新希望？</b></p>
-<p>
-而伊朗方面日前则透露，13名伊朗革命卫队的士兵在阿勒坡附近的战事中阵亡。伊朗法斯通讯社(Fars)援引革命卫队一名军官的消息称，此外还有21名士兵受伤。这也是伊朗革命卫队前往叙利亚支援同属什叶派的阿萨德政权以来，所蒙受的最大损失。</p>
-<p>
-德国外长施泰因迈尔周六则在接受媒体采访时表示，能够给叙利亚带来和平的，只有政治谈判；军事手段并不能解决问题。他说，目前已经有了一个各方都能够接受的谈判框架，美国、俄罗斯、土耳其、伊朗、沙特等相关方都能在该框架内进行磋商。德国外长强调，叙利亚的战火以及难民潮如果再持续五年，将是无法承受的。</p>
-<p>
-国际社会现在希望，阿勒坡地区的停火能够给目前陷入僵局的和谈带来新的动力。叙利亚战乱至今，已经整整五年，造成了27万多人丧生，还触发了数以百万计的难民潮。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
