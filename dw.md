@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"红歌会"事件惹争议</a>
 </h2>
@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkDL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾：派员参加世卫大会不代表承认"一中"</a>
 </h2>
@@ -123,7 +123,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ik8K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议中希腊通过又一轮财政紧缩方案</a>
 </h2>
