@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_lei_yang_incident" target="bbc-mirror">男子在北京被指嫖娼　送往审查时离奇死亡惹争议</a>
+</h2>
+<p>一名29岁男子周六（5月7日）凌晨被警方带往北京昌平区派出所时候突然死亡，但家属指男子死亡疑点重重，在社交媒体引发热议。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_baidu_china_medical_debate" target="bbc-mirror">视频讨论预告：魏则西之死能否推动行业改变？</a>
 </h2>
 <p>“魏则西事件”有了调查结果，要求百度和武警二院必须整改。“魏则西事件”是否推动了行业改变？科室外包乱象和特许经营还存在哪些问题？整个事件的报道和传播上，媒体起了多大力?</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_cameron_leave_eu_peace" target="bbc-mirror">首相卡梅伦警告英国脱欧会使和平受到威胁</a>
 </h2>
 <p>英国首相卡梅伦警告，如果英国公众投票脱离欧盟，那么欧洲和平或处在危险中。不过，主张脱离欧盟的声音说，欧盟带来不稳定力量。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_korea_kim_jung_un_new_title" target="bbc-mirror">朝鲜劳动党七大闭幕 金正恩又获一新头衔</a>
-</h2>
-<p>金正恩的头衔有：朝鲜劳动党第一书记、国防委员会第一委员长、和朝鲜人民军最高司令官。新头衔表明他的权力得到进一步巩固。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
