@@ -51,7 +51,7 @@
 </h2>
 <p>意大利艺术家卡特兰展示的一尊希特勒下跪雕像在纽约的佳士得拍卖会拍出1720万美元天价，创下该艺术家作品拍卖的世界纪录。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_world_russian_parade" target="bbc-mirror">俄罗斯举行二战胜利日阅兵式展示新武器</a>
 </h2>
