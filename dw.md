@@ -139,7 +139,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkfO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"魏则西事件"调查组令百度整改 安抚民意之举？</a>
 </h2>
@@ -187,7 +187,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkV2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：独裁者金正恩错过了历史机遇</a>
 </h2>
@@ -220,7 +220,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲大选投票结束      热门人物保持领先地位</a>
 </h2>
@@ -670,7 +670,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ijxf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建泰宁泥石流造成30余人失踪</a>
 </h2>
@@ -695,7 +695,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ijxc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：压力催生“共同体”</a>
 </h2>
