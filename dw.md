@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IlIb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京表示愿与菲新当选总统共同解决主权冲突</a>
 </h2>
@@ -209,7 +209,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Il4q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">提防恐袭       欧洲杯赛安全措施史无前例</a>
 </h2>
