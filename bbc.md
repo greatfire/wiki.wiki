@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
+</h2>
+<p>《金融时报》文章认为在美联储推迟收紧银根减缓了中国资本外流情况下问题仍存，以及关注中国与欧美就市场经济地位的争议。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_cultural_revolution_students" target="bbc-mirror">视频：中英学生谈文革</a>
+</h2>
+<p>BBC中文在英国的大学校园，随机询问了几名中国留学生，也同时询问了几位学中国文化和历史的英国学生，看看他们各自对这段历史有着怎样的理解。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_fiery_cross_reef_uss_destroyer" target="bbc-mirror">美舰近距驶过永暑礁 中国指其威及和平</a>
 </h2>
 <p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_mercury_sun" target="bbc-mirror">视频：观赏“水星凌日”天文奇景</a>
+</h2>
+<p>世界各地的天文爱好者欣赏难得一见的天文现象“水星凌日”。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_world_russian_parade" target="bbc-mirror">俄罗斯举行二战胜利日阅兵式展示新武器</a>
 </h2>
 <p>俄罗斯军队在莫斯科市中心游行阅兵以纪念前苏联在二战中击败纳粹德国71周年，部分俄军最新武器在阅兵中亮相。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_panama_papers_database_public" target="bbc-mirror">“巴拿马文件”继续发酵 数据库公诸于众</a>
-</h2>
-<p>将全球逃漏税内情曝光的“巴拿马文件”继续发酵，国际调查记者联盟将这些文件的数据库公诸于众。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160509_health_yoghurt" target="bbc-mirror">和肥胖作斗争 酸奶难脱干系</a>
-</h2>
-<p>要想更好地了解全英国都是怎样应对肥胖难题的，拿酸奶说事儿或许是个不错的话头。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_thailand_exam_cheats" target="bbc-mirror">泰国考生高科技作弊迫使数千人重考</a>
-</h2>
-<p>由于发现几名考生的高科技作弊行为，三千名泰国学生将被迫重新参加牙科入学考试。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
