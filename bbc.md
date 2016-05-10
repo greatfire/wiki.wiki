@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_nkorea_parade" target="bbc-mirror">视频：朝鲜大巡游展示金正恩掌实权</a>
+</h2>
+<p>朝鲜在劳动党当大会后举行盛大巡游，向外界发放信息，表明金正恩已经掌握实权。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_baidu_china_medical_debate" target="bbc-mirror">视频讨论预告：魏则西之死能否推动行业改变？</a>
 </h2>
 <p>“魏则西事件”有了调查结果，要求百度和武警二院必须整改。“魏则西事件”是否推动了行业改变？科室外包乱象和特许经营还存在哪些问题？整个事件的报道和传播上，媒体起了多大力?</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_candidates" target="bbc-mirror">菲总统选举：引争议候选人杜特蒂遥遥领先</a>
 </h2>
 <p>菲律宾投票选举新总统和地方领导人。在五位总统候选人中，大胆直言的达沃市市长杜特蒂是在民调中领先的热门候选人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_baidu_weizexi_investigation_results" target="bbc-mirror">“魏则西事件”中国官方调查组：百度必须整改</a>
-</h2>
-<p>中国政府就“魏则西事件”联合调查组说，百度搜索相关关键词竞价排名结果客观上对魏则西选择就医产生了影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
