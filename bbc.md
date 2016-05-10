@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_us_asia_obama_hiroshima" target="bbc-mirror">美国总统奥巴马将访问日本广岛</a>
+</h2>
+<p>奥巴马将于本月访问日本广岛，这也是从1945年美国投下核弹后，第一位美国在任的总统访问此地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_france_labour_reform" target="bbc-mirror">法国内阁同意总统强推劳工改革的方案</a>
 </h2>
 <p>法国内阁通过了总统提出绕开国会强行推行引起很大争议的劳工改革方案。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_nkorea_parade" target="bbc-mirror">视频：朝鲜大巡游展示金正恩掌实权</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_china_media_kim_new_suit" target="bbc-mirror">中国媒体：金正恩的新装有何深意</a>
 </h2>
 <p>通常情况下金正恩在正式场合身着的是“中山装”。金正恩在党代会上穿西服抛弃了这一传统，背后有何深意？</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_usa_uk_trump_khan" target="bbc-mirror">特朗普称将为伦敦新市长入境美国给予“特例”</a>
-</h2>
-<p>美国总统候选人特朗普曾建议全面禁止穆斯林进入美国，不过他却说，他愿意为伦敦新市长萨迪克·汗（Sadiq Khan）开“特例”。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
