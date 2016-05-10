@@ -21,7 +21,7 @@
 </h2>
 <p>英国前首相布莱尔夫人切丽说，在“彭丽媛之前，好象没有哪位领导人的配偶（留下深刻印象）。彭女士有自己的事业，这很象中国女性的代表。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_mtr_murder_excution" target="bbc-mirror">台北捷运随机杀人案凶手被枪决伏法</a>
 </h2>
@@ -34,6 +34,12 @@
 <p>奥巴马将于本月访问日本广岛，这也是从1945年美国投下核弹后，第一位美国在任的总统访问此地。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_china_" target="bbc-mirror">观察：正逐渐面临摊牌的“一中政策”？</a>
+</h2>
+<p>中国政府最近处处以“一中原则”向台湾新政府喊话，随着上任日期接近，未来民进党政府势必面临更多进逼。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_france_labour_reform" target="bbc-mirror">法国内阁同意总统强推劳工改革的方案</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>世界各地的天文爱好者欣赏难得一见的天文现象“水星凌日”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160510_hkreview_housing" target="bbc-mirror">香港观察：香港人，要房子？还是脑子？</a>
 </h2>
 <p>香港房价太贵，大学生毕业的工资，跟不上楼价升幅。即使现在楼价向下，根本也买不起。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_philippine_election_duterte_wins_presidency" target="bbc-mirror">强硬派当选菲新总统 曾称要登上南海争议岛屿</a>
-</h2>
-<p>71岁的杜特蒂曾表示要亲自登上南中国海的争议岛屿并插上菲律宾国旗，还将大规模处死吸毒者和其他罪犯。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
