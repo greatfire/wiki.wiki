@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_philippine_election_duterte_wins_presidency" target="bbc-mirror">强硬派当选菲新总统 曾称要登上南海争议岛屿</a>
+</h2>
+<p>71岁的杜特蒂曾表示要亲自登上南中国海的争议岛屿并插上菲律宾国旗，还将大规模处死吸毒者和其他罪犯。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_uk_overseas_voters" target="bbc-mirror">英国欧盟公投在即　半数海外公民不知可循网上登记</a>
 </h2>
 <p>根据英国选举委员会（UK Electoral Commission）进行的调查指，一半居住在海外的英国公民在受访时称他们不知道可以通过网上登记成选民。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160509_press_review_china_mes" target="bbc-mirror">英媒：英国人红卫兵柯马凯谈文革五十年</a>
 </h2>
 <p>曾是红卫兵的英国人柯马凯（Michael Crook）说：“我们那时候都认为，毛主席发动的（文化大革命）是一件了不起的事。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160509_fooc_north_korea_shopping" target="bbc-mirror">记者来鸿：平壤经历“迷你腾飞”？</a>
-</h2>
-<p>朝鲜党代会，很难摸清金正日到底打什么算盘。不过，平壤经济确实出现变化迹象，但是享受变化带来的好处？上层人首当其冲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
