@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IksW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑发生疑有伊斯兰背景执刀行凶事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国南部城市慕尼黑一轻轨列车站周二（５月１０日）早晨发生一起很可能有伊斯兰背景的执刀行凶事件，造成一人死亡，另外３人受伤，其中一人受伤严重。此类事件迄今在德国境内罕有发生。</p>
+<p>
+北上巴伐利亚警察总局一名发言人通报说，事件发生在首府城市慕尼黑附近的格拉芬（Grafing）轻轨列车站，一名执刀男子乱砍乱刺，伤及４人，其中一人受致命伤，后因伤重不治死亡，另有一人伤势严重，另两人受轻伤。</p>
+<p>
+<b>伊斯兰背景？</b></p>
+<p>
+这位警方发言人指出，行凶前，作案人多次呼喊口号，因此，不排除袭击行为具有政治动机的可能性。巴伐利亚电台报道说，目击者称，袭击者行凶时高喊"Allahu-Akbar（真主伟大）"。警方发言人说，尚不能予以证实，但指出，鉴于行凶者高喊口号，不排除他怀有政治动机这一可能性。</p>
+<p>
+这位发言人透露，４名受害人均为中年男子。</p>
+<p>
+慕尼黑第二检查院发言人海登赖希（Ken Heidenreich）证实，一名５０岁男子因伤势过重而在送入医院后不久死亡。他强调，作案人在现场呼喊的口号显示了政治动机。他称，相关口号"具有伊斯兰主义背景"。他指出，有关口号的具体内容，目前正在评估。他说，嫌疑凶手是一名２７岁的德国人，不是来自慕尼黑或周围地区。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IkpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳动党"七大""闭幕  金正恩权力进一步巩固</a>
 </h2>
 <p>
@@ -84,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ikp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特赢得菲律宾总统选举</a>
 </h2>
@@ -852,138 +873,6 @@ rechts
 社论认为，国际战略格局的演变，以及台湾内部认同的发展，导致美国总结算马英九的两岸政策，是非常合理的事。台海和平，符合亚太地区的共同利益，也符合美国的利益。然而，台湾向中国倾斜，乃至定型化"共属一中 "，完全违背美国的一中政策（一个中国，主权国家；一个台湾，政府当局），也正面挑战了美日安保与美国在南海周边的盟邦。因此，"未来的新政府，必须扮演平衡角色，将马英九的总路线，拉回中美三个公报与'台湾关係法'、'六项保证'所构成的'现状'"。</p>
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ijtd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩自称朝鲜是负责任的核国家</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据朝鲜中央通讯社报道，金正恩还在党代会上表示，"朝鲜将在国际社会面前诚实履行防止核扩散义务，为实现世界无核化而努力"。</p>
-<p>
-金正恩还表示，朝鲜方面已经作好准备，实现与美国之间的关系关系正常化。</p>
-<p>
-朝鲜在此次党代会召开前举行了一系列导弹和其它武器试验。其中的一些试验以失败告终。今年4月底，韩国国防部称，朝鲜进行了一次中程导弹试验，疑似在升空瞬间以失败告终。</p>
-<p>
-在此之前，韩国及美国官员也曾通报称，朝鲜曾于4月15日试射一枚导弹，以纪念前领导人金日成的生日。不过，尚未能证实这是一枚舞水端导弹。美国官员称，这次导弹试验最终以失败告终。</p>
-<p>
-朝鲜不断进行武器测试让国际社会倍感担忧。今年1月，朝鲜进行了该国第4次核试验。3月，联合国再次加强对朝鲜的制裁。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19240870">
-<div class="mediaItem" data-media-id="19240870">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt/2016/beng160506_011_qwinkoreaweb_01g_sd"><input type="hidden" name="file_duration" value="115"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="North Korea holds party congress"><input type="hidden" name="media_id" value="19240870"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt/2016/beng160506_011_qwinkoreaweb_01g.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:55</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>North Korea holds party congress</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/30478/19240870">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IjQc%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=North+Korea+holds+party+congress+http%3A%2F%2Fdw.com%2Fp%2F1IjQc%3Ftw&via=dwnews" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=en&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=North%20Korea%20holds%20party%20congress%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Tumblr-sharing&name=North+Korea+holds+party+congress&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_linkedin">
-<a dir="ltr" class="icon share linkedin" target="new" rel="nofollow" href="http://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-linkedin-sharing&title=North+Korea+holds+party+congress&source=DW.COM" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'linkedin')">linkedin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_stumbleupon">
-<a dir="ltr" class="icon share stumbleupon" target="new" rel="nofollow" href="http://www.stumbleupon.com/submit?url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-stumble-sharing&title=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'stumbleupon')">stumble</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Digg-sharing&title=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_reddit">
-<a dir="ltr" class="icon share reddit" target="new" rel="nofollow" href="http://www.reddit.com/submit?url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-reddit-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'reddit')">reddit</a>
-</span>
-
-
-
-<span dir="ltr" class="share_delicious">
-<a dir="ltr" class="icon share delicious" target="new" rel="nofollow" href="http://del.icio.us/post?v=2&url=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-del.icio.us-sharing&title=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'delicious')">del.icio.us</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fen%2Fnorth-korea-holds-party-congress%2Fav-19240870%3Fmaca%3Den-Newsvine-sharing&tags=&blurb=North+Korea+holds+party+congress" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('2', 'North%20Korea%20holds%20party%20congress', '19240870', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1IjQc</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>North Korea holds party congress </h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-本次召开的朝鲜党代会是朝鲜劳动党第七次全国代表大会，大约3400名代表出席参加了这届党代会。距离上一届党代会的召开已经时隔36年。外界也不清楚这一届党代会会持续多长时间。</p>
-<p>
-虽然近百名外国记者登记报道朝鲜这一届党代会，但到目前为止，外国记者只获准在会场外眺望大会礼堂。金正恩在党大会开幕式上的讲话中盛赞朝鲜1月进行的核试验和2月发射的卫星是"历史性的里程碑"。</p>
-<p>
-外界推测朝鲜劳动党拥有300万至400万党员。朝鲜总人口数量约为2500万人。2011年年底，金正恩上台后，他并没有延续父亲金正日的执政风格，而是越来越像他的祖父金日成靠拢。1998年修改的朝鲜民主主义人民共和国宪法将金日成定义为"共和国永远的主席"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
