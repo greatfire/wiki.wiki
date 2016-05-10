@@ -21,7 +21,7 @@
 </h2>
 <p>英国前首相布莱尔夫人切丽说，在“彭丽媛之前，好象没有哪位领导人的配偶（留下深刻印象）。彭女士有自己的事业，这很象中国女性的代表。”</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_mtr_murder_excution" target="bbc-mirror">台北捷运随机杀人案凶手被枪决伏法</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>世界各地的天文爱好者欣赏难得一见的天文现象“水星凌日”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>香港房价太贵，大学生毕业的工资，跟不上楼价升幅。即使现在楼价向下，根本也买不起。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_philippine_election_duterte_wins_presidency" target="bbc-mirror">强硬派当选菲新总统 曾称要登上南海争议岛屿</a>
 </h2>
