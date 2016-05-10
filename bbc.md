@@ -45,13 +45,13 @@
 </h2>
 <p>根据英国选举委员会（UK Electoral Commission）进行的调查指，一半居住在海外的英国公民在受访时称他们不知道可以通过网上登记成选民。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_china_media_kim_new_suit" target="bbc-mirror">中国媒体：金正恩的新装有何深意</a>
 </h2>
 <p>通常情况下金正恩在正式场合身着的是“中山装”。金正恩在党代会上穿西服抛弃了这一传统，背后有何深意？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_usa_uk_trump_khan" target="bbc-mirror">特朗普称将为伦敦新市长入境美国给予“特例”</a>
 </h2>
