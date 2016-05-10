@@ -140,7 +140,7 @@
 </h2>
 <p>不少男性不戴婚戒，包括特朗普、Jay Z、威廉王子等名人。心理学家认为，不戴婚戒可能反映了一种想要获得自由的潜意识。但也有人不在乎这种旧俗。                Left, Scott Olson/Getty Images; right, Rebecca Smeyne for The New York Times.                特朗普（左）与Jay Z，二人都没有佩戴婚戒。Jay Z和他的妻子碧昂斯的手指上刺有情侣纹身。                                    Swerzey/Agence France-Presse — Getty I...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160509/t09mag-rhodes1/" target="nyt-mirror">白宫笔杆子（一）：用创意写作讲述美国故事</a>
 </h2>
