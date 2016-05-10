@@ -21,7 +21,7 @@
 </h2>
 <p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
