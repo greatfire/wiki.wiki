@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160510/c10china/" target="nyt-mirror">美国军舰驶近永暑礁，挑战中国立场</a>
+</h2>
+<p>周二的航行被称为通航自由巡逻，意在表明美国反对中国在这条具有战略意义的水道上限制通航的立场。未来几周，联合国还将就南海争议作出仲裁。                Gregory Bull/Associated Press                美军威廉·劳伦斯号导弹驱逐舰1月在加利福尼亚海域。周二，该舰接近了中国在南海建造的人工岛永暑礁。                香港——一艘美国军舰周二接近中国在南海建造的一座人工岛，进入了该岛周围12海里的范围。五角大楼称，此举意在表明美国反对中国在这条具有战略意义的水道上限制通航的立场。执行这次航行的是导弹驱逐舰威廉·劳伦斯号。该舰冒险进入...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160510/tc10queensland/" target="nyt-mirror">中国留学生抱团的薄膜，要如何破？</a>
 </h2>
 <p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160509/c09philippines/" target="nyt-mirror">菲律宾大选热门话题：腐败指控与中国问题</a>
 </h2>
 <p>热门总统候选人杜特地宣称将驾驶摩托艇与中国海军作战。现任副总统、候选人比奈遭遇反腐调查。在南海争端上，二人支持在国际法院与中国对抗，但也同意直接与中国对话。                    Erik De Castro/Reuters                    罗德里戈·杜特地                    菲律宾苏比克湾——最近，出言无忌的达沃市市长、在菲律宾大选中领先的罗德里戈·杜特地(Rodrigo Duterte)对选民表示，他将驾驶水上摩托艇与中国海军作战，以解决南海的领土争端。这名候选人的逞强作风引起了一些选民的担忧。“要是杜特地赢了，会很恐怖，”30岁的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160509/cc09cartoons-sanity/" target="nyt-mirror">高墙内的世界（二）：单独监禁</a>
-</h2>
-<p>我们倾听死缓囚犯的心声，他们在思考公正、愧疚、惩罚和赎罪等问题。他们因可怕的罪行被判死刑。但这个系列是关于罪行发生后的事情。                                                                                                                                                                                                                                              ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
