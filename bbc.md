@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
+</h2>
+<p>英国YouGov公司的调查结果显示，在男性榜单中，微软公司创始人比尔·盖茨蝉联榜首位置，习近平、达赖喇嘛、成龙、马云都位居前十名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_north_korea_ri_yong_gil_reappear" target="bbc-mirror">“死而复生”：朝鲜将军李永吉仍然健在</a>
 </h2>
 <p>曾经被韩国官媒传播的关于朝鲜人民军陆军大将李永吉被处决的消息被证明有误，朝鲜国家媒体报道显示李永吉仍然健在。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_korea_kim_jung_un_new_title" target="bbc-mirror">朝鲜劳动党七大闭幕 金正恩又获一新头衔</a>
 </h2>
 <p>金正恩的头衔有：朝鲜劳动党第一书记、国防委员会第一委员长、和朝鲜人民军最高司令官。新头衔表明他的权力得到进一步巩固。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_weizexi_investigation_second_hospital" target="bbc-mirror">“魏则西事件”调查：整治武警二院虚假信息和医疗广告</a>
-</h2>
-<p>21岁的中国大学生魏则西通过百度搜索后，在武警二院寻求治疗罕见病症，最终不治身亡，也将武警二院推向风暴之眼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
