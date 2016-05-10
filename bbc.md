@@ -21,7 +21,7 @@
 </h2>
 <p>菲律宾选举委员会最新计票结果显示，达沃市长杜特蒂在总统选举中已获得1450万张选票，获胜已成定局，但需要国会确认后正式公布。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160509_uk_chilcot_report_date" target="bbc-mirror">伊战调查报告几经周折 英国确定发表日期</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国首相卡梅伦警告，如果英国公众投票脱离欧盟，那么欧洲和平或处在危险中。不过，主张脱离欧盟的声音说，欧盟带来不稳定力量。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_korea_kim_jung_un_new_title" target="bbc-mirror">朝鲜劳动党七大闭幕 金正恩又获一新头衔</a>
 </h2>
