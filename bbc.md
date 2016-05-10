@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_china_media_kim_new_suit" target="bbc-mirror">中国媒体：金正恩的新装有何深意</a>
+</h2>
+<p>通常情况下金正恩在正式场合身着的是“中山装”。金正恩在党代会上穿西服抛弃了这一传统，背后有何深意？</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_usa_uk_trump_khan" target="bbc-mirror">特朗普称将为伦敦新市长入境美国给予“特例”</a>
+</h2>
+<p>美国总统候选人特朗普曾建议全面禁止穆斯林进入美国，不过他却说，他愿意为伦敦新市长萨迪克·汗（Sadiq Khan）开“特例”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_brazil_rousseff_impeachment" target="bbc-mirror">巴西总统弹劾案：参议院发誓将就弹劾案投票</a>
 </h2>
 <p>巴西参议院表示，尽管此前众议院的投票存在暇疵，但参议院仍将对罗塞夫总统弹劾案进行表决。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160509_cr_cultural_revolution_china_today_comment" target="bbc-mirror">点评中国：纪念文革的冲动和“反文革”的基础</a>
 </h2>
 <p>文革是中共的一块伤疤。今天的中国民间，虽有纪念文革的冲动，但文革，无论是原版还是新版，都不可能重来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_tanzania_china_ivory_queen" target="bbc-mirror">坦桑尼亚法庭再次推迟“象牙女王”杨凤兰案</a>
-</h2>
-<p>坦桑尼亚法院再度推迟开审中国女商人杨凤兰案，这位“象牙女王”涉嫌将至少700头大象的象牙走私出境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_facebook_trademark_china" target="bbc-mirror">Facebook在中国打赢商标抢注官司</a>
-</h2>
-<p>中国北京市高级人民法院判决以“face book”做商标的中国厂商故意抄袭，判决撤销其注册，商标拥有人美国Facebook公司胜诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
