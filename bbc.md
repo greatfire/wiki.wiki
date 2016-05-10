@@ -39,7 +39,7 @@
 </h2>
 <p>巴西参议院表示，尽管此前众议院的投票存在暇疵，但参议院仍将对罗塞夫总统弹劾案进行表决。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_latest" target="bbc-mirror">菲大选初步结果：杜特蒂当选总统成定局</a>
 </h2>
