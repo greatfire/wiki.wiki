@@ -21,7 +21,7 @@
 </h2>
 <p>法国内阁通过了总统提出绕开国会强行推行引起很大争议的劳工改革方案。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>世界各地的天文爱好者欣赏难得一见的天文现象“水星凌日”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港房价太贵，大学生毕业的工资，跟不上楼价升幅。即使现在楼价向下，根本也买不起。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_philippine_election_duterte_wins_presidency" target="bbc-mirror">强硬派当选菲新总统 曾称要登上南海争议岛屿</a>
 </h2>
