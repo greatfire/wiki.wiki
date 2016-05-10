@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯军队在莫斯科市中心游行阅兵以纪念前苏联在二战中击败纳粹德国71周年，部分俄军最新武器在阅兵中亮相。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_panama_papers_database_public" target="bbc-mirror">“巴拿马文件”继续发酵 数据库公诸于众</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>由于发现几名考生的高科技作弊行为，三千名泰国学生将被迫重新参加牙科入学考试。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_cameron_leave_eu_peace" target="bbc-mirror">首相卡梅伦警告英国脱欧会使和平受到威胁</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>金正恩的头衔有：朝鲜劳动党第一书记、国防委员会第一委员长、和朝鲜人民军最高司令官。新头衔表明他的权力得到进一步巩固。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_weizexi_investigation_second_hospital" target="bbc-mirror">“魏则西事件”调查：整治武警二院虚假信息和医疗广告</a>
 </h2>
