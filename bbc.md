@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_cherie_blaire_peng_interview" target="bbc-mirror">布莱尔夫人：彭丽媛是“中国清新之风”</a>
+</h2>
+<p>英国前首相布莱尔夫人切丽说，在“彭丽媛之前，好象没有哪位领导人的配偶（留下深刻印象）。彭女士有自己的事业，这很象中国女性的代表。”</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_mtr_murder_excution" target="bbc-mirror">台北捷运随机杀人案凶手被枪决伏法</a>
 </h2>
 <p>2014年在台湾的台北捷运车厢内持刀随机杀人，造成4死22伤的郑捷，在台北时间周二（10日）晚间被枪决。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>朝鲜在劳动党当大会后举行盛大巡游，向外界发放信息，表明金正恩已经掌握实权。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_lei_yang_incident" target="bbc-mirror">男子在北京被指嫖娼　送往审查时离奇死亡惹争议</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>71岁的杜特蒂曾表示要亲自登上南中国海的争议岛屿并插上菲律宾国旗，还将大规模处死吸毒者和其他罪犯。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_uk_overseas_voters" target="bbc-mirror">英国欧盟公投在即　半数海外公民不知可循网上登记</a>
-</h2>
-<p>根据英国选举委员会（UK Electoral Commission）进行的调查指，一半居住在海外的英国公民在受访时称他们不知道可以通过网上登记成选民。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
