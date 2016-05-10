@@ -364,7 +364,7 @@ rechts
 2003年，美国人的入侵使局势变得更加糟糕。美国人的管理无方，使得教派分割线一带产生对峙状态，并进而产生了恐怖主义组织"伊斯兰国"。伊斯兰国很快就渗透到正在遭受内战之苦的叙利亚。尽管"伊斯兰国"的产生并不能完全归咎于1920年代对中东地区的重新划分，但这种划分确实为中东地区日后的冲突，暴乱和战争提供了土壤。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkRE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"英国退盟"赞同、反对者旗鼓相当</a>
 </h2>
@@ -736,7 +736,7 @@ rechts
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ijtd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩自称朝鲜是负责任的核国家</a>
 </h2>
