@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_japan_taiwan" target="bbc-mirror">日媒：唐家璇对日台议员交流表示不满</a>
+</h2>
+<p>据日本媒体报道，中国前国务委员唐家璇5月初在北京接见日本议员访华团时，曾对日本与台湾的议员交流表示不满。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160510_nasa_discovery_planets" target="bbc-mirror">开普勒发现100个行星 体积类似地球</a>
 </h2>
 <p>美国宇航局的开普勒望远镜还在“宜居带”内探测到9颗小行星，这意味着它们表面可能有液态水，而水是生命存在的必要条件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_ana_wenge_how_to_remember" target="bbc-mirror">观察：文革50周年 习近平要回避的“坑”？</a>
 </h2>
 <p>《关于建国以来党的若干历史问题的决议》:必须彻底否定文革。习近平：不能用后三十年否定前三十年。马晓力：搞红歌会是在给党中央挖坑。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_baidu_china_medical_debate" target="bbc-mirror">视频讨论预告：魏则西之死能否推动行业改变？</a>
-</h2>
-<p>“魏则西事件”有了调查结果，要求百度和武警二院必须整改。“魏则西事件”是否推动了行业改变？科室外包乱象和特许经营还存在哪些问题？整个事件的报道和传播上，媒体起了多大力?</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
