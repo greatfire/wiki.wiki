@@ -45,7 +45,7 @@
 </h2>
 <p>英国官方调查委员会主席柴考特表示，英国卷入伊拉克战争的调查报告将于7月6日发表。 首相卡梅伦表示，报告发表日期的公布是个“好消息”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_auction_hitler_statue" target="bbc-mirror">希特勒下跪雕塑拍卖1720万美元成交</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯军队在莫斯科市中心游行阅兵以纪念前苏联在二战中击败纳粹德国71周年，部分俄军最新武器在阅兵中亮相。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_panama_papers_database_public" target="bbc-mirror">“巴拿马文件”继续发酵 数据库公诸于众</a>
 </h2>
