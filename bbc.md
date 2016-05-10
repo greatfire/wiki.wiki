@@ -27,7 +27,7 @@
 </h2>
 <p>英国官方调查委员会主席柴考特表示，英国卷入伊拉克战争的调查报告将于7月6日发表。 首相卡梅伦表示，报告发表日期的公布是个“好消息”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_auction_hitler_statue" target="bbc-mirror">希特勒下跪雕塑拍卖1720万美元成交</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>由于发现几名考生的高科技作弊行为，三千名泰国学生将被迫重新参加牙科入学考试。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_cameron_leave_eu_peace" target="bbc-mirror">首相卡梅伦警告英国脱欧会使和平受到威胁</a>
 </h2>
