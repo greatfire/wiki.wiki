@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统候选人特朗普曾建议全面禁止穆斯林进入美国，不过他却说，他愿意为伦敦新市长萨迪克·汗（Sadiq Khan）开“特例”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_brazil_rousseff_impeachment" target="bbc-mirror">巴西总统弹劾案：参议院发誓将就弹劾案投票</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>意大利艺术家卡特兰展示的一尊希特勒下跪雕像在纽约的佳士得拍卖会拍出1720万美元天价，创下该艺术家作品拍卖的世界纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_world_russian_parade" target="bbc-mirror">俄罗斯举行二战胜利日阅兵式展示新武器</a>
 </h2>
