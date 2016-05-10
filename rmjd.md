@@ -47,7 +47,7 @@
       
       </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//tebiebaodao/20160508/15526.html" target="rmjd-mirror">sdadsadasda </a>
 </h2>
