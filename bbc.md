@@ -21,19 +21,19 @@
 </h2>
 <p>据日本媒体报道，中国前国务委员唐家璇5月初在北京接见日本议员访华团时，曾对日本与台湾的议员交流表示不满。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160510_nasa_discovery_planets" target="bbc-mirror">开普勒发现100个行星 体积类似地球</a>
 </h2>
 <p>美国宇航局的开普勒望远镜还在“宜居带”内探测到9颗小行星，这意味着它们表面可能有液态水，而水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_cherie_blaire_peng_interview" target="bbc-mirror">布莱尔夫人：彭丽媛是“中国清新之风”</a>
 </h2>
 <p>英国前首相布莱尔夫人切丽说，在“彭丽媛之前，好象没有哪位领导人的配偶（留下深刻印象）。彭女士有自己的事业，这很象中国女性的代表。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_mtr_murder_excution" target="bbc-mirror">台北捷运随机杀人案凶手被枪决伏法</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>世界各地的天文爱好者欣赏难得一见的天文现象“水星凌日”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
