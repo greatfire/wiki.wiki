@@ -21,7 +21,7 @@
 </h2>
 <p>据日本媒体报道，中国前国务委员唐家璇5月初在北京接见日本议员访华团时，曾对日本与台湾的议员交流表示不满。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160510_nasa_discovery_planets" target="bbc-mirror">开普勒发现100个行星 体积类似地球</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>奥巴马将于本月访问日本广岛，这也是从1945年美国投下核弹后，第一位美国在任的总统访问此地。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_china_" target="bbc-mirror">观察：正逐渐面临摊牌的“一中政策”？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国YouGov公司的调查结果显示，在男性榜单中，微软公司创始人比尔·盖茨蝉联榜首位置，习近平、达赖喇嘛、成龙、马云都位居前十名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_north_korea_ri_yong_gil_reappear" target="bbc-mirror">“死而复生”：朝鲜将军李永吉仍然健在</a>
 </h2>
