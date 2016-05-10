@@ -38,7 +38,7 @@
 </h2>
 <p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160510/c10iht-retrospective-1966/" target="nyt-mirror">《纽约时报》历史上的今天：中共党内斗争</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160510/c10chinabrown/" target="nyt-mirror">访谈：50周年纪念之外，被忽略的文革历史</a>
+</h2>
+<p>历史学家杰米里·布朗认为，由于基层缺乏机会对外讲述的机会，一些重要的文革事实被忽略，比如大饥荒后的“四清运动”、工厂“造反派”的命运、大多数普通人的生活等。                Associated Press                1967年2月10日，北京，红卫兵在雪中游行。                                    Jeremy Brown                    杰里米·布朗(Jeremy Brown)                                                            《基层...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160510/c10russia/" target="nyt-mirror">俄罗斯胜利日阅兵，普京缅怀苏联抨击西方</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160509/c09shapiro/" target="nyt-mirror">冯客“毛时代三部曲”之三：文革的四个阶段</a>
 </h2>
 <p>《文化大革命：一部人民的历史》是冯客“毛泽东时代三部曲”的第三卷，通过目击者描述、档案记录和学术研究回顾了文革的四个阶段。书中对毛泽东和中共执政谴责意味浓厚。                ChinaFotoPress, via Getty Images                大约在1970年，文革期间举着毛主席画像斤游行的人们。                《文化大革命：一部人民的历史，1962-1976》冯客(Frank Dikötter)著有插图。共396页。布卢姆斯伯里出版社出版。32美元。书名中“人民的历史”暗示其不同于官方的历史。但是，无产阶级文化大革命的历史还没有官方的...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160509/t09mag-rhodes1/" target="nyt-mirror">白宫笔杆子（一）：用创意写作技巧讲述美国故事</a>
-</h2>
-<p>过去七年，奥巴马的重要演讲以及整个白宫的公关战略都出自本·罗兹之手。他曾经只是个名不见经传的小说作家。9·11事件让他投身政治，成为美国故事的主笔。                Doug Mills/The New York Times                                试想年轻的他站在北威廉斯堡湖滨的一个投票站，那天是2001年9月11日，也是纽约市的选举日。他望着飞机撞向世贸中心双子塔，那令人难忘的一刻先是让人感到绝对无法置信，继之而来的是震惊和慌乱，最后变成了持久的恐惧。后来，这一幕总是莫名让他想起唐·德里罗(Don DeLillo)的小说《地下世界》(Un...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
