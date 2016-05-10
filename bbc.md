@@ -35,6 +35,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_cultural_revolution_students" target="bbc-mirror">视频：中英学生谈中国的“文化大革命”</a>
+</h2>
+<p>BBC中文在英国的大学校园，随机询问了几名中国留学生，也同时询问了几位学中国文化和历史的英国学生，看看他们各自对这段历史有着怎样的理解。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_fiery_cross_reef_uss_destroyer" target="bbc-mirror">美舰近距驶过永暑礁 中国指其危及和平</a>
+</h2>
+<p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_fiery_cross_reef_uss_destroyer" target="bbc-mirror">美舰近距驶过永暑礁 中国指其威及和平</a>
 </h2>
 <p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>朝鲜在劳动党当大会后举行盛大巡游，向外界发放信息，表明金正恩已经掌握实权。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_lei_yang_incident" target="bbc-mirror">男子在北京被指嫖娼　送往审查时离奇死亡惹争议</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国总统候选人特朗普曾建议全面禁止穆斯林进入美国，不过他却说，他愿意为伦敦新市长萨迪克·汗（Sadiq Khan）开“特例”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_brazil_rousseff_impeachment" target="bbc-mirror">巴西总统弹劾案：参议院发誓将就弹劾案投票</a>
-</h2>
-<p>巴西参议院表示，尽管此前众议院的投票存在暇疵，但参议院仍将对罗塞夫总统弹劾案进行表决。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_latest" target="bbc-mirror">菲大选初步结果：杜特蒂当选总统成定局</a>
-</h2>
-<p>菲律宾选举委员会最新计票结果显示，达沃市长杜特蒂在总统选举中已获得1450万张选票，获胜已成定局，但需要国会确认后正式公布。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
