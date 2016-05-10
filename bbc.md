@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统候选人特朗普曾建议全面禁止穆斯林进入美国，不过他却说，他愿意为伦敦新市长萨迪克·汗（Sadiq Khan）开“特例”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_brazil_rousseff_impeachment" target="bbc-mirror">巴西总统弹劾案：参议院发誓将就弹劾案投票</a>
 </h2>
