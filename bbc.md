@@ -33,7 +33,7 @@
 </h2>
 <p>朝鲜在劳动党当大会后举行盛大巡游，向外界发放信息，表明金正恩已经掌握实权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_baidu_china_medical_debate" target="bbc-mirror">视频讨论预告：魏则西之死能否推动行业改变？</a>
 </h2>
