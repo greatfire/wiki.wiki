@@ -123,7 +123,7 @@
 </h2>
 <p>《关于建国以来党的若干历史问题的决议》:必须彻底否定文革。习近平：不能用后三十年否定前三十年。马晓力：搞红歌会是在给党中央挖坑。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_baidu_china_medical_debate" target="bbc-mirror">视频讨论预告：魏则西之死能否推动行业改变？</a>
 </h2>
