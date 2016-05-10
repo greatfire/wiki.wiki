@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Il8S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟议会对中国经济市场地位集体说不</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周二的欧盟议会辩论会上，所有重要党团的代表均对承认中国的市场经济地位发出警告。在他们看来，一旦承认了中国为经济市场地位，打击来自中国的倾销产品的难度将随之加大，基民盟欧盟议会议员加斯帕里（Daniel Caspary）在发言中表示，仅在钢铁领域就有数十万个就业岗位受到威胁。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%BB%89%E4%BB%B7%E9%92%A2%E9%93%81%E5%AE%9E%E6%96%BD%E6%83%A9%E7%BD%9A%E6%80%A7%E5%85%B3%E7%A8%8E/a-19209988" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚对中国廉价钢铁实施惩罚性关税</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为保护本国钢铁工业，澳大利亚对来自中国的一些钢铁产品实行惩罚性关税。据澳大利亚政府周六公布的消息，惩罚性关税的税额因公司和产品而异，最高可达到57%。 (23.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%B7%A5%E4%BA%BA%E6%80%A5%E4%BA%86-%E4%B8%8D%E6%BB%A1%E4%B8%AD%E5%9B%BD%E9%92%A2%E9%93%81%E5%80%BE%E9%94%80/a-19049084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲工人“急了”！ 不满中国钢铁倾销</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数以千计的欧洲钢铁业工人看到了行业面临的经营困境，周一（2月15日）在布鲁塞尔街头举行集会游行，抗议中国廉价的钢铁产品如洪水般倾销到欧洲市场。 (15.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%89%BF%E8%AE%A4%E4%B8%AD%E5%9B%BD%E5%AE%8C%E5%85%A8%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B8%8D%E4%BC%9A%E9%80%A0%E6%88%90%E5%A4%A7%E9%87%8F%E5%A4%B1%E4%B8%9A/a-19013093" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">承认中国完全市场经济地位不会造成大量失业</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟委员会周五公布的一份文件指出，承认中国完全市场经济地位不会像批评人士担忧的那样造成大量人员失业。 (30.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+欧盟议会社民党党团主席皮特拉（Gianni Pittella）也强调，"中国不是市场经济"，他说，来自中国的进口产品构成不正当的竞争，危害整个欧洲工业以及数百万的就业位置。</p>
+<p>
+数名议员在发言中谴责28个成员国组成的欧盟理事会缺乏行动能力。欧盟旨在更新贸易保护机制的改革计划已有两年的历史，但至今相关的讨论均受到理事会的阻挠。德国社民党籍的欧盟议员朗格（Bernd Lange）说，"我们需要一把打击滥用竞争机制的利剑。"</p>
+<p>
+以英国为代表的国家反对推行更为有效的反倾销机制，法国绿党籍议员亚德（Yannick Jadot）认为，这是因为他们"害怕中国"。欧盟委员会负责食品安全的委员安德柳卡提斯（ Povilas Andriukaitis）也对理事会提出批评，"理事会在保护贸易机制方面未能达成一致，反映了他们的无能。"他说，面对中国钢铁工业等的产能过剩，欧盟必须拿出"更为有效的武器"。</p>
+<p>
+本周五欧盟外长举行会晤，届时贸易保护机制也将是会议的议题。</p>
+<p>
+位于斯特拉斯堡的欧盟议会就中国市场经济地位展开辩论的同时，会场外聚集了德国萨尔州钢铁业的数百名工人，他们示威抗议欧盟的不作为。五金工会散发的传单上写着，来自中国的倾销产品让欧盟33万个就业位置受损。工会认为，中国钢铁产品在欧盟市场上出售的价格之低，到了不合情理的程度，中国的倾销致使欧盟的钢铁价格下降了28%。</p>
+<p>
+<strong>欧盟必须在年前做出决定</strong></p>
+<p>
+按照欧盟官方迄今的评估，中国还不是市场经济国家，欧盟因此可以向中国征收更高的关税，比如对钢铁产品。中国自己却认为在加入世贸15年之后，获得市场经济地位应是不言而喻的事情。</p>
+<p>
+相关的法律基础是中国在2001年加入世贸时达成的所谓"过渡规定"。中国入世条约第15条规定同意中国最晚在入世15年后，贸易政策方面得到市场经济国家待遇。这个日子应该是2016年12月11日。但美国和欧盟对15条的理解不是这样，他们说，15条只是可能，不是开启市场经济的自动机制。</p>
+<p>
+目前，美国、欧盟、加拿大等国反对中国的市场经济地位，但澳大利亚已同意，欧盟也必须在12月前做出决定。巴西、阿根廷政治上已同意，法律层面还没有执行。中国也是世贸组织反倾销最主要的对象国：2014年世贸受理了63宗针对中国的反倾销案，针对韩国有18宗，针对欧盟有8宗。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Il83?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马将成为首个访问广岛的美国总统</a>
 </h2>
 <p>
@@ -41,7 +112,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Il4q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">提防恐袭       欧洲杯赛安全措施史无前例</a>
 </h2>
@@ -937,25 +1008,6 @@ rechts
 Ipsos-MORI是在3月25日至4月8日进行该项调查的。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IkRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利总理法伊曼辞职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法伊曼（Werner Faymann）在陈述自己辞职的理由时说，他已经失去了党内（社民党，SPÖ）的多数支持。"这个国家需要一个所在党派全力支持的总理。政府需要一个新的开始。谁得不到这样的支持，也就无法完成这一任务。"</p>
-<p>
-2008年12月，法伊曼上台担任奥地利总理。欧洲难民危机爆发后，奥地利红黑政府逐渐制定更严格的难民政策，与巴尔干国家保持一致。</p>
-<p>
-<b>败选后的辞职要求</b></p>
-<p>
-在今年4月24日举行的奥地利总统大选首轮投票中，右翼民粹政党奥地利自由党（FPÖ）候选人霍费尔（Norbert Hofer）获得明显多数。数十年来轮流执政的社民党（SPÖ）和人民党（ÖVP）甚至没有获得进入第二轮投票的资格。当时就有人提出法伊曼应该辞职。</p>
-<p>
-奥地利自由党候选人霍费尔进入将于5月22日举行的第二轮投票，外界普遍看好他很可能成为奥地利下一届总统。霍费尔的对手是绿党阵营推举的候选人范德贝伦（Alexander van der Bellen）。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
