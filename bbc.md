@@ -21,7 +21,7 @@
 </h2>
 <p>71岁的杜特蒂曾表示要亲自登上南中国海的争议岛屿并插上菲律宾国旗，还将大规模处死吸毒者和其他罪犯。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_uk_overseas_voters" target="bbc-mirror">英国欧盟公投在即　半数海外公民不知可循网上登记</a>
 </h2>
