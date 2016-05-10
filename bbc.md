@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_brazil_rousseff_impeachment" target="bbc-mirror">巴西总统弹劾案：参议院发誓将就弹劾案投票</a>
+</h2>
+<p>巴西参议院表示，尽管此前众议院的投票存在暇疵，但参议院仍将对罗塞夫总统弹劾案进行表决。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_latest" target="bbc-mirror">菲大选初步结果：杜特蒂当选总统成定局</a>
 </h2>
 <p>菲律宾选举委员会最新计票结果显示，达沃市长杜特蒂在总统选举中已获得1450万张选票，获胜已成定局，但需要国会确认后正式公布。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_facebook_trademark_china" target="bbc-mirror">Facebook在中国打赢商标抢注官司</a>
 </h2>
 <p>中国北京市高级人民法院判决以“face book”做商标的中国厂商故意抄袭，判决撤销其注册，商标拥有人美国Facebook公司胜诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_china_fujian_lanslide_rescue" target="bbc-mirror">福建水电厂滑坡现场发现26具遗体仍有13人失联</a>
-</h2>
-<p>中国官方媒体说，福建泰宁水电厂工地山体滑坡现场已发现26具遇难者遗体。截至星期一（5月9日）下午15时，仍有失联人员13名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
