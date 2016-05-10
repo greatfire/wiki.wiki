@@ -21,7 +21,7 @@
 </h2>
 <p>通常情况下金正恩在正式场合身着的是“中山装”。金正恩在党代会上穿西服抛弃了这一传统，背后有何深意？</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_usa_uk_trump_khan" target="bbc-mirror">特朗普称将为伦敦新市长入境美国给予“特例”</a>
 </h2>
