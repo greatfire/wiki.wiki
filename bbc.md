@@ -21,7 +21,7 @@
 </h2>
 <p>英国YouGov公司的调查结果显示，在男性榜单中，微软公司创始人比尔·盖茨蝉联榜首位置，习近平、达赖喇嘛、成龙、马云都位居前十名。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_north_korea_ri_yong_gil_reappear" target="bbc-mirror">“死而复生”：朝鲜将军李永吉仍然健在</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>“魏则西事件”有了调查结果，要求百度和武警二院必须整改。“魏则西事件”是否推动了行业改变？科室外包乱象和特许经营还存在哪些问题？整个事件的报道和传播上，媒体起了多大力?</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160510_hkreview_housing" target="bbc-mirror">香港观察：香港人，要房子？还是脑子？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>71岁的杜特蒂曾表示要亲自登上南中国海的争议岛屿并插上菲律宾国旗，还将大规模处死吸毒者和其他罪犯。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_uk_overseas_voters" target="bbc-mirror">英国欧盟公投在即　半数海外公民不知可循网上登记</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统候选人特朗普曾建议全面禁止穆斯林进入美国，不过他却说，他愿意为伦敦新市长萨迪克·汗（Sadiq Khan）开“特例”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_brazil_rousseff_impeachment" target="bbc-mirror">巴西总统弹劾案：参议院发誓将就弹劾案投票</a>
 </h2>
