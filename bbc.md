@@ -21,7 +21,7 @@
 </h2>
 <p>法国内阁通过了总统提出绕开国会强行推行引起很大争议的劳工改革方案。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
 </h2>
