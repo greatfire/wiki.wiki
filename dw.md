@@ -17,6 +17,132 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ikx4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件在网上公之于众</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"巴拿马文件"曝光5周后，国际调查记者团（ICIJ）周一晚（5月9日）将涉及数十万离岸公司的电子数据公布到网上。这是一个可以互动的数据库，包括设在21个逃税天堂里的公司、信托基金以及基金会。ICIJ自称，这恐怕是迄今人们知道的有关离岸公司以及他们背后推手的规模最大的数据库，涵盖从巴拿马冯赛卡律所泄漏的1150万份文件的核心部分。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%B4%BE%E5%BA%86%E6%9E%97%E5%A5%B3%E5%A9%BF%E6%B6%89%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8/a-19232829" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴拿马文件：贾庆林女婿涉离岸公司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据香港媒体报道，从最新被披露的巴拿马文件看，前中共中央政治局常委贾庆林的女婿和外孙女都在避税天堂英属维尔京群岛拥有离岸公司。 (03.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E9%87%8D%E5%8E%8B%E4%B9%8B%E4%B8%8B-%E8%A5%BF%E7%8F%AD%E7%89%99%E5%B7%A5%E4%B8%9A%E9%83%A8%E9%95%BF%E8%BE%9E%E8%81%8C/a-19190733" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”重压之下 西班牙工业部长辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周五，西班牙工业、能源与旅游部长索利亚宣布辞职。在之前“巴拿马文件”揭露的信息中，索利亚被怀疑也卷入了离岸公司的业务。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E4%BA%94%E5%9B%BD%E6%96%BD%E5%8E%8B-%E4%BF%83%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%89%93%E5%87%BB%E9%81%BF%E7%A8%8E%E6%B4%97%E9%92%B1/a-19190472" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲五国施压 促巴拿马打击避税洗钱</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两周前，“巴拿马文件”被披露后，这个中美洲国家正面临越来越大的国际压力。日前，德国、英国、法国、意大利以及西班牙这五个欧洲国家提出倡议，在全球范围内有效打击逃税、洗钱等行为。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%85%AC%E5%BC%80%E5%85%B6%E6%94%B6%E5%85%A5%E7%A8%8E%E5%8D%95/a-19177047" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦公开其收入税单</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国首相卡梅伦公布了他6年来的报税税单。此前"巴拿马文件"曝光了卡梅伦父亲生前拥有离岸基金使卡梅伦本人深受压力。 (10.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+ICIJ的负责人莱伊（Gerard Ryle）称，这样做旨在维护透明性。他希望，公民社会在有了这个数据库之后能够进行更深入的揭露。他指出，这些原始文件不会成为"垃圾平台"，而个人数据如银行账户、电子邮箱、电话号码、个人证件等信息都不在现在公开的数据库里。同时，包括《南德意志报》等在内的媒体今后将继续社会关注的揭露性报道。</p>
+<p>
+<b>巴拿马文件震荡政坛</b></p>
+<p>
+最初是《南德意志报》收到"巴拿马文件"的数据，并通知了ICIJ，ICIJ则负责数据评估的组织工作。今年4月初，多家媒体同时曝光巴拿马冯塞卡律所开设的20万家旨在分流财富的离岸公司，它们的主人包括政客、社会名流以及运动员等。</p>
+<p>
+"巴拿马文件"曝光后，全球范围内掀起调查离岸公司的热潮，同时人们开始新一轮有关避税天堂以及洗钱的社会辩论。冰岛总理顶不住社会压力引咎辞职，英国首相卡梅伦也不得不一次次在议会证明自己的清白，因为上台前，卡梅伦投资了一家离岸公司。多家德国银行在"巴拿马文件"中榜上有名。</p>
+<p>
+冯赛卡律所却认为自己是数据盗窃行为的牺牲品。该律所强调，在所有业务中均严守法律。该所也一直试图阻止泄漏的文件被公布到网上，直到上周，冯赛卡律所还在要求 ICIJ不要公布数据平台并在一份声明中指出，"这些文件均为盗窃而来。公布文件损害律师与当事人之间的严守缄默协定，而这一点是我们必须要坚守维护的。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Ikwe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第三次“航行自由”：美军舰驶入永暑礁附近水域</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国防部发言人彼尔·乌尔班（Bill Urban)表示，美国派遣导弹驱逐舰"威廉·P·劳伦斯"号（U.S.S. William P. Lawrence）进入永暑礁12海里以内巡航，旨在"挑战南海一些声索国过度的海洋主张"。他在一封电邮声明中称，"这些过度的海洋主张不符合联合国海洋法公约体现的国际法准则，因其试图限制美国及所有国家有权行使的航行权利。"此次行动是美军不到一年来第三次在南中国海进行航行自由行动。</p>
+<p>
+<b>中国在永暑礁活动日益频繁</b></p>
+<p>
+中国在永暑礁上的设施包括一条3000米长的跑道。华盛顿担心，中国会以牺牲弱小的竞争者为代价，利用这些设施提出过度的主权要求，2015年底，中国在永暑岛修建的机场竣工。1月初，两架民航客机降落永暑礁新建机场并取得试飞成功。美国对此表示关切，越南和菲律宾则多次提出抗议和警告。</p>
+<p>
+今年4月，中央军委副主席范长龙曾登上永暑礁视察。这是中国军方派出的视察南海的最高级别领导人。4月17日，中国一架海军巡逻机降落在永暑礁机场，将在永暑礁工作的3名患病工人送至海南医院接受治疗。随后，美国五角大楼呼吁中国再次重申没有在具有争议的南中国岛礁部署军机的计划。五一期间，中国海军还组织文工团演员赴永暑礁慰问守礁官兵和建设者。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19246700/18966946" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18966946_401,00.jpg" alt="China Flughafen auf Yongshu Jiao Insel der umstrittennen Spratly-Insel Gruppe" title="2016年1月初，两架民航客机降落永暑礁新建机场并取得试飞成功。"></a>
+<p>2016年1月初，两架民航客机降落永暑礁新建机场并取得试飞成功。</p>
+</div> <p>
+<b>永暑礁地位敏感</b></p>
+<p>
+新加坡东南亚研究所的南海问题专家伊恩·斯多瑞（Ian Storey）表示，永暑礁非常敏感，因为它可能是中国海军今后在南海军事行动的中心。"他说，美军选择现在派军舰在永暑礁附近巡航，这个时机也很有意思。这是为了在美国总统奥巴马本月晚些时候访问越南前表明决心。"</p>
+<p>
+主管东亚太平洋事务的助理国务卿丹尼尔·拉塞尔（Daniel Russel）先前在河内表示，航行自由行动对小国非常重要。他说，"如果世界上最强大的海军都不能在国际法允许范围内航行，小国的海军该怎么办呢？"</p>
+<p>
+<b>中国外交部做出回应</b></p>
+<p>
+中国外交部发言人陆慷本周二在例行记者会上称美国"劳伦斯"号驱逐舰是"未经中国政府允许，非法进入中国南沙群岛有关岛礁邻近海域"。他说，中方有关部门依法对美方舰艇实施了监视、跟踪和警告；美方军舰有关行为威胁中国主权和安全利益，损害地区和平稳定，中方坚决反对美方这一行为，将继续采取必要措施维护主权和安全。陆慷重申中国对南沙群岛及其附近海域拥有无可争辩的主权，各国行使航行和飞越自由、各国船舶经过南海从没发生过问题。</p>
+<p>
+据路透社报道，中国外交部边界与海洋事务司司长欧阳玉靖6日在媒体吹风会上表示，"针对有关国家提出的建设性意见和建议，中方当然愿吸收采纳。但如果试图对中国施压或抹黑中国，这就像弹簧一样，有作用力和反作用力，压力越大，反弹力越大。"上月，七国集团上月表示反对中国在南中国海的挑衅行为。未来几周，海牙国际仲裁法庭将在就菲律宾起诉中国对南中国海的主权声索作出裁决。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IksW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑发生疑有伊斯兰背景持刀行凶事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国南部城市慕尼黑一轻轨列车站周二（5月10日）早晨发生一起很可能有伊斯兰背景的执刀行凶事件，造成一人死亡，另外3人受伤，其中一人受伤严重。此类事件迄今在德国境内罕有发生。</p>
+<p>
+北上巴伐利亚警察总局一名发言人通报说，事件发生在首府城市慕尼黑附近的格拉芬（Grafing）轻轨列车站，一名执刀男子乱砍乱刺，伤及4人，其中一人受致命伤，后因伤重不治死亡，另有一人伤势严重，另两人受轻伤。</p>
+<p>
+<b>伊斯兰背景？</b></p>
+<p>
+这位警方发言人指出，行凶前，作案人多次呼喊口号，因此，不排除袭击行为具有政治动机的可能性。巴伐利亚电台报道说，目击者称，袭击者行凶时高喊"Allahu-Akbar（真主伟大）"。警方发言人说，尚不能予以证实，但指出，鉴于行凶者高喊口号，不排除他怀有政治动机这一可能性。</p>
+<p>
+这位发言人透露，4受害人均为中年男子。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19246444/19246375" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19246375_401,00.png" alt="Karte München Grafing bei München Englisch"></a>
+
+</div> <p>
+慕尼黑第二检查院发言人海登赖希（Ken Heidenreich）证实，一名50岁男子因伤势过重而在送入医院后不久死亡。他强调，作案人在现场呼喊的口号显示了政治动机。他称，相关口号"具有伊斯兰主义背景"。他指出，有关口号的具体内容，目前正在评估。他说，嫌疑凶手是一名27岁的德国人，不是来自慕尼黑或周围地区。此人已被拘捕。司法部门和警方正展开调查。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IksW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑发生疑有伊斯兰背景执刀行凶事件</a>
 </h2>
 <p>
@@ -782,97 +908,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 乐然／洪沙（路透社、美联社）</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ijxf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建泰宁泥石流失联人数上升至41人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）福建数日来普降暴雨到大暴雨。当地时间5月8日凌晨5时左右，强降雨在泰宁县引发大型泥石流。据现场报告，滑坡体土石方量约10万余方。泥石流冲毁了中国华电集团所属池潭水电厂扩建工程施工单位的工地宿舍和办公楼。当地出动400多消防人员、武警和医疗人员参加搜救，在现场救出7人，但到周日下午，仍有30余人失联。通往现场一些道路塌方或被洪水淹没增加了救援的难度。</p>
-<p>
-泥石流发生后，泰宁县旅游管委会决定暂时关闭泰宁县所有景区的运营。中国媒体报道，中国国家主席习近平要求福建省和相关部门全力搜救失踪人员，加强监测预报，防止发生次生灾害。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242919/19242372" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19242372_404,00.jpg" alt="China Taining Erdrutsch "></a>
-
-</div> 
-<p>
-中国一再发生重大滑坡灾害。去年12月，深圳一处渣土受纳场因违规作业而导致土石崩塌，渣土和泥浆冲入附近的恒泰裕工业园，造成70多人死亡，数十人受伤，另有33栋建筑物被掩埋或不同程度受损。受灾面积达38万平方米。中国当局当时总计出动了4000多人参加救援和搜救。</p>
-<p>
-近日，重庆、贵州、湖北等地出现暴雨天气。5月7日凌晨，暴雨致川黔铁路因突发坡面泥石流中断行车。泥石流约1200多方。中国今年面临汛情严重的一年。据报道，受强降雨影响，三峡水库入库流量８日８时达到１７８００立方米每秒，为１９９２年实施此项监测以来历史同时刻最高纪录。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ijxf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建泰宁泥石流造成30余人失踪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）福建数日来普降暴雨到大暴雨。当地时间5月8日凌晨5时左右，强降雨在泰宁县引发大型泥石流。据现场报告，滑坡体土石方量约10万余方。泥石流冲毁了中国华电集团所属池潭水电厂扩建工程施工单位的工地宿舍和办公楼。当地出动400多消防人员、武警和医疗人员参加搜救，在现场救出7人，但到周日下午，仍有30余人失联。通往现场一些道路塌方或被洪水淹没增加了救援的难度。</p>
-<p>
-泥石流发生后，泰宁县旅游管委会决定暂时关闭泰宁县所有景区的运营。中国媒体报道，中国国家主席习近平要求福建省和相关部门全力搜救失踪人员，加强监测预报，防止发生次生灾害。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242919/19242372" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19242372_404,00.jpg" alt="China Taining Erdrutsch "></a>
-
-</div> 
-<p>
-中国一再发生重大滑坡灾害。去年12月，深圳一处渣土受纳场因违规作业而导致土石崩塌，渣土和泥浆冲入附近的恒泰裕工业园，造成70多人死亡，数十人受伤，另有33栋建筑物被掩埋或不同程度受损。受灾面积达38万平方米。中国当局当时总计出动了4000多人参加救援和搜救。</p>
-<p>
-近日，重庆、贵州、湖北等地出现暴雨天气。5月7日凌晨，暴雨致川黔铁路因突发坡面泥石流中断行车。泥石流约1200多方。中国今年面临汛情严重的一年。据报道，受强降雨影响，三峡水库入库流量８日８时达到１７８００立方米每秒，为１９９２年实施此项监测以来历史同时刻最高纪录。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ijxc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：压力催生“共同体”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）学者柯衍健在香港《苹果日报》发表文章《中国因素与香港媒体芬兰化》指出，明报前执行编辑姜国元被裁，引起香社会各界广泛的回响，折射香港人对新闻自由和编辑自主的担心。而这份担心，无疑缘于高权移交后，香港媒体被赤化的趋势。</p>
-<p>
-文章引述《香港革新论》一书中的调查称，除了壹传媒集团以外，几乎所有的香港主要报章、电台和电视的老板，都获委任为人大与政协等职务；近年甚至出现中资直接收购《南华早报》和亚视等案例。在"政治吸纳"以外，中国大陆庞大巿场所提供的商机和利益，也是北京"经济吸纳"香港传媒的利器。</p>
-<p>
-文章说，在"芬兰化"的趋势下，香港媒体被自我制约，要避免与中国大陆产生磨擦，以换取自治空间。不过，世界银行以及不同的报告都指出，香港的优势除了法制完善外，资讯自由、出版自由和言论自由都是香港成功不可或缺的元素，更是香港吸引外资和良好营商环境的重要一环；"中国因素"持续侵蚀香港新闻自由，必然削弱香港的独特性和长远竞争力。</p>
-<p>
-雨伞运动催生"香港共同体"</p>
-<p>
-台湾学者林泉忠在香港《明报》发表文章《"香港共同体"的形塑》指出，香港社会由来已久的本土意识绝非纯粹文化层面的族群意识，而是一开始就已包含了某种程度的政治意涵。占相当比例的港人对新统治者中共的不信任，以及中国改革开放后，尤其是九七后香港与大陆两地民众之间因交流剧增所产生的摩擦，使香港本土认同及其内在的政治元素得以长期存在并伺机发展。</p>
-<p>
-文章说，其后八年，香港的本土主义思潮并未获得进一步发展的空间。反之，香港社会"中国人"认同的接受程度，在2008年达到历史新高。吊诡的是，在经历了2014年的"普选"死局及雨伞运动的历史性挫折之后，香港迎来了年轻世代呼唤"本土主义"的新时代，于是"香港共同体"概念，重新获得新的论述空间。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19242916/19178723" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19178723_404,00.jpg" alt="Symbolbild Taiwan Präsidentin Tsai Ing-wen" title="台湾《自由时报》称，多数台湾人期待蔡英文坚持台湾主体立场"></a>
-<p>台湾《自由时报》称，多数台湾人期待蔡英文坚持台湾主体立场</p>
-</div> 
-<p>
-两岸电视剧政策不对等</p>
-<p>
-台湾传播学教授罗世宏在《多维TW》发表文章《台剧到哪里去了？面对两岸电视交流失衡的警讯》，两岸电视剧有来有往、甚至台剧占有优势的局面逐渐发生了变化，大陆的台剧热渐渐退潮，但陆剧则急起直追，开始出现此消彼长的迹象，甚至逐渐形成某种"反攻台湾"的态势。</p>
-<p>
-罗世宏说，大陆对境外业者或产品进入大陆市场有着相当严格的审核及管理。为了解决两岸电视交流的不平衡现况，除了台湾本身有必要在振兴台剧的相关政策上有所作为，以提升台剧的制作量和竞争力之外，大陆对台剧在播出管道与配额限制或许也有鬆绑的必要，毕竟台湾对陆剧在台播出的时数与时段并无任何限制，但大陆对台剧则视同境外剧，受到相当严格的配额和播出时段的限制，这不仅对台剧不公平，而且对两岸文化交流的发展前景也形成一道越来越难以跨越的障碍。</p>
-<p>
-蔡英文应该平衡中美利益</p>
-<p>
-台湾《自由时报》发表社论《九二共识不就是个假议题？》指出蔡英文新政府并没有俯首屈从中国压力的迹象，多数台湾人也期待蔡英文坚持台湾主体立场，务实驾驭两岸关系，呼吁人们看到另一股平衡的趋势，那就是美国方面不同于以往的操作。</p>
-<p>
-社论认为，国际战略格局的演变，以及台湾内部认同的发展，导致美国总结算马英九的两岸政策，是非常合理的事。台海和平，符合亚太地区的共同利益，也符合美国的利益。然而，台湾向中国倾斜，乃至定型化"共属一中 "，完全违背美国的一中政策（一个中国，主权国家；一个台湾，政府当局），也正面挑战了美日安保与美国在南海周边的盟邦。因此，"未来的新政府，必须扮演平衡角色，将马英九的总路线，拉回中美三个公报与'台湾关係法'、'六项保证'所构成的'现状'"。</p>
-<p>
-[摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
