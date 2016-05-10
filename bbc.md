@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160510_fooc_mexico_neighbours_fences" target="bbc-mirror">记者来鸿：特朗普气势汹汹邻家人忧心忡忡</a>
+</h2>
+<p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_nkorea_parade" target="bbc-mirror">视频：朝鲜大巡游展示金正恩掌实权</a>
 </h2>
 <p>朝鲜在劳动党当大会后举行盛大巡游，向外界发放信息，表明金正恩已经掌握实权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_ivory_queen_yangfenglan" target="bbc-mirror">新闻人物：中国“象牙女王”杨凤兰是谁？</a>
 </h2>
 <p>戴眼镜的66岁中国女子杨凤兰可能不是多数人想象中的走私象牙头目，但坦桑尼亚调查人员说，此人就是这个身份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_candidates" target="bbc-mirror">菲总统选举：引争议候选人杜特蒂遥遥领先</a>
-</h2>
-<p>菲律宾投票选举新总统和地方领导人。在五位总统候选人中，大胆直言的达沃市市长杜特蒂是在民调中领先的热门候选人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
