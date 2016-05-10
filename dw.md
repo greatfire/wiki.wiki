@@ -67,7 +67,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkzP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民问题替代方案？</a>
 </h2>
@@ -470,7 +470,7 @@ ICIJ的负责人莱伊（Gerard Ryle）称，这样做旨在维护透明性。�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ikp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特赢得菲律宾总统选举</a>
 </h2>
