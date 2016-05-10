@@ -51,13 +51,13 @@
 </h2>
 <p>中国政府最近处处以“一中原则”向台湾新政府喊话，随着上任日期接近，未来民进党政府势必面临更多进逼。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_france_labour_reform" target="bbc-mirror">法国内阁同意总统强推劳工改革的方案</a>
 </h2>
 <p>法国内阁通过了总统提出绕开国会强行推行引起很大争议的劳工改革方案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
 </h2>
