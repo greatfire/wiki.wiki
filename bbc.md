@@ -51,7 +51,7 @@
 </h2>
 <p>要想更好地了解全英国都是怎样应对肥胖难题的，拿酸奶说事儿或许是个不错的话头。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_thailand_exam_cheats" target="bbc-mirror">泰国考生高科技作弊迫使数千人重考</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国首相卡梅伦警告，如果英国公众投票脱离欧盟，那么欧洲和平或处在危险中。不过，主张脱离欧盟的声音说，欧盟带来不稳定力量。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_korea_kim_jung_un_new_title" target="bbc-mirror">朝鲜劳动党七大闭幕 金正恩又获一新头衔</a>
 </h2>
