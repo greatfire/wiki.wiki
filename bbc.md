@@ -21,7 +21,7 @@
 </h2>
 <p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>曾经被韩国官媒传播的关于朝鲜人民军陆军大将李永吉被处决的消息被证明有误，朝鲜国家媒体报道显示李永吉仍然健在。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160510_fooc_mexico_neighbours_fences" target="bbc-mirror">记者来鸿：特朗普气势汹汹邻家人忧心忡忡</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>巴西参议院表示，尽管此前众议院的投票存在暇疵，但参议院仍将对罗塞夫总统弹劾案进行表决。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_latest" target="bbc-mirror">菲大选初步结果：杜特蒂当选总统成定局</a>
 </h2>
