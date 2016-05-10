@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_transgender_case_verdict" target="bbc-mirror">中国跨性别就业歧视第一案一审被驳回</a>
+</h2>
+<p>中国跨性别就业歧视第一案一审判决揭晓，法庭裁决当事人C先生应得工资之外其余仲裁请求被驳回。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160510_fooc_mexico_neighbours_fences" target="bbc-mirror">记者来鸿：特朗普气势汹汹邻家人忧心忡忡</a>
 </h2>
 <p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160509_uk_chilcot_report_date" target="bbc-mirror">伊战调查报告几经周折 英国确定发表日期</a>
 </h2>
 <p>英国官方调查委员会主席柴考特表示，英国卷入伊拉克战争的调查报告将于7月6日发表。 首相卡梅伦表示，报告发表日期的公布是个“好消息”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_auction_hitler_statue" target="bbc-mirror">希特勒下跪雕塑拍卖1720万美元成交</a>
-</h2>
-<p>意大利艺术家卡特兰展示的一尊希特勒下跪雕像在纽约的佳士得拍卖会拍出1720万美元天价，创下该艺术家作品拍卖的世界纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
