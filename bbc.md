@@ -33,7 +33,7 @@
 </h2>
 <p>香港房价太贵，大学生毕业的工资，跟不上楼价升幅。即使现在楼价向下，根本也买不起。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_philippine_election_duterte_wins_presidency" target="bbc-mirror">强硬派当选菲新总统 曾称要登上南海争议岛屿</a>
 </h2>
