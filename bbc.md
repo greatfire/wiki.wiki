@@ -21,7 +21,7 @@
 </h2>
 <p>通常情况下金正恩在正式场合身着的是“中山装”。金正恩在党代会上穿西服抛弃了这一传统，背后有何深意？</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_usa_uk_trump_khan" target="bbc-mirror">特朗普称将为伦敦新市长入境美国给予“特例”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>菲律宾选举委员会最新计票结果显示，达沃市长杜特蒂在总统选举中已获得1450万张选票，获胜已成定局，但需要国会确认后正式公布。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160509_uk_chilcot_report_date" target="bbc-mirror">伊战调查报告几经周折 英国确定发表日期</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>要想更好地了解全英国都是怎样应对肥胖难题的，拿酸奶说事儿或许是个不错的话头。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_thailand_exam_cheats" target="bbc-mirror">泰国考生高科技作弊迫使数千人重考</a>
 </h2>
