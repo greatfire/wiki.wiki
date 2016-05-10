@@ -21,7 +21,7 @@
 </h2>
 <p>据日本媒体报道，中国前国务委员唐家璇5月初在北京接见日本议员访华团时，曾对日本与台湾的议员交流表示不满。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160510_nasa_discovery_planets" target="bbc-mirror">开普勒发现100个行星 体积类似地球</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>奥巴马将于本月访问日本广岛，这也是从1945年美国投下核弹后，第一位美国在任的总统访问此地。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_china_" target="bbc-mirror">观察：正逐渐面临摊牌的“一中政策”？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_nkorea_parade" target="bbc-mirror">视频：朝鲜大巡游展示金正恩掌实权</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>一名29岁男子周六（5月7日）凌晨被警方带往北京昌平区派出所时候突然死亡，但家属指男子死亡疑点重重，在社交媒体引发热议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_ana_wenge_how_to_remember" target="bbc-mirror">观察：文革50周年 习近平要回避的“坑”？</a>
 </h2>
