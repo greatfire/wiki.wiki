@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_france_labour_reform" target="bbc-mirror">法国内阁同意总统强推劳工改革的方案</a>
+</h2>
+<p>法国内阁通过了总统提出绕开国会强行推行引起很大争议的劳工改革方案。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
 </h2>
 <p>《金融时报》文章认为在美联储推迟收紧银根减缓了中国资本外流情况下问题仍存，以及关注中国与欧美就市场经济地位的争议。</p>
@@ -93,13 +99,13 @@
 </h2>
 <p>根据英国选举委员会（UK Electoral Commission）进行的调查指，一半居住在海外的英国公民在受访时称他们不知道可以通过网上登记成选民。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_china_media_kim_new_suit" target="bbc-mirror">中国媒体：金正恩的新装有何深意</a>
 </h2>
 <p>通常情况下金正恩在正式场合身着的是“中山装”。金正恩在党代会上穿西服抛弃了这一传统，背后有何深意？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_usa_uk_trump_khan" target="bbc-mirror">特朗普称将为伦敦新市长入境美国给予“特例”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_auction_hitler_statue" target="bbc-mirror">希特勒下跪雕塑拍卖1720万美元成交</a>
 </h2>
 <p>意大利艺术家卡特兰展示的一尊希特勒下跪雕像在纽约的佳士得拍卖会拍出1720万美元天价，创下该艺术家作品拍卖的世界纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_world_russian_parade" target="bbc-mirror">俄罗斯举行二战胜利日阅兵式展示新武器</a>
-</h2>
-<p>俄罗斯军队在莫斯科市中心游行阅兵以纪念前苏联在二战中击败纳粹德国71周年，部分俄军最新武器在阅兵中亮相。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
