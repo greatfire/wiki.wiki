@@ -56,7 +56,7 @@
 </h2>
 <p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160510/c10duterte/" target="nyt-mirror">菲律宾也出了个特朗普，大选言论狂傲无忌</a>
 </h2>
