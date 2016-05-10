@@ -33,7 +33,7 @@
 </h2>
 <p>奥巴马将于本月访问日本广岛，这也是从1945年美国投下核弹后，第一位美国在任的总统访问此地。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_france_labour_reform" target="bbc-mirror">法国内阁同意总统强推劳工改革的方案</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_nkorea_parade" target="bbc-mirror">视频：朝鲜大巡游展示金正恩掌实权</a>
 </h2>
