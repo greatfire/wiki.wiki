@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_uk_overseas_voters" target="bbc-mirror">英国欧盟公投在即　半数海外公民不知可循网上登记</a>
+</h2>
+<p>根据英国选举委员会（UK Electoral Commission）进行的调查指，一半居住在海外的英国公民在受访时称他们不知道可以通过网上登记成选民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_china_media_kim_new_suit" target="bbc-mirror">中国媒体：金正恩的新装有何深意</a>
 </h2>
 <p>通常情况下金正恩在正式场合身着的是“中山装”。金正恩在党代会上穿西服抛弃了这一传统，背后有何深意？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160509_fooc_north_korea_shopping" target="bbc-mirror">记者来鸿：平壤经历“迷你腾飞”？</a>
 </h2>
 <p>朝鲜党代会，很难摸清金正日到底打什么算盘。不过，平壤经济确实出现变化迹象，但是享受变化带来的好处？上层人首当其冲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160509_cr_cultural_revolution_china_today_comment" target="bbc-mirror">点评中国：纪念文革的冲动和“反文革”的基础</a>
-</h2>
-<p>文革是中共的一块伤疤。今天的中国民间，虽有纪念文革的冲动，但文革，无论是原版还是新版，都不可能重来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
