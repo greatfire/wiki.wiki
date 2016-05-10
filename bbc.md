@@ -33,13 +33,13 @@
 </h2>
 <p>BBC中文在英国的大学校园，随机询问了几名中国留学生，也同时询问了几位学中国文化和历史的英国学生，看看他们各自对这段历史有着怎样的理解。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_fiery_cross_reef_uss_destroyer" target="bbc-mirror">美舰近距驶过永暑礁 中国指其威及和平</a>
 </h2>
 <p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_mercury_sun" target="bbc-mirror">视频：观赏“水星凌日”天文奇景</a>
 </h2>
@@ -80,6 +80,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_lei_yang_incident" target="bbc-mirror">男子在北京被指嫖娼　送往审查时离奇死亡惹争议</a>
 </h2>
 <p>一名29岁男子周六（5月7日）凌晨被警方带往北京昌平区派出所时候突然死亡，但家属指男子死亡疑点重重，在社交媒体引发热议。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_ana_wenge_how_to_remember" target="bbc-mirror">观察：文革50周年 习近平要回避的“坑”？</a>
+</h2>
+<p>《关于建国以来党的若干历史问题的决议》:必须彻底否定文革。习近平：不能用后三十年否定前三十年。马晓力：搞红歌会是在给党中央挖坑。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_philippines_president_latest" target="bbc-mirror">菲大选初步结果：杜特蒂当选总统成定局</a>
 </h2>
 <p>菲律宾选举委员会最新计票结果显示，达沃市长杜特蒂在总统选举中已获得1450万张选票，获胜已成定局，但需要国会确认后正式公布。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160509_uk_chilcot_report_date" target="bbc-mirror">伊战调查报告几经周折 英国确定发表日期</a>
-</h2>
-<p>英国官方调查委员会主席柴考特表示，英国卷入伊拉克战争的调查报告将于7月6日发表。 首相卡梅伦表示，报告发表日期的公布是个“好消息”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
