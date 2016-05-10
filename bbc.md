@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_north_korea_ri_yong_gil_reappear" target="bbc-mirror">“死而复生”：朝鲜将军李永吉仍然健在</a>
+</h2>
+<p>曾经被韩国官媒传播的关于朝鲜人民军陆军大将李永吉被处决的消息被证明有误，朝鲜国家媒体报道显示李永吉仍然健在。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160510_fooc_mexico_neighbours_fences" target="bbc-mirror">记者来鸿：特朗普气势汹汹邻家人忧心忡忡</a>
 </h2>
 <p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160509_weizexi_investigation_second_hospital" target="bbc-mirror">“魏则西事件”调查：整治武警二院虚假信息和医疗广告</a>
 </h2>
 <p>21岁的中国大学生魏则西通过百度搜索后，在武警二院寻求治疗罕见病症，最终不治身亡，也将武警二院推向风暴之眼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160509_ivory_queen_yangfenglan" target="bbc-mirror">新闻人物：中国“象牙女王”杨凤兰是谁？</a>
-</h2>
-<p>戴眼镜的66岁中国女子杨凤兰可能不是多数人想象中的走私象牙头目，但坦桑尼亚调查人员说，此人就是这个身份。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
