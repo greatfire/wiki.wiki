@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM //@啊az友: //@涉-美266://@A_V_E_R_S_A: 男人！[拳头]</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3973742743260179" target="freeweibo-mirror">SPAM 减肥最大的敌人便是自己，不能勇敢面对自己的肉肉，又…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM //@张乾坤制: //@网易大明夜不收:武昌起议。//@超炫777://@张乾坤制:宣言[赞][赞][赞]<br><br>RE: 不吃狗粮！<br><img src="http://ww3.sinaimg.cn/large/005Pvz9kjw1f3qhtwxwf7j30k00zkt9j.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3973661675233663" target="freeweibo-mirror">不吃狗粮！</a>
 </h2>
