@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IkpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳动党"七大""闭幕  金正恩权力进一步巩固</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二，朝鲜在平壤市中心举行了大型群众大会和群众游行，庆祝朝鲜劳动党七大的闭幕。朝鲜媒体周一对七大闭幕日的会议进行了约30分钟的录播，金正恩在会上用9分钟的时间发表闭幕词。据韩联社的报道，金正恩的报告刚结束，全场便齐声高呼"万岁"。另一韩国媒体《朝鲜日报》报道称，金正恩在6日、7日的会议上会上花总共3个小时亲自宣读了7.2万字的总结报告，之后出席者也全体"起立高喊了12次'万岁'"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/bbc%E8%AE%B0%E8%80%85%E5%9B%A2%E9%98%9F%E9%81%AD%E6%9C%9D%E9%B2%9C%E9%A9%B1%E9%80%90/a-19243782" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">BBC记者团队遭朝鲜驱逐</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周一，朝鲜当局将一个BBC三人报道小组驱逐出境。这些记者是上周五计划离开平壤时被捕的。 (09.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E5%A4%A7%E4%BC%9A%E6%89%B9%E5%87%86%E6%89%A9%E5%BB%BA%E6%A0%B8%E6%AD%A6%E5%BA%93/a-19243574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党大会批准扩建核武库</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>金正恩宣称朝鲜将不首先使用核武器翌日，朝鲜劳动党大会通过决议，继续将扩建核武器作为大政方针。
+(09.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E8%87%AA%E7%A7%B0%E6%9C%9D%E9%B2%9C%E6%98%AF%E8%B4%9F%E8%B4%A3%E4%BB%BB%E7%9A%84%E6%A0%B8%E5%9B%BD%E5%AE%B6/a-19242669" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩自称朝鲜是负责任的核国家</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜最高领导人金正恩周日在朝鲜劳动党第七次全国代表大会上表示，朝鲜只有在其它拥有核武器国家威胁其主权存在时，才会使用核武器作为回应。金正恩还自称朝鲜是“负责任的拥有核武器的国家”。 (08.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在朝鲜劳动党第七次党代会闭幕之际，中共总书记习近平致电金正恩，祝贺他当选朝鲜劳动党委员长。中方的贺电写道，习近平代表中共中央委员会以及他个人名义，祝"朝鲜人民在以金正恩委员长为首的朝鲜劳动党领导下，在建设社会主义事业中取得新的成就。"朝鲜国家媒体周二通报了这一消息。贺电还写道，"我们愿同朝方共同努力，从中朝关系大局出发，推动中朝友好合作不断发展，造福两国和两国人民，为本地区和平、稳定、发展作出贡献。"</p>
+<p>
+据韩国《朝鲜日报》，朝鲜已故领导人金日成在1949年6月曾担任过过党的委员长这一职位，是统合南北朝鲜劳动党后的"党委员长"。</p>
+<p>
+<strong>政治局常委和军事委员会</strong></p>
+<p>
+朝鲜本次七大闭幕后公布了朝鲜劳动党中央政治局19名委员和5名常委名单。5名常委除金正恩外，还包括金永南、黄炳誓、朴奉珠和崔龙海。此外，劳动党中央军事委员会名单包括金正恩、黄炳誓、朴奉珠、朴永植、李明秀、金英哲、李永吉等。值得注意的是，朝鲜人民军战略军司令金洛兼未能进入军事委员会，有分析家认为，可能是因为朝鲜数次试射"舞水端"导弹均告失败之故。</p>
+<p>
+<b>外媒记者准许拍摄会场数分钟</b></p>
+<p>
+朝鲜劳动党在时隔36年后再次召开的党代会邀请了一百多名外媒记者。会议的前3天里，记者不能亲自前往大会会场，只能在大会堂外围报道拍摄。直到会议进行到第4天，才允许30名外国记者进入会场近距离报道，而同一天英国BBC的一名新闻记者"不恰当的报道"而被驱逐出境。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19246254/19246206" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19246206_404,00.jpg" alt="Nordkorea Parteitag in Pjöngjang - Parade" title="党代会后群众庆祝场面"></a>
+<p>党代会后群众庆祝场面</p>
+</div> <p>
+德国电视一台记者有幸享受了进入会场的"特殊待遇"，管理人员告诉他们，"都可以拍，就是与会者的笔记不行。"德国记者Philipp Abresch在现场报道称，"虽然只允许我们拍摄几分钟的时间，但毕竟进到党代会会场里。迄今为止，我们还从来没有被允许这么深地进入到朝鲜权力的中心。"</p>
+<p>
+他还报道说，他不仅观察到大会堂里人们正在为权力而庆祝，大街上也出现了静悄悄的变化，更多的人们戴起了墨镜，更多的人在使用手机，还有越来越多的新轿车行驶在大街上。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ikp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特赢得菲律宾总统选举</a>
 </h2>
 <p>
@@ -915,45 +984,6 @@ $('.share_whatsapp').show();
 外界推测朝鲜劳动党拥有300万至400万党员。朝鲜总人口数量约为2500万人。2011年年底，金正恩上台后，他并没有延续父亲金正日的执政风格，而是越来越像他的祖父金日成靠拢。1998年修改的朝鲜民主主义人民共和国宪法将金日成定义为"共和国永远的主席"。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ijq8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前东德末代领导人遗孀在智利去世</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据通讯社报道，出席玛格特·昂纳克（Margot Honecker）葬礼的人数约为30人，均为家属。智利当地新闻媒体报道称，智利政要并没有出席昂纳克的葬礼。玛格特·昂纳克生前患有癌症。周五（5月6日），她在位于圣地亚哥的家中去世。</p>
-<p>
-1992年，玛格特·昂纳克从德国流亡智利。一直到去世前，她始终为前东德执行的社会主义制度做辩护。她被看作是共产主义路线的强硬派，态度和立场甚至强硬到让人无法理解。2012年德国电视一台曾播出过一部名为"崩塌：昂纳克的终结"的纪录片。在这部纪录片中，玛格特·昂纳克评价两德的统一是一个"错误"，她称赞民主德国是"天堂"。她指责因翻越柏林墙而不幸遇难的人们"咎由自取"。她在接受采访时说："他们完全没必要去翻墙，最终只是豁上性命去证明自己的愚蠢。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242452/19240901" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19240901_401,00.jpg" alt="Margot Honecker ehamalige Ministerin für Volksbildung DDR" title="玛格特·昂纳克和埃里希·昂纳克"></a>
-<p>玛格特·昂纳克和埃里希·昂纳克</p>
-</div> <p>
-1927年，玛格特·昂纳克出生在德国东部城市哈勒（Halle）。结婚前她姓费斯特（Margot Feist）。22岁时，她成为前东德人民议会中最年轻的议员。她还曾担任东德少年先锋运动"恩斯特·台尔曼先锋组织"主席。</p>
-<p>
-1949年，玛格特·昂纳克结识了后来成为她丈夫的埃里希·昂纳克（Erich Honecker）。两人于1953年完婚，结婚前一年二人的女儿出生。</p>
-<p>
-1963年玛格特·昂纳克开始担任前东德教育部长，直至1989年统一社会党垮台。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19242452/19240903" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19240903_401,00.jpg" alt="Margot Honecker ehamalige Ministerin für Volksbildung DDR" title="1963年玛格特·昂纳克开始担任前东德教育部长，直至1989年统一社会党垮台。"></a>
-<p>1963年玛格特·昂纳克开始担任前东德教育部长，直至1989年统一社会党垮台。</p>
-</div> <p>
-两德统一后，1991年，前东德"第一夫人"同丈夫一起流亡莫斯科。次年，埃里希·昂纳克被遣返回德国。玛格特·昂纳克移居智利，投靠在那里生活的女儿。埃里希·昂纳克因身患肝癌，对他的审判没有最终结束。1993年他也移居智利直至1994年去世。</p>
-<p>
-玛格特·昂纳克与智利共产党关系亲密。该党周五发表纪念玛格特·昂纳克的悼词中赞扬玛格特·昂纳克在智利军事独裁时期向智利共产党表达出的团结之情。皮诺切特独裁时期，前东德接纳了数千名遭迫害的流亡者，其中就包括智利现总统巴切莱特（Michelle Bachelet）。</p>
-<p>
-据媒体报道，玛格特·昂纳克生前最后一次公开露面是在2014年参加共产党举行的一场庆祝活动。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
