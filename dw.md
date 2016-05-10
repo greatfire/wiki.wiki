@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IlJC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国的“去”与“留”：商界支持退欧者增加</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国商会（BCC）的这项调查显示，在4月份受访的经济界代表中，有37%支持英国脱离欧盟。在2月份这一数字仅为30%。与此同时，支持英国留在欧盟的比例从60%降至54%。</p>
+<p>
+"尽管接受我们采访的大部分商界人士还继续保持留在欧盟态度，然而在过去几周，'去'还是'留'之间的差距明显缩小了"，英国商会的马歇尔（Adam Marshall）说。</p>
+<p>
+在英国商会进行的调查中，大部分受访者认为英国"去"、"留"对于消费和投资都不会有显著影响。近三分之一的受访公司认为，留在欧盟将会促进经济增长；16%的认为离开欧盟对英国有利；而近一半的人则认为"去"、"留"对英国经济的区别不大。</p>
+<p>
+总共2200名公司负责人接受了英国商会的这次调查。根据调查，支持英国留在欧盟的主要是大公司的老板们，以及那些与欧盟国家有贸易往来企业的负责人们。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19248098/19222534" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19222534_404,00.jpg" alt="Flaggen EU und Großbritannien Symbol Brexit"></a>
+
+</div> <p>
+其他一些民意调查显示，目前支持英国"去"、"留"的民众人数基本不相上下。市场调研公司ICM周一（5月9日）的一项民意调查显示，46%受访民众想要投票脱欧，44%则支持留在欧盟。</p>
+<p>
+<b>"退欧"问题让波兰人更倾向于来德国工作</b></p>
+<p>
+英国可能脱离欧盟，也在其他方面造成影响，这其中就包括波兰移民问题。在过去的数年里，很多波兰人移民英国。而由于担心英国退欧，如今波兰移民开始更倾向于在德国找工作。华沙公布的一项调查显示，目前34%有移民意愿的人更愿意在德国工作，而倾向于英国的只有18%。</p>
+<p>
+"我们现在能明显感觉到伴随着'Brexit'（英国退欧的缩写）的恐惧"，中介公司Work Service的董事长维图奇（Maciej Witucki）说，之前的华沙调查正是该公司委托调查机构Millward Brown进行的。维图奇表示，目前有愿望在英国找工作的人数比去年下降了12%，"相对于英国前景的难以预测，他们更倾向于德国稳定的劳动市场"。他说，德国每小时8.5欧元的最低工资也是吸引人的地方之一。此外，德国对于波兰那些懂德语的专业技术人员、IT专家们也有很大的需求。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IlIb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京表示愿与菲新当选总统共同解决主权冲突</a>
 </h2>
 <p>
@@ -882,85 +916,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IkDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲大选投票结束      热门人物保持领先地位</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾周一（5月9日）举行大选。当地时间早晨6时，各地投票站开门。投票持续至17时。</p>
-<p>
-<strong>热门人物果然领先</strong></p>
-<p>
-根据对8％选票的首轮非正式计票结果，在民意调查中一路领先的长年担任南部都市达沃（Davao）市长的杜特尔特（Rodrigo Duterte）已获130万张选票，明显领先于另两名最大竞争对手（各获75．7万张选票，并列第二）。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19244043" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19244043_404,00.jpg" alt="Philippinen Wahlen Unterstützer von Rodrigo Digong Duterte" title="选战场面（2016.5.8）"></a>
-<p>选战场面（2016.5.8）</p>
-</div> <p>
-此次共有5位候选人竞争总统职位。因已蝉联一届，现总统阿基诺三世不能再度竞选连任。阿基诺的母亲曾领导推翻了前独裁者马科斯的民主运动，并成为菲律宾历史上首位女总统，任职6年。阿基诺三世的任期到今年7月结束。</p>
-<p>
-本届大选中有4.5万名候选人竞争从国家到地方的1.8万个各级议会议席及行政部门首长职位。选战中，菲律宾各地，尤其是广大乡村地区，曾一再发生骚乱现象。菲律宾司法部门称，今年以来，在被确证与选战有关的骚乱中，已至少有15人丧生；在其它与政治争执有关的骚乱事件中还有更多人死亡。</p>
-<p>
-阿基诺三世呼吁选民以和平方式投票，从而能向世界表明，尽管大家充满热情、全力支持本阵营候选人，但菲律宾人仍能以和平、有序和民主的方式实现大选。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19243718" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19243718_404,00.jpg" alt="Rodrigo Duterte " title="以“硬汉”形象造势的下届总统候选人杜特尔特（2016.4.29）"></a>
-<p>以“硬汉”形象造势的下届总统候选人杜特尔特（2016.4.29）</p>
-</div> <p>
-民意调查结果显示，多年担任南部都市达沃（Davao）市长的杜特尔特（Rodrigo Duterte）在选民支持率中明显领先。杜特尔特在选战中许诺以坚决的态度，在短期内解决腐败问题和民生问题，赢得大量选民。</p>
-<p>
-<strong>"</strong><strong>菲律宾特朗普</strong><strong>"</strong></p>
-<p>
-杜特尔特在选战中严词抨击现有政治精英集团，声言将铁腕治理国家和社会，迎合了不少对现状不满、求变的选民心理，被不少人称为"菲律宾版特朗普"。杜特尔特赞同死刑，许诺在６个月内根除吸毒、刑事犯罪和腐败。上周末，杜特尔特明确警告说，现总统阿基诺三世对民主制构成威胁，并称他是现代阿道夫·希特勒。</p>
-<p>
-不过，批评者警告说，杜特尔特如果当选，有可能使国家重回专制与骚乱的黑暗时代。他们指出，在前总统马科斯被"人民的力量"推翻之前，菲律宾就曾处于这样的时代整整３０年。</p>
-<p>
-<strong>期待高投票率</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19233595" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19233595_404,00.jpg" alt="Philippine Rodrigo Duterte " title="杜特尔特在选战中（216.4.23）"></a>
-<p>杜特尔特在选战中（216.4.23）</p>
-</div>
-<p>菲律宾有满18周岁选民5５00万。虽然投票不是法律规定的责任，但自前独裁者马科斯1986年下台以来，菲律宾选民均踊跃参选，历届大选投票率平均在74%以上。</p>
-<p>
-根据宪法，现任总统阿基诺三世不得再度竞选连任。在他的两届任期内，菲律宾经济年均增长6％，并因致力于打击腐败赢得国际赞赏。</p>
-<p>
-阿基诺三世的亲信、出身政治世家的前内政部长罗哈斯（Mar Roxas）在民调结果中排名第二。</p>
-<p>
-在民调结果中，选民支持率并列第二的前影星养女格蕾丝·坡（Grace Poe）参议员因有关其美国籍身份的争议而一度受到影响。</p>
-<p>
-前独裁总统马科斯的儿子被认为是副总统的热门侯选人。如他竞选成功，将被视为声誉受损的马科斯王朝在政治上的重返。</p>
-<p>
-<strong>投票当天又发生暴力</strong></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19243475" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19243475_404,00.jpg" alt="Philippinen Wahlplakaten" title="投票站工作人员（2016.5.8）"></a>
-<p>投票站工作人员（2016.5.8）</p>
-</div>
-<p>据有关当局报告，多个城市和省份，投票过程受到影响，多个地方发生暴力事件。当天清晨，在首都马尼拉近郊的罗萨里奥，不明身份者袭击了一支车队，射杀了7人；在南部的科塔巴托，有一人死于市场上的一次炸弹爆炸；在南部库达拉特，20名暴力分子冲入一个投票站，抢走了选举资料和文件；在南部省份马京达瑙，一选民遭人枪杀；在北部省份阿布拉，竞争下届市长的不同候选人支持者之间发生武装冲突，导致至少1人死亡，2人受伤。</p>
-<p>
-选举委员会称，当天发生的暴力冲突不会对大选构成影响。军方也称，暴力冲突是“孤立事件”，对大选的形象微不足道。</p>
-<p>
-根据菲律宾选举法，无论得票率多少，得票数量最多的候选人即告当选。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
