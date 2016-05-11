@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ilxm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：我们不能让中国给我们定条件</a>
+</h2>
+<p>
+<p>
+<b><i>德国之声：到目前为止您是如何努力获得中方的访问邀请的？</i></b></p>
+<p>
+布朗德（Michael Brand)：多年来德国联邦议院人权与人道主义援助委员会一直努力获得访问中国、前往西藏的机会，了解西藏当地糟糕的人权状况以及了解新疆的情况。一开始没有什么结果，但是过去5年我们做了更多的努力，然后也得到了一些积极的信号，中国人大表示我们会获得访问邀请。</p>
+<p>
+两年前有一次我们都做动身的准备了，结果中国方面通知我们说，如果我出席德国西藏倡议组织（Tibet Initiative Deutschland）的活动，那么我们就不能访问中国。我当然还是出席了西藏倡议组织的活动并发了言，访华的计划也就未能成行。让别人闭嘴，这种招数是行不通的。</p>
+<p>
+<b><i>德国之声：那么这一次计划中的访华行程开始前发生了什么呢？</i></b></p>
+<p>
+布朗德：我们又尝试着获得了访华邀请，机票也订了，翻译也都找好了。但是随着访华日期的临近，中国方面提出了一些很明确的条件。中国驻德大使馆还试图敲诈我们。他们想让我们取消在中国公开谈论西藏问题的计划，还想让我们把在委员会网页上发表的相关行程内容删掉。过去几个星期中国驻华大使本人和他手下的工作人员都一而再再而三地试图迫使我们就范。现在他们通知我们，人权委员会可以启程访华，但是我作为委员会的负责人不能去。</p>
+<p>
+<b><i>德国之声：这一次中国方面又试图阻止您参加德国西藏倡议组织的活动了吗？</i></b></p>
+<p>
+布朗德：我照此前对外宣布的那样出席了德国西藏倡议组织今年在法兰克福举行的年会。中国方面做出的举动十分荒谬且放肆。他们竟然对一位德国议员说，你不能出席（西藏倡议组织的）活动，你必须取消出席的计划。</p>
+<p>
+<b><i>德国之声：您没想到中国会做出这样的反应吗？您觉得很吃惊吗？</i></b></p>
+<p>
+布朗德：中国现在把审查和敲诈这样的手段输出到德国的做法让我震惊不已。中国现在对一个自由选举出来的议会所采取的方式及手段已经达到了一个新的高度，这让德国联邦议院和中国之间的关系陷入最低点。这种敲诈的做法，这种试图施加影响强迫别人做自我审查的做法是绝对不行的。 </p>
+<p>
+而且为什么中国在这种时刻做出这种举动也让我非常吃惊。德国联邦总统今年访华的时候还专门强调，结束对少数民族的压迫也符合中国方面的利益。今年6月中国和德国之间的政府磋商会议即将举行。我希望联邦政府现在应该释放一个清晰的信号，德国不接受一个伙伴国家的大使做出如此行径。</p>
+<p>
+过去几年我们同中国政府之间进行了良好的对话。中国政府和人大两方面都表现出想加强同德国联邦议院之间关系的兴趣。也正是如此，现在中方采取的方式并导致访华无法成行，这对于我们来说既震惊又无法接受。中国在发出访问邀请之后又开始提新的条件。德国联邦议院不可能跟别的国家提出谁不能说什么这样的条件。中国方面的做法当然也是想看看，我们是不是会遵从中国提出的条件。有一点是清楚的，人都会得寸进尺。</p>
+<p>
+<b><i>德国之声：那么现在事情会如何继续发展？</i></b></p>
+<p>
+布朗德：中国人问我们到底还想不想来。这是他们的又一个计谋。他们觉得人权委员会会说，如果我们的负责人不能去中国，那我们也不去。但是我支持，我们应该做出决议，委员会继续按照原计划访问北京、乌鲁木齐和拉萨，而且委员会的主席依旧是代表团领队。 </p>
+<p>
+我在联邦议院获得很多支持。不少议员都对北京的做法摇头。现在非常有必要告诉中国方面，不会是因为委员会主席不能访华委员会就会取消这次访问行程，我们会继续完成联邦议院做出的决定。这里涉及到的不是我们，而是在中国发生的一桩桩人权遭到践踏的案例。即便某些人已经撕下面具，我们还是坚持对话的方式。</p>
+<p>
+除此之外，我们作为议员会努力同中方在同等高度就人权话题进行真诚的对话。我觉得继续在这方面做出努力和尝试是正确的做法。</p>
+<p>
+<i>布朗德（Michael Brand)是基民盟/基社盟议会党团成员，也是德国联邦议院人权与人道主义援助委员会。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ill4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件数据库 3万中国人士榜上有名</a>
 </h2>
 <p>
@@ -723,69 +764,6 @@ rechts
 
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ikx4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件在网上公之于众</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"巴拿马文件"曝光5周后，国际调查记者团（ICIJ）周一晚（5月9日）将涉及数十万离岸公司的电子数据公布到网上。这是一个可以互动的数据库，包括设在21个逃税天堂里的公司、信托基金以及基金会。ICIJ自称，这恐怕是迄今人们知道的有关离岸公司以及他们背后推手的规模最大的数据库，涵盖从巴拿马冯赛卡律所泄漏的1150万份文件的核心部分。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%B4%BE%E5%BA%86%E6%9E%97%E5%A5%B3%E5%A9%BF%E6%B6%89%E7%A6%BB%E5%B2%B8%E5%85%AC%E5%8F%B8/a-19232829" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴拿马文件：贾庆林女婿涉离岸公司</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据香港媒体报道，从最新被披露的巴拿马文件看，前中共中央政治局常委贾庆林的女婿和外孙女都在避税天堂英属维尔京群岛拥有离岸公司。 (03.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E9%87%8D%E5%8E%8B%E4%B9%8B%E4%B8%8B-%E8%A5%BF%E7%8F%AD%E7%89%99%E5%B7%A5%E4%B8%9A%E9%83%A8%E9%95%BF%E8%BE%9E%E8%81%8C/a-19190733" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴拿马文件”重压之下 西班牙工业部长辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周五，西班牙工业、能源与旅游部长索利亚宣布辞职。在之前“巴拿马文件”揭露的信息中，索利亚被怀疑也卷入了离岸公司的业务。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E4%BA%94%E5%9B%BD%E6%96%BD%E5%8E%8B-%E4%BF%83%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%89%93%E5%87%BB%E9%81%BF%E7%A8%8E%E6%B4%97%E9%92%B1/a-19190472" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲五国施压 促巴拿马打击避税洗钱</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两周前，“巴拿马文件”被披露后，这个中美洲国家正面临越来越大的国际压力。日前，德国、英国、法国、意大利以及西班牙这五个欧洲国家提出倡议，在全球范围内有效打击逃税、洗钱等行为。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%85%AC%E5%BC%80%E5%85%B6%E6%94%B6%E5%85%A5%E7%A8%8E%E5%8D%95/a-19177047" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦公开其收入税单</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国首相卡梅伦公布了他6年来的报税税单。此前"巴拿马文件"曝光了卡梅伦父亲生前拥有离岸基金使卡梅伦本人深受压力。 (10.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-ICIJ的负责人莱伊（Gerard Ryle）称，这样做旨在维护透明性。他希望，公民社会在有了这个数据库之后能够进行更深入的揭露。他指出，这些原始文件不会成为"垃圾平台"，而个人数据如银行账户、电子邮箱、电话号码、个人证件等信息都不在现在公开的数据库里。同时，包括《南德意志报》等在内的媒体今后将继续社会关注的揭露性报道。</p>
-<p>
-<b>巴拿马文件震荡政坛</b></p>
-<p>
-最初是《南德意志报》收到"巴拿马文件"的数据，并通知了ICIJ，ICIJ则负责数据评估的组织工作。今年4月初，多家媒体同时曝光巴拿马冯塞卡律所开设的20万家旨在分流财富的离岸公司，它们的主人包括政客、社会名流以及运动员等。</p>
-<p>
-"巴拿马文件"曝光后，全球范围内掀起调查离岸公司的热潮，同时人们开始新一轮有关避税天堂以及洗钱的社会辩论。冰岛总理顶不住社会压力引咎辞职，英国首相卡梅伦也不得不一次次在议会证明自己的清白，因为上台前，卡梅伦投资了一家离岸公司。多家德国银行在"巴拿马文件"中榜上有名。</p>
-<p>
-冯赛卡律所却认为自己是数据盗窃行为的牺牲品。该律所强调，在所有业务中均严守法律。该所也一直试图阻止泄漏的文件被公布到网上，直到上周，冯赛卡律所还在要求 ICIJ不要公布数据平台并在一份声明中指出，"这些文件均为盗窃而来。公布文件损害律师与当事人之间的严守缄默协定，而这一点是我们必须要坚守维护的。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
