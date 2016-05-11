@@ -21,13 +21,13 @@
 </h2>
 <p>伊拉克首都巴格达发生三起汽车炸弹攻击事件，至少93人丧生。伊斯兰国声称三起攻击都是他们策划。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_northern_ireland_security" target="bbc-mirror">英国提高涉北爱恐怖威胁预警水平</a>
 </h2>
 <p>英国政府将和北爱问题有关的恐怖主义威胁预警水平从“适度”上升到“现实”水平。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_nato_georgia_drill" target="bbc-mirror">格鲁吉亚与美英举行军演1300名士兵参与</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中共领导人毛泽东发动“无产阶级文化大革命”，掀起了一场持续10年的疯狂政治运动。50年过去了，我们一起来回顾这段历史。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_px_protest" target="bbc-mirror">民众抗议下 山东龙口政府停止化工项目</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_queen_on_china" target="bbc-mirror">视频：英女王评中国官员“无礼貌”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>周三（5月11日）英国各大媒体都报道了英国女王伊丽莎白二世对去年习近平访英期间中国官员的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_guangxi_shark_row" target="bbc-mirror">广西北海鲸鲨命案震怒网民　两人被拘</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中国国防部一份声明指，美国军舰再次驶入南沙岛礁海域后，中方将根据需要加大海空巡逻力度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_lei_yang_development" target="bbc-mirror">雷洋事件持续发酵 视频拍到雷洋连连呼喊“帮帮忙”</a>
 </h2>
 <p>北京昌平的一名29岁男子雷洋上周六（5月7日）晚上在警方押回审查期间突然死亡，视频及目击者的说法在媒体曝光，雷洋事件在舆论上继续发酵，昌平检察方亦在周三（5月11日）宣布介入事件调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_north_korea_us_barbara_demick" target="bbc-mirror">专访芭芭拉·德米克：朝鲜人爱金正恩多过金正日</a>
 </h2>
