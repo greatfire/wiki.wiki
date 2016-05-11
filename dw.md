@@ -113,7 +113,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IlWJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">40名难民疑为恐怖分子</a>
 </h2>
