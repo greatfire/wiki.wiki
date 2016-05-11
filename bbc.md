@@ -39,7 +39,7 @@
 </h2>
 <p>周三（5月11日）英国各大媒体都报道了英国女王伊丽莎白二世对去年习近平访英期间中国官员的看法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
 </h2>
