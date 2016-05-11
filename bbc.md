@@ -21,7 +21,7 @@
 </h2>
 <p>畅销书《我们最幸福——北韩人民的真实生活》的作者芭芭拉·德米克在纽约接受BBC中文网专访，谈论地球另一端与现代社会格格不入的那个神秘国度：朝鲜。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160511_us_complain_china_antidumping_tax" target="bbc-mirror">中美鸡肉争端  美国再次向WTO提出申诉</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>孟加拉国将一名在1971年孟加拉争取脱离巴基斯坦独立战争期间犯罪的伊斯兰领袖处以绞刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_japan_taiwan" target="bbc-mirror">日媒：唐家璇对日台议员交流表示不满</a>
 </h2>

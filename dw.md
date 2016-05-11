@@ -872,7 +872,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkfO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"魏则西事件"调查组令百度整改 安抚民意之举？</a>
 </h2>
@@ -920,7 +920,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
