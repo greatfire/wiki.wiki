@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_south_china_sea_us_china_reax" target="bbc-mirror">中国国防部：美舰进入南沙证明中方防御“有必要”</a>
+</h2>
+<p>中国国防部一份声明指，美国军舰再次驶入南沙岛礁海域后，中方将根据需要加大海空巡逻力度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_lei_yang_development" target="bbc-mirror">雷洋事件持续发酵 视频拍到雷洋连连呼喊“帮帮忙”</a>
+</h2>
+<p>北京昌平的一名29岁男子雷洋上周六（5月7日）晚上在警方押回审查期间突然死亡，视频及目击者的说法在媒体曝光，雷洋事件在舆论上继续发酵，昌平检察方亦在周三（5月11日）宣布介入事件调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_north_korea_us_barbara_demick" target="bbc-mirror">专访芭芭拉·德米克：朝鲜人爱金正恩多过金正日</a>
 </h2>
 <p>畅销书《我们最幸福——北韩人民的真实生活》的作者芭芭拉·德米克在纽约接受BBC中文网专访，谈论地球另一端与现代社会格格不入的那个神秘国度：朝鲜。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>巴西总统罗塞夫的支持者在全国各地用焚烧障碍物的方式封阻道路，抗议参议院即将进行的弹劾案投票程序。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_bangladeshi_islamist_leader_hanged" target="bbc-mirror">孟加拉国伊斯兰政党领导人被处以绞刑</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
 </h2>
 <p>英国YouGov公司的调查结果显示，在男性榜单中，微软公司创始人比尔·盖茨蝉联榜首位置，习近平、达赖喇嘛、成龙、马云都位居前十名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_north_korea_ri_yong_gil_reappear" target="bbc-mirror">“死而复生”：朝鲜将军李永吉仍然健在</a>
-</h2>
-<p>曾经被韩国官媒传播的关于朝鲜人民军陆军大将李永吉被处决的消息被证明有误，朝鲜国家媒体报道显示李永吉仍然健在。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_transgender_case_verdict" target="bbc-mirror">中国跨性别就业歧视第一案一审被驳回</a>
-</h2>
-<p>中国跨性别就业歧视第一案一审判决揭晓，法庭裁决当事人C先生应得工资之外其余仲裁请求被驳回。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
