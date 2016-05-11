@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_queen_privateconversation" target="bbc-mirror">英国女王私聊曝光抱怨中国官员“粗鲁”</a>
+</h2>
+<p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_queen_on_china" target="bbc-mirror">视频：英女王评中国官员“无礼貌”</a>
 </h2>
 <p>英女王与负责习近平去年访英事务的警察指挥官谈话，两人的对话被录像拍下。她们认为中国官员无礼。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160511_press_review_china_officials_rude" target="bbc-mirror">英媒：女王说习近平访英期间中国官员“无礼”</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>畅销书《我们最幸福——北韩人民的真实生活》的作者芭芭拉·德米克在纽约接受BBC中文网专访，谈论地球另一端与现代社会格格不入的那个神秘国度：朝鲜。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160511_us_complain_china_antidumping_tax" target="bbc-mirror">中美鸡肉争端  美国再次向WTO提出申诉</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>孟加拉国将一名在1971年孟加拉争取脱离巴基斯坦独立战争期间犯罪的伊斯兰领袖处以绞刑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_japan_taiwan" target="bbc-mirror">日媒：唐家璇对日台议员交流表示不满</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_cultural_revolution_students" target="bbc-mirror">视频：中英学生谈中国的“文化大革命”</a>
 </h2>
 <p>BBC中文在英国的大学校园，随机询问了几名中国留学生，也同时询问了几位学中国文化和历史的英国学生，看看他们各自对这段历史有着怎样的理解。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_fiery_cross_reef_uss_destroyer" target="bbc-mirror">美舰近距驶过永暑礁 中国指其危及和平</a>
-</h2>
-<p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
