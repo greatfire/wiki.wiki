@@ -54,6 +54,41 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IlQ5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国国防部长：联邦军需要发展壮大</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联盟党籍国防部长乌尔苏拉·冯·德莱恩（Ursula von der Leyen)奋斗的目标是，在2023年之前增收14300名士兵。国防部长在陈述扩充军力的理由时说，"过去几个月当中，联邦国防军面临的任务前所未有得多。"这其中包括驻外使命，外海援救难民以及一些北约的使命。</p>
+<p>
+冯德莱恩说，严格界定官兵人数的"上限"已经不合时宜，因为人手短缺的问题已经存在很久。除了增加14300名兵员之外，联邦军还计划增收4400名民职人员。</p>
+<p>
+"有活力的整体"</p>
+<p>
+上述数据并不是一成不变的，而是要根据需要年年进行调整。国防部长冯德莱恩说，联邦国防军应当成为一个"能够呼吸的整体"，其目标是能够全面得以现代化，能够拥有更多的军费，更好的装备以及更灵活的兵员政策，凡此种种，都应当成为新战略的基石。 </p>
+<p>
+扩充兵力的计划本身就足以引起关注：过去25年以来，联邦国防军一直在裁减。两德统一后，当时联邦国防军共有80万的兵力及雇员。此后裁员行动一直在继续。2011年，还对联邦国防军人数规定了上限。兵役制度被取消后，当时各方的共识是联邦国防军最多需要185000人。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-10171/c-19248525/19247217" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19247217_401,00.jpg" alt="Deutschland Bundeswehr Personalvergrößerung Symbolbild"></a>
+
+</div> <p>
+急需特种人才</p>
+<p>
+事实上，目前联邦军的总人数只有177000人。因此，国防部认为裁军进程已经达到极限。在诸如网络防御，专业医生，卫生兵以及空中侦察领域，人才短缺的问题非常突出。联邦军希望在上述领域增收兵员和自行开展培训。 </p>
+<p>
+联邦国防军专业人才短缺的问题已经由来已久，在同经济界就上述人才展开竞争时，军队往往力不从心。有鉴于此，国防部长冯德莱恩并不认为，能够完全依赖就业市场来解决143000名新增兵员的问题。她计划，增招七千名新兵，另外五千人将在联邦军现有人员内挑选。剩余2300人的来源目前尚不清楚。</p>
+<p>
+冯德莱恩认为，一些经验丰富的老兵，虽然已经达到退役年龄，但应当得到留用。对于自愿服兵役者，应当为他们设立适当的岗位，因为迄今为止自愿服兵役者并没有明确的任务。今后军队内部裁减任何岗位都应审慎考虑。尽管如此，鉴于适龄青年人数减少，增收兵员的计划实现起来仍然相当困难。相比之下，在2023年前增加4400民职人员的任务则比较容易实现。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IlQ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美两州初选 希拉里再受挫</a>
 </h2>
 <p>
@@ -823,82 +858,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IkDK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾版“特朗普”当选新一届总统已成定局</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾周一（5月9日）举行大选。当地时间早晨6时，各地投票站开门。投票持续至17时。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19244043" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19244043_404,00.jpg" alt="Philippinen Wahlen Unterstützer von Rodrigo Digong Duterte" title="选战场面（2016.5.8）"></a>
-<p>选战场面（2016.5.8）</p>
-</div> <p>
-此次共有5位候选人竞争总统职位。因已蝉联一届，现总统阿基诺三世不能再度竞选连任。阿基诺的母亲曾领导推翻了前独裁者马科斯的民主运动，并成为菲律宾历史上首位女总统，任职6年。阿基诺三世的任期到今年7月结束。</p>
-<p>
-本届大选中有4.5万名候选人竞争从国家到地方的1.8万个各级议会议席及行政部门首长职位。选战中，菲律宾各地，尤其是广大乡村地区，曾一再发生骚乱现象。菲律宾司法部门称，今年以来，在被确证与选战有关的骚乱中，已至少有15人丧生；在其它与政治争执有关的骚乱事件中还有更多人死亡。</p>
-<p>
-阿基诺三世呼吁选民以和平方式投票，从而能向世界表明，尽管大家充满热情、全力支持本阵营候选人，但菲律宾人仍能以和平、有序和民主的方式实现大选。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19243718" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19243718_404,00.jpg" alt="Rodrigo Duterte " title="以“硬汉”形象造势的下届总统候选人杜特尔特（2016.4.29）"></a>
-<p>以“硬汉”形象造势的下届总统候选人杜特尔特（2016.4.29）</p>
-</div> <p>
-民意调查结果显示，多年担任南部都市达沃（Davao）市长的杜特尔特（Rodrigo Duterte）在选民支持率中明显领先。杜特尔特在选战中许诺以坚决的态度，在短期内解决腐败问题和民生问题，赢得大量选民。</p>
-<p>
-<strong>"</strong><strong>菲律宾特朗普</strong><strong>"</strong></p>
-<p>
-杜特尔特在选战中严词抨击现有政治精英集团，声言将铁腕治理国家和社会，迎合了不少对现状不满、求变的选民心理，被不少人称为"菲律宾版特朗普"。杜特尔特赞同死刑，许诺在６个月内根除吸毒、刑事犯罪和腐败。上周末，杜特尔特明确警告说，现总统阿基诺三世对民主制构成威胁，并称他是现代阿道夫·希特勒。</p>
-<p>
-不过，批评者警告说，杜特尔特如果当选，有可能使国家重回专制与骚乱的黑暗时代。他们指出，在前总统马科斯被"人民的力量"推翻之前，菲律宾就曾处于这样的时代整整３０年。</p>
-<p>
-<strong>期待高投票率</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19233595" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19233595_404,00.jpg" alt="Philippine Rodrigo Duterte " title="杜特尔特在选战中（216.4.23）"></a>
-<p>杜特尔特在选战中（216.4.23）</p>
-</div>
-<p>菲律宾有满18周岁选民5５00万。虽然投票不是法律规定的责任，但自前独裁者马科斯1986年下台以来，菲律宾选民均踊跃参选，历届大选投票率平均在74%以上。</p>
-<p>
-根据宪法，现任总统阿基诺三世不得再度竞选连任。在他的两届任期内，菲律宾经济年均增长6％，并因致力于打击腐败赢得国际赞赏。</p>
-<p>
-阿基诺三世的亲信、出身政治世家的前内政部长罗哈斯（Mar Roxas）在民调结果中排名第二。</p>
-<p>
-在民调结果中，选民支持率并列第二的前影星养女格蕾丝·坡（Grace Poe）参议员因有关其美国籍身份的争议而一度受到影响。</p>
-<p>
-前独裁总统马科斯的儿子被认为是副总统的热门侯选人。如他竞选成功，将被视为声誉受损的马科斯王朝在政治上的重返。</p>
-<p>
-<strong>投票当天又发生暴力</strong></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19243890/19243475" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19243475_404,00.jpg" alt="Philippinen Wahlplakaten" title="投票站工作人员（2016.5.8）"></a>
-<p>投票站工作人员（2016.5.8）</p>
-</div>
-<p>据有关当局报告，多个城市和省份，投票过程受到影响，多个地方发生暴力事件。当天清晨，在首都马尼拉近郊的罗萨里奥，不明身份者袭击了一支车队，射杀了7人；在南部的科塔巴托，有一人死于市场上的一次炸弹爆炸；在南部库达拉特，20名暴力分子冲入一个投票站，抢走了选举资料和文件；在南部省份马京达瑙，一选民遭人枪杀；在北部省份阿布拉，竞争下届市长的不同候选人支持者之间发生武装冲突，导致至少1人死亡，2人受伤。</p>
-<p>
-选举委员会称，当天发生的暴力冲突不会对大选构成影响。军方也称，暴力冲突是“孤立事件”，对大选的形象微不足道。</p>
-<p>
-根据菲律宾选举法，无论得票率多少，得票数量最多的候选人即告当选。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
