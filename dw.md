@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ili3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科学家估计MH370坠毁地点更靠北</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据海洋研究人员的估计，波音777型马航MH370飞机的坠毁地点位于印度洋上现搜索区以北。在位于基尔的德国国家海洋地球科学研究中心/基尔海姆霍兹海洋研究中心（Geomar Helmholtz）的领导下，一个由欧洲科学家组成的小组进行了新的研究，对去年7月在留尼汪岛(La Réunion)发现的机翼残骸可能的漂流途径进行了计算机模拟。不久前在印度洋西南另外的海岸发现的残骸也符合基尔研究者们现在的推断。比亚斯托赫（Arne Biastoch)教授说："流经莫桑比克海峡和非洲海岸的洋流是流经留尼汪岛的洋流的继续。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19249639/18622878" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622878_404,00.jpg" alt="Wrackteil MH370" title="去年7月，法属留尼汪岛(La Réunion)上首次发现MH370一块机翼残骸"></a>
+<p>去年7月，法属留尼汪岛(La Réunion)上首次发现MH370一块机翼残骸</p>
+</div> <p>
+德国国家海洋地球科学研究中心说，澳大利亚搜索协调处已经收到了新的报告。目前的搜索行动是否将参考这一报告还不得而知。如果到6月底，MH370的残骸还没有能够找到，来自马来西亚、中国和澳大利亚的部长将就下一步行动作出决定。</p>
+<p>
+<b>重要拼图？</b></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19249639/19160838" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19160838_404,00.jpg" alt="Wrackteil Flug MH370 Untersuchung in Australien Mosambik" title="莫桑比克海岸今年4月也发现MH370残骸"></a>
+<p>莫桑比克海岸今年4月也发现MH370残骸</p>
+</div> 
+<p>
+马航MH370航班的波音777型飞机2014年3月失踪，机上载有239人，大多数是中国人。搜寻人员在12万平方公里的地区进行搜索，但迄今没有任何结果。 德国国家海洋地球科学研究中的科学家杜尔加多（Jonathan Durgadoo)说，"我们对一年零4个月期间的500万个微粒进行了追踪，并且计算出这些微粒在2014年3月8日至9日最可能出现的地点。"</p>
+<p>
+杜尔加多说，新的计算考虑到其它的物理进程，尤其是海风引起的海浪。"模拟有其局限性。但新的研究可能是找到MH370的一块重要拼图。"</p>
+<p>
+<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ilca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德人权专员：中国打压维权人士有损形象</a>
 </h2>
 <p>
@@ -741,40 +776,6 @@ ICIJ的负责人莱伊（Gerard Ryle）称，这样做旨在维护透明性。�
 <a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19246700/18966946" rel="nofollow" style="cursor: pointer;">
 <img width="700" height="394" border="0" src="http://dw.com/image/0,,18966946_401,00.jpg" alt="China Flughafen auf Yongshu Jiao Insel der umstrittennen Spratly-Insel Gruppe" title="2016年1月初，两架民航客机降落永暑礁新建机场"></a>
 <p>2016年1月初，两架民航客机降落永暑礁新建机场</p>
-</div> <p>
-<b>永暑礁地位敏感</b></p>
-<p>
-新加坡东南亚研究所的南海问题专家伊恩·斯多瑞（Ian Storey）表示，永暑礁非常敏感，因为它可能是中国海军今后在南海军事行动的中心。"他说，美军选择现在派军舰在永暑礁附近巡航，这个时机也很有意思。这是为了在美国总统奥巴马本月晚些时候访问越南前表明决心。"</p>
-<p>
-主管东亚太平洋事务的助理国务卿丹尼尔·拉塞尔（Daniel Russel）先前在河内表示，航行自由行动对小国非常重要。他说，"如果世界上最强大的海军都不能在国际法允许范围内航行，小国的海军该怎么办呢？"</p>
-<p>
-<b>中国外交部做出回应</b></p>
-<p>
-中国外交部发言人陆慷本周二在例行记者会上称美国"劳伦斯"号驱逐舰是"未经中国政府允许，非法进入中国南沙群岛有关岛礁邻近海域"。他说，中方有关部门依法对美方舰艇实施了监视、跟踪和警告；美方军舰有关行为威胁中国主权和安全利益，损害地区和平稳定，中方坚决反对美方这一行为，将继续采取必要措施维护主权和安全。陆慷重申中国对南沙群岛及其附近海域拥有无可争辩的主权，各国行使航行和飞越自由、各国船舶经过南海从没发生过问题。</p>
-<p>
-据路透社报道，中国外交部边界与海洋事务司司长欧阳玉靖6日在媒体吹风会上表示，"针对有关国家提出的建设性意见和建议，中方当然愿吸收采纳。但如果试图对中国施压或抹黑中国，这就像弹簧一样，有作用力和反作用力，压力越大，反弹力越大。"上月，七国集团上月表示反对中国在南中国海的挑衅行为。未来几周，海牙国际仲裁法庭将在就菲律宾起诉中国对南中国海的主权声索作出裁决。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ikwe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第三次“航行自由”：美军舰驶入永暑礁附近水域</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国国防部发言人彼尔·乌尔班（Bill Urban)表示，美国派遣导弹驱逐舰"威廉·P·劳伦斯"号（U.S.S. William P. Lawrence）进入永暑礁12海里以内巡航，旨在"挑战南海一些声索国过度的海洋主张"。他在一封电邮声明中称，"这些过度的海洋主张不符合联合国海洋法公约体现的国际法准则，因其试图限制美国及所有国家有权行使的航行权利。"此次行动是美军不到一年来第三次在南中国海进行航行自由行动。</p>
-<p>
-<b>中国在永暑礁活动日益频繁</b></p>
-<p>
-中国在永暑礁上的设施包括一条3000米长的跑道。华盛顿担心，中国会以牺牲弱小的竞争者为代价，利用这些设施提出过度的主权要求，2015年底，中国在永暑岛修建的机场竣工。1月初，两架民航客机降落永暑礁新建机场并取得试飞成功。美国对此表示关切，越南和菲律宾则多次提出抗议和警告。</p>
-<p>
-今年4月，中央军委副主席范长龙曾登上永暑礁视察。这是中国军方派出的视察南海的最高级别领导人。4月17日，中国一架海军巡逻机降落在永暑礁机场，将在永暑礁工作的3名患病工人送至海南医院接受治疗。随后，美国五角大楼呼吁中国再次重申没有在具有争议的南中国岛礁部署军机的计划。五一期间，中国海军还组织文工团演员赴永暑礁慰问守礁官兵和建设者。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19246700/18966946" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18966946_401,00.jpg" alt="China Flughafen auf Yongshu Jiao Insel der umstrittennen Spratly-Insel Gruppe" title="2016年1月初，两架民航客机降落永暑礁新建机场并取得试飞成功。"></a>
-<p>2016年1月初，两架民航客机降落永暑礁新建机场并取得试飞成功。</p>
 </div> <p>
 <b>永暑礁地位敏感</b></p>
 <p>
