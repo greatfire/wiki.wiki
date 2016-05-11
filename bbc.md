@@ -39,13 +39,13 @@
 </h2>
 <p>2014年在台湾的台北捷运车厢内持刀随机杀人，造成4死22伤的郑捷，在台北时间周二（10日）晚间被枪决。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_us_asia_obama_hiroshima" target="bbc-mirror">美国总统奥巴马将访问日本广岛</a>
 </h2>
 <p>奥巴马将于本月访问日本广岛，这也是从1945年美国投下核弹后，第一位美国在任的总统访问此地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_china_" target="bbc-mirror">观察：正逐渐面临摊牌的“一中政策”？</a>
 </h2>
