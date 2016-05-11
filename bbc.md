@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_nato_georgia_drill" target="bbc-mirror">格鲁吉亚与美英举行军演1300名士兵参与</a>
+</h2>
+<p>格鲁吉亚、美国和英国三方军队开始举行为期两周的联合军事演习，俄罗斯称演习是“挑衅步骤”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_cultural_revolution_explainer" target="bbc-mirror">视频：毛泽东发动文革来龙去脉</a>
 </h2>
 <p>中共领导人毛泽东发动“无产阶级文化大革命”，掀起了一场持续10年的疯狂政治运动。50年过去了，我们一起来回顾这段历史。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_px_protest" target="bbc-mirror">民众抗议下 山东龙口政府停止化工项目</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_queen_on_china" target="bbc-mirror">视频：英女王评中国官员“无礼貌”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>美国贸易代表办公室称，中国方面没有正确计算美国鸡肉的生产成本。在证明相关产业造成实质性伤害方面，中国的调查过程不够透明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_rousseff_supporters_demonstration" target="bbc-mirror">巴西总统罗塞夫支持者封阻道路抗议弹劾</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_us_asia_obama_hiroshima" target="bbc-mirror">美国总统奥巴马将访问日本广岛</a>
 </h2>
 <p>奥巴马将于本月访问日本广岛，这也是从1945年美国投下核弹后，第一位美国在任的总统访问此地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_china_" target="bbc-mirror">观察：正逐渐面临摊牌的“一中政策”？</a>
-</h2>
-<p>中国政府最近处处以“一中原则”向台湾新政府喊话，随着上任日期接近，未来民进党政府势必面临更多进逼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

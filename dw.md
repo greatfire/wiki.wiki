@@ -47,7 +47,7 @@ ICIJ表示，该数据库是巴拿马法律服务公司莫萨克•冯赛卡（M
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ili3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科学家估计MH370坠毁地点更靠北</a>
 </h2>
