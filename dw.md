@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ilac?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拒绝德国议员布朗德前往中国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）米夏埃尔·布朗德是德国联邦议院人权委员会负责人。据报道，布朗德原计划今年5月底和联邦议院代表团一起访问中国并前往西藏，了解当地的人权状况。但上周，中国政府对布朗德的中国之行表示拒绝。</p>
+<p>
+布朗德在接受德国《图片报》采访时表示，中国驻德国大使曾多次向其施压，比如要求他拒绝参加"德国西藏倡议"在法兰克福举办的活动。数周前，中国驻德大使委派的一名外交官拜访了他，企图对其进行"威慑"。布朗德说，在这之后，他应邀与中国驻德大使在大使官邸进行单独会面。会面中，大使对布朗德在其网页上的文章表达了具体的修改愿望，还要求他从网页上删除有关西藏等话题的文章。对此，布朗德表示拒绝。</p>
+<p>
+布朗德说，上周，他得到了被拒前往中国的消息。德国联邦议院人权委员会虽然继续受到中方邀请，但却不包括作为该委员会负责人的布朗德。布朗德对《图片报》表示，"作为人权人士，我几乎对那些来自践踏人权国家的大使指鹿为马见惯不怪，但是，一个友邦的大使试图对一位民选德国议员的工作日程和发表的文章施压是绝对不可接受的。"布朗德要求德国外交部作出"明确反应"。</p>
+<p>
+国际西藏运动负责人凯·米勒（Kai Müller)对此表示，中国大使馆试图威胁恐吓表明了北京的策略，即系统遏制对西藏令人担忧的人权状况提出批评的声音。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IlWJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">40名难民疑为恐怖分子</a>
 </h2>
 <p>
@@ -72,7 +90,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IlQ5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国国防部长：联邦军需要发展壮大</a>
 </h2>
@@ -107,7 +125,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IlQ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美两州初选 希拉里再受挫</a>
 </h2>
@@ -757,75 +775,6 @@ ICIJ的负责人莱伊（Gerard Ryle）称，这样做旨在维护透明性。�
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IkpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜劳动党"七大""闭幕  金正恩权力进一步巩固</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二，朝鲜在平壤市中心举行了大型群众大会和群众游行，庆祝朝鲜劳动党七大的闭幕。朝鲜媒体周一对七大闭幕日的会议进行了约30分钟的录播，金正恩在会上用9分钟的时间发表闭幕词。据韩联社的报道，金正恩的报告刚结束，全场便齐声高呼"万岁"。另一韩国媒体《朝鲜日报》报道称，金正恩在6日、7日的会议上会上花总共3个小时亲自宣读了7.2万字的总结报告，之后出席者也全体"起立高喊了12次'万岁'"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/bbc%E8%AE%B0%E8%80%85%E5%9B%A2%E9%98%9F%E9%81%AD%E6%9C%9D%E9%B2%9C%E9%A9%B1%E9%80%90/a-19243782" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">BBC记者团队遭朝鲜驱逐</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周一，朝鲜当局将一个BBC三人报道小组驱逐出境。这些记者是上周五计划离开平壤时被捕的。 (09.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E5%A4%A7%E4%BC%9A%E6%89%B9%E5%87%86%E6%89%A9%E5%BB%BA%E6%A0%B8%E6%AD%A6%E5%BA%93/a-19243574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党大会批准扩建核武库</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>金正恩宣称朝鲜将不首先使用核武器翌日，朝鲜劳动党大会通过决议，继续将扩建核武器作为大政方针。
-(09.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E8%87%AA%E7%A7%B0%E6%9C%9D%E9%B2%9C%E6%98%AF%E8%B4%9F%E8%B4%A3%E4%BB%BB%E7%9A%84%E6%A0%B8%E5%9B%BD%E5%AE%B6/a-19242669" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩自称朝鲜是负责任的核国家</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜最高领导人金正恩周日在朝鲜劳动党第七次全国代表大会上表示，朝鲜只有在其它拥有核武器国家威胁其主权存在时，才会使用核武器作为回应。金正恩还自称朝鲜是“负责任的拥有核武器的国家”。 (08.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在朝鲜劳动党第七次党代会闭幕之际，中共总书记习近平致电金正恩，祝贺他当选朝鲜劳动党委员长。中方的贺电写道，习近平代表中共中央委员会以及他个人名义，祝"朝鲜人民在以金正恩委员长为首的朝鲜劳动党领导下，在建设社会主义事业中取得新的成就。"朝鲜国家媒体周二通报了这一消息。贺电还写道，"我们愿同朝方共同努力，从中朝关系大局出发，推动中朝友好合作不断发展，造福两国和两国人民，为本地区和平、稳定、发展作出贡献。"</p>
-<p>
-据韩国《朝鲜日报》，朝鲜已故领导人金日成在1949年6月曾担任过过党的委员长这一职位，是统合南北朝鲜劳动党后的"党委员长"。</p>
-<p>
-<strong>政治局常委和军事委员会</strong></p>
-<p>
-朝鲜本次七大闭幕后公布了朝鲜劳动党中央政治局19名委员和5名常委名单。5名常委除金正恩外，还包括金永南、黄炳誓、朴奉珠和崔龙海。此外，劳动党中央军事委员会名单包括金正恩、黄炳誓、朴奉珠、朴永植、李明秀、金英哲、李永吉等。值得注意的是，朝鲜人民军战略军司令金洛兼未能进入军事委员会，有分析家认为，可能是因为朝鲜数次试射"舞水端"导弹均告失败之故。</p>
-<p>
-<b>外媒记者准许拍摄会场数分钟</b></p>
-<p>
-朝鲜劳动党在时隔36年后再次召开的党代会邀请了一百多名外媒记者。会议的前3天里，记者不能亲自前往大会会场，只能在大会堂外围报道拍摄。直到会议进行到第4天，才允许30名外国记者进入会场近距离报道，而同一天英国BBC的一名新闻记者"不恰当的报道"而被驱逐出境。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19246254/19246206" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19246206_404,00.jpg" alt="Nordkorea Parteitag in Pjöngjang - Parade" title="党代会后群众庆祝场面"></a>
-<p>党代会后群众庆祝场面</p>
-</div> <p>
-德国电视一台记者有幸享受了进入会场的"特殊待遇"，管理人员告诉他们，"都可以拍，就是与会者的笔记不行。"德国记者Philipp Abresch在现场报道称，"虽然只允许我们拍摄几分钟的时间，但毕竟进到党代会会场里。迄今为止，我们还从来没有被允许这么深地进入到朝鲜权力的中心。"</p>
-<p>
-他还报道说，他不仅观察到大会堂里人们正在为权力而庆祝，大街上也出现了静悄悄的变化，更多的人们戴起了墨镜，更多的人在使用手机，还有越来越多的新轿车行驶在大街上。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
