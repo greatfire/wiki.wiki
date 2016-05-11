@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160511/t11clintonufo/" target="nyt-mirror">如果希拉里当总统，她会揭开外星人之谜吗？</a>
+</h2>
+<p>从没有一位美国政界要人像希拉里这样认真地公开讨论外星人和UFO。她甚至承诺，如果当选总统，将解密有关神秘事件的政府档案，给美国人和UFO迷一个交代。                Eric Thayer for The New York Times                希拉里·克林顿上月在费城的竞选活动上。对于外星生物存在的可能性，她乐于表达自己的看法。                                    Clinton Presidential Library                    克林顿1995年和劳伦斯·S·洛克菲勒在一起。她胳膊下夹着一本保罗...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160511/t11mag-rhodes3/" target="nyt-mirror">白宫笔杆子（三）：数字时代如何操纵媒体</a>
 </h2>
 <p>为了兜售伊朗协议，本·罗兹发起的舆论控制战堪称了解白宫如何塑造新闻，如何向国会和公众解释一项外交政策的典范。如何把政策、政治和信息融为一体，思考的同时进行重塑？                Stephen Crowley/The New York Times                罗兹和白宫发言人乔希·欧内斯特(Josh Earnest)，听奥巴马总统在非正式讨论中和记者交谈。                阅读《白宫笔杆子（一）：用创意写作讲述美国故事》       《白宫笔杆子（二）：与奥巴马心灵融合的人》罗兹记得，在白宫西配楼上班的第一天，他心想这地方可真够小的，还发现此前穿着...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160510/c10china/" target="nyt-mirror">美国军舰驶近永暑礁，挑战中国立场</a>
 </h2>
 <p>周二的航行被称为通航自由巡逻，意在表明美国反对中国在这条具有战略意义的水道上限制通航的立场。未来几周，联合国还将就南海争议作出仲裁。                Gregory Bull/Associated Press                美军威廉·劳伦斯号导弹驱逐舰1月在加利福尼亚海域。周二，该舰接近了中国在南海建造的人工岛永暑礁。                香港——一艘美国军舰周二接近中国在南海建造的一座人工岛，进入了该岛周围12海里的范围。五角大楼称，此举意在表明美国反对中国在这条具有战略意义的水道上限制通航的立场。执行这次航行的是导弹驱逐舰威廉·劳伦斯号。该舰冒险进入...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160510/tc10queensland/" target="nyt-mirror">中国留学生抱团的薄膜，要如何破？</a>
-</h2>
-<p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
