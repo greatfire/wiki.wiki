@@ -21,7 +21,7 @@
 </h2>
 <p>据日本媒体报道，中国前国务委员唐家璇5月初在北京接见日本议员访华团时，曾对日本与台湾的议员交流表示不满。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160510_nasa_discovery_planets" target="bbc-mirror">开普勒发现100个行星 体积类似地球</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>2014年在台湾的台北捷运车厢内持刀随机杀人，造成4死22伤的郑捷，在台北时间周二（10日）晚间被枪决。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_us_asia_obama_hiroshima" target="bbc-mirror">美国总统奥巴马将访问日本广岛</a>
 </h2>
