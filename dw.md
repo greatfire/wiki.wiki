@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ilca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德人权专员：中国打压维权人士有损形象</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国人权专员考夫勒（Bärbel Kofler）周三在一份声明中表示，中国政府自去年年底对中国南方大量活动分子的打压行动引发其强烈担忧。声明写道，今年4月8日，维权人士王默、谢丰夏（又名谢文飞）、张荣平（张圣雨）和梁勤辉被判处有期徒刑，而上述人士仅仅是行使了其自由发表言论的权利。</p>
+<p>
+被称为"四君子"的四人因声援香港占中运动被控"煽动颠覆国家政权罪"，王默和谢丰夏被判四年半，张荣平获刑4年，梁勤辉1年半。 </p>
+<p>
+考夫勒也对其它的案件表示关注，例如四月被开庭审判的广东女权运动人士苏昌兰、劳工维权者刘少明和佛山维权人士陈启棠（笔名天理）。考夫勒在声明中表示，被告与辩护人在不受限制下自由沟通权利、家属的探视权以及接受医疗的权利都遭到践踏。她指出，部分在押人士的健康状况堪虑。</p>
+<p>
+考夫勒尤其关注2015年11月被判6年监禁的维权人士郭飞雄（本名杨茂东）的健康状况。她呼吁中国政府重新审视郭飞雄的关押条件，首先提供其必要的医疗措施并允许其保外就医。<br></p>
+<p>
+自2013年8月8日被押的郭飞雄曾于当年1月组织声援 《南方周末》的街头运动。2015年11月27日，郭飞雄被广州天河区法院裁定"聚众扰乱公共场所秩序"、"寻衅滋事"两罪并罚，获刑6年。</p>
+<p>
+声明最后写道，连续多名维权人士遭到关押，以及对待许多活动分子时不遵守法制原则的做法，皆对中国的国际形象有所损伤。考夫勒表示："我对中国不允许境外人士旁听庭审表示遗憾。我希望2016年4月的判决能在公平的上诉程序中再次被彻底检视。"<br></p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IldG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：2/3德国人不希望默克尔连任</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这份问讯调查是Insa研究所受《西塞罗》（Cicero）杂志委托，在今年5月4日至9日间进行的。受访人数为2014，全部有选举权。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E5%B7%A6%E5%8F%B3%E5%BE%B7%E4%B8%89%E5%B7%9E%E9%80%89%E4%B8%BE/a-19114733" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民政策左右德三州选举</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国三个联邦州议会选举结果显示：民粹色彩浓厚的德国选项党（AfD）将进入三州议会；绿党在巴登—符腾堡获胜；社民党在莱茵来—普法尔州巩固地盘；基民盟在三州均失去大量选票；迄今的联合政府都遭选民遗弃。
+(14.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8D%E6%94%B9%E5%88%9D%E8%A1%B7/a-19081790" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔"不改初衷"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲深处难民危机、国内不安情绪弥漫之际，联邦德国总理默克尔再度声明，无意改变不对政治避难申请者数量设定上限的立场，并呼吁欧盟表现出团结精神，恳请国民拿出“耐心”。
+(29.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%AD%E9%97%B4%E6%B4%BE%E5%9C%A8%E5%90%91%E5%8F%B3%E8%BD%AC/a-18957577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国中间派在向右转</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年德国发生600多起针对难民营的袭击案件。AfD和Pegida的兴起标志着，外国人在德国感受到的不只是热情好客，同时这个国家的仇外情绪也在增加。 (04.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+根据结果，64%的被调查者不同意默克尔第四次当选德国总理，将近三分之二。拒绝默克尔的比例在德国东部和西部几乎没有差别（西部为63.8%，东部为64.8%）。 </p>
+<p>
+但就联邦州而言，调查显示图林根州和萨克森州反对呼声最高，分别达到79%和76%。按年龄分，45岁至54岁的公民中，70%的人反对默克尔再次当选总理。</p>
+<p>
+支持默克尔连任比例最高的州是不来梅和石荷州，支持率为55%。</p>
+<p>
+《西塞罗》报道称，收入越低、教育程度越低，默克尔得到认可的比例也就越低。</p>
+<p>
+拒绝默克尔态度最坚决的人群是德国选项党以及左翼党的选民，前者约96%、后者近88%的人反对默克尔连任。</p>
+<p>
+《西塞罗》还写道，默克尔支持率的降低同目前人们对大联合政府的拒绝态度一脉相承。同一个民意调查研究所接受《图片报》委托做出的最新民调显示，如果本周日举行联邦议会大选的话，执政的基民盟、基社盟和社民党能够得到的选票刚刚过半，其中联盟党的支持率为30.5%，社民党为19.5%。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ilac?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拒绝德国议员布朗德前往中国</a>
 </h2>
 <p>
@@ -716,63 +796,6 @@ ICIJ的负责人莱伊（Gerard Ryle）称，这样做旨在维护透明性。�
 
 </div> <p>
 慕尼黑第二检查院发言人海登赖希（Ken Heidenreich）证实，一名50岁男子因伤势过重而在送入医院后不久死亡。他强调，作案人在现场呼喊的口号显示了政治动机。他称，相关口号"具有伊斯兰主义背景"。他指出，有关口号的具体内容，目前正在评估。他说，嫌疑凶手是一名27岁的德国人，不是来自慕尼黑或周围地区。此人已被拘捕。司法部门和警方正展开调查。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IksW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑发生疑有伊斯兰背景执刀行凶事件</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国南部城市慕尼黑一轻轨列车站周二（５月１０日）早晨发生一起很可能有伊斯兰背景的执刀行凶事件，造成一人死亡，另外３人受伤，其中一人受伤严重。此类事件迄今在德国境内罕有发生。</p>
-<p>
-北上巴伐利亚警察总局一名发言人通报说，事件发生在首府城市慕尼黑附近的格拉芬（Grafing）轻轨列车站，一名执刀男子乱砍乱刺，伤及４人，其中一人受致命伤，后因伤重不治死亡，另有一人伤势严重，另两人受轻伤。</p>
-<p>
-<b>伊斯兰背景？</b></p>
-<p>
-这位警方发言人指出，行凶前，作案人多次呼喊口号，因此，不排除袭击行为具有政治动机的可能性。巴伐利亚电台报道说，目击者称，袭击者行凶时高喊"Allahu-Akbar（真主伟大）"。警方发言人说，尚不能予以证实，但指出，鉴于行凶者高喊口号，不排除他怀有政治动机这一可能性。</p>
-<p>
-这位发言人透露，４名受害人均为中年男子。</p>
-<p>
-慕尼黑第二检查院发言人海登赖希（Ken Heidenreich）证实，一名５０岁男子因伤势过重而在送入医院后不久死亡。他强调，作案人在现场呼喊的口号显示了政治动机。他称，相关口号"具有伊斯兰主义背景"。他指出，有关口号的具体内容，目前正在评估。他说，嫌疑凶手是一名２７岁的德国人，不是来自慕尼黑或周围地区。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IksW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑发生持刀行凶事件</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）德国南部城市慕尼黑一轻轨列车站周二（5月10日）早晨发生一起持刀行凶事件，造成一人死亡，另外3人受伤，其中一人受伤严重。此类事件迄今在德国境内罕有发生。</p>
-<p>
-北上巴伐利亚警察总局一名发言人通报说，事件发生在首府城市慕尼黑附近的格拉芬（Grafing）轻轨列车站，一名持刀男子乱砍乱刺，伤及4人，其中一人受致命伤，后因伤重不治死亡，另有一人伤势严重，另两人受轻伤。</p>
-<p>
-<b>无伊斯兰背景？</b></p>
-<p>
-慕尼黑所在的巴伐利亚州内政部长海尔曼（Joachim Herrmann）在州政府内阁紧急会议举行的记者会上表示，作案人显然患精神病，或有吸毒问题。他说，此前有关此人有政治动机的猜测目前还不能证实。</p>
-<p>
-此前，慕尼黑警方发言人曾指出，行凶前，作案人多次呼喊口号，因此，最初，警方不排除袭击行为具有政治动机的可能性，相关调查尚在进行中，不能证实有政治动机这一说法。但他指出，如果行凶者高喊口号这一说法属实，则不能排除他怀有政治动机这一可能性。这位发言人透露，4受害人均为中年男子。巴伐利亚电台在最初的报道中说，目击者称，袭击者行凶时高喊"Allahu-Akbar（真主伟大）"。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19246444/19246375" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19246375_401,00.png" alt="Karte München Grafing bei München Englisch"></a>
-
-</div> 
-<p>
-慕尼黑第二检查院发言人海登赖希（Ken Heidenreich）证实，一名50岁男子因伤势过重而在送入医院后不久死亡。他强调，如果作案人在现场的确呼喊了目击者们所称的那些口号，那就显示有政治动机，"具有伊斯兰主义背景"。他指出，有关口号的具体内容，目前正在评估。他说，嫌疑凶手是一名27岁的德国人，不是来自慕尼黑或周围地区。此人已被拘捕。司法部门和警方正展开调查。</p>
-<p>
-黑森州司法部证实，作案人来自该州基森（Gießen）。</p>
-
-
-
-
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>

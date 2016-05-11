@@ -45,13 +45,13 @@
 </h2>
 <p>中国广西港口城市一尾受保护鲸鲨怀疑被猎杀事件引起广泛批评，北海警方证实两名当地人被刑拘。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
 </h2>
 <p>中国国台办发言人马晓光周三称，台湾得以参与世卫大会，“是在一个中国原则下作出的特殊安排”。如果“挑战国际社会公认的一中原则，相关安排将难以为继。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_south_china_sea_us_china_reax" target="bbc-mirror">中国国防部：美舰进入南沙证明中方防御“有必要”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>巴西总统罗塞夫的支持者在全国各地用焚烧障碍物的方式封阻道路，抗议参议院即将进行的弹劾案投票程序。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_bangladeshi_islamist_leader_hanged" target="bbc-mirror">孟加拉国伊斯兰政党领导人被处以绞刑</a>
 </h2>
