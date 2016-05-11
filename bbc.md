@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_bangladeshi_islamist_leader_hanged" target="bbc-mirror">孟加拉国伊斯兰政党领导人被处以绞刑</a>
+</h2>
+<p>孟加拉国将一名在1971年孟加拉争取脱离巴基斯坦独立战争期间犯罪的伊斯兰领袖处以绞刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_japan_taiwan" target="bbc-mirror">日媒：唐家璇对日台议员交流表示不满</a>
 </h2>
 <p>据日本媒体报道，中国前国务委员唐家璇5月初在北京接见日本议员访华团时，曾对日本与台湾的议员交流表示不满。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_lei_yang_incident" target="bbc-mirror">男子在北京被指嫖娼　送往审查时离奇死亡惹争议</a>
 </h2>
 <p>一名29岁男子周六（5月7日）凌晨被警方带往北京昌平区派出所时候突然死亡，但家属指男子死亡疑点重重，在社交媒体引发热议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_ana_wenge_how_to_remember" target="bbc-mirror">观察：文革50周年 习近平要回避的“坑”？</a>
-</h2>
-<p>《关于建国以来党的若干历史问题的决议》:必须彻底否定文革。习近平：不能用后三十年否定前三十年。马晓力：搞红歌会是在给党中央挖坑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
