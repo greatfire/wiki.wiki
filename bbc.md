@@ -99,7 +99,7 @@
 </h2>
 <p>孟加拉国将一名在1971年孟加拉争取脱离巴基斯坦独立战争期间犯罪的伊斯兰领袖处以绞刑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_japan_taiwan" target="bbc-mirror">日媒：唐家璇对日台议员交流表示不满</a>
 </h2>
