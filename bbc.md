@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160511_fooc_mysterious_woman_inspired_bestselling_novel" target="bbc-mirror">记者来鸿：激励年轻一代直面强权的爱情故事</a>
+</h2>
+<p>50多年前的一本浪漫小说再次走红土耳其，三年高居畅销榜首。作者成为新一代年轻人的偶像：敢于挑战铁腕，不畏因言获罪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160511_press_review_china_officials_rude" target="bbc-mirror">英媒：女王说习近平访英期间中国官员“无礼”</a>
 </h2>
 <p>周三（5月11日）英国各大媒体都报道了英国女王伊丽莎白二世对去年习近平访英期间中国官员的看法。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_cultural_revolution_students" target="bbc-mirror">视频：中英学生谈文革</a>
-</h2>
-<p>BBC中文在英国的大学校园，随机询问了几名中国留学生，也同时询问了几位学中国文化和历史的英国学生，看看他们各自对这段历史有着怎样的理解。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_cultural_revolution_students" target="bbc-mirror">视频：中英学生谈中国的“文化大革命”</a>
 </h2>
 <p>BBC中文在英国的大学校园，随机询问了几名中国留学生，也同时询问了几位学中国文化和历史的英国学生，看看他们各自对这段历史有着怎样的理解。</p>
 <p>
