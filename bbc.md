@@ -39,7 +39,7 @@
 </h2>
 <p>英女王与负责习近平去年访英事务的警察指挥官谈话，两人的对话被录像拍下。她们认为中国官员无礼。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160511_fooc_mysterious_woman_inspired_bestselling_novel" target="bbc-mirror">记者来鸿：激励年轻一代直面强权的爱情故事</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>畅销书《我们最幸福——北韩人民的真实生活》的作者芭芭拉·德米克在纽约接受BBC中文网专访，谈论地球另一端与现代社会格格不入的那个神秘国度：朝鲜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160511_us_complain_china_antidumping_tax" target="bbc-mirror">中美鸡肉争端  美国再次向WTO提出申诉</a>
 </h2>
