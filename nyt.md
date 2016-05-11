@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160510/c10cohen/" target="nyt-mirror">伦敦的穆斯林市长vs美国的特朗普</a>
+</h2>
+<p>当选伦敦市长的萨迪克·汗是穆斯林，他代表了一种融合与多元的世界潮流，这比特朗普所代表的褊狭的种族仇恨和本土主义要强大得多。                Jonathan Brady/Press Association, via Associated Press                当选市长的第一天，萨迪克·汗（中）走向伦敦市政厅。                最近几周最重要的政治事件，并非唐纳德·J·特朗普(Donald J. Trump)一步步成为稳获共和党总统提名的人选，而是萨迪克·汗(Sadiq Khan)当选伦敦市长。他是穆斯林，也是一个伦敦公交司机的孩子。特朗普尚未赢得...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160510/tc10skin/" target="nyt-mirror">给皮肤贴个膜，打败皱纹和眼袋（英文）</a>
 </h2>
 <p>一种由硅氧烷制成的“再造皮肤”可以在几秒钟之内消除皱纹和眼袋。测试研究中，尚没有发炎或过敏反应。产品预计可使用超过一天的时间。（中文网欢迎读者试译本文。）                Olivo Laboratories                《自然材料》上的研究插图，研究对化学合成的再造皮肤进行了报告。                摘要：一种由硅氧烷制成的“再造皮肤”薄膜，可以在几秒钟之内消除皱纹和眼袋。哈佛大学和麻省理工学院的科学家近日在《自然材料》上发表了这项产品的测试研究，在相关调查中，尚没有发炎或过敏反应。薄膜可使用超过一天的时间，有望通过美国食品药品监督管理局的市场检测...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160510/c10russia/" target="nyt-mirror">俄罗斯胜利日阅兵，普京缅怀苏联抨击西方</a>
 </h2>
 <p>普京在红场主持阅兵，纪念卫国战争胜利，他用“同志”称呼士兵，缅怀苏联时期，抨击西方国家的“双重标准”。阅兵式上展示了众多武器。普京还手持父亲照片参与游行。                Maxim Shemetov/Reuters                俄罗斯总统弗拉基米尔·V·普京周一在莫斯科的献花圈仪式中，这是俄罗斯胜利日阅兵的一部分。                                    Kirill Kudryavtsev/Agence France-Presse — Getty Images                    本周一，在莫斯科胜利日阅兵式上...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160510/c10chinagala/" target="nyt-mirror">“56朵花”人民大会堂唱红歌，被指文革复辟</a>
-</h2>
-<p>合唱团“56朵花”在人民大会堂演出，《大海航行靠舵手》等文革时期经典曲目和横幅口号重现舞台，引发文革复辟、再燃崇毛热潮的批评和争议。组织方和监管单位均称受骗。                Fred Dufour/Agence France-Presse — Getty Images                北京人民大会堂外的仪仗队士兵。5月2日，人民大会堂里举办了一场有毛泽东时代特色的音乐演出。                北京——管乐队开始演奏，一群被称为“56朵花”的女歌手开始演唱一首激动人心的毛泽东颂歌。舞台上方，挂着一幅毛泽东面带微笑的巨幅画像。 “大海航行靠舵手，”歌手们和...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
