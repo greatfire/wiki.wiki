@@ -57,7 +57,7 @@
 </h2>
 <p>中国国防部一份声明指，美国军舰再次驶入南沙岛礁海域后，中方将根据需要加大海空巡逻力度。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_lei_yang_development" target="bbc-mirror">雷洋事件持续发酵 视频拍到雷洋连连呼喊“帮帮忙”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国贸易代表办公室称，中国方面没有正确计算美国鸡肉的生产成本。在证明相关产业造成实质性伤害方面，中国的调查过程不够透明。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_rousseff_supporters_demonstration" target="bbc-mirror">巴西总统罗塞夫支持者封阻道路抗议弹劾</a>
 </h2>
