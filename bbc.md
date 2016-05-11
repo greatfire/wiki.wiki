@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160511_press_review_china_officials_rude" target="bbc-mirror">英媒：女王说习近平访英期间中国官员“无礼”</a>
+</h2>
+<p>周三（5月11日）英国各大媒体都报道了英国女王伊丽莎白二世对去年习近平访英期间中国官员的看法。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
 </h2>
 <p>中国国台办发言人马晓光周三称，台湾得以参与世卫大会，“是在一个中国原则下作出的特殊安排”。如果“挑战国际社会公认的一中原则，相关安排将难以为继。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_south_china_sea_us_china_reax" target="bbc-mirror">中国国防部：美舰进入南沙证明中方防御“有必要”</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>巴西总统罗塞夫的支持者在全国各地用焚烧障碍物的方式封阻道路，抗议参议院即将进行的弹劾案投票程序。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_bangladeshi_islamist_leader_hanged" target="bbc-mirror">孟加拉国伊斯兰政党领导人被处以绞刑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_fiery_cross_reef_uss_destroyer" target="bbc-mirror">美舰近距驶过永暑礁 中国指其威及和平</a>
 </h2>
 <p>美军舰近距驶过中国控制的南海人工岛挑战中国的主权立场,中国指美国威胁地区的和平稳定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_mercury_sun" target="bbc-mirror">视频：观赏“水星凌日”天文奇景</a>
-</h2>
-<p>世界各地的天文爱好者欣赏难得一见的天文现象“水星凌日”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
