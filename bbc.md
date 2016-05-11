@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160511_us_complain_china_antidumping_tax" target="bbc-mirror">中美鸡肉争端  美国再次向WTO提出申诉</a>
+</h2>
+<p>美国贸易代表办公室称，中国方面没有正确计算美国鸡肉的生产成本。在证明相关产业造成实质性伤害方面，中国的调查过程不够透明。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_bangladeshi_islamist_leader_hanged" target="bbc-mirror">孟加拉国伊斯兰政党领导人被处以绞刑</a>
 </h2>
 <p>孟加拉国将一名在1971年孟加拉争取脱离巴基斯坦独立战争期间犯罪的伊斯兰领袖处以绞刑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_nkorea_parade" target="bbc-mirror">视频：朝鲜大巡游展示金正恩掌实权</a>
 </h2>
 <p>朝鲜在劳动党当大会后举行盛大巡游，向外界发放信息，表明金正恩已经掌握实权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_lei_yang_incident" target="bbc-mirror">男子在北京被指嫖娼　送往审查时离奇死亡惹争议</a>
-</h2>
-<p>一名29岁男子周六（5月7日）凌晨被警方带往北京昌平区派出所时候突然死亡，但家属指男子死亡疑点重重，在社交媒体引发热议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
