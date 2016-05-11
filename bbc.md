@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_north_korea_us_barbara_demick" target="bbc-mirror">专访芭芭拉·德米克：朝鲜人爱金正恩多过金正日</a>
+</h2>
+<p>畅销书《我们最幸福——北韩人民的真实生活》的作者芭芭拉·德米克在纽约接受BBC中文网专访，谈论地球另一端与现代社会格格不入的那个神秘国度：朝鲜。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160511_us_complain_china_antidumping_tax" target="bbc-mirror">中美鸡肉争端  美国再次向WTO提出申诉</a>
 </h2>
 <p>美国贸易代表办公室称，中国方面没有正确计算美国鸡肉的生产成本。在证明相关产业造成实质性伤害方面，中国的调查过程不够透明。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160510_fooc_mexico_neighbours_fences" target="bbc-mirror">记者来鸿：特朗普气势汹汹邻家人忧心忡忡</a>
 </h2>
 <p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_nkorea_parade" target="bbc-mirror">视频：朝鲜大巡游展示金正恩掌实权</a>
-</h2>
-<p>朝鲜在劳动党当大会后举行盛大巡游，向外界发放信息，表明金正恩已经掌握实权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
