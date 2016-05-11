@@ -21,7 +21,7 @@
 </h2>
 <p>巴西参议院开始辩论总统迪尔玛·罗塞夫（Dilma Rousseff）是否应受全面弹劾审判。只要过半数参议员投票赞成，她就会被自动停职。</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_baghdad_car_bombs" target="bbc-mirror">巴格达发生汽车炸弹攻击 93人丧生</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国广西港口城市一尾受保护鲸鲨怀疑被猎杀事件引起广泛批评，北海警方证实两名当地人被刑拘。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
 </h2>
