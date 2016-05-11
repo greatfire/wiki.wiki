@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
+</h2>
+<p>中国国台办发言人马晓光周三称，台湾得以参与世卫大会，“是在一个中国原则下作出的特殊安排”。如果“挑战国际社会公认的一中原则，相关安排将难以为继。”</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_south_china_sea_us_china_reax" target="bbc-mirror">中国国防部：美舰进入南沙证明中方防御“有必要”</a>
 </h2>
 <p>中国国防部一份声明指，美国军舰再次驶入南沙岛礁海域后，中方将根据需要加大海空巡逻力度。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_mercury_sun" target="bbc-mirror">视频：观赏“水星凌日”天文奇景</a>
 </h2>
 <p>世界各地的天文爱好者欣赏难得一见的天文现象“水星凌日”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_yougov_most_admired" target="bbc-mirror">年度最受尊敬名人榜出炉 中国元素明显</a>
-</h2>
-<p>英国YouGov公司的调查结果显示，在男性榜单中，微软公司创始人比尔·盖茨蝉联榜首位置，习近平、达赖喇嘛、成龙、马云都位居前十名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
