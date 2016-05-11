@@ -21,7 +21,7 @@
 </h2>
 <p>俄国外交部说，美国计划5月12日在罗马尼亚启动欧洲导弹防御屏障违反了一项核武条约。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参议员辩论是否对总统进行弹劾审判</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>伊拉克首都巴格达发生三起汽车炸弹攻击事件，至少93人丧生。伊斯兰国声称三起攻击都是他们策划。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_northern_ireland_security" target="bbc-mirror">英国提高涉北爱恐怖威胁预警水平</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中共领导人毛泽东发动“无产阶级文化大革命”，掀起了一场持续10年的疯狂政治运动。50年过去了，我们一起来回顾这段历史。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_px_protest" target="bbc-mirror">民众抗议下 山东龙口政府停止化工项目</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_queen_on_china" target="bbc-mirror">视频：英女王评中国官员“无礼貌”</a>
 </h2>
