@@ -57,13 +57,13 @@
 </h2>
 <p>在民众强烈抗议下，山东省烟台龙口市政府宣布停止受到争议的裕龙岛石化产业基地项目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_queen_privateconversation" target="bbc-mirror">英国女王私聊曝光抱怨中国官员“粗鲁”</a>
 </h2>
 <p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_queen_on_china" target="bbc-mirror">视频：英女王评中国官员“无礼貌”</a>
 </h2>
