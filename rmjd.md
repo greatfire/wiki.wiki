@@ -14,6 +14,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//tebiebaodao/20160510/15526.html" target="rmjd-mirror">“莆田系”北京德胜门中医院年赚3亿诀窍 </a>
+</h2>
+<p>
+	  <p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial; text-align: center;">
+	<br><span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/160510/3-1605102102421C.jpg" style="width: 600px; height: 342px;"></span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size: 18px; -webkit-text-stroke-width: initial;">    位于首都北京德胜门附近的北京德胜门中医院有些让人莫名其妙，这个听上去俨然有着公立身份的医院，将来自全国各</span><span style="font-size: 18px; -webkit-text-stroke-width: initial;">地的患者先是忽悠得团团转，再是掏空患者的钱袋，直至跌进人财两空的深渊。</span></p>
+<p style="margin: 0px; text-align: center; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;"><b>“莆田系”下的蛋</b></span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size: 18px; -webkit-text-stroke-width: initial;">    “魏则西事件”持续发酵，也让此前一直低调闷声“赚钱”的“莆田系”再度回到公众的视野，将“莆田系”推上风口浪尖。人民监督网记者调查得知，北京德胜门中医院原来也是庞大的“莆田系”所诞下的一个医疗怪胎。实际控制医院的是福建“莆田系”吴氏家族，医院董事长是吴福建，他的两个妻弟，老大吴志峰是医院董事，老二吴信扬是医院总经理。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    2016年5月6日，记者前往北京德胜门中医院，医院大厅内坐满了等待挂号的患者，两面的墙壁上挂满了满头白发的老头儿和老太太的照片，近处观看，照片下面密密麻麻的的标注者专家、名医等各种头衔。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  人民监督网记者来到隔壁的工美大厦5层，探访医院总经理吴信扬的办公室，五六间办公室里大都说着闽南话，在一个房间里5个人正在喝茶聊天，听到记者要找吴总，头摇的像拨浪鼓似的，连声说，没在这里了。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  人民监督网记者打开手机指着吴信扬的照片对一个男子说，你不就是吴总吗？该男子说，你到一楼去找。记者到门外拨打吴信扬的手机，听到了你拨打的手机已关机的铃声。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial; text-align: center;">
+	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/160510/3-160510210332538.jpg" style="width: 600px; height: 540px;"><br><br><strong>图：北京德胜门中医院总经理吴信扬</strong></span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    早在2010年1月，北京德胜门中医院因弄虚作假、编造假病历骗取基本医疗保险基金，性质恶劣，情节严重，被北京市人力社保局按照规定，取消北京德胜门中医院的医保定点资格。在“莆田系”的运作下，后来不了了之并恢复了医保资格。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    在已经无法正常打开的“北京德胜门中医院”相关链接上，有着如下字样：北京皮肤病专科医院，治疗皮肤病最好的医院……。通过百度快照，人民监督网记者在医院简介中看到：北京德胜门中医院在借鉴、传承千年中医精髓的基础上，对中医进行创新应用。我院除了特有的中医秘方外，还有多年临床经验的老中医亲诊，根据患者的症状制定个性化的诊治方案，再施以治疗，效果显著……。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  人民监督网记者在谷歌搜索输入“北京德胜门中医院骗人”关键词，结果有829000条中国各地患者血泪控诉该院骗取钱财信息，可见，这家高喊“救死扶伤”“打造炎黄健康人航母”的医疗机构一直是劣迹斑斑、久遭诟病。</span></p>
+<p style="margin: 0px; text-align: center; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;"><b>病很重 可以治 得花钱</b></span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    来自河北的患者家属张显投诉说：“北京德胜门中医院就是一家骗子医院，花了十多万元也没治好父亲的病，太坑人了。医院对外宣称巨资引进国际顶尖技术和设备，安全无后遗症，还采用什么国际顶级技术和特色疗法，不仅夸大宣传，而且还虚假介绍案例。”</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  张显说，他父亲得了焦虑抑郁症，心情糟糕，最后决定去中医院看看。上网搜索了半天，到处都在推荐北京德胜门中医院，他立即电话预约。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  张显带着父亲来到医院，“专家”检查化验后说，病比较严重，但不是不可以治愈，得住院治疗，一个疗程7万元，就可以治好了。护士服务倒是相当周到，亲自领着缴费、做检查，为防止你不付款还专门有人全程陪同……。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  谁知道，半年过去了，父亲的病不仅没治好，反而越来越严重了。张显说，这纯粹就是拿患者的生命开玩笑，花了这么多的钱不说，关键是耽误了病情，太坑人了。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  从吉林来到首都北京求治“哮喘”的周先生说，他被一路“导航”到北京德胜门中医院呼吸科，医生保证“可以去根，彻底治好，绝不复发”，因为医院有一款神奇的疗法。什么神奇疗法呢？医生说，“经络双联平衡疗法，疗效非常神奇。”北京德胜门中医院呼吸科的宣传资料中吹嘘，“经络双联平衡疗法”依托于《灵枢·大惑论》、《审视瑶函》等，有神奇之效。看病的专家给周先生把过脉说，病情已经很严重了……于是就非常“负责任”地制订了治疗方案，并暗示周先生可以根治。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  接下来的治疗可想而知，周先生的5万元很快被医院忽悠走了，这还仅仅是一个疗程，周先生的父亲声泪俱下：“治疗没有什么效果，喘得更加严重了，上气不接下气。”</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  周先生看到因自己的病拖累了家人，索性闹着吃安眠药自杀。父母流泪劝阻，狂躁的周先生割腕自杀，幸亏抢救及时，保住了命。如今，周先生腕上那道十几厘米的伤痕，成了他终生的痛。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  周先生在投诉材料中说，“德胜门中医院打着神奇中医的大旗，攫取患者的膏腴，却带给患者绝望，这不是救死扶伤，这根本就是图财害命。”</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  医院在相关宣传文字宣称， EFG定向检测脑神经递质，堪称全国第一……已治愈了7650名精神疾病患者，据医院统计，在采用EFG脑神经递质免疫再生疗法治疗的7758名患者中，临床治愈率达98.6%。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  看来，上文提到的张显以及周先生不再医院的统计之列，不然，岂不是对“全国第一”“治愈率达98.6%”的极大讽刺？</span></p>
+<p style="margin: 0px; text-align: center; font-size: 15px; line-height: normal; font-family: 'Al Bayan'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;"><b>上面有人 不怕曝光</b></span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Al Bayan'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    人民监督网记者拨打北京德胜门中医院股东张矩的手机称在一起喝过酒，要其帮忙为一位患了心绞痛的亲戚看病。张矩称：“正在黄寺大街的“诺贝尔奖获得者医学峰会组委会”，马上开车到德胜门中医院。”</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Al Bayan'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    张矩在工美大厦一层西北角德胜门中医院办公区的总经理办公室接受了人民监督网记者的采访。张矩说： “魏则西事件”对医院影响很大，国家几年前停止干细胞项目和这次国家卫计委又叫停癌症生物细胞免疫疗法是个错误。他在“诺贝尔奖获得者医学峰会组委会”担任主任，很少来德胜门中医院，管理工作交给了其他人。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    人民监督网记者百度搜索“诺贝尔 吴信扬”关键词显示：十几家网站的报道称：“2016年3月26日上午，北京德胜门中医院国医堂成立暨国医大师传承工作室揭牌仪式隆重举行，参加此次揭牌仪式的嘉宾有：诺贝尔奖获得者医学峰会组委会主任张矩。”但点击各家网站报道的链接显示原网站已经删除。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial; text-align: center;">
+	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/160510/3-160510210143236.jpg" style="width: 600px; height: 338px;"><br><br><strong>图：德胜门中医院股东、诺贝尔奖获得者医学峰会组委会主任张矩</strong></span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    卫生系统的一位不愿透露姓名的官员告诉人民监督网记者，张矩等人成立”诺贝尔奖获得者医学峰会组委会“这个机构是为了包装臭名昭著的“莆田系”医院及“专家”。该机构不惜重金聘请了卫生系统的十多名副部、部级退休或在职高管作为顾问为其站台、抬轿、背书。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    人民监督网记者百度搜索“诺贝尔 德胜门中医院”关键词显示：诺贝尔奖医学峰会召开德胜门中医院专家应邀参加；德胜门中医院专家刘星星在诺贝尔医学峰获得“医学优秀论文奖”等拉虎皮扯大旗的软文比比皆是。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Al Bayan'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    2014年9月22日，财新《新世纪》周刊发表封面文章《EFG做局》，揭开了EFG骗局。所谓EFG，即脑神经递质检测仪。相关宣传称，该仪器能“无创定量检测去甲肾上腺素、5-羟色胺、多巴胺等六种中枢神经递质”，“为精神疾病专家提供科学、精准的检查结果”；“治疗抑郁症3至7天病情明显好转，一个月内头痛、失眠、抑郁症、心理障碍等症状基本恢复正常”；且这项技术“经过美国药监局FDA、中国药监局SFDA和欧洲CE的权威认证，已成功申请中国、美国、日本、欧盟等发明专利”。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Al Bayan'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    经财新记者调查，以上说法是一个彻头彻尾的骗局。美国FDA和欧洲CE没有对其进行过认证；在国家食品药品监督管理局的医疗器械数据中，以“EFG”、“脑神经递质”为关键字搜索均无结果。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Al Bayan'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    财新的封面报道称，仅在北京，就至少有北京德胜门中医院等这八家医院在使用EFG检测。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  上述封面报道刊发后，社会反响强烈，但对EFG诊疗似乎没有多大影响。人民监督网记者调查发现，德胜门中医院仍在继续使用EFG，仿佛什么也没有发生过。</span></p>
+<p style="margin: 0px; text-align: center; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;"><b>一个医生一年能挣一个亿？</b></span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    人民监督网记者登录北京德胜门中医院官方网站，“专家团队”一栏的内容已经是空空如也，那些屡遭患者投诉的所谓著名专家不知何故在一夜之间无影无踪。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  据知情人士透露，医院之所以在备受诟病中还能拥有众多患者就诊，原因有二，一是很多患者甄别能力差，有病乱投医的心理在作怪；二是医院动辄拿聘请的100多位顾问、知名专家和国医大师当幌子，蒙蔽了众人的眼睛。老的骗怕了，小的长大了，医院之所以面对患者的投诉置若罔闻，是因为总有后来者继续成为医院的摇钱树。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    在相关宣传资料中，医院声称：2015年，中医院医院聘请国医大师张大宁、石学敏为医院名誉院长、国医大师颜正华、唐祖宣、金世元、吕景山、名老中医专家史大卓为医院名誉顾问……</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    有了这些被拉来的专家助阵，何愁患者不会趋之若鹜？何愁医生不会盆满钵溢？</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    据内部人士透露，该院的心血管科靠一个“西苑医院”退休的大夫，一年创收9700万元，将近一个亿，这个大夫被医院包装成了一个大专家，一年敛财一个亿，德胜门中医院为这个大夫配备了20个医助，以一导一的服务，极尽忽悠之能事。受害的患者网络投诉称，上厕所时这个大夫的医助也会盯在厕所门口，直到结账为止，医助才会解除一导一的服务。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    北京德胜门中医院医生的敛财术无所不用其极，他们最拿手的方法是偷梁换柱，比如，医生开单时需要使用中药材芡实时，就换写成另外一个只有内部人才能明白的名字，这样一来，患者就无法看懂，当然，价格就会翻数十倍。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    “莆田系”的吴福建、吴志峰、吴信扬与福建人张矩等人联合创办了北京蓝海医院、北京万国城中医院医院、北京长虹医院、北京德胜门中医院等四家医院。德胜门中医院每年为其“赚取”金钱3亿多元，德胜门中医院已经经营十几年。</span></p>
+<p style="margin: 0px; font-size: 15px; line-height: normal; font-family: 'Helvetica Neue'; color: rgb(35, 35, 35); -webkit-text-stroke-color: rgb(35, 35, 35); -webkit-text-stroke-width: initial;">
+	<span style="font-size:18px;">    其实，早在2010年，“莆田系”的吴氏家族就与海军总医院合作承包肿瘤科，攫取了不菲的利益，正如人们已经知晓的“莆田系”的罪恶：为了“赚钱”无所不用其极，蔑视生命、蔑视道德，目的就是要掏空患者兜里每一分钱。</span><br><br><span style="font-size: 18px; -webkit-text-stroke-width: initial;">  魏则西悲剧，谁是黑心人？福建莆田地区出身的吴福建、吴志峰、吴信扬经营的医疗企业靠行贿和巨额广告铺路，他们的成功表明，政府监管部门严重失职，听任违法经营为所欲为。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//tebiebaodao/20160509/15530.html" target="rmjd-mirror">莆田系北京德胜门中医院年赚3亿 </a>
 </h2>
 <p>
@@ -1409,7 +1474,7 @@
       
       </p>
 <p>
-	<small> ============== 82天前</small>
+	<small> ============== 83天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20160206/15396.html" target="rmjd-mirror">中化总经理蔡希有被调查 </a>
 </h2>
@@ -1657,159 +1722,6 @@
       </p>
 <p>
 	<small> ============== 99天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fazhibobao/20160131/15327.html" target="rmjd-mirror">谁该为看守所在押犯之死负责？ </a>
-</h2>
-<p>
-	  <p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/allimg/160131/10413M032-0.jpg"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">出狱后的谢昌昌（左）和暨旭向北青报记者喊冤</span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/allimg/160131/10413M610-1.jpg"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">目不识丁的莫母仔细“端详”判决书</span></p>
-<p>
-	<span style="font-size:18px;">  近日，一则《公安局赔偿90万“莫张扬”，被判民警喊冤曝内幕》的网帖热传。随后，北京青年报接到发帖人电话，称其丈夫作为涉事看守所副所长，在羁押犯死亡前两日并未当班，却和也未当班的管教和协警，因玩忽职守分别获罪一年至一年半。当班的重大、直接责任人无一被究刑责。</span></p>
-<p>
-	<span style="font-size:18px;">  2013年年底，广西阳朔看守所发生在押犯死亡事件，警方给出的结论是嫌犯病亡。随后警方与死者亲属签订90万元“补偿”协议，称一旦曝光此事，将被索回款项。随后，有知情者透露，死者生前曾遭受殴打虐待，此款为“90万封口费”。</span></p>
-<p>
-	<span style="font-size:18px;">  北京青年报记者奔赴当地进行了近两月调查后，刊发了《在押嫌犯疑遭“牢头”殴打身亡》等多篇报道，联合调查组旋即进入事发地调查。随后，3名在押犯因犯故意伤害罪、3名公职人员因犯玩忽职守罪被追究刑责。</span></p>
-<p>
-	<span style="font-size:18px;">  莫有文之死到底是偶发还是必然？获罪的三名民警是“顶包”还是“罪当其罚”？“90万封口费”欲“掩住”哪些制度之失、机制之漏？近日，北青报记者再赴当地进行调查。</span></p>
-<p>
-	<span style="font-size:18px;">  老母亲已记不清儿子忌日</span></p>
-<p>
-	<span style="font-size:18px;">  2015年12月22日，冬至。上午十点，桂林市中院第二审判庭，嫌犯莫有文死亡前羁押地——阳朔看守所的三名警员，在这里接受二审宣判。副所长谢昌昌、民警陈崇冬、协警暨旭，不服自己因玩忽职守罪、被判处1年至1年半刑期的一审上诉，被裁定驳回。</span></p>
-<p>
-	<span style="font-size:18px;">  此前，在看守所4监室和8监室，对莫有文进行虐待殴打的曾金祥、张爱明、何建云三人，因涉嫌故意伤害罪，均被分别判处10年以上刑期。</span></p>
-<p>
-	<span style="font-size:18px;">  兴坪镇黄泥田村，山路崎岖曲折，莫有文的老家就在这里。</span></p>
-<p>
-	<span style="font-size:18px;">  两广地区，素有“冬至大过年”的风俗。但莫家除了房前晾晒一地的柚子皮外，屋内一片冷清。74岁的莫母郑福英，正冒雨在屋外劳作。</span></p>
-<p>
-	<span style="font-size:18px;">  北青报记者此前调查获悉，莫有文出事前，与老母亲和大哥一家，同住在家里的两间土坯屋内。他一直靠种金橘树和帮人打零工养活老母亲。</span></p>
-<p>
-	<span style="font-size:18px;">  “我两儿子当初有过分工，老大给他爸养老，莫有文管我送终。莫有文出事后，老大还要养家糊口，没事我不喊他过来！”郑福英透露，老大现在已另起新房。</span></p>
-<p>
-	<span style="font-size:18px;">  当郑福英得知，迫害她儿子的同监所犯人，及监管不力的民警，均已受到刑罚时，她并未表现出预期的“快意”。</span></p>
-<p>
-	<span style="font-size:18px;">  “我没有高兴的感觉。我只知道，我仔在时，我想出去了，我仔就骑摩托载我出去；现在我仔不在了，没人载我出山，我已有几个月没得外出转转啦！”</span></p>
-<p>
-	<span style="font-size:18px;">  老人说，儿子走后，她饱受低血压和肺水肿等病痛折磨，常去阳朔县医院住院。现在最大的问题就是脑袋经常“发懵”，什么事都记不住。</span></p>
-<p>
-	<span style="font-size:18px;">  果然，当北青报记者问她，五天前的12月17日，是莫有文“走”的日子，家里有没有烧纸祭奠时，老人“纠正”道：“我仔走掉三年（记者注：实际为两年）了，具体日子实在记不清了！”</span></p>
-<p>
-	<span style="font-size:18px;">  公安上门“探视”谈补偿</span></p>
-<p>
-	<span style="font-size:18px;">  虽然儿子走的具体日期记不清了，但儿子走后不久，家里来公安“探视”的事，郑福英记得很清楚。</span></p>
-<p>
-	<span style="font-size:18px;">  2013年12月下旬，莫有文家来了几位自称公安的人。此前一个多月，莫有文因涉嫌与其余四人，盗卖他人价值1800元的7棵紫薇树，被公安以“涉嫌盗窃”带走。</span></p>
-<p>
-	<span style="font-size:18px;">  按郑福英的讲述，儿子是受托帮村人“抬树兜”（当地方言，即树根）而牵连的。“当时家里的金橘树施着一半粪，他撂下便走。我回来骂他搞的粪到处都是，他说村人在山上挖到‘树兜’，喊他帮忙去抬。晚了挣不到钱”。</span></p>
-<p>
-	<span style="font-size:18px;">  大哥莫有发说，替人抬树兜本就是弟弟的谋生手段之一。弟弟“是个连辣椒都不白摘一颗的人”，涉嫌盗窃，很可能是替人“顶事”。</span></p>
-<p>
-	<span style="font-size:18px;">  2013年12月17日，莫有发接到兴坪镇派出所电话，让他去县医院看生病的弟弟。莫有发说，他们赶到时，弟弟已经咽气。“他露在白被单外的手、脚、脸都有伤痕，浮肿并且颜色‘发蒙’（当地方言，即黑紫）。警方说这是因白血病引起。”</span></p>
-<p>
-	<span style="font-size:18px;">  几天后，几个身穿警服的人来莫家“探望”。“我说我不要探望，我要你们赔我仔！”郑福英说。</span></p>
-<p>
-	<span style="font-size:18px;">  “一旁的警察说，‘你仔我们赔不了，只能赔钱了。老人家，你说你要好多（当地方言，即多少）钱？’”</span></p>
-<p>
-	<span style="font-size:18px;">  其后几天，双方一直为价码“博弈”，最后定价锁定在90万。当然，拿钱是有“条件”的，公安起草的协议称：“如查明莫某系其他原因（包括在看守所受他人殴打、互殴等原因）死亡，家属也不得再提出赔偿要求”，“死者家属不得爆料或借助媒体炒作给阳朔县公安局造成不良影响；如有违约，则需退还全部补偿款。”</span></p>
-<p>
-	<span style="font-size:18px;">  长时间反复遭殴是死因之一</span></p>
-<p>
-	<span style="font-size:18px;">  钱虽然拿到，但莫有文身上的可疑伤痕，一直是莫家人心中之谜。他们从医院拿到的病历中，发现大量疑点。证据显示，莫有文生前曾遭受殴打虐待。另有公安内部知情者透露，莫有文确系在看守所内受过毒打。</span></p>
-<p>
-	<span style="font-size:18px;">  是怎样的遭遇，让一个活蹦乱跳的年轻人，在短短39天之内，走向生命尽头？</span></p>
-<p>
-	<span style="font-size:18px;">  在灵川县检察院的起诉书上，北青报记者看到了这样的描述：“同年11月28日至12月16日期间，莫有文被同监室在押人员拳打脚踢、脚踩及用塑料枝条、鞋子抽打头、颈、胸、肩、背、腿、臀部等部位共近200次1200余下，扯耳朵7次11下，用烟头烫2次……”除此而外，莫有文还被人“开炮”五六次，即让他背靠墙站好，由他人用拳头反复击打他胸口。起诉书还称，莫有文还曾反复被浇灌冷水、挨饿和彻夜赶工等，至于睡地板、盖湿被子睡觉和抢走棉衣罚冻等，更是家常便饭。</span></p>
-<p>
-	<span style="font-size:18px;">  2014年5月29日，媒体曝光后做的第二次法医鉴定称：“莫有文在看守所羁押期间，在长时间、反复遭受饮食不足、寒冷、睡眠不足、殴打等多种因素的共同作用下，导致营养不良症、低血糖症并发肺炎致多脏器功能衰竭而死亡。”</span></p>
-<p>
-	<span style="font-size:18px;">  在莫有文死后，负责4号监室的管教陈崇冬、分管管教的副所长谢昌昌及协警暨旭相继被立案。追究的罪名，都是涉嫌玩忽职守。</span></p>
-<p>
-	<span style="font-size:18px;">  倒地两小时竟无人施救</span></p>
-<p>
-	<span style="font-size:18px;">  法院二审裁定认为，“陈崇冬作为第4监室专职主管民警、谢昌昌作为主管管教及带班副所长，暨旭作为从事监控、巡视工作的协警员，虽然履行了部分职责，但未按要求履职，尽管莫有文之后被调离第4监室，但陈崇冬作为该监室专职主管民警，未能阻止莫有文关押于第4监室期间反复遭受饮食不足、寒冷、睡眠不足、殴打，时间长达一月的情况发生。在莫有文被关押期间，谢昌昌作为主管管教副所长，在带班等工作时间中，未对管教、巡视民警进行有效的监督沟通，暨旭没有按照规定正确从事监控巡视等工作，尽管其二人在莫有文被送至医院治疗抢救的当天未值班，但亦均未能阻止莫有文被殴打虐待的情况，故三上诉人的玩忽职守行为与莫有文被同监室人员殴打虐待致死的危害结果之间具有刑法意义上的因果关系。”</span></p>
-<p>
-	<span style="font-size:18px;">  对于莫有文之死，谢昌昌向北青报记者坦言，他心里感到非常难过。但在他看来，让他们个人来为制度担责有失公允。</span></p>
-<p>
-	<span style="font-size:18px;">  而他最不认可的，就是第二次法医鉴定结论，他认为这是舆论重压下，为让他们获刑而“量身定做”的死因。而此前的鉴定意见是：“被鉴定人，莫有文因心脏明显萎缩、心功能不全、急性支气管炎、过多输液等引起左心衰竭、急性肺水肿，导致心肺功能障碍死亡。”</span></p>
-<p>
-	<span style="font-size:18px;">  在谢昌昌看来，12月14日是个“分水岭”。“我当天发现他被殴打后，立即把他换到‘老弱病残’的8监室。他最后的死亡是他在8监室挨打造成的。而那两天分别是分管监控巡视的副所长和教导员当班。”</span></p>
-<p>
-	<span style="font-size:18px;">  谢昌昌说，看守所实行的“带班领导责任制”性质，决定了谁当班谁负责。现在却是当班之人无人被治罪。</span></p>
-<p>
-	<span style="font-size:18px;">  在知情者提供的相关证据中，北青报记者看到，录像显示，莫有文在14日调入新监室的当晚便开始受虐，先后经历何建云逼他洗冷水澡、被多人多次击打头部、肩部、腰部、揪耳朵、扇耳光，不让睡觉等，这个过程断断续续持续到16日下午四点。</span></p>
-<p>
-	<span style="font-size:18px;">  这是莫有文转入8监室后，生命进入“倒计时”最后3天的真实记录。而这不过是对之前一个月4监室虐待的“接力”。</span></p>
-<p>
-	<span style="font-size:18px;">  一审法院判决书称：“在共同关押后期，4号监室的在押人员发展成不自觉的殴打、虐待莫有文，甚至把殴打、虐待莫有文作为一种乐趣。”</span></p>
-<p>
-	<span style="font-size:18px;">  压倒莫有文的最后一根“稻草”是，张爱明抄起做工用的裹有铁丝的塑料花梗，猛然击打莫有文的头部，莫有文随即倒地。在莫有文倒地后两个小时，监管者才发现并施救。</span></p>
-<p>
-	<span style="font-size:18px;">  完不成定额成为“拖油瓶”</span></p>
-<p>
-	<span style="font-size:18px;">  北青报记者在调查中，一直有个谜团。前后监室的人“接力”迫害莫有文，难道纯为取乐，没有任何利害关系？</span></p>
-<p>
-	<span style="font-size:18px;">  在控方起诉书中，北青报记者发现了“端倪”：“由于莫有文在生产劳动中做事缓慢、背不出监规等原因。”</span></p>
-<p>
-	<span style="font-size:18px;">  阳朔县公安局公请（2014）38号文件，及相关证据显示，政府拨付阳朔看守所的月人均伙食费，仅有150元，远未达标。清汤寡水的伙食让在押犯渴望吃上“加菜”。而据看守所的“潜规则”，吃上这道百元“加菜”的前提，必须是完成监室劳动额度后的犒赏。</span></p>
-<p>
-	<span style="font-size:18px;">  事发前半年，公安部下发《关于纠正看守所违规组织在押人员劳动等问题的通知》，提出“坚决纠正追求经济效益、下达劳动指标或任务、劳动时间长强度大等问题”，以“自愿”劳动为原则，“每天劳动时间不得超过3小时，每周不得超过15小时。”</span></p>
-<p>
-	<span style="font-size:18px;">  而在阳朔看守所，不但夜里还要“赶工劳动”，甚至在与“任务指标”挂钩的同时，还采取“连坐制”，这无疑让手慢体弱的莫有文，被视为整个监室的“拖油瓶”。如此，他成为众矢之的也就在所难免了。</span></p>
-<p>
-	<span style="font-size:18px;">  双人双岗演变为单人双岗</span></p>
-<p>
-	<span style="font-size:18px;">  相关记录显示，阳朔看守所在押人数在200人上下，属中型看守所。按公安部中型看守所不低于15%的警力配备，其警力配备至少为26人。而据调查，事发时只有正式民警16人、职工2人、协警7人。</span></p>
-<p>
-	<span style="font-size:18px;">  2007年起，暨旭作为协警，走入阳朔看守所，“负责巡视监控工作”。“既要我每隔15到20分钟去监室巡视一次，又要我在监控室里盯住监号视频，我不能分身怎么兼顾？更何况协警也不具备独立值班资格。”暨旭认为自己很冤。</span></p>
-<p>
-	<span style="font-size:18px;">  根据公安部相关规定，巡视监控必须“双人双岗”。《看守所执法细则》：“（三）巡视、监控……每个巡视监控区域至少由2名民警交替从事巡视和监控工作。”</span></p>
-<p>
-	<span style="font-size:18px;">  《看守所岗位要求》：“巡视监控岗位的协警可以独立从事监控工作，发现问题向民警报告，由民警处置，从事巡视工作需在民警带领下进行。”</span></p>
-<p>
-	<span style="font-size:18px;">  “公安部规定‘双人双岗’，越狱的延寿看守所也只是‘单人单岗’，而阳朔看守所，由于‘至少两名民警’长期缺勤，我自己成了‘单人双岗’。出了事让我担责，我想不通”。</span></p>
-<p>
-	<span style="font-size:18px;">  暨旭的辩护律师也认为，“在巡视监控岗位一人双岗的情况下，如果身在监控岗位，则巡视是缺失无法进行的，如果人在巡视岗位，则监控也必然失控。”</span></p>
-<p>
-	<span style="font-size:18px;">  而其辩护意见认为：“人民检察院派驻检察室工作人员长期怠惰，架空其法定职责，亦是本案事件得以酝酿之因。”</span></p>
-<p>
-	<span style="font-size:18px;">  北青报记者调查得知，阳朔县检察院驻所检察室，曾两度被最高检授予“一级规范化检察室”称号。其经验之一，就是“通过先进化设备投入，与看守所实现了‘微机联网、动态监督’、监管信息共享；其驻所检察官，每周至少深入看守所被监管人劳动、学习、生活‘三大现场’巡察1次；而其重点检察的范围，就是‘牢头狱霸’及剩余刑期一年以上的罪犯，留所服刑等问题……”</span></p>
-<p>
-	<span style="font-size:18px;">  调查显示，“90万封口费”事件后，两名驻所检察员中的一人，现已升职做了反渎局副局长。</span></p>
-<p>
-	<span style="font-size:18px;">  “残障人士”违法做管教</span></p>
-<p>
-	<span style="font-size:18px;">  三人中获刑最长的陈崇冬，从调入看守所到出事只半年有余。</span></p>
-<p>
-	<span style="font-size:18px;">  《公务员录用体检特殊标准》（试行）规定：“肢体功能障碍，不合格。”</span></p>
-<p>
-	<span style="font-size:18px;">  据陈妻黄芸珍透露，陈崇冬早年在派出所工作时，出过严重车祸，“因术后感染，本应截肢。后虽保守治疗保住腿，但却因伤残无法正常行走。”她出示了陈的四级伤残证。</span></p>
-<p>
-	<span style="font-size:18px;">  1991年，因无法胜任派出所工作，陈被调入阳朔看守所。1996年，阳朔看守所发生3名在押犯挖洞脱逃事故。加之此前有一名在押死刑犯上吊自尽，看守所进行整顿。陈崇冬因不符合任职规定而被调离。</span></p>
-<p>
-	<span style="font-size:18px;">  2013年，陈就职的县收费站取消。任职条件完全不“达标”的他，竟又被重新安排回阳朔看守所。据黄芸珍透露，车祸后陈崇冬身心俱损，无论是和同事还是家人，所有关系都处理不好。</span></p>
-<p>
-	<span style="font-size:18px;">  陈就职前是否做过心理测试？有否进行过岗位培训？这一切我们都不得而知。我们所知晓的，就是在他任专职管教的4号监室，莫有文被迫害了长达一个月而未被及时阻止。</span><br><br><span style="font-size: 18px;">  虽然陈崇冬还在服刑之中，但由莫有文之死引发的对各种体制与机制“漏洞”的完善，却在悄然进行中。</span></p>
-<p>
-	<span style="font-size:18px;">  重装改造后的热水管线，已能满足所有在押人员的热水供应，让在押犯远离冬天冷水浴之苦。</span></p>
-<p>
-	<span style="font-size:18px;">  违法强制在押犯长时间劳作制度，已被解除。</span></p>
-<p>
-	<span style="font-size:18px;">  一名“兼职”医生负责近二百号犯人的时代已画上句号。阳朔县医院的两名医生事发后被协调到看守所上班。</span></p>
-<p>
-	<span style="font-size:18px;">  在押犯的伙食标准，经过向县政府打报告申请拨款，已经得到改善和提高。</span></p>
-<p>
-	<span style="font-size:18px;">  当然，在谢昌昌和暨旭等人眼中，这些变化和整改，恰恰证明了原有制度的缺陷和自己的“无辜”。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 101天前</small>
 </p>
 <table>
     <tr>
