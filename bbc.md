@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_cultural_revolution_explainer" target="bbc-mirror">视频：毛泽东发动文革来龙去脉</a>
+</h2>
+<p>中共领导人毛泽东发动“无产阶级文化大革命”，掀起了一场持续10年的疯狂政治运动。50年过去了，我们一起来回顾这段历史。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_px_protest" target="bbc-mirror">民众抗议下 山东龙口政府停止化工项目</a>
 </h2>
 <p>在民众强烈抗议下，山东省烟台龙口市政府宣布停止受到争议的裕龙岛石化产业基地项目。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_queen_on_china" target="bbc-mirror">视频：英女王评中国官员“无礼貌”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_china_" target="bbc-mirror">观察：正逐渐面临摊牌的“一中政策”？</a>
 </h2>
 <p>中国政府最近处处以“一中原则”向台湾新政府喊话，随着上任日期接近，未来民进党政府势必面临更多进逼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160510_france_labour_reform" target="bbc-mirror">法国内阁同意总统强推劳工改革的方案</a>
-</h2>
-<p>法国内阁通过了总统提出绕开国会强行推行引起很大争议的劳工改革方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
