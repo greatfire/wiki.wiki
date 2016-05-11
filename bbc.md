@@ -69,13 +69,13 @@
 </h2>
 <p>50多年前的一本浪漫小说再次走红土耳其，三年高居畅销榜首。作者成为新一代年轻人的偶像：敢于挑战铁腕，不畏因言获罪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160511_press_review_china_officials_rude" target="bbc-mirror">英媒：女王说习近平访英期间中国官员“无礼”</a>
 </h2>
 <p>周三（5月11日）英国各大媒体都报道了英国女王伊丽莎白二世对去年习近平访英期间中国官员的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_guangxi_shark_row" target="bbc-mirror">广西北海鲸鲨命案震怒网民　两人被拘</a>
 </h2>
