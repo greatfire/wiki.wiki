@@ -38,7 +38,13 @@
 </h2>
 <p>当选伦敦市长的萨迪克·汗是穆斯林，他代表了一种融合与多元的世界潮流，这比特朗普所代表的褊狭的种族仇恨和本土主义要强大得多。                Jonathan Brady/Press Association, via Associated Press                当选市长的第一天，萨迪克·汗（中）走向伦敦市政厅。                最近几周最重要的政治事件，并非唐纳德·J·特朗普(Donald J. Trump)一步步成为稳获共和党总统提名的人选，而是萨迪克·汗(Sadiq Khan)当选伦敦市长。他是穆斯林，也是一个伦敦公交司机的孩子。特朗普尚未赢得...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”的成功（漫画）</a>
+</h2>
+<p>杜特地料将赢得菲律宾大选，他在竞选中表现得极具煽动性和两极化，和特朗普如出一辙。这种“民主”价值观已经开始向世界传播了吗？                                                 周二，在统计完毕逾九成选票后，菲律宾达沃市市长罗德里戈·杜特地(Rodrigo Duterte)已稳操胜券。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”传播美式“民主”？（漫画）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160510/c10duterte/" target="nyt-mirror">菲律宾也出了个特朗普，大选言论狂傲无忌</a>
 </h2>
 <p>罗德里戈·杜特地被视为菲律宾总统大选中的“特朗普”。他吹嘘自己的性能力，拿强奸案开玩笑，同样对教皇方济各出言不逊。他在对待中国的态度上也十分好战。                Noel Celis/Agence France-Presse — Getty Images                周一，在位于菲律宾南部棉兰老岛上的达沃市，在该国总统大选中领先的罗德里戈·杜特地在一所学校投票。                                    Lam Yik Fei/Getty Images                    周一，马尼拉的菲律宾人走过竞选海报。   ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行（一）：中国重建世界经济秩序的权杖</a>
-</h2>
-<p>英德等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的规则。奥巴马政府展开防卫战。                Greg Baker/Agence France-Presse — Getty Images                2014年11月，中国国家主席习近平在美国总统奥巴马和国务卿约翰·克里访华期间讲话。拥有大量财富和资源的中国正在全球经济的谈判桌上同美国较量。                                    Stephane De Sakutin/Agence France-Presse — G...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
