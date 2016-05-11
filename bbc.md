@@ -33,7 +33,7 @@
 </h2>
 <p>北京昌平的一名29岁男子雷洋上周六（5月7日）晚上在警方押回审查期间突然死亡，视频及目击者的说法在媒体曝光，雷洋事件在舆论上继续发酵，昌平检察方亦在周三（5月11日）宣布介入事件调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_north_korea_us_barbara_demick" target="bbc-mirror">专访芭芭拉·德米克：朝鲜人爱金正恩多过金正日</a>
 </h2>
