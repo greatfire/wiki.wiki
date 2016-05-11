@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_rousseff_supporters_demonstration" target="bbc-mirror">巴西总统罗塞夫支持者封阻道路抗议弹劾</a>
+</h2>
+<p>巴西总统罗塞夫的支持者在全国各地用焚烧障碍物的方式封阻道路，抗议参议院即将进行的弹劾案投票程序。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_bangladeshi_islamist_leader_hanged" target="bbc-mirror">孟加拉国伊斯兰政党领导人被处以绞刑</a>
 </h2>
 <p>孟加拉国将一名在1971年孟加拉争取脱离巴基斯坦独立战争期间犯罪的伊斯兰领袖处以绞刑。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>英国前首相布莱尔夫人切丽说，在“彭丽媛之前，好象没有哪位领导人的配偶（留下深刻印象）。彭女士有自己的事业，这很象中国女性的代表。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_mtr_murder_excution" target="bbc-mirror">台北捷运随机杀人案凶手被枪决伏法</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_china_transgender_case_verdict" target="bbc-mirror">中国跨性别就业歧视第一案一审被驳回</a>
 </h2>
 <p>中国跨性别就业歧视第一案一审判决揭晓，法庭裁决当事人C先生应得工资之外其余仲裁请求被驳回。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160510_fooc_mexico_neighbours_fences" target="bbc-mirror">记者来鸿：特朗普气势汹汹邻家人忧心忡忡</a>
-</h2>
-<p>特朗普曾经针对邻国墨西哥“大放厥词”，如果他真当了总统？加州移民恐怕都在深思。记者来到美墨边界，看到揪心一幕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

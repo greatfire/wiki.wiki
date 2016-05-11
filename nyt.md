@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160511/c11chinagender/" target="nyt-mirror">中国首例跨性别者就业歧视案原告败诉</a>
+</h2>
+<p>这名跨性别者被慈铭体检以“穿着打扮像同性恋”、“不健康”等理由辞退，后向劳动仲裁委员会提起仲裁。该委员会裁定公司支付试用期工资，但驳回原告道歉并补偿的要求。                    Provided by Mr. C.                    自称因为是跨性别者而受到歧视的C先生拿着一个仲裁委员会的裁决书。该委员会驳回了他获得一个月工资作为赔偿及书面道歉的请求。                     北京——周二，据原告及其律师称，中国西南省份贵州的一个劳动仲裁委员会裁定一名跨性别男性败诉。此案被称为中国首例跨性别就业歧视案。中国官方媒体只透露这位28岁的原告化名...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160510/c10cohen/" target="nyt-mirror">伦敦的穆斯林市长vs美国的特朗普</a>
 </h2>
 <p>当选伦敦市长的萨迪克·汗是穆斯林，他代表了一种融合与多元的世界潮流，这比特朗普所代表的褊狭的种族仇恨和本土主义要强大得多。                Jonathan Brady/Press Association, via Associated Press                当选市长的第一天，萨迪克·汗（中）走向伦敦市政厅。                最近几周最重要的政治事件，并非唐纳德·J·特朗普(Donald J. Trump)一步步成为稳获共和党总统提名的人选，而是萨迪克·汗(Sadiq Khan)当选伦敦市长。他是穆斯林，也是一个伦敦公交司机的孩子。特朗普尚未赢得...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160510/c10chinabrown/" target="nyt-mirror">访谈：50周年纪念之外，被忽略的文革历史</a>
 </h2>
 <p>历史学家杰米里·布朗认为，由于基层缺乏机会对外讲述的机会，一些重要的文革事实被忽略，比如大饥荒后的“四清运动”、工厂“造反派”的命运、大多数普通人的生活等。                Associated Press                1967年2月10日，北京，红卫兵在雪中游行。                                    Jeremy Brown                    杰里米·布朗(Jeremy Brown)                                                            《基层...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160510/c10russia/" target="nyt-mirror">俄罗斯胜利日阅兵，普京缅怀苏联抨击西方</a>
-</h2>
-<p>普京在红场主持阅兵，纪念卫国战争胜利，他用“同志”称呼士兵，缅怀苏联时期，抨击西方国家的“双重标准”。阅兵式上展示了众多武器。普京还手持父亲照片参与游行。                Maxim Shemetov/Reuters                俄罗斯总统弗拉基米尔·V·普京周一在莫斯科的献花圈仪式中，这是俄罗斯胜利日阅兵的一部分。                                    Kirill Kudryavtsev/Agence France-Presse — Getty Images                    本周一，在莫斯科胜利日阅兵式上...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
