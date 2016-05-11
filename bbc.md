@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_baghdad_car_bombs" target="bbc-mirror">巴格达发生汽车炸弹攻击 93人丧生</a>
+</h2>
+<p>伊拉克首都巴格达发生三起汽车炸弹攻击事件，至少93人丧生。伊斯兰国声称三起攻击都是他们策划。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_northern_ireland_security" target="bbc-mirror">英国提高涉北爱恐怖威胁预警水平</a>
 </h2>
 <p>英国政府将和北爱问题有关的恐怖主义威胁预警水平从“适度”上升到“现实”水平。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>英女王与负责习近平去年访英事务的警察指挥官谈话，两人的对话被录像拍下。她们认为中国官员无礼。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160511_fooc_mysterious_woman_inspired_bestselling_novel" target="bbc-mirror">记者来鸿：激励年轻一代直面强权的爱情故事</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_cherie_blaire_peng_interview" target="bbc-mirror">布莱尔夫人：彭丽媛是“中国清新之风”</a>
 </h2>
 <p>英国前首相布莱尔夫人切丽说，在“彭丽媛之前，好象没有哪位领导人的配偶（留下深刻印象）。彭女士有自己的事业，这很象中国女性的代表。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160510_taiwan_mtr_murder_excution" target="bbc-mirror">台北捷运随机杀人案凶手被枪决伏法</a>
-</h2>
-<p>2014年在台湾的台北捷运车厢内持刀随机杀人，造成4死22伤的郑捷，在台北时间周二（10日）晚间被枪决。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
