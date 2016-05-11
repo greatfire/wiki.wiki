@@ -39,7 +39,7 @@
 </h2>
 <p>在民众强烈抗议下，山东省烟台龙口市政府宣布停止受到争议的裕龙岛石化产业基地项目。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_queen_privateconversation" target="bbc-mirror">英国女王私聊曝光抱怨中国官员“粗鲁”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国国防部一份声明指，美国军舰再次驶入南沙岛礁海域后，中方将根据需要加大海空巡逻力度。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_lei_yang_development" target="bbc-mirror">雷洋事件持续发酵 视频拍到雷洋连连呼喊“帮帮忙”</a>
 </h2>
