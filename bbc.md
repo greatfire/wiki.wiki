@@ -63,7 +63,7 @@
 </h2>
 <p>美国宇航局的开普勒望远镜还在“宜居带”内探测到9颗小行星，这意味着它们表面可能有液态水，而水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_cherie_blaire_peng_interview" target="bbc-mirror">布莱尔夫人：彭丽媛是“中国清新之风”</a>
 </h2>
