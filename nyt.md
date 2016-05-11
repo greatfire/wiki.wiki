@@ -32,13 +32,19 @@
 </h2>
 <p>这名跨性别者被慈铭体检以“穿着打扮像同性恋”、“不健康”等理由辞退，后向劳动仲裁委员会提起仲裁。该委员会裁定公司支付试用期工资，但驳回原告道歉并补偿的要求。                    Provided by Mr. C.                    自称因为是跨性别者而受到歧视的C先生拿着一个仲裁委员会的裁决书。该委员会驳回了他获得一个月工资作为赔偿及书面道歉的请求。                     北京——周二，据原告及其律师称，中国西南省份贵州的一个劳动仲裁委员会裁定一名跨性别男性败诉。此案被称为中国首例跨性别就业歧视案。中国官方媒体只透露这位28岁的原告化名...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160510/c10cohen/" target="nyt-mirror">伦敦的穆斯林市长vs美国的特朗普</a>
 </h2>
 <p>当选伦敦市长的萨迪克·汗是穆斯林，他代表了一种融合与多元的世界潮流，这比特朗普所代表的褊狭的种族仇恨和本土主义要强大得多。                Jonathan Brady/Press Association, via Associated Press                当选市长的第一天，萨迪克·汗（中）走向伦敦市政厅。                最近几周最重要的政治事件，并非唐纳德·J·特朗普(Donald J. Trump)一步步成为稳获共和党总统提名的人选，而是萨迪克·汗(Sadiq Khan)当选伦敦市长。他是穆斯林，也是一个伦敦公交司机的孩子。特朗普尚未赢得...</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”传播美式“民主”？（漫画）</a>
+</h2>
+<p>杜特地料将赢得菲律宾大选，他在竞选中表现得极具煽动性和两极化，和特朗普如出一辙。这种“民主”价值观已经开始向世界传播了吗？                                                 周二，在统计完毕逾九成选票后，菲律宾达沃市市长罗德里戈·杜特地(Rodrigo Duterte)已稳操胜券。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160511/c11northkorea/" target="nyt-mirror">前朝鲜军方三号人物李永吉“死而复生”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20151205/c05chinabank/" target="nyt-mirror">亚投行（一）：中国重建世界经济秩序的权杖</a>
 </h2>
 <p>英德等美国盟友不顾华盛顿顾虑向中国靠拢。作为输出经济实力的工具，亚投行把矛头指向布雷顿森林体系，试图改变由来已久的规则。奥巴马政府展开防卫战。                Greg Baker/Agence France-Presse — Getty Images                2014年11月，中国国家主席习近平在美国总统奥巴马和国务卿约翰·克里访华期间讲话。拥有大量财富和资源的中国正在全球经济的谈判桌上同美国较量。                                    Stephane De Sakutin/Agence France-Presse — G...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160510/t10mag-rhodes2/" target="nyt-mirror">白宫笔杆子（二）：与奥巴马心灵融合的人</a>
-</h2>
-<p>很多人相信，除了美国总统本人，本·罗兹是打造美国外交政策的最重要的人。他是如何一步步进入白宫，并令美国的外交政策产生重大转变的？他又是如何与奥巴马心灵融合？                Doug Mills/The New York Times                罗兹在白宫的办公室中。                阅读《白宫笔杆子（一）：用创意写作讲述美国故事》过去七年，本·罗兹(Ben Rhodes)的名字很少出现在关于重大事件的新闻报道里，除非是文章的第九段里引用了一位未透露姓名的高级官员的话。他仿佛是隐形的，因为他并不是一个以自我为中心的人，也因为他对总统忠心耿耿。但是一...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
