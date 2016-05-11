@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_guangxi_shark_row" target="bbc-mirror">广西北海鲸鲨命案震怒网民　两人被拘</a>
+</h2>
+<p>中国广西港口城市一尾受保护鲸鲨怀疑被猎杀事件引起广泛批评，北海警方证实两名当地人被刑拘。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
 </h2>
 <p>中国国台办发言人马晓光周三称，台湾得以参与世卫大会，“是在一个中国原则下作出的特殊安排”。如果“挑战国际社会公认的一中原则，相关安排将难以为继。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_cultural_revolution_personal_experience" target="bbc-mirror">口述历史：一个兵团战士对文革的记忆</a>
 </h2>
 <p>艾华这样一个普通人的文革经历，更能说明那场政治风暴对个人的影响之巨大。50年过去了，文化大革命给她留下了哪些记忆？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
-</h2>
-<p>《金融时报》文章认为在美联储推迟收紧银根减缓了中国资本外流情况下问题仍存，以及关注中国与欧美就市场经济地位的争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
