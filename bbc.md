@@ -57,7 +57,7 @@
 </h2>
 <p>英女王与负责习近平去年访英事务的警察指挥官谈话，两人的对话被录像拍下。她们认为中国官员无礼。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160511_fooc_mysterious_woman_inspired_bestselling_novel" target="bbc-mirror">记者来鸿：激励年轻一代直面强权的爱情故事</a>
 </h2>
