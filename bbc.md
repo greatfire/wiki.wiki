@@ -57,7 +57,7 @@
 </h2>
 <p>50多年前的一本浪漫小说再次走红土耳其，三年高居畅销榜首。作者成为新一代年轻人的偶像：敢于挑战铁腕，不畏因言获罪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160511_press_review_china_officials_rude" target="bbc-mirror">英媒：女王说习近平访英期间中国官员“无礼”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>北京昌平的一名29岁男子雷洋上周六（5月7日）晚上在警方押回审查期间突然死亡，视频及目击者的说法在媒体曝光，雷洋事件在舆论上继续发酵，昌平检察方亦在周三（5月11日）宣布介入事件调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_north_korea_us_barbara_demick" target="bbc-mirror">专访芭芭拉·德米克：朝鲜人爱金正恩多过金正日</a>
 </h2>
