@@ -27,7 +27,7 @@
 </h2>
 <p>美国贸易代表办公室称，中国方面没有正确计算美国鸡肉的生产成本。在证明相关产业造成实质性伤害方面，中国的调查过程不够透明。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_rousseff_supporters_demonstration" target="bbc-mirror">巴西总统罗塞夫支持者封阻道路抗议弹劾</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国宇航局的开普勒望远镜还在“宜居带”内探测到9颗小行星，这意味着它们表面可能有液态水，而水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160510_cherie_blaire_peng_interview" target="bbc-mirror">布莱尔夫人：彭丽媛是“中国清新之风”</a>
 </h2>
