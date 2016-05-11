@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160511/t11mag-rhodes3/" target="nyt-mirror">白宫笔杆子（三）：数字时代如何操纵媒体</a>
+</h2>
+<p>为了兜售伊朗协议，本·罗兹发起的舆论控制战堪称了解白宫如何塑造新闻，如何向国会和公众解释一项外交政策的典范。如何把政策、政治和信息融为一体，思考的同时进行重塑？                Stephen Crowley/The New York Times                罗兹和白宫发言人乔希·欧内斯特(Josh Earnest)，听奥巴马总统在非正式讨论中和记者交谈。                阅读《白宫笔杆子（一）：用创意写作讲述美国故事》       《白宫笔杆子（二）：与奥巴马心灵融合的人》罗兹记得，在白宫西配楼上班的第一天，他心想这地方可真够小的，还发现此前穿着...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”的成功（漫画）</a>
 </h2>
 <p>杜特地料将赢得菲律宾大选，他在竞选中表现得极具煽动性和两极化，和特朗普如出一辙。这种“民主”价值观已经开始向世界传播了吗？                                                 周二，在统计完毕逾九成选票后，菲律宾达沃市市长罗德里戈·杜特地(Rodrigo Duterte)已稳操胜券。相关文章:纽约时报中文网 国际纵览...</p>
@@ -141,12 +147,6 @@
 <p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160510/c10duterte/" target="nyt-mirror">菲律宾也出了个特朗普，大选言论狂傲无忌</a>
-</h2>
-<p>罗德里戈·杜特地被视为菲律宾总统大选中的“特朗普”。他吹嘘自己的性能力，拿强奸案开玩笑，同样对教皇方济各出言不逊。他在对待中国的态度上也十分好战。                Noel Celis/Agence France-Presse — Getty Images                周一，在位于菲律宾南部棉兰老岛上的达沃市，在该国总统大选中领先的罗德里戈·杜特地在一所学校投票。                                    Lam Yik Fei/Getty Images                    周一，马尼拉的菲律宾人走过竞选海报。   ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
