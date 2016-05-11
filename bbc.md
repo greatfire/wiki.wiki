@@ -125,15 +125,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_cultural_revolution_personal_experience" target="bbc-mirror">口述历史：一个兵团战士对文革的记忆</a>
 </h2>
-<p>《金融时报》文章认为在美联储推迟收紧银根减缓了中国资本外流情况下问题仍存，以及关注中国与欧美就市场经济地位的争议。</p>
+<p>艾华这样一个普通人的文革经历，更能说明那场政治风暴对个人的影响之巨大。50年过去了，文化大革命给她留下了哪些记忆？</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160510_vid_cultural_revolution_students" target="bbc-mirror">视频：中英学生谈文革</a>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160510_press" target="bbc-mirror">英媒：中国资本外流压力和市场地位争议</a>
 </h2>
-<p>BBC中文在英国的大学校园，随机询问了几名中国留学生，也同时询问了几位学中国文化和历史的英国学生，看看他们各自对这段历史有着怎样的理解。</p>
+<p>《金融时报》文章认为在美联储推迟收紧银根减缓了中国资本外流情况下问题仍存，以及关注中国与欧美就市场经济地位的争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
