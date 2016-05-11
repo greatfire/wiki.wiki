@@ -104,7 +104,7 @@
 </h2>
 <p>2003年，凯文·库柏得知了行刑日期。他受到24小时监控，拍了最后的照片，做了最后一套衣服。在即将行刑时，一通电话让他活了下来。                                《这是关乎代际的事情》(It is a generational thing)，作者为圣昆丁州立监狱(San Quentin State Prison)死囚凯文·库柏(Kevin cooper)。                                                        乘船从旧金山出发，很快就能抵达历史悠久的恶魔岛。去博物馆商店抢购纪念品之前，游客们可以先体验一把铁窗...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160510/c10obama/" target="nyt-mirror">奥巴马将成首位访问广岛的在任美国总统</a>
 </h2>
