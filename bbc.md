@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_turkey_eu_visa-free_deal" target="bbc-mirror">土耳其对获欧盟免签待遇“失去希望”</a>
+</h2>
+<p>土耳其欧盟事务部长沃尔坎·博兹克尔对BBC表示，他对争取土耳其公民获得欧盟免签待遇的协议“失去希望”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_sichuan_earthquake_anniversary" target="bbc-mirror">特稿：四川地震周年祭 心理援建路漫长</a>
 </h2>
 <p>往返四川多达60次，香港灾后心理辅导协会总干事杜永政提醒称，灾后有三分之一的人有创伤性后遗症（PDST）。而这其中的20%为学生，PDST对学生的影响最大。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>俄国外交部说，美国计划5月12日在罗马尼亚启动欧洲导弹防御屏障违反了一项核武条约。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参议员辩论是否对总统进行弹劾审判</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_rousseff_supporters_demonstration" target="bbc-mirror">巴西总统罗塞夫支持者封阻道路抗议弹劾</a>
 </h2>
 <p>巴西总统罗塞夫的支持者在全国各地用焚烧障碍物的方式封阻道路，抗议参议院即将进行的弹劾案投票程序。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_bangladeshi_islamist_leader_hanged" target="bbc-mirror">孟加拉国伊斯兰政党领导人被处以绞刑</a>
-</h2>
-<p>孟加拉国将一名在1971年孟加拉争取脱离巴基斯坦独立战争期间犯罪的伊斯兰领袖处以绞刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
