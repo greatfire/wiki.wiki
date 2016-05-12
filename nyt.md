@@ -116,7 +116,7 @@
 </h2>
 <p>据估计，朝鲜核弹头已可以打击韩国日本和那里的美军基地。美国的战略耐心受到考验。美国是否应该对朝明确一条红线？一条红线又能否真的阻止朝鲜？                KCNA, via Agence France-Presse — Getty Images                今年4月23日，朝鲜进行的导弹发射试验。这枚导弹看来发射自一艘2000吨的“新浦”级潜艇，但并没有飞出太远。                                    Kcna/Agence France-Presse — Getty Images                    上月，朝鲜...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/cc11cartoons-deathrow/" target="nyt-mirror">高墙内的世界（四）：我没有杀人</a>
 </h2>
