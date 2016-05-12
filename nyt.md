@@ -122,7 +122,7 @@
 </h2>
 <p>桑德斯的坚持推动希拉里在医保等议题上向左翼调整立场。在西弗吉尼亚和印第安纳的失利也说明，希拉里在蓝领白人选民中并不受欢迎，能否扭转这一点是她对抗特朗普的关键。                Max Whittaker/Reuters                周二，佛蒙特州参议员伯尼·桑德斯在加利福尼亚州斯托克顿出席竞选集会。                根据美联社(The Associated Press)的报道，来自佛蒙特州的联邦参议员伯尼·桑德斯(Bernie Sanders)周二赢得西弗吉尼亚州的党内初选，迫使希拉里·克林顿(Hillary Clinton)继续进行花费巨大、分散...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160510/tc10skin/" target="nyt-mirror">给皮肤贴个膜，打败皱纹和眼袋（英文）</a>
 </h2>
