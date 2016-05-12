@@ -17,23 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_eu_turkey_visa_deal" target="bbc-mirror">容克：土耳其若不履行协议 免签计划就告吹</a>
+</h2>
+<p>欧盟委员会主席容克说，如果土耳其不能履行和欧盟达成的协定，土耳其人在欧洲旅行时免签证的计划就会中止。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_china_us_cyber_talk" target="bbc-mirror">中美举行网络安全高级专家组会谈</a>
 </h2>
 <p>自中美去年9月达成《打击网络犯罪及相关事项指导原则》后，双方召开网络国际规则高级别专家组首次会议。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_ana_leiyang_miss_the_points" target="bbc-mirror">观察：雷洋事件 舆论风暴眼中的盲点</a>
+</h2>
+<p>嫖娼中被抓与执法中死亡、当事警方主导话语与规避接受调查、媒体与全民“井喷式”关注。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府将公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府公布了对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_white_paper_q_and_a" target="bbc-mirror">新闻背景：BBC政府白皮书到底是什么？</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>国际奥委会（IOC）重申，将在8月举行的里约奥运不会因为寨卡病毒的威胁而取消、延期或转移主办地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_turkey_eu_visa-free_deal" target="bbc-mirror">土耳其对获欧盟免签待遇“失去希望”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_sichuan_earthquake_anniversary" target="bbc-mirror">特稿：四川地震周年祭 心理援建路漫长</a>
 </h2>
 <p>往返四川多达60次，香港灾后心理辅导协会总干事杜永政提醒称，灾后有三分之一的人有创伤性后遗症（PDST）。而这其中的20%为学生，PDST对学生的影响最大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_us_russia_missile" target="bbc-mirror">俄国指美国启动导弹防御违反核武条约</a>
-</h2>
-<p>俄国外交部说，美国计划5月12日在罗马尼亚启动欧洲导弹防御屏障违反了一项核武条约。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参议员辩论是否对总统进行弹劾审判</a>
-</h2>
-<p>巴西参议院开始辩论总统迪尔玛·罗塞夫（Dilma Rousseff）是否应受全面弹劾审判。只要过半数参议员投票赞成，她就会被自动停职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
