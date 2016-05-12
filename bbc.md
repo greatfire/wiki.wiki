@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_romania_us_missile_defence" target="bbc-mirror">美国将在罗马尼亚启动神盾导弹防御系统</a>
+</h2>
+<p>北约将在罗马尼亚南部的一处基地举行仪式，标志陆基神盾弹道导弹防御系统正式开始运作。俄国说，此举违反了1987年签署的中程导弹条约。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160512_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：重塑中国基层计生干部大军</a>
+</h2>
+<p>一胎化政策最显眼的特征之一曾是无处不在的基层计生干部。放开二胎了，原来开罚单、查超生的人去干什么？兼职“圣诞老人”？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_taiwan_earthquake" target="bbc-mirror">台湾宜兰外海发生里氏5.8级地震破坏轻微</a>
 </h2>
 <p>台湾宜兰以东海域发生里氏5.8级地震，并接连发生余震。当局只接获零散破坏报告，暂时无人伤亡。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>中国知名异见艺术家艾未未周三（5月11日）开始在中东加沙地带采访难民，为一部关于难民危机的纪录片搜集素材。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_us_election_2016_trump_muslim_ban" target="bbc-mirror">美国大选：特朗普禁穆斯林入境美国立场软化</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_queen_privateconversation" target="bbc-mirror">英国女王私聊曝光抱怨中国官员“粗鲁”</a>
 </h2>
 <p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_queen_on_china" target="bbc-mirror">视频：英女王评中国官员“无礼貌”</a>
-</h2>
-<p>英女王与负责习近平去年访英事务的警察指挥官谈话，两人的对话被录像拍下。她们认为中国官员无礼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160511_fooc_mysterious_woman_inspired_bestselling_novel" target="bbc-mirror">记者来鸿：激励年轻一代直面强权的爱情故事</a>
-</h2>
-<p>50多年前的一本浪漫小说再次走红土耳其，三年高居畅销榜首。作者成为新一代年轻人的偶像：敢于挑战铁腕，不畏因言获罪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

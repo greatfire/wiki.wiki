@@ -17,6 +17,102 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ImAm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜男足请“洋教” 挪威主帅走马上任</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）曾是德甲最佳射手的约恩·安德森（Jörn Andersen）将成为新一任朝鲜国家队主教练。这位前著名锋将的家人向挪威媒体NRK证实了这一消息。安德森此前执教奥地利乙级队萨尔茨堡队，并在那里工作到2015年12月。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%AA%E6%9D%A5%E7%9A%84%E4%BD%93%E8%82%B2%E5%A4%A7%E5%9B%BD%E6%9C%9D%E9%B2%9C%E8%BF%8E%E6%88%98%E4%BA%9A%E6%B4%B2%E6%9D%AF/a-18166573" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">未来的“体育大国”朝鲜迎战亚洲杯</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜的亚洲杯目标通常是展现热血与意志，或许再出人意料地赢韩、日一场，回国后宣传一番。然而，随着金正恩对朝鲜体育事业取得全球优异成绩的要求，“光荣的失败”恐怕已经不够。 (01.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E7%BB%BF%E8%8C%B5%E5%9C%BA%E4%B8%8A%E7%9A%84%E9%A6%96%E4%BD%8D%E6%9C%9D%E9%B2%9C%E7%90%83%E5%91%98/a-6112730" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国绿茵场上的首位朝鲜球员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>许多亚洲球员效力德甲联赛已经不是什么新鲜事。但是自七月初开始，德国足球队中首次有朝鲜人踢球，则引起人们的好奇。26岁的朝鲜青年郑大世自本赛季开始以来，一直在德国波鸿队效力。
+(14.10.2010)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/fifa%E8%87%B4%E4%BF%A1%E5%B9%B3%E5%A3%A4%E8%A6%81%E6%B1%82%E6%BE%84%E6%B8%85%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%88%90%E5%91%98%E5%8F%97%E7%BD%9A%E4%BC%A0%E8%A8%80/a-5907955" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">FIFA致信平壤要求澄清国家队成员受罚传言</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近日多家国际媒体报道朝鲜足球队教练和队员因南非世界杯战绩不佳受到惩罚。尽管没有来自朝鲜的任何证实以及独立报道，相关传言仍引起国际足联的重视。FIFA主席布拉特致信平壤政府，要求解释和澄清有关消息。 (13.08.2010)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>据其家人表示，安德森在朝鲜的工作合同为期一年。他本人两周前已经抵达朝鲜。</p>
+<p>
+据称，朝鲜希望聘请一名德国主帅，而安德森虽然原籍挪威，但1993年以来便持有德国护照。现年53岁的他在球员时代曾效力于多家德国俱乐部，其中包括纽伦堡、法兰克福、杜塞尔多夫、汉堡及德累斯顿。1990年，他在法兰克福队表现出色，攻入18球，成为德甲历史上第一位获得最佳射手称号的外籍球员。</p>
+<p>
+<b>执教最大成就：率领美因茨升级</b></p>
+<p>
+2009年，安德森作为教练成功带领美因茨俱乐部升入德甲。但新赛季开始后不久便被"炒鱿鱼"。此后，他还曾辗转执教奥伯豪森、门兴格拉德巴赫、奥芬巴赫及卡尔斯鲁厄。</p>
+<p>
+朝鲜队历史上曾两次进入世界杯决赛圈，分别是在1966年和2010年。目前该队在国际足联积分榜上排名112位。在不久前进行的2018年俄罗斯世界杯亚洲区预选赛中，朝鲜队未能小组出线，没有进入最后的"12强赛"。</p>
+<p>
+安德森在朝鲜将面临相当大的执教压力。媒体报道称，带领朝鲜队参加2010年南非世界杯的主教练金正勳因为战绩不佳，而在赛后被发配到矿场工作，其教练生涯也随之终止。</p>
+<p>
+在2010年世界杯上，朝鲜队与巴西队、葡萄牙队和科特迪瓦队分在一组。首战巴西队，朝鲜队发挥相当出色，最终仅1:2 小负。但是，在第二场比赛中，朝鲜队0：7大败于葡萄牙队，成为该届赛事比分最为悬殊的一场较量。小组赛最后一场0：3输给科特迪瓦后，朝鲜队以三战皆负的成绩被淘汰出局。</p>
+<p>
+<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1ImAF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚“基本确认”两块新残片来自MH370</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）两块残片的发现地点分别为南非莫塞尔湾（Mossel Bay)和毛里求斯的罗格里德斯岛（Rodrigues Island)。澳大利亚运输安全局的实验室对此进行了分析研究。专家认为，在南非找到的残片是一个飞机发动机整流罩，是劳斯莱斯引擎模板的一部分，与马航所使用的模板一致。在毛里求斯发现的残片是飞机主机舱"办公桌"的装饰压板，与R1机舱门连接。这样的压板，除马航外没有其它波音777的客户在使用。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19251387/18692918" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18692918_404,00.jpg" alt=" La Reunion Fund wrackteil Flug MH370" title="法属留尼汪岛上发现的疑似马航MH370机翼残片"></a>
+<p>法属留尼汪岛上发现的疑似马航MH370机翼残片</p>
+</div> <p>
+去年7月，与毛里求斯相邻的法属留尼汪岛(La Réunion)上首次发现一块疑似马航MH370机翼残片。该残片后被认定为襟副翼。去年12月和今年2月，莫桑比克相距220公里的两处地方分别发现一块飞机残片。澳大利亚运输安全局今年三月表示，这两块残片"基本确认"来自失踪的MH370航班飞机。其中一块残片上有"No Step"字样，是波音777飞机的稳定板，和马航使用的一致。另一块残片上有一个数字，是波音777飞机右机翼的襟翼滑轨。</p>
+<p>
+<b>已搜索10.5万平方公里水域</b></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19251387/19251249" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19251249_404,00.jpg" alt="Australien Experten fast sicher über MH370-Trümmerteile" title="莫桑比亚海岸发现的飞机残片"></a>
+<p>莫桑比亚海岸发现的飞机残片</p>
+</div> 
+<p>
+澳大利亚领导着在南印度洋搜索马航MH370的行动，迄今已搜寻了10.5万平方公里的海域。澳大利亚、马来西亚和中国表示，如果完成了对先前确定的12万平方公里区域的搜索而毫无发现，那么可能会放弃继续搜索。</p>
+<p>
+在位于基尔的德国国家海洋地球科学研究中心/基尔海姆霍兹海洋研究中心近日发表新报告，认为马航MH370飞机的坠毁地点位于印度洋上现搜索区以北。该报告已呈交澳大利亚搜索协调处。</p>
+<p>
+马航MH370航班波音777型飞机2014年3月8日失踪，机上载有239人，其中大多数是中国人。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Im8V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中就网络空间国际规则召开专家会议</a>
 </h2>
 <p>
@@ -601,103 +697,6 @@ rechts
 "兰格表示，欧盟应该更快落实对中国廉价钢铁的反倾销措施。……如果中国不遵守规则，那么欧盟必须否定中国的市场经济地位。他说，欧盟28国必须认识到，没有其他办法可以解决这个争端，'目前存在着发生贸易战的风险'。"</p>
 <p>
 <i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Il8S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟议会对中国经济市场地位集体说不</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在周二的欧盟议会辩论会上，所有重要党团的代表均对承认中国的市场经济地位发出警告。在他们看来，一旦承认了中国为经济市场地位，打击来自中国的倾销产品的难度将随之加大，基民盟欧盟议会议员加斯帕里（Daniel Caspary）在发言中表示，仅在钢铁领域就有数十万个就业岗位受到威胁。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%BB%89%E4%BB%B7%E9%92%A2%E9%93%81%E5%AE%9E%E6%96%BD%E6%83%A9%E7%BD%9A%E6%80%A7%E5%85%B3%E7%A8%8E/a-19209988" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚对中国廉价钢铁实施惩罚性关税</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为保护本国钢铁工业，澳大利亚对来自中国的一些钢铁产品实行惩罚性关税。据澳大利亚政府周六公布的消息，惩罚性关税的税额因公司和产品而异，最高可达到57%。 (23.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%B7%A5%E4%BA%BA%E6%80%A5%E4%BA%86-%E4%B8%8D%E6%BB%A1%E4%B8%AD%E5%9B%BD%E9%92%A2%E9%93%81%E5%80%BE%E9%94%80/a-19049084" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲工人“急了”！ 不满中国钢铁倾销</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数以千计的欧洲钢铁业工人看到了行业面临的经营困境，周一（2月15日）在布鲁塞尔街头举行集会游行，抗议中国廉价的钢铁产品如洪水般倾销到欧洲市场。 (15.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%89%BF%E8%AE%A4%E4%B8%AD%E5%9B%BD%E5%AE%8C%E5%85%A8%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B8%8D%E4%BC%9A%E9%80%A0%E6%88%90%E5%A4%A7%E9%87%8F%E5%A4%B1%E4%B8%9A/a-19013093" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">承认中国完全市场经济地位不会造成大量失业</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟委员会周五公布的一份文件指出，承认中国完全市场经济地位不会像批评人士担忧的那样造成大量人员失业。 (30.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%99%E4%BA%88%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E6%AC%A7%E7%9B%9F%E5%B1%95%E5%BC%80%E8%BE%A9%E8%AE%BA/a-18970885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">给予中国市场经济地位？欧盟展开辩论</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟将就今年12月是否给予中国市场经济地位开启辩论。欧盟的难题是：一方面要防止中国采取贸易报复行动，另一方面还要保护重要工业不受倾销产品的损害。 (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-欧盟议会社民党党团主席皮特拉（Gianni Pittella）也强调，"中国不是市场经济"，他说，来自中国的进口产品构成不正当的竞争，危害整个欧洲工业以及数百万的就业位置。</p>
-<p>
-数名议员在发言中谴责28个成员国组成的欧盟理事会缺乏行动能力。欧盟旨在更新贸易保护机制的改革计划已有两年的历史，但至今相关的讨论均受到理事会的阻挠。德国社民党籍的欧盟议员朗格（Bernd Lange）说，"我们需要一把打击滥用竞争机制的利剑。"</p>
-<p>
-以英国为代表的国家反对推行更为有效的反倾销机制，法国绿党籍议员亚德（Yannick Jadot）认为，这是因为他们"害怕中国"。欧盟委员会负责食品安全的委员安德柳卡提斯（ Povilas Andriukaitis）也对理事会提出批评，"理事会在保护贸易机制方面未能达成一致，反映了他们的无能。"他说，面对中国钢铁工业等的产能过剩，欧盟必须拿出"更为有效的武器"。</p>
-<p>
-本周五欧盟外长举行会晤，届时贸易保护机制也将是会议的议题。</p>
-<p>
-位于斯特拉斯堡的欧盟议会就中国市场经济地位展开辩论的同时，会场外聚集了德国萨尔州钢铁业的数百名工人，他们示威抗议欧盟的不作为。五金工会散发的传单上写着，来自中国的倾销产品让欧盟33万个就业位置受损。工会认为，中国钢铁产品在欧盟市场上出售的价格之低，到了不合情理的程度，中国的倾销致使欧盟的钢铁价格下降了28%。</p>
-<p>
-<strong>欧盟必须在年前做出决定</strong></p>
-<p>
-按照欧盟官方迄今的评估，中国还不是市场经济国家，欧盟因此可以向中国征收更高的关税，比如对钢铁产品。中国自己却认为在加入世贸15年之后，获得市场经济地位应是不言而喻的事情。</p>
-<p>
-相关的法律基础是中国在2001年加入世贸时达成的所谓"过渡规定"。中国入世条约第15条规定同意中国最晚在入世15年后，贸易政策方面得到市场经济国家待遇。这个日子应该是2016年12月11日。但美国和欧盟对15条的理解不是这样，他们说，15条只是可能，不是开启市场经济的自动机制。</p>
-<p>
-目前，美国、欧盟、加拿大等国反对中国的市场经济地位，但澳大利亚已同意，欧盟也必须在12月前做出决定。巴西、阿根廷政治上已同意，法律层面还没有执行。中国也是世贸组织反倾销最主要的对象国：2014年世贸受理了63宗针对中国的反倾销案，针对韩国有18宗，针对欧盟有8宗。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Il83?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马将成为首个访问广岛的美国总统</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）白宫方面周二（5月10日）对外公布消息称，届时奥巴马将同日本首相安倍晋三一起对广岛进行"历史性访问"。白宫方面表示，奥巴马访问广岛的目的是以此强调他在创造一个和平安全的无核世界方面不断做出的努力。</p>
-<p>
-1945年8月，美军先后向日本广岛和长崎两个城市投掷了原子弹，迫使军国主义日本宣布投降。</p>
-<p>
-日本财经媒体日经新闻在今年4月底就曾报道，美国总统奥巴马将在出席完G7峰会之后访问广岛。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19247407/19177800" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19177800_401,00.jpg" alt="Japan G7-Minister besuchen Atombomben-Mahnmal in Hiroshima Kerry" title="今年4月，美国国务卿克里作为美国有史以来首位国务卿参观了广岛和平纪念公园并向原子弹爆炸慰灵碑献花"></a>
-<p>今年4月，美国国务卿克里作为美国有史以来首位国务卿参观了广岛和平纪念公园并向"原子弹爆炸慰灵碑"献花</p>
-</div> <p>
-日经新闻在报道中援引美国政府一位不具名人士的消息称，华盛顿政府正在和东京方面筹措，安排奥巴马的访问在5月27日进行。七国峰会将于5月26日和27日两天在日本伊势志摩举行。</p>
-<p>
-今年4月，美国国务卿克里作为美国有史以来首位国务卿参观了广岛和平纪念公园并向"原子弹爆炸慰灵碑"献花。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
