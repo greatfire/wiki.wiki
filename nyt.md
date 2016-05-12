@@ -116,7 +116,7 @@
 </h2>
 <p>李永吉曾任朝鲜军方总参谋长，今年2月韩国官员称他因腐败指控被处决；但在朝鲜党代会后发布的最新官员任命中重新露面。由于信息不透明，朝鲜官员经常神秘消失后再出现。                Korean Central News Agency, via Agence France-Presse — Getty Images                2015年10月，朝鲜领导人金正恩（右）和参加阅兵的士兵。                韩国首尔——当朝鲜官方新闻媒体周二刊登新近当选高级职位的官员名单时，至少有一个名字令外界感到意外：知名将领李永吉(Ri Yong-gil)。 今年二月，韩...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160511/t11xp-cho/" target="nyt-mirror">如果美国队长和007都有一张亚裔的脸</a>
 </h2>
