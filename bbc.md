@@ -39,7 +39,7 @@
 </h2>
 <p>伊拉克首都巴格达发生三起汽车炸弹攻击事件，至少93人丧生。伊斯兰国声称三起攻击都是他们策划。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_northern_ireland_security" target="bbc-mirror">英国提高涉北爱恐怖威胁预警水平</a>
 </h2>
