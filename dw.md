@@ -440,7 +440,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImP0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲议会：中国不是市场经济国家</a>
 </h2>
@@ -562,7 +562,7 @@ $('.share_whatsapp').show();
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImAw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">用轮椅表达抗议</a>
 </h2>
@@ -595,7 +595,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImEf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其不妥协 欧洲议会不让步</a>
 </h2>
