@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12unbuttoned/" target="nyt-mirror">特朗普的领带和政治着装新潮流</a>
+</h2>
+<p>这是一个政客纷纷丢掉领带，解开领扣的时代。特朗普却偏偏反潮流而动。他刻意把自己打扮成一个老派的样子，成为政界着装新规则中的一个例外。                Mandel Ngan/Agence France-Presse — Getty Images                他们都没打领带，左起：小约瑟夫·R·拜登副总统、驻华大使马克斯·鲍卡斯、奥巴马总统、国务卿约翰·克里和财政部长雅各布·J·卢在与中国国家主席习近平共进晚餐之后。                                    Chris Jackson/Getty Images             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/tc12cats/" target="nyt-mirror">比利时小镇的“抛猫节”（英文）</a>
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160511/c11northkorea/" target="nyt-mirror">前朝鲜军方三号人物李永吉“死而复生”</a>
 </h2>
 <p>李永吉曾任朝鲜军方总参谋长，今年2月韩国官员称他因腐败指控被处决；但在朝鲜党代会后发布的最新官员任命中重新露面。由于信息不透明，朝鲜官员经常神秘消失后再出现。                Korean Central News Agency, via Agence France-Presse — Getty Images                2015年10月，朝鲜领导人金正恩（右）和参加阅兵的士兵。                韩国首尔——当朝鲜官方新闻媒体周二刊登新近当选高级职位的官员名单时，至少有一个名字令外界感到意外：知名将领李永吉(Ri Yong-gil)。 今年二月，韩...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160511/t11xp-cho/" target="nyt-mirror">如果美国队长和007都有一张亚裔的脸</a>
-</h2>
-<p>为什么好莱坞的传统男主角很少由亚裔扮演？为了挑战电影选角中的种族歧视，一个网络项目将韩裔演员约翰·赵的脸PS在各个大片的海报上，高调呼吁娱乐圈增进多元化。                Mario Anzuoni/Reuters                一个新的社交媒体项目设想让约翰·赵饰演传统上由白人男性把持的主角形象。                詹姆斯·邦德(James Bond)。一名宇航员。一名特勤局特工。最近这些大投资电影中的角色，都是由好莱坞最著名的演员出演的，而一个新的社交媒体项目提出了一个问题：为什么好莱坞的传统主角没有让更多的亚裔来扮演？ 这个项目名为“#Starr...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
