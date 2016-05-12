@@ -105,7 +105,7 @@
 </h2>
 <p>一胎化政策最显眼的特征之一曾是无处不在的基层计生干部。放开二胎了，原来开罚单、查超生的人去干什么？兼职“圣诞老人”？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_taiwan_earthquake" target="bbc-mirror">台湾宜兰外海发生里氏5.8级地震破坏轻微</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>马来西亚和澳大利亚官员表示，在毛里求斯和南非海滩上发现的两块飞机残片可以“基本确认”来自MH370。被发现并确认来自MH370的残片增加至五块。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_sichuan_8_earthquake_anniversary" target="bbc-mirror">视频：香港团体谈地震灾后心理援建</a>
 </h2>
