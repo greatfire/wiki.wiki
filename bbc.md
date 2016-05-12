@@ -21,7 +21,7 @@
 </h2>
 <p>由于投资者对苹果电脑公司iPhone销售下滑感到担忧，苹果公司股票两年来首次跌破90美元。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_trump_ryan_us_election" target="bbc-mirror">特朗普同国会众议长会面后说致力党内团结</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>自中美去年9月达成《打击网络犯罪及相关事项指导原则》后，双方召开网络国际规则高级别专家组首次会议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_ana_leiyang_miss_the_points" target="bbc-mirror">观察：雷洋事件 舆论风暴眼中的盲点</a>
 </h2>
