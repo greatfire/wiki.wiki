@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_rousseff_brazil_impeachment" target="bbc-mirror">巴西总统弹劾：罗塞夫指弹劾是“政变”</a>
+</h2>
+<p>巴西总统罗塞夫指责对她的弹劾是一场“政变”和“小题大做”，她否认她犯下任何罪行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_hangout_wei_zexi" target="bbc-mirror">视频讨论：魏则西事件能否推动行业改变？</a>
 </h2>
 <p>BBC中文网记者觅云与嘉宾探讨“魏则西事件”对中国的网上搜索、医疗信息真伪、医疗广告等各方面的影响。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160512_europe_china_mes" target="bbc-mirror">欧洲议会压倒票数反对承认中国市场经济地位</a>
 </h2>
 <p>欧洲议会以压倒性数票通过决议，拒绝承认中国市场经济地位，指中国过度生产及削价出口，为欧盟带来严重的社会、经济及环境后果。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_cult_rev_cartoon" target="bbc-mirror">漫画视频：我在文革岁月里的一天</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府公布了对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_white_paper_q_and_a" target="bbc-mirror">新闻背景：BBC政府白皮书到底是什么？</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>《金融时报》说，美国总统奥巴马本亚洲之行将面临贸易和海上纠纷等难题。《每日电讯报》说，英国女王有关中国官员“无礼”讲话曝光，都是她那把雨伞惹的祸。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_romania_us_missile_defence" target="bbc-mirror">美国将在罗马尼亚启动神盾导弹防御系统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">伦敦反腐峰会 英首相宣布房地产反腐措施</a>
 </h2>
 <p>主持国际反腐败峰会的英国首相卡梅伦宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_mh370_debris" target="bbc-mirror">马航失踪客机MH370第四第五块残片“基本确认”</a>
-</h2>
-<p>马来西亚和澳大利亚官员表示，在毛里求斯和南非海滩上发现的两块飞机残片可以“基本确认”来自MH370。被发现并确认来自MH370的残片增加至五块。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
