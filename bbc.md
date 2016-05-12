@@ -95,6 +95,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参院通过弹劾报告 总统罗塞夫被停职</a>
+</h2>
+<p>巴西参议院投票通过弹劾报告，总统罗塞夫立刻停职180天。参院经过全国电视直播的通宵辩论，55人投赞成票，22人投反对票。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_baghdad_car_bombs" target="bbc-mirror">巴格达发生汽车炸弹攻击 93人丧生</a>
 </h2>
 <p>伊拉克首都巴格达发生三起汽车炸弹攻击事件，至少93人丧生。伊斯兰国声称三起攻击都是他们策划。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_px_protest" target="bbc-mirror">民众抗议下 山东龙口政府停止化工项目</a>
 </h2>
 <p>在民众强烈抗议下，山东省烟台龙口市政府宣布停止受到争议的裕龙岛石化产业基地项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_queen_privateconversation" target="bbc-mirror">英国女王私聊曝光抱怨中国官员“粗鲁”</a>
-</h2>
-<p>英国女王的一次私下聊天被录像曝光，其中提到中国国家主席习近平去年访英期间中国官员表现“非常粗鲁”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

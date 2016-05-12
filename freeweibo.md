@@ -18,7 +18,7 @@
 </h2>
 <p>同问?#听海观潮#<br><br>RE: 【新京报发问：雷洋之死，声誉和人命哪个更重要？】有些媒体不断地强调“打飞机”就是在误导公众。打或者没打飞机，在雷洋被强制“约束”后他都不应该就此死去！有一位网友说得好：“我认为一个戴套打飞机的蠢货是考不上中国人民大学的……”顺便问一句，在北京当空姐不需要选拔吗？<br><img src="http://ww3.sinaimg.cn/large/562f4083gw1f3rv0vxtobj20j60a1dgm.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3974340703302717" target="freeweibo-mirror">//@新起点NS:删了吧，不要相信这个一切以领导的口语为准，…</a>
 </h2>
@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 你们这些人捕风捉影，一派胡言。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3974321380667963" target="freeweibo-mirror">SPAM //@蒋子刚与发明://@睿创新能源: //@凌通…</a>
 </h2>
