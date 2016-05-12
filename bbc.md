@@ -63,13 +63,13 @@
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府公布了对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_white_paper_q_and_a" target="bbc-mirror">新闻背景：BBC政府白皮书到底是什么？</a>
 </h2>
