@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160512_press_review_obama_hiroshima" target="bbc-mirror">英媒：奥巴马访日“人在广岛眼望中国”</a>
+</h2>
+<p>《金融时报》说，美国总统奥巴马本亚洲之行将面临贸易和海上纠纷等难题。《每日电讯报》说，英国女王有关中国官员“无礼”讲话曝光，都是她那把雨伞惹的祸。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_romania_us_missile_defence" target="bbc-mirror">美国将在罗马尼亚启动神盾导弹防御系统</a>
 </h2>
 <p>北约将在罗马尼亚南部的一处基地举行仪式，标志陆基神盾弹道导弹防御系统正式开始运作。俄国说，此举违反了1987年签署的中程导弹条约。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160512_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：重塑中国基层计生干部大军</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>国际奥委会（IOC）重申，将在8月举行的里约奥运不会因为寨卡病毒的威胁而取消、延期或转移主办地。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_turkey_eu_visa-free_deal" target="bbc-mirror">土耳其对获欧盟免签待遇“失去希望”</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>往返四川多达60次，香港灾后心理辅导协会总干事杜永政提醒称，灾后有三分之一的人有创伤性后遗症（PDST）。而这其中的20%为学生，PDST对学生的影响最大。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_us_russia_missile" target="bbc-mirror">俄国指美国启动导弹防御违反核武条约</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_cultural_revolution_explainer" target="bbc-mirror">视频：毛泽东发动文革来龙去脉</a>
 </h2>
 <p>中共领导人毛泽东发动“无产阶级文化大革命”，掀起了一场持续10年的疯狂政治运动。50年过去了，我们一起来回顾这段历史。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_px_protest" target="bbc-mirror">民众抗议下 山东龙口政府停止化工项目</a>
-</h2>
-<p>在民众强烈抗议下，山东省烟台龙口市政府宣布停止受到争议的裕龙岛石化产业基地项目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
