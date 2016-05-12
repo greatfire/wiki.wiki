@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_cult_rev_cartoon" target="bbc-mirror">漫画视频：我在文革岁月里的一天</a>
+</h2>
+<p>BBC中文网向您展示一个普通年轻人在文革岁月中的普通一天。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160512_taiwanletter_frogman_armedforces" target="bbc-mirror">台湾来鸿：好男不当兵、好铁不打钉？</a>
+</h2>
+<p>一位台湾立法委员质询国防部“蛙人训练太痛苦”的发言，再次引起了台湾有关服兵役的问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_corruption_zhang_kunsheng" target="bbc-mirror">中国外交部原部长助理张昆生严重违纪被双开</a>
 </h2>
 <p>中共中纪委指立案调查后发现，张昆生利用职务上的便利，为他人谋取利益并收受财物，涉嫌受贿，严重违反政治纪律和规矩，对抗组织审查。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>关于英国广播公司BBC未来发展的大政方针的《白皮书》，将确立BBC安身立命的新的“皇家宪章”内容，其重要性不容忽视。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_moranbong" target="bbc-mirror">视频：朝鲜的流行抗体——牡丹峰乐团</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>台湾宜兰以东海域发生里氏5.8级地震，并接连发生余震。当局只接获零散破坏报告，暂时无人伤亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">英国首相将宣布地产业“反腐”措施</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国知名异见艺术家艾未未周三（5月11日）开始在中东加沙地带采访难民，为一部关于难民危机的纪录片搜集素材。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_us_election_2016_trump_muslim_ban" target="bbc-mirror">美国大选：特朗普禁穆斯林入境美国立场软化</a>
-</h2>
-<p>美国共和党总统竞选人特朗普有关临时禁止穆斯林入境美国的立场似乎出现软化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_ioc_olympics_zika" target="bbc-mirror">国际奥委会：寨卡疫情不会影响里约奥运进程</a>
-</h2>
-<p>国际奥委会（IOC）重申，将在8月举行的里约奥运不会因为寨卡病毒的威胁而取消、延期或转移主办地。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
