@@ -17,6 +17,206 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1In4J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">申根区多国延长边检时效</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国向欧盟提交延长德奥边境管制的申请获得了批准。欧盟部长理事会（EU-Ministerrat）在布鲁塞尔表决通过。同时，该理事会也通过了奥地利、法国、比利时、丹麦和瑞典提交的延长边管申请。</p>
+<p>
+依照新的规定，奥地利可延长在匈牙利和斯洛文尼亚的边境检查。丹麦的边检措施主要涉及通往德国的渡轮和陆地边境。瑞典可以继续在南部和西部的港口以及接连欧洲大陆的厄勒海峡大桥进行边检。挪威也可以继续在港口以及通往丹麦、德国和瑞典的渡轮进行边检。</p>
+<p>
+在原本不设边检的申根区域之内实施这项暂时措施的背景是，希腊对欧盟外部边界监管不力，数月以来，不断有大量难民借机涌入欧盟境内。去年9月13日，德国鉴于难民危机启动了临时边检，这是采取该措施的首个申根国家。根据欧盟的有关规定，这样的临时边检最多只能实行至本周五（5月13日）。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18722361">
+<div class="mediaItem" data-media-id="18722361">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150918_001_suche_01v_sd"><input type="hidden" name="file_duration" value="127"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="冒险穿越边境"><input type="hidden" name="media_id" value="18722361"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi150918_001_suche_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:07</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>冒险穿越边境</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/32487/18722361">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GYXZ%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83+http%3A%2F%2Fdw.com%2Fp%2F1GYXZ%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Weibo-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Renren-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Digg-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1GYXZ</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>冒险穿越边境</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>申根边境协定中规定， 如果申根区域因为"外部边界出现严重缺漏"受到威胁，可以采取暂时的边境管控，延长这一措施的期限至最多两年。</p>
+<p>
+希腊和斯洛文尼亚已表示了对延长边界措施的反对。雅典政府在一份声明中明确地表示，希腊认为边境管控存在严重缺陷的指控理由不足。斯洛文尼亚强调，该国通向奥地利的边境并无危险，因为在双方边界实行边检是不恰当的举措。作为让步，尤其是对这两个欧盟国家的妥协，欧盟作出决定，牵涉到实施边检规定的国家将会提前接到通知。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1In4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄冬奥会运动员再遭服用禁药指责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《纽约时报》的报道中引述了莫斯科反兴奋剂办公室前负责人罗德申科夫（Gregori Rodtschenkow）透露的信息。罗德申科夫说，数十名参加冬奥会的俄罗斯运动员服用过兴奋剂。运动员接受兴奋剂检测的尿样被掉过包。他还说，俄罗斯运动服用的兴奋剂是三种兴奋剂的混合剂。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%93%E5%9D%9B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB-%E8%8E%8E%E6%8B%89%E6%B3%A2%E5%A8%83%E4%B9%9F%E6%9C%AA%E8%83%BD%E5%B9%B8%E5%85%8D/a-19100447" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免 </h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%9C%BA%E6%9E%84%E5%86%BB%E7%BB%93%E4%BF%84%E7%BD%97%E6%96%AF%E4%BC%9A%E5%91%98%E8%B5%84%E6%A0%BC/a-18862227" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界反兴奋剂机构冻结俄罗斯会员资格</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国电视一台的一部电视纪录片揭露震惊世界的兴奋剂丑闻，现在世界反兴奋剂机构对俄罗斯做出严厉处罚。而另一个受到指责的国家肯尼亚暂时“躲过一劫”。其它一些国家的反兴奋剂机构也受到指责。
+(19.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E9%81%AD%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E4%B8%A5%E5%8E%89%E5%88%B6%E8%A3%81%E5%85%A8%E9%9D%A2%E7%A6%81%E8%B5%9B/a-18849925" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯遭国际田联严厉制裁全面禁赛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因涉嫌“系统性”使用兴奋剂的俄罗斯田协被国际田联暂时取消会员资格并禁止其运动员参加国际赛事，包括2016年里约热内卢奥运会。
+(14.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%8B%E4%BB%A4%E8%B0%83%E6%9F%A5%E5%85%B4%E5%A5%8B%E5%89%82%E6%8C%87%E6%8E%A7-%E4%BF%84%E9%80%89%E6%89%8B%E5%89%8D%E9%80%94%E9%9A%BE%E5%8D%9C/a-18845412" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京下令调查兴奋剂指控 俄选手前途难卜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄总统普京下令展开兴奋剂调查。世界反兴奋剂机构独立调查小组本周早些时候发布的报告指出，俄罗斯运动员在赛事中系统性服用兴奋剂，且受到国家支持。事件曝光后，俄选手或面临禁赛，国际田联周五将开会就此进行讨论。 (12.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E8%BF%90%E5%8A%A8%E5%91%98%E9%9D%A2%E4%B8%B4%E5%85%A8%E7%90%83%E7%A6%81%E8%B5%9B%E5%8F%AF%E8%83%BD/a-18837544" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯田径运动员面临全球禁赛可能</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界反兴奋剂机构（WADA）建议国际田径联和会对俄罗斯运动员进行全球禁赛，并对5人进行终生禁赛。 (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+报道中还提到至少3名运动员的名字，其中包括Alexander Subkow（有舵雪橇双料冠军）、Alexander Legkow（越野滑雪冠军）和Alexander Tretjakow（俯式冰橇冠军）。另外俄罗斯女子冰球队全部都服用过兴奋剂。</p>
+<p>
+俄罗斯体育部长穆特科(Witali Mutko)驳斥了这些指责。他在接受塔斯社采访时称："俄罗斯体育又一次遭到指责，好像外国媒体手里拿着接力棒一样。他们都是一伙的。"</p>
+<p>
+穆特科说："这些报道都只是观点，而不是事实。"</p>
+<p>
+几天前，美国CBS电视台就曾报道称，索契冬奥会至少4名俄罗斯冠军服用过类固醇类的禁药。而且俄罗斯检测兴奋剂办公室遮掩了事实真相。报道中还称，此后将公布俄罗斯所有服用过兴奋剂的运动员的名单。 </p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ImT0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府呼吁中国允许人权委员会主席访华</a>
 </h2>
 <p>
@@ -334,7 +534,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未前往加沙拍摄难民纪录片</a>
 </h2>
@@ -473,7 +673,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImAm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜男足请“洋教” 挪威主帅走马上任</a>
 </h2>
@@ -797,82 +997,6 @@ rechts
 自2013年8月8日被押的郭飞雄曾于当年1月组织声援 《南方周末》的街头运动。2015年11月27日，郭飞雄被广州天河区法院裁定"聚众扰乱公共场所秩序"、"寻衅滋事"两罪并罚，获刑6年。</p>
 <p>
 声明最后写道，连续多名维权人士遭到关押，以及对待许多活动分子时不遵守法制原则的做法，皆对中国的国际形象有所损伤。考夫勒表示："我对中国不允许境外人士旁听庭审表示遗憾。我希望2016年4月的判决能在公平的上诉程序中再次被彻底检视。"<br></p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IldG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：2/3德国人不希望默克尔连任</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这份问讯调查是Insa研究所受《西塞罗》（Cicero）杂志委托，在今年5月4日至9日间进行的。受访人数为2014，全部有选举权。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E5%B7%A6%E5%8F%B3%E5%BE%B7%E4%B8%89%E5%B7%9E%E9%80%89%E4%B8%BE/a-19114733" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民政策左右德三州选举</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国三个联邦州议会选举结果显示：民粹色彩浓厚的德国选项党（AfD）将进入三州议会；绿党在巴登—符腾堡获胜；社民党在莱茵来—普法尔州巩固地盘；基民盟在三州均失去大量选票；迄今的联合政府都遭选民遗弃。
-(14.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8D%E6%94%B9%E5%88%9D%E8%A1%B7/a-19081790" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔"不改初衷"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲深处难民危机、国内不安情绪弥漫之际，联邦德国总理默克尔再度声明，无意改变不对政治避难申请者数量设定上限的立场，并呼吁欧盟表现出团结精神，恳请国民拿出“耐心”。
-(29.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%AD%E9%97%B4%E6%B4%BE%E5%9C%A8%E5%90%91%E5%8F%B3%E8%BD%AC/a-18957577" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国中间派在向右转</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年德国发生600多起针对难民营的袭击案件。AfD和Pegida的兴起标志着，外国人在德国感受到的不只是热情好客，同时这个国家的仇外情绪也在增加。 (04.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-根据结果，64%的被调查者不同意默克尔第四次当选德国总理，将近三分之二。拒绝默克尔的比例在德国东部和西部几乎没有差别（西部为63.8%，东部为64.8%）。 </p>
-<p>
-但就联邦州而言，调查显示图林根州和萨克森州反对呼声最高，分别达到79%和76%。按年龄分，45岁至54岁的公民中，70%的人反对默克尔再次当选总理。</p>
-<p>
-支持默克尔连任比例最高的州是不来梅和石荷州，支持率为55%。</p>
-<p>
-《西塞罗》报道称，收入越低、教育程度越低，默克尔得到认可的比例也就越低。</p>
-<p>
-拒绝默克尔态度最坚决的人群是德国选项党以及左翼党的选民，前者约96%、后者近88%的人反对默克尔连任。</p>
-<p>
-《西塞罗》还写道，默克尔支持率的降低同目前人们对大联合政府的拒绝态度一脉相承。同一个民意调查研究所接受《图片报》委托做出的最新民调显示，如果本周日举行联邦议会大选的话，执政的基民盟、基社盟和社民党能够得到的选票刚刚过半，其中联盟党的支持率为30.5%，社民党为19.5%。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ilac?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国拒绝德国议员布朗德前往中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）米夏埃尔·布朗德是德国联邦议院人权委员会负责人。据报道，布朗德原计划今年5月底和联邦议院代表团一起访问中国并前往西藏，了解当地的人权状况。但上周，中国政府对布朗德的中国之行表示拒绝。</p>
-<p>
-布朗德在接受德国《图片报》采访时表示，中国驻德国大使曾多次向其施压，比如要求他拒绝参加"德国西藏倡议"在法兰克福举办的活动。数周前，中国驻德大使委派的一名外交官拜访了他，企图对其进行"威慑"。布朗德说，在这之后，他应邀与中国驻德大使在大使官邸进行单独会面。会面中，大使对布朗德在其网页上的文章表达了具体的修改愿望，还要求他从网页上删除有关西藏等话题的文章。对此，布朗德表示拒绝。</p>
-<p>
-布朗德说，上周，他得到了被拒前往中国的消息。德国联邦议院人权委员会虽然继续受到中方邀请，但却不包括作为该委员会负责人的布朗德。布朗德对《图片报》表示，"作为人权人士，我几乎对那些来自践踏人权国家的大使指鹿为马见惯不怪，但是，一个友邦的大使试图对一位民选德国议员的工作日程和发表的文章施压是绝对不可接受的。"布朗德要求德国外交部作出"明确反应"。</p>
-<p>
-国际西藏运动负责人凯·米勒（Kai Müller)对此表示，中国大使馆试图威胁恐吓表明了北京的策略，即系统遏制对西藏令人担忧的人权状况提出批评的声音。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
