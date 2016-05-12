@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160512/c12philippines/" target="nyt-mirror">“菲律宾特朗普”的中国策略：先示威再示好</a>
+</h2>
+<p>杜特地赢得总统选举几成定局。他曾就南海问题屡放狂言，但也寻求中国援建铁路，称愿意为此对南海“闭嘴”。分析称他可能将南海仲裁作为与中国谈判的筹码。                Mohd Rasfan/Agence France-Presse — Getty Images                上周六，罗德里戈·杜特地的支持者在马尼拉的一个竞选集会上。选票统计工作周三仍在进行，但杜特地已经远远领先于所有竞争对手。                 马尼拉——罗德里戈·杜特地(Rodrigo Duterte)成为菲律宾下一任总统基本已成定局，他暗示，自己将通过强调菲中之间的经济联系，尝试以一...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/tc12cats/" target="nyt-mirror">比利时小镇的“抛猫节”（英文）</a>
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>美国驻华记者罗伯·施密茨的新书《长乐路》聚焦作者居住的那条上海街道上的普通人。在他看来，中国的变迁如同巨流，抗拒者将被淹没，而彻底顺从，又会被冲走。                Rob Schmitz                陈凯是罗伯·施密茨在新书《长乐路》中描写的普通人之一。                                    Julian de Hauteclocque Howe                    罗伯·施密茨                                        Crown                      ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160511/c11chinagender/" target="nyt-mirror">中国首例跨性别者就业歧视案原告败诉</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160510/c10obama/" target="nyt-mirror">奥巴马将成首位访问广岛的在任美国总统</a>
-</h2>
-<p>白宫周二宣布，奥巴马将成为历史上第一位访问日本广岛的在任美国总统。他将于本月造访美国在二战中投放原子弹的地点，但不希望被视作是在向日本道歉。                Zach Gibson/The New York Times                美国总统奥巴马。数月来，广岛之行在白宫引发激烈讨论。                白宫周二宣布，奥巴马将成为历史上第一位访问日本广岛的在任美国总统，将前往美国在二战末期投下原子弹的地方。此前数月，在计划奥巴马赴越南和日本的行程时，白宫内部围绕该不该访问广岛进行过激烈辩论。广岛之行对奥巴马来说具有巨大的象征意义，他不希望被解读为自己是...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160510/c10obama/" target="nyt-mirror">奥巴马将成为首位访问广岛的在任美国总统</a>
 </h2>
 <p>白宫周二宣布，奥巴马将成为历史上第一位访问日本广岛的在任美国总统。他将于本月造访美国在二战中投放原子弹的地点，但不希望被视作是在向日本道歉。                Zach Gibson/The New York Times                美国总统奥巴马。数月来，广岛之行在白宫引发激烈讨论。                白宫周二宣布，奥巴马将成为历史上第一位访问日本广岛的在任美国总统，将前往美国在二战末期投下原子弹的地方。此前数月，在计划奥巴马赴越南和日本的行程时，白宫内部围绕该不该访问广岛进行过激烈辩论。广岛之行对奥巴马来说具有巨大的象征意义，他不希望被解读为自己是...</p>
 <p>
