@@ -32,13 +32,13 @@
 </h2>
 <p>杜特地赢得总统选举几成定局。他曾就南海问题屡放狂言，但也寻求中国援建铁路，称愿意为此对南海“闭嘴”。分析称他可能将南海仲裁作为与中国谈判的筹码。                Mohd Rasfan/Agence France-Presse — Getty Images                上周六，罗德里戈·杜特地的支持者在马尼拉的一个竞选集会上。选票统计工作周三仍在进行，但杜特地已经远远领先于所有竞争对手。                 马尼拉——罗德里戈·杜特地(Rodrigo Duterte)成为菲律宾下一任总统基本已成定局，他暗示，自己将通过强调菲中之间的经济联系，尝试以一...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/tc12cats/" target="nyt-mirror">比利时小镇的“抛猫节”（英文）</a>
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/c12iht-edmurong/" target="nyt-mirror">中国中产阶级的焦虑</a>
 </h2>
