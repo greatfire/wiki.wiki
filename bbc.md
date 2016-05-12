@@ -123,7 +123,7 @@
 </h2>
 <p>一胎化政策最显眼的特征之一曾是无处不在的基层计生干部。放开二胎了，原来开罚单、查超生的人去干什么？兼职“圣诞老人”？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_taiwan_earthquake" target="bbc-mirror">台湾宜兰外海发生里氏5.8级地震破坏轻微</a>
 </h2>
