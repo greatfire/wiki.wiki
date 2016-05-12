@@ -38,7 +38,7 @@
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/c12iht-edmurong/" target="nyt-mirror">中国中产阶级的焦虑</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>为了兜售伊朗协议，本·罗兹发起的舆论控制战堪称了解白宫如何塑造新闻，如何向国会和公众解释一项外交政策的典范。如何把政策、政治和信息融为一体，思考的同时进行重塑？                Stephen Crowley/The New York Times                罗兹和白宫发言人乔希·欧内斯特(Josh Earnest)，听奥巴马总统在非正式讨论中和记者交谈。                阅读《白宫笔杆子（一）：用创意写作讲述美国故事》       《白宫笔杆子（二）：与奥巴马心灵融合的人》罗兹记得，在白宫西配楼上班的第一天，他心想这地方可真够小的，还发现此前穿着...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”的成功（漫画）</a>
 </h2>

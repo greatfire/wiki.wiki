@@ -75,7 +75,7 @@
 </h2>
 <p>土耳其欧盟事务部长沃尔坎·博兹克尔对BBC表示，他对争取土耳其公民获得欧盟免签待遇的协议“失去希望”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_sichuan_earthquake_anniversary" target="bbc-mirror">特稿：四川地震周年祭 心理援建路漫长</a>
 </h2>
