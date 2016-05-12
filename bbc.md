@@ -27,19 +27,19 @@
 </h2>
 <p>巴西总统罗塞夫指责对她的弹劾是一场“政变”和“小题大做”，她否认她犯下任何罪行。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_hangout_wei_zexi" target="bbc-mirror">视频讨论：魏则西事件能否推动行业改变？</a>
 </h2>
 <p>BBC中文网记者觅云与嘉宾探讨“魏则西事件”对中国的网上搜索、医疗信息真伪、医疗广告等各方面的影响。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160512_europe_china_mes" target="bbc-mirror">欧洲议会压倒票数反对承认中国市场经济地位</a>
 </h2>
 <p>欧洲议会以压倒性数票通过决议，拒绝承认中国市场经济地位，指中国过度生产及削价出口，为欧盟带来严重的社会、经济及环境后果。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_cult_rev_cartoon" target="bbc-mirror">漫画视频：我在文革岁月里的一天</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>欧盟委员会主席容克说，如果土耳其不能履行和欧盟达成的协定，土耳其人在欧洲旅行时免签证的计划就会中止。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_china_us_cyber_talk" target="bbc-mirror">中美举行网络安全高级专家组会谈</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府公布了对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_white_paper_q_and_a" target="bbc-mirror">新闻背景：BBC政府白皮书到底是什么？</a>
 </h2>
