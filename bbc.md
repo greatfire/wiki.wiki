@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_taiwan_earthquake" target="bbc-mirror">台湾宜兰外海发生里氏5.8级地震破坏轻微</a>
+</h2>
+<p>台湾宜兰以东海域发生里氏5.8级地震，并接连发生余震。当局只接获零散破坏报告，暂时无人伤亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">英国首相将宣布地产业“反腐”措施</a>
 </h2>
 <p>即将主持国际反腐败峰会的英国首相卡梅伦将会宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_guangxi_shark_row" target="bbc-mirror">广西北海鲸鲨命案震怒网民　两人被拘</a>
 </h2>
 <p>中国广西港口城市一尾受保护鲸鲨怀疑被猎杀事件引起广泛批评，北海警方证实两名当地人被刑拘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
-</h2>
-<p>中国国台办发言人马晓光周三称，台湾得以参与世卫大会，“是在一个中国原则下作出的特殊安排”。如果“挑战国际社会公认的一中原则，相关安排将难以为继。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
