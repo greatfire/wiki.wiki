@@ -51,13 +51,13 @@
 </h2>
 <p>中共中纪委指立案调查后发现，张昆生利用职务上的便利，为他人谋取利益并收受财物，涉嫌受贿，严重违反政治纪律和规矩，对抗组织审查。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_corruption_zhang_kunsheng" target="bbc-mirror">外交部原部长助理张昆生严重违纪被双开</a>
 </h2>
 <p>中国外交部发言人2日（周五）证实，中国外交部部长助理兼礼宾司司长张昆生“涉嫌违纪，正在接受调查”，并已被免去有关职务；礼宾司司长已经改由原新闻司司长秦刚担任。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_eu_turkey_visa_deal" target="bbc-mirror">容克：土耳其若不履行协议 免签计划就告吹</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>嫖娼中被抓与执法中死亡、当事警方主导话语与规避接受调查、媒体与全民“井喷式”关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府将公布对BBC“重大调整”计划</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>北约将在罗马尼亚南部的一处基地举行仪式，标志陆基神盾弹道导弹防御系统正式开始运作。俄国说，此举违反了1987年签署的中程导弹条约。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160512_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：重塑中国基层计生干部大军</a>
 </h2>
