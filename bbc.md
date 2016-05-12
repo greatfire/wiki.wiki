@@ -33,7 +33,7 @@
 </h2>
 <p>关于英国广播公司BBC未来发展的大政方针的《白皮书》，将确立BBC安身立命的新的“皇家宪章”内容，其重要性不容忽视。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_moranbong" target="bbc-mirror">视频：朝鲜的流行抗体——牡丹峰乐团</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾宜兰以东海域发生里氏5.8级地震，并接连发生余震。当局只接获零散破坏报告，暂时无人伤亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">英国首相将宣布地产业“反腐”措施</a>
 </h2>
