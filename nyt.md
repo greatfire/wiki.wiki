@@ -38,7 +38,7 @@
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/c12iht-edmurong/" target="nyt-mirror">中国中产阶级的焦虑</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>美国驻华记者罗伯·施密茨的新书《长乐路》聚焦作者居住的那条上海街道上的普通人。在他看来，中国的变迁如同巨流，抗拒者将被淹没，而彻底顺从，又会被冲走。                Rob Schmitz                陈凯是罗伯·施密茨在新书《长乐路》中描写的普通人之一。                                    Julian de Hauteclocque Howe                    罗伯·施密茨                                        Crown                      ...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12hiroshimaessay/" target="nyt-mirror">奥巴马广岛行，唤醒历史深处的幽灵</a>
+</h2>
+<p>对日本和美国来说，即使作为坚实的盟友，有关广岛原子弹的不同解读和分歧仍无法消弭。奥巴马选择访问广岛，重新唤起了历史深处的忧思，两国对待这一事件的态度有何转变？                U.S. Army, via Hiroshima Peace Memorial Museum, via Associated Press                1945年8月6日，原子弹爆炸约一小时后，日本广岛上方升起蘑菇云。                                    Stanley Troutman/Associated Press                   ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160511/c11chinagender/" target="nyt-mirror">中国首例跨性别者就业歧视案原告败诉</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160510/cc10cartoons-executionday/" target="nyt-mirror">高墙内的世界（三）：处决日的记忆</a>
 </h2>
 <p>2003年，凯文·库柏得知了行刑日期。他受到24小时监控，拍了最后的照片，做了最后一套衣服。在即将行刑时，一通电话让他活了下来。                                《这是关乎代际的事情》(It is a generational thing)，作者为圣昆丁州立监狱(San Quentin State Prison)死囚凯文·库柏(Kevin cooper)。                                                        乘船从旧金山出发，很快就能抵达历史悠久的恶魔岛。去博物馆商店抢购纪念品之前，游客们可以先体验一把铁窗...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160510/c10obama/" target="nyt-mirror">奥巴马将成首位访问广岛的在任美国总统</a>
-</h2>
-<p>白宫周二宣布，奥巴马将成为历史上第一位访问日本广岛的在任美国总统。他将于本月造访美国在二战中投放原子弹的地点，但不希望被视作是在向日本道歉。                Zach Gibson/The New York Times                美国总统奥巴马。数月来，广岛之行在白宫引发激烈讨论。                白宫周二宣布，奥巴马将成为历史上第一位访问日本广岛的在任美国总统，将前往美国在二战末期投下原子弹的地方。此前数月，在计划奥巴马赴越南和日本的行程时，白宫内部围绕该不该访问广岛进行过激烈辩论。广岛之行对奥巴马来说具有巨大的象征意义，他不希望被解读为自己是...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
