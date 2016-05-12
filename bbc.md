@@ -39,7 +39,7 @@
 </h2>
 <p>四川地震8周年，新房新学校和新医院林立。但灾后心理的援建却步履维艰。香港团体灾后心理辅导协会曾派出50对人马入川做辅导，却面临资金短缺，咨询师假期缺乏的问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_aiweiwei_gaza_refugees_filming" target="bbc-mirror">艾未未抵达加沙拍摄难民纪录片</a>
 </h2>
@@ -89,6 +89,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_cultural_revolution_dikotter" target="bbc-mirror">西方学者笔下的文革：否定文革？否定中共？</a>
+</h2>
+<p>历史学者冯克在文革50周年前夕推出文革新书，描述中国人在文革受到的冲击。但冯克对文革的探讨同中国官方允许范围内的讨论有根本区别。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_northern_ireland_security" target="bbc-mirror">英国提高涉北爱恐怖威胁预警水平</a>
 </h2>
 <p>英国政府将和北爱问题有关的恐怖主义威胁预警水平从“适度”上升到“现实”水平。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160511_fooc_mysterious_woman_inspired_bestselling_novel" target="bbc-mirror">记者来鸿：激励年轻一代直面强权的爱情故事</a>
 </h2>
 <p>50多年前的一本浪漫小说再次走红土耳其，三年高居畅销榜首。作者成为新一代年轻人的偶像：敢于挑战铁腕，不畏因言获罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160511_press_review_china_officials_rude" target="bbc-mirror">英媒：女王说习近平访英期间中国官员“无礼”</a>
-</h2>
-<p>周三（5月11日）英国各大媒体都报道了英国女王伊丽莎白二世对去年习近平访英期间中国官员的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
