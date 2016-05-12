@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_aiweiwei_gaza_refugees_filming" target="bbc-mirror">艾未未抵达加沙拍摄难民纪录片</a>
+</h2>
+<p>中国知名异见艺术家艾未未周三（5月11日）开始在中东加沙地带采访难民，为一部关于难民危机的纪录片搜集素材。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_us_election_2016_trump_muslim_ban" target="bbc-mirror">美国大选：特朗普禁穆斯林入境美国立场软化</a>
 </h2>
 <p>美国共和党总统竞选人特朗普有关临时禁止穆斯林入境美国的立场似乎出现软化。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_ioc_olympics_zika" target="bbc-mirror">国际奥委会：寨卡疫情不会影响里约奥运进程</a>
+</h2>
+<p>国际奥委会（IOC）重申，将在8月举行的里约奥运不会因为寨卡病毒的威胁而取消、延期或转移主办地。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_turkey_eu_visa-free_deal" target="bbc-mirror">土耳其对获欧盟免签待遇“失去希望”</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>往返四川多达60次，香港灾后心理辅导协会总干事杜永政提醒称，灾后有三分之一的人有创伤性后遗症（PDST）。而这其中的20%为学生，PDST对学生的影响最大。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_us_russia_missile" target="bbc-mirror">俄国指美国启动导弹防御违反核武条约</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_lei_yang_development" target="bbc-mirror">雷洋事件持续发酵 视频拍到雷洋连连呼喊“帮帮忙”</a>
 </h2>
 <p>北京昌平的一名29岁男子雷洋上周六（5月7日）晚上在警方押回审查期间突然死亡，视频及目击者的说法在媒体曝光，雷洋事件在舆论上继续发酵，昌平检察方亦在周三（5月11日）宣布介入事件调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_north_korea_us_barbara_demick" target="bbc-mirror">专访芭芭拉·德米克：朝鲜人爱金正恩多过金正日</a>
-</h2>
-<p>畅销书《我们最幸福——北韩人民的真实生活》的作者芭芭拉·德米克在纽约接受BBC中文网专访，谈论地球另一端与现代社会格格不入的那个神秘国度：朝鲜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160511_us_complain_china_antidumping_tax" target="bbc-mirror">中美鸡肉争端  美国再次向WTO提出申诉</a>
-</h2>
-<p>美国贸易代表办公室称，中国方面没有正确计算美国鸡肉的生产成本。在证明相关产业造成实质性伤害方面，中国的调查过程不够透明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
