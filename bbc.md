@@ -39,7 +39,7 @@
 </h2>
 <p>朝鲜以牡丹峰乐团表演来招待劳动党代表，这个乐团似乎是朝鲜对国外流行文化的应对。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160512_press_review_obama_hiroshima" target="bbc-mirror">英媒：奥巴马访日“人在广岛眼望中国”</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>即将主持国际反腐败峰会的英国首相卡梅伦将会宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">伦敦反腐峰会 英首相宣布房地产反腐措施</a>
 </h2>
 <p>主持国际反腐败峰会的英国首相卡梅伦宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_mh370_debris" target="bbc-mirror">马航失踪客机MH370第四第五块残片“基本确认”</a>
 </h2>
