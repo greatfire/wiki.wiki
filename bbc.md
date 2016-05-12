@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_moranbong" target="bbc-mirror">视频：朝鲜的流行抗体——牡丹峰乐团</a>
+</h2>
+<p>朝鲜以牡丹峰乐团表演来招待劳动党代表，这个乐团似乎是朝鲜对国外流行文化的应对。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160512_press_review_obama_hiroshima" target="bbc-mirror">英媒：奥巴马访日“人在广岛眼望中国”</a>
 </h2>
 <p>《金融时报》说，美国总统奥巴马本亚洲之行将面临贸易和海上纠纷等难题。《每日电讯报》说，英国女王有关中国官员“无礼”讲话曝光，都是她那把雨伞惹的祸。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>即将主持国际反腐败峰会的英国首相卡梅伦将会宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_mh370_debris" target="bbc-mirror">马航失踪客机MH370第四第五块残片“基本确认”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_nato_georgia_drill" target="bbc-mirror">格鲁吉亚与美英举行军演1300名士兵参与</a>
 </h2>
 <p>格鲁吉亚、美国和英国三方军队开始举行为期两周的联合军事演习，俄罗斯称演习是“挑衅步骤”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_cultural_revolution_explainer" target="bbc-mirror">视频：毛泽东发动文革来龙去脉</a>
-</h2>
-<p>中共领导人毛泽东发动“无产阶级文化大革命”，掀起了一场持续10年的疯狂政治运动。50年过去了，我们一起来回顾这段历史。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
