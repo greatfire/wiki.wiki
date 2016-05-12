@@ -44,13 +44,19 @@
 </h2>
 <p>他们焦虑贬值的财产、糟糕的空气、质量可疑的食物，甚至想离开中国。他们抱怨制度，却不愿意看到制度改变，因为他们正是体制的受益者。                    Belinda Mason                    慕容雪村                    香港——“你的钱是怎么转出去的？”大约两个月前，有朋友这样问我。我告诉他，每次从中国大陆到香港，我都会随身携带2万人民币——这是合法的上限——然后把它换成港币存进香港银行。这位朋友听后无语，他是有钱人，这样的笨办法对他显然并不合适。最近一年来，因为股市的持续下跌和人民币的汇率日渐走低，许多中国人都希望把钱转移到境外。中...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160512/c12chinaschmitz/" target="nyt-mirror">访谈：长乐路，散落在上海街头的都市梦想</a>
 </h2>
 <p>美国驻华记者罗伯·施密茨的新书《长乐路》聚焦作者居住的那条上海街道上的普通人。在他看来，中国的变迁如同巨流，抗拒者将被淹没，而彻底顺从，又会被冲走。                Rob Schmitz                陈凯是罗伯·施密茨在新书《长乐路》中描写的普通人之一。                                    Julian de Hauteclocque Howe                    罗伯·施密茨                                        Crown                      ...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12trumpmandate/" target="nyt-mirror">政治外行？特朗普：我得到了人民的授权</a>
+</h2>
+<p>共和党人希望这个阶段的特朗普有点总统的样子，为大选争取女性选民，团结党内。但他仍然在集会和网上咆哮，并称这是支持者的“授权”。这是他精妙的竞选战略，还是赌博？                David Ryder for The New York Times                周六，唐纳德·J·特朗普在华盛顿州林登。即便已经牢牢锁定了共和党的提名，他仍在这里举行了竞选活动。                唐纳德·J·特朗普(Donald J. Trump)最近几天的行为——对众议院议长保罗·D·瑞安(Paul D. Ryan)发出政治威胁、在Twitter上骂人、攻击希拉里·克林顿...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12hiroshimaessay/" target="nyt-mirror">奥巴马广岛行，唤醒历史深处的幽灵</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160510/tc10queensland/" target="nyt-mirror">中国留学生抱团的“薄膜”，要如何破？</a>
 </h2>
 <p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160510/cc10cartoons-executionday/" target="nyt-mirror">高墙内的世界（三）：处决日的记忆</a>
-</h2>
-<p>2003年，凯文·库柏得知了行刑日期。他受到24小时监控，拍了最后的照片，做了最后一套衣服。在即将行刑时，一通电话让他活了下来。                                《这是关乎代际的事情》(It is a generational thing)，作者为圣昆丁州立监狱(San Quentin State Prison)死囚凯文·库柏(Kevin cooper)。                                                        乘船从旧金山出发，很快就能抵达历史悠久的恶魔岛。去博物馆商店抢购纪念品之前，游客们可以先体验一把铁窗...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
