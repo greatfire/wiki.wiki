@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_corruption_zhang_kunsheng" target="bbc-mirror">中国外交部原部长助理张昆生严重违纪被双开</a>
+</h2>
+<p>中共中纪委指立案调查后发现，张昆生利用职务上的便利，为他人谋取利益并收受财物，涉嫌受贿，严重违反政治纪律和规矩，对抗组织审查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_corruption_zhang_kunsheng" target="bbc-mirror">外交部原部长助理张昆生严重违纪被双开</a>
 </h2>
 <p>中国外交部发言人2日（周五）证实，中国外交部部长助理兼礼宾司司长张昆生“涉嫌违纪，正在接受调查”，并已被免去有关职务；礼宾司司长已经改由原新闻司司长秦刚担任。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_eu_turkey_visa_deal" target="bbc-mirror">容克：土耳其若不履行协议 免签计划就告吹</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>中国知名异见艺术家艾未未周三（5月11日）开始在中东加沙地带采访难民，为一部关于难民危机的纪录片搜集素材。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_us_election_2016_trump_muslim_ban" target="bbc-mirror">美国大选：特朗普禁穆斯林入境美国立场软化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_ioc_olympics_zika" target="bbc-mirror">国际奥委会：寨卡疫情不会影响里约奥运进程</a>
 </h2>
 <p>国际奥委会（IOC）重申，将在8月举行的里约奥运不会因为寨卡病毒的威胁而取消、延期或转移主办地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_turkey_eu_visa-free_deal" target="bbc-mirror">土耳其对获欧盟免签待遇“失去希望”</a>
-</h2>
-<p>土耳其欧盟事务部长沃尔坎·博兹克尔对BBC表示，他对争取土耳其公民获得欧盟免签待遇的协议“失去希望”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
