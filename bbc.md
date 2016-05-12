@@ -21,7 +21,7 @@
 </h2>
 <p>台湾宜兰以东海域发生里氏5.8级地震，并接连发生余震。当局只接获零散破坏报告，暂时无人伤亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">英国首相将宣布地产业“反腐”措施</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>俄国外交部说，美国计划5月12日在罗马尼亚启动欧洲导弹防御屏障违反了一项核武条约。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参议员辩论是否对总统进行弹劾审判</a>
 </h2>
