@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其欧盟事务部长沃尔坎·博兹克尔对BBC表示，他对争取土耳其公民获得欧盟免签待遇的协议“失去希望”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_sichuan_earthquake_anniversary" target="bbc-mirror">特稿：四川地震周年祭 心理援建路漫长</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>俄国外交部说，美国计划5月12日在罗马尼亚启动欧洲导弹防御屏障违反了一项核武条约。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参议员辩论是否对总统进行弹劾审判</a>
 </h2>
