@@ -110,7 +110,7 @@
 </h2>
 <p>一段视频显示，英国女王伊丽莎白二世在花园派对上和伦敦警方官员交谈时，对中国官员去年访问英国时的行为做出了严厉评价，称“他们对待大使非常粗鲁”。                    Dominic Lipinski/European Pressphoto Agency                    2015年10月，伦敦。白金汉宫国宴上，剑桥公爵夫人凯瑟琳、中国国家主席习近平正在听伊丽莎白二世女王的讲话。                    英国的花园派对并不是一个直言不讳的场合，尤其是当派对是在白金汉宫举行时。但在周二，身穿亮粉色套装的女王伊丽莎白二世(Queen Elizabet...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160511/c11korea/" target="nyt-mirror">朝鲜核武器战略步步为营，美国怎么办？</a>
 </h2>
