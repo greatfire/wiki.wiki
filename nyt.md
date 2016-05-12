@@ -38,13 +38,13 @@
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/c12iht-edmurong/" target="nyt-mirror">中国中产阶级的焦虑</a>
 </h2>
 <p>他们焦虑贬值的财产、糟糕的空气、质量可疑的食物，甚至想离开中国。他们抱怨制度，却不愿意看到制度改变，因为他们正是体制的受益者。                    Belinda Mason                    慕容雪村                    香港——“你的钱是怎么转出去的？”大约两个月前，有朋友这样问我。我告诉他，每次从中国大陆到香港，我都会随身携带2万人民币——这是合法的上限——然后把它换成港币存进香港银行。这位朋友听后无语，他是有钱人，这样的笨办法对他显然并不合适。最近一年来，因为股市的持续下跌和人民币的汇率日渐走低，许多中国人都希望把钱转移到境外。中...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12iht-hksoccer/" target="nyt-mirror">27岁女教练率领男足俱乐部夺冠军</a>
 </h2>
