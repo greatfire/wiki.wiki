@@ -71,6 +71,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">伦敦反腐峰会 英首相宣布房地产反腐措施</a>
+</h2>
+<p>主持国际反腐败峰会的英国首相卡梅伦宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_mh370_debris" target="bbc-mirror">马航失踪客机MH370第四第五块残片“基本确认”</a>
 </h2>
 <p>马来西亚和澳大利亚官员表示，在毛里求斯和南非海滩上发现的两块飞机残片可以“基本确认”来自MH370。被发现并确认来自MH370的残片增加至五块。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>土耳其欧盟事务部长沃尔坎·博兹克尔对BBC表示，他对争取土耳其公民获得欧盟免签待遇的协议“失去希望”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_sichuan_earthquake_anniversary" target="bbc-mirror">特稿：四川地震周年祭 心理援建路漫长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参院通过弹劾报告 总统罗塞夫被停职</a>
 </h2>
 <p>巴西参议院投票通过弹劾报告，总统罗塞夫立刻停职180天。参院经过全国电视直播的通宵辩论，55人投赞成票，22人投反对票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_baghdad_car_bombs" target="bbc-mirror">巴格达发生汽车炸弹攻击 93人丧生</a>
-</h2>
-<p>伊拉克首都巴格达发生三起汽车炸弹攻击事件，至少93人丧生。伊斯兰国声称三起攻击都是他们策划。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
