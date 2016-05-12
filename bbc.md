@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_china_us_cyber_talk" target="bbc-mirror">中美举行网络安全高级专家组会谈</a>
+</h2>
+<p>自中美去年9月达成《打击网络犯罪及相关事项指导原则》后，双方召开网络国际规则高级别专家组首次会议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府将公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>北约将在罗马尼亚南部的一处基地举行仪式，标志陆基神盾弹道导弹防御系统正式开始运作。俄国说，此举违反了1987年签署的中程导弹条约。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160512_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：重塑中国基层计生干部大军</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>国际奥委会（IOC）重申，将在8月举行的里约奥运不会因为寨卡病毒的威胁而取消、延期或转移主办地。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_turkey_eu_visa-free_deal" target="bbc-mirror">土耳其对获欧盟免签待遇“失去希望”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参议员辩论是否对总统进行弹劾审判</a>
 </h2>
 <p>巴西参议院开始辩论总统迪尔玛·罗塞夫（Dilma Rousseff）是否应受全面弹劾审判。只要过半数参议员投票赞成，她就会被自动停职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参院通过弹劾报告 总统罗塞夫被停职</a>
-</h2>
-<p>巴西参议院投票通过弹劾报告，总统罗塞夫立刻停职180天。参院经过全国电视直播的通宵辩论，55人投赞成票，22人投反对票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
