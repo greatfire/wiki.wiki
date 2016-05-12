@@ -21,13 +21,13 @@
 </h2>
 <p>由于投资者对苹果电脑公司iPhone销售下滑感到担忧，苹果公司股票两年来首次跌破90美元。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_trump_ryan_us_election" target="bbc-mirror">特朗普同国会众议长会面后说致力党内团结</a>
 </h2>
 <p>共和党总统提名热门人选特朗普和国会众议院议长共和党人保罗·瑞安会面后发表声明说，他们“完全致力于”共和党团结。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_rousseff_brazil_impeachment" target="bbc-mirror">巴西总统弹劾：罗塞夫指弹劾是“政变”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>嫖娼中被抓与执法中死亡、当事警方主导话语与规避接受调查、媒体与全民“井喷式”关注。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府将公布对BBC“重大调整”计划</a>
 </h2>
