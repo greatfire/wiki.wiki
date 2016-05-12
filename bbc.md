@@ -21,13 +21,13 @@
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府公布了对BBC运作管理的“重大调整”计划。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_white_paper_q_and_a" target="bbc-mirror">新闻背景：BBC政府白皮书到底是什么？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>往返四川多达60次，香港灾后心理辅导协会总干事杜永政提醒称，灾后有三分之一的人有创伤性后遗症（PDST）。而这其中的20%为学生，PDST对学生的影响最大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_us_russia_missile" target="bbc-mirror">俄国指美国启动导弹防御违反核武条约</a>
 </h2>
