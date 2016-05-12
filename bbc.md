@@ -93,7 +93,7 @@
 </h2>
 <p>中国知名异见艺术家艾未未周三（5月11日）开始在中东加沙地带采访难民，为一部关于难民危机的纪录片搜集素材。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_us_election_2016_trump_muslim_ban" target="bbc-mirror">美国大选：特朗普禁穆斯林入境美国立场软化</a>
 </h2>
