@@ -636,7 +636,7 @@ $('.share_whatsapp').show();
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Im4f?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西参议院通过弹劾 罗塞夫停职180日</a>
 </h2>
