@@ -45,7 +45,7 @@
 </h2>
 <p>格鲁吉亚、美国和英国三方军队开始举行为期两周的联合军事演习，俄罗斯称演习是“挑衅步骤”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160511_vid_cultural_revolution_explainer" target="bbc-mirror">视频：毛泽东发动文革来龙去脉</a>
 </h2>
