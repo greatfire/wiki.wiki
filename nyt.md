@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160512/t12up-healthsnip/" target="nyt-mirror">该不该给男孩割掉包皮？</a>
+</h2>
+<p>关于包皮环切手术的正反两方面观点都有些道理，但也都缺乏足以让人信服的证据。这是一个事关健康、性和宗教的决定，说到底，还是一个个人的决定。                Illustration by Alvaro Dominguez; Photos by Lotus Images, Picsfive/shutterstock                                切还是不切？2012年，美国儿科学会(American Academy of Pediatrics)宣布，男孩做包皮环切手术的好处大于风险。他们提到，虽然其健康收益没有大到应该建议所有男性都割包皮的地步，但也已...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/cc12cartoons-love/" target="nyt-mirror">高墙内的世界（五）：不可剥夺的自由</a>
 </h2>
 <p>死囚恩杜姆因为女友和几十名律师的帮助，部分地摆脱了冤狱，重获自由。在牢狱中，他的嘴角常挂着微笑，他说，内心的自由不可剥夺。                                “姐妹”，恩杜姆·奥拉图沙尼的绘画作品。他曾经是一名死囚。                                                        这是一幅十分寻常的画面：在纳什维尔东部的一个中产化社区里，一家人站在自家房子的门廊上。但不久前，恩杜姆还待在一个无人生还的地方：死缓牢房。                                                     ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”的成功（漫画）</a>
-</h2>
-<p>杜特地料将赢得菲律宾大选，他在竞选中表现得极具煽动性和两极化，和特朗普如出一辙。这种“民主”价值观已经开始向世界传播了吗？                                                 周二，在统计完毕逾九成选票后，菲律宾达沃市市长罗德里戈·杜特地(Rodrigo Duterte)已稳操胜券。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”传播美式“民主”？（漫画）</a>
 </h2>
 <p>杜特地料将赢得菲律宾大选，他在竞选中表现得极具煽动性和两极化，和特朗普如出一辙。这种“民主”价值观已经开始向世界传播了吗？                                                 周二，在统计完毕逾九成选票后，菲律宾达沃市市长罗德里戈·杜特地(Rodrigo Duterte)已稳操胜券。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
