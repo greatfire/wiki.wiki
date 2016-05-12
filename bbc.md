@@ -39,7 +39,7 @@
 </h2>
 <p>即将主持国际反腐败峰会的英国首相卡梅伦将会宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_mh370_debris" target="bbc-mirror">马航失踪客机MH370第四第五块残片“基本确认”</a>
 </h2>
