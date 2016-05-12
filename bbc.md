@@ -51,7 +51,7 @@
 </h2>
 <p>美国共和党总统竞选人特朗普有关临时禁止穆斯林入境美国的立场似乎出现软化。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_ioc_olympics_zika" target="bbc-mirror">国际奥委会：寨卡疫情不会影响里约奥运进程</a>
 </h2>
