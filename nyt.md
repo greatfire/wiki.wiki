@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12iht-hksoccer/" target="nyt-mirror">27岁女教练率领男足俱乐部夺冠军</a>
+</h2>
+<p>陈婉婷爱上足球，部分是因为贝克汉姆。在帮助东方体育会问鼎香港联赛冠军后，她成为首位率领男足在一流职业联赛中夺冠的女性。她的下一个目标是在中国大陆或英国执教。                Kin Cheung/Associated Press                陈婉婷（中）在东方体育会的一场训练中，她带领这支足球队获得了香港联赛冠军。                大卫·贝克汉姆(David Beckham)和日本女足国家队合在一起，启发了现代足球史上最意想不到的一个冠军。这不是英超(English Premier League)莱斯特城(Leicester City)俱乐部上周六...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12mag-rhodes4/" target="nyt-mirror">白宫笔杆子（四）：岂止是总统的助手</a>
 </h2>
 <p>让罗兹直接谈论奥巴马，有点像让一个人一边照着镜子一边描述另一个人的脸。在某种程度上，奥巴马是他帮助塑造出来的一个人物，通过他亲自构思和安排的故事情节呈现出来。                Doug Mills/The New York Times                本·罗兹在白宫战情室的视频会议中。                 阅读《白宫笔杆子（一）：用创意写作讲述美国故事》        《白宫笔杆子（二）：与奥巴马心灵融合的人》        《白宫笔杆子（三）：数字时代如何操纵媒体》让罗兹直接谈论这个由他帮助塑造了心理完形(gestalt)的男人，有点像让一个人一边照着...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160511/t11xp-cho/" target="nyt-mirror">如果美国队长和007都有一张亚裔的脸</a>
 </h2>
 <p>为什么好莱坞的传统男主角很少由亚裔扮演？为了挑战电影选角中的种族歧视，一个网络项目将韩裔演员约翰·赵的脸PS在各个大片的海报上，高调呼吁娱乐圈增进多元化。                Mario Anzuoni/Reuters                一个新的社交媒体项目设想让约翰·赵饰演传统上由白人男性把持的主角形象。                詹姆斯·邦德(James Bond)。一名宇航员。一名特勤局特工。最近这些大投资电影中的角色，都是由好莱坞最著名的演员出演的，而一个新的社交媒体项目提出了一个问题：为什么好莱坞的传统主角没有让更多的亚裔来扮演？ 这个项目名为“#Starr...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160511/c11primary/" target="nyt-mirror">桑德斯拿下西弗吉尼亚州初选，希拉里转“左”</a>
-</h2>
-<p>桑德斯的坚持推动希拉里在医保等议题上向左翼调整立场。在西弗吉尼亚和印第安纳的失利也说明，希拉里在蓝领白人选民中并不受欢迎，能否扭转这一点是她对抗特朗普的关键。                Max Whittaker/Reuters                周二，佛蒙特州参议员伯尼·桑德斯在加利福尼亚州斯托克顿出席竞选集会。                根据美联社(The Associated Press)的报道，来自佛蒙特州的联邦参议员伯尼·桑德斯(Bernie Sanders)周二赢得西弗吉尼亚州的党内初选，迫使希拉里·克林顿(Hillary Clinton)继续进行花费巨大、分散...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
