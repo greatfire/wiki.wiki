@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府将公布对BBC“重大调整”计划</a>
+</h2>
+<p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_white_paper_q_and_a" target="bbc-mirror">新闻背景：BBC政府白皮书到底是什么？</a>
+</h2>
+<p>关于英国广播公司BBC未来发展的大政方针的《白皮书》，将确立BBC安身立命的新的“皇家宪章”内容，其重要性不容忽视。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_moranbong" target="bbc-mirror">视频：朝鲜的流行抗体——牡丹峰乐团</a>
 </h2>
 <p>朝鲜以牡丹峰乐团表演来招待劳动党代表，这个乐团似乎是朝鲜对国外流行文化的应对。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>台湾宜兰以东海域发生里氏5.8级地震，并接连发生余震。当局只接获零散破坏报告，暂时无人伤亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">英国首相将宣布地产业“反腐”措施</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_cultural_revolution_dikotter" target="bbc-mirror">西方学者笔下的文革：否定文革？否定中共？</a>
 </h2>
 <p>历史学者冯克在文革50周年前夕推出文革新书，描述中国人在文革受到的冲击。但冯克对文革的探讨同中国官方允许范围内的讨论有根本区别。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_northern_ireland_security" target="bbc-mirror">英国提高涉北爱恐怖威胁预警水平</a>
-</h2>
-<p>英国政府将和北爱问题有关的恐怖主义威胁预警水平从“适度”上升到“现实”水平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_nato_georgia_drill" target="bbc-mirror">格鲁吉亚与美英举行军演1300名士兵参与</a>
-</h2>
-<p>格鲁吉亚、美国和英国三方军队开始举行为期两周的联合军事演习，俄罗斯称演习是“挑衅步骤”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
