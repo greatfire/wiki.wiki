@@ -33,7 +33,13 @@
 </h2>
 <p>马来西亚和澳大利亚官员表示，在毛里求斯和南非海滩上发现的两块飞机残片可以“基本确认”来自MH370。被发现并确认来自MH370的残片增加至五块。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_sichuan_8_earthquake_anniversary" target="bbc-mirror">视频：香港团体谈地震灾后心理援建</a>
+</h2>
+<p>四川地震8周年，新房新学校和新医院林立。但灾后心理的援建却步履维艰。香港团体灾后心理辅导协会曾派出50对人马入川做辅导，却面临资金短缺，咨询师假期缺乏的问题。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_aiweiwei_gaza_refugees_filming" target="bbc-mirror">艾未未抵达加沙拍摄难民纪录片</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160511_press_review_china_officials_rude" target="bbc-mirror">英媒：女王说习近平访英期间中国官员“无礼”</a>
 </h2>
 <p>周三（5月11日）英国各大媒体都报道了英国女王伊丽莎白二世对去年习近平访英期间中国官员的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_guangxi_shark_row" target="bbc-mirror">广西北海鲸鲨命案震怒网民　两人被拘</a>
-</h2>
-<p>中国广西港口城市一尾受保护鲸鲨怀疑被猎杀事件引起广泛批评，北海警方证实两名当地人被刑拘。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
