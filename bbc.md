@@ -33,7 +33,7 @@
 </h2>
 <p>伊拉克首都巴格达发生三起汽车炸弹攻击事件，至少93人丧生。伊斯兰国声称三起攻击都是他们策划。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160511_uk_northern_ireland_security" target="bbc-mirror">英国提高涉北爱恐怖威胁预警水平</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中共领导人毛泽东发动“无产阶级文化大革命”，掀起了一场持续10年的疯狂政治运动。50年过去了，我们一起来回顾这段历史。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_china_px_protest" target="bbc-mirror">民众抗议下 山东龙口政府停止化工项目</a>
 </h2>
