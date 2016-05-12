@@ -45,7 +45,7 @@
 </h2>
 <p>BBC中文网向您展示一个普通年轻人在文革岁月中的普通一天。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160512_taiwanletter_frogman_armedforces" target="bbc-mirror">台湾来鸿：好男不当兵、好铁不打钉？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>关于英国广播公司BBC未来发展的大政方针的《白皮书》，将确立BBC安身立命的新的“皇家宪章”内容，其重要性不容忽视。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_moranbong" target="bbc-mirror">视频：朝鲜的流行抗体——牡丹峰乐团</a>
 </h2>
