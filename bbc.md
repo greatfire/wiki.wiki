@@ -111,7 +111,7 @@
 </h2>
 <p>朝鲜以牡丹峰乐团表演来招待劳动党代表，这个乐团似乎是朝鲜对国外流行文化的应对。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160512_press_review_obama_hiroshima" target="bbc-mirror">英媒：奥巴马访日“人在广岛眼望中国”</a>
 </h2>
