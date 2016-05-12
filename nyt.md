@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/cc12cartoons-love/" target="nyt-mirror">高墙内的世界（五）：不可剥夺的自由</a>
+</h2>
+<p>死囚恩杜姆因为女友和几十名律师的帮助，部分地摆脱了冤狱，重获自由。在牢狱中，他的嘴角常挂着微笑，他说，内心的自由不可剥夺。                                “姐妹”，恩杜姆·奥拉图沙尼的绘画作品。他曾经是一名死囚。                                                        这是一幅十分寻常的画面：在纳什维尔东部的一个中产化社区里，一家人站在自家房子的门廊上。但不久前，恩杜姆还待在一个无人生还的地方：死缓牢房。                                                     ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12unbuttoned/" target="nyt-mirror">特朗普的领带和政治着装新潮流</a>
 </h2>
 <p>这是一个政客纷纷丢掉领带，解开领扣的时代。特朗普却偏偏反潮流而动。他刻意把自己打扮成一个老派的样子，成为政界着装新规则中的一个例外。                Mandel Ngan/Agence France-Presse — Getty Images                他们都没打领带，左起：小约瑟夫·R·拜登副总统、驻华大使马克斯·鲍卡斯、奥巴马总统、国务卿约翰·克里和财政部长雅各布·J·卢在与中国国家主席习近平共进晚餐之后。                                    Chris Jackson/Getty Images             ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/c11chappatte/" target="nyt-mirror">“菲律宾特朗普”传播美式“民主”？（漫画）</a>
 </h2>
 <p>杜特地料将赢得菲律宾大选，他在竞选中表现得极具煽动性和两极化，和特朗普如出一辙。这种“民主”价值观已经开始向世界传播了吗？                                                 周二，在统计完毕逾九成选票后，菲律宾达沃市市长罗德里戈·杜特地(Rodrigo Duterte)已稳操胜券。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160511/c11northkorea/" target="nyt-mirror">前朝鲜军方三号人物李永吉“死而复生”</a>
-</h2>
-<p>李永吉曾任朝鲜军方总参谋长，今年2月韩国官员称他因腐败指控被处决；但在朝鲜党代会后发布的最新官员任命中重新露面。由于信息不透明，朝鲜官员经常神秘消失后再出现。                Korean Central News Agency, via Agence France-Presse — Getty Images                2015年10月，朝鲜领导人金正恩（右）和参加阅兵的士兵。                韩国首尔——当朝鲜官方新闻媒体周二刊登新近当选高级职位的官员名单时，至少有一个名字令外界感到意外：知名将领李永吉(Ri Yong-gil)。 今年二月，韩...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
