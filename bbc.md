@@ -21,7 +21,7 @@
 </h2>
 <p>由于投资者对苹果电脑公司iPhone销售下滑感到担忧，苹果公司股票两年来首次跌破90美元。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_trump_ryan_us_election" target="bbc-mirror">特朗普同国会众议长会面后说致力党内团结</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>《金融时报》说，美国总统奥巴马本亚洲之行将面临贸易和海上纠纷等难题。《每日电讯报》说，英国女王有关中国官员“无礼”讲话曝光，都是她那把雨伞惹的祸。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_romania_us_missile_defence" target="bbc-mirror">美国将在罗马尼亚启动神盾导弹防御系统</a>
 </h2>
