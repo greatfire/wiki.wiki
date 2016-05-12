@@ -110,7 +110,7 @@
 </h2>
 <p>当选伦敦市长的萨迪克·汗是穆斯林，他代表了一种融合与多元的世界潮流，这比特朗普所代表的褊狭的种族仇恨和本土主义要强大得多。                Jonathan Brady/Press Association, via Associated Press                当选市长的第一天，萨迪克·汗（中）走向伦敦市政厅。                最近几周最重要的政治事件，并非唐纳德·J·特朗普(Donald J. Trump)一步步成为稳获共和党总统提名的人选，而是萨迪克·汗(Sadiq Khan)当选伦敦市长。他是穆斯林，也是一个伦敦公交司机的孩子。特朗普尚未赢得...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160511/c11chinaengland/" target="nyt-mirror">英国女王公开指责中国官员无礼</a>
 </h2>
