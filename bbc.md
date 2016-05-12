@@ -51,7 +51,7 @@
 </h2>
 <p>四川地震8周年，新房新学校和新医院林立。但灾后心理的援建却步履维艰。香港团体灾后心理辅导协会曾派出50对人马入川做辅导，却面临资金短缺，咨询师假期缺乏的问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_aiweiwei_gaza_refugees_filming" target="bbc-mirror">艾未未抵达加沙拍摄难民纪录片</a>
 </h2>
