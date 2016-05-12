@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_uk_anti-corruption_summit" target="bbc-mirror">英国首相将宣布地产业“反腐”措施</a>
+</h2>
+<p>即将主持国际反腐败峰会的英国首相卡梅伦将会宣布，在伦敦持有物业的离岸公司必须注册其背后真正的所有者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_mh370_debris" target="bbc-mirror">马航失踪客机MH370第四第五块残片“基本确认”</a>
 </h2>
 <p>马来西亚和澳大利亚官员表示，在毛里求斯和南非海滩上发现的两块飞机残片可以“基本确认”来自MH370。被发现并确认来自MH370的残片增加至五块。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国共和党总统竞选人特朗普有关临时禁止穆斯林入境美国的立场似乎出现软化。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_ioc_olympics_zika" target="bbc-mirror">国际奥委会：寨卡疫情不会影响里约奥运进程</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160511_wha_taiwan_china" target="bbc-mirror">蔡英文就职在即 海峡两岸借世卫大会隔空交火</a>
 </h2>
 <p>中国国台办发言人马晓光周三称，台湾得以参与世卫大会，“是在一个中国原则下作出的特殊安排”。如果“挑战国际社会公认的一中原则，相关安排将难以为继。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_south_china_sea_us_china_reax" target="bbc-mirror">中国国防部：美舰进入南沙证明中方防御“有必要”</a>
-</h2>
-<p>中国国防部一份声明指，美国军舰再次驶入南沙岛礁海域后，中方将根据需要加大海空巡逻力度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
