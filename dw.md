@@ -437,7 +437,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IlIb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京表示愿与菲新当选总统共同解决主权冲突</a>
 </h2>
