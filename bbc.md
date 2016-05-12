@@ -45,7 +45,7 @@
 </h2>
 <p>英国政府将和北爱问题有关的恐怖主义威胁预警水平从“适度”上升到“现实”水平。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_nato_georgia_drill" target="bbc-mirror">格鲁吉亚与美英举行军演1300名士兵参与</a>
 </h2>

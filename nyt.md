@@ -32,7 +32,7 @@
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/c12iht-edmurong/" target="nyt-mirror">中国中产阶级的焦虑</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>美国驻华记者罗伯·施密茨的新书《长乐路》聚焦作者居住的那条上海街道上的普通人。在他看来，中国的变迁如同巨流，抗拒者将被淹没，而彻底顺从，又会被冲走。                Rob Schmitz                陈凯是罗伯·施密茨在新书《长乐路》中描写的普通人之一。                                    Julian de Hauteclocque Howe                    罗伯·施密茨                                        Crown                      ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160511/c11chinagender/" target="nyt-mirror">中国首例跨性别者就业歧视案原告败诉</a>
 </h2>
