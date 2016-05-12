@@ -21,7 +21,7 @@
 </h2>
 <p>俄国外交部说，美国计划5月12日在罗马尼亚启动欧洲导弹防御屏障违反了一项核武条约。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_brazil_senate_impeachment" target="bbc-mirror">巴西参议员辩论是否对总统进行弹劾审判</a>
 </h2>
