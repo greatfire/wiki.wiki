@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚和澳大利亚官员表示，在毛里求斯和南非海滩上发现的两块飞机残片可以“基本确认”来自MH370。被发现并确认来自MH370的残片增加至五块。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_aiweiwei_gaza_refugees_filming" target="bbc-mirror">艾未未抵达加沙拍摄难民纪录片</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>巴西参议院开始辩论总统迪尔玛·罗塞夫（Dilma Rousseff）是否应受全面弹劾审判。只要过半数参议员投票赞成，她就会被自动停职。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160511_baghdad_car_bombs" target="bbc-mirror">巴格达发生汽车炸弹攻击 93人丧生</a>
 </h2>
