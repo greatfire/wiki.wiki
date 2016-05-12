@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160512/t12periscope/" target="nyt-mirror">少女手机直播跳轨自杀，社交媒体再引争议</a>
+</h2>
+<p>一名跳轨自杀的女孩通过流媒体应用Periscope直播了全程，有网友发表评论互动，却没有意识到她的痛苦。实时技术被用来记录悲惨甚至残忍的事件，再次引发争议。                Christophe Ena/Associated Press                巴黎以南约25英里的埃格利车站。周三，一名女子一边在Periscope上直播，一边跳到了火车下面。                 在流媒体直播应用Periscope的一系列视频中，她说自己的名字叫奥塞安(Océane)，19岁，在养老院工作。她坐在沙发上，抽着烟，和自己的猫玩耍，还展示了身上的刺青：左前臂上是一朵玫...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12trumpmandate/" target="nyt-mirror">政治外行？特朗普：我得到了人民的授权</a>
 </h2>
 <p>共和党人希望这个阶段的特朗普有点总统的样子，为大选争取女性选民，团结党内。但他仍然在集会和网上咆哮，并称这是支持者的“授权”。这是他精妙的竞选战略，还是赌博？                David Ryder for The New York Times                周六，唐纳德·J·特朗普在华盛顿州林登。即便已经牢牢锁定了共和党的提名，他仍在这里举行了竞选活动。                唐纳德·J·特朗普(Donald J. Trump)最近几天的行为——对众议院议长保罗·D·瑞安(Paul D. Ryan)发出政治威胁、在Twitter上骂人、攻击希拉里·克林顿...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160510/tc10skin/" target="nyt-mirror">给皮肤贴个膜，打败皱纹和眼袋（英文）</a>
 </h2>
 <p>一种由硅氧烷制成的“再造皮肤”可以在几秒钟之内消除皱纹和眼袋。测试研究中，尚没有发炎或过敏反应。产品预计可使用超过一天的时间。（中文网欢迎读者试译本文。）                Olivo Laboratories                《自然材料》上的研究插图，研究对化学合成的再造皮肤进行了报告。                摘要：一种由硅氧烷制成的“再造皮肤”薄膜，可以在几秒钟之内消除皱纹和眼袋。哈佛大学和麻省理工学院的科学家近日在《自然材料》上发表了这项产品的测试研究，在相关调查中，尚没有发炎或过敏反应。薄膜可使用超过一天的时间，有望通过美国食品药品监督管理局的市场检测...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160510/tc10queensland/" target="nyt-mirror">中国留学生抱团的“薄膜”，要如何破？</a>
-</h2>
-<p>本文作者在澳大利亚留学，发现很多中国学生爱搞小社会，所以难以融入大社会，去体验地道的本土文化。他希望找到克服隐形障碍的突破口，结果却遇到意想不到的困难。                Courtesy of JCU International                作者参加学校组织的“鼓圈”活动，此活动旨在增进国际学生彼此了解。                                    Courtesy of JCU International                    作者与来自其他国家的留学生在詹姆斯库克大学校园。                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
