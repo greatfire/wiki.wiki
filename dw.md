@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Inel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">神秘推特帐户"起底"中国名人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）该推特帐户公布的数据包括多名中国商界领袖的身份证号码、出生日期和地址。阿里巴巴创始人马云，万达集团董事长王健林等人都纷纷"躺枪"。《纽约时报》相关报道指出，据信，被公布身份证信息的还有被称作中国"防火墙之父"的方滨兴 。这大概是中国网上最大的敏感信息泄露事件。</p>
+<p>
+路透社无法独立证明这些被曝光数据的准确性。泄露人的推特账号是身份证的拼音@shenfenzheng。推特已经冻结了该账号。</p>
+<p>
+公众人物司马南接受路透社采访时证实了该帐户泄露的的确是他的身份证号码："我不知道别人的情况是怎么样的，不过泄露的的确是我在派出所登记的号码。"</p>
+<p>
+《纽约时报》报道，该媒体能够核实@shenfenzheng曝光的其中几人的身份证号的准确性，包括王健林、其妻林宁、其子王思聪以及阿里巴巴的马云。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257123/18215805" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18215805_404,00.jpg" alt="Jack Ma / Ma Yun Auftritt beim WEF in Davos 23.01.2015" title="@shenfenzheng公布了马云等商业大亨的私人信息。"></a>
+<p>@shenfenzheng公布了马云等商业大亨的私人信息。</p>
+</div>
+<p>中国公安部并没有回复路透社发出的置评请求。</p>
+<p>
+中国外交部发言人陆慷在例行发布会上被问及，如果@shenfenzheng曝光的数据是真的，中国认为谁应为此负责时回答，他也注意到了相关报道，但是不太了解具体情况。</p>
+<p>
+大连万达拒绝发表评论。阿里巴巴没有回应置评请求，路透社无法联系到方滨兴。</p>
+<p>
+在中国，购买和散布个人信息是违法的。不过在黑市上买卖这类信息颇为常见。</p>
+<p>
+目前尚不清楚是谁控制着这个推特账号。路透社找到的副本显示，@shenfenzheng曾在推特上写道："这些信息让你惊讶吗？我希望能唤起国人的思考，个人隐私在中国根本一文不值 "。</p>
+<p>
+网易科技报道指出，该账号早先发表的推文还称："要知道某个人的信息很容易，即使是名人，而获得普通人的数据就像买菜一样。"周四该账号被封。如果这些信息是准确的，可用于查找社交媒体和银行账户，同时也羞辱了保护数据的机构。</p>
+<p>
+路透社没有联系到推特对此进行置评。但推特规定，公布私人信息，比如身份证号码、私人电话号码、地址和其它的联系方式的帐号可能会被暂时或永久性被封。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Inel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">神秘推特帐户"起底"中国富豪</a>
 </h2>
 <p>
@@ -1036,66 +1075,6 @@ $('.share_whatsapp').show();
 若弹劾程序持续，罗塞夫将成为20多年来首位被罢黜的总统，同时结束工人党在巴西长达13年的执政地位。今年68岁的罗塞夫为经济学家，曾因参与反军政府独裁运动而在狱中受到虐待，并被指控参加"马克思主义游击组织"。罗塞夫表示，针对她的弹劾案是一场非法"政变"。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ImAm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜男足请“洋教” 挪威主帅走马上任</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）曾是德甲最佳射手的约恩·安德森（Jörn Andersen）将成为新一任朝鲜国家队主教练。这位前著名锋将的家人向挪威媒体NRK证实了这一消息。安德森此前执教奥地利乙级队萨尔茨堡队，并在那里工作到2015年12月。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%AA%E6%9D%A5%E7%9A%84%E4%BD%93%E8%82%B2%E5%A4%A7%E5%9B%BD%E6%9C%9D%E9%B2%9C%E8%BF%8E%E6%88%98%E4%BA%9A%E6%B4%B2%E6%9D%AF/a-18166573" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">未来的“体育大国”朝鲜迎战亚洲杯</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜的亚洲杯目标通常是展现热血与意志，或许再出人意料地赢韩、日一场，回国后宣传一番。然而，随着金正恩对朝鲜体育事业取得全球优异成绩的要求，“光荣的失败”恐怕已经不够。 (01.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E7%BB%BF%E8%8C%B5%E5%9C%BA%E4%B8%8A%E7%9A%84%E9%A6%96%E4%BD%8D%E6%9C%9D%E9%B2%9C%E7%90%83%E5%91%98/a-6112730" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国绿茵场上的首位朝鲜球员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>许多亚洲球员效力德甲联赛已经不是什么新鲜事。但是自七月初开始，德国足球队中首次有朝鲜人踢球，则引起人们的好奇。26岁的朝鲜青年郑大世自本赛季开始以来，一直在德国波鸿队效力。
-(14.10.2010)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/fifa%E8%87%B4%E4%BF%A1%E5%B9%B3%E5%A3%A4%E8%A6%81%E6%B1%82%E6%BE%84%E6%B8%85%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%88%90%E5%91%98%E5%8F%97%E7%BD%9A%E4%BC%A0%E8%A8%80/a-5907955" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">FIFA致信平壤要求澄清国家队成员受罚传言</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近日多家国际媒体报道朝鲜足球队教练和队员因南非世界杯战绩不佳受到惩罚。尽管没有来自朝鲜的任何证实以及独立报道，相关传言仍引起国际足联的重视。FIFA主席布拉特致信平壤政府，要求解释和澄清有关消息。 (13.08.2010)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>据其家人表示，安德森在朝鲜的工作合同为期一年。他本人两周前已经抵达朝鲜。</p>
-<p>
-据称，朝鲜希望聘请一名德国主帅，而安德森虽然原籍挪威，但1993年以来便持有德国护照。现年53岁的他在球员时代曾效力于多家德国俱乐部，其中包括纽伦堡、法兰克福、杜塞尔多夫、汉堡及德累斯顿。1990年，他在法兰克福队表现出色，攻入18球，成为德甲历史上第一位获得最佳射手称号的外籍球员。</p>
-<p>
-<b>执教最大成就：率领美因茨升级</b></p>
-<p>
-2009年，安德森作为教练成功带领美因茨俱乐部升入德甲。但新赛季开始后不久便被"炒鱿鱼"。此后，他还曾辗转执教奥伯豪森、门兴格拉德巴赫、奥芬巴赫及卡尔斯鲁厄。</p>
-<p>
-朝鲜队历史上曾两次进入世界杯决赛圈，分别是在1966年和2010年。目前该队在国际足联积分榜上排名112位。在不久前进行的2018年俄罗斯世界杯亚洲区预选赛中，朝鲜队未能小组出线，没有进入最后的"12强赛"。</p>
-<p>
-安德森在朝鲜将面临相当大的执教压力。媒体报道称，带领朝鲜队参加2010年南非世界杯的主教练金正勳因为战绩不佳，而在赛后被发配到矿场工作，其教练生涯也随之终止。</p>
-<p>
-在2010年世界杯上，朝鲜队与巴西队、葡萄牙队和科特迪瓦队分在一组。首战巴西队，朝鲜队发挥相当出色，最终仅1:2 小负。但是，在第二场比赛中，朝鲜队0：7大败于葡萄牙队，成为该届赛事比分最为悬殊的一场较量。小组赛最后一场0：3输给科特迪瓦后，朝鲜队以三战皆负的成绩被淘汰出局。</p>
-<p>
-<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
