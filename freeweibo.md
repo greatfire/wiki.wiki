@@ -50,6 +50,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3974702114504980" target="freeweibo-mirror">从不反对警察来酒店核实身份，每次我都很配合，虽然我所有的个人…</a>
+</h2>
+<p>从不反对警察来酒店核实身份，每次我都很配合，虽然我所有的个人信息在酒店刷完身份证的时候派出所就已经全部知道了，根本就不需要劳驾来一趟，但今天居然发现深圳的酒店推出了这样的纸质信息收集服务，住个酒店还得报家人信息，在这个出门担心自己和家人人身安全，没事儿就要盯紧了银行账户害怕被盗的...全文： http://m.weibo.cn/1657796645/3974702114504980<br><img src="http://ww4.sinaimg.cn/large/62cff825jw1f3tr72j4muj20yi1pcqm1.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3974691125048005" target="freeweibo-mirror">SPAM 先推荐段万金律师此文。雷洋䅁法医检验进行中，时间太…</a>
 </h2>
 <p>SPAM 先推荐段万金律师此文。雷洋䅁法医检验进行中，时间太忙，容后发文。http://t.cn/RqdpIgi<br><img src="http://ww4.sinaimg.cn/large/6b804b51gw1f3ts1h228oj20qo1bgq8q.jpg"></p>
@@ -125,12 +131,6 @@
 	<a href="https://freeweibo.com/weibo/3974611886668244" target="freeweibo-mirror">能行？//@张晨初艺术空间://@杨学林律师:坚决支持！</a>
 </h2>
 <p>能行？//@张晨初艺术空间://@杨学林律师:坚决支持！<br><br>RE: 【京衡律师所受理雷洋案】应雷洋亲属诚意要求，京衡律师事务所决定受理雷洋案刑事附带民事的诉讼代理，组成由杭州总部、上海所资深律师组成的5人小组，对雷洋家属进行法律援助，处理系列法律事务。昨晚2位律师已飞抵北京开展相关工作。由2位律师主办，其他律师参与调查和协办。http://t.cn/RqdG1dG<br><img src="http://ww2.sinaimg.cn/large/6b804b51gw1f3tfoknop3j20b40eut97.jpg"></p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3974611530611726" target="freeweibo-mirror">SPAM 雷洋即使真的嫖娼了，就应该死吗？</a>
-</h2>
-<p>SPAM 雷洋即使真的嫖娼了，就应该死吗？</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
