@@ -150,7 +150,7 @@ MDR电视台在报道中指出，李洋洁失踪和发现女尸的案情和两�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inab?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："欧洲议会的表决是强有力的政治信号"</a>
 </h2>
@@ -307,7 +307,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InDZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“南海紧张局势不是中方造成的”</a>
 </h2>
