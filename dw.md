@@ -469,7 +469,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImO3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国一点都不感到孤立”</a>
 </h2>
