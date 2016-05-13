@@ -21,7 +21,7 @@
 </h2>
 <p>中国政协原副主席、中共统战部原部长令计划涉嫌受贿、非法获取国家秘密、滥用职权一案，移送天津市人民检察院第一分院审查起诉。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_global_times_internet_regulator" target="bbc-mirror">《环球时报》网站因敏感民调被网信办要求整改</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>由于投资者对苹果电脑公司iPhone销售下滑感到担忧，苹果公司股票两年来首次跌破90美元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_trump_ryan_us_election" target="bbc-mirror">特朗普同国会众议长会面后说致力党内团结</a>
 </h2>
