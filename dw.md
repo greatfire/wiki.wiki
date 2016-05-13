@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1InDZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“南海紧张局势不是中方造成的”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国国防部网站周五报道，中国中央军委委员、中央军委联合参谋部参谋长房峰辉与美军参联会主席邓福德（Joseph Dunford）周四晚间进行加密视频通话时，就中美两军关系、地区安全形势等议题交换了意见，两人还谈及南海议题。</p>
+<p>
+房峰辉对邓福德表示："世界上没有哪个国家比中国更重视南海航行自由，更希望南海和平稳定。目前南海紧张局势不是中方造成的，要避免对两国两军关系造成损害的行为。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%82%B9%E9%83%BD%E4%B8%8D%E6%84%9F%E5%88%B0%E5%AD%A4%E7%AB%8B/a-19252243" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国一点都不感到孤立”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南海仲裁案裁决将至，中国外交部加强舆论攻势。中国外交部一名高级官员本周四表示，中国有关对南海仲裁案不接受、不参与、不承认、不执行的立场得到国际社会的广泛支持，有关仲裁法院对该案没有管辖权。 (12.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E8%81%AA%E6%98%8E%E7%9A%84%E8%AE%A9%E6%AD%A5/a-19250668" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：聪明的让步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在与中国的南海争端问题上，新菲律宾总统不想继续通过挑衅而激化矛盾。德国之声专栏作者泽林认为，从长远角度看这是聪明的一步棋。 (12.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E8%A1%A8%E7%A4%BA%E6%84%BF%E4%B8%8E%E8%8F%B2%E6%96%B0%E5%BD%93%E9%80%89%E6%80%BB%E7%BB%9F%E5%85%B1%E5%90%8C%E8%A7%A3%E5%86%B3%E4%B8%BB%E6%9D%83%E5%86%B2%E7%AA%81/a-19248061" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京表示愿与菲新当选总统共同解决主权冲突</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京方面表示，希望能与菲律宾新当选的总统杜特尔特一同解决南中国海主权争端，但同时又强调，双方是否能缓解冲突主要在于菲方。
+(10.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%88%AA%E8%A1%8C%E8%87%AA%E7%94%B1-%E7%BE%8E%E5%86%9B%E8%88%B0%E9%A9%B6%E5%85%A5%E6%B0%B8%E6%9A%91%E7%A4%81%E9%99%84%E8%BF%91%E6%B0%B4%E5%9F%9F/a-19246700" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第三次“航行自由”: 美军舰驶入永暑礁附近水域 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国防部官员表示，一艘美军战舰本周二在南中国海永暑礁附近水域巡航。中国外交部对此表示反对。数天前，中国一名高级外交官表示，有关国家如果试图对中国施压或抹黑，作用将像弹簧一样，“压力越大，反弹力越大”。 (10.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中美目前因南海议题处于高度紧张状态，双方互指对方在南海推动军事化。中国近期在南海争议海域大规模填海造岛并进行建设，而美国则加强在该海域的巡逻及军演。</p>
+<p>
+本周二（5月10日），在美国海军的"劳伦斯"驱逐舰驶近位于南海的争议岛礁后，中国立即派两架歼-11战斗机及1架运-8警戒机赶赴该海域巡逻。中国外交部发言人陆慷在当日的例行记者会上表示，美方军舰的行为"威胁了中国主权和安全利益，危及岛礁人员及设施安全，损害地区和平稳定"。中方还批评，美国打着"航行和飞跃自由"的旗号，在南海"炫耀武力"，才是对南海和平稳定及航行和飞跃自由的最大威胁。</p>
+<p>
+美国国防部则表示，最近一次的"自由航行"行动是为了挑战试图限制南海航行权利的中国、台湾和越南的"过度海洋主张"。</p>
+<p>
+中国对南海多数海域提出主权要求，每年航经该海域的货物总值高达5万亿美元。菲律宾、越南、马来西亚、台湾、文莱对南海海域提出的主权声索也互有重叠。</p>
+<p>
+房峰辉对邓福德强调："目前南海紧张局势不是中方造成的，要避免对两国两军关系造成损害的行为。"他呼吁从中美关系大局来看待南海及地区安全问题，继续加强战略沟通，深化务实合作，"以建设性方式加以控管，避免军事领域的问题干扰两国关系发展"。</p>
+<p>
+中国官方媒体新华社引述邓福德表示，美方愿与中方加强对话，建立有效的风险管控机制，共同致力于通过和平方式保持南海稳定，希望南海所有当事方保持克制，防止紧张局势升级。</p>
+<p>
+<strong>中国呼吁澳洲不选边站</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19255437/19255389" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19255389_404,00.jpg" alt="Singapur Admiral Sun Jianguo" title="中国中央军委联合参谋部副参谋长孙建国"></a>
+<p>中国中央军委联合参谋部副参谋长孙建国</p>
+</div>
+<p>中国中央军委联合参谋部副参谋长孙建国在另一场会议上，也与澳大利亚国防军副司令格里斯（Ray Griggs）讨论及南海议题。</p>
+<p>
+澳大利亚总理特恩布尔(Malcolm Turnbull)周四对美国近期在南海的巡逻行动表示支持。该国一直以来支持美国在该海域所主导的自由航行活动。</p>
+<p>
+中国国防部透露，孙建国对格里斯表示，南海问题不是也不应成为中国与澳大利亚之间的问题，希望"澳方恪守在南海有关争议上不选边站的承诺，不参与、不做任何有损地区和平稳定和中澳关系的事"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IlVX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一位德国“老68”如是说</a>
 </h2>
 <p>
@@ -989,38 +1081,6 @@ rechts
 <i>布朗德（Michael Brand)是基民盟/基社盟议会党团成员，也是德国联邦议院人权与人道主义援助委员会。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ill4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马文件数据库 3万中国人士榜上有名</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）于今年四月曝光"巴拿马文件"的国际调查记者同盟（ICIJ）本周稍早之前公布了相关数据库，揭露逾20万笔离岸账户细节供民众查阅，其中与中国有关的境外公司共4188家。《南华早报》报道指出，数据库中的中国人士高达3.3万人。此外，资料内容还显示，涉及此次"巴拿马文件"的香港人士及法人接近2.6万，占总体的10%，仅次于中国；台湾则有1.96万个人及公司"榜上有名"。</p>
-<p>
-ICIJ表示，该数据库是巴拿马法律服务公司莫萨克•冯赛卡（Mossack Fonseca）外泄的1150万笔数据中的一小部分，数据库中揭露超过36万涉案人士和公司信息。</p>
-<p>
-今年四月曝光的"巴拿马文件"在全球引起轩然大波，被点名的政要包括俄罗斯总统普京、英国首相卡梅伦等。冰岛总理古恩劳格松（Sigmundur David Gunnlaugsson） 及西班牙工业部长索里亚（Jose Manuel Soria）更因被指涉"巴拿马文件"而丢了乌纱帽。这份文件是由一份自称"无名氏"（John Doe）的神秘人士所提供，全份数据仅限ICIJ以及部分国际媒体查阅。 </p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19249826/19165028" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19165028_404,00.jpg" alt="Island Premier Sigmundur David Gunnlaugsson in Reykjavik" title="冰岛总理古恩劳格松因卷入“巴拿马文件”辞职下台"></a>
-<p>冰岛总理古恩劳格松因卷入“巴拿马文件”辞职下台</p>
-</div>
-<p>ICIJ周一表示，随着全球打击海外偷漏税的力度加大，开设匿名空壳公司的风气盛行，该组织为了"公众利益"决定在数据库中公开部分信息。这份数据库"允许使用者浏览那些借助莫萨克•冯赛卡公司及其它媒介，利用或滥用离岸公司隐秘性的企业和个人的资料库"。</p>
-<p>
-公众可以在数据库中搜寻企业或个人的姓名及地址，系统还会显示相互之间的关联，但除了姓名外并不会提供公司背后所有者的身份细节，也不会公布帐户内的资产金额。</p>
-<p>
-据统计，数据库中的公司和关系人主要来自中国、中东、拉丁美洲和中东。香港媒体报道，连同澳门在内，中港澳台有近8万关系人及公司涉及此次"巴拿马文件"，占全球整体人数逾三成。 </p>
-<p>
-香港《苹果日报》报道称，在ICIJ最新公布的数据库中，不少人与中国高级官员的拼音相同，例如财政部长楼继伟（Lou Jiwei）、国家民族事务委员会前主任王正伟（Wang Zhengwei）、工业和信息化部部长苗圩（Miao Wei）。其他与国务院内官员拼音相同的名字也出现在数据库中，如国务委员兼国务院秘书长杨晶（Yang Jing）、国务委员王勇（Wang Yong）、水利部部长陈雷（Chen Lei）、计生委主任李斌（Li Bin）等。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
