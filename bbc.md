@@ -39,7 +39,7 @@
 </h2>
 <p>法国新劳工法将赋予打工仔下班后“离线权”，免受老板追杀、公事滋扰。行得通吗？面对全球竞争，这是否搬起石头砸自己的脚？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台总统府严正驳斥</a>
 </h2>
