@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_hongkong_pangolins" target="bbc-mirror">香港查获走私冷藏穿山甲及鳞片数百公斤</a>
+</h2>
+<p>香港海关及水警侦破一宗涉嫌利用快艇走私案件，检获怀疑属于濒危物种的冷藏穿山甲和穿山甲的鳞片，分别重约345公斤及16公斤。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_mao_red_book" target="bbc-mirror">文革纪事：“红宝书”如何红遍西方？</a>
 </h2>
 <p>《毛主席语录》为何能抓住西方人的想象力，成为他们干革命的指路明灯或者是反叛的时尚标签？</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>台湾台北地检署以“驳回”方式回应限制总统马英九在卸任之后出境引起了争议，被批评说是“离谱”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160513_fooc_ban_work_emails" target="bbc-mirror">记者来鸿：下班失联  享受清闲</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>总统罗塞夫被停职后，新上任的代理总统米歇尔·特梅尔向全国发出呼吁，促请民众信任巴西重振经济的能力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_france_no_confidence_vote" target="bbc-mirror">法国劳工改革：政府渡过不信任投票危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_trump_ryan_us_election" target="bbc-mirror">特朗普同国会众议长会面后说致力党内团结</a>
 </h2>
 <p>共和党总统提名热门人选特朗普和国会众议院议长共和党人保罗·瑞安会面后发表声明说，他们“完全致力于”共和党团结。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_rousseff_brazil_impeachment" target="bbc-mirror">巴西总统弹劾：罗塞夫指弹劾是“政变”</a>
-</h2>
-<p>巴西总统罗塞夫指责对她的弹劾是一场“政变”和“小题大做”，她否认她犯下任何罪行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
