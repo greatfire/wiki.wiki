@@ -45,7 +45,7 @@
 </h2>
 <p>巴西总统罗塞夫指责对她的弹劾是一场“政变”和“小题大做”，她否认她犯下任何罪行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_hangout_wei_zexi" target="bbc-mirror">视频讨论：魏则西事件能否推动行业改变？</a>
 </h2>
