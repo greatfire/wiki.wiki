@@ -21,7 +21,7 @@
 </h2>
 <p>塞内加尔职业外交官萨穆拉(Samba Diouf Samoura) 被任命为国际足球首位女秘书长。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_germany_russia_hackers" target="bbc-mirror">俄国被指对德国议会电脑系统策划黑客攻击</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>《毛主席语录》为何能抓住西方人的想象力，成为他们干革命的指路明灯或者是反叛的时尚标签？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hackers_macau" target="bbc-mirror">视频：中国黑客云集澳门揭网络弱点</a>
 </h2>
