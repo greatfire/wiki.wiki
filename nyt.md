@@ -128,13 +128,13 @@
 </h2>
 <p>这是一个政客纷纷丢掉领带，解开领扣的时代。特朗普却偏偏反潮流而动。他刻意把自己打扮成一个老派的样子，成为政界着装新规则中的一个例外。                Mandel Ngan/Agence France-Presse — Getty Images                他们都没打领带，左起：小约瑟夫·R·拜登副总统、驻华大使马克斯·鲍卡斯、奥巴马总统、国务卿约翰·克里和财政部长雅各布·J·卢在与中国国家主席习近平共进晚餐之后。                                    Chris Jackson/Getty Images             ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/tc12cats/" target="nyt-mirror">比利时小镇的“抛猫节”（英文）</a>
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/c12iht-edmurong/" target="nyt-mirror">中国中产阶级的焦虑</a>
 </h2>
