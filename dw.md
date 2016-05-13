@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Inel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">神秘推特帐户"起底"中国富豪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）该推特帐户公布的数据包括多名中国商界领袖的身份证号码、出生日期和地址。阿里巴巴创始人马云，万达集团董事长王健林等人都纷纷"躺枪"。《纽约时报》相关报道指出，据信，被公布身份证信息的还有被称作中国"防火墙之父"的方滨兴 。这大概是中国网上最大的敏感信息泄露事件。</p>
+<p>
+路透社无法独立证明这些被曝光数据的准确性。泄露人的推特账号是身份证的拼音@shenfenzheng。推特已经冻结了该账号。</p>
+<p>
+公众人物司马南接受路透社采访时证实了该帐户泄露的的确是他的身份证号码："我不知道别人的情况是怎么样的，不过泄露的的确是我在派出所登记的号码。"</p>
+<p>
+《纽约时报》报道，该媒体能够核实@shenfenzheng曝光的其中几人的身份证号的准确性，包括王健林、其妻林宁、其子王思聪以及阿里巴巴的马云。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257123/18215805" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18215805_404,00.jpg" alt="Jack Ma / Ma Yun Auftritt beim WEF in Davos 23.01.2015" title="@shenfenzheng公布了马云等商业大亨的私人信息。"></a>
+<p>@shenfenzheng公布了马云等商业大亨的私人信息。</p>
+</div>
+<p>中国公安部并没有回复路透社发出的置评请求。</p>
+<p>
+中国外交部发言人陆慷在例行发布会上被问及，如果@shenfenzheng曝光的数据是真的，中国认为谁应为此负责时回答，他也注意到了相关报道，但是不太了解具体情况。</p>
+<p>
+大连万达拒绝发表评论。阿里巴巴没有回应置评请求，路透社无法联系到方滨兴。</p>
+<p>
+在中国，购买和散布个人信息是违法的。不过在黑市上买卖这类信息颇为常见。</p>
+<p>
+目前尚不清楚是谁控制着这个推特账号。路透社找到的副本显示，@shenfenzheng曾在推特上写道："这些信息让你惊讶吗？我希望能唤起国人的思考，个人隐私在中国根本一文不值 "。</p>
+<p>
+网易科技报道指出，该账号早先发表的推文还称："要知道某个人的信息很容易，即使是名人，而获得普通人的数据就像买菜一样。"周四该账号被封。如果这些信息是准确的，可用于查找社交媒体和银行账户，同时也羞辱了保护数据的机构。</p>
+<p>
+路透社没有联系到推特对此进行置评。但推特规定，公布私人信息，比如身份证号码、私人电话号码、地址和其它的联系方式的帐号可能会被暂时或永久性被封。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Inab?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："欧洲议会的表决是强有力的政治信号"</a>
 </h2>
 <p>
@@ -102,7 +141,7 @@
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InOP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德议员在议会中朗读波默曼“恶俗诗”</a>
 </h2>
@@ -1058,42 +1097,6 @@ $('.share_whatsapp').show();
 <p>
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ImAF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚“基本确认”两块新残片来自MH370</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）两块残片的发现地点分别为南非莫塞尔湾（Mossel Bay)和毛里求斯的罗格里德斯岛（Rodrigues Island)。澳大利亚运输安全局的实验室对此进行了分析研究。专家认为，在南非找到的残片是一个飞机发动机整流罩，是劳斯莱斯引擎模板的一部分，与马航所使用的模板一致。在毛里求斯发现的残片是飞机主机舱"办公桌"的装饰压板，与R1机舱门连接。这样的压板，除马航外没有其它波音777的客户在使用。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19251387/18692918" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18692918_404,00.jpg" alt=" La Reunion Fund wrackteil Flug MH370" title="法属留尼汪岛上发现的疑似马航MH370机翼残片"></a>
-<p>法属留尼汪岛上发现的疑似马航MH370机翼残片</p>
-</div> <p>
-去年7月，与毛里求斯相邻的法属留尼汪岛(La Réunion)上首次发现一块疑似马航MH370机翼残片。该残片后被认定为襟副翼。去年12月和今年2月，莫桑比克相距220公里的两处地方分别发现一块飞机残片。澳大利亚运输安全局今年三月表示，这两块残片"基本确认"来自失踪的MH370航班飞机。其中一块残片上有"No Step"字样，是波音777飞机的稳定板，和马航使用的一致。另一块残片上有一个数字，是波音777飞机右机翼的襟翼滑轨。</p>
-<p>
-<b>已搜索10.5万平方公里水域</b></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19251387/19251249" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19251249_404,00.jpg" alt="Australien Experten fast sicher über MH370-Trümmerteile" title="莫桑比亚海岸发现的飞机残片"></a>
-<p>莫桑比亚海岸发现的飞机残片</p>
-</div> 
-<p>
-澳大利亚领导着在南印度洋搜索马航MH370的行动，迄今已搜寻了10.5万平方公里的海域。澳大利亚、马来西亚和中国表示，如果完成了对先前确定的12万平方公里区域的搜索而毫无发现，那么可能会放弃继续搜索。</p>
-<p>
-在位于基尔的德国国家海洋地球科学研究中心/基尔海姆霍兹海洋研究中心近日发表新报告，认为马航MH370飞机的坠毁地点位于印度洋上现搜索区以北。该报告已呈交澳大利亚搜索协调处。</p>
-<p>
-马航MH370航班波音777型飞机2014年3月8日失踪，机上载有239人，其中大多数是中国人。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
