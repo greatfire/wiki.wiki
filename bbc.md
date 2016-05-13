@@ -21,7 +21,7 @@
 </h2>
 <p>总统罗塞夫被停职后，新上任的代理总统米歇尔·特梅尔向全国发出呼吁，促请民众信任巴西重振经济的能力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_france_no_confidence_vote" target="bbc-mirror">法国劳工改革：政府渡过不信任投票危机</a>
 </h2>
