@@ -57,7 +57,7 @@
 </h2>
 <p>BBC中文网向您展示一个普通年轻人在文革岁月中的普通一天。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160512_taiwanletter_frogman_armedforces" target="bbc-mirror">台湾来鸿：好男不当兵、好铁不打钉？</a>
 </h2>
