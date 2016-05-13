@@ -125,7 +125,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IlVX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一位德国“老68”如是说</a>
 </h2>
@@ -203,7 +203,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1In4J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">申根区多国延长边检时效</a>
 </h2>

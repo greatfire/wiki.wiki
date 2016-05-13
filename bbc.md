@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_baidu_medical_debate_hangout" target="bbc-mirror">特稿：反思魏则西事件 应鼓励办非盈利医院</a>
+</h2>
+<p>参与BBC中文网谷歌环聊的嘉宾指出，本次调查并未将百度的医疗竞价排名定性为广告；科室外包现象存在隐蔽性和监管难的问题；中国未来应鼓励社会资本办非盈利性机构。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
 </h2>
 <p>中国政协原副主席、中共统战部原部长令计划涉嫌受贿、非法获取国家秘密、滥用职权一案，移送天津市人民检察院第一分院审查起诉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_eu_turkey_visa_deal" target="bbc-mirror">容克：土耳其若不履行协议 免签计划就告吹</a>
 </h2>
 <p>欧盟委员会主席容克说，如果土耳其不能履行和欧盟达成的协定，土耳其人在欧洲旅行时免签证的计划就会中止。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_china_us_cyber_talk" target="bbc-mirror">中美举行网络安全高级专家组会谈</a>
-</h2>
-<p>自中美去年9月达成《打击网络犯罪及相关事项指导原则》后，双方召开网络国际规则高级别专家组首次会议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
