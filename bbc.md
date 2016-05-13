@@ -45,7 +45,7 @@
 </h2>
 <p>参与BBC中文网谷歌环聊的嘉宾指出，本次调查并未将百度的医疗竞价排名定性为广告；科室外包现象存在隐蔽性和监管难的问题；中国未来应鼓励社会资本办非盈利性机构。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>总统罗塞夫被停职后，新上任的代理总统米歇尔·特梅尔向全国发出呼吁，促请民众信任巴西重振经济的能力。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_france_no_confidence_vote" target="bbc-mirror">法国劳工改革：政府渡过不信任投票危机</a>
 </h2>
