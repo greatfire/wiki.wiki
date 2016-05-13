@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160513_press_review" target="bbc-mirror">英媒：中国秘密准备拯救英国核电站项目</a>
+</h2>
+<p>英国媒体关注在英国欣克利角核电项目中，北京秘密准备拯救陷入困境的这个核电项目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_taipei_dome_ma" target="bbc-mirror">台湾检方“驳回”限制马英九出境惹争议</a>
 </h2>
 <p>台湾台北地检署以“驳回”方式回应限制总统马英九在卸任之后出境引起了争议，被批评说是“离谱”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_cult_rev_cartoon" target="bbc-mirror">漫画视频：我在文革岁月里的一天</a>
 </h2>
 <p>BBC中文网向您展示一个普通年轻人在文革岁月中的普通一天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160512_taiwanletter_frogman_armedforces" target="bbc-mirror">台湾来鸿：好男不当兵、好铁不打钉？</a>
-</h2>
-<p>一位台湾立法委员质询国防部“蛙人训练太痛苦”的发言，再次引起了台湾有关服兵役的问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
