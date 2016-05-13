@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160513_apple_didi_investment" target="bbc-mirror">苹果10亿美元投资中国打车服务公司滴滴出行</a>
+</h2>
+<p>作为优步（Uber）在中国主要竞争者的滴滴出行表示，这是该公司目前为止最大的一笔投资；苹果则认为此次合作将有助了解中国市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_brazil_impeachment_temer" target="bbc-mirror">巴西总统弹劾：代理领袖特梅尔呼吁民众信任</a>
 </h2>
 <p>总统罗塞夫被停职后，新上任的代理总统米歇尔·特梅尔向全国发出呼吁，促请民众信任巴西重振经济的能力。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160512_press_review_obama_hiroshima" target="bbc-mirror">英媒：奥巴马访日“人在广岛眼望中国”</a>
 </h2>
 <p>《金融时报》说，美国总统奥巴马本亚洲之行将面临贸易和海上纠纷等难题。《每日电讯报》说，英国女王有关中国官员“无礼”讲话曝光，都是她那把雨伞惹的祸。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_romania_us_missile_defence" target="bbc-mirror">美国将在罗马尼亚启动神盾导弹防御系统</a>
-</h2>
-<p>北约将在罗马尼亚南部的一处基地举行仪式，标志陆基神盾弹道导弹防御系统正式开始运作。俄国说，此举违反了1987年签署的中程导弹条约。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
