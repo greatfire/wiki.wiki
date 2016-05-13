@@ -69,7 +69,7 @@
 </h2>
 <p>台湾台北地检署以“驳回”方式回应限制总统马英九在卸任之后出境引起了争议，被批评说是“离谱”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160513_fooc_ban_work_emails" target="bbc-mirror">记者来鸿：下班失联  享受清闲</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>参与BBC中文网谷歌环聊的嘉宾指出，本次调查并未将百度的医疗竞价排名定性为广告；科室外包现象存在隐蔽性和监管难的问题；中国未来应鼓励社会资本办非盈利性机构。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
 </h2>
