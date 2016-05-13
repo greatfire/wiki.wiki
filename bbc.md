@@ -21,7 +21,7 @@
 </h2>
 <p>塞内加尔职业外交官萨穆拉(Samba Diouf Samoura) 被任命为国际足球首位女秘书长。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_germany_russia_hackers" target="bbc-mirror">俄国被指对德国议会电脑系统策划黑客攻击</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国外交部驻香港特派员公署副特派员宋如安星期五（5月13日）表示，中国人大常委会委员长张德江下周将专门到香港出席“一带一路”的高峰论坛，这显示了中国政府对“一带一路”倡议的重视。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160513_apple_didi_investment" target="bbc-mirror">苹果10亿美元投资中国打车服务公司滴滴出行</a>
 </h2>
