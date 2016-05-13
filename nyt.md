@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160513/t13weekinpictures/" target="nyt-mirror">一周图片精选：朝鲜工厂的女工</a>
+</h2>
+<p>巴基斯坦的集体婚礼；美国遭遇龙卷风侵袭；朝鲜劳动党七大；巴西总统面临弹劾；菲律宾总统大选；拉帕尔马加超级马拉松赛。……图片讲述一周不可错过的新闻事件。                Ed Jones/Agence France-Presse — Getty Images                朝鲜平壤，周一，在平壤的一家工厂，工人在处理蚕丝。朝鲜执政党劳动党今日举办了其36年来的首次全国代表大会。政府邀请了外国新闻媒体访问朝鲜，向他们炫耀自己的工厂，但不允许记者参与大会。                巴基斯坦135对新人的集体婚礼；美国遭遇龙卷风侵袭；朝鲜劳动党举行全国代表大会；巴西...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160513/c13bruni/" target="nyt-mirror">奥巴马的华丽告别</a>
 </h2>
 <p>在总统任期的最后阶段，奥巴马用直率而又充满情感的告别方式，对问题重重的民主制度进行反思，给美国上了一节犀利而有力量的公民课。                    Earl Wilson/The New York Times                    弗兰克·布鲁尼                    进入总统任期的最后阶段，贝拉克·奥巴马已经不太可能在立法领域拿出多少富有意义的成果。但他却在给我们上一节犀利而颇具力量的公民课。就拿他上周在霍华德大学(Howard University)毕业典礼上的发言来说。尽管其中不乏此类演讲中常见的对勤奋的赞美，但也有不少警醒之语，指出了他看...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>关于包皮环切手术的正反两方面观点都有些道理，但也都缺乏足以让人信服的证据。这是一个事关健康、性和宗教的决定，说到底，还是一个个人的决定。                Illustration by Alvaro Dominguez; Photos by Lotus Images, Picsfive/shutterstock                                切还是不切？2012年，美国儿科学会(American Academy of Pediatrics)宣布，男孩做包皮环切手术的好处大于风险。他们提到，虽然其健康收益没有大到应该建议所有男性都割包皮的地步，但也已...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/cc12cartoons-love/" target="nyt-mirror">高墙内的世界（五）：不可剥夺的自由</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/tc12cats/" target="nyt-mirror">比利时小镇的“抛猫节”（英文）</a>
 </h2>
 <p>小镇伊普尔曾经把猫从钟塔上扔下来以减少它们的数量。如今，他们反而为猫举办主题活动。在三年一度的游行之后，在钟塔上改为玩具猫“行刑”。（中文网欢迎读者试译本文。）                Illustration by Cari Vander Yacht; Photo by Inna Astakhova / shutterstock.com                                                    Rex Features, via Associated Press                    去年五月，比利时伊普尔的猫咪大游行。中世纪...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/c12iht-edmurong/" target="nyt-mirror">中国中产阶级的焦虑</a>
-</h2>
-<p>他们焦虑贬值的财产、糟糕的空气、质量可疑的食物，甚至想离开中国。他们抱怨制度，却不愿意看到制度改变，因为他们正是体制的受益者。                    Belinda Mason                    慕容雪村                    香港——“你的钱是怎么转出去的？”大约两个月前，有朋友这样问我。我告诉他，每次从中国大陆到香港，我都会随身携带2万人民币——这是合法的上限——然后把它换成港币存进香港银行。这位朋友听后无语，他是有钱人，这样的笨办法对他显然并不合适。最近一年来，因为股市的持续下跌和人民币的汇率日渐走低，许多中国人都希望把钱转移到境外。中...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
