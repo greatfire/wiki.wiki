@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_brazil_impeachment_temer" target="bbc-mirror">巴西总统弹劾：代理领袖特梅尔呼吁民众信任</a>
+</h2>
+<p>总统罗塞夫被停职后，新上任的代理总统米歇尔·特梅尔向全国发出呼吁，促请民众信任巴西重振经济的能力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_france_no_confidence_vote" target="bbc-mirror">法国劳工改革：政府渡过不信任投票危机</a>
 </h2>
 <p>法国反对派在发生对有争议的劳工改革的街头抗议后提出对政府的不信任案投票，但法国政府渡过了危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_romania_us_missile_defence" target="bbc-mirror">美国将在罗马尼亚启动神盾导弹防御系统</a>
 </h2>
 <p>北约将在罗马尼亚南部的一处基地举行仪式，标志陆基神盾弹道导弹防御系统正式开始运作。俄国说，此举违反了1987年签署的中程导弹条约。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160512_fooc_china_abortion_police" target="bbc-mirror">记者来鸿：重塑中国基层计生干部大军</a>
-</h2>
-<p>一胎化政策最显眼的特征之一曾是无处不在的基层计生干部。放开二胎了，原来开罚单、查超生的人去干什么？兼职“圣诞老人”？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
