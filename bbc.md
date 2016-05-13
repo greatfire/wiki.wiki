@@ -21,7 +21,13 @@
 </h2>
 <p>美国海军宣布，伊朗在波斯湾短暂扣留10名美国水兵事件中，这些水兵的指挥官已被解除职务。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_ana_taiwan_president_ma_eight_eightyears" target="bbc-mirror">台湾总统马英九的两千八百多个日子</a>
+</h2>
+<p>五月二十日，台湾总统马英九将卸任，他曾经是政治明星，也达到了他政治生涯的巅峰，但他在任内支持度却跌到谷底。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_hongkong_pangolins" target="bbc-mirror">香港查获走私冷藏穿山甲及鳞片数百公斤</a>
 </h2>
@@ -57,19 +63,19 @@
 </h2>
 <p>法国新劳工法将赋予打工仔下班后“离线权”，免受老板追杀、公事滋扰。行得通吗？面对全球竞争，这是否搬起石头砸自己的脚？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台总统府严正驳斥</a>
 </h2>
 <p>对于台湾前总统李登辉发言“九二共识不存在”，台湾总统府透过发言人陈以信严正驳斥，认为要面对历史。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台湾总统府驳斥</a>
 </h2>
 <p>对于台湾前总统李登辉发言“九二共识不存在”，台湾总统府透过发言人陈以信严正驳斥，认为要面对历史。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_baidu_medical_debate_hangout" target="bbc-mirror">特稿：反思魏则西事件 应鼓励办非盈利医院</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 民主派议员获邀见面</a>
 </h2>
 <p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hongkong_song_ruan" target="bbc-mirror">视频：宋如安谈香港“一带一路”高峰论坛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_france_no_confidence_vote" target="bbc-mirror">法国劳工改革：政府渡过不信任投票危机</a>
 </h2>
 <p>法国反对派在发生对有争议的劳工改革的街头抗议后提出对政府的不信任案投票，但法国政府渡过了危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160512_apple_shares" target="bbc-mirror">苹果公司股票两年来首次跌破90美元</a>
-</h2>
-<p>由于投资者对苹果电脑公司iPhone销售下滑感到担忧，苹果公司股票两年来首次跌破90美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
