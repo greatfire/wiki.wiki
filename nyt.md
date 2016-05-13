@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13xp-butler/" target="nyt-mirror">发帖呼吁“绞死奥巴马”，特朗普前管家被查</a>
+</h2>
+<p>塞内卡尔在特朗普的马阿拉歌庄园工作多年，他被曝光在Facebook发表了多篇帖子，称奥巴马是个“肯尼亚骗子”和“败类”，并呼吁绞死他。特勤局已对此展开调查。                Eric Thayer for The New York Times                安东尼·塞内卡尔在佛罗里达州棕榈滩的马阿拉歌庄园内。他曾长期担任特朗普的管家。                美国特勤局(Secret Service)表示，该机构将对一位为唐纳德·J·特朗普(Donald J. Trump)长年服务的管家展开调查。后者此前在Facebook上发表了多篇包含粗俗言语和称谓的帖子...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13brazilqanda/" target="nyt-mirror">六个问题带你迅速了解巴西总统弹劾案</a>
 </h2>
 <p>巴西参议院日前表决，同意对总统迪尔玛·罗塞夫启动弹劾程序，她将停职180天。罗塞夫具体面临什么样的指控？如果参议院判其有罪，她是否会入狱？时报问答带你迅速了解。                Fernando Bizerra Jr./European Pressphoto Agency                周二，巴西总统迪尔玛·罗塞夫在巴西首都巴西利亚。                 问：迪尔玛·罗塞夫(Dilma Rousseff)为何面临弹劾程序？她被控违反了预算法，目的是在她预计会很激烈的2014年连任竞选前掩盖财政赤字，从行政部门掌控的银行借钱以便为国内项目提供资金，且未经...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12trumpmandate/" target="nyt-mirror">政治外行？特朗普：我得到了人民的授权</a>
 </h2>
 <p>共和党人希望这个阶段的特朗普有点总统的样子，为大选争取女性选民，团结党内。但他仍然在集会和网上咆哮，并称这是支持者的“授权”。这是他精妙的竞选战略，还是赌博？                David Ryder for The New York Times                周六，唐纳德·J·特朗普在华盛顿州林登。即便已经牢牢锁定了共和党的提名，他仍在这里举行了竞选活动。                唐纳德·J·特朗普(Donald J. Trump)最近几天的行为——对众议院议长保罗·D·瑞安(Paul D. Ryan)发出政治威胁、在Twitter上骂人、攻击希拉里·克林顿...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12hiroshimaessay/" target="nyt-mirror">奥巴马广岛行，唤醒历史深处的幽灵</a>
-</h2>
-<p>对日本和美国来说，即使作为坚实的盟友，有关广岛原子弹的不同解读和分歧仍无法消弭。奥巴马选择访问广岛，重新唤起了历史深处的忧思，两国对待这一事件的态度有何转变？                U.S. Army, via Hiroshima Peace Memorial Museum, via Associated Press                1945年8月6日，原子弹爆炸约一小时后，日本广岛上方升起蘑菇云。                                    Stanley Troutman/Associated Press                   ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

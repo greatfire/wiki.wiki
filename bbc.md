@@ -17,17 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
+</h2>
+<p>中国政协原副主席、中共统战部原部长令计划涉嫌受贿、非法获取国家秘密、滥用职权一案，移送天津市人民检察院第一分院审查起诉。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_global_times_internet_regulator" target="bbc-mirror">《环球时报》网站因敏感民调被网信办要求整改</a>
+</h2>
+<p>消息指，《环球时报》旗下网站因为发布“武力统一台湾”的民调而被中共网信办通报要求整改。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_us_south-china-sea_military" target="bbc-mirror">中美参谋长视频通话“同意加强南海风险管控”</a>
+</h2>
+<p>中共中央军委联合参谋部参谋长房峰辉表示，世界上没有哪个国家比中国更重视南海航行自由，更希望南海和平稳定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 反对党议员获邀见面</a>
 </h2>
 <p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 民主派议员获邀见面</a>
 </h2>
 <p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hongkong_song_ruan" target="bbc-mirror">视频：宋如安谈香港“一带一路”高峰论坛</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_china_us_cyber_talk" target="bbc-mirror">中美举行网络安全高级专家组会谈</a>
 </h2>
 <p>自中美去年9月达成《打击网络犯罪及相关事项指导原则》后，双方召开网络国际规则高级别专家组首次会议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_ana_leiyang_miss_the_points" target="bbc-mirror">观察：雷洋事件 舆论风暴眼中的盲点</a>
-</h2>
-<p>嫖娼中被抓与执法中死亡、当事警方主导话语与规避接受调查、媒体与全民“井喷式”关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府将公布对BBC“重大调整”计划</a>
-</h2>
-<p>在英国广播公司（BBC）皇家特许状更新之际，英国政府即将公布对BBC运作管理的“重大调整”计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府公布对BBC“重大调整”计划</a>
-</h2>
-<p>在英国广播公司（BBC）皇家特许状更新之际，英国政府公布了对BBC运作管理的“重大调整”计划。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
