@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_putian_hospitals_dark_secrets" target="bbc-mirror">访谈：莆田系医院的医生揭行业盈利内幕</a>
+</h2>
+<p>魏则西事件引爆了公众对莆田系私营医院的积怨，但也有经济学者认为莆田系即使有问题也强过公立医院。BBC中文网采访了一位曾经在莆田系医院工作过的医生和一名在莆田系医院看过病的患者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_fifa_appointment" target="bbc-mirror">国际足联任命首位女秘书长</a>
 </h2>
 <p>塞内加尔职业外交官萨穆拉(Samba Diouf Samoura) 被任命为国际足球首位女秘书长。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_germany_russia_hackers" target="bbc-mirror">俄国被指对德国议会电脑系统策划黑客攻击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hongkong_song_ruan" target="bbc-mirror">视频：宋如安谈香港“一带一路”高峰论坛</a>
 </h2>
 <p>中国外交部驻香港特派员公署副特派员宋如安星期五（5月13日）表示，中国人大常委会委员长张德江下周将专门到香港出席“一带一路”的高峰论坛，这显示了中国政府对“一带一路”倡议的重视。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160513_apple_didi_investment" target="bbc-mirror">苹果10亿美元投资中国打车服务公司滴滴出行</a>
-</h2>
-<p>作为优步（Uber）在中国主要竞争者的滴滴出行表示，这是该公司目前为止最大的一笔投资；苹果则认为此次合作将有助了解中国市场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
