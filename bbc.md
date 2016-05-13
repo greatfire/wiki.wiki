@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台总统府严正驳斥</a>
+</h2>
+<p>对于台湾前总统李登辉发言“九二共识不存在”，台湾总统府透过发言人陈以信严正驳斥，认为要面对历史。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_baidu_medical_debate_hangout" target="bbc-mirror">特稿：反思魏则西事件 应鼓励办非盈利医院</a>
 </h2>
 <p>参与BBC中文网谷歌环聊的嘉宾指出，本次调查并未将百度的医疗竞价排名定性为广告；科室外包现象存在隐蔽性和监管难的问题；中国未来应鼓励社会资本办非盈利性机构。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>作为优步（Uber）在中国主要竞争者的滴滴出行表示，这是该公司目前为止最大的一笔投资；苹果则认为此次合作将有助了解中国市场。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_brazil_impeachment_temer" target="bbc-mirror">巴西总统弹劾：代理领袖特梅尔呼吁民众信任</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_corruption_zhang_kunsheng" target="bbc-mirror">外交部原部长助理张昆生严重违纪被双开</a>
 </h2>
 <p>中国外交部发言人2日（周五）证实，中国外交部部长助理兼礼宾司司长张昆生“涉嫌违纪，正在接受调查”，并已被免去有关职务；礼宾司司长已经改由原新闻司司长秦刚担任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160513_britain_focus_cold_case" target="bbc-mirror">漫话英伦：追捕30载 少女奸杀案元凶落网记</a>
-</h2>
-<p>导致巴斯少女奸杀案32年后破案的线索，看似偶然，偶然背后是必然。请看英国版的“法网恢恢，疏而不漏”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
