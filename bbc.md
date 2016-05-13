@@ -21,7 +21,7 @@
 </h2>
 <p>德国联邦宪法保卫局(BfV)指责俄国在幕后对德国国家电脑系统策划了一连串黑客攻击。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国外交部驻香港特派员公署副特派员宋如安星期五（5月13日）表示，中国人大常委会委员长张德江下周将专门到香港出席“一带一路”的高峰论坛，这显示了中国政府对“一带一路”倡议的重视。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160513_apple_didi_investment" target="bbc-mirror">苹果10亿美元投资中国打车服务公司滴滴出行</a>
 </h2>
