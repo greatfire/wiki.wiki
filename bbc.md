@@ -27,13 +27,13 @@
 </h2>
 <p>美国海军宣布，伊朗在波斯湾短暂扣留10名美国水兵事件中，这些水兵的指挥官已被解除职务。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_ana_taiwan_president_ma_eight_eightyears" target="bbc-mirror">台湾总统马英九的两千八百多个日子</a>
 </h2>
 <p>五月二十日，台湾总统马英九将卸任，他曾经是政治明星，也达到了他政治生涯的巅峰，但他在任内支持度却跌到谷底。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_hongkong_pangolins" target="bbc-mirror">香港查获走私冷藏穿山甲及鳞片数百公斤</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国新劳工法将赋予打工仔下班后“离线权”，免受老板追杀、公事滋扰。行得通吗？面对全球竞争，这是否搬起石头砸自己的脚？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台总统府严正驳斥</a>
 </h2>
