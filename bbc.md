@@ -21,19 +21,19 @@
 </h2>
 <p>法国反对派在发生对有争议的劳工改革的街头抗议后提出对政府的不信任案投票，但法国政府渡过了危机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160512_apple_shares" target="bbc-mirror">苹果公司股票两年来首次跌破90美元</a>
 </h2>
 <p>由于投资者对苹果电脑公司iPhone销售下滑感到担忧，苹果公司股票两年来首次跌破90美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_trump_ryan_us_election" target="bbc-mirror">特朗普同国会众议长会面后说致力党内团结</a>
 </h2>
 <p>共和党总统提名热门人选特朗普和国会众议院议长共和党人保罗·瑞安会面后发表声明说，他们“完全致力于”共和党团结。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_rousseff_brazil_impeachment" target="bbc-mirror">巴西总统弹劾：罗塞夫指弹劾是“政变”</a>
 </h2>
