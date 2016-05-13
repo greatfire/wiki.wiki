@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 民主派议员获邀见面</a>
+</h2>
+<p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hongkong_song_ruan" target="bbc-mirror">视频：宋如安谈香港“一带一路”高峰论坛</a>
 </h2>
 <p>中国外交部驻香港特派员公署副特派员宋如安星期五（5月13日）表示，中国人大常委会委员长张德江下周将专门到香港出席“一带一路”的高峰论坛，这显示了中国政府对“一带一路”倡议的重视。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_whitepaper" target="bbc-mirror">英国政府公布对BBC“重大调整”计划</a>
 </h2>
 <p>在英国广播公司（BBC）皇家特许状更新之际，英国政府公布了对BBC运作管理的“重大调整”计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160512_bbc_white_paper_q_and_a" target="bbc-mirror">新闻背景：BBC政府白皮书到底是什么？</a>
-</h2>
-<p>关于英国广播公司BBC未来发展的大政方针的《白皮书》，将确立BBC安身立命的新的“皇家宪章”内容，其重要性不容忽视。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
