@@ -21,7 +21,7 @@
 </h2>
 <p>德国联邦宪法保卫局(BfV)指责俄国在幕后对德国国家电脑系统策划了一连串黑客攻击。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>参与BBC中文网谷歌环聊的嘉宾指出，本次调查并未将百度的医疗竞价排名定性为广告；科室外包现象存在隐蔽性和监管难的问题；中国未来应鼓励社会资本办非盈利性机构。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国外交部驻香港特派员公署副特派员宋如安星期五（5月13日）表示，中国人大常委会委员长张德江下周将专门到香港出席“一带一路”的高峰论坛，这显示了中国政府对“一带一路”倡议的重视。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160513_apple_didi_investment" target="bbc-mirror">苹果10亿美元投资中国打车服务公司滴滴出行</a>
 </h2>
