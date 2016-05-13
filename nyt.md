@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13brazilqanda/" target="nyt-mirror">六个问题带你迅速了解巴西总统弹劾案</a>
+</h2>
+<p>巴西参议院日前表决，同意对总统迪尔玛·罗塞夫启动弹劾程序，她将停职180天。罗塞夫具体面临什么样的指控？如果参议院判其有罪，她是否会入狱？时报问答带你迅速了解。                Fernando Bizerra Jr./European Pressphoto Agency                周二，巴西总统迪尔玛·罗塞夫在巴西首都巴西利亚。                 问：迪尔玛·罗塞夫(Dilma Rousseff)为何面临弹劾程序？她被控违反了预算法，目的是在她预计会很激烈的2014年连任竞选前掩盖财政赤字，从行政部门掌控的银行借钱以便为国内项目提供资金，且未经...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160513/t13db-swift/" target="nyt-mirror">接连被盗，全球银行面临网络攻击风险</a>
 </h2>
 <p>继二月孟加拉国央行被盗走8100万美元后，又一家商业银行因网络攻击失窃。电文网络Swift警告称，攻击者可能对全球银行展开更广泛的攻击。                A.M. Ahad/Associated Press                前孟加拉银行行长阿提尔·拉赫曼。今年2月孟加拉国央行被盗走8100万美元，在对该事件进行调查期间发生了第二起涉及Swift系统的攻击。                盗贼再次入侵了据信是世界上最安全的金融电文系统，从一家银行偷走了钱。盗贼似乎在对全球银行开展广泛的计算机攻击，这起犯罪事件就属其一。数以千计的银行和公司使用Swift在世界各地调转资...</p>
@@ -134,17 +140,11 @@
 </h2>
 <p>共和党人希望这个阶段的特朗普有点总统的样子，为大选争取女性选民，团结党内。但他仍然在集会和网上咆哮，并称这是支持者的“授权”。这是他精妙的竞选战略，还是赌博？                David Ryder for The New York Times                周六，唐纳德·J·特朗普在华盛顿州林登。即便已经牢牢锁定了共和党的提名，他仍在这里举行了竞选活动。                唐纳德·J·特朗普(Donald J. Trump)最近几天的行为——对众议院议长保罗·D·瑞安(Paul D. Ryan)发出政治威胁、在Twitter上骂人、攻击希拉里·克林顿...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12hiroshimaessay/" target="nyt-mirror">奥巴马广岛行，唤醒历史深处的幽灵</a>
 </h2>
 <p>对日本和美国来说，即使作为坚实的盟友，有关广岛原子弹的不同解读和分歧仍无法消弭。奥巴马选择访问广岛，重新唤起了历史深处的忧思，两国对待这一事件的态度有何转变？                U.S. Army, via Hiroshima Peace Memorial Museum, via Associated Press                1945年8月6日，原子弹爆炸约一小时后，日本广岛上方升起蘑菇云。                                    Stanley Troutman/Associated Press                   ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160511/c11chinagender/" target="nyt-mirror">中国首例跨性别者就业歧视案原告败诉</a>
-</h2>
-<p>这名跨性别者被慈铭体检以“穿着打扮像同性恋”、“不健康”等理由辞退，后向劳动仲裁委员会提起仲裁。该委员会裁定公司支付试用期工资，但驳回原告道歉并补偿的要求。                    Provided by Mr. C.                    自称因为是跨性别者而受到歧视的C先生拿着一个仲裁委员会的裁决书。该委员会驳回了他获得一个月工资作为赔偿及书面道歉的请求。                     北京——周二，据原告及其律师称，中国西南省份贵州的一个劳动仲裁委员会裁定一名跨性别男性败诉。此案被称为中国首例跨性别就业歧视案。中国官方媒体只透露这位28岁的原告化名...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
