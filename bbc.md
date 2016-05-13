@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_mao_red_book" target="bbc-mirror">文革纪事：“红宝书”如何红遍西方？</a>
+</h2>
+<p>《毛主席语录》为何能抓住西方人的想象力，成为他们干革命的指路明灯或者是反叛的时尚标签？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hackers_macau" target="bbc-mirror">视频：中国黑客云集澳门揭网络弱点</a>
 </h2>
 <p>中国青年黑客云集澳门，参加黑客大赛。专家希望中美在网络安全问题上合作。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>参与BBC中文网谷歌环聊的嘉宾指出，本次调查并未将百度的医疗竞价排名定性为广告；科室外包现象存在隐蔽性和监管难的问题；中国未来应鼓励社会资本办非盈利性机构。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>总统罗塞夫被停职后，新上任的代理总统米歇尔·特梅尔向全国发出呼吁，促请民众信任巴西重振经济的能力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_france_no_confidence_vote" target="bbc-mirror">法国劳工改革：政府渡过不信任投票危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_rousseff_brazil_impeachment" target="bbc-mirror">巴西总统弹劾：罗塞夫指弹劾是“政变”</a>
 </h2>
 <p>巴西总统罗塞夫指责对她的弹劾是一场“政变”和“小题大做”，她否认她犯下任何罪行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_hangout_wei_zexi" target="bbc-mirror">视频讨论：魏则西事件能否推动行业改变？</a>
-</h2>
-<p>BBC中文网记者觅云与嘉宾探讨“魏则西事件”对中国的网上搜索、医疗信息真伪、医疗广告等各方面的影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
