@@ -21,7 +21,7 @@
 </h2>
 <p>德国联邦宪法保卫局(BfV)指责俄国在幕后对德国国家电脑系统策划了一连串黑客攻击。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国青年黑客云集澳门，参加黑客大赛。专家希望中美在网络安全问题上合作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160513_press_review" target="bbc-mirror">英媒：中国秘密准备拯救英国核电站项目</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>消息指，《环球时报》旗下网站因为发布“武力统一台湾”的民调而被中共网信办通报要求整改。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_us_south-china-sea_military" target="bbc-mirror">中美参谋长视频通话“同意加强南海风险管控”</a>
 </h2>
 <p>中共中央军委联合参谋部参谋长房峰辉表示，世界上没有哪个国家比中国更重视南海航行自由，更希望南海和平稳定。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 反对党议员获邀见面</a>
 </h2>
