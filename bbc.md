@@ -69,13 +69,13 @@
 </h2>
 <p>中共中纪委指立案调查后发现，张昆生利用职务上的便利，为他人谋取利益并收受财物，涉嫌受贿，严重违反政治纪律和规矩，对抗组织审查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_corruption_zhang_kunsheng" target="bbc-mirror">外交部原部长助理张昆生严重违纪被双开</a>
 </h2>
 <p>中国外交部发言人2日（周五）证实，中国外交部部长助理兼礼宾司司长张昆生“涉嫌违纪，正在接受调查”，并已被免去有关职务；礼宾司司长已经改由原新闻司司长秦刚担任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_eu_turkey_visa_deal" target="bbc-mirror">容克：土耳其若不履行协议 免签计划就告吹</a>
 </h2>
