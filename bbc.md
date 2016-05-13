@@ -33,7 +33,7 @@
 </h2>
 <p>香港海关及水警侦破一宗涉嫌利用快艇走私案件，检获怀疑属于濒危物种的冷藏穿山甲和穿山甲的鳞片，分别重约345公斤及16公斤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_mao_red_book" target="bbc-mirror">文革纪事：“红宝书”如何红遍西方？</a>
 </h2>
