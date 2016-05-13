@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160513/c13chinaqueen/" target="nyt-mirror">中国外交部回应英女王言论，强调访问成功</a>
+</h2>
+<p>记者周三就英国女王称中国官员“非常粗鲁”一事向中国外交部提问，中方多次称访英“非常成功”。一个有关“是否认为有人故意发布了女王言论”的问题，在会议记录上被删除。                Royal Pool, via Reuters TV                本周二，在白金汉宫花园的一个派对上，英国女王伊丽莎白二世与伦敦警察厅指挥官露西·奥尔西（左）交谈。                北京——本周三，一则新闻在全球各地登上头条：英国女王伊丽莎白二世(Queen Elizabeth II)此前一天在白金汉宫花园的一个花园派对上说，陪同习近平主席进行国事访问的中国官员“非常粗鲁”...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160513/c13bruni/" target="nyt-mirror">奥巴马的华丽告别</a>
 </h2>
 <p>在总统任期的最后阶段，奥巴马用直率而又充满情感的告别方式，对问题重重的民主制度进行反思，给美国上了一节犀利而有力量的公民课。                    Earl Wilson/The New York Times                    弗兰克·布鲁尼                    进入总统任期的最后阶段，贝拉克·奥巴马已经不太可能在立法领域拿出多少富有意义的成果。但他却在给我们上一节犀利而颇具力量的公民课。就拿他上周在霍华德大学(Howard University)毕业典礼上的发言来说。尽管其中不乏此类演讲中常见的对勤奋的赞美，但也有不少警醒之语，指出了他看...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160511/c11korea/" target="nyt-mirror">朝鲜核武器战略步步为营，美国怎么办？</a>
 </h2>
 <p>据估计，朝鲜核弹头已可以打击韩国日本和那里的美军基地。美国的战略耐心受到考验。美国是否应该对朝明确一条红线？一条红线又能否真的阻止朝鲜？                KCNA, via Agence France-Presse — Getty Images                今年4月23日，朝鲜进行的导弹发射试验。这枚导弹看来发射自一艘2000吨的“新浦”级潜艇，但并没有飞出太远。                                    Kcna/Agence France-Presse — Getty Images                    上月，朝鲜...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160511/cc11cartoons-deathrow/" target="nyt-mirror">高墙内的世界（四）：我没有杀人</a>
-</h2>
-<p>肯尼斯·里姆斯在18岁时成了阿肯色州最年轻的死囚。他的同伴在抢劫时开枪杀人，而最后却是他被判死刑。但他并没有因坐牢而困在原地。                                《最后一英里》，作者是阿肯色州的死囚肯尼斯·里姆斯。                                                        阿肯色州派恩布拉夫镇，人口4.5万。下午5点，派恩布拉夫镇中心看起来像战区。                                                            近年来，阿肯色派恩布拉夫一直被称为“美国最危险的小...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
