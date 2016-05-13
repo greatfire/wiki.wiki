@@ -134,7 +134,7 @@
 </h2>
 <p>一名跳轨自杀的女孩通过流媒体应用Periscope直播了全程，有网友发表评论互动，却没有意识到她的痛苦。实时技术被用来记录悲惨甚至残忍的事件，再次引发争议。                Christophe Ena/Associated Press                巴黎以南约25英里的埃格利车站。周三，一名女子一边在Periscope上直播，一边跳到了火车下面。                 在流媒体直播应用Periscope的一系列视频中，她说自己的名字叫奥塞安(Océane)，19岁，在养老院工作。她坐在沙发上，抽着烟，和自己的猫玩耍，还展示了身上的刺青：左前臂上是一朵玫...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12trumpmandate/" target="nyt-mirror">政治外行？特朗普：我得到了人民的授权</a>
 </h2>
