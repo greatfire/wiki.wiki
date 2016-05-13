@@ -140,7 +140,7 @@
 </h2>
 <p>陈婉婷爱上足球，部分是因为贝克汉姆。在帮助东方体育会问鼎香港联赛冠军后，她成为首位率领男足在一流职业联赛中夺冠的女性。她的下一个目标是在中国大陆或英国执教。                Kin Cheung/Associated Press                陈婉婷（中）在东方体育会的一场训练中，她带领这支足球队获得了香港联赛冠军。                大卫·贝克汉姆(David Beckham)和日本女足国家队合在一起，启发了现代足球史上最意想不到的一个冠军。这不是英超(English Premier League)莱斯特城(Leicester City)俱乐部上周六...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12mag-rhodes4/" target="nyt-mirror">白宫笔杆子（四）：岂止是总统的助手</a>
 </h2>
