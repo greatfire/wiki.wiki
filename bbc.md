@@ -21,7 +21,7 @@
 </h2>
 <p>德国联邦宪法保卫局(BfV)指责俄国在幕后对德国国家电脑系统策划了一连串黑客攻击。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>香港海关及水警侦破一宗涉嫌利用快艇走私案件，检获怀疑属于濒危物种的冷藏穿山甲和穿山甲的鳞片，分别重约345公斤及16公斤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_mao_red_book" target="bbc-mirror">文革纪事：“红宝书”如何红遍西方？</a>
 </h2>
