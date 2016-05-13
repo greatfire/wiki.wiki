@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160513/c13rome/" target="nyt-mirror">中国警察出动，保卫同胞的“罗马假日”</a>
+</h2>
+<p>四名中国警察开始在意大利罗马和米兰巡逻。他们的使命：保护中国游客。中国是意大利的重要客源国，意大利不希望当地小偷小摸之类的犯罪行为毁了中国人的假期。                Nadia Shira Cohen for The New York Times                中国警官庞波（中）和李祥在罗马斗兽场前面和中国游客合影。                                    Nadia Shira Cohen for The New York Times                    在斗兽场前，中国游客看到庞警官很开心。           ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160513/cc13cultrev/" target="nyt-mirror">“新文革”使中国人不安</a>
 </h2>
 <p>80年代，中共一边否定文革，一边维护毛的权威，对文革不彻底的反思给“极左”思潮的抬头埋下伏笔。习近平时代，一些文革元素已经复活。                Sheng Li/Reuters                在中国山东省的一个集市上，一个书摊展示着中国国家主席习近平和毛泽东的画像。                1966年5月16日，正在北京召开的中共中央政治局扩大会议通过了由毛泽东主持起草的《中国共产党中央委员会通知》，后称“五·一六通知”。此通知被认为是指导“文化大革命”的纲领性文件，是文革正式发动的标志。“五·一六”，也因此被看作是文革的起点。时光流逝，半个世纪很快过去，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160512/t12mag-rhodes4/" target="nyt-mirror">白宫笔杆子（四）：岂止是总统的助手</a>
 </h2>
 <p>让罗兹直接谈论奥巴马，有点像让一个人一边照着镜子一边描述另一个人的脸。在某种程度上，奥巴马是他帮助塑造出来的一个人物，通过他亲自构思和安排的故事情节呈现出来。                Doug Mills/The New York Times                本·罗兹在白宫战情室的视频会议中。                 阅读《白宫笔杆子（一）：用创意写作讲述美国故事》        《白宫笔杆子（二）：与奥巴马心灵融合的人》        《白宫笔杆子（三）：数字时代如何操纵媒体》让罗兹直接谈论这个由他帮助塑造了心理完形(gestalt)的男人，有点像让一个人一边照着...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160512/c12chinaschmitz/" target="nyt-mirror">访谈：长乐路，散落在上海街头的都市梦想</a>
-</h2>
-<p>美国驻华记者罗伯·施密茨的新书《长乐路》聚焦作者居住的那条上海街道上的普通人。在他看来，中国的变迁如同巨流，抗拒者将被淹没，而彻底顺从，又会被冲走。                Rob Schmitz                陈凯是罗伯·施密茨在新书《长乐路》中描写的普通人之一。                                    Julian de Hauteclocque Howe                    罗伯·施密茨                                        Crown                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

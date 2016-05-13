@@ -57,13 +57,13 @@
 </h2>
 <p>消息指，《环球时报》旗下网站因为发布“武力统一台湾”的民调而被中共网信办通报要求整改。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_us_south-china-sea_military" target="bbc-mirror">中美参谋长视频通话“同意加强南海风险管控”</a>
 </h2>
 <p>中共中央军委联合参谋部参谋长房峰辉表示，世界上没有哪个国家比中国更重视南海航行自由，更希望南海和平稳定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 反对党议员获邀见面</a>
 </h2>
