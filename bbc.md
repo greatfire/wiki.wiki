@@ -51,13 +51,13 @@
 </h2>
 <p>《毛主席语录》为何能抓住西方人的想象力，成为他们干革命的指路明灯或者是反叛的时尚标签？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hackers_macau" target="bbc-mirror">视频：中国黑客云集澳门揭网络弱点</a>
 </h2>
 <p>中国青年黑客云集澳门，参加黑客大赛。专家希望中美在网络安全问题上合作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160513_press_review" target="bbc-mirror">英媒：中国秘密准备拯救英国核电站项目</a>
 </h2>
