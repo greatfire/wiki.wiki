@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">神秘推特帐户"起底"中国富豪</a>
 </h2>
@@ -149,7 +149,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InYB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦议院：非洲西北部三国属于“安全原籍国”</a>
 </h2>
