@@ -131,9 +131,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160512_eu_turkey_visa_deal" target="bbc-mirror">容克：土耳其若不履行协议 免签计划就告吹</a>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160513_britain_focus_cold_case" target="bbc-mirror">漫话英伦：追捕30载 少女奸杀案元凶落网记</a>
 </h2>
-<p>欧盟委员会主席容克说，如果土耳其不能履行和欧盟达成的协定，土耳其人在欧洲旅行时免签证的计划就会中止。</p>
+<p>导致巴斯少女奸杀案32年后破案的线索，看似偶然，偶然背后是必然。请看英国版的“法网恢恢，疏而不漏”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
