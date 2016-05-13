@@ -21,7 +21,13 @@
 </h2>
 <p>台湾台北地检署以“驳回”方式回应限制总统马英九在卸任之后出境引起了争议，被批评说是“离谱”。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160513_fooc_ban_work_emails" target="bbc-mirror">记者来鸿：下班失联  享受清闲</a>
+</h2>
+<p>法国新劳工法将赋予打工仔下班后“离线权”，免受老板追杀、公事滋扰。行得通吗？面对全球竞争，这是否搬起石头砸自己的脚？</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台总统府严正驳斥</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160512_taiwanletter_frogman_armedforces" target="bbc-mirror">台湾来鸿：好男不当兵、好铁不打钉？</a>
 </h2>
 <p>一位台湾立法委员质询国防部“蛙人训练太痛苦”的发言，再次引起了台湾有关服兵役的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160512_china_corruption_zhang_kunsheng" target="bbc-mirror">中国外交部原部长助理张昆生严重违纪被双开</a>
-</h2>
-<p>中共中纪委指立案调查后发现，张昆生利用职务上的便利，为他人谋取利益并收受财物，涉嫌受贿，严重违反政治纪律和规矩，对抗组织审查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
