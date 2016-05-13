@@ -33,9 +33,15 @@
 </h2>
 <p>法国新劳工法将赋予打工仔下班后“离线权”，免受老板追杀、公事滋扰。行得通吗？面对全球竞争，这是否搬起石头砸自己的脚？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台总统府严正驳斥</a>
+</h2>
+<p>对于台湾前总统李登辉发言“九二共识不存在”，台湾总统府透过发言人陈以信严正驳斥，认为要面对历史。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台湾总统府驳斥</a>
 </h2>
 <p>对于台湾前总统李登辉发言“九二共识不存在”，台湾总统府透过发言人陈以信严正驳斥，认为要面对历史。</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160512_europe_china_mes" target="bbc-mirror">欧洲议会压倒票数反对承认中国市场经济地位</a>
 </h2>
 <p>欧洲议会以压倒性数票通过决议，拒绝承认中国市场经济地位，指中国过度生产及削价出口，为欧盟带来严重的社会、经济及环境后果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160512_vid_cult_rev_cartoon" target="bbc-mirror">漫画视频：我在文革岁月里的一天</a>
-</h2>
-<p>BBC中文网向您展示一个普通年轻人在文革岁月中的普通一天。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
