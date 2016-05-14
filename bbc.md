@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“欧盟公投”上演首个“超级周末”</a>
+</h2>
+<p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_uk_china_cultural_difference" target="bbc-mirror">英女王批中国官员：文化差异还是误解？</a>
 </h2>
 <p>英女王在镜头面前批评习近平去年访问英国时，中国代表团官员表现无礼，这一视频引起牵连大波。女王的意见是否代表一般民众对中国人的印象？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_us_south-china-sea_military" target="bbc-mirror">中美参谋长视频通话“同意加强南海风险管控”</a>
 </h2>
 <p>中共中央军委联合参谋部参谋长房峰辉表示，世界上没有哪个国家比中国更重视南海航行自由，更希望南海和平稳定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 反对党议员获邀见面</a>
-</h2>
-<p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
