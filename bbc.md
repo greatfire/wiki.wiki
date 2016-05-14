@@ -39,13 +39,13 @@
 </h2>
 <p>塞内加尔职业外交官萨穆拉(Samba Diouf Samoura) 被任命为国际足球首位女秘书长。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_germany_russia_hackers" target="bbc-mirror">俄国被指对德国议会电脑系统策划黑客攻击</a>
 </h2>
 <p>德国联邦宪法保卫局(BfV)指责俄国在幕后对德国国家电脑系统策划了一连串黑客攻击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
 </h2>
