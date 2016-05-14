@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯外交部周六（5月14日）要求朝鲜立即释放被朝鲜扣留的俄国帆船和人员。</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>黎巴嫩真主党说，他们在叙利亚战场的指挥官巴德尔丁死于圣战武装的炮火。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/180514_cultural_revolution_art_part1of2" target="bbc-mirror">文革艺术的前世：引领世界潮流</a>
 </h2>
