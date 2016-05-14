@@ -70,7 +70,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inok?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">委内瑞拉总统马杜罗再度延长紧急状态</a>
 </h2>
@@ -194,7 +194,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InWR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国文革与西藏</a>
 </h2>
