@@ -68,7 +68,7 @@
 </h2>
 <p>四名中国警察开始在意大利罗马和米兰巡逻。他们的使命：保护中国游客。中国是意大利的重要客源国，意大利不希望当地小偷小摸之类的犯罪行为毁了中国人的假期。                Nadia Shira Cohen for The New York Times                中国警官庞波（中）和李祥在罗马斗兽场前面和中国游客合影。                                    Nadia Shira Cohen for The New York Times                    在斗兽场前，中国游客看到庞警官很开心。           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160513/cc13cultrev/" target="nyt-mirror">“新文革”使中国人不安</a>
 </h2>

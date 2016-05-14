@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Inok?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">委内瑞拉总统马杜罗再度延长紧急状态</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）有浓厚社会主义色彩的委内瑞拉总统马杜罗5月13日再度以总统令方式，延长全国经济紧急状态60天。根据紧急状态法，政府可以采取包括对食品和其它物资实施定量供应的措施。</p>
+<p>
+马杜罗政府今年一月中旬首次宣布实施紧急状态，为时60天。3月中旬宣布延长2个月。</p>
+<p>
+马杜罗总统此次在宣布再度延长紧急状态的决定时称，美国以及国内政敌正计划推翻委政府，委内瑞拉必须为应对来自国内外的"威胁"做好准备。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257742/19257397" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19257397_404,00.jpg" alt="Venezuela Massenproteste" title="反对派支持者要求全民公投弹劾马杜罗总统（2016.5.11）"></a>
+<p>反对派支持者要求全民公投弹劾马杜罗总统（2016.5.11）</p>
+</div>
+<p>马杜罗同时表示，政府将采取一切措施，阻止反对派占多数的议会因石油收入锐减而通过缩减社会福利措施法案。</p>
+<p>
+委内瑞拉国家财政处于崩溃边缘，几乎已无偿贷能力，并面临电荒。</p>
+
+<p>
+<b>放弃电吹风</b></p>
+<p>
+由于干旱导致最大水电站发电量大幅减少，委内瑞拉政府实施严厉节电措施，其中包括部分公营事业单位一周工作2天制、学校停课。马杜罗总统甚至威胁要对国会停电，并呼吁女性放弃用电吹风吹发。在一次内阁会议上，马杜罗强调，采取严厉节电措施关系到保护人民、保障国家的社会与经济稳定。</p>
+<p>
+在野党阵营计划今年内就通过全民公投迫使马杜罗下台。迄今，反对派方面已征集到180万人的签名。</p>
+<p>
+马杜罗的反对者和支持者均宣布，本周六在首都加拉加斯举行声势浩大的示威活动。有关方面担心，示威过程中有可能发生暴力冲突。</p>
+<p>
+<b>马杜罗权力基础动摇</b></p>
+<p>
+在本阵营内，马杜罗这位于2013年继承病亡的查维斯，但不走运的总统也不再无可争议。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257742/19257396" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19257396_404,00.jpg" alt="Venezuela Warteschlangen vor den Supermärkten" title="超市前民众长队（2016.3.20）"></a>
+<p>超市前民众长队（2016.3.20）</p>
+</div> 
+<p>
+委内瑞拉属于全球石油蕴藏最丰富的国家，但在社会主义政权掌控16年后，该国出现全球最高通胀率，经济萧条、民生凋敝，超市前的长队和空空的货架成为许多地方的日常画面。</p>
+<p>
+据媒体报道，美国情报机构已不排除这个拉美国家在政治上和经济上进入瘫痪状态的可能性。情报人员对媒体表示，他们预期，马杜罗碍难保有总统职务至任期结束，原因是，经济形势已然失控，他的权力正受到越来越大的挑战。</p>
+
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1InnX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济数据四月略有回冷</a>
 </h2>
 <p>
@@ -204,7 +259,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InlO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“精心算计” - 五角大楼分析中国南海策略</a>
 </h2>
@@ -1004,33 +1059,6 @@ $('.share_whatsapp').show();
 几天前，美国CBS电视台就曾报道称，索契冬奥会至少4名俄罗斯冠军服用过类固醇类的禁药。而且俄罗斯检测兴奋剂办公室遮掩了事实真相。报道中还称，此后将公布俄罗斯所有服用过兴奋剂的运动员的名单。 </p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ImT0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府呼吁中国允许人权委员会主席访华</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）德国联邦议院人权委员会本周三下午全票通过一份声明，谴责中国政府拒绝该委员会主席米夏埃尔·布朗德（Michael Brand）访华。声明中写道："能决定代表团组成的只有德国联邦议院。"联邦议员还谴责中国驻德国大使和人大代表多次试图对布朗德的"日程安排、出席活动以及就西藏人权发表的文章施加影响"。</p>
-<p>
-德国联邦议院人权委员会表示，将坚持以该委员会主席布朗德作为代表团团长一同前往中国的计划;呼吁中方代表做出一切安排，以便代表团尽快开始计划中的行程。按计划，德国联邦议院人权委员会代表团将前往北京、乌鲁木齐和拉萨，与中国政府、人大代表以及公民社会代表举行会谈，了解中国的人权状况。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19252550/18824528" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18824528_404,00.jpg" alt="CDU Politiker Michael Brand" title="基民盟政治家米夏埃尔·布朗德（Michael Brand）"></a>
-<p>基民盟政治家米夏埃尔·布朗德（Michael Brand）</p>
-</div> <p>
-<b>中国外交部：不欢迎、不明智</b></p>
-<p>
-据中国外交部网页报道，外交部发言人陆慷5月12日在被问及中方为何拒绝向布朗德（又译布兰特）颁发签证时表示，"在人权问题上，对中国发表意见的其实不止他（布朗德）一个，但是很多人都来了。他之所以不能来，根本原因是他公然违背了德国政府坚持的一个中国政策，顽固地坚持其为所谓"藏独"势力张目的错误行为和错误立场。我可以肯定地说，中方当然不欢迎这样的人到中国来。德国联邦议院人权委员会发表的所谓声明，对中国进行所谓指责，我只能说，确实是很不明智的。 "</p>
-<p>
-据德新社报道，德国政府已出面干预布朗德访华被拒一事并呼吁中国邀请整个联邦议院人权委员会访华。德国外交部表示，正在从各个层面与中方对话。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
