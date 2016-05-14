@@ -86,7 +86,7 @@
 </h2>
 <p>花1000美元在东京这个昂贵的城市里呆上一天，其实并不难。神级的数寄屋桥次郎餐厅之类，是人人皆知的地方。难的是用100美元，在隐蔽处寻求体验与价格的平衡。                Noah Fecks for The New York Times                港区根津博物馆的花园。                走出位于东京市千代田区的东京站(Tokyo Station)，我转回身去，抬头望向它那壮观的砖石外墙。我迷路了，无法找到东京站酒店(Tokyo Station Hotel)，它是一处广受好评的奢华物业，在2012年经过了重新装修。事实证明，我错就错在走出了火车站...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13fridayfile/" target="nyt-mirror">时报如何报道第一届戛纳电影节</a>
 </h2>
