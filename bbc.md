@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_term_time_holiday_ruling_confusion" target="bbc-mirror">父亲携女儿逃课案裁决“引发困惑”</a>
+</h2>
+<p>英国有议员批评最高法院就父亲在带女儿逃课度假并拒缴罚款一案判决将带来“困惑”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_bangaladesh_lightining_death" target="bbc-mirror">孟加拉雷暴频繁 50人遭电击死亡</a>
 </h2>
 <p>孟加拉季风季节多雷雨天，三月份至今已经有50多人死于雷电打击。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>参选美国共和党总统候选人的特朗普否认曾在90年代装成自己的发言人“约翰·米勒”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_hezbollah_jihadists_death" target="bbc-mirror">真主党指挥官“被圣战武装炸死”</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>周六发布的最新经济数据现实，虽然消费总额上升逾10%，但固定资产投资增速回落，中国经济仍然处于低迷。不过，房地产投资开始反弹。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_fatma_samoura_profile" target="bbc-mirror">新闻人物：国际足联首位女秘书长萨穆拉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_mao_red_book" target="bbc-mirror">文革纪事：“红宝书”如何红遍西方？</a>
 </h2>
 <p>《毛主席语录》为何能抓住西方人的想象力，成为他们干革命的指路明灯或者是反叛的时尚标签？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hackers_macau" target="bbc-mirror">视频：中国黑客云集澳门揭网络弱点</a>
-</h2>
-<p>中国青年黑客云集澳门，参加黑客大赛。专家希望中美在网络安全问题上合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
