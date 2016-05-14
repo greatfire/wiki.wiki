@@ -45,13 +45,13 @@
 </h2>
 <p>黎巴嫩真主党说，他们在叙利亚战场的指挥官巴德尔丁死于圣战武装的炮火。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/180514_cultural_revolution_art_part1of2" target="bbc-mirror">文革艺术的前世：引领世界潮流</a>
 </h2>
 <p>1960年代末，文革早期思潮和文艺作品在西方引发轰动甚至推崇，一度引领世界潮流……</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_university_entrance_quota" target="bbc-mirror">中国高考在即  录取比例失衡再引争议</a>
 </h2>
