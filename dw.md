@@ -74,7 +74,7 @@ Wemheuer：毛泽东是想天翻地覆地改变世界，但最终，革命的结
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ilp7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化大革命期间的芒果崇拜</a>
 </h2>
@@ -414,7 +414,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InnX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济数据四月略有回冷</a>
 </h2>
@@ -743,7 +743,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ingv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一美国军官涉嫌向中国、台湾提供情报</a>
 </h2>
