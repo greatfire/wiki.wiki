@@ -243,7 +243,7 @@ Wemheuer：毛泽东是想天翻地覆地改变世界，但最终，革命的结
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inmt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革取名——那个时代的荒唐与无奈</a>
 </h2>
@@ -396,7 +396,7 @@ rechts
 <em><a href="mailto:yingyong@dingyue.info"><em>使用我们的App，阅读文章更方便！给</em></a><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a><a href="mailto:yingyong@dingyue.info">发送一封空白电子邮件就能得到软件和相关信息！</a></em></em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InuE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际反假货联盟暂停阿里巴巴会员资格</a>
 </h2>
