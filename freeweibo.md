@@ -18,7 +18,7 @@
 </h2>
 <p>想起了当年五四运动。//@私家野史: 警察合法镇压刁民非法集会，警察好样的。[good]<br><br>RE: #江苏高考减招#  简单粗暴。 http://t.cn/RqgVCfv .</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3975061100851766" target="freeweibo-mirror">//@章鱼大笑: //@南开老魏034://@哒摩E之剑: …</a>
 </h2>
