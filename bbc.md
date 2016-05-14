@@ -63,7 +63,7 @@
 </h2>
 <p>来自塞内加尔的萨穆拉通晓四种语言，但是没有任何足球运动管理或商业项目运营经验；革新者认为她代表着国际足联权力分立改革的未来。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“欧盟公投”上演首个“超级周末”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国国防部的年度报告指，中国精心设计的策略令其在南海存在态势持续加强，但不会达到引发军事冲突的程度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_putian_hospitals_dark_secrets" target="bbc-mirror">访谈：莆田系医院的医生揭行业盈利内幕</a>
 </h2>
