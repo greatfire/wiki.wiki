@@ -116,7 +116,7 @@
 </h2>
 <p>一个神秘账号泄露了数十名中国名人的信息，包括马云、王健林、“防火长城”缔造者方滨兴等，随后被冻结。身份证号等个人信息在中国长期存在被非法出售的风险。                Carlos Barria/Reuters                上海一家咖啡馆里，一名男子正在使用互联网。                香港——在本周的短短几个小时里，中国有了自己的维基解密(WikiLeaks)：一个神秘的Twitter账号公布了中国几十个名人的个人信息，包括亿万富翁，甚至还有中国互联网管控的缔造者。周四下午，Twitter冻结了@shenfenzheng这个账号，导致网友无法再看到相关...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160512/c12philippines/" target="nyt-mirror">“菲律宾特朗普”的中国策略：先示威再示好</a>
 </h2>
