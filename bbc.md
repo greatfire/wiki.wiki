@@ -27,7 +27,7 @@
 </h2>
 <p>周六发布的最新经济数据现实，虽然消费总额上升逾10%，但固定资产投资增速回落，中国经济仍然处于低迷。不过，房地产投资开始反弹。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_fatma_samoura_profile" target="bbc-mirror">新闻人物：国际足联首位女秘书长萨穆拉</a>
 </h2>
