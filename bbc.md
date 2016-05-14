@@ -21,7 +21,13 @@
 </h2>
 <p>中国政府试图通过行政手段缓解这种各地教育资源不平衡现象，但今年的调整手段却受到了教育资源输出地学生家长的质疑。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_fatma_samoura_profile" target="bbc-mirror">新闻人物：国际足联首位女秘书长萨穆拉</a>
+</h2>
+<p>来自塞内加尔的萨穆拉通晓四种语言，但是没有任何足球运动管理或商业项目运营经验；革新者认为她代表着国际足联权力分立改革的未来。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“欧盟公投”上演首个“超级周末”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_baidu_medical_debate_hangout" target="bbc-mirror">特稿：反思魏则西事件 应鼓励办非盈利医院</a>
 </h2>
 <p>参与BBC中文网谷歌环聊的嘉宾指出，本次调查并未将百度的医疗竞价排名定性为广告；科室外包现象存在隐蔽性和监管难的问题；中国未来应鼓励社会资本办非盈利性机构。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
-</h2>
-<p>中国政协原副主席、中共统战部原部长令计划涉嫌受贿、非法获取国家秘密、滥用职权一案，移送天津市人民检察院第一分院审查起诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
