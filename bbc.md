@@ -63,7 +63,7 @@
 </h2>
 <p>参选美国共和党总统候选人的特朗普否认曾在90年代装成自己的发言人“约翰·米勒”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_hezbollah_jihadists_death" target="bbc-mirror">真主党指挥官“被圣战武装炸死”</a>
 </h2>
