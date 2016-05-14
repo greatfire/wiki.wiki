@@ -111,7 +111,7 @@ MDR电视台在报道中指出，李洋洁失踪和发现女尸的案情和两�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">神秘推特帐户"起底"中国富豪</a>
 </h2>
