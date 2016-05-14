@@ -45,7 +45,7 @@
 </h2>
 <p>英国有议员批评最高法院就父亲在带女儿逃课度假并拒缴罚款一案判决将带来“困惑”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_bangaladesh_lightining_death" target="bbc-mirror">孟加拉雷暴频繁 50人遭电击死亡</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>黎巴嫩真主党说，他们在叙利亚战场的指挥官巴德尔丁死于圣战武装的炮火。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/180514_cultural_revolution_art_part1of2" target="bbc-mirror">文革艺术的前世：引领世界潮流</a>
 </h2>
