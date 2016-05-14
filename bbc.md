@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_hezbollah_jihadists_death" target="bbc-mirror">真主党指挥官“被圣战武装炸死”</a>
+</h2>
+<p>黎巴嫩真主党说，他们在叙利亚战场的指挥官巴德尔丁死于圣战武装的炮火。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_university_entrance_quota" target="bbc-mirror">中国高考在即  录取比例失衡再引争议</a>
 </h2>
 <p>中国政府试图通过行政手段缓解这种各地教育资源不平衡现象，但今年的调整手段却受到了教育资源输出地学生家长的质疑。</p>
@@ -77,6 +83,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160514_outlook_us_election" target="bbc-mirror">国际纵横：特朗普如何才能入主白宫</a>
+</h2>
+<p>从美国总统竞选的技术上说，特朗普有无通往白宫之路？BBC北美记者祖克尔做出分析。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
 </h2>
 <p>美国海军宣布，伊朗在波斯湾短暂扣留10名美国水兵事件中，这些水兵的指挥官已被解除职务。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160513_fooc_ban_work_emails" target="bbc-mirror">记者来鸿：下班失联  享受清闲</a>
 </h2>
 <p>法国新劳工法将赋予打工仔下班后“离线权”，免受老板追杀、公事滋扰。行得通吗？面对全球竞争，这是否搬起石头砸自己的脚？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台总统府严正驳斥</a>
-</h2>
-<p>对于台湾前总统李登辉发言“九二共识不存在”，台湾总统府透过发言人陈以信严正驳斥，认为要面对历史。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_china_lidenghui" target="bbc-mirror">李登辉再否认九二共识 台湾总统府驳斥</a>
-</h2>
-<p>对于台湾前总统李登辉发言“九二共识不存在”，台湾总统府透过发言人陈以信严正驳斥，认为要面对历史。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
