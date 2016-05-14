@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_university_entrance_quota" target="bbc-mirror">中国高考在即  录取比例失衡再引争议</a>
+</h2>
+<p>中国政府试图通过行政手段缓解这种各地教育资源不平衡现象，但今年的调整手段却受到了教育资源输出地学生家长的质疑。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“欧盟公投”上演首个“超级周末”</a>
 </h2>
 <p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_lingjihua_charged" target="bbc-mirror">令计划在天津被提起公诉涉3宗罪</a>
 </h2>
 <p>中国政协原副主席、中共统战部原部长令计划涉嫌受贿、非法获取国家秘密、滥用职权一案，移送天津市人民检察院第一分院审查起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_global_times_internet_regulator" target="bbc-mirror">《环球时报》网站因敏感民调被网信办要求整改</a>
-</h2>
-<p>消息指，《环球时报》旗下网站因为发布“武力统一台湾”的民调而被中共网信办通报要求整改。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
