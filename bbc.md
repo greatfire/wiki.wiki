@@ -39,19 +39,19 @@
 </h2>
 <p>美国海军宣布，伊朗在波斯湾短暂扣留10名美国水兵事件中，这些水兵的指挥官已被解除职务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_ana_taiwan_president_ma_eight_eightyears" target="bbc-mirror">台湾总统马英九的两千八百多个日子</a>
 </h2>
 <p>五月二十日，台湾总统马英九将卸任，他曾经是政治明星，也达到了他政治生涯的巅峰，但他在任内支持度却跌到谷底。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_hongkong_pangolins" target="bbc-mirror">香港查获走私冷藏穿山甲及鳞片数百公斤</a>
 </h2>
 <p>香港海关及水警侦破一宗涉嫌利用快艇走私案件，检获怀疑属于濒危物种的冷藏穿山甲和穿山甲的鳞片，分别重约345公斤及16公斤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_china_mao_red_book" target="bbc-mirror">文革纪事：“红宝书”如何红遍西方？</a>
 </h2>
