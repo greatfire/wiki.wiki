@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
+</h2>
+<p>北京男子雷洋在被警方强制拘捕后突然死亡案受到中国公众高度关注，目前雷洋尸体周六（5月14日）进入病理检验阶段，以查清他的死因。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_audit_chief_resigned" target="bbc-mirror">国际足联审计负责人斯卡拉辞职</a>
 </h2>
 <p>负责监督国际足联的审计机构负责人斯卡拉周六（5月14日）宣布辞职，以抗议国际足联新通过的一项改革方案。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
 </h2>
 <p>美国海军宣布，伊朗在波斯湾短暂扣留10名美国水兵事件中，这些水兵的指挥官已被解除职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_ana_taiwan_president_ma_eight_eightyears" target="bbc-mirror">台湾总统马英九的两千八百多个日子</a>
-</h2>
-<p>五月二十日，台湾总统马英九将卸任，他曾经是政治明星，也达到了他政治生涯的巅峰，但他在任内支持度却跌到谷底。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
