@@ -45,7 +45,7 @@
 </h2>
 <p>孟加拉季风季节多雷雨天，三月份至今已经有50多人死于雷电打击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_trump_fake_spokesman" target="bbc-mirror">特朗普否认“曾假扮自己的发言人”</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>中国政府试图通过行政手段缓解这种各地教育资源不平衡现象，但今年的调整手段却受到了教育资源输出地学生家长的质疑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_economics_statistics" target="bbc-mirror">中国发布最新经济数据 投资仍然低迷</a>
 </h2>
 <p>周六发布的最新经济数据现实，虽然消费总额上升逾10%，但固定资产投资增速回落，中国经济仍然处于低迷。不过，房地产投资开始反弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_fatma_samoura_profile" target="bbc-mirror">新闻人物：国际足联首位女秘书长萨穆拉</a>
 </h2>
