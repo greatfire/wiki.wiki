@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1InlO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美称中“精心算计”  中指美“言行不一”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)五角大楼在这份文件中详尽描述了中国在南海岛礁的大规模扩建工程。文件指出，在斯普拉特利群岛(南沙群岛)，现在已经有三座岛屿拥有约1万英尺长的跑道(约3000米)，而大型港口设施的建设也在多个岛屿上逐步推进。美国国防部称，中国方面已经在相关南海岛礁"深挖航道、建设并疏浚港口，并修建了通信、物流、情报搜集设施"。</p>
+<p>
+这份文件同时还强调，中方虽然加快了在南海岛礁的工程，但是这一做法并没有给中国带来更多的领土权益。五角大楼指出，新建的机场、港口、侦察设施以及新布署的武器装备将显著巩固中国在南海地区的长期地位。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257534/18966946" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18966946_404,00.jpg" alt="China Flughafen auf Yongshu Jiao Insel der umstrittennen Spratly-Insel Gruppe" title="永暑岛机场已经在今年1月试通航。"></a>
+<p>永暑岛机场已经在今年1月试通航。</p>
+</div> <p>
+美国国防部认为，不论是对南海领土争端的其他声索国，还是针对第三方，中国在岛礁上的新建设施都能提高其侦察以及挑战的能力；中国在南海地区的行动范围将有所扩大，投放兵力所需的时间则将缩短。</p>
+<p>
+文件进一步指出，中国在南海地区正在采用一种策略，在运用海监执法船等强制措施的同时，"精心算计从而使得这些措施不至于引发（武装）冲突"。</p>
+<p>
+五角大楼指出，仅在斯普拉特利群岛(南沙群岛)，中国就通过填海造陆的手段增加了3200英亩的岛屿面积。这一数字并没有包括帕拉塞尔群岛(西沙群岛)的填海扩建工程。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257534/19052937" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19052937_401,00.jpg" alt="Südchinesisches Meer Woody Island" title="西沙永兴岛也是中国军方目前在南海的一个重要基地。"></a>
+<p>西沙永兴岛也是中国军方目前在南海的一个重要基地。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E7%B4%A7%E5%BC%A0%E5%B1%80%E5%8A%BF%E4%B8%8D%E6%98%AF%E4%B8%AD%E6%96%B9%E9%80%A0%E6%88%90%E7%9A%84/a-19255437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“南海紧张局势不是中方造成的”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名中国解放军高层官员表示，中美应从双边关系大局看待南海问题，以建设性方式加以管控，避免两国关系发展受到干扰。他强调，目前南海紧张局势不是中方造成的。 (13.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%88%AA%E8%A1%8C%E8%87%AA%E7%94%B1-%E7%BE%8E%E5%86%9B%E8%88%B0%E9%A9%B6%E5%85%A5%E6%B0%B8%E6%9A%91%E7%A4%81%E9%99%84%E8%BF%91%E6%B0%B4%E5%9F%9F/a-19246700" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第三次“航行自由”: 美军舰驶入永暑礁附近水域 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国防部官员表示，一艘美军战舰本周二在南中国海永暑礁附近水域巡航。中国外交部对此表示反对。数天前，中国一名高级外交官表示，有关国家如果试图对中国施压或抹黑，作用将像弹簧一样，“压力越大，反弹力越大”。 (10.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E6%B5%B7%E5%86%9B%E4%B8%80%E8%BE%B9%E6%96%97%E5%98%B4-%E4%B8%80%E8%BE%B9%E6%8F%A1%E6%89%8B/a-19239989" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中海军：一边斗嘴 一边握手</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>4月底，美国航母要求停靠香港遭到中方婉拒，外界普遍认为这是北京对美国“插手”南中国海事务的报复。但一周之后，消息称中国今年依然将参加美国主导的“环太军演”。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>中方回应</strong></p>
+<p>
+据中国国防部网站消息，国防部新闻发言人杨宇军周六就美国发表的最新报告评论指出：“美报告在中国军队改革等问题上妄加评论，对中国在东海和南海合法行动肆意歪曲。中方对此表示强烈不满和坚决反对。”</p>
+<p>
+杨宇军强调：“我们在南沙进行的岛礁建设，除满足必要的国土防卫需求外，更多的是为民事需求服务，以更好地履行国际责任和义务。美方对中方正当合法的行动横加指责，自己却加强前沿军事部署，频繁派军用舰机到南海炫耀武力。美方口头说的是航行自由，心里想的是行使霸权；嘴上说要保持和平与克制，做的却是推进军事化，这充分暴露了其两面性。”</p>
+<p>
+杨宇军另外指出，美方年复一年地发表所谓“中国军事与安全发展态势报告”，严重损害双方互信，与中美两国两军关系的发展势头背道而驰。“我们将对报告内容做进一步评估，视情做出后续反应。”</p>
+<p>
+<strong>“继续引发紧张局势”</strong></p>
+<p>
+目前，中国、台湾、越南、菲律宾、马来西亚、文莱都对南海岛礁提有全部或部分主权诉求。美国方面则表示，在南中国海领土争端中不会"选边站"，但是将捍卫南海水域的航行自由。</p>
+<p>
+美国国防部在周五的报告中还指出，中国在南海岛礁的扩建行为，其程度"正好能够触怒美国及其盟友卷入公开冲突的边缘，但并没有越过这一界限。"文件同时也重申了国防部长卡特(Ash Carter)的观点，认为中方的持续挑衅只会增进美国同亚太地区盟友的关系。文件写道："中国在主权、领土方面的行为越发张扬，措词十分强硬，而其军力增长、战略性的决策却依然缺乏透明度。这将继续引发紧张局势，而该地区的其他国家也增进了同美国的关系。"</p>
+<p>
+近年来，美国官员一再表示了对中国的忧虑，担心其最终会在南海设立一防空识别区。2013年底，中国已经单方面在东海设立了防空识别区，其中包括中国与日本存在岛屿主权争议的区域。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ilj6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国的文化大革命与西方的新左派</a>
 </h2>
 <p>
@@ -703,7 +795,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inkw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九政府的临去秋波</a>
 </h2>
@@ -932,37 +1024,6 @@ MDR电视台在报道中指出，李洋洁失踪和发现女尸的案情和两�
 <em>加斯佩思（Jan Gaspers）是德国墨卡托中国研究中心（Merics）欧盟与中国政策项目主管。</em></p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1InYB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦议院：非洲西北部三国属于“安全原籍国”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网） “说‘不’也是帮助的一种方式”，联邦内政部长托马斯·德迈齐埃（Thomas de Maizière）为联邦议院将摩洛哥、阿尔及利亚和突尼斯被划分为“安全原籍国”的决议做出辩护。他说，对那些不需要人道主义援助的地方，最好诚实、公平和合法地发出信号，告诉他们，如果没有一个真正的申请政治庇护的原因，来德国就不是一件划算的事情。这位内政部长说，大多数来自这些国家的人，都没有正当的申请避难理由。“只因为德国的生活水平比所在的国家高”，所以来德国的热潮该降降温了。</p>
-<p>
-2015年的庇护申请批准率是2.12%，今年第一季度再度降到了0.7%。在这样的背景下，重新调整庇护申请程序很重要，德迈齐埃说道。对安全原籍国划分的调整意味着过程的简化，但这不意味着个别申请得不到处理。那些国家本身也期待能够被划分为“安全原籍国”，这是他在几周前出访该地区时感受到的。</p>
-<p>
-<strong>反对党</strong><strong>：</strong><strong>侵犯人权</strong><strong>！</strong></p>
-<p>
-两个反对党的代表人物都指出这几个国家存在非政府组织多次报告的侵犯人权行为。绿党的福尔克·贝克（Volker Beck）说，尤其需要注意的是，当地的男女同性恋者处境艰难。他说，该法案是同性恋议题上的退步。</p>
-<p>
-联邦议院左翼党内部政策发言人耶尔皮克（Ulla Jelpke）提醒人们关注西撒哈拉的状况。她声言，拒绝一个“二等公民的难民法”。她说，所有的非政府组织都会因为当地的局势而拒绝这样一个划分决定的。　</p>
-<p>
-<strong>难民领域需要界线</strong></p>
-<p>
-社民党政治家利仕卡（Burkhard Lischka）说，无论在世界上任何一个地方，追求一个更美好的生活都不能成为申请庇护的理由。德国的难民庇护法不应被滥用。“如果我们社民党自己不设定界线，就会把这个阵地拱手相让给民粹主义者”，利仕卡警告说。</p>
-<p>
-基民盟政治家瓦尔肯（Nina Warken）警告说，不要被反对派引入歧途。对难民的原籍国进行划分是必要的，以减少错误的避难动机和减轻地方的压力。该法案并不意味着所有来自这些国家的人都无法申请政治避难。此外，瓦尔肯驳斥反对党在联邦议院提出的质疑，表示相关的法律前提已经过详细审查。瓦尔肯说，进行分类并非易事。当然，在上述三国存在许多问题，不过德国的庇护法并不是解决这些问题的合适工具。</p>
-<p>
-<strong>还要过联邦参院的关</strong></p>
-<p>
-联邦议院在讨论结束后，就进行了记名表决。法案以大多数议员赞同通过。但是投反对票的比反对党原先号召到的人数多。因此，反对此法案的人中，应该也有执政党社民党和基民盟／基社盟的议员。</p>
-<p>
-该法案预计将于六月在联邦参院进行表决。左翼政治家洪克（Andrej Hunko）呼吁，凡是绿党参与执政的联邦州对该法案进行阻止。去年投票决定是否划分“西巴尔干国家”为“安全原籍国”时，未能实现多数通过。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
