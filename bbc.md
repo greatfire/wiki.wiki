@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_russia_northkorea" target="bbc-mirror">俄国要求朝鲜立即释放被扣的帆船和人员</a>
+</h2>
+<p>俄罗斯外交部周六（5月14日）要求朝鲜立即释放被朝鲜扣留的俄国帆船和人员。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
 </h2>
 <p>北京男子雷洋在被警方强制拘捕后突然死亡案受到中国公众高度关注，目前雷洋尸体周六（5月14日）进入病理检验阶段，以查清他的死因。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160514_outlook_us_election" target="bbc-mirror">国际纵横：特朗普如何才能入主白宫</a>
 </h2>
 <p>从美国总统竞选的技术上说，特朗普有无通往白宫之路？BBC北美记者祖克尔做出分析。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_us_iran_military_captain" target="bbc-mirror">伊朗扣美水兵事件 涉案美指挥官遭解职</a>
-</h2>
-<p>美国海军宣布，伊朗在波斯湾短暂扣留10名美国水兵事件中，这些水兵的指挥官已被解除职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
