@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_bangaladesh_lightining_death" target="bbc-mirror">孟加拉雷暴频繁 50人遭电击死亡</a>
+</h2>
+<p>孟加拉季风季节多雷雨天，三月份至今已经有50多人死于雷电打击。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_trump_fake_spokesman" target="bbc-mirror">特朗普否认“曾假扮自己的发言人”</a>
+</h2>
+<p>参选美国共和党总统候选人的特朗普否认曾在90年代装成自己的发言人“约翰·米勒”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_hezbollah_jihadists_death" target="bbc-mirror">真主党指挥官“被圣战武装炸死”</a>
 </h2>
 <p>黎巴嫩真主党说，他们在叙利亚战场的指挥官巴德尔丁死于圣战武装的炮火。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>英女王在镜头面前批评习近平去年访问英国时，中国代表团官员表现无礼，这一视频引起牵连大波。女王的意见是否代表一般民众对中国人的印象？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_pentagon_china_military" target="bbc-mirror">五角大楼：中国精心设计南海“强权策略”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hackers_macau" target="bbc-mirror">视频：中国黑客云集澳门揭网络弱点</a>
 </h2>
 <p>中国青年黑客云集澳门，参加黑客大赛。专家希望中美在网络安全问题上合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160513_press_review" target="bbc-mirror">英媒：中国秘密准备拯救英国核电站项目</a>
-</h2>
-<p>英国媒体关注在英国欣克利角核电项目中，北京秘密准备拯救陷入困境的这个核电项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_taiwan_taipei_dome_ma" target="bbc-mirror">台湾检方“驳回”限制马英九出境惹争议</a>
-</h2>
-<p>台湾台北地检署以“驳回”方式回应限制总统马英九在卸任之后出境引起了争议，被批评说是“离谱”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
