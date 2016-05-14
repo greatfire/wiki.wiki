@@ -72,7 +72,7 @@ MDR电视台在报道中指出，李洋洁失踪和发现女尸的案情和两�
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">神秘推特帐户"起底"中国名人</a>
 </h2>
@@ -111,7 +111,7 @@ MDR电视台在报道中指出，李洋洁失踪和发现女尸的案情和两�
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">神秘推特帐户"起底"中国富豪</a>
 </h2>
@@ -206,7 +206,7 @@ MDR电视台在报道中指出，李洋洁失踪和发现女尸的案情和两�
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InYB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦议院：非洲西北部三国属于“安全原籍国”</a>
 </h2>
@@ -237,7 +237,7 @@ MDR电视台在报道中指出，李洋洁失踪和发现女尸的案情和两�
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InOP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德议员在议会中朗读波默曼“恶俗诗”</a>
 </h2>
@@ -902,7 +902,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImP0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲议会：中国不是市场经济国家</a>
 </h2>
