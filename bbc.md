@@ -21,7 +21,7 @@
 </h2>
 <p>北京男子雷洋在被警方强制拘捕后突然死亡案受到中国公众高度关注，目前雷洋尸体周六（5月14日）进入病理检验阶段，以查清他的死因。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_audit_chief_resigned" target="bbc-mirror">国际足联审计负责人斯卡拉辞职</a>
 </h2>
