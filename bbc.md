@@ -39,7 +39,7 @@
 </h2>
 <p>英国有议员批评最高法院就父亲在带女儿逃课度假并拒缴罚款一案判决将带来“困惑”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_bangaladesh_lightining_death" target="bbc-mirror">孟加拉雷暴频繁 50人遭电击死亡</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1960年代末，文革早期思潮和文艺作品在西方引发轰动甚至推崇，一度引领世界潮流……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_university_entrance_quota" target="bbc-mirror">中国高考在即  录取比例失衡再引争议</a>
 </h2>
