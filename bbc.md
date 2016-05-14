@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_uk_china_cultural_difference" target="bbc-mirror">英女王批中国官员：文化差异还是误解？</a>
+</h2>
+<p>英女王在镜头面前批评习近平去年访问英国时，中国代表团官员表现无礼，这一视频引起牵连大波。女王的意见是否代表一般民众对中国人的印象？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_pentagon_china_military" target="bbc-mirror">五角大楼：中国精心设计南海“强权策略”</a>
 </h2>
 <p>美国国防部的年度报告指，中国精心设计的策略令其在南海存在态势持续加强，但不会达到引发军事冲突的程度。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>魏则西事件引爆了公众对莆田系私营医院的积怨，但也有经济学者认为莆田系即使有问题也强过公立医院。BBC中文网采访了一位曾经在莆田系医院工作过的医生和一名在莆田系医院看过病的患者。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_fifa_appointment" target="bbc-mirror">国际足联任命首位女秘书长</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 反对党议员获邀见面</a>
-</h2>
-<p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_zhandejiang_hk_visit_security" target="bbc-mirror">五千警力护卫张德江访港 民主派议员获邀见面</a>
 </h2>
 <p>张德江是中共新一届政治局中首位访问香港的常委。近四年来没有政治局常委级别的中共领导人访问香港。</p>
 <p>
