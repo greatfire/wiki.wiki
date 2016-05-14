@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_audit_chief_resigned" target="bbc-mirror">国际足联审计负责人斯卡拉辞职</a>
+</h2>
+<p>负责监督国际足联的审计机构负责人斯卡拉周六（5月14日）宣布辞职，以抗议国际足联新通过的一项改革方案。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_ivf_doctor_arrest" target="bbc-mirror">意大利试管受孕名医“强迫采卵”被捕</a>
 </h2>
 <p>因世界首例帮助老龄妇女试管受孕而闻名的意大利大夫被控“强迫采卵”被捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_ana_taiwan_president_ma_eight_eightyears" target="bbc-mirror">台湾总统马英九的两千八百多个日子</a>
 </h2>
 <p>五月二十日，台湾总统马英九将卸任，他曾经是政治明星，也达到了他政治生涯的巅峰，但他在任内支持度却跌到谷底。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_hongkong_pangolins" target="bbc-mirror">香港查获走私冷藏穿山甲及鳞片数百公斤</a>
-</h2>
-<p>香港海关及水警侦破一宗涉嫌利用快艇走私案件，检获怀疑属于濒危物种的冷藏穿山甲和穿山甲的鳞片，分别重约345公斤及16公斤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
