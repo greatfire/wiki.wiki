@@ -21,7 +21,7 @@
 </h2>
 <p>中国政府试图通过行政手段缓解这种各地教育资源不平衡现象，但今年的调整手段却受到了教育资源输出地学生家长的质疑。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_fatma_samoura_profile" target="bbc-mirror">新闻人物：国际足联首位女秘书长萨穆拉</a>
 </h2>
