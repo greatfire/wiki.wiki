@@ -21,7 +21,7 @@
 </h2>
 <p>魏则西事件引爆了公众对莆田系私营医院的积怨，但也有经济学者认为莆田系即使有问题也强过公立医院。BBC中文网采访了一位曾经在莆田系医院工作过的医生和一名在莆田系医院看过病的患者。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_fifa_appointment" target="bbc-mirror">国际足联任命首位女秘书长</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>《毛主席语录》为何能抓住西方人的想象力，成为他们干革命的指路明灯或者是反叛的时尚标签？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160513_vid_hackers_macau" target="bbc-mirror">视频：中国黑客云集澳门揭网络弱点</a>
 </h2>
