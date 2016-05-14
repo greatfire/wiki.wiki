@@ -45,7 +45,7 @@
 </h2>
 <p>来自塞内加尔的萨穆拉通晓四种语言，但是没有任何足球运动管理或商业项目运营经验；革新者认为她代表着国际足联权力分立改革的未来。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“欧盟公投”上演首个“超级周末”</a>
 </h2>
