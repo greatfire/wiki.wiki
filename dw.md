@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1InuE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际反假货联盟暂停阿里巴巴会员资格</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)国际反假货联盟周五(5月13日)向其会员承认，此前在吸纳阿里巴巴入盟一事上，没有向联盟董事会透露阿里巴巴与联盟主席巴尔切西(Robert Barcheisi)之间的利益关系。</p>
+<p>
+周五的早些时候，美联社报道指出，巴尔切西持有阿里巴巴的股份，同阿里巴巴的管理层关系密切；而且巴尔切西还让他的家人参与了国际反假货联盟的运营。</p>
+<p>
+该联盟承认，此前没有透露这一利益冲突，是因为"在企业管理策略方面存在不足"。联盟在致会员的一封信中表示，考虑到会员的担忧，联盟已经暂停了此前刚引入的一类特殊会员级别。而阿里巴巴之前正是成为了这一级别的会员。这意味着，阿里巴巴的会员资格也已经被暂停。</p>
+<p>
+值得一提的是，这一特殊会员级别最初是应国际电商巨头eBay的会员资格申请而设立的，这类会员既没有投票权也不能担任领导职位。不过，eBay最终并没有加入国际反假货联盟。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19258082/16559787" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16559787_401,00.jpg" alt="China Reichtum Einkaufszentrum in Wuhan"></a>
+
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%85%A5%E5%9B%BD%E9%99%85%E5%8F%8D%E4%BB%BF%E5%86%92%E8%81%94%E7%9B%9F-%E6%AC%A7%E6%B4%B2%E5%93%81%E7%89%8C%E6%84%A4%E7%84%B6%E7%A6%BB%E5%B8%AD/a-19241991" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里入国际反仿冒联盟 欧洲品牌愤然"离席"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿里巴巴加入国际反仿冒联盟后激起阵阵涟漪，欧洲知名奢侈品牌古驰宣布退出该组织，这并非是首个做出这种决定的欧美品牌。 (07.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E4%BA%91%E9%A6%96%E5%AF%8C%E5%9C%B0%E4%BD%8D%E5%8A%A8%E6%91%87-%E9%A6%96%E5%BA%A6%E5%9B%9E%E5%BA%94%E6%B7%98%E5%AE%9D%E5%81%87%E8%B4%A7%E9%97%AE%E9%A2%98/a-18231546" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马云首富地位动摇 首度回应淘宝假货问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年的胡润富豪榜中国首富马云今年被李河君和王健林超越，排名滑落第三。马云周一回应旗下淘宝网购平台充斥假货的质疑时表示，淘宝许多商品是“网货”而非“假货”。 (03.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在过去的几星期内，古驰(Gucci)、麦克高仕(Michael Kors)、蒂芙尼(Tiffany)等著名国际奢侈品品牌纷纷退出了国际反假货联盟。该联盟拥有超过250家会员，包括苹果、思科系统公司、香奈儿等等。而阿里巴巴则曾表示， 加入联盟将使其能够更紧密地与各大品牌合作，有效地进行知识产权保护。</p>
+<p>
+批评人士指出，阿里巴巴可能会利用会员身份，从而掩盖其业务模式的根本缺陷。去年5月，法国开云集团（Kering Group）就曾因为假货问题将阿里巴巴告上法庭，认为后者在知情的情况下，从假货交易中获利。阿里巴巴随后称，持有古弛、彪马等品牌的法国奢侈品集团开云对其销售仿制品的指控是"毫无根据的"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Inok?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">委内瑞拉总统马杜罗再度延长紧急状态</a>
 </h2>
 <p>
@@ -70,7 +125,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1InnX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济数据四月略有回冷</a>
 </h2>
@@ -399,7 +454,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ingv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一美国军官涉嫌向中国、台湾提供情报</a>
 </h2>
@@ -992,73 +1047,6 @@ $('.share_whatsapp').show();
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1In4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄冬奥会运动员再遭服用禁药指责</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《纽约时报》的报道中引述了莫斯科反兴奋剂办公室前负责人罗德申科夫（Gregori Rodtschenkow）透露的信息。罗德申科夫说，数十名参加冬奥会的俄罗斯运动员服用过兴奋剂。运动员接受兴奋剂检测的尿样被掉过包。他还说，俄罗斯运动服用的兴奋剂是三种兴奋剂的混合剂。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%93%E5%9D%9B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB-%E8%8E%8E%E6%8B%89%E6%B3%A2%E5%A8%83%E4%B9%9F%E6%9C%AA%E8%83%BD%E5%B9%B8%E5%85%8D/a-19100447" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免 </h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E5%8F%8D%E5%85%B4%E5%A5%8B%E5%89%82%E6%9C%BA%E6%9E%84%E5%86%BB%E7%BB%93%E4%BF%84%E7%BD%97%E6%96%AF%E4%BC%9A%E5%91%98%E8%B5%84%E6%A0%BC/a-18862227" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界反兴奋剂机构冻结俄罗斯会员资格</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国电视一台的一部电视纪录片揭露震惊世界的兴奋剂丑闻，现在世界反兴奋剂机构对俄罗斯做出严厉处罚。而另一个受到指责的国家肯尼亚暂时“躲过一劫”。其它一些国家的反兴奋剂机构也受到指责。
-(19.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E9%81%AD%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E4%B8%A5%E5%8E%89%E5%88%B6%E8%A3%81%E5%85%A8%E9%9D%A2%E7%A6%81%E8%B5%9B/a-18849925" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯遭国际田联严厉制裁全面禁赛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因涉嫌“系统性”使用兴奋剂的俄罗斯田协被国际田联暂时取消会员资格并禁止其运动员参加国际赛事，包括2016年里约热内卢奥运会。
-(14.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%8B%E4%BB%A4%E8%B0%83%E6%9F%A5%E5%85%B4%E5%A5%8B%E5%89%82%E6%8C%87%E6%8E%A7-%E4%BF%84%E9%80%89%E6%89%8B%E5%89%8D%E9%80%94%E9%9A%BE%E5%8D%9C/a-18845412" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京下令调查兴奋剂指控 俄选手前途难卜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄总统普京下令展开兴奋剂调查。世界反兴奋剂机构独立调查小组本周早些时候发布的报告指出，俄罗斯运动员在赛事中系统性服用兴奋剂，且受到国家支持。事件曝光后，俄选手或面临禁赛，国际田联周五将开会就此进行讨论。 (12.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E8%BF%90%E5%8A%A8%E5%91%98%E9%9D%A2%E4%B8%B4%E5%85%A8%E7%90%83%E7%A6%81%E8%B5%9B%E5%8F%AF%E8%83%BD/a-18837544" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯田径运动员面临全球禁赛可能</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界反兴奋剂机构（WADA）建议国际田径联和会对俄罗斯运动员进行全球禁赛，并对5人进行终生禁赛。 (09.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-报道中还提到至少3名运动员的名字，其中包括Alexander Subkow（有舵雪橇双料冠军）、Alexander Legkow（越野滑雪冠军）和Alexander Tretjakow（俯式冰橇冠军）。另外俄罗斯女子冰球队全部都服用过兴奋剂。</p>
-<p>
-俄罗斯体育部长穆特科(Witali Mutko)驳斥了这些指责。他在接受塔斯社采访时称："俄罗斯体育又一次遭到指责，好像外国媒体手里拿着接力棒一样。他们都是一伙的。"</p>
-<p>
-穆特科说："这些报道都只是观点，而不是事实。"</p>
-<p>
-几天前，美国CBS电视台就曾报道称，索契冬奥会至少4名俄罗斯冠军服用过类固醇类的禁药。而且俄罗斯检测兴奋剂办公室遮掩了事实真相。报道中还称，此后将公布俄罗斯所有服用过兴奋剂的运动员的名单。 </p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
