@@ -98,7 +98,7 @@
 </h2>
 <p>塞内卡尔在特朗普的马阿拉歌庄园工作多年，他被曝光在Facebook发表了多篇帖子，称奥巴马是个“肯尼亚骗子”和“败类”，并呼吁绞死他。特勤局已对此展开调查。                Eric Thayer for The New York Times                安东尼·塞内卡尔在佛罗里达州棕榈滩的马阿拉歌庄园内。他曾长期担任特朗普的管家。                美国特勤局(Secret Service)表示，该机构将对一位为唐纳德·J·特朗普(Donald J. Trump)长年服务的管家展开调查。后者此前在Facebook上发表了多篇包含粗俗言语和称谓的帖子...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13brazilqanda/" target="nyt-mirror">六个问题带你迅速了解巴西总统弹劾案</a>
 </h2>
