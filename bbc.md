@@ -51,7 +51,7 @@
 </h2>
 <p>参选美国共和党总统候选人的特朗普否认曾在90年代装成自己的发言人“约翰·米勒”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_hezbollah_jihadists_death" target="bbc-mirror">真主党指挥官“被圣战武装炸死”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国政府试图通过行政手段缓解这种各地教育资源不平衡现象，但今年的调整手段却受到了教育资源输出地学生家长的质疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_economics_statistics" target="bbc-mirror">中国发布最新经济数据 投资仍然低迷</a>
 </h2>
