@@ -51,13 +51,13 @@
 </h2>
 <p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“脱欧公投”上演首个“超级周末”</a>
 </h2>
 <p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_uk_china_cultural_difference" target="bbc-mirror">英女王批中国官员：文化差异还是误解？</a>
 </h2>
