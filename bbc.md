@@ -27,7 +27,7 @@
 </h2>
 <p>26个国家的歌手和团体正在瑞典首都斯德哥尔摩参加2016年欧洲歌唱大赛（Eurovision Song Contest）。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>负责监督国际足联的审计机构负责人斯卡拉周六（5月14日）宣布辞职，以抗议国际足联新通过的一项改革方案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_ivf_doctor_arrest" target="bbc-mirror">意大利试管受孕名医“强迫采卵”被捕</a>
 </h2>
 <p>因世界首例帮助老龄妇女试管受孕而闻名的意大利大夫被控“强迫采卵”被捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_term_time_holiday_ruling_confusion" target="bbc-mirror">父亲携女儿逃课案裁决“引发困惑”</a>
 </h2>
