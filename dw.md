@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1InnX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济数据四月略有回冷</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)根据国家统计局的新闻公报，4月份全国规模以上工业增加值同比实际增长6%，增速较3月份回落0.8个百分点。国家统计局认为，造成增速下滑的原因主要是外需仍然偏弱，采矿业、高耗能行业生产增速回落幅度较大。此外，由于大宗商品价格上涨刺激及季节性因素影响，今年3月的工业生产速度明显加快，因此"4月份增速回落也属于正常波动"。</p>
+<p>
+而4月份社会消费品零售总额同比增长10.1%，与第一季度相比小幅下滑0.2个百分点，但比去年同期高了0.1个百分点。1~4月份全国固定资产投资增长10.5%，增速比一季度小幅回落0.2个百分点。</p>
+<p>
+彭博通讯社此前曾综合一些经济学家的分析，预测认为4月中国工业增加值应上涨6.5%左右。花旗银行首席经济学家、研究主管廖群则对法新社表示，工业增加值增速低于预期，说明中国经济复苏的势头没有此前预计的那般强劲，"3月份的经济强势回暖，因此在4月就出现了一些调整。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19257667/17093114" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17093114_401,00.jpg" alt="Symbolbild Made in China" title="中国经济多年来一直依赖廉价产品出口，现在正亟需结构转型"></a>
+<p>中国经济多年来一直依赖廉价产品出口，现在正亟需结构转型</p>
+</div> <p>
+根据中国当局公布的官方数字，今年的第一季度经济增长率为6.7%，为7年来的同期最低值。不过，该数字符合外界的预期，不少分析人士也由此认为，中国经济有望触底反弹。</p>
+<p>
+而北京的经济政策制定者则在努力促使实现经济结构转型，推动全球第二大经济体摆脱对廉价出口、政府主导投资的依赖，转而让国内市场消费成为经济增长的主要动力。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%83%E5%A8%81%E4%BA%BA%E5%A3%AB%E5%86%8D%E7%8E%B0%E8%BA%AB-%E4%B8%AD%E5%9B%BD%E9%93%81%E5%BF%83%E5%8E%BB%E6%9D%A0%E6%9D%86/a-19244539" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"权威人士"再现身 中国铁心"去杠杆"?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国必须摆脱信贷驱动的“高杠杆”增长模式，即便面临经济增长率下滑也再所不惜。对于长期观察中国经济的分析家而言，这一结论似乎并没有太多新意。但这一论点出现在《人民日报》头版，而且是从“权威人士”的口中讲出，让事情变得又有一些不同。 (09.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E5%A2%9E%E9%95%BF%E9%80%9F%E5%BA%A6%E6%94%BE%E6%85%A2/a-19227685" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业增长速度放慢</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据中国国家统计局周日公布，4月份制造业采购经理人指数为50.1%，较3月略有回落。业界人士对于中国经济的复苏仍持谨慎乐观态度。 (01.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E8%B6%8B%E7%BC%93-%E9%97%AE%E9%A2%98%E4%BE%9D%E6%97%A7/a-19190157" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速趋缓 问题依旧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管中国第一季度经济增幅有所降低，但一些领域却出现了令人出乎意料的快速增长。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+中国高层官员也已经多次表示，为实现产业结构转型，经济增速放缓是可以接受的。就在本周一，《人民日报》在头版刊登一"
+<a href="http://dw.com/zh/%E6%9D%83%E5%A8%81%E4%BA%BA%E5%A3%AB%E5%86%8D%E7%8E%B0%E8%BA%AB-%E4%B8%AD%E5%9B%BD%E9%93%81%E5%BF%83%E5%8E%BB%E6%9D%A0%E6%9D%86/a-19244539">权威人士</a>"的访谈，指出"投资扩张只能适度、不能过度……假如搞大力刺激，必然制造泡沫，这个教训必须汲取"。这名"权威人士"还认为，中国经济增长今后将进入一个L型的走势，而且这一阶段"不是一两年能过去的"。</p>
+<p>
+中国官方预计2016年经济增长率大约在6.5%~7%之间。而去年全年6.9%的增长率，已经创下了25年来的最低值。</p>
+<p>
+2014年下半年以来，中国经济主管部门已经多次运用降息、降准等货币政策，试图以此来提振经济。而在本周六，中国央行也再次表示，将继续实施好"稳健的货币政策"，保持灵活适度，适时预调微调。</p>
+<p>
+就在一天前，最新公布的金融数据显示，今年4月的新增人民币贷款和社会融资规模均大幅下跌。外界由此担心，中国正面临着越来越大的金融风险。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1InWR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国文革与西藏</a>
 </h2>
 <p>
@@ -275,7 +344,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ingv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一美国军官涉嫌向中国、台湾提供情报</a>
 </h2>
@@ -961,204 +1030,6 @@ $('.share_whatsapp').show();
 据德新社报道，德国政府已出面干预布朗德访华被拒一事并呼吁中国邀请整个联邦议院人权委员会访华。德国外交部表示，正在从各个层面与中方对话。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ImR3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的兴致勃勃与欧洲的兴趣缺缺</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"北京政府认为，中国属于市场经济。现在中国希望，欧盟也持有相同的看法。"《南德意志报》发表的一篇文章开头这样写到，作者接着指出："然而欧盟担心，如果世贸组织今年给予中国市场经济地位，大量廉价的商品将涌进欧盟："尤其是欧洲的工业产业对此存在着巨大的担忧。因为这涉及到大量的就业岗位和金钱。"</p>
-<p>
-题目为"闻'市场'色变"（Angst vor dem M-Wort ）的文章接着写到，这个礼拜欧盟议会就此展开了激烈的讨论。欧洲议会社民党议会党团主席皮特拉（Gianni Pittella）表示，来自中国的产品可能给数百万个工作岗位带来威胁，"中国不是市场经济"，他说，来自中国的进口产品构成不正当的竞争，危害整个欧洲工业以及数百万的就业位置。荷兰国防部长亨尼斯-普拉斯哈特（Jeanine Hennis-Plasschaert）表示："我们面临着来自工业界的巨大压力去作出决定，也许现在正是应考虑如何改善贸易防御机制的时候了。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19252429/19049060" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19049060_404,00.jpg" alt="Belgien Proteste der Stahlarbeiter in Brüssel" title="欧洲钢铁工人举行示威抗议中国钢铁产品倾销欧洲市场"></a>
-<p>欧洲钢铁工人举行示威抗议中国钢铁产品倾销欧洲市场</p>
-</div>
-<p>本周四欧洲议会已就此进行表决，最终结果是，欧洲议会认为中国不属于市场经济。相关决议向欧盟发出呼吁，希望欧盟继续采取反倾销措施，阻止诸如来自中国的廉价钢铁进入欧盟市场。</p>
-<p>
-《南德意志报》文章指出，2001年末中国加入世贸组织，当时中国被划进"非市场经济"的行列："对中国领导人来说，市场经济的头衔之所以如此重要，是因为他们需要为改革市场赢得时间。中国工业目前的最大问题是产能过剩。产能过剩问题有多严重，从中国欧盟商会的一份报告中可见一斑：中国生产的钢铁量相当于日本、印度、美国和俄罗斯四国加起来的总合，但产能利用率仅为71%。"</p>
-<p>
-文章的两名作者Christoph Giesen和Alexander Mühlauer接着写到："从北京目前大规模的游说行动可以看出，中国对拿到市场经济的地位态度相当渴望。……欧洲一些工业，尤其是那些不涉及到中国廉价进口产品的行业，比如汽车业，也成了中国游说的对象。私下里是威胁的腔调：'你们得向着我们，要不然你们的日子不好过。'所以，这依旧是一场艰苦的搏斗。"</p>
-<p>
-兴致缺缺的中国行</p>
-<p>
-德国体育杂志《踢球者》（Kicker）注意到了沃尔夫斯堡队5月中旬的中国行。文章写到，"狼堡"5月16日到22日将在中国踢两场友谊赛，启程在即，一些队员全然没有即将远行的兴奋或期待："这次行程中，马上要参加欧洲杯的球员也必须随行。提到这次中国一行，'狼堡'的一些队员不免翻翻白眼。表达的情绪显而易见：他们对这次旅行并没有多大兴趣。"</p>
-<p>
-作者接着介绍了安排紧凑的行程：5月18日，沃尔夫斯堡与长春亚泰有一场友谊赛，上场的包括多名欧洲杯参赛球员。一天后，队伍飞至澳门，12日在珠海与荷兰劲旅PSV埃因霍温（PSV Eindhoven）过招。5月22日飞回德国。球员古斯塔沃（Luiz Gustavo）表示，这么长的行程下来会让人感到疲倦。赛季之后，他更愿意在老家休息、进行调整来迎接接下来的欧洲杯。但是，他必须也得去中国："这是我的工作"。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2 right">
-<div class="imgTeaserM slideshow noDim" data-title="球员中的“留德华”" data-id="18129622" data-date="20141215" data-datetime="201412151418">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129754_302,00.jpg" alt="Fußballspieler Uwe Bindewald & Chen Yang ARCHIV 2001" title="“德甲先锋”杨晨">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>“德甲先锋”杨晨</h2>
-<p>杨晨在德甲的成绩无疑是所有“留德华”中最为辉煌的。98年，他与北京国安队友周宁一起前往德国小球会曼海姆“试水”。一年后，杨晨独自加盟法兰克福俱乐部，从此开始德甲历程。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129385_302,00.jpg" alt="Asiatische Fußballstars Bundesliga " title="“中国爆竹”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>“中国爆竹”</h2>
-<p>在经过一段适应期后，杨晨在法兰克福迎来留德生涯的高峰阶段。在随队征战德甲的65场比赛中，前锋杨晨一共攻入23球，助攻19次。由于其过人的爆发力和速度，被球迷昵称为“中国爆竹”。此后杨晨还曾短暂效力圣保利队，表现稍显逊色，出赛21场，3球1助攻。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129764_302,00.jpg" alt="1860 München vs. VFB Stuttgart ARCHIV 2003" title="“纵横德国”邵佳一">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>“纵横德国”邵佳一</h2>
-<p>杨晨是中国球员中德甲成绩最为突出的，但要论效力时间最长的，还是杨晨的国安老乡邵佳一。比杨晨小六岁的邵佳一，2003年从国安转会慕尼黑1860，当时身价高达130万欧元。在德甲出赛17场，获得1球1助攻。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129361_302,00.jpg" alt="Asiatische Fußballstars Bundesliga " title="德甲“老将”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>德甲“老将”</h2>
-<p>闯荡德国将近十年的邵佳一此后还曾加盟科特布斯和杜伊斯堡。他在德甲一共取得4进球4助攻，远不及大哥杨晨，但在总出场次数上却以67场胜出，成为德甲经验最为丰富的中国球员。此外邵佳一还参加了101场德乙联赛，获得20个进球19次助攻。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129363_302,00.jpg" alt="Asiatische Fußballstars Bundesliga " title="加入豪门的蒿俊闵">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>加入豪门的蒿俊闵</h2>
-<p>现年27岁的中国现役国脚蒿俊闵也曾有过一段短暂的德甲历史。2010年初，他从天津泰达转会德甲豪门沙尔克。当时的沙尔克由刚刚带领沃尔夫斯堡横扫德国足坛的马加特率领，可谓雄心勃勃。而蒿俊闵在加盟后也曾获得了几次出场机会。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129783_302,00.jpg" alt="Fußballspieler Hao Junmin ARCHIV 2011" title="好景不长">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>好景不长</h2>
-<p>但是，在德国足坛以严厉苛刻著称的马加特在此后的比赛中逐渐冷落蒿俊闵。这让人不由想起当年杨晨的经历，在效力法兰克福的后半段，杨晨也曾与马加特打过交道，据媒体报道称，当时两人关系一度非常紧张。在基本以“看客”身份跟随沙克尔夺得德甲足协杯后，蒿俊闵返回中国，结束了短暂的德甲旅程。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129365_302,00.jpg" alt="Asiatische Fußballstars Bundesliga " title="“德乙常客”谢晖">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>“德乙常客”谢晖</h2>
-<p>在几位足坛知名“留德华”中，谢晖是唯一一名没有德甲经历的。他先后加盟亚琛、菲尔特和威斯巴登，但球队当时都身处德乙。99/00赛季，谢晖前往亚琛。第二个赛季迎来爆发，出场24次，攻入14球，甚至有希望争夺当赛季的德乙最佳射手。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18129769_302,00.jpg" alt="Fußballspieler Xie Hui ARCHIV 2000" title="HUI!">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>HUI!</h2>
-<p>数万球迷在谢晖出场时高呼“HUI！”，成为了当时亚琛主场的一个景观。因为谢晖名字的汉语拼音“HUI”在德语中是表示惊喜或称赞的语气词。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18105903_302,00.jpg" alt="Zhang Xizhe China Fußballspieler Archiv Mai 2014" title="“中超助攻王”登陆德甲">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>“中超助攻王”登陆德甲</h2>
-<p>2014年，新科“中超助攻王”张稀哲将在冬季转会期加盟沃尔夫斯堡。从俱乐部而言，张稀哲的起点可谓很高。沃尔夫斯堡近来在德甲状态极佳，目前排名仅次于霸主拜仁慕尼黑。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18127101_302,00.jpg" alt="Zhang Xizhe" title="竞争激烈">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>球员中的“留德华”</h4>
-<h2>竞争激烈</h2>
-<p>在张稀哲所擅长的中场位置上，沃尔夫斯堡也是人才济济。不但有比利时新星德布劳内，还有克罗地亚国脚佩里西奇等人。出生于1991年的张稀哲面临激烈竞争。不过，名气并不代表一切，球场上决定胜败的只有实力。张稀哲，德甲欢迎你！</p>
-<p class="author">
-作者: 石涛
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>题目为"古斯塔沃：快乐少烦闷多的中国行"（Luiz Gustavo: China-Frust statt Reiselust）的文章接着援引球员许尔勒（André Schürrle）表示："我明白其中原因，但对我们这些国家队的球员来说，这一点好处也没有。想休整一下，把精力集中到下一场比赛的愿望当然有。但是现在情况就是这样，我们得接受事实。" </p>
-<p>
-作者Thomas Hiete指出，"狼堡"此行的目的主要是打广告、做宣传。国家队队员的加入当然锦上添花，效果最佳。</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 
 </p>
 <p>
