@@ -17,6 +17,22 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Inkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：德国难民经费将逐年增加</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）为安置难民，至2020年，德国联邦政府将拨出共9360亿欧元经费。今天（5月14日）一期的《明镜》周刊报道说，联邦内政部在为同州一级政府进行的相关谈判所准备的"拨款单"上提出了这一数字。相关拨款包括了用于住宿和融入事业的费用，也包括了用于消除危机地区逃难原因的经费。</p>
+<p>
+报道称，根据联邦内政部的这一拨款计划，仅用于正式获得难民身份者的社会安置费就将达到257亿欧元，其中主要是最低限度生活费及住房补贴；语言培训费共57亿；进入职业场补助费46亿。这样，每年的难民安置费将从今年的161亿逐年增至2020年的204亿。</p>
+<p>
+报道指出，联邦内政部官员估计，2016年，将共有60万难民进入德国，明年为40万，后年起分别为30万。官员们预期，获得难民身份后，55%的当事人会在5年内找到工作。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Inkw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九政府的临去秋波</a>
 </h2>
 <p>
@@ -55,7 +71,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ingv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一美国军官涉嫌向中国、台湾提供情报</a>
 </h2>
@@ -1034,34 +1050,6 @@ $('.share_whatsapp').show();
 对于海因茨·施密兹来说，如果能平反，算是一个迟到的"补偿"，他说自己可能会激动地痛哭流涕。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ImDn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未前往加沙拍摄难民纪录片</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国异议人士艾未未周三开始在加沙地带采访难民，为制作一部反映难民危机的纪录片搜集素材。艾未未向法新社简单介绍了这一项目，他用英文说："这是一种复杂的感觉。"</p>
-<p>
-"我很高兴来到加沙。我来这里是为我的反映难民危机的纪录片采访难民。我参观了贾巴利难民营，走访了舒贾艾耶和汗尤尼斯地区，和因为战争流离失所的难民进行了交谈。我还去过拉法赫边境口岸。" </p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19251607/19113782" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19113782_401,00.jpg" alt="Griechenland Syrerin Klavierkonzert Ai Weiwei Idomeni" title="一名叙利亚难民在伊多梅尼难民营弹钢琴"></a>
-<p>一名叙利亚难民在伊多梅尼难民营弹钢琴</p>
-</div> <p>
-数以万计的难民冒着生命危险希望逃往欧洲，而在欧洲等待他们的却是关闭的边境。这些难民的命运引起了艾未未的兴趣。</p>
-<p>
-上个月，艾未未在希腊马其顿边界的伊多梅尼难民营架设起一架白色钢琴，并让一名难民冒雨演奏。</p>
-<p>
-今年二月，他在柏林音乐厅挂起了数千件难民逃往希腊时丢弃的救生衣。</p>
-<p>
-一月，他关闭了在哥本哈根的一个作品展览，以抗议当局通过法律允许没收避难者的贵重物品。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
