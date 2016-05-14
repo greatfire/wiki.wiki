@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_sweden_eurovision" target="bbc-mirror">欧洲歌唱大赛在斯德哥尔摩举行</a>
+</h2>
+<p>26个国家的歌手和团体正在瑞典首都斯德哥尔摩参加2016年欧洲歌唱大赛（Eurovision Song Contest）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
 </h2>
 <p>北京男子雷洋在被警方强制拘捕后突然死亡案受到中国公众高度关注，目前雷洋尸体周六（5月14日）进入病理检验阶段，以查清他的死因。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_audit_chief_resigned" target="bbc-mirror">国际足联审计负责人斯卡拉辞职</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_germany_russia_hackers" target="bbc-mirror">俄国被指对德国议会电脑系统策划黑客攻击</a>
 </h2>
 <p>德国联邦宪法保卫局(BfV)指责俄国在幕后对德国国家电脑系统策划了一连串黑客攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/05/160514_outlook_us_election" target="bbc-mirror">国际纵横：特朗普如何才能入主白宫</a>
-</h2>
-<p>从美国总统竞选的技术上说，特朗普有无通往白宫之路？BBC北美记者祖克尔做出分析。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
