@@ -17,6 +17,117 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ilp7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化大革命期间的芒果崇拜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）1967年底，已是文化大革命横扫中国的第二个年头了，全国濒临彻底失控的局面。在此之前，红卫兵在毛泽东的认可下，在全国造成混乱。此时，各地高校不同派别之间为争权而发起了武装派性斗争，武斗情况之严峻如同内战一般。因此，"伟大领袖"改变了策略，解除了红卫兵力量，改由军代表领导的工宣队担当文化大革命新的中坚力量。</p>
+<p>
+<b>极具异国色彩的礼物</b></p>
+<p>
+1968年夏，这位独裁者派遣大约三万名身上仅带着红宝书的工人，进驻此前由红卫兵控制的清华大学。五名工人丧生，数百人受伤，但工人人数过于庞大，使大学生们不久便缴械投降。</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32767/c-19250077/19217852" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19217852_404,00.jpg" alt="Museum Rietberg Zürich Mango Arbeiter" title="把芒果送给工人，表明工人阶级开始领导文化大革命"></a>
+<p>"把芒果送给工人，表明工人阶级开始领导文化大革命"</p>
+</div>
+<p>凑巧的是，工宣队攻下清华之后一个星期，巴基斯坦外长访问北京。作为礼物，他送给伟大领袖一篮黄色的芒果。毛泽东想到一个主意，事后的发展表明，这个主意--可能并非预设地--取得了非常成功的宣传效果。毛泽东把那大约40个当时在中国还鲜为人知的水果送给了刚刚征服清华大学的工宣队。</p>
+<p>
+"这篮芒果送到清华大学后，工人们简直欢欣鼓舞。"位于瑞士苏黎世的里特贝格博物馆（Rietberg-Museum）负责中国和喜马拉雅山地区艺术的策展人亚历山德拉·冯·普日乔夫斯基（Alexandra von Przychowski）介绍说："把芒果送给工人，表明文化大革命出现了一个转折，表明工人阶级开始领导文化大革命。"40个芒果后来被分别送到北京的各大工厂。</p>
+<p>
+<b>由欢欣鼓舞转为崇拜</b></p>
+<p>
+毛泽东的保健医生李志绥当时正在北京针织总厂。他在其回忆录中写道："工厂工人举行一个盛大的欢迎芒果仪式，唱颂着毛语录的警句，然後把芒果用蜡封起来保存，以便传给後世子孙。芒果被供奉在大厅的坛上。"但没过几天，被蜡封的芒果开始腐烂。李志绥回忆道："革委会将蜡弄掉，剥皮，然後用一大锅水煮芒果肉。"随后举行了一个仪式，每个工人都喝上了一口用那神圣的芒果煮出来的水。李志绥写道："我跟毛说了芒果的趣事，他大笑。他觉得膜拜芒果无伤大雅，这故事也很有趣。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32767/c-19250077/19217827" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19217827_401,00.jpg" alt="Museum Rietberg Zürich Mango Glasvitrine" title="工人们由最初的欢欣鼓舞转为膜拜芒果"></a>
+<p>工人们由最初的欢欣鼓舞转为膜拜芒果</p>
+</div> <p>
+有些工厂把芒果泡入福尔马林防腐液；有些厂用石膏做出芒果模具，浇制蜡芒果；甚至还有工厂为了把一个芒果送给上海的工人同志分享而包了专机。没过多久，全中国都开始崇拜芒果，全国各地都举行类似宗教仪式一样的活动：人们手捧装在玻璃神龛里如同圣物一般的仿真芒果，列队走过大街小巷；工人们向摆放在神坛上的芒果鞠躬致敬。文化大革命中，宗教文物虽然被毁，但人们的宗教感情却并不是那么容易被消除的。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32767/c-19250077/19217838" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19217838_401,00.jpg" alt="Museum Rietberg Zürich Mango Parade" title="人们手捧装在玻璃神龛里如同圣物一般的仿真芒果，列队走过大街小巷"></a>
+<p>人们手捧装在玻璃神龛里如同圣物一般的仿真芒果，列队走过大街小巷</p>
+</div> <p>
+<b>芒果杯</b> <b>芒果烟</b> <b>芒果被面</b></p>
+<p>
+刘永胜（音译）当时是北京第一机床厂的技术员。他有幸得到一个蜡芒果，把它带回家供奉起来。他说："就我当时的处境，能得到一个芒果，真是一件大事。我当时已无被提拔的机会了。"因为他父亲被视为是被群众揭发出来的地主。"也就是说我出生不好，感到很自卑，好多事不敢做。现在家里有一个芒果，表明我还是可以的。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32767/c-19250077/19199288" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19199288_401,00.jpg" alt="Museum Rietberg Zürich Mango Zigarettenpackung" title="生产线上也有了芒果的影子：芒果搪瓷杯、芒果被面、芒果口味的烟等等，花样繁多"></a>
+<p>生产线上也有了芒果的影子：芒果搪瓷杯、芒果被面、芒果口味的烟等等，花样繁多</p>
+</div> <p>
+不久，生产线上也有了芒果的影子：芒果搪瓷杯、芒果被面、芒果口味的烟等等，花样繁多。国家宣传部门也很快跟进。党报《人民日报》发表了一首诗，诗中写道："见到那金色的芒果啊，就好象见到了伟大领袖毛主席；站在那金色的芒果面前啊，就好象站在毛主席身旁。一次又一次地摸着那金色的芒果啊，金色的芒果多么暖！一次又一次地闻着那金色的芒果啊，金色的芒果多么香！"</p>
+<p>
+"芒果也成为十一国庆节上的重要符号。"普日乔夫斯基介绍说："国庆游行的彩车上，也有纸做的巨大芒果，上面都写有'工人阶级是文化大革命的领导力量'的大幅标语。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32767/c-19250077/19217843" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19217843_401,00.jpg" alt="Museum Rietberg Zürich Mango Parade Plakat" title="宣传画里的游行队伍中自然也少不了芒果的身影"></a>
+<p>宣传画里的游行队伍中自然也少不了芒果的身影</p>
+</div> <p>
+<b>最后就是一颗蜡烛</b></p>
+<p>
+一年多以后，崇拜芒果的热潮渐渐冷了下来，蜡芒果后来也被当成蜡烛用了，芒果不再神圣。当毛泽东已重病缠身时，其夫人江青曾试图再次掀起芒果崇拜热。她指示拍摄名为《芒果之歌》的故事片。但影片还没完成，毛泽东就过世了。首映那周，江青被捕，影片停放。文化大革命、对毛泽东的崇拜、对芒果的崇拜，也就到此为止了。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Inmt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革取名——那个时代的荒唐与无奈</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）1968年出生的前媒体大亨默多克之妻邓文迪的原名叫邓文革，具有鲜明的时代色彩，这也可能是她后来改名的原因。但是也有人似乎认为名字中带有"文革"二字并无伤大雅。根据"同名同姓"网站的查询结果，目前全中国还有340个人叫邓文革。该网站称其数据查询库是基于全国公民身份信息系统库而做。<br>
+除了"文革"以外，还有一些名字如"卫东"、"学军"、"向东"、"卫彪"、"立新"、"志红"、"永革"、"永红"、"向阳"、"反帝"等都是那个时代流行的政治正确的人名。一位1970年出生、名叫李卫东的先生向德国之声坦言："我是很大的时候才意识到自己名字的意思，但是因为名字授之于父母，所以即使觉得有些别扭，也没有想过要改名。"当被问及为何觉得别扭时，他笑而不语。<br><br><b>"</b><b>遵从"</b> <b>而非"求异"</b><br><br>
+2014年9月，中美研究者在《美国社会学杂志》上发表报告《当政治使流行冷却：文革对北京人取名的影响（When politics froze fashion: The effect of the cultural revolution on Naming in Beijing）》。基于公安部全国公民身份证号码查询服务中心的数据，文章作者分析了1964年到1969年出生的北京男性居民的取名情况。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32767/c-19257627/19213748" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19213748_404,00.jpg" alt="China Demonstration Kulturrevolution Lehrer Studenten" title="文革期间的取名体现遵从性、而不是求异性"></a>
+<p>文革期间的取名体现遵从性、而不是求异性</p>
+</div>
+<p>研究者发现，在1966年夏天之前，北京新生男孩最热门的30个名字中，只有不到7%属于"政治正确名字"，而到了1966年5月，这一比例已达到10%， 同年9月份更是已超过25%。取名由此体现为遵从性、而不是求异性的行为。<br><br><b>改名风潮</b><br><br>
+文革期间，除了取名时会考虑到政治正确，也有不少人将原本的名字改成颇具文革特色的名字。最著名的要数中共前高官宋任穷之女宋彬彬。1966年，当时的师大女附中红卫兵负责人宋彬彬等人在天安门城楼受到毛泽东接见，毛泽东一度称其为"要武"，"宋要武"由此成为文革的符号。<br>
+之后，包括江青在内的一些领导人纷纷效仿毛泽东的行为，以替人更名来塑造自己的亲民形象。还有不少民众为表对党的衷心而自愿改名。改名的潮流中也不乏一批被迫改名的人。那些"光宗"、"耀祖"等 被认为具有封建色彩的名字和"富贵"、"荣华"等被视为充满资产阶级意味的名字自然会给人带来或多或少的麻烦。包括"思美"、"爱美这种看似普通的女生名字也会硬被和"美帝国主义"挂钩。<br><br><b>无声的抗议</b><br><br></p>
+<div class="picBox	medium
+
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,15201609_4,00.jpg" alt="Flash-Galerie China 90 Jahre KP Hu Yaobang" title="前中共中央总书记胡耀邦"><p>前中共中央总书记胡耀邦</p>
+</div>
+<p>不论是心甘情愿，还是迫于无奈，文革改名风从现在的角度来看无疑是荒唐离奇的。而在当时那场波涛汹涌的热潮中，也有个别逆流而上的"勇士"。</p>
+<p>
+前中共中央总书记胡耀邦长孙女胡知鸷2015年年底在中国新闻网上发表文章透露："因为我出生在'文革'年代，那是一个视文化为糟粕，轻视学习的时代。爷爷对这种社会现状非常痛 心，他希望年轻人要学知识，要懂科学的重要性，要有文化。我的名字"知鸷"是爷爷在这样的社会背景下，颇费心思为我起的。"她继续写道："'知'是爷爷希望我努力学习，以学习为乐趣。这也是爷爷对'文革'的一种反抗，他希望年轻人不再受欺骗，文化知识才是人类生存发展的智慧果。"<br><br><i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ih2a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革五十年：斗争还在继续</a>
 </h2>
 <p>
@@ -844,116 +955,6 @@ rechts
 讽刺的是，尽管波默曼贬损埃尔多安的视频已经被ZDF从网络资料库中移除，但民众还能在联邦议会的媒体库中找到赛夫所朗读的版本。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1InF1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令计划涉受贿等3罪被起诉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国检察机构周五对胡锦涛亲信令计划提起公诉。据中国官方媒体报道，中共中央统战部原部长令计划涉嫌受贿、非法获取国家秘密、滥用职权一案已由最高人民检察院侦查终结，移送天津市人民检察院第一分院审查起诉。</p>
-<p>
-据中国央视消息，近日天津市人民检察第一分院依法向天津市第一中级人民法院提起公诉。起诉书指控，令计划利用其担任中共中央办公厅副主任、主任、中央书记处书记、中央统战部部长、全国政协副主席等职务之便利，"为他人谋取利益，索取、非法收受他人巨额财物；非法获取国家秘密，情节严重；滥用职权，致使公共财产、国家和人民利益遭受重大损失。"</p>
-<p>
-有"胡锦涛大内总管"之称的令计划于2015年7月被双开，移送司法机关处理。当时中国官方媒体新华社曾报道称，令计划严重违反党纪，利用职务便利为多人谋取利益，本人或家人收受决贿赂，甚至与多名女性通奸、进行权色交易等。令计划的胞兄、山西省政协原副主席令政策也于同年8月因"严重违法违纪"被双开。令政策被指存在受贿、滥用职权、以公谋私等行为。</p>
-<p>
-2012年9月，时任中央书记处书记的令计划在其子卷入豪华跑车死亡车祸后，被调任中央统战部部长，不再兼任中央办公厅主任。2014年年底，中纪委发布通告称令计划涉嫌严重违纪，正在接受组织调查。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1InDZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“南海紧张局势不是中方造成的”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国国防部网站周五报道，中国中央军委委员、中央军委联合参谋部参谋长房峰辉与美军参联会主席邓福德（Joseph Dunford）周四晚间进行加密视频通话时，就中美两军关系、地区安全形势等议题交换了意见，两人还谈及南海议题。</p>
-<p>
-房峰辉对邓福德表示："世界上没有哪个国家比中国更重视南海航行自由，更希望南海和平稳定。目前南海紧张局势不是中方造成的，要避免对两国两军关系造成损害的行为。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%82%B9%E9%83%BD%E4%B8%8D%E6%84%9F%E5%88%B0%E5%AD%A4%E7%AB%8B/a-19252243" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国一点都不感到孤立”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南海仲裁案裁决将至，中国外交部加强舆论攻势。中国外交部一名高级官员本周四表示，中国有关对南海仲裁案不接受、不参与、不承认、不执行的立场得到国际社会的广泛支持，有关仲裁法院对该案没有管辖权。 (12.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E8%81%AA%E6%98%8E%E7%9A%84%E8%AE%A9%E6%AD%A5/a-19250668" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：聪明的让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在与中国的南海争端问题上，新菲律宾总统不想继续通过挑衅而激化矛盾。德国之声专栏作者泽林认为，从长远角度看这是聪明的一步棋。 (12.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E8%A1%A8%E7%A4%BA%E6%84%BF%E4%B8%8E%E8%8F%B2%E6%96%B0%E5%BD%93%E9%80%89%E6%80%BB%E7%BB%9F%E5%85%B1%E5%90%8C%E8%A7%A3%E5%86%B3%E4%B8%BB%E6%9D%83%E5%86%B2%E7%AA%81/a-19248061" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京表示愿与菲新当选总统共同解决主权冲突</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京方面表示，希望能与菲律宾新当选的总统杜特尔特一同解决南中国海主权争端，但同时又强调，双方是否能缓解冲突主要在于菲方。
-(10.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%88%AA%E8%A1%8C%E8%87%AA%E7%94%B1-%E7%BE%8E%E5%86%9B%E8%88%B0%E9%A9%B6%E5%85%A5%E6%B0%B8%E6%9A%91%E7%A4%81%E9%99%84%E8%BF%91%E6%B0%B4%E5%9F%9F/a-19246700" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第三次“航行自由”: 美军舰驶入永暑礁附近水域 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国防部官员表示，一艘美军战舰本周二在南中国海永暑礁附近水域巡航。中国外交部对此表示反对。数天前，中国一名高级外交官表示，有关国家如果试图对中国施压或抹黑，作用将像弹簧一样，“压力越大，反弹力越大”。 (10.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中美目前因南海议题处于高度紧张状态，双方互指对方在南海推动军事化。中国近期在南海争议海域大规模填海造岛并进行建设，而美国则加强在该海域的巡逻及军演。</p>
-<p>
-本周二（5月10日），在美国海军的"劳伦斯"驱逐舰驶近位于南海的争议岛礁后，中国立即派两架歼-11战斗机及1架运-8警戒机赶赴该海域巡逻。中国外交部发言人陆慷在当日的例行记者会上表示，美方军舰的行为"威胁了中国主权和安全利益，危及岛礁人员及设施安全，损害地区和平稳定"。中方还批评，美国打着"航行和飞跃自由"的旗号，在南海"炫耀武力"，才是对南海和平稳定及航行和飞跃自由的最大威胁。</p>
-<p>
-美国国防部则表示，最近一次的"自由航行"行动是为了挑战试图限制南海航行权利的中国、台湾和越南的"过度海洋主张"。</p>
-<p>
-中国对南海多数海域提出主权要求，每年航经该海域的货物总值高达5万亿美元。菲律宾、越南、马来西亚、台湾、文莱对南海海域提出的主权声索也互有重叠。</p>
-<p>
-房峰辉对邓福德强调："目前南海紧张局势不是中方造成的，要避免对两国两军关系造成损害的行为。"他呼吁从中美关系大局来看待南海及地区安全问题，继续加强战略沟通，深化务实合作，"以建设性方式加以控管，避免军事领域的问题干扰两国关系发展"。</p>
-<p>
-中国官方媒体新华社引述邓福德表示，美方愿与中方加强对话，建立有效的风险管控机制，共同致力于通过和平方式保持南海稳定，希望南海所有当事方保持克制，防止紧张局势升级。</p>
-<p>
-<strong>中国呼吁澳洲不选边站</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19255437/19255389" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19255389_404,00.jpg" alt="Singapur Admiral Sun Jianguo" title="中国中央军委联合参谋部副参谋长孙建国"></a>
-<p>中国中央军委联合参谋部副参谋长孙建国</p>
-</div>
-<p>中国中央军委联合参谋部副参谋长孙建国在另一场会议上，也与澳大利亚国防军副司令格里斯（Ray Griggs）讨论及南海议题。</p>
-<p>
-澳大利亚总理特恩布尔(Malcolm Turnbull)周四对美国近期在南海的巡逻行动表示支持。该国一直以来支持美国在该海域所主导的自由航行活动。</p>
-<p>
-中国国防部透露，孙建国对格里斯表示，南海问题不是也不应成为中国与澳大利亚之间的问题，希望"澳方恪守在南海有关争议上不选边站的承诺，不参与、不做任何有损地区和平稳定和中澳关系的事"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
