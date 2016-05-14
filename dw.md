@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1InvR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联监督机构负责人辞职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）来自瑞士的斯卡拉（Domenico Scala）是国际足联审计与合规委员会主席，这是一个负责对国际足联实施监督的独立机构。在墨西哥城举行的国际足联全体大会上，周五（5月13日）表决通过了一项决议，授权足联理事会在2017年之前自行任免审计与合规委员会的成员。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/fifa%E8%BF%8E%E6%9D%A5%E6%96%B0%E6%97%B6%E4%BB%A3/a-19078634" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">FIFA迎来新时代？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因凡蒂诺在国际足联选举中出人预料地击败了之前被看好的热门选手萨尔曼，成为新FIFA主席。有媒体指出，因为国际足联改革方案得以通过，这名瑞士人有可能会完成带领FIFA走出危机的艰巨任务。 (26.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%A0%E5%87%A1%E8%92%82%E8%AF%BA%E5%BD%93%E9%80%89%E4%B8%BA%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD/a-19076778" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">因凡蒂诺当选为国际足联主席</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联周五通过两轮投票，选出了新的主席。来自瑞士的候选人因凡蒂诺在第二轮投票中获得了115票胜出。他将接替丑闻缠身的前主席布拉特，掌管世界足球王国。 (26.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A2%ABfifa%E7%A6%81%E8%B6%B3-%E5%B8%83%E6%8B%89%E7%89%B9%E4%B8%8D%E6%9C%8D/a-18931716" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">被FIFA“禁足” 布拉特不服</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联（FIFA）道德委员会宣布对布拉特和普拉蒂尼处以8年禁止参加与足球相关事务的处罚。布拉特严词抗议，驳回一切指责，并认为自己是受害人。 (21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+对此，该委员会主席斯卡拉表示"震惊"，他在辞职声明中写道："事实上，委员会被剥夺了独立地位，它原本应起到监督作用，现在却要听命于应受到监督的这些人。"委员会的任免权本应属于足联全体大会。斯卡拉还指出，"大会的决定是在破坏国际足联实现良性治理的核心支柱之一，葬送了足联的一项重要的改革成果。"</p>
+
+<p>
+随着斯卡拉的辞职，深陷腐败丑闻的国际足联失去了其改革计划的设计师，而国际足联主席因凡蒂诺也因此受到打击。斯卡拉曾对因凡蒂诺领导的足联理事会的改革诚意表示过怀疑。斯卡拉表示，他的辞职应该成为一记警钟，同时也是对那些真心实意落实改革措施的同道者们的鞭策。</p>
+<p>
+<em><a href="mailto:yingyong@dingyue.info"><em>使用我们的App，阅读文章更方便！给</em></a><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a><a href="mailto:yingyong@dingyue.info">发送一封空白电子邮件就能得到软件和相关信息！</a></em></em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1InuE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际反假货联盟暂停阿里巴巴会员资格</a>
 </h2>
 <p>
@@ -398,7 +448,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：德国难民经费将逐年增加</a>
 </h2>
@@ -917,139 +967,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1In4J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">申根区多国延长边检时效</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国向欧盟提交延长德奥边境管制的申请获得了批准。欧盟部长理事会（EU-Ministerrat）在布鲁塞尔表决通过。同时，该理事会也通过了奥地利、法国、比利时、丹麦和瑞典提交的延长边管申请。</p>
-<p>
-依照新的规定，奥地利可延长在匈牙利和斯洛文尼亚的边境检查。丹麦的边检措施主要涉及通往德国的渡轮和陆地边境。瑞典可以继续在南部和西部的港口以及接连欧洲大陆的厄勒海峡大桥进行边检。挪威也可以继续在港口以及通往丹麦、德国和瑞典的渡轮进行边检。</p>
-<p>
-在原本不设边检的申根区域之内实施这项暂时措施的背景是，希腊对欧盟外部边界监管不力，数月以来，不断有大量难民借机涌入欧盟境内。去年9月13日，德国鉴于难民危机启动了临时边检，这是采取该措施的首个申根国家。根据欧盟的有关规定，这样的临时边检最多只能实行至本周五（5月13日）。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18722361">
-<div class="mediaItem" data-media-id="18722361">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150918_001_suche_01v_sd"><input type="hidden" name="file_duration" value="127"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="冒险穿越边境"><input type="hidden" name="media_id" value="18722361"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi150918_001_suche_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:07</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>冒险穿越边境</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/32487/18722361">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GYXZ%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83+http%3A%2F%2Fdw.com%2Fp%2F1GYXZ%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Weibo-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Renren-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Digg-sharing&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1GYXZ</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>冒险穿越边境</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>申根边境协定中规定， 如果申根区域因为"外部边界出现严重缺漏"受到威胁，可以采取暂时的边境管控，延长这一措施的期限至最多两年。</p>
-<p>
-希腊和斯洛文尼亚已表示了对延长边界措施的反对。雅典政府在一份声明中明确地表示，希腊认为边境管控存在严重缺陷的指控理由不足。斯洛文尼亚强调，该国通向奥地利的边境并无危险，因为在双方边界实行边检是不恰当的举措。作为让步，尤其是对这两个欧盟国家的妥协，欧盟作出决定，牵涉到实施边检规定的国家将会提前接到通知。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
