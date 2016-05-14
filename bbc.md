@@ -21,7 +21,7 @@
 </h2>
 <p>魏则西事件引爆了公众对莆田系私营医院的积怨，但也有经济学者认为莆田系即使有问题也强过公立医院。BBC中文网采访了一位曾经在莆田系医院工作过的医生和一名在莆田系医院看过病的患者。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_fifa_appointment" target="bbc-mirror">国际足联任命首位女秘书长</a>
 </h2>
