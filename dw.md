@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1InlO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“精心算计” - 五角大楼分析中国南海策略</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)五角大楼在这份文件中详尽描述了中国在南海岛礁的大规模扩建工程。文件指出，在斯普拉特利群岛(南沙群岛)，现在已经有三座岛屿拥有约1万英尺长的跑道(约3000米)，而大型港口设施的建设也在多个岛屿上逐步推进。美国国防部称，中国方面已经在相关南海岛礁"深挖航道、建设并疏浚港口，并修建了通信、物流、情报搜集设施"。</p>
+<p>
+这份文件同时还强调，中方虽然加快了在南海岛礁的工程，但是这一做法并没有给中国带来更多的领土权益。五角大楼指出，新建的机场、港口、侦察设施以及新布署的武器装备将显著巩固中国在南海地区的长期地位。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257534/18966946" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18966946_404,00.jpg" alt="China Flughafen auf Yongshu Jiao Insel der umstrittennen Spratly-Insel Gruppe" title="永暑岛机场已经在今年1月试通航。"></a>
+<p>永暑岛机场已经在今年1月试通航。</p>
+</div> <p>
+美国国防部认为，不论是对南海领土争端的其他声索国，还是针对第三方，中国在岛礁上的新建设施都能提高其侦察以及挑战的能力；中国在南海地区的行动范围将有所扩大，投放兵力所需的时间则将缩短。</p>
+<p>
+文件进一步指出，中国在南海地区正在采用一种策略，在运用海监执法船等强制措施的同时，"精心算计从而使得这些措施不至于引发（武装）冲突"。</p>
+<p>
+五角大楼指出，仅在斯普拉特利群岛(南沙群岛)，中国就通过填海造陆的手段增加了3200英亩的岛屿面积。这一数字并没有包括帕拉塞尔群岛(西沙群岛)的填海扩建工程。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257534/19052937" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19052937_401,00.jpg" alt="Südchinesisches Meer Woody Island" title="西沙永兴岛也是中国军方目前在南海的一个重要基地。"></a>
+<p>西沙永兴岛也是中国军方目前在南海的一个重要基地。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E7%B4%A7%E5%BC%A0%E5%B1%80%E5%8A%BF%E4%B8%8D%E6%98%AF%E4%B8%AD%E6%96%B9%E9%80%A0%E6%88%90%E7%9A%84/a-19255437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“南海紧张局势不是中方造成的”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名中国解放军高层官员表示，中美应从双边关系大局看待南海问题，以建设性方式加以管控，避免两国关系发展受到干扰。他强调，目前南海紧张局势不是中方造成的。 (13.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%88%AA%E8%A1%8C%E8%87%AA%E7%94%B1-%E7%BE%8E%E5%86%9B%E8%88%B0%E9%A9%B6%E5%85%A5%E6%B0%B8%E6%9A%91%E7%A4%81%E9%99%84%E8%BF%91%E6%B0%B4%E5%9F%9F/a-19246700" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第三次“航行自由”: 美军舰驶入永暑礁附近水域 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国防部官员表示，一艘美军战舰本周二在南中国海永暑礁附近水域巡航。中国外交部对此表示反对。数天前，中国一名高级外交官表示，有关国家如果试图对中国施压或抹黑，作用将像弹簧一样，“压力越大，反弹力越大”。 (10.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E6%B5%B7%E5%86%9B%E4%B8%80%E8%BE%B9%E6%96%97%E5%98%B4-%E4%B8%80%E8%BE%B9%E6%8F%A1%E6%89%8B/a-19239989" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中海军：一边斗嘴 一边握手</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>4月底，美国航母要求停靠香港遭到中方婉拒，外界普遍认为这是北京对美国“插手”南中国海事务的报复。但一周之后，消息称中国今年依然将参加美国主导的“环太军演”。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+北京方面则坚持认为，岛礁扩建工程都是在中国领土上进行的，并强调新建的设施将服务于公众，为渔民提供支持。中国还指责越南、菲律宾等国在"非法侵占"岛屿上兴建建筑的行为。</p>
+<p>
+目前，中国、台湾、越南、菲律宾、马来西亚、文莱都对南海岛礁提有全部或部分主权诉求。美国方面则表示，在南中国海领土争端中不会"选边站"，但是将捍卫南海水域的航行自由。</p>
+<p>
+美国国防部在周五的报告中还指出，中国在南海岛礁的扩建行为，其程度"正好能够触怒美国及其盟友卷入公开冲突的边缘，但并没有越过这一界限。"文件同时也重申了国防部长卡特(Ash Carter)的观点，认为中方的持续挑衅只会增进美国同亚太地区盟友的关系。文件写道："中国在主权、领土方面的行为越发张扬，措词十分强硬，而其军力增长、战略性的决策却依然缺乏透明度。这将继续引发紧张局势，而该地区的其他国家也增进了同美国的关系。"</p>
+<p>
+近年来，美国官员一再表示了对中国的忧虑，担心其最终会在南海设立一防空识别区。2013年底，中国已经单方面在东海设立了防空识别区，其中包括中国与日本存在岛屿主权争议的区域。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Inkv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：德国难民经费将逐年增加</a>
 </h2>
 <p>
@@ -1017,39 +1101,6 @@ $('.share_whatsapp').show();
 徐宏强调说，中国一直是国际法坚定的践行者和维护者，"中国一点不感到孤立。"据报道，路透社记者在提问中指出，事实上支持中国的都是像斐济、老挝这样的小国，大多数西方国家并不接受中国政府的立场。对此，徐宏说，"是一些西方国家在就南海仲裁案发表对中国不利的看法，但西方国家这个团体本身并不能代表整个国际社会。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ImIi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当年因爱受罚 如今可获平反</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）纳粹德国时期以及1949年成立的联邦德国的刑法都将男同性恋行为定性为罪行。上述法律基础是早在德意志帝国时期就实行的刑法第175条："男人爱上男人以及发生性爱关系"是违法行为。纳粹德国时期这条刑法又被当权者进一步严格化。即使在1945年战后，东西两德均没有立即取消这刑法第175条。随着时间推移，这条刑法虽然得到减弱，但最终被取消则是到1994年才得以实现。</p>
-<p>
-而在这刑法第175条被最终取消前，德国共有5万多名男性因为同性恋性爱取向受到司法惩罚。联邦反歧视工作组（ads）负责人吕德斯（Christine Lüders）本周三（5月11日）在柏林召开新闻会时表示，这些因为性取向被追究刑事责任的男子，其"最根本的做人的尊严受到伤害"。同样出席新闻会坐在吕德斯身边的正是慕尼黑大学宪法学教授布尔吉（Martin Burgi），也是受联邦反歧视工作组委托专门对曾经因违反刑法第175条遭到惩罚的男同性恋者案件进行司法评估的学者。布尔吉很乐观地认为，给当年这些受到处罚的男子平反应该不成问题，至少"不会因违宪而受阻"。</p>
-<p>
-<b>平反还有区分对待</b></p>
-<p>
-并不精通德国法律的非专业人士，恐怕很难理解为什么从2002年起，德国司法对在纳粹统治时期因违反刑法第175条被判刑的男性予以平反，而在纳粹统治结束之后因违反同一条刑法受罚的人却迟迟没有平反？司法专业人士对此的解释是：纳粹时期的德国是政权凌驾于法律之上的专政国家，而1949年成立的联邦德国是法治国家，司法仲裁是遵循法律原则的。然而这种解释对于刑法第175条仲裁的受害者来说毫无意义。更严重的后果可能是：在法治国家因男同取向被判刑的人，至今仍背着犯罪记录。</p>
-<p>
-司法评估人士布尔吉总结说，鉴于社会及法治原则，特别是考虑到德国仍有数万男性至今仍面对"一条有缺陷的刑法条文带来的伤害"，因此有必要"开启平反程序"。</p>
-<p>
-海因茨·施密兹（Heinz Schmitz）就是一位刑法第175条的受害人。他1962年因同性恋取向被青少年法庭判处2年有期徒刑缓期执行。海因茨如今已经73岁，而海因茨·施密兹并非他的真名。他曾经因为公开自己是同性恋，以至于亲属收到恐吓电话，因此他现在不愿再公开真实身份。</p>
-<p>
-不过这个学纺织品销售出身、并在一家私人电台做过新闻播音员的海因茨属于不甘于不公正命运的人。他在联邦反歧视工作小组为男同性恋者平反运动的宣传视频中也大胆露面。在视频中，海因茨回忆说，当年他被判监狱缓刑，但法官要求他在少管所被分别关押三个周末，作为惩罚。当他前往少管所服刑时，看管人员说："弗莱堡的那个畜牲来了！"（编注：海因茨家乡是弗莱堡。）海因茨说，这句话至今还很让他心痛。不过他直到现在还认为，当年判他刑的法官属于"心肠好"的，因为很多男同性恋者在其他法官那里都获刑更重。</p>
-<p>
-<b>迟到半个世纪的"补偿"</b></p>
-<p>
-经过了近半个世纪后，海因茨终于有望获得平反。联邦司法部长、社民党（SPD）人马斯（Heiko Maas）在看过了布尔吉的司法评估后，表示相应的法律草案很可能出台。马斯说："刑法第175条从一开始就违宪，我们虽然不能彻底抹除德国作为法治国家历史上的这块污点，但至少应给受害人恢复声誉。 "</p>
-<p>
-联邦家庭部长、同样是社民党成员的施维斯希（ Manuela Schwesig ）支持司法部长马斯的观点，并认为为曾经受到惩罚的男同性恋平反是"向德国的同性恋者发出的重要信号，也是德国向人人平等迈出的又一步。"</p>
-<p>
-如果曾因违反刑法第175条的男同性恋者得以平反，他们也有可能获得经济赔偿。司法评估者布尔吉设想的经济赔偿是以公益基金的形式，比如拨给2011年成立的马格努斯·希尔施菲尔德基金会（Magnus-Hirschfeld-Stiftung）。该基金会以马格努斯·希尔施菲尔德命名。他是医生、性学家，也是19世纪男同维权运动的先驱。</p>
-<p>
-对于海因茨·施密兹来说，如果能平反，算是一个迟到的"补偿"，他说自己可能会激动地痛哭流涕。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
