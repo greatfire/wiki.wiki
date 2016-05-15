@@ -134,7 +134,7 @@
 </h2>
 <p>关于包皮环切手术的正反两方面观点都有些道理，但也都缺乏足以让人信服的证据。这是一个事关健康、性和宗教的决定，说到底，还是一个个人的决定。                Illustration by Alvaro Dominguez; Photos by Lotus Images, Picsfive/shutterstock                                切还是不切？2012年，美国儿科学会(American Academy of Pediatrics)宣布，男孩做包皮环切手术的好处大于风险。他们提到，虽然其健康收益没有大到应该建议所有男性都割包皮的地步，但也已...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160512/cc12cartoons-love/" target="nyt-mirror">高墙内的世界（五）：不可剥夺的自由</a>
 </h2>
