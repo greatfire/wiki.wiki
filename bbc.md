@@ -21,7 +21,7 @@
 </h2>
 <p>这场原定周日（5月15日）下午三点开始的比赛最初被迫推迟，随后在警方的建议下取消。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_china_fraud" target="bbc-mirror">电信诈骗案 台湾引渡嫌犯机会“相当低”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>委内瑞拉反政府抗议者要求总统马杜罗下台，马杜罗则威胁要接管因抗议停产的工厂。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_sef_chief_on_cross-strait" target="bbc-mirror">海基会董事长：两岸以后仍须“谋定而后动”</a>
 </h2>
