@@ -39,7 +39,7 @@
 </h2>
 <p>在大马沙巴附近海域遇险的一名香港人、两名西班牙人和一名大马人据称靠吃活鱼和蒸馏海水维生，最终获救。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_eurovision_song_contest_jamala" target="bbc-mirror">乌克兰歌手贾马拉赢得欧洲歌唱大赛冠军</a>
 </h2>
