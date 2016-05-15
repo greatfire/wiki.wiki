@@ -45,7 +45,7 @@
 </h2>
 <p>因世界首例帮助老龄妇女试管受孕而闻名的意大利大夫被控“强迫采卵”被捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_term_time_holiday_ruling_confusion" target="bbc-mirror">父亲携女儿逃课案裁决“引发困惑”</a>
 </h2>
