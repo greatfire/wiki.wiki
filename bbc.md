@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_manchester_bomb_alert" target="bbc-mirror">警察称曼联球场可疑物品为遗留训练装置</a>
+</h2>
+<p>由于在球场发现可疑装置，原定在曼联和伯恩茅斯之间举行的一场英超联赛被迫取消，警方还以控制爆破方式处理了可疑物品。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_mandela_cia" target="bbc-mirror">中情局特工承认曾为逮捕曼德拉提供情报</a>
 </h2>
 <p>美国中情局特工里卡德曾担任美国驻南非德班副总领事，于今年3月去世，在去世前两个星期发表谈话，证实自己曾帮助南非当局逮捕曼德拉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_term_time_holiday_ruling_confusion" target="bbc-mirror">父亲携女儿逃课案裁决“引发困惑”</a>
 </h2>
 <p>英国有议员批评最高法院就父亲在带女儿逃课度假并拒缴罚款一案判决将带来“困惑”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_bangaladesh_lightining_death" target="bbc-mirror">孟加拉雷暴频繁 50人遭电击死亡</a>
-</h2>
-<p>孟加拉季风季节多雷雨天，三月份至今已经有50多人死于雷电打击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
