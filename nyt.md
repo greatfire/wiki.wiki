@@ -110,7 +110,7 @@
 </h2>
 <p>巴西参议院日前表决，同意对总统迪尔玛·罗塞夫启动弹劾程序，她将停职180天。罗塞夫具体面临什么样的指控？如果参议院判其有罪，她是否会入狱？时报问答带你迅速了解。                Fernando Bizerra Jr./European Pressphoto Agency                周二，巴西总统迪尔玛·罗塞夫在巴西首都巴西利亚。                 问：迪尔玛·罗塞夫(Dilma Rousseff)为何面临弹劾程序？她被控违反了预算法，目的是在她预计会很激烈的2014年连任竞选前掩盖财政赤字，从行政部门掌控的银行借钱以便为国内项目提供资金，且未经...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160513/t13db-swift/" target="nyt-mirror">接连被盗，全球银行面临网络攻击风险</a>
 </h2>
