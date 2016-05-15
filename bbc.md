@@ -27,7 +27,7 @@
 </h2>
 <p>中国国防部发言人批评美国2016年度《中国军事与安全发展态势报告》“妄加评论、肆意歪曲”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_hongkong_china_zhang_dejiang" target="bbc-mirror">深圳在张德江访港前“打掉无人机滋扰计划”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在大马沙巴附近海域遇险的一名香港人、两名西班牙人和一名大马人据称靠吃活鱼和蒸馏海水维生，最终获救。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_eurovision_song_contest_jamala" target="bbc-mirror">乌克兰歌手贾马拉赢得欧洲歌唱大赛冠军</a>
 </h2>
