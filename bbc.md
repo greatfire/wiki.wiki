@@ -39,7 +39,7 @@
 </h2>
 <p>这场原定周日（5月15日）下午三点开始的比赛最初被迫推迟，随后在警方的建议下取消。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_china_fraud" target="bbc-mirror">电信诈骗案 台湾引渡嫌犯机会“相当低”</a>
 </h2>
