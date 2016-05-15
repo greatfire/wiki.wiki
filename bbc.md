@@ -39,7 +39,7 @@
 </h2>
 <p>中国国防部发言人批评美国2016年度《中国军事与安全发展态势报告》“妄加评论、肆意歪曲”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_hongkong_china_zhang_dejiang" target="bbc-mirror">深圳在张德江访港前“打掉无人机滋扰计划”</a>
 </h2>
