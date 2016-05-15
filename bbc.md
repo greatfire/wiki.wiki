@@ -83,6 +83,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/190515_cultural_revolution_art_part2of2" target="bbc-mirror">文革艺术的今生：国际热卖现象剖析</a>
+</h2>
+<p>1960年代一度风靡世界的文革思潮和艺术，21世纪以来再次“火热”，专家学者分析现象的内因外由。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_trump_fake_spokesman" target="bbc-mirror">特朗普否认“曾假扮自己的发言人”</a>
 </h2>
 <p>参选美国共和党总统候选人的特朗普否认曾在90年代装成自己的发言人“约翰·米勒”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“脱欧公投”上演首个“超级周末”</a>
 </h2>
 <p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_uk_china_cultural_difference" target="bbc-mirror">英女王批中国官员：文化差异还是误解？</a>
-</h2>
-<p>英女王在镜头面前批评习近平去年访问英国时，中国代表团官员表现无礼，这一视频引起牵连大波。女王的意见是否代表一般民众对中国人的印象？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
