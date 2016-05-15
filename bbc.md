@@ -21,7 +21,7 @@
 </h2>
 <p>美国中情局特工里卡德曾担任美国驻南非德班副总领事，于今年3月去世，在去世前两个星期发表谈话，证实自己曾帮助南非当局逮捕曼德拉。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_world_is_attack_gas_factory" target="bbc-mirror">“伊斯兰国”自杀爆炸袭击伊拉克煤气厂</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国国防部发言人批评美国2016年度《中国军事与安全发展态势报告》“妄加评论、肆意歪曲”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_hongkong_china_zhang_dejiang" target="bbc-mirror">深圳在张德江访港前“打掉无人机滋扰计划”</a>
 </h2>
