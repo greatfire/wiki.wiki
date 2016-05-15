@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_sef_chief_on_cross-strait" target="bbc-mirror">海基会董事长：两岸以后仍须“谋定而后动”</a>
+</h2>
+<p>将在5月20日卸任的台湾海基会董事长林中森接受BBC中文网特别专访，回顾三年半任期，及对两岸关系的展望。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州失踪四人“靠飞鱼海水维生获救”</a>
 </h2>
 <p>在大马沙巴附近海域遇险的一名香港人、两名西班牙人和一名大马人据称靠吃活鱼和蒸馏海水维生，最终获救。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_pentagon_china_military" target="bbc-mirror">五角大楼：中国精心设计南海“强权策略”</a>
 </h2>
 <p>美国国防部的年度报告指，中国精心设计的策略令其在南海存在态势持续加强，但不会达到引发军事冲突的程度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_putian_hospitals_dark_secrets" target="bbc-mirror">访谈：莆田系医院的医生揭行业盈利内幕</a>
-</h2>
-<p>魏则西事件引爆了公众对莆田系私营医院的积怨，但也有经济学者认为莆田系即使有问题也强过公立医院。BBC中文网采访了一位曾经在莆田系医院工作过的医生和一名在莆田系医院看过病的患者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
