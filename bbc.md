@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_mandela_cia" target="bbc-mirror">中情局特工承认曾为逮捕曼德拉提供情报</a>
+</h2>
+<p>美国中情局特工里卡德曾担任美国驻南非德班副总领事，于今年3月去世，在去世前两个星期发表谈话，证实自己曾帮助南非当局逮捕曼德拉。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_world_is_attack_gas_factory" target="bbc-mirror">“伊斯兰国”自杀爆炸袭击伊拉克煤气厂</a>
 </h2>
 <p>伊拉克官方宣布，所谓的伊斯兰国武装制造了一起针对首都巴格达附近一家煤气厂的自杀爆炸袭击，总共造成14人死亡、20人受伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_bangaladesh_lightining_death" target="bbc-mirror">孟加拉雷暴频繁 50人遭电击死亡</a>
 </h2>
 <p>孟加拉季风季节多雷雨天，三月份至今已经有50多人死于雷电打击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/190515_cultural_revolution_art_part2of2" target="bbc-mirror">文革艺术的今生：国际热卖现象剖析</a>
-</h2>
-<p>1960年代一度风靡世界的文革思潮和艺术，21世纪以来再次“火热”，专家学者分析现象的内因外由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
