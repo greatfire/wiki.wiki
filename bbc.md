@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_world_is_attack_gas_factory" target="bbc-mirror">“伊斯兰国”自杀爆炸袭击伊拉克煤气厂</a>
+</h2>
+<p>伊拉克官方宣布，所谓的伊斯兰国武装制造了一起针对首都巴格达附近一家煤气厂的自杀爆炸袭击，总共造成14人死亡、20人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_france_female_ministers_harassment" target="bbc-mirror">法国高层女性政治家联名谴责政界性骚扰</a>
 </h2>
 <p>发表声明的17位法国前任和现任女性部长呼吁加强针对性骚扰的立法，并且在警察局设立专门受理性骚扰指称的办公部门。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_johnson_eu_aims_hitlers" target="bbc-mirror">脱欧公投：约翰逊指欧盟目标与希特勒当年同出一辙</a>
 </h2>
 <p>领军脱欧阵营的前伦敦市长鲍里斯-约翰逊拿欧盟的目标和当年希特勒的野心相提并论。他称，欧盟和希特勒都期冀以一个中央集权来统一欧洲。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_man_united_final_match_called_off" target="bbc-mirror">现场发现可疑物品 曼联本赛季收官赛取消</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>深圳警方在中共政治局常委张德江赴香港前宣布，某被捕团伙头目替“反对派”购买无人机作“滋扰活动”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_venezuela_crisis_maduro" target="bbc-mirror">委内瑞拉危机：总统马杜罗威胁接管停产工厂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/190515_cultural_revolution_art_part2of2" target="bbc-mirror">文革艺术的今生：国际热卖现象剖析</a>
 </h2>
 <p>1960年代一度风靡世界的文革思潮和艺术，21世纪以来再次“火热”，专家学者分析现象的内因外由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_trump_fake_spokesman" target="bbc-mirror">特朗普否认“曾假扮自己的发言人”</a>
-</h2>
-<p>参选美国共和党总统候选人的特朗普否认曾在90年代装成自己的发言人“约翰·米勒”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
