@@ -27,7 +27,7 @@
 </h2>
 <p>乌克兰歌手贾马拉凭借讲述斯大林时期克里米亚种族清洗的歌曲，赢得本年度的欧洲歌唱大赛（Eurovision Song Contest）冠军。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_russia_northkorea" target="bbc-mirror">俄国要求朝鲜立即释放被扣的帆船和人员</a>
 </h2>
