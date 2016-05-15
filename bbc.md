@@ -57,7 +57,7 @@
 </h2>
 <p>台湾法务部官员向BBC中文网透露，不论是肯尼亚案或是大马案的台籍嫌犯，中国都坚持“直接受害人”在大陆，引渡回台受审的可能性很小。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_china_philippines_court" target="bbc-mirror">中国批评南海国际仲裁庭“应予拆除”</a>
 </h2>
