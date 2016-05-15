@@ -51,7 +51,7 @@
 </h2>
 <p>26个国家的歌手和团体正在瑞典首都斯德哥尔摩参加2016年欧洲歌唱大赛（Eurovision Song Contest）。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
 </h2>
