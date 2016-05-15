@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_china_philippines_court" target="bbc-mirror">中国批评南海国际仲裁庭“应予拆除”</a>
+</h2>
+<p>荷兰海牙常设仲裁法院将于近期就菲律宾提出的南海主权争议案作出裁决，中国方面加大反对声音。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_pentagon_china_reaction" target="bbc-mirror">中国对美国有关军事与安全态势报告强烈不满</a>
 </h2>
 <p>中国国防部发言人批评美国2016年度《中国军事与安全发展态势报告》“妄加评论、肆意歪曲”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在大马沙巴附近海域遇险的一名香港人、两名西班牙人和一名大马人据称靠吃活鱼和蒸馏海水维生，最终获救。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_eurovision_song_contest_jamala" target="bbc-mirror">乌克兰歌手贾马拉赢得欧洲歌唱大赛冠军</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_economics_statistics" target="bbc-mirror">中国发布最新经济数据 投资仍然低迷</a>
 </h2>
 <p>周六发布的最新经济数据现实，虽然消费总额上升逾10%，但固定资产投资增速回落，中国经济仍然处于低迷。不过，房地产投资开始反弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_fatma_samoura_profile" target="bbc-mirror">新闻人物：国际足联首位女秘书长萨穆拉</a>
-</h2>
-<p>来自塞内加尔的萨穆拉通晓四种语言，但是没有任何足球运动管理或商业项目运营经验；革新者认为她代表着国际足联权力分立改革的未来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
