@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_france_female_ministers_harassment" target="bbc-mirror">法国高层女性政治家联名谴责政界性骚扰</a>
+</h2>
+<p>发表声明的17位法国前任和现任女性部长呼吁加强针对性骚扰的立法，并且在警察局设立专门受理性骚扰指称的办公部门。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_johnson_eu_aims_hitlers" target="bbc-mirror">脱欧公投：约翰逊指欧盟目标与希特勒当年同出一辙</a>
 </h2>
 <p>领军脱欧阵营的前伦敦市长鲍里斯-约翰逊拿欧盟的目标和当年希特勒的野心相提并论。他称，欧盟和希特勒都期冀以一个中央集权来统一欧洲。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>深圳警方在中共政治局常委张德江赴香港前宣布，某被捕团伙头目替“反对派”购买无人机作“滋扰活动”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_venezuela_crisis_maduro" target="bbc-mirror">委内瑞拉危机：总统马杜罗威胁接管停产工厂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_trump_fake_spokesman" target="bbc-mirror">特朗普否认“曾假扮自己的发言人”</a>
 </h2>
 <p>参选美国共和党总统候选人的特朗普否认曾在90年代装成自己的发言人“约翰·米勒”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_hezbollah_jihadists_death" target="bbc-mirror">真主党指挥官“被圣战武装炸死”</a>
-</h2>
-<p>黎巴嫩真主党说，他们在叙利亚战场的指挥官巴德尔丁死于圣战武装的炮火。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
