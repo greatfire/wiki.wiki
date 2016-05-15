@@ -21,7 +21,7 @@
 </h2>
 <p>伊拉克官方宣布，所谓的伊斯兰国武装制造了一起针对首都巴格达附近一家煤气厂的自杀爆炸袭击，总共造成14人死亡、20人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_france_female_ministers_harassment" target="bbc-mirror">法国高层女性政治家联名谴责政界性骚扰</a>
 </h2>
