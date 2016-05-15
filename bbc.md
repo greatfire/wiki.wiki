@@ -51,7 +51,7 @@
 </h2>
 <p>荷兰海牙常设仲裁法院将于近期就菲律宾提出的南海主权争议案作出裁决，中国方面加大反对声音。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_pentagon_china_reaction" target="bbc-mirror">中国对美国有关军事与安全态势报告强烈不满</a>
 </h2>
