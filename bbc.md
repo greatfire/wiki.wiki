@@ -51,7 +51,7 @@
 </h2>
 <p>英国有议员批评最高法院就父亲在带女儿逃课度假并拒缴罚款一案判决将带来“困惑”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_bangaladesh_lightining_death" target="bbc-mirror">孟加拉雷暴频繁 50人遭电击死亡</a>
 </h2>
