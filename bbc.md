@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_johnson_eu_aims_hitlers" target="bbc-mirror">脱欧公投：约翰逊指欧盟目标与希特勒当年同出一辙</a>
+</h2>
+<p>领军脱欧阵营的前伦敦市长鲍里斯-约翰逊拿欧盟的目标和当年希特勒的野心相提并论。他称，欧盟和希特勒都期冀以一个中央集权来统一欧洲。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_man_united_final_match_called_off" target="bbc-mirror">现场发现可疑物品 曼联本赛季收官赛取消</a>
 </h2>
 <p>这场原定周日（5月15日）下午三点开始的比赛最初被迫推迟，随后在警方的建议下取消。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_china_fraud" target="bbc-mirror">电信诈骗案 台湾引渡嫌犯机会“相当低”</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>委内瑞拉反政府抗议者要求总统马杜罗下台，马杜罗则威胁要接管因抗议停产的工厂。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_sef_chief_on_cross-strait" target="bbc-mirror">海基会董事长：两岸以后仍须“谋定而后动”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_hezbollah_jihadists_death" target="bbc-mirror">真主党指挥官“被圣战武装炸死”</a>
 </h2>
 <p>黎巴嫩真主党说，他们在叙利亚战场的指挥官巴德尔丁死于圣战武装的炮火。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/180514_cultural_revolution_art_part1of2" target="bbc-mirror">文革艺术的前世：引领世界潮流</a>
-</h2>
-<p>1960年代末，文革早期思潮和文艺作品在西方引发轰动甚至推崇，一度引领世界潮流……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
