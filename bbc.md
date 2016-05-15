@@ -21,7 +21,7 @@
 </h2>
 <p>这场原定周日（5月15日）下午三点开始的比赛最初被迫推迟，随后在警方的建议下取消。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_china_fraud" target="bbc-mirror">电信诈骗案 台湾引渡嫌犯机会“相当低”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>将在5月20日卸任的台湾海基会董事长林中森接受BBC中文网特别专访，回顾三年半任期，及对两岸关系的展望。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州失踪四人“靠飞鱼海水维生获救”</a>
 </h2>
