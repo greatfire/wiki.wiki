@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_pentagon_china_reaction" target="bbc-mirror">中国对美国有关军事与安全态势报告强烈不满</a>
+</h2>
+<p>中国国防部发言人批评美国2016年度《中国军事与安全发展态势报告》“妄加评论、肆意歪曲”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_venezuela_crisis_maduro" target="bbc-mirror">委内瑞拉危机：总统马杜罗威胁接管停产工厂</a>
 </h2>
 <p>委内瑞拉反政府抗议者要求总统马杜罗下台，马杜罗则威胁要接管因抗议停产的工厂。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在大马沙巴附近海域遇险的一名香港人、两名西班牙人和一名大马人据称靠吃活鱼和蒸馏海水维生，最终获救。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_eurovision_song_contest_jamala" target="bbc-mirror">乌克兰歌手贾马拉赢得欧洲歌唱大赛冠军</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“欧盟公投”上演首个“超级周末”</a>
-</h2>
-<p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“脱欧公投”上演首个“超级周末”</a>
 </h2>
 <p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
 <p>
