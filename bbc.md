@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_eurovision_song_contest_jamala" target="bbc-mirror">乌克兰歌手贾马拉赢得欧洲歌唱大赛冠军</a>
+</h2>
+<p>乌克兰歌手贾马拉凭借讲述斯大林时期克里米亚种族清洗的歌曲，赢得本年度的欧洲歌唱大赛（Eurovision Song Contest）冠军。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_russia_northkorea" target="bbc-mirror">俄国要求朝鲜立即释放被扣的帆船和人员</a>
 </h2>
 <p>俄罗斯外交部周六（5月14日）要求朝鲜立即释放被朝鲜扣留的俄国帆船和人员。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160513_putian_hospitals_dark_secrets" target="bbc-mirror">访谈：莆田系医院的医生揭行业盈利内幕</a>
 </h2>
 <p>魏则西事件引爆了公众对莆田系私营医院的积怨，但也有经济学者认为莆田系即使有问题也强过公立医院。BBC中文网采访了一位曾经在莆田系医院工作过的医生和一名在莆田系医院看过病的患者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160513_fifa_appointment" target="bbc-mirror">国际足联任命首位女秘书长</a>
-</h2>
-<p>塞内加尔职业外交官萨穆拉(Samba Diouf Samoura) 被任命为国际足球首位女秘书长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
