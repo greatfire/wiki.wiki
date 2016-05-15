@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_hongkong_china_zhang_dejiang" target="bbc-mirror">深圳在张德江访港前“打掉无人机滋扰计划”</a>
+</h2>
+<p>深圳警方在中共政治局常委张德江赴香港前宣布，某被捕团伙头目替“反对派”购买无人机作“滋扰活动”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_venezuela_crisis_maduro" target="bbc-mirror">委内瑞拉危机：总统马杜罗威胁接管停产工厂</a>
 </h2>
 <p>委内瑞拉反政府抗议者要求总统马杜罗下台，马杜罗则威胁要接管因抗议停产的工厂。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>将在5月20日卸任的台湾海基会董事长林中森接受BBC中文网特别专访，回顾三年半任期，及对两岸关系的展望。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州失踪四人“靠飞鱼海水维生获救”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_fatma_samoura_profile" target="bbc-mirror">新闻人物：国际足联首位女秘书长萨穆拉</a>
 </h2>
 <p>来自塞内加尔的萨穆拉通晓四种语言，但是没有任何足球运动管理或商业项目运营经验；革新者认为她代表着国际足联权力分立改革的未来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_eu_referendum_push_vote" target="bbc-mirror">英国“欧盟公投”上演首个“超级周末”</a>
-</h2>
-<p>距离公投时间不到六周，现任首相卡梅伦和工党领袖科尔宾将分别参加支持英国留在欧盟的活动。原伦敦市长约翰逊则将呼吁选民投票脱离欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
