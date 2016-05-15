@@ -27,7 +27,7 @@
 </h2>
 <p>台湾法务部官员向BBC中文网透露，不论是肯尼亚案或是大马案的台籍嫌犯，中国都坚持“直接受害人”在大陆，引渡回台受审的可能性很小。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_china_philippines_court" target="bbc-mirror">中国批评南海国际仲裁庭“应予拆除”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>将在5月20日卸任的台湾海基会董事长林中森接受BBC中文网特别专访，回顾三年半任期，及对两岸关系的展望。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州失踪四人“靠飞鱼海水维生获救”</a>
 </h2>
