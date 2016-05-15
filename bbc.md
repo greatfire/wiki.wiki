@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯外交部周六（5月14日）要求朝鲜立即释放被朝鲜扣留的俄国帆船和人员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_sweden_eurovision" target="bbc-mirror">欧洲歌唱大赛在斯德哥尔摩举行</a>
 </h2>
