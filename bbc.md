@@ -21,7 +21,7 @@
 </h2>
 <p>领军脱欧阵营的前伦敦市长鲍里斯-约翰逊拿欧盟的目标和当年希特勒的野心相提并论。他称，欧盟和希特勒都期冀以一个中央集权来统一欧洲。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_man_united_final_match_called_off" target="bbc-mirror">现场发现可疑物品 曼联本赛季收官赛取消</a>
 </h2>
