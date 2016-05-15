@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_venezuela_crisis_maduro" target="bbc-mirror">委内瑞拉危机：总统马杜罗威胁接管停产工厂</a>
+</h2>
+<p>委内瑞拉反政府抗议者要求总统马杜罗下台，马杜罗则威胁要接管因抗议停产的工厂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_sef_chief_on_cross-strait" target="bbc-mirror">海基会董事长：两岸以后仍须“谋定而后动”</a>
 </h2>
 <p>将在5月20日卸任的台湾海基会董事长林中森接受BBC中文网特别专访，回顾三年半任期，及对两岸关系的展望。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>26个国家的歌手和团体正在瑞典首都斯德哥尔摩参加2016年欧洲歌唱大赛（Eurovision Song Contest）。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_uk_china_cultural_difference" target="bbc-mirror">英女王批中国官员：文化差异还是误解？</a>
 </h2>
 <p>英女王在镜头面前批评习近平去年访问英国时，中国代表团官员表现无礼，这一视频引起牵连大波。女王的意见是否代表一般民众对中国人的印象？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_pentagon_china_military" target="bbc-mirror">五角大楼：中国精心设计南海“强权策略”</a>
-</h2>
-<p>美国国防部的年度报告指，中国精心设计的策略令其在南海存在态势持续加强，但不会达到引发军事冲突的程度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
