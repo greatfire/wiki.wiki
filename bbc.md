@@ -21,7 +21,7 @@
 </h2>
 <p>中国国防部发言人批评美国2016年度《中国军事与安全发展态势报告》“妄加评论、肆意歪曲”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_venezuela_crisis_maduro" target="bbc-mirror">委内瑞拉危机：总统马杜罗威胁接管停产工厂</a>
 </h2>
