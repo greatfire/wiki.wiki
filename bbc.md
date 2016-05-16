@@ -27,7 +27,7 @@
 </h2>
 <p>有近千年历史的唐宋八大家之一曾巩的孤本墨迹《局事帖》周日（5月15日）在北京拍卖，以1.8亿元人民币落槌，加佣金成交价为2.07亿元。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_global_warming_flooding" target="bbc-mirror">慈善机构就全球气候变化威胁发出新警告</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>特朗普警告说，如果他当选美国总统，他可能不会同英国首相卡梅伦保持“很好的关系”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_fraud_suspects" target="bbc-mirror">大马电信诈骗案台籍嫌犯将在大陆受审</a>
 </h2>
