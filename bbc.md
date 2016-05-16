@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_panda_china_rumor" target="bbc-mirror">台北大熊猫“病死”谣言引发网民热议</a>
+</h2>
+<p>中国的环球网就报道中国赠送台北动物园的大熊猫“病死”的消息致歉，但是此一消息已经引发网民热烈讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_world_abbott_eurovision_russia" target="bbc-mirror">澳前总理阿博特拿“欧洲歌赛”揶揄俄罗斯</a>
 </h2>
 <p>政坛失势的澳大利亚前总理阿博特似乎在拿乌克兰夺取本届“欧洲歌曲大赛”冠军给俄罗斯一记耳光。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>毛泽东发动文革50周年之际，《炎黄春秋》发表文章，担心中国年轻一代学者正在失去文革研究领域的发言权，落后于海外的研究同行。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_asian_budget_airline_alliance" target="bbc-mirror">八大亚洲廉价航空公司共享预订平台</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>不反思文革，这个民族没有前途；反思文革，执政党没有希望。这种局面也从一个侧面反映了中国严酷的政治现实，那就是：中国的执政者与民族的根本利益并不一致！</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160516_press_review_cultural_revolution" target="bbc-mirror">英媒：中国用沉默纪念文革开始50周年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_manchester_bomb_alert" target="bbc-mirror">警察称曼联球场可疑物品为遗留训练装置</a>
 </h2>
 <p>由于在球场发现可疑装置，原定在曼联和伯恩茅斯之间举行的一场英超联赛被迫取消，警方还以控制爆破方式处理了可疑物品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_mandela_cia" target="bbc-mirror">中情局特工承认曾为逮捕曼德拉提供情报</a>
-</h2>
-<p>美国中情局特工里卡德曾担任美国驻南非德班副总领事，于今年3月去世，在去世前两个星期发表谈话，证实自己曾帮助南非当局逮捕曼德拉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
