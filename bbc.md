@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_china_investment_us_house" target="bbc-mirror">报告称中国人成为美房产的最大外国买家</a>
+</h2>
+<p>一份研究报告显示，为寻求购置安全的离岸财产，中国人2015年成为美国房产的最大外国买家。共花约1千1百亿美元购买美国的住宅和商用地产。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
 </h2>
 <p>5月16日是被称为“10年浩劫”的中国文化大革命发动50周年纪念日。 中国官方到目前为止尚未举行纪念活动，官媒对“文革50周年”的到来也沉默不语。不过，不少网民在网上对“文革”贻害进行反思。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_fifa_audit_chief_resigned" target="bbc-mirror">国际足联审计负责人斯卡拉辞职</a>
 </h2>
 <p>负责监督国际足联的审计机构负责人斯卡拉周六（5月14日）宣布辞职，以抗议国际足联新通过的一项改革方案。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_ivf_doctor_arrest" target="bbc-mirror">意大利试管受孕名医“强迫采卵”被捕</a>
-</h2>
-<p>因世界首例帮助老龄妇女试管受孕而闻名的意大利大夫被控“强迫采卵”被捕。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
