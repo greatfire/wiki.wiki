@@ -308,7 +308,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iodn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">17名法国前女部长：“我们不再沉默”</a>
 </h2>
@@ -717,7 +717,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IoOC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特要“动真格的”</a>
 </h2>
@@ -877,7 +877,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ImHo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">来自刚果的1000美元</a>
 </h2>
@@ -932,7 +932,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IkyF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伯尼·桑德斯：落败的胜利者</a>
 </h2>
