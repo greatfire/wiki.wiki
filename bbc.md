@@ -69,7 +69,7 @@
 </h2>
 <p>不反思文革，这个民族没有前途；反思文革，执政党没有希望。这种局面也从一个侧面反映了中国严酷的政治现实，那就是：中国的执政者与民族的根本利益并不一致！</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160516_press_review_cultural_revolution" target="bbc-mirror">英媒：中国用沉默纪念文革开始50周年</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>5月16日是被称为“10年浩劫”的中国文化大革命发动50周年纪念日。 中国官方到目前为止尚未举行纪念活动，官媒对“文革50周年”的到来也沉默不语。不过，不少网民在网上对“文革”贻害进行反思。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_manchester_bomb_alert" target="bbc-mirror">警察称曼联球场可疑物品为遗留训练装置</a>
 </h2>
