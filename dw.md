@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IoOC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特：对中国要“柔和一点”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）菲律宾新当选的总统罗德里戈·杜特尔特（Rodrigo Duterte）在周一举行了临时记者会。 谈到中菲在南中国海的主权争议问题时，他表示，“他们在那里的行为是非法的，不论他们愿不愿意相信”。<br><br>
+在选战时，杜特尔特曾说过，在对待中国的问题上，菲律宾人可以表现出柔和点。针对这一表述，他现在说，这并不是意味用主权声索换取经济和贸易利益，“我所说的柔和，是不要走向战争。”<br><br>
+新闻会之后，杜特尔特还首先会晤了日本大使，然后是中国大使，接下来还有以色列大使以及当地政商界高层。当记者问他何时会晤美国大使格德贝格（ Philip Goldberg）时，杜特尔特回答“还未安排时间”。他还表示，他非常重视同华盛顿的军事联盟关系，但不会仅依赖这一关系解决同中国在南海的主权争端。<br><br>
+会晤之后，中国驻菲律宾大使赵鉴华对记者说，对话很成功，“中方希望同他以及他的团队进行合作。”<br></p>
+<p>
+<strong>杜特尔特将铁腕治国</strong></p>
+<p>
+杜特尔特在竞选总统的选战中曾将"国内安全"作为首要议题。这位达沃市市长承诺说，要在上任后半年内让菲律宾摆脱毒品、犯罪和腐败。5月9日的总统选举中，杜特尔特 
+<a href="http://dw.com/zh/%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E8%B5%A2%E5%BE%97%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE/a-19246230">最终胜出</a> 。<br><br>
+刚刚过去的周日（5月15日）作为准总统的杜特尔特在胜选后首次举行记者会，宣布在6月30日就职后将实施的一系列政策，其中包括重新引入死刑，以及赋予警察在执法时瞄准击毙危险犯罪分子的权力。菲律宾于2006年废除了死刑。<br><br>
+现年71岁的杜特尔特表示，他的目标是人人守法、社会安定，为此每个公民的自由要受到限制。杜特尔特计划在菲律宾实行夜间在公共场所禁酒，以及在酒店餐厅等场所禁烟。<br><br></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19259940/19259887" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19259887_401,00.jpg" alt="Philippinen Präsidentschaftswahl Wahlplakat Rodrigo Duterte" title="国内安全是杜特尔特的首要议题"></a>
+<p>国内安全是杜特尔特的首要议题</p>
+</div>
+<p><br><br>
+此外，这位菲律宾准总统还向一直活跃在该国南部的极端穆斯林反叛武装阿布沙耶夫发出最后通牒。杜特尔特勒令阿布沙耶夫立即释放所有人质并向政府投降，否则该武装必将面临严重后果。<br><br>
+阿布沙耶夫几十年来试图扩大势力范围，并屡屡制造恐怖袭击让民众不得安宁。阿布沙耶夫靠绑架人质和索取赎金负担该组织的经济支出。今年4月，阿布沙耶夫斩首了一名加拿大人质。<br><br>
+即将上任的菲律宾总统杜特尔特在过去近30年内任达沃市（Davao）市长。他在市长任期内以毫无留情地打击犯罪闻名。人权组织批评杜特尔特的铁腕治安，指责其将情节较轻的犯罪分子也一律置于死地的残暴政策。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iojz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：历史的重现与明日科技</a>
 </h2>
 <p>
@@ -163,7 +196,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IoTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革发动50年 中国官媒沉默</a>
 </h2>
@@ -380,7 +413,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IoNp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两名女性在柏林“文化狂欢节”遭到性骚扰</a>
 </h2>
@@ -1018,61 +1051,6 @@ rechts
 随着斯卡拉的辞职，深陷腐败丑闻的国际足联失去了其改革计划的设计师，而国际足联主席因凡蒂诺也因此受到打击。斯卡拉曾对因凡蒂诺领导的足联理事会的改革诚意表示过怀疑。斯卡拉表示，他的辞职应该成为一记警钟，同时也是对那些真心实意落实改革措施的同道者们的鞭策。</p>
 <p>
 <em><a href="mailto:yingyong@dingyue.info"><em>使用我们的App，阅读文章更方便！给</em></a><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a><a href="mailto:yingyong@dingyue.info">发送一封空白电子邮件就能得到软件和相关信息！</a></em></em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1InuE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际反假货联盟暂停阿里巴巴会员资格</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)国际反假货联盟周五(5月13日)向其会员承认，此前在吸纳阿里巴巴入盟一事上，没有向联盟董事会透露阿里巴巴与联盟主席巴尔切西(Robert Barcheisi)之间的利益关系。</p>
-<p>
-周五的早些时候，美联社报道指出，巴尔切西持有阿里巴巴的股份，同阿里巴巴的管理层关系密切；而且巴尔切西还让他的家人参与了国际反假货联盟的运营。</p>
-<p>
-该联盟承认，此前没有透露这一利益冲突，是因为"在企业管理策略方面存在不足"。联盟在致会员的一封信中表示，考虑到会员的担忧，联盟已经暂停了此前刚引入的一类特殊会员级别。而阿里巴巴之前正是成为了这一级别的会员。这意味着，阿里巴巴的会员资格也已经被暂停。</p>
-<p>
-值得一提的是，这一特殊会员级别最初是应国际电商巨头eBay的会员资格申请而设立的，这类会员既没有投票权也不能担任领导职位。不过，eBay最终并没有加入国际反假货联盟。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19258082/16559787" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16559787_401,00.jpg" alt="China Reichtum Einkaufszentrum in Wuhan"></a>
-
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E9%87%8C%E5%85%A5%E5%9B%BD%E9%99%85%E5%8F%8D%E4%BB%BF%E5%86%92%E8%81%94%E7%9B%9F-%E6%AC%A7%E6%B4%B2%E5%93%81%E7%89%8C%E6%84%A4%E7%84%B6%E7%A6%BB%E5%B8%AD/a-19241991" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿里入国际反仿冒联盟 欧洲品牌愤然"离席"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>阿里巴巴加入国际反仿冒联盟后激起阵阵涟漪，欧洲知名奢侈品牌古驰宣布退出该组织，这并非是首个做出这种决定的欧美品牌。 (07.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E4%BA%91%E9%A6%96%E5%AF%8C%E5%9C%B0%E4%BD%8D%E5%8A%A8%E6%91%87-%E9%A6%96%E5%BA%A6%E5%9B%9E%E5%BA%94%E6%B7%98%E5%AE%9D%E5%81%87%E8%B4%A7%E9%97%AE%E9%A2%98/a-18231546" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马云首富地位动摇 首度回应淘宝假货问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年的胡润富豪榜中国首富马云今年被李河君和王健林超越，排名滑落第三。马云周一回应旗下淘宝网购平台充斥假货的质疑时表示，淘宝许多商品是“网货”而非“假货”。 (03.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在过去的几星期内，古驰(Gucci)、麦克高仕(Michael Kors)、蒂芙尼(Tiffany)等著名国际奢侈品品牌纷纷退出了国际反假货联盟。该联盟拥有超过250家会员，包括苹果、思科系统公司、香奈儿等等。而阿里巴巴则曾表示， 加入联盟将使其能够更紧密地与各大品牌合作，有效地进行知识产权保护。</p>
-<p>
-批评人士指出，阿里巴巴可能会利用会员身份，从而掩盖其业务模式的根本缺陷。去年5月，法国开云集团（Kering Group）就曾因为假货问题将阿里巴巴告上法庭，认为后者在知情的情况下，从假货交易中获利。阿里巴巴随后称，持有古弛、彪马等品牌的法国奢侈品集团开云对其销售仿制品的指控是"毫无根据的"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
