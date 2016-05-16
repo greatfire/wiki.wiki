@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
+</h2>
+<p>5月16日是被称为“10年浩劫”的中国文化大革命发动50周年纪念日。 中国官方到目前为止尚未举行纪念活动，官媒对“文革50周年”的到来也沉默不语。不过，不少网民在网上对“文革”贻害进行反思。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_manchester_bomb_alert" target="bbc-mirror">警察称曼联球场可疑物品为遗留训练装置</a>
 </h2>
 <p>由于在球场发现可疑装置，原定在曼联和伯恩茅斯之间举行的一场英超联赛被迫取消，警方还以控制爆破方式处理了可疑物品。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>伊拉克官方宣布，所谓的伊斯兰国武装制造了一起针对首都巴格达附近一家煤气厂的自杀爆炸袭击，总共造成14人死亡、20人受伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_france_female_ministers_harassment" target="bbc-mirror">法国高层女性政治家联名谴责政界性骚扰</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_world_ivf_doctor_arrest" target="bbc-mirror">意大利试管受孕名医“强迫采卵”被捕</a>
 </h2>
 <p>因世界首例帮助老龄妇女试管受孕而闻名的意大利大夫被控“强迫采卵”被捕。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160514_term_time_holiday_ruling_confusion" target="bbc-mirror">父亲携女儿逃课案裁决“引发困惑”</a>
-</h2>
-<p>英国有议员批评最高法院就父亲在带女儿逃课度假并拒缴罚款一案判决将带来“困惑”。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
