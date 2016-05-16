@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_archives" target="bbc-mirror">文革50周年: 海外团体筹建文献馆纪念历史</a>
+</h2>
+<p>海外的“独立中文笔会”成员贝岭、孟浪和廖亦武，以及来自中国文学界和历史学界的多位学者宣布，发起“中国地下文学流亡文学文献馆”筹建活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160516_uk_leicester_city_parade" target="bbc-mirror">莱斯特城万人空巷狂庆英超夺冠</a>
 </h2>
 <p>刚刚夺取本赛季英超冠军的莱斯特城球队的全体球员和教练们乘坐敞篷大巴，和数以万计球迷一起欢庆成为豪门林立的英超联赛的新霸主。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_zhangdejia_inspect_hk_significance" target="bbc-mirror">观点：张德江视察香港的四重意涵</a>
 </h2>
 <p>中国学者指，中国官方媒体在报道张德江此次访港时，使用的是“视察”而非以前的“访问”，这引起了各界的注意和不同反应。事实上，这没有必要大惊小怪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_overcapacity_steel" target="bbc-mirror">中国官员：钢铁产能过剩问题没有好转</a>
-</h2>
-<p>中国工业和信息化部副部长辛国斌表示，虽然近来钢铁价格上涨，但中国钢铁行业产能过剩问题并未出现改善迹象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
