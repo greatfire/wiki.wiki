@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160516_uk_leicester_city_parade" target="bbc-mirror">莱斯特城万人空巷狂庆英超夺冠</a>
+</h2>
+<p>刚刚夺取本赛季英超冠军的莱斯特城球队的全体球员和教练们乘坐敞篷大巴，和数以万计球迷一起欢庆成为豪门林立的英超联赛的新霸主。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_media_cultural_revolution" target="bbc-mirror">中国官媒沉默一天 深夜发文再次否定文革</a>
 </h2>
 <p>《人民日报》17日凌晨发表文章强调，文革是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>有近千年历史的唐宋八大家之一曾巩的孤本墨迹《局事帖》周日（5月15日）在北京拍卖，以1.8亿元人民币落槌，加佣金成交价为2.07亿元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_global_warming_flooding" target="bbc-mirror">慈善机构就全球气候变化威胁发出新警告</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>特朗普警告说，如果他当选美国总统，他可能不会同英国首相卡梅伦保持“很好的关系”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_fraud_suspects" target="bbc-mirror">大马电信诈骗案台籍嫌犯将在大陆受审</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_overcapacity_steel" target="bbc-mirror">中国官员：钢铁产能过剩问题没有好转</a>
 </h2>
 <p>中国工业和信息化部副部长辛国斌表示，虽然近来钢铁价格上涨，但中国钢铁行业产能过剩问题并未出现改善迹象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_china_investment_us_house" target="bbc-mirror">报告称中国人成为美房产的最大外国买家</a>
-</h2>
-<p>一份研究报告显示，为寻求购置安全的离岸财产，中国人2015年成为美国房产的最大外国买家。共花约1千1百亿美元购买美国的住宅和商用地产。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
