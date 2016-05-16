@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_china_yanhuang_chunqiu_articles" target="bbc-mirror">《炎黄》担心中国学者研究文革失去发言权</a>
+</h2>
+<p>毛泽东发动文革50周年之际，《炎黄春秋》发表文章，担心中国年轻一代学者正在失去文革研究领域的发言权，落后于海外的研究同行。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_asian_budget_airline_alliance" target="bbc-mirror">八大亚洲廉价航空公司共享预订平台</a>
 </h2>
 <p>八家亚洲廉价航空公司成立里程碑式联盟，乘客首次可以在共享的预订平台上订机票。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国工业和信息化部副部长辛国斌表示，虽然近来钢铁价格上涨，但中国钢铁行业产能过剩问题并未出现改善迹象。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_china_investment_us_house" target="bbc-mirror">报告称中国人成为美房产的最大外国买家</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_world_is_attack_gas_factory" target="bbc-mirror">“伊斯兰国”自杀爆炸袭击伊拉克煤气厂</a>
 </h2>
 <p>伊拉克官方宣布，所谓的伊斯兰国武装制造了一起针对首都巴格达附近一家煤气厂的自杀爆炸袭击，总共造成14人死亡、20人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_france_female_ministers_harassment" target="bbc-mirror">法国高层女性政治家联名谴责政界性骚扰</a>
-</h2>
-<p>发表声明的17位法国前任和现任女性部长呼吁加强针对性骚扰的立法，并且在警察局设立专门受理性骚扰指称的办公部门。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
