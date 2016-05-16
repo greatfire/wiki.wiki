@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_media_cultural_revolution" target="bbc-mirror">中国官媒沉默一天 深夜发文再次否定文革</a>
+</h2>
+<p>《人民日报》17日凌晨发表文章强调，文革是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_panda_china_rumor" target="bbc-mirror">台北大熊猫“病死”谣言引发网民热议</a>
 </h2>
 <p>中国的环球网就报道中国赠送台北动物园的大熊猫“病死”的消息致歉，但是此一消息已经引发网民热烈讨论。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>政坛失势的澳大利亚前总理阿博特似乎在拿乌克兰夺取本届“欧洲歌曲大赛”冠军给俄罗斯一记耳光。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在“基督教援助”列出的一份受威胁最严重城市的名单上，前8名是亚洲城市，随后是美国城市迈阿密。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_un_migrants" target="bbc-mirror">联合国：将移民拒之门外不会奏效</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
 </h2>
 <p>5月16日是被称为“10年浩劫”的中国文化大革命发动50周年纪念日。 中国官方到目前为止尚未举行纪念活动，官媒对“文革50周年”的到来也沉默不语。不过，不少网民在网上对“文革”贻害进行反思。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_manchester_bomb_alert" target="bbc-mirror">警察称曼联球场可疑物品为遗留训练装置</a>
-</h2>
-<p>由于在球场发现可疑装置，原定在曼联和伯恩茅斯之间举行的一场英超联赛被迫取消，警方还以控制爆破方式处理了可疑物品。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
