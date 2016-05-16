@@ -27,7 +27,7 @@
 </h2>
 <p>一份研究报告显示，为寻求购置安全的离岸财产，中国人2015年成为美国房产的最大外国买家。共花约1千1百亿美元购买美国的住宅和商用地产。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_canada_china_mansion" target="bbc-mirror">华人学生巨资买下温哥华豪宅引网民围观</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>俄罗斯外交部周六（5月14日）要求朝鲜立即释放被朝鲜扣留的俄国帆船和人员。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_sweden_eurovision" target="bbc-mirror">欧洲歌唱大赛在斯德哥尔摩举行</a>
 </h2>
