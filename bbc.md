@@ -105,7 +105,7 @@
 </h2>
 <p>《卫报》周一（5月16日）报道了北京官媒对文革开始50年纪念日“不予理睬”以及文革学者对官方沉默的分析评论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_zhangdejia_inspect_hk_significance" target="bbc-mirror">观点：张德江视察香港的四重意涵</a>
 </h2>
