@@ -45,7 +45,7 @@
 </h2>
 <p>毛泽东发动文革50周年之际，《炎黄春秋》发表文章，担心中国年轻一代学者正在失去文革研究领域的发言权，落后于海外的研究同行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160516_vd_museum_cultural_revolution" target="bbc-mirror">让文物说历史：四川私人文革博物馆</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>不反思文革，这个民族没有前途；反思文革，执政党没有希望。这种局面也从一个侧面反映了中国严酷的政治现实，那就是：中国的执政者与民族的根本利益并不一致！</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160516_press_review_cultural_revolution" target="bbc-mirror">英媒：中国用沉默纪念文革开始50周年</a>
 </h2>
