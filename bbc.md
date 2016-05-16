@@ -81,7 +81,7 @@
 </h2>
 <p>《卫报》周一（5月16日）报道了北京官媒对文革开始50年纪念日“不予理睬”以及文革学者对官方沉默的分析评论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_zhangdejia_inspect_hk_significance" target="bbc-mirror">观点：张德江视察香港的四重意涵</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>一份研究报告显示，为寻求购置安全的离岸财产，中国人2015年成为美国房产的最大外国买家。共花约1千1百亿美元购买美国的住宅和商用地产。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_canada_china_mansion" target="bbc-mirror">华人学生巨资买下温哥华豪宅引网民围观</a>
 </h2>
