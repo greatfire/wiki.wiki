@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_finance_fraud_confess" target="bbc-mirror">中国一名金融诈骗嫌疑人通过电视认罪</a>
+</h2>
+<p>人权活动人士认为，这种通过电视的公开认罪往往是被迫的，并将危害被告在未来司法过程中的应有权益。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_calligraphy" target="bbc-mirror">宋代文豪曾巩《局事帖》拍卖“一字千金”</a>
 </h2>
 <p>有近千年历史的唐宋八大家之一曾巩的孤本墨迹《局事帖》周日（5月15日）在北京拍卖，以1.8亿元人民币落槌，加佣金成交价为2.07亿元。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国表示，因涉嫌电信诈骗从马来西亚被引渡至大陆的32名台湾籍嫌犯已认罪，并将在大陆受审。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160516_fooc_malaysia_ethnic_harmony" target="bbc-mirror">记者来鸿：大马和谐街上看和谐</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_man_united_final_match_called_off" target="bbc-mirror">现场发现可疑物品 曼联本赛季收官赛取消</a>
 </h2>
 <p>这场原定周日（5月15日）下午三点开始的比赛最初被迫推迟，随后在警方的建议下取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_china_fraud" target="bbc-mirror">电信诈骗案 台湾引渡嫌犯机会“相当低”</a>
-</h2>
-<p>台湾法务部官员向BBC中文网透露，不论是肯尼亚案或是大马案的台籍嫌犯，中国都坚持“直接受害人”在大陆，引渡回台受审的可能性很小。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
