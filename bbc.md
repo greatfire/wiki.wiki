@@ -69,7 +69,7 @@
 </h2>
 <p>联合国难民事务高级专员菲利普·格兰迪表示，移民危机现已成为全球性现象，而简单地阻挡移民“不会奏效”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_trump_itv_uk_cameron_khan" target="bbc-mirror">特朗普“受冒犯”对美英关系发出警告</a>
 </h2>
