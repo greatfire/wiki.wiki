@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_asian_budget_airline_alliance" target="bbc-mirror">八大亚洲廉价航空公司共享预订平台</a>
+</h2>
+<p>八家亚洲廉价航空公司成立里程碑式联盟，乘客首次可以在共享的预订平台上订机票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_finance_fraud_confess" target="bbc-mirror">中国一名金融诈骗嫌疑人通过电视认罪</a>
 </h2>
 <p>人权活动人士认为，这种通过电视的公开认罪往往是被迫的，并将危害被告在未来司法过程中的应有权益。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>中国工业和信息化部副部长辛国斌表示，虽然近来钢铁价格上涨，但中国钢铁行业产能过剩问题并未出现改善迹象。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_china_investment_us_house" target="bbc-mirror">报告称中国人成为美房产的最大外国买家</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>一名中国留学生以3110万加元（1.5亿元人民币）价格购入加拿大温哥华一座大宅，引起中国网民论战。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_johnson_eu_aims_hitlers" target="bbc-mirror">脱欧公投：约翰逊指欧盟目标与希特勒当年同出一辙</a>
 </h2>
 <p>领军脱欧阵营的前伦敦市长鲍里斯-约翰逊拿欧盟的目标和当年希特勒的野心相提并论。他称，欧盟和希特勒都期冀以一个中央集权来统一欧洲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_man_united_final_match_called_off" target="bbc-mirror">现场发现可疑物品 曼联本赛季收官赛取消</a>
-</h2>
-<p>这场原定周日（5月15日）下午三点开始的比赛最初被迫推迟，随后在警方的建议下取消。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
