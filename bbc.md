@@ -99,7 +99,7 @@
 </h2>
 <p>中国学者指，中国官方媒体在报道张德江此次访港时，使用的是“视察”而非以前的“访问”，这引起了各界的注意和不同反应。事实上，这没有必要大惊小怪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_overcapacity_steel" target="bbc-mirror">中国官员：钢铁产能过剩问题没有好转</a>
 </h2>
