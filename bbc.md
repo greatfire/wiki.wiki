@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
+</h2>
+<p>英国前军情六处负责人迪尔洛夫说，要是不能有效处理移民问题的话，欧洲各国可能会爆发人民造反。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_asian_budget_airline_alliance" target="bbc-mirror">八大亚洲廉价航空公司共享预订平台</a>
 </h2>
 <p>八家亚洲廉价航空公司成立里程碑式联盟，乘客首次可以在共享的预订平台上订机票。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_france_female_ministers_harassment" target="bbc-mirror">法国高层女性政治家联名谴责政界性骚扰</a>
 </h2>
 <p>发表声明的17位法国前任和现任女性部长呼吁加强针对性骚扰的立法，并且在警察局设立专门受理性骚扰指称的办公部门。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160515_uk_johnson_eu_aims_hitlers" target="bbc-mirror">脱欧公投：约翰逊指欧盟目标与希特勒当年同出一辙</a>
-</h2>
-<p>领军脱欧阵营的前伦敦市长鲍里斯-约翰逊拿欧盟的目标和当年希特勒的野心相提并论。他称，欧盟和希特勒都期冀以一个中央集权来统一欧洲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
