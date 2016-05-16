@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160516/t16venezuela/" target="nyt-mirror">委内瑞拉医院危机：缺水断电中的绝望与死亡</a>
+</h2>
+<p>委内瑞拉的经济危机给该国医疗系统带来灾难性后果：设备损坏，药品不足，断水断电已成家常便饭，新生儿死亡率急速攀升。很多人入院时很健康，最后却死在医院。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    15岁的约里扎·罗亚患有脑部肿瘤，正在路易斯·拉兹蒂医院等待手术，手术因为缺乏x光扫描设备被延迟。               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160516/c16heng/" target="nyt-mirror">蔡英文将把两岸关系带向何方？（漫画）</a>
 </h2>
 <p>5月20日，蔡英文将正式就任台湾总统。她此前表示就职后两岸关系将“维持现状”。大陆方面已明显表示出对新任总统的不满。                                                蔡英文将于5月20日正式就职，成为台湾新一任总统。因她在两岸关系上的立场，大陆方面已明显表示对她的不满。蔡英文是否会在“一个中国”的问题上与习近平背道而驰？相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13fridayfile/" target="nyt-mirror">时报如何报道第一届戛纳电影节</a>
 </h2>
 <p>“二战”结束，冷战又开始了。《纽约时报》报道了俄国人在首届戛纳电影节上对美国电影的阻挠。一位美国纪录片导演也在《时报》撰文，批评好莱坞电影花哨俗气，无脑无知。                    The New York Times                                        首届戛纳国际电影节本来计划于1939年9月开幕。当时的法国人受够了被墨索里尼污染的威尼斯电影节，想开创属于自己的电影盛会。那年7月，《纽约时报》上的一篇短文说，电影节上会颁发最佳导演奖，并以法国导演先驱路易斯·卢米埃尔(Louis Lumière)的名字命名该奖项。这个计划没能实现，在...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13xp-butler/" target="nyt-mirror">发帖呼吁“绞死奥巴马”，特朗普前管家被查</a>
-</h2>
-<p>塞内卡尔在特朗普的马阿拉歌庄园工作多年，他被曝光在Facebook发表了多篇帖子，称奥巴马是个“肯尼亚骗子”和“败类”，并呼吁绞死他。特勤局已对此展开调查。                Eric Thayer for The New York Times                安东尼·塞内卡尔在佛罗里达州棕榈滩的马阿拉歌庄园内。他曾长期担任特朗普的管家。                美国特勤局(Secret Service)表示，该机构将对一位为唐纳德·J·特朗普(Donald J. Trump)长年服务的管家展开调查。后者此前在Facebook上发表了多篇包含粗俗言语和称谓的帖子...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
