@@ -27,7 +27,7 @@
 </h2>
 <p>海外的“独立中文笔会”成员贝岭、孟浪和廖亦武，以及来自中国文学界和历史学界的多位学者宣布，发起“中国地下文学流亡文学文献馆”筹建活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160516_uk_leicester_city_parade" target="bbc-mirror">莱斯特城万人空巷狂庆英超夺冠</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>联合国难民事务高级专员菲利普·格兰迪表示，移民危机现已成为全球性现象，而简单地阻挡移民“不会奏效”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_trump_itv_uk_cameron_khan" target="bbc-mirror">特朗普“受冒犯”对美英关系发出警告</a>
 </h2>
