@@ -45,7 +45,7 @@
 </h2>
 <p>由于在球场发现可疑装置，原定在曼联和伯恩茅斯之间举行的一场英超联赛被迫取消，警方还以控制爆破方式处理了可疑物品。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_mandela_cia" target="bbc-mirror">中情局特工承认曾为逮捕曼德拉提供情报</a>
 </h2>
