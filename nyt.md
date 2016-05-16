@@ -110,7 +110,7 @@
 </h2>
 <p>曾任俄罗斯反兴奋剂官员的罗琴科夫回忆了索契奥运会期间他和同事忙碌调换、销毁运动员问题尿样的过程，并说他因此被普京授予勋章。俄官方矢口否认。                Tony Cenicola/The New York Times                索契冬奥会期间的时任俄罗斯反兴奋剂实验室主任说，有人用某种办法搞定了被认为可以防止调包的尿样瓶，偷偷调换了尿样。                                    Emily Berl for The New York Times                    曾经掌管反兴奋剂实验室的格里戈里·罗琴科夫说...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160513/c13rome/" target="nyt-mirror">中国警察出动，保卫同胞的“罗马假日”</a>
 </h2>
