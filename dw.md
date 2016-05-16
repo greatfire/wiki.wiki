@@ -97,7 +97,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iodn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">17名法国前女部长：“我们不再沉默”</a>
 </h2>
