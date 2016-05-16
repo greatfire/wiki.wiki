@@ -45,7 +45,7 @@
 </h2>
 <p>联合国难民事务高级专员菲利普·格兰迪表示，移民危机现已成为全球性现象，而简单地阻挡移民“不会奏效”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_trump_itv_uk_cameron_khan" target="bbc-mirror">特朗普“受冒犯”对美英关系发出警告</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>一份研究报告显示，为寻求购置安全的离岸财产，中国人2015年成为美国房产的最大外国买家。共花约1千1百亿美元购买美国的住宅和商用地产。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_canada_china_mansion" target="bbc-mirror">华人学生巨资买下温哥华豪宅引网民围观</a>
 </h2>
