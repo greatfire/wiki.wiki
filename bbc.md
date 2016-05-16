@@ -51,7 +51,7 @@
 </h2>
 <p>历史名城马六甲，华人、印裔和马来人长期和谐相处。这样的天下太平是否面临破碎的危险？是否该归咎于政客挑拨离间？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160516_cr_cultural_revolution_reflection" target="bbc-mirror">点评中国：中国人需要认真反思文革</a>
 </h2>
