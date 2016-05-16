@@ -38,7 +38,7 @@
 </h2>
 <p>“他们为什么选中了他？他的骨灰在哪儿？”陈书祥的父亲50年前被红卫兵打死了，他至今仍没有得到这些问题的答案。文革的遗留问题在中国至今也没有得到坦诚的评判。                Sim Chi Yin for The New York Times                陈书祥手捧一张祖父的照片及他曾在一所大学工作过的证明文件。他将此视若珍宝，因为他在文革中被杀害的父亲没有留下一张照片。                                    Sim Chi Yin for The New York Times                    记载了陈父被红卫...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160516/c16crexplainer/" target="nyt-mirror">回首文革动荡岁月：七个关键问题</a>
 </h2>
