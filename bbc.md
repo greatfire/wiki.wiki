@@ -21,7 +21,7 @@
 </h2>
 <p>《人民日报》17日凌晨发表文章强调，文革是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_panda_china_rumor" target="bbc-mirror">台北大熊猫“病死”谣言引发网民热议</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国前军情六处负责人迪尔洛夫说，要是不能有效处理移民问题的话，欧洲各国可能会爆发人民造反。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_china_yanhuang_chunqiu_articles" target="bbc-mirror">《炎黄》担心中国学者研究文革失去发言权</a>
 </h2>
@@ -48,6 +48,12 @@
 	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160516_vd_museum_cultural_revolution" target="bbc-mirror">让文物说历史：四川私人文革博物馆</a>
+</h2>
+<p>四川省民间收藏家樊建川收藏了大量文革时期的文物，建立了一座私人文革博物馆</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160516_vd_museum_cultural_revolution" target="bbc-mirror">视频：让文物说历史——私人文革博物馆</a>
 </h2>
 <p>四川省民间收藏家樊建川收藏了大量文革时期的文物，建立了一座私人文革博物馆</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_china_investment_us_house" target="bbc-mirror">报告称中国人成为美房产的最大外国买家</a>
 </h2>
 <p>一份研究报告显示，为寻求购置安全的离岸财产，中国人2015年成为美国房产的最大外国买家。共花约1千1百亿美元购买美国的住宅和商用地产。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_canada_china_mansion" target="bbc-mirror">华人学生巨资买下温哥华豪宅引网民围观</a>
-</h2>
-<p>一名中国留学生以3110万加元（1.5亿元人民币）价格购入加拿大温哥华一座大宅，引起中国网民论战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
