@@ -93,7 +93,7 @@
 </h2>
 <p>联合国难民事务高级专员菲利普·格兰迪表示，移民危机现已成为全球性现象，而简单地阻挡移民“不会奏效”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_trump_itv_uk_cameron_khan" target="bbc-mirror">特朗普“受冒犯”对美英关系发出警告</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>《卫报》周一（5月16日）报道了北京官媒对文革开始50年纪念日“不予理睬”以及文革学者对官方沉默的分析评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_zhangdejia_inspect_hk_significance" target="bbc-mirror">观点：张德江视察香港的四重意涵</a>
 </h2>
