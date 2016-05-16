@@ -27,7 +27,7 @@
 </h2>
 <p>八家亚洲廉价航空公司成立里程碑式联盟，乘客首次可以在共享的预订平台上订机票。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_finance_fraud_confess" target="bbc-mirror">中国一名金融诈骗嫌疑人通过电视认罪</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国表示，因涉嫌电信诈骗从马来西亚被引渡至大陆的32名台湾籍嫌犯已认罪，并将在大陆受审。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160516_fooc_malaysia_ethnic_harmony" target="bbc-mirror">记者来鸿：大马和谐街上看和谐</a>
 </h2>
