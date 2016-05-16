@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_canada_china_mansion" target="bbc-mirror">华人学生巨资买下温哥华豪宅引网民围观</a>
+</h2>
+<p>一名中国留学生以3110万加元（1.5亿元人民币）价格购入加拿大温哥华一座大宅，引起中国网民论战。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
 </h2>
 <p>5月16日是被称为“10年浩劫”的中国文化大革命发动50周年纪念日。 中国官方到目前为止尚未举行纪念活动，官媒对“文革50周年”的到来也沉默不语。不过，不少网民在网上对“文革”贻害进行反思。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国中情局特工里卡德曾担任美国驻南非德班副总领事，于今年3月去世，在去世前两个星期发表谈话，证实自己曾帮助南非当局逮捕曼德拉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_world_is_attack_gas_factory" target="bbc-mirror">“伊斯兰国”自杀爆炸袭击伊拉克煤气厂</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>26个国家的歌手和团体正在瑞典首都斯德哥尔摩参加2016年欧洲歌唱大赛（Eurovision Song Contest）。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160514_china_leiyang_autopsy" target="bbc-mirror">中国公众高度关注雷洋死亡原因彻查</a>
-</h2>
-<p>北京男子雷洋在被警方强制拘捕后突然死亡案受到中国公众高度关注，目前雷洋尸体周六（5月14日）进入病理检验阶段，以查清他的死因。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
