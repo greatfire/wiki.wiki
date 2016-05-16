@@ -33,7 +33,7 @@
 </h2>
 <p>政坛失势的澳大利亚前总理阿博特似乎在拿乌克兰夺取本届“欧洲歌曲大赛”冠军给俄罗斯一记耳光。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
 </h2>
@@ -46,6 +46,12 @@
 <p>毛泽东发动文革50周年之际，《炎黄春秋》发表文章，担心中国年轻一代学者正在失去文革研究领域的发言权，落后于海外的研究同行。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160516_vd_museum_cultural_revolution" target="bbc-mirror">让文物说历史：四川私人文革博物馆</a>
+</h2>
+<p>四川省民间收藏家樊建川收藏了大量文革时期的文物，建立了一座私人文革博物馆</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_asian_budget_airline_alliance" target="bbc-mirror">八大亚洲廉价航空公司共享预订平台</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>在“基督教援助”列出的一份受威胁最严重城市的名单上，前8名是亚洲城市，随后是美国城市迈阿密。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_un_migrants" target="bbc-mirror">联合国：将移民拒之门外不会奏效</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_canada_china_mansion" target="bbc-mirror">华人学生巨资买下温哥华豪宅引网民围观</a>
 </h2>
 <p>一名中国留学生以3110万加元（1.5亿元人民币）价格购入加拿大温哥华一座大宅，引起中国网民论战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
-</h2>
-<p>5月16日是被称为“10年浩劫”的中国文化大革命发动50周年纪念日。 中国官方到目前为止尚未举行纪念活动，官媒对“文革50周年”的到来也沉默不语。不过，不少网民在网上对“文革”贻害进行反思。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
