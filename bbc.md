@@ -17,11 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_calligraphy" target="bbc-mirror">宋代文豪曾巩《局事帖》拍卖“一字千金”</a>
+</h2>
+<p>有近千年历史的唐宋八大家之一曾巩的孤本墨迹《局事帖》周日（5月15日）在北京拍卖，以1.8亿元人民币落槌，加佣金成交价为2.07亿元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_global_warming_flooding" target="bbc-mirror">慈善机构就全球气候变化威胁发出新警告</a>
+</h2>
+<p>在“基督教援助”列出的一份受威胁最严重城市的名单上，前8名是亚洲城市，随后是美国城市迈阿密。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_un_migrants" target="bbc-mirror">联合国：将移民拒之门外不会奏效</a>
+</h2>
+<p>联合国难民事务高级专员菲利普·格兰迪表示，移民危机现已成为全球性现象，而简单地阻挡移民“不会奏效”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_trump_itv_uk_cameron_khan" target="bbc-mirror">特朗普“受冒犯”对美英关系发出警告</a>
+</h2>
+<p>特朗普警告说，如果他当选美国总统，他可能不会同英国首相卡梅伦保持“很好的关系”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_fraud_suspects" target="bbc-mirror">大马电信诈骗案台籍嫌犯将在大陆受审</a>
+</h2>
+<p>中国表示，因涉嫌电信诈骗从马来西亚被引渡至大陆的32名台湾籍嫌犯已认罪，并将在大陆受审。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160516_fooc_malaysia_ethnic_harmony" target="bbc-mirror">记者来鸿：大马和谐街上看和谐</a>
+</h2>
+<p>历史名城马六甲，华人、印裔和马来人长期和谐相处。这样的天下太平是否面临破碎的危险？是否该归咎于政客挑拨离间？</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160516_cr_cultural_revolution_reflection" target="bbc-mirror">点评中国：中国人需要认真反思文革</a>
+</h2>
+<p>不反思文革，这个民族没有前途；反思文革，执政党没有希望。这种局面也从一个侧面反映了中国严酷的政治现实，那就是：中国的执政者与民族的根本利益并不一致！</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160516_press_review_cultural_revolution" target="bbc-mirror">英媒：中国用沉默纪念文革开始50周年</a>
+</h2>
+<p>《卫报》周一（5月16日）报道了北京官媒对文革开始50年纪念日“不予理睬”以及文革学者对官方沉默的分析评论。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_zhangdejia_inspect_hk_significance" target="bbc-mirror">观点：张德江视察香港的四重意涵</a>
+</h2>
+<p>中国学者指，中国官方媒体在报道张德江此次访港时，使用的是“视察”而非以前的“访问”，这引起了各界的注意和不同反应。事实上，这没有必要大惊小怪。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_overcapacity_steel" target="bbc-mirror">中国官员：钢铁产能过剩问题没有好转</a>
 </h2>
 <p>中国工业和信息化部副部长辛国斌表示，虽然近来钢铁价格上涨，但中国钢铁行业产能过剩问题并未出现改善迹象。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_china_investment_us_house" target="bbc-mirror">报告称中国人成为美房产的最大外国买家</a>
 </h2>
@@ -33,7 +87,7 @@
 </h2>
 <p>一名中国留学生以3110万加元（1.5亿元人民币）价格购入加拿大温哥华一座大宅，引起中国网民论战。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
 </h2>
@@ -82,60 +136,6 @@
 <p>台湾法务部官员向BBC中文网透露，不论是肯尼亚案或是大马案的台籍嫌犯，中国都坚持“直接受害人”在大陆，引渡回台受审的可能性很小。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_china_philippines_court" target="bbc-mirror">中国批评南海国际仲裁庭“应予拆除”</a>
-</h2>
-<p>荷兰海牙常设仲裁法院将于近期就菲律宾提出的南海主权争议案作出裁决，中国方面加大反对声音。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_pentagon_china_reaction" target="bbc-mirror">中国对美国有关军事与安全态势报告强烈不满</a>
-</h2>
-<p>中国国防部发言人批评美国2016年度《中国军事与安全发展态势报告》“妄加评论、肆意歪曲”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_hongkong_china_zhang_dejiang" target="bbc-mirror">深圳在张德江访港前“打掉无人机滋扰计划”</a>
-</h2>
-<p>深圳警方在中共政治局常委张德江赴香港前宣布，某被捕团伙头目替“反对派”购买无人机作“滋扰活动”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_venezuela_crisis_maduro" target="bbc-mirror">委内瑞拉危机：总统马杜罗威胁接管停产工厂</a>
-</h2>
-<p>委内瑞拉反政府抗议者要求总统马杜罗下台，马杜罗则威胁要接管因抗议停产的工厂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160515_taiwan_sef_chief_on_cross-strait" target="bbc-mirror">海基会董事长：两岸以后仍须“谋定而后动”</a>
-</h2>
-<p>将在5月20日卸任的台湾海基会董事长林中森接受BBC中文网特别专访，回顾三年半任期，及对两岸关系的展望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_malaysia_sabah_missing_boat" target="bbc-mirror">东马来西亚沙巴州失踪四人“靠飞鱼海水维生获救”</a>
-</h2>
-<p>在大马沙巴附近海域遇险的一名香港人、两名西班牙人和一名大马人据称靠吃活鱼和蒸馏海水维生，最终获救。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160515_eurovision_song_contest_jamala" target="bbc-mirror">乌克兰歌手贾马拉赢得欧洲歌唱大赛冠军</a>
-</h2>
-<p>乌克兰歌手贾马拉凭借讲述斯大林时期克里米亚种族清洗的歌曲，赢得本年度的欧洲歌唱大赛（Eurovision Song Contest）冠军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_russia_northkorea" target="bbc-mirror">俄国要求朝鲜立即释放被扣的帆船和人员</a>
-</h2>
-<p>俄罗斯外交部周六（5月14日）要求朝鲜立即释放被朝鲜扣留的俄国帆船和人员。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160514_sweden_eurovision" target="bbc-mirror">欧洲歌唱大赛在斯德哥尔摩举行</a>
-</h2>
-<p>26个国家的歌手和团体正在瑞典首都斯德哥尔摩参加2016年欧洲歌唱大赛（Eurovision Song Contest）。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
