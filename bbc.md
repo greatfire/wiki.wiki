@@ -21,7 +21,7 @@
 </h2>
 <p>中国工业和信息化部副部长辛国斌表示，虽然近来钢铁价格上涨，但中国钢铁行业产能过剩问题并未出现改善迹象。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_china_investment_us_house" target="bbc-mirror">报告称中国人成为美房产的最大外国买家</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>一名中国留学生以3110万加元（1.5亿元人民币）价格购入加拿大温哥华一座大宅，引起中国网民论战。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_social_media_reax" target="bbc-mirror">文革50周年纪念日：网络热议　官媒沉默</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>26个国家的歌手和团体正在瑞典首都斯德哥尔摩参加2016年欧洲歌唱大赛（Eurovision Song Contest）。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
