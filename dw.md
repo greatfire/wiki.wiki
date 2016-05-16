@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1InQS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：当西方几乎变成红色</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）回望过去，1966年。文化大革命在中华人民共和国掀开序幕。毛泽东通过鼓动持续革命而确保权力掌握在自己手中。一场对于国家社会、经济和政治现实的令人不可置信的变革就此开始。数十万人消失在劳改营中，数十万人遭到流放，数十万人失去工作。最后，成千上百万人成为受害者，家破人亡，其实际数字无人知晓。中国的共产主义-毛主义-成为了的一场实实在在的噩梦-在无数人的尸骨之上建设一个更美好世界的噩梦。</p>
+<p>
+<b>为更美好的共产主义欢呼</b></p>
+<p>
+然而，在当时的西方世界，学生反抗运动正方兴未艾，许多年轻人对中国发生的事情毫无所知。毛主义在那里引发了一场知识分子狂热。人们歌颂农村的"新一代"赤脚医生，为知识份子成为农民或工人"做牛做马"而欢呼雀跃。"红宝书"是他们的必备之物，毛泽东被当作革命圣人膜拜：共产中国实现了马克思和恩格斯的所有理想，而这些理想在苏联遭到无情践踏，其追随者则被放逐古拉格群岛。</p>
+<p>
+当时的年轻左派们-不管是在德意志还是法兰西，意大利还是美利坚-沉溺于毛主义之中。他们对那些具有儒家色彩的毛式智慧一往情深，比如"枪杆子里面出政权"。他们以此来为城市街道上的暴力抗议进行辩护。在中国发生的种种，在1968年巴黎的革命5月中同样可能再现。无阶级社会的社会主义理想在学生反抗运动中不断高涨。这一理念中既有无政府主义，也有国际主义，还经常带有中国色彩。但是，它并不仅限于此。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19256236/18376509" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376509_404,00.jpg" alt="Kudascheff Alexander Kommentarbild App"></a>
+
+</div>
+<p>因为学生运动从一开始就四分五裂，正如左派的一贯表现：有人忠于莫斯科，有人是第四国际托洛茨基主义者，还有将霍查（Enver Hodscha）的阿尔巴尼亚或金日成的朝鲜视为理想典型的坚定共产主义者。其他人则追随意大利人贝林格（Enrico Berlinguer）的欧洲共产主义运动。几乎所有人都在哲学家们的文字中寻找意识形态根据：比如以阿多诺（Theodor Adorno）和霍克海默（Max Horkheimer）为代表的法兰克福学派、马尔库斯（Herbert Marcuse）的美国马克思主义者或者让-保罗-萨特，这位后期成为左派的自由派哲学家，他穷尽一生，几乎在所有共产主义流派中都尝试过寻求解脱。他那飘忽不定的文字让人如此沉迷，以至于当时很多人都这样说：宁愿跟着萨特错，也不愿跟着阿隆（Raymond Aron）对。这是一个后果严重的错误。</p>
+<p>
+<b>对真正的革命视而不见</b></p>
+<p>
+西方反叛学生在很长一段时期内把文革视为标尺。他们希望消灭资本主义和议会民主制。他们眺望中国，将目光投向毛泽东：一个他们所以为的平等的、更加美好的新世界的设计师。他们无视文革所带来的无尽伤痛。对于许多人而言，毛泽东直到去世都依然是心目中的神圣伟人。恰恰与苏联的一片愁苦不同，中国社会主义曾是非常具有诱惑力的-因为有毛泽东，因为有他所发动的文革。而对于毛泽东的继任者邓小平所启动的真正革命，西方左派却迄今都丝毫不感兴趣。只有赫尔穆特·施密特对此非常着迷，不过他也并不是一个左派。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IoOC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特要“动真格的”</a>
 </h2>
 <p>
@@ -74,7 +105,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Io9R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲歌唱大赛落幕 乌克兰拨头筹 德国垫底</a>
 </h2>
@@ -980,90 +1011,6 @@ rechts
 <p>
 美国政府人士称，缅甸民主力量的代表、该国事实上的领导人昂山素季支持华盛顿调整对缅制裁政策，继续保持制裁，同时作出某些修正。</p>
 
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1InlO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“精心算计” - 五角大楼分析中国南海策略</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)五角大楼在这份文件中详尽描述了中国在南海岛礁的大规模扩建工程。文件指出，在斯普拉特利群岛(南沙群岛)，现在已经有三座岛屿拥有约1万英尺长的跑道(约3000米)，而大型港口设施的建设也在多个岛屿上逐步推进。美国国防部称，中国方面已经在相关南海岛礁"深挖航道、建设并疏浚港口，并修建了通信、物流、情报搜集设施"。</p>
-<p>
-这份文件同时还强调，中方虽然加快了在南海岛礁的工程，但是这一做法并没有给中国带来更多的领土权益。五角大楼指出，新建的机场、港口、侦察设施以及新布署的武器装备将显著巩固中国在南海地区的长期地位。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257534/18966946" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18966946_404,00.jpg" alt="China Flughafen auf Yongshu Jiao Insel der umstrittennen Spratly-Insel Gruppe" title="永暑岛机场已经在今年1月试通航。"></a>
-<p>永暑岛机场已经在今年1月试通航。</p>
-</div> <p>
-美国国防部认为，不论是对南海领土争端的其他声索国，还是针对第三方，中国在岛礁上的新建设施都能提高其侦察以及挑战的能力；中国在南海地区的行动范围将有所扩大，投放兵力所需的时间则将缩短。</p>
-<p>
-文件进一步指出，中国在南海地区正在采用一种策略，在运用海监执法船等强制措施的同时，"精心算计从而使得这些措施不至于引发（武装）冲突"。</p>
-<p>
-五角大楼指出，仅在斯普拉特利群岛(南沙群岛)，中国就通过填海造陆的手段增加了3200英亩的岛屿面积。这一数字并没有包括帕拉塞尔群岛(西沙群岛)的填海扩建工程。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19257534/19052937" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19052937_401,00.jpg" alt="Südchinesisches Meer Woody Island" title="西沙永兴岛也是中国军方目前在南海的一个重要基地。"></a>
-<p>西沙永兴岛也是中国军方目前在南海的一个重要基地。</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E7%B4%A7%E5%BC%A0%E5%B1%80%E5%8A%BF%E4%B8%8D%E6%98%AF%E4%B8%AD%E6%96%B9%E9%80%A0%E6%88%90%E7%9A%84/a-19255437" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“南海紧张局势不是中方造成的”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一名中国解放军高层官员表示，中美应从双边关系大局看待南海问题，以建设性方式加以管控，避免两国关系发展受到干扰。他强调，目前南海紧张局势不是中方造成的。 (13.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%88%AA%E8%A1%8C%E8%87%AA%E7%94%B1-%E7%BE%8E%E5%86%9B%E8%88%B0%E9%A9%B6%E5%85%A5%E6%B0%B8%E6%9A%91%E7%A4%81%E9%99%84%E8%BF%91%E6%B0%B4%E5%9F%9F/a-19246700" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第三次“航行自由”: 美军舰驶入永暑礁附近水域 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国防部官员表示，一艘美军战舰本周二在南中国海永暑礁附近水域巡航。中国外交部对此表示反对。数天前，中国一名高级外交官表示，有关国家如果试图对中国施压或抹黑，作用将像弹簧一样，“压力越大，反弹力越大”。 (10.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E6%B5%B7%E5%86%9B%E4%B8%80%E8%BE%B9%E6%96%97%E5%98%B4-%E4%B8%80%E8%BE%B9%E6%8F%A1%E6%89%8B/a-19239989" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中海军：一边斗嘴 一边握手</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>4月底，美国航母要求停靠香港遭到中方婉拒，外界普遍认为这是北京对美国“插手”南中国海事务的报复。但一周之后，消息称中国今年依然将参加美国主导的“环太军演”。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-北京方面则坚持认为，岛礁扩建工程都是在中国领土上进行的，并强调新建的设施将服务于公众，为渔民提供支持。中国还指责越南、菲律宾等国在"非法侵占"岛屿上兴建建筑的行为。</p>
-<p>
-目前，中国、台湾、越南、菲律宾、马来西亚、文莱都对南海岛礁提有全部或部分主权诉求。美国方面则表示，在南中国海领土争端中不会"选边站"，但是将捍卫南海水域的航行自由。</p>
-<p>
-美国国防部在周五的报告中还指出，中国在南海岛礁的扩建行为，其程度"正好能够触怒美国及其盟友卷入公开冲突的边缘，但并没有越过这一界限。"文件同时也重申了国防部长卡特(Ash Carter)的观点，认为中方的持续挑衅只会增进美国同亚太地区盟友的关系。文件写道："中国在主权、领土方面的行为越发张扬，措词十分强硬，而其军力增长、战略性的决策却依然缺乏透明度。这将继续引发紧张局势，而该地区的其他国家也增进了同美国的关系。"</p>
-<p>
-近年来，美国官员一再表示了对中国的忧虑，担心其最终会在南海设立一防空识别区。2013年底，中国已经单方面在东海设立了防空识别区，其中包括中国与日本存在岛屿主权争议的区域。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
