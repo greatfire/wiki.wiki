@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iodn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">17名法国前女部长：“我们不再沉默”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）联署发表声明的17位前女部长包括现任国际货币基金总裁拉加德（Christine Lagarde）、同属保守党的政治家娜塔莉·科修斯柯－莫里塞（Nathalie Kosciusko-Morizet）、社会党前司法部长吉古（Élisabeth Guigou）、社会党前文化部长奥雷莉·菲莉佩蒂 （Aurélie Filippetti），法国共产党政治家德梅西纳（Michèle Demessine）以及前绿党环境部长瓦内（Dominique Voynet）等多名绿党人士。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19260907/19244862" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19244862_404,00.jpg" alt="Frankreich Nantes Denis Baupin" title="法国国民议会副主席丹尼斯•博潘(Denis Baupin)在遭到性侵指控后宣布辞职"></a>
+<p>法国国民议会副主席丹尼斯•博潘(Denis Baupin)在遭到性侵指控后宣布辞职</p>
+</div> 声明中称，"和进入这个以前男性专属圈子的所有女性一样，我们也受到性别歧视之苦，并与之做斗争。不是女性应该去适应这样的圈子，而是一些男性必须改变他们的行为。"声明还说，面对性别歧视和性骚扰，她们将不再沉默。签署者呼吁所有性骚扰和性侵的受害者打破沉默、举报当事人，并呼吁各自的政党就过去的事件进行清查并且帮助受害者澄清事实真相。这些前法国女部长们还批评说，虽然有法律手段，但没有得到充分贯彻。保护女雇员的劳工法没有得到遵守，鲜有妇女敢于举报，也鲜有控告能够得到宣判。
+<p>
+<b>两名法国政治家先后被指有性骚扰行为</b></p>
+<p>
+上周，法国国民议会副主席、欧洲生态绿党联盟(EELV)前成员丹尼斯•博潘(Denis Baupin)宣布辞职。先前，8名妇女，其中包括四名议员，指控博潘在1998年至2014年间对其进行性骚扰或性侵。EELV现任新闻发言人之一桑德琳•鲁索(Sandrine Rousseau)表示，2011年10月在一次会议休息期间，博潘在走廊上企图强吻她。议员伊莎贝拉•阿塔尔(Isabelle Attard)称，从2012年6月至2013年11月底，曾收到博潘发的数十条骚扰短信。博潘尽管对上述指控矢口否认，但仍于5月9日在议会主席的要求下提交了辞呈。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19260907/19250146" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19250146_404,00.jpg" alt="Frankreich Paris Finanzminister Michel Sapin" title="法国财长萨班（Michel Sapin)被指调戏女记者"></a>
+<p>法国财长萨班（Michel Sapin)被指调戏女记者</p>
+</div> <p>
+此后，法国两名记者在近日出版的新书《爱丽舍宫不为人知的事》(Elysée Off)中，点名指责财长萨班（Michel Sapin)调戏一女记者。书中说，去年瑞士达沃斯经济论坛期间，萨班看见一位女记者弯腰捡笔时伸手去弹了弹记者低腰裤下露出来的内裤皮筋。现年64岁的萨班虽然承认自己有不当行为，并对此表示遗憾，但否认记者所写的细节。</p>
+<p>
+2011年，曾任法国财政部长，当时任国际货币基金组织总裁的斯特劳斯-卡恩因涉嫌性侵一名酒店服务员被迫辞职。2015年6月12日，因缺乏相关证据，
+<a href="http://dw.com/zh/%E6%96%AF%E7%89%B9%E5%8A%B3%E6%96%AF%E5%8D%A1%E6%81%A9%E8%A2%AB%E5%88%A4%E6%97%A0%E7%BD%AA/a-18514093">斯特劳斯-卡恩被判无罪</a>。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IoUe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港警员“粘补地砖”迎张德江来访</a>
 </h2>
 <p>
@@ -1008,75 +1046,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1InnX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济数据四月略有回冷</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)根据国家统计局的新闻公报，4月份全国规模以上工业增加值同比实际增长6%，增速较3月份回落0.8个百分点。国家统计局认为，造成增速下滑的原因主要是外需仍然偏弱，采矿业、高耗能行业生产增速回落幅度较大。此外，由于大宗商品价格上涨刺激及季节性因素影响，今年3月的工业生产速度明显加快，因此"4月份增速回落也属于正常波动"。</p>
-<p>
-而4月份社会消费品零售总额同比增长10.1%，与第一季度相比小幅下滑0.2个百分点，但比去年同期高了0.1个百分点。1~4月份全国固定资产投资增长10.5%，增速比一季度小幅回落0.2个百分点。</p>
-<p>
-彭博通讯社此前曾综合一些经济学家的分析，预测认为4月中国工业增加值应上涨6.5%左右。花旗银行首席经济学家、研究主管廖群则对法新社表示，工业增加值增速低于预期，说明中国经济复苏的势头没有此前预计的那般强劲，"3月份的经济强势回暖，因此在4月就出现了一些调整。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19257667/17093114" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17093114_401,00.jpg" alt="Symbolbild Made in China" title="中国经济多年来一直依赖廉价产品出口，现在正亟需结构转型"></a>
-<p>中国经济多年来一直依赖廉价产品出口，现在正亟需结构转型</p>
-</div> <p>
-根据中国当局公布的官方数字，今年的第一季度经济增长率为6.7%，为7年来的同期最低值。不过，该数字符合外界的预期，不少分析人士也由此认为，中国经济有望触底反弹。</p>
-<p>
-而北京的经济政策制定者则在努力促使实现经济结构转型，推动全球第二大经济体摆脱对廉价出口、政府主导投资的依赖，转而让国内市场消费成为经济增长的主要动力。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%83%E5%A8%81%E4%BA%BA%E5%A3%AB%E5%86%8D%E7%8E%B0%E8%BA%AB-%E4%B8%AD%E5%9B%BD%E9%93%81%E5%BF%83%E5%8E%BB%E6%9D%A0%E6%9D%86/a-19244539" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"权威人士"再现身 中国铁心"去杠杆"?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国必须摆脱信贷驱动的“高杠杆”增长模式，即便面临经济增长率下滑也再所不惜。对于长期观察中国经济的分析家而言，这一结论似乎并没有太多新意。但这一论点出现在《人民日报》头版，而且是从“权威人士”的口中讲出，让事情变得又有一些不同。 (09.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E4%B8%9A%E5%A2%9E%E9%95%BF%E9%80%9F%E5%BA%A6%E6%94%BE%E6%85%A2/a-19227685" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制造业增长速度放慢</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据中国国家统计局周日公布，4月份制造业采购经理人指数为50.1%，较3月略有回落。业界人士对于中国经济的复苏仍持谨慎乐观态度。 (01.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F%E8%B6%8B%E7%BC%93-%E9%97%AE%E9%A2%98%E4%BE%9D%E6%97%A7/a-19190157" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速趋缓 问题依旧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管中国第一季度经济增幅有所降低，但一些领域却出现了令人出乎意料的快速增长。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-中国高层官员也已经多次表示，为实现产业结构转型，经济增速放缓是可以接受的。就在本周一，《人民日报》在头版刊登一"
-<a href="http://dw.com/zh/%E6%9D%83%E5%A8%81%E4%BA%BA%E5%A3%AB%E5%86%8D%E7%8E%B0%E8%BA%AB-%E4%B8%AD%E5%9B%BD%E9%93%81%E5%BF%83%E5%8E%BB%E6%9D%A0%E6%9D%86/a-19244539">权威人士</a>"的访谈，指出"投资扩张只能适度、不能过度……假如搞大力刺激，必然制造泡沫，这个教训必须汲取"。这名"权威人士"还认为，中国经济增长今后将进入一个L型的走势，而且这一阶段"不是一两年能过去的"。</p>
-<p>
-中国官方预计2016年经济增长率大约在6.5%~7%之间。而去年全年6.9%的增长率，已经创下了25年来的最低值。</p>
-<p>
-2014年下半年以来，中国经济主管部门已经多次运用降息、降准等货币政策，试图以此来提振经济。而在本周六，中国央行也再次表示，将继续实施好"稳健的货币政策"，保持灵活适度，适时预调微调。</p>
-<p>
-就在一天前，最新公布的金融数据显示，今年4月的新增人民币贷款和社会融资规模均大幅下跌。外界由此担心，中国正面临着越来越大的金融风险。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
