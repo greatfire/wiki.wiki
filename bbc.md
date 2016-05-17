@@ -21,7 +21,7 @@
 </h2>
 <p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_largest_cruise_ship" target="bbc-mirror">视频：全球最大邮轮抵达英国南安普敦港</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>主张脱离欧盟的英国独立党党魁法拉奇认为，留欧派以微弱多数胜出的话，就这个问题举行第二次公投的要求将势不可当。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_philippines_chinese_fishermen" target="bbc-mirror">菲律宾以涉嫌非法捕捞扣押25中国渔民</a>
 </h2>

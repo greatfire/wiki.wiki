@@ -352,7 +352,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IozX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案嫌犯：“我是人，不是动物！”</a>
 </h2>
@@ -500,7 +500,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iosi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">张德江抵达香港  "我要真普选"标语相迎</a>
 </h2>
