@@ -87,7 +87,7 @@
 </h2>
 <p>人权活动人士认为，这种通过电视的公开认罪往往是被迫的，并将危害被告在未来司法过程中的应有权益。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_calligraphy" target="bbc-mirror">宋代文豪曾巩《局事帖》拍卖“一字千金”</a>
 </h2>
