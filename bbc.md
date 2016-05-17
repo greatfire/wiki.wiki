@@ -69,7 +69,7 @@
 </h2>
 <p>韩国女作家韩江凭借小说《素食者》（The Vegetarian)获2016年国际布克奖( Man Booker)。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>在加拿大麦克默里堡一处被火势威胁的城镇，数百名油厂工人在火势再起之后被安排撤退。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江：想听香港各界的建议和要求</a>
 </h2>

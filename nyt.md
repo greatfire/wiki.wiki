@@ -116,7 +116,7 @@
 </h2>
 <p>委内瑞拉的经济危机给该国医疗系统带来灾难性后果：设备损坏，药品不足，断水断电已成家常便饭，新生儿死亡率急速攀升。很多人入院时很健康，最后却死在医院。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    15岁的约里扎·罗亚患有脑部肿瘤，正在路易斯·拉兹蒂医院等待手术，手术因为缺乏x光扫描设备被延迟。               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160516/c16heng/" target="nyt-mirror">蔡英文将把两岸关系带向何方？（漫画）</a>
 </h2>
