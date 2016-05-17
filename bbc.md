@@ -21,7 +21,7 @@
 </h2>
 <p>美国财政部代理国务次卿亚当·祖宾宣布解除大部分对缅甸银行制裁，但是还有部分企业继续保留在制裁名单中。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>伊拉克首都巴格达发生三起炸弹爆炸，至少造成53人死亡、100多人受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_syria_us_russia" target="bbc-mirror">世界大国举行会议 推动叙利亚和平进程</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>涉嫌参与泰国曼谷爆炸案的两名中国大陆维吾尔被告在曼谷出庭。他们指在被关押期间遭到殴打。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_korea_foreign_minister_ri" target="bbc-mirror">朝鲜任命李勇浩出任新的外务相</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>阳光、温和的菲律宾人怎么选这样一个出口不逊、气势汹汹的人当总统？“多面”杜特蒂是狂人还是贤君？掌权了会干什么？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160517_press_review_cultural_revolution" target="bbc-mirror">英媒：中共称以史为鉴 文革“沦为注脚”</a>
 </h2>
