@@ -21,7 +21,7 @@
 </h2>
 <p>涉嫌参与泰国曼谷爆炸案的两名中国大陆维吾尔被告在曼谷出庭。他们指在被关押期间遭到殴打。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_korea_foreign_minister_ri" target="bbc-mirror">朝鲜任命李勇浩出任新的外务相</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>阳光、温和的菲律宾人怎么选这样一个出口不逊、气势汹汹的人当总统？“多面”杜特蒂是狂人还是贤君？掌权了会干什么？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160517_press_review_cultural_revolution" target="bbc-mirror">英媒：中共称以史为鉴 文革“沦为注脚”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>波士顿一家医院成功为一名64岁患者施行了美国第一例阴茎移植手术。具有开创意义的这项手术可以用来帮助受伤的退伍军人、事故受伤者和癌症患者。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160517_china_icbc_london_vault" target="bbc-mirror">工行标准银行将成为第一个在伦敦拥有金库的中资银行</a>
 </h2>
