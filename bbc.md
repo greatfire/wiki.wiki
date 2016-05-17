@@ -63,13 +63,13 @@
 </h2>
 <p>刚刚夺取本赛季英超冠军的莱斯特城球队的全体球员和教练们乘坐敞篷大巴，和数以万计球迷一起欢庆成为豪门林立的英超联赛的新霸主。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_media_cultural_revolution" target="bbc-mirror">中国官媒沉默一天 深夜发文再次否定文革</a>
 </h2>
 <p>《人民日报》17日凌晨发表文章强调，文革是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_panda_china_rumor" target="bbc-mirror">台北大熊猫“病死”谣言引发网民热议</a>
 </h2>
