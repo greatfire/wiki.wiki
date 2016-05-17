@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160517_china_icbc_london_vault" target="bbc-mirror">工行标准银行将成为第一个在伦敦拥有金库的中资银行</a>
+</h2>
+<p>中国工商银行旗下的工行标准银行（ICBC  Standard Bank）宣布买入巴克莱银行在伦敦的金库。该交易预计将于今年7月完成，但具体成交额和金库所在位置未知。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160516_china_zika_beijing_clone_virus" target="bbc-mirror">寨卡病毒：北京当局称未发现主要传播媒介</a>
 </h2>
 <p>北京疾管中心说，管区内没有发现寨卡病毒的主要传播媒介--埃及伊蚊，呼吁民众无需过于紧张。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160516_cr_cultural_revolution_reflection" target="bbc-mirror">点评中国：中国人需要认真反思文革</a>
 </h2>
 <p>不反思文革，这个民族没有前途；反思文革，执政党没有希望。这种局面也从一个侧面反映了中国严酷的政治现实，那就是：中国的执政者与民族的根本利益并不一致！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160516_press_review_cultural_revolution" target="bbc-mirror">英媒：中国用沉默纪念文革开始50周年</a>
-</h2>
-<p>《卫报》周一（5月16日）报道了北京官媒对文革开始50年纪念日“不予理睬”以及文革学者对官方沉默的分析评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
