@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_edward_lin_court_spy" target="bbc-mirror">台裔美国海军军官首次出庭不认间谍罪</a>
+</h2>
+<p>被美国军方指控为“外国”担任间谍的台湾裔美国海军军官林介良在诺福克海军基地军事法庭首次出庭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_myanmar_sanctions" target="bbc-mirror">美国财政部解除大部分对缅甸金融制裁</a>
 </h2>
 <p>美国财政部代理国务次卿亚当·祖宾宣布解除大部分对缅甸银行制裁，但是还有部分企业继续保留在制裁名单中。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>这次会议由美国和俄罗斯主持，主要议程据信将集中在恢复停火以及改善人道救援物资的流动方面。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160517_coc_china_didi_taxi" target="bbc-mirror">大家谈中国：网络约车，乘客应有安全意识</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>长达84米，净重达175吨的安东诺夫225运输机5月16日到达澳大利亚，这架安东诺夫-225运输机从布拉格载货起飞，在中东和亚洲停留后抵达澳大利亚。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_bbc_foodandtravel" target="bbc-mirror">BBC节省开支关闭两大美食网站之一</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160517_fooc_philippines_election_duterte_us-trump" target="bbc-mirror">记者来鸿：菲律宾选“特朗普”当总统？</a>
 </h2>
 <p>阳光、温和的菲律宾人怎么选这样一个出口不逊、气势汹汹的人当总统？“多面”杜特蒂是狂人还是贤君？掌权了会干什么？</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160517_press_review_cultural_revolution" target="bbc-mirror">英媒：中共称以史为鉴 文革“沦为注脚”</a>
-</h2>
-<p>《卫报》周二（5月17日）关注中国官方终于打破沉默，党报《人民日报》在文革开始五十周年纪念日第二天刊登评论文章。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
