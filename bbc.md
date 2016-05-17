@@ -27,7 +27,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普表示，他愿意与朝鲜领导人金正恩举行会谈，试图阻止平壤继续开展其核计划。但是他没有披露计划详情。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_edward_lin_court_spy" target="bbc-mirror">台裔美国海军军官首次出庭不认间谍罪</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国全国人大常委会委员长张德江5月17日开始访问香港3天。香港警方戒备森严阻拦示威者。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_largest_cruise_ship" target="bbc-mirror">视频：全球最大邮轮抵达英国南安普敦港</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>罗马一个画廊将展出英国著名“涂鸦”艺术家班克斯的作品，展品全部来自各国的私人收藏，其中不少作品将是首次亮相。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_antonov_225_biggest_airplane_australia" target="bbc-mirror">视频：世界最大的飞机在澳大利亚降落</a>
 </h2>
