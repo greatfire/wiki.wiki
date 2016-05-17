@@ -57,7 +57,7 @@
 </h2>
 <p>英国广播公司（BBC）宣布关闭其两大美食网站之一，以节省开支，避免重复劳动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_court" target="bbc-mirror">曼谷爆炸案维吾尔被告出庭为自己申辩</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>李勇浩是一名职业外交官，从外务省副相的职位上提拔为外务相。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_han_kang_man_booker" target="bbc-mirror">韩国作家韩江以小说《素食者》获国际布克奖</a>
 </h2>
