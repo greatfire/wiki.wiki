@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：政党称七人“因展示标语被捕”</a>
+</h2>
+<p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：本土政党称七人“因展示标语被捕”</a>
 </h2>
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国工商银行旗下的工行标准银行（ICBC  Standard Bank）宣布买入巴克莱银行在伦敦的金库。该交易预计将于今年7月完成，但具体成交额和金库所在位置未知。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160516_china_zika_beijing_clone_virus" target="bbc-mirror">寨卡病毒：北京当局称未发现主要传播媒介</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160516_asian_budget_airline_alliance" target="bbc-mirror">八大亚洲廉价航空公司共享预订平台</a>
 </h2>
 <p>八家亚洲廉价航空公司成立里程碑式联盟，乘客首次可以在共享的预订平台上订机票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_finance_fraud_confess" target="bbc-mirror">中国一名金融诈骗嫌疑人通过电视认罪</a>
-</h2>
-<p>人权活动人士认为，这种通过电视的公开认罪往往是被迫的，并将危害被告在未来司法过程中的应有权益。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

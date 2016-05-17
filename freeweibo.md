@@ -24,7 +24,7 @@
 </h2>
 <p>一则趣闻：某地方政府联合当地官媒搞了一个政务App，给领导汇报测试时，领导发现App的推送权限竟然还要用户允许才能通过，勃然大怒，让手下「找苹果来谈谈」，「我们政府发的权威消息，苹果怎么敢搞拦截」。（via阑夕）<br><img src="http://ww2.sinaimg.cn/large/77101dc1jw1f3y64pafwij20jz0zkq6p.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976133353594403" target="freeweibo-mirror">若是虚构事实诬陷他人犯罪，是刑事案件请依法追究刑事责任，而应…</a>
 </h2>
