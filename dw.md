@@ -62,7 +62,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ip0A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国投资委内瑞拉高铁流产</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IozX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案嫌犯：“我是人，不是动物！”</a>
 </h2>
@@ -218,7 +218,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iosi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">张德江抵达香港  "我要真普选"标语相迎</a>
 </h2>
