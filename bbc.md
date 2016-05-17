@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">伊拉克首都巴格达连环爆炸导致数十人丧生</a>
+</h2>
+<p>伊拉克首都巴格达发生三起炸弹爆炸，至少造成53人死亡、100多人受伤。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_syria_us_russia" target="bbc-mirror">世界大国举行会议 推动叙利亚和平进程</a>
 </h2>
 <p>这次会议由美国和俄罗斯主持，主要议程据信将集中在恢复停火以及改善人道救援物资的流动方面。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>《卫报》周二（5月17日）关注中国官方终于打破沉默，党报《人民日报》在文革开始五十周年纪念日第二天刊登评论文章。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_eu_referendum_farage" target="bbc-mirror">“留欧派险胜将导致第二次英国欧盟公投”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_relation" target="bbc-mirror">美国众议院通过对台湾“六项保证”决议并首度诉诸文字</a>
-</h2>
-<p>美国众议院周一重申《台湾关系法》和 “六项保证”是美台关系重要基石，这是“六项保证”首度被写成书面成为国会通过的提案。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
