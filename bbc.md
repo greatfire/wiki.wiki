@@ -95,6 +95,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江：想听香港各界的建议和要求</a>
+</h2>
+<p>中国全国人大常委会委员长张德江抵港后在机场向等候的记者们表示，他要听香港各界对贯彻基本法有什么建议和要求。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：七人“因展示标语被捕”</a>
 </h2>
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天有七人涉嫌违反《道路交通规例》或妨碍公务被捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江今起“视察”香港  郊野公园现巨幅抗议</a>
 </h2>
 <p>在香港警方的严密布控下，位于九龙狮子山郊野公园的笔架山山腰周二早上挂上了一幅“LSD我要真普选”的巨幅标语。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江抵港“视察”  郊野公园现抗议标语</a>
-</h2>
-<p>中国全国人大常委会委员长张德江于周二（5月17日）中午抵达香港并展开三日访问行程。张德江抵达香港机场后发表简短讲话，此次来港主要目的是“看、听、讲”。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
