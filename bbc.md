@@ -57,7 +57,7 @@
 </h2>
 <p>刚刚夺取本赛季英超冠军的莱斯特城球队的全体球员和教练们乘坐敞篷大巴，和数以万计球迷一起欢庆成为豪门林立的英超联赛的新霸主。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_media_cultural_revolution" target="bbc-mirror">中国官媒沉默一天 深夜发文再次否定文革</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国前军情六处负责人迪尔洛夫说，要是不能有效处理移民问题的话，欧洲各国可能会爆发人民造反。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_china_yanhuang_chunqiu_articles" target="bbc-mirror">《炎黄》担心中国学者研究文革失去发言权</a>
 </h2>
