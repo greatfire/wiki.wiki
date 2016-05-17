@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersquiz/" target="nyt-mirror">“强人领袖”们的绰号，你知道多少？</a>
+</h2>
+<p>强势、坚持己见的世界领袖们往往极具个性，因其特有的政治做派和言论而闻名世界，也因此获得各种绰号和头衔。你知道毛泽东、金日成和普京的绰号叫什么吗？                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuter...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160517/c17china/" target="nyt-mirror">中国官媒打破沉默：决不允许文革错误重演</a>
 </h2>
 <p>《人民日报》周一深夜刊登评论文章，打破官媒在文革纪念日问题上的普遍沉默，重申历史决议对文革的定性，强调牢记教训；但也敦促民众将目光聚焦于未来。                Hulton Archive/Getty Images                1967年，红卫兵带着毛泽东的肖像在北京的街道上游行。                北京——就在50年前的今天，中共领导层发动了毛泽东提出的文化大革命，使中国陷入长达十年的血腥政治风暴。中共的重要报纸打破了媒体在这个纪念日问题上的普遍沉默，敦促民众接受此前对这一事件的定性，将目光聚焦于未来。“历史总是向前发展的，我们总结和吸取历史教训，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13doping/" target="nyt-mirror">内部曝光：俄罗斯体坛的兴奋剂“举国体制”</a>
 </h2>
 <p>曾任俄罗斯反兴奋剂官员的罗琴科夫回忆了索契奥运会期间他和同事忙碌调换、销毁运动员问题尿样的过程，并说他因此被普京授予勋章。俄官方矢口否认。                Tony Cenicola/The New York Times                索契冬奥会期间的时任俄罗斯反兴奋剂实验室主任说，有人用某种办法搞定了被认为可以防止调包的尿样瓶，偷偷调换了尿样。                                    Emily Berl for The New York Times                    曾经掌管反兴奋剂实验室的格里戈里·罗琴科夫说...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160513/c13rome/" target="nyt-mirror">中国警察出动，保卫同胞的“罗马假日”</a>
-</h2>
-<p>四名中国警察开始在意大利罗马和米兰巡逻。他们的使命：保护中国游客。中国是意大利的重要客源国，意大利不希望当地小偷小摸之类的犯罪行为毁了中国人的假期。                Nadia Shira Cohen for The New York Times                中国警官庞波（中）和李祥在罗马斗兽场前面和中国游客合影。                                    Nadia Shira Cohen for The New York Times                    在斗兽场前，中国游客看到庞警官很开心。           ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
