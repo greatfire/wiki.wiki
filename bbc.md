@@ -51,7 +51,7 @@
 </h2>
 <p>政坛失势的澳大利亚前总理阿博特似乎在拿乌克兰夺取本届“欧洲歌曲大赛”冠军给俄罗斯一记耳光。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>八家亚洲廉价航空公司成立里程碑式联盟，乘客首次可以在共享的预订平台上订机票。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_finance_fraud_confess" target="bbc-mirror">中国一名金融诈骗嫌疑人通过电视认罪</a>
 </h2>
