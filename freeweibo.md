@@ -108,7 +108,7 @@
 </h2>
 <p>人民日报深夜发文，对这段时间愈演愈烈的“文革”之争，给左右各一巴掌。它告诉左派，“文革”必须否定，决不允许重来；它告诉右派，“文革”只是错误，是教训，不是罪行，别企图利用否定“文革”来否定党。<br><img src="http://ww4.sinaimg.cn/large/4ce32014jw1f3y4ka1v4zj20k00pzq9f.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976050684072516" target="freeweibo-mirror">我记得徐友渔老师也这样说，如果按建国以来若干历史问题的决议定…</a>
 </h2>
