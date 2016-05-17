@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_brexit_uk_uni" target="bbc-mirror">调查：脱欧会让英国大学吸引力下降</a>
+</h2>
+<p>调查显示，如果英国退出欧盟，那么英国的大学可能会很难招收到国际学生。然而脱欧派则不这么认为。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">伊拉克首都巴格达连环爆炸导致数十人丧生</a>
 </h2>
 <p>伊拉克首都巴格达发生三起炸弹爆炸，至少造成53人死亡、100多人受伤。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>韩国女作家韩江凭借小说《素食者》（The Vegetarian)获2016年国际布克奖( Man Booker)。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>在加拿大麦克默里堡一处被火势威胁的城镇，数百名油厂工人在火势再起之后被安排撤退。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江：想听香港各界的建议和要求</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：七人“因展示标语被捕”</a>
 </h2>
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天有七人涉嫌违反《道路交通规例》或妨碍公务被捕。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：政党称七人“因展示标语被捕”</a>
-</h2>
-<p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>

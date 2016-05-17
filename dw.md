@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IpFX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体："中国的命运转折"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《新德意志报》的作者开门见山便强调，所谓的"无产阶级文化大革命"是由中华人民共和国的奠基人毛泽东发动、从1966年延续至1976年的一场"群众性政治运动"；毛泽东的声誉并未因"文革"而受影响。</p>
+<p>
+取名为"中国的命运转折"的该文指出，中国人称文革为"十年动乱"；对毛本人的历史功过，中国人的说法是，对他可做"三七开"：七分功，三分过。</p>
+<p>
+文章写道："若不做机械性评价，那么，可以说，毛泽东是'新中国的奠基人'，有魅力、有哲人的远见，但同样富于空想，像昔日的帝王一般专横，在新中国的建设上起了毁灭性的作用。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19263247/19261970" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19261970_404,00.jpg" alt="China 50. Jahrestag Kulturrevolution - Flohmarkt Büste Mao Zedong" title="文革期间，毛泽东画像无处不在"></a>
+<p>文革期间，毛泽东画像无处不在</p>
+</div>
+<p>"从日期上讲，'文革'起始于1966年5月16日，但战略家毛泽东当年年初已在做实际准备……</p>
+<p>
+"在实施文革的过程中，毛和以他为首的核心领导小组利用了人民解放军，将其作为权力政治和意识形态上的决定性力量。根据毛的基本方案，解放军应在所有社会领域建立军事化组织，国民经济实现军事化，并随着时间的推移，通过组织上和人事上的大换血，尤其夺走'旧'中共及政府机构的权力。 毛及其支持者的目标是建立一种'军营式共产主义'。从1966年6月起，他唆使成立由大中学生组成的'红卫兵'，并通过红卫兵，在消除'剥削阶级文化'的口号下，展开以古典中国文化遗产和人士为对象的史无前例的剿灭运动。从战略和战术上看，这一手法堪称中外古今一绝。……到1971年，中国日益沦入残酷的内斗。不过，这时，军队不愿再与之为伍了。作为已无法消除的对抗立场的结果，毛打倒了既定接班人-国防部长林彪。"</p>
+<p>
+文章认为，中国进入现代是在毛泽东死后两年，即文革正式结束后两年。同样属于第一代领导人的邓小平因务实主义态度而成为这一历史性转折的代表性人物："倾向改革的以邓小平为首的势力在1978年12月中旬举行的中共十一届三中全会上力主通过决议，从1979年起把'工作重点'转移到'四个现代化（工、农、国防、科技）'上，启动'改革开放'进程，-对内改革，对外开放。</p>
+<p>
+"在上世纪80年代，僵硬的计划经济，即'指令性经济'逐渐转向市场经济结构。不过，极端的社会差异、守旧和革新之间的政治矛盾急速加剧，并在1989年6月的天安门事件中呈现爆炸性结果。又是邓在1992年早春，假手对华南地区改革项目的访问铺平了在'中国特色社会主义'中建立'社会主义市场经济'的道路"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19263247/19258414" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19258414_404,00.jpg" alt="China Kulturrevolution Rotgardisten Rote Garde Wuhan" title="“威风凛凛”红卫兵"></a>
+<p>“威风凛凛”红卫兵</p>
+</div> <p>
+文章最后指出，在经历了19、20世纪的数百年的封建僵化、半殖民的帝国主义剥削和日本法西斯暴力统治后，中国今天仍继续处在转型期，但已全然不同于毛所推动的、导致灾难后果的路线："尤其是90年代以来获得的成功证实了中共的这一战略：卓有成效地在'中国特色社会主义'中把核心政治框架设定和有控市场经济发展结合起来"。</p>
+<p>
+<b>中国经济是否需要民主化？</b></p>
+<p>
+《法兰克福汇报》经济栏目上刊登一篇书评，介绍美国学者沈大伟（David Shambaugh）今年3月出版的取名为《中国的未来》（China´s Future） 的新著。沈大伟是美国乔治·华盛顿大学教授，中国政策研究项目主任，在西方汉学界有相当影响力和地位。原因之一是，相对而言，他一直"善意"、"积极"，或曰"正面看待"中国文革后几十年来的发展，与所谓的"唱衰派"谨慎保持距离。岂料，去年3月，《华尔街日报》刊登一篇他的题为"即将到来的中国崩溃"长文一篇，令人侧目，引起震惊，也迫使沈大伟多次出面否认"崩溃论"。一年后，教授出版《中国的未来》一书，再次否认曾预测中国或中共会崩溃。《法兰克福汇报》书评未参与相关争论，而将关注重点放在沈大伟此书中关于中国未来制度的新提法，即"民主有很多形式，不能一概而论"。不过，书评主要还是强调，沈大伟及其同仁在理论上所持的观点是：只有实行广泛的民主化-至少拥有独立司法、言论自由和反对派-共产党不一定要有落选的可能，中国才可能实现经济的现代化。书评写道：</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19263247/19263134" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19263134_404,00.jpg" alt="Buchcover China's Future von David Shambaugh" title="沈大伟新著《中国的未来》"></a>
+<p>沈大伟新著《中国的未来》</p>
+</div>
+<p>"在研究（中国）社会时，沈大伟认可了在民众退休和医疗保险领域取得的巨大进展，也认可了从2009年起即已启动的减少收入不公方面有缓慢的进展。但他指出城市中产阶层、权利尤其不保的数达2亿的农民工、农村人口以及康藏边陲地区住民不断增长的不满情绪。这表现在更频繁发生骚乱、表现在政府为保持国内安全的费用超过了国防预算。而国家让军事预算的增长超过经济，本已让人惊诧莫名。另一个警报信号是，60%以上留学生不再返国。社会老龄化、严重环境问题以及腐败，同样是警报信号。</p>
+<p>
+"在共产中国历史上，高压和宽松化阶段一再交替出现。中共因害怕失去权力而越来越失去改革意愿。尽管反腐斗争也不放过高官，但沈大伟认为，这不是治本药方。虽然中国的经济和军事力量增长迅速，但他对过度自信提出警告。他预期，美国、日本，还有印度及其它邻国的抵抗会不断增加。作为民主和平论的信从者，沈大伟认为，中国若不实现民主化，冲突便会增加。他的看法是否正确，有待时日验证。"</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IpFR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“欧盟欲加强发展核能” 说好的减核呢？</a>
 </h2>
 <p>
@@ -837,162 +892,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IoTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革发动50年 官媒老调重弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）" 50年前的今天文革发动"--新浪微博"头条新闻"以此为标题发了一条帖子。"1966年5月16日，中共中央政治局扩大会议通过了关于开展文化大革命的通知。文革持续十年。"全文链接的是"关于建国以来党的若干历史问题的决议"，是1981年中共十一届六中全会上通过的。</p>
-<p>
-周一，中国官方媒体对文革一片沉默。在微博上，以文革为关键字还能搜到一些帖子。列在搜索结果首页上的包括《环球时报》总编胡锡进的一条帖子："文革中，父母和奶奶已在北京多年，但因为划成'地主'成分，被抄家。那是我6岁时最惊悚的记忆：红卫兵把奶奶推倒在地，骂她'地主婆'，还打了她几巴掌，她哭。后来奶奶被迫离京，被遣送老家。父亲是她独子，只能由母亲亲属照顾她。以后我一填表就要写'地主'，小小年纪备感耻辱。文革啊，不堪回首。"香港媒体人杨锦麟发帖列出文革期间各种不同的罪名，包括：现行反革命、历史反革命、反革命破坏分子等等。杨锦麟还转贴了一篇报道，题为"我们采访了不少年轻人，发现文革真的快被忘干净了"。</p>
-<p>
-微博用户"骑着梦飞"说："有朋友在朋友圈发的议论文革的文章和评论被删除了，我很感触：文革到了不能被议论的阶段了。" "古都草民"说："谁敢说文革不会重演呢？别忘了红歌前天还在大会堂唱响呢。"</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="看电影 忆文革" data-id="19257642" data-date="20160514" data-datetime="201605141413">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249978_303,00.jpg" alt="Film Hibiscus Town" title="芙蓉鎮">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>芙蓉鎮</h2>
-<p>影片根据古华所著同名小说改编，于1986年上映，反映中国建国以来多次政治运动中小人物的悲欢离合。2009年，网易将这部影片称作“反思文化大革命伤痛的高峰力作”，并指出：“从很大程度上可以说，谢晋导演用真正艺术家的高度自省责任感拍摄完成的该片，其对文革悲剧进行人性反思和批判的力度是时至今日的中国电影中最为尖锐犀利的！”</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249804_303,00.jpg" alt="Film Lebewohl, meine Konkubine" title="霸王别姬 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>霸王别姬 </h2>
-<p>该片改编自李碧华的同名小说，由陈凯歌执导，张国荣、巩俐领衔主演。1993年，《纽约时报》就《霸王别姬》评论指出：“每一部反映文化大革命的影片，不论多客观，都在提醒伤痕累累的中国人：轰轰烈烈的政治运动是共产党领导下的一种生活方式，迄今仍没有健全的法律系统、没有基本的民主和人权来预防这些破坏性的力量再次重现。”当年，该片荣获法国戛纳电影节的金棕榈大奖，成为首部获此殊荣的中国影片，另获美国金球奖最佳外语片奖等多项国际大奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249790_303,00.jpg" alt="Film Leben!" title="活着">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>活着</h2>
-<p>读者对余华的同名长篇小说应该并不陌生。这部1994年出品、由张艺谋执导的剧情片以中国内战和新中国成立后历次政治运动为背景，讲述了由葛优和巩俐饰演的福贵一家的坎坷遭遇。在历史的大背景下，影片中的重要章节——文革尤其让人印象深刻。《活着》曾荣获第47届戛纳国际电影节评委会大奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249957_303,00.jpg" alt="Film In the Heat of the Sun" title="阳光灿烂的日子">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>阳光灿烂的日子</h2>
-<p>影片的名字和文革相关的”灰暗和压抑“恰恰相反。确实，这部1993年出品、姜文执导的影片虽然以文革为背景，但是全片除了红旗飘扬和标语遍地的镜头外，基本没有特别明显表现文革的画面。南方周末曾评价写道：”不同于其他表达创伤的电影，至少在表面上看，无论是文革那真切的疼痛瞬间抑或伤感的倾诉，这部作品均不直接去触摸；取而代之，电影声嘶力竭地渲染着另一种氛围——略带诡异，却是不可否认的光芒四射。”</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250029_303,00.jpg" alt="Film Balzac und die kleine chinesische Schneiderin" title="巴尔扎克与小裁缝">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>巴尔扎克与小裁缝</h2>
-<p>影片改编自旅法华人导演戴思杰同名畅销书，讲述了70年代知青的故事。由陈坤和刘烨饰演的一对好朋友在下乡期间得知，被称为“人民公敌”的四眼先生私藏大批禁书，包括雨果和巴尔扎克等人的名作。后来两人不约而同地爱上了周讯饰演的小裁缝。三人对巴尔扎克的作品都非常着迷。因为该片的投资方为法方，所以2002年代表法国片入选了金球奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250013_303,00.jpg" alt="Film Everlasting Regret" title="长恨歌">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>长恨歌</h2>
-<p>2005年，由关锦鹏执导、郑秀文和吴彦祖主演的《长恨歌》入围威尼斯影展，但在参赛前，据网易和搜狐等中国媒体报道，该片因内容涉及文革，内地电影部门对此相当紧张，要求导演关锦鹏就个别敏感剧情作出删剪，否则影片不准远赴威尼斯参展。“人民网”随后则称：涉及“文革”敏感剧情的《长恨歌》已经通过电影局审查，并未像传言般遭到删减。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249447_303,00.jpg" alt="Film Der Baum der Helden" title="山楂树之恋">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>山楂树之恋</h2>
-<p>由张艺谋执导的这部文艺影片根据同名小说改编，讲述了文革时期纯真而受压抑的爱情。影片于2010年9月在中国大陆上映，取得1.6亿票房，打破当时大陆文艺片票房纪录。《山楂树之恋》曾获得中国电影华表奖优秀故事片将，并入围2011年柏林电影节的新世代单元（Generation）。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250011_303,00.jpg" alt="Film Coming Home 'Gu Lai" title="归来">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>归来</h2>
-<p>这又是一部张艺谋执导的涉及文革题材的影片，改编自严歌苓的小说《陆犯焉识》。”凤凰网”2014年在解析这部影片的文章《失忆，文革最大的后遗症》中指出：“那一些张艺谋的同龄人，那些文革的亲历者，想必会在这部电影里看到自己，顺便也看一看那个不易觉察的张艺谋。他们会看到在这场史无前例的浩劫中，幸存下来的女人，其实都是严格意义上的寡妇。”</p>
-<p class="author">
-作者: 安静
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>在"自由微博"上列出的被屏蔽的帖子中，"徐昕"说："当下中国，必须警惕文革重来。""复旦孙沛东"说："2016年5月16日，巨大的缄默。"</p>
-<p>
-香港《明报》发表题为"文革50年，中共左右为难"的社论，认为"拒绝深度反思，更遑论清算，令文革大浩劫留下的历史伤痕，半个世纪也未能抚平"，"左右之争，此起彼伏"。</p>
-<p>
-有关文革中暴力事件的讨论总体受到压制。美联社评述说，在日益资本化的社会中，如今，年轻的中国人集中精力在自己的利益上。教科书对这一历史篇章仅有最简化的记述。不过，也有一些当年的"红卫兵"如今站出来为自己的行为道歉。</p>
-<p>
-德新社说，中国当代史的最黑暗篇章之一至今仍是禁忌话题。3600万人受到直接的政治迫害。据估计，文革导致150万-180万人死亡。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IoTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革发动50年 中国官媒沉默</a>
 </h2>
 <p>
 <p>
