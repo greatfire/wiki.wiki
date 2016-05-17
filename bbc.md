@@ -105,7 +105,7 @@
 </h2>
 <p>中国国家领导人张德江来港视察，其重点是出席“一带一路”论坛和了解创新科技及房屋政策落实情况，还将与部份泛民议员会面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_canada_wildfire_evacuation" target="bbc-mirror">加拿大林火再起：油厂工人撤离麦克默里堡</a>
 </h2>
