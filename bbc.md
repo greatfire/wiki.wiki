@@ -51,7 +51,7 @@
 </h2>
 <p>政坛失势的澳大利亚前总理阿博特似乎在拿乌克兰夺取本届“欧洲歌曲大赛”冠军给俄罗斯一记耳光。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
 </h2>
