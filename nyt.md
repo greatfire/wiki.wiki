@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160517/c17china/" target="nyt-mirror">中国官媒打破沉默：决不允许文革错误重演</a>
+</h2>
+<p>《人民日报》周一深夜刊登评论文章，打破官媒在文革纪念日问题上的普遍沉默，重申历史决议对文革的定性，强调牢记教训；但也敦促民众将目光聚焦于未来。                Hulton Archive/Getty Images                1967年，红卫兵带着毛泽东的肖像在北京的街道上游行。                北京——就在50年前的今天，中共领导层发动了毛泽东提出的文化大革命，使中国陷入长达十年的血腥政治风暴。中共的重要报纸打破了媒体在这个纪念日问题上的普遍沉默，敦促民众接受此前对这一事件的定性，将目光聚焦于未来。“历史总是向前发展的，我们总结和吸取历史教训，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160516/t16trumpwomen1/" target="nyt-mirror">特朗普和女人们（一）：泳池派对与选美大赛</a>
 </h2>
 <p>数十名过去40年和特朗普打过交道的女性回忆了他对待女性的方式：喜欢挑逗，无休止地评论女性外表，直接亲吻她们的嘴唇……尽管特朗普说他对女性抱有“极大的尊重”。                Darren Decker/Miss Universe Organization, via Agence France-Presse                唐纳德·J·特朗普和2013年的美国小姐选手们。当时他是选美大赛的主办方。                初次见到罗万妮·布鲁尔·莱恩(Rowanne Brewer Lane)，唐纳德·特朗普(Donald Trump)就让她换掉身上的衣服。“唐纳...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160513/c13rome/" target="nyt-mirror">中国警察出动，保卫同胞的“罗马假日”</a>
 </h2>
 <p>四名中国警察开始在意大利罗马和米兰巡逻。他们的使命：保护中国游客。中国是意大利的重要客源国，意大利不希望当地小偷小摸之类的犯罪行为毁了中国人的假期。                Nadia Shira Cohen for The New York Times                中国警官庞波（中）和李祥在罗马斗兽场前面和中国游客合影。                                    Nadia Shira Cohen for The New York Times                    在斗兽场前，中国游客看到庞警官很开心。           ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160513/cc13cultrev/" target="nyt-mirror">“新文革”使中国人不安</a>
-</h2>
-<p>80年代，中共一边否定文革，一边维护毛的权威，对文革不彻底的反思给“极左”思潮的抬头埋下伏笔。习近平时代，一些文革元素已经复活。                Sheng Li/Reuters                在中国山东省的一个集市上，一个书摊展示着中国国家主席习近平和毛泽东的画像。                1966年5月16日，正在北京召开的中共中央政治局扩大会议通过了由毛泽东主持起草的《中国共产党中央委员会通知》，后称“五·一六通知”。此通知被认为是指导“文化大革命”的纲领性文件，是文革正式发动的标志。“五·一六”，也因此被看作是文革的起点。时光流逝，半个世纪很快过去，...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
