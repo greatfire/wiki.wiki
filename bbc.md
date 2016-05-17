@@ -63,7 +63,7 @@
 </h2>
 <p>在加拿大麦克默里堡一处被火势威胁的城镇，数百名油厂工人在火势再起之后被安排撤退。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：七人“因展示标语被捕”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国众议院周一重申《台湾关系法》和 “六项保证”是美台关系重要基石，这是“六项保证”首度被写成书面成为国会通过的提案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江今起“视察”香港  郊野公园现巨幅抗议</a>
 </h2>
