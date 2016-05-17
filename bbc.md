@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
+</h2>
+<p>泰国当局说，过多的游客让该国的达差岛的自然资源和环境不堪重负，因此将对游客关闭该岛。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160517_press_review_cultural_revolution" target="bbc-mirror">英媒：中共称以史为鉴 文革“沦为注脚”</a>
 </h2>
 <p>《卫报》周二（5月17日）关注中国官方终于打破沉默，党报《人民日报》在文革开始五十周年纪念日第二天刊登评论文章。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>波士顿一家医院成功为一名64岁患者施行了美国第一例阴茎移植手术。具有开创意义的这项手术可以用来帮助受伤的退伍军人、事故受伤者和癌症患者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160517_china_icbc_london_vault" target="bbc-mirror">工行标准银行将成为第一个在伦敦拥有金库的中资银行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
 </h2>
 <p>英国前军情六处负责人迪尔洛夫说，要是不能有效处理移民问题的话，欧洲各国可能会爆发人民造反。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_china_yanhuang_chunqiu_articles" target="bbc-mirror">《炎黄》担心中国学者研究文革失去发言权</a>
-</h2>
-<p>毛泽东发动文革50周年之际，《炎黄春秋》发表文章，担心中国年轻一代学者正在失去文革研究领域的发言权，落后于海外的研究同行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
