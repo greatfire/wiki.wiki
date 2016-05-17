@@ -21,7 +21,7 @@
 </h2>
 <p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_hk_zhang_visit" target="bbc-mirror">视频：张德江访问香港首日片段</a>
 </h2>
