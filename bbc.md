@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯在即 法国将设禁飞区严控无人机</a>
+</h2>
+<p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯：法国将设禁飞区并严控无人机</a>
 </h2>
 <p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_eu_referendum_farage" target="bbc-mirror">“留欧派险胜将导致第二次英国欧盟公投”</a>
 </h2>
 <p>主张脱离欧盟的英国独立党党魁法拉奇认为，留欧派以微弱多数胜出的话，就这个问题举行第二次公投的要求将势不可当。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_philippines_chinese_fishermen" target="bbc-mirror">菲律宾以涉嫌非法捕捞扣押25中国渔民</a>
-</h2>
-<p>菲律宾以涉嫌非法捕捞为由扣押两艘中国渔船及船上25名中国渔民，此事或加剧两国亦已紧张的关系。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
