@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IpTV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京奥运药检复查 31名运动员不合格</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际奥林匹克委员会（IOC）在周二（5月17日）下午公布的结果中暂未透露，尿检结果涉及的具体运动员姓名和国家。</p>
+<p>
+此次共有2008北京奥运会运动员的454个尿样被复检。另外，国际奥委会很快还会对2012年伦敦奥运会的250名运动员的尿样进行复查。结果将在不久后公布。</p>
+<p>
+国际奥委会在发表的一份声明中表示，"在今天举行的会议上，一致同意对涉及运动员展开相关程序，涉及人员和国家将很快接收到通知。"</p>
+<p>
+声明还称，"一切违反反兴奋剂条例的运动员都将被禁足2016里约奥运会的赛场。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19264113/18849167" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849167_401,00.jpg" alt="Weltverband IAAF Leichtathletik Doping Skandal Russland" title="俄罗斯反兴奋剂实验室被指“存在问题”"></a>
+<p>俄罗斯反兴奋剂实验室被指“存在问题”</p>
+</div> <p>
+<b>IOC再出重拳</b></p>
+<p>
+目前国际奥委会把注意力集中在将于今年8月5日出征里约奥运会的选手身上，将对运动员进行重新测试。国际奥委会表示，"重新测试中将使用最新的测试技术。"</p>
+<p>
+与此同时，国际奥委会主席托马斯·巴赫（Thomas Bach）敦促世界反兴奋剂调查机构（WADA)，对俄罗斯官方系统性地组织运动员服用兴奋剂进行调查。俄罗斯奥委会对此表示，愿与世界反兴奋剂机构和国际奥委会展开充分合作。</p>
+<p>
+托马斯·巴赫还表示，"对北京和伦敦奥运会运动员的尿样复查，以及对索契反兴奋剂实验室指控后采取的一切措施都是为保护运动员有一个洁净的体育竞技空间的又一步骤。无论是哪个国家的运动员。"</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IpFX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体："中国的命运转折"</a>
 </h2>
 <p>
@@ -352,7 +384,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IozX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案嫌犯：“我是人，不是动物！”</a>
 </h2>
@@ -500,7 +532,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iosi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">张德江抵达香港  "我要真普选"标语相迎</a>
 </h2>
@@ -887,162 +919,6 @@ rechts
 香港民阵称，尽管警方设立了禁止示威的地区，活跃人士将主动靠近会议中心。据报道，香港特区政府周三将设晚宴欢迎张德江。公民党、人民力量、工党及新民主同盟都以限制多为由，表示不会出席。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IoTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革发动50年 官媒老调重弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）" 50年前的今天文革发动"--新浪微博"头条新闻"以此为标题发了一条帖子。"1966年5月16日，中共中央政治局扩大会议通过了关于开展文化大革命的通知。文革持续十年。"全文链接的是"关于建国以来党的若干历史问题的决议"，是1981年中共十一届六中全会上通过的。</p>
-<p>
-周一，中国官方媒体对文革一片沉默。在微博上，以文革为关键字还能搜到一些帖子。列在搜索结果首页上的包括《环球时报》总编胡锡进的一条帖子："文革中，父母和奶奶已在北京多年，但因为划成'地主'成分，被抄家。那是我6岁时最惊悚的记忆：红卫兵把奶奶推倒在地，骂她'地主婆'，还打了她几巴掌，她哭。后来奶奶被迫离京，被遣送老家。父亲是她独子，只能由母亲亲属照顾她。以后我一填表就要写'地主'，小小年纪备感耻辱。文革啊，不堪回首。"香港媒体人杨锦麟发帖列出文革期间各种不同的罪名，包括：现行反革命、历史反革命、反革命破坏分子等等。杨锦麟还转贴了一篇报道，题为"我们采访了不少年轻人，发现文革真的快被忘干净了"。</p>
-<p>
-微博用户"骑着梦飞"说："有朋友在朋友圈发的议论文革的文章和评论被删除了，我很感触：文革到了不能被议论的阶段了。" "古都草民"说："谁敢说文革不会重演呢？别忘了红歌前天还在大会堂唱响呢。"</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="看电影 忆文革" data-id="19257642" data-date="20160514" data-datetime="201605141413">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249978_303,00.jpg" alt="Film Hibiscus Town" title="芙蓉鎮">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>芙蓉鎮</h2>
-<p>影片根据古华所著同名小说改编，于1986年上映，反映中国建国以来多次政治运动中小人物的悲欢离合。2009年，网易将这部影片称作“反思文化大革命伤痛的高峰力作”，并指出：“从很大程度上可以说，谢晋导演用真正艺术家的高度自省责任感拍摄完成的该片，其对文革悲剧进行人性反思和批判的力度是时至今日的中国电影中最为尖锐犀利的！”</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249804_303,00.jpg" alt="Film Lebewohl, meine Konkubine" title="霸王别姬 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>霸王别姬 </h2>
-<p>该片改编自李碧华的同名小说，由陈凯歌执导，张国荣、巩俐领衔主演。1993年，《纽约时报》就《霸王别姬》评论指出：“每一部反映文化大革命的影片，不论多客观，都在提醒伤痕累累的中国人：轰轰烈烈的政治运动是共产党领导下的一种生活方式，迄今仍没有健全的法律系统、没有基本的民主和人权来预防这些破坏性的力量再次重现。”当年，该片荣获法国戛纳电影节的金棕榈大奖，成为首部获此殊荣的中国影片，另获美国金球奖最佳外语片奖等多项国际大奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249790_303,00.jpg" alt="Film Leben!" title="活着">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>活着</h2>
-<p>读者对余华的同名长篇小说应该并不陌生。这部1994年出品、由张艺谋执导的剧情片以中国内战和新中国成立后历次政治运动为背景，讲述了由葛优和巩俐饰演的福贵一家的坎坷遭遇。在历史的大背景下，影片中的重要章节——文革尤其让人印象深刻。《活着》曾荣获第47届戛纳国际电影节评委会大奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249957_303,00.jpg" alt="Film In the Heat of the Sun" title="阳光灿烂的日子">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>阳光灿烂的日子</h2>
-<p>影片的名字和文革相关的”灰暗和压抑“恰恰相反。确实，这部1993年出品、姜文执导的影片虽然以文革为背景，但是全片除了红旗飘扬和标语遍地的镜头外，基本没有特别明显表现文革的画面。南方周末曾评价写道：”不同于其他表达创伤的电影，至少在表面上看，无论是文革那真切的疼痛瞬间抑或伤感的倾诉，这部作品均不直接去触摸；取而代之，电影声嘶力竭地渲染着另一种氛围——略带诡异，却是不可否认的光芒四射。”</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250029_303,00.jpg" alt="Film Balzac und die kleine chinesische Schneiderin" title="巴尔扎克与小裁缝">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>巴尔扎克与小裁缝</h2>
-<p>影片改编自旅法华人导演戴思杰同名畅销书，讲述了70年代知青的故事。由陈坤和刘烨饰演的一对好朋友在下乡期间得知，被称为“人民公敌”的四眼先生私藏大批禁书，包括雨果和巴尔扎克等人的名作。后来两人不约而同地爱上了周讯饰演的小裁缝。三人对巴尔扎克的作品都非常着迷。因为该片的投资方为法方，所以2002年代表法国片入选了金球奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250013_303,00.jpg" alt="Film Everlasting Regret" title="长恨歌">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>长恨歌</h2>
-<p>2005年，由关锦鹏执导、郑秀文和吴彦祖主演的《长恨歌》入围威尼斯影展，但在参赛前，据网易和搜狐等中国媒体报道，该片因内容涉及文革，内地电影部门对此相当紧张，要求导演关锦鹏就个别敏感剧情作出删剪，否则影片不准远赴威尼斯参展。“人民网”随后则称：涉及“文革”敏感剧情的《长恨歌》已经通过电影局审查，并未像传言般遭到删减。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249447_303,00.jpg" alt="Film Der Baum der Helden" title="山楂树之恋">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>山楂树之恋</h2>
-<p>由张艺谋执导的这部文艺影片根据同名小说改编，讲述了文革时期纯真而受压抑的爱情。影片于2010年9月在中国大陆上映，取得1.6亿票房，打破当时大陆文艺片票房纪录。《山楂树之恋》曾获得中国电影华表奖优秀故事片将，并入围2011年柏林电影节的新世代单元（Generation）。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250011_303,00.jpg" alt="Film Coming Home 'Gu Lai" title="归来">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>归来</h2>
-<p>这又是一部张艺谋执导的涉及文革题材的影片，改编自严歌苓的小说《陆犯焉识》。”凤凰网”2014年在解析这部影片的文章《失忆，文革最大的后遗症》中指出：“那一些张艺谋的同龄人，那些文革的亲历者，想必会在这部电影里看到自己，顺便也看一看那个不易觉察的张艺谋。他们会看到在这场史无前例的浩劫中，幸存下来的女人，其实都是严格意义上的寡妇。”</p>
-<p class="author">
-作者: 安静
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>在"自由微博"上列出的被屏蔽的帖子中，"徐昕"说："当下中国，必须警惕文革重来。""复旦孙沛东"说："2016年5月16日，巨大的缄默。"</p>
-<p>
-香港《明报》发表题为"文革50年，中共左右为难"的社论，认为"拒绝深度反思，更遑论清算，令文革大浩劫留下的历史伤痕，半个世纪也未能抚平"，"左右之争，此起彼伏"。</p>
-<p>
-有关文革中暴力事件的讨论总体受到压制。美联社评述说，在日益资本化的社会中，如今，年轻的中国人集中精力在自己的利益上。教科书对这一历史篇章仅有最简化的记述。不过，也有一些当年的"红卫兵"如今站出来为自己的行为道歉。</p>
-<p>
-德新社说，中国当代史的最黑暗篇章之一至今仍是禁忌话题。3600万人受到直接的政治迫害。据估计，文革导致150万-180万人死亡。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
