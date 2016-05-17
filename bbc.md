@@ -51,7 +51,7 @@
 </h2>
 <p>北京疾管中心说，管区内没有发现寨卡病毒的主要传播媒介--埃及伊蚊，呼吁民众无需过于紧张。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_archives" target="bbc-mirror">文革50周年: 海外团体筹建文献馆纪念历史</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国的环球网就报道中国赠送台北动物园的大熊猫“病死”的消息致歉，但是此一消息已经引发网民热烈讨论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_world_abbott_eurovision_russia" target="bbc-mirror">澳前总理阿博特拿“欧洲歌赛”揶揄俄罗斯</a>
 </h2>
 <p>政坛失势的澳大利亚前总理阿博特似乎在拿乌克兰夺取本届“欧洲歌曲大赛”冠军给俄罗斯一记耳光。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
 </h2>
