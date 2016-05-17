@@ -1234,7 +1234,7 @@ Wemheuer：毛泽东是想天翻地覆地改变世界，但最终，革命的结
 
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Inmt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革取名——那个时代的荒唐与无奈</a>
 </h2>
