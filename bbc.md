@@ -69,7 +69,7 @@
 </h2>
 <p>北京疾管中心说，管区内没有发现寨卡病毒的主要传播媒介--埃及伊蚊，呼吁民众无需过于紧张。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_archives" target="bbc-mirror">文革50周年: 海外团体筹建文献馆纪念历史</a>
 </h2>
