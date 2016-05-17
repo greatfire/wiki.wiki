@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
+</h2>
+<p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_largest_cruise_ship" target="bbc-mirror">视频：全球最大邮轮抵达英国南安普敦港</a>
 </h2>
 <p>全球最大邮轮“海洋和谐号”抵达英国南安普敦港。“海洋和谐号”邮轮22日将从南安普敦开始首航前往巴塞罗那。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>菲律宾以涉嫌非法捕捞为由扣押两艘中国渔船及船上25名中国渔民，此事或加剧两国亦已紧张的关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160517_hkreview_zhangdejiang_visit_hkeconomy" target="bbc-mirror">香港观察：香港要抓住新的经济增长点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江：想听香港各界的建议和要求</a>
 </h2>
 <p>中国全国人大常委会委员长张德江抵港后在机场向等候的记者们表示，他要听香港各界对贯彻基本法有什么建议和要求。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：七人“因展示标语被捕”</a>
-</h2>
-<p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天有七人涉嫌违反《道路交通规例》或妨碍公务被捕。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
