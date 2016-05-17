@@ -57,7 +57,7 @@
 </h2>
 <p>全球最大邮轮“海洋和谐号”抵达英国南安普敦港。“海洋和谐号”邮轮22日将从南安普敦开始首航前往巴塞罗那。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_brexit_uk_uni" target="bbc-mirror">调查：脱欧会让英国大学吸引力下降</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>韩国女作家韩江凭借小说《素食者》（The Vegetarian)获2016年国际布克奖( Man Booker)。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
 </h2>
