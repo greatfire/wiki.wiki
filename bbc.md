@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：本土政党称七人“因展示标语被捕”</a>
+</h2>
+<p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港 ：社民连称七人“因展示标语被捕”</a>
 </h2>
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_finance_fraud_confess" target="bbc-mirror">中国一名金融诈骗嫌疑人通过电视认罪</a>
 </h2>
 <p>人权活动人士认为，这种通过电视的公开认罪往往是被迫的，并将危害被告在未来司法过程中的应有权益。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_calligraphy" target="bbc-mirror">宋代文豪曾巩《局事帖》拍卖“一字千金”</a>
-</h2>
-<p>有近千年历史的唐宋八大家之一曾巩的孤本墨迹《局事帖》周日（5月15日）在北京拍卖，以1.8亿元人民币落槌，加佣金成交价为2.07亿元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
