@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160517_coc_china_didi_taxi" target="bbc-mirror">大家谈中国：网络约车，乘客应有安全意识</a>
+</h2>
+<p>网络约车不是洪水猛兽，网络约车出现一些问题，说明制度需完善，监管要跟进，只要监管到位，相信网络约车会为公众提供更好的服务！</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_antonov_225_biggest_airplane_australia" target="bbc-mirror">视频：世界最大的飞机在澳大利亚降落</a>
 </h2>
 <p>长达84米，净重达175吨的安东诺夫225运输机5月16日到达澳大利亚，这架安东诺夫-225运输机从布拉格载货起飞，在中东和亚洲停留后抵达澳大利亚。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>涉嫌参与泰国曼谷爆炸案的两名中国大陆维吾尔被告在曼谷出庭。他们指在被关押期间遭到殴打。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_korea_foreign_minister_ri" target="bbc-mirror">朝鲜任命李勇浩出任新的外务相</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>阳光、温和的菲律宾人怎么选这样一个出口不逊、气势汹汹的人当总统？“多面”杜特蒂是狂人还是贤君？掌权了会干什么？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160517_press_review_cultural_revolution" target="bbc-mirror">英媒：中共称以史为鉴 文革“沦为注脚”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国全国人大常委会委员长张德江于周二（5月17日）中午抵达香港并展开三日访问行程。张德江抵达香港机场后发表简短讲话，此次来港主要目的是“看、听、讲”。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160517_us_penis_transplant" target="bbc-mirror">波士顿医院成功进行美国第一例阴茎移植手术</a>
-</h2>
-<p>波士顿一家医院成功为一名64岁患者施行了美国第一例阴茎移植手术。具有开创意义的这项手术可以用来帮助受伤的退伍军人、事故受伤者和癌症患者。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
