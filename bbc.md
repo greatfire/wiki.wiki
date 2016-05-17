@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港 ：社民连称七人“因展示标语被捕”</a>
+</h2>
+<p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_relation" target="bbc-mirror">美国众议院通过对台湾“六项保证”决议并首度诉诸文字</a>
 </h2>
 <p>美国众议院周一重申《台湾关系法》和 “六项保证”是美台关系重要基石，这是“六项保证”首度被写成书面成为国会通过的提案。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>波士顿一家医院成功为一名64岁患者施行了美国第一例阴茎移植手术。具有开创意义的这项手术可以用来帮助受伤的退伍军人、事故受伤者和癌症患者。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160517_china_icbc_london_vault" target="bbc-mirror">工行标准银行将成为第一个在伦敦拥有金库的中资银行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_global_warming_flooding" target="bbc-mirror">慈善机构就全球气候变化威胁发出新警告</a>
 </h2>
 <p>在“基督教援助”列出的一份受威胁最严重城市的名单上，前8名是亚洲城市，随后是美国城市迈阿密。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_un_migrants" target="bbc-mirror">联合国：将移民拒之门外不会奏效</a>
-</h2>
-<p>联合国难民事务高级专员菲利普·格兰迪表示，移民危机现已成为全球性现象，而简单地阻挡移民“不会奏效”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
