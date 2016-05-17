@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江今起“视察”香港  郊野公园现巨幅抗议</a>
+</h2>
+<p>在香港警方的严密布控下，位于九龙狮子山郊野公园的笔架山山腰周二早上挂上了一幅“LSD我要真普选”的巨幅标语。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160517_us_penis_transplant" target="bbc-mirror">波士顿医院成功进行美国第一例阴茎移植手术</a>
 </h2>
 <p>波士顿一家医院成功为一名64岁患者施行了美国第一例阴茎移植手术。具有开创意义的这项手术可以用来帮助受伤的退伍军人、事故受伤者和癌症患者。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>政坛失势的澳大利亚前总理阿博特似乎在拿乌克兰夺取本届“欧洲歌曲大赛”冠军给俄罗斯一记耳光。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_uk_eu_migrant_dearlove" target="bbc-mirror">英国前情报首长称移民问题恐引发“造反”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_fraud_suspects" target="bbc-mirror">大马电信诈骗案台籍嫌犯将在大陆受审</a>
 </h2>
 <p>中国表示，因涉嫌电信诈骗从马来西亚被引渡至大陆的32名台湾籍嫌犯已认罪，并将在大陆受审。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160516_fooc_malaysia_ethnic_harmony" target="bbc-mirror">记者来鸿：大马和谐街上看和谐</a>
-</h2>
-<p>历史名城马六甲，华人、印裔和马来人长期和谐相处。这样的天下太平是否面临破碎的危险？是否该归咎于政客挑拨离间？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
