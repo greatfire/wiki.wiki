@@ -27,7 +27,7 @@
 </h2>
 <p>李勇浩是一名职业外交官，从外务省副相的职位上提拔为外务相。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
 </h2>
