@@ -54,7 +54,7 @@
 </h2>
 <p>//@严锋:太惨<br><br>RE: 为什么人民日报环球时报的文革评论被刷屏，为什么这么多中国人对文革如此执念?读了这个真实故事就会明白：终于找到了这张纸片，他大哭起来，为了多年来拾纸救夫的乡下发妻，为了糊里糊涂被烧死的儿子⋯⋯http://t.cn/RqW08YI</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976072426911490" target="freeweibo-mirror">列宁和斯大林哪个更残酷些？当然是列宁，他曾当面批评斯大林的软…</a>
 </h2>
@@ -84,7 +84,7 @@
 </h2>
 <p>这届人民不行//@Black_黑数码:这届人民不行//@霜叶不活跃: 这届人民不行//@tiry: //@死废鹅-星屑://@RX-78-8://@J-cupEvil: //@能靠点儿谱吗: 的确是这届人民不行//@HA_HoshinoArika:这届人民不行<br><br>RE: 2014年，汪龙起诉了中国联通，因为它没有提供完整的互联网服务（上不去 Google）。这个案子，最后的结局，居然是如此这般魔幻现实主义。本文已经获得原作者授权转载。<br><img src="http://ww1.sinaimg.cn/large/006r4rWYgw1f3xn6gyt0cj30ku112whe.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976054496874043" target="freeweibo-mirror">如果连这些问题都不准提出来，不去搞清楚，都要被删帖，那还谈何…</a>
 </h2>
