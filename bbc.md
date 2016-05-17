@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_myanmar_sanctions" target="bbc-mirror">美国财政部解除大部分对缅甸金融制裁</a>
+</h2>
+<p>美国财政部代理国务次卿亚当·祖宾宣布解除大部分对缅甸银行制裁，但是还有部分企业继续保留在制裁名单中。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
 </h2>
 <p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国全国人大常委会委员长张德江5月17日开始访问香港3天。香港警方戒备森严阻拦示威者。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_largest_cruise_ship" target="bbc-mirror">视频：全球最大邮轮抵达英国南安普敦港</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>罗马一个画廊将展出英国著名“涂鸦”艺术家班克斯的作品，展品全部来自各国的私人收藏，其中不少作品将是首次亮相。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_antonov_225_biggest_airplane_australia" target="bbc-mirror">视频：世界最大的飞机在澳大利亚降落</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>《卫报》周二（5月17日）关注中国官方终于打破沉默，党报《人民日报》在文革开始五十周年纪念日第二天刊登评论文章。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_eu_referendum_farage" target="bbc-mirror">“留欧派险胜将导致第二次英国欧盟公投”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国国家领导人张德江来港视察，其重点是出席“一带一路”论坛和了解创新科技及房屋政策落实情况，还将与部份泛民议员会面。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_canada_wildfire_evacuation" target="bbc-mirror">加拿大林火再起：油厂工人撤离麦克默里堡</a>
-</h2>
-<p>在加拿大麦克默里堡一处被火势威胁的城镇，数百名油厂工人在火势再起之后被安排撤退。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
