@@ -99,7 +99,7 @@
 </h2>
 <p>韩国女作家韩江凭借小说《素食者》（The Vegetarian)获2016年国际布克奖( Man Booker)。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
 </h2>
