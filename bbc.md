@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_canada_wildfire_evacuation" target="bbc-mirror">加拿大林火再起：油厂工人撤离麦克默里堡</a>
+</h2>
+<p>在加拿大麦克默里堡一处被火势威胁的城镇，数百名油厂工人在火势再起之后被安排撤退。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港 ：社民连称七人“因展示标语被捕”</a>
 </h2>
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_relation" target="bbc-mirror">美国众议院通过对台湾“六项保证”决议并首度诉诸文字</a>
 </h2>
@@ -33,13 +39,13 @@
 </h2>
 <p>在香港警方的严密布控下，位于九龙狮子山郊野公园的笔架山山腰周二早上挂上了一幅“LSD我要真普选”的巨幅标语。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江抵港“视察”  郊野公园现抗议标语</a>
 </h2>
 <p>中国全国人大常委会委员长张德江于周二（5月17日）中午抵达香港并展开三日访问行程。张德江抵达香港机场后发表简短讲话，此次来港主要目的是“看、听、讲”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160517_us_penis_transplant" target="bbc-mirror">波士顿医院成功进行美国第一例阴茎移植手术</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_calligraphy" target="bbc-mirror">宋代文豪曾巩《局事帖》拍卖“一字千金”</a>
 </h2>
 <p>有近千年历史的唐宋八大家之一曾巩的孤本墨迹《局事帖》周日（5月15日）在北京拍卖，以1.8亿元人民币落槌，加佣金成交价为2.07亿元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_global_warming_flooding" target="bbc-mirror">慈善机构就全球气候变化威胁发出新警告</a>
-</h2>
-<p>在“基督教援助”列出的一份受威胁最严重城市的名单上，前8名是亚洲城市，随后是美国城市迈阿密。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
