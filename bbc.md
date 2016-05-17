@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯：法国将设禁飞区并严控无人机</a>
+</h2>
+<p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
 </h2>
 <p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_philippines_chinese_fishermen" target="bbc-mirror">菲律宾以涉嫌非法捕捞扣押25中国渔民</a>
 </h2>
 <p>菲律宾以涉嫌非法捕捞为由扣押两艘中国渔船及船上25名中国渔民，此事或加剧两国亦已紧张的关系。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160517_hkreview_zhangdejiang_visit_hkeconomy" target="bbc-mirror">香港观察：香港要抓住新的经济增长点</a>
-</h2>
-<p>中国国家领导人张德江来港视察，其重点是出席“一带一路”论坛和了解创新科技及房屋政策落实情况，还将与部份泛民议员会面。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
