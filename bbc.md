@@ -21,7 +21,7 @@
 </h2>
 <p>长达84米，净重达175吨的安东诺夫225运输机5月16日到达澳大利亚，这架安东诺夫-225运输机从布拉格载货起飞，在中东和亚洲停留后抵达澳大利亚。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_bbc_foodandtravel" target="bbc-mirror">BBC节省开支关闭两大美食网站之一</a>
 </h2>
