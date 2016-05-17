@@ -51,7 +51,7 @@
 </h2>
 <p>这次会议由美国和俄罗斯主持，主要议程据信将集中在恢复停火以及改善人道救援物资的流动方面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160517_coc_china_didi_taxi" target="bbc-mirror">大家谈中国：网络约车，乘客应有安全意识</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>长达84米，净重达175吨的安东诺夫225运输机5月16日到达澳大利亚，这架安东诺夫-225运输机从布拉格载货起飞，在中东和亚洲停留后抵达澳大利亚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_bbc_foodandtravel" target="bbc-mirror">BBC节省开支关闭两大美食网站之一</a>
 </h2>
