@@ -39,7 +39,7 @@
 </h2>
 <p>调查显示，如果英国退出欧盟，那么英国的大学可能会很难招收到国际学生。然而脱欧派则不这么认为。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">伊拉克首都巴格达连环爆炸导致数十人丧生</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国国家领导人张德江来港视察，其重点是出席“一带一路”论坛和了解创新科技及房屋政策落实情况，还将与部份泛民议员会面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_canada_wildfire_evacuation" target="bbc-mirror">加拿大林火再起：油厂工人撤离麦克默里堡</a>
 </h2>
