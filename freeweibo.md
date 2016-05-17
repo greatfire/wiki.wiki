@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM 党外人士真是一针见血啊</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976262945255175" target="freeweibo-mirror">五味杂陈</a>
 </h2>
