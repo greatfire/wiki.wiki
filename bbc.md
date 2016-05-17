@@ -39,7 +39,7 @@
 </h2>
 <p>网络约车不是洪水猛兽，网络约车出现一些问题，说明制度需完善，监管要跟进，只要监管到位，相信网络约车会为公众提供更好的服务！</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_banksy_display_rome" target="bbc-mirror">英&quot;涂鸦艺术家”班克斯作品将赴意展出</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>泰国当局说，过多的游客让该国的达差岛的自然资源和环境不堪重负，因此将对游客关闭该岛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160517_fooc_philippines_election_duterte_us-trump" target="bbc-mirror">记者来鸿：菲律宾选“特朗普”当总统？</a>
 </h2>
@@ -123,19 +123,19 @@
 </h2>
 <p>中国全国人大常委会委员长张德江抵港后在机场向等候的记者们表示，他要听香港各界对贯彻基本法有什么建议和要求。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：七人“因展示标语被捕”</a>
 </h2>
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天有七人涉嫌违反《道路交通规例》或妨碍公务被捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_zhang_dejiang_visit_protester_arrest" target="bbc-mirror">张德江访港：政党称七人“因展示标语被捕”</a>
 </h2>
 <p>香港本土政治团体社民连称，该组织7名成员当天因在香港多地展示标语遭到警方拘捕。香港警方确认当天曾拘捕四名涉嫌违反《道路交通规例》的男子。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
