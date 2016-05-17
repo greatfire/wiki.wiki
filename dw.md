@@ -358,7 +358,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iosi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">张德江抵港 将“倾听各界要求”</a>
 </h2>
@@ -595,7 +595,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iosv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">委内瑞拉延长紧急状态 中国再伸援手</a>
 </h2>
