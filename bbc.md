@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_relation" target="bbc-mirror">美国众议院通过对台湾“六项保证”决议并首度诉诸文字</a>
+</h2>
+<p>美国众议院周一重申《台湾关系法》和 “六项保证”是美台关系重要基石，这是“六项保证”首度被写成书面成为国会通过的提案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江今起“视察”香港  郊野公园现巨幅抗议</a>
 </h2>
 <p>在香港警方的严密布控下，位于九龙狮子山郊野公园的笔架山山腰周二早上挂上了一幅“LSD我要真普选”的巨幅标语。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>海外的“独立中文笔会”成员贝岭、孟浪和廖亦武，以及来自中国文学界和历史学界的多位学者宣布，发起“中国地下文学流亡文学文献馆”筹建活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160516_uk_leicester_city_parade" target="bbc-mirror">莱斯特城万人空巷狂庆英超夺冠</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_un_migrants" target="bbc-mirror">联合国：将移民拒之门外不会奏效</a>
 </h2>
 <p>联合国难民事务高级专员菲利普·格兰迪表示，移民危机现已成为全球性现象，而简单地阻挡移民“不会奏效”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_trump_itv_uk_cameron_khan" target="bbc-mirror">特朗普“受冒犯”对美英关系发出警告</a>
-</h2>
-<p>特朗普警告说，如果他当选美国总统，他可能不会同英国首相卡梅伦保持“很好的关系”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
