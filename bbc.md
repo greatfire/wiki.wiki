@@ -27,7 +27,7 @@
 </h2>
 <p>中国工商银行旗下的工行标准银行（ICBC  Standard Bank）宣布买入巴克莱银行在伦敦的金库。该交易预计将于今年7月完成，但具体成交额和金库所在位置未知。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160516_china_zika_beijing_clone_virus" target="bbc-mirror">寨卡病毒：北京当局称未发现主要传播媒介</a>
 </h2>
