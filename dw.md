@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IpUr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS前线失利 转战后方增加恐袭</a>
 </h2>
@@ -394,7 +394,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iozg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及旅游业处境艰难</a>
 </h2>
