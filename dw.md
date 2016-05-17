@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IpWW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：张德江访港 雨伞黄巾列违禁品</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）张德江抵港后，随即以"看、听、讲"形容今次行程，当中港媒焦点都放在周三（18日）傍晚的酒会，因为4名泛民主派立法会议员获邀出席，港媒更形容今次是政改否决后的历史性会面，双方冀"破冰"重开沟通大门。而泛民已有共识，在会面期间向张德江表达重启政改及撤换特首的诉求。</p>
+<p>
+<b>重头戏与泛民会面 冀重建沟通之门</b></p>
+<p>
+据now新闻台《政情》报道，泛民希望日后与中央建立恒常沟通机制，而北京政府有意在今次会面后有跟进，例如安排立法会议员北上，但将来的安排如何，还看周三会面的结果。但据报，香港特区政府不会就酒会设采访安排，出席者也不可拍摄，泛民4名议员则在会后交代情况。</p>
+<p>
+该台亦引述特区消息称，张德江与梁振英等主要官员会面，听取特区政府工作报告，原定一小时会面，延长了半小时，气氛正面融洽，张德江了解及掌握香港情况，理解特区政府面对施政的困难，应发展新的经济增长点。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19264300/19262926" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19262926_401,00.jpg" alt="China Hong Kong Nathan Law Protest " title="张德江抵港时有抗议者被港警控制"></a>
+<p>张德江抵港时有抗议者被港警控制</p>
+</div> <p>
+<b>保安空前严密 记者被禁带雨伞采访</b></p>
+<p>
+张德江访港首天，也引来反对派团体社民连和香港众志的连串示威抗议，香港警方则就领导人访港，作出严密布防。据《香港01》报道，举行一带一路高峰论坛的湾仔会展、以及张下塌的酒店一带，三天均实施大规模封路，18条巴士路线要改道。由于湾仔是打工仔上班的集中地，难免受到影响。</p>
+<p>
+此外，《苹果日报》报道指，张德江抵港的机场停机坪的采访安排中，雨伞、黄色毛巾均被列为违禁品，当局解释担心影响航空安全，但当场有摄影记者指其他颜色毛巾却未有被禁，惹来外界质疑政治审查，疑与黄色及雨伞象征两年前的雨伞运动有关，以图杜绝此等物品在领导人眼前出现。</p>
+<p>
+对于香港警方的空前严密保安，《大公报》的专栏文章"井水集"表示，警方封路及改路等安排，虽然对市民活动及交通造成一定的不便，但强调属法治以及情理范围之内的事，保护来访国家领导人和外国政要安全，是保安部门法定权责，也是每一名市民的责任。</p>
+<p>
+<b>重提非典功绩 被斥当年隐瞒疫情</b></p>
+<p>
+另据港媒报道，张德江抵港时的公开发言，形容自己与香港"有一定缘分"，又称当年在广东工作期间，曾经与特区政府共同抗击非典的疫情，并取得胜利。但此言一出，引起反对派强烈不满。2003年香港爆发非典型肺炎（俗称"沙士"）疫情，导致299人死亡，本身是医生的公民党立法会议员郭家麒批评，当时张德江为广东省委书记，率先爆发非典是在广东省，再传入香港，质疑张当年隐瞒内地疫情，讲法是颠倒是非黑白，如在患者及死者伤口上洒盐。新民主同盟也在政府总部外的添马公园示威，竖立299个纸牌墓碑悼念因非典逝世的港人，要求张德江为疫情在香港扩散向港人道歉。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IpUr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IS前线失利 转战后方增加恐袭</a>
 </h2>
 <p>
@@ -110,7 +148,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IpFX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体："中国的命运转折"</a>
 </h2>
@@ -834,88 +872,6 @@ rechts
 即将上任的菲律宾总统杜特尔特在过去近30年内任达沃市（Davao）市长。他在市长任期内以毫无留情地打击犯罪闻名。人权组织批评杜特尔特的铁腕治安，指责其将情节较轻的犯罪分子也一律置于死地的残暴政策。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iojz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：历史的重现与明日科技</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《新苏黎世报》（Neue Zürcher Zeitung）在文革五十周年之际发表了署名评论文章，对习近平和毛泽东这两位中共最高领导人进行了今昔对比。作者在导语中就指出，在毛泽东之后，没有一位中共领导人能够达到像习近平这样的集权程度，而且他利用其强大的权力来增强管控和压制。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%87%E9%9D%A9%E5%8F%91%E5%8A%A850%E5%B9%B4-%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%AA%92%E6%B2%89%E9%BB%98/a-19260272" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">文革发动50年 中国官媒沉默</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>文革50周年之际，中国媒体鲜见对这场“十年浩劫”的报道，显示这仍是一个敏感话题。 (16.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E4%BD%8D%E5%BE%B7%E5%9B%BD%E8%80%8168%E5%A6%82%E6%98%AF%E8%AF%B4/a-19248863" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一位德国“老68”如是说</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>毛泽东在中国发动文化大革命的呼声，也被柏林积极活跃的左派大学生听到了，戈特弗里德·施密特便是其中之一。今天，他对许多东西持批评态度，但对有些东西依然坚信不疑。 (13.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%87%E9%9D%A9%E4%BA%94%E5%8D%81%E5%B9%B4-%E5%85%85%E6%BB%A1%E7%85%BD%E5%8A%A8%E5%8A%9B%E7%9A%84%E6%AF%9B%E8%AF%AD%E8%A8%80/a-19256517" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">文革五十年 - 充满煽动力的毛语言</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>五十年前，毛泽东为了巩固权力而发起了文化大革命。毛以充满暴力色彩的语言挑起民众、尤其年轻人，反对那些所谓的敌人。毛泽东的这些宣传直到今天依然发挥着影响。 (14.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%BA%E5%99%A8%E4%BA%BA-%E5%BC%80%E5%88%80%E6%8E%88%E8%AF%BE%E6%A0%B7%E6%A0%B7%E7%81%B5/a-19008003" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">机器人 ——开刀、授课样样灵</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国宇航中心（DLR）不仅研发登陆火星的机器人，也在试验工业机器人，尤其是医疗技术领域。美国和日本是这一领域的领军者，欧洲想要迎头赶上。 (01.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9D%A9%E5%91%BD%E5%B0%86%E5%B8%A6%E6%9D%A5%E4%BB%80%E4%B9%88/a-18946371" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">机器人革命将带来什么？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>机器人现在已有自主学习的能力。专家警告，越来越多的人将被机器所取代并失去工作岗位，由此产生大量社会问题。不过，这一幕何时出现目前尚不清楚。 (03.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>在简要评述了习近平上台以来对内对外收紧政策，不断压缩自由空间的做法之后，作者总结道："习手中权力的集中程度在四十年来是史无前例的。邓小平在人们对于毛的强权心有余悸的背景下引入了中共高层的'领导集体'机制。而习近平则成功地使自己凌驾于这个领导集体之上。他不仅把总理李克强挤到一边，而且他兼任的职务数量超过所有前任。除了党和军队的最高领导人之外，这位国家主席还在大多数新成立的委员会担任主席。其中涉及经济改革、数字安全以及军队结构改革等领域。"因此，作者不无讽刺地感慨："中国目前政治气氛是如此压抑，甚至让人觉得习的前任胡锦涛都可以称得上是开明了。"</p>
-<p>
-正是因为这种中央集权、大权在握的领导风格，让许多观察人士将习近平与发动文革的毛泽东联系在一起，甚至认为习的不少做法与毛的文革存在可比之处："事实上，习提出的一些倡议的确与毛的手笔有惊人相似之处：个人崇拜、在电视里播出的忏悔认罪视频、将媒体作为宣传工具以及系统性地打压政治对手。与毛当年一样，习也将意识形态的重塑作为自己的目标，并以此作为巩固自己和党的权力地位的手段。"</p>
-<p>
-既然如此，是否五十年前的文革浩劫真的有可能会重新降临在中国呢？作者认为这是不可能的。"习近平亲身经历过文革运动失控之后所造成的灾难性后果。……毛泽东曾经发动群众去打倒'叛徒'，但习近平则惧怕民众的力量。他试图通过从上到下的全面监控来制服自己的批评者。毛所统治的中国是一个与世隔绝的发展中国家，当时外面的世界根本不知道这个国家发生了些什么；而习近平所治理的则是一个经济大国，全世界都依赖于它。虽然不乏自我封闭的尝试，但是中国已经不再是一个黑匣子了。"</p>
-<p>
-<b>机器人在看着你！</b></p>
-<p>
-《法兰克福汇报》（FAZ）的一篇文章则关注了中国推出安保机器人的消息。文章模仿"老大哥在看着你！"（英文Big brother is watching you!）这个象征统治者对公民无处不在的监控的常用语，将标题起作"Big Robot is Watching You!"。作者先是提到了北京加强在街道和公共场所进行安全监控的做法。未来，政府计划让城市公共空间的每一个角落都处在监控摄像头的拍摄范围之内。其成效是显著的："安全系数提高了，人群密集处的犯罪率得到了遏制。每年警方逮捕的犯罪嫌疑人数量增加了5%，盗窃案件的侦破数量提高了22%。--这都是监控摄像机的功劳。"作者还继续援引官方消息写道，中国国家发改委日前还宣布，到2020年全国所有公共广场和街道都要安装监控录像装置。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">China's 1st intelligent security robot debuts; can patrol autonomously, protect against riot <a href="https://t.co/QjjQr7qxhI">https://t.co/QjjQr7qxhI</a> <a href="https://t.co/B45noU1bHJ">pic.twitter.com/B45noU1bHJ</a></p>— People's Daily,China (@PDChina) <a href="https://twitter.com/PDChina/status/724802732507291649">2016年4月26日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-然而这样的全面监控似乎还不够：除了监控摄像头之外，未来还将有新机器人担任巡逻工作。国防科技大学研发的首款安保机器人"AnBot"，据说"对提升国家公共安全和反恐防暴能力具有重要意义"。这种机器人高1米49，重78公斤，装配了自动导航装置，行进速度可以达到18公里每小时。……自豪的发明者4月份在重庆隆重地介绍了这款机器人，据称AnBot可以在每小时1公里的标准速度下持续进行8个小时的巡逻。</p>
-<p>
-文章最后援引了"国际机器人学联合会"（International Federation of Robotics）的统计写道："中国目前是最大的机器人市场，而且仍然处在上升趋势中。美丽的新机器人世界。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
