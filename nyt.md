@@ -28,11 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/cc18kato/" target="nyt-mirror">金正恩吹嘘拥核，习近平与奥巴马怎么办？</a>
+</h2>
+<p>朝鲜在劳动党七大上宣布成为核武国家，同时向美国释放友好信号。对中国，朝鲜的态度则依旧冷淡。七大之后朝鲜与中美日韩各方的关系将如何变化，值得关注。                Korean Central News Agency, via Reuters                金正恩在朝鲜执政党劳动党的代表大会上讲话。                美国总统巴拉克·奥巴马将在5月底访问日本出席七国集团会议期间专门去一趟广岛这座曾遭遇核轰炸的城市，表示哀悼，发表讲话。这是美国总统第一次访问广岛，对日本外交来说则意味着一次重要突破。在人类历史上，美国是唯一使用过核武器的国家，日本则是唯一遭...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160518/c18hongkong/" target="nyt-mirror">张德江访问香港遭遇民众抗议</a>
+</h2>
+<p>全国人大常委会委员长张德江周二抵香港，遭遇民主派人士抗议。张还被指任广东省委书记时掩盖SARS疫情，贻祸香港。他在周二提及SARS，港人愤怒。                Jerome Favre/European Pressphoto Agency                全国人民代表大会常务委员会委员长张德江周二在香港。                                    Jerome Favre/European Pressphoto Agency                    周二，针对张德江的抗议。2003年，他忽视了对广东省内SARS疫情的控制。疫...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/c18northkorea/" target="nyt-mirror">朝鲜任命新外交部长，曾领衔朝核谈判</a>
 </h2>
 <p>据韩国消息，朝鲜新任外交部长确定为李英浩。他曾作为朝鲜首席代表出席朝鲜核问题六方会谈，并曾就援助问题与美国谈判，是美韩官员比较熟悉的朝方人物。                Wong Maye-e/Associated Press                李英浩（左）2015年在新加坡。他是当时朝鲜的核问题资深谈判员。                韩国首尔——一名韩国政府官员周二表示，参加过有关朝鲜核武器计划谈判的朝鲜职业外交官李英浩已被确定为该国的新任外交部长，韩国和美国外交官对这个人比较熟悉。外界分析人士普遍认为，李英浩是可能担任新外长的人选，自从他的上司、即将离任的外交部长李洙墉...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160517/t17apple/" target="nyt-mirror">苹果用10亿美元讨北京欢心？</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160516/c16chinasea/" target="nyt-mirror">南海争端裁决前夕，中国寻求国际支持</a>
 </h2>
 <p>为争取南海的控制权，中国建造人工岛的做法引发外界担忧。菲律宾曾向海牙的常设仲裁法庭提起仲裁，在法庭作出裁定前，中国积极展开外交攻势争取盟友。                Erik De Castro/Reuters                一名菲律宾渔民在修理渔船，附近一支船队在斯卡伯勒浅滩打渔。外界越来越担心中国可能会尝试在这里填造第八座人工岛。它与马尼拉和菲律宾的几座美军基地相距不远。                香港——中国正在迅速采取外交和公关行动，想要在国际法庭可能做出有关南海的不利裁决之前，为中国在那里的大片领土主张争取支持。北京宣称，它拥有南海广阔区域中的岛屿、礁石和浅...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160516/c16responses/" target="nyt-mirror">读者讲述记忆中抹不掉的文革故事</a>
-</h2>
-<p>50年前爆发的文革夺走了数百万人的生命，也给更多人留下持久的心灵创伤。在许多家庭里，文革仍被小心翼翼地谈论，这些谈论构成了他们关于文革的记忆。                Visual China Group, via Getty Images                1966年10月，北京，年轻民兵组织红卫兵经过天安门广场。毛泽东动员红卫兵作为文化大革命的先锋。                家里三个孩子夜间保暖用的一件皮袄被夺走了，至今仍在曾折磨他们的那些人家中。一个5岁的孩子在逃离一场可怕的批斗会现场时手指骨折。一个村子里，仍然立着一座用于表彰一个“慈善”家族的石碑，那个家族却已...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160516/c16cultrev/" target="nyt-mirror">文革50年后，他仍在等待父亲死亡的真相</a>
-</h2>
-<p>“他们为什么选中了他？他的骨灰在哪儿？”陈书祥的父亲50年前被红卫兵打死了，他至今仍没有得到这些问题的答案。文革的遗留问题在中国至今也没有得到坦诚的评判。                Sim Chi Yin for The New York Times                陈书祥手捧一张祖父的照片及他曾在一所大学工作过的证明文件。他将此视若珍宝，因为他在文革中被杀害的父亲没有留下一张照片。                                    Sim Chi Yin for The New York Times                    记载了陈父被红卫...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
