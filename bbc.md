@@ -57,7 +57,7 @@
 </h2>
 <p>主张脱离欧盟的英国独立党党魁法拉奇认为，留欧派以微弱多数胜出的话，就这个问题举行第二次公投的要求将势不可当。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_philippines_chinese_fishermen" target="bbc-mirror">菲律宾以涉嫌非法捕捞扣押25中国渔民</a>
 </h2>
