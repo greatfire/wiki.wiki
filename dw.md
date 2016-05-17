@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IoTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革50年 官媒深夜发文“彻底否定”</a>
 </h2>
