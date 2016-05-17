@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160517_hkreview_zhangdejiang_visit_hkeconomy" target="bbc-mirror">香港观察：香港要抓住新的经济增长点</a>
+</h2>
+<p>中国国家领导人张德江来港视察，其重点是出席“一带一路”论坛和了解创新科技及房屋政策落实情况，还将与部份泛民议员会面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_canada_wildfire_evacuation" target="bbc-mirror">加拿大林火再起：油厂工人撤离麦克默里堡</a>
 </h2>
 <p>在加拿大麦克默里堡一处被火势威胁的城镇，数百名油厂工人在火势再起之后被安排撤退。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160516_vd_museum_cultural_revolution" target="bbc-mirror">让文物说历史：四川私人文革博物馆</a>
-</h2>
-<p>四川省民间收藏家樊建川收藏了大量文革时期的文物，建立了一座私人文革博物馆</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160516_vd_museum_cultural_revolution" target="bbc-mirror">视频：让文物说历史——私人文革博物馆</a>
 </h2>
 <p>四川省民间收藏家樊建川收藏了大量文革时期的文物，建立了一座私人文革博物馆</p>
 <p>
