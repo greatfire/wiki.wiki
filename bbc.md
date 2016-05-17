@@ -57,7 +57,7 @@
 </h2>
 <p>《人民日报》17日凌晨发表文章强调，文革是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_panda_china_rumor" target="bbc-mirror">台北大熊猫“病死”谣言引发网民热议</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>英国前军情六处负责人迪尔洛夫说，要是不能有效处理移民问题的话，欧洲各国可能会爆发人民造反。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_china_yanhuang_chunqiu_articles" target="bbc-mirror">《炎黄》担心中国学者研究文革失去发言权</a>
 </h2>
 <p>毛泽东发动文革50周年之际，《炎黄春秋》发表文章，担心中国年轻一代学者正在失去文革研究领域的发言权，落后于海外的研究同行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160516_vd_museum_cultural_revolution" target="bbc-mirror">让文物说历史：四川私人文革博物馆</a>
 </h2>
