@@ -45,7 +45,7 @@
 </h2>
 <p>中国全国人大常委会委员长张德江5月17日开始访问香港3天。香港警方戒备森严阻拦示威者。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_largest_cruise_ship" target="bbc-mirror">视频：全球最大邮轮抵达英国南安普敦港</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_brexit_uk_uni" target="bbc-mirror">调查：脱欧会让英国大学吸引力下降</a>
 </h2>
 <p>调查显示，如果英国退出欧盟，那么英国的大学可能会很难招收到国际学生。然而脱欧派则不这么认为。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">巴格达遭连环炸弹袭击逾60人丧生</a>
+</h2>
+<p>伊拉克首都巴格达发生多起炸弹攻击事件，造成60多人丧生。这是巴格达一周内第二次发生连环爆炸案，导致惨重伤亡。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>罗马一个画廊将展出英国著名“涂鸦”艺术家班克斯的作品，展品全部来自各国的私人收藏，其中不少作品将是首次亮相。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_antonov_225_biggest_airplane_australia" target="bbc-mirror">视频：世界最大的飞机在澳大利亚降落</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160517_press_review_cultural_revolution" target="bbc-mirror">英媒：中共称以史为鉴 文革“沦为注脚”</a>
 </h2>
 <p>《卫报》周二（5月17日）关注中国官方终于打破沉默，党报《人民日报》在文革开始五十周年纪念日第二天刊登评论文章。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_eu_referendum_farage" target="bbc-mirror">“留欧派险胜将导致第二次英国欧盟公投”</a>
-</h2>
-<p>主张脱离欧盟的英国独立党党魁法拉奇认为，留欧派以微弱多数胜出的话，就这个问题举行第二次公投的要求将势不可当。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
