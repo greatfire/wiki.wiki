@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160517_us_penis_transplant" target="bbc-mirror">波士顿医院成功进行美国第一例阴茎移植手术</a>
+</h2>
+<p>波士顿一家医院成功为一名64岁患者施行了美国第一例阴茎移植手术。具有开创意义的这项手术可以用来帮助受伤的退伍军人、事故受伤者和癌症患者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160517_china_icbc_london_vault" target="bbc-mirror">工行标准银行将成为第一个在伦敦拥有金库的中资银行</a>
 </h2>
 <p>中国工商银行旗下的工行标准银行（ICBC  Standard Bank）宣布买入巴克莱银行在伦敦的金库。该交易预计将于今年7月完成，但具体成交额和金库所在位置未知。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>海外的“独立中文笔会”成员贝岭、孟浪和廖亦武，以及来自中国文学界和历史学界的多位学者宣布，发起“中国地下文学流亡文学文献馆”筹建活动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160516_uk_leicester_city_parade" target="bbc-mirror">莱斯特城万人空巷狂庆英超夺冠</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160516_fooc_malaysia_ethnic_harmony" target="bbc-mirror">记者来鸿：大马和谐街上看和谐</a>
 </h2>
 <p>历史名城马六甲，华人、印裔和马来人长期和谐相处。这样的天下太平是否面临破碎的危险？是否该归咎于政客挑拨离间？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160516_cr_cultural_revolution_reflection" target="bbc-mirror">点评中国：中国人需要认真反思文革</a>
-</h2>
-<p>不反思文革，这个民族没有前途；反思文革，执政党没有希望。这种局面也从一个侧面反映了中国严酷的政治现实，那就是：中国的执政者与民族的根本利益并不一致！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
