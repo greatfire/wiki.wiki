@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_court" target="bbc-mirror">曼谷爆炸案维吾尔被告出庭为自己申辩</a>
+</h2>
+<p>涉嫌参与泰国曼谷爆炸案的两名中国大陆维吾尔被告在曼谷出庭。他们指在被关押期间遭到殴打。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
 </h2>
 <p>泰国当局说，过多的游客让该国的达差岛的自然资源和环境不堪重负，因此将对游客关闭该岛。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>《卫报》周二（5月17日）关注中国官方终于打破沉默，党报《人民日报》在文革开始五十周年纪念日第二天刊登评论文章。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_eu_referendum_farage" target="bbc-mirror">“留欧派险胜将导致第二次英国欧盟公投”</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国工商银行旗下的工行标准银行（ICBC  Standard Bank）宣布买入巴克莱银行在伦敦的金库。该交易预计将于今年7月完成，但具体成交额和金库所在位置未知。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160516_china_zika_beijing_clone_virus" target="bbc-mirror">寨卡病毒：北京当局称未发现主要传播媒介</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160516_uk_leicester_city_parade" target="bbc-mirror">莱斯特城万人空巷狂庆英超夺冠</a>
 </h2>
 <p>刚刚夺取本赛季英超冠军的莱斯特城球队的全体球员和教练们乘坐敞篷大巴，和数以万计球迷一起欢庆成为豪门林立的英超联赛的新霸主。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_media_cultural_revolution" target="bbc-mirror">中国官媒沉默一天 深夜发文再次否定文革</a>
-</h2>
-<p>《人民日报》17日凌晨发表文章强调，文革是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
