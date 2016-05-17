@@ -32,19 +32,19 @@
 </h2>
 <p>朝鲜在劳动党七大上宣布成为核武国家，同时向美国释放友好信号。对中国，朝鲜的态度则依旧冷淡。七大之后朝鲜与中美日韩各方的关系将如何变化，值得关注。                Korean Central News Agency, via Reuters                金正恩在朝鲜执政党劳动党的代表大会上讲话。                美国总统巴拉克·奥巴马将在5月底访问日本出席七国集团会议期间专门去一趟广岛这座曾遭遇核轰炸的城市，表示哀悼，发表讲话。这是美国总统第一次访问广岛，对日本外交来说则意味着一次重要突破。在人类历史上，美国是唯一使用过核武器的国家，日本则是唯一遭...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160518/c18hongkong/" target="nyt-mirror">张德江访问香港遭遇民众抗议</a>
 </h2>
 <p>全国人大常委会委员长张德江周二抵香港，遭遇民主派人士抗议。张还被指任广东省委书记时掩盖SARS疫情，贻祸香港。他在周二提及SARS，港人愤怒。                Jerome Favre/European Pressphoto Agency                全国人民代表大会常务委员会委员长张德江周二在香港。                                    Jerome Favre/European Pressphoto Agency                    周二，针对张德江的抗议。2003年，他忽视了对广东省内SARS疫情的控制。疫...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/c18northkorea/" target="nyt-mirror">朝鲜任命新外交部长，曾领衔朝核谈判</a>
 </h2>
 <p>据韩国消息，朝鲜新任外交部长确定为李英浩。他曾作为朝鲜首席代表出席朝鲜核问题六方会谈，并曾就援助问题与美国谈判，是美韩官员比较熟悉的朝方人物。                Wong Maye-e/Associated Press                李英浩（左）2015年在新加坡。他是当时朝鲜的核问题资深谈判员。                韩国首尔——一名韩国政府官员周二表示，参加过有关朝鲜核武器计划谈判的朝鲜职业外交官李英浩已被确定为该国的新任外交部长，韩国和美国外交官对这个人比较熟悉。外界分析人士普遍认为，李英浩是可能担任新外长的人选，自从他的上司、即将离任的外交部长李洙墉...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160517/t17apple/" target="nyt-mirror">苹果用10亿美元讨北京欢心？</a>
 </h2>
