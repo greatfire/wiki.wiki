@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_han_kang_man_booker" target="bbc-mirror">韩国作家韩江以小说《素食者》获国际布克奖</a>
+</h2>
+<p>韩国女作家韩江凭借小说《素食者》（The Vegetarian)获2016年国际布克奖( Man Booker)。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_kohtachai" target="bbc-mirror">因为旅游资源破坏泰国将关闭达差岛</a>
 </h2>
 <p>泰国当局说，过多的游客让该国的达差岛的自然资源和环境不堪重负，因此将对游客关闭该岛。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国国家领导人张德江来港视察，其重点是出席“一带一路”论坛和了解创新科技及房屋政策落实情况，还将与部份泛民议员会面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_canada_wildfire_evacuation" target="bbc-mirror">加拿大林火再起：油厂工人撤离麦克默里堡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160516_china_zika_beijing_clone_virus" target="bbc-mirror">寨卡病毒：北京当局称未发现主要传播媒介</a>
 </h2>
 <p>北京疾管中心说，管区内没有发现寨卡病毒的主要传播媒介--埃及伊蚊，呼吁民众无需过于紧张。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_cultural_revolution_archives" target="bbc-mirror">文革50周年: 海外团体筹建文献馆纪念历史</a>
-</h2>
-<p>海外的“独立中文笔会”成员贝岭、孟浪和廖亦武，以及来自中国文学界和历史学界的多位学者宣布，发起“中国地下文学流亡文学文献馆”筹建活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
