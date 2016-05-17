@@ -24,7 +24,7 @@
 </h2>
 <p>这届人民不行//@Black_黑数码:这届人民不行//@霜叶不活跃: 这届人民不行//@tiry: //@死废鹅-星屑://@RX-78-8://@J-cupEvil: //@能靠点儿谱吗: 的确是这届人民不行//@HA_HoshinoArika:这届人民不行<br><br>RE: 2014年，汪龙起诉了中国联通，因为它没有提供完整的互联网服务（上不去 Google）。这个案子，最后的结局，居然是如此这般魔幻现实主义。本文已经获得原作者授权转载。<br><img src="http://ww1.sinaimg.cn/large/006r4rWYgw1f3xn6gyt0cj30ku112whe.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976054244366310" target="freeweibo-mirror">//@林治波://@真理阳光VVV: 时代在进步，理论也要进…</a>
 </h2>
@@ -66,7 +66,7 @@
 </h2>
 <p>SPAM //@慕恭: //@DopeyTom: 为图转。//@邓相超: //@禁言too: //@疯狂历史老师:配图好评[good]<br><br>RE: 50周年<br><img src="http://ww1.sinaimg.cn/large/717d7913gw1f3wyv38maij20vk0hsn2r.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976024872694345" target="freeweibo-mirror">环球时报说，文革已经被彻底否定，是吗？为何人日和环球在516…</a>
 </h2>
@@ -126,7 +126,7 @@
 </h2>
 <p>//@杨锦麟: 回复@葉子lucky07:不徹底否定之，所謂的徹底否定，也就是奉命做文章，說說而已。單仁平就是這樣的人。//@葉子lucky07:吴伟责问非常犀利！→_→  http://t.cn/RqDXJVD<br><br>RE: 人民日报：决不允许“文革”错误重演。頻繁屏蔽涉及文革的文章，不正是錯誤已經重演的典型症狀嗎？ http://t.cn/RqDX5DX</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3975996711478499" target="freeweibo-mirror">[蜡烛][蜡烛]//@萧含:[蜡烛][蜡烛]//@张洪忠: …</a>
 </h2>

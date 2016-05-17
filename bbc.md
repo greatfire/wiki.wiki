@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江抵港“视察”  郊野公园现抗议标语</a>
+</h2>
+<p>中国全国人大常委会委员长张德江于周二（5月17日）中午抵达香港并展开三日访问行程。张德江抵达香港机场后发表简短讲话，此次来港主要目的是“看、听、讲”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160517_us_penis_transplant" target="bbc-mirror">波士顿医院成功进行美国第一例阴茎移植手术</a>
 </h2>
 <p>波士顿一家医院成功为一名64岁患者施行了美国第一例阴茎移植手术。具有开创意义的这项手术可以用来帮助受伤的退伍军人、事故受伤者和癌症患者。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160516_trump_itv_uk_cameron_khan" target="bbc-mirror">特朗普“受冒犯”对美英关系发出警告</a>
 </h2>
 <p>特朗普警告说，如果他当选美国总统，他可能不会同英国首相卡梅伦保持“很好的关系”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_fraud_suspects" target="bbc-mirror">大马电信诈骗案台籍嫌犯将在大陆受审</a>
-</h2>
-<p>中国表示，因涉嫌电信诈骗从马来西亚被引渡至大陆的32名台湾籍嫌犯已认罪，并将在大陆受审。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
