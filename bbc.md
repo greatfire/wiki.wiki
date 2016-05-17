@@ -117,7 +117,7 @@
 </h2>
 <p>英国广播公司（BBC）宣布关闭其两大美食网站之一，以节省开支，避免重复劳动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_court" target="bbc-mirror">曼谷爆炸案维吾尔被告出庭为自己申辩</a>
 </h2>
