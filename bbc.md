@@ -21,7 +21,7 @@
 </h2>
 <p>美国众议院周一重申《台湾关系法》和 “六项保证”是美台关系重要基石，这是“六项保证”首度被写成书面成为国会通过的提案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_protest_zhangdejiang_visit_hk" target="bbc-mirror">张德江今起“视察”香港  郊野公园现巨幅抗议</a>
 </h2>
