@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_eu_referendum_farage" target="bbc-mirror">“留欧派险胜将导致第二次英国欧盟公投”</a>
+</h2>
+<p>主张脱离欧盟的英国独立党党魁法拉奇认为，留欧派以微弱多数胜出的话，就这个问题举行第二次公投的要求将势不可当。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_philippines_chinese_fishermen" target="bbc-mirror">菲律宾以涉嫌非法捕捞扣押25中国渔民</a>
 </h2>
 <p>菲律宾以涉嫌非法捕捞为由扣押两艘中国渔船及船上25名中国渔民，此事或加剧两国亦已紧张的关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_china_media_cultural_revolution" target="bbc-mirror">中国官媒沉默一天 深夜发文再次否定文革</a>
 </h2>
 <p>《人民日报》17日凌晨发表文章强调，文革是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160516_taiwan_panda_china_rumor" target="bbc-mirror">台北大熊猫“病死”谣言引发网民热议</a>
-</h2>
-<p>中国的环球网就报道中国赠送台北动物园的大熊猫“病死”的消息致歉，但是此一消息已经引发网民热烈讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
