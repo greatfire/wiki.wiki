@@ -38,7 +38,13 @@
 </h2>
 <p>八位知识界人士回忆了他们目睹和亲历的文革。文革爆发时，他们中的很多人正值少年。文革的荒诞与暴力改变了许多人的一生。这里呈现的，是他们的文革遭遇。                Adam Dean for The New York Times                陈其钢上月在北京。                1966年，毛泽东重操对共产党的控制权，开启了中国混乱和痛苦的十年。50年过去了，那个时代的后果仍然影响着社会的各个层面。我们在网上让读者用英文或中文提供他们的家庭如何受文化大革命影响的故事，供大家分享。我们的记者也采访了见证了文化大革命的学者和作家。以下是他们的故事。陈其钢，...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersanswer/" target="nyt-mirror">答案：毛泽东和普京们的绰号</a>
+</h2>
+<p>“强人领袖”绰号小测试答案。                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuters                                                         ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersquiz/" target="nyt-mirror">“强人领袖”们的绰号，你知道多少？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160513/c13hua-1976/" target="nyt-mirror">华国锋出任代总理，邓小平地位费猜详</a>
 </h2>
 <p>担任代总理的是华国锋而不是邓小平，分析人士颇感惊讶，有人判断这是毛泽东的意思，也可能是党内妥协的结果。同时，官媒再次发出抨击党内“走资派”的言论。                                        《纽约时报》1976年2月8日刊登的本文配图。                    编者按：文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。今天的人们大概了解那一年发生了些什么，然而40年前，中国民众和外国记者却无法确知，伴随着文革...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160513/t13doping/" target="nyt-mirror">内部曝光：俄罗斯体坛的兴奋剂“举国体制”</a>
-</h2>
-<p>曾任俄罗斯反兴奋剂官员的罗琴科夫回忆了索契奥运会期间他和同事忙碌调换、销毁运动员问题尿样的过程，并说他因此被普京授予勋章。俄官方矢口否认。                Tony Cenicola/The New York Times                索契冬奥会期间的时任俄罗斯反兴奋剂实验室主任说，有人用某种办法搞定了被认为可以防止调包的尿样瓶，偷偷调换了尿样。                                    Emily Berl for The New York Times                    曾经掌管反兴奋剂实验室的格里戈里·罗琴科夫说...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
