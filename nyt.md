@@ -104,7 +104,7 @@
 </h2>
 <p>数十名过去40年和特朗普打过交道的女性回忆了他对待女性的方式：喜欢挑逗，无休止地评论女性外表，直接亲吻她们的嘴唇……尽管特朗普说他对女性抱有“极大的尊重”。                Darren Decker/Miss Universe Organization, via Agence France-Presse                唐纳德·J·特朗普和2013年的美国小姐选手们。当时他是选美大赛的主办方。                初次见到罗万妮·布鲁尔·莱恩(Rowanne Brewer Lane)，唐纳德·特朗普(Donald Trump)就让她换掉身上的衣服。“唐纳...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160516/c16china/" target="nyt-mirror">令计划被起诉，涉受贿等三宗罪</a>
 </h2>
