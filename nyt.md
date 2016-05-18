@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160518/t18india/" target="nyt-mirror">变绿的泰姬陵：环境污染危及印度文化遗产</a>
+</h2>
+<p>近年来，因河水污染严重而滋生的昆虫将绿色分泌物排泄在泰姬陵上，使墙壁变色，引发了对文化遗产保护的担忧。印度多个城市污染严重，公众对空气和水的担忧与日俱增。                Prakash Singh/Agence France-Presse — Getty Images                4月，印度阿格拉市亚穆纳河边的泰姬陵。专家称，污染给印度文化古迹带来的影响虽然不像对健康的影响那样明显，但也值得注意。                新德里——数百年来，泰姬陵可谓历尽坎坷——它被印度北部的贾特人掠夺过，被英国士兵洗劫过，还饱受其他种种侮辱。最近几年，官员们又担心，它...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160518/c18saudi/" target="nyt-mirror">美参院通过提案，允许9·11死者家属起诉沙特</a>
 </h2>
 <p>白宫已威胁要否决这项立法。沙特政府此前警告称，如果该法案最终通过，该国可能抛售高达7500亿美元的美国国债和资产，以免被美国法院冻结。                Stephen Crowley/The New York Times                上月出访沙特时，美国总统奥巴马和沙特外交大臣阿德勒·朱拜尔(Adel al-Jubeir)交谈。                华盛顿——周二，一项提案在参议院获得一致通过，令国会与白宫进一步走向摊牌。根据该提案，9·11事件丧生者的家属可以就沙特阿拉伯在那起恐怖袭击中发挥的作用提起诉讼。白宫已威胁要否决这项立法。提案在参议院获得通...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersquiz/" target="nyt-mirror">“强人领袖”们的绰号，你知道多少？</a>
 </h2>
 <p>强势、坚持己见的世界领袖们往往极具个性，因其特有的政治做派和言论而闻名世界，也因此获得各种绰号和头衔。你知道毛泽东、金日成和普京的绰号叫什么吗？                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuter...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160517/c17china/" target="nyt-mirror">中国官媒打破沉默：决不允许文革错误重演</a>
-</h2>
-<p>《人民日报》周一深夜刊登评论文章，打破官媒在文革纪念日问题上的普遍沉默，重申历史决议对文革的定性，强调牢记教训；但也敦促民众将目光聚焦于未来。                Hulton Archive/Getty Images                1967年，红卫兵带着毛泽东的肖像在北京的街道上游行。                北京——就在50年前的今天，中共领导层发动了毛泽东提出的文化大革命，使中国陷入长达十年的血腥政治风暴。中共的重要报纸打破了媒体在这个纪念日问题上的普遍沉默，敦促民众接受此前对这一事件的定性，将目光聚焦于未来。“历史总是向前发展的，我们总结和吸取历史教训，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
