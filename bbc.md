@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪收购阿斯顿维拉</a>
+</h2>
+<p>刚刚从英超联赛降级的阿斯顿维拉队以6000万英镑价格被中国的睿康集团收购。该集团董事长夏建统将成为阿斯顿维拉的新主席。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪拟收购阿斯顿维拉</a>
 </h2>
 <p>刚刚从英超联赛降级的阿斯顿维拉队可能会被一位中国富豪收购，预计到本周末将以6000万英镑的价格成交。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一周多来雷洋案件不仅成为中国媒体报道焦点之一，普通公民对这一悲剧持续关注热议，涉及中国特色的法治建设信念。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_nigeria_first_girl_found" target="bbc-mirror">“第一名被绑女孩在尼日利亚被找到”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_alibaba_us_anti-counterfeit_iacc" target="bbc-mirror">阿里巴巴：IACC暂停其会员资格是“错误的一步”</a>
 </h2>
 <p>中国最大的电商平台阿里巴巴近日回应本周一被暂停国际反假联盟（IACC）的会员资格时称，这是IACC“朝错误的方向迈出了一步”，但不会影响阿里打假的决心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_canada_wildfire_oil_sands" target="bbc-mirror">加拿大丛林大火：油砂行业损失将近10亿加元</a>
-</h2>
-<p>加拿大一家民间智库的报告指出，最近发生的艾伯塔麦克默里堡林火已经为当地油砂行业造成9.85亿加元的损失。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
