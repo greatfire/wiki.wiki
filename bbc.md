@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_us_china_aircrafts_parts" target="bbc-mirror">美国起诉一男子企图为中国购买管制产品</a>
+</h2>
+<p>美国联邦检察官将起诉一名男子，指控他试图为中国的客户购买高阶且需要出口许可的管制产品。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_russia_indonesia_armsdeal" target="bbc-mirror">俄国与印度尼西亚签署军事合作协议</a>
 </h2>
 <p>俄国总统普京与印尼总统佐科在黑海度假胜地索契签署了军事合作协议，寻求加强与东南亚的关系。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>刚刚从英超联赛降级的阿斯顿维拉队以6000万英镑价格被中国的睿康集团收购。该集团董事长夏建统将成为阿斯顿维拉的新主席。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪拟收购阿斯顿维拉</a>
 </h2>
 <p>刚刚从英超联赛降级的阿斯顿维拉队可能会被一位中国富豪收购，预计到本周末将以6000万英镑的价格成交。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/05/160518_focusonchina_law_leiyang" target="bbc-mirror">透视中国：雷洋案牵动中国法治建设信念</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国官媒中国中央电视台在Facebook（脸书）开设的粉丝专页按赞人数超越美国有线电视新闻网（CNN），《人民日报》粉丝数也超越《纽约时报》。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
 </h2>
@@ -111,13 +117,13 @@
 </h2>
 <p>美国解除了更多的针对缅甸的经济制裁措施，以表示对缅甸在经历数十年军事独裁后开始政治改革的支持。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_zhang_dejiang_hongkong_visit_reax" target="bbc-mirror">瓶颈期的香港未能再收到“礼包”</a>
 </h2>
 <p>近四年来访问香港的最高中国领导人张德江称，希望香港“更加积极主动地参与到国家发展战略中来”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160518_fooc_mongolia_deadly_dzud" target="bbc-mirror">记者来鸿：蒙古草原无情肆虐的无声杀手</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_intellectual_loyalty" target="bbc-mirror">中共“加强对大学和学者思想控制”</a>
 </h2>
 <p>据新华社消息，中国国家主席习近平周二（17号）在哲学社会科学工作座谈会上强调要结合中国特色社会主义实践，加快构建中国特色哲学社会科学。法新社称，习意在文化界加强权威，并加强中共对大学的控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_lei_yang_procuratorate" target="bbc-mirror">雷洋妻子向北京市检报案　兰州大学生被殴同成焦点</a>
-</h2>
-<p>本月初被北京昌平警方扣押期间突然死亡的雷洋，其妻子于周一向北京市人民检察院提交刑事报案书。另外，兰州两名大学生被警方殴打亦被广泛讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
