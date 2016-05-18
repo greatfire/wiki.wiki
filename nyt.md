@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160518/c18sui/" target="nyt-mirror">新加坡人是怎么说英语的</a>
+</h2>
+<p>政府推广纯正英语的努力在新加坡毫无成效，融合了当地各种语言和汉语方言的Singlish富于表现力，成为连接各族群和各阶层的语言。新加坡——政府对新加坡式英语发起的战争终于结束了吗？我们的这种古怪而抑扬顿挫的混合语，看上去可能像是岛上四种官方语言的穷亲戚，但官方数年的打压却让它兴盛了起来。如今，连政界人士和官员都在用新加坡式英语。正流行的说法是“ownself check ownself”（自己查自己）。让它广泛流传起来的是反对党工人党(Workers’ Party)的议员毕丹星(Pritam Singh)。他借此嘲笑执政的人民行动党(People’s Action Party)的说法，即政府足...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160518/t18doping/" target="nyt-mirror">兴奋剂大检查翻旧案，数十运动员被禁赛</a>
 </h2>
 <p>国际奥委会周二表示，在对北京奥运会的兴奋剂样本进行重新测试后，31名运动员测试结果可疑，将被禁止参加里约奥运会。更多往届奥运会运动员样本将被检查。                Sergio Moraes/Reuters                在一名俄罗斯知情人士曝光了该国策划周密的兴奋剂检测作弊项目之后，国际奥委会开始对2008年和2012年奥运会期间的许多尿样进行重新检测。                里约热内卢夏季奥运会即将到来，本周二，数十名希望参加本届奥运会角逐的运动员被国际奥林匹克委员会(International Olympic Committee)禁赛。国际奥委会表示...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160517/c17korea/" target="nyt-mirror">美日韩将首次举行联合反导演习</a>
 </h2>
 <p>由于朝鲜导弹威胁日益加剧，美国、韩国和日本将于6月28日首次开展联合演习，以测试舰艇探测和跟踪朝鲜导弹的能力。随后日韩还将参加美国牵头的环太平洋军演。                Woohae Cho/Getty Images                今年3月，美国和韩国军队在韩国浦项举行训练演习。                韩国首尔——韩国国防部官员本周一表示，美国、韩国和日本将首次开展联合演习，测试他们探测和跟踪朝鲜导弹的能力。这位不愿具名的官员告诉记者，演习将在6月28日举行，由装备了宙斯盾(Aegis)雷达系统的驱逐舰参加。在那不久之后，就是日本和韩国预定参加环太平洋演习(...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersanswer/" target="nyt-mirror">答案：毛泽东和普京们的绰号</a>
-</h2>
-<p>“强人领袖”绰号小测试答案。                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuters                                                         ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
