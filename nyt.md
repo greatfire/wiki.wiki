@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160518/t18inquiry/" target="nyt-mirror">美国司法部对俄罗斯兴奋剂事件展开调查</a>
+</h2>
+<p>美国司法部针对俄罗斯兴奋剂事件展开调查，此事也将可能从体育界争议上升为刑事案件；检方试图确立密谋和诈骗的罪名，但可能面临从俄国获取证据证人的困难。                Sergei Savostyanov\TASS, via Getty Images                俄罗斯体育部长维塔利·穆特科表示，一些俄罗斯官员、教练和运动员犯下了“严重的错误”，但他既没有点明是什么错误，也没有承认政府与之有任何关联。                                    Emily Berl for The New York Times               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160517/t17apple/" target="nyt-mirror">苹果用10亿美元讨北京欢心？</a>
 </h2>
 <p>投给滴滴出行的10亿美元对苹果来说几乎微不足道，但却可能向中国政府表明，自己有意支持中国的本土企业，与中国利益息息相关。分析称苹果未来可能继续在中国花钱。                How Hwee Young/European Pressphoto Agency                去年，北京的一名出租车司机正在使用滴滴的智能手机应用。                香港——对硅谷巨头苹果(Apple)来说，投给中国一款叫车应用的10亿美元微不足道，因为该公司每月盈利高达40亿美元左右，银行里还有2330亿美元的现金和证券。但苹果对这家名为滴滴出行的公司表现出的令人意外的兴趣，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160516/t16venezuela/" target="nyt-mirror">委内瑞拉医院危机：缺水断电中的绝望与死亡</a>
 </h2>
 <p>委内瑞拉的经济危机给该国医疗系统带来灾难性后果：设备损坏，药品不足，断水断电已成家常便饭，新生儿死亡率急速攀升。很多人入院时很健康，最后却死在医院。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    15岁的约里扎·罗亚患有脑部肿瘤，正在路易斯·拉兹蒂医院等待手术，手术因为缺乏x光扫描设备被延迟。               ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160516/c16heng/" target="nyt-mirror">蔡英文将把两岸关系带向何方？（漫画）</a>
-</h2>
-<p>5月20日，蔡英文将正式就任台湾总统。她此前表示就职后两岸关系将“维持现状”。大陆方面已明显表示出对新任总统的不满。                                                蔡英文将于5月20日正式就职，成为台湾新一任总统。因她在两岸关系上的立场，大陆方面已明显表示对她的不满。蔡英文是否会在“一个中国”的问题上与习近平背道而驰？相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
