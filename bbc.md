@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_hilary_sanders_usa_election" target="bbc-mirror">美国选举：希拉里险胜肯塔基桑德斯胜俄勒冈</a>
+</h2>
+<p>美国民主党总统候选人希拉里·克林顿在肯塔基州预选中宣布获胜，而同她角逐的另外一位民主党候选人伯尼·桑德斯宣布在俄勒冈州获胜。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
 </h2>
 <p>台湾新总统蔡英文将在星期五（5月20日）宣誓就职，中国方面的军事演习被普遍看成是向台湾发出强硬信息。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国解除了更多的针对缅甸的经济制裁措施，以表示对缅甸在经历数十年军事独裁后开始政治改革的支持。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_zhang_dejiang_hongkong_visit_reax" target="bbc-mirror">瓶颈期的香港未能再收到“礼包”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯：法国将设禁飞区并严控无人机</a>
 </h2>
 <p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
-</h2>
-<p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
