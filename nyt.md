@@ -32,7 +32,7 @@
 </h2>
 <p>新闻网站“拦截”宣布将公布NSA的全部内部通讯简报。这些简报记录员工的日常生活，也为一些已知行动增添了新的内幕和细节。斯诺登泄密档案中就包括大量内刊文章。                Jimmy Chalk for The New York Times                格伦·格林沃尔德2014年在家乡里约热内卢。他帮助创建了“拦截”网站。                华盛顿——在2012年3月，美国国家安全局（National Security Agency，简称NSA）的绝密内部通讯刊登了一份大卫·莱特曼(David Letterman)风格的清单，列出了官员们应该读读这份...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/cc18kato/" target="nyt-mirror">金正恩吹嘘拥核，习近平与奥巴马怎么办？</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>据韩国消息，朝鲜新任外交部长确定为李英浩。他曾作为朝鲜首席代表出席朝鲜核问题六方会谈，并曾就援助问题与美国谈判，是美韩官员比较熟悉的朝方人物。                Wong Maye-e/Associated Press                李英浩（左）2015年在新加坡。他是当时朝鲜的核问题资深谈判员。                韩国首尔——一名韩国政府官员周二表示，参加过有关朝鲜核武器计划谈判的朝鲜职业外交官李英浩已被确定为该国的新任外交部长，韩国和美国外交官对这个人比较熟悉。外界分析人士普遍认为，李英浩是可能担任新外长的人选，自从他的上司、即将离任的外交部长李洙墉...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160518/c18chappatte/" target="nyt-mirror">朝鲜的识字课（漫画）</a>
+</h2>
+<p>朝鲜近年来不断进行核试验和导弹试射，金正恩更是宣称该国已成核国家，并将继续扩大核武库。领袖的野心也改变了普通民众的日常生活。                                                “隐士王国”朝鲜的阅读课——认“导弹”，学英文。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160518/c18fd-trumpnk/" target="nyt-mirror">特朗普谈阻止朝鲜核计划：愿与金正恩直接会谈</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160516/t16trumpwomen1/" target="nyt-mirror">特朗普和女人们（一）：泳池派对与选美大赛</a>
 </h2>
 <p>数十名过去40年和特朗普打过交道的女性回忆了他对待女性的方式：喜欢挑逗，无休止地评论女性外表，直接亲吻她们的嘴唇……尽管特朗普说他对女性抱有“极大的尊重”。                Darren Decker/Miss Universe Organization, via Agence France-Presse                唐纳德·J·特朗普和2013年的美国小姐选手们。当时他是选美大赛的主办方。                初次见到罗万妮·布鲁尔·莱恩(Rowanne Brewer Lane)，唐纳德·特朗普(Donald Trump)就让她换掉身上的衣服。“唐纳...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160516/c16china/" target="nyt-mirror">令计划被起诉，涉受贿等三宗罪</a>
-</h2>
-<p>中国检察机关以涉嫌受贿、非法获取国家秘密和滥用职权的罪名，起诉了中共前高层官员令计划。中国政府还在寻求美国遣返其弟令完成，后者在美拥有房产，可能向美寻求庇护。                    Lintao Zhang/Getty Images                    令计划以涉嫌受贿、非法获取国家秘密和滥用职权的罪名遭到起诉。他曾担任中共中央办公厅主任，职务类似于白宫幕僚长。                    北京——根据中国官方媒体新华社上周五的报道，检察机关以涉嫌受贿、非法获取国家秘密和滥用职权的罪名起诉了曾位居中国共产党最高层官员之列的令计划。在习近平主席及其盟友...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
