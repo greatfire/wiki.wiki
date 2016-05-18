@@ -99,7 +99,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿在肯塔基州预选中宣布获胜，而同她角逐的另外一位民主党候选人伯尼·桑德斯宣布在俄勒冈州获胜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_state_media_facebook" target="bbc-mirror">中国官媒脸书赞数超越CNN与纽约时报</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾新总统蔡英文将在星期五（5月20日）宣誓就职，中国方面的军事演习被普遍看成是向台湾发出强硬信息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160518_press_review_hongkong" target="bbc-mirror">英媒：香港当局“粘贴铺路石”防止街头抗议</a>
 </h2>
