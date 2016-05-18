@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160518/c18hkprotestart/" target="nyt-mirror">雨伞运动艺术品何处安放，香港面临的难题</a>
+</h2>
+<p>纽约和伦敦的博物馆都有存放抗议活动遗留艺术品的例子，但在香港，一些人渴望延续雨伞运动的精神，反对把这些物品送入博物馆，特别是有政府背景的机构。                Adam Ferguson for The New York Times                香港的抗议者在2014年10月的一场示威活动中安放“雨伞人”雕像。                                    Xaume Olleros for The New York Times                    “雨伞运动视觉文化库存计划”联合创始人黄宇轩。             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160518/t18dogs/" target="nyt-mirror">寻找长寿药方，科学家拿狗做试验</a>
 </h2>
 <p>一种名为雷帕霉素的药物被证明可以明显延长小鼠的寿命，科学家正在狗身上进行测试。研究延缓衰老的药物存在伦理学争议，也有健康风险。但支持者认为值得尝试。                Ruth Fremson/The New York Times                林恩·格默尔和她的狗贝拉在西雅图她家附近的公园里。贝拉参与了一项雷帕霉素试验。这种药能延长实验室老鼠的寿命。                                    Ruth Fremson/The New York Times                    一只名叫“淘气鬼”的狗正在接受超声心动图检查...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160517/c17voices/" target="nyt-mirror">文革亲历者讲述文革</a>
 </h2>
 <p>八位知识界人士回忆了他们目睹和亲历的文革。文革爆发时，他们中的很多人正值少年。文革的荒诞与暴力改变了许多人的一生。这里呈现的，是他们的文革遭遇。                Adam Dean for The New York Times                陈其钢上月在北京。                1966年，毛泽东重操对共产党的控制权，开启了中国混乱和痛苦的十年。50年过去了，那个时代的后果仍然影响着社会的各个层面。我们在网上让读者用英文或中文提供他们的家庭如何受文化大革命影响的故事，供大家分享。我们的记者也采访了见证了文化大革命的学者和作家。以下是他们的故事。陈其钢，...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160517/t17europetravel/" target="nyt-mirror">这样去欧洲，安全又无忧</a>
-</h2>
-<p>尽管发生了恐怖袭击，欧洲却仍受旅游者青睐。如果你打算今年夏天前往欧洲，这里有你所需要知道的事：去哪些城市旅行便宜又超值？怎样订到便宜机票？如何保护自身安全？                Javier Luengo for The New York Times                马德里的一条大街。在夏季高峰期前往西班牙旅行很超值，因为现在同样的钱在这里能买到的东西比两年前多得多。                去年欧洲发生的恐怖袭击没有减弱今夏游客去那里度假的热情。全球奢侈旅行网站Virtuoso与许多旅行顾问以及1700多家酒店、邮轮公司和旅行社合作。前不久，该网站分析了客户的3...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

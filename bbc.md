@@ -87,7 +87,7 @@
 </h2>
 <p>本月初被北京昌平警方扣押期间突然死亡的雷洋，其妻子于周一向北京市人民检察院提交刑事报案书。另外，兰州两名大学生被警方殴打亦被广泛讨论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_china_steel_overcapacity_subsidy" target="bbc-mirror">中国财政部千亿元补助支持钢铁煤炭去产能</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>美国认为中国钢材的销售价格低于市场价，将对中国钢铁制造商征收的关税提升522%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_hongkong_zhang_dejiang_morning" target="bbc-mirror">张德江访港：一带一路论坛于严密保安中召开</a>
 </h2>
