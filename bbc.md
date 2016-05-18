@@ -81,13 +81,13 @@
 </h2>
 <p>伊拉克首都巴格达发生多起炸弹攻击事件，造成60多人丧生。这是巴格达一周内第二次发生连环爆炸案，导致惨重伤亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">伊拉克首都巴格达连环爆炸导致数十人丧生</a>
 </h2>
 <p>伊拉克首都巴格达发生三起炸弹爆炸，至少造成53人死亡、100多人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_syria_us_russia" target="bbc-mirror">世界大国举行会议 推动叙利亚和平进程</a>
 </h2>
