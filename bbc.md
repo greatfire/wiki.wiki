@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_lei_yang_procuratorate" target="bbc-mirror">雷洋妻子向北京市检报案　兰州大学生被殴同成焦点</a>
+</h2>
+<p>本月初被北京昌平警方扣押期间突然死亡的雷洋，其妻子于周一向北京市人民检察院提交刑事报案书。另外，兰州两名大学生被警方殴打亦被广泛讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_alibaba_us_anti-counterfeit_iacc" target="bbc-mirror">阿里巴巴：IACC暂停其会员资格是“错误的一步”</a>
 </h2>
 <p>中国最大的电商平台阿里巴巴近日回应本周一被暂停国际反假联盟（IACC）的会员资格时称，这是IACC“朝错误的方向迈出了一步”，但不会影响阿里打假的决心。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>即将卸任的台湾总统马英九周三在他的Facebook发表一段影片，以自嘲方式回应网友八年来的批评，三小时内浏览次数已超过80万。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_tax_raise" target="bbc-mirror">美国宣布将中国钢铁进口关税提高522%</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国参议院通过了名为“反支持恐怖主义者”法案，该法案的目的是允许911事件受害者及其家属起诉沙特等外国政府。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_trump_nkorea" target="bbc-mirror">特朗普称愿与金正恩对话促朝鲜放弃核计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_banksy_display_rome" target="bbc-mirror">英&quot;涂鸦艺术家”班克斯作品将赴意展出</a>
 </h2>
 <p>罗马一个画廊将展出英国著名“涂鸦”艺术家班克斯的作品，展品全部来自各国的私人收藏，其中不少作品将是首次亮相。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_antonov_225_biggest_airplane_australia" target="bbc-mirror">视频：世界最大的飞机在澳大利亚降落</a>
-</h2>
-<p>长达84米，净重达175吨的安东诺夫225运输机5月16日到达澳大利亚，这架安东诺夫-225运输机从布拉格载货起飞，在中东和亚洲停留后抵达澳大利亚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
