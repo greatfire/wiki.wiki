@@ -50,7 +50,7 @@
 </h2>
 <p>据韩国消息，朝鲜新任外交部长确定为李英浩。他曾作为朝鲜首席代表出席朝鲜核问题六方会谈，并曾就援助问题与美国谈判，是美韩官员比较熟悉的朝方人物。                Wong Maye-e/Associated Press                李英浩（左）2015年在新加坡。他是当时朝鲜的核问题资深谈判员。                韩国首尔——一名韩国政府官员周二表示，参加过有关朝鲜核武器计划谈判的朝鲜职业外交官李英浩已被确定为该国的新任外交部长，韩国和美国外交官对这个人比较熟悉。外界分析人士普遍认为，李英浩是可能担任新外长的人选，自从他的上司、即将离任的外交部长李洙墉...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160518/c18fd-trumpnk/" target="nyt-mirror">特朗普谈阻止朝鲜核计划：愿与金正恩直接会谈</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>“强人领袖”绰号小测试答案。                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuters                                                         ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersquiz/" target="nyt-mirror">“强人领袖”们的绰号，你知道多少？</a>
 </h2>
