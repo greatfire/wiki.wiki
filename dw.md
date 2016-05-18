@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ipet?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">张德江：香港应把握“一带一路”机遇</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据新华社报道，在周三（5月18日）的演讲中，张德江称香港为"一带一路"重要节点，称香港具有四大优势，包括：海陆空交通便利，毗邻珠三角和创新区；是自由港，国际经贸合作紧密，且是内地开放政策率先实验的地点；服务业专业化；文化上中西合璧、特色鲜明。</p>
+<p>
+张德江希望香港发挥自身优势，为"一带一路"提供会计、设计、咨询、法律和仲裁等服务；支持香港在推动人民币国际化和"一带一路"融资上发挥平台作用；支持香港加强与沿线城市开展人文交流；与内地合作开辟"一带一路"市场。</p>
+<p>
+张德江称，北京"高度重视香港的繁荣稳定"，"支持香港加强与内地的交流合作，支持香港拓展国际经贸联系。同时，香港也要更加积极主动地参与到国家发展战略中来"。</p>
+<p>
+据《苹果日报》报道，张德江演讲中共提到50次"一带一路"字眼，而年初特首梁振英施政报告中也有42次提到国策大方向之"一带一路"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19264819/19261777" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19261777_404,00.jpg" alt="China Hong Kong Convention and Exhibition Centre Polizei" title="张德江访港期间，港府为安保设置不少路障"></a>
+<p>张德江访港期间，港府为安保设置不少路障</p>
+</div>
+<p>《南华早报》援引消息人士称，周三（5月18日），警方出动8000名警员负责张德江访问的安保工作。</p>
+<p>
+据报道，香港泛民政治团体"社民联"以及新成立政党"众志"等参与抗议活动。"社民联"连续两日在多处悬挂巨幅标语"我要真普选"等，并指游行受到警方阻止。</p>
+<p>
+《明报》报道称，张德江访问"其所经之路须封路、改道等，有市民抱怨令他们不方便"。"警方派员驻守狮子山顶"也引发质疑。</p>
+<p>
+另据《明报》报道，张德江首日访港视察政府总部，称赞"中央对特首的工作是满意的"，又重申"充分肯定"特首梁振英表现。该报援引建制派人士分析，认为张德江对梁振英的评价是官式"标准用语"，毋须过分解读为挺梁连任。香港将于明年3月举行特首选举。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ipav?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新总统就职在即  解放军连续登陆作战演习</a>
 </h2>
 <p>
@@ -765,168 +798,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IoTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文革50年 官媒深夜发文“彻底否定”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）" 50年前的今天文革发动"--新浪微博"头条新闻"以此为标题发了一条帖子。"1966年5月16日，中共中央政治局扩大会议通过了关于开展文化大革命的通知。文革持续十年。"全文链接的是"关于建国以来党的若干历史问题的决议"，是1981年中共十一届六中全会上通过的。 </p>
-<p>
-周一白天，中国官方媒体对文革一片沉默。在微博上，以文革为关键字还能搜到一些帖子。列在搜索结果首页上的包括《环球时报》总编胡锡进的一条帖子："文革中，父母和奶奶已在北京多年，但因为划成'地主'成分，被抄家。那是我6岁时最惊悚的记忆：红卫兵把奶奶推倒在地，骂她'地主婆'，还打了她几巴掌，她哭。后来奶奶被迫离京，被遣送老家。父亲是她独子，只能由母亲亲属照顾她。以后我一填表就要写'地主'，小小年纪备感耻辱。文革啊，不堪回首。"香港媒体人杨锦麟发帖列出文革期间各种不同的罪名，包括：现行反革命、历史反革命、反革命破坏分子等等。杨锦麟还转贴了一篇报道，题为"我们采访了不少年轻人，发现文革真的快被忘干净了"。 </p>
-<p>
-不过，到了深夜，《人民日报》和《环球时报》两大官媒分别悄然在网络上发布了关于文革的评论文章。新浪微博“人民日报”官方帐号发表的这篇文章题为《以史为鉴是为了更好前进》，重申了中共对文革的一贯定论，即“是一场由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱，造成的危害是全面而严重的”。 </p>
-<p>
-署名“任平”的这篇文章还指出，一定要牢牢记取文革的历史教训，“牢牢坚持党对文革的政治结论，……既不走封闭僵化的老路，也不走改旗易帜的邪路，而要毫不动摇走中国特色社会主义道路”。这篇文章从微博上显示的发布时间是北京时间17日凌晨0点40分。由于发布时间在深夜，所以截至记者发稿时，该微博下面的评论数量不是很多。除了一些赞扬之辞外，作家北村通过其新浪个人认证微博帐号评论道：“人民日报深夜发文表明立场，值得注意……”。还有一位也是加V的用户“王沉湎”写道：“夜深人不静。” </p>
-<p>
-几乎是与人民日报同步，“环球网”也在17日零点刚过发表了署名单仁平的评论文章《“文革”已被彻底否定》。文章强调中国社会看待文革的“共识远远大于分歧”，文革绝对不会重演，总体论调与人民日报的文章一致。在谈到网民对于文革的讨论时，作者称“网上出现了一些不正确的观点，也不足为怪。这些声音虽然有的调门不算低，但它脱离了中国人的现实关切，终究掀不起大浪。 ” </p>
-<p>
-不过除了这两大官媒之外，其他中国媒体几乎没有见到任何自主撰稿的有关文革的评论，至多也是转载上述两篇文章。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="看电影 忆文革" data-id="19257642" data-date="20160514" data-datetime="201605141413">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249978_303,00.jpg" alt="Film Hibiscus Town" title="芙蓉鎮">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>芙蓉鎮</h2>
-<p>影片根据古华所著同名小说改编，于1986年上映，反映中国建国以来多次政治运动中小人物的悲欢离合。2009年，网易将这部影片称作“反思文化大革命伤痛的高峰力作”，并指出：“从很大程度上可以说，谢晋导演用真正艺术家的高度自省责任感拍摄完成的该片，其对文革悲剧进行人性反思和批判的力度是时至今日的中国电影中最为尖锐犀利的！”</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249804_303,00.jpg" alt="Film Lebewohl, meine Konkubine" title="霸王别姬 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>霸王别姬 </h2>
-<p>该片改编自李碧华的同名小说，由陈凯歌执导，张国荣、巩俐领衔主演。1993年，《纽约时报》就《霸王别姬》评论指出：“每一部反映文化大革命的影片，不论多客观，都在提醒伤痕累累的中国人：轰轰烈烈的政治运动是共产党领导下的一种生活方式，迄今仍没有健全的法律系统、没有基本的民主和人权来预防这些破坏性的力量再次重现。”当年，该片荣获法国戛纳电影节的金棕榈大奖，成为首部获此殊荣的中国影片，另获美国金球奖最佳外语片奖等多项国际大奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249790_303,00.jpg" alt="Film Leben!" title="活着">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>活着</h2>
-<p>读者对余华的同名长篇小说应该并不陌生。这部1994年出品、由张艺谋执导的剧情片以中国内战和新中国成立后历次政治运动为背景，讲述了由葛优和巩俐饰演的福贵一家的坎坷遭遇。在历史的大背景下，影片中的重要章节——文革尤其让人印象深刻。《活着》曾荣获第47届戛纳国际电影节评委会大奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249957_303,00.jpg" alt="Film In the Heat of the Sun" title="阳光灿烂的日子">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>阳光灿烂的日子</h2>
-<p>影片的名字和文革相关的”灰暗和压抑“恰恰相反。确实，这部1993年出品、姜文执导的影片虽然以文革为背景，但是全片除了红旗飘扬和标语遍地的镜头外，基本没有特别明显表现文革的画面。南方周末曾评价写道：”不同于其他表达创伤的电影，至少在表面上看，无论是文革那真切的疼痛瞬间抑或伤感的倾诉，这部作品均不直接去触摸；取而代之，电影声嘶力竭地渲染着另一种氛围——略带诡异，却是不可否认的光芒四射。”</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250029_303,00.jpg" alt="Film Balzac und die kleine chinesische Schneiderin" title="巴尔扎克与小裁缝">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>巴尔扎克与小裁缝</h2>
-<p>影片改编自旅法华人导演戴思杰同名畅销书，讲述了70年代知青的故事。由陈坤和刘烨饰演的一对好朋友在下乡期间得知，被称为“人民公敌”的四眼先生私藏大批禁书，包括雨果和巴尔扎克等人的名作。后来两人不约而同地爱上了周讯饰演的小裁缝。三人对巴尔扎克的作品都非常着迷。因为该片的投资方为法方，所以2002年代表法国片入选了金球奖。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250013_303,00.jpg" alt="Film Everlasting Regret" title="长恨歌">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>长恨歌</h2>
-<p>2005年，由关锦鹏执导、郑秀文和吴彦祖主演的《长恨歌》入围威尼斯影展，但在参赛前，据网易和搜狐等中国媒体报道，该片因内容涉及文革，内地电影部门对此相当紧张，要求导演关锦鹏就个别敏感剧情作出删剪，否则影片不准远赴威尼斯参展。“人民网”随后则称：涉及“文革”敏感剧情的《长恨歌》已经通过电影局审查，并未像传言般遭到删减。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19249447_303,00.jpg" alt="Film Der Baum der Helden" title="山楂树之恋">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>山楂树之恋</h2>
-<p>由张艺谋执导的这部文艺影片根据同名小说改编，讲述了文革时期纯真而受压抑的爱情。影片于2010年9月在中国大陆上映，取得1.6亿票房，打破当时大陆文艺片票房纪录。《山楂树之恋》曾获得中国电影华表奖优秀故事片将，并入围2011年柏林电影节的新世代单元（Generation）。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250011_303,00.jpg" alt="Film Coming Home 'Gu Lai" title="归来">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>看电影 忆文革</h4>
-<h2>归来</h2>
-<p>这又是一部张艺谋执导的涉及文革题材的影片，改编自严歌苓的小说《陆犯焉识》。”凤凰网”2014年在解析这部影片的文章《失忆，文革最大的后遗症》中指出：“那一些张艺谋的同龄人，那些文革的亲历者，想必会在这部电影里看到自己，顺便也看一看那个不易觉察的张艺谋。他们会看到在这场史无前例的浩劫中，幸存下来的女人，其实都是严格意义上的寡妇。”</p>
-<p class="author">
-作者: 安静
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>两大官媒的文革评论在周一午夜“姗姗来迟”，而网民对于文革的讨论早在50周年纪念日当天甚至更早就已经展开。在"自由微博"上列出的被屏蔽的帖子中，"徐昕"说："当下中国，必须警惕文革重来。"-</p>
-<p>
-香港《明报》发表题为"文革50年，中共左右为难"的社论，认为"拒绝深度反思，更遑论清算，令文革大浩劫留下的历史伤痕，半个世纪也未能抚平"，"左右之争，此起彼伏"。</p>
-<p>
-有关文革中暴力事件的讨论总体受到压制。美联社评述说，在日益资本化的社会中，如今，年轻的中国人集中精力在自己的利益上。教科书对这一历史篇章仅有最简化的记述。不过，也有一些当年的"红卫兵"如今站出来为自己的行为道歉。</p>
-<p>
-德新社说，中国当代史的最黑暗篇章之一至今仍是禁忌话题。3600万人受到直接的政治迫害。据估计，文革导致150万-180万人死亡。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
