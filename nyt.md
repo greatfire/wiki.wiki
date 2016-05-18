@@ -128,7 +128,7 @@
 </h2>
 <p>强势、坚持己见的世界领袖们往往极具个性，因其特有的政治做派和言论而闻名世界，也因此获得各种绰号和头衔。你知道毛泽东、金日成和普京的绰号叫什么吗？                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuter...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160517/c17china/" target="nyt-mirror">中国官媒打破沉默：决不允许文革错误重演</a>
 </h2>
