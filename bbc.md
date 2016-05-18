@@ -21,7 +21,7 @@
 </h2>
 <p>美国联邦检察官将起诉一名男子，指控他试图为中国的客户购买高阶且需要出口许可的管制产品。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_russia_indonesia_armsdeal" target="bbc-mirror">俄国与印度尼西亚签署军事合作协议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿在肯塔基州预选中宣布获胜，而同她角逐的另外一位民主党候选人伯尼·桑德斯宣布在俄勒冈州获胜。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_state_media_facebook" target="bbc-mirror">中国官媒脸书赞数超越CNN与纽约时报</a>
 </h2>
