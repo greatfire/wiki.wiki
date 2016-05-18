@@ -21,7 +21,7 @@
 </h2>
 <p>由于代表51个穆斯林国家的“伊斯兰合作组织”提出要求，11个同性恋、跨性别组织无法参加下个月的艾滋病大会。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪拟收购阿斯顿维拉</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>本月初被北京昌平警方扣押期间突然死亡的雷洋，其妻子于周一向北京市人民检察院提交刑事报案书。另外，兰州两名大学生被警方殴打亦被广泛讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_china_steel_overcapacity_subsidy" target="bbc-mirror">中国财政部千亿元补助支持钢铁煤炭去产能</a>
 </h2>
