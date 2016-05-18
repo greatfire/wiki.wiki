@@ -21,7 +21,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿在肯塔基州预选中宣布获胜，而同她角逐的另外一位民主党候选人伯尼·桑德斯宣布在俄勒冈州获胜。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>今年已经有逾百万头家畜被冻死、饿死。“白灾”这个奇特的天气现象、这个无声的杀手，也威胁着牧民传统的生活方式。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_intellectual_loyalty" target="bbc-mirror">中共“加强对大学和学者思想控制”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国最大的电商平台阿里巴巴近日回应本周一被暂停国际反假联盟（IACC）的会员资格时称，这是IACC“朝错误的方向迈出了一步”，但不会影响阿里打假的决心。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_canada_wildfire_oil_sands" target="bbc-mirror">加拿大丛林大火：油砂行业损失将近10亿加元</a>
 </h2>
