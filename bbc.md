@@ -75,7 +75,7 @@
 </h2>
 <p>调查显示，如果英国退出欧盟，那么英国的大学可能会很难招收到国际学生。然而脱欧派则不这么认为。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">巴格达遭连环炸弹袭击逾60人丧生</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>这次会议由美国和俄罗斯主持，主要议程据信将集中在恢复停火以及改善人道救援物资的流动方面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160517_coc_china_didi_taxi" target="bbc-mirror">大家谈中国：网络约车，乘客应有安全意识</a>
 </h2>
