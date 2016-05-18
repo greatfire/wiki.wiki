@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_tax_raise" target="bbc-mirror">美国宣布将中国钢铁进口关税提高522%</a>
+</h2>
+<p>美国认为中国钢材的销售价格低于市场价，将对中国钢铁制造商征收的关税提升522%。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_hongkong_zhang_dejiang_morning" target="bbc-mirror">张德江访港：一带一路论坛于严密保安中召开</a>
 </h2>
 <p>中国全国人大委员长张德江第二天“巡视香港”，出席“一带一路高峰论坛”。警方持续严密布防。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯：法国将设禁飞区并严控无人机</a>
 </h2>
 <p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_thailand_court" target="bbc-mirror">曼谷爆炸案维吾尔被告出庭为自己申辩</a>
 </h2>
 <p>涉嫌参与泰国曼谷爆炸案的两名中国大陆维吾尔被告在曼谷出庭。他们指在被关押期间遭到殴打。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_korea_foreign_minister_ri" target="bbc-mirror">朝鲜任命李勇浩出任新的外务相</a>
-</h2>
-<p>李勇浩是一名职业外交官，从外务省副相的职位上提拔为外务相。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
