@@ -17,6 +17,107 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ipav?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新总统就职在即  解放军连续登陆作战演习</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）相关演习似乎是北京对台湾民进党主席蔡英文的最新警告。作为台湾新当选总统，蔡英文将于本月20日正式宣誓就任。她迄今传达的政治信息均强调台湾认同的重要性。</p>
+<p>
+随着1949年国民党军队在与中共军队的内战中失败，国民党政权迁往台北，中国大陆和台湾一直处于分离状态。北京始终视台湾为一个省份，期待重新统一，必要时不惜使用武力。</p>
+<p>
+据英文《中国日报》报道，本月在东南海某海域举行的多次演习中的最大演习由驻扎在福建的第31集团军的某团进行。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19264573/19264543" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19264543_404,00.jpg" alt="China Manöver der chinesischen Marine"></a>
+
+</div> 
+<p>
+本周二，中国中央电视台也播放了演习画面，展示直升机队发射导弹和火箭攻击地面目标、登陆部队抢攻海滩、士兵攀岩、射击、坦克隆隆驶过田野。</p>
+<p>
+《中国日报》援引一名中将称，实弹演习是集团军合成营作战能力的展示和检验。</p>
+<p>
+此前，中国军队喉舌《解放军报》和"中国军视网"也作了相关报道，称演习是"依托指挥信息系统聚合步兵、装甲兵、防化兵、炮兵等多兵种，以及两栖陆航特战等多种新型作战力量，采取立体登陆超距打击特战破袭"。 </p>
+<p>
+《中国日报》援引一名未透露姓名的军事专家报道说，目前的迅速发展和现代化已使解放军有能力在数小时内、在很少损失的情况下完成登陆作战行动。</p>
+<p>
+报道称，本月以来，人民解放军还至少在广东沿海和南海举行过类似军演。报道称，演习中使用了"野牛"重型气垫登陆船。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19264573/19264553" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19264553_404,00.jpg" alt="China Manöver der chinesischen Marine"></a>
+
+</div>
+<p>自蔡英文今年一月在大选中获胜以来，北京一再向台湾方面发出强硬信号，警告台北不得试图正式宣布台湾独立。国台办新近表示，任何改变现状的人都必须对台湾海峡的危机负责，警告蔡英文不要"添乱"。</p>
+<p>
+中国国防部周三否认有关新近的登陆作战军演有任何具体用意的说法，并表示，不要对军演做过度解读。国防部在网页上称，所有这些在东南沿海的演习都是根据年度计划安排例行军演，不争对任何特殊目标。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Ipan?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选：希拉里未能“甩掉”桑德斯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）希拉里·克林顿原本希望通过肯塔基州的初选扩大自己的领先优势，但结果并不如其所料。根据初步计票结果，克林顿获得了该州46.8%的选票，仅比桑德斯（46.3%）多出0.5%，就是说，克林顿比桑德斯仅多获得了不到2000张选票。不过克林顿还是扭转了此前数州接连挫败的局面。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%AF%E5%B0%BC%E6%A1%91%E5%BE%B7%E6%96%AF%E8%90%BD%E8%B4%A5%E7%9A%84%E8%83%9C%E5%88%A9%E8%80%85/a-19246799" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伯尼·桑德斯：落败的胜利者</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>民主党总统参选人初选结果已经呼之欲出，希拉里·克林顿胜券在握。不过，即便伯尼·桑德斯最终败下阵来，他所代表的左翼力量对于民主党和克林顿却依然会产生重大影响。 (15.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%A4%E5%B7%9E%E5%88%9D%E9%80%89-%E5%B8%8C%E6%8B%89%E9%87%8C%E5%8F%97%E6%8C%AB/a-19248527" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美两州初选 希拉里受挫</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国大选周二（5月10日）又逢初选。民主党总统参选人桑德斯击败希拉里赢得西维吉尼亚州党内初选。尽管如此，希拉里全国得票率遥遥领先，仍可能足以获得提名。另一方面，共和党参选人特朗普正在寻找一位"竞选伙伴"。 (11.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%A4%A7%E9%80%89%E5%85%9A%E5%86%85%E5%88%9D%E9%80%89%E5%A4%A7%E5%B1%80%E5%87%A0%E5%AE%9A/a-19233130" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美大选党内初选大局几定</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国下届总统选举党内初选周二在印第安纳州举行。共和党阵营，亿万富翁特朗普独占鳌头，党内对手纷纷退选；民主党阵营，持激进左翼立场的桑德斯下得一城，但仍恐难撼动热门人选、前国务卿希拉里·克林顿的优势地位。若无意外，特朗普和希拉里·克林顿将对决竞争下届总统。 (04.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+但在位于西海岸的俄勒冈州，胜利者则是桑德斯。据CNN、NBS等美国电视媒体报道，74岁的桑德斯在该州获得了53%的选票，克林顿得票47%。俄勒冈州同时也举行了共和党初选，目前特朗普是该党的唯一候选人。</p>
+<p>
+尽管桑德斯已无望在今年6月举行的民主党代表大会上得到多数支持而获提名竞选总统，但他在年轻选民中的支持度却持续高涨。因此只要他不放弃竞选，克林顿就难以得到所需的剩余选票。根据民调，在目前包括特朗普在内的所有参选人中，桑德斯的"好感得分"是最高的。</p>
+<p>
+<strong>决定性的加州和新泽西</strong></p>
+<p>
+今年2月从艾奥瓦州开始的美国总统大选党内初选，到现在已接近尾声。最后一场关键的初选将于6月7日进行，多个联邦州将在这一天举行初选，包括人口大州加利福尼亚和新泽西。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IpWW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：张德江访港 雨伞黄巾列违禁品</a>
 </h2>
 <p>
@@ -826,55 +927,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iopb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法医鉴定确认女尸为失踪中国女生</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社消息，上周警方在萨克森-安哈尔特州德绍地区（Dessau）发现的女尸确系失踪的中国女大学生李洋洁。据当地警方和检察院周一共同通报，法医经过鉴定已经认定尸体毫无疑问就是李洋洁。据悉，这位女学生头部遭到的重伤是致死的原因。此外尸检结果还显示，死者曾经受到性侵犯。<br><br>
-这位25岁的中国女留学生是在上周三失踪的。在出门跑步一直未归之后，李洋洁的邻居向警方报案。警方调查人员按照她平时习惯的跑步路线进行了沿线寻找。上周五下午，警方在距离李洋洁住处不远处的一片绿地上发现了一具女性尸体。<br><br>
-由于死者头部和面部遭受重伤损毁严重，调查人员一时无法确认死者身份。不过在当时人们就猜测，从身形来看，尸体很可能就是属于李洋洁。<br><br>
-为了调查这起暴力谋杀案，警方和检察院展开了全面调查。警方称，在圣灵降临节假期期间（即上周末和本周一），已经对死者身边的人进行了询问。但到目前为止，还没有发现任何非常有价值的目击者线索。</p>
-<p>
-中国驻德使馆当天通过官方网页发布消息称，已敦促德警方尽快查明案情，缉拿并严惩罪犯，以告慰遇害者及其家人。同时要求德方采取措施，切实保护中国公民的人身和财产安全。使馆方面同时表示，将继续密切关注案情进展并向德方提出进一步交涉。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IoOC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特：对中国要“柔和一点”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾新当选的总统罗德里戈·杜特尔特（Rodrigo Duterte）在周一举行了临时记者会。 谈到中菲在南中国海的主权争议问题时，他表示，“他们在那里的行为是非法的，不论他们愿不愿意相信”。<br><br>
-在选战时，杜特尔特曾说过，在对待中国的问题上，菲律宾人可以表现出柔和点。针对这一表述，他现在说，这并不是意味用主权声索换取经济和贸易利益，“我所说的柔和，是不要走向战争。”<br><br>
-新闻会之后，杜特尔特还首先会晤了日本大使，然后是中国大使，接下来还有以色列大使以及当地政商界高层。当记者问他何时会晤美国大使格德贝格（ Philip Goldberg）时，杜特尔特回答“还未安排时间”。他还表示，他非常重视同华盛顿的军事联盟关系，但不会仅依赖这一关系解决同中国在南海的主权争端。<br><br>
-会晤之后，中国驻菲律宾大使赵鉴华对记者说，对话很成功，“中方希望同他以及他的团队进行合作。”<br></p>
-<p>
-<strong>杜特尔特将铁腕治国</strong></p>
-<p>
-杜特尔特在竞选总统的选战中曾将"国内安全"作为首要议题。这位达沃市市长承诺说，要在上任后半年内让菲律宾摆脱毒品、犯罪和腐败。5月9日的总统选举中，杜特尔特 
-<a href="http://dw.com/zh/%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E8%B5%A2%E5%BE%97%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE/a-19246230">最终胜出</a> 。<br><br>
-刚刚过去的周日（5月15日）作为准总统的杜特尔特在胜选后首次举行记者会，宣布在6月30日就职后将实施的一系列政策，其中包括重新引入死刑，以及赋予警察在执法时瞄准击毙危险犯罪分子的权力。菲律宾于2006年废除了死刑。<br><br>
-现年71岁的杜特尔特表示，他的目标是人人守法、社会安定，为此每个公民的自由要受到限制。杜特尔特计划在菲律宾实行夜间在公共场所禁酒，以及在酒店餐厅等场所禁烟。<br><br></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19259940/19259887" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19259887_401,00.jpg" alt="Philippinen Präsidentschaftswahl Wahlplakat Rodrigo Duterte" title="国内安全是杜特尔特的首要议题"></a>
-<p>国内安全是杜特尔特的首要议题</p>
-</div>
-<p><br><br>
-此外，这位菲律宾准总统还向一直活跃在该国南部的极端穆斯林反叛武装阿布沙耶夫发出最后通牒。杜特尔特勒令阿布沙耶夫立即释放所有人质并向政府投降，否则该武装必将面临严重后果。<br><br>
-阿布沙耶夫几十年来试图扩大势力范围，并屡屡制造恐怖袭击让民众不得安宁。阿布沙耶夫靠绑架人质和索取赎金负担该组织的经济支出。今年4月，阿布沙耶夫斩首了一名加拿大人质。<br><br>
-即将上任的菲律宾总统杜特尔特在过去近30年内任达沃市（Davao）市长。他在市长任期内以毫无留情地打击犯罪闻名。人权组织批评杜特尔特的铁腕治安，指责其将情节较轻的犯罪分子也一律置于死地的残暴政策。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
