@@ -214,7 +214,7 @@ Kuka集团还说，集团董事会和监事会将开始对此评估，之后会�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IpjS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国楼市今年以来持续走高</a>
 </h2>

@@ -69,13 +69,13 @@
 </h2>
 <p>中国商务部有关负责人说，美国频繁限制其他国家钢铁产品进入美国市场的做法背离了世贸组织的自由贸易原则，阻碍了钢铁产品正常的国际贸易。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160518_entertainment_tetris_film_china" target="bbc-mirror">“俄罗斯方块”科幻三部曲将在中国开拍</a>
 </h2>
 <p>这部片子也是“Threshold环球影业”的第一个项目，耗资达8000万美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_shanghai_world_bank_teaching" target="bbc-mirror">世界银行：上海中学独秀 教学质量优先</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>今年已经有逾百万头家畜被冻死、饿死。“白灾”这个奇特的天气现象、这个无声的杀手，也威胁着牧民传统的生活方式。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_intellectual_loyalty" target="bbc-mirror">中共“加强对大学和学者思想控制”</a>
 </h2>
