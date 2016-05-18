@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160518_entertainment_tetris_film_china" target="bbc-mirror">“俄罗斯方块”科幻三部曲将在中国开拍</a>
+</h2>
+<p>这部片子也是“Threshold环球影业”的第一个项目，耗资达8000万美元。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_shanghai_world_bank_teaching" target="bbc-mirror">世界银行：上海中学独秀 教学质量优先</a>
 </h2>
 <p>世界银行发表的报告说，中国上海市的教育成功，学校的教学质量是最关键因素。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>中国中央财政部发出通知，继续通过关税优惠刺激钢铁出口，并拨出1000亿元的专项补助支持化解过剩产能。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_alibaba_us_anti-counterfeit_iacc" target="bbc-mirror">阿里巴巴：IACC暂停其会员资格是“错误的一步”</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国全国人大委员长张德江第二天“巡视香港”，出席“一带一路高峰论坛”。警方持续严密布防。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_911_bill_saudi" target="bbc-mirror">美参院通过法案 911死者家属可起诉沙特政府</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_edward_lin_court_spy" target="bbc-mirror">台裔美国海军军官首次出庭不认间谍罪</a>
 </h2>
 <p>被美国军方指控为“外国”担任间谍的台湾裔美国海军军官林介良在诺福克海军基地军事法庭首次出庭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_myanmar_sanctions" target="bbc-mirror">美国财政部解除大部分对缅甸金融制裁</a>
-</h2>
-<p>美国财政部代理国务次卿亚当·祖宾宣布解除大部分对缅甸银行制裁，但是还有部分企业继续保留在制裁名单中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
