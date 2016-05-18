@@ -39,7 +39,7 @@
 </h2>
 <p>被美国军方指控为“外国”担任间谍的台湾裔美国海军军官林介良在诺福克海军基地军事法庭首次出庭。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_myanmar_sanctions" target="bbc-mirror">美国财政部解除大部分对缅甸金融制裁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>全球最大邮轮“海洋和谐号”抵达英国南安普敦港。“海洋和谐号”邮轮22日将从南安普敦开始首航前往巴塞罗那。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_brexit_uk_uni" target="bbc-mirror">调查：脱欧会让英国大学吸引力下降</a>
 </h2>
