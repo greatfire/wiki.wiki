@@ -63,7 +63,7 @@
 </h2>
 <p>一周多来雷洋案件不仅成为中国媒体报道焦点之一，普通公民对这一悲剧持续关注热议，涉及中国特色的法治建设信念。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_nigeria_first_girl_found" target="bbc-mirror">“第一名被绑女孩在尼日利亚被找到”</a>
 </h2>
