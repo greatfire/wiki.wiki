@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_state_media_facebook" target="bbc-mirror">中国官媒脸书赞数超越CNN与纽约时报</a>
+</h2>
+<p>中国官媒中国中央电视台在Facebook（脸书）开设的粉丝专页按赞人数超越美国有线电视新闻网（CNN），《人民日报》粉丝数也超越《纽约时报》。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
 </h2>
 <p>台湾新总统蔡英文将在星期五（5月20日）宣誓就职，中国方面的军事演习被普遍看成是向台湾发出强硬信息。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国中央财政部发出通知，继续通过关税优惠刺激钢铁出口，并拨出1000亿元的专项补助支持化解过剩产能。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_alibaba_us_anti-counterfeit_iacc" target="bbc-mirror">阿里巴巴：IACC暂停其会员资格是“错误的一步”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯在即 法国将设禁飞区严控无人机</a>
-</h2>
-<p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯：法国将设禁飞区并严控无人机</a>
 </h2>
 <p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
 <p>
