@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_nigeria_first_girl_found" target="bbc-mirror">“第一名被绑女孩在尼日利亚被找到”</a>
+</h2>
+<p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_zika_europe_who" target="bbc-mirror">世界卫生组织:寨卡病毒今夏会蔓延至欧洲</a>
 </h2>
 <p>世界卫生组织说，寨卡病毒可能今年夏天会蔓延到欧洲，不过在欧洲爆发的可能性并不高。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>今年已经有逾百万头家畜被冻死、饿死。“白灾”这个奇特的天气现象、这个无声的杀手，也威胁着牧民传统的生活方式。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_intellectual_loyalty" target="bbc-mirror">中共“加强对大学和学者思想控制”</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>中国最大的电商平台阿里巴巴近日回应本周一被暂停国际反假联盟（IACC）的会员资格时称，这是IACC“朝错误的方向迈出了一步”，但不会影响阿里打假的决心。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_canada_wildfire_oil_sands" target="bbc-mirror">加拿大丛林大火：油砂行业损失将近10亿加元</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_hongkong_zhang_dejiang_morning" target="bbc-mirror">张德江访港：一带一路论坛于严密保安中召开</a>
 </h2>
 <p>中国全国人大委员长张德江第二天“巡视香港”，出席“一带一路高峰论坛”。警方持续严密布防。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_911_bill_saudi" target="bbc-mirror">美参院通过法案 911死者家属可起诉沙特政府</a>
-</h2>
-<p>美国参议院通过了名为“反支持恐怖主义者”法案，该法案的目的是允许911事件受害者及其家属起诉沙特等外国政府。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
