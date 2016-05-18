@@ -45,7 +45,7 @@
 </h2>
 <p>美国财政部代理国务次卿亚当·祖宾宣布解除大部分对缅甸银行制裁，但是还有部分企业继续保留在制裁名单中。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯在即 法国将设禁飞区严控无人机</a>
 </h2>
