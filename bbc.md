@@ -75,7 +75,7 @@
 </h2>
 <p>被美国军方指控为“外国”担任间谍的台湾裔美国海军军官林介良在诺福克海军基地军事法庭首次出庭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_myanmar_sanctions" target="bbc-mirror">美国财政部解除大部分对缅甸金融制裁</a>
 </h2>
