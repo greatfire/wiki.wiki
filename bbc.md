@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_hongkong_zhang_dejiang_morning" target="bbc-mirror">张德江访港：一带一路论坛于严密保安中召开</a>
+</h2>
+<p>中国全国人大委员长张德江第二天“巡视香港”，出席“一带一路高峰论坛”。警方持续严密布防。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_911_bill_saudi" target="bbc-mirror">美参院通过法案 911死者家属可起诉沙特政府</a>
 </h2>
 <p>美国参议院通过了名为“反支持恐怖主义者”法案，该法案的目的是允许911事件受害者及其家属起诉沙特等外国政府。</p>
@@ -45,19 +51,19 @@
 </h2>
 <p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯：法国将设禁飞区并严控无人机</a>
 </h2>
 <p>法国当局将在10个赛场以及训练场设立禁飞区，并在大多数15场比赛中使用反无人机技术。当局还针对人群可能遭受生化武器袭击开展训练。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
 </h2>
 <p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_hk_zhang_visit" target="bbc-mirror">视频：张德江访问香港首日片段</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_korea_foreign_minister_ri" target="bbc-mirror">朝鲜任命李勇浩出任新的外务相</a>
 </h2>
 <p>李勇浩是一名职业外交官，从外务省副相的职位上提拔为外务相。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_han_kang_man_booker" target="bbc-mirror">韩国作家韩江以小说《素食者》获国际布克奖</a>
-</h2>
-<p>韩国女作家韩江凭借小说《素食者》（The Vegetarian)获2016年国际布克奖( Man Booker)。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
