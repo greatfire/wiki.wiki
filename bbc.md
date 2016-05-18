@@ -21,7 +21,7 @@
 </h2>
 <p>据新华社消息，中国国家主席习近平周二（17号）在哲学社会科学工作座谈会上强调要结合中国特色社会主义实践，加快构建中国特色哲学社会科学。法新社称，习意在文化界加强权威，并加强中共对大学的控制。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_lei_yang_procuratorate" target="bbc-mirror">雷洋妻子向北京市检报案　兰州大学生被殴同成焦点</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国全国人大委员长张德江第二天“巡视香港”，出席“一带一路高峰论坛”。警方持续严密布防。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_911_bill_saudi" target="bbc-mirror">美参院通过法案 911死者家属可起诉沙特政府</a>
 </h2>
