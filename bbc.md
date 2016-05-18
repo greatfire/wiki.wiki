@@ -27,7 +27,7 @@
 </h2>
 <p>美国参议院通过了名为“反支持恐怖主义者”法案，该法案的目的是允许911事件受害者及其家属起诉沙特等外国政府。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_trump_nkorea" target="bbc-mirror">特朗普称愿与金正恩对话促朝鲜放弃核计划</a>
 </h2>

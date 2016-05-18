@@ -32,19 +32,19 @@
 </h2>
 <p>新闻网站“拦截”宣布将公布NSA的全部内部通讯简报。这些简报记录员工的日常生活，也为一些已知行动增添了新的内幕和细节。斯诺登泄密档案中就包括大量内刊文章。                Jimmy Chalk for The New York Times                格伦·格林沃尔德2014年在家乡里约热内卢。他帮助创建了“拦截”网站。                华盛顿——在2012年3月，美国国家安全局（National Security Agency，简称NSA）的绝密内部通讯刊登了一份大卫·莱特曼(David Letterman)风格的清单，列出了官员们应该读读这份...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/cc18kato/" target="nyt-mirror">金正恩吹嘘拥核，习近平与奥巴马怎么办？</a>
 </h2>
 <p>朝鲜在劳动党七大上宣布成为核武国家，同时向美国释放友好信号。对中国，朝鲜的态度则依旧冷淡。七大之后朝鲜与中美日韩各方的关系将如何变化，值得关注。                Korean Central News Agency, via Reuters                金正恩在朝鲜执政党劳动党的代表大会上讲话。                美国总统巴拉克·奥巴马将在5月底访问日本出席七国集团会议期间专门去一趟广岛这座曾遭遇核轰炸的城市，表示哀悼，发表讲话。这是美国总统第一次访问广岛，对日本外交来说则意味着一次重要突破。在人类历史上，美国是唯一使用过核武器的国家，日本则是唯一遭...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160518/c18hongkong/" target="nyt-mirror">张德江访问香港遭遇民众抗议</a>
 </h2>
 <p>全国人大常委会委员长张德江周二抵香港，遭遇民主派人士抗议。张还被指任广东省委书记时掩盖SARS疫情，贻祸香港。他在周二提及SARS，港人愤怒。                Jerome Favre/European Pressphoto Agency                全国人民代表大会常务委员会委员长张德江周二在香港。                                    Jerome Favre/European Pressphoto Agency                    周二，针对张德江的抗议。2003年，他忽视了对广东省内SARS疫情的控制。疫...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/c18northkorea/" target="nyt-mirror">朝鲜任命新外交部长，曾领衔朝核谈判</a>
 </h2>
