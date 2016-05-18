@@ -38,13 +38,13 @@
 </h2>
 <p>朝鲜在劳动党七大上宣布成为核武国家，同时向美国释放友好信号。对中国，朝鲜的态度则依旧冷淡。七大之后朝鲜与中美日韩各方的关系将如何变化，值得关注。                Korean Central News Agency, via Reuters                金正恩在朝鲜执政党劳动党的代表大会上讲话。                美国总统巴拉克·奥巴马将在5月底访问日本出席七国集团会议期间专门去一趟广岛这座曾遭遇核轰炸的城市，表示哀悼，发表讲话。这是美国总统第一次访问广岛，对日本外交来说则意味着一次重要突破。在人类历史上，美国是唯一使用过核武器的国家，日本则是唯一遭...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160518/c18hongkong/" target="nyt-mirror">张德江访问香港遭遇民众抗议</a>
 </h2>
 <p>全国人大常委会委员长张德江周二抵香港，遭遇民主派人士抗议。张还被指任广东省委书记时掩盖SARS疫情，贻祸香港。他在周二提及SARS，港人愤怒。                Jerome Favre/European Pressphoto Agency                全国人民代表大会常务委员会委员长张德江周二在香港。                                    Jerome Favre/European Pressphoto Agency                    周二，针对张德江的抗议。2003年，他忽视了对广东省内SARS疫情的控制。疫...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/c18northkorea/" target="nyt-mirror">朝鲜任命新外交部长，曾领衔朝核谈判</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>八位知识界人士回忆了他们目睹和亲历的文革。文革爆发时，他们中的很多人正值少年。文革的荒诞与暴力改变了许多人的一生。这里呈现的，是他们的文革遭遇。                Adam Dean for The New York Times                陈其钢上月在北京。                1966年，毛泽东重操对共产党的控制权，开启了中国混乱和痛苦的十年。50年过去了，那个时代的后果仍然影响着社会的各个层面。我们在网上让读者用英文或中文提供他们的家庭如何受文化大革命影响的故事，供大家分享。我们的记者也采访了见证了文化大革命的学者和作家。以下是他们的故事。陈其钢，...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160517/t17europetravel/" target="nyt-mirror">这样去欧洲，安全又无忧</a>
 </h2>

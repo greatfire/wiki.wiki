@@ -21,7 +21,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿在肯塔基州预选中宣布获胜，而同她角逐的另外一位民主党候选人伯尼·桑德斯宣布在俄勒冈州获胜。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
 </h2>
