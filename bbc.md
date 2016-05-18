@@ -57,7 +57,7 @@
 </h2>
 <p>《泰晤士报》周三（5月18日）报道了香港当局在中国人大常委会委员长张德江访问期间严防抗议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_myanmar_economic_sanctions_eases" target="bbc-mirror">美国进一步放松对缅甸的经济制裁措施</a>
 </h2>
