@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_zika_europe_who" target="bbc-mirror">世界卫生组织:寨卡病毒今夏会蔓延至欧洲</a>
+</h2>
+<p>世界卫生组织说，寨卡病毒可能今年夏天会蔓延到欧洲，不过在欧洲爆发的可能性并不高。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_reactions" target="bbc-mirror">中国对美提高中国钢铁进口关税表示不满</a>
 </h2>
 <p>中国商务部有关负责人说，美国频繁限制其他国家钢铁产品进入美国市场的做法背离了世贸组织的自由贸易原则，阻碍了钢铁产品正常的国际贸易。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>世界银行发表的报告说，中国上海市的教育成功，学校的教学质量是最关键因素。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_hilary_sanders_usa_election" target="bbc-mirror">美国选举：希拉里险胜肯塔基桑德斯胜俄勒冈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_911_bill_saudi" target="bbc-mirror">美参院通过法案 911死者家属可起诉沙特政府</a>
 </h2>
 <p>美国参议院通过了名为“反支持恐怖主义者”法案，该法案的目的是允许911事件受害者及其家属起诉沙特等外国政府。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_trump_nkorea" target="bbc-mirror">特朗普称愿与金正恩对话促朝鲜放弃核计划</a>
-</h2>
-<p>美国共和党总统候选人特朗普表示，他愿意与朝鲜领导人金正恩举行会谈，试图阻止平壤继续开展其核计划。但是他没有披露计划详情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
