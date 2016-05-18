@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160518/c18fd-trumpnk/" target="nyt-mirror">特朗普谈阻止朝鲜核计划：愿与金正恩直接会谈</a>
+</h2>
+<p>特朗普表示如果当选总统，他愿与朝鲜独裁者金正恩直接会谈，以阻止朝鲜继续实施核计划；同时他会对朝鲜的盟友中国施加压力，要求后者帮助遏制朝鲜的核野心。                Lucas Jackson/Reuters                本周二，唐纳德·J·特朗普在纽约接受路透社记者的采访之后。                唐纳德·J·特朗普(Donald J. Trump)本周二提出要让美国外交政策进行另外一项重大转变。他表示，如果当上总统，他愿与朝鲜独裁者金正恩(Kim Jong-un)进行直接会谈。在接受路透社(Reuters)采访时，特朗普说，在阻止朝鲜核计划的努力中，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160518/t18inquiry/" target="nyt-mirror">美国司法部对俄罗斯兴奋剂事件展开调查</a>
 </h2>
 <p>美国司法部针对俄罗斯兴奋剂事件展开调查，此事也将可能从体育界争议上升为刑事案件；检方试图确立密谋和诈骗的罪名，但可能面临从俄国获取证据证人的困难。                Sergei Savostyanov\TASS, via Getty Images                俄罗斯体育部长维塔利·穆特科表示，一些俄罗斯官员、教练和运动员犯下了“严重的错误”，但他既没有点明是什么错误，也没有承认政府与之有任何关联。                                    Emily Berl for The New York Times               ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160516/c16china/" target="nyt-mirror">令计划被起诉，涉受贿等三宗罪</a>
 </h2>
 <p>中国检察机关以涉嫌受贿、非法获取国家秘密和滥用职权的罪名，起诉了中共前高层官员令计划。中国政府还在寻求美国遣返其弟令完成，后者在美拥有房产，可能向美寻求庇护。                    Lintao Zhang/Getty Images                    令计划以涉嫌受贿、非法获取国家秘密和滥用职权的罪名遭到起诉。他曾担任中共中央办公厅主任，职务类似于白宫幕僚长。                    北京——根据中国官方媒体新华社上周五的报道，检察机关以涉嫌受贿、非法获取国家秘密和滥用职权的罪名起诉了曾位居中国共产党最高层官员之列的令计划。在习近平主席及其盟友...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160516/t16venezuela/" target="nyt-mirror">委内瑞拉医院危机：缺水断电中的绝望与死亡</a>
-</h2>
-<p>委内瑞拉的经济危机给该国医疗系统带来灾难性后果：设备损坏，药品不足，断水断电已成家常便饭，新生儿死亡率急速攀升。很多人入院时很健康，最后却死在医院。                Meridith Kohut for The New York Times                                                    Meridith Kohut for The New York Times                    15岁的约里扎·罗亚患有脑部肿瘤，正在路易斯·拉兹蒂医院等待手术，手术因为缺乏x光扫描设备被延迟。               ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
