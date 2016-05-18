@@ -21,7 +21,7 @@
 </h2>
 <p>这部片子也是“Threshold环球影业”的第一个项目，耗资达8000万美元。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_shanghai_world_bank_teaching" target="bbc-mirror">世界银行：上海中学独秀 教学质量优先</a>
 </h2>
