@@ -21,7 +21,7 @@
 </h2>
 <p>这部片子也是“Threshold环球影业”的第一个项目，耗资达8000万美元。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_shanghai_world_bank_teaching" target="bbc-mirror">世界银行：上海中学独秀 教学质量优先</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>近四年来访问香港的最高中国领导人张德江称，希望香港“更加积极主动地参与到国家发展战略中来”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160518_fooc_mongolia_deadly_dzud" target="bbc-mirror">记者来鸿：蒙古草原无情肆虐的无声杀手</a>
 </h2>
