@@ -21,7 +21,7 @@
 </h2>
 <p>据新华社消息，中国国家主席习近平周二（17号）在哲学社会科学工作座谈会上强调要结合中国特色社会主义实践，加快构建中国特色哲学社会科学。法新社称，习意在文化界加强权威，并加强中共对大学的控制。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_lei_yang_procuratorate" target="bbc-mirror">雷洋妻子向北京市检报案　兰州大学生被殴同成焦点</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>加拿大一家民间智库的报告指出，最近发生的艾伯塔麦克默里堡林火已经为当地油砂行业造成9.85亿加元的损失。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_ma_ying_jeou_video" target="bbc-mirror">卸任前两天马英九拍自嘲影片回应网友批评引热议</a>
 </h2>
 <p>即将卸任的台湾总统马英九周三在他的Facebook发表一段影片，以自嘲方式回应网友八年来的批评，三小时内浏览次数已超过80万。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_tax_raise" target="bbc-mirror">美国宣布将中国钢铁进口关税提高522%</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国参议院通过了名为“反支持恐怖主义者”法案，该法案的目的是允许911事件受害者及其家属起诉沙特等外国政府。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_trump_nkorea" target="bbc-mirror">特朗普称愿与金正恩对话促朝鲜放弃核计划</a>
 </h2>
