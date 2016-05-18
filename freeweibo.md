@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM //@法律人童朝平://@夏伯多禄: [话筒][围观][怒]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3976444121719002" target="freeweibo-mirror">#网友播报#【四川抗议一本录取率全国垫底 数名家长教育厅请愿…</a>
 </h2>
