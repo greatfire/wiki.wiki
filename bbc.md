@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
+</h2>
+<p>台湾新总统蔡英文将在星期五（5月20日）宣誓就职，中国方面的军事演习被普遍看成是向台湾发出强硬信息。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160518_press_review_hongkong" target="bbc-mirror">英媒：香港当局“粘贴铺路石”防止街头抗议</a>
 </h2>
 <p>《泰晤士报》周三（5月18日）报道了香港当局在中国人大常委会委员长张德江访问期间严防抗议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_ioc_samples_rio" target="bbc-mirror">国际奥委会：31名运动员或将与里约奥运无缘</a>
 </h2>
 <p>来自6个项目的31名运动员，对其在参加2008年北京奥运会时提取的药检样本检测呈阳性,将面临重新药检。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_hk_zhang_visit" target="bbc-mirror">视频：张德江访问香港首日片段</a>
-</h2>
-<p>中国全国人大常委会委员长张德江5月17日开始访问香港3天。香港警方戒备森严阻拦示威者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
