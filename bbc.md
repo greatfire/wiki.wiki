@@ -117,7 +117,7 @@
 </h2>
 <p>美国解除了更多的针对缅甸的经济制裁措施，以表示对缅甸在经历数十年军事独裁后开始政治改革的支持。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_zhang_dejiang_hongkong_visit_reax" target="bbc-mirror">瓶颈期的香港未能再收到“礼包”</a>
 </h2>
