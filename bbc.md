@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_un_lgbt_aids_islamic" target="bbc-mirror">联合国艾滋病大会在即 同志团体被禁参加</a>
+</h2>
+<p>由于代表51个穆斯林国家的“伊斯兰合作组织”提出要求，11个同性恋、跨性别组织无法参加下个月的艾滋病大会。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪拟收购阿斯顿维拉</a>
 </h2>
 <p>刚刚从英超联赛降级的阿斯顿维拉队可能会被一位中国富豪收购，预计到本周末将以6000万英镑的价格成交。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾新总统蔡英文将在星期五（5月20日）宣誓就职，中国方面的军事演习被普遍看成是向台湾发出强硬信息。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160518_press_review_hongkong" target="bbc-mirror">英媒：香港当局“粘贴铺路石”防止街头抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_canada_wildfire_oil_sands" target="bbc-mirror">加拿大丛林大火：油砂行业损失将近10亿加元</a>
 </h2>
 <p>加拿大一家民间智库的报告指出，最近发生的艾伯塔麦克默里堡林火已经为当地油砂行业造成9.85亿加元的损失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_ma_ying_jeou_video" target="bbc-mirror">卸任前两天马英九拍自嘲影片回应网友批评引热议</a>
-</h2>
-<p>即将卸任的台湾总统马英九周三在他的Facebook发表一段影片，以自嘲方式回应网友八年来的批评，三小时内浏览次数已超过80万。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
