@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IpjS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国楼市今年以来持续走高</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上个月，中国国内房价出现两年来最快增长，除大中城市外，各地区中心城镇房价也呈加快走高趋势，显示中国楼市广泛复苏。</p>
+<p>
+不过，除深沪两市继续保持最热房市地位外，迹象显示，新近收紧政策的出台正开始导致城市住宅需求减少。</p>
+<p>
+路透社根据中国国家统计局公布的数据测算出，今年4月份，列入统计的中国70座大中城市房价同比平均上涨6.2%，3月份是4.9%。这是2014年4月份以来的最快增长。其中，有46个城市房价上涨，3月份是40个。</p>
+<p>
+中国楼市去年以来的复苏成为这个全球第二大经济体目前不多的亮点之一。受全球经济调整和需求减少的影响，中国国民经济增长速度正逐渐放缓。 不过，国内房价普遍上涨也使决策者感到忧虑。他们已公开警告放贷过度宽松。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19265102/18071021" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18071021_404,00.jpg" alt="Negative Preisentwicklung auf dem Wohnungsmarkt in China 18.11.2014 Peking" title="几年来，中国房市犹如过山车，常人难料"></a>
+<p>几年来，中国房市犹如过山车，常人难料</p>
+</div>
+<p>深、沪两市依然是最热房市，但房价增速有所放缓。与3月份相比，深圳增幅2.3%（3月份是3.7%）；上海增幅3.1%（3月份是3.6%）。沪深两市新近均推出紧缩措施以打击炒房，其中包括收紧对二手房的借贷。3月下旬，两市均提高了对购买非自住房的首付比例。</p>
+<p>
+房地产人士称，自政策收紧以来，沪深两地售房数量减少了60%以上。</p>
+<p>
+中国政府去年出台支持楼市措施，导致下半年起房市迅速复苏，许多小城市虽尚未解决供过于求的问题，当地政府仍争先恐后采取更多刺激楼市做法。二、三线城市的房地产专业人士指出，房价回复的主要原因是当局的扶持房市政策。</p>
+<p>
+根据中国有关部门上周六提供的数据，今年1月至4月，房产交易量上升36.5%，创下3年来最高纪录。4月份，房地产投资增长9.7%，与3月份持平；开发商继续投放新项目，以回应房价上涨。对总体增速放缓的中国国民经济来说，这是迫切需要的一大推动力。</p>
+<p>
+<em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IpjC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九自称“宝宝”卖萌 网友反响积极</a>
 </h2>
 <p>
@@ -194,7 +227,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ipan?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选：希拉里未能“甩掉”桑德斯</a>
 </h2>
@@ -722,42 +755,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IozX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”爆炸案嫌犯：“我是人，不是动物！”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社5月17日报道说，被泰国警方指控参与制造去年曼谷"四面佛"爆炸案的两位来自中国的维吾尔嫌犯当天被押送曼谷军事法庭受审。其中一名嫌犯阿德姆·卡拉达格（Adem Karadag）赤脚戴着脚铐经过法庭外围聚的记者和摄像师时，突然大喊："我不是动物！"阿德姆·卡拉达格情绪极为激动、浑身颤抖。两名泰国警员随后将其带进法庭。阿达姆·卡拉达格还高喊："我是人，我是人！"</p>
-<p>
-<b>先认罪再翻供</b></p>
-<p>
-去年8月17日曼谷"四面佛"发生爆炸事件，导致20人死亡，100多人受伤。死者中包括5名来自中国大陆和2名来自香港的游客。"四面佛"几乎是外国游客必到的曼谷景点。泰国警方、军方和部分安全事务专家经过监控录像等线索分析后，均认为作案嫌疑人包括来自中国新疆的维吾尔人阿德姆·卡拉达格和玉苏甫·米尔艾力（Yusufu Mieraili）。爆炸行动策划者的动机可能是报复曼谷政府去年将100多名维人遣返中国。</p>
-<p>
-周二（5月17日）上述两位嫌疑人是被送上法庭出席庭审的指证环节。两人均否认指控。玉苏甫·米尔艾力在法庭外走下警车时面无表情地喊道："我们是无辜的，救救我们，人权到哪去了？"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19262255/18743052" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18743052_401,00.jpg" alt="Thailand Bangkok Erawan-Schrein Tatort Anschlag" title="曼谷“四面佛”爆炸案发生后（摄于2015年9月）"></a>
-<p>曼谷“四面佛”爆炸案发生后（摄于2015年9月）</p>
-</div> <p>
-泰国警方此前宣布，两位维人嫌犯均已认罪。今年2月，卡拉达格的律师楚查特·坎派（Schoochart Kanpai）表示，当事人说承认指控是因为泰国警方刑讯逼供，现在当事人坚决翻供。另一名嫌犯玉苏甫·米尔艾力也否认指控。楚查特·坎派等律师还表示，目前有250多名证人会陆续出庭作证。楚查特·坎派希望庭审在今年年底前结束，不过也可能再持续一年。</p>
-<p>
-<b>泰国担心旅游业受创</b></p>
-<p>
-"四面佛"爆炸案的发生，让泰国方面担心旅游业受到影响。由于泰国警方确认的嫌犯的维吾尔人身份，也让中国新疆的维汉矛盾以及恐怖威胁再度成为被关注的话题。新疆维吾尔自治区的维人不满北京的强硬统治以及汉人在多领域比维人占优势的现状。北京政府则强调一贯实行的少数民族优惠政策以及对新疆经济和社会民生方面改善作出的成绩。</p>
-<p>
-自金水桥汽车冲撞事件、昆明火车站暴力袭击、乌鲁木齐火车南站暴力恐袭、乌鲁木齐早市爆炸案等一系列确认或涉嫌由维人制造的袭击事件的发生，北京发面愈加加强在新疆的安全监控和保障。</p>
-<p>
-曼谷"四面佛"爆炸案后，三名维吾尔人被列入泰国入境管理部门的"特别监控名单"。印度权威英文媒体"今日印度"（India Today）在线版上个月报道说，这一名单上的其中一位持土耳其护照的维人阿里·亚尔钦·埃尔金（ Ali Yalcin Ergin）今年3月两次入境泰国并短暂逗留。"曼谷邮报"（Bangkok Post）援引消息来源说，埃尔金或计划在东盟国家地区制造袭击，伤害中国的利益。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IozX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“四面佛”案嫌犯：“我是人，不是动物！”</a>
 </h2>
 <p>
 <p>
