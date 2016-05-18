@@ -93,7 +93,7 @@
 </h2>
 <p>今年已经有逾百万头家畜被冻死、饿死。“白灾”这个奇特的天气现象、这个无声的杀手，也威胁着牧民传统的生活方式。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_intellectual_loyalty" target="bbc-mirror">中共“加强对大学和学者思想控制”</a>
 </h2>
