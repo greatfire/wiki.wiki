@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_intellectual_loyalty" target="bbc-mirror">中共“加强对大学和学者思想控制”</a>
+</h2>
+<p>据新华社消息，中国国家主席习近平周二（17号）在哲学社会科学工作座谈会上强调要结合中国特色社会主义实践，加快构建中国特色哲学社会科学。法新社称，习意在文化界加强权威，并加强中共对大学的控制。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_lei_yang_procuratorate" target="bbc-mirror">雷洋妻子向北京市检报案　兰州大学生被殴同成焦点</a>
 </h2>
 <p>本月初被北京昌平警方扣押期间突然死亡的雷洋，其妻子于周一向北京市人民检察院提交刑事报案书。另外，兰州两名大学生被警方殴打亦被广泛讨论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">伊拉克首都巴格达连环爆炸导致数十人丧生</a>
 </h2>
 <p>伊拉克首都巴格达发生三起炸弹爆炸，至少造成53人死亡、100多人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_syria_us_russia" target="bbc-mirror">世界大国举行会议 推动叙利亚和平进程</a>
-</h2>
-<p>这次会议由美国和俄罗斯主持，主要议程据信将集中在恢复停火以及改善人道救援物资的流动方面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
