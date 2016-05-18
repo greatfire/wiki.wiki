@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/cc19nie/" target="nyt-mirror">聂元梓文革后的半生点滴</a>
+</h2>
+<p>原“红卫兵领袖”聂元梓出狱后，她如何看待自己当年牵头写的第一张文革大字报？她又是如何反思文革的罪恶与教训？她在本文作者的帮助下有了一个窝，写下回忆录。                Photo by Liu Ruo                近日，聂元梓（右）与当年跟随她的北大历史系学生王复兴。                                    Photo by Liu Ruo                    几年前，聂元梓伏案翻阅材料。                    一个臭名昭著、十恶不赦的乱世狂女、北大灾星、阴谋家、野心家是绝对没有发言权的。她只能被监...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/c19china/" target="nyt-mirror">中国势力难服港台人心</a>
+</h2>
+<p>香港人周三继续对来访的张德江发起集会抗议。在台湾，对北京态度谨慎的蔡英文也将在本周正式就任总统。中国正在变得空前强大，却难在香港台湾赢得人心。                Dale De La Rey/Agence France-Presse — Getty Images                周三，中国高级官员张德江访问期间，香港的一场亲民主抗议。                                    Sam Yeh/Agence France-Presse — Getty Images                    周三，台湾台北，蔡英文总统就职仪式的彩排...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160518/c18nsa/" target="nyt-mirror">新闻网站公布美国国安局绝密内刊</a>
 </h2>
 <p>新闻网站“拦截”宣布将公布NSA的全部内部通讯简报。这些简报记录员工的日常生活，也为一些已知行动增添了新的内幕和细节。斯诺登泄密档案中就包括大量内刊文章。                Jimmy Chalk for The New York Times                格伦·格林沃尔德2014年在家乡里约热内卢。他帮助创建了“拦截”网站。                华盛顿——在2012年3月，美国国家安全局（National Security Agency，简称NSA）的绝密内部通讯刊登了一份大卫·莱特曼(David Letterman)风格的清单，列出了官员们应该读读这份...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160517/c17krastev/" target="nyt-mirror">普京为何纵容腐败</a>
 </h2>
 <p>对威权主义政权来说，打击腐败和与腐败合作哪一个更好？对这个问题，习近平和普京给出了截然不同的答案。                    Markus Schwarze                    伊万·克拉斯捷夫                     保加利亚索非亚——所谓的巴拿马文件(Panama Papers)前不久遭泄露一事引出了大量问题，其中一个是：对威权主义政权来说，打击腐败和与腐败合作，哪个更好？中国国家主席习近平和俄罗斯总统弗拉基米尔·V·普京(Vladimir V. Putin)给出了两种截然不同的答案。习近平称腐败是中国共产党统治面临的一个事关存亡的威胁，并于2...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160517/t17transplant/" target="nyt-mirror">美国首例阴茎移植术：患者有望重获性功能</a>
-</h2>
-<p>因患癌症而被切除阴茎的男子接受了美国首例阴茎移植手术，有望恢复75%的器官功能。在美国，伤残军人是该移植手术的主要目标，以帮助有心理创伤的老兵回归正常生活。                Kayana Szymczak for The New York Times                本月，手术团队的带头人迪肯·高（左）和柯蒂斯·L·塞特鲁洛在麻省总医院。                一名因为罹患癌症而被切除阴茎的男子在波士顿的麻省总医院(Massachusetts General Hospital)接受了美国首例阴茎移植手术。托马斯·曼宁(Thomas Manning)现年64岁...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160517/c17voices/" target="nyt-mirror">文革亲历者讲述文革</a>
-</h2>
-<p>八位知识界人士回忆了他们目睹和亲历的文革。文革爆发时，他们中的很多人正值少年。文革的荒诞与暴力改变了许多人的一生。这里呈现的，是他们的文革遭遇。                Adam Dean for The New York Times                陈其钢上月在北京。                1966年，毛泽东重操对共产党的控制权，开启了中国混乱和痛苦的十年。50年过去了，那个时代的后果仍然影响着社会的各个层面。我们在网上让读者用英文或中文提供他们的家庭如何受文化大革命影响的故事，供大家分享。我们的记者也采访了见证了文化大革命的学者和作家。以下是他们的故事。陈其钢，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
