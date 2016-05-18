@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160518/t18doping/" target="nyt-mirror">兴奋剂大检查翻旧案，数十运动员被禁赛</a>
+</h2>
+<p>国际奥委会周二表示，在对北京奥运会的兴奋剂样本进行重新测试后，31名运动员测试结果可疑，将被禁止参加里约奥运会。更多往届奥运会运动员样本将被检查。                Sergio Moraes/Reuters                在一名俄罗斯知情人士曝光了该国策划周密的兴奋剂检测作弊项目之后，国际奥委会开始对2008年和2012年奥运会期间的许多尿样进行重新检测。                里约热内卢夏季奥运会即将到来，本周二，数十名希望参加本届奥运会角逐的运动员被国际奥林匹克委员会(International Olympic Committee)禁赛。国际奥委会表示...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160518/t18india/" target="nyt-mirror">变绿的泰姬陵：环境污染危及印度文化遗产</a>
 </h2>
 <p>近年来，因河水污染严重而滋生的昆虫将绿色分泌物排泄在泰姬陵上，使墙壁变色，引发了对文化遗产保护的担忧。印度多个城市污染严重，公众对空气和水的担忧与日俱增。                Prakash Singh/Agence France-Presse — Getty Images                4月，印度阿格拉市亚穆纳河边的泰姬陵。专家称，污染给印度文化古迹带来的影响虽然不像对健康的影响那样明显，但也值得注意。                新德里——数百年来，泰姬陵可谓历尽坎坷——它被印度北部的贾特人掠夺过，被英国士兵洗劫过，还饱受其他种种侮辱。最近几年，官员们又担心，它...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersanswer/" target="nyt-mirror">答案：毛泽东和普京们的绰号</a>
 </h2>
 <p>“强人领袖”绰号小测试答案。                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuters                                                         ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160517/t17leadersquiz/" target="nyt-mirror">“强人领袖”们的绰号，你知道多少？</a>
-</h2>
-<p>强势、坚持己见的世界领袖们往往极具个性，因其特有的政治做派和言论而闻名世界，也因此获得各种绰号和头衔。你知道毛泽东、金日成和普京的绰号叫什么吗？                    Agence France-Presse — Getty Images                                                            Pool photo by Mikhail Klimentyev                                                            Dragan Antonic/Reuter...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

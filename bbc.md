@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160518_fooc_mongolia_deadly_dzud" target="bbc-mirror">记者来鸿：蒙古草原无情肆虐的无声杀手</a>
+</h2>
+<p>今年已经有逾百万头家畜被冻死、饿死。“白灾”这个奇特的天气现象、这个无声的杀手，也威胁着牧民传统的生活方式。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_intellectual_loyalty" target="bbc-mirror">中共“加强对大学和学者思想控制”</a>
 </h2>
 <p>据新华社消息，中国国家主席习近平周二（17号）在哲学社会科学工作座谈会上强调要结合中国特色社会主义实践，加快构建中国特色哲学社会科学。法新社称，习意在文化界加强权威，并加强中共对大学的控制。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国共和党总统候选人特朗普表示，他愿意与朝鲜领导人金正恩举行会谈，试图阻止平壤继续开展其核计划。但是他没有披露计划详情。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_edward_lin_court_spy" target="bbc-mirror">台裔美国海军军官首次出庭不认间谍罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">巴格达遭连环炸弹袭击逾60人丧生</a>
 </h2>
 <p>伊拉克首都巴格达发生多起炸弹攻击事件，造成60多人丧生。这是巴格达一周内第二次发生连环爆炸案，导致惨重伤亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_iraq_blast" target="bbc-mirror">伊拉克首都巴格达连环爆炸导致数十人丧生</a>
-</h2>
-<p>伊拉克首都巴格达发生三起炸弹爆炸，至少造成53人死亡、100多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
