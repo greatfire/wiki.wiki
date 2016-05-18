@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/05/160518_focusonchina_law_leiyang" target="bbc-mirror">透视中国：雷洋案牵动中国法治建设信念</a>
+</h2>
+<p>一周多来雷洋案件不仅成为中国媒体报道焦点之一，普通公民对这一悲剧持续关注热议，涉及中国特色的法治建设信念。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_nigeria_first_girl_found" target="bbc-mirror">“第一名被绑女孩在尼日利亚被找到”</a>
 </h2>
 <p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾新总统蔡英文将在星期五（5月20日）宣誓就职，中国方面的军事演习被普遍看成是向台湾发出强硬信息。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160518_press_review_hongkong" target="bbc-mirror">英媒：香港当局“粘贴铺路石”防止街头抗议</a>
 </h2>
@@ -117,23 +123,17 @@
 </h2>
 <p>加拿大一家民间智库的报告指出，最近发生的艾伯塔麦克默里堡林火已经为当地油砂行业造成9.85亿加元的损失。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_ma_ying_jeou_video" target="bbc-mirror">卸任前两天马英九拍自嘲影片回应网友批评引热议</a>
 </h2>
 <p>即将卸任的台湾总统马英九周三在他的Facebook发表一段影片，以自嘲方式回应网友八年来的批评，三小时内浏览次数已超过80万。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_tax_raise" target="bbc-mirror">美国宣布将中国钢铁进口关税提高522%</a>
 </h2>
 <p>美国认为中国钢材的销售价格低于市场价，将对中国钢铁制造商征收的关税提升522%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_hongkong_zhang_dejiang_morning" target="bbc-mirror">张德江访港：一带一路论坛于严密保安中召开</a>
-</h2>
-<p>中国全国人大委员长张德江第二天“巡视香港”，出席“一带一路高峰论坛”。警方持续严密布防。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
