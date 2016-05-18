@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_china_sea_plane" target="bbc-mirror">五角大楼：中国两架军机南海拦截美侦察机</a>
+</h2>
+<p>美国国防部表示，两架中国战机以“不安全”方式，在南海国际空域拦截一架正在飞行的美国侦察机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_germany_takeover" target="bbc-mirror">中国美的40亿欧元收购德国机器人巨头库卡</a>
 </h2>
 <p>美的还表示，双方将联合开拓“广阔的中国机器人市场”。并通过优势互补与协同效应，有效提升美的业务多样性、全球业务布局及获利能力。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>俄国总统普京与印尼总统佐科在黑海度假胜地索契签署了军事合作协议，寻求加强与东南亚的关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_japan_china_sea" target="bbc-mirror">日媒：美防长拟6月初访日探讨南海对策</a>
 </h2>
 <p>日美两国政府正在就美国国防部长卡特6月1日访问日本进行最后协调。此行将确认双方在南海问题上合作应对中国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_un_lgbt_aids_islamic" target="bbc-mirror">联合国艾滋病大会在即 同志团体被禁参加</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>世界卫生组织说，寨卡病毒可能今年夏天会蔓延到欧洲，不过在欧洲爆发的可能性并不高。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_reactions" target="bbc-mirror">中国对美提高中国钢铁进口关税表示不满</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>世界银行发表的报告说，中国上海市的教育成功，学校的教学质量是最关键因素。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_hilary_sanders_usa_election" target="bbc-mirror">美国选举：希拉里险胜肯塔基桑德斯胜俄勒冈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_zhang_dejiang_hongkong_visit_reax" target="bbc-mirror">瓶颈期的香港未能再收到“礼包”</a>
 </h2>
 <p>近四年来访问香港的最高中国领导人张德江称，希望香港“更加积极主动地参与到国家发展战略中来”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160518_fooc_mongolia_deadly_dzud" target="bbc-mirror">记者来鸿：蒙古草原无情肆虐的无声杀手</a>
-</h2>
-<p>今年已经有逾百万头家畜被冻死、饿死。“白灾”这个奇特的天气现象、这个无声的杀手，也威胁着牧民传统的生活方式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
