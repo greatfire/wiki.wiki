@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_alibaba_us_anti-counterfeit_iacc" target="bbc-mirror">阿里巴巴：IACC暂停其会员资格是“错误的一步”</a>
+</h2>
+<p>中国最大的电商平台阿里巴巴近日回应本周一被暂停国际反假联盟（IACC）的会员资格时称，这是IACC“朝错误的方向迈出了一步”，但不会影响阿里打假的决心。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_ma_ying_jeou_video" target="bbc-mirror">卸任前两天马英九拍自嘲影片回应网友批评引热议</a>
 </h2>
 <p>即将卸任的台湾总统马英九周三在他的Facebook发表一段影片，以自嘲方式回应网友八年来的批评，三小时内浏览次数已超过80万。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国财政部代理国务次卿亚当·祖宾宣布解除大部分对缅甸银行制裁，但是还有部分企业继续保留在制裁名单中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯在即 法国将设禁飞区严控无人机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160517_vd_antonov_225_biggest_airplane_australia" target="bbc-mirror">视频：世界最大的飞机在澳大利亚降落</a>
 </h2>
 <p>长达84米，净重达175吨的安东诺夫225运输机5月16日到达澳大利亚，这架安东诺夫-225运输机从布拉格载货起飞，在中东和亚洲停留后抵达澳大利亚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160517_bbc_foodandtravel" target="bbc-mirror">BBC节省开支关闭两大美食网站之一</a>
-</h2>
-<p>英国广播公司（BBC）宣布关闭其两大美食网站之一，以节省开支，避免重复劳动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
