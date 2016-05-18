@@ -33,7 +33,7 @@
 </h2>
 <p>世界卫生组织说，寨卡病毒可能今年夏天会蔓延到欧洲，不过在欧洲爆发的可能性并不高。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_reactions" target="bbc-mirror">中国对美提高中国钢铁进口关税表示不满</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>世界银行发表的报告说，中国上海市的教育成功，学校的教学质量是最关键因素。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_hilary_sanders_usa_election" target="bbc-mirror">美国选举：希拉里险胜肯塔基桑德斯胜俄勒冈</a>
 </h2>
