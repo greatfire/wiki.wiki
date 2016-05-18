@@ -39,7 +39,7 @@
 </h2>
 <p>中国全国人大委员长张德江第二天“巡视香港”，出席“一带一路高峰论坛”。警方持续严密布防。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_911_bill_saudi" target="bbc-mirror">美参院通过法案 911死者家属可起诉沙特政府</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国财政部代理国务次卿亚当·祖宾宣布解除大部分对缅甸银行制裁，但是还有部分企业继续保留在制裁名单中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160517_euro2016_security_drones" target="bbc-mirror">欧洲杯在即 法国将设禁飞区严控无人机</a>
 </h2>
