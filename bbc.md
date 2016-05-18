@@ -99,7 +99,7 @@
 </h2>
 <p>据新华社消息，中国国家主席习近平周二（17号）在哲学社会科学工作座谈会上强调要结合中国特色社会主义实践，加快构建中国特色哲学社会科学。法新社称，习意在文化界加强权威，并加强中共对大学的控制。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_lei_yang_procuratorate" target="bbc-mirror">雷洋妻子向北京市检报案　兰州大学生被殴同成焦点</a>
 </h2>
