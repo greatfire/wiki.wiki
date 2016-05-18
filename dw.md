@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IqBH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的拟控股KuKa，事关德国国家战略？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国家电制造商美的集团(Midea Group）希望加大对德国机器人、设备制造商Kuka的投资并达到控股的目的。美的公司目前已拥有Kuka超过13%的股份。本周三（5月18日），这家中国企业宣布将向Kuka普通股东提供每股115欧元的价格，这样位于奥格斯堡的Kuka公司市值猛增46亿欧元。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B1%89%E8%AF%BA%E5%A8%81%E5%B7%A5%E4%B8%9A%E5%B1%95%E6%88%91%E7%9A%84%E4%BC%81%E4%B8%9A%E5%A6%82%E4%BD%95%E8%81%94%E7%BD%91/a-19221747" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">汉诺威工业展：我的企业如何联网</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本届汉诺威展上最热门的话题就是工业4.0, 既联网生产，又称物联网。这一发展对大型企业来说是个福音，但中小企业也能从中受益吗？ (30.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%B0%E4%B9%B0%E4%B9%B0-%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E5%BE%B7%E5%9B%BD%E5%9E%83%E5%9C%BE%E5%A4%84%E7%90%86%E5%85%AC%E5%8F%B8/a-19027938" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"买买买" 中企收购德国垃圾处理公司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2016年，中国公司在欧洲收购的脚步继续前进。尤其是技术型的德国企业受到中国买主的青睐。年初德国克劳斯玛菲集团被中企收购后，北京控股公司现在以高价购买德国EEW垃圾能源公司。 (04.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B1%89%E8%AF%BA%E5%A8%81%E5%B7%A5%E5%8D%9A%E4%BC%9A%E6%97%A0%E6%AD%A2%E5%A2%83%E7%9A%84%E9%9D%A9%E5%91%BD/a-16727821" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">汉诺威工博会：无止境的革命</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年的汉诺威工业博览会以"产业集成化"为主题。更确切地说，是"第四次工业革命"。但这场所谓的"革命"看起来却并没有那么惊人。 (08.04.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+美的表示，他们并不想接管对整个公司的控制。他们希望至少得到Kuka30%的股份。如果这一目标未能达到，将收回原先的报价。</p>
+<p>
+Kuka公司的最大股东Voith集团对美的的注资宣布反应冷淡，只表示注意到了媒体的有关报道。Voith集团是一家家族企业，在Kuka至少占有25%的股份，因此在公司大会上有权否定管理层的路线。</p>
+<p>
+Kuka集团在全球拥有大约12000员工，其中4500人在德国就业，堪称工业机器人领域的领军人，为德国多家汽车制造商提供高质量产品。一段时间来，许多公司都有意并购这家德国企业，其中也包括同美的集团的谈判。美的从去年8月开始购买Kuka股票，之后一直在追加投资。</p>
+<p>
+美的提供的每股115欧的价格远远超过Kuka此前在股市的售价。周三的消息公布后，Kuka的股值也上窜至109欧，比前一日多出24欧，升将近24%。</p>
+<p>
+美的董事长兼总裁方洪波说，不会同Kuka签署盈利分红协议；即便在控股后，Kuka也仍然是一家独立企业；不会裁员。他表示，"我们的目的是在监事会得到一个能够反映我们所占股权份额的位置。"</p>
+<p>
+<b>Kuka</b><b>:不是敌意兼并</b></p>
+<p>
+Kuka总裁劳伊特（Till Reuter）周三对媒体说，他对美的的报价毫不吃惊，因为两家企业商谈这桩生意已有数周时间，内容涉及改善共同的物流机器人和服务机器人的生产以及将该业务推动到中国去，"我们完全不认为这是一次敌意兼并。"他还说，如果美的的计划得以实现，将是中国在德国迄今以来最大的收购行为。</p>
+<p>
+Kuka集团还说，集团董事会和监事会将开始对此评估，之后会向公众表态。</p>
+<p>
+<b>智库：不要让未来技术落入他人之手</b></p>
+<p>
+德国智库墨卡托中国研究中心经济问题专家Jost Wübbecke周三接受路透社采访时表示，原则上欢迎来自中国的任何投资，"但在Kuka一事上我却不这样认为。"他说，原因是Kuka集团是工业4.0的技术旗舰，在世界上是该领域的领军人。工业4.0的含义是将IT技术同传统的工业生产融为一体。Wübbecke继续陈述道，"这里牵涉到的是一种有关未来的技术，因此德国必须考量是否让其落入外人之手。"他说，至于美的是国企还是私营，并不重要。"德国政府理应提出这样的问题，即在Kuka进行这样的收购就德国而言是不是战略行为？"不过，他也承认，在市场经济国家，政府直接干预私有企业的难度很高。</p>
+<p>
+而德国联邦经济部一名发言人在柏林表示，"这是一桩企业活动，我们不予置评。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iq2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“应有机制与北京官员定期对话”</a>
 </h2>
 <p>
@@ -208,7 +275,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IpgF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：习近平对共产理论热情高涨</a>
 </h2>
@@ -468,7 +535,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IpWW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：张德江访港 雨伞黄巾列违禁品</a>
 </h2>
@@ -735,40 +802,6 @@ rechts
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IpDa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚联络小组商讨停火问题</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国际社会就最终结束叙利亚内战开始了新一轮努力。17个国家所组成的叙利亚联络小组，在维也纳就挽救岌岌可危的停火协议以及恢复日内瓦和平谈判进行磋商。</p>
-<p>
-<b>高级别会谈</b></p>
-<p>
-出席此次在奥地利首都举行的会谈的有美国国务卿克里、俄罗斯外长拉夫罗夫以及德国外长施泰因迈尔等。在磋商之前，德国外长施泰因迈尔表示，此论会谈的目的旨在为维持已达成的停火协议创造条件，让阿勒颇地区的局势重新稳定下来。他说："我们必须通过政治途径找到出路。"</p>
-<p>
-施泰因迈尔表示，如果停火协议能够更好地落实，并且人道救援条件得到改善的话，将有助于说服反对派，回到日内瓦与叙利亚政府就政治变革问题进行谈判。他强调说："这一政治变革是必须的，因为一个阿萨德长期治下的叙利亚是没有未来的。"</p>
-<p>
-联络小组成员来自17个国家以及联合国、欧盟和阿盟等三个国际组织。大部分联络小组成员支持叙利亚反对派，但是也有如伊朗、俄罗斯等站在阿萨德集团一边。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19263126/18850470" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18850470_404,00.jpg" alt="Syrien-Konferenz in Wien Steinmeier " title="德国外长施泰因迈尔在会议召开前回答记者提问"></a>
-<p>德国外长施泰因迈尔在会议召开前回答记者提问</p>
-</div> <p>
-<b>脆弱的停火</b></p>
-<p>
-今年1月底停火协议在叙利亚全境开始生效，但最近几周停火协议一再被打破，尤其是在争夺激烈的大城市阿勒颇地区。基于战火再次燃起，反对派于4月份退出了日内瓦和平谈判。</p>
-<p>
-据外交圈内人士透露，联合国叙利亚问题特使德米斯图拉（Staffan de Mistura）希望，在5月底举行新一轮谈判。</p>
-<p>
-原本根据目前的协议，在8月1日之前应在叙利亚成立一个过渡政府，在18个月内举行选举。反对派要求在回到谈判桌前，要看到停火协议以及人道救援的实质性成果。除此之外，反对派还要求阿萨德下台，但遭到大马士革方面的断然拒绝。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
