@@ -32,7 +32,7 @@
 </h2>
 <p>新闻网站“拦截”宣布将公布NSA的全部内部通讯简报。这些简报记录员工的日常生活，也为一些已知行动增添了新的内幕和细节。斯诺登泄密档案中就包括大量内刊文章。                Jimmy Chalk for The New York Times                格伦·格林沃尔德2014年在家乡里约热内卢。他帮助创建了“拦截”网站。                华盛顿——在2012年3月，美国国家安全局（National Security Agency，简称NSA）的绝密内部通讯刊登了一份大卫·莱特曼(David Letterman)风格的清单，列出了官员们应该读读这份...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/cc18kato/" target="nyt-mirror">金正恩吹嘘拥核，习近平与奥巴马怎么办？</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>因患癌症而被切除阴茎的男子接受了美国首例阴茎移植手术，有望恢复75%的器官功能。在美国，伤残军人是该移植手术的主要目标，以帮助有心理创伤的老兵回归正常生活。                Kayana Szymczak for The New York Times                本月，手术团队的带头人迪肯·高（左）和柯蒂斯·L·塞特鲁洛在麻省总医院。                一名因为罹患癌症而被切除阴茎的男子在波士顿的麻省总医院(Massachusetts General Hospital)接受了美国首例阴茎移植手术。托马斯·曼宁(Thomas Manning)现年64岁...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160517/c17voices/" target="nyt-mirror">文革亲历者讲述文革</a>
 </h2>
