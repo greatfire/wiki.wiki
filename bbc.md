@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_reactions" target="bbc-mirror">中国对美提高中国钢铁进口关税表示不满</a>
+</h2>
+<p>中国商务部有关负责人说，美国频繁限制其他国家钢铁产品进入美国市场的做法背离了世贸组织的自由贸易原则，阻碍了钢铁产品正常的国际贸易。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160518_entertainment_tetris_film_china" target="bbc-mirror">“俄罗斯方块”科幻三部曲将在中国开拍</a>
 </h2>
 <p>这部片子也是“Threshold环球影业”的第一个项目，耗资达8000万美元。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>据新华社消息，中国国家主席习近平周二（17号）在哲学社会科学工作座谈会上强调要结合中国特色社会主义实践，加快构建中国特色哲学社会科学。法新社称，习意在文化界加强权威，并加强中共对大学的控制。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_lei_yang_procuratorate" target="bbc-mirror">雷洋妻子向北京市检报案　兰州大学生被殴同成焦点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_us_trump_nkorea" target="bbc-mirror">特朗普称愿与金正恩对话促朝鲜放弃核计划</a>
 </h2>
 <p>美国共和党总统候选人特朗普表示，他愿意与朝鲜领导人金正恩举行会谈，试图阻止平壤继续开展其核计划。但是他没有披露计划详情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160517_us_taiwan_edward_lin_court_spy" target="bbc-mirror">台裔美国海军军官首次出庭不认间谍罪</a>
-</h2>
-<p>被美国军方指控为“外国”担任间谍的台湾裔美国海军军官林介良在诺福克海军基地军事法庭首次出庭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
