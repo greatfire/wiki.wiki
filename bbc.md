@@ -23,9 +23,21 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_china_steel_overcapacity_subsidy" target="bbc-mirror">中国财政部千亿元补助支持钢铁煤炭去产能</a>
+</h2>
+<p>中国中央财政部发出通知，继续通过关税优惠刺激钢铁出口，并拨出1000亿元的专项补助支持化解过剩产能。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_alibaba_us_anti-counterfeit_iacc" target="bbc-mirror">阿里巴巴：IACC暂停其会员资格是“错误的一步”</a>
 </h2>
 <p>中国最大的电商平台阿里巴巴近日回应本周一被暂停国际反假联盟（IACC）的会员资格时称，这是IACC“朝错误的方向迈出了一步”，但不会影响阿里打假的决心。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_canada_wildfire_oil_sands" target="bbc-mirror">加拿大丛林大火：油砂行业损失将近10亿加元</a>
+</h2>
+<p>加拿大一家民间智库的报告指出，最近发生的艾伯塔麦克默里堡林火已经为当地油砂行业造成9.85亿加元的损失。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_syria_us_russia" target="bbc-mirror">世界大国举行会议 推动叙利亚和平进程</a>
 </h2>
 <p>这次会议由美国和俄罗斯主持，主要议程据信将集中在恢复停火以及改善人道救援物资的流动方面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160517_coc_china_didi_taxi" target="bbc-mirror">大家谈中国：网络约车，乘客应有安全意识</a>
-</h2>
-<p>网络约车不是洪水猛兽，网络约车出现一些问题，说明制度需完善，监管要跟进，只要监管到位，相信网络约车会为公众提供更好的服务！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160517_banksy_display_rome" target="bbc-mirror">英&quot;涂鸦艺术家”班克斯作品将赴意展出</a>
-</h2>
-<p>罗马一个画廊将展出英国著名“涂鸦”艺术家班克斯的作品，展品全部来自各国的私人收藏，其中不少作品将是首次亮相。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
