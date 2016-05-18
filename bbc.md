@@ -45,13 +45,13 @@
 </h2>
 <p>刚刚从英超联赛降级的阿斯顿维拉队以6000万英镑价格被中国的睿康集团收购。该集团董事长夏建统将成为阿斯顿维拉的新主席。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪拟收购阿斯顿维拉</a>
 </h2>
 <p>刚刚从英超联赛降级的阿斯顿维拉队可能会被一位中国富豪收购，预计到本周末将以6000万英镑的价格成交。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/05/160518_focusonchina_law_leiyang" target="bbc-mirror">透视中国：雷洋案牵动中国法治建设信念</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国官媒中国中央电视台在Facebook（脸书）开设的粉丝专页按赞人数超越美国有线电视新闻网（CNN），《人民日报》粉丝数也超越《纽约时报》。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
 </h2>
