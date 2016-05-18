@@ -21,7 +21,7 @@
 </h2>
 <p>美国联邦检察官将起诉一名男子，指控他试图为中国的客户购买高阶且需要出口许可的管制产品。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_russia_indonesia_armsdeal" target="bbc-mirror">俄国与印度尼西亚签署军事合作协议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_zika_europe_who" target="bbc-mirror">世界卫生组织:寨卡病毒今夏会蔓延至欧洲</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>《泰晤士报》周三（5月18日）报道了香港当局在中国人大常委会委员长张德江访问期间严防抗议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_myanmar_economic_sanctions_eases" target="bbc-mirror">美国进一步放松对缅甸的经济制裁措施</a>
 </h2>
