@@ -27,7 +27,7 @@
 </h2>
 <p>美的还表示，双方将联合开拓“广阔的中国机器人市场”。并通过优势互补与协同效应，有效提升美的业务多样性、全球业务布局及获利能力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_us_china_aircrafts_parts" target="bbc-mirror">美国起诉一男子企图为中国购买管制产品</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>由于代表51个穆斯林国家的“伊斯兰合作组织”提出要求，11个同性恋、跨性别组织无法参加下个月的艾滋病大会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪收购阿斯顿维拉</a>
 </h2>
