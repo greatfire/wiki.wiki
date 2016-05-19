@@ -27,13 +27,13 @@
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_profile_aston-villa_tony_xia" target="bbc-mirror">阿斯顿维拉：夏建统接管俱乐部是“绝佳人选”</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>俄国总统普京与印尼总统佐科在黑海度假胜地索契签署了军事合作协议，寻求加强与东南亚的关系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_japan_china_sea" target="bbc-mirror">日媒：美防长拟6月初访日探讨南海对策</a>
 </h2>
 <p>日美两国政府正在就美国国防部长卡特6月1日访问日本进行最后协调。此行将确认双方在南海问题上合作应对中国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_un_lgbt_aids_islamic" target="bbc-mirror">联合国艾滋病大会在即 同志团体被禁参加</a>
 </h2>
