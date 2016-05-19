@@ -81,7 +81,7 @@
 </h2>
 <p>美国联邦检察官将起诉一名男子，指控他试图为中国的客户购买高阶且需要出口许可的管制产品。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_russia_indonesia_armsdeal" target="bbc-mirror">俄国与印度尼西亚签署军事合作协议</a>
 </h2>
