@@ -33,7 +33,7 @@
 </h2>
 <p>周四（5月19日）英国媒体关注的中国消息包括《人民日报》刊登神秘权威人士论经济文章、中国与朝鲜关系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_doctor_patient_relation" target="bbc-mirror">分析：中国的医患关系怎么治？</a>
 </h2>
