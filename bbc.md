@@ -21,7 +21,13 @@
 </h2>
 <p>英国牛津大学研究人员发表在医学杂志《柳叶刀》上的文章说，虽然医生往往建议患者服用阿斯匹灵，但是尽早服用阿斯匹灵的作用被低估了。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tsai_ing_wen_hk_voxpop" target="bbc-mirror">视频：香港民众看蔡英文就任台湾总统</a>
+</h2>
+<p>台湾民进党主席蔡英文就任总统前夕，BBC中文网在香港街头访问香港及中国大陆民众对于“华人世界第一位女总统”的观感与期许。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>陈阳不仅自己是一名身经百战的女保镖，她还借助这一趋势，在北京郊区设立了自己的保镖培训公司。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_us_china_planes_southchinasea" target="bbc-mirror">中国军机拦截美机“因其对华抵近侦察”</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>这是1997年香港回归中国后泛民派人士首次和中共最高官员会面。四名泛民议员称，张德江表示不排除往后仍有机会作沟通。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_nokia_foxconn_microsoft" target="bbc-mirror">台湾鸿海旗下公司与诺基亚签署合作</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>大规模搜寻失踪埃及航班的行动已经展开。埃及和希腊都派出船只和飞机搜寻失踪飞机的残骸。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_profile_aston-villa_tony_xia" target="bbc-mirror">阿斯顿维拉：夏建统接管俱乐部是“绝佳人选”</a>
-</h2>
-<p>中国联合睿康集团以6000万英镑全面收购将降级至英冠的阿斯顿维拉足球俱乐部，新主席夏建统计划在未来将它建设成在中国最有影响力的足球俱乐部。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
