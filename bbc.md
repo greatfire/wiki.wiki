@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
+</h2>
+<p>要让雷洋事件水落石出，拿出一个公众信得过的结论，需要一个独立第三方。中国的独立方在哪？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_tw_suit_for_femail_leaders" target="bbc-mirror">台湾：适宜女性从政的地方</a>
 </h2>
 <p>蔡英文将于5月20日宣誓入职，成为台湾首位女总统。不过，这位爱猫的前法律教授对当总统从来没有那种炽烈的追求，在东亚政坛的女性领导人中属于较特殊的。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>去异国他乡闯生活很难，更何况身有残障？这位英国姑娘说，诸事不顺的时候当然有，但她的北京经历很“精彩”、满满正能量。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_superbugs" target="bbc-mirror">英国报告：超级细菌将“每三秒杀一人”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国空军表示，一架B-52轰炸机从关岛的空军基地起飞后不久坠毁。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_china_sea_plane" target="bbc-mirror">五角大楼：中国两架军机南海拦截美侦察机</a>
-</h2>
-<p>美国国防部表示，两架中国战机以“不安全”方式，在南海国际空域拦截一架正在飞行的美国侦察机。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
