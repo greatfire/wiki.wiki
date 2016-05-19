@@ -146,7 +146,7 @@
 </h2>
 <p>纽约和伦敦的博物馆都有存放抗议活动遗留艺术品的例子，但在香港，一些人渴望延续雨伞运动的精神，反对把这些物品送入博物馆，特别是有政府背景的机构。                Adam Ferguson for The New York Times                香港的抗议者在2014年10月的一场示威活动中安放“雨伞人”雕像。                                    Xaume Olleros for The New York Times                    “雨伞运动视觉文化库存计划”联合创始人黄宇轩。             ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
