@@ -21,7 +21,13 @@
 </h2>
 <p>希腊国防部长表示，这架空客A320在从雷达显示屏上消失之前，从“向左转向90度，以及向右转向360度。之后急降6700米。”</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_us_china_planes_southchinasea" target="bbc-mirror">中国军机拦截美机“因其对华抵近侦察”</a>
+</h2>
+<p>针对美国国防部指两家中国战机在南海国际空余拦截美国侦察机，中国国防部回应说，这可能与美国军机对华抵近侦察有关。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160519_usa_china_steel_steelmakers" target="bbc-mirror">中国钢铁生产商批评美国“贸易保护主义”</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>周四（5月19日）英国媒体关注的中国消息包括《人民日报》刊登神秘权威人士论经济文章、中国与朝鲜关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_doctor_patient_relation" target="bbc-mirror">分析：中国的医患关系怎么治？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_russia_indonesia_armsdeal" target="bbc-mirror">俄国与印度尼西亚签署军事合作协议</a>
 </h2>
 <p>俄国总统普京与印尼总统佐科在黑海度假胜地索契签署了军事合作协议，寻求加强与东南亚的关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_japan_china_sea" target="bbc-mirror">日媒：美防长拟6月初访日探讨南海对策</a>
-</h2>
-<p>日美两国政府正在就美国国防部长卡特6月1日访问日本进行最后协调。此行将确认双方在南海问题上合作应对中国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
