@@ -21,13 +21,13 @@
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_b-52_bomber_crash_guam" target="bbc-mirror">美国空军一架B-52轰炸机在关岛坠毁</a>
 </h2>
 <p>美国空军表示，一架B-52轰炸机从关岛的空军基地起飞后不久坠毁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_china_sea_plane" target="bbc-mirror">五角大楼：中国两架军机南海拦截美侦察机</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美的还表示，双方将联合开拓“广阔的中国机器人市场”。并通过优势互补与协同效应，有效提升美的业务多样性、全球业务布局及获利能力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_us_china_aircrafts_parts" target="bbc-mirror">美国起诉一男子企图为中国购买管制产品</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>由于代表51个穆斯林国家的“伊斯兰合作组织”提出要求，11个同性恋、跨性别组织无法参加下个月的艾滋病大会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪收购阿斯顿维拉</a>
 </h2>
