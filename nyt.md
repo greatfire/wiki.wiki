@@ -140,7 +140,7 @@
 </h2>
 <p>一种名为雷帕霉素的药物被证明可以明显延长小鼠的寿命，科学家正在狗身上进行测试。研究延缓衰老的药物存在伦理学争议，也有健康风险。但支持者认为值得尝试。                Ruth Fremson/The New York Times                林恩·格默尔和她的狗贝拉在西雅图她家附近的公园里。贝拉参与了一项雷帕霉素试验。这种药能延长实验室老鼠的寿命。                                    Ruth Fremson/The New York Times                    一只名叫“淘气鬼”的狗正在接受超声心动图检查...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/cc18kato/" target="nyt-mirror">金正恩吹嘘拥核，习近平与奥巴马怎么办？</a>
 </h2>
