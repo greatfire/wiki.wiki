@@ -21,7 +21,7 @@
 </h2>
 <p>北约成员国外长19日在布鲁塞尔北约总部签署了黑山加入北约的协定。这意味着黑山加入北约正式进入批准程序。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_google_sticky_car" target="bbc-mirror">谷歌新发明：汽车撞车后将行人粘在车上</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾民进党主席蔡英文就任总统前夕，BBC中文网在香港街头访问香港及中国大陆民众对于“华人世界第一位女总统”的观感与期许。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
 </h2>
@@ -74,6 +74,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及部长：客机受恐袭可能大于技术故障</a>
 </h2>
 <p>埃及航空一架载有66人、由巴黎飞往开罗的客机在地中海上空失联，法国总统奥朗德说，客机已经坠毁。埃及民航部长说，客机受恐袭的可能性大于技术故障。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及失踪客机“残骸”出现相互矛盾报道</a>
+</h2>
+<p>埃及表示，已经在地中海发现失事客机的残骸，在附近海域还发现救生衣等物件。但是，希腊官员表示，残骸并不属于失踪客机，希腊军机继续搜索。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160519_fooc_ukgirl_in_china" target="bbc-mirror">记者来鸿：听力残障难挡英国姑娘闯北京</a>
 </h2>
 <p>去异国他乡闯生活很难，更何况身有残障？这位英国姑娘说，诸事不顺的时候当然有，但她的北京经历很“精彩”、满满正能量。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_superbugs" target="bbc-mirror">英国报告：超级细菌将“每三秒杀一人”</a>
-</h2>
-<p>一份权威报告警告，除非全球就抗生素使用等紧急采取行动，否则到2050年，超级细菌将每三秒杀害一人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
