@@ -57,13 +57,13 @@
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_profile_aston-villa_tony_xia" target="bbc-mirror">阿斯顿维拉：夏建统接管俱乐部是“绝佳人选”</a>
 </h2>
