@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_doctor_patient_relation" target="bbc-mirror">分析：中国的医患关系怎么治？</a>
+</h2>
+<p>近半月时间，中国就发生三起较恶性的伤医事件。从广州到重庆石柱再到近期的湖南邵东，三位医生，有两位因抢救无效死亡。中国的医患关系到底怎么了？</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160519_fooc_ukgirl_in_china" target="bbc-mirror">记者来鸿：听力残障难挡英国姑娘闯北京</a>
 </h2>
 <p>去异国他乡闯生活很难，更何况身有残障？这位英国姑娘说，诸事不顺的时候当然有，但她的北京经历很“精彩”、满满正能量。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾鸿海旗下公司富智康周三宣布，与诺基亚品牌产品业务合作。微软也在同日公布，将会将旗下入门级功能型手机事业出售给富智康。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空巴黎至开罗MS804航班“失联”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_nigeria_first_girl_found" target="bbc-mirror">“第一名被绑女孩在尼日利亚被找到”</a>
 </h2>
 <p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_zika_europe_who" target="bbc-mirror">世界卫生组织:寨卡病毒今夏会蔓延至欧洲</a>
-</h2>
-<p>世界卫生组织说，寨卡病毒可能今年夏天会蔓延到欧洲，不过在欧洲爆发的可能性并不高。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
