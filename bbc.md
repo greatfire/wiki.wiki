@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_profile_aston-villa_tony_xia" target="bbc-mirror">阿斯顿维拉：夏建统接管俱乐部是“绝佳人选”</a>
+</h2>
+<p>中国联合睿康集团以6000万英镑全面收购将降级至英冠的阿斯顿维拉足球俱乐部，新主席夏建统计划在未来将它建设成在中国最有影响力的足球俱乐部。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_b-52_bomber_crash_guam" target="bbc-mirror">美国空军一架B-52轰炸机在关岛坠毁</a>
 </h2>
 <p>美国空军表示，一架B-52轰炸机从关岛的空军基地起飞后不久坠毁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_hilary_sanders_usa_election" target="bbc-mirror">美国选举：希拉里险胜肯塔基桑德斯胜俄勒冈</a>
 </h2>
 <p>美国民主党总统候选人希拉里·克林顿在肯塔基州预选中宣布获胜，而同她角逐的另外一位民主党候选人伯尼·桑德斯宣布在俄勒冈州获胜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_state_media_facebook" target="bbc-mirror">中国官媒脸书赞数超越CNN与纽约时报</a>
-</h2>
-<p>中国官媒中国中央电视台在Facebook（脸书）开设的粉丝专页按赞人数超越美国有线电视新闻网（CNN），《人民日报》粉丝数也超越《纽约时报》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
