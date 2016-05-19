@@ -69,7 +69,7 @@
 </h2>
 <p>陈阳不仅自己是一名身经百战的女保镖，她还借助这一趋势，在北京郊区设立了自己的保镖培训公司。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_us_china_planes_southchinasea" target="bbc-mirror">中国军机拦截美机“因其对华抵近侦察”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>这是1997年香港回归中国后泛民派人士首次和中共最高官员会面。四名泛民议员称，张德江表示不排除往后仍有机会作沟通。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_nokia_foxconn_microsoft" target="bbc-mirror">台湾鸿海旗下公司与诺基亚签署合作</a>
 </h2>
