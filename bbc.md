@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_nokia_foxconn_microsoft" target="bbc-mirror">台湾鸿海旗下公司与诺基亚签署合作</a>
+</h2>
+<p>台湾鸿海旗下公司富智康周三宣布，与诺基亚品牌产品业务合作。微软也在同日公布，将会将旗下入门级功能型手机事业出售给富智康。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空巴黎至开罗MS804航班“失联”</a>
+</h2>
+<p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_state_media_facebook" target="bbc-mirror">中国官媒脸书赞数超越CNN与纽约时报</a>
 </h2>
 <p>中国官媒中国中央电视台在Facebook（脸书）开设的粉丝专页按赞人数超越美国有线电视新闻网（CNN），《人民日报》粉丝数也超越《纽约时报》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_taiwan_china_drills" target="bbc-mirror">中国军队在蔡英文上任前夕举行登陆演习</a>
-</h2>
-<p>台湾新总统蔡英文将在星期五（5月20日）宣誓就职，中国方面的军事演习被普遍看成是向台湾发出强硬信息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160518_press_review_hongkong" target="bbc-mirror">英媒：香港当局“粘贴铺路石”防止街头抗议</a>
-</h2>
-<p>《泰晤士报》周三（5月18日）报道了香港当局在中国人大常委会委员长张德江访问期间严防抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
