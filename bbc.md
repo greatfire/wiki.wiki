@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及部长：客机受恐袭可能大于技术故障</a>
+</h2>
+<p>埃及航空一架载有66人、由巴黎飞往开罗的客机在地中海上空失联，法国总统奥朗德说，客机已经坠毁。埃及民航部长说，客机受恐袭的可能性大于技术故障。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及航班“坠机前曾两次大幅转向”</a>
 </h2>
 <p>希腊国防部长表示，这架空客A320在从雷达显示屏上消失之前，从“向左转向90度，以及向右转向360度。之后急降6700米。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_nokia_foxconn_microsoft" target="bbc-mirror">台湾鸿海旗下公司与诺基亚签署合作</a>
 </h2>
 <p>台湾鸿海旗下公司富智康周三宣布，与诺基亚品牌产品业务合作。微软也在同日公布，将会将旗下入门级功能型手机事业出售给富智康。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空巴黎至开罗MS804航班“失联”</a>
-</h2>
-<p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
