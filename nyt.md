@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160519/t19ninagawa/" target="nyt-mirror">以日本元素演绎莎士比亚的大师永别舞台</a>
+</h2>
+<p>日本舞台剧导演蜷川幸雄把日本歌舞伎表演同西方现实主义风格结合起来，将古希腊戏剧与莎士比亚作品搬上舞台，创造出一种超越年龄、国籍、语言、风俗与习惯的戏剧。                The Asahi Shimbun, via Getty Images                蜷川幸雄，左，2013年摄于日本。                                    Richard Termine                    唐泽寿明，中，在蜷川幸雄的舞台剧《麦克白》中饰演麦克白，2002年，该剧在布鲁克林音乐学院以日语上演。                  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160519/t19trumpfinancial/" target="nyt-mirror">104页的财务报表亮出特朗普的家底</a>
 </h2>
 <p>特朗普周三按照要求向联邦选举委员会提交了财务报表。从2015年初起，他的资产维持在至少15亿美元。收入至少6.15亿美元，主要来自高尔夫球场、度假村和公寓楼等。周三，唐纳德·J·特朗普(Donald J. Trump)公布了一份财务报表。所有的总统候选人都必须向联邦选举委员会(Federal Election Commission)提交这样的报表。内容包括从2015年初起的资产、收入和债务估算额。不过如果他能公布自己的纳税申报表的话，会比这份报表具体得多。资产：至少15亿美元虽然特朗普的竞选团队声称这位候选人的净资产超过100亿美元，但这个数字无法在这份报表里得到证实，因为单项资产的最高额度是...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160518/cc18kato/" target="nyt-mirror">金正恩吹嘘拥核，习近平与奥巴马怎么办？</a>
 </h2>
 <p>朝鲜在劳动党七大上宣布成为核武国家，同时向美国释放友好信号。对中国，朝鲜的态度则依旧冷淡。七大之后朝鲜与中美日韩各方的关系将如何变化，值得关注。                Korean Central News Agency, via Reuters                金正恩在朝鲜执政党劳动党的代表大会上讲话。                美国总统巴拉克·奥巴马将在5月底访问日本出席七国集团会议期间专门去一趟广岛这座曾遭遇核轰炸的城市，表示哀悼，发表讲话。这是美国总统第一次访问广岛，对日本外交来说则意味着一次重要突破。在人类历史上，美国是唯一使用过核武器的国家，日本则是唯一遭...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160518/c18hongkong/" target="nyt-mirror">张德江访问香港遭遇民众抗议</a>
-</h2>
-<p>全国人大常委会委员长张德江周二抵香港，遭遇民主派人士抗议。张还被指任广东省委书记时掩盖SARS疫情，贻祸香港。他在周二提及SARS，港人愤怒。                Jerome Favre/European Pressphoto Agency                全国人民代表大会常务委员会委员长张德江周二在香港。                                    Jerome Favre/European Pressphoto Agency                    周二，针对张德江的抗议。2003年，他忽视了对广东省内SARS疫情的控制。疫...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及航班“坠机前曾两次大幅转向”</a>
+</h2>
+<p>希腊国防部长表示，这架空客A320在从雷达显示屏上消失之前，从“向左转向90度，以及向右转向360度。之后急降6700米。”</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160519_usa_china_steel_steelmakers" target="bbc-mirror">中国钢铁生产商批评美国“贸易保护主义”</a>
 </h2>
 <p>中国钢铁工业协会负责人对美国方面提高中国钢铁产品进口关税的决定提出批评，形容中国解决产能过剩问题需要时间。</p>
@@ -75,19 +81,19 @@
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及希腊展开大规模行动搜寻失踪埃及航班</a>
 </h2>
 <p>大规模搜寻失踪埃及航班的行动已经展开。埃及和希腊都派出船只和飞机搜寻失踪飞机的残骸。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_profile_aston-villa_tony_xia" target="bbc-mirror">阿斯顿维拉：夏建统接管俱乐部是“绝佳人选”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_japan_china_sea" target="bbc-mirror">日媒：美防长拟6月初访日探讨南海对策</a>
 </h2>
 <p>日美两国政府正在就美国国防部长卡特6月1日访问日本进行最后协调。此行将确认双方在南海问题上合作应对中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_un_lgbt_aids_islamic" target="bbc-mirror">联合国艾滋病大会在即 同志团体被禁参加</a>
-</h2>
-<p>由于代表51个穆斯林国家的“伊斯兰合作组织”提出要求，11个同性恋、跨性别组织无法参加下个月的艾滋病大会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
