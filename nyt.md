@@ -32,7 +32,7 @@
 </h2>
 <p>蔡英文接任总统之日临近，《环球时报》等大陆媒体发布报道，称赠台大熊猫“团团”死亡，一些中国人将此视为不祥之兆。但台北动物园很快澄清：团团仍然活着，身体健康。                    Taipei Zoo, via Associated Press                    台北市立动物园周一发布了一张团团的照片，上面有几份当天的报纸。                    台北——中国曾送出一对大熊猫，它们身负着一项深具外交意味的任务。所以，当本周传出其中一只已经死亡的消息时，网上的议论也别具政治色彩。在2005年，中国大陆提出要送给台湾一对大熊猫，但这个自治岛屿的政...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160519/c19iht-retrospective-1966/" target="nyt-mirror">《纽约时报》历史上的今天：建造中美间的桥梁</a>
 </h2>
@@ -44,13 +44,13 @@
 </h2>
 <p>原“红卫兵领袖”聂元梓出狱后，她如何看待自己当年牵头写的第一张文革大字报？她又是如何反思文革的罪恶与教训？她在本文作者的帮助下有了一个窝，写下回忆录。                Photo by Liu Ruo                近日，聂元梓（右）与当年跟随她的北大历史系学生王复兴。                                    Photo by Liu Ruo                    几年前，聂元梓伏案翻阅材料。                    一个臭名昭著、十恶不赦的乱世狂女、北大灾星、阴谋家、野心家是绝对没有发言权的。她只能被监...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/c19china/" target="nyt-mirror">中国势力难服港台人心</a>
 </h2>
 <p>香港人周三继续对来访的张德江发起集会抗议。在台湾，对北京态度谨慎的蔡英文也将在本周正式就任总统。中国正在变得空前强大，却难在香港台湾赢得人心。                Dale De La Rey/Agence France-Presse — Getty Images                周三，中国高级官员张德江访问期间，香港的一场亲民主抗议。                                    Sam Yeh/Agence France-Presse — Getty Images                    周三，台湾台北，蔡英文总统就职仪式的彩排...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160518/c18nsa/" target="nyt-mirror">新闻网站公布美国国安局绝密内刊</a>
 </h2>

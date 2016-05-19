@@ -39,13 +39,13 @@
 </h2>
 <p>俄国总统普京与印尼总统佐科在黑海度假胜地索契签署了军事合作协议，寻求加强与东南亚的关系。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_japan_china_sea" target="bbc-mirror">日媒：美防长拟6月初访日探讨南海对策</a>
 </h2>
 <p>日美两国政府正在就美国国防部长卡特6月1日访问日本进行最后协调。此行将确认双方在南海问题上合作应对中国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_un_lgbt_aids_islamic" target="bbc-mirror">联合国艾滋病大会在即 同志团体被禁参加</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_zika_europe_who" target="bbc-mirror">世界卫生组织:寨卡病毒今夏会蔓延至欧洲</a>
 </h2>
