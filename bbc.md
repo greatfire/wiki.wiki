@@ -39,7 +39,7 @@
 </h2>
 <p>台湾民进党主席蔡英文就任总统前夕，BBC中文网在香港街头访问香港及中国大陆民众对于“华人世界第一位女总统”的观感与期许。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>去异国他乡闯生活很难，更何况身有残障？这位英国姑娘说，诸事不顺的时候当然有，但她的北京经历很“精彩”、满满正能量。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_superbugs" target="bbc-mirror">英国报告：超级细菌将“每三秒杀一人”</a>
 </h2>
