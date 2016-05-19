@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_b-52_bomber_crash_guam" target="bbc-mirror">美国空军一架B-52轰炸机在关岛坠毁</a>
+</h2>
+<p>美国空军表示，一架B-52轰炸机从关岛的空军基地起飞后不久坠毁。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_china_sea_plane" target="bbc-mirror">五角大楼：中国两架军机南海拦截美侦察机</a>
 </h2>
 <p>美国国防部表示，两架中国战机以“不安全”方式，在南海国际空域拦截一架正在飞行的美国侦察机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_myanmar_economic_sanctions_eases" target="bbc-mirror">美国进一步放松对缅甸的经济制裁措施</a>
 </h2>
 <p>美国解除了更多的针对缅甸的经济制裁措施，以表示对缅甸在经历数十年军事独裁后开始政治改革的支持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_zhang_dejiang_hongkong_visit_reax" target="bbc-mirror">瓶颈期的香港未能再收到“礼包”</a>
-</h2>
-<p>近四年来访问香港的最高中国领导人张德江称，希望香港“更加积极主动地参与到国家发展战略中来”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -140,7 +140,7 @@ Kuka集团还说，集团董事会和监事会将开始对此评估，之后会�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ipyo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：张德江香港行 “访问”变“视察”</a>
 </h2>
