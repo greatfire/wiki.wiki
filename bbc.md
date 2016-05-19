@@ -75,31 +75,31 @@
 </h2>
 <p>埃及航空公司副总裁表示，已经在地中海发现失事客机的残骸。埃及政府也表示，证实残骸属于失踪的客机，在附近海域还发现救生衣等物件。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及部长：客机受恐袭可能大于技术故障</a>
 </h2>
 <p>埃及航空一架载有66人、由巴黎飞往开罗的客机在地中海上空失联，法国总统奥朗德说，客机已经坠毁。埃及民航部长说，客机受恐袭的可能性大于技术故障。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及失踪客机“残骸”出现相互矛盾报道</a>
 </h2>
 <p>埃及表示，已经在地中海发现失事客机的残骸，在附近海域还发现救生衣等物件。但是，希腊官员表示，残骸并不属于失踪客机，希腊军机继续搜索。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及航班“坠机前曾两次大幅转向”</a>
 </h2>
 <p>希腊国防部长表示，这架空客A320在从雷达显示屏上消失之前，从“向左转向90度，以及向右转向360度。之后急降6700米。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tw_inauguration_prep" target="bbc-mirror">视频：台湾520总统就职 各界准备就绪</a>
 </h2>
 <p>这短片看看台湾各界就总统、副总统就职仪式所做的准备工作。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_female_bodyguards" target="bbc-mirror">中国富豪崛起催生新兴职业：女性保镖</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国钢铁工业协会负责人对美国方面提高中国钢铁产品进口关税的决定提出批评，形容中国解决产能过剩问题需要时间。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_egyptair_missing_short" target="bbc-mirror">视频：搜寻埃及航空MS804</a>
 </h2>
