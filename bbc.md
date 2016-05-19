@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_nato_montenegro_membership" target="bbc-mirror">北约邀请黑山加盟 俄罗斯强烈反对</a>
+</h2>
+<p>北约成员国外长19日在布鲁塞尔北约总部签署了黑山加入北约的协定。这意味着黑山加入北约正式进入批准程序。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_google_sticky_car" target="bbc-mirror">谷歌新发明：汽车撞车后将行人粘在车上</a>
 </h2>
 <p>谷歌开发新技术，为汽车外壳提供特制涂层。当自动驾驶汽车冲撞行人时，汽车将行人牢牢粘住，减少对行人的伤害。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>去异国他乡闯生活很难，更何况身有残障？这位英国姑娘说，诸事不顺的时候当然有，但她的北京经历很“精彩”、满满正能量。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_superbugs" target="bbc-mirror">英国报告：超级细菌将“每三秒杀一人”</a>
 </h2>
 <p>一份权威报告警告，除非全球就抗生素使用等紧急采取行动，否则到2050年，超级细菌将每三秒杀害一人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_lei_yang_beijing_investigation" target="bbc-mirror">雷洋事件：北京警方将依法调查“相关人员”</a>
-</h2>
-<p>北京市民雷洋被警方扣押期间死亡，在其家属向检察部门正式提交刑事报案书后，北京公安局发布消息，称将对相关警员的调查依法处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
