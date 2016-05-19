@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_tw_suit_for_femail_leaders" target="bbc-mirror">台湾：适宜女性从政的地方</a>
+</h2>
+<p>蔡英文将于5月20日宣誓入职，成为台湾首位女总统。不过，这位爱猫的前法律教授对当总统从来没有那种炽烈的追求，在东亚政坛的女性领导人中属于较特殊的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及航班“坠机前曾两次大幅转向”</a>
 </h2>
 <p>希腊国防部长表示，这架空客A320在从雷达显示屏上消失之前，从“向左转向90度，以及向右转向360度。之后急降6700米。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_china_sea_plane" target="bbc-mirror">五角大楼：中国两架军机南海拦截美侦察机</a>
 </h2>
 <p>美国国防部表示，两架中国战机以“不安全”方式，在南海国际空域拦截一架正在飞行的美国侦察机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_germany_takeover" target="bbc-mirror">中国美的40亿欧元收购德国机器人巨头库卡</a>
-</h2>
-<p>美的还表示，双方将联合开拓“广阔的中国机器人市场”。并通过优势互补与协同效应，有效提升美的业务多样性、全球业务布局及获利能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
