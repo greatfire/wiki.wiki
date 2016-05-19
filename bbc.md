@@ -21,7 +21,7 @@
 </h2>
 <p>英国牛津大学研究人员发表在医学杂志《柳叶刀》上的文章说，虽然医生往往建议患者服用阿斯匹灵，但是尽早服用阿斯匹灵的作用被低估了。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tsai_ing_wen_hk_voxpop" target="bbc-mirror">视频：香港民众看蔡英文就任台湾总统</a>
 </h2>
@@ -123,19 +123,19 @@
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及希腊展开大规模行动搜寻失踪埃及航班</a>
 </h2>
 <p>大规模搜寻失踪埃及航班的行动已经展开。埃及和希腊都派出船只和飞机搜寻失踪飞机的残骸。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
