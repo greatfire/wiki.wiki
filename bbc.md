@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_us_spying_plane" target="bbc-mirror">分析：南海频过招  中美博弈走向何方？</a>
+</h2>
+<p>在两架中国喷气战斗机在南海拦截美军侦察机后，北京要求美国停止在中国附近进行侦查活动。五角大楼说中国战机拦截“不安全”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_nato_montenegro_membership" target="bbc-mirror">北约邀请黑山加盟 俄罗斯强烈反对</a>
 </h2>
 <p>北约成员国外长19日在布鲁塞尔北约总部签署了黑山加入北约的协定。这意味着黑山加入北约正式进入批准程序。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>埃及航空MS804航班从巴黎起飞到开罗，在进入埃及领空不久后从雷达消失，搜寻工作正在进行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160519_press_review_china_debt" target="bbc-mirror">英媒：债务触及上限 中共权威人士发声</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_doctor_patient_relation" target="bbc-mirror">分析：中国的医患关系怎么治？</a>
 </h2>
 <p>近半月时间，中国就发生三起较恶性的伤医事件。从广州到重庆石柱再到近期的湖南邵东，三位医生，有两位因抢救无效死亡。中国的医患关系到底怎么了？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160519_fooc_ukgirl_in_china" target="bbc-mirror">记者来鸿：听力残障难挡英国姑娘闯北京</a>
-</h2>
-<p>去异国他乡闯生活很难，更何况身有残障？这位英国姑娘说，诸事不顺的时候当然有，但她的北京经历很“精彩”、满满正能量。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
