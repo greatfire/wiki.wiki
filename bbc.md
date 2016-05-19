@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
+</h2>
+<p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_b-52_bomber_crash_guam" target="bbc-mirror">美国空军一架B-52轰炸机在关岛坠毁</a>
 </h2>
 <p>美国空军表示，一架B-52轰炸机从关岛的空军基地起飞后不久坠毁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160518_press_review_hongkong" target="bbc-mirror">英媒：香港当局“粘贴铺路石”防止街头抗议</a>
 </h2>
 <p>《泰晤士报》周三（5月18日）报道了香港当局在中国人大常委会委员长张德江访问期间严防抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_myanmar_economic_sanctions_eases" target="bbc-mirror">美国进一步放松对缅甸的经济制裁措施</a>
-</h2>
-<p>美国解除了更多的针对缅甸的经济制裁措施，以表示对缅甸在经历数十年军事独裁后开始政治改革的支持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
