@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_google_sticky_car" target="bbc-mirror">谷歌新发明：汽车撞车后将行人粘在车上</a>
+</h2>
+<p>谷歌开发新技术，为汽车外壳提供特制涂层。当自动驾驶汽车冲撞行人时，汽车将行人牢牢粘住，减少对行人的伤害。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_uk_stroke_aspirin" target="bbc-mirror">科学家称轻微中风后应立即服用阿斯匹灵</a>
 </h2>
 <p>英国牛津大学研究人员发表在医学杂志《柳叶刀》上的文章说，虽然医生往往建议患者服用阿斯匹灵，但是尽早服用阿斯匹灵的作用被低估了。</p>
@@ -130,12 +136,6 @@
 <p>这是1997年香港回归中国后泛民派人士首次和中共最高官员会面。四名泛民议员称，张德江表示不排除往后仍有机会作沟通。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_nokia_foxconn_microsoft" target="bbc-mirror">台湾鸿海旗下公司与诺基亚签署合作</a>
-</h2>
-<p>台湾鸿海旗下公司富智康周三宣布，与诺基亚品牌产品业务合作。微软也在同日公布，将会将旗下入门级功能型手机事业出售给富智康。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
