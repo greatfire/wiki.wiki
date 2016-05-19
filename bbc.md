@@ -21,7 +21,7 @@
 </h2>
 <p>美国空军表示，一架B-52轰炸机从关岛的空军基地起飞后不久坠毁。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_china_sea_plane" target="bbc-mirror">五角大楼：中国两架军机南海拦截美侦察机</a>
 </h2>
