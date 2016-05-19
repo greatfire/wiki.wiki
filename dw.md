@@ -487,7 +487,7 @@ MS804客机当地时间18日晚从巴黎起飞，目的地是埃及首都开罗�
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IqHj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军：中国两战机以"不安全方式"拦截美侦察机</a>
 </h2>
@@ -519,7 +519,7 @@ MS804客机当地时间18日晚从巴黎起飞，目的地是埃及首都开罗�
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IqHY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及航空MS804航班失联 载66人</a>
 </h2>
