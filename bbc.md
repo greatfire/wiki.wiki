@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_lei_yang_beijing_investigation" target="bbc-mirror">雷洋事件：北京警方将依法调查“相关人员”</a>
+</h2>
+<p>北京市民雷洋被警方扣押期间死亡，在其家属向检察部门正式提交刑事报案书后，北京公安局发布消息，称将对相关警员的调查依法处理。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_zhangdejiang_hk_politics" target="bbc-mirror">张德江“史无前例”会见香港泛民议员</a>
 </h2>
 <p>这是1997年香港回归中国后泛民派人士首次和中共最高官员会面。四名泛民议员称，张德江表示不排除往后仍有机会作沟通。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_profile_aston-villa_tony_xia" target="bbc-mirror">阿斯顿维拉：夏建统接管俱乐部是“绝佳人选”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160518_entertainment_tetris_film_china" target="bbc-mirror">“俄罗斯方块”科幻三部曲将在中国开拍</a>
 </h2>
 <p>这部片子也是“Threshold环球影业”的第一个项目，耗资达8000万美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_shanghai_world_bank_teaching" target="bbc-mirror">世界银行：上海中学独秀 教学质量优先</a>
-</h2>
-<p>世界银行发表的报告说，中国上海市的教育成功，学校的教学质量是最关键因素。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
