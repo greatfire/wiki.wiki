@@ -52,7 +52,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iqi6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜尔欲吞并孟山都</a>
 </h2>
@@ -172,7 +172,7 @@
 去年11月巴黎恐怖袭击当中，袭击者也曾将法兰西体育场纳入目标范围，当时那里正在举行德法足球友谊赛。袭击者在体育场四周引爆了多枚炸弹。数天后，由于担心恐袭再度发生，德国方面临时取消了在汉诺威举行的德国队同荷兰队的一场热身赛。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iqaj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国推央企“瘦身”计划 管理层压减一半</a>
 </h2>
@@ -199,7 +199,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IqHj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中方否认“不安全”拦截 称“符合标准”</a>
 </h2>

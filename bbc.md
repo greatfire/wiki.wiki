@@ -75,7 +75,7 @@
 </h2>
 <p>埃及航空MS804航班从巴黎起飞到开罗，在进入埃及领空不久后从雷达消失，搜寻工作正在进行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160519_press_review_china_debt" target="bbc-mirror">英媒：债务触及上限 中共权威人士发声</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>近半月时间，中国就发生三起较恶性的伤医事件。从广州到重庆石柱再到近期的湖南邵东，三位医生，有两位因抢救无效死亡。中国的医患关系到底怎么了？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160519_fooc_ukgirl_in_china" target="bbc-mirror">记者来鸿：听力残障难挡英国姑娘闯北京</a>
 </h2>
@@ -123,19 +123,19 @@
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及希腊展开大规模行动搜寻失踪埃及航班</a>
 </h2>
 <p>大规模搜寻失踪埃及航班的行动已经展开。埃及和希腊都派出船只和飞机搜寻失踪飞机的残骸。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
