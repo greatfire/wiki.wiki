@@ -45,7 +45,7 @@
 </h2>
 <p>针对美国国防部指两家中国战机在南海国际空余拦截美国侦察机，中国国防部回应说，这可能与美国军机对华抵近侦察有关。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160519_usa_china_steel_steelmakers" target="bbc-mirror">中国钢铁生产商批评美国“贸易保护主义”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国空军表示，一架B-52轰炸机从关岛的空军基地起飞后不久坠毁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_china_sea_plane" target="bbc-mirror">五角大楼：中国两架军机南海拦截美侦察机</a>
 </h2>
