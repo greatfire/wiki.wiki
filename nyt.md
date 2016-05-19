@@ -32,7 +32,7 @@
 </h2>
 <p>张德江在结束为期三天的访港行程之前，发表了措辞强硬的讲话，指出如果抛弃了一国两制和基本法，香港必烂无疑，“说什么自决、什么港独，根本成不了事。”                By ALAN WONG                亲民主活动人士黄之锋试图拦截从北京来访的官员张德江的车队，引起警方注意。                                    Aaron Tam/Agence France-Presse — Getty Images                    一名中国大陆的支持者周三在香港展示亲北京的标语。                       ...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160519/c19fd-trumpcourt/" target="nyt-mirror">特朗普公布大法官潜在提名人名单</a>
 </h2>
