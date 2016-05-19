@@ -129,7 +129,7 @@
 </h2>
 <p>近半月时间，中国就发生三起较恶性的伤医事件。从广州到重庆石柱再到近期的湖南邵东，三位医生，有两位因抢救无效死亡。中国的医患关系到底怎么了？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160519_fooc_ukgirl_in_china" target="bbc-mirror">记者来鸿：听力残障难挡英国姑娘闯北京</a>
 </h2>
