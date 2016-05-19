@@ -32,7 +32,7 @@
 </h2>
 <p>这架空客A320客机载有59名乘客和10名机组成员，原定从法国巴黎飞往埃及开罗。凌晨2点45分，客机进入埃及领空后从雷达上消失。埃及航空公司(EgyptAir)称，周四凌晨，一架搭载有59名乘客和10名机组人员的Airbus A320客机从雷达上消失。该航空公司表示，从法国巴黎飞往埃及开罗的804号航班在埃及时间凌晨2点45分时失踪，那时客机已进入埃及领空10英里（16公里）。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160519/c19chinasea/" target="nyt-mirror">中国飞机迫近美侦察机，距离小于50英尺</a>
 </h2>
@@ -56,13 +56,13 @@
 </h2>
 <p>原“红卫兵领袖”聂元梓出狱后，她如何看待自己当年牵头写的第一张文革大字报？她又是如何反思文革的罪恶与教训？她在本文作者的帮助下有了一个窝，写下回忆录。                Photo by Liu Ruo                近日，聂元梓（右）与当年跟随她的北大历史系学生王复兴。                                    Photo by Liu Ruo                    几年前，聂元梓伏案翻阅材料。                    一个臭名昭著、十恶不赦的乱世狂女、北大灾星、阴谋家、野心家是绝对没有发言权的。她只能被监...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/c19china/" target="nyt-mirror">中国势力难服港台人心</a>
 </h2>
 <p>香港人周三继续对来访的张德江发起集会抗议。在台湾，对北京态度谨慎的蔡英文也将在本周正式就任总统。中国正在变得空前强大，却难在香港台湾赢得人心。                Dale De La Rey/Agence France-Presse — Getty Images                周三，中国高级官员张德江访问期间，香港的一场亲民主抗议。                                    Sam Yeh/Agence France-Presse — Getty Images                    周三，台湾台北，蔡英文总统就职仪式的彩排...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160518/c18nsa/" target="nyt-mirror">新闻网站公布美国国安局绝密内刊</a>
 </h2>
