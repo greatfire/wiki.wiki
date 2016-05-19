@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IqZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莫桑比克总统访华 寻求财政支援</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）数月来，莫桑比克总统纽西（Filipe Nyusi）一直否认有关财政丑闻、腐败、挪用国家资金的媒体报道。4月，他终于承认，该国多年来累积负债125亿欧元，陷入经济危机。国际货币基金组织迅速中止对该国的贷款。14个出资国暂时停止对该国的财政支援。美国宣布重新审核双边合作。</p>
+<p>
+2015年就任总统的纽西近期前往布鲁塞尔和华盛顿，展开"魅力之旅"。然而，结果不如预期。出资方想要弄清楚，莫桑比克的债务从何而来。有独立分析人士认为，一大部分来路不明的债务被用于购买军火。</p>
+<p>
+莫桑比克债务已占该国国民生产总值的七成。</p>
+<p>
+总统纽西目前正在中国进行为期一周的访问。在江苏省，纽西表示："中国是我们最重要的经济伙伴之一。"周三，他在北京与习近平举行了会晤。双方决定将中莫关系提升为全面战略合作伙伴关系。</p>
+<p>
+这是半年来，纽西第二次与习近平会晤。上次是在2015年12月南非举行的中非合作论坛期间。当时，习近平承诺为非洲大陆提供600亿美元的软性贷款和发展援助。莫桑比克获得"优先伙伴"地位，中国承诺在未来两年内提供超过50亿美元贷款。</p>
+<p>
+这笔资金主要用于大型基建项目，如莫桑比克北部的电力线路。仅该项目就获得4亿美元。《中国日报》称该东非国家是一枚未经雕凿的钻石。</p>
+<p>
+的确，过去几年里，莫桑比克是增长最快的非洲经济体之一。该国有丰富的煤炭和天然气资源。但由于国内武装冲突，以及原材料价格下降，莫桑比克目前面临一场货币危机。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19268341/18752338" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18752338_401,00.jpg" alt="Mosambik Chinesische Baufirma in Afrika" title="经济分析师萨勒马说，中国的基建贷款通常与中国企业的合约相捆绑"></a>
+<p>经济分析师萨勒马说，中国的基建贷款通常与中国企业的合约相捆绑</p>
+</div> <p>
+中国是最佳合作伙伴吗？莫桑比克经济学家森戈 （Eduardo Sengo）不这样认为。他说，道路、电网和铁路通常由中国企业承建，从工人到材料都来自中国，莫桑比克企业和工人很少从中受益。经济分析师萨勒马（Ericino de Salema）说，中国的基建贷款通常与中国企业的合约相捆绑。其它国际出资国也是如此，但没有中国的程度那么深。</p>
+<p>
+自2015年以来，中国是莫桑比克最大的双边贷款国。自2012年，中国提供的贷款增长160%。经济学家森戈认为，除中国以外，该国也别无选择。因财政丑闻，莫桑比克与过去的出资方关系严重受损。中国也乐于接受该国的原材料作为担保。</p>
+<p>
+莫桑比克政治与经济形势正在恶化。人们担心内战再次爆发。该国货币今年已贬值35%，生活成本不断增加。同时，外汇储备今年已缩水四分之一。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IqYr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：承诺就是承诺</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）做出承诺就不能反悔，尤其是在已签署协议，并通过欧盟法规确定下来的情况下。难道可以称其子虚乌有吗？但这样的事却在布鲁塞尔发生了。上周，欧洲议会通过一项决议--不过，该决议对欧盟委员会并无约束力。</p>
+<p>
+这里涉及到是否从12月11日起，也就是在中国加入世贸组织15年后承认其全面市场经济地位的问题。</p>
+<p>
+<b>采取保护性措施更为艰难</b></p>
+<p>
+对中国全球博弈者的形象而言，这只是小小的一步，而对中国产品出口欧洲来说，却是巨大的一步。原因在于欧盟针对中国的反倾销程序门槛将显著提高，而保护性关税则将明显降低。欧盟在世贸组织中启动了73项反倾销程序，56项针对来自中国的商品。其目的并不是要欺负中国，而更多是为了保住欧洲的工业及工作岗位。</p>
+<p>
+尽管中国加入世贸之时，北京和布鲁塞尔方面已经谈妥，但欧盟现在却有顾虑。当时，中国被归入过渡时期"非市场经济"。这也是合理的。在一个市场由政府控制的国家，独立、自由定价无从谈起。而欧洲的自由市场必须受到保护。但入世协议的第15条却保证中国在15年后获得市场经济地位，针对其低廉价格的保护性措施也必须削减。欧盟当时确信，随着中国经济的发展和市场的逐步开放，中国的非市场经济地位也会改变。当然，对于中国经济现在是否已成熟到可获得市场经济地位的程度可以讨论，但从司法的角度来说，该国却可以自动获得这一地位。欧盟委员会的司法部门自己也承认了这一点。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19268289/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作者Frank Sieren"></a>
+<p>德国之声专栏作者Frank Sieren</p>
+</div> <p>
+<b>不团结的欧洲</b></p>
+<p>
+欧洲人自己也看法不一。支持欧洲议会决议的早就不是所有欧盟国家。一些国家认为，削减现有的贸易壁垒有好处，工业界可以从廉价产品中获益，中国市场可以更好地带动欧盟经济。怀疑者则以华盛顿经济政策学院的一项报告作为依据。按照该报告，如果中国获得市场经济地位，将会导致欧洲170万到350万个工作岗位流失。</p>
+<p>
+尽管对上述数字要谨慎--因为这完全是在现有贸易数据基础上估算的--但这些数字也有真实的一面。这一点看看欧洲的钢铁工业就知道。去年以来，欧洲钢铁工业深受中国廉价钢材的冲击。由于钢材过剩高达数十亿吨，中国的钢铁制品被甩卖到国外。欧洲企业不能与之抗衡，纷纷面临破产。不过，世界经济持续降温其实也让全球钢铁企业难以为继。现在只让中国当替罪羊是不公平的，不能解决该行业的结构性问题。但另一方面，德国经济部长加布里尔更支持北威州的钢铁企业，而不是布鲁塞尔的承诺或者中国，也是可以理解的。他表示，不能为了和中国的友好关系而牺牲德国钢铁工业的利益。考虑到明年北威州的选举，这样的表态就更容易理解。加布里尔希望社民党能够继续执掌北威州。</p>
+<p>
+<b>中国可能采取的措施</b></p>
+<p>
+抵制中国获得市场经济地位的做法是可以理解的。高额保护关税直到今天也是有意义的。但是，对欧盟来说，现在的问题是降低关税还是惹火中国哪个更好。中国可以用限制欧洲企业进入中国市场作为回击，或者中断与欧盟的投资谈判。肯定的是，中国不会接受欧盟说不。如果有必要，北京还会去找世贸仲裁法庭。</p>
+<p>
+布鲁塞尔自然是想避免这样的极端措施。中国迟早会获得或者被赋予它所向往的市场经济地位，因此，必须找到妥协的办法。可以想象的是，在地位发生变化的情况下，仍维持一些保护性关税的现状，某些行业，比如钢铁或者纺织业不受地位变化影响，就像澳大利亚那样。</p>
+<p>
+最后决定尚未做出。欧洲议会的决议毕竟不是法律，而只是反映出当前的气氛，为欧盟委员会决策提供参考。欧委会将于今年秋天决定是否兑现承诺。在7月中北京举行的德中政府间磋商会议上，双方将尝试可否在承认中国市场经济地位的基础上就钢铁行业的问题达成妥协。德国总理默克尔必须在欧盟之前表明立场。</p>
+<p>
+<i>德国之声专栏作者泽林（</i><i>Frank Sieren</i><i>）已经在北京生活了</i><i>20</i><i>多年。</i></p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IqRC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国：工业国家贫困问题日趋严重</a>
 </h2>
 <p>
@@ -644,107 +723,6 @@ rechts
 另据《明报》报道，张德江首日访港视察政府总部，称赞"中央对特首的工作是满意的"，又重申"充分肯定"特首梁振英表现。该报援引建制派人士分析，认为张德江对梁振英的评价是官式"标准用语"，毋须过分解读为挺梁连任。香港将于明年3月举行特首选举。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ipav?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾新总统就职在即  解放军连续登陆作战演习</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）相关演习似乎是北京对台湾民进党主席蔡英文的最新警告。作为台湾新当选总统，蔡英文将于本月20日正式宣誓就任。她迄今传达的政治信息均强调台湾认同的重要性。</p>
-<p>
-随着1949年国民党军队在与中共军队的内战中失败，国民党政权迁往台北，中国大陆和台湾一直处于分离状态。北京始终视台湾为一个省份，期待重新统一，必要时不惜使用武力。</p>
-<p>
-据英文《中国日报》报道，本月在东南海某海域举行的多次演习中的最大演习由驻扎在福建的第31集团军的某团进行。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19264573/19264543" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19264543_404,00.jpg" alt="China Manöver der chinesischen Marine"></a>
-
-</div> 
-<p>
-本周二，中国中央电视台也播放了演习画面，展示直升机队发射导弹和火箭攻击地面目标、登陆部队抢攻海滩、士兵攀岩、射击、坦克隆隆驶过田野。</p>
-<p>
-《中国日报》援引一名中将称，实弹演习是集团军合成营作战能力的展示和检验。</p>
-<p>
-此前，中国军队喉舌《解放军报》和"中国军视网"也作了相关报道，称演习是"依托指挥信息系统聚合步兵、装甲兵、防化兵、炮兵等多兵种，以及两栖陆航特战等多种新型作战力量，采取立体登陆超距打击特战破袭"。 </p>
-<p>
-《中国日报》援引一名未透露姓名的军事专家报道说，目前的迅速发展和现代化已使解放军有能力在数小时内、在很少损失的情况下完成登陆作战行动。</p>
-<p>
-报道称，本月以来，人民解放军还至少在广东沿海和南海举行过类似军演。报道称，演习中使用了"野牛"重型气垫登陆船。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19264573/19264553" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19264553_404,00.jpg" alt="China Manöver der chinesischen Marine"></a>
-
-</div>
-<p>自蔡英文今年一月在大选中获胜以来，北京一再向台湾方面发出强硬信号，警告台北不得试图正式宣布台湾独立。国台办新近表示，任何改变现状的人都必须对台湾海峡的危机负责，警告蔡英文不要"添乱"。</p>
-<p>
-中国国防部周三否认有关新近的登陆作战军演有任何具体用意的说法，并表示，不要对军演做过度解读。国防部在网页上称，所有这些在东南沿海的演习都是根据年度计划安排例行军演，不争对任何特殊目标。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ipan?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选：希拉里未能“甩掉”桑德斯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）希拉里·克林顿原本希望通过肯塔基州的初选扩大自己的领先优势，但结果并不如其所料。根据初步计票结果，克林顿获得了该州46.8%的选票，仅比桑德斯（46.3%）多出0.5%，就是说，克林顿比桑德斯仅多获得了不到2000张选票。不过克林顿还是扭转了此前数州接连挫败的局面。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%AF%E5%B0%BC%E6%A1%91%E5%BE%B7%E6%96%AF%E8%90%BD%E8%B4%A5%E7%9A%84%E8%83%9C%E5%88%A9%E8%80%85/a-19246799" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伯尼·桑德斯：落败的胜利者</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>民主党总统参选人初选结果已经呼之欲出，希拉里·克林顿胜券在握。不过，即便伯尼·桑德斯最终败下阵来，他所代表的左翼力量对于民主党和克林顿却依然会产生重大影响。 (15.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%A4%E5%B7%9E%E5%88%9D%E9%80%89-%E5%B8%8C%E6%8B%89%E9%87%8C%E5%8F%97%E6%8C%AB/a-19248527" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美两州初选 希拉里受挫</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国大选周二（5月10日）又逢初选。民主党总统参选人桑德斯击败希拉里赢得西维吉尼亚州党内初选。尽管如此，希拉里全国得票率遥遥领先，仍可能足以获得提名。另一方面，共和党参选人特朗普正在寻找一位"竞选伙伴"。 (11.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%A4%A7%E9%80%89%E5%85%9A%E5%86%85%E5%88%9D%E9%80%89%E5%A4%A7%E5%B1%80%E5%87%A0%E5%AE%9A/a-19233130" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美大选党内初选大局几定</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国下届总统选举党内初选周二在印第安纳州举行。共和党阵营，亿万富翁特朗普独占鳌头，党内对手纷纷退选；民主党阵营，持激进左翼立场的桑德斯下得一城，但仍恐难撼动热门人选、前国务卿希拉里·克林顿的优势地位。若无意外，特朗普和希拉里·克林顿将对决竞争下届总统。 (04.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-但在位于西海岸的俄勒冈州，胜利者则是桑德斯。据CNN、NBS等美国电视媒体报道，74岁的桑德斯在该州获得了53%的选票，克林顿得票47%。俄勒冈州同时也举行了共和党初选，目前特朗普是该党的唯一候选人。</p>
-<p>
-尽管桑德斯已无望在今年6月举行的民主党代表大会上得到多数支持而获提名竞选总统，但他在年轻选民中的支持度却持续高涨。因此只要他不放弃竞选，克林顿就难以得到所需的剩余选票。根据民调，在目前包括特朗普在内的所有参选人中，桑德斯的"好感得分"是最高的。</p>
-<p>
-<strong>决定性的加州和新泽西</strong></p>
-<p>
-今年2月从艾奥瓦州开始的美国总统大选党内初选，到现在已接近尾声。最后一场关键的初选将于6月7日进行，多个联邦州将在这一天举行初选，包括人口大州加利福尼亚和新泽西。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
