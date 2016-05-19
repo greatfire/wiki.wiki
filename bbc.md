@@ -39,19 +39,19 @@
 </h2>
 <p>英国牛津大学研究人员发表在医学杂志《柳叶刀》上的文章说，虽然医生往往建议患者服用阿斯匹灵，但是尽早服用阿斯匹灵的作用被低估了。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">九旬英国共产党：我是怎样卷入中国文革的？</a>
 </h2>
 <p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">90岁英国共产党：我是怎样卷入中国文革的？</a>
 </h2>
 <p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tsai_ing_wen_hk_voxpop" target="bbc-mirror">视频：香港民众看蔡英文就任台湾总统</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>蔡英文将于5月20日宣誓入职，成为台湾首位女总统。不过，这位爱猫的前法律教授对当总统从来没有那种炽烈的追求，在东亚政坛的女性领导人中属于较特殊的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及：希腊岛屿附近发现失踪客机残骸</a>
 </h2>

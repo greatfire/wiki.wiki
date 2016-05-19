@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/c20chinahong/" target="nyt-mirror">张德江谴责给予香港更大自主权的吁求</a>
+</h2>
+<p>张德江在结束为期三天的访港行程之前，发表了措辞强硬的讲话，指出如果抛弃了一国两制和基本法，香港必烂无疑，“说什么自决、什么港独，根本成不了事。”                By ALAN WONG                亲民主活动人士黄之锋试图拦截从北京来访的官员张德江的车队，引起警方注意。                                    Aaron Tam/Agence France-Presse — Getty Images                    一名中国大陆的支持者周三在香港展示亲北京的标语。                       ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160519/c19fd-trumpcourt/" target="nyt-mirror">特朗普公布大法官潜在提名人名单</a>
 </h2>
 <p>这份名单上的十一人均为白人，有八名男性。此前批评者担心特朗普不会选择保守派法官，正在争取党内支持的特朗普希望以此平息质疑。                Brendan Mcdermid/Reuters                周三，唐纳德·J·特朗普抵达纽约与亨利·基辛格会面。                周三，稳获共和党总统提名的唐纳德·J·特朗普(Donald J. Trump)公布了一个最高法院潜在提名人选名单。有人担心特朗普不会选择保守派法官，这是他为平息这种担心而采取的一部分行动。有如此不寻常举动的特朗普，此刻正在争取共和党的支持，并说服仍对他的候选人身份持怀疑态度的批评人...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160518/c18nsa/" target="nyt-mirror">新闻网站公布美国国安局绝密内刊</a>
 </h2>
 <p>新闻网站“拦截”宣布将公布NSA的全部内部通讯简报。这些简报记录员工的日常生活，也为一些已知行动增添了新的内幕和细节。斯诺登泄密档案中就包括大量内刊文章。                Jimmy Chalk for The New York Times                格伦·格林沃尔德2014年在家乡里约热内卢。他帮助创建了“拦截”网站。                华盛顿——在2012年3月，美国国家安全局（National Security Agency，简称NSA）的绝密内部通讯刊登了一份大卫·莱特曼(David Letterman)风格的清单，列出了官员们应该读读这份...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160518/c18hkprotestart/" target="nyt-mirror">雨伞运动艺术品何处安放，香港面临的难题</a>
-</h2>
-<p>纽约和伦敦的博物馆都有存放抗议活动遗留艺术品的例子，但在香港，一些人渴望延续雨伞运动的精神，反对把这些物品送入博物馆，特别是有政府背景的机构。                Adam Ferguson for The New York Times                香港的抗议者在2014年10月的一场示威活动中安放“雨伞人”雕像。                                    Xaume Olleros for The New York Times                    “雨伞运动视觉文化库存计划”联合创始人黄宇轩。             ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
