@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">九旬英国共产党：我是怎样卷入中国文革的？</a>
+</h2>
+<p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">90岁英国共产党：我是怎样卷入中国文革的？</a>
 </h2>
 <p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>台湾民进党主席蔡英文就任总统前夕，BBC中文网在香港街头访问香港及中国大陆民众对于“华人世界第一位女总统”的观感与期许。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>去异国他乡闯生活很难，更何况身有残障？这位英国姑娘说，诸事不顺的时候当然有，但她的北京经历很“精彩”、满满正能量。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_superbugs" target="bbc-mirror">英国报告：超级细菌将“每三秒杀一人”</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>台湾鸿海旗下公司富智康周三宣布，与诺基亚品牌产品业务合作。微软也在同日公布，将会将旗下入门级功能型手机事业出售给富智康。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空巴黎至开罗MS804航班“失联”</a>
 </h2>
 <p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班在进入埃及空域前从雷达显示屏上消失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空一架巴黎至开罗航班失联</a>
-</h2>
-<p>航空消息人士说，埃及航空一架从法国巴黎至埃及开罗的夜间航班从雷达显示屏上消失。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
