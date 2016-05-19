@@ -21,7 +21,7 @@
 </h2>
 <p>英国牛津大学研究人员发表在医学杂志《柳叶刀》上的文章说，虽然医生往往建议患者服用阿斯匹灵，但是尽早服用阿斯匹灵的作用被低估了。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tsai_ing_wen_hk_voxpop" target="bbc-mirror">视频：香港民众看蔡英文就任台湾总统</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>蔡英文将于5月20日宣誓入职，成为台湾首位女总统。不过，这位爱猫的前法律教授对当总统从来没有那种炽烈的追求，在东亚政坛的女性领导人中属于较特殊的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及航班“坠机前曾两次大幅转向”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>一份权威报告警告，除非全球就抗生素使用等紧急采取行动，否则到2050年，超级细菌将每三秒杀害一人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_lei_yang_beijing_investigation" target="bbc-mirror">雷洋事件：北京警方将依法调查“相关人员”</a>
 </h2>
