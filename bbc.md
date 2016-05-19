@@ -45,7 +45,7 @@
 </h2>
 <p>要让雷洋事件水落石出，拿出一个公众信得过的结论，需要一个独立第三方。中国的独立方在哪？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_tw_suit_for_femail_leaders" target="bbc-mirror">台湾：适宜女性从政的地方</a>
 </h2>
