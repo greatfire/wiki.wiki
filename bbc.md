@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tw_inauguration_prep" target="bbc-mirror">视频：台湾520总统就职 各界准备就绪</a>
+</h2>
+<p>这短片看看台湾各界就总统、副总统就职仪式所做的准备工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_female_bodyguards" target="bbc-mirror">中国富豪崛起催生新兴职业：女性保镖</a>
+</h2>
+<p>陈阳不仅自己是一名身经百战的女保镖，她还借助这一趋势，在北京郊区设立了自己的保镖培训公司。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_us_china_planes_southchinasea" target="bbc-mirror">中国军机拦截美机“因其对华抵近侦察”</a>
 </h2>
 <p>针对美国国防部指两家中国战机在南海国际空余拦截美国侦察机，中国国防部回应说，这可能与美国军机对华抵近侦察有关。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>台湾鸿海旗下公司富智康周三宣布，与诺基亚品牌产品业务合作。微软也在同日公布，将会将旗下入门级功能型手机事业出售给富智康。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空巴黎至开罗MS804航班“失联”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_germany_takeover" target="bbc-mirror">中国美的40亿欧元收购德国机器人巨头库卡</a>
 </h2>
 <p>美的还表示，双方将联合开拓“广阔的中国机器人市场”。并通过优势互补与协同效应，有效提升美的业务多样性、全球业务布局及获利能力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_us_china_aircrafts_parts" target="bbc-mirror">美国起诉一男子企图为中国购买管制产品</a>
-</h2>
-<p>美国联邦检察官将起诉一名男子，指控他试图为中国的客户购买高阶且需要出口许可的管制产品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_russia_indonesia_armsdeal" target="bbc-mirror">俄国与印度尼西亚签署军事合作协议</a>
-</h2>
-<p>俄国总统普京与印尼总统佐科在黑海度假胜地索契签署了军事合作协议，寻求加强与东南亚的关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
