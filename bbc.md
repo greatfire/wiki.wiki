@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160519_press_review_china_debt" target="bbc-mirror">英媒：债务触及上限 中共权威人士发声</a>
+</h2>
+<p>周四（5月19日）英国媒体关注的中国消息包括《人民日报》刊登神秘权威人士论经济文章、中国与朝鲜关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_doctor_patient_relation" target="bbc-mirror">分析：中国的医患关系怎么治？</a>
 </h2>
 <p>近半月时间，中国就发生三起较恶性的伤医事件。从广州到重庆石柱再到近期的湖南邵东，三位医生，有两位因抢救无效死亡。中国的医患关系到底怎么了？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一份权威报告警告，除非全球就抗生素使用等紧急采取行动，否则到2050年，超级细菌将每三秒杀害一人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_lei_yang_beijing_investigation" target="bbc-mirror">雷洋事件：北京警方将依法调查“相关人员”</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国联合睿康集团以6000万英镑全面收购将降级至英冠的阿斯顿维拉足球俱乐部，新主席夏建统计划在未来将它建设成在中国最有影响力的足球俱乐部。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_b-52_bomber_crash_guam" target="bbc-mirror">美国空军一架B-52轰炸机在关岛坠毁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/05/160518_focusonchina_law_leiyang" target="bbc-mirror">透视中国：雷洋案牵动中国法治建设信念</a>
 </h2>
 <p>一周多来雷洋案件不仅成为中国媒体报道焦点之一，普通公民对这一悲剧持续关注热议，涉及中国特色的法治建设信念。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_nigeria_first_girl_found" target="bbc-mirror">“第一名被绑女孩在尼日利亚被找到”</a>
-</h2>
-<p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

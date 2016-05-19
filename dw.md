@@ -54,7 +54,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IqHj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国两战机以"不安全方式"拦截美侦察机</a>
 </h2>
@@ -150,7 +150,7 @@
 <a href="http://dw.com/zh/%E6%8F%90%E9%98%B2%E6%81%90%E8%A2%AD-%E6%AC%A7%E6%B4%B2%E6%9D%AF%E8%B5%9B%E5%AE%89%E5%85%A8%E6%8E%AA%E6%96%BD%E5%8F%B2%E6%97%A0%E5%89%8D%E4%BE%8B/a-19247208">依然处于紧急状态</a>。去年11月13日，极端伊斯兰主义恐怖分子在巴黎发动了连环袭击，其全国紧急状态也持续至今仍未解除。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IqBH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的拟控股KuKa，事关德国国家战略？</a>
 </h2>
