@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_egyptair_missing_short" target="bbc-mirror">视频：搜寻埃及航空MS804</a>
+</h2>
+<p>埃及航空MS804航班从巴黎起飞到开罗，在进入埃及领空不久后从雷达消失，搜寻工作正在进行。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160519_press_review_china_debt" target="bbc-mirror">英媒：债务触及上限 中共权威人士发声</a>
 </h2>
 <p>周四（5月19日）英国媒体关注的中国消息包括《人民日报》刊登神秘权威人士论经济文章、中国与朝鲜关系。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾鸿海旗下公司富智康周三宣布，与诺基亚品牌产品业务合作。微软也在同日公布，将会将旗下入门级功能型手机事业出售给富智康。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egyptair_flight_missing" target="bbc-mirror">埃及航空巴黎至开罗MS804航班“失联”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160518_uk_astonvilla_china" target="bbc-mirror">习近平足球梦 中国富豪拟收购阿斯顿维拉</a>
 </h2>
 <p>刚刚从英超联赛降级的阿斯顿维拉队可能会被一位中国富豪收购，预计到本周末将以6000万英镑的价格成交。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/05/160518_focusonchina_law_leiyang" target="bbc-mirror">透视中国：雷洋案牵动中国法治建设信念</a>
-</h2>
-<p>一周多来雷洋案件不仅成为中国媒体报道焦点之一，普通公民对这一悲剧持续关注热议，涉及中国特色的法治建设信念。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
