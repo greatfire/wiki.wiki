@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_superbugs" target="bbc-mirror">英国报告：超级细菌将“每三秒杀一人”</a>
+</h2>
+<p>一份权威报告警告，除非全球就抗生素使用等紧急采取行动，否则到2050年，超级细菌将每三秒杀害一人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_lei_yang_beijing_investigation" target="bbc-mirror">雷洋事件：北京警方将依法调查“相关人员”</a>
 </h2>
 <p>北京市民雷洋被警方扣押期间死亡，在其家属向检察部门正式提交刑事报案书后，北京公安局发布消息，称将对相关警员的调查依法处理。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国联合睿康集团以6000万英镑全面收购将降级至英冠的阿斯顿维拉足球俱乐部，新主席夏建统计划在未来将它建设成在中国最有影响力的足球俱乐部。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_b-52_bomber_crash_guam" target="bbc-mirror">美国空军一架B-52轰炸机在关岛坠毁</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国联邦检察官将起诉一名男子，指控他试图为中国的客户购买高阶且需要出口许可的管制产品。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_russia_indonesia_armsdeal" target="bbc-mirror">俄国与印度尼西亚签署军事合作协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_reactions" target="bbc-mirror">中国对美提高中国钢铁进口关税表示不满</a>
 </h2>
 <p>中国商务部有关负责人说，美国频繁限制其他国家钢铁产品进入美国市场的做法背离了世贸组织的自由贸易原则，阻碍了钢铁产品正常的国际贸易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160518_entertainment_tetris_film_china" target="bbc-mirror">“俄罗斯方块”科幻三部曲将在中国开拍</a>
-</h2>
-<p>这部片子也是“Threshold环球影业”的第一个项目，耗资达8000万美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
