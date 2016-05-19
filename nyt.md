@@ -32,7 +32,7 @@
 </h2>
 <p>这份名单上的十一人均为白人，有八名男性。此前批评者担心特朗普不会选择保守派法官，正在争取党内支持的特朗普希望以此平息质疑。                Brendan Mcdermid/Reuters                周三，唐纳德·J·特朗普抵达纽约与亨利·基辛格会面。                周三，稳获共和党总统提名的唐纳德·J·特朗普(Donald J. Trump)公布了一个最高法院潜在提名人选名单。有人担心特朗普不会选择保守派法官，这是他为平息这种担心而采取的一部分行动。有如此不寻常举动的特朗普，此刻正在争取共和党的支持，并说服仍对他的候选人身份持怀疑态度的批评人...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160519/cc19egyptair/" target="nyt-mirror">埃及航空一架巴黎飞往开罗的客机失踪</a>
 </h2>
@@ -62,13 +62,19 @@
 </h2>
 <p>原“红卫兵领袖”聂元梓出狱后，她如何看待自己当年牵头写的第一张文革大字报？她又是如何反思文革的罪恶与教训？她在本文作者的帮助下有了一个窝，写下回忆录。                Photo by Liu Ruo                近日，聂元梓（右）与当年跟随她的北大历史系学生王复兴。                                    Photo by Liu Ruo                    几年前，聂元梓伏案翻阅材料。                    一个臭名昭著、十恶不赦的乱世狂女、北大灾星、阴谋家、野心家是绝对没有发言权的。她只能被监...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/c19china/" target="nyt-mirror">中国势力难服港台人心</a>
 </h2>
 <p>香港人周三继续对来访的张德江发起集会抗议。在台湾，对北京态度谨慎的蔡英文也将在本周正式就任总统。中国正在变得空前强大，却难在香港台湾赢得人心。                Dale De La Rey/Agence France-Presse — Getty Images                周三，中国高级官员张德江访问期间，香港的一场亲民主抗议。                                    Sam Yeh/Agence France-Presse — Getty Images                    周三，台湾台北，蔡英文总统就职仪式的彩排...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160519/t19koreadogs/" target="nyt-mirror">逃离汤锅命运，韩国小狗在美国找到新家</a>
+</h2>
+<p>动物权利组织正在吃狗肉历史悠久的韩国开展行动，帮肉狗场的主人转业。许多狗摆脱了被端上餐桌的命运，在美国获得领养。在韩国，伏天吃狗肉的习俗也在发生变化。                Jean Chung for The New York Times                上月，一只在韩国原州被解救的狗。国际人道对待动物协会向养殖场主提供补偿，把这些狗送到海外接受领养。                                    Jean Chung for The New York Times                    原州一家食用犬养殖场。动物权利组织估计，在亚...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/c19chinamarriage/" target="nyt-mirror">中国夫妇新婚之夜抄党章</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160518/t18india/" target="nyt-mirror">变绿的泰姬陵：环境污染危及印度文化遗产</a>
 </h2>
 <p>近年来，因河水污染严重而滋生的昆虫将绿色分泌物排泄在泰姬陵上，使墙壁变色，引发了对文化遗产保护的担忧。印度多个城市污染严重，公众对空气和水的担忧与日俱增。                Prakash Singh/Agence France-Presse — Getty Images                4月，印度阿格拉市亚穆纳河边的泰姬陵。专家称，污染给印度文化古迹带来的影响虽然不像对健康的影响那样明显，但也值得注意。                新德里——数百年来，泰姬陵可谓历尽坎坷——它被印度北部的贾特人掠夺过，被英国士兵洗劫过，还饱受其他种种侮辱。最近几年，官员们又担心，它...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160518/c18saudi/" target="nyt-mirror">美参院通过提案，允许9·11死者家属起诉沙特</a>
-</h2>
-<p>白宫已威胁要否决这项立法。沙特政府此前警告称，如果该法案最终通过，该国可能抛售高达7500亿美元的美国国债和资产，以免被美国法院冻结。                Stephen Crowley/The New York Times                上月出访沙特时，美国总统奥巴马和沙特外交大臣阿德勒·朱拜尔(Adel al-Jubeir)交谈。                华盛顿——周二，一项提案在参议院获得一致通过，令国会与白宫进一步走向摊牌。根据该提案，9·11事件丧生者的家属可以就沙特阿拉伯在那起恐怖袭击中发挥的作用提起诉讼。白宫已威胁要否决这项立法。提案在参议院获得通...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
