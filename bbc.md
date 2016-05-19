@@ -51,7 +51,7 @@
 </h2>
 <p>美国国防部表示，两架中国战机以“不安全”方式，在南海国际空域拦截一架正在飞行的美国侦察机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160518_china_germany_takeover" target="bbc-mirror">中国美的40亿欧元收购德国机器人巨头库卡</a>
 </h2>
