@@ -51,7 +51,7 @@
 </h2>
 <p>北京市民雷洋被警方扣押期间死亡，在其家属向检察部门正式提交刑事报案书后，北京公安局发布消息，称将对相关警员的调查依法处理。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_zhangdejiang_hk_politics" target="bbc-mirror">张德江“史无前例”会见香港泛民议员</a>
 </h2>
