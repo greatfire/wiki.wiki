@@ -75,13 +75,13 @@
 </h2>
 <p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_zika_europe_who" target="bbc-mirror">世界卫生组织:寨卡病毒今夏会蔓延至欧洲</a>
 </h2>
 <p>世界卫生组织说，寨卡病毒可能今年夏天会蔓延到欧洲，不过在欧洲爆发的可能性并不高。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160518_usa_china_steel_reactions" target="bbc-mirror">中国对美提高中国钢铁进口关税表示不满</a>
 </h2>
