@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及：希腊岛屿附近发现失踪客机残骸</a>
+</h2>
+<p>埃及航空公司副总裁表示，已经在地中海发现失事客机的残骸。埃及政府也表示，证实残骸属于失踪的客机，在附近海域还发现救生衣等物件。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及部长：客机受恐袭可能大于技术故障</a>
 </h2>
 <p>埃及航空一架载有66人、由巴黎飞往开罗的客机在地中海上空失联，法国总统奥朗德说，客机已经坠毁。埃及民航部长说，客机受恐袭的可能性大于技术故障。</p>
@@ -130,12 +136,6 @@
 <p>北京市民雷洋被警方扣押期间死亡，在其家属向检察部门正式提交刑事报案书后，北京公安局发布消息，称将对相关警员的调查依法处理。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_zhangdejiang_hk_politics" target="bbc-mirror">张德江“史无前例”会见香港泛民议员</a>
-</h2>
-<p>这是1997年香港回归中国后泛民派人士首次和中共最高官员会面。四名泛民议员称，张德江表示不排除往后仍有机会作沟通。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
