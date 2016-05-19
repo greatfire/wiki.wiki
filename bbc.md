@@ -75,7 +75,7 @@
 </h2>
 <p>当地的活动人士对BBC说，这名叫Amina Ali Nkek的女孩是在周二被发现的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_zika_europe_who" target="bbc-mirror">世界卫生组织:寨卡病毒今夏会蔓延至欧洲</a>
 </h2>
