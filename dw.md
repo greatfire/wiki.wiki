@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iqi6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜尔欲吞并孟山都</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）拜尔看来希望通过收购美国种子康采恩孟山都，加强其农业业务领域。位于勒沃库森的拜尔宣布，近日已与孟山都管理层成员会晤，就收购事宜进行磋商。孟山都也证实举行会晤。</p>
+<p>
+孟山都市值约420亿美元。一周前有消息传出拜尔有意收购后，股价有所波动。</p>
+<p>
+拜尔收购孟山都后，农业将在拜尔业务领域中占据更大比重。孟山都每年的种子和农业销售额约为150美元。拜尔去年的营业总额为463亿欧元。但孟山都正经历一个困难时期：该企业新近下调了对今年的盈利预期，正在裁员。</p>
+<p>
+《华尔街日报》报道称，收购孟山都后，拜尔的农药销量将占据全球市场的四分之一强（28%）。此外，在美国的谷物和大豆种子业务也将占据强有力的地位。孟山都的主要市场在美国，拜尔则是在欧洲和亚洲。去年，孟山都曾试图收购瑞士竞争对手先正达（Syngenta），但最终由中国化工收购。</p>
+<p>
+过去，孟山都多次成为环保和消费者组织批评的对象。比如除草剂草柑膦就是该公司销售的 ，其使用在德国引发争议。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Iqep?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际报告：中国民众最欢迎难民</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)这也是全球首份就各国民众对难民欢迎程度的调查。大赦国际欧洲分布副主任范·古利克(Gauri van Gulik)对德国之声表示，调查结果显示，此前认为全球民意不欢迎难民的看法是错误的。她指出，与调查结果显示的民意相比，各国政府的说辞"与民众的真实想法相去甚远；如果各国政府能够接纳难民、尊重难民权利，它们所获得的民众支持将比预想中的更多。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E4%B8%AD%E7%9A%84%E4%B8%80%E4%B8%87%E4%B8%AA%E4%B8%BA%E4%BB%80%E4%B9%88/a-19255317" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：难民危机中的一万个为什么</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为什么德国在在难民危机中表现得舍己为人？这是精打细算的人道主义还是因历史负罪感产生的自不量力？专栏作者张丹红还提出了其他的问题。 (13.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B8%AE%E5%8A%A9%E9%9A%BE%E6%B0%91%E5%B0%B1%E4%B8%9A/a-19247697" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国企业帮助难民就业</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际货币基金呼吁德国企业为难民融入社会提供帮助。而贝塔斯曼基金会的一项调研则显示，很多企业已经这样做了。 (15.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%BE%8E%E5%A5%B3%E8%84%B1%E5%8C%97%E8%80%85%E5%9C%A8%E4%BA%AC%E5%85%AC%E5%BC%80%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD/a-19144440" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜美女脱北者在京公开抨击中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，朝鲜“脱北者” 李晛瑞在北京公开抨击中国当局遣返逃离朝鲜的难民。对于一名脱北者而言，这是相当罕见的举动。韩国方面此前曾警告她切勿发表此公开言论。 (26.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>问卷调查究竟有哪些内容？</b></p>
+<p>
+这份问卷总共包括了三个单选题。第一个问题是"面临战乱或迫害的人，应该能去其他国家逃难 - 您在多大程度上同意这个观点？"第二个问题是"我国政府应当为躲避战乱、迫害的难民提供更多帮助 - 您在多大程度上同意这个观点？"这两个问题的选项都是"强烈赞同"、"比较赞同"、"比较反对"、"强烈反对"。而第三个问题则是"就您个人而言，您在多大程度上愿意接纳逃避战争或迫害的难民？"该问题的选项则包括"接纳到家里"、"接纳到社区"、"接纳到城镇、村镇"、"接纳到本国"及"拒绝难民进入本国"。</p>
+<p>
+在第一个问题中，选择"强烈赞同"或"比较赞同"比例最高的国家依次是德国(94%)、西班牙(93%)、加拿大(87%)，赞同度最低的国家则是泰国(27%)。中国在全部27个国家中排名第19位(70%)。</p>
+<p>
+在第二个问题中，赞同度最高的国家则依次是中国(86%)、尼日利亚(85%)、约旦(84%)，排名末尾的则是俄罗斯(26%)。</p>
+<p>
+而在第三个问题中，高达46%的中国受访者表示，愿意接纳难民来自己家中居住，这一比例远远高于任何其他国家(排名第二的是英国：29%)；还有28%的中国受访者表示，愿意让难民来到自己所在的社区。</p>
+<p>
+根据第三个问题的结果，调查者还折算出了一个"欢迎难民指数"。排名前三的依次是中国、德国、英国，排名垫底的则是俄罗斯。</p>
+<p>
+和其他国家略有不同的是，中国受访者全部来自北京、上海、 广州、成都、武汉等18个大城市。调查者指出，容量为1055人的该样本，大约能够代表14%的成年中国人。抽样调查是在今年4月初通过电话进行的。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19268659/16878480" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16878480_404,00.jpg" alt="China Nordkoreanische Flüchtlinge" title="2013年6月，数名朝鲜脱北者拜访了联合国难民署北京办公室"></a>
+<p>2013年6月，数名朝鲜脱北者拜访了联合国难民署北京办公室</p>
+</div> <p>
+<b>调查结果是否反映了真实情况</b>？</p>
+<p>
+多年来研究中国难民问题的学者、中国政法大学国际法教授梁淑英对德国之声表示，抽样调查固然不能代表全部民众，但是大赦国际的此次调查，多多少少体现了中国民间对待外来难民的真实态度。她介绍说，中国近年来接纳的外国难民，主要集中在西南边境(东南亚难民)以及东北边境(朝鲜难民)；仅仅是缅甸北部果敢地区的武装冲突，就造成了数万难民涌入中国；而在70年代末，西南边境曾经涌入过29万难民。她结合自己近年来在西南边境各个难民安置点的工作经验说："中国普通民众对外来难民的态度，其实也谈不上欢迎；只是当他们进来的时候，我们会表现出接纳的态度，提供衣食住处，不会把他们强行推出去。这是我们中国人的文化传统。"梁淑英教授还补充说，即便是在中朝边境，中国政府对待朝鲜"脱北者"的态度也是"睁一只眼闭一只眼"，更不用提东北三省民众中，本身就有不少是朝鲜族。</p>
+<p>
+而美国《大西洋月刊》下属的网络杂志《石英》（Quartz）则
+<a href="http://qz.com/687518/is-china-really-the-most-welcoming-country-for-refugees/" rel="nofollow" target="external" class="icon external">撰文</a>认为，大赦国际此次调查中有关中国的数字并不十分靠谱。文章认为，调查者在用中文进行电话抽样调查时，可能在原始问卷的翻译上出现了偏差，从而导致受访者将第三个问题中的"难民"一词误认为"本国境内的逃难者"。作者指出，在2008年四川大地震等诸多自然灾害中，中国民众普遍对受灾同胞体现出了极大的同情与包容；而在此次问卷调查的第一个问题中，当调查者明确指出"别国难民"时，中国受访者的赞同度便只在全部27个国家中排名第19位。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iqbu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方：恐怖分子瞄准欧洲杯赛事</a>
 </h2>
 <p>
@@ -263,7 +355,7 @@ MS804客机当地时间18日晚从巴黎起飞，目的地是埃及首都开罗�
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IqO8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">张德江："北京试图一国一制"的说法没有根据</a>
 </h2>
@@ -628,70 +720,6 @@ Kuka集团还说，集团董事会和监事会将开始对此评估，之后会�
 根据中国有关部门上周六提供的数据，今年1月至4月，房产交易量上升36.5%，创下3年来最高纪录。4月份，房地产投资增长9.7%，与3月份持平；开发商继续投放新项目，以回应房价上涨。对总体增速放缓的中国国民经济来说，这是迫切需要的一大推动力。</p>
 <p>
 <em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>使用我们的</span></em><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: #222222'>App</span></em><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>，阅读文章更方便！给</span></em><a href="mailto:yingyong@dingyue.info"><em><span style='font-size: 10pt; font-family: "Arial", "sans-serif"; color: blue'>yingyong@dingyue.info</span></em></a><em><span lang="ZH-CN" style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'>发送一封空白电子邮件就能得到软件和相关信息！</span></em><em><span style='font-size: 10pt; font-family: "SimSun", "serif"; color: #222222; mso-bidi-font-family: SimSun'><p></p></span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IpjC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九自称“宝宝”卖萌 网友反响积极</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）马英九在视频中表示，自己晚上一有空就会上他的脸书帐户翻阅网友们的留言。他指出，有些留言对于政府制定政策来说是建设性的意见。但同时也有一些让他"哭笑不得"的留言。</p>
-<p>
-比如说，有网友评论马英九的手是"神手"，一握"必死无疑"。所指的是坊间总结马英九曾给不少与其握手者带来的"恶运"。比如2008年2月，马英九赴法鼓山与圣严法师一同撞钟祈福时拉断钟绳，圣严法师翌年归西。 同年4月，马英九拜访台塑集团创始人王永庆，王永庆10月病逝。再或是2009年，十年没发生地震的中美洲国家伯利兹在马英九到访一天后就发生里氏7.1级强震等等。马英九在自嘲视频中表示："哦，原来我的这双手这么厉害，那我要好好保养"，并拿出一大瓶护手霜。</p>
-<p>
-随后，马英九挑选了网友嘲笑他曾经说"鹿茸是鹿耳朵里的毛"的留言。让视频制作者在自己的头上加上了两根鹿角的特效画面。并承认他"错了"，"愿意受罚"。受罚的方式是传统的"老师说罚写三遍"。马英九用毛笔写了三遍鹿茸的"正解"。</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/Y7MUC8cnhgI?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
-<b>"宝宝不是马脑水母"</b></p>
-<p>
-面对有些网友说他是"马脑水母"，意指其"无脑、软趴趴、手有毒"的辱骂，马英九在自嘲视频中轻松卖萌回应，表示："宝宝不是马脑水母，可是宝宝不说。""宝宝"在视频中还自嘲选战辩论激烈时期，自己在演讲中一时激动，把让台湾"逆风高飞"这句话加入了本地话因素，口误说成"逆轰高灰"的尴尬一幕。</p>
-<p>
-马英九的这个自嘲视频有仿效前两任美国总统的嫌疑，包括克林顿和奥巴马在内的美国总统在卸任之际都会拍摄类似的告别视频"恶搞"自己，力图在任期内最后一次
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%94%BF%E5%BA%9C%E7%9A%84%E4%B8%B4%E5%8E%BB%E7%A7%8B%E6%B3%A2/a-19257506">树立亲民形象。</a>克林顿在当时的视频中就已经暗示了其妻希拉里·克林顿将入主白宫的打算，让自己成为在家中为妻子准备"午餐包"的居家男人。不久后也将卸任的美国总统奥巴马在告别视频中也毫不忌讳的用F词破口大骂称其为"沙发指挥官"的美国新闻记者Chuck Todd。并直面"没有驾照"和"出生证明造假"的坊间传闻。</p>
-<p>
-与美国总统们不同，马英九在告别视频中有自嘲，也有自夸的部分。他选取了几个网友对其政绩的肯定，包括对台湾免签的国家在其任期内增长至164国，以及和大陆领导人时隔66年的历史性握手。马英九表示，网友们的这些感性留言是其行政团队"继续坚持下去的动能"。</p>
-<p>
-<b>反映大多积极</b></p>
-<p>
-作为政治人物，马英九自嘲"卖萌"的效果似乎相当不错。在其脸书帐户下，大多数留言网友对他任期内的表现给予了积极的评价。留言中不断出现"马总统辛苦了"的表态。同时，中国大陆网民对马英九的告别视频也褒奖有佳。虽然包括新浪视频在内的网站公开的是经过裁剪的视频版本，马英九有关"中华民国100年"和"总统"的表述都被屏蔽，但这还是阻止不了中国大陆网民发表尖锐评论。署名"呜呼壮哉"的新浪微博用户评论称："马的境界和水准比谁谁谁高的不止十个段位！真正的坦荡大气，不装！ "用户"新鲜有趣的伟毅"则表示："有些领导人你见了可以嬉笑怒骂，有些领导人你见了只能坚决拥护，含泪'感恩'。 "用户"push666push"则直言："希望我们大陆也这样 "。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IpgF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：习近平对共产理论热情高涨</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在有近150名专家和党政干部参加的会议上，习近平指出，"坚持和发展中国特色社会主义，哲学社会科学具有不可替代的重要地位，哲学社会科学工作者具有不可替代的重要作用。"他强调坚持以马克思主义为指导，"是当代中国哲学社会科学区别于其他哲学社会科学的根本标志"。</p>
-<p>
-习近平呼吁要构建中国特色哲学社会科学，"在指导思想、学科体系、学术体系、话语体系等方面充分体现中国特色、中国风格、中国气派"。</p>
-<p>
-法新社报道称，这次会议是习近平希望在文化领域树立更大权威的一次新的尝试。今年早些时候，习近平在会议场合分别阐述了自己对新媒体和互联网的发展理念。</p>
-<p>
-近年来习近平还多次要求加强"党对高校的领导"，提出高等教育应在意识形态引导方面发挥更大作用。习近平在周二的会议上强调，哲学社会科学领域"是知识分子密集的地方，要把这支队伍关心好、培养好、使用好"。</p>
-<p>
-习近平还对与会者分析指出："我们的哲学社会科学有没有中国特色，归根到底要看有没有主体性、原创性。只有以我国实际为研究起点，提出具有主体性、原创性的理论观点，构建具有自身特质的学科体系、学术体系、话语体系，我国哲学社会科学才能形成自己的特色和优势。"他强调"坚定中国特色社会主义道路自信、理论自信、制度自信，说到底是要坚定文化自信。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19264903/18405875" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18405875_401,00.jpg" alt="China Universität Studenten" title="习近平还多次要求加强党对高校的领导（资料图片）"></a>
-<p>习近平还多次要求加强"党对高校的领导"（资料图片）</p>
-</div> <p>
-香港《南华早报》援引分析人士指出，习近平一再强调马列主义理论的重要性，与其说是要回归中共的正统意识形态，不如说是反映了他意欲建立自己的政治理论体系的渴望。与其几位前任相比，习近平对共产主义思想理论显示出更大的热情，上任以来他已主持了多次有关马克思主义理论的中共高层会议，其中包括三次政治局会议。</p>
-<p>
-在周二的座谈会上，习近平要求各级党委"要把哲学社会科学工作纳入重要议事日程，加强政治领导和工作指导，一手抓繁荣发展、一手抓引导管理"。他还提出"要抓好教材体系建设，形成适应中国特色社会主义发展要求、立足国际学术前沿、门类齐全的哲学社会科学教材体系"。此外还要加强"中国特色新型智库"建设，建立健全决策咨询制度。</p>
-<p>
-曾任中共中央党校刊物《学习时报》副主编的邓聿文在新浪微博上写道："从今天哲学社会科学座谈会发言人的名单来看，右派知识分子彻底失去了执政党的信任，中国模式派走向舞台。"</p>
-<p>
-据官方媒体报道，参加此次座谈会的专家有中国社科院研究员汝信、北京大学国家发展研究院教授林毅夫、中国社科院马克思主义研究院研究员钟君、复旦大学中国研究院教授张维为、中国政法大学教授马怀德、武汉大学马克思主义学院教授沈壮海、国防大学战略研究所教授金一南等。</p>
-<p>
-中共中央政治局常委刘云山、各省区市党委宣传部部长、马克思主义理论研究和建设工程咨询委员也出席座谈会。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

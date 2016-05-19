@@ -129,7 +129,7 @@
 </h2>
 <p>中国联合睿康集团以6000万英镑全面收购将降级至英冠的阿斯顿维拉足球俱乐部，新主席夏建统计划在未来将它建设成在中国最有影响力的足球俱乐部。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160518_us_b-52_bomber_crash_guam" target="bbc-mirror">美国空军一架B-52轰炸机在关岛坠毁</a>
 </h2>
