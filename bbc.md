@@ -21,7 +21,7 @@
 </h2>
 <p>中国指蔡英文的讲话在两岸关系性质这一根本问题上采取模糊态度，没有明确承认“九二共识”和认同其核心意涵。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_clinton_race_sanders" target="bbc-mirror">希拉里指与桑德斯对决“已完结”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>蔡英文周五（20号）早上宣布就职台湾总统，中共《环球时报》社评称，蔡英文将台海带入不确定时期。而中国社交媒体微博上，关键词“蔡英文”曾一度无法显示搜索结果。BBC国际媒体观察部称，蔡英文当选后到就职前，中国一直在试图降低和限制蔡英文的国际影响力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_ing_wen_background" target="bbc-mirror">新闻背景：台湾第一任女总统蔡英文</a>
 </h2>
