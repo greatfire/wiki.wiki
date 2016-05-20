@@ -638,7 +638,7 @@ Kuka集团还说，集团董事会和监事会将开始对此评估，之后会�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iq2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“应有机制与北京官员定期对话”</a>
 </h2>
