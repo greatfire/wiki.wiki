@@ -57,7 +57,7 @@
 </h2>
 <p>今天许多英国媒体将视线聚焦在台湾新总统对北京政策的影响，以及哈佛大学关于中国“网络五毛”的学术研究。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tw_tsai_ceremony_taipei" target="bbc-mirror">观察：从蔡英文演说和就职仪式表演看台湾走向</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>日本百货店协会说，今年四月对外国游客的销售额对比去年同月减少了9.3%，是三年多以来首次出现下跌。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_twletter_tw_ma_ying-jeou" target="bbc-mirror">台湾来鸿：马英九卸任后的“官司战”？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160520_uber_street_test" target="bbc-mirror">优步无人驾驶汽车进行街道实地测试</a>
 </h2>
