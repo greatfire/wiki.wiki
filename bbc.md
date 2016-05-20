@@ -63,7 +63,7 @@
 </h2>
 <p>北约成员国外长19日在布鲁塞尔北约总部签署了黑山加入北约的协定。这意味着黑山加入北约正式进入批准程序。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_google_sticky_car" target="bbc-mirror">谷歌新发明：汽车撞车后将行人粘在车上</a>
 </h2>
