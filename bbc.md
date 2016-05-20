@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160520_fooc_chess_capital_usa" target="bbc-mirror">记者来鸿：象棋酷起来——美国小城称王世界</a>
+</h2>
+<p>综观20世纪，国际象棋核心玩家集中于前苏联和东欧。现在，有富豪巨资支持，美国小城“摘帽”重塑形象，打造世界象棋之都。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_clinton_race_sanders" target="bbc-mirror">希拉里指与桑德斯对决“已完结”</a>
 </h2>
 <p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国打车软件公司优步正式加入到开发无人驾驶技术的竞争行列，确认其正在匹兹堡的街道上测试无人驾驶汽车。 合作伙伴是卡内基梅隆大学。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：搜寻行动正在进行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tsai_ing_wen_hk_voxpop" target="bbc-mirror">视频：香港民众看蔡英文就任台湾总统</a>
 </h2>
 <p>台湾民进党主席蔡英文就任总统前夕，BBC中文网在香港街头访问香港及中国大陆民众对于“华人世界第一位女总统”的观感与期许。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
-</h2>
-<p>要让雷洋事件水落石出，拿出一个公众信得过的结论，需要一个独立第三方。中国的独立方在哪？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
