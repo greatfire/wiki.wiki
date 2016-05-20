@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_japan_china_tourtist_shopping" target="bbc-mirror">中国游客到日本“爆买”高价商品恐成过去式？</a>
+</h2>
+<p>日本百货店协会说，今年四月对外国游客的销售额对比去年同月减少了9.3%，是三年多以来首次出现下跌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_clinton_race_sanders" target="bbc-mirror">希拉里指与桑德斯对决“已完结”</a>
 </h2>
 <p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>蔡英在演讲中文没有和前任总统马英九一样使用“九二共识”这一提法，而是表示，1992年两岸两会会谈是历史事实。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_president_china_media_reaction" target="bbc-mirror">蔡英文就职：中国媒体“打压”其国际影响力</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
 </h2>
 <p>要让雷洋事件水落石出，拿出一个公众信得过的结论，需要一个独立第三方。中国的独立方在哪？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_tw_suit_for_femail_leaders" target="bbc-mirror">台湾：适宜女性从政的地方</a>
-</h2>
-<p>蔡英文将于5月20日宣誓入职，成为台湾首位女总统。不过，这位爱猫的前法律教授对当总统从来没有那种炽烈的追求，在东亚政坛的女性领导人中属于较特殊的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
