@@ -27,7 +27,7 @@
 </h2>
 <p>北约成员国外长19日在布鲁塞尔北约总部签署了黑山加入北约的协定。这意味着黑山加入北约正式进入批准程序。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_google_sticky_car" target="bbc-mirror">谷歌新发明：汽车撞车后将行人粘在车上</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾民进党主席蔡英文就任总统前夕，BBC中文网在香港街头访问香港及中国大陆民众对于“华人世界第一位女总统”的观感与期许。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_ana_leiyang_indenpendent_inquiry" target="bbc-mirror">观察：彻查雷洋案 谁是独立方？</a>
 </h2>
