@@ -27,7 +27,7 @@
 </h2>
 <p>日本百货店协会说，今年四月对外国游客的销售额对比去年同月减少了9.3%，是三年多以来首次出现下跌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160520_fooc_chess_capital_usa" target="bbc-mirror">记者来鸿：象棋酷起来——美国小城称王世界</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160520_uber_street_test" target="bbc-mirror">优步无人驾驶汽车进行街道实地测试</a>
 </h2>
