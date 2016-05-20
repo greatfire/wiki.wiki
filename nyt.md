@@ -32,13 +32,13 @@
 </h2>
 <p>蔡英文正式就任台湾总统，在就职演说中，她承诺“为年轻人打造一个更好的国家”，反复赞扬台湾民主制度。对中国大陆，她表示将维持现有机制。                Sam Yeh/Agence France-Presse — Getty Images                周五，台湾新任总统蔡英文与副总统陈建仁（右二）到达就职典礼现场。                                    Tyrone Siu/Reuters                    在蔡英文的就职典礼上，表演者扮演成士兵在路上行进，以反映出台湾的历史。                  ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/cc20tsaispeech/" target="nyt-mirror">台湾新任女总统蔡英文就职演说全文</a>
 </h2>
 <p>台湾新任女总统蔡英文就职演说全文。据中华民国总统府网站消息，台湾新任总统蔡英文今天发表就职演说，演说全文如下：各位友邦的元首与贵宾、各国驻台使节及代表、现场的好朋友，全体国人同胞，大家好感谢与承担就在刚刚，我和陈建仁已经在总统府里面，正式宣誓就任中华民国第十四任总统与副总统。我们要感谢这块土地对我们的栽培，感谢人民对我们的信任，以及，最重要的，感谢这个国家的民主机制，让我们透过和平的选举过程，实现第三次政党轮替，并且克服种种不确定因素，顺利渡过长达四个月的交接期，完成政权和平移转。台湾，再一次用行动告诉世界，作为一群民主人与自由人，我们有坚定的信念，去扞卫民主自由的生活方式。这段旅程，我们每一...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/c20chinasea/" target="nyt-mirror">南海军机对峙？中美针锋相对说法不一</a>
 </h2>
@@ -62,7 +62,13 @@
 </h2>
 <p>张德江在结束为期三天的访港行程之前，发表了措辞强硬的讲话，指出如果抛弃了一国两制和基本法，香港必烂无疑，“说什么自决、什么港独，根本成不了事。”                By ALAN WONG                亲民主活动人士黄之锋试图拦截从北京来访的官员张德江的车队，引起警方注意。                                    Aaron Tam/Agence France-Presse — Getty Images                    一名中国大陆的支持者周三在香港展示亲北京的标语。                       ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160520/t20nokia/" target="nyt-mirror">富士康接盘，诺基亚能否东山再起</a>
+</h2>
+<p>台湾科技巨头富士康和芬兰公司HMD Global宣布，将以3.5亿美元购买微软的功能手机分部，诺基亚品牌手机有望回归。新的诺基亚手机将改头换面，采用安卓系统。                Sean Gallup/Getty Images                去年，使用Windows系统的诺基亚Lumia手机在德国销售。目前出现了重振诺基亚手机和平板电脑的最新尝试。近20年前，诺基亚是全球最大的智能手机生产商，市值达到近2500亿美元的巅峰。                你会买诺基亚手机吗？这是台湾科技企业巨头富士康和芬兰公司HMD Global希望回答的问题。周三，这两家公司联手...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/c20taiwan/" target="nyt-mirror">蔡英文和中国大陆会有“蜜月期”吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/cc19nie/" target="nyt-mirror">聂元梓文革后的半生点滴</a>
 </h2>
 <p>原“红卫兵领袖”聂元梓出狱后，她如何看待自己当年牵头写的第一张文革大字报？她又是如何反思文革的罪恶与教训？她在本文作者的帮助下有了一个窝，写下回忆录。                Photo by Liu Ruo                近日，聂元梓（右）与当年跟随她的北大历史系学生王复兴。                                    Photo by Liu Ruo                    几年前，聂元梓伏案翻阅材料。                    一个臭名昭著、十恶不赦的乱世狂女、北大灾星、阴谋家、野心家是绝对没有发言权的。她只能被监...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160519/c19china/" target="nyt-mirror">中国势力难服港台人心</a>
-</h2>
-<p>香港人周三继续对来访的张德江发起集会抗议。在台湾，对北京态度谨慎的蔡英文也将在本周正式就任总统。中国正在变得空前强大，却难在香港台湾赢得人心。                Dale De La Rey/Agence France-Presse — Getty Images                周三，中国高级官员张德江访问期间，香港的一场亲民主抗议。                                    Sam Yeh/Agence France-Presse — Getty Images                    周三，台湾台北，蔡英文总统就职仪式的彩排...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
