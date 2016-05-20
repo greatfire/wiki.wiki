@@ -21,7 +21,7 @@
 </h2>
 <p>蔡英在演讲中文没有和前任总统马英九一样使用“九二共识”这一提法，而是表示，1992年两岸两会会谈是历史事实。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_president_china_media_reaction" target="bbc-mirror">蔡英文就职：中国媒体“打压”其国际影响力</a>
 </h2>
