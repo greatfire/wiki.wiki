@@ -69,7 +69,7 @@
 </h2>
 <p>蔡英文周五（5月20日）正式就任台湾总统，成为台湾史上第一位女总统，亦造就了民进党第二次执政，是台湾史上第三次政党轮替。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_new_president_tsai" target="bbc-mirror">蔡英文就任台湾新一任总统</a>
 </h2>
