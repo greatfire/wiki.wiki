@@ -51,7 +51,7 @@
 </h2>
 <p>今天许多英国媒体将视线聚焦在台湾新总统对北京政策的影响，以及哈佛大学关于中国“网络五毛”的学术研究。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tw_tsai_ceremony_taipei" target="bbc-mirror">观察：从蔡英文演说和就职仪式表演看台湾走向</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>日本百货店协会说，今年四月对外国游客的销售额对比去年同月减少了9.3%，是三年多以来首次出现下跌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_twletter_tw_ma_ying-jeou" target="bbc-mirror">台湾来鸿：马英九卸任后的“官司战”？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160520_uber_street_test" target="bbc-mirror">优步无人驾驶汽车进行街道实地测试</a>
 </h2>
@@ -104,6 +104,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：搜寻行动正在进行</a>
 </h2>
 <p>埃及航空一架载有66人、由法国巴黎飞往开罗的客机周四（19号）在地中海上空失联坠毁，大规模搜寻行动正在进行。法国方面调查戴高乐机场安保是否出漏洞。</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：开罗官员称发现客机残骸</a>
+</h2>
+<p>埃及军方官员说，飞机残骸和旅客物品是在距离亚历山大290公里处被发现的。希腊国防部长说，发现了两个座位和一个行李箱和一具尸体。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_president_china_media_reaction" target="bbc-mirror">蔡英文就职：中国媒体“打压”其国际影响力</a>
 </h2>
 <p>蔡英文周五（20号）早上宣布就职台湾总统，中共《环球时报》社评称，蔡英文将台海带入不确定时期。而中国社交媒体微博上，关键词“蔡英文”曾一度无法显示搜索结果。BBC国际媒体观察部称，蔡英文当选后到就职前，中国一直在试图降低和限制蔡英文的国际影响力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_ing_wen_background" target="bbc-mirror">新闻背景：台湾第一任女总统蔡英文</a>
-</h2>
-<p>蔡英文周五（5月20日）正式就任台湾总统，成为台湾史上第一位女总统，亦造就了民进党第二次执政，是台湾史上第三次政党轮替。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
