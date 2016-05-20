@@ -51,7 +51,7 @@
 </h2>
 <p>中国式抄底再现，有4家来自中国的投资集团有意用超过1.4亿英镑的价格收购世界上最大的足球经纪人公司星辉互动娱乐股份有限公司。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_vietnam_dissident_nguyen_van_ly" target="bbc-mirror">奥巴马访问在即 越南释放异见天主教神父</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>海牙仲裁庭将就菲律宾单方面提出的南海仲裁案做出裁决前夕，中国驻英大使在伦敦表示，相关仲裁不合法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_bbc_rupert_ordeal" target="bbc-mirror">BBC记者傅东飞：我是这样被朝鲜驱逐的</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160520_press_tw_tsai" target="bbc-mirror">英媒：“中国网络‘五毛’年发帖4.48亿”</a>
 </h2>
 <p>今天许多英国媒体将视线聚焦在台湾新总统对北京政策的影响，以及哈佛大学关于中国“网络五毛”的学术研究。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tw_tsai_ceremony_taipei" target="bbc-mirror">观察：从蔡英文演说和就职仪式表演看台湾走向</a>
 </h2>
