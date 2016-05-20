@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ir4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马首次访越 绕不开中国因素</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国总统奥巴马在首次访问越南期间，有可能会谈到是否解除对越武器禁运的问题。美联社报道指出，如果这一决定作出，将会扫除两国之间因为越战而留下的最后一丝敌意，但是这也会引起中国的不悦。因为在南中国海日益剑拔弩张的气氛下，北京对于华盛顿在其"后院"与其邻国加深军事合作的行动充满了深深的怀疑。</p>
+<p>
+而在华盛顿方面，解除对越南武器禁运的考虑得到了不少力量的支持，其中也包括五角大楼，但是在国会的反对党阵营中还有不少反对的声音。因此奥巴马是否会在周日开始的访越之旅期间宣布此决定变得充满了不定因素。美国政府还是会敦促越南改善人权状况，这也是两国关系中始终存在的一个障碍。为了加入美国所倡仪的跨太平洋战略经济伙伴关系协议（TPP），越南已经许诺，会允许成立独立工会，但是该国政府至今仍然关押着大约100名政治犯，而且今年的逮捕人数又有所增加。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19270271/19025871" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19025871_404,00.jpg" alt="TPP Handelsabkommen" title="越南加入了美国倡议成立的TPP"></a>
+<p>越南加入了美国倡议成立的TPP</p>
+</div> <p>
+<b>解除禁运尚未最终敲定</b></p>
+<p>
+作为奥巴马帮助东南亚国家抗衡中国的努力步骤之一，美国在2014年部分取消了自从越南战争结束以来对越实施的武器禁运，允许该国购买用于海上安全的防卫性武器。武器装备大多来自俄罗斯的越南军队至今并未采购类似武器，但是该国仍然急切地盼望华盛顿取消仍然存在的部分禁运措施。因为这至少是两国关系全面正常化的一个标志，可以为进一步深化安全合作打开大门。</p>
+<p>
+美国副国家安全顾问罗兹（Ben Rhodes）周四表示，白宫尚未就解除禁运一事最后敲定，但是他估计奥巴马总统应该会在此次访问期间与越南方面就此进行讨论。</p>
+<p>
+由于美国不断对中国在南中国海的填海造岛工程以及其它咄咄逼人的举动提出挑战，华盛顿与北京之间的对峙风险已经在不断攀升。五角大楼称，两架中国战斗机于周二飞至一架美国侦察机大约15米的距离，迫使美军飞行员急剧下降飞行高度以避免双方相撞。周四，中国方面否认以"不安全"的方式拦截美军飞机，并要求美国停止类似的抵近侦察行动。</p>
+<p>
+如果美国解除对越南的武器禁运，中国将会认为这是拉拢越南，使其更疏远中国的一个做法。美国智库"战略与国际研究中心"（CSIS）的中国问题专家葛来仪（Bonnie Glaser）指出："毫无疑问，这会被视为旨在削弱中国在地区的地位和影响力的举动。"</p>
+<p>
+不过在被问到相关问题时，中国外交部发言人洪磊的表态仍是相当低调："希望有关国家的合作有利于维护地区和平、稳定和安全，为此发挥建设性作用。"</p>
+<p>
+<b>与北京和华盛顿之间的"三角关系"</b></p>
+<p>
+"越南面临十分艰难的战略平衡"，美国国防大学前讲师奥特（Marvin Ott）指出。曾在上世纪90年代促成美越建立最初军事联系的这位安全专家认为，其中一个难题就是，越南与美国的关系能够走到多远，同时又不过分激怒中国。而另一个难题就是，如何既应付好美国方面对于民主和人权的要求，同时又保住其执政党的权力地位。</p>
+<p>
+奥特指出，在南中国海地区的国家中，越南对于美国来说是最重要的潜在军事合作伙伴。印尼表示与中国没有领土争端；美国的盟友菲律宾军事实力太弱；马来西亚和文莱又不愿与中国起冲突。"如果你坐在五角大楼里，而只有一个国家可以成为军事伙伴以及南中国海中的关键因素，那么这个国家就是越南"，奥特说。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19270271/17353458" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17353458_404,00.jpg" alt="Vietnam U-Boot im Hafen von Cam Ranh Bay 03.01.2014" title="停靠在金兰湾的一艘越南潜艇"></a>
+<p>停靠在金兰湾的一艘越南潜艇</p>
+</div> <p>
+《纽约时报》（New York Times）周四发表的以"越南缘何考虑允许美军重返？中国"为题的文章提到了美越军事合作中的一个关键内容，那就是金兰湾（Cam Ranh Bay）的使用权。越南在那里修建了一座新的国际港口，为美国军舰提供停靠使用权将是促使华盛顿解除武器禁运的一个有力价码。</p>
+<p>
+专家指出，如果美国能够取得经常性进入金兰湾的权利的话，将对其在该地区制衡中国提供巨大的优势。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Ir2s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方：夜跑中国女生遇害案获重大线索</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国多家媒体持续追踪震惊德绍的中国女学生李洋洁遇害案。《中德意志报》最新的报道显示，初步尸检调查证实，在25岁李洋洁的身上发现了另一人的DNA。DNA数据库的比对结果预计周五出炉。</p>
+<p>
+调查人员在堆积如山的垃圾中主要搜寻三样东西：遇害者手机、房门钥匙和衣物，特别是李洋洁当晚跑步时身穿的黑色运动裤。一位警方发言人将搜寻的困难程度比作"大海捞针"。</p>
+<p>
+德绍检察院一位女发言人说，"截至目前，调查没有新的进展。"本周初，出于侦查策略考虑，德绍当局要求封锁调查信息。德绍东部警察总局现在只透露，未来几天将在该名女学生的居住区展开全面调查。中国留学生也会接受警方问讯。《中德意志报》消息称，至今警方收到关于案件的50条线索。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19270150/19270152" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19270152_401,00.jpg" alt="Dessau-Roßlau chinesische Studentin Frauenleiche entdeckt " title="遇害者尸体发现地"></a>
+<p>遇害者尸体发现地</p>
+</div> <p>
+<b>600人参加默哀活动</b></p>
+<p>
+周四（5月20日）德绍约600人参加了为李洋洁举行的悼念活动，其中也包括中国驻德国使馆的代表。悼念活动在李洋洁生前就读的安哈尔特应用技术大学校区内举行。</p>
+<p>
+目前约800名中国学生在该校就读。安哈尔特应用技术大学校长迪特·奥尔塞克（Dieter Orzessek）在悼念活动上表示，"不论是面对成功，或是必须克服令人恐慌的事件时，我和学生们都坚定地站在一起。"</p>
+<p>
+德绍市长彼得·库哈斯（Peter Kuras）呼吁中国的年轻人："请不要退缩，留在这里继续你们的生活。"</p>
+<p>
+德绍将自己视为连接欧洲和亚洲的一座桥梁。下周二，德绍将迎接一个来自中国的高级别商务代表团。据安哈尔特应用科技大学称，尽管悲剧的发生，但想要在德绍读大学的外国学生仍兴趣浓厚。所有在该校就读的中国学生都准备继续完成学业。</p>
+<p>
+此前，德国《图片报》报道，李洋洁遇害在德绍中国留学生圈内引起恐慌，已有一些亚洲学生撤回了入学申请。</p>
+<p>
+按计划，李洋洁的父母周五抵达柏林，之后将前往德绍与女儿做最后道别。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iqwf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航客机坠毁原因说法不一 谜团仍待解开</a>
 </h2>
 <p>
@@ -614,105 +701,6 @@ MS804客机当地时间18日晚从巴黎起飞，目的地是埃及首都开罗�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IqHY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及航空MS804航班失联 载66人</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)埃及航空公司透露，这架飞机周三深夜从巴黎起飞，埃及当地时间周四(5月19日)凌晨2:45分与地面失去联系。飞机失联时的高度约为11000米。</p>
-<p>
-根据航空公司掌握的信息，飞机上共载有56名乘客，分别来自法国(15名)、埃及(30名)、伊拉克(2名)、英国(1名)、科威特(1名)、沙特阿拉伯(1名)、苏丹(1名)、乍得(1名)、葡萄牙(1名)、阿尔及利亚(1名)、加拿大(1名)。10名机组人员中，包括三名航空安全员。本次航班机长已经累计飞行了6000多个小时，副驾驶的飞行时速也有2700小时。</p>
-<p>
-埃及民航部门表示，包括空军在内的搜救队伍正在全力寻找MS804航班。气象报告显示，失联区域天气晴朗，风力也并不大。埃及《金字塔报》则援引一名机场工作人员称，航班失联之前，飞行员并没有进行紧急呼叫。飞行员与地面最后一次联系之后10分钟，飞机就从雷达屏幕上消失。</p>
-<p>
-法国民航部门也确认，MS804航班已失踪。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19267216/19147566" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19147566_401,00.jpg" alt="Entführtes Flugzeug von der Fluggesellschaft EgyptAir landet auf Zypern " title="2016年3月29日，埃及航空一架A320客机被劫持到塞浦路斯。"></a>
-<p>2016年3月29日，埃及航空一架A320客机被劫持到塞浦路斯。</p>
-</div> <p>
-今年3月底，埃及航空公司曾遭遇过一起
-<a href="http://dw.com/zh/%E5%9F%83%E5%8F%8A%E5%AE%A2%E6%9C%BA%E5%8A%AB%E6%9C%BA%E8%80%85%E8%A2%AB%E8%AD%A6%E6%96%B9%E9%80%AE%E6%8D%95/a-19148188">劫机事件</a>。一架从埃及北部亚历山大港飞往开罗的A320客机被劫持飞往塞浦路斯。在多小时的谈判后，所有乘客以及机组人员平安离开飞机，而劫机者随后也遭到逮捕。调查人员排除了恐怖袭击的可能。塞浦路斯当局称，劫机者"精神状况不稳定"，想通过劫机之手段，谋求与他的塞浦路斯籍前妻重逢。</p>
-<p>
-而在去年10月，
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%98%E6%96%B9%E8%AF%81%E5%AE%9E%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E9%80%A0%E6%88%90%E4%BF%84%E5%AE%A2%E6%9C%BA%E5%A4%B1%E4%BA%8B/a-18854822">一架俄罗斯客机在埃及西奈半岛上空坠毁</a>，造成224人丧生。调查显示，飞机坠毁前曾发生爆炸。恐怖组织"伊斯兰国"宣称对这起炸弹袭击案负责。</p>
-<p>
-此外，本次航班的出发地法国目前
-<a href="http://dw.com/zh/%E6%8F%90%E9%98%B2%E6%81%90%E8%A2%AD-%E6%AC%A7%E6%B4%B2%E6%9D%AF%E8%B5%9B%E5%AE%89%E5%85%A8%E6%8E%AA%E6%96%BD%E5%8F%B2%E6%97%A0%E5%89%8D%E4%BE%8B/a-19247208">依然处于紧急状态</a>。去年11月13日，极端伊斯兰主义恐怖分子在巴黎发动了连环袭击，其全国紧急状态也持续至今仍未解除。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IqBH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的拟控股KuKa，事关德国国家战略？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国家电制造商美的集团(Midea Group）希望加大对德国机器人、设备制造商Kuka的投资并达到控股的目的。美的公司目前已拥有Kuka超过13%的股份。本周三（5月18日），这家中国企业宣布将向Kuka普通股东提供每股115欧元的价格，这样位于奥格斯堡的Kuka公司市值猛增46亿欧元。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B1%89%E8%AF%BA%E5%A8%81%E5%B7%A5%E4%B8%9A%E5%B1%95%E6%88%91%E7%9A%84%E4%BC%81%E4%B8%9A%E5%A6%82%E4%BD%95%E8%81%94%E7%BD%91/a-19221747" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">汉诺威工业展：我的企业如何联网</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本届汉诺威展上最热门的话题就是工业4.0, 既联网生产，又称物联网。这一发展对大型企业来说是个福音，但中小企业也能从中受益吗？ (30.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%B0%E4%B9%B0%E4%B9%B0-%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E5%BE%B7%E5%9B%BD%E5%9E%83%E5%9C%BE%E5%A4%84%E7%90%86%E5%85%AC%E5%8F%B8/a-19027938" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"买买买" 中企收购德国垃圾处理公司</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2016年，中国公司在欧洲收购的脚步继续前进。尤其是技术型的德国企业受到中国买主的青睐。年初德国克劳斯玛菲集团被中企收购后，北京控股公司现在以高价购买德国EEW垃圾能源公司。 (04.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B1%89%E8%AF%BA%E5%A8%81%E5%B7%A5%E5%8D%9A%E4%BC%9A%E6%97%A0%E6%AD%A2%E5%A2%83%E7%9A%84%E9%9D%A9%E5%91%BD/a-16727821" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">汉诺威工博会：无止境的革命</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年的汉诺威工业博览会以"产业集成化"为主题。更确切地说，是"第四次工业革命"。但这场所谓的"革命"看起来却并没有那么惊人。 (08.04.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-美的表示，他们并不想接管对整个公司的控制。他们希望至少得到Kuka30%的股份。如果这一目标未能达到，将收回原先的报价。</p>
-<p>
-Kuka公司的最大股东Voith集团对美的的注资宣布反应冷淡，只表示注意到了媒体的有关报道。Voith集团是一家家族企业，在Kuka至少占有25%的股份，因此在公司大会上有权否定管理层的路线。</p>
-<p>
-Kuka集团在全球拥有大约12000员工，其中4500人在德国就业，堪称工业机器人领域的领军人，为德国多家汽车制造商提供高质量产品。一段时间来，许多公司都有意并购这家德国企业，其中也包括同美的集团的谈判。美的从去年8月开始购买Kuka股票，之后一直在追加投资。</p>
-<p>
-美的提供的每股115欧的价格远远超过Kuka此前在股市的售价。周三的消息公布后，Kuka的股值也上窜至109欧，比前一日多出24欧，升将近24%。</p>
-<p>
-美的董事长兼总裁方洪波说，不会同Kuka签署盈利分红协议；即便在控股后，Kuka也仍然是一家独立企业；不会裁员。他表示，"我们的目的是在监事会得到一个能够反映我们所占股权份额的位置。"</p>
-<p>
-<b>Kuka</b><b>:不是敌意兼并</b></p>
-<p>
-Kuka总裁劳伊特（Till Reuter）周三对媒体说，他对美的的报价毫不吃惊，因为两家企业商谈这桩生意已有数周时间，内容涉及改善共同的物流机器人和服务机器人的生产以及将该业务推动到中国去，"我们完全不认为这是一次敌意兼并。"他还说，如果美的的计划得以实现，将是中国在德国迄今以来最大的收购行为。</p>
-<p>
-Kuka集团还说，集团董事会和监事会将开始对此评估，之后会向公众表态。</p>
-<p>
-<b>智库：不要让未来技术落入他人之手</b></p>
-<p>
-德国智库墨卡托中国研究中心经济问题专家Jost Wübbecke周三接受路透社采访时表示，原则上欢迎来自中国的任何投资，"但在Kuka一事上我却不这样认为。"他说，原因是Kuka集团是工业4.0的技术旗舰，在世界上是该领域的领军人。工业4.0的含义是将IT技术同传统的工业生产融为一体。Wübbecke继续陈述道，"这里牵涉到的是一种有关未来的技术，因此德国必须考量是否让其落入外人之手。"他说，至于美的是国企还是私营，并不重要。"德国政府理应提出这样的问题，即在Kuka进行这样的收购就德国而言是不是战略行为？"不过，他也承认，在市场经济国家，政府直接干预私有企业的难度很高。</p>
-<p>
-而德国联邦经济部一名发言人在柏林表示，"这是一桩企业活动，我们不予置评。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
