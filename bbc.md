@@ -75,7 +75,7 @@
 </h2>
 <p>担任八年台湾总统的马英九卸任。马在卸任前接受台湾媒体专访，在其中一专访，他说对他卸任后的＂政治追杀＂已经开始。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160520_cvf_taiwan_films" target="bbc-mirror">反映台湾家庭与社会问题影片伦敦展映</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>蔡英在演讲中文没有和前任总统马英九一样使用“九二共识”这一提法，而是表示，1992年两岸两会会谈是历史事实。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_president_china_media_reaction" target="bbc-mirror">蔡英文就职：中国媒体“打压”其国际影响力</a>
 </h2>
