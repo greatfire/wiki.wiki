@@ -69,13 +69,13 @@
 </h2>
 <p>台湾民进党主席蔡英文在周五（5月20日）宣誓就任台湾总统，台湾历史上第一位女性领导人对这座宝岛特殊地位的立场也备受北京以致美日的关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_inauguration" target="bbc-mirror">蔡英文就职：两岸关系是重大挑战</a>
 </h2>
 <p>蔡英文最首要的挑战是如何处理与中国的关系，大陆是这座小岛最大的贸易伙伴，也是最大的安全威胁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_us_spying_plane" target="bbc-mirror">分析：南海频过招  中美博弈走向何方？</a>
 </h2>
