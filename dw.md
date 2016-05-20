@@ -47,7 +47,7 @@
 法国外长艾罗(Jean-Marc Ayrault)表示，飞机失事的原因还并不清楚，"不应过快地下定论"。法国总统奥朗德则表示，"不排除任何假设"。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IrzZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:"对于北京来说，这是一种宣战"</a>
 </h2>
@@ -188,7 +188,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IrHK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾：新总统，新时代</a>
 </h2>
@@ -774,7 +774,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ir2s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方：夜跑中国女生遇害案获重大线索</a>
 </h2>

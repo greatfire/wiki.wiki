@@ -69,7 +69,7 @@
 </h2>
 <p>蔡英文就职演说四平八稳，但也展现出相当程度的自信，蔡英文仍旧要面对许多挑战，人民也不会给她太多密月期。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tsai_china_reaction_concensus" target="bbc-mirror">中国国台办：蔡英文未“明确承认‘九二共识’ ”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>第六届华语视像艺术节在伦敦闭幕，“台湾视野”单元嘉宾黄尚禾与阿洛·卡力亭·巴奇辣接受BBC中文网专访。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160520_fooc_chess_capital_usa" target="bbc-mirror">记者来鸿：象棋酷起来——美国小城称王世界</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>埃及航空一架载有66人、由法国巴黎飞往开罗的客机周四（19号）在地中海上空失联坠毁，大规模搜寻行动正在进行。法国方面调查戴高乐机场安保是否出漏洞。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：开罗官员称发现客机残骸</a>
 </h2>
 <p>埃及军方官员说，飞机残骸和旅客物品是在距离亚历山大290公里处被发现的。希腊国防部长说，发现了两个座位和一个行李箱和一具尸体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：开罗官员称已发现客机的残骸</a>
 </h2>
 <p>埃及军方官员说，残害和旅客物品是在距离埃及城市亚历山大290公里处被发现的。周四，希腊国防部长说，他们发现了两个座位和至少一个行李箱，以及一人的尸体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_san_francisco_police_chief_quits" target="bbc-mirror">美国旧金山警察局长在种族主义争议中辞职</a>
 </h2>
