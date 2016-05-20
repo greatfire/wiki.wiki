@@ -57,7 +57,7 @@
 </h2>
 <p>旧金山（即“三藩市”）一名警察开枪打死一名驾驶疑似失车的年轻黑人女性，数小时后警察局长格雷格·苏尔（Greg Suhr）辞职。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_cai_inaugural_speech" target="bbc-mirror">蔡英文就职演讲呼吁两岸执政党放下历史包袱</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾新任总统蔡英文周五（5月20日）正式就职。和她一同上任的还有副总统陈建仁。蔡英文预计将在上午11点左右发表就职演说。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_inauguration" target="bbc-mirror">蔡英文宣誓就职台湾总统　就职演说倍受关注</a>
 </h2>
