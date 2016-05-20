@@ -69,7 +69,7 @@
 </h2>
 <p>蔡英文就职演说四平八稳，但也展现出相当程度的自信，蔡英文仍旧要面对许多挑战，人民也不会给她太多密月期。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tsai_china_reaction_concensus" target="bbc-mirror">中国国台办：蔡英文未“明确承认‘九二共识’ ”</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>担任八年台湾总统的马英九卸任。马在卸任前接受台湾媒体专访，在其中一专访，他说对他卸任后的＂政治追杀＂已经开始。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160520_cvf_taiwan_films" target="bbc-mirror">反映台湾家庭与社会问题影片伦敦展映</a>
 </h2>
 <p>第六届华语视像艺术节在伦敦闭幕，“台湾视野”单元嘉宾黄尚禾与阿洛·卡力亭·巴奇辣接受BBC中文网专访。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160520_fooc_chess_capital_usa" target="bbc-mirror">记者来鸿：象棋酷起来——美国小城称王世界</a>
 </h2>
