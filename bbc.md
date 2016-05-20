@@ -33,7 +33,7 @@
 </h2>
 <p>埃及航空一架载有66人、由法国巴黎飞往开罗的客机周四（19号）在地中海上空失联坠毁，大规模搜寻行动正在进行。法国方面调查戴高乐机场安保是否出漏洞。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_san_francisco_police_chief_quits" target="bbc-mirror">美国旧金山警察局长在种族主义争议中辞职</a>
 </h2>
