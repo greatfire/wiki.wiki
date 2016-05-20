@@ -27,7 +27,7 @@
 </h2>
 <p>在两架中国喷气战斗机在南海拦截美军侦察机后，北京要求美国停止在中国附近进行侦查活动。五角大楼说中国战机拦截“不安全”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_nato_montenegro_membership" target="bbc-mirror">北约邀请黑山加盟 俄罗斯强烈反对</a>
 </h2>
@@ -45,19 +45,19 @@
 </h2>
 <p>英国牛津大学研究人员发表在医学杂志《柳叶刀》上的文章说，虽然医生往往建议患者服用阿斯匹灵，但是尽早服用阿斯匹灵的作用被低估了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">九旬英国共产党：我是怎样卷入中国文革的？</a>
 </h2>
 <p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">90岁英国共产党：我是怎样卷入中国文革的？</a>
 </h2>
 <p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tsai_ing_wen_hk_voxpop" target="bbc-mirror">视频：香港民众看蔡英文就任台湾总统</a>
 </h2>
