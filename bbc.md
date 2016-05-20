@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160520_uber_street_test" target="bbc-mirror">优步无人驾驶汽车进行街道实地测试</a>
+</h2>
+<p>美国打车软件公司优步正式加入到开发无人驾驶技术的竞争行列，确认其正在匹兹堡的街道上测试无人驾驶汽车。 合作伙伴是卡内基梅隆大学。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：搜寻行动正在进行</a>
 </h2>
 <p>埃及航空一架载有66人、由法国巴黎飞往开罗的客机周四（19号）在地中海上空失联坠毁，大规模搜寻行动正在进行。法国方面调查戴高乐机场安保是否出漏洞。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>蔡英文周五（5月20日）正式就任台湾总统，成为台湾史上第一位女总统，亦造就了民进党第二次执政，是台湾史上第三次政党轮替。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_new_president_tsai" target="bbc-mirror">蔡英文就任台湾新一任总统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及失踪客机“残骸”出现相互矛盾报道</a>
 </h2>
 <p>埃及表示，已经在地中海发现失事客机的残骸，在附近海域还发现救生衣等物件。但是，希腊官员表示，残骸并不属于失踪客机，希腊军机继续搜索。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及航班“坠机前曾两次大幅转向”</a>
-</h2>
-<p>希腊国防部长表示，这架空客A320在从雷达显示屏上消失之前，从“向左转向90度，以及向右转向360度。之后急降6700米。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

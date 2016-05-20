@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iqwc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"520"如约而至    蔡英文讲话不提"九二共识"</a>
 </h2>
