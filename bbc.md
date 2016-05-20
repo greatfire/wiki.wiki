@@ -21,7 +21,7 @@
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_nato_gathering_military" target="bbc-mirror">英国：北约或在东欧部署3500人部队</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国检察机关在办理非法经营疫苗系列案件当中，批准逮捕涉嫌非法经营疫苗犯罪的125人，并且对涉嫌疫苗职务犯罪的37名官员立案调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_south_china_sea_liu_xiaoming" target="bbc-mirror">刘晓明：南海仲裁“不合理、不公平且不合法”</a>
 </h2>
