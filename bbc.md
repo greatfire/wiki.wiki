@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_south_china_sea_liu_xiaoming" target="bbc-mirror">刘晓明：南海仲裁“不合理、不公平且不合法”</a>
+</h2>
+<p>海牙仲裁庭将就菲律宾单方面提出的南海仲裁案做出裁决前夕，中国驻英大使在伦敦表示，相关仲裁不合法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_bbc_rupert_ordeal" target="bbc-mirror">BBC记者傅东飞：我是这样被朝鲜驱逐的</a>
 </h2>
 <p>BBC记者傅东飞被朝鲜当局拘留后驱逐，并被迫为自己的报道做出了道歉。他曾被单独关押10个小时，并遭审问。如今傅东飞写出了自己的这段经历。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>蔡英文周五（20号）早上宣布就职台湾总统，中共《环球时报》社评称，蔡英文将台海带入不确定时期。而中国社交媒体微博上，关键词“蔡英文”曾一度无法显示搜索结果。BBC国际媒体观察部称，蔡英文当选后到就职前，中国一直在试图降低和限制蔡英文的国际影响力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_ing_wen_background" target="bbc-mirror">新闻背景：台湾第一任女总统蔡英文</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_new_president_tsai" target="bbc-mirror">蔡英文就任台湾新一任总统</a>
 </h2>
 <p>台湾新任总统蔡英文周五（5月20日）正式就职。和她一同上任的还有副总统陈建仁。蔡英文预计将在上午11点左右发表就职演说。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_inauguration" target="bbc-mirror">蔡英文宣誓就职台湾总统　就职演说倍受关注</a>
-</h2>
-<p>台湾民进党主席蔡英文在周五（5月20日）宣誓就任台湾总统，台湾历史上第一位女性领导人对这座宝岛特殊地位的立场也备受北京以致美日的关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
