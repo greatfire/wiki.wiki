@@ -93,7 +93,7 @@
 </h2>
 <p>担任八年台湾总统的马英九卸任。马在卸任前接受台湾媒体专访，在其中一专访，他说对他卸任后的＂政治追杀＂已经开始。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160520_cvf_taiwan_films" target="bbc-mirror">反映台湾家庭与社会问题影片伦敦展映</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>综观20世纪，国际象棋核心玩家集中于前苏联和东欧。现在，有富豪巨资支持，美国小城“摘帽”重塑形象，打造世界象棋之都。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_clinton_race_sanders" target="bbc-mirror">希拉里指与桑德斯对决“已完结”</a>
 </h2>
