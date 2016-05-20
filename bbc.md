@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160520_vid_cult_rev_posters" target="bbc-mirror">视频：带到伦敦来的文革宣传海报</a>
+</h2>
+<p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160520_press_tw_tsai" target="bbc-mirror">英媒：“中国网络‘五毛’年发帖4.48亿”</a>
+</h2>
+<p>今天许多英国媒体将视线聚焦在台湾新总统对北京政策的影响，以及哈佛大学关于中国“网络五毛”的学术研究。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tsai_china_reaction_concensus" target="bbc-mirror">中国国台办：蔡英文未“明确承认‘九二共识’ ”</a>
 </h2>
 <p>中国指蔡英文的讲话在两岸关系性质这一根本问题上采取模糊态度，没有明确承认“九二共识”和认同其核心意涵。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>蔡英文周五（5月20日）正式就任台湾总统，成为台湾史上第一位女总统，亦造就了民进党第二次执政，是台湾史上第三次政党轮替。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_new_president_tsai" target="bbc-mirror">蔡英文就任台湾新一任总统</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">九旬英国共产党：我是怎样卷入中国文革的？</a>
 </h2>
 <p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_cultural_revolution_experience_muriel_seltman" target="bbc-mirror">90岁英国共产党：我是怎样卷入中国文革的？</a>
-</h2>
-<p>穆里尔一家在1965年7月抵达北京，1966年12月离开返回英国。这段经历虽然不长，却让她重新审视自己的信仰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tsai_ing_wen_hk_voxpop" target="bbc-mirror">视频：香港民众看蔡英文就任台湾总统</a>
-</h2>
-<p>台湾民进党主席蔡英文就任总统前夕，BBC中文网在香港街头访问香港及中国大陆民众对于“华人世界第一位女总统”的观感与期许。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
