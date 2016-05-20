@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_inauguration" target="bbc-mirror">蔡英文宣誓就职台湾总统　就职演说倍受关注</a>
+</h2>
+<p>台湾民进党主席蔡英文在周五（5月20日）宣誓就任台湾总统，台湾历史上第一位女性领导人对这座宝岛特殊地位的立场也备受北京以致美日的关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_us_spying_plane" target="bbc-mirror">分析：南海频过招  中美博弈走向何方？</a>
 </h2>
 <p>在两架中国喷气战斗机在南海拦截美军侦察机后，北京要求美国停止在中国附近进行侦查活动。五角大楼说中国战机拦截“不安全”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_egyptair_missing_short" target="bbc-mirror">视频：搜寻埃及航空MS804</a>
 </h2>
 <p>埃及航空MS804航班从巴黎起飞到开罗，在进入埃及领空不久后从雷达消失，搜寻工作正在进行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160519_press_review_china_debt" target="bbc-mirror">英媒：债务触及上限 中共权威人士发声</a>
-</h2>
-<p>周四（5月19日）英国媒体关注的中国消息包括《人民日报》刊登神秘权威人士论经济文章、中国与朝鲜关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
