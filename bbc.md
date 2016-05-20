@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_san_francisco_police_chief_quits" target="bbc-mirror">美国旧金山警察局长在种族主义争议中辞职</a>
+</h2>
+<p>旧金山（即“三藩市”）一名警察开枪打死一名驾驶疑似失车的年轻黑人女性，数小时后警察局长格雷格·苏尔（Greg Suhr）辞职。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_cai_inaugural_speech" target="bbc-mirror">蔡英文就职演讲呼吁两岸执政党放下历史包袱</a>
 </h2>
 <p>蔡英在演讲中文没有和前任总统马英九一样使用“九二共识”这一提法，而是表示，1992年两岸两会会谈是历史事实。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及部长：客机受恐袭可能大于技术故障</a>
 </h2>
 <p>埃及航空一架载有66人、由巴黎飞往开罗的客机在地中海上空失联，法国总统奥朗德说，客机已经坠毁。埃及民航部长说，客机受恐袭的可能性大于技术故障。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_egypt_air_sharp_turns" target="bbc-mirror">埃及失踪客机“残骸”出现相互矛盾报道</a>
-</h2>
-<p>埃及表示，已经在地中海发现失事客机的残骸，在附近海域还发现救生衣等物件。但是，希腊官员表示，残骸并不属于失踪客机，希腊军机继续搜索。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
