@@ -21,7 +21,7 @@
 </h2>
 <p>中国指蔡英文的讲话在两岸关系性质这一根本问题上采取模糊态度，没有明确承认“九二共识”和认同其核心意涵。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_japan_china_tourtist_shopping" target="bbc-mirror">中国游客到日本“爆买”高价商品恐成过去式？</a>
 </h2>
