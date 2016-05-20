@@ -81,13 +81,13 @@
 </h2>
 <p>埃及航空一架载有66人、由法国巴黎飞往开罗的客机周四（19号）在地中海上空失联坠毁，大规模搜寻行动正在进行。法国方面调查戴高乐机场安保是否出漏洞。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：开罗官员称已发现客机的残骸</a>
 </h2>
 <p>埃及军方官员说，残害和旅客物品是在距离埃及城市亚历山大290公里处被发现的。周四，希腊国防部长说，他们发现了两个座位和至少一个行李箱，以及一人的尸体。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_san_francisco_police_chief_quits" target="bbc-mirror">美国旧金山警察局长在种族主义争议中辞职</a>
 </h2>
