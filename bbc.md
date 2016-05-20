@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_cai_inaugural_speech" target="bbc-mirror">蔡英文就职演讲呼吁两岸执政党放下历史包袱</a>
+</h2>
+<p>蔡英在演讲中文没有和前任总统马英九一样使用“九二共识”这一提法，而是表示，1992年两岸两会会谈是历史事实。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_president_china_media_reaction" target="bbc-mirror">蔡英文就职：中国媒体“打压”其国际影响力</a>
+</h2>
+<p>蔡英文周五（20号）早上宣布就职台湾总统，中共《环球时报》社评称，蔡英文将台海带入不确定时期。而中国社交媒体微博上，关键词“蔡英文”曾一度无法显示搜索结果。BBC国际媒体观察部称，蔡英文当选后到就职前，中国一直在试图降低和限制蔡英文的国际影响力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_ing_wen_background" target="bbc-mirror">新闻背景：台湾第一任女总统蔡英文</a>
 </h2>
 <p>蔡英文周五（5月20日）正式就任台湾总统，成为台湾史上第一位女总统，亦造就了民进党第二次执政，是台湾史上第三次政党轮替。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_tw_inauguration_prep" target="bbc-mirror">视频：台湾520总统就职 各界准备就绪</a>
 </h2>
 <p>这短片看看台湾各界就总统、副总统就职仪式所做的准备工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_female_bodyguards" target="bbc-mirror">中国富豪崛起催生新兴职业：女性保镖</a>
-</h2>
-<p>陈阳不仅自己是一名身经百战的女保镖，她还借助这一趋势，在北京郊区设立了自己的保镖培训公司。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_us_china_planes_southchinasea" target="bbc-mirror">中国军机拦截美机“因其对华抵近侦察”</a>
-</h2>
-<p>针对美国国防部指两家中国战机在南海国际空余拦截美国侦察机，中国国防部回应说，这可能与美国军机对华抵近侦察有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
