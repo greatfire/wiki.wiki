@@ -83,7 +83,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Is8I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府确认30款柴油车型尾气排放超标</a>
 </h2>
@@ -98,7 +98,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Is7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卫星照片发现失事客机疑似油迹</a>
 </h2>
@@ -239,7 +239,7 @@ rechts
 <i> [</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IrK3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其跨出剥夺议员豁免权“第一步”</a>
 </h2>

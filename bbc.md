@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
+</h2>
+<p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_nato_gathering_military" target="bbc-mirror">英国：北约或在东欧部署3500人部队</a>
 </h2>
 <p>英国外相哈蒙德表示，北约有可能在东欧地区部署多达3500人的部队，但是强调此举并非是对俄罗斯采取进逼态势。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马访问前夕，越南当局释放了一名天主教神父，他是在该国被关押时间最长的政治犯。据料奥巴马在会谈中会谈到人权问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_china_vaccine_probe" target="bbc-mirror">中国检察机关批准逮捕涉嫌非法疫苗者超百人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：开罗官员称发现客机残骸</a>
 </h2>
 <p>埃及军方官员说，飞机残骸和旅客物品是在距离亚历山大290公里处被发现的。希腊国防部长说，发现了两个座位和一个行李箱和一具尸体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：开罗官员称已发现客机的残骸</a>
-</h2>
-<p>埃及军方官员说，残害和旅客物品是在距离埃及城市亚历山大290公里处被发现的。周四，希腊国防部长说，他们发现了两个座位和至少一个行李箱，以及一人的尸体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
