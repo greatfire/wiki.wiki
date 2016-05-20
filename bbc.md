@@ -27,7 +27,7 @@
 </h2>
 <p>美国打车软件公司优步正式加入到开发无人驾驶技术的竞争行列，确认其正在匹兹堡的街道上测试无人驾驶汽车。 合作伙伴是卡内基梅隆大学。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：搜寻行动正在进行</a>
 </h2>
