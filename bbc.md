@@ -21,7 +21,7 @@
 </h2>
 <p>蔡英在演讲中文没有和前任总统马英九一样使用“九二共识”这一提法，而是表示，1992年两岸两会会谈是历史事实。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_president_china_media_reaction" target="bbc-mirror">蔡英文就职：中国媒体“打压”其国际影响力</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>谷歌开发新技术，为汽车外壳提供特制涂层。当自动驾驶汽车冲撞行人时，汽车将行人牢牢粘住，减少对行人的伤害。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_uk_stroke_aspirin" target="bbc-mirror">科学家称轻微中风后应立即服用阿斯匹灵</a>
 </h2>
