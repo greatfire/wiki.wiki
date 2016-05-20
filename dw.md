@@ -17,6 +17,232 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IrHK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾：新总统，新时代</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"一中原则"？"九二共识"？台湾新任总统对上一任国民党马英九政府的这种政治论述避而不谈。在选战期间，蔡英文就与所谓的"九二共识"保持距离。24年前，来自北京和台北的代表举行会谈，达成共识。不过双方之间对于"九二共识"的解读是存在差异的。北京政府始终强调"九二共识"就是"两岸同属一个中国"，但是，台湾方面所认知的"九二共识"却是"一个中国，各自表述"。</p>
+<p>
+蔡英文在发表
+<a href="http://dw.com/zh/520%E5%A6%82%E7%BA%A6%E8%80%8C%E8%87%B3-%E8%94%A1%E8%8B%B1%E6%96%87%E8%AE%B2%E8%AF%9D%E4%B8%8D%E6%8F%90%E4%B9%9D%E4%BA%8C%E5%85%B1%E8%AF%86/a-19269762">就职演说</a>时表示："1992年两岸两会秉持相互谅解、求存共异的政治思维，进行沟通协商，达成若干的共识认知与谅解，我尊重这个历史事实。……我们也将致力维持两岸关系的和平稳定；我们会更努力促成内部和解，强化民主机制，凝聚共识，形成一致对外的立场。"宣誓就职是按照中华民国宪法规定进行的。典礼中，蔡英文向国民党创始人、"国父"孙中山遗像三鞠躬，之后，她手抚1947年出台的中华民国宪法宣誓就职。这部宪法当时不仅为台湾撰写，其针对的地区也包括如今的中国。</p>
+<p>
+就职典礼后是以"台湾之光"为主题的文艺表演，展示台湾的民俗。台上还出现了装扮成台湾珍珠奶茶杯的吉祥物。这种饮品一度风靡全球，在德国也大热过一阵。传递的信息是"我们是骄傲的台湾人"。数百年来，许多族群迁移至此，创造了一个民主、多元文化和经济发达的社会。</p>
+<p>
+在大约半个小时的演说中，蔡英文也提及了团结精神，她此番讲话的重点并非是两岸关系，而是国内政策，她说："我们在2016年一起把国家带向新的方向。"她也道出了台湾现今面临的种种问题：经济的疲弱、环境污染、贫富差距、人口结构急速老化，看护体系却尚未健全。尤其应关注年轻人的未来。这一群体是在选战中力挺蔡英文的支持者。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19271046/19269668" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19269668_401,00.jpg" alt="Taiwan Tsai Ing-wen wird als Präsidentin vereidigt"></a>
+
+</div>
+<p>蔡英文曾多次强调团结起来迎接挑战的必要性。同为民进党籍的前台湾总统陈水扁2000年上任之时一度对国民党的合作态度充满期待，但最后却希望落空。不过，现在的民进党在议会中占居多数，不必担忧改革计划受阻。蔡英文宣誓就职的画面与其前任
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%94%BF%E5%BA%9C%E7%9A%84%E4%B8%B4%E5%8E%BB%E7%A7%8B%E6%B3%A2/a-19257506">马英九</a>任职典礼的画面看起来差别不大。马英九陪同他的继任进入总统府大厅。双方彬彬有礼，多次在镜头之前握手。不过，在用词方面蔡英文与前任大有不同。马英九常常强调，两岸同胞同属一个民族，这呼应了北京"血浓于水"的说法。</p>
+<p>
+但是蔡英文不同，她讲话中完全没有提到"中国"或者"大陆"，而是用了"对岸"。值得注意的是，她在讲到台湾的时候多次用了"这个国家"来形容--不过，她避免使用诸如"台湾是一个国家"的表述。</p>
+<p>
+尽管在联合国没有席位，台湾还是有22个邦交国家。蔡英文就职典礼上一名最重要的国宾应属巴拉圭总统。</p>
+<p>
+就职典礼场外，有疑似受到北京政府支持的统派团体举行示威。有人开着带有扩音喇叭的汽车，车身上书有"反对台湾独立"几个字。并没有人对此感到激愤，台湾人已经习惯了言论自由。</p>
+<p>
+这是尤为特别的一天，但也是民主台湾的一个寻常日子。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="台湾大选" data-id="18983760" data-date="20160116" data-datetime="201601161352">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983856_303,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="女总统出炉">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>女总统出炉</h2>
+<p>根据多家新闻通讯社报道，民进党总统候选人蔡英文赢得周六选举，得票率大幅领先位居第二的朱立伦。民进党在国会也获得过半席次。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983867_303,00.jpg" alt="Taiwan Taipeh Wahl" title="开始投票">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>开始投票</h2>
+<p>本周六早上，超过1.5万个投票站向约1870万选民开放，台湾大选开始投票。本次选举选出台湾下届总统以及新一届国会。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983861_303,00.jpg" alt="Taiwan Taipeh Wahl" title="耐心的选民">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>耐心的选民</h2>
+<p>在投票站前等待投票的选民。德新社指出，4年前台湾大选投票率为74%，外界估计本次选举投票率会在70%左右。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983777_303,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="热门候选人">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>热门候选人</h2>
+<p>因为民调结果中支持率大幅领先竞争对手，民进党总统候选人蔡英文在投票之前就被看好。《南德意志报》评论道，如果蔡英文获胜，而国民党又在议会中失去多数席位，那么对民进党来说，这将是个完美的胜利。（图为蔡英文在投票站）</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983817_303,00.jpg" alt="Taiwan Taipeh Wahl" title="热情的支持者">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>热情的支持者</h2>
+<p>支持者纷纷送出留言给蔡英文打气。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983820_303,00.jpg" alt="Taiwan Taipeh Wahl" title="年轻人的支持">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>年轻人的支持</h2>
+<p>路透社上周报道指出，尤其是觉得台湾经济依赖大陆并对此产生不满情绪的年轻选民是民进党的支持者。两岸政策协会封关民调结果显示，民进党候选人蔡英文的支持率为45.2％，而年龄在20岁至34岁的被访者中，蔡英文的支持率为54％。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983693_303,00.jpg" alt="Taiwan Wahl - Eric Chu (" title="国民党候选人">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>国民党候选人</h2>
+<p>国民党候选人朱立伦周六也与妻子一起现身投票站。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983527_303,00.jpg" alt="Taiwan Republik China Flagge" title="周子瑜事件">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>周子瑜事件</h2>
+<p>大选前夕台湾艺人周子瑜成为网络热词，一度位居微博热搜排行第一。她因在韩国录节目时挥舞台湾国旗被认为有支持“台独”嫌疑。周子瑜随后发布了道歉视频。周六投票过后，三名总统候选人都对该事件发出表态，朱立伦对周子瑜所在的韩国经理人公司发出谴责。宋楚瑜称，如果他执政，不会容许这样的事情发生。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983821_303,00.jpg" alt="Taiwan Taipeh Wahl" title="媒体的焦点">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>媒体的焦点</h2>
+<p>这次大选受到全球各大媒体的关注。投票这一天，记者们早早就在国民党、民进党及亲民党竞选总部门前严阵以待，争抢有利地形。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18944294_303,00.jpg" alt="Taiwan Wahlkampf TV-Debatte" title="政权更迭">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>政权更迭</h2>
+<p>台湾将面临又一次政权更迭。尽管蔡英文已表示，上台后也不会对中国大陆采取挑衅政策，仍有担心认为，这位倾向于台湾独立的民进党候选人当选后两岸关系或发生恶化。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983694_303,00.jpg" alt="Taiwan Wahl" title="一路领先">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>一路领先</h2>
+<p>当地时间下午16点投票结束后即是开票环节。蔡英文得票一直遥遥领先。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18424107_303,00.jpg" alt="Taiwan Eric Chu" title="朱立伦辞职">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>台湾大选</h4>
+<h2>朱立伦辞职</h2>
+<p>国民党主席朱立伦周六发表讲话，表示竞选失败，他将辞去国民党主席一职。</p>
+<p class="author">
+作者: 文木
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IrGu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年至今共20万难民进入德国</a>
 </h2>
 <p>
@@ -876,35 +1102,6 @@ MS804客机当地时间18日晚从巴黎起飞，目的地是埃及首都开罗�
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IqQf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">雷洋家属刑事控告警方 尸检报告成关键</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2016年5月7日晚，公民雷洋被北京昌平警方扣押期间突然死亡，引起公众舆论广泛关注。北京市公安局5月19日通过其
-<a href="http://www.weibo.com/pinganbeijing?is_hot=1" rel="nofollow" target="external" class="icon external">官方微博</a>"平安北京"发布消息称："北京市公安局对雷洋案高度重视，事后立即责成昌平分局及时通报检察机关，并积极配合开展调查工作，相关人员接受调查。公安机关坚决尊重事实，尊重法律，坚决依法处理，决不护短。"</p>
-<p>
-就在北京市公安局发布此消息前两天，雷洋家属及其代理律师向北京市检察院递交了《关于要求北京市检察院立案侦查雷洋被害案的刑事报案书》（下称报案书），向涉嫌此案的相关警察和辅警发出控告。与雷洋妻子在事发后第一时间接受媒体采访时的态度有所不同，报案书彻底否认警方所提出的"雷洋嫖娼"的说法。</p>
-<p>
-<b>"雷洋没有嫖娼的时间"</b></p>
-<p>
-中国官方媒体和公安机关在评述雷洋案的过程中，不断强调他是因在"足浴店嫖娼"，被警察抓获后试图抵抗逃跑，心脏病突发而死亡的。雷洋的家属和律师团则在报案书中指出，根据事发现场的监控录像材料，当天晚上21时4分18秒，雷洋来到龙锦三街，由东向西行走。21时16分50秒：雷洋到达事发足浴店西侧约67米处。在这12分钟时间点之内，发生了本案警方所称的"足浴店嫖娼"事件。雷洋家属和律师指出，按照警方的说法，雷洋进足浴店的时间加起来不到10分钟，"根本不可能完成选座、选人、端洗脚水、谈价钱、征求服务方式、脱衣……再走到大门外往西70米"的一系列经过。报案书表示，警方的说法"不符合常理，雷洋没有嫖娼的时间"。</p>
-<p>
-按照报案书的描述，此后，雷洋被五六名无任何警察执法标志、没有穿警服、无警号、无警车的便衣人员拦截、挟持至一辆普通牌照的轿车。家属确信，雷洋在试图逃出的过程中遭警察暴力对待。家属于8日和13日两次看到雷洋尸体期间，均发现雷洋身上右额部被重击淤肿、阴部睾丸肿胀、右上臂、腰部、脸部都有严重伤痕。</p>
-<p>
-目前，雷洋家属已经委托中国人民公安大学教授张惠芹担任专家证人参加尸检。这一委托也已经得到了检察院的审批。据称，尸检工作持续超过13个小时，目前已经结束。张惠芹告诉《成都商报》，整个解剖过程，北京昌平警方因为回避不在现场，现场只有参与尸体检验的北京明正司法鉴定中心的十余名法医专家团队、专家证人、律师以及北京市检察院的相关人员。由于雷洋尸检还需要病理和毒理检验阶段，还有大概15到20天才能得出最终的结果。</p>
-<p>
-<b>两个等待</b></p>
-<p>
-北京京衡律师事务所的律师陈有西、赵勤犇、邓学平、张建飞等六名律师是
-<a href="http://dw.com/zh/%E9%9B%B7%E6%B4%8B%E4%B9%8B%E6%AD%BB%E5%85%AC%E4%BF%A1%E5%8A%9B%E7%BC%BA%E5%A4%B1%E4%B9%8B%E4%B8%8B%E7%9A%84%E4%BA%BA%E4%BA%BA%E8%87%AA%E5%8D%B1/a-19255590">雷洋案</a>的诉讼代理人。律师陈有西于5月17日接受腾讯新闻的采访时表示，目前调查取证工作已经基本结束，报案材料形成，二十多份证据已经固定。现在，律师团已经将有关证据和材料递交给检察机关，由后者进行侦查、审察、核实，然后决定证据的可用性和案件的性质。</p>
-<p>
-陈有西在采访中还透露，雷洋家属的报案书是由"强有力的工作班子"进行研究起草的。每一个法律条款，每一个法律定性，每一份证据的审查，"都经过了精心的研究。"他表示，北京市检察机关对此案也非常重视，递交报案书的过程非常顺利。目前必须等待法医尸检的正式结果以及检察机关是否正式立案的决定。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tw_tsai_ceremony_taipei" target="bbc-mirror">观察：从蔡英文演说和就职仪式表演看台湾走向</a>
+</h2>
+<p>蔡英文就职演说四平八稳，但也展现出相当程度的自信，蔡英文仍旧要面对许多挑战，人民也不会给她太多密月期。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tsai_china_reaction_concensus" target="bbc-mirror">中国国台办：蔡英文未“明确承认‘九二共识’ ”</a>
 </h2>
 <p>中国指蔡英文的讲话在两岸关系性质这一根本问题上采取模糊态度，没有明确承认“九二共识”和认同其核心意涵。</p>
@@ -77,6 +83,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：开罗官员称已发现客机的残骸</a>
+</h2>
+<p>埃及军方官员说，残害和旅客物品是在距离埃及城市亚历山大290公里处被发现的。周四，希腊国防部长说，他们发现了两个座位和至少一个行李箱，以及一人的尸体。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_san_francisco_police_chief_quits" target="bbc-mirror">美国旧金山警察局长在种族主义争议中辞职</a>
 </h2>
 <p>旧金山（即“三藩市”）一名警察开枪打死一名驾驶疑似失车的年轻黑人女性，数小时后警察局长格雷格·苏尔（Greg Suhr）辞职。</p>
@@ -93,7 +105,7 @@
 </h2>
 <p>蔡英文周五（20号）早上宣布就职台湾总统，中共《环球时报》社评称，蔡英文将台海带入不确定时期。而中国社交媒体微博上，关键词“蔡英文”曾一度无法显示搜索结果。BBC国际媒体观察部称，蔡英文当选后到就职前，中国一直在试图降低和限制蔡英文的国际影响力。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_ing_wen_background" target="bbc-mirror">新闻背景：台湾第一任女总统蔡英文</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_us_spying_plane" target="bbc-mirror">分析：南海频过招  中美博弈走向何方？</a>
 </h2>
 <p>在两架中国喷气战斗机在南海拦截美军侦察机后，北京要求美国停止在中国附近进行侦查活动。五角大楼说中国战机拦截“不安全”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_nato_montenegro_membership" target="bbc-mirror">北约邀请黑山加盟 俄罗斯强烈反对</a>
-</h2>
-<p>北约成员国外长19日在布鲁塞尔北约总部签署了黑山加入北约的协定。这意味着黑山加入北约正式进入批准程序。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_google_sticky_car" target="bbc-mirror">谷歌新发明：汽车撞车后将行人粘在车上</a>
-</h2>
-<p>谷歌开发新技术，为汽车外壳提供特制涂层。当自动驾驶汽车冲撞行人时，汽车将行人牢牢粘住，减少对行人的伤害。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
