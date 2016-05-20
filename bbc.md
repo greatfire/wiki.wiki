@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统共和党候选人特朗普宣布的“孤立主义”外交政策，令一些亚洲国家感到不安，可能引发亚洲国家民族主义和威权主义的风险。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160520_press_tw_tsai" target="bbc-mirror">英媒：“中国网络‘五毛’年发帖4.48亿”</a>
 </h2>
