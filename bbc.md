@@ -105,7 +105,7 @@
 </h2>
 <p>担任八年台湾总统的马英九卸任。马在卸任前接受台湾媒体专访，在其中一专访，他说对他卸任后的＂政治追杀＂已经开始。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160520_cvf_taiwan_films" target="bbc-mirror">反映台湾家庭与社会问题影片伦敦展映</a>
 </h2>
