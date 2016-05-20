@@ -21,7 +21,7 @@
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_nato_gathering_military" target="bbc-mirror">英国：北约或在东欧部署3500人部队</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>今天许多英国媒体将视线聚焦在台湾新总统对北京政策的影响，以及哈佛大学关于中国“网络五毛”的学术研究。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tw_tsai_ceremony_taipei" target="bbc-mirror">观察：从蔡英文演说和就职仪式表演看台湾走向</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>日本百货店协会说，今年四月对外国游客的销售额对比去年同月减少了9.3%，是三年多以来首次出现下跌。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_twletter_tw_ma_ying-jeou" target="bbc-mirror">台湾来鸿：马英九卸任后的“官司战”？</a>
 </h2>
