@@ -27,13 +27,13 @@
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方一度封锁现场</a>
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_harvard_50_center_research" target="bbc-mirror">美国研究：中国社交网充斥“五毛党”评论</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>蔡英文就职演说四平八稳，但也展现出相当程度的自信，蔡英文仍旧要面对许多挑战，人民也不会给她太多密月期。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tsai_china_reaction_concensus" target="bbc-mirror">中国国台办：蔡英文未“明确承认‘九二共识’ ”</a>
 </h2>
