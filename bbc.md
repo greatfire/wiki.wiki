@@ -45,7 +45,7 @@
 </h2>
 <p>谷歌开发新技术，为汽车外壳提供特制涂层。当自动驾驶汽车冲撞行人时，汽车将行人牢牢粘住，减少对行人的伤害。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160519_uk_stroke_aspirin" target="bbc-mirror">科学家称轻微中风后应立即服用阿斯匹灵</a>
 </h2>
