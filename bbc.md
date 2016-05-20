@@ -87,7 +87,7 @@
 </h2>
 <p>蔡英文就职演说四平八稳，但也展现出相当程度的自信，蔡英文仍旧要面对许多挑战，人民也不会给她太多密月期。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tsai_china_reaction_concensus" target="bbc-mirror">中国国台办：蔡英文未“明确承认‘九二共识’ ”</a>
 </h2>
