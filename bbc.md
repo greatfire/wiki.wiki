@@ -33,13 +33,13 @@
 </h2>
 <p>BBC记者傅东飞被朝鲜当局拘留后驱逐，并被迫为自己的报道做出了道歉。他曾被单独关押10个小时，并遭审问。如今傅东飞写出了自己的这段经历。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_speech_china" target="bbc-mirror">解析蔡英文就职演说：从“两国”到“两岸”</a>
 </h2>
 <p>蔡英文正式出任台湾总统。她的就职演说似乎没什么意外、中国的反应也不意外，但并不意味着台湾的政局不会有意外。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160520_vid_cult_rev_posters" target="bbc-mirror">视频：带到伦敦来的文革宣传海报</a>
 </h2>
