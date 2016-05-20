@@ -21,13 +21,13 @@
 </h2>
 <p>中国指蔡英文的讲话在两岸关系性质这一根本问题上采取模糊态度，没有明确承认“九二共识”和认同其核心意涵。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_clinton_race_sanders" target="bbc-mirror">希拉里指与桑德斯对决“已完结”</a>
 </h2>
 <p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160520_uber_street_test" target="bbc-mirror">优步无人驾驶汽车进行街道实地测试</a>
 </h2>
