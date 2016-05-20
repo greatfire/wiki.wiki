@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_ing_wen_background" target="bbc-mirror">新闻背景：台湾第一任女总统蔡英文</a>
+</h2>
+<p>蔡英文周五（5月20日）正式就任台湾总统，成为台湾史上第一位女总统，亦造就了民进党第二次执政，是台湾史上第三次政党轮替。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_new_president_tsai" target="bbc-mirror">蔡英文就任台湾新一任总统</a>
 </h2>
 <p>台湾新任总统蔡英文周五（5月20日）正式就职。和她一同上任的还有副总统陈建仁。蔡英文预计将在上午11点左右发表就职演说。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160519_usa_china_steel_steelmakers" target="bbc-mirror">中国钢铁生产商批评美国“贸易保护主义”</a>
 </h2>
 <p>中国钢铁工业协会负责人对美国方面提高中国钢铁产品进口关税的决定提出批评，形容中国解决产能过剩问题需要时间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160519_vid_egyptair_missing_short" target="bbc-mirror">视频：搜寻埃及航空MS804</a>
-</h2>
-<p>埃及航空MS804航班从巴黎起飞到开罗，在进入埃及领空不久后从雷达消失，搜寻工作正在进行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
