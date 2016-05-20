@@ -111,7 +111,7 @@
 </h2>
 <p>旧金山（即“三藩市”）一名警察开枪打死一名驾驶疑似失车的年轻黑人女性，数小时后警察局长格雷格·苏尔（Greg Suhr）辞职。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_cai_inaugural_speech" target="bbc-mirror">蔡英文就职演讲呼吁两岸执政党放下历史包袱</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>蔡英文周五（5月20日）正式就任台湾总统，成为台湾史上第一位女总统，亦造就了民进党第二次执政，是台湾史上第三次政党轮替。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_new_president_tsai" target="bbc-mirror">蔡英文就任台湾新一任总统</a>
 </h2>
