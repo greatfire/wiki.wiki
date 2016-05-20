@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iqwc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"520"如约而至    蔡英文讲话不提"九二共识"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五（5月20日），蔡英文在台湾总统府宣誓就职，她是台湾首位女总统。典礼上，她循惯例发表了就职演说。在她之前的几位台湾总统均在就职演说中谈及了两岸关系。蔡英文在讲话中如何表述新一届政府的两岸政策在"520"前已引起各方关注。</p>
+<p>
+立场新闻报道，蔡英文周五发表的讲话持续了约半个小时，整体演说并不超乎外界预期。她用约三分之二的篇幅谈了台湾的经济、民生、司法、社会安全网等问题，讲话的最后才触及到最受外界关注的两岸论述。</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="zh" dir="ltr"><a href="https://twitter.com/hashtag/%E8%94%A1%E8%8B%B1%E6%96%87?src=hash">#蔡英文</a> 以鋼珠筆簽署 <a href="https://twitter.com/hashtag/%E9%A6%96%E4%BB%BD%E5%85%AC%E6%96%87?src=hash">#首份公文</a>　任 <a href="https://twitter.com/hashtag/%E6%9E%97%E5%85%A8?src=hash">#林全</a> 為 <a href="https://twitter.com/hashtag/%E8%A1%8C%E6%94%BF%E9%99%A2%E9%95%B7?src=hash">#行政院長</a><a href="https://t.co/dAGbVtroH0">https://t.co/dAGbVtroH0</a><a href="https://twitter.com/hashtag/%E5%8F%B0%E7%81%A3?src=hash">#台灣</a> <a href="https://twitter.com/hashtag/%E5%8F%B0%E6%B9%BE?src=hash">#台湾</a> <a href="https://twitter.com/hashtag/Taiwan?src=hash">#Taiwan</a> <a href="https://twitter.com/hashtag/%E7%B8%BD%E7%B5%B1?src=hash">#總統</a> <a href="https://twitter.com/hashtag/%E5%B0%B1%E8%81%B7?src=hash">#就職</a> <a href="https://t.co/DhSaSL0S9e">pic.twitter.com/DhSaSL0S9e</a></p>— 台灣蘋果日報 Taiwan News (@TW_nextmedia) <a href="https://twitter.com/TW_nextmedia/status/733473786834485249">2016年5月20日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+该媒体指出，讲话中蔡英文并没有提及"九二共识"，"一中原则"，但表示尊重1992年两岸会面。就职仪式之前，分析人士就普遍认为，她的讲话不会提到中国政府期待的"九二共识"。蔡英文说，两岸对话与沟通将努力维持现有机制："1992年两岸两会秉持相互谅解、求存共异的政治思维，进行沟通协商，达成若干的共识认知与谅解，我尊重这个历史事实。"</p>
+<p>
+联合早报在蔡英文讲话后发表文章指出，蔡英文的两岸政策论述持续模糊，没有刻意在言语中挑衅中国，但也回避说明两岸之间是何种关系，这一点恐怕难让大陆放心。</p>
+<p>
+该媒体指出，中国官方尚未对蔡英文的就职演说发出回应，不过周五早上，"蔡英文"和"台湾"等关键词一度在新浪微博被屏蔽。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iqi6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜耳欲吞并孟山都</a>
 </h2>
 <p>
@@ -676,24 +702,6 @@ Kuka集团还说，集团董事会和监事会将开始对此评估，之后会�
 刘慧卿：我所在的民主党相信应当对话。一开始他们说只有晚宴，但后来有了会面的机会（指晚宴前的鸡尾酒会--编者注），尽管时间短暂，我们决定去参加。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场</i>。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ipzv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">无视美国惩罚关税 中国继续补贴钢铁企业</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在有关中国廉价钢铁引发的争执中，尽管美国实施了惩罚性关税，但中国继续坚持向本国钢铁工业提供帮助的政策。中国财政部周三在北京表示，对钢铁出口企业的税务优惠政策尽管引起争议，但今后仍将坚持这一政策。中国财政部认为，鉴于产能过剩，政府下令关闭了一些工厂，并大规模下调产量。这些调整措施耗资巨大，因而有必要对该行业提供帮助。北京方面同时表示，实施惩罚性关税是错误的，必须尽快进行修正。周二（5月17日），美国决定对来自中国的冷轧扁钢征收超过500%的关税。这种钢材主要用于汽车和建筑行业。</p>
-<p>
-美国商业部认为，有证据显示，中国厂商以倾销价向美国市场出口钢材。此外，由于中国政府提供不公平的补贴，使得这些钢产品价格低于成本价。此次征收惩罚性关税后，钢材进口价格增幅将超过五倍。不过，专家普遍认为，此举对中国钢产品出口影响非常有限，因为美国市场所占份额很小。</p>
-<p>
-中国是世界上最大的钢材生产商，占全球产量的一半。不过，中国的钢铁工业正面临产能过剩的困境，而国内市场需求也因为中国国民经济遭遇25年来最严重的疲软而受挫。美国和欧盟指责中国，因国内市场疲软而大量向海外市场倾销钢材。目前欧盟也在对中国的价格政策展开调查，并已开始对部分中国钢材征收惩罚性关税。此前，欧洲钢铁企业纷纷抱怨来自远东的廉价钢材令他们无法招架。</p>
-<p>
-德国和法国最近要求欧盟制定更好，也更有针对性地防御机制，以应对廉价产品的竞争。今年四月，为保护本国工业，澳大利亚已经开始对中国产品征收惩罚性关税。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
