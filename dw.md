@@ -124,7 +124,7 @@
 <i> [</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IrK3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其跨出剥夺议员豁免权“第一步”</a>
 </h2>
