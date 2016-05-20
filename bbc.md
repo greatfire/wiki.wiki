@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_inauguration" target="bbc-mirror">蔡英文就职：两岸关系是重大挑战</a>
+</h2>
+<p>蔡英文最首要的挑战是如何处理与中国的关系，大陆是这座小岛最大的贸易伙伴，也是最大的安全威胁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_us_spying_plane" target="bbc-mirror">分析：南海频过招  中美博弈走向何方？</a>
 </h2>
 <p>在两架中国喷气战斗机在南海拦截美军侦察机后，北京要求美国停止在中国附近进行侦查活动。五角大楼说中国战机拦截“不安全”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_us_china_planes_southchinasea" target="bbc-mirror">中国军机拦截美机“因其对华抵近侦察”</a>
 </h2>
 <p>针对美国国防部指两家中国战机在南海国际空余拦截美国侦察机，中国国防部回应说，这可能与美国军机对华抵近侦察有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160519_usa_china_steel_steelmakers" target="bbc-mirror">中国钢铁生产商批评美国“贸易保护主义”</a>
-</h2>
-<p>中国钢铁工业协会负责人对美国方面提高中国钢铁产品进口关税的决定提出批评，形容中国解决产能过剩问题需要时间。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
