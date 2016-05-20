@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_anaysis_trump_asia_policy_worries" target="bbc-mirror">分析：特朗普亚太政策 几家欢乐几家愁</a>
+</h2>
+<p>美国总统共和党候选人特朗普宣布的“孤立主义”外交政策，令一些亚洲国家感到不安，可能引发亚洲国家民族主义和威权主义的风险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
+</h2>
+<p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方一度封锁现场</a>
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_clinton_race_sanders" target="bbc-mirror">希拉里指与桑德斯对决“已完结”</a>
 </h2>
 <p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160520_uber_street_test" target="bbc-mirror">优步无人驾驶汽车进行街道实地测试</a>
-</h2>
-<p>美国打车软件公司优步正式加入到开发无人驾驶技术的竞争行列，确认其正在匹兹堡的街道上测试无人驾驶汽车。 合作伙伴是卡内基梅隆大学。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：搜寻行动正在进行</a>
-</h2>
-<p>埃及航空一架载有66人、由法国巴黎飞往开罗的客机周四（19号）在地中海上空失联坠毁，大规模搜寻行动正在进行。法国方面调查戴高乐机场安保是否出漏洞。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
