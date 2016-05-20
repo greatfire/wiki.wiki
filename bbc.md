@@ -21,7 +21,7 @@
 </h2>
 <p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160520_press_tw_tsai" target="bbc-mirror">英媒：“中国网络‘五毛’年发帖4.48亿”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国打车软件公司优步正式加入到开发无人驾驶技术的竞争行列，确认其正在匹兹堡的街道上测试无人驾驶汽车。 合作伙伴是卡内基梅隆大学。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：搜寻行动正在进行</a>
 </h2>
