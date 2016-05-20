@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_bbc_rupert_ordeal" target="bbc-mirror">BBC记者傅东飞：我是这样被朝鲜驱逐的</a>
+</h2>
+<p>BBC记者傅东飞被朝鲜当局拘留后驱逐，并被迫为自己的报道做出了道歉。他曾被单独关押10个小时，并遭审问。如今傅东飞写出了自己的这段经历。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_speech_china" target="bbc-mirror">解析蔡英文就职演说：从“两国”到“两岸”</a>
+</h2>
+<p>蔡英文正式出任台湾总统。她的就职演说似乎没什么意外、中国的反应也不意外，但并不意味着台湾的政局不会有意外。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160520_vid_cult_rev_posters" target="bbc-mirror">视频：带到伦敦来的文革宣传海报</a>
 </h2>
 <p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160520_press_tw_tsai" target="bbc-mirror">英媒：“中国网络‘五毛’年发帖4.48亿”</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>美国打车软件公司优步正式加入到开发无人驾驶技术的竞争行列，确认其正在匹兹堡的街道上测试无人驾驶汽车。 合作伙伴是卡内基梅隆大学。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_egyptair_missing_search" target="bbc-mirror">埃及失踪客机：搜寻行动正在进行</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_inauguration" target="bbc-mirror">蔡英文宣誓就职台湾总统　就职演说倍受关注</a>
 </h2>
 <p>台湾民进党主席蔡英文在周五（5月20日）宣誓就任台湾总统，台湾历史上第一位女性领导人对这座宝岛特殊地位的立场也备受北京以致美日的关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_inauguration" target="bbc-mirror">蔡英文就职：两岸关系是重大挑战</a>
-</h2>
-<p>蔡英文最首要的挑战是如何处理与中国的关系，大陆是这座小岛最大的贸易伙伴，也是最大的安全威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_us_spying_plane" target="bbc-mirror">分析：南海频过招  中美博弈走向何方？</a>
-</h2>
-<p>在两架中国喷气战斗机在南海拦截美军侦察机后，北京要求美国停止在中国附近进行侦查活动。五角大楼说中国战机拦截“不安全”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
