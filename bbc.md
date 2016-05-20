@@ -21,7 +21,7 @@
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_nato_gathering_military" target="bbc-mirror">英国：北约或在东欧部署3500人部队</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>第六届华语视像艺术节在伦敦闭幕，“台湾视野”单元嘉宾黄尚禾与阿洛·卡力亭·巴奇辣接受BBC中文网专访。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160520_fooc_chess_capital_usa" target="bbc-mirror">记者来鸿：象棋酷起来——美国小城称王世界</a>
 </h2>
