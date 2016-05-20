@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马访问前夕，越南当局释放了一名天主教神父，他是在该国被关押时间最长的政治犯。据料奥巴马在会谈中会谈到人权问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_china_vaccine_probe" target="bbc-mirror">中国检察机关批准逮捕涉嫌非法疫苗者超百人</a>
 </h2>
