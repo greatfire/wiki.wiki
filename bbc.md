@@ -81,7 +81,7 @@
 </h2>
 <p>今天许多英国媒体将视线聚焦在台湾新总统对北京政策的影响，以及哈佛大学关于中国“网络五毛”的学术研究。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tw_tsai_ceremony_taipei" target="bbc-mirror">观察：从蔡英文演说和就职仪式表演看台湾走向</a>
 </h2>
