@@ -57,7 +57,7 @@
 </h2>
 <p>在两架中国喷气战斗机在南海拦截美军侦察机后，北京要求美国停止在中国附近进行侦查活动。五角大楼说中国战机拦截“不安全”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160519_nato_montenegro_membership" target="bbc-mirror">北约邀请黑山加盟 俄罗斯强烈反对</a>
 </h2>
