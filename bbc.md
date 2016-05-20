@@ -21,7 +21,7 @@
 </h2>
 <p>蔡英在演讲中文没有和前任总统马英九一样使用“九二共识”这一提法，而是表示，1992年两岸两会会谈是历史事实。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_president_china_media_reaction" target="bbc-mirror">蔡英文就职：中国媒体“打压”其国际影响力</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>北约成员国外长19日在布鲁塞尔北约总部签署了黑山加入北约的协定。这意味着黑山加入北约正式进入批准程序。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160519_google_sticky_car" target="bbc-mirror">谷歌新发明：汽车撞车后将行人粘在车上</a>
 </h2>
