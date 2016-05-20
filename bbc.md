@@ -21,7 +21,7 @@
 </h2>
 <p>台湾新任总统蔡英文周五（5月20日）正式就职。和她一同上任的还有副总统陈建仁。蔡英文预计将在上午11点左右发表就职演说。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160519_china_us_spying_plane" target="bbc-mirror">分析：南海频过招  中美博弈走向何方？</a>
 </h2>
