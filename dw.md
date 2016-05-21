@@ -345,7 +345,7 @@ MS804航班在地中海海域坠毁前数分钟，曾发出烟雾警报，法国
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsEb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7财长会议决心管控恐怖主义金融网络</a>
 </h2>
