@@ -21,7 +21,7 @@
 </h2>
 <p>英国朴茨茅斯警方拘留了藏在一辆载重大卡车里的28名嫌疑非法移民。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mh17_victim_families_sue_putin" target="bbc-mirror">马航MH17罹难者家属控告俄罗斯和普京</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>墨西哥政府同意将大毒枭“矮子”古兹曼引渡至美国面对走私和谋杀指控。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egypt_air_crash_update" target="bbc-mirror">埃航MS804调查方公布最新照片</a>
 </h2>
