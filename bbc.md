@@ -27,7 +27,7 @@
 </h2>
 <p>美国财政部长杰克·卢在G7财长会议期间警告日本，并不得出手干预外汇市场。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_cic_yum_ends_talks" target="bbc-mirror">中投收购百胜中国业务谈判无果而终</a>
 </h2>
