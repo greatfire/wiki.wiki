@@ -55,7 +55,7 @@ G7财长峰会也讨论了非财务风险的增长，比如难民危机、恐怖
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">让奥运更“安全”！里约奥运未开先破纪录</a>
 </h2>
@@ -187,7 +187,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：蔡英文就职演说“零意外”</a>
 </h2>
