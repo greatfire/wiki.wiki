@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_house_price_warning_brexit" target="bbc-mirror">脱欧“将导致伦敦房价狂跌二成”</a>
+</h2>
+<p>英国财相奥斯本警告说，如果公投选择脱离欧盟则伦敦房产价格将大跌……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_taiwan_affair_office_communication" target="bbc-mirror">中国国台办：两岸沟通延续前提是“九二共识”</a>
 </h2>
 <p>台湾总统蔡英文就职后一天，中国国台办发言人表示，只有确认坚持“九二共识”的政治基础，国台办与陆委会的沟通机制才能得以延续。</p>
@@ -101,6 +107,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160521_world_outlook_thai_cleaning_lady_charge" target="bbc-mirror">国际纵横：因言获罪的泰国女清洁工</a>
+</h2>
+<p>泰国就新宪法举行全民公投前夕，军政府正加紧打压异议声音……</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160520_vid_cult_rev_posters" target="bbc-mirror">视频：带到伦敦来的文革宣传海报</a>
 </h2>
 <p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_tsai_china_reaction_concensus" target="bbc-mirror">中国国台办：蔡英文未“明确承认‘九二共识’ ”</a>
 </h2>
 <p>中国指蔡英文的讲话在两岸关系性质这一根本问题上采取模糊态度，没有明确承认“九二共识”和认同其核心意涵。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_japan_china_tourtist_shopping" target="bbc-mirror">中国游客到日本“爆买”高价商品恐成过去式？</a>
-</h2>
-<p>日本百货店协会说，今年四月对外国游客的销售额对比去年同月减少了9.3%，是三年多以来首次出现下跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_twletter_tw_ma_ying-jeou" target="bbc-mirror">台湾来鸿：马英九卸任后的“官司战”？</a>
-</h2>
-<p>担任八年台湾总统的马英九卸任。马在卸任前接受台湾媒体专访，在其中一专访，他说对他卸任后的＂政治追杀＂已经开始。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
