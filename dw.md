@@ -17,6 +17,142 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsJA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：土耳其阻止高学历难民进入欧盟</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据德国《明镜》报道，土耳其不允许高学历的叙利亚难民进入欧盟，而将通往欧盟的许可证发放给许多处于艰难状况下的难民。多国政府已对此提出批评。</p>
+<p>
+《明镜》援引欧盟的一场内部会议表示，在欧盟与土耳其难民协议框架之下，土耳其不让高学历叙利亚难民进入欧盟，而打算将许多"受了重伤的或者低学历的难民"送出境，这让多个欧盟国家感到恼火。</p>
+<p>
+德国、荷兰和卢森堡均表示，过去几个礼拜，土耳其当局多次撤销了已经发出的出境许可证，这些难民之中包括技术工人、工程师或者医生等具备高学历的人士。</p>
+<p>
+《明镜》的这篇文章还指出，土耳其已告知联合国难民署（UNHCR），叙利亚学者不允许离开土耳其。据称，土耳其在与欧盟签署难民条约时候提出的条件包括，土耳其有权利选择哪些叙利亚人可以出境，这个条件得到了满足。通常来讲，联合国难民署负责挑选纳入安置计划的难民。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19162955">
+<div class="mediaItem" data-media-id="19162955">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160404_002_lesbos_01f_sd"><input type="hidden" name="file_duration" value="108"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="前途未卜：欧盟开始遣返难民"><input type="hidden" name="media_id" value="19162955"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160404_002_lesbos_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">01:48</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>前途未卜：欧盟开始遣返难民</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1681/19162955">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IP9v%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91+http%3A%2F%2Fdw.com%2Fp%2F1IP9v%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Weibo-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Renren-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Digg-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1IP9v</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>前途未卜：欧盟开始遣返难民</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>官方上，联合国难民署秉持着缩短程序的原则，"与土耳其和接收国家"进行商定，不过该机构的员工曾向《明镜》透露， 在实际操作中，他们只是给土耳其送来的名单盖章。</p>
+<p>
+欧盟与土耳其就难民政策
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E6%9B%BF%E4%BB%A3%E6%96%B9%E6%A1%88/a-19246871">达成协议</a>，所有在今年3月20日以后非法进入希腊的难民都将被送回土耳其，而作为回报，欧盟每遣返一名难民到土耳其，就会从土耳其接收一名叙利亚难民。同时，欧盟还承诺将给土耳其拨款数十亿安置难民。因这些措施，从爱琴海涌向欧盟的难民数量急剧下降。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsGR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">MS804:官方发大量照片 烟雾报警曾启动</a>
 </h2>
 <p>
@@ -111,7 +247,7 @@ G7财长峰会也讨论了非财务风险的增长，比如难民危机、恐怖
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">让奥运更“安全”！里约奥运未开先破纪录</a>
 </h2>
@@ -147,7 +283,7 @@ G7财长峰会也讨论了非财务风险的增长，比如难民危机、恐怖
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsCf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文时代正式展开</a>
 </h2>
@@ -1381,43 +1517,6 @@ rechts
 《纽约时报》（New York Times）周四发表的以"越南缘何考虑允许美军重返？中国"为题的文章提到了美越军事合作中的一个关键内容，那就是金兰湾（Cam Ranh Bay）的使用权。越南在那里修建了一座新的国际港口，为美国军舰提供停靠使用权将是促使华盛顿解除武器禁运的一个有力价码。</p>
 <p>
 专家指出，如果美国能够取得经常性进入金兰湾的权利的话，将对其在该地区制衡中国提供巨大的优势。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ir2s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方：夜跑中国女生遇害案获重大线索</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国多家媒体持续追踪震惊德绍的中国女学生李洋洁遇害案。《中德意志报》最新的报道显示，初步尸检调查证实，在25岁李洋洁的身上发现了另一人的DNA。DNA数据库的比对结果预计周五出炉。</p>
-<p>
-调查人员在堆积如山的垃圾中主要搜寻三样东西：遇害者手机、房门钥匙和衣物，特别是李洋洁当晚跑步时身穿的黑色运动裤。一位警方发言人将搜寻的困难程度比作"大海捞针"。</p>
-<p>
-德绍检察院一位女发言人说，"截至目前，调查没有新的进展。"本周初，出于侦查策略考虑，德绍当局要求封锁调查信息。德绍东部警察总局现在只透露，未来几天将在该名女学生的居住区展开全面调查。中国留学生也会接受警方问讯。《中德意志报》消息称，至今警方收到关于案件的50条线索。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19270150/19270152" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19270152_401,00.jpg" alt="Dessau-Roßlau chinesische Studentin Frauenleiche entdeckt " title="遇害者尸体发现地"></a>
-<p>遇害者尸体发现地</p>
-</div> <p>
-<b>600人参加默哀活动</b></p>
-<p>
-周四（5月20日）德绍约600人参加了为李洋洁举行的悼念活动，其中也包括中国驻德国使馆的代表。悼念活动在李洋洁生前就读的安哈尔特应用技术大学校区内举行。</p>
-<p>
-目前约800名中国学生在该校就读。安哈尔特应用技术大学校长迪特·奥尔塞克（Dieter Orzessek）在悼念活动上表示，"不论是面对成功，或是必须克服令人恐慌的事件时，我和学生们都坚定地站在一起。"</p>
-<p>
-德绍市长彼得·库哈斯（Peter Kuras）呼吁中国的年轻人："请不要退缩，留在这里继续你们的生活。"</p>
-<p>
-德绍将自己视为连接欧洲和亚洲的一座桥梁。下周二，德绍将迎接一个来自中国的高级别商务代表团。据安哈尔特应用科技大学称，尽管悲剧的发生，但想要在德绍读大学的外国学生仍兴趣浓厚。所有在该校就读的中国学生都准备继续完成学业。</p>
-<p>
-此前，德国《图片报》报道，李洋洁遇害在德绍中国留学生圈内引起恐慌，已有一些亚洲学生撤回了入学申请。</p>
-<p>
-按计划，李洋洁的父母周五抵达柏林，之后将前往德绍与女儿做最后道别。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
