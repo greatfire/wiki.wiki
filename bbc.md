@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统共和党候选人特朗普宣布的“孤立主义”外交政策，令一些亚洲国家感到不安，可能引发亚洲国家民族主义和威权主义的风险。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>海牙仲裁庭将就菲律宾单方面提出的南海仲裁案做出裁决前夕，中国驻英大使在伦敦表示，相关仲裁不合法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_bbc_rupert_ordeal" target="bbc-mirror">BBC记者傅东飞：我是这样被朝鲜驱逐的</a>
 </h2>
