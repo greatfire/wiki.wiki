@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马访问前夕，越南当局释放了一名天主教神父，他是在该国被关押时间最长的政治犯。据料奥巴马在会谈中会谈到人权问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_china_vaccine_probe" target="bbc-mirror">中国检察机关批准逮捕涉嫌非法疫苗者超百人</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>BBC记者傅东飞被朝鲜当局拘留后驱逐，并被迫为自己的报道做出了道歉。他曾被单独关押10个小时，并遭审问。如今傅东飞写出了自己的这段经历。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_speech_china" target="bbc-mirror">解析蔡英文就职演说：从“两国”到“两岸”</a>
 </h2>
 <p>蔡英文正式出任台湾总统。她的就职演说似乎没什么意外、中国的反应也不意外，但并不意味着台湾的政局不会有意外。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160520_vid_cult_rev_posters" target="bbc-mirror">视频：带到伦敦来的文革宣传海报</a>
 </h2>
