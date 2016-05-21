@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互的“挑衅”与“秀肌肉”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）五角大楼在本周指责中方战机，拦截美国巡逻侦察机。北京则要求华盛顿，停止在争议地区实施侦察活动。对此，《柏林报》在周五（5月20日）发文称，"这是典型针对势力范围的冲突"。</p>
+<p>
+"在菲律宾拥有军事基地而且扮演着自由贸易维护者角色的华盛顿，将中国的土地占领看作是对该地区稳定的威胁。不久前，传出中国也想要在菲律宾附近的岛礁修建军事基地的消息，这在美国引发忧虑。按照美方的解读，如果（中国）在那里部署导弹，将会给群岛以及那里驻扎的美军带来威胁。"</p>
+<p>
+"因此，几个月以来，美国战舰、战机加强了在该海域的巡逻，同时故意靠近这些（中方建造的）人工岛屿。这反过来又被北京看作是挑衅。"</p>
+<p>
+文章表示，在过去的数月，美军越来越无法忍受中方"秀肌肉"的行为。"然而，白宫表现地却愈加节制、谨慎。在执政的最后几个月，奥巴马将会尽力避免该地区军事紧张升级。毕竟，这可能给他外交政策的核心项目--也就是美国将外交重点更多放在太平洋地区--带来威胁。"</p>
+<p>
+文章在最后写道，奥巴马因此会更多致力于外交手段，将在下周访日期间敦促七大工业国（G7）批评中国的做法，呼吁为这场势力范围之争找到一个和平解决方案。"而对此，北京显然不会太受影响。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E9%A6%96%E6%AC%A1%E8%AE%BF%E8%B6%8A-%E7%BB%95%E4%B8%8D%E5%BC%80%E4%B8%AD%E5%9B%BD%E5%9B%A0%E7%B4%A0/a-19270271" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马首次访越 绕不开中国因素</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马将于周日开始访问越南，全面解除武器禁运将是议题之一。对华盛顿来说，越南是在南中国海地区制衡中国的重要潜在伙伴。而金兰湾的使用权也是华盛顿难以抗拒的一个价码。 (20.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%96%B9%E5%90%A6%E8%AE%A4%E4%B8%8D%E5%AE%89%E5%85%A8%E6%8B%A6%E6%88%AA-%E7%A7%B0%E7%AC%A6%E5%90%88%E6%A0%87%E5%87%86/a-19267227" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方否认“不安全”拦截 称“符合标准”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>五角大楼称，两架中国战机以"不安全方式"在南中国海上空近距拦截一架美国侦察机。中国外交部发言人对此做出回应。 (19.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+《法兰克福汇报》同样在周五关注了中、美在南海的冲突。文章写道，"中国不仅对这片海域的大片地区提出一些声称是源于历史的主权要求，同时也试图通过填海造岛而创造既成事实。这另一方面也有法律影响。原因是主权国家可以将其所属的'真正'岛屿附近海域定为其专属经济区。不过，这种（中方对人工岛的）所属关系目前是有争议的。"</p>
+<p>
+文章随后写道，中国对于其法律立场（"一切都是我们的"）并不自信，单从北京不肯参加和承认海牙国际法庭针对南海问题的仲裁就可以看出来。"而当北京提到谈判时，其指的是谈判桌上的每一位都应接受中方的立场。"</p>
+<p>
+<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsJA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：土耳其阻止高学历难民进入欧盟</a>
 </h2>
 <p>
@@ -638,7 +687,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsBE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">枪击事件后白宫重新开放</a>
 </h2>
@@ -1469,56 +1518,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ir4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马首次访越 绕不开中国因素</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国总统奥巴马在首次访问越南期间，有可能会谈到是否解除对越武器禁运的问题。美联社报道指出，如果这一决定作出，将会扫除两国之间因为越战而留下的最后一丝敌意，但是这也会引起中国的不悦。因为在南中国海日益剑拔弩张的气氛下，北京对于华盛顿在其"后院"与其邻国加深军事合作的行动充满了深深的怀疑。</p>
-<p>
-而在华盛顿方面，解除对越南武器禁运的考虑得到了不少力量的支持，其中也包括五角大楼，但是在国会的反对党阵营中还有不少反对的声音。因此奥巴马是否会在周日开始的访越之旅期间宣布此决定变得充满了不定因素。美国政府还是会敦促越南改善人权状况，这也是两国关系中始终存在的一个障碍。为了加入美国所倡仪的跨太平洋战略经济伙伴关系协议（TPP），越南已经许诺，会允许成立独立工会，但是该国政府至今仍然关押着大约100名政治犯，而且今年的逮捕人数又有所增加。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19270271/19025871" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19025871_404,00.jpg" alt="TPP Handelsabkommen" title="越南加入了美国倡议成立的TPP"></a>
-<p>越南加入了美国倡议成立的TPP</p>
-</div> <p>
-<b>解除禁运尚未最终敲定</b></p>
-<p>
-作为奥巴马帮助东南亚国家抗衡中国的努力步骤之一，美国在2014年部分取消了自从越南战争结束以来对越实施的武器禁运，允许该国购买用于海上安全的防卫性武器。武器装备大多来自俄罗斯的越南军队至今并未采购类似武器，但是该国仍然急切地盼望华盛顿取消仍然存在的部分禁运措施。因为这至少是两国关系全面正常化的一个标志，可以为进一步深化安全合作打开大门。</p>
-<p>
-美国副国家安全顾问罗兹（Ben Rhodes）周四表示，白宫尚未就解除禁运一事最后敲定，但是他估计奥巴马总统应该会在此次访问期间与越南方面就此进行讨论。</p>
-<p>
-由于美国不断对中国在南中国海的填海造岛工程以及其它咄咄逼人的举动提出挑战，华盛顿与北京之间的对峙风险已经在不断攀升。五角大楼称，两架中国战斗机于周二飞至一架美国侦察机大约15米的距离，迫使美军飞行员急剧下降飞行高度以避免双方相撞。周四，中国方面否认以"不安全"的方式拦截美军飞机，并要求美国停止类似的抵近侦察行动。</p>
-<p>
-如果美国解除对越南的武器禁运，中国将会认为这是拉拢越南，使其更疏远中国的一个做法。美国智库"战略与国际研究中心"（CSIS）的中国问题专家葛来仪（Bonnie Glaser）指出："毫无疑问，这会被视为旨在削弱中国在地区的地位和影响力的举动。"</p>
-<p>
-不过在被问到相关问题时，中国外交部发言人洪磊的表态仍是相当低调："希望有关国家的合作有利于维护地区和平、稳定和安全，为此发挥建设性作用。"</p>
-<p>
-<b>与北京和华盛顿之间的"三角关系"</b></p>
-<p>
-"越南面临十分艰难的战略平衡"，美国国防大学前讲师奥特（Marvin Ott）指出。曾在上世纪90年代促成美越建立最初军事联系的这位安全专家认为，其中一个难题就是，越南与美国的关系能够走到多远，同时又不过分激怒中国。而另一个难题就是，如何既应付好美国方面对于民主和人权的要求，同时又保住其执政党的权力地位。</p>
-<p>
-奥特指出，在南中国海地区的国家中，越南对于美国来说是最重要的潜在军事合作伙伴。印尼表示与中国没有领土争端；美国的盟友菲律宾军事实力太弱；马来西亚和文莱又不愿与中国起冲突。"如果你坐在五角大楼里，而只有一个国家可以成为军事伙伴以及南中国海中的关键因素，那么这个国家就是越南"，奥特说。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19270271/17353458" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17353458_404,00.jpg" alt="Vietnam U-Boot im Hafen von Cam Ranh Bay 03.01.2014" title="停靠在金兰湾的一艘越南潜艇"></a>
-<p>停靠在金兰湾的一艘越南潜艇</p>
-</div> <p>
-《纽约时报》（New York Times）周四发表的以"越南缘何考虑允许美军重返？中国"为题的文章提到了美越军事合作中的一个关键内容，那就是金兰湾（Cam Ranh Bay）的使用权。越南在那里修建了一座新的国际港口，为美国军舰提供停靠使用权将是促使华盛顿解除武器禁运的一个有力价码。</p>
-<p>
-专家指出，如果美国能够取得经常性进入金兰湾的权利的话，将对其在该地区制衡中国提供巨大的优势。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
