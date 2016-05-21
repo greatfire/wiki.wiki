@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160521_fa_cup_final" target="bbc-mirror">曼联击败水晶宫赢得英足总杯冠军</a>
+</h2>
+<p>2015/16英格兰足总杯决赛周六（5月21日）在伦敦温布利球场举行，曼联在加时赛下半场进球，以2:1赢得足总杯冠军。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_immigrantion" target="bbc-mirror">英国警方拘留28名嫌疑非法移民</a>
 </h2>
 <p>英国朴茨茅斯警方拘留了藏在一辆载重大卡车里的28名嫌疑非法移民。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mh17_victim_families_sue_putin" target="bbc-mirror">马航MH17罹难者家属控告俄罗斯和普京</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160520_china_uk_football_stellar" target="bbc-mirror">抄底潮 中国财团欲收购英国经纪人公司</a>
 </h2>
 <p>中国式抄底再现，有4家来自中国的投资集团有意用超过1.4亿英镑的价格收购世界上最大的足球经纪人公司星辉互动娱乐股份有限公司。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_vietnam_dissident_nguyen_van_ly" target="bbc-mirror">奥巴马访问在即 越南释放异见天主教神父</a>
-</h2>
-<p>美国总统奥巴马访问前夕，越南当局释放了一名天主教神父，他是在该国被关押时间最长的政治犯。据料奥巴马在会谈中会谈到人权问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
