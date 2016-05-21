@@ -66,7 +66,7 @@
 </h2>
 <p>昌平区这段时间表现太突出了，盖过了北京和中央的风头。<br><img src="http://ww2.sinaimg.cn/large/4ac11db3jw1f43ds0zxngj20qo2fr1kx.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3977699679111846" target="freeweibo-mirror">雷洋自己生前不关注民众苦难、不关注死磕律师玩命死磕的那些冤案…</a>
 </h2>
