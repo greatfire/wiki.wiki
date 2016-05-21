@@ -21,7 +21,7 @@
 </h2>
 <p>中国公安改革方案出台三个月后，关于警察执法的争议案件集中爆发。中国领导人习近平在高层会议上要求“严格执法监督，解决执法突出问题”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egyptair_crash_smoke_detected" target="bbc-mirror">埃及失踪客机坠毁前机舱内“探测到烟雾”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>哈佛大学一项研究认为，中国社交媒体充斥了所谓“五毛”的评论，当局试图以此影响公共舆论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_nato_gathering_military" target="bbc-mirror">英国：北约或在东欧部署3500人部队</a>
 </h2>
