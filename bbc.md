@@ -45,7 +45,7 @@
 </h2>
 <p>英国外相哈蒙德表示，北约有可能在东欧地区部署多达3500人的部队，但是强调此举并非是对俄罗斯采取进逼态势。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160520_china_uk_football_stellar" target="bbc-mirror">抄底潮 中国财团欲收购英国经纪人公司</a>
 </h2>
