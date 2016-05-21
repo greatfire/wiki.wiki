@@ -45,7 +45,7 @@
 </h2>
 <p>墨西哥政府同意将大毒枭“矮子”古兹曼引渡至美国面对走私和谋杀指控。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egypt_air_crash_update" target="bbc-mirror">埃航MS804调查方公布最新照片</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统蔡英文就职后一天，中国国台办发言人表示，只有确认坚持“九二共识”的政治基础，国台办与陆委会的沟通机制才能得以延续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_police_reform" target="bbc-mirror">习近平要求中国公安部门“解决执法突出问题”</a>
 </h2>
