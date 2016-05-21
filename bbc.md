@@ -27,7 +27,7 @@
 </h2>
 <p>台湾总统蔡英文就职后一天，中国国台办发言人表示，只有确认坚持“九二共识”的政治基础，国台办与陆委会的沟通机制才能得以延续。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_police_reform" target="bbc-mirror">习近平要求中国公安部门“解决执法突出问题”</a>
 </h2>
