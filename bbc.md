@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_japan_yen_us" target="bbc-mirror">美国翻脸　警告日本不得干预汇市</a>
+</h2>
+<p>美国财政部长杰克·卢在G7财长会议期间警告日本，并不得出手干预外汇市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_cic_yum_ends_talks" target="bbc-mirror">中投收购百胜中国业务谈判无果而终</a>
+</h2>
+<p>据透露，中国投资集团试图收购美国百胜餐饮集团中国业务的谈判因双方分歧巨大而终结。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mexico_drug_lord" target="bbc-mirror">墨西哥同意将大毒枭“矮子”引渡美国</a>
 </h2>
 <p>墨西哥政府同意将大毒枭“矮子”古兹曼引渡至美国面对走私和谋杀指控。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egypt_air_crash_update" target="bbc-mirror">埃航MS804调查方公布最新照片</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_bbc_rupert_ordeal" target="bbc-mirror">BBC记者傅东飞：我是这样被朝鲜驱逐的</a>
 </h2>
 <p>BBC记者傅东飞被朝鲜当局拘留后驱逐，并被迫为自己的报道做出了道歉。他曾被单独关押10个小时，并遭审问。如今傅东飞写出了自己的这段经历。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_taiwan_tsai_speech_china" target="bbc-mirror">解析蔡英文就职演说：从“两国”到“两岸”</a>
-</h2>
-<p>蔡英文正式出任台湾总统。她的就职演说似乎没什么意外、中国的反应也不意外，但并不意味着台湾的政局不会有意外。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160521_world_outlook_thai_cleaning_lady_charge" target="bbc-mirror">国际纵横：因言获罪的泰国女清洁工</a>
-</h2>
-<p>泰国就新宪法举行全民公投前夕，军政府正加紧打压异议声音……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

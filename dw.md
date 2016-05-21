@@ -249,7 +249,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsGR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">MS804:官方发大量照片 烟雾报警曾启动</a>
 </h2>
@@ -777,7 +777,7 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Is7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及客机坠毁前疑有火警</a>
 </h2>
