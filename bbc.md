@@ -51,7 +51,7 @@
 </h2>
 <p>中国式抄底再现，有4家来自中国的投资集团有意用超过1.4亿英镑的价格收购世界上最大的足球经纪人公司星辉互动娱乐股份有限公司。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_vietnam_dissident_nguyen_van_ly" target="bbc-mirror">奥巴马访问在即 越南释放异见天主教神父</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>海牙仲裁庭将就菲律宾单方面提出的南海仲裁案做出裁决前夕，中国驻英大使在伦敦表示，相关仲裁不合法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_bbc_rupert_ordeal" target="bbc-mirror">BBC记者傅东飞：我是这样被朝鲜驱逐的</a>
 </h2>
