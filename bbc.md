@@ -51,13 +51,13 @@
 </h2>
 <p>DNA测试证实，美国佛罗里达州大沼泽地发现三条尼罗河食人鳄鱼。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160521_china_taiwan_92_analysis" target="bbc-mirror">分析：拨开“九二共识”与“九二会谈”的迷雾</a>
 </h2>
 <p>蔡英文在就总统就职讲话中未提“九二共识”，却讲到“九二会谈”；其中奥妙如何解读？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_house_price_warning_brexit" target="bbc-mirror">脱欧“将导致伦敦房价狂跌二成”</a>
 </h2>
