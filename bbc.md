@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_immigrantion" target="bbc-mirror">英国警方拘留28名嫌疑非法移民</a>
+</h2>
+<p>英国朴茨茅斯警方拘留了藏在一辆载重大卡车里的28名嫌疑非法移民。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mh17_victim_families_sue_putin" target="bbc-mirror">马航MH17罹难者家属控告俄罗斯和普京</a>
 </h2>
 <p>2014年在乌克兰东部地区被导弹击落的马航MH17航班罹难者家属将在欧洲人权法庭上对俄罗斯及其总统普京提出控告。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>负责调查埃及航空失事人士公布飞机残骸照片，证实飞机坠海前曾响起烟雾警报……</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_florida_crocodiles" target="bbc-mirror">美国发现“偷渡入境”尼罗河食人鳄</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_vietnam_dissident_nguyen_van_ly" target="bbc-mirror">奥巴马访问在即 越南释放异见天主教神父</a>
 </h2>
 <p>美国总统奥巴马访问前夕，越南当局释放了一名天主教神父，他是在该国被关押时间最长的政治犯。据料奥巴马在会谈中会谈到人权问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_china_vaccine_probe" target="bbc-mirror">中国检察机关批准逮捕涉嫌非法疫苗者超百人</a>
-</h2>
-<p>中国检察机关在办理非法经营疫苗系列案件当中，批准逮捕涉嫌非法经营疫苗犯罪的125人，并且对涉嫌疫苗职务犯罪的37名官员立案调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
