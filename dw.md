@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互“挑衅”与“秀肌肉”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）五角大楼在本周指责中方战机，拦截美国巡逻侦察机。北京则要求华盛顿，停止在争议地区实施侦察活动。对此，《柏林报》在周五（5月20日）发文称，"这是典型针对势力范围的冲突"。</p>
+<p>
+"在菲律宾拥有军事基地而且扮演着自由贸易维护者角色的华盛顿，将中国的土地占领看作是对该地区稳定的威胁。不久前，传出中国也想要在菲律宾附近的岛礁修建军事基地的消息，这在美国引发忧虑。按照美方的解读，如果（中国）在那里部署导弹，将会给群岛以及那里驻扎的美军带来威胁。"</p>
+<p>
+"因此，几个月以来，美国战舰、战机加强了在该海域的巡逻，同时故意靠近这些（中方建造的）人工岛屿。这反过来又被北京看作是挑衅。"</p>
+<p>
+文章表示，在过去的数月，美军越来越无法忍受中方"秀肌肉"的行为。"然而，白宫表现地却愈加节制、谨慎。在执政的最后几个月，奥巴马将会尽力避免该地区军事紧张升级。毕竟，这可能给他外交政策的核心项目--也就是美国将外交重点更多放在太平洋地区--带来威胁。"</p>
+<p>
+文章在最后写道，奥巴马因此会更多致力于外交手段，将在下周访日期间敦促七大工业国（G7）批评中国的做法，呼吁为这场势力范围之争找到一个和平解决方案。"而对此，北京显然不会太受影响。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E9%A6%96%E6%AC%A1%E8%AE%BF%E8%B6%8A-%E7%BB%95%E4%B8%8D%E5%BC%80%E4%B8%AD%E5%9B%BD%E5%9B%A0%E7%B4%A0/a-19270271" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马首次访越 绕不开中国因素</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马将于周日开始访问越南，全面解除武器禁运将是议题之一。对华盛顿来说，越南是在南中国海地区制衡中国的重要潜在伙伴。而金兰湾的使用权也是华盛顿难以抗拒的一个价码。 (20.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%96%B9%E5%90%A6%E8%AE%A4%E4%B8%8D%E5%AE%89%E5%85%A8%E6%8B%A6%E6%88%AA-%E7%A7%B0%E7%AC%A6%E5%90%88%E6%A0%87%E5%87%86/a-19267227" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方否认“不安全”拦截 称“符合标准”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>五角大楼称，两架中国战机以"不安全方式"在南中国海上空近距拦截一架美国侦察机。中国外交部发言人对此做出回应。 (19.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+《法兰克福汇报》同样在周五关注了中、美在南海的冲突。文章写道，"中国不仅对这片海域的大片地区提出一些声称是源于历史的主权要求，同时也试图通过填海造岛而创造既成事实。这另一方面也有法律影响。原因是主权国家可以将其所属的'真正'岛屿附近海域定为其专属经济区。不过，这种（中方对人工岛的）所属关系目前是有争议的。"</p>
+<p>
+文章随后写道，中国对于其法律立场（"一切都是我们的"）并不自信，单从北京不肯参加和承认海牙国际法庭针对南海问题的仲裁就可以看出来。"而当北京提到谈判时，其指的是谈判桌上的每一位都应接受中方的立场。"</p>
+<p>
+<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互的“挑衅”与“秀肌肉”</a>
 </h2>
 <p>
@@ -687,7 +736,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsBE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">枪击事件后白宫重新开放</a>
 </h2>
@@ -1289,232 +1338,6 @@ rechts
 德国内政部长德迈齐埃（Thomas de Maizière）目前和美国的表态一致，他说，"我们还不清楚客机坠毁的原因，因此我们对这些猜测的态度十分谨慎。"</p>
 <p>
 过去几个月来，埃及领空发生了几起重大事件。今年3月底，一名身绑炸弹腰带的男子将一架埃及客机劫持飞往塞浦路斯。机上人员最终平安获救，劫机者被捕，炸弹腰带也被确认是没有杀伤力的摆设。去年10月，一架俄罗斯客机在埃及西奈半岛上空坠毁，机上224人丧上。极端组织"伊斯兰国"（IS）宣称制造了这起袭击事件。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ir64?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文就职演说 中国党媒选择性“失声”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五，台湾民进党籍总统
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E6%80%BB%E7%BB%9F%E8%94%A1%E8%8B%B1%E6%96%87/a-18984158">蔡英文</a>正式上任。中国党媒《环球时报》在第一时间发表题为"蔡英文将台海带入不确定时期"的
-<a href="http://opinion.huanqiu.com/editorial/2016-05/8953828.html" rel="nofollow" target="external" class="icon external">社评</a>，指出台湾新领导人的就任意味着"台海地区一段新的以不确定性为重要特征的时期正式拉开帷幕。"</p>
-<p>
-该社评网络版本的文章主题配图是两张将蔡英文头像嫁接到时装模特上的照片，颇有讽刺意味。社评刊登的时间在蔡英文发表正式就职演说之前，社评推测蔡英文不会公开宣布承认"九二共识"和"一个中国"。但她会用一些可做多种解释的话语"软化"这一态度，让她的"维持现状说"看上去似乎成立。</p>
-<p>
-<b>软化手法提及九二共识</b></p>
-<p>
-事实上，蔡英文在她的
-<a href="http://dw.com/zh/520%E5%A6%82%E7%BA%A6%E8%80%8C%E8%87%B3-%E8%94%A1%E8%8B%B1%E6%96%87%E8%AE%B2%E8%AF%9D%E4%B8%8D%E6%8F%90%E4%B9%9D%E4%BA%8C%E5%85%B1%E8%AF%86/a-19269762">就职演讲</a>中确实用了"软化"手法提及了九二共识。蔡英文表示："1992年两岸两会秉持相互谅解、求同存异的政治思维，进行沟通协商，达成若干的共同认知与谅解，我尊重这个历史事实。"但她同时也呼吁两岸的两个执政党应该"放下历史包袱，展开良性对话，造福两岸人民。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19270348/19269667" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19269667_401,00.jpg" alt="Taiwan Tsai Ing-wen wird als Präsidentin vereidigt" title="台湾已经完成新一轮政权交接"></a>
-<p>台湾已经完成新一轮政权交接</p>
-</div> <p>
-中国党媒《环球时报》援引"大多数的看法"评论称，民进党的执政将导致"台独"主张在台湾社会进一步扩散，并实际拉动台湾在政治上进一步远离中国大陆。</p>
-<p>
-社评指出，大陆将蔡英文的所谓"维持现状"看成是民进党的"进步"。只要台湾新当局不公开搞"法理台独"，不继续对"一中"的概念玩"切香肠"，大陆也会"予以容忍"。社评分析，民进党就是想制造"岛内认同，美国接受，大陆忍受"模式。如果接受这一做法，意味着大陆放低了台海地区和平的条件，和平将更容易实现，但从此不承认"一中"将从民进党的主张变成整个台湾的正式态度。</p>
-<p>
-所以，《环球时报》认为，中国大陆的另一种选择是从此将两岸关系的重点调整为对民进党当局施压，从政治、经济乃至军事各个角度一步一步地增加"柔性台独"的成本。不仅两岸机制性交流需降格、收紧，两岸经济交流也应停止对台方的政策性优惠，实现 "符合大陆利益的才做，需要割让大陆利益补贴台湾利益的事情坚决不做"。此外该社评建议应加大针对台海地区意外事态的准备，指出这是大陆掌握台海主动权的根本。</p>
-<p>
-<b>中国党媒选择性"失声"</b></p>
-<p>
-在《环球时报》第一时间发表社评，向蔡英文发出警告的同时。截至５月２０日下午，中国第一大官方通讯社新华社在其网站上完全没有发布有关台湾"新一届领导人"就任的消息。该网站当天头条位置的新闻为"习近平哲社工作座谈会重要讲话产生强烈反响 "，以及李克强为央企"瘦身健体"列出时间表。</p>
-<p>
-中国另一大党媒《人民日报》也没有在５月２０日的头版中发布任何与台湾新一届政府上任有关的报道或评论。隶属于中国新闻社的"中国新闻网"则在头版靠下的位置报道了俄罗斯外交部"承认只有一个中国且反对任何形式'台独'"的消息。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2">
-<div class="imgTeaserM slideshow noDim" data-title="马英九当总统的这八年" data-id="19268375" data-date="20160519" data-datetime="201605191444">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19268621_302,00.jpg" alt="Taiwan Ma Ying-jeou" title="忍了8年 终于翻身 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>忍了8年 终于翻身 </h2>
-<p>2008年3月22日，国民党总统候选人、时任台北市长马英九（图）竞选胜利，当选台湾总统。台湾国民党在扮演了8年在野党角色后得以重新执政。此前马英九呼吁选民积极投票时说：“我们已经苦了8年，闷了8年，烦了8年，也忍了8年..." 不知道当时马英九有没有想到，自己接下来作总统的8年是不是就不苦不闷不烦？</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" border="0" src="http://dw.com/image/0,,5741838_7,00.jpg" alt="China Taiwan Handel Pakt Flash-Galerie" title="改善两岸关系">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>改善两岸关系</h2>
-<p>马英九上台后，比较明显的有别于前任政府的政策包括缓和与北京的关系，加强经贸往来。马英九2008年5月就职，当年6月北京与台北就进行10多年来首次会谈，就两岸”三通“等议题达成一致。2010年，海基会董事长江丙坤率团前往重庆与中国海峡两岸关系协会会长陈云林举行第五次会谈，签署了《海峡两岸经济合作框架协议》（ECFA）（图）。台湾内部对这一协议存有争议，批评观点认为会导致台湾本地产业失去竞争力、工作岗位流失。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18833323_302,00.jpg" alt="Beziehungen China Taiwan Symbolbild" title="两岸民间往来更多">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>两岸民间往来更多</h2>
-<p>除了海峡两岸政治层面接触更加频繁，两岸民众直接接触了解的机会也有所增加。马英九任总统的第一个任期内，2009年1月台湾方面修正了”大陆地区人民来台从事观光活动许可办法“，2011年6月北京、上海、厦门等城市也对台湾游客开放有每日申请配额数量上限的自由行。之后有更多中国大陆城市加入对台自由行行列。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,15668799_302,00.jpg" alt="Wahlen in Taiwan" title="成功连任">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>成功连任</h2>
-<p>尽管台湾国内和国民党党内对马英九的缓和与大陆关系的系列政策并非没有争议，但马英九在2012年的总统选举中得票51%，成功连任。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,15668808_302,00.jpg" alt="Wahlen in Taiwan" title="风水轮流转">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>风水轮流转</h2>
-<p>当年，台湾民进党总统竞选人蔡英文承认败选并宣布辞去党主席职务（图）。不过4年后的2016年，台湾总统大选，蔡英文胜选，并成为台湾首位女总统。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17559056_302,00.jpg" alt="Studentenprotest gegen Freihandelsabkommen mit China in Taipeh, Taiwan" title="抗议活动不断">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>抗议活动不断</h2>
-<p>马英九第二个总统任期伴随着机几场影响较大的抗议活动。比如2014年的”太阳花学运“。事件源于当年3月18日台湾部分团体和学生组织抗议”服贸协议“（《海峡两岸服务贸易协议》）。之后数百名学生进入并占领立法院。接下来的几天内，有上万民众聚集在立法院外以及走上街头声援学生抗议。学生抗议的内容包括认为”服贸协议“的审批违规和黑箱操作，抗议马政府不倾听民意。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18606909_302,00.jpg" alt="Taiwan Schüler protestieren" title="反课纲运动">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>反课纲运动</h2>
-<p>2015年5月，台湾多所高中学生发起反对高中课本内容微调，被称为”反课纲“运动，抗议持续了几个月。学生抗议的主要对象是此前台湾教育部几次召开公听会后作出的高中课本内容的修改决议，认为修改后的历史教科书中有”去台湾化“、”反民主自由思想“等趋势。最初抗议的包括高中老师、大学教授、家长团体，之后陆续有高中学生加入。2015年7月，一群反课纲的学生和群众闯入台湾教育部，几天后一位反课纲学生代表人物自杀身亡，更加激化了学生的抗议情绪。当年8月3日台湾教育部与学生代表会谈，双方没有达成一致。3天后，占领教育部的学生失望退场。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18833667_302,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="“世纪握手”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>“世纪握手”</h2>
-<p>2015年11月7日，已经在总统任期尾声的马英九与中华人民共和国国家主席习近平在新加坡会面。这是66年来两岸领导人首次会面。马英九一直实行的改善两岸关系的政策随着马习会的成行可谓上升到一个新的阶段。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18824901_302,00.jpg" alt="Taiwan Proteste gegen Präsidententreffen Ma Ying-jeou und Xi Jinping" title="抗议习马会">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>抗议习马会</h2>
-<p>马英九与习近平在新加坡”世纪握手“的当天，台湾有民众进行抗议示威，批评声音指马英九在台湾大选前宣布与习近平会面有影响选情的嫌疑，在野党也指责马政府并非代表全体人民意愿，突然宣布如此重大的决定也属黑箱作业。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19009668_302,00.jpg" alt="Taiwan Ma Ying-jeou" title="未完待续">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>未完待续</h2>
-<p>包括中国、越南、菲律宾、汶莱在内的几国都声称对南中国海拥有主权。其中位于南海南沙群岛（也称斯普拉特利群岛）的太平岛（又称黄山马岛）目前为台湾所控领土，中、越、菲均宣称拥有太平岛主权。今年1月，即将卸任的马英九还高调登上太平岛宣示台湾所拥主权。菲律宾就与中国在南中国海地区存在的领土争议向海牙国际仲裁法庭提出了诉讼，其中也涉及太平岛。北京方面已经宣布不参与国际仲裁法庭的审理，也不接受裁决。国际仲裁法庭预计将于今年6月作出裁决。届时马英九已经是台湾前总统了。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19268859_302,00.jpg" alt=" Screenshot FB-Seite Präsident Taiwans Ma Ying-Jeou" title="脸书道别">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>脸书道别</h2>
-<p>马英九在卸任前两天，通过脸书（Facebook）道别，感谢众人的支持，也不无自嘲精神的选读了不少网友对其讥讽、甚至恶语相加的评论。同时马英九不忘回顾自己任期内的各种成绩。马英九的这一视频浏览量已超过600万，40多万人点“赞”，7万多次转发。最后他的告别词是“大家珍重，我们后会有期。”</p>
-<p class="author">
-作者: 谢菲
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-从中国党媒目前的报道中可以发现，国际社会对台湾新一届政府的表态是中国党媒关注的重点。"环球网"援引美国媒体的消息报道称，美国虽然将向台湾派遣一个非官方的代表团，祝贺蔡英文就职。但美国一贯坚持"一个中国"的政策。该网同时还援引韩联社的消息报道称，韩国的一名外交部官员曾暗示不会派政府代表出席蔡英文的就职仪式。韩国愿意在一个中国的原则下继续增进与台湾地区的务实合作，希望两岸关系保持稳定和平发展。</p>
-<p>
-<b>独立统一"关我屁事"</b></p>
-<p>
-虽然有消息报道称，包括新浪微博在内的社交媒体平台曾一度屏蔽了与关键词"蔡英文"有关的搜索结果。但5月20日当地时间下午，新浪微博可以显示与"蔡英文"有关的博文内容。微博用户对蔡英文就职演说内容的评论看法不一。从审查所允许出现的用户评论来看，部分中国网民在批评蔡英文不拜祖、还"作死"的同时，也有人表现出了对大陆政治的失望。用户"阿磊74396"表示："几乎全体大陆人都希望两岸能统一，但官方和民间所讲的统一意义是有区别的。官方所讲的统一是大陆统一台湾，民间更倾向台湾统一大陆。人民受够了贪官污史的压榨，太渴望真正的民主。 "署名"呢喃梦语"的新浪微博用户分析蔡英文的就职演说指出："关于两岸部分，蔡英文的意思特别清晰明了，我是台湾人民用选票选出来，不是你们任命，我没义务顺从你们的意愿！ "</p>
-<p>
-但也有许多人对台海两岸统与不统的态度是："与我何相干？"。署名"七的信仰"的微博用户称："独立不独立的，现在对我们来说并不是太重要了。一方面军事方面，现代战争桥头堡之类的没什么用了，其次经济方面我们只要开放，推政改，他们注定是比我们落后的，哭着喊着求统一也有可能……最后是关我屁事，独立统一跟我有关系吗，洗洗睡吧。 "用户"宛香花开"也认为："承认九二共识就不是民进党了，中华民国事实存在，大陆不承认不代表不存在。统一不统一跟我毛关系没有，川普说的对，去TM政冶正确。 "</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
