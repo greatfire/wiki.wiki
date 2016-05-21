@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统共和党候选人特朗普宣布的“孤立主义”外交政策，令一些亚洲国家感到不安，可能引发亚洲国家民族主义和威权主义的风险。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
 </h2>
