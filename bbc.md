@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_tw_china_richardbush" target="bbc-mirror">卜睿哲：蔡英文演说或许是两岸互信新起点</a>
+</h2>
+<p>美国的东亚问题专家卜睿哲在台湾出席研讨会，与台湾各界研讨台湾局势和未来。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_japan_yen_us" target="bbc-mirror">美国翻脸　警告日本不得干预汇市</a>
 </h2>
 <p>美国财政部长杰克·卢在G7财长会议期间警告日本，并不得出手干预外汇市场。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_south_china_sea_liu_xiaoming" target="bbc-mirror">刘晓明：南海仲裁“不合理、不公平且不合法”</a>
 </h2>
 <p>海牙仲裁庭将就菲律宾单方面提出的南海仲裁案做出裁决前夕，中国驻英大使在伦敦表示，相关仲裁不合法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_bbc_rupert_ordeal" target="bbc-mirror">BBC记者傅东飞：我是这样被朝鲜驱逐的</a>
-</h2>
-<p>BBC记者傅东飞被朝鲜当局拘留后驱逐，并被迫为自己的报道做出了道歉。他曾被单独关押10个小时，并遭审问。如今傅东飞写出了自己的这段经历。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
