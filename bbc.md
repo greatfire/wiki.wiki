@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mexico_drug_lord" target="bbc-mirror">墨西哥同意将大毒枭“矮子”引渡美国</a>
+</h2>
+<p>墨西哥政府同意将大毒枭“矮子”古兹曼引渡至美国面对走私和谋杀指控。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egypt_air_crash_update" target="bbc-mirror">埃航MS804调查方公布最新照片</a>
 </h2>
 <p>负责调查埃及航空失事人士公布飞机残骸照片，证实飞机坠海前曾响起烟雾警报……</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160521_world_outlook_thai_cleaning_lady_charge" target="bbc-mirror">国际纵横：因言获罪的泰国女清洁工</a>
 </h2>
 <p>泰国就新宪法举行全民公投前夕，军政府正加紧打压异议声音……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160520_vid_cult_rev_posters" target="bbc-mirror">视频：带到伦敦来的文革宣传海报</a>
-</h2>
-<p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
