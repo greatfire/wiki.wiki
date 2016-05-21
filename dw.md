@@ -17,6 +17,203 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsBb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告别总统府后马英九或官司缠身</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）蔡英文昨日（5月20日）宣誓就职，成为台湾首位女总统。当了八年台湾总统的马英九正式卸任。</p>
+<p>
+法新社指出，2008年促成马英九选举成功的部分原因是他的清廉形象。不过他可能无法全身而退，或会官司"上身"。根据《苹果日报》报道，台北地检署指出，去年马英九被告发多宗案件，但因总统享有刑事豁免权，且多数案件告发内容并不具体，多案被陆续暂时签结。台北地检署已表示于5月20日后依法重启侦办暂时签结的24个案件。</p>
+<p>
+《自由时报》报道，马英九在台北市长任上涉"大巨蛋案"，此外，他也另被民众告发多起案件，包括渎职、贪污、国家安全法、洗钱防制条例等。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col2">
+<div class="imgTeaserM slideshow noDim" data-title="马英九当总统的这八年" data-id="19268375" data-date="20160519" data-datetime="201605191444">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19268621_302,00.jpg" alt="Taiwan Ma Ying-jeou" title="忍了8年 终于翻身 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>忍了8年 终于翻身 </h2>
+<p>2008年3月22日，国民党总统候选人、时任台北市长马英九（图）竞选胜利，当选台湾总统。台湾国民党在扮演了8年在野党角色后得以重新执政。此前马英九呼吁选民积极投票时说：“我们已经苦了8年，闷了8年，烦了8年，也忍了8年..." 不知道当时马英九有没有想到，自己接下来作总统的8年是不是就不苦不闷不烦？</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" border="0" src="http://dw.com/image/0,,5741838_7,00.jpg" alt="China Taiwan Handel Pakt Flash-Galerie" title="改善两岸关系">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>改善两岸关系</h2>
+<p>马英九上台后，比较明显的有别于前任政府的政策包括缓和与北京的关系，加强经贸往来。马英九2008年5月就职，当年6月北京与台北就进行10多年来首次会谈，就两岸”三通“等议题达成一致。2010年，海基会董事长江丙坤率团前往重庆与中国海峡两岸关系协会会长陈云林举行第五次会谈，签署了《海峡两岸经济合作框架协议》（ECFA）（图）。台湾内部对这一协议存有争议，批评观点认为会导致台湾本地产业失去竞争力、工作岗位流失。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18833323_302,00.jpg" alt="Beziehungen China Taiwan Symbolbild" title="两岸民间往来更多">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>两岸民间往来更多</h2>
+<p>除了海峡两岸政治层面接触更加频繁，两岸民众直接接触了解的机会也有所增加。马英九任总统的第一个任期内，2009年1月台湾方面修正了”大陆地区人民来台从事观光活动许可办法“，2011年6月北京、上海、厦门等城市也对台湾游客开放有每日申请配额数量上限的自由行。之后有更多中国大陆城市加入对台自由行行列。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,15668799_302,00.jpg" alt="Wahlen in Taiwan" title="成功连任">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>成功连任</h2>
+<p>尽管台湾国内和国民党党内对马英九的缓和与大陆关系的系列政策并非没有争议，但马英九在2012年的总统选举中得票51%，成功连任。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,15668808_302,00.jpg" alt="Wahlen in Taiwan" title="风水轮流转">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>风水轮流转</h2>
+<p>当年，台湾民进党总统竞选人蔡英文承认败选并宣布辞去党主席职务（图）。不过4年后的2016年，台湾总统大选，蔡英文胜选，并成为台湾首位女总统。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17559056_302,00.jpg" alt="Studentenprotest gegen Freihandelsabkommen mit China in Taipeh, Taiwan" title="抗议活动不断">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>抗议活动不断</h2>
+<p>马英九第二个总统任期伴随着机几场影响较大的抗议活动。比如2014年的”太阳花学运“。事件源于当年3月18日台湾部分团体和学生组织抗议”服贸协议“（《海峡两岸服务贸易协议》）。之后数百名学生进入并占领立法院。接下来的几天内，有上万民众聚集在立法院外以及走上街头声援学生抗议。学生抗议的内容包括认为”服贸协议“的审批违规和黑箱操作，抗议马政府不倾听民意。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18606909_302,00.jpg" alt="Taiwan Schüler protestieren" title="反课纲运动">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>反课纲运动</h2>
+<p>2015年5月，台湾多所高中学生发起反对高中课本内容微调，被称为”反课纲“运动，抗议持续了几个月。学生抗议的主要对象是此前台湾教育部几次召开公听会后作出的高中课本内容的修改决议，认为修改后的历史教科书中有”去台湾化“、”反民主自由思想“等趋势。最初抗议的包括高中老师、大学教授、家长团体，之后陆续有高中学生加入。2015年7月，一群反课纲的学生和群众闯入台湾教育部，几天后一位反课纲学生代表人物自杀身亡，更加激化了学生的抗议情绪。当年8月3日台湾教育部与学生代表会谈，双方没有达成一致。3天后，占领教育部的学生失望退场。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18833667_302,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="“世纪握手”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>“世纪握手”</h2>
+<p>2015年11月7日，已经在总统任期尾声的马英九与中华人民共和国国家主席习近平在新加坡会面。这是66年来两岸领导人首次会面。马英九一直实行的改善两岸关系的政策随着马习会的成行可谓上升到一个新的阶段。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18824901_302,00.jpg" alt="Taiwan Proteste gegen Präsidententreffen Ma Ying-jeou und Xi Jinping" title="抗议习马会">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>抗议习马会</h2>
+<p>马英九与习近平在新加坡”世纪握手“的当天，台湾有民众进行抗议示威，批评声音指马英九在台湾大选前宣布与习近平会面有影响选情的嫌疑，在野党也指责马政府并非代表全体人民意愿，突然宣布如此重大的决定也属黑箱作业。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19009668_302,00.jpg" alt="Taiwan Ma Ying-jeou" title="未完待续">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>未完待续</h2>
+<p>包括中国、越南、菲律宾、汶莱在内的几国都声称对南中国海拥有主权。其中位于南海南沙群岛（也称斯普拉特利群岛）的太平岛（又称黄山马岛）目前为台湾所控领土，中、越、菲均宣称拥有太平岛主权。今年1月，即将卸任的马英九还高调登上太平岛宣示台湾所拥主权。菲律宾就与中国在南中国海地区存在的领土争议向海牙国际仲裁法庭提出了诉讼，其中也涉及太平岛。北京方面已经宣布不参与国际仲裁法庭的审理，也不接受裁决。国际仲裁法庭预计将于今年6月作出裁决。届时马英九已经是台湾前总统了。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19268859_302,00.jpg" alt=" Screenshot FB-Seite Präsident Taiwans Ma Ying-Jeou" title="脸书道别">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>马英九当总统的这八年</h4>
+<h2>脸书道别</h2>
+<p>马英九在卸任前两天，通过脸书（Facebook）道别，感谢众人的支持，也不无自嘲精神的选读了不少网友对其讥讽、甚至恶语相加的评论。同时马英九不忘回顾自己任期内的各种成绩。马英九的这一视频浏览量已超过600万，40多万人点“赞”，7万多次转发。最后他的告别词是“大家珍重，我们后会有期。”</p>
+<p class="author">
+作者: 谢菲
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>马英九之前的两任总统李登辉和陈水扁卸任后，也曾面临诉讼，陈水扁被判刑入狱，现保外就医。</p>
+<p>
+根据《联合早报》报道，马英九卸任之前接受采访时曾表示，对其政治追杀"已经开始了"，他强调自己清白。马英九接受"联合报系"下属"全球了望"节目的专访时，主持人提到有人讨论"不能放过马英九，要让他出不了国，要让他每天跑法院"，问马是否担心政治追杀或政治报复。马英九说"已经开始了"。他还表示对外界部分指控感到意外，但强调"相信自己的清白，也相信法院的公正"。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsBE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">枪击事件后白宫重新开放</a>
 </h2>
 <p>
@@ -56,7 +253,7 @@
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Is7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及客机坠毁前疑有火警</a>
 </h2>
@@ -1108,78 +1305,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iqep?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际报告：中国民众最欢迎难民</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这也是全球首份就各国民众对难民欢迎程度的调查。大赦国际欧洲分布副主任范·古利克(Gauri van Gulik)对德国之声表示，调查结果显示，此前认为全球民意不欢迎难民的看法是错误的。她指出，与调查结果显示的民意相比，各国政府的说辞"与民众的真实想法相去甚远；如果各国政府能够接纳难民、尊重难民权利，它们所获得的民众支持将比预想中的更多。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E5%8D%B1%E6%9C%BA%E4%B8%AD%E7%9A%84%E4%B8%80%E4%B8%87%E4%B8%AA%E4%B8%BA%E4%BB%80%E4%B9%88/a-19255317" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：难民危机中的一万个为什么</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为什么德国在在难民危机中表现得舍己为人？这是精打细算的人道主义还是因历史负罪感产生的自不量力？专栏作者张丹红还提出了其他的问题。 (13.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B8%AE%E5%8A%A9%E9%9A%BE%E6%B0%91%E5%B0%B1%E4%B8%9A/a-19247697" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国企业帮助难民就业</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际货币基金呼吁德国企业为难民融入社会提供帮助。而贝塔斯曼基金会的一项调研则显示，很多企业已经这样做了。 (15.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E7%BE%8E%E5%A5%B3%E8%84%B1%E5%8C%97%E8%80%85%E5%9C%A8%E4%BA%AC%E5%85%AC%E5%BC%80%E6%8A%A8%E5%87%BB%E4%B8%AD%E5%9B%BD/a-19144440" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜美女脱北者在京公开抨击中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，朝鲜“脱北者” 李晛瑞在北京公开抨击中国当局遣返逃离朝鲜的难民。对于一名脱北者而言，这是相当罕见的举动。韩国方面此前曾警告她切勿发表此公开言论。 (26.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>问卷调查究竟有哪些内容？</b></p>
-<p>
-这份问卷总共包括了三个单选题。第一个问题是"面临战乱或迫害的人，应该能去其他国家逃难 - 您在多大程度上同意这个观点？"第二个问题是"我国政府应当为躲避战乱、迫害的难民提供更多帮助 - 您在多大程度上同意这个观点？"这两个问题的选项都是"强烈赞同"、"比较赞同"、"比较反对"、"强烈反对"。而第三个问题则是"就您个人而言，您在多大程度上愿意接纳逃避战争或迫害的难民？"该问题的选项则包括"接纳到家里"、"接纳到社区"、"接纳到城镇、村镇"、"接纳到本国"及"拒绝难民进入本国"。</p>
-<p>
-在第一个问题中，选择"强烈赞同"或"比较赞同"比例最高的国家依次是德国(94%)、西班牙(93%)、加拿大(87%)，赞同度最低的国家则是泰国(27%)。中国在全部27个国家中排名第19位(70%)。</p>
-<p>
-在第二个问题中，赞同度最高的国家则依次是中国(86%)、尼日利亚(85%)、约旦(84%)，排名末尾的则是俄罗斯(26%)。</p>
-<p>
-而在第三个问题中，高达46%的中国受访者表示，愿意接纳难民来自己家中居住，这一比例远远高于任何其他国家(排名第二的是英国：29%)；还有28%的中国受访者表示，愿意让难民来到自己所在的社区。</p>
-<p>
-根据第三个问题的结果，调查者还折算出了一个"欢迎难民指数"。排名前三的依次是中国、德国、英国，排名垫底的则是俄罗斯。</p>
-<p>
-和其他国家略有不同的是，中国受访者全部来自北京、上海、 广州、成都、武汉等18个大城市。调查者指出，容量为1055人的该样本，大约能够代表14%的成年中国人。抽样调查是在今年4月初通过电话进行的。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19268659/16878480" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16878480_404,00.jpg" alt="China Nordkoreanische Flüchtlinge" title="2013年6月，数名朝鲜脱北者拜访了联合国难民署北京办公室"></a>
-<p>2013年6月，数名朝鲜脱北者拜访了联合国难民署北京办公室</p>
-</div> <p>
-<b>调查结果是否反映了真实情况</b>？</p>
-<p>
-多年来研究中国难民问题的学者、中国政法大学国际法教授梁淑英对德国之声表示，抽样调查固然不能代表全部民众，但是大赦国际的此次调查，多多少少体现了中国民间对待外来难民的真实态度。她介绍说，中国近年来接纳的外国难民，主要集中在西南边境(东南亚难民)以及东北边境(朝鲜难民)；仅仅是缅甸北部果敢地区的武装冲突，就造成了数万难民涌入中国；而在70年代末，西南边境曾经涌入过29万难民。她结合自己近年来在西南边境各个难民安置点的工作经验说："中国普通民众对外来难民的态度，其实也谈不上欢迎；只是当他们进来的时候，我们会表现出接纳的态度，提供衣食住处，不会把他们强行推出去。这是我们中国人的文化传统。"梁淑英教授还补充说，即便是在中朝边境，中国政府对待朝鲜"脱北者"的态度也是"睁一只眼闭一只眼"，更不用提东北三省民众中，本身就有不少是朝鲜族。</p>
-<p>
-而美国《大西洋月刊》下属的网络杂志《石英》（Quartz）则
-<a href="http://qz.com/687518/is-china-really-the-most-welcoming-country-for-refugees/" rel="nofollow" target="external" class="icon external">撰文</a>认为，大赦国际此次调查中有关中国的数字并不十分靠谱。文章认为，调查者在用中文进行电话抽样调查时，可能在原始问卷的翻译上出现了偏差，从而导致受访者将第三个问题中的"难民"一词误认为"本国境内的逃难者"。作者指出，在2008年四川大地震等诸多自然灾害中，中国民众普遍对受灾同胞体现出了极大的同情与包容；而在此次问卷调查的第一个问题中，当调查者明确指出"别国难民"时，中国受访者的赞同度便只在全部27个国家中排名第19位。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
