@@ -21,7 +21,7 @@
 </h2>
 <p>中国公安改革方案出台三个月后，关于警察执法的争议案件集中爆发。中国领导人习近平在高层会议上要求“严格执法监督，解决执法突出问题”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egyptair_crash_smoke_detected" target="bbc-mirror">埃及失踪客机坠毁前机舱内“探测到烟雾”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国外相哈蒙德表示，北约有可能在东欧地区部署多达3500人的部队，但是强调此举并非是对俄罗斯采取进逼态势。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160520_china_uk_football_stellar" target="bbc-mirror">抄底潮 中国财团欲收购英国经纪人公司</a>
 </h2>
