@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_taiwan_affair_office_communication" target="bbc-mirror">中国国台办：两岸沟通延续前提是“九二共识”</a>
+</h2>
+<p>台湾总统蔡英文就职后一天，中国国台办发言人表示，只有确认坚持“九二共识”的政治基础，国台办与陆委会的沟通机制才能得以延续。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_police_reform" target="bbc-mirror">习近平要求中国公安部门“解决执法突出问题”</a>
 </h2>
 <p>中国公安改革方案出台三个月后，关于警察执法的争议案件集中爆发。中国领导人习近平在高层会议上要求“严格执法监督，解决执法突出问题”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_twletter_tw_ma_ying-jeou" target="bbc-mirror">台湾来鸿：马英九卸任后的“官司战”？</a>
 </h2>
 <p>担任八年台湾总统的马英九卸任。马在卸任前接受台湾媒体专访，在其中一专访，他说对他卸任后的＂政治追杀＂已经开始。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160520_cvf_taiwan_films" target="bbc-mirror">反映台湾家庭与社会问题影片伦敦展映</a>
-</h2>
-<p>第六届华语视像艺术节在伦敦闭幕，“台湾视野”单元嘉宾黄尚禾与阿洛·卡力亭·巴奇辣接受BBC中文网专访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
