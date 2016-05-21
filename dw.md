@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsN5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人道援助需要宗教参与</a>
 </h2>
@@ -393,7 +393,7 @@ MS804航班在地中海海域坠毁前数分钟，曾发出烟雾警报，法国
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsEb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7财长会议决心管控恐怖主义金融网络</a>
 </h2>
@@ -824,7 +824,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsBE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">枪击事件后白宫重新开放</a>
 </h2>
