@@ -27,7 +27,7 @@
 </h2>
 <p>美国的东亚问题专家卜睿哲在台湾出席研讨会，与台湾各界研讨台湾局势和未来。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_japan_yen_us" target="bbc-mirror">美国翻脸　警告日本不得干预汇市</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>据透露，中国投资集团试图收购美国百胜餐饮集团中国业务的谈判因双方分歧巨大而终结。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mexico_drug_lord" target="bbc-mirror">墨西哥同意将大毒枭“矮子”引渡美国</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国财相奥斯本警告说，如果公投选择脱离欧盟则伦敦房产价格将大跌……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_taiwan_affair_office_communication" target="bbc-mirror">中国国台办：两岸沟通延续前提是“九二共识”</a>
 </h2>
