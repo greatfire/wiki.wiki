@@ -63,7 +63,7 @@
 </h2>
 <p>中国式抄底再现，有4家来自中国的投资集团有意用超过1.4亿英镑的价格收购世界上最大的足球经纪人公司星辉互动娱乐股份有限公司。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_vietnam_dissident_nguyen_van_ly" target="bbc-mirror">奥巴马访问在即 越南释放异见天主教神父</a>
 </h2>
