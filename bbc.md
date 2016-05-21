@@ -27,7 +27,7 @@
 </h2>
 <p>据透露，中国投资集团试图收购美国百胜餐饮集团中国业务的谈判因双方分歧巨大而终结。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mexico_drug_lord" target="bbc-mirror">墨西哥同意将大毒枭“矮子”引渡美国</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国财相奥斯本警告说，如果公投选择脱离欧盟则伦敦房产价格将大跌……</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_taiwan_affair_office_communication" target="bbc-mirror">中国国台办：两岸沟通延续前提是“九二共识”</a>
 </h2>
