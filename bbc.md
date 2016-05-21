@@ -21,7 +21,7 @@
 </h2>
 <p>墨西哥政府同意将大毒枭“矮子”古兹曼引渡至美国面对走私和谋杀指控。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egypt_air_crash_update" target="bbc-mirror">埃航MS804调查方公布最新照片</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>航空业网站航空先驱发表的数据称，在该客机信号消失前几分钟，客机的卫生间和电动设备曾有烟雾被探测到。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_anaysis_trump_asia_policy_worries" target="bbc-mirror">分析：特朗普亚太政策 几家欢乐几家愁</a>
 </h2>
