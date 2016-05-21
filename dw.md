@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsCf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文时代正式展开</a>
 </h2>
@@ -209,7 +209,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsBb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告别总统府后马英九或官司缠身</a>
 </h2>
