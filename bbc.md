@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egypt_air_crash_update" target="bbc-mirror">埃航MS804调查方公布最新照片</a>
+</h2>
+<p>负责调查埃及航空失事人士公布飞机残骸照片，证实飞机坠海前曾响起烟雾警报……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_florida_crocodiles" target="bbc-mirror">美国发现“偷渡入境”尼罗河食人鳄</a>
 </h2>
 <p>DNA测试证实，美国佛罗里达州大沼泽地发现三条尼罗河食人鳄鱼。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160520_vid_cult_rev_posters" target="bbc-mirror">视频：带到伦敦来的文革宣传海报</a>
 </h2>
 <p>文化大革命期间在中国成长的英国人柯鸿冈把大批文革宣传海报带到了伦敦。 BBC中文和大家一起去看看这些很重要的“历史文物”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160520_press_tw_tsai" target="bbc-mirror">英媒：“中国网络‘五毛’年发帖4.48亿”</a>
-</h2>
-<p>今天许多英国媒体将视线聚焦在台湾新总统对北京政策的影响，以及哈佛大学关于中国“网络五毛”的学术研究。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
