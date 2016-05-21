@@ -64,7 +64,7 @@
 <i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsJA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：土耳其阻止高学历难民进入欧盟</a>
 </h2>
@@ -490,7 +490,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsBb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告别总统府后马英九或官司缠身</a>
 </h2>
