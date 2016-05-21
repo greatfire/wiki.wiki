@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统共和党候选人特朗普宣布的“孤立主义”外交政策，令一些亚洲国家感到不安，可能引发亚洲国家民族主义和威权主义的风险。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国式抄底再现，有4家来自中国的投资集团有意用超过1.4亿英镑的价格收购世界上最大的足球经纪人公司星辉互动娱乐股份有限公司。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_vietnam_dissident_nguyen_van_ly" target="bbc-mirror">奥巴马访问在即 越南释放异见天主教神父</a>
 </h2>
