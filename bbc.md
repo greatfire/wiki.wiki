@@ -45,7 +45,7 @@
 </h2>
 <p>英国外相哈蒙德表示，北约有可能在东欧地区部署多达3500人的部队，但是强调此举并非是对俄罗斯采取进逼态势。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160520_china_uk_football_stellar" target="bbc-mirror">抄底潮 中国财团欲收购英国经纪人公司</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国检察机关在办理非法经营疫苗系列案件当中，批准逮捕涉嫌非法经营疫苗犯罪的125人，并且对涉嫌疫苗职务犯罪的37名官员立案调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_south_china_sea_liu_xiaoming" target="bbc-mirror">刘晓明：南海仲裁“不合理、不公平且不合法”</a>
 </h2>
