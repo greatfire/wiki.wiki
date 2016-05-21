@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsBE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">枪击事件后白宫重新开放</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）白宫发言人表示，负责保护总统奥巴马和其家人安全的特勤局一度封锁了白宫地段。事发时，副总统拜登在白宫内。</p>
+<p>
+当局后来称，似乎并无迹象显示出该男子与恐怖组织有关联。</p>
+<p>
+特勤局发声明说，枪击事件就发生在白宫外围位于E街上的一处安全检查站，特勤人员曾多次命令持枪男子停止挥舞行动，劝其放下武器。</p>
+<p>
+声明还说，"特勤人员发现劝告无效后，便向男子开枪。"</p>
+<p>
+哥伦比亚特区消防与紧急医疗服务部表示，男子当时情况危急已被送往医院抢救。</p>
+<p>
+白宫称，正在调查涉案男子的动机。</p>
+<p>
+美安全机构在一份联合声明中称，"初步调查显示，男子与已知的恐怖组织没有联系。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19274512/19274352" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19274352_401,00.jpg" alt="USA Washington - Schüsse Nähe Weißes Haus" title="枪击发生在白宫附近"></a>
+<p>枪击发生在白宫附近</p>
+</div> <p>
+<strong>特勤局遭质疑？</strong></p>
+<p>
+奥巴马就任以来，美国特勤局丑闻缠身。2014年9月，一名男子带着一把刀跨越栏杆闯进白宫大院。那次事件导致特工处处长辞职。</p>
+<p>
+2015年3月，两名特勤局特工被指控在3月4日在参加完一次派对后，醉酒驾驶公务车闯进了白宫的安全管制区。当时警方和特勤人员正在对白宫附近一个可疑包裹进行调查。</p>
+<p>
+2011年，一名男子在白宫外使用突击步枪向内射击，幸好没有人员伤亡及建筑物受损。</p>
+<p>
+截至目前，白宫方面已在关闭近一个小时后重新开放。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Is7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及客机坠毁前疑有火警</a>
 </h2>
 <p>
@@ -1139,34 +1180,6 @@ rechts
 <a href="http://qz.com/687518/is-china-really-the-most-welcoming-country-for-refugees/" rel="nofollow" target="external" class="icon external">撰文</a>认为，大赦国际此次调查中有关中国的数字并不十分靠谱。文章认为，调查者在用中文进行电话抽样调查时，可能在原始问卷的翻译上出现了偏差，从而导致受访者将第三个问题中的"难民"一词误认为"本国境内的逃难者"。作者指出，在2008年四川大地震等诸多自然灾害中，中国民众普遍对受灾同胞体现出了极大的同情与包容；而在此次问卷调查的第一个问题中，当调查者明确指出"别国难民"时，中国受访者的赞同度便只在全部27个国家中排名第19位。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iqbu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方：恐怖分子瞄准欧洲杯赛事</a>
-</h2>
-<p>
-<p>
-据《图片报》报道，联邦刑事局警告，伊斯兰极端主义分子有可能会在欧洲杯足球赛（也称欧锦赛）期间发动袭击。联邦刑事局的报告书标题是：2016年欧洲杯足球赛风险局势。报告书中称，可能的袭击目标是那些象征意义大、媒体关注程度高、预计死伤人数多的"软性"目标。</p>
-<p>
-单个球队也可能遭到袭击。图片报援引联邦刑事局的报告称："针对像德国这样的所谓异教徒国家队展开袭击一旦获得成功，将具有强烈的象征意义。"</p>
-<p>
-报告称，发动袭击者可能是经过周密筹划的恐怖主义小组，也有可能是"个别失去理智的狂热分子"。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19268478/18879713" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18879713_401,00.jpg" alt="Frankreich Trauer für die Opfer der Anschläge Stadt Flagge Blumen " title="去年巴黎恐袭后，民众悼念死难者"></a>
-<p>去年巴黎恐袭后，民众悼念死难者</p>
-</div> <p>
-去年11月17日，汉诺威球场就因收到恐怖袭击警报而紧急疏散观众。</p>
-<p>
-联邦刑事局副局长亨泽尔对图片报表示："伊斯兰恐怖分子构成的威胁依旧很大。'伊斯兰国'不断向其支持者发出呼吁，要求他们在欧洲制造恐怖袭击。"袭击者的目标当然也包括大型体育赛事。</p>
-<p>
-<b>不忘巴黎惨剧 </b></p>
-<p>
-去年11月巴黎恐怖袭击当中，袭击者也曾将法兰西体育场纳入目标范围，当时那里正在举行德法足球友谊赛。袭击者在体育场四周引爆了多枚炸弹。数天后，由于担心恐袭再度发生，德国方面临时取消了在汉诺威举行的德国队同荷兰队的一场热身赛。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
