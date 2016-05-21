@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsEb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7财长会议决心管控恐怖主义金融网络</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）G7财长在日本北部的仙台举行峰会，会议随后发表了一份"行动计划"，同意更积极的行动起来，加强金融情报的交流，打击恐怖组织融资，加大跨境交易透明性，对恐怖分子的金融网络进行制裁。G7财长峰会共两天，随后G7首脑峰会将于下个星期在日本中部的伊势志摩拉开帷幕。</p>
+<p>
+官员们在周五（5月20日）对使用货币政策、政府支出、长期改革措施促进增长进行了商讨。日本财务大臣麻生太郎(Taro Aso)表示："与会者进行了直率的讨论，并且重新强调了G7扮演的重要角色。" 会议认为，只有相互协调各国不同的战略才能刺激经济增长。周六（5月21日）会议的重点则是打击恐怖分子融资、逃税、支持防治流行病等问题。</p>
+<p>
+麻生太郎承认在汇率等问题上，日本与美国存在分歧，但他表示双方并没有出现公开摩擦，他向媒体表示："他们有自己的观点看法。美国将迎来大选，我们也将面临选举。我们必须向对方说出自己的想法，这是工作。这是正常的交换观点，确保事情不会出现差错，因为问题可能会变得过于情绪化。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19274721/19274507" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19274507_401,00.jpg" alt="G7 Gipfel der Finanzminister Japan Taro Aso und Christine Lagarde" title="日本财务大臣麻生太郎与国际货币基金总裁拉加德（Christine Lagarde）"></a>
+<p>日本财务大臣麻生太郎与国际货币基金总裁拉加德（Christine Lagarde）</p>
+</div> <p>
+美国财长雅各布·卢（Jacob Lew）周五表示，他希望会谈将延续在中国召开的G20峰会上成员国作出不会操纵汇率获取优势的承诺。</p>
+<p>
+近期日元走高，美元贬值给日本企业带来压力。过去几年来，由于日元贬值，该国企业获得了巨大收益。日本和其他的G7国家重申不会走向"货币竞争性贬值"的承诺。但麻生太郎暗示，在日元"无秩序"波动的情况下可能采取干预措施。</p>
+<p>
+大部分G7国家赞成政府扩大财政支出应对增长放缓，而在财政事务上态度保守的德国则强调结构性改革的重要。官员们表示，会议达成的唯一共识是，并没有一个能够应对所有问题的方法，所有的经济体都面临着产能过剩的问题，工厂生产的汽车、服装、电脑等等超过了消费者的需求。</p>
+<p>
+G7财长峰会也讨论了非财务风险的增长，比如难民危机、恐怖主义和英国决定是否留在欧盟的公投。普遍认为，英国退欧不仅会给欧洲，也会给全球金融市场带来重创。</p>
+<p>
+路透社报道，G7财长周六发出警告，如果
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F%E8%B5%9E%E5%90%8C%E5%8F%8D%E5%AF%B9%E8%80%85%E6%97%97%E9%BC%93%E7%9B%B8%E5%BD%93/a-19244752">英国下月公投</a>选择离开欧盟，这将会给全球带来威胁。支持英国留在欧盟的英国财政大臣奥斯本 （George Osborne）发出警告，英国退欧将损害全球经济。他接受采访时表示："在日本参加G7的人都十分清楚，如果我们离开欧盟，这会给英国经济带来重创。"</p>
+<p>
+路透社报道，德国财长朔伊布勒希望英国最终不会退出欧盟。他表示，G7财长们一致认为，英国退欧是一条错误之路。</p>
+<p>
+世界银行行长金墉也出席了G7财长峰会，他周六提出应在保险市场建立融资机制应对流行疾病的风险。世行透露，日本愿提供5000万美金创立一个总额为5亿美元的倡议。</p>
+<p>
+逃税和财务透明问题也在G7财长峰会的议程之上。前一阵"巴拿马文件"曝光，其中披露了大量离岸帐户细节。"巴拿马文件"涉及大量离岸公司多年的纪录，都来自位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）。离岸公司并不违法，但有违法的嫌疑，为洗钱和逃税提供便利。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">让奥运更“安全”！里约奥运未开先破纪录</a>
 </h2>
 <p>
@@ -209,7 +249,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsBb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告别总统府后马英九或官司缠身</a>
 </h2>
@@ -1372,32 +1412,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iqwc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"520"如约而至    蔡英文讲话不提"九二共识"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五（5月20日），蔡英文在台湾总统府宣誓就职，她是台湾首位女总统。典礼上，她循惯例发表了就职演说。在她之前的几位台湾总统均在就职演说中谈及了两岸关系。蔡英文在讲话中如何表述新一届政府的两岸政策在"520"前已引起各方关注。</p>
-<p>
-立场新闻报道，蔡英文周五发表的讲话持续了约半个小时，整体演说并不超乎外界预期。她用约三分之二的篇幅谈了台湾的经济、民生、司法、社会安全网等问题，讲话的最后才触及到最受外界关注的两岸论述。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="zh" dir="ltr"><a href="https://twitter.com/hashtag/%E8%94%A1%E8%8B%B1%E6%96%87?src=hash">#蔡英文</a> 以鋼珠筆簽署 <a href="https://twitter.com/hashtag/%E9%A6%96%E4%BB%BD%E5%85%AC%E6%96%87?src=hash">#首份公文</a>　任 <a href="https://twitter.com/hashtag/%E6%9E%97%E5%85%A8?src=hash">#林全</a> 為 <a href="https://twitter.com/hashtag/%E8%A1%8C%E6%94%BF%E9%99%A2%E9%95%B7?src=hash">#行政院長</a><a href="https://t.co/dAGbVtroH0">https://t.co/dAGbVtroH0</a><a href="https://twitter.com/hashtag/%E5%8F%B0%E7%81%A3?src=hash">#台灣</a> <a href="https://twitter.com/hashtag/%E5%8F%B0%E6%B9%BE?src=hash">#台湾</a> <a href="https://twitter.com/hashtag/Taiwan?src=hash">#Taiwan</a> <a href="https://twitter.com/hashtag/%E7%B8%BD%E7%B5%B1?src=hash">#總統</a> <a href="https://twitter.com/hashtag/%E5%B0%B1%E8%81%B7?src=hash">#就職</a> <a href="https://t.co/DhSaSL0S9e">pic.twitter.com/DhSaSL0S9e</a></p>— 台灣蘋果日報 Taiwan News (@TW_nextmedia) <a href="https://twitter.com/TW_nextmedia/status/733473786834485249">2016年5月20日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-该媒体指出，讲话中蔡英文并没有提及"九二共识"，"一中原则"，但表示尊重1992年两岸会面。就职仪式之前，分析人士就普遍认为，她的讲话不会提到中国政府期待的"九二共识"。蔡英文说，两岸对话与沟通将努力维持现有机制："1992年两岸两会秉持相互谅解、求存共异的政治思维，进行沟通协商，达成若干的共识认知与谅解，我尊重这个历史事实。"</p>
-<p>
-联合早报在蔡英文讲话后发表文章指出，蔡英文的两岸政策论述持续模糊，没有刻意在言语中挑衅中国，但也回避说明两岸之间是何种关系，这一点恐怕难让大陆放心。</p>
-<p>
-该媒体指出，中国官方尚未对蔡英文的就职演说发出回应，不过周五早上，"蔡英文"和"台湾"等关键词一度在新浪微博被屏蔽。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
