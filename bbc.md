@@ -21,7 +21,13 @@
 </h2>
 <p>中国公安改革方案出台三个月后，关于警察执法的争议案件集中爆发。中国领导人习近平在高层会议上要求“严格执法监督，解决执法突出问题”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egyptair_crash_smoke_detected" target="bbc-mirror">埃及失踪客机坠毁前机舱内“探测到烟雾”</a>
+</h2>
+<p>航空业网站航空先驱发表的数据称，在该客机信号消失前几分钟，客机的卫生间和电动设备曾有烟雾被探测到。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_anaysis_trump_asia_policy_worries" target="bbc-mirror">分析：特朗普亚太政策 几家欢乐几家愁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2016/05/160520_cvf_taiwan_films" target="bbc-mirror">反映台湾家庭与社会问题影片伦敦展映</a>
 </h2>
 <p>第六届华语视像艺术节在伦敦闭幕，“台湾视野”单元嘉宾黄尚禾与阿洛·卡力亭·巴奇辣接受BBC中文网专访。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160520_fooc_chess_capital_usa" target="bbc-mirror">记者来鸿：象棋酷起来——美国小城称王世界</a>
-</h2>
-<p>综观20世纪，国际象棋核心玩家集中于前苏联和东欧。现在，有富豪巨资支持，美国小城“摘帽”重塑形象，打造世界象棋之都。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
