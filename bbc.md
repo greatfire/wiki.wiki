@@ -57,7 +57,7 @@
 </h2>
 <p>航空业网站航空先驱发表的数据称，在该客机信号消失前几分钟，客机的卫生间和电动设备曾有烟雾被探测到。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_anaysis_trump_asia_policy_worries" target="bbc-mirror">分析：特朗普亚太政策 几家欢乐几家愁</a>
 </h2>
