@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_police_reform" target="bbc-mirror">习近平要求中国公安部门“解决执法突出问题”</a>
+</h2>
+<p>中国公安改革方案出台三个月后，关于警察执法的争议案件集中爆发。中国领导人习近平在高层会议上要求“严格执法监督，解决执法突出问题”。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_anaysis_trump_asia_policy_worries" target="bbc-mirror">分析：特朗普亚太政策 几家欢乐几家愁</a>
 </h2>
 <p>美国总统共和党候选人特朗普宣布的“孤立主义”外交政策，令一些亚洲国家感到不安，可能引发亚洲国家民族主义和威权主义的风险。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方一度封锁现场</a>
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_harvard_50_center_research" target="bbc-mirror">美国研究：中国社交网充斥“五毛党”评论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160520_fooc_chess_capital_usa" target="bbc-mirror">记者来鸿：象棋酷起来——美国小城称王世界</a>
 </h2>
 <p>综观20世纪，国际象棋核心玩家集中于前苏联和东欧。现在，有富豪巨资支持，美国小城“摘帽”重塑形象，打造世界象棋之都。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_clinton_race_sanders" target="bbc-mirror">希拉里指与桑德斯对决“已完结”</a>
-</h2>
-<p>美国民主党总统候选人希拉里说，她与另一名候选人桑德斯的竞争已尘埃落定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
