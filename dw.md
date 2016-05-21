@@ -433,7 +433,7 @@ G7财长峰会也讨论了非财务风险的增长，比如难民危机、恐怖
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">让奥运更“安全”！里约奥运未开先破纪录</a>
 </h2>

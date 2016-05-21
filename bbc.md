@@ -33,7 +33,7 @@
 </h2>
 <p>英国朴茨茅斯警方拘留了藏在一辆载重大卡车里的28名嫌疑非法移民。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mh17_victim_families_sue_putin" target="bbc-mirror">马航MH17罹难者家属控告俄罗斯和普京</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>负责调查埃及航空失事人士公布飞机残骸照片，证实飞机坠海前曾响起烟雾警报……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_florida_crocodiles" target="bbc-mirror">美国发现“偷渡入境”尼罗河食人鳄</a>
 </h2>
