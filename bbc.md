@@ -69,7 +69,7 @@
 </h2>
 <p>负责调查埃及航空失事人士公布飞机残骸照片，证实飞机坠海前曾响起烟雾警报……</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_florida_crocodiles" target="bbc-mirror">美国发现“偷渡入境”尼罗河食人鳄</a>
 </h2>
