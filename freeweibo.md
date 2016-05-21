@@ -72,7 +72,7 @@
 </h2>
 <p>自焚者都是咋想滴呢？不明白。 //@记者-薛洪涛:转发微博</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3977635744541336" target="freeweibo-mirror">人要绝望到什么程度才会出此下策。//@谁云浮生记: //@石…</a>
 </h2>
