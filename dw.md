@@ -1012,7 +1012,7 @@ rechts
 去年11月巴黎恐怖袭击当中，袭击者也曾将法兰西体育场纳入目标范围，当时那里正在举行德法足球友谊赛。袭击者在体育场四周引爆了多枚炸弹。数天后，由于担心恐袭再度发生，德国方面临时取消了在汉诺威举行的德国队同荷兰队的一场热身赛。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iqji?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：纸上的市场经济</a>
 </h2>
