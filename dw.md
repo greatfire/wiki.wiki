@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsN5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人道援助需要宗教参与</a>
 </h2>
@@ -337,7 +337,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsGR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">MS804:官方发大量照片 烟雾报警曾启动</a>
 </h2>
