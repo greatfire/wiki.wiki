@@ -33,13 +33,13 @@
 </h2>
 <p>据BBC了解，曼联俱乐部已准备好聘用前切尔西主帅若泽·穆里尼奥接替范加尔执教球队，但两人至目前为止均拒绝正面回应。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_lgbt" target="bbc-mirror">美国两名女同性恋控告檀香山警方胜诉</a>
 </h2>
 <p>美国的两名女同性恋起诉夏威夷檀香山警方骚扰和错误逮捕她们，檀香山的一个法庭判决赔偿她们8万美元。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160521_fa_cup_final" target="bbc-mirror">曼联击败水晶宫赢得英足总杯冠军</a>
 </h2>
