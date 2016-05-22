@@ -27,7 +27,7 @@
 </h2>
 <p>锡纳朋火山喷出的火山灰及烟尘升至3000米高空，火山灰冲向山脚的村庄。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160522_solar_impulse_ohio" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达俄亥俄州</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>美国国防部此前称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">美国称炸死阿富汗塔利班首领曼苏尔</a>
 </h2>
 <p>美国国防部称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160522_uk_manchester_united_mourinho" target="bbc-mirror">曼联准备聘用穆里尼奥为新主教练</a>
 </h2>
