@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_obama_vietnam_visit" target="bbc-mirror">美国总统奥巴马抵达河内开始访问越南</a>
+</h2>
+<p>美国总统奥巴马星期日（5月22日）抵达河内，开始对越南为期三天的访问，成为越战结束之后第三位访问越南的在任美国总统。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_japan_pop_star_attack" target="bbc-mirror">日本流行乐歌星富田真由遭凶徒持刀攻击</a>
 </h2>
 <p>据当地媒体报道，27岁的岩埼友宏声称自己行凶的理由是因为对富田真由退回他所送她的礼物而感到愤怒。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_cic_yum_ends_talks" target="bbc-mirror">中投收购百胜中国业务谈判无果而终</a>
 </h2>
 <p>据透露，中国投资集团试图收购美国百胜餐饮集团中国业务的谈判因双方分歧巨大而终结。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mexico_drug_lord" target="bbc-mirror">墨西哥同意将大毒枭“矮子”引渡美国</a>
-</h2>
-<p>墨西哥政府同意将大毒枭“矮子”古兹曼引渡至美国面对走私和谋杀指控。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
