@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_greece_reform_vote" target="bbc-mirror">希腊议会抗议声中通过新的经济紧缩计划</a>
+</h2>
+<p>希腊议会是在欧元区一次重要会议举行前夕通过上述方案的，预料星期二在布鲁塞尔召开的欧元区财长会议将批准为希腊急需的一笔救援资金放行。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_obama_vietnam_visit" target="bbc-mirror">美国总统奥巴马抵达河内开始访问越南</a>
 </h2>
 <p>美国总统奥巴马星期日（5月22日）抵达河内，开始对越南为期三天的访问，成为越战结束之后第三位访问越南的在任美国总统。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_japan_yen_us" target="bbc-mirror">美国翻脸　警告日本不得干预汇市</a>
 </h2>
 <p>美国财政部长杰克·卢在G7财长会议期间警告日本，并不得出手干预外汇市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_cic_yum_ends_talks" target="bbc-mirror">中投收购百胜中国业务谈判无果而终</a>
-</h2>
-<p>据透露，中国投资集团试图收购美国百胜餐饮集团中国业务的谈判因双方分歧巨大而终结。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
