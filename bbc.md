@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_kerry_myanmar_visit" target="bbc-mirror">美国国务卿克里访问缅甸会晤昂山素季</a>
+</h2>
+<p>美国国务院称，克里此行旨在推动缅甸进一步民主改革和经济改革，不过会谈后的记者会被问及敏感的“罗兴亚人”问题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_indonesia_volcano" target="bbc-mirror">印尼锡纳朋火山喷发致7人死亡</a>
 </h2>
 <p>锡纳朋火山喷出的火山灰及烟尘升至3000米高空，火山灰冲向山脚的村庄。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国新华社发文强调农村改革不得损害农民利益。媒体称有地方政府涉嫌为商品房去库存而强拆新建房屋。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_usa_obama_to_visit_vietnam" target="bbc-mirror">奥巴马即将到访越南寻求加强南海战略联系</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160521_china_taiwan_92_analysis" target="bbc-mirror">分析：拨开“九二共识”与“九二会谈”的迷雾</a>
 </h2>
 <p>蔡英文在就总统就职讲话中未提“九二共识”，却讲到“九二会谈”；其中奥妙如何解读？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_house_price_warning_brexit" target="bbc-mirror">脱欧“将导致伦敦房价狂跌二成”</a>
-</h2>
-<p>英国财相奥斯本警告说，如果公投选择脱离欧盟则伦敦房产价格将大跌……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
