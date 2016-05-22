@@ -21,7 +21,7 @@
 </h2>
 <p>美国的两名女同性恋起诉夏威夷檀香山警方骚扰和错误逮捕她们，檀香山的一个法庭判决赔偿她们8万美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160521_fa_cup_final" target="bbc-mirror">曼联击败水晶宫赢得英足总杯冠军</a>
 </h2>
