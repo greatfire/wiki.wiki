@@ -45,7 +45,7 @@
 </h2>
 <p>2015/16英格兰足总杯决赛周六（5月21日）在伦敦温布利球场举行，曼联在加时赛下半场进球，以2:1赢得足总杯冠军。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_immigrantion" target="bbc-mirror">英国警方拘留28名嫌疑非法移民</a>
 </h2>
