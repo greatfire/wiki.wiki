@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_chile_zoo_suicide" target="bbc-mirror">男子跳进动物园狮子笼自杀遭到狮子撕咬</a>
+</h2>
+<p>动物保护人士指责智利圣地亚哥动物园工作人员射杀两头狮子，但是动物园方面坚持把人的生命放在首位的立场。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_austria_president_election" target="bbc-mirror">奥地利总统选举投票结束 极右翼政党胜算大</a>
+</h2>
+<p>此次奥地利总统将从极右翼自由党候选人诺贝特·霍弗和左翼绿党候选人亚历山大·范德贝览中产生。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_kerry_myanmar_visit" target="bbc-mirror">美国国务卿克里访问缅甸会晤昂山素季</a>
 </h2>
 <p>美国国务院称，克里此行旨在推动缅甸进一步民主改革和经济改革，不过会谈后的记者会被问及敏感的“罗兴亚人”问题。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_egypt_air_crash_update" target="bbc-mirror">埃航MS804调查方公布最新照片</a>
 </h2>
 <p>负责调查埃及航空失事人士公布飞机残骸照片，证实飞机坠海前曾响起烟雾警报……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_florida_crocodiles" target="bbc-mirror">美国发现“偷渡入境”尼罗河食人鳄</a>
-</h2>
-<p>DNA测试证实，美国佛罗里达州大沼泽地发现三条尼罗河食人鳄鱼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160521_china_taiwan_92_analysis" target="bbc-mirror">分析：拨开“九二共识”与“九二会谈”的迷雾</a>
-</h2>
-<p>蔡英文在就总统就职讲话中未提“九二共识”，却讲到“九二会谈”；其中奥妙如何解读？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
