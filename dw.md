@@ -25,7 +25,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsbK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班证实最高领导人死于美军无人机空袭</a>
 </h2>
@@ -758,7 +758,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：蔡英文就职演说“零意外”</a>
 </h2>
