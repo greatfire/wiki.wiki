@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsbK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班证实最高领导人死于美军无人机空袭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周六（5月21日），美军宣称有可能在一次无人机袭击中击毙了阿富汗塔利班极端武装组织的领导人物曼苏尔（Mohammad Mansur）。这一消息曾一度受到塔利班组织的否认。但周日，该组织的一名高级指挥官证实了曼苏尔在美军无人机袭击中丧生的消息。</p>
+<p>
+塔利班组织高层领导人拉乌夫向美联社表示，曼苏尔于本周五晚间在阿富汗和巴基斯坦边境地区死于空袭。拉乌夫之前曾因曼苏尔晋升为领导人的事实和他发生争议，但最后双方达成和解。</p>
+<p>
+与此同时，阿富汗政府情报机关也于周日证实了曼苏尔被击毙的消息。而就在周日的早些时候，阿富汗政府首席执行官阿卜杜拉（Abdullah Abdullah）还曾宣称曼苏尔"很有可能"已经死亡。</p>
+<p>
+阿卜杜拉在一次内阁会议上通过电视直播表示，曼苏尔会为阿富汗实现和平带来积极的影响。在阿富汗，塔利班发动叛乱已经有15年的时间。</p>
+<p>
+阿卜杜拉表态称，曼苏尔曾是"阻碍塔利班加入
+<a href="http://dw.com/zh/%E6%9C%AC%E6%9C%88%E6%9C%AB%E5%A1%94%E5%88%A9%E7%8F%AD%E4%B8%8E%E9%98%BF%E5%AF%8C%E6%B1%97%E6%94%BF%E5%BA%9C%E5%B0%86%E4%B8%BE%E8%A1%8C%E5%92%8C%E8%B0%88/a-19032382">和平进程</a>的主要人物"。"自从奥马尔死去，曼苏尔接管塔利班后，他加强了针对平民的
+<a href="http://dw.com/zh/%E5%8E%BB%E5%B9%B4%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BC%A4%E4%BA%A1%E5%B9%B3%E6%B0%91%E4%BA%BA%E6%95%B0%E8%BE%BE%E5%88%B0%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98/a-19047972">暴力袭击</a>力度，尤其是在阿富汗境内。"</p>
+<p>
+<b>曼苏尔成为"过去式"</b></p>
+<p>
+正在访问缅甸的美国国务卿克里周日在演讲中提及曼苏尔时用的是过去式的表态。</p>
+<p>
+他说曼苏尔"曾经给在阿富汗工作的美国人以及阿富汗平民、当地安全力量和美国及北约联盟的成员带来严重威胁"。对曼苏尔发起的空袭"向世界发出的明确的信息，表明我们会继续支持我们阿富汗的伙伴。"</p>
+<p>
+克里说："我们想要的是和平，而曼苏尔正是威胁到了我们的这种努力……同时，他也直接抵制和平谈判与和解进程。现在到了阿富汗停止战斗，共创真正未来的时候了。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19276130/19179924" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19179924_401,00.jpg" alt="Afghanistan Mullah Mohammed Omar Taliban Anführer" title="曼苏尔曾经是塔利班领导人奥巴尔（上图）的副手"></a>
+<p>曼苏尔曾经是塔利班领导人奥巴尔（上图）的副手</p>
+</div> <p>
+<b>曼苏尔其人</b></p>
+<p>
+去年夏天塔利班宣称当时的创始领导人
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%A5%A5%E9%A9%AC%E5%B0%94%E4%BC%A0%E5%B7%B2%E4%BA%8E2%E5%B9%B4%E5%89%8D%E6%AD%BB%E4%BA%A1/a-18616075">奥马尔身亡</a>后，曼苏尔就成为了塔利班的
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E4%BA%A7%E7%94%9F%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA-%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E8%B0%88%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-18618388">领导人物。</a>作为奥马尔的副手，曼苏尔把奥马尔死亡的消息隐藏了超过两年，在此期间，曼苏尔一直以奥马尔的名义领导塔利班，直到阿富汗政府后来透露了奥马尔的死讯。</p>
+<p>
+当时在奥马尔的死讯正式公开，曼苏尔接管塔利班之后。阿富汗总统加尼（Ashraf Ghani）曾认为"和平的基础比以往更加坚实"。曼苏尔曾被看作是倾向于和谈的领导人物。</p>
+<p>
+2015年7月30日，塔利班主要领导层在巴基斯坦西部的奎塔（Quetta）举行会议后宣布，与会人士一致选举曼苏尔为该组织的新领导人。在塔利班统治阿富汗的1996年到2001年期间，曼苏尔曾是塔利班武装指挥官和精神领袖。据称，塔利班政权瓦解后，他逃亡巴基斯坦，并在奎塔落脚。在十多年时间里，针对他的追缉赏金曾高达1000万美元。</p>
+<p>
+不愿意透露身份的阿富汗官员向美联社表示，空袭曼苏尔的地区位于巴基斯坦俾路支省（Baluchistan）靠近阿玛德瓦镇（Ahmad Wal）的地方。</p>
+<p>
+长期以来，阿富汗政府一直指责巴基斯坦当局窝藏并支持阿富汗的塔利班力量。一美军的消息人士透露，无人机袭击的目标是曼苏尔乘坐的一辆汽车，当时车中还有一人。据另一塔利班消息人士的表态，当时开车的司机名叫哈萨纳伊（Muhammad Azam Hasanai），其身份目前不祥。这位消息人士表示，两人乘坐的汽车在空袭中被完全摧毁。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsZp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协杯决赛：拜仁 - 多特蒙德</a>
 </h2>
 <p>
@@ -1110,78 +1161,6 @@ rechts
 埃及政府认为坠机的原因很大可能是遭受了袭击。埃及民航部长法西（Sherif Fathi）表示，在一份详细调查报告出来之前，不能对失事原因下定论。但他指出，恐怖袭击导致飞机坠毁的可能性要比技术故障的可能性更大。</p>
 <p>
 法国外长艾罗(Jean-Marc Ayrault)表示，飞机失事的原因还并不清楚，"不应过快地下定论"。法国总统奥朗德则表示，"不排除任何假设"。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IrzZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:"对于北京来说，这是一种宣战"</a>
-</h2>
-<p>
-<p>
-<b>德国之声中文网：对于您来说，蔡英文就职演讲中有哪些亮点？</b></p>
-<p>
-蔡英文在演讲中多次呼吁各大党派应该团结协作。对于台湾来说这很特别。因为从传统上来看，国民党和民进党相互之间的阵地战打得非常艰苦，也相当地情绪化。</p>
-<p>
-她此次演讲的重点其实与经济政策、福利国家以及社会公正有关。她非常开诚布公地提及了台湾眼下的问题。要解决这些问题，蔡英文领导的政府必须和所有的政治阵营进行合作。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/520%E5%A6%82%E7%BA%A6%E8%80%8C%E8%87%B3-%E8%94%A1%E8%8B%B1%E6%96%87%E8%AE%B2%E8%AF%9D%E4%B8%8D%E6%8F%90%E4%B9%9D%E4%BA%8C%E5%85%B1%E8%AF%86/a-19269762" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"520"如约而至 蔡英文讲话不提"九二共识"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>蔡英文本周五正式就任台湾总统。她在就职典礼上发表的演说内容受到了各方关注。长约半小时的讲话中，如先前外界所料，蔡英文并没有提及"九二共识"。中国国台办对蔡英文讲话做出回应。 (20.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E6%80%BB%E7%BB%9F%E6%96%B0%E6%97%B6%E4%BB%A3/a-19271046" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾：新总统，新时代</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>蔡英文在本周五宣誓就职，成为台湾首位女总统。多次在选战中表示在两岸关系方面将"维持现状"的蔡英文发表演说时对两岸政策论述持续模糊。 (20.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%B1%E8%81%8C%E6%BC%94%E8%AF%B4-%E4%B8%AD%E5%9B%BD%E5%85%9A%E5%AA%92%E9%80%89%E6%8B%A9%E6%80%A7%E5%A4%B1%E5%A3%B0/a-19270348" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文就职演说 中国党媒选择性“失声”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>蔡英文正式发表就职演说，用温和语气避免直提“九二共识”的同时，中国党媒也在选择性失声的同时，用温和语气再次发出警告，指出中国大陆有可能对民进党当局施压，增加“柔性台独”的成本。 (20.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>德国之声：中国官媒对蔡英文就职讲话的主要批评点之一就是她没有直接提及九二共识，坚持一中各表。这样的批评有道理吗？</b></p>
-<p>
-蔡英文在这方面完成了政治上走钢丝的动作，北京肯定会让她付出相应的代价：她首先提及了1992年的谈判，但没有说到"共识"这个关键词，也没有提及"一中原则"，实际上就是表达台湾不是中国的一部分。对于北京来说，这是一种宣战。</p>
-<p>
-之前，有很多关于蔡英文将会怎样描述两岸关系的离奇猜测。当她开始提及这一问题的时候，在场的数万名观众确实都屏住了呼吸。</p>
-<p>
-<b>德国之声：在中国大陆和台湾关系的问题上，蔡英文的就职演讲会起到稳定的作用，还是适得其反？</b></p>
-<p>
-比她的讲话更重要的问题是，她是否、并且将怎样制定进一步的外交政策。蔡英文宣称，将深化台湾与地区内其它国家、包括印度以及东盟国家的关系。而这些国家，比如说菲律宾本身就和中国的关系紧张。如果台湾政府专注于和这些国家签署协议合同，就有可能造成地区局势进一步紧张。</p>
-<p>
-我估计，中国方面的威胁性举措在接下来的时间里会有所增加，比如说在台湾海峡举行军事演习。在过去的几个月里，北京已经尝试了其它的办法，比如说向第三方国家施压，让其向中国引渡台湾公民。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19273789/18779467" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18779467_404,00.jpg" alt="Johannes Buckow" title="卜约翰（Johannes Buckow）是德国墨卡托中国研究中心的研究员。台湾政治是他的研究重点之一。"></a>
-<p>卜约翰（Johannes Buckow）是德国墨卡托中国研究中心的研究员。台湾政治是他的研究重点之一。</p>
-</div> <p>
-<b>德国之声：您觉得，蔡英文在未来的政策中，敢加入多少"台湾"元素呢？</b></p>
-<p>
-蔡英文是民进党新一代的代表。这一代在讨论台湾问题时的态度与上一代2008年卸任的民进党政府有所不同。在她的演讲中，她更加明确的承认"中华民国"，这与其党派一贯的做法不同。许多民进党的支持者不喜欢这个正式的国号，因为他们认为自己不是中国人，而是台湾人。蔡英文宣称，作为中华民国的总统，她有责任扞卫中华民国的主权和领土，包括在东海及南海领域。她这种高调说法虽然向中国发出了挑战，但仍还恰好处于北京和台北认同的对话规则之中。她在演讲中无法一口气提及"主权"和"台湾"这两个概念。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
