@@ -39,7 +39,7 @@
 </h2>
 <p>以穆斯林为主的中亚国家塔吉克斯坦在周日举行公投，决议是否禁止有宗教背景的政党，这被视为是总统扩权的手段。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">阿富汗情报机构证实塔利班首领曼苏尔被杀</a>
 </h2>
