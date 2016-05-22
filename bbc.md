@@ -21,13 +21,13 @@
 </h2>
 <p>据当地媒体报道，27岁的岩埼友宏声称自己行凶的理由是因为对富田真由退回他所送她的礼物而感到愤怒。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_chile_zoo_suicide" target="bbc-mirror">男子跳进动物园狮子笼自杀遭到狮子撕咬</a>
 </h2>
 <p>动物保护人士指责智利圣地亚哥动物园工作人员射杀两头狮子，但是动物园方面坚持把人的生命放在首位的立场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_austria_president_election" target="bbc-mirror">奥地利总统选举投票结束 极右翼政党胜算大</a>
 </h2>
