@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160522_solar_impulse_ohio" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达俄亥俄州</a>
+</h2>
+<p>阳光动力二号历经16小时，1100公里的飞行，抵达美国中西部俄亥俄州，完成全球航行的第12站。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_usa_obama_to_visit_vietnam" target="bbc-mirror">奥巴马即将到访越南寻求加强南海战略联系</a>
+</h2>
+<p>美国总统奥巴马启程前往越南访问，预计将寻求加强两国军事和经济上的联系，以应对中国在南海逐渐增加的影响力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_tajikistan_referendum" target="bbc-mirror">塔吉克斯坦举行公投欲禁止宗教背景政党运作</a>
 </h2>
 <p>以穆斯林为主的中亚国家塔吉克斯坦在周日举行公投，决议是否禁止有宗教背景的政党，这被视为是总统扩权的手段。</p>
@@ -124,18 +136,6 @@
 <p>航空业网站航空先驱发表的数据称，在该客机信号消失前几分钟，客机的卫生间和电动设备曾有烟雾被探测到。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160520_anaysis_trump_asia_policy_worries" target="bbc-mirror">分析：特朗普亚太政策 几家欢乐几家愁</a>
-</h2>
-<p>美国总统共和党候选人特朗普宣布的“孤立主义”外交政策，令一些亚洲国家感到不安，可能引发亚洲国家民族主义和威权主义的风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
-</h2>
-<p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
