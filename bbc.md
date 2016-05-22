@@ -45,7 +45,7 @@
 </h2>
 <p>美国的东亚问题专家卜睿哲在台湾出席研讨会，与台湾各界研讨台湾局势和未来。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_japan_yen_us" target="bbc-mirror">美国翻脸　警告日本不得干预汇市</a>
 </h2>
