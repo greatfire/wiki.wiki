@@ -24,7 +24,7 @@
 </h2>
 <p>//@伟荣V实说://@伟荣V实说: //@看破红尘宝贝六: 这群畜生！[鄙视] //@自-由蓝-莲花再开:副总理一来，大家病都好了！[good] //@雷公旗: //@学缠悟缠: 都知道在演，都不点破 //@ICO刘开明:转发微博<br><br>RE: 能不能演得真一点？<br><img src="http://ww1.sinaimg.cn/large/644481degw1f43zu1dspbj20qo0tiafe.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3977942172574250" target="freeweibo-mirror">SPAM [弱]//@为人师表2010://@隐者飞飞: […</a>
 </h2>
