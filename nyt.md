@@ -122,7 +122,7 @@
 </h2>
 <p>蔡英文就职后，如何处理与中国大陆的关系受到密切关注。遣送台湾公民、在台湾海峡举行军演等举动表明，中国将向蔡领导的新一届政府施加更大压力。                Pool photo by Taipei Photojournalists Association                周五，在中华民国总统府，台湾总统蔡英文在主持新内阁的宣誓仪式。                                    Isaac Lawrence/Agence France-Presse — Getty Images                    亲民主支持者在就职仪式会场之...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160520/t20wit-airport/" target="nyt-mirror">中国机场设立女性专用安检通道</a>
 </h2>
