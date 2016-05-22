@@ -57,19 +57,19 @@
 </h2>
 <p>美国国防部此前称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">美国称炸死阿富汗塔利班首领曼苏尔</a>
 </h2>
 <p>美国国防部称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160522_uk_manchester_united_mourinho" target="bbc-mirror">曼联准备聘用穆里尼奥为新主教练</a>
 </h2>
 <p>据BBC了解，曼联俱乐部已准备好聘用前切尔西主帅若泽·穆里尼奥接替范加尔执教球队，但两人至目前为止均拒绝正面回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_lgbt" target="bbc-mirror">美国两名女同性恋控告檀香山警方胜诉</a>
 </h2>
