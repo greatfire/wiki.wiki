@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160522_uk_manchester_united_mourinho" target="bbc-mirror">曼联准备聘用穆里尼奥为新主教练</a>
+</h2>
+<p>据BBC了解，曼联俱乐部已准备好聘用前切尔西主帅若泽·穆里尼奥接替范加尔执教球队，但两人至目前为止均拒绝正面回应。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_lgbt" target="bbc-mirror">美国两名女同性恋控告檀香山警方胜诉</a>
 </h2>
 <p>美国的两名女同性恋起诉夏威夷檀香山警方骚扰和错误逮捕她们，檀香山的一个法庭判决赔偿她们8万美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160521_fa_cup_final" target="bbc-mirror">曼联击败水晶宫赢得英足总杯冠军</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方封锁现场</a>
-</h2>
-<p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_us_whitehouse_shooting" target="bbc-mirror">美国白宫外发生枪击 警方一度封锁现场</a>
 </h2>
 <p>美国警方说，白宫外面发生枪击事件。ABC新闻报道引述警方说，美国特勤局特工在白宫安全检查站附近开枪击中一名武装男子。</p>
 <p>
