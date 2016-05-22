@@ -45,7 +45,7 @@
 </h2>
 <p>美国国务院称，克里此行旨在推动缅甸进一步民主改革和经济改革，不过会谈后的记者会被问及敏感的“罗兴亚人”问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_indonesia_volcano" target="bbc-mirror">印尼锡纳朋火山喷发致7人死亡</a>
 </h2>
