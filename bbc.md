@@ -45,7 +45,7 @@
 </h2>
 <p>美国国务院称，克里此行旨在推动缅甸进一步民主改革和经济改革，不过会谈后的记者会被问及敏感的“罗兴亚人”问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_indonesia_volcano" target="bbc-mirror">印尼锡纳朋火山喷发致7人死亡</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>阳光动力二号历经16小时，1100公里的飞行，抵达美国中西部俄亥俄州，完成全球航行的第12站。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_china_economy_agriculture" target="bbc-mirror">去库存问题在前　中国放话不得损害农民利益</a>
 </h2>
