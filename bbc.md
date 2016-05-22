@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马启程前往越南访问，预计将寻求加强两国军事和经济上的联系，以应对中国在南海逐渐增加的影响力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_tajikistan_referendum" target="bbc-mirror">塔吉克斯坦举行公投欲禁止宗教背景政党运作</a>
 </h2>
