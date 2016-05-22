@@ -51,13 +51,13 @@
 </h2>
 <p>美国国防部此前称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">美国称炸死阿富汗塔利班首领曼苏尔</a>
 </h2>
 <p>美国国防部称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160522_uk_manchester_united_mourinho" target="bbc-mirror">曼联准备聘用穆里尼奥为新主教练</a>
 </h2>
