@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马星期日（5月22日）抵达河内，开始对越南为期三天的访问，成为越战结束之后第三位访问越南的在任美国总统。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_japan_pop_star_attack" target="bbc-mirror">日本流行乐歌星富田真由遭凶徒持刀攻击</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>动物保护人士指责智利圣地亚哥动物园工作人员射杀两头狮子，但是动物园方面坚持把人的生命放在首位的立场。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_austria_president_election" target="bbc-mirror">奥地利总统选举投票结束 极右翼政党胜算大</a>
 </h2>
