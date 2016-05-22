@@ -21,7 +21,7 @@
 </h2>
 <p>动物保护人士指责智利圣地亚哥动物园工作人员射杀两头狮子，但是动物园方面坚持把人的生命放在首位的立场。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_austria_president_election" target="bbc-mirror">奥地利总统选举投票结束 极右翼政党胜算大</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国国务院称，克里此行旨在推动缅甸进一步民主改革和经济改革，不过会谈后的记者会被问及敏感的“罗兴亚人”问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_indonesia_volcano" target="bbc-mirror">印尼锡纳朋火山喷发致7人死亡</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国新华社发文强调农村改革不得损害农民利益。媒体称有地方政府涉嫌为商品房去库存而强拆新建房屋。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_usa_obama_to_visit_vietnam" target="bbc-mirror">奥巴马即将到访越南寻求加强南海战略联系</a>
 </h2>
