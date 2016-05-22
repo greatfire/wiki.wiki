@@ -33,13 +33,19 @@
 </h2>
 <p>美国总统奥巴马启程前往越南访问，预计将寻求加强两国军事和经济上的联系，以应对中国在南海逐渐增加的影响力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_tajikistan_referendum" target="bbc-mirror">塔吉克斯坦举行公投欲禁止宗教背景政党运作</a>
 </h2>
 <p>以穆斯林为主的中亚国家塔吉克斯坦在周日举行公投，决议是否禁止有宗教背景的政党，这被视为是总统扩权的手段。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">阿富汗情报机构证实塔利班首领曼苏尔被杀</a>
+</h2>
+<p>美国国防部此前称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">美国称炸死阿富汗塔利班首领曼苏尔</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_taiwan_affair_office_communication" target="bbc-mirror">中国国台办：两岸沟通延续前提是“九二共识”</a>
 </h2>
 <p>台湾总统蔡英文就职后一天，中国国台办发言人表示，只有确认坚持“九二共识”的政治基础，国台办与陆委会的沟通机制才能得以延续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_police_reform" target="bbc-mirror">习近平要求中国公安部门“解决执法突出问题”</a>
-</h2>
-<p>中国公安改革方案出台三个月后，关于警察执法的争议案件集中爆发。中国领导人习近平在高层会议上要求“严格执法监督，解决执法突出问题”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
