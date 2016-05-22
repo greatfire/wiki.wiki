@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IsWu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马即将访越 共识和分歧并存</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国总统奥巴马下周一（5月23日）将拜访越南。虽然从历史的角度来说，两国关系复杂。但奥巴马还是希望能够加强和越南的合作关系。1975年结束的越南战争中，美国无法获胜的事实给它留下的是战争的噩梦。而对于越南来说，战争也给它留下了深深的伤疤，尤其是有毒落叶剂--橙剂带来的危害。如今，在河内掌握大权的仍然是共产党。尽管如此：越南在南中国海上的战略位置和这个传统农业国家突飞猛进的工业化发展进程都让美越这两个曾经的宿敌如今更愿意紧密合作。</p>
+<p>
+澳大利亚国防学院教授塞耶(Carl Thayer)表示："美国和越南的战略利益是平行的，都重点关注南中国海的安全与稳定，以及让态度强硬的中国有所收殓。"南中国海海域的紧张局势是奥巴马此次和越南执政党及政府高层会晤的重点话题。美国和越南都不接受中国对资源丰富的南中国海宣布拥有主权。越南直接牵涉其中：两年前，中国将一座钻井平台拖至越南海岸线附近。导致该国境内爆发了大规模针对中国工厂的暴力反华事件。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19275856/19025871" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19025871_401,00.jpg" alt="TPP Handelsabkommen" title="越南和美国都是TPP的签署国"></a>
+<p>越南和美国都是TPP的签署国</p>
+</div> <p>
+<b>解除武器禁运是重点</b></p>
+<p>
+而美国已经开始向越南提供军用物资。美国助理国务卿拉塞尔（Daniel Russel）表示："越南已经可以购买美国的物资，用于海防事务。"但越南想要的不止这些，在奥巴马访越之际，河内希望美国彻底终结对越南的武器禁运令。而华盛顿则以人权上的进步作为附加条件。人权观察组织要求奥巴马坚持呼吁越南释放异议人士，并举行自由选举。而对于越南来说，这些都是禁忌话题。目前，俄罗斯是越南遥遥领先的第一大军火提供方。</p>
+<p>
+而在贸易方面，美越两国的共识就更多了。这两个国家都很高兴看到《跨太平洋战略经济伙伴关系协议》（TPP）的签署。除了越南和美国之外，还有10国签署了这个促成世界上最大自由贸易区的协定，包括日本，但中国不在其中。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19275856/19152724" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19152724_401,00.jpg" alt=" Vietnam Parlament " title="越南国会（资料图片）"></a>
+<p>越南国会（资料图片）</p>
+</div> <p>
+<b>越南也有"橡皮图章议会"</b></p>
+<p>
+另外，就在奥巴马即将抵达河内前不久。越南本周日开始了五年一次的国会选举。包括美联社在内的西方媒体将越南的这一政治权力机构的性质称为"橡皮图章议会"。目前，越南国会和各级人民议会的代表人选大多由执政的共产党决定。</p>
+<p>
+投票将于本周日晚间，也就是奥巴马到访的数小时前结束。估计最终投票结果将在20天内公布。人权观察组织认为，对于越南执政党来说，公布投票结果几乎只是走过场。在选出500名国会议员的过程中，越南共产党牢牢地控制着选举，已经安排好了本党和非党派人士的议席安排。</p>
+<p>
+美联社报道称，奥巴马此次防越期间可能不会做出任何重要表态。但从他在任期内最后的时间里访问越南的安排就可以看出，越南对于美国及其重返亚洲策略的重要性。通常美国总统任期内最后一年的每一刻都会得到精心安排。奥巴马此时访越也凸现两国有决心挑战中国在地区内日益增加的独断主张。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“卷福”等众明星反对脱欧 劝英国莫成“局外人”</a>
 </h2>
 <p>
@@ -1119,232 +1162,6 @@ rechts
 本月初，围绕该议案，一些议员在会议上互扔瓶装水，并发生打斗冲突。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IrHK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾：新总统，新时代</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"一中原则"？"九二共识"？台湾新任总统对上一任国民党马英九政府的这种政治论述避而不谈。在选战期间，蔡英文就与所谓的"九二共识"保持距离。24年前，来自北京和台北的代表举行会谈，达成共识。不过双方之间对于"九二共识"的解读是存在差异的。北京政府始终强调"九二共识"就是"两岸同属一个中国"，但是，台湾方面所认知的"九二共识"却是"一个中国，各自表述"。</p>
-<p>
-蔡英文在发表
-<a href="http://dw.com/zh/520%E5%A6%82%E7%BA%A6%E8%80%8C%E8%87%B3-%E8%94%A1%E8%8B%B1%E6%96%87%E8%AE%B2%E8%AF%9D%E4%B8%8D%E6%8F%90%E4%B9%9D%E4%BA%8C%E5%85%B1%E8%AF%86/a-19269762">就职演说</a>时表示："1992年两岸两会秉持相互谅解、求存共异的政治思维，进行沟通协商，达成若干的共识认知与谅解，我尊重这个历史事实。……我们也将致力维持两岸关系的和平稳定；我们会更努力促成内部和解，强化民主机制，凝聚共识，形成一致对外的立场。"宣誓就职是按照中华民国宪法规定进行的。典礼中，蔡英文向国民党创始人、"国父"孙中山遗像三鞠躬，之后，她手抚1947年出台的中华民国宪法宣誓就职。这部宪法当时不仅为台湾撰写，其针对的地区也包括如今的中国。</p>
-<p>
-就职典礼后是以"台湾之光"为主题的文艺表演，展示台湾的民俗。台上还出现了装扮成台湾珍珠奶茶杯的吉祥物。这种饮品一度风靡全球，在德国也大热过一阵。传递的信息是"我们是骄傲的台湾人"。数百年来，许多族群迁移至此，创造了一个民主、多元文化和经济发达的社会。</p>
-<p>
-在大约半个小时的演说中，蔡英文也提及了团结精神，她此番讲话的重点并非是两岸关系，而是国内政策，她说："我们在2016年一起把国家带向新的方向。"她也道出了台湾现今面临的种种问题：经济的疲弱、环境污染、贫富差距、人口结构急速老化，看护体系却尚未健全。尤其应关注年轻人的未来。这一群体是在选战中力挺蔡英文的支持者。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19271046/19269668" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19269668_401,00.jpg" alt="Taiwan Tsai Ing-wen wird als Präsidentin vereidigt"></a>
-
-</div>
-<p>蔡英文曾多次强调团结起来迎接挑战的必要性。同为民进党籍的前台湾总统陈水扁2000年上任之时一度对国民党的合作态度充满期待，但最后却希望落空。不过，现在的民进党在议会中占居多数，不必担忧改革计划受阻。蔡英文宣誓就职的画面与其前任
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E6%94%BF%E5%BA%9C%E7%9A%84%E4%B8%B4%E5%8E%BB%E7%A7%8B%E6%B3%A2/a-19257506">马英九</a>任职典礼的画面看起来差别不大。马英九陪同他的继任进入总统府大厅。双方彬彬有礼，多次在镜头之前握手。不过，在用词方面蔡英文与前任大有不同。马英九常常强调，两岸同胞同属一个民族，这呼应了北京"血浓于水"的说法。</p>
-<p>
-但是蔡英文不同，她讲话中完全没有提到"中国"或者"大陆"，而是用了"对岸"。值得注意的是，她在讲到台湾的时候多次用了"这个国家"来形容--不过，她避免使用诸如"台湾是一个国家"的表述。</p>
-<p>
-尽管在联合国没有席位，台湾还是有22个邦交国家。蔡英文就职典礼上一名最重要的国宾应属巴拉圭总统。</p>
-<p>
-就职典礼场外，有疑似受到北京政府支持的统派团体举行示威。有人开着带有扩音喇叭的汽车，车身上书有"反对台湾独立"几个字。并没有人对此感到激愤，台湾人已经习惯了言论自由。</p>
-<p>
-这是尤为特别的一天，但也是民主台湾的一个寻常日子。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="台湾大选" data-id="18983760" data-date="20160116" data-datetime="201601161352">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983856_303,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="女总统出炉">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>女总统出炉</h2>
-<p>根据多家新闻通讯社报道，民进党总统候选人蔡英文赢得周六选举，得票率大幅领先位居第二的朱立伦。民进党在国会也获得过半席次。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983867_303,00.jpg" alt="Taiwan Taipeh Wahl" title="开始投票">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>开始投票</h2>
-<p>本周六早上，超过1.5万个投票站向约1870万选民开放，台湾大选开始投票。本次选举选出台湾下届总统以及新一届国会。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983861_303,00.jpg" alt="Taiwan Taipeh Wahl" title="耐心的选民">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>耐心的选民</h2>
-<p>在投票站前等待投票的选民。德新社指出，4年前台湾大选投票率为74%，外界估计本次选举投票率会在70%左右。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983777_303,00.jpg" alt="Taiwan Wahl Tsai Ing-wen" title="热门候选人">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>热门候选人</h2>
-<p>因为民调结果中支持率大幅领先竞争对手，民进党总统候选人蔡英文在投票之前就被看好。《南德意志报》评论道，如果蔡英文获胜，而国民党又在议会中失去多数席位，那么对民进党来说，这将是个完美的胜利。（图为蔡英文在投票站）</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983817_303,00.jpg" alt="Taiwan Taipeh Wahl" title="热情的支持者">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>热情的支持者</h2>
-<p>支持者纷纷送出留言给蔡英文打气。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983820_303,00.jpg" alt="Taiwan Taipeh Wahl" title="年轻人的支持">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>年轻人的支持</h2>
-<p>路透社上周报道指出，尤其是觉得台湾经济依赖大陆并对此产生不满情绪的年轻选民是民进党的支持者。两岸政策协会封关民调结果显示，民进党候选人蔡英文的支持率为45.2％，而年龄在20岁至34岁的被访者中，蔡英文的支持率为54％。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983693_303,00.jpg" alt="Taiwan Wahl - Eric Chu (" title="国民党候选人">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>国民党候选人</h2>
-<p>国民党候选人朱立伦周六也与妻子一起现身投票站。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983527_303,00.jpg" alt="Taiwan Republik China Flagge" title="周子瑜事件">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>周子瑜事件</h2>
-<p>大选前夕台湾艺人周子瑜成为网络热词，一度位居微博热搜排行第一。她因在韩国录节目时挥舞台湾国旗被认为有支持“台独”嫌疑。周子瑜随后发布了道歉视频。周六投票过后，三名总统候选人都对该事件发出表态，朱立伦对周子瑜所在的韩国经理人公司发出谴责。宋楚瑜称，如果他执政，不会容许这样的事情发生。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983821_303,00.jpg" alt="Taiwan Taipeh Wahl" title="媒体的焦点">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>媒体的焦点</h2>
-<p>这次大选受到全球各大媒体的关注。投票这一天，记者们早早就在国民党、民进党及亲民党竞选总部门前严阵以待，争抢有利地形。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18944294_303,00.jpg" alt="Taiwan Wahlkampf TV-Debatte" title="政权更迭">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>政权更迭</h2>
-<p>台湾将面临又一次政权更迭。尽管蔡英文已表示，上台后也不会对中国大陆采取挑衅政策，仍有担心认为，这位倾向于台湾独立的民进党候选人当选后两岸关系或发生恶化。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983694_303,00.jpg" alt="Taiwan Wahl" title="一路领先">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>一路领先</h2>
-<p>当地时间下午16点投票结束后即是开票环节。蔡英文得票一直遥遥领先。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18424107_303,00.jpg" alt="Taiwan Eric Chu" title="朱立伦辞职">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>台湾大选</h4>
-<h2>朱立伦辞职</h2>
-<p>国民党主席朱立伦周六发表讲话，表示竞选失败，他将辞去国民党主席一职。</p>
-<p class="author">
-作者: 文木
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
