@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马星期日（5月22日）抵达河内，开始对越南为期三天的访问，成为越战结束之后第三位访问越南的在任美国总统。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_japan_pop_star_attack" target="bbc-mirror">日本流行乐歌星富田真由遭凶徒持刀攻击</a>
 </h2>
