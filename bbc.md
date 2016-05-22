@@ -27,7 +27,7 @@
 </h2>
 <p>阳光动力二号历经16小时，1100公里的飞行，抵达美国中西部俄亥俄州，完成全球航行的第12站。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_usa_obama_to_visit_vietnam" target="bbc-mirror">奥巴马即将到访越南寻求加强南海战略联系</a>
 </h2>
