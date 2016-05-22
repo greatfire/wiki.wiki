@@ -57,7 +57,7 @@
 </h2>
 <p>据透露，中国投资集团试图收购美国百胜餐饮集团中国业务的谈判因双方分歧巨大而终结。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mexico_drug_lord" target="bbc-mirror">墨西哥同意将大毒枭“矮子”引渡美国</a>
 </h2>
