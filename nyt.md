@@ -86,7 +86,7 @@
 </h2>
 <p>在《纸牌屋》饰演第一夫人的她在要求把片酬提高到和凯文·斯佩西一样时说：“你们最好给我加薪，否则我要曝光。”她成功了，但好莱坞女演员薪酬不等的问题仍待解决。                David Giesbrecht/Netflix                凯文·斯佩西和罗宾·怀特是Netflix电视剧《纸牌屋》的联合主演。                女演员罗宾·怀特(Robin Wright)在要求把自己主演《纸牌屋》(House of Cards)的片酬提高到和联合主演凯文·斯佩西(Kevin Spacey)一样多时，她采取了一个会令自己饰演的克莱尔·安德伍德(Claire U...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160520/c20aquino/" target="nyt-mirror">菲律宾总统称美国有义务在南海采取军事行动</a>
 </h2>
