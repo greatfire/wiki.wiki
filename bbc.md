@@ -45,7 +45,7 @@
 </h2>
 <p>2014年在乌克兰东部地区被导弹击落的马航MH17航班罹难者家属将在欧洲人权法庭上对俄罗斯及其总统普京提出控告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_tw_china_richardbush" target="bbc-mirror">卜睿哲：蔡英文演说或许是两岸互信新起点</a>
 </h2>
