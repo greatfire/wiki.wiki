@@ -21,13 +21,19 @@
 </h2>
 <p>锡纳朋火山喷出的火山灰及烟尘升至3000米高空，火山灰冲向山脚的村庄。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160522_solar_impulse_ohio" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达俄亥俄州</a>
 </h2>
 <p>阳光动力二号历经16小时，1100公里的飞行，抵达美国中西部俄亥俄州，完成全球航行的第12站。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_china_economy_agriculture" target="bbc-mirror">去库存问题在前　中国放话不得损害农民利益</a>
+</h2>
+<p>中国新华社发文强调农村改革不得损害农民利益。媒体称有地方政府涉嫌为商品房去库存而强拆新建房屋。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_usa_obama_to_visit_vietnam" target="bbc-mirror">奥巴马即将到访越南寻求加强南海战略联系</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>据BBC了解，曼联俱乐部已准备好聘用前切尔西主帅若泽·穆里尼奥接替范加尔执教球队，但两人至目前为止均拒绝正面回应。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_lgbt" target="bbc-mirror">美国两名女同性恋控告檀香山警方胜诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_house_price_warning_brexit" target="bbc-mirror">脱欧“将导致伦敦房价狂跌二成”</a>
 </h2>
 <p>英国财相奥斯本警告说，如果公投选择脱离欧盟则伦敦房产价格将大跌……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160521_china_taiwan_affair_office_communication" target="bbc-mirror">中国国台办：两岸沟通延续前提是“九二共识”</a>
-</h2>
-<p>台湾总统蔡英文就职后一天，中国国台办发言人表示，只有确认坚持“九二共识”的政治基础，国台办与陆委会的沟通机制才能得以延续。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
