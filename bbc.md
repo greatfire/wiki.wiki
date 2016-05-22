@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">美国称炸死阿富汗塔利班首领曼苏尔</a>
+</h2>
+<p>美国国防部称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_lgbt" target="bbc-mirror">美国两名女同性恋控告檀香山警方胜诉</a>
 </h2>
 <p>美国的两名女同性恋起诉夏威夷檀香山警方骚扰和错误逮捕她们，檀香山的一个法庭判决赔偿她们8万美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160521_fa_cup_final" target="bbc-mirror">曼联击败水晶宫赢得英足总杯冠军</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_harvard_50_center_research" target="bbc-mirror">美国研究：中国社交网充斥“五毛党”评论</a>
 </h2>
 <p>哈佛大学一项研究认为，中国社交媒体充斥了所谓“五毛”的评论，当局试图以此影响公共舆论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160520_nato_gathering_military" target="bbc-mirror">英国：北约或在东欧部署3500人部队</a>
-</h2>
-<p>英国外相哈蒙德表示，北约有可能在东欧地区部署多达3500人的部队，但是强调此举并非是对俄罗斯采取进逼态势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
