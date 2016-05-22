@@ -108,13 +108,13 @@
 </h2>
 <p>SPAM //@郭贺军Andy:人，生而平等，无国界。党国自信、自信、自信。//@李国斌律师: 美帝在中国必须适应中国国情，休想有获得超过中国人所拥有的言论自由的范围，否则一样灭口！天朝威武，直逼大清。[威武][威武][威武]<br><br>RE: 捡图@海口逗逗<br><img src="http://ww4.sinaimg.cn/large/6a246be6gw1f43ad28kh7j20ez0qo419.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3977718804763797" target="freeweibo-mirror">SPAM [伤心]//@梧桐树影影婆娑: //@长沙罗刚: …</a>
 </h2>
 <p>SPAM [伤心]//@梧桐树影影婆娑: //@长沙罗刚: 他在北京奋斗扎根，肯定够坚强。可是，两周来，为孩子上小学四处奔波，竟然被逼自焚。父爱的绝望，坚冰的冷漠。人心世道，同情心何在？<br><br>RE: 昌平非京籍家长自焚案的报道。苍天有眼，有些人必有报应。<br><img src="http://ww4.sinaimg.cn/large/6200b57bjw1f43d15o7gtj20qo2frb29.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3977718620475360" target="freeweibo-mirror">//@萧含://@邵明波:转给@微言教育  请问袁部长，这个…</a>
 </h2>
