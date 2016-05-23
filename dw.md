@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Issb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">郭飞雄绝食抗议第二周</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A3%B0%E6%8F%B4%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB%E6%B4%BB%E5%8A%A8%E4%BA%BA%E5%A3%AB%E8%A2%AB%E5%88%A4%E6%9C%89%E6%9C%9F%E5%BE%92%E5%88%91/a-18879139" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">声援《南方周末》活动人士被判有期徒刑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2013年在“新年献辞”事件中组织活动，声援《南方周末》的几位活动人士如今被中国司法部门判处多年有期徒刑。据律师透露，维权人士郭飞雄被法庭在最后一刻额外附加一条罪名，判以重刑。 (27.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%8D%97%E6%96%B9%E8%A1%97%E5%A4%B4%E7%9A%84%E5%BD%BB%E5%BA%95%E5%8F%8D%E5%AF%B9/a-18880314" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：南方街头的彻底反对</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>人权活动人士郭飞雄、刘远东和孙德胜被判刑。时评人长平认为，南方街头运动是中国大陆少有的彻底的政治反对运动。 (27.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E5%91%A8%E5%8F%91%E6%9B%B4%E6%AD%A3%E5%A3%B0%E6%98%8E%E8%B0%81%E5%8A%A8%E4%BA%86%E6%96%B0%E5%B9%B4%E7%8C%AE%E8%AF%8D/a-16532497" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南周发更正声明，谁动了新年献词？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《南方周末》最新一期刊出“编辑部”的更正声明，对“南周事件”导火索“新年献词”中的几处技术性错误予以更正。对此网友并不买账，追问南周到底是谁动了新年献词？ (18.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB%E8%AE%B0%E8%80%85%E7%BD%A2%E5%B7%A5%E6%8A%97%E8%AE%AE/a-16502087" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《南方周末》记者罢工抗议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“南周事件”再升级，《南方周末》新浪官方微博发表明，称封面特刊导言为报社负责人草拟，疑为广东省委宣传部长庹震背书。多位记者为表示抗议而罢工。 (06.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）据英国《卫报》报道，中国民主人士郭飞雄（真名为杨茂东）的姐姐表示，郭飞雄已进入第二周绝食抗议。49岁的郭飞雄因参与抗议对《南方周末》的审查于2015年11月被判处六年监禁。</p>
+<p>
+据报道，郭飞雄的亲友表示，他的健康近来数月急剧恶化，狱方拒绝给予他相应的检查和治疗。郭飞雄自5月9日起开始绝食抗议。他的姐姐杨茂平向《卫报》表示，其弟身体状况日渐衰弱，令人心痛。</p>
+<p>
+据报道，郭飞雄的妻子张青也决定长期绝食呼吁。张青同时向中国领导人致公开信，呼吁立即为郭飞雄提供有效治疗，无罪释放郭飞雄。她表示，郭飞雄"近一年来断续便血或稀水样血便，到监狱后，间断咽部和口腔出血，四月十九日大出血，行走不稳"。她写道，郭飞雄"正面对身体疾病和新的迫害的双重摧残，生命危在旦夕"。公开信中称，郭飞雄的绝食要求是：要求习近平主席启动政治体制改革、要求政府在全国的监狱取消电刑、要求政府改善所有监狱里政治犯待遇、要求政府批准《公民权利和政治权利国际公约》。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Isq7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：塔利班头领之死只会让局势恶化</a>
 </h2>
 <p>
@@ -134,7 +190,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：解除对越南的武器禁运 并非因为中国</a>
 </h2>
@@ -873,42 +929,6 @@ G7财长峰会也讨论了非财务风险的增长，比如难民危机、恐怖
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsCf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文时代正式展开</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）从今年1月蔡英文当选总统后，"92共识"一直是个难解的考题。2011年的蔡英文曾表示，92共识不存在，专家分析这是隔年蔡英文输掉大选的主要原因。2015年再次参选的蔡英文则说，92共识是一个选项，但不是唯一选项。而当总统第一天的蔡英文，非常技巧的只提尊重92会谈求同存异的历史事实，却不提92共识。<br><br><br>
-尊重是否等于承认，先前不断针对92共识放话的大陆国台办认为，蔡英文没有明确的承认92共识和认同其核心意涵，没有提出确保两岸关系和平稳定发展的具体办法，这是一份没有完成的答卷。<br><br>
-不过，这段时间民进党的发言系统其实相当自制，始终抓紧"维持现状"，也一再重申有沟通、不挑衅、没意外等原则。对岸尽管不满意蔡英文的演说内容，却也找不到升高冲突的话柄。<br><br><b>没说</b><b>92</b><b>共识却形同承认</b><br><br>
-一向与大陆友好，曾被视为泛蓝阵营，如今却与国民党渐行渐远的在野党亲民党，对蔡英文的演说表示肯定与祝福。亲民党指出，蔡总统的发言引用了2005年胡宋（胡锦涛、宋楚瑜）公报的说法，站紧中华民国宪法立场，说明对过去两岸协议的尊重，形同没有用92共识四个字却承认了92共识。<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19274601/18834105" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18834105_404,00.jpg" alt="Taiwan Singapur Pressekonferenz Ma Ying-jeou " title="另有媒体评析，蔡英文就职演说的两岸论述其实跟马英久过去的主张差不多"></a>
-<p>另有媒体评析，蔡英文就职演说的两岸论述其实跟马英久过去的主张差不多</p>
-</div>
-<p>执政的民进党立委更大赞，这是面面具到的成功演说，用高度的智慧创造出空间。民进党立委邱志伟说，蔡英文有关两岸的陈述，与她选前所强调的维持现状、尊重历史事实一致。对于部分独派可能不满，邱志伟认为，蔡英文是全民总统，不能只考虑少数，而要关注大多数人的感受。<br><br><b>巧思智慧或是巧言迂回</b><br><br>
-不生意外的演说内容从正面看是巧思智慧，从另一面看可能就是巧言迂回。沦为在野党的国民党主席洪秀柱指出，蔡英文虽然在讲词中运用各种修辞，但就是未承认92共识这个两岸关系发展的政治基础，这点国民党要表示遗憾。<br><br>
-另有媒体评析，蔡英文就职演说的两岸论述其实跟马英久过去的主张差不多。卸任后第一天，维持晨跑习惯的前总统马英九被问及时笑答，你也有这种感觉啊。<br><br><br><b>时代造就蔡英文</b><br><br></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19274601/19231719" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19231719_404,00.jpg" alt="Deutschland Angela Merkel besucht französisches Gymnasium in Berlin" title="蔡英文认为自己比较像德国总理默克尔"></a>
-<p>蔡英文认为自己比较像德国总理默克尔</p>
-</div>
-<p>事实上，庶民的解读相去不远，蔡英文虽未直接承认92共识，但承认九二会谈的历史事实，让最敏感的台湾股票市场感受善意，虽仅小涨，却打破每逢520总统就职股市就下跌的魔咒。根据统计，过去5次，520就职当天台股都是以下跌作收，其中以1996年跌幅最凶， 2004年跌幅最少。<br><br>
-蔡英文是台湾首位女总统，有人认为她是女版的马英九，也有人将她比做南韩总统朴槿惠，蔡英文认为自己比较像德国总理
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8F%B0%E6%B9%BE%E4%B9%9F%E5%87%BA%E4%BA%86%E4%B8%AA%E9%BB%98%E5%85%8B%E5%B0%94/a-18984480">默克尔</a>。学者认为，三人都有相似之处，蔡英文和默克尔的从政经历很像，而蔡英文上任之初面对的环境和朴槿惠很像，夹在美中之间。时代造就了蔡英文，端看蔡英文是否也能创造时代。<br></p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

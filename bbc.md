@@ -27,13 +27,13 @@
 </h2>
 <p>《金融时报》周一（5月23日）刊登社评，论及美国与越南关系热络，尽释前嫌之际，却有煽动新冲突的危险。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160523_fooc_learn_korean" target="bbc-mirror">记者来鸿：韩国语真比其他语言好学？</a>
 </h2>
 <p>韩国女作家获布克奖，奖金与英文翻译对半分，应该吗？人言，智者几小时即可认识韩国字，蠢人10天也能学会。真的吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_sunflower_movement_withdrawal" target="bbc-mirror">台湾行政院撤销对126名“太阳花运动”示威者提告</a>
 </h2>
