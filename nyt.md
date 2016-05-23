@@ -32,13 +32,13 @@
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">阿富汗称塔利班头目曼苏尔死于美军无人机袭击</a>
 </h2>
 <p>美军并未确认曼苏尔死亡，但国务卿克里公开谈论此次袭击时，对他一再使用过去时；塔利班官员否认曼苏尔当时身处袭击发生地，并表示将说服后者发布音频，证明他还活着。                Abdul Malik/Associated Press                位于巴基斯坦俾路支省与阿富汗接壤地区的车辆残骸。据称阿富汗塔利班头目阿赫塔尔·穆罕默德·曼苏尔上周六乘坐的就是这辆车。                                    Afghan Taliban                    一张据称是阿富汗塔利班头目阿赫塔尔·穆罕默德·曼苏尔的手机拍摄照片...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160523/c23chinacross/" target="nyt-mirror">浙江两年拆上千十字架，中国或进一步限制基督教</a>
 </h2>
