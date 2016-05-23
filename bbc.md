@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
+</h2>
+<p>北京阵雨后出现了难得一见的双彩虹，在社交媒体上引起热烈反应。网友纷纷拍照上传，一片赞美声中也有调侃。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_jose_cannes" target="bbc-mirror">菲律宾“贩毒母亲”电影赢得戛纳大奖的背后</a>
 </h2>
 <p>菲律宾女演员贾克琳·乔斯获奖的新片与菲律宾新总统对待贩毒的严厉承诺有什么关系？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国总统奥巴马访问越南首日宣布解除对越南的武器禁运，中国表示希望越南和美国关系发展有利于地区和平稳定。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_cks_memorial" target="bbc-mirror">台湾新政府称目前无计划拆除中正纪念堂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_obama_vietnam_visit" target="bbc-mirror">美国总统奥巴马抵达河内开始访问越南</a>
 </h2>
 <p>美国总统奥巴马星期日（5月22日）抵达河内，开始对越南为期三天的访问，成为越战结束之后第三位访问越南的在任美国总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_japan_pop_star_attack" target="bbc-mirror">日本流行乐歌星富田真由遭凶徒持刀攻击</a>
-</h2>
-<p>据当地媒体报道，27岁的岩埼友宏声称自己行凶的理由是因为对富田真由退回他所送她的礼物而感到愤怒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
