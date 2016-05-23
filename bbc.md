@@ -27,7 +27,7 @@
 </h2>
 <p>最近，英国首相卡梅伦的夫人萨曼莎说自己想买一辆汽车，于是卡梅伦就跑到当地的一家车行买了辆廉价二手车，让车行老板大感意外。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_london_underground_night_service" target="bbc-mirror">伦敦部分地铁线将实行周末24小时运营</a>
 </h2>
