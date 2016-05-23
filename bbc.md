@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
+</h2>
+<p>第69届法国戛纳电影节周日晚间举行颁奖仪式，79岁的英国导演肯·洛奇以《我是布莱克》获得最佳影片金棕榈奖，本次没有华语片入围，巩俐、李冰冰等影星仍共赴盛会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_thailand_school_dormitory_fire" target="bbc-mirror">泰国北部校园宿舍大火17名女学生死亡</a>
 </h2>
 <p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
@@ -130,12 +136,6 @@
 <p>英国朴茨茅斯警方拘留了藏在一辆载重大卡车里的28名嫌疑非法移民。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mh17_victim_families_sue_putin" target="bbc-mirror">马航MH17罹难者家属控告俄罗斯和普京</a>
-</h2>
-<p>2014年在乌克兰东部地区被导弹击落的马航MH17航班罹难者家属将在欧洲人权法庭上对俄罗斯及其总统普京提出控告。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
