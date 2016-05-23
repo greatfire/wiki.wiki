@@ -17,6 +17,22 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1It42?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“瓦尔特”离世 享年83岁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据当地媒体周一报道，塞尔维亚著名演员韦利米尔·巴塔·日沃伊诺维奇逝世，享年83岁。巴塔·日沃伊诺维奇以在七十年代一系列二战题材影片中扮演硬汉角色而在前南斯拉夫闻名，值得一提的是，他在中国也获得极高的知名度。</p>
+<p>
+作为一名特色鲜明的演员，日沃伊诺维奇从1955年起，总共在350部影片和电视片中扮演角色。无论是在戏剧，还是在影视片中，日沃伊诺维奇的演技都得到广泛认可。在一系列反映南斯拉夫共产党游击队抗击德国侵略者题材大预算影片中，日沃伊诺维奇扮演的角色为他带来了极高的声誉。1972年拍摄的影片《瓦尔特保卫萨拉热窝》使他在中国一举成名，直到今天，仍有很多人对这部影片耳熟能详。</p>
+<p>
+在其整个影视生涯中，他也曾多次出演喜剧角色。晚年他也扮演过一些性格角色，比如一名前南斯拉夫军官对国家解体的失落。2012年，他在拍摄《冰》期间，不幸罹患中风，并在同年宣布退休。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1It3H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟说话不算数  中欧或爆发贸易战？</a>
 </h2>
 <p>
@@ -55,7 +71,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"2047艺术品"突遭港局"腰斩"</a>
 </h2>
@@ -194,7 +210,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Isq7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：塔利班头领之死只会让局势恶化</a>
 </h2>
@@ -409,7 +425,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马开始对越南的访问</a>
 </h2>
@@ -723,55 +739,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互“挑衅”与“秀肌肉”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）五角大楼在本周指责中方战机，拦截美国巡逻侦察机。北京则要求华盛顿，停止在争议地区实施侦察活动。对此，《柏林报》在周五（5月20日）发文称，"这是典型针对势力范围的冲突"。</p>
-<p>
-"在菲律宾拥有军事基地而且扮演着自由贸易维护者角色的华盛顿，将中国的土地占领看作是对该地区稳定的威胁。不久前，传出中国也想要在菲律宾附近的岛礁修建军事基地的消息，这在美国引发忧虑。按照美方的解读，如果（中国）在那里部署导弹，将会给群岛以及那里驻扎的美军带来威胁。"</p>
-<p>
-"因此，几个月以来，美国战舰、战机加强了在该海域的巡逻，同时故意靠近这些（中方建造的）人工岛屿。这反过来又被北京看作是挑衅。"</p>
-<p>
-文章表示，在过去的数月，美军越来越无法忍受中方"秀肌肉"的行为。"然而，白宫表现地却愈加节制、谨慎。在执政的最后几个月，奥巴马将会尽力避免该地区军事紧张升级。毕竟，这可能给他外交政策的核心项目--也就是美国将外交重点更多放在太平洋地区--带来威胁。"</p>
-<p>
-文章在最后写道，奥巴马因此会更多致力于外交手段，将在下周访日期间敦促七大工业国（G7）批评中国的做法，呼吁为这场势力范围之争找到一个和平解决方案。"而对此，北京显然不会太受影响。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E9%A6%96%E6%AC%A1%E8%AE%BF%E8%B6%8A-%E7%BB%95%E4%B8%8D%E5%BC%80%E4%B8%AD%E5%9B%BD%E5%9B%A0%E7%B4%A0/a-19270271" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马首次访越 绕不开中国因素</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马将于周日开始访问越南，全面解除武器禁运将是议题之一。对华盛顿来说，越南是在南中国海地区制衡中国的重要潜在伙伴。而金兰湾的使用权也是华盛顿难以抗拒的一个价码。 (20.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%96%B9%E5%90%A6%E8%AE%A4%E4%B8%8D%E5%AE%89%E5%85%A8%E6%8B%A6%E6%88%AA-%E7%A7%B0%E7%AC%A6%E5%90%88%E6%A0%87%E5%87%86/a-19267227" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方否认“不安全”拦截 称“符合标准”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>五角大楼称，两架中国战机以"不安全方式"在南中国海上空近距拦截一架美国侦察机。中国外交部发言人对此做出回应。 (19.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-《法兰克福汇报》同样在周五关注了中、美在南海的冲突。文章写道，"中国不仅对这片海域的大片地区提出一些声称是源于历史的主权要求，同时也试图通过填海造岛而创造既成事实。这另一方面也有法律影响。原因是主权国家可以将其所属的'真正'岛屿附近海域定为其专属经济区。不过，这种（中方对人工岛的）所属关系目前是有争议的。"</p>
-<p>
-文章随后写道，中国对于其法律立场（"一切都是我们的"）并不自信，单从北京不肯参加和承认海牙国际法庭针对南海问题的仲裁就可以看出来。"而当北京提到谈判时，其指的是谈判桌上的每一位都应接受中方的立场。"</p>
-<p>
-<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互的“挑衅”与“秀肌肉”</a>
 </h2>
 <p>
 <p>
