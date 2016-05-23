@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_eu_osborne_warning" target="bbc-mirror">英国财相：脱欧将导致经济衰退增幅大减</a>
+</h2>
+<p>距离英国就是否脱离欧盟举行全民公投一个月之际，财相奥斯本发布财政部最新分析称脱欧将导致衰退、通胀；脱欧派称之片面偏颇，只说弊不说利。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160523_press_review_us_vietnam" target="bbc-mirror">英媒：美越前嫌尽释 “旨在遏制中国”</a>
 </h2>
 <p>《金融时报》周一（5月23日）刊登社评，论及美国与越南关系热络，尽释前嫌之际，却有煽动新冲突的危险。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾民进党籍总统蔡英文新内阁上任，行政院长林全签署的第二份公文，是撤回对“太阳花运动”人士的刑事告诉。国民党表示此举“不尊重法治”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_us_vietnam_arms_ban_lifted" target="bbc-mirror">奥巴马访越：宣布解除对越南武器禁运</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_chile_zoo_suicide" target="bbc-mirror">男子跳进动物园狮子笼自杀遭到狮子撕咬</a>
 </h2>
 <p>动物保护人士指责智利圣地亚哥动物园工作人员射杀两头狮子，但是动物园方面坚持把人的生命放在首位的立场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_austria_president_election" target="bbc-mirror">奥地利总统选举投票结束 极右翼政党胜算大</a>
-</h2>
-<p>此次奥地利总统将从极右翼自由党候选人诺贝特·霍弗和左翼绿党候选人亚历山大·范德贝览中产生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
