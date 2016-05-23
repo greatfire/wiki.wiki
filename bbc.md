@@ -21,7 +21,7 @@
 </h2>
 <p>世界卫生组织总干事陈冯富珍在日内瓦召开的世界卫生大会上说，在控制传播疾病昆虫的工作方面，有关方面在1970年代犯下了错误。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_safrica_china_fishing_boats" target="bbc-mirror">南非扣押3艘中国渔船 涉嫌非法捕鱼</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾民进党籍总统蔡英文新内阁上任，行政院长林全签署的第二份公文，是撤回对“太阳花运动”人士的刑事告诉。国民党表示此举“不尊重法治”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_us_vietnam_arms_ban_lifted" target="bbc-mirror">奥巴马访越：宣布解除对越南武器禁运</a>
 </h2>
