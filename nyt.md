@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">奥巴马确认美军无人机击毙塔利班头目曼苏尔</a>
+</h2>
+<p>奥巴马在河内发表声明，称曼苏尔的死亡是一个“重要的里程碑”。塔利班官员此前否认曼苏尔当时身处袭击发生地，并表示将说服后者发布音频，证明他还活着。                Abdul Malik/Associated Press                位于巴基斯坦俾路支省与阿富汗接壤地区的车辆残骸。据称阿富汗塔利班头目阿赫塔尔·穆罕默德·曼苏尔上周六乘坐的就是这辆车。                                    Afghan Taliban                    一张据称是阿富汗塔利班头目阿赫塔尔·穆罕默德·曼苏尔的手机拍摄照片。     ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160523/c23vietnam/" target="nyt-mirror">美国将全面取消对越南武器禁运</a>
 </h2>
 <p>奥巴马在河内宣布，美国将全面解除对越南武器禁运，该禁令已执行50年。这一决定权衡了越南的人权记录和自卫需求，越南面临来自中国日益增加的威胁。                Doug Mills/The New York Times                周一，奥巴马总统和越南国家主席陈大光在越南首都河内的河内主席府。                河内——奥巴马总统周一在河内新闻发布会上说，美国已经同意彻底终止对越南的致命武器禁运。“美国将全面取消已对越南执行50年的军事设备贸易禁令，”奥巴马说。越南一直要求取消禁运。这个决定权衡了越南的人权记录和该国面对邻国中国日益增加的威胁的自卫需...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/c20chinahong/" target="nyt-mirror">张德江谴责给予香港更大自主权的吁求</a>
 </h2>
 <p>张德江在结束为期三天的访港行程之前，发表了措辞强硬的讲话，指出如果抛弃了一国两制和基本法，香港必烂无疑，“说什么自决、什么港独，根本成不了事。”                By ALAN WONG                亲民主活动人士黄之锋试图拦截从北京来访的官员张德江的车队，引起警方注意。                                    Aaron Tam/Agence France-Presse — Getty Images                    一名中国大陆的支持者周三在香港展示亲北京的标语。                       ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160520/c20vietnam/" target="nyt-mirror">越南欲向美国开放港口，制衡中国</a>
-</h2>
-<p>中越两国一直对南海主权存在争议，越南希望通过美国解除禁运，并向其开放金兰湾口岸来抵御来自中国日益严重的威胁。但越南人权问题成为解除禁运面临的最大障碍。                Kham/Reuters                去年9月，越南国庆70周年的阅兵游行。美国总统奥巴马将于周日访问越南。                                    DigitalGlobe, via Getty Images                    2013年拍摄的金兰湾海军基地卫星图片。                    越南金兰湾——越南战争的幽灵终于在金兰湾...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
