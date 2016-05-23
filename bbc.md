@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160523_cr_usa_election" target="bbc-mirror">点评中国：美国大选中的中国“结”</a>
+</h2>
+<p>如果最大的可能是下一任美国总统更不好打交道，那么中国最好的策略就是在她/他上台之前最大程度地改善自己的谈判地位。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_northkorea_funeral_kang" target="bbc-mirror">朝鲜为对美外交核心人物姜锡柱举行国葬</a>
 </h2>
 <p>朝鲜为该国副总理的姜锡柱举行了国葬，最高领导人金正恩以署名花圈致祭，但是据称金正恩本人没有出席葬礼。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_usa_obama_to_visit_vietnam" target="bbc-mirror">奥巴马即将到访越南寻求加强南海战略联系</a>
 </h2>
 <p>美国总统奥巴马启程前往越南访问，预计将寻求加强两国军事和经济上的联系，以应对中国在南海逐渐增加的影响力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_tajikistan_referendum" target="bbc-mirror">塔吉克斯坦举行公投欲禁止宗教背景政党运作</a>
-</h2>
-<p>以穆斯林为主的中亚国家塔吉克斯坦在周日举行公投，决议是否禁止有宗教背景的政党，这被视为是总统扩权的手段。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
