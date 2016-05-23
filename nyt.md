@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160523/c23diplo/" target="nyt-mirror">克里会见昂山素季，聚焦缅甸民主化转型</a>
+</h2>
+<p>双方讨论集中在缅甸穆斯林少数群体的待遇问题，及缅甸军方是否曾有过研制核武器的计划。缅甸的民主化进程取得显著进展，此次会晤也被认为奥巴马政府外交实验的里程碑。                Pool photo by Nyein Chan Naing                周日，昂山素季和美国国务卿约翰·克里在缅甸内比都的新闻发布会上。                缅甸内比都——半个世纪来，文官政府首次在缅甸掌握了重大权力，在他们上任不到两个月后，美国国务卿约翰·克里(John Kerry)上周日举行了一个看似例行的外交会议，但对方的对等官员却是最意想不到的人物：昂山素季(Aung S...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160523/c23heng/" target="nyt-mirror">美国重返越南（漫画）</a>
 </h2>
 <p>作为“转向亚洲”战略的一部分，美国总统奥巴马对越南展开为期三天的国事访问。越战40年后，美越双方试图重新建立国防和经济联系。                                                越战40多年后，奥巴马正致力于同这个国家的社会主义执政者加强国防和经济方面的联系。越南战争曾在美国国内引起争议。相关文章:纽约时报中文网 国际纵览...</p>
@@ -50,7 +56,7 @@
 </h2>
 <p>过去两年间，当局拆除了浙江1200到1700座教堂的十字架。习近平最新的宗教政策强调宗教“中国化”，为消除对党的威胁，中共或进步一限制基督教等。                Mark Schiefelbein/Associated Press                去年，浙江台头镇一座新教教堂的十字架被政府工作人员拆下。                                    Sim Chi Yin for The New York Times                    2014年，温州一座官方认可的教堂举办的周日礼拜。中国目前有约6000万基督教徒。   ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160522/c22beijingriots-1976/" target="nyt-mirror">西方记者目击四·五天安门事件</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160520/t20nokia/" target="nyt-mirror">富士康接盘，诺基亚能否东山再起</a>
 </h2>
 <p>台湾科技巨头富士康和芬兰公司HMD Global宣布，将以3.5亿美元购买微软的功能手机分部，诺基亚品牌手机有望回归。新的诺基亚手机将改头换面，采用安卓系统。                Sean Gallup/Getty Images                去年，使用Windows系统的诺基亚Lumia手机在德国销售。目前出现了重振诺基亚手机和平板电脑的最新尝试。近20年前，诺基亚是全球最大的智能手机生产商，市值达到近2500亿美元的巅峰。                你会买诺基亚手机吗？这是台湾科技企业巨头富士康和芬兰公司HMD Global希望回答的问题。周三，这两家公司联手...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/c20taiwan/" target="nyt-mirror">蔡英文和中国大陆会有“蜜月期”吗？</a>
-</h2>
-<p>蔡英文就职后，如何处理与中国大陆的关系受到密切关注。遣送台湾公民、在台湾海峡举行军演等举动表明，中国将向蔡领导的新一届政府施加更大压力。                Pool photo by Taipei Photojournalists Association                周五，在中华民国总统府，台湾总统蔡英文在主持新内阁的宣誓仪式。                                    Isaac Lawrence/Agence France-Presse — Getty Images                    亲民主支持者在就职仪式会场之...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
