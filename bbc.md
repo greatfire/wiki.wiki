@@ -87,7 +87,7 @@
 </h2>
 <p>新上任的台湾文化部长郑丽君在首次立法院接受质询的时候表示，目前并没有计划拆除在台北市的中正纪念堂。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_shanghai_zhonghuan" target="bbc-mirror">上海中环线被卡车压坏 网友热议</a>
 </h2>
