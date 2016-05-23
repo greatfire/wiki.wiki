@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_china_beer_archaeology" target="bbc-mirror">美国学者：考古证明中国五千年前酿啤酒</a>
+</h2>
+<p>最新研究报告说，米家崖遗址提供了中国啤酒制造的最早证据，表明人们在那个时代已经掌握了“先进的啤酒酿造技术”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_cameron_wife_car" target="bbc-mirror">英首相为夫人买廉价二手车 车行老板感意外</a>
 </h2>
 <p>最近，英国首相卡梅伦的夫人萨曼莎说自己想买一辆汽车，于是卡梅伦就跑到当地的一家车行买了辆廉价二手车，让车行老板大感意外。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>伦敦新任市长萨迪克·汗宣布，从8月19日起，首都的两条地铁线将开始提供周五与周六全天24小时服务，借此带动伦敦夜间经济。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_toy_lego_violence" target="bbc-mirror">研究：玩具业“军备竞赛”令乐高变暴力</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160523_fooc_learn_korean" target="bbc-mirror">记者来鸿：韩国语真比其他语言好学？</a>
 </h2>
 <p>韩国女作家获布克奖，奖金与英文翻译对半分，应该吗？人言，智者几小时即可认识韩国字，蠢人10天也能学会。真的吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_sunflower_movement_withdrawal" target="bbc-mirror">台湾行政院撤销对126名“太阳花运动”示威者提告</a>
-</h2>
-<p>台湾民进党籍总统蔡英文新内阁上任，行政院长林全签署的第二份公文，是撤回对“太阳花运动”人士的刑事告诉。国民党表示此举“不尊重法治”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
