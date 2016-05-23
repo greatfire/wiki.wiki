@@ -87,7 +87,7 @@
 </h2>
 <p>中国开发商王健林在官方媒体节目上首次评论收购马德里西班牙大厦事件，对当地民间与政界阻力提出批评。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_humanitarian_summit_istanbul" target="bbc-mirror">伊斯坦布尔将召开联合国世界人道主义峰会</a>
 </h2>
