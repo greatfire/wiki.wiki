@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马周一（23日）在访越第一天宣布解除对越南的武器禁运。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
 </h2>
