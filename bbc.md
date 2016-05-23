@@ -75,7 +75,7 @@
 </h2>
 <p>距离英国就是否脱离欧盟举行全民公投一个月之际，财相奥斯本发布财政部最新分析称脱欧将导致衰退、通胀；脱欧派称之片面偏颇，只说弊不说利。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160523_press_review_us_vietnam" target="bbc-mirror">英媒：美越前嫌尽释 “旨在遏制中国”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国总统奥巴马周一（23日）在访越第一天宣布解除对越南的武器禁运。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
 </h2>
