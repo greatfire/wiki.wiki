@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Isy7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚两沿海城市连环爆炸 逾百人丧生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）位于地中海沿岸的贾伯莱（Jableh）和塔尔图斯（Tartus）迄今为止在叙利亚内战中基本没有受到战火的侵袭。周一，这两座处于政府控制下的城市发生一系列自杀式爆炸袭击，造成大量人员伤亡。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E8%81%94%E7%BB%9C%E5%B0%8F%E7%BB%84%E5%95%86%E8%AE%A8%E5%81%9C%E7%81%AB%E9%97%AE%E9%A2%98/a-19263126" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚联络小组商讨停火问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本来叙利亚内战应该处于停火状态，如今停火只停留在了纸面上。然而，国际社会并没有放弃努力，继续对冲突进行调解。 (17.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E5%9D%A1%E5%9C%B0%E5%8C%BA%E7%BB%B4%E6%8C%81%E5%81%9C%E7%81%AB/a-19242072" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒坡地区维持停火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六凌晨，叙利亚北部阿勒坡地区的停火状态从原定的两天进一步延长到五天。交战各方都基本遵守了停火约定。随着战事的暂时平静，一些平民开始陆续返回阿勒坡，当地的学校也在关闭两周后复课。 (07.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E5%8B%92%E9%A2%87%E5%9F%BA%E6%9C%AC%E5%81%9C%E7%81%AB-%E9%9A%BE%E6%B0%91%E8%90%A5%E9%81%AD%E7%A9%BA%E8%A2%AD/a-19239003" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿勒颇基本停火 难民营遭空袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>饱受内战蹂躏的叙利亚本来出现一线和平曙光：停火协议已扩大到战斗激烈的北部城市阿勒颇。但本周四，离阿勒颇不远处的一所难民营却遭到空袭，造成严重伤亡。联合国已下令立即对难民营遭空袭事件展开调查。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+据叙利亚反对派公布的消息，在这两座城市遇袭身亡的已有超过100人。叙利亚人权观察组织称，两座城市有7枚炸弹几乎同时爆炸。该组织负责人拉曼（Rami Abdel Rahman）表示，在塔尔图斯有至少48人死亡，在贾伯莱有53人，遇难者几乎全部都是平民。</p>
+<p>
+拉塔基亚省的一位活动人士称，有很多人在爆炸中受伤，因此死亡人数可能会继续上升。叙利亚官方通讯社SANA证实了上述袭击事件。恐怖武装"伊斯兰国"已声称对袭击负责。</p>
+<p>
+自2011年叙利亚内战爆发以来，这两座城市一直处于政府军的控制下，安全局势相对稳定。港口城市塔尔图斯设有俄罗斯海军基地。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Issb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">郭飞雄绝食抗议第二周</a>
 </h2>
 <p>
@@ -149,7 +200,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Isn9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">收购孟山都  拜耳豪甩620亿美元</a>
 </h2>
@@ -188,6 +239,38 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：解除对越武器禁运并非因为中国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一（5月23日）为迎接这位美国总统的到来，越南铺起了红地毯。奥巴马抵达河内后，在那里会见了越南国家主席陈大光。稍后，还将同越共中央总书记阮富仲会面。去年7月阮富仲曾到访华盛顿。<br><br>
+奥巴马与越共领导人会面后表示，美国将会全面解除对越南的武器禁运，但该决定与中国在南中国海的活动无关，相反，是实现美越两国关系正常化进程的最后一步。<br><br>
+作为奥巴马帮助东南亚国家抗衡中国的努力之一，美国在2014年部分取消了自从越南战争结束以来对越实施的武器禁运，允许该国购买用于海上安全的防卫性武器。而中国对该项决定表示不满。<br><br>
+奥巴马还强调，与越南方面在人权议题上仍有分歧。美国致力于保护包括言论自由、宗教自由在内的国际人权标准。越南是一党专政国家。政府批评者在该国遭受打压。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19276530/19276458" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19276458_401,00.jpg" alt="Vietnam Besuch US-Präsident Barack Obama" title="奥巴马抵达河内机场"></a>
+<p>奥巴马抵达河内机场</p>
+</div>
+<p><br><br>
+“一个改变游戏规则的协议”<br><br>
+双方的会面中还涉及“跨太平洋战略伙伴关系协议（TPP）”。尽管华盛顿在政治方面受到一些阻力，但奥巴马周一表示，仍相信该协议将会获得国会的批准。<br><br>
+在为期三天对越南的访问中，奥巴马在越南对媒体表示，“我依然对协议获批有信心的原因是，我认为‘它（TPP）’是该做的事情。”<br><br>
+越南加入了美国领导的“跨太平洋战略伙伴协议（TPP）”，但TPP协议仍在等待美国国会批准。至今，美国国会中占多数席位的共和党反对该协议的声音较大。<br><br>
+该协议旨在帮助美国摆脱以中国为主导的亚洲贸易带来的影响。但批评者警告，TPP协议的通过将损害美国企业的利益，令廉价的国外商品进入美国市场，导致美国工人的工资和就业岗位受到影响。<br><br>
+越南已迅速接受了这笔“交易”。越南国家主席陈大光周一表示，这是一个改变游戏规则的协议，并希望能以此重塑全球贸易。他说，“该协议将成为带动亚太地区经济增长的驱动”，越南将致力于“所有协议条款的全面落实，其中包括承认工人的权利。”<br><br>
+目前，越南禁止成立独立工会。<br><br>
+现在，12个会员国组成的“跨太平洋战略伙伴关系协议（TPP）”仍需等待美国国会的批准才能生效。<br><br>
+12个签署国为美国、日本、澳大利亚、文莱、加拿大、智利、马来西亚、墨西哥、新西兰、秘鲁、新加坡和越南。<br><br>
+本周稍后，奥巴马还将到访日本，出席七国集团（G7）峰会。奥巴马将是到访日本广岛的首位美国总统。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 3小时前</small>
@@ -851,82 +934,6 @@ MS804航班在地中海海域坠毁前数分钟，曾发出烟雾警报，法国
 <img width="700" height="394" border="0" src="http://dw.com/image/0,,19274803_401,00.jpg" alt="EgyptAir MS804 Wrackteil" title="飞机残骸"></a>
 <p>飞机残骸</p>
 </div> <p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsEb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7财长会议决心管控恐怖主义金融网络</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）G7财长在日本北部的仙台举行峰会，会议随后发表了一份"行动计划"，同意更积极的行动起来，加强金融情报的交流，打击恐怖组织融资，加大跨境交易透明性，对恐怖分子的金融网络进行制裁。G7财长峰会共两天，随后G7首脑峰会将于下个星期在日本中部的伊势志摩拉开帷幕。</p>
-<p>
-官员们在周五（5月20日）对使用货币政策、政府支出、长期改革措施促进增长进行了商讨。日本财务大臣麻生太郎(Taro Aso)表示："与会者进行了直率的讨论，并且重新强调了G7扮演的重要角色。" 会议认为，只有相互协调各国不同的战略才能刺激经济增长。周六（5月21日）会议的重点则是打击恐怖分子融资、逃税、支持防治流行病等问题。</p>
-<p>
-麻生太郎承认在汇率等问题上，日本与美国存在分歧，但他表示双方并没有出现公开摩擦，他向媒体表示："他们有自己的观点看法。美国将迎来大选，我们也将面临选举。我们必须向对方说出自己的想法，这是工作。这是正常的交换观点，确保事情不会出现差错，因为问题可能会变得过于情绪化。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19274721/19274507" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19274507_401,00.jpg" alt="G7 Gipfel der Finanzminister Japan Taro Aso und Christine Lagarde" title="日本财务大臣麻生太郎与国际货币基金总裁拉加德（Christine Lagarde）"></a>
-<p>日本财务大臣麻生太郎与国际货币基金总裁拉加德（Christine Lagarde）</p>
-</div> <p>
-美国财长雅各布·卢（Jacob Lew）周五表示，他希望会谈将延续在中国召开的G20峰会上成员国作出不会操纵汇率获取优势的承诺。</p>
-<p>
-近期日元走高，美元贬值给日本企业带来压力。过去几年来，由于日元贬值，该国企业获得了巨大收益。日本和其他的G7国家重申不会走向"货币竞争性贬值"的承诺。但麻生太郎暗示，在日元"无秩序"波动的情况下可能采取干预措施。</p>
-<p>
-大部分G7国家赞成政府扩大财政支出应对增长放缓，而在财政事务上态度保守的德国则强调结构性改革的重要。官员们表示，会议达成的唯一共识是，并没有一个能够应对所有问题的方法，所有的经济体都面临着产能过剩的问题，工厂生产的汽车、服装、电脑等等超过了消费者的需求。</p>
-<p>
-G7财长峰会也讨论了非财务风险的增长，比如难民危机、恐怖主义和英国决定是否留在欧盟的公投。普遍认为，英国退欧不仅会给欧洲，也会给全球金融市场带来重创。</p>
-<p>
-路透社报道，G7财长周六发出警告，如果
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F%E8%B5%9E%E5%90%8C%E5%8F%8D%E5%AF%B9%E8%80%85%E6%97%97%E9%BC%93%E7%9B%B8%E5%BD%93/a-19244752">英国下月公投</a>选择离开欧盟，这将会给全球带来威胁。支持英国留在欧盟的英国财政大臣奥斯本 （George Osborne）发出警告，英国退欧将损害全球经济。他接受采访时表示："在日本参加G7的人都十分清楚，如果我们离开欧盟，这会给英国经济带来重创。"</p>
-<p>
-路透社报道，德国财长朔伊布勒希望英国最终不会退出欧盟。他表示，G7财长们一致认为，英国退欧是一条错误之路。</p>
-<p>
-世界银行行长金墉也出席了G7财长峰会，他周六提出应在保险市场建立融资机制应对流行疾病的风险。世行透露，日本愿提供5000万美金创立一个总额为5亿美元的倡议。</p>
-<p>
-逃税和财务透明问题也在G7财长峰会的议程之上。前一阵"巴拿马文件"曝光，其中披露了大量离岸帐户细节。"巴拿马文件"涉及大量离岸公司多年的纪录，都来自位于巴拿马的法律服务公司莫萨克•冯赛卡（Mossack Fonseca）。离岸公司并不违法，但有违法的嫌疑，为洗钱和逃税提供便利。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">让奥运更“安全”！里约奥运未开先破纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）即将在巴西里约热内卢举行的奥运会还没开始便已创下一个新的世界纪录：约10500名参赛运动员将获得官方发放的共45万个避孕套。巴西奥组委一名发言人近日公布了这一消息。也就是说，进驻奥运村的每一位运动员在赛事期间将得到约42个避孕套。这一数字是伦敦奥运会的三倍。</p>
-<p>
-<b>预防艾滋和寨卡病毒</b></p>
-<p>
-据媒体报道，从7月24日奥运村开放起，包括运动员、教练员和官员进村后都将获得当局提供的避孕套。比赛期间（8月5日至21日），奥运村的医院和近40个自动贩卖机也可获得。报道称，安全套费用的支付由该国卫生部承担。</p>
-<p>
-奥组委发言人表示，"巴西主张宣传安全性行为，现在是奥运会参赛选手为巴西民众做榜样的时候。他们可以在防治艾滋病的斗争中发挥显著作用。"此外，安全套的使用也将防止寨卡病毒的传染。</p>
-<p>
-<b>澳大利亚队自备避孕套</b></p>
-<p>
-鉴于巴西寨卡病毒的传播，尽管奥运村提供避孕套，但澳大利亚国奥队为更保险，将为本国选手提供效力更强的避孕套。澳大利亚奥委会项目主管凯蒂·席勒（Kitty Chiller）介绍说，避孕套使用的特殊润滑剂可"几乎可以防止病毒的传播"，澳大利亚将运动员的身体健康放在第一位。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19274635/19264262" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19264262_401,00.jpg" alt="Brasilien Olympisches Dorf in Rio de Janeiro" title="里约奥运村"></a>
-<p>里约奥运村</p>
-</div> <p>
-上周，世界卫生组织曾劝阻怀孕女性不要为奥运会前往里约热内卢。同时呼吁运动员做好防病毒的措施。寨卡病毒主要通过蚊子传播，孕妇对寨卡病毒普遍易感染，将对新生儿的健康造成严重缺陷。</p>
-<p>
-<b>德国专家发出警告</b></p>
-<p>
-上周，一德国女性与伴侣进行无保护性行为后受到病毒感染。德国罗伯特-科赫-研究所(Robert Koch-Institut)在柏林报告称，这名男子曾在波多黎各停留期间因受到蚊虫叮咬感染了寨卡病毒。该研究所建议，从受寨卡病毒影响国家返回的公民，至少保持半年内避免在无保护措施下与怀孕的女性伴侣发生性行为。此外还建议没有怀孕的女性，伴侣返回至少一个月内，发生性行为时应使用避孕套。</p>
-<p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
