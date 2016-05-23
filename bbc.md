@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_jose_cannes" target="bbc-mirror">菲律宾“贩毒母亲”电影赢得戛纳大奖的背后</a>
+</h2>
+<p>菲律宾女演员贾克琳·乔斯获奖的新片与菲律宾新总统对待贩毒的严厉承诺有什么关系？</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_china_vietnam_us_embargo_lift" target="bbc-mirror">中国希望越美关系“有利于地区和平稳定”</a>
 </h2>
 <p>美国总统奥巴马访问越南首日宣布解除对越南的武器禁运，中国表示希望越南和美国关系发展有利于地区和平稳定。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>朝鲜为该国副总理的姜锡柱举行了国葬，最高领导人金正恩以署名花圈致祭，但是据称金正恩本人没有出席葬礼。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_eu_osborne_warning" target="bbc-mirror">英国财相：脱欧将导致经济衰退增幅大减</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>联合国世界人道主义峰会星期一（5月23日）将在伊斯坦布尔召开，来自全球的6000多名代表，将重新思索改善人道主义救援的方法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_greece_reform_vote" target="bbc-mirror">希腊议会抗议声中通过新的经济紧缩计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_japan_pop_star_attack" target="bbc-mirror">日本流行乐歌星富田真由遭凶徒持刀攻击</a>
 </h2>
 <p>据当地媒体报道，27岁的岩埼友宏声称自己行凶的理由是因为对富田真由退回他所送她的礼物而感到愤怒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_chile_zoo_suicide" target="bbc-mirror">男子跳进动物园狮子笼自杀遭到狮子撕咬</a>
-</h2>
-<p>动物保护人士指责智利圣地亚哥动物园工作人员射杀两头狮子，但是动物园方面坚持把人的生命放在首位的立场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
