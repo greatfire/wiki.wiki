@@ -50,6 +50,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3978300684426948" target="freeweibo-mirror">#遇害民警张际勇妻子#</a>
+</h2>
+<p>#遇害民警张际勇妻子#<br><img src="http://ww1.sinaimg.cn/large/4d626bcdgw1f45aloleodj20qo1bfwk3.jpg"></p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3978300512930957" target="freeweibo-mirror">因为关注雷洋案，关注709律师被抓案，不断发声的崔小平律师被…</a>
 </h2>
 <p>因为关注雷洋案，关注709律师被抓案，不断发声的崔小平律师被封号了，小号为@崔小平_律师 请大家关注并转发。</p>
@@ -60,13 +66,13 @@
 </h2>
 <p>教育公平<br><br>RE: 京冀苏豫鄂齐呼“教育公平”，深改组应该提上议事日程了！<br><img src="http://ww4.sinaimg.cn/large/6a80bfcdgw1f459mualoaj20rs0kuq8v.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978295907732048" target="freeweibo-mirror">我大保定</a>
 </h2>
 <p>我大保定<br><br>RE: 京冀苏豫鄂齐呼“教育公平”，深改组应该提上议事日程了！<br><img src="http://ww4.sinaimg.cn/large/6a80bfcdgw1f459mualoaj20rs0kuq8v.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978294724433473" target="freeweibo-mirror">深改组应该有个官方微博吧？</a>
 </h2>
@@ -102,19 +108,19 @@
 </h2>
 <p>//@小种闯天涯:<br><br>RE: 孩子就地受教育的权利是绝对权利！在美国，哪怕是非法移民的孩子，照样平等上学。咱们海南岛的孩子去隔壁越南上学，照收不误，还给免费午餐。试图以扼杀儿童的权利控制超大城市人口，是人类千年未有之恶政。【京漂家长为孩子上学昌平自焚致全身80%重伤】</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978250579180443" target="freeweibo-mirror">SPAM 【深圳：大批旅客因专项行动滞留海关查验区域 有人打…</a>
 </h2>
 <p>SPAM 【深圳：大批旅客因专项行动滞留海关查验区域 有人打伤警察】22日，从福田口岸入境的旅客有6.2万多人，下午3点开始，海关开始专项行动，入境速度变得十分缓慢，有大批旅客滞留在海关查验区域。有旅客情绪激动，打伤了现场维持秩序的边检民警。http://t.cn/R57103p http://t.cn/R5759wh<br><img src="http://ww4.sinaimg.cn/large/77101dc1jw1f452ub0fl0j20dw0ecgn0.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978250549618088" target="freeweibo-mirror">//@践行者Harry://@摸着良心观社会:一种建立在光辉…</a>
 </h2>
 <p>//@践行者Harry://@摸着良心观社会:一种建立在光辉党章下的无奈讨薪路<br><br>RE: 中国人的智慧是逼出来的：民工在江西高院门前集体抄写党章讨薪……[思考]<br><img src="http://ww3.sinaimg.cn/large/006eBu5Vgw1f453x7uvnpj30nq0hs42v.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978244615320517" target="freeweibo-mirror">新官上任三把火[嘻嘻]</a>
 </h2>
@@ -125,12 +131,6 @@
 	<a href="https://freeweibo.com/weibo/3978242576491430" target="freeweibo-mirror">中国人的智慧是逼出来的：民工在江西高院门前集体抄写党章讨薪……</a>
 </h2>
 <p>中国人的智慧是逼出来的：民工在江西高院门前集体抄写党章讨薪……[思考]<br><img src="http://ww3.sinaimg.cn/large/006eBu5Vgw1f453x7uvnpj30nq0hs42v.jpg"></p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3978237137331518" target="freeweibo-mirror">孩子就地受教育的权利是绝对权利！在美国，哪怕是非法移民的孩子…</a>
-</h2>
-<p>孩子就地受教育的权利是绝对权利！在美国，哪怕是非法移民的孩子，照样平等上学。咱们海南岛的孩子去隔壁越南上学，照收不误，还给免费午餐。试图以扼杀儿童的权利控制超大城市人口，是人类千年未有之恶政。【京漂家长为孩子上学昌平自焚致全身80%重伤】</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>

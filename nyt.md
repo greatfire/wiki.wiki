@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23cannes/" target="nyt-mirror">《我是布莱克》获金棕榈奖</a>
+</h2>
+<p>第69届戛纳电影节于周日闭幕，英国导演肯·洛奇的《我是布莱克》获金棕榈奖。加拿大导演哈维尔·多兰凭借《只是世界尽头》获得评审团大奖，引得媒体一片嘘声。                Yves Herman/Reuters                导演肯·洛奇凭借《我是布莱克》获得戛纳电影节的金棕榈奖。                                    Pascal Le Segretain/Getty Images                    贾克琳·乔斯（中）凭借《罗莎妈妈》获得最佳女演员奖。                    法国戛纳——第69届戛纳...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160523/t23elephants/" target="nyt-mirror">保护大象如何成为了美国名流们的新时尚</a>
 </h2>
 <p>这是一个为好莱坞量身定制的慈善事业，其中包括一个让人疼爱的受害者、一群危险的恶棍（抑或匪徒、军阀）以及无可争议的戏剧性。无怪乎它成了一个令名人团结起来的话题。                Ji Lee                大象保护活动成了好莱坞精英们的新时尚。                                    Carl De Souza/Agence France-Presse — Getty Images                    中国演员李冰冰为非洲偷猎危机问题访问非洲期间，在肯尼亚桑布鲁国家公园(Samburu National Reserve...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160520/c20plane/" target="nyt-mirror">官员称埃航失事客机或遭恐怖袭击</a>
 </h2>
 <p>这架载有66人的客机被认为坠入地中海，埃航曾表示已找到残骸，后又予以否认。客机消失前曾大转弯，高度骤降；民航部门官员称坠机原因可能是恐怖袭击。                Raphael Satter/Associated Press                                开罗——周四凌晨，一架载有66人的埃及客机从巴黎飞往开罗的途中，在预定降落时间之前不久突然转弯，从雷达上消失，坠入地中海。对于残骸是否已经找到，埃及官员发出了相互矛盾的信息。他们还表示，比起技术故障，坠机原因更有可能是恐怖袭击。埃及航空公司804航班的失事，是埃及民航在一年之内遭遇的第二次空难。它立...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160520/c20winslow/" target="nyt-mirror">20年后，我终于找到了那个强奸犯</a>
-</h2>
-<p>1992年，警方为我制作了强奸取证套件，但未能派上用场，因为犯罪分子DNA数据库诞生于90年代末。20年后，已经入库的档案奇迹“复活”。                    Rebecca Clarke                                        我的强奸取证套件是在一个周六的傍晚制作的，当天是1992年1月12日，地点为匹兹堡的马吉女子医院(Magee-Womens Hospital)。从我的身体上擦、夹、梳出了许多细小的证据：其中一些属于我，还有一些，他们希望，是属于侵犯我的那个人的，他们希望有朝一日可以用后者在法庭上指证他。但和当时的许多取证套件一样，...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
