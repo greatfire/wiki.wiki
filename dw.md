@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Isn9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">收购孟山都  拜耳豪甩620亿美元</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国医药与化学品巨头拜耳(Bayer AG)周一（5月23日）宣布，已提议以每股122美元收购美国农业化学巨头孟山都（Monsanto）。拜耳称，此举对孟山都的股东而言是一笔可观的分红。该集团解释："拜耳希望通过收购孟山都成为世界农业经济行业的领军企业。"</p>
+<p>
+<b>拜耳最大收购</b></p>
+<p>
+拜耳称，计划通过发行债券和股权的方式为这项交易融资，其中股权方式将占交易企业价值的约25%，预计将主要以增发的形式进行。孟山都上周五股价收盘于每股101.52美元。</p>
+<p>
+对拜耳而言，收购孟山都将成为其企业历史上的最大一笔收购。如果达成交易，拜耳将跃居成为全球最大的种子供应商，并将取代瑞士先正达公司（Syngenta）世界第一大植物保护公司的地位。</p>
+<p>
+目前，孟山都的主要市场在美国，拜耳则是在欧洲和亚洲。去年，孟山都曾试图收购瑞士竞争对手先正达，但最终先正达由中国化工收购。</p>
+<p>
+孟山都上周披露，拜耳主动提出收购，引发拜耳投资者的不满。拜耳的一个大股东称此举为"狂妄的扩大疆土行为"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19276863/18843818" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18843818_401,00.jpg" alt="Cottbus Umweltaktivistin trägt ein Schild mit Aufschrift Monsanto " title="孟山都屡遭国际环保人士的批评和抗议"></a>
+<p>孟山都屡遭国际环保人士的批评和抗议</p>
+</div> 
+<p>
+<b>受到争议的公司</b></p>
+<p>
+孟山都因为其转基因产品而屡遭国际环保组织和人士的批评。该公司生产的农达(Roundup)除草剂是全球使用最多的除草剂，但是因含草甘膦而备受争议。目前，德国约40%的农田都在使用农达除草。</p>
+<p>
+德国慕尼黑环境研究所（Umweltinstitut München）今年2月发布的
+<a href="http://dw.com/zh/%E7%A7%91%E7%A0%94%E6%A3%80%E9%AA%8C%E5%BE%B7%E5%9B%BD%E7%95%85%E9%94%80%E5%95%A4%E9%85%92%E5%9D%87%E5%90%AB%E9%99%A4%E8%8D%89%E5%89%82/a-19072329">报告</a>指出，在14种2015年在德国销量最高的啤酒中均发现除草剂成分草甘膦。该研究所称，从检验数据的绝对值来说，草甘膦的含量还是比较低的。但检验结果仍然令人担忧。根据世界卫生组织的定义，草甘膦对遗传基因有破坏作用，并且对于人类来说"有可能致癌"。</p>
+<p>
+一家德国啤酒制造商当时就研究所的报告回应："几十年来，草甘膦一直是被德国以及世界其它各国允许使用的植物保护剂成分。使用这种保护剂确实会导致农作物或食品中存留草甘膦。但该产商称："众多研究结果表明这种（草甘膦）残留物对人体健康无害。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：解除对越南的武器禁运 并非因为中国</a>
 </h2>
 <p>
@@ -911,203 +952,6 @@ rechts
 李正修：不可否认，这8年来很多陈水扁的支持者以及马总统的反对者都希望蔡英文政府可以立刻逮捕马英九，把他丢进看守所去。但到目前为止，许多告发他的案子，都是出于政治动机，目的只是要羞辱马英九前总统。他们只要看到马英九以后每天接受检察官的传唤，甚至接受法院的侦讯，他们就感到满意。其实，以马前总统清廉自持的性格，不管是贪污还是渎职，甚或是叛国，这些控诉应该都不会成立。但是，只要这些人看到马前总统在地检署或法院间疲于奔命，他们就达到他们的目的。其中还有人因为马前总统去年11月和中共国家主席习近平在新加坡会面，而告发马英九触犯"叛国罪"、"叛乱罪"。虽然这些控诉后来应该会被签结。但是他们已经达到他们的政治目的。</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsBb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告别总统府后马英九或官司缠身</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）蔡英文昨日（5月20日）宣誓就职，成为台湾首位女总统。当了八年台湾总统的马英九正式卸任。</p>
-<p>
-法新社指出，2008年促成马英九选举成功的部分原因是他的清廉形象。不过他可能无法全身而退，或会官司"上身"。根据《苹果日报》报道，台北地检署指出，去年马英九被告发多宗案件，但因总统享有刑事豁免权，且多数案件告发内容并不具体，多案被陆续暂时签结。台北地检署已表示于5月20日后依法重启侦办暂时签结的24个案件。</p>
-<p>
-《自由时报》报道，马英九在台北市长任上涉"大巨蛋案"，此外，他也另被民众告发多起案件，包括渎职、贪污、国家安全法、洗钱防制条例等。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2">
-<div class="imgTeaserM slideshow noDim" data-title="马英九当总统的这八年" data-id="19268375" data-date="20160519" data-datetime="201605191444">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19268621_302,00.jpg" alt="Taiwan Ma Ying-jeou" title="忍了8年 终于翻身 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>忍了8年 终于翻身 </h2>
-<p>2008年3月22日，国民党总统候选人、时任台北市长马英九（图）竞选胜利，当选台湾总统。台湾国民党在扮演了8年在野党角色后得以重新执政。此前马英九呼吁选民积极投票时说：“我们已经苦了8年，闷了8年，烦了8年，也忍了8年..." 不知道当时马英九有没有想到，自己接下来作总统的8年是不是就不苦不闷不烦？</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" border="0" src="http://dw.com/image/0,,5741838_7,00.jpg" alt="China Taiwan Handel Pakt Flash-Galerie" title="改善两岸关系">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>改善两岸关系</h2>
-<p>马英九上台后，比较明显的有别于前任政府的政策包括缓和与北京的关系，加强经贸往来。马英九2008年5月就职，当年6月北京与台北就进行10多年来首次会谈，就两岸”三通“等议题达成一致。2010年，海基会董事长江丙坤率团前往重庆与中国海峡两岸关系协会会长陈云林举行第五次会谈，签署了《海峡两岸经济合作框架协议》（ECFA）（图）。台湾内部对这一协议存有争议，批评观点认为会导致台湾本地产业失去竞争力、工作岗位流失。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18833323_302,00.jpg" alt="Beziehungen China Taiwan Symbolbild" title="两岸民间往来更多">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>两岸民间往来更多</h2>
-<p>除了海峡两岸政治层面接触更加频繁，两岸民众直接接触了解的机会也有所增加。马英九任总统的第一个任期内，2009年1月台湾方面修正了”大陆地区人民来台从事观光活动许可办法“，2011年6月北京、上海、厦门等城市也对台湾游客开放有每日申请配额数量上限的自由行。之后有更多中国大陆城市加入对台自由行行列。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,15668799_302,00.jpg" alt="Wahlen in Taiwan" title="成功连任">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>成功连任</h2>
-<p>尽管台湾国内和国民党党内对马英九的缓和与大陆关系的系列政策并非没有争议，但马英九在2012年的总统选举中得票51%，成功连任。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,15668808_302,00.jpg" alt="Wahlen in Taiwan" title="风水轮流转">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>风水轮流转</h2>
-<p>当年，台湾民进党总统竞选人蔡英文承认败选并宣布辞去党主席职务（图）。不过4年后的2016年，台湾总统大选，蔡英文胜选，并成为台湾首位女总统。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17559056_302,00.jpg" alt="Studentenprotest gegen Freihandelsabkommen mit China in Taipeh, Taiwan" title="抗议活动不断">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>抗议活动不断</h2>
-<p>马英九第二个总统任期伴随着机几场影响较大的抗议活动。比如2014年的”太阳花学运“。事件源于当年3月18日台湾部分团体和学生组织抗议”服贸协议“（《海峡两岸服务贸易协议》）。之后数百名学生进入并占领立法院。接下来的几天内，有上万民众聚集在立法院外以及走上街头声援学生抗议。学生抗议的内容包括认为”服贸协议“的审批违规和黑箱操作，抗议马政府不倾听民意。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18606909_302,00.jpg" alt="Taiwan Schüler protestieren" title="反课纲运动">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>反课纲运动</h2>
-<p>2015年5月，台湾多所高中学生发起反对高中课本内容微调，被称为”反课纲“运动，抗议持续了几个月。学生抗议的主要对象是此前台湾教育部几次召开公听会后作出的高中课本内容的修改决议，认为修改后的历史教科书中有”去台湾化“、”反民主自由思想“等趋势。最初抗议的包括高中老师、大学教授、家长团体，之后陆续有高中学生加入。2015年7月，一群反课纲的学生和群众闯入台湾教育部，几天后一位反课纲学生代表人物自杀身亡，更加激化了学生的抗议情绪。当年8月3日台湾教育部与学生代表会谈，双方没有达成一致。3天后，占领教育部的学生失望退场。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18833667_302,00.jpg" alt="Taiwan Singapur Treffen Ma Ying-jeou und Xi Jinping" title="“世纪握手”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>“世纪握手”</h2>
-<p>2015年11月7日，已经在总统任期尾声的马英九与中华人民共和国国家主席习近平在新加坡会面。这是66年来两岸领导人首次会面。马英九一直实行的改善两岸关系的政策随着马习会的成行可谓上升到一个新的阶段。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18824901_302,00.jpg" alt="Taiwan Proteste gegen Präsidententreffen Ma Ying-jeou und Xi Jinping" title="抗议习马会">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>抗议习马会</h2>
-<p>马英九与习近平在新加坡”世纪握手“的当天，台湾有民众进行抗议示威，批评声音指马英九在台湾大选前宣布与习近平会面有影响选情的嫌疑，在野党也指责马政府并非代表全体人民意愿，突然宣布如此重大的决定也属黑箱作业。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19009668_302,00.jpg" alt="Taiwan Ma Ying-jeou" title="未完待续">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>未完待续</h2>
-<p>包括中国、越南、菲律宾、汶莱在内的几国都声称对南中国海拥有主权。其中位于南海南沙群岛（也称斯普拉特利群岛）的太平岛（又称黄山马岛）目前为台湾所控领土，中、越、菲均宣称拥有太平岛主权。今年1月，即将卸任的马英九还高调登上太平岛宣示台湾所拥主权。菲律宾就与中国在南中国海地区存在的领土争议向海牙国际仲裁法庭提出了诉讼，其中也涉及太平岛。北京方面已经宣布不参与国际仲裁法庭的审理，也不接受裁决。国际仲裁法庭预计将于今年6月作出裁决。届时马英九已经是台湾前总统了。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19268859_302,00.jpg" alt=" Screenshot FB-Seite Präsident Taiwans Ma Ying-Jeou" title="脸书道别">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>马英九当总统的这八年</h4>
-<h2>脸书道别</h2>
-<p>马英九在卸任前两天，通过脸书（Facebook）道别，感谢众人的支持，也不无自嘲精神的选读了不少网友对其讥讽、甚至恶语相加的评论。同时马英九不忘回顾自己任期内的各种成绩。马英九的这一视频浏览量已超过600万，40多万人点“赞”，7万多次转发。最后他的告别词是“大家珍重，我们后会有期。”</p>
-<p class="author">
-作者: 谢菲
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>马英九之前的两任总统李登辉和陈水扁卸任后，也曾面临诉讼，陈水扁被判刑入狱，现保外就医。</p>
-<p>
-根据《联合早报》报道，马英九卸任之前接受采访时曾表示，对其政治追杀"已经开始了"，他强调自己清白。马英九接受"联合报系"下属"全球了望"节目的专访时，主持人提到有人讨论"不能放过马英九，要让他出不了国，要让他每天跑法院"，问马是否担心政治追杀或政治报复。马英九说"已经开始了"。他还表示对外界部分指控感到意外，但强调"相信自己的清白，也相信法院的公正"。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 </p>
 <p>
