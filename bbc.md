@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_humanitarian_summit_istanbul" target="bbc-mirror">伊斯坦布尔将召开联合国世界人道主义峰会</a>
+</h2>
+<p>联合国世界人道主义峰会星期一（5月23日）将在伊斯坦布尔召开，来自全球的6000多名代表，将重新思索改善人道主义救援的方法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_greece_reform_vote" target="bbc-mirror">希腊议会抗议声中通过新的经济紧缩计划</a>
 </h2>
 <p>希腊议会是在欧元区一次重要会议举行前夕通过上述方案的，预料星期二在布鲁塞尔召开的欧元区财长会议将批准为希腊急需的一笔救援资金放行。</p>
@@ -130,12 +136,6 @@
 <p>美国的东亚问题专家卜睿哲在台湾出席研讨会，与台湾各界研讨台湾局势和未来。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_japan_yen_us" target="bbc-mirror">美国翻脸　警告日本不得干预汇市</a>
-</h2>
-<p>美国财政部长杰克·卢在G7财长会议期间警告日本，并不得出手干预外汇市场。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
