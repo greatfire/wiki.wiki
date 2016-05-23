@@ -21,7 +21,7 @@
 </h2>
 <p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_humanitarian_summit_istanbul" target="bbc-mirror">伊斯坦布尔将召开联合国世界人道主义峰会</a>
 </h2>
