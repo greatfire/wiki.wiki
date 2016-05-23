@@ -21,7 +21,13 @@
 </h2>
 <p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_nkorea_coal" target="bbc-mirror">数据显示四月朝鲜对华原煤出口大幅减少</a>
+</h2>
+<p>最新数据显示今年4月朝鲜对中国的煤出口付运量大幅减少，表明中国在履行诺言，执行联合国对朝制裁。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_humanitarian_summit_istanbul" target="bbc-mirror">伊斯坦布尔将召开联合国世界人道主义峰会</a>
 </h2>
 <p>联合国世界人道主义峰会星期一（5月23日）将在伊斯坦布尔召开，来自全球的6000多名代表，将重新思索改善人道主义救援的方法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_greece_reform_vote" target="bbc-mirror">希腊议会抗议声中通过新的经济紧缩计划</a>
-</h2>
-<p>希腊议会是在欧元区一次重要会议举行前夕通过上述方案的，预料星期二在布鲁塞尔召开的欧元区财长会议将批准为希腊急需的一笔救援资金放行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

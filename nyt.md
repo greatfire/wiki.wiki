@@ -32,7 +32,7 @@
 </h2>
 <p>双方讨论集中在缅甸穆斯林少数群体的待遇问题，及缅甸军方是否曾有过研制核武器的计划。缅甸的民主化进程取得显著进展，此次会晤也被认为奥巴马政府外交实验的里程碑。                Pool photo by Nyein Chan Naing                周日，昂山素季和美国国务卿约翰·克里在缅甸内比都的新闻发布会上。                缅甸内比都——半个世纪来，文官政府首次在缅甸掌握了重大权力，在他们上任不到两个月后，美国国务卿约翰·克里(John Kerry)上周日举行了一个看似例行的外交会议，但对方的对等官员却是最意想不到的人物：昂山素季(Aung S...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160523/c23heng/" target="nyt-mirror">美国重返越南（漫画）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">阿富汗称塔利班头目曼苏尔死于美军无人机袭击</a>
 </h2>
