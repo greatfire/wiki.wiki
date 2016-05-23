@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_thailand_school_dormitory_fire" target="bbc-mirror">泰国北部校园宿舍大火17名女学生死亡</a>
+</h2>
+<p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_humanitarian_summit_istanbul" target="bbc-mirror">伊斯坦布尔将召开联合国世界人道主义峰会</a>
 </h2>
 <p>联合国世界人道主义峰会星期一（5月23日）将在伊斯坦布尔召开，来自全球的6000多名代表，将重新思索改善人道主义救援的方法。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>据当地媒体报道，27岁的岩埼友宏声称自己行凶的理由是因为对富田真由退回他所送她的礼物而感到愤怒。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_chile_zoo_suicide" target="bbc-mirror">男子跳进动物园狮子笼自杀遭到狮子撕咬</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_mh17_victim_families_sue_putin" target="bbc-mirror">马航MH17罹难者家属控告俄罗斯和普京</a>
 </h2>
 <p>2014年在乌克兰东部地区被导弹击落的马航MH17航班罹难者家属将在欧洲人权法庭上对俄罗斯及其总统普京提出控告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_tw_china_richardbush" target="bbc-mirror">卜睿哲：蔡英文演说或许是两岸互信新起点</a>
-</h2>
-<p>美国的东亚问题专家卜睿哲在台湾出席研讨会，与台湾各界研讨台湾局势和未来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
