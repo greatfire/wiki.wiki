@@ -27,7 +27,7 @@
 </h2>
 <p>最新数据显示今年4月朝鲜对中国的煤出口付运量大幅减少，表明中国在履行诺言，执行联合国对朝制裁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>交通大整治期间，上海封闭式机动车专用路中环线一处匝道因卡车侧翻造成损坏，引发网民关注。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160523_taiwan_china_520" target="bbc-mirror">观点：“520”后两岸关系恐趋螺旋下沉</a>
 </h2>
