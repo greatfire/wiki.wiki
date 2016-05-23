@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160523_press_review_us_vietnam" target="bbc-mirror">英媒：美越前嫌尽释 “旨在遏制中国”</a>
+</h2>
+<p>《金融时报》周一（5月23日）刊登社评，论及美国与越南关系热络，尽释前嫌之际，却有煽动新冲突的危险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160523_fooc_learn_korean" target="bbc-mirror">记者来鸿：韩国语真比其他语言好学？</a>
+</h2>
+<p>韩国女作家获布克奖，奖金与英文翻译对半分，应该吗？人言，智者几小时即可认识韩国字，蠢人10天也能学会。真的吗？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_sunflower_movement_withdrawal" target="bbc-mirror">台湾行政院撤销对126名“太阳花运动”示威者提告</a>
 </h2>
 <p>台湾民进党籍总统蔡英文新内阁上任，行政院长林全签署的第二份公文，是撤回对“太阳花运动”人士的刑事告诉。国民党表示此举“不尊重法治”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">阿富汗情报机构证实塔利班首领曼苏尔被杀</a>
 </h2>
 <p>美国国防部此前称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">美国称炸死阿富汗塔利班首领曼苏尔</a>
-</h2>
-<p>美国国防部称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160522_uk_manchester_united_mourinho" target="bbc-mirror">曼联准备聘用穆里尼奥为新主教练</a>
-</h2>
-<p>据BBC了解，曼联俱乐部已准备好聘用前切尔西主帅若泽·穆里尼奥接替范加尔执教球队，但两人至目前为止均拒绝正面回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
