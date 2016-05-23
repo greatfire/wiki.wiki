@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜为该国副总理的姜锡柱举行了国葬，最高领导人金正恩以署名花圈致祭，但是据称金正恩本人没有出席葬礼。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_eu_osborne_warning" target="bbc-mirror">英国财相：脱欧将导致经济衰退增幅大减</a>
 </h2>
