@@ -51,7 +51,7 @@
 </h2>
 <p>南非官员表示，南非海军以涉嫌非法捕捞鱿鱼的罪名，扣留了3艘中国渔船，船上有大约100名船员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_austria_election_win" target="bbc-mirror">奥地利总统大选：独立候选人险胜极右派</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>最新数据显示今年4月朝鲜对中国的煤出口付运量大幅减少，表明中国在履行诺言，执行联合国对朝制裁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
 </h2>
