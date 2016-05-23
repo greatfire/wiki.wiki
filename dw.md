@@ -62,7 +62,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItHa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔称土耳其暂无望获得免签待遇</a>
 </h2>
@@ -132,7 +132,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1It7J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利和德国联邦总统谁的权力大？</a>
 </h2>
@@ -216,7 +216,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1It42?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“瓦尔特”离世 享年82岁</a>
 </h2>
@@ -224,7 +224,7 @@
 <p> （德国之声中文网）据当地媒体周一报道，塞尔维亚著名演员韦利米尔·巴塔·日沃伊诺维奇逝世，享年83岁。巴塔·日沃伊诺维奇以在七十年代一系列二战题材影片中扮演硬汉角色而在前南斯拉夫闻名，值得一提的是，他在中国也获得极高的知名度。</p> <p> 作为一名特色鲜明的演员，日沃伊诺维奇从1955年起，总共在350部影片和电视片中扮演角色。无论是在戏剧，还是在影视片中，日沃伊诺维奇的演技都得到广泛认可。在一系列反映南斯拉夫共产党游击队抗击德国侵略者题材大预算影片中，日沃伊诺维奇扮演的角色为他带来了极高的声誉。1972年拍摄的影片《瓦尔特保卫萨拉热窝》使他在中国一举成名，直到今天，仍有很多人对这部影片耳熟能详。</p> <p> 在其整个影视生涯中，他也曾多次出演喜剧角色。晚年他也扮演过一些性格角色，比如一名前南斯拉夫军官对国家解体的失落。2012年，他在拍摄《冰》期间，不幸罹患中风，并在同年宣布退休。</p> <p> <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p> 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1It3H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟说话不算数  中欧或爆发贸易战？</a>
 </h2>
@@ -347,7 +347,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Issb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">郭飞雄绝食抗议第二周</a>
 </h2>
