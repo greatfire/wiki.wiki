@@ -44,7 +44,7 @@
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">阿富汗称塔利班头目曼苏尔死于美军无人机袭击</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>过去两年间，当局拆除了浙江1200到1700座教堂的十字架。习近平最新的宗教政策强调宗教“中国化”，为消除对党的威胁，中共或进步一限制基督教等。                Mark Schiefelbein/Associated Press                去年，浙江台头镇一座新教教堂的十字架被政府工作人员拆下。                                    Sim Chi Yin for The New York Times                    2014年，温州一座官方认可的教堂举办的周日礼拜。中国目前有约6000万基督教徒。   ...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160523/c23trump-nkorea/" target="nyt-mirror">特朗普会成为朝鲜核计划合法化的道具</a>
+</h2>
+<p>即使与金正恩会面，特朗普也无法威逼对方放弃核计划，相反其露面有助于推进核计划合法化。向中国施压更显示了他应对朝核问题的局限性。                Eric Thayer for The New York Times                唐纳德·特朗普                唐纳德·特朗普(Donald Trump)对2016年总统竞选的一个最新贡献是提出愿与朝鲜独裁者金正恩(Kim Jong-un)直接会谈。金正恩奴役着2500万民众，掌握了庞大的军火库。一些专家表示，到今年底，朝鲜有可能造出逾20枚核武器。“我会和他谈，”稳获共和党提名资格的特朗普接受路透社(R...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">白宫确认塔利班头目曼苏尔死于美军无人机袭击</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160520/c20aquino/" target="nyt-mirror">菲律宾总统称美国有义务在南海采取军事行动</a>
 </h2>
 <p>菲律宾总统阿基诺周四表示，如果中国进一步开拓距离菲海岸不远的争议性岛礁，美国将有义务在南海采取军事行动。中国评论员曾暗示北京想着手开发这片浅滩。马尼拉——菲律宾总统贝尼尼奥·S·阿基诺三世(Benigno S. Aquino III)周四表示，如果中国进一步开拓距离菲律宾海岸不远处的一片极富争议的岛礁，美国将有义务在南海采取军事行动。阿基诺称，尚没有明确迹象证明中国计划很快对这片岛礁进行开发。这片岛礁名为斯卡伯勒浅滩（Scarborough Shoal，中国称之为黄岩岛——译注），距离马尼拉海岸185海里。不过，他表示，倘若中国决定这么做，将会引发严厉的回应。在他看来，美国将不得不维护菲律宾的...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/c20chinahong/" target="nyt-mirror">张德江谴责给予香港更大自主权的吁求</a>
-</h2>
-<p>张德江在结束为期三天的访港行程之前，发表了措辞强硬的讲话，指出如果抛弃了一国两制和基本法，香港必烂无疑，“说什么自决、什么港独，根本成不了事。”                By ALAN WONG                亲民主活动人士黄之锋试图拦截从北京来访的官员张德江的车队，引起警方注意。                                    Aaron Tam/Agence France-Presse — Getty Images                    一名中国大陆的支持者周三在香港展示亲北京的标语。                       ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
