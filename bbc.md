@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_shanghai_zhonghuan" target="bbc-mirror">上海中环线被卡车压坏 网友热议</a>
+</h2>
+<p>交通大整治期间，上海封闭式机动车专用路中环线一处匝道因卡车侧翻造成损坏，引发网民关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160523_taiwan_china_520" target="bbc-mirror">观点：“520”后两岸关系恐趋螺旋下沉</a>
 </h2>
 <p>中国大陆认为蔡英文“520”讲话“是一份没有完成的答卷”。两岸关系下阶段能否避免逆转倒退，球仍在蔡英文手上。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>朝鲜为该国副总理的姜锡柱举行了国葬，最高领导人金正恩以署名花圈致祭，但是据称金正恩本人没有出席葬礼。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160523_press_review_us_vietnam" target="bbc-mirror">英媒：美越前嫌尽释 “旨在遏制中国”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>联合国世界人道主义峰会星期一（5月23日）将在伊斯坦布尔召开，来自全球的6000多名代表，将重新思索改善人道主义救援的方法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_greece_reform_vote" target="bbc-mirror">希腊议会抗议声中通过新的经济紧缩计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_indonesia_volcano" target="bbc-mirror">印尼锡纳朋火山喷发致7人死亡</a>
 </h2>
 <p>锡纳朋火山喷出的火山灰及烟尘升至3000米高空，火山灰冲向山脚的村庄。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160522_solar_impulse_ohio" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达俄亥俄州</a>
-</h2>
-<p>阳光动力二号历经16小时，1100公里的飞行，抵达美国中西部俄亥俄州，完成全球航行的第12站。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
