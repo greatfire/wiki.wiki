@@ -44,7 +44,7 @@
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">阿富汗称塔利班头目曼苏尔死于美军无人机袭击</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>过去两年间，当局拆除了浙江1200到1700座教堂的十字架。习近平最新的宗教政策强调宗教“中国化”，为消除对党的威胁，中共或进步一限制基督教等。                Mark Schiefelbein/Associated Press                去年，浙江台头镇一座新教教堂的十字架被政府工作人员拆下。                                    Sim Chi Yin for The New York Times                    2014年，温州一座官方认可的教堂举办的周日礼拜。中国目前有约6000万基督教徒。   ...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160523/c23vietnam/" target="nyt-mirror">美国将全面取消对越南武器禁运</a>
+</h2>
+<p>奥巴马在河内宣布，美国将全面解除对越南武器禁运，该禁令已执行50年。这一决定权衡了越南的人权记录和自卫需求，越南面临来自中国日益增加的威胁。                Doug Mills/The New York Times                周一，奥巴马总统和越南国家主席陈大光在越南首都河内的河内主席府。                河内——奥巴马总统周一在河内新闻发布会上说，美国已经同意彻底终止对越南的致命武器禁运。“美国将全面取消已对越南执行50年的军事设备贸易禁令，”奥巴马说。越南一直要求取消禁运。这个决定权衡了越南的人权记录和该国面对邻国中国日益增加的威胁的自卫需...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160522/c22beijingriots-1976/" target="nyt-mirror">西方记者目击四·五天安门事件</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160520/c20plane/" target="nyt-mirror">埃及发现失事客机乘客个人物品和飞机残骸</a>
 </h2>
 <p>埃及军方发言人说，已在地中海发现埃航804航班乘客的物品和飞机残骸，位于亚历山大港以北180英里处。这架空客A320上当时至少有66人。                Raphael Satter/Associated Press                                开罗——埃及军方称，失事埃及航空客机的残骸周五在地中海被发现。客机发生意外时，机上至少有66人。埃航804航班是一架空中客车A320喷气式客机。周四凌晨，这架飞机在从巴黎飞往开罗的途中从雷达上消失。相关方面展开了大规模搜寻残骸的努力。一名埃及军方发言人周五在Facebook上说，军方的飞机和船只发现了“乘...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160520/t20nokia/" target="nyt-mirror">富士康接盘，诺基亚能否东山再起</a>
-</h2>
-<p>台湾科技巨头富士康和芬兰公司HMD Global宣布，将以3.5亿美元购买微软的功能手机分部，诺基亚品牌手机有望回归。新的诺基亚手机将改头换面，采用安卓系统。                Sean Gallup/Getty Images                去年，使用Windows系统的诺基亚Lumia手机在德国销售。目前出现了重振诺基亚手机和平板电脑的最新尝试。近20年前，诺基亚是全球最大的智能手机生产商，市值达到近2500亿美元的巅峰。                你会买诺基亚手机吗？这是台湾科技企业巨头富士康和芬兰公司HMD Global希望回答的问题。周三，这两家公司联手...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
