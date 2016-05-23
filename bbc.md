@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_toy_lego_violence" target="bbc-mirror">研究：玩具业“军备竞赛”令乐高变暴力</a>
+</h2>
+<p>新西兰研究人员表示，乐高产品变得愈来愈暴力，因为各家玩具制造商陷入“军备竞赛”，以便在数位时代吸引孩子的注意力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_who_zika_crisis" target="bbc-mirror">陈冯富珍：政策失误导致寨卡病毒传播</a>
 </h2>
 <p>世界卫生组织总干事陈冯富珍在日内瓦召开的世界卫生大会上说，在控制传播疾病昆虫的工作方面，有关方面在1970年代犯下了错误。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>南非官员表示，南非海军以涉嫌非法捕捞鱿鱼的罪名，扣留了3艘中国渔船，船上有大约100名船员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_austria_election_win" target="bbc-mirror">奥地利总统大选：独立候选人险胜极右派</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>最新数据显示今年4月朝鲜对中国的煤出口付运量大幅减少，表明中国在履行诺言，执行联合国对朝制裁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>交通大整治期间，上海封闭式机动车专用路中环线一处匝道因卡车侧翻造成损坏，引发网民关注。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160523_taiwan_china_520" target="bbc-mirror">观点：“520”后两岸关系恐趋螺旋下沉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
 </h2>
 <p>第69届法国戛纳电影节周日晚间举行颁奖仪式，79岁的英国导演肯·洛奇以《我是布莱克》获得最佳影片金棕榈奖，本次没有华语片入围，巩俐、李冰冰等影星仍共赴盛会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_thailand_school_dormitory_fire" target="bbc-mirror">泰国北部校园宿舍大火17名女学生死亡</a>
-</h2>
-<p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
