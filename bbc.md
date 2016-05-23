@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_wanda_spain_investment" target="bbc-mirror">中国首富王健林批评投资西班牙大厦阻力</a>
+</h2>
+<p>中国开发商王健林在官方媒体节目上首次评论收购马德里西班牙大厦事件，对当地民间与政界阻力提出批评。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_humanitarian_summit_istanbul" target="bbc-mirror">伊斯坦布尔将召开联合国世界人道主义峰会</a>
 </h2>
 <p>联合国世界人道主义峰会星期一（5月23日）将在伊斯坦布尔召开，来自全球的6000多名代表，将重新思索改善人道主义救援的方法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_greece_reform_vote" target="bbc-mirror">希腊议会抗议声中通过新的经济紧缩计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160521_fa_cup_final" target="bbc-mirror">曼联击败水晶宫赢得英足总杯冠军</a>
 </h2>
 <p>2015/16英格兰足总杯决赛周六（5月21日）在伦敦温布利球场举行，曼联在加时赛下半场进球，以2:1赢得足总杯冠军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160521_uk_immigrantion" target="bbc-mirror">英国警方拘留28名嫌疑非法移民</a>
-</h2>
-<p>英国朴茨茅斯警方拘留了藏在一辆载重大卡车里的28名嫌疑非法移民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
