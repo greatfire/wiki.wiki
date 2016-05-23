@@ -21,7 +21,7 @@
 </h2>
 <p>最近，英国首相卡梅伦的夫人萨曼莎说自己想买一辆汽车，于是卡梅伦就跑到当地的一家车行买了辆廉价二手车，让车行老板大感意外。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_london_underground_night_service" target="bbc-mirror">伦敦部分地铁线将实行周末24小时运营</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国大陆认为蔡英文“520”讲话“是一份没有完成的答卷”。两岸关系下阶段能否避免逆转倒退，球仍在蔡英文手上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_apple_foxconn_india" target="bbc-mirror">苹果计划扩展印度市场并设厂建销售网</a>
 </h2>
