@@ -44,7 +44,7 @@
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">阿富汗称塔利班头目曼苏尔死于美军无人机袭击</a>
 </h2>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_cks_memorial" target="bbc-mirror">台湾新政府称目前无计划拆除中正纪念堂</a>
+</h2>
+<p>新上任的台湾文化部长郑丽君在首次立法院接受质询的时候表示，目前并没有计划拆除在台北市的中正纪念堂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_shanghai_zhonghuan" target="bbc-mirror">上海中环线被卡车压坏 网友热议</a>
 </h2>
 <p>交通大整治期间，上海封闭式机动车专用路中环线一处匝道因卡车侧翻造成损坏，引发网民关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_kerry_myanmar_visit" target="bbc-mirror">美国国务卿克里访问缅甸会晤昂山素季</a>
 </h2>
 <p>美国国务院称，克里此行旨在推动缅甸进一步民主改革和经济改革，不过会谈后的记者会被问及敏感的“罗兴亚人”问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_indonesia_volcano" target="bbc-mirror">印尼锡纳朋火山喷发致7人死亡</a>
-</h2>
-<p>锡纳朋火山喷出的火山灰及烟尘升至3000米高空，火山灰冲向山脚的村庄。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
