@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160523/c23heng/" target="nyt-mirror">美国重返越南（漫画）</a>
+</h2>
+<p>作为“转向亚洲”战略的一部分，美国总统奥巴马对越南展开为期三天的国事访问。越战40年后，美越双方试图重新建立国防和经济联系。                                                越战40多年后，奥巴马正致力于同这个国家的社会主义执政者加强国防和经济方面的联系。越南战争曾在美国国内引起争议。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23security/" target="nyt-mirror">埃航失事航班曾遭政治活动人士破坏</a>
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160520/c20taiwan/" target="nyt-mirror">蔡英文和中国大陆会有“蜜月期”吗？</a>
 </h2>
 <p>蔡英文就职后，如何处理与中国大陆的关系受到密切关注。遣送台湾公民、在台湾海峡举行军演等举动表明，中国将向蔡领导的新一届政府施加更大压力。                Pool photo by Taipei Photojournalists Association                周五，在中华民国总统府，台湾总统蔡英文在主持新内阁的宣誓仪式。                                    Isaac Lawrence/Agence France-Presse — Getty Images                    亲民主支持者在就职仪式会场之...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160520/t20wit-airport/" target="nyt-mirror">中国机场设立女性专用安检通道</a>
-</h2>
-<p>政府认为女性不希望被男性搜身检查，因此专用通道内的安检人员均为女性。此外，安检人员指出女性携带化妆品旅行，需要更加仔细检查，区别对待有利于提升通行速度。                Lia Kantrowitz                                                                                            毛泽东曾说“妇女能顶半边天”，但是中国女性却常常被限制得死死的。与男人相比，她们拿着更低的工资，必须更早退休，而且占据着较少的领导职位。目前，中国的机场运营者正在为女性设立一个专用的安检通道——也会有人说...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
