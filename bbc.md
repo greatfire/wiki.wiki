@@ -75,7 +75,7 @@
 </h2>
 <p>新上任的台湾文化部长郑丽君在首次立法院接受质询的时候表示，目前并没有计划拆除在台北市的中正纪念堂。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_shanghai_zhonghuan" target="bbc-mirror">上海中环线被卡车压坏 网友热议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国苹果公司首席执行官库克在印度阐述苹果在印度市场的发展规划。苹果的主要代工厂富士康今年计划在印度投资建厂</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160523_cr_usa_election" target="bbc-mirror">点评中国：美国大选中的中国“结”</a>
 </h2>
