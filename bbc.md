@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马周一（23日）在访越第一天宣布解除对越南的武器禁运。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>希腊议会是在欧元区一次重要会议举行前夕通过上述方案的，预料星期二在布鲁塞尔召开的欧元区财长会议将批准为希腊急需的一笔救援资金放行。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_obama_vietnam_visit" target="bbc-mirror">美国总统奥巴马抵达河内开始访问越南</a>
 </h2>
