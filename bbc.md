@@ -21,7 +21,7 @@
 </h2>
 <p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_wanda_spain_investment" target="bbc-mirror">中国首富王健林批评投资西班牙大厦阻力</a>
 </h2>

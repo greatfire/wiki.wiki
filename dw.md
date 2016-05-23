@@ -17,6 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ItA6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">范·德·贝伦在奥地利总统选举中最终胜出</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据媒体报道，奥地利独立候选人亚历山大·范·德·贝伦在总统大选第二轮投票中获胜。奥地利当地媒体以及英国BBC周一报道称，邮寄选票的计票结束后，范·德·贝伦战胜了奥地利自由党候选人霍夫尔。周日常规选票计票结束时，两名候选的得票率一度非常接近，霍夫尔以微弱优势领先。以至于今天开始计票的70万张邮政选票成为决定胜负的关键。在第一轮投票中，右翼政治家霍夫尔获得35%的支持率，比范·德·贝伦领先14个百分点。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1It42?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“瓦尔特”离世 享年83岁</a>
 </h2>
 <p>
@@ -111,7 +122,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Isy7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚两沿海城市连环爆炸 逾百人丧生</a>
 </h2>
@@ -262,7 +273,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Isq5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">顶尖德产技术或将被中方收购</a>
 </h2>
@@ -702,46 +713,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsN5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人道援助需要宗教参与</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)人道援助峰会的主题，无外乎扶贫济困、协助难民，并籍此对伊斯兰极端势力釜底抽薪。要达成这些目标，宗教则是一个无法绕过的话题。</p>
-<p>
-周一(5月23日)，联合国人道援助峰会就将在伊斯坦布尔召开。许多出资方、各国政要也认识到了宗教在人道援助中的重要角色。宗教团体代表将在峰会的一个专门会议上，向国际社会阐述宗教在应对人道危机时能够发挥的作用。</p>
-<p>
-德国发展援助部长穆勒(Gerd Müller)也将参加这个专门会议。他对德国之声表示，在许多国家，宗教领袖都有着很高的社会地位；"我们必须利用这个潜能，同时也要认识到宗教会被暴力以及恐怖行为所利用。"穆勒指出，全球范围内，宗教团体在卫生、教育、食品供应、难民救济领域都发挥着重大作用，"全球80%的民众都信教，所以在许多议题上，我们不能与宗教对着干，而必须和他们合作。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19275247/17887090" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17887090_404,00.jpg" alt="Sierra Leon Ebola Beerdigung Opfer 14.08.2014" title="教职人员成功说服埃博拉疫区民众改变丧葬习俗"></a>
-<p>教职人员成功说服埃博拉疫区民众改变丧葬习俗</p>
-</div> <p>
-<b>教职人员说服疫区民众移风易俗</b></p>
-<p>
-国际伊斯兰信仰组织(IRW)德国分部的发言人科塞里(Nuri Köseli)则说："德国政府一定很乐于见到我们这样的组织。我们在叙利亚做了许多工作。"该组织分布于全球40多个国家，2014年的活动经费高达1.13亿欧元。它的合作伙伴则包括英国、瑞典等国的发展援助部、联合国相关机构、基督教团体等。</p>
-<p>
-该组织与天主教海外援助机构(CAFOD)则一份联合报告中指出，一年多前，西非的埃博拉疫情肆虐时，伊斯兰教以及基督教的教职人员说服了不少民众转变其丧葬风俗，有效地阻止了疫情的扩大；而各国政府以及联合国机构却没能做到这一点。</p>
-<p>
-报告指出，牧师以及阿訇对死者家属说，就算不接触遗体，死者也能有尊严地告别亲友；而正是在教职人员成功开展这一说服工作之后，感染率才开始下降。报告认为，如果宗教领袖能在疫情刚爆发之时就被纳入防控工作中来，就能拯救许多人的生命。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19275247/15917972" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15917972_401,00.jpg" alt="Symbolbild Islam in Deutschland Minarett der Fatih-Moschee in Essen" title="月光下的德国埃森市清真寺"></a>
-<p>月光下的德国埃森市清真寺</p>
-</div> <p>
-许多宗教团体参与人道援助工作已经有几十年的历史，每年有数以亿计的资金被投入于该领域。不过，各个宗教团体之间的人道援助合作并非亲密无间。本次联合国峰会上，便有一个重要的宗教救助团体没有受邀：沙特阿拉伯国际伊斯兰信仰组织(IIROSA)。该组织1979年由沙特王室建立，在提供人道援助的同时，也资助海外的清真寺建设。联合国方面认为，该组织还有支持伊斯兰极端势力之嫌疑。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
