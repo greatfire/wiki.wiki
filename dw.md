@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1It3H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟说话不算数  中欧或爆发贸易战？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟和中国之间可能会爆发一场贸易战争，尤其会波及到德国经济和该国的汽车制造商。原因是欧洲拒绝承认中国的市场经济地位。这一地位将使中国免受反倾销诉讼。尤其在目前的钢铁危机中，中国被指由于其国内产能过剩而倾销钢铁产品。</p>
+<p>
+5月12日，欧洲议会议员以压倒性票数反对予以中国市场经济地位。中国官媒新华社随后指出，欧洲在最终决定是否予以中国这一地位之前还需三思。一名欧盟外交官在北京向德新社表示："最终可能会爆发一场贸易战争。双方语调变得尖锐。中国甚至称如有必要，将采取贸易惩罚措施。""中国方面表示或对欧洲公司采取报复性措施，这种具体的威胁也逐渐增多。"这名外交官继续说："中国指出：许多欧洲企业在中国盈利不少，这种情况可能会改变。他们还明确提到德国汽车公司。"</p>
+<p>
+德国经济和其汽车制造商尤其依赖中国市场。一名德国制造商的内部人士表示："如果中国把这一表态落实到行动，那么那些在德国本地生产的豪车进口到中国就会受到阻碍，或者在其他问题上，汽车商也可能遭遇官僚程序的为难。其他行业都有可能受到这些措施的影响。欧盟的外交官强调："他们可以任意调节拧紧螺丝的力度，用力的时候也能伤到人。"</p>
+<p>
+<b>进退两难</b></p>
+<p>
+欧洲议会通过表决后，欧盟陷入进退两难的境地。这些为数百万工作岗位操心的议员的投票结果虽然不具约束力，但是如果欧盟委员会想承认中国的市场经济地位，最终还是需要议员的认同。欧盟成员国对此意见不一。外交官由此担心，中国会采取攻势，专门针对那些持否定态度和犹豫不决的成员国。</p>
+<p>
+欧盟很难走出这条死胡同。按照中国2001年加入世贸组织时签署的协定书的第15条规定，到今年年底中国就可以自动获得市场经济地位。中国坚持要求，这一承诺应该在今年12月准时实现。大多数欧盟法律专家认为，如果欧盟拒不执行相关规定，中国可向世贸组织争端解决机制提出起诉，从法律角度而言，中国的位置更加强势。但是该解决机制将为期两年。</p>
+<p>
+<b>分歧巨大</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19277863/15822858" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15822858_404,00.jpg" alt="Magnet China Jörg Wuttke GERINGE AUFLÖSUNG" title="在华欧盟商会主席武特克（资料图片）"></a>
+<p>在华欧盟商会主席武特克（资料图片）</p>
+</div>
+<p>这场争端也将使召开在即的德中政府磋商蒙上阴影。德国总理默克尔和其内阁将于6月13日出席在北京举行的磋商。欧盟的外交官表示："我们（中欧）之间分歧很大，很难架起桥梁。双方必须明白各自都要有所行动。时间越来越紧。"</p>
+<p>
+但是如果这一地位是中国应得的，那么中国为何要让步呢？《环球时报》近日发表社评抱怨道："其实市场经济地位的实际价值总的来说在贬值，全球193个联合国会员国中只有7个还没获得过这个头衔，说明它肯定'滥发过'"。"今天的世界贸易格局已经大变。中国已成为超级经济体和世界第一大贸易国，这个国家被划入7/193的另类贸易阵营，真是一项全球性虚伪认知的耻辱。"</p>
+<p>
+在华欧盟商会主席武特克（Jörg Wuttke）分析说："我估计还会有不少狠话。中国将发表各种有力的威胁言论，但是我们要顶住压力。因为中国也会有损失：毕竟中国现在在欧洲的投资是我们在中国投资的两倍还多。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IsyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"2047艺术品"突遭港局"腰斩"</a>
 </h2>
 <p>
@@ -776,142 +816,6 @@ rechts
 文章随后写道，中国对于其法律立场（"一切都是我们的"）并不自信，单从北京不肯参加和承认海牙国际法庭针对南海问题的仲裁就可以看出来。"而当北京提到谈判时，其指的是谈判桌上的每一位都应接受中方的立场。"</p>
 <p>
 <i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsJA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：土耳其阻止高学历难民进入欧盟</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据德国《明镜》报道，土耳其不允许高学历的叙利亚难民进入欧盟，而将通往欧盟的许可证发放给许多处于艰难状况下的难民。多国政府已对此提出批评。</p>
-<p>
-《明镜》援引欧盟的一场内部会议表示，在欧盟与土耳其难民协议框架之下，土耳其不让高学历叙利亚难民进入欧盟，而打算将许多"受了重伤的或者低学历的难民"送出境，这让多个欧盟国家感到恼火。</p>
-<p>
-德国、荷兰和卢森堡均表示，过去几个礼拜，土耳其当局多次撤销了已经发出的出境许可证，这些难民之中包括技术工人、工程师或者医生等具备高学历的人士。</p>
-<p>
-《明镜》的这篇文章还指出，土耳其已告知联合国难民署（UNHCR），叙利亚学者不允许离开土耳其。据称，土耳其在与欧盟签署难民条约时候提出的条件包括，土耳其有权利选择哪些叙利亚人可以出境，这个条件得到了满足。通常来讲，联合国难民署负责挑选纳入安置计划的难民。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19162955">
-<div class="mediaItem" data-media-id="19162955">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160404_002_lesbos_01f_sd"><input type="hidden" name="file_duration" value="108"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="前途未卜：欧盟开始遣返难民"><input type="hidden" name="media_id" value="19162955"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160404_002_lesbos_01f.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:48</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>前途未卜：欧盟开始遣返难民</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1681/19162955">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IP9v%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91+http%3A%2F%2Fdw.com%2Fp%2F1IP9v%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Weibo-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Renren-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Digg-sharing&title=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91%2Fav-19162955%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C%EF%BC%9A%E6%AC%A7%E7%9B%9F%E5%BC%80%E5%A7%8B%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91', '19162955', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1IP9v</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>前途未卜：欧盟开始遣返难民</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>官方上，联合国难民署秉持着缩短程序的原则，"与土耳其和接收国家"进行商定，不过该机构的员工曾向《明镜》透露， 在实际操作中，他们只是给土耳其送来的名单盖章。</p>
-<p>
-欧盟与土耳其就难民政策
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E6%9B%BF%E4%BB%A3%E6%96%B9%E6%A1%88/a-19246871">达成协议</a>，所有在今年3月20日以后非法进入希腊的难民都将被送回土耳其，而作为回报，欧盟每遣返一名难民到土耳其，就会从土耳其接收一名叙利亚难民。同时，欧盟还承诺将给土耳其拨款数十亿安置难民。因这些措施，从爱琴海涌向欧盟的难民数量急剧下降。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
