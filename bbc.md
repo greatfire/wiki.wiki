@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_china_vietnam_us_embargo_lift" target="bbc-mirror">中国希望越美关系“有利于地区和平稳定”</a>
+</h2>
+<p>美国总统奥巴马访问越南首日宣布解除对越南的武器禁运，中国表示希望越南和美国关系发展有利于地区和平稳定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_cks_memorial" target="bbc-mirror">台湾新政府称目前无计划拆除中正纪念堂</a>
 </h2>
 <p>新上任的台湾文化部长郑丽君在首次立法院接受质询的时候表示，目前并没有计划拆除在台北市的中正纪念堂。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马周一（23日）在访越第一天宣布解除对越南的武器禁运。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_austria_president_election" target="bbc-mirror">奥地利总统选举投票结束 极右翼政党胜算大</a>
 </h2>
 <p>此次奥地利总统将从极右翼自由党候选人诺贝特·霍弗和左翼绿党候选人亚历山大·范德贝览中产生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_kerry_myanmar_visit" target="bbc-mirror">美国国务卿克里访问缅甸会晤昂山素季</a>
-</h2>
-<p>美国国务院称，克里此行旨在推动缅甸进一步民主改革和经济改革，不过会谈后的记者会被问及敏感的“罗兴亚人”问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
