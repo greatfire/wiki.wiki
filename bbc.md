@@ -39,7 +39,7 @@
 </h2>
 <p>如果最大的可能是下一任美国总统更不好打交道，那么中国最好的策略就是在她/他上台之前最大程度地改善自己的谈判地位。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_northkorea_funeral_kang" target="bbc-mirror">朝鲜为对美外交核心人物姜锡柱举行国葬</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>《金融时报》周一（5月23日）刊登社评，论及美国与越南关系热络，尽释前嫌之际，却有煽动新冲突的危险。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160523_fooc_learn_korean" target="bbc-mirror">记者来鸿：韩国语真比其他语言好学？</a>
 </h2>
 <p>韩国女作家获布克奖，奖金与英文翻译对半分，应该吗？人言，智者几小时即可认识韩国字，蠢人10天也能学会。真的吗？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_sunflower_movement_withdrawal" target="bbc-mirror">台湾行政院撤销对126名“太阳花运动”示威者提告</a>
 </h2>
