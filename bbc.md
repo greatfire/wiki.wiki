@@ -45,7 +45,7 @@
 </h2>
 <p>此次奥地利总统将从极右翼自由党候选人诺贝特·霍弗和左翼绿党候选人亚历山大·范德贝览中产生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_kerry_myanmar_visit" target="bbc-mirror">美国国务卿克里访问缅甸会晤昂山素季</a>
 </h2>
