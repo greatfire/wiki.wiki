@@ -554,7 +554,7 @@
 本周稍后，奥巴马还将到访日本，出席七国集团（G7）峰会。奥巴马将是到访日本广岛的首位美国总统。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：解除对越南的武器禁运 并非因为中国</a>
 </h2>
@@ -586,7 +586,7 @@
 本周稍后，奥巴马还将到访日本，出席七国集团（G7）峰会。奥巴马将是到访日本广岛的首位美国总统。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Isho?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利大选第二轮投票难分轩轾</a>
 </h2>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_london_underground_night_service" target="bbc-mirror">伦敦部分地铁线将实行周末24小时运营</a>
+</h2>
+<p>伦敦新任市长萨迪克·汗宣布，从8月19日起，首都的两条地铁线将开始提供周五与周六全天24小时服务，借此带动伦敦夜间经济。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_toy_lego_violence" target="bbc-mirror">研究：玩具业“军备竞赛”令乐高变暴力</a>
 </h2>
 <p>新西兰研究人员表示，乐高产品变得愈来愈暴力，因为各家玩具制造商陷入“军备竞赛”，以便在数位时代吸引孩子的注意力。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>朝鲜为该国副总理的姜锡柱举行了国葬，最高领导人金正恩以署名花圈致祭，但是据称金正恩本人没有出席葬礼。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_eu_osborne_warning" target="bbc-mirror">英国财相：脱欧将导致经济衰退增幅大减</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_us_vietnam_arms_ban_lifted" target="bbc-mirror">奥巴马访越：宣布解除对越南武器禁运</a>
 </h2>
 <p>美国总统奥巴马周一（23日）在访越第一天宣布解除对越南的武器禁运。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
-</h2>
-<p>第69届法国戛纳电影节周日晚间举行颁奖仪式，79岁的英国导演肯·洛奇以《我是布莱克》获得最佳影片金棕榈奖，本次没有华语片入围，巩俐、李冰冰等影星仍共赴盛会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
