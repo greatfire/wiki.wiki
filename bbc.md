@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_northkorea_funeral_kang" target="bbc-mirror">朝鲜为对美外交核心人物姜锡柱举行国葬</a>
+</h2>
+<p>朝鲜为该国副总理的姜锡柱举行了国葬，最高领导人金正恩以署名花圈致祭，但是据称金正恩本人没有出席葬礼。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160523_press_review_us_vietnam" target="bbc-mirror">英媒：美越前嫌尽释 “旨在遏制中国”</a>
 </h2>
 <p>《金融时报》周一（5月23日）刊登社评，论及美国与越南关系热络，尽释前嫌之际，却有煽动新冲突的危险。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_wanda_spain_investment" target="bbc-mirror">中国首富王健林批评投资西班牙大厦阻力</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_tajikistan_referendum" target="bbc-mirror">塔吉克斯坦举行公投欲禁止宗教背景政党运作</a>
 </h2>
 <p>以穆斯林为主的中亚国家塔吉克斯坦在周日举行公投，决议是否禁止有宗教背景的政党，这被视为是总统扩权的手段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_us_taliban_strike" target="bbc-mirror">阿富汗情报机构证实塔利班首领曼苏尔被杀</a>
-</h2>
-<p>美国国防部此前称，就任阿富汗塔利班武装首领不足一年的曼苏尔在美军一次无人机空袭行动中被炸死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
