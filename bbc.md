@@ -33,7 +33,7 @@
 </h2>
 <p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_nkorea_coal" target="bbc-mirror">数据显示四月朝鲜对华原煤出口大幅减少</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>菲律宾女演员贾克琳·乔斯获奖的新片与菲律宾新总统对待贩毒的严厉承诺有什么关系？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_china_vietnam_us_embargo_lift" target="bbc-mirror">中国希望越美关系“有利于地区和平稳定”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国总统奥巴马周一（23日）在访越第一天宣布解除对越南的武器禁运。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_cannes_2016" target="bbc-mirror">英国导演肯·洛奇夺戛纳电影节金棕榈奖</a>
 </h2>
