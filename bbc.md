@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_apple_foxconn_india" target="bbc-mirror">苹果计划扩展印度市场并设厂建销售网</a>
+</h2>
+<p>美国苹果公司首席执行官库克在印度阐述苹果在印度市场的发展规划。苹果的主要代工厂富士康今年计划在印度投资建厂</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160523_cr_usa_election" target="bbc-mirror">点评中国：美国大选中的中国“结”</a>
 </h2>
 <p>如果最大的可能是下一任美国总统更不好打交道，那么中国最好的策略就是在她/他上台之前最大程度地改善自己的谈判地位。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>第69届法国戛纳电影节周日晚间举行颁奖仪式，79岁的英国导演肯·洛奇以《我是布莱克》获得最佳影片金棕榈奖，本次没有华语片入围，巩俐、李冰冰等影星仍共赴盛会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_thailand_school_dormitory_fire" target="bbc-mirror">泰国北部校园宿舍大火17名女学生死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_china_economy_agriculture" target="bbc-mirror">去库存问题在前　中国放话不得损害农民利益</a>
 </h2>
 <p>中国新华社发文强调农村改革不得损害农民利益。媒体称有地方政府涉嫌为商品房去库存而强拆新建房屋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_usa_obama_to_visit_vietnam" target="bbc-mirror">奥巴马即将到访越南寻求加强南海战略联系</a>
-</h2>
-<p>美国总统奥巴马启程前往越南访问，预计将寻求加强两国军事和经济上的联系，以应对中国在南海逐渐增加的影响力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
