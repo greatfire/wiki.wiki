@@ -57,7 +57,7 @@
 </h2>
 <p>北京阵雨后出现了难得一见的双彩虹，在社交媒体上引起热烈反应。网友纷纷拍照上传，一片赞美声中也有调侃。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_jose_cannes" target="bbc-mirror">菲律宾“贩毒母亲”电影赢得戛纳大奖的背后</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>如果最大的可能是下一任美国总统更不好打交道，那么中国最好的策略就是在她/他上台之前最大程度地改善自己的谈判地位。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_northkorea_funeral_kang" target="bbc-mirror">朝鲜为对美外交核心人物姜锡柱举行国葬</a>
 </h2>
