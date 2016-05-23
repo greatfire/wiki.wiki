@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_sunflower_movement_withdrawal" target="bbc-mirror">台湾行政院撤销对126名“太阳花运动”示威者提告</a>
+</h2>
+<p>台湾民进党籍总统蔡英文新内阁上任，行政院长林全签署的第二份公文，是撤回对“太阳花运动”人士的刑事告诉。国民党表示此举“不尊重法治”。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_us_vietnam_arms_ban_lifted" target="bbc-mirror">奥巴马访越：宣布解除对越南武器禁运</a>
 </h2>
 <p>美国总统奥巴马周一（23日）在访越第一天宣布解除对越南的武器禁运。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160522_uk_manchester_united_mourinho" target="bbc-mirror">曼联准备聘用穆里尼奥为新主教练</a>
 </h2>
 <p>据BBC了解，曼联俱乐部已准备好聘用前切尔西主帅若泽·穆里尼奥接替范加尔执教球队，但两人至目前为止均拒绝正面回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160521_us_lgbt" target="bbc-mirror">美国两名女同性恋控告檀香山警方胜诉</a>
-</h2>
-<p>美国的两名女同性恋起诉夏威夷檀香山警方骚扰和错误逮捕她们，檀香山的一个法庭判决赔偿她们8万美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
