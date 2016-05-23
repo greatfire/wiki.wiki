@@ -63,7 +63,7 @@
 </h2>
 <p>中国大陆认为蔡英文“520”讲话“是一份没有完成的答卷”。两岸关系下阶段能否避免逆转倒退，球仍在蔡英文手上。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_apple_foxconn_india" target="bbc-mirror">苹果计划扩展印度市场并设厂建销售网</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>第69届法国戛纳电影节周日晚间举行颁奖仪式，79岁的英国导演肯·洛奇以《我是布莱克》获得最佳影片金棕榈奖，本次没有华语片入围，巩俐、李冰冰等影星仍共赴盛会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_thailand_school_dormitory_fire" target="bbc-mirror">泰国北部校园宿舍大火17名女学生死亡</a>
 </h2>
