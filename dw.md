@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Isho?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利大选第二轮投票难分轩轾</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）因为奥地利大选第一轮投票中，没有候选人获得绝对多数，周日（5月22日）该国进行了第二轮投票。根据截至目前的计票结果，右翼政治家诺伯特·霍夫尔（Nobert Hofer）和以独立身份参选的对手亚历山大·范·德贝伦（Alexander van der Bellen) 旗鼓相当。由此，近90万张的邮寄选票将会决定谁会成为下一任奥地利总统。预计周一下午会有最终结果。640万选民中约有14%的人通过邮寄选票的方式进行了投票。</p>
+<p>
+在还没有计入邮寄选票的情况下，现年45岁的奥地利自由党(FPÖ)候选人霍夫尔的得票率为51.9%，比起前绿党领导人范·德贝伦 的48.1%略微领先。</p>
+<p>
+今年72岁的经济教授范·德贝伦尤其在大城市里的支持率较高。而飞机技师霍夫尔则特别得到乡村居民的支持。今年选举的投票率达72%，明显高于2010年的总统大选。</p>
+<p>
+<b>欧洲他国紧张关注</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19276532/19276066" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19276066_404,00.jpg" alt="Die Flaggen von Österreich und der EU" title="奥地利将迎来首位来自右翼民粹主义政党的国家元首？"></a>
+<p>奥地利将迎来首位来自右翼民粹主义政党的国家元首？</p>
+</div>
+<p>欧洲其他国家密切关注此次奥地利的选举。奥地利自由党对外国移民及欧洲统一进程持批评态度。该党的日益壮大令欧盟和许多成员国政府感到忧虑。</p>
+<p>
+如果霍夫尔胜出，欧盟境内将迎来首位来自一个右翼民粹主义政党的国家元首。奥地利自由党主要从难民危机中获益。霍夫尔在竞选中通过反欧盟和收紧难民政策的要求得到大量支持。在他的网页上，霍夫尔宣称其最重要的政治工程就是保护边境。他认为欧盟和土耳其签署的难民协议是"灾难性的"。</p>
+<p>
+霍夫尔此前曾宣布，一旦当选将会比前任在更大程度上行使总统职权，其中包括在紧急状况下解散政府的权力。虽然理论上奥地利总统拥有这项权力，但是以传统而言，该国总统主要起到一种象征性的作用。范·德贝伦则拥护自由的难民政策，并自称是"支持欧盟的"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马开始对越南的访问</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周一（5月23日）为迎接这位美国总统的到来，越南铺起了红地毯。奥巴马抵达河内后，在那里会见了越南国家主席陈大光。稍后，还将同越共中央总书记阮富仲会面。去年7月阮富仲曾到访华盛顿。</p>
+<p>
+奥巴马访越值得关注的焦点仍是南海局势议题。中国宣称拥有南中国海80%的主权，其中也包括紧邻越南海岸附近海域。河内不接受中国对资源丰富的南中国海宣布拥有主权,提出强烈抗议。</p>
+<p>
+另外，预计双方还将就安全、防务、经贸，以及"跨太平洋战略伙伴关系协议（TPP）"的批准与落实程序等议题讨论。</p>
+<p>
+美国副国家安全顾问罗兹（Ben Rhodes）上周在奥巴马出访前表示，白宫尚未就解除禁运一事最后敲定，但是他估计奥巴马总统应该会在此次访问期间与越南方面就此进行讨论。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19276530/19276458" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19276458_401,00.jpg" alt="Vietnam Besuch US-Präsident Barack Obama" title="奥巴马抵达河内机场"></a>
+<p>奥巴马抵达河内机场</p>
+</div> <p>
+作为奥巴马帮助东南亚国家抗衡中国的努力之一，美国在2014年部分取消了自从越南战争结束以来对越实施的武器禁运，允许该国购买用于海上安全的防卫性武器。而中国对该项决定表示不满。</p>
+<p>
+本周稍后，奥巴马还将到访日本，出席七国集团（G7）峰会。奥巴马将是到访日本广岛的首位美国总统。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Isbd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利总统大选第二轮 右翼政治家有望胜出</a>
 </h2>
 <p>
@@ -1056,89 +1118,6 @@ rechts
 截至目前，白宫方面已在关闭近一个小时后重新开放。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Is7i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及客机坠毁前疑有火警</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)航空专家范贝维登(Tim van Beverdn)在接受德国之声英文电视频道采访时表示，民航客机在飞行时会不断向地面发送一些有关机上设备的运行参数。从目前掌握的信息来看，MS804航班从雷达屏幕上失踪前数分钟，飞机曾向地面发送过火警信息。范贝维登说：“系统发送给航空公司的信息很明确，卫生间内检测到了烟雾；一分钟后，电子设备舱也出现了火警。再过了两分钟，飞行控制系统故障。”</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19274283">
-<div class="mediaItem" data-media-id="19274283">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="je/je20160520_InterviewVanBeveren20E_sd"><input type="hidden" name="file_duration" value="237"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="航空专家范贝维登接受德国之声采访"><input type="hidden" name="media_id" value="19274283"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/je/je20160520_InterviewVanBeveren20E_image_512x288_3.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">03:57</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>航空专家范贝维登接受德国之声采访</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-<strong>继续搜索残骸</strong></p>
-<p>
-埃及航空公司总裁莫斯莱姆(Safwat Moslem)表示，目前正在地中海进行的搜索工作异常艰难。他说，如果有必要，搜索范围还将进一步扩大。目前的搜索半径是40英里(64公里)。</p>
-<p>
-希腊国防部长卡门诺斯（Panos Kammenos）此前表示，根据雷达精确定位显示，这架A320型客机坠入了喀帕苏斯岛和埃及海岸之间的海域。他还透露，飞机先是在空中进行了多次回旋和上下翻转，最终在埃及时间凌晨2:30失去控制，从雷达显示屏上消失。</p>
-<p>
-陆地与驾驶舱机组人员的最后一次联络是飞机失联前几分钟。希腊空中监管部门透露，当时飞行员"没有提出任何疑问"。飞机当时正飞行到希腊克里特岛东南部，距离埃及海岸约280公里。</p>
-<p>
-欧洲空间局(ESA)公布的一张卫星照片则显示了海面上一条长约2公里的阴影，大约位于失事飞机失联前位置东南方40公里。欧空局认为，这一阴影可能就是飞机残骸中溢出的油迹。搜救队伍目前已经掌握了这一信息。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19274294/19273936" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19273936_404,00.jpg" alt="Ägypten Egypt Air Suche" title="驻塞浦路斯的英国皇家空军基地也派出飞机协助搜索。"></a>
-<p>驻塞浦路斯的英国皇家空军基地也派出飞机协助搜索。</p>
-</div> <p>
-除了埃及，希腊、法国等国也参与了对失事飞机的搜索工作。希腊国防部长卡门诺斯表示，一艘法国特种船只正在目标海域搜索海底的残骸。</p>
-<p>
-此前，搜救人员已经在亚历山大港以北290公里处发现了一些残骸，其中包括遗体、座椅、履行箱等物品。埃及军方的一名专家哈拉比(Hisham al-Halaby)表示，该海域的水非常深。目前，失事飞机的黑匣子依然没有找到。</p>
-<p>
-<b>奥朗德：不排除任何假设</b></p>
-<p>
-埃及政府认为坠机的原因很大可能是遭受了袭击。埃及民航部长法西（Sherif Fathi）表示，在一份详细调查报告出来之前，不能对失事原因下定论。但他指出，恐怖袭击导致飞机坠毁的可能性要比技术故障的可能性更大。</p>
-<p>
-法国外长艾罗(Jean-Marc Ayrault)表示，飞机失事的原因还并不清楚，"不应过快地下定论"。法国总统奥朗德则表示，"不排除任何假设"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Is8I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府确认30款柴油车型尾气排放超标</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)德国交通部没有透露具体是哪些车型的排放超标，也没有指出涉事车企是否来自德国。发言人表示，在大众"尾气门"事件曝光后，联邦机动车管理局受委托对市场上的众多车型进行检查，今后还将发布详细的调查报告。不过，这名发言人并没有透露报告的具体发布日期，只是表示检查还在持续进行中。</p>
-<p>
-一周前，德广联以及《明镜周刊》就曾披露，德国欧宝的1.6升赛飞利柴油车型的二氧化碳排放比厂商标称值高出16.5%。德国绿党议员克里舍(Oliver Krischer)表示，由于目前只有一款车型的具体排放超标数据，联邦政府应当尽快发布完整的调查报告，"每个公民都有获知调查结果的权利"。</p>
-<p>
-曾为一些环保组织进行汽车尾气调查工作的汽车业专家弗里德里希(Axel Friedrich)此前则对媒体表示，市面上车型的二氧化碳排放量，普遍比厂商标称值高出40%~72%不等。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
