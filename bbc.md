@@ -99,7 +99,7 @@
 </h2>
 <p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_wanda_spain_investment" target="bbc-mirror">中国首富王健林批评投资西班牙大厦阻力</a>
 </h2>
