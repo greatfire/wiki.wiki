@@ -56,7 +56,7 @@
 </h2>
 <p>过去两年间，当局拆除了浙江1200到1700座教堂的十字架。习近平最新的宗教政策强调宗教“中国化”，为消除对党的威胁，中共或进步一限制基督教等。                Mark Schiefelbein/Associated Press                去年，浙江台头镇一座新教教堂的十字架被政府工作人员拆下。                                    Sim Chi Yin for The New York Times                    2014年，温州一座官方认可的教堂举办的周日礼拜。中国目前有约6000万基督教徒。   ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160523/t23travel-egypt/" target="nyt-mirror">航空旅行还安全吗？你需要知道的几件事</a>
 </h2>
