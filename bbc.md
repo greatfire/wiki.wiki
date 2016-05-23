@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马访问越南首日宣布解除对越南的武器禁运，中国表示希望越南和美国关系发展有利于地区和平稳定。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_cks_memorial" target="bbc-mirror">台湾新政府称目前无计划拆除中正纪念堂</a>
 </h2>
