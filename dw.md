@@ -264,7 +264,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IsyZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"2047艺术品"突遭港局"腰斩"</a>
 </h2>
@@ -522,7 +522,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：解除对越武器禁运并非因为中国</a>
 </h2>
