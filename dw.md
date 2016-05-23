@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1It9L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：南中国海上的“红色对手”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）周一，美国总统奥巴马访问越南，宣布结束对该国的武器禁运。德语媒体纷纷关注了这一决定对中美关系以及南中国海局势的影响。n-tv新闻台在线版发表了其驻新加坡记者撰写的文章，指出奥巴马此举是在向中国和俄罗斯"发出信号"。</p>
+<p>
+在简要报道奥巴马访越行程之后，作者评述道："在南中国海紧张局势的背景之下，解除武器禁运具有特别的意义。……过去，越南最重要的武器来源国是俄罗斯，比如核潜艇。由于越南目前有意对其海军进行装备的更新换代，而军事制裁措施的取消使其获得了新的前景。"</p>
+<p>
+文章将中国和越南这两个充满矛盾的共产主义国家称为"红色对手"："这个东南亚国家虽然在经济上严重依赖于中国，而且两国政府在意识形态上有紧密的亲缘关系，但是河内政府却坚持自己对于'东越南海'的领土要求，不愿意面对北京作出任何主权上的让步。 "</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19278239/19276471" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19276471_401,00.jpg" alt="Vietnam Besuch US-Präsident Barack Obama" title="越南国家主席陈大光设仪仗队欢迎奥巴马总统来访"></a>
+<p>越南国家主席陈大光设仪仗队欢迎奥巴马总统来访</p>
+</div> <p>
+正是为了在与中国的主权争端中赢得更多底气和坚强后盾，越南近年来与华盛顿越走越近。而积极推行其亚太战略部署的美国也主动伸出合作之手。作者接着写道："华盛顿之所以满足了越南对于购买先进武器的愿望，也和跨太平洋伙伴关系协定（TPP）有关。河内方面很早就表达了参与这一框架协议的积极性，而且也表示出配合相关要求，对经济进行自由化改革，进一步向外国投资开放的意愿。而中国则不会成为该自由贸易协定的成员。"</p>
+<p>
+<b>南中国海，错综复杂的一盘棋</b></p>
+<p>
+《新苏黎世报》周一发表的文章则指出，在南中国海局势日益紧张，中国的影响力日益强大的背景下，美国并不是越南在寻找合作伙伴过程中的唯一目标："为了降低在经济上对中国的依赖性，越南还和韩国、日本建立了紧密的合作关系。包括老盟友莫斯科那边的联系也重新热络起来，和美国人一样，俄罗斯也对越南具有重要战略意义的金兰湾海港的使用权十分感兴趣。"</p>
+<p>
+德国左派报纸《新德意志报》（Neues Deutschland）则在周一发表的文章中指出："与冷战时期不同，如今即使是美国也不能过分地惹怒中国。各国经济之间的联系是如此的紧密。越南和中国之间也是如此。即使有再多的问题存在，中国仍然和越南的主要经济和政治伙伴。一名越南的政治学家一语中的：越南应该'和西方拉近关系，但还是应该和中国更近'。"</p>
+<p>
+<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ItA6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">范·德·贝伦在奥地利总统选举中最终胜出</a>
 </h2>
 <p>
@@ -26,7 +57,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1It42?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“瓦尔特”离世 享年83岁</a>
 </h2>
@@ -348,7 +379,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：解除对越武器禁运并非因为中国</a>
 </h2>
@@ -668,54 +699,6 @@
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IsP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“卷福”等众明星反对脱欧 劝英国莫成“局外人”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）距离6月23日的公投只有一个多月了。在周六（5月21日）的G7财长峰会上，七大工业国家的财长对英国脱欧提出警告，称这将影响经济增长，增加不稳定因素。</p>
-<p>
-同样反对英国脱欧的还有不少英国影视界人士。近300名演员、音乐家等颇具影响力的英国文艺界人士在一封题为"英国留在欧洲更强"（Britain Stronger In Europe）的公开信中称，选择退欧将会让英国成为"从一旁呼喊的局外人"。</p>
-<p>
-<b>大明星们的呼吁</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19275375/19166060" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19166060_404,00.jpg" alt="Bildergalerie Punk & Mode" title="英国著名时装设计师维维安·韦斯特伍德"></a>
-<p>英国著名时装设计师维维安·韦斯特伍德</p>
-</div> <p>
-这封公开信的签署者中有《神探夏洛克》的主演本尼迪克特·康伯巴奇（Benedict Cumberbatch/被中国观众俗称"卷福"）、《X战警》中的"超级英雄"帕特里克·斯图尔特（Patrick Stewart）、裘德·洛（Jude Law）和凯拉·奈特利（Keira Knightley）等大明星。此外，也包括英国著名谍报小说作家约翰·勒卡雷（John le Carre）、英国著名时装设计师维维安·韦斯特伍德（Vivienne Westwood），以及《贫民窟的百万富翁》的导演丹尼·博伊尔（Danny Boyle）等人。</p>
-<p>
-他们在信中写道，很多有创意的项目当时如果没有欧盟的财政支持或者跨境合作，根本就无法实现。他们说，"如果离开，将会严重削弱"英国在创意产业的成就。</p>
-<p>
-"从莎士比亚到大卫·鲍伊，英国的创造力感染、影响着全世界。我们相信，英国作为欧盟的一部分有利于促进其在世界舞台的领导作用。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19275375/19222534" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19222534_404,00.jpg" alt="Flaggen EU und Großbritannien Symbol Brexit"></a>
-
-</div> <p>
-<b>脱欧阵营的反驳</b></p>
-<p>
-为了更好传递艺术家们发出的这一讯息，英国首相卡梅伦周五（5月20日）与一些主张英国留在欧盟的明星一起前往伦敦的艾比路录音室，这里曾是披头士、平克·弗洛伊德等众多世界顶级乐队的录音地。</p>
-<p>
-事实上，卡梅伦曾多次提出警告，表示脱欧会影响英国经济。而支持脱欧一方则声称，退出欧盟可以节省开支，在外来移民方面英国会有更大的控制力。</p>
-<p>
-支持脱欧阵营中也不乏文艺界名流，例如知名影星迈克尔·凯恩（Michael Caine）、谁人乐队（The Who）主唱罗杰·多特里（Roger Daltrey），以及《纸牌屋》（该书被两次改编成为同名电视剧）的作者、英国上议院议员迈克尔·多布斯（Michael Dobbs）。</p>
-<p>
-多布斯说，英国的创意产业正在蓬勃发展，其原因在于英国基因里的天赋，而不是欧盟。他说，"欧盟正在走向失败，这个梦想已经不复存在。而我们必须离开而前行"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
