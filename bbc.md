@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_austria_election_win" target="bbc-mirror">奥地利总统大选：独立候选人险胜极右派</a>
+</h2>
+<p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
 </h2>
 <p>北京阵雨后出现了难得一见的双彩虹，在社交媒体上引起热烈反应。网友纷纷拍照上传，一片赞美声中也有调侃。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>台湾民进党籍总统蔡英文新内阁上任，行政院长林全签署的第二份公文，是撤回对“太阳花运动”人士的刑事告诉。国民党表示此举“不尊重法治”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_us_vietnam_arms_ban_lifted" target="bbc-mirror">奥巴马访越：宣布解除对越南武器禁运</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_greece_reform_vote" target="bbc-mirror">希腊议会抗议声中通过新的经济紧缩计划</a>
 </h2>
 <p>希腊议会是在欧元区一次重要会议举行前夕通过上述方案的，预料星期二在布鲁塞尔召开的欧元区财长会议将批准为希腊急需的一笔救援资金放行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160522_obama_vietnam_visit" target="bbc-mirror">美国总统奥巴马抵达河内开始访问越南</a>
-</h2>
-<p>美国总统奥巴马星期日（5月22日）抵达河内，开始对越南为期三天的访问，成为越战结束之后第三位访问越南的在任美国总统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
