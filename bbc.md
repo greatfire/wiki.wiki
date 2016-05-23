@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160523_taiwan_china_520" target="bbc-mirror">观点：“520”后两岸关系恐趋螺旋下沉</a>
+</h2>
+<p>中国大陆认为蔡英文“520”讲话“是一份没有完成的答卷”。两岸关系下阶段能否避免逆转倒退，球仍在蔡英文手上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_apple_foxconn_india" target="bbc-mirror">苹果计划扩展印度市场并设厂建销售网</a>
 </h2>
 <p>美国苹果公司首席执行官库克在印度阐述苹果在印度市场的发展规划。苹果的主要代工厂富士康今年计划在印度投资建厂</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>泰国北部一所学校宿舍发生大火，导致至少17名女学生死亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_wanda_spain_investment" target="bbc-mirror">中国首富王健林批评投资西班牙大厦阻力</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160522_solar_impulse_ohio" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达俄亥俄州</a>
 </h2>
 <p>阳光动力二号历经16小时，1100公里的飞行，抵达美国中西部俄亥俄州，完成全球航行的第12站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160522_china_economy_agriculture" target="bbc-mirror">去库存问题在前　中国放话不得损害农民利益</a>
-</h2>
-<p>中国新华社发文强调农村改革不得损害农民利益。媒体称有地方政府涉嫌为商品房去库存而强拆新建房屋。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
