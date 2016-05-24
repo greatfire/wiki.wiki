@@ -57,7 +57,7 @@
 </h2>
 <p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南年轻人中刮起“奥巴马旋风”</a>
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_france_strikes" target="bbc-mirror">法国反新劳工法大罢工影响20%加油站</a>
 </h2>
