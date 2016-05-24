@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_ana_cook_apple_india_trip" target="bbc-mirror">观察：苹果库克印度访问究竟想要什么？</a>
+</h2>
+<p>据印度总理府声明说，库克同莫迪会谈中介绍了苹果公司在印度的发展规划，探讨了在印度设厂和建立零售网的可能性。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_crash_forensics" target="bbc-mirror">埃及当局否认埃及客机因爆炸失事报道</a>
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
@@ -130,12 +136,6 @@
 <p>韩国政府证实，再有一家朝鲜驻华餐厅员工集体出逃，准备前往韩国。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_iran_india_port_deal" target="bbc-mirror">印度与伊朗签订“历史性”港口合作协议</a>
-</h2>
-<p>印度总理莫迪访问伊朗，在与伊朗总统鲁哈尼会面后，莫迪宣布将与伊朗展开关键港口合作项目，进一步打通从印度至中亚的通道。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
