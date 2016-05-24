@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_myanmar_jade_mines_landslide" target="bbc-mirror">缅甸克钦玉矿泥石流已经造成至少12人死亡</a>
+</h2>
+<p>这起灾难发生在北部克钦邦的小镇帕敢（Hpakant）。每年，当地人从帕敢采出数十亿美元的玉石，其中的大部分供应给中国市场。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160524_press_review_china_academic" target="bbc-mirror">英媒：遭受打击 中国知识分子被迫出国</a>
 </h2>
 <p>《卫报》周二（5月24日）网络版刊登报道，从腾彪的经历讲述越来越多中国知识分子出走海外的现状。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_china_vietnam_us_embargo_lift" target="bbc-mirror">中国希望越美关系“有利于地区和平稳定”</a>
 </h2>
 <p>美国总统奥巴马访问越南首日宣布解除对越南的武器禁运，中国表示希望越南和美国关系发展有利于地区和平稳定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_cks_memorial" target="bbc-mirror">台湾新政府称目前无计划拆除中正纪念堂</a>
-</h2>
-<p>新上任的台湾文化部长郑丽君在首次立法院接受质询的时候表示，目前并没有计划拆除在台北市的中正纪念堂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
