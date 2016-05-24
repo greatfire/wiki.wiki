@@ -50,7 +50,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itpj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国融入法案呼之欲出</a>
 </h2>
@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itj9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遇害中国女生案：警方逮捕两名嫌犯</a>
 </h2>
@@ -311,7 +311,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItS3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利当选总统范德贝伦其人</a>
 </h2>
@@ -416,7 +416,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItLx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马说“无关中国”，中国媒体回应“你说谎”</a>
 </h2>
