@@ -39,7 +39,7 @@
 </h2>
 <p>香港每年有大量动物被遗弃，未来又因修例而可能会出现大量动物繁殖场，动物的福祉再度引起关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160524_press_review_china_academic" target="bbc-mirror">英媒：遭受打击 中国知识分子被迫出国</a>
 </h2>
@@ -57,13 +57,19 @@
 </h2>
 <p>美国总统奥巴马在越南访问三天，期间与美国著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐。这顿饭局才花了6美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子的“六大发现”</a>
+</h2>
+<p>美国总统奥巴马在越南访问期间与著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐，花了6美元。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_obama_vietnam_activists" target="bbc-mirror">奥巴马访越第二日：数名异见人士被禁止会面</a>
 </h2>
 <p>在解除对武器禁运后，美国总统奥巴马访问越南第二日，会见数名异见人士，但有数个公民团体被禁止与奥巴马会面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_north_korea_restaurant_defection_south_korea" target="bbc-mirror">韩国证实再有朝鲜驻外餐厅员工出逃</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_austria_election_win" target="bbc-mirror">奥地利总统大选：独立候选人险胜极右派</a>
 </h2>
 <p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_nkorea_coal" target="bbc-mirror">数据显示四月朝鲜对华原煤出口大幅减少</a>
-</h2>
-<p>最新数据显示今年4月朝鲜对中国的煤出口付运量大幅减少，表明中国在履行诺言，执行联合国对朝制裁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
