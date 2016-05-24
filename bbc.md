@@ -57,7 +57,7 @@
 </h2>
 <p>若不是央级媒体连续报道李元芳“跪教8年”事迹，在她身边的笔者还会蒙在“鼓”里。这个“鼓”导致李元芳的事迹“窖藏8年”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tour_de_france_security" target="bbc-mirror">法国将派特种部队保卫环法自行车赛</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>近百万住在英国的英联邦国家公民有权投票决定英国是否脱离欧盟。“英联邦选民”会怎么投这一票呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南刮起一股“奥巴马旋风”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>前英国著名摇滚乐队甲壳虫（Beatles，或译披头士）成员保罗·麦卡特尼勋爵表示，乐队解散后自己感到抑郁，甚至考虑过彻底放弃音乐。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_myanmar_jade_mines_landslide" target="bbc-mirror">缅甸克钦玉矿泥石流已经造成至少12人死亡</a>
 </h2>
