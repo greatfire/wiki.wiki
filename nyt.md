@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24xp-jolie/" target="nyt-mirror">安吉丽娜·朱莉出任伦敦政经学院客座教授</a>
+</h2>
+<p>伦敦政经学院证实，演员安吉丽娜·朱莉·皮特将担任一项硕士课程的客座教授，同时加盟该校的妇女、和平与安全中心，参与讲学与研讨会。她还一直担任联合国难民署特使。                Jeff Overs/BBC, via Associated Press                上周，身为联合国难民署特使的演员安吉丽娜·朱莉·皮特在伦敦。                身为奥斯卡得主和联合国难民署特使的女演员安吉丽娜·朱莉·皮特(Angelina Jolie Pitt)，如今又有了一个新身份：大学教授。英国久负盛名的学术机构伦敦政治经济学院(London School of Eco...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160524/c24iht-rav-china/" target="nyt-mirror">中国商务机市场在阵痛中稳步增长</a>
 </h2>
 <p>告别快速发展期的中国正面临日渐加剧的困难，商务航空业也经受着反腐、经济下滑等带来的阵痛。但随着基础设施改善、从业人员增加、运营环境放松，业内仍然看好其增长。                Eric LeLeu for The New York Times                上月在上海举行的亚洲商务航空会议及展览会。                台北——在毛泽东的共产主义革命结束30多年后的80年代中期，戴维·迪克逊(David Dixon)是首批获得心存戒备的北京的允许，可以乘坐商务机飞越中国上空的资本家之一，但须有一人同行。“必须得有一名所谓的‘领航员’，”身为香港Jetcra...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160523/c23prexy/" target="nyt-mirror">奥巴马利诱越南，意在中国？</a>
 </h2>
 <p>越南在贸易、投资等方面仰仗中国，甚至要靠其帮助解决湄公河三角洲的供水问题。但石油钻井平台冲突激化了中越的矛盾。在美国的拉拢下，越南对中国是否会变得强硬？                Doug Mills/The New York Times                奥巴马总统周日抵达河内时接受献花。                奥巴马总统于周日晚间提前抵达热气蒸腾的越南首都河内，即将在未来三天里展开各种会晤，希望能够拉拢另一个和中国关系密切的国家。一位身着黄色长裙的年轻女子在停机坪上向他致意，献上了一束鲜花。和若干越南二线官员轮番握手后，历经将近24小时旅途颠簸的他钻进总统座驾，前往...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23tmag-bookshelf/" target="nyt-mirror">如果被困荒岛，比尔·盖茨会带哪些书？</a>
-</h2>
-<p>如果被困荒岛，比尔·盖茨会带哪10本书？他说，那一刻你不可能选择。“但如果今年夏天我乘船失事，我希望手上有我最近读的五本很棒的书，还有我一直钟爱的五本书。”                                                                    Thomas Samson/AFP/Getty Images                    比尔·盖茨                    为了他的书店和网站One Grand Books，编辑阿伦·希克林(Aaron Hicklin)向人们提出一个问题：如果被困荒岛上，他们会带哪10本书。在这一...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
