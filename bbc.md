@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
+</h2>
+<p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
 </h2>
 <p>土耳其总统埃尔多安说说，要是欧盟不给予该国免签证待遇，国会就不会通过与欧盟达成的移民协议。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>被中国拘留的香港书商桂敏海的女儿已经飞抵华盛顿，准备在美国国会出席一个中国人权和法治的听证会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_xiamen_shoes" target="bbc-mirror">厦门机场“扔鞋门”引爆大陆网民</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>法国将派出包括特种部队在内的23000名警力保护本年度环法自行车赛。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_eu_vote_commonwealth" target="bbc-mirror">英国欧盟公投：有权投票的那些外国人</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>大罢工扩散到全国所有的八个炼油厂，工会希望让炼油产量减少一半，促使政府修改劳工法案，但政府声称工会将受到极其坚定的回应。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南中国海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160524_vid_obama_hanoi_food" target="bbc-mirror">视频：奥巴马越南访问的小吃秀</a>
 </h2>
 <p>美国总统奥巴马访问越南，宣布解除武器禁运之后，在河内一家小吃店举行「峰会」！</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_mccartney_radio_session" target="bbc-mirror">麦卡特尼：甲壳虫乐队解散时我很抑郁</a>
-</h2>
-<p>前英国著名摇滚乐队甲壳虫（Beatles，或译披头士）成员保罗·麦卡特尼勋爵表示，乐队解散后自己感到抑郁，甚至考虑过彻底放弃音乐。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
