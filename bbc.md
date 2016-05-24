@@ -21,7 +21,7 @@
 </h2>
 <p>被中国拘留的香港书商桂敏海的女儿已经飞抵华盛顿，准备在美国国会出席一个中国人权和法治的听证会。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_xiamen_shoes" target="bbc-mirror">厦门机场“扔鞋门”引爆大陆网民</a>
 </h2>
