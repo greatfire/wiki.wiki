@@ -62,7 +62,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itd0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南异见人士与奥巴马会晤受阻</a>
 </h2>
@@ -220,7 +220,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItS3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利当选总统范德贝伦其人</a>
 </h2>
@@ -325,7 +325,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItLx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马说“无关中国”，中国媒体回应“你说谎”</a>
 </h2>
