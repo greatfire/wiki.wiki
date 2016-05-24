@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_crash_forensics" target="bbc-mirror">埃及当局否认埃及客机因爆炸失事报道</a>
+</h2>
+<p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tour_de_france_security" target="bbc-mirror">法国将派特种部队保卫环法自行车赛</a>
+</h2>
+<p>法国将派出包括特种部队在内的23000名警力保护本年度环法自行车赛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_eu_vote_commonwealth" target="bbc-mirror">英国欧盟公投：有权投票的那些外国人</a>
 </h2>
 <p>近百万住在英国的英联邦国家公民有权投票决定英国是否脱离欧盟。“英联邦选民”会怎么投这一票呢？</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>看上去很清纯，蓝色的矢车菊。但是，这朵小花在奥地利引发争议。过去，她和纳粹关系亲密，现在，她是极右翼自由党的党花。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子 引网友热议</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_us_weapons" target="bbc-mirror">分析：越南为什么需要美国的武器？</a>
-</h2>
-<p>当美国总统奥巴马在宣布解除对越南持续了几十年的武器禁运的时候，他似乎很用心地解释说，做出这个决定“并非基于中国或有其它什么考虑”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_china_beer_archaeology" target="bbc-mirror">美国学者：考古证明中国五千年前酿啤酒</a>
-</h2>
-<p>最新研究报告说，米家崖遗址提供了中国啤酒制造的最早证据，表明人们在那个时代已经掌握了“先进的啤酒酿造技术”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
