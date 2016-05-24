@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_monsanto_bayer_reject_merge" target="bbc-mirror">历来最大农业购并：孟山都回绝德国拜尔</a>
+</h2>
+<p>孟山都拒绝了拜尔化工的购并提议，这项购并案如果通过，购并后的公司将是世界最大的农化产品供应商。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
 </h2>
 <p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160524_coc_china_teacher_li-yuanfang" target="bbc-mirror">大家谈中国：“跪教8年”墙里开花墙外香谁该反思？</a>
 </h2>
@@ -105,13 +111,13 @@
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南年轻人中刮起“奥巴马旋风”</a>
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_france_strikes" target="bbc-mirror">法国反新劳工法大罢工影响20%加油站</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
 <p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160524_vid_obama_hanoi_food" target="bbc-mirror">视频：奥巴马越南访问的小吃秀</a>
-</h2>
-<p>美国总统奥巴马访问越南，宣布解除武器禁运之后，在河内一家小吃店举行「峰会」！</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
