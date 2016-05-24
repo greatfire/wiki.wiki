@@ -63,7 +63,7 @@
 </h2>
 <p>被中国拘留的香港书商桂敏海的女儿已经飞抵华盛顿，准备在美国国会出席一个中国人权和法治的听证会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_xiamen_shoes" target="bbc-mirror">厦门机场“扔鞋门”引爆大陆网民</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>法国将派出包括特种部队在内的23000名警力保护本年度环法自行车赛。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_eu_vote_commonwealth" target="bbc-mirror">英国欧盟公投：有权投票的那些外国人</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>大罢工扩散到全国所有的八个炼油厂，工会希望让炼油产量减少一半，促使政府修改劳工法案，但政府声称工会将受到极其坚定的回应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南中国海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
