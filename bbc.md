@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_obama_vietnam_activists" target="bbc-mirror">奥巴马访越第二日：数名异见人士被禁止会面</a>
+</h2>
+<p>在解除对武器禁运后，美国总统奥巴马访问越南第二日，会见数名异见人士，但有数个公民团体被禁止与奥巴马会面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_north_korea_restaurant_defection_south_korea" target="bbc-mirror">韩国证实再有朝鲜驻外餐厅员工出逃</a>
 </h2>
 <p>韩国政府证实，再有一家朝鲜驻华餐厅员工集体出逃，准备前往韩国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160523_apple_foxconn_india" target="bbc-mirror">苹果计划扩展印度市场并设厂建销售网</a>
 </h2>
 <p>美国苹果公司首席执行官库克在印度阐述苹果在印度市场的发展规划。苹果的主要代工厂富士康今年计划在印度投资建厂</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160523_cr_usa_election" target="bbc-mirror">点评中国：美国大选中的中国“结”</a>
-</h2>
-<p>如果最大的可能是下一任美国总统更不好打交道，那么中国最好的策略就是在她/他上台之前最大程度地改善自己的谈判地位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
