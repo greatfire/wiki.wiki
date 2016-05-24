@@ -21,7 +21,13 @@
 </h2>
 <p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_us_weapons" target="bbc-mirror">分析：越南为什么需要美国的武器？</a>
+</h2>
+<p>当美国总统奥巴马在宣布解除对越南持续了几十年的武器禁运的时候，他似乎很用心地解释说，做出这个决定“并非基于中国或有其它什么考虑”。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_china_beer_archaeology" target="bbc-mirror">美国学者：考古证明中国五千年前酿啤酒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_eu_osborne_warning" target="bbc-mirror">英国财相：脱欧将导致经济衰退增幅大减</a>
 </h2>
 <p>距离英国就是否脱离欧盟举行全民公投一个月之际，财相奥斯本发布财政部最新分析称脱欧将导致衰退、通胀；脱欧派称之片面偏颇，只说弊不说利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160523_press_review_us_vietnam" target="bbc-mirror">英媒：美越前嫌尽释 “旨在遏制中国”</a>
-</h2>
-<p>《金融时报》周一（5月23日）刊登社评，论及美国与越南关系热络，尽释前嫌之际，却有煽动新冲突的危险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
