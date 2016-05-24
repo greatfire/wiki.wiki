@@ -21,7 +21,7 @@
 </h2>
 <p>据印度总理府声明说，库克同莫迪会谈中介绍了苹果公司在印度的发展规划，探讨了在印度设厂和建立零售网的可能性。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_crash_forensics" target="bbc-mirror">埃及当局否认埃及客机因爆炸失事报道</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>《卫报》周二（5月24日）网络版刊登报道，从腾彪的经历讲述越来越多中国知识分子出走海外的现状。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160524_fooc_austria_party_flower" target="bbc-mirror">记者来鸿：娇柔的小花 丑陋的过去</a>
 </h2>
