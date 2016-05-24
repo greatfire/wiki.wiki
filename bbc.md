@@ -21,7 +21,7 @@
 </h2>
 <p>孟山都拒绝了拜尔化工的购并提议，这项购并案如果通过，购并后的公司将是世界最大的农化产品供应商。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
 <p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
