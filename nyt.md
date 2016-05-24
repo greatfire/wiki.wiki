@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
+</h2>
+<p>“有人背后开玩笑地说：‘你不祝他老人家万寿无疆，他老人家就不给你饭吃、不让你睡觉，’”作者写道。下放的同学们天天“忠于毛主席”的同时，也会偷偷地找机会排遣宣泄。                Agence France-Presse — Getty Images                1967年7月，北京附近的农村，农民在耕作前背诵毛泽东“小红书”上的语录。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                  ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个体化统治</a>
+</h2>
+<p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个体化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古建交后，偷渡者为何越来越多</a>
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初，古巴难民团体的成员在迈阿密的国家圣母圣殿听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42岁的木匠约斯万...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23security/" target="nyt-mirror">埃航失事航班曾遭政治活动人士破坏</a>
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">阿富汗称塔利班头目曼苏尔死于美军无人机袭击</a>
-</h2>
-<p>美军并未确认曼苏尔死亡，但国务卿克里公开谈论此次袭击时，对他一再使用过去时；塔利班官员否认曼苏尔当时身处袭击发生地，并表示将说服后者发布音频，证明他还活着。                Abdul Malik/Associated Press                位于巴基斯坦俾路支省与阿富汗接壤地区的车辆残骸。据称阿富汗塔利班头目阿赫塔尔·穆罕默德·曼苏尔上周六乘坐的就是这辆车。                                    Afghan Taliban                    一张据称是阿富汗塔利班头目阿赫塔尔·穆罕默德·曼苏尔的手机拍摄照片...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23view/" target="nyt-mirror">成功当然跟运气有关，否认不好</a>
-</h2>
-<p>六七月出生的人很难成为企业的首席执行官？姓氏首字母排位越前，越可能获得终身教职？人们往往认为成功并非偶然。但研究发现，运气在成功中的作用可能真的比人们想像得大。                Roger Viollet/Getty Images                卢浮宫加强对《蒙娜丽莎》的保护，摄于1913年前后。这幅画之所以成名，有一部分是缘于之前被盗。                偶然事件对于命运的改变，比许多人以前想象的要大得多。当好运以非常引人注目的方式降临，比如有人中了彩票，我们大部分人不难看出来。但这种偶然因素往往以不易察觉的方式起作用，因此人们容易构建出一种逻辑，将...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
