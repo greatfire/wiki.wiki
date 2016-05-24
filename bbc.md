@@ -63,7 +63,7 @@
 </h2>
 <p>世界卫生组织总干事陈冯富珍在日内瓦召开的世界卫生大会上说，在控制传播疾病昆虫的工作方面，有关方面在1970年代犯下了错误。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_safrica_china_fishing_boats" target="bbc-mirror">南非扣押3艘中国渔船 涉嫌非法捕鱼</a>
 </h2>
