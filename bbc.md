@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_france_strikes" target="bbc-mirror">法国反新劳工法大罢工影响20%加油站</a>
+</h2>
+<p>大罢工扩散到全国所有的八个炼油厂，工会希望让炼油产量减少一半，促使政府修改劳工法案，但政府声称工会将受到极其坚定的回应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160524_vid_obama_hanoi_food" target="bbc-mirror">视频：奥巴马越南访问的小吃秀</a>
 </h2>
 <p>美国总统奥巴马访问越南，宣布解除武器禁运之后，在河内一家小吃店举行「峰会」！</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>香港每年有大量动物被遗弃，未来又因修例而可能会出现大量动物繁殖场，动物的福祉再度引起关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160524_press_review_china_academic" target="bbc-mirror">英媒：遭受打击 中国知识分子被迫出国</a>
 </h2>
@@ -57,19 +63,19 @@
 </h2>
 <p>美国总统奥巴马在越南访问三天，期间与美国著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐。这顿饭局才花了6美元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子的“六大发现”</a>
 </h2>
 <p>美国总统奥巴马在越南访问期间与著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐，花了6美元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_obama_vietnam_activists" target="bbc-mirror">奥巴马访越第二日：数名异见人士被禁止会面</a>
 </h2>
 <p>在解除对武器禁运后，美国总统奥巴马访问越南第二日，会见数名异见人士，但有数个公民团体被禁止与奥巴马会面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_north_korea_restaurant_defection_south_korea" target="bbc-mirror">韩国证实再有朝鲜驻外餐厅员工出逃</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_safrica_china_fishing_boats" target="bbc-mirror">南非扣押3艘中国渔船 涉嫌非法捕鱼</a>
 </h2>
 <p>南非官员表示，南非海军以涉嫌非法捕捞鱿鱼的罪名，扣留了3艘中国渔船，船上有大约100名船员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_austria_election_win" target="bbc-mirror">奥地利总统大选：独立候选人险胜极右派</a>
-</h2>
-<p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
