@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24brockstone/" target="nyt-mirror">希拉里和特朗普口水战背后的操盘手</a>
+</h2>
+<p>一头银发、随身携带宠物狗的布罗克53岁，是希拉里的支持者。他的对手是撰写时尚博客、纹尼克松头像的斯通。二人在大选口水战中利用文字和社交媒体，玩弄着黑色政治艺术。                From left: Stephen B. Thornton for The New York Times; Jesse Dittmar for The New York Times                支持希拉里·克林顿的戴维·布罗克（左）和支持唐纳德·J·特朗普的小罗杰·J·斯通。两人以都以性格多面和热衷黑色政治艺术著称。                                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160524/c24bruni/" target="nyt-mirror">Facebook是如何温水“煮”我们的</a>
 </h2>
 <p>社交网络的追踪和定制功能一方面让人舒服地享受自己熟悉的世界，一方面以令人恐惧的效率进行自我分类。人类的部落意识，扎根于肥沃的互联网土壤，即将开出危险的花朵。                Ben Wiseman                                                    Earl Wilson/The New York Times                    弗兰克·布鲁尼                    提醒大家要警惕Facebook的人并没有说错：我们在智能手机、平板和笔记本电脑上花费的每一分钟，浏览喜欢的网页、阅读个性化的消息，都...</p>
@@ -141,12 +147,6 @@
 <p>北卡罗来纳州禁止跨性别者按意愿选择洗手间后，美国LGBT团体、学校、州立法机构掀起维权和抗议行动。这一难题最终抵达白宫。奥巴马签署指令，却招致弹劾的提议。                Elaine Thompson/Associated Press                德斯廷·克拉默（左）和诺厄·赖斯在一个卫生间的门上张贴标识。上周，西雅图内森黑尔高中刚刚将其定为性别中立卫生间。                                    Jay Pickthorn/The Argus Leader, via Associated Press               ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23cannes/" target="nyt-mirror">《我是布莱克》获金棕榈奖</a>
-</h2>
-<p>第69届戛纳电影节于周日闭幕，英国导演肯·洛奇的《我是布莱克》获金棕榈奖。加拿大导演哈维尔·多兰凭借《只是世界尽头》获得评审团大奖，引得媒体一片嘘声。                Yves Herman/Reuters                导演肯·洛奇凭借《我是布莱克》获得戛纳电影节的金棕榈奖。                                    Pascal Le Segretain/Getty Images                    贾克琳·乔斯（中）凭借《罗莎妈妈》获得最佳女演员奖。                    法国戛纳——第69届戛纳...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
