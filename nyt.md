@@ -122,7 +122,7 @@
 </h2>
 <p>北卡罗来纳州禁止跨性别者按意愿选择洗手间后，美国LGBT团体、学校、州立法机构掀起维权和抗议行动。这一难题最终抵达白宫。奥巴马签署指令，却招致弹劾的提议。                Elaine Thompson/Associated Press                德斯廷·克拉默（左）和诺厄·赖斯在一个卫生间的门上张贴标识。上周，西雅图内森黑尔高中刚刚将其定为性别中立卫生间。                                    Jay Pickthorn/The Argus Leader, via Associated Press               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23security/" target="nyt-mirror">埃航失事航班曾遭政治活动人士破坏</a>
 </h2>
