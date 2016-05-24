@@ -140,7 +140,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItZC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊有望获得巨额资助</a>
 </h2>
@@ -175,7 +175,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItTv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朱莉·皮特——从影星、联合国特使到客座教授</a>
 </h2>
@@ -421,7 +421,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItHf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">绿党政治家范·德·贝伦当选奥地利总统</a>
 </h2>
