@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_china_italy_sports_rights" target="bbc-mirror">中资集团将收购意媒体权益集团多数股权</a>
+</h2>
+<p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
 </h2>
 <p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
@@ -130,12 +136,6 @@
 <p>《卫报》周二（5月24日）网络版刊登报道，从腾彪的经历讲述越来越多中国知识分子出走海外的现状。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160524_fooc_austria_party_flower" target="bbc-mirror">记者来鸿：娇柔的小花 丑陋的过去</a>
-</h2>
-<p>看上去很清纯，蓝色的矢车菊。但是，这朵小花在奥地利引发争议。过去，她和纳粹关系亲密，现在，她是极右翼自由党的党花。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
