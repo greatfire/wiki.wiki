@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古建交后，偷渡者为何越来越多</a>
+</h2>
+<p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初，古巴难民团体的成员在迈阿密的国家圣母圣殿听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42岁的木匠约斯万...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160524/c24asia/" target="nyt-mirror">美国“转向亚洲”后，亚洲国家担忧什么？</a>
 </h2>
 <p>“转向亚洲”帮助美国在亚洲获得了更多利益，但随着奥巴马任期临近结束，亚洲国家的忧虑也在增加。他们不仅警惕中国的野心，也担忧华盛顿的不确定性。                Doug Mills/The New York Times                周一，奥巴马总统与越南国家主席陈大光在河内的新闻发布会上。                                    Doug Mills/The New York Times                    周一，奥巴马总统的豪华轿车抵达河内总统府，越南人在挥舞旗帜。                         ...</p>
@@ -116,7 +122,7 @@
 </h2>
 <p>作为“转向亚洲”战略的一部分，美国总统奥巴马对越南展开为期三天的国事访问。越战40年后，美越双方试图重新建立国防和经济联系。                                                越战40多年后，奥巴马正致力于同这个国家的社会主义执政者加强国防和经济方面的联系。越南战争曾在美国国内引起争议。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23transgender/" target="nyt-mirror">性别与厕所之争，怎么上升到了白宫问题？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23view/" target="nyt-mirror">成功当然跟运气有关，否认不好</a>
 </h2>
 <p>六七月出生的人很难成为企业的首席执行官？姓氏首字母排位越前，越可能获得终身教职？人们往往认为成功并非偶然。但研究发现，运气在成功中的作用可能真的比人们想像得大。                Roger Viollet/Getty Images                卢浮宫加强对《蒙娜丽莎》的保护，摄于1913年前后。这幅画之所以成名，有一部分是缘于之前被盗。                偶然事件对于命运的改变，比许多人以前想象的要大得多。当好运以非常引人注目的方式降临，比如有人中了彩票，我们大部分人不难看出来。但这种偶然因素往往以不易察觉的方式起作用，因此人们容易构建出一种逻辑，将...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23transgender/" target="nyt-mirror">跨性别人士的如厕问题，成为人权新议题</a>
-</h2>
-<p>北卡罗来纳州禁止跨性别者按意愿选择洗手间后，美国LGBT团体、学校、州立法机构掀起维权和抗议行动。这一难题最终抵达白宫。奥巴马签署指令，却招致弹劾的提议。                Elaine Thompson/Associated Press                德斯廷·克拉默（左）和诺厄·赖斯在一个卫生间的门上张贴标识。上周，西雅图内森黑尔高中刚刚将其定为性别中立卫生间。                                    Jay Pickthorn/The Argus Leader, via Associated Press               ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
