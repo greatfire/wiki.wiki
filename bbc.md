@@ -39,7 +39,7 @@
 </h2>
 <p>最新研究报告说，米家崖遗址提供了中国啤酒制造的最早证据，表明人们在那个时代已经掌握了“先进的啤酒酿造技术”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_cameron_wife_car" target="bbc-mirror">英首相为夫人买廉价二手车 车行老板感意外</a>
 </h2>
