@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南中国海纠纷：刘振民一硬一软向美国喊话</a>
+</h2>
+<p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
 <p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>香港每年有大量动物被遗弃，未来又因修例而可能会出现大量动物繁殖场，动物的福祉再度引起关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160524_press_review_china_academic" target="bbc-mirror">英媒：遭受打击 中国知识分子被迫出国</a>
 </h2>
@@ -87,19 +93,19 @@
 </h2>
 <p>美国总统奥巴马在越南访问三天，期间与美国著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐。这顿饭局才花了6美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子的“六大发现”</a>
 </h2>
 <p>美国总统奥巴马在越南访问期间与著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐，花了6美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_obama_vietnam_activists" target="bbc-mirror">奥巴马访越第二日：数名异见人士被禁止会面</a>
 </h2>
 <p>在解除对武器禁运后，美国总统奥巴马访问越南第二日，会见数名异见人士，但有数个公民团体被禁止与奥巴马会面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_north_korea_restaurant_defection_south_korea" target="bbc-mirror">韩国证实再有朝鲜驻外餐厅员工出逃</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_china_beer_archaeology" target="bbc-mirror">美国学者：考古证明中国五千年前酿啤酒</a>
 </h2>
 <p>最新研究报告说，米家崖遗址提供了中国啤酒制造的最早证据，表明人们在那个时代已经掌握了“先进的啤酒酿造技术”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_cameron_wife_car" target="bbc-mirror">英首相为夫人买廉价二手车 车行老板感意外</a>
-</h2>
-<p>最近，英国首相卡梅伦的夫人萨曼莎说自己想买一辆汽车，于是卡梅伦就跑到当地的一家车行买了辆廉价二手车，让车行老板大感意外。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
