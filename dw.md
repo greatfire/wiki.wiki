@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Itd0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南异见人士与奥巴马会晤受阻</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AF%B4%E6%97%A0%E5%85%B3%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%9B%9E%E5%BA%94%E4%BD%A0%E8%AF%B4%E8%B0%8E/a-19279021" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马说“无关中国”，中国媒体回应“你说谎”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在访越首日，美国总统奥巴马宣布撤销对越武器禁运，并说这一决定无关中国。该消息引发舆论漩涡。中国官媒对此提出质疑，称华盛顿实际“想拉抗华盟友”，进一步搅乱南海局势。 (24.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%A7%A3%E9%99%A4%E5%AF%B9%E8%B6%8A%E6%AD%A6%E5%99%A8%E7%A6%81%E8%BF%90%E5%B9%B6%E9%9D%9E%E5%9B%A0%E4%B8%BA%E4%B8%AD%E5%9B%BD/a-19276530" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马：解除对越武器禁运并非因为中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>奥巴马开启越南访问的首日即宣布，全面解除对越南实施50年之久的武器禁运，并称该决定与中国无关。中国外交部发言人表示希望越美关系有利于地区和平稳定。 (23.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E7%9A%84%E7%BA%A2%E8%89%B2%E5%AF%B9%E6%89%8B/a-19278239" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：南中国海上的“红色对手”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马访问越南，周一的德语媒体纷纷关注其中的中国因素。华盛顿取消对越武器禁运，同时也是在向北京发出威慑信号。虽然同为共产党执政的国家，但越南近年来却在寻求摆脱对中国的依赖，向西方靠近。 (23.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）美国总统奥巴马在越南首都河内与政府批评人士、公民社会代表会晤。奥巴马之后表示，多名受邀的不同政见人士"因各种原因"未能出席会晤。其中一位是知名政府批评人士、商人阮光阿（Nguyen Quang A）。</p>
+<p>
+据德新社报道，周二（5月24日）早晨，阮光阿在家门口被安全人员截住、带进一辆汽车。他的手机被没收。直到当地时间13点才重获自由。</p>
+<p>
+阮光阿新近试图作为独立候选人进入越南国会，但未获成功。一党专政的越共对此予以阻止。奥巴马表示："这显示，尽管取得有限的进步，仍有人不能自由行动和谈论他们关心的话题。"</p>
+<p>
+与奥巴马会面的也包括致力于言论自由的活动人士。会面后不久，奥巴马在演说中向3500名听众表示，只有当人们能自由表达意见和想法时，越南的潜力才能得以发挥。他说，只有当人权得到保障时，越南经济才能发展、对外关系才能稳定。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ItZC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊有望获得巨额资助</a>
 </h2>
 <p>
@@ -122,7 +173,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItS3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利当选总统范德贝伦其人</a>
 </h2>
@@ -227,7 +278,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItLx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马说“无关中国”，中国媒体回应“你说谎”</a>
 </h2>
@@ -758,47 +809,6 @@ rechts
 
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Isn9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">收购孟山都  拜耳豪甩620亿美元</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国医药与化学品巨头拜耳(Bayer AG)周一（5月23日）宣布，已提议以每股122美元收购美国农业化学巨头孟山都（Monsanto）。拜耳称，此举对孟山都的股东而言是一笔可观的分红。该集团解释："拜耳希望通过收购孟山都成为世界农业经济行业的领军企业。"</p>
-<p>
-<b>拜耳最大收购</b></p>
-<p>
-拜耳称，计划通过发行债券和股权的方式为这项交易融资，其中股权方式将占交易企业价值的约25%，预计将主要以增发的形式进行。孟山都上周五股价收盘于每股101.52美元。</p>
-<p>
-对拜耳而言，收购孟山都将成为其企业历史上的最大一笔收购。如果达成交易，拜耳将跃居成为全球最大的种子供应商，并将取代瑞士先正达公司（Syngenta）世界第一大植物保护公司的地位。</p>
-<p>
-目前，孟山都的主要市场在美国，拜耳则是在欧洲和亚洲。去年，孟山都曾试图收购瑞士竞争对手先正达，但最终先正达由中国化工收购。</p>
-<p>
-孟山都上周披露，拜耳主动提出收购，引发拜耳投资者的不满。拜耳的一个大股东称此举为"狂妄的扩大疆土行为"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19276863/18843818" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18843818_401,00.jpg" alt="Cottbus Umweltaktivistin trägt ein Schild mit Aufschrift Monsanto " title="孟山都屡遭国际环保人士的批评和抗议"></a>
-<p>孟山都屡遭国际环保人士的批评和抗议</p>
-</div> 
-<p>
-<b>受到争议的公司</b></p>
-<p>
-孟山都因为其转基因产品而屡遭国际环保组织和人士的批评。该公司生产的农达(Roundup)除草剂是全球使用最多的除草剂，但是因含草甘膦而备受争议。目前，德国约40%的农田都在使用农达除草。</p>
-<p>
-德国慕尼黑环境研究所（Umweltinstitut München）今年2月发布的
-<a href="http://dw.com/zh/%E7%A7%91%E7%A0%94%E6%A3%80%E9%AA%8C%E5%BE%B7%E5%9B%BD%E7%95%85%E9%94%80%E5%95%A4%E9%85%92%E5%9D%87%E5%90%AB%E9%99%A4%E8%8D%89%E5%89%82/a-19072329">报告</a>指出，在14种2015年在德国销量最高的啤酒中均发现除草剂成分草甘膦。该研究所称，从检验数据的绝对值来说，草甘膦的含量还是比较低的。但检验结果仍然令人担忧。根据世界卫生组织的定义，草甘膦对遗传基因有破坏作用，并且对于人类来说"有可能致癌"。</p>
-<p>
-一家德国啤酒制造商当时就研究所的报告回应："几十年来，草甘膦一直是被德国以及世界其它各国允许使用的植物保护剂成分。使用这种保护剂确实会导致农作物或食品中存留草甘膦。但该产商称："众多研究结果表明这种（草甘膦）残留物对人体健康无害。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
 </p>
