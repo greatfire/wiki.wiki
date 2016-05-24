@@ -21,7 +21,13 @@
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160524_coc_china_teacher_li-yuanfang" target="bbc-mirror">大家谈中国：“跪教8年”墙里开花墙外香谁该反思？</a>
+</h2>
+<p>若不是央级媒体连续报道李元芳“跪教8年”事迹，在她身边的笔者还会蒙在“鼓”里。这个“鼓”导致李元芳的事迹“窖藏8年”。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tour_de_france_security" target="bbc-mirror">法国将派特种部队保卫环法自行车赛</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>近百万住在英国的英联邦国家公民有权投票决定英国是否脱离欧盟。“英联邦选民”会怎么投这一票呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南刮起一股“奥巴马旋风”</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>前英国著名摇滚乐队甲壳虫（Beatles，或译披头士）成员保罗·麦卡特尼勋爵表示，乐队解散后自己感到抑郁，甚至考虑过彻底放弃音乐。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_myanmar_jade_mines_landslide" target="bbc-mirror">缅甸克钦玉矿泥石流已经造成至少12人死亡</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>韩国政府证实，再有一家朝鲜驻华餐厅员工集体出逃，准备前往韩国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_iran_india_port_deal" target="bbc-mirror">印度与伊朗签订“历史性”港口合作协议</a>
 </h2>
 <p>印度总理莫迪访问伊朗，在与伊朗总统鲁哈尼会面后，莫迪宣布将与伊朗展开关键港口合作项目，进一步打通从印度至中亚的通道。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_airline_greece" target="bbc-mirror">埃及失踪客机：希腊和埃及说法不一</a>
-</h2>
-<p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
