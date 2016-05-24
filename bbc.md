@@ -39,7 +39,7 @@
 </h2>
 <p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160524_coc_china_teacher_li-yuanfang" target="bbc-mirror">大家谈中国：“跪教8年”墙里开花墙外香谁该反思？</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南年轻人中刮起“奥巴马旋风”</a>
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_france_strikes" target="bbc-mirror">法国反新劳工法大罢工影响20%加油站</a>
 </h2>
