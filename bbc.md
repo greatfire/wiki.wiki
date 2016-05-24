@@ -21,7 +21,7 @@
 </h2>
 <p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_us_weapons" target="bbc-mirror">分析：越南为什么需要美国的武器？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>新西兰研究人员表示，乐高产品变得愈来愈暴力，因为各家玩具制造商陷入“军备竞赛”，以便在数位时代吸引孩子的注意力。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_who_zika_crisis" target="bbc-mirror">陈冯富珍：政策失误导致寨卡病毒传播</a>
 </h2>
