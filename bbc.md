@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
+</h2>
+<p>被中国拘留的香港书商桂敏海的女儿已经飞抵华盛顿，准备在美国国会出席一个中国人权和法治的听证会。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_xiamen_shoes" target="bbc-mirror">厦门机场“扔鞋门”引爆大陆网民</a>
 </h2>
 <p>一名男子“对不文明说不”，愤然将机场候机的另一名乘客脱下的鞋子扔掉的视频在中国网上窜红。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子的“六大发现”</a>
 </h2>
 <p>美国总统奥巴马在越南访问期间与著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐，花了6美元。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_obama_vietnam_activists" target="bbc-mirror">奥巴马访越第二日：数名异见人士被禁止会面</a>
-</h2>
-<p>在解除对武器禁运后，美国总统奥巴马访问越南第二日，会见数名异见人士，但有数个公民团体被禁止与奥巴马会面。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
