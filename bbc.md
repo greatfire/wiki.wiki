@@ -39,7 +39,7 @@
 </h2>
 <p>新西兰研究人员表示，乐高产品变得愈来愈暴力，因为各家玩具制造商陷入“军备竞赛”，以便在数位时代吸引孩子的注意力。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_who_zika_crisis" target="bbc-mirror">陈冯富珍：政策失误导致寨卡病毒传播</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_nkorea_coal" target="bbc-mirror">数据显示四月朝鲜对华原煤出口大幅减少</a>
 </h2>
