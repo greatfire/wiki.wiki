@@ -39,7 +39,7 @@
 </h2>
 <p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_us_weapons" target="bbc-mirror">分析：越南为什么需要美国的武器？</a>
 </h2>

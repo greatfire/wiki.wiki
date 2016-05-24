@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ItQI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国将在苏丹兴建核电站</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国官方媒体新华社报道，中国和苏丹周一（5月23日）已签署框架协议，中方将在苏丹建造该国第一座核能站。</p>
+<p>
+澎湃新闻网报道称，中苏政府间能源合作委员会周一在喀土穆召开了首次会议，共商两国能源合作发展。报道还写道，早在2013年，中核集团就与苏丹水电部签署了关于核电项目合作的相关谅解备忘录，对核电技术方案、厂址准备、项目融资等相关议题进行讨论。</p>
+<p>
+虽然上述媒体均未报道中国将在苏丹兴建的核反应堆型号及资金规模等细节，但澎湃新闻网引述中国核电工程有限公司总经理刘巍此前表示，苏丹等国家对中国自主三代核电技术"华龙一号"兴趣浓厚。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%A0%B8%E8%83%BD%E8%B5%B0%E5%87%BA%E5%8E%BB%E5%AE%98%E5%AA%92%E7%A7%B0%E8%B5%9E%E6%A0%B8%E5%AE%89%E5%85%A8/a-19161091" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国核能“走出去”　官媒称赞核安全</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国在建核电站规模为世界第一。官媒称，中国在核安全领域有出色的成绩单：“一克不少、一件不丢”。但专家也指出，中国在海外监管的核项目更容易成为恐怖主义的目标。 (03.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
+(19.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B0%94%E5%80%99%E9%97%AE%E9%A2%98%E5%AE%98%E5%91%98%E7%A7%B0%E5%BF%85%E9%A1%BB%E5%8F%91%E5%B1%95%E6%A0%B8%E7%94%B5/a-18937106" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国气候问题官员称必须发展核电</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据报道，截至目前，中国2015年已有8台核电机组获得国务院核准。中国气候变化事务特别代表解振华在12月23日举行的国务院新闻会上表示，中国必须发展核电，而核电的发展首先要确保安全。 (23.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+路透社报道称，中国正积极在其他国家推销国产的"华龙一号"核反应堆，迄今也与多国签署建设核能站的合同，其中包括罗马尼亚、沙特阿拉伯、阿根廷和肯尼亚。中国核工业集团（CNNC）董事长孙勤今年3月在接受新华社采访时便曾表示，践行核电"走出去"战略，中国力争在2030年前在"一带一路"沿线国家建造约30台海外机组。当时的报道便指出，"华龙一号是中国核电'走出去'的主要推广项目"。</p>
+<p>
+此外，中国广核集团有限公司正参与投资英国欣克利角C核电站的投资项目，未来还拟在英国布拉德韦尔B项目中采用中国国产的"华龙一号"。</p>
+<p>
+然而，安全专家对于中国快速扩展核能工业表示不安。英国皇家国际事务研究所(Chatham House)研究员弗洛加特（Antony Froggatt）去年年底对德国《世界报》表示，在短时间内兴建过多核电站相当危险，"尤其是当领导层定下这种由上而下的目标时。" 德国墨卡托中国研究中心（Merics）的龙信鑫（Jost Wübbeke）也对该报称："当'求多求快'成为实践方针时，发生疏漏的可能性也随之加大。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ItLx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马说“无关中国”，中国媒体回应“你说谎”</a>
 </h2>
 <p>
@@ -84,7 +141,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItHf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">绿党政治家范·德·贝伦当选奥地利总统</a>
 </h2>
@@ -682,36 +739,6 @@
 如果霍夫尔胜出，欧盟境内将迎来首位来自一个右翼民粹主义政党的国家元首。奥地利自由党主要从难民危机中获益。霍夫尔在竞选中通过反欧盟和收紧难民政策的要求得到大量支持。在他的网页上，霍夫尔宣称其最重要的政治工程就是保护边境。他认为欧盟和土耳其签署的难民协议是"灾难性的"。</p>
 <p>
 霍夫尔此前曾宣布，一旦当选将会比前任在更大程度上行使总统职权，其中包括在紧急状况下解散政府的权力。虽然理论上奥地利总统拥有这项权力，但是以传统而言，该国总统主要起到一种象征性的作用。范·德贝伦则拥护自由的难民政策，并自称是"支持欧盟的"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马开始对越南的访问</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一（5月23日）为迎接这位美国总统的到来，越南铺起了红地毯。奥巴马抵达河内后，在那里会见了越南国家主席陈大光。稍后，还将同越共中央总书记阮富仲会面。去年7月阮富仲曾到访华盛顿。</p>
-<p>
-奥巴马访越值得关注的焦点仍是南海局势议题。中国宣称拥有南中国海80%的主权，其中也包括紧邻越南海岸附近海域。河内不接受中国对资源丰富的南中国海宣布拥有主权,提出强烈抗议。</p>
-<p>
-另外，预计双方还将就安全、防务、经贸，以及"跨太平洋战略伙伴关系协议（TPP）"的批准与落实程序等议题讨论。</p>
-<p>
-美国副国家安全顾问罗兹（Ben Rhodes）上周在奥巴马出访前表示，白宫尚未就解除禁运一事最后敲定，但是他估计奥巴马总统应该会在此次访问期间与越南方面就此进行讨论。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19276530/19276458" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19276458_401,00.jpg" alt="Vietnam Besuch US-Präsident Barack Obama" title="奥巴马抵达河内机场"></a>
-<p>奥巴马抵达河内机场</p>
-</div> <p>
-作为奥巴马帮助东南亚国家抗衡中国的努力之一，美国在2014年部分取消了自从越南战争结束以来对越实施的武器禁运，允许该国购买用于海上安全的防卫性武器。而中国对该项决定表示不满。</p>
-<p>
-本周稍后，奥巴马还将到访日本，出席七国集团（G7）峰会。奥巴马将是到访日本广岛的首位美国总统。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
