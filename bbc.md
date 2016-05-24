@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南海纠纷：刘振民一硬一软向美国喊话</a>
+</h2>
+<p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160524_vid_obama_hanoi_food" target="bbc-mirror">视频：奥巴马越南访问的小吃秀</a>
 </h2>
 <p>美国总统奥巴马访问越南，宣布解除武器禁运之后，在河内一家小吃店举行「峰会」！</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_who_zika_crisis" target="bbc-mirror">陈冯富珍：政策失误导致寨卡病毒传播</a>
 </h2>
 <p>世界卫生组织总干事陈冯富珍在日内瓦召开的世界卫生大会上说，在控制传播疾病昆虫的工作方面，有关方面在1970年代犯下了错误。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_safrica_china_fishing_boats" target="bbc-mirror">南非扣押3艘中国渔船 涉嫌非法捕鱼</a>
-</h2>
-<p>南非官员表示，南非海军以涉嫌非法捕捞鱿鱼的罪名，扣留了3艘中国渔船，船上有大约100名船员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

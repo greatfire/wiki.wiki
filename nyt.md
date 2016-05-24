@@ -32,13 +32,13 @@
 </h2>
 <p>“转向亚洲”帮助美国在亚洲获得了更多利益，但随着奥巴马任期临近结束，亚洲国家的忧虑也在增加。他们不仅警惕中国的野心，也担忧华盛顿的不确定性。                Doug Mills/The New York Times                周一，奥巴马总统与越南国家主席陈大光在河内的新闻发布会上。                                    Doug Mills/The New York Times                    周一，奥巴马总统的豪华轿车抵达河内总统府，越南人在挥舞旗帜。                         ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24hiroshima/" target="nyt-mirror">广岛核爆经典照片并非真的蘑菇云</a>
 </h2>
 <p>奥巴马即将访问广岛，核爆纪念馆内的一张经典照片引发关注。照片上的醒目景象通常被认为是蘑菇云，实际上却是大火产生的浓烟。但由于效果震撼，这张照片一再被误认。                U.S. Army                1945年8月6日广岛原子弹爆炸后。                                    George R. Caron, via Associated Press                    B-29轰炸机艾诺拉·盖伊号在广岛投下原子弹后，鲍勃·卡隆在机上拍摄的照片。                                 ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23view/" target="nyt-mirror">别再否认了，成功当然跟运气有关</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>北卡罗来纳州禁止跨性别者按意愿选择洗手间后，美国LGBT团体、学校、州立法机构掀起维权和抗议行动。这一难题最终抵达白宫。奥巴马签署指令，却招致弹劾的提议。                Elaine Thompson/Associated Press                德斯廷·克拉默（左）和诺厄·赖斯在一个卫生间的门上张贴标识。上周，西雅图内森黑尔高中刚刚将其定为性别中立卫生间。                                    Jay Pickthorn/The Argus Leader, via Associated Press               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
