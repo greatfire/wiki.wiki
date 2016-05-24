@@ -21,7 +21,7 @@
 </h2>
 <p>在解除对武器禁运后，美国总统奥巴马访问越南第二日，会见数名异见人士，但有数个公民团体被禁止与奥巴马会面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_north_korea_restaurant_defection_south_korea" target="bbc-mirror">韩国证实再有朝鲜驻外餐厅员工出逃</a>
 </h2>
