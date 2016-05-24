@@ -45,7 +45,7 @@
 </h2>
 <p>世界卫生组织总干事陈冯富珍在日内瓦召开的世界卫生大会上说，在控制传播疾病昆虫的工作方面，有关方面在1970年代犯下了错误。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_safrica_china_fishing_boats" target="bbc-mirror">南非扣押3艘中国渔船 涉嫌非法捕鱼</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>北京阵雨后出现了难得一见的双彩虹，在社交媒体上引起热烈反应。网友纷纷拍照上传，一片赞美声中也有调侃。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_jose_cannes" target="bbc-mirror">菲律宾“贩毒母亲”电影赢得戛纳大奖的背后</a>
 </h2>
