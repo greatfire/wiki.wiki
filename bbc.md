@@ -21,7 +21,7 @@
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tour_de_france_security" target="bbc-mirror">法国将派特种部队保卫环法自行车赛</a>
 </h2>
