@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ItpX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安：没有免签待遇 免谈难民问题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其总统埃尔多安发出威胁称，土耳其方面有可能不兑现该国对欧盟就应对难民危机所作出的承诺。</p>
+<p>
+联合国紧急救援高峰会议结束之际，埃尔多安表示，如果土耳其公民欧盟免签问题引发的争执不能取得进展，他将不会批准有关从欧盟接受难民的协定。</p>
+<p>
+届时，土耳其议会也将不批准相关的决议。 周一，德国总理默克尔在伊斯坦布尔同土耳其总统埃尔多安举行会谈时明确表示，原定七月一日开始实施的免签计划将难以实现。原因是埃尔多安拒绝修正土耳其的反恐法。而修正反恐法则是申根国家对土耳其实现免签的前提条件。埃尔多安上述讲话是依据一份2013年土耳其同欧盟签署的有关回收难民及签证自由化的协议。按照这项协议，土耳其将于2017年10月才会开始接回来自第三国的难民。埃尔多安周二威胁要撕毁的协议可能是指土耳其和欧盟有关土耳其从六月一日起开始回收难民的协议。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19280855/19277177" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19277177_401,00.jpg" alt="艾尔多安和默克尔在世界人道援助高峰会晤上"></a>
+
+</div> <p>
+德国内政部长德梅齐埃对埃尔多安的言论暂时不予置评。德梅齐埃在柏林近郊参加联邦政府内阁闭门会议期间对媒体表示："我不愿就此事发表评论。因为我也只是刚从媒体中得知上述消息。"</p>
+<p>
+目前土耳其接回非法移民的相关计划并不是依据土耳其欧盟2013年底达成的协议。而是今年三月欧盟难民问题一揽子计划中同土耳其达成的一项紧急措施。该措施的基础是土耳其同希腊达成的双边协定，也只适用于希腊的爱琴海峡诸岛。</p>
+<p>
+默克尔周一宣布将同土耳其展开进一步的谈判。而埃尔多安周二则表示，土耳其外交部长会继续同欧盟就免签问题展开讨论，而一旦相关谈判无果而终，安卡拉议会"将不会批准任何回收难民和安置难民的法案"。</p>
+<p>
+埃尔多安再度指责欧盟，在难民协定签署后又提出修正反恐法的要求。而事实上，欧盟这一要求恰恰是2013年相关协定的一个组成部分。当时担任总理的埃尔多安曾称该协定具有"里程碑意义。"</p>
+<p>
+埃尔多安周二充满威胁口吻地说："你们不要不断地给我们强加条件，这里是土耳其。我们可以在一定限度内容忍这一切，但当我们容忍到一定程度之后，土耳其就会作出最终的决定。当我们作出决定后，对不起，我们会说，请你们三思。"</p>
+<p>
+默克尔周一说，她已向埃尔多安明确表示，获得免签待遇的前提是双方2013年达成的72项先决条件。安卡拉必须满足这些先决条件。在欧盟同土耳其就难民问题达成的一揽子计划中双方曾商定，将原定十月一日开始实施的免签计划提前至七月一日。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Itpj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国融入法案呼之欲出</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国政府就《融入法》草案的最后细节进行了磋商并达成一致，这项法案有利于难民融入劳动力市场和社会。黑红联合政府表示，内阁闭门会议已给草案放行。</p>
+<p>
+根据草案，德国各州有权给被承认的难民指定住处。如果难民没有重要的理由而拒绝上语言班或者半途而废，那么他们的福利也将因此被削减。劳动部长纳勒斯（Andrea Nahles）计划向难民提供10万个"一欧元工作" 岗位,这个措施原本旨在让长期失业的人重返工作。</p>
+<p>
+草案认为，各州有权给被承认的难民指定生活三年的住处，这种规定可以防止尤其大都市出现社会问题集聚区域。应该避免出现"阻塞融入的隔离区"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19280867/19028754" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19028754_404,00.jpg" alt="Deutschland Flüchtlinge Handwerk Ausbildung Symbolbild" title="资料图片：接受职业培训的难民"></a>
+<p>资料图片：接受职业培训的难民</p>
+</div>
+<p>据悉，这项法律草案一旦通过，或会将生效日期追溯到今年年初。德国联邦内政部长托马斯·德迈齐埃（Thomas de Maizière）提出的一条规定也被列入在内：永久居留不是在五年后既可以自动获得，而视德语水平而定。不过在社民党的坚持下，语言门槛要比德迈齐埃提出的建议要低。</p>
+<p>
+为了让难民更快地进入工作市场，所谓的优先审核被搁置，根据这个规定，德国人或者欧盟成员国家的申请者在就业上享有优先权，只能在没有当地人和其他欧盟公民竞争的情况下，外国人才能获得就业岗位。这个规定将暂停三年，不过只适用于"低于平均失业率的地区"。</p>
+<p>
+《融入法》草案受到争议。德国明爱慈善机构与德国劳工福利机构（AWO）发出警告，这项法律或会适得其反，阻碍难民的融入。德国自民党总书记林德纳（Christian Lindner）呼吁出台移民法，根据对技术工人的需要进行调解控制。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Itj9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遇害中国女生案：警方逮捕两名嫌犯</a>
 </h2>
 <p>
@@ -700,113 +764,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Isy7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚两沿海城市连环爆炸 逾百人丧生</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）位于地中海沿岸的贾伯莱（Jableh）和塔尔图斯（Tartus）迄今为止在叙利亚内战中基本没有受到战火的侵袭。周一，这两座处于政府控制下的城市发生一系列自杀式爆炸袭击，造成大量人员伤亡。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E8%81%94%E7%BB%9C%E5%B0%8F%E7%BB%84%E5%95%86%E8%AE%A8%E5%81%9C%E7%81%AB%E9%97%AE%E9%A2%98/a-19263126" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚联络小组商讨停火问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本来叙利亚内战应该处于停火状态，如今停火只停留在了纸面上。然而，国际社会并没有放弃努力，继续对冲突进行调解。 (17.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%98%BF%E5%8B%92%E5%9D%A1%E5%9C%B0%E5%8C%BA%E7%BB%B4%E6%8C%81%E5%81%9C%E7%81%AB/a-19242072" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚阿勒坡地区维持停火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六凌晨，叙利亚北部阿勒坡地区的停火状态从原定的两天进一步延长到五天。交战各方都基本遵守了停火约定。随着战事的暂时平静，一些平民开始陆续返回阿勒坡，当地的学校也在关闭两周后复课。 (07.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E5%8B%92%E9%A2%87%E5%9F%BA%E6%9C%AC%E5%81%9C%E7%81%AB-%E9%9A%BE%E6%B0%91%E8%90%A5%E9%81%AD%E7%A9%BA%E8%A2%AD/a-19239003" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿勒颇基本停火 难民营遭空袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>饱受内战蹂躏的叙利亚本来出现一线和平曙光：停火协议已扩大到战斗激烈的北部城市阿勒颇。但本周四，离阿勒颇不远处的一所难民营却遭到空袭，造成严重伤亡。联合国已下令立即对难民营遭空袭事件展开调查。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-据叙利亚反对派公布的消息，在这两座城市遇袭身亡的已有超过100人。叙利亚人权观察组织称，两座城市有7枚炸弹几乎同时爆炸。该组织负责人拉曼（Rami Abdel Rahman）表示，在塔尔图斯有至少48人死亡，在贾伯莱有53人，遇难者几乎全部都是平民。</p>
-<p>
-拉塔基亚省的一位活动人士称，有很多人在爆炸中受伤，因此死亡人数可能会继续上升。叙利亚官方通讯社SANA证实了上述袭击事件。恐怖武装"伊斯兰国"已声称对袭击负责。</p>
-<p>
-自2011年叙利亚内战爆发以来，这两座城市一直处于政府军的控制下，安全局势相对稳定。港口城市塔尔图斯设有俄罗斯海军基地。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Issb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">郭飞雄绝食抗议第二周</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A3%B0%E6%8F%B4%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB%E6%B4%BB%E5%8A%A8%E4%BA%BA%E5%A3%AB%E8%A2%AB%E5%88%A4%E6%9C%89%E6%9C%9F%E5%BE%92%E5%88%91/a-18879139" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">声援《南方周末》活动人士被判有期徒刑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2013年在“新年献辞”事件中组织活动，声援《南方周末》的几位活动人士如今被中国司法部门判处多年有期徒刑。据律师透露，维权人士郭飞雄被法庭在最后一刻额外附加一条罪名，判以重刑。 (27.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%8D%97%E6%96%B9%E8%A1%97%E5%A4%B4%E7%9A%84%E5%BD%BB%E5%BA%95%E5%8F%8D%E5%AF%B9/a-18880314" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：南方街头的彻底反对</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>人权活动人士郭飞雄、刘远东和孙德胜被判刑。时评人长平认为，南方街头运动是中国大陆少有的彻底的政治反对运动。 (27.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E5%91%A8%E5%8F%91%E6%9B%B4%E6%AD%A3%E5%A3%B0%E6%98%8E%E8%B0%81%E5%8A%A8%E4%BA%86%E6%96%B0%E5%B9%B4%E7%8C%AE%E8%AF%8D/a-16532497" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南周发更正声明，谁动了新年献词？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《南方周末》最新一期刊出“编辑部”的更正声明，对“南周事件”导火索“新年献词”中的几处技术性错误予以更正。对此网友并不买账，追问南周到底是谁动了新年献词？ (18.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB%E8%AE%B0%E8%80%85%E7%BD%A2%E5%B7%A5%E6%8A%97%E8%AE%AE/a-16502087" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《南方周末》记者罢工抗议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“南周事件”再升级，《南方周末》新浪官方微博发表明，称封面特刊导言为报社负责人草拟，疑为广东省委宣传部长庹震背书。多位记者为表示抗议而罢工。 (06.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）据英国《卫报》报道，中国民主人士郭飞雄（真名为杨茂东）的姐姐表示，郭飞雄已进入第二周绝食抗议。49岁的郭飞雄因参与抗议对《南方周末》的审查于2015年11月被判处六年监禁。</p>
-<p>
-据报道，郭飞雄的亲友表示，他的健康近来数月急剧恶化，狱方拒绝给予他相应的检查和治疗。郭飞雄自5月9日起开始绝食抗议。他的姐姐杨茂平向《卫报》表示，其弟身体状况日渐衰弱，令人心痛。</p>
-<p>
-据报道，郭飞雄的妻子张青也决定长期绝食呼吁。张青同时向中国领导人致公开信，呼吁立即为郭飞雄提供有效治疗，无罪释放郭飞雄。她表示，郭飞雄"近一年来断续便血或稀水样血便，到监狱后，间断咽部和口腔出血，四月十九日大出血，行走不稳"。她写道，郭飞雄"正面对身体疾病和新的迫害的双重摧残，生命危在旦夕"。公开信中称，郭飞雄的绝食要求是：要求习近平主席启动政治体制改革、要求政府在全国的监狱取消电刑、要求政府改善所有监狱里政治犯待遇、要求政府批准《公民权利和政治权利国际公约》。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
