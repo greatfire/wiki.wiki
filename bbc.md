@@ -39,7 +39,7 @@
 </h2>
 <p>国际奥委会发函俄国奥委会确认14名选手参加北京奥运的禁药检体样本经过再度检测，仍然呈现阳性反应。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_uk_blair_mideast_war" target="bbc-mirror">布莱尔：应出动地面部队打败“伊斯兰国”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>大罢工扩散到全国所有的八个炼油厂，工会希望让炼油产量减少一半，促使政府修改劳工法案，但政府声称工会将受到极其坚定的回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南中国海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
