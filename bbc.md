@@ -21,7 +21,7 @@
 </h2>
 <p>韩国政府证实，再有一家朝鲜驻华餐厅员工集体出逃，准备前往韩国。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_iran_india_port_deal" target="bbc-mirror">印度与伊朗签订“历史性”港口合作协议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>最近，英国首相卡梅伦的夫人萨曼莎说自己想买一辆汽车，于是卡梅伦就跑到当地的一家车行买了辆廉价二手车，让车行老板大感意外。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_london_underground_night_service" target="bbc-mirror">伦敦部分地铁线将实行周末24小时运营</a>
 </h2>
