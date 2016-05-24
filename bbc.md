@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_ana_cook_apple_india_trip" target="bbc-mirror">观察：苹果库克究竟想从印度要什么？</a>
+</h2>
+<p>中国监管加剧，iPhone手机销量增长放缓的背景下，苹果CEO库克访问印度或许透露出重要信息，也凸现中印两国的市场新形势。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_crash_forensics" target="bbc-mirror">埃及当局否认埃及客机因爆炸失事报道</a>
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子 引网友热议</a>
 </h2>
 <p>美国总统奥巴马在越南访问三天，期间与美国著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐。这顿饭局才花了6美元。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子的“六大发现”</a>
-</h2>
-<p>美国总统奥巴马在越南访问期间与著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐，花了6美元。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
