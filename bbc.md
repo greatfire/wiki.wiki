@@ -33,7 +33,7 @@
 </h2>
 <p>伦敦新任市长萨迪克·汗宣布，从8月19日起，首都的两条地铁线将开始提供周五与周六全天24小时服务，借此带动伦敦夜间经济。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_toy_lego_violence" target="bbc-mirror">研究：玩具业“军备竞赛”令乐高变暴力</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马访问越南首日宣布解除对越南的武器禁运，中国表示希望越南和美国关系发展有利于地区和平稳定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_taiwan_cks_memorial" target="bbc-mirror">台湾新政府称目前无计划拆除中正纪念堂</a>
 </h2>
