@@ -32,7 +32,7 @@
 </h2>
 <p>“转向亚洲”帮助美国在亚洲获得了更多利益，但随着奥巴马任期临近结束，亚洲国家的忧虑也在增加。他们不仅警惕中国的野心，也担忧华盛顿的不确定性。                Doug Mills/The New York Times                周一，奥巴马总统与越南国家主席陈大光在河内的新闻发布会上。                                    Doug Mills/The New York Times                    周一，奥巴马总统的豪华轿车抵达河内总统府，越南人在挥舞旗帜。                         ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24hiroshima/" target="nyt-mirror">广岛核爆经典照片并非真的蘑菇云</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>埃航安全官员称，两年前政治活动人士曾在该航班机身涂鸦，写着“要把这架飞机弄下来”。埃航随后增加了安全措施。调查显示，在坠海前，失事客机的烟雾报警器被激活。                Ayman Aref/European Pressphoto Agency                上周六在开罗，埃航一名机组人员的亲属在她的葬礼上。                                    Egyptian Defence Ministry                    上周四发生空难的埃航804航班的残骸。                    开罗——上周四坠入...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160523/c23afghanistan/" target="nyt-mirror">阿富汗称塔利班头目曼苏尔死于美军无人机袭击</a>
 </h2>
