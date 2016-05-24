@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马访问越南，宣布解除武器禁运之后，在河内一家小吃店举行「峰会」！</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_mccartney_radio_session" target="bbc-mirror">麦卡特尼：甲壳虫乐队解散时我很抑郁</a>
 </h2>
