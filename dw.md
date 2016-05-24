@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Itj9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遇害中国女生案：警方逮捕两名嫌犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《中德意志报》（Mitteldeutsche Zeitung）本周二援引检察机关表示，男性嫌犯在周一晚间（5月23日）向警方自首，称在李洋洁尸体上找到的可能是他的DNA。他表示，自己与女友在他们的住处和李洋洁在案发之前，周二晚间（5月10日）见了面。</p>
+<p>
+5月11日，在德国德绍学习建筑设计的中国女大学生李洋洁出门跑步后失踪。警方在距离其住处不远的一处灌木丛中找到了一具女性尸体，尸体后被警方证实正是中国女生李洋洁。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19280459/19270152" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19270152_404,00.jpg" alt="Dessau-Roßlau chinesische Studentin Frauenleiche entdeckt " title="遇害者尸体发现地"></a>
+<p>遇害者尸体发现地</p>
+</div>
+<p>《中德意志报》报道，这对被捕的情侣来自德绍-罗斯劳地区（Dessau-Roßlau），在男子自首当天，警方搜查这对情侣住处时发现血迹和其他线索。李的朋友表示，她在周二曾经去过其他地方。</p>
+<p>
+德新社报道，这名年轻男子的母亲是一名警察，他表示，自己与女友和这名中国女子达成协议在他们的住处见面，他们见面的目的也包括发生性关系。</p>
+<p>
+经初步调查，警方证实李洋洁曾遭受过性侵。德国5月17日报道，验尸报告显示：李洋洁生前曾遭凶徒强奸。死因是头部遭暴力袭击。</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none; font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;"><em>yingyong@dingyue.info</em></a><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iti2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：说变就变的金属价格    都与中国有关</a>
 </h2>
 <p>
@@ -780,50 +807,6 @@ rechts
 据报道，郭飞雄的妻子张青也决定长期绝食呼吁。张青同时向中国领导人致公开信，呼吁立即为郭飞雄提供有效治疗，无罪释放郭飞雄。她表示，郭飞雄"近一年来断续便血或稀水样血便，到监狱后，间断咽部和口腔出血，四月十九日大出血，行走不稳"。她写道，郭飞雄"正面对身体疾病和新的迫害的双重摧残，生命危在旦夕"。公开信中称，郭飞雄的绝食要求是：要求习近平主席启动政治体制改革、要求政府在全国的监狱取消电刑、要求政府改善所有监狱里政治犯待遇、要求政府批准《公民权利和政治权利国际公约》。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Isq7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：塔利班头领之死只会让局势恶化</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）如果说还需要更多事实来证明现在无法和塔利班谈和平，那么美国正好提供了这么一个口实。据喀布尔政府的消息，上周六（5月21日)美军在一次无人机袭击中击毙了阿富汗塔利班的领导人物曼苏尔（Mohammad Mansur）。如果曼苏尔没有任何谈判的意愿，美国寄希望于他的继任能有更开放的态度，这样一次袭击才是有意义的。数月来，一个由美国、中国、巴基斯坦和阿富汗组成的四方小组在进行和平谈判，但塔利班方面的代表始终缺席，尽管各方作了宣传说服工作，情报部门也在幕后施加了压力。</p>
-<p>
-在塔利班看来，曼苏尔是一个成功的领导人，他拒绝了各种和谈的诱惑。但现在这一点成了断送他性命的原因。在2015年正式成为领导人之前，曼苏尔就是幕后的策划者。当时他的前任奥马尔（Mohammed Omar）已经死去两年，但他的死讯一直被隐瞒，直到曼苏尔能够控制局面。</p>
-
-<p>
-<b>塔利班在壮大</b></p>
-<p>
-在正式掌权后，曼苏尔立即发起攻势。去年秋天，在德国军队撤离阿富汗两年后，塔利班夺取了阿富汗北部重镇、曾是德国联邦国防军驻地的昆都士。数天后，阿富汗政府军依靠美国空军特种部队的支持，经过艰苦的战斗才又夺回这座富有象征意义的城市。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19277047/18779132" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18779132_401,00.jpg" alt="Afghanistan Taliban Kämpfer in Kundus" title="塔利班武装分子在昆都士（2015年10月）"></a>
-<p>塔利班武装分子在昆都士（2015年10月）</p>
-</div> 
-<p>
-在阿富汗其他地方，塔利班的势力也在壮大。该组织声称活跃在阿富汗70%的国土上。这当然是塔利班自己的宣传，但却可能比喀布尔政府经过粉饰的报告更接近事实。事实是，北约部队不得不更频繁地参与当地的战斗行动，其军事授权看来要延长至2017年之后。</p>
-<p>
-如果曼苏尔的死讯--如同数月前那次一样--最终无法得到证实，那么喀布尔和华盛顿不把他最终消灭是不会善罢甘休的。但在曼苏尔之后，真的会有一位温和的塔利班领导人吗？至少在喀布尔、华盛顿和伊斯兰堡，人们是这样希望的。外交和情报部门会致力于让对方阵营出现一个友善一点的对话伙伴。在此，巴基斯坦的任务不轻，该国一直被认为同塔利班相当接近。</p>
-<p>
-<b>无人机空袭--绝望之举</b></p>
-<p>
-但这样的期待可能无法成为现实。在塔利班内部争夺领导权的斗争中，各位人选将在追随者面前展现自己的强势，而这意味着更惊心动魄的恐怖袭击或新的攻城略地，他们将试图超越曼苏尔生前的"光辉业绩"。经验证明，塔利班即便在没有中央领导的情况下，也能够取得局部的"成功"。就算没有来自上级的指令，塔利班武装分子也知道，他们要达到的目标是什么，那就是推翻喀布尔的政府，迫使所有外国军队撤出阿富汗。之后他们将建立一个伊斯兰主义国家，就像在上世纪90年代那样。在一个通过谈判实现和平的进程中，这可不是一个积极的前景。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19277047/18376600" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376600_404,00.jpg" alt="Weigand Florian Kommentarbild App" title="评论作者Florian Weigand"></a>
-<p>评论作者Florian Weigand</p>
-</div> 
-<p>
-华盛顿、喀布尔和伊斯兰堡只是在打如意算盘。塔利班最终推选出的可能是一位更加强硬的领导人，他们始终认为自己走在胜利之路上。对曼苏尔的袭击与其说是出于计谋与策略，不如说是因为无计可施，只能寄希望于一个新的领导人会带来新的机遇。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
