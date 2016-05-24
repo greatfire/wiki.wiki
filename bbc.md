@@ -129,13 +129,13 @@
 </h2>
 <p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
 <p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
