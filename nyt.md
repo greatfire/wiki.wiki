@@ -140,7 +140,7 @@
 </h2>
 <p>这是一个为好莱坞量身定制的慈善事业，其中包括一个让人疼爱的受害者、一群危险的恶棍（抑或匪徒、军阀）以及无可争议的戏剧性。无怪乎它成了一个令名人团结起来的话题。                Ji Lee                大象保护活动成了好莱坞精英们的新时尚。                                    Carl De Souza/Agence France-Presse — Getty Images                    中国演员李冰冰为非洲偷猎危机问题访问非洲期间，在肯尼亚桑布鲁国家公园(Samburu National Reserve...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160523/c23chinacross/" target="nyt-mirror">浙江两年拆上千十字架，中国或进一步限制基督教</a>
 </h2>

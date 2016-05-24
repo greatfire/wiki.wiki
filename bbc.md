@@ -33,7 +33,7 @@
 </h2>
 <p>这起灾难发生在北部克钦邦的小镇帕敢（Hpakant）。每年，当地人从帕敢采出数十亿美元的玉石，其中的大部分供应给中国市场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160524_hkreview_hk_homeless_animals" target="bbc-mirror">香港观察：在购买与领养之间──谈香港动物福祉</a>
 </h2>
