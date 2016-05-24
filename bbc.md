@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_iran_india_port_deal" target="bbc-mirror">印度与伊朗签订“历史性”港口合作协议</a>
+</h2>
+<p>印度总理莫迪访问伊朗，在与伊朗总统鲁哈尼会面后，莫迪宣布将与伊朗展开关键港口合作项目，进一步打通从印度至中亚的通道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_airline_greece" target="bbc-mirror">埃及失踪客机：希腊和埃及说法不一</a>
 </h2>
 <p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>南非官员表示，南非海军以涉嫌非法捕捞鱿鱼的罪名，扣留了3艘中国渔船，船上有大约100名船员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_austria_election_win" target="bbc-mirror">奥地利总统大选：独立候选人险胜极右派</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_northkorea_funeral_kang" target="bbc-mirror">朝鲜为对美外交核心人物姜锡柱举行国葬</a>
 </h2>
 <p>朝鲜为该国副总理的姜锡柱举行了国葬，最高领导人金正恩以署名花圈致祭，但是据称金正恩本人没有出席葬礼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_eu_osborne_warning" target="bbc-mirror">英国财相：脱欧将导致经济衰退增幅大减</a>
-</h2>
-<p>距离英国就是否脱离欧盟举行全民公投一个月之际，财相奥斯本发布财政部最新分析称脱欧将导致衰退、通胀；脱欧派称之片面偏颇，只说弊不说利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
