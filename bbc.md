@@ -27,7 +27,7 @@
 </h2>
 <p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>一名男子“对不文明说不”，愤然将机场候机的另一名乘客脱下的鞋子扔掉的视频在中国网上窜红。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_ana_cook_apple_india_trip" target="bbc-mirror">观察：苹果库克印度访问究竟想要什么？</a>
 </h2>
 <p>据印度总理府声明说，库克同莫迪会谈中介绍了苹果公司在印度的发展规划，探讨了在印度设厂和建立零售网的可能性。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_ana_cook_apple_india_trip" target="bbc-mirror">观察：苹果库克究竟想从印度要什么？</a>
 </h2>
 <p>中国监管加剧，iPhone手机销量增长放缓的背景下，苹果CEO库克访问印度或许透露出重要信息，也凸现中印两国的市场新形势。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_crash_forensics" target="bbc-mirror">埃及当局否认埃及客机因爆炸失事报道</a>
 </h2>
