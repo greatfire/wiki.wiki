@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
+</h2>
+<p>土耳其总统埃尔多安说说，要是欧盟不给予该国免签证待遇，国会就不会通过与欧盟达成的移民协议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_ioc_drug_retest_russia" target="bbc-mirror">多名俄国运动员证实在北京奥运使用禁药</a>
 </h2>
 <p>国际奥委会发函俄国奥委会确认14名选手参加北京奥运的禁药检体样本经过再度检测，仍然呈现阳性反应。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160524_coc_china_teacher_li-yuanfang" target="bbc-mirror">大家谈中国：“跪教8年”墙里开花墙外香谁该反思？</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南年轻人中刮起“奥巴马旋风”</a>
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_france_strikes" target="bbc-mirror">法国反新劳工法大罢工影响20%加油站</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_mccartney_radio_session" target="bbc-mirror">麦卡特尼：甲壳虫乐队解散时我很抑郁</a>
 </h2>
 <p>前英国著名摇滚乐队甲壳虫（Beatles，或译披头士）成员保罗·麦卡特尼勋爵表示，乐队解散后自己感到抑郁，甚至考虑过彻底放弃音乐。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_myanmar_jade_mines_landslide" target="bbc-mirror">缅甸克钦玉矿泥石流已经造成至少12人死亡</a>
-</h2>
-<p>这起灾难发生在北部克钦邦的小镇帕敢（Hpakant）。每年，当地人从帕敢采出数十亿美元的玉石，其中的大部分供应给中国市场。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
