@@ -117,7 +117,7 @@
 </h2>
 <p>《卫报》周二（5月24日）网络版刊登报道，从腾彪的经历讲述越来越多中国知识分子出走海外的现状。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160524_fooc_austria_party_flower" target="bbc-mirror">记者来鸿：娇柔的小花 丑陋的过去</a>
 </h2>
