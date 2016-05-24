@@ -51,13 +51,13 @@
 </h2>
 <p>最新研究报告说，米家崖遗址提供了中国啤酒制造的最早证据，表明人们在那个时代已经掌握了“先进的啤酒酿造技术”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_cameron_wife_car" target="bbc-mirror">英首相为夫人买廉价二手车 车行老板感意外</a>
 </h2>
 <p>最近，英国首相卡梅伦的夫人萨曼莎说自己想买一辆汽车，于是卡梅伦就跑到当地的一家车行买了辆廉价二手车，让车行老板大感意外。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_london_underground_night_service" target="bbc-mirror">伦敦部分地铁线将实行周末24小时运营</a>
 </h2>
