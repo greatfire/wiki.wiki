@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_uk_blair_mideast_war" target="bbc-mirror">布莱尔：应出动地面部队打败“伊斯兰国”</a>
+</h2>
+<p>英国前首相布莱尔呼吁对伊拉克和叙利亚的“伊斯兰国”极端组织发动“适当的地面战争”。他说，单靠空袭不可能战胜“伊斯兰国”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_china_italy_sports_rights" target="bbc-mirror">中资集团将收购意媒体权益集团多数股权</a>
 </h2>
 <p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_myanmar_jade_mines_landslide" target="bbc-mirror">缅甸克钦玉矿泥石流已经造成至少12人死亡</a>
 </h2>
 <p>这起灾难发生在北部克钦邦的小镇帕敢（Hpakant）。每年，当地人从帕敢采出数十亿美元的玉石，其中的大部分供应给中国市场。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160524_hkreview_hk_homeless_animals" target="bbc-mirror">香港观察：在购买与领养之间──谈香港动物福祉</a>
-</h2>
-<p>香港每年有大量动物被遗弃，未来又因修例而可能会出现大量动物繁殖场，动物的福祉再度引起关注。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
