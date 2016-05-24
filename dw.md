@@ -189,7 +189,7 @@
 <i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItA6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">范·德·贝伦在奥地利总统选举中最终胜出</a>
 </h2>
@@ -296,7 +296,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Isy7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚两沿海城市连环爆炸 逾百人丧生</a>
 </h2>
