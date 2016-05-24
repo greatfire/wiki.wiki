@@ -63,7 +63,7 @@
 </h2>
 <p>最新数据显示今年4月朝鲜对中国的煤出口付运量大幅减少，表明中国在履行诺言，执行联合国对朝制裁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_rainbow_beijing_joy" target="bbc-mirror">北京傍晚雨后惊现双彩虹 网络一片沸腾</a>
 </h2>
