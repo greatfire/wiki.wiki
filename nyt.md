@@ -32,7 +32,7 @@
 </h2>
 <p>“转向亚洲”帮助美国在亚洲获得了更多利益，但随着奥巴马任期临近结束，亚洲国家的忧虑也在增加。他们不仅警惕中国的野心，也担忧华盛顿的不确定性。                Doug Mills/The New York Times                周一，奥巴马总统与越南国家主席陈大光在河内的新闻发布会上。                                    Doug Mills/The New York Times                    周一，奥巴马总统的豪华轿车抵达河内总统府，越南人在挥舞旗帜。                         ...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24hiroshima/" target="nyt-mirror">广岛核爆经典照片并非真的蘑菇云</a>
 </h2>
