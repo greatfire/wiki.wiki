@@ -27,7 +27,7 @@
 </h2>
 <p>韩国政府证实，再有一家朝鲜驻华餐厅员工集体出逃，准备前往韩国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_iran_india_port_deal" target="bbc-mirror">印度与伊朗签订“历史性”港口合作协议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>最新研究报告说，米家崖遗址提供了中国啤酒制造的最早证据，表明人们在那个时代已经掌握了“先进的啤酒酿造技术”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160523_uk_cameron_wife_car" target="bbc-mirror">英首相为夫人买廉价二手车 车行老板感意外</a>
 </h2>
