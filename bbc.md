@@ -21,7 +21,7 @@
 </h2>
 <p>印度总理莫迪访问伊朗，在与伊朗总统鲁哈尼会面后，莫迪宣布将与伊朗展开关键港口合作项目，进一步打通从印度至中亚的通道。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_egypt_airline_greece" target="bbc-mirror">埃及失踪客机：希腊和埃及说法不一</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>当美国总统奥巴马在宣布解除对越南持续了几十年的武器禁运的时候，他似乎很用心地解释说，做出这个决定“并非基于中国或有其它什么考虑”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_china_beer_archaeology" target="bbc-mirror">美国学者：考古证明中国五千年前酿啤酒</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>新西兰研究人员表示，乐高产品变得愈来愈暴力，因为各家玩具制造商陷入“军备竞赛”，以便在数位时代吸引孩子的注意力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_who_zika_crisis" target="bbc-mirror">陈冯富珍：政策失误导致寨卡病毒传播</a>
 </h2>
