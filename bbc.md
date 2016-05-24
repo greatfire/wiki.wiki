@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160524_press_review_china_academic" target="bbc-mirror">英媒：遭受打击 中国知识分子被迫出国</a>
+</h2>
+<p>《卫报》周二（5月24日）网络版刊登报道，从腾彪的经历讲述越来越多中国知识分子出走海外的现状。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子 引网友热议</a>
 </h2>
 <p>美国总统奥巴马在越南访问三天，期间与美国著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐。这顿饭局才花了6美元。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_us_weapons" target="bbc-mirror">分析：越南为什么需要美国的武器？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_shanghai_zhonghuan" target="bbc-mirror">上海中环线被卡车压坏 网友热议</a>
 </h2>
 <p>交通大整治期间，上海封闭式机动车专用路中环线一处匝道因卡车侧翻造成损坏，引发网民关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160523_taiwan_china_520" target="bbc-mirror">观点：“520”后两岸关系恐趋螺旋下沉</a>
-</h2>
-<p>中国大陆认为蔡英文“520”讲话“是一份没有完成的答卷”。两岸关系下阶段能否避免逆转倒退，球仍在蔡英文手上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

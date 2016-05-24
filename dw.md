@@ -17,6 +17,126 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1ItTv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朱莉·皮特——从影星、联合国特使到客座教授</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%B2%E5%96%84%E5%A4%A7%E4%BD%BF%E6%8C%87%E8%B4%A3%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%9C%A8%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E4%B8%8A%E5%9E%82%E6%89%8B%E5%BC%A0%E6%9C%9B/a-18407915" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亲善大使指责国际社会在难民问题上"垂手张望"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国好莱坞明星安吉丽娜·朱莉作为联合国难民署亲善大使在联合国安理会上呼吁各国向叙利亚难民提供切实的人道主义保护。 (25.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%B9%E7%99%8C%E7%97%87%E7%9A%84%E6%81%90%E6%83%A7%E5%92%8C%E8%89%B0%E9%9A%BE%E7%9A%84%E5%86%B3%E5%AE%9A/a-18340890" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对癌症的恐惧和艰难的决定</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>好莱坞女星安吉丽娜·朱莉接受了卵巢摘除手术。2013年，她还曾做出切除双侧乳房的决定。原因是：在进行"癌症基因检测"时其患癌风险增高。而这种新的基因诊断技术真的可以筛查癌症吗？ (25.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BD%B1%E6%98%9F%E5%AE%89%E5%90%89%E4%B8%BD%E5%A8%9C%E6%9C%B1%E8%8E%89%E6%88%96%E5%B0%86%E4%BB%8E%E6%94%BF/a-18039710" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">影星安吉丽娜·朱莉或将从政 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>好莱坞女星安吉丽娜·朱莉（Angelina Jolie）接受媒体采访时表示，她不排除从政的可能。 (05.11.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）英国最负盛名的大学之一伦敦政治经济学院宣布，朱莉·皮特（Jolie Pitt）将作为客座教授加入明年开课的研究项目。</p>
+<p>
+提出该研究项目构想的是朱莉·皮特和英国前外交大臣黑格（William Hague）。黑格也将出任客座教授。该研究项目共有4位客座教授。</p>
+<p>
+伦敦政经学院表示，客座教授将作演讲，参加小组讨论及公共活动等。</p>
+<p>
+担任联合国难民署特使的朱莉·皮特表示："在如何加强女性权益、结束犯罪者逍遥法外局面的问题上，我们要扩展讨论，这很重要。特别是冲突地区的性犯罪，对女性造成特别严重的影响。"</p>
+<p>
+朱莉·皮特表示，期待与学生的教学互动，以及分享与政府和联合国合作的个人经验。</p>
+<p>
+朱莉·皮特表示，希望其它学术机构也将开设相关课程。伦敦政经学院的该研究项目将于8月开始接受学生申请。</p>
+<p>
+结束在冲突地区对女性的性犯罪，是曾获奥斯卡最佳女配角奖的朱莉·皮特与黑格共同关注的话题。</p>
+<p>
+2012年，朱莉·皮特与黑格共同发起了"阻止冲突地区性犯罪"倡议活动，呼吁国际社会加强对此种犯罪行为的司法追究。两年前，二人主持了一次反对战争地区强暴行为的峰会。</p>
+<p>
+黑格表示，新开设的课程将研究如何应对性犯罪免责的文化，从而有助于他们所开展的工作。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">LSE Centre for Women, Peace and Security appoints New Visiting Professors in Practice <a href="https://t.co/A3RUUup578">https://t.co/A3RUUup578</a> <a href="https://t.co/hGxDcB5ahn">pic.twitter.com/hGxDcB5ahn</a></p>— LSE (@LSEnews) <a href="https://twitter.com/LSEnews/status/734737653191434242">2016年5月23日</a>
+</blockquote>
+
+</div>
+</div>
+<p>另外两名客座教授是日内瓦国际特赦组织的简·康纳斯（Jane Connors）以及国际妇女争取和平与自由联盟秘书长马德琳·里斯（Madeleine Rees）。</p>
+<p>
+近来，朱莉·皮特也曾作为联合国难民署特使，对一些国家在难民危机中的做法表态。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1ItS3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利当选总统范德贝伦其人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）年纪更大的他，倒是受年轻一代支持的候选人。选情调查结果显示，30岁以下的奥地利人中约有三分之二愿把票投给亚历山大·范德贝伦（Alexander Van der Bellen），愿看到这位72岁的经济学教授成为国家元首。如此看来，他之当选也是代际冲突的表现：50岁以上的奥地利人中的大多数把票投给了他的竞争对手诺伯特·霍费尔（Norbert Hofer），-奥地利自由党的候选人。</p>
+<p>
+在第二轮选举中，范德贝伦赢得同胞中的多数。奥地利的经济和文化精英们力挺他。很可能，这一点最终还是起了作用。他们的支持弥补了范德贝伦通常表现出的那种小心翼翼、近乎矜持的形象。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19279399/19210065" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19210065_404,00.jpg" alt="Österreich Wahlplakate 2016" title="选战广告"></a>
+<p>选战广告</p>
+</div> 
+<p>
+<b>不重砌旧界墙</b></p>
+<p>
+或许就因为他的矜持与小心翼翼，首轮选举中，他败给了善于表现出"亲民"形象的那位对手。新闻杂志《轮廓》（Profil）就此写道："跟各色人等作无关痛痒的聊天被认为是赢得选战的不二法门，其实，大谬不然：候选人再有能说会道的天赋，也不能说明他真有政治家的能耐"。</p>
+<p>
+曾为绿党主席的范德贝伦始终赞同建立一个开放的、多元文化的社会。选战中，他也坚持了这一路线。谈及难民政策，他表示，应抵制重砌旧界墙的诱惑。当然，在选战中，他也注意到了国内民众在移民问题上已然变化了的情绪。他明确表示，奥地利虽是一个开放的国度，但没有经济移民的位置。</p>
+<p>
+<b>蒂罗尔的一名徒步游人</b></p>
+<p>
+网上的他牵着狗在蒂罗尔（Tirol）山区徒步漫游。这图象具有双重意义：既影射了他曾经的绿党身份，同时又凸显出自己是一名有浓厚乡情的公民。不过，他是以非党派人士投入选战的。在大规模移民时代，"家乡"这一概念尤其在奥地利的保守阵营选民中受到越来越大的重视。</p>
+<p>
+对范德贝伦来说，与保守派打交道，并非难事。《轮廓》杂志便写道，范德贝伦是生态运动阵营中富于幽默感的知识分子，由此，人们大致可以放心：若有空闲，他不会把时间花在搭建地下乌龟通道上；此外，作为经济学教授，他还会为绿色奇迹世界注入某种务实感。</p>
+<p>
+<b>"改变而非摧毁"</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19279399/19276254" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19276254_404,00.jpg" alt="Österreich Wahlen Norbert Hofer Alexander Van der Bellen TV" title="两名竞选人在第二轮投票前一天（2016.5.22）"></a>
+<p>两名竞选人在第二轮投票前一天（2016.5.22）</p>
+</div>
+<p>与此相应，选战中，范德贝伦在原则上建议走一条中间道路。他在网页上表示，"我们需要改变，但不是摧毁现状"。他指出，此次总统选举具有方向性意义："或者是导致更多对立以致摧毁现有体制，或者是实现更多的亲和以及对现有体制的改变。我将永远强调共同、避免分离。"</p>
+<p>
+范德贝伦进入政界相对较晚。很长一段时间内，这位因斯布鲁克大学和维也纳大学的国民经济学教授同情社民党。1984年，政府计划在多瑙河上建发电站，成为他加入绿党的诱因。绿党反对该项目。10年后，他以绿党人士身份进入奥地利议会。注重平衡的范德贝伦为处于分裂状态的绿党重新整合作出了主要贡献。</p>
+<p>
+现在，要看他是否能在成功整合了政党后也能重新整合国家。范德贝伦以50.3%的得票率险胜。这意味着，他尚需说服众多奥地利人认可他以及他的政治决策。范德贝伦必须帮助国家重新找到政治的中间地带。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1ItQI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国将在苏丹兴建核电站</a>
 </h2>
 <p>
@@ -141,7 +261,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItHf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">绿党政治家范·德·贝伦当选奥地利总统</a>
 </h2>
@@ -678,70 +798,6 @@
 现在，12个会员国组成的“跨太平洋战略伙伴关系协议（TPP）”仍需等待美国国会的批准才能生效。<br><br>
 12个签署国为美国、日本、澳大利亚、文莱、加拿大、智利、马来西亚、墨西哥、新西兰、秘鲁、新加坡和越南。<br><br>
 本周稍后，奥巴马还将到访日本，出席七国集团（G7）峰会。奥巴马将是到访日本广岛的首位美国总统。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ishm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：解除对越南的武器禁运 并非因为中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一（5月23日）为迎接这位美国总统的到来，越南铺起了红地毯。奥巴马抵达河内后，在那里会见了越南国家主席陈大光。稍后，还将同越共中央总书记阮富仲会面。去年7月阮富仲曾到访华盛顿。<br><br>
-奥巴马与越共领导人会面后表示，美国将会全面解除对越南的武器禁运，但该决定与中国在南中国海的活动无关，相反，是实现美越两国关系正常化进程的最后一步。<br><br>
-作为奥巴马帮助东南亚国家抗衡中国的努力之一，美国在2014年部分取消了自从越南战争结束以来对越实施的武器禁运，允许该国购买用于海上安全的防卫性武器。而中国对该项决定表示不满。<br><br>
-奥巴马还强调，与越南方面在人权议题上仍有分歧。美国致力于保护包括言论自由、宗教自由在内的国际人权标准。越南是一党专政国家。政府批评者在该国遭受打压。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19276530/19276458" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19276458_401,00.jpg" alt="Vietnam Besuch US-Präsident Barack Obama" title="奥巴马抵达河内机场"></a>
-<p>奥巴马抵达河内机场</p>
-</div>
-<p><br><br>
-“一个改变游戏规则的协议”<br><br>
-双方的会面中还涉及“跨太平洋战略伙伴关系协议（TPP）”。尽管华盛顿在政治方面受到一些阻力，但奥巴马周一表示，仍相信该协议将会获得国会的批准。<br><br>
-在为期三天对越南的访问中，奥巴马在越南对媒体表示，“我依然对协议获批有信心的原因是，我认为‘它（TPP）’是该做的事情。”<br><br>
-越南加入了美国领导的“跨太平洋战略伙伴协议（TPP）”，但TPP协议仍在等待美国国会批准。至今，美国国会中占多数席位的共和党反对该协议的声音较大。<br><br>
-该协议旨在帮助美国摆脱以中国为主导的亚洲贸易带来的影响。但批评者警告，TPP协议的通过将损害美国企业的利益，令廉价的国外商品进入美国市场，导致美国工人的工资和就业岗位受到影响。<br><br>
-越南已迅速接受了这笔“交易”。越南国家主席陈大光周一表示，这是一个改变游戏规则的协议，并希望能以此重塑全球贸易。他说，“该协议将成为带动亚太地区经济增长的驱动”，越南将致力于“所有协议条款的全面落实，其中包括承认工人的权利。”<br><br>
-目前，越南禁止成立独立工会。<br><br>
-现在，12个会员国组成的“跨太平洋战略伙伴关系协议（TPP）”仍需等待美国国会的批准才能生效。<br><br>
-12个签署国为美国、日本、澳大利亚、文莱、加拿大、智利、马来西亚、墨西哥、新西兰、秘鲁、新加坡和越南。<br><br>
-本周稍后，奥巴马还将到访日本，出席七国集团（G7）峰会。奥巴马将是到访日本广岛的首位美国总统。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Isho?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利大选第二轮投票难分轩轾</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）因为奥地利大选第一轮投票中，没有候选人获得绝对多数，周日（5月22日）该国进行了第二轮投票。根据截至目前的计票结果，右翼政治家诺伯特·霍夫尔（Nobert Hofer）和以独立身份参选的对手亚历山大·范·德贝伦（Alexander van der Bellen) 旗鼓相当。由此，近90万张的邮寄选票将会决定谁会成为下一任奥地利总统。预计周一下午会有最终结果。640万选民中约有14%的人通过邮寄选票的方式进行了投票。</p>
-<p>
-在还没有计入邮寄选票的情况下，现年45岁的奥地利自由党(FPÖ)候选人霍夫尔的得票率为51.9%，比起前绿党领导人范·德贝伦 的48.1%略微领先。</p>
-<p>
-今年72岁的经济教授范·德贝伦尤其在大城市里的支持率较高。而飞机技师霍夫尔则特别得到乡村居民的支持。今年选举的投票率达72%，明显高于2010年的总统大选。</p>
-<p>
-<b>欧洲他国紧张关注</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19276532/19276066" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19276066_404,00.jpg" alt="Die Flaggen von Österreich und der EU" title="奥地利将迎来首位来自右翼民粹主义政党的国家元首？"></a>
-<p>奥地利将迎来首位来自右翼民粹主义政党的国家元首？</p>
-</div>
-<p>欧洲其他国家密切关注此次奥地利的选举。奥地利自由党对外国移民及欧洲统一进程持批评态度。该党的日益壮大令欧盟和许多成员国政府感到忧虑。</p>
-<p>
-如果霍夫尔胜出，欧盟境内将迎来首位来自一个右翼民粹主义政党的国家元首。奥地利自由党主要从难民危机中获益。霍夫尔在竞选中通过反欧盟和收紧难民政策的要求得到大量支持。在他的网页上，霍夫尔宣称其最重要的政治工程就是保护边境。他认为欧盟和土耳其签署的难民协议是"灾难性的"。</p>
-<p>
-霍夫尔此前曾宣布，一旦当选将会比前任在更大程度上行使总统职权，其中包括在紧急状况下解散政府的权力。虽然理论上奥地利总统拥有这项权力，但是以传统而言，该国总统主要起到一种象征性的作用。范·德贝伦则拥护自由的难民政策，并自称是"支持欧盟的"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
