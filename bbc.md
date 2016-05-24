@@ -21,7 +21,7 @@
 </h2>
 <p>埃及官方否认希腊官方称埃及失踪客机失踪前转向的说法。目前尚不清楚埃及和希腊官方的说法为何相互矛盾。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_china_beer_archaeology" target="bbc-mirror">美国学者：考古证明中国五千年前酿啤酒</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>伦敦新任市长萨迪克·汗宣布，从8月19日起，首都的两条地铁线将开始提供周五与周六全天24小时服务，借此带动伦敦夜间经济。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_toy_lego_violence" target="bbc-mirror">研究：玩具业“军备竞赛”令乐高变暴力</a>
 </h2>
