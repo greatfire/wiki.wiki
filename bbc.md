@@ -57,7 +57,7 @@
 </h2>
 <p>奥地利独立候选人亚历山大·范德贝览以些微察举赢得了总统选举，令该国极右派首次当选总统的希望落空。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_nkorea_coal" target="bbc-mirror">数据显示四月朝鲜对华原煤出口大幅减少</a>
 </h2>
