@@ -21,7 +21,7 @@
 </h2>
 <p>国际奥委会发函俄国奥委会确认14名选手参加北京奥运的禁药检体样本经过再度检测，仍然呈现阳性反应。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_china_italy_sports_rights" target="bbc-mirror">中资集团将收购意媒体权益集团多数股权</a>
 </h2>
