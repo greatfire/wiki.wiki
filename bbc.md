@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/05/160524_hkreview_hk_homeless_animals" target="bbc-mirror">香港观察：在购买与领养之间──谈香港动物福祉</a>
+</h2>
+<p>香港每年有大量动物被遗弃，未来又因修例而可能会出现大量动物繁殖场，动物的福祉再度引起关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160524_press_review_china_academic" target="bbc-mirror">英媒：遭受打击 中国知识分子被迫出国</a>
 </h2>
 <p>《卫报》周二（5月24日）网络版刊登报道，从腾彪的经历讲述越来越多中国知识分子出走海外的现状。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>看上去很清纯，蓝色的矢车菊。但是，这朵小花在奥地利引发争议。过去，她和纳粹关系亲密，现在，她是极右翼自由党的党花。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子 引网友热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_jose_cannes" target="bbc-mirror">菲律宾“贩毒母亲”电影赢得戛纳大奖的背后</a>
 </h2>
 <p>菲律宾女演员贾克琳·乔斯获奖的新片与菲律宾新总统对待贩毒的严厉承诺有什么关系？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160523_china_vietnam_us_embargo_lift" target="bbc-mirror">中国希望越美关系“有利于地区和平稳定”</a>
-</h2>
-<p>美国总统奥巴马访问越南首日宣布解除对越南的武器禁运，中国表示希望越南和美国关系发展有利于地区和平稳定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
