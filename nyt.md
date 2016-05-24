@@ -32,7 +32,7 @@
 </h2>
 <p>奥巴马即将访问广岛，核爆纪念馆内的一张经典照片引发关注。照片上的醒目景象通常被认为是蘑菇云，实际上却是大火产生的浓烟。但由于效果震撼，这张照片一再被误认。                U.S. Army                1945年8月6日广岛原子弹爆炸后。                                    George R. Caron, via Associated Press                    B-29轰炸机艾诺拉·盖伊号在广岛投下原子弹后，鲍勃·卡隆在机上拍摄的照片。                                 ...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23view/" target="nyt-mirror">别再否认了，成功当然跟运气有关</a>
 </h2>
