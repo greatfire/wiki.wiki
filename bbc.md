@@ -27,7 +27,7 @@
 </h2>
 <p>当美国总统奥巴马在宣布解除对越南持续了几十年的武器禁运的时候，他似乎很用心地解释说，做出这个决定“并非基于中国或有其它什么考虑”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160523_china_beer_archaeology" target="bbc-mirror">美国学者：考古证明中国五千年前酿啤酒</a>
 </h2>
