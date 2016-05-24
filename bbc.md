@@ -129,7 +129,7 @@
 </h2>
 <p>看上去很清纯，蓝色的矢车菊。但是，这朵小花在奥地利引发争议。过去，她和纳粹关系亲密，现在，她是极右翼自由党的党花。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子 引网友热议</a>
 </h2>
