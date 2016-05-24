@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
+</h2>
+<p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
 </h2>
 <p>被中国拘留的香港书商桂敏海的女儿已经飞抵华盛顿，准备在美国国会出席一个中国人权和法治的听证会。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>《卫报》周二（5月24日）网络版刊登报道，从腾彪的经历讲述越来越多中国知识分子出走海外的现状。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160524_fooc_austria_party_flower" target="bbc-mirror">记者来鸿：娇柔的小花 丑陋的过去</a>
 </h2>
 <p>看上去很清纯，蓝色的矢车菊。但是，这朵小花在奥地利引发争议。过去，她和纳粹关系亲密，现在，她是极右翼自由党的党花。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama_bourdain_dinner" target="bbc-mirror">奥巴马在河内下馆子 引网友热议</a>
-</h2>
-<p>美国总统奥巴马在越南访问三天，期间与美国著名美食节目主持人名厨安东尼‧波登在河内的一家小餐馆吃了顿便餐。这顿饭局才花了6美元。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
