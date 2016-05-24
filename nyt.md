@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160524/t24well-babypowder/" target="nyt-mirror">强生婴儿爽身粉陷致癌风波</a>
+</h2>
+<p>数千名卵巢癌患者对强生公司发起诉讼，称其婴儿爽身粉致癌。国际癌症研究组织把爽身粉归类为致癌物质。但是这家隶属于世界卫生组织的机构称，腌菜、咖啡、热狗也能致癌。                Tony Cenicola/The New York Times                                                    David Eggen for The New York Times                    迪安·伯格与丈夫吉姆。她认为强生婴儿爽身粉导致自己罹患卵巢癌。                    迪安·伯格(Deane Berg...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24xp-jolie/" target="nyt-mirror">安吉丽娜·朱莉出任伦敦政经学院客座教授</a>
 </h2>
 <p>伦敦政经学院证实，演员安吉丽娜·朱莉·皮特将担任一项硕士课程的客座教授，同时加盟该校的妇女、和平与安全中心，参与讲学与研讨会。她还一直担任联合国难民署特使。                Jeff Overs/BBC, via Associated Press                上周，身为联合国难民署特使的演员安吉丽娜·朱莉·皮特在伦敦。                身为奥斯卡得主和联合国难民署特使的女演员安吉丽娜·朱莉·皮特(Angelina Jolie Pitt)，如今又有了一个新身份：大学教授。英国久负盛名的学术机构伦敦政治经济学院(London School of Eco...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160523/c23chinacross/" target="nyt-mirror">浙江两年拆上千十字架，中国或进一步限制基督教</a>
 </h2>
 <p>过去两年间，当局拆除了浙江1200到1700座教堂的十字架。习近平最新的宗教政策强调宗教“中国化”，为消除对党的威胁，中共或进步一限制基督教等。                Mark Schiefelbein/Associated Press                去年，浙江台头镇一座新教教堂的十字架被政府工作人员拆下。                                    Sim Chi Yin for The New York Times                    2014年，温州一座官方认可的教堂举办的周日礼拜。中国目前有约6000万基督教徒。   ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160523/c23prexy/" target="nyt-mirror">奥巴马利诱越南，意在中国？</a>
-</h2>
-<p>越南在贸易、投资等方面仰仗中国，甚至要靠其帮助解决湄公河三角洲的供水问题。但石油钻井平台冲突激化了中越的矛盾。在美国的拉拢下，越南对中国是否会变得强硬？                Doug Mills/The New York Times                奥巴马总统周日抵达河内时接受献花。                奥巴马总统于周日晚间提前抵达热气蒸腾的越南首都河内，即将在未来三天里展开各种会晤，希望能够拉拢另一个和中国关系密切的国家。一位身着黄色长裙的年轻女子在停机坪上向他致意，献上了一束鲜花。和若干越南二线官员轮番握手后，历经将近24小时旅途颠簸的他钻进总统座驾，前往...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
