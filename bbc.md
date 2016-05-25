@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_interview_gary_king_50_cents_army" target="bbc-mirror">对话哈佛教授：五毛党发帖意在“转移焦点”</a>
+</h2>
+<p>研究网络上发帖宣传中共的“五毛党”的哈佛大学教授称，发帖目的在于转移公众注意力，而非讨论争议话题或是嘲讽其他国家。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
 </h2>
 <p>最新调查显示，与父母住在一起，是美国青年人最主要的选择。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_monsanto_bayer_reject_merge" target="bbc-mirror">历来最大农业购并：孟山都回绝德国拜尔</a>
 </h2>
 <p>孟山都拒绝了拜尔化工的购并提议，这项购并案如果通过，购并后的公司将是世界最大的农化产品供应商。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
-</h2>
-<p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
