@@ -21,7 +21,7 @@
 </h2>
 <p>受西方音乐影响，过去十年，北京的地下摇滚迅速成长蓬勃。然而近几个月却有数家颇有名气的摇滚表演场地面临关停。BBC驻北京记者麦笛文（Stephen McDonell）为您一探究竟。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_japan_us_abe_obama_meeting" target="bbc-mirror">前美军在冲绳涉杀害女子惹公愤　美日提前举行首脑会谈</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>孟山都拒绝了拜尔化工的购并提议，这项购并案如果通过，购并后的公司将是世界最大的农化产品供应商。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
 </h2>
