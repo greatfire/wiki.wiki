@@ -105,7 +105,7 @@
 </h2>
 <p>近百万住在英国的英联邦国家公民有权投票决定英国是否脱离欧盟。“英联邦选民”会怎么投这一票呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南刮起一股“奥巴马旋风”</a>
 </h2>
