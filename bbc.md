@@ -21,7 +21,7 @@
 </h2>
 <p>美国财政部高级官员表示，美中第八轮战略与经济对话将于六月初举行，美国财政部届时将敦促中国改善营商及投资环境。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_monsanto_bayer_reject_merge" target="bbc-mirror">历来最大农业购并：孟山都回绝德国拜尔</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>国际奥委会发函俄国奥委会确认14名选手参加北京奥运的禁药检体样本经过再度检测，仍然呈现阳性反应。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_uk_blair_mideast_war" target="bbc-mirror">布莱尔：应出动地面部队打败“伊斯兰国”</a>
 </h2>

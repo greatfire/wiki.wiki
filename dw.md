@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iti2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：说变就变的金属价格    都与中国有关</a>
 </h2>
@@ -153,7 +153,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itd0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南异见人士与奥巴马会晤受阻</a>
 </h2>
