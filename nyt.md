@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/c25primary/" target="nyt-mirror">特朗普“后遗症”：共和党拟对初选进行改革</a>
+</h2>
+<p>初选乱局及特朗普的稳获提名资格的现实，让共和党领导层开始讨论修改初选规则和程序。艾奥瓦和新罕布什尔等州的传统看门人地位可能被削弱；选举可能不对独立选民开放。                Hilary Swift for The New York Times                今年在新罕布什尔州曼彻斯特进行的投票。共和党领导层正在讨论如何让更多的选民更早发挥有意义的作用，他们的提议可能会在新罕布什尔州、艾奥瓦州和南卡罗来纳州遭到抵制。                华盛顿——共和党领导层已经开始进行内部讨论，希望对该党选择总统候选人的方式做出根本性的修改，因为他们认识到，今年的初选...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
 </h2>
 <p>“有人背后开玩笑地说：‘你不祝他老人家万寿无疆，他老人家就不给你饭吃、不让你睡觉，’”作者写道。下放的同学们天天“忠于毛主席”的同时，也会偷偷地找机会排遣宣泄。                Agence France-Presse — Getty Images                1967年7月，北京附近的农村，农民在耕作前背诵毛泽东“小红书”上的语录。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                  ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160523/c23heng/" target="nyt-mirror">美国重返越南（漫画）</a>
 </h2>
 <p>作为“转向亚洲”战略的一部分，美国总统奥巴马对越南展开为期三天的国事访问。越战40年后，美越双方试图重新建立国防和经济联系。                                                越战40多年后，奥巴马正致力于同这个国家的社会主义执政者加强国防和经济方面的联系。越南战争曾在美国国内引起争议。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23transgender/" target="nyt-mirror">性别与厕所之争，怎么上升到了白宫问题？</a>
-</h2>
-<p>北卡罗来纳州禁止跨性别者按意愿选择洗手间后，美国LGBT团体、学校、州立法机构掀起维权和抗议行动。这一难题最终抵达白宫。奥巴马签署指令，却招致弹劾的提议。                Elaine Thompson/Associated Press                德斯廷·克拉默（左）和诺厄·赖斯在一个卫生间的门上张贴标识。上周，西雅图内森黑尔高中刚刚将其定为性别中立卫生间。                                    Jay Pickthorn/The Argus Leader, via Associated Press               ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
