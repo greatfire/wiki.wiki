@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_greece_finance_deal" target="bbc-mirror">希腊政府与欧元区财长达成新的救助协议</a>
+</h2>
+<p>新协议将保证希腊能够获得国际债权人所提供的103欧元的救援资金，希腊需要这笔资金来履行在7月份到期的还款协议。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_taj_mahal_green" target="bbc-mirror">视频：泰姬陵为何变绿？</a>
 </h2>
 <p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
 </h2>
 <p>土耳其总统埃尔多安说说，要是欧盟不给予该国免签证待遇，国会就不会通过与欧盟达成的移民协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_ioc_drug_retest_russia" target="bbc-mirror">多名俄国运动员证实在北京奥运使用禁药</a>
-</h2>
-<p>国际奥委会发函俄国奥委会确认14名选手参加北京奥运的禁药检体样本经过再度检测，仍然呈现阳性反应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
