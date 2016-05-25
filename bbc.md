@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
+</h2>
+<p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_watch_tibet_class_struggle" target="bbc-mirror">透视中国：西藏“解放农奴”与阶级叙事</a>
 </h2>
 <p>最近央视播出讲述“西藏百万农奴解放历史”的纪录片《废奴》，用阶级和革命叙事争取藏人和舆论，断绝了“一国两制”和“高度自治”解决西藏问题的可能。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
 </h2>
 <p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
-</h2>
-<p>被中国拘留的香港书商桂敏海的女儿已经飞抵华盛顿，准备在美国国会出席一个中国人权和法治的听证会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
