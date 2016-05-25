@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_japan_us_abe_obama_meeting" target="bbc-mirror">前美军在冲绳涉杀害女子惹公愤　美日提前举行首脑会谈</a>
+</h2>
+<p>七国集团（G7）高峰会议举行前，日本首相安倍晋三将于周三晚上与美国总统奥巴马进行会面。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_us_china_econmy_investment" target="bbc-mirror">美财政部官员：将敦促中国改善投资环境</a>
 </h2>
 <p>美国财政部高级官员表示，美中第八轮战略与经济对话将于六月初举行，美国财政部届时将敦促中国改善营商及投资环境。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_france_strikes" target="bbc-mirror">法国反新劳工法大罢工影响20%加油站</a>
 </h2>
 <p>大罢工扩散到全国所有的八个炼油厂，工会希望让炼油产量减少一半，促使政府修改劳工法案，但政府声称工会将受到极其坚定的回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南中国海纠纷：刘振民一硬一软向美国喊话</a>
-</h2>
-<p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
