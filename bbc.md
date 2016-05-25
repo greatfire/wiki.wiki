@@ -57,7 +57,7 @@
 </h2>
 <p>美国财政部高级官员表示，美中第八轮战略与经济对话将于六月初举行，美国财政部届时将敦促中国改善营商及投资环境。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_monsanto_bayer_reject_merge" target="bbc-mirror">历来最大农业购并：孟山都回绝德国拜尔</a>
 </h2>
