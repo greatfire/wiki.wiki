@@ -21,7 +21,7 @@
 </h2>
 <p>研究网络上发帖宣传中共的“五毛党”的哈佛大学教授称，发帖目的在于转移公众注意力，而非讨论争议话题或是嘲讽其他国家。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>《泰晤士报》周三（5月25日）刊登该报驻德国记者罗杰·博耶斯（Roger Boyes）的分析文章，称我们需要担心的未来世界战争是在南海。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>阿富汗塔利班领袖曼苏尔（Akhtar Mansour）早前在美国空袭中丧生，周三阿富汗塔利班宣布曼苏尔接班人的人选。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_guotaiban" target="bbc-mirror">中国国台办：两岸关系是“必答题”不容许模糊空间</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>新华社旗下的《国际先驱导报》周二（24号）刊文指出“单身或导致蔡英文政治风格偏向极端化”，经中国媒体转载发酵后，在社交媒体招致骂声一片。台湾总统府发言人对BBC中文网表示：“我们没有回应。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_beijing_rock_music" target="bbc-mirror">视频：北京的地下摇滚</a>
 </h2>
