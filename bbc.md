@@ -81,7 +81,7 @@
 </h2>
 <p>何方表示，他所发表的文章纯属学术讨论，且他对文革和中国社会主义路线的观点都符合中共的官方立场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
 </h2>
