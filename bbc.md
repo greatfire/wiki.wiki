@@ -123,7 +123,7 @@
 </h2>
 <p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_watch_tibet_class_struggle" target="bbc-mirror">透视中国：西藏“解放农奴”与阶级叙事</a>
 </h2>
