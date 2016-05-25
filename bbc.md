@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_antibiotics" target="bbc-mirror">英格兰医生抗生素处方大幅减少</a>
+</h2>
+<p>英国医疗卫生部门最新统计显示，英格兰家庭医生向病人处方抗生素剂量大幅下降。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_uk_relations" target="bbc-mirror">研究发现英国1/5夫妇婚姻濒于破裂</a>
 </h2>
 <p>一项研究显示，英国有近1/5的夫妇经常争吵或考虑分居。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_japan_us_abe_obama_meeting" target="bbc-mirror">前美军在冲绳涉杀害女子惹公愤　美日提前举行首脑会谈</a>
 </h2>
 <p>七国集团（G7）高峰会议举行前，日本首相安倍晋三将于周三晚上与美国总统奥巴马进行会面。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_huawei_samsung_patent_suits" target="bbc-mirror">华为就智能手机技术专利权起诉三星</a>
-</h2>
-<p>中国信息通讯科技公司华为（Huawei）分别在中国和美国法庭同时向三星电子提出起诉，指该韩国公司侵犯华为的数项技术专利。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
