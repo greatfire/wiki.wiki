@@ -45,7 +45,7 @@
 </h2>
 <p>今年以来，全球钢铁价格不断下跌。其中，欧洲和美国的钢铁厂商将不振的市场和下跌的收入归咎于廉价出口的中国钢铁生产商。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_malaysian_twin_foetus" target="bbc-mirror">马来西亚医生从15岁男孩体内取出寄生胎</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>最新调查显示，与父母住在一起，是美国青年人最主要的选择。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_greece_finance_deal" target="bbc-mirror">希腊政府与欧元区财长达成新的救助协议</a>
 </h2>
 <p>新协议将保证希腊能够获得国际债权人所提供的103欧元的救援资金，希腊需要这笔资金来履行在7月份到期的还款协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_taj_mahal_green" target="bbc-mirror">视频：泰姬陵为何变绿？</a>
 </h2>
