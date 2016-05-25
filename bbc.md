@@ -21,7 +21,7 @@
 </h2>
 <p>七国集团（G7）高峰会议举行前，日本首相安倍晋三将于周三晚上与美国总统奥巴马进行会面。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_us_china_econmy_investment" target="bbc-mirror">美财政部官员：将敦促中国改善投资环境</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
 </h2>
