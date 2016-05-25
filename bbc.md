@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_tsai" target="bbc-mirror">新华社刊文分析蔡英文单身致风格极端化    招致骂声一片</a>
+</h2>
+<p>新华社旗下的《国际先驱导报》周二（24号）刊文指出“单身或导致蔡英文政治风格偏向极端化”，经中国媒体转载发酵后，在社交媒体招致骂声一片。台湾总统府发言人对BBC中文网表示：“我们没有回应。”</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_beijing_rock_music" target="bbc-mirror">视频：北京的地下摇滚</a>
 </h2>
 <p>受西方音乐影响，过去十年，北京的地下摇滚迅速成长蓬勃。然而近几个月却有数家颇有名气的摇滚表演场地面临关停。BBC驻北京记者麦笛文（Stephen McDonell）为您一探究竟。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国前首相布莱尔呼吁对伊拉克和叙利亚的“伊斯兰国”极端组织发动“适当的地面战争”。他说，单靠空袭不可能战胜“伊斯兰国”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_china_italy_sports_rights" target="bbc-mirror">中资集团将收购意媒体权益集团多数股权</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_eu_vote_commonwealth" target="bbc-mirror">英国欧盟公投：有权投票的那些外国人</a>
 </h2>
 <p>近百万住在英国的英联邦国家公民有权投票决定英国是否脱离欧盟。“英联邦选民”会怎么投这一票呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南刮起一股“奥巴马旋风”</a>
-</h2>
-<p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
