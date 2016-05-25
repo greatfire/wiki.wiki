@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_afghanistan_taliban_leader" target="bbc-mirror">阿富汗塔利班宣布新接班人</a>
+</h2>
+<p>阿富汗塔利班领袖曼苏尔（Akhtar Mansour）早前在美国空袭中丧生，周三阿富汗塔利班宣布曼苏尔接班人的人选。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_guotaiban" target="bbc-mirror">中国国台办：两岸关系是“必答题”不容许模糊空间</a>
 </h2>
 <p>中国国台办发言人马晓光周三回应台湾总统蔡英文就职演说，认为蔡英文没有明确承认“九二共识”，又说两岸关系“是一道绕不开的‘必答题’，没有任何模糊空间。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_ana_cook_apple_india_trip" target="bbc-mirror">观察：苹果库克印度访问究竟想要什么？</a>
 </h2>
 <p>据印度总理府声明说，库克同莫迪会谈中介绍了苹果公司在印度的发展规划，探讨了在印度设厂和建立零售网的可能性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_ana_cook_apple_india_trip" target="bbc-mirror">观察：苹果库克究竟想从印度要什么？</a>
-</h2>
-<p>中国监管加剧，iPhone手机销量增长放缓的背景下，苹果CEO库克访问印度或许透露出重要信息，也凸现中印两国的市场新形势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

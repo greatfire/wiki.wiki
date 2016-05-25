@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160525/c25mcauliffe/" target="nyt-mirror">弗吉尼亚州州长与中国商人密切往来遭调查</a>
+</h2>
+<p>美联邦执法官员证实，正在询查丹东港集团董事长王文良在新泽西的建筑公司，及他与弗吉尼亚州州长麦考利夫之间的资金往来。麦考利是希拉里的顶级筹款人。                Win McNamee/Getty Images                周二在弗吉尼亚州亚历山德里亚，州长特里·麦考利夫称这起询查行动的报道让他震惊。                                    Imaginechina, via Associated Press                    中国商人王文良，他和公司和特里·麦考利夫有关系。                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25wit-nkorea/" target="nyt-mirror">朝鲜的海外餐饮帝国</a>
 </h2>
 <p>朝鲜在国外开设了约130家餐厅，大部分在中国，还扩张到了欧洲。它们多以平壤命名，承担向国内输送硬通货的使命。女服务员通常经过筛选确保忠诚，但叛逃也时有发生。                Illustration by Antonio de Luca; Photo by KCNA, via Agence France-Presse — Getty Images                                在自己的人民常常忍饥挨饿的同时，朝鲜却在向外国人提供餐饮，赚到大笔金钱。与金正恩的孤立政权有关联的实体在朝鲜之外运营着一个不断扩张的餐饮帝国，提供的服务包括身穿传统服装载歌载...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24hiroshima/" target="nyt-mirror">广岛核爆经典照片并非真的蘑菇云</a>
 </h2>
 <p>奥巴马即将访问广岛，核爆纪念馆内的一张经典照片引发关注。照片上的醒目景象通常被认为是蘑菇云，实际上却是大火产生的浓烟。但由于效果震撼，这张照片一再被误认。                U.S. Army                1945年8月6日广岛原子弹爆炸后。                                    George R. Caron, via Associated Press                    B-29轰炸机艾诺拉·盖伊号在广岛投下原子弹后，鲍勃·卡隆在机上拍摄的照片。                                 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23view/" target="nyt-mirror">别再否认了，成功当然跟运气有关</a>
-</h2>
-<p>六七月出生的人很难成为企业的首席执行官？姓氏首字母排位越前，越可能获得终身教职？人们往往认为成功并非偶然。但研究发现，运气在成功中的作用可能真的比人们想像得大。                Roger Viollet/Getty Images                卢浮宫加强对《蒙娜丽莎》的保护，摄于1913年前后。这幅画之所以成名，有一部分是缘于之前被盗。                偶然事件对于命运的改变，比许多人以前想象的要大得多。当好运以非常引人注目的方式降临，比如有人中了彩票，我们大部分人不难看出来。但这种偶然因素往往以不易察觉的方式起作用，因此人们容易构建出一种逻辑，将...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
