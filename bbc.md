@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_malaysian_twin_foetus" target="bbc-mirror">马来西亚医生从15岁男孩体内取出寄生胎</a>
+</h2>
+<p>这种现象在医学上被称为“寄生胎”，也被称为“胎内胎”，据信这也是在马来西亚首次出现此类病例的报告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_cuba_privatebusiness" target="bbc-mirror">古巴批准中小企业私营合法化</a>
+</h2>
+<p>古巴政府宣布，该国正承认小型和中型的私营企业合法化经营。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_ai_weiwei_palestine_israel_refugees" target="bbc-mirror">艾未未拍难民纪录片　展览被以色列取消</a>
 </h2>
 <p>为拍摄记录片，艾未未5月8日到达以色列，在那里他访问了加沙和西岸，但他没有得到同以色列官员的会面的机会，另外特拉维夫博物馆取消了他的艺术展。</p>
@@ -124,18 +136,6 @@
 <p>台湾代表团已与美国、日本等40多个国家及组织在第69届世界卫生大会（WHA）举行双边会谈，但与中国代表团的会谈时程尚未敲定，过去三年来举行的两岸WHA会谈或可能中断。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_tsai" target="bbc-mirror">新华社刊文分析蔡英文单身致风格极端化    招致骂声一片</a>
-</h2>
-<p>新华社旗下的《国际先驱导报》周二（24号）刊文指出“单身或导致蔡英文政治风格偏向极端化”，经中国媒体转载发酵后，在社交媒体招致骂声一片。台湾总统府发言人对BBC中文网表示：“我们没有回应。”</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_beijing_rock_music" target="bbc-mirror">视频：北京的地下摇滚</a>
-</h2>
-<p>受西方音乐影响，过去十年，北京的地下摇滚迅速成长蓬勃。然而近几个月却有数家颇有名气的摇滚表演场地面临关停。BBC驻北京记者麦笛文（Stephen McDonell）为您一探究竟。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
