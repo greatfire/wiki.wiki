@@ -59,7 +59,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItpX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安：没有免签待遇 免谈难民问题</a>
 </h2>
@@ -94,7 +94,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itpj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国融入法案呼之欲出</a>
 </h2>
@@ -123,7 +123,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itj9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遇害中国女生案：警方逮捕两名嫌犯</a>
 </h2>

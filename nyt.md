@@ -44,13 +44,13 @@
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150821/t21roofs/" target="nyt-mirror">屋顶成为纽约的时尚聚会场所</a>
 </h2>
 <p>纽约的摩天大厦纷纷打造屋顶的风景，推出餐厅、酒吧、雪茄休息室和花园等游乐设施，当然还有适合远眺的观景台。高空狂欢的背后既有宾客盈门的希望，也有一丝隐忧。                Michael Appleton for The New York Times                世贸中心一号楼的观景台揭幕当天，3岁的菲利克斯·迈因霍夫趴在空中，欣赏身下的风景。                                    Nicole Bengiveno/The New York Times                    派恩街70号大厦的顶上将有四层楼用于餐饮服...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/c25primary/" target="nyt-mirror">特朗普“后遗症”：共和党拟对初选进行改革</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25wit-nkorea/" target="nyt-mirror">朝鲜的海外餐饮帝国</a>
+</h2>
+<p>朝鲜在国外开设了约130家餐厅，大部分在中国，还扩张到了欧洲。它们多以平壤命名，承担向国内输送硬通货的使命。女服务员通常经过筛选确保忠诚，但叛逃也时有发生。                Illustration by Antonio de Luca; Photo by KCNA, via Agence France-Presse — Getty Images                                在自己的人民常常忍饥挨饿的同时，朝鲜却在向外国人提供餐饮，赚到大笔金钱。与金正恩的孤立政权有关联的实体在朝鲜之外运营着一个不断扩张的餐饮帝国，提供的服务包括身穿传统服装载歌载...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160525/tc25luxe-nyc/" target="nyt-mirror">LUXE旅游指南：纽约之夏</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160523/t23view/" target="nyt-mirror">别再否认了，成功当然跟运气有关</a>
 </h2>
 <p>六七月出生的人很难成为企业的首席执行官？姓氏首字母排位越前，越可能获得终身教职？人们往往认为成功并非偶然。但研究发现，运气在成功中的作用可能真的比人们想像得大。                Roger Viollet/Getty Images                卢浮宫加强对《蒙娜丽莎》的保护，摄于1913年前后。这幅画之所以成名，有一部分是缘于之前被盗。                偶然事件对于命运的改变，比许多人以前想象的要大得多。当好运以非常引人注目的方式降临，比如有人中了彩票，我们大部分人不难看出来。但这种偶然因素往往以不易察觉的方式起作用，因此人们容易构建出一种逻辑，将...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24brockstone/" target="nyt-mirror">希拉里和特朗普口水战背后的操盘手</a>
-</h2>
-<p>一头银发、随身携带宠物狗的布罗克53岁，是希拉里的支持者。他的对手是撰写时尚博客、纹尼克松头像的斯通。二人在大选口水战中利用文字和社交媒体，玩弄着黑色政治艺术。                From left: Stephen B. Thornton for The New York Times; Jesse Dittmar for The New York Times                支持希拉里·克林顿的戴维·布罗克（左）和支持唐纳德·J·特朗普的小罗杰·J·斯通。两人以都以性格多面和热衷黑色政治艺术著称。                                   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
