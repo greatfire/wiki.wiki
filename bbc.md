@@ -57,7 +57,7 @@
 </h2>
 <p>最近央视播出讲述“西藏百万农奴解放历史”的纪录片《废奴》，用阶级和革命叙事争取藏人和舆论，断绝了“一国两制”和“高度自治”解决西藏问题的可能。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_afghanistan_taliban_leader" target="bbc-mirror">阿富汗塔利班宣布新接班人</a>
 </h2>
