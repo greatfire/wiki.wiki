@@ -39,7 +39,7 @@
 </h2>
 <p>研究网络上发帖宣传中共的“五毛党”的哈佛大学教授称，发帖目的在于转移公众注意力，而非讨论争议话题或是嘲讽其他国家。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_brexit_ifs_report" target="bbc-mirror">英国智库：脱欧或导致财政紧缩延长两年</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>英国医疗卫生部门最新统计显示，英格兰家庭医生向病人处方抗生素剂量大幅下降。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_uk_relations" target="bbc-mirror">研究发现英国1/5夫妇婚姻濒于破裂</a>
 </h2>
 <p>一项研究显示，英国有近1/5的夫妇经常争吵或考虑分居。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160525_press_review_china_sea" target="bbc-mirror">英媒：中国为制海权不惜与美国开战</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>台湾代表团已与美国、日本等40多个国家及组织在第69届世界卫生大会（WHA）举行双边会谈，但与中国代表团的会谈时程尚未敲定，过去三年来举行的两岸WHA会谈或可能中断。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
