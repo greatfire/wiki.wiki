@@ -63,7 +63,7 @@
 </h2>
 <p>孟山都拒绝了拜尔化工的购并提议，这项购并案如果通过，购并后的公司将是世界最大的农化产品供应商。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
 </h2>
