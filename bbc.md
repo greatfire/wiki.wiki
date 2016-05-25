@@ -117,7 +117,7 @@
 </h2>
 <p>《泰晤士报》周三（5月25日）刊登该报驻德国记者罗杰·博耶斯（Roger Boyes）的分析文章，称我们需要担心的未来世界战争是在南海。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
 </h2>
