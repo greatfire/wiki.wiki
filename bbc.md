@@ -33,7 +33,7 @@
 </h2>
 <p>最新研究表明，产妇暴露于空气污染可能会增加死产的风险。研究人员呼吁当局更严格限制汽车尾气和工业废料排放，减少空气污染物。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_us_election_trump_violence" target="bbc-mirror">特朗普在新墨西哥州竞选遭遇暴力抗议</a>
 </h2>
