@@ -32,7 +32,7 @@
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">特朗普事业中离不了的女人</a>
+</h2>
+<p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nyambulance/" target="nyt-mirror">在纽约叫救护车，现在你可以说中文了</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160524/c24chinahong/" target="nyt-mirror">政治信息触怒官方，香港“一国两制”倒计时被撤</a>
-</h2>
-<p>香港最高楼环球贸易广场上的“一国两制”到期倒计时动画引发巨大争议。周日，香港官方和策展人发表声明，称两位艺术家擅自更改作品内容，该动画已被撤下。                                香港最高楼环球贸易广场。                北京——艺术家揭示了在香港最高建筑的外表展示的一件巨大艺术品中镶嵌的隐晦政治信息仅仅几天之后，官员和展览策划者取消了这件作品。她们周日晚间在声明中说，艺术家们对主办方表现了“不尊重”，因为他们事先没有与主办方就作品的改变进行协商。这段九分钟的视频由艺术家黄宇轩(Sampson Wong)和林志辉(Jason Lam)共同制作，片名是《...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160524/c24chinahong/" target="nyt-mirror">香港“一国两制”倒计时因政治审查被撤</a>
 </h2>
 <p>香港最高楼环球贸易广场上的“一国两制”到期倒计时动画引发巨大争议。周日，香港官方和策展人发表声明，称两位艺术家擅自更改作品内容，该动画已被撤下。                                香港最高楼环球贸易广场。                北京——艺术家揭示了在香港最高建筑的外表展示的一件巨大艺术品中镶嵌的隐晦政治信息仅仅几天之后，官员和展览策划者取消了这件作品。她们周日晚间在声明中说，艺术家们对主办方表现了“不尊重”，因为他们事先没有与主办方就作品的改变进行协商。这段九分钟的视频由艺术家黄宇轩(Sampson Wong)和林志辉(Jason Lam)共同制作，片名是《...</p>
 <p>
