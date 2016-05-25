@@ -57,7 +57,7 @@
 </h2>
 <p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>有报道援引一位据称参与空难调查的埃及高级法医的话说，遇难者遗骸非常碎小，显示爆炸导致了空难。但是，埃及法医局声称这不是官方结论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160524_coc_china_teacher_li-yuanfang" target="bbc-mirror">大家谈中国：“跪教8年”墙里开花墙外香谁该反思？</a>
 </h2>
