@@ -33,19 +33,19 @@
 </h2>
 <p>这种现象在医学上被称为“寄生胎”，也被称为“胎内胎”，据信这也是在马来西亚首次出现此类病例的报告。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_cuba_privatebusiness" target="bbc-mirror">古巴批准中小企业私营合法化</a>
 </h2>
 <p>古巴政府宣布，该国正承认小型和中型的私营企业合法化经营。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_ai_weiwei_palestine_israel_refugees" target="bbc-mirror">艾未未拍难民纪录片　展览被以色列取消</a>
 </h2>
 <p>为拍摄记录片，艾未未5月8日到达以色列，在那里他访问了加沙和西岸，但他没有得到同以色列官员的会面的机会，另外特拉维夫博物馆取消了他的艺术展。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_interview_gary_king_50_cents_army" target="bbc-mirror">对话哈佛教授：五毛党发帖意在“转移焦点”</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>最新调查显示，与父母住在一起，是美国青年人最主要的选择。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_greece_finance_deal" target="bbc-mirror">希腊政府与欧元区财长达成新的救助协议</a>
 </h2>
 <p>新协议将保证希腊能够获得国际债权人所提供的103欧元的救援资金，希腊需要这笔资金来履行在7月份到期的还款协议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_taj_mahal_green" target="bbc-mirror">视频：泰姬陵为何变绿？</a>
 </h2>
