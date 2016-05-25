@@ -129,7 +129,7 @@
 </h2>
 <p>中国国台办发言人马晓光周三回应台湾总统蔡英文就职演说，认为蔡英文没有明确承认“九二共识”，又说两岸关系“是一道绕不开的‘必答题’，没有任何模糊空间。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_yangjiang_death" target="bbc-mirror">著名女作家文学翻译家杨绛于北京逝世</a>
 </h2>
