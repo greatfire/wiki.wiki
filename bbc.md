@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_beijing_rock_music" target="bbc-mirror">视频：北京的地下摇滚</a>
+</h2>
+<p>受西方音乐影响，过去十年，北京的地下摇滚迅速成长蓬勃。然而近几个月却有数家颇有名气的摇滚表演场地面临关停。BBC驻北京记者麦笛文（Stephen McDonell）为您一探究竟。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_japan_us_abe_obama_meeting" target="bbc-mirror">前美军在冲绳涉杀害女子惹公愤　美日提前举行首脑会谈</a>
 </h2>
 <p>七国集团（G7）高峰会议举行前，日本首相安倍晋三将于周三晚上与美国总统奥巴马进行会面。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
 </h2>
 <p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_vietnam_obama" target="bbc-mirror">越南年轻人中刮起“奥巴马旋风”</a>
 </h2>
 <p>越南官方的《青年报》报道说，美国总统奥巴马在越南特别是年轻人中掀起一股“奥巴马旋风”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_france_strikes" target="bbc-mirror">法国反新劳工法大罢工影响20%加油站</a>
-</h2>
-<p>大罢工扩散到全国所有的八个炼油厂，工会希望让炼油产量减少一半，促使政府修改劳工法案，但政府声称工会将受到极其坚定的回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
