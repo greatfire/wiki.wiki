@@ -21,13 +21,13 @@
 </h2>
 <p>蔡英文发表讲话指出，“解决问题需要的是长远的视野、理性的思考、有效的沟通，才能把改革的能量放到最大，把冲击缩到最小。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_foxconn_robots" target="bbc-mirror">富士康机器人取代人力 工厂员工减6万</a>
 </h2>
 <p>台企富士康在中国昆山的工厂引入机器人作业，成功替代了约6万名员工，成功减少人力成本，但也引发舆论对工人失业潮的担忧。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_pollution_stillbirth" target="bbc-mirror">研究:空气污染可能增加死产风险</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_antibiotics" target="bbc-mirror">英格兰医生抗生素处方大幅减少</a>
 </h2>
