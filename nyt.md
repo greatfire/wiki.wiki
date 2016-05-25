@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古复交后，偷渡者为何越来越多</a>
+</h2>
+<p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
 </h2>
 <p>中国北方城市到处可见的煎饼漂洋过海，风靡美国。在纽约，两个华裔创业者推出的“飞天猪”大煎饼生意火爆。他们甚至计划回到中国，在北京卖符合纽约卫生标准的煎饼。                Chang W. Lee/The New York Times                曼哈顿的“飞天猪煎饼”餐车曾是辆做法国薄饼的餐车。                                    Chang W. Lee/The New York Times                    在纽约，一个煎饼从最初的状态（左上）到成品（右下）。                      ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160524/t24well-babypowder/" target="nyt-mirror">强生婴儿爽身粉陷致癌风波</a>
 </h2>
 <p>数千名卵巢癌患者对强生公司发起诉讼，称其婴儿爽身粉致癌。国际癌症研究组织把爽身粉归类为致癌物质。但是这家隶属于世界卫生组织的机构称，腌菜、咖啡、热狗也能致癌。                Tony Cenicola/The New York Times                                                    David Eggen for The New York Times                    迪安·伯格与丈夫吉姆。她认为强生婴儿爽身粉导致自己罹患卵巢癌。                    迪安·伯格(Deane Berg...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24xp-jolie/" target="nyt-mirror">安吉丽娜·朱莉出任伦敦政经学院客座教授</a>
-</h2>
-<p>伦敦政经学院证实，演员安吉丽娜·朱莉·皮特将担任一项硕士课程的客座教授，同时加盟该校的妇女、和平与安全中心，参与讲学与研讨会。她还一直担任联合国难民署特使。                Jeff Overs/BBC, via Associated Press                上周，身为联合国难民署特使的演员安吉丽娜·朱莉·皮特在伦敦。                身为奥斯卡得主和联合国难民署特使的女演员安吉丽娜·朱莉·皮特(Angelina Jolie Pitt)，如今又有了一个新身份：大学教授。英国久负盛名的学术机构伦敦政治经济学院(London School of Eco...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
