@@ -93,7 +93,7 @@
 </h2>
 <p>若不是央级媒体连续报道李元芳“跪教8年”事迹，在她身边的笔者还会蒙在“鼓”里。这个“鼓”导致李元芳的事迹“窖藏8年”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tour_de_france_security" target="bbc-mirror">法国将派特种部队保卫环法自行车赛</a>
 </h2>
