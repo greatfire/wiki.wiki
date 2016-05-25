@@ -96,13 +96,13 @@
 </h2>
 <p>#重庆生活# 网爆：25日凌晨，重庆红旗河沟和加州附近，多辆出租车围堵滴滴快车表示抗议。且要求降“板板钱”，要求严惩网约非法营运车辆，此次聚集有无人员伤亡暂时未知。我发起了一个投票 【你怎样看待出租车围堵快车事件？】http://t.cn/R5wLUuq<br><img src="http://ww2.sinaimg.cn/large/90070af8gw1f47evz0cd5j20hs0nq0vv.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978960741837405" target="freeweibo-mirror">[哈哈]相对于personality disorder来说，…</a>
 </h2>
 <p>[哈哈]相对于personality disorder来说，狗格大爆发。 //@护A盘:狗狗竟然.......着实令兽医（资深）[吃惊]转给@手术刀_李医生 分析研究[偷笑]//@小贝的真妮花: [拍照] //<br><br>RE: 抄完党章，再复习一下黑心思想。枪杆子里面出政权。白猫黑猫让儿子们先富起来。闷声大发财，喝血社会，小组长的中国梦。睡觉。觉得今天这一天过得特别充实。[哈哈][哈哈][哈哈]<br><img src="http://ww4.sinaimg.cn/large/006tL7Zagw1f4777h0p0ug305c03kkh1.gif"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978955184524962" target="freeweibo-mirror">果然是兄弟国家，口气都一样的[笑cry]</a>
 </h2>
