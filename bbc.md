@@ -21,7 +21,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普在新墨西哥州的竞选集会发生暴力冲突。抗议者焚烧竞选宣传品并与警察冲突。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_china_steel_g7_controversy" target="bbc-mirror">G7日本峰会在即 中国钢铁又成争议热点</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>何方表示，他所发表的文章纯属学术讨论，且他对文革和中国社会主义路线的观点都符合中共的官方立场。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
 </h2>
