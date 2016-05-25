@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_us_china_econmy_investment" target="bbc-mirror">美财政部官员：将敦促中国改善投资环境</a>
+</h2>
+<p>美国财政部高级官员表示，美中第八轮战略与经济对话将于六月初举行，美国财政部届时将敦促中国改善营商及投资环境。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_monsanto_bayer_reject_merge" target="bbc-mirror">历来最大农业购并：孟山都回绝德国拜尔</a>
 </h2>
 <p>孟山都拒绝了拜尔化工的购并提议，这项购并案如果通过，购并后的公司将是世界最大的农化产品供应商。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南中国海纠纷：刘振民一硬一软向美国喊话</a>
-</h2>
-<p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_liuzhenmin_china_us_south_china_sea" target="bbc-mirror">南海纠纷：刘振民一硬一软向美国喊话</a>
 </h2>
 <p>中国外交部副部长刘振民：中国的主权和安全是美国不能碰的红线。太平洋足够大，容得下中美两个大国。</p>
 <p>

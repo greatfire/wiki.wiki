@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150821/t21roofs/" target="nyt-mirror">屋顶成为纽约的时尚聚会场所</a>
+</h2>
+<p>纽约的摩天大厦纷纷打造屋顶的风景，推出餐厅、酒吧、雪茄休息室和花园等游乐设施，当然还有适合远眺的观景台。高空狂欢的背后既有宾客盈门的希望，也有一丝隐忧。                Michael Appleton for The New York Times                世贸中心一号楼的观景台揭幕当天，3岁的菲利克斯·迈因霍夫趴在空中，欣赏身下的风景。                                    Nicole Bengiveno/The New York Times                    派恩街70号大厦的顶上将有四层楼用于餐饮服...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/c25primary/" target="nyt-mirror">特朗普“后遗症”：共和党拟对初选进行改革</a>
 </h2>
 <p>初选乱局及特朗普的稳获提名资格的现实，让共和党领导层开始讨论修改初选规则和程序。艾奥瓦和新罕布什尔等州的传统看门人地位可能被削弱；选举可能不对独立选民开放。                Hilary Swift for The New York Times                今年在新罕布什尔州曼彻斯特进行的投票。共和党领导层正在讨论如何让更多的选民更早发挥有意义的作用，他们的提议可能会在新罕布什尔州、艾奥瓦州和南卡罗来纳州遭到抵制。                华盛顿——共和党领导层已经开始进行内部讨论，希望对该党选择总统候选人的方式做出根本性的修改，因为他们认识到，今年的初选...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160523/c23diplo/" target="nyt-mirror">克里会见昂山素季，聚焦缅甸民主化转型</a>
 </h2>
 <p>双方讨论集中在缅甸穆斯林少数群体的待遇问题，及缅甸军方是否曾有过研制核武器的计划。缅甸的民主化进程取得显著进展，此次会晤也被认为奥巴马政府外交实验的里程碑。                Pool photo by Nyein Chan Naing                周日，昂山素季和美国国务卿约翰·克里在缅甸内比都的新闻发布会上。                缅甸内比都——半个世纪来，文官政府首次在缅甸掌握了重大权力，在他们上任不到两个月后，美国国务卿约翰·克里(John Kerry)上周日举行了一个看似例行的外交会议，但对方的对等官员却是最意想不到的人物：昂山素季(Aung S...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160523/c23heng/" target="nyt-mirror">美国重返越南（漫画）</a>
-</h2>
-<p>作为“转向亚洲”战略的一部分，美国总统奥巴马对越南展开为期三天的国事访问。越战40年后，美越双方试图重新建立国防和经济联系。                                                越战40多年后，奥巴马正致力于同这个国家的社会主义执政者加强国防和经济方面的联系。越南战争曾在美国国内引起争议。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
