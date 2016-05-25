@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25sketch/" target="nyt-mirror">别做美国梦了，去冒险吧</a>
+</h2>
+<p>美国梦代表着安稳的生活，但有人信奉体验胜于物质，花钱去滑雪、攀岩，甚至辞掉工作追随梦想。如果你也有一个迟迟没有实践的梦，可以问问自己：如果这么做了，又会怎样？                Carl Richards                                你肯定听说过美国梦吧？美国梦就是那个我们造出来对抗不确定性和创造安全感的机器。它是雪白的尖桩篱笆，是工作，是厢式旅行车；看完丹·拉瑟(Dan Rather)的新闻节目和情景喜剧，上床睡觉，如此一天天周而复始。听上去可能不怎么刺激，但是，嘿，至少它稳定啊。多年来——从我们能记事起——稳定和安全就是终极目标。每一年，我们成...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25living/" target="nyt-mirror">空巢不再空，“千禧一代”如今更愿意和父母住</a>
 </h2>
 <p>皮尤最新一项分析发现，18到34岁的年轻人现在更有可能与父母，而非与伴侣同住，这在近现代历史趋势中显得十分反常。如今普遍晚婚的千禧一代，离家似乎也越来越晚。                Bryan Thomas for The New York Times                不论出于什么原因，年轻人跟父母一起住的做法，似乎正渐渐成为大众文化的一部分。                皮尤研究中心(Pew Research Center)对人口普查数据进行的一项新分析显示，空巢开始不空了：18到34岁的年轻人更有可能与父母，而非与恋人同住，这在近现代历史上属首次。结婚和组建家庭的时间...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">特朗普事业中离不了的女人</a>
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nyambulance/" target="nyt-mirror">在纽约叫救护车，现在你可以说中文了</a>
-</h2>
-<p>纽约的中国移民日渐增长，布鲁克林南区成了中国人的天下，一家私营救护车公司适时推出了中文救护车队，在华裔聚居区提供紧急医疗服务，方便患者用母语与急救人员沟通。                Ángel Franco/The New York Times                布鲁克林私营服务“先锋救护车”的两辆新救护车配备了会说中文的医护人员，服务纽约市日渐增多的亚裔美国人。                                    Ángel Franco/The New York Times                    先锋救护车公司的老板阿隆佐·拉皮萨尔达。几...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160525_press_review_china_sea" target="bbc-mirror">英媒：中国为制海权不惜与美国开战</a>
+</h2>
+<p>《泰晤士报》周三（5月25日）刊登该报驻德国记者罗杰·博耶斯（Roger Boyes）的分析文章，称我们需要担心的未来世界战争是在南海。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
 </h2>
 <p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中共中央总书记习近平在视察东北期间登上黑瞎子岛，是历来首位登上这曾有主权争议的中俄边境河岛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_us_china_wha" target="bbc-mirror">台美WHA双边会谈　与中国会谈或中断</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国信息通讯科技公司华为（Huawei）分别在中国和美国法庭同时向三星电子提出起诉，指该韩国公司侵犯华为的数项技术专利。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_us_china_econmy_investment" target="bbc-mirror">美财政部官员：将敦促中国改善投资环境</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_ioc_drug_retest_russia" target="bbc-mirror">多名俄国运动员证实在北京奥运使用禁药</a>
 </h2>
 <p>国际奥委会发函俄国奥委会确认14名选手参加北京奥运的禁药检体样本经过再度检测，仍然呈现阳性反应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_uk_blair_mideast_war" target="bbc-mirror">布莱尔：应出动地面部队打败“伊斯兰国”</a>
-</h2>
-<p>英国前首相布莱尔呼吁对伊拉克和叙利亚的“伊斯兰国”极端组织发动“适当的地面战争”。他说，单靠空袭不可能战胜“伊斯兰国”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
