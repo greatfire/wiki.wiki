@@ -39,7 +39,7 @@
 </h2>
 <p>何方表示，他所发表的文章纯属学术讨论，且他对文革和中国社会主义路线的观点都符合中共的官方立场。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中共中央总书记习近平在视察东北期间登上黑瞎子岛，是历来首位登上这曾有主权争议的中俄边境河岛。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_us_china_wha" target="bbc-mirror">台美WHA双边会谈　与中国会谈或中断</a>
 </h2>
