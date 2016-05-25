@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_yangjiang_death" target="bbc-mirror">著名女作家文学翻译家杨绛于北京逝世</a>
+</h2>
+<p>中国著名女作家和翻译家杨绛在北京去世，享年105岁。杨绛为已故著名学者钱钟书的遗孀。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_big_data_innovation_li_keqiang" target="bbc-mirror">李克强：中国尊重知识产权并欢迎外企拓展</a>
 </h2>
 <p>在中国出席大数据产业峰会时，中国国务院总理李克强表示，中国注重保护知识产权，并且要给创新事物成长的机会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_congressionalexecutivecommittee_china" target="bbc-mirror">桂敏海的女儿将出席美国国会人权听证会</a>
 </h2>
 <p>被中国拘留的香港书商桂敏海的女儿已经飞抵华盛顿，准备在美国国会出席一个中国人权和法治的听证会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_xiamen_shoes" target="bbc-mirror">厦门机场“扔鞋门”引爆大陆网民</a>
-</h2>
-<p>一名男子“对不文明说不”，愤然将机场候机的另一名乘客脱下的鞋子扔掉的视频在中国网上窜红。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
