@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_tsai_ddp_chair" target="bbc-mirror">蔡英文以总统身份再次接任民进党主席</a>
+</h2>
+<p>蔡英文发表讲话指出，“解决问题需要的是长远的视野、理性的思考、有效的沟通，才能把改革的能量放到最大，把冲击缩到最小。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_foxconn_robots" target="bbc-mirror">富士康机器人取代人力 工厂员工减6万</a>
 </h2>
 <p>台企富士康在中国昆山的工厂引入机器人作业，成功替代了约6万名员工，成功减少人力成本，但也引发舆论对工人失业潮的担忧。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_pollution_stillbirth" target="bbc-mirror">研究:空气污染可能增加死产风险</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_afghanistan_taliban_leader" target="bbc-mirror">阿富汗塔利班宣布新接班人</a>
 </h2>
 <p>阿富汗塔利班领袖曼苏尔（Akhtar Mansour）早前在美国空袭中丧生，周三阿富汗塔利班宣布曼苏尔接班人的人选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_guotaiban" target="bbc-mirror">中国国台办：两岸关系是“必答题”不容许模糊空间</a>
-</h2>
-<p>中国国台办发言人马晓光周三回应台湾总统蔡英文就职演说，认为蔡英文没有明确承认“九二共识”，又说两岸关系“是一道绕不开的‘必答题’，没有任何模糊空间。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
