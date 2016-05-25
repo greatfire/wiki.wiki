@@ -43,7 +43,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iu9b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时局艰困    本届G7峰会参与国多呈苦相</a>
 </h2>
@@ -184,7 +184,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iu1W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海争议的“外交战”</a>
 </h2>
