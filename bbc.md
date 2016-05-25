@@ -33,7 +33,7 @@
 </h2>
 <p>土耳其总统埃尔多安说说，要是欧盟不给予该国免签证待遇，国会就不会通过与欧盟达成的移民协议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_ioc_drug_retest_russia" target="bbc-mirror">多名俄国运动员证实在北京奥运使用禁药</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>若不是央级媒体连续报道李元芳“跪教8年”事迹，在她身边的笔者还会蒙在“鼓”里。这个“鼓”导致李元芳的事迹“窖藏8年”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tour_de_france_security" target="bbc-mirror">法国将派特种部队保卫环法自行车赛</a>
 </h2>
