@@ -33,7 +33,7 @@
 </h2>
 <p>今年以来，全球钢铁价格不断下跌。其中，欧洲和美国的钢铁厂商将不振的市场和下跌的收入归咎于廉价出口的中国钢铁生产商。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_malaysian_twin_foetus" target="bbc-mirror">马来西亚医生从15岁男孩体内取出寄生胎</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>最近央视播出讲述“西藏百万农奴解放历史”的纪录片《废奴》，用阶级和革命叙事争取藏人和舆论，断绝了“一国两制”和“高度自治”解决西藏问题的可能。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_afghanistan_taliban_leader" target="bbc-mirror">阿富汗塔利班宣布新接班人</a>
 </h2>
