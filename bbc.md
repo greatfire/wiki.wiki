@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_uk_relations" target="bbc-mirror">研究发现英国1/5夫妇婚姻濒于破裂</a>
+</h2>
+<p>一项研究显示，英国有近1/5的夫妇经常争吵或考虑分居。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
 </h2>
 <p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>最近央视播出讲述“西藏百万农奴解放历史”的纪录片《废奴》，用阶级和革命叙事争取藏人和舆论，断绝了“一国两制”和“高度自治”解决西藏问题的可能。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_afghanistan_taliban_leader" target="bbc-mirror">阿富汗塔利班宣布新接班人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_uk_blair_mideast_war" target="bbc-mirror">布莱尔：应出动地面部队打败“伊斯兰国”</a>
 </h2>
 <p>英国前首相布莱尔呼吁对伊拉克和叙利亚的“伊斯兰国”极端组织发动“适当的地面战争”。他说，单靠空袭不可能战胜“伊斯兰国”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_china_italy_sports_rights" target="bbc-mirror">中资集团将收购意媒体权益集团多数股权</a>
-</h2>
-<p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
