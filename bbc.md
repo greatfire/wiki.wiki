@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_watch_tibet_class_struggle" target="bbc-mirror">透视中国：西藏“解放农奴”与阶级叙事</a>
+</h2>
+<p>最近央视播出讲述“西藏百万农奴解放历史”的纪录片《废奴》，用阶级和革命叙事争取藏人和舆论，断绝了“一国两制”和“高度自治”解决西藏问题的可能。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_afghanistan_taliban_leader" target="bbc-mirror">阿富汗塔利班宣布新接班人</a>
 </h2>
 <p>阿富汗塔利班领袖曼苏尔（Akhtar Mansour）早前在美国空袭中丧生，周三阿富汗塔利班宣布曼苏尔接班人的人选。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国国台办发言人马晓光周三回应台湾总统蔡英文就职演说，认为蔡英文没有明确承认“九二共识”，又说两岸关系“是一道绕不开的‘必答题’，没有任何模糊空间。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_big_data_innovation_li_keqiang" target="bbc-mirror">李克强：中国尊重知识产权并欢迎外企拓展</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>受西方音乐影响，过去十年，北京的地下摇滚迅速成长蓬勃。然而近几个月却有数家颇有名气的摇滚表演场地面临关停。BBC驻北京记者麦笛文（Stephen McDonell）为您一探究竟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_japan_us_abe_obama_meeting" target="bbc-mirror">前美军在冲绳涉杀害女子惹公愤　美日提前举行首脑会谈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_xiamen_shoes" target="bbc-mirror">厦门机场“扔鞋门”引爆大陆网民</a>
 </h2>
 <p>一名男子“对不文明说不”，愤然将机场候机的另一名乘客脱下的鞋子扔掉的视频在中国网上窜红。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_ana_cook_apple_india_trip" target="bbc-mirror">观察：苹果库克印度访问究竟想要什么？</a>
-</h2>
-<p>据印度总理府声明说，库克同莫迪会谈中介绍了苹果公司在印度的发展规划，探讨了在印度设厂和建立零售网的可能性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

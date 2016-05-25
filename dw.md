@@ -84,7 +84,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iu0t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">桂民海女儿出席美国会听证会 盼美助父获释</a>
 </h2>
@@ -128,7 +128,7 @@ Angela表示，桂民海是瑞典公民而且只持有瑞典国籍，在此背�
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itzh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普竞选集会上又发生斗殴场面</a>
 </h2>
