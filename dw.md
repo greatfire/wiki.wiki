@@ -17,6 +17,102 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iu1W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海争议的“外交战”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北京反对国际法庭对其南中国海争议进行仲裁。其它与尼日尔一道对北京表示外交声援的国家还包括多哥、阿富汗和布隆迪。</p>
+<p>
+悉尼大学美国研究中心研究员唐斯亨德（Ashley Townshend）向法新社表示，这是中国的一场"公共关系战争"。</p>
+<p>
+菲律宾向海牙提起的诉讼，包括高度技术性的细节，如国际法如何定义"岛屿"。</p>
+<p>
+据央广网5月21日报道，中国外交部发言人华春莹表示："目前，通过各种方式公开发表声明或者表态的，据我了解已经有40多个国家，还包括一个非常重要的国际组织就是阿盟。我想随着时间的推移，会有越来越多的国家为中国仗义执言，表明对中国在南海问题立场上的支持。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E7%9A%84%E7%BA%A2%E8%89%B2%E5%AF%B9%E6%89%8B/a-19278239" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：南中国海上的“红色对手”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马访问越南，周一的德语媒体纷纷关注其中的中国因素。华盛顿取消对越武器禁运，同时也是在向北京发出威慑信号。虽然同为共产党执政的国家，但越南近年来却在寻求摆脱对中国的依赖，向西方靠近。 (23.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E5%AF%B9%E4%B8%AD%E5%9B%BD%E8%A6%81%E6%9F%94%E5%92%8C%E4%B8%80%E7%82%B9/a-19259940" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">杜特尔特：对中国要“柔和一点”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾准总统杜特尔特还未正式上任便会晤了中国大使。选战时他曾表示在中国事务上要表现出“柔和一点”。 (16.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%82%B9%E9%83%BD%E4%B8%8D%E6%84%9F%E5%88%B0%E5%AD%A4%E7%AB%8B/a-19252243" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国一点都不感到孤立”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南海仲裁案裁决将至，中国外交部加强舆论攻势。中国外交部一名高级官员本周四表示，中国有关对南海仲裁案不接受、不参与、不承认、不执行的立场得到国际社会的广泛支持，有关仲裁法院对该案没有管辖权。 (12.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%BF%84%E4%B8%AD%E5%85%B1%E5%90%8C%E5%8F%91%E5%A3%B0/a-19239264" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：俄中共同发声</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯向中国靠近。德国之声专栏作者泽林认为，莫斯科希望与北京一道，限制美国的影响力。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>北京宣称对几乎整个南中国海拥有主权。中国同时也是联合国海洋法公约的缔约国。</p>
+<p>
+马尼拉指责北京违背该公约。北京则坚称海牙国际仲裁庭在此问题上没有管辖权，予以抵制。</p>
+<p>
+唐斯亨德表示："北京聚集起一些分享其观点的国家，目的是显示在菲律宾诉讼案的合法性上，的确存在辩论。北京希望形成一种'反叙事'，来回击在海事法上的国际主流共识。"</p>
+<p>
+法新社向中国外交部提出请求，获得一份支持北京立场的国家名单，未获回应。不过，除主要外交伙伴俄罗斯外，鲜有"重量级"国家作此表态。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281598/19160673" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19160673_404,00.jpg" alt="Niger Amtseid des neu gewählten Präsidenten Mahamadou Issoufou " title="尼日尔总统优素福"></a>
+<p>尼日尔总统优素福</p>
+</div> 
+<p>
+不少表态支持北京立场的是非洲贫穷国家。战略与国际研究中心亚洲高级顾问格雷瑟（Bonnie Glaser）向法新社表示，这些国家大多是"较小的、影响力不大的国家"。</p>
+<p>
+法新社报道说，斐济和欧盟国家斯洛文尼亚很快否认了中国外交部关于两国支持北京立场的说法。斯洛文尼亚表示，在此事件上保持中立。</p>
+<p>
+唐斯亨德表示："中国建立的联盟伙伴国组合比较奇怪，从俄罗斯到毛里塔尼亚，从委内瑞拉到冈比亚，而菲律宾得到美国、日本、澳大利亚、英国以及受尊重的国际机构欧盟、G7等的支持。"</p>
+<p>
+他说，裁决结果将由法官作出，双方的支持者均无法左右最后结果。</p>
+<p>
+对铀矿丰富的尼日尔来说，支持北京的立场，利大于弊。</p>
+<p>
+中国国有石油巨头中石油（CNPC）向尼日尔石油工业投入数十亿美元。后者几乎完全依赖于中国企业的投资。</p>
+<p>
+约翰霍普金斯高级国际研究学院的黛博拉·布罗蒂加姆（Deborah Brautigam）向法新社表示："中国提供的官方发展援助主要是出于外交原因。在某一议题上需要外交支持时，外交部会提出请求。对一个非洲国家来说，这样的事情代价很低。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iu19?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马艰难的广岛之行</a>
 </h2>
 <p>
@@ -299,7 +395,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItpX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安：没有免签待遇 免谈难民问题</a>
 </h2>
@@ -884,32 +980,6 @@ rechts
 根据欧盟委员会的统计，在今年3月达成的欧盟土耳其难民协议框架之下，已经有441名难民从希腊遣返回土耳其。而与此同时，欧盟直接从土耳其接收了280名叙利亚避难申请者。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1It7J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利和德国联邦总统谁的权力大？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）与许多欧洲国家的总统相比，奥地利的联邦总统拥有更多的权限。而德国的联邦总统在国际上比较起来，拥有的政治权力相对很小。这两个国家的总统到底有哪些不同之处呢？</p>
-<p>
-奥地利的联邦总统由选民直接选举产生。作为国家的最高代表，总统有权解散政府。但实际上这一情况迄今为止还没有发生过。奥地利总统还是军队的最高统帅。在联邦议会选举后，总统至少在理论上可以自行任命总理，并有权拒绝任命他认为不称职的部长。此外总统还担负审核联邦层面法律的责任，如果有关法律不符合宪法原则，总统有权拒绝签署，并将其退回作进一步评估。</p>
-<p>
-根据德国基本法，联邦总统在发挥其国家正式代表的作用之外，只拥有很少的政治权限。这样做的原因是德国希望从魏玛共和国的历史中吸取教训。根据魏玛共和国宪法，总统有权宣布暂时废止公民基本权利，以紧急命令的形式管理国家。鉴于历史的教训，德国在战后制定基本法的时候竭力避免将如此大的权力集中在一人手中。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19278113/19255127" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19255127_404,00.jpg" alt="Deutschland Joachim Gauck" title="德国总统高克：德国对内对外的代表"></a>
-<p>德国总统高克：德国对内对外的代表</p>
-</div> <p>
-根据德国联邦宪法法院的诠释，联邦总统的任务是发挥"精神和道德"的作用，他是联邦德国对内、对外以及国际法意义上的代表。总统签署联邦法律、任命由总理提名的内阁部长。在这个过程中，总统即便有不同意见，也只能表达自己的个人顾虑。德国总统既没有指挥军队，也没有制定外交政策的权力。</p>
-<p>
-德国联邦总统由联邦大会（Bundesversammlung）选举产生，联邦大会是一个非常任机构，由联邦议院议员和同等数量的由各州议会选举产生的代表组成，其唯一任务是每5年一次选举联邦总统。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
