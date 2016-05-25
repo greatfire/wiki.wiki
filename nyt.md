@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25db-investor/" target="nyt-mirror">世界最富华裔医生在洛杉矶的财富版图</a>
+</h2>
+<p>美国华裔医生黄馨祥身价达119亿美元，被认为是世界上最富有医生和洛杉矶首富。他注资报业、投资洛杉矶湖人队，还活跃在制药领域。但其夸张的作风使其成就备受质疑。                Kevork Djansezian/Getty Images                洛杉矶亿万富翁医生黄馨祥买下论坛出版公司7050亿美元的股权。该公司旗下有《洛杉矶时报》和《芝加哥论坛报》。                洛杉矶——黄馨祥博士(Patrick Soon-Shiong)成为论坛出版公司(Tribune Publishing)的新副主席和第二大投资者。他被认为是世界上最富有的医生和洛杉矶...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/c25primary/" target="nyt-mirror">特朗普“后遗症”：共和党拟对初选进行改革</a>
 </h2>
 <p>初选乱局及特朗普的稳获提名资格的现实，让共和党领导层开始讨论修改初选规则和程序。艾奥瓦和新罕布什尔等州的传统看门人地位可能被削弱；选举可能不对独立选民开放。                Hilary Swift for The New York Times                今年在新罕布什尔州曼彻斯特进行的投票。共和党领导层正在讨论如何让更多的选民更早发挥有意义的作用，他们的提议可能会在新罕布什尔州、艾奥瓦州和南卡罗来纳州遭到抵制。                华盛顿——共和党领导层已经开始进行内部讨论，希望对该党选择总统候选人的方式做出根本性的修改，因为他们认识到，今年的初选...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160525/tc25luxe-nyc/" target="nyt-mirror">LUXE旅游指南：纽约之夏</a>
 </h2>
 <p>经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南带你玩遍六月的纽约。                Todd Heisler/The New York Times                                经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南帮你将纽约六月的必去之处一网打尽。中央公园如果少了这片总面积达843英亩城中绿地，纽约就算不上纽约了。夏日时光，和朋友们去Sheep Meadow野餐是很好的户外...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160422/c22chinasecurity/" target="nyt-mirror">中国政府警告与外国人约会要警惕间谍</a>
-</h2>
-<p>中国开始进行打击间谍的宣传运动。在北京的公共场所，题为《危险的爱情》的漫画警示女性，要小心与外籍男子恋爱，因为他们可能是危险的间谍。普通民众对此却不以为然。                Didi Kirsten Tatlow/The New York Times                北京东单地铁站的站台，乘客并未注意到中国首个全民国家安全教育日的宣传海报。这张海报警告中国人要提防外国间谍。                                    Didi Kirsten Tatlow/The New York Times                    《危险的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
