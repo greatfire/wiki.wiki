@@ -21,7 +21,7 @@
 </h2>
 <p>阿富汗塔利班领袖曼苏尔（Akhtar Mansour）早前在美国空袭中丧生，周三阿富汗塔利班宣布曼苏尔接班人的人选。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_guotaiban" target="bbc-mirror">中国国台办：两岸关系是“必答题”不容许模糊空间</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在中国出席大数据产业峰会时，中国国务院总理李克强表示，中国注重保护知识产权，并且要给创新事物成长的机会。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_xi_heixiazi" target="bbc-mirror">习近平成踏足中俄黑瞎子岛首位中国元首</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
 </h2>
