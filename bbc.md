@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央总书记习近平在视察东北期间登上黑瞎子岛，是历来首位登上这曾有主权争议的中俄边境河岛。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_us_china_wha" target="bbc-mirror">台美WHA双边会谈　与中国会谈或中断</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国信息通讯科技公司华为（Huawei）分别在中国和美国法庭同时向三星电子提出起诉，指该韩国公司侵犯华为的数项技术专利。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_us_china_econmy_investment" target="bbc-mirror">美财政部官员：将敦促中国改善投资环境</a>
 </h2>
