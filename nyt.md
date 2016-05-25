@@ -32,7 +32,7 @@
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
 </h2>
@@ -67,6 +67,12 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
 </h2>
 <p>“有人背后开玩笑地说：‘你不祝他老人家万寿无疆，他老人家就不给你饭吃、不让你睡觉，’”作者写道。下放的同学们天天“忠于毛主席”的同时，也会偷偷地找机会排遣宣泄。                Agence France-Presse — Getty Images                1967年7月，北京附近的农村，农民在耕作前背诵毛泽东“小红书”上的语录。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160525/c25brooks/" target="nyt-mirror">为什么希拉里·克林顿不受欢迎</a>
+</h2>
+<p>民调显示希拉里和特朗普几乎一样不受待见。在公众面前，她倡导权益，不知疲倦地达成使命，很少展示生活的一面。对选民来说，过于遥远。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    我能理解为什么唐纳德·特朗普(Donald Trump)如此不受欢迎。因为他令人不快，喜欢侮辱人，且有攻击性，这种因果关系比较老套。但希拉里·克林顿(Hillary Clinton)为何也如此不得人心？目前，她基本上和特朗普一样不受待见。在最近三次大的全国性民意调查中，她的反对率和...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160412/c12vancouver/" target="nyt-mirror">中国富二代移民：父辈财富和豪车</a>
 </h2>
 <p>长期以来，中国的富裕阶层一直将家人和财富源源不断地送往温哥华等西方城市。在那里，他们的子女开超级跑车，戴钻石名表，毫不避讳地炫耀着父辈的财富。                Ruth Fremson/The New York Times                切尔西·江在一家兰博基尼经销商举办的招待会上。                                    Ruth Fremson/The New York Times                    上个月，（左起）洛瑞塔·赖、切尔西·江和戴安娜·王参加兰博基尼一家经销商在不列颠哥伦比亚省温哥华市举办的招待会。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160525/tc25luxe-nyc/" target="nyt-mirror">LUXE旅游指南： 纽约之夏</a>
-</h2>
-<p>经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南带你玩遍六月的纽约。                Todd Heisler/The New York Times                                经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南帮你将纽约六月的必去之处一网打尽。中央公园如果少了这片总面积达843英亩城中绿地，纽约就算不上纽约了。夏日时光，和朋友们去Sheep Meadow野餐是很好的户外...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
