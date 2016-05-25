@@ -21,7 +21,7 @@
 </h2>
 <p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国著名女作家和翻译家杨绛在北京去世，享年105岁。杨绛为已故著名学者钱钟书的遗孀。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_big_data_innovation_li_keqiang" target="bbc-mirror">李克强：中国尊重知识产权并欢迎外企拓展</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国财政部高级官员表示，美中第八轮战略与经济对话将于六月初举行，美国财政部届时将敦促中国改善营商及投资环境。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160524_monsanto_bayer_reject_merge" target="bbc-mirror">历来最大农业购并：孟山都回绝德国拜尔</a>
 </h2>

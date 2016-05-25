@@ -38,7 +38,7 @@
 </h2>
 <p>中国北方城市到处可见的煎饼漂洋过海，风靡美国。在纽约，两个华裔创业者推出的“飞天猪”大煎饼生意火爆。他们甚至计划回到中国，在北京卖符合纽约卫生标准的煎饼。                Chang W. Lee/The New York Times                曼哈顿的“飞天猪煎饼”餐车曾是辆做法国薄饼的餐车。                                    Chang W. Lee/The New York Times                    在纽约，一个煎饼从最初的状态（左上）到成品（右下）。                      ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>初选乱局及特朗普的稳获提名资格的现实，让共和党领导层开始讨论修改初选规则和程序。艾奥瓦和新罕布什尔等州的传统看门人地位可能被削弱；选举可能不对独立选民开放。                Hilary Swift for The New York Times                今年在新罕布什尔州曼彻斯特进行的投票。共和党领导层正在讨论如何让更多的选民更早发挥有意义的作用，他们的提议可能会在新罕布什尔州、艾奥瓦州和南卡罗来纳州遭到抵制。                华盛顿——共和党领导层已经开始进行内部讨论，希望对该党选择总统候选人的方式做出根本性的修改，因为他们认识到，今年的初选...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25living/" target="nyt-mirror">空巢不再空，“千禧一代”如今更愿意和父母住</a>
+</h2>
+<p>皮尤最新一项分析发现，18到34岁的年轻人现在更有可能与父母，而非与伴侣同住，这在近现代历史趋势中显得十分反常。如今普遍晚婚的千禧一代，离家似乎也越来越晚。                Bryan Thomas for The New York Times                不论出于什么原因，年轻人跟父母一起住的做法，似乎正渐渐成为大众文化的一部分。                皮尤研究中心(Pew Research Center)对人口普查数据进行的一项新分析显示，空巢开始不空了：18到34岁的年轻人更有可能与父母，而非与恋人同住，这在近现代历史上属首次。结婚和组建家庭的时间...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nagasaki/" target="nyt-mirror">谈起核战争，谁还会记得长崎？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nyambulance/" target="nyt-mirror">在纽约叫救护车，现在你可以说中文了</a>
 </h2>
 <p>纽约的中国移民日渐增长，布鲁克林南区成了中国人的天下，一家私营救护车公司适时推出了中文救护车队，在华裔聚居区提供紧急医疗服务，方便患者用母语与急救人员沟通。                Ángel Franco/The New York Times                布鲁克林私营服务“先锋救护车”的两辆新救护车配备了会说中文的医护人员，服务纽约市日渐增多的亚裔美国人。                                    Ángel Franco/The New York Times                    先锋救护车公司的老板阿隆佐·拉皮萨尔达。几...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古建交后，偷渡者为何越来越多</a>
-</h2>
-<p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初，古巴难民团体的成员在迈阿密的国家圣母圣殿听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42岁的木匠约斯万...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
