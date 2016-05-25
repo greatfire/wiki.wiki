@@ -32,7 +32,7 @@
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
 </h2>
@@ -44,13 +44,13 @@
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150821/t21roofs/" target="nyt-mirror">屋顶成为纽约的时尚聚会场所</a>
 </h2>
 <p>纽约的摩天大厦纷纷打造屋顶的风景，推出餐厅、酒吧、雪茄休息室和花园等游乐设施，当然还有适合远眺的观景台。高空狂欢的背后既有宾客盈门的希望，也有一丝隐忧。                Michael Appleton for The New York Times                世贸中心一号楼的观景台揭幕当天，3岁的菲利克斯·迈因霍夫趴在空中，欣赏身下的风景。                                    Nicole Bengiveno/The New York Times                    派恩街70号大厦的顶上将有四层楼用于餐饮服...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/c25primary/" target="nyt-mirror">特朗普“后遗症”：共和党拟对初选进行改革</a>
 </h2>
