@@ -27,7 +27,7 @@
 </h2>
 <p>最新研究表明，产妇暴露于空气污染可能会增加死产的风险。研究人员呼吁当局更严格限制汽车尾气和工业废料排放，减少空气污染物。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_us_election_trump_violence" target="bbc-mirror">特朗普在新墨西哥州竞选遭遇暴力抗议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国财政研究所（IFS）加入脱欧与否的辩论，称英国退出欧盟意味着财政紧缩政策将可能延长两年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_hefang_mao_controversy" target="bbc-mirror">中国著名学者何方因批毛被指“仇视毛泽东”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>阿富汗塔利班领袖曼苏尔（Akhtar Mansour）早前在美国空袭中丧生，周三阿富汗塔利班宣布曼苏尔接班人的人选。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_guotaiban" target="bbc-mirror">中国国台办：两岸关系是“必答题”不容许模糊空间</a>
 </h2>
