@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IuBn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰女飞行员重获自由</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）战斗机飞行员萨夫琴科（Nadeschda Sawtschenko）在乌克兰已被视为民族英雄。她参加一支"志愿军"在乌克兰东部与分离主义武装作战。而在俄罗斯，这位35岁的乌克兰女性则因被控谋杀两名俄罗斯记者而被送上法庭，并被判处22年监禁。</p>
+<p>
+俄罗斯司法当局指控萨夫琴科2014年夏季向乌克兰军方通报两名俄罗斯记者的藏身之地，使上述两人遭炮击身亡。萨夫琴科被控指挥了炮击的具体方位。事发后不久，这名战斗机女飞行员被亲俄分离组织俘虏，并递解给俄罗斯方面。</p>
+<p>
+据报道，为了让萨夫琴科重获自由，乌克兰总统波罗申科（Petro Poroschenko）赦免了两名俄罗斯籍犯人。一个月前，波罗申科相当有信心地表示，可能与俄罗斯方面就交换被俘人员达成协议。当时波罗申科在于俄罗斯总统普京通电话后表示，两名俄罗斯士兵在乌克兰被判刑后，为交换行动创造了可能性。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19282235/19199219" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19199219_404,00.jpg" alt="Russland Donezk Prozess Nadeschda Sawtschenko russische Pilotin" title="萨夫琴科2015年9月在法庭上"></a>
+<p>萨夫琴科2015年9月在法庭上</p>
+</div> 
+<p>
+这两名俄罗斯人被控从事恐怖活动等罪名分别被判处14年监禁，据称他们是俄罗斯军队的士兵，在乌克兰东部顿巴斯地区为亲莫斯科的分离主义武装作战。但俄罗斯方面称，这两人已经从军队退役。两人的律师已表示不打算上诉。</p>
+<p>
+萨夫琴科在狱中曾多次绝食，以抗议俄罗斯当局对她的关押，她称这场对她的审判是做秀。此案也引发国际舆论对俄罗斯的批评。包括德国在内的多个国家曾呼吁俄罗斯释放萨夫琴科。</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iu9b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时局艰困    本届G7峰会参与国多呈苦相</a>
 </h2>
 <p>
@@ -86,7 +114,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iu59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班新推举出新领导人</a>
 </h2>
@@ -321,7 +349,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iu0t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">桂民海女儿出席美国会听证会 盼美助父获释</a>
 </h2>
@@ -365,7 +393,7 @@ Angela表示，桂民海是瑞典公民而且只持有瑞典国籍，在此背�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Itzh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普竞选集会上又发生斗殴场面</a>
 </h2>
@@ -972,38 +1000,6 @@ rechts
 据美联社消息，美国与越南在周二签署了一项协议--"和平护卫队"在越南最大的两个城市河内与胡志明市开展英文培训项目。美越双方同时也达成协议，明年起美国向越南派遣大约20名"和平护卫队"志愿者。预计该项目将在未来几年进一步发展，扩大至越南其他城市。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ItLR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊警方开始对伊多梅尼难民营实施清场</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）雅典政府周一（5月23日）即已宣布，周二启动对伊多梅尼（Idomeni）难民营的关闭、清场。周二清晨，警察大范围封锁了位于希腊、马其顿交界线的营地。目击者称，参与行动的约有20辆警方运输车和一架直升机。希腊媒体报道说，当局投入的警力约达1400人。</p>
-<p>
-<b>转移至正式接收站</b></p>
-<p>
-一名在现场的德新社摄影记者称，看到警方的多辆运输车朝营地方向开去，但记者们无法进入营地。希腊国家电视台也证实，警方已启动清场。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19278989/19278968" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19278968_404,00.jpg" alt="Griechenland Behörden beginnen mit Räumung des Flüchtlingslagers in Idomeni" title="清晨出动（2016.5.24）"></a>
-<p>清晨出动（2016.5.24）</p>
-</div> 
-<p>
-根据当局提供的消息，整个清场工作将持续数天。希腊政府难民危机处理委员会发言人对德新社表示，当局不会使用武力，难民迁移工作可能会持续10天，难民们将被迁移到有组织的接收站，并暂居在那里。</p>
-<p>
-<b>难民营条件恶劣</b></p>
-<p>
-数月来，多达9000人滞留在伊多梅尼难民营，那里生活条件恶劣。由于巴尔干各国不再允许过境前往中欧和北欧，难民们无法继续北上。目击者报告说，数十名难民日前离开营地，躲入周边地区的农田。另有部分难民家庭自愿前往当局指定的接收站。</p>
-<p>
-伊多梅尼难民营是希腊方面迄今最大的临时营地。当局是否能顺利实现迁移难民、关闭该营地的计划，受到各方高度关注。原因之一是，实现该计划有助于部分缓解相关局势，从而有助于落实关于解决难民危机的欧盟-土耳其约定。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
