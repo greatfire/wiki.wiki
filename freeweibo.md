@@ -84,13 +84,13 @@
 </h2>
 <p>英文菜，原来中文更菜。<br><br>RE: 丧权辱省！省长蔡English面对米国佬便低三下气磕磕巴巴羞怯地自称自己说中文有问题，反被米国佬用中文安慰。看得尴尬癌都犯了，这可是台湾一人一票选出来的“国家元首”啊！真特么丧权辱省！ http://t.cn/R5ZlTWO http://t.cn/R5ZlTWO</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978975473218951" target="freeweibo-mirror">中国人说自己中文不好是一种时髦吗？</a>
 </h2>
 <p>中国人说自己中文不好是一种时髦吗？<br><br>RE: 丧权辱省！省长蔡English面对米国佬便低三下气磕磕巴巴羞怯地自称自己说中文有问题，反被米国佬用中文安慰。看得尴尬癌都犯了，这可是台湾一人一票选出来的“国家元首”啊！真特么丧权辱省！ http://t.cn/R5ZlTWO http://t.cn/R5ZlTWO</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978968182760933" target="freeweibo-mirror">#重庆生活# 网爆：25日凌晨，重庆红旗河沟和加州附近，多辆…</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>[哈哈]相对于personality disorder来说，狗格大爆发。 //@护A盘:狗狗竟然.......着实令兽医（资深）[吃惊]转给@手术刀_李医生 分析研究[偷笑]//@小贝的真妮花: [拍照] //<br><br>RE: 抄完党章，再复习一下黑心思想。枪杆子里面出政权。白猫黑猫让儿子们先富起来。闷声大发财，喝血社会，小组长的中国梦。睡觉。觉得今天这一天过得特别充实。[哈哈][哈哈][哈哈]<br><img src="http://ww4.sinaimg.cn/large/006tL7Zagw1f4777h0p0ug305c03kkh1.gif"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978955184524962" target="freeweibo-mirror">果然是兄弟国家，口气都一样的[笑cry]</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>SPAM 新华社这段“单身原罪论”，令人瞠目结舌，再一次刷新了无耻的下限。<br><img src="http://ww1.sinaimg.cn/large/77101dc1jw1f47dj1q9t8j20f00qo0vq.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3978947915768451" target="freeweibo-mirror">沐猴而冠@乔先生:“I have problem to sa…</a>
 </h2>
