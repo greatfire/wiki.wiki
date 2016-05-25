@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
+</h2>
+<p>中国北方城市到处可见的煎饼漂洋过海，风靡美国。在纽约，两个华裔创业者推出的“飞天猪”大煎饼生意火爆。他们甚至计划回到中国，在北京卖符合纽约卫生标准的煎饼。                Chang W. Lee/The New York Times                曼哈顿的“飞天猪煎饼”餐车曾是辆做法国薄饼的餐车。                                    Chang W. Lee/The New York Times                    在纽约，一个煎饼从最初的状态（左上）到成品（右下）。                      ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人</a>
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24xp-jolie/" target="nyt-mirror">安吉丽娜·朱莉出任伦敦政经学院客座教授</a>
 </h2>
 <p>伦敦政经学院证实，演员安吉丽娜·朱莉·皮特将担任一项硕士课程的客座教授，同时加盟该校的妇女、和平与安全中心，参与讲学与研讨会。她还一直担任联合国难民署特使。                Jeff Overs/BBC, via Associated Press                上周，身为联合国难民署特使的演员安吉丽娜·朱莉·皮特在伦敦。                身为奥斯卡得主和联合国难民署特使的女演员安吉丽娜·朱莉·皮特(Angelina Jolie Pitt)，如今又有了一个新身份：大学教授。英国久负盛名的学术机构伦敦政治经济学院(London School of Eco...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160524/c24iht-rav-china/" target="nyt-mirror">中国商务机市场在阵痛中稳步增长</a>
-</h2>
-<p>告别快速发展期的中国正面临日渐加剧的困难，商务航空业也经受着反腐、经济下滑等带来的阵痛。但随着基础设施改善、从业人员增加、运营环境放松，业内仍然看好其增长。                Eric LeLeu for The New York Times                上月在上海举行的亚洲商务航空会议及展览会。                台北——在毛泽东的共产主义革命结束30多年后的80年代中期，戴维·迪克逊(David Dixon)是首批获得心存戒备的北京的允许，可以乘坐商务机飞越中国上空的资本家之一，但须有一人同行。“必须得有一名所谓的‘领航员’，”身为香港Jetcra...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
