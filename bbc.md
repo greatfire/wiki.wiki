@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_us_election_trump_violence" target="bbc-mirror">特朗普在新墨西哥州竞选遭遇暴力抗议</a>
+</h2>
+<p>美国共和党总统参选人特朗普在新墨西哥州的竞选集会发生暴力冲突。抗议者焚烧竞选宣传品并与警察冲突。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_malaysian_twin_foetus" target="bbc-mirror">马来西亚医生从15岁男孩体内取出寄生胎</a>
 </h2>
 <p>这种现象在医学上被称为“寄生胎”，也被称为“胎内胎”，据信这也是在马来西亚首次出现此类病例的报告。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_antibiotics" target="bbc-mirror">英格兰医生抗生素处方大幅减少</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>中国著名女作家和翻译家杨绛在北京去世，享年105岁。杨绛为已故著名学者钱钟书的遗孀。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_big_data_innovation_li_keqiang" target="bbc-mirror">李克强：中国尊重知识产权并欢迎外企拓展</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共中央总书记习近平在视察东北期间登上黑瞎子岛，是历来首位登上这曾有主权争议的中俄边境河岛。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_us_china_wha" target="bbc-mirror">台美WHA双边会谈　与中国会谈或中断</a>
-</h2>
-<p>台湾代表团已与美国、日本等40多个国家及组织在第69届世界卫生大会（WHA）举行双边会谈，但与中国代表团的会谈时程尚未敲定，过去三年来举行的两岸WHA会谈或可能中断。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
