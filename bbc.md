@@ -21,7 +21,7 @@
 </h2>
 <p>台湾代表团已与美国、日本等40多个国家及组织在第69届世界卫生大会（WHA）举行双边会谈，但与中国代表团的会谈时程尚未敲定，过去三年来举行的两岸WHA会谈或可能中断。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_tsai" target="bbc-mirror">新华社刊文分析蔡英文单身致风格极端化    招致骂声一片</a>
 </h2>
