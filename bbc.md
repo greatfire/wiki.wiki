@@ -39,7 +39,7 @@
 </h2>
 <p>国际奥委会发函俄国奥委会确认14名选手参加北京奥运的禁药检体样本经过再度检测，仍然呈现阳性反应。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160524_uk_blair_mideast_war" target="bbc-mirror">布莱尔：应出动地面部队打败“伊斯兰国”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>法国将派出包括特种部队在内的23000名警力保护本年度环法自行车赛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_eu_vote_commonwealth" target="bbc-mirror">英国欧盟公投：有权投票的那些外国人</a>
 </h2>
