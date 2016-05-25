@@ -33,7 +33,7 @@
 </h2>
 <p>新华社旗下的《国际先驱导报》周二（24号）刊文指出“单身或导致蔡英文政治风格偏向极端化”，经中国媒体转载发酵后，在社交媒体招致骂声一片。台湾总统府发言人对BBC中文网表示：“我们没有回应。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_beijing_rock_music" target="bbc-mirror">视频：北京的地下摇滚</a>
 </h2>
