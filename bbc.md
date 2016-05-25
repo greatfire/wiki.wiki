@@ -105,13 +105,13 @@
 </h2>
 <p>英国医疗卫生部门最新统计显示，英格兰家庭医生向病人处方抗生素剂量大幅下降。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_uk_relations" target="bbc-mirror">研究发现英国1/5夫妇婚姻濒于破裂</a>
 </h2>
 <p>一项研究显示，英国有近1/5的夫妇经常争吵或考虑分居。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160525_press_review_china_sea" target="bbc-mirror">英媒：中国为制海权不惜与美国开战</a>
 </h2>
