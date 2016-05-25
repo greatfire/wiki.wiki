@@ -21,7 +21,7 @@
 </h2>
 <p>研究网络上发帖宣传中共的“五毛党”的哈佛大学教授称，发帖目的在于转移公众注意力，而非讨论争议话题或是嘲讽其他国家。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>一项研究显示，英国有近1/5的夫妇经常争吵或考虑分居。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160525_press_review_china_sea" target="bbc-mirror">英媒：中国为制海权不惜与美国开战</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>台湾代表团已与美国、日本等40多个国家及组织在第69届世界卫生大会（WHA）举行双边会谈，但与中国代表团的会谈时程尚未敲定，过去三年来举行的两岸WHA会谈或可能中断。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_taiwan_tsai" target="bbc-mirror">新华社刊文分析蔡英文单身致风格极端化    招致骂声一片</a>
 </h2>
