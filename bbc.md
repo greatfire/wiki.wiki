@@ -21,7 +21,7 @@
 </h2>
 <p>七国集团（G7）高峰会议举行前，日本首相安倍晋三将于周三晚上与美国总统奥巴马进行会面。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_us_china_econmy_investment" target="bbc-mirror">美财政部官员：将敦促中国改善投资环境</a>
 </h2>
