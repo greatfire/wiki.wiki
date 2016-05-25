@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
+</h2>
+<p>最新调查显示，与父母住在一起，是美国青年人最主要的选择。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_greece_finance_deal" target="bbc-mirror">希腊政府与欧元区财长达成新的救助协议</a>
 </h2>
 <p>新协议将保证希腊能够获得国际债权人所提供的103欧元的救援资金，希腊需要这笔资金来履行在7月份到期的还款协议。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_taj_mahal_green" target="bbc-mirror">视频：泰姬陵为何变绿？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
 </h2>
 <p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
-</h2>
-<p>土耳其总统埃尔多安说说，要是欧盟不给予该国免签证待遇，国会就不会通过与欧盟达成的移民协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
