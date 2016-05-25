@@ -44,19 +44,25 @@
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150821/t21roofs/" target="nyt-mirror">屋顶成为纽约的时尚聚会场所</a>
 </h2>
 <p>纽约的摩天大厦纷纷打造屋顶的风景，推出餐厅、酒吧、雪茄休息室和花园等游乐设施，当然还有适合远眺的观景台。高空狂欢的背后既有宾客盈门的希望，也有一丝隐忧。                Michael Appleton for The New York Times                世贸中心一号楼的观景台揭幕当天，3岁的菲利克斯·迈因霍夫趴在空中，欣赏身下的风景。                                    Nicole Bengiveno/The New York Times                    派恩街70号大厦的顶上将有四层楼用于餐饮服...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/c25primary/" target="nyt-mirror">特朗普“后遗症”：共和党拟对初选进行改革</a>
 </h2>
 <p>初选乱局及特朗普的稳获提名资格的现实，让共和党领导层开始讨论修改初选规则和程序。艾奥瓦和新罕布什尔等州的传统看门人地位可能被削弱；选举可能不对独立选民开放。                Hilary Swift for The New York Times                今年在新罕布什尔州曼彻斯特进行的投票。共和党领导层正在讨论如何让更多的选民更早发挥有意义的作用，他们的提议可能会在新罕布什尔州、艾奥瓦州和南卡罗来纳州遭到抵制。                华盛顿——共和党领导层已经开始进行内部讨论，希望对该党选择总统候选人的方式做出根本性的修改，因为他们认识到，今年的初选...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/tc25yangjiang/" target="nyt-mirror">作家、翻译家杨绛去世，终年104岁</a>
+</h2>
+<p>作家、翻译家和外国文学研究家杨绛今天凌晨在北京协和医院病逝，享年104岁（虚岁105岁）。杨绛本名杨季康，祖籍无锡，生于北京。丈夫钱锺书是著名文学研究家和作家。                CFP                杨绛                据澎湃新闻报道，作家、翻译家和外国文学研究家杨绛今天凌晨在北京协和医院病逝，享年104岁（虚岁105岁）。杨绛本名杨季康，祖籍江苏无锡，出生于北京。丈夫钱锺书是著名文学研究家和作家。杨绛著作等身，出版作品包括《风》、《窗帘》、《干校六记》、《洗澡》、《我们仨》、《杂忆与杂写》、《走到人生边上：自问自答》等；剧本包括《称心如意》、《弄...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160525/tc25luxe-nyc/" target="nyt-mirror">LUXE旅游指南： 纽约之夏</a>
 </h2>
 <p>经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南带你玩遍六月的纽约。                Todd Heisler/The New York Times                                经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南帮你将纽约六月的必去之处一网打尽。中央公园如果少了这片总面积达843英亩城中绿地，纽约就算不上纽约了。夏日时光，和朋友们去Sheep Meadow野餐是很好的户外...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25wit-japan-kitkat/" target="nyt-mirror">近300种口味的奇巧，你吃过多少？</a>
-</h2>
-<p>奇巧在日本很受欢迎，除了最普通的巧克力口味，还有近300种其他口味，包括芥末、清酒、盐水毛豆等。去年12月，商店里还出现了表面包裹着黑巧克力和金箔的特别版。                Illustration by Craig Allen; Photos by Nestlé Japan                                                    Nestlé Japan                    奇巧的“至尊黄金”版仅在去年12月供应过数周，它的表层裹着金箔。                    要想知道奇巧巧克力威化饼干(Kit K...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
