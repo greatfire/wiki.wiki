@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iu59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班新推举出新领导人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）塔利班组织新的领导人名叫哈巴图拉·阿昆萨达（Haibatullah Achundsada）。该组织的最高决策机构一致同意这一人选。塔利班发言人穆贾希德（Sabiullah Mudschahid，上图右）周四宣布了这一消息，并称塔利班最高委员会"大舒拉"（Schura）所有成员均宣誓将忠于他的领导。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%A1%94%E5%88%A9%E7%8F%AD%E5%A4%B4%E9%A2%86%E4%B9%8B%E6%AD%BB%E5%8F%AA%E4%BC%9A%E8%AE%A9%E5%B1%80%E5%8A%BF%E6%81%B6%E5%8C%96/a-19277047" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：塔利班头领之死只会让局势恶化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国或许希望，在塔利班领袖曼苏尔被击毙后，领导这个恐怖组织的将是一位不那么极端化的人物。但击毙曼苏尔与其说是一种策略，不如说是绝望之举。 (23.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E8%AF%81%E5%AE%9E%E6%9C%80%E9%AB%98%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%AD%BB%E4%BA%8E%E7%BE%8E%E5%86%9B%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%A9%BA%E8%A2%AD/a-19276130" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班证实最高领导人死于美军无人机空袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>隐藏其前任领导奥马尔病逝消息两年，“苦心经营”极端武装组织塔利班的领导人曼苏尔如今也难逃毙命。美军之前表示，有可能在空袭中击毙了曼苏尔，现在这一消息已经获得包括塔利班在内的多方确认。 (22.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8E%BB%E5%B9%B4%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BC%A4%E4%BA%A1%E5%B9%B3%E6%B0%91%E4%BA%BA%E6%95%B0%E8%BE%BE%E5%88%B0%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98/a-19047972" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">去年阿富汗伤亡平民人数达到历史最高</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从国际驻阿富汗部队撤出之后，该国暴力猖獗战火不断——这导致无辜平民的伤亡人数增加。联合国敲响警钟。 (14.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%A7%B0%E6%AC%A1%E8%BD%AE%E5%92%8C%E5%B9%B3%E5%9B%9B%E6%96%B9%E4%BC%9A%E8%B0%88%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E8%BF%9B%E5%B1%95/a-18988084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿富汗称次轮和平四方会谈取得“一定进展”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿富汗、巴基斯坦、中国和美国周一再次就重启塔利班和谈举行会晤。四方在会后发表联合声明，呼吁塔利班与阿富汗政府举行和平谈判。 (18.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+阿昆萨达是一名有声望的宗教领袖和塔利班高级法官。迄今为止，他在战场上尚无建树，这对塔利班来说是件不寻常的事。该组织在喀布尔公布的声明称，新领导人的副手是哈卡尼（Siradschuddin Hakkani）和雅库布(Mullah Jakub),后者是塔利班元老、前领导人奥马尔（Mohammed Omar）之子。</p>
+<p>
+奥马尔的继任曼苏尔（Mohammad Mansur）数天前在美军的一次无人机袭击中丧生。美军方面称，因获悉曼苏尔计划发动一次大型的暴力袭击，因此实施了这一"定点清除"行动。五角大楼本周一表示，此前获得的情报显示曼苏尔的某些行动对美军及其盟友构成"直接的威胁"。奥巴马政府对此事件的反应给人的印象是，华盛顿希望曼苏尔之死或许能给阿富汗的和平进程带来推动。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281823/19281550" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19281550_404,00.jpg" alt="Afghanistan Selbstmordanschlag bei Kabul"></a>
+
+</div> 
+<p>
+奥巴马甚至称，这是通向和平道路上的一座"里程碑"。他呼吁塔利班其他领导人参与到和平对话中来，因为这是结束冲突的"唯一道路"。</p>
+<p>
+周三（5月25日），阿富汗首都喀布尔发生自杀式爆炸袭击，至少造成10人丧生。阿富汗内政部的消息称，一名袭击者在早上交通高峰时在喀布尔西部一辆大巴旁引爆炸弹。遇难者多为法院工作人员和其他平民。一名塔利班代表称，这是对当局判处塔利班武装分子死刑的报复行动。</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iu1W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海争议的“外交战”</a>
 </h2>
 <p>
@@ -910,76 +980,6 @@ rechts
 总统任期六年，原则上讲，他的主要职责是代表国家。他虽然有权解除总理职务和解散议会，不过奥地利还从未有过总统解散政府的先例。霍夫尔在选战曾多次宣称，他一旦当选，将会发生一些此前没有先例的事情。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ItHa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔称土耳其暂无望获得免签待遇</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）由于土耳其反恐法引起的争议，德国总理默克尔周一表示，原定在7月1日对土耳其公民入境欧盟实施免签证待遇的计划恐难以实现。不过，她仍然继续坚持欧盟和土耳其已经达成的难民协议。"我认为这份协议还是符合双方利益的"，默克尔表示。埃尔多安办公室也作出了类似的表态。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8D%E5%A6%A5%E5%8D%8F-%E6%AC%A7%E6%B4%B2%E8%AE%AE%E4%BC%9A%E4%B8%8D%E8%AE%A9%E6%AD%A5/a-19251661" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其不妥协 欧洲议会不让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟对土耳其提出的免签条件只要有一条没满足，欧洲议会议长就不准备讨论对土耳其免签。来自安卡拉政府的新“敲诈”引发了愤怒的批评。 (12.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E8%AE%AE%E4%BC%9A%E7%A7%B0%E4%B8%8D%E4%BC%9A%E5%AF%B9%E5%9C%9F%E8%80%B3%E5%85%B6%E6%97%A0%E6%9D%A1%E4%BB%B6%E5%85%8D%E7%AD%BE/a-19248232" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲议会称不会对土耳其“无条件免签”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在欧洲议会中，反对为土耳其免签的声音逐渐增加。欧洲议会表示，土耳其先要满足全部72个前提条件，才会对其免签问题进行商议。这遭到了土耳其总统埃尔多安的拒绝与抨击。 (10.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%96%8A%E8%AF%9D%E6%AC%A7%E7%9B%9F-%E5%90%84%E8%B5%B0%E5%90%84%E7%9A%84%E8%B7%AF/a-19240845" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其喊话欧盟 “各走各的路”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五，土耳其总统对欧盟作出强硬表态，明确反对将反恐法修订作为免签证待遇的前提。欧盟方面担心，双方就难民危机达成的协议会受到威胁。与此同时，土耳其两名记者被法庭判定犯有泄密罪。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>在伊斯坦布尔参加联合国人道主义峰会期间，默克尔与土耳其总统埃尔多安进行了一次会晤，她表示自己在谈话中表达了对土耳其政治局势发展的"深切忧虑"。默克尔间接地要求埃尔多安在土耳其允许真正的民主制度生存。</p>
-<p>
-在会晤埃尔多安之后，默克尔就免签事宜表示，"如果反恐立法方面没有作出修改，那么在未来几周内（实现免签的）前提条件将不能够全部得到满足"。但是埃尔多安对她表示，这样的法律修订"眼下不在考虑范围之内"。</p>
-<p>
-默克尔总结道："不管怎样，我们还是进行了相当深入、坦诚而且目标明确的讨论。我们还是会尽一切努力保持谈判沟通，即使从目前来看，到7月1日之前有些事情是无法完成的，包括免签证待遇，因为相关的条件无法得到满足。"</p>
-<p>
-<b>什么时候符合所有条件，什么时候免签</b></p>
-<p>
-这位德国总理强调，她已经向埃尔多安明确表示，获得免签待遇的前提是满足欧盟早在2013年底就已经确定的72项条件，安卡拉必须符合所有标准。在有关难民方案的谈判中，欧盟与土耳其曾经协商决定，将原定于10月份实现免签待遇的计划提早到7月1日。但即使是等到10月份，土耳其仍然必须完成全部71项"作业"。</p>
-<p>
-欧盟要求土耳其对其反恐法进行改革，使其不再受到滥用，成为打压政治对手的工具。埃尔多安则指责欧盟所要求的改革是旨在削弱针对被禁止的库尔德工人党的斗争。</p>
-<p>
-默克尔则向埃尔多安"非常明确地指出"，上周五土耳其议会超过四分之一议员的豁免权被剥夺，这使她产生了"深切的担忧"。默克尔说，库尔德工人党在德国也被定义为恐怖组织，打击该组织当然是重要的。但是库尔德人必须要在土耳其获得"公平的生存机会 "，他们也应该能够"享受到国家的福祉和发展"。对于土耳其目前的状况，她指出："我们需要看到独立的司法，独立的媒体，以及强有力的议会。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19278750/19278708" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19278708_404,00.jpg" alt="Griechenland wildes Flüchtlingslager Idomeni " title="大批难民仍然滞留在希腊"></a>
-<p>大批难民仍然滞留在希腊</p>
-</div>
-<p>在世界人道主义大会开幕仪式上，埃尔多安表示，土耳其将会继续接收难民。"我们永远不会对人类同胞以及人道主义关上大门"，他说。埃尔多安还强调，土耳其已经接纳了将近300万叙利亚难民，比世界上任何一个国家的难民接收人数都高。</p>
-<p>
-根据欧盟委员会的统计，在今年3月达成的欧盟土耳其难民协议框架之下，已经有441名难民从希腊遣返回土耳其。而与此同时，欧盟直接从土耳其接收了280名叙利亚避难申请者。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
