@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26taiwan/" target="nyt-mirror">新华社刊文分析蔡英文单身致风格极端化</a>
+</h2>
+<p>中国人民解放军的一位高级学者在新华社旗下的《国际先驱导报》发文，分析蔡英文单身使其在政治上的行事风格与行事策略，偏向情感化、极端化发展。文章引发两岸网民的谴责。                Tyrone Siu/Reuters                周三，台湾总统蔡英文在民进党的会议上讲话。                北京——中国一名军事官员写文章暗示，台湾的新总统“极端化”、“情感化”，是因为她单身。该文在周三引起强烈反响，给执政的共产党在海峡对岸赢得盟友的努力带来损害。这篇文章是人民解放军的一名高级学者写的，文章描述台湾第一位女性领导人蔡英文，作为“单身女政客”，风格往往偏向...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古复交后，偷渡者为何越来越多</a>
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25wit-nkorea/" target="nyt-mirror">朝鲜的海外餐饮帝国</a>
 </h2>
 <p>朝鲜在国外开设了约130家餐厅，大部分在中国，还扩张到了欧洲。它们多以平壤命名，承担向国内输送硬通货的使命。女服务员通常经过筛选确保忠诚，但叛逃也时有发生。                Illustration by Antonio de Luca; Photo by KCNA, via Agence France-Presse — Getty Images                                在自己的人民常常忍饥挨饿的同时，朝鲜却在向外国人提供餐饮，赚到大笔金钱。与金正恩的孤立政权有关联的实体在朝鲜之外运营着一个不断扩张的餐饮帝国，提供的服务包括身穿传统服装载歌载...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160525/tc25luxe-nyc/" target="nyt-mirror">LUXE旅游指南：纽约之夏</a>
-</h2>
-<p>经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南带你玩遍六月的纽约。                Todd Heisler/The New York Times                                经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南帮你将纽约六月的必去之处一网打尽。中央公园如果少了这片总面积达843英亩城中绿地，纽约就算不上纽约了。夏日时光，和朋友们去Sheep Meadow野餐是很好的户外...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
