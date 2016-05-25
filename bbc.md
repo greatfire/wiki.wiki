@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_ai_weiwei_palestine_israel_refugees" target="bbc-mirror">艾未未拍难民纪录片　展览被以色列取消</a>
+</h2>
+<p>为拍摄记录片，艾未未5月8日到达以色列，在那里他访问了加沙和西岸，但他没有得到同以色列官员的会面的机会，另外特拉维夫博物馆取消了他的艺术展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_interview_gary_king_50_cents_army" target="bbc-mirror">对话哈佛教授：五毛党发帖意在“转移焦点”</a>
 </h2>
 <p>研究网络上发帖宣传中共的“五毛党”的哈佛大学教授称，发帖目的在于转移公众注意力，而非讨论争议话题或是嘲讽其他国家。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_antibiotics" target="bbc-mirror">英格兰医生抗生素处方大幅减少</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国著名女作家和翻译家杨绛在北京去世，享年105岁。杨绛为已故著名学者钱钟书的遗孀。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_big_data_innovation_li_keqiang" target="bbc-mirror">李克强：中国尊重知识产权并欢迎外企拓展</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>受西方音乐影响，过去十年，北京的地下摇滚迅速成长蓬勃。然而近几个月却有数家颇有名气的摇滚表演场地面临关停。BBC驻北京记者麦笛文（Stephen McDonell）为您一探究竟。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_japan_us_abe_obama_meeting" target="bbc-mirror">前美军在冲绳涉杀害女子惹公愤　美日提前举行首脑会谈</a>
-</h2>
-<p>七国集团（G7）高峰会议举行前，日本首相安倍晋三将于周三晚上与美国总统奥巴马进行会面。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
