@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IuKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:美国取消对越武器禁运有损人权</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<b>德国《日报》</b>以"巨大的讽刺"为题刊发评论，认为美国取消对越南武器禁运的决定是反人权的。作者同时也指出，在人权问题上，美国反正已经没有什么公信力了。</p>
+<p>
+"在对越南的武器禁运问题上，奥巴马不得不掂量再三。一方面，他要考虑美国的战略以及经济利益，另一方面，他也要考虑保护人权。此前，美国方面维持对越南武器禁运的理由，主要是河内的一党制政权至少关押了100名政治犯。而现在，奥巴马取消了对越武器禁运。就算他试图用言语粉饰，这一决定其实也是与保护人权背道而驰的。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%8A%E5%8D%97%E5%BC%82%E8%A7%81%E4%BA%BA%E5%A3%AB%E4%B8%8E%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BC%9A%E6%99%A4%E5%8F%97%E9%98%BB/a-19280078" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">越南异见人士与奥巴马会晤受阻</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马在河内的街头与许多越南民众握手。但也有多位不同政见人士受阻，未能与奥巴马会晤。 (24.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AF%B4%E6%97%A0%E5%85%B3%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%9B%9E%E5%BA%94%E4%BD%A0%E8%AF%B4%E8%B0%8E/a-19279021" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马说“无关中国”，中国媒体回应“你说谎”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在访越首日，美国总统奥巴马宣布撤销对越武器禁运，并说这一决定无关中国。该消息引发舆论漩涡。中国官媒对此提出质疑，称华盛顿实际“想拉抗华盟友”，进一步搅乱南海局势。 (24.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%A7%A3%E9%99%A4%E5%AF%B9%E8%B6%8A%E6%AD%A6%E5%99%A8%E7%A6%81%E8%BF%90%E5%B9%B6%E9%9D%9E%E5%9B%A0%E4%B8%BA%E4%B8%AD%E5%9B%BD/a-19276530" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马：解除对越武器禁运并非因为中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>奥巴马开启越南访问的首日即宣布，全面解除对越南实施50年之久的武器禁运，并称该决定与中国无关。中国外交部发言人表示希望越美关系有利于地区和平稳定。 (23.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"固然，与中国的对抗是一个很重要的因素：奥巴马的这一决定，正是河内政府长期以来所争取的。但是，将来美国对越南人权的批评，就更不会有人听了。对于那些被迫害的人权人士而言，这是一个苦涩的消息。此外，当年对越南进行地毯式轰炸、使用落叶剂的，正是美国；而讽刺的是，其罪行已上史书的美国，现在却要在越南以人权捍卫者的形象示人。"</p>
+<p>
+"越南的党政干部们很早以前就已经明白，华盛顿的人权事业不过是一种策略而已。也正因此，越南方面在人权议题上鲜有让步。只有一次例外：在跨太平洋战略经济伙伴关系协议(TPP)谈判中，河内许诺允许创立独立工会组织。但这是否也只是一种策略，我们还不得而知：不论是希拉里还是特朗普，他们在选战中的立场都是反TPP的。这一自贸协议没准永远不会生效。"</p>
+<p>
+"美国的越南政策，其最大的讽刺之处在于：尽管有着越南战争的前科，但是在所有东亚国家中，越南对美国的欢迎度是最高的。而对中国的仇恨度，同样也是在越南最高。"</p>
+<p>
+"作为多年来第一个没有越战参战经历的美国总统，奥巴马访问越南并拓展友好关系的举动是正确的。但是出售军火，实在不是一个合适的方法。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19282801/16952687" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16952687_401,00.jpg" alt="Tsingtao Bier in China" title="中国的啤酒史，显然比“青岛啤酒”要久远得多"></a>
+<p>中国的啤酒史，显然比“青岛啤酒”要久远得多</p>
+</div> <p>
+<b>德国《世界报》</b>则注意到了一则和中国有关的考古新闻：科学家发现，早在5000年前，中国地区的先民就已经开始酿造啤酒了，不过，酿酒所需的大麦，却是从欧洲引入的。</p>
+<p>
+这则消息是由一支斯坦福大学的中美研究团队刊登在美国国家科学院院刊PNAS上的。《世界报》指出，在这则消息公布之前，有关中国酿造啤酒的最早书面记载来自于殷商时期，距今大约3000年。而这次的新发现，则是东亚地区酿造啤酒的最久远直接证据。</p>
+<p>
+"研究团队在陕西省米家崖的新石器时期遗址中，发现了一个炉灶以及广口瓶、漏斗、窄口尖底瓶。这三种容器的制作年代经鉴定为公元前3400年至公元前2900年，据推测，分别用于酿制、过滤、存放啤酒。容器内的残留物也支持这一推测。"</p>
+<p>
+"论文作者认为，所有证据都表明，仰韶文化的先民早在5000年前就使用特殊的工具，将不同淀粉含量的作物酿造成啤酒。研究人员还指出，遗址中发现了大麦残留物，而大麦最初是在欧洲种植的；显然，大麦当时已经由欧洲传入了中国。研究人员推测，米家崖的先民有可能通过交换，获得了少量的大麦种子，也有可能是和其他谷物混合种植。这一考古团队猜测，(在中国的)大麦起初只是用于酿酒，而这种啤酒很可能是当时的上层社会人士用于宗教活动的饮品。"</p>
+<p>
+<em>摘编自其他媒体的内容，不代表德国之声的立场或观点。</em></p>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IuFD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“最才的女”杨绛去世 媒体网民齐缅先生</a>
 </h2>
 <p>
@@ -91,7 +161,7 @@
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iu9b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时局艰困    本届G7峰会参与国多呈苦相</a>
 </h2>
@@ -612,7 +682,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1ItpX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安：没有免签待遇 免谈难民问题</a>
 </h2>
@@ -953,63 +1023,6 @@ rechts
 范德贝伦进入政界相对较晚。很长一段时间内，这位因斯布鲁克大学和维也纳大学的国民经济学教授同情社民党。1984年，政府计划在多瑙河上建发电站，成为他加入绿党的诱因。绿党反对该项目。10年后，他以绿党人士身份进入奥地利议会。注重平衡的范德贝伦为处于分裂状态的绿党重新整合作出了主要贡献。</p>
 <p>
 现在，要看他是否能在成功整合了政党后也能重新整合国家。范德贝伦以50.3%的得票率险胜。这意味着，他尚需说服众多奥地利人认可他以及他的政治决策。范德贝伦必须帮助国家重新找到政治的中间地带。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ItQI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国将在苏丹兴建核电站</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国官方媒体新华社报道，中国和苏丹周一（5月23日）已签署框架协议，中方将在苏丹建造该国第一座核能站。</p>
-<p>
-澎湃新闻网报道称，中苏政府间能源合作委员会周一在喀土穆召开了首次会议，共商两国能源合作发展。报道还写道，早在2013年，中核集团就与苏丹水电部签署了关于核电项目合作的相关谅解备忘录，对核电技术方案、厂址准备、项目融资等相关议题进行讨论。</p>
-<p>
-虽然上述媒体均未报道中国将在苏丹兴建的核反应堆型号及资金规模等细节，但澎湃新闻网引述中国核电工程有限公司总经理刘巍此前表示，苏丹等国家对中国自主三代核电技术"华龙一号"兴趣浓厚。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%A0%B8%E8%83%BD%E8%B5%B0%E5%87%BA%E5%8E%BB%E5%AE%98%E5%AA%92%E7%A7%B0%E8%B5%9E%E6%A0%B8%E5%AE%89%E5%85%A8/a-19161091" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国核能“走出去”　官媒称赞核安全</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国在建核电站规模为世界第一。官媒称，中国在核安全领域有出色的成绩单：“一克不少、一件不丢”。但专家也指出，中国在海外监管的核项目更容易成为恐怖主义的目标。 (03.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E8%AE%A1%E5%88%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E5%BB%BA%E9%80%A0%E6%A0%B8%E7%94%B5%E7%AB%99/a-18989661" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗计划与中国合作建造核电站</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从国际原子能机构宣布伊朗全面履行核协议后，作为回报，美欧决定取消对伊朗的相关经济制裁。伊朗表示将开展国际间的合作，尤其是与中国合作发展核电站。
-(19.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B0%94%E5%80%99%E9%97%AE%E9%A2%98%E5%AE%98%E5%91%98%E7%A7%B0%E5%BF%85%E9%A1%BB%E5%8F%91%E5%B1%95%E6%A0%B8%E7%94%B5/a-18937106" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国气候问题官员称必须发展核电</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据报道，截至目前，中国2015年已有8台核电机组获得国务院核准。中国气候变化事务特别代表解振华在12月23日举行的国务院新闻会上表示，中国必须发展核电，而核电的发展首先要确保安全。 (23.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-路透社报道称，中国正积极在其他国家推销国产的"华龙一号"核反应堆，迄今也与多国签署建设核能站的合同，其中包括罗马尼亚、沙特阿拉伯、阿根廷和肯尼亚。中国核工业集团（CNNC）董事长孙勤今年3月在接受新华社采访时便曾表示，践行核电"走出去"战略，中国力争在2030年前在"一带一路"沿线国家建造约30台海外机组。当时的报道便指出，"华龙一号是中国核电'走出去'的主要推广项目"。</p>
-<p>
-此外，中国广核集团有限公司正参与投资英国欣克利角C核电站的投资项目，未来还拟在英国布拉德韦尔B项目中采用中国国产的"华龙一号"。</p>
-<p>
-然而，安全专家对于中国快速扩展核能工业表示不安。英国皇家国际事务研究所(Chatham House)研究员弗洛加特（Antony Froggatt）去年年底对德国《世界报》表示，在短时间内兴建过多核电站相当危险，"尤其是当领导层定下这种由上而下的目标时。" 德国墨卡托中国研究中心（Merics）的龙信鑫（Jost Wübbeke）也对该报称："当'求多求快'成为实践方针时，发生疏漏的可能性也随之加大。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 </p>
 <p>
