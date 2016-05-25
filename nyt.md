@@ -38,7 +38,7 @@
 </h2>
 <p>中国北方城市到处可见的煎饼漂洋过海，风靡美国。在纽约，两个华裔创业者推出的“飞天猪”大煎饼生意火爆。他们甚至计划回到中国，在北京卖符合纽约卫生标准的煎饼。                Chang W. Lee/The New York Times                曼哈顿的“飞天猪煎饼”餐车曾是辆做法国薄饼的餐车。                                    Chang W. Lee/The New York Times                    在纽约，一个煎饼从最初的状态（左上）到成品（右下）。                      ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>初选乱局及特朗普的稳获提名资格的现实，让共和党领导层开始讨论修改初选规则和程序。艾奥瓦和新罕布什尔等州的传统看门人地位可能被削弱；选举可能不对独立选民开放。                Hilary Swift for The New York Times                今年在新罕布什尔州曼彻斯特进行的投票。共和党领导层正在讨论如何让更多的选民更早发挥有意义的作用，他们的提议可能会在新罕布什尔州、艾奥瓦州和南卡罗来纳州遭到抵制。                华盛顿——共和党领导层已经开始进行内部讨论，希望对该党选择总统候选人的方式做出根本性的修改，因为他们认识到，今年的初选...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25wit-japan-kitkat/" target="nyt-mirror">近300种口味的奇巧，你吃过多少？</a>
+</h2>
+<p>奇巧在日本很受欢迎，除了最普通的巧克力口味，还有近300种其他口味，包括芥末、清酒、盐水毛豆等。去年12月，商店里还出现了表面包裹着黑巧克力和金箔的特别版。                Illustration by Craig Allen; Photos by Nestlé Japan                                                    Nestlé Japan                    奇巧的“至尊黄金”版仅在去年12月供应过数周，它的表层裹着金箔。                    要想知道奇巧巧克力威化饼干(Kit K...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">特朗普事业中离不了的女人</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160524/cc24re-education1/" target="nyt-mirror">文革“再教育”札记（上）：风雪荒草圩</a>
 </h2>
 <p>作者追忆下乡苦难与理想的幻灭。“毛泽东一招手，我们就都成了他的红小兵，一批批地在天安门广场接受他的接见；现在他用不着你了，一挥手，我们又成了‘再教育’的对象。”                VCG via Getty Images                1975年，“五七干校”的学生在吉林农村。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                    1968年7月28日凌晨，毛泽东在京西宾馆召见聂元梓、蒯大...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160524/c24chinahong/" target="nyt-mirror">政治信息触怒官方，香港“一国两制”倒计时被撤</a>
-</h2>
-<p>香港最高楼环球贸易广场上的“一国两制”到期倒计时动画引发巨大争议。周日，香港官方和策展人发表声明，称两位艺术家擅自更改作品内容，该动画已被撤下。                                香港最高楼环球贸易广场。                北京——艺术家揭示了在香港最高建筑的外表展示的一件巨大艺术品中镶嵌的隐晦政治信息仅仅几天之后，官员和展览策划者取消了这件作品。她们周日晚间在声明中说，艺术家们对主办方表现了“不尊重”，因为他们事先没有与主办方就作品的改变进行协商。这段九分钟的视频由艺术家黄宇轩(Sampson Wong)和林志辉(Jason Lam)共同制作，片名是《...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
