@@ -32,7 +32,7 @@
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
 </h2>
@@ -62,19 +62,19 @@
 </h2>
 <p>“有人背后开玩笑地说：‘你不祝他老人家万寿无疆，他老人家就不给你饭吃、不让你睡觉，’”作者写道。下放的同学们天天“忠于毛主席”的同时，也会偷偷地找机会排遣宣泄。                Agence France-Presse — Getty Images                1967年7月，北京附近的农村，农民在耕作前背诵毛泽东“小红书”上的语录。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                  ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个体化统治</a>
 </h2>
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个体化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个人化统治</a>
 </h2>
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古建交后，偷渡者为何越来越多</a>
 </h2>
