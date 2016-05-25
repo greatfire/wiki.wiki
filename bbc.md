@@ -111,7 +111,7 @@
 </h2>
 <p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_watch_tibet_class_struggle" target="bbc-mirror">透视中国：西藏“解放农奴”与阶级叙事</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国国台办发言人马晓光周三回应台湾总统蔡英文就职演说，认为蔡英文没有明确承认“九二共识”，又说两岸关系“是一道绕不开的‘必答题’，没有任何模糊空间。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_yangjiang_death" target="bbc-mirror">著名女作家文学翻译家杨绛于北京逝世</a>
 </h2>
