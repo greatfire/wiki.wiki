@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_taj_mahal_green" target="bbc-mirror">视频：泰姬陵为何变绿？</a>
+</h2>
+<p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
 </h2>
 <p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>在中国出席大数据产业峰会时，中国国务院总理李克强表示，中国注重保护知识产权，并且要给创新事物成长的机会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_xi_heixiazi" target="bbc-mirror">习近平成踏足中俄黑瞎子岛首位中国元首</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_china_italy_sports_rights" target="bbc-mirror">中资集团将收购意媒体权益集团多数股权</a>
 </h2>
 <p>中国光大控股和暴风科技拟收购意大利媒体权益集团MP & Silva 60%的股权。知情消息人士说，该交易对意大利公司的估值略高于10亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160524_taiwan_wuqiu_china_fishing" target="bbc-mirror">中国钓客闯金门外岛被台湾海巡收押送办</a>
-</h2>
-<p>7名中国籍人士乘坐摩托小艇到台湾控制之下的乌坵乡钓鱼，被台湾的海巡部门逮捕移送法办。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

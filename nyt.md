@@ -32,7 +32,7 @@
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nagasaki/" target="nyt-mirror">谈起核战争，谁还会记得长崎？</a>
+</h2>
+<p>广岛原子弹爆炸三天后，另一颗原子弹落在了长崎。然而，谈起核战争的恐怖，人们不会立刻想起它；奥巴马出访广岛，它也不在行程之中。长崎，似乎一直处在前者的阴影里。                Adam Dean for The New York Times                周一，76岁的1945年长崎原爆幸存者上代美也子在自己家中。“我觉得长崎已经被遗忘和抛弃了，”她说。                                    Adam Dean for The New York Times                    周日，一群学生在参观长崎原爆资料馆期间，...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nagasaki/" target="nyt-mirror">谈起核战争，谁还会记得为长崎？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古建交后，偷渡者为何越来越多</a>
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初，古巴难民团体的成员在迈阿密的国家圣母圣殿听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42岁的木匠约斯万...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160524/c24asia/" target="nyt-mirror">美国“转向亚洲”后，亚洲国家担忧什么？</a>
-</h2>
-<p>“转向亚洲”帮助美国在亚洲获得了更多利益，但随着奥巴马任期临近结束，亚洲国家的忧虑也在增加。他们不仅警惕中国的野心，也担忧华盛顿的不确定性。                Doug Mills/The New York Times                周一，奥巴马总统与越南国家主席陈大光在河内的新闻发布会上。                                    Doug Mills/The New York Times                    周一，奥巴马总统的豪华轿车抵达河内总统府，越南人在挥舞旗帜。                         ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
