@@ -39,7 +39,7 @@
 </h2>
 <p>受西方音乐影响，过去十年，北京的地下摇滚迅速成长蓬勃。然而近几个月却有数家颇有名气的摇滚表演场地面临关停。BBC驻北京记者麦笛文（Stephen McDonell）为您一探究竟。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_japan_us_abe_obama_meeting" target="bbc-mirror">前美军在冲绳涉杀害女子惹公愤　美日提前举行首脑会谈</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>目前被中国警方扣押的香港铜锣湾书店老板桂民海，其女儿出席美国国会听证会，提到父亲“被绑架”，呼吁国际社会协助释放他。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tuerkey_eu_visa" target="bbc-mirror">土耳其警告欧盟没有免签不会有移民协议</a>
 </h2>
