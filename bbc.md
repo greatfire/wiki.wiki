@@ -45,7 +45,7 @@
 </h2>
 <p>英国前首相布莱尔呼吁对伊拉克和叙利亚的“伊斯兰国”极端组织发动“适当的地面战争”。他说，单靠空袭不可能战胜“伊斯兰国”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_china_italy_sports_rights" target="bbc-mirror">中资集团将收购意媒体权益集团多数股权</a>
 </h2>
