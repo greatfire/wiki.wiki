@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_xi_heixiazi" target="bbc-mirror">习近平成踏足中俄黑瞎子岛首位中国元首</a>
+</h2>
+<p>中共中央总书记习近平在视察东北期间登上黑瞎子岛，是历来首位登上这曾有主权争议的中俄边境河岛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_us_china_wha" target="bbc-mirror">台美WHA双边会谈　与中国会谈或中断</a>
 </h2>
 <p>台湾代表团已与美国、日本等40多个国家及组织在第69届世界卫生大会（WHA）举行双边会谈，但与中国代表团的会谈时程尚未敲定，过去三年来举行的两岸WHA会谈或可能中断。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>孟山都拒绝了拜尔化工的购并提议，这项购并案如果通过，购并后的公司将是世界最大的农化产品供应商。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_us_hong_kong_booksellor" target="bbc-mirror">桂民海女儿现身美听证会　称父亲被非法绑架</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160524_coc_china_teacher_li-yuanfang" target="bbc-mirror">大家谈中国：“跪教8年”墙里开花墙外香谁该反思？</a>
 </h2>
 <p>若不是央级媒体连续报道李元芳“跪教8年”事迹，在她身边的笔者还会蒙在“鼓”里。这个“鼓”导致李元芳的事迹“窖藏8年”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160524_tour_de_france_security" target="bbc-mirror">法国将派特种部队保卫环法自行车赛</a>
-</h2>
-<p>法国将派出包括特种部队在内的23000名警力保护本年度环法自行车赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

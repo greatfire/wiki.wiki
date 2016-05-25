@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160525/tc25luxe-nyc/" target="nyt-mirror">LUXE旅游指南： 纽约之夏</a>
+</h2>
+<p>经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南带你玩遍六月的纽约。                Todd Heisler/The New York Times                                经历了纽约漫长的冬日严寒，爱玩的纽约客们终于可以在夏日走出家门，在城中数不尽的绿地和露天阳台享受温暖阳光。下面就让LUXE城市指南帮你将纽约六月的必去之处一网打尽。中央公园如果少了这片总面积达843英亩城中绿地，纽约就算不上纽约了。夏日时光，和朋友们去Sheep Meadow野餐是很好的户外...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25wit-japan-kitkat/" target="nyt-mirror">近300种口味的奇巧，你吃过多少？</a>
 </h2>
 <p>奇巧在日本很受欢迎，除了最普通的巧克力口味，还有近300种其他口味，包括芥末、清酒、盐水毛豆等。去年12月，商店里还出现了表面包裹着黑巧克力和金箔的特别版。                Illustration by Craig Allen; Photos by Nestlé Japan                                                    Nestlé Japan                    奇巧的“至尊黄金”版仅在去年12月供应过数周，它的表层裹着金箔。                    要想知道奇巧巧克力威化饼干(Kit K...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160524/c24taiwan/" target="nyt-mirror">台湾撤销对“太阳花运动”抗议者起诉</a>
 </h2>
 <p>行政院院长林全称太阳花是政治事件，并非单纯法律事件，为减少冲突尽量从宽处理。新总统蔡英文就任后不久即宣布了这一决定，她所在的民进党曾表示支持反服贸。                Lam Yik Fei/Getty Images                2014年，台北。防暴警察与抗议者在台湾行政院大楼外发生冲突。                台湾新政府已经撤销了对126人的起诉，这些人在两年前的一次反对与中国大陆签署贸易协定的抗议活动中，占领过一座主要的政府大楼。这一决定是台湾总统蔡英文宣誓就职后不久，行政院院长林全在上周五做出、并于周一宣布的。起诉抗议者的罪名与他们在2014年3月...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160524/cc24re-education1/" target="nyt-mirror">文革“再教育”札记（上）：风雪荒草圩</a>
-</h2>
-<p>作者追忆下乡苦难与理想的幻灭。“毛泽东一招手，我们就都成了他的红小兵，一批批地在天安门广场接受他的接见；现在他用不着你了，一挥手，我们又成了‘再教育’的对象。”                VCG via Getty Images                1975年，“五七干校”的学生在吉林农村。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                    1968年7月28日凌晨，毛泽东在京西宾馆召见聂元梓、蒯大...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
