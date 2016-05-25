@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nagasaki/" target="nyt-mirror">谈起核战争，谁还会记得为长崎？</a>
+</h2>
+<p>广岛原子弹爆炸三天后，另一颗原子弹落在了长崎。然而，谈起核战争的恐怖，人们不会立刻想起它；奥巴马出访广岛，它也不在行程之中。长崎，似乎一直处在前者的阴影里。                Adam Dean for The New York Times                周一，76岁的1945年长崎原爆幸存者上代美也子在自己家中。“我觉得长崎已经被遗忘和抛弃了，”她说。                                    Adam Dean for The New York Times                    周日，一群学生在参观长崎原爆资料馆期间，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160525/c25mcauliffe/" target="nyt-mirror">弗吉尼亚州州长与中国商人密切往来遭调查</a>
 </h2>
 <p>美联邦执法官员证实，正在询查丹东港集团董事长王文良在新泽西的建筑公司，及他与弗吉尼亚州州长麦考利夫之间的资金往来。麦考利是希拉里的顶级筹款人。                Win McNamee/Getty Images                周二在弗吉尼亚州亚历山德里亚，州长特里·麦考利夫称这起询查行动的报道让他震惊。                                    Imaginechina, via Associated Press                    中国商人王文良，他和公司和特里·麦考利夫有关系。                    ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160524/c24asia/" target="nyt-mirror">美国“转向亚洲”后，亚洲国家担忧什么？</a>
 </h2>
 <p>“转向亚洲”帮助美国在亚洲获得了更多利益，但随着奥巴马任期临近结束，亚洲国家的忧虑也在增加。他们不仅警惕中国的野心，也担忧华盛顿的不确定性。                Doug Mills/The New York Times                周一，奥巴马总统与越南国家主席陈大光在河内的新闻发布会上。                                    Doug Mills/The New York Times                    周一，奥巴马总统的豪华轿车抵达河内总统府，越南人在挥舞旗帜。                         ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24hiroshima/" target="nyt-mirror">广岛核爆经典照片并非真的蘑菇云</a>
-</h2>
-<p>奥巴马即将访问广岛，核爆纪念馆内的一张经典照片引发关注。照片上的醒目景象通常被认为是蘑菇云，实际上却是大火产生的浓烟。但由于效果震撼，这张照片一再被误认。                U.S. Army                1945年8月6日广岛原子弹爆炸后。                                    George R. Caron, via Associated Press                    B-29轰炸机艾诺拉·盖伊号在广岛投下原子弹后，鲍勃·卡隆在机上拍摄的照片。                                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
