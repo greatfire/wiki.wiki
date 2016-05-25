@@ -45,7 +45,7 @@
 </h2>
 <p>七国集团（G7）高峰会议举行前，日本首相安倍晋三将于周三晚上与美国总统奥巴马进行会面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_huawei_samsung_patent_suits" target="bbc-mirror">华为就智能手机技术专利权起诉三星</a>
 </h2>
