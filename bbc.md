@@ -75,13 +75,13 @@
 </h2>
 <p>英国牛津大学出版社在BBC组织的一项作文竞赛活动中分析了12万篇儿童撰写的500字参赛短文，宣布“难民”（refugee）一词为今年的“年度儿童词汇”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_windbreaker_xijinping_fashion" target="bbc-mirror">官场服装文化：中山装、西装和“习夹克”</a>
 </h2>
 <p>近年来深色夹克成了中国高层领导最常穿的服装，有评论将这种服装称为“习（近平）夹克”。中国官方服装风格与时俱进，折射出社会变化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_cancer_financial_crisis" target="bbc-mirror">研究：金融危机导致全球癌症死亡率增加</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>最近一对男女在云南大理拍摄大尺度不雅照遭公安部门拘留，这引发网友对于是色情还是艺术，以及是不文明还是犯法的讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160526_coc_china_local_libraries" target="bbc-mirror">大家谈中国：社区图书室冷清 原因不在阅读热情</a>
 </h2>
