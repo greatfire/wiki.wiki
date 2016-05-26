@@ -27,7 +27,7 @@
 </h2>
 <p>中国电商巨头阿里巴巴向BBC中文网证实正在接受美国证券交易委员会（SEC）调查，其股价在收盘时跌幅近7%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_singapore_blogger_new_charges" target="bbc-mirror">新加坡批李光耀少年余澎杉再被起诉</a>
 </h2>
