@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活了69年去世</a>
+</h2>
+<p>日本东京武藏野市动物园所饲养的母象“花子”以69岁高寿去世。由于花子陪伴数代日本人成长，死讯传出后，日本网民纷纷在社交网站悼念。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_south_sea_china_deal" target="bbc-mirror">菲律宾总统阿基诺称中国违反“南海协议”</a>
 </h2>
 <p>菲律宾总统阿基诺指责中国占领南海的黄岩岛，是违反了由美国居中协调的“协议”。</p>
@@ -46,6 +52,12 @@
 <p>当选菲律宾第16任总统的杜特尔特对南海争端似乎有着不同于阿基诺三世的看法。在竞选过程中，他不仅对中菲双边谈判持开放态度，还公开表示希望中国能参与菲律宾的基础设施建设。</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国去年净移民逾33万 仅次于最高记录</a>
+</h2>
+<p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国净移民逾33万 仅次于最高记录</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>虽然中国承诺减少钢铁生产，但是今年已经重开40多家炼钢厂。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_solar_impulse_pennsylvania" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达美国宾州</a>
-</h2>
-<p>太阳能飞机“阳光动力二号”（Solar Impulse 2）经过近17个小时的飞行，航程1044公里，完成了环球航行的13段航程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_china_g7_summit" target="bbc-mirror">中国外长王毅: 希望G7成员管好自己的事情</a>
-</h2>
-<p>七国集团（G7）在日本召开峰会之际，中国外交部长王毅呼吁他们“管好自己的事情”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
