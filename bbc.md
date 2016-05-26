@@ -69,13 +69,13 @@
 </h2>
 <p>根据医学期刊《柳叶刀》刊登的研究报告，失业率每增长1个百分点，以及国民保健开支每减少一个百分点癌症死亡病例就有上升。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_cancer_financial_crisis" target="bbc-mirror">研究：金融危机导致全球癌症死亡率大增</a>
 </h2>
 <p>根据医学期刊《柳叶刀》刊登的研究报告，失业率每增长1个百分点，以及国民保健开支每减少一个百分点癌症死亡病例就有上升。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_ana_tsai_ingwen_beijing_reaction" target="bbc-mirror">观察：大陆“文攻武吓” 蔡英文如何动作？</a>
 </h2>
