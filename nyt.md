@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26asianactors/" target="nyt-mirror">亚裔演员对好莱坞“洗白”文化发出挑战</a>
+</h2>
+<p>当发现好莱坞爱让白人饰演亚裔角色，且20年都没出现过由多名亚裔主演的电视剧，一群亚裔美国演员开始站出来，呼吁外界关注这个群体，并批评好莱坞的“洗白”文化。                Todd Heisler/The New York Times                左起：金大贤、阿兹·安萨里、吴恬敏和黄荣亮。                                    Todd Heisler/The New York Times                    左起：金大贤、吴恬敏和黄荣亮。                                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26koreans/" target="nyt-mirror">被遗忘的原子弹核爆弃儿：韩国幸存者</a>
 </h2>
 <p>日本原子弹爆炸令22万人丧生。71年后的今天，一部分幸存者被遗忘在角落。他们当年被迫从韩国来到核爆地点做劳工；如今，他们在政治上孤立无援，生活中又面临歧视。                Jean Chung for The New York Times                88岁的金日兆（音）在她位于韩国陕川郡的房间内。幸存者返回韩国后，处处不受欢迎，人们这么做，有一部分原因是为了与官方意见保持一致，即为了解放朝鲜半岛，对日本进行核打击是必要的。                                    Jean Chung for The New York Times...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160525/c25brooks/" target="nyt-mirror">为什么希拉里·克林顿不受欢迎</a>
 </h2>
 <p>民调显示希拉里和特朗普几乎一样不受待见。在公众面前，她倡导权益，不知疲倦地达成使命，很少展示生活的一面。对选民来说，过于遥远。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    我能理解为什么唐纳德·特朗普(Donald Trump)如此不受欢迎。因为他令人不快，喜欢侮辱人，且有攻击性，这种因果关系比较老套。但希拉里·克林顿(Hillary Clinton)为何也如此不得人心？目前，她基本上和特朗普一样不受待见。在最近三次大的全国性民意调查中，她的反对率和...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个体化统治</a>
-</h2>
-<p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个体化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
