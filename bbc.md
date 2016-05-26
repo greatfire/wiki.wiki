@@ -21,7 +21,7 @@
 </h2>
 <p>中国国防部新闻发言人针对美国全面解除对越南武器禁运一事表示，美方应当摒弃冷战思维，停止不合时宜的做法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_rodrigo_duterte" target="bbc-mirror">观点：菲律宾新总统 中菲关系的转机？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在当地的记者说，法国将在两星期后主办欧洲杯足球赛，法国政府目前受到压力，需要作出让步。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_indonesia_child_law" target="bbc-mirror">印尼批准对强奸儿童的犯人执行死刑法令</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>由于缺乏人类角膜，中国政府去年批准试验使用猪角膜代替。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_star_depp_divorce" target="bbc-mirror">婚后15个月 影星德普之妻提出离婚</a>
 </h2>
