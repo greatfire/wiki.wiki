@@ -117,7 +117,7 @@
 </h2>
 <p>阅读从来都是生活的一部分，图书馆延伸到社区中，是一件好事，但却没能发挥出好效果，社区图书室遇冷的新闻频频出现，令人十分惋惜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_china_steel" target="bbc-mirror">产能过剩？中国重开钢铁生产</a>
 </h2>
