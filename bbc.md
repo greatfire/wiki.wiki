@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160526_coc_china_local_libraries" target="bbc-mirror">大家谈中国：社区图书室冷清 原因不在阅读热情</a>
+</h2>
+<p>阅读从来都是生活的一部分，图书馆延伸到社区中，是一件好事，但却没能发挥出好效果，社区图书室遇冷的新闻频频出现，令人十分惋惜。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_china_steel" target="bbc-mirror">产能过剩？中国重开钢铁生产</a>
 </h2>
 <p>虽然中国承诺减少钢铁生产，但是今年已经重开40多家炼钢厂。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>由于缺乏人类角膜，中国政府去年批准试验使用猪角膜代替。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_star_depp_divorce" target="bbc-mirror">婚后15个月 影星德普之妻提出离婚</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港“占中”被殴示威者曾健超袭警及拒捕罪名成立</a>
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_hiroshima_apology" target="bbc-mirror">奥巴马访日：广岛人民真的想要得到道歉吗？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>法国劳工总联盟工会表示，法国19个核电站中，有16个核电站员工已投票决定参与为期一天的罢工。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_us_nuclear_force_floppy_disk" target="bbc-mirror">美国核武部队“仍在使用上世纪的软盘”</a>
-</h2>
-<p>美国政府报告说，美国核武器部队仍在使用上世纪70年代常见的计算机系统和8英寸软盘。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
