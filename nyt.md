@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26koreans/" target="nyt-mirror">被遗忘的原子弹核爆弃儿：韩国幸存者</a>
+</h2>
+<p>日本原子弹爆炸令22万人丧生。71年后的今天，一部分幸存者被遗忘在角落。他们当年被迫从韩国来到核爆地点做劳工；如今，他们在政治上孤立无援，生活中又面临歧视。                Jean Chung for The New York Times                88岁的金日兆（音）在她位于韩国陕川郡的房间内。幸存者返回韩国后，处处不受欢迎，人们这么做，有一部分原因是为了与官方意见保持一致，即为了解放朝鲜半岛，对日本进行核打击是必要的。                                    Jean Chung for The New York Times...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26taiwan/" target="nyt-mirror">新华社刊文分析蔡英文单身致风格极端化</a>
 </h2>
 <p>中国人民解放军的一位高级学者在新华社旗下的《国际先驱导报》发文，分析蔡英文单身使其在政治上的行事风格与行事策略，偏向情感化、极端化发展。文章引发两岸网民的谴责。                Tyrone Siu/Reuters                周三，台湾总统蔡英文在民进党的会议上讲话。                北京——中国一名军事官员写文章暗示，台湾的新总统“极端化”、“情感化”，是因为她单身。该文在周三引起强烈反响，给执政的共产党在海峡对岸赢得盟友的努力带来损害。这篇文章是人民解放军的一名高级学者写的，文章描述台湾第一位女性领导人蔡英文，作为“单身女政客”，风格往往偏向...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个体化统治</a>
 </h2>
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个体化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个人化统治</a>
-</h2>
-<p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
