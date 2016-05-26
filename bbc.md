@@ -57,7 +57,7 @@
 </h2>
 <p>台企富士康在中国昆山的工厂引入机器人作业，成功替代了约6万名员工，成功减少人力成本，但也引发舆论对工人失业潮的担忧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_pollution_stillbirth" target="bbc-mirror">研究:空气污染可能增加死产风险</a>
 </h2>
