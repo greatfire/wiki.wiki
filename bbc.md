@@ -33,13 +33,13 @@
 </h2>
 <p>太阳能飞机“阳光动力二号”（Solar Impulse 2）经过近17个小时的飞行，航程1044公里，完成了环球航行的13段航程。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_china_g7_summit" target="bbc-mirror">中国外长王毅: 希望G7成员管好自己的事情</a>
 </h2>
 <p>七国集团（G7）在日本召开峰会之际，中国外交部长王毅呼吁他们“管好自己的事情”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_oil_price_50_dollars" target="bbc-mirror">国际原油价格今年首次升过50美元</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>随着中国智能手机生产商小米以远低于同类产品的价格发布它的第一款无人机，在这一领域的市场领先者大疆（DJI）或面临价格的竞争。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_french_labour_dispute_nuclear_plant_workers_strike" target="bbc-mirror">法国劳工纠纷：核电站员工将参与罢工</a>
 </h2>
