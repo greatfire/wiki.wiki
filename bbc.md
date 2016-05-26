@@ -69,7 +69,7 @@
 </h2>
 <p>随着中国智能手机生产商小米以远低于同类产品的价格发布它的第一款无人机，在这一领域的市场领先者大疆（DJI）或面临价格的竞争。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_french_labour_dispute_nuclear_plant_workers_strike" target="bbc-mirror">法国劳工纠纷：核电站员工将参与罢工</a>
 </h2>
