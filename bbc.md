@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_china_us_steel" target="bbc-mirror">美国再祭出钢材“双反”重关税　中国斥搞贸易保护</a>
+</h2>
+<p>美国商务部对原产于中国的耐腐蚀板的反倾销反补贴调查终裁征收最高450%关税。中国表示强烈不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港占中被殴示威者曾健超　袭警、拒捕罪名成立</a>
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_brexit_ifs_report" target="bbc-mirror">英国智库：脱欧或导致财政紧缩延长两年</a>
 </h2>
 <p>英国财政研究所（IFS）加入脱欧与否的辩论，称英国退出欧盟意味着财政紧缩政策将可能延长两年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_hefang_mao_controversy" target="bbc-mirror">中国著名学者何方因批毛被指“仇视毛泽东”</a>
-</h2>
-<p>何方表示，他所发表的文章纯属学术讨论，且他对文革和中国社会主义路线的观点都符合中共的官方立场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
