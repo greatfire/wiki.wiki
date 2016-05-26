@@ -87,7 +87,7 @@
 </h2>
 <p>英国《卫报》周四（5月26日）报道称，中国将首次派遣核潜艇进入太平洋，理由是美国新的武器系统威胁中国现有的震慑力，因此别无选择。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160526_fooc_bangladesh_gay_killing" target="bbc-mirror">记者来鸿：谋杀潮震惊孟加拉 谁是凶手？</a>
 </h2>
