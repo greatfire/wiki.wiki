@@ -57,7 +57,7 @@
 </h2>
 <p>虽然中国承诺减少钢铁生产，但是今年已经重开40多家炼钢厂。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_solar_impulse_pennsylvania" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达美国宾州</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>去年二月嫁给好莱坞影星约翰尼•德普的艾梅柏•希尔德在加州向法庭申请离婚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160526_press_review_china_nuclear_submarines" target="bbc-mirror">英媒：与美关系紧张中国将派遣核潜艇到太平洋</a>
 </h2>
