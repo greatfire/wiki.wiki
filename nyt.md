@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160527/c27chinaethnic/" target="nyt-mirror">访谈：新疆西藏动荡与民族抗议的根源</a>
+</h2>
+<p>两位西方学者探讨了中国西部陷入社会动荡的现实及“民族抗议”的根源，包括经济利益受损、不平等加剧、缺乏文化认同等。他们认为中国当局将继续高压政策。                Diego Azubel/European Pressphoto Agency                2009年7月，中国士兵在新疆乌鲁木齐街头巡逻。此前，这里发生的一场骚乱使至少197人死亡。                                                                                                Martyn Pearce/A...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26chinabeer/" target="nyt-mirror">考古发现显示中国五千年前已开始酿造啤酒</a>
 </h2>
 <p>中美研究人员在陕西发现了一批陶器，并证明了它们被用于酿造啤酒，酿造残留物包括丝瓜根、薏米等。考古人员还表示，啤酒可能是中国古代仪式盛宴的重要组成部分。                Sim Chi Yin for The New York Times                学者表示，啤酒可能是中国古代仪式盛宴的重要组成部分。                 香港——在中国，精酿啤酒正在成为一种风尚，小型精酿作坊在全国各地纷纷冒出，酿造从枸杞到绿茶等各种口味的啤酒。但是就像中国的很多东西一样，新的风尚其实古已有之。大约5000年前，中国人就已经在酿造啤酒了。中国和美国的研究人员对陕西省发...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
 </h2>
 <p>“有人背后开玩笑地说：‘你不祝他老人家万寿无疆，他老人家就不给你饭吃、不让你睡觉，’”作者写道。下放的同学们天天“忠于毛主席”的同时，也会偷偷地找机会排遣宣泄。                Agence France-Presse — Getty Images                1967年7月，北京附近的农村，农民在耕作前背诵毛泽东“小红书”上的语录。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160525/c25brooks/" target="nyt-mirror">为什么希拉里·克林顿不受欢迎</a>
-</h2>
-<p>民调显示希拉里和特朗普几乎一样不受待见。在公众面前，她倡导权益，不知疲倦地达成使命，很少展示生活的一面。对选民来说，过于遥远。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    我能理解为什么唐纳德·特朗普(Donald Trump)如此不受欢迎。因为他令人不快，喜欢侮辱人，且有攻击性，这种因果关系比较老套。但希拉里·克林顿(Hillary Clinton)为何也如此不得人心？目前，她基本上和特朗普一样不受待见。在最近三次大的全国性民意调查中，她的反对率和...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
