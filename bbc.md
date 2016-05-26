@@ -39,7 +39,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普在新墨西哥州的竞选集会发生暴力冲突。抗议者焚烧竞选宣传品并与警察冲突。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_china_steel_g7_controversy" target="bbc-mirror">G7日本峰会在即 中国钢铁又成争议热点</a>
 </h2>
