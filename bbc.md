@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_hiroshima_apology" target="bbc-mirror">奥巴马访日：广岛人民真的想要得到道歉吗？</a>
+</h2>
+<p>本周访问广岛的美国总统奥巴马已明确表示不会就二战原子弹轰炸而道歉，但是日本人民真的对此有要求吗？BBC驻日本记者大井真理子从广岛报道。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7峰会于日本伊势志摩正式开始</a>
 </h2>
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国电商巨头阿里巴巴向BBC中文网证实正在接受美国证券交易委员会（SEC）调查，其股价在收盘时跌幅近7%。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_singapore_blogger_new_charges" target="bbc-mirror">新加坡批李光耀少年余澎杉再被起诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_interview_gary_king_50_cents_army" target="bbc-mirror">对话哈佛教授：五毛党发帖意在“转移焦点”</a>
 </h2>
 <p>研究网络上发帖宣传中共的“五毛党”的哈佛大学教授称，发帖目的在于转移公众注意力，而非讨论争议话题或是嘲讽其他国家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_brexit_ifs_report" target="bbc-mirror">英国智库：脱欧或导致财政紧缩延长两年</a>
-</h2>
-<p>英国财政研究所（IFS）加入脱欧与否的辩论，称英国退出欧盟意味着财政紧缩政策将可能延长两年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
