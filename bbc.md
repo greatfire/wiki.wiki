@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港占中被殴示威者曾健超　袭警、拒捕罪名成立</a>
+</h2>
+<p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7峰会于日本伊势志摩正式开始</a>
+</h2>
+<p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7日本伊势志摩峰会开幕　中国经济与南海成议题</a>
 </h2>
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
 <p>
@@ -45,7 +57,7 @@
 </h2>
 <p>法国劳工总联盟工会表示，法国19个核电站中，有16个核电站员工已投票决定参与为期一天的罢工。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_us_nuclear_force_floppy_disk" target="bbc-mirror">美国核武部队“仍在使用上世纪的软盘”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_americans_living_with_parents" target="bbc-mirror">美国青年：与父母“蜗居”的一代</a>
 </h2>
 <p>最新调查显示，与父母住在一起，是美国青年人最主要的选择。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_greece_finance_deal" target="bbc-mirror">希腊政府与欧元区财长达成新的救助协议</a>
-</h2>
-<p>新协议将保证希腊能够获得国际债权人所提供的103欧元的救援资金，希腊需要这笔资金来履行在7月份到期的还款协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_taj_mahal_green" target="bbc-mirror">视频：泰姬陵为何变绿？</a>
-</h2>
-<p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
