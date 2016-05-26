@@ -33,7 +33,7 @@
 </h2>
 <p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_children_word_refugee" target="bbc-mirror">作文竞赛：“难民”成为年度儿童热门词汇</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>虽然中国承诺减少钢铁生产，但是今年已经重开40多家炼钢厂。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_solar_impulse_pennsylvania" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达美国宾州</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>去年二月嫁给好莱坞影星约翰尼•德普的艾梅柏•希尔德在加州向法庭申请离婚。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
