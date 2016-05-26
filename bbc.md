@@ -45,7 +45,7 @@
 </h2>
 <p>阅读从来都是生活的一部分，图书馆延伸到社区中，是一件好事，但却没能发挥出好效果，社区图书室遇冷的新闻频频出现，令人十分惋惜。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_china_steel" target="bbc-mirror">产能过剩？中国重开钢铁生产</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>澳大利亚交通部长表示，搜寻失踪客机MH370的团队对来自毛里求斯和莫桑比克的三块新碎片“感到兴趣”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_china_us_steel" target="bbc-mirror">美国再祭出钢材“双反”重关税　中国斥搞贸易保护</a>
 </h2>
