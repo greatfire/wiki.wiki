@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_french_labour_dispute_nuclear_plant_workers_strike" target="bbc-mirror">法国劳工纠纷：核电站员工将参与罢工</a>
+</h2>
+<p>法国劳工总联盟工会表示，法国19个核电站中，有16个核电站员工已投票决定参与为期一天的罢工。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_us_nuclear_force_floppy_disk" target="bbc-mirror">美国核武部队“仍在使用上世纪的软盘”</a>
 </h2>
 <p>美国政府报告说，美国核武器部队仍在使用上世纪70年代常见的计算机系统和8英寸软盘。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
 </h2>
 <p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_watch_tibet_class_struggle" target="bbc-mirror">透视中国：西藏“解放农奴”与阶级叙事</a>
-</h2>
-<p>最近央视播出讲述“西藏百万农奴解放历史”的纪录片《废奴》，用阶级和革命叙事争取藏人和舆论，断绝了“一国两制”和“高度自治”解决西藏问题的可能。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
