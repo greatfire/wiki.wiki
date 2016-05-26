@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_solar_impulse_pennsylvania" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达美国宾州</a>
+</h2>
+<p>太阳能飞机“阳光动力二号”（Solar Impulse 2）经过近17个小时的飞行，航程1044公里，完成了环球航行的13段航程。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_oil_price_50_dollars" target="bbc-mirror">国际原油价格今年首次升过50美元</a>
+</h2>
+<p>伴随供应干扰和全球需求增加继续推动复苏，国际原油价格2016年首次超过50美元一桶。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_star_depp_divorce" target="bbc-mirror">婚后15个月 影星德普之妻提出离婚</a>
+</h2>
+<p>去年二月嫁给好莱坞影星约翰尼•德普的艾梅柏•希尔德在加州向法庭申请离婚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160526_press_review_china_nuclear_submarines" target="bbc-mirror">英媒：与美关系紧张中国将派遣核潜艇到太平洋</a>
+</h2>
+<p>英国《卫报》周四（5月26日）报道称，中国将首次派遣核潜艇进入太平洋，理由是美国新的武器系统威胁中国现有的震慑力，因此别无选择。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160526_fooc_bangladesh_gay_killing" target="bbc-mirror">记者来鸿：谋杀潮震惊孟加拉 谁是凶手？</a>
+</h2>
+<p>博客？和尚？同性恋？大学教授？谁是下一个谋杀目标？孟加拉这个传统上温和的穆斯林国家是否成了激进团伙志在必夺的阵地？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_china_us_steel" target="bbc-mirror">美国再祭出钢材“双反”重关税　中国斥搞贸易保护</a>
 </h2>
 <p>美国商务部对原产于中国的耐腐蚀板的反倾销反补贴调查终裁征收最高450%关税。中国表示强烈不满。</p>
@@ -81,7 +111,7 @@
 </h2>
 <p>法国劳工总联盟工会表示，法国19个核电站中，有16个核电站员工已投票决定参与为期一天的罢工。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_us_nuclear_force_floppy_disk" target="bbc-mirror">美国核武部队“仍在使用上世纪的软盘”</a>
 </h2>
@@ -104,36 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_pollution_stillbirth" target="bbc-mirror">研究:空气污染可能增加死产风险</a>
 </h2>
 <p>最新研究表明，产妇暴露于空气污染可能会增加死产的风险。研究人员呼吁当局更严格限制汽车尾气和工业废料排放，减少空气污染物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_us_election_trump_violence" target="bbc-mirror">特朗普在新墨西哥州竞选遭遇暴力抗议</a>
-</h2>
-<p>美国共和党总统参选人特朗普在新墨西哥州的竞选集会发生暴力冲突。抗议者焚烧竞选宣传品并与警察冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_china_steel_g7_controversy" target="bbc-mirror">G7日本峰会在即 中国钢铁又成争议热点</a>
-</h2>
-<p>今年以来，全球钢铁价格不断下跌。其中，欧洲和美国的钢铁厂商将不振的市场和下跌的收入归咎于廉价出口的中国钢铁生产商。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_malaysian_twin_foetus" target="bbc-mirror">马来西亚医生从15岁男孩体内取出寄生胎</a>
-</h2>
-<p>这种现象在医学上被称为“寄生胎”，也被称为“胎内胎”，据信这也是在马来西亚首次出现此类病例的报告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_cuba_privatebusiness" target="bbc-mirror">古巴批准中小企业私营合法化</a>
-</h2>
-<p>古巴政府宣布，该国正承认小型和中型的私营企业合法化经营。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_ai_weiwei_palestine_israel_refugees" target="bbc-mirror">艾未未拍难民纪录片　展览被以色列取消</a>
-</h2>
-<p>为拍摄记录片，艾未未5月8日到达以色列，在那里他访问了加沙和西岸，但他没有得到同以色列官员的会面的机会，另外特拉维夫博物馆取消了他的艺术展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
