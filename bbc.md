@@ -111,7 +111,7 @@
 </h2>
 <p>美国商务部对原产于中国的耐腐蚀板的反倾销反补贴调查终裁征收最高450%关税。中国表示强烈不满。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160526_twletter_tsai_new_tw-policy" target="bbc-mirror">台湾来鸿：马规蔡英文不随</a>
 </h2>
