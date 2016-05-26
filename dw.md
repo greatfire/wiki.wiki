@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iuev?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约一演唱会场传出枪响 一人中弹身亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）纽约市曼哈顿联合广场附近周三晚间10:15左右惊传枪响，一个饶舌演唱会现场发生枪击事件，造成一人身亡，三人受伤。案发时，来自亚特兰大的饶舌歌手T.I.原定在欧文广场（Irving Plaza）登台表演。警方目前已经封锁案发现场，但尚未逮捕任何嫌疑人，也不愿对可能的行凶动机进行评论。这并非饶舌歌手T.I.首次被卷入犯罪事件，过去他曾经因私藏枪支和持有毒品留下前科。</p>
+<p>
+目击者表示，枪击声是由舞台后方或VIP区传出。目前尚不清楚哪些人有权限出入该区域。</p>
+<p>
+多名目击者讲述现场混乱的景象。19岁的霍夫曼（Live Hoffman）当时正坐在舞台左方的贵宾区。她听到两组人在枪响前发生争执，一名与她聊天的女孩也是伤者之一。</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19284041/19284005" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19284005_404,00.jpg" alt="USA Schießerei in New York" title="纽约市一演唱会场发生枪击案"></a>
+<p>纽约市一演唱会场发生枪击案</p>
+</div>
+<p> 她惊魂未定地对美联社表示："坐在我身旁的女孩直接中弹，人们将她扶起抬了出去。有两三分钟的时间还持续听到枪响，我们紧抓着身边的人，确保没有人中弹。"</p>
+<p>
+现场民众拍下的视频显示，参加演唱会的观众慌乱地跑向两旁的出口，一群人则围在一名倒地的伤者身边检查其伤势。</p>
+<p>
+霍夫曼表示："我跑了出去，设法寻找我的朋友，想看看大家是否都安好。每个人都惊慌失措。"</p>
+<p>
+曼哈顿警探警司奥布里（William Aubry）表示，一名33岁的男子被击中腹部，送医后不治死亡。另一名34岁的男子则是胸部中枪，伤势严重。一名26岁女性及一名30岁男性则分别被击中腿部，无生命危险。</p>
+
+<p>
+另一名同样坐在贵宾区的目击者Elijah Rodriguez称，饶舌歌手T.I原定在9点或9点30分登台，但他并未现身。"现场情况实在太吓人。当我跑出演唱会场到了对面街道时，几名女孩似乎出现恐慌症。其中一人坚称看到有人在她面前中弹。"</p>
+<p>
+奥布里指出，T.I.确实在演唱会场，但案发时在台上演出的是歌手Maino和Uncle Murda。警方表示，欧文广场周围设有金属探测器，该场地约可容纳1025人。但目击者声称，演唱会的安检相当松散。</p>
+<p>
+T.I.的经纪人不愿对此事发表看法，仅表示交由警方处理。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IucZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">钢铁纠纷不断 中国批美“贸易保护”</a>
 </h2>
 <p>
@@ -51,7 +90,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IubC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“电邮门”新剧情：美国务院批评克林顿</a>
 </h2>
@@ -1053,33 +1092,6 @@ rechts
 《融入法》草案受到争议。德国明爱慈善机构与德国劳工福利机构（AWO）发出警告，这项法律或会适得其反，阻碍难民的融入。德国自民党总书记林德纳（Christian Lindner）呼吁出台移民法，根据对技术工人的需要进行调解控制。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Itj9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遇害中国女生案：警方逮捕两名嫌犯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《中德意志报》（Mitteldeutsche Zeitung）本周二援引检察机关表示，男性嫌犯在周一晚间（5月23日）向警方自首，称在李洋洁尸体上找到的可能是他的DNA。他表示，自己与女友在他们的住处和李洋洁在案发之前，周二晚间（5月10日）见了面。</p>
-<p>
-5月11日，在德国德绍学习建筑设计的中国女大学生李洋洁出门跑步后失踪。警方在距离其住处不远的一处灌木丛中找到了一具女性尸体，尸体后被警方证实正是中国女生李洋洁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19280459/19270152" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19270152_404,00.jpg" alt="Dessau-Roßlau chinesische Studentin Frauenleiche entdeckt " title="遇害者尸体发现地"></a>
-<p>遇害者尸体发现地</p>
-</div>
-<p>《中德意志报》报道，这对被捕的情侣来自德绍-罗斯劳地区（Dessau-Roßlau），在男子自首当天，警方搜查这对情侣住处时发现血迹和其他线索。李的朋友表示，她在周二曾经去过其他地方。</p>
-<p>
-德新社报道，这名年轻男子的母亲是一名警察，他表示，自己与女友和这名中国女子达成协议在他们的住处见面，他们见面的目的也包括发生性关系。</p>
-<p>
-经初步调查，警方证实李洋洁曾遭受过性侵。德国5月17日报道，验尸报告显示：李洋洁生前曾遭凶徒强奸。死因是头部遭暴力袭击。</p>
-<p>
-<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none; font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;"><em>yingyong@dingyue.info</em></a><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
