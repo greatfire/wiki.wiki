@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国净移民逾33万 仅次于最高记录</a>
+</h2>
+<p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_children_word_refugee" target="bbc-mirror">作文竞赛：“难民”成为年度儿童热门词汇</a>
 </h2>
 <p>英国牛津大学出版社在BBC组织的一项作文竞赛活动中分析了12万篇儿童撰写的500字参赛短文，宣布“难民”（refugee）一词为今年的“年度儿童词汇”。</p>
@@ -105,13 +111,13 @@
 </h2>
 <p>太阳能飞机“阳光动力二号”（Solar Impulse 2）经过近17个小时的飞行，航程1044公里，完成了环球航行的13段航程。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_china_g7_summit" target="bbc-mirror">中国外长王毅: 希望G7成员管好自己的事情</a>
 </h2>
 <p>七国集团（G7）在日本召开峰会之际，中国外交部长王毅呼吁他们“管好自己的事情”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_oil_price_50_dollars" target="bbc-mirror">国际原油价格今年首次升过50美元</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_star_depp_divorce" target="bbc-mirror">婚后15个月 影星德普之妻提出离婚</a>
 </h2>
 <p>去年二月嫁给好莱坞影星约翰尼•德普的艾梅柏•希尔德在加州向法庭申请离婚。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160526_press_review_china_nuclear_submarines" target="bbc-mirror">英媒：与美关系紧张中国将派遣核潜艇到太平洋</a>
-</h2>
-<p>英国《卫报》周四（5月26日）报道称，中国将首次派遣核潜艇进入太平洋，理由是美国新的武器系统威胁中国现有的震慑力，因此别无选择。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
