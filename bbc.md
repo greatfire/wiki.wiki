@@ -21,7 +21,7 @@
 </h2>
 <p>当选菲律宾第16任总统的杜特尔特对南海争端似乎有着不同于阿基诺三世的看法。在竞选过程中，他不仅对中菲双边谈判持开放态度，还公开表示希望中国能参与菲律宾的基础设施建设。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_windbreaker_xijinping_fashion" target="bbc-mirror">官场服装文化：中山装、西装和“习夹克”</a>
 </h2>
@@ -39,19 +39,19 @@
 </h2>
 <p>台湾学者朱明琴认为，大陆应该细读蔡英文就职演说中向北京释放的善意信号，不要把她逼到死角。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">美国大选：特朗普“获提名所需足够代表支持”</a>
 </h2>
 <p>据美联社报道，竞争共和党总统侯选人提名的特朗普已经有获得提名所需的足够代表支持。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">奥巴马: 特朗普对国际事务既无知又傲慢</a>
 </h2>
 <p>美国总统奥巴马说，竞争民主党总统候选人提名的特朗普（又译：川普）做出的竞选誓言，的确让外国领袖们感到不安。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_france_strlkes" target="bbc-mirror">法国罢工持续 能源运输业受到严重影响</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>最近一对男女在云南大理拍摄大尺度不雅照遭公安部门拘留，这引发网友对于是色情还是艺术，以及是不文明还是犯法的讨论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160526_coc_china_local_libraries" target="bbc-mirror">大家谈中国：社区图书室冷清 原因不在阅读热情</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>博客？和尚？同性恋？大学教授？谁是下一个谋杀目标？孟加拉这个传统上温和的穆斯林国家是否成了激进团伙志在必夺的阵地？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_mh370_debris" target="bbc-mirror">马航MH370：澳大利亚对新碎片“感兴趣”</a>
 </h2>
