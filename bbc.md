@@ -57,7 +57,7 @@
 </h2>
 <p>在当地的记者说，法国将在两星期后主办欧洲杯足球赛，法国政府目前受到压力，需要作出让步。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_indonesia_child_law" target="bbc-mirror">印尼批准对强奸儿童的犯人执行死刑法令</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>由于缺乏人类角膜，中国政府去年批准试验使用猪角膜代替。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_star_depp_divorce" target="bbc-mirror">婚后15个月 影星德普之妻提出离婚</a>
 </h2>
