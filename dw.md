@@ -67,7 +67,7 @@ now新闻介绍，二人碰面期间，林奏延向李斌称希望两岸未来�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IuKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:美国取消对越武器禁运有损人权</a>
 </h2>
