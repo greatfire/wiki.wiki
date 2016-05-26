@@ -17,6 +17,99 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IubC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“电邮门”新剧情：美国务院批评克林顿</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国外交部的督察长办公室发布报告称，希拉里·克林顿通过私人电邮服务器处理公务，并未得到相应许可。而即使她当时提出申请，也可能遭到驳回。</p>
+<p>
+尽管报告中也对克林顿之前的几位国务卿提出批评，承认国务院在数据处理方面存在"长期、系统性的缺陷"，但报告同时引述专家说法强调，克林顿使用私人电邮服务器办公的做法构成安全风险。</p>
+<p>
+<b> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283810/19219296" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19219296_401,00.jpg" alt="Donald Trump Rede Washington" title="特朗普抓住一切机会，在选战中打击克林顿这位最有可能的大选对手"></a>
+<p>特朗普抓住一切机会，在选战中打击克林顿这位最有可能的大选对手</p>
+</div> 无视安全规章</b></p>
+<p>
+克林顿在2009年至2013年担任美国国务卿期间使用一个私人电邮帐号，并将电子邮件储存在私人电邮服务器上。极有可能代表民主党在今年11月角逐总统大位的前第一夫人由此触犯了相应的安全规定。</p>
+<p>
+<b>FBI</b><b>介入调查</b></p>
+<p>
+克林顿的电邮服务器放在她位于纽约州查帕瓜（Chappaqua）的家中。因为"电邮门"爆发，她目前受到多起调查，包括联邦调查局（FBI）也介入其中。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E9%82%AE%E4%BB%B6%E9%97%A8-%E5%8F%91%E9%85%B5-%E6%94%BF%E5%BA%9C%E9%A6%96%E7%A7%B0%E6%B6%89%E6%9C%80%E9%AB%98%E6%9C%BA%E5%AF%86/a-19013114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里“邮件门” 发酵 政府首称涉最高机密</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>爱荷华州下周举行预选会议前，民主党总统参选人希拉里·克林顿在担任美国国务卿期间使用私人服务器收发公务邮件的风波继续升级。 (30.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E4%B8%BA%E7%94%B5%E9%82%AE%E9%97%A8%E9%81%93%E6%AD%89/a-18702905" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里为“电邮门”道歉</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国民主党总统参选人希拉里·克林顿周二为在担任国务卿期间使用私人电子邮件服务器处理政务一事道歉。她表示使用私人邮箱是个“错误”而且感到“歉疚”，并称为自己的决定负责。 (09.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E7%94%B5%E9%82%AE%E9%97%A8%E7%BB%A7%E7%BB%AD%E5%8F%91%E9%85%B5-%E6%95%B0%E5%8D%83%E5%B0%81%E9%82%AE%E4%BB%B6%E8%A2%AB%E5%85%AC%E5%BC%80/a-18688177" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里"电邮门"继续发酵 数千封邮件被公开</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国务院公开了超过4000封希拉里·克林顿任美国国务卿时的电邮，这些邮件都是她使用私人电子邮件服务器接收和发送的。大约有150封未被公开的邮件涉及机密内容。 (01.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E7%A7%81%E4%BA%BA%E7%94%B5%E9%82%AE%E6%9C%8D%E5%8A%A1%E5%99%A8-%E5%B0%86%E4%BA%A4%E7%BE%8E%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8/a-18642858" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里私人电邮服务器 将交美国司法部</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国民主党总统参选人希拉里·克林顿在担任国务卿期间使用私人电子邮件服务器，引来各方批评。她透过发言人于周三（12日）表示将会把该服务器交予司法部。 (12.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E8%BF%AB%E4%BA%8E%E5%8E%8B%E5%8A%9B%E5%87%86%E5%A4%87%E5%85%AC%E5%BC%80%E7%A7%81%E4%BA%BA%E4%BF%A1%E7%AE%B1%E9%82%AE%E4%BB%B6/a-18295309" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里迫于压力准备公开私人信箱邮件</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希拉里·克林顿同意公开自己担任国务卿时期的电子邮件，以此缓解共和党人不断向其施加的压力。 (05.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>罗马尼亚黑客拉扎尔（Marcel Lazar）率先揭露此事，而且声称自己可以轻而易举地登录服务器。但是专家并没有找到证据显示他确实有此能力。</p>
+<p>
+克林顿的一位发言人表示，这位前女国务卿处理电子邮件的做法与其前任们并没有很大区别。而她本人在选战期间承认，使用私人电邮服务器的做法是一个错误，但同时强调自己没有通过私人电邮处理过标注为保密的文件或信息。</p>
+<p>
+美国国务院方面则表示，此次公布的报告中所提出的安全建议目前已经得到实施。</p>
+<p>
+<b>来自共和党的攻击</b></p>
+<p>
+在历时数月的选战中，"电邮门"让希拉里·克林顿打伤脑筋。尤其是基本确定代表共和党参选总统的特朗普一再提出这个话题。不过即便如此，克林顿在民主党初选中大幅领先，出战总统大选几乎已成定局。</p>
+<p>
+不过，"电邮门"即使不会影响克林顿在党内初选中获得胜利，但却会成为总统选战中的包袱。共和党人已经宣称，克林顿使用私人电邮服务器是为了避免通过合法手段处理文件。</p>
+<p>
+特朗普的政治盟友、来自阿拉巴马州的共和党参议员塞辛斯（Jeff Sessions）在评论这份国务院内部报告时宣称，有人试图通过"系统周密的计划"来规避安全条例。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iub1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反劳动法改革 法国核电站员工大罢工</a>
 </h2>
 <p>
@@ -60,7 +153,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IuYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将出访巴拿马、巴拉圭</a>
 </h2>
@@ -999,57 +1092,6 @@ rechts
 <br><br></p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Itd0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南异见人士与奥巴马会晤受阻</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AF%B4%E6%97%A0%E5%85%B3%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%9B%9E%E5%BA%94%E4%BD%A0%E8%AF%B4%E8%B0%8E/a-19279021" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马说“无关中国”，中国媒体回应“你说谎”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在访越首日，美国总统奥巴马宣布撤销对越武器禁运，并说这一决定无关中国。该消息引发舆论漩涡。中国官媒对此提出质疑，称华盛顿实际“想拉抗华盟友”，进一步搅乱南海局势。 (24.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%A7%A3%E9%99%A4%E5%AF%B9%E8%B6%8A%E6%AD%A6%E5%99%A8%E7%A6%81%E8%BF%90%E5%B9%B6%E9%9D%9E%E5%9B%A0%E4%B8%BA%E4%B8%AD%E5%9B%BD/a-19276530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马：解除对越武器禁运并非因为中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>奥巴马开启越南访问的首日即宣布，全面解除对越南实施50年之久的武器禁运，并称该决定与中国无关。中国外交部发言人表示希望越美关系有利于地区和平稳定。 (23.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E7%9A%84%E7%BA%A2%E8%89%B2%E5%AF%B9%E6%89%8B/a-19278239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：南中国海上的“红色对手”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马访问越南，周一的德语媒体纷纷关注其中的中国因素。华盛顿取消对越武器禁运，同时也是在向北京发出威慑信号。虽然同为共产党执政的国家，但越南近年来却在寻求摆脱对中国的依赖，向西方靠近。 (23.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）美国总统奥巴马在越南首都河内与政府批评人士、公民社会代表会晤。奥巴马之后表示，多名受邀的不同政见人士"因各种原因"未能出席会晤。其中一位是知名政府批评人士、商人阮光阿（Nguyen Quang A）。</p>
-<p>
-据德新社报道，周二（5月24日）早晨，阮光阿在家门口被安全人员截住、带进一辆汽车。他的手机被没收。直到当地时间13点才重获自由。</p>
-<p>
-阮光阿新近试图作为独立候选人进入越南国会，但未获成功。一党专政的越共对此予以阻止。奥巴马表示："这显示，尽管取得有限的进步，仍有人不能自由行动和谈论他们关心的话题。"</p>
-<p>
-与奥巴马会面的也包括致力于言论自由的活动人士。会面后不久，奥巴马在演说中向3500名听众表示，只有当人们能自由表达意见和想法时，越南的潜力才能得以发挥。他说，只有当人权得到保障时，越南经济才能发展、对外关系才能稳定。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>

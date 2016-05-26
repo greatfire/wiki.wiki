@@ -33,13 +33,13 @@
 </h2>
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7日本伊势志摩峰会开幕　中国经济与南海成议题</a>
 </h2>
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_alibaba_sec_investigation" target="bbc-mirror">美证监会调查阿里巴巴“双十一”数据</a>
 </h2>
