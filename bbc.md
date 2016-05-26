@@ -45,7 +45,7 @@
 </h2>
 <p>本周访问广岛的美国总统奥巴马已明确表示不会就二战原子弹轰炸而道歉，但是日本人民真的对此有要求吗？BBC驻日本记者大井真理子从广岛报道。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7峰会于日本伊势志摩正式开始</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国政府报告说，美国核武器部队仍在使用上世纪70年代常见的计算机系统和8英寸软盘。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_tsai_ddp_chair" target="bbc-mirror">蔡英文以总统身份再次接任民进党主席</a>
 </h2>
