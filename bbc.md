@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">奥巴马: 特朗普对国际事务既无知又傲慢</a>
+</h2>
+<p>美国总统奥巴马说，竞争民主党总统候选人提名的特朗普（又译：川普）做出的竞选誓言，的确让外国领袖们感到不安。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_france_strlkes" target="bbc-mirror">法国罢工持续 能源运输业受到严重影响</a>
 </h2>
 <p>在当地的记者说，法国将在两星期后主办欧洲杯足球赛，法国政府目前受到压力，需要作出让步。</p>
@@ -123,15 +129,9 @@
 </h2>
 <p>本周访问广岛的美国总统奥巴马已明确表示不会就二战原子弹轰炸而道歉，但是日本人民真的对此有要求吗？BBC驻日本记者大井真理子从广岛报道。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7峰会于日本伊势志摩正式开始</a>
-</h2>
-<p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7日本伊势志摩峰会开幕　中国经济与南海成议题</a>
 </h2>
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
 <p>
