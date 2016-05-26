@@ -33,7 +33,7 @@
 </h2>
 <p>菲律宾总统阿基诺指责中国占领南海的黄岩岛，是违反了由美国居中协调的“协议”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_ireland_canada_ambassador" target="bbc-mirror">悼念仪式上 加拿大大使挺身阻挡抗议者</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>印尼总统签署紧急法令，批准加重严惩强奸儿童的罪犯，包括对他们执行死刑或化学阉割。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_social_china_yunnan_nude_pictures" target="bbc-mirror">公共场合拍裸照：色情？艺术？犯法？</a>
 </h2>
