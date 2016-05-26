@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_children_word_refugee" target="bbc-mirror">作文竞赛：“难民”成为年度儿童热门词汇</a>
+</h2>
+<p>英国牛津大学出版社在BBC组织的一项作文竞赛活动中分析了12万篇儿童撰写的500字参赛短文，宣布“难民”（refugee）一词为今年的“年度儿童词汇”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_windbreaker_xijinping_fashion" target="bbc-mirror">官场服装文化：中山装、西装和“习夹克”</a>
 </h2>
 <p>近年来深色夹克成了中国高层领导最常穿的服装，有评论将这种服装称为“习（近平）夹克”。中国官方服装风格与时俱进，折射出社会变化。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>虽然中国承诺减少钢铁生产，但是今年已经重开40多家炼钢厂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_solar_impulse_pennsylvania" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达美国宾州</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>去年二月嫁给好莱坞影星约翰尼•德普的艾梅柏•希尔德在加州向法庭申请离婚。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160526_press_review_china_nuclear_submarines" target="bbc-mirror">英媒：与美关系紧张中国将派遣核潜艇到太平洋</a>
 </h2>
 <p>英国《卫报》周四（5月26日）报道称，中国将首次派遣核潜艇进入太平洋，理由是美国新的武器系统威胁中国现有的震慑力，因此别无选择。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160526_fooc_bangladesh_gay_killing" target="bbc-mirror">记者来鸿：谋杀潮震惊孟加拉 谁是凶手？</a>
-</h2>
-<p>博客？和尚？同性恋？大学教授？谁是下一个谋杀目标？孟加拉这个传统上温和的穆斯林国家是否成了激进团伙志在必夺的阵地？</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
