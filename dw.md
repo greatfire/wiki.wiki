@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iub1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反劳动法改革 法国核电站员工大罢工</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法国19座核电站中，16个核电站的员工周四加入抗议劳动市场改革的罢工行动。法国能源矿产总工会（CGT）的一名发言人表示，在CGT占有多数优势的核电站中，员工们投票决定罢工。科尔德麦（Cordemais）、加登（Gardanne）和波什维尔（Porcheville）发电厂都出现工人罢工的情况，反应堆则将继续运作。法国电网公司（RTE）在其网站上公布，此次的罢工造成发电量降低至少4千兆瓦，至少9座反应堆被无预警关停。法国的各大核电站为该国提供75%的电力。</p>
+<p>
+除了法国能源矿产总工会外，其竞争工会法国工人力量总公会（FO）也号召其任职能源领域的会员，更强力地表达对劳动市场改革的不满。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283799/19283432" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19283432_401,00.jpg" alt="Frankreich Atomkraftwerk in Gardanne" title="法国加登核电站员工周四发动罢工"></a>
+<p>法国加登核电站员工周四发动罢工</p>
+</div> 
+<p>
+<b>CGT:</b><b>必须推翻改革</b></p>
+<p>
+法国多个工会周四加大与政府的抗争行动力度，在法国全境内发起罢工及抗议活动。航空交通管制员也计划加入罢工行列，法国的铁路系统在周三已经因为罢工行动而有列车班次被削减。法国最大工会组织法国总工会（CGT）秘书长马丁内斯（Philippe Martinez）重申，政府必须全面撤回具有争议的劳动市场改革。</p>
+<p>
+为抗议劳动法改革，示威者连日来封锁了炼油厂和油库，并在厂区中发动罢工。法国8座炼油厂中有6座停止运转或低速运转，造成石油产量降低，法国政府或必须动用战略石油储备来解决能源短缺的情况。本周三，法国近三分之一的加油站出现无油可加的窘境。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283799/19283416" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19283416_401,00.jpg" alt="Frankreich Geschlossene Tankstelle in Savenay" title="三分之一的法国加油站出现无油可加的窘境"></a>
+<p>三分之一的法国加油站出现无油可加的窘境</p>
+</div> 
+<p>
+<b>法国政府不愿退让</b></p>
+<p>
+鉴于新一届的总统及议会选举即将在2017年举行，法国总统奥朗德及总理瓦尔斯（Manuel Valls)展现出强硬态度。两人指责CGT的罢工行动是"绑架"消费者的行为。</p>
+<p>
+法国政府为解决高失业率问题，计划增加劳动市场的弹性，放宽每周35小时工时的限制及解雇程序，并对遣散费设置上限。奥朗德政府所提出的改革草案不仅遭到工会反对，执政党内也出现批评声浪。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IuYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将出访巴拿马、巴拉圭</a>
 </h2>
 <p>
@@ -1005,41 +1050,6 @@ rechts
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1ItZC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊有望获得巨额资助</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在7国集团峰会本周四在日本仙台开幕前，希腊这个棘手议题应该被划上个句号。欧洲国家领导人不希望再像过去几年那样因欧元区债务问题受到其他国家的批评。</p>
-<p>
-欧元区财政部长周二再次磋商对希腊的财政援助方案，这是欧盟财长两周里的第二次会谈。本次希腊过关的条件基本具备。</p>
-<p>
-国际出资援助方所要求的各项改革，希腊总理齐普拉斯（Alexis Tsipras）想尽各种办法总算使之在议会得到通过，包括提高税收、减少开支、债务刹车等。因此欧元集团财长们在经过几个月的谈判后，应该会为希腊获得下一笔援助资金开绿灯。就连向来持怀疑态度的德国财政部长朔伊布勒（Wolfgang Schäuble）也乐观地表示"应该不成问题"。</p>
-<p>
-这笔资金本应在去年年底就到位的。现在鉴于希腊的财政需求继续增加，援助资金的金额可能达到100亿欧元。眼看英国就是否退出欧盟的全民公投6月底即将举行，欧盟国家希望结束与雅典政府间就改革措施的争论，以避免出现像去年夏天那样的危机。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19279842/19276368" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19276368_401,00.jpg" alt="Griechenland Athen Parlament Tsakalotos Tsipras " title="齐普拉斯政府在议会通过一系列紧缩措施"></a>
-<p>齐普拉斯政府在议会通过一系列紧缩措施</p>
-</div> 
-<p>
-<strong>IMF：必须减轻债务</strong></p>
-<p>
-普遍认为，在为希腊减轻债务的问题上，欧元区财长还无法达成一致。作为出资方之一的国际货币基金组织和欧盟国家对此问题的看法大相径庭。</p>
-<p>
-国际货币基金组织周一发表的一份调查分析指出，希腊目前的债务负担是不可能持续的，该国需要的是减轻债务。而德国反对对希腊实施减债。</p>
-<p>
-根据国际货币基金组织的估算，如果不减少债务，2020年希腊负债将达到其国内生产总值的174%，2060年时更将高达260%，该国经济产出的60%都要用来偿还债务。</p>
-<p>
-因此国际货币基金组织建议，大幅延长希腊贷款的时限，继续推迟利息偿还，并认为利率应冻结在1.5%的水平。此外该组织还认为希腊必需继续节约开支，报告指出该国的养老金制度是"难以支付和不可持续"的。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
