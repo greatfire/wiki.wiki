@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_alibaba_sec_investigation" target="bbc-mirror">美证监会调查阿里巴巴“双十一”数据</a>
+</h2>
+<p>中国电商巨头阿里巴巴向BBC中文网证实正在接受美国证券交易委员会（SEC）调查，其股价在收盘时跌幅近7%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_french_labour_dispute_nuclear_plant_workers_strike" target="bbc-mirror">法国劳工纠纷：核电站员工将参与罢工</a>
 </h2>
 <p>法国劳工总联盟工会表示，法国19个核电站中，有16个核电站员工已投票决定参与为期一天的罢工。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160525_press_review_china_sea" target="bbc-mirror">英媒：中国为制海权不惜与美国开战</a>
 </h2>
 <p>《泰晤士报》周三（5月25日）刊登该报驻德国记者罗杰·博耶斯（Roger Boyes）的分析文章，称我们需要担心的未来世界战争是在南海。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160525_fooc_nest_of_spies" target="bbc-mirror">记者来鸿：探访前共产党国家的间谍老巢</a>
-</h2>
-<p>阿尔巴尼亚“克格勃”总部要成博物馆了，前间谍头目陪记者先睹为快。这个曾被称为“欧洲朝鲜”的国家未来何去何从？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
