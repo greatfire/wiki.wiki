@@ -81,7 +81,7 @@
 </h2>
 <p>美国商务部对原产于中国的耐腐蚀板的反倾销反补贴调查终裁征收最高450%关税。中国表示强烈不满。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160526_twletter_tsai_new_tw-policy" target="bbc-mirror">台湾来鸿：马规蔡英文不随</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>曾公开批评新加坡已故总理李光耀的少年余澎杉再被起诉冒犯伊斯兰教徒等八项控罪，到法院接受提讯。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_xiaomi_drone" target="bbc-mirror">小米无人机：低价入市向领跑者发起挑战</a>
 </h2>
