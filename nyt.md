@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26chinabeer/" target="nyt-mirror">考古发现显示中国五千年前已开始酿造啤酒</a>
+</h2>
+<p>中美研究人员在陕西发现了一批陶器，并证明了它们被用于酿造啤酒，酿造残留物包括丝瓜根、薏米等。考古人员还表示，啤酒可能是中国古代仪式盛宴的重要组成部分。                Sim Chi Yin for The New York Times                学者表示，啤酒可能是中国古代仪式盛宴的重要组成部分。                 香港——在中国，精酿啤酒正在成为一种风尚，小型精酿作坊在全国各地纷纷冒出，酿造从枸杞到绿茶等各种口味的啤酒。但是就像中国的很多东西一样，新的风尚其实古已有之。大约5000年前，中国人就已经在酿造啤酒了。中国和美国的研究人员对陕西省发...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26taiwan/" target="nyt-mirror">中国官媒称蔡英文单身致风格极端化</a>
 </h2>
 <p>中国人民解放军的一位学者在新华社旗下的《国际先驱导报》发文，分析蔡英文单身使其在政治上的风格与策略偏向情感化、极端化发展。文章引发两岸网民谴责。                Tyrone Siu/Reuters                周三，台湾总统蔡英文在民进党的会议上讲话。                北京——中国一名军事官员写文章暗示，台湾的新总统“极端化”、“情感化”，原因是她单身。该文在周三引起强烈抗议，给执政的共产党在海峡对岸赢得盟友的努力带来损害。这篇文章是人民解放军的一名高级学者写的，文章描述台湾第一位女性领导人蔡英文，作为“单身女政客”，风格往往偏向激进，是因为她“...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26taiwan/" target="nyt-mirror">新华社刊文分析蔡英文单身致风格极端化</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nagasaki/" target="nyt-mirror">谈起核战争，谁还会记得为长崎？</a>
 </h2>
 <p>广岛原子弹爆炸三天后，另一颗原子弹落在了长崎。然而，谈起核战争的恐怖，人们不会立刻想起它；奥巴马出访广岛，它也不在行程之中。长崎，似乎一直处在前者的阴影里。                Adam Dean for The New York Times                周一，76岁的1945年长崎原爆幸存者上代美也子在自己家中。“我觉得长崎已经被遗忘和抛弃了，”她说。                                    Adam Dean for The New York Times                    周日，一群学生在参观长崎原爆资料馆期间，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160525/c25mcauliffe/" target="nyt-mirror">弗吉尼亚州州长与中国商人密切往来遭调查</a>
-</h2>
-<p>美联邦执法官员证实，正在询查丹东港集团董事长王文良在新泽西的建筑公司，及他与弗吉尼亚州州长麦考利夫之间的资金往来。麦考利是希拉里的顶级筹款人。                Win McNamee/Getty Images                周二在弗吉尼亚州亚历山德里亚，州长特里·麦考利夫称这起询查行动的报道让他震惊。                                    Imaginechina, via Associated Press                    中国商人王文良，他和公司和特里·麦考利夫有关系。                    ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
