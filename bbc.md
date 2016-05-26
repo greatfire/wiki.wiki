@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7峰会于日本伊势志摩正式开始</a>
+</h2>
+<p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_alibaba_sec_investigation" target="bbc-mirror">美证监会调查阿里巴巴“双十一”数据</a>
 </h2>
 <p>中国电商巨头阿里巴巴向BBC中文网证实正在接受美国证券交易委员会（SEC）调查，其股价在收盘时跌幅近7%。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>最新研究表明，产妇暴露于空气污染可能会增加死产的风险。研究人员呼吁当局更严格限制汽车尾气和工业废料排放，减少空气污染物。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_us_election_trump_violence" target="bbc-mirror">特朗普在新墨西哥州竞选遭遇暴力抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_uk_relations" target="bbc-mirror">研究发现英国1/5夫妇婚姻濒于破裂</a>
 </h2>
 <p>一项研究显示，英国有近1/5的夫妇经常争吵或考虑分居。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160525_press_review_china_sea" target="bbc-mirror">英媒：中国为制海权不惜与美国开战</a>
-</h2>
-<p>《泰晤士报》周三（5月25日）刊登该报驻德国记者罗杰·博耶斯（Roger Boyes）的分析文章，称我们需要担心的未来世界战争是在南海。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
