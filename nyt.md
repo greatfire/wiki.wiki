@@ -128,25 +128,25 @@
 </h2>
 <p>“有人背后开玩笑地说：‘你不祝他老人家万寿无疆，他老人家就不给你饭吃、不让你睡觉，’”作者写道。下放的同学们天天“忠于毛主席”的同时，也会偷偷地找机会排遣宣泄。                Agence France-Presse — Getty Images                1967年7月，北京附近的农村，农民在耕作前背诵毛泽东“小红书”上的语录。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160525/c25brooks/" target="nyt-mirror">为什么希拉里·克林顿不受欢迎</a>
 </h2>
 <p>民调显示希拉里和特朗普几乎一样不受待见。在公众面前，她倡导权益，不知疲倦地达成使命，很少展示生活的一面。对选民来说，过于遥远。                    Josh Haner/The New York Times                    戴维·布鲁克斯                    我能理解为什么唐纳德·特朗普(Donald Trump)如此不受欢迎。因为他令人不快，喜欢侮辱人，且有攻击性，这种因果关系比较老套。但希拉里·克林顿(Hillary Clinton)为何也如此不得人心？目前，她基本上和特朗普一样不受待见。在最近三次大的全国性民意调查中，她的反对率和...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个体化统治</a>
 </h2>
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个体化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/c25chinaminzner/" target="nyt-mirror">明克胜：中共偏离制度化治国，重回个人化统治</a>
 </h2>
 <p>福坦莫法学院教授明克胜认为，中国正在逐渐脱离毛时代后的制度化治国，重新回归个人化的强人统治模式。习近平强势集权，中共高层权斗可能进入白热化阶段。                Wu Hong/European Pressphoto Agency                2015年9月3日，中国国家主席习近平在天安门广场阅兵。                                    Photograph provided by Carl Minzner                    明克胜                    这个月是中国爆发文化大革命的50周年纪念...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

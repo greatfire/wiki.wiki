@@ -21,7 +21,7 @@
 </h2>
 <p>阅读从来都是生活的一部分，图书馆延伸到社区中，是一件好事，但却没能发挥出好效果，社区图书室遇冷的新闻频频出现，令人十分惋惜。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_china_steel" target="bbc-mirror">产能过剩？中国重开钢铁生产</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>伴随供应干扰和全球需求增加继续推动复苏，国际原油价格2016年首次超过50美元一桶。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_pig_cornea" target="bbc-mirror">视频：猪角膜让他重见光明</a>
 </h2>
