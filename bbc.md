@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_rodrigo_duterte" target="bbc-mirror">观点：菲律宾新总统 中菲关系的转机？</a>
+</h2>
+<p>当选菲律宾第16任总统的杜特尔特对南海争端似乎有着不同于阿基诺三世的看法。在竞选过程中，他不仅对中菲双边谈判持开放态度，还公开表示希望中国能参与菲律宾的基础设施建设。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_windbreaker_xijinping_fashion" target="bbc-mirror">官场服装文化：中山装、西装和“习夹克”</a>
+</h2>
+<p>近年来深色夹克成了中国高层领导最常穿的服装，有评论将这种服装称为“习（近平）夹克”。中国官方服装风格与时俱进，折射出社会变化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_cancer_financial_crisis" target="bbc-mirror">研究：金融危机导致全球癌症死亡率大增</a>
 </h2>
 <p>根据医学期刊《柳叶刀》刊登的研究报告，失业率每增长1个百分点，以及国民保健开支每减少一个百分点癌症死亡病例就有上升。</p>
@@ -75,13 +87,13 @@
 </h2>
 <p>太阳能飞机“阳光动力二号”（Solar Impulse 2）经过近17个小时的飞行，航程1044公里，完成了环球航行的13段航程。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_china_g7_summit" target="bbc-mirror">中国外长王毅: 希望G7成员管好自己的事情</a>
 </h2>
 <p>七国集团（G7）在日本召开峰会之际，中国外交部长王毅呼吁他们“管好自己的事情”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_oil_price_50_dollars" target="bbc-mirror">国际原油价格今年首次升过50美元</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国商务部对原产于中国的耐腐蚀板的反倾销反补贴调查终裁征收最高450%关税。中国表示强烈不满。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160526_twletter_tsai_new_tw-policy" target="bbc-mirror">台湾来鸿：马规蔡英文不随</a>
-</h2>
-<p>蔡英文就职不到一周，新政府抛出一连串的新政策构想，充份展现出“马规蔡不随”的态势，更呈现出“外冷内热”的英式施政节奏。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港占中被殴示威者曾健超　袭警、拒捕罪名成立</a>
-</h2>
-<p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
