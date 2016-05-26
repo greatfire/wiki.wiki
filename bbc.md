@@ -21,7 +21,7 @@
 </h2>
 <p>法国劳工总联盟工会表示，法国19个核电站中，有16个核电站员工已投票决定参与为期一天的罢工。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_us_nuclear_force_floppy_disk" target="bbc-mirror">美国核武部队“仍在使用上世纪的软盘”</a>
 </h2>
