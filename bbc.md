@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_germany_robot_pain" target="bbc-mirror">科学家教机器人感知疼痛并作出反应</a>
+</h2>
+<p>德国研究人员开发出人工神经系统教机器人感知疼痛，对潜在的危险迅速做出反应，而且将保护与它一起工作的人类同伴。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_china_usvietnam" target="bbc-mirror">中国军方：美国对华武器禁运是冷战思维</a>
 </h2>
 <p>中国国防部新闻发言人针对美国全面解除对越南武器禁运一事表示，美方应当摒弃冷战思维，停止不合时宜的做法。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_children_word_refugee" target="bbc-mirror">作文竞赛：“难民”成为年度儿童热门词汇</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>虽然中国承诺减少钢铁生产，但是今年已经重开40多家炼钢厂。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_solar_impulse_pennsylvania" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达美国宾州</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_oil_price_50_dollars" target="bbc-mirror">国际原油价格今年首次升过50美元</a>
 </h2>
 <p>伴随供应干扰和全球需求增加继续推动复苏，国际原油价格2016年首次超过50美元一桶。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_pig_cornea" target="bbc-mirror">视频：猪角膜让他重见光明</a>
-</h2>
-<p>由于缺乏人类角膜，中国政府去年批准试验使用猪角膜代替。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
