@@ -27,13 +27,13 @@
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港“占中”被殴示威者曾健超袭警及拒捕罪名成立</a>
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7峰会于日本伊势志摩正式开始</a>
 </h2>
