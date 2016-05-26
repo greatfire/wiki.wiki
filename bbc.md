@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_cancer_financial_crisis" target="bbc-mirror">研究：金融危机导致全球癌症死亡率大增</a>
+</h2>
+<p>根据医学期刊《柳叶刀》刊登的研究报告，失业率每增长1个百分点，以及国民保健开支每减少一个百分点癌症死亡病例就有上升。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_ana_tsai_ingwen_beijing_reaction" target="bbc-mirror">观察：大陆“文攻武吓” 蔡英文如何动作？</a>
 </h2>
 <p>台湾学者朱明琴认为，大陆应该细读蔡英文就职演说中向北京释放的善意信号，不要把她逼到死角。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">美国大选：特朗普“获提名所需足够代表支持”</a>
+</h2>
+<p>据美联社报道，竞争共和党总统侯选人提名的特朗普已经有获得提名所需的足够代表支持。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">奥巴马: 特朗普对国际事务既无知又傲慢</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>伴随供应干扰和全球需求增加继续推动复苏，国际原油价格2016年首次超过50美元一桶。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_pig_cornea" target="bbc-mirror">视频：猪角膜让他重见光明</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港“占中”被殴示威者曾健超袭警及拒捕罪名成立</a>
-</h2>
-<p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_hiroshima_apology" target="bbc-mirror">奥巴马访日：广岛人民真的想要得到道歉吗？</a>
-</h2>
-<p>本周访问广岛的美国总统奥巴马已明确表示不会就二战原子弹轰炸而道歉，但是日本人民真的对此有要求吗？BBC驻日本记者大井真理子从广岛报道。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
