@@ -27,7 +27,7 @@
 </h2>
 <p>中国电商巨头阿里巴巴向BBC中文网证实正在接受美国证券交易委员会（SEC）调查，其股价在收盘时跌幅近7%。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_xiaomi_drone" target="bbc-mirror">小米无人机：低价入市向领跑者发起挑战</a>
 </h2>
