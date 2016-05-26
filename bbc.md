@@ -69,7 +69,7 @@
 </h2>
 <p>美国政府报告说，美国核武器部队仍在使用上世纪70年代常见的计算机系统和8英寸软盘。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_tsai_ddp_chair" target="bbc-mirror">蔡英文以总统身份再次接任民进党主席</a>
 </h2>
