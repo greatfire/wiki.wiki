@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iv0E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社：特朗普已攒足最后参选所需选票</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）总部位于纽约的美联社询问了多名所谓的"非承诺代表"。他们可以不顾及之前的投票结果自由决定把手中的选票最终投给谁。根据有关调查，
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%8E%B7%E5%88%A9%E8%80%85%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%A5%E6%B8%85%E7%90%86%E8%87%AA%E5%B7%B1%E7%9A%84%E7%AB%8B%E5%9C%BA%E4%BA%86/a-19234114">特朗普</a>的支持率已经超过了最低要求，因为有一小部分"非承诺代表"愿意把自己的选票投给他。</p>
+<p>
+<b>政治也需要领导力</b></p>
+<p>
+其中的一名代表是俄克拉荷马州共和党主席波拉德(Pam Pollard)。他向美联社表示："我完全可以没有顾虑的支持特朗普先生。我认为，他争取到了一部分选民，这些选民对我们国家的处境不满。"</p>
+<p>
+另外波拉德的党内友人--来自科罗拉多的豪斯（Steve House）也表示看中了这位亿万富翁在经商上的经验。他说："领导能力就是领导能力。如果他能和有才华的政治人物共事，就会做得很不错。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285362/19250412" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250412_401,00.jpg" alt="Boldkombo Hillary Clinton Donald Trump Emotionen " title="今年美国总统大选的候选者基本已定"></a>
+<p>今年美国总统大选的候选者基本已定</p>
+</div> <p>
+<b>特朗普是共和党的唯一剩下的候选人</b></p>
+<p>
+在此次美国总统候选人的
+<a href="http://dw.com/zh/%E7%BE%8E%E5%A4%A7%E9%80%89%E5%85%9A%E5%86%85%E5%88%9D%E9%80%89%E5%A4%A7%E5%B1%80%E5%87%A0%E5%AE%9A/a-19233130">初选</a>过程中，特朗普出人预料的
+<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E5%8A%BF%E5%A4%A7%E6%B6%A8-%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E6%80%A5%E8%B7%B3%E8%84%9A/a-19094955">打败</a>了共和党的其他16名竞争者。他对妇女和移民的表态使他成为党内备受争议的人物。支持者们则强调，是特朗普吸引来了新的选民投票。</p>
+<p>
+今年7月，美国共和党将正式宣布下一届总统竞选的最终候选者。美联社认为，在6月7日举行的预选中，特朗普所能获得的代表投票数量一定能超过1237名的界限。而对于共和党来说，前国务卿克林顿成为总统候选人的大势已定。2016年11月8日，美国将举行下一届总统选举。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IuvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：玻璃人</a>
 </h2>
 <p>
@@ -1060,55 +1094,6 @@ Angela表示，桂民海是瑞典公民而且只持有瑞典国籍，在此背�
 <p>
 张筠青/乐然（美联社、法新社）</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Itzh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普竞选集会上又发生斗殴场面</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）起初，成百上千示威者发出嘘声,呼喊口号，打断这位共和党可能的总统候选人的讲话。特朗普的反对者们根本没把安全人员放在眼里，拒绝离开新墨西哥州大都市阿尔伯克尔基（Albuquerque）的会议中心。从有线新闻电视网CNN播出的画面上可以看到，示威者们前赴后继跨越选战集会所设路障。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281485/19281145" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19281145_404,00.jpg" alt="USA Proteste gegen Donald Trump" title="骑警试图控制局面（2016.5.24）"></a>
-<p>骑警试图控制局面（2016.5.24）</p>
-</div>
-<p>示威者们举着的横幅上写着："特朗普是法西斯"、"我们听够了"。特朗普本人以其贯有的居高临下的态度做出回应，呼吁示威者们"回家吧，去妈妈那里"。周二（5月23日）晚间，选战集会建筑物前，局势一度失控。</p>
-<p>
-示威者们焚烧T恤衫、宣传画等印有特朗普头像的选战品，向警察投掷燃烧的衬衫、石块和满装的塑料瓶，在街上燃起火堆，并试图用垃圾箱构筑街垒。为驱散示威人群，警方使用了烟幕弹和胡椒喷剂。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281485/19281141" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19281141_404,00.jpg" alt="USA Proteste gegen Donald Trump" title="示威场面（2016.5.24）"></a>
-<p>示威场面（2016.5.24）</p>
-</div>
-<p>在特朗普选战集会上发生反对者和支持者之间的暴力冲突，已非首次。但昨天是特朗普在西裔美国人占多数的新墨西哥州的第一次出场竞选。</p>
-<p>
-这位房地产亿万富翁在迄今的选战活动中曾一再对墨西哥移民发出侮辱性言论，并宣称有必要沿美、墨两国边界全线建造隔离墙。他的言论在新墨西哥州曾一再引发愤怒。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281485/19274509" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19274509_404,00.jpg" alt="Donald Trump Rede Waffenlobby NRA " title="不少选民坏疑特朗普是否有足够的“亲和力”"></a>
-<p>不少选民坏疑特朗普是否有足够的“亲和力”</p>
-</div>
-<p>此前，在华盛顿州的党内初选中，特朗普又为今年7月举行的共和党下届总统候选人提名大会获得了新的选举人票。初步计票结果显示，他获得该州四分之三选举人票。原先并未得到党内高层支持的这位 "搅局者"目前是共和党内硕果仅存的唯一候选人身份竞争者。</p>
-<p>
-投入选战以来，这位精通自我表现之术的"政治门外汉"一再发表耸人听闻的言论，蛊惑了不少白领中下层选民，同时却在社会上制造了针对有色人种、妇女、穆斯林等少数族群的鸿沟，引起国际间关注，并使人们高度怀疑他是否具备担任美国总统的资格。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
