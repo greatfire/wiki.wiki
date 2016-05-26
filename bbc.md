@@ -33,7 +33,7 @@
 </h2>
 <p>曾公开批评新加坡已故总理李光耀的少年余澎杉再被起诉冒犯伊斯兰教徒等八项控罪，到法院接受提讯。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_xiaomi_drone" target="bbc-mirror">小米无人机：低价入市向领跑者发起挑战</a>
 </h2>

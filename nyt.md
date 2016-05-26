@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160526/c26asia/" target="nyt-mirror">中韩不安，奥巴马广岛行打破亚太平衡？</a>
+</h2>
+<p>虽然访问广岛是奥巴马历史性的外交实践，但中韩等亚洲国家却对他的出访感到不安和警惕，认为这会淡化日本军国主义的战时暴行。美国在亚太的政策天平已开始向东京倾斜。                Doug Mills/The New York Times                日本伊势志摩，周三，奥巴马总统与日本首相安倍晋三在G7峰会上会面后。                                    Doug Mills/The New York Times                    本周一，越南首都河内，欢迎奥巴马总统的仪式结束后，工人卷起了红毯。         ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26xijacket/" target="nyt-mirror">从中山装到“习夹克”：习近平的服装符号</a>
 </h2>
 <p>像毛泽东的中山装一样，习近平时常穿着的藏青色防风夹克已经成了他的服装符号。它款式亲民，不炫耀奢华，又展现出日理万机的高效形象，在官场流行起来。                Ma Zhancheng/Xinhua, via Associated Press                二月，习近平在北京视察中央电视台的总控中心。他穿的这种夹克展现的是一种日理万机、绝对不光芒四射的形象。                                    Lan Hongguang/Xinhua, via Getty Images                    二月，中国国家主席习近...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25sketch/" target="nyt-mirror">别做美国梦了，去冒险吧</a>
 </h2>
 <p>美国梦代表着安稳的生活，但有人信奉体验胜于物质，花钱去滑雪、攀岩，甚至辞掉工作追随梦想。如果你也有一个迟迟没有实践的梦，可以问问自己：如果这么做了，又会怎样？                Carl Richards                                你肯定听说过美国梦吧？美国梦就是那个我们造出来对抗不确定性和创造安全感的机器。它是雪白的尖桩篱笆，是工作，是厢式旅行车；看完丹·拉瑟(Dan Rather)的新闻节目和情景喜剧，上床睡觉，如此一天天周而复始。听上去可能不怎么刺激，但是，嘿，至少它稳定啊。多年来——从我们能记事起——稳定和安全就是终极目标。每一年，我们成...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160525/t25living/" target="nyt-mirror">空巢不再空，“千禧一代”如今更愿意和父母住</a>
-</h2>
-<p>皮尤最新一项分析发现，18到34岁的年轻人现在更有可能与父母，而非与伴侣同住，这在近现代历史趋势中显得十分反常。如今普遍晚婚的千禧一代，离家似乎也越来越晚。                Bryan Thomas for The New York Times                不论出于什么原因，年轻人跟父母一起住的做法，似乎正渐渐成为大众文化的一部分。                皮尤研究中心(Pew Research Center)对人口普查数据进行的一项新分析显示，空巢开始不空了：18到34岁的年轻人更有可能与父母，而非与恋人同住，这在近现代历史上属首次。结婚和组建家庭的时间...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
