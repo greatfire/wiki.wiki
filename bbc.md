@@ -63,7 +63,7 @@
 </h2>
 <p>印尼总统签署紧急法令，批准加重严惩强奸儿童的罪犯，包括对他们执行死刑或化学阉割。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_social_china_yunnan_nude_pictures" target="bbc-mirror">公共场合拍裸照：色情？艺术？犯法？</a>
 </h2>
