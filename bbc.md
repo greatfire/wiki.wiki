@@ -27,7 +27,7 @@
 </h2>
 <p>在当地的记者说，法国将在两星期后主办欧洲杯足球赛，法国政府目前受到压力，需要作出让步。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_indonesia_child_law" target="bbc-mirror">印尼批准对强奸儿童的犯人执行死刑法令</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>由于缺乏人类角膜，中国政府去年批准试验使用猪角膜代替。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_star_depp_divorce" target="bbc-mirror">婚后15个月 影星德普之妻提出离婚</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港“占中”被殴示威者曾健超袭警及拒捕罪名成立</a>
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_hiroshima_apology" target="bbc-mirror">奥巴马访日：广岛人民真的想要得到道歉吗？</a>
 </h2>
