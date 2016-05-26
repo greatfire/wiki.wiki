@@ -57,7 +57,7 @@
 </h2>
 <p>蔡英文发表讲话指出，“解决问题需要的是长远的视野、理性的思考、有效的沟通，才能把改革的能量放到最大，把冲击缩到最小。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_foxconn_robots" target="bbc-mirror">富士康机器人取代人力 工厂员工减6万</a>
 </h2>
