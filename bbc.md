@@ -27,7 +27,7 @@
 </h2>
 <p>蔡英文就职不到一周，新政府抛出一连串的新政策构想，充份展现出“马规蔡不随”的态势，更呈现出“外冷内热”的英式施政节奏。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港占中被殴示威者曾健超　袭警、拒捕罪名成立</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7日本伊势志摩峰会开幕　中国经济与南海成议题</a>
 </h2>
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_alibaba_sec_investigation" target="bbc-mirror">美证监会调查阿里巴巴“双十一”数据</a>
 </h2>
