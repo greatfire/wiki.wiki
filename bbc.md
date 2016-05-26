@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_ireland_canada_ambassador" target="bbc-mirror">悼念仪式上 加拿大大使挺身阻挡抗议者</a>
+</h2>
+<p>在纪念1916年爱尔兰“复活节起义”阵亡英军将士的仪式上，加拿大驻爱尔兰大使维克尔斯挺身而出，阻挡一名无礼的抗议者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_china_usvietnam" target="bbc-mirror">中国军方：美国对华武器禁运是冷战思维</a>
 </h2>
 <p>中国国防部新闻发言人针对美国全面解除对越南武器禁运一事表示，美方应当摒弃冷战思维，停止不合时宜的做法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_pig_cornea" target="bbc-mirror">视频：猪角膜让他重见光明</a>
 </h2>
 <p>由于缺乏人类角膜，中国政府去年批准试验使用猪角膜代替。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_star_depp_divorce" target="bbc-mirror">婚后15个月 影星德普之妻提出离婚</a>
-</h2>
-<p>去年二月嫁给好莱坞影星约翰尼•德普的艾梅柏•希尔德在加州向法庭申请离婚。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
