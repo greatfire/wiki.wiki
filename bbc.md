@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160526_vid_china_steel" target="bbc-mirror">产能过剩？中国重开钢铁生产</a>
+</h2>
+<p>虽然中国承诺减少钢铁生产，但是今年已经重开40多家炼钢厂。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_solar_impulse_pennsylvania" target="bbc-mirror">太阳能飞机“阳光动力二号”抵达美国宾州</a>
 </h2>
 <p>太阳能飞机“阳光动力二号”（Solar Impulse 2）经过近17个小时的飞行，航程1044公里，完成了环球航行的13段航程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_china_g7_summit" target="bbc-mirror">中国外长王毅: 希望G7成员管好自己的事情</a>
+</h2>
+<p>七国集团（G7）在日本召开峰会之际，中国外交部长王毅呼吁他们“管好自己的事情”。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>美国商务部对原产于中国的耐腐蚀板的反倾销反补贴调查终裁征收最高450%关税。中国表示强烈不满。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160526_twletter_tsai_new_tw-policy" target="bbc-mirror">台湾来鸿：马规蔡英文不随</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>曾公开批评新加坡已故总理李光耀的少年余澎杉再被起诉冒犯伊斯兰教徒等八项控罪，到法院接受提讯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_xiaomi_drone" target="bbc-mirror">小米无人机：低价入市向领跑者发起挑战</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国政府报告说，美国核武器部队仍在使用上世纪70年代常见的计算机系统和8英寸软盘。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_tsai_ddp_chair" target="bbc-mirror">蔡英文以总统身份再次接任民进党主席</a>
-</h2>
-<p>蔡英文发表讲话指出，“解决问题需要的是长远的视野、理性的思考、有效的沟通，才能把改革的能量放到最大，把冲击缩到最小。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_foxconn_robots" target="bbc-mirror">富士康机器人取代人力 工厂员工减6万</a>
-</h2>
-<p>台企富士康在中国昆山的工厂引入机器人作业，成功替代了约6万名员工，成功减少人力成本，但也引发舆论对工人失业潮的担忧。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
