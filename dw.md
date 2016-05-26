@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iupo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国议会通过反恐法 加大执法权力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继法国国民议会之后，其参议院周四也投票通过《反恐怖主义法》。自去年11月巴黎遭到恐怖袭击造成130人丧生后，法国总统奥朗德便致力推动该法案。</p>
+<p>
+根据新法，未来有关当局在进行身份查验时，有权扣留具嫌疑者最长达4小时，以便警方进行向外国情报机构查询资讯等工作。此外，《反恐法》将赋予执法人员权力，搜索可疑人士的行李或车辆。检查机关可下令在夜间进行住家搜索，此前只有预审法官有权下达夜间搜索令。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19284716/19283339" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19283339_401,00.jpg" alt="Frankreich Paris Eifelturm Soldaten" title="在11月13日发生血腥恐怖袭击后，法国政府便宣布进入紧急状态"></a>
+<p>在11月13日发生血腥恐怖袭击后，法国政府便宣布进入紧急状态</p>
+</div> 
+<p>
+调查人员在监听行动上也将拥有更多活动空间。《反恐法》还放宽了警方开枪的权限。法国当局未来有权批准软禁从叙利亚或伊拉克重返法国的疑似圣战分子长达一个月。</p>
+<p>
+批评者担忧，收紧法规恐损害法制。法国反对党左翼阵线甚至形容这是进入"长久性的紧急状态"。在11月13日发生血腥恐怖袭击后，法国政府便宣布进入紧急状态，并多次延长时效。5月19日，由于欧洲杯足球赛以及环法自行车赛举行在即，法国国会通过法案延长紧急状态两个月直至七月底。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iuo0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：药品的赌博</a>
 </h2>
 <p>
@@ -39,7 +66,7 @@
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。 </em> </p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IumO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案：李洋洁家属上书抗议检察官</a>
 </h2>
@@ -358,7 +385,7 @@ T.I.的经纪人不愿对此事发表看法，仅表示交由警方处理。</p>
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IuYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将出访巴拿马、巴拉圭</a>
 </h2>
@@ -1086,35 +1113,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Itz4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟国家违禁向埃及出口武器</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据大赦国际公布的数据，2014年欧盟各国共批准向埃及出口价值超过60亿欧元的军火装备，包括小型武器、轻型武器、弹药、装甲车、军用直升机和监控设备。在欧盟范围内，保加利亚、捷克、法国和意大利是上述武器的主要供应方。</p>
-
-<p>
-<b>德国不甘落后</b></p>
-<p>
-大赦国际称，德国2014年批准向埃及出口价值2270万欧元的军事装备，其中包括潜艇技术。该组织的军备问题专家尤恩（Mathias John）介绍，据不完全统计，去年德国也向埃及出口了价值1900万欧元的军火，但具体包含哪些设备，目前还不清楚。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281446/18462949" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18462949_404,00.jpg" alt="Ägypten Polizei Symbolbild " title="埃及安全形势不稳，抗议冲突时有发生。"></a>
-<p>埃及安全形势不稳，抗议冲突时有发生。</p>
-</div> 
-<p>
-2013年夏埃及总统穆尔西（Mohammed Mursi）被推翻后，其支持者和安全力量之间爆发了持续的暴力冲突，造成数百人丧生。鉴于此，欧盟决议暂时禁止向埃及出售武器和其他可被用于镇压抗议示威活动的战斗装备。而埃及现任总统塞西（Abdel Fattah al-Sisi）领导的政府由于侵犯人权和公民权利一再在国际上受到批评。</p>
-<p>
-大赦国际的尤恩呼吁，在埃及持续发生侵犯人权现象的背景下，德国政府应停止向埃及出售武器，因为任何在军事领域对该国的支持都是向开罗政府发出的错误信号。</p>
-
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
