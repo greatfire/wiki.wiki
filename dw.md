@@ -137,7 +137,7 @@ now新闻介绍，二人碰面期间，林奏延向李斌称希望两岸未来�
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点。</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IuFD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“最才的女”杨绛去世 媒体网民齐缅先生</a>
 </h2>
