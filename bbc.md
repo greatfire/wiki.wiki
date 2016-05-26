@@ -27,7 +27,13 @@
 </h2>
 <p>中国电商巨头阿里巴巴向BBC中文网证实正在接受美国证券交易委员会（SEC）调查，其股价在收盘时跌幅近7%。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_xiaomi_drone" target="bbc-mirror">小米无人机：低价入市向领跑者发起挑战</a>
+</h2>
+<p>随着中国智能手机生产商小米以远低于同类产品的价格发布它的第一款无人机，在这一领域的市场领先者大疆（DJI）或面临价格的竞争。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_french_labour_dispute_nuclear_plant_workers_strike" target="bbc-mirror">法国劳工纠纷：核电站员工将参与罢工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_antibiotics" target="bbc-mirror">英格兰医生抗生素处方大幅减少</a>
 </h2>
 <p>英国医疗卫生部门最新统计显示，英格兰家庭医生向病人处方抗生素剂量大幅下降。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160525_uk_relations" target="bbc-mirror">研究发现英国1/5夫妇婚姻濒于破裂</a>
-</h2>
-<p>一项研究显示，英国有近1/5的夫妇经常争吵或考虑分居。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
