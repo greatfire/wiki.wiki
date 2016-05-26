@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26xijacket/" target="nyt-mirror">从中山装到“习夹克”：习近平的服装符号</a>
+</h2>
+<p>像毛泽东的中山装一样，习近平时常穿着的藏青色防风夹克已经成了他的服装符号。它款式亲民，不炫耀奢华，又展现出日理万机的高效形象，在官场流行起来。                Ma Zhancheng/Xinhua, via Associated Press                二月，习近平在北京视察中央电视台的总控中心。他穿的这种夹克展现的是一种日理万机、绝对不光芒四射的形象。                                    Lan Hongguang/Xinhua, via Getty Images                    二月，中国国家主席习近...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古复交后，偷渡者为何越来越多</a>
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nagasaki/" target="nyt-mirror">谈起核战争，谁还会记得长崎？</a>
-</h2>
-<p>广岛原子弹爆炸三天后，另一颗原子弹落在了长崎。然而，谈起核战争的恐怖，人们不会立刻想起它；奥巴马出访广岛，它也不在行程之中。长崎，似乎一直处在前者的阴影里。                Adam Dean for The New York Times                周一，76岁的1945年长崎原爆幸存者上代美也子在自己家中。“我觉得长崎已经被遗忘和抛弃了，”她说。                                    Adam Dean for The New York Times                    周日，一群学生在参观长崎原爆资料馆期间，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25nagasaki/" target="nyt-mirror">谈起核战争，谁还会记得为长崎？</a>
 </h2>
 <p>广岛原子弹爆炸三天后，另一颗原子弹落在了长崎。然而，谈起核战争的恐怖，人们不会立刻想起它；奥巴马出访广岛，它也不在行程之中。长崎，似乎一直处在前者的阴影里。                Adam Dean for The New York Times                周一，76岁的1945年长崎原爆幸存者上代美也子在自己家中。“我觉得长崎已经被遗忘和抛弃了，”她说。                                    Adam Dean for The New York Times                    周日，一群学生在参观长崎原爆资料馆期间，...</p>
 <p>
