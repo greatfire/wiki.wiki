@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iv0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾尔多安发出威胁后 欧盟反映冷淡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟对土耳其所发出的威胁反应冷淡。欧盟轮值主席图斯克明确表示，在是否给予土耳其公民免签待遇问题上，欧盟绝不接受任何要挟。正在日本参加G7峰会的图斯克表示："我们做让步是有明确界限的。我很清楚，我们不能将我们的标准强加于包括土耳其在内的其他国家。但其他国家也不能将他们的标准强加于我们。"</p>
+<p>
+土耳其威胁撕毁一切协定</p>
+<p>
+土耳其总统埃尔多安周二发出威胁，称有可能会终止执行同欧盟达成的协定。如果双方不能在免签问题上取得进展，他将不会按照双方的约定从六月一日起，执行2013年同欧盟就回收难民问题所达成的协议。</p>
+<p>
+埃尔多安一位颇具影响力的顾问则更进了一步。这位名叫伊吉特·布鲁特( Yigit Bulut)的顾问在接受土耳其国家电视台采访时表示，"如果欧盟不遵守在免签问题上的协议，那么土耳其同欧盟签署的所有协议都有可能失效。这不仅涉及到回收难民的问题，其他所有的协议都会出现问题。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285370/19283156" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283156_404,00.jpg" title="埃尔多安威胁欧盟终止合作"></a>
+<p>埃尔多安威胁欧盟终止合作</p>
+</div> <p>
+威胁"不会有任何效果"</p>
+<p>
+欧盟此前就已明确表示，原定七月一日起实施免签政策的目标将无法兑现。原因是埃尔多安拒绝修正该国的反恐法。欧盟委员会主席容克在评价埃尔多安相关言论时表示："发出威胁并不是最佳的外交手段。威胁决不有任何效果。"他说，欧盟期望土耳其能够信守承诺。</p>
+<p>
+德国总理默克尔周三就已经表明，如果安卡拉政府对双边难民问题协议的部分内容不予执行，她也并不担心。</p>
+<p>
+对于土耳其政府已经执行的双边协议内容是否同目前难民人数有所减少有关，欧盟内部意见并不一致。尤其是那些来自东欧国家的代表一致认为，正是由于部分成员国关闭边境，使得难民通过巴尔干半岛前往欧盟的道路受阻，而阻止了难民潮。但这一切同欧盟与土耳其的难民协定毫无关系。</p>
+<p>
+埃尔多安威胁要终止的双边协定，是指2013年双方就土耳其接收第三国途径该国进入欧盟非法移民所达成的协定。该协定原定于2017年十月开始生效。后来就免签问题展开的谈判中，土耳其表示愿意从2016年6月1日就开始执行这一协定。</p>
+<p>
+目前从希腊各岛遣返土耳其的难民，并不是基于2013年的这项协定。这些难民是根据土耳其和希腊的双边协定被遣返的。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iv0E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社：特朗普已攒足最后参选所需选票</a>
 </h2>
 <p>
@@ -49,7 +86,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IuvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：玻璃人</a>
 </h2>
@@ -1049,50 +1086,6 @@ rechts
 韩国也持类似的立场。韩国人还担心，原子弹袭击中的韩籍受害者被淡忘。韩国核爆受害者协会宣称，原子弹袭击中，共有五万韩国人受害，他们是被迫参加日本军队或者在当地作苦役的。因此，受害者团体要求奥巴马对核爆中的韩籍受害者表示出应有的尊重。因为各方对周五奥巴马广岛之行的期望值很不相同，因此，奥巴马此行的艰难程度可想而知。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iu0t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">桂民海女儿出席美国会听证会 盼美助父获释</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）去年10月，专卖禁书的香港铜锣湾书店瑞典籍老板桂民海及三名同事在不同地点失踪，另一名股东李波则在12月底时下落不明，引起国际关注。最终中国当局松口表示，5人皆在大陆接受调查。桂民海的女儿Angela Gui相信父亲是受到中国当局绑架。她呼吁华盛顿协助释放桂民海。</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/<a%20href=" https:>6Zv46A_Mrlc?wmode=transparent" frameborder="0" allowfullscreen></iframe></div>
-<p>目前在英国求学的Angela Gui周二出席美国国会及行政当局中国委员会的听证会。她表示在一个月前最后一次与父亲通话，但仍不知道父亲身处中国何地。"自家父及其同事被扣押已过去八个月。我依然没有被告知他的下落、受到何种对待、如今的法律地位为何。"</p>
-<p>
-桂民海去年10月于泰国度假期间失踪。Angela在听证会上表示，在与父亲失去联络约三周后，李波曾经发了一封电子邮件告诉她，桂民海可能因为政治因素遭中国当局带走。</p>
-<p>
-中国中央电视台今年1月突然播放桂民海的"认罪"视频，视频中桂民海称是因为10多年前的一起醉驾夺命事故"自愿回国自首"。但Angela表示，她从未听闻这起事故，并认为这是中国当局捏造的内容。她也质疑，如果父亲是前往中国"自首"，为何没有任何他在泰国的出境记录。</p>
-<p>
-Angela表示，去年11月和今年1月，桂民海曾经通过通讯软件Skype向她发送两条信息，要求她保持沉默，她认为桂民海是迫于压力发送了上述信息。她说，瑞典当局只在二月底被允许探视桂民海一次。</p>
-<p>
-Angela称："我不清楚扣押的官方理由是什么，但在我看来，事情很明显与他的工作有关，我相信他的同事也是因为相同理由被带走。"</p>
-<p>
-<strong>“中国的长臂伸向境外”</strong></p>
-<p>
-桂民海是"巨流传媒有限公司"创办人，出版有关揭露中共贪腐和高层内斗的政治敏感书籍，不少大陆游客上门光顾。</p>
-<p>
-桂民海的女儿表示，其他失踪的书商"在名义上已经获释"，但英籍股东李波在返港后不只一次被要求重新返回中国大陆。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281559/18989833" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18989833_404,00.jpg" alt="China Staatsfernsehen - Gui Minhai " title="中国央视1月播出桂民海“认罪”视频"></a>
-<p>中国央视1月播出桂民海“认罪”视频</p>
-</div> 
-<p>
-Angela表示，桂民海是瑞典公民而且只持有瑞典国籍，在此背景下仍受到"非正式及非法"扣押，令人格外震惊。她呼吁美国及其他政府不断向中国追问其父亲情况，并敦促中方立即予以释放。</p>
-<p>
-瑞典当局表示对桂民海一案"相当关注"，并已呼吁中国当局更开诚布公。</p>
-<p>
-周二的听证会主题为"中国的长臂：从天安门至今 全球打压批评者行动"（The Long Arm of China: Global Efforts to Silence Critics from Tiananmen To Today），听证会举行时间临近六四27周年纪念日。听证会共同主席参议员鲁比奥（Marco Rubio）表示，27年过去了，中国政府更加肆无忌惮地进行打压，其触手已经伸出了国境。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-张筠青/乐然（美联社、法新社）</p>
 
 </p>
 <p>
