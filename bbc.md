@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_france_strlkes" target="bbc-mirror">法国罢工持续 能源运输业受到严重影响</a>
+</h2>
+<p>在当地的记者说，法国将在两星期后主办欧洲杯足球赛，法国政府目前受到压力，需要作出让步。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_indonesia_child_law" target="bbc-mirror">印尼批准对强奸儿童的犯人执行死刑法令</a>
 </h2>
 <p>印尼总统签署紧急法令，批准加重严惩强奸儿童的罪犯，包括对他们执行死刑或化学阉割。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_social_china_yunnan_nude_pictures" target="bbc-mirror">公共场合拍裸照：色情？艺术？犯法？</a>
+</h2>
+<p>最近一对男女在云南大理拍摄大尺度不雅照遭公安部门拘留，这引发网友对于是色情还是艺术，以及是不文明还是犯法的讨论。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160526_coc_china_local_libraries" target="bbc-mirror">大家谈中国：社区图书室冷清 原因不在阅读热情</a>
 </h2>
@@ -77,6 +89,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_mh370_debris" target="bbc-mirror">马航MH370：澳大利亚对新碎片“感兴趣”</a>
+</h2>
+<p>澳大利亚交通部长表示，搜寻失踪客机MH370的团队对来自毛里求斯和莫桑比克的三块新碎片“感到兴趣”。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_china_us_steel" target="bbc-mirror">美国再祭出钢材“双反”重关税　中国斥搞贸易保护</a>
 </h2>
 <p>美国商务部对原产于中国的耐腐蚀板的反倾销反补贴调查终裁征收最高450%关税。中国表示强烈不满。</p>
@@ -118,24 +136,6 @@
 <p>七国集团（G7）峰会正式在日本伊势志摩开幕，外界估计经济、恐怖主义、中国都会是峰会重点。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_alibaba_sec_investigation" target="bbc-mirror">美证监会调查阿里巴巴“双十一”数据</a>
-</h2>
-<p>中国电商巨头阿里巴巴向BBC中文网证实正在接受美国证券交易委员会（SEC）调查，其股价在收盘时跌幅近7%。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_singapore_blogger_new_charges" target="bbc-mirror">新加坡批李光耀少年余澎杉再被起诉</a>
-</h2>
-<p>曾公开批评新加坡已故总理李光耀的少年余澎杉再被起诉冒犯伊斯兰教徒等八项控罪，到法院接受提讯。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_xiaomi_drone" target="bbc-mirror">小米无人机：低价入市向领跑者发起挑战</a>
-</h2>
-<p>随着中国智能手机生产商小米以远低于同类产品的价格发布它的第一款无人机，在这一领域的市场领先者大疆（DJI）或面临价格的竞争。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
