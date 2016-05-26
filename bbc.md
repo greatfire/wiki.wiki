@@ -117,7 +117,7 @@
 </h2>
 <p>蔡英文就职不到一周，新政府抛出一连串的新政策构想，充份展现出“马规蔡不随”的态势，更呈现出“外冷内热”的英式施政节奏。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港占中被殴示威者曾健超　袭警、拒捕罪名成立</a>
 </h2>
