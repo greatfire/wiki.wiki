@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_singapore_blogger_new_charges" target="bbc-mirror">新加坡批李光耀少年余澎杉再被起诉</a>
+</h2>
+<p>曾公开批评新加坡已故总理李光耀的少年余澎杉再被起诉冒犯伊斯兰教徒等八项控罪，到法院接受提讯。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_xiaomi_drone" target="bbc-mirror">小米无人机：低价入市向领跑者发起挑战</a>
 </h2>
 <p>随着中国智能手机生产商小米以远低于同类产品的价格发布它的第一款无人机，在这一领域的市场领先者大疆（DJI）或面临价格的竞争。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160525_vid_taj_mahal_green" target="bbc-mirror">视频：泰姬陵为何变绿？</a>
 </h2>
 <p>印度最重要观光点泰姬陵如何清洁，伤透脑筋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_antibiotics" target="bbc-mirror">英格兰医生抗生素处方大幅减少</a>
-</h2>
-<p>英国医疗卫生部门最新统计显示，英格兰家庭医生向病人处方抗生素剂量大幅下降。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
