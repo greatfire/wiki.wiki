@@ -75,7 +75,7 @@
 </h2>
 <p>博客？和尚？同性恋？大学教授？谁是下一个谋杀目标？孟加拉这个传统上温和的穆斯林国家是否成了激进团伙志在必夺的阵地？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_china_us_steel" target="bbc-mirror">美国再祭出钢材“双反”重关税　中国斥搞贸易保护</a>
 </h2>
