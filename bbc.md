@@ -27,19 +27,19 @@
 </h2>
 <p>美国政府报告说，美国核武器部队仍在使用上世纪70年代常见的计算机系统和8英寸软盘。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_taiwan_tsai_ddp_chair" target="bbc-mirror">蔡英文以总统身份再次接任民进党主席</a>
 </h2>
 <p>蔡英文发表讲话指出，“解决问题需要的是长远的视野、理性的思考、有效的沟通，才能把改革的能量放到最大，把冲击缩到最小。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_china_foxconn_robots" target="bbc-mirror">富士康机器人取代人力 工厂员工减6万</a>
 </h2>
 <p>台企富士康在中国昆山的工厂引入机器人作业，成功替代了约6万名员工，成功减少人力成本，但也引发舆论对工人失业潮的担忧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160525_uk_pollution_stillbirth" target="bbc-mirror">研究:空气污染可能增加死产风险</a>
 </h2>
