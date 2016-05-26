@@ -87,13 +87,13 @@
 </h2>
 <p>根据医学期刊《柳叶刀》刊登的研究报告，失业率每增长1个百分点，以及国民保健开支每减少一个百分点癌症死亡病例就有上升。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_cancer_financial_crisis" target="bbc-mirror">研究：金融危机导致全球癌症死亡率大增</a>
 </h2>
 <p>根据医学期刊《柳叶刀》刊登的研究报告，失业率每增长1个百分点，以及国民保健开支每减少一个百分点癌症死亡病例就有上升。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_ana_tsai_ingwen_beijing_reaction" target="bbc-mirror">观察：大陆“文攻武吓” 蔡英文如何动作？</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>阅读从来都是生活的一部分，图书馆延伸到社区中，是一件好事，但却没能发挥出好效果，社区图书室遇冷的新闻频频出现，令人十分惋惜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
