@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_south_sea_china_deal" target="bbc-mirror">菲律宾总统阿基诺称中国违反“南海协议”</a>
+</h2>
+<p>菲律宾总统阿基诺指责中国占领南海的黄岩岛，是违反了由美国居中协调的“协议”。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_ireland_canada_ambassador" target="bbc-mirror">悼念仪式上 加拿大大使挺身阻挡抗议者</a>
 </h2>
 <p>在纪念1916年爱尔兰“复活节起义”阵亡英军将士的仪式上，加拿大驻爱尔兰大使维克尔斯挺身而出，阻挡一名无礼的抗议者。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>德国研究人员开发出人工神经系统教机器人感知疼痛，对潜在的危险迅速做出反应，而且将保护与它一起工作的人类同伴。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_china_usvietnam" target="bbc-mirror">中国军方：美国对华武器禁运是冷战思维</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>太阳能飞机“阳光动力二号”（Solar Impulse 2）经过近17个小时的飞行，航程1044公里，完成了环球航行的13段航程。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_china_g7_summit" target="bbc-mirror">中国外长王毅: 希望G7成员管好自己的事情</a>
 </h2>
 <p>七国集团（G7）在日本召开峰会之际，中国外交部长王毅呼吁他们“管好自己的事情”。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160526_oil_price_50_dollars" target="bbc-mirror">国际原油价格今年首次升过50美元</a>
-</h2>
-<p>伴随供应干扰和全球需求增加继续推动复苏，国际原油价格2016年首次超过50美元一桶。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
