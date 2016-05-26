@@ -99,7 +99,7 @@
 </h2>
 <p>本周访问广岛的美国总统奥巴马已明确表示不会就二战原子弹轰炸而道歉，但是日本人民真的对此有要求吗？BBC驻日本记者大井真理子从广岛报道。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_g7_summit" target="bbc-mirror">G7峰会于日本伊势志摩正式开始</a>
 </h2>
