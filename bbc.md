@@ -45,19 +45,19 @@
 </h2>
 <p>今年以来，全球钢铁价格不断下跌。其中，欧洲和美国的钢铁厂商将不振的市场和下跌的收入归咎于廉价出口的中国钢铁生产商。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_malaysian_twin_foetus" target="bbc-mirror">马来西亚医生从15岁男孩体内取出寄生胎</a>
 </h2>
 <p>这种现象在医学上被称为“寄生胎”，也被称为“胎内胎”，据信这也是在马来西亚首次出现此类病例的报告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160525_cuba_privatebusiness" target="bbc-mirror">古巴批准中小企业私营合法化</a>
 </h2>
 <p>古巴政府宣布，该国正承认小型和中型的私营企业合法化经营。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_ai_weiwei_palestine_israel_refugees" target="bbc-mirror">艾未未拍难民纪录片　展览被以色列取消</a>
 </h2>
