@@ -33,13 +33,13 @@
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港“占中”被殴示威者曾健超袭警及拒捕罪名成立</a>
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_hiroshima_apology" target="bbc-mirror">奥巴马访日：广岛人民真的想要得到道歉吗？</a>
 </h2>
