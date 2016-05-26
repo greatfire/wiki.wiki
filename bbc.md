@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2016/05/160526_twletter_tsai_new_tw-policy" target="bbc-mirror">台湾来鸿：马规蔡英文不随</a>
+</h2>
+<p>蔡英文就职不到一周，新政府抛出一连串的新政策构想，充份展现出“马规蔡不随”的态势，更呈现出“外冷内热”的英式施政节奏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_hongkong_ken_tsang_verdict" target="bbc-mirror">香港占中被殴示威者曾健超　袭警、拒捕罪名成立</a>
 </h2>
 <p>香港一所法院裁定，于“占领中环”示威期间怀疑被七名警员殴打的示威者曾健超袭警及拒捕罪有罪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160525_ai_weiwei_palestine_israel_refugees" target="bbc-mirror">艾未未拍难民纪录片　展览被以色列取消</a>
 </h2>
 <p>为拍摄记录片，艾未未5月8日到达以色列，在那里他访问了加沙和西岸，但他没有得到同以色列官员的会面的机会，另外特拉维夫博物馆取消了他的艺术展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160525_interview_gary_king_50_cents_army" target="bbc-mirror">对话哈佛教授：五毛党发帖意在“转移焦点”</a>
-</h2>
-<p>研究网络上发帖宣传中共的“五毛党”的哈佛大学教授称，发帖目的在于转移公众注意力，而非讨论争议话题或是嘲讽其他国家。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
