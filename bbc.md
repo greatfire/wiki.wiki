@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_china_central_bank_media" target="bbc-mirror">中国央行谴责一些外媒对其货币政策报道</a>
+</h2>
+<p>中国人民银行今日发布消息，批评一些外媒对中国货币政策报道“捏造事实，误导市场舆论”。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应忘记</a>
+</h2>
+<p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 南京更不该忘</a>
 </h2>
 <p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
@@ -124,18 +136,6 @@
 <p>中国被指在输美钢铁贸易中有盗取商业机密和操控价格行为，美国国际贸易委员会（ITC）宣布展开调查，中国商务部批评这是贸易保护主义。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活69年去世</a>
-</h2>
-<p>日本东京武藏野市动物园所饲养的母象“花子”以69岁高寿去世。由于花子陪伴数代日本人成长，死讯传出后，日本网民纷纷在社交网站悼念。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活了69年去世</a>
-</h2>
-<p>日本东京武藏野市动物园所饲养的母象“花子”以69岁高寿去世。由于花子陪伴数代日本人成长，死讯传出后，日本网民纷纷在社交网站悼念。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
