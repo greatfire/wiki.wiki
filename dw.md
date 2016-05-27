@@ -191,7 +191,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IvJM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戈尔巴乔夫被禁止入境乌克兰</a>
 </h2>
@@ -363,7 +363,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。 </em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年最大规模召回 上汽通用“中标”</a>
 </h2>
@@ -496,7 +496,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾尔多安发出威胁后 欧盟反映冷淡</a>
 </h2>
