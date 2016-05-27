@@ -63,7 +63,7 @@
 </h2>
 <p>英国首相卡梅伦宣布，英国将向地中海派遣一艘皇家海军战舰，帮助打击在利比亚的武器走私活动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_trump_mask" target="bbc-mirror">视频：中国工厂趁美国大选大发特朗普财</a>
 </h2>
