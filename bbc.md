@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_g7_brexit_risk_global_growth" target="bbc-mirror">七国集团峰会公报警告英国脱欧将给全球增长带来风险</a>
+</h2>
+<p>七国集团（G7）峰会公报警告说，英国如果决定退出欧盟将给“全球增长构成风险”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会拒绝媒体自由团体认证申请</a>
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会否决媒体自由团体认证申请</a>
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_usa_steel_import_clash" target="bbc-mirror">中美就低价钢铁贸易问题再度交锋</a>
+</h2>
+<p>中国被指在输美钢铁贸易中有盗取商业机密和操控价格行为，美国国际贸易委员会（ITC）宣布展开调查，中国商务部批评这是贸易保护主义。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">奥巴马: 特朗普对国际事务既无知又傲慢</a>
 </h2>
 <p>美国总统奥巴马说，竞争民主党总统候选人提名的特朗普（又译：川普）做出的竞选誓言，的确让外国领袖们感到不安。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_france_strlkes" target="bbc-mirror">法国罢工持续 能源运输业受到严重影响</a>
-</h2>
-<p>在当地的记者说，法国将在两星期后主办欧洲杯足球赛，法国政府目前受到压力，需要作出让步。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_indonesia_child_law" target="bbc-mirror">印尼批准对强奸儿童的犯人执行死刑法令</a>
-</h2>
-<p>印尼总统签署紧急法令，批准加重严惩强奸儿童的罪犯，包括对他们执行死刑或化学阉割。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
