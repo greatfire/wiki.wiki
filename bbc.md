@@ -27,7 +27,7 @@
 </h2>
 <p>西藏流亡政府领袖宣誓就职之际，达赖喇嘛警告说，流亡藏人内部日益分裂，并说藏人的道德“退步”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_us_carter_southsea_china" target="bbc-mirror">美防长：中国正在建一道自我孤立的长城</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国发现首例对抗生素最后一道防线 --粘杆菌素 -- 有抗药性的感染病例。官员们警告说，全世界接近走到抗生素“这条路的尽头”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_china_central_bank_media" target="bbc-mirror">中国央行谴责一些外媒对其货币政策报道</a>
 </h2>
