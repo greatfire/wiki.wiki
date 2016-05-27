@@ -21,13 +21,13 @@
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
 </h2>
 <p>欧盟决定进一步制裁朝鲜，惩罚平壤政府无视联合国安理会的决议，继续发展核计划及试射导弹。制裁措施包括贸易、金融、投资和交通运输等领域。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_zika_virus_scientist_letter" target="bbc-mirror">寨卡病毒：逾百专家促巴西奥运延期或易地举行</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部长卡特说，中国继续在南海扩张军事力量和侵入美国企业的网络，会令中国自我孤立于世界。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_future_transport_china" target="bbc-mirror">视频：中国研发“立体巴士”惊艳世界</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国涉及回民和伊斯兰教的网络争论似乎逊于西方的“穆斯林恐惧”，英国有人渲染本土穆斯林威胁，将伦敦成为“伦敦斯坦”......</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_tarot" target="bbc-mirror">英国一杀人犯在玩塔罗牌占卜时认罪</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>前切尔西主教练何塞·穆里尼奥获正式确认入主曼联，未来三年帅领这支英超劲旅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160527_press_china_moody" target="bbc-mirror">英媒：穆迪担忧中国企业财务前景恶化</a>
 </h2>
 <p>《金融时报》报道，评级机构穆迪指中国企业的财务前景正以创纪录的速度恶化,《每日电讯报》报道说，中国最近推出一个广告，被指具有种族歧视味道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_mass_rape_video_brazil" target="bbc-mirror">巴西少女遭轮奸视频上网流传 举国震惊</a>
 </h2>
