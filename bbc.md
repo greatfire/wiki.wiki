@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160527_mourinho_mu" target="bbc-mirror">足球：穆里尼奥正式成为曼联主教练</a>
+</h2>
+<p>前切尔西主教练何塞·穆里尼奥获正式确认入主曼联，未来三年帅领这支英超劲旅。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_mass_rape_video_brazil" target="bbc-mirror">巴西少女遭轮奸视频上网流传 举国震惊</a>
 </h2>
 <p>巴西警方通缉30多名涉嫌轮奸一位少女并把作案录像视频上传社交网站的男子，包括受害者男友。此案震惊巴西全国，网民抨击“强奸文化”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国通用汽车与中国国有企业上汽集团合作生产的多款车型因引擎机件有问题而被召回，中国媒体指这是中国今年至目前为止最大的一次召回行动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_g7_brexit_risk_global_growth" target="bbc-mirror">七国集团峰会公报警告英国脱欧将给全球增长带来风险</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国净移民逾33万 仅次于最高记录</a>
 </h2>
 <p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_children_word_refugee" target="bbc-mirror">作文竞赛：“难民”成为年度儿童热门词汇</a>
-</h2>
-<p>英国牛津大学出版社在BBC组织的一项作文竞赛活动中分析了12万篇儿童撰写的500字参赛短文，宣布“难民”（refugee）一词为今年的“年度儿童词汇”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
