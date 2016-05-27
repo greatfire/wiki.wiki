@@ -39,7 +39,7 @@
 </h2>
 <p>在纪念1916年爱尔兰“复活节起义”阵亡英军将士的仪式上，加拿大驻爱尔兰大使维克尔斯挺身而出，阻挡一名无礼的抗议者。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_germany_robot_pain" target="bbc-mirror">科学家教机器人感知疼痛并作出反应</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>当选菲律宾第16任总统的杜特尔特对南海争端似乎有着不同于阿基诺三世的看法。在竞选过程中，他不仅对中菲双边谈判持开放态度，还公开表示希望中国能参与菲律宾的基础设施建设。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国去年净移民逾33万 仅次于最高记录</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>英国牛津大学出版社在BBC组织的一项作文竞赛活动中分析了12万篇儿童撰写的500字参赛短文，宣布“难民”（refugee）一词为今年的“年度儿童词汇”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_windbreaker_xijinping_fashion" target="bbc-mirror">官场服装文化：中山装、西装和“习夹克”</a>
 </h2>
 <p>近年来深色夹克成了中国高层领导最常穿的服装，有评论将这种服装称为“习（近平）夹克”。中国官方服装风格与时俱进，折射出社会变化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_cancer_financial_crisis" target="bbc-mirror">研究：金融危机导致全球癌症死亡率增加</a>
 </h2>
