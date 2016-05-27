@@ -32,7 +32,7 @@
 </h2>
 <p>在韩国各地，许多人都认为呼呼旋转的电扇可以致人死亡。致死的原理则五花八门，包括抽窒息、致人体温过低进而导致器官衰竭等。韩国政府甚至也为这种理论背书。                    Illustration by Tamara Shopsin; Photo by donnichols/istock                                        在韩国，人们认为哪种小家电可以致人死亡？(A)微波炉(B)搅拌器(C)电风扇(D)便携式CD播放器正确答案是C。这听起来像是《X档案》里的剧情：据说人们就因为开着电扇吹了一整夜，然后死掉了。不过在韩国各地，许多人都认...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27aristotle/" target="nyt-mirror">考古学家称发现亚里士多德陵墓</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>据称，奥巴马在1月卸任后，将搬至华盛顿富人区一栋价值约600万美元的豪宅，直至大女儿高中毕业。该社区非常隐秘和安静，很多政要也居住于此，并常常举办私人派对。                Gabriella Demczuk for The New York Times                这个位于卡洛拉马的宅邸将是奥巴马明年离任后和家人居住的地方。它占地8200平方英尺，有9个卧室。                                    Gabriella Demczuk for The New York Times                    搬家后，奥巴...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160527/c27chinaethnic/" target="nyt-mirror">访谈：新疆西藏动荡与民族抗议的根源</a>
 </h2>
