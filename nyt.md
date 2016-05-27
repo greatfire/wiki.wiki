@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160527/t27xp-climate/" target="nyt-mirror">好莱坞气候灾难片里的场景离我们还远吗？</a>
+</h2>
+<p>被侵蚀的巨石阵、沉没的威尼斯、缓缓消失的自由女神像及其他世界遗产，这些画面经常出现在气候灾难片中。然而联合国最新一份报告显示，气候变化可能会让这些变成现实。                Andrew Testa for The New York Times                巨石阵。                                    Andrea Wyner for The New York Times                    威尼斯大运河。                                        Todd Heisler/...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">直播：奥巴马访问广岛</a>
 </h2>
 <p>奥巴马今日开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的美国总统。《纽约时报》在这里对奥巴马此行进行网络直播。                Doug Mills/The New York Times                周五，总统奥巴马和日本首相安倍晋三及其他国家领导人在日本伊势志摩参加G7峰会。                奥巴马今日访问日本广岛，成为首位到访这里的在任美国总统。1945年8月5日，美军向广岛投下了原子弹。奥巴马此前已明确表示，他不会对美国对日本使用原子弹的决定道歉。他希望这次访问能够推动其遏制全球核武器储备的努力。他在周四晚间强调，此行的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160418/t18ivanka1/" target="nyt-mirror">在竞选和生意中，特朗普离不了的女人</a>
 </h2>
 <p>伊万卡·特朗普是唐纳德·特朗普的大女儿。他们亲密无间，不在一起时会每天通话五次。在家族公司，她的权力无人企及。而她的沉稳老练，也是特朗普竞选事业的重要助力。                Damon Winter/The New York Times                唐纳德·J·特朗普带着女儿伊万卡·特朗普参加2月8日在新罕布什尔州曼彻斯特市举行的竞选集会。                                    Eric Thayer for The New York Times                    伊万卡·特朗普和哥哥小唐纳德·特朗普（左）、继...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150821/t21roofs/" target="nyt-mirror">屋顶成为纽约的时尚聚会场所</a>
-</h2>
-<p>纽约的摩天大厦纷纷打造屋顶的风景，推出餐厅、酒吧、雪茄休息室和花园等游乐设施，当然还有适合远眺的观景台。高空狂欢的背后既有宾客盈门的希望，也有一丝隐忧。                Michael Appleton for The New York Times                世贸中心一号楼的观景台揭幕当天，3岁的菲利克斯·迈因霍夫趴在空中，欣赏身下的风景。                                    Nicole Bengiveno/The New York Times                    派恩街70号大厦的顶上将有四层楼用于餐饮服...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
