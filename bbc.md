@@ -21,13 +21,13 @@
 </h2>
 <p>巴西警方通缉30多名涉嫌轮奸一位少女并把作案录像视频上传社交网站的男子，包括受害者男友。此案震惊巴西全国，网民抨击“强奸文化”。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_symantec_northkorea" target="bbc-mirror">朝鲜黑客偷盗银行？网络公司展开调查</a>
 </h2>
 <p>国际顶级的网络安全公司赛门铁克正在调查最近几个月数国银行网络遭到袭击是否与朝鲜黑客有关。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_hiroshima" target="bbc-mirror">奥巴马访问广岛 原爆幸存者后代怎么说？</a>
 </h2>
