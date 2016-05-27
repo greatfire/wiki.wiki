@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_philippine_china" target="bbc-mirror">菲律宾扣押一“涉嫌非法入侵中国渔船”</a>
+</h2>
+<p>菲律宾当地媒体周五（5月27日）称，菲律宾两艘海岸警卫队船在吕宋岛附近海域截获一艘“非法侵入和捕捞的中国渔船”，扣押船上10人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_racist-ad" target="bbc-mirror">黑皮肤成白皮肤？洗衣液广告引种族歧视争议</a>
+</h2>
+<p>中国一个洗衣产品的广告在社交媒体上引起种族歧视的争议。国际媒体亦纷纷报道该事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_uk_warship_libya" target="bbc-mirror">G7峰会：英国称将向利比亚派出一艘战舰</a>
 </h2>
 <p>英国首相卡梅伦宣布，英国将向地中海派遣一艘皇家海军战舰，帮助打击在利比亚的武器走私活动。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_germany_robot_pain" target="bbc-mirror">科学家教机器人感知疼痛并作出反应</a>
 </h2>
 <p>德国研究人员开发出人工神经系统教机器人感知疼痛，对潜在的危险迅速做出反应，而且将保护与它一起工作的人类同伴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_china_usvietnam" target="bbc-mirror">中国军方：美国对华武器禁运是冷战思维</a>
-</h2>
-<p>中国国防部新闻发言人针对美国全面解除对越南武器禁运一事表示，美方应当摒弃冷战思维，停止不合时宜的做法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_rodrigo_duterte" target="bbc-mirror">观点：菲律宾新总统 中菲关系的转机？</a>
-</h2>
-<p>当选菲律宾第16任总统的杜特尔特对南海争端似乎有着不同于阿基诺三世的看法。在竞选过程中，他不仅对中菲双边谈判持开放态度，还公开表示希望中国能参与菲律宾的基础设施建设。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

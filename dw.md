@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IvJM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戈尔巴乔夫被禁止入境乌克兰</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）乌克兰国家安全局证实，前苏联党和国家领导人戈尔巴乔夫（Michail Gorbatschow）被禁止入境乌克兰，暂时为期5年。乌克兰国家安全局（SBU）公布消息称，戈尔巴乔夫被禁止入境的主要原因是他公开支持克里姆林宫兼并克里米亚。</p>
+<p>
+2014年春季，克里米亚半岛举行了一次备受争议的公决之后被俄罗斯兼并。乌克兰政府和西方国家都认为俄罗斯此举违反国际法并继续将克里米亚视为乌克兰的一部分。</p>
+<p>
+上周末，前苏联领导人戈尔巴乔夫对苏联的这一举措表示支持。这位诺贝尔和平奖得主在接受英国《星期日泰晤士报》的采访时表示，"如果他处于类似的境况，他也会采取同样的行动。"他强调，"我永远支持人民的自由意愿，况且大多数克里米亚人都赞成加入俄罗斯。"</p>
+<p>
+<b>不打算前往乌克兰</b></p>
+<p>
+对于他因这一表态而被乌克兰禁止入境，现年85岁的戈尔巴乔夫反应淡定。他向俄新社表示："我现在不会去那里，将来也不会去。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19286548/18527823" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18527823_401,00.jpg" alt="Vertragsunterzeichnung zur Deutschen Einheit in Moskau 1990" title="1990年科尔与戈尔巴乔夫在莫斯科就德国统一签署相关协议"></a>
+<p>1990年科尔与戈尔巴乔夫在莫斯科就德国统一签署相关协议</p>
+</div> <p>
+戈尔巴乔夫被认为是促进德国重新统一的开路先锋之一。1980年底，他领导着前苏维埃共和国开始了坦诚和深刻的改革。但是许多俄罗斯人批评戈尔巴乔夫是前苏联的掘墓人。</p>
+<p>
+<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iv3q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国对G7声明表示“强烈不满”</a>
 </h2>
 <p>
@@ -87,7 +115,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IvJ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡总裁对美的增持表示乐观</a>
 </h2>
@@ -117,7 +145,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IvBv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：特朗普向白宫挺进</a>
 </h2>
@@ -850,90 +878,6 @@ T.I.的经纪人不愿对此事发表看法，仅表示交由警方处理。</p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IuYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将出访巴拿马、巴拉圭</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾新任外长李大维在台北向立法院委员表示，蔡英文首次出访可能按惯例经停美国，不过相关安排还在进行中。</p>
-<p>
-李大维表示，蔡英文将出席下月的巴拿马运河扩建竣工通航典礼。预计北京方面也将派代表出席该典礼。</p>
-<p>
-目前，台湾的邦交国为22个，其中多数为中美洲、加勒比海、非洲和南太平洋国家。</p>
-<p>
-有观察家认为，预计北京将进一步压缩台北的外交空间，从而向蔡英文施加压力。周三（5月25日），中国国台办发言人马晓光表示，蔡英文在两岸关系性质问题上"采取模糊态度"，"没有明确承认'九二共识'"，"没有提出确保两岸和平稳定发展的具体办法"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%AF%B9%E9%87%8D%E5%90%AF%E4%B8%A4%E5%B2%B8%E8%B4%A7%E8%B4%B8%E8%B0%88%E5%88%A4%E6%B2%A1%E6%9C%89%E6%97%B6%E9%97%B4%E8%A1%A8/a-19282035" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾对重启两岸货贸谈判“没有时间表”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾新任经济部长在上任后首场记者会表示，重启两岸货品贸易谈判“没有时间表”。国台办对台湾总统蔡英文在就职典礼上未提“九二共识”表达不满，认为两岸关系是“绕不开的必答题”，没有模糊空间。 (25.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%BC%A0%E5%BE%B7%E6%B1%9F%E8%AE%AD%E8%AF%9D%E4%B8%8E%E8%94%A1%E8%8B%B1%E6%96%87%E6%BC%94%E8%AE%B2/a-19275969" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：张德江训话与蔡英文演讲</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有评论认为，张德江访港训话反映中共与香港主流存在鸿沟，而蔡英文就职演讲则着重民意基础。 (22.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%97%B6%E4%BB%A3%E6%AD%A3%E5%BC%8F%E5%B1%95%E5%BC%80/a-19274601" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文时代正式展开</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾新总统蔡英文520宣誓就职，她的演说内容，尤其是众所瞩目的两岸关系论述，充分展现了她理性与冷静的谈判者特色，形同向世界宣告蔡英文时代正式展开。 (21.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%B1%E8%81%8C%E6%BC%94%E8%AF%B4%E9%87%8A%E6%94%BE%E5%96%84%E6%84%8F/a-19274578" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：蔡英文就职演说释放善意？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前民进党中国事务部主任严建发称：蔡英文就职演说已对北京传递善意，但两岸关系如"香港脚":只能如此，无法根治。 (21.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%B1%E8%81%8C%E6%BC%94%E8%AF%B4%E9%9B%B6%E6%84%8F%E5%A4%96/a-19274567" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：蔡英文就职演说“零意外”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国民党智库“国家政策研究基金会”专家李正修认为蔡英文的就职演说，没有“大惊奇”，但也不令人失望。 (21.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%AF%B9%E4%BA%8E%E5%8C%97%E4%BA%AC%E6%9D%A5%E8%AF%B4%E8%BF%99%E6%98%AF%E4%B8%80%E7%A7%8D%E5%AE%A3%E6%88%98/a-19273789" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访:"对于北京来说，这是一种宣战"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾新任总统蔡英文已经发表了就职演说。在德国台湾问题专家卜约翰（Johannes Buckow）看来，蔡英文的演讲是“政治上走钢丝”的动作；北京方面可能很快就会让蔡英文付出相应的代价。 (20.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>美联社分析认为，如果北京再次出手"拉拢"台湾现有邦交国，将被视为大陆对蔡英文政府采取强硬立场的信号。</p>
-<p>
-今年3月，北京正式与非洲小国冈比亚建交，此举被视为大陆方面或有迹象放弃过去八年马英九执政期间两岸"外交休兵"的默契。冈比亚已于2013年与台湾断交。</p>
-<p>
-不过，北京并未阻碍台北参加本周在日内瓦举行的世卫组织大会。此前，台湾卫福部长林奏延向世卫组织秘书长陈冯富珍递信，表明台湾出席该年度会议与"一中原则"无关。</p>
-<p>
-据中国官方新华社报道，国台办主任张志军周四（5月26日）在北京会见台湾工商团体秘书长联谊会参访团时表示，"台独"没有前途。"搞'台独'，不论以任何形式，必然会损害两岸关系，损害两岸经济交流合作和台湾企业利益。"张志军表示："有人说要重视台湾普遍民意，台湾民众因特殊的历史遭遇和社会环境形成的心态和感受可以理解，但是，台湾社会也应了解和重视13.7亿大陆民众的感受。"</p>
-<p>
-据台湾中央社报道，台湾行政院陆委会回应说，蔡英文总统承诺建立一致性、可预测且可持续的两岸关系，根据中华民国宪法、两岸人民关系条例及相关法律，处理两岸事务，同时秉持超越党派的立场，遵循民主原则及台湾普遍民意的选择为依归，致力确保两岸关系维持和平稳定的现状。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
