@@ -110,7 +110,7 @@
 </h2>
 <p>像毛泽东的中山装一样，习近平时常穿着的藏青色防风夹克已经成了他的服装符号。它款式亲民，不炫耀奢华，又展现出日理万机的高效形象，在官场流行起来。                Ma Zhancheng/Xinhua, via Associated Press                二月，习近平在北京视察中央电视台的总控中心。他穿的这种夹克展现的是一种日理万机、绝对不光芒四射的形象。                                    Lan Hongguang/Xinhua, via Getty Images                    二月，中国国家主席习近...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古复交后，偷渡者为何越来越多</a>
 </h2>
