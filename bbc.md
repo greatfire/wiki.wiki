@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_uk_warship_libya" target="bbc-mirror">G7峰会：英国称将向利比亚派出一艘战舰</a>
+</h2>
+<p>英国首相卡梅伦宣布，英国将向地中海派遣一艘皇家海军战舰，帮助打击在利比亚的武器走私活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_trump_mask" target="bbc-mirror">视频：中国工厂趁美国大选大发特朗普财</a>
+</h2>
+<p>中国浙江一间面具厂大量制作和销售特朗普、希拉里等总统竞选人的面具。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160527_mourinho_mu" target="bbc-mirror">足球：穆里尼奥正式成为曼联主教练</a>
 </h2>
 <p>前切尔西主教练何塞·穆里尼奥获正式确认入主曼联，未来三年帅领这支英超劲旅。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_rodrigo_duterte" target="bbc-mirror">观点：菲律宾新总统 中菲关系的转机？</a>
 </h2>
 <p>当选菲律宾第16任总统的杜特尔特对南海争端似乎有着不同于阿基诺三世的看法。在竞选过程中，他不仅对中菲双边谈判持开放态度，还公开表示希望中国能参与菲律宾的基础设施建设。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国去年净移民逾33万 仅次于最高记录</a>
-</h2>
-<p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国净移民逾33万 仅次于最高记录</a>
-</h2>
-<p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
