@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾总统阿基诺指责中国占领南海的黄岩岛，是违反了由美国居中协调的“协议”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_ireland_canada_ambassador" target="bbc-mirror">悼念仪式上 加拿大大使挺身阻挡抗议者</a>
 </h2>
