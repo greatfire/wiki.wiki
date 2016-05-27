@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
+</h2>
+<p>欧盟决定进一步制裁朝鲜，惩罚平壤政府无视联合国安理会的决议，继续发展核计划及试射导弹。制裁措施包括贸易、金融、投资和交通运输等领域。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_zika_virus_scientist_letter" target="bbc-mirror">寨卡病毒：逾百专家促巴西奥运延期或易地举行</a>
 </h2>
 <p>寨卡病毒危机蔓延，一百多名世界知名的科学家联名要求，在巴西里约举行的奥运会应该延期或者改到其他地方。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_symantec_northkorea" target="bbc-mirror">朝鲜黑客偷盗银行？网络公司展开调查</a>
 </h2>
 <p>国际顶级的网络安全公司赛门铁克正在调查最近几个月数国银行网络遭到袭击是否与朝鲜黑客有关。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_hiroshima" target="bbc-mirror">奥巴马访问广岛 原爆幸存者后代怎么说？</a>
-</h2>
-<p>广岛是二战时美国投下首枚原子弹的城市。原爆幸存者的后代是否要求奥巴马代表美国道歉呢？</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
