@@ -57,7 +57,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv3q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7首脑宣言吁和平解决南海争端</a>
 </h2>
@@ -124,7 +124,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾尔多安发出威胁后 欧盟反映冷淡</a>
 </h2>
@@ -195,7 +195,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IuvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：玻璃人</a>
 </h2>
