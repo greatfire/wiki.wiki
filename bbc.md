@@ -21,13 +21,13 @@
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会否决媒体自由团体认证申请</a>
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活69年去世</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>德国研究人员开发出人工神经系统教机器人感知疼痛，对潜在的危险迅速做出反应，而且将保护与它一起工作的人类同伴。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_china_usvietnam" target="bbc-mirror">中国军方：美国对华武器禁运是冷战思维</a>
 </h2>
