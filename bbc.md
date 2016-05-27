@@ -21,7 +21,7 @@
 </h2>
 <p>中国人民银行今日发布消息，批评一些外媒对中国货币政策报道“捏造事实，误导市场舆论”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应忘记</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国通用汽车与中国国有企业上汽集团合作生产的多款车型因引擎机件有问题而被召回，中国媒体指这是中国今年至目前为止最大的一次召回行动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_g7_brexit_risk_global_growth" target="bbc-mirror">七国集团峰会公报警告英国脱欧将给全球增长带来风险</a>
 </h2>
