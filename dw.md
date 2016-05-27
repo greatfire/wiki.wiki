@@ -17,6 +17,108 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iv3q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国对G7声明表示“强烈不满”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）七国集团领导人周五（5月27日）在日本伊势志摩通过首脑宣言，对世界经济面临的风险感到担忧，并誓言推动更强劲及可持续的增长。</p>
+<p>
+G7领导人在结束为期两日的峰会后发表声明，一致认为应致力避免"货币竞贬"，反对震荡的汇率走势。声明指出，"全球增长依旧迟缓而且低于潜能，增长疲弱的风险继续存在"，追求全球增长是我们的当务之急。</p>
+<p>
+这意味着美国和华盛顿之间达成妥协，此前日本曾威胁阻止日元急涨，美国则反对市场干预。</p>
+<p>
+七国集团首脑还承诺在经济政策上采取合作性方针，运用灵活支出策略提振就业率并提高民众对经济的信心，借此刺激并支撑疲软的经济。</p>
+<p>
+<b>难民问题是"全球性挑战"</b></p>
+<p>
+G7声明表示，大规模的难民潮是"全球性挑战"，需要一个全球性的答案。"我们将致力提高全球性援助，以满足难民及接纳他们的社区的立即及长期需求。"七国领导人认为，各国应共同解决导致难民出逃的根本原因，如冲突、国际动荡及环境发展问题。国际社会必须致力避免冲突并提升社会稳定，寻找减少贫穷、建立良好政府领导层及法制的方针。</p>
+<p>
+德国总理默克尔形容此次峰会相当成功，并宣布各方同意拨款40.3亿美元支援伊拉克。这笔资金的目的是打击恐怖主义并解决造成移民的原因。</p>
+<p>
+<b>南海争端应和平解决</b></p>
+<p>
+鉴于亚洲海洋局势不断升级，G7声明还呼吁和平解决争端。声明并未直接点名个别国家，但指出："我们对东海和南海的情况表示关切，并强调和平管理及解决争端的重要性。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285586/19130963" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19130963_404,00.jpg" alt="China Peking Hua Chunying , a Chinese Foreign Ministry spokeswoman" title="中国外交部发言人华春莹"></a>
+<p>中国外交部发言人华春莹</p>
+</div> 
+<p>
+成员国包括美国、日本、英国、法国、德国、意大利和加拿大的七国集团重申和平解决争端的重要性，此外还应尊重"航行及飞跃的自由权利"。G7领导人表示，对海洋主权的声索应该依照国际法进行，避免"可能增加紧张局势的片面行动"，"不以武力或威慑手段主张诉求"。</p>
+<p>
+对此，中国外交部发言人华春莹周五在例行记者会上表示，中方对日本和G7的做法表示强烈不满。</p>
+
+<p>
+“此次日本主办G7峰会，炒作南海问题，渲染紧张局势，不利于南海局势的稳定，也不符合G7作为发达国家经济治理平台的身份。中方对日本和G7作法表示强烈不满。希望G7各方本着客观公正的立场和态度，恪守在有关领土争议问题上不持立场的承诺，停止发表不负责任的言论，多做有利于地区和平稳定的事。”</p>
+<p>
+她强调：“中方在南海开展的有关活动完全是主权范围内的事，正当合法，无可非议。中方一向坚定维护南海航行和飞越自由，但航行自由不等于横行自由，中方坚决反对个别国家打着航行自由的幌子抹黑中国。”</p>
+
+<p>
+<b>俄罗斯或面临更严厉制裁</b></p>
+<p>
+在俄罗斯问题上，七国集团作出强硬表态。自2年前俄罗斯并吞克里米亚半岛后，该国便被八国集团除名。</p>
+<p>
+G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限制措施的准备，在必要时让俄罗斯付出更高的代价。"七国集团领导人表示，若俄罗斯不愿参与解决乌克兰东部冲突，将对其实施更多制裁措施。只有当明斯克和平协议在乌克兰被顺利落实，才会取消制裁。</p>
+<p>
+在俄罗斯-乌克兰冲突的背景下，美国及欧盟已逐步对莫斯科政府实施制裁。制裁行动的导火索是2014年俄罗斯并吞乌克兰领土克里米亚，以及该国被指责向乌克兰东部的亲俄分离分子提供军事支持。今年六月，欧盟将决定是否延长对俄罗斯的经济制裁。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285586/19285540" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19285540_401,00.jpg" alt="Japan G7 Gipfel Tusk Merkel" title="德国总理默克尔在日本伊势志摩出席G7峰会"></a>
+<p>德国总理默克尔在日本伊势志摩出席G7峰会</p>
+</div> 
+<p>
+<b>支持英国留欧</b></p>
+<p>
+英国是否脱欧也成为七国集团关注的议题。英国即将在6月23日举行公投，决定是否脱离欧盟。G7领导人警告，英国脱欧将会对全球贸易及投资，以及它们所创造的就业机会带来不利影响，对经济增长构成严重风险。</p>
+<p>
+德国总理默克尔表示，英国脱欧问题并非正式讨论议题，决定权在英国。"但与会各国都发出信号，希望英国继续作为欧盟的一份子。"</p>
+<p>
+英国首相卡梅伦已经对脱欧的可能后果发出一系列警告，并游说各方支持留在欧盟。近期的民调显示，过半民众支持留欧。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IvJ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡总裁对美的增持表示乐观</a>
+</h2>
+<p>
+<p>
+（德国支声中文网）德国机器人制造公司库卡集团（Kuka）总裁劳伊特（Till Reuter）周五在全体股东大会上，再次对
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%8B%9F%E6%8E%A7%E8%82%A1kuka%E4%BA%8B%E5%85%B3%E5%BE%B7%E5%9B%BD%E5%9B%BD%E5%AE%B6%E6%88%98%E7%95%A5/a-19266827">中国美的集团(Midea Group）有意以高价收购其股份</a>表达乐观态度。</p>
+<p>
+劳伊特在位于奥格斯堡的总部对股东表示，美的集团的提案将能为库卡带来战略支持，尤其是能对库卡进军中国市场提供帮助。"我们的战略目标是在2020年达到10亿欧元的营业额。一个能支持这个策略，并且提供我们更好进入市场机会的伙伴，将能为库卡带来强大增长动力。"他认为，美的在投资软件开发上也能成为助力。</p>
+<p>
+库卡集团是世界顶级的工业机器人制造商，其机器人在汽车产业中被广泛使用。中国家电制造商美的已持有库卡逾10%的股份，有意增加持股至30%。库卡如今的最大股东福伊特集团（Voith）和德国亿万富豪弗莱德汉姆·洛（Friedhelm Loh）将如何表态成为关键。持有库卡25股权的福伊特集团至今未对美的有意收购股份一事发表意见。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19286527/19286551" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19286551_404,00.jpg" alt="Deutschland Augsburg Till Reuter, Vorstandsvorsitzender der KUKA AG" title="库卡集团总裁劳伊特"></a>
+<p>库卡集团总裁劳伊特</p>
+</div> <p>
+美的集团上周宣布，愿意以每股115欧元的价格将持股比例提升至30%以上。如此一来，库卡公司的市值将增加46亿欧元，而美的也将成为该公司最大股东。</p>
+<p>
+库卡集团总裁劳伊特宣布，将会仔细检视合同中有关企业所在地以及专利权的部分，之后才会寻求与美的集团领导层对话。最后库卡集团董事会议及监事会将会分别向股东就此事表达立场。</p>
+<p>
+劳伊特表示，库卡"代表着德国制造的工业4.0。未来也必须如此"。美的集团表示，无意迁移库卡在奥格斯堡的总部，其厂址和员工人数也不会有所改变，专利权和顾客信息依旧由库卡持有。库卡集团未来几周将致力研究如何在合同中确保上述条件的落实。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IvBv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：特朗普向白宫挺进</a>
 </h2>
 <p>
@@ -57,7 +159,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。 </em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年最大规模召回 上汽通用“中标”</a>
 </h2>
@@ -835,128 +937,6 @@ T.I.的经纪人不愿对此事发表看法，仅表示交由警方处理。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IuRv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台卫福部长WHA发言  自称"中华台北"引关注</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾风传媒周三（5月25日）报道称，卫福部长林奏延当天在本届世界卫生大会（WHA）上发言中，未如预期中针对本届WHA邀请函引发"一个中国原则"的争议，林奏延在发言中未使用"台湾"名称，反而两度提及"中华台北"。</p>
-<p>
-中央社报道指出，对于林奏延并未在演说中说出台湾，民进党立委蔡适应说，这是比较遗憾的地方，离明年的大会还有一年的时间可以努力，希望新政府多做沟通，争取国际支持，在下次的大会，能以台湾为名。时代力量立委林昶佐也表示，林奏延在讲稿中完全自称中华台北，这实在令人失望。</p>
-<p>
-<b>卫福部的解释</b></p>
-<p>
-台湾卫生福利部网站当天发布消息称，林奏延表示，他以台湾在世卫大会正式名称Chinese Taipei 代表发言，致辞中并向与会的各国代表强调台湾人的健康权益及在国际医疗上的努力与贡献，为台湾积极发声。</p>
-<p>
-至于称呼问题，林奏延表示，历来都是并用，这次也一样，没有改变。关键前提是，我们几次对外说明，包括函覆给世界卫生组织（WHO）的信函当中，都已清楚强调，台湾参与（WHA），与任何政治框架并无关联。</p>
-<p>
-<b>是否递交信函表达台湾立场？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283235/19283276" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283276_404,00.jpg" alt="Schweiz WHO World Health Assembly WHA Margaret Chan" title="林奏延感谢了世卫组织干事长陈冯富珍（图中）对推动中华台北持续参与WHA的努力"></a>
-<p>林奏延感谢了世卫组织干事长陈冯富珍（图中）对推动中华台北持续参与WHA的努力</p>
-</div>
-<p>另据中央社的消息，林奏延在约5分钟的英文发言中，首先感谢世卫组织干事长陈冯富珍与秘书处对推动中华台北持续参与WHA的努力；致词稿结语："我吁请WHO及各位会员国支持中华台北的2300万人民，能稳健参与WHO相关会议及活动"。</p>
-<p>
-中央社还指出，有关是否已经向世界卫生组织递交信函，表达台湾立场，林奏延重申，有适切的行动表达立场，维持权益。但对于到底是书面、还是口头，是当面、还是转交，他都不愿回答。</p>
-<p>
-对于有关台湾方面参与世卫大会的问题，中国国台办发言人马晓光25日表示，这是在一个中国原则下做出的特殊安排。</p>
-<p>
-<b>打破</b><b>"</b><b>零互动</b><b>"</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283235/19283268" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283268_404,00.jpg" alt="Schweiz WHO Chinesische Delegierte" title="中方代表"></a>
-<p>中方代表</p>
-</div>
-<p>台湾now新闻24日报道，林奏延和大陆国家卫生和计划生育委员会主任李斌在会场外短暂巧遇，并握手寒喧，打破两岸代表的"零互动"。</p>
-<p>
-now新闻介绍，二人碰面期间，林奏延向李斌称希望两岸未来在卫生议题上，有更多合作机会，但李斌没有特别回应。该媒体还报道，今次是台湾的民进党再度上台后，两岸部长级官员首次在国际场合碰面。林奏延称这是一个专业会议，以专业、务实角度看，会面是非常正常而且自然，个人认为是一种善意。</p>
-<p>
-台湾的行政院发言人童振源回应指握手，只是形式，医疗健康是普世价值，不排斥与各国代表深度交流。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IuKv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:美国取消对越武器禁运有损人权</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>德国《日报》</b>以"巨大的讽刺"为题刊发评论，认为美国取消对越南武器禁运的决定是反人权的。作者同时也指出，在人权问题上，美国反正已经没有什么公信力了。</p>
-<p>
-"在对越南的武器禁运问题上，奥巴马不得不掂量再三。一方面，他要考虑美国的战略以及经济利益，另一方面，他也要考虑保护人权。此前，美国方面维持对越南武器禁运的理由，主要是河内的一党制政权至少关押了100名政治犯。而现在，奥巴马取消了对越武器禁运。就算他试图用言语粉饰，这一决定其实也是与保护人权背道而驰的。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%8A%E5%8D%97%E5%BC%82%E8%A7%81%E4%BA%BA%E5%A3%AB%E4%B8%8E%E5%A5%A5%E5%B7%B4%E9%A9%AC%E4%BC%9A%E6%99%A4%E5%8F%97%E9%98%BB/a-19280078" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">越南异见人士与奥巴马会晤受阻</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马在河内的街头与许多越南民众握手。但也有多位不同政见人士受阻，未能与奥巴马会晤。 (24.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AF%B4%E6%97%A0%E5%85%B3%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%9B%9E%E5%BA%94%E4%BD%A0%E8%AF%B4%E8%B0%8E/a-19279021" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马说“无关中国”，中国媒体回应“你说谎”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在访越首日，美国总统奥巴马宣布撤销对越武器禁运，并说这一决定无关中国。该消息引发舆论漩涡。中国官媒对此提出质疑，称华盛顿实际“想拉抗华盟友”，进一步搅乱南海局势。 (24.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%A7%A3%E9%99%A4%E5%AF%B9%E8%B6%8A%E6%AD%A6%E5%99%A8%E7%A6%81%E8%BF%90%E5%B9%B6%E9%9D%9E%E5%9B%A0%E4%B8%BA%E4%B8%AD%E5%9B%BD/a-19276530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马：解除对越武器禁运并非因为中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>奥巴马开启越南访问的首日即宣布，全面解除对越南实施50年之久的武器禁运，并称该决定与中国无关。中国外交部发言人表示希望越美关系有利于地区和平稳定。 (23.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"固然，与中国的对抗是一个很重要的因素：奥巴马的这一决定，正是河内政府长期以来所争取的。但是，将来美国对越南人权的批评，就更不会有人听了。对于那些被迫害的人权人士而言，这是一个苦涩的消息。此外，当年对越南进行地毯式轰炸、使用落叶剂的，正是美国；而讽刺的是，其罪行已上史书的美国，现在却要在越南以人权捍卫者的形象示人。"</p>
-<p>
-"越南的党政干部们很早以前就已经明白，华盛顿的人权事业不过是一种策略而已。也正因此，越南方面在人权议题上鲜有让步。只有一次例外：在跨太平洋战略经济伙伴关系协议(TPP)谈判中，河内许诺允许创立独立工会组织。但这是否也只是一种策略，我们还不得而知：不论是希拉里还是特朗普，他们在选战中的立场都是反TPP的。这一自贸协议没准永远不会生效。"</p>
-<p>
-"美国的越南政策，其最大的讽刺之处在于：尽管有着越南战争的前科，但是在所有东亚国家中，越南对美国的欢迎度是最高的。而对中国的仇恨度，同样也是在越南最高。"</p>
-<p>
-"作为多年来第一个没有越战参战经历的美国总统，奥巴马访问越南并拓展友好关系的举动是正确的。但是出售军火，实在不是一个合适的方法。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19282801/16952687" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16952687_401,00.jpg" alt="Tsingtao Bier in China" title="中国的啤酒史，显然比“青岛啤酒”要久远得多"></a>
-<p>中国的啤酒史，显然比“青岛啤酒”要久远得多</p>
-</div> <p>
-<b>德国《世界报》</b>则注意到了一则和中国有关的考古新闻：科学家发现，早在5000年前，中国地区的先民就已经开始酿造啤酒了，不过，酿酒所需的大麦，却是从欧洲引入的。</p>
-<p>
-这则消息是由一支斯坦福大学的中美研究团队刊登在美国国家科学院院刊PNAS上的。《世界报》指出，在这则消息公布之前，有关中国酿造啤酒的最早书面记载来自于殷商时期，距今大约3000年。而这次的新发现，则是东亚地区酿造啤酒的最久远直接证据。</p>
-<p>
-"研究团队在陕西省米家崖的新石器时期遗址中，发现了一个炉灶以及广口瓶、漏斗、窄口尖底瓶。这三种容器的制作年代经鉴定为公元前3400年至公元前2900年，据推测，分别用于酿制、过滤、存放啤酒。容器内的残留物也支持这一推测。"</p>
-<p>
-"论文作者认为，所有证据都表明，仰韶文化的先民早在5000年前就使用特殊的工具，将不同淀粉含量的作物酿造成啤酒。研究人员还指出，遗址中发现了大麦残留物，而大麦最初是在欧洲种植的；显然，大麦当时已经由欧洲传入了中国。研究人员推测，米家崖的先民有可能通过交换，获得了少量的大麦种子，也有可能是和其他谷物混合种植。这一考古团队猜测，(在中国的)大麦起初只是用于酿酒，而这种啤酒很可能是当时的上层社会人士用于宗教活动的饮品。"</p>
-<p>
-<em>摘编自其他媒体的内容，不代表德国之声的立场或观点。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
