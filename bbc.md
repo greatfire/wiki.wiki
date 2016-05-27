@@ -27,7 +27,7 @@
 </h2>
 <p>美国通用汽车与中国国有企业上汽集团合作生产的多款车型因引擎机件有问题而被召回，中国媒体指这是中国今年至目前为止最大的一次召回行动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_g7_brexit_risk_global_growth" target="bbc-mirror">七国集团峰会公报警告英国脱欧将给全球增长带来风险</a>
 </h2>
