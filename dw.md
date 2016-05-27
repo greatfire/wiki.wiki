@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iw8u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">历史性访问：奥巴马为广岛献上花圈</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）奥巴马在和平公园的纪念碑前放下了一个花圈，表情肃穆。站在他身边俯首鞠躬的是日本首相安倍晋三。他表示："全体日本人都期待这一次来访，我们对此衷心感谢。"</p>
+<p>
+奥巴马在随后的演讲中说道："我们站在这个城市的中央，强迫我们去想象一下当时炸弹掉下来的时候是怎样的情景"。他对所有在战争中无辜丧命的人们表示哀悼。之前，奥巴马就已经宣称不会为当年投放原子弹的做法
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AE%BF%E9%97%AE%E5%B9%BF%E5%B2%9B-%E6%8B%92%E7%BB%9D%E5%AF%B9%E6%8A%95%E6%94%BE%E5%8E%9F%E5%AD%90%E5%BC%B9%E9%81%93%E6%AD%89/a-19285587">道歉。</a></p>
+<p>
+<b>必须放弃核武器</b></p>
+<p>
+日美两国希望通过结盟来强调取消核武器的重要性。奥巴马表示："我在有生之年也许是做不到这一点了……但是我们必须坚持不懈地努力，把灾难重演的可能性降至最低。"安倍也指出："这是我们的责任：创造一个无核世界"，不管要多长时间，过程有多么艰难。</p>
+<p>
+奥巴马此次
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%89%B0%E9%9A%BE%E7%9A%84%E5%B9%BF%E5%B2%9B%E4%B9%8B%E8%A1%8C/a-19281575">拜访广岛</a>的行程计划没有对外公开。他在当地的和平公园和幸存者会面并谈话。奥巴马大部分时间都在听翻译讲话，和一位幸存者欢笑，又和另外一位名含泪的幸存者拥抱。这位幸存者名叫森茂暁，之前他向法新社讲述了自己是如何在核弹爆炸中幸还的。据称他当时站在一个桥上，后来被冲入河中。"所有那些幸存者一个个在我身边倒下。我跑了出去，因为当时我还是一个孩子，没有力气帮助别人。"</p>
+<p>
+奥巴马还在安倍晋三的陪同下拜访了一座记录美军投放原子弹过程和其后果的博物馆。他在一本签名册中写道："我们了解战争的痛苦。让我们鼓起勇气实现和平，努力打造无核世界。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19289744/19286166" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19286166_401,00.jpg" alt="Japan Hiroschima Obama Gedenkstätte Überlebende Atombombenabwurf" title="幸存者森茂暁（Shigeaki Mori）关注美军战俘们在广岛的命运"></a>
+<p>幸存者森茂暁（Shigeaki Mori）关注美军战俘们在广岛的命运</p>
+</div> <p>
+<b>备受争议的访问</b></p>
+<p>
+奥巴马此次到访广岛，之前就引起了美国和日本的一片争议。两国的批评人士相互指责对方的选择性记忆。也有许多人认为美国政策自相矛盾，一方面呼吁销毁核武器，一方面又支持核威慑。2009年，奥巴马因提出了自己无核世界的展望而被授予诺贝尔和平奖。</p>
+<p>
+在美国，批评的声音认为奥巴马作为在任美国总统，他拜访广岛的行为打破了几十年来的
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%B0%86%E6%88%90%E4%B8%BA%E9%A6%96%E4%B8%AA%E8%AE%BF%E9%97%AE%E5%B9%BF%E5%B2%9B%E7%9A%84%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F/a-19247407">禁忌。</a>尤其是退伍军人协会组织对此抱有抵触情绪。绝大多数美国人都认为，投放原子弹是迅速结束战争，防止美军蒙受更大损失的必要之举。但一些历史学家却对此
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E6%98%AF%E5%9B%A0%E4%B8%BA%E5%8E%9F%E5%AD%90%E5%BC%B9%E8%80%8C%E6%8A%95%E9%99%8D%E5%90%97/a-17007696">提出质疑。</a>而在日本，大多数人认为使用原子弹的做法并不合理。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19289744/19285955" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19285955_401,00.jpg" alt="Japan Hiroschima Obama Kranzniederlegung Gedenkstätte" title="奥巴马的到访表明，之前的宿敌可以变成如今的盟友"></a>
+<p>奥巴马的到访表明，之前的宿敌可以变成如今的盟友</p>
+</div> <p>
+<b>无法统计的死亡人数</b></p>
+<p>
+据估计，1945年8月6日，广岛35万居民中的7万人立即死亡。许多人在爆炸中瞬间化为灰烬，只有影子还在墙上。1945年12月底，死亡人数就达到了14万人的水平。</p>
+<p>
+在广岛投下了第一枚原子弹三天后，美国人在
+<a href="http://dw.com/zh/%E9%95%BF%E5%B4%8E%E4%B8%BE%E8%A1%8C%E5%8E%9F%E7%88%8670%E5%91%A8%E5%B9%B4%E5%92%8C%E5%B9%B3%E7%BA%AA%E5%BF%B5%E6%B4%BB%E5%8A%A8/a-18636748">长崎</a>又投下了第二枚。截止到1945年年底，有大约7万人死于长崎。但想要知道具体死亡的人数已经是不可能的事情，因为许多人后来又死于核辐射。几天后，日本于1945年8月15日正式宣布投降。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IvR8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府考虑放松对俄罗斯制裁</a>
 </h2>
 <p>
@@ -165,7 +219,7 @@
 <i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv3q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国对G7声明表示“强烈不满”</a>
 </h2>
@@ -826,42 +880,6 @@ T.I.的经纪人不愿对此事发表看法，仅表示交由警方处理。</p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IucZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">钢铁纠纷不断 中国批美“贸易保护”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国商务部网站周四（5月26日）发布消息称，美国商务部周三对原产于中国、印度、意大利、韩国和中国台湾的耐腐蚀板做出反倾销反补贴调查终裁。其中，美方裁定中国企业的反倾销税率为209.97%，反补贴税率为39.05%。</p>
-<p>
-中国商务部表示，美方近期"连续刻意打压中国输美大宗钢铁产品冷轧板和耐腐蚀板，裁定与市场实际情况完全不符，实质上是人为设置障碍、排斥中国产品"。"中国政府和企业对美方非理性行为强烈不满。这不仅损害了中国钢铁企业的利益，也阻碍了两国企业间的贸易与合作，与两国领导人有效管控分歧、加深中美经贸关系的共识背道而驰。中方将采取一切必要措施，争取公平待遇，维护企业利益。"</p>
-<p>
-中国商务部还表示，在全球致力于经济复苏之际，"美国却一次次借贸易救济调查封闭国内市场，以贸易救济之名，行贸易保护之实"。</p>
-<p>
-5月21日，中国商务部曾表示，美国近期连续对国外钢铁产品采取贸易救济措施，无助于从根本上解决美钢铁企业面临的问题，"过度的贸易保护才是导致美钢铁产业经营亏损等问题的根本原因"。"由于美国对国内钢铁产业持续三十多年的保护和补贴行为，扭曲了美国国内钢铁竞争市场，使钢铁企业失去了加大投资和改进工艺的动力，导致产品竞争力不断下降。"</p>
-<p>
-5月17日，美国商务部对原产于中国和日本的冷轧板做出反倾销反补贴调查终裁。其中，美方裁定中国企业的倾销税率为265.79%，补贴税率为256.44%。中国商务部表示，美方在对中国产品的反倾销反补贴调查中"采取了很多不公正做法"，"中方对此表示强烈不满"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19283895/19179088" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19179088_401,00.jpg" alt="IG-Metall-Kundgebung in Duisburg " title="德国钢铁业工人也举行抗议"></a>
-<p>德国钢铁业工人也举行抗议</p>
-</div> 
-<p>
-据中国媒体报道，上周，中国国务院安排1000亿元专项资金支持化解钢铁、煤炭行业过剩产能。在安排补助资金的同时，还将实施钢铁煤炭行业有关税收优惠政策，如继续实行钢铁出口退税政策。同时，一方面支持钢铁、煤炭企业进行收购、合并、债务重组、破产等；另一方面，支持钢铁、煤炭等行业"走出去"。</p>
-<p>
-4月，欧洲钢铁行业抗议来自中国的廉价钢铁产品。5月初，欧委会对来中国的扁钢产品进行反补贴调查。</p>
-<p>
-印度塔塔钢铁在英国削减就业岗位，也援引"特别是来自中国的廉价进口产品大量涌入"为原因之一。</p>
-<p>
-据中国媒体报道，4月，中国商务部对原产于日本、韩国和欧盟进口取向电工钢采用保证金形式实施临时反倾销措施。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
