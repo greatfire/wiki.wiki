@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_gm_cars_recall_china" target="bbc-mirror">通用汽车在中国召回200万辆问题汽车</a>
+</h2>
+<p>美国通用汽车与中国国有企业上汽集团合作生产的多款车型因引擎机件有问题而被召回，中国媒体指这是中国今年至目前为止最大的一次召回行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_g7_brexit_risk_global_growth" target="bbc-mirror">七国集团峰会公报警告英国脱欧将给全球增长带来风险</a>
 </h2>
 <p>七国集团（G7）峰会公报警告说，英国如果决定退出欧盟将给“全球增长构成风险”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会拒绝媒体自由团体认证申请</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国被指在输美钢铁贸易中有盗取商业机密和操控价格行为，美国国际贸易委员会（ITC）宣布展开调查，中国商务部批评这是贸易保护主义。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活69年去世</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">美国大选：特朗普“获提名所需足够代表支持”</a>
 </h2>
 <p>据美联社报道，竞争共和党总统侯选人提名的特朗普已经有获得提名所需的足够代表支持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">奥巴马: 特朗普对国际事务既无知又傲慢</a>
-</h2>
-<p>美国总统奥巴马说，竞争民主党总统候选人提名的特朗普（又译：川普）做出的竞选誓言，的确让外国领袖们感到不安。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

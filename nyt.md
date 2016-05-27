@@ -122,7 +122,7 @@
 </h2>
 <p>虽然访问广岛是奥巴马历史性的外交实践，但中韩等亚洲国家却对他的出访感到不安和警惕，认为这会淡化日本军国主义的战时暴行。美国在亚太的政策天平已开始向东京倾斜。                Doug Mills/The New York Times                日本伊势志摩，周三，奥巴马总统与日本首相安倍晋三在G7峰会上会面后。                                    Doug Mills/The New York Times                    本周一，越南首都河内，欢迎奥巴马总统的仪式结束后，工人卷起了红毯。         ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26xijacket/" target="nyt-mirror">从中山装到“习夹克”：习近平的服装符号</a>
 </h2>
