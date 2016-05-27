@@ -39,7 +39,7 @@
 </h2>
 <p>在纪念1916年爱尔兰“复活节起义”阵亡英军将士的仪式上，加拿大驻爱尔兰大使维克尔斯挺身而出，阻挡一名无礼的抗议者。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160526_germany_robot_pain" target="bbc-mirror">科学家教机器人感知疼痛并作出反应</a>
 </h2>
