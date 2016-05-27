@@ -21,7 +21,7 @@
 </h2>
 <p>前切尔西主教练何塞·穆里尼奥获正式确认入主曼联，未来三年帅领这支英超劲旅。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_mass_rape_video_brazil" target="bbc-mirror">巴西少女遭轮奸视频上网流传 举国震惊</a>
 </h2>
