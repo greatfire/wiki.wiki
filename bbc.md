@@ -21,7 +21,7 @@
 </h2>
 <p>巴西警方通缉30多名涉嫌轮奸一位少女并把作案录像视频上传社交网站的男子，包括受害者男友。此案震惊巴西全国，网民抨击“强奸文化”。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_symantec_northkorea" target="bbc-mirror">朝鲜黑客偷盗银行？网络公司展开调查</a>
 </h2>
@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_beijing_smog_natural_disaster" target="bbc-mirror">北京准备将雾霾列为自然气象灾害</a>
+</h2>
+<p>北京市政府正考虑将首都雾霾天气列为自然灾害，但是网民认为这是官员们在推卸治理空气污染的责任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160527_fooc_old_toroise_airport" target="bbc-mirror">记者来鸿：“龟仙”乐土与现代世界接轨</a>
 </h2>
 <p>天涯海角，拿破仑的葬身地，也是寿星乔纳森生活了百多年的家。伴随修建新机场，小岛快速奔向现代化。比如，大批低头族？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_gm_cars_recall_china" target="bbc-mirror">通用汽车在中国召回200万辆问题汽车</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_children_word_refugee" target="bbc-mirror">作文竞赛：“难民”成为年度儿童热门词汇</a>
 </h2>
 <p>英国牛津大学出版社在BBC组织的一项作文竞赛活动中分析了12万篇儿童撰写的500字参赛短文，宣布“难民”（refugee）一词为今年的“年度儿童词汇”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_windbreaker_xijinping_fashion" target="bbc-mirror">官场服装文化：中山装、西装和“习夹克”</a>
-</h2>
-<p>近年来深色夹克成了中国高层领导最常穿的服装，有评论将这种服装称为“习（近平）夹克”。中国官方服装风格与时俱进，折射出社会变化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
