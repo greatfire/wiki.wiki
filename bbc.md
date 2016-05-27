@@ -51,7 +51,7 @@
 </h2>
 <p>中国人民银行今日发布消息，批评一些外媒对中国货币政策报道“捏造事实，误导市场舆论”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应忘记</a>
 </h2>
