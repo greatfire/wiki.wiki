@@ -134,7 +134,7 @@
 </h2>
 <p>日本原子弹爆炸令22万人丧生。71年后的今天，一部分幸存者被遗忘在角落。他们当年被迫从韩国来到核爆地点做劳工；如今，他们在政治上孤立无援，生活中又面临歧视。                Jean Chung for The New York Times                88岁的金日兆（音）在她位于韩国陕川郡的房间内。幸存者返回韩国后，处处不受欢迎，人们这么做，有一部分原因是为了与官方意见保持一致，即为了解放朝鲜半岛，对日本进行核打击是必要的。                                    Jean Chung for The New York Times...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26taiwan/" target="nyt-mirror">新华社刊文分析蔡英文单身致风格极端化</a>
 </h2>
