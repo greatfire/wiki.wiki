@@ -51,7 +51,7 @@
 </h2>
 <p>中国国防部新闻发言人针对美国全面解除对越南武器禁运一事表示，美方应当摒弃冷战思维，停止不合时宜的做法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_rodrigo_duterte" target="bbc-mirror">观点：菲律宾新总统 中菲关系的转机？</a>
 </h2>
