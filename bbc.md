@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应该忘</a>
+</h2>
+<p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_philippine_china" target="bbc-mirror">菲律宾扣押一“涉嫌非法入侵中国渔船”</a>
 </h2>
 <p>菲律宾当地媒体周五（5月27日）称，菲律宾两艘海岸警卫队船在吕宋岛附近海域截获一艘“非法侵入和捕捞的中国渔船”，扣押船上10人。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国首相卡梅伦宣布，英国将向地中海派遣一艘皇家海军战舰，帮助打击在利比亚的武器走私活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_trump_mask" target="bbc-mirror">视频：中国工厂趁美国大选大发特朗普财</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活了69年去世</a>
 </h2>
 <p>日本东京武藏野市动物园所饲养的母象“花子”以69岁高寿去世。由于花子陪伴数代日本人成长，死讯传出后，日本网民纷纷在社交网站悼念。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_south_sea_china_deal" target="bbc-mirror">菲律宾总统阿基诺称中国违反“南海协议”</a>
-</h2>
-<p>菲律宾总统阿基诺指责中国占领南海的黄岩岛，是违反了由美国居中协调的“协议”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
