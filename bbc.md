@@ -21,7 +21,7 @@
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>不久的将来，人们可以乘坐一种完全依靠电力驱动的，大运量宽体高架电车。BBC中文网带你走进未来，看看中国即将修建的“立体快巴”是什么模样？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_chinese_muslim_muslim_phobia" target="bbc-mirror">观察：清真食堂争议与“穆斯林恐惧”</a>
 </h2>
