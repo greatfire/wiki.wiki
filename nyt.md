@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160526/t26obama/" target="nyt-mirror">奥巴马卸任后的新家：有9间卧室的隐秘豪宅</a>
+</h2>
+<p>据称，奥巴马在1月卸任后，将搬至华盛顿富人区一栋价值约600万美元的豪宅，直至大女儿高中毕业。该社区非常隐秘和安静，很多政要也居住于此，并常常举办私人派对。                Gabriella Demczuk for The New York Times                这个位于卡洛拉马的宅邸将是奥巴马明年离任后和家人居住的地方。它占地8200平方英尺，有9个卧室。                                    Gabriella Demczuk for The New York Times                    搬家后，奥巴...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160527/c27chinaethnic/" target="nyt-mirror">访谈：新疆西藏动荡与民族抗议的根源</a>
 </h2>
 <p>两位西方学者探讨了中国西部陷入社会动荡的现实及“民族抗议”的根源，包括经济利益受损、不平等加剧、缺乏文化认同等。他们认为中国当局将继续高压政策。                Diego Azubel/European Pressphoto Agency                2009年7月，中国士兵在新疆乌鲁木齐街头巡逻。此前，这里发生的一场骚乱使至少197人死亡。                                                                                                Martyn Pearce/A...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/tc25yangjiang/" target="nyt-mirror">作家、翻译家杨绛去世，终年104岁</a>
 </h2>
 <p>作家、翻译家和外国文学研究家杨绛今天凌晨在北京协和医院病逝，享年104岁（虚岁105岁）。杨绛本名杨季康，祖籍无锡，生于北京。丈夫钱锺书是著名文学研究家和作家。                CFP                杨绛                据澎湃新闻报道，作家、翻译家和外国文学研究家杨绛今天凌晨在北京协和医院病逝，享年104岁（虚岁105岁）。杨绛本名杨季康，祖籍江苏无锡，出生于北京。丈夫钱锺书是著名文学研究家和作家。杨绛著作等身，出版作品包括《风》、《窗帘》、《干校六记》、《洗澡》、《我们仨》、《杂忆与杂写》、《走到人生边上：自问自答》等；剧本包括《称心如意》、《弄...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160525/cc25re-education2/" target="nyt-mirror">文革“再教育”札记（下）：早请示，晚汇报</a>
-</h2>
-<p>“有人背后开玩笑地说：‘你不祝他老人家万寿无疆，他老人家就不给你饭吃、不让你睡觉，’”作者写道。下放的同学们天天“忠于毛主席”的同时，也会偷偷地找机会排遣宣泄。                Agence France-Presse — Getty Images                1967年7月，北京附近的农村，农民在耕作前背诵毛泽东“小红书”上的语录。                                    Courtesy of Li Shihua                    作者（前排最右）与李长林（后）在军垦农场。                  ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
