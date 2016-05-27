@@ -33,7 +33,7 @@
 </h2>
 <p>菲律宾总统阿基诺指责中国占领南海的黄岩岛，是违反了由美国居中协调的“协议”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_ireland_canada_ambassador" target="bbc-mirror">悼念仪式上 加拿大大使挺身阻挡抗议者</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国国防部新闻发言人针对美国全面解除对越南武器禁运一事表示，美方应当摒弃冷战思维，停止不合时宜的做法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_rodrigo_duterte" target="bbc-mirror">观点：菲律宾新总统 中菲关系的转机？</a>
 </h2>
