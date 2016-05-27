@@ -32,7 +32,7 @@
 </h2>
 <p>据称，奥巴马在1月卸任后，将搬至华盛顿富人区一栋价值约600万美元的豪宅，直至大女儿高中毕业。该社区非常隐秘和安静，很多政要也居住于此，并常常举办私人派对。                Gabriella Demczuk for The New York Times                这个位于卡洛拉马的宅邸将是奥巴马明年离任后和家人居住的地方。它占地8200平方英尺，有9个卧室。                                    Gabriella Demczuk for The New York Times                    搬家后，奥巴...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160527/c27chinaethnic/" target="nyt-mirror">访谈：新疆西藏动荡与民族抗议的根源</a>
 </h2>
