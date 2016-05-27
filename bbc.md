@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 南京更不该忘</a>
+</h2>
+<p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_philippine_china" target="bbc-mirror">菲律宾扣押一“涉嫌非法入侵中国渔船”</a>
 </h2>
 <p>菲律宾当地媒体周五（5月27日）称，菲律宾两艘海岸警卫队船在吕宋岛附近海域截获一艘“非法侵入和捕捞的中国渔船”，扣押船上10人。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>广岛是二战时美国投下首枚原子弹的城市。原爆幸存者的后代是否要求奥巴马代表美国道歉呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_beijing_smog_natural_disaster" target="bbc-mirror">北京准备将雾霾列为自然气象灾害</a>
 </h2>
 <p>北京市政府正考虑将首都雾霾天气列为自然灾害，但是网民认为这是官员们在推卸治理空气污染的责任。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160527_fooc_old_toroise_airport" target="bbc-mirror">记者来鸿：“龟仙”乐土与现代世界接轨</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_philippines_south_sea_china_deal" target="bbc-mirror">菲律宾总统阿基诺称中国违反“南海协议”</a>
 </h2>
 <p>菲律宾总统阿基诺指责中国占领南海的黄岩岛，是违反了由美国居中协调的“协议”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_ireland_canada_ambassador" target="bbc-mirror">悼念仪式上 加拿大大使挺身阻挡抗议者</a>
-</h2>
-<p>在纪念1916年爱尔兰“复活节起义”阵亡英军将士的仪式上，加拿大驻爱尔兰大使维克尔斯挺身而出，阻挡一名无礼的抗议者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IvM5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“保护记者委员会”在联合国未获咨商地位</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四（5月26日），联合国非政府组织委员会否决了"保护记者委员会"在联合国经济和社会理事会（ECOSOC）的咨商地位认证申请。</p>
+<p>
+对于该媒体监督组织的认证申请，由19国组成的联合国非政府组织委员会中的十国投了反对票，其中就包括中国、俄罗斯和南非。另外有3国投了弃权票，其中就包括被"记者无疆界"组织指出近年来媒体自由走下坡路的土耳其。</p>
+<p>
+对于这一否决，"保护记者委员会"的负责人西蒙（Joel Simon）说："少数新闻自由情况不佳的国家利用官僚拖延战术，来破坏、阻挠一切让其政策陋习昭然若揭的努力。"</p>
+<p>
+
+<a href="https://www.cpj.org/" rel="nofollow" target="external" class="icon external">据"保护记者委员会"网站</a>称，该组织从2012年开始申请咨商地位，但根据联合国的"神秘程序"被推迟了7次。"近来，（联合国）非政府组织委员会遭到维权组织的批评，维权组织对该委员会的19国组成感到沮丧、无奈，这19国中包括俄罗斯、中国、阿塞拜疆、南非、苏丹、委内瑞拉和古巴。"</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Censorship squad: These states voted against <a href="https://twitter.com/pressfreedom">@pressfreedom</a> accreditation in UN ECOSOC today: <a href="https://t.co/rsA3jX51pw">https://t.co/rsA3jX51pw</a> <a href="https://t.co/R5ZGIohPJm">pic.twitter.com/R5ZGIohPJm</a></p>— kerrykpaterson (@kerrykpaterson) <a href="https://twitter.com/kerrykpaterson/status/735921436813053952">2016年5月26日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+美国常驻联合国代表鲍尔（Samantha Power）称，对于联合国非政府组织委员会的这一决定"极其失望"，并表示华盛顿计划向由54个成员国组成的联合国经社理事会重新提出认证申请。</p>
+<p>
+"（联合国）非政府组织委员会的表现越来越像一个反非政府组织委员会，这一点越来越清晰"，鲍尔说。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%91%BC%E5%90%81%E5%88%B6%E6%AD%A2%E5%8A%A0%E5%AE%B3%E8%AE%B0%E8%80%85%E6%9C%89%E7%BD%AA%E4%B8%8D%E7%BD%9A/a-18820921" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国呼吁制止“加害记者有罪不罚”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>记者因其报道工作遭攻击甚至杀害的现象在全球各地时有发生。11月2日是联合国“终止对记者犯罪不受惩罚现象国际日”。 (02.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A8%81%E8%83%81%E4%B8%96%E7%95%8C%E5%AA%92%E4%BD%93%E7%9A%84%E7%8B%AC%E7%AB%8B%E6%80%A7/a-17429235" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国威胁世界媒体的独立性</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>来自记者无疆界、保护记者委员会及国际记者联会等记者权利组织的报告显示，中共正将媒体审查与自我审查扩大到港澳台及其它外国媒体。
+(13.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+与此同时，俄罗斯方面的代表则对于"保护记者委员会"的合法性表示质疑，声称他对于"该组织是否真的是非政府组织深表怀疑"。</p>
+<p>
+"保护记者委员会"的总部位于纽约，对于俄罗斯的媒体自由、没有保护记者合法权益的问题进行了大量抨击。</p>
+<p>
+在该组织的网站上，可以找到大量针对中国新闻自由、媒体审查的批评性文章。该组织2015年底发表的特别报道称，"在中国，大量记者（49人）在蹲监狱，创下了该国最高纪录……占全球记者入狱总数的四分之一，连续第二年成为全球关押新闻工作者最多的国家"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IvJM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戈尔巴乔夫被禁止入境乌克兰</a>
 </h2>
 <p>
@@ -833,51 +897,6 @@ T.I.的经纪人不愿对此事发表看法，仅表示交由警方处理。</p>
 
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iub1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反劳动法改革 法国核电站员工大罢工</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法国19座核电站中，16个核电站的员工周四加入抗议劳动市场改革的罢工行动。法国能源矿产总工会（CGT）的一名发言人表示，在CGT占有多数优势的核电站中，员工们投票决定罢工。科尔德麦（Cordemais）、加登（Gardanne）和波什维尔（Porcheville）发电厂都出现工人罢工的情况，反应堆则将继续运作。法国电网公司（RTE）在其网站上公布，此次的罢工造成发电量降低至少4千兆瓦，至少9座反应堆被无预警关停。法国的各大核电站为该国提供75%的电力。</p>
-<p>
-除了法国能源矿产总工会外，其竞争工会法国工人力量总公会（FO）也号召其任职能源领域的会员，更强力地表达对劳动市场改革的不满。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283799/19283432" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19283432_401,00.jpg" alt="Frankreich Atomkraftwerk in Gardanne" title="法国加登核电站员工周四发动罢工"></a>
-<p>法国加登核电站员工周四发动罢工</p>
-</div> 
-<p>
-<b>CGT:</b><b>必须推翻改革</b></p>
-<p>
-法国多个工会周四加大与政府的抗争行动力度，在法国全境内发起罢工及抗议活动。航空交通管制员也计划加入罢工行列，法国的铁路系统在周三已经因为罢工行动而有列车班次被削减。法国最大工会组织法国总工会（CGT）秘书长马丁内斯（Philippe Martinez）重申，政府必须全面撤回具有争议的劳动市场改革。</p>
-<p>
-为抗议劳动法改革，示威者连日来封锁了炼油厂和油库，并在厂区中发动罢工。法国8座炼油厂中有6座停止运转或低速运转，造成石油产量降低，法国政府或必须动用战略石油储备来解决能源短缺的情况。本周三，法国近三分之一的加油站出现无油可加的窘境。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283799/19283416" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19283416_401,00.jpg" alt="Frankreich Geschlossene Tankstelle in Savenay" title="三分之一的法国加油站出现无油可加的窘境"></a>
-<p>三分之一的法国加油站出现无油可加的窘境</p>
-</div> 
-<p>
-<b>法国政府不愿退让</b></p>
-<p>
-鉴于新一届的总统及议会选举即将在2017年举行，法国总统奥朗德及总理瓦尔斯（Manuel Valls)展现出强硬态度。两人指责CGT的罢工行动是"绑架"消费者的行为。</p>
-<p>
-法国政府为解决高失业率问题，计划增加劳动市场的弹性，放宽每周35小时工时的限制及解雇程序，并对遣散费设置上限。奥朗德政府所提出的改革草案不仅遭到工会反对，执政党内也出现批评声浪。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
