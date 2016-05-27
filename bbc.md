@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_dalai_tibet" target="bbc-mirror">流亡政府就职 达赖喇嘛警告藏人防分裂</a>
+</h2>
+<p>西藏流亡政府领袖宣誓就职之际，达赖喇嘛警告说，流亡藏人内部日益分裂，并说藏人的道德“退步”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_us_carter_southsea_china" target="bbc-mirror">美防长：中国正在建一道自我孤立的长城</a>
 </h2>
 <p>美国国防部长卡特说，中国继续在南海扩张军事力量和侵入美国企业的网络，会令中国自我孤立于世界。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国人民银行今日发布消息，批评一些外媒对中国货币政策报道“捏造事实，误导市场舆论”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应忘记</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>北京市政府正考虑将首都雾霾天气列为自然灾害，但是网民认为这是官员们在推卸治理空气污染的责任。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160527_fooc_old_toroise_airport" target="bbc-mirror">记者来鸿：“龟仙”乐土与现代世界接轨</a>
-</h2>
-<p>天涯海角，拿破仑的葬身地，也是寿星乔纳森生活了百多年的家。伴随修建新机场，小岛快速奔向现代化。比如，大批低头族？</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
