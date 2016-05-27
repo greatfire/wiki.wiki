@@ -51,7 +51,7 @@
 </h2>
 <p>英国一名杀人潜藏犯在让算命师用塔罗牌给他算命时，承认自己犯下杀人罪行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_us_colistin_antibiotic" target="bbc-mirror">美国发现对抗生素最后防线有耐药性细菌</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>广岛是二战时美国投下首枚原子弹的城市。原爆幸存者的后代是否要求奥巴马代表美国道歉呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
