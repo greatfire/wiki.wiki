@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160527_fooc_old_toroise_airport" target="bbc-mirror">记者来鸿：“龟仙”乐土与现代世界接轨</a>
+</h2>
+<p>天涯海角，拿破仑的葬身地，也是寿星乔纳森生活了百多年的家。伴随修建新机场，小岛快速奔向现代化。比如，大批低头族？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_gm_cars_recall_china" target="bbc-mirror">通用汽车在中国召回200万辆问题汽车</a>
 </h2>
 <p>美国通用汽车与中国国有企业上汽集团合作生产的多款车型因引擎机件有问题而被召回，中国媒体指这是中国今年至目前为止最大的一次召回行动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_ana_tsai_ingwen_beijing_reaction" target="bbc-mirror">观察：大陆“文攻武吓” 蔡英文如何动作？</a>
 </h2>
 <p>台湾学者朱明琴认为，大陆应该细读蔡英文就职演说中向北京释放的善意信号，不要把她逼到死角。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_obama_g7_trump" target="bbc-mirror">美国大选：特朗普“获提名所需足够代表支持”</a>
-</h2>
-<p>据美联社报道，竞争共和党总统侯选人提名的特朗普已经有获得提名所需的足够代表支持。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
