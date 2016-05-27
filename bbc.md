@@ -39,7 +39,7 @@
 </h2>
 <p>不久的将来，人们可以乘坐一种完全依靠电力驱动的，大运量宽体高架电车。BBC中文网带你走进未来，看看中国即将修建的“立体快巴”是什么模样？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_chinese_muslim_muslim_phobia" target="bbc-mirror">观察：清真食堂争议与“穆斯林恐惧”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国首相卡梅伦宣布，英国将向地中海派遣一艘皇家海军战舰，帮助打击在利比亚的武器走私活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_trump_mask" target="bbc-mirror">视频：中国工厂趁美国大选大发特朗普财</a>
 </h2>
