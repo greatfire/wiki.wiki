@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160527/c27peace/" target="nyt-mirror">日本和平主义会因为奥巴马广岛行转向吗？</a>
+</h2>
+<p>“二战”战败让日本从军国主义走向宪法约束下的和平主义。如今，一些人担心奥巴马的广岛行会让安倍晋三愈发大胆。在历史传承的断代中，广岛代表的理想不得不走向衰落。                Johannes Eisele/Agence France-Presse — Getty Images                广岛和平纪念公园的原爆圆顶屋，摄于本周三。                                    The Asahi Shimbun, via Getty Images                    去年10月，日本首相安倍晋三在东京以南的横须贺附近访问...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160527/t27valleywag/" target="nyt-mirror">流言、愤怒、复仇：硅谷和八卦博客的战争</a>
 </h2>
 <p>已倒闭的Valleywag曾令所有的硅谷高管头痛，恶毒地揭露和传播他们不想让人知道的秘密。一名曾被曝光是同性恋的高管资助了一桩诉讼，人们又闻到了一丝硝烟味。                Illustration by Andrew Sondern/The New York Times; Left to right: Money Sharma/Agence France-Presse — Getty Images; Stephanie Pilick/European Pressphoto Agency; Denis Balibouse/Reuters; Chip Somodevilla/Get...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古复交后，偷渡者为何越来越多</a>
 </h2>
 <p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160421/c21chinajianbing/" target="nyt-mirror">曼哈顿街头冒出中国煎饼摊</a>
-</h2>
-<p>中国北方城市到处可见的煎饼漂洋过海，风靡美国。在纽约，两个华裔创业者推出的“飞天猪”大煎饼生意火爆。他们甚至计划回到中国，在北京卖符合纽约卫生标准的煎饼。                Chang W. Lee/The New York Times                曼哈顿的“飞天猪煎饼”餐车曾是辆做法国薄饼的餐车。                                    Chang W. Lee/The New York Times                    在纽约，一个煎饼从最初的状态（左上）到成品（右下）。                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
