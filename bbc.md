@@ -21,7 +21,7 @@
 </h2>
 <p>中国人民银行今日发布消息，批评一些外媒对中国货币政策报道“捏造事实，误导市场舆论”。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应忘记</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>巴西警方通缉30多名涉嫌轮奸一位少女并把作案录像视频上传社交网站的男子，包括受害者男友。此案震惊巴西全国，网民抨击“强奸文化”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_symantec_northkorea" target="bbc-mirror">朝鲜黑客偷盗银行？网络公司展开调查</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>天涯海角，拿破仑的葬身地，也是寿星乔纳森生活了百多年的家。伴随修建新机场，小岛快速奔向现代化。比如，大批低头族？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_gm_cars_recall_china" target="bbc-mirror">通用汽车在中国召回200万辆问题汽车</a>
 </h2>
