@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160527/c27trudolyubov/" target="nyt-mirror">俄罗斯，一个输不起的国家</a>
+</h2>
+<p>俄国民众每天被灌输的信息是，西方对手一直竭力让俄罗斯得不到本该属于它的认可。把认可变成极端宗教，只会弄巧成拙，让人掉进心理陷阱。                Dominic McKenzie                                人人都喜欢胜利的滋味。但在俄罗斯，执迷于胜利是全国上下聊以度日的一种寄托——不论是过去还是现在的胜利，也不论是在军事领域还是艺术领域。至少，如果听过俄罗斯政客和国有新闻媒体的说法，你会得出这样的结论。他们每天都在讨论，俄罗斯在艺术、体育以及反恐领域的领导地位没有得到其他国家的充分认可。这体现出一种非常明显的极端焦虑的心理状态。当然了，俄罗斯人...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160527/t27weekinpictures/" target="nyt-mirror">一周图片精选：伦敦的红色罂粟花</a>
 </h2>
 <p>奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……图片讲述一周不可错过的新闻事件。                Adrian Dennis/Agence France-Presse — Getty Images                                奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……《纽约时报》图片精选讲述一周不可错过的新闻事件。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26asianactors/" target="nyt-mirror">亚裔演员对好莱坞“洗白”文化发出挑战</a>
 </h2>
 <p>当发现好莱坞爱让白人饰演亚裔角色，且20年都没出现过由多名亚裔主演的电视剧，一群亚裔美国演员开始站出来，呼吁外界关注这个群体，并批评好莱坞的“洗白”文化。                Todd Heisler/The New York Times                左起：金大贤、阿兹·安萨里、吴恬敏和黄荣亮。                                    Todd Heisler/The New York Times                    左起：金大贤、吴恬敏和黄荣亮。                                    ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26koreans/" target="nyt-mirror">被遗忘的原子弹核爆弃儿：韩国幸存者</a>
-</h2>
-<p>日本原子弹爆炸令22万人丧生。71年后的今天，一部分幸存者被遗忘在角落。他们当年被迫从韩国来到核爆地点做劳工；如今，他们在政治上孤立无援，生活中又面临歧视。                Jean Chung for The New York Times                88岁的金日兆（音）在她位于韩国陕川郡的房间内。幸存者返回韩国后，处处不受欢迎，人们这么做，有一部分原因是为了与官方意见保持一致，即为了解放朝鲜半岛，对日本进行核打击是必要的。                                    Jean Chung for The New York Times...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
