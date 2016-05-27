@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IvR8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府考虑放松对俄罗斯制裁</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%B0%86%E5%AF%B9%E4%BF%84%E5%88%B6%E8%A3%81%E5%BB%B6%E9%95%BF%E5%8D%8A%E5%B9%B4/a-18928852" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟将对俄制裁延长半年</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>鉴于乌克兰和平进程步伐缓慢，欧盟峰会上各国大使就延长对俄罗斯的经济制裁达成一致。 (18.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%B9%E4%BF%84%E5%88%B6%E8%A3%81%E5%AF%BC%E8%87%B4%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E7%A0%B4%E4%BA%A7/a-18493597" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对俄制裁导致德国企业破产</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>西方对俄罗斯的制裁是把双刃剑，打击俄罗斯经济的同时也使自己的企业受到严重影响。目前德国有6000多家企业与俄罗斯有业务往来，已经有一家公司因对俄制裁而申请破产。 (03.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9B%BD%E5%80%BA%E4%BF%A1%E7%94%A8%E8%B7%8C%E8%87%B3%E5%9E%83%E5%9C%BE%E7%BA%A7/a-18217393" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯国债信用跌至垃圾级</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>信用评级机构标准普尔周一将俄罗斯的主权债务信用评级调低至BB+，这进一步压缩了俄罗斯财政的周旋空间，莫斯科现在可谓是四面楚歌。 (27.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B1%E6%9C%BA%E4%B8%AD%E7%9A%84%E6%8B%89%E8%84%B1%E7%BB%B4%E4%BA%9A%E5%A5%B6%E5%86%9C/a-18129575" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">危机中的拉脱维亚奶农</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于深受俄罗斯制裁影响的奶农，拉脱维亚政府也采取了一些救助措施，一次性拨发了6百万欧元的补助款。与此同时各大商场也展开了“为了拉脱维亚的利益购买国货”活动。 (15.12.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）迄今为止，欧盟将取消对俄制裁与全面履行明斯克协定挂钩。周五（5月27日），德外交部发言人谢弗（Martin Schäfer）表示，既要保持对莫斯科的压力，又要"明智地"处理制裁问题。谢弗表示，如取得实质进展，逐步取消制裁就必须成为可能。</p>
+<p>
+德国总理默克尔此前在日本G7峰会期间表示，尽管乌克兰东部战事减弱，停火仍十分脆弱。"对我而言，以任何方式解除警报还为时过早。"但她同时表示，希望未来数周能取得进展。</p>
+<p>
+2014年1月，俄罗斯兼并克里米亚半岛后，欧盟和美国对俄实施制裁。制裁对象包括国有银行、军火进出口、俄油气工业等。今年7月底，欧盟须作出决定，是否再次延长制裁。</p>
+<p>
+作为对西方制裁的回应，俄罗斯对欧盟农产品实施了进口禁令。德国农业部长施密特（Christian Schmidt ）向《焦点》杂志表示，将在G20会议期间与俄罗斯官员会晤，"我的目标是，我们恢复贸易关系，也包括在食品领域。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IvM5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“保护记者委员会”在联合国未获咨商地位</a>
 </h2>
 <p>
@@ -804,99 +862,6 @@ T.I.的经纪人不愿对此事发表看法，仅表示交由警方处理。</p>
 据中国媒体报道，4月，中国商务部对原产于日本、韩国和欧盟进口取向电工钢采用保证金形式实施临时反倾销措施。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IubC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“电邮门”新剧情：美国务院批评克林顿</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国外交部的督察长办公室发布报告称，希拉里·克林顿通过私人电邮服务器处理公务，并未得到相应许可。而即使她当时提出申请，也可能遭到驳回。</p>
-<p>
-尽管报告中也对克林顿之前的几位国务卿提出批评，承认国务院在数据处理方面存在"长期、系统性的缺陷"，但报告同时引述专家说法强调，克林顿使用私人电邮服务器办公的做法构成安全风险。</p>
-<p>
-<b> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19283810/19219296" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19219296_401,00.jpg" alt="Donald Trump Rede Washington" title="特朗普抓住一切机会，在选战中打击克林顿这位最有可能的大选对手"></a>
-<p>特朗普抓住一切机会，在选战中打击克林顿这位最有可能的大选对手</p>
-</div> 无视安全规章</b></p>
-<p>
-克林顿在2009年至2013年担任美国国务卿期间使用一个私人电邮帐号，并将电子邮件储存在私人电邮服务器上。极有可能代表民主党在今年11月角逐总统大位的前第一夫人由此触犯了相应的安全规定。</p>
-<p>
-<b>FBI</b><b>介入调查</b></p>
-<p>
-克林顿的电邮服务器放在她位于纽约州查帕瓜（Chappaqua）的家中。因为"电邮门"爆发，她目前受到多起调查，包括联邦调查局（FBI）也介入其中。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E9%82%AE%E4%BB%B6%E9%97%A8-%E5%8F%91%E9%85%B5-%E6%94%BF%E5%BA%9C%E9%A6%96%E7%A7%B0%E6%B6%89%E6%9C%80%E9%AB%98%E6%9C%BA%E5%AF%86/a-19013114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里“邮件门” 发酵 政府首称涉最高机密</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>爱荷华州下周举行预选会议前，民主党总统参选人希拉里·克林顿在担任美国国务卿期间使用私人服务器收发公务邮件的风波继续升级。 (30.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E4%B8%BA%E7%94%B5%E9%82%AE%E9%97%A8%E9%81%93%E6%AD%89/a-18702905" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里为“电邮门”道歉</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国民主党总统参选人希拉里·克林顿周二为在担任国务卿期间使用私人电子邮件服务器处理政务一事道歉。她表示使用私人邮箱是个“错误”而且感到“歉疚”，并称为自己的决定负责。 (09.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E7%94%B5%E9%82%AE%E9%97%A8%E7%BB%A7%E7%BB%AD%E5%8F%91%E9%85%B5-%E6%95%B0%E5%8D%83%E5%B0%81%E9%82%AE%E4%BB%B6%E8%A2%AB%E5%85%AC%E5%BC%80/a-18688177" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里"电邮门"继续发酵 数千封邮件被公开</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国务院公开了超过4000封希拉里·克林顿任美国国务卿时的电邮，这些邮件都是她使用私人电子邮件服务器接收和发送的。大约有150封未被公开的邮件涉及机密内容。 (01.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E7%A7%81%E4%BA%BA%E7%94%B5%E9%82%AE%E6%9C%8D%E5%8A%A1%E5%99%A8-%E5%B0%86%E4%BA%A4%E7%BE%8E%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8/a-18642858" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里私人电邮服务器 将交美国司法部</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国民主党总统参选人希拉里·克林顿在担任国务卿期间使用私人电子邮件服务器，引来各方批评。她透过发言人于周三（12日）表示将会把该服务器交予司法部。 (12.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E8%BF%AB%E4%BA%8E%E5%8E%8B%E5%8A%9B%E5%87%86%E5%A4%87%E5%85%AC%E5%BC%80%E7%A7%81%E4%BA%BA%E4%BF%A1%E7%AE%B1%E9%82%AE%E4%BB%B6/a-18295309" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希拉里迫于压力准备公开私人信箱邮件</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希拉里·克林顿同意公开自己担任国务卿时期的电子邮件，以此缓解共和党人不断向其施加的压力。 (05.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>罗马尼亚黑客拉扎尔（Marcel Lazar）率先揭露此事，而且声称自己可以轻而易举地登录服务器。但是专家并没有找到证据显示他确实有此能力。</p>
-<p>
-克林顿的一位发言人表示，这位前女国务卿处理电子邮件的做法与其前任们并没有很大区别。而她本人在选战期间承认，使用私人电邮服务器的做法是一个错误，但同时强调自己没有通过私人电邮处理过标注为保密的文件或信息。</p>
-<p>
-美国国务院方面则表示，此次公布的报告中所提出的安全建议目前已经得到实施。</p>
-<p>
-<b>来自共和党的攻击</b></p>
-<p>
-在历时数月的选战中，"电邮门"让希拉里·克林顿打伤脑筋。尤其是基本确定代表共和党参选总统的特朗普一再提出这个话题。不过即便如此，克林顿在民主党初选中大幅领先，出战总统大选几乎已成定局。</p>
-<p>
-不过，"电邮门"即使不会影响克林顿在党内初选中获得胜利，但却会成为总统选战中的包袱。共和党人已经宣称，克林顿使用私人电邮服务器是为了避免通过合法手段处理文件。</p>
-<p>
-特朗普的政治盟友、来自阿拉巴马州的共和党参议员塞辛斯（Jeff Sessions）在评论这份国务院内部报告时宣称，有人试图通过"系统周密的计划"来规避安全条例。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
