@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_us_carter_southsea_china" target="bbc-mirror">美防长：中国正在建一道自我孤立的长城</a>
+</h2>
+<p>美国国防部长卡特说，中国继续在南海扩张军事力量和侵入美国企业的网络，会令中国自我孤立于世界。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_future_transport_china" target="bbc-mirror">视频：中国研发“立体巴士”惊艳世界</a>
 </h2>
 <p>不久的将来，人们可以乘坐一种完全依靠电力驱动的，大运量宽体高架电车。BBC中文网带你走进未来，看看中国即将修建的“立体快巴”是什么模样？</p>
@@ -130,12 +136,6 @@
 <p>天涯海角，拿破仑的葬身地，也是寿星乔纳森生活了百多年的家。伴随修建新机场，小岛快速奔向现代化。比如，大批低头族？</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_gm_cars_recall_china" target="bbc-mirror">通用汽车在中国召回200万辆问题汽车</a>
-</h2>
-<p>美国通用汽车与中国国有企业上汽集团合作生产的多款车型因引擎机件有问题而被召回，中国媒体指这是中国今年至目前为止最大的一次召回行动。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
