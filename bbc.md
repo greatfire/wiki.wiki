@@ -27,7 +27,7 @@
 </h2>
 <p>七国集团（G7）峰会公报警告说，英国如果决定退出欧盟将给“全球增长构成风险”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会拒绝媒体自由团体认证申请</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国被指在输美钢铁贸易中有盗取商业机密和操控价格行为，美国国际贸易委员会（ITC）宣布展开调查，中国商务部批评这是贸易保护主义。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活69年去世</a>
 </h2>
