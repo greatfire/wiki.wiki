@@ -129,7 +129,7 @@
 </h2>
 <p>七国集团（G7）峰会公报警告说，英国如果决定退出欧盟将给“全球增长构成风险”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会拒绝媒体自由团体认证申请</a>
 </h2>
