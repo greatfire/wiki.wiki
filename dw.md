@@ -288,7 +288,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iuev?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约一演唱会场传出枪响 一人中弹身亡</a>
 </h2>
