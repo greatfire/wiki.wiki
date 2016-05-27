@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会拒绝媒体自由团体认证申请</a>
+</h2>
+<p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活69年去世</a>
 </h2>
 <p>日本东京武藏野市动物园所饲养的母象“花子”以69岁高寿去世。由于花子陪伴数代日本人成长，死讯传出后，日本网民纷纷在社交网站悼念。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_social_china_yunnan_nude_pictures" target="bbc-mirror">公共场合拍裸照：色情？艺术？犯法？</a>
 </h2>
 <p>最近一对男女在云南大理拍摄大尺度不雅照遭公安部门拘留，这引发网友对于是色情还是艺术，以及是不文明还是犯法的讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160526_coc_china_local_libraries" target="bbc-mirror">大家谈中国：社区图书室冷清 原因不在阅读热情</a>
-</h2>
-<p>阅读从来都是生活的一部分，图书馆延伸到社区中，是一件好事，但却没能发挥出好效果，社区图书室遇冷的新闻频频出现，令人十分惋惜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
