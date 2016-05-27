@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160527/c27nations/" target="nyt-mirror">新闻自由团体申请联合国认证被否，中国投反对票</a>
+</h2>
+<p>由于中国、俄罗斯、古巴、南非等国家的反对，一个倡导新闻自由、关注新闻工作者安全的团体，保护记者委员会的咨商地位认证申请被联合国委员会否决。联合国——周四，相关国家就一个倡导新闻自由的团体能否在联合国大厅自由走动进行了裁决，而这些国家包括有监禁和骚扰记者记录的阿塞拜疆、中国和巴基斯坦。它们所在的一个小组，否决了前述团体——保护记者委员会(Committee to Protect Journalists)——向联合国递交的资格认证申请。保护记者委员会的申请曾七度被搁置。这是联合国的一个负责认证工作的小组首次就其申请进行表决。该小组由19个国家构成。投票结果为10票反对，6票赞同，3票弃权。保护记者...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160527/c27peace/" target="nyt-mirror">日本和平主义会因为奥巴马广岛行转向吗？</a>
 </h2>
 <p>“二战”战败让日本从军国主义走向宪法约束下的和平主义。如今，一些人担心奥巴马的广岛行会让安倍晋三愈发大胆。在历史传承的断代中，广岛代表的理想不得不走向衰落。                Johannes Eisele/Agence France-Presse — Getty Images                广岛和平纪念公园的原爆圆顶屋，摄于本周三。                                    The Asahi Shimbun, via Getty Images                    去年10月，日本首相安倍晋三在东京以南的横须贺附近访问...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26xijacket/" target="nyt-mirror">从中山装到“习夹克”：习近平的服装符号</a>
 </h2>
 <p>像毛泽东的中山装一样，习近平时常穿着的藏青色防风夹克已经成了他的服装符号。它款式亲民，不炫耀奢华，又展现出日理万机的高效形象，在官场流行起来。                Ma Zhancheng/Xinhua, via Associated Press                二月，习近平在北京视察中央电视台的总控中心。他穿的这种夹克展现的是一种日理万机、绝对不光芒四射的形象。                                    Lan Hongguang/Xinhua, via Getty Images                    二月，中国国家主席习近...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160524/t24rafters/" target="nyt-mirror">美古复交后，偷渡者为何越来越多</a>
-</h2>
-<p>今年可能是上世纪90年代大偷渡以来抵达美国的古巴偷渡客人数最多的一年。除了古巴的生活依旧十分艰辛、缺乏言论自由外，许多人担心美国会撤销给古巴难民的特殊对待。                Scott McIntyre for The New York Times                5月初的一个星期五，迈阿密的国家圣母圣殿，古巴难民团体的成员在听弥撒曲。                                    Scott McIntyre for The New York Times                    三名古巴难民在迈阿密的国家圣母圣殿，最左边是42...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
