@@ -755,7 +755,7 @@ now新闻介绍，二人碰面期间，林奏延向李斌称希望两岸未来�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IuBn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰女飞行员重获自由</a>
 </h2>
