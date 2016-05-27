@@ -333,7 +333,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 <br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv3r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马访问广岛 拒绝对投放原子弹道歉</a>
 </h2>
