@@ -99,13 +99,13 @@
 </h2>
 <p>菲律宾当地媒体周五（5月27日）称，菲律宾两艘海岸警卫队船在吕宋岛附近海域截获一艘“非法侵入和捕捞的中国渔船”，扣押船上10人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_racist-ad" target="bbc-mirror">黑皮肤成白皮肤？洗衣液广告引种族歧视争议</a>
 </h2>
 <p>中国一个洗衣产品的广告在社交媒体上引起种族歧视的争议。国际媒体亦纷纷报道该事件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_uk_warship_libya" target="bbc-mirror">G7峰会：英国称将向利比亚派出一艘战舰</a>
 </h2>
