@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
+</h2>
+<p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
 </h2>
 <p>欧盟决定进一步制裁朝鲜，惩罚平壤政府无视联合国安理会的决议，继续发展核计划及试射导弹。制裁措施包括贸易、金融、投资和交通运输等领域。</p>
@@ -75,19 +81,19 @@
 </h2>
 <p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 南京更不该忘</a>
 </h2>
 <p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应该忘</a>
 </h2>
 <p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_philippine_china" target="bbc-mirror">菲律宾扣押一“涉嫌非法入侵中国渔船”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_mass_rape_video_brazil" target="bbc-mirror">巴西少女遭轮奸视频上网流传 举国震惊</a>
 </h2>
 <p>巴西警方通缉30多名涉嫌轮奸一位少女并把作案录像视频上传社交网站的男子，包括受害者男友。此案震惊巴西全国，网民抨击“强奸文化”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_symantec_northkorea" target="bbc-mirror">朝鲜黑客偷盗银行？网络公司展开调查</a>
-</h2>
-<p>国际顶级的网络安全公司赛门铁克正在调查最近几个月数国银行网络遭到袭击是否与朝鲜黑客有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
