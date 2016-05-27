@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_us_colistin_antibiotic" target="bbc-mirror">美国发现对抗生素最后防线有耐药性细菌</a>
+</h2>
+<p>美国发现首例对抗生素最后一道防线 --粘杆菌素 -- 有抗药性的感染病例。官员们警告说，全世界接近走到抗生素“这条路的尽头”。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_china_central_bank_media" target="bbc-mirror">中国央行谴责一些外媒对其货币政策报道</a>
 </h2>
 <p>中国人民银行今日发布消息，批评一些外媒对中国货币政策报道“捏造事实，误导市场舆论”。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>七国集团（G7）峰会公报警告说，英国如果决定退出欧盟将给“全球增长构成风险”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会拒绝媒体自由团体认证申请</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会否决媒体自由团体认证申请</a>
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_usa_steel_import_clash" target="bbc-mirror">中美就低价钢铁贸易问题再度交锋</a>
-</h2>
-<p>中国被指在输美钢铁贸易中有盗取商业机密和操控价格行为，美国国际贸易委员会（ITC）宣布展开调查，中国商务部批评这是贸易保护主义。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
