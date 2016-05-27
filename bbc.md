@@ -45,7 +45,7 @@
 </h2>
 <p>德国研究人员开发出人工神经系统教机器人感知疼痛，对潜在的危险迅速做出反应，而且将保护与它一起工作的人类同伴。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_china_usvietnam" target="bbc-mirror">中国军方：美国对华武器禁运是冷战思维</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_uk_net_migration_rises" target="bbc-mirror">英国净移民逾33万 仅次于最高记录</a>
 </h2>
 <p>英国国家统计局数据显示去年净移民增至33.3万，为是否脱离欧盟的论战添一把薪柴。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160526_children_word_refugee" target="bbc-mirror">作文竞赛：“难民”成为年度儿童热门词汇</a>
 </h2>
