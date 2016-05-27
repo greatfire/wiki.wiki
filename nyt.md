@@ -32,7 +32,7 @@
 </h2>
 <p>在韩国各地，许多人都认为呼呼旋转的电扇可以致人死亡。致死的原理则五花八门，包括抽窒息、致人体温过低进而导致器官衰竭等。韩国政府甚至也为这种理论背书。                    Illustration by Tamara Shopsin; Photo by donnichols/istock                                        在韩国，人们认为哪种小家电可以致人死亡？(A)微波炉(B)搅拌器(C)电风扇(D)便携式CD播放器正确答案是C。这听起来像是《X档案》里的剧情：据说人们就因为开着电扇吹了一整夜，然后死掉了。不过在韩国各地，许多人都认...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27aristotle/" target="nyt-mirror">考古学家称发现亚里士多德陵墓</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>两位西方学者探讨了中国西部陷入社会动荡的现实及“民族抗议”的根源，包括经济利益受损、不平等加剧、缺乏文化认同等。他们认为中国当局将继续高压政策。                Diego Azubel/European Pressphoto Agency                2009年7月，中国士兵在新疆乌鲁木齐街头巡逻。此前，这里发生的一场骚乱使至少197人死亡。                                                                                                Martyn Pearce/A...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160527/c27db-swift/" target="nyt-mirror">亚洲多家银家遭网络攻击，疑是朝鲜所为</a>
+</h2>
+<p>数字安全研究人员称，近半年内的菲律宾、越南和孟加拉国银行盗窃案中，恶意代码似乎都与朝鲜有关。被攻击目标据信是全球最安全的支付电文系统Swift。安全研究人员认为，近期涌现的多起亚洲银行网络泄露事件与朝鲜有关。他们表示，这似乎是已知的首桩此类案件，即一国利用网络攻击来获取金融利益。数字安全企业赛门铁克(Symantec)的研究人员称，在近期针对银行的三次攻击中，窃贼使用的一段不同寻常的代码仅见于过去的两桩案件：一是2014年12月索尼电影娱乐公司(Sony Pictures)遭受的黑客攻击；二是2013年韩国的多家银行和媒体公司遭受的攻击。美国和韩国的政府官员将这两次攻击归咎于朝鲜，不过他们并未...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160527/c27nations/" target="nyt-mirror">新闻自由团体申请联合国认证被否，中国投反对票</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160526/c26asia/" target="nyt-mirror">中韩不安，奥巴马广岛行打破亚太平衡？</a>
 </h2>
 <p>虽然访问广岛是奥巴马历史性的外交实践，但中韩等亚洲国家却对他的出访感到不安和警惕，认为这会淡化日本军国主义的战时暴行。美国在亚太的政策天平已开始向东京倾斜。                Doug Mills/The New York Times                日本伊势志摩，周三，奥巴马总统与日本首相安倍晋三在G7峰会上会面后。                                    Doug Mills/The New York Times                    本周一，越南首都河内，欢迎奥巴马总统的仪式结束后，工人卷起了红毯。         ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160526/c26xijacket/" target="nyt-mirror">从中山装到“习夹克”：习近平的服装符号</a>
-</h2>
-<p>像毛泽东的中山装一样，习近平时常穿着的藏青色防风夹克已经成了他的服装符号。它款式亲民，不炫耀奢华，又展现出日理万机的高效形象，在官场流行起来。                Ma Zhancheng/Xinhua, via Associated Press                二月，习近平在北京视察中央电视台的总控中心。他穿的这种夹克展现的是一种日理万机、绝对不光芒四射的形象。                                    Lan Hongguang/Xinhua, via Getty Images                    二月，中国国家主席习近...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
