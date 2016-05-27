@@ -163,6 +163,43 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://dw.com/p/1Iv0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安发出威胁后 欧盟反映冷淡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟对土耳其所发出的威胁反应冷淡。欧盟轮值主席图斯克明确表示，在是否给予土耳其公民免签待遇问题上，欧盟绝不接受任何要挟。正在日本参加G7峰会的图斯克表示："我们做让步是有明确界限的。我很清楚，我们不能将我们的标准强加于包括土耳其在内的其他国家。但其他国家也不能将他们的标准强加于我们。"</p>
+<p>
+土耳其威胁撕毁一切协定</p>
+<p>
+土耳其总统埃尔多安周二发出威胁，称有可能会终止执行同欧盟达成的协定。如果双方不能在免签问题上取得进展，他将不会按照双方的约定从六月一日起，执行2013年同欧盟就回收难民问题所达成的协议。</p>
+<p>
+埃尔多安一位颇具影响力的顾问则更进了一步。这位名叫伊吉特·布鲁特( Yigit Bulut)的顾问在接受土耳其国家电视台采访时表示，"如果欧盟不遵守在免签问题上的协议，那么土耳其同欧盟签署的所有协议都有可能失效。这不仅涉及到回收难民的问题，其他所有的协议都会出现问题。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285370/19283156" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283156_404,00.jpg" title="埃尔多安威胁欧盟终止合作"></a>
+<p>埃尔多安威胁欧盟终止合作</p>
+</div> <p>
+威胁"不会有任何效果"</p>
+<p>
+欧盟此前就已明确表示，原定七月一日起实施免签政策的目标将无法兑现。原因是埃尔多安拒绝修正该国的反恐法。欧盟委员会主席容克在评价埃尔多安相关言论时表示："发出威胁并不是最佳的外交手段。威胁决不有任何效果。"他说，欧盟期望土耳其能够信守承诺。</p>
+<p>
+德国总理默克尔周三就已经表明，如果安卡拉政府对双边难民问题协议的部分内容不予执行，她也并不担心。</p>
+<p>
+对于土耳其政府已经执行的双边协议内容是否同目前难民人数有所减少有关，欧盟内部意见并不一致。尤其是那些来自东欧国家的代表一致认为，正是由于部分成员国关闭边境，使得难民通过巴尔干半岛前往欧盟的道路受阻，而阻止了难民潮。但这一切同欧盟与土耳其的难民协定毫无关系。</p>
+<p>
+埃尔多安威胁要终止的双边协定，是指2013年双方就土耳其接收第三国途径该国进入欧盟非法移民所达成的协定。该协定原定于2017年十月开始生效。后来就免签问题展开的谈判中，土耳其表示愿意从2016年6月1日就开始执行这一协定。</p>
+<p>
+目前从希腊各岛遣返土耳其的难民，并不是基于2013年的这项协定。这些难民是根据土耳其和希腊的双边协定被遣返的。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iv0E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社：特朗普已攒足最后参选所需选票</a>
 </h2>
 <p>
@@ -961,76 +998,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iu59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班新推举出新领导人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）塔利班组织新的领导人名叫哈巴图拉·阿昆萨达（Haibatullah Achundsada）。该组织的最高决策机构一致同意这一人选。塔利班发言人穆贾希德（Sabiullah Mudschahid，上图右）周四宣布了这一消息，并称塔利班最高委员会"大舒拉"（Schura）所有成员均宣誓将忠于他的领导。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%A1%94%E5%88%A9%E7%8F%AD%E5%A4%B4%E9%A2%86%E4%B9%8B%E6%AD%BB%E5%8F%AA%E4%BC%9A%E8%AE%A9%E5%B1%80%E5%8A%BF%E6%81%B6%E5%8C%96/a-19277047" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：塔利班头领之死只会让局势恶化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国或许希望，在塔利班领袖曼苏尔被击毙后，领导这个恐怖组织的将是一位不那么极端化的人物。但击毙曼苏尔与其说是一种策略，不如说是绝望之举。 (23.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E8%AF%81%E5%AE%9E%E6%9C%80%E9%AB%98%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%AD%BB%E4%BA%8E%E7%BE%8E%E5%86%9B%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%A9%BA%E8%A2%AD/a-19276130" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班证实最高领导人死于美军无人机空袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>隐藏其前任领导奥马尔病逝消息两年，“苦心经营”极端武装组织塔利班的领导人曼苏尔如今也难逃毙命。美军之前表示，有可能在空袭中击毙了曼苏尔，现在这一消息已经获得包括塔利班在内的多方确认。 (22.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8E%BB%E5%B9%B4%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BC%A4%E4%BA%A1%E5%B9%B3%E6%B0%91%E4%BA%BA%E6%95%B0%E8%BE%BE%E5%88%B0%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98/a-19047972" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">去年阿富汗伤亡平民人数达到历史最高</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从国际驻阿富汗部队撤出之后，该国暴力猖獗战火不断——这导致无辜平民的伤亡人数增加。联合国敲响警钟。 (14.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E5%AF%8C%E6%B1%97%E7%A7%B0%E6%AC%A1%E8%BD%AE%E5%92%8C%E5%B9%B3%E5%9B%9B%E6%96%B9%E4%BC%9A%E8%B0%88%E5%8F%96%E5%BE%97%E4%B8%80%E5%AE%9A%E8%BF%9B%E5%B1%95/a-18988084" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿富汗称次轮和平四方会谈取得“一定进展”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>阿富汗、巴基斯坦、中国和美国周一再次就重启塔利班和谈举行会晤。四方在会后发表联合声明，呼吁塔利班与阿富汗政府举行和平谈判。 (18.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-阿昆萨达是一名有声望的宗教领袖和塔利班高级法官。迄今为止，他在战场上尚无建树，这对塔利班来说是件不寻常的事。该组织在喀布尔公布的声明称，新领导人的副手是哈卡尼（Siradschuddin Hakkani）和雅库布(Mullah Jakub),后者是塔利班元老、前领导人奥马尔（Mohammed Omar）之子。</p>
-<p>
-奥马尔的继任曼苏尔（Mohammad Mansur）数天前在美军的一次无人机袭击中丧生。美军方面称，因获悉曼苏尔计划发动一次大型的暴力袭击，因此实施了这一"定点清除"行动。五角大楼本周一表示，此前获得的情报显示曼苏尔的某些行动对美军及其盟友构成"直接的威胁"。奥巴马政府对此事件的反应给人的印象是，华盛顿希望曼苏尔之死或许能给阿富汗的和平进程带来推动。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281823/19281550" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19281550_404,00.jpg" alt="Afghanistan Selbstmordanschlag bei Kabul"></a>
-
-</div> 
-<p>
-奥巴马甚至称，这是通向和平道路上的一座"里程碑"。他呼吁塔利班其他领导人参与到和平对话中来，因为这是结束冲突的"唯一道路"。</p>
-<p>
-周三（5月25日），阿富汗首都喀布尔发生自杀式爆炸袭击，至少造成10人丧生。阿富汗内政部的消息称，一名袭击者在早上交通高峰时在喀布尔西部一辆大巴旁引爆炸弹。遇难者多为法院工作人员和其他平民。一名塔利班代表称，这是对当局判处塔利班武装分子死刑的报复行动。</p>
-
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
