@@ -21,7 +21,7 @@
 </h2>
 <p>巴西警方通缉30多名涉嫌轮奸一位少女并把作案录像视频上传社交网站的男子，包括受害者男友。此案震惊巴西全国，网民抨击“强奸文化”。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_symantec_northkorea" target="bbc-mirror">朝鲜黑客偷盗银行？网络公司展开调查</a>
 </h2>
