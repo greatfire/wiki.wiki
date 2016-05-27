@@ -63,7 +63,7 @@
 </h2>
 <p>英国一名杀人潜藏犯在让算命师用塔罗牌给他算命时，承认自己犯下杀人罪行。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_us_colistin_antibiotic" target="bbc-mirror">美国发现对抗生素最后防线有耐药性细菌</a>
 </h2>
