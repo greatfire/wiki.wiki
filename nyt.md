@@ -50,7 +50,13 @@
 </h2>
 <p>两位西方学者探讨了中国西部陷入社会动荡的现实及“民族抗议”的根源，包括经济利益受损、不平等加剧、缺乏文化认同等。他们认为中国当局将继续高压政策。                Diego Azubel/European Pressphoto Agency                2009年7月，中国士兵在新疆乌鲁木齐街头巡逻。此前，这里发生的一场骚乱使至少197人死亡。                                                                                                Martyn Pearce/A...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27parisbridge/" target="nyt-mirror">没了爱情锁的巴黎艺术桥，办起了雕塑展</a>
+</h2>
+<p>巴黎塞纳河畔的艺术桥上曾挂满了恋人们留下的“爱情锁”，但在去年，考虑到美观和安全，法国政府清除了近百万的锁头。如今，艺术桥有了一个新用途：举办雕塑展。                Dmitry Kostyukov for The New York Times                巴黎艺术桥上丹尼尔·乌尔代的艺术作品。过去，很多情侣把表达忠诚的锁挂在这座桥上。                                    Dmitry Kostyukov for The New York Times                    周三，乌尔代在艺术桥上自己的装置作品《...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160527/c27db-swift/" target="nyt-mirror">亚洲多家银家遭网络攻击，疑是朝鲜所为</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160526/t26db-alibaba/" target="nyt-mirror">阿里巴巴遭美国证交会调查</a>
 </h2>
 <p>阿里巴巴表示，美国证交会正在调查它对旗下一些公司的会计方式，以及对关联方交易的处理。阿里巴巴已递交旗下物流企业菜鸟的信息。此外，调查涉及“光棍节”的数据。                Pool photo by Aaron Favila                中国电商巨头阿里巴巴的执行主席马云。公司称正在配合调查。                香港——周三，电子商务巨头阿里巴巴集团披露自己正在接受美国证券监管部门的调查，内容涉及其会计行为。对于这家长期被外界视为中国技术实力不断增长象征的企业而言，这或许是个挫折。此次调查通过证券备案的形式向公众披露，似乎针对的是阿里巴巴如何处理自身...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160526/c26asia/" target="nyt-mirror">中韩不安，奥巴马广岛行打破亚太平衡？</a>
-</h2>
-<p>虽然访问广岛是奥巴马历史性的外交实践，但中韩等亚洲国家却对他的出访感到不安和警惕，认为这会淡化日本军国主义的战时暴行。美国在亚太的政策天平已开始向东京倾斜。                Doug Mills/The New York Times                日本伊势志摩，周三，奥巴马总统与日本首相安倍晋三在G7峰会上会面后。                                    Doug Mills/The New York Times                    本周一，越南首都河内，欢迎奥巴马总统的仪式结束后，工人卷起了红毯。         ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
