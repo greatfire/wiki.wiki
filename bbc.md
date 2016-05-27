@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_future_transport_china" target="bbc-mirror">视频：中国研发“立体巴士”惊艳世界</a>
+</h2>
+<p>不久的将来，人们可以乘坐一种完全依靠电力驱动的，大运量宽体高架电车。BBC中文网带你走进未来，看看中国即将修建的“立体快巴”是什么模样？</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_tarot" target="bbc-mirror">英国一杀人犯在玩塔罗牌占卜时认罪</a>
 </h2>
 <p>英国一名杀人潜藏犯在让算命师用塔罗牌给他算命时，承认自己犯下杀人罪行。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>国际顶级的网络安全公司赛门铁克正在调查最近几个月数国银行网络遭到袭击是否与朝鲜黑客有关。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_hiroshima" target="bbc-mirror">奥巴马访问广岛 原爆幸存者后代怎么说？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>七国集团（G7）峰会公报警告说，英国如果决定退出欧盟将给“全球增长构成风险”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会拒绝媒体自由团体认证申请</a>
-</h2>
-<p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
