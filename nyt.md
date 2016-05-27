@@ -32,13 +32,19 @@
 </h2>
 <p>在韩国各地，许多人都认为呼呼旋转的电扇可以致人死亡。致死的原理则五花八门，包括抽窒息、致人体温过低进而导致器官衰竭等。韩国政府甚至也为这种理论背书。                    Illustration by Tamara Shopsin; Photo by donnichols/istock                                        在韩国，人们认为哪种小家电可以致人死亡？(A)微波炉(B)搅拌器(C)电风扇(D)便携式CD播放器正确答案是C。这听起来像是《X档案》里的剧情：据说人们就因为开着电扇吹了一整夜，然后死掉了。不过在韩国各地，许多人都认...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27aristotle/" target="nyt-mirror">考古学家称发现亚里士多德陵墓</a>
 </h2>
 <p>一位在希腊进行了20年发掘工作的考古学家宣布，自己在亚里士多德出生地发现了他的陵墓，及古代文献中提到的祭坛等。但该学者也承认，没有直接证据证明陵墓主人的身份。                                        亚里士多德半身像                                                                                 雅典——一名考古学家本周四表示，他相信自己已经发现了亚里士多德的陵墓。这名考古学家在希腊北部主持了一项为期20年的发掘工作。在希腊塞萨洛尼基举行的一个纪念亚里士多德诞生2400周年的会...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">奥巴马访问广岛</a>
+</h2>
+<p>奥巴马今日开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的在任美国总统。《纽约时报》在这里对奥巴马此行进行网络直播。                Doug Mills/The New York Times                                                    CCTV, via Reuters                    中国外交部长王毅接受中外记者访问。                                        Doug Mills/The New York Times            ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160527/c27trudolyubov/" target="nyt-mirror">俄罗斯，一个输不起的国家</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>中国军方一名学者在新华社旗下的《国际先驱导报》发文，分析蔡英文单身使其在政治上的风格与策略偏向情感化、极端化发展。文章引发两岸网民谴责。                Tyrone Siu/Reuters                周三，台湾总统蔡英文在民进党的会议上讲话。                北京——中国一名军事官员写文章暗示，台湾的新总统“极端化”、“情感化”，原因是她单身。该文在周三引起强烈抗议，给执政的共产党在海峡对岸赢得盟友的努力带来损害。这篇文章是人民解放军的一名高级学者写的，文章描述台湾第一位女性领导人蔡英文，作为“单身女政客”，风格往往偏向激进，是因为她“没有爱的...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160526/t26asianactors/" target="nyt-mirror">亚裔演员对好莱坞“洗白”文化发出挑战</a>
-</h2>
-<p>当发现好莱坞爱让白人饰演亚裔角色，且20年都没出现过由多名亚裔主演的电视剧，一群亚裔美国演员开始站出来，呼吁外界关注这个群体，并批评好莱坞的“洗白”文化。                Todd Heisler/The New York Times                左起：金大贤、阿兹·安萨里、吴恬敏和黄荣亮。                                    Todd Heisler/The New York Times                    左起：金大贤、吴恬敏和黄荣亮。                                    ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
