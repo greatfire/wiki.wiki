@@ -32,7 +32,7 @@
 </h2>
 <p>在韩国各地，许多人都认为呼呼旋转的电扇可以致人死亡。致死的原理则五花八门，包括抽窒息、致人体温过低进而导致器官衰竭等。韩国政府甚至也为这种理论背书。                    Illustration by Tamara Shopsin; Photo by donnichols/istock                                        在韩国，人们认为哪种小家电可以致人死亡？(A)微波炉(B)搅拌器(C)电风扇(D)便携式CD播放器正确答案是C。这听起来像是《X档案》里的剧情：据说人们就因为开着电扇吹了一整夜，然后死掉了。不过在韩国各地，许多人都认...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27aristotle/" target="nyt-mirror">考古学家称发现亚里士多德陵墓</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>两位西方学者探讨了中国西部陷入社会动荡的现实及“民族抗议”的根源，包括经济利益受损、不平等加剧、缺乏文化认同等。他们认为中国当局将继续高压政策。                Diego Azubel/European Pressphoto Agency                2009年7月，中国士兵在新疆乌鲁木齐街头巡逻。此前，这里发生的一场骚乱使至少197人死亡。                                                                                                Martyn Pearce/A...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">直播：奥巴马访问广岛</a>
+</h2>
+<p>奥巴马今日开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的美国总统。《纽约时报》在这里对奥巴马此行进行网络直播。                Doug Mills/The New York Times                周五，总统奥巴马和日本首相安倍晋三及其他国家领导人在日本伊势志摩参加G7峰会。                奥巴马今日访问日本广岛，成为首位到访这里的在任美国总统。1945年8月5日，美军向广岛投下了原子弹。奥巴马此前已明确表示，他不会对美国对日本使用原子弹的决定道歉。他希望这次访问能够推动其遏制全球核武器储备的努力。他在周四晚间强调，此行的...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160527/c27chinabus/" target="nyt-mirror">开在你头顶上的“巴铁”，能缓解城市拥堵吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150821/t21roofs/" target="nyt-mirror">屋顶成为纽约的时尚聚会场所</a>
 </h2>
 <p>纽约的摩天大厦纷纷打造屋顶的风景，推出餐厅、酒吧、雪茄休息室和花园等游乐设施，当然还有适合远眺的观景台。高空狂欢的背后既有宾客盈门的希望，也有一丝隐忧。                Michael Appleton for The New York Times                世贸中心一号楼的观景台揭幕当天，3岁的菲利克斯·迈因霍夫趴在空中，欣赏身下的风景。                                    Nicole Bengiveno/The New York Times                    派恩街70号大厦的顶上将有四层楼用于餐饮服...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160525/t25db-investor/" target="nyt-mirror">世界最富华裔医生在洛杉矶的财富版图</a>
-</h2>
-<p>美国华裔医生黄馨祥身价达119亿美元，被认为是世界上最富有医生和洛杉矶首富。他注资报业、投资洛杉矶湖人队，还活跃在制药领域。但其夸张的作风使其成就备受质疑。                Kevork Djansezian/Getty Images                洛杉矶亿万富翁医生黄馨祥买下论坛出版公司7050亿美元的股权。该公司旗下有《洛杉矶时报》和《芝加哥论坛报》。                洛杉矶——黄馨祥博士(Patrick Soon-Shiong)成为论坛出版公司(Tribune Publishing)的新副主席和第二大投资者。他被认为是世界上最富有的医生和洛杉矶...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

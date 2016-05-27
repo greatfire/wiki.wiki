@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iv3r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马访问广岛 拒绝对投放原子弹道歉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国向日本广岛投放原子弹71年后，美国总统奥巴马访问广岛，成为首位访问这个日本城市的首位美国总统。在日本伊势志摩出席工业七国峰会之后，奥巴马总统周五（5月27日）前往400公里之外的广岛市继续进行访问。他首先拜访广岛的一个美军基地，之后前往广岛和平公园，在原子弹爆炸遇难者纪念碑前敬献花圈并发表简短声明。</p>
+<p>
+据日本媒体报道，三名广岛原子弹爆炸幸存者将出席在遇难者纪念碑前举行的悼念仪式。周五，日本报纸《朝日新闻》发表了对美国总统奥巴马的一次采访内容。奥巴马表示，他访问广岛的主要目的，首先是向死于第二次世界大战的数以百万计的遇难者表示哀悼。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285587/19177613" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19177613_404,00.jpg" alt="Japan G7-Minister besuchen Atombomben-Mahnmal in Hiroshima" title="7国集团领导人向原子弹爆炸遇难者献花"></a>
+<p>7国集团领导人向原子弹爆炸遇难者献花</p>
+</div>
+<p>奥巴马在日本右翼保守党首相安倍晋三的陪同下访问广岛。奥巴马说："广岛事件提醒我们，无论是以何种理由以及在任何国家挑起的战争，都会造成巨大的灾难和损失，尤其是对无辜的百姓而言。"</p>
+<p>
+在访问开始之前，奥巴马明确表示他不会对美国投放广岛原子弹事件进行道歉。他表示，他和安倍对广岛的共同访问将"向世界表明，昔日的敌人可以达成谅解，并结成最强大的联盟。"</p>
+<p>
+二战期间美国向日本广岛投放一颗原子弹，导致该市7万人遇难。1945年12月底，这个原本拥有35万人口的城市，人口只剩下14万。在广岛投放原子弹3天之后，美国又在日本长崎投放了第二颗原子弹，截至1945年12月，长崎也有7万人死于原子弹爆炸。然而，之后又有多少人死于核辐射后果，其确切数字难以统计。</p>
+<p>
+强调"无核世界"</p>
+<p>
+奥巴马在工业七国峰会期间表示，他同安倍共同访问广岛的目的是为了强调"无核世界。"他说："我想再次强调非常现实的威胁，让我们所有人都提高警惕。"他具体谈到朝鲜的危险性。然而批评人士对奥巴马核裁军的成果感到失望。</p>
+<div class="picBox	medium
+
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,15284699_4,00.jpg" alt="Bildergalerie Atomwaffen 66 Jahre Hiroshima USA Barack Obama in Prag" title="奥巴马在布拉格宣布对“无核世界”的憧憬"><p>奥巴马在布拉格宣布对“无核世界”的憧憬</p>
+</div> <p>
+斯德哥尔摩和平研究所的核专家凯勒（ Shannon Kile）向德新社记者表示，美国的核裁军"真的没有任何结果。"</p>
+<p>
+奥巴马7年前初任美国总统时，在布拉格宣布了他对无核世界的憧憬，并因此荣获了诺贝尔和平奖。自奥巴马2009年出任美国总统到2015年期间，全球的核弹头数量已经从23300枚减少到15850枚。而冷战期间，全球核弹头数量曾高达7万枚。与此同时，美国却在大规模投资改造核武器。斯德哥尔摩和平研究所的核专家凯勒说："对于我们来说，这是一个大倒退。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iv3q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G7首脑宣言吁和平解决南海争端</a>
 </h2>
 <p>
@@ -82,7 +124,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾尔多安发出威胁后 欧盟反映冷淡</a>
 </h2>
@@ -989,102 +1031,6 @@ rechts
 
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iu1W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海争议的“外交战”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北京反对国际法庭对其南中国海争议进行仲裁。其它与尼日尔一道对北京表示外交声援的国家还包括多哥、阿富汗和布隆迪。</p>
-<p>
-悉尼大学美国研究中心研究员唐斯亨德（Ashley Townshend）向法新社表示，这是中国的一场"公共关系战争"。</p>
-<p>
-菲律宾向海牙提起的诉讼，包括高度技术性的细节，如国际法如何定义"岛屿"。</p>
-<p>
-据央广网5月21日报道，中国外交部发言人华春莹表示："目前，通过各种方式公开发表声明或者表态的，据我了解已经有40多个国家，还包括一个非常重要的国际组织就是阿盟。我想随着时间的推移，会有越来越多的国家为中国仗义执言，表明对中国在南海问题立场上的支持。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E7%9A%84%E7%BA%A2%E8%89%B2%E5%AF%B9%E6%89%8B/a-19278239" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：南中国海上的“红色对手”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马访问越南，周一的德语媒体纷纷关注其中的中国因素。华盛顿取消对越武器禁运，同时也是在向北京发出威慑信号。虽然同为共产党执政的国家，但越南近年来却在寻求摆脱对中国的依赖，向西方靠近。 (23.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E5%AF%B9%E4%B8%AD%E5%9B%BD%E8%A6%81%E6%9F%94%E5%92%8C%E4%B8%80%E7%82%B9/a-19259940" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">杜特尔特：对中国要“柔和一点”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾准总统杜特尔特还未正式上任便会晤了中国大使。选战时他曾表示在中国事务上要表现出“柔和一点”。 (16.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%82%B9%E9%83%BD%E4%B8%8D%E6%84%9F%E5%88%B0%E5%AD%A4%E7%AB%8B/a-19252243" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国一点都不感到孤立”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南海仲裁案裁决将至，中国外交部加强舆论攻势。中国外交部一名高级官员本周四表示，中国有关对南海仲裁案不接受、不参与、不承认、不执行的立场得到国际社会的广泛支持，有关仲裁法院对该案没有管辖权。 (12.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%BF%84%E4%B8%AD%E5%85%B1%E5%90%8C%E5%8F%91%E5%A3%B0/a-19239264" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：俄中共同发声</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯向中国靠近。德国之声专栏作者泽林认为，莫斯科希望与北京一道，限制美国的影响力。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>北京宣称对几乎整个南中国海拥有主权。中国同时也是联合国海洋法公约的缔约国。</p>
-<p>
-马尼拉指责北京违背该公约。北京则坚称海牙国际仲裁庭在此问题上没有管辖权，予以抵制。</p>
-<p>
-唐斯亨德表示："北京聚集起一些分享其观点的国家，目的是显示在菲律宾诉讼案的合法性上，的确存在辩论。北京希望形成一种'反叙事'，来回击在海事法上的国际主流共识。"</p>
-<p>
-法新社向中国外交部提出请求，获得一份支持北京立场的国家名单，未获回应。不过，除主要外交伙伴俄罗斯外，鲜有"重量级"国家作此表态。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19281598/19160673" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19160673_404,00.jpg" alt="Niger Amtseid des neu gewählten Präsidenten Mahamadou Issoufou " title="尼日尔总统优素福"></a>
-<p>尼日尔总统优素福</p>
-</div> 
-<p>
-不少表态支持北京立场的是非洲贫穷国家。战略与国际研究中心亚洲高级顾问格雷瑟（Bonnie Glaser）向法新社表示，这些国家大多是"较小的、影响力不大的国家"。</p>
-<p>
-法新社报道说，斐济和欧盟国家斯洛文尼亚很快否认了中国外交部关于两国支持北京立场的说法。斯洛文尼亚表示，在此事件上保持中立。</p>
-<p>
-唐斯亨德表示："中国建立的联盟伙伴国组合比较奇怪，从俄罗斯到毛里塔尼亚，从委内瑞拉到冈比亚，而菲律宾得到美国、日本、澳大利亚、英国以及受尊重的国际机构欧盟、G7等的支持。"</p>
-<p>
-他说，裁决结果将由法官作出，双方的支持者均无法左右最后结果。</p>
-<p>
-对铀矿丰富的尼日尔来说，支持北京的立场，利大于弊。</p>
-<p>
-中国国有石油巨头中石油（CNPC）向尼日尔石油工业投入数十亿美元。后者几乎完全依赖于中国企业的投资。</p>
-<p>
-约翰霍普金斯高级国际研究学院的黛博拉·布罗蒂加姆（Deborah Brautigam）向法新社表示："中国提供的官方发展援助主要是出于外交原因。在某一议题上需要外交支持时，外交部会提出请求。对一个非洲国家来说，这样的事情代价很低。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
