@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_zika_virus_scientist_letter" target="bbc-mirror">寨卡病毒：逾百专家促巴西奥运延期或易地举行</a>
+</h2>
+<p>寨卡病毒危机蔓延，一百多名世界知名的科学家联名要求，在巴西里约举行的奥运会应该延期或者改到其他地方。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_dalai_tibet" target="bbc-mirror">流亡政府就职 达赖喇嘛警告藏人防分裂</a>
 </h2>
 <p>西藏流亡政府领袖宣誓就职之际，达赖喇嘛警告说，流亡藏人内部日益分裂，并说藏人的道德“退步”。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国浙江一间面具厂大量制作和销售特朗普、希拉里等总统竞选人的面具。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160527_mourinho_mu" target="bbc-mirror">足球：穆里尼奥正式成为曼联主教练</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_hiroshima" target="bbc-mirror">奥巴马访问广岛 原爆幸存者后代怎么说？</a>
 </h2>
 <p>广岛是二战时美国投下首枚原子弹的城市。原爆幸存者的后代是否要求奥巴马代表美国道歉呢？</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_beijing_smog_natural_disaster" target="bbc-mirror">北京准备将雾霾列为自然气象灾害</a>
-</h2>
-<p>北京市政府正考虑将首都雾霾天气列为自然灾害，但是网民认为这是官员们在推卸治理空气污染的责任。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
