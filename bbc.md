@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_symantec_northkorea" target="bbc-mirror">朝鲜黑客偷盗银行？网络公司展开调查</a>
+</h2>
+<p>国际顶级的网络安全公司赛门铁克正在调查最近几个月数国银行网络遭到袭击是否与朝鲜黑客有关。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160527_fooc_old_toroise_airport" target="bbc-mirror">记者来鸿：“龟仙”乐土与现代世界接轨</a>
 </h2>
 <p>天涯海角，拿破仑的葬身地，也是寿星乔纳森生活了百多年的家。伴随修建新机场，小岛快速奔向现代化。比如，大批低头族？</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_un_panel_press_freedom_watchdog" target="bbc-mirror">联合国委员会否决媒体自由团体认证申请</a>
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_usa_steel_import_clash" target="bbc-mirror">中美就低价钢铁贸易问题再度交锋</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_cancer_financial_crisis" target="bbc-mirror">研究：金融危机导致全球癌症死亡率大增</a>
 </h2>
 <p>根据医学期刊《柳叶刀》刊登的研究报告，失业率每增长1个百分点，以及国民保健开支每减少一个百分点癌症死亡病例就有上升。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160526_ana_tsai_ingwen_beijing_reaction" target="bbc-mirror">观察：大陆“文攻武吓” 蔡英文如何动作？</a>
-</h2>
-<p>台湾学者朱明琴认为，大陆应该细读蔡英文就职演说中向北京释放的善意信号，不要把她逼到死角。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
