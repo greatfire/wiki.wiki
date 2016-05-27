@@ -21,7 +21,7 @@
 </h2>
 <p>由于俄罗斯、中国和南非等国的反对，联合国非政府组织委员会否决了国际新闻自由监督组织“保护记者委员会”的咨商地位认证申请。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160526_japan_oldest_elephant" target="bbc-mirror">日本最高龄大象“花子”活69年去世</a>
 </h2>
