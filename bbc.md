@@ -21,7 +21,7 @@
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国一名杀人潜藏犯在让算命师用塔罗牌给他算命时，承认自己犯下杀人罪行。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_us_colistin_antibiotic" target="bbc-mirror">美国发现对抗生素最后防线有耐药性细菌</a>
 </h2>
