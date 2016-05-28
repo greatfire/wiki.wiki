@@ -21,7 +21,7 @@
 </h2>
 <p>美国《华盛顿邮报》刊载了对叛逃美国18年的朝鲜领导人金正恩的姨妈高英淑的专访。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_greece_russia" target="bbc-mirror">希腊总理谴责针对俄罗斯的制裁</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>菲律宾警方指，一名罪案新闻记者在首都马尼拉被枪击致死，令该国传媒工作者被谋杀的事件数字继续增加。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160528_alibaba_dispute_in_washington" target="bbc-mirror">阿里巴巴的“打假”与反假联盟的“假打”</a>
 </h2>
