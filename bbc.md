@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_zika_who_olympics" target="bbc-mirror">世卫组织：里约奥运无需延期或易地举办</a>
 </h2>
