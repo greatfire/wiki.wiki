@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IwPk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">左翼党女政客被用蛋糕打脸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在马格德堡举行的德国左翼党联邦代表大会上，坐在第一排的该党联邦议会党团主席瓦根克内希特（Sahra Wagenknecht）被一块蛋糕击中。据目击者称，一名年轻男子挤到瓦根克内希特所坐的第一排位置上，将一块奶油蛋糕直接砸在她的脸上。一个名为"反法西斯倡议"的组织承认是他们策划了这起用"蛋糕打击人类敌人"的行动。</p>
+<p>
+左翼党议会党团主席瓦根克内希特脸上沾满奶油蛋糕。坐在她旁边的左翼党领导人基平（ Katja Kipping）和另一名议会党团主席巴尔驰（Dietmar Bartsch ）立即帮助瓦根克内希特擦去脸上的蛋糕残渣。在巴尔驰的陪伴下，瓦根克内希特从侧门离开会议大厅，并让自己重新恢复平静。在她被奶油蛋糕打脸之际，左翼党主席里克辛格（Bernd Riexinger s）正在进行党代会的开幕式讲话。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19290788/19290543" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19290543_404,00.jpg" alt="Magdeburg Bundesparteitag Die Linke Sahra Wagenknecht Torte" title="发生蛋糕袭击的会议现场"></a>
+<p>发生蛋糕袭击的会议现场</p>
+</div> <p>
+<b>称左翼党和选项党同出一辙</b></p>
+<p>
+活动分子在他们所散发的传单中，称瓦根克内希特与右翼政党"德国选项党"负责人施托尔希是一丘之貉。活动分子在传单上写道："二人将不仅仅是脸上被投掷奶油蛋糕"。今年2月，一名打扮成小丑的男人在卡塞尔举行的一次选项党会议上也向该党主要女负责人之一脸上投掷了蛋糕。</p>
+<p>
+活动分子在传单中指责瓦根克内希特也和选项党一样，试图将"民众的愤慨"转化为政治诉求。他们认为，选项党与左翼党都具有民粹性质。瓦根克内希特因表示"德国不能接纳所有难民"的立场而招致批评。</p>
+<p>
+遭受蛋糕袭击之后，瓦根克内希特回到酒店换了衣服。一位左翼党发言人表示，将对一名女性和一名男性嫌疑人提起诉讼。肇事者看似出自左翼阵营。他们以新闻代表的身份报名参加了党代会。</p>
+<p>
+<b>暴力不是排除纠纷的手段</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19290788/19290520" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19290520_404,00.jpg" alt="Magdeburg Bundesparteitag Die Linke Kipping Sahra Wagenknecht Torte" title="女政客遭蛋糕打脸震惊现场与会者"></a>
+<p>女政客遭蛋糕打脸震惊现场与会者</p>
+</div>
+<p>左翼党上层纷纷对袭击事件进行了尖锐批评。里克辛格表示，暴力不是排除意见分歧的手段。基平说，"这不仅是对瓦根克内希特的攻击，也是对我们所有人的一次攻击。"基平说，瓦根克内希特立场鲜明地反对种族主义和种族歧视。她和所有左翼党成员一样，坚决反对断章取义歪曲难民法。在谈到所散发的传单内容时基平说，"对于这些胡言乱语，我们坚决予以驳斥。"她的话赢得在场500多名与会代表的热烈掌声。</p>
+<p>
+左翼党政治家巴尔驰说："这不是左翼行为，也不是反法西斯行为，这是一种反社会行为，是阴险和愚蠢的行为。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IwLS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储主席暗示夏季加息</a>
 </h2>
 <p>
@@ -876,40 +919,6 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iv0E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社：特朗普已攒足最后参选所需选票</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）总部位于纽约的美联社询问了多名所谓的"非承诺代表"。他们可以不顾及之前的投票结果自由决定把手中的选票最终投给谁。根据有关调查，
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%8E%B7%E5%88%A9%E8%80%85%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%A5%E6%B8%85%E7%90%86%E8%87%AA%E5%B7%B1%E7%9A%84%E7%AB%8B%E5%9C%BA%E4%BA%86/a-19234114">特朗普</a>的支持率已经超过了最低要求，因为有一小部分"非承诺代表"愿意把自己的选票投给他。</p>
-<p>
-<b>政治也需要领导力</b></p>
-<p>
-其中的一名代表是俄克拉荷马州共和党主席波拉德(Pam Pollard)。他向美联社表示："我完全可以没有顾虑的支持特朗普先生。我认为，他争取到了一部分选民，这些选民对我们国家的处境不满。"</p>
-<p>
-另外波拉德的党内友人--来自科罗拉多的豪斯（Steve House）也表示看中了这位亿万富翁在经商上的经验。他说："领导能力就是领导能力。如果他能和有才华的政治人物共事，就会做得很不错。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285362/19250412" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19250412_401,00.jpg" alt="Boldkombo Hillary Clinton Donald Trump Emotionen " title="今年美国总统大选的候选者基本已定"></a>
-<p>今年美国总统大选的候选者基本已定</p>
-</div> <p>
-<b>特朗普是共和党的唯一剩下的候选人</b></p>
-<p>
-在此次美国总统候选人的
-<a href="http://dw.com/zh/%E7%BE%8E%E5%A4%A7%E9%80%89%E5%85%9A%E5%86%85%E5%88%9D%E9%80%89%E5%A4%A7%E5%B1%80%E5%87%A0%E5%AE%9A/a-19233130">初选</a>过程中，特朗普出人预料的
-<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E5%8A%BF%E5%A4%A7%E6%B6%A8-%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E6%80%A5%E8%B7%B3%E8%84%9A/a-19094955">打败</a>了共和党的其他16名竞争者。他对妇女和移民的表态使他成为党内备受争议的人物。支持者们则强调，是特朗普吸引来了新的选民投票。</p>
-<p>
-今年7月，美国共和党将正式宣布下一届总统竞选的最终候选者。美联社认为，在6月7日举行的预选中，特朗普所能获得的代表投票数量一定能超过1237名的界限。而对于共和党来说，前国务卿克林顿成为总统候选人的大势已定。2016年11月8日，美国将举行下一届总统选举。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
