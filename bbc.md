@@ -21,7 +21,7 @@
 </h2>
 <p>数十人分别在巴黎一个公园和德国的一场足球比赛中被雷电击伤，其中大多数是儿童。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_northkorea_kim" target="bbc-mirror">叛逃美国18年 金正恩姨妈接受美媒采访</a>
 </h2>
