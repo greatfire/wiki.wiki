@@ -33,7 +33,7 @@
 </h2>
 <p>世界卫生组织试图淡化寨卡病毒传播的危险性，并表示没有必要推迟8月的里约奥运会。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_greece_russia" target="bbc-mirror">希腊总理谴责针对俄罗斯的制裁</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国共和党候选人特朗普的支持者和抗议者在加州圣迭戈发生冲突。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_philippines_journalist_homocide" target="bbc-mirror">菲律宾一记者在马尼拉被枪杀</a>
 </h2>
