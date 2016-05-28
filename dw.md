@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IwQR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普加州选战现场冲突 数十人受伤</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五，有超过1000人现身
+<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E5%8A%BF%E5%A4%A7%E6%B6%A8-%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E6%80%A5%E8%B7%B3%E8%84%9A/a-19094955">特朗普</a>在圣地亚哥市的选战造势活动现场举行示威抗议活动。他们挥舞着美国和墨西哥国旗，亮出了批评共和党针对非法移民所作表态的大字横幅。</p>
+<p>
+选战造势活动结束后，几组特朗普的支持者开始接近反特朗普人群的阵营，相互叫嚣并投掷矿泉水瓶。一部分反特朗普人士越过路障，也向警察投掷矿泉水瓶。随后警察冲散人群，并逮捕了18名示威者。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19290831/19290087" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19290087_401,00.jpg" alt="USA Proteste gegen Donald Trump San Diego" title="警方试图冲散示威人群"></a>
+<p>警方试图冲散示威人群</p>
+</div> <p>
+<b>敏感地带：圣地亚哥</b></p>
+<p>
+肆意妄为的
+<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%AB%9E%E9%80%89%E9%9B%86%E4%BC%9A%E4%B8%8A%E5%8F%88%E5%8F%91%E7%94%9F%E6%96%97%E6%AE%B4/a-19281485">抗议者</a>是特朗普在加州举行选战造势活动期间的常客。这里也是美国最大的拉美裔人口聚集地。圣地亚哥市位于美国和墨西哥边境，这里每天有大约30万人合法越过边境。这个城市被视为同时拥有两国特色的城市，每天有许多人到边境的另一边生活或工作。</p>
+<p>
+特朗普在选战的过程中作出了许多承诺，包括在美国和墨西哥边境修建起一堵高墙，并驱逐大约1100万名没有合法身份的移民。所有的这些表态在一定程度上帮助他赢得了许多
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%80%89%E6%B0%91%E4%B8%BA%E4%BD%95%E7%9C%8B%E5%A5%BD%E7%89%B9%E6%9C%97%E6%99%AE%E6%A1%91%E5%BE%B7%E6%96%AF/a-19035282">支持者，</a>但同时也引来了许多批评的声音。</p>
+<p>
+根据最新统计数据，这位美国地产界大亨已经争取到了1238名共和党代表的支持票，比成为共和党最后总统候选人的
+<a href="http://dw.com/zh/%E7%BE%8E%E8%81%94%E7%A4%BE%E7%89%B9%E6%9C%97%E6%99%AE%E5%B7%B2%E6%94%92%E8%B6%B3%E6%9C%80%E5%90%8E%E5%8F%82%E9%80%89%E6%89%80%E9%9C%80%E9%80%89%E7%A5%A8/a-19285362">所需票数</a>已经多出一票。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19290831/19290427" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19290427_401,00.jpg" alt="USA Miami Marco Rubio (L) and Donald Trump (R)" title="鲁比奥（Marco Rubio 左）曾经与特朗普同台竞辩"></a>
+<p>鲁比奥（Marco Rubio 左）曾经与特朗普同台竞辩</p>
+</div> <p>
+<b>昔日宿敌　如今盟友</b></p>
+<p>
+同时，有越来越多曾经与特朗普对立为敌的共和党候选人加入其支持者的行列。最新的例子是曾经与特朗普同台竞辩的鲁比奥（Marco Rubio）。不久前，鲁比奥还将特朗普称为"骗子"不宜担当总统重任，如今他看上去愿意不计前嫌，甚至已经承诺同意重新分配自己在初选阶段争取来的代表投票。美国新闻电视台CNN报道了这一消息。</p>
+<p>
+在之前的选战过程中，特朗普和鲁比奥在交锋之际甚至快要进行人身攻击。鲁比奥称特朗普是"骗子"，根本不适合做美国总统。</p>
+<p>
+鲁比奥如今在接受ＣＮＮ采访时表示："我想有所帮助。不想搞破坏，因为我不想看到希拉里·克林顿成为总统。"ＣＮＮ将于本周日播出采访内容。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IwPk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">左翼党女政客被用蛋糕打脸</a>
 </h2>
 <p>
@@ -122,7 +171,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给</i><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwGd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调： 过半台湾民众倾向台独</a>
 </h2>
@@ -234,7 +283,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwAq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企加大投资德国力度 德国政府密切关注</a>
 </h2>
@@ -850,43 +899,6 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安发出威胁后 欧盟反应冷淡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟对土耳其所发出的威胁反应冷淡。欧盟轮值主席图斯克明确表示，在是否给予土耳其公民免签待遇问题上，欧盟绝不接受任何要挟。正在日本参加G7峰会的图斯克表示："我们做让步是有明确界限的。我很清楚，我们不能将我们的标准强加于包括土耳其在内的其他国家。但其他国家也不能将他们的标准强加于我们。"</p>
-<p>
-土耳其威胁撕毁一切协定</p>
-<p>
-土耳其总统埃尔多安周二发出威胁，称有可能会终止执行同欧盟达成的协定。如果双方不能在免签问题上取得进展，他将不会按照双方的约定从六月一日起，执行2013年同欧盟就回收难民问题所达成的协议。</p>
-<p>
-埃尔多安一位颇具影响力的顾问则更进了一步。这位名叫伊吉特·布鲁特( Yigit Bulut)的顾问在接受土耳其国家电视台采访时表示，"如果欧盟不遵守在免签问题上的协议，那么土耳其同欧盟签署的所有协议都有可能失效。这不仅涉及到回收难民的问题，其他所有的协议都会出现问题。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19285370/19283156" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283156_404,00.jpg" title="埃尔多安威胁欧盟终止合作"></a>
-<p>埃尔多安威胁欧盟终止合作</p>
-</div> <p>
-威胁"不会有任何效果"</p>
-<p>
-欧盟此前就已明确表示，原定七月一日起实施免签政策的目标将无法兑现。原因是埃尔多安拒绝修正该国的反恐法。欧盟委员会主席容克在评价埃尔多安相关言论时表示："发出威胁并不是最佳的外交手段。威胁决不有任何效果。"他说，欧盟期望土耳其能够信守承诺。</p>
-<p>
-德国总理默克尔周三就已经表明，如果安卡拉政府对双边难民问题协议的部分内容不予执行，她也并不担心。</p>
-<p>
-对于土耳其政府已经执行的双边协议内容是否同目前难民人数有所减少有关，欧盟内部意见并不一致。尤其是那些来自东欧国家的代表一致认为，正是由于部分成员国关闭边境，使得难民通过巴尔干半岛前往欧盟的道路受阻，而阻止了难民潮。但这一切同欧盟与土耳其的难民协定毫无关系。</p>
-<p>
-埃尔多安威胁要终止的双边协定，是指2013年双方就土耳其接收第三国途径该国进入欧盟非法移民所达成的协定。该协定原定于2017年十月开始生效。后来就免签问题展开的谈判中，土耳其表示愿意从2016年6月1日就开始执行这一协定。</p>
-<p>
-目前从希腊各岛遣返土耳其的难民，并不是基于2013年的这项协定。这些难民是根据土耳其和希腊的双边协定被遣返的。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iv0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安发出威胁后 欧盟反映冷淡</a>
 </h2>
 <p>
 <p>
