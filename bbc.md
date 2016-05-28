@@ -39,7 +39,7 @@
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
 </h2>
