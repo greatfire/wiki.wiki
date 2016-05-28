@@ -36,7 +36,7 @@
 </h2>
 <p>文革时期，为贯彻落实政治挂帅，中国空军部队大做表面文章，工作中各出奇招，把形式主义发挥到极致。上海空军某部首创“用毛泽东思想占领天空，用毛主席语录指挥飞行”创新战法，在全空军施行，作战飞机都刷着毛主席语录或革命标语，飞行员与塔台空地联络要先喊毛主席语录和革命口号，飞行员和地勤的主...全文： http://m.weibo.cn/1403915120/3980047721508591<br><img src="http://ww3.sinaimg.cn/large/53ae0b70jw1f4av84000aj20ov0gmq4q.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3980043418422406" target="freeweibo-mirror">//@Ming_the_Great_大明:嘿嘿//@绍兴师爷…</a>
 </h2>
@@ -90,7 +90,7 @@
 </h2>
 <p>当法院的大楼越盖越豪华，法院大门越来越难进，法院的法警越来越多，法院还增加加了保安后，法院的公正审判就越来越难了。这些表面现象的背后有着深刻的原因。 http://t.cn/RyhW8OV<br><img src="http://ww1.sinaimg.cn/large/73570bbdgw1f4aq3ao2aaj20f609swfs.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3979962996464489" target="freeweibo-mirror">SPAM 想要华丽转身，却被肥肉阻挡了女神梦！你瘦够了还是受…</a>
 </h2>
