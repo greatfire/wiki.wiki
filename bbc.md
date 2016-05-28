@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_taiwan_southward_tsai_interview" target="bbc-mirror">专访：蔡英文“新南向政策”能否落实？</a>
+</h2>
+<p>台湾新政府提倡“新南向政策”欲开发东南亚，被认为想摆脱对大陆经济依赖。陆方虽不看好，但台商与学者有不同意见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160528_world_outlook_small_loans" target="bbc-mirror">国际纵横：借钱？先看因缘够不够好</a>
 </h2>
 <p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_china_central_bank_media" target="bbc-mirror">中国央行谴责一些外媒对其货币政策报道</a>
 </h2>
 <p>中国人民银行今日发布消息，批评一些外媒对中国货币政策报道“捏造事实，误导市场舆论”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应忘记</a>
-</h2>
-<p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
