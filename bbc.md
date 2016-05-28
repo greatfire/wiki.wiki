@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160528_uefa_champions_league_final" target="bbc-mirror">欧冠决赛皇马点球击败马竞夺冠</a>
+</h2>
+<p>2016年欧冠决赛周六（5月28日）在意大利米兰举行，西班牙皇家马德里在点球大战击败同城劲旅马德里竞技队，第11次夺冠。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_lightning_europe" target="bbc-mirror">法国和德国分别有多人被雷电击伤</a>
 </h2>
 <p>数十人分别在巴黎一个公园和德国的一场足球比赛中被雷电击伤，其中大多数是儿童。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_us_carter_southsea_china" target="bbc-mirror">美防长：中国正在建一道自我孤立的长城</a>
 </h2>
 <p>美国国防部长卡特说，中国继续在南海扩张军事力量和侵入美国企业的网络，会令中国自我孤立于世界。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_future_transport_china" target="bbc-mirror">视频：中国研发“立体巴士”惊艳世界</a>
-</h2>
-<p>不久的将来，人们可以乘坐一种完全依靠电力驱动的，大运量宽体高架电车。BBC中文网带你走进未来，看看中国即将修建的“立体快巴”是什么模样？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
