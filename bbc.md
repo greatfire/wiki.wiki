@@ -57,7 +57,7 @@
 </h2>
 <p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_angry_white_people_hsiaohung_pai" target="bbc-mirror">专访：新书起底英国极右翼街头运动EDL</a>
 </h2>
