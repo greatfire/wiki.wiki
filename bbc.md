@@ -57,7 +57,7 @@
 </h2>
 <p>西藏流亡政府领袖宣誓就职之际，达赖喇嘛警告说，流亡藏人内部日益分裂，并说藏人的道德“退步”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_us_carter_southsea_china" target="bbc-mirror">美防长：中国正在建一道自我孤立的长城</a>
 </h2>
