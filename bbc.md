@@ -33,7 +33,7 @@
 </h2>
 <p>菲律宾警方指，一名罪案新闻记者在首都马尼拉被枪击致死，令该国传媒工作者被谋杀的事件数字继续增加。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160528_alibaba_dispute_in_washington" target="bbc-mirror">阿里巴巴的“打假”与反假联盟的“假打”</a>
 </h2>
