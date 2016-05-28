@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_who_zika_crisis" target="bbc-mirror">世卫组织淡化寨卡病毒对里约奥运的危害</a>
+</h2>
+<p>世界卫生组织试图淡化寨卡病毒传播的危险性，并表示没有必要推迟8月的里约奥运会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_greece_russia" target="bbc-mirror">希腊总理谴责针对俄罗斯的制裁</a>
 </h2>
 <p>希腊总理齐普拉斯表示，因乌克兰问题对俄罗斯实施制裁是没有建设性的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_taiwan_southward_tsai_interview" target="bbc-mirror">专访：蔡英文“新南向政策”能否落实？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_chinese_muslim_muslim_phobia" target="bbc-mirror">观察：清真食堂争议与“穆斯林恐惧”</a>
 </h2>
 <p>中国涉及回民和伊斯兰教的网络争论似乎逊于西方的“穆斯林恐惧”，英国有人渲染本土穆斯林威胁，将伦敦成为“伦敦斯坦”......</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_tarot" target="bbc-mirror">英国一杀人犯在玩塔罗牌占卜时认罪</a>
-</h2>
-<p>英国一名杀人潜藏犯在让算命师用塔罗牌给他算命时，承认自己犯下杀人罪行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
