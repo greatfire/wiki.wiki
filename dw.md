@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IwGd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调： 过半台湾民众倾向台独</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾民意基金会27日发表总统声望、统独倾向与两岸关系：现阶段台湾人民的基本政治态度"民调。有关台湾人民的统独倾向，51%受访者认为台湾独立比较好，15%认为两岸统一比较好，约25%倾向维持现状。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E8%AE%BF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E5%B7%B4%E6%8B%89%E5%9C%AD/a-19283625" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文将出访巴拿马、巴拉圭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统蔡英文下月将出访巴拿马和巴拉圭，作为上任以来首次外访。有猜测认为，北京或会采取行动，进一步压缩台北的外交空间。与此同时，大陆国台办主任张志军会见台湾工商代表时表示：“搞‘台独’只有死路一条。” (26.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E5%8D%AB%E7%A6%8F%E9%83%A8%E9%95%BFwha%E5%8F%91%E8%A8%80-%E8%87%AA%E7%A7%B0%E4%B8%AD%E5%8D%8E%E5%8F%B0%E5%8C%97%E5%BC%95%E5%85%B3%E6%B3%A8/a-19283235" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台卫福部长WHA发言 自称"中华台北"引关注</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在本届世界卫生大会上，台湾新任卫福部长林奏延提及"中华台北"、未使用"台湾"名称引起不满。另外，林奏延和中方代表李斌在会场外短暂相遇也成为外界关注的焦点。 (25.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%AF%B9%E9%87%8D%E5%90%AF%E4%B8%A4%E5%B2%B8%E8%B4%A7%E8%B4%B8%E8%B0%88%E5%88%A4%E6%B2%A1%E6%9C%89%E6%97%B6%E9%97%B4%E8%A1%A8/a-19282035" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾对重启两岸货贸谈判“没有时间表”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾新任经济部长在上任后首场记者会表示，重启两岸货品贸易谈判“没有时间表”。国台办对台湾总统蔡英文在就职典礼上未提“九二共识”表达不满，认为两岸关系是“绕不开的必答题”，没有模糊空间。 (25.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+台湾民意基金会今年四月才成立，身兼董事长的东吴大学政治系教授游盈隆具民进党背景，但强调是"非营利、非政府、超党派"的智库型公益组织。游盈隆认为，这个发现再一次打破了"台湾人民绝大多数希望永远维持现状"的假象与神话。与过去20年其他研究结果相比，这次调查显示，偏向未来台湾要独立的比例首度跨越全体公民的一半。台湾独立支持者显著扩增，对于未来台湾的政经发展具有非常深远的意义。</p>
+<p>
+出席民调发表记者会的淡江大学教授赵春山则表示，对民调结果一点都不意外，但如果是对岸在大陆上做的民调结果就会完全不同。赵春山说，近日来大陆当局对台湾总统蔡英文在就职演说时的谈话反应，未来两关系将倒退到比陈水扁政府时期还糟。他也认为未来大陆对台湾会有所区隔，尤其企业界和演艺界会最有感。<br></p>
+<p>
+<b>自认是中国人比例不高</b></p>
+<p>
+关于台湾人民的民族认同，调查显示，81%自认为是台湾人，8%自认为是中国人，8%认为既是台湾人也是中国人。在政党认同部分，49%认为和民进党理念比较接近，17%认为是国民党。对于蔡英文处理国家大事方式，约高达7成左右表示赞同，而卸任总统马英九的表现，则有35%受访者表示肯定。</p>
+<p>
+在场的世新大学新闻传播学院院长彭怀恩表示，民调不是完全真实反映现实，而是所谓的建构式真实，民意本来就是会变的。彭怀恩说，虽然这份民调显示多数人倾向民进党，但他相信国民党不会一蹶不振。</p>
+<p>
+<b>台独话题成为焦点</b></p>
+<p>
+自台湾新政府上台后，台独话题成为焦点，台湾国防部长冯世宽日前首度赴立法院备询，也被问到是否支持台独，起初他表达不会支持台湾独立，但是后来又改口收回，遭质疑立场反复。国防部随后表示，军队依据宪法与《国防法》保持中立。</p>
+<p>
+大陆国台办主任张志军日前会见台湾工商团体秘书长联谊会时强调，搞台独只有死路一条。他重申坚持九二共识是两岸沟通管道的共同政治基础，台湾新执政当局必须以实际行动，才能确保两岸和平发展得到良好局面。台湾行政院长林全响应表示，两岸只有善意互动才能增进双方彼此关系。台湾陆委会也指出，总统蔡英文承诺建立一致性、可预测且可持续的两岸关系，并确保和平稳定现状。</p>
+<p>
+<b>蓝绿对大陆反台独重话反应殊异</b></p>
+<p>
+相对于政府部门态度平缓，蓝绿立委则反应殊异。民进党立委王定宇表示，对岸讲死路一条讲很久了，但台湾还活着，两边要往来，哪有你不照我的讲，你就死路一条，这要怎么当朋友？立场偏绿的时代力量立委黄国昌也指出，中共过去这样的恐吓也不是第一次了，这样恐吓的效果，只是把台湾人民推离越来越远而已。</p>
+<p>
+但国民党立委王育敏表示，大陆反对台独的立场，从来没有改变过，只是过去说的话，没有那么明白，张志军现在把话越说越明白，是担心台独势力向上发展，所以他要很明确的表态。</p>
+
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IwFg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京访问希腊 寻求密切合作</a>
 </h2>
 <p>
@@ -853,30 +918,6 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iuo0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：药品的赌博</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）几乎没有什么比医疗卫生领域的丑闻，对中国民众对政府的信心更有伤害力了。崛起中的中国中产阶级希望有安全的食品、改善的空气质量和良好的医疗。因为与南中国海遥远的冲突，或者有关中国市场经济地位的争议不同，医疗在一定程度上与每个中国人都息息相关。特别是处方药，人们希望不必担心安全问题。如果政府连这都做不到，许多中国人不禁要问，还如何能治理这么大的一个国家。<br><br>
-大概两个月前，波及全国的疫苗丑闻引发一场连锁反应。从那之后，政府努力限制影响，但很困难。上周在22个省份逮捕135人，他们参与销售部分过期及未按要求冷藏的疫苗。其中也包括儿童疫苗，在中国各地的医院和私人诊所销售。然而，越来越多的私营医药公司进入市场。政府支持这种竞争，因为这样价格会下降。的确如此，但国家对这些企业的监管跟不上。这些问题对医药领域造成严重影响。<br><br><strong>不择手段的医药经销商</strong><br><br>
-不择手段的医药经销商钻了这样的空子。医药市场利润丰厚。2014年，中国医药市场营业额达1050亿美元，取代日本成为第二大市场。只有美国领先于中国，为3790亿美元。未来四年，中国市场预计将增长至2000亿美元以上。特别是新药品研发条件便利，令医药企业有兴趣在此领域投资。由于没有欧洲那样严格的限制，治疗癌症或埃博拉病毒的新药品测试更为容易。<br><br>
-另一个例子是所谓基因剪切的新方法，对基因的修改变得前所未有的简单。在欧洲，这种方法的使用还存在争议，中国的学者已经开始在人体胚胎上进行实验。在伦理上，这有很大的争议，但却让市场增长。去年，中国的药品出口比2002年增长了10倍，达到2500亿美元。到2020年还将再翻将近一番。<br><br><strong>相关机构力不从心</strong><br><br>
-新药品上市的审批由中国食品药品监督局负责。他们很难履行职责。美国负责药品监管的机构有约5000名工作人员，中国食品药品监督局只有约130名专业人员负责监管新研发的药物。连该局局长毕井泉都承认，这些专业人员没有经过良好的培训。一些年前，他的工作人员甚至要更多些。他的问题是：因为没有足够好的报酬，他的工作人员越来越频繁地被私营医药企业挖走。<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19284604/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="本文作者泽林"></a>
-<p>本文作者泽林</p>
-</div>
-<p>过去三年，毕井泉有约三分之一的工作人员流失。医药企业支付的薪水要高10倍。私有经济领域的氛围也比较放松。一名前工作人员称，在食品药品监督局，上班时间不允许上网。不难理解，他们会放弃一份年薪约12万元的工作，去接受一份年薪60万元的工作。但对该行业而言，这意味着一个瓶颈：越来越少的新药以越来越慢的速度上市。<br><br><strong>下一桩丑闻已可预见</strong><br><br>
-如果食品药品监督局继续是这样一个状况，中国医疗领域的未来十分灰暗，政府还要面对很多的愤怒情绪。尽管该局局长毕井泉宣布，要对新药进行更严格的监管和要求，但问题是，他如何在人手不足的情况下予以落实。另一方面，他甚至可能会使问题更严重。因为审批过程越复杂，食品药品监督局的工作人员的专业技能在医药企业界就越受欢迎。如果不能给予更好的报酬，把人才留在食药监局里就更困难。政府陷入困境。下一桩丑闻几乎是可以预见的。而最终仍是政府承担责任。<br><br><br><br><em>德国之声专栏作者泽林（Frank Sieren）已经在北京生活了20多年。<br><br>
-德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。 </em> </p>
 </p>
 <p>
 	<small> ============== 2天前</small>
