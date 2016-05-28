@@ -39,7 +39,7 @@
 </h2>
 <p>阿里巴巴似乎曾经一度进入了华盛顿的朋友圈，但最终宣告失败。它所使用的其实是很多美国公司常用的合法手段——金钱和影响力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_johnny_depp_wife_assault_claim" target="bbc-mirror">约翰尼·德普被控袭击妻子希尔德</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_zika_who_olympics" target="bbc-mirror">世卫组织：里约奥运无需延期或易地举办</a>
 </h2>
