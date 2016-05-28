@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国一名杀人潜藏犯在让算命师用塔罗牌给他算命时，承认自己犯下杀人罪行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_us_colistin_antibiotic" target="bbc-mirror">美国发现对抗生素最后防线有耐药性细菌</a>
 </h2>
