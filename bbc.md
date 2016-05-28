@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_korea_sea_border_tension" target="bbc-mirror">朝鲜威胁将向越界的韩国军舰直接开火</a>
+</h2>
+<p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160527_press_china_moody" target="bbc-mirror">英媒：穆迪担忧中国企业财务前景恶化</a>
 </h2>
 <p>《金融时报》报道，评级机构穆迪指中国企业的财务前景正以创纪录的速度恶化,《每日电讯报》报道说，中国最近推出一个广告，被指具有种族歧视味道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_mass_rape_video_brazil" target="bbc-mirror">巴西少女遭轮奸视频上网流传 举国震惊</a>
-</h2>
-<p>巴西警方通缉30多名涉嫌轮奸一位少女并把作案录像视频上传社交网站的男子，包括受害者男友。此案震惊巴西全国，网民抨击“强奸文化”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
