@@ -63,7 +63,7 @@
 </h2>
 <p>阿里巴巴似乎曾经一度进入了华盛顿的朋友圈，但最终宣告失败。它所使用的其实是很多美国公司常用的合法手段——金钱和影响力。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_johnny_depp_wife_assault_claim" target="bbc-mirror">约翰尼·德普被控袭击妻子希尔德</a>
 </h2>
