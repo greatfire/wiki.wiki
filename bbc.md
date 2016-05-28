@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_wanda_disney_rivalry" target="bbc-mirror">中国首富王健林打造“万达城”挑战迪士尼</a>
+</h2>
+<p>中国首富万达集团董事长王健林公布了首个“万达城”系列，试图同国外的娱乐和主题公园迪士尼一较高低。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_trump_san_diego_clash" target="bbc-mirror">特朗普支持者和反对者起冲突35人被捕</a>
 </h2>
 <p>美国共和党候选人特朗普的支持者和抗议者在加州圣迭戈发生冲突。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应该忘</a>
 </h2>
 <p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_philippine_china" target="bbc-mirror">菲律宾扣押一“涉嫌非法入侵中国渔船”</a>
-</h2>
-<p>菲律宾当地媒体周五（5月27日）称，菲律宾两艘海岸警卫队船在吕宋岛附近海域截获一艘“非法侵入和捕捞的中国渔船”，扣押船上10人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
