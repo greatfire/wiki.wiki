@@ -63,7 +63,7 @@
 </h2>
 <p>不久的将来，人们可以乘坐一种完全依靠电力驱动的，大运量宽体高架电车。BBC中文网带你走进未来，看看中国即将修建的“立体快巴”是什么模样？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_chinese_muslim_muslim_phobia" target="bbc-mirror">观察：清真食堂争议与“穆斯林恐惧”</a>
 </h2>
