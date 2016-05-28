@@ -33,7 +33,7 @@
 </h2>
 <p>寨卡病毒危机蔓延，一百多名世界知名的科学家联名要求，在巴西里约举行的奥运会应该延期或者改到其他地方。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_dalai_tibet" target="bbc-mirror">流亡政府就职 达赖喇嘛警告藏人防分裂</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国发现首例对抗生素最后一道防线 --粘杆菌素 -- 有抗药性的感染病例。官员们警告说，全世界接近走到抗生素“这条路的尽头”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160527_china_central_bank_media" target="bbc-mirror">中国央行谴责一些外媒对其货币政策报道</a>
 </h2>
