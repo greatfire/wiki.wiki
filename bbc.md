@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_zika_who_olympics" target="bbc-mirror">世卫组织：里约奥运无需延期或易地举办</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国国防部长卡特说，中国继续在南海扩张军事力量和侵入美国企业的网络，会令中国自我孤立于世界。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_future_transport_china" target="bbc-mirror">视频：中国研发“立体巴士”惊艳世界</a>
 </h2>
