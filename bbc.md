@@ -21,7 +21,7 @@
 </h2>
 <p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_wanda_disney_rivalry" target="bbc-mirror">中国首富王健林打造“万达城”挑战迪士尼</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在一项袭击指控之后，美国法官命令约翰尼·德普（Johnny Depp）不得接近已经分居的妻子艾梅柏·希尔德（Amber Heard）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_korea_sea_border_tension" target="bbc-mirror">朝鲜威胁将向越界的韩国军舰直接开火</a>
 </h2>
