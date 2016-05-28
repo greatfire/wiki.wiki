@@ -21,7 +21,7 @@
 </h2>
 <p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_angry_white_people_hsiaohung_pai" target="bbc-mirror">专访：新书起底英国极右翼街头运动EDL</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>超过100名顶尖专家表示，由于寨卡疫情威胁，里约奥运会应该延期或易地举办，但世界卫生组织已经否决了这一建议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
 </h2>
