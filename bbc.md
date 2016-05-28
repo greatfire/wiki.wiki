@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_lightning_europe" target="bbc-mirror">法国和德国分别有多人被雷电击伤</a>
+</h2>
+<p>数十人分别在巴黎一个公园和德国的一场足球比赛中被雷电击伤，其中大多数是儿童。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_northkorea_kim" target="bbc-mirror">叛逃美国18年 金正恩姨妈接受美媒采访</a>
 </h2>
 <p>美国《华盛顿邮报》刊载了对叛逃美国18年的朝鲜领导人金正恩的姨妈高英淑的专访。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_future_transport_china" target="bbc-mirror">视频：中国研发“立体巴士”惊艳世界</a>
 </h2>
 <p>不久的将来，人们可以乘坐一种完全依靠电力驱动的，大运量宽体高架电车。BBC中文网带你走进未来，看看中国即将修建的“立体快巴”是什么模样？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_chinese_muslim_muslim_phobia" target="bbc-mirror">观察：清真食堂争议与“穆斯林恐惧”</a>
-</h2>
-<p>中国涉及回民和伊斯兰教的网络争论似乎逊于西方的“穆斯林恐惧”，英国有人渲染本土穆斯林威胁，将伦敦成为“伦敦斯坦”......</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
