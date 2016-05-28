@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国涉及回民和伊斯兰教的网络争论似乎逊于西方的“穆斯林恐惧”，英国有人渲染本土穆斯林威胁，将伦敦成为“伦敦斯坦”......</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_tarot" target="bbc-mirror">英国一杀人犯在玩塔罗牌占卜时认罪</a>
 </h2>
