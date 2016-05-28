@@ -33,7 +33,7 @@
 </h2>
 <p>希腊总理齐普拉斯表示，因乌克兰问题对俄罗斯实施制裁是没有建设性的。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_taiwan_southward_tsai_interview" target="bbc-mirror">专访：蔡英文“新南向政策”能否落实？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>菲律宾警方指，一名罪案新闻记者在首都马尼拉被枪击致死，令该国传媒工作者被谋杀的事件数字继续增加。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160528_alibaba_dispute_in_washington" target="bbc-mirror">阿里巴巴的“打假”与反假联盟的“假打”</a>
 </h2>
