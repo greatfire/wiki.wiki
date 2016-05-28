@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_trump_san_diego_clash" target="bbc-mirror">特朗普支持者和反对者起冲突35人被捕</a>
+</h2>
+<p>美国共和党候选人特朗普的支持者和抗议者在加州圣迭戈发生冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_philippines_journalist_homocide" target="bbc-mirror">菲律宾一记者在马尼拉被枪杀</a>
+</h2>
+<p>菲律宾警方指，一名罪案新闻记者在首都马尼拉被枪击致死，令该国传媒工作者被谋杀的事件数字继续增加。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160528_alibaba_dispute_in_washington" target="bbc-mirror">阿里巴巴的“打假”与反假联盟的“假打”</a>
 </h2>
 <p>阿里巴巴似乎曾经一度进入了华盛顿的朋友圈，但最终宣告失败。它所使用的其实是很多美国公司常用的合法手段——金钱和影响力。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_philippine_china" target="bbc-mirror">菲律宾扣押一“涉嫌非法入侵中国渔船”</a>
 </h2>
 <p>菲律宾当地媒体周五（5月27日）称，菲律宾两艘海岸警卫队船在吕宋岛附近海域截获一艘“非法侵入和捕捞的中国渔船”，扣押船上10人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_racist-ad" target="bbc-mirror">黑皮肤成白皮肤？洗衣液广告引种族歧视争议</a>
-</h2>
-<p>中国一个洗衣产品的广告在社交媒体上引起种族歧视的争议。国际媒体亦纷纷报道该事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_uk_warship_libya" target="bbc-mirror">G7峰会：英国称将向利比亚派出一艘战舰</a>
-</h2>
-<p>英国首相卡梅伦宣布，英国将向地中海派遣一艘皇家海军战舰，帮助打击在利比亚的武器走私活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

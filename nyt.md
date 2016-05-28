@@ -92,7 +92,7 @@
 </h2>
 <p>巴黎塞纳河畔的艺术桥上曾挂满了恋人们留下的“爱情锁”，但在去年，考虑到美观和安全，法国政府清除了近百万的锁头。如今，艺术桥有了一个新用途：举办雕塑展。                Dmitry Kostyukov for The New York Times                巴黎艺术桥上丹尼尔·乌尔代的艺术作品。过去，很多情侣把表达忠诚的锁挂在这座桥上。                                    Dmitry Kostyukov for The New York Times                    周三，乌尔代在艺术桥上自己的装置作品《...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160527/c27db-swift/" target="nyt-mirror">亚洲多家银家遭网络攻击，疑是朝鲜所为</a>
 </h2>
