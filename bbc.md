@@ -57,7 +57,7 @@
 </h2>
 <p>BBC中文网专访推出探索极右翼组织EDL新书的英国华裔记者、作家白晓红。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_wanda_disney_rivalry" target="bbc-mirror">中国首富王健林打造“万达城”挑战迪士尼</a>
 </h2>
