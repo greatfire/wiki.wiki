@@ -21,7 +21,7 @@
 </h2>
 <p>美国《华盛顿邮报》刊载了对叛逃美国18年的朝鲜领导人金正恩的姨妈高英淑的专访。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_who_zika_crisis" target="bbc-mirror">世卫组织淡化寨卡病毒对里约奥运的危害</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_angry_white_people_hsiaohung_pai" target="bbc-mirror">专访：新书起底英国极右翼街头运动EDL</a>
 </h2>
