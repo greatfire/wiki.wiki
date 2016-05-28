@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_northkorea_kim" target="bbc-mirror">叛逃美国18年 金正恩姨妈接受美媒采访</a>
+</h2>
+<p>美国《华盛顿邮报》刊载了对叛逃美国18年的朝鲜领导人金正恩的姨妈高英淑的专访。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_greece_russia" target="bbc-mirror">希腊总理谴责针对俄罗斯的制裁</a>
 </h2>
 <p>希腊总理齐普拉斯表示，因乌克兰问题对俄罗斯实施制裁是没有建设性的。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_tarot" target="bbc-mirror">英国一杀人犯在玩塔罗牌占卜时认罪</a>
 </h2>
 <p>英国一名杀人潜藏犯在让算命师用塔罗牌给他算命时，承认自己犯下杀人罪行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/05/160527_us_colistin_antibiotic" target="bbc-mirror">美国发现对抗生素最后防线有耐药性细菌</a>
-</h2>
-<p>美国发现首例对抗生素最后一道防线 --粘杆菌素 -- 有抗药性的感染病例。官员们警告说，全世界接近走到抗生素“这条路的尽头”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
