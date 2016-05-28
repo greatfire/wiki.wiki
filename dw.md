@@ -58,7 +58,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwSO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：原来库卡可以更“美的”</a>
 </h2>
@@ -251,7 +251,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给</i><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwGd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调： 过半台湾民众倾向台独</a>
 </h2>
@@ -316,7 +316,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwFg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京访问希腊 寻求密切合作</a>
 </h2>
@@ -830,7 +830,7 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 <br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iv3r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马访问广岛 拒绝对投放原子弹道歉</a>
 </h2>
