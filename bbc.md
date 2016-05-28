@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_zika_who_olympics" target="bbc-mirror">世卫组织：里约奥运无需延期或易地举办</a>
+</h2>
+<p>超过100名顶尖专家表示，由于寨卡疫情威胁，里约奥运会应该延期或易地举办，但世界卫生组织已经否决了这一建议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160527_mourinho_mu" target="bbc-mirror">足球：穆里尼奥正式成为曼联主教练</a>
 </h2>
 <p>前切尔西主教练何塞·穆里尼奥获正式确认入主曼联，未来三年帅领这支英超劲旅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160527_press_china_moody" target="bbc-mirror">英媒：穆迪担忧中国企业财务前景恶化</a>
-</h2>
-<p>《金融时报》报道，评级机构穆迪指中国企业的财务前景正以创纪录的速度恶化,《每日电讯报》报道说，中国最近推出一个广告，被指具有种族歧视味道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
