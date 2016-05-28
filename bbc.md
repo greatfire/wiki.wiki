@@ -39,7 +39,7 @@
 </h2>
 <p>台湾新政府提倡“新南向政策”欲开发东南亚，被认为想摆脱对大陆经济依赖。陆方虽不看好，但台商与学者有不同意见。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160528_world_outlook_small_loans" target="bbc-mirror">国际纵横：借钱？先看因缘够不够好</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国首富万达集团董事长王健林公布了首个“万达城”系列，试图同国外的娱乐和主题公园迪士尼一较高低。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_trump_san_diego_clash" target="bbc-mirror">特朗普支持者和反对者起冲突35人被捕</a>
 </h2>
