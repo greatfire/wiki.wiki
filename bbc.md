@@ -33,7 +33,7 @@
 </h2>
 <p>BBC中文网专访推出探索极右翼组织EDL新书的英国华裔记者、作家白晓红。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_wanda_disney_rivalry" target="bbc-mirror">中国首富王健林打造“万达城”挑战迪士尼</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>超过100名顶尖专家表示，由于寨卡疫情威胁，里约奥运会应该延期或易地举办，但世界卫生组织已经否决了这一建议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
 </h2>
