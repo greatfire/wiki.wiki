@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_johnny_depp_wife_assault_claim" target="bbc-mirror">约翰尼·德普被控袭击妻子希尔德</a>
+</h2>
+<p>在一项袭击指控之后，美国法官命令约翰尼·德普（Johnny Depp）不得接近已经分居的妻子艾梅柏·希尔德（Amber Heard）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_korea_sea_border_tension" target="bbc-mirror">朝鲜威胁将向越界的韩国军舰直接开火</a>
 </h2>
 <p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>寨卡病毒危机蔓延，一百多名世界知名的科学家联名要求，在巴西里约举行的奥运会应该延期或者改到其他地方。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_dalai_tibet" target="bbc-mirror">流亡政府就职 达赖喇嘛警告藏人防分裂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160527_vid_trump_mask" target="bbc-mirror">视频：中国工厂趁美国大选大发特朗普财</a>
 </h2>
 <p>中国浙江一间面具厂大量制作和销售特朗普、希拉里等总统竞选人的面具。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160527_mourinho_mu" target="bbc-mirror">足球：穆里尼奥正式成为曼联主教练</a>
-</h2>
-<p>前切尔西主教练何塞·穆里尼奥获正式确认入主曼联，未来三年帅领这支英超劲旅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
