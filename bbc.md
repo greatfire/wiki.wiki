@@ -27,7 +27,7 @@
 </h2>
 <p>在一项袭击指控之后，美国法官命令约翰尼·德普（Johnny Depp）不得接近已经分居的妻子艾梅柏·希尔德（Amber Heard）。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_korea_sea_border_tension" target="bbc-mirror">朝鲜威胁将向越界的韩国军舰直接开火</a>
 </h2>
