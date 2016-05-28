@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160528_world_outlook_small_loans" target="bbc-mirror">国际纵横：借钱？先看因缘够不够好</a>
+</h2>
+<p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_wanda_disney_rivalry" target="bbc-mirror">中国首富王健林打造“万达城”挑战迪士尼</a>
 </h2>
 <p>中国首富万达集团董事长王健林公布了首个“万达城”系列，试图同国外的娱乐和主题公园迪士尼一较高低。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国共和党候选人特朗普的支持者和抗议者在加州圣迭戈发生冲突。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_philippines_journalist_homocide" target="bbc-mirror">菲律宾一记者在马尼拉被枪杀</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 南京更不该忘</a>
-</h2>
-<p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应该忘</a>
 </h2>
 <p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
 <p>
