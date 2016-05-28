@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_angry_white_people_hsiaohung_pai" target="bbc-mirror">专访：新书起底英国极右翼街头运动EDL</a>
+</h2>
+<p>BBC中文网专访推出探索极右翼组织EDL新书的英国华裔记者、作家白晓红。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_wanda_disney_rivalry" target="bbc-mirror">中国首富王健林打造“万达城”挑战迪士尼</a>
 </h2>
 <p>中国首富万达集团董事长王健林公布了首个“万达城”系列，试图同国外的娱乐和主题公园迪士尼一较高低。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 但南京更不应忘记</a>
-</h2>
-<p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_obama_jp_china_wang-yi" target="bbc-mirror">中国外长：广岛值得关注 南京更不该忘</a>
 </h2>
 <p>美国总统奥巴马到访日本广岛并发表演讲的当天，中国外长王毅答记者问时称广岛值得关注，南京大屠杀更不该忘。</p>
 <p>
