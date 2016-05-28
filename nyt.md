@@ -122,7 +122,7 @@
 </h2>
 <p>被侵蚀的巨石阵、沉没的威尼斯、缓缓消失的自由女神像及其他世界遗产，这些画面经常出现在气候灾难片中。然而联合国最新一份报告显示，气候变化可能会让这些变成现实。                Andrew Testa for The New York Times                巨石阵。                                    Andrea Wyner for The New York Times                    威尼斯大运河。                                        Todd Heisler/...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">直播：奥巴马访问广岛</a>
 </h2>
