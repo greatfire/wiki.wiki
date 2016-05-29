@@ -21,7 +21,7 @@
 </h2>
 <p>联合国难民机构表示，过去几天在利比亚海岸发生的数起沉船事故，恐怕导致近700移民淹死。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_teleprinter_ww2" target="bbc-mirror">英国发现二战时期希特勒绝密情报发送机</a>
 </h2>
