@@ -33,13 +33,13 @@
 </h2>
 <p>德国航空公司汉莎航空（Lufthansa）宣布，由于在委内瑞拉遭遇的经济限制，将从六月起停止所有飞往该国的航班。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_european_migrant_weekly_rescue" target="bbc-mirror">欧洲移民危机：一周营救人数超过1.3万人</a>
 </h2>
 <p>意大利当局表示，周六欧盟舰队救起超过600名从利比亚出发的移民，使得一周内营救的移民人数上升到至少1万3千人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_falluja_iraq_offensive_is" target="bbc-mirror">伊拉克政府军反攻费卢杰夺回IS部分领地</a>
 </h2>
