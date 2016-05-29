@@ -21,7 +21,7 @@
 </h2>
 <p>二战期间，希特勒与德国将领交换绝密情报的罗伦兹型号电传打字机的一部分在英格兰埃塞克斯的一个小木棚内发现。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160529_china_detergent_ad_apology" target="bbc-mirror">中国公司就涉及种族歧视洗衣液广告道歉</a>
 </h2>
