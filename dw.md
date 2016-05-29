@@ -51,7 +51,7 @@
 <br></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IvPF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三沙将成为中国的“麻袋”？</a>
 </h2>
