@@ -122,7 +122,7 @@
 </h2>
 <p>已倒闭的Valleywag曾令所有的硅谷高管头痛，恶毒地揭露和传播他们不想让人知道的秘密。一名曾被曝光是同性恋的高管资助了一桩诉讼，人们又闻到了一丝硝烟味。                Illustration by Andrew Sondern/The New York Times; Left to right: Money Sharma/Agence France-Presse — Getty Images; Stephanie Pilick/European Pressphoto Agency; Denis Balibouse/Reuters; Chip Somodevilla/Get...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160527/t27xp-climate/" target="nyt-mirror">好莱坞气候灾难片里的场景离我们还远吗？</a>
 </h2>
