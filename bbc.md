@@ -21,7 +21,7 @@
 </h2>
 <p>墨西哥是全世界绑架案最频发的国家之一，政府公布数据显示每年遭绑架的人数为1000人，但有人认为实际数字可能是政府公布数字的10倍。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_iran_saudi_hajj" target="bbc-mirror">与沙特纠纷未解 伊朗朝圣者无缘赴麦加</a>
 </h2>
