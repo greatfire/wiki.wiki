@@ -21,13 +21,13 @@
 </h2>
 <p>联合国难民机构表示，过去几天在利比亚海岸发生的数起沉船事故，恐怕导致近700移民淹死。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_teleprinter_ww2" target="bbc-mirror">英国发现二战时期希特勒绝密情报发送机</a>
 </h2>
 <p>二战期间，希特勒与德国将领交换绝密情报的罗伦兹型号电传打字机的一部分在英格兰埃塞克斯的一个小木棚内发现。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160529_china_detergent_ad_apology" target="bbc-mirror">中国公司就涉及种族歧视洗衣液广告道歉</a>
 </h2>
