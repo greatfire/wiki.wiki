@@ -86,13 +86,13 @@
 </h2>
 <p>近日逝世的作家杨绛曾为翻译《堂吉诃德》自学西班牙语。她和丈夫钱锺书在年近六旬时被送到河南农村接受“劳动改造”。杨绛后来以平实地口吻写下文革回忆录《干校六记》。                Imaginechina, via Associated Press                2012年的杨绛。她详尽地回忆了自己与北京政府不对付的经历。                北京——周三，中国作家、剧作家、翻译家杨绛在北京逝世，享年104岁。她所撰写的风格坚忍克制的文革回忆录一直是有关那个年代的最受推崇的作品之一。包括中共党报《人民日报》在内的众多官方新闻媒体发布了她去世的消息。这显示出杨...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160527/c27chinaethnic/" target="nyt-mirror">访谈：新疆西藏动荡与民族抗议的根源</a>
 </h2>
 <p>两位西方学者探讨了中国西部陷入社会动荡的现实及“民族抗议”的根源，包括经济利益受损、不平等加剧、缺乏文化认同等。他们认为中国当局将继续高压政策。                Diego Azubel/European Pressphoto Agency                2009年7月，中国士兵在新疆乌鲁木齐街头巡逻。此前，这里发生的一场骚乱使至少197人死亡。                                                                                                Martyn Pearce/A...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27parisbridge/" target="nyt-mirror">没了爱情锁的巴黎艺术桥，办起了雕塑展</a>
 </h2>
