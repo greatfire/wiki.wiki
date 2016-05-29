@@ -57,7 +57,7 @@
 </h2>
 <p>伊拉克政府军采取攻击行动，试图将“伊斯兰国”武装驱逐出其所占领的城市费卢杰，夺回部分领地。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160528_uefa_champions_league_final" target="bbc-mirror">欧冠决赛皇马点球击败马竞夺冠</a>
 </h2>
