@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160529_china_detergent_ad_apology" target="bbc-mirror">中国公司就涉及种族歧视洗衣液广告道歉</a>
+</h2>
+<p>一则中国的洗衣液广告，在西方媒体的转载之下引发大量关于种族歧视的指控。制造商改变几日前的说法，周六发表道歉声明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_usa_zoo_gorilla_shot_dead" target="bbc-mirror">美国一动物园因小孩掉落封闭区而射杀猩猩</a>
 </h2>
 <p>美国辛辛那提一家动物园内，一名四岁男童掉落展览猩猩的封闭区，工作人员开枪将猩猩打死。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_zika_who_olympics" target="bbc-mirror">世卫组织：里约奥运无需延期或易地举办</a>
 </h2>
 <p>超过100名顶尖专家表示，由于寨卡疫情威胁，里约奥运会应该延期或易地举办，但世界卫生组织已经否决了这一建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
-</h2>
-<p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
