@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iwcq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海发生三起船难 估计700余移民丧生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联合国难民署发言人萨米（Carlotta Sami）周日（5月29日）表示，在周三沉没的一艘偷渡船上估计100名移民下落不明。意大利海军紧急前往救援，拍摄到的沉船画面令人震惊。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="it" dir="ltr"><a href="https://twitter.com/hashtag/SAR?src=hash">#SAR</a> <a href="https://twitter.com/hashtag/MarinaMilitare?src=hash">#MarinaMilitare</a> nave Bettica in soccorso a barcone <a href="https://twitter.com/hashtag/MareSicuro?src=hash">#MareSicuro</a> <a href="https://twitter.com/hashtag/migranti?src=hash">#migranti</a> recuperati oltre 550 e 5 salme <a href="https://t.co/10RUaJ8wNu">pic.twitter.com/10RUaJ8wNu</a></p>— Marina Militare (@ItalianNavy) <a href="https://twitter.com/ItalianNavy/status/735468556142448641">2016年5月25日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+这位发言人表示，周四早晨倾覆的另一艘偷渡船上有约550人下落不明。这艘船头一天从利比亚西部港口出发。她说，据难民描述，这艘载有约670人的船没有引擎，由另一艘满载的偷渡船拖行。发生沉没后，约25人得以逃到前面的拖船上，幸免于难。另有79人被国际巡逻船只救起。已发现15人的遗体。</p>
+<p>
+发言人萨米表示，在周五的第三起船难中，135人获救，已发现45具遗体。很多人失踪，人数不明。</p>
+<p>
+幸存者被送往意大利港口塔兰托和波扎洛。萨米表示，联合国难民署正小心翼翼地收集信息，因为多数幸存者经受巨大惊吓。</p>
+<p>
+意大利南部岛屿是来自利比亚的偷渡船的主要目标。刚刚过去的一周，意大利海岸巡逻人员已救起约14000名移民。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IuC2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国贫富悬殊日益加剧</a>
 </h2>
 <p>
@@ -878,30 +905,6 @@ G7在此次的声明中表示："我们已经做好对俄罗斯作出更多限�
 这场选战中有很多历史时刻。5月26日就是其中之一。这一天，特朗普不单确立了共和党总统候选人的地位，而且，越来越有可能成为美利坚合众国的下一任总统。</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。 </em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iv7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年最大规模召回 上汽通用“中标”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国汽车巨头通用公司与上海上汽集团合资的上汽通用汽车有限公司将召回216万辆该公司生产的别克和雪佛兰汽车。按照上海市政府新闻办公室官方微博发布的消息，这次召回的理由是“部分车辆发动机曲轴箱通风阀膜片耐腐蚀性不足，在长期使用后膜片可能被腐蚀，极端情况下会导致发动机损坏，存在安全隐患。”</p>
-<p>
-<br>
-消息称，一段时间以来，中国国家质检总局缺陷产品管理中心收到大量消费者反映上汽通用部分汽车发动机损坏问题的投诉。</p>
-<p>
-<br>
-召回行动将在今年8月正式展开，上汽通用将为召回范围内的车辆免费更换曲轴箱通风阀。<br>
-此次被召回的车辆包括2009年至2015年出厂的部分别克，以及2009年至2016年出厂的部分雪佛兰，具体车型是别克英朗(Excelle)和雪佛兰科鲁兹(Cruze)、景程（Epica）和爱唯欧（Aveo）。</p>
-<p>
-<br>
-中国财经专业媒体《财新》报道称，这次召回行动是中国今年以来最大规模的一次。在世界其他地区汽车销售疲软的情况下，中国作为全球最大汽车市场对国际汽车厂商具有重要意义。</p>
-<p>
-<br>
-按照通用公司公布的数据，该公司去年是中国销量第一的外国汽车厂商，年销售汽车超过360万辆。在销量创纪录的2014年基础上又增加了5%。</p>
-<p>
-<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
