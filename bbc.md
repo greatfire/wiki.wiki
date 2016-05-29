@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_ukraine_fire" target="bbc-mirror">乌克兰老人院火灾导致17人丧生</a>
+</h2>
+<p>乌克兰紧急事务部说，救援人员救出18人，其中5人因烧伤被送往医院救治。警方已经拘捕了负责管理这所房子的一名男子。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_japan_boy_missing" target="bbc-mirror">日本七岁男孩被父母惩罚留在野外后失踪</a>
 </h2>
 <p>最初他父母告诉警察称，他们一家在北海道北部地区远足采摘野菜时男童走失，那里也是熊的栖息地。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_philippines_journalist_homocide" target="bbc-mirror">菲律宾一记者在马尼拉被枪杀</a>
 </h2>
 <p>菲律宾警方指，一名罪案新闻记者在首都马尼拉被枪击致死，令该国传媒工作者被谋杀的事件数字继续增加。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160528_alibaba_dispute_in_washington" target="bbc-mirror">阿里巴巴的“打假”与反假联盟的“假打”</a>
-</h2>
-<p>阿里巴巴似乎曾经一度进入了华盛顿的朋友圈，但最终宣告失败。它所使用的其实是很多美国公司常用的合法手段——金钱和影响力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
