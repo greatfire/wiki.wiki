@@ -38,7 +38,7 @@
 </h2>
 <p>在韩国各地，许多人都认为呼呼旋转的电扇可以致人死亡。致死的原理则五花八门，包括抽窒息、致人体温过低进而导致器官衰竭等。韩国政府甚至也为这种理论背书。                    Illustration by Tamara Shopsin; Photo by donnichols/istock                                        在韩国，人们认为哪种小家电可以致人死亡？(A)微波炉(B)搅拌器(C)电风扇(D)便携式CD播放器正确答案是C。这听起来像是《X档案》里的剧情：据说人们就因为开着电扇吹了一整夜，然后死掉了。不过在韩国各地，许多人都认...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27aristotle/" target="nyt-mirror">考古学家称发现亚里士多德陵墓</a>
 </h2>
