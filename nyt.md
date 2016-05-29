@@ -44,13 +44,13 @@
 </h2>
 <p>一位在希腊进行了20年发掘工作的考古学家宣布，自己在亚里士多德出生地发现了他的陵墓，及古代文献中提到的祭坛等。但该学者也承认，没有直接证据证明陵墓主人的身份。                                        亚里士多德半身像                                                                                 雅典——一名考古学家本周四表示，他相信自己已经发现了亚里士多德的陵墓。这名考古学家在希腊北部主持了一项为期20年的发掘工作。在希腊塞萨洛尼基举行的一个纪念亚里士多德诞生2400周年的会...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">奥巴马历史性访问广岛，呼吁“道德觉醒”</a>
 </h2>
 <p>奥巴马周五开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的在任美国总统。《纽约时报》以实时博客形式，记录了奥巴马的访问过程。                Doug Mills/The New York Times                                                    Doug Mills/The New York Times                    奥巴马对岩国海军陆战队航空基地美军讲话。                                        Shuji Kajiyama/Associa...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">奥巴马访问广岛</a>
 </h2>
