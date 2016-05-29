@@ -116,7 +116,7 @@
 </h2>
 <p>“二战”战败让日本从军国主义走向宪法约束下的和平主义。如今，一些人担心奥巴马的广岛行会让安倍晋三愈发大胆。在历史传承的断代中，广岛代表的理想不得不走向衰落。                Johannes Eisele/Agence France-Presse — Getty Images                广岛和平纪念公园的原爆圆顶屋，摄于本周三。                                    The Asahi Shimbun, via Getty Images                    去年10月，日本首相安倍晋三在东京以南的横须贺附近访问...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160527/t27valleywag/" target="nyt-mirror">流言、愤怒、复仇：硅谷和八卦博客的战争</a>
 </h2>
