@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_iran_saudi_hajj" target="bbc-mirror">与沙特纠纷未解 伊朗朝圣者无缘赴麦加</a>
+</h2>
+<p>德黑兰表示，鉴于未能与沙特阿拉伯解决有关朝觐的纠纷，伊朗人今年九月将无法前往圣地麦加。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_ukraine_fire" target="bbc-mirror">乌克兰老人院火灾导致17人丧生</a>
 </h2>
 <p>乌克兰紧急事务部说，救援人员救出18人，其中5人因烧伤被送往医院救治。警方已经拘捕了负责管理这所房子的一名男子。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_trump_san_diego_clash" target="bbc-mirror">特朗普支持者和反对者起冲突35人被捕</a>
 </h2>
 <p>美国共和党候选人特朗普的支持者和抗议者在加州圣迭戈发生冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_philippines_journalist_homocide" target="bbc-mirror">菲律宾一记者在马尼拉被枪杀</a>
-</h2>
-<p>菲律宾警方指，一名罪案新闻记者在首都马尼拉被枪击致死，令该国传媒工作者被谋杀的事件数字继续增加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
