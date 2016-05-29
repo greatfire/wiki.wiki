@@ -33,7 +33,7 @@
 </h2>
 <p>星期四发生的事件仅仅是在印度的非洲人遭受攻击事件中的最新一起，这些事件造成了非洲国家同印度关系的紧张。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_footballer_pulido_kidnapped" target="bbc-mirror">墨西哥著名足球运动员普利多遭到绑架</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>二战期间，希特勒与德国将领交换绝密情报的罗伦兹型号电传打字机的一部分在英格兰埃塞克斯的一个小木棚内发现。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160529_china_detergent_ad_apology" target="bbc-mirror">中国公司就涉及种族歧视洗衣液广告道歉</a>
 </h2>
