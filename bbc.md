@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_european_migrant_weekly_rescue" target="bbc-mirror">欧洲移民危机：一周营救人数超过1.3万人</a>
+</h2>
+<p>意大利当局表示，周六欧盟舰队救起超过600名从利比亚出发的移民，使得一周内营救的移民人数上升到至少1万3千人。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_falluja_iraq_offensive_is" target="bbc-mirror">伊拉克政府军反攻费卢杰夺回IS部分领地</a>
 </h2>
 <p>伊拉克政府军采取攻击行动，试图将“伊斯兰国”武装驱逐出其所占领的城市费卢杰，夺回部分领地。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国《华盛顿邮报》刊载了对叛逃美国18年的朝鲜领导人金正恩的姨妈高英淑的专访。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_who_zika_crisis" target="bbc-mirror">世卫组织淡化寨卡病毒对里约奥运的危害</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_zika_virus_scientist_letter" target="bbc-mirror">寨卡病毒：逾百专家促巴西奥运延期或易地举行</a>
 </h2>
 <p>寨卡病毒危机蔓延，一百多名世界知名的科学家联名要求，在巴西里约举行的奥运会应该延期或者改到其他地方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160527_china_dalai_tibet" target="bbc-mirror">流亡政府就职 达赖喇嘛警告藏人防分裂</a>
-</h2>
-<p>西藏流亡政府领袖宣誓就职之际，达赖喇嘛警告说，流亡藏人内部日益分裂，并说藏人的道德“退步”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
