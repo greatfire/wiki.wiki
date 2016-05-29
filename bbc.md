@@ -21,7 +21,7 @@
 </h2>
 <p>右翼政党“德国选项党”领导人之一发表评论德国国脚博阿姆的言论，被广泛认为是种族歧视，引爆足坛和政坛。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_india_african_attack" target="bbc-mirror">德里警方逮捕涉嫌攻击在当地非洲人嫌犯</a>
 </h2>
