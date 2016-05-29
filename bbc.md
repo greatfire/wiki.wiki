@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_footballer_pulido_kidnapped" target="bbc-mirror">墨西哥著名足球运动员普利多遭到绑架</a>
+</h2>
+<p>墨西哥是全世界绑架案最频发的国家之一，政府公布数据显示每年遭绑架的人数为1000人，但有人认为实际数字可能是政府公布数字的10倍。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_iran_saudi_hajj" target="bbc-mirror">与沙特纠纷未解 伊朗朝圣者无缘赴麦加</a>
 </h2>
 <p>德黑兰表示，鉴于未能与沙特阿拉伯解决有关朝觐的纠纷，伊朗人今年九月将无法前往圣地麦加。</p>
@@ -33,19 +39,19 @@
 </h2>
 <p>最初他父母告诉警察称，他们一家在北海道北部地区远足采摘野菜时男童走失，那里也是熊的栖息地。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_migrants_700_died" target="bbc-mirror">欧洲移民危机：沉船导致“近700人死亡”</a>
 </h2>
 <p>联合国难民机构表示，过去几天在利比亚海岸发生的数起沉船事故，恐怕导致近700移民淹死。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_teleprinter_ww2" target="bbc-mirror">英国发现二战时期希特勒绝密情报发送机</a>
 </h2>
 <p>二战期间，希特勒与德国将领交换绝密情报的罗伦兹型号电传打字机的一部分在英格兰埃塞克斯的一个小木棚内发现。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160529_china_detergent_ad_apology" target="bbc-mirror">中国公司就涉及种族歧视洗衣液广告道歉</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>德国航空公司汉莎航空（Lufthansa）宣布，由于在委内瑞拉遭遇的经济限制，将从六月起停止所有飞往该国的航班。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_european_migrant_weekly_rescue" target="bbc-mirror">欧洲移民危机：一周营救人数超过1.3万人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_wanda_disney_rivalry" target="bbc-mirror">中国首富王健林打造“万达城”挑战迪士尼</a>
 </h2>
 <p>中国首富万达集团董事长王健林公布了首个“万达城”系列，试图同国外的娱乐和主题公园迪士尼一较高低。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_trump_san_diego_clash" target="bbc-mirror">特朗普支持者和反对者起冲突35人被捕</a>
-</h2>
-<p>美国共和党候选人特朗普的支持者和抗议者在加州圣迭戈发生冲突。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
