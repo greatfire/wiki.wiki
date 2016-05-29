@@ -57,7 +57,7 @@
 </h2>
 <p>德国航空公司汉莎航空（Lufthansa）宣布，由于在委内瑞拉遭遇的经济限制，将从六月起停止所有飞往该国的航班。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_european_migrant_weekly_rescue" target="bbc-mirror">欧洲移民危机：一周营救人数超过1.3万人</a>
 </h2>
