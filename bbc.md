@@ -51,7 +51,7 @@
 </h2>
 <p>2016年欧冠决赛周六（5月28日）在意大利米兰举行，西班牙皇家马德里在点球大战击败同城劲旅马德里竞技队，第11次夺冠。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_lightning_europe" target="bbc-mirror">法国和德国分别有多人被雷电击伤</a>
 </h2>
