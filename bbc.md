@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
+</h2>
+<p>英国海岸警卫队从肯特郡海岸外英吉利海峡的一艘小船上救起20人，其中18人据信是阿尔巴尼亚移民，两人是英国公民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_german_afd_boateng" target="bbc-mirror">德国右翼政客“种族歧视”侮辱国脚</a>
 </h2>
 <p>右翼政党“德国选项党”领导人之一发表评论德国国脚博阿姆的言论，被广泛认为是种族歧视，引爆足坛和政坛。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_greece_russia" target="bbc-mirror">希腊总理谴责针对俄罗斯的制裁</a>
 </h2>
 <p>希腊总理齐普拉斯表示，因乌克兰问题对俄罗斯实施制裁是没有建设性的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_taiwan_southward_tsai_interview" target="bbc-mirror">专访：蔡英文“新南向政策”能否落实？</a>
-</h2>
-<p>台湾新政府提倡“新南向政策”欲开发东南亚，被认为想摆脱对大陆经济依赖。陆方虽不看好，但台商与学者有不同意见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
