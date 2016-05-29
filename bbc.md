@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_migrants_700_died" target="bbc-mirror">欧洲移民危机：沉船导致“近700人死亡”</a>
+</h2>
+<p>联合国难民机构表示，过去几天在利比亚海岸发生的数起沉船事故，恐怕导致近700移民淹死。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_teleprinter_ww2" target="bbc-mirror">英国发现二战时期希特勒绝密情报发送机</a>
 </h2>
 <p>二战期间，希特勒与德国将领交换绝密情报的罗伦兹型号电传打字机的一部分在英格兰埃塞克斯的一个小木棚内发现。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_johnny_depp_wife_assault_claim" target="bbc-mirror">约翰尼·德普被控袭击妻子希尔德</a>
 </h2>
 <p>在一项袭击指控之后，美国法官命令约翰尼·德普（Johnny Depp）不得接近已经分居的妻子艾梅柏·希尔德（Amber Heard）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_korea_sea_border_tension" target="bbc-mirror">朝鲜威胁将向越界的韩国军舰直接开火</a>
-</h2>
-<p>朝鲜人民军称，如果韩国军舰侵入领海，“哪怕只有0.001毫米”，朝方都将不进行警告而直接开火。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
