@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160529_lufthansa_flights_venezuela_suspend" target="bbc-mirror">德国汉莎航空将停飞所有委内瑞拉航线</a>
+</h2>
+<p>德国航空公司汉莎航空（Lufthansa）宣布，由于在委内瑞拉遭遇的经济限制，将从六月起停止所有飞往该国的航班。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_european_migrant_weekly_rescue" target="bbc-mirror">欧洲移民危机：一周营救人数超过1.3万人</a>
 </h2>
 <p>意大利当局表示，周六欧盟舰队救起超过600名从利比亚出发的移民，使得一周内营救的移民人数上升到至少1万3千人。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>2016年欧冠决赛周六（5月28日）在意大利米兰举行，西班牙皇家马德里在点球大战击败同城劲旅马德里竞技队，第11次夺冠。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_lightning_europe" target="bbc-mirror">法国和德国分别有多人被雷电击伤</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>欧盟决定进一步制裁朝鲜，惩罚平壤政府无视联合国安理会的决议，继续发展核计划及试射导弹。制裁措施包括贸易、金融、投资和交通运输等领域。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_zika_virus_scientist_letter" target="bbc-mirror">寨卡病毒：逾百专家促巴西奥运延期或易地举行</a>
-</h2>
-<p>寨卡病毒危机蔓延，一百多名世界知名的科学家联名要求，在巴西里约举行的奥运会应该延期或者改到其他地方。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
