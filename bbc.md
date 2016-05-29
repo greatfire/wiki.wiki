@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_india_african_attack" target="bbc-mirror">德里警方逮捕涉嫌攻击在当地非洲人嫌犯</a>
+</h2>
+<p>星期四发生的事件仅仅是在印度的非洲人遭受攻击事件中的最新一起，这些事件造成了非洲国家同印度关系的紧张。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_footballer_pulido_kidnapped" target="bbc-mirror">墨西哥著名足球运动员普利多遭到绑架</a>
 </h2>
 <p>墨西哥是全世界绑架案最频发的国家之一，政府公布数据显示每年遭绑架的人数为1000人，但有人认为实际数字可能是政府公布数字的10倍。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160528_world_outlook_small_loans" target="bbc-mirror">国际纵横：借钱？先看因缘够不够好</a>
 </h2>
 <p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_angry_white_people_hsiaohung_pai" target="bbc-mirror">专访：新书起底英国极右翼街头运动EDL</a>
-</h2>
-<p>BBC中文网专访推出探索极右翼组织EDL新书的英国华裔记者、作家白晓红。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
