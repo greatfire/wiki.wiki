@@ -39,7 +39,7 @@
 </h2>
 <p>世界卫生组织试图淡化寨卡病毒传播的危险性，并表示没有必要推迟8月的里约奥运会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_greece_russia" target="bbc-mirror">希腊总理谴责针对俄罗斯的制裁</a>
 </h2>
