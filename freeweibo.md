@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 这配乐也是没sei了！哈哈哈哈哈哈哈哈哈[笑cry]（via：WEED  ） http://t.cn/R5LXE5j .</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3980386990783790" target="freeweibo-mirror">SPAM [心]//@搞笑大V:一个超专业的调色 博，想要照…</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM //@IB林立人: //@孤家寡哥在逃亡:这脸打得……或许是叼盘被处罚心怀不满故意黑包子的。[笑cry]<br><br>RE: 老外欺负习近平。<br><img src="http://ww1.sinaimg.cn/large/006dw2b0gw1f4bj5ktepyj30go0b3wfr.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3980255951758843" target="freeweibo-mirror">这新闻……</a>
 </h2>
