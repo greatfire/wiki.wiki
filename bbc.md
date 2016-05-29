@@ -21,7 +21,7 @@
 </h2>
 <p>德黑兰表示，鉴于未能与沙特阿拉伯解决有关朝觐的纠纷，伊朗人今年九月将无法前往圣地麦加。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_ukraine_fire" target="bbc-mirror">乌克兰老人院火灾导致17人丧生</a>
 </h2>
