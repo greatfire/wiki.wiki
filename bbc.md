@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_german_afd_boateng" target="bbc-mirror">德国右翼政客“种族歧视”侮辱国脚</a>
+</h2>
+<p>右翼政党“德国选项党”领导人之一发表评论德国国脚博阿姆的言论，被广泛认为是种族歧视，引爆足坛和政坛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_india_african_attack" target="bbc-mirror">德里警方逮捕涉嫌攻击在当地非洲人嫌犯</a>
 </h2>
 <p>星期四发生的事件仅仅是在印度的非洲人遭受攻击事件中的最新一起，这些事件造成了非洲国家同印度关系的紧张。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160528_taiwan_southward_tsai_interview" target="bbc-mirror">专访：蔡英文“新南向政策”能否落实？</a>
 </h2>
 <p>台湾新政府提倡“新南向政策”欲开发东南亚，被认为想摆脱对大陆经济依赖。陆方虽不看好，但台商与学者有不同意见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160528_world_outlook_small_loans" target="bbc-mirror">国际纵横：借钱？先看因缘够不够好</a>
-</h2>
-<p>农村小额信贷服务因此在发展中国家出现。经过多年演化，各地逐渐衍生出独具特色的地方模式。BBC记者阮晃在泰国、维拉达蕾丝在约旦实地探察了其中的两种。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
