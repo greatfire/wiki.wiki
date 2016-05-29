@@ -63,7 +63,7 @@
 </h2>
 <p>一则中国的洗衣液广告，在西方媒体的转载之下引发大量关于种族歧视的指控。制造商改变几日前的说法，周六发表道歉声明。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_usa_zoo_gorilla_shot_dead" target="bbc-mirror">美国一动物园因小孩掉落封闭区而射杀猩猩</a>
 </h2>
