@@ -32,7 +32,7 @@
 </h2>
 <p>天安门暴乱两天后，在毛泽东亲自提议下，华国锋被任命为中共中央第一副主席。中共将四·五事件责任归咎于邓小平，他被解除所有职务并被定性为“阶级敌人”。                Xinhua, via Associated Press                1976年，华国锋作为中国领导人第一次出现。                                                        1976年4月8日的《纽约时报》报道                                                            1976年4月8日的《...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160527/t27wit-korea-appliance/" target="nyt-mirror">韩国人的“电扇杀人”恐惧</a>
 </h2>
