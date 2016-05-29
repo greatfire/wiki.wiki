@@ -21,7 +21,7 @@
 </h2>
 <p>2016年欧冠决赛周六（5月28日）在意大利米兰举行，西班牙皇家马德里在点球大战击败同城劲旅马德里竞技队，第11次夺冠。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_lightning_europe" target="bbc-mirror">法国和德国分别有多人被雷电击伤</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾新政府提倡“新南向政策”欲开发东南亚，被认为想摆脱对大陆经济依赖。陆方虽不看好，但台商与学者有不同意见。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/05/160528_world_outlook_small_loans" target="bbc-mirror">国际纵横：借钱？先看因缘够不够好</a>
 </h2>
