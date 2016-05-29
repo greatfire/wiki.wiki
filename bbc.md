@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_usa_zoo_gorilla_shot_dead" target="bbc-mirror">美国一动物园因小孩掉落封闭区而射杀猩猩</a>
+</h2>
+<p>美国辛辛那提一家动物园内，一名四岁男童掉落展览猩猩的封闭区，工作人员开枪将猩猩打死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160529_lufthansa_flights_venezuela_suspend" target="bbc-mirror">德国汉莎航空将停飞所有委内瑞拉航线</a>
 </h2>
 <p>德国航空公司汉莎航空（Lufthansa）宣布，由于在委内瑞拉遭遇的经济限制，将从六月起停止所有飞往该国的航班。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160527_uk_terror_sentence" target="bbc-mirror">越裔英国人谋恐袭希思罗机场获刑40年</a>
 </h2>
 <p>英国伦敦一名越南裔穆斯林男子密谋携带背包炸弹到希思罗机场发动自杀式袭击，被美国法院判刑40年监禁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160527_eu_nkorea_sanctions" target="bbc-mirror">欧盟实施多项新制裁 禁止朝鲜飞机飞越领空</a>
-</h2>
-<p>欧盟决定进一步制裁朝鲜，惩罚平壤政府无视联合国安理会的决议，继续发展核计划及试射导弹。制裁措施包括贸易、金融、投资和交通运输等领域。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
