@@ -39,7 +39,7 @@
 </h2>
 <p>乌克兰紧急事务部说，救援人员救出18人，其中5人因烧伤被送往医院救治。警方已经拘捕了负责管理这所房子的一名男子。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_japan_boy_missing" target="bbc-mirror">日本七岁男孩被父母惩罚留在野外后失踪</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>一则中国的洗衣液广告，在西方媒体的转载之下引发大量关于种族歧视的指控。制造商改变几日前的说法，周六发表道歉声明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_usa_zoo_gorilla_shot_dead" target="bbc-mirror">美国一动物园因小孩掉落封闭区而射杀猩猩</a>
 </h2>
 <p>美国辛辛那提一家动物园内，一名四岁男童掉落展览猩猩的封闭区，工作人员开枪将猩猩打死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160529_lufthansa_flights_venezuela_suspend" target="bbc-mirror">德国汉莎航空将停飞所有委内瑞拉航线</a>
 </h2>
