@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160530_press_scs_disney_tibet_wine_catalan" target="bbc-mirror">英媒：仲裁前夜南海紧张·名贵红酒中国产</a>
+</h2>
+<p>英国媒体有关中国的报道：仲裁结果宣布前，南海紧张加剧；法国酒商名贵红酒中国产。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_hongkong_ken_tseng_sentence" target="bbc-mirror">港“占中”被殴示威者曾健超获刑将上诉</a>
 </h2>
 <p>香港公民党成员曾健超因为2014年参与“占中”运动期间袭击警员并拒捕，被法院判刑5周，但他决定上诉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_ukraine_fire" target="bbc-mirror">乌克兰老人院火灾导致17人丧生</a>
 </h2>
 <p>乌克兰紧急事务部说，救援人员救出18人，其中5人因烧伤被送往医院救治。警方已经拘捕了负责管理这所房子的一名男子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_japan_boy_missing" target="bbc-mirror">日本七岁男孩被父母惩罚留在野外后失踪</a>
-</h2>
-<p>最初他父母告诉警察称，他们一家在北海道北部地区远足采摘野菜时男童走失，那里也是熊的栖息地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
