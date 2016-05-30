@@ -21,7 +21,7 @@
 </h2>
 <p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_david_tod_roy_jin_ping_mei_sinologist" target="bbc-mirror">美汉学家芮效卫辞世 用30年翻译《金瓶梅》</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普表示，美国非法移民的待遇甚至比美国退役老兵的待遇还要好。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
 </h2>
