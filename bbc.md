@@ -21,7 +21,7 @@
 </h2>
 <p>美国汉学家芮效卫在芝加哥去世，享年83岁。他曾经用30年时间将《金瓶梅》译成英文出版。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_australia_crocodiles" target="bbc-mirror">澳大利亚一名妇女遭鳄鱼攻击后失联</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>香港公民党成员曾健超因为2014年参与“占中”运动期间袭击警员并拒捕，被法院判刑5周，但他决定上诉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160530_fooc_world_turning_jp" target="bbc-mirror">记者来鸿：“日本病”传染世界怎么办？</a>
 </h2>
