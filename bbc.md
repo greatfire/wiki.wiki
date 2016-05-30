@@ -111,7 +111,7 @@
 </h2>
 <p>美国汉学家芮效卫在芝加哥去世，享年83岁。他曾经用30年时间将《金瓶梅》译成英文出版。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_australia_crocodiles" target="bbc-mirror">澳大利亚一名妇女遭鳄鱼攻击后失联</a>
 </h2>
