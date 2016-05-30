@@ -17,6 +17,137 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IxHd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国为奶农提供1亿欧元紧急援助</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国政府将向本国奶农提供至少1亿欧元的
+<a href="http://dw.com/zh/%E6%94%BF%E5%BA%9C%E8%A1%A5%E8%B4%B4%E5%8F%8D%E8%87%B4%E5%A5%B6%E5%86%9C%E7%A0%B4%E4%BA%A7/a-19292869">紧急援助</a>，以应对价格急剧下降的困境。在柏林举行奶农、加工厂和销售业代表参加的"牛奶峰会"后，德国农业部长施密特（Christian Schmidt）宣布了上述消息。他表示，将于财政部长朔伊布勒、联邦议会党团和各联邦州举行磋商，如何解决这笔资金的问题。这笔资金将以现金援助和减负的形式让德国7万余名奶农受益。但农业部长也强调，根本的问题必须靠牛奶市场上的结构性改革才能实现："维持现状不是办法。"</p>
+<p>
+从奶农处收购牛奶的价格甚至跌到不及每升20欧分。要覆盖成本，至少要35欧分。连续数月下跌的价格要归咎于牛奶市场的供过于求。农业部长施密特表示，奶农将获得贷款、担保和税务减负，以度过财政难关。</p>
+
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19235120">
+<div class="mediaItem" data-media-id="19235120">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160504_001_lebensmittel_01f_sd"><input type="hidden" name="file_duration" value="218"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“德国人重视汽车胜过食物”"><input type="hidden" name="media_id" value="19235120"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160504_001_lebensmittel_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">03:38</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>“德国人重视汽车胜过食物”</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/19235120">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Ihvs%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D+http%3A%2F%2Fdw.com%2Fp%2F1Ihvs%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Tumblr-sharing&name=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Weibo-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Renren-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Kaixin-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Digg-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1Ihvs</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>“德国人重视汽车胜过食物”</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>此外，农业部长还希望控制牛奶产量，以稳定市场。他对《帕绍新报》表示："我们需要减少牛奶产量，提高牛奶价格。"但他强调，这需要市场参与者--奶农和销售商自身达成一致。在一个社会市场经济里，干预价格政策"不是国家的任务"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IxH0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：红色“直男癌”</a>
 </h2>
 <p>
@@ -51,7 +182,7 @@ heise.de的文章继续写道："中国政府有意推动这一发展：根据�
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxDV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得前总统被判终身监禁</a>
 </h2>
@@ -1146,55 +1277,6 @@ rechts
 文章最后指出："中国对于种族主义偏见有着与美国不同的理解。抛开其它各种因素不说，主要原因还是人口结构。根据BBC的报道，在这个全球人口最为众多的国家，仅仅生活着大约60万名外国人。"</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IwQR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普加州选战现场冲突 数十人受伤</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五，有超过1000人现身
-<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E5%8A%BF%E5%A4%A7%E6%B6%A8-%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E6%80%A5%E8%B7%B3%E8%84%9A/a-19094955">特朗普</a>在圣地亚哥市的选战造势活动现场举行示威抗议活动。他们挥舞着美国和墨西哥国旗，亮出了批评共和党针对非法移民所作表态的大字横幅。</p>
-<p>
-选战造势活动结束后，几组特朗普的支持者开始接近反特朗普人群的阵营，相互叫嚣并投掷矿泉水瓶。一部分反特朗普人士越过路障，也向警察投掷矿泉水瓶。随后警察冲散人群，并逮捕了18名示威者。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19290831/19290087" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19290087_401,00.jpg" alt="USA Proteste gegen Donald Trump San Diego" title="警方试图冲散示威人群"></a>
-<p>警方试图冲散示威人群</p>
-</div> <p>
-<b>敏感地带：圣地亚哥</b></p>
-<p>
-肆意妄为的
-<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%AB%9E%E9%80%89%E9%9B%86%E4%BC%9A%E4%B8%8A%E5%8F%88%E5%8F%91%E7%94%9F%E6%96%97%E6%AE%B4/a-19281485">抗议者</a>是特朗普在加州举行选战造势活动期间的常客。这里也是美国最大的拉美裔人口聚集地。圣地亚哥市位于美国和墨西哥边境，这里每天有大约30万人合法越过边境。这个城市被视为同时拥有两国特色的城市，每天有许多人到边境的另一边生活或工作。</p>
-<p>
-特朗普在选战的过程中作出了许多承诺，包括在美国和墨西哥边境修建起一堵高墙，并驱逐大约1100万名没有合法身份的移民。所有的这些表态在一定程度上帮助他赢得了许多
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%80%89%E6%B0%91%E4%B8%BA%E4%BD%95%E7%9C%8B%E5%A5%BD%E7%89%B9%E6%9C%97%E6%99%AE%E6%A1%91%E5%BE%B7%E6%96%AF/a-19035282">支持者，</a>但同时也引来了许多批评的声音。</p>
-<p>
-根据最新统计数据，这位美国地产界大亨已经争取到了1238名共和党代表的支持票，比成为共和党最后总统候选人的
-<a href="http://dw.com/zh/%E7%BE%8E%E8%81%94%E7%A4%BE%E7%89%B9%E6%9C%97%E6%99%AE%E5%B7%B2%E6%94%92%E8%B6%B3%E6%9C%80%E5%90%8E%E5%8F%82%E9%80%89%E6%89%80%E9%9C%80%E9%80%89%E7%A5%A8/a-19285362">所需票数</a>已经多出一票。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19290831/19290427" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19290427_401,00.jpg" alt="USA Miami Marco Rubio (L) and Donald Trump (R)" title="鲁比奥（Marco Rubio 左）曾经与特朗普同台竞辩"></a>
-<p>鲁比奥（Marco Rubio 左）曾经与特朗普同台竞辩</p>
-</div> <p>
-<b>昔日宿敌　如今盟友</b></p>
-<p>
-同时，有越来越多曾经与特朗普对立为敌的共和党候选人加入其支持者的行列。最新的例子是曾经与特朗普同台竞辩的鲁比奥（Marco Rubio）。不久前，鲁比奥还将特朗普称为"骗子"不宜担当总统重任，如今他看上去愿意不计前嫌，甚至已经承诺同意重新分配自己在初选阶段争取来的代表投票。美国新闻电视台CNN报道了这一消息。</p>
-<p>
-在之前的选战过程中，特朗普和鲁比奥在交锋之际甚至快要进行人身攻击。鲁比奥称特朗普是"骗子"，根本不适合做美国总统。</p>
-<p>
-鲁比奥如今在接受ＣＮＮ采访时表示："我想有所帮助。不想搞破坏，因为我不想看到希拉里·克林顿成为总统。"ＣＮＮ将于本周日播出采访内容。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

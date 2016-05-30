@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_japan_g7summit" target="bbc-mirror">中国就G7首脑宣言向日本提出抗议</a>
+</h2>
+<p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
 </h2>
 <p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
@@ -51,19 +57,19 @@
 </h2>
 <p>数十名野生动物保护官员正从泰国北碧府一座寺庙移走137只老虎。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">戒备朝鲜导弹 日防卫相下达摧毁措施命令</a>
 </h2>
 <p>日本防卫相中谷元以朝鲜有发射弹道导弹的征兆为由，发出了允许自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">“日本政府指示自卫队警戒朝鲜导弹”</a>
 </h2>
 <p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_philippines_new_president_confirmed" target="bbc-mirror">菲律宾议会确认杜特尔特为新总统</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>巴基斯坦警方说，卡拉奇市发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，两人在爆炸中受轻伤。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_brexit_former_wto_director" target="bbc-mirror">英国欧盟公投：WTO前总干事警告英国或面临“巨大冲击”</a>
-</h2>
-<p>世界贸易组织前总干事彼得·萨瑟兰警告，如果英国公投脱离欧盟，英国经济将在欧盟国际贸易条款下面临“巨大冲击”的风险。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
