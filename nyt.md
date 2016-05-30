@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160530/c30chinataiwan/" target="nyt-mirror">中国媒体播蔡英文新闻，台湾旗帜被“打码”</a>
+</h2>
+<p>蔡英文会见美国商务部助理部长的新闻在中国媒体播出时，美国与台湾的旗帜被打上了马赛克。此前台湾艺人周子瑜挥舞“国旗”事件曾在两岸引发巨大争议。                    Chiang Ying-Ying/Associated Press                                        香港——本周，台湾新任总统蔡英文少有地出现在中国大陆的网络视频节目中，而台湾——正式说法是中华民国——的旗帜并没有出现。当蔡英文与美国商务部助理部长马库斯·D·贾多德(Marcus D. Jadotte)在台湾会面时，他们身后立着双方的旗帜。在中国网站腾讯视频播出的一段录像...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160530/c30migrants/" target="nyt-mirror">三天三起船难，超700名移民葬身地中海</a>
 </h2>
 <p>自希腊进入欧洲的路线被封堵后，移民开始通过利比亚至意大利的海上航线进行偷渡。由于蛇头使用的船只往往不适宜航行，船难时有发生。死者中很多据信是无人看护的青少年。                Antonio Parrinello/Reuters                周日，意大利的南部港口，一名女子被扶着登上该国海军的一艘船。截至上周三，大约有4.1万名移民离开利比亚后在海上获救。                                    Antonio Parrinello/Reuters                    周日，在意大利南部，移民等候离开该国的一艘海军...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160527/t27xp-climate/" target="nyt-mirror">好莱坞气候灾难片里的场景离我们还远吗？</a>
 </h2>
 <p>被侵蚀的巨石阵、沉没的威尼斯、缓缓消失的自由女神像及其他世界遗产，这些画面经常出现在气候灾难片中。然而联合国最新一份报告显示，气候变化可能会让这些变成现实。                Andrew Testa for The New York Times                巨石阵。                                    Andrea Wyner for The New York Times                    威尼斯大运河。                                        Todd Heisler/...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">直播：奥巴马访问广岛</a>
-</h2>
-<p>奥巴马今日开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的美国总统。《纽约时报》在这里对奥巴马此行进行网络直播。                Doug Mills/The New York Times                周五，总统奥巴马和日本首相安倍晋三及其他国家领导人在日本伊势志摩参加G7峰会。                奥巴马今日访问日本广岛，成为首位到访这里的在任美国总统。1945年8月5日，美军向广岛投下了原子弹。奥巴马此前已明确表示，他不会对美国对日本使用原子弹的决定道歉。他希望这次访问能够推动其遏制全球核武器储备的努力。他在周四晚间强调，此行的...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
