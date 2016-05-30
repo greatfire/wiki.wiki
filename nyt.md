@@ -32,7 +32,7 @@
 </h2>
 <p>自希腊进入欧洲的路线被封堵后，移民开始通过利比亚至意大利的海上航线进行偷渡。由于蛇头使用的船只往往不适宜航行，船难时有发生。死者中很多据信是无人看护的青少年。                Antonio Parrinello/Reuters                周日，意大利的南部港口，一名女子被扶着登上该国海军的一艘船。截至上周三，大约有4.1万名移民离开利比亚后在海上获救。                                    Antonio Parrinello/Reuters                    周日，在意大利南部，移民等候离开该国的一艘海军...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160530/c30chinasea/" target="nyt-mirror">中国在南海争议岛礁开发旅游业</a>
 </h2>
