@@ -17,6 +17,111 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IwsG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文政府如何“玩转”南海政策？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）南海主权争端近期将进入白热化，2013年菲律宾向海牙常设仲裁法院提交的南海仲裁案结果即将出炉。菲律宾提出的15项仲裁请求中，最核心的主张是中国在南海地区声称的"九段线"领土主权无效。值得注意的是，菲律宾去年将台湾实际控制的太平岛列入仲裁标的，意外使台湾卷入这场中菲南海主权纠纷。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%96%E5%AA%92%E5%8F%97%E9%82%80%E7%99%BB%E5%B2%9B-%E5%8F%B0%E6%B9%BE%E5%AE%A3%E7%A4%BA%E5%A4%AA%E5%B9%B3%E5%B2%9B%E5%B9%B6%E9%9D%9E%E5%B2%A9%E7%A4%81/a-19135545" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外媒受邀登岛 台湾宣示太平岛并非“岩礁”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾邀请10家外媒前往太平岛参观。分析认为，台湾希望借助公共外交，来加强宣示主权。 (23.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E7%99%BB%E5%A4%AA%E5%B9%B3%E5%B2%9B-%E5%BC%BA%E8%B0%83%E5%92%8C%E5%B9%B3%E5%8F%91%E5%B1%95/a-19008688" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九登太平岛 强调和平发展</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾总统马英九周四登上具有主权争议的太平岛，为其即将结束的任期添上了浓墨重彩的一笔。美国和菲律宾都对其盟友的这一做法表示反对和忧虑。 (28.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E8%B5%B4%E5%A4%AA%E5%B9%B3%E5%B2%9B%E7%90%86%E6%89%80%E5%BD%93%E7%84%B6/a-19007579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九赴太平岛理所当然?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马英九总统将于1月28日前往太平岛巡视，此举引起周遭国家和美国的反对。台湾学者认为，国家领导人视察国家的固有疆域，理所当然。 (27.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%AA%E5%B9%B3%E5%B2%9B%E6%98%AF-%E5%B2%9B%E5%B1%BF%E8%BF%98%E6%98%AF-%E5%B2%A9%E7%A4%81/a-18823579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">太平岛是 “岛屿”？还是 “岩礁”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有关太平岛是“岛屿”还是“岩礁”的问题，台湾外交部重申，太平岛是“岛屿”，毋庸置疑，而且主权属于中华民国。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%A6%E8%BE%9F%E8%B9%8A%E5%BE%84%E5%A3%B0%E7%B4%A2%E4%B8%BB%E6%9D%83-%E5%8F%B0%E6%B9%BE%E6%89%93%E9%80%A0%E4%BD%8E%E7%A2%B3%E8%87%AA%E7%84%B6%E5%B2%9B/a-18593312" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">另辟蹊径声索主权 台湾打造低碳自然岛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国在南中国海兴建人工岛，东南亚邻国紧张担忧，而台湾则在太平岛上节能减碳、为提供人道主义援助设立医院，由此寻求国际认可，缓解紧张气氛。 (18.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>追溯历史，中国的"九段线"承继于中华民国政府1947年所提出的"十一段线"主张。中国更呼吁台湾共同守护"历史遗产"。在中国与其它声索国的南海纠纷中，台湾不仅处于微妙地位，也经常是"躺枪"的角色。台湾前总统马英九在任内为维护南海主权动作频繁，年初亲登太平岛宣誓主权，三月台湾当局发表《中华民国南海政策说帖》，从历史、地理、国际法等角度，再次重申"南海诸岛及其周遭海域属中华民国固有领土及海域"。如今经历政府换届，台湾新政府将如何继续"玩转"南海议题成为各界关注焦点。</p>
+<p>
+<b>新南向政策</b></p>
+<p>
+台湾新总统蔡英文在5月20日就职演说时强调"有责任捍卫中华民国的主权和领土"，对于东海及南海问题主张"搁置争议，共同开发"，这一主张延续了马政府时代的立场。与前政府不同的是，蔡英文计划将外交重心聚焦于"新南向政策"，范围涵盖东盟及印度，有意在多个领域与区域成员交流合作。</p>
+<p>
+民进党智库"新台湾国策智库"副执行长林廷辉表示，由蔡英文的就职演说判断，台湾新政府在南海主权的声称方面不会有任何变动。"她会主张南海岛屿主权归我，依循1982年的《国际海洋法公约》来宣称自己的海洋权利。"但他也指出，蔡英文未来在处理南海问题时，将侧重于参与南海多边机制，这与其新南向政策具有连结性。"蔡英文在推动该政策时，不可能在南海政策采取比较硬的做法，应该会采取较软性、模糊的态度。"</p>
+<p>
+至于蔡英文政府与前政府最大的差异为何，外交政策专家林廷辉分析，"应该是在和平争端解决的范畴上会有一些区别"。他认为，马政府在南海争议上"只有片面措施和作为，没有办法达到国际参与。"</p>
+<p>
+"在台湾的国际地位困难的情况下，蔡英文政府要思考的事情是，如何利用南海议题参与区域多边机制，通过非军事化、普世的议题--例如环境保育、解决海洋污染等--结合使用南海作为起点或筹码，与东南亚国家进行海洋事务合作，这可能是她未来施政的重点。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19292556/19292584" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19292584_401,00.jpg" alt="Taiwan Präsident Ma Ying-jeou" title="台湾前总统马英九2016年1月曾登上太平岛宣誓主权"></a>
+<p>台湾前总统马英九2016年1月曾登上太平岛宣誓主权</p>
+</div> <p>
+<b>台湾的"再平衡"政策</b></p>
+<p>
+台湾淡江大学国际事务与战略研究所所长李大中则认为，马政府在宣誓太平岛等岛屿主权上的做法有其必要性，太平岛更为台湾提供了国际能见度及话语权，而民进党却认为马英九过度反应，限缩了蔡英文的回旋空间。他进一步指出，"部分民进党人士称太平岛鞭长莫及，而心里更大的想法是，太平岛这件事非常'中华民国'，背后还有一些隐隐约约两岸过去历史的东西"，因此不愿予以重视。</p>
+<p>
+他判断，未来蔡英文政府对于南海主权议题将会比马英九时期低调与模糊。"台湾现在的政策也是一种再平衡政策，把过去放在两岸关系中的比重拉出来，放在中国大陆以外其他国家还有美国身上。"</p>
+<p>
+他分析，在南海问题上，台湾夹在竞逐南海的美中之间。在中国积极于南海填海造岛的同时，美国不断强调航行及飞跃自由，并多次派舰艇巡航南海。台湾在南海问题上受制于美国，另一方面又对在国际上限缩台湾空间的大陆有许多怨言。李大中认为，台湾必须技巧性地维护自己的弹性空间，尝试在美中间拥有自己的主体性及维权空间。但他也预测，从蔡英文过去到现在对外交政策的勾勒看来，未来几年"台湾应该会向美日多靠拢一些"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19292556/18044014" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18044014_401,00.jpg" alt="Taiping Dao" title="太平岛目前由台湾实际控制"></a>
+<p>太平岛目前由台湾实际控制</p>
+</div> <p>
+<b>两岸关系的绊脚石</b></p>
+<p>
+在台湾新政府的南海政策中，还必须纳入两岸关系这个重要因素。李大中对德国之声表示，北京早已预告，会将蔡英文政府对南海的想法、主张及政策视为对两岸关系，以及台湾是否有相对善意的判断指标。"目前看来，北京应该会小失望，但这个失望不会是意外。"</p>
+<p>
+林廷辉分析，蔡英文在主权论述上基本没有任何空间，只能延续陈水扁和马英九政府的说法，但是在海洋权利的论述上则涉及到九段线问题。"蔡政府怎么去面对十一段线成为一个关键。假设她作出与北京不同的论述，就会在两岸关系上形成'一边一国'的情况，造成两岸关系动荡。她在南海政策方面可能会采取比较模糊保守的策略……毕竟必须考虑到两岸关系的发展，所以她不会有一个比较明确或正式的论述或说法。"</p>
+<p>
+李大中指出，过去马政府虽然强调不在南海问题上与北京合作，但台湾对太平岛主张的强硬立场却能让北京感到"欣慰"，虽然台湾有自己的盘算，但北京仍能以较能接受的方式解读台湾做法，而蔡英文未来在南海问题上的模糊态度可能成为两岸关系的阻碍。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IwqX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国南部洪水致数人死亡</a>
 </h2>
 <p>
@@ -808,64 +913,6 @@ rechts
 <a href="http://dw.com/zh/%E9%95%BF%E5%B4%8E%E4%B8%BE%E8%A1%8C%E5%8E%9F%E7%88%8670%E5%91%A8%E5%B9%B4%E5%92%8C%E5%B9%B3%E7%BA%AA%E5%BF%B5%E6%B4%BB%E5%8A%A8/a-18636748">长崎</a>又投下了第二枚。截止到1945年年底，有大约7万人死于长崎。但想要知道具体死亡的人数已经是不可能的事情，因为许多人后来又死于核辐射。几天后，日本于1945年8月15日正式宣布投降。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IvR8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府考虑放松对俄罗斯制裁</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%B0%86%E5%AF%B9%E4%BF%84%E5%88%B6%E8%A3%81%E5%BB%B6%E9%95%BF%E5%8D%8A%E5%B9%B4/a-18928852" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟将对俄制裁延长半年</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>鉴于乌克兰和平进程步伐缓慢，欧盟峰会上各国大使就延长对俄罗斯的经济制裁达成一致。 (18.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%B9%E4%BF%84%E5%88%B6%E8%A3%81%E5%AF%BC%E8%87%B4%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E7%A0%B4%E4%BA%A7/a-18493597" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对俄制裁导致德国企业破产</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>西方对俄罗斯的制裁是把双刃剑，打击俄罗斯经济的同时也使自己的企业受到严重影响。目前德国有6000多家企业与俄罗斯有业务往来，已经有一家公司因对俄制裁而申请破产。 (03.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9B%BD%E5%80%BA%E4%BF%A1%E7%94%A8%E8%B7%8C%E8%87%B3%E5%9E%83%E5%9C%BE%E7%BA%A7/a-18217393" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯国债信用跌至垃圾级</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>信用评级机构标准普尔周一将俄罗斯的主权债务信用评级调低至BB+，这进一步压缩了俄罗斯财政的周旋空间，莫斯科现在可谓是四面楚歌。 (27.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B1%E6%9C%BA%E4%B8%AD%E7%9A%84%E6%8B%89%E8%84%B1%E7%BB%B4%E4%BA%9A%E5%A5%B6%E5%86%9C/a-18129575" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">危机中的拉脱维亚奶农</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于深受俄罗斯制裁影响的奶农，拉脱维亚政府也采取了一些救助措施，一次性拨发了6百万欧元的补助款。与此同时各大商场也展开了“为了拉脱维亚的利益购买国货”活动。 (15.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）迄今为止，欧盟将取消对俄制裁与全面履行明斯克协定挂钩。周五（5月27日），德外交部发言人谢弗（Martin Schäfer）表示，既要保持对莫斯科的压力，又要"明智地"处理制裁问题。谢弗表示，如取得实质进展，逐步取消制裁就必须成为可能。</p>
-<p>
-德国总理默克尔此前在日本G7峰会期间表示，尽管乌克兰东部战事减弱，停火仍十分脆弱。"对我而言，以任何方式解除警报还为时过早。"但她同时表示，希望未来数周能取得进展。</p>
-<p>
-2014年1月，俄罗斯兼并克里米亚半岛后，欧盟和美国对俄实施制裁。制裁对象包括国有银行、军火进出口、俄油气工业等。今年7月底，欧盟须作出决定，是否再次延长制裁。</p>
-<p>
-作为对西方制裁的回应，俄罗斯对欧盟农产品实施了进口禁令。德国农业部长施密特（Christian Schmidt ）向《焦点》杂志表示，将在G20会议期间与俄罗斯官员会晤，"我的目标是，我们恢复贸易关系，也包括在食品领域。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
