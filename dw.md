@@ -344,7 +344,7 @@ $('.share_whatsapp').show();
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ix8L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">左翼党情绪复杂</a>
 </h2>
@@ -704,7 +704,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwqX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国南部洪水致数人死亡</a>
 </h2>
