@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
+</h2>
+<p>根据中国官媒《中国青年报》周日报道，厦门市教育局发布通知，称高三考生藉由撕教科书、在教学楼吼叫等方式宣泄高考压力，“背离了学校育人的宗旨”，“应予以纠正”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">卡拉奇发生遥控炸弹爆炸事件一名司机受轻伤</a>
 </h2>
 <p>巴基斯坦警方说，卡拉奇市星期一（5月30日）发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，至少一人在爆炸中受轻伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_falluja_iraq_offensive_is" target="bbc-mirror">伊拉克政府军反攻费卢杰夺回IS部分领地</a>
 </h2>
 <p>伊拉克政府军采取攻击行动，试图将“伊斯兰国”武装驱逐出其所占领的城市费卢杰，夺回部分领地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/05/160528_uefa_champions_league_final" target="bbc-mirror">欧冠决赛皇马点球击败马竞夺冠</a>
-</h2>
-<p>2016年欧冠决赛周六（5月28日）在意大利米兰举行，西班牙皇家马德里在点球大战击败同城劲旅马德里竞技队，第11次夺冠。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
