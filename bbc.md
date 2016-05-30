@@ -69,7 +69,7 @@
 </h2>
 <p>市场总是和需求相呼相应的，当知识不再是至上追求，成为一纸文凭的“附属品”，提供“学历快餐”的“野鸡大学”自然就有了生存的土壤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡发生皮筏偷渡事件 英国海防安全堪忧</a>
 </h2>
