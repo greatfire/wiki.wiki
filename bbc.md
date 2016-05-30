@@ -105,7 +105,7 @@
 </h2>
 <p>现年71岁的杜特尔特并没有参加周一的庆祝仪式，他说“我一生中从来没有参加过任何放榜仪式”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_david_tod_roy_jin_ping_mei_sinologist" target="bbc-mirror">美汉学家芮效卫辞世 用30年翻译《金瓶梅》</a>
 </h2>
