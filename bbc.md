@@ -129,7 +129,7 @@
 </h2>
 <p>英国媒体有关中国的报道：仲裁结果宣布前，南海紧张加剧；法国酒商名贵红酒中国产。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_hongkong_ken_tseng_sentence" target="bbc-mirror">港“占中”被殴示威者曾健超获刑将上诉</a>
 </h2>
