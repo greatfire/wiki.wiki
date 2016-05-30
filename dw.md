@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IwqG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币汇率跌势继续</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国外汇交易中心提供的数据，中国央行本周一（5月30日）将人民币对美元汇率中间价定为6.5784比1，比创下5年最低纪录的上周五公布的中间参考价还低0.45%。</p>
+<p>
+根据中国央行的规定，人民币汇率浮动幅度不得超过中间参考价的2%，以保持对本国货币的控制。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19292432/16898238" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16898238_404,00.jpg" alt="China Finanzmarkt Juni 2013" title="人民币对美元汇率降至5年来最低（2016.5.30）"></a>
+<p>人民币对美元汇率降至5年来最低（2016.5.30）</p>
+</div>
+<p>高盛高华证券投资公司中国市场分析师宋宇对彭博经济新闻社表示，人民币元将逐步贬值，造成这一现象的主要原因是，市场预期美联储将提高利率，美元由此将更为坚挺。</p>
+<p>
+美联储主席耶伦上周间接表示，有可能在近期提升基准利率。耶伦上周五在哈佛大学发表讲话时称，如果经济数据继续强势，基准利率有可能"在未来数月"作"调整"。</p>
+<p>
+去年8月，中国突然调低人民币汇率，一星期内降幅近5%，震动全球投资人。</p>
+<p>
+此后，中方继续逐步下调，至上周五，汇率降至5年来最低水平。随着今天公布的中间汇率参考价，人民币对美元汇率更降至2011年2月以来的新低。</p>
+<p>
+日元、韩元对美元汇率周一也分别走低。</p>
+
+<p>
+<em><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IwiA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：为什么要坚持维园六四晚会？</a>
 </h2>
 <p>
@@ -860,34 +892,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IvJM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戈尔巴乔夫被禁止入境乌克兰</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）乌克兰国家安全局证实，前苏联党和国家领导人戈尔巴乔夫（Michail Gorbatschow）被禁止入境乌克兰，暂时为期5年。乌克兰国家安全局（SBU）公布消息称，戈尔巴乔夫被禁止入境的主要原因是他公开支持克里姆林宫兼并克里米亚。</p>
-<p>
-2014年春季，克里米亚半岛举行了一次备受争议的公决之后被俄罗斯兼并。乌克兰政府和西方国家都认为俄罗斯此举违反国际法并继续将克里米亚视为乌克兰的一部分。</p>
-<p>
-上周末，前苏联领导人戈尔巴乔夫对苏联的这一举措表示支持。这位诺贝尔和平奖得主在接受英国《星期日泰晤士报》的采访时表示，"如果他处于类似的境况，他也会采取同样的行动。"他强调，"我永远支持人民的自由意愿，况且大多数克里米亚人都赞成加入俄罗斯。"</p>
-<p>
-<b>不打算前往乌克兰</b></p>
-<p>
-对于他因这一表态而被乌克兰禁止入境，现年85岁的戈尔巴乔夫反应淡定。他向俄新社表示："我现在不会去那里，将来也不会去。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19286548/18527823" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18527823_401,00.jpg" alt="Vertragsunterzeichnung zur Deutschen Einheit in Moskau 1990" title="1990年科尔与戈尔巴乔夫在莫斯科就德国统一签署相关协议"></a>
-<p>1990年科尔与戈尔巴乔夫在莫斯科就德国统一签署相关协议</p>
-</div> <p>
-戈尔巴乔夫被认为是促进德国重新统一的开路先锋之一。1980年底，他领导着前苏维埃共和国开始了坦诚和深刻的改革。但是许多俄罗斯人批评戈尔巴乔夫是前苏联的掘墓人。</p>
-<p>
-<i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">使用我们的</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">App</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">，阅读文章更方便！给</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">yingyong@dingyue.info</i><i style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; line-height: 25px;">发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 3天前</small>
