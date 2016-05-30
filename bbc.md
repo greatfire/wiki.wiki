@@ -123,7 +123,7 @@
 </h2>
 <p>这张周日开始流传出的照片显示满脸胡须的安田纯平手持标语：“请帮助我，这是我最后一次机会。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160530_press_scs_disney_tibet_wine_catalan" target="bbc-mirror">英媒：仲裁前夜南海紧张·名贵红酒中国产</a>
 </h2>
