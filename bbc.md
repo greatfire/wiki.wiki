@@ -21,7 +21,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普表示，美国非法移民的待遇甚至比美国退役老兵的待遇还要好。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
 </h2>
