@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ix8L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">左翼党情绪复杂</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）此次党代会上，她连续两天成为主角。一次是出于自愿，另一次是被动的。上周六（5月28日），瓦根克内希特（Sahra Wagenknecht）成为一次蛋糕攻击的牺牲品；上周日，她则以一个热情洋溢的演讲让党内同仁们大为振奋。完全可以说，两个事件之间存在着关联。那个粘糊糊的甜点之所以会罩在她的脸上，是因为，作案人是要借此奚落她这个所谓的人类之敌。而这一计策全然落空，因为，相关指控全然错误，马德堡会议的近600名代表完全站在这位联邦议会左翼党党团主席的一边。</p>
+<p>
+这种团结一致原非理所当然，因为，瓦根克内希特常常引发极端化。今年3月的三州议会选举前，她就曾因难民数字居高不下而提到"容纳能力有限和老百姓收容意愿有界限"。由此引发的愤怒也相应巨大。但是，在发生了党代会上的投掷蛋糕事件后，这样的愤怒情绪已荡然无存，尤其是，这位受到指责的当事人巧妙地扫除了对她在难民问题上可信度的疑虑。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19293553/19290563" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19290563_404,00.jpg" alt="Magdeburg Bundesparteitag Die Linke Sahra Wagenknecht Torte" title="遭蛋糕攻击一刻（2016.5.28）"></a>
+<p>遭蛋糕攻击一刻（2016.5.28）</p>
+</div> <p>
+<b>选项党提供了弹药</b></p>
+<p>
+德国选项党正好为她创造了条件。该党副主席高兰（Alexander Gauland）怀疑，多数德国人是否会愿意让黑皮肤的国家足球队队员博阿滕（Jérôme Boateng）作自己的邻居。瓦根克内希特在演讲中旗帜鲜明地驳斥了这位右翼民粹主义人士的观点，说道：高兰的话"让我作呕"。她称，大多数人会宁愿要博阿滕而不会要赫克（Björn Höcke）当邻居。赫克是图林根州议会选项党党团主席，因种族言论甚至在党内也引起争议。</p>
+<p>
+在本次左翼党大会上，选项党频繁被提及，成了左翼党对德国及欧洲所处现状提出原则性批评的一个关键词。在谈及选项党在今年3月份的州议会选举中取得的成功时，瓦根克内希特愤怒指出，"新自由主义者在哪里撒种，右翼便在哪里收获"。根据她的看法，除左翼党外，其它政党均属于新自由主义。在她眼里，不仅是基民盟/基社盟和自民党，而且，社民党和绿党也要为出现"野兽资本主义畅行无阻"这一现状负责。她指出，愤怒、无能为力和绝望是"无可替代"这一思维定式的结果。</p>
+<p>
+<b>没有左派阵营的左翼党</b></p>
+<p>
+这样的说法在本党同志们那里很中听。在巴登-符腾堡、莱茵兰-普法尔茨和萨克森-安哈尔特三州议会选举中败绩连连，同志们明显深受其苦。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19293553/19291939" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19291939_404,00.jpg" alt="Magdeburg Parteitag Die Linke Bernd Riexinger Katja Kipping" title="李克辛格尔和基平当选蝉联左翼党双主席（2016.5.28）"></a>
+<p>李克辛格尔和基平当选蝉联左翼党双主席（2016.5.28）</p>
+</div>
+<p>不过，会议结束时的这一光耀一幕并不能掩盖这一事实：左翼党面临着一系列问题。对社民党和绿党而言，显然还不能将它视为在联邦层面联合组阁的一种选择。民调结果也显示，为此，没有多数。2013年时，情况还大不相同。但当时，社民党决定再度与联盟党组成大联合政府。在党代会上仅获得78.5%的票数而再度当选的党主席里克辛格尔（Bernd Riexinger）说，"不再有左翼阵营了"。-他是对的。</p>
+<p>
+<b>无人企盼基希重返</b></p>
+<p>
+福利联合会负责人施耐德（Schneider）多年来对联邦政府的政策批评有加，指责政府执行的是"非社会性"政策。在马格德堡的左翼党大会上他应邀作了简短发言。此时，只有少数人知道，他已是左翼党的一名同志。及至正式得知这一消息，代表们的欢呼声震耳欲聋。</p>
+<p>
+而这显示了，左翼党的要求已然低到何种程度。毕竟，就重要性而言，施耐德自然远逊于拉方丹（Oskar Lafontaine）。这位前社民党主席和瓦根克内希特现在的丈夫没有出现在马格德堡会议上；前左翼党议会党团主席基希（ Gregor Gysi）亦付诸阙如。而若与会，基希亦不会轻松。因为，他对左翼党的执政意愿持怀疑态度。这个周末，没人愿意听到这样的话。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ix6M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆波恩机场拉响警报 又有人闯安检</a>
 </h2>
 <p>
@@ -168,7 +214,7 @@
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwxJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府补贴反致奶农破产？</a>
 </h2>
@@ -224,7 +270,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwsG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文政府如何“玩转”南海政策？</a>
 </h2>
@@ -861,71 +907,6 @@ rechts
 美国防长卡特表示，今年毕业的1076名美国海军学生中，许多人将加入在亚太地区服役的行列。美国日前已宣布在亚太部署36.5万军力。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给</i><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IwGd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调： 过半台湾民众倾向台独</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾民意基金会27日发表总统声望、统独倾向与两岸关系：现阶段台湾人民的基本政治态度"民调。有关台湾人民的统独倾向，51%受访者认为台湾独立比较好，15%认为两岸统一比较好，约25%倾向维持现状。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E8%AE%BF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E5%B7%B4%E6%8B%89%E5%9C%AD/a-19283625" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文将出访巴拿马、巴拉圭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统蔡英文下月将出访巴拿马和巴拉圭，作为上任以来首次外访。有猜测认为，北京或会采取行动，进一步压缩台北的外交空间。与此同时，大陆国台办主任张志军会见台湾工商代表时表示：“搞‘台独’只有死路一条。” (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E5%8D%AB%E7%A6%8F%E9%83%A8%E9%95%BFwha%E5%8F%91%E8%A8%80-%E8%87%AA%E7%A7%B0%E4%B8%AD%E5%8D%8E%E5%8F%B0%E5%8C%97%E5%BC%95%E5%85%B3%E6%B3%A8/a-19283235" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台卫福部长WHA发言 自称"中华台北"引关注</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在本届世界卫生大会上，台湾新任卫福部长林奏延提及"中华台北"、未使用"台湾"名称引起不满。另外，林奏延和中方代表李斌在会场外短暂相遇也成为外界关注的焦点。 (25.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%AF%B9%E9%87%8D%E5%90%AF%E4%B8%A4%E5%B2%B8%E8%B4%A7%E8%B4%B8%E8%B0%88%E5%88%A4%E6%B2%A1%E6%9C%89%E6%97%B6%E9%97%B4%E8%A1%A8/a-19282035" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾对重启两岸货贸谈判“没有时间表”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾新任经济部长在上任后首场记者会表示，重启两岸货品贸易谈判“没有时间表”。国台办对台湾总统蔡英文在就职典礼上未提“九二共识”表达不满，认为两岸关系是“绕不开的必答题”，没有模糊空间。 (25.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-台湾民意基金会今年四月才成立，身兼董事长的东吴大学政治系教授游盈隆具民进党背景，但强调是"非营利、非政府、超党派"的智库型公益组织。游盈隆认为，这个发现再一次打破了"台湾人民绝大多数希望永远维持现状"的假象与神话。与过去20年其他研究结果相比，这次调查显示，偏向未来台湾要独立的比例首度跨越全体公民的一半。台湾独立支持者显著扩增，对于未来台湾的政经发展具有非常深远的意义。</p>
-<p>
-出席民调发表记者会的淡江大学教授赵春山则表示，对民调结果一点都不意外，但如果是对岸在大陆上做的民调结果就会完全不同。赵春山说，近日来大陆当局对台湾总统蔡英文在就职演说时的谈话反应，未来两关系将倒退到比陈水扁政府时期还糟。他也认为未来大陆对台湾会有所区隔，尤其企业界和演艺界会最有感。<br></p>
-<p>
-<b>自认是中国人比例不高</b></p>
-<p>
-关于台湾人民的民族认同，调查显示，81%自认为是台湾人，8%自认为是中国人，8%认为既是台湾人也是中国人。在政党认同部分，49%认为和民进党理念比较接近，17%认为是国民党。对于蔡英文处理国家大事方式，约高达7成左右表示赞同，而卸任总统马英九的表现，则有35%受访者表示肯定。</p>
-<p>
-在场的世新大学新闻传播学院院长彭怀恩表示，民调不是完全真实反映现实，而是所谓的建构式真实，民意本来就是会变的。彭怀恩说，虽然这份民调显示多数人倾向民进党，但他相信国民党不会一蹶不振。</p>
-<p>
-<b>台独话题成为焦点</b></p>
-<p>
-自台湾新政府上台后，台独话题成为焦点，台湾国防部长冯世宽日前首度赴立法院备询，也被问到是否支持台独，起初他表达不会支持台湾独立，但是后来又改口收回，遭质疑立场反复。国防部随后表示，军队依据宪法与《国防法》保持中立。</p>
-<p>
-大陆国台办主任张志军日前会见台湾工商团体秘书长联谊会时强调，搞台独只有死路一条。他重申坚持九二共识是两岸沟通管道的共同政治基础，台湾新执政当局必须以实际行动，才能确保两岸和平发展得到良好局面。台湾行政院长林全响应表示，两岸只有善意互动才能增进双方彼此关系。台湾陆委会也指出，总统蔡英文承诺建立一致性、可预测且可持续的两岸关系，并确保和平稳定现状。</p>
-<p>
-<b>蓝绿对大陆反台独重话反应殊异</b></p>
-<p>
-相对于政府部门态度平缓，蓝绿立委则反应殊异。民进党立委王定宇表示，对岸讲死路一条讲很久了，但台湾还活着，两边要往来，哪有你不照我的讲，你就死路一条，这要怎么当朋友？立场偏绿的时代力量立委黄国昌也指出，中共过去这样的恐吓也不是第一次了，这样恐吓的效果，只是把台湾人民推离越来越远而已。</p>
-<p>
-但国民党立委王育敏表示，大陆反对台独的立场，从来没有改变过，只是过去说的话，没有那么明白，张志军现在把话越说越明白，是担心台独势力向上发展，所以他要很明确的表态。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
