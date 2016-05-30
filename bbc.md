@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">“日本政府指示自卫队警戒朝鲜导弹”</a>
+</h2>
+<p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_david_tod_roy_jin_ping_mei_sinologist" target="bbc-mirror">美汉学家芮效卫辞世 用30年翻译《金瓶梅》</a>
 </h2>
 <p>美国汉学家芮效卫在芝加哥去世，享年83岁。他曾经用30年时间将《金瓶梅》译成英文出版。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_iran_saudi_hajj" target="bbc-mirror">与沙特纠纷未解 伊朗朝圣者无缘赴麦加</a>
 </h2>
 <p>德黑兰表示，鉴于未能与沙特阿拉伯解决有关朝觐的纠纷，伊朗人今年九月将无法前往圣地麦加。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_ukraine_fire" target="bbc-mirror">乌克兰老人院火灾导致17人丧生</a>
-</h2>
-<p>乌克兰紧急事务部说，救援人员救出18人，其中5人因烧伤被送往医院救治。警方已经拘捕了负责管理这所房子的一名男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
