@@ -63,7 +63,7 @@
 </h2>
 <p>乌克兰紧急事务部说，救援人员救出18人，其中5人因烧伤被送往医院救治。警方已经拘捕了负责管理这所房子的一名男子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_japan_boy_missing" target="bbc-mirror">日本七岁男孩被父母惩罚留在野外后失踪</a>
 </h2>
