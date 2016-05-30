@@ -38,7 +38,7 @@
 </h2>
 <p>上周在日本开幕的G7峰会就如何刺激经济增长展开讨论，但普遍不被外界看好。安倍晋三则努力将南海问题牵涉其中，试图将火力瞄准中国。                                                日本首相安倍晋三在G7峰会上提起关于南中国海现状的讨论。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160527/t27weekinpictures/" target="nyt-mirror">一周图片精选：伦敦的红色虞美人</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>据称，奥巴马在1月卸任后，将搬至华盛顿富人区一栋价值约600万美元的豪宅，直至大女儿高中毕业。该社区非常隐秘和安静，很多政要也居住于此，并常常举办私人派对。                Gabriella Demczuk for The New York Times                这个位于卡洛拉马的宅邸将是奥巴马明年离任后和家人居住的地方。它占地8200平方英尺，有9个卧室。                                    Gabriella Demczuk for The New York Times                    搬家后，奥巴...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27yang/" target="nyt-mirror">坚忍克制与从容不迫的作家、翻译家杨绛</a>
 </h2>
