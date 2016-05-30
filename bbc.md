@@ -21,13 +21,13 @@
 </h2>
 <p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
 </h2>
 <p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_nato_russia_threats" target="bbc-mirror">北约促成员国加强防务对付俄罗斯挑战</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>如果发达国家真和日本一样面临经济低增长、零增长的未来，政府也许应该更关注改善国人生活水平，而不是一味追求提高增幅。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
 </h2>
