@@ -51,7 +51,7 @@ heise.de的文章继续写道："中国政府有意推动这一发展：根据�
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxDV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得前总统被判终身监禁</a>
 </h2>
@@ -609,7 +609,7 @@ rechts
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwxJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府补贴反致奶农破产？</a>
 </h2>
@@ -665,7 +665,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwsG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文政府如何“玩转”南海政策？</a>
 </h2>
