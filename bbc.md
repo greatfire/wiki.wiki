@@ -21,7 +21,7 @@
 </h2>
 <p>香港公民党成员曾健超因为2014年参与“占中”运动期间袭击警员并拒捕，被法院判刑5周，但他决定上诉。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
 </h2>
