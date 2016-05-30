@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IxDV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得前总统被判终身监禁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）设在塞内加尔首都达喀尔（Dakar）的非洲特别法庭判处73岁的哈布雷（Hissène Habré）终身监禁。他被指控在1982年至1990年执政期间，犯下反人类罪、强奸和性奴役等罪行。</p>
+<p>
+头戴白色头巾和墨镜的哈布雷坐在被告席上，面无表情地聆听了宣判。而在场的受害者则爆发出一阵欢呼。被告的辩护方驳回了所有指控。在宣判后15日内，被告有权提出上诉。</p>
+<p>
+这是首次有一位非洲国家的首脑在另一个非洲国家出庭受审。在1990年政权被推翻后，哈布雷流亡塞内加尔，一直居住在达喀尔一个富人区，被当地居民认为是个低调、乐善好施的穆斯林。塞内加尔政府长期拒绝协助对哈布雷的司法追究，直到现任总统萨尔（Macky Sall）2012年上台后，2013年6月哈布雷才被软禁。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19293873/19136495" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19136495_404,00.jpg" alt="Senegal Dakar Younous Mahadjir (R) Oppostion Tschad" title="许多受害者成为证人(2013年7月资料图片）"></a>
+<p>许多受害者成为证人(2013年7月资料图片）</p>
+</div> <p>
+同年塞内加尔和非洲联盟共同成立特别法庭，审理哈布雷政权时期犯下的罪行。去年7月法庭开庭审理以来，有93名受害者和33名证人出庭作证。哈布雷本人称对他的审判是一场闹剧，并多次在法庭上引发骚动场面。</p>
+<p>
+<b>大规模酷刑和虐待</b></p>
+<p>
+哈布雷的独裁统治被视为现代非洲历史上最残酷的政权之一。仅该国秘密警察的文件记载的虐待和酷刑的受害者就超过12300人，1200多人被折磨致死。根据乍得一个真相委员会的调查结果，哈布雷政权要为4万人的死亡或失踪负责。有2000余名受害者向法庭陈述了自己的经历。此外专家还在乍得勘查了多处埋葬大批无名死者的墓穴。</p>
+<p>
+哈布雷否认对上述罪行知情。他还曾拒绝出庭、宣布不会承认判决。直到最后一次庭审，他 始终保持缄默，拒绝与法庭进行任何合作。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IxEE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海再成难民“坟墓”</a>
 </h2>
 <p>
@@ -415,7 +445,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ix1D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国必"留欧"的十大理由</a>
 </h2>
@@ -1171,32 +1201,6 @@ rechts
 左翼党政治家巴尔驰说："这不是左翼行为，也不是反法西斯行为，这是一种反社会行为，是阴险和愚蠢的行为。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IwLS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储主席暗示夏季加息</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美联储主席耶伦（ Janet Yellen ）周五（5月27日）再次暗示美国央行不久将加息。她表示，美国经济看来开始增长，就业市场的情况似乎在继续好转。"如果这种状况能够持续，我认为，逐渐和谨慎地提高利息是合理的。"</p>
-<p>
-耶伦补充说，"未来数月加息应该是正确的选择。"所谓的公开市场委员会6月15日举行会议之际，将是美联储下一次加息的机会。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19290522/19107265" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19107265_401,00.jpg" alt="USA, Gebäude der Federal Reserve Bank in Washington DC" title="位于华盛顿的美国央行大楼"></a>
-<p>位于华盛顿的美国央行大楼</p>
-</div>
-<p>但是耶伦没有透露，她是否在6月份，或者7月份乃至9月份能够完成加息。经济界人士对美联储6月份加息有34%的把握。耶伦刚一透露可能加息的消息 美元便开始升值，但是在华尔街，部分股票价格下跌。</p>
-<p>
-美联储已经内部决定6月加息。自去年12月以来，美国央行给银行的贷款利率在0.25%至0.5%之间。央行希望在加息之前能够确定经济稳定复苏。然而今年美国经济增长起步疲软，预计年增长率只达到0.8%。但是第二季度，经济有望明显回升。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给</i><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
