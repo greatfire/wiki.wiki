@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_brexit_former_wto_director" target="bbc-mirror">英国欧盟公投：WTO前总干事警告英国或面临“巨大冲击”</a>
+</h2>
+<p>世界贸易组织前总干事彼得·萨瑟兰警告，如果英国公投脱离欧盟，英国经济将在欧盟国际贸易条款下面临“巨大冲击”的风险。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_great_barrier_reef_bleaching_kills" target="bbc-mirror">大堡礁：珊瑚白化现象“令35%珊瑚死亡”</a>
+</h2>
+<p>澳大利亚科学家表示，澳洲大堡礁北部和中部的珊瑚至少有35%已被珊瑚白化现象摧毁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_election_trump_migrants_veterans" target="bbc-mirror">特朗普：“非法移民比美退役老兵待遇还好”</a>
 </h2>
 <p>美国共和党总统参选人特朗普表示，美国非法移民的待遇甚至比美国退役老兵的待遇还要好。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>数十人分别在巴黎一个公园和德国的一场足球比赛中被雷电击伤，其中大多数是儿童。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_northkorea_kim" target="bbc-mirror">叛逃美国18年 金正恩姨妈接受美媒采访</a>
-</h2>
-<p>美国《华盛顿邮报》刊载了对叛逃美国18年的朝鲜领导人金正恩的姨妈高英淑的专访。</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_who_zika_crisis" target="bbc-mirror">世卫组织淡化寨卡病毒对里约奥运的危害</a>
-</h2>
-<p>世界卫生组织试图淡化寨卡病毒传播的危险性，并表示没有必要推迟8月的里约奥运会。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
