@@ -63,13 +63,13 @@
 </h2>
 <p>巴基斯坦警方说，卡拉奇市星期一（5月30日）发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，至少一人在爆炸中受轻伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">巴基斯坦发生针对中国人炸弹袭击两人受伤</a>
 </h2>
 <p>巴基斯坦警方说，卡拉奇市发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，两人在爆炸中受轻伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_brexit_former_wto_director" target="bbc-mirror">英国欧盟公投：WTO前总干事警告英国或面临“巨大冲击”</a>
 </h2>
