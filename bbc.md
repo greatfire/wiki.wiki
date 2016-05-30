@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统蔡英文上任后首次视察了空军佳山基地，而在此之前不久，中国大陆发布“朱日和”军事演习影片。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_japan_g7summit" target="bbc-mirror">中国就G7首脑宣言向日本提出抗议</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_nato_russia_threats" target="bbc-mirror">北约促成员国加强防务对付俄罗斯挑战</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>如果发达国家真和日本一样面临经济低增长、零增长的未来，政府也许应该更关注改善国人生活水平，而不是一味追求提高增幅。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
 </h2>
