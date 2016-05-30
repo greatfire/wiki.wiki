@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_philippines_new_president_confirmed" target="bbc-mirror">菲律宾议会确认杜特尔特为新总统</a>
+</h2>
+<p>现年71岁的杜特尔特并没有参加周一的庆祝仪式，他说“我一生中从来没有参加过任何放榜仪式”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_david_tod_roy_jin_ping_mei_sinologist" target="bbc-mirror">美汉学家芮效卫辞世 用30年翻译《金瓶梅》</a>
 </h2>
 <p>美国汉学家芮效卫在芝加哥去世，享年83岁。他曾经用30年时间将《金瓶梅》译成英文出版。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_german_france_verdun" target="bbc-mirror">德国和法国共同纪念凡尔登战役一百周年</a>
 </h2>
 <p>德国和法国共同纪念第一次世界大战中历时最长、死伤最为惨重的凡尔登战役100周年。两国领导人在仪式上强调欧洲团结。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_iran_saudi_hajj" target="bbc-mirror">与沙特纠纷未解 伊朗朝圣者无缘赴麦加</a>
-</h2>
-<p>德黑兰表示，鉴于未能与沙特阿拉伯解决有关朝觐的纠纷，伊朗人今年九月将无法前往圣地麦加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
