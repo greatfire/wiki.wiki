@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160530_coc_china_fake_uni_degree" target="bbc-mirror">大家谈中国：“野鸡大学”横行折射了什么</a>
+</h2>
+<p>市场总是和需求相呼相应的，当知识不再是至上追求，成为一纸文凭的“附属品”，提供“学历快餐”的“野鸡大学”自然就有了生存的土壤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_thailand_tiger_temple" target="bbc-mirror">泰寺庙养逾百老虎引争议 政府动手强迁</a>
 </h2>
 <p>数十名野生动物保护官员正从泰国北碧府一座寺庙移走137只老虎。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_journalist_yasuda_photo_syria" target="bbc-mirror">日本：叙利亚失踪记者安田纯平照片真实</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
 </h2>
 <p>英国海岸警卫队从肯特郡海岸外英吉利海峡的一艘小船上救起20人，其中18人据信是阿尔巴尼亚移民，两人是英国公民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_german_afd_boateng" target="bbc-mirror">德国右翼政客“种族歧视”侮辱国脚</a>
-</h2>
-<p>右翼政党“德国选项党”领导人之一发表评论德国国脚博阿姆的言论，被广泛认为是种族歧视，引爆足坛和政坛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
