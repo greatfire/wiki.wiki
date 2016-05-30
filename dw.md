@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IwqX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国南部洪水致数人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国巴登-符滕堡州的紧急指挥中心已经证实有3人在洪水中死亡的消息。据悉，遇难者中有一名消防员。他在施瓦本格明德（Schwäbisch Gmünd）试图营救一名遇险者时不幸身亡，而这名被营救者也未能生还。此外在小城魏斯巴赫（Weißbach），还有一名60岁老人因被困在洪水淹没的地下室里而死亡。据指挥中心透露，此外还有多人受伤。</p>
+<p>
+周日的强降雨天气导致德国南部巴符州境内的雷姆斯河（Rems）以及约瑟夫斯巴赫河（Josefsbach）水位暴涨，施瓦本格明德地区的大部分地下水通道全部漫灌。很多汽车都整个漂浮在水里，救援队伍解救了多名被困在汽车里的民众。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="und" dir="ltr"><a href="https://twitter.com/hashtag/Braunsbach?src=hash">#Braunsbach</a> <a href="https://twitter.com/hashtag/Unwetter?src=hash">#Unwetter</a> <a href="https://t.co/yi40vHjhyS">pic.twitter.com/yi40vHjhyS</a></p>— Fabian Swidrak (@FabianSwidrak) <a href="https://twitter.com/FabianSwidrak/status/737050617487753217">2016年5月29日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+受洪水波及尤为严重的是巴符州北部小镇布劳恩斯巴赫（Braunsbach）。当地的河水已经漫过河岸，将这个900名居民的小镇整个包围。消防人员、技术救援人员和红十字会的医疗人员对面临倒塌威胁的房屋进行了排查，保证所有人员全部撤离。这座小镇目前已经全面封锁。</p>
+<p>
+洪水也造成了严重的经济损失：在布劳恩斯巴赫，漂浮的汽车在洪水的作用下相互碰撞，甚至还有汽车被卷起撞向了商铺的门窗。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19292449/19292397" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19292397_401,00.jpg" alt="Deutschland Unwetter Schwäbisch Gmünd " title="救援工作仍在紧张进行中"></a>
+<p>救援工作仍在紧张进行中</p>
+</div> <p>
+"附近的其它地区也受到了暴雨天气的影响"，斯图加特指挥中心的一名发言人说。救援人员在相关地区展开紧张的搜救工作，"在这里，凡是能动用的资源我们都用上了"，海尔布隆（Heilbronn）的一名警方发言人说，"情况实在是糟糕。"</p>
+<p>
+在与巴符州相邻的巴伐利亚州，也有多座市镇受到洪水袭击。在周日到周一夜间，德国南部发生强降雨极端天气。据德国气象局通报，暴雨期间，在巴伐利亚小镇霍亨坦（Hohenthann）每小时每平方米降雨量达到67升，在兰兹胡特县（Landshut）也达到57升。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IwqG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币汇率跌势继续</a>
 </h2>
 <p>
@@ -47,7 +85,7 @@
 <em><em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></em></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IwiA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：为什么要坚持维园六四晚会？</a>
 </h2>
@@ -828,70 +866,6 @@ rechts
 作为对西方制裁的回应，俄罗斯对欧盟农产品实施了进口禁令。德国农业部长施密特（Christian Schmidt ）向《焦点》杂志表示，将在G20会议期间与俄罗斯官员会晤，"我的目标是，我们恢复贸易关系，也包括在食品领域。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IvM5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“保护记者委员会”在联合国未获咨商地位</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周四（5月26日），联合国非政府组织委员会否决了"保护记者委员会"在联合国经济和社会理事会（ECOSOC）的咨商地位认证申请。</p>
-<p>
-对于该媒体监督组织的认证申请，由19国组成的联合国非政府组织委员会中的十国投了反对票，其中就包括中国、俄罗斯和南非。另外有3国投了弃权票，其中就包括被"记者无疆界"组织指出近年来媒体自由走下坡路的土耳其。</p>
-<p>
-对于这一否决，"保护记者委员会"的负责人西蒙（Joel Simon）说："少数新闻自由情况不佳的国家利用官僚拖延战术，来破坏、阻挠一切让其政策陋习昭然若揭的努力。"</p>
-<p>
-
-<a href="https://www.cpj.org/" rel="nofollow" target="external" class="icon external">据"保护记者委员会"网站</a>称，该组织从2012年开始申请咨商地位，但根据联合国的"神秘程序"被推迟了7次。"近来，（联合国）非政府组织委员会遭到维权组织的批评，维权组织对该委员会的19国组成感到沮丧、无奈，这19国中包括俄罗斯、中国、阿塞拜疆、南非、苏丹、委内瑞拉和古巴。"</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Censorship squad: These states voted against <a href="https://twitter.com/pressfreedom">@pressfreedom</a> accreditation in UN ECOSOC today: <a href="https://t.co/rsA3jX51pw">https://t.co/rsA3jX51pw</a> <a href="https://t.co/R5ZGIohPJm">pic.twitter.com/R5ZGIohPJm</a></p>— kerrykpaterson (@kerrykpaterson) <a href="https://twitter.com/kerrykpaterson/status/735921436813053952">2016年5月26日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-美国常驻联合国代表鲍尔（Samantha Power）称，对于联合国非政府组织委员会的这一决定"极其失望"，并表示华盛顿计划向由54个成员国组成的联合国经社理事会重新提出认证申请。</p>
-<p>
-"（联合国）非政府组织委员会的表现越来越像一个反非政府组织委员会，这一点越来越清晰"，鲍尔说。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%91%BC%E5%90%81%E5%88%B6%E6%AD%A2%E5%8A%A0%E5%AE%B3%E8%AE%B0%E8%80%85%E6%9C%89%E7%BD%AA%E4%B8%8D%E7%BD%9A/a-18820921" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国呼吁制止“加害记者有罪不罚”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>记者因其报道工作遭攻击甚至杀害的现象在全球各地时有发生。11月2日是联合国“终止对记者犯罪不受惩罚现象国际日”。 (02.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A8%81%E8%83%81%E4%B8%96%E7%95%8C%E5%AA%92%E4%BD%93%E7%9A%84%E7%8B%AC%E7%AB%8B%E6%80%A7/a-17429235" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国威胁世界媒体的独立性</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>来自记者无疆界、保护记者委员会及国际记者联会等记者权利组织的报告显示，中共正将媒体审查与自我审查扩大到港澳台及其它外国媒体。
-(13.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-与此同时，俄罗斯方面的代表则对于"保护记者委员会"的合法性表示质疑，声称他对于"该组织是否真的是非政府组织深表怀疑"。</p>
-<p>
-"保护记者委员会"的总部位于纽约，对于俄罗斯的媒体自由、没有保护记者合法权益的问题进行了大量抨击。</p>
-<p>
-在该组织的网站上，可以找到大量针对中国新闻自由、媒体审查的批评性文章。该组织2015年底发表的特别报道称，"在中国，大量记者（49人）在蹲监狱，创下了该国最高纪录……占全球记者入狱总数的四分之一，连续第二年成为全球关押新闻工作者最多的国家"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 3天前</small>
