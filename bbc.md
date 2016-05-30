@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
+</h2>
+<p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_nato_russia_threats" target="bbc-mirror">北约促成员国加强防务对付俄罗斯挑战</a>
 </h2>
 <p>北约成员国的议会间组织北大西洋议会敦促成员国面对俄罗斯逼人的军事态势要加强防卫，更好地分担集体防务责任。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>英国媒体有关中国的报道：仲裁结果宣布前，南海紧张加剧；法国酒商名贵红酒中国产。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_hongkong_ken_tseng_sentence" target="bbc-mirror">港“占中”被殴示威者曾健超获刑将上诉</a>
 </h2>
@@ -117,23 +123,17 @@
 </h2>
 <p>巴基斯坦警方说，卡拉奇市星期一（5月30日）发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，至少一人在爆炸中受轻伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">巴基斯坦发生针对中国人炸弹袭击两人受伤</a>
 </h2>
 <p>巴基斯坦警方说，卡拉奇市发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，两人在爆炸中受轻伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_brexit_former_wto_director" target="bbc-mirror">英国欧盟公投：WTO前总干事警告英国或面临“巨大冲击”</a>
 </h2>
 <p>世界贸易组织前总干事彼得·萨瑟兰警告，如果英国公投脱离欧盟，英国经济将在欧盟国际贸易条款下面临“巨大冲击”的风险。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_great_barrier_reef_bleaching_kills" target="bbc-mirror">大堡礁：珊瑚白化现象“令35%珊瑚死亡”</a>
-</h2>
-<p>澳大利亚科学家表示，澳洲大堡礁北部和中部的珊瑚至少有35%已被珊瑚白化现象摧毁。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
