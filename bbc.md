@@ -87,19 +87,19 @@
 </h2>
 <p>数十名野生动物保护官员正从泰国北碧府一座寺庙移走137只老虎。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">戒备朝鲜导弹 日防卫相下达摧毁措施命令</a>
 </h2>
 <p>日本防卫相中谷元以朝鲜有发射弹道导弹的征兆为由，发出了允许自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">“日本政府指示自卫队警戒朝鲜导弹”</a>
 </h2>
 <p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_philippines_new_president_confirmed" target="bbc-mirror">菲律宾议会确认杜特尔特为新总统</a>
 </h2>
