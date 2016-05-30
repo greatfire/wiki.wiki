@@ -45,13 +45,13 @@
 </h2>
 <p>墨西哥是全世界绑架案最频发的国家之一，政府公布数据显示每年遭绑架的人数为1000人，但有人认为实际数字可能是政府公布数字的10倍。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_german_france_verdun" target="bbc-mirror">德国和法国共同纪念凡尔登战役一百周年</a>
 </h2>
 <p>德国和法国共同纪念第一次世界大战中历时最长、死伤最为惨重的凡尔登战役100周年。两国领导人在仪式上强调欧洲团结。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_iran_saudi_hajj" target="bbc-mirror">与沙特纠纷未解 伊朗朝圣者无缘赴麦加</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国《华盛顿邮报》刊载了对叛逃美国18年的朝鲜领导人金正恩的姨妈高英淑的专访。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_who_zika_crisis" target="bbc-mirror">世卫组织淡化寨卡病毒对里约奥运的危害</a>
 </h2>
