@@ -27,7 +27,7 @@
 </h2>
 <p>中美两国同时发表声明说，中国国务院副总理汪洋、国务委员杨洁篪将与美国国务卿克里、财政部长雅各布·卢共同主持第八轮中美战略经济对话。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_indonesia_boat" target="bbc-mirror">中国称正就印尼扣押中国渔船“严正交涉”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_nato_russia_threats" target="bbc-mirror">北约促成员国加强防务对付俄罗斯挑战</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>这张周日开始流传出的照片显示满脸胡须的安田纯平手持标语：“请帮助我，这是我最后一次机会。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160530_press_scs_disney_tibet_wine_catalan" target="bbc-mirror">英媒：仲裁前夜南海紧张·名贵红酒中国产</a>
 </h2>
