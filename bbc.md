@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡皮筏偷渡事件 英国海防安全堪忧</a>
+</h2>
+<p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_thailand_tiger_temple" target="bbc-mirror">泰寺庙养逾百老虎引争议 政府动手强迁</a>
 </h2>
 <p>数十名野生动物保护官员正从泰国北碧府一座寺庙移走137只老虎。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>世界贸易组织前总干事彼得·萨瑟兰警告，如果英国公投脱离欧盟，英国经济将在欧盟国际贸易条款下面临“巨大冲击”的风险。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_great_barrier_reef_bleaching_kills" target="bbc-mirror">大堡礁：珊瑚白化现象“令35%珊瑚死亡”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国共和党总统参选人特朗普表示，美国非法移民的待遇甚至比美国退役老兵的待遇还要好。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
-</h2>
-<p>英国海岸警卫队从肯特郡海岸外英吉利海峡的一艘小船上救起20人，其中18人据信是阿尔巴尼亚移民，两人是英国公民。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
