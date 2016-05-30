@@ -27,7 +27,7 @@
 </h2>
 <p>世界贸易组织前总干事彼得·萨瑟兰警告，如果英国公投脱离欧盟，英国经济将在欧盟国际贸易条款下面临“巨大冲击”的风险。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_great_barrier_reef_bleaching_kills" target="bbc-mirror">大堡礁：珊瑚白化现象“令35%珊瑚死亡”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>星期四发生的事件仅仅是在印度的非洲人遭受攻击事件中的最新一起，这些事件造成了非洲国家同印度关系的紧张。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_footballer_pulido_kidnapped" target="bbc-mirror">墨西哥著名足球运动员普利多遭到绑架</a>
 </h2>
