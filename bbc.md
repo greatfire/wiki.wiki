@@ -21,7 +21,7 @@
 </h2>
 <p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_philippines_new_president_confirmed" target="bbc-mirror">菲律宾议会确认杜特尔特为新总统</a>
 </h2>
