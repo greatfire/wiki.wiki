@@ -33,7 +33,7 @@
 </h2>
 <p>印度尼西亚军方此前表示，印尼海军上个星期五在婆罗洲西北海岸外的纳土纳海域扣留了这艘进入印尼专属经济区的中国渔船。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_tsai_tw_airforce" target="bbc-mirror">蔡英文上任后首次视察台湾空军基地</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_journalist_yasuda_photo_syria" target="bbc-mirror">日本：叙利亚失踪记者安田纯平照片真实</a>
 </h2>
