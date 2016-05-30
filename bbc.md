@@ -63,7 +63,7 @@
 </h2>
 <p>北约成员国的议会间组织北大西洋议会敦促成员国面对俄罗斯逼人的军事态势要加强防卫，更好地分担集体防务责任。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160530_coc_china_fake_uni_degree" target="bbc-mirror">大家谈中国：“野鸡大学”横行折射了什么</a>
 </h2>
