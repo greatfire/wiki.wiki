@@ -27,7 +27,7 @@
 </h2>
 <p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_journalist_yasuda_photo_syria" target="bbc-mirror">日本：叙利亚失踪记者安田纯平照片真实</a>
 </h2>
