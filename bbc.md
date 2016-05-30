@@ -21,7 +21,7 @@
 </h2>
 <p>世界贸易组织前总干事彼得·萨瑟兰警告，如果英国公投脱离欧盟，英国经济将在欧盟国际贸易条款下面临“巨大冲击”的风险。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_great_barrier_reef_bleaching_kills" target="bbc-mirror">大堡礁：珊瑚白化现象“令35%珊瑚死亡”</a>
 </h2>
