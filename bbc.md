@@ -21,7 +21,7 @@
 </h2>
 <p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_david_tod_roy_jin_ping_mei_sinologist" target="bbc-mirror">美汉学家芮效卫辞世 用30年翻译《金瓶梅》</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_journalist_yasuda_photo_syria" target="bbc-mirror">日本：叙利亚失踪记者安田纯平照片真实</a>
 </h2>
