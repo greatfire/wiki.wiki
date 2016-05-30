@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_hongkong_ken_tseng_sentence" target="bbc-mirror">港“占中”被殴示威者曾健超获刑将上诉</a>
+</h2>
+<p>香港公民党成员曾健超因为2014年参与“占中”运动期间袭击警员并拒捕，被法院判刑5周，但他决定上诉。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
 </h2>
 <p>根据中国官媒《中国青年报》周日报道，厦门市教育局发布通知，称高三考生藉由撕教科书、在教学楼吼叫等方式宣泄高考压力，“背离了学校育人的宗旨”，“应予以纠正”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">卡拉奇发生遥控炸弹爆炸事件一名司机受轻伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_european_migrant_weekly_rescue" target="bbc-mirror">欧洲移民危机：一周营救人数超过1.3万人</a>
 </h2>
 <p>意大利当局表示，周六欧盟舰队救起超过600名从利比亚出发的移民，使得一周内营救的移民人数上升到至少1万3千人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_falluja_iraq_offensive_is" target="bbc-mirror">伊拉克政府军反攻费卢杰夺回IS部分领地</a>
-</h2>
-<p>伊拉克政府军采取攻击行动，试图将“伊斯兰国”武装驱逐出其所占领的城市费卢杰，夺回部分领地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
