@@ -33,7 +33,7 @@
 </h2>
 <p>星期四发生的事件仅仅是在印度的非洲人遭受攻击事件中的最新一起，这些事件造成了非洲国家同印度关系的紧张。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_footballer_pulido_kidnapped" target="bbc-mirror">墨西哥著名足球运动员普利多遭到绑架</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>最初他父母告诉警察称，他们一家在北海道北部地区远足采摘野菜时男童走失，那里也是熊的栖息地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_migrants_700_died" target="bbc-mirror">欧洲移民危机：沉船导致“近700人死亡”</a>
 </h2>
