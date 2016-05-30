@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_australia_crocodiles" target="bbc-mirror">澳大利亚一名妇女遭鳄鱼攻击后失联</a>
+</h2>
+<p>一名妇女在澳大利亚丹翠树国家公园遭鳄鱼袭击后失联，或身亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_taiwan_flight_china" target="bbc-mirror">台媒：中国游客人数缩减冲击两岸航班</a>
 </h2>
 <p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_teleprinter_ww2" target="bbc-mirror">英国发现二战时期希特勒绝密情报发送机</a>
 </h2>
 <p>二战期间，希特勒与德国将领交换绝密情报的罗伦兹型号电传打字机的一部分在英格兰埃塞克斯的一个小木棚内发现。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160529_china_detergent_ad_apology" target="bbc-mirror">中国公司就涉及种族歧视洗衣液广告道歉</a>
-</h2>
-<p>一则中国的洗衣液广告，在西方媒体的转载之下引发大量关于种族歧视的指控。制造商改变几日前的说法，周六发表道歉声明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
