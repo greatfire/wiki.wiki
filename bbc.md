@@ -63,7 +63,7 @@
 </h2>
 <p>如果发达国家真和日本一样面临经济低增长、零增长的未来，政府也许应该更关注改善国人生活水平，而不是一味追求提高增幅。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
 </h2>
