@@ -33,7 +33,7 @@
 </h2>
 <p>星期四发生的事件仅仅是在印度的非洲人遭受攻击事件中的最新一起，这些事件造成了非洲国家同印度关系的紧张。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_footballer_pulido_kidnapped" target="bbc-mirror">墨西哥著名足球运动员普利多遭到绑架</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>联合国难民机构表示，过去几天在利比亚海岸发生的数起沉船事故，恐怕导致近700移民淹死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_teleprinter_ww2" target="bbc-mirror">英国发现二战时期希特勒绝密情报发送机</a>
 </h2>
