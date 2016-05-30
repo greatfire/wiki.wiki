@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_tsai_tw_airforce" target="bbc-mirror">蔡英文上任后首次视察台湾空军基地</a>
+</h2>
+<p>台湾总统蔡英文上任后首次视察了空军佳山基地，而在此之前不久，中国大陆发布“朱日和”军事演习影片。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_japan_g7summit" target="bbc-mirror">中国就G7首脑宣言向日本提出抗议</a>
 </h2>
 <p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">卡拉奇发生遥控炸弹爆炸事件一名司机受轻伤</a>
 </h2>
 <p>巴基斯坦警方说，卡拉奇市星期一（5月30日）发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，至少一人在爆炸中受轻伤。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">巴基斯坦发生针对中国人炸弹袭击两人受伤</a>
-</h2>
-<p>巴基斯坦警方说，卡拉奇市发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，两人在爆炸中受轻伤。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
