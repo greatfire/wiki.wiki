@@ -102,7 +102,7 @@
 </h2>
 <p>萱萱部长出席《太阳的后裔》研讨会的消息被全网封杀了。[笑cry]</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3980819598713665" target="freeweibo-mirror">SPAM 《刑事诉讼法》第一百九十六条 宣告判决，一律公开进…</a>
 </h2>
