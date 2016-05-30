@@ -122,7 +122,7 @@
 </h2>
 <p>奥巴马今日开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的在任美国总统。《纽约时报》在这里对奥巴马此行进行网络直播。                Doug Mills/The New York Times                                                    CCTV, via Reuters                    中国外交部长王毅接受中外记者访问。                                        Doug Mills/The New York Times            ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160527/c27trudolyubov/" target="nyt-mirror">俄罗斯，一个输不起的国家</a>
 </h2>
