@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_france_strikes" target="bbc-mirror">法航飞机驾驶员投票赞成举行罢工</a>
+</h2>
+<p>法国航空公司飞机驾驶员投票赞成就工资问题举行罢工，给法国交通服务又增添了麻烦。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_us_dialogue" target="bbc-mirror">美国务卿克里将往中国出席战略经济对话</a>
+</h2>
+<p>中美两国同时发表声明说，中国国务院副总理汪洋、国务委员杨洁篪将与美国国务卿克里、财政部长雅各布·卢共同主持第八轮中美战略经济对话。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_indonesia_boat" target="bbc-mirror">中国称正就印尼扣押中国渔船“严正交涉”</a>
 </h2>
 <p>印度尼西亚军方此前表示，印尼海军上个星期五在婆罗洲西北海岸外的纳土纳海域扣留了这艘进入印尼专属经济区的中国渔船。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>香港公民党成员曾健超因为2014年参与“占中”运动期间袭击警员并拒捕，被法院判刑5周，但他决定上诉。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160530_fooc_world_turning_jp" target="bbc-mirror">记者来鸿：“日本病”传染世界怎么办？</a>
-</h2>
-<p>如果发达国家真和日本一样面临经济低增长、零增长的未来，政府也许应该更关注改善国人生活水平，而不是一味追求提高增幅。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
-</h2>
-<p>根据中国官媒《中国青年报》周日报道，厦门市教育局发布通知，称高三考生藉由撕教科书、在教学楼吼叫等方式宣泄高考压力，“背离了学校育人的宗旨”，“应予以纠正”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
