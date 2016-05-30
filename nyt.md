@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160530/c30chinamoser/" target="nyt-mirror">“十亿个声音”：一场定义现代汉语的斗争</a>
+</h2>
+<p>从北洋军阀到国民党，再到共产党，近代以来的中国掌权者不断努力想要确立统一的现代语言。但中国语言的统一却远比世界上多数国家都困难得多。                Rolex Dela Pena/European Pressphoto Agency                北京的一场书法活动。要想掌握汉字，可能需要学习数年。                                                                                                Zuo Cui                    《十亿个声音》的作者莫...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160530/c30migrants/" target="nyt-mirror">三天三起船难，超700名移民葬身地中海</a>
 </h2>
 <p>自希腊进入欧洲的路线被封堵后，移民开始通过利比亚至意大利的海上航线进行偷渡。由于蛇头使用的船只往往不适宜航行，船难时有发生。死者中很多据信是无人看护的青少年。                Antonio Parrinello/Reuters                周日，意大利的南部港口，一名女子被扶着登上该国海军的一艘船。截至上周三，大约有4.1万名移民离开利比亚后在海上获救。                                    Antonio Parrinello/Reuters                    周日，在意大利南部，移民等候离开该国的一艘海军...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27jiazhangke/" target="nyt-mirror">《汾阳小子贾樟柯》讲述一个有创见的电影人</a>
 </h2>
 <p>在20年的职业生涯里，贾樟柯成为中国电影界最奇特、最坚定的杰出导演之一。他的作品往往会遭遇来自中国审查机构的阻力。纪录片《汾阳小子贾樟柯》构成了那些影片的注脚。                Kino Lorber                中国导演贾樟柯在一部以他为拍摄对象的纪录片中。                在20年的职业生涯里，贾樟柯令自己脱颖而出，成为中国当代电影界最奇特和最坚定的杰出导演之一。包括《站台》(2000)、《世界》(2004)和《天注定》(2013)在内，他的电影作品既饱含人道主义的同情，又敏锐地捕捉到社会变化对人际关系的影响。这些影片往往会遭遇来自中国审查机构...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160526/t26obama/" target="nyt-mirror">奥巴马卸任后的新家：有9间卧室的隐秘豪宅</a>
-</h2>
-<p>据称，奥巴马在1月卸任后，将搬至华盛顿富人区一栋价值约600万美元的豪宅，直至大女儿高中毕业。该社区非常隐秘和安静，很多政要也居住于此，并常常举办私人派对。                Gabriella Demczuk for The New York Times                这个位于卡洛拉马的宅邸将是奥巴马明年离任后和家人居住的地方。它占地8200平方英尺，有9个卧室。                                    Gabriella Demczuk for The New York Times                    搬家后，奥巴...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>

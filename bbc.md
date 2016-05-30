@@ -21,11 +21,17 @@
 </h2>
 <p>北约成员国的议会间组织北大西洋议会敦促成员国面对俄罗斯逼人的军事态势要加强防卫，更好地分担集体防务责任。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160530_coc_china_fake_uni_degree" target="bbc-mirror">大家谈中国：“野鸡大学”横行折射了什么</a>
 </h2>
 <p>市场总是和需求相呼相应的，当知识不再是至上追求，成为一纸文凭的“附属品”，提供“学历快餐”的“野鸡大学”自然就有了生存的土壤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡发生皮筏偷渡事件 英国海防安全堪忧</a>
+</h2>
+<p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>一名妇女在澳大利亚丹翠树国家公园遭鳄鱼袭击后失联，或身亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_taiwan_flight_china" target="bbc-mirror">台媒：中国游客人数缩减冲击两岸航班</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>根据中国官媒《中国青年报》周日报道，厦门市教育局发布通知，称高三考生藉由撕教科书、在教学楼吼叫等方式宣泄高考压力，“背离了学校育人的宗旨”，“应予以纠正”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">卡拉奇发生遥控炸弹爆炸事件一名司机受轻伤</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>澳大利亚科学家表示，澳洲大堡礁北部和中部的珊瑚至少有35%已被珊瑚白化现象摧毁。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_election_trump_migrants_veterans" target="bbc-mirror">特朗普：“非法移民比美退役老兵待遇还好”</a>
-</h2>
-<p>美国共和党总统参选人特朗普表示，美国非法移民的待遇甚至比美国退役老兵的待遇还要好。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
