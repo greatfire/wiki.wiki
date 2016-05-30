@@ -21,13 +21,13 @@
 </h2>
 <p>英国海岸警卫队从肯特郡海岸外英吉利海峡的一艘小船上救起20人，其中18人据信是阿尔巴尼亚移民，两人是英国公民。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_german_afd_boateng" target="bbc-mirror">德国右翼政客“种族歧视”侮辱国脚</a>
 </h2>
 <p>右翼政党“德国选项党”领导人之一发表评论德国国脚博阿姆的言论，被广泛认为是种族歧视，引爆足坛和政坛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_india_african_attack" target="bbc-mirror">德里警方逮捕涉嫌攻击在当地非洲人嫌犯</a>
 </h2>
