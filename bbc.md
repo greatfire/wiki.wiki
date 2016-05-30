@@ -105,7 +105,7 @@
 </h2>
 <p>英国媒体有关中国的报道：仲裁结果宣布前，南海紧张加剧；法国酒商名贵红酒中国产。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_hongkong_ken_tseng_sentence" target="bbc-mirror">港“占中”被殴示威者曾健超获刑将上诉</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>巴基斯坦警方说，卡拉奇市星期一（5月30日）发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，至少一人在爆炸中受轻伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">巴基斯坦发生针对中国人炸弹袭击两人受伤</a>
 </h2>
 <p>巴基斯坦警方说，卡拉奇市发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，两人在爆炸中受轻伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
