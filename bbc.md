@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_taiwan_flight_china" target="bbc-mirror">台媒：中国游客人数缩减冲击两岸航班</a>
+</h2>
+<p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_journalist_yasuda_photo_syria" target="bbc-mirror">日本：叙利亚失踪记者安田纯平照片真实</a>
 </h2>
 <p>这张周日开始流传出的照片显示满脸胡须的安田纯平手持标语：“请帮助我，这是我最后一次机会。”</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国海岸警卫队从肯特郡海岸外英吉利海峡的一艘小船上救起20人，其中18人据信是阿尔巴尼亚移民，两人是英国公民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_german_afd_boateng" target="bbc-mirror">德国右翼政客“种族歧视”侮辱国脚</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160529_china_detergent_ad_apology" target="bbc-mirror">中国公司就涉及种族歧视洗衣液广告道歉</a>
 </h2>
 <p>一则中国的洗衣液广告，在西方媒体的转载之下引发大量关于种族歧视的指控。制造商改变几日前的说法，周六发表道歉声明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_usa_zoo_gorilla_shot_dead" target="bbc-mirror">美国一动物园因小孩掉落封闭区而射杀猩猩</a>
-</h2>
-<p>美国辛辛那提一家动物园内，一名四岁男童掉落展览猩猩的封闭区，工作人员开枪将猩猩打死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
