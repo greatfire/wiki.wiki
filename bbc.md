@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_gorilla_killing_protest" target="bbc-mirror">美国动物园为救男孩射杀猩猩引强烈抗议</a>
+</h2>
+<p>近20万人在一封网络抗议信上签名，要求爬进动物园猩猩封闭区的男孩的父母承担责任，指责他们没有照看好孩子。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_france_strikes" target="bbc-mirror">法航飞机驾驶员投票赞成举行罢工</a>
 </h2>
 <p>法国航空公司飞机驾驶员投票赞成就工资问题举行罢工，给法国交通服务又增添了麻烦。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160530_press_scs_disney_tibet_wine_catalan" target="bbc-mirror">英媒：仲裁前夜南海紧张·名贵红酒中国产</a>
 </h2>
 <p>英国媒体有关中国的报道：仲裁结果宣布前，南海紧张加剧；法国酒商名贵红酒中国产。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_hongkong_ken_tseng_sentence" target="bbc-mirror">港“占中”被殴示威者曾健超获刑将上诉</a>
-</h2>
-<p>香港公民党成员曾健超因为2014年参与“占中”运动期间袭击警员并拒捕，被法院判刑5周，但他决定上诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
