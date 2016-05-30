@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_nato_russia_threats" target="bbc-mirror">北约促成员国加强防务对付俄罗斯挑战</a>
+</h2>
+<p>北约成员国的议会间组织北大西洋议会敦促成员国面对俄罗斯逼人的军事态势要加强防卫，更好地分担集体防务责任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_thailand_tiger_temple" target="bbc-mirror">泰寺庙养逾百老虎引争议 政府动手强迁</a>
+</h2>
+<p>数十名野生动物保护官员正从泰国北碧府一座寺庙移走137只老虎。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">戒备朝鲜导弹 日防卫相下达摧毁措施命令</a>
+</h2>
+<p>日本防卫相中谷元以朝鲜有发射弹道导弹的征兆为由，发出了允许自卫队拦截导弹的“摧毁措施命令”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">“日本政府指示自卫队警戒朝鲜导弹”</a>
 </h2>
 <p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_german_afd_boateng" target="bbc-mirror">德国右翼政客“种族歧视”侮辱国脚</a>
 </h2>
 <p>右翼政党“德国选项党”领导人之一发表评论德国国脚博阿姆的言论，被广泛认为是种族歧视，引爆足坛和政坛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_india_african_attack" target="bbc-mirror">德里警方逮捕涉嫌攻击在当地非洲人嫌犯</a>
-</h2>
-<p>星期四发生的事件仅仅是在印度的非洲人遭受攻击事件中的最新一起，这些事件造成了非洲国家同印度关系的紧张。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_footballer_pulido_kidnapped" target="bbc-mirror">墨西哥著名足球运动员普利多遭到绑架</a>
-</h2>
-<p>墨西哥是全世界绑架案最频发的国家之一，政府公布数据显示每年遭绑架的人数为1000人，但有人认为实际数字可能是政府公布数字的10倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_german_france_verdun" target="bbc-mirror">德国和法国共同纪念凡尔登战役一百周年</a>
-</h2>
-<p>德国和法国共同纪念第一次世界大战中历时最长、死伤最为惨重的凡尔登战役100周年。两国领导人在仪式上强调欧洲团结。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
