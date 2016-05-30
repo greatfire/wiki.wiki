@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_china_karachi_blast" target="bbc-mirror">卡拉奇发生遥控炸弹爆炸事件一名司机受轻伤</a>
+</h2>
+<p>巴基斯坦警方说，卡拉奇市星期一（5月30日）发生一起针对中国公民的遥控爆炸事件，地点位于古尔山哈迪德区，至少一人在爆炸中受轻伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_brexit_former_wto_director" target="bbc-mirror">英国欧盟公投：WTO前总干事警告英国或面临“巨大冲击”</a>
 </h2>
 <p>世界贸易组织前总干事彼得·萨瑟兰警告，如果英国公投脱离欧盟，英国经济将在欧盟国际贸易条款下面临“巨大冲击”的风险。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国共和党总统参选人特朗普表示，美国非法移民的待遇甚至比美国退役老兵的待遇还要好。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>2016年欧冠决赛周六（5月28日）在意大利米兰举行，西班牙皇家马德里在点球大战击败同城劲旅马德里竞技队，第11次夺冠。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_lightning_europe" target="bbc-mirror">法国和德国分别有多人被雷电击伤</a>
-</h2>
-<p>数十人分别在巴黎一个公园和德国的一场足球比赛中被雷电击伤，其中大多数是儿童。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
