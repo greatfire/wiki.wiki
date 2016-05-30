@@ -63,7 +63,7 @@
 </h2>
 <p>最初他父母告诉警察称，他们一家在北海道北部地区远足采摘野菜时男童走失，那里也是熊的栖息地。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_migrants_700_died" target="bbc-mirror">欧洲移民危机：沉船导致“近700人死亡”</a>
 </h2>
