@@ -32,7 +32,7 @@
 </h2>
 <p>广告中的黑人经“洗涤”之后变白，在网络引发声讨。该广告还涉嫌抄袭，近十年前一则意大利广告与之创意相似，但将白人“洗”黑。中国人被指痴迷于白皮肤，长期存在偏见。                YouTube                俏比洗衣溶珠的广告截图。                中国的一则洗衣溶珠广告在网上激起了愤怒，很多社交媒体用户指责其中带有毫不掩饰的种族主义。在俏比洗衣溶珠的这段广告中，一名亚洲女子把洗衣溶珠塞进了一个黑人的嘴里，毫不客气地将他头朝下地推进一台洗衣机。洗衣机快速旋转了一会儿，然后门打开了，出来的是一个眨巴着眼睛的肤色白皙的亚洲男子。这让女人很开心。这则广告至少...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160515/c30heng/" target="nyt-mirror">G7峰会安倍拿中国做“靶子”（漫画）</a>
 </h2>
@@ -56,13 +56,19 @@
 </h2>
 <p>自希腊进入欧洲的路线被封堵后，移民开始通过利比亚至意大利的海上航线进行偷渡。由于蛇头使用的船只往往不适宜航行，船难时有发生。死者中很多据信是无人看护的青少年。                Antonio Parrinello/Reuters                周日，意大利的南部港口，一名女子被扶着登上该国海军的一艘船。截至上周三，大约有4.1万名移民离开利比亚后在海上获救。                                    Antonio Parrinello/Reuters                    周日，在意大利南部，移民等候离开该国的一艘海军...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160530/c30chinasea/" target="nyt-mirror">中国在南海争议岛礁开发旅游业</a>
 </h2>
 <p>中国将开发西沙群岛的部分岛礁接待游客，业务包括热带婚礼、潜水和冲浪等。此外，西沙旅游有“爱国因素”，只对中国护照持有者开放；游客须在国旗前宣誓。                Agence France-Presse — Getty Images                三沙市一景。这座城市位于永兴岛(Woody Island)，是争议岛屿帕拉塞尔群岛的一部分。中国正在此开发旅游业。                北京——南中国海的几个热带岛屿已在中美两国之间制造了重大的战略麻烦。由于中国在有争议岛屿上建设军事设施，紧张局势有所升级，美国海军向附近水域派出军舰。最近，一架中国战斗机飞到与...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160530/t30dissidents/" target="nyt-mirror">黑客软件被用于打击异见人士</a>
+</h2>
+<p>无论是富有的阿联酋还是贫穷的埃塞俄比亚，多国政府越来越普遍地利用黑客软件对付人权活动者、异见人士或记者，监视他们的行动，甚至把他们抓进监狱。                Elizabeth D. Herman for The New York Times                比尔·马尔恰克是多伦多大学蒙克全球事务学院公民实验室的高级研究员，一直在追踪间谍软件在全球各地的蔓延趋势。                                                        阿拉伯联合酋长国的人权活动人士艾哈迈德·曼苏尔呼吁实行普选，一年后才发现自己遭到了政府的监控。...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄公河三角洲：越南农民陷入生存困境</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160527/c27chinaethnic/" target="nyt-mirror">访谈：新疆西藏动荡与民族抗议的根源</a>
 </h2>
 <p>两位西方学者探讨了中国西部陷入社会动荡的现实及“民族抗议”的根源，包括经济利益受损、不平等加剧、缺乏文化认同等。他们认为中国当局将继续高压政策。                Diego Azubel/European Pressphoto Agency                2009年7月，中国士兵在新疆乌鲁木齐街头巡逻。此前，这里发生的一场骚乱使至少197人死亡。                                                                                                Martyn Pearce/A...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27parisbridge/" target="nyt-mirror">没了爱情锁的巴黎艺术桥，办起了雕塑展</a>
-</h2>
-<p>巴黎塞纳河畔的艺术桥上曾挂满了恋人们留下的“爱情锁”，但在去年，考虑到美观和安全，法国政府清除了近百万的锁头。如今，艺术桥有了一个新用途：举办雕塑展。                Dmitry Kostyukov for The New York Times                巴黎艺术桥上丹尼尔·乌尔代的艺术作品。过去，很多情侣把表达忠诚的锁挂在这座桥上。                                    Dmitry Kostyukov for The New York Times                    周三，乌尔代在艺术桥上自己的装置作品《...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
