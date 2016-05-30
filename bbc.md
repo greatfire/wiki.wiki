@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160530_fooc_world_turning_jp" target="bbc-mirror">记者来鸿：“日本病”传染世界怎么办？</a>
+</h2>
+<p>如果发达国家真和日本一样面临经济低增长、零增长的未来，政府也许应该更关注改善国人生活水平，而不是一味追求提高增幅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_ban_tear_textbook" target="bbc-mirror">中国厦门教育局禁学生“撕书”宣泄高考压力</a>
 </h2>
 <p>根据中国官媒《中国青年报》周日报道，厦门市教育局发布通知，称高三考生藉由撕教科书、在教学楼吼叫等方式宣泄高考压力，“背离了学校育人的宗旨”，“应予以纠正”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160529_usa_zoo_gorilla_shot_dead" target="bbc-mirror">美国一动物园因小孩掉落封闭区而射杀猩猩</a>
 </h2>
 <p>美国辛辛那提一家动物园内，一名四岁男童掉落展览猩猩的封闭区，工作人员开枪将猩猩打死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/05/160529_lufthansa_flights_venezuela_suspend" target="bbc-mirror">德国汉莎航空将停飞所有委内瑞拉航线</a>
-</h2>
-<p>德国航空公司汉莎航空（Lufthansa）宣布，由于在委内瑞拉遭遇的经济限制，将从六月起停止所有飞往该国的航班。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
