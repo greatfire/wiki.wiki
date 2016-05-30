@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_election_trump_migrants_veterans" target="bbc-mirror">特朗普：“非法移民比美退役老兵待遇还好”</a>
+</h2>
+<p>美国共和党总统参选人特朗普表示，美国非法移民的待遇甚至比美国退役老兵的待遇还要好。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160529_uk_coast_migrants_rescue" target="bbc-mirror">英国海岸警卫队在英吉利海峡救起移民船</a>
 </h2>
 <p>英国海岸警卫队从肯特郡海岸外英吉利海峡的一艘小船上救起20人，其中18人据信是阿尔巴尼亚移民，两人是英国公民。</p>
@@ -130,12 +136,6 @@
 <p>世界卫生组织试图淡化寨卡病毒传播的危险性，并表示没有必要推迟8月的里约奥运会。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160528_greece_russia" target="bbc-mirror">希腊总理谴责针对俄罗斯的制裁</a>
-</h2>
-<p>希腊总理齐普拉斯表示，因乌克兰问题对俄罗斯实施制裁是没有建设性的。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

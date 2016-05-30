@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160527/t27weekinpictures/" target="nyt-mirror">一周图片精选：伦敦的红色虞美人</a>
+</h2>
+<p>奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……图片讲述一周不可错过的新闻事件。                Adrian Dennis/Agence France-Presse — Getty Images                英国伦敦。周一，在切尔西花展期间，一位志愿者站在有5000朵虞美人的花园入口前。                奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……《纽约时报》图片精选讲述一周不可错过的新闻事件。相关文...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160530/c30chinataiwan/" target="nyt-mirror">中国媒体播蔡英文新闻，台湾旗帜被“打码”</a>
 </h2>
 <p>蔡英文会见美国商务部助理部长的新闻在中国媒体播出时，美国与台湾的旗帜被打上了马赛克。此前台湾艺人周子瑜挥舞“国旗”事件曾在两岸引发巨大争议。                    Chiang Ying-Ying/Associated Press                                        香港——本周，台湾新任总统蔡英文少有地出现在中国大陆的网络视频节目中，而台湾——正式说法是中华民国——的旗帜并没有出现。当蔡英文与美国商务部助理部长马库斯·D·贾多德(Marcus D. Jadotte)在台湾会面时，他们身后立着双方的旗帜。在中国网站腾讯视频播出的一段录像...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160530/c30migrants/" target="nyt-mirror">三天三起船难，超700名移民葬身地中海</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160527/t27valleywag/" target="nyt-mirror">流言、愤怒、复仇：硅谷和八卦博客的战争</a>
 </h2>
 <p>已倒闭的Valleywag曾令所有的硅谷高管头痛，恶毒地揭露和传播他们不想让人知道的秘密。一名曾被曝光是同性恋的高管资助了一桩诉讼，人们又闻到了一丝硝烟味。                Illustration by Andrew Sondern/The New York Times; Left to right: Money Sharma/Agence France-Presse — Getty Images; Stephanie Pilick/European Pressphoto Agency; Denis Balibouse/Reuters; Chip Somodevilla/Get...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160527/t27xp-climate/" target="nyt-mirror">好莱坞气候灾难片里的场景离我们还远吗？</a>
-</h2>
-<p>被侵蚀的巨石阵、沉没的威尼斯、缓缓消失的自由女神像及其他世界遗产，这些画面经常出现在气候灾难片中。然而联合国最新一份报告显示，气候变化可能会让这些变成现实。                Andrew Testa for The New York Times                巨石阵。                                    Andrea Wyner for The New York Times                    威尼斯大运河。                                        Todd Heisler/...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
