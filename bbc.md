@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hkreview_pioneer_culture" target="bbc-mirror">香港观察：接受死亡 才能活起来</a>
+</h2>
+<p>在香港靠土地发达很容易，但是面对如今全球经济慢行，科技创新是经济的推动力，港人不得不费煞思量，从开发科研急起直追。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160531_fooc_afghanistan_opium_farmer" target="bbc-mirror">记者来鸿：光天化日 警察保卫种鸦片</a>
 </h2>
 <p>丰收季节，阿富汗罂粟田间，持枪警察热情欢迎BBC记者来参观。种鸦片难道不是非法？投入几十亿美元铲除，难道打了水漂？</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾外交部周二证实，台湾前力霸集团董事长王又曾上周五在美国车祸身亡，终年89岁。他于九年前涉嫌掏空力霸集团超过700亿新台币（约141亿人民币），随后与妻子潜逃美国。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hongkong_competitiveness_rankings" target="bbc-mirror">香港重夺全球竞争力榜首 中国大陆台湾排名皆下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡皮筏偷渡事件 英国海防安全堪忧</a>
 </h2>
 <p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_thailand_tiger_temple" target="bbc-mirror">泰寺庙养逾百老虎引争议 政府动手强迁</a>
-</h2>
-<p>数十名野生动物保护官员正从泰国北碧府一座寺庙移走137只老虎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
