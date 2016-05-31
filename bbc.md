@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hongkong_pokemon_translation" target="bbc-mirror">皮卡丘？比卡超？卡通人物译名在香港惹争议</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>根据全球奴役指数》，约有339万中国人的生存状态符合“现代奴隶”定义，人数居世界第二。香港政府在“因应现代奴隶”指标中，被排在与朝鲜同级的差评。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hkreview_pioneer_culture" target="bbc-mirror">香港观察：接受死亡 才能活起来</a>
 </h2>
