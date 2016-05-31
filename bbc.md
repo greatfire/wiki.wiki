@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_philippines_president_elect" target="bbc-mirror">杜特尔特: 菲律宾不会依赖美国</a>
+</h2>
+<p>菲律宾当选总统杜特尔特表示，菲律宾不会依赖长期安全盟友美国，显示要在解决中国和南中国海争执问题上有更大程度的独立性。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_france_strike" target="bbc-mirror">法国铁路大罢工但总统坚持修改劳工法</a>
 </h2>
 <p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>《上海市老年人权益保障条例》今年5月1日起开始实施，在精神赡养方面重申家庭成员“常回家看看”的规定，并进一步明确，对入住养老机构的老年人，家庭成员要“常回家看看”。但究竟这样的政策在现实社会能不能实现呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_jutland_battle_centenary" target="bbc-mirror">英国举行一战中日德兰大海战百年纪念</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160531_cr_south_china_sea" target="bbc-mirror">点评中国：南海航行自由不需要美国维护</a>
 </h2>
 <p>美国总统奥巴马访问越南针对南海问题放言：“妨碍和平解决并不是美国的行动。我们的目标只是维护航行自由”。此言一出，不免贻笑大方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160531_cr_south_china_sea" target="bbc-mirror">观点：菲律宾南海仲裁案与美国的“自由航行”</a>
-</h2>
-<p>可以预见的是，菲律宾南海仲裁庭的裁决不仅不能终结美国在南海强行实施其“航行自由计划”，反而促使其触角更深。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

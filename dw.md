@@ -379,7 +379,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ixxp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国警告欧锦赛可能成为恐袭目标</a>
 </h2>
@@ -445,7 +445,7 @@ $('.share_whatsapp').show();
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ixex?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国宪法法院：嘻哈乐“采样”并不违法</a>
 </h2>
