@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31wit-china-signs/" target="nyt-mirror">中国餐馆里那些“神翻译”</a>
+</h2>
+<p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160530/t30broadwell/" target="nyt-mirror">“情妇的耻辱”：她与CIA前局长的婚外情之后</a>
 </h2>
 <p>美国中央情报局前局长彼得雷乌斯的婚外情一度成为全国性的性丑闻。如今，彼得雷乌斯成为白宫顾问，供职于哈佛；而同样优秀的布罗德韦尔则依然在挣扎中应对。                Malin Fezehai for The New York Times                葆拉·布罗德韦尔访问西点军校。她在竭力恢复自己的名誉：“一个人要为自己犯的错被惩罚多久？”                                    International Security Assistance Force                    2011年，布罗德韦尔和大卫·H·彼得...</p>
@@ -141,12 +147,6 @@
 <p>天安门暴乱两天后，在毛泽东亲自提议下，华国锋被任命为中共中央第一副主席。中共将四·五事件责任归咎于邓小平，他被解除所有职务并被定性为“阶级敌人”。                Xinhua, via Associated Press                1976年，华国锋作为中国领导人第一次出现。                                                        1976年4月8日的《纽约时报》报道                                                            1976年4月8日的《...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160527/t27wit-korea-appliance/" target="nyt-mirror">韩国人的“电扇杀人”恐惧</a>
-</h2>
-<p>在韩国各地，许多人都认为呼呼旋转的电扇可以致人死亡。致死的原理则五花八门，包括抽窒息、致人体温过低进而导致器官衰竭等。韩国政府甚至也为这种理论背书。                    Illustration by Tamara Shopsin; Photo by donnichols/istock                                        在韩国，人们认为哪种小家电可以致人死亡？(A)微波炉(B)搅拌器(C)电风扇(D)便携式CD播放器正确答案是C。这听起来像是《X档案》里的剧情：据说人们就因为开着电扇吹了一整夜，然后死掉了。不过在韩国各地，许多人都认...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
