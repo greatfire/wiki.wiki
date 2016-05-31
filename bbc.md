@@ -51,7 +51,7 @@
 </h2>
 <p>丰收季节，阿富汗罂粟田间，持枪警察热情欢迎BBC记者来参观。种鸦片难道不是非法？投入几十亿美元铲除，难道打了水漂？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160530_vid_chinese_dissidents_thailand" target="bbc-mirror">视频：中国异见人士逃亡泰国求庇护</a>
 </h2>
