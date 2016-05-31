@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_tsai_policy" target="bbc-mirror">盘点台湾总统蔡英文上任十天的十项新政</a>
+</h2>
+<p>台湾总统蔡英文带领的新政府自“5·20”上任以来，已祭出不少与前执政党路线相左的政策，也在台湾社会引发许多讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_messi_tax_fraud_trial" target="bbc-mirror">阿根廷球星梅西因偷税指控在西班牙受审</a>
 </h2>
 <p>西班牙法庭指控梅西和他的负责财务管理的父亲豪尔赫在2007年至2009年间在西班牙偷税，金额超过450万美元。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_64_crackdown_2016" target="bbc-mirror">六四前夕活动人士再度被软禁被离京</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>数以百计的中国异见人士逃亡泰国以寻求庇护，52岁的于艳华在经历两个月的跋涉后成功逃到泰国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_official_visit_china" target="bbc-mirror">第四次核爆后 朝鲜政治局高官首次访华</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_france_strikes" target="bbc-mirror">法航飞机驾驶员投票赞成举行罢工</a>
 </h2>
 <p>法国航空公司飞机驾驶员投票赞成就工资问题举行罢工，给法国交通服务又增添了麻烦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_us_dialogue" target="bbc-mirror">美国务卿克里将往中国出席战略经济对话</a>
-</h2>
-<p>中美两国同时发表声明说，中国国务院副总理汪洋、国务委员杨洁篪将与美国国务卿克里、财政部长雅各布·卢共同主持第八轮中美战略经济对话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
