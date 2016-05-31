@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_64_crackdown_2016" target="bbc-mirror">六四前夕活动人士再度被软禁被离京</a>
+</h2>
+<p>六四27周年忌日临近，敏感人士再度按例被安全部门软禁、逮捕或“外出旅游”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hongkong_pokemon_translation" target="bbc-mirror">皮卡丘？比卡超？卡通人物译名在香港惹争议</a>
 </h2>
 <p>日本游戏公司任天堂将于今年11月推出中文版的精灵宝可梦的游戏（港称宠物小精灵；台称神奇宝贝），不过任天堂的新译名令香港玩家不满。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>丰收季节，阿富汗罂粟田间，持枪警察热情欢迎BBC记者来参观。种鸦片难道不是非法？投入几十亿美元铲除，难道打了水漂？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160530_vid_chinese_dissidents_thailand" target="bbc-mirror">视频：中国异见人士逃亡泰国求庇护</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_indonesia_boat" target="bbc-mirror">中国称正就印尼扣押中国渔船“严正交涉”</a>
 </h2>
 <p>印度尼西亚军方此前表示，印尼海军上个星期五在婆罗洲西北海岸外的纳土纳海域扣留了这艘进入印尼专属经济区的中国渔船。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_tsai_tw_airforce" target="bbc-mirror">蔡英文上任后首次视察台湾空军基地</a>
-</h2>
-<p>台湾总统蔡英文上任后首次视察了空军佳山基地，而在此之前不久，中国大陆发布“朱日和”军事演习影片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
