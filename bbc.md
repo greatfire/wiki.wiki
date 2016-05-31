@@ -39,13 +39,13 @@
 </h2>
 <p>英国举行活动纪念第一次世界大战中最大的海战。在苏格兰北部奥克尼群岛的圣马格努斯大教堂举行了仪式纪念在日德兰海战中死去的8,648名水手。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_us_warning_europe" target="bbc-mirror">美国警告说2016欧锦赛或成恐袭目标</a>
 </h2>
 <p>美国警告说，下个月在法国举行的2016年欧洲足球锦标赛可能会成为恐怖分子袭击的一个目标。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_war_remains" target="bbc-mirror">澳大利亚从东南亚运回阵亡者遗骸</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_64_crackdown_2016" target="bbc-mirror">六四前夕活动人士再度被软禁被离京</a>
 </h2>
