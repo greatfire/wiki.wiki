@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ixex?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国宪法法院：嘻哈乐“采样”并不违法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）作曲家和音乐制作人佩尔哈姆（Moses Pelham）取得了一个阶段性的胜利。在有关能否未经允许采用他人作品中的节律，也就是所谓采样的诉讼中，佩尔哈姆获得了第一个有利的裁决。他对此前多个判决提出的上诉在德国联邦宪法法院获准，案子需要重新审理。</p>
+<p>
+佩尔哈姆与电子流行乐队"发电站"（Kraftwerk）之间的这场官司已经打了10年多，争议点是一段长度只有两秒的音频。1997年，佩尔哈姆在与说唱女歌手Sabrina Setlur共同录制的歌曲《只有我》（Nur mir）当中，没有征得同意就采用了"发电站"一首名为"Metall auf Metall"的乐曲中两秒钟长的一个旋律，并将其循环反复延长为一段背景音乐。</p>
+<p>
+这种把已有的乐句演绎到新歌中的做法被专业人士称为"采样"（Sampling），在嘻哈乐（Hip-Hop）和说唱乐（Rap）中尤其运用广泛。至今这首争议歌曲被禁止传播，佩尔哈姆和 其他一些音乐制作人、音乐人联合对这一裁决提出申诉。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19295575/18875272" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18875272_401,00.jpg" alt=" Malta Festival 2013 Kraftwerk Konzert " title="有国际影响的德国乐队Kraftwerk"></a>
+<p>有国际影响的德国乐队Kraftwerk</p>
+</div> <p>
+本周二，联邦宪法法院法官在卡尔斯鲁厄宣布裁决时表示，联邦最高法院2012年就此案做出的裁决没有充分考虑到艺术创作自由，因此必须推翻重新审理。在陈述理由时，宪法法官指出，被"盗用"的旋律只有两秒钟，音乐家用其创作了一首独立的、全新的作品，而"发电站"乐队的经济利益并没有因此受到损害。因此，如果禁止该作品，那么"创作某一特定风格的音乐几乎将成为不可能"。</p>
+<p>
+宪法法官还认为，采样使用他人的乐句，并非一定要付费。但法官同时指出，立法部门可以制定法律，规定付费义务，并建议联邦最高法院将此案提交欧洲法院，因为欧盟在保护知识产权方面2002年就实现了个成员国之间的法律协调接轨。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IxpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">六四将临 北京严密监控活动人士</a>
 </h2>
 <p>
@@ -1280,44 +1306,6 @@ rechts
 李大中指出，过去马政府虽然强调不在南海问题上与北京合作，但台湾对太平岛主张的强硬立场却能让北京感到"欣慰"，虽然台湾有自己的盘算，但北京仍能以较能接受的方式解读台湾做法，而蔡英文未来在南海问题上的模糊态度可能成为两岸关系的阻碍。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IwqX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国南部洪水致数人死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国巴登-符滕堡州的紧急指挥中心已经证实有3人在洪水中死亡的消息。据悉，遇难者中有一名消防员。他在施瓦本格明德（Schwäbisch Gmünd）试图营救一名遇险者时不幸身亡，而这名被营救者也未能生还。此外在小城魏斯巴赫（Weißbach），还有一名60岁老人因被困在洪水淹没的地下室里而死亡。据指挥中心透露，此外还有多人受伤。</p>
-<p>
-周日的强降雨天气导致德国南部巴符州境内的雷姆斯河（Rems）以及约瑟夫斯巴赫河（Josefsbach）水位暴涨，施瓦本格明德地区的大部分地下水通道全部漫灌。很多汽车都整个漂浮在水里，救援队伍解救了多名被困在汽车里的民众。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="und" dir="ltr"><a href="https://twitter.com/hashtag/Braunsbach?src=hash">#Braunsbach</a> <a href="https://twitter.com/hashtag/Unwetter?src=hash">#Unwetter</a> <a href="https://t.co/yi40vHjhyS">pic.twitter.com/yi40vHjhyS</a></p>— Fabian Swidrak (@FabianSwidrak) <a href="https://twitter.com/FabianSwidrak/status/737050617487753217">2016年5月29日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-受洪水波及尤为严重的是巴符州北部小镇布劳恩斯巴赫（Braunsbach）。当地的河水已经漫过河岸，将这个900名居民的小镇整个包围。消防人员、技术救援人员和红十字会的医疗人员对面临倒塌威胁的房屋进行了排查，保证所有人员全部撤离。这座小镇目前已经全面封锁。</p>
-<p>
-洪水也造成了严重的经济损失：在布劳恩斯巴赫，漂浮的汽车在洪水的作用下相互碰撞，甚至还有汽车被卷起撞向了商铺的门窗。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19292449/19292397" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19292397_401,00.jpg" alt="Deutschland Unwetter Schwäbisch Gmünd " title="救援工作仍在紧张进行中"></a>
-<p>救援工作仍在紧张进行中</p>
-</div> <p>
-"附近的其它地区也受到了暴雨天气的影响"，斯图加特指挥中心的一名发言人说。救援人员在相关地区展开紧张的搜救工作，"在这里，凡是能动用的资源我们都用上了"，海尔布隆（Heilbronn）的一名警方发言人说，"情况实在是糟糕。"</p>
-<p>
-在与巴符州相邻的巴伐利亚州，也有多座市镇受到洪水袭击。在周日到周一夜间，德国南部发生强降雨极端天气。据德国气象局通报，暴雨期间，在巴伐利亚小镇霍亨坦（Hohenthann）每小时每平方米降雨量达到67升，在兰兹胡特县（Landshut）也达到57升。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
