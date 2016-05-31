@@ -50,7 +50,7 @@
 </h2>
 <p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/cc31oralhistory-xieqingqing/" target="nyt-mirror">文革口述史：一个高干子女的控诉</a>
 </h2>
