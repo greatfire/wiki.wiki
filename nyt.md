@@ -32,13 +32,13 @@
 </h2>
 <p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/cc31oralhistory-xieqingqing/" target="nyt-mirror">文革口述史：一个高干子女的控诉</a>
 </h2>
 <p>谢庆庆的父亲是原新华社高级记者、前广播电视部副部长。经历过文革、参加过上山下乡的她，不仅气愤整整一代人被毛所糟蹋，至今仍然对当时的“红色恐怖”刻骨铭心。                Associated Press                参加游行的红卫兵往往高举毛主席的照片和语录。照片摄于1966年9月14日，北京。                受访人简介：谢庆庆，女，出生于1951年，1966年文革爆发时就读于北京市玉渊潭中学。父亲谢文清，文革初期任新华社驻莫斯科分社社长、首席记者；1967年初，任期届满回国，先后担任新华社国际部主任、新华社香港分社副社长、中共广电部副部长等职。...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinatiananmen/" target="nyt-mirror">“六四”纪念版白酒引出颠覆国家罪指控</a>
 </h2>
