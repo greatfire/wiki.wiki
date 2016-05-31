@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
+</h2>
+<p>中国检察当局公布，立案侦查外交部前部长助理张昆生涉嫌受贿案，并限制人身自由。 案件侦查正在进行中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_turkey_taiwan_fraud_china" target="bbc-mirror">土耳其侦破“台海两岸”联手诈骗集团</a>
 </h2>
 <p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>根据全球奴役指数》，约有339万中国人的生存状态符合“现代奴隶”定义，人数居世界第二。香港政府在“因应现代奴隶”指标中，被排在与朝鲜同级的差评。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hkreview_pioneer_culture" target="bbc-mirror">香港观察：接受死亡 才能活起来</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
 </h2>
 <p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_nato_russia_threats" target="bbc-mirror">北约促成员国加强防务对付俄罗斯挑战</a>
-</h2>
-<p>北约成员国的议会间组织北大西洋议会敦促成员国面对俄罗斯逼人的军事态势要加强防卫，更好地分担集体防务责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
