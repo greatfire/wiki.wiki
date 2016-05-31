@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_france_strike" target="bbc-mirror">法国铁路大罢工但总统坚持修改劳工法</a>
+</h2>
+<p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_internet" target="bbc-mirror">评论：中国“网红”时代的媒体生态圈</a>
+</h2>
+<p>“微信公号自媒体”、“内容创业”、“网络红人（简称网红）”成为当下中国内地媒体圈的当红现象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160531_vid_elderly_shanghai" target="bbc-mirror">视频：上海重申子女“常回家看看”老人</a>
 </h2>
 <p>《上海市老年人权益保障条例》今年5月1日起开始实施，在精神赡养方面重申家庭成员“常回家看看”的规定，并进一步明确，对入住养老机构的老年人，家庭成员要“常回家看看”。但究竟这样的政策在现实社会能不能实现呢？</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>国民党举行在野以来的第一次示威活动，抗议现在执政的民进党政府可能开放美国猪肉进口。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_tsai_policy" target="bbc-mirror">盘点台湾总统蔡英文上任十天的十项新政</a>
 </h2>
@@ -111,31 +123,19 @@
 </h2>
 <p>日本游戏公司任天堂将于今年11月推出中文版的精灵宝可梦的游戏（港称宠物小精灵；台称神奇宝贝），不过任天堂的新译名令香港玩家不满。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160531_cr_south_china_sea" target="bbc-mirror">点评中国：南海航行自由不需要美国维护</a>
 </h2>
 <p>美国总统奥巴马访问越南针对南海问题放言：“妨碍和平解决并不是美国的行动。我们的目标只是维护航行自由”。此言一出，不免贻笑大方。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160531_cr_south_china_sea" target="bbc-mirror">观点：菲律宾南海仲裁案与美国的“自由航行”</a>
 </h2>
 <p>可以预见的是，菲律宾南海仲裁庭的裁决不仅不能终结美国在南海强行实施其“航行自由计划”，反而促使其触角更深。</p>
 <p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_global_slavery_index" target="bbc-mirror">全球奴役指数：中国第二　香港因应度低</a>
-</h2>
-<p>根据全球奴役指数》，约有339万中国人的生存状态符合“现代奴隶”定义，人数居世界第二。香港政府在“因应现代奴隶”指标中，被排在与朝鲜同级的差评。</p>
-<p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hkreview_pioneer_culture" target="bbc-mirror">香港观察：接受死亡 才能活起来</a>
-</h2>
-<p>在香港靠土地发达很容易，但是面对如今全球经济慢行，科技创新是经济的推动力，港人不得不费煞思量，从开发科研急起直追。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
