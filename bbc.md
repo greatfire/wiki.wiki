@@ -63,7 +63,7 @@
 </h2>
 <p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_64_crackdown_2016" target="bbc-mirror">六四前夕活动人士再度被软禁被离京</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>数以百计的中国异见人士逃亡泰国以寻求庇护，52岁的于艳华在经历两个月的跋涉后成功逃到泰国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_official_visit_china" target="bbc-mirror">第四次核爆后 朝鲜政治局高官首次访华</a>
 </h2>
