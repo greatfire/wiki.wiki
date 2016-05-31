@@ -111,7 +111,7 @@
 </h2>
 <p>中国检察当局公布，立案侦查外交部前部长助理张昆生涉嫌受贿案，并限制人身自由。 案件侦查正在进行中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160531_press_review_xi_jinping_success_formula" target="bbc-mirror">英媒：习近平放弃中国赖以成功的模式</a>
 </h2>
