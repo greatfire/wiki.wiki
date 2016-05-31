@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160531_fooc_afghanistan_opium_farmer" target="bbc-mirror">记者来鸿：光天化日 警察保卫种鸦片</a>
+</h2>
+<p>丰收季节，阿富汗罂粟田间，持枪警察热情欢迎BBC记者来参观。种鸦片难道不是非法？投入几十亿美元铲除，难道打了水漂？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160530_vid_chinese_dissidents_thailand" target="bbc-mirror">视频：中国异见人士逃亡泰国求庇护</a>
 </h2>
 <p>数以百计的中国异见人士逃亡泰国以寻求庇护，52岁的于艳华在经历两个月的跋涉后成功逃到泰国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">戒备朝鲜导弹 日防卫相下达摧毁措施命令</a>
 </h2>
 <p>日本防卫相中谷元以朝鲜有发射弹道导弹的征兆为由，发出了允许自卫队拦截导弹的“摧毁措施命令”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_korea_missile_alert" target="bbc-mirror">“日本政府指示自卫队警戒朝鲜导弹”</a>
-</h2>
-<p>日本政府以朝鲜有发射弹道导弹的征兆为由，发出了允许日本自卫队拦截导弹的“摧毁措施命令”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
