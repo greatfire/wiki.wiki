@@ -63,7 +63,7 @@
 </h2>
 <p>法国航空公司飞机驾驶员投票赞成就工资问题举行罢工，给法国交通服务又增添了麻烦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_us_dialogue" target="bbc-mirror">美国务卿克里将往中国出席战略经济对话</a>
 </h2>
