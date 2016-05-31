@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_dalai_germany_refugee" target="bbc-mirror">移民危机：达赖喇嘛称欧洲接纳太多难民</a>
+</h2>
+<p>德国《法兰克福汇报》以德文译文引述达赖喇嘛的话说，，“欧洲，例如德国，不能变成一个阿拉伯国家。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_miss_turkey_sentence" target="bbc-mirror">网上转嘲讽总统诗 前土耳其小姐获刑</a>
 </h2>
 <p>土耳其前全国选美冠军梅尔韦·比于克沙拉克因在社交网络发表侮辱总统埃尔多安言论被判14个月监禁，缓期执行。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>瑞士洛桑管理学院周一发布本年度的全球竞争力排名，香港扳回一成，重新成为全球最具竞争力的经济体。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_north_korea_missile_test_fail" target="bbc-mirror">朝鲜再射弹道导弹但试验“可能已经失败”</a>
 </h2>
 <p>韩国国防部的最新消息称，朝鲜于周二（5月22日）凌晨（格林尼治标准时间5月21日20：20）再次试射了一枚弹道导弹，但这次试射“可能已经失败”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_brazil_second_minister_quits" target="bbc-mirror">巴西第二名新政府部长辞职</a>
-</h2>
-<p>巴西新政府的第二名部长已宣布辞职。法比亚诺·西尔维拉（Fabiano Silveira）本来在新政府中负责打击贪腐，但他在一份电话录音文本曝光后辞职。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
