@@ -32,13 +32,13 @@
 </h2>
 <p>1989年天安门事件纪念日临近，几张暗指“六四”的酒类照片在网上流传，惊动中国当局。一名成都男子因这些图片被警方带走。他被控颠覆罪。                Jeff Widener/Associated Press                在网上广泛分享的酒瓶照片让人们想起1989年6月，天安门广场上，一名男子站在坦克前反抗的著名照片。                北京——近27年前发生在1989年6月4日的大屠杀，给中国留下的政治伤痕仍未愈合。伤痕未愈的程度表现在，最近一名男子因颠覆罪被拘留，他的支持者说，因为他在网上分享了酒瓶标签的照片，上面有当年士兵在北京天安门镇压抗议活...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31hidden/" target="nyt-mirror">自由港，“最大的无人参观的博物馆”</a>
 </h2>
 <p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/cc31oralhistory-xieqingqing/" target="nyt-mirror">文革口述史：一个高干子女的控诉</a>
 </h2>
