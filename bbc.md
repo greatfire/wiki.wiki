@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_turkey_taiwan_fraud_china" target="bbc-mirror">土耳其侦破“台海两岸”联手诈骗集团</a>
+</h2>
+<p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hongkong_pokemon_translation" target="bbc-mirror">皮卡丘？比卡超？卡通人物译名在香港惹争议</a>
 </h2>
 <p>日本游戏公司任天堂将于今年11月推出中文版的精灵宝可梦的游戏（港称宠物小精灵；台称神奇宝贝），不过任天堂的新译名令香港玩家不满。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/05/160530_coc_china_fake_uni_degree" target="bbc-mirror">大家谈中国：“野鸡大学”横行折射了什么</a>
 </h2>
 <p>市场总是和需求相呼相应的，当知识不再是至上追求，成为一纸文凭的“附属品”，提供“学历快餐”的“野鸡大学”自然就有了生存的土壤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡发生皮筏偷渡事件 英国海防安全堪忧</a>
-</h2>
-<p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
