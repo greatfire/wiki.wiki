@@ -44,7 +44,7 @@
 </h2>
 <p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160530/t30broadwell/" target="nyt-mirror">“情妇的耻辱”：她与CIA前局长的婚外情之后</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160531/c31finland/" target="nyt-mirror">俄罗斯的“五毛大军”侵扰芬兰</a>
+</h2>
+<p>芬兰正在成为俄罗斯与西方社会信息战的活跃战场。一批亲俄人士在网上制造虚假信息，对批评俄罗斯的人发起诽谤和骚扰。类似网络暴力引起欧盟和北约的警惕。                James Hill for The New York Times                芬兰记者杰西卡·阿罗遭受了骚扰，此前她就激进亲俄人士的恶意网络发言进行了报道。                赫尔辛基——为了揭示互联网“喷子”(troll)的隐秘世界，芬兰国家广播公司的一名记者请她的读者分享有关俄罗斯“喷子军队”的经历。那是一群聒噪且时常恶语伤人的网络煽动者。反响十分热烈，但并非这位名叫杰西卡·阿罗(Je...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160531/c31trumpchina/" target="nyt-mirror">从合作到反目，特朗普和香港财团的一次交锋</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160530/c30migrants/" target="nyt-mirror">三天三起船难，超700名移民葬身地中海</a>
 </h2>
 <p>自希腊进入欧洲的路线被封堵后，移民开始通过利比亚至意大利的海上航线进行偷渡。由于蛇头使用的船只往往不适宜航行，船难时有发生。死者中很多据信是无人看护的青少年。                Antonio Parrinello/Reuters                周日，意大利的南部港口，一名女子被扶着登上该国海军的一艘船。截至上周三，大约有4.1万名移民离开利比亚后在海上获救。                                    Antonio Parrinello/Reuters                    周日，在意大利南部，移民等候离开该国的一艘海军...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160530/c30fascism/" target="nyt-mirror">“特朗普现象”说明法西斯主义来到了美国？</a>
-</h2>
-<p>特朗普的移民政策让批评者联想到纳粹，他本人还毫无顾忌地引用墨索里尼的名言。美国是否正在滑向法西斯主义？这个问题激起了一场热烈的大辩论。                Petras Malukas/Agence France-Presse — Getty Images                立陶宛首都维尔纽斯的一幅壁画，巧妙地描绘了特朗普和俄罗斯总统弗拉基米尔·V·普京之间的关系。                                    Associated Press                    一些反对者把唐纳德·J·特朗普比作阿道夫·希特勒和贝尼托·墨索里尼...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
