@@ -21,13 +21,19 @@
 </h2>
 <p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
 </h2>
 <p>中国检察当局公布，立案侦查外交部前部长助理张昆生涉嫌受贿案，并限制人身自由。 案件侦查正在进行中。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160531_press_review_xi_jinping_success_formula" target="bbc-mirror">英媒：习近平放弃中国赖以成功的模式</a>
+</h2>
+<p>《金融时报》报道认为，习近平现在基本是放弃了过去30年中国崛起的成功模式，即邓小平1978年上台后开创的模式。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_turkey_taiwan_fraud_china" target="bbc-mirror">土耳其侦破“台海两岸”联手诈骗集团</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_tsai_tw_airforce" target="bbc-mirror">蔡英文上任后首次视察台湾空军基地</a>
 </h2>
 <p>台湾总统蔡英文上任后首次视察了空军佳山基地，而在此之前不久，中国大陆发布“朱日和”军事演习影片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_japan_g7summit" target="bbc-mirror">中国就G7首脑宣言向日本提出抗议</a>
-</h2>
-<p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
