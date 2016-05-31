@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinatiananmen/" target="nyt-mirror">男子因“铭记八酒六四”酒瓶照片被拘</a>
+</h2>
+<p>1989年天安门事件纪念日临近，几张暗指“六四”的酒类照片在网上流传，惊动中国当局。一名成都男子因这些图片被警方带走。他被控颠覆罪。                Jeff Widener/Associated Press                在网上广泛分享的酒瓶照片让人们想起1989年6月，天安门广场上，一名男子站在坦克前反抗的著名照片。                北京——近27年前发生在1989年6月4日的大屠杀，给中国留下的政治伤痕仍未愈合。伤痕未愈的程度表现在，最近一名男子因颠覆罪被拘留，他的支持者说，因为他在网上分享了酒瓶标签的照片，上面有当年士兵在北京天安门镇压抗议活...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31hidden/" target="nyt-mirror">自由港，“最大的无人参观的博物馆”</a>
 </h2>
 <p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/cc31oralhistory-xieqingqing/" target="nyt-mirror">文革口述史：一个高干子女的控诉</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27aristotle/" target="nyt-mirror">考古学家称发现亚里士多德陵墓</a>
 </h2>
 <p>一位在希腊进行了20年发掘工作的考古学家宣布，自己在亚里士多德出生地发现了他的陵墓，及古代文献中提到的祭坛等。但该学者也承认，没有直接证据证明陵墓主人的身份。                                        亚里士多德半身像                                                                                 雅典——一名考古学家本周四表示，他相信自己已经发现了亚里士多德的陵墓。这名考古学家在希腊北部主持了一项为期20年的发掘工作。在希腊塞萨洛尼基举行的一个纪念亚里士多德诞生2400周年的会...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">奥巴马历史性访问广岛，呼吁“道德觉醒”</a>
-</h2>
-<p>奥巴马周五开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的在任美国总统。《纽约时报》以实时博客形式，记录了奥巴马的访问过程。                Doug Mills/The New York Times                                                    Doug Mills/The New York Times                    奥巴马对岩国海军陆战队航空基地美军讲话。                                        Shuji Kajiyama/Associa...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
