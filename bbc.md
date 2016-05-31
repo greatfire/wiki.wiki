@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hongkong_pokemon_translation" target="bbc-mirror">皮卡丘？比卡超？卡通人物译名在香港惹争议</a>
+</h2>
+<p>日本游戏公司任天堂将于今年11月推出中文版的精灵宝可梦的游戏（港称宠物小精灵；台称神奇宝贝），不过任天堂的新译名令香港玩家不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_global_slavery_index" target="bbc-mirror">全球奴役指数：中国第二　香港因应度低</a>
 </h2>
 <p>根据全球奴役指数》，约有339万中国人的生存状态符合“现代奴隶”定义，人数居世界第二。香港政府在“因应现代奴隶”指标中，被排在与朝鲜同级的差评。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡发生皮筏偷渡事件 英国海防安全堪忧</a>
-</h2>
-<p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡皮筏偷渡事件 英国海防安全堪忧</a>
 </h2>
 <p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
 <p>
