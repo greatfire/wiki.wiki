@@ -32,13 +32,13 @@
 </h2>
 <p>美国中央情报局前局长彼得雷乌斯的婚外情一度成为全国性的性丑闻。如今，彼得雷乌斯成为白宫顾问，供职于哈佛；而同样优秀的布罗德韦尔则依然在挣扎中应对。                Malin Fezehai for The New York Times                葆拉·布罗德韦尔访问西点军校。她在竭力恢复自己的名誉：“一个人要为自己犯的错被惩罚多久？”                                    International Security Assistance Force                    2011年，布罗德韦尔和大卫·H·彼得...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinatiananmen/" target="nyt-mirror">男子因“铭记八酒六四”酒瓶照片被拘</a>
 </h2>
 <p>1989年天安门事件纪念日临近，几张暗指“六四”的酒类照片在网上流传，惊动中国当局。一名成都男子因这些图片被警方带走。他被控颠覆罪。                Jeff Widener/Associated Press                在网上广泛分享的酒瓶照片让人们想起1989年6月，天安门广场上，一名男子站在坦克前反抗的著名照片。                北京——近27年前发生在1989年6月4日的大屠杀，给中国留下的政治伤痕仍未愈合。伤痕未愈的程度表现在，最近一名男子因颠覆罪被拘留，他的支持者说，因为他在网上分享了酒瓶标签的照片，上面有当年士兵在北京天安门镇压抗议活...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31hidden/" target="nyt-mirror">自由港，“最大的无人参观的博物馆”</a>
 </h2>

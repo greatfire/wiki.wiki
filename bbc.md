@@ -57,7 +57,7 @@
 </h2>
 <p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_nato_russia_threats" target="bbc-mirror">北约促成员国加强防务对付俄罗斯挑战</a>
 </h2>
