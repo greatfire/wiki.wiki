@@ -17,6 +17,336 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IxEE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一周内逾千人丧命 地中海再成难民“坟墓”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际移民组织（IOM）周二（5月31日）表示，仍有大量难民逃往欧洲，过去一周内有至少1000难民在地中海溺水身亡。联合国难民署认为有880人死亡，但是也承认这一数字可能会更高。</p>
+<p>
+国际社会从幸存者口中才能获得相关信息。一些难民向非政府组织"拯救儿童"（Save the Children）的本内德托（Giovanna di Benedetto）讲述了他们的遭遇。周三晚间，他们从利比亚撒布拉塔（Sabratha）搭乘两艘破旧渔船启程，一艘没有发动机，只能由另一艘拖着航行。</p>
+<p>
+"周四早上，后面的那艘小渔船进水了。一些人掉进海里，试图游到前面的船上。有些人拽住缆绳。后来缆绳被割断，后面那艘船就沉下去了。"本内德托复述了他所听到的事情。</p>
+<p>
+沉船里有多少人，人们只能大致猜测。援助者认为
+<a href="http://dw.com/zh/%E5%9C%B0%E4%B8%AD%E6%B5%B7%E5%8F%91%E7%94%9F%E4%B8%89%E8%B5%B7%E8%88%B9%E9%9A%BE-%E4%BC%B0%E8%AE%A1700%E4%BD%99%E7%A7%BB%E6%B0%91%E4%B8%A7%E7%94%9F/a-19291600">大约有500人</a>。周五下午，又有一艘小船沉没，救援人员打捞起45具尸体，其中包括许多孩子。究竟有多少人葬身大海，无人知晓。</p>
+
+
+<div class="col3">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserL video" data-media-id="19208079">
+<div class="mediaItem" data-media-id="19208079">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160422_002_patrouillen_01v_sd"><input type="hidden" name="file_duration" value="126"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="北约地中海上拦截难民船"><input type="hidden" name="media_id" value="19208079"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,19201229_303,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:06</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>北约地中海上拦截难民船</h2>
+<p>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Iatj%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9+http%3A%2F%2Fdw.com%2Fp%2F1Iatj%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Weibo-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Renren-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Digg-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1Iatj</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>北约地中海上拦截难民船</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p><b>局势恶化</b></p>
+<p>
+"过去几天里情况急剧恶化。仅在上周就发生了至少四起沉船事件。我们所说的是这些船都是装满人的破船或者是橡皮艇。有些人是因为发动机故障而死在海上，"本内德托表示。</p>
+<p>
+沉船死者中绝大多数是非洲人，尤以来自索马里、厄立特里亚和西非的人居多。在利比亚，他们面对武装民兵的威胁，得不到任何保护。而武装民兵在该国实行恐怖统治的同时，又扮演者"蛇头"的角色。"医生无国界"的马佐尼（Paola Mazzoni）表示，许多抵达意大利的幸存者伤势严重。</p>
+<p>
+"他们往往根本不想上这些橡皮艇。但是，如果他们拒绝这样做的话，就会被杀，因为人命根本不值钱。"</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="地中海使命：海上札记" data-id="19218168" data-date="20160428" data-datetime="201604281420">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212568_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Leinen los" title=" 艰巨的使命">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2> 艰巨的使命</h2>
+<p>德国海军最大的军舰“法兰克福”号正在起锚。该舰参与欧盟“索非亚”行动在地中海打击非法偷渡，救援在海上遇险的难民。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212562_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Ortung von Flüchtlingsbooten " title="一览无余">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>一览无余</h2>
+<p>
+“法兰克福”号上的值班军人全天候在岗，随时关注执勤海域的情况。并非发现的每个目标都是一艘难民船。地中海上有很多货轮、邮轮在航行，还有其他参与“索非亚”行动的欧盟舰船。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19213685_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Leinen los" title="例行检查">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>例行检查</h2>
+<p>
+今天风浪太大，不会有难民船出海。舰上的卫生员利用这个机会给大家做例行体检。所有官兵都要定期体检。舰上还有一位牙医。在必要情况下，医院还可以实施手术。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212563_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Kommandant Andreas Schmekel " title="医生、面包师、牧师">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>医生、面包师、牧师</h2>
+<p>
+舰长Andreas Schmekel（右）是舰上200多官兵的指挥官。除了普通水兵和医务人员，还有厨师、面包师和随军牧师。大多数人在海上一待就是几个月。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19213687_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Leinen los" title="随时做好准备">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>随时做好准备</h2>
+<p>
+没有人知道，什么时候会有难民船遇险。因此船员们做好了随时应急的准备。在甲板上的这个集装箱里，难民会被检查身上是否携带武器，并得到初步的医疗救护。如果一下子有数百人上船，等所有人都检查完，可能要一天的时间。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212559_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Maschinengewehr " title="熟能生巧">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>熟能生巧</h2>
+<p>
+在没有险情的日子里，士兵们要进行日常训练，包括武器训练，尽管欧盟在地中海的使命不会使用武器。此外还有气象、消防和堵塞渗水漏洞的演练。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212534_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Kombüse" title="一丝不苟">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>一丝不苟</h2>
+<p>
+除了执勤和训练，大多数船员们还要轮流打扫卫生、帮厨。每天下午16点全船开始一小时的清洁工作，从导航仪表到楼梯扶手，都要擦拭干净。对大多数船员来说，紧张的一天下来，个人的业余时间所剩无几。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212531_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main " title="结伴而行">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>结伴而行</h2>
+<p>
+大海航行并非始终独来独往。德国“卡尔斯鲁厄”号驱逐舰、意大利“卡弗尔”号航空母舰和“法兰克福”号在演习组队航行。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212564_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Deck" title="水上给养仓库">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>水上给养仓库</h2>
+<p>
+“法兰克福”号是一艘补给舰，它为舰队中的其他小型军舰运载、提供燃油和水。舰上的医院可以医治伤病员。现在该舰专辟出一部份供接收难民。这些难民将被送到最近的港口或其它船只上。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212553_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Tankmanöver " title=" 海上加油">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2> 海上加油</h2>
+<p>“法兰克福”号在给西班牙“Numancia”号驱逐舰加油。这是一个颇有难度的行动，两艘舰艇以20公里的时速并排航行，加油期间必须始终保持固定的距离。加油过程可能持续一个多小时。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212561_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Motivationshilfe " title="想家的时候">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>地中海使命：海上札记</h4>
+<h2>想家的时候</h2>
+<p>如果想家了，可以到指挥台上看一看距离回家天数的“倒计时”。海上没有无线通讯网，无法手机通话。不过每过几周“法兰克福”号都会停靠在一个港口，补充给养，让船员们休息放松。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>而在利比亚沿海地区，似乎还有成千上万人还在等待跨越地中海。根据国际移民组织的消息，目前利比亚有70万到100万移民。意大利政府因此加强向欧盟施压，要求布鲁塞尔与非洲国家进行谈判，按照
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%80%E8%87%B4%E9%80%9A%E8%BF%87%E9%9A%BE%E6%B0%91%E5%8D%8F%E8%AE%AE/a-19128078">"欧盟-土耳其难民协议"</a>的模式，达成一份协议。但意大利内政部长阿尔法诺（Angelino Alfano）同时表示，关键是稳定利比亚的国内局势：</p>
+<p>
+"如果我们能够与一个局势稳定的利比亚达成协议，局势才能真正得到改善。"</p>
+<p>
+尽管由军方、海岸警卫队和私人救援组织组成的救援力量几乎日以继夜地投入工作，意大利政府依然不愿意实施"紧急状态"。总理伦奇（Matteo Renzi）表示，目前抵达的难民数量与去年相当。意大利难民收容系统并没有濒临崩溃。按照他的说法，恰恰相反，意大利是"欧洲乃至世界的一个榜样"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ixxq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲准总统大赞习近平  不料弄错头衔出糗</a>
 </h2>
 <p>
@@ -1193,59 +1523,6 @@ rechts
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IwxP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：右翼人士的种族主义言论</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）难民、外国人、伊斯兰...目前，借助这写话题可以在德国轻而易举地制造出由害怕、成见和偏见构成的"民情"。德国选项党每天都在这么做，但德国社会迄今未找到应对之方。</p>
-<p>
-现在，右翼民粹主义者们又出击了。此次，球星热罗姆·博阿滕（Jérôme Boateng）成为靶子。德国选项党副主席高兰（Alexander Gauland）对《法兰克福星期日报》说，大家虽赞赏作为德国国家队队员的博滕，但这并不意味着，人们不视他为"外人"。高兰尤其尖刻地表示，他们不会愿意选择博阿滕作自己的邻居。</p>
-<p>
-尽管选项党主席彼得里（Petry）按照百试不爽的模式很快向博阿滕致了歉，高兰也解释说，他只是"描述了某些人的态度"。但是，透过他的言论，人们还是能触及到德国选项党的深层心理。</p>
-<p>
-<b>何以博阿滕？</b></p>
-<p>
-若按照普通的政治尺度，博阿滕实在最不合适作为仇外言论的靶子：他在柏林出生长大，父亲是加纳人，母亲是德国人。他事业有成，奋发努力，终得进入德国人心目中的圣殿-德国国家足球队。一言以蔽之：博阿滕是融入事业能够成功的最佳范例。</p>
-<p>
-而从选项党的视角出发，恰是这一点成了最合适的攻击目标，以便播撒怀疑的种子，煽发成见。借助这一目标，正可以贬低一个成功融入的榜样。选项党所想的是，尽可能让这个成功的榜样从高处坠入低点。不仅如此，同时也要攻击球队。原因很简单：球场不仅仅是体育竞争和球迷们宣泄感情的场所，而且，也是来自不同文化和生活圈的人们再自然不过地聚集一起的地方。此外，有不同肤色球员，球队不仅不会削弱，相反，还会增强。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19292875/18386276" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18386276_404,00.jpg" alt="Schliess Gero Kommentarbild App" title="本文作者"></a>
-<p>本文作者</p>
-</div>
-<p>这一理所当然的融入实践成了仇外情绪鼓吹者们的眼中钉、肉中刺。因为，这样的融入实践驳斥了他们的害怕宣传。而过去数月，许多体育协会向难民提供各种令人惊叹的帮助，这也可能使它们在右翼民粹主义人士那里很不讨好。</p>
-<p>
-<b>攻击教会</b></p>
-<p>
-依循攻击博阿滕的相同模式，德国选项党也攻击了教会及其福利组织。选项党的指控听上去令人匪夷所思，但国际救援组织迄今就一再受到过类似的攻击：根据相关指控，这些组织在人道救援的外衣下经营以难民为背景的巨额非法生意。右翼民粹主义者们指控说，爱心会和施乐会在收容难民项目上是行业巨头，因此，仅出于商业考虑，就会希望有更多求助者前往德国。</p>
-<p>
-这里，选项党是要完全推倒教会这一道德权威。而有关融入事业的争议比过去任何时候都更需要道德权威。</p>
-<p>
-<b>阴谋论</b></p>
-<p>
-选项党的伎俩可谓昭然若揭，但如果仅以"无耻"、"扯淡"这样的措辞做出回应，实在也太过愚笨，因为，它近似拒绝讨论。天主教会在莱比锡天主教大会期间试图回避与选项党展开讨论，正是继续了这一不幸的路线，-大会未邀请选项党官员与会。</p>
-<p>
-这是一种愚蠢的做法，并伤及自身。后来还是有了讨论，但已是处在一种颇糟糕的氛围中，因为，选项党及其支持者们大可以感到自己有关阴谋论和受迫害的说法得到了证实。</p>
-<p>
-"排除"不是应对右翼民粹主义者的有效战略。足球界官员们表示愤怒自然有理，但不能止步于此。因为，在博阿滕和教会福利组织受攻击这两件事情上，选项党是有意利用了某些人的保守心理和害怕情绪，或许这些保守心理和害怕情绪是有些过分以及政治不正确。但是，它们是现实的存在，而且，在民众中的传播范围要大于迄今的设想。</p>
-<p>
-<b>以对话作为应对手段</b></p>
-<p>
-在民主制下，能够阻止害怕和愤怒的病毒进入社会中间，只有一种手段，那就是摆事实、讲道理，即：讨论。</p>
-<p>
-看来，在这一点上，与其它社会组织相对照，政党似乎已有所进展。前联邦司法部长罗伊特豪伊瑟-施纳伦贝格（Leutheusser-Schnarrenberger）作了表率。她在《南德意志报》上对选项党的纲领作了一次事实清理，使该党露出了远远落后于时代的真面貌。</p>
-<p>
-这是唯一的一条道路：让我们投入与右翼思想的争论中去！否则，德国选项党及其同伙还会长期从害怕、保守和偏见形成的恶劣社会风气中浑水摸鱼。</p>
-<p>
-<em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
