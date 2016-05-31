@@ -27,7 +27,7 @@
 </h2>
 <p>法国航空公司飞机驾驶员投票赞成就工资问题举行罢工，给法国交通服务又增添了麻烦。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_us_dialogue" target="bbc-mirror">美国务卿克里将往中国出席战略经济对话</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾总统蔡英文上任后首次视察了空军佳山基地，而在此之前不久，中国大陆发布“朱日和”军事演习影片。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_japan_g7summit" target="bbc-mirror">中国就G7首脑宣言向日本提出抗议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>市场总是和需求相呼相应的，当知识不再是至上追求，成为一纸文凭的“附属品”，提供“学历快餐”的“野鸡大学”自然就有了生存的土壤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡发生皮筏偷渡事件 英国海防安全堪忧</a>
 </h2>
