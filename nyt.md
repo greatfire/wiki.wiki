@@ -32,7 +32,7 @@
 </h2>
 <p>中国专家沈大伟在采访中分析了列宁主义政权的弱点，指出中国正处于关键的拐点，要么实现政治自由化，要么陷入停滞走向消亡；但在习近平治下改革无望。                Kim Kyung-Hoon/Reuters                5月16日，在北京天安门广场站岗的武警。                                    David Shambaugh                    沈大伟                                                            《中国的未来》               ...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31wit-china-signs/" target="nyt-mirror">中国餐馆里那些“神翻译”</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>美国中央情报局前局长彼得雷乌斯的婚外情一度成为全国性的性丑闻。如今，彼得雷乌斯成为白宫顾问，供职于哈佛；而同样优秀的布罗德韦尔则依然在挣扎中应对。                Malin Fezehai for The New York Times                葆拉·布罗德韦尔访问西点军校。她在竭力恢复自己的名誉：“一个人要为自己犯的错被惩罚多久？”                                    International Security Assistance Force                    2011年，布罗德韦尔和大卫·H·彼得...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinatiananmen/" target="nyt-mirror">男子因“铭记八酒六四”酒瓶照片被拘</a>
 </h2>
