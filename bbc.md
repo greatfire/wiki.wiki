@@ -21,7 +21,7 @@
 </h2>
 <p>近20万人在一封网络抗议信上签名，要求爬进动物园猩猩封闭区的男孩的父母承担责任，指责他们没有照看好孩子。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_france_strikes" target="bbc-mirror">法航飞机驾驶员投票赞成举行罢工</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
 </h2>
