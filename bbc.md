@@ -21,7 +21,7 @@
 </h2>
 <p>数以百计的中国异见人士逃亡泰国以寻求庇护，52岁的于艳华在经历两个月的跋涉后成功逃到泰国。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_official_visit_china" target="bbc-mirror">第四次核爆后 朝鲜政治局高官首次访华</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>韩国国防部的最新消息称，朝鲜于周二（5月22日）凌晨（格林尼治标准时间5月21日20：20）再次试射了一枚弹道导弹，但这次试射“可能已经失败”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_brazil_second_minister_quits" target="bbc-mirror">巴西第二名新政府部长辞职</a>
 </h2>
