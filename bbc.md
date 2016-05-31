@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜最高级别官员、前外交部长李洙庸周二（5月31日）前往中国进行访问。这是朝鲜今年1月进行第四次核试验后，朝鲜高官第一次访问中国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_rebar_wang_death" target="bbc-mirror">台湾经济通缉要犯王又曾在美国车祸身亡</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>巴西新政府的第二名部长已宣布辞职。法比亚诺·西尔维拉（Fabiano Silveira）本来在新政府中负责打击贪腐，但他在一份电话录音文本曝光后辞职。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_gorilla_killing_protest" target="bbc-mirror">美国动物园为救男孩射杀猩猩引强烈抗议</a>
 </h2>
