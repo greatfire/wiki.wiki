@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxpA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国需要一部外来移民法</a>
 </h2>
@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxlQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016柏林国际航展自有特点</a>
 </h2>
