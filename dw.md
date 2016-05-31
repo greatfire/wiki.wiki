@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IxlQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016柏林国际航展自有特点</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）柏林航展是德国航空航天业的最重要专业博览会。在国际上，柏林航展也被视为仅次于巴黎-布尔歇（Le Bourget）航展和英国范堡罗（Farnborough）航展的最大、最重要航空航天博览会。</p>
+<p>
+<b>高新技术</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19295976/19295568" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19295568_404,00.jpg" alt="Deutschland ILA 2016 Eurofighter Besen " title="清洁人员做最后清扫工作（2016.5.30）"></a>
+<p>清洁人员做最后清扫工作（2016.5.30）</p>
+</div>
+<p>上届柏林航展吸引的观众人数达23万。尽管如此，组织方认为，现在是到了给航展以新方向的时候了。本届航展展期由原来的6天缩短为4天。参展者希望这样，以减少费用。但正如德国航空、航天工业联合会总干事图姆（Volker Thum）所说的那样，柏林航展在内容上也有更新。根据他的说法，柏林航展要力图展现出与巴黎布尔歇和英国范堡罗的不同点，即，显示出德国在全球市场上所拥有的强势，那就是：创新能力和高技术产品。他指出，航展上也将突出介绍德国的另一个特点，即：高等院校、德国航空航天中心与制造业和中小企业之间的密切联系。他认为，这是德国能够在世界市场上站住脚的一大优势。</p>
+<p>
+来自37个国家的共1017家展商在本届柏林航展上亮相。尤其令人瞩目的是，新锐创业公司首次参展，其中50家获得机会于6月2日展示新观念、争取业界的青睐。展会期间，将举办众多大会、学术研讨、工作坊，就工业4.0或3D打印等议题和发展趋势展开讨论。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19295976/19293446" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19293446_404,00.jpg" alt="Deutschland Drohne vom Typ Heron auf der Internationalen Luft- und Raumfahrtausstellung in Schönefeld Brandenburg" title="无人机“Heron ”"></a>
+<p>无人机“Heron ”</p>
+</div> <p>
+空中客车公司旗下的Apworks不久前推出3D打印的电动摩托车，展示出该技术已发展到了何种程度。空客计划在柏林航展上展示一架依据3D制造原则建构的原型飞机。取名为"Thor"的该原型机长度4米，由大约50个3D打印的零部件组成。只有引擎和驾驶装置还是常规技术产品。</p>
+<p>
+航空发动机制造商MTU也在本届展会上展出创新产品-一种特别省油的引擎。根据MTU新闻发言人的介绍，该引擎特别注重生态，燃油节约幅度达15%，这意味着可以减少15%的二氧化碳排放。此外，该发动机噪音减少近一倍。这位发言人称，这是一种全新的引擎构造，是技术上的一次量子飞跃，不仅如此，MTU还在继续研究，进一步加以改善。</p>
+<p>
+今年迎来公司问世100周年的美国波音首次参加柏林航展。构成该公司的展示焦点的是波音在德国和欧洲的供应商提供的创新技术。其中包括新型波音777X省油的翼尖模型。德国林登贝格利勃海尔空间公司（Liebherr-Aerospace Lindenberg）研发了该翼尖的组成部分。</p>
+<p>
+柏林航展飞行项目负责人科奈利乌斯（Wolfram Cornelius）告诉说，展会期间，会有众多飞行器翱翔蓝天，一展风姿，其中，空客A350每天都将升空，此外，安东诺夫公司将展出新型运输机A178；还有，Let410改进型。在军用领域，德国空军的欧洲战机，来自波兰空军的米格29也将作飞行表演。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19295976/19293463" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19293463_404,00.jpg" alt="Deutschland Presserundgang auf der Internationalen Luft- und Raumfahrtausstellung in Schönefeld Brandenburg" title="展厅一角"></a>
+<p>展厅一角</p>
+</div> <p>
+<b>联邦国防军</b></p>
+<p>
+虽然，过去数年里航空工业在军事领域生意日渐萧条，联邦国防军仍是本届柏林航展上的最大展方。不过，在戒备森严的展厅内，展出的不仅是欧洲战机和虎式直升机，人们还将看到联邦国防军的一个宣传中心，该中心有意识地利用航展机会，向有兴趣的年轻人们介绍参军的好处--大有前途。德国空军新闻部军官坎普（Stefan Kamp）这样说道："德国国防军在这里展示自己是一个有吸引力的雇主，因为，恰恰在航空器领域，我们可以为技术职业提供令人难以置信的各种可能性；因为，我们能够向青年们提供有吸引力的就业岗位。这是国防军为什么会作为柏林航展上最大展方的一个非常重要的因素。"</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ixhj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国竞争力大不如前？</a>
 </h2>
 <p>
@@ -1292,51 +1343,6 @@ rechts
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iwga?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案继续发酵：嫌犯被指“官二代”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"一名中国女生被杀，一个城市被震动了"，德新社在报道李洋洁命案时这样说。目前嫌犯已经锁定：一对20岁的情侣，他们目前处于待审拘留中。与此同时，调查人员所面临的压力越来越大，当地一名检察官备受批评，各种怀疑推测甚嚣尘上。</p>
-<p>
-<b>受害者家人要求检方道歉</b></p>
-<p>
-在发现受害者尸体10天后：5月23日，20岁的德国男子Sebastian F.前往警局，表示李洋洁身上的DNA可能来自自己，并称李洋洁在失踪前曾与他以及他的女友Xenia I.发生性关系。</p>
-<p>
-据德新社报道，负责此案的萨安州检察官比特曼（Folker Bittmann）对男子的说辞表示怀疑，但仍然在新闻发布会公布了Sebastian F.的说辞。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19291832/19257194" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19257194_404,00.jpg" alt="Deutschland Frauenleiche in Dessau gefunden Folker Bittmann Oberstaatsanwalt Dessau" title="萨安州检察官比特曼"></a>
-<p>萨安州检察官比特曼</p>
-</div> <p>
-这引起了李洋洁家人的强烈不满，发出投诉信。信中表示，比特曼反复重复嫌疑人为脱罪而编造的谎言，对受害者的名誉和尊严造成严重伤害，要求这位检察官对此道歉。</p>
-<p>
-<b>"案件调查是否曾受到操纵？"</b></p>
-<p>
-此外，比特曼在新闻发布会上没有点明的另一个重要细节是：Sebastian F.的母亲与继父均在当地警局任职，其中其继父是德绍某警察分局的局长。一时间，网上也出现有关嫌犯家庭包庇、施加影响的猜测与传言。</p>
-<p>
-《中国日报》在援引"新民网"对此事报道时称，"嫌犯竟是官二代"。而在中国社交媒体上，有网民直接评论道：不要再说外国没有"我爸是李刚"。</p>
-<p>
-据德新社报道有传言称，Sebastian F.的父母在命案发生后，帮助其子从他之前的公寓--也就是可能的作案地点--搬走。</p>
-<p>
-德国《图片报》在报道此事时问道："案件调查是否曾受到操纵？"</p>
-<p>
-<b>"我没有进入那个公寓"</b></p>
-<p>
-周五（5月25日），萨安州最高检察长康哈德（Jürgen Konrad）表示，将在周一（5月30日）作出决定，是否改由哈勒而非德绍的检方负责该案。目前，此命案的调查方面已经从德绍警方改为哈勒警方。</p>
-<p>
-与此同时，嫌犯Sebastian F.的父母对于指责其掩盖儿子罪行的说法予以反驳。嫌犯的母亲周六对《中德意志报》称，没有接触过案件的文档、物证和现场线索。嫌犯的继父则声称，并没有进入Sebastian F.之前的公寓，只是用挂车将家具搬到了嫌犯新的住所。</p>
-<p>
-在这个周日，德国华人群里传有消息，晚间八点将在杜塞某饭店为李洋洁点蜡烛、举行悼念活动，同时商议组织"为遇难同胞争取公正"的游行。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
