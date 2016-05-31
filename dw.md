@@ -17,6 +17,106 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ixxq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲准总统大赞习近平  不料弄错头衔出糗</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国外交部网站公布的消息，中国国家主席习近平周一（5月30日）致电杜特尔特（Rodrigo Duterte），祝贺其当选菲律宾共和国总统。杜特尔特次日在一场新闻发布会上就此回应："收到一位伟大主席，呃，总理的贺电，我深感荣幸。"</p>
+<p>
+法新社就此指出，长年担任达沃市（Davao）市长的杜特尔特一直被批评缺乏外交经验，他似乎对习近平的职位也不是很清楚。</p>
+<p>
+向新当选的国家元首发送贺电是普遍的外交礼仪。习近平在贺电中还表示："一个友好、稳定、健康发展的中菲关系符合两国和两国人民的根本利益。保持并深化中菲睦邻友好和互利合作是两国领导人的共同责任。希望双方共同努力，推动中菲关系重回健康发展轨道。"</p>
+<p>
+在总统阿基诺（Benigno Aquino）执政六年期间，中菲关系恶化。2013年，菲律宾针对与中国在南中国海的主权纠纷问题向国际仲裁法院递交的诉讼，要求法庭根据《联合国海洋法公约》作出仲裁。中国已经表态拒绝接受仲裁，也不会参与。但是无论中方出席与否，海牙都将在接下来几个星期内对南海争议作出裁决。</p>
+<p>
+5月9日在总统选举中胜出的杜特尔特将于6月30日就职，菲律宾如何应对仲裁结果的任务应该会落在他的肩上。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19296746/19247353" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19247353_401,00.jpg" alt="Philippinen Wahlen Unterstützer von Rodrigo Digong Duterte Ausschnitt" title="杜特尔特将于6月30日就职"></a>
+<p>杜特尔特将于6月30日就职</p>
+</div> <p>
+与阿基诺不同，杜特尔特表示他将在南海问题上推动与中国的双边会谈。但是他在竞选中也表现出强硬民族主义者的一面，他曾说，自己会骑一艘摩托艇到有争议的岛屿，把菲律宾的国旗插在那里。 </p>
+<p>
+杜特尔特在周二的新闻发布会上还说，他将不会完全依赖美国。菲律宾曾是美国的殖民地，美国目前仍是该国的最重要军事盟友。"我们将制定自己的路线。它将不会由美国决定，这条路线只会代表菲律宾人的利益，不会取悦任何人。"</p>
+<p>
+另据中国媒体援引菲律宾媒体报道称，杜特尔特在5月28日晚的一场记者会上指出："我的第一个大项目是为菲律宾修建一条铁路"，可能需要中国的帮助来完成相关项目。不过他同时强调，不会因此搁置南海问题。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Ixxp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国警告欧锦赛可能成为恐袭目标</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报报道，美国周二对本国公民发出警告，在2016欧洲足球锦标赛及其相关活动举行期间，法国全境乃至欧洲都可能成为"潜在的恐怖袭击目标"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%8C%81%E7%BB%AD%E7%BD%A2%E5%B7%A5-%E6%AC%A7%E9%94%A6%E8%B5%9B%E8%83%BD%E5%90%A6%E5%A6%82%E6%9C%9F%E6%88%90%E7%96%91%E9%97%AE/a-19295228" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国持续罢工 欧锦赛能否如期成疑问</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>如果罢工不停，巴黎没有地铁，机场没有航班，那么6月10日即将开始的欧洲足球锦标赛还能如期举行吗？直至目前，法国罢工的力度不见减缓，周二更是运输业也参与进来。 (31.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%BB%B6%E9%95%BF%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-%E6%81%90%E8%A2%AD%E5%8F%AF%E8%83%BD%E5%AF%B9%E5%87%86%E6%AC%A7%E9%94%A6%E8%B5%9B/a-19268478" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国延长紧急状态 恐袭可能对准欧锦赛 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年6月欧洲杯足球赛（也称欧锦赛）将在法国首都巴黎拉开帷幕，7月环法自行车赛也将在勒蒙圣米舍开始第一站。因担心发生恐袭，法国国民议会周四再度延长了4个月之前开始的紧急状态。 (19.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%AE%E4%BC%9A%E9%80%9A%E8%BF%87%E5%8F%8D%E6%81%90%E6%B3%95-%E5%8A%A0%E5%A4%A7%E6%89%A7%E6%B3%95%E6%9D%83%E5%8A%9B/a-19284716" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国议会通过反恐法 加大执法权力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>法国议会周四通过反恐法。为打击恐怖主义，未来法国安全机构将被赋予更大的执法权力。批评者认为，相关法规的收紧将阻碍法治国家的发展。 (26.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>欧锦赛将于6月10日在法国巴黎拉开帷幕，整个赛事持续一个月时间，届时将有全欧洲最优秀的足球队伍在这里角逐冠军头衔，精彩赛事也将吸引数以万计的球迷。</p>
+<p>
+美国国务院的相关通知指出："欧锦赛的比赛场馆、球迷区域，在法国乃至整个欧洲境内放映比赛直播的独立娱乐场所，都可能成为恐怖分子的潜在袭击目标。"</p>
+<p>
+这一警告信息是对其现有的对美国公民赴欧洲旅游安全警示的更新，之前美国政府也一直提醒公民对欧洲公共交通工具和人员聚集的公共场所发生极端分子袭击的威胁予以警惕。</p>
+<p>
+"我们提醒美国公民注意整个欧洲境内存在的恐怖主义袭击风险，其中的潜在目标包括大型赛事活动、旅游景点、餐馆、商业中心和公共交通工具"，该通知还写道，"今年夏季，大量游客涌入欧洲可能会为恐怖分子提供更大的潜在袭击目标，他们可能会策划针对公共场所的袭击，尤其是在大型赛事举办地区。"</p>
+<p>
+美国政府的相关通知并未明确警告公民不要去欧洲旅游，但是也提出了一些安全提示，包括"在公共场所逗留期间或者使用公共交通工具时保持警惕"，以及"避免大量人员聚集的场所"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19296745/19232900" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19232900_401,00.jpg" alt="Frankreich Stadium de Toulouse in Toulouse" title="图卢兹球场将是欧锦赛比赛场地之一"></a>
+<p>图卢兹球场将是欧锦赛比赛场地之一</p>
+</div>
+<p>法国政府已经排除了取消这一备受瞩目的足球赛事的可能性。据估计，欧锦赛的举办有望吸引200万名球迷前往法国各个比赛举办地。为了加强欧锦赛期间的安全防护，法国已经延长了去年11月巴黎恐怖袭击之后开始执行的紧急状态法期限，除了足球欧锦赛之外，直到环法自行车赛（Tour de France，7月2日到24日）结束，法国都将一直处在紧急状态。</p>
+<p>
+上个月，法国对内安全局局长卡尔瓦（Patrick Calvar）对议员们表示，法国"很显然"已经成为"伊斯兰国"组织的目标。他警告，恐怖分子可能会采取"新的袭击形式"，即在人群聚集区域放置炸弹。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ixex?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国宪法法院：嘻哈乐“采样”并不违法</a>
 </h2>
 <p>
@@ -1146,167 +1246,6 @@ rechts
 这是唯一的一条道路：让我们投入与右翼思想的争论中去！否则，德国选项党及其同伙还会长期从害怕、保守和偏见形成的恶劣社会风气中浑水摸鱼。</p>
 <p>
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IwxJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府补贴反致奶农破产？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"如果您想要找为命运而哭泣的人，那您就找错地方了"，米夏尔·格雷斯哈克（Michael Greshake）斩钉截铁地说。他是北威州费尔贝特（Velbert）的一名奶农，持续走低的牛奶价格的确给他造成了很大的困扰。</p>
-<p>
-2015年9月，鉴于农产品价格走低，欧盟就已经向农民许诺提供5亿欧元的流动资金救助款项。2016年，这其中有大约7千万欧元支付给了德国的奶农。现在，德国农民协会（Deutsche Bauernverband）要求联邦政府拨付更多的资助。周一，联邦农业部长施密特（Christian Schmidt）要和牛奶业代表会谈。其主要议题就是在产业增值链条里"公平分摊市场风险"。</p>
-<p>
-<b>全球牛奶市场</b></p>
-<p>
-"真是胡扯！"，奶农格雷斯哈克嘲讽道。他和牛奶收购商--荷兰Campina公司之间的供货合同规定，不管他出产多少牛奶，对方都会全部收购。产量过剩的风险暂时还是由乳制品加工业来承担。但是如果合同供奶商突然增加产量，那么在乳制品需求量没有相应提高的情况下，收购价格总有一天会下跌，这是符合逻辑的。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19292869/19284266" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19284266_401,00.jpg" alt="Deutschland Milchbauer Michael Greshake" title="奶农格雷斯哈克在自己的牛舍里"></a>
-<p>奶农格雷斯哈克在自己的牛舍里</p>
-</div> <p>
-北威州农业商会（LWK）新闻发言人吕普（Bernhard Rüb）也认为，不能把牛奶业的困境归咎于大型销售公司和乳制品公司。这从逻辑上是讲不通的，因为德国的乳制品加工企业大多数自己也是产奶商。吕普指出，抬高牛奶价格，只能导致产量进一步增加："其它国家的奶农就等着价格上涨呢。"他认为，想要寻找一个全德国适用的解决方案，去达到遏制全球牛奶产量过剩的问题，根本就是个政治幻想。</p>
-<p>
-<b>资助造成的问题</b></p>
-<p>
-德国奶农也对世界市场寄予希望，而德国政府的政策也助长了这一趋势。投资补贴项目促使很多奶农建起了大型奶牛舍，而为了支付常常高达数十上百万欧元的贷款，他们动用了全部的产能，结果发现尽管如此其它地区的牛奶生产成本还是比自己要低。</p>
-<p>
-正是出于这些原因，奶农格拉斯哈克对国家补贴政策不以为然："补贴只会扭曲市场。"这位52岁的奶农认为，这其中包括欧盟为了替代2015年取消的牛奶产量
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%8F%96%E6%B6%88%E7%89%9B%E5%A5%B6%E9%85%8D%E9%A2%9D%E5%88%B6-%E5%87%A0%E5%AE%B6%E6%AC%A2%E5%96%9C%E5%87%A0%E5%AE%B6%E6%84%81/a-18351632">配额制</a>以及为了促进投资而支付的农业耕地补贴。"要不是这些补贴，很多同行今天也不会濒临破产。"</p>
-<p>
-<b>放弃还是继续撑下去？</b></p>
-<p>
-北威州农业商会的吕普也不认为所谓的"牛奶峰会"能真正阻止奶农数量的继续减少。"目前跌入低谷的牛奶价格可能会加快这一趋势，但是这些年来一直都是如此--不管有没有政界出面。2000年以来至今，德国奶农数量几乎减少了一半，降到7万3千多家。2015年，关闭的奶牛农场数量为1700家，相对较少。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19292869/19252131" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19252131_404,00.jpg" alt="Milch-Automat , Milchtankstelle" title="牛奶的价格一低再低，很多奶农已经不堪重负"></a>
-<p>牛奶的价格一低再低，很多奶农已经不堪重负</p>
-</div>
-<p>吕普不同意被淘汰的都是小农场的说法："德国东部的一些过去的合作社农场中，有些甚至有上千头奶牛，但是它们相比之下却很快就走到了破产，因为它们无法盈利，也因为它们的所有权属于投资者而不是家族。"此外，奶农成功与否，其经营方式是否合理在其中起到的作用要比单纯的规模因素大得多。</p>
-<p>
-<b>奶牛也不容易</b></p>
-<p>
-格雷斯哈克有足足60头奶牛，这在德国算是中等规模的农场。他每周的工作时间估计在60到70个小时，而且从来不休假。因为每天都要给这些奶牛挤两次奶，他唯一的雇员做的还是半职工作。有时候，他的已经成年的孩子会帮帮忙。但即使这样起早贪黑地超负荷工作，他的收入也仍然在德国平均水平线之下。</p>
-<p>
-尽管如此，格雷斯哈克从来没有考虑过放弃。相比之下，他宁愿缩小运营规模：比如少部分产奶量不给力的奶牛他就给送到屠宰场去。因为奶牛每年必须要产一次小牛，才能保证乳汁的分泌，所以现在他在给母牛配种的时候会选择产肉量更大的品种。"在目前的价格水平，挤奶的兴趣自然会减低"，他坦言。他宁愿利用节省下来的这些时间去自己干一些维修农场的活儿，因为这些工程如果请人来做的话又是一笔大开销。</p>
-<p>
-正因为如此，格雷斯哈克反对补贴：他认为这样的政策只能是将一些经营不善、无力盈利的农场勉强维持下去，而像他这样愿意安于较低的价格，即使利润较少也能维持生计的奶农则会因此而更加处境艰难。所以他担心，所谓的牛奶峰会最终的结果只能是使得"牛奶鸿沟"越来越深。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IwsG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文政府如何“玩转”南海政策？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）南海主权争端近期将进入白热化，2013年菲律宾向海牙常设仲裁法院提交的南海仲裁案结果即将出炉。菲律宾提出的15项仲裁请求中，最核心的主张是中国在南海地区声称的"九段线"领土主权无效。值得注意的是，菲律宾去年将台湾实际控制的太平岛列入仲裁标的，意外使台湾卷入这场中菲南海主权纠纷。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%96%E5%AA%92%E5%8F%97%E9%82%80%E7%99%BB%E5%B2%9B-%E5%8F%B0%E6%B9%BE%E5%AE%A3%E7%A4%BA%E5%A4%AA%E5%B9%B3%E5%B2%9B%E5%B9%B6%E9%9D%9E%E5%B2%A9%E7%A4%81/a-19135545" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外媒受邀登岛 台湾宣示太平岛并非“岩礁”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾邀请10家外媒前往太平岛参观。分析认为，台湾希望借助公共外交，来加强宣示主权。 (23.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E7%99%BB%E5%A4%AA%E5%B9%B3%E5%B2%9B-%E5%BC%BA%E8%B0%83%E5%92%8C%E5%B9%B3%E5%8F%91%E5%B1%95/a-19008688" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九登太平岛 强调和平发展</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统马英九周四登上具有主权争议的太平岛，为其即将结束的任期添上了浓墨重彩的一笔。美国和菲律宾都对其盟友的这一做法表示反对和忧虑。 (28.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E8%8B%B1%E4%B9%9D%E8%B5%B4%E5%A4%AA%E5%B9%B3%E5%B2%9B%E7%90%86%E6%89%80%E5%BD%93%E7%84%B6/a-19007579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马英九赴太平岛理所当然?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马英九总统将于1月28日前往太平岛巡视，此举引起周遭国家和美国的反对。台湾学者认为，国家领导人视察国家的固有疆域，理所当然。 (27.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%AA%E5%B9%B3%E5%B2%9B%E6%98%AF-%E5%B2%9B%E5%B1%BF%E8%BF%98%E6%98%AF-%E5%B2%A9%E7%A4%81/a-18823579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">太平岛是 “岛屿”？还是 “岩礁”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有关太平岛是“岛屿”还是“岩礁”的问题，台湾外交部重申，太平岛是“岛屿”，毋庸置疑，而且主权属于中华民国。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%A6%E8%BE%9F%E8%B9%8A%E5%BE%84%E5%A3%B0%E7%B4%A2%E4%B8%BB%E6%9D%83-%E5%8F%B0%E6%B9%BE%E6%89%93%E9%80%A0%E4%BD%8E%E7%A2%B3%E8%87%AA%E7%84%B6%E5%B2%9B/a-18593312" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">另辟蹊径声索主权 台湾打造低碳自然岛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国在南中国海兴建人工岛，东南亚邻国紧张担忧，而台湾则在太平岛上节能减碳、为提供人道主义援助设立医院，由此寻求国际认可，缓解紧张气氛。 (18.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>追溯历史，中国的"九段线"承继于中华民国政府1947年所提出的"十一段线"主张。中国更呼吁台湾共同守护"历史遗产"。在中国与其它声索国的南海纠纷中，台湾不仅处于微妙地位，也经常是"躺枪"的角色。台湾前总统马英九在任内为维护南海主权动作频繁，年初亲登太平岛宣誓主权，三月台湾当局发表《中华民国南海政策说帖》，从历史、地理、国际法等角度，再次重申"南海诸岛及其周遭海域属中华民国固有领土及海域"。如今经历政府换届，台湾新政府将如何继续"玩转"南海议题成为各界关注焦点。</p>
-<p>
-<b>新南向政策</b></p>
-<p>
-台湾新总统蔡英文在5月20日就职演说时强调"有责任捍卫中华民国的主权和领土"，对于东海及南海问题主张"搁置争议，共同开发"，这一主张延续了马政府时代的立场。与前政府不同的是，蔡英文计划将外交重心聚焦于"新南向政策"，范围涵盖东盟及印度，有意在多个领域与区域成员交流合作。</p>
-<p>
-民进党智库"新台湾国策智库"副执行长林廷辉表示，由蔡英文的就职演说判断，台湾新政府在南海主权的声称方面不会有任何变动。"她会主张南海岛屿主权归我，依循1982年的《国际海洋法公约》来宣称自己的海洋权利。"但他也指出，蔡英文未来在处理南海问题时，将侧重于参与南海多边机制，这与其新南向政策具有连结性。"蔡英文在推动该政策时，不可能在南海政策采取比较硬的做法，应该会采取较软性、模糊的态度。"</p>
-<p>
-至于蔡英文政府与前政府最大的差异为何，外交政策专家林廷辉分析，"应该是在和平争端解决的范畴上会有一些区别"。他认为，马政府在南海争议上"只有片面措施和作为，没有办法达到国际参与。"</p>
-<p>
-"在台湾的国际地位困难的情况下，蔡英文政府要思考的事情是，如何利用南海议题参与区域多边机制，通过非军事化、普世的议题--例如环境保育、解决海洋污染等--结合使用南海作为起点或筹码，与东南亚国家进行海洋事务合作，这可能是她未来施政的重点。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19292556/19292584" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19292584_401,00.jpg" alt="Taiwan Präsident Ma Ying-jeou" title="台湾前总统马英九2016年1月曾登上太平岛宣誓主权"></a>
-<p>台湾前总统马英九2016年1月曾登上太平岛宣誓主权</p>
-</div> <p>
-<b>台湾的"再平衡"政策</b></p>
-<p>
-台湾淡江大学国际事务与战略研究所所长李大中则认为，马政府在宣誓太平岛等岛屿主权上的做法有其必要性，太平岛更为台湾提供了国际能见度及话语权，而民进党却认为马英九过度反应，限缩了蔡英文的回旋空间。他进一步指出，"部分民进党人士称太平岛鞭长莫及，而心里更大的想法是，太平岛这件事非常'中华民国'，背后还有一些隐隐约约两岸过去历史的东西"，因此不愿予以重视。</p>
-<p>
-他判断，未来蔡英文政府对于南海主权议题将会比马英九时期低调与模糊。"台湾现在的政策也是一种再平衡政策，把过去放在两岸关系中的比重拉出来，放在中国大陆以外其他国家还有美国身上。"</p>
-<p>
-他分析，在南海问题上，台湾夹在竞逐南海的美中之间。在中国积极于南海填海造岛的同时，美国不断强调航行及飞跃自由，并多次派舰艇巡航南海。台湾在南海问题上受制于美国，另一方面又对在国际上限缩台湾空间的大陆有许多怨言。李大中认为，台湾必须技巧性地维护自己的弹性空间，尝试在美中间拥有自己的主体性及维权空间。但他也预测，从蔡英文过去到现在对外交政策的勾勒看来，未来几年"台湾应该会向美日多靠拢一些"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19292556/18044014" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18044014_401,00.jpg" alt="Taiping Dao" title="太平岛目前由台湾实际控制"></a>
-<p>太平岛目前由台湾实际控制</p>
-</div> <p>
-<b>两岸关系的绊脚石</b></p>
-<p>
-在台湾新政府的南海政策中，还必须纳入两岸关系这个重要因素。李大中对德国之声表示，北京早已预告，会将蔡英文政府对南海的想法、主张及政策视为对两岸关系，以及台湾是否有相对善意的判断指标。"目前看来，北京应该会小失望，但这个失望不会是意外。"</p>
-<p>
-林廷辉分析，蔡英文在主权论述上基本没有任何空间，只能延续陈水扁和马英九政府的说法，但是在海洋权利的论述上则涉及到九段线问题。"蔡政府怎么去面对十一段线成为一个关键。假设她作出与北京不同的论述，就会在两岸关系上形成'一边一国'的情况，造成两岸关系动荡。她在南海政策方面可能会采取比较模糊保守的策略……毕竟必须考虑到两岸关系的发展，所以她不会有一个比较明确或正式的论述或说法。"</p>
-<p>
-李大中指出，过去马政府虽然强调不在南海问题上与北京合作，但台湾对太平岛主张的强硬立场却能让北京感到"欣慰"，虽然台湾有自己的盘算，但北京仍能以较能接受的方式解读台湾做法，而蔡英文未来在南海问题上的模糊态度可能成为两岸关系的阻碍。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
