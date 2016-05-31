@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_jutland_battle_centenary" target="bbc-mirror">英国举行一战中日德兰大海战百年纪念</a>
+</h2>
+<p>英国举行活动纪念第一次世界大战中最大的海战。在苏格兰北部奥克尼群岛的圣马格努斯大教堂举行了仪式纪念在日德兰海战中死去的8,648名水手。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_us_warning_europe" target="bbc-mirror">美国警告说2016欧锦赛或成恐袭目标</a>
+</h2>
+<p>美国警告说，下个月在法国举行的2016年欧洲足球锦标赛可能会成为恐怖分子袭击的一个目标。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_war_remains" target="bbc-mirror">澳大利亚从东南亚运回阵亡者遗骸</a>
 </h2>
 <p>澳大利亚将从马来西亚和新加坡总共运回33具遗体，其中32具将在星期四从马来西亚运回，另外一具将在晚些时候从新加坡运回。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_64_crackdown_2016" target="bbc-mirror">六四前夕活动人士再度被软禁被离京</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>丰收季节，阿富汗罂粟田间，持枪警察热情欢迎BBC记者来参观。种鸦片难道不是非法？投入几十亿美元铲除，难道打了水漂？</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160530_vid_chinese_dissidents_thailand" target="bbc-mirror">视频：中国异见人士逃亡泰国求庇护</a>
-</h2>
-<p>数以百计的中国异见人士逃亡泰国以寻求庇护，52岁的于艳华在经历两个月的跋涉后成功逃到泰国。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_official_visit_china" target="bbc-mirror">第四次核爆后 朝鲜政治局高官首次访华</a>
-</h2>
-<p>朝鲜最高级别官员、前外交部长李洙庸周二（5月31日）前往中国进行访问。这是朝鲜今年1月进行第四次核试验后，朝鲜高官第一次访问中国。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
