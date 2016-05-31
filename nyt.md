@@ -44,7 +44,13 @@
 </h2>
 <p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31huang/" target="nyt-mirror">亚裔名厨黄颐铭的多面人生：毒舌、嘻哈与写作</a>
+</h2>
+<p>美国亚裔名厨黄颐铭写过书，回忆录《初来乍到》被改编成美剧；钟爱嘻哈乐；还进军评论界以毒舌闻名。在最新回忆录中，他说“只有在成都才能轻松自在地当个中国人”。                Ike Edeani for The New York Times                黄颐铭与他的教练埃德加·桑塔纳。                                    Ike Edeani for The New York Times                    黄颐铭在东村自己开的饭馆Baohaus。                    几年前，黄颐铭(Eddie...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160531/t31cellphones/" target="nyt-mirror">手机辐射究竟能否致癌？老鼠实验仅供参考</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160527/t27weekinpictures/" target="nyt-mirror">一周图片精选：伦敦的红色虞美人</a>
 </h2>
 <p>奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……图片讲述一周不可错过的新闻事件。                Adrian Dennis/Agence France-Presse — Getty Images                英国伦敦。周一，在切尔西花展期间，一位志愿者站在有5000朵虞美人的花园入口前。                奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……《纽约时报》图片精选讲述一周不可错过的新闻事件。相关文...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160530/c30chinataiwan/" target="nyt-mirror">中国媒体播蔡英文新闻，台湾旗帜被“打码”</a>
-</h2>
-<p>蔡英文会见美国商务部助理部长的新闻在中国媒体播出时，美国与台湾的旗帜被打上了马赛克。此前台湾艺人周子瑜挥舞“国旗”事件曾在两岸引发巨大争议。                    Chiang Ying-Ying/Associated Press                                        香港——本周，台湾新任总统蔡英文少有地出现在中国大陆的网络视频节目中，而台湾——正式说法是中华民国——的旗帜并没有出现。当蔡英文与美国商务部助理部长马库斯·D·贾多德(Marcus D. Jadotte)在台湾会面时，他们身后立着双方的旗帜。在中国网站腾讯视频播出的一段录像...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
