@@ -21,7 +21,7 @@
 </h2>
 <p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_internet" target="bbc-mirror">评论：中国“网红”时代的媒体生态圈</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>澳大利亚将从马来西亚和新加坡总共运回33具遗体，其中32具将在星期四从马来西亚运回，另外一具将在晚些时候从新加坡运回。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_dalai_germany_refugee" target="bbc-mirror">移民危机：达赖喇嘛称欧洲接纳太多难民</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>土耳其前全国选美冠军梅尔韦·比于克沙拉克因在社交网络发表侮辱总统埃尔多安言论被判14个月监禁，缓期执行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_ana_taiwan_pork_kmt" target="bbc-mirror">观察：美国猪肉进口台湾与国民党换位</a>
 </h2>
