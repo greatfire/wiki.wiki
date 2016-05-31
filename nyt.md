@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160530/c30botton/" target="nyt-mirror">为什么我们会选错结婚对象？</a>
+</h2>
+<p>婚姻是两个不了解自己、也不了解对方的人的赌博。不切实际的浪漫想法只会让人失望。认识到没有完美的另一半，这是良好关系的开始。                Marion Fayolle                                这是我们最怕遇到的事情之一。我们会竭力避免。然而结局还是一样：我们选错了结婚对象。这在一定程度上是因为，当我们试图接近另一个人时，会有一系列令人晕头转向的问题出现。我们看上去挺正常，但那只是因为别人不太了解我们。如果生活在一个比现在更明智、更自知的社会，任何交往初期的晚餐约会上都应该问一个标准问题：“你有什么毛病？”我们也许有一种被人反驳时会发怒的潜在...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinashambaugh/" target="nyt-mirror">沈大伟：习近平治下中国政治改革无望</a>
 </h2>
 <p>中国专家沈大伟在采访中分析了列宁主义政权的弱点，指出中国正处于关键的拐点，要么实现政治自由化，要么陷入停滞走向消亡；但在习近平治下改革无望。                Kim Kyung-Hoon/Reuters                5月16日，在北京天安门广场站岗的武警。                                    David Shambaugh                    沈大伟                                                            《中国的未来》               ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄公河三角洲：越南农民陷入生存困境</a>
 </h2>
 <p>受厄尔尼诺影响，该地区正遭受90年来最严重的旱灾。越南政府多年来“稻米优先”的政策耗尽了土地养分；中国云南修建大坝更让情况雪上加霜。越南稻米种植陷入困境。                The New York Times                34岁的黄清勇在位于越南朔庄省的自家农田里。因海水灌入，他的稻田今年2月出现歉收的状况。                                    The New York Times                    38岁的林诗莱在朔庄省的家里。“我从13岁就开始种稻，从没见到过这样的情况，”林诗莱说。           ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30willerslev/" target="nyt-mirror">艾斯克·威勒斯列夫，用基因重写人类历史</a>
-</h2>
-<p>威勒斯列夫博士牵头完成了对古人类基因组的首次成功测序；更重要的是，他揭示了欧洲人和美洲原住民之间令人意想不到的联系，从根本上改变了我们看待人类历史的方式。                Shawn Raecke/Livingston Enterprise                2014年，科学家和来自6个美洲原住民部落的代表重新将一个有12600年历史的儿童骸骨埋葬。这副骸骨在近50年前被意外发现。                                    Laerke Posselt for The New York Times                    艾斯...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
