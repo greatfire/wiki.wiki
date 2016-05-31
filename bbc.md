@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_north_korea_missile_test_fail" target="bbc-mirror">朝鲜再射弹道导弹但试验“可能已经失败”</a>
+</h2>
+<p>韩国国防部的最新消息称，朝鲜于周二（5月22日）凌晨（格林尼治标准时间5月21日20：20）再次试射了一枚弹道导弹，但这次试射“可能已经失败”。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_brazil_second_minister_quits" target="bbc-mirror">巴西第二名新政府部长辞职</a>
+</h2>
+<p>巴西新政府的第二名部长已宣布辞职。法比亚诺·西尔维拉（Fabiano Silveira）本来在新政府中负责打击贪腐，但他在一份电话录音文本曝光后辞职。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_gorilla_killing_protest" target="bbc-mirror">美国动物园为救男孩射杀猩猩引强烈抗议</a>
 </h2>
 <p>近20万人在一封网络抗议信上签名，要求爬进动物园猩猩封闭区的男孩的父母承担责任，指责他们没有照看好孩子。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_taiwan_flight_china" target="bbc-mirror">台媒：中国游客人数缩减冲击两岸航班</a>
 </h2>
 <p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_japan_journalist_yasuda_photo_syria" target="bbc-mirror">日本：叙利亚失踪记者安田纯平照片真实</a>
-</h2>
-<p>这张周日开始流传出的照片显示满脸胡须的安田纯平手持标语：“请帮助我，这是我最后一次机会。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160530_press_scs_disney_tibet_wine_catalan" target="bbc-mirror">英媒：仲裁前夜南海紧张·名贵红酒中国产</a>
-</h2>
-<p>英国媒体有关中国的报道：仲裁结果宣布前，南海紧张加剧；法国酒商名贵红酒中国产。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
