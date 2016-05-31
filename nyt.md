@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinashambaugh/" target="nyt-mirror">沈大伟：习近平治下中国政治改革无望</a>
+</h2>
+<p>中国专家沈大伟在采访中分析了列宁主义政权的弱点，指出中国正处于关键的拐点，要么实现政治自由化，要么陷入停滞走向消亡；但在习近平治下改革无望。                Kim Kyung-Hoon/Reuters                5月16日，在北京天安门广场站岗的武警。                                    David Shambaugh                    沈大伟                                                            《中国的未来》               ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31wit-china-signs/" target="nyt-mirror">中国餐馆里那些“神翻译”</a>
 </h2>
 <p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
@@ -141,12 +147,6 @@
 <p>威勒斯列夫博士牵头完成了对古人类基因组的首次成功测序；更重要的是，他揭示了欧洲人和美洲原住民之间令人意想不到的联系，从根本上改变了我们看待人类历史的方式。                Shawn Raecke/Livingston Enterprise                2014年，科学家和来自6个美洲原住民部落的代表重新将一个有12600年历史的儿童骸骨埋葬。这副骸骨在近50年前被意外发现。                                    Laerke Posselt for The New York Times                    艾斯...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160529/c29hua-1976/" target="nyt-mirror">华国锋出任第一副主席，邓小平再次失势</a>
-</h2>
-<p>天安门暴乱两天后，在毛泽东亲自提议下，华国锋被任命为中共中央第一副主席。中共将四·五事件责任归咎于邓小平，他被解除所有职务并被定性为“阶级敌人”。                Xinhua, via Associated Press                1976年，华国锋作为中国领导人第一次出现。                                                        1976年4月8日的《纽约时报》报道                                                            1976年4月8日的《...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
