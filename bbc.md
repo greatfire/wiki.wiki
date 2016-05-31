@@ -21,7 +21,7 @@
 </h2>
 <p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_internet" target="bbc-mirror">评论：中国“网红”时代的媒体生态圈</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>德国《法兰克福汇报》以德文译文引述达赖喇嘛的话说，，“欧洲，例如德国，不能变成一个阿拉伯国家。”</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_miss_turkey_sentence" target="bbc-mirror">网上转嘲讽总统诗 前土耳其小姐获刑</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统蔡英文带领的新政府自“5·20”上任以来，已祭出不少与前执政党路线相左的政策，也在台湾社会引发许多讨论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_china_visit_missile" target="bbc-mirror">朝鲜官员访华同时发导弹释放复杂信号</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
 </h2>
 <p>中国检察当局公布，立案侦查外交部前部长助理张昆生涉嫌受贿案，并限制人身自由。 案件侦查正在进行中。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160531_press_review_xi_jinping_success_formula" target="bbc-mirror">英媒：习近平放弃中国赖以成功的模式</a>
 </h2>
