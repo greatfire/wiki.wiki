@@ -140,13 +140,13 @@
 </h2>
 <p>上周在日本开幕的G7峰会就如何刺激经济增长展开讨论，但普遍不被外界看好。安倍晋三则努力将南海问题牵涉其中，试图将火力瞄准中国。                                                日本首相安倍晋三在G7峰会上提起关于南中国海现状的讨论。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160530/t30broadwell/" target="nyt-mirror">美国中央情报局前局长婚外情丑闻之后</a>
 </h2>
 <p>美国中央情报局前局长彼得雷乌斯的婚外情一度成为全国性的性丑闻。如今，彼得雷乌斯成为白宫顾问，供职于哈佛；而同样优秀的布罗德韦尔则依然在挣扎中应对。                Malin Fezehai for The New York Times                葆拉·布罗德韦尔访问西点军校。她在竭力恢复自己的名誉：“一个人要为自己犯的错被惩罚多久？”                                    International Security Assistance Force                    2011年，布罗德韦尔和大卫·H·彼得...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
