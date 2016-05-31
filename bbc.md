@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其前全国选美冠军梅尔韦·比于克沙拉克因在社交网络发表侮辱总统埃尔多安言论被判14个月监禁，缓期执行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_ana_taiwan_pork_kmt" target="bbc-mirror">观察：美国猪肉进口台湾与国民党换位</a>
 </h2>
@@ -89,6 +89,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160531_cr_south_china_sea" target="bbc-mirror">观点：菲律宾南海仲裁案与美国的“自由航行”</a>
+</h2>
+<p>可以预见的是，菲律宾南海仲裁庭的裁决不仅不能终结美国在南海强行实施其“航行自由计划”，反而促使其触角更深。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_global_slavery_index" target="bbc-mirror">全球奴役指数：中国第二　香港因应度低</a>
 </h2>
 <p>根据全球奴役指数》，约有339万中国人的生存状态符合“现代奴隶”定义，人数居世界第二。香港政府在“因应现代奴隶”指标中，被排在与朝鲜同级的差评。</p>
@@ -130,12 +136,6 @@
 <p>瑞士洛桑管理学院周一发布本年度的全球竞争力排名，香港扳回一成，重新成为全球最具竞争力的经济体。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_north_korea_missile_test_fail" target="bbc-mirror">朝鲜再射弹道导弹但试验“可能已经失败”</a>
-</h2>
-<p>韩国国防部的最新消息称，朝鲜于周二（5月22日）凌晨（格林尼治标准时间5月21日20：20）再次试射了一枚弹道导弹，但这次试射“可能已经失败”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

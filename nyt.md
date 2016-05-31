@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160531/c31trumpchina/" target="nyt-mirror">特朗普VS香港财团：“咆哮狂人”的商战败绩</a>
+</h2>
+<p>90年代濒临破产的特朗普接到几位香港富豪的合作邀约，走出财务困境。但好斗的特朗普很快把合作变成了一场痛苦的官司，而且最终以特朗普的败诉收场。                Damon Winter/The New York Times                4月，在康涅狄格州桥港的一场竞选集会上，支持者在等候唐纳德·J·特朗普。他常把自己描述成具有独一无二的能力，可以让中国做出让步。                                    Sam Hodgson for The New York Times                    曼哈顿美洲大道1290号。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31wit-china-signs/" target="nyt-mirror">中国餐馆里那些“神翻译”</a>
 </h2>
 <p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
@@ -141,12 +147,6 @@
 <p>美国中央情报局前局长彼得雷乌斯的婚外情一度成为全国性的性丑闻。如今，彼得雷乌斯成为白宫顾问，供职于哈佛；而同样优秀的布罗德韦尔则依然在挣扎中应对。                Malin Fezehai for The New York Times                葆拉·布罗德韦尔访问西点军校。她在竭力恢复自己的名誉：“一个人要为自己犯的错被惩罚多久？”                                    International Security Assistance Force                    2011年，布罗德韦尔和大卫·H·彼得...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160527/t27weekinpictures/" target="nyt-mirror">一周图片精选：伦敦的红色虞美人</a>
-</h2>
-<p>奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……图片讲述一周不可错过的新闻事件。                Adrian Dennis/Agence France-Presse — Getty Images                英国伦敦。周一，在切尔西花展期间，一位志愿者站在有5000朵虞美人的花园入口前。                奥巴马总统访问越南；泰国少女死于宿舍大火；阿富汗夫妇躲避谋杀到美国寻求庇护；加拿大世界冰球锦标赛夺冠；印尼庆祝卫塞节……《纽约时报》图片精选讲述一周不可错过的新闻事件。相关文...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
