@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hongkong_competitiveness_rankings" target="bbc-mirror">香港重夺全球竞争力榜首 中国大陆台湾排名皆下跌</a>
+</h2>
+<p>瑞士洛桑管理学院周一发布本年度的全球竞争力排名，香港扳回一成，重新成为全球最具竞争力的经济体。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_north_korea_missile_test_fail" target="bbc-mirror">朝鲜再射弹道导弹但试验“可能已经失败”</a>
 </h2>
 <p>韩国国防部的最新消息称，朝鲜于周二（5月22日）凌晨（格林尼治标准时间5月21日20：20）再次试射了一枚弹道导弹，但这次试射“可能已经失败”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_australia_crocodiles" target="bbc-mirror">澳大利亚一名妇女遭鳄鱼攻击后失联</a>
 </h2>
 <p>一名妇女在澳大利亚丹翠树国家公园遭鳄鱼袭击后失联，或身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_taiwan_flight_china" target="bbc-mirror">台媒：中国游客人数缩减冲击两岸航班</a>
-</h2>
-<p>来自台湾的消息说，由于北京方面“严格控管”赴台旅游人数，使得飞航两岸航线的航空公司采取措施因应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
