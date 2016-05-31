@@ -21,13 +21,13 @@
 </h2>
 <p>韩国国防部的最新消息称，朝鲜于周二（5月22日）凌晨（格林尼治标准时间5月21日20：20）再次试射了一枚弹道导弹，但这次试射“可能已经失败”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_brazil_second_minister_quits" target="bbc-mirror">巴西第二名新政府部长辞职</a>
 </h2>
 <p>巴西新政府的第二名部长已宣布辞职。法比亚诺·西尔维拉（Fabiano Silveira）本来在新政府中负责打击贪腐，但他在一份电话录音文本曝光后辞职。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_gorilla_killing_protest" target="bbc-mirror">美国动物园为救男孩射杀猩猩引强烈抗议</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中美两国同时发表声明说，中国国务院副总理汪洋、国务委员杨洁篪将与美国国务卿克里、财政部长雅各布·卢共同主持第八轮中美战略经济对话。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_indonesia_boat" target="bbc-mirror">中国称正就印尼扣押中国渔船“严正交涉”</a>
 </h2>
