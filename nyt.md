@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31hidden/" target="nyt-mirror">自由港，“最大的无人参观的博物馆”</a>
+</h2>
+<p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/cc31oralhistory-xieqingqing/" target="nyt-mirror">文革口述史：一个高干子女的控诉</a>
 </h2>
 <p>谢庆庆的父亲是原新华社高级记者、前广播电视部副部长。经历过文革、参加过上山下乡的她，不仅气愤整整一代人被毛所糟蹋，至今仍然对当时的“红色恐怖”刻骨铭心。                Associated Press                参加游行的红卫兵往往高举毛主席的照片和语录。照片摄于1966年9月14日，北京。                受访人简介：谢庆庆，女，出生于1951年，1966年文革爆发时就读于北京市玉渊潭中学。父亲谢文清，文革初期任新华社驻莫斯科分社社长、首席记者；1967年初，任期届满回国，先后担任新华社国际部主任、新华社香港分社副社长、中共广电部副部长等职。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">奥巴马历史性访问广岛，呼吁“道德觉醒”</a>
 </h2>
 <p>奥巴马周五开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的在任美国总统。《纽约时报》以实时博客形式，记录了奥巴马的访问过程。                Doug Mills/The New York Times                                                    Doug Mills/The New York Times                    奥巴马对岩国海军陆战队航空基地美军讲话。                                        Shuji Kajiyama/Associa...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/tc27hiroshima/" target="nyt-mirror">奥巴马访问广岛</a>
-</h2>
-<p>奥巴马今日开启对广岛的历史性访问。他是第一位访问这座曾遭美国原子弹重创的城市的在任美国总统。《纽约时报》在这里对奥巴马此行进行网络直播。                Doug Mills/The New York Times                                                    CCTV, via Reuters                    中国外交部长王毅接受中外记者访问。                                        Doug Mills/The New York Times            ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
