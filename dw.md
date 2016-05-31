@@ -108,7 +108,7 @@ IMD的报告还写道，香港通过低税率及简单的税制，不对资金�
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ixev?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“房东笑着歧视你”</a>
 </h2>
