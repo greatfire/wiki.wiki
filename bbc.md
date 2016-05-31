@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_official_visit_china" target="bbc-mirror">第四次核爆后 朝鲜政治局高官首次访华</a>
+</h2>
+<p>朝鲜最高级别官员、前外交部长李洙庸周二（5月31日）前往中国进行访问。这是朝鲜今年1月进行第四次核试验后，朝鲜高官第一次访问中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_rebar_wang_death" target="bbc-mirror">台湾经济通缉要犯王又曾在美国车祸身亡</a>
 </h2>
 <p>台湾外交部周二证实，台湾前力霸集团董事长王又曾上周五在美国车祸身亡，终年89岁。他于九年前涉嫌掏空力霸集团超过700亿新台币（约141亿人民币），随后与妻子潜逃美国。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>瑞士洛桑管理学院周一发布本年度的全球竞争力排名，香港扳回一成，重新成为全球最具竞争力的经济体。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_north_korea_missile_test_fail" target="bbc-mirror">朝鲜再射弹道导弹但试验“可能已经失败”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_philippines_new_president_confirmed" target="bbc-mirror">菲律宾议会确认杜特尔特为新总统</a>
 </h2>
 <p>现年71岁的杜特尔特并没有参加周一的庆祝仪式，他说“我一生中从来没有参加过任何放榜仪式”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_david_tod_roy_jin_ping_mei_sinologist" target="bbc-mirror">美汉学家芮效卫辞世 用30年翻译《金瓶梅》</a>
-</h2>
-<p>美国汉学家芮效卫在芝加哥去世，享年83岁。他曾经用30年时间将《金瓶梅》译成英文出版。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
