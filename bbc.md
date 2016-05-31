@@ -99,7 +99,7 @@
 </h2>
 <p>西班牙法庭指控梅西和他的负责财务管理的父亲豪尔赫在2007年至2009年间在西班牙偷税，金额超过450万美元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_kangaro_implantso" target="bbc-mirror">澳洲女子骑车遭袋鼠撞 隆胸填充物救命</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>土耳其治安单位侦破了一宗大型诈骗集团，逮捕了据称是来自台海两岸的81名嫌犯，其中包括未成年者与妇女。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_64_crackdown_2016" target="bbc-mirror">六四前夕活动人士再度被软禁被离京</a>
 </h2>
