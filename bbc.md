@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_kangaro_implantso" target="bbc-mirror">澳洲女子骑车遭袋鼠撞 隆胸填充物救命</a>
+</h2>
+<p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
 </h2>
 <p>中国检察当局公布，立案侦查外交部前部长助理张昆生涉嫌受贿案，并限制人身自由。 案件侦查正在进行中。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>日本游戏公司任天堂将于今年11月推出中文版的精灵宝可梦的游戏（港称宠物小精灵；台称神奇宝贝），不过任天堂的新译名令香港玩家不满。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2016/05/160531_cr_south_china_sea" target="bbc-mirror">点评中国：南海航行自由不需要美国维护</a>
 </h2>
 <p>美国总统奥巴马访问越南针对南海问题放言：“妨碍和平解决并不是美国的行动。我们的目标只是维护航行自由”。此言一出，不免贻笑大方。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_global_slavery_index" target="bbc-mirror">全球奴役指数：中国第二　香港因应度低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_japan_g7summit" target="bbc-mirror">中国就G7首脑宣言向日本提出抗议</a>
 </h2>
 <p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
-</h2>
-<p>欧洲式样风格的达鲁拉曼宫室于1920年代建成，距离喀布尔16公里。不过，这座雄伟的宫殿在内战中被战火焚毁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
