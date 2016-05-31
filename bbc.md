@@ -51,7 +51,7 @@
 </h2>
 <p>日本媒体报道，鉴于七国集团（G7）伊势志摩峰会首脑宣言中提及南海问题，中国外交部已向主席国日本的驻华大使馆提出抗议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_darul_aman_palace" target="bbc-mirror">阿富汗重建内战时被毁达鲁拉曼宫</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡皮筏偷渡事件 英国海防安全堪忧</a>
 </h2>
 <p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_thailand_tiger_temple" target="bbc-mirror">泰寺庙养逾百老虎引争议 政府动手强迁</a>
 </h2>
