@@ -21,7 +21,7 @@
 </h2>
 <p>国民党举行在野以来的第一次示威活动，抗议现在执政的民进党政府可能开放美国猪肉进口。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_tsai_policy" target="bbc-mirror">盘点台湾总统蔡英文上任十天的十项新政</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>西班牙法庭指控梅西和他的负责财务管理的父亲豪尔赫在2007年至2009年间在西班牙偷税，金额超过450万美元。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_kangaro_implantso" target="bbc-mirror">澳洲女子骑车遭袋鼠撞 隆胸填充物救命</a>
 </h2>
