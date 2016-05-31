@@ -471,7 +471,7 @@ $('.share_whatsapp').show();
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">六四将临 北京严密监控活动人士</a>
 </h2>
