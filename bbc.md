@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_ana_taiwan_pork_kmt" target="bbc-mirror">观察：美国猪肉进口台湾与国民党换位</a>
+</h2>
+<p>国民党举行在野以来的第一次示威活动，抗议现在执政的民进党政府可能开放美国猪肉进口。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_tsai_policy" target="bbc-mirror">盘点台湾总统蔡英文上任十天的十项新政</a>
 </h2>
 <p>台湾总统蔡英文带领的新政府自“5·20”上任以来，已祭出不少与前执政党路线相左的政策，也在台湾社会引发许多讨论。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>《金融时报》报道认为，习近平现在基本是放弃了过去30年中国崛起的成功模式，即邓小平1978年上台后开创的模式。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_turkey_taiwan_fraud_china" target="bbc-mirror">土耳其侦破“台海两岸”联手诈骗集团</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>在香港靠土地发达很容易，但是面对如今全球经济慢行，科技创新是经济的推动力，港人不得不费煞思量，从开发科研急起直追。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160531_fooc_afghanistan_opium_farmer" target="bbc-mirror">记者来鸿：光天化日 警察保卫种鸦片</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_gorilla_killing_protest" target="bbc-mirror">美国动物园为救男孩射杀猩猩引强烈抗议</a>
 </h2>
 <p>近20万人在一封网络抗议信上签名，要求爬进动物园猩猩封闭区的男孩的父母承担责任，指责他们没有照看好孩子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_france_strikes" target="bbc-mirror">法航飞机驾驶员投票赞成举行罢工</a>
-</h2>
-<p>法国航空公司飞机驾驶员投票赞成就工资问题举行罢工，给法国交通服务又增添了麻烦。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

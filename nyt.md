@@ -44,7 +44,13 @@
 </h2>
 <p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31beijingbike/" target="nyt-mirror">北京电动自行车和一场公路“阶级斗争”</a>
+</h2>
+<p>它们是电商繁荣的功臣，但是在北京繁忙而混乱的街头，电动自行车也成为一场持续冲突的焦点。富有的私家车司机和以电动自行车为谋生工具的蓝领工人站在了对立面。                Gilles Sabrie for The New York Times                上周，私家车、出租车、自行车、踏板电动车和行人在北京的一个路口交汇。                                    Gilles Sabrie for The New York Times                    午餐时间，数十名送餐员准备送餐。在中国，由于网购产业蓬勃发展，...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160530/t30broadwell/" target="nyt-mirror">“情妇的耻辱”：她与CIA前局长的婚外情之后</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>从北洋军阀到国民党，再到共产党，近代以来的中国掌权者不断努力想要确立统一的现代语言。但中国语言的统一却远比世界上多数国家都困难得多。                Rolex Dela Pena/European Pressphoto Agency                北京的一场书法活动。要想掌握汉字，可能需要学习数年。                                                                                                Zuo Cui                    《十亿个声音》的作者莫...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160530/c30migrants/" target="nyt-mirror">三天三起船难，超700名移民葬身地中海</a>
-</h2>
-<p>自希腊进入欧洲的路线被封堵后，移民开始通过利比亚至意大利的海上航线进行偷渡。由于蛇头使用的船只往往不适宜航行，船难时有发生。死者中很多据信是无人看护的青少年。                Antonio Parrinello/Reuters                周日，意大利的南部港口，一名女子被扶着登上该国海军的一艘船。截至上周三，大约有4.1万名移民离开利比亚后在海上获救。                                    Antonio Parrinello/Reuters                    周日，在意大利南部，移民等候离开该国的一艘海军...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
