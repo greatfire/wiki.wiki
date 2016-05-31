@@ -32,7 +32,7 @@
 </h2>
 <p>中国专家沈大伟在采访中分析了列宁主义政权的弱点，指出中国正处于关键的拐点，要么实现政治自由化，要么陷入停滞走向消亡；但在习近平治下改革无望。                Kim Kyung-Hoon/Reuters                5月16日，在北京天安门广场站岗的武警。                                    David Shambaugh                    沈大伟                                                            《中国的未来》               ...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31wit-china-signs/" target="nyt-mirror">中国餐馆里那些“神翻译”</a>
 </h2>
