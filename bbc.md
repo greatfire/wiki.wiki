@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_messi_tax_fraud_trial" target="bbc-mirror">阿根廷球星梅西因偷税指控在西班牙受审</a>
+</h2>
+<p>西班牙法庭指控梅西和他的负责财务管理的父亲豪尔赫在2007年至2009年间在西班牙偷税，金额超过450万美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_kangaro_implantso" target="bbc-mirror">澳洲女子骑车遭袋鼠撞 隆胸填充物救命</a>
 </h2>
 <p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_us_dialogue" target="bbc-mirror">美国务卿克里将往中国出席战略经济对话</a>
 </h2>
 <p>中美两国同时发表声明说，中国国务院副总理汪洋、国务委员杨洁篪将与美国国务卿克里、财政部长雅各布·卢共同主持第八轮中美战略经济对话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160530_china_indonesia_boat" target="bbc-mirror">中国称正就印尼扣押中国渔船“严正交涉”</a>
-</h2>
-<p>印度尼西亚军方此前表示，印尼海军上个星期五在婆罗洲西北海岸外的纳土纳海域扣留了这艘进入印尼专属经济区的中国渔船。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
