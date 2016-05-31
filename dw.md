@@ -169,7 +169,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxpA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国需要一部外来移民法</a>
 </h2>
@@ -201,7 +201,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxlQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016柏林国际航展自有特点</a>
 </h2>
@@ -387,7 +387,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国持续罢工 欧锦赛能否如期成疑问</a>
 </h2>
