@@ -75,7 +75,7 @@
 </h2>
 <p>六四27周年忌日临近，敏感人士再度按例被安全部门软禁、逮捕或“外出旅游”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_hongkong_pokemon_translation" target="bbc-mirror">皮卡丘？比卡超？卡通人物译名在香港惹争议</a>
 </h2>
