@@ -123,7 +123,7 @@
 </h2>
 <p>朝鲜最高级别官员、前外交部长李洙庸周二（5月31日）前往中国进行访问。这是朝鲜今年1月进行第四次核试验后，朝鲜高官第一次访问中国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_rebar_wang_death" target="bbc-mirror">台湾经济通缉要犯王又曾在美国车祸身亡</a>
 </h2>
