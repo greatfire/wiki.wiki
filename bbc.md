@@ -21,7 +21,7 @@
 </h2>
 <p>瑞士洛桑管理学院周一发布本年度的全球竞争力排名，香港扳回一成，重新成为全球最具竞争力的经济体。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_north_korea_missile_test_fail" target="bbc-mirror">朝鲜再射弹道导弹但试验“可能已经失败”</a>
 </h2>
