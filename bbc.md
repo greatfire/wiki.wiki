@@ -45,7 +45,7 @@
 </h2>
 <p>在香港靠土地发达很容易，但是面对如今全球经济慢行，科技创新是经济的推动力，港人不得不费煞思量，从开发科研急起直追。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/05/160531_fooc_afghanistan_opium_farmer" target="bbc-mirror">记者来鸿：光天化日 警察保卫种鸦片</a>
 </h2>
