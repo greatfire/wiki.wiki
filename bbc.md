@@ -21,7 +21,7 @@
 </h2>
 <p>近20万人在一封网络抗议信上签名，要求爬进动物园猩猩封闭区的男孩的父母承担责任，指责他们没有照看好孩子。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_france_strikes" target="bbc-mirror">法航飞机驾驶员投票赞成举行罢工</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160530_uk_migrants_channel_die" target="bbc-mirror">海峡皮筏偷渡事件 英国海防安全堪忧</a>
 </h2>
 <p>英国东南沿海发生一批阿尔巴尼亚人乘充气筏偷渡遇险事件。有批评说政府削减已经造成海防松弛。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_thailand_tiger_temple" target="bbc-mirror">泰寺庙养逾百老虎引争议 政府动手强迁</a>
 </h2>
