@@ -248,7 +248,7 @@ heise.de的文章继续写道："中国政府有意推动这一发展：根据�
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxEE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海再成难民“坟墓”</a>
 </h2>
@@ -1104,7 +1104,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iwgj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德法领导人缅怀凡尔登战役逝者</a>
 </h2>
@@ -1134,7 +1134,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iwcq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海发生三起船难 估计700余移民丧生</a>
 </h2>
