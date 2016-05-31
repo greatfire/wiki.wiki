@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160530/t30broadwell/" target="nyt-mirror">“情妇的耻辱”：她与CIA前局长的婚外情之后</a>
+</h2>
+<p>美国中央情报局前局长彼得雷乌斯的婚外情一度成为全国性的性丑闻。如今，彼得雷乌斯成为白宫顾问，供职于哈佛；而同样优秀的布罗德韦尔则依然在挣扎中应对。                Malin Fezehai for The New York Times                葆拉·布罗德韦尔访问西点军校。她在竭力恢复自己的名誉：“一个人要为自己犯的错被惩罚多久？”                                    International Security Assistance Force                    2011年，布罗德韦尔和大卫·H·彼得...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinatiananmen/" target="nyt-mirror">男子因“铭记八酒六四”酒瓶照片被拘</a>
 </h2>
 <p>1989年天安门事件纪念日临近，几张暗指“六四”的酒类照片在网上流传，惊动中国当局。一名成都男子因这些图片被警方带走。他被控颠覆罪。                Jeff Widener/Associated Press                在网上广泛分享的酒瓶照片让人们想起1989年6月，天安门广场上，一名男子站在坦克前反抗的著名照片。                北京——近27年前发生在1989年6月4日的大屠杀，给中国留下的政治伤痕仍未愈合。伤痕未愈的程度表现在，最近一名男子因颠覆罪被拘留，他的支持者说，因为他在网上分享了酒瓶标签的照片，上面有当年士兵在北京天安门镇压抗议活...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31hidden/" target="nyt-mirror">自由港，“最大的无人参观的博物馆”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160527/t27wit-korea-appliance/" target="nyt-mirror">韩国人的“电扇杀人”恐惧</a>
 </h2>
 <p>在韩国各地，许多人都认为呼呼旋转的电扇可以致人死亡。致死的原理则五花八门，包括抽窒息、致人体温过低进而导致器官衰竭等。韩国政府甚至也为这种理论背书。                    Illustration by Tamara Shopsin; Photo by donnichols/istock                                        在韩国，人们认为哪种小家电可以致人死亡？(A)微波炉(B)搅拌器(C)电风扇(D)便携式CD播放器正确答案是C。这听起来像是《X档案》里的剧情：据说人们就因为开着电扇吹了一整夜，然后死掉了。不过在韩国各地，许多人都认...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160527/t27aristotle/" target="nyt-mirror">考古学家称发现亚里士多德陵墓</a>
-</h2>
-<p>一位在希腊进行了20年发掘工作的考古学家宣布，自己在亚里士多德出生地发现了他的陵墓，及古代文献中提到的祭坛等。但该学者也承认，没有直接证据证明陵墓主人的身份。                                        亚里士多德半身像                                                                                 雅典——一名考古学家本周四表示，他相信自己已经发现了亚里士多德的陵墓。这名考古学家在希腊北部主持了一项为期20年的发掘工作。在希腊塞萨洛尼基举行的一个纪念亚里士多德诞生2400周年的会...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
