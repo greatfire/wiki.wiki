@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_miss_turkey_sentence" target="bbc-mirror">网上转嘲讽总统诗 前土耳其小姐获刑</a>
+</h2>
+<p>土耳其前全国选美冠军梅尔韦·比于克沙拉克因在社交网络发表侮辱总统埃尔多安言论被判14个月监禁，缓期执行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_ana_taiwan_pork_kmt" target="bbc-mirror">观察：美国猪肉进口台湾与国民党换位</a>
 </h2>
 <p>国民党举行在野以来的第一次示威活动，抗议现在执政的民进党政府可能开放美国猪肉进口。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>朝鲜最高级别官员、前外交部长李洙庸周二（5月31日）前往中国进行访问。这是朝鲜今年1月进行第四次核试验后，朝鲜高官第一次访问中国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_rebar_wang_death" target="bbc-mirror">台湾经济通缉要犯王又曾在美国车祸身亡</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>巴西新政府的第二名部长已宣布辞职。法比亚诺·西尔维拉（Fabiano Silveira）本来在新政府中负责打击贪腐，但他在一份电话录音文本曝光后辞职。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160530_us_gorilla_killing_protest" target="bbc-mirror">美国动物园为救男孩射杀猩猩引强烈抗议</a>
-</h2>
-<p>近20万人在一封网络抗议信上签名，要求爬进动物园猩猩封闭区的男孩的父母承担责任，指责他们没有照看好孩子。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
