@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160601_vid_japan_missing_boy" target="bbc-mirror">视频：日本自卫队加入搜索失踪男童</a>
+</h2>
+<p>日本北海道的一名7岁男童几天前由于受到父母的惩罚失踪后，一直没有音信。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_nkorea_editorial_trump" target="bbc-mirror">朝鲜官方社论赞扬美国总统候选人特朗普</a>
 </h2>
 <p>《今日朝鲜》发表的社论赞扬了美国共和党总统候选人特朗普（又译：川普），形容他是一位“明智的政治家”，可能会对朝鲜有好处。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>四川一名16岁少年误以为在迪拜当乞丐能赚取丰厚收入，在上周五（5月27日）于上海机场潜入阿联酋航空飞往迪拜的货机舱，在迪拜机场被警察逮捕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_modern_slavery_explainer" target="bbc-mirror">BBC五个故事解析“现代奴隶”处境</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_internet" target="bbc-mirror">评论：中国“网红”时代的媒体生态圈</a>
 </h2>
 <p>“微信公号自媒体”、“内容创业”、“网络红人（简称网红）”成为当下中国内地媒体圈的当红现象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160531_vid_elderly_shanghai" target="bbc-mirror">视频：上海重申子女“常回家看看”老人</a>
-</h2>
-<p>《上海市老年人权益保障条例》今年5月1日起开始实施，在精神赡养方面重申家庭成员“常回家看看”的规定，并进一步明确，对入住养老机构的老年人，家庭成员要“常回家看看”。但究竟这样的政策在现实社会能不能实现呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
