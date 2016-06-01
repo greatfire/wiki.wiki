@@ -129,7 +129,7 @@
 </h2>
 <p>古寺临波的爱琴海半岛，千年来严禁女性入内。专家解读，这是为了确保岛上的人“独善其身”。其实，雌性动物也不准在此生存。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mitsubishi_chinese_worker_ww2" target="bbc-mirror">日本三菱公司将向二战中国劳工赔偿</a>
 </h2>

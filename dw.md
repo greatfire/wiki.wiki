@@ -442,7 +442,7 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyJ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九受邀赴港演讲 谈两岸、南海议题</a>
 </h2>
@@ -967,7 +967,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxEE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一周内逾千人丧命 地中海再成难民“坟墓”</a>
 </h2>

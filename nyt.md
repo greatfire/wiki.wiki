@@ -140,7 +140,7 @@
 </h2>
 <p>中国专家沈大伟在采访中分析了列宁主义政权的弱点，指出中国正处于关键的拐点，要么实现政治自由化，要么陷入停滞走向消亡；但在习近平治下改革无望。                Kim Kyung-Hoon/Reuters                5月16日，在北京天安门广场站岗的武警。                                    David Shambaugh                    沈大伟                                                            《中国的未来》               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31beijingbike/" target="nyt-mirror">北京电动自行车卷入一场公路“阶级斗争”</a>
 </h2>
