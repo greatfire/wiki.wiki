@@ -45,7 +45,7 @@
 </h2>
 <p>1989年的“六四事件”在中国不是不知道，就是被淡忘；1949年在台湾发生的“四六事件”在台湾差点也是如此。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡去迪拜行乞“致富”？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>《今日朝鲜》发表的社论赞扬了美国共和党总统候选人特朗普（又译：川普），形容他是一位“明智的政治家”，可能会对朝鲜有好处。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160601_press_review_china_enlist_renminbi" target="bbc-mirror">英媒：中国人民解放军开始“腰围扩军”</a>
 </h2>
