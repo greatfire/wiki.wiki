@@ -45,7 +45,7 @@
 </h2>
 <p>《上海市老年人权益保障条例》今年5月1日起开始实施，在精神赡养方面重申家庭成员“常回家看看”的规定，并进一步明确，对入住养老机构的老年人，家庭成员要“常回家看看”。但究竟这样的政策在现实社会能不能实现呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_jutland_battle_centenary" target="bbc-mirror">英国举行一战中日德兰大海战百年纪念</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>土耳其前全国选美冠军梅尔韦·比于克沙拉克因在社交网络发表侮辱总统埃尔多安言论被判14个月监禁，缓期执行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_ana_taiwan_pork_kmt" target="bbc-mirror">观察：美国猪肉进口台湾与国民党换位</a>
 </h2>
