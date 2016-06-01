@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyIU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平会晤朝鲜到访高层李洙墉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二抵达北京访问的朝鲜中央委员会副委员行李洙墉及其率领的朝鲜代表团，在同中国中联部部长宋涛会晤后，于周三同中共中央总书记习近平举行了会谈。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E6%B4%BE%E9%AB%98%E5%B1%82%E5%90%8C%E5%8C%97%E4%BA%AC%E4%BA%92%E5%8A%A8/a-19294836" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党派高层同北京互动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜派遣劳动党高层访问北京，以期突破双边关系的困境。而同时，朝鲜据称再次进行了弹道导弹试验。美国则计划利用即将举行的美中战略经济对话，商讨如何尽快迫使平壤回到谈判桌。
+(31.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%87%91%E6%AD%A3%E6%81%A9%E6%9D%83%E5%8A%9B%E5%9C%B0%E4%BD%8D%E4%BC%BC%E4%B9%8E%E6%AF%AB%E6%97%A0%E5%8A%A8%E6%91%87/a-19246954" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：金正恩权力地位似乎毫无动摇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中断数十年之后，朝鲜召开了新的党代会。本次党代会发出了什么信号，金正恩的权力根基又如何？维也纳的朝鲜问题专家弗兰克如是说。 (10.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E4%B8%83%E5%A4%A7%E9%97%AD%E5%B9%95-%E9%87%91%E6%AD%A3%E6%81%A9%E6%9D%83%E5%8A%9B%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%B7%A9%E5%9B%BA/a-19246254" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党"七大""闭幕 金正恩权力进一步巩固</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜劳动党第七次党代会周一闭幕，金正恩又多了一个"劳动党委员长"的称号，显示其权力的进一步巩固。习近平发去贺电。 (10.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+新华社报道，习近平欢迎朝鲜劳动党派团来华通报七大情况。他强调中方高度重视中朝友好合作关系，愿同朝方共同努力，维护好、巩固好、发展好中朝关系。在朝鲜半岛问题上，习近平表示，希望有关各方保持冷静克制，加强沟通对话，维护地区和平稳定。</p>
+<p>
+报道没有提到周二朝鲜弹道导弹"舞水端"试射再次失败。这应该是第三次试射失败。</p>
+<p>
+李洙墉转达了金正恩委员长致习近平总书记的口信。金正恩在口信中说，朝方希望与中方共同努力，加强和发展朝中传统友好关系，维护朝鲜半岛及东北亚地区和平稳定。</p>
+<p>
+李洙墉曾担任朝鲜外相，在不久前召开的劳动党党代会上晋升为中央委员会副委员长。他是今年1月朝鲜核试爆引发中朝关系降温以来首位访华的高层。而他此次到访期间能否与习近平会晤，曾是媒体关注的焦点。</p>
+<p>
+新华社的报道篇幅很短，并没有点明中国与朝鲜的双边关系今年以来进入了冰期。但一天前中新网转载观察者网的一篇分析文章提出了"在朝鲜内外交困的当下，李洙墉访华有何意图？"的问题，显然，这一提问的口气不像是"同志加兄弟"。</p>
+<p>
+美联社在习近平会晤李洙墉后发文称，北京同平壤的关系在金正恩上台后迅速降温，而这多半是因为金正恩政府极力推进核武以及导弹试验，而不听从中国希望其开启改革、振兴经济的劝导。自2011年其父金正日去世以来，执掌朝鲜大权的金正恩还从未拜访过北京；北京也没有派团观摩朝鲜劳动党的七次代表大会。</p>
+<p>
+美联社认为，虽然中国仍然继续支持朝鲜的外交政策以及给予经济援助，但今年3月在联合国安理会表决扩大对朝鲜经济制裁时，中国罕见地投了赞同票。此后两国间的贸易出现戏剧性萎缩。</p>
+<p>
+<em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IyHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻马里维和人员遇袭  多人伤亡</a>
 </h2>
 <p>
@@ -55,7 +115,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyB1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370搜索作业预计八月结束</a>
 </h2>
@@ -1104,53 +1164,6 @@ IMD的报告还写道，香港通过低税率及简单的税制，不对资金�
 <i>巴特尔（</i><i>Daniel Bartel </i><i>）是德国反歧视联合会的负责人，同时为萨克森州的反歧视办公室提供咨询。</i></p>
 <p>
 <b>"德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。"</b></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约议员大会对莫斯科示强</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）来自28个成员国的共约250名议员日前（5月30日）在阿尔巴尼亚首都地拉那召开的为期3天本年度北约议员大会结束时全票通过一份声明，敦促各成员国做好应对俄罗斯潜在威胁的准备。</p>
-<p>
-同一天，北约秘书长施托尔滕贝格（Jens Stoltenberg）在波兰表示，北约这一防卫联盟的立场十分明确，那就是：对抗"每一个潜在的对手"。</p>
-<p>
-北约议员大会的声明谴责俄罗斯对邻国使用武力、试图威吓北约盟国。声明指出，鉴于此，北约"别无选择"，"必须将俄罗斯对联盟成员采取攻击性立场的可能视为一种潜在的威胁，并决定就此作出适度和恰当的反应"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19295230/19201127" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19201127_404,00.jpg" alt="Belgien Trefen NATO-Russland-Rat Jens Stoltenberg " title="北约秘书长施托尔滕贝格"></a>
-<p>北约秘书长施托尔滕贝格</p>
-</div> <p>
-声明敦促军事联盟尤其要向感觉国家安全守威胁的东翼、南翼成员国"提供安全保障"。</p>
-<p>
-<b>强硬信号</b></p>
-<p>
-议员大会美籍主席特纳（Michael Turner）表示，"俄罗斯构成的挑战现实而严峻"。</p>
-<p>
-正在波兰访问的北约秘书长施托尔滕贝尔当天指出，防卫联盟向每一个潜在的对手发出了一个强烈信号，即：对波兰的攻击将被视为对整个联盟的攻击。</p>
-<p>
-北约在波兰和罗马尼亚分别部署了北约导弹防御系统的一部分，引起俄罗斯的愤怒。</p>
-<p>
-北约曾一再强调，导弹防御系统仅具防卫性质，并且不针对俄罗斯，而是用以拦截来自中东地区弹道导弹的。施托尔滕贝格昨天则表示，这一导弹防卫盾牌"不直接针对俄罗斯，而是指向来自欧洲-大西洋以外地区的威胁"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19295230/19251705" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19251705_404,00.jpg" alt="Rumänien Nato Raketenschild Abwehrbasis in Deveselu" title="北约在罗马尼亚代韦塞卢（Deveselu）部署导弹盾牌的一部分"></a>
-<p>北约在罗马尼亚代韦塞卢（Deveselu）部署导弹盾牌的一部分</p>
-</div> <p>
-作为乌克兰危机及俄罗斯于2014年春季攫取克里米亚半岛的后果，北约中断了与俄罗斯的任何实际合作。今年4月，北约-俄罗斯双边委员会举行了自2014年6月以来的首次会议，但双方在乌克兰问题和其它议题上的深刻分歧依旧。北约表示，在今年7月8日至9日的北约华沙峰会召开前，北约计划再度与俄罗斯举行正式会晤。</p>
-<p>
-作为"威慑与对话"战略的组成部分，华沙峰会将作出进一步增强北约在东欧军事存在的决定。鉴于北约承担了不在东欧成员国境内长期部署战斗部队的义务，联盟部队将在巴尔干诸国境内轮流定期军演。</p>
-<p>
-俄罗斯严厉抨击这一计划，并称这是对其安全的威胁。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
