@@ -69,7 +69,7 @@
 </h2>
 <p>德国《法兰克福汇报》以德文译文引述达赖喇嘛的话说，，“欧洲，例如德国，不能变成一个阿拉伯国家。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_miss_turkey_sentence" target="bbc-mirror">网上转嘲讽总统诗 前土耳其小姐获刑</a>
 </h2>
