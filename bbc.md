@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
+</h2>
+<p>中国的债务问题一向引人关注。经济向好时，政府和企业积累的债务推高了中国的经济增长。但上一轮的国际金融危机显示，债务并无法无限叠加。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160601_coc_china_nursery_schools" target="bbc-mirror">大家谈中国：“进不去”的幼儿园亟待“开门”</a>
 </h2>
 <p>给孩子选个合适的幼儿园特别难。其原因是公立幼儿园太少，进不去；私立幼儿园太贵，进不起；黑幼儿园倒是多，但安全隐患多，送了不放心。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_us_warning_europe" target="bbc-mirror">美国警告说2016欧锦赛或成恐袭目标</a>
 </h2>
 <p>美国警告说，下个月在法国举行的2016年欧洲足球锦标赛可能会成为恐怖分子袭击的一个目标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_war_remains" target="bbc-mirror">澳大利亚从东南亚运回阵亡者遗骸</a>
-</h2>
-<p>澳大利亚将从马来西亚和新加坡总共运回33具遗体，其中32具将在星期四从马来西亚运回，另外一具将在晚些时候从新加坡运回。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
