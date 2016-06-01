@@ -21,7 +21,7 @@
 </h2>
 <p>教科书编写涉及话语和价值体系，因此教科书经常成为不同政治价值和观点争夺的领域。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_gotthard_tunnel" target="bbc-mirror">瑞士正式开通了世界最长最深铁路隧道</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160601_vid_japan_missing_boy" target="bbc-mirror">视频：日本自卫队加入搜索失踪男童</a>
 </h2>
