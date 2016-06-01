@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻马里维和人员遇袭  多人伤亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国外交部证实，马里当地时间周三（6月1日）凌晨，联合国驻马里多层面稳定特派团营地遭到袭击，导致重大伤亡，其中中国维和人员１人死亡，４人受伤。中国外交部一名发言人称这是一起恐怖袭击事件，是严重罪行，不可容忍，予以强烈谴责，并要求有关方面立即展开调查，将凶手绳之以法，并配合中方做好善后工作。</p>
+<p>
+法新社报道说，袭击事件发生在北部城市加奥（Gao）。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297987/18962945" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962945_404,00.png" alt="Infografik MINUSMA Stabilisierungsmission der Vereinten Nationen in Mali Englisch" title="联合国驻马里多层面稳定特派团（MINUSMA ）"></a>
+<p>联合国驻马里多层面稳定特派团（MINUSMA ）</p>
+</div> <p>
+在分离主义势力携手圣战者使马里北部地区脱离了巴马科（Bamako）中央政府的控制之后，联合国驻马里维和使命团在该地区已经3年，与法国安全援助部队相互构成依托关系。</p>
+<p>
+去年签署了旨在给该地区带来稳定的和平协议，但针对联合国维和特派团、马里军队及平民的攻击行为仍频繁发生。</p>
+<p>
+中国外交部一名发言人在新闻吹风会上称，周三的袭击行为是以联合国维和使命为目标的恐怖袭击事件。不过，她没有说明，中国认为谁可能是幕后指使人。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297987/18863861" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863861_404,00.jpg" alt="Mali Bamako Panorama" title="马里首都巴马科"></a>
+<p>马里首都巴马科</p>
+</div>
+<p>这位发言人指出，中国目前派驻马里、利比亚和另外5个非洲国家的维和人员数量超过2400人。她称，中国政府将继续坚定支持国际和平事业，坚定支持维护非洲的和平与稳定。</p>
+<p>
+联合国维和使命负责人上周日对官方的新华社表示，从2016至2018年，中国将承担联合国维和使命费用的10％，仅略少于美国。</p>
+<p>
+上周日，在马里中部地区发生的另一起袭击事件导致５名来自多哥的维和人员丧生，１人受重伤。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IyB1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370搜索作业预计八月结束</a>
 </h2>
 <p>
@@ -1111,85 +1151,6 @@ rechts
 俄罗斯严厉抨击这一计划，并称这是对其安全的威胁。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxZM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国持续罢工 欧锦赛能否如期成疑问</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在法国民众反对政府对劳动市场进行改革的浪潮中，继占领炼油厂以及核电厂停工等造成广泛社会影响的行动之后，周二，工会发出呼吁并领导铁路工人也加入到罢工的洪流中。按照工会的计划，铁路罢工从巴黎市中心的地铁站开始。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%8D%E5%8A%B3%E5%8A%A8%E6%B3%95%E6%94%B9%E9%9D%A9-%E6%B3%95%E5%9B%BD%E6%A0%B8%E7%94%B5%E7%AB%99%E5%91%98%E5%B7%A5%E5%A4%A7%E7%BD%A2%E5%B7%A5/a-19283799" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">反劳动法改革 法国核电站员工大罢工 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为抗议劳动市场改革，法国示威者连日来封堵了数家国家炼油厂和油库。如今多座核电站员工也加入罢工行列。近日来的罢工潮已在法国造成油荒及铁路交通大乱。 (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AD%A6%E6%96%B9%E6%B8%85%E9%99%A4%E7%82%BC%E6%B2%B9%E5%8E%82%E8%B7%AF%E9%9A%9C/a-19280575" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国警方清除炼油厂路障</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法国政府改革劳工法的计划出台后，引发工会抗议浪潮，示威者封堵多家炼油厂，导致加油站瘫痪。 (24.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%BF%E5%BA%9C%E6%AC%B2%E4%BF%AE%E5%8A%B3%E5%8A%A8%E6%B3%95-%E6%B3%95%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%B8%8D%E4%B9%B0%E8%B4%A6/a-19224461" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政府欲修劳动法 法国人民不买账！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在法国劳动法修改草案取得进展的同时，抗议声越来越响亮，很多民众走上街头抗议。对于目前的法国政府而言，已经到了成败攸关的一刻。 (29.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%BB%B6%E9%95%BF%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-%E6%81%90%E8%A2%AD%E5%8F%AF%E8%83%BD%E5%AF%B9%E5%87%86%E6%AC%A7%E9%94%A6%E8%B5%9B/a-19268478" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国延长紧急状态 恐袭可能对准欧锦赛 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年6月欧洲杯足球赛（也称欧锦赛）将在法国首都巴黎拉开帷幕，7月环法自行车赛也将在勒蒙圣米舍开始第一站。因担心发生恐袭，法国国民议会周四再度延长了4个月之前开始的紧急状态。 (19.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在今年欧洲足球锦标赛开赛前两周，法国目前发生的大规模混乱足以让人对该国的东道国能力产生怀疑。欧锦赛将于6月10日在巴黎拉开帷幕。工会方昨天坚定表示，政府必须收回改革方案。</p>
-<p>
-周二，法国雇主联合会认为工会的做法同"恐怖分子"并无二致。巴黎旅游局局长担心，罢工以及抗议都会很快演变成暴力活动，并让游客远离这个本来是他们最为向往的大都市。他说，自去年11月发生巴黎血案造成130人死亡以来，巴黎旅游业的元气仍在恢复过程中。</p>
-<p>
-法国总统奥朗德以及社会党政府排除了向法国总工会（CGT）服软的可能。被看作是强硬派的该工会要求政府撤回旨在"方便雇人和裁人"的改革方案。 在接受媒体采访时，奥朗德表示，"法案不会撤回"，因为这一法案为经济界提供了最好的展现机会，也同时保障雇员获得新的权利。</p>
-<p>
-虽然面临大罢工导致的混乱，奥朗德总统表示，"威胁仍然是恐怖主义"。在欧锦赛期间，法国为保证治安调集了9万名警员，并暂时恢复边境检查。</p>
-<p>
-抗议持续了数周后，法国总工会发言人马提内（ Philippe Martinez）周六（5月28日）接到瓦尔斯总理的电话，要求协商罢工事宜。马提内事后没有向媒体透露他们电话讨论的内容，但是告知，"总理给法国最大工会的发言人主动打来电话而不是羞辱他，这件事本身发出了良好的信号。"</p>
-<p>
-<b>能源受限，交通不畅，近半数老百姓仍支持</b></p>
-<p>
-目前因罢工之故，法国8大炼油厂中，有6座不是不能开工，便是开工不足。</p>
-<p>
-为法国首都两大机场供应燃料的工厂周一工人举行了表决，同意将禁运燃料期限延长到周三。与此同时，航空领域工会呼吁下周末举行罢工。而法国航空公司的飞行员周一表决同意在6月进行至少6天的罢工，虽然飞行员的要求并不牵扯劳动市场的改革方案，但时机凑巧，为欧锦赛再添一乱。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19295228/19283796" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283796_404,00.jpg" alt="Frankreich Manuel Valls" title="焦虑中的法国总理瓦尔斯"></a>
-<p>焦虑中的法国总理瓦尔斯</p>
-</div> <p>
-法国目前的失业率持续高达接近10%。为提高经济活力，政府起草了旨在扩大就业市场灵活性的法案，规定资方可以同雇员个人谈判合同期限、工作条件，而不是迄今以来的在整个行业使用集体合同。工会认为，政府的做法除了能够降低就业位置的安全可靠性以外，降低不了失业率。工会还认为，新劳工法案未经表决就在议会下院获得通过的做法不能接受。6月14日，法国参议院开始审议该法案，而工会已将这天定为"全国集会抗议日"。</p>
-<p>
-即便罢工造成了生活上的诸多不便，但根据周日Journal du Dimanche登载的民调显示，46%的法国受访者仍表示支持工会的呼吁。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
