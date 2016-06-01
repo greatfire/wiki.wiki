@@ -105,7 +105,7 @@
 </h2>
 <p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
 </h2>
