@@ -39,7 +39,7 @@
 </h2>
 <p>5月份中国制造业采购经理指数（PMI）为50.1%，与上月持平，连续三个月位于临界点以上。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对刑某等五人立案侦查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_internet" target="bbc-mirror">评论：中国“网红”时代的媒体生态圈</a>
 </h2>
