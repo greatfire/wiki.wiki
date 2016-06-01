@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyXe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年预计有10万名难民申请者离开德国</a>
 </h2>
@@ -986,7 +986,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy3c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国能源转型改革峰会达成基本要点</a>
 </h2>
