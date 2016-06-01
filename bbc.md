@@ -51,13 +51,19 @@
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案侦查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对刑某等五人立案调查</a>
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对邢某等五人立案侦查</a>
+</h2>
+<p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的邢某等五人展开立案侦查。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_philippines_president_elect" target="bbc-mirror">杜特尔特: 菲律宾不会依赖美国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_tsai_policy" target="bbc-mirror">盘点台湾总统蔡英文上任十天的十项新政</a>
 </h2>
 <p>台湾总统蔡英文带领的新政府自“5·20”上任以来，已祭出不少与前执政党路线相左的政策，也在台湾社会引发许多讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_china_visit_missile" target="bbc-mirror">朝鲜官员访华同时发导弹释放复杂信号</a>
-</h2>
-<p>朝鲜高官罕见访华之际，中国男篮访朝比赛，日韩媒体报道朝鲜发射导弹失败消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
