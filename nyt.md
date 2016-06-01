@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160601/t01wit-iphone/" target="nyt-mirror">你得工作多久才买得起一部iPhone？</a>
+</h2>
+<p>收入水平不同，不同城市的消费者为购买一部Iphone需要付出的劳动时间也不尽相同：在收入最高的苏黎世只需工作20.6个小时，在北京则长达218小时。                    Cari Vander Yacht and Erik Blad                                        苹果iPhone无处不在，从纽约到伦敦，再到基辅，人们都着魔般地使用它。但就算是在世界上最富裕的一些城市，消费者购买它的能力也是千差万别。原因和iPhone售价关系并不大，而在于人们的收入不同，从而造就了这种差别。就拿纽约和伦敦做一个比较。两座城市的居民都投入大量时间工...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160601/t01xp-hawking/" target="nyt-mirror">特朗普为何崛起？霍金也无法破解的谜团</a>
 </h2>
 <p>在一档节目中，节目组请霍金解释特朗普在政坛的崛起，他直接回答：“我解释不了。”他将特朗普称为一个“煽动者”。霍金还对英国脱欧发表了看法，认为这会损害英国利益。                Desiree Martin/Agence France-Presse — Getty Images                斯蒂芬·霍金2014年在加那利群岛的特内里费进行演讲。                斯蒂芬·霍金(Stephen Hawking)不仅是伟大的宇宙奥秘解读者，也喜欢在世俗一些的事情上分享自己的智慧。他曾谈过气候变化（需要采取大胆的行动），对以色列的抵制（他赞同这么做），泽恩·...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160531/c31korea/" target="nyt-mirror">韩国说服乌干达终止与朝鲜军事合作</a>
 </h2>
 <p>韩国赢得了针对朝鲜的一场外交胜利，获得乌干达总统的承诺，将遵循联合国对朝制裁，终止与朝鲜的军事合作。朝鲜一直向乌干达输出军事培训人员和武器装备。                Stephen Wandera/Associated Press                周日，乌干达。韩国总统朴槿惠与乌干达总统约韦里·穆塞韦。                韩国总统朴槿惠(Park Geun-hye)的办公室周一表示，乌干达已同意切断与朝鲜的所有军警联系，朝鲜在非洲将失去一个武器和其他物资出口的重要基地。朴槿惠的办公室说，在她出访非洲期间，乌干达总统韦里·穆塞韦尼(Yoweri Museven...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinatiananmen/" target="nyt-mirror">男子因纪念“六四”酒瓶照片被拘</a>
-</h2>
-<p>1989年天安门事件纪念日临近，几张暗指“六四”的酒类照片在网上流传，惊动中国当局。一名成都男子因这些图片被警方带走。他被控颠覆罪。                Jeff Widener/Associated Press                在网上广泛分享的酒瓶照片让人们想起1989年6月，天安门广场上，一名男子站在坦克前反抗的著名照片。                北京——近27年前发生在1989年6月4日的大屠杀，给中国留下的政治伤痕仍未愈合。伤痕未愈的程度表现在，最近一名男子因颠覆罪被拘留，他的支持者说，因为他在网上分享了一些酒瓶标签的照片，上面有当年士兵在北京天安门广场镇...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
