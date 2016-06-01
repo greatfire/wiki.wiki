@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_egypt_airplane_black_box" target="bbc-mirror">埃及失事客机：法调查人员探测到黑匣子信号</a>
+</h2>
+<p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡去迪拜行乞“致富”？</a>
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>新疆阿克苏地区中级人民法院政治部原副主任、审判员甫拉提·丘瓦尔因“为恐怖犯罪嫌疑人减轻刑罚”被开除党籍和公职。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_ma_hongkong" target="bbc-mirror">马英九办公室：赴港申请正待总统府核准</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>四川一名16岁少年误以为在迪拜当乞丐能赚取丰厚收入，在上周五（5月27日）于上海机场潜入阿联酋航空飞往迪拜的货机舱，在迪拜机场被警察逮捕。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_modern_slavery_explainer" target="bbc-mirror">BBC五个故事解析“现代奴隶”处境</a>
-</h2>
-<p>根据刚出炉的《2016全球奴役指数》，全球约有4580万人的生活状态属于“现代奴隶”，其中以亚太地区为最多，占总数的三分之二。BBC以五个故事带您了解“现代奴隶”的生活样貌。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
