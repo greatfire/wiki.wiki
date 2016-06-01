@@ -123,7 +123,7 @@
 </h2>
 <p>给孩子选个合适的幼儿园特别难。其原因是公立幼儿园太少，进不去；私立幼儿园太贵，进不起；黑幼儿园倒是多，但安全隐患多，送了不放心。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_hong_kong_seven_police" target="bbc-mirror">香港曾健超“七警案”出现新证供延一天开审</a>
 </h2>

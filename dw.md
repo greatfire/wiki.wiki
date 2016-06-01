@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyXe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年预计有10万名难民申请者离开德国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国内政部长德迈齐埃在柏林表示："这已经不错了，但还不够好。"必须继续努力让那些必须离境的人"确实这样去做"。</p>
+<p>
+内政部宣布，今年预计将遣返27000人，此外资助61000名自愿回国的人返回家乡。</p>
+<p>
+今年截至4月底，共有9273人被遣返。2015年全年有20888人被遣返。2014年有不到11000人被遣返。</p>
+<p>
+此外，今年截至4月底，还有20197名自愿回国的难民申请者受到资助离开德国。</p>
+<p>
+截至3月底，共有219241人被要求离境，但其中约168000人至少暂时持有"容忍拘留"（Duldung）。</p>
+<p>
+德迈齐埃强调，他对遣返人数增加表示满意。但德国《图片报》的报道有所不同。该报道称，德迈齐埃对遣返的"落实迟缓"表示不满。报道称，德迈齐埃指出，德国外国人管理局的人员严重不足，被要求离境的人员不愿配合。此外，与遣返目标国的合作不佳，一些大使馆拒绝签发临时证件。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IySA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：习近平被“高级黑”？</a>
 </h2>
 <p>
@@ -577,7 +598,7 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻马里维和人员遇袭  多人伤亡</a>
 </h2>
@@ -875,7 +896,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国司法部长：与中国对话 小步向前</a>
 </h2>
@@ -1375,72 +1396,6 @@ $('.share_whatsapp').show();
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ixxp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国警告欧锦赛可能成为恐袭目标</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报报道，美国周二对本国公民发出警告，在2016欧洲足球锦标赛及其相关活动举行期间，法国全境乃至欧洲都可能成为"潜在的恐怖袭击目标"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%8C%81%E7%BB%AD%E7%BD%A2%E5%B7%A5-%E6%AC%A7%E9%94%A6%E8%B5%9B%E8%83%BD%E5%90%A6%E5%A6%82%E6%9C%9F%E6%88%90%E7%96%91%E9%97%AE/a-19295228" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国持续罢工 欧锦赛能否如期成疑问</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>如果罢工不停，巴黎没有地铁，机场没有航班，那么6月10日即将开始的欧洲足球锦标赛还能如期举行吗？直至目前，法国罢工的力度不见减缓，周二更是运输业也参与进来。 (31.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E5%BB%B6%E9%95%BF%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81-%E6%81%90%E8%A2%AD%E5%8F%AF%E8%83%BD%E5%AF%B9%E5%87%86%E6%AC%A7%E9%94%A6%E8%B5%9B/a-19268478" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国延长紧急状态 恐袭可能对准欧锦赛 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年6月欧洲杯足球赛（也称欧锦赛）将在法国首都巴黎拉开帷幕，7月环法自行车赛也将在勒蒙圣米舍开始第一站。因担心发生恐袭，法国国民议会周四再度延长了4个月之前开始的紧急状态。 (19.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E8%AE%AE%E4%BC%9A%E9%80%9A%E8%BF%87%E5%8F%8D%E6%81%90%E6%B3%95-%E5%8A%A0%E5%A4%A7%E6%89%A7%E6%B3%95%E6%9D%83%E5%8A%9B/a-19284716" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国议会通过反恐法 加大执法权力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法国议会周四通过反恐法。为打击恐怖主义，未来法国安全机构将被赋予更大的执法权力。批评者认为，相关法规的收紧将阻碍法治国家的发展。 (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>欧锦赛将于6月10日在法国巴黎拉开帷幕，整个赛事持续一个月时间，届时将有全欧洲最优秀的足球队伍在这里角逐冠军头衔，精彩赛事也将吸引数以万计的球迷。</p>
-<p>
-美国国务院的相关通知指出："欧锦赛的比赛场馆、球迷区域，在法国乃至整个欧洲境内放映比赛直播的独立娱乐场所，都可能成为恐怖分子的潜在袭击目标。"</p>
-<p>
-这一警告信息是对其现有的对美国公民赴欧洲旅游安全警示的更新，之前美国政府也一直提醒公民对欧洲公共交通工具和人员聚集的公共场所发生极端分子袭击的威胁予以警惕。</p>
-<p>
-"我们提醒美国公民注意整个欧洲境内存在的恐怖主义袭击风险，其中的潜在目标包括大型赛事活动、旅游景点、餐馆、商业中心和公共交通工具"，该通知还写道，"今年夏季，大量游客涌入欧洲可能会为恐怖分子提供更大的潜在袭击目标，他们可能会策划针对公共场所的袭击，尤其是在大型赛事举办地区。"</p>
-<p>
-美国政府的相关通知并未明确警告公民不要去欧洲旅游，但是也提出了一些安全提示，包括"在公共场所逗留期间或者使用公共交通工具时保持警惕"，以及"避免大量人员聚集的场所"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19296745/19232900" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19232900_401,00.jpg" alt="Frankreich Stadium de Toulouse in Toulouse" title="图卢兹球场将是欧锦赛比赛场地之一"></a>
-<p>图卢兹球场将是欧锦赛比赛场地之一</p>
-</div>
-<p>法国政府已经排除了取消这一备受瞩目的足球赛事的可能性。据估计，欧锦赛的举办有望吸引200万名球迷前往法国各个比赛举办地。为了加强欧锦赛期间的安全防护，法国已经延长了去年11月巴黎恐怖袭击之后开始执行的紧急状态法期限，除了足球欧锦赛之外，直到环法自行车赛（Tour de France，7月2日到24日）结束，法国都将一直处在紧急状态。</p>
-<p>
-上个月，法国对内安全局局长卡尔瓦（Patrick Calvar）对议员们表示，法国"很显然"已经成为"伊斯兰国"组织的目标。他警告，恐怖分子可能会采取"新的袭击形式"，即在人群聚集区域放置炸弹。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
