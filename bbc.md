@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_modern_slavery_explainer" target="bbc-mirror">BBC五个故事解析“现代奴隶”处境</a>
+</h2>
+<p>根据刚出炉的《2016全球奴役指数》，全球约有4580万人的生活状态属于“现代奴隶”，其中以亚太地区为最多，占总数的三分之二。BBC以五个故事带您了解“现代奴隶”的生活样貌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_china_pmi_may" target="bbc-mirror">中国制造业官方指数连续三个月高于临界点</a>
 </h2>
 <p>5月份中国制造业采购经理指数（PMI）为50.1%，与上月持平，连续三个月位于临界点以上。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案侦查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对刑某等五人立案调查</a>
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_philippines_president_elect" target="bbc-mirror">杜特尔特: 菲律宾不会依赖美国</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_internet" target="bbc-mirror">评论：中国“网红”时代的媒体生态圈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
 </h2>
 <p>中国检察当局公布，立案侦查外交部前部长助理张昆生涉嫌受贿案，并限制人身自由。 案件侦查正在进行中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/05/160531_press_review_xi_jinping_success_formula" target="bbc-mirror">英媒：习近平放弃中国赖以成功的模式</a>
-</h2>
-<p>《金融时报》报道认为，习近平现在基本是放弃了过去30年中国崛起的成功模式，即邓小平1978年上台后开创的模式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
