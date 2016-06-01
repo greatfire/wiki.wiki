@@ -51,13 +51,13 @@
 </h2>
 <p>英国举行活动纪念第一次世界大战中最大的海战。在苏格兰北部奥克尼群岛的圣马格努斯大教堂举行了仪式纪念在日德兰海战中死去的8,648名水手。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_us_warning_europe" target="bbc-mirror">美国警告说2016欧锦赛或成恐袭目标</a>
 </h2>
 <p>美国警告说，下个月在法国举行的2016年欧洲足球锦标赛可能会成为恐怖分子袭击的一个目标。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_war_remains" target="bbc-mirror">澳大利亚从东南亚运回阵亡者遗骸</a>
 </h2>
