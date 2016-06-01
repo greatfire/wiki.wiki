@@ -69,7 +69,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与欧盟"友谊的小船"该不该翻？ 英国人这么看</a>
 </h2>
@@ -459,7 +459,7 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻马里维和人员遇袭  多人伤亡</a>
 </h2>
@@ -757,7 +757,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国司法部长：与中国对话 小步向前</a>
 </h2>

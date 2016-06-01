@@ -50,7 +50,13 @@
 </h2>
 <p>据报告，全球约有4580万人受困于现代奴役形式。印度受害者最多，达1835万；中国有339万人列第二。现代奴役形式包括人口贩运、强迫劳动、强迫或奴役型婚姻等。                Kevin Frayer/Associated Press                2012年，新德里一家服装厂受奴役的童工获得了解救。印度约有1835万人遭到各种形式的现代奴役，人数居世界第一。                一家人权组织本周二通报，全球约有4580万人受困于现代奴役形式，比两年前的估算数据高出28%。这家机构名为自由行走基金会(Walk Free Foundation)。在名为《2...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160601/c01blow/" target="nyt-mirror">揭人性丑闻的政客自己也不干净</a>
+</h2>
+<p>许多拿克林顿的性丑闻大做文章的男人，后来被人发现也没那么干净。特朗普也不例外。他用克林顿的丑闻攻击希拉里，始终让人觉得不对劲。                Damon Winter/The New York Times                查尔斯·M·布洛                                                                            现在我们要被迫重温比尔·克林顿(Bill Clinton)几十年前的性丑闻了，因为唐纳德·特朗普(Donald Trump)这位实至名归的女性歧视者，正不顾一切要让自己躲避和洗脱这...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160601/t01well-computer/" target="nyt-mirror">每天盯着电脑3小时，你也可能患上这种病</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160531/c31trumpchina/" target="nyt-mirror">特朗普VS香港财团：“咆哮狂人”的商战败绩</a>
 </h2>
 <p>90年代濒临破产的特朗普接到几位香港富豪的合作邀约，走出财务困境。但好斗的特朗普很快把合作变成了一场痛苦的官司，而且最终以特朗普的败诉收场。                Damon Winter/The New York Times                4月，在康涅狄格州桥港的一场竞选集会上，支持者在等候唐纳德·J·特朗普。他常把自己描述成具有独一无二的能力，可以让中国做出让步。                                    Sam Hodgson for The New York Times                    曼哈顿美洲大道1290号。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31wit-china-signs/" target="nyt-mirror">中国餐馆里那些“神翻译”</a>
-</h2>
-<p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
