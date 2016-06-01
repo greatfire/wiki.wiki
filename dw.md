@@ -17,6 +17,263 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美洲国家组织与委总统马杜罗“干仗”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在委内瑞拉深陷政治危机的背景下，美洲国家组织（OAS）计划暂停该国的成员国地位。该组织秘书长阿尔马格罗（Luis Almagro）当地时间周二（5月31日）向该组织常任委员会主席发出一封长达132页的信函，申请召开特别会议，磋商暂停委内瑞拉成员国身份问题。</p>
+<p>
+阿尔马格罗在信函中强调，委内瑞拉发生的是制度性危机，必须立即在行政领域发生转变。他指出，社会主义的委内瑞拉政府已濒临快速沦入非法状态的风险。特别会议计划本月中旬举行，与会者们将就是否实施美洲国家组织宪章中有关民主制的条款作出决定。该条款允许暂时取消违反了基本民主规则的国家的成员身份。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297540/19296899" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19296899_404,00.jpg" alt="Venezuela Maduro auf Kundgebung" title="马杜罗总统发表愤怒演说（2016.5.31）"></a>
+<p>马杜罗总统发表愤怒演说（2016.5.31）</p>
+</div> <p>
+<b>压力加大</b></p>
+<p>
+此前，委内瑞拉反对派控制的立法机构已请求作为秘书长的阿尔马格罗根据美洲国家民主宪章对成员国行为作出规定的有关章程，确认马杜罗政府违反了相关标准。</p>
+<p>
+如果34个成员国中有三分之二以上投票赞成，深陷严重危机的委内瑞拉将暂时被开除出美洲国家组织。虽然暂停成员国身份并不意味着制裁，但这一决定仍将大为增加对马杜罗总统的社会主义政府在政治上的压力。</p>
+<p>
+委内瑞拉国内，在议会拥有多数的保守主义反对派正致力于实现以迫使马杜罗总统辞职的全民公投。现年53岁的马杜罗则明确表示，无法在短期内安排举行此类全民公决。政府和国会之间相持不下的局面使委内瑞拉陷入瘫痪状态。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297540/19291775" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19291775_404,00.jpg" alt="Symbolbild Venezuela" title="委内瑞拉民众排长队等购日常生活必须品（2016.5.27）"></a>
+<p>委内瑞拉民众排长队等购日常生活必须品（2016.5.27）</p>
+</div> <p>
+反对派对阿尔马格罗的建议表示欢迎，并敦促国际社会加大对马杜罗政府的压力。</p>
+<p>
+<b>愤怒</b></p>
+<p>
+马杜罗总统对美洲国家组织秘书长阿尔马格罗关于暂停委内瑞拉成员国身份的倡议愤懑不已。据《宇宙报》在线报道，马杜罗对成千上万自己的支持者发表讲话，呼吁大家"起而抵抗"。他称，南美国家组织和美国违反国际法，与委内瑞拉法西斯主义右翼联盟，干涉委内瑞拉内政。马杜罗并以粗鲁言辞，取笑阿尔马格罗和南美国家组织宪章中有关民主制的条款。他同时指控国会议长阿鲁普（Ramos Allup）致力于实现来自境外的干预。</p>
+<p>
+当天晚些时候，马杜罗又在电视上发表讲话，呼吁全国民众起来反抗"干涉主义"。他称，他尤其希望信奉社会主义的青年们举行声势浩大的反帝、反阿尔马格罗示威游行。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297540/19283407" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283407_404,00.jpg" alt="Venezuela Proteste der Opposition in Caracas" title="委内瑞拉民众抗议场面（2016.5.25）"></a>
+<p>委内瑞拉民众抗议场面（2016.5.25）</p>
+</div>
+<p>在"社会主义"政府掌控17年后，拥有世界上最大石油蕴藏的这个南美国家内外交困，如坐火药桶。在经济上，生产几乎停滞。2015年，经济萎缩7%，通货膨胀率已涨到500%，且涨势继续；在生活供应方面，某些地区甚至已无法满足居民日常之需。因长期干旱，能源供应已无法保障，当局强令在许多地区实施限电，每天都停电数小时，引发民众强烈不满。民调结果显示，有70%的委内瑞拉人希望马杜罗下台。本月初，反对派联盟提出的全民共投确定马杜罗未来的倡议书获得185万人的签名。作为应对措施，马杜罗宣布国家进入紧急状态，并下令进行军演，以示抗击外来入侵的决心。</p>
+<p>
+数月来，美洲国家组织领导人一再对委内瑞拉政局表示忧虑，并称马杜罗是"专制者"。</p>
+<p>
+经国际社会斡旋，上周，该国朝野双方代表在多米尼加共和国会晤，寻求解决危机之道，但未成功。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IyB6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政坛乱 “姊妹”吵不停</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）基民盟和基社盟之间的严重不和应归咎于"默克尔（基民盟主席）和泽霍费尔（基社盟主席）之间的争执吗？对这样的说法，德国财长朔伊布勒予以驳回。在周二接受德国电视二台采访时，他说，这不是争执，而是"对默克尔的攻击"。在这位老基民盟政治家看来，联盟党内部的纷争完全应由基社盟负责，基社盟对基民盟的做法是单方面的，而基民盟不管从整体还是个人来讲，都没有对基社盟做过类似的事。</p>
+<p>
+<b>相互指责</b></p>
+<p>
+难民政策上的分歧早就让基民盟和基社盟越来越对立。在右翼政党选项党在选举中节节获胜之后，基社盟主席泽霍费尔以及多名该党政治家纷纷指责默克尔的政策让联盟党越来越向左，因此吓跑了传统选民。基社盟代表还表示，不排除基社盟在明年的大选中独立参选的可能性。</p>
+<p>
+而基民盟政治家则认为，是泽霍费尔不断攻击默克尔的做法让联盟党之前的支持者背之而去。而基社盟可能单独制定选举纲领、2017年独立参选的传言更是引起了愤怒、不安和信任危机。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19297568/19296937" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19296937_404,00.jpg" alt="Finanzminister Schäuble zeigt mit dem Finger" title="德国财长朔伊布勒"></a>
+<p>德国财长朔伊布勒</p>
+</div> <p>
+<b>寄希望于闭门会议</b></p>
+<p>
+按计划，联盟党将在6月24日至25日举行闭门会议，寻求相互靠拢的可能性。但直到现在，双方甚至无法就会议地点达成一致。双方同意会议在慕尼黑和柏林以外的地方举行，但具体在哪儿，还得由默克尔和泽霍费尔两人做出最后决定。</p>
+<p>
+在这样的背景下，默克尔和泽霍费尔本周二在能源转型峰会前举行了半小时单独会晤。会晤究竟取得什么成果未向外界透露。来自联盟党圈内人士的消息说，这并非一次危机会谈，因为半小时毕竟太短了。</p>
+<p>
+<b>事关大选</b></p>
+<p>
+据Insa民调机构受《图片报》委托所作的一项最新民调，德国执政联盟的支持率首次跌破50%的门槛。如果本周日举行选举，联盟党的支持率将为30%，比上周下降0.5%，社民党的支持率为19%，比上周下降1%。</p>
+<p>
+联盟党内部的纷争如何发展势必将对明年的选举起到举足轻重的作用。</p>
+<p>
+德国内政部长德梅齐埃（基民盟籍）表示，事态已经发展到损害整个联盟党的地步。基社盟总秘书长朔尔（Andreeas Scheuer)指责基民盟没有自己的特色，而基社盟在巴伐利亚州支持率很高。大联合政府的各方必须充分认识到这一点。</p>
+<p>
+联盟党议会党团主席考德尔（Volker Kauder) 试图搞平衡。他在议会党团会议间隙表示："如果两个人吵架，总是双方都有责任。"但他也补充说："先是民众，再是国家，其次才是自己。如果认真对待这句话，那么现在该到了结束争执的时候了。"考德尔的这番箴言估计是针对巴伐利亚州长泽霍费尔。许多基民盟政治家都指责泽霍费尔只关心基社盟能否在巴伐利亚州取得绝对多数，对其它问题却丝毫不关心。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IyA0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士圣哥达铁路隧道通车</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这条南北走向、穿越阿尔卑斯山的圣哥达隧道正式运营的日子是6月1日。它是目前世界上最长的铁轨隧道。</p>
+<p>
+圣哥达隧道的缩写为GBT。早在1947年，瑞士工程师就动起设计这样一条铁轨隧道的念头。1963年一个专门委员会开始考虑各种方案。1992年瑞士公民表决为这一工程开放了绿灯，工程于1995年开工。2002年，开凿工作从南北两个顶端同时开始，2011年3月，开凿工作圆满结束。负责这一工程的瑞士联邦铁路阿尔卑斯运输公司总裁西莫尼（Renzo Simoni）说，整个挖掘工程一共从圣哥达山脉移出超过2800万吨的岩石。</p>
+<p>
+接下来，西莫尼的工程团队要为隧道铺设铁轨、安装通风设备。GBT其实包含两条铁轨隧道，它们之间相距40米，可以保证两列相向而行的列车同时行驶。铁轨旁设有4个相互连接的小空间，以便在出现火灾的情况下疏散人流和采取急救措施。</p>
+<p>
+2015年10月集装箱货车在GBT隧道完成了第一阶段的试车，2016年下半年将开始测试客车运行，而正式的商业铁轨运行将于今年12月中开始，必预期整整提前了一年。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,19296052_4,00.png" alt="Infografik Gotthard-Basistunnel Englisch">
+</div> <p>
+<b>工程技术的巨大挑战</b></p>
+<p>
+圣哥达隧道起于 Uri州的Erstfeld，止于Ticino州的Bodio，南北全长57公里，走向平直。途中的一些地方，隧道的高度同外部山峰的垂直距离高达2300米，可以同地球上最深的矿井相媲美。如果没有通风设备，这么深的隧道里的气温可达摄氏46度。</p>
+<p>
+开山凿石使用的是德国 Herrenknecht AG制造的世界上最先进的设备，它可以开凿软硬不同类型的岩石，而随着百万吨重的岩石被凿下，隧道仍必须保持稳定而不塌方 - 一个实在不可低估的工程技术挑战。</p>
+<p>
+<strong>只超预算21%</strong></p>
+<p>
+圣哥达隧道总耗资122亿瑞士法郎（110亿欧元），除去通货膨胀的因素，只比预算多出21%。英国牛津大学赛德商学院（ University of Oxford's Saïd Business School）的研究人员弗莱夫贝格（Bent Flyvbjerg）对德国之声表示，"超出预算21%的数字并不很差。"他说，欧洲大型交通建筑项目的实际造价平均高出预算的27%。</p>
+<p>
+该工程的负责经理西莫尼也认为，像GBT 这样的大型工程事先很难做出精准的费用预估，原因包括采取的技术在不断变化，且地质条件也不可能全部预知。</p>
+<p>
+<b>出于对环境的忧虑</b></p>
+<p>
+当然122亿瑞士法郎是一个天文数字，而瑞士修筑这样一条举世最长、最深的铁轨隧道，难道只是为破吉尼斯世界纪录吗？如果不是，那么动因又是什么呢？</p>
+<p>
+瑞士政府决定修筑圣哥达隧道的动因来自对环境的忧虑。该项目的指导思想是让更多的货运从汽车运输转向铁轨运输，从路面交通转到地下交通，从而减轻阿尔卑斯山区的环境压力。投入运行后，每天将有200至250辆噪音较小的电动机车穿过隧道，年货物运输量达4000万吨。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19297500/19287072" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19287072_401,00.jpg" alt="Schweiz Gotthard Basistunnel"></a>
+
+</div> <p>
+客运列车也可使用圣哥达隧道，苏黎世和卢加诺之间的行车时间将缩短45分钟。同现有的盘山公路相比，新隧道更便捷、带来更快的速度，从而节省费用，因此人们估计，它将扩大阿尔卑斯山的货运和客运量，并由此提升经济效益。</p>
+<p>
+但这一切的圆满实现，还要等到GBT的姊妹隧道、15.4公里长的CBT全线开通，预期的这个日子在2019年。</p>
+<p>
+即便今天，瑞士经济已经感受到圣哥达隧道带来的好处，而它并不局限于建筑工程创造了就业机会，伴随隧道的动工，还同时出现了所谓的"隧道观光热"，阿尔卑斯山运输公司称，自1996年以来，已有超过100万人次专门前往GBT的施工现场，观看工程的进展。</p>
+<br><p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Iy8n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">七分之一德国儿童生活在贫困中</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）左翼党联邦议员齐默曼（Sabine Zimmermann）根据联邦劳动署的统计数据进行评估的结果令人震惊。去年，德国每7个儿童中就有一个生活在依靠领取最低社保（Hartz IV）的家庭。这比上一年度增加了3万人。</p>
+<p>
+在一些个别地方，儿童贫困的问题尤为严重。例如在首都柏林和不来梅市，2015年末的统计显示，15岁以下儿童中有近三分之一生活依靠政府的最低保障。在萨克森-安哈尔特州（Sachsen-Anhalt），这一比例为22%，汉堡为20%。巴伐利亚州的情况最好，那里仅有6.5%的儿童家庭依赖最低社保。</p>
+<p>
+在德国东部各州，15岁以下未成年人依赖低保的平均比例为20%，而西部地区的比例为13%。</p>
+<p>
+齐默曼表示，谈到儿童贫困，问题并非这些儿童的贫困，而是他们的父母生活在贫困中，而这对其子女会产生直接的影响。她指出，领取最低社保的有孩子的家庭数量如此巨大，反映出许多地方的劳动市场形势依然紧张，就业机会不足，许多工作岗位收入过低。</p>
+<p>
+这位左翼党联邦议院党团副主席批评联邦政府，对这一早已众所周知的问题无所作为。"社会保障的目的必须是避免出现贫困，为所有人创造参与社会生活的条件"，她认为，应采取的措施之一是提高最低社保中儿童补助的金额。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19297425/18807493" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18807493_401,00.jpg" alt="Deutschland Symbolbild Kinderarmut" title="儿童的健康发展不能由父母的钱包决定。
+"></a>
+<p>"儿童的健康发展不能由父母的钱包决定。"
+</p>
+</div> <p>
+社民党籍的德国联邦劳工部长纳勒斯（Andrea Nahles）表示，儿童贫困是一个"令人心情沉重的现象"。要消除这一现象，关键在于"让父母双方中至少一方得到工作"，这样才能打破失业和贫困的恶性循环。她认为提高社保金额无法解决结构性问题，但改善托幼条件是一个有效的辅助性措施。</p>
+<p>
+德国30个工会和社会福利团体签署联合声明，呼吁政府为改变儿童贫困现状制定方案。声明称，提供给儿童的每月基本保障金额应提高50欧元。德国儿童保护联合会主席希尔戈斯（Heinz Hilgers）强调，贫困威胁到这些儿童未来的发展机遇。</p>
+<p>
+绿党家庭政策发言人布兰特纳（ Franziska Brantner）则批评政府的家庭扶助政策"走在错误的方向上"，因为陷入贫困的儿童数量一年比一年高。她大声疾呼："儿童的健康发展不能由父母的钱包决定。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Iy7l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本三菱材料与中国劳工受害者达成和解</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本三菱材料公司周三与数千名中国劳工受害者及其家属正式达成和解，三菱公司对于在二战期间中国劳工被强掳至日本劳动致歉并同意支付赔偿金。这些中国当年被强迫在该公司前身三菱矿业株式会社经营的10座煤矿场中劳动。</p>
+<p>
+三菱材料在一份声明中表示，该公司周三在北京与三名中国幸存劳工代表签署了和解协议。</p>
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297361/19297296" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19297296_404,00.jpg" alt="China Shijiazhuang Demonstration mit Banner " title="日本最高法院在2007年裁定不承认中国人拥有索赔权后，中国受害者团体及三菱材料展开了个别谈判"></a>
+<p>日本最高法院在2007年裁定不承认中国人拥有索赔权后，中国受害者团体及三菱材料展开了个别谈判</p>
+</div> <p>
+据中新网报道，根据协议，三菱材料将向3000多名中国受害者或其家属支付10万元人民币的赔偿，并在日本为受害者建立纪念碑。报道引述《和解协议书》写道，三菱材料表示，二战期间根据日本国政府内阁《关于向日本内地输入华人劳工的决议》，约39000名中国劳工被强掳至日本，三菱矿业及其承包公司接受其中一部分3765名劳工到其作业场所，强迫其在恶劣条件下劳动，其中有722名中国劳工身亡。</p>
+<p>
+三菱材料在声明中写道，在周三的签字仪式上，该公司对于其历史责任表达"真诚的道歉"，三名中国劳工代表也接受致歉。</p>
+<p>
+美联社指出，在上世纪40年代初期，约4万名中国人被强掳至日本被迫劳动，以解决当地劳工短缺的问题。许多中国劳工死于暴力对待或营养不良。</p>
+<p>
+<b>历史性和解</b></p>
+<p>
+据日本共同社报道，这是日本民间企业自行与日本最高法院不承认拥有索赔权的中国受害者，就道歉和赔偿达成的历史性和解。该报认为，此举有可能对与日本企业相关的其他战后补偿问题走向做出影响。</p>
+<p>
+共同社指出，日本政府的立场是根据1972年《日中联合声明》，中国在放弃对日本政府索赔权的同时，也放弃了民间对日本的索赔权。因此日本最高法院在2007年裁定不承认中国人拥有索赔权后，中国受害者团体及三菱材料展开了个别谈判。</p>
+<p>
+美联社报道称，至少还有两家日本建设公司也采取了类似行动，向小部分的受害者家属做出赔偿。2015年，三菱材量也曾就强迫劳动向美国战俘道歉。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IxrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国司法部长：与中国对话 小步向前</a>
+</h2>
+<p>
+<p>
+<b>德国之声：言论自由在德国政府间磋商中讲扮演一个角色吗？</b></p>
+<p>
+马斯： 在我们与中国政府的对话中，该议题一直扮演着角色。德国当然在中国有经济利益，但司法独立和保护人权也关系到德国本身的利益。因此，和中国人展开对话很重要。只有对话，才能谈及那些对我们来说重要的问题。艺术家必须享有更多创作自由，律师、尤其是人权律师可以从事自己的工作，而不用担心受到迫害。很遗憾目前的情况还并非如此。但我们利用每一次和中国政府对话的机会向其指出这些问题，并且清楚地表明，我们所理解的法治国家是保证在华企业法治安全的必要前提。但在我们与中国的对话中，人权问题和个人自由总是一个独立的话题。</p>
+<p>
+<b>德国之声：今年4月，中国通过了一项限制非政府组织活动的法律。该法也关系到德国在中国的非政府组织。去年就该法进行讨论时，您对此持提出了强烈批评。现在这部法律通过了，您怎么看有关后果？</b></p>
+<p>
+马斯：遗憾的是这个问题不仅是中国才有。俄罗斯、以色列也有非政府组织法规。它被称作透明法规，实际上是去审查非政府组织背后是谁，遵循什么样的利益，以便适时施加压力。因此，我们一直对这样的法规提出批评，在这次政府间磋商中也会提及这一问题。诚然，和其它问题一样，我们最终不可能在所有问题上阻止中国政府去做那些就我们对法治国家的理解不对的事，但是，这不等于说这个议题已经被我们搁置一边。相反，德国政府不仅之前，也会在今后会向中国政府指出，我们希望独立组织，包括德国在华基金会，可以在中国不受阻挠地展开工作。</p>
+<p>
+<b>德国之声：中国对批评非常敏感，德国在中国有经济利益。默克尔总理能在多大程度上施加压力，推进中国人权？</b></p>
+<p>
+马斯：我认为德国对中国也特别重要。默克尔总理在多次访问中强调，德国不仅仅看重经济利益，人权、法治和司法也是重要议题。德国和中国展开法治国家对话已经十几年了，双方每年交替在北京和德国举行为期一周的讨论。今年是在德国。讨论的题目并非没有批判性。去年我们讨论了针对妇女的家暴问题，推动了反家暴法去年在中国的诞生。今年讨论的题目是数字时代消费者的权利。网上自由在中国是一个棘手的话题。我们认为，这些小的步伐，不管是关系到消费者还是关系到公民的权利，都必须一步步地迈进。在人权和司法方面，中国和我们认识的法治国家还有很大差距，但因此就中止对话对我们来说不是一个选项。因为我们不认为这会对谁有益。我们也利用这些机会和活跃人士、人权律师会面，表明德国政府密切关注事态的发展。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19296342/19295613" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19295613_401,00.jpg" alt="Deutschland Berlin Heiko Maas und Peter 18969609" title="德国司法部长马斯与德国之声台长林堡（Peter Limbourg）　"></a>
+<p>德国司法部长马斯与德国之声台长林堡（Peter Limbourg）　</p>
+</div> <p>
+<b>德国之声：您去年到中国讨论了人权和司法问题，在那之后不久，200名律师就被拘留，一些迄今仍被关押。您觉不觉得，你们来，中方礼貌地倾听，你们一走，他们想怎么就怎么？</b></p>
+<p>
+马斯：是的，有时会有这样的印象。尤其是去年。我们刚刚才离开中国，刚刚才讨论过律师的权利，许多律师就被拘捕。很多人现在已经获释，但并非所有人，而且他们从事自己的职业也并非能免受迫害。因此，在即将举行的政府间对话中我们将把这个问题提上议事日程，促进德中律师之间的交流。德国律师协会、联邦律师公会推出了和中国律师共同开展项目的计划。我们已经有了一个培训法官的项目，还将组织律师培训以及具体问题的交流。也就是说，我们必须消除障碍，让在中国从业的律师能够和德国方面、和德国律师组织进行交流，以加强他们在中国的地位。这是我们将开展的项目，也是对去年发生的事做出的回应。</p>
+<p>
+<b>德国之声：一些中国异议人士成为媒体关注的焦点，比如目前生活在德国的艺术家艾未未。德中政府间磋商也会谈及现处软禁中的记者高瑜的命运吗？</b><br></p>
+<p>
+马斯：我们去年就和中国政府讨论了该问题。这也是我们将继续关注的重点。德国外交部，施泰因迈尔和该部员工们积极参与中国事务，也取得了一些成果，但和我们所希望的尚有差距。因此，这些议题都摆在我们的议事日程上。我们过去，比如在上次法治国家对话中，在德国使馆安排和中国的人权律师见了面。这并不是那么容易的事，当时我问那些中国律师："我们见面对你们来说是好事，还是会导致更多迫害？"他们告诉我，"不，见面对我们好。你们讲出来，把合影放在推特上，这会对我们有帮助。因为这表明，德国政府关注律师的命运。这可以加强他们的地位，而不是削弱他们。"因此，我们将继续这样做，在所有访问和会面中都这样做。</p>
+<p>
+<b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iy3c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国能源转型改革峰会达成基本要点</a>
 </h2>
 <p>
@@ -919,614 +1176,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxOl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的欲拿下库卡 反对者来头不小</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《法兰克福汇报》周一（5月30日）报道称，欧盟数字经济委员厄廷格(Günther Oettinger)认为库卡（Kuka）对欧洲工业具有重要战略意义。他呼吁其他大股东考虑其它欧洲公司的投资要约。这名来自德国的欧盟政治家还表示，类似的参股行为在中国是完全不可能的。</p>
-<p>
-5月18日，中国家电制造商美的集团
-<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%8B%9F%E6%8E%A7%E8%82%A1kuka%E4%BA%8B%E5%85%B3%E5%BE%B7%E5%9B%BD%E5%9B%BD%E5%AE%B6%E6%88%98%E7%95%A5/a-19266827">宣布</a>将出资46亿欧元，买下德国机器人制造企业库卡30%的股权。库卡在全球拥有大约12000员工，堪称工业机器人领域的领军者。</p>
-<p>
-《法兰克福汇报》周一援引消息人士称，德国经济部长加布里尔在上周的内阁会议上也提到美的收购库卡一事，他的立场很明确：库卡必须继续保持其欧洲企业的属性。但是该报指出，德国政府不愿公开表态，加布里尔的一名发言人说："我们了解到有关库卡的报道。但是这是一个企业的决定，我们不多加评论。"</p>
-<p>
-<b>最大股东有话要说</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19294571/19286551" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19286551_404,00.jpg" alt="Deutschland Augsburg Till Reuter, Vorstandsvorsitzender der KUKA AG" title="库卡总裁劳伊特持积极态度"></a>
-<p>库卡总裁劳伊特持积极态度</p>
-</div>
-<p> 美的宣布大举入股库卡的当天，库卡总裁劳伊特（Till Reuter）当天对媒体说，他对美的的报价毫不吃惊，因为两家企业商谈这桩生意已有数周时间，内容涉及改善共同的物流机器人和服务机器人的生产以及将该业务推动到中国去，"我们完全不认为这是一次敌意兼并。"他还说，如果美的的计划得以实现，将是中国在德国迄今以来最大的收购行为。</p>
-<p>
-在
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%AF%B9%E7%BE%8E%E7%9A%84%E5%A2%9E%E6%8C%81%E8%A1%A8%E7%A4%BA%E4%B9%90%E8%A7%82/a-19286527">上周五</a>的全体股东大会上，劳伊特再次对美的增持表达乐观态度。他表示，美的集团的提案将能为库卡带来战略支持，尤其是能对库卡进军中国市场提供帮助。</p>
-<p>
-至少持有库卡25%股份的福伊特（Voith）集团目前是库卡的最大股东，因此在股东大会上有权否定管理层的路线。</p>
-<p>
-福伊特集团总裁兼首席执行林哈德(<em>Hubert Lienhard</em>)对库卡总裁劳伊特在股东大会上的表态表示惊讶。林哈德介绍，董事会宣布了一项结果未定的考核，“我不理解，他为何现在就能作出如此肯定的表态。”“库卡回复这一控提案的方式，让我们很惊讶，令我个人震惊。相关考核必须要完全在结果未知的情况下进行。”</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxHd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国为奶农提供1亿欧元紧急援助</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国政府将向本国奶农提供至少1亿欧元的
-<a href="http://dw.com/zh/%E6%94%BF%E5%BA%9C%E8%A1%A5%E8%B4%B4%E5%8F%8D%E8%87%B4%E5%A5%B6%E5%86%9C%E7%A0%B4%E4%BA%A7/a-19292869">紧急援助</a>，以应对价格急剧下降的困境。在柏林举行奶农、加工厂和销售业代表参加的"牛奶峰会"后，德国农业部长施密特（Christian Schmidt）宣布了上述消息。他表示，将于财政部长朔伊布勒、联邦议会党团和各联邦州举行磋商，如何解决这笔资金的问题。这笔资金将以现金援助和减负的形式让德国7万余名奶农受益。但农业部长也强调，根本的问题必须靠牛奶市场上的结构性改革才能实现："维持现状不是办法。"</p>
-<p>
-从奶农处收购牛奶的价格甚至跌到不及每升20欧分。要覆盖成本，至少要35欧分。连续数月下跌的价格要归咎于牛奶市场的供过于求。农业部长施密特表示，奶农将获得贷款、担保和税务减负，以度过财政难关。</p>
-
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19235120">
-<div class="mediaItem" data-media-id="19235120">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160504_001_lebensmittel_01f_sd"><input type="hidden" name="file_duration" value="218"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“德国人重视汽车胜过食物”"><input type="hidden" name="media_id" value="19235120"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160504_001_lebensmittel_01f.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">03:38</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>“德国人重视汽车胜过食物”</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/19235120">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Ihvs%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D+http%3A%2F%2Fdw.com%2Fp%2F1Ihvs%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Tumblr-sharing&name=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Weibo-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Renren-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Kaixin-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Digg-sharing&title=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%2Fav-19235120%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E5%BE%B7%E5%9B%BD%E4%BA%BA%E9%87%8D%E8%A7%86%E6%B1%BD%E8%BD%A6%E8%83%9C%E8%BF%87%E9%A3%9F%E7%89%A9%E2%80%9D', '19235120', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1Ihvs</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>“德国人重视汽车胜过食物”</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>此外，农业部长还希望控制牛奶产量，以稳定市场。他对《帕绍新报》表示："我们需要减少牛奶产量，提高牛奶价格。"但他强调，这需要市场参与者--奶农和销售商自身达成一致。在一个社会市场经济里，干预价格政策"不是国家的任务"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxH0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：红色“直男癌”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南德意志报》28日在其政治版发表署名文章"红色的大男子主义者（Rote Machos）"。文章在开头指出："男人和女强人过不去已不是什么新闻了。中国人也不例外。中国历史上也不乏女子执政，如慈禧太后等。然而，在男性主导的历史记载中，这些女性通常会被描述成有病的、道德堕落的花痴。一个多星期前，台湾迎来女总统
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E6%80%BB%E7%BB%9F%E8%94%A1%E8%8B%B1%E6%96%87/a-18984158">蔡英文</a>，她由此成为华语世界权力最大的女性。在台湾的竞选中，蔡英文的性别从未成为被讨论的话题。现在确实需要中国官媒新华社的评论文章来提醒世人：女性是危险的物种，尤其是单身女性。"</p>
-<p>
-署名为王卫星的新华社文章中强调，单身女政客"没有爱的情感拖累，没有家的掣肘，没有子女的牵挂，在政治上的行事风格与行事策略往往偏向情感化、个性化、极端化发展"。</p>
-<p>
-《南德意志报》的文章提及新华社文章的上述中心思想，并注意到作者王卫星的职位--海峡两岸关系协会理事、军事科学院外军研究部部长。《南德意志报》还观察到中国网民对此文以及王卫星性别歧视的普遍不满。"王卫星由此被网民列入患有'直男癌'的名人行列。"</p>
-<p>
-文章最后写道："共产党领导的中国最初为解放女性而有所作为，但是却不知道在什么时候停止了继续努力的脚步。根据联合国2013年发布的性别不平等指数，中国在187个国家中排名第91位，落后于伊朗和乌克兰等国。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19294090/17119633" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17119633_401,00.jpg" alt="14th China International Industry Fair 2012 in Shanghai China ARCHIVBILD" title="中国的机器人使用密度依旧较低"></a>
-<p>中国的机器人使用密度依旧较低</p>
-</div> <p>
-<b>大势所趋</b></p>
-<p>
-德国信息产业新闻网站heise.de周一（5月30日）将目光聚焦中国的企业生产自动化进程，发表文章"中国：为人民服务的机器人（China: Roboter fürs Volk）"。</p>
-<p>
-文章指出："目前中国经济成就仍然依靠着一亿工人。这些工人创造出的价值占该国国内生产总值的36%。然而，由于工资不断上涨，去年中国的出口总值经历2009年金融危机以来的首次下滑。因此，企业现在趋向使用机器人。上海剑桥工业集团CIG的负责人之一Gerald Wong说：'企业只能实施自动化，否则没有未来。'"</p>
-<p>
-heise.de的文章继续写道："中国政府有意推动这一发展：根据今年3月通过的'十三五'规划纲要，国家将投入数十亿人民币，资助通过采用机器和机器人进行现代化升级的企业。中国人希望在2049年中华人民国成立100周年前
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%B7%A5%E4%B8%9A40%E8%B6%85%E8%BD%A6%E9%81%93%E4%B8%8A/a-18556408">超过</a>西方竞争者，建立高科技工业。因为目前相比其它国家，中国的机器人使用密度依旧较低：平均每1万名制造业工人对应着36个机器人，而日本、德国和美国的这个数字分别是315、292和164。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxDV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得前总统被判终身监禁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）设在塞内加尔首都达喀尔（Dakar）的非洲特别法庭判处73岁的哈布雷（Hissène Habré）终身监禁。他被指控在1982年至1990年执政期间，犯下反人类罪、强奸和性奴役等罪行。</p>
-<p>
-头戴白色头巾和墨镜的哈布雷坐在被告席上，面无表情地聆听了宣判。而在场的受害者则爆发出一阵欢呼。被告的辩护方驳回了所有指控。在宣判后15日内，被告有权提出上诉。</p>
-<p>
-这是首次有一位非洲国家的首脑在另一个非洲国家出庭受审。在1990年政权被推翻后，哈布雷流亡塞内加尔，一直居住在达喀尔一个富人区，被当地居民认为是个低调、乐善好施的穆斯林。塞内加尔政府长期拒绝协助对哈布雷的司法追究，直到现任总统萨尔（Macky Sall）2012年上台后，2013年6月哈布雷才被软禁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19293873/19136495" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19136495_404,00.jpg" alt="Senegal Dakar Younous Mahadjir (R) Oppostion Tschad" title="许多受害者成为证人(2013年7月资料图片）"></a>
-<p>许多受害者成为证人(2013年7月资料图片）</p>
-</div> <p>
-同年塞内加尔和非洲联盟共同成立特别法庭，审理哈布雷政权时期犯下的罪行。去年7月法庭开庭审理以来，有93名受害者和33名证人出庭作证。哈布雷本人称对他的审判是一场闹剧，并多次在法庭上引发骚动场面。</p>
-<p>
-<b>大规模酷刑和虐待</b></p>
-<p>
-哈布雷的独裁统治被视为现代非洲历史上最残酷的政权之一。仅该国秘密警察的文件记载的虐待和酷刑的受害者就超过12300人，1200多人被折磨致死。根据乍得一个真相委员会的调查结果，哈布雷政权要为4万人的死亡或失踪负责。有2000余名受害者向法庭陈述了自己的经历。此外专家还在乍得勘查了多处埋葬大批无名死者的墓穴。</p>
-<p>
-哈布雷否认对上述罪行知情。他还曾拒绝出庭、宣布不会承认判决。直到最后一次庭审，他 始终保持缄默，拒绝与法庭进行任何合作。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxEE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海再成难民“坟墓”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）仅仅上周，就有1万3000多艘难民船抵达欧洲，同时有多达900人死于途中。国际社会从幸存者口中才能获得相关信息。一些难民向非政府组织"拯救儿童"（Save the Children）的本内德托（Giovanna di Benedetto）讲述了他们的遭遇。周三晚间，他们从利比亚撒布拉塔（Sabratha）搭乘两艘破旧渔船启程，一艘没有发动机，只能由另一艘拖着航行。</p>
-<p>
-"周四早上，后面的那艘小渔船进水了。一些人掉进海里，试图游到前面的船上。有些人拽住缆绳。后来缆绳被割断，后面那艘船就沉下去了。"本内德托复述了他所听到的事情。</p>
-<p>
-沉船里有多少人，人们只能大致猜测。援助者认为
-<a href="http://dw.com/zh/%E5%9C%B0%E4%B8%AD%E6%B5%B7%E5%8F%91%E7%94%9F%E4%B8%89%E8%B5%B7%E8%88%B9%E9%9A%BE-%E4%BC%B0%E8%AE%A1700%E4%BD%99%E7%A7%BB%E6%B0%91%E4%B8%A7%E7%94%9F/a-19291600">大约有500人</a>。周五下午，又有一艘小船沉没，救援人员打捞起45具尸体，其中包括许多孩子。究竟有多少人葬身大海，无人知晓。</p>
-
-
-<div class="col3">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserL video" data-media-id="19208079">
-<div class="mediaItem" data-media-id="19208079">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160422_002_patrouillen_01v_sd"><input type="hidden" name="file_duration" value="126"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="北约地中海上拦截难民船"><input type="hidden" name="media_id" value="19208079"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,19201229_303,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:06</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>北约地中海上拦截难民船</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1681/19208079">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Iatj%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9+http%3A%2F%2Fdw.com%2Fp%2F1Iatj%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Weibo-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Renren-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Digg-sharing&title=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9%2Fav-19208079%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%8C%97%E7%BA%A6%E5%9C%B0%E4%B8%AD%E6%B5%B7%E4%B8%8A%E6%8B%A6%E6%88%AA%E9%9A%BE%E6%B0%91%E8%88%B9', '19208079', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1Iatj</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>北约地中海上拦截难民船</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p><b>局势恶化</b></p>
-<p>
-"过去几天里情况急剧恶化。仅在上周就发生了至少四起沉船事件。我们所说的是这些船都是装满人的破船或者是橡皮艇。有些人是因为发动机故障而死在海上，"本内德托表示。</p>
-<p>
-沉船死者中绝大多数是非洲人，尤以来自索马里、厄立特里亚和西非的人居多。在利比亚，他们面对武装民兵的威胁，得不到任何保护。而武装民兵在该国实行恐怖统治的同时，又扮演者"蛇头"的角色。"医生无国界"的马佐尼（Paola Mazzoni）表示，许多抵达意大利的幸存者伤势严重。</p>
-<p>
-"他们往往根本不想上这些橡皮艇。但是，如果他们拒绝这样做的话，就会被杀，因为人命根本不值钱。"</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="地中海使命：海上札记" data-id="19218168" data-date="20160428" data-datetime="201604281420">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212568_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Leinen los" title=" 艰巨的使命">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2> 艰巨的使命</h2>
-<p>德国海军最大的军舰“法兰克福”号正在起锚。该舰参与欧盟“索非亚”行动在地中海打击非法偷渡，救援在海上遇险的难民。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212562_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Ortung von Flüchtlingsbooten " title="一览无余">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>一览无余</h2>
-<p>
-“法兰克福”号上的值班军人全天候在岗，随时关注执勤海域的情况。并非发现的每个目标都是一艘难民船。地中海上有很多货轮、邮轮在航行，还有其他参与“索非亚”行动的欧盟舰船。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19213685_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Leinen los" title="例行检查">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>例行检查</h2>
-<p>
-今天风浪太大，不会有难民船出海。舰上的卫生员利用这个机会给大家做例行体检。所有官兵都要定期体检。舰上还有一位牙医。在必要情况下，医院还可以实施手术。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212563_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Kommandant Andreas Schmekel " title="医生、面包师、牧师">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>医生、面包师、牧师</h2>
-<p>
-舰长Andreas Schmekel（右）是舰上200多官兵的指挥官。除了普通水兵和医务人员，还有厨师、面包师和随军牧师。大多数人在海上一待就是几个月。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19213687_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Leinen los" title="随时做好准备">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>随时做好准备</h2>
-<p>
-没有人知道，什么时候会有难民船遇险。因此船员们做好了随时应急的准备。在甲板上的这个集装箱里，难民会被检查身上是否携带武器，并得到初步的医疗救护。如果一下子有数百人上船，等所有人都检查完，可能要一天的时间。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212559_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Maschinengewehr " title="熟能生巧">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>熟能生巧</h2>
-<p>
-在没有险情的日子里，士兵们要进行日常训练，包括武器训练，尽管欧盟在地中海的使命不会使用武器。此外还有气象、消防和堵塞渗水漏洞的演练。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212534_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Kombüse" title="一丝不苟">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>一丝不苟</h2>
-<p>
-除了执勤和训练，大多数船员们还要轮流打扫卫生、帮厨。每天下午16点全船开始一小时的清洁工作，从导航仪表到楼梯扶手，都要擦拭干净。对大多数船员来说，紧张的一天下来，个人的业余时间所剩无几。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212531_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main " title="结伴而行">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>结伴而行</h2>
-<p>
-大海航行并非始终独来独往。德国“卡尔斯鲁厄”号驱逐舰、意大利“卡弗尔”号航空母舰和“法兰克福”号在演习组队航行。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212564_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Deck" title="水上给养仓库">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>水上给养仓库</h2>
-<p>
-“法兰克福”号是一艘补给舰，它为舰队中的其他小型军舰运载、提供燃油和水。舰上的医院可以医治伤病员。现在该舰专辟出一部份供接收难民。这些难民将被送到最近的港口或其它船只上。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212553_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Tankmanöver " title=" 海上加油">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2> 海上加油</h2>
-<p>“法兰克福”号在给西班牙“Numancia”号驱逐舰加油。这是一个颇有难度的行动，两艘舰艇以20公里的时速并排航行，加油期间必须始终保持固定的距离。加油过程可能持续一个多小时。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212561_303,00.jpg" alt="Mittelmeer Einsatzgruppenversorger Frankfurt am Main Motivationshilfe " title="想家的时候">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>地中海使命：海上札记</h4>
-<h2>想家的时候</h2>
-<p>如果想家了，可以到指挥台上看一看距离回家天数的“倒计时”。海上没有无线通讯网，无法手机通话。不过每过几周“法兰克福”号都会停靠在一个港口，补充给养，让船员们休息放松。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>而在利比亚沿海地区，似乎还有成千上万人还在等待跨越地中海。根据国际移民组织的消息，目前利比亚有70万到100万移民。意大利政府因此加强向欧盟施压，要求布鲁塞尔与非洲国家进行谈判，按照
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%80%E8%87%B4%E9%80%9A%E8%BF%87%E9%9A%BE%E6%B0%91%E5%8D%8F%E8%AE%AE/a-19128078">"欧盟-土耳其难民协议"</a>的模式，达成一份协议。但意大利内政部长阿尔法诺（Angelino Alfano）同时表示，关键是稳定利比亚的国内局势：</p>
-<p>
-"如果我们能够与一个局势稳定的利比亚达成协议，局势才能真正得到改善。"</p>
-<p>
-尽管由军方、海岸警卫队和私人救援组织组成的救援力量几乎日以继夜地投入工作，意大利政府依然不愿意实施"紧急状态"。总理伦奇（Matteo Renzi）表示，目前抵达的难民数量与去年相当。意大利难民收容系统并没有濒临崩溃。按照他的说法，恰恰相反，意大利是"欧洲乃至世界的一个榜样"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ix8L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">左翼党情绪复杂</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）此次党代会上，她连续两天成为主角。一次是出于自愿，另一次是被动的。上周六（5月28日），瓦根克内希特（Sahra Wagenknecht）成为一次蛋糕攻击的牺牲品；上周日，她则以一个热情洋溢的演讲让党内同仁们大为振奋。完全可以说，两个事件之间存在着关联。那个粘糊糊的甜点之所以会罩在她的脸上，是因为，作案人是要借此奚落她这个所谓的人类之敌。而这一计策全然落空，因为，相关指控全然错误，马德堡会议的近600名代表完全站在这位联邦议会左翼党党团主席的一边。</p>
-<p>
-这种团结一致原非理所当然，因为，瓦根克内希特常常引发极端化。今年3月的三州议会选举前，她就曾因难民数字居高不下而提到"容纳能力有限和老百姓收容意愿有界限"。由此引发的愤怒也相应巨大。但是，在发生了党代会上的投掷蛋糕事件后，这样的愤怒情绪已荡然无存，尤其是，这位受到指责的当事人巧妙地扫除了对她在难民问题上可信度的疑虑。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19293553/19290563" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19290563_404,00.jpg" alt="Magdeburg Bundesparteitag Die Linke Sahra Wagenknecht Torte" title="遭蛋糕攻击一刻（2016.5.28）"></a>
-<p>遭蛋糕攻击一刻（2016.5.28）</p>
-</div> <p>
-<b>选项党提供了弹药</b></p>
-<p>
-德国选项党正好为她创造了条件。该党副主席高兰（Alexander Gauland）怀疑，多数德国人是否会愿意让黑皮肤的国家足球队队员博阿滕（Jérôme Boateng）作自己的邻居。瓦根克内希特在演讲中旗帜鲜明地驳斥了这位右翼民粹主义人士的观点，说道：高兰的话"让我作呕"。她称，大多数人会宁愿要博阿滕而不会要赫克（Björn Höcke）当邻居。赫克是图林根州议会选项党党团主席，因种族言论甚至在党内也引起争议。</p>
-<p>
-在本次左翼党大会上，选项党频繁被提及，成了左翼党对德国及欧洲所处现状提出原则性批评的一个关键词。在谈及选项党在今年3月份的州议会选举中取得的成功时，瓦根克内希特愤怒指出，"新自由主义者在哪里撒种，右翼便在哪里收获"。根据她的看法，除左翼党外，其它政党均属于新自由主义。在她眼里，不仅是基民盟/基社盟和自民党，而且，社民党和绿党也要为出现"野兽资本主义畅行无阻"这一现状负责。她指出，愤怒、无能为力和绝望是"无可替代"这一思维定式的结果。</p>
-<p>
-<b>没有左派阵营的左翼党</b></p>
-<p>
-这样的说法在本党同志们那里很中听。在巴登-符腾堡、莱茵兰-普法尔茨和萨克森-安哈尔特三州议会选举中败绩连连，同志们明显深受其苦。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19293553/19291939" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19291939_404,00.jpg" alt="Magdeburg Parteitag Die Linke Bernd Riexinger Katja Kipping" title="李克辛格尔和基平当选蝉联左翼党双主席（2016.5.28）"></a>
-<p>李克辛格尔和基平当选蝉联左翼党双主席（2016.5.28）</p>
-</div>
-<p>不过，会议结束时的这一光耀一幕并不能掩盖这一事实：左翼党面临着一系列问题。对社民党和绿党而言，显然还不能将它视为在联邦层面联合组阁的一种选择。民调结果也显示，为此，没有多数。2013年时，情况还大不相同。但当时，社民党决定再度与联盟党组成大联合政府。在党代会上仅获得78.5%的票数而再度当选的党主席里克辛格尔（Bernd Riexinger）说，"不再有左翼阵营了"。-他是对的。</p>
-<p>
-<b>无人企盼基希重返</b></p>
-<p>
-福利联合会负责人施耐德（Schneider）多年来对联邦政府的政策批评有加，指责政府执行的是"非社会性"政策。在马格德堡的左翼党大会上他应邀作了简短发言。此时，只有少数人知道，他已是左翼党的一名同志。及至正式得知这一消息，代表们的欢呼声震耳欲聋。</p>
-<p>
-而这显示了，左翼党的要求已然低到何种程度。毕竟，就重要性而言，施耐德自然远逊于拉方丹（Oskar Lafontaine）。这位前社民党主席和瓦根克内希特现在的丈夫没有出现在马格德堡会议上；前左翼党议会党团主席基希（ Gregor Gysi）亦付诸阙如。而若与会，基希亦不会轻松。因为，他对左翼党的执政意愿持怀疑态度。这个周末，没人愿意听到这样的话。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
