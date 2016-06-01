@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_rio2016_china_uniform" target="bbc-mirror">里约2016：中国代表团礼服再现红黄主色</a>
+</h2>
+<p>由中国本土品牌设计的奥运会代表团礼服所使用的颜色与中国国旗并不完全一样，但是对于中国媒体和民众来说，这仍是“番茄炒蛋”第三次出征。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_sichuan_teenager_stowaway" target="bbc-mirror">四川少年躲藏外航机舱企图偷渡迪拜被捕</a>
 </h2>
 <p>四川一名16岁少年误以为在迪拜当乞丐能赚取丰厚收入，在上周五（5月27日）于上海机场潜入阿联酋航空飞往迪拜的货机舱，在迪拜机场被警察逮捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_messi_tax_fraud_trial" target="bbc-mirror">阿根廷球星梅西因偷税指控在西班牙受审</a>
 </h2>
 <p>西班牙法庭指控梅西和他的负责财务管理的父亲豪尔赫在2007年至2009年间在西班牙偷税，金额超过450万美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_kangaro_implantso" target="bbc-mirror">澳洲女子骑车遭袋鼠撞 隆胸填充物救命</a>
-</h2>
-<p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
