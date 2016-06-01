@@ -21,19 +21,19 @@
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡迪拜行乞“致富”？</a>
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xiaomi_microsoft_patents" target="bbc-mirror">小米手机公司从微软购买1500项专利</a>
 </h2>
 <p>市场分析人士指出，这可能制造一个双赢的局面，小米将获得知识产权保护，而微软将扩充自己的合作伙伴队伍。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_trump_uk_visit_scotland" target="bbc-mirror">特朗普将在英国欧盟公投后即访英</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>日本三菱材料公司与中国二战被掳劳工受害者团体达成和解协议，三菱将向受害者及家属道歉并赔偿每人10万元人民币。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_soil_pollution_action_plan" target="bbc-mirror">中国将“毒地”整治列入“全面建小康”目标</a>
 </h2>
