@@ -17,6 +17,307 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与欧盟"友谊的小船"该不该翻？ 英国人这么看</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）记者的第一站是位于东南部的多佛尔（Dover）。这里距离英吉利海峡不到30公里，历史上，由于多佛尔城堡重要的防御作用，所以也有着"英格兰的钥匙"之称。另一方面，直到今天，多佛尔都是英国人通往欧洲的大门。</p>
+<p>
+<strong>有去有留的"英格兰的钥匙"</strong></p>
+<p>
+多佛尔市博物馆馆长John Ivesson认为，这个城市虽小但地理位置十分重要，是十字路口、岛屿和大陆之间的贸易枢纽，在历史上具有重要的军事地位。他是"亲欧派"："我觉得，欧盟给自由贸易带来便利。"55岁的他在这个人口仅约3万的小城住了近30年，不过他也经常穿梭于欧盟各地，不仅因为工作，也有着个人原因--他的太太是法国人。</p>
+<p>
+Jo却和John Ivesson的看法不同，她抱怨说："看看市区，店家都关门了，多佛尔不再是原来的多佛尔。"她与丈夫都支持英国脱离欧盟，认为这样英国才能加强边检。她对非法入境的难民感到恼火，这些人尝试坐渡船或是通过英法海底隧道进入英国境内。Jo表示："这里有需要的人，等了许多年，之后，社会住房却都分给移民了。"</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19167894">
+<div class="mediaItem" data-media-id="19167894">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160406_002_brexit_01f_sd"><input type="hidden" name="file_duration" value="109"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="阳光海岸度晚年 英国老人忧退欧"><input type="hidden" name="media_id" value="19167894"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160406_002_brexit_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">01:49</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>阳光海岸度晚年 英国老人忧退欧</h2>
+<p>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1IQRa%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7+http%3A%2F%2Fdw.com%2Fp%2F1IQRa%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Tumblr-sharing&name=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Weibo-sharing&title=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Renren-sharing&title=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Kaixin-sharing&title=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Digg-sharing&title=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4-%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7%2Fav-19167894%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4+%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%98%B3%E5%85%89%E6%B5%B7%E5%B2%B8%E5%BA%A6%E6%99%9A%E5%B9%B4%20%E8%8B%B1%E5%9B%BD%E8%80%81%E4%BA%BA%E5%BF%A7%E9%80%80%E6%AC%A7', '19167894', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1IQRa</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>阳光海岸度晚年 英国老人忧退欧</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+这对夫妇年龄在40来岁，他们觉得，这里正缺钱，数十亿资金却流向欧盟，他们也对此感到不满，丈夫Paul说："我们给欧盟支付了非常多的资金，但是根本不知道钱被用在哪儿了。"</p>
+<p>
+<strong>伦敦人怎么看？</strong></p>
+<p>
+记者的第二站是伦敦，单看民调结果，如果这是一场只有伦敦人投票的公投的话，那么结果大概会是留在欧盟。大多数被调人认为，英国在欧盟区内利大于弊，那么实际情况是否与民调相符呢？</p>
+<p>
+记者先走访了伦敦的一家自行车制造商，这家厂子每年生产大约5万辆折叠自行车，厂长Will Butler-Adams认为，除了本土市场之外，欧盟是一个更为重要的市场："我们约35%的产量都销往其他的欧盟国家，这当然是一个巨大的增长机遇。</p>
+<p>
+共同市场简化了出口程序，他可以在全欧洲范围内招募员工，简而言之："从我们工厂的角度来说，考虑到增长的市场，能在欧盟之内是非常棒的事情。"</p>
+<p>
+伦敦生活着许多大学生，与大多数在这里居住的年轻人一样，19岁的Elliot也主张"留欧"，他认为欧盟尤其给年轻人提供在其他国家学习或工作的机会："我们可以很方便的在其他欧盟国家生活，比如在柏林呆些年，我认为这很重要。" 他担心，一旦英国退出欧盟，就不能够像现在这样方便。</p>
+<p>
+24岁的Joshua在旨在帮助年轻选民备选的"Bite The Ballot"组织工作，他说："我们的目标有两个，一是让年轻人登记，二是，让他们对此有足够的了解，作出一个合理的决定。"这些年轻人应该了解正反两方的论据，经过深思熟虑，23号参加投票。</p>
+<p>
+<strong>"脱欧"阵地纽卡斯尔？</strong></p>
+<p>
+德国之声驻英国记者Stephanie Pieper的第三站是英国东北部的纽卡斯尔地区。Thomas从事海鲜行业20余年了，关于公投，他还尚未作出抉择："我一直是亲欧派，但我现在有些左右不定。他们根本没有能力去停止移民潮。"</p>
+<p>
+这名55岁的男子多年以来都倾向于欧盟，但这几年以来，他对越来越多地移民也将纽卡斯尔作为目的地感到不满：波兰人、罗马尼亚人、保加利亚人。Thomas说，英国是个面积不大的小国家，不能接受更多人了，他问道："我们不能接受他们。我们不是一个大国。学校、医院哪有多余的地方，并且钱从哪里来？"</p>
+<p>
+主张英国离开欧盟的英国独立党（UKIP）在东北部地区夺取了胜利。该党派成员Charles McKenzie认为，他为英国取得自由抗争："我们在争取英国脱离欧盟，重新取得自由。"</p>
+<p>
+这名64的男子表示，英国必须得重新进行真正的边检，否则到了欧盟的叙利亚难民会从德国或是土耳其来到英国："这种规模数量的人到这里寻找工作，但（英国）没有这么多工作岗位。</p>
+<p>
+他坚信英国会脱离欧盟，6月23日将成为"独立日"。纽卡斯尔的许多人都认为，他们是这个美丽的、崭新的、全球化世界中的失败者，并把责任归咎到欧盟的头上。对"退欧"派来说，这无疑是理想的培育温床。</p>
+<p>
+<strong>公投疲劳的苏格兰人？</strong></p>
+<p>
+普遍认为，苏格兰人对欧盟存有好感。如果英国真的与欧盟说"拜拜"，这有可能引起新一轮苏格兰独立运动。本台记者的第四站就是苏格兰的格拉斯哥(Glasgow) 。在格拉斯哥生活的Toby Paterson是一名艺术家，因为与现代建筑常有交集，他经常往返于欧盟各国之间，接受采访时他表示："巴黎、柏林、阿姆斯特丹、海牙、布鲁塞尔、安特卫普、巴塞罗那和马德里……欧盟十分重要，它保证了战后的和平。"</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="苏格兰独立公投" data-id="17934170" data-date="20140919" data-datetime="201409190828">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17933996_303,00.jpg" alt="Großbritannien Schottland Unabhängigkeitsreferendum Reaktionen No" title="反对分离者的欢庆">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>苏格兰独立公投</h4>
+<h2>反对分离者的欢庆</h2>
+<p>苏格兰独立公投正式计票结果为55.3%的投票者支持苏格兰留在大英帝国，人数超过200万；另外约185万投票者支持苏格兰从英国版图分离。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17934006_303,00.jpg" alt="Großbritannien Schottland Unabhängigkeitsreferendum Reaktionen Alex Salmond " title="萨蒙德一脸无奈">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>苏格兰独立公投</h4>
+<h2>萨蒙德一脸无奈</h2>
+<p>苏格兰首席大臣萨蒙德承认败势。全部计票结果公布前，他在支持者面前表示：“感谢160万苏格兰人为独立投出支持票。我接受人民的决定，也就是目前尚不是独立的合适时机。”</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17934053_303,00.jpg" alt="Schottland Referendum 19.09.2014 David Cameron" title="英国首相卡梅伦做出新承诺">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>苏格兰独立公投</h4>
+<h2>英国首相卡梅伦做出新承诺</h2>
+<p>卡梅伦长舒一口气。周五早间，他在唐宁街发表讲话时许诺给与苏格兰、英格兰、威尔士及北爱尔兰更多自治权。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17933981_303,00.jpg" alt="Großbritannien Schottland Unabhängigkeitsreferendum Reaktionen Yes" title="失望的哭泣">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>苏格兰独立公投</h4>
+<h2>失望的哭泣</h2>
+<p>在位于爱丁堡的苏格兰议会门前，一位支持独立的姑娘知道公投结果后伤心地哭了起来。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17903788_303,00.jpg" alt="Bildergalerie Schottland Unabhängigkeit" title="好险！">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>苏格兰独立公投</h4>
+<h2>好险！</h2>
+<p>英国女王伊莉莎白二世在公投举行前呼吁苏格兰选民“慎思”。英国媒体报道称，英国女王周五下午将就苏格兰公投结果发表讲话。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17933605_303,00.jpg" alt="Schottland Referendum 18.09.2014 Royal Bank of Scotland" title="英格兰银行不再需要应急方案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>苏格兰独立公投</h4>
+<h2>英格兰银行不再需要应急方案</h2>
+<p>位于爱丁堡的苏格兰银行建筑外分别挂着英国国旗和苏格兰旗。公投举行前，英格兰银行行长卡尼(Mark Carney)曾表示，如果苏格兰独立，英格兰银行已经准备了一套应急方案。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17931995_303,00.jpg" alt="Schottland Referendum Wahllokal in Edinburgh 18.09.2014" title="具有示范作用的苏格兰独立公投？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>苏格兰独立公投</h4>
+<h2>具有示范作用的苏格兰独立公投？</h2>
+<p>苏格兰独立公投虽然最终以“不分家”告终，但是很多专家认为，此次独立公投会刺激很多具有独立分离意识的地区纷纷举行独立公投。</p>
+<p class="author">
+作者: 洪沙
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事中没有人主张英国脱离欧盟，在苏格兰独立公投中他投了独立一票，现今，这依旧是他的选择。</p>
+<p>
+苏格兰在2014年举行独立公投，最终，反对独立的人数更多。对这个结果失望的不再少数，其中包括18岁的Dean："苏格兰成为一个独立的国家，但是依旧是欧盟中的一员，这对我们来说是最好的结果。"</p>
+<p>
+五十多岁的George也表示："如果反对欧盟的人占多数，必须举行第二轮独立公投，将苏格兰留在欧盟。"</p>
+<p>
+记者观察到，在英国是否留在欧盟这个话题上，苏格兰人并没有独立公投时的那么激情四射：某种公投疲倦感弥漫在空气之中。</p>
+<p>
+<strong>犹豫不决的北爱尔兰</strong></p>
+<p>
+德国之声记者此行的最后一站是北爱尔兰。沃伦点城（Warrenpoint）是北爱尔兰第二大港口，位于爱尔兰共和国的边界。港口负责人Peter Conway指向钮里河畔的另一侧说道："那边是另外一个欧洲国家，爱尔兰共和国。"他担心，英国退出欧盟后会港口会遭受重创："我们销售量可能会一下子减少一半，因为顾客都转向爱尔兰港口。"</p>
+<p>
+北爱尔兰与爱尔兰边境撤销边检有20多年了，没有了繁琐的手续和等待时间，这对物流公司Cronus常年南北来回跑的卡车司机来说十分便捷。公司负责人Nicola Walker表示："这种退欧威胁的未知性和对生意的影响让我担忧。"</p>
+<p>
+她与港口负责人Peter Conway都是新教教徒。最新的民调显示，在英国是否退出欧盟的问题上，新教教徒的意见不一。Peter明确的表示，自己会把票投给"留欧"。Nicola的答案是："我真的不想回答这个问题。"</p>
+<p>
+这个城市的许多居民都表示，他们根本不想参与公投，或是在两者之间犹豫不决。经营肉铺的John Magee态度坚决："我不想与欧洲分开，北爱尔兰经济会受到影响，因为我们太小了。" 他是天主教徒，问卷调查显示，天主教徒倾向于"留欧"。</p>
+<p>
+<strong>博彩业PK民调</strong></p>
+<p>
+虽然5月中旬民调结果显示，留欧和退欧的支持者人数旗鼓相当，但许多博彩公司认为，英国留欧概率约为80%，退欧概率仅为20%。英国上次选举时，民调中工党票数领先，最终，保守党最终却轻松取胜。据悉，现在金融市场的专业人士在退欧问题上都更愿意用博彩公司的数据作参考而不考虑官方民调数据。最终，英国与欧盟是"合"是"离"，本月末，答案即可揭晓。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IyJ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九受邀赴港演讲 谈两岸、南海议题</a>
 </h2>
 <p>
@@ -239,7 +540,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyB6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政坛乱 “姊妹”吵不停</a>
 </h2>
@@ -279,7 +580,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyA0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士圣哥达铁路隧道通车</a>
 </h2>
@@ -1105,48 +1406,6 @@ rechts
 虽然，过去数年里航空工业在军事领域生意日渐萧条，联邦国防军仍是本届柏林航展上的最大展方。不过，在戒备森严的展厅内，展出的不仅是欧洲战机和虎式直升机，人们还将看到联邦国防军的一个宣传中心，该中心有意识地利用航展机会，向有兴趣的年轻人们介绍参军的好处--大有前途。德国空军新闻部军官坎普（Stefan Kamp）这样说道："德国国防军在这里展示自己是一个有吸引力的雇主，因为，恰恰在航空器领域，我们可以为技术职业提供令人难以置信的各种可能性；因为，我们能够向青年们提供有吸引力的就业岗位。这是国防军为什么会作为柏林航展上最大展方的一个非常重要的因素。"</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ixhj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国竞争力大不如前？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）瑞士洛桑国际管理学院（IMD）周一公布了2016年世界竞争力报告，德国滑出最有竞争力经济体前十名，与去年相比下降两位至第12位。2014年时，德国曾名列第六。与此同时，香港重新夺回排名榜首，取代美国成为全球最具竞争力城市。</p>
-<p>
-该份研究共针对全球5400名经理人进行问卷调查，评估的四大主要标准为经济表现、政府效率、商业效率和基础设施，各项中又涵盖342个评估因素。IMD的世界竞争力报告被视为投资经商的重要指标。在洛桑国际管理学院调查的61个国家及城市中，2016年香港排名第一，瑞士居次，美国占据第三位，紧追在后的是新加坡、瑞典、丹麦、爱尔兰、荷兰、挪威和加拿大。</p>
-<p>
-报告指出，政府和经济表现的评估下降是德国排名下滑的主因。调查还显示，德国复杂的税务系统让许多潜在投资者却步，不过拥有大量高技术人才仍是德国的优势。</p>
-<p>
-IMD总监布里斯（Arturo Bris）表示："自满是德国最大的危险。若能克服这一点，德国就能重回前十。"</p>
-<p>
-<b>香港凭优惠商界环境重夺榜首</b></p>
-<p>
-德国跌出前10并非今年唯一令人意外的发展。美国被挤下全球最具竞争力的宝座，由香港取而代之。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19295747/17891161" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17891161_401,00.jpg" alt="Hongkong Skyline Finanzielles Zentrum" title="香港重新夺回排名榜首，取代美国成为全球最具竞争力城市"></a>
-<p>香港重新夺回排名榜首，取代美国成为全球最具竞争力城市</p>
-</div> <p>
-布里斯解释称，香港持续承诺提供优惠经商环境是排名提升的主因；排名第二的瑞士则是强调品质以及对环境变化的迅速反应，使经济维持良好动力。</p>
-<p>
-IMD的报告还写道，香港通过低税率及简单的税制，不对资金流动设限，鼓励创新。此外，香港还为外资提供了直接投资中国大陆的渠道，使大陆企业能进入国际资本市场。</p>
-<p>
-布里斯强调，进入前20的所有国家中，其共同模式是侧重于制定对商业友善的规则、建立实体和非实体基础设施以及包容性体系。</p>
-<p>
-<b>亚洲竞争力下滑</b></p>
-<p>
-报告也指出，与2015年相比，除了香港和新加坡外，亚洲国家的整体竞争力显著下滑。中国大陆今年由第22位下降至第25位。台湾、马来西亚、韩国、印度尼西亚的排名都至少退步三名。布里斯分析，其中原因在于商品价格下跌、美元走强以及公共和私人领域的资产负债表恶化。</p>
-<p>
-南非、约旦、秘鲁、阿根廷、希腊、巴西、克罗地亚、乌克兰、蒙古和委内瑞拉是此次排名垫底的国家。IMD指出，这样的结果并不让人意外，不少上述国家的经济或地缘政治在2015年遭遇严峻考验。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
