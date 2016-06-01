@@ -32,13 +32,13 @@
 </h2>
 <p>在一档节目中，节目组请霍金解释特朗普在政坛的崛起，他直接回答：“我解释不了。”他将特朗普称为一个“煽动者”。霍金还对英国脱欧发表了看法，认为这会损害英国利益。                Desiree Martin/Agence France-Presse — Getty Images                斯蒂芬·霍金2014年在加那利群岛的特内里费进行演讲。                斯蒂芬·霍金(Stephen Hawking)不仅是伟大的宇宙奥秘解读者，也喜欢在世俗一些的事情上分享自己的智慧。他曾谈过气候变化（需要采取大胆的行动），对以色列的抵制（他赞同这么做），泽恩·...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160601/c01slavery/" target="nyt-mirror">人权组织发布全球奴隶指数：中国第二</a>
 </h2>
 <p>据报告，全球约有4580万人受困于现代奴役形式。印度受害者最多，达1835万；中国有339万人列第二。现代奴役形式包括人口贩运、强迫劳动、强迫或奴役型婚姻等。                Kevin Frayer/Associated Press                2012年，新德里一家服装厂受奴役的童工获得了解救。印度约有1835万人遭到各种形式的现代奴役，人数居世界第一。                一家人权组织本周二通报，全球约有4580万人受困于现代奴役形式，比两年前的估算数据高出28%。这家机构名为自由行走基金会(Walk Free Foundation)。在名为《2...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160601/c01china/" target="nyt-mirror">朝鲜高官来华，同日导弹试射失败</a>
 </h2>
