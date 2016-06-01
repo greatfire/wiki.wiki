@@ -509,7 +509,7 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyJ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九受邀赴港演讲 谈两岸、南海议题</a>
 </h2>
