@@ -21,13 +21,13 @@
 </h2>
 <p>《今日朝鲜》发表的社论赞扬了美国共和党总统候选人特朗普（又译：川普），形容他是一位“明智的政治家”，可能会对朝鲜有好处。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160601_press_review_china_enlist_renminbi" target="bbc-mirror">英媒：中国人民解放军开始“腰围扩军”</a>
 </h2>
 <p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
 </h2>

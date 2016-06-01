@@ -32,7 +32,7 @@
 </h2>
 <p>南海不应变成地缘政治棋盘。我们希望美国扮演一个负责任的角色，发挥建设性作用，推动对话和谈判，而不是炫耀自己的实力。——朱海权致编辑：兹就《在南海比试胆量》（5月21日社论）一文回应如下：中国维护南海诸岛主权的行动属于行使合法权益。二战后，根据《开罗宣言》(Cairo Declaration)和《波茨坦公告》(Potsdam Proclamation)，中国恢复了对南沙群岛和西沙群岛的主权。但在70年代，某些国家开始非法侵占南沙群岛的一些岛礁。直接当事国举行谈判协商是解决争议的唯一途径。中国已同14个陆地邻国中的12个签订了边界条约。在南海问题上也应采取同样的做法。在寻求外交解决途径的同时，中国...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160601/t01wit-iphone/" target="nyt-mirror">你得工作多久才买得起一部iPhone？</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在一档节目中，节目组请霍金解释特朗普在政坛的崛起，他直接回答：“我解释不了。”他将特朗普称为一个“煽动者”。霍金还对英国脱欧发表了看法，认为这会损害英国利益。                Desiree Martin/Agence France-Presse — Getty Images                斯蒂芬·霍金2014年在加那利群岛的特内里费进行演讲。                斯蒂芬·霍金(Stephen Hawking)不仅是伟大的宇宙奥秘解读者，也喜欢在世俗一些的事情上分享自己的智慧。他曾谈过气候变化（需要采取大胆的行动），对以色列的抵制（他赞同这么做），泽恩·...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160601/c01slavery/" target="nyt-mirror">人权组织发布全球奴隶指数：中国第二</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>朝鲜劳动党中央政治局委员李洙墉周二来到北京，与中共高官会谈。同日，朝鲜再次进行导弹试射但遭遇失败。分析人士认为习近平不大可能接见李洙墉。                    Yonhap/European Pressphoto Agency                    朝鲜执政党中央副委员长李洙墉周二抵达北京国际机场。                    北京——朝鲜一名高级官员周二抵达北京与中国进行有关两国关系的会谈，中朝之间有官方称为紧密的关系，但最近由于朝鲜的核武器计划受到了侵蚀。据韩国联合通讯社报道，朝鲜在周二上午试图发射中程“舞水端”(Musudan)弹道导弹，但未成功...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160601/c01nato/" target="nyt-mirror">北约外患俄罗斯，内忧心不齐</a>
+</h2>
+<p>俄罗斯部署核武；西方面临着冷战以来最严峻的时刻。但北约成员国在集体防卫问题上却各怀心思。大国拒绝承担更大的军备责任，小国担心自身安全难保。                Matej Divizna/Getty Images                4月，德国士兵在德国格拉芬韦赫尔观看美、英、意三国空降兵进行军事演习。                                    Zurab Kurtsikidze/European Pressphoto Agency                    今年5月，美国、英国与格鲁吉亚在第比利斯郊外的瓦济阿尼军事基地进行北约联合军...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/c01chinahome/" target="nyt-mirror">产权到期的尴尬：中国房主仍是国家土地上的租客</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31beijingbike/" target="nyt-mirror">北京电动自行车和一场公路“阶级斗争”</a>
 </h2>
 <p>它们是电商繁荣的功臣，但是在北京繁忙而混乱的街头，电动自行车也成为一场持续冲突的焦点。富有的私家车司机和以电动自行车为谋生工具的蓝领工人站在了对立面。                Gilles Sabrie for The New York Times                上周，私家车、出租车、自行车、踏板电动车和行人在北京的一个路口交汇。                                    Gilles Sabrie for The New York Times                    午餐时间，数十名送餐员准备送餐。在中国，由于网购产业蓬勃发展，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160530/t30broadwell/" target="nyt-mirror">“情妇的耻辱”：她与CIA前局长的婚外情之后</a>
-</h2>
-<p>美国中央情报局前局长彼得雷乌斯的婚外情一度成为全国性的性丑闻。如今，彼得雷乌斯成为白宫顾问，供职于哈佛；而同样优秀的布罗德韦尔则依然在挣扎中应对。                Malin Fezehai for The New York Times                葆拉·布罗德韦尔访问西点军校。她在竭力恢复自己的名誉：“一个人要为自己犯的错被惩罚多久？”                                    International Security Assistance Force                    2011年，布罗德韦尔和大卫·H·彼得...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
