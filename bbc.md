@@ -111,7 +111,7 @@
 </h2>
 <p>七名警员在香港“占中”期间被指控殴打示威者曾健超案周三开审，七人在法庭上均否认有罪。由于出现新证供，法官裁定延后一天再开审。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160601_fooc_greece_mount_athos" target="bbc-mirror">记者来鸿：杜绝诱惑--女人永远的禁地？</a>
 </h2>
