@@ -51,7 +51,7 @@
 </h2>
 <p>市场分析人士指出，这可能制造一个双赢的局面，小米将获得知识产权保护，而微软将扩充自己的合作伙伴队伍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_trump_uk_visit_scotland" target="bbc-mirror">特朗普将在英国欧盟公投后即访英</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日本三菱材料公司与中国二战被掳劳工受害者团体达成和解协议，三菱将向受害者及家属道歉并赔偿每人10万元人民币。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_soil_pollution_action_plan" target="bbc-mirror">中国将“毒地”整治列入“全面建小康”目标</a>
 </h2>
