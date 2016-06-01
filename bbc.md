@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_ma_hongkong" target="bbc-mirror">马英九办公室：赴港申请正待总统府核准</a>
+</h2>
+<p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160601_vid_japan_missing_boy" target="bbc-mirror">视频：日本自卫队加入搜索失踪男童</a>
 </h2>
 <p>日本北海道的一名7岁男童几天前由于受到父母的惩罚失踪后，一直没有音信。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>古寺临波的爱琴海半岛，千年来严禁女性入内。专家解读，这是为了确保岛上的人“独善其身”。其实，雌性动物也不准在此生存。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mitsubishi_chinese_worker_ww2" target="bbc-mirror">日本三菱公司将向二战中国劳工赔偿</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>由中国本土品牌设计的奥运会代表团礼服所使用的颜色与中国国旗并不完全一样，但是对于中国媒体和民众来说，这仍是“番茄炒蛋”第三次出征。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_sichuan_teenager_stowaway" target="bbc-mirror">四川少年躲藏外航机舱企图偷渡迪拜被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_france_strike" target="bbc-mirror">法国铁路大罢工但总统坚持修改劳工法</a>
 </h2>
 <p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_internet" target="bbc-mirror">评论：中国“网红”时代的媒体生态圈</a>
-</h2>
-<p>“微信公号自媒体”、“内容创业”、“网络红人（简称网红）”成为当下中国内地媒体圈的当红现象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
