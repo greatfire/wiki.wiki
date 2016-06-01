@@ -30,13 +30,13 @@
 </h2>
 <p>//@夜郎国主: 再说次我经历的事情，90年代，某派出所长不长眼，打了一贵宾亲戚，他辖区的普通小百姓。被上级勒令上门道歉。完事出门时脸胀的紫红，回到宿舍把电话锅碗瓢盆砸锅个稀巴烂。<br><br>RE: 海淀公安发这个帖什么意思？可不可以这样理解：1、打人是警察的天赋人权；2、警察直接把人打个半死或直接打死，是对犯罪最好的打击，也是对社会最好的震慑；3、警察权高于一切，任何监督和约束都可认为是对警察的挑战；4、……<br><img src="http://ww4.sinaimg.cn/large/49abe88bgw1f4fvg20trij20k00zkq5d.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3981662012986792" target="freeweibo-mirror">//@臧建春V:都是抓嫖好手！</a>
 </h2>
 <p>//@臧建春V:都是抓嫖好手！<br><br>RE: 海淀公安分局的官方微博上，这一条已经看不到了。<br><img src="http://ww2.sinaimg.cn/large/3f79a379jw1f4fwvoeil7j20k00zkjtl.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3981660825587217" target="freeweibo-mirror">SPAM 要打折吗？ //@cy诚明: //@世界是他们的5…</a>
 </h2>
@@ -84,7 +84,7 @@
 </h2>
 <p>//@ICO刘开明://@陈业文新大都:呵呵。手足情深？<br><br>RE: 海淀公安分局的官方微博上，这一条已经看不到了。<br><img src="http://ww2.sinaimg.cn/large/3f79a379jw1f4fwvoeil7j20k00zkjtl.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3981642580319479" target="freeweibo-mirror">鸟叔PSY成名曲《江南style》 http://t.cn/…</a>
 </h2>
