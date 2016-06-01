@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160601_coc_china_nursery_schools" target="bbc-mirror">大家谈中国：“进不去”的幼儿园亟待“开门”</a>
+</h2>
+<p>给孩子选个合适的幼儿园特别难。其原因是公立幼儿园太少，进不去；私立幼儿园太贵，进不起；黑幼儿园倒是多，但安全隐患多，送了不放心。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_hong_kong_seven_police" target="bbc-mirror">香港曾健超“七警案”出现新证供延一天开审</a>
 </h2>
 <p>七名警员在香港“占中”期间被指控殴打示威者曾健超案周三开审，七人在法庭上均否认有罪。由于出现新证供，法官裁定延后一天再开审。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160601_fooc_greece_mount_athos" target="bbc-mirror">记者来鸿：杜绝诱惑--女人永远的禁地？</a>
+</h2>
+<p>古寺临波的爱琴海半岛，千年来严禁女性入内。专家解读，这是为了确保岛上的人“独善其身”。其实，雌性动物也不准在此生存。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>根据刚出炉的《2016全球奴役指数》，全球约有4580万人的生活状态属于“现代奴隶”，其中以亚太地区为最多，占总数的三分之二。BBC以五个故事带您了解“现代奴隶”的生活样貌。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_china_pmi_may" target="bbc-mirror">中国制造业官方指数连续三个月高于临界点</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_war_remains" target="bbc-mirror">澳大利亚从东南亚运回阵亡者遗骸</a>
 </h2>
 <p>澳大利亚将从马来西亚和新加坡总共运回33具遗体，其中32具将在星期四从马来西亚运回，另外一具将在晚些时候从新加坡运回。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_dalai_germany_refugee" target="bbc-mirror">移民危机：达赖喇嘛称欧洲接纳太多难民</a>
-</h2>
-<p>德国《法兰克福汇报》以德文译文引述达赖喇嘛的话说，，“欧洲，例如德国，不能变成一个阿拉伯国家。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_miss_turkey_sentence" target="bbc-mirror">网上转嘲讽总统诗 前土耳其小姐获刑</a>
-</h2>
-<p>土耳其前全国选美冠军梅尔韦·比于克沙拉克因在社交网络发表侮辱总统埃尔多安言论被判14个月监禁，缓期执行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
