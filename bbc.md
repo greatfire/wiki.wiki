@@ -81,7 +81,7 @@
 </h2>
 <p>国民党举行在野以来的第一次示威活动，抗议现在执政的民进党政府可能开放美国猪肉进口。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_taiwan_tsai_policy" target="bbc-mirror">盘点台湾总统蔡英文上任十天的十项新政</a>
 </h2>
