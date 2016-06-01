@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iy3K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">容克：不要期待我访俄时取消对其的制裁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年7月，欧盟对俄罗斯因其兼并克里米亚而采取的经济制裁行动即将到期，在此之前，欧盟必须对是否延长这一制裁措施作出决定。6月16日，欧委会主席容克将出席一年一度的圣彼得堡经济论坛，并届时会晤俄罗斯总统普京。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%80%83%E8%99%91%E6%94%BE%E6%9D%BE%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E5%88%B6%E8%A3%81/a-19287030" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府考虑放松对俄罗斯制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国政府考虑谨慎地放松对俄罗斯的制裁。德外长施泰因迈尔对《明镜》周刊表示，制裁本身并非目的。他说，如果明斯克协定的落实取得进步，也可以讨论放松制裁。 (27.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8E%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%98%BE%E7%A4%BA%E4%B8%80%E8%87%B4%E7%AB%8B%E5%9C%BA/a-19212170" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔与奥巴马显示一致立场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马访问德国期间与德国总理默克尔一起显示两人的团结一致。两国领导人在战胜国际危机和加强贸易往来方面相互合作。
+(25.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%90%91%E4%BF%84%E7%BD%97%E6%96%AF%E6%96%BD%E5%8E%8B/a-19177637" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议向俄罗斯施压</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>向俄罗斯施加压力不一定会为俄罗斯与西方国家的关系改善带来契机：不过在涉及乌克兰问题时，七国集团外长仍不肯松懈。 (11.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+欧盟对俄罗斯的经济制裁包括金融、国防以及能源领域。周二容克在巴黎访问回答记者提问时表示，不要期待在制裁莫斯科事宜上出现突破。他说，"我对圣彼得堡的访问，主要聚焦经济，而不是政治，它不是欧盟宣布改变俄罗斯政策的场所。我也不会改变欧盟对普京的基本评估立场。"</p>
+<p>
+法新社对此评论指出，容克此番言论同上周在日本举行的7国峰会的立场完全一致，即是否取消对俄罗斯的制裁，取决于旨在实现乌克兰东部和平的明斯克协定的落实情况。</p>
+<p>
+不过上周五德国外长施泰因迈尔在访问爱沙尼亚时表示，可以设想逐步取消对俄的制裁，前提是，明斯克和平协定的贯彻取得了进步。他说，制裁不是目的，目的是结束乌克兰东部的冲突。施泰因迈尔呼吁同俄罗斯保持对话。同一时间，俄罗斯方面威胁称，作为对不取消制裁令的报复，莫斯科将对欧盟农产品进口的禁令延长到明年年底。</p>
+<p>
+今年6月欧盟召集峰会将对是否延长对俄罗斯的制裁进行表决。不论赞同还是反对延长，都需要28个成员国的全体通过。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IxEE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一周内逾千人丧命 地中海再成难民“坟墓”</a>
 </h2>
 <p>
@@ -1448,81 +1502,6 @@ rechts
 今年4月，欧洲安检机构对科隆波恩机场的安全工作进行"暗访"。携带武器或爆炸物部件测试人员12次尝试通过安检，6次成功。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ix1D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国必"留欧"的十大理由</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）1."常识"是英国的传统美德</p>
-<p>
-英国人认为，常识（Common Sense）是一个英国古老的传统美德。与易于激动、被认为更加感情用事的意大利和法国不同，英国人不是凭感觉，而是用头脑做出决定，不是吗？如果只是因为心情不好而破坏欧洲的话，那可真是不太理性了。</p>
-<p>
-2 . 无事请不要生非</p>
-<p>
-生活中，英国人秉持的一个重要原则就是"维持现状"。他们讨厌改变，常常挂在嘴边的一句话是"不要无事生非"（Don't rock the boat）--这点尤其体现在政界和工作岗位上面。没有大的必要人们就不要做出改变，应该觉得现在的状况就是好的安排。持有这种观点的英国人就这样保留了王室，也保留了一直饱受诟病的卫生系统。伦敦的地铁也因此一直没被修整，伦敦希思罗机场也没有被扩建。因为所有的改变都有可能让事情变坏。</p>
-<p>
-3. 今日英国，明日苏格兰？</p>
-<p>
-苏格兰地方政府首席大臣萨蒙德（Alex Salmond）被认为是一个头脑聪明的政治人物。如果他发出苏格兰会脱离英国警告，那可并不是说说而已。当然，人们不得不承认，萨蒙德并非事事都能如愿以偿，第一场苏格兰公投中，他属于失败的一方。但萨蒙德现在发出警告，如果英国退出欧盟，最迟在两年之后再次组织
-<a href="http://dw.com/zh/%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%8B%B1%E5%9B%BD%E8%8B%A5%E8%84%B1%E6%AC%A7%E6%88%91%E4%BB%AC%E5%B0%B1%E8%84%B1%E8%8B%B1/a-19286326">苏格兰独立公投</a>。那么英国人应该考虑一下，是否真的想要与苏格兰分道扬镳。还有一大风险是，北爱尔兰和威尔士可能会步其后尘。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19293111/19222534" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19222534_401,00.jpg" alt="Flaggen EU und Großbritannien Symbol Brexit" title="英国脱欧或会引发新一波苏格兰独立运动"></a>
-<p>英国脱欧或会引发新一波苏格兰独立运动</p>
-</div> <p>
-<b>4. </b><b>经济上的代价！</b></p>
-<p>
-英国财政部认为，脱离欧盟会使英国人的收入下跌，英国内阁财政大臣奥斯本（George Osborne）表示，平均来看，每个英国人年收入会减少大约4000英镑。英国经济将会陷入衰退且久久难以摆脱颓势。另外一个影响到英国人收入的关键论据是：据称，脱离欧盟会导致英国的房产价格下跌约18%。这无疑是一记重创。因为英国人对财富的感知很大程度上都来自不断上涨的房产价格。英国人有一句谚语"我的家就是我的城堡"（My home is my castle）和我的养老金--这个威胁是存在的。</p>
-<p>
-<b>5. </b><b>金融市场抖三抖</b></p>
-<p>
-一些大银行的高管在谨慎地考虑，如果英国不是欧盟的一员，是否还会留在伦敦。他们还有巴黎或者是法兰克福这样的选择。随着时间的推移，媒体报道，投资人纷纷采取措施应对退出欧盟或引起英镑下跌的局面。最好不要出现改变，详情请见第二条。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19293111/19231075" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19231075_401,00.jpg" alt="Großbritannien Boris Johnson Politiker" title="脱欧派代表人物之一鲍里斯·约翰逊"></a>
-<p>"脱欧派"代表人物之一鲍里斯·约翰逊</p>
-</div> <p>
-6.孤独的小单间</p>
-<p>
-关于外交方面的考量或许会被忽略，但是这并不妨碍英国首相卡梅伦详细地指出这一点：退出欧盟会对英国的国家安全产生负面影响。奥巴马前日访问伦敦时明晰地表示，不会在经济和国防政策上为英国另开小灶，他让英国人清楚地看到，如果他们退欧，那么在这个充满危险的世界里几乎只能凭靠自己。情报机构的头头们也发出警告，在一个存在恐怖主义的时代，不与"朋友们"交流信息，人们的生活将会更加危险。在政治上，太多的"绝缘"好比独自在家看恐怖片：人们开始怀疑，家门是不是真的已经锁好了。</p>
-<p>
-<b>7</b><b>．过气明星</b></p>
-<p>
-"脱欧派"的代表人物之一，伦敦前市长鲍里斯·约翰逊（Boris Johnson）曾是一个深受英国人喜爱的政坛明星。艺术家般桀骜不驯的蓬乱发型，不经意间引用拉丁文，举止间透露出精心打磨的自嘲，这一切都令人倾倒。当他成为脱欧阵营的领导人之后，留欧派不仅倒吸一口凉气，谁能在电视辩论中有机会扳倒他呢？不过，约翰逊随后显然用力过猛：他拿奥巴马和其肯尼亚血统说事儿，又谴责欧盟奉行的道路如同当年的希特勒，这都使得约翰逊的形象大打折扣。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19293111/17693229" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17693229_401,00.jpg" alt="09.06.2014 DW Journal Wirtschaft Wettbüro London, Mai 2014" title="多数博彩公司认为英国留欧概率为80%，退欧概率为20%"></a>
-<p>多数博彩公司认为英国留欧概率为80%，退欧概率为20%</p>
-</div> <p>
-<b>8</b><b>．能干的波兰工匠</b></p>
-<p>
-波兰加入欧盟后，前英国首相布莱尔敞开大门，数十万波兰人涌入英国。他们的身影遍布在酒店、饭店和养老院，不过，尤其是廉价而又优质可靠的波兰工匠受到当地人的欢迎。因为英国人酷爱买房、卖房、装修厨房、建个温室、扩建地下室等等，波兰的管道工、木工、瓦匠都忙个不停。如果英国退出欧盟，这些能干的工匠离开英国，建造业就会瘫痪。没有波兰工匠的生活是不可想象的。</p>
-<p>
-<b>9</b><b>．不靠谱的民调</b></p>
-<p>
-民意调查不过雾里看花。尤其是在英国，上次选举中，尽管在民调中工党票数领先，保守党最终却轻松取胜。或者是英国人在接受调查时没有说出实情，或者是小隔间效应：投票的选民自己在一个小小的隔间内，一支笔，一张纸。是或否，留或退。这个时候，可能疑问之感油然而生，投票人会扪心自问，这可不是闹着玩儿的，退出欧元可能真的只是一个愚蠢的想法。</p>
-<p>
-10．靠谱的是他们</p>
-<p>
-要问谁真正熟悉英国的脉搏，非博彩业庄家莫属。他们可不像民调预测那么不靠谱，这可是真金白银的买卖，那样的损失他们可能承受不起。据悉，现在金融市场的专业人士在退欧问题上都更愿意用博彩公司的数据作参考而不考虑官方民调数据。大多数博彩公司认为英国留欧概率为80%，退欧概率为20%。因此，如有怀疑，不妨下个赌注，相信博彩公司的概率。他们通常不会看错。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
