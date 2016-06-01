@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_soil_pollution_action_plan" target="bbc-mirror">中国将“毒地”整治列入“全面建小康”目标</a>
+</h2>
+<p>中国政府称，中国土壤环境总体状况堪忧，部分地区污染较为严重，已成为全面建成小康社会的突出短板之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_rio2016_china_uniform" target="bbc-mirror">里约2016：中国代表团礼服再现红黄主色</a>
 </h2>
 <p>由中国本土品牌设计的奥运会代表团礼服所使用的颜色与中国国旗并不完全一样，但是对于中国媒体和民众来说，这仍是“番茄炒蛋”第三次出征。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_china_visit_missile" target="bbc-mirror">朝鲜官员访华同时发导弹释放复杂信号</a>
 </h2>
 <p>朝鲜高官罕见访华之际，中国男篮访朝比赛，日韩媒体报道朝鲜发射导弹失败消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_messi_tax_fraud_trial" target="bbc-mirror">阿根廷球星梅西因偷税指控在西班牙受审</a>
-</h2>
-<p>西班牙法庭指控梅西和他的负责财务管理的父亲豪尔赫在2007年至2009年间在西班牙偷税，金额超过450万美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
