@@ -55,7 +55,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyB1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370搜索作业预计八月结束</a>
 </h2>
@@ -245,7 +245,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy8n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">七分之一德国儿童生活在贫困中</a>
 </h2>
@@ -350,7 +350,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy3c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国能源转型改革峰会达成基本要点</a>
 </h2>
