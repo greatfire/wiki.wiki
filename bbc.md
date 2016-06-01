@@ -81,7 +81,7 @@
 </h2>
 <p>日本三菱材料公司与中国二战被掳劳工受害者团体达成和解协议，三菱将向受害者及家属道歉并赔偿每人10万元人民币。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_soil_pollution_action_plan" target="bbc-mirror">中国将“毒地”整治列入“全面建小康”目标</a>
 </h2>
