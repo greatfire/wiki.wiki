@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyML?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国处于“关键时刻”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）时间紧迫。2016年8月7日，泰国将就新宪法举行全民公投。以占奥差（Prayuth Chan-ocha）将军为首的泰国军人政府起草的宪法草案受到众多人的谴责，其中也包括在人权组织"人权观察"工作的苏奈·帕苏克（Sunai Phasuk）。他在德国联邦议院表示，"泰国正处在一个紧张时刻。如果不阻止事态的发展，将为时过晚。"</p>
+<p>
+新宪法本应为泰国文人政府重新上台奠定基础。但是人权问题专家担心，新宪法有可能长期妨碍泰国的民主进程。尚未公布全文的新宪法草案已经规定，军方是国家至高无上的权力机构，然而并没有阐明应对人民履行的任何义务。此外，新宪法还可以对议会和政党施加影响。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298265/18981680" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18981680_404,00.jpg" alt="Thailand Prozess Ex-Präsidentin Yingluck Shinawatra" title="被推翻的前泰国女总理英拉"></a>
+<p>被推翻的前泰国女总理英拉</p>
+</div> <p>
+<b>有问题的初选</b></p>
+<p>
+2014年5月泰国军方推翻前女总理英拉（ Yingluck Shinawatra）之后夺取了政权。2015年9月，军人政权就试图修改宪法，但是遭到恰恰是军人政权扶持的国家改革委员会的反对，使得原定2016年初举行的全民公投不得不被推迟。</p>
+<p>
+前泰国人权委员会成员迪塔皮差（Jaran Ditapichai）在听证会上表示，目前超过30万的教师和20万的士兵正在泰国各地进行宣传，动员全体选民参加对新宪法的全民公投。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298265/18389499" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18389499_404,00.jpg" alt="Thailand Prayuth Chan-ocha" title="前泰国军方领导人占奥差发动政变夺取政权"></a>
+<p>前泰国军方领导人占奥差发动政变夺取政权</p>
+</div>
+<p>迪塔皮差说，整个进程令人质疑，因军方政变以来实行新闻封锁，媒体无法对公投展开批评性讨论。迪塔皮差坚信："公投将不会是自由和公正的。""人权观察"组织的成员苏 奈批评说，军方通过一种初选的形式令其统治合法化，尽管这一初选本身就存在问题。纠正已经通过的宪法是一个极大的挑战。</p>
+<p>
+泰国使馆的代表提雅皮里亚基（Supapan Tiapiriyakij）在听证会上指责前总理英拉（ Yingluck）政府应承担责任。她认为，英拉政府没有能力颁布民主法律。她说，"现政府想纠正以往的错误。"但是对于泰国何时将举行民主选举的问题，提雅皮里亚基无法回答。</p>
+<p>
+社会裂痕</p>
+<p>
+德国联邦议员帕策尔特（Martin Patzelt ）提出了就泰国人权局势举行听证会的倡议。他说，德国希望同泰国人和泰国政府保持对话。但是在泰国这样一个裂痕如此之深的国家，要想促进和推动民主进程很困难。德国联邦议院东盟议员小组负责人加姆伯克（Thomas Gambke）报告了他在泰国与冲突各方代表会晤的情况，称各方都缺乏对反对派的尊重。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298265/19297378" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19297378_404,00.jpg" alt="Deutschland Anhörung zur Menschenrechtslage in Thailand" title="德国联邦议院就泰国人权状况举行听证会"></a>
+<p>德国联邦议院就泰国人权状况举行听证会</p>
+</div> <p>
+来自泰国的人权活动家强调了泰国与德国之间的友好关系。他们表示，德国和欧盟诚恳和认真地关注泰国的紧急状况很重要。</p>
+<p>
+加姆伯克表示相信，"可以阻止军方政府获得至高无上的权力。" 他对计划中的泰国宪法极其关注。他认为必须对国家权力进行分配，同时建立独立的司法。同时他也承认，东盟议员小组缺乏直接采取行动的可能性。他说，"我将利用所有谈话渠道，例如同泰国大使、政府或者其他组织的代表进行会晤，讨论泰国的分权问题。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IyKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与欧盟"友谊的小船"该不该翻？ 英国人这么看</a>
 </h2>
 <p>
@@ -316,7 +370,7 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyJ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九受邀赴港演讲 谈两岸、南海议题</a>
 </h2>
@@ -1355,57 +1409,6 @@ $('.share_whatsapp').show();
 <p>
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxlQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016柏林国际航展自有特点</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）柏林航展是德国航空航天业的最重要专业博览会。在国际上，柏林航展也被视为仅次于巴黎-布尔歇（Le Bourget）航展和英国范堡罗（Farnborough）航展的最大、最重要航空航天博览会。</p>
-<p>
-<b>高新技术</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19295976/19295568" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19295568_404,00.jpg" alt="Deutschland ILA 2016 Eurofighter Besen " title="清洁人员做最后清扫工作（2016.5.30）"></a>
-<p>清洁人员做最后清扫工作（2016.5.30）</p>
-</div>
-<p>上届柏林航展吸引的观众人数达23万。尽管如此，组织方认为，现在是到了给航展以新方向的时候了。本届航展展期由原来的6天缩短为4天。参展者希望这样，以减少费用。但正如德国航空、航天工业联合会总干事图姆（Volker Thum）所说的那样，柏林航展在内容上也有更新。根据他的说法，柏林航展要力图展现出与巴黎布尔歇和英国范堡罗的不同点，即，显示出德国在全球市场上所拥有的强势，那就是：创新能力和高技术产品。他指出，航展上也将突出介绍德国的另一个特点，即：高等院校、德国航空航天中心与制造业和中小企业之间的密切联系。他认为，这是德国能够在世界市场上站住脚的一大优势。</p>
-<p>
-来自37个国家的共1017家展商在本届柏林航展上亮相。尤其令人瞩目的是，新锐创业公司首次参展，其中50家获得机会于6月2日展示新观念、争取业界的青睐。展会期间，将举办众多大会、学术研讨、工作坊，就工业4.0或3D打印等议题和发展趋势展开讨论。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19295976/19293446" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19293446_404,00.jpg" alt="Deutschland Drohne vom Typ Heron auf der Internationalen Luft- und Raumfahrtausstellung in Schönefeld Brandenburg" title="无人机“Heron ”"></a>
-<p>无人机“Heron ”</p>
-</div> <p>
-空中客车公司旗下的Apworks不久前推出3D打印的电动摩托车，展示出该技术已发展到了何种程度。空客计划在柏林航展上展示一架依据3D制造原则建构的原型飞机。取名为"Thor"的该原型机长度4米，由大约50个3D打印的零部件组成。只有引擎和驾驶装置还是常规技术产品。</p>
-<p>
-航空发动机制造商MTU也在本届展会上展出创新产品-一种特别省油的引擎。根据MTU新闻发言人的介绍，该引擎特别注重生态，燃油节约幅度达15%，这意味着可以减少15%的二氧化碳排放。此外，该发动机噪音减少近一倍。这位发言人称，这是一种全新的引擎构造，是技术上的一次量子飞跃，不仅如此，MTU还在继续研究，进一步加以改善。</p>
-<p>
-今年迎来公司问世100周年的美国波音首次参加柏林航展。构成该公司的展示焦点的是波音在德国和欧洲的供应商提供的创新技术。其中包括新型波音777X省油的翼尖模型。德国林登贝格利勃海尔空间公司（Liebherr-Aerospace Lindenberg）研发了该翼尖的组成部分。</p>
-<p>
-柏林航展飞行项目负责人科奈利乌斯（Wolfram Cornelius）告诉说，展会期间，会有众多飞行器翱翔蓝天，一展风姿，其中，空客A350每天都将升空，此外，安东诺夫公司将展出新型运输机A178；还有，Let410改进型。在军用领域，德国空军的欧洲战机，来自波兰空军的米格29也将作飞行表演。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19295976/19293463" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19293463_404,00.jpg" alt="Deutschland Presserundgang auf der Internationalen Luft- und Raumfahrtausstellung in Schönefeld Brandenburg" title="展厅一角"></a>
-<p>展厅一角</p>
-</div> <p>
-<b>联邦国防军</b></p>
-<p>
-虽然，过去数年里航空工业在军事领域生意日渐萧条，联邦国防军仍是本届柏林航展上的最大展方。不过，在戒备森严的展厅内，展出的不仅是欧洲战机和虎式直升机，人们还将看到联邦国防军的一个宣传中心，该中心有意识地利用航展机会，向有兴趣的年轻人们介绍参军的好处--大有前途。德国空军新闻部军官坎普（Stefan Kamp）这样说道："德国国防军在这里展示自己是一个有吸引力的雇主，因为，恰恰在航空器领域，我们可以为技术职业提供令人难以置信的各种可能性；因为，我们能够向青年们提供有吸引力的就业岗位。这是国防军为什么会作为柏林航展上最大展方的一个非常重要的因素。"</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
