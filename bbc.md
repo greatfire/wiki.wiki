@@ -117,7 +117,7 @@
 </h2>
 <p>新疆阿克苏地区中级人民法院政治部原副主任、审判员甫拉提·丘瓦尔因“为恐怖犯罪嫌疑人减轻刑罚”被开除党籍和公职。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_ma_hongkong" target="bbc-mirror">马英九办公室：赴港申请正待总统府核准</a>
 </h2>
