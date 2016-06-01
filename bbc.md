@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xinjiang_judge" target="bbc-mirror">新疆法官“为恐怖犯罪嫌疑人减刑”被双开</a>
+</h2>
+<p>新疆阿克苏地区中级人民法院政治部原副主任、审判员甫拉提·丘瓦尔因“为恐怖犯罪嫌疑人减轻刑罚”被开除党籍和公职。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_ma_hongkong" target="bbc-mirror">马英九办公室：赴港申请正待总统府核准</a>
 </h2>
 <p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_philippines_president_elect" target="bbc-mirror">杜特尔特: 菲律宾不会依赖美国</a>
 </h2>
 <p>菲律宾当选总统杜特尔特表示，菲律宾不会依赖长期安全盟友美国，显示要在解决中国和南中国海争执问题上有更大程度的独立性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_uk_chinese_antique" target="bbc-mirror">英国一大学尘封明朝瓷器拍出3百万英镑</a>
-</h2>
-<p>英国西米德兰斯塔福德郡大学曾经尘封在柜子里的一件明朝瓷器在香港以317万英镑的价格出售。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
