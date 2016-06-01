@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160601/t01xp-gorilla/" target="nyt-mirror">为救男孩枪杀大猩猩，美国动物园惹争议</a>
+</h2>
+<p>一名4岁男孩在辛辛那提动物园掉进一个封闭区域，被一只雄性大猩猩拖拽。动物园工作人员开枪打死大猩猩。动物园和男孩家长都受到舆论谴责。警方已介入调查。                John Minchillo/Associated Press                周一，辛辛那提动物园外，为死去大猩猩进行的守夜祈祷。                周六，一个4岁的男孩掉进一家动物园的一个封闭场地，引发了紧张、混乱的一幕，并导致一只拖拽他的雄性大猩猩被动物园工作人员开枪打死。目前，辛辛那提警方已对此事展开调查。那是一只十几岁的大猩猩，名叫哈兰贝(Hrambe)。他被开枪打死一事引发了网上的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160601/t01xp-hawking/" target="nyt-mirror">特朗普为何崛起？霍金也无法破解的谜团</a>
 </h2>
 <p>在一档节目中，节目组请霍金解释特朗普在政坛的崛起，他直接回答：“我解释不了。”他将特朗普称为一个“煽动者”。霍金还对英国脱欧发表了看法，认为这会损害英国利益。                Desiree Martin/Agence France-Presse — Getty Images                斯蒂芬·霍金2014年在加那利群岛的特内里费进行演讲。                斯蒂芬·霍金(Stephen Hawking)不仅是伟大的宇宙奥秘解读者，也喜欢在世俗一些的事情上分享自己的智慧。他曾谈过气候变化（需要采取大胆的行动），对以色列的抵制（他赞同这么做），泽恩·...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31beijingbike/" target="nyt-mirror">北京电动自行车卷入一场公路“阶级斗争”</a>
 </h2>
 <p>它们是电商繁荣的功臣，但是在北京繁忙而混乱的街头，电动自行车也成为一场持续冲突的焦点。富有的私家车司机和以电动自行车为谋生工具的蓝领工人站在了对立面。                Gilles Sabrie for The New York Times                上周，私家车、出租车、自行车、踏板电动车和行人在北京的一个路口交汇。                                    Gilles Sabrie for The New York Times                    午餐时间，数十名送餐员准备送餐。在中国，由于网购产业蓬勃发展，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160531/c31trumpchina/" target="nyt-mirror">特朗普VS香港财团：“咆哮狂人”的商战败绩</a>
-</h2>
-<p>90年代濒临破产的特朗普接到几位香港富豪的合作邀约，走出财务困境。但好斗的特朗普很快把合作变成了一场痛苦的官司，而且最终以特朗普的败诉收场。                Damon Winter/The New York Times                4月，在康涅狄格州桥港的一场竞选集会上，支持者在等候唐纳德·J·特朗普。他常把自己描述成具有独一无二的能力，可以让中国做出让步。                                    Sam Hodgson for The New York Times                    曼哈顿美洲大道1290号。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
