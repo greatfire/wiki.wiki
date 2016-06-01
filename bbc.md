@@ -33,7 +33,7 @@
 </h2>
 <p>每年春末夏初，伦敦的各种文化艺术活动格外热烈起来，特别是户外活动，露天戏剧、音乐会和展览会比比皆是。最近，东伦敦的一个国际涂鸦艺术节吸引了我。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_us_la_sh" target="bbc-mirror">加州大学洛杉矶分校发生枪击两人死亡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_history_64_46" target="bbc-mirror">台湾讲古：中国忘“六四”、台湾忘“四六”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>目前尚不清楚的是，英国首相卡梅伦是否会在特朗普访英期间与他见面。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_china_philippines" target="bbc-mirror">中国欢迎菲律宾当选总统举行双边会谈提议</a>
 </h2>
