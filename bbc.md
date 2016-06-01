@@ -21,13 +21,13 @@
 </h2>
 <p>《今日朝鲜》发表的社论赞扬了美国共和党总统候选人特朗普（又译：川普），形容他是一位“明智的政治家”，可能会对朝鲜有好处。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160601_press_review_china_enlist_renminbi" target="bbc-mirror">英媒：中国人民解放军开始“腰围扩军”</a>
 </h2>
 <p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
 </h2>
@@ -93,19 +93,19 @@
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案侦查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对刑某等五人立案调查</a>
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对邢某等五人立案侦查</a>
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的邢某等五人展开立案侦查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_philippines_president_elect" target="bbc-mirror">杜特尔特: 菲律宾不会依赖美国</a>
 </h2>
