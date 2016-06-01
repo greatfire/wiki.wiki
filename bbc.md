@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_tourism_unwto" target="bbc-mirror">出境旅游消费猛增 中国全球排名第一</a>
+</h2>
+<p>联合国世界旅游组织表示，旅游消费已经连续4年增长，增速超过国际贸易。中国是世界第一大出境旅游消费国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_tiananmen_mothers" target="bbc-mirror">天安门母亲公开信：至今41位六四难属离世</a>
 </h2>
 <p>随着六四事件27周年，一直为事件中丧生的子女争取公道的“天安门母亲”，发表联署，谴责政府未能解释她们子女死亡的原因，誓言会继续追求真相。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>联合国驻马里多层面综合稳定特派团营地的维和部队遭遇袭击，造成重大伤亡，中国维和人员1人丧生，3人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_bible_china_textbook" target="bbc-mirror">观察：圣经进入语文教材课文引起轩然大波</a>
 </h2>
@@ -123,19 +129,13 @@
 </h2>
 <p>中国的债务问题一向引人关注。经济向好时，政府和企业积累的债务推高了中国的经济增长。但上一轮的国际金融危机显示，债务并无法无限叠加。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160601_coc_china_nursery_schools" target="bbc-mirror">大家谈中国：“进不去”的幼儿园亟待“开门”</a>
 </h2>
 <p>给孩子选个合适的幼儿园特别难。其原因是公立幼儿园太少，进不去；私立幼儿园太贵，进不起；黑幼儿园倒是多，但安全隐患多，送了不放心。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_hong_kong_seven_police" target="bbc-mirror">香港曾健超“七警案”出现新证供延一天开审</a>
-</h2>
-<p>七名警员在香港“占中”期间被指控殴打示威者曾健超案周三开审，七人在法庭上均否认有罪。由于出现新证供，法官裁定延后一天再开审。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>

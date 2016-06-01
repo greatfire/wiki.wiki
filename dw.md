@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyXe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年预计有10万名难民申请者离开德国</a>
 </h2>
@@ -261,7 +261,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与欧盟"友谊的小船"该不该翻？ 英国人这么看</a>
 </h2>
