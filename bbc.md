@@ -51,7 +51,7 @@
 </h2>
 <p>《上海市老年人权益保障条例》今年5月1日起开始实施，在精神赡养方面重申家庭成员“常回家看看”的规定，并进一步明确，对入住养老机构的老年人，家庭成员要“常回家看看”。但究竟这样的政策在现实社会能不能实现呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_jutland_battle_centenary" target="bbc-mirror">英国举行一战中日德兰大海战百年纪念</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>澳大利亚将从马来西亚和新加坡总共运回33具遗体，其中32具将在星期四从马来西亚运回，另外一具将在晚些时候从新加坡运回。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_dalai_germany_refugee" target="bbc-mirror">移民危机：达赖喇嘛称欧洲接纳太多难民</a>
 </h2>
