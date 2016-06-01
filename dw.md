@@ -316,7 +316,7 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyJ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九受邀赴港演讲 谈两岸、南海议题</a>
 </h2>
@@ -669,7 +669,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy7l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本三菱材料与中国劳工受害者达成和解</a>
 </h2>
