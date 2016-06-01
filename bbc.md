@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
+</h2>
+<p>泰国官方在对著名景点“虎庙”进行突击检查时，发现了40具老虎幼崽尸体。野生动物保育官员将对“虎庙”提出新的司法指控。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_eu_tusk_utopia" target="bbc-mirror">图斯克：欧盟应该放弃紧密联邦“空想”</a>
 </h2>
 <p>欧洲理事会主席图斯克在商界领袖峰会发表讲话指出，欧盟应该放弃欧洲联邦“空想”，并警告说英国若脱离欧盟将产生“意想不到的”后果。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>1989年的“六四事件”在中国不是不知道，就是被淡忘；1949年在台湾发生的“四六事件”在台湾差点也是如此。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡去迪拜行乞“致富”？</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160601_vid_japan_missing_boy" target="bbc-mirror">视频：日本自卫队加入搜索失踪男童</a>
 </h2>
 <p>日本北海道的一名7岁男童几天前由于受到父母的惩罚失踪后，一直没有音信。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_nkorea_editorial_trump" target="bbc-mirror">朝鲜官方社论赞扬美国总统候选人特朗普</a>
-</h2>
-<p>《今日朝鲜》发表的社论赞扬了美国共和党总统候选人特朗普（又译：川普），形容他是一位“明智的政治家”，可能会对朝鲜有好处。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
