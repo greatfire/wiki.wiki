@@ -63,7 +63,7 @@
 </h2>
 <p>澳大利亚将从马来西亚和新加坡总共运回33具遗体，其中32具将在星期四从马来西亚运回，另外一具将在晚些时候从新加坡运回。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_dalai_germany_refugee" target="bbc-mirror">移民危机：达赖喇嘛称欧洲接纳太多难民</a>
 </h2>
