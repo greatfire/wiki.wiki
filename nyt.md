@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/c01chinahome/" target="nyt-mirror">租约到期的尴尬：中国房主仍是国家土地上的租客</a>
+</h2>
+<p>随着中国一些商品房的土地使用权临近到期，业主们很可能需要缴纳大笔税金，才能继续拥有自己的住房。当中国人把半生积蓄变成一套公寓，他们脚下的土地却仍然属于国家。                Lam Yik Fei for The New York Times                中国温州横河北小区。                                    Lam Yik Fei for The New York Times                    温州的这类住宅可能是私人所有，但是土地却属于政府，由其以长期租赁的方式提供给开放商和房主。           ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/cc01mitsubishi/" target="nyt-mirror">日本三菱材料正式向中国二战劳工道歉赔偿</a>
 </h2>
 <p>三菱材料与劳工代表在北京签署协议，正式就其历史责任道歉，并向每名劳工赔偿10万元；还将在华建立基金会，修建纪念碑等。协议涵盖逾3700人，赔偿规模创纪录。                Kyodo News, via Associated Press                2014年4月2日，中国幸存劳工和遗属在石家庄参加纪念集会。                三菱材料公司(Mitsubishi Materials Corporation)今日宣布，与二战期间在三菱矿业的煤矿参加强制劳动的中国劳工达成和解协议。三菱矿业是三菱材料的前身。三菱材料在一份官方声明中表示，他们与三位前二战劳...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160531/c31chinatiananmen/" target="nyt-mirror">男子因“铭记八酒六四”酒瓶照片被拘</a>
 </h2>
 <p>1989年天安门事件纪念日临近，几张暗指“六四”的酒类照片在网上流传，惊动中国当局。一名成都男子因这些图片被警方带走。他被控颠覆罪。                Jeff Widener/Associated Press                在网上广泛分享的酒瓶照片让人们想起1989年6月，天安门广场上，一名男子站在坦克前反抗的著名照片。                北京——近27年前发生在1989年6月4日的大屠杀，给中国留下的政治伤痕仍未愈合。伤痕未愈的程度表现在，最近一名男子因颠覆罪被拘留，他的支持者说，因为他在网上分享了酒瓶标签的照片，上面有当年士兵在北京天安门镇压抗议活...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31hidden/" target="nyt-mirror">自由港，“最大的无人参观的博物馆”</a>
-</h2>
-<p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
