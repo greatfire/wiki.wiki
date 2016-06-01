@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/cc01mitsubishi/" target="nyt-mirror">日本三菱材料正式向中国二战劳工道歉赔偿</a>
+</h2>
+<p>三菱材料与劳工代表在北京签署协议，正式就其历史责任道歉，并向每名劳工赔偿10万元；还将在华建立基金会，修建纪念碑等。协议涵盖逾3700人，赔偿规模创纪录。                Kyodo News, via Associated Press                2014年4月2日，中国幸存劳工和遗属在石家庄参加纪念集会。                三菱材料公司(Mitsubishi Materials Corporation)今日宣布，与二战期间在三菱矿业的煤矿参加强制劳动的中国劳工达成和解协议。三菱矿业是三菱材料的前身。三菱材料在一份官方声明中表示，他们与三位前二战劳...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160601/c01china/" target="nyt-mirror">朝鲜高官访华，称核武建设是“永久性”政策</a>
 </h2>
 <p>朝鲜高官李洙墉周二来京与中共高官会谈。同日，朝鲜再次进行导弹试射但遭遇失败。报道称李洙墉告知中方，经济建设和核武建设并行是朝鲜的“永久性”政策。                    Yonhap/European Pressphoto Agency                    朝鲜执政党中央副委员长李洙墉周二抵达北京国际机场。                    更新：周三早些时候，朝鲜中央通讯社报道，朝鲜高级官员李洙墉与中联部部长宋涛在北京会面，李洙墉告诉中方，经济建设和核武建设并行是朝鲜的“永久性”政策。虽然并行政策不是什么新内容，但这是朝鲜通过高层政府渠道正式告诉中国，它无...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31hidden/" target="nyt-mirror">自由港，“最大的无人参观的博物馆”</a>
 </h2>
 <p>毕加索、达·芬奇、安迪·沃霍尔……许多最伟大的艺术品并不在博物馆中。具有恒温控制、严格保密措施和巨大避税潜力的自由港，逐渐受到青睐，成为藏家们的“私人后院”。                Fred Merz for The New York Times                铁丝网后的日内瓦自由港，里面满是仓库，装满世上最精美的艺术品，可能几十年都不见天日。                                    2016 Estate of Pablo Picasso/Artists Rights Society (ARS), New York            ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160531/c31finland/" target="nyt-mirror">俄罗斯的“五毛大军”侵扰芬兰</a>
-</h2>
-<p>芬兰正在成为俄罗斯与西方社会信息战的活跃战场。一批亲俄人士在网上制造虚假信息，对批评俄罗斯的人发起诽谤和骚扰。类似网络暴力引起欧盟和北约的警惕。                James Hill for The New York Times                芬兰记者杰西卡·阿罗遭受了骚扰，此前她就激进亲俄人士的恶意网络发言进行了报道。                赫尔辛基——为了揭示互联网“喷子”(troll)的隐秘世界，芬兰国家广播公司的一名记者请她的读者分享有关俄罗斯“喷子军队”的经历。那是一群聒噪且时常恶语伤人的网络煽动者。反响十分热烈，但并非这位名叫杰西卡·阿罗(Je...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
