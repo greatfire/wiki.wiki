@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_gotthard_tunnel" target="bbc-mirror">瑞士正式开通了世界最长最深铁路隧道</a>
+</h2>
+<p>经过20年施工和建设，瑞士正式开通了世界最长最深的铁路隧道 -- 圣哥达基线隧道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_egypt_airplane_black_box" target="bbc-mirror">埃及失事客机：法调查人员探测到黑匣子信号</a>
 </h2>
 <p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国的债务问题一向引人关注。经济向好时，政府和企业积累的债务推高了中国的经济增长。但上一轮的国际金融危机显示，债务并无法无限叠加。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160601_coc_china_nursery_schools" target="bbc-mirror">大家谈中国：“进不去”的幼儿园亟待“开门”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国政府称，中国土壤环境总体状况堪忧，部分地区污染较为严重，已成为全面建成小康社会的突出短板之一。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_rio2016_china_uniform" target="bbc-mirror">里约2016：中国代表团礼服再现红黄主色</a>
-</h2>
-<p>由中国本土品牌设计的奥运会代表团礼服所使用的颜色与中国国旗并不完全一样，但是对于中国媒体和民众来说，这仍是“番茄炒蛋”第三次出征。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>

@@ -38,13 +38,13 @@
 </h2>
 <p>收入水平不同，不同城市的消费者为购买一部Iphone需要付出的劳动时间也不尽相同：在收入最高的苏黎世只需工作20.6个小时，在北京则长达218小时。                    Cari Vander Yacht and Erik Blad                                        苹果iPhone无处不在，从纽约到伦敦，再到基辅，人们都着魔般地使用它。但就算是在世界上最富裕的一些城市，消费者购买它的能力也是千差万别。原因和iPhone售价关系并不大，而在于人们的收入不同，从而造就了这种差别。就拿纽约和伦敦做一个比较。两座城市的居民都投入大量时间工...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160601/t01xp-hawking/" target="nyt-mirror">特朗普为何崛起？霍金也无法破解的谜团</a>
 </h2>
 <p>在一档节目中，节目组请霍金解释特朗普在政坛的崛起，他直接回答：“我解释不了。”他将特朗普称为一个“煽动者”。霍金还对英国脱欧发表了看法，认为这会损害英国利益。                Desiree Martin/Agence France-Presse — Getty Images                斯蒂芬·霍金2014年在加那利群岛的特内里费进行演讲。                斯蒂芬·霍金(Stephen Hawking)不仅是伟大的宇宙奥秘解读者，也喜欢在世俗一些的事情上分享自己的智慧。他曾谈过气候变化（需要采取大胆的行动），对以色列的抵制（他赞同这么做），泽恩·...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160601/c01slavery/" target="nyt-mirror">人权组织发布全球奴隶指数：中国第二</a>
 </h2>
