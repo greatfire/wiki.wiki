@@ -27,7 +27,7 @@
 </h2>
 <p>根据刚出炉的《2016全球奴役指数》，全球约有4580万人的生活状态属于“现代奴隶”，其中以亚太地区为最多，占总数的三分之二。BBC以五个故事带您了解“现代奴隶”的生活样貌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_china_pmi_may" target="bbc-mirror">中国制造业官方指数连续三个月高于临界点</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>“微信公号自媒体”、“内容创业”、“网络红人（简称网红）”成为当下中国内地媒体圈的当红现象。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160531_vid_elderly_shanghai" target="bbc-mirror">视频：上海重申子女“常回家看看”老人</a>
 </h2>
