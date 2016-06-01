@@ -21,7 +21,7 @@
 </h2>
 <p>七名警员在香港“占中”期间被指控殴打示威者曾健超案周三开审，七人在法庭上均否认有罪。由于出现新证供，法官裁定延后一天再开审。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mitsubishi_chinese_worker_ww2" target="bbc-mirror">日本三菱公司将向二战中国劳工赔偿</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>由中国本土品牌设计的奥运会代表团礼服所使用的颜色与中国国旗并不完全一样，但是对于中国媒体和民众来说，这仍是“番茄炒蛋”第三次出征。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_sichuan_teenager_stowaway" target="bbc-mirror">四川少年躲藏外航机舱企图偷渡迪拜被捕</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>菲律宾当选总统杜特尔特表示，菲律宾不会依赖长期安全盟友美国，显示要在解决中国和南中国海争执问题上有更大程度的独立性。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_uk_chinese_antique" target="bbc-mirror">英国一大学尘封明朝瓷器拍出3百万英镑</a>
 </h2>
 <p>英国西米德兰斯塔福德郡大学曾经尘封在柜子里的一件明朝瓷器在香港以317万英镑的价格出售。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_france_strike" target="bbc-mirror">法国铁路大罢工但总统坚持修改劳工法</a>
 </h2>
