@@ -21,7 +21,7 @@
 </h2>
 <p>七名警员在香港“占中”期间被指控殴打示威者曾健超案周三开审，七人在法庭上均否认有罪。由于出现新证供，法官裁定延后一天再开审。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mitsubishi_chinese_worker_ww2" target="bbc-mirror">日本三菱公司将向二战中国劳工赔偿</a>
 </h2>
