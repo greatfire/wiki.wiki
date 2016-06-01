@@ -69,7 +69,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与欧盟"友谊的小船"该不该翻？ 英国人这么看</a>
 </h2>
@@ -370,7 +370,7 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyJ2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九受邀赴港演讲 谈两岸、南海议题</a>
 </h2>
@@ -895,7 +895,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxEE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一周内逾千人丧命 地中海再成难民“坟墓”</a>
 </h2>
