@@ -471,7 +471,7 @@ $('.share_whatsapp').show();
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">六四将临 北京严密监控活动人士</a>
 </h2>
@@ -1020,7 +1020,7 @@ heise.de的文章继续写道："中国政府有意推动这一发展：根据�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxDV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乍得前总统被判终身监禁</a>
 </h2>
