@@ -21,7 +21,7 @@
 </h2>
 <p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡去迪拜行乞“致富”？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>目前尚不清楚的是，英国首相卡梅伦是否会在特朗普访英期间与他见面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_china_philippines" target="bbc-mirror">中国欢迎菲律宾当选总统举行双边会谈提议</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>日本北海道的一名7岁男童几天前由于受到父母的惩罚失踪后，一直没有音信。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_nkorea_editorial_trump" target="bbc-mirror">朝鲜官方社论赞扬美国总统候选人特朗普</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>四川一名16岁少年误以为在迪拜当乞丐能赚取丰厚收入，在上周五（5月27日）于上海机场潜入阿联酋航空飞往迪拜的货机舱，在迪拜机场被警察逮捕。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
