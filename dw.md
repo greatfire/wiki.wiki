@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyXe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年预计有10万名难民申请者离开德国</a>
 </h2>
@@ -135,7 +135,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyOG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航失事客机黑匣子或已找到</a>
 </h2>
@@ -915,7 +915,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy7l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本三菱材料与中国劳工受害者达成和解</a>
 </h2>
