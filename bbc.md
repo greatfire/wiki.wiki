@@ -27,7 +27,7 @@
 </h2>
 <p>日本三菱材料公司与中国二战被掳劳工受害者团体达成和解协议，三菱将向受害者及家属道歉并赔偿每人10万元人民币。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_soil_pollution_action_plan" target="bbc-mirror">中国将“毒地”整治列入“全面建小康”目标</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>菲律宾当选总统杜特尔特表示，菲律宾不会依赖长期安全盟友美国，显示要在解决中国和南中国海争执问题上有更大程度的独立性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_uk_chinese_antique" target="bbc-mirror">英国一大学尘封明朝瓷器拍出3百万英镑</a>
 </h2>
 <p>英国西米德兰斯塔福德郡大学曾经尘封在柜子里的一件明朝瓷器在香港以317万英镑的价格出售。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_france_strike" target="bbc-mirror">法国铁路大罢工但总统坚持修改劳工法</a>
 </h2>
