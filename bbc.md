@@ -87,7 +87,7 @@
 </h2>
 <p>台湾总统蔡英文带领的新政府自“5·20”上任以来，已祭出不少与前执政党路线相左的政策，也在台湾社会引发许多讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_nkorea_china_visit_missile" target="bbc-mirror">朝鲜官员访华同时发导弹释放复杂信号</a>
 </h2>
