@@ -21,7 +21,7 @@
 </h2>
 <p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160601_vid_japan_missing_boy" target="bbc-mirror">视频：日本自卫队加入搜索失踪男童</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>七名警员在香港“占中”期间被指控殴打示威者曾健超案周三开审，七人在法庭上均否认有罪。由于出现新证供，法官裁定延后一天再开审。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160601_fooc_greece_mount_athos" target="bbc-mirror">记者来鸿：杜绝诱惑--女人永远的禁地？</a>
 </h2>
