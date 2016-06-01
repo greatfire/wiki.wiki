@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_nkorea_xi" target="bbc-mirror">朝鲜高官李洙墉见习近平“通报党代会”</a>
+</h2>
+<p>中国官方的新华社报道说，习近平欢迎朝鲜劳动党派团来中国通报朝鲜劳动党代表大会情况，并且形容这表明金正恩重视中朝关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_ma_hongkong" target="bbc-mirror">马英九办公室：赴港申请正待总统府核准</a>
 </h2>
 <p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
@@ -105,19 +111,19 @@
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案侦查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对刑某等五人立案调查</a>
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对邢某等五人立案侦查</a>
 </h2>
 <p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的邢某等五人展开立案侦查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_philippines_president_elect" target="bbc-mirror">杜特尔特: 菲律宾不会依赖美国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_uk_chinese_antique" target="bbc-mirror">英国一大学尘封明朝瓷器拍出3百万英镑</a>
 </h2>
 <p>英国西米德兰斯塔福德郡大学曾经尘封在柜子里的一件明朝瓷器在香港以317万英镑的价格出售。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_france_strike" target="bbc-mirror">法国铁路大罢工但总统坚持修改劳工法</a>
-</h2>
-<p>法国全国开始铁路大罢工，但奥朗德总统坚持要将有争议的劳工法改革进行下去。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
