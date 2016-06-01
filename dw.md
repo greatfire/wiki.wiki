@@ -53,7 +53,7 @@ JACC表示，目前预估要等到七、八月左右才能完成对12万平方�
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美洲国家组织与委总统马杜罗“干仗”</a>
 </h2>
@@ -357,7 +357,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy3K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">容克：不要期待我访俄时取消对其的制裁</a>
 </h2>

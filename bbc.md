@@ -21,7 +21,7 @@
 </h2>
 <p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160601_vid_japan_missing_boy" target="bbc-mirror">视频：日本自卫队加入搜索失踪男童</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国的债务问题一向引人关注。经济向好时，政府和企业积累的债务推高了中国的经济增长。但上一轮的国际金融危机显示，债务并无法无限叠加。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160601_coc_china_nursery_schools" target="bbc-mirror">大家谈中国：“进不去”的幼儿园亟待“开门”</a>
 </h2>
