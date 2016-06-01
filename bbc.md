@@ -21,11 +21,29 @@
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡迪拜行乞“致富”？</a>
+</h2>
+<p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xiaomi_microsoft_patents" target="bbc-mirror">小米手机公司从微软购买1500项专利</a>
+</h2>
+<p>市场分析人士指出，这可能制造一个双赢的局面，小米将获得知识产权保护，而微软将扩充自己的合作伙伴队伍。</p>
+<p>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_trump_uk_visit_scotland" target="bbc-mirror">特朗普将在英国欧盟公投后即访英</a>
 </h2>
 <p>目前尚不清楚的是，英国首相卡梅伦是否会在特朗普访英期间与他见面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_china_philippines" target="bbc-mirror">中国欢迎菲律宾当选总统举行双边会谈提议</a>
+</h2>
+<p>中国表示欢迎菲律宾当选总统杜特尔特提出的就南中国海主权争执与北京举行双边会谈。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -69,7 +87,7 @@
 </h2>
 <p>中国的债务问题一向引人关注。经济向好时，政府和企业积累的债务推高了中国的经济增长。但上一轮的国际金融危机显示，债务并无法无限叠加。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160601_coc_china_nursery_schools" target="bbc-mirror">大家谈中国：“进不去”的幼儿园亟待“开门”</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>根据刚出炉的《2016全球奴役指数》，全球约有4580万人的生活状态属于“现代奴隶”，其中以亚太地区为最多，占总数的三分之二。BBC以五个故事带您了解“现代奴隶”的生活样貌。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_china_pmi_may" target="bbc-mirror">中国制造业官方指数连续三个月高于临界点</a>
-</h2>
-<p>5月份中国制造业采购经理指数（PMI）为50.1%，与上月持平，连续三个月位于临界点以上。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对刑某等五人立案侦查</a>
-</h2>
-<p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案侦查。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_lei-yang_police_investigation" target="bbc-mirror">雷洋案新进展：北京检方对刑某等五人立案调查</a>
-</h2>
-<p>北京市人民检察院星期三（6月1日）发布消息说，北京市检察机关依法决定对涉及北京市民雷洋被警方扣押期间死亡事件的刑某等五人展开立案调查。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
