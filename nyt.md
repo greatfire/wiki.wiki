@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160601/t01well-computer/" target="nyt-mirror">每天盯着电脑3小时，你也可能患上这种病</a>
+</h2>
+<p>电脑视觉综合症可能找上任何每天花三小时或更多时间对着电脑屏幕的人。头部和屏幕之间的距离，及两者之间的方位关系是重要的风险因素。一些简单的方法有助于缓解症状。                Paul Rogers                                乔安·雷塔诺(Joanne Reitano)是皇后区长岛市拉瓜地亚社区学院(LaGuardia Community College)的历史教授，著有若干关于长岛市和纽约州历史的佳作。近来她花了大量时间——有时是一整天——坐在电脑前，修改她的第一本书《不安之城》(The Restless City)。但她告诉我，坐在屏幕前的时...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160601/t01homeless/" target="nyt-mirror">暮年的流浪：美国无家可归者正在老去</a>
 </h2>
 <p>50岁以上的流浪者已占美国流浪者总数的31%。他们有的露宿街头已几十年，有的新近失去了住所。强行乞讨、公共场所便溺、扰乱治安等问题，为救济机构及政府带来考验。                Monica Almeida/The New York Times                洛杉矶穷街的天际线。这个国家的很多城市都出现了无家可归人口老龄化的问题，或许此处最为严重。                                    By The New York Times                    Sources: Dennis P. Culhane, Univer...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31wit-china-signs/" target="nyt-mirror">中国餐馆里那些“神翻译”</a>
 </h2>
 <p>中华美食久负盛名，但菜肴的名字翻成英文却往往尴尬又好笑：你知道“浇在我姥姥上的汁”是什么吗？“握着牛仔骨头的手”呢？除了餐馆里，公共标志也常出现“神翻译”。                Illustration by Franziska Barczyk                                如果米其林给意外取下的绝妙菜名打星，中国平遥的一家餐馆很可能会是世界上的顶级餐厅。它的外面有一个大招牌，展示了店里最美味的菜肴名字，从英文来看，有“在碗里”、“你面粉丝绸”、“牛肉猫耳朵”，以及名为“浇在我姥姥上的汁”的面汤。中文和英文差异太大了，所以经常可以看到这类尴尬的翻译。它...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160531/t31huang/" target="nyt-mirror">亚裔名厨黄颐铭的多面人生：毒舌、嘻哈与写作</a>
-</h2>
-<p>美国亚裔名厨黄颐铭写过书，回忆录《初来乍到》被改编成美剧；钟爱嘻哈乐；还进军评论界以毒舌闻名。在最新回忆录中，他说“只有在成都才能轻松自在地当个中国人”。                Ike Edeani for The New York Times                黄颐铭与他的教练埃德加·桑塔纳。                                    Ike Edeani for The New York Times                    黄颐铭在东村自己开的饭馆Baohaus。                    几年前，黄颐铭(Eddie...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
