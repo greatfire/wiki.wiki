@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_sichuan_teenager_stowaway" target="bbc-mirror">四川少年躲藏外航机舱企图偷渡迪拜被捕</a>
+</h2>
+<p>四川一名16岁少年误以为在迪拜当乞丐能赚取丰厚收入，在上周五（5月27日）于上海机场潜入阿联酋航空飞往迪拜的货机舱，在迪拜机场被警察逮捕。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_modern_slavery_explainer" target="bbc-mirror">BBC五个故事解析“现代奴隶”处境</a>
 </h2>
 <p>根据刚出炉的《2016全球奴役指数》，全球约有4580万人的生活状态属于“现代奴隶”，其中以亚太地区为最多，占总数的三分之二。BBC以五个故事带您了解“现代奴隶”的生活样貌。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_australia_kangaro_implantso" target="bbc-mirror">澳洲女子骑车遭袋鼠撞 隆胸填充物救命</a>
 </h2>
 <p>澳大利亚南部有两名女子在汽车漫游途中，被一只袋鼠飞跳袭击受伤，其中一人断了3条肋骨，隆胸填充物被撞破，不得不接受手术。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/05/160531_china_corruption_zhangkunsheng" target="bbc-mirror">中国前外长助理张昆生涉贪腐被立案侦查</a>
-</h2>
-<p>中国检察当局公布，立案侦查外交部前部长助理张昆生涉嫌受贿案，并限制人身自由。 案件侦查正在进行中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
