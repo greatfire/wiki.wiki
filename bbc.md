@@ -69,7 +69,7 @@
 </h2>
 <p>中国表示欢迎菲律宾当选总统杜特尔特提出的就南中国海主权争执与北京举行双边会谈。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_nkorea_xi" target="bbc-mirror">朝鲜高官李洙墉见习近平“通报党代会”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
 </h2>
