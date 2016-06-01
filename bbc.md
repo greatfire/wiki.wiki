@@ -63,7 +63,7 @@
 </h2>
 <p>市场分析人士指出，这可能制造一个双赢的局面，小米将获得知识产权保护，而微软将扩充自己的合作伙伴队伍。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_trump_uk_visit_scotland" target="bbc-mirror">特朗普将在英国欧盟公投后即访英</a>
 </h2>
