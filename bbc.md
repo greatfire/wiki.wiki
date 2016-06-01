@@ -105,13 +105,13 @@
 </h2>
 <p>中国表示欢迎菲律宾当选总统杜特尔特提出的就南中国海主权争执与北京举行双边会谈。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_nkorea_xi" target="bbc-mirror">朝鲜高官李洙墉见习近平“通报党代会”</a>
 </h2>
 <p>中国官方的新华社报道说，习近平欢迎朝鲜劳动党派团来中国通报朝鲜劳动党代表大会情况，并且形容这表明金正恩重视中朝关系。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xinjiang_judge" target="bbc-mirror">新疆法官“为恐怖犯罪嫌疑人减刑”被双开</a>
 </h2>
