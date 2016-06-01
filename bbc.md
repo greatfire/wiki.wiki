@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_tiananmen_mothers" target="bbc-mirror">天安门母亲公开信：至今41位六四难属离世</a>
+</h2>
+<p>随着六四事件27周年，一直为事件中丧生的子女争取公道的“天安门母亲”，发表联署，谴责政府未能解释她们子女死亡的原因，誓言会继续追求真相。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mali_unpeacekeeping_chinese" target="bbc-mirror">中国驻马里维和人员遭遇袭击1死4伤</a>
 </h2>
 <p>联合国驻马里多层面综合稳定特派团营地的维和部队遭遇袭击，造成重大伤亡，中国维和人员1人丧生，3人受伤。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>中国表示欢迎菲律宾当选总统杜特尔特提出的就南中国海主权争执与北京举行双边会谈。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_nkorea_xi" target="bbc-mirror">朝鲜高官李洙墉见习近平“通报党代会”</a>
 </h2>
 <p>中国官方的新华社报道说，习近平欢迎朝鲜劳动党派团来中国通报朝鲜劳动党代表大会情况，并且形容这表明金正恩重视中朝关系。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xinjiang_judge" target="bbc-mirror">新疆法官“为恐怖犯罪嫌疑人减刑”被双开</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_hong_kong_seven_police" target="bbc-mirror">香港曾健超“七警案”出现新证供延一天开审</a>
 </h2>
 <p>七名警员在香港“占中”期间被指控殴打示威者曾健超案周三开审，七人在法庭上均否认有罪。由于出现新证供，法官裁定延后一天再开审。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160601_fooc_greece_mount_athos" target="bbc-mirror">记者来鸿：杜绝诱惑--女人永远的禁地？</a>
-</h2>
-<p>古寺临波的爱琴海半岛，千年来严禁女性入内。专家解读，这是为了确保岛上的人“独善其身”。其实，雌性动物也不准在此生存。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
