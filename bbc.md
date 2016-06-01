@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_uk_arts_graffiti_" target="bbc-mirror">特稿：伦敦涂鸦艺术的变迁和故事</a>
+</h2>
+<p>每年春末夏初，伦敦的各种文化艺术活动格外热烈起来，特别是户外活动，露天戏剧、音乐会和展览会比比皆是。最近，东伦敦的一个国际涂鸦艺术节吸引了我。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_us_la_sh" target="bbc-mirror">加州大学洛杉矶分校发生枪击两人死亡</a>
+</h2>
+<p>美国加州警方说，加州大学洛杉矶分校发生枪击两名男子死亡，包括枪手，校园关闭。 警方相信枪手是杀死另一人后再自杀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_tourism_unwto" target="bbc-mirror">出境旅游消费猛增 中国全球排名第一</a>
 </h2>
 <p>联合国世界旅游组织表示，旅游消费已经连续4年增长，增速超过国际贸易。中国是世界第一大出境旅游消费国。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_history_64_46" target="bbc-mirror">台湾讲古：中国忘“六四”、台湾忘“四六”</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>目前尚不清楚的是，英国首相卡梅伦是否会在特朗普访英期间与他见面。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_china_philippines" target="bbc-mirror">中国欢迎菲律宾当选总统举行双边会谈提议</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>日本北海道的一名7岁男童几天前由于受到父母的惩罚失踪后，一直没有音信。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_nkorea_editorial_trump" target="bbc-mirror">朝鲜官方社论赞扬美国总统候选人特朗普</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160601_press_review_china_enlist_renminbi" target="bbc-mirror">英媒：中国人民解放军开始“腰围扩军”</a>
 </h2>
 <p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
-</h2>
-<p>中国的债务问题一向引人关注。经济向好时，政府和企业积累的债务推高了中国的经济增长。但上一轮的国际金融危机显示，债务并无法无限叠加。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160601_coc_china_nursery_schools" target="bbc-mirror">大家谈中国：“进不去”的幼儿园亟待“开门”</a>
-</h2>
-<p>给孩子选个合适的幼儿园特别难。其原因是公立幼儿园太少，进不去；私立幼儿园太贵，进不起；黑幼儿园倒是多，但安全隐患多，送了不放心。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
