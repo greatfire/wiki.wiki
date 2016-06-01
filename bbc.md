@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_eu_tusk_utopia" target="bbc-mirror">图斯克：欧盟应该放弃紧密联邦“空想”</a>
+</h2>
+<p>欧洲理事会主席图斯克在商界领袖峰会发表讲话指出，欧盟应该放弃欧洲联邦“空想”，并警告说英国若脱离欧盟将产生“意想不到的”后果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_uk_arts_graffiti_" target="bbc-mirror">特稿：伦敦涂鸦艺术的变迁和故事</a>
 </h2>
 <p>每年春末夏初，伦敦的各种文化艺术活动格外热烈起来，特别是户外活动，露天戏剧、音乐会和展览会比比皆是。最近，东伦敦的一个国际涂鸦艺术节吸引了我。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国加州警方说，加州大学洛杉矶分校发生枪击两名男子死亡，包括枪手，校园关闭。 警方相信枪手是杀死另一人后再自杀。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_tourism_unwto" target="bbc-mirror">出境旅游消费猛增 中国全球排名第一</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>日本北海道的一名7岁男童几天前由于受到父母的惩罚失踪后，一直没有音信。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_nkorea_editorial_trump" target="bbc-mirror">朝鲜官方社论赞扬美国总统候选人特朗普</a>
 </h2>
 <p>《今日朝鲜》发表的社论赞扬了美国共和党总统候选人特朗普（又译：川普），形容他是一位“明智的政治家”，可能会对朝鲜有好处。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160601_press_review_china_enlist_renminbi" target="bbc-mirror">英媒：中国人民解放军开始“腰围扩军”</a>
-</h2>
-<p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
