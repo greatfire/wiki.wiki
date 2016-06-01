@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyOG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航失事客机黑匣子或已找到</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）黑匣子可以帮助调查人员了解这架
+<a href="http://dw.com/zh/ms804%E5%AE%98%E6%96%B9%E5%8F%91%E5%A4%A7%E9%87%8F%E7%85%A7%E7%89%87-%E7%83%9F%E9%9B%BE%E6%8A%A5%E8%AD%A6%E6%9B%BE%E5%90%AF%E5%8A%A8/a-19274835">飞机坠毁</a>的原因。飞机失事的原因仍是一个谜。埃及航空MS804客机当地时间5月18日晚从巴黎起飞，目的地是埃及首都开罗。机上共有66人，其中包括多名机组人员。埃及航空公司提供信息称，该客机19日凌晨2点30分从雷达监控上消失，当时距埃及陆地280公里。</p>
+<p>
+法新社指出，埃及民航部表示，负责寻找飞机残骸的法国军舰启用特殊设备寻找黑匣子发出的ping信号。</p>
+<p>
+德新社援引法国航空事故调查局（BEA）消息，这艘拉普拉斯号（Laplace）配备了三个特殊的探测器，可以探测并定位飞机残骸。</p>
+<p>
+人们已经发现了飞机的部分残骸，没有发现幸存者。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298384/19274807" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19274807_401,00.jpg" alt="EgyptAir MS804 Wrackteil" title="MS804客机残骸"></a>
+<p>MS804客机残骸</p>
+</div> <p>
+黑匣子有足够的能量维持四、五个星期的信号发射。调查人员表示，现在给坠毁的原因下出结论还为时过早，不排除恐怖袭击。</p>
+<p>
+除了50余名乘客之外，飞机上还有7名机组成员和三名安全人员。</p>
+<p>
+去年10月，一架俄罗斯客机在埃及西奈半岛上空坠毁，机上224人丧上。极端组织"伊斯兰国"（IS）宣称制造了这起袭击事件。不过MS804坠机后还没有人声称对此负责。</p>
+<p>
+人们希望能够通过黑匣子中的数据了解飞机坠毁的原因。最近的消息指出，MS804失事前，飞机上曾发出烟雾警报。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IyNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜媒体赞特朗普是“睿智的政治家”</a>
 </h2>
 <p>
@@ -53,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyML?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国处于“关键时刻”</a>
 </h2>
@@ -727,7 +761,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy8n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">七分之一德国儿童生活在贫困中</a>
 </h2>
@@ -832,7 +866,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iy3c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国能源转型改革峰会达成基本要点</a>
 </h2>
@@ -1387,34 +1421,6 @@ $('.share_whatsapp').show();
 宪法法官还认为，采样使用他人的乐句，并非一定要付费。但法官同时指出，立法部门可以制定法律，规定付费义务，并建议联邦最高法院将此案提交欧洲法院，因为欧盟在保护知识产权方面2002年就实现了个成员国之间的法律协调接轨。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IxpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">六四将临 北京严密监控活动人士</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）六四前夕，中国当局再次展开"维稳"行动，针对敏感人士实施软禁或强制旅游的措施。正在监外执行刑期的中国资深媒体人高瑜周一在推特发文称，她接到"天安门母亲"丁子霖的来电，指国保上门通知，6月1日上岗并将切断其住所电话，只停供一部供紧急联络的手机，手机中仅存有警局、救护车和丁子霖儿子的号码。</p>
-<p>
-香港《明报》指出，丁子霖已年近80岁，丈夫蒋培坤于去年九月过世，身体转差的丁子霖日前已经表示，身体状况不容许她参加祭奠，只能在家中悼念。</p>
-<p>
-而高瑜的家人也透露，警方已经通知：高瑜将在6月1日"被旅游"，直到六四过后才能返家。高瑜本人周二也在推特上写道，"下午朝阳国保来，电话里说谈明天被旅游的事"。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="ja" dir="ltr">製"銘記八酒六四"涉罪被捕轉發女詩人被拘 <a href="https://t.co/CK8HZ0fKfK">https://t.co/CK8HZ0fKfK</a> <a href="https://t.co/7idNPSXyxU">pic.twitter.com/7idNPSXyxU</a></p>— 明鏡新聞網 (@MingJingNews) <a href="https://twitter.com/MingJingNews/status/736971413886668800">2016年5月29日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-此外，据香港《苹果日报》报道，30岁的成都男子符海陆日前因在网上张贴"銘記八酒六四"酒瓶图片，被以"涉嫌煽动颠覆国家政权罪"拘留。而曾在微信上推荐"銘記八酒六四"的女诗人马青则在家中被警察带走。</p>
-<p>
-另据"自由亚洲电台"报道，中共前总书记赵紫阳政治秘书鲍彤5月24日向该台证实，警方已经要他准备衣物和药品，将带他外出"旅游"。在往年六四期间，鲍彤也有过"被旅游"的经验。该台还报道称，北京宋庄多名艺术家被当局监控，而曾经参与绝食接力声源郭飞雄的湖南公民张琪则在六四前夕"被失联"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
