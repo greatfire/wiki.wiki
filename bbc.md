@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_nkorea_editorial_trump" target="bbc-mirror">朝鲜官方社论赞扬美国总统候选人特朗普</a>
+</h2>
+<p>《今日朝鲜》发表的社论赞扬了美国共和党总统候选人特朗普（又译：川普），形容他是一位“明智的政治家”，可能会对朝鲜有好处。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160601_press_review_china_enlist_renminbi" target="bbc-mirror">英媒：中国人民解放军开始“腰围扩军”</a>
+</h2>
+<p>《每日电讯报》报道说，中国军队面对中国增多的肥胖问题不得不允许体重超标的新兵入伍。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2016/06/160601_china_watch_corporate_debt_cirsis" target="bbc-mirror">透视中国：企业债务恶化 危机即将来临？</a>
 </h2>
 <p>中国的债务问题一向引人关注。经济向好时，政府和企业积累的债务推高了中国的经济增长。但上一轮的国际金融危机显示，债务并无法无限叠加。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/05/160531_vid_elderly_shanghai" target="bbc-mirror">视频：上海重申子女“常回家看看”老人</a>
 </h2>
 <p>《上海市老年人权益保障条例》今年5月1日起开始实施，在精神赡养方面重申家庭成员“常回家看看”的规定，并进一步明确，对入住养老机构的老年人，家庭成员要“常回家看看”。但究竟这样的政策在现实社会能不能实现呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/05/160531_jutland_battle_centenary" target="bbc-mirror">英国举行一战中日德兰大海战百年纪念</a>
-</h2>
-<p>英国举行活动纪念第一次世界大战中最大的海战。在苏格兰北部奥克尼群岛的圣马格努斯大教堂举行了仪式纪念在日德兰海战中死去的8,648名水手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/05/160531_us_warning_europe" target="bbc-mirror">美国警告说2016欧锦赛或成恐袭目标</a>
-</h2>
-<p>美国警告说，下个月在法国举行的2016年欧洲足球锦标赛可能会成为恐怖分子袭击的一个目标。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
