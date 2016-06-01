@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mali_unpeacekeeping_chinese" target="bbc-mirror">中国驻马里维和人员遭遇袭击1死4伤</a>
+</h2>
+<p>联合国驻马里多层面综合稳定特派团营地的维和部队遭遇袭击，造成重大伤亡，中国维和人员1人丧生，3人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_bible_china_textbook" target="bbc-mirror">观察：圣经进入语文教材课文引起轩然大波</a>
 </h2>
 <p>教科书编写涉及话语和价值体系，因此教科书经常成为不同政治价值和观点争夺的领域。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡迪拜行乞“致富”？</a>
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xiaomi_microsoft_patents" target="bbc-mirror">小米手机公司从微软购买1500项专利</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>古寺临波的爱琴海半岛，千年来严禁女性入内。专家解读，这是为了确保岛上的人“独善其身”。其实，雌性动物也不准在此生存。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mitsubishi_chinese_worker_ww2" target="bbc-mirror">日本三菱公司将向二战中国劳工赔偿</a>
-</h2>
-<p>日本三菱材料公司与中国二战被掳劳工受害者团体达成和解协议，三菱将向受害者及家属道歉并赔偿每人10万元人民币。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
