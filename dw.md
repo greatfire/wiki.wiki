@@ -69,7 +69,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyKa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与欧盟"友谊的小船"该不该翻？ 英国人这么看</a>
 </h2>
