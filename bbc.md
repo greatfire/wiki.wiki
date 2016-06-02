@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_eu_referendum_education" target="bbc-mirror">英国与欧盟：去留争议之一 —— 教育科研</a>
+</h2>
+<p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_huawei" target="bbc-mirror">美国要求华为提供出口朝鲜伊朗等国信息</a>
 </h2>
 <p>美国《纽约时报》报道说，美国商务部发出行政传唤，要求中国通讯设备巨头华为公司提供过去5年向5个国家出口的信息。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
 </h2>
 <p>泰国官方在对著名景点“虎庙”进行突击检查时，发现了40具老虎幼崽尸体。野生动物保育官员将对“虎庙”提出新的司法指控。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_eu_tusk_utopia" target="bbc-mirror">图斯克：欧盟应该放弃紧密联邦“空想”</a>
-</h2>
-<p>欧洲理事会主席图斯克在商界领袖峰会发表讲话指出，欧盟应该放弃欧洲联邦“空想”，并警告说英国若脱离欧盟将产生“意想不到的”后果。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
