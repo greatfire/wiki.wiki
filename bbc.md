@@ -33,7 +33,7 @@
 </h2>
 <p>法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国加州警方说，加州大学洛杉矶分校发生枪击两名男子死亡，包括枪手，校园关闭。 警方相信枪手是杀死另一人后再自杀。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_tourism_unwto" target="bbc-mirror">出境旅游消费猛增 中国全球排名第一</a>
 </h2>
