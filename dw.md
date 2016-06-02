@@ -17,6 +17,205 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iykx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲央行的超宽松货币政策</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据业内人士称，欧洲央行行长德拉吉（Mario Draghi）可能会在央行理事会会议结束后表示，欧盟各国央行3月份才开始采取全面的措施，但是效果还有待观察。据估计，央行主导利率将继续创有史以来最低，保持零增长。</p>
+<p>
+德拉吉先是决定从6月份开始购买公司债券。整个证券购买计划，其中包括国债、抵押贷款和抵押债券，估计总额可达到1.74 万亿欧元并将持续到2017年3月底。</p>
+<p>
+<b>理想值鞭长莫及</b></p>
+<p>
+欧元区各国央行试图通过这项在德国引起争议的证券购买计划，减少对债券的投资，增加对经济界的放贷，以此推动经济发展，提高通货膨胀率。欧洲央行认为当下的通货膨胀率过低。例如4月份，欧元区的物价甚至只上涨了0.2%。而欧洲央行的目标是让物价上涨率达到2%左右，欧洲央行认为这才是经济发展的理想值。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19299791/18659623" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18659623_404,00.jpg" alt="Deutschland EZB Euro Logo in Frankfurt" title="欧洲央行的超宽松货币政策引发争议"></a>
+<p>欧洲央行的超宽松货币政策引发争议</p>
+</div> <p>
+5月份德国物价上涨率只有0.1%，现在情况明显缓和，而石油价格上涨是原因之一。原油最近取得7个月来的首次突破，价格重新恢复到每桶50美元以上。</p>
+<p>
+<b>预计通胀率上涨</b></p>
+<p>
+3月份，欧洲央行曾预计明年通货膨胀率将达到1.3%。如果石油价格继续上涨，通胀率今年就有可能达到1.5%至1.7%。一旦如此，超宽松货币政策的反对派可能会再次要求德拉吉停止实行零利率政策。欧洲央行理事会成员如德国联邦银行行长魏德曼（Jens Weidmann）早就要求欧洲央行避免如此长久的敞开资金闸门，除非万不得已。</p>
+<p>
+现在，石油价格是否继续上涨以及欧洲央行热切期盼的通货膨胀率是否能达到还远未确定。虽然国际能源机构（IEA）认为到2017年可以减轻石油供过于求的状况，但是在油价上涨到每桶50美元之后，首批美国水利压裂公司将能够重新获得收益，因此会阻止价格的上涨趋势。</p>
+<p>
+<b>避免资本市场动荡</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19299791/19206054" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19206054_404,00.jpg" alt="Mario Draghi EZB PK Frankfurt am Main " title="欧洲央行行长德拉吉决定购买公司债券"></a>
+<p>欧洲央行行长德拉吉决定购买公司债券</p>
+</div>
+<p>在维也纳举行的欧洲央行理事会会议目前不会做出任何决定。因为现在就谨慎地发出不久将在欧元区停止超宽松货币政策的信号还为时过早。况且，这些信号很可能会引起资本市场的强烈动荡。例如2013年6月前美联储主席伯南克（Ben Bernanke）暗示美联储可能停止购买债券之后，，就引发了资本市场的一场动荡。</p>
+<p>
+但是现在就不难看出，欧洲央行的货币政策既没有对通货膨胀产生值得一提的影响力，也没有对银行的放贷产生影响，更谈不上影响经济。国际原油价格似乎更能发挥杠杆作用，然而却无法对世界上的任何央行产生影响。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+LINK: http://www.dw.de/dw/article/0,,19295738,00.html</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IylP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">充满争议的议案</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)土耳其总统埃尔多安近日在同德国总理默克尔通电话时威胁称，如果德国议会按照既定计划进行表决，两国外交关系将面临严重后果。新近上任的土耳其总理耶伊尔德勒姆(Binali Yildirim)也表示，德国联邦议会的这一议案"可笑"、"完全是凭空捏造"。</p>
+<p>
+历史学家则认为，在一个多世纪前的屠杀中，将近150万亚美尼亚人以及其他奥斯曼帝国境内的基督教少数民族遭到杀害。按照国际法学家的观点，有目的、成体系地进行屠杀，就已经构成了种族屠杀。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299819/19283156" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283156_404,00.jpg" alt="Türkei Ankara Präsident Recep Tayyip Erdogan" title="总统埃尔多安不承认那是种族屠杀"></a>
+<p>总统埃尔多安不承认那是种族屠杀</p>
+</div> <p>
+土耳其官方则反对这种看法。总统埃尔多安虽然在去年为一个世纪前的亚美尼亚人遭受的苦难进行了道歉，但他并没有承认那是种族屠杀。</p>
+<p>
+而德国议会的议案则是这样表述的："亚美尼亚人的命运是大规模屠杀、种族清洗、驱逐、种族屠杀的历史典型案例，以可怕的方式呈现了20世纪的历史。"</p>
+<p>
+就在一年前，德国总统高克也几乎做了相同的表态；不过当时忌惮于德土双边关系的联邦议会并没有批准通过相关议案。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299819/19299601" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19299601_401,00.jpg" alt="Deutschland Debatte im Bundestag um Anerkennung des Völkermordes durch die Türkei an den Armeniern " title="周四的议会辩论现场"></a>
+<p>周四的议会辩论现场</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%B9%B6%E9%9D%9E%E5%90%88%E9%80%82%E7%9A%84%E5%9C%BA%E5%90%88/a-19299699" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：并非合适的场合</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦议院周四对第一次世界大战期间奥斯曼帝国对亚美尼亚人的杀害是否定义为种族屠杀做出表决。德国之声总编Alexander Kudascheff认为这一做法是错误的。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%A7%A3%E8%84%B1%E7%9A%84%E7%A7%98%E5%AF%86%E5%9C%A8%E4%BA%8E%E9%93%AD%E8%AE%B0/a-19299736" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：解脱的秘密在于铭记</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦议院敦促土耳其正视亚美尼亚种族屠杀的历史。德国之声评论员Christoph Strack赞成这一做法，因为德土两国只有理清各自的历史问题，才能为共同的未来扫清路障。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E7%BA%AA%E5%BF%B5100%E5%B9%B4%E5%89%8D%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85/a-18406676" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚美尼亚纪念100年前大屠杀死难者</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>亚美尼亚本周五（4月24日）以默哀仪式开始了盛大纪念活动，悼念100年前在奥斯曼帝国期间遭到屠杀的亚美尼亚人。法俄总统等外国政要也参加了悼念。 (24.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>如今，联邦议会似乎转变了态度。执政党基民盟的议会党团主席格罗瑟-布罗莫(Michael Grosse-Bröhmer)则试图软化立场，他多次强调，尽管土耳其继承了奥斯曼帝国的政权，但是在亚美尼亚种族屠杀问题上，土耳其政府"并没有坐在被告席上"。</p>
+<p>
+不过，土耳其方面却并不是这么看。不论是德国的土耳其人组织，还是土耳其政府，甚至是土耳其反对党都认为，德国议会的议案是要将土耳其置于被告席上。</p>
+<p>
+而德国议会推动这项议案，其实还有另外一个动机：议案中提到，当时的德意志帝国，也对当年的罪行负有连带责任。议案将有助于对那段历史的挖掘与整理。然而在外交争吵的喧嚣中，这一动机几乎被湮没。</p>
+<p>
+议案指出，德意志帝国当时对奥斯曼帝国内针对亚美尼亚人的暴行视而不见，采取了容忍的态度，甚至还为奥斯曼土耳其的杀人机器提供了部分支持。议案写道："德国联邦议会为德意志帝国所扮演的不光彩角色感到遗憾。作为奥斯曼帝国的主要军事盟友，德意志帝国虽然收到了德国外交官、传教士等方面传回的明白无误的信息，但是面对亚美尼亚人遭受有组织的驱逐与灭绝，德国却未曾试图阻止这样的反人类罪行。"</p>
+<p>
+<strong>德土关系正处关键时刻</strong></p>
+<p>
+德国议会挑在这个节骨眼上表决这一议案，给德国政府造成了很大的外交困扰。目前，由德国总理默克尔一手推动的欧盟土耳其难民协议，有效减少了抵达欧洲、德国的难民数量。而土耳其是否会被德国议会激怒、从而撕毁难民协议，目前还无法预测。曾任德国政府人权专员的勒宁(Markus Löning)就在接受德国《每日镜报》等媒体采访时表示："我们应当关注眼下紧迫的问题，不应当进一步恶化与土耳其的关系。"</p>
+<p>
+德国内阁成员也纷纷对亚美尼亚屠杀问题持回避态度。德国总理、副总理、外长将不参加议会的相关辩论。他们分别有其他的日程安排。不过，默克尔总理的一名发言人表示，尽管默克尔无法参加议会辩论及表决，但是"完全支持"这一议案。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299819/18867421" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18867421_404,00.jpg" alt="Deutschland Die Grünen - Cem Özdemir" title="绿党主席厄兹德米尔尤其积极地推动了此项议案"></a>
+<p>绿党主席厄兹德米尔尤其积极地推动了此项议案</p>
+</div> <p>
+绿党主席厄兹德米尔(Cem Özdemir)尤其积极地推动了此项议案。他警告称，不应该因为"错误地考虑安卡拉的诉求"而贻误了对历史问题的挖掘与整理。还有不少议员则希望，这项议案能够推动土耳其与亚美尼亚的和解进程。全球范围内，目前已经有20个国家认定当年奥斯曼帝国对亚美尼亚人的罪行系"种族屠杀"。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1IylG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟狠批波兰危害法治国家 华沙不服反抗</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在欧盟的历史上，还从未发生过这样的事情：欧盟向某一成员国的政府发去所谓的"关于法治国家状况的表态"。本周三，波兰政府收到了来自布鲁塞尔上述信函。这样的文件不仅是表态，它更是一种既成的法律基础。如果华沙采取听之任之的态度，欧盟方面将采取下一个步骤，甚至制裁对方。理论上至少行得通。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%A2%E5%85%B0%E5%AE%AA%E6%B3%95%E6%B3%95%E9%99%A2%E6%94%BF%E5%BA%9C%E6%94%B9%E9%9D%A9%E6%B3%95%E6%A1%88%E8%BF%9D%E5%AE%AA/a-19105275" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">波兰宪法法院：政府改革法案违宪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>波兰的司法改革在欧洲范围内引起质疑和批评。现在,波兰宪法法院对自己的未来作出裁决，认定政府的宪法法院改革法案违宪。
+(09.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A6%81%E4%B9%88%E6%8E%A5%E6%94%B6%E9%9A%BE%E6%B0%91%E8%A6%81%E4%B9%88%E6%8B%BF%E9%92%B1/a-19236997" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">要么接收难民，要么拿钱！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>过去一年，有超过100万难民进入欧盟。为了减轻希腊、意大利等南欧国家的负担，欧盟委员会提出了新的难民分配方案。根据该方案，拒绝接纳难民的国家必须出钱。 (04.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%8D%B3%E5%B0%86%E8%BE%BE%E6%88%90%E9%9A%BE%E6%B0%91%E5%88%86%E9%85%8D%E4%BB%BD%E9%A2%9D/a-19202675" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟即将达成难民分配份额</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲哪些国家接收多少叙利亚难民的问题，目前有了积极的解决动向。媒体称，欧盟国家有望就难民分配份额达成一项建议。 (21.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+今年年初，波兰新上台的保守政府通过法令几乎架空了该国的宪法法院，其背景是，执政的"法律与公政党"对宪法法院的组成不满，希望降低它的独立性以及阻碍其裁决生效。在欧盟的眼里，波兰政府的做法违背了民主的基本原则，同欧盟的根基形成对峙之势。一个即便是民选的政府，如果它试图将宪法法院变成自己的工具，那么它统治的国家就不再是法治国家，自己也成为一个为所欲为的政权。</p>
+<p>
+不过，波兰总理希德沃(Beata Szydlo)周三当天就针对来自布鲁塞尔的信函作了挑衅式强硬表态，称其为"一种意见"，"对在波兰国内做出的决定不产生任何影响。"</p>
+<p>
+德新社评论认为，此番言论听上去像是宣战。该文指出不久前在欧洲议会的一次演讲中，谈到同欧盟的关系问题上，希德沃使用"主权"一词频率高达20次并解释说，"我是一名欧洲人，但我更是一名波兰人。"她批评欧委会的言词更是激烈："不是波兰跟欧委会闹别扭，是欧委会跟自己过不去"。</p>
+<p>
+波兰执政党主席卡钦斯基（Jaroslaw Kaczynski）周一对波兰一家亲政府每天表示，不排除向欧洲法院控告欧委会的可能性，因为"我们的主权以及改变现状的权利受到质疑"。卡钦斯基虽然不担任政府职务，但影响力巨大。</p>
+<p>
+波兰司法部长兹奥布罗(Zbigniew Ziobro）猜测，欧委会最终关心的并不是宪法法院，波兰的司法制度的改革已被宪法法院推翻。他认为，向波兰施压的真实原因很可能希望华沙在接受难民问题上做出让步。 根据Telepolis的报道，去年在欧盟框架下波兰宣布愿意接受7000名难民，今年再接受400名。而去年一年来到德国的难民、非法移民人数加起来超过120万人。</p>
+<p>
+<b>制裁？谈何容易！</b></p>
+<p>
+制裁波兰？至少到目前为止，波兰国内并没有出现恐慌情绪。欧委会没有下达制裁的权限，这是理事会的职责。但制裁决议需要除去波兰的27个成员国的全体通过，而匈牙利已率先表示将投否决票。欧委会对待波兰的做法在欧盟其他国家也招致了批评之声。一名高层政治家曾表示，该事的结果很可能是"雷声大、雨点小"，进行不下去。欧委会副主席提莫曼斯（Frans Timmermans）周三不愿透露"针对波兰的下一步"，他表示，"我们处在建设性对话的过程中，这条路还没有走到头。"</p>
+<p>
+然而，欧委会同波兰的对话早在今年1月就已开始，4个月后到期。只因波兰"不肯认错"，才有了周三的对法治国家的表态文件。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iyk4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：解脱的秘密在于铭记</a>
 </h2>
 <p>
@@ -56,7 +255,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyjy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海：中国望美勿“选边站队”</a>
 </h2>
@@ -99,7 +298,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IydQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里发生恐怖袭击 多人丧生</a>
 </h2>
@@ -970,129 +1169,6 @@ rechts
 联盟党议会党团主席考德尔（Volker Kauder) 试图搞平衡。他在议会党团会议间隙表示："如果两个人吵架，总是双方都有责任。"但他也补充说："先是民众，再是国家，其次才是自己。如果认真对待这句话，那么现在该到了结束争执的时候了。"考德尔的这番箴言估计是针对巴伐利亚州长泽霍费尔。许多基民盟政治家都指责泽霍费尔只关心基社盟能否在巴伐利亚州取得绝对多数，对其它问题却丝毫不关心。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyA0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士圣哥达铁路隧道通车</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这条南北走向、穿越阿尔卑斯山的圣哥达隧道正式运营的日子是6月1日。它是目前世界上最长的铁轨隧道。</p>
-<p>
-圣哥达隧道的缩写为GBT。早在1947年，瑞士工程师就动起设计这样一条铁轨隧道的念头。1963年一个专门委员会开始考虑各种方案。1992年瑞士公民表决为这一工程开放了绿灯，工程于1995年开工。2002年，开凿工作从南北两个顶端同时开始，2011年3月，开凿工作圆满结束。负责这一工程的瑞士联邦铁路阿尔卑斯运输公司总裁西莫尼（Renzo Simoni）说，整个挖掘工程一共从圣哥达山脉移出超过2800万吨的岩石。</p>
-<p>
-接下来，西莫尼的工程团队要为隧道铺设铁轨、安装通风设备。GBT其实包含两条铁轨隧道，它们之间相距40米，可以保证两列相向而行的列车同时行驶。铁轨旁设有4个相互连接的小空间，以便在出现火灾的情况下疏散人流和采取急救措施。</p>
-<p>
-2015年10月集装箱货车在GBT隧道完成了第一阶段的试车，2016年下半年将开始测试客车运行，而正式的商业铁轨运行将于今年12月中开始，必预期整整提前了一年。</p>
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,19296052_4,00.png" alt="Infografik Gotthard-Basistunnel Englisch">
-</div> <p>
-<b>工程技术的巨大挑战</b></p>
-<p>
-圣哥达隧道起于 Uri州的Erstfeld，止于Ticino州的Bodio，南北全长57公里，走向平直。途中的一些地方，隧道的高度同外部山峰的垂直距离高达2300米，可以同地球上最深的矿井相媲美。如果没有通风设备，这么深的隧道里的气温可达摄氏46度。</p>
-<p>
-开山凿石使用的是德国 Herrenknecht AG制造的世界上最先进的设备，它可以开凿软硬不同类型的岩石，而随着百万吨重的岩石被凿下，隧道仍必须保持稳定而不塌方 - 一个实在不可低估的工程技术挑战。</p>
-<p>
-<strong>只超预算21%</strong></p>
-<p>
-圣哥达隧道总耗资122亿瑞士法郎（110亿欧元），除去通货膨胀的因素，只比预算多出21%。英国牛津大学赛德商学院（ University of Oxford's Saïd Business School）的研究人员弗莱夫贝格（Bent Flyvbjerg）对德国之声表示，"超出预算21%的数字并不很差。"他说，欧洲大型交通建筑项目的实际造价平均高出预算的27%。</p>
-<p>
-该工程的负责经理西莫尼也认为，像GBT 这样的大型工程事先很难做出精准的费用预估，原因包括采取的技术在不断变化，且地质条件也不可能全部预知。</p>
-<p>
-<b>出于对环境的忧虑</b></p>
-<p>
-当然122亿瑞士法郎是一个天文数字，而瑞士修筑这样一条举世最长、最深的铁轨隧道，难道只是为破吉尼斯世界纪录吗？如果不是，那么动因又是什么呢？</p>
-<p>
-瑞士政府决定修筑圣哥达隧道的动因来自对环境的忧虑。该项目的指导思想是让更多的货运从汽车运输转向铁轨运输，从路面交通转到地下交通，从而减轻阿尔卑斯山区的环境压力。投入运行后，每天将有200至250辆噪音较小的电动机车穿过隧道，年货物运输量达4000万吨。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19297500/19287072" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19287072_401,00.jpg" alt="Schweiz Gotthard Basistunnel"></a>
-
-</div> <p>
-客运列车也可使用圣哥达隧道，苏黎世和卢加诺之间的行车时间将缩短45分钟。同现有的盘山公路相比，新隧道更便捷、带来更快的速度，从而节省费用，因此人们估计，它将扩大阿尔卑斯山的货运和客运量，并由此提升经济效益。</p>
-<p>
-但这一切的圆满实现，还要等到GBT的姊妹隧道、15.4公里长的CBT全线开通，预期的这个日子在2019年。</p>
-<p>
-即便今天，瑞士经济已经感受到圣哥达隧道带来的好处，而它并不局限于建筑工程创造了就业机会，伴随隧道的动工，还同时出现了所谓的"隧道观光热"，阿尔卑斯山运输公司称，自1996年以来，已有超过100万人次专门前往GBT的施工现场，观看工程的进展。</p>
-<br><p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iy8n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">七分之一德国儿童生活在贫困中</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）左翼党联邦议员齐默曼（Sabine Zimmermann）根据联邦劳动署的统计数据进行评估的结果令人震惊。去年，德国每7个儿童中就有一个生活在依靠领取最低社保（Hartz IV）的家庭。这比上一年度增加了3万人。</p>
-<p>
-在一些个别地方，儿童贫困的问题尤为严重。例如在首都柏林和不来梅市，2015年末的统计显示，15岁以下儿童中有近三分之一生活依靠政府的最低保障。在萨克森-安哈尔特州（Sachsen-Anhalt），这一比例为22%，汉堡为20%。巴伐利亚州的情况最好，那里仅有6.5%的儿童家庭依赖最低社保。</p>
-<p>
-在德国东部各州，15岁以下未成年人依赖低保的平均比例为20%，而西部地区的比例为13%。</p>
-<p>
-齐默曼表示，谈到儿童贫困，问题并非这些儿童的贫困，而是他们的父母生活在贫困中，而这对其子女会产生直接的影响。她指出，领取最低社保的有孩子的家庭数量如此巨大，反映出许多地方的劳动市场形势依然紧张，就业机会不足，许多工作岗位收入过低。</p>
-<p>
-这位左翼党联邦议院党团副主席批评联邦政府，对这一早已众所周知的问题无所作为。"社会保障的目的必须是避免出现贫困，为所有人创造参与社会生活的条件"，她认为，应采取的措施之一是提高最低社保中儿童补助的金额。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19297425/18807493" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18807493_401,00.jpg" alt="Deutschland Symbolbild Kinderarmut" title="儿童的健康发展不能由父母的钱包决定。
-"></a>
-<p>"儿童的健康发展不能由父母的钱包决定。"
-</p>
-</div> <p>
-社民党籍的德国联邦劳工部长纳勒斯（Andrea Nahles）表示，儿童贫困是一个"令人心情沉重的现象"。要消除这一现象，关键在于"让父母双方中至少一方得到工作"，这样才能打破失业和贫困的恶性循环。她认为提高社保金额无法解决结构性问题，但改善托幼条件是一个有效的辅助性措施。</p>
-<p>
-德国30个工会和社会福利团体签署联合声明，呼吁政府为改变儿童贫困现状制定方案。声明称，提供给儿童的每月基本保障金额应提高50欧元。德国儿童保护联合会主席希尔戈斯（Heinz Hilgers）强调，贫困威胁到这些儿童未来的发展机遇。</p>
-<p>
-绿党家庭政策发言人布兰特纳（ Franziska Brantner）则批评政府的家庭扶助政策"走在错误的方向上"，因为陷入贫困的儿童数量一年比一年高。她大声疾呼："儿童的健康发展不能由父母的钱包决定。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iy7l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本三菱材料与中国劳工受害者达成和解</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本三菱材料公司周三与数千名中国劳工受害者及其家属正式达成和解，三菱公司对于在二战期间中国劳工被强掳至日本劳动致歉并同意支付赔偿金。这些中国当年被强迫在该公司前身三菱矿业株式会社经营的10座煤矿场中劳动。</p>
-<p>
-三菱材料在一份声明中表示，该公司周三在北京与三名中国幸存劳工代表签署了和解协议。</p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297361/19297296" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,19297296_404,00.jpg" alt="China Shijiazhuang Demonstration mit Banner " title="日本最高法院在2007年裁定不承认中国人拥有索赔权后，中国受害者团体及三菱材料展开了个别谈判"></a>
-<p>日本最高法院在2007年裁定不承认中国人拥有索赔权后，中国受害者团体及三菱材料展开了个别谈判</p>
-</div> <p>
-据中新网报道，根据协议，三菱材料将向3000多名中国受害者或其家属支付10万元人民币的赔偿，并在日本为受害者建立纪念碑。报道引述《和解协议书》写道，三菱材料表示，二战期间根据日本国政府内阁《关于向日本内地输入华人劳工的决议》，约39000名中国劳工被强掳至日本，三菱矿业及其承包公司接受其中一部分3765名劳工到其作业场所，强迫其在恶劣条件下劳动，其中有722名中国劳工身亡。</p>
-<p>
-三菱材料在声明中写道，在周三的签字仪式上，该公司对于其历史责任表达"真诚的道歉"，三名中国劳工代表也接受致歉。</p>
-<p>
-美联社指出，在上世纪40年代初期，约4万名中国人被强掳至日本被迫劳动，以解决当地劳工短缺的问题。许多中国劳工死于暴力对待或营养不良。</p>
-<p>
-<b>历史性和解</b></p>
-<p>
-据日本共同社报道，这是日本民间企业自行与日本最高法院不承认拥有索赔权的中国受害者，就道歉和赔偿达成的历史性和解。该报认为，此举有可能对与日本企业相关的其他战后补偿问题走向做出影响。</p>
-<p>
-共同社指出，日本政府的立场是根据1972年《日中联合声明》，中国在放弃对日本政府索赔权的同时，也放弃了民间对日本的索赔权。因此日本最高法院在2007年裁定不承认中国人拥有索赔权后，中国受害者团体及三菱材料展开了个别谈判。</p>
-<p>
-美联社报道称，至少还有两家日本建设公司也采取了类似行动，向小部分的受害者家属做出赔偿。2015年，三菱材量也曾就强迫劳动向美国战俘道歉。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
