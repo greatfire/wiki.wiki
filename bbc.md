@@ -21,13 +21,13 @@
 </h2>
 <p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_france_germany_flood" target="bbc-mirror">法国水灾：巴黎周五将关闭卢浮宫</a>
 </h2>
 <p>因为暴雨造成塞纳河水位不断上涨，巴黎本周五（6月3日）将关闭世界上参观人数最多的博物馆卢浮宫。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_eu_referendum_education" target="bbc-mirror">英国与欧盟：去留争议之一 —— 教育科研</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
 <p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_nepal_lake_drain" target="bbc-mirror">尼泊尔为防止珠峰冰湖决堤动用军队泄洪</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国男子库什沃斯的萨尔瓦多妻子默西去年在萨尔瓦多一家医院产下一子后被调换，现在他们终于带着自己的亲生儿子返回了在美国得克萨斯的住处。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160602_press_review" target="bbc-mirror">英媒：中国学者公开信要求加强马克思教育</a>
 </h2>
