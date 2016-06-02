@@ -69,7 +69,7 @@
 </h2>
 <p>经过20年施工和建设，瑞士正式开通了世界最长最深的铁路隧道 -- 圣哥达基线隧道。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_egypt_airplane_black_box" target="bbc-mirror">埃及失事客机：法调查人员探测到黑匣子信号</a>
 </h2>
