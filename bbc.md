@@ -27,7 +27,7 @@
 </h2>
 <p>英国男子库什沃斯的萨尔瓦多妻子默西去年在萨尔瓦多一家医院产下一子后被调换，现在他们终于带着自己的亲生儿子返回了在美国得克萨斯的住处。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160602_press_review" target="bbc-mirror">英媒：中国学者公开信要求加强马克思教育</a>
 </h2>
@@ -87,19 +87,19 @@
 </h2>
 <p>国际奥委会（IOC）宣布里约奥运的赛前兴奋剂检测预算增加一倍，以重点关注俄罗斯、肯尼亚和墨西哥等国运动员的禁药问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：西方多国促向被困城镇空投人道援助物资</a>
 </h2>
 <p>美国、法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：英法促向被困城镇空投人道援助物资</a>
 </h2>
 <p>法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
 </h2>

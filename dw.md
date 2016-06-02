@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyzL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斋月餐馆是否营业，真由老板决定？</a>
 </h2>
@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国也要引入手机预付卡实名制</a>
 </h2>
@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">争议议案惹麻烦 土耳其召回驻德大使</a>
 </h2>
