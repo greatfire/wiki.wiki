@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/china-lei-yang-police/" target="nyt-mirror">雷洋案五名涉案民警被立案侦查</a>
+</h2>
+<p>北京市检察院宣布，完成对雷洋案初步调查，已对五名涉案民警进行立案侦查。检方公开调查警察过度使用暴力在中国非常罕见。雷洋之死此前引发广泛对警察施暴的广泛批评。                Greg Baker/Agence France-Presse — Getty Images                2015年3月2日，警察在北京天安门广场对一名男子进行质询。                北京——检察官周三在北京宣布，他们正在对五名警官展开调查，这些警官与上个月一名男子在被拘留时神秘死亡有关。那名男子叫雷洋，去世时29岁，生前从事环保工作，他的女儿刚出生不久。他的死亡被中国网民广泛...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/t01chinaclimb/" target="nyt-mirror">中国的“优胜美地”：探索不为人知的攀岩新大陆</a>
 </h2>
 <p>对于传统攀岩爱好者来说，中国广袤的内陆和潜在的独特地形令人着迷。以阳朔和昆明为中心，来自全球的攀岩者们正在探索和开发这个充满挑战性的新大陆，并把它介绍给世界。                Garrett Bradley                2010年来中国黎明推广传统攀岩的迈克尔·多比，正在攀爬多段路线Back to the Primitive上的Wild Man Variation段。                                    Garrett Bradley                    晚饭墙是一处标志性岩石景观，在整个黎明傈僳族乡都能看到。...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/xi-jinping-chinas-president-unexpectedly-meets-with-north-korean-envoy/" target="nyt-mirror">习近平出人意料会见朝鲜特使</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>软银周二表示，将出售价值约80亿美元的阿里巴巴股份以减轻债务负担。出售后软银仍是阿里最大的股东之一，董事长孙正义仍将担任阿里董事。                Eugene Hoshiko/Associated Press                2014年，软银创始人、首席执行官孙正义。他将继续担任阿里巴巴董事。                旧金山——周二，日本电信公司软银(SoftBank)表示，计划出售价值约80亿美元的阿里巴巴股份，以减轻其债务负担。软银16年前入股阿里巴巴，成为相信其发展潜力的第一批投资者。这将是它首次出售自己持有的这家中国电子商务巨头的股份。软银计划分阶段...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160530/c30botton/" target="nyt-mirror">为什么我们会选错结婚对象？</a>
-</h2>
-<p>婚姻是两个不了解自己、也不了解对方的人的赌博。不切实际的浪漫想法只会让人失望。认识到没有完美的另一半，这是良好关系的开始。                Marion Fayolle                                这是我们最怕遇到的事情之一。我们会竭力避免。然而结局还是一样：我们选错了结婚对象。这在一定程度上是因为，当我们试图接近另一个人时，会有一系列令人晕头转向的问题出现。我们看上去挺正常，但那只是因为别人不太了解我们。如果生活在一个比现在更明智、更自知的社会，任何交往初期的晚餐约会上都应该问一个标准问题：“你有什么毛病？”我们也许有一种被人反驳时会发怒的潜在...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
