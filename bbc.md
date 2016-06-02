@@ -21,7 +21,7 @@
 </h2>
 <p>德国议会讨论通过了决议，宣布第一次世界大战期间奥斯曼土耳其帝国对亚美尼亚人进行了“大屠杀”。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_boe_new_notes" target="bbc-mirror">英格兰银行首次发行面值5英镑塑料钞票</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>国际奥委会（IOC）宣布里约奥运的赛前兴奋剂检测预算增加一倍，以重点关注俄罗斯、肯尼亚和墨西哥等国运动员的禁药问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：西方多国促向被困城镇空投人道援助物资</a>
 </h2>
 <p>美国、法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：英法促向被困城镇空投人道援助物资</a>
 </h2>
 <p>法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
 </h2>

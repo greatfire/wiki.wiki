@@ -44,7 +44,13 @@
 </h2>
 <p>对于传统攀岩爱好者来说，中国广袤的内陆和潜在的独特地形令人着迷。以阳朔和昆明为中心，来自全球的攀岩者们正在探索和开发这个充满挑战性的新大陆，并把它介绍给世界。                Garrett Bradley                2010年来中国黎明推广传统攀岩的迈克尔·多比，正在攀爬多段路线Back to the Primitive上的Wild Man Variation段。                                    Garrett Bradley                    晚饭墙是一处标志性岩石景观，在整个黎明傈僳族乡都能看到。...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊尔争执不休</a>
+</h2>
+<p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，声称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但是大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。        ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/xi-jinping-chinas-president-unexpectedly-meets-with-north-korean-envoy/" target="nyt-mirror">习近平出人意料会见朝鲜特使</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>50岁以上的流浪者已占美国流浪者总数的31%。他们有的露宿街头已几十年，有的新近失去了住所。强行乞讨、公共场所便溺、扰乱治安等问题，为救济机构及政府带来考验。                Monica Almeida/The New York Times                洛杉矶穷街的天际线。这个国家的很多城市都出现了无家可归人口老龄化的问题，或许此处最为严重。                                    By The New York Times                    Sources: Dennis P. Culhane, Univer...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160601/c01china/" target="nyt-mirror">朝鲜高官来华，同日导弹试射失败</a>
-</h2>
-<p>朝鲜劳动党中央政治局委员李洙墉周二来到北京，与中共高官会谈。同日，朝鲜再次进行导弹试射但遭遇失败。分析人士认为习近平不大可能接见李洙墉。                    Yonhap/European Pressphoto Agency                    朝鲜执政党中央副委员长李洙墉周二抵达北京国际机场。                    北京——朝鲜一名高级官员周二抵达北京与中国进行有关两国关系的会谈，中朝之间有官方称为紧密的关系，但最近由于朝鲜的核武器计划受到了侵蚀。据韩国联合通讯社报道，朝鲜在周二上午试图发射中程“舞水端”(Musudan)弹道导弹，但未成功...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
