@@ -45,7 +45,7 @@
 </h2>
 <p>日本北海道的一名7岁男童几天前受父母惩罚而失踪的消息轰动了整个日本，日本青年作家安田峰俊解释了日本父母对子女的教育和惩罚文化。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_el_salvador_baby_swap" target="bbc-mirror">产子遭调换夫妇等待9个月离开萨尔瓦多</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>中国政府发布白皮书称“新疆的宗教信仰自由状况是过去任何一个历史时期都无法比拟的”。流亡组织世维会呼吁美国在中美战略与经济对话期间向北京施压。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_thailand_china_uighurs_deportation" target="bbc-mirror">泰国官员：维吾尔人将被遣返至中国</a>
 </h2>
 <p>泰国官员指，将会按照原本计划遣返面临刑事检控的中国籍维吾尔人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_south_china_sea_china" target="bbc-mirror">南海争议：中国吁美方恪守中立承诺</a>
 </h2>
