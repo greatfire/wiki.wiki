@@ -88,7 +88,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyzL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斋月餐馆是否营业，真由老板决定？</a>
 </h2>
@@ -145,7 +145,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国也要引入手机预付卡实名制</a>
 </h2>
@@ -643,7 +643,7 @@ Herrmann ）和该州环境部长沙尔夫（ Ulrike Scharf）将前往受灾最
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IydJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚洪灾遇难者升至4人</a>
 </h2>
@@ -680,7 +680,7 @@ Herrmann ）和该州环境部长沙尔夫（ Ulrike Scharf）将前往受灾最
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中六月碰头  丑话说在前头</a>
 </h2>
