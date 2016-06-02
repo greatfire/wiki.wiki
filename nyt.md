@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/donald-trump-veterans-affairs-donation/" target="nyt-mirror">特朗普新闻发布会发飙，大骂记者</a>
+</h2>
+<p>由于在个人捐款问题上被记者刨根问底，特朗普大为光火，对记者展开了恶狠狠的人身攻击，并且扬言，如果当选总统，在将来的白宫记者会上他也会这样。                Damon Winter/The New York Times                周二，在特朗普大厦的新闻发布会上，特朗普拿出一份慈善团体名单，并大声念出了那些团体的名字和它们各自收到的具体捐款金额。                                    Shannon Stapleton/Reuters                    2016年5月31日，美国退伍军人在特朗普的新闻发布会外...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160602/mikhail-gorbachev-interview-vladimir-putin/" target="nyt-mirror">晚年戈尔巴乔夫：俄罗斯需要更多民主</a>
 </h2>
 <p>戈尔巴乔夫是终结冷战的功臣，但一些俄罗斯人说他是颠覆苏联的罪犯。面对诟病，年过八旬的戈尔巴乔夫仍不断发表关于民主的言论，但他谴责叶利钦明显多过抨击普京。                James Hill for The New York Times                上月，米哈伊尔·S·戈尔巴乔夫在其位于莫斯科的办公室里。“我反复强调，俄罗斯需要更多的民主，”他说。                莫斯科——近几个月来，许多知名的公众人物都坚称：俄罗斯应该正式宣布，米哈伊尔·S·戈尔巴乔夫(Mikhail S. Gorbachev)是促使苏联解体的罪犯。这些人中至少有一位与弗拉基米...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160601/c01slavery/" target="nyt-mirror">人权组织发布全球奴隶指数：中国第二</a>
 </h2>
 <p>据报告，全球约有4580万人受困于现代奴役形式。印度受害者最多，达1835万；中国有339万人列第二。现代奴役形式包括人口贩运、强迫劳动、强迫或奴役型婚姻等。                Kevin Frayer/Associated Press                2012年，新德里一家服装厂受奴役的童工获得了解救。印度约有1835万人遭到各种形式的现代奴役，人数居世界第一。                一家人权组织本周二通报，全球约有4580万人受困于现代奴役形式，比两年前的估算数据高出28%。这家机构名为自由行走基金会(Walk Free Foundation)。在名为《2...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160601/c01blow/" target="nyt-mirror">揭人性丑闻的政客自己也不干净</a>
-</h2>
-<p>许多拿克林顿的性丑闻大做文章的男人，后来被人发现也没那么干净。特朗普也不例外。他用克林顿的丑闻攻击希拉里，始终让人觉得不对劲。                Damon Winter/The New York Times                查尔斯·M·布洛                                                                            现在我们要被迫重温比尔·克林顿(Bill Clinton)几十年前的性丑闻了，因为唐纳德·特朗普(Donald Trump)这位实至名归的女性歧视者，正不顾一切要让自己躲避和洗脱这...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
