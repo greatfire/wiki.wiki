@@ -603,7 +603,7 @@ rechts
 而美国方面则通报称，上周五美军对"索马里青年军"的一名高级指挥官发动了无人机攻击。但是美方并未透露这名指挥官是否被击毙。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IydJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚洪灾已造成5人死亡</a>
 </h2>
