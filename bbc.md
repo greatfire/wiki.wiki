@@ -45,7 +45,7 @@
 </h2>
 <p>联合国世界旅游组织表示，旅游消费已经连续4年增长，增速超过国际贸易。中国是世界第一大出境旅游消费国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_tiananmen_mothers" target="bbc-mirror">天安门母亲公开信：至今41位六四难属离世</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>联合国驻马里多层面综合稳定特派团营地的维和部队遭遇袭击，造成重大伤亡，中国维和人员1人丧生，3人受伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_bible_china_textbook" target="bbc-mirror">观察：圣经进入语文教材课文引起轩然大波</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国表示欢迎菲律宾当选总统杜特尔特提出的就南中国海主权争执与北京举行双边会谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_nkorea_xi" target="bbc-mirror">朝鲜高官李洙墉见习近平“通报党代会”</a>
 </h2>
