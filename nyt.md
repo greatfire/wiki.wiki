@@ -32,13 +32,13 @@
 </h2>
 <p>北京市检察院宣布，完成对雷洋案初步调查，已对五名涉案民警进行立案侦查。检方公开调查警察过度使用暴力在中国非常罕见。雷洋之死此前引发广泛对警察施暴的广泛批评。                Greg Baker/Agence France-Presse — Getty Images                2015年3月2日，警察在北京天安门广场对一名男子进行质询。                北京——检察官周三在北京宣布，他们正在对五名警官展开调查，这些警官与上个月一名男子在被拘留时神秘死亡有关。那名男子叫雷洋，去世时29岁，生前从事环保工作，他的女儿刚出生不久。他的死亡被中国网民广泛...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/t01chinaclimb/" target="nyt-mirror">中国的“优胜美地”：探索不为人知的攀岩新大陆</a>
 </h2>
 <p>对于传统攀岩爱好者来说，中国广袤的内陆和潜在的独特地形令人着迷。以阳朔和昆明为中心，来自全球的攀岩者们正在探索和开发这个充满挑战性的新大陆，并把它介绍给世界。                Garrett Bradley                2010年来中国黎明推广传统攀岩的迈克尔·多比，正在攀爬多段路线Back to the Primitive上的Wild Man Variation段。                                    Garrett Bradley                    晚饭墙是一处标志性岩石景观，在整个黎明傈僳族乡都能看到。...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/xi-jinping-chinas-president-unexpectedly-meets-with-north-korean-envoy/" target="nyt-mirror">习近平出人意料会见朝鲜特使</a>
 </h2>
