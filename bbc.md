@@ -21,7 +21,7 @@
 </h2>
 <p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_france_germany_flood" target="bbc-mirror">法国水灾：巴黎周五将关闭卢浮宫</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英格兰银行随后还会发行面值为10英镑和20英镑的塑料钞票，将分别在2017年和2020年进入流通。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160602_fooc_sickly_choice_usa-voters" target="bbc-mirror">记者来鸿：滚雷轰鸣看美国难以下咽的选择</a>
 </h2>
