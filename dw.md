@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iyz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国也要引入手机预付卡实名制</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在德国，顾客现在购买手机预付卡已需要登记姓名和地址，但据德国政府掌握的信息，虚报姓名和地址的情况很普遍。按照德国政府制定的新反恐法草案，顾客今后购买手机预付卡时必须出示身份证、护照或者难民身份证件，而售货员和手机服务公司必须进行对照核实。德国政府希望通过这样的措施让极端分子无法再通过安装预付卡的手机"隐姓埋名"地打电话。</p>
+<p>
+<b>"信息就是力量"</b></p>
+<p>
+按照德国联邦内阁本周三提交的草案，德国宪法保护局今后可以和其他国家，尤其是欧盟和北约国家共同存储数据，以便相关部门分享有关嫌疑人士、物品或事件的数据。德国内政部长德迈齐埃表示，国际恐怖分子组成网络，安全部门也必须这样做。"信息就是力量。我们希望和恐怖组织作强有力的斗争。这就包括分享信息。"</p>
+<p>
+德迈齐埃表示，巴黎、布鲁塞尔和伊斯坦布尔恐袭暴露了新的安全漏洞，必须用新的反恐法予以弥补。由于时间紧迫，德国政府希望通过快速程序推动联邦议院通过该法案。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19300663/19255475" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19255475_404,00.jpg" alt="Deutschland Bundesinnenminister Thomas de Maiziere im Bundestag in Berlin"></a>
+
+</div> <p>
+<b>"群体监控手段"？</b></p>
+<p>
+德国左翼党对这些修改提出强烈批评。左翼党议会党团副主席科特（Jan Korte)说，新的反恐条目首先是新的严格监控的条目，扩大情报部门共同数据库，禁止匿名使用手机预付卡是"群体监控的手段"。该党还批评内政部长通过快速程序推动新反恐法是不负责任的做法。</p>
+<p>
+据悉，德国有大约3000万份预付电话卡合同。批评者认为，实名制只会让手续变得更复杂，但因为可以使用多种证件登记，犯罪分子仍然可以用预付卡打电话，而无需暴露真实身份。而新法也无助于推动欧洲安全当局的网络化，因为真正的问题在于，欧洲安全当局并没有好好使用现有的手段。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IyvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">争议议案惹麻烦 土耳其召回驻德大使</a>
 </h2>
 <p>
@@ -374,7 +405,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyjy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海：中国望美勿“选边站队”</a>
 </h2>
@@ -417,7 +448,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IydQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里发生恐怖袭击 多人丧生</a>
 </h2>
@@ -1092,66 +1123,6 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 台湾中央社报道指出，出生于香港的马英九曾三次访港。他在1997年初刚卸任法务部长时初次访问香港，1999年及2001年则两次以台北市长身份再度前往香港，在香港刮起一阵"马英九旋风"。他在最后一次访港时除了使用贵宾通道及参观部分香港政府机构外，也与时任香港特区首长董建华晤谈，一言一行都受到港台媒体的高度关注。但在八年的总统任期内，马英九不曾再访问香港。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyIU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平会晤朝鲜到访高层李洙墉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周二抵达北京访问的朝鲜中央委员会副委员行李洙墉及其率领的朝鲜代表团，在同中国中联部部长宋涛会晤后，于周三同中共中央总书记习近平举行了会谈。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E6%B4%BE%E9%AB%98%E5%B1%82%E5%90%8C%E5%8C%97%E4%BA%AC%E4%BA%92%E5%8A%A8/a-19294836" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党派高层同北京互动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜派遣劳动党高层访问北京，以期突破双边关系的困境。而同时，朝鲜据称再次进行了弹道导弹试验。美国则计划利用即将举行的美中战略经济对话，商讨如何尽快迫使平壤回到谈判桌。
-(31.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E9%87%91%E6%AD%A3%E6%81%A9%E6%9D%83%E5%8A%9B%E5%9C%B0%E4%BD%8D%E4%BC%BC%E4%B9%8E%E6%AF%AB%E6%97%A0%E5%8A%A8%E6%91%87/a-19246954" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：金正恩权力地位似乎毫无动摇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中断数十年之后，朝鲜召开了新的党代会。本次党代会发出了什么信号，金正恩的权力根基又如何？维也纳的朝鲜问题专家弗兰克如是说。 (10.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E4%B8%83%E5%A4%A7%E9%97%AD%E5%B9%95-%E9%87%91%E6%AD%A3%E6%81%A9%E6%9D%83%E5%8A%9B%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%B7%A9%E5%9B%BA/a-19246254" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党"七大""闭幕 金正恩权力进一步巩固</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜劳动党第七次党代会周一闭幕，金正恩又多了一个"劳动党委员长"的称号，显示其权力的进一步巩固。习近平发去贺电。 (10.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-新华社报道，习近平欢迎朝鲜劳动党派团来华通报七大情况。他强调中方高度重视中朝友好合作关系，愿同朝方共同努力，维护好、巩固好、发展好中朝关系。在朝鲜半岛问题上，习近平表示，希望有关各方保持冷静克制，加强沟通对话，维护地区和平稳定。</p>
-<p>
-报道没有提到周二朝鲜弹道导弹"舞水端"试射再次失败。这应该是第三次试射失败。</p>
-<p>
-李洙墉转达了金正恩委员长致习近平总书记的口信。金正恩在口信中说，朝方希望与中方共同努力，加强和发展朝中传统友好关系，维护朝鲜半岛及东北亚地区和平稳定。</p>
-<p>
-李洙墉曾担任朝鲜外相，在不久前召开的劳动党党代会上晋升为中央委员会副委员长。他是今年1月朝鲜核试爆引发中朝关系降温以来首位访华的高层。而他此次到访期间能否与习近平会晤，曾是媒体关注的焦点。</p>
-<p>
-新华社的报道篇幅很短，并没有点明中国与朝鲜的双边关系今年以来进入了冰期。但一天前中新网转载观察者网的一篇分析文章提出了"在朝鲜内外交困的当下，李洙墉访华有何意图？"的问题，显然，这一提问的口气不像是"同志加兄弟"。</p>
-<p>
-美联社在习近平会晤李洙墉后发文称，北京同平壤的关系在金正恩上台后迅速降温，而这多半是因为金正恩政府极力推进核武以及导弹试验，而不听从中国希望其开启改革、振兴经济的劝导。自2011年其父金正日去世以来，执掌朝鲜大权的金正恩还从未拜访过北京；北京也没有派团观摩朝鲜劳动党的七次代表大会。</p>
-<p>
-美联社认为，虽然中国仍然继续支持朝鲜的外交政策以及给予经济援助，但今年3月在联合国安理会表决扩大对朝鲜经济制裁时，中国罕见地投了赞同票。此后两国间的贸易出现戏剧性萎缩。</p>
-<p>
-<em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
