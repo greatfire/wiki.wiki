@@ -21,7 +21,7 @@
 </h2>
 <p>国殇日，百万摩托车华府游行纪念阵亡将士。大选年，超级大国美国的选民竟然面临如此倒胃口的选择：两害相权取其轻？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_religious_freedom_report_xinjiang" target="bbc-mirror">新疆官员：斋月期间餐厅歇业不受干涉</a>
 </h2>
