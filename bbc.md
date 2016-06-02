@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160602_press_review" target="bbc-mirror">英媒：中国学者公开信要求加强马克思教育</a>
+</h2>
+<p>这些学者致信中国教育部，敦促北京在大学的经济课中加强马克思理论教育。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_german_turkey_armenia_genocide" target="bbc-mirror">德国议会通过亚美尼亚屠杀决议</a>
 </h2>
 <p>德国议会讨论通过了决议，宣布第一次世界大战期间奥斯曼土耳其帝国对亚美尼亚人进行了“大屠杀”。</p>
@@ -69,19 +75,19 @@
 </h2>
 <p>国际奥委会（IOC）宣布里约奥运的赛前兴奋剂检测预算增加一倍，以重点关注俄罗斯、肯尼亚和墨西哥等国运动员的禁药问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：西方多国促向被困城镇空投人道援助物资</a>
 </h2>
 <p>美国、法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：英法促向被困城镇空投人道援助物资</a>
 </h2>
 <p>法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_bible_china_textbook" target="bbc-mirror">观察：圣经进入语文教材课文引起轩然大波</a>
 </h2>
 <p>教科书编写涉及话语和价值体系，因此教科书经常成为不同政治价值和观点争夺的领域。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_gotthard_tunnel" target="bbc-mirror">瑞士正式开通了世界最长最深铁路隧道</a>
-</h2>
-<p>经过20年施工和建设，瑞士正式开通了世界最长最深的铁路隧道 -- 圣哥达基线隧道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

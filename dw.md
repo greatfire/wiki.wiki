@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Iyqn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦政府峰会并非无果而终</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在柏林总理府举行的峰会结束后传出消息称，峰会为再生能源法的改革铺平了道路。联盟党和社民党已经排除了对生态能源改革的意见分歧。<br><br>
+在此之前，联邦和联邦州代表已经就今后几年继续扩大生态电力达成共识，其中包括减少风力发电的扩建和尤其加强德国北部输电网的扩建。此外，促进生物料能源的扩建也将被纳入招标计划。按照计划，最初3年生态电发电将扩大150兆瓦，之后的3年扩大200兆瓦。联盟党认为，这是合理解决对再生能源法改革的意见分歧的一个重要步骤。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19300153/19299184" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19299184_404,00.jpg" alt="Deutschland Berlin Spitzentreffen der Koalition im Kanzleramt" title="在柏林联邦总理府举行的峰会进行至深夜"></a>
+<p>在柏林联邦总理府举行的峰会进行至深夜</p>
+</div>
+<p><br><br>
+男女同工同酬争议多<br><br>
+但是，联邦大执政联盟的代表未能就男女同工同酬法达成共识。不过与会代表一致表示，将继续就备受联邦家庭部长施维斯格（Manuela Schwesig ）推崇的这一男女同工同酬法进行讨论。<br><br>
+对继承法的改革也是一个悬而未决的问题。社民党领导人加布里尔（Sigmar Gabriel）和基社盟领导人泽霍弗(Horst Seehofer)表示，愿同联邦财政部长朔依布勒（Wolfgang Schäuble ）就此进行磋商，有可能周五（6月3日）便举行会晤。<br><br>
+对继承法改革意见不一<br><br>
+2014年12月，联邦宪法法院对此前一直实施的针对公司继承人的税务优惠政策宣布告停，并限定联邦政府在2016年年底前颁布新的继承法条例。之后不久，联邦政府便做出继续保护公司继承法的决定，以保障企业主逝世之后其公司能够被继续经营下去，避免因高额税务导致公司被出售或者被关闭。<br><br></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19300153/19299208" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19299208_404,00.jpg" alt="Deutschland Berlin Spitzentreffen der Koalition im Kanzleramt - Schäuble & Gabriel" title="社民党领导人加布里尔与联邦财长朔依布勒峰会后继续交谈"></a>
+<p>社民党领导人加布里尔与联邦财长朔依布勒峰会后继续交谈</p>
+</div>
+<p>但是迄今尚未决定的是，国家应对公司继承人提供多大的税务优惠。社民党人主张对继承人制定更严格的条例，联盟党则坚持实行宽松的税务优惠，以保护就业岗位。德国企业家联合会则警告，不要给企业施加太大压力，避免让企业面对更严重的官僚。<br><br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iykx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲央行的超宽松货币政策</a>
 </h2>
 <p>
@@ -1129,46 +1162,6 @@ rechts
 经国际社会斡旋，上周，该国朝野双方代表在多米尼加共和国会晤，寻求解决危机之道，但未成功。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyB6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政坛乱 “姊妹”吵不停</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）基民盟和基社盟之间的严重不和应归咎于"默克尔（基民盟主席）和泽霍费尔（基社盟主席）之间的争执吗？对这样的说法，德国财长朔伊布勒予以驳回。在周二接受德国电视二台采访时，他说，这不是争执，而是"对默克尔的攻击"。在这位老基民盟政治家看来，联盟党内部的纷争完全应由基社盟负责，基社盟对基民盟的做法是单方面的，而基民盟不管从整体还是个人来讲，都没有对基社盟做过类似的事。</p>
-<p>
-<b>相互指责</b></p>
-<p>
-难民政策上的分歧早就让基民盟和基社盟越来越对立。在右翼政党选项党在选举中节节获胜之后，基社盟主席泽霍费尔以及多名该党政治家纷纷指责默克尔的政策让联盟党越来越向左，因此吓跑了传统选民。基社盟代表还表示，不排除基社盟在明年的大选中独立参选的可能性。</p>
-<p>
-而基民盟政治家则认为，是泽霍费尔不断攻击默克尔的做法让联盟党之前的支持者背之而去。而基社盟可能单独制定选举纲领、2017年独立参选的传言更是引起了愤怒、不安和信任危机。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19297568/19296937" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19296937_404,00.jpg" alt="Finanzminister Schäuble zeigt mit dem Finger" title="德国财长朔伊布勒"></a>
-<p>德国财长朔伊布勒</p>
-</div> <p>
-<b>寄希望于闭门会议</b></p>
-<p>
-按计划，联盟党将在6月24日至25日举行闭门会议，寻求相互靠拢的可能性。但直到现在，双方甚至无法就会议地点达成一致。双方同意会议在慕尼黑和柏林以外的地方举行，但具体在哪儿，还得由默克尔和泽霍费尔两人做出最后决定。</p>
-<p>
-在这样的背景下，默克尔和泽霍费尔本周二在能源转型峰会前举行了半小时单独会晤。会晤究竟取得什么成果未向外界透露。来自联盟党圈内人士的消息说，这并非一次危机会谈，因为半小时毕竟太短了。</p>
-<p>
-<b>事关大选</b></p>
-<p>
-据Insa民调机构受《图片报》委托所作的一项最新民调，德国执政联盟的支持率首次跌破50%的门槛。如果本周日举行选举，联盟党的支持率将为30%，比上周下降0.5%，社民党的支持率为19%，比上周下降1%。</p>
-<p>
-联盟党内部的纷争如何发展势必将对明年的选举起到举足轻重的作用。</p>
-<p>
-德国内政部长德梅齐埃（基民盟籍）表示，事态已经发展到损害整个联盟党的地步。基社盟总秘书长朔尔（Andreeas Scheuer)指责基民盟没有自己的特色，而基社盟在巴伐利亚州支持率很高。大联合政府的各方必须充分认识到这一点。</p>
-<p>
-联盟党议会党团主席考德尔（Volker Kauder) 试图搞平衡。他在议会党团会议间隙表示："如果两个人吵架，总是双方都有责任。"但他也补充说："先是民众，再是国家，其次才是自己。如果认真对待这句话，那么现在该到了结束争执的时候了。"考德尔的这番箴言估计是针对巴伐利亚州长泽霍费尔。许多基民盟政治家都指责泽霍费尔只关心基社盟能否在巴伐利亚州取得绝对多数，对其它问题却丝毫不关心。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
