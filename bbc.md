@@ -63,7 +63,7 @@
 </h2>
 <p>教科书编写涉及话语和价值体系，因此教科书经常成为不同政治价值和观点争夺的领域。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_gotthard_tunnel" target="bbc-mirror">瑞士正式开通了世界最长最深铁路隧道</a>
 </h2>
