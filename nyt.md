@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160602/north-korea-donald-trump/" target="nyt-mirror">特朗普竞选言论吓坏韩国乐坏朝鲜</a>
+</h2>
+<p>朝鲜媒体称赞特朗普关于从韩国撤军的主张，有评论文章称美国人离开的一天就是半岛统一之日。随着特朗普赢得总统提名的可能性变大，韩国人的担忧也在增强。                Damon Winter/The New York Times                特朗普在纽约的办公楼里。他表示愿与朝鲜领导人金正恩直接会谈。这让韩国官员坐立不安。                韩国首尔——至少在一个地方，唐纳德·J·特朗普(Donald J. Trump)关于美国对朝鲜半岛政策的颠覆性建议受到了认可：朝鲜。本周三，朝鲜执政的劳动党的党报发表评论，称赞了特朗普的威胁性言论——他当选总统之后，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/reprint-of-hitlers-mein-kampf-tests-german-law/" target="nyt-mirror">德国右翼出版社销售无注释版《我的奋斗》</a>
 </h2>
 <p>德国一家右翼出版商销售再版的希特勒《我的奋斗》一书，且并非合法的注释版，当地检察官已对此展开调查。注释版交待了该书的背景，以防止年轻人接受纳粹意识形态。                Johannes Simon/Getty Images                今年1月，慕尼黑当代史研究所(Institute for Contemporary History)，老版的阿道夫·希特勒所著的《我的奋斗》。                柏林——德国一家右翼书籍出版商，已经开始销售再版的阿道夫·希特勒(Adolf Hitler)的《我的奋斗》(Mein Kampf)，该书最初由纳粹党的中央出...</p>
@@ -141,12 +147,6 @@
 <p>随着中国一些商品房的土地使用权临近到期，业主们很可能需要缴纳大笔税金，才能继续拥有自己的住房。当中国人把半生积蓄变成一套公寓，他们脚下的土地却仍然属于国家。                Lam Yik Fei for The New York Times                中国温州横河北小区。                                    Lam Yik Fei for The New York Times                    温州的这类住宅可能是私人所有，但是土地却属于政府，由其以长期租赁的方式提供给开放商和房主。           ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/cc01mitsubishi/" target="nyt-mirror">日本三菱材料正式向中国二战劳工道歉赔偿</a>
-</h2>
-<p>三菱材料与劳工代表在北京签署协议，正式就其历史责任道歉，并向每名劳工赔偿10万元；还将在华建立基金会，修建纪念碑等。协议涵盖逾3700人，赔偿规模创纪录。                Kyodo News, via Associated Press                2014年4月2日，中国幸存劳工和遗属在石家庄参加纪念集会。                三菱材料公司(Mitsubishi Materials Corporation)今日宣布，与二战期间在三菱矿业的煤矿参加强制劳动的中国劳工达成和解协议。三菱矿业是三菱材料的前身。三菱材料在一份官方声明中表示，他们与三位前二战劳...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
