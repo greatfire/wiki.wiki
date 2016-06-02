@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
+</h2>
+<p>亚洲最大的安全论坛香格里拉论坛周五（6月3日）即将召开，南海、朝鲜和伊斯兰极端主义的问题预计将是讨论重点。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_uk_eu_referendum_merkel" target="bbc-mirror">欧盟公投前夕 默克尔促英国留在欧盟</a>
+</h2>
+<p>不过主张脱欧的阵营说，英国留在欧盟或许可以让德国获利，“但这并不意味对英国有利。”</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">希拉里说特朗普当选将是“历史错误”</a>
+</h2>
+<p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">美国大选：希拉里说特朗普当选将是“历史错误”</a>
 </h2>
 <p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
@@ -87,7 +105,7 @@
 </h2>
 <p>英格兰银行随后还会发行面值为10英镑和20英镑的塑料钞票，将分别在2017年和2020年进入流通。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160602_fooc_sickly_choice_usa-voters" target="bbc-mirror">记者来鸿：滚雷轰鸣看美国难以下咽的选择</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_canada_china_wang_reporter" target="bbc-mirror">中国外长王毅到访加拿大 斥责提问人权记者</a>
 </h2>
 <p>中国外交部长王毅周三公开斥责一名向他询问中国人权问题的加拿大记者，指记者不懂得中国及对中国充满偏见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_philippines_china_duterte_wang" target="bbc-mirror">菲律宾新政府尝试解冻中菲关系</a>
-</h2>
-<p>即将上任的杜特尔特表示愿意和中国就双边关系开展对话。但他也曾说自己要驾驶飞机把国旗插上南中国海争议岛屿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_rio2016_ioc_anti-doping_plan" target="bbc-mirror">里约2016：国际奥委会公布反禁药新措施</a>
-</h2>
-<p>国际奥委会（IOC）宣布里约奥运的赛前兴奋剂检测预算增加一倍，以重点关注俄罗斯、肯尼亚和墨西哥等国运动员的禁药问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：西方多国促向被困城镇空投人道援助物资</a>
-</h2>
-<p>美国、法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
