@@ -21,7 +21,7 @@
 </h2>
 <p>泰国官方在对著名景点“虎庙”进行突击检查时，发现了40具老虎幼崽尸体。野生动物保育官员将对“虎庙”提出新的司法指控。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_eu_tusk_utopia" target="bbc-mirror">图斯克：欧盟应该放弃紧密联邦“空想”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>教科书编写涉及话语和价值体系，因此教科书经常成为不同政治价值和观点争夺的领域。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_gotthard_tunnel" target="bbc-mirror">瑞士正式开通了世界最长最深铁路隧道</a>
 </h2>
