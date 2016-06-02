@@ -27,7 +27,7 @@
 </h2>
 <p>欧洲理事会主席图斯克在商界领袖峰会发表讲话指出，欧盟应该放弃欧洲联邦“空想”，并警告说英国若脱离欧盟将产生“意想不到的”后果。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_uk_arts_graffiti_" target="bbc-mirror">特稿：伦敦涂鸦艺术的变迁和故事</a>
 </h2>
