@@ -140,7 +140,7 @@
 </h2>
 <p>电脑视觉综合症可能找上任何每天花三小时或更多时间对着电脑屏幕的人。头部和屏幕之间的距离，及两者之间的方位关系是重要的风险因素。一些简单的方法有助于缓解症状。                Paul Rogers                                乔安·雷塔诺(Joanne Reitano)是皇后区长岛市拉瓜地亚社区学院(LaGuardia Community College)的历史教授，著有若干关于长岛市和纽约州历史的佳作。近来她花了大量时间——有时是一整天——坐在电脑前，修改她的第一本书《不安之城》(The Restless City)。但她告诉我，坐在屏幕前的时...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160601/t01homeless/" target="nyt-mirror">暮年的流浪：美国无家可归者正在老去</a>
 </h2>

@@ -49,7 +49,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyqn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦政府峰会并非无果而终</a>
 </h2>
@@ -392,6 +392,46 @@ rechts
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1IydJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚洪灾已造成5人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据最新消息，巴伐利亚州的洪水已经导致5人丧生。下巴伐利亚行政区警察署发言人埃默尔（ Michael Emmer）周四（6月2日）公布消息称，在辛姆巴赫镇的一栋房子内，又发现一名男子的尸体。死者的身份暂时尚未确定。<br><br>
+警察署发言人埃默尔否认了死者已被确认是已报失踪的一位75岁老年人的说法。警方称，一名75岁和一名65岁年长者以及一对年龄较大的夫妻因下落不明被在警方报案。警方担心这些人已经丧生。</p>
+<p>
+巴伐利亚东部地区多个地区洪灾严重，清理工作继续进行。许多地方水深超过1米。周三，已经有4人在洪水中丧生。周四（6月2日），警方一位发言人公布消息说，对其他下落不明者还没有具体的消息。<br><br>
+周四上午，巴伐利亚州内政部长赫尔曼（Joachim<br>
+Herrmann ）和该州环境部长沙尔夫（ Ulrike Scharf）将前往受灾最严重的洛塔-因（Rottal-Inn）地区视察灾情。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299317/19299119" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19299119_401,00.jpg" alt="Deutschland Bayern Unwetter Überflutung in Simbach" title="洪水损坏大量住宅"></a>
+<p>洪水损坏大量住宅</p>
+</div>
+<p><br><br>
+周三，浑浊的洪水袭击该州多个地区，在很短的时间内淹没众多建筑的地下室，车库和底层住宅。大量汽车被洪水冲得东倒西歪。<br><br>
+在接下来的援救工作中是否还会发现其他遇难者尸体，现在还很难说。具体的受伤者人数目前尚不清楚。<br><br>
+特别是辛姆巴赫（Simbach am Inn）、特利弗特恩（Triftern）和塔恩（Tann）受灾十分严重。居民被困在房屋内，其中包括很多儿童。进出的道路被毁。警察用直升机营救被洪水围困的居民。<br><br>
+周三晚间早些时候，有约50名儿童被困在学校，约200名儿童此前被父母接走。在辛姆巴赫，约350名学生要做好准备在学校过夜。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299317/19291446" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19291446_401,00.jpg" alt="Deutschland Unwetter" title="德国南部多个地区洪灾严重"></a>
+<p>德国南部多个地区洪灾严重</p>
+</div>
+<p><br><br>
+洛塔-因（Rottal-Inn）地区约9000户人家断电。洪水也影响到多处变电站。数千户人家夜间也将持续断电。巴伐利亚州电网运营商表示，目前对洪水的总体状况尚无清楚的了解，因此不敢贸然通电。<br><br>
+据初步估计，这场洪灾将造成数千万欧元的损失。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IydJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚洪灾遇难者升至4人</a>
 </h2>
 <p>
@@ -427,7 +467,7 @@ Herrmann ）和该州环境部长沙尔夫（ Ulrike Scharf）将前往受灾最
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中六月碰头  丑话说在前头</a>
 </h2>
@@ -1101,44 +1141,6 @@ rechts
 上周日，在马里中部地区发生的另一起袭击事件导致５名来自多哥的维和人员丧生，１人受重伤。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyB1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370搜索作业预计八月结束</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）失联超过两年的马航MH370客机迄今依旧音讯全无。持续至今的搜索工作很可能将无果而终。澳大利亚联合机构调查中心（JACC）在6月1日发布的每周更新中表示："冬季气候条件造成搜寻海域海况恶劣及强风不断，影响搜索作业。"</p>
-<p>
-JACC指出，该中心一度测量到海浪高度高达18.2米。过去两周"辉固发现号"</p>
-<p>
-（Fugro Discovery）因天气恶劣无法展开搜索作业，在搜索海区北部待命，而另一艘船只"东海救101"则因目前的洋流状况无法实施深拖搜索作业。</p>
-<p>
-JACC表示，目前预估要等到七、八月左右才能完成对12万平方公里海区的搜索作业，但冬季月份的天气状况将对搜索行动造成影响。</p>
-<p>
-该中心此前表示，预计年中可以完成搜索。迄今为止，搜索过的海区面积已经超过10.5万平方公里，这是飞航史上最大规模的搜索作业。马来西亚、澳大利亚和中国政府已为此支出近1.5亿美元。上述三国同意不再扩大此前订立的12万平方公里搜索范围。</p>
-<p>
-2014年3月8日，搭载239名乘客和机组人员的马航MH370客机在由吉隆坡飞往北京的途中失联，机上多数乘客为中国公民。这架客机的失踪成为飞航史上最大的谜团之一。</p>
-<p>
-调查人员相信，在飞机偏离航线飞向数千公里外的印度洋前，飞机的应答系统被人故意关闭。截至目前为止，在南非、莫桑比克、毛里求斯和法属留尼汪岛共发现5片与MH370相关的残片。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297563/18692918" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18692918_401,00.jpg" alt=" La Reunion Fund wrackteil Flug MH370" title="在印度洋法属留尼汪岛发现的一块襟副翼碎片"></a>
-<p>在印度洋法属留尼汪岛发现的一块襟副翼碎片</p>
-</div> <p>
-2015年7月，这架失联波音777客机的一块襟副翼碎片在印度洋法属留尼汪岛被发现。马来西亚和法国当局随后证实碎片来自马航MH370。</p>
-<p>
-同年12月，机尾的水平尾翼在莫桑比克被发现。今年2月，在莫桑比克发现另一片印有"不准踩踏"（No Step）字样的稳定板。</p>
-<p>
-3月，又有两块碎片在南非莫塞尔湾（Mossel Bay)和毛里求斯的罗格里德斯岛（Rodrigues Island)被发现。马来西亚交通运输部本月表示，几乎肯定这两块残片属于MH370客机。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
