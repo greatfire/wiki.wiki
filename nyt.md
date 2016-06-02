@@ -146,7 +146,7 @@
 </h2>
 <p>50岁以上的流浪者已占美国流浪者总数的31%。他们有的露宿街头已几十年，有的新近失去了住所。强行乞讨、公共场所便溺、扰乱治安等问题，为救济机构及政府带来考验。                Monica Almeida/The New York Times                洛杉矶穷街的天际线。这个国家的很多城市都出现了无家可归人口老龄化的问题，或许此处最为严重。                                    By The New York Times                    Sources: Dennis P. Culhane, Univer...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
