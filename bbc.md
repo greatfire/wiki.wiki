@@ -51,7 +51,7 @@
 </h2>
 <p>即将上任的杜特尔特表示愿意和中国就双边关系开展对话。但他也曾说自己要驾驶飞机把国旗插上南中国海争议岛屿。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_rio2016_ioc_anti-doping_plan" target="bbc-mirror">里约2016：国际奥委会公布反禁药新措施</a>
 </h2>

@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160602/is-this-the-wests-weimar-moment/" target="nyt-mirror">我们离法西斯主义还有多远</a>
+</h2>
+<p>特朗普也许不是希特勒，但欧美国家再次面临经济萧条和贫富分化引发的矛盾，反体制、反精英怒潮不禁让人想起30年代魏玛共和国那段历史。                    Vera Tammen                    约亨·比特纳                    德国汉堡——我们德国人永远也无法摆脱近代历史的创伤。而在今天，当我们放眼欧洲大陆和大西洋对岸，这一点变得比任何时候都更加清楚了。上世纪30年代在这里发生的事，和今天有着太多不同。唐纳德·J·特朗普(Donald J. Trump)和奥地利的诺伯特·霍费尔(Norbert Hofer)，无疑也不是阿道夫·希特勒(Ado...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160602/treasury-imposes-sanctions-on-north-korea/" target="nyt-mirror">美国对朝鲜实施金融制裁，中国银行或受影响</a>
 </h2>
 <p>美国财政部周三认定朝鲜为主要洗钱国，将采取措施在国际金融领域进一步孤立朝鲜。近期亚洲国家银行遭黑客攻击，疑是朝鲜所为。新制裁可能影响与朝鲜有业务的中国银行。                Kyodo, via Reuters                朝鲜平壤的民众庆祝今年1月的一次炸弹试验。                                    Korean Central News Agency, via Agence France-Presse — Getty Images                    朝鲜在今年4月进行的一次导弹试验。           ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160601/c01china/" target="nyt-mirror">朝鲜高官来华，同日导弹试射失败</a>
 </h2>
 <p>朝鲜劳动党中央政治局委员李洙墉周二来到北京，与中共高官会谈。同日，朝鲜再次进行导弹试射但遭遇失败。分析人士认为习近平不大可能接见李洙墉。                    Yonhap/European Pressphoto Agency                    朝鲜执政党中央副委员长李洙墉周二抵达北京国际机场。                    北京——朝鲜一名高级官员周二抵达北京与中国进行有关两国关系的会谈，中朝之间有官方称为紧密的关系，但最近由于朝鲜的核武器计划受到了侵蚀。据韩国联合通讯社报道，朝鲜在周二上午试图发射中程“舞水端”(Musudan)弹道导弹，但未成功...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/cc01-housing/" target="nyt-mirror">多少钱才能留住我的房产？</a>
-</h2>
-<p>中国多数商品住宅的土地使用年限为70年，有些只有20年。到期房产如何续期？业主应否缴费，应缴多少？本文中几位专家从法律、经济和社会正义的角度给出不同看法。                CFP                                4月，温州一批土地使用证为20年期限的居民住宅土地到期。其中一位业主在出售房产时，温州政府要求其缴纳约三分之一房产出售所得，换取土地证的续期，才能实现房产过户。这一事件经当地媒体报道后，需要缴纳高额费用为土地证续期这一可能性让该事件迅速在民众中发酵，一时间成为中国互联网上被讨论最多的话题之一，包括《人民日报》，新华社在内的党内官方媒体也撰写评...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
