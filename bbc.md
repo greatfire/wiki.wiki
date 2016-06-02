@@ -45,7 +45,7 @@
 </h2>
 <p>中国外交部长王毅周三公开斥责一名向他询问中国人权问题的加拿大记者，指记者不懂得中国及对中国充满偏见。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_philippines_china_duterte_wang" target="bbc-mirror">菲律宾新政府尝试解冻中菲关系</a>
 </h2>
