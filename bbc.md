@@ -27,7 +27,7 @@
 </h2>
 <p>即将上任的杜特尔特表示愿意和中国就双边关系开展对话。但他也曾说自己要驾驶飞机把国旗插上南中国海争议岛屿。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_rio2016_ioc_anti-doping_plan" target="bbc-mirror">里约2016：国际奥委会公布反禁药新措施</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>联合国世界旅游组织表示，旅游消费已经连续4年增长，增速超过国际贸易。中国是世界第一大出境旅游消费国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_tiananmen_mothers" target="bbc-mirror">天安门母亲公开信：至今41位六四难属离世</a>
 </h2>
