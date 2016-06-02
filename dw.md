@@ -40,7 +40,7 @@
 而美国方面则通报称，上周五美军对"索马里青年军"的一名高级指挥官发动了无人机攻击。但是美方并未透露这名指挥官是否被击毙。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IydJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚洪灾遇难者升至4人</a>
 </h2>
