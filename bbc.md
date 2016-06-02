@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_boe_new_notes" target="bbc-mirror">英格兰银行首次发行面值5英镑塑料钞票</a>
+</h2>
+<p>英格兰银行随后还会发行面值为10英镑和20英镑的塑料钞票，将分别在2017年和2020年进入流通。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160602_fooc_sickly_choice_usa-voters" target="bbc-mirror">记者来鸿：滚雷轰鸣看美国难以下咽的选择</a>
 </h2>
 <p>国殇日，百万摩托车华府游行纪念阵亡将士。大选年，超级大国美国的选民竟然面临如此倒胃口的选择：两害相权取其轻？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_egypt_airplane_black_box" target="bbc-mirror">埃及失事客机：法调查人员探测到黑匣子信号</a>
 </h2>
 <p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_history_64_46" target="bbc-mirror">台湾讲古：中国忘“六四”、台湾忘“四六”</a>
-</h2>
-<p>1989年的“六四事件”在中国不是不知道，就是被淡忘；1949年在台湾发生的“四六事件”在台湾差点也是如此。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
