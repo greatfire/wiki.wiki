@@ -27,7 +27,7 @@
 </h2>
 <p>即将上任的杜特尔特表示愿意和中国就双边关系开展对话。但他也曾说自己要驾驶飞机把国旗插上南中国海争议岛屿。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：英法促向被困城镇空投人道援助物资</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>联合国驻马里多层面综合稳定特派团营地的维和部队遭遇袭击，造成重大伤亡，中国维和人员1人丧生，3人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_bible_china_textbook" target="bbc-mirror">观察：圣经进入语文教材课文引起轩然大波</a>
 </h2>
