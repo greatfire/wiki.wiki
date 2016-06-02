@@ -57,7 +57,7 @@
 </h2>
 <p>泰国官方在对著名景点“虎庙”进行突击检查时，发现了40具老虎幼崽尸体。野生动物保育官员将对“虎庙”提出新的司法指控。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_eu_tusk_utopia" target="bbc-mirror">图斯克：欧盟应该放弃紧密联邦“空想”</a>
 </h2>
