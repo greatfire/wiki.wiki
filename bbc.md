@@ -21,7 +21,7 @@
 </h2>
 <p>美国《纽约时报》报道说，美国商务部发出行政传唤，要求中国通讯设备巨头华为公司提供过去5年向5个国家出口的信息。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">观察：王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国外交部副部长郑泽光表示，在中国南海主权问题上，美国不应该以其盟友的想法为基础制定政策，而应恪守“不选边站”的承诺。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_canada_china_wang_reporter" target="bbc-mirror">中国外长王毅到访加拿大 斥责提问人权记者</a>
 </h2>
