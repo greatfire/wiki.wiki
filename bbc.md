@@ -39,7 +39,7 @@
 </h2>
 <p>美国加州警方说，加州大学洛杉矶分校发生枪击两名男子死亡，包括枪手，校园关闭。 警方相信枪手是杀死另一人后再自杀。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_tourism_unwto" target="bbc-mirror">出境旅游消费猛增 中国全球排名第一</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>目前尚不清楚的是，英国首相卡梅伦是否会在特朗普访英期间与他见面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_china_philippines" target="bbc-mirror">中国欢迎菲律宾当选总统举行双边会谈提议</a>
 </h2>
