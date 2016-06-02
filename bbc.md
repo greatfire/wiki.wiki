@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部长王毅周三公开斥责一名向他询问中国人权问题的加拿大记者，指记者不懂得中国及对中国充满偏见。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_philippines_china_duterte_wang" target="bbc-mirror">菲律宾新政府尝试解冻中菲关系</a>
 </h2>
@@ -32,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_rio2016_ioc_anti-doping_plan" target="bbc-mirror">里约2016：国际奥委会公布反禁药新措施</a>
 </h2>
 <p>国际奥委会（IOC）宣布里约奥运的赛前兴奋剂检测预算增加一倍，以重点关注俄罗斯、肯尼亚和墨西哥等国运动员的禁药问题。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：西方多国促向被困城镇空投人道援助物资</a>
+</h2>
+<p>美国、法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>欧洲理事会主席图斯克在商界领袖峰会发表讲话指出，欧盟应该放弃欧洲联邦“空想”，并警告说英国若脱离欧盟将产生“意想不到的”后果。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_uk_arts_graffiti_" target="bbc-mirror">特稿：伦敦涂鸦艺术的变迁和故事</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_trump_uk_visit_scotland" target="bbc-mirror">特朗普将在英国欧盟公投后即访英</a>
 </h2>
 <p>目前尚不清楚的是，英国首相卡梅伦是否会在特朗普访英期间与他见面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_china_philippines" target="bbc-mirror">中国欢迎菲律宾当选总统举行双边会谈提议</a>
-</h2>
-<p>中国表示欢迎菲律宾当选总统杜特尔特提出的就南中国海主权争执与北京举行双边会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

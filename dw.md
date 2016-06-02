@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IydQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里发生恐怖袭击 多人丧生</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)根据目前多个媒体报道的最新数字，袭击造成了约20人身亡。警方称，还有大约60人在袭击中受伤。有消息称，死者中包括2名索马里国会议员以及2名恐怖袭击者。</p>
+<p>
+周三深夜，袭击者首先在"大使酒店"门前引爆了一辆装满炸药的汽车。该酒店内通常都下榻着政府高官、商界人士等。爆炸发生后，又有多名武装人员冲入酒店内，并和保安发生交火。随后，武装分子劫持了多名人质。目前，索马里军警已经介入，但暂不清楚是否已经制服恐怖分子。当地一名警官默哈迈德(Major Nur Mohamed)对路透社表示，酒店内的交火已经结束，"但是我们怀疑屋顶区域依然不安全，军警正在酒店内从1楼到4楼逐层搜索。"</p>
+<p>
+当地警方还封锁了酒店周边的主要道路。目击者则对路透社表示，酒店已经严重受损，现场依然有零星枪声传出。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19299324/19299095" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19299095_401,00.jpg" alt="Somalia Mogadishu Bombenanschlag Hotel Ambassador " title="袭击者先是引爆了一枚汽车炸弹"></a>
+<p>袭击者先是引爆了一枚汽车炸弹</p>
+</div> <p>
+多年来，与基地组织过从甚密的"索马里青年军"一直试图推翻索马里政府。2011年，在非盟军队的协助下，极端武装分子被赶出了摩加迪沙。不过，自此之后，索马里首都就一再成为了恐怖袭击的目标。就在今年2月的另一起针对酒店的袭击中，9人身亡。而在4月的一起汽车炸弹爆炸中，也有5人丧生。</p>
+<p>
+而美国方面则通报称，上周五美军对"索马里青年军"的一名高级指挥官发动了无人机攻击。但是美方并未透露这名指挥官是否被击毙。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IydJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚洪灾遇难者升至4人</a>
 </h2>
 <p>
@@ -52,7 +77,7 @@ Herrmann ）和该州环境部长沙尔夫（ Ulrike Scharf）将前往受灾最
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中六月碰头  丑话说在前头</a>
 </h2>
@@ -1068,60 +1093,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iy3K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">容克：不要期待我访俄时取消对其的制裁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）今年7月，欧盟对俄罗斯因其兼并克里米亚而采取的经济制裁行动即将到期，在此之前，欧盟必须对是否延长这一制裁措施作出决定。6月16日，欧委会主席容克将出席一年一度的圣彼得堡经济论坛，并届时会晤俄罗斯总统普京。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%80%83%E8%99%91%E6%94%BE%E6%9D%BE%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E5%88%B6%E8%A3%81/a-19287030" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府考虑放松对俄罗斯制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国政府考虑谨慎地放松对俄罗斯的制裁。德外长施泰因迈尔对《明镜》周刊表示，制裁本身并非目的。他说，如果明斯克协定的落实取得进步，也可以讨论放松制裁。 (27.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%B8%8E%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%98%BE%E7%A4%BA%E4%B8%80%E8%87%B4%E7%AB%8B%E5%9C%BA/a-19212170" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔与奥巴马显示一致立场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马访问德国期间与德国总理默克尔一起显示两人的团结一致。两国领导人在战胜国际危机和加强贸易往来方面相互合作。
-(25.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/g7%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%90%91%E4%BF%84%E7%BD%97%E6%96%AF%E6%96%BD%E5%8E%8B/a-19177637" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G7外长会议向俄罗斯施压</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>向俄罗斯施加压力不一定会为俄罗斯与西方国家的关系改善带来契机：不过在涉及乌克兰问题时，七国集团外长仍不肯松懈。 (11.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-欧盟对俄罗斯的经济制裁包括金融、国防以及能源领域。周二容克在巴黎访问回答记者提问时表示，不要期待在制裁莫斯科事宜上出现突破。他说，"我对圣彼得堡的访问，主要聚焦经济，而不是政治，它不是欧盟宣布改变俄罗斯政策的场所。我也不会改变欧盟对普京的基本评估立场。"</p>
-<p>
-法新社对此评论指出，容克此番言论同上周在日本举行的7国峰会的立场完全一致，即是否取消对俄罗斯的制裁，取决于旨在实现乌克兰东部和平的明斯克协定的落实情况。</p>
-<p>
-不过上周五德国外长施泰因迈尔在访问爱沙尼亚时表示，可以设想逐步取消对俄的制裁，前提是，明斯克和平协定的贯彻取得了进步。他说，制裁不是目的，目的是结束乌克兰东部的冲突。施泰因迈尔呼吁同俄罗斯保持对话。同一时间，俄罗斯方面威胁称，作为对不取消制裁令的报复，莫斯科将对欧盟农产品进口的禁令延长到明年年底。</p>
-<p>
-今年6月欧盟召集峰会将对是否延长对俄罗斯的制裁进行表决。不论赞同还是反对延长，都需要28个成员国的全体通过。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
