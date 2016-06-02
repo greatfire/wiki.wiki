@@ -75,7 +75,7 @@
 </h2>
 <p>这些学者致信中国教育部，敦促北京在大学的经济课中加强马克思理论教育。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_german_turkey_armenia_genocide" target="bbc-mirror">德国议会通过亚美尼亚屠杀决议</a>
 </h2>
