@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_nepal_lake_drain" target="bbc-mirror">尼泊尔为防止珠峰冰湖决堤动用军队泄洪</a>
+</h2>
+<p>尼泊尔当局调动了军队，为爱姆扎湖泻洪，爱姆扎湖海拔5000多米，是珠峰地区的冰湖之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_japan_missing_boy_view" target="bbc-mirror">北海道男童失踪：日本作家介绍惩罚文化</a>
 </h2>
 <p>日本北海道的一名7岁男童几天前受父母惩罚而失踪的消息轰动了整个日本，日本青年作家安田峰俊解释了日本父母对子女的教育和惩罚文化。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国外交部副部长郑泽光表示，在中国南海主权问题上，美国不应该以其盟友的想法为基础制定政策，而应恪守“不选边站”的承诺。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_canada_china_wang_reporter" target="bbc-mirror">中国外长王毅到访加拿大 斥责提问人权记者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_tourism_unwto" target="bbc-mirror">出境旅游消费猛增 中国全球排名第一</a>
 </h2>
 <p>联合国世界旅游组织表示，旅游消费已经连续4年增长，增速超过国际贸易。中国是世界第一大出境旅游消费国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_tiananmen_mothers" target="bbc-mirror">天安门母亲公开信：至今41位六四难属离世</a>
-</h2>
-<p>随着六四事件27周年，一直为事件中丧生的子女争取公道的“天安门母亲”，发表联署，谴责政府未能解释她们子女死亡的原因，誓言会继续追求真相。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
