@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_el_salvador_baby_swap" target="bbc-mirror">产子遭调换夫妇等待9个月离开萨尔瓦多</a>
+</h2>
+<p>英国男子库什沃斯的萨尔瓦多妻子默西去年在萨尔瓦多一家医院产下一子后被调换，现在他们终于带着自己的亲生儿子返回了在美国得克萨斯的住处。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160602_press_review" target="bbc-mirror">英媒：中国学者公开信要求加强马克思教育</a>
 </h2>
 <p>这些学者致信中国教育部，敦促北京在大学的经济课中加强马克思理论教育。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>即将上任的杜特尔特表示愿意和中国就双边关系开展对话。但他也曾说自己要驾驶飞机把国旗插上南中国海争议岛屿。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_rio2016_ioc_anti-doping_plan" target="bbc-mirror">里约2016：国际奥委会公布反禁药新措施</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mali_unpeacekeeping_chinese" target="bbc-mirror">中国驻马里维和人员遭遇袭击1死4伤</a>
 </h2>
 <p>联合国驻马里多层面综合稳定特派团营地的维和部队遭遇袭击，造成重大伤亡，中国维和人员1人丧生，3人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_bible_china_textbook" target="bbc-mirror">观察：圣经进入语文教材课文引起轩然大波</a>
-</h2>
-<p>教科书编写涉及话语和价值体系，因此教科书经常成为不同政治价值和观点争夺的领域。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
