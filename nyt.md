@@ -52,6 +52,18 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160527/c27db-swift/" target="nyt-mirror">亚洲多家银行遭网络攻击，疑是朝鲜所为</a>
+</h2>
+<p>数字安全研究人员称，近半年内的菲律宾、越南和孟加拉国银行盗窃案中，恶意代码似乎都与朝鲜有关。被攻击目标据信是全球最安全的支付电文系统Swift。安全研究人员认为，近期涌现的多起亚洲银行网络泄露事件与朝鲜有关。他们表示，这似乎是已知的首桩此类案件，即一国利用网络攻击来获取金融利益。数字安全企业赛门铁克(Symantec)的研究人员称，在近期针对银行的三次攻击中，窃贼使用的一段不同寻常的代码仅见于过去的两桩案件：一是2014年12月索尼电影娱乐公司(Sony Pictures)遭受的黑客攻击；二是2013年韩国的多家银行和媒体公司遭受的攻击。美国和韩国的政府官员将这两次攻击归咎于朝鲜，不过他们并未...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/t02helenkeller/" target="nyt-mirror">黑暗中舞蹈的海伦·凯勒</a>
+</h2>
+<p>48年前的6月1日，海伦·凯勒逝世。出生后失明失聪的她仍度过了精彩的一生：上大学、巡回演讲、写作出书。半个世纪过去，她的精神一直鼓舞着大众，仿佛从未离开过。                Associated Press                1892年，海伦·凯勒（左），和她的老师安·沙利文·梅西。                出生18个月后，海伦·凯勒(Helen Keller)失去了视力和听力。还没学会说话的凯勒，陷入了她所说的“新生儿般的无意识状态”，就像一个与外隔绝、看不到出路的牢笼。 但直到1968年6月1日以87岁的高龄去世之前，凯勒一直在坚持。刊登在头版的讣告称，“她...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160602/north-korea-donald-trump/" target="nyt-mirror">特朗普竞选言论吓坏韩国乐坏朝鲜</a>
 </h2>
 <p>朝鲜媒体称赞特朗普关于从韩国撤军的主张，有评论文章称美国人离开的一天就是半岛统一之日。随着特朗普赢得总统提名的可能性变大，韩国人的担忧也在增强。                Damon Winter/The New York Times                特朗普在纽约的办公楼里。他表示愿与朝鲜领导人金正恩直接会谈。这让韩国官员坐立不安。                韩国首尔——至少在一个地方，唐纳德·J·特朗普(Donald J. Trump)关于美国对朝鲜半岛政策的颠覆性建议受到了认可：朝鲜。本周三，朝鲜执政的劳动党的党报发表评论，称赞了特朗普的威胁性言论——他当选总统之后，...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160601/c01nato/" target="nyt-mirror">北约外患俄罗斯，内忧心不齐</a>
 </h2>
 <p>俄罗斯部署核武；西方面临着冷战以来最严峻的时刻。但北约成员国在集体防卫问题上却各怀心思。大国拒绝承担更大的军备责任，小国担心自身安全难保。                Matej Divizna/Getty Images                4月，德国士兵在德国格拉芬韦赫尔观看美、英、意三国空降兵进行军事演习。                                    Zurab Kurtsikidze/European Pressphoto Agency                    今年5月，美国、英国与格鲁吉亚在第比利斯郊外的瓦济阿尼军事基地进行北约联合军...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/c01chinahome/" target="nyt-mirror">产权到期的尴尬：中国房主仍是国家土地上的租客</a>
-</h2>
-<p>随着中国一些商品房的土地使用权临近到期，业主们很可能需要缴纳大笔税金，才能继续拥有自己的住房。当中国人把半生积蓄变成一套公寓，他们脚下的土地却仍然属于国家。                Lam Yik Fei for The New York Times                中国温州横河北小区。                                    Lam Yik Fei for The New York Times                    温州的这类住宅可能是私人所有，但是土地却属于政府，由其以长期租赁的方式提供给开放商和房主。           ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160601/c01chinahome/" target="nyt-mirror">租约到期的尴尬：中国房主仍是国家土地上的租客</a>
-</h2>
-<p>随着中国一些商品房的土地使用权临近到期，业主们很可能需要缴纳大笔税金，才能继续拥有自己的住房。当中国人把半生积蓄变成一套公寓，他们脚下的土地却仍然属于国家。                Lam Yik Fei for The New York Times                中国温州横河北小区。                                    Lam Yik Fei for The New York Times                    温州的这类住宅可能是私人所有，但是土地却属于政府，由其以长期租赁的方式提供给开放商和房主。           ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
