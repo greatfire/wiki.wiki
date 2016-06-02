@@ -616,7 +616,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyjy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海：中国望美勿“选边站队”</a>
 </h2>
@@ -659,7 +659,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IydQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里发生恐怖袭击 多人丧生</a>
 </h2>
