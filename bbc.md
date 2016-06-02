@@ -27,7 +27,7 @@
 </h2>
 <p>因为暴雨造成塞纳河水位不断上涨，巴黎本周五（6月3日）将关闭世界上参观人数最多的博物馆卢浮宫。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_eu_referendum_education" target="bbc-mirror">英国与欧盟：去留争议之一 —— 教育科研</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>日本北海道的一名7岁男童几天前受父母惩罚而失踪的消息轰动了整个日本，日本青年作家安田峰俊解释了日本父母对子女的教育和惩罚文化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_el_salvador_baby_swap" target="bbc-mirror">产子遭调换夫妇等待9个月离开萨尔瓦多</a>
 </h2>
