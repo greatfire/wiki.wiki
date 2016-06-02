@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyzL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斋月餐馆是否营业，真由老板决定？</a>
 </h2>
@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国也要引入手机预付卡实名制</a>
 </h2>
@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">争议议案惹麻烦 土耳其召回驻德大使</a>
 </h2>
@@ -294,7 +294,7 @@ rechts
 LINK: http://www.dw.de/dw/article/0,,19295738,00.html</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IylP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">充满争议的议案</a>
 </h2>
@@ -383,7 +383,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IylG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟狠批波兰危害法治国家 华沙不服反抗</a>
 </h2>
