@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Izcp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遇害留德女大学生追悼会在德绍举行</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8D%E5%91%BD%E6%A1%88%E7%BB%A7%E7%BB%AD%E5%8F%91%E9%85%B5%E5%AB%8C%E7%8A%AF%E8%A2%AB%E6%8C%87%E5%AE%98%E4%BA%8C%E4%BB%A3/a-19291832" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德绍命案继续发酵：嫌犯被指“官二代”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>25岁的中国女生李洋洁在外出跑步时惨遭杀害，命案嫌犯是一名20岁的德国男子及其女友。嫌犯的供词以及嫌犯父母在当地警局任职的事实，让案件看起来疑点重重。 (29.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%9C%E9%83%A8%E5%8D%8E%E4%BA%BA%E7%BE%A4%E4%BD%93%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E5%BE%B7%E7%BB%8D%E8%B0%8B%E6%9D%80%E6%A1%88/a-19289838" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国东部华人群体如何看待德绍谋杀案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名中国女学生遭到谋杀的案件震撼了德国东部城市德绍。与此同时，关于东部地区种族排外情绪的报道不断登上媒体头条。德国之声记者走访了一些生活在东部的华人。 (27.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8D%E5%91%BD%E6%A1%88%E6%9D%8E%E6%B4%8B%E6%B4%81%E5%AE%B6%E5%B1%9E%E4%B8%8A%E4%B9%A6%E6%8A%97%E8%AE%AE%E6%A3%80%E5%AF%9F%E5%AE%98/a-19284504" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德绍命案：李洋洁家属上书抗议检察官</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国女学生李洋洁遭到残忍杀害一案引发事发当地民众及德国华人圈的极大关注。随着案件调查工作的进行，有不少人对调查人员的做法提出质疑，而对于检察官在新闻发布会上的一些说法，死者家属表示极其不满。 (26.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）遇害留德女大学生李洋洁的追悼会在萨克森-安哈尔特州举行。安哈尔特应用技术大学一名发言人表示，周四（6月2日）出席追悼会的是李洋洁的家人以及要好的同学和学校工作人员。"对我们来说，今天不是容易的一天。"李洋洁生前在该校就读建筑系。周三，她的遗体火化。本周末，李洋洁的父母将携骨灰盒返回中国。遇害三周后举行的这场追悼会谢绝公众参加。</p>
+<p>
+与此同时，警方和检察院继续调查案情。瑙姆堡（Naumburg）检察院发言人特维斯（Klaus Tewes）向《中德意志报》表示，目前的重点是问询证人、分析痕迹、取证、对周遭环境的调查以及专家评估。</p>
+<p>
+一名20岁的男子及其同龄女友涉嫌谋杀了25岁的李洋洁。这名男子的父母均为警察。5月11日，李洋洁外出跑步未归。两天后发现了她的尸体，已受到严重破坏。目前，上述两名嫌犯被拘留审查。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IyzS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">检方："IS"拟在杜塞恐袭  已定地点和流程</a>
 </h2>
 <p>
@@ -486,7 +535,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyjy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海：中国望美勿“选边站队”</a>
 </h2>
@@ -529,7 +578,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IydQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里发生恐怖袭击 多人丧生</a>
 </h2>
@@ -820,60 +869,6 @@ Herrmann ）和该州环境部长沙尔夫（ Ulrike Scharf）将前往受灾最
 朝鲜多年来呼吁美国从韩国撤军，使朝鲜半岛得以安宁。此外，朝鲜也要求华盛顿签署和平协定，取代1953年结束韩战的停战协定。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyML?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国处于“关键时刻”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）时间紧迫。2016年8月7日，泰国将就新宪法举行全民公投。以占奥差（Prayuth Chan-ocha）将军为首的泰国军人政府起草的宪法草案受到众多人的谴责，其中也包括在人权组织"人权观察"工作的苏奈·帕苏克（Sunai Phasuk）。他在德国联邦议院表示，"泰国正处在一个紧张时刻。如果不阻止事态的发展，将为时过晚。"</p>
-<p>
-新宪法本应为泰国文人政府重新上台奠定基础。但是人权问题专家担心，新宪法有可能长期妨碍泰国的民主进程。尚未公布全文的新宪法草案已经规定，军方是国家至高无上的权力机构，然而并没有阐明应对人民履行的任何义务。此外，新宪法还可以对议会和政党施加影响。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298265/18981680" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18981680_404,00.jpg" alt="Thailand Prozess Ex-Präsidentin Yingluck Shinawatra" title="被推翻的前泰国女总理英拉"></a>
-<p>被推翻的前泰国女总理英拉</p>
-</div> <p>
-<b>有问题的初选</b></p>
-<p>
-2014年5月泰国军方推翻前女总理英拉（ Yingluck Shinawatra）之后夺取了政权。2015年9月，军人政权就试图修改宪法，但是遭到恰恰是军人政权扶持的国家改革委员会的反对，使得原定2016年初举行的全民公投不得不被推迟。</p>
-<p>
-前泰国人权委员会成员迪塔皮差（Jaran Ditapichai）在听证会上表示，目前超过30万的教师和20万的士兵正在泰国各地进行宣传，动员全体选民参加对新宪法的全民公投。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298265/18389499" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18389499_404,00.jpg" alt="Thailand Prayuth Chan-ocha" title="前泰国军方领导人占奥差发动政变夺取政权"></a>
-<p>前泰国军方领导人占奥差发动政变夺取政权</p>
-</div>
-<p>迪塔皮差说，整个进程令人质疑，因军方政变以来实行新闻封锁，媒体无法对公投展开批评性讨论。迪塔皮差坚信："公投将不会是自由和公正的。""人权观察"组织的成员苏 奈批评说，军方通过一种初选的形式令其统治合法化，尽管这一初选本身就存在问题。纠正已经通过的宪法是一个极大的挑战。</p>
-<p>
-泰国使馆的代表提雅皮里亚基（Supapan Tiapiriyakij）在听证会上指责前总理英拉（ Yingluck）政府应承担责任。她认为，英拉政府没有能力颁布民主法律。她说，"现政府想纠正以往的错误。"但是对于泰国何时将举行民主选举的问题，提雅皮里亚基无法回答。</p>
-<p>
-社会裂痕</p>
-<p>
-德国联邦议员帕策尔特（Martin Patzelt ）提出了就泰国人权局势举行听证会的倡议。他说，德国希望同泰国人和泰国政府保持对话。但是在泰国这样一个裂痕如此之深的国家，要想促进和推动民主进程很困难。德国联邦议院东盟议员小组负责人加姆伯克（Thomas Gambke）报告了他在泰国与冲突各方代表会晤的情况，称各方都缺乏对反对派的尊重。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298265/19297378" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19297378_404,00.jpg" alt="Deutschland Anhörung zur Menschenrechtslage in Thailand" title="德国联邦议院就泰国人权状况举行听证会"></a>
-<p>德国联邦议院就泰国人权状况举行听证会</p>
-</div> <p>
-来自泰国的人权活动家强调了泰国与德国之间的友好关系。他们表示，德国和欧盟诚恳和认真地关注泰国的紧急状况很重要。</p>
-<p>
-加姆伯克表示相信，"可以阻止军方政府获得至高无上的权力。" 他对计划中的泰国宪法极其关注。他认为必须对国家权力进行分配，同时建立独立的司法。同时他也承认，东盟议员小组缺乏直接采取行动的可能性。他说，"我将利用所有谈话渠道，例如同泰国大使、政府或者其他组织的代表进行会晤，讨论泰国的分权问题。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 </p>
 <p>
