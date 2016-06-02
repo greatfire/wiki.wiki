@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_huawei" target="bbc-mirror">美国要求华为提供出口朝鲜伊朗等国信息</a>
+</h2>
+<p>美国《纽约时报》报道说，美国商务部发出行政传唤，要求中国通讯设备巨头华为公司提供过去5年向5个国家出口的信息。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">观察：王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
+</h2>
+<p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
 <p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_eu_tusk_utopia" target="bbc-mirror">图斯克：欧盟应该放弃紧密联邦“空想”</a>
 </h2>
 <p>欧洲理事会主席图斯克在商界领袖峰会发表讲话指出，欧盟应该放弃欧洲联邦“空想”，并警告说英国若脱离欧盟将产生“意想不到的”后果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160601_uk_arts_graffiti_" target="bbc-mirror">特稿：伦敦涂鸦艺术的变迁和故事</a>
-</h2>
-<p>每年春末夏初，伦敦的各种文化艺术活动格外热烈起来，特别是户外活动，露天戏剧、音乐会和展览会比比皆是。最近，东伦敦的一个国际涂鸦艺术节吸引了我。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_us_la_sh" target="bbc-mirror">加州大学洛杉矶分校发生枪击两人死亡</a>
-</h2>
-<p>美国加州警方说，加州大学洛杉矶分校发生枪击两名男子死亡，包括枪手，校园关闭。 警方相信枪手是杀死另一人后再自杀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
