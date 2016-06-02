@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160602/cc02huawei/" target="nyt-mirror">华为被美国商务部行政传唤，事关与朝鲜伊朗贸易</a>
+</h2>
+<p>时报独家报道：美国商务部已向华为发出行政传唤，调查华为对朝鲜、伊朗、古巴等国家的出口情况。美国怀疑华为将美国通讯技术转卖给上述国家。                Aly Song/Reuters                华为是电信设备的主要供应商，2014年报告的利润额大约为600亿美元。                据《纽约时报》独家报道，美国商务部已向中国通讯设备巨头华为公司发出行政传唤，要求华为提供过去五年向朝鲜、伊朗、叙利亚、古巴和苏丹出口的全部信息，配合有关美国对通讯技术出口限制的调查。美国对叙利亚和伊朗等国有技术禁运。商务部的调查旨在查明华为是否违反了美国的禁运，把美国技...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊尔争执不休</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，声称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但是大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。        ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160601/t01well-computer/" target="nyt-mirror">每天盯着电脑3小时，你也可能患上这种病</a>
 </h2>
 <p>电脑视觉综合症可能找上任何每天花三小时或更多时间对着电脑屏幕的人。头部和屏幕之间的距离，及两者之间的方位关系是重要的风险因素。一些简单的方法有助于缓解症状。                Paul Rogers                                乔安·雷塔诺(Joanne Reitano)是皇后区长岛市拉瓜地亚社区学院(LaGuardia Community College)的历史教授，著有若干关于长岛市和纽约州历史的佳作。近来她花了大量时间——有时是一整天——坐在电脑前，修改她的第一本书《不安之城》(The Restless City)。但她告诉我，坐在屏幕前的时...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160601/t01homeless/" target="nyt-mirror">暮年的流浪：美国无家可归者正在老去</a>
-</h2>
-<p>50岁以上的流浪者已占美国流浪者总数的31%。他们有的露宿街头已几十年，有的新近失去了住所。强行乞讨、公共场所便溺、扰乱治安等问题，为救济机构及政府带来考验。                Monica Almeida/The New York Times                洛杉矶穷街的天际线。这个国家的很多城市都出现了无家可归人口老龄化的问题，或许此处最为严重。                                    By The New York Times                    Sources: Dennis P. Culhane, Univer...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
