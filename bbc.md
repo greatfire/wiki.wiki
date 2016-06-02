@@ -45,13 +45,13 @@
 </h2>
 <p>英格兰银行随后还会发行面值为10英镑和20英镑的塑料钞票，将分别在2017年和2020年进入流通。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160602_fooc_sickly_choice_usa-voters" target="bbc-mirror">记者来鸿：滚雷轰鸣看美国难以下咽的选择</a>
 </h2>
 <p>国殇日，百万摩托车华府游行纪念阵亡将士。大选年，超级大国美国的选民竟然面临如此倒胃口的选择：两害相权取其轻？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_religious_freedom_report_xinjiang" target="bbc-mirror">新疆官员：斋月期间餐厅歇业不受干涉</a>
 </h2>
