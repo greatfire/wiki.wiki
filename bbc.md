@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_canada_china_wang_reporter" target="bbc-mirror">中国外长王毅到访加拿大 斥责提问人权记者</a>
+</h2>
+<p>中国外交部长王毅周三公开斥责一名向他询问中国人权问题的加拿大记者，指记者不懂得中国及对中国充满偏见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_philippines_china_duterte_wang" target="bbc-mirror">菲律宾新政府尝试解冻中菲关系</a>
+</h2>
+<p>即将上任的杜特尔特表示愿意和中国就双边关系开展对话。但他也曾说自己要驾驶飞机把国旗插上南中国海争议岛屿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：英法促向被困城镇空投人道援助物资</a>
 </h2>
 <p>法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_nkorea_xi" target="bbc-mirror">朝鲜高官李洙墉见习近平“通报党代会”</a>
 </h2>
 <p>中国官方的新华社报道说，习近平欢迎朝鲜劳动党派团来中国通报朝鲜劳动党代表大会情况，并且形容这表明金正恩重视中朝关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xinjiang_judge" target="bbc-mirror">新疆法官“为恐怖犯罪嫌疑人减刑”被双开</a>
-</h2>
-<p>新疆阿克苏地区中级人民法院政治部原副主任、审判员甫拉提·丘瓦尔因“为恐怖犯罪嫌疑人减轻刑罚”被开除党籍和公职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_ma_hongkong" target="bbc-mirror">马英九办公室：赴港申请正待总统府核准</a>
-</h2>
-<p>台湾卸任总统马英九办公室人员向BBC中文网表示，已经向总统府提交申请核准马英九前往香港演讲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
