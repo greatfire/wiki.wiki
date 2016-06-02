@@ -51,7 +51,7 @@
 </h2>
 <p>德国议会讨论通过了决议，宣布第一次世界大战期间奥斯曼土耳其帝国对亚美尼亚人进行了“大屠杀”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_boe_new_notes" target="bbc-mirror">英格兰银行首次发行面值5英镑塑料钞票</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>中国政府发布白皮书称“新疆的宗教信仰自由状况是过去任何一个历史时期都无法比拟的”。流亡组织世维会呼吁美国在中美战略与经济对话期间向北京施压。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_thailand_china_uighurs_deportation" target="bbc-mirror">泰国官员：维吾尔人将被遣返至中国</a>
 </h2>
 <p>泰国官员指，将会按照原本计划遣返面临刑事检控的中国籍维吾尔人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_south_china_sea_china" target="bbc-mirror">南海争议：中国吁美方恪守中立承诺</a>
 </h2>
