@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_japan_missing_boy_view" target="bbc-mirror">北海道男童失踪：日本作家介绍惩罚文化</a>
+</h2>
+<p>日本北海道的一名7岁男童几天前受父母惩罚而失踪的消息轰动了整个日本，日本青年作家安田峰俊解释了日本父母对子女的教育和惩罚文化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_el_salvador_baby_swap" target="bbc-mirror">产子遭调换夫妇等待9个月离开萨尔瓦多</a>
 </h2>
 <p>英国男子库什沃斯的萨尔瓦多妻子默西去年在萨尔瓦多一家医院产下一子后被调换，现在他们终于带着自己的亲生儿子返回了在美国得克萨斯的住处。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_tiananmen_mothers" target="bbc-mirror">天安门母亲公开信：至今41位六四难属离世</a>
 </h2>
 <p>随着六四事件27周年，一直为事件中丧生的子女争取公道的“天安门母亲”，发表联署，谴责政府未能解释她们子女死亡的原因，誓言会继续追求真相。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_mali_unpeacekeeping_chinese" target="bbc-mirror">中国驻马里维和人员遭遇袭击1死4伤</a>
-</h2>
-<p>联合国驻马里多层面综合稳定特派团营地的维和部队遭遇袭击，造成重大伤亡，中国维和人员1人丧生，3人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
