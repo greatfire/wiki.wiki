@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160602_fooc_sickly_choice_usa-voters" target="bbc-mirror">记者来鸿：滚雷轰鸣看美国难以下咽的选择</a>
+</h2>
+<p>国殇日，百万摩托车华府游行纪念阵亡将士。大选年，超级大国美国的选民竟然面临如此倒胃口的选择：两害相权取其轻？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_religious_freedom_report_xinjiang" target="bbc-mirror">新疆官员：斋月期间餐厅歇业不受干涉</a>
 </h2>
 <p>中国政府发布白皮书称“新疆的宗教信仰自由状况是过去任何一个历史时期都无法比拟的”。流亡组织世维会呼吁美国在中美战略与经济对话期间向北京施压。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>即将上任的杜特尔特表示愿意和中国就双边关系开展对话。但他也曾说自己要驾驶飞机把国旗插上南中国海争议岛屿。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_rio2016_ioc_anti-doping_plan" target="bbc-mirror">里约2016：国际奥委会公布反禁药新措施</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_history_64_46" target="bbc-mirror">台湾讲古：中国忘“六四”、台湾忘“四六”</a>
 </h2>
 <p>1989年的“六四事件”在中国不是不知道，就是被淡忘；1949年在台湾发生的“四六事件”在台湾差点也是如此。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡去迪拜行乞“致富”？</a>
-</h2>
-<p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
