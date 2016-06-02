@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">争议议案惹麻烦 土耳其召回驻德大使</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%85%E6%BB%A1%E4%BA%89%E8%AE%AE%E7%9A%84%E8%AE%AE%E6%A1%88/a-19299819" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">充满争议的议案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦议会周四就一个世纪前的历史公案进行表决，认定土耳其曾对亚美尼亚人进行了种族屠杀。目前，深陷难民危机的德国以及欧盟需要土耳其遵守协议，但土耳其方面已经多次就亚美尼亚问题议案提出威胁。德国政府正努力与这项表决保持距离。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%B9%B6%E9%9D%9E%E5%90%88%E9%80%82%E7%9A%84%E5%9C%BA%E5%90%88/a-19299699" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：并非合适的场合</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦议院周四对第一次世界大战期间奥斯曼帝国对亚美尼亚人的杀害是否定义为种族屠杀做出表决。德国之声总编Alexander Kudascheff认为这一做法是错误的。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%A7%A3%E8%84%B1%E7%9A%84%E7%A7%98%E5%AF%86%E5%9C%A8%E4%BA%8E%E9%93%AD%E8%AE%B0/a-19299736" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：解脱的秘密在于铭记</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦议院敦促土耳其正视亚美尼亚种族屠杀的历史。德国之声评论员Christoph Strack赞成这一做法，因为德土两国只有理清各自的历史问题，才能为共同的未来扫清路障。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网) 土耳其总理耶伊尔德勒姆(Binali Yildirim)周四中午向外界宣布了召回驻德大使的决定。他说，德国议会之所以通过了这样的议案，是因为"亚美尼亚种族主义团体的游说"。</p>
+<p>
+正在肯尼亚进行访问的土耳其总统埃尔多安也向外界确认了召回大使的消息。他说，驻德大使将回国就此事进行磋商。</p>
+<p>
+此前，土耳其副总理库尔图尔穆什（Numan Kurtulmus）表示，德国议会认定土耳其曾对亚美尼亚人进行种族屠杀的议案"是一个历史性的错误"，土耳其"理所当然地会通过所有渠道作出必要的回应"。他指责该议案"歪曲事实、毫无根据"。</p>
+<p>
+近年来，已经有多个国家认定奥斯曼帝国曾在第一次世界大战期间对境内的亚美尼亚人进行种族屠杀。土耳其政府也曾多次以召回大使的手段进行抗议。</p>
+<p>
+而亚美尼亚方面则对德国议会的决定表示欢迎。亚美尼亚外长纳尔班迪安(Edward Nalbandian)说："作为奥斯曼帝国当年的盟国，德国以及奥地利现在都已经承认了各自的历史责任。但是土耳其政府却依然固执地不承认种族屠杀这一不可辩驳的事实。"他指出，101年以来，国际社会一直在等待土耳其直面自己的历史。</p>
+<p>
+<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">，</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">阅读文章更方便</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">！</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">给</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);"><u><a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 0, 0); text-decoration: underline;">yingyong@dingyue.info</a></u></em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">发送一封空白电子邮件就能得到软件和相关信息</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">！</em></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Iysl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国去年百余名儿童死于暴力</a>
 </h2>
 <p>
@@ -1101,46 +1153,6 @@ Toby Paterson在格拉斯哥出生，有两个儿子，他的朋友圈和同事�
 <p>
 <em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻马里维和人员遇袭  多人伤亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国外交部证实，马里当地时间周三（6月1日）凌晨，联合国驻马里多层面稳定特派团营地遭到袭击，导致重大伤亡，其中中国维和人员１人死亡，４人受伤。中国外交部一名发言人称这是一起恐怖袭击事件，是严重罪行，不可容忍，予以强烈谴责，并要求有关方面立即展开调查，将凶手绳之以法，并配合中方做好善后工作。</p>
-<p>
-法新社报道说，袭击事件发生在北部城市加奥（Gao）。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297987/18962945" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18962945_404,00.png" alt="Infografik MINUSMA Stabilisierungsmission der Vereinten Nationen in Mali Englisch" title="联合国驻马里多层面稳定特派团（MINUSMA ）"></a>
-<p>联合国驻马里多层面稳定特派团（MINUSMA ）</p>
-</div> <p>
-在分离主义势力携手圣战者使马里北部地区脱离了巴马科（Bamako）中央政府的控制之后，联合国驻马里维和使命团在该地区已经3年，与法国安全援助部队相互构成依托关系。</p>
-<p>
-去年签署了旨在给该地区带来稳定的和平协议，但针对联合国维和特派团、马里军队及平民的攻击行为仍频繁发生。</p>
-<p>
-中国外交部一名发言人在新闻吹风会上称，周三的袭击行为是以联合国维和使命为目标的恐怖袭击事件。不过，她没有说明，中国认为谁可能是幕后指使人。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19297987/18863861" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18863861_404,00.jpg" alt="Mali Bamako Panorama" title="马里首都巴马科"></a>
-<p>马里首都巴马科</p>
-</div>
-<p>这位发言人指出，中国目前派驻马里、利比亚和另外5个非洲国家的维和人员数量超过2400人。她称，中国政府将继续坚定支持国际和平事业，坚定支持维护非洲的和平与稳定。</p>
-<p>
-联合国维和使命负责人上周日对官方的新华社表示，从2016至2018年，中国将承担联合国维和使命费用的10％，仅略少于美国。</p>
-<p>
-上周日，在马里中部地区发生的另一起袭击事件导致５名来自多哥的维和人员丧生，１人受重伤。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
