@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_religious_freedom_report_xinjiang" target="bbc-mirror">新疆官员：斋月期间餐厅歇业不受干涉</a>
+</h2>
+<p>中国政府发布白皮书称“新疆的宗教信仰自由状况是过去任何一个历史时期都无法比拟的”。流亡组织世维会呼吁美国在中美战略与经济对话期间向北京施压。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_thailand_china_uighurs_deportation" target="bbc-mirror">泰国官员：维吾尔人将被遣返至中国</a>
+</h2>
+<p>泰国官员指，将会按照原本计划遣返面临刑事检控的中国籍维吾尔人。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_south_china_sea_china" target="bbc-mirror">南海争议：中国吁美方恪守中立承诺</a>
 </h2>
 <p>中国外交部副部长郑泽光表示，在中国南海主权问题上，美国不应该以其盟友的想法为基础制定政策，而应恪守“不选边站”的承诺。</p>
@@ -39,19 +51,19 @@
 </h2>
 <p>国际奥委会（IOC）宣布里约奥运的赛前兴奋剂检测预算增加一倍，以重点关注俄罗斯、肯尼亚和墨西哥等国运动员的禁药问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：西方多国促向被困城镇空投人道援助物资</a>
 </h2>
 <p>美国、法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：英法促向被困城镇空投人道援助物资</a>
 </h2>
 <p>法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>每年春末夏初，伦敦的各种文化艺术活动格外热烈起来，特别是户外活动，露天戏剧、音乐会和展览会比比皆是。最近，东伦敦的一个国际涂鸦艺术节吸引了我。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_us_la_sh" target="bbc-mirror">加州大学洛杉矶分校发生枪击两人死亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡去迪拜行乞“致富”？</a>
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡迪拜行乞“致富”？</a>
-</h2>
-<p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xiaomi_microsoft_patents" target="bbc-mirror">小米手机公司从微软购买1500项专利</a>
-</h2>
-<p>市场分析人士指出，这可能制造一个双赢的局面，小米将获得知识产权保护，而微软将扩充自己的合作伙伴队伍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
