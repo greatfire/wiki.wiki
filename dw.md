@@ -424,7 +424,7 @@ rechts
 LINK: http://www.dw.de/dw/article/0,,19295738,00.html</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IylP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">充满争议的议案</a>
 </h2>
@@ -513,7 +513,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IylG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟狠批波兰危害法治国家 华沙不服反抗</a>
 </h2>
