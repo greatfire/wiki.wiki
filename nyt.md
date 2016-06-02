@@ -140,7 +140,7 @@
 </h2>
 <p>许多拿克林顿的性丑闻大做文章的男人，后来被人发现也没那么干净。特朗普也不例外。他用克林顿的丑闻攻击希拉里，始终让人觉得不对劲。                Damon Winter/The New York Times                查尔斯·M·布洛                                                                            现在我们要被迫重温比尔·克林顿(Bill Clinton)几十年前的性丑闻了，因为唐纳德·特朗普(Donald Trump)这位实至名归的女性歧视者，正不顾一切要让自己躲避和洗脱这...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160601/t01well-computer/" target="nyt-mirror">每天盯着电脑3小时，你也可能患上这种病</a>
 </h2>
