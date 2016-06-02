@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">美国大选：希拉里说特朗普当选将是“历史错误”</a>
+</h2>
+<p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_france_germany_flood" target="bbc-mirror">法国水灾：巴黎周五将关闭卢浮宫</a>
+</h2>
+<p>因为暴雨造成塞纳河水位不断上涨，巴黎本周五（6月3日）将关闭世界上参观人数最多的博物馆卢浮宫。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_eu_referendum_education" target="bbc-mirror">英国与欧盟：去留争议之一 —— 教育科研</a>
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国《纽约时报》报道说，美国商务部发出行政传唤，要求中国通讯设备巨头华为公司提供过去5年向5个国家出口的信息。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">观察：王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：西方多国促向被困城镇空投人道援助物资</a>
 </h2>
 <p>美国、法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_syria_conflict_calls_aid_air_drops" target="bbc-mirror">叙利亚冲突：英法促向被困城镇空投人道援助物资</a>
-</h2>
-<p>法国和英国呼吁联合国开始向叙利亚冲突中被围困城镇空投人道主义援助物资。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_thailand_tigercubs" target="bbc-mirror">泰国老虎庙冰柜内惊现40只虎崽尸体</a>
-</h2>
-<p>泰国官方在对著名景点“虎庙”进行突击检查时，发现了40具老虎幼崽尸体。野生动物保育官员将对“虎庙”提出新的司法指控。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
