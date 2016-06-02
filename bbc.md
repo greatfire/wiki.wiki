@@ -69,7 +69,7 @@
 </h2>
 <p>经过20年施工和建设，瑞士正式开通了世界最长最深的铁路隧道 -- 圣哥达基线隧道。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_egypt_airplane_black_box" target="bbc-mirror">埃及失事客机：法调查人员探测到黑匣子信号</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_china_teenager_dubai_stow_away" target="bbc-mirror">观察：中国少年为何偷渡迪拜行乞“致富”？</a>
 </h2>
 <p>那到底是什么致使少年犯险偷渡行乞迪拜？媒体的报道？上海机场的安检？还是少年的异想天开？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_xiaomi_microsoft_patents" target="bbc-mirror">小米手机公司从微软购买1500项专利</a>
 </h2>
