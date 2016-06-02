@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_german_turkey_armenia_genocide" target="bbc-mirror">德国议会通过亚美尼亚屠杀决议</a>
+</h2>
+<p>德国议会讨论通过了决议，宣布第一次世界大战期间奥斯曼土耳其帝国对亚美尼亚人进行了“大屠杀”。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_boe_new_notes" target="bbc-mirror">英格兰银行首次发行面值5英镑塑料钞票</a>
 </h2>
 <p>英格兰银行随后还会发行面值为10英镑和20英镑的塑料钞票，将分别在2017年和2020年进入流通。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_gotthard_tunnel" target="bbc-mirror">瑞士正式开通了世界最长最深铁路隧道</a>
 </h2>
 <p>经过20年施工和建设，瑞士正式开通了世界最长最深的铁路隧道 -- 圣哥达基线隧道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160601_egypt_airplane_black_box" target="bbc-mirror">埃及失事客机：法调查人员探测到黑匣子信号</a>
-</h2>
-<p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
