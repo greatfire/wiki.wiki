@@ -75,7 +75,7 @@
 </h2>
 <p>尼泊尔当局调动了军队，为爱姆扎湖泻洪，爱姆扎湖海拔5000多米，是珠峰地区的冰湖之一。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_japan_missing_boy_view" target="bbc-mirror">北海道男童失踪：日本作家介绍惩罚文化</a>
 </h2>
