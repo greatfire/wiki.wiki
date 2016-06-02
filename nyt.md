@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/reprint-of-hitlers-mein-kampf-tests-german-law/" target="nyt-mirror">德国右翼出版社销售无注释版《我的奋斗》</a>
+</h2>
+<p>德国一家右翼出版商销售再版的希特勒《我的奋斗》一书，且并非合法的注释版，当地检察官已对此展开调查。注释版交待了该书的背景，以防止年轻人接受纳粹意识形态。                Johannes Simon/Getty Images                今年1月，慕尼黑当代史研究所(Institute for Contemporary History)，老版的阿道夫·希特勒所著的《我的奋斗》。                柏林——德国一家右翼书籍出版商，已经开始销售再版的阿道夫·希特勒(Adolf Hitler)的《我的奋斗》(Mein Kampf)，该书最初由纳粹党的中央出...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/china-ding-zilin-tiananmen-mothers/" target="nyt-mirror">六四27周年，天安门母亲丁子霖“被沉默”</a>
 </h2>
 <p>“天安门母亲”发起人之一丁子霖称遭当局监控，并可能被限制通讯。该组织周三发表声明，称六四难属27年来持续受到警方骚扰，再次呼吁为受害者伸张正义。                Bill Smith/European Pressphoto Agency                2009年，退休大学教授、“天安门母亲”联合发起人丁子霖在自己位于北京的家里。她身后的墙上挂着儿子蒋捷连的画像。1989年6月3-4日，军队进城镇压民主抗议运动，导致成百上千人丧生。蒋捷连是其中之一，时年17岁。                北京——“对不起，我不能接受采访，”“天安门母亲”的发起人之一丁子霖说。这...</p>
@@ -141,12 +147,6 @@
 <p>三菱材料与劳工代表在北京签署协议，正式就其历史责任道歉，并向每名劳工赔偿10万元；还将在华建立基金会，修建纪念碑等。协议涵盖逾3700人，赔偿规模创纪录。                Kyodo News, via Associated Press                2014年4月2日，中国幸存劳工和遗属在石家庄参加纪念集会。                三菱材料公司(Mitsubishi Materials Corporation)今日宣布，与二战期间在三菱矿业的煤矿参加强制劳动的中国劳工达成和解协议。三菱矿业是三菱材料的前身。三菱材料在一份官方声明中表示，他们与三位前二战劳...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160601/c01china/" target="nyt-mirror">朝鲜高官访华，称核武建设是“永久性”政策</a>
-</h2>
-<p>朝鲜高官李洙墉周二来京与中共高官会谈。同日，朝鲜再次进行导弹试射但遭遇失败。报道称李洙墉告知中方，经济建设和核武建设并行是朝鲜的“永久性”政策。                    Yonhap/European Pressphoto Agency                    朝鲜执政党中央副委员长李洙墉周二抵达北京国际机场。                    更新：周三早些时候，朝鲜中央通讯社报道，朝鲜高级官员李洙墉与中联部部长宋涛在北京会面，李洙墉告诉中方，经济建设和核武建设并行是朝鲜的“永久性”政策。虽然并行政策不是什么新内容，但这是朝鲜通过高层政府渠道正式告诉中国，它无...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
