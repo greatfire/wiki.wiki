@@ -39,7 +39,7 @@
 </h2>
 <p>美国加州警方说，加州大学洛杉矶分校发生枪击两名男子死亡，包括枪手，校园关闭。 警方相信枪手是杀死另一人后再自杀。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160601_tourism_unwto" target="bbc-mirror">出境旅游消费猛增 中国全球排名第一</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>飞机坠机的原因尚不明晰。对于还原飞机失事前的最后时刻，找到黑匣子至关重要。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160601_taiwan_history_64_46" target="bbc-mirror">台湾讲古：中国忘“六四”、台湾忘“四六”</a>
 </h2>
