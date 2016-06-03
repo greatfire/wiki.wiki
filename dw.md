@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Izyc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“六四”27周年 各地举行悼念活动</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)当地时间周五（6月3日）上午，台湾立法院举办"跨党派立法委员纪念六四27年追思会"。前八九学运领袖吾尔开希也到场出席。据称，这是六四纪念活动首次在立法院内举行。在今年1月举行的台湾大选中，民进党赢得立法院多数席位，首次实现立法院"政党轮替"。</p>
+<p>
+吾尔开希表示，中国政府依然阻止他回到中国，同时阻挠其年迈的父母前往台湾，使得老人无法见到自己的儿孙。</p>
+<p>
+"这就是一个所谓'泱泱大国'的所做所为"，吾尔开希对聚集在立法院外的活动参与者表示，"我们面对的是一个肮脏而又残暴的中国。"</p>
+<p>
+吾尔开希对台湾媒体表示，蔡英文总统在6月4日当天发表讲话，将是两岸关系的观察焦点。蔡英文应该呼吁中国对六四事件道歉。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19304482/17680841" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17680841_404,00.jpg" alt="China Dissident Wu'er Kaixi Studentenbewegung Archiv 22.05.2014 Taiwan" title="吾尔开希：我们面对的是一个肮脏而又残暴的中国”（资料图片）"></a>
+<p>吾尔开希："我们面对的是一个肮脏而又残暴的中国”（资料图片）</p>
+</div>
+<p>他此前还在脸书上发文向台湾民主发出呼吁："我们的核心价值是自由民主，与共产党中国有着天差地别的不同，绝不是共同的文化根源、血缘亲情可以模糊的，不是开放市场、雄厚投资可以收买的，更不是军事威胁、外交孤立可以吓阻的。"</p>
+<p>
+台湾行政院大陆委员会则呼吁正视六四事件的历史伤痕，并且抚平这历史伤痕，将它成为向前发展的正面力量。陆委会副主任邱垂正重申，自由、民主、人权、法治，是全世界人民共同珍惜的生活方式与普世价值。但由于民进党政府的表态中没有包含"平反"、 "谴责"的字眼，也在台湾引起一定争议。</p>
+<p>
+另一位前学生领袖王丹在东京举行的一场纪念集会上表示，八九之后中国局势发展证明，"经济发展一定能最终带来民主变革"的说法并不正确。他表示，举行类似纪念活动的意义并不仅限于"六四"本身。"这是能够表达你政治立场的一个姿态，这是反击中共论调的一个姿态。"</p>
+<p>
+作为"六四"海外悼念的重要地点，香港今年6月4日晚间也会继续举行传统的维园晚会。根据香港民意研究所此前公布的最新调查，支持平反六四的比例比去年明显增长，达到59%。调查结果显示，认为有责任推动中国民主、支持"平反六四"的主要力量是18-29岁的年轻族群。此外，认为"中国目前人权状况比1989年有所改善"及"估计三年后中国人权状况会比目前有改善"的比例均大幅下跌至46%和32%，前者达到1996年、香港回归中国前夕以来的最低点，而后者则更是1993年以来的最低纪录。</p>
+<p>
+<b>六四受害者前往天安门</b></p>
+<p>
+随着"六四"的临近，中国政府开始加强压制行动。许多幸存者的家人受到严密看管。有报道称，至少有六人因为试图举行纪念活动而遭抓捕。。香港《苹果日报》报道称，尽管如此，仍有数人身穿印有"毋忘六四"字样的T恤衫出现在天安门广场。其中包括在六四镇压过程中遭戒严部队枪击而导致左腿高位截肢的齐志勇。他表示，他要重回故地，寻找他失去的左腿。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19304482/18496513" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18496513_404,00.jpg" alt="Hongkong Mahnwache im Victoria Park" title="香港每年“六四”都会举行烛光晚会"></a>
+<p>香港每年“六四”都会举行烛光晚会</p>
+</div>
+<p>另据北京地铁的官方微博信息，6月3日下午3点开始封闭地铁1号线木樨地站西北面出口，"直至另行通知"，2号线前门站的东北出口今天也被临时封闭。六四镇压期间，木樨地被认为是民众与戒严部队发生冲突，导致死伤最为严重的地区之一。难属组织"天安门母亲 "发起人之一丁子霖的儿子当时就是在木樨地罹难。</p>
+<p>
+在周五主持例行记者会被问及有关问题时，中国外交部发言人华春莹重复了北京政府的立场：中国对于这场"政治风波"早有定论，中国这些年来经济迅速发展证明"具有中国特色的社会主义道路符合广大人民利益"。但这段话并未出现在中国外交部官方网页的相关文章上。</p>
+<p>
+1989年6月3日晚间至4日清晨，中国政府出动军队镇压以学生为主体、持续数月的民主运动。外界估计，镇压行动造成至少数百乃至上千人死亡。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0EC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不懂现代经济的德国经济部长</a>
 </h2>
 <p>
@@ -949,68 +1000,6 @@ rechts
 绿党主席厄兹德米尔(Cem Özdemir)尤其积极地推动了此项议案。他警告称，不应该因为"错误地考虑安卡拉的诉求"而贻误了对历史问题的挖掘与整理。还有不少议员则希望，这项议案能够推动土耳其与亚美尼亚的和解进程。全球范围内，目前已经有20个国家认定当年奥斯曼帝国对亚美尼亚人的罪行系"种族屠杀"。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IylG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟狠批波兰危害法治国家 华沙不服反抗</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在欧盟的历史上，还从未发生过这样的事情：欧盟向某一成员国的政府发去所谓的"关于法治国家状况的表态"。本周三，波兰政府收到了来自布鲁塞尔上述信函。这样的文件不仅是表态，它更是一种既成的法律基础。如果华沙采取听之任之的态度，欧盟方面将采取下一个步骤，甚至制裁对方。理论上至少行得通。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%A2%E5%85%B0%E5%AE%AA%E6%B3%95%E6%B3%95%E9%99%A2%E6%94%BF%E5%BA%9C%E6%94%B9%E9%9D%A9%E6%B3%95%E6%A1%88%E8%BF%9D%E5%AE%AA/a-19105275" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">波兰宪法法院：政府改革法案违宪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>波兰的司法改革在欧洲范围内引起质疑和批评。现在,波兰宪法法院对自己的未来作出裁决，认定政府的宪法法院改革法案违宪。
-(09.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A6%81%E4%B9%88%E6%8E%A5%E6%94%B6%E9%9A%BE%E6%B0%91%E8%A6%81%E4%B9%88%E6%8B%BF%E9%92%B1/a-19236997" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">要么接收难民，要么拿钱！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>过去一年，有超过100万难民进入欧盟。为了减轻希腊、意大利等南欧国家的负担，欧盟委员会提出了新的难民分配方案。根据该方案，拒绝接纳难民的国家必须出钱。 (04.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%8D%B3%E5%B0%86%E8%BE%BE%E6%88%90%E9%9A%BE%E6%B0%91%E5%88%86%E9%85%8D%E4%BB%BD%E9%A2%9D/a-19202675" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟即将达成难民分配份额</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲哪些国家接收多少叙利亚难民的问题，目前有了积极的解决动向。媒体称，欧盟国家有望就难民分配份额达成一项建议。 (21.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-今年年初，波兰新上台的保守政府通过法令几乎架空了该国的宪法法院，其背景是，执政的"法律与公政党"对宪法法院的组成不满，希望降低它的独立性以及阻碍其裁决生效。在欧盟的眼里，波兰政府的做法违背了民主的基本原则，同欧盟的根基形成对峙之势。一个即便是民选的政府，如果它试图将宪法法院变成自己的工具，那么它统治的国家就不再是法治国家，自己也成为一个为所欲为的政权。</p>
-<p>
-不过，波兰总理希德沃(Beata Szydlo)周三当天就针对来自布鲁塞尔的信函作了挑衅式强硬表态，称其为"一种意见"，"对在波兰国内做出的决定不产生任何影响。"</p>
-<p>
-德新社评论认为，此番言论听上去像是宣战。该文指出不久前在欧洲议会的一次演讲中，谈到同欧盟的关系问题上，希德沃使用"主权"一词频率高达20次并解释说，"我是一名欧洲人，但我更是一名波兰人。"她批评欧委会的言词更是激烈："不是波兰跟欧委会闹别扭，是欧委会跟自己过不去"。</p>
-<p>
-波兰执政党主席卡钦斯基（Jaroslaw Kaczynski）周一对波兰一家亲政府每天表示，不排除向欧洲法院控告欧委会的可能性，因为"我们的主权以及改变现状的权利受到质疑"。卡钦斯基虽然不担任政府职务，但影响力巨大。</p>
-<p>
-波兰司法部长兹奥布罗(Zbigniew Ziobro）猜测，欧委会最终关心的并不是宪法法院，波兰的司法制度的改革已被宪法法院推翻。他认为，向波兰施压的真实原因很可能希望华沙在接受难民问题上做出让步。 根据Telepolis的报道，去年在欧盟框架下波兰宣布愿意接受7000名难民，今年再接受400名。而去年一年来到德国的难民、非法移民人数加起来超过120万人。</p>
-<p>
-<b>制裁？谈何容易！</b></p>
-<p>
-制裁波兰？至少到目前为止，波兰国内并没有出现恐慌情绪。欧委会没有下达制裁的权限，这是理事会的职责。但制裁决议需要除去波兰的27个成员国的全体通过，而匈牙利已率先表示将投否决票。欧委会对待波兰的做法在欧盟其他国家也招致了批评之声。一名高层政治家曾表示，该事的结果很可能是"雷声大、雨点小"，进行不下去。欧委会副主席提莫曼斯（Frans Timmermans）周三不愿透露"针对波兰的下一步"，他表示，"我们处在建设性对话的过程中，这条路还没有走到头。"</p>
-<p>
-然而，欧委会同波兰的对话早在今年1月就已开始，4个月后到期。只因波兰"不肯认错"，才有了周三的对法治国家的表态文件。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
