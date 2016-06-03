@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izho?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：关于娱乐消遣的战斗</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 <i>德国之声专栏作者泽林（Frank Sieren）已经在中国生活了20多年。</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IzgW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香格里拉对话：南海或成主要议题</a>
 </h2>
