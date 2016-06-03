@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM //@夏日海湾:我从来不看地摊上的小报[哼]。当然，也没地方能买到。//@博闻联播:看报的方向对吗？<br><br>RE: 27年......<br><img src="http://ww4.sinaimg.cn/large/006qfdcPjw1f4hc4yhrxwj30q90hs76g.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3982185914775071" target="freeweibo-mirror">//@美味的蘑菇蛋: //@小朋友家族族长://@赤馬於歸:…</a>
 </h2>
@@ -66,13 +66,13 @@
 </h2>
 <p>王外长在国际场合表演粗鲁无教养不是第一次。两年前，他会见澳洲女外交部长，在谈到东海防空识别区时言行夸张失控，被外交官Peter Rowe公开称为“三十多年外交生涯中见过的最粗鲁的东西”("the rudest thing"）。两年后，王外长的粗鲁在加拿大又上了一个台阶，绝对世界最高水平。<br><img src="http://ww2.sinaimg.cn/large/006b3grAgw1f4hk7ijhgmj30h809q3zr.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3982087595669360" target="freeweibo-mirror">【恐怖的答案[吃惊][吃惊]】该文分析雷洋司最有可能的答案只…</a>
 </h2>
 <p>【恐怖的答案[吃惊][吃惊]】该文分析雷洋司最有可能的答案只有一个：电击雷洋生殖器造成强迫射精伪造嫖娼证据。为了防止雷洋的惨叫被人听到，在对雷洋生殖器实施电击的同时，封堵雷洋呼吸道造成窒息。也可能由于颈部压迫造成心跳骤停。http://t.cn/R5brtvS</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3982075289890089" target="freeweibo-mirror">27年......</a>
 </h2>
