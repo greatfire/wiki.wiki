@@ -21,7 +21,7 @@
 </h2>
 <p>连场暴雨席卷欧洲，预报指塞纳河河面将在周五上涨至比平常高出六米，巴黎市已经进入高度戒备状态。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_panama_canal_taiwan_tsai" target="bbc-mirror">巴拿马副外长:“台湾总统”将出席运河扩建竣工仪式</a>
 </h2>
