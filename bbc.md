@@ -33,7 +33,7 @@
 </h2>
 <p>连场暴雨席卷欧洲，预报指塞纳河河面将在周五上涨至比平常高出六米，巴黎市已经进入高度戒备状态。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_panama_canal_taiwan_tsai" target="bbc-mirror">巴拿马副外长:“台湾总统”将出席运河扩建竣工仪式</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>亚洲最大的安全论坛香格里拉论坛周五（6月3日）即将召开，南海、朝鲜和伊斯兰极端主义的问题预计将是讨论重点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_uk_eu_referendum_merkel" target="bbc-mirror">欧盟公投前夕 默克尔促英国留在欧盟</a>
 </h2>
