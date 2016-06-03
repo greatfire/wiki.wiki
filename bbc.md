@@ -81,19 +81,19 @@
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_indonesia_empty_exhibition" target="bbc-mirror">印尼艺术家空屋推展览 观众一头雾水</a>
 </h2>
 <p>六位印度尼西亚艺术家推出一场没有任何画作或装置的展览，来看展览的观众发现展室是空的之后，感到震惊和困惑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_kumamoto_taiwan_flight" target="bbc-mirror">日本熊本机场打横幅欢迎台湾高雄航班</a>
 </h2>
 <p>因为强烈地震受损的日本熊本机场恢复了国际线的服务，当地观光部门拿着“感谢台湾”横幅欢迎来自台湾的第一班客机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160603_fish_eat_plastic" target="bbc-mirror">研究表明：幼鱼像儿童爱吃快餐一样爱吃塑料</a>
 </h2>
