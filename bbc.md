@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_indonesia_empty_exhibition" target="bbc-mirror">印尼艺术家空屋推展览 观众一头雾水</a>
+</h2>
+<p>六位印度尼西亚艺术家推出一场没有任何画作或装置的展览，来看展览的观众发现展室是空的之后，感到震惊和困惑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_kumamoto_taiwan_flight" target="bbc-mirror">日本熊本机场打横幅欢迎台湾高雄航班</a>
 </h2>
 <p>因为强烈地震受损的日本熊本机场恢复了国际线的服务，当地观光部门拿着“感谢台湾”横幅欢迎来自台湾的第一班客机。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>“中国各地毒操场事件频发，但所有检测报告都合格。家长闹得厉害就拆了，我们不知道教育主管部门和学校以什么标准决定是否拆操场。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_apple_penalty" target="bbc-mirror">苹果中国子公司被指“严重失信”处罚五万元</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">观察：王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
-</h2>
-<p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
 <p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
 <p>
