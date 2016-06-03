@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政策挑战美国工作狂文化</a>
+</h2>
+<p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/in-istanbuls-taxis-buckling-up-is-an-insult/" target="nyt-mirror">在土耳其系安全带，你可能激怒的士司机</a>
 </h2>
 <p>土耳其的出租车司机爱超速，爱闯红灯，而且不系安全带，看到乘客系安全带还会生气。他们认为系安全带是不信任他们的表现，要不你就是外国人。                    Leif Parsons                                        在伊斯坦布尔的出租车上，要找到一条没坏掉的安全带比较困难。当我找到时，在系上它之前也会考虑再三。为什么呢？因为此举似乎会激怒司机——有时导致我不得不捍卫自己的土耳其人身份。近日，我乘坐的一辆出租车超过道路限速两倍有余，开始以上百公里的时速狂奔。到了这时候，与司机之间是否气氛尴尬几乎不在我担心的事情之列。当司机听到安全带扣上...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政挑战美国工作狂文化</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/reprint-of-hitlers-mein-kampf-tests-german-law/" target="nyt-mirror">德国右翼出版社销售无注释版《我的奋斗》</a>
 </h2>
 <p>德国一家右翼出版商销售再版的希特勒《我的奋斗》一书，且并非合法的注释版，当地检察官已对此展开调查。注释版交待了该书的背景，以防止年轻人接受纳粹意识形态。                Johannes Simon/Getty Images                今年1月，慕尼黑当代史研究所(Institute for Contemporary History)，老版的阿道夫·希特勒所著的《我的奋斗》。                柏林——德国一家右翼书籍出版商，已经开始销售再版的阿道夫·希特勒(Adolf Hitler)的《我的奋斗》(Mein Kampf)，该书最初由纳粹党的中央出...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/china-ding-zilin-tiananmen-mothers/" target="nyt-mirror">六四27周年，天安门母亲丁子霖“被沉默”</a>
-</h2>
-<p>“天安门母亲”发起人之一丁子霖称遭当局监控，并可能被限制通讯。该组织周三发表声明，称六四难属27年来持续受到警方骚扰，再次呼吁为受害者伸张正义。                Bill Smith/European Pressphoto Agency                2009年，退休大学教授、“天安门母亲”联合发起人丁子霖在自己位于北京的家里。她身后的墙上挂着儿子蒋捷连的画像。1989年6月3-4日，军队进城镇压民主抗议运动，导致成百上千人丧生。蒋捷连是其中之一，时年17岁。                北京——“对不起，我不能接受采访，”“天安门母亲”的发起人之一丁子霖说。这...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
