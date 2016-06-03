@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J00J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">融入法：机会还是限制？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联邦议院对移民融入法草案进行一读时，联邦内政部长德迈齐埃（Thomas de Maizière ）就表示，面临着让难民就业的艰巨任务。他认为提交的法律很务实，意味着德国将出现"决定性的重大转折。"</p>
+<p>
+<b>"我们不要封闭的小社会"</b></p>
+<p>
+联邦内政部长指出，有一部份外国人始终脱离德国人占多数的社会，拒绝德国语言，"关起门来过日子。"移民融入法对这些人给予"明确的期待"。联邦内政部长还为备受争议的各州为难民指定住处以及限制活动区域的条例进行了辩护。他说，"我们不希望出现无业游民的封闭小社会。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19304587/19216959" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19216959_404,00.jpg" alt="Deutschland Afghanische Flüchtlinge kochen in Bonn" title="德国70%的难民年龄不到30岁"></a>
+<p>德国70%的难民年龄不到30岁</p>
+</div> 
+<p>
+他说，关键是落实难民现有的权利，驱逐或者遣送没有逗留权者回乡。重要的是双方之间要营造坦诚的气氛。所有难民都有机会成为德国的新公民。</p>
+<p>
+<b>移民的就业机会</b></p>
+<p>
+德国劳动部长纳勒斯（Andrea Nahles）强调，就业是移民的最佳途径。联邦劳动部长宣布，将为迄今没有工作许可的难民创造10万个就业岗位。她说，70%的难民年龄不到30岁，"他们有很好的机会，在我们的帮助下成为我们社会的支柱。"</p>
+<p>
+这位联邦劳动部长也对为难民指定住处的规定进行了辩护。她表示，"谁都不希望出现封闭社会。我们不是把人关在兵营里。"此外，纳勒斯还指出，难民的职业培训得到了改善。愿意对难民进行培训的公司现在可以获得法律保障，在整个培训期间，接受培训的难民享受免予遣返的保护。</p>
+<p>
+<b>反对党和亲难民组织的指责</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19304587/19295590" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19295590_404,00.jpg" alt="Flughafen Leipzig-Halle Abschiebung abgelehnter Asylbewerber OVERLAY" title="所有难民都有机会成为德国公民"></a>
+<p>所有难民都有机会成为德国公民</p>
+</div>
+<p>德国在野党对融入法提出尖锐批评。绿党议员贝克（Volker Beck）称尤其引起争议的为难民指定住宅的规定是"行政怪物。"贝克批评联邦政府不仅没有履行帮助难民融入社会的承诺，反而实行新的限制。他指出，所规定的措施适得其反，不仅有碍融入进程，而且加剧社会分化。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Izyd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调显示默克尔支持率下滑</a>
 </h2>
 <p>
@@ -923,31 +969,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IydQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里发生恐怖袭击 多人丧生</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)根据目前多个媒体报道的最新数字，袭击造成了约20人身亡。警方称，还有大约60人在袭击中受伤。有消息称，死者中包括2名索马里国会议员以及2名恐怖袭击者。</p>
-<p>
-周三深夜，袭击者首先在"大使酒店"门前引爆了一辆装满炸药的汽车。该酒店内通常都下榻着政府高官、商界人士等。爆炸发生后，又有多名武装人员冲入酒店内，并和保安发生交火。随后，武装分子劫持了多名人质。目前，索马里军警已经介入，但暂不清楚是否已经制服恐怖分子。当地一名警官默哈迈德(Major Nur Mohamed)对路透社表示，酒店内的交火已经结束，"但是我们怀疑屋顶区域依然不安全，军警正在酒店内从1楼到4楼逐层搜索。"</p>
-<p>
-当地警方还封锁了酒店周边的主要道路。目击者则对路透社表示，酒店已经严重受损，现场依然有零星枪声传出。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19299324/19299095" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19299095_401,00.jpg" alt="Somalia Mogadishu Bombenanschlag Hotel Ambassador " title="袭击者先是引爆了一枚汽车炸弹"></a>
-<p>袭击者先是引爆了一枚汽车炸弹</p>
-</div> <p>
-多年来，与基地组织过从甚密的"索马里青年军"一直试图推翻索马里政府。2011年，在非盟军队的协助下，极端武装分子被赶出了摩加迪沙。不过，自此之后，索马里首都就一再成为了恐怖袭击的目标。就在今年2月的另一起针对酒店的袭击中，9人身亡。而在4月的一起汽车炸弹爆炸中，也有5人丧生。</p>
-<p>
-而美国方面则通报称，上周五美军对"索马里青年军"的一名高级指挥官发动了无人机攻击。但是美方并未透露这名指挥官是否被击毙。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
