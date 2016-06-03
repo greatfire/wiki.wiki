@@ -93,7 +93,7 @@
 </h2>
 <p>一项调查显示，去年英国男童每周所得零用钱比女童要高13%。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160603_press_scs_military_spending" target="bbc-mirror">南海军费攀升 钢产过剩新核心争议</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>“中国各地毒操场事件频发，但所有检测报告都合格。家长闹得厉害就拆了，我们不知道教育主管部门和学校以什么标准决定是否拆操场。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_apple_penalty" target="bbc-mirror">苹果中国子公司被指“严重失信”处罚五万元</a>
 </h2>
