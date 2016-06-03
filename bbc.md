@@ -21,7 +21,7 @@
 </h2>
 <p>加拿大总理特鲁多周五（6月3日）说，加拿大政府已经对中国外长王毅训斥一名加拿大记者表示不满。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_land_rover_lawsuit" target="bbc-mirror">捷豹路虎起诉中国江铃抄袭揽胜极光</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_boy_survive" target="bbc-mirror">日本“失踪”男孩为何能独自撑过六天？</a>
 </h2>
 <p>在日本北海道鹿部町“失踪”六天，引发日本全国甚至国际关注的七岁男孩，现在已经在医院疗养，他是在哪里渡过这几天的？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_travel" target="bbc-mirror">英国与欧盟：去留争议之二 —— 旅行侨居</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>智利人迹罕至的高原，人类在这里睁开望星空的眼睛。巨大的银“锅”排成方阵，科学家要用这些望远镜揭开宇宙的奥秘。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_beijing_school_toxic_tracks" target="bbc-mirror">北京学校再曝“毒操场”  校方称拆除有损国资</a>
 </h2>
