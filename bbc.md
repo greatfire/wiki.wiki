@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_kumamoto_taiwan_flight" target="bbc-mirror">日本熊本机场打横幅欢迎台湾高雄航班</a>
+</h2>
+<p>因为强烈地震受损的日本熊本机场恢复了国际线的服务，当地观光部门拿着“感谢台湾”横幅欢迎来自台湾的第一班客机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160603_fish_eat_plastic" target="bbc-mirror">研究表明：幼鱼像儿童爱吃快餐一样爱吃塑料</a>
 </h2>
 <p>瑞典研究人员说，海里的鱼苗爱吃塑料就像儿童喜欢吃不健康的快餐一样。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>连场暴雨席卷欧洲，预报指塞纳河河面将在周五上涨至比平常高出六米，巴黎市已经进入高度戒备状态。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_panama_canal_taiwan_tsai" target="bbc-mirror">巴拿马副外长:“台湾总统”将出席运河扩建竣工仪式</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
 <p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_nepal_lake_drain" target="bbc-mirror">尼泊尔为防止珠峰冰湖决堤动用军队泄洪</a>
-</h2>
-<p>尼泊尔当局调动了军队，为爱姆扎湖泻洪，爱姆扎湖海拔5000多米，是珠峰地区的冰湖之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

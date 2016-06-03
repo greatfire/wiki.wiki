@@ -32,13 +32,13 @@
 </h2>
 <p>美国怀疑华为向伊朗、朝鲜、古巴等国家出口美国技术，向华为发出了行政传票。中美两国在信息技术与网络完全方面的矛盾日益加深，两国科技企业都卷入了地缘政治。                Aly Song/Reuters                通讯设备领域的大型供应商华为在2014年的营收约为600亿美元。                香港——华为之所以逐渐成为中国最成功的国际技术公司，部分原因在于它开拓了包括英国、印度和肯尼亚在内的多种多样的市场。不过，它也进入了叙利亚和伊朗这样的市场。美国官方对叙利亚限制销售可能被用来侵犯人权的技术产品，而对伊朗实施的制裁直到最近才缓和。于是，华为在这...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政策挑战美国工作狂文化</a>
 </h2>
 <p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/in-istanbuls-taxis-buckling-up-is-an-insult/" target="nyt-mirror">在土耳其系安全带，你可能激怒的士司机</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，声称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但是大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/xi-jinping-chinas-president-unexpectedly-meets-with-north-korean-envoy/" target="nyt-mirror">习近平出人意料会见朝鲜特使</a>
 </h2>
