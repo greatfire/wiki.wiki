@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/saturn-opposition-rings-titan/" target="nyt-mirror">土星冲日，美丽光环肉眼可见</a>
+</h2>
+<p>这个夏天是观赏土星的好时机。土星将在美东时间周五凌晨3点与太阳和地球排成一线，各地子夜时分，人们可以凭借肉眼观测到土星和它的美丽光环。                NASA                NASA飞船“卡西尼”号拍摄的土星图片。                                    NASA                    土卫六的合成图，由NASA飞船“卡西尼”号拍摄。它是土星最大的卫星。                    从天文学的角度来说，火星和水星是5月的主导者。但现在已经到了6月，土星有了展现自己的机会。我们太阳系的“指环王”会在周五清晨冲...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政挑战美国工作狂文化</a>
 </h2>
 <p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/donald-trump-veterans-affairs-donation/" target="nyt-mirror">特朗普新闻发布会发飙，大骂记者</a>
 </h2>
 <p>由于在个人捐款问题上被记者刨根问底，特朗普大为光火，对记者展开了恶狠狠的人身攻击，并且扬言，如果当选总统，在将来的白宫记者会上他也会这样。                Damon Winter/The New York Times                周二，在特朗普大厦的新闻发布会上，特朗普拿出一份慈善团体名单，并大声念出了那些团体的名字和它们各自收到的具体捐款金额。                                    Shannon Stapleton/Reuters                    2016年5月31日，美国退伍军人在特朗普的新闻发布会外...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160602/mikhail-gorbachev-interview-vladimir-putin/" target="nyt-mirror">晚年戈尔巴乔夫：俄罗斯需要更多民主</a>
-</h2>
-<p>戈尔巴乔夫是终结冷战的功臣，但一些俄罗斯人说他是颠覆苏联的罪犯。面对诟病，年过八旬的戈尔巴乔夫仍不断发表关于民主的言论，但他谴责叶利钦明显多过抨击普京。                James Hill for The New York Times                上月，米哈伊尔·S·戈尔巴乔夫在其位于莫斯科的办公室里。“我反复强调，俄罗斯需要更多的民主，”他说。                莫斯科——近几个月来，许多知名的公众人物都坚称：俄罗斯应该正式宣布，米哈伊尔·S·戈尔巴乔夫(Mikhail S. Gorbachev)是促使苏联解体的罪犯。这些人中至少有一位与弗拉基米...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
