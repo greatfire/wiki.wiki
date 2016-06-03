@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_paris_flood_high_alert" target="bbc-mirror">法国洪水：巴黎河流高涨致全城戒备</a>
+</h2>
+<p>连场暴雨席卷欧洲，预报指塞纳河河面将在周五上涨至比平常高出六米，巴黎市已经进入高度戒备状态。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_panama_canal_taiwan_tsai" target="bbc-mirror">巴拿马副外长:“台湾总统”将出席运河扩建竣工仪式</a>
 </h2>
 <p>巴拿马运河河道拓宽与巨型船闸工程即将在6月26日举行竣工启用仪式，巴拿马政府证实台湾总统蔡英文将出席该世纪航运盛会，中国方面则没有任何回应。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>美国《纽约时报》报道说，美国商务部发出行政传唤，要求中国通讯设备巨头华为公司提供过去5年向5个国家出口的信息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">观察：王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_german_turkey_armenia_genocide" target="bbc-mirror">德国议会通过亚美尼亚屠杀决议</a>
 </h2>
 <p>德国议会讨论通过了决议，宣布第一次世界大战期间奥斯曼土耳其帝国对亚美尼亚人进行了“大屠杀”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_boe_new_notes" target="bbc-mirror">英格兰银行首次发行面值5英镑塑料钞票</a>
-</h2>
-<p>英格兰银行随后还会发行面值为10英镑和20英镑的塑料钞票，将分别在2017年和2020年进入流通。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
