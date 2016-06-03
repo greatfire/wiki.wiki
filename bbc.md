@@ -63,13 +63,13 @@
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_boy_survive" target="bbc-mirror">日本“失踪”男孩为何能独自撑过六天？</a>
 </h2>
 <p>在日本北海道鹿部町“失踪”六天，引发日本全国甚至国际关注的七岁男孩，现在已经在医院疗养，他是在哪里渡过这几天的？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_travel" target="bbc-mirror">英国与欧盟：去留争议之二 —— 旅行侨居</a>
 </h2>
