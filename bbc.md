@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_beijing_school_toxic_tracks" target="bbc-mirror">北京学校再曝“毒操场”  校方称拆除有损国资</a>
+</h2>
+<p>“中国各地毒操场事件频发，但所有检测报告都合格。家长闹得厉害就拆了，我们不知道教育主管部门和学校以什么标准决定是否拆操场。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_apple_penalty" target="bbc-mirror">苹果中国子公司被指“严重失信”处罚五万元</a>
 </h2>
 <p>苹果中国的子公司被北京统计局指为严重失信企业，并被罚款五万元人民币。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_china_junefourth_anniversary_taiwan" target="bbc-mirror">由学生发起的台湾六四晚会： “人权是最大公约数”</a>
 </h2>
 <p>六四天安门事件届满27周年前夕，BBC中文网采访两名曾参与主办台湾六四纪念活动的“90后”青年，以及1989年当时在北京天安门广场的王丹、在台湾的政治学者吴介民，观察在中国对台湾关系转变之下，“纪念六四”的意义。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160602_press_review" target="bbc-mirror">英媒：中国学者公开信要求加强马克思教育</a>
-</h2>
-<p>这些学者致信中国教育部，敦促北京在大学的经济课中加强马克思理论教育。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
