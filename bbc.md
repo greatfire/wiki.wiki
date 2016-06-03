@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_64_taiwan_tsai_us_speech" target="bbc-mirror">台总统蔡英文将在社交媒体上发“六四感言”</a>
+</h2>
+<p>台湾总统蔡英文周六（6月4日）将在就任后首次在社交媒体脸书上“针对六四提出两岸关系的看法”，引起关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160603_sports_fifa_blatter_compensation" target="bbc-mirror">布拉特等FIFA前高管“给自己开8000万美元”</a>
 </h2>
 <p>这些前官员包括前主席布拉特（Sepp Blatter）、前秘书长瓦尔克（Jérôme Valcke）和前财务总监卡特纳（Markus Kattner）。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_boy_survive" target="bbc-mirror">日本“失踪”男孩为何能独自撑过六天？</a>
 </h2>
 <p>在日本北海道鹿部町“失踪”六天，引发日本全国甚至国际关注的七岁男孩，现在已经在医院疗养，他是在哪里渡过这几天的？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_travel" target="bbc-mirror">英国与欧盟：去留争议之二 —— 旅行侨居</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>智利人迹罕至的高原，人类在这里睁开望星空的眼睛。巨大的银“锅”排成方阵，科学家要用这些望远镜揭开宇宙的奥秘。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_beijing_school_toxic_tracks" target="bbc-mirror">北京学校再曝“毒操场”  校方称拆除有损国资</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_missing_boy_found" target="bbc-mirror">日本男孩被父母惩罚独留深山 消失六天后安全寻回</a>
 </h2>
 <p>日本搜救人员相信他们已寻回上周在北海道森林失踪的七岁男孩，男孩情况安全无碍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_north_korea_restaurant_staff_defection" target="bbc-mirror">朝鲜称驻外餐厅员工遭韩国间谍“绑架”</a>
-</h2>
-<p>朝鲜红十字会最新声明中称，韩国情报机构“引诱”了三名餐厅女员工，通过老挝和泰国中转后进入韩国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
