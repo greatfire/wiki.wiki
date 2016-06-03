@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/hong-kong-china-tiananmen/" target="nyt-mirror">纪念六四，香港民运人士谈分歧与矛盾</a>
+</h2>
+<p>数以万计的香港人每年6月4日都要举行烛光集会，悼念死去的民主示威者。但今年，一些人更关注在香港实现更广泛的民主和自治。政界人士和学生分享了民主运动中的分歧。                Lam Yik Fei for The New York Times                李卓人，立法会议员、抗议领袖                                    Lam Yik Fei for The New York Times                    黄洋达，社会活动人士                                        La...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/saturn-opposition-rings-titan/" target="nyt-mirror">今夜土星冲日，美丽光环肉眼可见</a>
 </h2>
 <p>这个夏天是观赏土星的好时机。土星将在美东时间周五凌晨3点与太阳和地球排成一线，各地子夜时分，人们可以凭借肉眼观测到土星和它的美丽光环。                NASA                NASA飞船“卡西尼”号拍摄的土星图片。                                    NASA                    土卫六的合成图，由NASA飞船“卡西尼”号拍摄。它是土星最大的卫星。                    从天文学的角度来说，火星和水星是5月的主导者。但现在已经到了6月，土星有了展现自己的机会。我们太阳系的“指环王”会在周五清晨冲...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160602/cc02huawei/" target="nyt-mirror">华为被美国商务部行政传唤，事关与朝鲜伊朗贸易</a>
 </h2>
 <p>时报独家报道：美国商务部已向华为发出行政传唤，调查华为对朝鲜、伊朗、古巴等国家的出口情况。美国怀疑华为将美国通讯技术转卖给上述国家。                Aly Song/Reuters                华为是电信设备的主要供应商，2014年报告的利润额大约为600亿美元。                据《纽约时报》独家报道，美国商务部已向中国通讯设备巨头华为公司发出行政传唤，要求华为提供过去五年向朝鲜、伊朗、叙利亚、古巴和苏丹出口的全部信息，配合有关美国对通讯技术出口限制的调查。美国对叙利亚和伊朗等国有技术禁运。商务部的调查旨在查明华为是否违反了美国的禁运，把美国技...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊尔争执不休</a>
-</h2>
-<p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，声称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但是大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。        ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
