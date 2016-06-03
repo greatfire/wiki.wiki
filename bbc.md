@@ -105,7 +105,7 @@
 </h2>
 <p>智利人迹罕至的高原，人类在这里睁开望星空的眼睛。巨大的银“锅”排成方阵，科学家要用这些望远镜揭开宇宙的奥秘。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_beijing_school_toxic_tracks" target="bbc-mirror">北京学校再曝“毒操场”  校方称拆除有损国资</a>
 </h2>
