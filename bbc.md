@@ -51,7 +51,7 @@
 </h2>
 <p>亚洲最大的安全论坛香格里拉论坛周五（6月3日）即将召开，南海、朝鲜和伊斯兰极端主义的问题预计将是讨论重点。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_uk_eu_referendum_merkel" target="bbc-mirror">欧盟公投前夕 默克尔促英国留在欧盟</a>
 </h2>
