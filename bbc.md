@@ -21,7 +21,7 @@
 </h2>
 <p>7岁的北海道男童田野冈大和在失踪6天后获救后，他的父亲田野冈贵之对记者说对儿子非常抱歉，对给许多人带来的麻烦也很抱歉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_internet_monitoring_academic" target="bbc-mirror">中国院士发声 呼吁网络监管“区别对待”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>因为强烈地震受损的日本熊本机场恢复了国际线的服务，当地观光部门拿着“感谢台湾”横幅欢迎来自台湾的第一班客机。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160603_fish_eat_plastic" target="bbc-mirror">研究表明：幼鱼像儿童爱吃快餐一样爱吃塑料</a>
 </h2>
