@@ -376,7 +376,7 @@ rechts
 <p>但是迄今尚未决定的是，国家应对公司继承人提供多大的税务优惠。社民党人主张对继承人制定更严格的条例，联盟党则坚持实行宽松的税务优惠，以保护就业岗位。德国企业家联合会则警告，不要给企业施加太大压力，避免让企业面对更严重的官僚。<br><br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iykx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲央行的超宽松货币政策</a>
 </h2>
