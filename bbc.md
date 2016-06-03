@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_land_rover_lawsuit" target="bbc-mirror">捷豹路虎起诉中国江铃抄袭揽胜极光</a>
+</h2>
+<p>英国捷豹路虎以涉嫌抄袭路虎揽胜极光车型起诉中国江铃汽车。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160603_vd_japan_father_apology" target="bbc-mirror">视频：日本“失踪”男孩的父亲向公众道歉</a>
 </h2>
 <p>7岁的北海道男童田野冈大和在失踪6天后获救后，他的父亲田野冈贵之对记者说对儿子非常抱歉，对给许多人带来的麻烦也很抱歉。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>“中国各地毒操场事件频发，但所有检测报告都合格。家长闹得厉害就拆了，我们不知道教育主管部门和学校以什么标准决定是否拆操场。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_apple_penalty" target="bbc-mirror">苹果中国子公司被指“严重失信”处罚五万元</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_uk_eu_referendum_merkel" target="bbc-mirror">欧盟公投前夕 默克尔促英国留在欧盟</a>
 </h2>
 <p>不过主张脱欧的阵营说，英国留在欧盟或许可以让德国获利，“但这并不意味对英国有利。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">希拉里说特朗普当选将是“历史错误”</a>
-</h2>
-<p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

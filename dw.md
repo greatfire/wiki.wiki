@@ -91,7 +91,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J07Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案："聊天记录"透露新线索？</a>
 </h2>
@@ -407,7 +407,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izlm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国公布IS恐怖嫌疑犯详情</a>
 </h2>
