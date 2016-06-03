@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160603_sports_fifa_blatter_compensation" target="bbc-mirror">布拉特等FIFA前高管“给自己开8000万美元”</a>
+</h2>
+<p>这些前官员包括前主席布拉特（Sepp Blatter）、前秘书长瓦尔克（Jérôme Valcke）和前财务总监卡特纳（Markus Kattner）。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_canada_china_dissatisfaction" target="bbc-mirror">中国外长训斥记者后加拿大政府表示不满</a>
 </h2>
 <p>加拿大总理特鲁多周五（6月3日）说，加拿大政府已经对中国外长王毅训斥一名加拿大记者表示不满。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_north_korea_restaurant_staff_defection" target="bbc-mirror">朝鲜称驻外餐厅员工遭韩国间谍“绑架”</a>
 </h2>
 <p>朝鲜红十字会最新声明中称，韩国情报机构“引诱”了三名餐厅女员工，通过老挝和泰国中转后进入韩国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_shangri-la_dialogue_topics" target="bbc-mirror">新闻解读：香格里拉论坛的四大话题</a>
-</h2>
-<p>中国南海、朝鲜、中美关系和反恐，将很可能成为周五开幕的亚洲安全论坛当中的重点话题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
