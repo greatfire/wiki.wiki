@@ -57,7 +57,7 @@
 </h2>
 <p>中国南海、朝鲜、中美关系和反恐，将很可能成为周五开幕的亚洲安全论坛当中的重点话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>不过主张脱欧的阵营说，英国留在欧盟或许可以让德国获利，“但这并不意味对英国有利。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">希拉里说特朗普当选将是“历史错误”</a>
 </h2>
@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160603_coc_children_independent" target="bbc-mirror">大家谈中国：青少年心理“断乳”还需父母放手</a>
+</h2>
+<p>子已经长成大小伙，妈妈却没有意识到孩子的心理已经悄然变化，仍拿他当小孩子，屡次在儿子洗澡时进出浴室。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_japan_missing_boy_view" target="bbc-mirror">北海道男童失踪：日本作家介绍惩罚文化</a>
 </h2>
 <p>日本北海道的一名7岁男童几天前受父母惩罚而失踪的消息轰动了整个日本，日本青年作家安田峰俊解释了日本父母对子女的教育和惩罚文化。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_el_salvador_baby_swap" target="bbc-mirror">产子遭调换夫妇等待9个月离开萨尔瓦多</a>
 </h2>
 <p>英国男子库什沃斯的萨尔瓦多妻子默西去年在萨尔瓦多一家医院产下一子后被调换，现在他们终于带着自己的亲生儿子返回了在美国得克萨斯的住处。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_china_junefourth_anniversary_taiwan" target="bbc-mirror">由学生发起的台湾六四晚会： “人权是最大公约数”</a>
-</h2>
-<p>六四天安门事件届满27周年前夕，BBC中文网采访两名曾参与主办台湾六四纪念活动的“90后”青年，以及1989年当时在北京天安门广场的王丹、在台湾的政治学者吴介民，观察在中国对台湾关系转变之下，“纪念六四”的意义。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
