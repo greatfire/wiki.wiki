@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0J4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网络封锁引不满 中科院院士要求网开一面</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)这一即兴发言的内容，就是中国的网络监管问题。中国科协机关报《中国科学报》6月1日刊登的
+<a href="http://news.sciencenet.cn//htmlnews/2016/5/347540.shtm" rel="nofollow" target="external" class="icon external">一篇报道</a>记录了此前一天会议现场内的情况。一名年愈七旬的院士发言说："严格的网络监管，对我们搞科研的人来讲，损失是非常大的。其实通过国外的一些网站，我们可以了解很多科技先进国家正在做什么，以及他们把科研成果转化到了什么地步。因此，是不是可以给搞科研的人一点特殊的方便？"</p>
+<p>
+《中国科学报》记者并没有在文章中透露发言院士的姓名，而是接着描述了会场内的反应："会场安静了1秒钟。突然间，掌声四起。坐在他身边的另一位院士接过话筒，高声地继续说道：'在没有比较和认识的情况下，我们想走在世界科技发展的前面，想世界领先，我觉得是非常困难的。'"作者还描绘了其他院士对上述发言纷纷表示支持，"说话声越来越大，会场沸腾了。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19305750/16677959" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16677959_404,00.jpg" alt="Infografik Bildergalerie Chinas Firewall Bild 02" title="被中国当局屏蔽的境外网站远不止这些。"></a>
+<p>被中国当局屏蔽的境外网站远不止这些。</p>
+</div> <p>
+<b>官媒：习近平讲话令院士深受鼓舞</b></p>
+<p>
+这篇报道在5月31日晚间先是刊登在了《中国科学报》的网站上。新浪网、财经网、中华网等中国国内网站也纷纷转发。虽然中国网络管制引发民众不满并非新鲜事，但是这种抱怨由两院院士这般的"体制内"高端人士在公开场合说出口，并且刊登在"体制内"媒体上，近年来并不多见。</p>
+<p>
+不过，新华社等官方媒体对此事只字未提，而是报道了与会院士对习近平的讲话"深感鼓舞"。</p>
+<p>
+本次两院院士大会，同全国科技创新大会、中国科协代表大会一起召开。这也是近年来首次"三会合一"。中国官方媒体因此将此次大会与具有历史意义的1978年全国科技大会相提并论，习近平也在大会上发表了以"为建设世界科技强国而奋斗"的讲话。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5%E4%B8%80%E5%9C%BA%E7%8C%AB%E6%8D%89%E8%80%81%E9%BC%A0%E7%9A%84%E6%B8%B8%E6%88%8F/a-18329997" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国网络审查：一场猫捉老鼠的游戏</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社报道说，该社中英文页面周五在中国大陆无法浏览，原因不明。镜像服务器网站greatfire.org本周也遭袭击。 (20.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%92%E8%81%94%E7%BD%91%E7%AE%A1%E5%88%B6%E6%9D%9F%E7%BC%9A%E5%88%9B%E6%96%B0%E9%80%BC%E8%B5%B0%E4%BC%81%E4%B8%9A/a-18264232" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">互联网管制：束缚创新，逼走企业？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自从习近平掌握最高权力以来，中国对于言论、学术和互联网的管控日渐收紧。而这样的政治手段也需要付出代价，那就是经济创新力受挫，外国企业和商界精英“去意渐浓”。 (17.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E7%BD%91%E7%BB%9C%E5%B0%81%E9%94%81%E9%98%BB%E7%A2%8D%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E4%B8%9A%E5%8A%A1/a-18251892" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟商会：网络封锁阻碍在华欧企业务</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府对于互联网的控制不断收紧。数周以来，用于绕过网络封锁的翻墙软件遭到严重干扰。如今欧盟商会也发出了抱怨，表示在华欧洲企业的运营因网络封锁而受到负面影响。 (12.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>科协机关报婉转呼吁"区别对待"</b></p>
+<p>
+近年来，中国当局的互联网监管机制愈发严格，对境外网站的封锁范围日益扩大。除了海外的新闻网站、社交媒体以外，一些为科技人员提供交流平台的网站也往往会因为关键字自动过滤而遭"误杀"。此外，包括学术文献搜索在内的谷歌服务被禁，也对中国的科技工作者造成了巨大的不便。即便是VPN等各类"翻墙"工具的使用者，近年来也越发面临"翻墙服务"遭当局干扰的困扰。</p>
+<p>
+《中国科学报》报道的末尾也谨慎、婉转地提到了"在科研圈，网络监管一直是个沉重的话题"。作者一方面写"就国家安全而言，网络监管是必要的"，但另一方面也呼吁："出于加快科技发展国际化的目的，是否可以对哪些不涉及敏感内容的纯学术网站予以区别对待？"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0J6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖威胁“依然很高”</a>
 </h2>
 <p>
@@ -37,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izyc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“六四”27周年 各地举行悼念活动</a>
 </h2>
@@ -88,7 +156,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0EC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不懂现代经济的德国经济部长</a>
 </h2>
@@ -214,7 +282,7 @@ Xenia I.的母亲希望，女儿能自我反省向调查人员开口，讲出真
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J00J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">融入法：机会还是限制？</a>
 </h2>
@@ -260,7 +328,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izyd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调显示默克尔支持率下滑</a>
 </h2>
@@ -885,54 +953,6 @@ rechts
 <p>社民党领导人加布里尔与联邦财长朔依布勒峰会后继续交谈</p>
 </div>
 <p>但是迄今尚未决定的是，国家应对公司继承人提供多大的税务优惠。社民党人主张对继承人制定更严格的条例，联盟党则坚持实行宽松的税务优惠，以保护就业岗位。德国企业家联合会则警告，不要给企业施加太大压力，避免让企业面对更严重的官僚。<br><br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iykx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲央行的超宽松货币政策</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据业内人士称，欧洲央行行长德拉吉（Mario Draghi）可能会在央行理事会会议结束后表示，欧盟各国央行3月份才开始采取全面的措施，但是效果还有待观察。据估计，央行主导利率将继续创有史以来最低，保持零增长。</p>
-<p>
-德拉吉先是决定从6月份开始购买公司债券。整个证券购买计划，其中包括国债、抵押贷款和抵押债券，估计总额可达到1.74 万亿欧元并将持续到2017年3月底。</p>
-<p>
-<b>理想值鞭长莫及</b></p>
-<p>
-欧元区各国央行试图通过这项在德国引起争议的证券购买计划，减少对债券的投资，增加对经济界的放贷，以此推动经济发展，提高通货膨胀率。欧洲央行认为当下的通货膨胀率过低。例如4月份，欧元区的物价甚至只上涨了0.2%。而欧洲央行的目标是让物价上涨率达到2%左右，欧洲央行认为这才是经济发展的理想值。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19299791/18659623" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18659623_404,00.jpg" alt="Deutschland EZB Euro Logo in Frankfurt" title="欧洲央行的超宽松货币政策引发争议"></a>
-<p>欧洲央行的超宽松货币政策引发争议</p>
-</div> <p>
-5月份德国物价上涨率只有0.1%，现在情况明显缓和，而石油价格上涨是原因之一。原油最近取得7个月来的首次突破，价格重新恢复到每桶50美元以上。</p>
-<p>
-<b>预计通胀率上涨</b></p>
-<p>
-3月份，欧洲央行曾预计明年通货膨胀率将达到1.3%。如果石油价格继续上涨，通胀率今年就有可能达到1.5%至1.7%。一旦如此，超宽松货币政策的反对派可能会再次要求德拉吉停止实行零利率政策。欧洲央行理事会成员如德国联邦银行行长魏德曼（Jens Weidmann）早就要求欧洲央行避免如此长久的敞开资金闸门，除非万不得已。</p>
-<p>
-现在，石油价格是否继续上涨以及欧洲央行热切期盼的通货膨胀率是否能达到还远未确定。虽然国际能源机构（IEA）认为到2017年可以减轻石油供过于求的状况，但是在油价上涨到每桶50美元之后，首批美国水利压裂公司将能够重新获得收益，因此会阻止价格的上涨趋势。</p>
-<p>
-<b>避免资本市场动荡</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19299791/19206054" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19206054_404,00.jpg" alt="Mario Draghi EZB PK Frankfurt am Main " title="欧洲央行行长德拉吉决定购买公司债券"></a>
-<p>欧洲央行行长德拉吉决定购买公司债券</p>
-</div>
-<p>在维也纳举行的欧洲央行理事会会议目前不会做出任何决定。因为现在就谨慎地发出不久将在欧元区停止超宽松货币政策的信号还为时过早。况且，这些信号很可能会引起资本市场的强烈动荡。例如2013年6月前美联储主席伯南克（Ben Bernanke）暗示美联储可能停止购买债券之后，，就引发了资本市场的一场动荡。</p>
-<p>
-但是现在就不难看出，欧洲央行的货币政策既没有对通货膨胀产生值得一提的影响力，也没有对银行的放贷产生影响，更谈不上影响经济。国际原油价格似乎更能发挥杠杆作用，然而却无法对世界上的任何央行产生影响。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-LINK: http://www.dw.de/dw/article/0,,19295738,00.html</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
