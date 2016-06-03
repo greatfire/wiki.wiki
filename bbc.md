@@ -33,7 +33,7 @@
 </h2>
 <p>加拿大总理特鲁多周五（6月3日）说，加拿大政府已经对中国外长王毅训斥一名加拿大记者表示不满。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_land_rover_lawsuit" target="bbc-mirror">捷豹路虎起诉中国江铃抄袭揽胜极光</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>苹果中国的子公司被北京统计局指为严重失信企业，并被罚款五万元人民币。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_paris_flood_high_alert" target="bbc-mirror">法国洪水：巴黎河流高涨致全城戒备</a>
 </h2>
