@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_missing_boy_found" target="bbc-mirror">日本男孩被父母惩罚独留深山 消失六天后安全寻回</a>
+</h2>
+<p>日本搜救人员相信他们已寻回上周在北海道森林失踪的七岁男孩，男孩情况安全无碍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
 </h2>
 <p>亚洲最大的安全论坛香格里拉论坛周五（6月3日）即将召开，南海、朝鲜和伊斯兰极端主义的问题预计将是讨论重点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_south_china_sea_china" target="bbc-mirror">南海争议：中国吁美方恪守中立承诺</a>
 </h2>
 <p>中国外交部副部长郑泽光表示，在中国南海主权问题上，美国不应该以其盟友的想法为基础制定政策，而应恪守“不选边站”的承诺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_canada_china_wang_reporter" target="bbc-mirror">中国外长王毅到访加拿大 斥责提问人权记者</a>
-</h2>
-<p>中国外交部长王毅周三公开斥责一名向他询问中国人权问题的加拿大记者，指记者不懂得中国及对中国充满偏见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
