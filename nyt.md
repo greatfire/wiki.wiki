@@ -50,13 +50,19 @@
 </h2>
 <p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/saturn-opposition-rings-titan/" target="nyt-mirror">今夜土星冲日，美丽光环肉眼可见</a>
 </h2>
 <p>这个夏天是观赏土星的好时机。土星将在美东时间周五凌晨3点与太阳和地球排成一线，各地子夜时分，人们可以凭借肉眼观测到土星和它的美丽光环。                NASA                NASA飞船“卡西尼”号拍摄的土星图片。                                    NASA                    土卫六的合成图，由NASA飞船“卡西尼”号拍摄。它是土星最大的卫星。                    从天文学的角度来说，火星和水星是5月的主导者。但现在已经到了6月，土星有了展现自己的机会。我们太阳系的“指环王”会在周五清晨冲...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/donald-trump-letters/" target="nyt-mirror">特朗普的秘密武器：亲笔信</a>
+</h2>
+<p>特朗普精通对媒体的操控，常常利用Twitter和电视台来造势和抨击敌手。但他的亲笔信件，却会让反对他的人都为他加分。在信中，特朗普一反常态，变得谦逊而真诚。                                唐纳德·J·特朗普在1984年写给《纽约时报》当时的主编A·M·罗森索(A. M. Rosenthal)的一封信上的签名。                在一封信里，唐纳德·J·特朗普(Donald J. Trump)怒斥有损市容的热狗小贩给他钟爱的第五大道带来了危机。“把番茄酱和芥末撒得满人行道都是，”他写道，“简直有失体统。”在另一封短信里，他把年轻的妻子唤作“我的小心肝儿...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/c03hu-obit/" target="nyt-mirror">时报档案：1989年胡耀邦讣告</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊尔争执不休</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，声称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但是大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/xi-jinping-chinas-president-unexpectedly-meets-with-north-korean-envoy/" target="nyt-mirror">习近平出人意料会见朝鲜特使</a>
-</h2>
-<p>在朝鲜明确表示不放弃发展核武之后，习近平出人意料地会见李洙墉。新华社报道，李向习转达了金正恩的友好口信。习近平表示希望半岛各方冷静克制。                Jason Lee/Reuters                中国国家主席习近平（右）在北京。他据称告诉一名朝鲜特使，中国正在寻求朝鲜半岛的“和平稳定”。                北京——中国国家主席习近平周三在这里会见了来访的朝鲜高级特使。北京对朝鲜核武器计划的担忧让双边关系受到影响，这次会见看来是紧张气氛的轻微解冻。朝鲜发射远程弹道导弹试验未能成功的第二天，习近平对朝鲜特使李洙墉表示欢迎。就在他们会面之前，有消息称...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
