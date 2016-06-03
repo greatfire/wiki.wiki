@@ -69,7 +69,7 @@
 </h2>
 <p>随着南海局势日趋紧张，周边国家的军费开支将在未来四年内激增25%。中国、越南和印尼等均有大幅增加军费计划。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160603_fooc_chile_mountains_telescope" target="bbc-mirror">记者来鸿：高原上的天眼阵</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>连场暴雨席卷欧洲，预报指塞纳河河面将在周五上涨至比平常高出六米，巴黎市已经进入高度戒备状态。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_panama_canal_taiwan_tsai" target="bbc-mirror">巴拿马副外长:“台湾总统”将出席运河扩建竣工仪式</a>
 </h2>
