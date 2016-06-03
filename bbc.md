@@ -105,7 +105,7 @@
 </h2>
 <p>中国南海、朝鲜、中美关系和反恐，将很可能成为周五开幕的亚洲安全论坛当中的重点话题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
 </h2>
