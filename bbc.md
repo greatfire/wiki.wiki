@@ -51,7 +51,7 @@
 </h2>
 <p>一项调查显示，去年英国男童每周所得零用钱比女童要高13%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160603_press_scs_military_spending" target="bbc-mirror">南海军费攀升 钢产过剩新核心争议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>日本搜救人员相信他们已寻回上周在北海道森林失踪的七岁男孩，男孩情况安全无碍。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_north_korea_restaurant_staff_defection" target="bbc-mirror">朝鲜称驻外餐厅员工遭韩国间谍“绑架”</a>
 </h2>
