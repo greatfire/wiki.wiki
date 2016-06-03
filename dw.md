@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0J6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖威胁“依然很高”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）6月10日，2016足球欧锦赛即将在法国巴黎揭幕，恐惧感也随之而来。对德国球迷也如此。如果他们在柏林勃兰登堡门或德国其他公共场合观看直播时，许多人可能会有一种危机感。去年11月，法国队和德国队进行友谊赛时，巴黎发生的恐袭仍历历在目。尤其是最近德国警方在北威州、勃兰登堡州和巴符州逮捕三名恐怖组织嫌犯之后。</p>
+<p>
+周五（6月3日），德国内政部发言人约翰内斯·德莫斯（Johannes Dimroth）描述称，德国目前危险程度"依然很高"。在谈及即将到来的欧锦赛时，德莫斯说，联邦和州政府在制定赛事期间的安保方案时进行了"长时间"的讨论。因为这其中不仅涉及伊斯兰极端势力，还涉及足球流氓。近年来，足球流氓袭击事件中最严重的一起是：1998年法国世界杯比赛期间，法国警察尼维尔(Daniel Nivel)在制止一次德国足球流氓的暴力活动时受重伤。</p>
+<p>
+内政部发言人德莫斯还表示，公共场合提供赛事直播必须确保当地有足够的安全力量。德国联合反恐中心（ GTAZ）将制定赛事期间的危险等级。</p>
+<p>
+<b>杜塞尔多夫："决不能放松警惕"</b></p>
+<p>
+尽管周四（6月2日）警方进行了逮捕行动，但对危险程度进行重新评估还"为时过早"。据媒体报道，两名叙利亚嫌犯应该是以难民身份进入德国的。德国内政部发言人德莫斯强调，安全机构将以"极大的认真程度"对进入德国的难民进行检查。自今年年初以来，对所有入境德国的难民都实行登记。而在难民危机一开始还是另一番景象。</p>
+<p>
+同时，杜塞尔多夫市长托马斯·盖泽尔（Thomas Geisel）提醒要谨慎对待。截至目前的调查发现，恐怖组织嫌犯计划在杜塞尔多夫老城的酒吧商业区实施恐怖袭击。盖泽尔周五在德国电视一台警告，"公共场所我们决不能放松警惕。"</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Izyc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“六四”27周年 各地举行悼念活动</a>
 </h2>
 <p>
@@ -458,7 +480,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izlm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国公布IS恐怖嫌疑犯详情</a>
 </h2>
@@ -911,95 +933,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
 LINK: http://www.dw.de/dw/article/0,,19295738,00.html</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IylP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">充满争议的议案</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)土耳其总统埃尔多安近日在同德国总理默克尔通电话时威胁称，如果德国议会按照既定计划进行表决，两国外交关系将面临严重后果。新近上任的土耳其总理耶伊尔德勒姆(Binali Yildirim)也表示，德国联邦议会的这一议案"可笑"、"完全是凭空捏造"。</p>
-<p>
-历史学家则认为，在一个多世纪前的屠杀中，将近150万亚美尼亚人以及其他奥斯曼帝国境内的基督教少数民族遭到杀害。按照国际法学家的观点，有目的、成体系地进行屠杀，就已经构成了种族屠杀。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299819/19283156" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19283156_404,00.jpg" alt="Türkei Ankara Präsident Recep Tayyip Erdogan" title="总统埃尔多安不承认那是种族屠杀"></a>
-<p>总统埃尔多安不承认那是种族屠杀</p>
-</div> <p>
-土耳其官方则反对这种看法。总统埃尔多安虽然在去年为一个世纪前的亚美尼亚人遭受的苦难进行了道歉，但他并没有承认那是种族屠杀。</p>
-<p>
-而德国议会的议案则是这样表述的："亚美尼亚人的命运是大规模屠杀、种族清洗、驱逐、种族屠杀的历史典型案例，以可怕的方式呈现了20世纪的历史。"</p>
-<p>
-就在一年前，德国总统高克也几乎做了相同的表态；不过当时忌惮于德土双边关系的联邦议会并没有批准通过相关议案。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299819/19299601" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19299601_401,00.jpg" alt="Deutschland Debatte im Bundestag um Anerkennung des Völkermordes durch die Türkei an den Armeniern " title="周四的议会辩论现场"></a>
-<p>周四的议会辩论现场</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%B9%B6%E9%9D%9E%E5%90%88%E9%80%82%E7%9A%84%E5%9C%BA%E5%90%88/a-19299699" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：并非合适的场合</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦议院周四对第一次世界大战期间奥斯曼帝国对亚美尼亚人的杀害是否定义为种族屠杀做出表决。德国之声总编Alexander Kudascheff认为这一做法是错误的。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%A7%A3%E8%84%B1%E7%9A%84%E7%A7%98%E5%AF%86%E5%9C%A8%E4%BA%8E%E9%93%AD%E8%AE%B0/a-19299736" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：解脱的秘密在于铭记</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦议院敦促土耳其正视亚美尼亚种族屠杀的历史。德国之声评论员Christoph Strack赞成这一做法，因为德土两国只有理清各自的历史问题，才能为共同的未来扫清路障。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E7%BA%AA%E5%BF%B5100%E5%B9%B4%E5%89%8D%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85/a-18406676" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚美尼亚纪念100年前大屠杀死难者</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>亚美尼亚本周五（4月24日）以默哀仪式开始了盛大纪念活动，悼念100年前在奥斯曼帝国期间遭到屠杀的亚美尼亚人。法俄总统等外国政要也参加了悼念。 (24.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>如今，联邦议会似乎转变了态度。执政党基民盟的议会党团主席格罗瑟-布罗莫(Michael Grosse-Bröhmer)则试图软化立场，他多次强调，尽管土耳其继承了奥斯曼帝国的政权，但是在亚美尼亚种族屠杀问题上，土耳其政府"并没有坐在被告席上"。</p>
-<p>
-不过，土耳其方面却并不是这么看。不论是德国的土耳其人组织，还是土耳其政府，甚至是土耳其反对党都认为，德国议会的议案是要将土耳其置于被告席上。</p>
-<p>
-而德国议会推动这项议案，其实还有另外一个动机：议案中提到，当时的德意志帝国，也对当年的罪行负有连带责任。议案将有助于对那段历史的挖掘与整理。然而在外交争吵的喧嚣中，这一动机几乎被湮没。</p>
-<p>
-议案指出，德意志帝国当时对奥斯曼帝国内针对亚美尼亚人的暴行视而不见，采取了容忍的态度，甚至还为奥斯曼土耳其的杀人机器提供了部分支持。议案写道："德国联邦议会为德意志帝国所扮演的不光彩角色感到遗憾。作为奥斯曼帝国的主要军事盟友，德意志帝国虽然收到了德国外交官、传教士等方面传回的明白无误的信息，但是面对亚美尼亚人遭受有组织的驱逐与灭绝，德国却未曾试图阻止这样的反人类罪行。"</p>
-<p>
-<strong>德土关系正处关键时刻</strong></p>
-<p>
-德国议会挑在这个节骨眼上表决这一议案，给德国政府造成了很大的外交困扰。目前，由德国总理默克尔一手推动的欧盟土耳其难民协议，有效减少了抵达欧洲、德国的难民数量。而土耳其是否会被德国议会激怒、从而撕毁难民协议，目前还无法预测。曾任德国政府人权专员的勒宁(Markus Löning)就在接受德国《每日镜报》等媒体采访时表示："我们应当关注眼下紧迫的问题，不应当进一步恶化与土耳其的关系。"</p>
-<p>
-德国内阁成员也纷纷对亚美尼亚屠杀问题持回避态度。德国总理、副总理、外长将不参加议会的相关辩论。他们分别有其他的日程安排。不过，默克尔总理的一名发言人表示，尽管默克尔无法参加议会辩论及表决，但是"完全支持"这一议案。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19299819/18867421" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18867421_404,00.jpg" alt="Deutschland Die Grünen - Cem Özdemir" title="绿党主席厄兹德米尔尤其积极地推动了此项议案"></a>
-<p>绿党主席厄兹德米尔尤其积极地推动了此项议案</p>
-</div> <p>
-绿党主席厄兹德米尔(Cem Özdemir)尤其积极地推动了此项议案。他警告称，不应该因为"错误地考虑安卡拉的诉求"而贻误了对历史问题的挖掘与整理。还有不少议员则希望，这项议案能够推动土耳其与亚美尼亚的和解进程。全球范围内，目前已经有20个国家认定当年奥斯曼帝国对亚美尼亚人的罪行系"种族屠杀"。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
