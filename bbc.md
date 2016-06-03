@@ -87,7 +87,7 @@
 </h2>
 <p>朝鲜红十字会最新声明中称，韩国情报机构“引诱”了三名餐厅女员工，通过老挝和泰国中转后进入韩国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_shangri-la_dialogue_topics" target="bbc-mirror">新闻解读：香格里拉论坛的四大话题</a>
 </h2>
