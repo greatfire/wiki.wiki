@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/hillary-clinton-donald-trump-foreign-policy/" target="nyt-mirror">希拉里对特朗普外交政策发动猛攻</a>
+</h2>
+<p>为赢得摇摆选民和共和党人的支持，克林顿冒着得罪自由派民主党人的风险，准备对特朗普的外交政策进行一次严厉的评估，可能涉及北约、核政策、穆斯林准入等问题。                Richard Perry/The New York Times                希拉里·克林顿周三在纽瓦克。周四，她将在下周二加利福尼亚州初选前的最后一场竞选活动上发表演讲。                希拉里·克林顿(Hillary Clinton)计划周四对唐纳德·J·特朗普(Donald J. Trump)的外交政策方案进行一次严厉的评估，将这个很有可能成为其共和党对手的人描绘成两党几十年来...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/hong-kong-china-tiananmen/" target="nyt-mirror">纪念六四，香港民运人士谈分歧与矛盾</a>
 </h2>
 <p>数以万计的香港人每年6月4日都要举行烛光集会，悼念死去的民主示威者。但今年，一些人更关注在香港实现更广泛的民主和自治。政界人士和学生分享了民主运动中的分歧。                Lam Yik Fei for The New York Times                李卓人，立法会议员、抗议领袖                                    Lam Yik Fei for The New York Times                    黄洋达，社会活动人士                                        La...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160602/mikhail-gorbachev-interview-vladimir-putin/" target="nyt-mirror">晚年戈尔巴乔夫：俄罗斯需要更多民主</a>
 </h2>
 <p>戈尔巴乔夫是终结冷战的功臣，但一些俄罗斯人说他是颠覆苏联的罪犯。面对诟病，年过八旬的戈尔巴乔夫仍不断发表关于民主的言论，但他谴责叶利钦明显多过抨击普京。                James Hill for The New York Times                上月，米哈伊尔·S·戈尔巴乔夫在其位于莫斯科的办公室里。“我反复强调，俄罗斯需要更多的民主，”他说。                莫斯科——近几个月来，许多知名的公众人物都坚称：俄罗斯应该正式宣布，米哈伊尔·S·戈尔巴乔夫(Mikhail S. Gorbachev)是促使苏联解体的罪犯。这些人中至少有一位与弗拉基米...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160602/cc02huawei/" target="nyt-mirror">华为被美国商务部行政传唤，事关与朝鲜伊朗贸易</a>
-</h2>
-<p>时报独家报道：美国商务部已向华为发出行政传唤，调查华为对朝鲜、伊朗、古巴等国家的出口情况。美国怀疑华为将美国通讯技术转卖给上述国家。                Aly Song/Reuters                华为是电信设备的主要供应商，2014年报告的利润额大约为600亿美元。                据《纽约时报》独家报道，美国商务部已向中国通讯设备巨头华为公司发出行政传唤，要求华为提供过去五年向朝鲜、伊朗、叙利亚、古巴和苏丹出口的全部信息，配合有关美国对通讯技术出口限制的调查。美国对叙利亚和伊朗等国有技术禁运。商务部的调查旨在查明华为是否违反了美国的禁运，把美国技...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
