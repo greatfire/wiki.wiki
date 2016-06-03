@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政挑战美国工作狂文化</a>
+</h2>
+<p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/saturn-opposition-rings-titan/" target="nyt-mirror">今夜土星冲日，美丽光环肉眼可见</a>
 </h2>
 <p>这个夏天是观赏土星的好时机。土星将在美东时间周五凌晨3点与太阳和地球排成一线，各地子夜时分，人们可以凭借肉眼观测到土星和它的美丽光环。                NASA                NASA飞船“卡西尼”号拍摄的土星图片。                                    NASA                    土卫六的合成图，由NASA飞船“卡西尼”号拍摄。它是土星最大的卫星。                    从天文学的角度来说，火星和水星是5月的主导者。但现在已经到了6月，土星有了展现自己的机会。我们太阳系的“指环王”会在周五清晨冲...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160601/c01lchina/" target="nyt-mirror">中国驻美新闻参赞回应时报南海社论</a>
 </h2>
 <p>南海不应变成地缘政治棋盘。我们希望美国扮演一个负责任的角色，发挥建设性作用，推动对话和谈判，而不是炫耀自己的实力。——朱海权致编辑：兹就《在南海比试胆量》（5月21日社论）一文回应如下：中国维护南海诸岛主权的行动属于行使合法权益。二战后，根据《开罗宣言》(Cairo Declaration)和《波茨坦公告》(Potsdam Proclamation)，中国恢复了对南沙群岛和西沙群岛的主权。但在70年代，某些国家开始非法侵占南沙群岛的一些岛礁。直接当事国举行谈判协商是解决争议的唯一途径。中国已同14个陆地邻国中的12个签订了边界条约。在南海问题上也应采取同样的做法。在寻求外交解决途径的同时，中国...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160601/t01wit-iphone/" target="nyt-mirror">你得工作多久才买得起一部iPhone？</a>
-</h2>
-<p>收入水平不同，不同城市的消费者为购买一部Iphone需要付出的劳动时间也不尽相同：在收入最高的苏黎世只需工作20.6个小时，在北京则长达218小时。                    Cari Vander Yacht and Erik Blad                                        苹果iPhone无处不在，从纽约到伦敦，再到基辅，人们都着魔般地使用它。但就算是在世界上最富裕的一些城市，消费者购买它的能力也是千差万别。原因和iPhone售价关系并不大，而在于人们的收入不同，从而造就了这种差别。就拿纽约和伦敦做一个比较。两座城市的居民都投入大量时间工...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
