@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0EC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不懂现代经济的德国经济部长</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)中国企业美的欲收购德国工业机器人制造商、行业领军者库卡，这一消息本周引起了德国、欧盟政界的关注。德国副总理、经济部长加布里尔(Sigmar Gabriel)周二表态说，"在库卡问题上，他希望看到其他来自德国或者欧洲投资要约。他表示，毕竟库卡拥有专业技术、担负着推动德国经济现代化的使命。"</p>
+<p>
+《南德意志报》以"加布里尔不懂现代经济"为题，刊发评论，认为谁都不需要像经济部长加布里尔这样的"拯救者"。</p>
+<p>
+"经济部长加布里尔为什么没有意识到，根本没有人喜欢他的有关拯救库卡免于被中国人收购的建议？即便在经济界也没人喜欢他的建议。没有人想要通过竞标的方式，阻止将代表未来的科技售往中国。库卡的老总不想接受加布里尔的保护，库卡的大股东也并没有感到紧张。而像西门子这样的企业，已经拒绝了加布里尔的竞标库卡的提议。"</p>
+<p>
+"中国人想要拿走德国机械制造业的明珠，这可能会令人感到不爽。但是加布里尔想要让其他德国企业出于团结而与中国收购者竞标，这种做法暴露了德国经济部长对现代经济缺乏必要的了解。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两周前中国家电制造商美的宣布，有意增持德国机器人制造企业库卡股份。如今，欧盟和德国政府内部均传出反对声音。而中国外交部随后表示，正常商业活动不应该被政治化。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%AF%B9%E7%BE%8E%E7%9A%84%E5%A2%9E%E6%8C%81%E8%A1%A8%E7%A4%BA%E4%B9%90%E8%A7%82/a-19286527" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁对美的增持表示乐观</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国机器人制造业领头羊库卡总裁对中国美的集团拟增持其股份表示乐观。他认为，中国伙伴将能帮助库卡达成其战略目标，并助其进军中国市场。 (27.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9F%8F%E6%9E%97%E8%AF%A5%E4%B8%8D%E8%AF%A5%E5%AE%B3%E6%80%95%E5%8D%96%E5%BA%93%E5%8D%A1/a-19303093" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：柏林该不该害怕卖库卡？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着中国在德投资的增加，德方的顾虑与考量也多了起来。《商报》发表评论，反对向美的出售库卡股权，认为这可能给德国经济带来威胁。《新苏黎世报》文章则不认同这个观点，称德方应该利用这个商业机会为自己争取砝码。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"一方面，加布里尔根本就不能组织竞标--这应该是经济界自己的事情。另一方面，没有投资者会蠢到去惹怒中国人，他们将来还想要和中国人做生意。此外，当代全球经济的资本跨境自由流动，德国拜尔要收购美国孟山都，总统奥巴马也并没有干预。"</p>
+<p>
+"加布里尔的提议暴露了他对经济产业政策的理解依然停留在过去。他想要介入、主导经济，而不是为企业发展提供框架。作为社民党主席，加布里尔代表了一种落后的政治，而非面向未来。加布里尔没有意识到德国经济几十年来的成功秘诀：和法国不同，德国的政界并不直接干预经济。"</p>
+<p>
+"德国经济需要的不是柏林高官们拍脑袋的主意，而是面向未来、促进科技发展的经济政策。这包括对研发工作的税收激励、加大对教育系统的拨款，以及进一步扩建基础设施。然而，正是在数字基础设施领域，德国存在着巨大的不足。对德国经济竞争力构成威胁的，并非是那些被认为不怀好意的、想要收购德国企业的中国人。真正的威胁是踌躇不前的数字基础设施建设。这才应该是德国经济部长应该做的事。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19305448/18966951" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18966951_401,00.jpg" alt="USA Harry B. Harris vor der Karte der Yongshu Jiao Insel aus der Spratly-Gruppe" title="美国太平洋舰队司令哈里斯正在展示南沙永暑礁扩建工程的卫星图(2015年9月)"></a>
+<p>美国太平洋舰队司令哈里斯正在展示南沙永暑礁扩建工程的卫星图(2015年9月)</p>
+</div> <p>
+瑞士《金融经济报》则就南海岛礁争端背后的中美地缘政治较量刊发了评论。文章以"南中国海上拼肌肉"为题，认为面对日益将战略重心转向亚洲地区的美国，中国可能会进一步加快扩充军备的步伐。</p>
+<p>
+"这一切都让人想起一战前，德国与英国的较量。当时，经济以及军事上迅速崛起的德国欲挑战英国在海洋上的霸权。和如今中美两国一样，当时的德国与英国也有着紧密的经贸关系；但两国依然展开了军备竞赛，并且在国际外交舞台上各自争取盟友。"</p>
+<p>
+"德英两国的军队则为极端情况做好了准备。1914年，奥匈帝国偏远省份的一起袭击事件，就足以成为开战的理由，并引发了不可阻止的链式反应。当然，这并不意味着历史将在如今的远东地区重演。中美两个核国家都知道，武装冲突将给两国乃至全世界带来致命后果。"</p>
+<p>
+文章随后盘点了美国正在拉拢的亚太地区盟友，并指出，作为回应，中国可能会加快扩军步伐。</p>
+<p>
+"这会让五角大楼愈发感到紧张。在许多美国'鹰派'人士看来，美中两国迟早会爆发武装冲突。而现在，美国抢在中国军力逐渐赶上之前就先挑起冲突的概率则进一步上升。"</p>
+<p>
+"这当然只是一种虚幻的猜测。但是，如果外交层面上不能很快化解南中国海的争端，就不能避免令人忧心的后果。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J07Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案："聊天记录"透露新线索？</a>
 </h2>
 <p>
@@ -935,47 +1011,6 @@ rechts
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iyk4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：解脱的秘密在于铭记</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）犹太民族有这样一句至理名言："越想忘记，精神上的流亡就越是漫长，而解脱的秘密就在于铭记。"前德国联邦总统魏兹泽克（Richard von Weizsäcker）将它用在了纪念二战结束40周年的讲稿里，1985年5月8日在当时波恩的联邦议院的那场演讲令人至今难以忘怀。</p>
-<p>
-人必须要正视自己的历史。不仅个人，民族也是如此。几天前，德国总理默克尔和法国总统奥朗德还共同出席了在凡尔登战役阵亡士兵墓前的纪念仪式。</p>
-<p>
-而这句呼吁人们抱着正直的心态回忆历史的犹太智慧名言，也完全可以有理有据地用在对待亚美尼亚大屠杀这个问题上，在100年前的奥斯曼帝国，多达150万名亚美尼亚人遭到屠杀毁灭。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19299736/18376544" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376544_404,00.jpg" alt="Strack Christoph Kommentarbild App" title="本文作者Christoph Strack"></a>
-<p>本文作者Christoph Strack</p>
-</div>
-<p>从1915年4月开始的这场种族屠杀，造成了数以万计的牺牲者，其中绝大多数都是东正教基督徒，包括亚美尼亚人、阿拉米人、亚述人还有本都希腊人。"他们的命运是20世纪各种可怕的大规模屠杀、种族清洗、驱逐--简言之就是种族屠杀历史的见证"，由联盟党和社民党联合向联邦议院提交的表决申请中这样写道。</p>
-<p>
-在联盟党、社民党和绿党的支持下，联邦议院将会把这一事件定义为"种族屠杀"。这是正确的。多年来，德国议会一直在对1915/16年发生的这一事件进行研究讨论。而最终的表决从去年4月拖延了一年，直到今年6月的第一个周四，也就是6月2日。而"种族屠杀"这个词汇也出现在申请文件的正式标题中。</p>
-<p>
-<b>"德国在其中扮演的不光彩角色"</b></p>
-<p>
-这份文件还直接（比之前更为明确）提到了当时德国所扮演的角色。"联邦议院对德国帝国在其中扮演的不光彩角色，作为奥斯曼帝国的主要军事同盟，在掌握了明确信息的情况下，仍然没有尝试阻止这一反人类罪行。"这种"马后炮"有什么用呢？这说明，历史的大是大非不会因为几年或者几十年的时间流逝就被冲淡了界限。而如今在叙利亚和伊拉克发生的一切就是血淋淋的例子。</p>
-<p>
-还有一个细节显示，德国议会希望通过回忆的道路促成一对宿敌关系的正常化。2009年10月10日，土耳其和亚美尼亚签署了建立外交关系和开放边界的协议文书，当时作为两个充满历史积怨的国家关系正常化的里程碑式时刻受到欢呼。然而，这些协议文书却至今没有被议会表决通过，两边都没有。而德国联邦议院这次的表决文件也敦促土耳其和亚美尼亚议会尽快批准协议，这样才有望在一条历史悠久的冲突线上建立起全新的关系。</p>
-<p>
-是的，联邦议院的这次表决选在了一个外交角度来看极为不利的时机。包括波默曼的打油诗事件，欧盟土耳其在难民问题上的交易，还有作为交易一部分的土耳其公民入境欧盟免签问题，都给双边关系蒙上了阴影。</p>
-<p>
-<b>威胁不是正路</b></p>
-<p>
-然而，从外交角度来看总有不合适的时机出现，这也是土耳其方面造成的。一些联邦议员表示自己受到了威胁，这样的做法不管在什么议题上都是行不通的。谁也没有想要把这些前人的罪行归咎于后辈身上，只是希望这些后辈承担起责任，不能只讲述祖先的光辉英雄历史，也要了解其黑暗面。然后才能走到下一步："解脱的秘密就在于铭记。"只要记住历史，就自由了。</p>
-<p>
-所以，德国联邦议院这个表决是正确的。提醒德国人，也提醒土耳其人记住历史。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
