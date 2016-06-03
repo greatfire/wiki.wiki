@@ -39,7 +39,7 @@
 </h2>
 <p>中国南海、朝鲜、中美关系和反恐，将很可能成为周五开幕的亚洲安全论坛当中的重点话题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">美国大选：希拉里说特朗普当选将是“历史错误”</a>
 </h2>
 <p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_france_germany_flood" target="bbc-mirror">法国水灾：巴黎周五将关闭卢浮宫</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_huawei" target="bbc-mirror">美国要求华为提供出口朝鲜伊朗等国信息</a>
 </h2>
