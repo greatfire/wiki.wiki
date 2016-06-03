@@ -45,7 +45,7 @@
 </h2>
 <p>加拿大总理特鲁多周五（6月3日）说，加拿大政府已经对中国外长王毅训斥一名加拿大记者表示不满。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_land_rover_lawsuit" target="bbc-mirror">捷豹路虎起诉中国江铃抄袭揽胜极光</a>
 </h2>
