@@ -21,7 +21,7 @@
 </h2>
 <p>巴拿马运河河道拓宽与巨型船闸工程即将在6月26日举行竣工启用仪式，巴拿马政府证实台湾总统蔡英文将出席该世纪航运盛会，中国方面则没有任何回应。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_missing_boy_found" target="bbc-mirror">日本男孩被父母惩罚独留深山 消失六天后安全寻回</a>
 </h2>
