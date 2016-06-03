@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_iran_us_bbc" target="bbc-mirror">颠覆官方叙事 伊朗领袖称BBC“伪造”报道</a>
+</h2>
+<p>伊朗最高领袖批驳一则英国广播公司（BBC）的揭秘报道。报道说在伊朗革命前，霍梅尼和美国总统就有秘密接触。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_64_taiwan_tsai_us_speech" target="bbc-mirror">台总统蔡英文将在社交媒体上发“六四感言”</a>
 </h2>
 <p>台湾总统蔡英文周六（6月4日）将在就任后首次在社交媒体脸书上“针对六四提出两岸关系的看法”，引起关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_panama_canal_taiwan_tsai" target="bbc-mirror">巴拿马副外长:“台湾总统”将出席运河扩建竣工仪式</a>
 </h2>
 <p>巴拿马运河河道拓宽与巨型船闸工程即将在6月26日举行竣工启用仪式，巴拿马政府证实台湾总统蔡英文将出席该世纪航运盛会，中国方面则没有任何回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_missing_boy_found" target="bbc-mirror">日本男孩被父母惩罚独留深山 消失六天后安全寻回</a>
-</h2>
-<p>日本搜救人员相信他们已寻回上周在北海道森林失踪的七岁男孩，男孩情况安全无碍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
