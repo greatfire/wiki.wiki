@@ -134,7 +134,7 @@
 </h2>
 <p>特朗普也许不是希特勒，但欧美国家再次面临经济萧条和贫富分化引发的矛盾，反体制、反精英怒潮不禁让人想起30年代魏玛共和国那段历史。                    Vera Tammen                    约亨·比特纳                    德国汉堡——我们德国人永远也无法摆脱近代历史的创伤。而在今天，当我们放眼欧洲大陆和大西洋对岸，这一点变得比任何时候都更加清楚了。上世纪30年代在这里发生的事，和今天有着太多不同。唐纳德·J·特朗普(Donald J. Trump)和奥地利的诺伯特·霍费尔(Norbert Hofer)，无疑也不是阿道夫·希特勒(Ado...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160602/treasury-imposes-sanctions-on-north-korea/" target="nyt-mirror">美国对朝鲜实施金融制裁，中国银行或受影响</a>
 </h2>
