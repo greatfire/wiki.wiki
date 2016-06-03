@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_canada_china_dissatisfaction" target="bbc-mirror">中国外长训斥记者后加拿大政府表示不满</a>
+</h2>
+<p>加拿大总理特鲁多周五（6月3日）说，加拿大政府已经对中国外长王毅训斥一名加拿大记者表示不满。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_land_rover_lawsuit" target="bbc-mirror">捷豹路虎起诉中国江铃抄袭揽胜极光</a>
 </h2>
 <p>英国捷豹路虎以涉嫌抄袭路虎揽胜极光车型起诉中国江铃汽车。</p>
@@ -27,13 +33,19 @@
 </h2>
 <p>7岁的北海道男童田野冈大和在失踪6天后获救后，他的父亲田野冈贵之对记者说对儿子非常抱歉，对给许多人带来的麻烦也很抱歉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_internet_monitoring_academic" target="bbc-mirror">中国院士发声 呼吁网络监管“区别对待”</a>
 </h2>
 <p>中国网络封锁加监管，科学院有院士发问科研网络监管能否“网开一面”，引起了媒体关注。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_pay" target="bbc-mirror">英国与欧盟：去留争议之三 —— 工作薪酬</a>
+</h2>
+<p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_boy_survive" target="bbc-mirror">日本“失踪”男孩为何能独自撑过六天？</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>因为强烈地震受损的日本熊本机场恢复了国际线的服务，当地观光部门拿着“感谢台湾”横幅欢迎来自台湾的第一班客机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160603_fish_eat_plastic" target="bbc-mirror">研究表明：幼鱼像儿童爱吃快餐一样爱吃塑料</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_shangri-la_dialogue_topics" target="bbc-mirror">新闻解读：香格里拉论坛的四大话题</a>
 </h2>
 <p>中国南海、朝鲜、中美关系和反恐，将很可能成为周五开幕的亚洲安全论坛当中的重点话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
-</h2>
-<p>亚洲最大的安全论坛香格里拉论坛周五（6月3日）即将召开，南海、朝鲜和伊斯兰极端主义的问题预计将是讨论重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_uk_eu_referendum_merkel" target="bbc-mirror">欧盟公投前夕 默克尔促英国留在欧盟</a>
-</h2>
-<p>不过主张脱欧的阵营说，英国留在欧盟或许可以让德国获利，“但这并不意味对英国有利。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
