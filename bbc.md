@@ -33,7 +33,7 @@
 </h2>
 <p>苹果中国的子公司被北京统计局指为严重失信企业，并被罚款五万元人民币。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_paris_flood_high_alert" target="bbc-mirror">法国洪水：巴黎河流高涨致全城戒备</a>
 </h2>
