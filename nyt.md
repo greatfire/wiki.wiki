@@ -134,7 +134,7 @@
 </h2>
 <p>美国财政部周三认定朝鲜为主要洗钱国，将采取措施在国际金融领域进一步孤立朝鲜。近期亚洲国家银行遭黑客攻击，疑是朝鲜所为。新制裁可能影响与朝鲜有业务的中国银行。                Kyodo, via Reuters                朝鲜平壤的民众庆祝今年1月的一次炸弹试验。                                    Korean Central News Agency, via Agence France-Presse — Getty Images                    朝鲜在今年4月进行的一次导弹试验。           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160527/c27db-swift/" target="nyt-mirror">亚洲多家银行遭网络攻击，疑是朝鲜所为</a>
 </h2>
