@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_travel" target="bbc-mirror">英国与欧盟：去留争议之二 —— 旅行侨居</a>
+</h2>
+<p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_indonesia_empty_exhibition" target="bbc-mirror">印尼艺术家空屋推展览 观众一头雾水</a>
 </h2>
 <p>六位印度尼西亚艺术家推出一场没有任何画作或装置的展览，来看展览的观众发现展室是空的之后，感到震惊和困惑。</p>
@@ -44,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_pocket_money" target="bbc-mirror">零用钱大比拼 英国男孩比女孩“手头更宽绰”</a>
 </h2>
 <p>一项调查显示，去年英国男童每周所得零用钱比女童要高13%。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160603_press_scs_military_spending" target="bbc-mirror">南海军费攀升 钢产过剩新核心争议</a>
+</h2>
+<p>随着南海局势日趋紧张，周边国家的军费开支将在未来四年内激增25%。中国、越南和印尼等均有大幅增加军费计划。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_france_germany_flood" target="bbc-mirror">法国水灾：巴黎周五将关闭卢浮宫</a>
 </h2>
 <p>因为暴雨造成塞纳河水位不断上涨，巴黎本周五（6月3日）将关闭世界上参观人数最多的博物馆卢浮宫。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_eu_referendum_education" target="bbc-mirror">英国与欧盟：去留争议之一 —— 教育科研</a>
-</h2>
-<p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_huawei" target="bbc-mirror">美国要求华为提供出口朝鲜伊朗等国信息</a>
-</h2>
-<p>美国《纽约时报》报道说，美国商务部发出行政传唤，要求中国通讯设备巨头华为公司提供过去5年向5个国家出口的信息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
