@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_north_korea_restaurant_staff_defection" target="bbc-mirror">朝鲜称驻外餐厅员工遭韩国间谍“绑架”</a>
+</h2>
+<p>朝鲜红十字会最新声明中称，韩国情报机构“引诱”了三名餐厅女员工，通过老挝和泰国中转后进入韩国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_shangri-la_dialogue_topics" target="bbc-mirror">新闻解读：香格里拉论坛的四大话题</a>
+</h2>
+<p>中国南海、朝鲜、中美关系和反恐，将很可能成为周五开幕的亚洲安全论坛当中的重点话题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
 </h2>
 <p>亚洲最大的安全论坛香格里拉论坛周五（6月3日）即将召开，南海、朝鲜和伊斯兰极端主义的问题预计将是讨论重点。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_religious_freedom_report_xinjiang" target="bbc-mirror">新疆官员：斋月期间餐厅歇业不受干涉</a>
 </h2>
 <p>中国政府发布白皮书称“新疆的宗教信仰自由状况是过去任何一个历史时期都无法比拟的”。流亡组织世维会呼吁美国在中美战略与经济对话期间向北京施压。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_thailand_china_uighurs_deportation" target="bbc-mirror">泰国官员：维吾尔人将被遣返至中国</a>
-</h2>
-<p>泰国官员指，将会按照原本计划遣返面临刑事检控的中国籍维吾尔人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_south_china_sea_china" target="bbc-mirror">南海争议：中国吁美方恪守中立承诺</a>
-</h2>
-<p>中国外交部副部长郑泽光表示，在中国南海主权问题上，美国不应该以其盟友的想法为基础制定政策，而应恪守“不选边站”的承诺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
