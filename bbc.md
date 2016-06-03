@@ -27,7 +27,7 @@
 </h2>
 <p>六位印度尼西亚艺术家推出一场没有任何画作或装置的展览，来看展览的观众发现展室是空的之后，感到震惊和困惑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_kumamoto_taiwan_flight" target="bbc-mirror">日本熊本机场打横幅欢迎台湾高雄航班</a>
 </h2>
