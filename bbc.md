@@ -27,7 +27,7 @@
 </h2>
 <p>日本搜救人员相信他们已寻回上周在北海道森林失踪的七岁男孩，男孩情况安全无碍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_north_korea_restaurant_staff_defection" target="bbc-mirror">朝鲜称驻外餐厅员工遭韩国间谍“绑架”</a>
 </h2>
