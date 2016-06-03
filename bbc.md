@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_eu_referendum_polling_cards" target="bbc-mirror">去留欧盟公投：数千张投票卡错寄给了非选民</a>
+</h2>
+<p>英国选举委员会说，“软件问题”导致了出错，并将投票卡发到了不符合投票资格的一些欧盟国家公民手中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_iran_us_bbc" target="bbc-mirror">颠覆官方叙事 伊朗领袖称BBC“伪造”报道</a>
 </h2>
 <p>伊朗最高领袖批驳一则英国广播公司（BBC）的揭秘报道。报道说在伊朗革命前，霍梅尼和美国总统就有秘密接触。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国网络封锁加监管，科学院有院士发问科研网络监管能否“网开一面”，引起了媒体关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_pay" target="bbc-mirror">英国与欧盟：去留争议之三 —— 工作薪酬</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>瑞典研究人员说，海里的鱼苗爱吃塑料就像儿童喜欢吃不健康的快餐一样。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_pocket_money" target="bbc-mirror">零用钱大比拼 英国男孩比女孩“手头更宽绰”</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>随着南海局势日趋紧张，周边国家的军费开支将在未来四年内激增25%。中国、越南和印尼等均有大幅增加军费计划。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160603_fooc_chile_mountains_telescope" target="bbc-mirror">记者来鸿：高原上的天眼阵</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_paris_flood_high_alert" target="bbc-mirror">法国洪水：巴黎河流高涨致全城戒备</a>
 </h2>
 <p>连场暴雨席卷欧洲，预报指塞纳河河面将在周五上涨至比平常高出六米，巴黎市已经进入高度戒备状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_panama_canal_taiwan_tsai" target="bbc-mirror">巴拿马副外长:“台湾总统”将出席运河扩建竣工仪式</a>
-</h2>
-<p>巴拿马运河河道拓宽与巨型船闸工程即将在6月26日举行竣工启用仪式，巴拿马政府证实台湾总统蔡英文将出席该世纪航运盛会，中国方面则没有任何回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

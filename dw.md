@@ -105,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izyc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“六四”27周年 各地举行悼念活动</a>
 </h2>
@@ -156,7 +156,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0EC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：不懂现代经济的德国经济部长</a>
 </h2>
@@ -282,7 +282,7 @@ Xenia I.的母亲希望，女儿能自我反省向调查人员开口，讲出真
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J00J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">融入法：机会还是限制？</a>
 </h2>
@@ -328,7 +328,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izyd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调显示默克尔支持率下滑</a>
 </h2>
