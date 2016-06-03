@@ -87,13 +87,13 @@
 </h2>
 <p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
 </h2>
 <p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_nepal_lake_drain" target="bbc-mirror">尼泊尔为防止珠峰冰湖决堤动用军队泄洪</a>
 </h2>
@@ -113,6 +113,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160602_china_junefourth_anniversary_taiwan" target="bbc-mirror">由学生发起的台湾六四晚会： “人权是最大公约数”</a>
+</h2>
+<p>六四天安门事件届满27周年前夕，BBC中文网采访两名曾参与主办台湾六四纪念活动的“90后”青年，以及1989年当时在北京天安门广场的王丹、在台湾的政治学者吴介民，观察在中国对台湾关系转变之下，“纪念六四”的意义。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160602_press_review" target="bbc-mirror">英媒：中国学者公开信要求加强马克思教育</a>
 </h2>
 <p>这些学者致信中国教育部，敦促北京在大学的经济课中加强马克思理论教育。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_boe_new_notes" target="bbc-mirror">英格兰银行首次发行面值5英镑塑料钞票</a>
 </h2>
 <p>英格兰银行随后还会发行面值为10英镑和20英镑的塑料钞票，将分别在2017年和2020年进入流通。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160602_fooc_sickly_choice_usa-voters" target="bbc-mirror">记者来鸿：滚雷轰鸣看美国难以下咽的选择</a>
-</h2>
-<p>国殇日，百万摩托车华府游行纪念阵亡将士。大选年，超级大国美国的选民竟然面临如此倒胃口的选择：两害相权取其轻？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

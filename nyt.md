@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160603/huawei-technologies-subpoena-iran-north-korea/" target="nyt-mirror">美国政府传唤华为，中美技术安全猜疑日深</a>
+</h2>
+<p>美国怀疑华为向伊朗、朝鲜、古巴等国家出口美国技术，向华为发出了行政传票。中美两国在信息技术与网络完全方面的矛盾日益加深，两国科技企业都卷入了地缘政治。                Aly Song/Reuters                通讯设备领域的大型供应商华为在2014年的营收约为600亿美元。                香港——华为之所以逐渐成为中国最成功的国际技术公司，部分原因在于它开拓了包括英国、印度和肯尼亚在内的多种多样的市场。不过，它也进入了叙利亚和伊朗这样的市场。美国官方对叙利亚限制销售可能被用来侵犯人权的技术产品，而对伊朗实施的制裁直到最近才缓和。于是，华为在这...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政策挑战美国工作狂文化</a>
 </h2>
 <p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
@@ -56,13 +62,13 @@
 </h2>
 <p>与加拿大外长举行联合记者会时，中国外交部长王毅对记者关于中国人权状况的问题十分恼火，给予措辞强硬的回应，称提问的记者怀有对中国的偏见和傲慢。北京——也许除了打冰球外，加拿大人似乎可引以为豪的就是他们待人和蔼的态度了，他们不喜欢冲突。中国的外交部长王毅显然并不总具有这种性格。尤其在事关中国人权记录的问题上。一位加拿大记者周三对此有所领教，她问了有关中国政府拘留人权倡导者以及被指控从事间谍活动的一对加拿大夫妇的问题。问题是在渥太华的联合新闻发布会上提给加拿大外交部长斯特凡纳·迪翁(Stéphane Dion)的。但王毅却取而代之，用歌剧般的愤然对记者作了一番尖刻的训斥，其中包括称记者傲慢、有偏见。...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/cc00yuxinqiao/" target="nyt-mirror">从六四学潮到微信时代的诗人俞心樵</a>
 </h2>
 <p>1989年，俞心樵的诗让其背负煽风点火的责任；1990年代末，他又因组建民主党而以强奸罪入狱七年。采访中，俞心樵披露入狱真相，以及对中国知识界的批评。                Courtesy of Yu Xinqiao                几年前，俞心樵在北京。                诗人俞心樵的创作与发表总有些阴差阳错。1989年4月22日，胡耀邦葬礼的当天，数万名激愤的学生刚刚进驻天安门广场。当日的《中国青年报》刊登了俞心樵一年前写的短诗《渴望英雄》。其中写到：“在没有英雄的年代/如果我们仅仅只想做一个人/世界将不会有出路。”这是对个人英雄主义的呼唤，也让当时21...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160602/anbang-fidelity-guaranty-life/" target="nyt-mirror">安邦撤回收购美国信保人寿申请</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160602/north-korea-donald-trump/" target="nyt-mirror">特朗普竞选言论吓坏韩国乐坏朝鲜</a>
 </h2>
 <p>朝鲜媒体称赞特朗普关于从韩国撤军的主张，有评论文章称美国人离开的一天就是半岛统一之日。随着特朗普赢得总统提名的可能性变大，韩国人的担忧也在增强。                Damon Winter/The New York Times                特朗普在纽约的办公楼里。他表示愿与朝鲜领导人金正恩直接会谈。这让韩国官员坐立不安。                韩国首尔——至少在一个地方，唐纳德·J·特朗普(Donald J. Trump)关于美国对朝鲜半岛政策的颠覆性建议受到了认可：朝鲜。本周三，朝鲜执政的劳动党的党报发表评论，称赞了特朗普的威胁性言论——他当选总统之后，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/reprint-of-hitlers-mein-kampf-tests-german-law/" target="nyt-mirror">德国右翼出版社销售无注释版《我的奋斗》</a>
-</h2>
-<p>德国一家右翼出版商销售再版的希特勒《我的奋斗》一书，且并非合法的注释版，当地检察官已对此展开调查。注释版交待了该书的背景，以防止年轻人接受纳粹意识形态。                Johannes Simon/Getty Images                今年1月，慕尼黑当代史研究所(Institute for Contemporary History)，老版的阿道夫·希特勒所著的《我的奋斗》。                柏林——德国一家右翼书籍出版商，已经开始销售再版的阿道夫·希特勒(Adolf Hitler)的《我的奋斗》(Mein Kampf)，该书最初由纳粹党的中央出...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
