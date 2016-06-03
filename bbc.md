@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_boy_survive" target="bbc-mirror">日本“失踪”男孩为何能独自撑过六天？</a>
+</h2>
+<p>在日本北海道鹿部町“失踪”六天，引发日本全国甚至国际关注的七岁男孩，现在已经在医院疗养，他是在哪里渡过这几天的？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_indonesia_empty_exhibition" target="bbc-mirror">印尼艺术家空屋推展览 观众一头雾水</a>
 </h2>
 <p>六位印度尼西亚艺术家推出一场没有任何画作或装置的展览，来看展览的观众发现展室是空的之后，感到震惊和困惑。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>巴拿马运河河道拓宽与巨型船闸工程即将在6月26日举行竣工启用仪式，巴拿马政府证实台湾总统蔡英文将出席该世纪航运盛会，中国方面则没有任何回应。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_missing_boy_found" target="bbc-mirror">日本男孩被父母惩罚独留深山 消失六天后安全寻回</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_huawei" target="bbc-mirror">美国要求华为提供出口朝鲜伊朗等国信息</a>
 </h2>
 <p>美国《纽约时报》报道说，美国商务部发出行政传唤，要求中国通讯设备巨头华为公司提供过去5年向5个国家出口的信息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160602_indepth_china_humanrights" target="bbc-mirror">观察：王毅该“怒斥”外媒记者“傲慢与偏见”吗？</a>
-</h2>
-<p>中国外长王毅访问加拿大期间，在记者会上“怒斥”提问中国人权的加拿大记者，引起中国国内外媒体关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
