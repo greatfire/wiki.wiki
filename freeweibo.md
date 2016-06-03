@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 外长发飙一夜之间成全球网红。感觉这是继长者怒斥香港记者之后的又一经典啊！不可不看。http://t.cn/R5GhCTv</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3982400873136421" target="freeweibo-mirror">//@冬天的鼠标-://@麦芽精36: //@雨里雾-://…</a>
 </h2>
