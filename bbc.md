@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160603_vd_japan_father_apology" target="bbc-mirror">视频：日本“失踪”男孩的父亲向公众道歉</a>
+</h2>
+<p>7岁的北海道男童田野冈大和在失踪6天后获救后，他的父亲田野冈贵之对记者说对儿子非常抱歉，对给许多人带来的麻烦也很抱歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_internet_monitoring_academic" target="bbc-mirror">中国院士发声 呼吁网络监管“区别对待”</a>
+</h2>
+<p>中国网络封锁加监管，科学院有院士发问科研网络监管能否“网开一面”，引起了媒体关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_boy_survive" target="bbc-mirror">日本“失踪”男孩为何能独自撑过六天？</a>
 </h2>
 <p>在日本北海道鹿部町“失踪”六天，引发日本全国甚至国际关注的七岁男孩，现在已经在医院疗养，他是在哪里渡过这几天的？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_travel" target="bbc-mirror">英国与欧盟：去留争议之二 —— 旅行侨居</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>智利人迹罕至的高原，人类在这里睁开望星空的眼睛。巨大的银“锅”排成方阵，科学家要用这些望远镜揭开宇宙的奥秘。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_beijing_school_toxic_tracks" target="bbc-mirror">北京学校再曝“毒操场”  校方称拆除有损国资</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">希拉里说特朗普当选将是“历史错误”</a>
 </h2>
 <p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_us_election_clinton_trump" target="bbc-mirror">美国大选：希拉里说特朗普当选将是“历史错误”</a>
-</h2>
-<p>希拉里在圣地亚哥发表的这场演讲，被看作是对特朗普近期一系列言论的回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_france_germany_flood" target="bbc-mirror">法国水灾：巴黎周五将关闭卢浮宫</a>
-</h2>
-<p>因为暴雨造成塞纳河水位不断上涨，巴黎本周五（6月3日）将关闭世界上参观人数最多的博物馆卢浮宫。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
