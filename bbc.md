@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160603_fish_eat_plastic" target="bbc-mirror">研究表明：幼鱼像儿童爱吃快餐一样爱吃塑料</a>
+</h2>
+<p>瑞典研究人员说，海里的鱼苗爱吃塑料就像儿童喜欢吃不健康的快餐一样。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_pocket_money" target="bbc-mirror">零用钱大比拼 英国男孩比女孩“手头更宽绰”</a>
+</h2>
+<p>一项调查显示，去年英国男童每周所得零用钱比女童要高13%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160603_fooc_chile_mountains_telescope" target="bbc-mirror">记者来鸿：高原上的天眼阵</a>
 </h2>
 <p>智利人迹罕至的高原，人类在这里睁开望星空的眼睛。巨大的银“锅”排成方阵，科学家要用这些望远镜揭开宇宙的奥秘。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_beijing_school_toxic_tracks" target="bbc-mirror">北京学校再曝“毒操场”  校方称拆除有损国资</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>中国南海、朝鲜、中美关系和反恐，将很可能成为周五开幕的亚洲安全论坛当中的重点话题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_shangriladialogue_asiapacific" target="bbc-mirror">香格里拉论坛在即 外界关注中美军方表态</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_nepal_lake_drain" target="bbc-mirror">尼泊尔为防止珠峰冰湖决堤动用军队泄洪</a>
 </h2>
 <p>尼泊尔当局调动了军队，为爱姆扎湖泻洪，爱姆扎湖海拔5000多米，是珠峰地区的冰湖之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2016/06/160603_coc_children_independent" target="bbc-mirror">大家谈中国：青少年心理“断乳”还需父母放手</a>
-</h2>
-<p>子已经长成大小伙，妈妈却没有意识到孩子的心理已经悄然变化，仍拿他当小孩子，屡次在儿子洗澡时进出浴室。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160602_japan_missing_boy_view" target="bbc-mirror">北海道男童失踪：日本作家介绍惩罚文化</a>
-</h2>
-<p>日本北海道的一名7岁男童几天前受父母惩罚而失踪的消息轰动了整个日本，日本青年作家安田峰俊解释了日本父母对子女的教育和惩罚文化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
