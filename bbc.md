@@ -45,7 +45,7 @@
 </h2>
 <p>因为暴雨造成塞纳河水位不断上涨，巴黎本周五（6月3日）将关闭世界上参观人数最多的博物馆卢浮宫。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160602_eu_referendum_education" target="bbc-mirror">英国与欧盟：去留争议之一 —— 教育科研</a>
 </h2>
