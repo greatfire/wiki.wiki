@@ -21,7 +21,7 @@
 </h2>
 <p>英国选举委员会说，“软件问题”导致了出错，并将投票卡发到了不符合投票资格的一些欧盟国家公民手中。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_iran_us_bbc" target="bbc-mirror">颠覆官方叙事 伊朗领袖称BBC“伪造”报道</a>
 </h2>
