@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_shangri_la_us_china_japan_india_scs" target="bbc-mirror">南海舌战：美划线 日谴责 中国软中硬</a>
+</h2>
+<p>正在新加坡举行的香格里拉对话会温度升高，各国代表的讲话开始撞出火花。多位国际分析人士称，美国和中国在南海问题上玩的是“比胆量游戏”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
 </h2>
 <p>六四天安门事件27周年，台湾前总统马英九发表感言，表示如果中国当局能平反六四，不但让世界耳目一新，也能展现身为大国应有的气度和自信。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_internet_monitoring_academic" target="bbc-mirror">中国院士发声 呼吁网络监管“区别对待”</a>
 </h2>
 <p>中国网络封锁加监管，科学院有院士发问科研网络监管能否“网开一面”，引起了媒体关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/06/160604_world_outlook_trump_media_addiction" target="bbc-mirror">美国大选：媒体的特朗普“依恋症”</a>
-</h2>
-<p>BBC驻美记者观察发现大选季节怪现象：主流媒体似乎已经离不开特朗普了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
