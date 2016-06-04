@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160604/cc04ali-obit/" target="nyt-mirror">拳王阿里逝世，享年74岁</a>
+</h2>
+<p>阿里是他所处的那个动荡年代的代表性人物，也是20世纪最有魅力、最具争议性的明星。无论毁誉，阿里在他人生的50年间，都一直是这个世界上最家喻户晓的人物之一。                John Rooney/Associated Press                                三度世界重量级拳王穆罕默德·阿里当地时间周五在菲尼克斯地区的一家医院病逝，享年74岁。阿里是他所处的那个动荡年代的代表性人物，也是20世纪最有魅力、最具争议性的体育明星。阿里在拳台的表现令人心潮澎湃。他那反传统的风格是速度、柔韧与力量的完美结合。但阿里的魅力绝不仅限于体育才华。他思维敏捷、充满...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160603/huawei-technologies-subpoena-iran-north-korea/" target="nyt-mirror">美国政府传唤华为，中美技术安全猜疑日深</a>
 </h2>
 <p>美国怀疑华为向伊朗、朝鲜、古巴等国家出口美国技术，向华为发出了行政传票。中美两国在信息技术与网络完全方面的矛盾日益加深，两国科技企业都卷入了地缘政治。                Aly Song/Reuters                通讯设备领域的大型供应商华为在2014年的营收约为600亿美元。                香港——华为之所以逐渐成为中国最成功的国际技术公司，部分原因在于它开拓了包括英国、印度和肯尼亚在内的多种多样的市场。不过，它也进入了叙利亚和伊朗这样的市场。美国官方对叙利亚限制销售可能被用来侵犯人权的技术产品，而对伊朗实施的制裁直到最近才缓和。于是，华为在这...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/t01chinaclimb/" target="nyt-mirror">中国的“优胜美地”：探索不为人知的攀岩新大陆</a>
 </h2>
 <p>对于传统攀岩爱好者来说，中国广袤的内陆和潜在的独特地形令人着迷。以阳朔和昆明为中心，来自全球的攀岩者们正在探索和开发这个充满挑战性的新大陆，并把它介绍给世界。                Garrett Bradley                2010年来中国黎明推广传统攀岩的迈克尔·多比，正在攀爬多段路线Back to the Primitive上的Wild Man Variation段。                                    Garrett Bradley                    晚饭墙是一处标志性岩石景观，在整个黎明傈僳族乡都能看到。...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/donald-trump-veterans-affairs-donation/" target="nyt-mirror">特朗普新闻发布会发飙，大骂记者</a>
-</h2>
-<p>由于在个人捐款问题上被记者刨根问底，特朗普大为光火，对记者展开了恶狠狠的人身攻击，并且扬言，如果当选总统，在将来的白宫记者会上他也会这样。                Damon Winter/The New York Times                周二，在特朗普大厦的新闻发布会上，特朗普拿出一份慈善团体名单，并大声念出了那些团体的名字和它们各自收到的具体捐款金额。                                    Shannon Stapleton/Reuters                    2016年5月31日，美国退伍军人在特朗普的新闻发布会外...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

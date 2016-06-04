@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160604_football_copa_america_open" target="bbc-mirror">百年美洲杯：揭幕战东道主美国负于哥伦比亚</a>
+</h2>
+<p>世界上历史最长的国际性足球赛事首次在南美洲以外举行，东道主美国队在揭幕战中0比2不敌哥伦比亚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">传奇拳王阿里逝世，享年74岁</a>
 </h2>
 <p>经家族发言人确认，前世界重量级拳击冠军穆罕默德·阿里逝世，享年74岁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160603_press_scs_military_spending" target="bbc-mirror">南海军费攀升 钢产过剩新核心争议</a>
 </h2>
 <p>随着南海局势日趋紧张，周边国家的军费开支将在未来四年内激增25%。中国、越南和印尼等均有大幅增加军费计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160603_fooc_chile_mountains_telescope" target="bbc-mirror">记者来鸿：高原上的天眼阵</a>
-</h2>
-<p>智利人迹罕至的高原，人类在这里睁开望星空的眼睛。巨大的银“锅”排成方阵，科学家要用这些望远镜揭开宇宙的奥秘。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
