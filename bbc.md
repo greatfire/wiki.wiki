@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_muhammad_ali_orbit" target="bbc-mirror">新闻人物：世界拳坛传奇穆罕默德·阿里</a>
+</h2>
+<p>他是20世纪最伟大的运动员之一，也是一名民权斗士和诗人，他的影响力超出体育、种族和国籍。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160604_football_copa_america_open" target="bbc-mirror">百年美洲杯：揭幕战东道主美国负于哥伦比亚</a>
 </h2>
 <p>世界上历史最长的国际性足球赛事首次在南美洲以外举行，东道主美国队在揭幕战中0比2不敌哥伦比亚。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_pocket_money" target="bbc-mirror">零用钱大比拼 英国男孩比女孩“手头更宽绰”</a>
 </h2>
 <p>一项调查显示，去年英国男童每周所得零用钱比女童要高13%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160603_press_scs_military_spending" target="bbc-mirror">南海军费攀升 钢产过剩新核心争议</a>
-</h2>
-<p>随着南海局势日趋紧张，周边国家的军费开支将在未来四年内激增25%。中国、越南和印尼等均有大幅增加军费计划。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
