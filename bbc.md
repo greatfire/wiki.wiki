@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图辑：港独人士冲击香港维园六四纪念</a>
+</h2>
+<p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图籍：港独人士冲击香港维园六四纪念</a>
 </h2>
 <p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚向“伊斯兰国首都”继续挺进</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_iran_us_bbc" target="bbc-mirror">颠覆官方叙事 伊朗领袖称BBC“伪造”报道</a>
 </h2>
 <p>伊朗最高领袖批驳一则英国广播公司（BBC）的揭秘报道。报道说在伊朗革命前，霍梅尼和美国总统就有秘密接触。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_64_taiwan_tsai_us_speech" target="bbc-mirror">台总统蔡英文将在社交媒体上发“六四感言”</a>
-</h2>
-<p>台湾总统蔡英文周六（6月4日）将在就任后首次在社交媒体脸书上“针对六四提出两岸关系的看法”，引起关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
