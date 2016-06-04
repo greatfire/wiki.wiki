@@ -21,7 +21,7 @@
 </h2>
 <p>六四事件踏入廿七周年，人数比以往下降一万人，人数减少的原因与年轻世代身份认同、对中国的看法与上一代差别有不少关系。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图辑：港独人士冲击香港维园六四纪念</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>今天是六四事件27周年的日子，台湾陆委会发表书面声明，指出“自由、民主、人权与法治，是全世界人民共同珍惜的生活方式，以及普世价值”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_shangri_la_us_china_japan_india_scs" target="bbc-mirror">南海舌战：美划线 日谴责 中国软中硬</a>
 </h2>
