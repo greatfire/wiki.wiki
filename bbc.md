@@ -57,7 +57,7 @@
 </h2>
 <p>这些前官员包括前主席布拉特（Sepp Blatter）、前秘书长瓦尔克（Jérôme Valcke）和前财务总监卡特纳（Markus Kattner）。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_canada_china_dissatisfaction" target="bbc-mirror">中国外长训斥记者后加拿大政府表示不满</a>
 </h2>
