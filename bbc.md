@@ -27,7 +27,7 @@
 </h2>
 <p>台湾执政的民进党中央表示，期盼北京当局正面看待两岸人民共同对民主化的呼声，深化改革，朝民主化方向迈进并取得进步。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_reaction" target="bbc-mirror">六四周年 台湾陆委会吁北京应抚平历史伤痕</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>世界上历史最长的国际性足球赛事首次在南美洲以外举行，东道主美国队在揭幕战中0比2不敌哥伦比亚。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">传奇拳王阿里逝世，享年74岁</a>
 </h2>
 <p>经家族发言人确认，前世界重量级拳击冠军穆罕默德·阿里逝世，享年74岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">拳王阿里与病魔抗争32年逝世享年74岁</a>
 </h2>
 <p>美国拳击界传奇人物穆罕默德·阿里在与帕金森氏病进行了32年的斗争之后去世，享年74岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_taiwan_tsai_ing-wen_tiananmen_fb" target="bbc-mirror">台总统蔡英文在社交媒体上发表“六四感言”</a>
 </h2>
