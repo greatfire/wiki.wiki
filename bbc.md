@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/06/160604_china_hongkong_64_vigil" target="bbc-mirror">香港维园六四烛光集会数万民众参与</a>
+</h2>
+<p>香港市民支援爱国民主运动联合会周日（4日）在维多利亚公园举行烛光晚会，悼念六四天安门事件27周年。数以万计香港民众参加集会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_dpp_kmt" target="bbc-mirror">六四周年 台湾朝野两党呼吁北京推进民主</a>
 </h2>
 <p>台湾执政的民进党中央表示，期盼北京当局正面看待两岸人民共同对民主化的呼声，深化改革，朝民主化方向迈进并取得进步。</p>
@@ -69,19 +75,19 @@
 </h2>
 <p>经家族发言人确认，前世界重量级拳击冠军穆罕默德·阿里逝世，享年74岁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">拳王阿里与病魔抗争32年逝世享年74岁</a>
 </h2>
 <p>美国拳击界传奇人物穆罕默德·阿里在与帕金森氏病进行了32年的斗争之后去世，享年74岁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_taiwan_tsai_ing-wen_tiananmen_fb" target="bbc-mirror">台总统蔡英文在社交媒体上发表“六四感言”</a>
 </h2>
 <p>周六（6月4日），台湾总统蔡英文就任后首次在社交网站脸书（Facebook）上发帖谈论“六四”历史，表示希望两岸对民主与人权的看法会在未来“趋向一致”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_usa_china_security_diplomacy" target="bbc-mirror">香格里拉论坛：美防长卡特呼吁中美加强安全合作</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160603_vd_japan_father_apology" target="bbc-mirror">视频：日本“失踪”男孩的父亲向公众道歉</a>
 </h2>
 <p>7岁的北海道男童田野冈大和在失踪6天后获救后，他的父亲田野冈贵之对记者说对儿子非常抱歉，对给许多人带来的麻烦也很抱歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_internet_monitoring_academic" target="bbc-mirror">中国院士发声 呼吁网络监管“区别对待”</a>
-</h2>
-<p>中国网络封锁加监管，科学院有院士发问科研网络监管能否“网开一面”，引起了媒体关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
