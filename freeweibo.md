@@ -18,7 +18,7 @@
 </h2>
 <p>//@IB林立人: //@周难的微博://@谢家书屋: //@anti-cctv弹道鸟蛋://@冰火--扯淡://@公民企鹅: //@达洲的青山://@席挥散席://@路飞公爵52:转发微博<br><br>RE: 一个不屈的灵魂，一个永恒的身影！<br><img src="http://ww2.sinaimg.cn/large/005Bz8yxjw1f4j400jnzkj30hs0cvq3n.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3982643441443463" target="freeweibo-mirror">SPAM 那年，我也在街头奔走，正当青春年华！</a>
 </h2>
@@ -90,7 +90,7 @@
 </h2>
 <p>SPAM 今天，這個在中國非比尋常的日子，台灣總統小英特別在臉書發表她的看法！<br><img src="http://ww3.sinaimg.cn/large/006441uFjw1f4j3pt602bj30ku112qbo.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3982627511698988" target="freeweibo-mirror">今天不吃日料了！愤怒！ //@远古的刀://@独秀秋白:打倒…</a>
 </h2>
