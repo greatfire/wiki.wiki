@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1IyPf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧安组织会议：反恐必须从源头着手</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国自年初起担任欧安组织轮值主席，德国外长施泰因迈尔因此也是欧安组织的现任主席。早在接任轮值主席之间，施泰因迈尔就制定了将欧安组织打造为对话平台的目标。本周二和周三（5月31日至6月1日），欧洲组织在柏林召开反恐会议。在开幕式上，施泰因迈尔指出，一些国家现在单一依靠打压手段抗击恐怖主义，但他认为，必须全方位与恐怖主义作斗争，同时关注恐怖组织招募人员的方法、极端主义的源头及预防措施等问题。</p>
+<p>
+施泰因迈尔尤其强调了国际合作的重要性，比如飞行数据的交换。目前欧安组织57个国家里只有20个国家参加了飞行数据交换项目。这一点需要改变，但为此还有许多说服工作要做。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298471/19295346" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19295346_401,00.jpg" alt="Deutschland Berlin Antiterrorismus-Konferenz "></a>
+
+</div> <p>
+<b>女性恐怖份子增多</b></p>
+<p>
+来自50个国家和20个国际组织的350名代表参加了两天的讨论。焦点之一是一个相对较新的现象：女性恐怖份子。据统计，20%的外国战士是女性，许多还有着"良好的背景"。这些女性为什么会加入暴力极端分子的行列呢？</p>
+<p>
+德国内政部长德迈齐埃指出，迄今为止有810人从德国去叙利亚或者伊拉克，加入所谓的"伊斯兰国"恐怖组织。"如果这些人回来，显然就会成为潜在的危险。"德迈齐埃还谈到德国的萨拉斐派，他们中许多人有很强的异化和暴力倾向。</p>
+<p>
+<b>因特网不是元凶</b></p>
+<p>
+德迈齐埃说，很长时间，人们都认为因特网是极端主义的元凶，但现在人们认识到，元凶总是人，因特网只是起到了"催化剂"的作用。他说，反恐必须有力，同时也必须是预防性的，国内、国际都应加强合作，此外还必须和刑事追究相结合。</p>
+<p>
+本次会议虽然没有通过共同的决议，但德国外交部表示，将对讨论的结果进行摘要，12月呈交给外交部理事会，再由其推出决议，比如在飞行数据交换的问题上。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298471/19295350" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19295350_404,00.jpg" alt="Deutschland Berlin Antiterrorismus-Konferenz de Maiziere u. Steinmeier " title="德国内政部长德迈齐埃"></a>
+<p>德国内政部长德迈齐埃</p>
+</div> <p>
+<b>施泰因迈尔反对"末日气氛"</b></p>
+<p>
+欧安组织反恐会议召开的同时，德俄"波茨坦会晤"也在柏林举行。德国外长施泰因迈尔也主持了开幕式，并且强调了欧安组织的作用。德国方面认为，欧安组织也应该成为合作的桥梁，尤其是在克里米亚和乌克兰危机处理中。克里米亚危机仍然困扰着德俄关系，一些与会者甚至说，两国关系笼罩着末日气氛。</p>
+<p>
+施泰因迈尔说，赫尔辛基精神，也就是1975年欧安组织前身"欧安会"在赫尔辛基举行的首届首脑会议给"巴黎宪章"和今天的欧安组织打上了深深的烙印，其核心就包括"边界不可侵犯原则"。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0Pt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界拳王阿里逝世</a>
 </h2>
 <p>
@@ -934,63 +982,6 @@ rechts
 德国内政部的一名发言人就联邦总检察院的信息仅表示，现在的形势"未变"，依旧很危险，德国仍"像其他欧洲国家一样受到国际恐怖主义的威胁"。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyzL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斋月餐馆是否营业，真由老板决定？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新疆维吾尔自治区党委常委肖开提·依明周四（6月2日）表示，新疆公民信仰宗教或不信仰宗教，完全由公民自主选择，没有公民因信仰宗教而受到歧视和不公正的待遇。他是在中国国务院新闻办公室为发布《新疆的宗教信仰自由状况》而举行的新闻会上作上述表述的。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%B1%89%E5%8C%96%E5%AE%97%E6%95%99/a-19216100" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京汉化宗教</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平最近在党内宗教工作会议上给宗教自由设定的社会主义规则条框引起了德语媒体的关注。另外，媒体也看到了中国在东盟拉一派、打一派的做法。 (26.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E5%BA%A6%E6%92%A4%E9%94%80%E4%B8%80%E5%90%8D%E5%9C%A8%E5%BE%B7%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E7%AD%BE%E8%AF%81/a-19213129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印度撤销一名在德维吾尔人签证</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据美联社报道，印度撤销了签发给在德维吾尔人多里坤·艾沙的签证。他原计划参加在达兰萨拉举行的一次会议。 (25.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%B0%E7%96%86%E6%AC%B2%E5%8A%A0%E5%A4%A7%E5%8F%8D%E6%81%90%E5%AE%A3%E4%BC%A0%E8%BE%B9%E5%94%B1%E8%BE%B9%E5%AD%A6/a-19071885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">新疆欲加大反恐宣传：“边唱边学”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在暴力事件多发的新疆地区，中国当局将进行大范围群体宣传活动，以展示其打击暴恐事件的决心和执法信息。 (25.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-新闻会上，新疆维吾尔自治区人民政府副主席吐尔干·皮达也表示，"斋月期间，我们加强服务保障，确保信教公民吃斋饭等宗教活动有序进行；清真餐馆歇业和开业完全由业主自行决定，不受干涉。"</p>
-<p>
-穆斯林的斋月将在下周开始。斋月也是新疆的敏感时期。近年里新疆发生过多起严重流血冲突，数百人死亡，北京指责伊斯兰武装分子挑起事端。斋月期间，新疆安全力量加强了对信仰伊斯兰教的维吾尔族人的监控。有人批评者认为，政府不许维族人从事宗教活动，餐馆被迫营业。</p>
-<p>
-路透社报道指出，新疆自治区上层的表态同基层实施的政策似乎相互矛盾。靠近哈萨克斯坦边境的霍尔果斯市的当地干部，今年5月下旬向该市30多家少数民族餐馆的业主发出指示，要求他们做出在斋月期间正常营业的保证。这是路透社记者在政府官网上看到的。霍尔果斯宣传部一名官员没有对记者的提问进行置评。</p>
-<p>
-人权以及流亡组织认为，引发新疆当地族群关系紧张的主要原因之一是政府对维族及伊斯兰文化的监控，比如禁止一些宗教象征如蓄须以及穿罩袍。</p>
-<p>
-肖开提·依明曾对媒体表示，18岁以下的青少年不必去清真寺。批评者认为，这一政策旨在削弱宗教情感。</p>
-<p>
-世界维吾尔人大会发言人迪里夏提对路透社表示，在下周一开始的美中经济与战略对话上，美国必须向中国施压，迫使其做出尊重维族人宗教信仰的承诺。他说，中国的"谎言掩盖不了事实"，事实是中国公开地执行限制与遏制宗教的政策路线。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
