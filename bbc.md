@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160604_uk_eu_referendum" target="bbc-mirror">英国欧盟公投：工党前领袖呼吁年轻人投票</a>
+</h2>
+<p>英国前工党领袖金诺克警告说，年轻人一定要在去留欧盟公投中登记投票，如果投票率过低将导致脱离欧盟的一方“自动”获胜。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_ana_hongkong_june_fourth" target="bbc-mirror">观察：六四晚会人数减　年轻人争议身份认同</a>
 </h2>
 <p>六四事件踏入廿七周年，人数比以往下降一万人，人数减少的原因与年轻世代身份认同、对中国的看法与上一代差别有不少关系。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_eu_referendum_polling_cards" target="bbc-mirror">去留欧盟公投：数千张投票卡错寄给了非选民</a>
 </h2>
 <p>英国选举委员会说，“软件问题”导致了出错，并将投票卡发到了不符合投票资格的一些欧盟国家公民手中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_iran_us_bbc" target="bbc-mirror">颠覆官方叙事 伊朗领袖称BBC“伪造”报道</a>
-</h2>
-<p>伊朗最高领袖批驳一则英国广播公司（BBC）的揭秘报道。报道说在伊朗革命前，霍梅尼和美国总统就有秘密接触。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
