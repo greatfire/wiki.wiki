@@ -39,7 +39,7 @@
 </h2>
 <p>伊朗最高领袖批驳一则英国广播公司（BBC）的揭秘报道。报道说在伊朗革命前，霍梅尼和美国总统就有秘密接触。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_64_taiwan_tsai_us_speech" target="bbc-mirror">台总统蔡英文将在社交媒体上发“六四感言”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>这些前官员包括前主席布拉特（Sepp Blatter）、前秘书长瓦尔克（Jérôme Valcke）和前财务总监卡特纳（Markus Kattner）。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_canada_china_dissatisfaction" target="bbc-mirror">中国外长训斥记者后加拿大政府表示不满</a>
 </h2>
