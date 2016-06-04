@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_hongkong_64_poll" target="bbc-mirror">港大民调：支持平反六四 年轻人比例增加</a>
+</h2>
+<p>港大民意研究计划总监钟庭耀撰文表示，调查显示，大部分香港人仍然认为推动中国民主和经济发展是自己的责任，这是香港巿民的良好意愿，</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_muhammad_ali_orbit" target="bbc-mirror">新闻人物：世界拳坛传奇穆罕默德·阿里</a>
 </h2>
 <p>他是20世纪最伟大的运动员之一，也是一名民权斗士和诗人，他的影响力超出体育、种族和国籍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160604_football_copa_america_open" target="bbc-mirror">百年美洲杯：揭幕战东道主美国负于哥伦比亚</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国国防部长阿什顿·卡特在新加坡的国际安全论坛上呼吁建立地区安全网络，向中国提出更紧密军事合作的意愿。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_eu_referendum_polling_cards" target="bbc-mirror">去留欧盟公投：数千张投票卡错寄给了非选民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_kumamoto_taiwan_flight" target="bbc-mirror">日本熊本机场打横幅欢迎台湾高雄航班</a>
 </h2>
 <p>因为强烈地震受损的日本熊本机场恢复了国际线的服务，当地观光部门拿着“感谢台湾”横幅欢迎来自台湾的第一班客机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160603_fish_eat_plastic" target="bbc-mirror">研究表明：幼鱼像儿童爱吃快餐一样爱吃塑料</a>
-</h2>
-<p>瑞典研究人员说，海里的鱼苗爱吃塑料就像儿童喜欢吃不健康的快餐一样。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
