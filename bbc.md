@@ -45,7 +45,7 @@
 </h2>
 <p>世界上历史最长的国际性足球赛事首次在南美洲以外举行，东道主美国队在揭幕战中0比2不敌哥伦比亚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">传奇拳王阿里逝世，享年74岁</a>
 </h2>
