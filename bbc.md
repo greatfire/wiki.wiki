@@ -21,7 +21,7 @@
 </h2>
 <p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/06/160604_china_hongkong_64_vigil" target="bbc-mirror">香港维园六四烛光集会数万民众参与</a>
 </h2>
