@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_usa_china_security_diplomacy" target="bbc-mirror">香格里拉论坛：美防长卡特呼吁中美加强安全合作</a>
+</h2>
+<p>美国国防部长阿什顿·卡特在新加坡的国际安全论坛上呼吁建立地区安全网络，向中国提出更紧密军事合作的意愿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_eu_referendum_polling_cards" target="bbc-mirror">去留欧盟公投：数千张投票卡错寄给了非选民</a>
 </h2>
 <p>英国选举委员会说，“软件问题”导致了出错，并将投票卡发到了不符合投票资格的一些欧盟国家公民手中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_china_apple_penalty" target="bbc-mirror">苹果中国子公司被指“严重失信”处罚五万元</a>
 </h2>
 <p>苹果中国的子公司被北京统计局指为严重失信企业，并被罚款五万元人民币。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_paris_flood_high_alert" target="bbc-mirror">法国洪水：巴黎河流高涨致全城戒备</a>
-</h2>
-<p>连场暴雨席卷欧洲，预报指塞纳河河面将在周五上涨至比平常高出六米，巴黎市已经进入高度戒备状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
