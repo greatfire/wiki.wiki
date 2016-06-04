@@ -24,7 +24,7 @@
 </h2>
 <p>//@上海老哥:转发微博<br><br>RE: 【掩耳盗铃】有些事情，有些日子，有些人物，虽然你不准人们去说，不许人们去评论，你可以掩耳盗铃。但是，他已经是历史的事实，也是人们心里面永远不能抹去的伤痛。而这个伤痛的烙印，又将永远深深地烙在了人们的心里。 http://t.cn/R7dlffG</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3982615826292919" target="freeweibo-mirror">SPAM //@上海老哥://@三俗大哥:转发微博</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>SPAM //@小家碧玉的玉://@郭顺guoshun://@水木双刀_://@Billgong老窝: //@老三22792://@shishi1600://@狮狮上海: 年年都有6月4！繞不过去，迴避不了。<br><br>RE: “6.4”，“6.4”，年年都有6月4日，哪年没有6月4日？<br><img src="http://ww1.sinaimg.cn/large/642f46d5gw1f4gwkdd6pxj20dc0hsjs6.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p>
 <table>
     <tr>
