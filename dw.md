@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0Op?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“六四”镇压，“文革”另一面</a>
+</h2>
+<p>
+<p>（德国之声中文网）今天是中共镇压"六四"民主运动27周年祭日。今年被普遍认为是"文革"发动50周年。这两场悲剧之间的关系，还没有得到充分的讨论。</p>
+<p>"六四"运动期间激化矛盾的历史文件，中共大开杀戒的主要理由，是《人民日报》发表的"4.26"社论。它将这场运动定义为"一场有计划的阴谋，是一次动乱"，"必须旗帜鲜明地反对动乱"，"坚决维护得来不易的安定团结的政治局面"，否则中国"将会出现严重的混乱局面"。</p>
+<p>尽管没有直接提到"文革"，但是不言而喻地，该社论的整个基调都建立在中共的"文革"叙事之上。"得来不易"就是指好不容易结束了"文革"，那个被中共官方定义为"动乱"的"十年浩劫"。</p>
+<p>1981年在邓小平主导下制定、至今得到中国社会普遍称颂的《关于建国以来党的若干历史问题的决议》中，"文革"被描述成在特定的历史条件下，毛泽东晚年所犯的错误，尽管十分严重，但它"终究是一个伟大的无产阶级革命家所犯的错误
+"。犯错误的原因，不是国家权力过分集中于一党，而是"党的权力过分集中于个人，党内个人专断和个人崇拜现象滋长起来"。</p>
+<p>在这个"决议"定调之后，中国文学和影视作品出现了热闹一时的"文革"反思，着重点在于呈现红旗招展的街头游行，或者像代表电影《芙蓉镇》结尾时的"运动啦"恐吓。其他若干"文革"现象也被总结出来：大字报、红卫兵、个人崇拜、上纲上线……</p>
+<p>"决定"错误引导"文革"反思</p>
+<p>"决定"主导之下的"反思"，不仅回避了"文革"的真正原因，而且对反思进行了错误的引导，把结果当作原因。比如，个人崇拜是权力失衡之后的一个结果，而且是一个必然结果。如果不反思权力结构，而仅仅把个人崇拜当作领导人的性格偏好，那么这种反思形同虚设。低调务实的邓小平得到的个人崇拜，并不比个性乖张的毛泽东逊色多少，因此他才能轻而易举地将名义上的最高领导人赵紫阳撇在一边，下令以坦克和机枪对付和平的示威学生。</p>
+<p>"4.26"社论给示威学生造成巨大的心理压力，阴影至今未能尽去，原因也在于中共官方主导的"文革"反思中，被权力操控的群众运动与民众自发的街头运动混为一谈，而且被当作导致社会动乱的根源。尽管该社论引来天怒人怨，但是当时民众对"运动啦"的担心并非无中生有，学生们必须辩解自己不是"文革"红卫兵及革命群众。</p>
+<p>血腥镇压之后，全国人大制定了《游行示威法》，更进一步将游行示威与犯罪挂钩。很多人都或多或少地接受了这种说法：假如邓小平不出兵镇压，"文革"动乱或可重现。</p>
+<p>不仅"六四"如此，在很多中国人眼里，美国"占领华尔街"运动，台湾"太阳花"运动，香港"雨伞"革命，都有"文革"之虞。他们完全分不清其中的区别，看到满街标语就认作"大字报"，听到呐喊抗议就斥之"红卫兵"，一旦刨根问底就背负了"上纲上线"的罪责。</p>
+<p>绑架和酷刑替代了坦克</p>
+<p>习近平像章、"习大大"颂歌让无数人警惕起领导人个人崇拜带来的灾难。难道习近平像邓小平那样打打桥牌、逗逗孙辈，就没有个人崇拜了？颠倒了结果与原因的"文革"反思，竟然让人们在邓小平下令开枪、退休"南巡"之后，仍然认为他没有搞个人崇拜。</p>
+<p>"六四"悲剧的重要原因之一，就是"文革"现象中的权力结构和民主机制从来没有得到真正的反思。它不过是"文革"灾难的另一种形式而已。</p>
+<p>如果以为"文革"只有一种形式，那么不用担心，一模一样的灾难不会降临。如果"文革"是指权力失控导致的社会疯狂，那么这种灾难从未远离，"六四"镇压从未停止。今天，人权律师替代了广场学生，绑架和酷刑替代了隆隆坦克。</p>
+<p><i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
+<p><i><br></i></p>
+<p><i><br></i></p>
+<p> <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0Ol?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文感言 不要让"六四"成为两岸难言之隐</a>
 </h2>
 <p>
@@ -924,40 +951,6 @@ rechts
 而亚美尼亚方面则对德国议会的决定表示欢迎。亚美尼亚外长纳尔班迪安(Edward Nalbandian)说："作为奥斯曼帝国当年的盟国，德国以及奥地利现在都已经承认了各自的历史责任。但是土耳其政府却依然固执地不承认种族屠杀这一不可辩驳的事实。"他指出，101年以来，国际社会一直在等待土耳其直面自己的历史。</p>
 <p>
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">，</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">阅读文章更方便</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">！</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">给</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);"><u><a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 0, 0); text-decoration: underline;">yingyong@dingyue.info</a></u></em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">发送一封空白电子邮件就能得到软件和相关信息</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Iysl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国去年百余名儿童死于暴力</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新的统计数字令人震惊，尽管这还不是最高纪录。过去一年里，德国有130名儿童死于暴力，平均每周就有3个。其中81%在死亡时不到6岁，有很多还是婴幼儿。此外，还有52起暴力杀害未遂的案例。这是德国联邦刑事局（BKA）周三公布的刑事犯罪统计数据的一部分。</p>
-<p>
-联邦刑事局局长霍尔格·敏西（Holger Münch）表示，目前掌握的针对14岁以下儿童的暴力犯罪数据，仅仅反映了实际犯罪规模的一部分，即警方接到报案介入调查的部分。"我们认为，还有很多犯罪行为没有被揭露出来。"</p>
-<p>
-警方的案件记录显示，去年德国有16名儿童被谋杀，38名儿童受暴力攻击致死，68个孩子死于疏忽误伤，8人因人身伤害致死。死于暴力的儿童总数（130人）明显高于2014年（108人）。但敏西介绍说，从中期发展来看，趋势是逐渐减少的。迄今的最高纪录是2006年，有202名儿童因暴力致死，2012年和2013年的数字也都超过150。</p>
-<p>
-对儿童施暴的情形是多种多样的。除了恶意的伤害和虐待，也有的是出于无知和缺乏责任，例如一个暴躁的父亲将哭闹不止的婴儿猛力摇晃，就可能使其脑部受损，造成终身残疾或死亡。一些父母因自身遇到生活或心理问题，没有能力照料幼儿，也可能导致其身心受创伤。</p>
-<p>
-2015年警方记录在案的受到人身虐待的儿童数量尽管比2014年下降了6%，但仍有3900人。受到暴力性侵害儿童数量为14000例，与上一年相比也减少了3%，但仍是平均每天有38人。敏西介绍说，总的来看数量保持在一个"稳定的高水平"。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19300275/18983808" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18983808_401,00.jpg" alt="Symbolbild Kindesmisshandlung Bestrafung familiäre Gewalt"></a>
-
-</div> <p>
-科布伦茨应用技术大学的教育学教授贝克曼（Kathinka Beckmann）对德新社表示，针对儿童的暴力在德国是个"日常现象"。敏西则指出，在许多暴力伤害、虐待儿童案件中，作案者都是熟识的人，比如亲戚或朋友。儿童性侵案件的破案率较高，因为受害者往往认识作案人，但另一方面，警方得到的报案只是冰山一角，因为大量性侵行为没有被告发，尤其如果作案人是家庭成员。</p>
-<p>
-2015年，德国警方还记录了68起、涉及77名未成年人的人口贩卖案件。这些少年儿童往往落入卖淫团伙的手中。在近期广受关注的难民儿童问题方面，警方表示，虽然有大量未成年难民只身来到德国，对他们的登记也遇到很多困难，但各州刑事部门在调查中并未发现难民儿童成为人口贩子的猎物。</p>
-<p>
-鉴于互联网的发展，儿童色情愈发成为一个棘手的领域。2015年的案件数量是2000年的2.5倍。敏西称，打击儿童色情的传播是一个"猫捉老鼠的游戏"，尽管警方做了大量删除工作，但互联网上的儿童色情内容并没有明显减少。"能做到不增加就已经是个成功了。"</p>
-<p>
-德国联邦政府负责儿童受虐问题的专员勒里希（Johannes-Wilhelm Rörig）对德新社表示，数字说明，广义上的性侵儿童"在德国是个普遍的社会问题"。德国应该在预防上加大投入，因为其他国家的经验显示，全面系统的防范能够降低案件数量。因此所有照管和教育儿童和未成年人的机构都应制定相应的防范机制。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
