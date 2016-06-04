@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_ana_hongkong_june_fourth" target="bbc-mirror">观察：六四晚会人数减　年轻人争议身份认同</a>
+</h2>
+<p>六四事件踏入廿七周年，人数比以往下降一万人，人数减少的原因与年轻世代身份认同、对中国的看法与上一代差别有不少关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图籍：港独人士冲击香港维园六四纪念</a>
 </h2>
 <p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_64_taiwan_tsai_us_speech" target="bbc-mirror">台总统蔡英文将在社交媒体上发“六四感言”</a>
 </h2>
 <p>台湾总统蔡英文周六（6月4日）将在就任后首次在社交媒体脸书上“针对六四提出两岸关系的看法”，引起关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160603_sports_fifa_blatter_compensation" target="bbc-mirror">布拉特等FIFA前高管“给自己开8000万美元”</a>
-</h2>
-<p>这些前官员包括前主席布拉特（Sepp Blatter）、前秘书长瓦尔克（Jérôme Valcke）和前财务总监卡特纳（Markus Kattner）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
