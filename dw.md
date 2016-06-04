@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0di?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“六四”问题，她这么说……</a>
 </h2>
@@ -172,7 +172,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxD7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文访韩为竞选总统铺路？</a>
 </h2>
@@ -308,7 +308,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ix74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">不工作白拿钱 到底行不行?</a>
 </h2>
