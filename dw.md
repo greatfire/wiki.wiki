@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0hH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维权律师王宇获颁国际人权奖　</a>
 </h2>
@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0TT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港六四晚会人变少  大陆依旧静悄悄</a>
 </h2>
