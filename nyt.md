@@ -128,7 +128,7 @@
 </h2>
 <p>一只偶然来到台湾的西伯利亚白鹤受到明星一样的欢迎，当地政府派专人24小时保护这只罕见的鸟，农民也不再使用农药。白鹤是濒危物种，一般在鄱阳湖越冬。                Sam Yeh/Agence France-Presse — Getty Images                去年12月，一只西伯利亚白鹤在金山农村地区的稻田里。这种鸟在全球仅剩不足4000只，而它是唯一一只出现在台湾的西伯利亚白鹤。                                    Sean Marc Lee for The New York Times                   ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160602/anbang-fidelity-guaranty-life/" target="nyt-mirror">安邦撤回收购美国信保人寿申请</a>
 </h2>
