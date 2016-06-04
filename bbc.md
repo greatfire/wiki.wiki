@@ -21,7 +21,7 @@
 </h2>
 <p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚向“伊斯兰国首都”继续挺进</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>正在新加坡举行的香格里拉对话会温度升高，各国代表的讲话开始撞出火花。多位国际分析人士称，美国和中国在南海问题上玩的是“比胆量游戏”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
 </h2>

@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0g0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国摇滚音乐节遭雷击 数十人受伤送医</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国莱茵兰-普法尔茨州小镇门迪西（Mendig）举办的万人音乐节活动连遭雷击和强降雨影响，导致至少80人受伤。警方一名发言人报告，"其中15人受重伤，有两人必须接受心肺复苏急救。"</p>
+<p>
+活动组织者马立克·利波尔贝格（ Marek Lieberberg）表示，周六晚间（6月4日）20点多，乐队应该重新登上舞台表演。莱茵兰-普法尔茨州内政部长罗杰·勒文茨（ Roger Lewentz）认为，鉴于天气情况，音乐节周日将无法继续举行。6月5日，当地还将迎接更猛烈暴雨。</p>
+<p>
+小镇门德西每年能吸引数万人到场，今年约9万乐迷参加。当地居民只有不到1万人口。雷击和暴雨袭来时，许多粉丝在当地机场停机坪上的露营帐篷遭毁坏。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19307172/19306446" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19306446_401,00.jpg" alt="Deutschland Rock am Ring Unwetter Gewitter" title="暴雨过后"></a>
+<p>暴雨过后</p>
+</div> <p>
+<b>最大的危险不是暴雨，是雷击</b></p>
+<p>
+德国气象专家荣格（Dominik Jung）介绍说，对在门迪希举行的摇滚音乐节来说，最危险的是："在空旷场所，没有任何遮挡物保护人群。"</p>
+<p>
+如果一群人遇上了雷雨，每个人必须至少保持15到30米的安全距离，以免一人被雷击中，多人连带受伤。 就像在德国埃菲尔（Eifel）的一个节日庆祝活动上，一道闪电就能击伤数十人。闪电击中的力量能将人抛至数米高。2012年在萨克森州举行的一个音乐节上就发生过类似情况。当时51人遭雷击受伤。</p>
+<p>
+德国气象局（DWD）认为，整个周末莱茵兰-普法尔茨地区仍将出现冰雹、强降雨的恶劣天气，降雨量达到每平方米40升。实际上去年，门迪希音乐节的爱好者就曾尝到过雷电的苦头，当时33人被击伤。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19307172/19305732" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305732_401,00.jpg" alt="Deutschland Rock am Ring " title="兴奋的摇滚乐粉丝"></a>
+<p>兴奋的摇滚乐粉丝</p>
+</div> <p>
+<b>德国南部持续降雨</b></p>
+<p>
+强降雨导致德国一些地区，特别是德国南部地区的道路、交通受阻，雨水淹没了道路，灌进了居民住所的地下室。巴登-符腾堡州的施瓦本格明德（Schwäbisch Gmünd）出现山体滑坡。当地警方一名发言人说，六栋房屋被摧毁，无法居住。受影响的23个居民只能在亲友家借住。</p>
+<p>
+德国气象局预警称，今明两天在德国最南部和西部地区还将出现部分强降雨和雷雨天气。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0db?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一点点市场经济</a>
 </h2>
 <p>
@@ -985,52 +1030,6 @@ rechts
 "欧洲在这方面应该效仿日本、中国和美国"，参与这次联署行动的企业要求。这些国家早已成功地推行了对货车的排量和油耗限制。多家欧洲企业都生产大型货车，包括戴姆勒（Daimler）、沃尔沃（Volvo）和曼恩（MAN）。如果欧盟引入限制措施，这些企业将会受到直接影响。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Izlm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国公布IS恐怖嫌疑犯详情</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法国司法部门公布的消息，叙利亚人萨勒赫·A（ Saleh A）自动前往巴黎的一个区警察局自首。他供认，他掌握着"伊斯兰国"圣战者民兵潜伏小组的情况。他们准备在德国实施恐怖袭击。</p>
-<p>
-法国警方继而将其拘留。反恐专家对这名叙利亚人进行了多次审问。之后，萨勒赫·A被控参加"与恐怖主义行动有关的刑事犯罪团伙"并受到司法调查。德国已经申请将其引渡。</p>
-<p>
-据巴黎方面称，根据萨勒赫·A的口供，法国人将情况通报了德国。两国随即联合展开调查，最终另外3名疑犯也落网。</p>
-<p>
-<b>从反对阿萨德到加入"伊斯兰国"</b></p>
-<p>
-据法国调查人员说，叙利亚人萨勒赫·A在参加"各种圣战运动"之前，先是作为反对派成员参加了反对叙利亚当权者阿萨德（ Baschar al-Assad）的战斗。被"伊斯兰国"俘虏后，他才成为这一恐怖民兵组织的成员。、</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19303686/19143434" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19143434_401,00.jpg" alt="Deutschland Düsseldorf - Festnahme Terrorverdächtiger Brüssel" title="布鲁塞尔警方搜捕恐怖袭击分子"></a>
-<p>布鲁塞尔警方搜捕恐怖袭击分子</p>
-</div> <p>
-根据迄今所掌握的调查资料，犯罪嫌疑人萨勒赫·A与另外一人通过所谓的巴尔干线路来到欧洲。目前调查人员正试图查明他逗留法国的原因。法国当局表示，目前这个圣战分子"潜伏小组"与去年11月13日和今年3月22日在巴黎和布鲁塞尔制造了恐怖袭击的法国和比利时恐怖分子网络没有联系。</p>
-<p>
-<b>在难民营被抓获</b></p>
-<p>
-周四，德国安全部门逮捕了计划在杜塞尔多夫老城实施恐怖袭击的3名叙利亚嫌犯。据联邦检察院公布的消息，他们分别是在北威州逮捕的一名25岁嫌犯，勃兰登堡州逮捕的一名27岁嫌犯以及在巴符州逮捕的一名31岁嫌疑犯。</p>
-<p>
-其中27岁的叙利亚疑犯在勃兰登堡州小城奥德布鲁赫的一个难民营被逮捕。他在2015年9月在该难民营登记注册，并提出庇护申请，但是尚未获得批准。期间他失踪5个月，直到周三（6月1日）才重新露面。据西南德电台报道，另外2名叙利亚人也是在难民营被逮捕。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19303686/19303575" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19303575_401,00.jpg" alt="Düsseldorf Polizisten gehen Streife in der Altstadt" title="在杜塞尔多夫老城巡逻的德国警察"></a>
-<p>在杜塞尔多夫老城巡逻的德国警察</p>
-</div> <p>
-<b>2014年接受袭击任务</b></p>
-<p>
-据联邦检察院掌握的情况，27岁的叙利亚恐怖疑犯和在巴黎被逮捕的疑犯于2014年春季在叙利亚接受了"伊斯兰国"实施恐怖袭击的命令。他们于2014年5月抵达土耳其，之后分别于2015年3月和7月从土耳其前往希腊，之后前往德国。今年1月，他们说服现在北威州被逮捕的25岁叙利亚人参加袭击行动。据称，被逮捕的31岁疑犯负责制造炸药。该名嫌犯从2014年10月起就已生活在德国。</p>
-<p>
-<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
