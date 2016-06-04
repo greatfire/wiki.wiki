@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚向“伊斯兰国首都”继续挺进</a>
+</h2>
+<p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/06/160604_china_hongkong_64_vigil" target="bbc-mirror">香港维园六四烛光集会数万民众参与</a>
 </h2>
 <p>香港市民支援爱国民主运动联合会周日（4日）在维多利亚公园举行烛光晚会，悼念六四天安门事件27周年。数以万计香港民众参加集会。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>今天是六四事件27周年的日子，台湾陆委会发表书面声明，指出“自由、民主、人权与法治，是全世界人民共同珍惜的生活方式，以及普世价值”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_shangri_la_us_china_japan_india_scs" target="bbc-mirror">南海舌战：美划线 日谴责 中国软中硬</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_land_rover_lawsuit" target="bbc-mirror">捷豹路虎起诉中国江铃抄袭揽胜极光</a>
 </h2>
 <p>英国捷豹路虎以涉嫌抄袭路虎揽胜极光车型起诉中国江铃汽车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160603_vd_japan_father_apology" target="bbc-mirror">视频：日本“失踪”男孩的父亲向公众道歉</a>
-</h2>
-<p>7岁的北海道男童田野冈大和在失踪6天后获救后，他的父亲田野冈贵之对记者说对儿子非常抱歉，对给许多人带来的麻烦也很抱歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
