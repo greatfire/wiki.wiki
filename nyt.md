@@ -74,7 +74,7 @@
 </h2>
 <p>数以万计的香港人每年6月4日都要举行烛光集会，悼念死去的民主示威者。但今年，一些人更关注在香港实现更广泛的民主和自治。政界人士和学生分享了民主运动中的分歧。                Lam Yik Fei for The New York Times                李卓人，立法会议员、抗议领袖                                    Lam Yik Fei for The New York Times                    黄洋达，社会活动人士                                        La...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/saturn-opposition-rings-titan/" target="nyt-mirror">今夜土星冲日，美丽光环肉眼可见</a>
 </h2>
