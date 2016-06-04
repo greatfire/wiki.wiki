@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图籍：港独人士冲击香港维园六四纪念</a>
+</h2>
+<p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚向“伊斯兰国首都”继续挺进</a>
+</h2>
+<p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚军向“伊斯兰国首都”继续挺进</a>
 </h2>
 <p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
 <p>
@@ -51,13 +63,13 @@
 </h2>
 <p>六四天安门事件27周年，台湾前总统马英九发表感言，表示如果中国当局能平反六四，不但让世界耳目一新，也能展现身为大国应有的气度和自信。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_hongkong_64_poll" target="bbc-mirror">港大民调：支持平反六四 年轻人比例增加</a>
 </h2>
 <p>港大民意研究计划总监钟庭耀撰文表示，调查显示，大部分香港人仍然认为推动中国民主和经济发展是自己的责任，这是香港巿民的良好意愿，</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160604_cancer_individualized_medicine" target="bbc-mirror">克癌在望：抗癌进入个体化精确疗法时代</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>他是20世纪最伟大的运动员之一，也是一名民权斗士和诗人，他的影响力超出体育、种族和国籍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160604_football_copa_america_open" target="bbc-mirror">百年美洲杯：揭幕战东道主美国负于哥伦比亚</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160603_sports_fifa_blatter_compensation" target="bbc-mirror">布拉特等FIFA前高管“给自己开8000万美元”</a>
 </h2>
 <p>这些前官员包括前主席布拉特（Sepp Blatter）、前秘书长瓦尔克（Jérôme Valcke）和前财务总监卡特纳（Markus Kattner）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_canada_china_dissatisfaction" target="bbc-mirror">中国外长训斥记者后加拿大政府表示不满</a>
-</h2>
-<p>加拿大总理特鲁多周五（6月3日）说，加拿大政府已经对中国外长王毅训斥一名加拿大记者表示不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160603_land_rover_lawsuit" target="bbc-mirror">捷豹路虎起诉中国江铃抄袭揽胜极光</a>
-</h2>
-<p>英国捷豹路虎以涉嫌抄袭路虎揽胜极光车型起诉中国江铃汽车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
