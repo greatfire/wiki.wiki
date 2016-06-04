@@ -39,7 +39,7 @@
 </h2>
 <p>台湾总统蔡英文周六（6月4日）将在就任后首次在社交媒体脸书上“针对六四提出两岸关系的看法”，引起关注。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160603_sports_fifa_blatter_compensation" target="bbc-mirror">布拉特等FIFA前高管“给自己开8000万美元”</a>
 </h2>
