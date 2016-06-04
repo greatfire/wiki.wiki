@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0Pt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界拳王阿里逝世</a>
 </h2>
@@ -214,7 +214,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0Ol?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文感言 不要让"六四"成为两岸难言之隐</a>
 </h2>
