@@ -21,7 +21,7 @@
 </h2>
 <p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚向“伊斯兰国首都”继续挺进</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>香港市民支援爱国民主运动联合会周日（4日）在维多利亚公园举行烛光晚会，悼念六四天安门事件27周年。数以万计香港民众参加集会。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_dpp_kmt" target="bbc-mirror">六四周年 台湾朝野两党呼吁北京推进民主</a>
 </h2>
