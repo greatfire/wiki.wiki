@@ -69,7 +69,7 @@
 </h2>
 <p>正在新加坡举行的香格里拉对话会温度升高，各国代表的讲话开始撞出火花。多位国际分析人士称，美国和中国在南海问题上玩的是“比胆量游戏”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>参加美国本年度临床癌症医师协会年会的专家们，聚焦研讨个人化癌症疗法新时代话题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_muhammad_ali_orbit" target="bbc-mirror">新闻人物：世界拳坛传奇穆罕默德·阿里</a>
 </h2>
