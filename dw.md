@@ -748,7 +748,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IyzL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斋月餐馆是否营业，真由老板决定？</a>
 </h2>
@@ -805,7 +805,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Iyz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国也要引入手机预付卡实名制</a>
 </h2>
