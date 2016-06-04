@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0TT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">27周年艰难的纪念 北京持续高压</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，在"六四事件"周年纪念之际，中国警方周六扣留了几名活动人士，其他还有不少活动人士受到安全力量的严密管控。</p>
+<p>
+据中国非政府组织"维权网"称，包括诗人梁太平在内的六名人权活动人士从周四起就因试图私下举行"六四"纪念仪式而被北京警方拘留，理由是涉嫌"寻衅滋事罪"。据自由亚洲电台报道，还有一名人权活动人士目前仍然"失踪"。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,4267896_4,00.jpg" alt="Tiananmen Aktivisten" title="张先玲资料照片"><p>张先玲资料照片</p>
+</div>
+<p>和往年一样，"天安门母亲"仍然处于严密的监视控制之下。这个组织的成员都是在"六四"暴力镇压中失去孩子的父母。张先玲在1989年的浩劫中失去了自己19岁的儿子。她对法新社记者表示，周六，当她和十几名其他父母去北京的一座公墓祭奠自己早逝的孩子的时候，周围全是安全人员。</p>
+<p>
+"从上个星期我们就处于监视之中，……在墓园里大概有30个便衣警察"，张先玲透露。天安门母亲组织发表了一封公开信，控诉他们所遭受的"27年的白色恐怖"。</p>
+<p>
+<strong>香港学生组织与“六四”纪念划清界限</strong></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%AD%E5%9B%9B27%E5%91%A8%E5%B9%B4-%E5%90%84%E5%9C%B0%E4%B8%BE%E8%A1%8C%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8A%A8/a-19304482" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“六四”27周年 各地举行悼念活动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“六四事件”27周年纪念日来临之际，北京政府与往年一样，加强监控异议人士、严禁相关活动。台湾、香港和日本等地则相继举行集会，悼念六四亡灵。 与此同时，美国敦促中国当局停止侵犯人权。
+(03.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%AD%E5%9B%9B%E5%B0%86%E4%B8%B4-%E5%8C%97%E4%BA%AC%E4%B8%A5%E5%AF%86%E7%9B%91%E6%8E%A7%E6%B4%BB%E5%8A%A8%E4%BA%BA%E5%A3%AB/a-19296211" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">六四将临 北京严密监控活动人士</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>六四27周年纪念日临近，中国当局再次祭出“强力维稳”的手段，包括“天安门母亲”丁子霖、知名媒体人高瑜等多名活动人士被严格监控或“被旅游”。 (31.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%9D%9A%E6%8C%81%E7%BB%B4%E5%9B%AD%E5%85%AD%E5%9B%9B%E6%99%9A%E4%BC%9A/a-19291930" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：为什么要坚持维园六四晚会？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港维园六四晚会引发争议，它与香港"本土意识"及民主抗争之间有什么关系？ (29.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>此外法新社还报道称，尽管近年来香港民众对于获得更多自治权的呼声越来越高，但是年轻活动人士却拒绝参加周六举行的一年一度"六四"纪念烛光晚会。每年都会吸引上万人参加的守夜活动，已经造成香港民主派阵营的分化日益严重，一方主张继续纪念"六四"遇难者，而另一方则认为烛光晚会所传达的信号已经变得越来越不合时宜。</p>
+<p>
+作为特别行政区的香港是中国领土上唯一可以举行大型纪念活动悼念"六四"死难者的地方。但是年轻的"本土派"运动认为，香港应该推进实现自治甚至是独立，而不应该去努力推动中国大陆的民主化--而这正是烛光晚会的主旨。</p>
+<p>
+越来越多的学生组织已经不再参加这一活动。"我们这一代人希望为香港的民主而斗争"，香港大学学生会会长孙晓岚说，建立一个民主的中国"不是我们的责任"。</p>
+<p>
+据悉，作为烛光晚会的创始机构之一，香港学联也已经宣布退出支联会，不再参加今年的活动。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1IxD7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文访韩为竞选总统铺路？</a>
 </h2>
 <p>
@@ -232,7 +299,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0Op?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“六四”镇压，“文革”另一面</a>
 </h2>
@@ -954,55 +1021,6 @@ rechts
 马尼拉将与中国的争议提交国际永久仲裁庭。但北京不承认仲裁庭对此案的管辖权。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给</i><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Izcp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遇害留德女大学生追悼会在德绍举行</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8D%E5%91%BD%E6%A1%88%E7%BB%A7%E7%BB%AD%E5%8F%91%E9%85%B5%E5%AB%8C%E7%8A%AF%E8%A2%AB%E6%8C%87%E5%AE%98%E4%BA%8C%E4%BB%A3/a-19291832" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德绍命案继续发酵：嫌犯被指“官二代”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>25岁的中国女生李洋洁在外出跑步时惨遭杀害，命案嫌犯是一名20岁的德国男子及其女友。嫌犯的供词以及嫌犯父母在当地警局任职的事实，让案件看起来疑点重重。 (29.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%9C%E9%83%A8%E5%8D%8E%E4%BA%BA%E7%BE%A4%E4%BD%93%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E5%BE%B7%E7%BB%8D%E8%B0%8B%E6%9D%80%E6%A1%88/a-19289838" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国东部华人群体如何看待德绍谋杀案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一名中国女学生遭到谋杀的案件震撼了德国东部城市德绍。与此同时，关于东部地区种族排外情绪的报道不断登上媒体头条。德国之声记者走访了一些生活在东部的华人。 (27.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8D%E5%91%BD%E6%A1%88%E6%9D%8E%E6%B4%8B%E6%B4%81%E5%AE%B6%E5%B1%9E%E4%B8%8A%E4%B9%A6%E6%8A%97%E8%AE%AE%E6%A3%80%E5%AF%9F%E5%AE%98/a-19284504" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德绍命案：李洋洁家属上书抗议检察官</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国女学生李洋洁遭到残忍杀害一案引发事发当地民众及德国华人圈的极大关注。随着案件调查工作的进行，有不少人对调查人员的做法提出质疑，而对于检察官在新闻发布会上的一些说法，死者家属表示极其不满。 (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）遇害留德女大学生李洋洁的追悼会在萨克森-安哈尔特州举行。安哈尔特应用技术大学一名发言人表示，周四（6月2日）出席追悼会的是李洋洁的家人以及要好的同学和学校工作人员。"对我们来说，今天不是容易的一天。"李洋洁生前在该校就读建筑系。周三，她的遗体火化。本周末，李洋洁的父母将携骨灰盒返回中国。遇害三周后举行的这场追悼会谢绝公众参加。</p>
-<p>
-与此同时，警方和检察院继续调查案情。瑙姆堡（Naumburg）检察院发言人特维斯（Klaus Tewes）向《中德意志报》表示，目前的重点是问询证人、分析痕迹、取证、对周遭环境的调查以及专家评估。</p>
-<p>
-一名20岁的男子及其同龄女友涉嫌谋杀了25岁的李洋洁。这名男子的父母均为警察。5月11日，李洋洁外出跑步未归。两天后发现了她的尸体，已受到严重破坏。目前，上述两名嫌犯被拘留审查。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
