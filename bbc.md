@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_dpp_kmt" target="bbc-mirror">六四周年 台湾朝野两党呼吁北京推进民主</a>
+</h2>
+<p>台湾执政的民进党中央表示，期盼北京当局正面看待两岸人民共同对民主化的呼声，深化改革，朝民主化方向迈进并取得进步。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_reaction" target="bbc-mirror">六四周年 台湾陆委会吁北京应抚平历史伤痕</a>
 </h2>
 <p>今天是六四事件27周年的日子，台湾陆委会发表书面声明，指出“自由、民主、人权与法治，是全世界人民共同珍惜的生活方式，以及普世价值”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/06/160604_world_outlook_trump_media_addiction" target="bbc-mirror">美国大选：媒体的特朗普“依恋症”</a>
 </h2>
 <p>BBC驻美记者观察发现大选季节怪现象：主流媒体似乎已经离不开特朗普了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_pay" target="bbc-mirror">英国与欧盟：去留争议之三 —— 工作薪酬</a>
-</h2>
-<p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
