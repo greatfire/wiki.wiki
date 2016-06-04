@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0Ol?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文感言 不要让"六四"成为两岸难言之隐</a>
 </h2>
@@ -170,7 +170,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Izyc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“六四”27周年 各地举行悼念活动</a>
 </h2>
