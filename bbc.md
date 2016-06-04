@@ -21,7 +21,7 @@
 </h2>
 <p>今天是六四事件27周年的日子，台湾陆委会发表书面声明，指出“自由、民主、人权与法治，是全世界人民共同珍惜的生活方式，以及普世价值”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
 </h2>
