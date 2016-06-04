@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ix74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">不工作白拿钱 到底行不行?</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)此次公投的倡议者之一汉尼(Daniel Häni)对德新社介绍说，如果支持者获得了多数，瑞士就将对宪法进行相应的修订，并出台一部专门的法律来确定无条件基本收入的高低、以及具体的资金来源。按照倡议者的初步构想，每个成年人届时每月将获得由国家无条件发放的2500瑞士法郎(购买力平价折算后相当于德国的1100欧元)，儿童则将得到625法郎。而现有的养老金、失业金以及其他社会福利补助金将被取消。值得注意的是，正式的公投案中，并没有提到任何的具体数字，也没有提出任何具体的资金来源方案，只是强调无条件基本收入将能让全体民众过上"有尊严的生活"，并确保大家"都能参与到公众生活中来"。</p>
+<p>
+不少支持者认为，无条件基本收入意味着"瑞士的解放"、"对第四次工业革命的唯一正确回应"。而反对者则认为，这种"由摇篮到坟墓的国家福利"，是"懒汉们的疯狂计划"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/18411481" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18411481_404,00.jpg" alt="Industrie 4.0 Symbolbild Roboter Produktion Fabrik" title="工业4.0、人工智能日益取代人工劳动，经济学家预测未来的工作岗位数量将显著减少。"></a>
+<p>工业4.0、人工智能日益取代人工劳动，经济学家预测未来的工作岗位数量将显著减少。</p>
+</div> <p>
+一些经济学家则从产业革命的角度来看待问题，他们认为，随着信息化进程的深入，越来越多的
+<a href="http://dw.com/zh/%E5%B7%A5%E4%B8%9A40%E5%B0%86%E6%88%90%E4%B8%BA%E5%B0%B1%E4%B8%9A%E6%9D%80%E6%89%8B/a-18991118">工作岗位将会被机器人、人工智能所取代</a>。此次瑞士的公投倡议者就明确表示，无条件最低收入将会是"对科技进步的人性回应"。而希腊前财长、经济学教授瓦鲁法基斯(Yannis Varoufakis)进一步解释说，机器人取代人类进行劳动的进程早已开始，"但是机器人却不会消费。"他认为，数字化进程、人工智能发展所带来的一些社会问题，能够通过无条件基本收入制度来解决，"而瑞士是一个特别富有的国家，是进行这场试验的理想之地。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/19035217" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035217_404,00.jpg" alt="Deutschland Yanis Varoufakis Gründung von DiEM 25 PK in Berlin" title="希腊前财长、经济学教授瓦鲁法基斯:机器人会工作，但机器人不会消费"></a>
+<p>希腊前财长、经济学教授瓦鲁法基斯:机器人会工作，但机器人不会消费</p>
+</div> <p>
+<b>钱从哪里来？</b></p>
+<p>
+反对者担心，引入无条件基本收入制度，将会给公共财政造成难以承受的负担，从而给宏观经济带来难以估量的后果。根据瑞士圣加仑大学的一项研究，仅仅依靠取消养老金、失业金以及其他社会福利补助金，尚无法给每个公民每月发放2500瑞士法郎；剩余的财政缺口，达每年1500亿瑞郎之巨。研究人员担心，这一缺口最终还是要靠增税来填补--增值税届时最高将达到50%！不过，支持者认为这项研究并不严谨，强调财政缺口可以通过"更为聪明的社会财富分配"来填补，无须增税。</p>
+<p>
+此外，瑞士政府以及主要政党还担心，有了无条件基本收入的保障，不少人可能将不再愿意工作，从而导致社会生产值下滑。</p>
+<p>
+对此，支持者反驳称，获得保障的公民不会成为懒汉。最新的民意调查也显示，绝大多数的瑞士人愿意在基本需求得到无条件保障的情况下，继续工作；选择不工作的人只占2%。</p>
+<p>
+<b>新自由主义者欲降低工资成本</b></p>
+<p>
+与许多人所想的不同，无条件基本收入这一构想，最初的提出者并非是支持增加福利的左派，而是自由主义者。17世纪的英国哲学家、"自由主义之父"洛克(John Locke)就曾指出，每一个人都"有权获得完全的自由与平等"；上世纪70年代，新自由主义代表人物、诺贝尔经济学奖得主弗里德曼(Milton Friedmann)提出了"负所得税"概念，可谓是无条件基本收入的雏形。弗里德曼还指出了其对宏观经济的好处：公共财政的福利支出将有所下降、对劳动力市场的管制将更加宽松、低工资领域有望进一步扩大。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/17116767" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17116767_404,00.jpg" alt="Götz Wolfgang Werner" title="日化连锁超市DM老板维尔纳是无条件基本收入制度的铁杆支持者"></a>
+<p>日化连锁超市DM老板维尔纳是无条件基本收入制度的铁杆支持者</p>
+</div> <p>
+而近年来，德语国家内最知名的无条件基本收入支持者，则是亿万富翁、日化连锁超市DM老板维尔纳(Götz Werner)：他在2005年时就说，经济界的一个任务就是"将人从工作中解放出来"。不过，这位富翁的言论却遭到一些左派人士的反对，认为以维尔纳为代表的雇主不过是想借无条件基本收入之机，以更低的工资成本雇佣员工--按照维尔纳等人的方案，德国人每月从国家领取200欧元~600欧元的基本净收入，有了这一保障的人，将更加愿意接受低工资的工作，而雇主也不再需要为员工缴纳养老金、失业保险等费用；此外，由于社会福利发放方式的简化，还能为国家节省不少官僚成本。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/16143455" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16143455_404,00.jpg" alt="Symbolbild Finnland Wirtschaft" title="2015年当选的芬兰新政府，已经明确提出要试行无条件基本收入制度，初步金额定为每个成年人每月600欧元。该方案的主要目的是降低官僚体系的运行成本，可以说充满了新自由主义色彩。"></a>
+<p>2015年当选的芬兰新政府，已经明确提出要试行无条件基本收入制度，初步金额定为每个成年人每月600欧元。该方案的主要目的是降低官僚体系的运行成本，可以说充满了新自由主义色彩。</p>
+</div> <p>
+值得一提的是，目前德国居民每人每月平均获得的社会福利金额为885欧元--高于维尔纳等人提出的200~600欧元。</p>
+<p>
+<b>左翼政党要求劫富济贫</b></p>
+<p>
+也正是由于这一原因，工会等左派力量强烈反对目前充满新自由主义色彩的无条件基本收入方案。德国左翼党就明确表示，"拒绝接受一切不包含将社会财富自上而下再分配的方案"。左翼党强调，真正具有解放性质的无条件基本收入方案，应当是"大规模社会变革进程的一部分"。该党成立了一个研究小组，提出如果在德国引入无条件基本收入制度，成年居民每月应获得1080欧元，而现有的大部分社会福利补助也不应被取消；同时还应当实行严格的最低工资保障制度，并缩短工作时长、推行左派色彩的税收制度改革。当然，由于高昂的成本，德国左翼党的这一方案并没有得到深入的探讨。</p>
+<p>
+<b>"瑞士方案"到底行不行？</b></p>
+<p>
+相比上述两种泾渭分明的方案，瑞士此次的公投案则充满了折衷色彩。倡议者汉尼说，基本收入将"让人获得自我授权的权利"。公投案称，公民应有权免于担忧基本的生存问题，劳动者在和资方谈判时的权利也应当得以扩大，个人的决策空间也应获得进一步的拓展。从这一角度而言，待公投的"瑞士方案"充满了左翼色彩，并相信大多数人依然会在有基本收入保障时继续工作。而人们工作的动力，则不再是迫于生存压力，而是因为自身具备工作的意愿--支持者认为，人天然具有融入社会、自我价值实现的动机。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/19292110" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19292110_404,00.jpg" alt="BdT Berlin 400-m-Schriftzug für bedingungsloses Grundeinkommen" title="5月29日，柏林民众在勃兰登堡门前摆出400米长的巨幅标语，支持无条件基本收入制度。"></a>
+<p>5月29日，柏林民众在勃兰登堡门前摆出400米长的巨幅标语，支持无条件基本收入制度。</p>
+</div> <p>
+但另一方面，"瑞士方案"并不包括任何自上而下的财富再分配，包括养老保险在内的许多现有社会福利也将被取消。这与左翼人士所支持的方案相去甚远。</p>
+<p>
+德国自由撰稿人罗伊特(Timo Reuter)不久前在《时代周报》上刊发客席评论，探讨了所谓"瑞士模式"究竟能有多大的潜力。他在文章中问道："基本收入获得无条件保障的人，是否真会拒绝从事压榨性质的低工资工作？这又会导致怎样的后果？它又会引发怎样的解放潮流？是否会引起劳资关系的重大变化？不过，为了解答这些问题，瑞士人首先要在公投中作出历史性的决定，为无条件基本收入铺平道路。"</p>
+<p>
+而瑞士《新苏黎世报》则预测，公投案"注定通不过"。该报认为，瑞士人对资金来源不明确的福利方案向来抱以怀疑的态度。文章指出，近年来，提高最低工资标准、延长法定带薪休假的公投已经先后被否决。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0Op?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“六四”镇压，“文革”另一面</a>
 </h2>
 <p>
@@ -899,58 +980,6 @@ rechts
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyvU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">争议议案惹麻烦 土耳其召回驻德大使</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%85%E6%BB%A1%E4%BA%89%E8%AE%AE%E7%9A%84%E8%AE%AE%E6%A1%88/a-19299819" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">充满争议的议案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦议会周四就一个世纪前的历史公案进行表决，认定土耳其曾对亚美尼亚人进行了种族屠杀。目前，深陷难民危机的德国以及欧盟需要土耳其遵守协议，但土耳其方面已经多次就亚美尼亚问题议案提出威胁。德国政府正努力与这项表决保持距离。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%B9%B6%E9%9D%9E%E5%90%88%E9%80%82%E7%9A%84%E5%9C%BA%E5%90%88/a-19299699" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：并非合适的场合</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦议院周四对第一次世界大战期间奥斯曼帝国对亚美尼亚人的杀害是否定义为种族屠杀做出表决。德国之声总编Alexander Kudascheff认为这一做法是错误的。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%A7%A3%E8%84%B1%E7%9A%84%E7%A7%98%E5%AF%86%E5%9C%A8%E4%BA%8E%E9%93%AD%E8%AE%B0/a-19299736" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：解脱的秘密在于铭记</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦议院敦促土耳其正视亚美尼亚种族屠杀的历史。德国之声评论员Christoph Strack赞成这一做法，因为德土两国只有理清各自的历史问题，才能为共同的未来扫清路障。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网) 土耳其总理耶伊尔德勒姆(Binali Yildirim)周四中午向外界宣布了召回驻德大使的决定。他说，德国议会之所以通过了这样的议案，是因为"亚美尼亚种族主义团体的游说"。</p>
-<p>
-正在肯尼亚进行访问的土耳其总统埃尔多安也向外界确认了召回大使的消息。他说，驻德大使将回国就此事进行磋商。</p>
-<p>
-此前，土耳其副总理库尔图尔穆什（Numan Kurtulmus）表示，德国议会认定土耳其曾对亚美尼亚人进行种族屠杀的议案"是一个历史性的错误"，土耳其"理所当然地会通过所有渠道作出必要的回应"。他指责该议案"歪曲事实、毫无根据"。</p>
-<p>
-近年来，已经有多个国家认定奥斯曼帝国曾在第一次世界大战期间对境内的亚美尼亚人进行种族屠杀。土耳其政府也曾多次以召回大使的手段进行抗议。</p>
-<p>
-而亚美尼亚方面则对德国议会的决定表示欢迎。亚美尼亚外长纳尔班迪安(Edward Nalbandian)说："作为奥斯曼帝国当年的盟国，德国以及奥地利现在都已经承认了各自的历史责任。但是土耳其政府却依然固执地不承认种族屠杀这一不可辩驳的事实。"他指出，101年以来，国际社会一直在等待土耳其直面自己的历史。</p>
-<p>
-<em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">使用我们的</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">App</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">，</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">阅读文章更方便</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">！</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">给</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);"><u><a href="mailto:yingyong@dingyue.info" style="color: rgb(0, 0, 0); text-decoration: underline;">yingyong@dingyue.info</a></u></em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">发送一封空白电子邮件就能得到软件和相关信息</em><em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 17px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 1; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
