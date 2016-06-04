@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
+</h2>
+<p>六四天安门事件27周年，台湾前总统马英九发表感言，表示如果中国当局能平反六四，不但让世界耳目一新，也能展现身为大国应有的气度和自信。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_hongkong_64_poll" target="bbc-mirror">港大民调：支持平反六四 年轻人比例增加</a>
 </h2>
 <p>港大民意研究计划总监钟庭耀撰文表示，调查显示，大部分香港人仍然认为推动中国民主和经济发展是自己的责任，这是香港巿民的良好意愿，</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_muhammad_ali_orbit" target="bbc-mirror">新闻人物：世界拳坛传奇穆罕默德·阿里</a>
 </h2>
 <p>他是20世纪最伟大的运动员之一，也是一名民权斗士和诗人，他的影响力超出体育、种族和国籍。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160604_football_copa_america_open" target="bbc-mirror">百年美洲杯：揭幕战东道主美国负于哥伦比亚</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国国防部长阿什顿·卡特在新加坡的国际安全论坛上呼吁建立地区安全网络，向中国提出更紧密军事合作的意愿。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_eu_referendum_polling_cards" target="bbc-mirror">去留欧盟公投：数千张投票卡错寄给了非选民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_travel" target="bbc-mirror">英国与欧盟：去留争议之二 —— 旅行侨居</a>
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_indonesia_empty_exhibition" target="bbc-mirror">印尼艺术家空屋推展览 观众一头雾水</a>
-</h2>
-<p>六位印度尼西亚艺术家推出一场没有任何画作或装置的展览，来看展览的观众发现展室是空的之后，感到震惊和困惑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
