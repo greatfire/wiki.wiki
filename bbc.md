@@ -33,7 +33,7 @@
 </h2>
 <p>正在新加坡举行的香格里拉对话会温度升高，各国代表的讲话开始撞出火花。多位国际分析人士称，美国和中国在南海问题上玩的是“比胆量游戏”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
 </h2>
