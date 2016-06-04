@@ -95,6 +95,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2016/06/160604_world_outlook_trump_media_addiction" target="bbc-mirror">美国大选：媒体的特朗普“依恋症”</a>
+</h2>
+<p>BBC驻美记者观察发现大选季节怪现象：主流媒体似乎已经离不开特朗普了。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_pay" target="bbc-mirror">英国与欧盟：去留争议之三 —— 工作薪酬</a>
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160603_fish_eat_plastic" target="bbc-mirror">研究表明：幼鱼像儿童爱吃快餐一样爱吃塑料</a>
 </h2>
 <p>瑞典研究人员说，海里的鱼苗爱吃塑料就像儿童喜欢吃不健康的快餐一样。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_pocket_money" target="bbc-mirror">零用钱大比拼 英国男孩比女孩“手头更宽绰”</a>
-</h2>
-<p>一项调查显示，去年英国男童每周所得零用钱比女童要高13%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
