@@ -81,7 +81,7 @@
 </h2>
 <p>港大民意研究计划总监钟庭耀撰文表示，调查显示，大部分香港人仍然认为推动中国民主和经济发展是自己的责任，这是香港巿民的良好意愿，</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160604_cancer_individualized_medicine" target="bbc-mirror">克癌在望：抗癌进入个体化精确疗法时代</a>
 </h2>
