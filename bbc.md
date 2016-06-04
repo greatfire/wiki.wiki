@@ -21,7 +21,7 @@
 </h2>
 <p>他是20世纪最伟大的运动员之一，也是一名民权斗士和诗人，他的影响力超出体育、种族和国籍。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160604_football_copa_america_open" target="bbc-mirror">百年美洲杯：揭幕战东道主美国负于哥伦比亚</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部长阿什顿·卡特在新加坡的国际安全论坛上呼吁建立地区安全网络，向中国提出更紧密军事合作的意愿。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_eu_referendum_polling_cards" target="bbc-mirror">去留欧盟公投：数千张投票卡错寄给了非选民</a>
 </h2>
