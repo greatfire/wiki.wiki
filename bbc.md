@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总统蔡英文周六（6月4日）将在就任后首次在社交媒体脸书上“针对六四提出两岸关系的看法”，引起关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160603_sports_fifa_blatter_compensation" target="bbc-mirror">布拉特等FIFA前高管“给自己开8000万美元”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国捷豹路虎以涉嫌抄袭路虎揽胜极光车型起诉中国江铃汽车。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160603_vd_japan_father_apology" target="bbc-mirror">视频：日本“失踪”男孩的父亲向公众道歉</a>
 </h2>
