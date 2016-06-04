@@ -282,7 +282,7 @@ Xenia I.的母亲希望，女儿能自我反省向调查人员开口，讲出真
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J00J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">融入法：机会还是限制？</a>
 </h2>
