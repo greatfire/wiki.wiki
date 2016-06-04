@@ -57,19 +57,19 @@
 </h2>
 <p>经家族发言人确认，前世界重量级拳击冠军穆罕默德·阿里逝世，享年74岁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">拳王阿里与病魔抗争32年逝世享年74岁</a>
 </h2>
 <p>美国拳击界传奇人物穆罕默德·阿里在与帕金森氏病进行了32年的斗争之后去世，享年74岁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_taiwan_tsai_ing-wen_tiananmen_fb" target="bbc-mirror">台总统蔡英文在社交媒体上发表“六四感言”</a>
 </h2>
 <p>周六（6月4日），台湾总统蔡英文就任后首次在社交网站脸书（Facebook）上发帖谈论“六四”历史，表示希望两岸对民主与人权的看法会在未来“趋向一致”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_usa_china_security_diplomacy" target="bbc-mirror">香格里拉论坛：美防长卡特呼吁中美加强安全合作</a>
 </h2>
