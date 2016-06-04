@@ -58,7 +58,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ix74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">不工作白拿钱 到底行不行?</a>
 </h2>
@@ -166,7 +166,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0Ol?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文感言 不要让"六四"成为两岸难言之隐</a>
 </h2>
