@@ -57,7 +57,7 @@
 </h2>
 <p>台湾执政的民进党中央表示，期盼北京当局正面看待两岸人民共同对民主化的呼声，深化改革，朝民主化方向迈进并取得进步。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_reaction" target="bbc-mirror">六四周年 台湾陆委会吁北京应抚平历史伤痕</a>
 </h2>
