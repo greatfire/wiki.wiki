@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_reaction" target="bbc-mirror">六四周年 台湾陆委会吁北京应抚平历史伤痕</a>
+</h2>
+<p>今天是六四事件27周年的日子，台湾陆委会发表书面声明，指出“自由、民主、人权与法治，是全世界人民共同珍惜的生活方式，以及普世价值”。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
 </h2>
 <p>六四天安门事件27周年，台湾前总统马英九发表感言，表示如果中国当局能平反六四，不但让世界耳目一新，也能展现身为大国应有的气度和自信。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_eu_referendum_pay" target="bbc-mirror">英国与欧盟：去留争议之三 —— 工作薪酬</a>
 </h2>
 <p>英国6月23日就是否脱离欧盟举行公投。去留双方在一些主要议题上如何针锋相对？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160603_japan_boy_survive" target="bbc-mirror">日本“失踪”男孩为何能独自撑过六天？</a>
-</h2>
-<p>在日本北海道鹿部町“失踪”六天，引发日本全国甚至国际关注的七岁男孩，现在已经在医院疗养，他是在哪里渡过这几天的？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
