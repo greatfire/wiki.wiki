@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0di?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“六四”问题，她这么说……</a>
 </h2>
@@ -265,7 +265,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0Pt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界拳王阿里逝世</a>
 </h2>
