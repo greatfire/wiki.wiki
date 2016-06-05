@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160605_muhammad_ali_feature" target="bbc-mirror">穆罕默德·阿里：他为什么堪称伟大？</a>
+</h2>
+<p>传奇拳王穆罕默德·阿里为现代运动员树立了形象榜样，然后他又打破了它。BBC记者深入探讨阿里成为“最伟大的人”的七个理由。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160605_eu_referendum_kinnock" target="bbc-mirror">欧盟公投：工党前领袖吁支持者登记投票留欧</a>
 </h2>
 <p>英国前工党党魁尼尔·基诺克发出警告，称年轻人应登记成为英国欧盟公投选民，否则低投票率或将使英国“被默认”脱离欧盟。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">传奇拳王阿里逝世，享年74岁</a>
 </h2>
 <p>经家族发言人确认，前世界重量级拳击冠军穆罕默德·阿里逝世，享年74岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">拳王阿里与病魔抗争32年逝世享年74岁</a>
-</h2>
-<p>美国拳击界传奇人物穆罕默德·阿里在与帕金森氏病进行了32年的斗争之后去世，享年74岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
