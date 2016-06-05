@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_australia_shark_attack" target="bbc-mirror">澳洲西海岸一周内两次发生致命鲨鱼攻击</a>
+</h2>
+<p>星期日（6月5日）发生的攻击事件导致一名女性潜水者死亡，前往救援的渔民称鲨鱼比他们乘坐的5.5米长的小船还长。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士就公民基本收入建议举行全民公决</a>
 </h2>
 <p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160604_cancer_individualized_medicine" target="bbc-mirror">克癌在望：抗癌进入个体化精确疗法时代</a>
 </h2>
 <p>参加美国本年度临床癌症医师协会年会的专家们，聚焦研讨个人化癌症疗法新时代话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_muhammad_ali_orbit" target="bbc-mirror">新闻人物：世界拳坛传奇穆罕默德·阿里</a>
-</h2>
-<p>他是20世纪最伟大的运动员之一，也是一名民权斗士和诗人，他的影响力超出体育、种族和国籍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
