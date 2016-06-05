@@ -39,7 +39,7 @@
 </h2>
 <p>星期日（6月5日）发生的攻击事件导致一名女性潜水者死亡，前往救援的渔民称鲨鱼比他们乘坐的5.5米长的小船还长。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士就公民基本收入建议举行全民公决</a>
 </h2>
