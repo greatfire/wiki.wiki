@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/cc06rowenahe1/" target="nyt-mirror">在美国上六四课，中国学生心态各异（上）</a>
+</h2>
+<p>何晓清在哈佛开设的“天安门运动历史与记忆”课是海外六四研究的一个中心，让许多来自中国大陆的学生第一次了解六四，也引来一些民族主义者的质疑与攻击。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                                    Becky Kwan                    2011年，何晓清在六四新生课程首批学生组织的天安门运动研讨会上。   ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160605/dengxiaoping-fandeng-huaguofeng-jihui/" target="nyt-mirror">中国举行反邓集会，各派势力此消彼长</a>
 </h2>
 <p>中国各地出现反邓集会，支持政治局撤销邓小平党政军一切职务、提拔华国锋为总理及中共第一副主席的决定。温和派李先念和吴德意外露面。另有几座城市对外国人临时关闭。                    CFP                    邓小平                                                            1976年4月10发布在《纽约时报》上的本文原文。其中照片是由新华社发布的，据称是为了展示人们在集会上对华国锋的任命和邓小平的倒台表示支持。                     编者按：文革爆发50周年这个特殊的时点，让许多的注...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/the-week-in-pictures-june-3-2016/" target="nyt-mirror">一周图片精选：网球拍防御催泪弹</a>
 </h2>
 <p>美国芝加哥发生多起枪击案；德国西部大暴雨引发洪水；巴西民众抗议少女轮奸案；西班牙烟火节；美国阵亡将士纪念日；意大利国庆……一周图片带你了解本周的重要新闻事件。                Stephane Mahe/Reuters                周四，法国南特，反对修改法国劳动法的抗议者使用网球球拍回击催泪弹。                美国芝加哥发生多起枪击案；德国西部大暴雨引发洪水；巴西民众抗议少女轮奸案；西班牙烟火节；美国阵亡将士纪念日；意大利国庆……一周图片带你了解本周的重要新闻事件。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/taiwan-siberian-crane/" target="nyt-mirror">失群的白鹤带给台湾人意外惊喜</a>
-</h2>
-<p>一只偶然来到台湾的西伯利亚白鹤受到明星一样的欢迎，当地政府派专人24小时保护这只罕见的鸟，农民也不再使用农药。白鹤是濒危物种，一般在鄱阳湖越冬。                Sam Yeh/Agence France-Presse — Getty Images                去年12月，一只西伯利亚白鹤在金山农村地区的稻田里。这种鸟在全球仅剩不足4000只，而它是唯一一只出现在台湾的西伯利亚白鹤。                                    Sean Marc Lee for The New York Times                   ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
