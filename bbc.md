@@ -57,7 +57,7 @@
 </h2>
 <p>香港市民支援爱国民主运动联合会周日（4日）在维多利亚公园举行烛光晚会，悼念六四天安门事件27周年。数以万计香港民众参加集会。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_dpp_kmt" target="bbc-mirror">六四周年 台湾朝野两党呼吁北京推进民主</a>
 </h2>
