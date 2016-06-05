@@ -45,7 +45,7 @@
 </h2>
 <p>枪手使用一杆猎枪，在位于里昂和马赛之间的罗讷河畔索尔克附近，从A7公路上方的一座桥梁向在公路上行驶的大巴开枪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_australia_shark_attack" target="bbc-mirror">澳洲西海岸一周内两次发生致命鲨鱼攻击</a>
 </h2>
