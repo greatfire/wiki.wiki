@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160605/muhammad-ali-dies/" target="nyt-mirror">传奇阿里：狂暴雷霆与雷霆之后的那道彩虹</a>
+</h2>
+<p>一代拳王穆罕默德·阿里是集毁誉于一身的传奇巨星。他的才华、激情与多面人格，让他成为一个时代的代表人物。阿里于当地时间的周五辞世，享年74岁。                John Rooney/Associated Press                                                    Kevin Lamarque/Reuters                    2005年，乔治·W·布什总统在白宫仪式上向阿里授予自由勋章，称他是史上最伟大的拳击手。                                        Associat...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160604/cc04ali-obit/" target="nyt-mirror">拳王阿里逝世，享年74岁</a>
 </h2>
 <p>阿里是他所处的那个动荡年代的代表性人物，也是20世纪最有魅力、最具争议性的明星。无论毁誉，阿里在他人生的50年间，都一直是这个世界上最家喻户晓的人物之一。                John Rooney/Associated Press                                三度世界重量级拳王穆罕默德·阿里当地时间周五在菲尼克斯地区的一家医院病逝，享年74岁。阿里是他所处的那个动荡年代的代表性人物，也是20世纪最有魅力、最具争议性的体育明星。阿里在拳台的表现令人心潮澎湃。他那反传统的风格是速度、柔韧与力量的完美结合。但阿里的魅力绝不仅限于体育才华。他思维敏捷、充满...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160602/china-lei-yang-police/" target="nyt-mirror">雷洋案五名涉案民警被立案侦查</a>
 </h2>
 <p>北京市检察院宣布，完成对雷洋案初步调查，已对五名涉案民警进行立案侦查。检方公开调查警察过度使用暴力在中国非常罕见。雷洋之死此前引发广泛对警察施暴的广泛批评。                Greg Baker/Agence France-Presse — Getty Images                2015年3月2日，警察在北京天安门广场对一名男子进行质询。                北京——检察官周三在北京宣布，他们正在对五名警官展开调查，这些警官与上个月一名男子在被拘留时神秘死亡有关。那名男子叫雷洋，去世时29岁，生前从事环保工作，他的女儿刚出生不久。他的死亡被中国网民广泛...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/t01chinaclimb/" target="nyt-mirror">中国的“优胜美地”：探索不为人知的攀岩新大陆</a>
-</h2>
-<p>对于传统攀岩爱好者来说，中国广袤的内陆和潜在的独特地形令人着迷。以阳朔和昆明为中心，来自全球的攀岩者们正在探索和开发这个充满挑战性的新大陆，并把它介绍给世界。                Garrett Bradley                2010年来中国黎明推广传统攀岩的迈克尔·多比，正在攀爬多段路线Back to the Primitive上的Wild Man Variation段。                                    Garrett Bradley                    晚饭墙是一处标志性岩石景观，在整个黎明傈僳族乡都能看到。...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
