@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_sport_muhammad_ali_death_cause" target="bbc-mirror">拳王阿里被证实死于败血性休克</a>
+</h2>
+<p>穆罕默德·阿里的家属确认，传奇拳王是死于“自然原因所致的败血性休克”，并宣布他的葬礼将于周五（6月10日）举行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160604_uk_eu_referendum" target="bbc-mirror">英国欧盟公投：工党前领袖呼吁年轻人投票</a>
 </h2>
 <p>英国前工党领袖金诺克警告说，年轻人一定要在去留欧盟公投中登记投票，如果投票率过低将导致脱离欧盟的一方“自动”获胜。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_usa_china_security_diplomacy" target="bbc-mirror">香格里拉论坛：美防长卡特呼吁中美加强安全合作</a>
 </h2>
 <p>美国国防部长阿什顿·卡特在新加坡的国际安全论坛上呼吁建立地区安全网络，向中国提出更紧密军事合作的意愿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160603_uk_eu_referendum_polling_cards" target="bbc-mirror">去留欧盟公投：数千张投票卡错寄给了非选民</a>
-</h2>
-<p>英国选举委员会说，“软件问题”导致了出错，并将投票卡发到了不符合投票资格的一些欧盟国家公民手中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
