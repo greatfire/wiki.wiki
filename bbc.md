@@ -45,7 +45,7 @@
 </h2>
 <p>在过去数年时间里，阿勒颇一直处于政府军和叛军的分割管制状态。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_france_bus_shooting" target="bbc-mirror">旅游大巴在法国东南部遭枪击 6人受伤</a>
 </h2>
