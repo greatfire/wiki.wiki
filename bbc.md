@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_russia_us_missile_defence" target="bbc-mirror">俄罗斯：美国拒绝就反导系统谈判建议</a>
+</h2>
+<p>俄罗斯国防部副部长安东诺夫说，“当一个国家牺牲他国安全来保障自身安全，这是非常危险的”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_us_china_sea" target="bbc-mirror">克里:中国若设南海防空识别区是挑衅行为</a>
 </h2>
 <p>美国国务卿表示，如果中国在南海设立防空识别区，将视此为挑衅及令南海不稳的行动，也令人质疑中国会否履行承诺，以外交手段解决争议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚军向“伊斯兰国首都”继续挺进</a>
 </h2>
 <p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/06/160604_china_hongkong_64_vigil" target="bbc-mirror">香港维园六四烛光集会数万民众参与</a>
-</h2>
-<p>香港市民支援爱国民主运动联合会周日（4日）在维多利亚公园举行烛光晚会，悼念六四天安门事件27周年。数以万计香港民众参加集会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
