@@ -33,7 +33,7 @@
 </h2>
 <p>穆罕默德·阿里的家属确认，传奇拳王是死于“自然原因所致的败血性休克”，并宣布他的葬礼将于周五（6月10日）举行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160604_uk_eu_referendum" target="bbc-mirror">英国欧盟公投：工党前领袖呼吁年轻人投票</a>
 </h2>
