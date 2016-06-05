@@ -122,7 +122,7 @@
 </h2>
 <p>为了揭开一个令全球困惑的谜团，他们勇敢面对着一望无际的大海和狂风暴雨的威胁。尽管他们的努力几乎没什么成果，却没有打算结束对MH370航班残骸的搜寻。                David Parker for The New York Times                五月初，“辉固赤道号”在黎明前抵达澳大利亚弗里曼特尔。此前43天里，它一直在海上寻找马来西亚航空公司的MH370航班.                                    David Parker for The New York Times                    船驶入亚弗里曼特尔...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/canada-china-wang-yi/" target="nyt-mirror">加拿大记者提人权问题，中国外长愤怒回应</a>
 </h2>
