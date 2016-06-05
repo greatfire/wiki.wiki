@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_shangriladialogue_china" target="bbc-mirror">香格里拉论坛：孙建国称南海仲裁对中国无约束力</a>
+</h2>
+<p>与会的中国首席代表，中共中央军事委员会联合参谋部副参谋长孙建国上将于周日再次重申，中国“不承认、不参与、不接受”南海仲裁，并称中国“不惹事，也不怕事”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160605_muhammad_ali_feature" target="bbc-mirror">穆罕默德·阿里：他为什么堪称伟大？</a>
 </h2>
 <p>传奇拳王穆罕默德·阿里为现代运动员树立了形象榜样，然后他又打破了它。BBC记者深入探讨阿里成为“最伟大的人”的七个理由。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160604_football_copa_america_open" target="bbc-mirror">百年美洲杯：揭幕战东道主美国负于哥伦比亚</a>
 </h2>
 <p>世界上历史最长的国际性足球赛事首次在南美洲以外举行，东道主美国队在揭幕战中0比2不敌哥伦比亚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">传奇拳王阿里逝世，享年74岁</a>
-</h2>
-<p>经家族发言人确认，前世界重量级拳击冠军穆罕默德·阿里逝世，享年74岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
