@@ -17,6 +17,173 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ix74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士公投 高票否决"天上掉馅饼"</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)根据初步统计，支持引入“无条件基本收入”制度的民众只有22%，投反对票的民众比例则高达78%。</p>
+<p>
+按照倡议者此前的初步构想，如果公投获得通过，将立法确定无条件基本收入的高低；预计每个成年人届时每月将获得由国家无条件发放的2500瑞士法郎(购买力平价折算后相当于德国的1100欧元)，儿童则将得到625法郎。而现有的养老金、失业金以及其他社会福利补助金将被取消。值得注意的是，正式的公投案中，并没有提到任何的具体数字，也没有提出任何具体的资金来源方案，只是强调无条件基本收入将能让全体民众过上"有尊严的生活"，并确保大家"都能参与到公众生活中来"。</p>
+<p>
+不少支持者认为，无条件基本收入意味着"瑞士的解放"、"对第四次工业革命的唯一正确回应"。而反对者则认为，这种"由摇篮到坟墓的国家福利"，是"懒汉们的疯狂计划"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/18411481" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18411481_404,00.jpg" alt="Industrie 4.0 Symbolbild Roboter Produktion Fabrik" title="工业4.0、人工智能日益取代人工劳动，经济学家预测未来的工作岗位数量将显著减少。"></a>
+<p>工业4.0、人工智能日益取代人工劳动，经济学家预测未来的工作岗位数量将显著减少。</p>
+</div> <p>
+一些经济学家则从产业革命的角度来看待问题，他们认为，随着信息化进程的深入，越来越多的
+<a href="http://dw.com/zh/%E5%B7%A5%E4%B8%9A40%E5%B0%86%E6%88%90%E4%B8%BA%E5%B0%B1%E4%B8%9A%E6%9D%80%E6%89%8B/a-18991118">工作岗位将会被机器人、人工智能所取代</a>；这意味着社会生产不再需要以往那么多的劳动人口。此次瑞士的公投倡议者就明确表示，无条件最低收入将会是"对科技进步的人性回应"。而希腊前财长、经济学教授瓦鲁法基斯(Yannis Varoufakis)进一步解释说，机器人取代人类进行劳动的进程早已开始，"但是机器人却不会消费。"他认为，数字化进程、人工智能发展所带来的一些社会问题，能够通过无条件基本收入制度来解决，"而瑞士是一个特别富有的国家，是进行这场试验的理想之地。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/19035217" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19035217_404,00.jpg" alt="Deutschland Yanis Varoufakis Gründung von DiEM 25 PK in Berlin" title="希腊前财长、经济学教授瓦鲁法基斯:机器人会工作，但机器人不会消费"></a>
+<p>希腊前财长、经济学教授瓦鲁法基斯:机器人会工作，但机器人不会消费</p>
+</div> <p>
+<strong>钱从哪里来？</strong></p>
+<p>
+反对派一方的经济学家则认为，引入无条件基本收入制度，将会给公共财政造成难以承受的负担，从而给宏观经济带来难以估量的后果。根据瑞士圣加仑大学的一项研究，仅仅依靠取消养老金、失业金以及其他社会福利补助金，尚无法给每个公民每月发放2500瑞士法郎；剩余的财政缺口，达每年1500亿瑞郎之巨。研究人员担心，这一缺口最终还是要靠增税来填补--增值税届时最高将达到50%！不过，支持者认为这项研究并不严谨，强调财政缺口可以通过"更为聪明的社会财富分配"来填补，无须增税。</p>
+<p>
+此外，瑞士政府以及主要政党还担心，有了无条件基本收入的保障，不少人可能将不再愿意工作，从而导致社会生产值下滑。</p>
+<p>
+对此，支持者反驳称，获得保障的公民不会成为懒汉。公投前的民意调查也显示，绝大多数的瑞士人愿意在基本需求得到无条件保障的情况下，继续工作；选择不工作的人只占2%。</p>
+<p>
+<strong>新自由主义者欲降低工资成本</strong></p>
+<p>
+与许多人所想的不同，无条件基本收入这一构想，最初的提出者并非是支持增加福利的左派，而是自由主义者。17世纪的英国哲学家、"自由主义之父"洛克(John Locke)就曾指出，每一个人都"有权获得完全的自由与平等"；上世纪70年代，新自由主义代表人物、诺贝尔经济学奖得主弗里德曼(Milton Friedmann)提出了"负所得税"概念，可谓是无条件基本收入的雏形。弗里德曼还指出了其对宏观经济的好处：公共财政的福利支出将有所下降、对劳动力市场的管制将更加宽松、低工资领域有望进一步扩大。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/17116767" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17116767_404,00.jpg" alt="Götz Wolfgang Werner" title="日化连锁超市DM老板维尔纳是无条件基本收入制度的铁杆支持者"></a>
+<p>日化连锁超市DM老板维尔纳是无条件基本收入制度的铁杆支持者</p>
+</div> <p>
+而近年来，德语国家内最知名的无条件基本收入支持者，则是亿万富翁、日化连锁超市DM老板维尔纳(Götz Werner)：他在2005年时就说，经济界的一个任务就是"将人从工作中解放出来"。不过，这位富翁的言论却遭到一些左派人士的反对，认为以维尔纳为代表的雇主不过是想借无条件基本收入之机，以更低的工资成本雇佣员工--按照维尔纳等人的方案，德国人每月从国家领取200欧元~600欧元的基本净收入，有了这一保障的人，将更加愿意接受低工资的工作，而雇主也不再需要为员工缴纳养老金、失业保险等费用；此外，由于社会福利发放方式的简化，还能为国家节省不少官僚成本。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/16143455" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16143455_404,00.jpg" alt="Symbolbild Finnland Wirtschaft" title="2015年当选的芬兰新政府，已经明确提出要试行无条件基本收入制度，初步金额定为每个成年人每月800欧元。该方案的主要目的是降低官僚体系的运行成本，可以说充满了新自由主义色彩。"></a>
+<p>2015年当选的芬兰新政府，已经明确提出要试行无条件基本收入制度，初步金额定为每个成年人每月800欧元。该方案的主要目的是降低官僚体系的运行成本，可以说充满了新自由主义色彩。</p>
+</div> <p>
+值得一提的是，目前德国居民每人每月平均获得的社会福利金额为885欧元--高于维尔纳等人提出的200~600欧元。</p>
+<p>
+<strong>左翼政党要求劫富济贫</strong></p>
+<p>
+也正是由于这一原因，工会等左派力量强烈反对目前充满新自由主义色彩的无条件基本收入方案。德国左翼党就明确表示，"拒绝接受一切不包含将社会财富自上而下再分配的方案"。左翼党强调，真正具有解放性质的无条件基本收入方案，应当是"大规模社会变革进程的一部分"。该党成立了一个研究小组，提出如果在德国引入无条件基本收入制度，成年居民每月应获得1080欧元，而现有的大部分社会福利补助也不应被取消；同时还应当实行严格的最低工资保障制度，并缩短工作时长、推行左派色彩的税收制度改革。当然，由于高昂的成本，德国左翼党的这一方案并没有得到深入的探讨。</p>
+<p>
+<strong>"</strong><strong>瑞士方案"</strong><strong>到底行不行？</strong></p>
+<p>
+相比上述两种泾渭分明的方案，瑞士此次的公投案则充满了折衷色彩。此次公投的倡议者之一汉尼(Daniel Häni)说，基本收入将"让人获得自我授权的权利"。公投案称，公民应有权免于担忧基本的生存问题，劳动者在和资方谈判时的权利也应当得以扩大，个人的决策空间也应获得进一步的拓展。从这一角度而言，这次被否决的"瑞士方案"充满了左翼色彩，并相信大多数人依然会在有基本收入保障时继续工作。而人们工作的动力，则不再是迫于生存压力，而是因为自身具备工作的意愿--支持者认为，人天然具有融入社会、实现自我价值的动机。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19293474/19307320" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19307320_404,00.jpg" alt="Schweiz Abstimmung über bedingungsloses Grundeinkommen " title="5月14日，日内瓦民众在市中心摆出巨幅标语，支持无条件基本收入制度。"></a>
+<p>5月14日，日内瓦民众在市中心摆出巨幅标语，支持无条件基本收入制度。</p>
+</div> <p>
+但另一方面，"瑞士方案"并不包括任何自上而下的财富再分配，包括养老保险在内的许多现有社会福利也将被取消。这与左翼人士所支持的方案相去甚远。</p>
+<p>
+德国自由撰稿人罗伊特(Timo Reuter)不久前在《时代周报》上刊发客席评论，探讨了所谓"瑞士模式"究竟能有多大的潜力。他在文章中问道："基本收入获得无条件保障的人，是否真会拒绝从事压榨性质的低工资工作？这又会导致怎样的后果？它又会引发怎样的解放潮流？是否会引起劳资关系的重大变化？不过，为了解答这些问题，瑞士人首先要在公投中作出历史性的决定，为无条件基本收入铺平道路。"</p>
+<p>
+而瑞士《新苏黎世报》则在公投前就预测"注定通不过"。该报认为，瑞士人对资金来源不明确的福利方案向来抱以怀疑的态度。文章指出，近年来，提高最低工资标准、延长法定带薪休假的公投已经先后被否决。</p>
+<p>
+<em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J0oN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡总裁："库卡现在是、将来也是一家德国企业"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）记者问库卡总裁劳伊特（Till Reuter），是否只要经济合理，对收购者来自哪个国家就可以不做考虑？ </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BA%93%E5%8D%A1%E7%9A%84%E4%BA%8B%E4%B8%8D%E5%8A%B3%E4%BD%A0%E4%BB%AC%E6%8F%92%E5%98%B4/a-19304966" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：库卡的事，不劳你们插嘴！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>警笛长鸣！中国人想买库卡！德国经济部长加布里尔为此夜不成寐。德国之声记者Henrik Böhme认为，他还是少插手为妙。 (05.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%80%E7%82%B9%E7%82%B9%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E/a-19307023" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：一点点市场经济</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六的德语媒体关注中国渴望得到国际社会对其市场经济地位的认可，以及该国对国外高科技领域和旅游业的浓厚兴趣。 (04.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%8D%E6%87%82%E7%8E%B0%E4%BB%A3%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF/a-19305448" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：不懂现代经济的德国经济部长</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德语报刊关注了德国政界对库卡收购案的担忧，以及南海岛礁之争背后的中美较量。 (03.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两周前中国家电制造商美的宣布，有意增持德国机器人制造企业库卡股份。如今，欧盟和德国政府内部均传出反对声音。而中国外交部随后表示，正常商业活动不应该被政治化。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+库卡总裁劳伊特说，库卡是一个全球性企业，但不是一个无根企业，"库卡的DNA是德国的，并继续以强势立足德国。作为库卡总裁，我必须将更大的公司利益作为考虑的中心，代表客户、员工和股东利益并使企业继续发展。在此，产生重要影响的一方面是中国市场，另一方面是互联网以及工业4.0。我们是一家使用德国管理理念的德国公司，且业绩相当不错。这也是未来成功的钥匙。库卡现在是、将来也是一家德国企业。"</p>
+<p>
+<b>政界忧虑了</b></p>
+<p>
+上周，德国联邦经济部长加布里尔在库卡相关事宜上，表示希望看到有德国或者欧洲投资者给出投资要约，作为对美的报价的另一选项。虽然他同时说，中国对科技公司产生兴趣还不致让人产生忧虑。"库卡"也是刚刚举行的德国联邦政府闭门会议的议题，德国总理默克尔对此知情并应该是支持加布里尔的。联邦政府的一名新闻官表示，"最好是还有其他德国和欧洲的要约，但说到底，这是一桩企业决定。"</p>
+<p>
+到目前为止，据德国媒体报道，德国政府心目中的能够给出要约的理想企业西门子公司和ABB，都回绝了政府的好意。很可能是美的出价太高的缘故，美的愿意以每股115欧元的价格将持股比例从13.5%提升至30%以上。如此一来，库卡公司的市值将增加46亿欧元，而美的也将成为该公司最大股东。</p>
+<p>
+欧盟层面，德国籍的数字经济委员厄廷格（Günther Oettinger）也在媒体呼吁库卡大股东给出同美的形成竞争的要约，以及邀请欧洲投资商参与进来。他的理由是，库卡对欧洲工业具有重要战略意义。</p>
+<p>
+<b>即便有欧洲企业报价，也不见得优先考虑</b></p>
+<p>
+记者问，如果真有来自欧洲方面的要约，它们是否会优先考虑？劳伊斯简洁地回答，"不能一概而论"。记者又问，为什么政界在本次库克事宜上表示出对中国的不信任，而经济界却开放的多？劳伊斯说，这应该问政界。"德国经济是出口经济。同其他企业一样，过去数年里我们都从中国市场获得了巨大好处。怎样让中国公司参股，而同时保持住强大的德国工业4.0地位，使二者取得对我们有利的平衡，对此有很多方案。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19307691/19212520" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212520_401,00.jpg" alt="Deutschland Eröffnungsrundgang Hannover-Messe Merkel Obama" title="2016年的汉诺威工业博览会上的默克尔总理和奥巴马总统观看库卡机器表演"></a>
+<p>2016年的汉诺威工业博览会上的默克尔总理和奥巴马总统观看库卡机器表演</p>
+</div> <p>
+劳伊斯告诉记者，中国今天已是机器人的最大市场，库卡在中国的年经营额目前已达4.5亿欧元，并有望在未来数年突破10亿欧元大关。"我们的目标是，在中国市场上排行老大。"</p>
+<p>
+<strong>机器人永远不会取代人</strong></p>
+<p>
+劳伊斯于2009年成为库卡总裁，上台时库卡市值为2.5亿欧元，今天它的身价已达45亿欧元；经营额也从不到10亿欧元上升到30亿欧元。2009年时，库卡业务的60%面向欧洲市场，今年一般的的生意同欧洲以外的地区成交。劳伊斯谈到成功的诀窍："市场在哪里增长，我们就到哪里去，比如去亚洲和美洲。"</p>
+<p>
+他还说，目前欧洲机器人每小时成本为平均5欧元，一个工人每小时的平均工资成本至少45欧元，而一个中国专业工人的小时工资成本也10欧元。他总结说，只有合理配置人工与机器人的工作量，才能在世界上继续保持行业的竞争能力。</p>
+<p>
+劳伊斯告诉人们担心机器人取代人是杞人忧天。"这是机器人永远做不到的。""机器人只能重复标准性动作，只能在标准状态下做出自主决定。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ixdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民如何在德国实现大学梦 ？</a>
 </h2>
 <p>
@@ -60,7 +227,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxCY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数字化与中产阶级</a>
 </h2>
@@ -116,7 +283,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J00W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“不仅是丧尽脸面的问题”</a>
 </h2>
@@ -878,79 +1045,6 @@ rechts
 近年来，中国当局的互联网监管机制愈发严格，对境外网站的封锁范围日益扩大。除了海外的新闻网站、社交媒体以外，一些为科技人员提供交流平台的网站也往往会因为关键字自动过滤而遭"误杀"。此外，包括学术文献搜索在内的谷歌服务被禁，也对中国的科技工作者造成了巨大的不便。即便是VPN等各类"翻墙"工具的使用者，近年来也越发面临"翻墙服务"遭当局干扰的困扰。</p>
 <p>
 《中国科学报》报道的末尾也谨慎、婉转地提到了"在科研圈，网络监管一直是个沉重的话题"。作者一方面写"就国家安全而言，网络监管是必要的"，但另一方面也呼吁："出于加快科技发展国际化的目的，是否可以对哪些不涉及敏感内容的纯学术网站予以区别对待？"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0J6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖威胁“依然很高”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）6月10日，2016足球欧锦赛即将在法国巴黎揭幕，恐惧感也随之而来。对德国球迷也如此。如果他们在柏林勃兰登堡门或德国其他公共场合观看直播时，许多人可能会有一种危机感。去年11月，法国队和德国队进行友谊赛时，巴黎发生的恐袭仍历历在目。尤其是最近德国警方在北威州、勃兰登堡州和巴符州逮捕三名恐怖组织嫌犯之后。</p>
-<p>
-周五（6月3日），德国内政部发言人约翰内斯·德莫斯（Johannes Dimroth）描述称，德国目前危险程度"依然很高"。在谈及即将到来的欧锦赛时，德莫斯说，联邦和州政府在制定赛事期间的安保方案时进行了"长时间"的讨论。因为这其中不仅涉及伊斯兰极端势力，还涉及足球流氓。近年来，足球流氓袭击事件中最严重的一起是：1998年法国世界杯比赛期间，法国警察尼维尔(Daniel Nivel)在制止一次德国足球流氓的暴力活动时受重伤。</p>
-<p>
-内政部发言人德莫斯还表示，公共场合提供赛事直播必须确保当地有足够的安全力量。德国联合反恐中心（ GTAZ）将制定赛事期间的危险等级。</p>
-<p>
-<b>杜塞尔多夫："决不能放松警惕"</b></p>
-<p>
-尽管周四（6月2日）警方进行了逮捕行动，但对危险程度进行重新评估还"为时过早"。据媒体报道，两名叙利亚嫌犯应该是以难民身份进入德国的。德国内政部发言人德莫斯强调，安全机构将以"极大的认真程度"对进入德国的难民进行检查。自今年年初以来，对所有入境德国的难民都实行登记。而在难民危机一开始还是另一番景象。</p>
-<p>
-同时，杜塞尔多夫市长托马斯·盖泽尔（Thomas Geisel）提醒要谨慎对待。截至目前的调查发现，恐怖组织嫌犯计划在杜塞尔多夫老城的酒吧商业区实施恐怖袭击。盖泽尔周五在德国电视一台警告，"公共场所我们决不能放松警惕。"</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Izyc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“六四”27周年 各地举行悼念活动</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)当地时间周五（6月3日）上午，台湾立法院举办"跨党派立法委员纪念六四27年追思会"。前八九学运领袖吾尔开希也到场出席。据称，这是六四纪念活动首次在立法院内举行。在今年1月举行的台湾大选中，民进党赢得立法院多数席位，首次实现立法院"政党轮替"。</p>
-<p>
-吾尔开希表示，中国政府依然阻止他回到中国，同时阻挠其年迈的父母前往台湾，使得老人无法见到自己的儿孙。</p>
-<p>
-"这就是一个所谓'泱泱大国'的所做所为"，吾尔开希对聚集在立法院外的活动参与者表示，"我们面对的是一个肮脏而又残暴的中国。"</p>
-<p>
-吾尔开希对台湾媒体表示，蔡英文总统在6月4日当天发表讲话，将是两岸关系的观察焦点。蔡英文应该呼吁中国对六四事件道歉。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19304482/17680841" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17680841_404,00.jpg" alt="China Dissident Wu'er Kaixi Studentenbewegung Archiv 22.05.2014 Taiwan" title="吾尔开希：我们面对的是一个肮脏而又残暴的中国”（资料图片）"></a>
-<p>吾尔开希："我们面对的是一个肮脏而又残暴的中国”（资料图片）</p>
-</div>
-<p>他此前还在脸书上发文向台湾民主发出呼吁："我们的核心价值是自由民主，与共产党中国有着天差地别的不同，绝不是共同的文化根源、血缘亲情可以模糊的，不是开放市场、雄厚投资可以收买的，更不是军事威胁、外交孤立可以吓阻的。"</p>
-<p>
-台湾行政院大陆委员会则呼吁正视六四事件的历史伤痕，并且抚平这历史伤痕，将它成为向前发展的正面力量。陆委会副主任邱垂正重申，自由、民主、人权、法治，是全世界人民共同珍惜的生活方式与普世价值。但由于民进党政府的表态中没有包含"平反"、 "谴责"的字眼，也在台湾引起一定争议。</p>
-<p>
-另一位前学生领袖王丹在东京举行的一场纪念集会上表示，八九之后中国局势发展证明，"经济发展一定能最终带来民主变革"的说法并不正确。他表示，举行类似纪念活动的意义并不仅限于"六四"本身。"这是能够表达你政治立场的一个姿态，这是反击中共论调的一个姿态。"</p>
-<p>
-作为"六四"海外悼念的重要地点，香港今年6月4日晚间也会继续举行传统的维园晚会。根据香港民意研究所此前公布的最新调查，支持平反六四的比例比去年明显增长，达到59%。调查结果显示，认为有责任推动中国民主、支持"平反六四"的主要力量是18-29岁的年轻族群。此外，认为"中国目前人权状况比1989年有所改善"及"估计三年后中国人权状况会比目前有改善"的比例均大幅下跌至46%和32%，前者达到1996年、香港回归中国前夕以来的最低点，而后者则更是1993年以来的最低纪录。</p>
-<p>
-<b>六四受害者前往天安门</b></p>
-<p>
-随着"六四"的临近，中国政府开始加强压制行动。许多幸存者的家人受到严密看管。有报道称，至少有六人因为试图举行纪念活动而遭抓捕。。香港《苹果日报》报道称，尽管如此，仍有数人身穿印有"毋忘六四"字样的T恤衫出现在天安门广场。其中包括在六四镇压过程中遭戒严部队枪击而导致左腿高位截肢的齐志勇。他表示，他要重回故地，寻找他失去的左腿。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19304482/18496513" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18496513_404,00.jpg" alt="Hongkong Mahnwache im Victoria Park" title="香港每年“六四”都会举行烛光晚会"></a>
-<p>香港每年“六四”都会举行烛光晚会</p>
-</div>
-<p>另据北京地铁的官方微博信息，6月3日下午3点开始封闭地铁1号线木樨地站西北面出口，"直至另行通知"，2号线前门站的东北出口今天也被临时封闭。六四镇压期间，木樨地被认为是民众与戒严部队发生冲突，导致死伤最为严重的地区之一。难属组织"天安门母亲 "发起人之一丁子霖的儿子当时就是在木樨地罹难。</p>
-<p>
-在周五主持例行记者会被问及有关问题时，中国外交部发言人华春莹重复了北京政府的立场：中国对于这场"政治风波"早有定论，中国这些年来经济迅速发展证明"具有中国特色的社会主义道路符合广大人民利益"。但这段话并未出现在中国外交部官方网页的相关文章上。</p>
-<p>
-1989年6月3日晚间至4日清晨，中国政府出动军队镇压以学生为主体、持续数月的民主运动。外界估计，镇压行动造成至少数百乃至上千人死亡。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
