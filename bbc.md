@@ -21,7 +21,7 @@
 </h2>
 <p>美国国务卿克里对蒙古进行了短暂访问，赞扬蒙古面对俄罗斯和中国的压力，仍然扮演该地区民主绿洲的角色。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">中国苏宁收购意大利国际米兰足球俱乐部</a>
 </h2>
