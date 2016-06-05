@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160605_eu_referendum_kinnock" target="bbc-mirror">欧盟公投：工党前领袖吁支持者登记投票留欧</a>
+</h2>
+<p>英国前工党党魁尼尔·基诺克发出警告，称年轻人应登记成为英国欧盟公投选民，否则低投票率或将使英国“被默认”脱离欧盟。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_cuba_raul_castro_oas" target="bbc-mirror">劳尔·卡斯特罗：古巴不会重新加入美洲国家组织</a>
 </h2>
 <p>古巴总统劳尔·卡斯特罗（Raul Castro）表示，为了表示对委内瑞拉的支持，古巴不会重新加入美洲国家组织（OAS）。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>六四事件踏入廿七周年，人数比以往下降一万人，人数减少的原因与年轻世代身份认同、对中国的看法与上一代差别有不少关系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图辑：港独人士冲击香港维园六四纪念</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_sport_muhammad_ali_death" target="bbc-mirror">拳王阿里与病魔抗争32年逝世享年74岁</a>
 </h2>
 <p>美国拳击界传奇人物穆罕默德·阿里在与帕金森氏病进行了32年的斗争之后去世，享年74岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_taiwan_tsai_ing-wen_tiananmen_fb" target="bbc-mirror">台总统蔡英文在社交媒体上发表“六四感言”</a>
-</h2>
-<p>周六（6月4日），台湾总统蔡英文就任后首次在社交网站脸书（Facebook）上发帖谈论“六四”历史，表示希望两岸对民主与人权的看法会在未来“趋向一致”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
