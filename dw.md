@@ -209,7 +209,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ix74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士公投 高票否决"天上掉馅饼"</a>
 </h2>
@@ -421,7 +421,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxCY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数字化与中产阶级</a>
 </h2>
@@ -477,7 +477,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J00W?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“不仅是丧尽脸面的问题”</a>
 </h2>
