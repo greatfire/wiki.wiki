@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0TT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港六四晚会人变少  大陆依旧静悄悄</a>
 </h2>
@@ -988,7 +988,7 @@ Infratest DIMAP又一次在"周日问题"中提出"如果下周日进行联邦�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
