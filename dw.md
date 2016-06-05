@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0oI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问蒙古 喊话中国</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周日，美国国务卿克里的行程安排是：弓箭试射、品尝奶酪、观看摔跤等活动。他在前往中国之前，先借道访问蒙古。克里称赞蒙古为"民主绿洲"--蒙古只有两个邻国：中国与俄罗斯。而哈萨克斯坦、朝鲜等其他周边国家的政治现状也与西方标准的民主相去甚远。美联社在其报道中认为，在民主问题上，美国与蒙古都渴望深化关系。</p>
+<p>
+1990年，蒙古摆脱了其苏联卫星国的地位；迄今，该国已经举行6次议会大选，下个月还将进行第7次。不过，这个年轻的民主政体依然有许多不尽人意的地方。克里在访问时强调，蒙古政治需要进一步透明化。</p>
+<p>
+近年来，各国资本都对蒙古丰富的自然资源虎视眈眈，而经济发展的利益如何惠及依然贫困的大量底层民众，也同样是蒙古政治所面临的挑战。就在今年3月，数百名示威者在首都乌兰巴托就外资采矿权问题举行游行，要求解散议会、组建新内阁。尽管如此，跨国矿业巨头力拓依然在今年4月宣布将继续推进价值数十亿美元的金矿以及铜矿项目。</p>
+<p>
+克里在蒙古表示，乌兰巴托政府将在近期与美国就透明化问题达成最终的一致。克里指出，这一举措有助于蒙古吸引外资、提振经济。目前，由于全球矿产价格下跌、中国需求疲软，蒙古经济本年度预计将出现轻微的衰退。</p>
+<p>
+克里还表示，作为年轻的民主政体，蒙古已经取得了令人瞩目的进步。他称赞蒙古派兵支持在阿富汗以及伊拉克的军事行动，还提到蒙古为正处在过渡期的新生民主国家吉尔吉斯斯坦以及缅甸提供帮助。克里说，蒙古正在成为"负责任的全球公民"。</p>
+<p>
+和东南亚国家相似，蒙古也对邻居中国日益增长的军事以及经济实力充满警惕。因此，只有中俄两个邻国的蒙古近年来开始推行"第三邻国"外交政策，其中的一大重点就是拓展与美国的外交关系。克里表示，遥远的地理距离并不会阻隔美国与蒙古的关系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19307686/19069817" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069817_404,00.jpg" alt="China Soldaten auf Woody Insel im Paracel Archipel" title="中国海军士兵在永兴岛巡逻"></a>
+<p>中国海军士兵在永兴岛巡逻</p>
+</div> <p>
+本周日的晚些时候，克里将飞往北京，参加一年一度的美中战略经济对话。克里在启程赶赴中国前对媒体表示，中国如果真如媒体所猜测的那样，在南海设立防空识别区，就将是一个"挑衅且威胁地区稳定的举动"。他指出，这将会进一步加剧中国和邻国的紧张关系，并破坏此前中国试图通过外交途径解决岛礁争端的努力。外界预计，南海问题将是美中战略经济对话的一大核心话题。</p>
+<p>
+就南海问题，中国方面也提高了对美国的喊话调门。在香格里拉论坛的最后一天，中方首席代表孙建国上将发表演讲，称"某些国家"正在"公然炫耀武力"、"拉拢盟国对抗中国"。孙建国说，中国"不会坐视少数国家在南海捣乱"，中国"不惹事、也不怕事"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ix74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士公投 高票否决"天上掉馅饼"</a>
 </h2>
 <p>
@@ -98,7 +130,7 @@ rechts
 <em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0oN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡总裁："库卡现在是、将来也是一家德国企业"</a>
 </h2>
@@ -182,7 +214,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ixdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民如何在德国实现大学梦 ？</a>
 </h2>
@@ -982,74 +1014,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0J4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网络封锁引不满 中科院院士要求网开一面</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这一即兴发言的内容，就是中国的网络监管问题。中国科协机关报《中国科学报》6月1日刊登的
-<a href="http://news.sciencenet.cn//htmlnews/2016/5/347540.shtm" rel="nofollow" target="external" class="icon external">一篇报道</a>记录了此前一天会议现场内的情况。一名年愈七旬的院士发言说："严格的网络监管，对我们搞科研的人来讲，损失是非常大的。其实通过国外的一些网站，我们可以了解很多科技先进国家正在做什么，以及他们把科研成果转化到了什么地步。因此，是不是可以给搞科研的人一点特殊的方便？"</p>
-<p>
-《中国科学报》记者并没有在文章中透露发言院士的姓名，而是接着描述了会场内的反应："会场安静了1秒钟。突然间，掌声四起。坐在他身边的另一位院士接过话筒，高声地继续说道：'在没有比较和认识的情况下，我们想走在世界科技发展的前面，想世界领先，我觉得是非常困难的。'"作者还描绘了其他院士对上述发言纷纷表示支持，"说话声越来越大，会场沸腾了。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19305750/16677959" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16677959_404,00.jpg" alt="Infografik Bildergalerie Chinas Firewall Bild 02" title="被中国当局屏蔽的境外网站远不止这些。"></a>
-<p>被中国当局屏蔽的境外网站远不止这些。</p>
-</div> <p>
-<b>官媒：习近平讲话令院士深受鼓舞</b></p>
-<p>
-这篇报道在5月31日晚间先是刊登在了《中国科学报》的网站上。新浪网、财经网、中华网等中国国内网站也纷纷转发。虽然中国网络管制引发民众不满并非新鲜事，但是这种抱怨由两院院士这般的"体制内"高端人士在公开场合说出口，并且刊登在"体制内"媒体上，近年来并不多见。</p>
-<p>
-不过，新华社等官方媒体对此事只字未提，而是报道了与会院士对习近平的讲话"深感鼓舞"。</p>
-<p>
-本次两院院士大会，同全国科技创新大会、中国科协代表大会一起召开。这也是近年来首次"三会合一"。中国官方媒体因此将此次大会与具有历史意义的1978年全国科技大会相提并论，习近平也在大会上发表了以"为建设世界科技强国而奋斗"的讲话。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5%E4%B8%80%E5%9C%BA%E7%8C%AB%E6%8D%89%E8%80%81%E9%BC%A0%E7%9A%84%E6%B8%B8%E6%88%8F/a-18329997" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国网络审查：一场猫捉老鼠的游戏</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社报道说，该社中英文页面周五在中国大陆无法浏览，原因不明。镜像服务器网站greatfire.org本周也遭袭击。 (20.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%92%E8%81%94%E7%BD%91%E7%AE%A1%E5%88%B6%E6%9D%9F%E7%BC%9A%E5%88%9B%E6%96%B0%E9%80%BC%E8%B5%B0%E4%BC%81%E4%B8%9A/a-18264232" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">互联网管制：束缚创新，逼走企业？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自从习近平掌握最高权力以来，中国对于言论、学术和互联网的管控日渐收紧。而这样的政治手段也需要付出代价，那就是经济创新力受挫，外国企业和商界精英“去意渐浓”。 (17.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E7%BD%91%E7%BB%9C%E5%B0%81%E9%94%81%E9%98%BB%E7%A2%8D%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E4%B8%9A%E5%8A%A1/a-18251892" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟商会：网络封锁阻碍在华欧企业务</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府对于互联网的控制不断收紧。数周以来，用于绕过网络封锁的翻墙软件遭到严重干扰。如今欧盟商会也发出了抱怨，表示在华欧洲企业的运营因网络封锁而受到负面影响。 (12.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>科协机关报婉转呼吁"区别对待"</b></p>
-<p>
-近年来，中国当局的互联网监管机制愈发严格，对境外网站的封锁范围日益扩大。除了海外的新闻网站、社交媒体以外，一些为科技人员提供交流平台的网站也往往会因为关键字自动过滤而遭"误杀"。此外，包括学术文献搜索在内的谷歌服务被禁，也对中国的科技工作者造成了巨大的不便。即便是VPN等各类"翻墙"工具的使用者，近年来也越发面临"翻墙服务"遭当局干扰的困扰。</p>
-<p>
-《中国科学报》报道的末尾也谨慎、婉转地提到了"在科研圈，网络监管一直是个沉重的话题"。作者一方面写"就国家安全而言，网络监管是必要的"，但另一方面也呼吁："出于加快科技发展国际化的目的，是否可以对哪些不涉及敏感内容的纯学术网站予以区别对待？"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
