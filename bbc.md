@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_us_mogolia_kerry" target="bbc-mirror">落实亚洲再平衡 克里称蒙古是民主绿洲</a>
+</h2>
+<p>美国国务卿克里对蒙古进行了短暂访问，赞扬蒙古面对俄罗斯和中国的压力，仍然扮演该地区民主绿洲的角色。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">中国苏宁收购意大利国际米兰足球俱乐部</a>
 </h2>
 <p>苏宁集团即将收购国际米兰的大部分股份，中国足协主席蔡振华透露，国际米兰和苏宁集团将在周一召开新闻发布会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_dpp_kmt" target="bbc-mirror">六四周年 台湾朝野两党呼吁北京推进民主</a>
 </h2>
 <p>台湾执政的民进党中央表示，期盼北京当局正面看待两岸人民共同对民主化的呼声，深化改革，朝民主化方向迈进并取得进步。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_reaction" target="bbc-mirror">六四周年 台湾陆委会吁北京应抚平历史伤痕</a>
-</h2>
-<p>今天是六四事件27周年的日子，台湾陆委会发表书面声明，指出“自由、民主、人权与法治，是全世界人民共同珍惜的生活方式，以及普世价值”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
