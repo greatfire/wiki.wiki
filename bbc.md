@@ -57,13 +57,13 @@
 </h2>
 <p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士全民公决否决无条件基本收入建议</a>
 </h2>
 <p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_shangriladialogue_china" target="bbc-mirror">香格里拉论坛：孙建国称南海仲裁对中国无约束力</a>
 </h2>
