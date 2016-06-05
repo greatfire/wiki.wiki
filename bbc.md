@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_cuba_raul_castro_oas" target="bbc-mirror">劳尔·卡斯特罗：古巴不会重新加入美洲国家组织</a>
+</h2>
+<p>古巴总统劳尔·卡斯特罗（Raul Castro）表示，为了表示对委内瑞拉的支持，古巴不会重新加入美洲国家组织（OAS）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_sport_muhammad_ali_death_cause" target="bbc-mirror">拳王阿里被证实死于败血性休克</a>
 </h2>
 <p>穆罕默德·阿里的家属确认，传奇拳王是死于“自然原因所致的败血性休克”，并宣布他的葬礼将于周五（6月10日）举行。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_taiwan_tsai_ing-wen_tiananmen_fb" target="bbc-mirror">台总统蔡英文在社交媒体上发表“六四感言”</a>
 </h2>
 <p>周六（6月4日），台湾总统蔡英文就任后首次在社交网站脸书（Facebook）上发帖谈论“六四”历史，表示希望两岸对民主与人权的看法会在未来“趋向一致”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_usa_china_security_diplomacy" target="bbc-mirror">香格里拉论坛：美防长卡特呼吁中美加强安全合作</a>
-</h2>
-<p>美国国防部长阿什顿·卡特在新加坡的国际安全论坛上呼吁建立地区安全网络，向中国提出更紧密军事合作的意愿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
