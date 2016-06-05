@@ -21,7 +21,7 @@
 </h2>
 <p>英国前工党领袖金诺克警告说，年轻人一定要在去留欧盟公投中登记投票，如果投票率过低将导致脱离欧盟的一方“自动”获胜。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_ana_hongkong_june_fourth" target="bbc-mirror">观察：六四晚会人数减　年轻人争议身份认同</a>
 </h2>
@@ -45,19 +45,19 @@
 </h2>
 <p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚军向“伊斯兰国首都”继续挺进</a>
 </h2>
 <p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2016/06/160604_china_hongkong_64_vigil" target="bbc-mirror">香港维园六四烛光集会数万民众参与</a>
 </h2>
 <p>香港市民支援爱国民主运动联合会周日（4日）在维多利亚公园举行烛光晚会，悼念六四天安门事件27周年。数以万计香港民众参加集会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_dpp_kmt" target="bbc-mirror">六四周年 台湾朝野两党呼吁北京推进民主</a>
 </h2>
