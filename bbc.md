@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">中国苏宁收购意大利国际米兰足球俱乐部</a>
+</h2>
+<p>苏宁集团即将收购国际米兰的大部分股份，中国足协主席蔡振华透露，国际米兰和苏宁集团将在周一召开新闻发布会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_syria_aleppo_strikes" target="bbc-mirror">叙利亚政府和叛军在阿勒颇加强相互空袭</a>
 </h2>
 <p>在过去数年时间里，阿勒颇一直处于政府军和叛军的分割管制状态。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>枪手使用一杆猎枪，在位于里昂和马赛之间的罗讷河畔索尔克附近，从A7公路上方的一座桥梁向在公路上行驶的大巴开枪。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_australia_shark_attack" target="bbc-mirror">澳洲西海岸一周内两次发生致命鲨鱼攻击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_reaction" target="bbc-mirror">六四周年 台湾陆委会吁北京应抚平历史伤痕</a>
 </h2>
 <p>今天是六四事件27周年的日子，台湾陆委会发表书面声明，指出“自由、民主、人权与法治，是全世界人民共同珍惜的生活方式，以及普世价值”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_shangri_la_us_china_japan_india_scs" target="bbc-mirror">南海舌战：美划线 日谴责 中国软中硬</a>
-</h2>
-<p>正在新加坡举行的香格里拉对话会温度升高，各国代表的讲话开始撞出火花。多位国际分析人士称，美国和中国在南海问题上玩的是“比胆量游戏”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
