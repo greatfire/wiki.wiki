@@ -21,9 +21,15 @@
 </h2>
 <p>星期日（6月5日）发生的攻击事件导致一名女性潜水者死亡，前往救援的渔民称鲨鱼比他们乘坐的5.5米长的小船还长。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士就公民基本收入建议举行全民公决</a>
+</h2>
+<p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士全民公决否决无条件基本收入建议</a>
 </h2>
 <p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
 <p>
@@ -45,13 +51,13 @@
 </h2>
 <p>英国前工党党魁尼尔·基诺克发出警告，称年轻人应登记成为英国欧盟公投选民，否则低投票率或将使英国“被默认”脱离欧盟。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_cuba_raul_castro_oas" target="bbc-mirror">劳尔·卡斯特罗：古巴不会重新加入美洲国家组织</a>
 </h2>
 <p>古巴总统劳尔·卡斯特罗（Raul Castro）表示，为了表示对委内瑞拉的支持，古巴不会重新加入美洲国家组织（OAS）。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_sport_muhammad_ali_death_cause" target="bbc-mirror">拳王阿里被证实死于败血性休克</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_hongkong_64_poll" target="bbc-mirror">港大民调：支持平反六四 年轻人比例增加</a>
 </h2>
 <p>港大民意研究计划总监钟庭耀撰文表示，调查显示，大部分香港人仍然认为推动中国民主和经济发展是自己的责任，这是香港巿民的良好意愿，</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160604_cancer_individualized_medicine" target="bbc-mirror">克癌在望：抗癌进入个体化精确疗法时代</a>
-</h2>
-<p>参加美国本年度临床癌症医师协会年会的专家们，聚焦研讨个人化癌症疗法新时代话题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
