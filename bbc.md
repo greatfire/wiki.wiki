@@ -63,7 +63,7 @@
 </h2>
 <p>传奇拳王穆罕默德·阿里为现代运动员树立了形象榜样，然后他又打破了它。BBC记者深入探讨阿里成为“最伟大的人”的七个理由。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160605_eu_referendum_kinnock" target="bbc-mirror">欧盟公投：工党前领袖吁支持者登记投票留欧</a>
 </h2>
