@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_france_bus_shooting" target="bbc-mirror">旅游大巴在法国东南部遭枪击 6人受伤</a>
+</h2>
+<p>枪手使用一杆猎枪，在位于里昂和马赛之间的罗讷河畔索尔克附近，从A7公路上方的一座桥梁向在公路上行驶的大巴开枪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_australia_shark_attack" target="bbc-mirror">澳洲西海岸一周内两次发生致命鲨鱼攻击</a>
 </h2>
 <p>星期日（6月5日）发生的攻击事件导致一名女性潜水者死亡，前往救援的渔民称鲨鱼比他们乘坐的5.5米长的小船还长。</p>
@@ -27,19 +33,19 @@
 </h2>
 <p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士全民公决否决无条件基本收入建议</a>
 </h2>
 <p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_shangriladialogue_china" target="bbc-mirror">香格里拉论坛：孙建国称南海仲裁对中国无约束力</a>
 </h2>
 <p>与会的中国首席代表，中共中央军事委员会联合参谋部副参谋长孙建国上将于周日再次重申，中国“不承认、不参与、不接受”南海仲裁，并称中国“不惹事，也不怕事”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160605_muhammad_ali_feature" target="bbc-mirror">穆罕默德·阿里：他为什么堪称伟大？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_taiwan_china_64_ma" target="bbc-mirror">马英九呼吁中共平反六四 赢两岸人民尊敬</a>
 </h2>
 <p>六四天安门事件27周年，台湾前总统马英九发表感言，表示如果中国当局能平反六四，不但让世界耳目一新，也能展现身为大国应有的气度和自信。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_hongkong_64_poll" target="bbc-mirror">港大民调：支持平反六四 年轻人比例增加</a>
-</h2>
-<p>港大民意研究计划总监钟庭耀撰文表示，调查显示，大部分香港人仍然认为推动中国民主和经济发展是自己的责任，这是香港巿民的良好意愿，</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
