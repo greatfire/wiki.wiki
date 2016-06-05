@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J0ow?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：“六四”、爱国与自由</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《苹果日报》刊发时评家李怡文章《六四与香港前途》，认为香港人支持中国八九民运，盼其成功，以改变中国专权政治现状，是当时多数香港人的努力与寄望。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E5%85%AD%E5%9B%9B%E6%99%9A%E4%BC%9A%E4%BA%BA%E5%8F%98%E5%B0%91-%E5%A4%A7%E9%99%86%E4%BE%9D%E6%97%A7%E9%9D%99%E6%82%84%E6%82%84/a-19306395" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港六四晚会人变少 大陆依旧静悄悄</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“六四”27周年当天，香港维园烛光晚会的人数达2009年以来最少。年轻的“本土派”表示不再关心中国的民主化进程。与此同时，对待“六四”，北京仍如临大敌。 (04.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%85%AD%E5%9B%9B%E9%97%AE%E9%A2%98%E5%A5%B9%E8%BF%99%E4%B9%88%E8%AF%B4/a-19307030" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“六四”问题，她这么说……</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>"六四"27周年，旅德华人华侨、流亡作家、多个民运组织周六在中国驻法兰克福总领事馆前举行抗议活动。抗议中国当局至今对"六四"持否定和禁止谈论该事件的态度。独立中文笔会会长廖天琪形容"六四"就像一个大脓包，如果不尽快"解决"，它终会爆掉。 (04.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%84%9F%E8%A8%80-%E4%B8%8D%E8%A6%81%E8%AE%A9%E5%85%AD%E5%9B%9B%E6%88%90%E4%B8%BA%E4%B8%A4%E5%B2%B8%E9%9A%BE%E8%A8%80%E4%B9%8B%E9%9A%90/a-19306103" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文感言 不要让"六四"成为两岸难言之隐</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国大陆"六四事件"27周年，新上任的台湾总统蔡英文发表感言，不要让六四成为两岸之间永久的难言之隐。希望有一天，对于民主和人权的看法，两岸之间会趋向一致。 (04.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%AD%E5%9B%9B27%E5%91%A8%E5%B9%B4-%E5%90%84%E5%9C%B0%E4%B8%BE%E8%A1%8C%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8A%A8/a-19304482" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“六四”27周年 各地举行悼念活动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“六四事件”27周年纪念日来临之际，北京政府与往年一样，加强监控异议人士、严禁相关活动。台湾、香港和日本等地则相继举行集会，悼念六四亡灵。 与此同时，美国敦促中国当局停止侵犯人权。
+(03.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+李怡说，九七后十九年的变化，特别是中共国的经济发展带来的是政治与社会的退步，"建设民主中国"日见渺茫。年轻人把纪念六四与探讨香港前途联结，实际上是继承香港人参与八九六四的初衷，重点是：我们要以中国人或香港人的身份去争取更好将来。</p>
+<p>
+<strong>让"六四"成为"自由和平纪念日"</strong></p>
+<p>
+香港《明报》发表学者徐承恩文章《让六四记忆与大中华观念脱钩》，认为1989年鼓舞了心灰意冷的香港人，燃起他们对自由的期盼。香港人基于朴素正义感的抗争，因一直以来"文化中国"的迷思，就以"血浓于水"这类中国种族国族主义的语言，称之为"爱国民主运动"。</p>
+<p>
+徐承恩认为，六四的主调，是公义、自由与民主，"爱国"只是主体意识未成熟时的扶手杖。没有"文化中国"包袱的年轻人，承传了自由民主的价值，就自然想要把香港从一个自在的（类）国族（nation in itself），提升为自为的国族（nation for itself）。其实只需重拾起初那朴素的正义感，对焦普世本土皆通行的民主与自由，让"爱国民主运动"成为过去，将之升华为"自由和平纪念日"</p>
+<p>
+<strong>坚持把"六四"故事说下去</strong></p>
+<p>
+香港《独立媒体》发表中学教师言轻观点《纪念六四是为了把故事说下去》，认为"真正悼念的原因只有一个：纪念六四就是为了彰显人性的光辉"。"这些'六四'故事，每一个都说出来都刻骨铭心，每一个都是倖存者的见证，都是对抗专制政权的最有力武器，也是我们了解'六四'真正意义的证据"。</p>
+<p>
+言轻说，历史的沉淀带来了各种不同的论述，而各人的论述定必然引起争论。可是，仍要回归最基本那一点：尽管人们对发生多年的"六四事件"取态不同，但彼此的立场一定不能改变。"我们既然对'毒奶粉事件'、'豆腐渣工程'和'列车追撞事件'等中国社会近年发生的事，都显得忿忿不平的话，那么，每年听着说着这些的'六四'故事，也应该会是义愤填膺"，而且坚持把故事说下去。</p>
+<p>
+<strong>"六四"与"纯粹香港人"</strong></p>
+<p>
+台湾《风传媒》刊载学者方志恒观点《六四争议--折射两种身份认同的碰撞》，认为六四争论核心是两种身份认同的碰撞--"香港中国人"与"纯粹香港人"两种身份认同的冲突。</p>
+<p>
+方志恒认为，八九民运时，香港人全情投入参与，百万人上街声援，整个过程，实际上是一场中国民族主义洗礼，原来出生和成长于英治殖民地的香港人，透过支持和参与八九民运，在情感上与中国大陆重新连接起来。但近年北京改变对港政策，不断加强干预香港事务，却令香港人的身份认同出现重大变化。由捍卫香港而引发出来的政治能量，塑造和强化了一种"纯粹香港人"的身份认同 ── 香港人身份，不再被寄託于中国人身份之下，而是代表着一个独特的政治社群(甚至部分人进一步称之为"香港民族")。</p>
+<p>
+方志恒呼吁世代对话。"上一辈总不能将自己的中国民族意识，强行硬塞给年轻一代，甚至动轧口诛笔伐恶言相向。青年人也要认识昔日塑造上一辈身份认同的时代背景，并在'爱国民主观'和'中国无关论'之间，认真思考中国因素与香港前途的关係，有理有节地深化本土论述"。</p>
+<p>
+<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0oI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问蒙古 喊话中国</a>
 </h2>
 <p>
@@ -972,44 +1047,6 @@ rechts
 <p><i><br></i></p>
 <p><i><br></i></p>
 <p> <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0Ol?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文感言 不要让"六四"成为两岸难言之隐</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)蔡英文总统4日在脸书(Facebook)发文指出，今日台湾民主的美好，其实一路走来很艰辛。不同国家有不同民主化的路径，不过，民主不会从天上掉下来，以及，民主与人权的普世价值，是透过人民的努力来争取。这两点，是所有民主国家共同的结论。</p>
-<p>
-<b>愿分享台湾民主化的经验</b></p>
-<p>
-蔡英文表示，身为总统，她不是要对中国大陆政治制度指指点点，而是愿意真心诚意跟对岸分享台湾民主化的经验。今日的中国大陆，经济成长的成绩有目共睹。在对岸执政党的努力之下，中国人民确实拥有比以前更好的物质生活。不过，中国大陆内部政治和社会也正在面临转型的压力。如果对岸能够给予中国大陆人民更多的权利，世人将会给予中国大陆更多的尊敬。</p>
-<p>
-蔡英文强调，这是正视过去的时刻，这也是迈向未来的时刻。中国大陆正在改变。改变也正在考验执政当局的智慧。中国人民过往的伤痛，只有对岸的执政党有能力来化解。她的责任是保有台湾人做为民主人与自由人的身分，建构一个和平的、稳定的、一致的、可以预测的两岸关系，希望有一天，对于民主和人权的看法，两岸之间会趋向一致。</p>
-<p>
-<b>蔡英文就任总统首度提出看法</b></p>
-<p>
-1989年6月4日，中国政府在北京以武力镇压了要求民主自由的天安门学生运动，导致严重的流血事件。蔡英文每年都会在六四纪念日发表感言，今年是她就任总统后，首度针对"六四事件"提出两岸关系的看法。</p>
-<p>
-去年六四，蔡英文正好在美国访问，她提到，无论是六四、野百合、太阳花或雨伞运动，都释出一个讯息，青年世代的理想与热情，是推动社会前进的重要动力，唯有民主与自由才能让青年实现理想。蔡英文认为，让民主成为两岸能共同分享的价值，将是维系两岸关系和平稳定与繁荣发展的助力。</p>
-<p>
-2014年六四时，台湾刚经历太阳花学运，当时蔡英文表示，25年前，在北京数以万计年轻人挺身而出，追求民主自由，希望解决贪腐问题、落实公平正义；25年后，台北出现太阳花学运，相隔四分之一个世纪，两岸年轻人都用行动告诉执政者，人民才是国家的主人。她表示，年轻人有权决定他们的未来，两岸执政者都应用心倾听，谦卑反省自己，并诚恳响应，也希望中国政府启动民主改革。</p>
-<p>
-<b>马英九也在脸书发表感言</b></p>
-<p>
-每年也都会针对"六四事件"表达意见的台湾前总统马英九同样在脸书发表感言。他指出，历史的错误或可原谅，历史的真相不能遗忘。各国都有政府滥用公权力伤害人民的惨痛历史，而处理历史伤痛唯有"就事论事、是非分明、将心比心"。综观美国、德国、韩国和台湾的经验，如果大陆当局能平反"六四"，势必会让全世界耳目一新，也才能展现大陆身为大国应有的气度与自信。</p>
-<p>
-马英九表示，8年来的两岸关系，是隔海分治67年来最和平繁荣的阶段，当然要珍惜。而进一步缩短两岸人民距离最有效的方法，就是以倾听多元意见，善待异议人士来建立双方共同的核心价值。马英九说，这不但可以提升领导人的高度，更能赢得两岸人民与国际社会的尊敬。也唯有如此，大陆当局才能走出"六四"阴霾， 两岸关系也才能进一步提升。</p>
-<p>
-<b>总统府审慎研议马英九访港申请</b></p>
-<p>
-马英九卸任后仍然是媒体焦点，他在六四事件27周年的前夕，提出申请准备本月15日前往香港，在《亚洲卓越新闻奖》颁奖典礼上谈两岸关系与东亚情势。经常对国民党提出批判的前国民党发言人杨伟中指出，他最关心两件事，其一是过去马英九每年都会谈六四，而今年赴港应该已获北京同意，那还会不会谈六四？其二是在九二共识、一中、和平之外，马英九会不会贴近现实，贴近人民，在香港谈谈新闻出版自由、全面普选前景、支持本土运动、反省一国两制、中国民主改革。</p>
-<p>
-由于马英九1950年在香港出生，1岁3个月时来到台湾，与香港颇有渊源。另马英九在台北市长任内，分别于1999年、2001年率团访问香港。此次申请应邀前往香港，是马英九卸任后首次出国，也是首位卸任总统赴香港。为避免遭外界质疑，马英九办公室还提前公布行程，并声明欢迎媒体全程随行采访。总统府方面则表示，这是《国家机密保护法》实行以来，第一次有卸任元首在管制期内提出申请，府方将审慎研议。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
