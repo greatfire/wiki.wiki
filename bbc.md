@@ -33,7 +33,7 @@
 </h2>
 <p>星期日（6月5日）发生的攻击事件导致一名女性潜水者死亡，前往救援的渔民称鲨鱼比他们乘坐的5.5米长的小船还长。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士就公民基本收入建议举行全民公决</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国前工党党魁尼尔·基诺克发出警告，称年轻人应登记成为英国欧盟公投选民，否则低投票率或将使英国“被默认”脱离欧盟。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_cuba_raul_castro_oas" target="bbc-mirror">劳尔·卡斯特罗：古巴不会重新加入美洲国家组织</a>
 </h2>
