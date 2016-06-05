@@ -32,13 +32,13 @@
 </h2>
 <p>中国各地出现反邓集会，支持政治局撤销邓小平党政军一切职务、提拔华国锋为总理及中共第一副主席的决定。温和派李先念和吴德意外露面。另有几座城市对外国人临时关闭。                    CFP                    邓小平                                                            1976年4月10发布在《纽约时报》上的本文原文。其中照片是由新华社发布的，据称是为了展示人们在集会上对华国锋的任命和邓小平的倒台表示支持。                     编者按：文革爆发50周年这个特殊的时点，让许多的注...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160605/muhammad-ali-dies/" target="nyt-mirror">传奇阿里：狂暴雷霆与雷霆之后的那道彩虹</a>
 </h2>
 <p>一代拳王穆罕默德·阿里是集毁誉于一身的传奇巨星。他的才华、激情与多面人格，让他成为一个时代的代表人物。阿里于当地时间的周五辞世，享年74岁。                John Rooney/Associated Press                                                    Kevin Lamarque/Reuters                    2005年，乔治·W·布什总统在白宫仪式上向阿里授予自由勋章，称他是史上最伟大的拳击手。                                        Associat...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160604/cc04ali-obit/" target="nyt-mirror">拳王阿里逝世，享年74岁</a>
 </h2>
