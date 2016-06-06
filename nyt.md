@@ -32,7 +32,7 @@
 </h2>
 <p>即将执行的新规定要求北京的婚姻登记处增强仪式感，其中包括要求工作人员提醒新婚夫妇注意着装。中国人登记结婚时穿着十分随意，有人认为不够严肃。                Rolex Dela Pena/European Pressphoto Agency                情人节当天，一对新人在北京的一个婚姻登记处亲吻。                北京这地方，可以相当地不正式。有人穿着睡衣在街上走，到天气热了，还有男士会把上衣掀起，露出肚子。就连习近平主席也打扮得相当随意，常常穿着标志性的防风夹克。不过当局认为，在中国首都的一个地方，人们的穿着实在是太随意了。这个地方就是婚姻登...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160606/lens-when-violence-hits-home-in-chicago/" target="nyt-mirror">第一现场：芝加哥枪支暴力，3天64人中枪</a>
 </h2>
@@ -61,6 +61,12 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/cc06rowenahe1/" target="nyt-mirror">在美国上六四课，中国学生心态各异（上）</a>
 </h2>
 <p>何晓清在哈佛开设的“天安门运动历史与记忆”课是海外六四研究的一个中心，让许多来自中国大陆的学生第一次了解六四，也引来一些民族主义者的质疑与攻击。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                                    Becky Kwan                    2011年，何晓清在六四新生课程首批学生组织的天安门运动研讨会上。   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160606/japan-boy-yamato-tanooka-found/" target="nyt-mirror">日本“熊孩子”喝溪水熬过六天获救</a>
+</h2>
+<p>一名七岁日本男童因向汽车扔掷石子被父母留在北海道的山林中。约200名人参与了搜救。近一周后，男童在木屋中被发现，精疲力竭。父母的教育方法在日本国内招致广泛批评。                    Jiji Press, via Agence France-Presse — Getty Images                    田野冈大和，拍摄时间不明。                    东京——日本当局宣布，失踪了近一周的一名7岁男童于周五被人发现，身体没有受伤。他的失踪是因为父母将他留在山路旁，以示惩戒。男童名为田野冈大和(Yamato Tanooka)，上上周六被留在日本...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/hong-kong-china-tiananmen/" target="nyt-mirror">纪念六四，香港民运人士谈分歧与矛盾</a>
 </h2>
 <p>数以万计的香港人每年6月4日都要举行烛光集会，悼念死去的民主示威者。但今年，一些人更关注在香港实现更广泛的民主和自治。政界人士和学生分享了民主运动中的分歧。                Lam Yik Fei for The New York Times                李卓人，立法会议员、抗议领袖                                    Lam Yik Fei for The New York Times                    黄洋达，社会活动人士                                        La...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/saturn-opposition-rings-titan/" target="nyt-mirror">今夜土星冲日，美丽光环肉眼可见</a>
-</h2>
-<p>这个夏天是观赏土星的好时机。土星将在美东时间周五凌晨3点与太阳和地球排成一线，各地子夜时分，人们可以凭借肉眼观测到土星和它的美丽光环。                NASA                NASA飞船“卡西尼”号拍摄的土星图片。                                    NASA                    土卫六的合成图，由NASA飞船“卡西尼”号拍摄。它是土星最大的卫星。                    从天文学的角度来说，火星和水星是5月的主导者。但现在已经到了6月，土星有了展现自己的机会。我们太阳系的“指环王”会在周五清晨冲...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
