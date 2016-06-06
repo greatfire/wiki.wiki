@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯国防部副部长安东诺夫说，“当一个国家牺牲他国安全来保障自身安全，这是非常危险的”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_us_china_sea" target="bbc-mirror">克里:中国若设南海防空识别区是挑衅行为</a>
 </h2>
