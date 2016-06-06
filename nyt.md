@@ -32,7 +32,7 @@
 </h2>
 <p>芝加哥，一个多元，却又相互隔离的城市，在刚刚过去的美国阵亡将士纪念日前后，多起枪击案在这里发生。时报记者分散到各地用镜头记录事件，并写下文字的报道手记。                Todd Heisler/The New York Times                                                    Joshua Lott for The New York Times                    49岁的伊芳·纳尔逊(Yvonne Nelson)和另一人在一家星巴克外遭枪击，纳尔逊伤重不治。事情发生在芝加哥南区35街和州街交汇的路口。照...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>根据中国媒体公布的一份报告，中国互联网速度在全世界近200个国家中排名第91。每逢政治敏感时期，中国网速还会格外放慢。网速最快的国家包括：韩国、瑞典、挪威等。                Adam Dean for The New York Times                中国平遥，一位女士在使用手机。约半数中国人上网，其中90%通过手机上网。                北京——所有在中国花过时间上网的人都知道，网上冲浪的感觉其实好像在沙地上行走。浏览非中国服务器托管的网站时尤其如此。官方英文报纸《中国日报》本周在网上发的一篇报告称，作为世界第二大经济体的中国，其互联网速度的全...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/cc06rowenahe1/" target="nyt-mirror">在美国上六四课，中国学生心态各异（上）</a>
 </h2>
