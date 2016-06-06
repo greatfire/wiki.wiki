@@ -266,7 +266,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1Ce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统正式宣布无意蝉联</a>
 </h2>
@@ -462,7 +462,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J15U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师法院遭殴打　千名同行联名抗议</a>
 </h2>
