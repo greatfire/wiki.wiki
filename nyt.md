@@ -44,7 +44,7 @@
 </h2>
 <p>纽约的建筑高度节节攀升，已有21栋高度超过800英尺（约244米），七座在最近15年内落成。时报特别报道探索了这些建筑，感受人类似乎本无缘领略的那一份高绝。                Jimmy Chin for The New York Times                Jamison Walsh登顶世贸一号。                一座岛屿上的城市，充满金钱与暴涨的自我，它别无他处可去，唯有向上节节攀升。愈来愈高，愈来愈高。1890年，纽约世界大楼(New York World Building)刚刚竣工，高过了三一教堂(Trinity Church)284英尺（约为8...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160606/us-to-press-china-to-curb-industrial-output/" target="nyt-mirror">美国将敦促中国应对产能过剩</a>
 </h2>
