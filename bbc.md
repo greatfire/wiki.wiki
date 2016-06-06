@@ -39,7 +39,7 @@
 </h2>
 <p>美国驻日本大使卡罗琳·肯尼迪为美军士兵酒醉驾车导致造成两名日本居民受伤表示“由衷地道歉”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_pig_organ_transplant" target="bbc-mirror">在猪身上培植用于人体移植的器官</a>
 </h2>
