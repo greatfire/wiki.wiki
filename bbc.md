@@ -87,13 +87,13 @@
 </h2>
 <p>乌克兰安全局表示，该机构上个月逮捕的一名法国人计划在2016欧洲杯足球赛期间发动攻击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_gaokao_hawking_wishes" target="bbc-mirror">高考在即 霍金祝福中国考生感动网友</a>
 </h2>
 <p>2016高考将于周二（6月7日）开始展开，霍金微博祝愿中国考生“金榜题名”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
 </h2>
