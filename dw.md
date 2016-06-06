@@ -64,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J15U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师法院遭殴打　千名同行联名抗议</a>
 </h2>
@@ -220,7 +220,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0zK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美战略经济对话：南海问题躲不开绕不过</a>
 </h2>
