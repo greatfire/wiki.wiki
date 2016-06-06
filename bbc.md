@@ -21,7 +21,7 @@
 </h2>
 <p>美国全国公共电台一名资深摄影记者和一名翻译在阿富汗南部赫尔曼德省随军队采访时遇袭身亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_russia_us_missile_defence" target="bbc-mirror">俄罗斯：美国拒绝就反导系统谈判建议</a>
 </h2>
