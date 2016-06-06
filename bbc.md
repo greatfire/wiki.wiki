@@ -93,7 +93,7 @@
 </h2>
 <p>澳大利亚飓风风暴导致东部昆士兰黄金海岸产生大量的泡沫。通常当这种像棉花糖一样的泡沫形成时，当地居民因为担心海蛇不会涉足其中。但一名男子却置身于海洋泡沫中，成为“泡沫人”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_taiwan_china_southsea" target="bbc-mirror">台湾国防部长：南海紧张是中国主动挑衅</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>《金融时报》周一（6月6日）关注正在北京举行的中美战略与经济对话。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160606_fooc_switzerland_eu" target="bbc-mirror">记者来鸿：英国痛苦抉择 瑞士焦急等待</a>
 </h2>
 <p>英国人眼巴巴地看着，好像很羡慕瑞士是存身于欧盟之外的好榜样；瑞士人有苦难言，不耐烦地等着英国在公投中做出抉择。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160606_us_pigs_gm" target="bbc-mirror">美国科学家尝试以猪培植移植用人体器官</a>
 </h2>
