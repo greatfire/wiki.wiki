@@ -105,7 +105,7 @@
 </h2>
 <p>自从1988年以来，李如茹成了英国利兹大学的教书匠，一边攻读莎士比亚；一边学习怎么教汉语，并向她的学生介绍文革后的中国文学。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>美国科学家正尝试把人类干细胞注入猪的胚胎，以此培植出可供人体移植用的器官，改善供应紧缺问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_reduce_overcapacity" target="bbc-mirror">中美战略经济对话：美国支持钢铁去产能</a>
 </h2>
 <p>美国财政部长雅各布·卢周一在中美战略与经济对话上表示，美国支持中国削减过剩的工业产能，并鼓励中国在财政和借贷政策上强化转型为消费需求型经济。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_strategic_economic_dialogue" target="bbc-mirror">中美战略经济对话：习近平促避免战略误判</a>
 </h2>
