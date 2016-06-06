@@ -98,7 +98,7 @@
 </h2>
 <p>一代拳王穆罕默德·阿里是集毁誉于一身的传奇巨星。他的才华、激情与多面人格，让他成为一个时代的代表人物。阿里于当地时间的周五辞世，享年74岁。                John Rooney/Associated Press                                                    Kevin Lamarque/Reuters                    2005年，乔治·W·布什总统在白宫仪式上向阿里授予自由勋章，称他是史上最伟大的拳击手。                                        Associat...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160605/hong-kong-mark-tiananmen-square-anniversary/" target="nyt-mirror">香港万众纪念六四，烛光点亮维多利亚公园</a>
 </h2>
