@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_pig_organ_transplant" target="bbc-mirror">在猪身上培植用于人体移植的器官</a>
+</h2>
+<p>美国科学家正试图在猪身上培养出可以用于人体移植的器官。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_zuckerberg_hack" target="bbc-mirror">脸书创始人扎克伯格社交帐号遭黑客攻击</a>
 </h2>
 <p>尽管脸书（Facebook）创始人马克·扎克伯格可能是世界上最大社交网站的负责人，但他并未对黑客免疫。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_shangrila_china_usa_south_china_sea" target="bbc-mirror">中国海军上将重申不承认国际仲裁并批评美国</a>
 </h2>
@@ -87,19 +93,19 @@
 </h2>
 <p>美国科学家正尝试把人类干细胞注入猪的胚胎，以此培植出可供人体移植用的器官，改善供应紧缺问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_reduce_overcapacity" target="bbc-mirror">中美战略经济对话：美国支持钢铁去产能</a>
 </h2>
 <p>美国财政部长雅各布·卢周一在中美战略与经济对话上表示，美国支持中国削减过剩的工业产能，并鼓励中国在财政和借贷政策上强化转型为消费需求型经济。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_strategic_economic_dialogue" target="bbc-mirror">中美战略经济对话：习近平促避免战略误判</a>
 </h2>
 <p>第八轮中美战略与经济对话星期一（6月6日）在北京举行。中国国家主席习近平在致词时表示，中美要“防止浮云遮眼，避免战略误判”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_australia_storm_flooding" target="bbc-mirror">澳洲东部暴风雨天气持续数千居民疏散</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_russia_us_missile_defence" target="bbc-mirror">俄罗斯：美国拒绝就反导系统谈判建议</a>
 </h2>
 <p>俄罗斯国防部副部长安东诺夫说，“当一个国家牺牲他国安全来保障自身安全，这是非常危险的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_us_china_sea" target="bbc-mirror">克里:中国若设南海防空识别区是挑衅行为</a>
-</h2>
-<p>美国国务卿表示，如果中国在南海设立防空识别区，将视此为挑衅及令南海不稳的行动，也令人质疑中国会否履行承诺，以外交手段解决争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
