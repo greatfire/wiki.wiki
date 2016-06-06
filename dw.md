@@ -187,7 +187,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1QP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国人策划欧洲杯期间袭击清真寺等被捕</a>
 </h2>
@@ -618,7 +618,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0zK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美战略经济对话：南海问题躲不开绕不过</a>
 </h2>
@@ -1068,7 +1068,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1IxCY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数字化与中产阶级</a>
 </h2>
@@ -1124,7 +1124,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
