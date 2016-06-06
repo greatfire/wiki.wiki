@@ -93,7 +93,7 @@
 </h2>
 <p>英国人眼巴巴地看着，好像很羡慕瑞士是存身于欧盟之外的好榜样；瑞士人有苦难言，不耐烦地等着英国在公投中做出抉择。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160606_us_pigs_gm" target="bbc-mirror">美国科学家尝试以猪培植移植用人体器官</a>
 </h2>
