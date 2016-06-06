@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯国防部副部长安东诺夫说，“当一个国家牺牲他国安全来保障自身安全，这是非常危险的”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_us_china_sea" target="bbc-mirror">克里:中国若设南海防空识别区是挑衅行为</a>
 </h2>
@@ -68,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_us_mogolia_kerry" target="bbc-mirror">落实亚洲再平衡 克里称蒙古是民主绿洲</a>
 </h2>
 <p>美国国务卿克里对蒙古进行了短暂访问，赞扬蒙古面对俄罗斯和中国的压力，仍然扮演该地区民主绿洲的角色。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">苏宁集团2.7亿欧元收购国际米兰俱乐部股份</a>
+</h2>
+<p>国际米兰和苏宁集团在周一（6日）联合召开的新闻发布会上说，苏宁对国际米兰的收购是其进军体育行业战略的一部分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_cuba_raul_castro_oas" target="bbc-mirror">劳尔·卡斯特罗：古巴不会重新加入美洲国家组织</a>
 </h2>
 <p>古巴总统劳尔·卡斯特罗（Raul Castro）表示，为了表示对委内瑞拉的支持，古巴不会重新加入美洲国家组织（OAS）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_sport_muhammad_ali_death_cause" target="bbc-mirror">拳王阿里被证实死于败血性休克</a>
-</h2>
-<p>穆罕默德·阿里的家属确认，传奇拳王是死于“自然原因所致的败血性休克”，并宣布他的葬礼将于周五（6月10日）举行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
