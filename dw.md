@@ -214,7 +214,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1HU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苏宁收购"国米" 为习近平圆梦？</a>
 </h2>
@@ -939,7 +939,7 @@ rechts
 <em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0oN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡总裁："库卡现在是、将来也是一家德国企业"</a>
 </h2>
