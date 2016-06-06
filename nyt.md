@@ -38,7 +38,7 @@
 </h2>
 <p>芝加哥，一个多元，却又相互隔离的城市，在刚刚过去的美国阵亡将士纪念日前后，多起枪击案在这里发生。时报记者分散到各地用镜头记录事件，并写下文字的报道手记。                Todd Heisler/The New York Times                                                    Joshua Lott for The New York Times                    49岁的伊芳·纳尔逊(Yvonne Nelson)和另一人在一家星巴克外遭枪击，纳尔逊伤重不治。事情发生在芝加哥南区35街和州街交汇的路口。照...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
 </h2>
@@ -92,7 +92,7 @@
 </h2>
 <p>中国各地出现反邓集会，支持政治局撤销邓小平党政军一切职务、提拔华国锋为总理及中共第一副主席的决定。温和派李先念和吴德意外露面。另有几座城市对外国人临时关闭。                    CFP                    邓小平                                                            1976年4月10发布在《纽约时报》上的本文原文。其中照片是由新华社发布的，据称是为了展示人们在集会上对华国锋的任命和邓小平的倒台表示支持。                     编者按：文革爆发50周年这个特殊的时点，让许多的注...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160605/muhammad-ali-dies/" target="nyt-mirror">传奇阿里：狂暴雷霆与雷霆之后的那道彩虹</a>
 </h2>
