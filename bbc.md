@@ -27,7 +27,7 @@
 </h2>
 <p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_uk_pound_falls" target="bbc-mirror">脱欧呼声渐长 英镑应声下跌</a>
 </h2>
