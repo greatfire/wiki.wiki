@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160606/lens-when-violence-hits-home-in-chicago/" target="nyt-mirror">第一现场：芝加哥枪支暴力，3天64人中枪</a>
+</h2>
+<p>芝加哥，一个多元，却又相互隔离的城市，在刚刚过去的美国阵亡将士纪念日前后，多起枪击案在这里发生。时报记者分散到各地用镜头记录事件，并写下文字的报道手记。                Todd Heisler/The New York Times                                                    Joshua Lott for The New York Times                    49岁的伊芳·纳尔逊(Yvonne Nelson)和另一人在一家星巴克外遭枪击，纳尔逊伤重不治。事情发生在芝加哥南区35街和州街交汇的路口。照...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
 </h2>
 <p>纽约的建筑高度节节攀升，已有21栋高度超过800英尺（约244米），七座在最近15年内落成。时报特别报道探索了这些建筑，感受人类似乎本无缘领略的那一份高绝。                Jimmy Chin for The New York Times                Jamison Walsh登顶世贸一号。                一座岛屿上的城市，充满金钱与暴涨的自我，它别无他处可去，唯有向上节节攀升。愈来愈高，愈来愈高。1890年，纽约世界大楼(New York World Building)刚刚竣工，高过了三一教堂(Trinity Church)284英尺（约为8...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160603/north-korea-musudan-missile/" target="nyt-mirror">朝鲜频繁试射导弹，或为在中国面前“挺直腰杆”</a>
 </h2>
 <p>有分析表示，朝鲜最近几次失败的导弹测试，反映了金正恩希望在与中国对话之前，证明朝鲜武器项目的水平，提高自身政治地位，并试图让西方“认清事实”。韩国首尔——分析人士周四表示，朝鲜近期几次不成功的导弹试射，以及发布另外一种武器的测试视频，反映了其领导人金正恩(Kim Jong-un)热切希望在与中国进行的一次高调对话之前能够提升自己的政治地位。本周二，就在朝鲜特使李洙墉(Ri Su-yong)——他是政治局委员，金正恩的心腹——抵达北京的几个小时之前，该国进行了又一次试射。韩国军方官员称，这次是一枚中程“舞水端”(Musudan)弹道导弹，但发射后马上就爆炸了。分析人士称，“舞水端”导弹的设计目标...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160603/malaysia-airlines-mh370/" target="nyt-mirror">在致命的风浪里，搜寻MH370残骸</a>
-</h2>
-<p>为了揭开一个令全球困惑的谜团，他们勇敢面对着一望无际的大海和狂风暴雨的威胁。尽管他们的努力几乎没什么成果，却没有打算结束对MH370航班残骸的搜寻。                David Parker for The New York Times                五月初，“辉固赤道号”在黎明前抵达澳大利亚弗里曼特尔。此前43天里，它一直在海上寻找马来西亚航空公司的MH370航班.                                    David Parker for The New York Times                    船驶入亚弗里曼特尔...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
