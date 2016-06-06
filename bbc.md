@@ -51,7 +51,7 @@
 </h2>
 <p>美国国务卿表示，如果中国在南海设立防空识别区，将视此为挑衅及令南海不稳的行动，也令人质疑中国会否履行承诺，以外交手段解决争议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_us_mogolia_kerry" target="bbc-mirror">落实亚洲再平衡 克里称蒙古是民主绿洲</a>
 </h2>
