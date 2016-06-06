@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_brexit_affect_premier_league" target="bbc-mirror">英国与欧盟：脱欧对英超足总影响几何？</a>
+</h2>
+<p>英国6月23日举行公投，决定是否脱离欧盟。对外籍球星效力英超习以为常的英国球迷发问，脱欧对英超甚至英国足总旗下各球队有啥影响？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_shangrila_china_usa_south_china_sea" target="bbc-mirror">中国海军上将重申不承认国际仲裁并批评美国</a>
 </h2>
 <p>中国海军上将重申不会承认对中国对南海主权要求的联合国仲裁，与此同时美国美国太平洋司令部司令表示美军已作好了海空对抗中国的准备。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>自从1988年以来，李如茹成了英国利兹大学的教书匠，一边攻读莎士比亚；一边学习怎么教汉语，并向她的学生介绍文革后的中国文学。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_us_journalist_killed_afghan" target="bbc-mirror">美国记者和翻译在阿富汗遇伏击身亡</a>
 </h2>
 <p>美国全国公共电台一名资深摄影记者和一名翻译在阿富汗南部赫尔曼德省随军队采访时遇袭身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_russia_us_missile_defence" target="bbc-mirror">俄罗斯：美国拒绝就反导系统谈判建议</a>
-</h2>
-<p>俄罗斯国防部副部长安东诺夫说，“当一个国家牺牲他国安全来保障自身安全，这是非常危险的”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

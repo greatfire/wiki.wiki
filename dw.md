@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1QP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国人策划欧洲杯期间袭击清真寺等被捕</a>
 </h2>
