@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_hongkong_lancome_denise_ho" target="bbc-mirror">“港独”指控下兰蔻取消何韵诗演唱引反弹</a>
+</h2>
+<p>法国化妆品牌兰蔻（Lancôme）被中国媒体指责起用“港独艺人”何韵诗后宣布取消其音乐会，引起香港网民反弹。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_us_journalist_killed_afghan" target="bbc-mirror">美国记者和翻译在阿富汗遇伏击身亡</a>
 </h2>
 <p>美国全国公共电台一名资深摄影记者和一名翻译在阿富汗南部赫尔曼德省随军队采访时遇袭身亡。</p>
@@ -130,12 +136,6 @@
 <p>英国前工党领袖金诺克警告说，年轻人一定要在去留欧盟公投中登记投票，如果投票率过低将导致脱离欧盟的一方“自动”获胜。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_ana_hongkong_june_fourth" target="bbc-mirror">观察：六四晚会人数减　年轻人争议身份认同</a>
-</h2>
-<p>六四事件踏入廿七周年，人数比以往下降一万人，人数减少的原因与年轻世代身份认同、对中国的看法与上一代差别有不少关系。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
