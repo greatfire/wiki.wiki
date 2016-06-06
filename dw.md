@@ -42,7 +42,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1QP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国人策划欧洲杯期间发动恐怖袭击被捕</a>
 </h2>
@@ -301,7 +301,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J15U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师法院遭“撕裤”　千名同行联名抗议</a>
 </h2>
@@ -369,7 +369,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1BZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：中国商人购买法兰克福-哈恩机场</a>
 </h2>
