@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_strategic_economic_dialogue" target="bbc-mirror">中美战略经济对话：习近平促避免战略误判</a>
+</h2>
+<p>第八轮中美战略与经济对话星期一（6月6日）在北京举行。中国国家主席习近平在致词时表示，中美要“防止浮云遮眼，避免战略误判”。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_australia_storm_flooding" target="bbc-mirror">澳洲东部暴风雨天气持续数千居民疏散</a>
 </h2>
 <p>澳大利亚东部包括新南威尔士、维多利亚和塔斯马尼亚州在内的地方暴风雨天气持续肆虐。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>美国国务卿表示，如果中国在南海设立防空识别区，将视此为挑衅及令南海不稳的行动，也令人质疑中国会否履行承诺，以外交手段解决争议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_us_mogolia_kerry" target="bbc-mirror">落实亚洲再平衡 克里称蒙古是民主绿洲</a>
 </h2>
 <p>美国国务卿克里对蒙古进行了短暂访问，赞扬蒙古面对俄罗斯和中国的压力，仍然扮演该地区民主绿洲的角色。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">中国苏宁收购意大利国际米兰足球俱乐部</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图辑：港独人士冲击香港维园六四纪念</a>
-</h2>
-<p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图籍：港独人士冲击香港维园六四纪念</a>
 </h2>
 <p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
 <p>
