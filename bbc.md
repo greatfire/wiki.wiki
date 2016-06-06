@@ -39,7 +39,7 @@
 </h2>
 <p>冯世宽表示，中国在南海已经可以起降轰炸机，已经不是“基础防务”，他形容中国的说法是“掩耳盗铃”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国全国公共电台一名资深摄影记者和一名翻译在阿富汗南部赫尔曼德省随军队采访时遇袭身亡。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_russia_us_missile_defence" target="bbc-mirror">俄罗斯：美国拒绝就反导系统谈判建议</a>
 </h2>
