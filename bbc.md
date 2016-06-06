@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚东部包括新南威尔士、维多利亚和塔斯马尼亚州在内的地方暴风雨天气持续肆虐。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_hongkong_lancome_denise_ho" target="bbc-mirror">“港独”指控下“兰蔻”取消何韵诗演唱引反弹</a>
 </h2>
