@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc07rowenahe2/" target="nyt-mirror">在美国上六四课，中国学生心态各异（下）</a>
+</h2>
+<p>何晓清在哈佛开始的“天安门运动历史与记忆”课是海外六四研究的一个中心，这门课让许多来自中国大陆的学生第一次了解六四，同时也引起一些民族主义者的质疑与攻击。                Agence France-Presse                1989年4月在天安门广场，学生抗议者面对军警，哀悼前共产党领导人中的自由派胡耀邦的去世。                                    Courtesy of Rowena Xiaoqing He                    2014年秋季，1989年时被坦克碾断双腿的方政与韦尔斯利学院的学生在一起，左三...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/beijing-wedding-attire/" target="nyt-mirror">在北京登记结婚，最好别穿背心拖鞋</a>
 </h2>
 <p>即将执行的新规定要求北京的婚姻登记处增强仪式感，其中包括要求工作人员提醒新婚夫妇注意着装。中国人登记结婚时穿着十分随意，有人认为不够严肃。                Rolex Dela Pena/European Pressphoto Agency                情人节当天，一对新人在北京的一个婚姻登记处亲吻。                北京这地方，可以相当地不正式。有人穿着睡衣在街上走，到天气热了，还有男士会把上衣掀起，露出肚子。就连习近平主席也打扮得相当随意，常常穿着标志性的防风夹克。不过当局认为，在中国首都的一个地方，人们的穿着实在是太随意了。这个地方就是婚姻登...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政挑战美国工作狂文化</a>
 </h2>
 <p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/hillary-clinton-donald-trump-foreign-policy/" target="nyt-mirror">希拉里对特朗普外交政策发动猛攻</a>
-</h2>
-<p>为赢得摇摆选民和共和党人的支持，克林顿冒着得罪自由派民主党人的风险，准备对特朗普的外交政策进行一次严厉的评估，可能涉及北约、核政策、穆斯林准入等问题。                Richard Perry/The New York Times                希拉里·克林顿周三在纽瓦克。周四，她将在下周二加利福尼亚州初选前的最后一场竞选活动上发表演讲。                希拉里·克林顿(Hillary Clinton)计划周四对唐纳德·J·特朗普(Donald J. Trump)的外交政策方案进行一次严厉的评估，将这个很有可能成为其共和党对手的人描绘成两党几十年来...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
