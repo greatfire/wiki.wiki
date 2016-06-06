@@ -21,7 +21,7 @@
 </h2>
 <p>1976年从当时前苏联叛逃到西方的著名国际象棋大师科尔奇诺伊在瑞士逝世，享年85岁。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_power_women" target="bbc-mirror">“世界最具影响力女性”中国人数创新高</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>最近在台湾陆续有消息说，中国前往台湾就读、交流的大学生人数将大幅减少，在台湾引起了相当大的议论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160606_frechman_euro_2016_attack" target="bbc-mirror">乌克兰安全局：一名法国人计划攻击欧洲杯</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>世界各地的穆斯林周一开始了斋月，新疆维吾尔自治区的一些政府网站发出指示要求党员、干部、公务员等不要参加封斋活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_australia_foam_man" target="bbc-mirror">视频：澳大利亚昆士兰的“泡沫人”</a>
 </h2>
