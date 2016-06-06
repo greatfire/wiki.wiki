@@ -21,7 +21,7 @@
 </h2>
 <p>针对中国国营锦江国际（集团）有限公司有意并购法国雅高酒店集团AccorHotels，法国总统奥朗德发出警告。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_world_chess_legend_dies" target="bbc-mirror">国际象棋大师科尔奇诺伊瑞士逝世</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>在两个独立民调结果均显示英国民众更加支持脱离欧盟后，英镑随即下跌。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_japan_okinawa_us_kennedy" target="bbc-mirror">美驻日大使为美军士兵酒醉驾车肇祸道歉</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>2016高考将于周二（6月7日）开始展开，霍金微博祝愿中国考生“金榜题名”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
 </h2>
