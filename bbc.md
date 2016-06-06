@@ -21,7 +21,7 @@
 </h2>
 <p>1976年从当时前苏联叛逃到西方的著名国际象棋大师科尔奇诺伊在瑞士逝世，享年85岁。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_power_women" target="bbc-mirror">“世界最具影响力女性”中国人数创新高</a>
 </h2>
