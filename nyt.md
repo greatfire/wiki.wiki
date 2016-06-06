@@ -32,7 +32,7 @@
 </h2>
 <p>即将执行的新规定要求北京的婚姻登记处增强仪式感，其中包括要求工作人员提醒新婚夫妇注意着装。中国人登记结婚时穿着十分随意，有人认为不够严肃。                Rolex Dela Pena/European Pressphoto Agency                情人节当天，一对新人在北京的一个婚姻登记处亲吻。                北京这地方，可以相当地不正式。有人穿着睡衣在街上走，到天气热了，还有男士会把上衣掀起，露出肚子。就连习近平主席也打扮得相当随意，常常穿着标志性的防风夹克。不过当局认为，在中国首都的一个地方，人们的穿着实在是太随意了。这个地方就是婚姻登...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160606/lens-when-violence-hits-home-in-chicago/" target="nyt-mirror">第一现场：芝加哥枪支暴力，3天64人中枪</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>纽约的建筑高度节节攀升，已有21栋高度超过800英尺（约244米），七座在最近15年内落成。时报特别报道探索了这些建筑，感受人类似乎本无缘领略的那一份高绝。                Jimmy Chin for The New York Times                Jamison Walsh登顶世贸一号。                一座岛屿上的城市，充满金钱与暴涨的自我，它别无他处可去，唯有向上节节攀升。愈来愈高，愈来愈高。1890年，纽约世界大楼(New York World Building)刚刚竣工，高过了三一教堂(Trinity Church)284英尺（约为8...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160606/us-to-press-china-to-curb-industrial-output/" target="nyt-mirror">美国将敦促中国应对产能过剩</a>
 </h2>
