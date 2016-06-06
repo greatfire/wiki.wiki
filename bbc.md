@@ -21,11 +21,17 @@
 </h2>
 <p>第八轮中美战略与经济对话星期一（6月6日）在北京举行。中国国家主席习近平在致词时表示，中美要“防止浮云遮眼，避免战略误判”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_australia_storm_flooding" target="bbc-mirror">澳洲东部暴风雨天气持续数千居民疏散</a>
 </h2>
 <p>澳大利亚东部包括新南威尔士、维多利亚和塔斯马尼亚州在内的地方暴风雨天气持续肆虐。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_hongkong_lancome_denise_ho" target="bbc-mirror">“港独”指控下“兰蔻”取消何韵诗演唱引反弹</a>
+</h2>
+<p>法国化妆品牌兰蔻（Lancôme）被中国媒体指责起用“港独艺人”何韵诗后宣布取消其音乐会，引起香港网民反弹。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160604_ana_hongkong_june_fourth" target="bbc-mirror">观察：六四晚会人数减　年轻人争议身份认同</a>
 </h2>
 <p>六四事件踏入廿七周年，人数比以往下降一万人，人数减少的原因与年轻世代身份认同、对中国的看法与上一代差别有不少关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图辑：港独人士冲击香港维园六四纪念</a>
-</h2>
-<p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
