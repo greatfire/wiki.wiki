@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
+</h2>
+<p>世界各地的穆斯林周一开始了斋月，新疆维吾尔自治区的一些政府网站发出指示要求党员、干部、公务员等不要参加封斋活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_australia_foam_man" target="bbc-mirror">视频：澳大利亚昆士兰的“泡沫人”</a>
 </h2>
 <p>澳大利亚飓风风暴导致东部昆士兰黄金海岸产生大量的泡沫。通常当这种像棉花糖一样的泡沫形成时，当地居民因为担心海蛇不会涉足其中。但一名男子却置身于海洋泡沫中，成为“泡沫人”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_taiwan_china_southsea" target="bbc-mirror">台湾国防部长：南海紧张是中国主动挑衅</a>
+</h2>
+<p>冯世宽表示，中国在南海已经可以起降轰炸机，已经不是“基础防务”，他形容中国的说法是“掩耳盗铃”。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_australia_shark_attack" target="bbc-mirror">澳洲西海岸一周内两次发生致命鲨鱼攻击</a>
 </h2>
 <p>星期日（6月5日）发生的攻击事件导致一名女性潜水者死亡，前往救援的渔民称鲨鱼比他们乘坐的5.5米长的小船还长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士就公民基本收入建议举行全民公决</a>
-</h2>
-<p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_switzerland_basic_income_referendum" target="bbc-mirror">瑞士全民公决否决无条件基本收入建议</a>
-</h2>
-<p>有关建议要求让每一位瑞士公民无条件地得到一份月收入，而无论其工作与否。 这样的公决在全世界尚属首次。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
