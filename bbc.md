@@ -21,13 +21,13 @@
 </h2>
 <p>澳大利亚飓风风暴导致东部昆士兰黄金海岸产生大量的泡沫。通常当这种像棉花糖一样的泡沫形成时，当地居民因为担心海蛇不会涉足其中。但一名男子却置身于海洋泡沫中，成为“泡沫人”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
 </h2>
 <p>《金融时报》周一（6月6日）关注正在北京举行的中美战略与经济对话。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160606_fooc_switzerland_eu" target="bbc-mirror">记者来鸿：英国痛苦抉择 瑞士焦急等待</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>法国化妆品牌兰蔻（Lancôme）被中国媒体指责起用“港独艺人”何韵诗后宣布取消其音乐会，引起香港网民反弹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_hongkong_lancome_denise_ho" target="bbc-mirror">“港独”指控下兰蔻取消何韵诗演唱引反弹</a>
 </h2>
 <p>法国化妆品牌兰蔻（Lancôme）被中国媒体指责起用“港独艺人”何韵诗后宣布取消其音乐会，引起香港网民反弹。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_us_journalist_killed_afghan" target="bbc-mirror">美国记者和翻译在阿富汗遇伏击身亡</a>
 </h2>
