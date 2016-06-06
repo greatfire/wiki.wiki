@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J15U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师法院遭殴打　千名同行联名抗议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）吴良述律师6月3日到广西南宁青秀区法院立案未获成功，在信访室法警怀疑吴用手机录音而与之发生冲突，吴遭殴打。后来检查证明吴并没有录音。当时其他在场的目击者拍摄的照片显示，吴良述的裤子被扯坏，胸口上留下被打的红色痕记。手机也被摔坏。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%8E%8B%E5%AE%87%E8%8E%B7%E9%A2%81%E5%9B%BD%E9%99%85%E4%BA%BA%E6%9D%83%E5%A5%96/a-19307251" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师王宇获颁国际人权奖　</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国知名维权女律师王宇获颁特拉里奥国际人权奖，而去年"709"大抓捕事件中被拘留的王宇仍在拘禁中。 (04.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%91%9B%E6%B0%B8%E5%96%9C%E5%9B%A0%E8%AF%84%E8%AE%BA%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A2%AB%E7%9F%AD%E6%8B%98/a-19191812" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师葛永喜因评论“巴拿马文件”被短拘</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据推特等网络社交媒体的消息，中国维权律师葛永喜本周五曾一度被中国警方带走，据称原因是他在社交媒体上对涉及“巴拿马文件”的中国领导人发表的讽刺性评论。最新消息显示，葛永喜目前已获释放。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%A6%E5%BF%97%E5%BC%BA%E5%BE%8B%E5%B8%88%E6%89%A7%E7%85%A7%E5%90%8A%E9%94%80-%E7%BE%8E%E5%86%8D%E6%89%B9%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9D%83%E7%8A%B6%E5%86%B5/a-19185997" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">浦志强律师执照吊销 美再批中国人权状况</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国务院发表中国人权状况报告翌日，中国当局正式吊销著名维权律师浦志强律师执照，在人权问题上再显北京"我行我素"姿态。
+(14.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+据《财新网》引述的吴良述的回忆，"殴打过程持续两分钟。其间，他抓住手机不放，并大喊救命，'法警马上关上了信访接待室的门，还勒住我的脖子、抓我的头发，用双手捂住我嘴巴，随后，法警将手机抢过去了，并不慎把手机屏幕摔碎了'。"</p>
+<p>
+事情发生后，吴良述打电话给广西律师协会维权委员会，律协的代表在两小时后赶到了现场。</p>
+<p>
+吴良述告诉财新记者，"在等待过程中，法警就从楼上给我拿了一条裤子，让我换上，说我们扯烂了你的裤子，表示歉意。"</p>
+<p>
+当天下午，青秀法院院长林中材接受财新记者采访时表示"具体的事情已向吴良述说明，目前事情还在调查处理中，有结果后会向社会公布"。</p>
+<p>
+<strong>依法治国，岂非笑谈</strong></p>
+<p>
+不过，法院公布调查结果前，数十名律协已于第一时间行动起来，以个人名义发表了联署声明，"表达我们对吴律师之关切，表达我们对广西南宁青秀区法院相关法官、法警之谴责"。</p>
+<p>
+声明要求法院公布事发时的当时、当场录相，"我们不希望法院的监控设备如往常某些事件中一样，也刚好出现故障。"</p>
+<p>
+声明敦促有关法警自行投案并接受处罚，指出"法警没有任何对吴律师进行人身搜查的法律依据及司法手续"。</p>
+<p>
+声明最后指出，没有任何法律禁止在法院立案及信访接待场所录音录像。"法律只规定在庭审中不得私自录音录像。…… 况且，各方现已查清，吴律师根本没有录音录像。事实证明，法警强行暴力搜查吴律师身体，纯因法院工作人员自己疑神疑鬼而引起。"</p>
+<p>
+声明在结语提出这样的疑问，"职业律师在法院办案尚且被如此野蛮、残暴之对待，普通民众该当如何？该院如此做派，所谓司法为民，依法治国，岂非笑谈？"</p>
+<p>
+截至发稿，联署这封声明的律师已达1100名，他们来自全中国各地。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J14s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾防长：不会承认“南海防识区”</a>
 </h2>
 <p>
@@ -1065,54 +1135,6 @@ rechts
 与此同时，韩国在野党已经对潘基文参选的可能性作出批评。首尔市长朴元淳便表示，潘基文卸任联合国秘书长后立即参选韩国总统"不妥当"。与朴元淳同属共同民主党的李钟杰甚至警告潘基文，若想让政治成就毁于一旦，尽管代表执政党参选总统。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1IyPf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧安组织会议：反恐必须从源头着手</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国自年初起担任欧安组织轮值主席，德国外长施泰因迈尔因此也是欧安组织的现任主席。早在接任轮值主席之间，施泰因迈尔就制定了将欧安组织打造为对话平台的目标。本周二和周三（5月31日至6月1日），欧洲组织在柏林召开反恐会议。在开幕式上，施泰因迈尔指出，一些国家现在单一依靠打压手段抗击恐怖主义，但他认为，必须全方位与恐怖主义作斗争，同时关注恐怖组织招募人员的方法、极端主义的源头及预防措施等问题。</p>
-<p>
-施泰因迈尔尤其强调了国际合作的重要性，比如飞行数据的交换。目前欧安组织57个国家里只有20个国家参加了飞行数据交换项目。这一点需要改变，但为此还有许多说服工作要做。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298471/19295346" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19295346_401,00.jpg" alt="Deutschland Berlin Antiterrorismus-Konferenz "></a>
-
-</div> <p>
-<b>女性恐怖份子增多</b></p>
-<p>
-来自50个国家和20个国际组织的350名代表参加了两天的讨论。焦点之一是一个相对较新的现象：女性恐怖份子。据统计，20%的外国战士是女性，许多还有着"良好的背景"。这些女性为什么会加入暴力极端分子的行列呢？</p>
-<p>
-德国内政部长德迈齐埃指出，迄今为止有810人从德国去叙利亚或者伊拉克，加入所谓的"伊斯兰国"恐怖组织。"如果这些人回来，显然就会成为潜在的危险。"德迈齐埃还谈到德国的萨拉斐派，他们中许多人有很强的异化和暴力倾向。</p>
-<p>
-<b>因特网不是元凶</b></p>
-<p>
-德迈齐埃说，很长时间，人们都认为因特网是极端主义的元凶，但现在人们认识到，元凶总是人，因特网只是起到了"催化剂"的作用。他说，反恐必须有力，同时也必须是预防性的，国内、国际都应加强合作，此外还必须和刑事追究相结合。</p>
-<p>
-本次会议虽然没有通过共同的决议，但德国外交部表示，将对讨论的结果进行摘要，12月呈交给外交部理事会，再由其推出决议，比如在飞行数据交换的问题上。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19298471/19295350" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19295350_404,00.jpg" alt="Deutschland Berlin Antiterrorismus-Konferenz de Maiziere u. Steinmeier " title="德国内政部长德迈齐埃"></a>
-<p>德国内政部长德迈齐埃</p>
-</div> <p>
-<b>施泰因迈尔反对"末日气氛"</b></p>
-<p>
-欧安组织反恐会议召开的同时，德俄"波茨坦会晤"也在柏林举行。德国外长施泰因迈尔也主持了开幕式，并且强调了欧安组织的作用。德国方面认为，欧安组织也应该成为合作的桥梁，尤其是在克里米亚和乌克兰危机处理中。克里米亚危机仍然困扰着德俄关系，一些与会者甚至说，两国关系笼罩着末日气氛。</p>
-<p>
-施泰因迈尔说，赫尔辛基精神，也就是1975年欧安组织前身"欧安会"在赫尔辛基举行的首届首脑会议给"巴黎宪章"和今天的欧安组织打上了深深的烙印，其核心就包括"边界不可侵犯原则"。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
