@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160606_us_pigs_gm" target="bbc-mirror">美国科学家尝试以猪培植移植用人体器官</a>
+</h2>
+<p>美国科学家正尝试把人类干细胞注入猪的胚胎，以此培植出可供人体移植用的器官，改善供应紧缺问题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_reduce_overcapacity" target="bbc-mirror">中美战略经济对话：美国支持钢铁去产能</a>
 </h2>
 <p>美国财政部长雅各布·卢周一在中美战略与经济对话上表示，美国支持中国削减过剩的工业产能，并鼓励中国在财政和借贷政策上强化转型为消费需求型经济。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_shangriladialogue_china" target="bbc-mirror">香格里拉论坛：孙建国称南海仲裁对中国无约束力</a>
 </h2>
 <p>与会的中国首席代表，中共中央军事委员会联合参谋部副参谋长孙建国上将于周日再次重申，中国“不承认、不参与、不接受”南海仲裁，并称中国“不惹事，也不怕事”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160605_muhammad_ali_feature" target="bbc-mirror">穆罕默德·阿里：他为什么堪称伟大？</a>
-</h2>
-<p>传奇拳王穆罕默德·阿里为现代运动员树立了形象榜样，然后他又打破了它。BBC记者深入探讨阿里成为“最伟大的人”的七个理由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
