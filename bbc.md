@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_australia_storm_flooding" target="bbc-mirror">澳洲东部暴风雨天气持续数千居民疏散</a>
+</h2>
+<p>澳大利亚东部包括新南威尔士、维多利亚和塔斯马尼亚州在内的地方暴风雨天气持续肆虐。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_us_journalist_killed_afghan" target="bbc-mirror">美国记者和翻译在阿富汗遇伏击身亡</a>
 </h2>
 <p>美国全国公共电台一名资深摄影记者和一名翻译在阿富汗南部赫尔曼德省随军队采访时遇袭身亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160604_hk_201664" target="bbc-mirror">图籍：港独人士冲击香港维园六四纪念</a>
 </h2>
 <p>香港支联会周六（4日）在维多利亚公园举行一年一度的烛光晚会，悼念六四天安门事件27周年。今年晚会受到港独人士冲击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160604_syria_troops" target="bbc-mirror">叙利亚向“伊斯兰国首都”继续挺进</a>
-</h2>
-<p>总部在英国的叙利亚人权观察组织说，叙利亚政府军已经进入拉卡省，继续向“伊斯兰国首都”挺进。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
