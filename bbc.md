@@ -21,7 +21,7 @@
 </h2>
 <p>在两个独立民调结果均显示英国民众更加支持脱离欧盟后，英镑随即下跌。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_pig_organ_transplant" target="bbc-mirror">在猪身上培植用于人体移植的器官</a>
 </h2>
