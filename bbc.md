@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ana_taiwan_china_university" target="bbc-mirror">分析：台湾的大学需要靠陆生才能存活？</a>
+</h2>
+<p>最近在台湾陆续有消息说，中国前往台湾就读、交流的大学生人数将大幅减少，在台湾引起了相当大的议论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160606_frechman_euro_2016_attack" target="bbc-mirror">乌克兰安全局：一名法国人计划攻击欧洲杯</a>
 </h2>
 <p>乌克兰安全局表示，该机构上个月逮捕的一名法国人计划在2016欧洲杯足球赛期间发动攻击。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>英国人眼巴巴地看着，好像很羡慕瑞士是存身于欧盟之外的好榜样；瑞士人有苦难言，不耐烦地等着英国在公投中做出抉择。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160606_us_pigs_gm" target="bbc-mirror">美国科学家尝试以猪培植移植用人体器官</a>
 </h2>
@@ -87,19 +93,19 @@
 </h2>
 <p>澳大利亚东部包括新南威尔士、维多利亚和塔斯马尼亚州在内的地方暴风雨天气持续肆虐。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_hongkong_lancome_denise_ho" target="bbc-mirror">“港独”指控下“兰蔻”取消何韵诗演唱引反弹</a>
 </h2>
 <p>法国化妆品牌兰蔻（Lancôme）被中国媒体指责起用“港独艺人”何韵诗后宣布取消其音乐会，引起香港网民反弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_hongkong_lancome_denise_ho" target="bbc-mirror">“港独”指控下兰蔻取消何韵诗演唱引反弹</a>
 </h2>
 <p>法国化妆品牌兰蔻（Lancôme）被中国媒体指责起用“港独艺人”何韵诗后宣布取消其音乐会，引起香港网民反弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_us_journalist_killed_afghan" target="bbc-mirror">美国记者和翻译在阿富汗遇伏击身亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">苏宁集团2.7亿欧元收购国际米兰俱乐部股份</a>
 </h2>
 <p>国际米兰和苏宁集团在周一（6日）联合召开的新闻发布会上说，苏宁对国际米兰的收购是其进军体育行业战略的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">中国苏宁收购意大利国际米兰足球俱乐部</a>
-</h2>
-<p>苏宁集团即将收购国际米兰的大部分股份，中国足协主席蔡振华透露，国际米兰和苏宁集团将在周一召开新闻发布会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
