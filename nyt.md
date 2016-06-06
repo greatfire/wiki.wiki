@@ -32,7 +32,7 @@
 </h2>
 <p>芝加哥，一个多元，却又相互隔离的城市，在刚刚过去的美国阵亡将士纪念日前后，多起枪击案在这里发生。时报记者分散到各地用镜头记录事件，并写下文字的报道手记。                Todd Heisler/The New York Times                                                    Joshua Lott for The New York Times                    49岁的伊芳·纳尔逊(Yvonne Nelson)和另一人在一家星巴克外遭枪击，纳尔逊伤重不治。事情发生在芝加哥南区35街和州街交汇的路口。照...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>何晓清在哈佛开设的“天安门运动历史与记忆”课是海外六四研究的一个中心，让许多来自中国大陆的学生第一次了解六四，也引来一些民族主义者的质疑与攻击。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                                    Becky Kwan                    2011年，何晓清在六四新生课程首批学生组织的天安门运动研讨会上。   ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160605/dengxiaoping-fandeng-huaguofeng-jihui/" target="nyt-mirror">中国举行反邓集会，各派势力此消彼长</a>
 </h2>
