@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
+</h2>
+<p>纽约的建筑高度节节攀升，已有21栋高度超过800英尺（约244米），七座在最近15年内落成。时报特别报道探索了这些建筑，感受人类似乎本无缘领略的那一份高绝。                Jimmy Chin for The New York Times                Jamison Walsh登顶世贸一号。                一座岛屿上的城市，充满金钱与暴涨的自我，它别无他处可去，唯有向上节节攀升。愈来愈高，愈来愈高。1890年，纽约世界大楼(New York World Building)刚刚竣工，高过了三一教堂(Trinity Church)284英尺（约为8...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160606/us-to-press-china-to-curb-industrial-output/" target="nyt-mirror">美国将敦促中国应对产能过剩</a>
 </h2>
 <p>美国财政部长雅各布·卢周日在清华大学说，美国将利用今年的中美战略与经济对话机会，敦促中国削减工业产品的大规模出口，称中国产能过剩影响世界市场。                Andy Wong/Associated Press                美国财政部长雅各布·J·卢周日在北京清华大学讲话。                 北京——上周日，在中美高层会谈的前夕，美国财政部长雅各布·J·卢(Jacob J. Lew)表示，奥巴马政府打算利用此次会谈推动中国削减过剩的工业产量，因为政府补贴的钢材、铝材等产品已经对国外市场形成了严重冲击。 这个会谈被称为中美战略与经济对话，美国和中国...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160603/malaysia-airlines-mh370/" target="nyt-mirror">在致命的风浪里，搜寻MH370残骸</a>
 </h2>
 <p>为了揭开一个令全球困惑的谜团，他们勇敢面对着一望无际的大海和狂风暴雨的威胁。尽管他们的努力几乎没什么成果，却没有打算结束对MH370航班残骸的搜寻。                David Parker for The New York Times                五月初，“辉固赤道号”在黎明前抵达澳大利亚弗里曼特尔。此前43天里，它一直在海上寻找马来西亚航空公司的MH370航班.                                    David Parker for The New York Times                    船驶入亚弗里曼特尔...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/canada-china-wang-yi/" target="nyt-mirror">加拿大记者提人权问题，中国外长愤怒回应</a>
-</h2>
-<p>与加拿大外长举行联合记者会时，中国外交部长王毅对记者关于中国人权状况的问题十分恼火，给予措辞强硬的回应，称提问的记者怀有对中国的偏见和傲慢。北京——也许除了打冰球外，加拿大人似乎可引以为豪的就是他们待人和蔼的态度了，他们不喜欢冲突。中国的外交部长王毅显然并不总具有这种性格。尤其在事关中国人权记录的问题上。一位加拿大记者周三对此有所领教，她问了有关中国政府拘留人权倡导者以及被指控从事间谍活动的一对加拿大夫妇的问题。问题是在渥太华的联合新闻发布会上提给加拿大外交部长斯特凡纳·迪翁(Stéphane Dion)的。但王毅却取而代之，用歌剧般的愤然对记者作了一番尖刻的训斥，其中包括称记者傲慢、有偏见。...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
