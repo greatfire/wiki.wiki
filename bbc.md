@@ -39,7 +39,7 @@
 </h2>
 <p>苏宁集团即将收购国际米兰的大部分股份，中国足协主席蔡振华透露，国际米兰和苏宁集团将在周一召开新闻发布会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_syria_aleppo_strikes" target="bbc-mirror">叙利亚政府和叛军在阿勒颇加强相互空袭</a>
 </h2>
