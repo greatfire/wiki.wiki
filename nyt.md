@@ -38,7 +38,7 @@
 </h2>
 <p>芝加哥，一个多元，却又相互隔离的城市，在刚刚过去的美国阵亡将士纪念日前后，多起枪击案在这里发生。时报记者分散到各地用镜头记录事件，并写下文字的报道手记。                Todd Heisler/The New York Times                                                    Joshua Lott for The New York Times                    49岁的伊芳·纳尔逊(Yvonne Nelson)和另一人在一家星巴克外遭枪击，纳尔逊伤重不治。事情发生在芝加哥南区35街和州街交汇的路口。照...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
 </h2>
