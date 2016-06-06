@@ -21,7 +21,7 @@
 </h2>
 <p>乌克兰安全局表示，该机构上个月逮捕的一名法国人计划在2016欧洲杯足球赛期间发动攻击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_gaokao_hawking_wishes" target="bbc-mirror">高考在即 霍金祝福中国考生感动网友</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>冯世宽表示，中国在南海已经可以起降轰炸机，已经不是“基础防务”，他形容中国的说法是“掩耳盗铃”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160606_views_teaching_chinese_literature" target="bbc-mirror">我为何在英国大学教《文革后的中国文学》?</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国全国公共电台一名资深摄影记者和一名翻译在阿富汗南部赫尔曼德省随军队采访时遇袭身亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_russia_us_missile_defence" target="bbc-mirror">俄罗斯：美国拒绝就反导系统谈判建议</a>
 </h2>
