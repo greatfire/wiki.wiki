@@ -21,7 +21,7 @@
 </h2>
 <p>针对中国国营锦江国际（集团）有限公司有意并购法国雅高酒店集团AccorHotels，法国总统奥朗德发出警告。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_world_chess_legend_dies" target="bbc-mirror">国际象棋大师科尔奇诺伊瑞士逝世</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>《金融时报》周一（6月6日）关注正在北京举行的中美战略与经济对话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160606_fooc_switzerland_eu" target="bbc-mirror">记者来鸿：英国痛苦抉择 瑞士焦急等待</a>
 </h2>
