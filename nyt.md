@@ -32,7 +32,7 @@
 </h2>
 <p>纽约的建筑高度节节攀升，已有21栋高度超过800英尺（约244米），七座在最近15年内落成。时报特别报道探索了这些建筑，感受人类似乎本无缘领略的那一份高绝。                Jimmy Chin for The New York Times                Jamison Walsh登顶世贸一号。                一座岛屿上的城市，充满金钱与暴涨的自我，它别无他处可去，唯有向上节节攀升。愈来愈高，愈来愈高。1890年，纽约世界大楼(New York World Building)刚刚竣工，高过了三一教堂(Trinity Church)284英尺（约为8...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160606/us-to-press-china-to-curb-industrial-output/" target="nyt-mirror">美国将敦促中国应对产能过剩</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>根据中国媒体公布的一份报告，中国互联网速度在全世界近200个国家中排名第91。每逢政治敏感时期，中国网速还会格外放慢。网速最快的国家包括：韩国、瑞典、挪威等。                Adam Dean for The New York Times                中国平遥，一位女士在使用手机。约半数中国人上网，其中90%通过手机上网。                北京——所有在中国花过时间上网的人都知道，网上冲浪的感觉其实好像在沙地上行走。浏览非中国服务器托管的网站时尤其如此。官方英文报纸《中国日报》本周在网上发的一篇报告称，作为世界第二大经济体的中国，其互联网速度的全...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/cc06rowenahe1/" target="nyt-mirror">在美国上六四课，中国学生心态各异（上）</a>
 </h2>
