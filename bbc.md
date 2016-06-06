@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_power_women" target="bbc-mirror">“世界最具影响力女性”中国人数创新高</a>
+</h2>
+<p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_uk_pound_falls" target="bbc-mirror">脱欧呼声渐长 英镑应声下跌</a>
 </h2>
 <p>在两个独立民调结果均显示英国民众更加支持脱离欧盟后，英镑随即下跌。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>最近在台湾陆续有消息说，中国前往台湾就读、交流的大学生人数将大幅减少，在台湾引起了相当大的议论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160606_frechman_euro_2016_attack" target="bbc-mirror">乌克兰安全局：一名法国人计划攻击欧洲杯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_australia_storm_flooding" target="bbc-mirror">澳洲东部暴风雨天气持续数千居民疏散</a>
 </h2>
 <p>澳大利亚东部包括新南威尔士、维多利亚和塔斯马尼亚州在内的地方暴风雨天气持续肆虐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_hongkong_lancome_denise_ho" target="bbc-mirror">“港独”指控下“兰蔻”取消何韵诗演唱引反弹</a>
-</h2>
-<p>法国化妆品牌兰蔻（Lancôme）被中国媒体指责起用“港独艺人”何韵诗后宣布取消其音乐会，引起香港网民反弹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
