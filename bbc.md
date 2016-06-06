@@ -21,7 +21,7 @@
 </h2>
 <p>在两个独立民调结果均显示英国民众更加支持脱离欧盟后，英镑随即下跌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_japan_okinawa_us_kennedy" target="bbc-mirror">美驻日大使为美军士兵酒醉驾车肇祸道歉</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>2016高考将于周二（6月7日）开始展开，霍金微博祝愿中国考生“金榜题名”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
 </h2>
