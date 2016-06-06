@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_world_chess_legend_dies" target="bbc-mirror">国际象棋大师科尔奇诺伊瑞士逝世</a>
+</h2>
+<p>1976年从当时前苏联叛逃到西方的著名国际象棋大师科尔奇诺伊在瑞士逝世，享年85岁。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_power_women" target="bbc-mirror">“世界最具影响力女性”中国人数创新高</a>
 </h2>
 <p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>澳大利亚飓风风暴导致东部昆士兰黄金海岸产生大量的泡沫。通常当这种像棉花糖一样的泡沫形成时，当地居民因为担心海蛇不会涉足其中。但一名男子却置身于海洋泡沫中，成为“泡沫人”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_taiwan_china_southsea" target="bbc-mirror">台湾国防部长：南海紧张是中国主动挑衅</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>《金融时报》周一（6月6日）关注正在北京举行的中美战略与经济对话。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160606_fooc_switzerland_eu" target="bbc-mirror">记者来鸿：英国痛苦抉择 瑞士焦急等待</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_strategic_economic_dialogue" target="bbc-mirror">中美战略经济对话：习近平促避免战略误判</a>
 </h2>
 <p>第八轮中美战略与经济对话星期一（6月6日）在北京举行。中国国家主席习近平在致词时表示，中美要“防止浮云遮眼，避免战略误判”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_australia_storm_flooding" target="bbc-mirror">澳洲东部暴风雨天气持续数千居民疏散</a>
-</h2>
-<p>澳大利亚东部包括新南威尔士、维多利亚和塔斯马尼亚州在内的地方暴风雨天气持续肆虐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
