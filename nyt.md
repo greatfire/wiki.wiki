@@ -32,7 +32,7 @@
 </h2>
 <p>即将执行的新规定要求北京的婚姻登记处增强仪式感，其中包括要求工作人员提醒新婚夫妇注意着装。中国人登记结婚时穿着十分随意，有人认为不够严肃。                Rolex Dela Pena/European Pressphoto Agency                情人节当天，一对新人在北京的一个婚姻登记处亲吻。                北京这地方，可以相当地不正式。有人穿着睡衣在街上走，到天气热了，还有男士会把上衣掀起，露出肚子。就连习近平主席也打扮得相当随意，常常穿着标志性的防风夹克。不过当局认为，在中国首都的一个地方，人们的穿着实在是太随意了。这个地方就是婚姻登...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160606/lens-when-violence-hits-home-in-chicago/" target="nyt-mirror">第一现场：芝加哥枪支暴力，3天64人中枪</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>美国财政部长雅各布·卢周日在清华大学说，美国将利用今年的中美战略与经济对话机会，敦促中国削减工业产品的大规模出口，称中国产能过剩影响世界市场。                Andy Wong/Associated Press                美国财政部长雅各布·J·卢周日在北京清华大学讲话。                 北京——上周日，在中美高层会谈的前夕，美国财政部长雅各布·J·卢(Jacob J. Lew)表示，奥巴马政府打算利用此次会谈推动中国削减过剩的工业产量，因为政府补贴的钢材、铝材等产品已经对国外市场形成了严重冲击。 这个会谈被称为中美战略与经济对话，美国和中国...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160606/how-china-fell-off-the-miracle-path/" target="nyt-mirror">中国如何跌下创造经济奇迹的神坛</a>
+</h2>
+<p>经过七年的大力刺激，世界第二大经济体已经变成了一个臃肿的巨人。它的债务缠身，资金却大幅度外流。效仿韩日经济奇迹的梦想难以为继。                China Stringer Network/Reuters                今年5月，河南郑州一个正在拆迁的城中村市场，小贩在等待买主。                多年来，唐纳德·J·特朗普(Donald J. Trump)一直警告大家要留神中国，他说中国在经济上欺人太甚，“正在吃我们的午餐”。特朗普的攻击要点是：北京操纵人民币汇率，让它保持在低位，给中国出口商品提供了不公平的优势。但这说法太有上个十年的风味了。现在中...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/china-internet-speed/" target="nyt-mirror">中国互联网速度全球排名91</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/hillary-clinton-donald-trump-foreign-policy/" target="nyt-mirror">希拉里对特朗普外交政策发动猛攻</a>
 </h2>
 <p>为赢得摇摆选民和共和党人的支持，克林顿冒着得罪自由派民主党人的风险，准备对特朗普的外交政策进行一次严厉的评估，可能涉及北约、核政策、穆斯林准入等问题。                Richard Perry/The New York Times                希拉里·克林顿周三在纽瓦克。周四，她将在下周二加利福尼亚州初选前的最后一场竞选活动上发表演讲。                希拉里·克林顿(Hillary Clinton)计划周四对唐纳德·J·特朗普(Donald J. Trump)的外交政策方案进行一次严厉的评估，将这个很有可能成为其共和党对手的人描绘成两党几十年来...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/hong-kong-china-tiananmen/" target="nyt-mirror">纪念六四，香港民运人士谈分歧与矛盾</a>
-</h2>
-<p>数以万计的香港人每年6月4日都要举行烛光集会，悼念死去的民主示威者。但今年，一些人更关注在香港实现更广泛的民主和自治。政界人士和学生分享了民主运动中的分歧。                Lam Yik Fei for The New York Times                李卓人，立法会议员、抗议领袖                                    Lam Yik Fei for The New York Times                    黄洋达，社会活动人士                                        La...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
