@@ -57,7 +57,7 @@
 </h2>
 <p>2016高考将于周二（6月7日）开始展开，霍金微博祝愿中国考生“金榜题名”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
 </h2>
