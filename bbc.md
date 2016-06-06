@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_uk_forum" target="bbc-mirror">中英企业家峰会探索全球产业整合</a>
+</h2>
+<p>来自中英两国逾500位政要和商界领袖周一(6月6日)在伦敦市中心举行“中英企业家峰会”，围绕投资和创新主线，探讨全球产业整合和新的经济形势下的挑战与机遇 。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
 </h2>
 <p>针对中国国营锦江国际（集团）有限公司有意并购法国雅高酒店集团AccorHotels，法国总统奥朗德发出警告。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_uk_pound_falls" target="bbc-mirror">脱欧呼声渐长 英镑应声下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2016/06/160606_us_pigs_gm" target="bbc-mirror">美国科学家尝试以猪培植移植用人体器官</a>
 </h2>
 <p>美国科学家正尝试把人类干细胞注入猪的胚胎，以此培植出可供人体移植用的器官，改善供应紧缺问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_reduce_overcapacity" target="bbc-mirror">中美战略经济对话：美国支持钢铁去产能</a>
-</h2>
-<p>美国财政部长雅各布·卢周一在中美战略与经济对话上表示，美国支持中国削减过剩的工业产能，并鼓励中国在财政和借贷政策上强化转型为消费需求型经济。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
