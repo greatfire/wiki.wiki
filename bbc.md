@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
+</h2>
+<p>针对中国国营锦江国际（集团）有限公司有意并购法国雅高酒店集团AccorHotels，法国总统奥朗德发出警告。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_world_chess_legend_dies" target="bbc-mirror">国际象棋大师科尔奇诺伊瑞士逝世</a>
 </h2>
 <p>1976年从当时前苏联叛逃到西方的著名国际象棋大师科尔奇诺伊在瑞士逝世，享年85岁。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>自从1988年以来，李如茹成了英国利兹大学的教书匠，一边攻读莎士比亚；一边学习怎么教汉语，并向她的学生介绍文革后的中国文学。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_reduce_overcapacity" target="bbc-mirror">中美战略经济对话：美国支持钢铁去产能</a>
 </h2>
 <p>美国财政部长雅各布·卢周一在中美战略与经济对话上表示，美国支持中国削减过剩的工业产能，并鼓励中国在财政和借贷政策上强化转型为消费需求型经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_strategic_economic_dialogue" target="bbc-mirror">中美战略经济对话：习近平促避免战略误判</a>
-</h2>
-<p>第八轮中美战略与经济对话星期一（6月6日）在北京举行。中国国家主席习近平在致词时表示，中美要“防止浮云遮眼，避免战略误判”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
