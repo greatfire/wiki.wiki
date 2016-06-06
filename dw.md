@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J14s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾防长：不会承认“南海防识区”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）海牙国际法庭未来几周内可能就菲律宾针对中国所提出的南海仲裁案作出裁决，美国官员日前警告，仲裁结果可能促使中国在南海设立防空识别区，如同2013年在东海一样。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%94%BF%E5%BA%9C%E5%A6%82%E4%BD%95%E7%8E%A9%E8%BD%AC%E5%8D%97%E6%B5%B7%E6%94%BF%E7%AD%96/a-19292556" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文政府如何“玩转”南海政策？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾在南海仲裁案中将台湾实际管辖的太平岛列为仲裁标的，使台湾在菲中的南海纠纷里意外“躺枪”。台湾前任总统马英九过去大动作维护太平岛主权。随着台湾总统换届，蔡英文政府的南海政策是否会有所转变？ (30.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%AA%E5%B9%B3%E5%B2%9B%E6%98%AF-%E5%B2%9B%E5%B1%BF%E8%BF%98%E6%98%AF-%E5%B2%A9%E7%A4%81/a-18823579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">太平岛是 “岛屿”？还是 “岩礁”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有关太平岛是“岛屿”还是“岩礁”的问题，台湾外交部重申，太平岛是“岛屿”，毋庸置疑，而且主权属于中华民国。 (03.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%88%98%E7%95%A5%E7%BB%8F%E6%B5%8E%E5%AF%B9%E8%AF%9D%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E8%BA%B2%E4%B8%8D%E5%BC%80%E7%BB%95%E4%B8%8D%E8%BF%87/a-19308370" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美战略经济对话：南海问题躲不开绕不过</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第八轮中美战略与经济对话开幕，中国国家主席习近平感叹两大国之间缺乏信任。周一（6月6日），习近平在致词时表示，"中国和美国必须加强互信。" (06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%AD%E5%9B%BD%E6%9C%9B%E7%BE%8E%E5%8B%BF%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19299730" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南中国海：中国望美勿“选边站队”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>值中美举行第八轮战略与经济对话前夕，中国副外长郑泽光呼吁美方在南海问题上“恪守承诺，不要选边站队” 。本周五，亚洲最大的安全峰会香格里拉对话将在新加坡登场，南中国海局势也将是主要议题。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国几乎对整个南海提出主权要求。与华盛顿拥有密切军事关系的菲律宾、越南、马来西亚、台湾和文莱对该海域所提出的主权声索则有部分重叠。通过该海域的海上商道每年平均货运量价值5万亿美元。</p>
+<p>
+台湾国防部长冯世宽周一列席立法院外交国防委员进行"近期东亚区域情势对我国家安全之冲击与因应"报告并备询。他在回应立法委员质询时表示，"我们绝对不接受中国在南海所划设的南海防空识别区"。</p>
+<p>
+2013年中国单方面在东海划设"东海防空识别区"，要求在区域内飞行的航空器必需向中国通报，遭到日本及美国的强烈谴责。</p>
+<p>
+中国迄今未曾证实或否认划设"南海防空识别区"的可能性，但表示相关决定取决于中国的空中安全是否受到威胁及其他各方面因素，并称设立防空识别区是中国的权利。</p>
+<p>
+根据台湾国家安全局向立法院提交的一份报告，台湾不排除中国未来划设"南海防空识别区"的可能性，称若中国作出相关决定，可能造成新一轮的区域紧张局势。</p>
+<p>
+<b>加强太平岛战略部署</b></p>
+<p>
+美国国务卿克里周日表示，若中国在南海划设防空识别区，美方将视其为"挑衅及破坏稳定的行为"。</p>
+<p>
+本周一，克里在美中战略与经济对话开幕时称，美国期待和平解决南海纠纷。"我们唯一的立场是，不要以单方面行动解决此问题，而是通过法律、外交、谈判，我们呼吁各方遵循国际标准和法规，寻求外交解决途径。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19308714/19308286" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19308286_404,00.jpg" alt="China USA strategischer und wirtschaftlicher Dialog John Kerry" title="美国国务卿克里称，美国期待和平解决南海纠纷"></a>
+<p>美国国务卿克里称，美国期待和平解决南海纠纷</p>
+</div> 
+<p>
+中国外长杨洁篪则表示，中方坚定支持和平、稳定和发展。</p>
+<p>
+中国对于美国军舰数次在南海巡航表示强烈不满。美国则表示此举是为捍卫自由航行权利。</p>
+<p>
+台湾国防部在其报告中指出，未来将强化对东沙群岛及太平岛的防卫。冯世宽在接受立法委员质询时称，若10年前他担任国防部长，会把太平岛建设得比如今更大，成为据点。</p>
+<p>
+他还表示，中国的势力确实是向南伸展，太平岛的防卫兵力及建设相对比较落后，未来将进行战略检讨，持续加强建设太平岛。冯世宽透露，台湾预计在6月底、7月初派海军军舰协助海巡署将所需的4万枚炮弹运至太平岛，作为应急备战之用。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J0zK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美战略经济对话：南海问题躲不开绕不过</a>
 </h2>
 <p>
@@ -1027,49 +1113,6 @@ rechts
 施泰因迈尔说，赫尔辛基精神，也就是1975年欧安组织前身"欧安会"在赫尔辛基举行的首届首脑会议给"巴黎宪章"和今天的欧安组织打上了深深的烙印，其核心就包括"边界不可侵犯原则"。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0Pt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界拳王阿里逝世</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）拳王阿里的发言人甘奈尔（Bob Gunnell）发表声明公布了阿里逝世的消息。声明说，在与病魔帕金森综合症斗争了32年之后，穆罕默德·阿里（Muhammad Ali）逝世，享年74岁。周四，这位前重量级拳击世界冠军因呼吸困难被送入医院。</p>
-<p>
-穆罕默德·阿里成为一名拳击手的原因，竟是因为他的自行车被偷。发现这位拳击天才的伯乐马丁（Joe Martin）回忆说，当时只有12岁的阿里哭着扑到他的怀里，发誓要狠揍小偷。拳击教练马丁接收了这位家境贫寒的黑人少年。马丁说，"他是我培训的所有孩子中最刻苦、最勤奋的一个。"虽然那时他的拳击力度不够，但是步法极其迅速、灵活。1960年，18岁的阿里便赢得罗马奥运会轻重量级拳击冠军。在参加108场比赛，赢得其中100场比赛的冠军称号之后，阿里结束了他的业余拳击手生涯。11位白人商人联手，协助他走上了专业拳击手的道路。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19306173/19306113" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19306113_404,00.jpg" alt="USA Boxer Muhammad Ali kämpft gegen Joe Frazier in New York" title="拳王阿里当年在纽约与弗雷泽对决"></a>
-<p>拳王阿里当年在纽约与弗雷泽对决</p>
-</div> <p>
-<b>"我是最强者"</b></p>
-<p>
-在人们眼中，这位极具天赋的拳击手狂妄自大。每次比赛前，他都称自己是"有史以来最强大、最优美的拳击手，"并讽刺、嘲笑其对手。1964年2月，他首次进入争夺世界冠军的决赛，与卫冕冠军利斯顿（Sonny Liston）对垒。开始时他明显处于劣势。但是在打完6个回合之后，利斯顿终于被击倒。阿里成为新的世界冠军，他对着麦克风高呼："我是最强者。"</p>
-<p>
-接下来，阿里参加了一系列创造拳击历史新篇章的比赛，其中包括那场在非洲举行的、被称为"丛林大战"的比赛。1974年，阿里在今日民主刚果共和国首都金沙萨挑战当时被认为是战无不胜的世界拳王福尔曼（George Foreman）。此前，福尔曼以其闪电般的迅速出击赢得大部分比赛。但是此次与他较量的是"阿里战术"。阿里是这样来形容他的拳击战术的："如蝴蝶般的飞舞，如蜜蜂般的叮刺。"</p>
-<p>
-在10万观众面前，福尔曼很快将阿里逼到了拳台的角落，并展开猛攻。而阿里只是被动地靠在栏绳上招架，伺机进行还击。这样的情况，一直持续了七个回合。在第八回合转机出现了。以逸待劳的阿里用组合拳将福尔曼击倒在地，干净利落地赢得了这场丛林大战的胜利，第二次夺回拳王金腰带。1978年他同斯平克斯对垒时，他同样再次创造壮举，第三次赢得重量级拳击世界冠军。</p>
-<p>
-<b>拳击生涯黯淡结束</b></p>
-<p>
-1975年，阿里与弗雷泽的"马尼拉之战"被视为是拳击历史上最惊心动魄的比赛之一。两人对决14个回合之后，阿里赢得比赛。此后，阿里再没有经历过如此精彩的比赛。1981年年底，阿里在比赛中输给伯比克（Trevor Berbick ）之后，他宣布退出驰骋将近40年的拳击赛场。应该说他的退役错过了合适的时机。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19306173/19306094" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19306094_404,00.jpg" alt="USA Boxer Muhammad Ali mit olympischem Feuer in Atlanta" title="阿里点燃亚特兰大奥运会火炬"></a>
-<p>阿里点燃亚特兰大奥运会火炬</p>
-</div>
-<p>此时的他已经患有帕金森氏症。接下来的几年，他的病情迅速恶化，讲话困难，行动不便。在拳击场上多次被击中可能留下健康隐患，带来后遗症。1996年，当阿里在亚特兰大用颤抖的双手点燃奥运会的火炬时，其命运令全世界的人动容。他享有的荣誉曾经铺天盖地。1999年，国际奥委会授予他"世纪运动员"的荣誉。在2012年的伦敦奥运会开幕式上，阿里曾经是旗手之一。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
