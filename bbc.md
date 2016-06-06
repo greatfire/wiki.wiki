@@ -105,7 +105,7 @@
 </h2>
 <p>自从1988年以来，李如茹成了英国利兹大学的教书匠，一边攻读莎士比亚；一边学习怎么教汉语，并向她的学生介绍文革后的中国文学。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
 </h2>
