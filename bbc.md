@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_zuckerberg_hack" target="bbc-mirror">脸书创始人扎克伯格社交帐号遭黑客攻击</a>
+</h2>
+<p>尽管脸书（Facebook）创始人马克·扎克伯格可能是世界上最大社交网站的负责人，但他并未对黑客免疫。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_shangrila_china_usa_south_china_sea" target="bbc-mirror">中国海军上将重申不承认国际仲裁并批评美国</a>
+</h2>
+<p>中国海军上将重申不会承认对中国对南海主权要求的联合国仲裁，与此同时美国美国太平洋司令部司令表示美军已作好了海空对抗中国的准备。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ana_taiwan_china_university" target="bbc-mirror">分析：台湾的大学需要靠陆生才能存活？</a>
 </h2>
 <p>最近在台湾陆续有消息说，中国前往台湾就读、交流的大学生人数将大幅减少，在台湾引起了相当大的议论。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_us_china_sea" target="bbc-mirror">克里:中国若设南海防空识别区是挑衅行为</a>
 </h2>
 <p>美国国务卿表示，如果中国在南海设立防空识别区，将视此为挑衅及令南海不稳的行动，也令人质疑中国会否履行承诺，以外交手段解决争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_us_mogolia_kerry" target="bbc-mirror">落实亚洲再平衡 克里称蒙古是民主绿洲</a>
-</h2>
-<p>美国国务卿克里对蒙古进行了短暂访问，赞扬蒙古面对俄罗斯和中国的压力，仍然扮演该地区民主绿洲的角色。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">苏宁集团2.7亿欧元收购国际米兰俱乐部股份</a>
-</h2>
-<p>国际米兰和苏宁集团在周一（6日）联合召开的新闻发布会上说，苏宁对国际米兰的收购是其进军体育行业战略的一部分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -140,13 +140,13 @@
 </h2>
 <p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/hillary-clinton-donald-trump-foreign-policy/" target="nyt-mirror">希拉里对特朗普外交政策发动猛攻</a>
 </h2>
 <p>为赢得摇摆选民和共和党人的支持，克林顿冒着得罪自由派民主党人的风险，准备对特朗普的外交政策进行一次严厉的评估，可能涉及北约、核政策、穆斯林准入等问题。                Richard Perry/The New York Times                希拉里·克林顿周三在纽瓦克。周四，她将在下周二加利福尼亚州初选前的最后一场竞选活动上发表演讲。                希拉里·克林顿(Hillary Clinton)计划周四对唐纳德·J·特朗普(Donald J. Trump)的外交政策方案进行一次严厉的评估，将这个很有可能成为其共和党对手的人描绘成两党几十年来...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
