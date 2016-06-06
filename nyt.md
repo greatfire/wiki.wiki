@@ -50,7 +50,7 @@
 </h2>
 <p>美国财政部长雅各布·卢周日在清华大学说，美国将利用今年的中美战略与经济对话机会，敦促中国削减工业产品的大规模出口，称中国产能过剩影响世界市场。                Andy Wong/Associated Press                美国财政部长雅各布·J·卢周日在北京清华大学讲话。                 北京——上周日，在中美高层会谈的前夕，美国财政部长雅各布·J·卢(Jacob J. Lew)表示，奥巴马政府打算利用此次会谈推动中国削减过剩的工业产量，因为政府补贴的钢材、铝材等产品已经对国外市场形成了严重冲击。 这个会谈被称为中美战略与经济对话，美国和中国...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/china-internet-speed/" target="nyt-mirror">中国互联网速度全球排名91</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>何晓清在哈佛开设的“天安门运动历史与记忆”课是海外六四研究的一个中心，让许多来自中国大陆的学生第一次了解六四，也引来一些民族主义者的质疑与攻击。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                                    Becky Kwan                    2011年，何晓清在六四新生课程首批学生组织的天安门运动研讨会上。   ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160606/werner-herzog-premiere-shanghai-film-festival/" target="nyt-mirror">两部与西藏有关的影片角逐上海国际电影节</a>
 </h2>
