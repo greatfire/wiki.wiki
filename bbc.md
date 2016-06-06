@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
+</h2>
+<p>《金融时报》周一（6月6日）关注正在北京举行的中美战略与经济对话。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160606_fooc_switzerland_eu" target="bbc-mirror">记者来鸿：英国痛苦抉择 瑞士焦急等待</a>
 </h2>
 <p>英国人眼巴巴地看着，好像很羡慕瑞士是存身于欧盟之外的好榜样；瑞士人有苦难言，不耐烦地等着英国在公投中做出抉择。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160605_muhammad_ali_feature" target="bbc-mirror">穆罕默德·阿里：他为什么堪称伟大？</a>
 </h2>
 <p>传奇拳王穆罕默德·阿里为现代运动员树立了形象榜样，然后他又打破了它。BBC记者深入探讨阿里成为“最伟大的人”的七个理由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160605_eu_referendum_kinnock" target="bbc-mirror">欧盟公投：工党前领袖吁支持者登记投票留欧</a>
-</h2>
-<p>英国前工党党魁尼尔·基诺克发出警告，称年轻人应登记成为英国欧盟公投选民，否则低投票率或将使英国“被默认”脱离欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
