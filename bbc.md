@@ -51,19 +51,19 @@
 </h2>
 <p>美国科学家正试图在猪身上培养出可以用于人体移植的器官。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_zuckerberg_hack" target="bbc-mirror">脸书创始人扎克伯格社交帐号遭黑客攻击</a>
 </h2>
 <p>尽管脸书（Facebook）创始人马克·扎克伯格可能是世界上最大社交网站的负责人，但他并未对黑客免疫。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_brexit_affect_premier_league" target="bbc-mirror">英国与欧盟：脱欧对英超足总影响几何？</a>
 </h2>
 <p>英国6月23日举行公投，决定是否脱离欧盟。对外籍球星效力英超习以为常的英国球迷发问，脱欧对英超甚至英国足总旗下各球队有啥影响？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_shangrila_china_usa_south_china_sea" target="bbc-mirror">中国海军上将重申不承认国际仲裁并批评美国</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>自从1988年以来，李如茹成了英国利兹大学的教书匠，一边攻读莎士比亚；一边学习怎么教汉语，并向她的学生介绍文革后的中国文学。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
 </h2>
