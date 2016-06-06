@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/beijing-wedding-attire/" target="nyt-mirror">在北京登记结婚，最好别穿背心拖鞋</a>
+</h2>
+<p>即将执行的新规定要求北京的婚姻登记处增强仪式感，其中包括要求工作人员提醒新婚夫妇注意着装。中国人登记结婚时穿着十分随意，有人认为不够严肃。                Rolex Dela Pena/European Pressphoto Agency                情人节当天，一对新人在北京的一个婚姻登记处亲吻。                北京这地方，可以相当地不正式。有人穿着睡衣在街上走，到天气热了，还有男士会把上衣掀起，露出肚子。就连习近平主席也打扮得相当随意，常常穿着标志性的防风夹克。不过当局认为，在中国首都的一个地方，人们的穿着实在是太随意了。这个地方就是婚姻登...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160606/lens-when-violence-hits-home-in-chicago/" target="nyt-mirror">第一现场：芝加哥枪支暴力，3天64人中枪</a>
 </h2>
 <p>芝加哥，一个多元，却又相互隔离的城市，在刚刚过去的美国阵亡将士纪念日前后，多起枪击案在这里发生。时报记者分散到各地用镜头记录事件，并写下文字的报道手记。                Todd Heisler/The New York Times                                                    Joshua Lott for The New York Times                    49岁的伊芳·纳尔逊(Yvonne Nelson)和另一人在一家星巴克外遭枪击，纳尔逊伤重不治。事情发生在芝加哥南区35街和州街交汇的路口。照...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160603/c03hu-obit/" target="nyt-mirror">时报档案：1989年胡耀邦讣告</a>
 </h2>
 <p>1989年4月15日，胡耀邦过世，享年73岁。他直言不讳，推行改革，之后却被迫辞职，就此失势。他的辞职以及随后对知识分子的镇压，加剧了许多人对共产党的幻灭。                Xinhua, via Kyodo News, via Associated Press                1981年，中国领导人邓小平（左）和中共中央总书记胡耀邦在阅兵仪式上敬礼。                4月15日周六于北京——中国政府宣布，胡耀邦今天过世，享年73岁。他生前帮助中国偏离正统的马克思主义道路，在六年的时间里领导全球最大的共产党组织，直到1987年1月被迫辞职，自此失势。官...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160603/north-korea-musudan-missile/" target="nyt-mirror">朝鲜频繁试射导弹，或为在中国面前“挺直腰杆”</a>
-</h2>
-<p>有分析表示，朝鲜最近几次失败的导弹测试，反映了金正恩希望在与中国对话之前，证明朝鲜武器项目的水平，提高自身政治地位，并试图让西方“认清事实”。韩国首尔——分析人士周四表示，朝鲜近期几次不成功的导弹试射，以及发布另外一种武器的测试视频，反映了其领导人金正恩(Kim Jong-un)热切希望在与中国进行的一次高调对话之前能够提升自己的政治地位。本周二，就在朝鲜特使李洙墉(Ri Su-yong)——他是政治局委员，金正恩的心腹——抵达北京的几个小时之前，该国进行了又一次试射。韩国军方官员称，这次是一枚中程“舞水端”(Musudan)弹道导弹，但发射后马上就爆炸了。分析人士称，“舞水端”导弹的设计目标...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
