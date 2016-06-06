@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_gaokao_hawking_wishes" target="bbc-mirror">高考在即 霍金祝福中国考生感动网友</a>
+</h2>
+<p>2016高考将于周二（6月7日）开始展开，霍金微博祝愿中国考生“金榜题名”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
 </h2>
 <p>世界各地的穆斯林周一开始了斋月，新疆维吾尔自治区的一些政府网站发出指示要求党员、干部、公务员等不要参加封斋活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_france_bus_shooting" target="bbc-mirror">旅游大巴在法国东南部遭枪击 6人受伤</a>
 </h2>
 <p>枪手使用一杆猎枪，在位于里昂和马赛之间的罗讷河畔索尔克附近，从A7公路上方的一座桥梁向在公路上行驶的大巴开枪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_australia_shark_attack" target="bbc-mirror">澳洲西海岸一周内两次发生致命鲨鱼攻击</a>
-</h2>
-<p>星期日（6月5日）发生的攻击事件导致一名女性潜水者死亡，前往救援的渔民称鲨鱼比他们乘坐的5.5米长的小船还长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
