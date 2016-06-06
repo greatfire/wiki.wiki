@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_reduce_overcapacity" target="bbc-mirror">中美战略经济对话：美国支持钢铁去产能</a>
+</h2>
+<p>美国财政部长雅各布·卢周一在中美战略与经济对话上表示，美国支持中国削减过剩的工业产能，并鼓励中国在财政和借贷政策上强化转型为消费需求型经济。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_us_strategic_economic_dialogue" target="bbc-mirror">中美战略经济对话：习近平促避免战略误判</a>
 </h2>
 <p>第八轮中美战略与经济对话星期一（6月6日）在北京举行。中国国家主席习近平在致词时表示，中美要“防止浮云遮眼，避免战略误判”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>俄罗斯国防部副部长安东诺夫说，“当一个国家牺牲他国安全来保障自身安全，这是非常危险的”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_us_china_sea" target="bbc-mirror">克里:中国若设南海防空识别区是挑衅行为</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_sport_muhammad_ali_death_cause" target="bbc-mirror">拳王阿里被证实死于败血性休克</a>
 </h2>
 <p>穆罕默德·阿里的家属确认，传奇拳王是死于“自然原因所致的败血性休克”，并宣布他的葬礼将于周五（6月10日）举行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160604_uk_eu_referendum" target="bbc-mirror">英国欧盟公投：工党前领袖呼吁年轻人投票</a>
-</h2>
-<p>英国前工党领袖金诺克警告说，年轻人一定要在去留欧盟公投中登记投票，如果投票率过低将导致脱离欧盟的一方“自动”获胜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
