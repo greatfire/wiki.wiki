@@ -33,7 +33,7 @@
 </h2>
 <p>世界各地的穆斯林周一开始了斋月，新疆维吾尔自治区的一些政府网站发出指示要求党员、干部、公务员等不要参加封斋活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_australia_foam_man" target="bbc-mirror">视频：澳大利亚昆士兰的“泡沫人”</a>
 </h2>
@@ -44,6 +44,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_taiwan_china_southsea" target="bbc-mirror">台湾国防部长：南海紧张是中国主动挑衅</a>
 </h2>
 <p>冯世宽表示，中国在南海已经可以起降轰炸机，已经不是“基础防务”，他形容中国的说法是“掩耳盗铃”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160606_views_teaching_chinese_literature" target="bbc-mirror">我为何在英国大学教《文革后的中国文学》?</a>
+</h2>
+<p>自从1988年以来，李如茹成了英国利兹大学的教书匠，一边攻读莎士比亚；一边学习怎么教汉语，并向她的学生介绍文革后的中国文学。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160605_china_italy_suning_ac_milan" target="bbc-mirror">中国苏宁收购意大利国际米兰足球俱乐部</a>
 </h2>
 <p>苏宁集团即将收购国际米兰的大部分股份，中国足协主席蔡振华透露，国际米兰和苏宁集团将在周一召开新闻发布会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160605_syria_aleppo_strikes" target="bbc-mirror">叙利亚政府和叛军在阿勒颇加强相互空袭</a>
-</h2>
-<p>在过去数年时间里，阿勒颇一直处于政府军和叛军的分割管制状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
