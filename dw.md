@@ -17,6 +17,153 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J1Ce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统正式宣布无意蝉联</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）现年76岁的高克总统今天（6月6日）中午在柏林总统正式宣布不谋求连任。</p>
+<p>
+高克总统放弃蝉联有可能让本就处于不安状态的黑红联邦大联合政府更加不安。鉴于2017年秋季将举行联邦议院选举，随着高克总统的这一宣布，对明年2月的下届总统选举而言，确定候选人程序将异常复杂。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19309196/19309043" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19309043_404,00.jpg" alt="Deutschland Joachim Gauck" title="高克总统正式宣布不再连任（2016.6.6）"></a>
+<p>高克总统正式宣布不再连任（2016.6.6）</p>
+</div>
+<p>从目前情况看，尽管现任联邦议院议长拉默特（Norbert Lammert，基民盟）和联邦外长施泰因迈尔（Frank-Walter Steinmeier，社民党）都是值得重视的人选建议，但联盟党和社民党几乎无望推出共同人选。</p>
+<p>
+<b>选战考虑</b></p>
+<p>
+据《明镜》周刊报道，联盟党已在高克总统正式宣布不再竞选连任前就已计划提名本阵营人选。</p>
+<p>
+而社民党和左翼党营垒内则有人提出，鉴于在联邦大会中，红（社民党）红（左翼党）绿（绿党）阵营拥有多数，因此，应推举一名红红绿阵营共同候选人。</p>
+<p>
+选举国家元首联邦大会定于2017年2月12日召开。根据目前状况，红红绿阵营的总统共同候选人完全有可能最终得以当选。由于联盟党和社民党领导层中有不少人不愿发出再度组成大联合政府的"错误"信号，因此，候选人的寻找和推举程序相较于往届更形复杂。黑红阵营的一种看法是，传统的"全民党"之间的联手执政是"不得已为之"，不能因下届总统的选举而为延续大联合政府作"政治准备"。</p>
+<p>
+联盟党、社民党和绿党最近还分别再度表示，乐见无党派人士高克这位前东德牧师和维权人士蝉联总统一职。曾反对高克总统竞选总统的默克尔也表示赞同高克蝉联。</p>
+<p>
+最新民意测验结果显示，70%的德国公民认为，高克应连任一届。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J15U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师法院遭“撕裤”　千名同行联名抗议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）吴良述律师6月3日到广西南宁青秀区法院立案未获成功，在信访室法警怀疑吴用手机录音而与之发生冲突，吴遭殴打。后来检查证明吴并没有录音。当时其他在场的目击者拍摄的照片显示，吴良述的裤子被扯坏，胸口上留下被打的红色痕记。手机也被摔坏。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%8E%8B%E5%AE%87%E8%8E%B7%E9%A2%81%E5%9B%BD%E9%99%85%E4%BA%BA%E6%9D%83%E5%A5%96/a-19307251" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师王宇获颁国际人权奖　</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国知名维权女律师王宇获颁特拉里奥国际人权奖，而去年"709"大抓捕事件中被拘留的王宇仍在拘禁中。 (04.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%91%9B%E6%B0%B8%E5%96%9C%E5%9B%A0%E8%AF%84%E8%AE%BA%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A2%AB%E7%9F%AD%E6%8B%98/a-19191812" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师葛永喜因评论“巴拿马文件”被短拘</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据推特等网络社交媒体的消息，中国维权律师葛永喜本周五曾一度被中国警方带走，据称原因是他在社交媒体上对涉及“巴拿马文件”的中国领导人发表的讽刺性评论。最新消息显示，葛永喜目前已获释放。 (15.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%A6%E5%BF%97%E5%BC%BA%E5%BE%8B%E5%B8%88%E6%89%A7%E7%85%A7%E5%90%8A%E9%94%80-%E7%BE%8E%E5%86%8D%E6%89%B9%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9D%83%E7%8A%B6%E5%86%B5/a-19185997" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">浦志强律师执照吊销 美再批中国人权状况</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国务院发表中国人权状况报告翌日，中国当局正式吊销著名维权律师浦志强律师执照，在人权问题上再显北京"我行我素"姿态。
+(14.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+据《财新网》引述的吴良述的回忆，"殴打过程持续两分钟。其间，他抓住手机不放，并大喊救命，'法警马上关上了信访接待室的门，还勒住我的脖子、抓我的头发，用双手捂住我嘴巴，随后，法警将手机抢过去了，并不慎把手机屏幕摔碎了'。"</p>
+<p>
+事情发生后，吴良述打电话给广西律师协会维权委员会，律协的代表在两小时后赶到了现场。</p>
+<p>
+吴良述告诉财新记者，"在等待过程中，法警就从楼上给我拿了一条裤子，让我换上，说我们扯烂了你的裤子，表示歉意。"</p>
+<p>
+当天下午，青秀法院院长林中材接受财新记者采访时表示"具体的事情已向吴良述说明，目前事情还在调查处理中，有结果后会向社会公布"。</p>
+<p>
+<strong>依法治国，岂非笑谈</strong></p>
+<p>
+不过，法院公布调查结果前，数十名律协已于第一时间行动起来，以个人名义发表了联署声明，"表达我们对吴律师之关切，表达我们对广西南宁青秀区法院相关法官、法警之谴责"。</p>
+<p>
+声明要求法院公布事发时的当时、当场录相，"我们不希望法院的监控设备如往常某些事件中一样，也刚好出现故障。"</p>
+<p>
+声明敦促有关法警自行投案并接受处罚，指出"法警没有任何对吴律师进行人身搜查的法律依据及司法手续"。</p>
+<p>
+声明最后指出，没有任何法律禁止在法院立案及信访接待场所录音录像。"法律只规定在庭审中不得私自录音录像。…… 况且，各方现已查清，吴律师根本没有录音录像。事实证明，法警强行暴力搜查吴律师身体，纯因法院工作人员自己疑神疑鬼而引起。"</p>
+<p>
+声明在结语提出这样的疑问，"职业律师在法院办案尚且被如此野蛮、残暴之对待，普通民众该当如何？该院如此做派，所谓司法为民，依法治国，岂非笑谈？"</p>
+<p>
+截至发稿，联署这封声明的律师已达1100名，他们来自全中国各地。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J1BZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：中国商人购买法兰克福-哈恩机场</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）位于德国莱法州的法兰克福-哈恩机场出售给了一位中国投资商。据德新社报道，双方已经签署合同。虽然还未获得政界的批准，但是已经有相当的把握。</p>
+<p>
+据德新社报道，莱法州占股82，5%的哈恩机场的出售合同已经公证，该州内政部长勒温茨（Roger Lewentz）周一（6月6日）举行新闻发布会公布出售决定。之前德新社获得消息，出资购买哈恩机场的中国投资商是一家来自上海的贸易公司。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19309129/18017133" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18017133_404,00.jpg" alt="Die schlimmsten Airports der Welt (Bildergalerie) Frankfurt Hahn" title="经营状况糟糕的法兰克福-哈恩机场"></a>
+<p>经营状况糟糕的法兰克福-哈恩机场</p>
+</div>
+<p>除莱法州之外，黑森州持有法兰克福-哈恩机场17.5%的股权。该机场主要由瑞安廉价航空公司（ Ryanair ）使用。黑森州财政部一位发言人说，"我们还在就我们的股权出售问题进行谈判，并正在进行最后冲刺。"据德新社报道，黑森州和莱法州的谈判伙伴是同一位来自中国上海的投资商。此前共有3家亚洲投资商竞购。整个机场的出售价格大约1000万欧元。</p>
+<p>
+黑森州期待在未来数周能够结束有关出售其机场股权的谈判。莱法州还需在形式上获得州议会的批准，黑森州除了要获得州议会的批准之外，还需在州议会财政委员会得到通过。</p>
+<p>
+<b>未来仍需提供补贴</b></p>
+<p>
+即使哈恩机场实行了私有化，仍需要政府拿出巨额税款对这个昔日美军机场进行补贴。根据欧盟的机场管理条例，在2024年之前，需为机场提供高达5千万欧元的经营和投资补贴。莱法州议会的反对派基民盟指责上届红绿州政府几乎导致哈恩机场的破产。</p>
+<p>
+基民盟人士批评本届红、绿州政府领导人德莱尔（Malu Dreyer ）说，"令人担心的是，这种紧急出售的结果更多的是买方向卖方提条件。""有一点可以确定的是，在德莱尔女士的领导下，纽伯格林赛车场成了俄罗斯人，哈恩机场成了中国人的资产。"2012年，位于莱法州的纽伦格林大型赛车场倒闭破产，被俄罗斯NS控股制药公司老板察理托宁（Viktor Charitonin）收购。</p>
+<p>
+<b>没有可行的商业模式</b></p>
+<p>
+法兰克福-哈恩机场是迄今没有找到可行商业模式的德国昔日军事机场之一。作为其最大股权持有者，莱法州不断为机场进行投资。上个世纪末，州政府接管了机场的经营权。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19309129/19122481" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19122481_404,00.jpg" alt="Airline Ryanair" title="瑞安廉价航空公司是法兰克福-哈恩机场的主要用户"></a>
+<p>瑞安廉价航空公司是法兰克福-哈恩机场的主要用户</p>
+</div> <p>
+哈恩机场面临的最大问题是，机场的主要用户瑞安航空公司近年来减少了对该机场的使用，更愿意让其飞机在大型机场如科隆/波恩机场起降。2015年哈恩机场的客流量只有270万人次，而10年前，客流量还曾达到将近400万。此外，哈恩机场距离美茵河畔法兰克福120公里，需要大约2个小时的车程。</p>
+<p>
+<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br><br></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J16H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兰蔻取消活动 何韵诗怒指“助长集权蛮横”</a>
 </h2>
 <p>
@@ -134,7 +281,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J14s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾防长：不会承认“南海防识区”</a>
 </h2>
@@ -983,163 +1130,6 @@ rechts
 德国气象局预警称，今明两天在德国最南部和西部地区还将出现部分强降雨和雷雨天气。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0db?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一点点市场经济</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《明镜周刊》周六（6月4日）关注中国的市场经济地位问题，发表文章"一点点市场经济（Ein bisschen Marktwirtschaft）"。</p>
-<p>
-文章指出，中国希望能得到国际社会对其经济成就的认可，对此，没有什么能比西方认可其市场经济地位更有面子。"中国持续扩张经济的势头不亚于中共捍卫其权力的架势。北京政府遵循的策略是：专门投资德国'工业4.0'企业，也就是那些商业数字化和网络化的领军者。"<br><br>
-文章随后提到北京的"中国制造2025"行动纲领，"这读起来像一张全球购物单。寻找的主要是那些承诺提供技术和客源的机器制造商。四年前，中国开始搜猎德国的高科技公司。那时，施瓦本的水泥泵生产商普茨迈斯特（Putzmeister）被收购，这家公司是其领域的全球市场领头企业。"</p>
-<p>
-<b>态度坚决</b></p>
-<p>
-《明镜周刊》在举了多个例子后分析，"中国政府通过这些在国外的直接投资来保证对未来科技的掌握。但是如今他们自己制造的产品已经充斥了世界市场。"</p>
-<p>
-"目前中国的贸易伙伴还有能力抵御以倾销价出售的烫衣板、太阳能电池板、铝合金暖气片和陶瓷餐具。但是好景不会长在。因为中国政府目前渴望其市场经济地位得到官方认可，而且他们对达成这一目标的态度无比坚决。"</p>
-<p>
-<b>WTO</b><b>成员为何犹豫？</b></p>
-<p>
-文章最后指出，倾销是指一个国家的出口经营者以低于国内市场价格向另一国市场销售其产品的行为。"在一个市场经济里，国内市场价格因为和市场挂钩，所以一目了然。但是在中国，政府却因过度干预市场而扭曲了定价。"</p>
-<p>
-"只要中国的市场经济地位没有得到认可，其他的世界贸易组织（WTO）成员国就还能采取反制措施。例如，对欧洲贸易政策负责的欧盟就可以通过与类似的国家比较而对中国产品设定价格。中国就要相应地缴纳保护关税。"</p>
-<p>
-<b>旅游业亦不例外</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19307023/19307051" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19307051_404,00.jpg" alt="Club Med Tourismus " title="2015年3月，中国复星集团收购法国度假村品牌Club Med"></a>
-<p>2015年3月，中国复星集团收购法国度假村品牌Club Med</p>
-</div>
-<p>除了瞄准科技企业，《法兰克福汇报》认为，中国人还想在国际旅游业中占有一席之地。该报周六报导了中国锦江股份考虑将对法国雅高酒店集团（Accor）增持一事，并额外发表了评论文章"雅高如
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%8D%E6%87%82%E7%8E%B0%E4%BB%A3%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF/a-19305448">库卡</a>（Accor wie Kuka）"。雅高是欧洲酒店业的领军企业。</p>
-<p>
-文章指出，法国人在这件事上格外小心翼翼。"因为一方面雅高要继续保持其法国酒店的属性，另一方面他们又不想惹恼有权有势的中国人。巴黎的政治家和官员为此伤透了脑筋。但是一旦这一原则成为规定，就能省掉不少麻烦。当然也要要求中国方面不许干涉，因为雅高并不是国有控股企业，而锦江则是百分之百的国有控股。因此这一要求根本就不现实。那怎么办呢？锦江考虑将对雅高持股增至29%，外加要求获得两个行政职位，这倒还不是收购。巴黎把法国度假村集团'地中海俱乐部(Club Med)'交给了中国人，迄今为止也没有什么损失，而且酒店并不属于战略投资。同时各国政府不应该停止要求中国进一步开放市场。中国的国家股东可能也并不比欧洲的好。"</p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0di?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“六四”问题，她这么说……</a>
-</h2>
-<p>
-<p>
-<strong>德国之声中文网："六四"27周年，中国的民主化进程如何？</strong></p>
-<p>
-廖天琪：我是觉得中国在其他方面，比如：在科技、设施建设等方面取得了一些进步。但是提到中国的民主、中国的人权状况方面并没有好转，而且不但没有好转，状况更加严峻了。不只是最近，而是这些年来发生的太多事情，让人对中国的民主进程心寒。</p>
-<p>
-中国的新闻自由依然是无望的。言论自由太多人因言获罪。而且这种情况已经扩展到，异议人士、维权律师都会因为他们的职业，其人身自由受到限制，甚至会被逮捕。但自由从来不是从天而降的，大家必须要去争取。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,4792531_4,00.jpg" alt="Frankfurter Buchmesse China 2009 Liao Tianqi" title="受访人：独立中文笔会会长廖天琪（资料图片）"><p>受访人：独立中文笔会会长廖天琪（资料图片）</p>
-</div> <p>
-<strong>德国之声：与1989年中国当局对待天安门广场学生运动采取的镇压手段相比，您认为中国当局今天应采取什么样的态度来对待"六四"或"六四"参与者及其家属呢？</strong></p>
-<p>
-廖天琪：我觉得政府第一个要做的就是还原真相。然后就要追究责任。同时向受害者及其家属道歉，进行赔偿。这是政府必须要做的事情。任何真相可以蒙蔽一时，但不会永远被蒙蔽。中国政府应该有去反省的自信，同时进行检讨，因为这是可以做到的。</p>
-<p>
-然后我想澄清的是，"六四"是一个群众自发而起的事件，并不是一个反抗政府，也不是违法的事件。中华人民共和国宪法上规定，人民应享有集会结社的自由、人民有言论自由等等。因此人们在去行使这些权利的时候，政府完全无权去镇压他们、去屠杀他们。</p>
-<p>
-<strong>德国之声：您觉得这样的诉求，或者直接的说，要求中国当局为"六四"道歉会有效吗？</strong></p>
-<p>
-廖天琪：我当然知道这是在对牛弹琴。因为中国的政权不是一个民选的政权。他们不愿意放弃一党专制的权力。他们害怕反思。因为当局知道，如果他们让了一步，他们的权力就会受到动摇。</p>
-<p>
-<strong>德国之声：据说今天参与抗议者要向中国驻法兰克福总领事馆递交抗议书，结果怎样？</strong></p>
-<p>
-廖天琪：门卫说，领事馆的工作人员说拒绝接受一切抗议书。反倒是德国警察和门卫说，我们有权递交，所以最后我们在警察的陪同下把抗议信放到了领馆门口的信筒里。</p>
-<p>
-<strong>德国之声：现在一提到"六四"，人们除了会想到事件本身，还会意识到"六四"已经变成了一个符号。为什么"六四"能够变成一个符号，会马上让人联想到：人权遭迫害者、那些死难者、那些正义得不到伸张的受害者？</strong></p>
-<p>
-廖天琪：答案很简单，几十年来，政府没有好好正视"六四"的问题，以为可以逃避它（"六四"），不去谈论、隐瞒真相就能解决问题，但事实刚好相反。当局要好好去调查历史，承认自己的错误。就像德国面对自己的历史一样。</p>
-<p>
-<strong>德国之声：您对习近平主政下的中国政府目前的政治发展持怎样的态度？</strong></p>
-<p>
-廖天琪：曾经有一段时间，习近平上台后不久，我对他抱着比较乐观的态度。因为习近平执政以后，他确实开始了一系列的动作。他开始大搞反贪反腐。但慢慢我们发现，他的反腐是有选择性的。这样做的结果只能是一时间大快人心，像徐才厚、周永康、薄熙来--他们这些人被关起来获得人心。而事实上，习近平的反腐是一把双刃剑。它也有反面作用，而且极其具有讽刺性。习近平的反腐把整个中国经济往下拖。</p>
-<p>
-如今我对习近平主政不仅不抱乐观态度，甚至是一种更加严峻的态度。因为中国在言论和新闻自由方面，仍然实施压严厉的审查制度，并且逮捕大量异议人士。这种状况不只令人担忧，更加令人愤怒。如果习近平不能正视问题，那么他的结果将是悲剧收场。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-<p>
-严严</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0TT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">27周年艰难的纪念 北京持续高压</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，在"六四事件"周年纪念之际，中国警方周六扣留了几名活动人士，其他还有不少活动人士受到安全力量的严密管控。</p>
-<p>
-据中国非政府组织"维权网"称，包括诗人梁太平在内的六名人权活动人士从周四起就因试图私下举行"六四"纪念仪式而被北京警方拘留，理由是涉嫌"寻衅滋事罪"。据自由亚洲电台报道，还有一名人权活动人士目前仍然"失踪"。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,4267896_4,00.jpg" alt="Tiananmen Aktivisten" title="张先玲资料照片"><p>张先玲资料照片</p>
-</div>
-<p>和往年一样，"天安门母亲"仍然处于严密的监视控制之下。这个组织的成员都是在"六四"暴力镇压中失去孩子的父母。张先玲在1989年的浩劫中失去了自己19岁的儿子。她对法新社记者表示，周六，当她和十几名其他父母去北京的一座公墓祭奠自己早逝的孩子的时候，周围全是安全人员。</p>
-<p>
-"从上个星期我们就处于监视之中，……在墓园里大概有30个便衣警察"，张先玲透露。天安门母亲组织发表了一封公开信，控诉他们所遭受的"27年的白色恐怖"。</p>
-<p>
-<strong>香港学生组织与“六四”纪念划清界限</strong></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%AD%E5%9B%9B27%E5%91%A8%E5%B9%B4-%E5%90%84%E5%9C%B0%E4%B8%BE%E8%A1%8C%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8A%A8/a-19304482" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“六四”27周年 各地举行悼念活动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“六四事件”27周年纪念日来临之际，北京政府与往年一样，加强监控异议人士、严禁相关活动。台湾、香港和日本等地则相继举行集会，悼念六四亡灵。 与此同时，美国敦促中国当局停止侵犯人权。
-(03.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%AD%E5%9B%9B%E5%B0%86%E4%B8%B4-%E5%8C%97%E4%BA%AC%E4%B8%A5%E5%AF%86%E7%9B%91%E6%8E%A7%E6%B4%BB%E5%8A%A8%E4%BA%BA%E5%A3%AB/a-19296211" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">六四将临 北京严密监控活动人士</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>六四27周年纪念日临近，中国当局再次祭出“强力维稳”的手段，包括“天安门母亲”丁子霖、知名媒体人高瑜等多名活动人士被严格监控或“被旅游”。 (31.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%9D%9A%E6%8C%81%E7%BB%B4%E5%9B%AD%E5%85%AD%E5%9B%9B%E6%99%9A%E4%BC%9A/a-19291930" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：为什么要坚持维园六四晚会？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港维园六四晚会引发争议，它与香港"本土意识"及民主抗争之间有什么关系？ (29.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>此外法新社还报道称，尽管近年来香港民众对于获得更多自治权的呼声越来越高，但是年轻活动人士却拒绝参加周六举行的一年一度"六四"纪念烛光晚会。每年都会吸引上万人参加的守夜活动，已经造成香港民主派阵营的分化日益严重，一方主张继续纪念"六四"遇难者，而另一方则认为烛光晚会所传达的信号已经变得越来越不合时宜。</p>
-<p>
-作为特别行政区的香港是中国领土上唯一可以举行大型纪念活动悼念"六四"死难者的地方。但是年轻的"本土派"运动认为，香港应该推进实现自治甚至是独立，而不应该去努力推动中国大陆的民主化--而这正是烛光晚会的主旨。</p>
-<p>
-越来越多的学生组织已经不再参加这一活动。"我们这一代人希望为香港的民主而斗争"，香港大学学生会会长孙晓岚说，建立一个民主的中国"不是我们的责任"。</p>
-<p>
-据悉，作为烛光晚会的创始机构之一，香港学联也已经宣布退出支联会，不再参加今年的活动。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
