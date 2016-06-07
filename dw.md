@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J1p0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兰寇叫停何韵诗　《环时》评论称道</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法国化妆品兰蔻（Lancôme）未能顶住来自内地的压力，取消了一场原定在香港举行的促销音乐会，原因很简单，歌手中有占中时的"跳得很高"的艺人何韵诗。</p>
+<p>
+两天后，《环球时报》以"兰寇以占中艺人受牵连，谁之过"为题发表评论， 说何韵诗"在香港支持'占中'的人当中得了分，一些人捧她为'良心艺人'，也愿意支持她的事业发展。然而有得就有失，何韵诗原本在内地就算不上很旺的人气断崖式崩溃，她成了内地网民定义为'港独艺人'或'台独艺人'并加以打击的最突出靶子之一。"</p>
+<p>
+而且"这种打击完全是内地民间的自发行为，它的性质一如兰蔻取消'何韵诗音乐会'后，一些香港人所呼吁的对兰蔻的抵制。"</p>
+<p>
+兰蔻6月5日发声明，宣布取消计划有香港歌手何韵诗参加的为该品牌在香港分店举行的促销音乐会。"鉴于有可能出现之安全因素，我们决定取消演出。"</p>
+<p>
+按计划，音乐会将在6月19日举行，门票已全部订出。</p>
+<p>
+<b>兰寇里外不是人</b></p>
+<p>
+兰蔻发布声明仅半小时后，引发众多香港网民的愤怒。他们呼吁抵制兰蔻。有香港网民留言称，"不知所谓的品牌，无论你是否取消音乐会，已经得罪香港的消费者了，你不尊重歌手，同样也不会有人尊重你们的品牌。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311574/19308975" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19308975_401,00.jpg" alt="Screenshot Facebook über Lancome in Hong Kong" title="兰寇脸书发声明"></a>
+<p>兰寇脸书发声明</p>
+</div> <p>
+《环球日报》周日通过微博发文，称有网民爆料，在大陆热销的两个品牌兰蔻和李斯德林，均聘用"支持港毒、藏毒头目"的何韵诗作代言，并向网民提问"你怎么看？"由此揭开内地网民的骂战。</p>
+<p>
+一些大陆网民在facebook页面上批评何韵诗和兰蔻集团，"既然兰蔻请港独何韵诗为其推广，那么对不起仅代表本消费者抵制兰蔻旗下所有产品。"</p>
+<p>
+《环球时报》的评论认为一个何韵诗就把兰寇搞得"里外不是人"，但兰寇却只有一个选择："兰蔻显然更倾向于照顾内地公众的情绪，原因是再简单不过的：内地的市场不知是香港的多少倍。"</p>
+<p>
+<b>与达赖喇嘛会面遭批</b></p>
+<p>
+香港艺人何韵诗因支持2014年香港"占中"运动，被大陆主流媒体冠以"港独"头衔。今年5月19日在其39岁生日时，何韵诗到日本与西藏流亡精神领袖达赖喇嘛合影，也遭陆媒批评。</p>
+<p>
+会面后，何韵诗在其facebook上写道："这是一个难忘的生日，他是一个崇高的尊者。乐于分享智慧。我握着老者的手感受到祝福和能量。"</p>
+<p>
+《环球时报》很在意这次会面："就在上个月，何韵诗在脸谱上晒出她与达赖的合照，表示自己'瞬间被(达赖)驯服'。她与内地舆论的对立越来越深。"</p>
+<p>
+<b>何韵诗怒斥</b><b>"</b><b>助长集权蛮横</b><b>"</b></p>
+<p>
+6月6日当天，何韵诗在facebook发声明反击说，"兰蔻自我审查，助长集权蛮横。"</p>
+<p>
+声明写道，"自由、公义、平等一直是香港人所追求的，而现在假如我们因为这些坚持而要受到莫名其妙的惩罚，那么这早已不是我个人层面上的事情，而是整个世界价值观的严重扭曲。"</p>
+<p>
+因支持香港占中运动，何韵诗同歌手黄耀明、演员黄秋生等香港艺人被内地媒体列为封杀对象。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1kN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山西一把手：曾经腐败一坨坨，如今官员不敢腐</a>
 </h2>
 <p>
@@ -314,7 +367,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1aw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最具权力女性：默克尔仍第一  中国人创纪录</a>
 </h2>
@@ -962,93 +1015,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“一带一路”在东南亚的艰难路</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)在这条3000公里线路的起点昆明，华丽的新车站已经接近完工，附近的房地产楼盘已经开始以此作为卖点。</p>
-<p>
-而在国境另一侧的老挝，则仍然没有什么动静。作为东南亚最为穷困的国家之一，老挝难以筹得70亿美元的建造费用分摊款项，因而不得不仰仗北京所提出的贷款条件。</p>
-<p>
-顺着规划铁路线南下，下一站将是泰国。在这里，与中国的谈判也进展维艰，其中的主要障碍也同样是资金的筹措。</p>
-<p>
-中国国家主席习近平在2013年提出了"一带一路"规划，旨在扩建、改善与周边国家的基础设施，大幅提升贸易额度。北京希望，在当前国内宏观经济降温的大背景下，"一带一路"能够帮助中国企业拓展海外市场。</p>
-<p>
-然而，中国的这一战略在东南亚地区阻力重重。这些邻国都对中方的贷款条件以及苛刻要求感到忧虑。在规划的高铁项目中，中方要求获得铁路两侧的土地开发权，并宣称这一做法能够增强此项目在商业上的可行性。中方还表示，如果能获得沿线土地开发权，中国愿意在项目前期分担更多的建设费用。不过，中国方面的这一要求遭到了东南亚国家的回绝；缅甸方面更是出于环保忧虑，于2014年取消了该铁路通过该国的规划。</p>
-<p>
-悉尼罗伊国际政策研究所(Lowy Institute for International Policy)的蔡源指出，这些东南亚国家的担忧，正成为中国"一带一路"规划所遇到的第一个重大阻碍。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19308031/18932777" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18932777_401,00.png" alt="Infografik Chinas neue Seidenstraße Chinesisch" title="中国的“一带一路”规划"></a>
-<p>中国的“一带一路”规划</p>
-</div> <p>
-<b>老挝缺钱</b></p>
-<p>
-2013年，老挝与中国的领导人就加快高铁线路建设达成了共识。按照计划，中方将以贷款的方式，承担项目所需的大部分款项。同年11月，终点昆明的火车站动工建设。如今，这座耗资21亿人民币建设的车站已经接近完工。但在老挝一侧，去年12月才刚刚举行了一个开工仪式，除此之外无甚动静。</p>
-<p>
-外交圈内人士透露，在缺乏中国大力支持的情况下，老挝没有足够的财力来推进这一铁路工程。中国目前正在与越南争夺在老挝的影响力，但是，为什么北京却没能拿出能够令老挝方面接受的出资方案？这个问题暂时还没有答案。</p>
-<p>
-事实上，老挝与中国在这条规划高铁线路上，都不仅仅有着经济利益。中国希望能够借此拓展在东南亚地区的影响力，而内陆国老挝则想通过这条铁路来改善其对外交通。一名驻老挝的西方外交官表示，当初签字时，双方都派出了最高端的政要，"许多人都估计这一工程需要老挝耗资70亿美元，但是老挝出资20亿都很困难。"</p>
-<p>
-外交圈内人士透露，执政的老挝共产党内，目前正就当年与中国的谈判事项产生了争论。当初主导高铁项目谈判的副总理宋沙瓦凌沙瓦(Somsavat Lengsavad)今年突遭边缘化；据称，他遭到了党内批评，被认为在谈判中太过亲华。</p>
-<p>
-宋沙瓦凌沙瓦本人则对路透社表示，谈判条款对老挝是有利的，而现在工程延误只是因为老挝方面还需要研究一些细节。此外，沿线地区的土地争端也对工期造成了一些影响。</p>
-<p>
-但是，另一名驻老挝的外交官对路透社记者表示，随着宋沙瓦凌沙瓦被排挤，老挝政府也必须与中国重新谈判这一铁路工程。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%B3%9B%E4%BA%9A%E9%93%81%E8%B7%AF-%E8%AF%B1%E6%83%91%E4%B8%8D%E5%B0%8F%E4%BA%8F%E9%92%B1%E4%B8%8D%E5%B0%91/a-19222627" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国“泛亚铁路” ——诱惑不小，亏钱不少？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国提出的“泛亚铁路网”将连接中国和新加坡之间的10 大城市。但是与东南亚七国的协商过程着实考验北京的“铁路外交”。 (01.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%BF%9C%E6%B4%8B%E6%94%B6%E8%B4%AD%E5%B8%8C%E8%85%8A%E6%9C%80%E5%A4%A7%E6%B8%AF%E5%8F%A3%E9%80%BE%E5%8D%8A%E8%82%A1%E6%9D%83/a-19174217" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国远洋收购希腊最大港口逾半股权</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国中远集团周五与希腊私有化基金签约，收购该国最大港口比雷埃夫斯港的过半股权。这是希腊自去年12月以来，第二笔出售国有资产的大宗交易。 (08.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E7%89%88%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/a-18933275" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的新版丝绸之路</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"新丝绸之路"是中国外交政策的一个重要组成部分，它承载着北京的中国梦。然而，中国的这个战略构想却在国际上招致了许多质疑的目光。 (26.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>中国的战略利益</b></p>
-<p>
-中国方面为这一铁路项目提供了至少300亿美元的贷款及信用担保。北京交通大学教授赵坚表示，中国提供的低息贷款利率在2%~7%之间，没有任何国家能够给出更为优惠的贷款。</p>
-<p>
-泰国暹罗商业银行总裁阿加瓦尔(Kamalkant Agarwal)则对路透社表示，这样规模的基础设施工程，建设费用只是一方面，后期运营同样需要大量的财政补贴，"如何让这样的项目盈利，将是一个巨大的挑战。"</p>
-<p>
-就在今年3月，泰国总理巴育(Prayuth Chan-ocha)在与中国总理李克强会晤时表示，对于高铁在泰国境内的路段，泰国方面将独立融资。而且，泰国将只建设原先规划的一部分，只到老挝边境为止。</p>
-<p>
-泰国交通部长阿空(Arkhom Termpittayapaisith)早先已经表示，这是一条对中国有利的战略铁路，因此中国理应出更多的钱。他还再次强调，中方不能获得沿线土地开发权。此外，泰国财政部消息称，正同中国争夺影响力的日本有意就泰国铁路项目提供更为优惠的贷款。</p>
-<p>
-不少中国地方官员对此感到忧心忡忡。昆明市投资促进局副局长孙晓强对路透社表示："我们是中国面向东南亚的脸面。我们当然希望他们能够快点建设。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
