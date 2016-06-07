@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1j5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔警车遭袭</a>
 </h2>
@@ -79,7 +79,7 @@ Zu dem Attentat bekannte sich die verbotene Arbeiterpartei Kurdistans (PKK).</p>
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1x8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“709”妻子与官员太太</a>
 </h2>
@@ -385,7 +385,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1kN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山西一把手：曾经腐败一坨坨，如今官员不敢腐</a>
 </h2>
@@ -478,7 +478,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1j5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔发生爆炸  警车或为袭击目标</a>
 </h2>
