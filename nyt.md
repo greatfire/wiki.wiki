@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160607/outrage-in-stanford-rape-case-over-dueling-statements-of-victim-and-attackers-father/" target="nyt-mirror">斯坦福大学性侵案轻判引众怒</a>
+</h2>
+<p>斯坦福大学的一名游泳特长生因性侵被判入狱半年，侵犯者的父亲却抱怨判决太重，称“20分钟的行为”已摧毁他儿子的人生。法官判决过轻与父亲的声明引起了各界的不满。                    Santa Clara County Office of the Sheriff                    布罗克·艾伦·特纳。                    斯坦福大学(Stanford University)的一桩性侵案引发众怒，也激起了要求将一位加利福尼亚法官罢免的呼声。本案中，被告被判入狱半年，其父抱怨说儿子的人生因为“20分钟的行为”而被摧毁，还说那都是酒精和乱交引起的。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">“做真实的自我”其实是个糟糕的建议</a>
 </h2>
 <p>“做自己”是我们在生活、爱情和职场中收到的最典型的建议。而事实上，太真实往往会令你付出代价。其实诚恳地做出改变比追求真实更重要。                Alexis Beauclair                                这将是我人生里最大的一场表演——第一次在TED会议的主舞台上亮相——我已经扔掉了七个版本的草稿。为了寻找一个新的方向，我向同事和朋友征询了意见。“最重要的事，”我问到的第一个人说，“是做你自己。”接下来六个人也给出了同样的建议。我们处在一个讲求真实的年代，“做自己”是我们在生活、爱情和职业中收到的最典型的建议。真实意味着消除你内心坚信的东西和...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160606/how-china-fell-off-the-miracle-path/" target="nyt-mirror">中国如何跌下创造经济奇迹的神坛</a>
 </h2>
 <p>经过七年的大力刺激，世界第二大经济体已经变成了一个臃肿的巨人。它的债务缠身，资金却大幅度外流。效仿韩日经济奇迹的梦想难以为继。                China Stringer Network/Reuters                今年5月，河南郑州一个正在拆迁的城中村市场，小贩在等待买主。                多年来，唐纳德·J·特朗普(Donald J. Trump)一直警告大家要留神中国，他说中国在经济上欺人太甚，“正在吃我们的午餐”。特朗普的攻击要点是：北京操纵人民币汇率，让它保持在低位，给中国出口商品提供了不公平的优势。但这说法太有上个十年的风味了。现在中...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/china-internet-speed/" target="nyt-mirror">中国互联网速度全球排名91</a>
-</h2>
-<p>根据中国媒体公布的一份报告，中国互联网速度在全世界近200个国家中排名第91。每逢政治敏感时期，中国网速还会格外放慢。网速最快的国家包括：韩国、瑞典、挪威等。                Adam Dean for The New York Times                中国平遥，一位女士在使用手机。约半数中国人上网，其中90%通过手机上网。                北京——所有在中国花过时间上网的人都知道，网上冲浪的感觉其实好像在沙地上行走。浏览非中国服务器托管的网站时尤其如此。官方英文报纸《中国日报》本周在网上发的一篇报告称，作为世界第二大经济体的中国，其互联网速度的全...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
