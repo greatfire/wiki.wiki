@@ -27,7 +27,7 @@
 </h2>
 <p>日本防卫大臣中谷元与泰国国防部长巴威·翁素万在曼谷就南海争议为主的议题举行了会谈。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_vid_new_ma_yoyo_music_mission" target="bbc-mirror">视频：大提琴家马友友的音乐和平使命</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>新疆伊犁警方出入境部门要求申请中国护照与港澳通行证等的居民须采集DNA血液样本，否则不予受理。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
 </h2>
