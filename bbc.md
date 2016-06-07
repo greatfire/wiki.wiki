@@ -75,7 +75,7 @@
 </h2>
 <p>希拉里曾经有过多种身份，既当选过参议员也出任过国务卿，但是你知道她还曾获得格莱美奖吗？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_dalian_toxic_playground" target="bbc-mirror">大连一学校学生流鼻血被疑塑胶跑道有毒</a>
 </h2>
