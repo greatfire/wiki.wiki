@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_eu_china_business_survey" target="bbc-mirror">中国欧盟商会：近半受访成员无扩展在华业务打算</a>
+</h2>
+<p>中国欧盟商会警告说，外国公司在中国正面临“越来越敌视的”营商环境。近一半受访商会成员表示，目前没有计划在中国扩展业务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统提名”</a>
 </h2>
 <p>据美联社对美国民主党总统候选人提名的代表人票的统计显示，希拉里·克林顿“夺得民主党总统提名”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统候选人提名”</a>
+</h2>
+<p>据美联社对美国民主党总统候选人提名的代表人票的统计显示，希拉里·克林顿“夺得民主党总统候选人提名”。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2016/06/160606_views_teaching_chinese_literature" target="bbc-mirror">我为何在英国大学教《文革后的中国文学》?</a>
 </h2>
 <p>自从1988年以来，李如茹成了英国利兹大学的教书匠，一边攻读莎士比亚；一边学习怎么教汉语，并向她的学生介绍文革后的中国文学。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160606_press_review_dialogue" target="bbc-mirror">英媒：中美对话 习近平警告外交局限</a>
-</h2>
-<p>《金融时报》周一（6月6日）关注正在北京举行的中美战略与经济对话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160606_fooc_switzerland_eu" target="bbc-mirror">记者来鸿：英国痛苦抉择 瑞士焦急等待</a>
-</h2>
-<p>英国人眼巴巴地看着，好像很羡慕瑞士是存身于欧盟之外的好榜样；瑞士人有苦难言，不耐烦地等着英国在公投中做出抉择。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
