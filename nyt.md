@@ -32,13 +32,13 @@
 </h2>
 <p>美联社的调查显示，希拉里已经获得所需的2382名代表支持，锁定党内总统候选人提名。周二民主党将在加州等六个州进行初选，桑德斯原计划背水一战。                Monica Almeida/The New York Times                希拉里·克林顿本周一在加州的一场竞选活动中。                美联社本周一晚上报道，希拉里·克林顿(Hillary Clinton)获得的代表数已经达到民主党总统候选人提名门槛。此前预计克林顿要到本周二新泽西州的投票结束后，才会稳拿提名。但据美联社的一篇新闻稿，他们周一晚上对超级代表进行了调查，结果显示克林顿已得到...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc07rowenahe2/" target="nyt-mirror">在美国上六四课，中国学生心态各异（下）</a>
 </h2>
 <p>何晓清在哈佛开始的“天安门运动历史与记忆”课是海外六四研究的一个中心，这门课让许多来自中国大陆的学生第一次了解六四，同时也引起一些民族主义者的质疑与攻击。                Agence France-Presse                1989年4月在天安门广场，学生抗议者面对军警，哀悼前共产党领导人中的自由派胡耀邦的去世。                                    Courtesy of Rowena Xiaoqing He                    2014年秋季，1989年时被坦克碾断双腿的方政与韦尔斯利学院的学生在一起，左三...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/beijing-wedding-attire/" target="nyt-mirror">在北京登记结婚，最好别穿背心拖鞋</a>
 </h2>
