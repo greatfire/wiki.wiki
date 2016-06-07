@@ -21,7 +21,7 @@
 </h2>
 <p>一群专家在耶路撒冷开始修复耶稣坟墓，这是两世纪内首次进行的修复工程。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_eu_china_business_survey" target="bbc-mirror">中国欧盟商会：近半受访成员无扩展在华业务打算</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_uk_pound_falls" target="bbc-mirror">脱欧呼声渐长 英镑应声下跌</a>
 </h2>
