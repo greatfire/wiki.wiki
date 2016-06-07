@@ -27,7 +27,7 @@
 </h2>
 <p>田野冈贵之在周一（6月6日）接受东京放送系统电视台（TBS）访问时转述与儿子的对话。他对儿子说：“爸爸让你吃苦了，对不起。” 田野冈大和回应：“你是个好爸爸，我原谅你。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160607_fooc_french_love_demonstrate" target="bbc-mirror">记者来鸿：“我们法国人就是爱示威”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>940万名考生在周二（6月7日）参加为期两天的高考（即大学入学考试）。BBC中文网带您看中国考生、家长、各行各业人士如何应对这场堪称“决定人生”的考试。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_israel_jesus_tomb_restoration" target="bbc-mirror">耶路撒冷耶稣坟墓修复工程开始</a>
 </h2>
