@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_clearingmarket_visamatercard" target="bbc-mirror">中国向外国银行卡公司开放市场</a>
+</h2>
+<p>中国将允许包括Visa，万事达（Mastercard）等外国银行支付卡公司根据新的规则在中国展开营业。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_world_bank_global_growth" target="bbc-mirror">世界银行调低全球经济增长预测</a>
 </h2>
 <p>世界银行调低了对全球经济增长的预测，表示今年经济增长只有2.4%，远低于在一月份做出的2.9%的预测。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>希拉里曾经有过多种身份，既当选过参议员也出任过国务卿，但是你知道她还曾获得格莱美奖吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_dalian_toxic_playground" target="bbc-mirror">大连一学校学生流鼻血被疑塑胶跑道有毒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160607_fooc_french_love_demonstrate" target="bbc-mirror">记者来鸿：“我们法国人就是爱示威”</a>
 </h2>
 <p>劳动法改革在巴黎街头掀起一波接一波的抗议潮。一些评论人士称，法国是欧洲20世纪风格社会主义的最后一座堡垒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hongkong_joshua_wong" target="bbc-mirror">黄之锋等四人焚烧白皮书 阻差办公罪不成立</a>
-</h2>
-<p>前“学民思潮”召集人黄之锋、学联前秘书长罗冠聪、立法会议员陈伟业及社民连副主席黄浩铭2014年6月11日前往中联办门前示威期间焚烧《一国两制白皮书》，被控妨碍公职人员执行职务罪，周二宣判四人控罪全部不成立。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
