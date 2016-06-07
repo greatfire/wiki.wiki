@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1wR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国花剑奥运冠军在上海遇袭受伤</a>
 </h2>
@@ -77,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1vn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美年度战略对话结束 成果有限</a>
 </h2>
@@ -144,7 +144,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1rd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：美国不接受新型大国关系，对立将持续</a>
 </h2>
