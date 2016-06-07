@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1wR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国花剑奥运冠军在上海遇袭受伤</a>
 </h2>
@@ -77,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1vn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美年度战略对话结束 成果有限</a>
 </h2>
@@ -532,7 +532,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1eZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社：希拉里凑足党代表票，提名已是囊中物</a>
 </h2>
